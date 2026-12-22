@@ -987,6 +987,86 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                         ),
                       ),
                     ),
+                    const SizedBox(height: 12),
+
+                    // Group Assignments, Ziyo Parvozi & Staff/Teacher Panel
+                    EdTechReveal(
+                      index: 5,
+                      child: AppCard(
+                        padding: const EdgeInsets.all(16),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Wrap(
+                              spacing: 8,
+                              runSpacing: 8,
+                              children: [
+                                OutlinedButton.icon(
+                                  key: const Key(
+                                    'open_group_assignments_action',
+                                  ),
+                                  onPressed: () => context.push('/assignments'),
+                                  icon: Icon(
+                                    Icons.assignment_outlined,
+                                    size: 18,
+                                    color: c.brand,
+                                  ),
+                                  label: Text(s.groupAssignmentsTitle),
+                                ),
+                                OutlinedButton.icon(
+                                  key: const Key('open_ziyo_parvozi_action'),
+                                  onPressed: () async {
+                                    final ok = await ref
+                                        .read(externalLinksServiceProvider)
+                                        .openZiyoParvozi();
+                                    if (!ok && context.mounted) {
+                                      ScaffoldMessenger.of(context)
+                                          .showSnackBar(
+                                            SnackBar(
+                                              content: Text(
+                                                s.externalLinkFailed,
+                                              ),
+                                            ),
+                                          );
+                                    }
+                                  },
+                                  icon: Icon(
+                                    Icons.rocket_launch_rounded,
+                                    size: 18,
+                                    color: c.path,
+                                  ),
+                                  label: Text(s.ziyoParvoziTitle),
+                                ),
+                                if (profile.isStaffOrTeacher)
+                                  FilledButton.icon(
+                                    key: const Key('open_admin_panel_action'),
+                                    onPressed: () async {
+                                      final ok = await ref
+                                          .read(externalLinksServiceProvider)
+                                          .openAdminPanel();
+                                      if (!ok && context.mounted) {
+                                        ScaffoldMessenger.of(context)
+                                            .showSnackBar(
+                                              SnackBar(
+                                                content: Text(
+                                                  s.externalLinkFailed,
+                                                ),
+                                              ),
+                                            );
+                                      }
+                                    },
+                                    icon: const Icon(
+                                      Icons.admin_panel_settings_rounded,
+                                      size: 18,
+                                    ),
+                                    label: Text(s.adminPanelAction),
+                                  ),
+                              ],
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
                   ],
                 ),
               ),

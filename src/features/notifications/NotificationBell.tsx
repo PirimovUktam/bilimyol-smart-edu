@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState, useSyncExternalStore } from 'react';
+import { createPortal } from 'react-dom';
 import { Bell, CheckCheck } from 'lucide-react';
 import { useAuth } from '@/core/context/AuthContext';
 import { adminPlatformService, isBackendAvailable } from '@/features/admin-platform/adminPlatformService';
@@ -154,8 +155,81 @@ export function NotificationBell({ placement = 'header' }: NotificationBellProps
     : 'Bildirişnomalar';
 
   const popoverPosition = placement === 'sidebar'
-    ? 'fixed left-[17rem] top-4 z-[85] w-96 max-w-[calc(100vw-18rem)]'
-    : 'fixed right-3 top-[4.5rem] z-[85] w-[calc(100vw-1.5rem)] max-w-sm';
+    ? 'fixed left-[17rem] top-[4.25rem] z-[95] w-96 max-w-[calc(100vw-18rem)]'
+    : 'fixed right-3 top-[4.5rem] z-[95] w-[calc(100vw-1.5rem)] max-w-sm';
+
+  const popoverPanel = open ? (
+    <div
+      ref={panelRef}
+      id={panelId}
+      role="dialog"
+      aria-labelledby={titleId}
+      className={`${popoverPosition} flex max-h-[min(32rem,calc(100dvh-6rem))] flex-col overflow-hidden rounded-2xl border border-hairline bg-paper text-ink shadow-2xl`}
+    >
+      <header className="flex items-center justify-between gap-2 border-b border-hairline px-4 py-3">
+        <div className="flex items-center gap-2">
+          <h2 id={titleId} className="text-sm font-extrabold text-ink">Bildirişnomalar</h2>
+          {state.unread > 0 && <Pill tone="brand">{state.unread} yangi</Pill>}
+        </div>
+        {state.unread > 0 && (
+          <button
+            type="button"
+            onClick={() => { void sharedFeed.markRead(); }}
+            className="inline-flex min-h-8 cursor-pointer items-center gap-1 rounded-lg px-2 text-[11px] font-bold text-brand hover:bg-brand/10"
+          >
+            <CheckCheck aria-hidden="true" className="size-3.5" />
+            Barçasini öqilgan deb belgilaş
+          </button>
+        )}
+      </header>
+
+      <div className="min-h-0 flex-1 overflow-y-auto divide-y divide-hairline">
+        {state.rows.length === 0 ? (
+          <div className="px-4 py-8 text-center">
+            <span className="mx-auto mb-2 grid size-10 place-items-center rounded-xl bg-brand/10 text-brand">
+              <Bell aria-hidden="true" className="size-4.5" />
+            </span>
+            <p className="text-sm font-bold text-ink">Hozirça bildirişnomalar yöq</p>
+            <p className="mt-1 text-xs text-slatefine">Yangi e’lon va kurs yangiliklari şu yerda körinadi.</p>
+          </div>
+        ) : (
+          state.rows.map((item) => {
+            const unread = !item.read_at;
+            const expanded = expandedId === item.id;
+            return (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => {
+                  if (unread) void sharedFeed.markRead([item.id]);
+                  setExpandedId(expanded ? null : item.id);
+                }}
+                className={`block w-full cursor-pointer px-4 py-3 text-left transition-colors hover:bg-sand/70 ${
+                  unread ? 'bg-brand/6' : ''
+                }`}
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <Pill tone={BROADCAST_KIND_TONES[item.kind]}>
+                    {BROADCAST_KIND_LABELS[item.kind]}
+                  </Pill>
+                  <span className="inline-flex items-center gap-1.5 text-[11px] text-faint">
+                    {unread && <span aria-label="Öqilmagan" className="size-2 rounded-full bg-brand" />}
+                    {formatRelative(item.created_at)}
+                  </span>
+                </div>
+                <p className={`mt-1.5 text-sm ${unread ? 'font-extrabold text-ink' : 'font-semibold text-ink/90'}`}>
+                  {item.title}
+                </p>
+                <p className={`mt-1 whitespace-pre-line break-words text-xs leading-relaxed text-slatefine ${expanded ? '' : 'line-clamp-2'}`}>
+                  {item.body}
+                </p>
+              </button>
+            );
+          })
+        )}
+      </div>
+    </div>
+  ) : null;
 
   return (
     <div className="relative shrink-0">
@@ -180,78 +254,7 @@ export function NotificationBell({ placement = 'header' }: NotificationBellProps
         )}
       </button>
 
-      {open && (
-        <div
-          ref={panelRef}
-          id={panelId}
-          role="dialog"
-          aria-labelledby={titleId}
-          className={`${popoverPosition} flex max-h-[min(32rem,calc(100dvh-6rem))] flex-col overflow-hidden rounded-2xl border border-hairline bg-paper text-ink shadow-2xl`}
-        >
-          <header className="flex items-center justify-between gap-2 border-b border-hairline px-4 py-3">
-            <div className="flex items-center gap-2">
-              <h2 id={titleId} className="text-sm font-extrabold text-ink">Bildirişnomalar</h2>
-              {state.unread > 0 && <Pill tone="brand">{state.unread} yangi</Pill>}
-            </div>
-            {state.unread > 0 && (
-              <button
-                type="button"
-                onClick={() => { void sharedFeed.markRead(); }}
-                className="inline-flex min-h-8 cursor-pointer items-center gap-1 rounded-lg px-2 text-[11px] font-bold text-brand hover:bg-brand/10"
-              >
-                <CheckCheck aria-hidden="true" className="size-3.5" />
-                Barçasini öqilgan deb belgilaş
-              </button>
-            )}
-          </header>
-
-          <div className="min-h-0 flex-1 overflow-y-auto divide-y divide-hairline">
-            {state.rows.length === 0 ? (
-              <div className="px-4 py-8 text-center">
-                <span className="mx-auto mb-2 grid size-10 place-items-center rounded-xl bg-brand/10 text-brand">
-                  <Bell aria-hidden="true" className="size-4.5" />
-                </span>
-                <p className="text-sm font-bold text-ink">Hozirça bildirişnomalar yöq</p>
-                <p className="mt-1 text-xs text-slatefine">Yangi e’lon va kurs yangiliklari şu yerda körinadi.</p>
-              </div>
-            ) : (
-              state.rows.map((item) => {
-                const unread = !item.read_at;
-                const expanded = expandedId === item.id;
-                return (
-                  <button
-                    key={item.id}
-                    type="button"
-                    onClick={() => {
-                      if (unread) void sharedFeed.markRead([item.id]);
-                      setExpandedId(expanded ? null : item.id);
-                    }}
-                    className={`block w-full cursor-pointer px-4 py-3 text-left transition-colors hover:bg-sand/70 ${
-                      unread ? 'bg-brand/6' : ''
-                    }`}
-                  >
-                    <div className="flex items-center justify-between gap-2">
-                      <Pill tone={BROADCAST_KIND_TONES[item.kind]}>
-                        {BROADCAST_KIND_LABELS[item.kind]}
-                      </Pill>
-                      <span className="inline-flex items-center gap-1.5 text-[11px] text-faint">
-                        {unread && <span aria-label="Öqilmagan" className="size-2 rounded-full bg-brand" />}
-                        {formatRelative(item.created_at)}
-                      </span>
-                    </div>
-                    <p className={`mt-1.5 text-sm ${unread ? 'font-extrabold text-ink' : 'font-semibold text-ink/90'}`}>
-                      {item.title}
-                    </p>
-                    <p className={`mt-1 whitespace-pre-line break-words text-xs leading-relaxed text-slatefine ${expanded ? '' : 'line-clamp-2'}`}>
-                      {item.body}
-                    </p>
-                  </button>
-                );
-              })
-            )}
-          </div>
-        </div>
-      )}
+      {popoverPanel && (typeof document !== 'undefined' ? createPortal(popoverPanel, document.body) : popoverPanel)}
     </div>
   );
 }

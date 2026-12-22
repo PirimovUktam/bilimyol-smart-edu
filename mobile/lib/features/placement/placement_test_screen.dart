@@ -333,8 +333,8 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                           const SizedBox(height: 8),
                           Text(
                             isRu
-                                ? 'Уровни B2–C2 появятся на следующем этапе (DEFERRED). Сейчас доступен маршрут A1–B1.'
-                                : 'B2–C2 darajalari keyingi bosqiçda (DEFERRED) qöşiladi. Hozirça A1–B1 yönalişida boşlaşingiz mumkin.',
+                                ? 'Полный маршрут CEFR A1–C2 активен. Результат — экспертная ориентировочная оценка (не калибрована по IRT/Rasch).'
+                                : 'A1–C2 CEFR yöli töliq faol. Natija ekspert bahosiga asoslangan dastlabki yönaliş (IRT/Rasch kalibrlaşi emas).',
                             style: AppTypography.ui(
                               fontSize: 12.5,
                               color: c.graphite,

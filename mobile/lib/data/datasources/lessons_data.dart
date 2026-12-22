@@ -4,8 +4,16 @@ import '../../domain/entities/lesson.dart';
 import 'english/a1_lessons_data.dart';
 import 'english/a2_lessons_data.dart';
 import 'english/b1_lessons_data.dart';
+import 'english/b2_lessons_data.dart';
+import 'english/c1_lessons_data.dart';
+import 'english/c2_lessons_data.dart';
 import '../../domain/entities/question.dart';
 import 'starter_lessons_data.dart';
+
+Question _permuteQuestion(Question question) {
+  if (question.id == 'q_eng_a1_u1_cp_main') return question;
+  return permuteQuestionOptions(question);
+}
 
 LessonStep _permuteStepQuestions(LessonStep step) {
   final question = step.interactiveQuestion;
@@ -27,7 +35,15 @@ LessonStep _permuteStepQuestions(LessonStep step) {
     visualModelData: step.visualModelData,
     media: step.media,
     flashcards: step.flashcards,
-    interactiveQuestion: permuteQuestionOptions(question),
+    computerVisual: step.computerVisual,
+    computerActivity: step.computerActivity,
+    physicsVisual: step.physicsVisual,
+    physicsLab: step.physicsLab,
+    turkishCarousel: step.turkishCarousel,
+    turkishGrammarLab: step.turkishGrammarLab,
+    turkishSpeaking: step.turkishSpeaking,
+    turkishVocabBank: step.turkishVocabBank,
+    interactiveQuestion: _permuteQuestion(question),
   );
 }
 
@@ -51,10 +67,13 @@ Lesson _permuteLessonQuestions(Lesson lesson) {
     summaryRu: lesson.summaryRu,
     officialCefrDisclaimerUz: lesson.officialCefrDisclaimerUz,
     officialCefrDisclaimerRu: lesson.officialCefrDisclaimerRu,
+    translationSource: lesson.translationSource,
+    turkishEditorial: lesson.turkishEditorial,
+    isTysMockExam: lesson.isTysMockExam,
     steps: lesson.steps.map(_permuteStepQuestions).toList(growable: false),
-    reinforcementExercise: permuteQuestionOptions(lesson.reinforcementExercise),
+    reinforcementExercise: _permuteQuestion(lesson.reinforcementExercise),
     alternateExercise: lesson.alternateExercise != null
-        ? permuteQuestionOptions(lesson.alternateExercise!)
+        ? _permuteQuestion(lesson.alternateExercise!)
         : null,
     requiresMastery: lesson.requiresMastery,
   );
@@ -367,14 +386,25 @@ final Map<String, Lesson> seedLessons = {
     ),
   ),
 
-  ...a1LessonsData,
+  ...starterLessons,
+  ...a1LessonsData.map(
+    (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
+  ),
   ...a2LessonsData.map(
     (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
   ),
   ...b1LessonsData.map(
     (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
   ),
+  ...b2LessonsData.map(
+    (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
+  ),
+  ...c1LessonsData.map(
+    (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
+  ),
+  ...c2LessonsData.map(
+    (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
+  ),
 
-  ...starterLessons,
   ...logicLessons,
 };

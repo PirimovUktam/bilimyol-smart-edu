@@ -1,0 +1,1030 @@
+{
+  "id": "lesson_tr_a2_22",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "A2",
+  "estimatedMinutes": 22,
+  "episodeTitle": "22-qism · A2 yakuniy kommunikativ sintez: Turkiyada bir haftalik mustaqil safar",
+  "title": "A2 yakuniy kommunikativ sintez: Turkiyada bir haftalik mustaqil safar",
+  "titleRu": "Итоговый коммуникативный синтез A2: самостоятельное недельное путешествие по Турции",
+  "summary": "A2 darajasining barcha asosiy grammatik vositalarini (-dı/-mış, -acak, aorist, -(y)abil-, idi/imiş, -ki, ko‘makchilar, -dan önce/-dan sonra/-dığı zaman, gumon olmoshlari) Turkiyada bir haftalik mustaqil sayohat (rota, konaklama, bütçe, ulaşım kartı, müze kartı, tekne turu, pazarlık, acil durum va sigorta) mavzusida jamlash.",
+  "summaryRu": "Интеграция ключевой грамматики A2 (-dı/-mış, -acak, аорист, -(y)abil-, idi/imiş, -ki, послелоги, -dan önce/-dan sonra/-dığı zaman, неопределённые местоимения) в контексте самостоятельного недельного путешествия по Турции (маршрут, проживание, бюджет, транспорт, музеи, торг и безопасность).",
+  "canDoUz": "Turkiyaga mustaqil safar rejalashtirish, mehmonxonaga joylashish va chiqish (giriş/çıkış yapmak), xizmatlar kirishi yoki kirmasligini (dâhil/hariç) aniqlash, yo‘l so‘rash, byudjet va favqulodda vaziyat matnlarini o‘qib tushunish hamda sayohat taassurotlarini A2 darajasida izchil bayon qila olaman.",
+  "canDoRu": "Могу читать и понимать тексты о самостоятельном планировании поездки по Турции, заселении и выезде из отеля (giriş/çıkış), включённых услугах (dâhil/hariç), маршрутах, бюджете и экстренной помощи, а также связно описывать свой опыт путешествия на уровне A2.",
+  "sceneVisualId": "scene_istanbul_ferry",
+  "sceneVisualAltUz": "Istanbul Bo‘g‘ozida parom kemasida sayohat xaritasini ko‘rib suhbatlashayotgan mustaqil sayyohlar.",
+  "sceneVisualAltRu": "Самостоятельные путешественники с картой маршрута на пароме на стамбульском Босфоре.",
+  "hookUz": "Tabriklaymiz — A2 bosqichining yakuniy darsidasiz! Endi siz gidsiz («rehber» olmadan) Istanbuldan Bursa va Kapadokiyagacha bir haftalik mustaqil safar qila olasiz: pansionga joylashish, «dâhil» va «hariç» shartlarini tekshirish, Yopiq bozorda savdolashish hamda favqulodda holatda 112 yoki konsulxonaga murojaat qilish ko‘nikmalarini bitta darsda birlashtiramiz.",
+  "hookRu": "Поздравляем — вы на итоговом уроке уровня A2! В этом синтезирующем уроке мы объединим всю грамматику A2 в реальном недельном маршруте по Турции: от Стамбула и Бурсы до Каппадокии, включая заселение в пансион, условия «dâhil/hariç», торг на базаре и безопасность в пути.",
+  "dialogueAudioId": "audio_tr_a2_22",
+  "dialogueLines": [
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Hoş geldin Emel! Boğaz'da vapurla giderken sonunda konuşabiliyoruz. Bir haftalık Türkiye gezin nasıl geçti?",
+      "uz": "Xush kelibsan, Emel! Bo‘g‘ozda paromda ketayotib nihoyat gaplasha olyapmiz. Bir haftalik Turkiya sayohating qanday o‘tdi?",
+      "ru": "С приездом, Эмель! Наконец-то можем поболтать по пути на пароме по Босфору. Как прошла твоя недельная поездка по Турции?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Harika bir deneyimdi Ahmet! Rotamı yola çıkmadan önce kendim planladım: İstanbul, Bursa ve Kapadokya'yı rehber olmadan kendi başıma gezdim.",
+      "uz": "Ajoyib tajriba bo‘ldi, Ahmet! Marshrutimni yo‘lga chiqishdan oldin o‘zim rejalashtirdim: Istanbul, Bursa va Kapadokiyani gidsiz o‘zim mustaqil aylandim.",
+      "ru": "Это был потрясающий опыт, Ахмет! Я сама спланировала маршрут перед выездом: самостоятельно, без гида, объехала Стамбул, Бурсу и Каппадокию."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Tebrikler! Peki konaklama ve bütçe işlerini nasıl hallettin? Masraflar çok fazla mıydı?",
+      "uz": "Tabriklayman! Xo‘sh, turarjoy va byudjet ishlarini qanday hal qilding? Xarajatlar juda ko‘p bo‘ldimi?",
+      "ru": "Молодец! А как ты разобралась с проживанием и бюджетом? Расходы оказались большими?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Öğrenci bütçeme göre önceden küçük bir aile pansiyonu ayırttım. Oda fiyatına kahvaltı dâhildi ama akşam yemeği hariçti. İlk gün havalimanında az para bozdurdum, kalanını şehirdeki döviz bürosunda değiştirdim.",
+      "uz": "Talaba byudjetimga ko‘ra oldindan kichik oilaviy pansion bron qildim. Xona narxiga nonushta kiritilgan edi, lekin kechki ovqat kiritilmagan edi. Birinchi kuni aeroportda ozgina pul almashtirdim, qolganini shahardagi valyuta shoxobchasida maydaladim.",
+      "ru": "По своему студенческому бюджету я заранее забронировала небольшой семейный пансион. Завтрак был включён в цену номера, а ужин нет. В первый день обменяла немного денег в аэропорту, а остальное — в городском обменнике."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Çok akıllıca! Şehir içi ulaşım ve müzeler için neler yaptın? Hiç kayboldun mu?",
+      "uz": "Juda oqilona! Shahar ichi transporti va muzeylar uchun nimalar qilding? Hech adashib qolmadingmi?",
+      "ru": "Очень разумно! А что ты делала с городским транспортом и музеями? Ни разу не заблудилась?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Hemen bir ulaşım kartı ve müze kartı aldım, böylece giriş ücreti için fazla masraf etmedim. Telefonumdaki harita sayesinde hiçbir yerde kaybolmadım; bazen de yerel halktan yön sordum, herkes yolu güler yüzle tarif etti.",
+      "uz": "Darhol transport kartasi va muzey kartasi oldim, shu tariqa kirish to‘loviga ortiqcha xarajat qilmadim. Telefonimdagi xarita tufayli hech qayerda adashmadim; ba’zan mahalliy aholidan yo‘nalish so‘radim, hamma yo‘lni ochiq chehra bilan tushuntirib berdi.",
+      "ru": "Я сразу купила транспортную и музейную карты, поэтому не переплачивала за входные билеты. Благодаря карте в телефоне я нигде не заблудилась, а иногда спрашивала направление у местных — все приветливо объясняли дорогу."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "En çok hangi şehir veya etkinlik hoşuna gitti? Bursa'da teleferiğe bindin mi?",
+      "uz": "Eng ko‘p qaysi shahar yoki mashg‘ulot yoqdi? Bursada kanat yo‘liga chiqdingmi?",
+      "ru": "Какой город или занятие тебе понравились больше всего? Ты каталась на канатной дороге в Бурсе?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Evet! Yağmura rağmen teleferikle Uludağ'a çıktık ve yöresel yemekler tattık. İstanbul'da iki saatlik tekne turuna katıldım, Kapadokya'da ise iki günlüğüne araç kiralayıp vadileri gezdim.",
+      "uz": "Ha! Yomg‘irga qaramasdan kanat yo‘li bilan Uludog‘ga chiqdik va hududiy milliy taomlarni tatib ko‘rdik. Istanbulda ikki soatlik kema sayrida qatnashdim, Kapadokiyada esa ikki kunga mashina ijaraga olib vodiylarni aylandim.",
+      "ru": "Да! Несмотря на дождь, мы поднялись по канатной дороге на Улудаг и попробовали местные блюда. В Стамбуле я поплавала на двухчасовом теплоходе, а в Каппадокии арендовала машину на два дня и объехала долины."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Harikaymış! Dönüşten önce ailene hediyelik eşya alabildin mi? Güvenlik için nelere dikkat ettin?",
+      "uz": "Ajoyib ekan! Qaytishdan oldin oilangga suvenirlar ola oldingmi? Xavfsizlik uchun nimalarga e’tibor berding?",
+      "ru": "Здорово! Успела купить сувениры семье перед отъездом? На что ты обращала внимание ради безопасности?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Kapalıçarşı'da gülerek pazarlık ettim ve birkaç güzel hediyelik eşya aldım. Yola çıkmadan önce seyahat sigortası da yaptırdım, acil durum numarası 112'yi ve İstanbul'daki konsolosluk adresini not ettim. Gelecek yaz yine geleceğim!",
+      "uz": "Yopiq bozorda kulishib savdolashdim va bir nechta chiroyli esdalik sovg‘alar oldim. Yo‘lga chiqishdan oldin sayohat sug‘urtasi ham rasmiylashtirdim, 112 favqulodda raqamini va Istanbuldagi konsulxona manzilini yozib oldim. Kelasi yoz yana kelaman!",
+      "ru": "На Гранд-базаре я с улыбкой поторговалась и купила несколько красивых сувениров. Перед поездкой я также оформила страховку, записала экстренный номер 112 и адрес консульства в Стамбуле. Следующим летом снова приеду!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a2_22_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Paromdagi suhbatga ko‘ra Emelning pansion xona narxiga nima kiritilgan («dâhil») edi va u Kapadokiyada vodiylarni aylanish uchun nima qildi?",
+    "textRu": "Что было включено («dâhil») в цену номера Эмель и как она осматривала долины в Каппадокии согласно диалогу на пароме?",
+    "options": [
+      "Narxga kechki ovqat kiritilgan edi; Kapadokiyada gid bilan piyoda yurdi",
+      "Narxga nonushta kiritilgan edi, kechki ovqat esa kiritilmagan edi; Kapadokiyada ikki kunga mashina ijaraga oldi",
+      "Narxga kanat yo‘li va muzey kartasi kiritilgan edi; Kapadokiyada faqat paromga chiqdi",
+      "Narxga hech qanday ovqat kiritilmagan edi; Kapadokiyaga yomg‘ir tufayli bora olmadi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Emel «Oda fiyatına kahvaltı dâhildi ama akşam yemeği hariçti» va «Kapadokya'da ise iki günlüğüne araç kiralayıp vadileri gezdim» deydi.",
+    "explanationRu": "Эмель говорит, что завтрак был включён, а ужин нет («kahvaltı dâhildi ama akşam yemeği hariçti»), и в Каппадокии она арендовала машину на два дня.",
+    "explanations": [
+      "Kechki ovqat narxga kiritilmagan («hariçti») va u gidsiz sayohat qilgan.",
+      "To‘g‘ri! Nonushta «dâhil», kechki ovqat «hariç», Kapadokiyada esa ikki kunga «araç kiraladı».",
+      "Kanat yo‘li Bursada bo‘lgan, muzey kartasini esa o‘zi sotib olgan.",
+      "Nonushta narxga kiritilgan edi va u Kapadokiyaga borgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "A2 Yakuniy Sintez · 7 kun",
+      "badgeRu": "Итоговый синтез A2 · 7 дней",
+      "title": "Mustaqil safarning 4 bosqichi va A2 ko‘nikmalari",
+      "titleRu": "4 этапа самостоятельной поездки и навыки A2",
+      "turkishText": "Plan & Bütçe  →  Konaklama & Ulaşım  →  Gezi & Pazarlık  →  Güvenlik & Deneyim",
+      "pronunciation": "[RO-ta · ko-nak-la-MA · BÜT-çe · u-la-ŞIM · pa-zar-LIK · si-GOR-ta · de-ne-YİM]",
+      "uzExplanation": "A2 darajasi oxirida siz Turkiyada bir hafta mustaqil harakatlana olasiz: safardan oldin marshrut («rota») va sug‘urta («sigorta») tayyorlash, pansionda «giriş/çıkış yapmak», transport va muzey kartasi olish, bozorda «pazarlık etmek» hamda taassurotlarni gapirib berish.",
+      "ruExplanation": "К концу уровня A2 вы способны провести неделю в Турции самостоятельно: составить маршрут («rota») и оформить страховку («sigorta»), заселиться в пансион, купить транспортную и музейную карты, поторговаться на базаре и рассказать о впечатлениях."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "A2 Grammatika Sintezi",
+      "badgeRu": "Синтез грамматики A2",
+      "title": "Zamonlar, bog‘lamalar va ko‘makchilar bir matnda",
+      "titleRu": "Времена, связки времени и послелоги в одном тексте",
+      "turkishText": "Yola çıkmadan önce ...  ·  Yağmura rağmen ...  ·  Kahvaltı dâhildi ama akşam yemeği hariçti  ·  Gelecek yaz yine geleceğim",
+      "pronunciation": "[-dan ÖN-ce / -dan SON-ra / -dı-ğı za-MAN · -a RAA-men / -a gö-RE · idi / imiş]",
+      "uzExplanation": "Sayohat kundaligida barcha A2 qoliplari yonma-yon ishlaydi: tayyorgarlikda «-dan önce» (chiqishdan oldin), to‘siqqa qaramay natijada «-a rağmen» (yomg‘irga qaramasdan), o‘tgan holatda «idi/imiş» («dâhildi», «harikaymış»), kelajak rejada «-acak» («geleceğim»).",
+      "ruExplanation": "В дневнике путешествия сходятся все конструкции A2: «-dan önce» (до выезда), «-a rağmen» (несмотря на), «idi/imiş» (dâhildi, harikaymış) и будущее время «-acak» (geleceğim)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Safar va xavfsizlik lug‘ati",
+      "badgeRu": "Словарь поездки и безопасности",
+      "title": "Mehmonxona, transport, bozor va favqulodda holat",
+      "titleRu": "Отель, транспорт, базар и экстренные ситуации",
+      "turkishText": "giriş yapmak / çıkış yapmak · dâhil / hariç · ulaşım kartı · müze kartı · döviz bürosu · acil durum · konsolosluk · sigorta",
+      "pronunciation": "[gi-RİŞ / çı-KIŞ yap-MAK · DA:-hil / HA:-riç · dö-VİZ bü-ro-SU · A:-cil du-RUM · kon-so-los-LUK]",
+      "uzExplanation": "Mehmonxonaga kirish — «giriş yapmak», chiqish — «çıkış yapmak». Narxga kiritilgani — «dâhil», kiritilmagani — «hariç». Pul maydalash joyi — «döviz bürosu». Favqulodda holat («acil durum») uchun Turkiyada yagona raqam — 112; pasport yo‘qolsa «konsolosluk»ka murojaat qilinadi.",
+      "ruExplanation": "Заселение — «giriş yapmak», выезд — «çıkış yapmak». Включено — «dâhil», не включено — «hariç». Обменник — «döviz bürosu». При ЧС («acil durum») звоните 112, при утере паспорта обращайтесь в «konsolosluk»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Safar iboralari",
+      "badgeRu": "Узбекский ↔ Турецкий · Выражения в пути",
+      "title": "«yerel» vs «yöresel» hamda «giriş / çıkış yapmak»",
+      "titleRu": "«yerel» vs «yöresel» и «giriş / çıkış yapmak»",
+      "turkishText": "yerel halk  |  yöresel yemekler  |  otele giriş yapmak  |  otelden çıkış yapmak",
+      "pronunciation": "[ye-REL = mahalliy · yö-re-SEL = hududiy-milliy · o-te-LE gi-RİŞ · o-tel-DEN çı-KIŞ]",
+      "uzExplanation": "«yerel» — mahalliy («yerel halk» — mahalliy aholi, «yerel kafeler»), «yöresel» esa aynan bir hududga xos an’anaviy taom yoki madaniyat («yöresel yemekler», «yöresel tatlar»). Kelishikka ham e’tibor bering: «otele giriş yapmak» (-a), «otelden çıkış yapmak» (-dan)!",
+      "ruExplanation": "«yerel» — местный («yerel halk»), а «yöresel» — региональный, традиционный для конкретной местности («yöresel yemekler»). Запомните управление: «otele giriş yapmak» (-a), «otelden çıkış yapmak» (-dan).",
+      "wrongUzbekTransfer": "Otelde giriş yaptık ve otele çıkış yaptık. (❌)",
+      "naturalTurkish": "Otele saat ikide giriş yaptık, ertesi gün öğlen on ikide otelden çıkış yaptık."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Sayohat gidi!",
+      "badgeRu": "Ложный друг · Гид, а не руководитель!",
+      "title": "rehber ≠ «rahbar (boshliq)»! (rehber = gid / yo‘lboshlovchi)",
+      "titleRu": "rehber — гид/путеводитель, а НЕ начальник/руководитель!",
+      "turkishText": "turist rehberi  |  sesli rehber  |  telefon rehberi  |  yönetici / lider",
+      "pronunciation": "[reh-BER = gid / yo‘lboshlovchi · yö-ne-ti-Cİ = rahbar/boshqaruvchi]",
+      "uzExplanation": "O‘zbek tilidagi «rahbar» so‘zi bilan juda o‘xshash bo‘lsa-da, turk tilida «rehber» — sayyohlarga yo‘l ko‘rsatuvchi gid («turist rehberi»), muzeydagi ovozli gid («sesli rehber») yoki telefondagi kontaktlar ro‘yxati («telefon rehberi»)! Tashkilot rahbari esa «yönetici», «müdür» yoki «lider» deyiladi.",
+      "ruExplanation": "Несмотря на созвучие с узбекским «rahbar», турецкое «rehber» означает «гид, экскурсовод» («turist rehberi»), «аудиогид» («sesli rehber») или «список контактов» («telefon rehberi»). Руководитель — «yönetici / müdür».",
+      "wrongUzbekTransfer": "Bu büyük şirketin rehberi bugün işçilerle toplantı yapıyor. (❌)",
+      "naturalTurkish": "Müzede sesli rehber kiraladık ama şehirde rehber olmadan kendi başımıza gezdik."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Yo‘l ta’rifi vs narx tarifi!",
+      "badgeRu": "Ложный друг · Объяснение пути vs тариф!",
+      "title": "tarif ≠ mobil/narx tarifi! (tarif = yo‘l ko‘rsatish / retsept; tarife = narx rejasi)",
+      "titleRu": "tarif — описание пути или рецепт, а тариф/прейскурант — «tarife»!",
+      "turkishText": "yol tarifi  |  tarif etmek  |  yemek tarifi  |  ücret tarifesi",
+      "pronunciation": "[ta-RİF = yo‘l tushuntirish / retsept · ta-ri-FE = narx/aloqa tarifi]",
+      "uzExplanation": "O‘zbek tilida «tarif» deganda narx rejasi yoki mobil aloqa tarifi tushuniladi. Turk tilida esa «tarif» — yo‘lni tushuntirish («yol tarifi», «yolu tarif etmek») yoki taom retsepti («yemek tarifi»)! Narx rejasi yoki aloqa tarifi uchun oxirida «-e» bor so‘z ishlatiladi: «tarife» («telefon tarifesi», «ücret tarifesi»).",
+      "ruExplanation": "В турецком «tarif» означает объяснение дороги («yol tarifi», «tarif etmek») или рецепт блюда («yemek tarifi»). А ценовой план или тариф связи — это «tarife» («ücret tarifesi»).",
+      "wrongUzbekTransfer": "Havalimanından yeni bir telefon tarif aldım. (❌)",
+      "naturalTurkish": "Büfedeki amca bize iskeleye giden en kısa yolu güler yüzle tarif etti."
+    }
+  ],
+  "grammarLab": {
+    "title": "Sayohat ot-yasash va kelishik zanjiri: konakla → konaklama → konaklamamız → konaklamamıza",
+    "titleRu": "Цепочка словообразования и падежа: konakla → konaklama → konaklamamız → konaklamamıza",
+    "root": "konakla",
+    "rootMeaningUz": "tunamoq, mehmonxonada qolmoq",
+    "rootMeaningRu": "останавливаться на ночлег, проживать",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-ma",
+        "surfaceForm": "konaklama",
+        "triggerVowel": "a (kalın)",
+        "ruleNoteUz": "Fe’l o‘zagiga qalin «a» unlisidan keyin harakat nomi yasovchi «-ma» qo‘shilib «tunash / turarjoy» otini yasaydi.",
+        "ruleNoteRu": "Отглагольный аффикс «-ma» после твёрдой «a» образует существительное «проживание, размещение».",
+        "meaningUz": "tunash, turarjoy",
+        "meaningRu": "проживание, размещение"
+      },
+      {
+        "suffix": "-mız",
+        "surfaceForm": "konaklamamız",
+        "triggerVowel": "a (kalın, düz)",
+        "ruleNoteUz": "Unli bilan tugagan otga 1-shaxs ko‘plik egalik qo‘shimchasi qalin «a» ga mos «-mız» bo‘lib ulanadi.",
+        "ruleNoteRu": "К основе на гласную «a» присоединяется притяжательный аффикс 1-го лица мн. ч. «-mız».",
+        "meaningUz": "bizning turarjoyimiz",
+        "meaningRu": "наше проживание"
+      },
+      {
+        "suffix": "-a",
+        "surfaceForm": "konaklamamıza",
+        "triggerVowel": "ı (kalın)",
+        "ruleNoteUz": "«dâhil» so‘zi jo‘nalish kelishigini (-a/-e) boshqaradi: «Konaklamamıza kahvaltı dâhil».",
+        "ruleNoteRu": "Слово «dâhil» управляет дательным падежом (-a/-e): «Konaklamamıza kahvaltı dâhil».",
+        "meaningUz": "turarjoyimizga (kiritilgan)",
+        "meaningRu": "в наше проживание (включено)"
+      }
+    ],
+    "challengePromptUz": "«O‘tgan yilgi tajribamizga ko‘ra muzey kartasi olish juda foydali» gapida «deneyim» so‘zining to‘g‘ri shakli qaysi?",
+    "challengePromptRu": "Какая форма слова «deneyim» верна во фразе «Согласно нашему прошлогоднему опыту, покупать музейную карту очень выгодно»?",
+    "challengeStem": "Geçen yılki ___ göre müze kartı almak çok ekonomik. (deneyim + bizim + -a)",
+    "challengeOptions": [
+      "deneyimımıza",
+      "deneyimimize",
+      "deneyimimizda",
+      "deneyimimizden"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«deneyim» so‘zining oxirgi unlisi ingichka «i» → egalik «-imiz», «göre» ko‘makchisi esa jo‘nalish kelishigi «-e» ni talab qiladi: «deneyimimize göre».",
+    "explanationRu": "Последняя гласная в «deneyim» мягкая «i» → «-imiz», а послелог «göre» требует дательного падежа «-e»: «deneyimimize göre»."
+  },
+  "speaking": {
+    "scenario": "Pansion qabulxonasida joylashish (giriş yapmak), nonushta shartini so‘rash va pristan yo‘lini aniqlash",
+    "scenarioRu": "Заселение в пансион (giriş yapmak), уточнение завтрака и вопроса о дороге к пристани",
+    "targetPhrase": "Merhaba, rezervasyonum için giriş yapmak istiyorum. Oda fiyatına kahvaltı dâhil mi? Bir de iskeleye giden yolu tarif edebilir misiniz?",
+    "pronunciationGuide": "[MER-ha-ba · re-zer-vas-yo-NUM İ-çin gi-RİŞ yap-MAK is-Tİ-yo-rum · o-DA fi-ya-tı-NA kah-val-TI DA:-hil mi · is-ke-le-YE gi-DEN yo-LU ta-RİF e-de-bi-LİR mi-si-niz]",
+    "meaningUz": "Salom, bronim bo‘yicha joylashmoqchiman. Xona narxiga nonushta kiritilganmi? Yana pristanga boradigan yo‘lni tushuntirib bera olasizmi?",
+    "meaningRu": "Здравствуйте, я хочу заселиться по своей брони. Завтрак включён в стоимость номера? И не могли бы вы объяснить дорогу к пристани?",
+    "roleplayPromptTr": "Pansiyonumuza hoş geldiniz! Giriş işlemlerinizi hemen yapalım. Konaklamanız veya şehirdeki rotanız hakkında sormak istediğiniz bir şey var mı?",
+    "roleplayPromptUz": "Pansionimizga xush kelibsiz! Joylashish rasmiylashtiruvingizni darhol bajaramiz. Tunashingiz yoki shahardagi marshrutingiz haqida so‘ramoqchi bo‘lgan narsangiz bormi?",
+    "roleplayPromptRu": "Добро пожаловать в наш пансион! Сейчас оформим заселение. Есть ли вопросы по проживанию или вашему маршруту по городу?",
+    "modelReplies": [
+      "Hoş bulduk! Son gün en geç saat kaçta çıkış yapmamız gerekiyor? Bir de yakında güvenilir bir döviz bürosu ve ulaşım kartı makinesi var mı?",
+      "Teşekkür ederim! Akşam Boğaz'da tekne turuna katılmak istiyorum; iskeleye yürüyerek kaç dakikada gidebilirim ve giriş ücreti ne kadar?"
+    ],
+    "tipsUz": [
+      "Mehmonxonaga kirishda «giriş yapmak», oxirgi kuni xonani topshirishda «çıkış yapmak» iboralarini aniq qo‘llang.",
+      "Tur yoki mehmonxona narxini so‘raganda doim «... dâhil mi, yoksa hariç mi?» deb aniqlab olish ortiqcha «masraf»ning oldini oladi."
+    ],
+    "tipsRu": [
+      "Чётко различайте «giriş yapmak» (заселиться) и «çıkış yapmak» (выехать из отеля).",
+      "Всегда уточняйте «... dâhil mi, yoksa hariç mi?» — это убережёт ваш бюджет («bütçe») от неожиданных трат («masraf»)."
+    ]
+  },
+  "reading": {
+    "title": "Turkiyada bir haftalik mustaqil safar kundaligi",
+    "titleRu": "Дневник самостоятельного недельного путешествия по Турции",
+    "passageTr": "Geçen ay Türkiye'de tek başıma bir haftalık harika bir gezi yaptım. Yola çıkmadan önce öğrenci bütçeme göre ayrıntılı bir rota hazırladım, tüm konaklama rezervasyonlarımı tamamladım ve kapsamlı bir seyahat sigortası yaptırdım. Ayrıca herhangi bir acil durum için 112 numarasını ve İstanbul'daki konsolosluk adresini telefonuma kaydettim. İlk üç gün İstanbul'da kaldım. Havalimanında sadece az miktarda para bozdurdum, kalanını şehir merkezindeki döviz bürosunda değiştirdim. İlk sabah makineden bir ulaşım kartı aldım ve birçok müzeyi gezmek için gişeden bir müze kartı edindim; böylece giriş ücreti için fazla masraf etmedim. Rehber olmadan kendi başıma gezdim ama büyük müzelerde sesli rehber kiraladım. Telefonumdaki harita sayesinde hiçbir sokakta kaybolmadım, arada yerel halktan yön sorduğum zaman herkes yolu güler yüzle tarif etti. Üçüncü gün öğleden sonra Boğaz'da iki saatlik tekne turuna katıldım ve dönüşten önce Kapalıçarşı'da gülerek pazarlık edip ailem için küçük hediyelik eşyalar aldım. Dördüncü gün Bursa'ya geçtim; yağmura rağmen teleferikle Uludağ'a çıktım ve yöresel yemekler tattım. Son üç günü ise Kapadokya'da teraslı bir aile pansiyonunda geçirdim. Otele öğleden sonra giriş yaptım; oda fiyatına sabah kahvaltısı dâhildi ama balon turu hariçti. Vadileri rahatça görmek için iki günlüğüne araç kiraladım ve bol bol hatıra fotoğrafı çektim. Son gün öğlen on ikide çıkış yaparken defterime bütün masraflarımı yazdım. Bu bir hafta bana unutulmaz bir deneyim ve büyük bir özgüven kazandırdı; gelecek yıl yeniden geleceğim!",
+    "question": {
+      "id": "q_tr_a2_22_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Sayohat kundaligiga ko‘ra muallif yo‘lga chiqishdan oldin xavfsizlik va rejalashtirish uchun nimalarni amalga oshirgan?",
+      "textRu": "Что автор сделал до выезда ради планирования и безопасности согласно дневнику путешествия?",
+      "options": [
+        "Hech qanday reja tuzmasdan chipta olgan va barcha pulini aeroportda almashtirgan",
+        "Byudjetiga ko‘ra marshrut tuzgan, turarjoy bronlarini tugatgan, sayohat sug‘urtasi rasmiylashtirgan hamda 112 va konsulxona manzilini saqlab qo‘ygan",
+        "Uchta shahar uchun shaxsiy gid yollagan va oldindan avtomobil sotib olgan",
+        "Faqat Istanbul mehmonxonasini bron qilgan va telefoniga xarita yuklamagan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «Yola çıkmadan önce öğrenci bütçeme göre ayrıntılı bir rota hazırladım, tüm konaklama rezervasyonlarımı tamamladım ve kapsamlı bir seyahat sigortası yaptırdım. Ayrıca ... 112 numarasını ve İstanbul'daki konsolosluk adresini telefonuma kaydettim» deyilgan.",
+      "explanationRu": "Перед выездом автор составил маршрут по бюджету, забронировал жильё, оформил страховку и сохранил номер 112 и адрес консульства.",
+      "explanations": [
+        "Muallif batafsil reja tuzgan va aeroportda faqat oz miqdorda pul almashtirgan.",
+        "To‘g‘ri! Barcha tayyorgarlik bosqichlari matn boshida aniq keltirilgan.",
+        "U gidsiz mustaqil sayohat qilgan va avtomobilni faqat Kapadokiyada ikki kunga ijaraga olgan.",
+        "U uchala shahar uchun turarjoylarni oldindan bron qilgan va telefonida xarita bo‘lgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a2_22_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Muallif Istanbulda kirish to‘lovlariga ortiqcha xarajat qilmaslik uchun nima sotib olgan va Yopiq bozorda nima qilgan?",
+        "textRu": "Что автор купил в Стамбуле, чтобы сэкономить на входных билетах, и что сделал на Гранд-базаре?",
+        "options": [
+          "Muzey kartasi sotib olgan; Yopiq bozorda kulishib savdolashib oilasi uchun esdalik sovg‘alar olgan",
+          "Faqat kema sayri chiptasini olgan; Yopiq bozorga kirishga ulgurmagan",
+          "Shaxsiy gid xizmatini sotib olgan; Yopiq bozorda valyuta almashtirgan",
+          "Avtomobil ijaraga olgan; Yopiq bozorda hududiy taomlar pishirgan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnda «gişeden bir müze kartı edindim; böylece giriş ücreti için fazla masraf etmedim» va «Kapalıçarşı'da gülerek pazarlık edip ailem için küçük hediyelik eşyalar aldım» deyilgan.",
+        "explanationRu": "Автор купил музейную карту в кассе, а на Гранд-базаре с улыбкой поторговался и купил сувениры для семьи.",
+        "explanations": [
+          "To‘g‘ri! «müze kartı» kirish to‘lovini tejagan, «Kapalıçarşı'da» esa «pazarlık edip» suvenirlar olgan.",
+          "Muallif ham kema sayriga chiqqan, ham Yopiq bozordan sovg‘alar olgan.",
+          "U shaxsiy gid yollamagan, valyutani esa shahardagi «döviz bürosu»da almashtirgan.",
+          "Avtomobilni Istanbulda emas, Kapadokiyada ijaraga olgan."
+        ]
+      },
+      {
+        "id": "q_tr_a2_22_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Kapadokiyadagi pansion va safar yakuni haqida qaysi ma’lumot matnga to‘liq mos keladi?",
+        "textRu": "Какая информация о пансионе в Каппадокии и завершении поездки полностью соответствует тексту?",
+        "options": [
+          "Xona narxiga ham nonushta, ham havo shari sayri kiritilgan edi; soat o‘nda chiqib ketgan",
+          "Xona narxiga nonushta kiritilgan, lekin havo shari sayri kiritilmagan edi; oxirgi kuni tushki soat 12 da chiqish rasmiylashtirgan",
+          "Pansionda hech qanday ovqat berilmagan; muallif endi qaytib kelmaslikka qaror qilgan",
+          "Muallif Kapadokiyada kanat yo‘liga chiqqan va konsulxonaga murojaat qilgan"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «oda fiyatına sabah kahvaltısı dâhildi ama balon turu hariçti» va «Son gün öğlen on ikide çıkış yaparken defterime bütün masraflarımı yazdım» deyilgan.",
+        "explanationRu": "В стоимость номера входил завтрак, но не входил полёт на шаре; выезд был в двенадцать часов дня.",
+        "explanations": [
+          "Havo shari sayri narxga kiritilmagan («balon turu hariçti»), chiqish esa soat 12 da bo‘lgan.",
+          "To‘g‘ri! Nonushta «dâhil», balon turi «hariç», chiqish soat 12 da («öğlen on ikide çıkış yaparken»).",
+          "Nonushta berilgan va muallif kelasi yil yana kelishini aytgan («gelecek yıl yeniden geleceğim!»).",
+          "Kanat yo‘li Bursada bo‘lgan, konsulxonaga esa faqat ehtiyot shart manzilini saqlab qo‘ygan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a2_22_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "easy",
+      "text": "So‘zlarni to‘g‘ri turkcha tartibda joylashtiring («Sayohatga chiqishdan oldin barcha turarjoy bronlarini tugatdik»):",
+      "textRu": "Расставьте слова в правильном порядке («До отправления в поездку мы завершили все бронирования проживания»):",
+      "orderedTokens": [
+        "Geziye",
+        "çıkmadan",
+        "önce",
+        "tüm",
+        "konaklama",
+        "rezervasyonlarını",
+        "tamamladık"
+      ],
+      "acceptedAnswers": [
+        "Geziye çıkmadan önce tüm konaklama rezervasyonlarını tamamladık",
+        "Geziye çıkmadan önce tüm konaklama rezervasyonlarını tamamladık."
+      ],
+      "explanation": "Payt bo‘lagi boshida («Geziye çıkmadan önce»), so‘ngra to‘ldiruvchi («tüm konaklama rezervasyonlarını») va kesim eng oxirida («tamamladık») keladi.",
+      "explanationRu": "Временной оборот «Geziye çıkmadan önce» стоит в начале, затем дополнение «tüm konaklama rezervasyonlarını» и сказуемое «tamamladık» в конце.",
+      "wrongFeedback": "«Geziye çıkmadan önce» birikmasi gap boshida, «tamamladık» fe’li esa eng oxirida turadi.",
+      "wrongFeedbackRu": "Оборот «Geziye çıkmadan önce» ставится в начале, а глагол «tamamladık» — в самом конце."
+    },
+    "freePrompt": {
+      "id": "q_tr_a2_22_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 50,
+      "text": "A2 yakuniy yozma topshirig‘i: Turkiyada bir haftalik mustaqil safaringiz (yoki rejangiz) haqida kamida 50 so‘zlik turkcha safar kundaligi yozing. Kamida 6 ta dars so‘zini (rota, konaklama, pansiyon, giriş/çıkış yapmak, dâhil/hariç, bütçe, masraf, ulaşım kartı, müze kartı, tekne turu, teleferik, hediyelik eşya, pazarlık etmek, sigorta, acil durum, deneyim) hamda «-dan önce / -a rağmen / -acak» tuzilmalarini qo‘llang.",
+      "textRu": "Итоговое письмо A2: напишите мини-дневник о самостоятельном недельном путешествии по Турции (не короче 50 слов). Используйте минимум 6 слов урока и конструкции «-dan önce / -a rağmen / -acak».",
+      "contextSnippet": "Yordamchi qoliplar: Yola çıkmadan önce ... | İlk gün ulaşım kartı ve müze kartı ... | Oda fiyatına kahvaltı dâhildi ama ... | Yağmura rağmen ... | Gelecek yıl tekrar ...",
+      "sampleResponse": "Geçen baharda Türkiye'de bir haftalık çok güzel bir gezi yaptım. Yola çıkmadan önce bütçeme göre rotamı planladım, küçük bir pansiyonda konaklama rezervasyonu yaptım ve seyahat sigortası da yaptırdım. İlk gün şehirdeki döviz bürosunda para değiştirdim, ardından bir ulaşım kartı ve müze kartı aldım. Pansiyona saat ikide giriş yaptım; fiyata kahvaltı dâhildi ama akşam yemeği hariçti. Yağmura rağmen Boğaz'da tekne turuna çıktım ve Bursa'da teleferiğe bindim. Dönüşten önce çarşıda pazarlık edip aileme hediyelik eşyalar aldım. Bu unutulmaz deneyimden sonra gelecek yaz tekrar Türkiye'ye gideceğim!",
+      "rubricCriteria": [
+        {
+          "id": "a2_22_w_c1",
+          "labelUz": "Kamida 50 ta turkcha so‘z hamda safar lug‘atidan kamida 6 ta atama to‘g‘ri va kontekstga mos ishlatilgan",
+          "labelRu": "Минимум 50 турецких слов и не менее 6 терминов из лексики путешествий урока"
+        },
+        {
+          "id": "a2_22_w_c2",
+          "labelUz": "A2 grammatikasi sintez qilingan: -dan önce/-dan sonra, -a rağmen/-a göre, idi/imiş va -acak/-dı zamonlari",
+          "labelRu": "Синтезирована грамматика A2: -dan önce/-dan sonra, -a rağmen/-a göre, idi/imiş и времена -dı/-acak"
+        },
+        {
+          "id": "a2_22_w_c3",
+          "labelUz": "Matn mantiqiy ketma-ketlikda (tayyorgarlik → safar → yakuniy taassurot/reja) tuzilgan",
+          "labelRu": "Текст логично выстроен (подготовка → поездка → итог и планы)"
+        }
+      ],
+      "explanation": "Namunaviy kundalik 83 so‘zdan iborat bo‘lib, barcha A2 tayanch grammatikasi va dars lug‘atini (bütçe, rota, pansiyon, konaklama, sigorta, döviz bürosu, ulaşım kartı, müze kartı, giriş yapmak, dâhil, hariç, tekne turu, teleferik, pazarlık etmek, hediyelik eşya, deneyim) izchil jamlaydi.",
+      "explanationRu": "Образец состоит из 83 слов и объединяет ключевую грамматику A2 и словарь урока в связном рассказе."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a2_22_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Muzeyda gidsiz aylandik, keyin esa do‘konchidan pristan yo‘lini tushuntirib berishini so‘radik» gapida «rehber» (gid) va «tarif etmek» (yo‘l tushuntirmoq) so‘zlarida xato qildi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Студент ошибся со словами «rehber» и «tarif etmek» во фразе «Мы гуляли по музею без гида, а потом попросили продавца объяснить дорогу к пристани». Выберите верный вариант:",
+      "sentenceWithError": "Müzede müdürsüz gezdik, sonra da büfedeki amcadan iskele yolunun tarifesini istedik.",
+      "options": [
+        "Müzede rehbersiz gezdik, sonra da büfedeki amcadan iskeleye giden yolu tarif etmesini istedik.",
+        "Müzede yöneticisiz gezdik, sonra da büfedeki amcadan iskele yolunun sigortasını istedik.",
+        "Müzede turistsiz gezdik, sonra da büfedeki amcadan iskele yolunun bütçesini tarif ettik.",
+        "Müzede konsolosluksuz gezdik, sonra da büfedeki amcadan iskele yönünün pazarlığını istedik."
+      ],
+      "correctIndex": 0,
+      "explanation": "Sayohat gidi = «rehber» (müdür/yönetici emas!), yo‘lni tushuntirmoq = «yolu tarif etmek» («tarife» esa narx/aloqa tarifi degani!).",
+      "explanationRu": "Гид — «rehber» (не «müdür»), а объяснять дорогу — «yolu tarif etmek» («tarife» означает ценовой тариф).",
+      "explanations": [
+        "To‘g‘ri! «rehbersiz» (gidsiz) va «yolu tarif etmesini» (yo‘lni tushuntirib berishini) to‘liq to‘g‘ri.",
+        "«yönetici» — rahbar/menejer (gid emas), «sigorta» esa sug‘urta degani.",
+        "«turistsiz» — sayyohlarsiz, «bütçesini tarif ettik» esa mantiqsiz.",
+        "«konsolosluk» — konsulxona, «pazarlık» esa savdolashish degani."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a2_22_001",
+      "lemma": "turist",
+      "pos": "isim",
+      "uz": "sayyoh, turist",
+      "ru": "турист",
+      "exampleTr": "İlkbaharda Sultanahmet Meydanı dünyanın dört bir yanından gelen turistlerle doluyor.",
+      "exampleUz": "Bahorda Sultonahmad maydoni dunyoning turli burchaklaridan kelgan sayyohlar bilan to‘ladi.",
+      "exampleRu": "Весной площадь Султанахмет наполняется туристами со всего мира.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_002",
+      "lemma": "rehber",
+      "pos": "isim",
+      "uz": "gid, yo‘lboshlovchi",
+      "ru": "гид, экскурсовод, путеводитель",
+      "exampleTr": "Rehber olmadan kendi başımıza gezdik ama müzede sesli rehber kiraladık.",
+      "exampleUz": "Gidsiz o‘zimiz mustaqil aylandik, lekin muzeyda ovozli gid ijaraga oldik.",
+      "exampleRu": "Мы гуляли самостоятельно без гида, но в музее взяли напрокат аудиогид.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_003",
+      "lemma": "harita",
+      "pos": "isim",
+      "uz": "xarita",
+      "ru": "карта (географическая)",
+      "exampleTr": "Telefonumdaki çevrimdışı harita sayesinde hiçbir sokakta kaybolmadım.",
+      "exampleUz": "Telefonimdagi oflayn xarita sharofati bilan birorta ham ko‘chada adashmadim.",
+      "exampleRu": "Благодаря офлайн-карте на телефоне я не заблудился ни на одной улице.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_004",
+      "lemma": "rota",
+      "pos": "isim",
+      "uz": "yo‘nalish, sayohat marshruti",
+      "ru": "маршрут, курс",
+      "exampleTr": "Bir haftalık rotamız İstanbul, Eskişehir, Kapadokya ve Ankara'yı kapsıyor.",
+      "exampleUz": "Bir haftalik marshrutimiz Istanbul, Eskishehir, Kapadokiya va Anqarani o‘z ichiga oladi.",
+      "exampleRu": "Наш недельный маршрут охватывает Стамбул, Эскишехир, Каппадокию и Анкару.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_005",
+      "lemma": "konaklama",
+      "pos": "isim",
+      "uz": "tunash, joylashish (mehmonxonada qolish)",
+      "ru": "проживание, размещение",
+      "exampleTr": "Geziye çıkmadan bir ay önce tüm konaklama rezervasyonlarımı tamamladım.",
+      "exampleUz": "Sayohatga chiqishdan bir oy oldin barcha turarjoy bronlarimni tugalladim.",
+      "exampleRu": "За месяц до поездки я завершил все бронирования жилья.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_006",
+      "lemma": "pansiyon",
+      "pos": "isim",
+      "uz": "pansion, kichik oilaviy mehmonxona",
+      "ru": "пансион, небольшой семейный отель",
+      "exampleTr": "Kapadokya'da teraslı ve samimi bir aile pansiyonunda üç gece kaldık.",
+      "exampleUz": "Kapadokiyada ayvonli va shinam oilaviy pansionda uch kecha qoldik.",
+      "exampleRu": "В Каппадокии мы провели три ночи в уютном семейном пансионе с террасой.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_007",
+      "lemma": "çıkış yapmak",
+      "pos": "fiil",
+      "uz": "mehmonxonadan chiqish rasmiylashtirmoq (check-out)",
+      "ru": "выезжать из отеля (чекаут)",
+      "exampleTr": "Otelden en geç öğlen saat on ikide çıkış yapmamız gerekiyor.",
+      "exampleUz": "Mehmonxonadan kechi bilan tushki soat o‘n ikkida chiqishimiz kerak.",
+      "exampleRu": "Нам нужно выехать из отеля самое позднее в двенадцать часов дня.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_008",
+      "lemma": "giriş yapmak",
+      "pos": "fiil",
+      "uz": "mehmonxonaga joylashmoq (check-in)",
+      "ru": "заселяться в отель (чекин)",
+      "exampleTr": "Uçağımız gece geç indiği için otele saat birde giriş yapabildik.",
+      "exampleUz": "Samolyotimiz kechasi kech qo‘ngani uchun mehmonxonaga soat birda joylasha oldik.",
+      "exampleRu": "Поскольку наш самолёт приземлился поздно ночью, мы смогли заселиться в отель только в час ночи.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_009",
+      "lemma": "dâhil",
+      "pos": "sıfat",
+      "uz": "kiritilgan, ichiga olgan",
+      "ru": "включено, включая",
+      "exampleTr": "Oda fiyatına açık büfe sabah kahvaltısı da dâhil mi?",
+      "exampleUz": "Xona narxiga ochiq bufet nonushta ham kiritilganmi?",
+      "exampleRu": "Завтрак «шведский стол» также включён в стоимость номера?",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_010",
+      "lemma": "hariç",
+      "pos": "sıfat",
+      "uz": "tashqari, kiritilmagan",
+      "ru": "кроме, за исключением, не включая",
+      "exampleTr": "Tur ücretine ulaşım dâhil ama öğle yemeği ve müze girişleri hariç.",
+      "exampleUz": "Tur narxiga transport kiritilgan, lekin tushlik va muzey kirish to‘lovlari kiritilmagan.",
+      "exampleRu": "В стоимость тура включён транспорт, но обед и билеты в музеи не входят.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_011",
+      "lemma": "bütçe",
+      "pos": "isim",
+      "uz": "byudjet, safar mablag‘i",
+      "ru": "бюджет",
+      "exampleTr": "Öğrenci bütçesiyle bir haftada üç farklı şehri rahatça gezdik.",
+      "exampleUz": "Talaba byudjeti bilan bir haftada uchta turli shaharni bemalol aylandik.",
+      "exampleRu": "Со студенческим бюджетом мы за неделю спокойно объехали три разных города.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_012",
+      "lemma": "masraf",
+      "pos": "isim",
+      "uz": "xarajat, chiqim",
+      "ru": "расход, трата, издержка",
+      "exampleTr": "Her akşam defterime günlük yemek ve ulaşım masraflarımı not ettim.",
+      "exampleUz": "Har kech daftarimga kunlik ovqat va transport xarajatlarimni yozib bordim.",
+      "exampleRu": "Каждый вечер я записывал в блокнот свои дневные расходы на еду и транспорт.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_013",
+      "lemma": "döviz bürosu",
+      "pos": "tamlama",
+      "uz": "valyuta ayirboshlash shoxobchasi",
+      "ru": "пункт обмена валют",
+      "exampleTr": "Havalimanında az miktarda para bozdurdum, kalanını şehirdeki döviz bürosunda değiştirdim.",
+      "exampleUz": "Aeroportda oz miqdorda pul almashtirdim, qolganini shahardagi valyuta shoxobchasida maydaladim.",
+      "exampleRu": "В аэропорту я обменял небольшую сумму, а остальное поменял в обменнике в городе.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_014",
+      "lemma": "ulaşım",
+      "pos": "isim",
+      "uz": "transport, qatnov",
+      "ru": "транспорт, сообщение",
+      "exampleTr": "İstanbul'da metro ve vapur sayesinde şehir içi ulaşım oldukça pratik.",
+      "exampleUz": "Istanbulda metro va parom tufayli shahar ichi transporti ancha qulay.",
+      "exampleRu": "Благодаря метро и паромам городской транспорт в Стамбуле весьма удобен.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_015",
+      "lemma": "ulaşım kartı",
+      "pos": "tamlama",
+      "uz": "transport kartasi",
+      "ru": "транспортная карта, проездной",
+      "exampleTr": "İlk gün makineden bir ulaşım kartı aldım ve içine yeterli bakiye yükledim.",
+      "exampleUz": "Birinchi kuni avtomatdan transport kartasi oldim va ichiga yetarli mablag‘ tashladim.",
+      "exampleRu": "В первый день я купил в автомате транспортную карту и пополнил на ней достаточный баланс.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_016",
+      "lemma": "araç kiralamak",
+      "pos": "fiil",
+      "uz": "avtomobil ijaraga olmoq",
+      "ru": "арендовать автомобиль",
+      "exampleTr": "Antalya çevresindeki koyları görmek için iki günlüğüne araç kiraladık.",
+      "exampleUz": "Antaliya atrofidagi ko‘rfazlarni ko‘rish uchun ikki kunga mashina ijaraga oldik.",
+      "exampleRu": "Чтобы посмотреть бухты вокруг Антальи, мы арендовали машину на два дня.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_017",
+      "lemma": "yön",
+      "pos": "isim",
+      "uz": "yo‘nalish, taraf",
+      "ru": "направление, сторона",
+      "exampleTr": "Pardon, Eminönü iskelesine gitmek için hangi yöne yürümeliyim?",
+      "exampleUz": "Kechirasiz, Emino‘nu pristaniga borish uchun qaysi tomonga yurishim kerak?",
+      "exampleRu": "Простите, в какую сторону мне идти, чтобы дойти до пристани Эминёню?",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_018",
+      "lemma": "tarif etmek",
+      "pos": "fiil",
+      "uz": "yo‘lni tushuntirmoq, ta’riflab bermoq",
+      "ru": "объяснять дорогу, описывать",
+      "exampleTr": "Büfedeki yaşlı amca bize otele giden en kısa yolu güler yüzle tarif etti.",
+      "exampleUz": "Do‘konchadagi keksa amaki bizga mehmonxonaga eltuvchi eng qisqa yo‘lni ochiq chehra bilan tushuntirib berdi.",
+      "exampleRu": "Пожилой дядя в киоске приветливо объяснил нам самый короткий путь к отелю.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_019",
+      "lemma": "müze kartı",
+      "pos": "tamlama",
+      "uz": "muzey kartasi",
+      "ru": "музейная карта",
+      "exampleTr": "Çok sayıda müze gezeceğimiz için gişeden hemen bir müze kartı aldık.",
+      "exampleUz": "Ko‘plab muzeylarga kiradiganimiz uchun kassadan darhol muzey kartasi sotib oldik.",
+      "exampleRu": "Поскольку мы собирались посетить много музеев, мы сразу купили в кассе музейную карту.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_020",
+      "lemma": "giriş ücreti",
+      "pos": "tamlama",
+      "uz": "kirish to‘lovi",
+      "ru": "плата за вход, стоимость входного билета",
+      "exampleTr": "Bu sergide öğrenciler için giriş ücreti yarı yarıya indirimli.",
+      "exampleUz": "Bu ko‘rgazmada talabalar uchun kirish to‘loviga ellik foiz chegirma bor.",
+      "exampleRu": "На этой выставке для студентов действует скидка пятьдесят процентов на вход.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_021",
+      "lemma": "tekne turu",
+      "pos": "tamlama",
+      "uz": "kema/qayiq sayri",
+      "ru": "морская прогулка на катере/теплоходе",
+      "exampleTr": "Beşinci gün öğleden sonra Boğaz'da iki saatlik bir tekne turuna katıldık.",
+      "exampleUz": "Beshinchi kuni tushdan keyin Bo‘g‘ozda ikki soatlik kema sayrida qatnashdik.",
+      "exampleRu": "На пятый день после обеда мы отправились на двухчасовую прогулку на теплоходе по Босфору.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_022",
+      "lemma": "teleferik",
+      "pos": "isim",
+      "uz": "kanat yo‘li",
+      "ru": "канатная дорога, фуникулёр",
+      "exampleTr": "Bursa'da teleferikle Uludağ'a çıkıp temiz dağ havası aldık.",
+      "exampleUz": "Bursada kanat yo‘li bilan Uludog‘ga chiqib, toza tog‘ havosidan nafas oldik.",
+      "exampleRu": "В Бурсе мы поднялись по канатной дороге на Улудаг и подышали чистым горным воздухом.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_023",
+      "lemma": "hediyelik eşya",
+      "pos": "tamlama",
+      "uz": "esdalik sovg‘a, suvenir",
+      "ru": "сувениры, подарочные товары",
+      "exampleTr": "Dönüşten önceki gün ailem için Kapalıçarşı'dan küçük hediyelik eşyalar aldım.",
+      "exampleUz": "Qaytishdan bir kun oldin oilam uchun Yopiq bozordan kichik suvenirlar sotib oldim.",
+      "exampleRu": "За день до отъезда я купил на Гранд-базаре небольшие сувениры для семьи.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_024",
+      "lemma": "pazarlık etmek",
+      "pos": "fiil",
+      "uz": "savdolashmoq",
+      "ru": "торговаться",
+      "exampleTr": "Çarşıda el yapımı bir seramik kâse alırken satıcıyla gülerek pazarlık ettik.",
+      "exampleUz": "Bozorda qo‘lda yasalgan sopol kosa olayotib, sotuvchi bilan kulishib savdolashdik.",
+      "exampleRu": "Покупая на базаре керамическую пиалу ручной работы, мы с улыбкой поторговались с продавцом.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_025",
+      "lemma": "hatıra",
+      "pos": "isim",
+      "uz": "xotira, esdalik",
+      "ru": "память, сувенир на память",
+      "exampleTr": "Kız Kulesi karşısında hep birlikte güzel bir hatıra fotoğrafı çektirdik.",
+      "exampleUz": "Qiz qal’asi qarshisida hammamiz birgalikda chiroyli esdalik suratga tushdik.",
+      "exampleRu": "Напротив Девичьей башни мы все вместе сделали красивое фото на память.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_026",
+      "lemma": "yerel",
+      "pos": "sıfat",
+      "uz": "mahalliy",
+      "ru": "местный, локальный",
+      "exampleTr": "Her şehirde mutlaka yerel halkın tercih ettiği küçük kafeleri deniyorum.",
+      "exampleUz": "Har bir shaharda albatta mahalliy aholi yoqtiradigan kichik qahvaxonalarga kirib ko‘raman.",
+      "exampleRu": "В каждом городе я обязательно захожу в небольшие кафе, которые выбирают местные жители.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_027",
+      "lemma": "yöresel",
+      "pos": "sıfat",
+      "uz": "hududiy, milliy-mahalliy (taom, an’ana)",
+      "ru": "региональный, традиционный для местности",
+      "exampleTr": "Gaziantep'te ve Bursa'da birbirinden lezzetli yöresel yemekler tattık.",
+      "exampleUz": "Gaziantep va Bursada bir-biridan mazali hududiy milliy taomlarni tatib ko‘rdik.",
+      "exampleRu": "В Газиантепе и Бурсе мы попробовали вкуснейшие региональные блюда.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_028",
+      "lemma": "acil",
+      "pos": "sıfat",
+      "uz": "shoshilinch, favqulodda",
+      "ru": "срочный, экстренный",
+      "exampleTr": "Yolculuk sırasında acil bir ihtiyaç olursa otel resepsiyonu yirmi dört saat açık.",
+      "exampleUz": "Sayohat davomida shoshilinch ehtiyoj tug‘ilsa, mehmonxona qabulxonasi yigirma to‘rt soat ochiq.",
+      "exampleRu": "Если во время поездки возникнет срочная необходимость, ресепшен отеля открыт круглосуточно.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_029",
+      "lemma": "acil durum",
+      "pos": "tamlama",
+      "uz": "favqulodda vaziyat",
+      "ru": "чрезвычайная ситуация, экстренный случай",
+      "exampleTr": "Türkiye'de herhangi bir acil durum için 112 numaralı hattı arayabilirsiniz.",
+      "exampleUz": "Turkiyada har qanday favqulodda vaziyat uchun 112 raqamiga qo‘ng‘iroq qilishingiz mumkin.",
+      "exampleRu": "В Турции при любой экстренной ситуации вы можете позвонить по номеру 112.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_030",
+      "lemma": "konsolosluk",
+      "pos": "isim",
+      "uz": "konsulxona",
+      "ru": "консульство",
+      "exampleTr": "Pasaportunu kaybeden yolcu yeni belge almak için İstanbul'daki konsolosluğa gitti.",
+      "exampleUz": "Pasportini yo‘qotgan yo‘lovchi yangi hujjat olish uchun Istanbuldagi konsulxonaga bordi.",
+      "exampleRu": "Пассажир, потерявший паспорт, обратился в консульство в Стамбуле для получения нового документа.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_031",
+      "lemma": "sigorta",
+      "pos": "isim",
+      "uz": "sug‘urta",
+      "ru": "страховка, страхование",
+      "exampleTr": "Yurt dışına çıkmadan önce kapsamlı bir seyahat sağlık sigortası yaptırdım.",
+      "exampleUz": "Chet elga chiqishdan oldin keng qamrovli sayohat tibbiy sug‘urtasi rasmiylashtirdim.",
+      "exampleRu": "Перед поездкой за границу я оформил полную туристическую медицинскую страховку.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_22_032",
+      "lemma": "deneyim",
+      "pos": "isim",
+      "uz": "tajriba, boshdan kechirgan taassurot",
+      "ru": "опыт, переживание",
+      "exampleTr": "Türkiye'de tek başıma geçirdiğim bu bir hafta bana büyük bir özgüven ve deneyim kazandırdı.",
+      "exampleUz": "Turkiyada mustaqil o‘tkazgan bu bir haftam menga katta ishonch va tajriba bag‘ishladi.",
+      "exampleRu": "Эта неделя, проведённая самостоятельно в Турции, подарила мне огромную уверенность и ценный опыт.",
+      "topic": "Turkiyada bir haftalik mustaqil safar",
+      "cefrLevel": "A2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a2_22_1",
+      "front": "Rehber",
+      "ipa": "[reh-BER]",
+      "partOfSpeech": "isim",
+      "backUz": "Gid, yo‘lboshlovchi («rahbar/boshliq» emas!)",
+      "backRu": "Гид, экскурсовод, путеводитель (не начальник!)",
+      "example": "Müzede sesli rehber kiraladık, şehirde ise haritayla gezdik.",
+      "exampleUz": "Muzeyda ovozli gid ijaraga oldik, shaharda esa xarita bilan aylandik.",
+      "exampleRu": "В музее мы взяли аудиогид, а по городу гуляли с картой."
+    },
+    {
+      "id": "fc_tr_a2_22_2",
+      "front": "Konaklama",
+      "ipa": "[ko-nak-la-MA]",
+      "partOfSpeech": "isim",
+      "backUz": "Tunash, turarjoy (mehmonxonada qolish)",
+      "backRu": "Проживание, размещение",
+      "example": "Yola çıkmadan önce tüm konaklama rezervasyonlarımı tamamladım.",
+      "exampleUz": "Yo‘lga chiqishdan oldin barcha turarjoy bronlarimni tugalladim.",
+      "exampleRu": "Перед выездом я завершил все бронирования жилья."
+    },
+    {
+      "id": "fc_tr_a2_22_3",
+      "front": "Dâhil",
+      "ipa": "[DA:-hil]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Kiritilgan, ichiga olgan",
+      "backRu": "Включено, включая",
+      "example": "Oda fiyatına açık büfe sabah kahvaltısı da dâhil mi?",
+      "exampleUz": "Xona narxiga ochiq bufet nonushta ham kiritilganmi?",
+      "exampleRu": "Завтрак «шведский стол» также включён в цену номера?"
+    },
+    {
+      "id": "fc_tr_a2_22_4",
+      "front": "Hariç",
+      "ipa": "[HA:-riç]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Tashqari, kiritilmagan",
+      "backRu": "За исключением, не включено",
+      "example": "Tur ücretine ulaşım dâhil ama öğle yemeği ve müze girişleri hariç.",
+      "exampleUz": "Tur narxiga transport kiritilgan, lekin tushlik va muzey kirishlari kiritilmagan.",
+      "exampleRu": "В стоимость тура включён транспорт, но обед и музеи не входят."
+    },
+    {
+      "id": "fc_tr_a2_22_5",
+      "front": "Döviz bürosu",
+      "ipa": "[dö-VİZ bü-ro-SU]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Valyuta ayirboshlash shoxobchasi",
+      "backRu": "Пункт обмена валют",
+      "example": "Kalan paramı şehir merkezindeki güvenilir bir döviz bürosunda değiştirdim.",
+      "exampleUz": "Qolgan pulimni shahar markazidagi ishonchli valyuta shoxobchasida almashtirdim.",
+      "exampleRu": "Оставшиеся деньги я обменял в надёжном обменнике в центре города."
+    },
+    {
+      "id": "fc_tr_a2_22_6",
+      "front": "Tarif etmek",
+      "ipa": "[ta-RİF et-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Yo‘lni tushuntirmoq, ta’riflab bermoq",
+      "backRu": "Объяснять дорогу, описывать",
+      "example": "Pardon, Eminönü iskelesine giden en kısa yolu tarif edebilir misiniz?",
+      "exampleUz": "Kechirasiz, Emino‘nu pristaniga boradigan eng qisqa yo‘lni tushuntirib bera olasizmi?",
+      "exampleRu": "Простите, вы не могли бы объяснить кратчайший путь к пристани Эминёню?"
+    },
+    {
+      "id": "fc_tr_a2_22_7",
+      "front": "Pazarlık etmek",
+      "ipa": "[pa-zar-LIK et-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Savdolashmoq",
+      "backRu": "Торговаться",
+      "example": "Kapalıçarşı'da hediyelik eşya alırken satıcıyla gülerek pazarlık ettik.",
+      "exampleUz": "Yopiq bozorda suvenir olayotib, sotuvchi bilan kulishib savdolashdik.",
+      "exampleRu": "Покупая сувениры на Гранд-базаре, мы с улыбкой поторговались с продавцом."
+    },
+    {
+      "id": "fc_tr_a2_22_8",
+      "front": "Deneyim",
+      "ipa": "[de-ne-YİM]",
+      "partOfSpeech": "isim",
+      "backUz": "Tajriba, boshdan kechirgan taassurot",
+      "backRu": "Опыт, переживание",
+      "example": "Türkiye'de kendi başıma geçirdiğim bu bir hafta harika bir deneyimdi.",
+      "exampleUz": "Turkiyada o‘zim mustaqil o‘tkazgan bu bir hafta ajoyib tajriba bo‘ldi.",
+      "exampleRu": "Эта неделя, проведённая самостоятельно в Турции, стала чудесным опытом."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a2_22_m1",
+      "skillDomain": "reading",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Resepsiyonist: Aile pansiyonumuza hoş geldiniz! İki gecelik giriş işleminizi tamamladım. Başka bir sorunuz var mı?",
+        "Turist: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Pansion qabulxonasida nonushta narxga kiritilgani va chiqish soatini so‘rash uchun eng to‘g‘ri savolni tanlang:",
+      "textRu": "Выберите самый точный вопрос на ресепшене пансиона о включённом завтраке и времени выезда:",
+      "options": [
+        "Teşekkür ederim! Oda fiyatına sabah kahvaltısı dâhil mi? Bir de son gün en geç saat kaçta çıkış yapmamız gerekiyor?",
+        "Teşekkür ederim! Oda fiyatına konsolosluk hariç mi? Bir de en geç saat kaçta pazarlık yapmamız gerekiyor?",
+        "Teşekkür ederim! Bu pansiyona teleferik dâhil mi? Bir de son gün otelden ne zaman giriş yapmamız gerekiyor?",
+        "Teşekkür ederim! Bu pansiyonun döviz bürosu yöresel mi? Bir de acil durum saat kaçta bitiyor?"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nonushta kiritilganini so‘rash uchun «sabah kahvaltısı dâhil mi?», chiqish soatini bilish uchun «en geç saat kaçta çıkış yapmamız gerekiyor?» ishlatiladi.",
+      "explanationRu": "«Oda fiyatına sabah kahvaltısı dâhil mi?» и «saat kaçta çıkış yapmamız gerekiyor?» — точные и естественные формулировки при заселении.",
+      "explanations": [
+        "To‘g‘ri! «dâhil mi?» va «çıkış yapmamız gerekiyor?» aynan mehmonxona muloqotiga mos.",
+        "Konsulxona xona narxiga aloqador emas, qabulxonada chiqish soati haqida savdolashilmaydi.",
+        "Oxirgi kuni «giriş» (kirish) emas, «çıkış yapmak» (chiqish) so‘raladi.",
+        "«döviz bürosu yöresel mi?» va «acil durum saat kaçta bitiyor?» mantiqsiz."
+      ]
+    },
+    {
+      "id": "q_tr_a2_22_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Mustaqil safardagi asosiy turkcha atamalarni ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте ключевые туристические термины с их точным значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "dâhil",
+          "right": "kiritilgan, ichiga olgan"
+        },
+        {
+          "id": "p2",
+          "left": "hariç",
+          "right": "tashqari, kiritilmagan"
+        },
+        {
+          "id": "p3",
+          "left": "döviz bürosu",
+          "right": "valyuta ayirboshlash shoxobchasi"
+        },
+        {
+          "id": "p4",
+          "left": "pazarlık etmek",
+          "right": "savdolashmoq"
+        }
+      ],
+      "explanation": "dâhil = kiritilgan, hariç = kiritilmagan/tashqari, döviz bürosu = valyuta ayirboshlash shoxobchasi, pazarlık etmek = savdolashmoq.",
+      "explanationRu": "dâhil — включено, hariç — не включено, döviz bürosu — обмен валют, pazarlık etmek — торговаться."
+    },
+    {
+      "id": "q_tr_a2_22_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Turist rehberi bize yöresel yemekleri ve acil durum numarasını anlattı» gapining aniq o‘zbekcha ma’nosi qaysi?",
+      "textRu": "Каков точный перевод фразы «Turist rehberi bize yöresel yemekleri ve acil durum numarasını anlattı»?",
+      "options": [
+        "Sayyohlik kompaniyasi rahbari bizga mahalliy transport narxini va sug‘urta qoidasini tushuntirdi",
+        "Sayyohlik gidi bizga hududiy milliy taomlar va favqulodda vaziyat raqami haqida gapirib berdi",
+        "Mehmonxona boshqaruvchisi bizga chek xatosi va konsulxona manzilini ko‘rsatdi",
+        "Pansion egasi bizga kema sayri va kanat yo‘li vaqtini aytib berdi"
+      ],
+      "correctIndex": 1,
+      "explanation": "«turist rehberi» = sayyohlik gidi (rahbar emas!), «yöresel yemekler» = hududiy milliy taomlar, «acil durum numarası» = favqulodda vaziyat raqami.",
+      "explanationRu": "«turist rehberi» — туристический гид, «yöresel yemekler» — региональные блюда, «acil durum numarası» — номер экстренной помощи.",
+      "explanations": [
+        "«rehber» kompaniya rahbari emas, sayyohlik gidi; sug‘urta ham bu gapda yo‘q.",
+        "To‘g‘ri! «turist rehberi», «yöresel yemekler» va «acil durum numarası» aniq tarjima qilingan.",
+        "Mehmonxona boshqaruvchisi («müdür») va konsulxona haqida gap yo‘q.",
+        "Kema sayri («tekne turu») va kanat yo‘li («teleferik») bu gapda tilga olinmagan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a2_22_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Kuchli yomg‘irga qaramasdan Bo‘g‘ozda kema sayrida qatnashdik va qaytishdan oldin oilamiz uchun esdalik sovg‘alar oldik» gapining eng to‘g‘ri turkcha shakli qaysi?",
+    "textRu": "Закрепление: выберите верный турецкий перевод для «Несмотря на сильный дождь, мы поучаствовали в морской прогулке по Босфору и перед отъездом купили сувениры для семьи»:",
+    "options": [
+      "Şiddetli yağmura rağmen Boğaz'da tekne turuna katıldık ve dönüşten önce ailemiz için hediyelik eşyalar aldık.",
+      "Şiddetli yağmurdan gibi Boğaz'da teleferik turuna girdik ve dönüşte sonra ailemiz göre bütçeler aldık.",
+      "Şiddetli yağmurda hariç Boğaz'da araç kiraladık ve dönüşe önce ailemiz karşı konsolosluk aldık.",
+      "Şiddetli yağmura dâhil Boğaz'da müze kartına çıktık ve dönüşten beri ailemiz yerine sigorta aldık."
+    ],
+    "correctIndex": 0,
+    "explanation": "«Şiddetli yağmura rağmen» (-a rağmen = qaramasdan), «tekne turuna katıldık» (kema sayrida qatnashdik), «dönüşten önce» (-dan önce = qaytishdan oldin), «hediyelik eşyalar aldık» (esdalik sovg‘alar oldik).",
+    "explanationRu": "«Şiddetli yağmura rağmen Boğaz'da tekne turuna katıldık ve dönüşten önce ailemiz için hediyelik eşyalar aldık» — грамматически и лексически точный перевод.",
+    "explanations": [
+      "To‘g‘ri! Barcha A2 ko‘makchilari (-a rağmen, -dan önce, için) va safar lug‘ati mukammal qo‘llangan.",
+      "«-dan gibi», «dönüşte sonra» va «ailemiz göre bütçeler» grammatik va mantiqiy xato.",
+      "«yağmurda hariç», «dönüşe önce» va «konsolosluk aldık» noto‘g‘ri.",
+      "«yağmura dâhil», «dönüşten beri» va «sigorta aldık» ma’noga mos emas."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "rehber",
+      "turkishMeaningUz": "gid, yo‘lboshlovchi (yoki telefon kontaktlari ro‘yxati)",
+      "turkishMeaningRu": "гид, экскурсовод, путеводитель (или телефонная книга)",
+      "uzbekLookalike": "rahbar",
+      "uzbekMeaning": "boshliq, direktor, yetakchi (TR: yönetici / müdür / lider)",
+      "exampleTr": "Rehber olmadan kendi başımıza gezdik ama müzede sesli rehber kiraladık."
+    },
+    {
+      "turkish": "tarif",
+      "turkishMeaningUz": "yo‘lni tushuntirish (yol tarifi) yoki taom retsepti (yemek tarifi)",
+      "turkishMeaningRu": "объяснение дороги (yol tarifi) или рецепт блюда (yemek tarifi)",
+      "uzbekLookalike": "tarif",
+      "uzbekMeaning": "narx rejasi, mobil aloqa tarifi (TR: tarife / ücret tarifesi)",
+      "exampleTr": "Büfedeki yaşlı amca bize iskeleye giden en kısa yolu güler yüzle tarif etti."
+    }
+  ],
+  "coversAuditGaps": [
+    "A2 end-of-level communicative synthesis integrating -dı/-mış, -acak, aorist, -(y)abil-, idi/imiş, -ki, postpositions, temporal clauses, and indefinite pronouns",
+    "Independent 1-week Turkey travel literacy: accommodation check-in/out (giriş/çıkış yapmak), inclusions (dâhil/hariç), transport/museum cards, budgeting, haggling, and emergency safety (112, sigorta, konsolosluk)",
+    "Travel false friends for Uzbek learners (rehber ≠ yönetici/müdür; tarif ≠ tarife)"
+  ],
+  "culturalNoteUz": "Turkiyada muzeylarga ko‘p kiradigan sayyohlar uchun «MüzeKart», shahar transporti uchun esa mahalliy «ulaşım kartı» (masalan, İstanbulkart) katta tejamkorlik beradi. Favqulodda vaziyatlarda («acil durum» — tez yordam, politsiya, o‘t o‘chirish) yagona 112 raqamiga qo‘ng‘iroq qilinadi; Kapalıçarşı kabi an’anaviy bozorlarda esa tabassum bilan «pazarlık etmek» mahalliy madaniyatning bir qismidir.",
+  "culturalNoteRu": "В Турции для экономии времени и бюджета путешественники пользуются «MüzeKart» и локальными транспортными картами («ulaşım kartı», например İstanbulkart). Единый экстренный номер для скорой, полиции и пожарной службы — 112, а на традиционных базарах вроде Гранд-базара доброжелательный торг («pazarlık etmek») — часть местной культуры.",
+  "reviewStatus": "published"
+}

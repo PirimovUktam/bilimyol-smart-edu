@@ -1,0 +1,1160 @@
+{
+  "id": "lesson_tr_b1_16",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "16-qism · Kafedagi mish-mishlar va ishonchli manba (Rivayet zamonlari)",
+  "title": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+  "titleRu": "Сложные времена — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+  "summary": "Boshqadan eshitilgan xabar, kutilmagan kashf va kinoyali shubhani ifodalovchi Rivayet (imiş) qo‘shma zamonlari (-ıyormuş, -mışmış, -(y)acakmış, -armış/-mazmış, -malıymış, -saymış) hamda axborot manbasini tekshirish leksikasi.",
+  "summaryRu": "Сложные пересказывательные времена Rivayet (imiş) для передачи чужих слов, внезапного осознания и иронического сомнения (-ıyormuş, -mışmış, -(y)acakmış, -armış/-mazmış, -malıymış, -saymış), а также лексика проверки источников информации.",
+  "canDoUz": "Boshqalardan eshitgan yangiliklar, og‘izdan og‘izga tarqalgan rivoyatlar, kinoyali shubha (-mışmış) hamda kech anglangan zarurat (-malıymış) ma’nolarini Rivayet qo‘shma zamonlari yordamida aniq va tabiiy turk tilida ifodalay olaman.",
+  "canDoRu": "Могу точно и естественно передавать услышанные новости, молву, ироническое недоверие (-mışmış) и запоздало осознанную необходимость (-malıymış) с помощью сложных времён Rivayet.",
+  "sceneVisualId": "scene_cafe_restaurant",
+  "sceneVisualAltUz": "Shinam turk kafesida uch nafar do‘st qahva ichib mahallada tarqalgan xabar va uning ishonchli manbasini muhokama qilmoqda.",
+  "sceneVisualAltRu": "В уютном турецком кафе трое друзей за кофе обсуждают новость, разнёсшуюся по району, и проверяют её достоверный источник.",
+  "hookUz": "«Aytishlaricha yangi metro bahorda ochilar ekan, go‘yo u hamma ishini kecha tugatganmish!» — turk tilida o‘z ko‘zingiz bilan ko‘rmagan, balki eshitgan yoki kinoya bilan aytayotgan gaplarni «-mış / imiş» bilan aytish shart. Bu darsda Rivayet zamonlarining barcha nozik ohanglarini o‘zlashtiramiz!",
+  "hookRu": "«Говорят, новая ветка метро откроется весной, а он якобы закончил всю работу ещё вчера!» — в турецком языке для передачи чужих слов, удивления или иронии обязательны формы Rivayet (imiş). Освоим все их тонкости в этом уроке!",
+  "dialogueAudioId": "audio_tr_b1_16",
+  "dialogueLines": [
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Arkadaşlar, duydunuz mu? Söylendiğine göre köşedeki meşhur tarihî fırın gelecek ay başka bir semte taşınıyormuş!",
+      "uz": "Do‘stlar, eshitdingizmi? Aytishlaricha, burchakdagi mashhur tarixiy novvoyxona kelasi oy boshqa dahaga ko‘chayotgan ekan!",
+      "ru": "Ребята, вы слышали? Говорят, знаменитая историческая пекарня на углу в следующем месяце переезжает в другой район!"
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Ciddi misin Selin? Bu fırının ustası elli yıldır her sabah saat dörtte kalkar, taze simit yaparmış ve bir gün bile kapıyı geç açmazmış.",
+      "uz": "Rost aytyapsanmi, Selin? Bu novvoyxonaning ustasi ellik yildan beri har tong soat to‘rtda turar, yangi simit pishirar va bir kun ham eshikni kech ochmas ekan.",
+      "ru": "Ты серьёзно, Селин? Говорят, мастер этой пекарни уже пятьдесят лет каждое утро встаёт в четыре, печёт свежие симиты и ни разу не открылся с опозданием."
+    },
+    {
+      "speaker": "Ceren",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bana pek inanılır gelmedi doğrusu. Bu duyumu nereden aldın, yoksa sosyal medyada dolaşan yeni bir dedikodu mu?",
+      "uz": "Menga uncha ishonarli tuyulmadi ochig‘i. Bu xabarni qayerdan eshitding, yo ijtimoiy tarmoqlarda yurgan yangi mish-mishmi?",
+      "ru": "Мне это, честно говоря, кажется не слишком правдоподобным. Откуда ты узнала об этом слухе — не очередная ли это сплетня из соцсетей?"
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Sabah mahalle grubunda biri yazmış: Sözde bina sahibi kirayı üç katına çıkarmışmış, o yüzden de usta yeni bir dükkân açacakmış.",
+      "uz": "Ertalab mahalla guruhida kimdir yozibdi: go‘yo bino egasi ijarani uch barobar oshirganmish, shu sababli usta yangi do‘kon ochar ekan.",
+      "ru": "Утром кто-то написал в районном чате: якобы хозяин здания поднял аренду втрое, и поэтому мастер собирается открыть новую лавку."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Durun, biraz şüpheli görünüyor. İnsanlar bazen basit bir haberi kulaktan kulağa aktarırken fazlasıyla abartıyor; gelin doğrudan ustanın kendisine soralım.",
+      "uz": "Shoshmang, biroz shubhali ko‘rinyapti. Odamlar ba’zan oddiy xabarni og‘izdan og‘izga yetkazayotganda haddan tashqari bo‘rttirib yuborishadi; keling, to‘g‘ridan-to‘g‘ri ustaning o‘zidan so‘raylik.",
+      "ru": "Постойте, звучит подозрительно. Люди иногда сильно преувеличивают простую новость, передавая её из уст в уста; давайте спросим прямо у самого мастера."
+    },
+    {
+      "speaker": "Ceren",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bakın, fırının resmî sayfasında beş dakika önce duyuru paylaşmışlar! Anlaşılan taşınmıyorlarmış; sadece yan dükkânı da kiralayıp fırını büyüteceklermiş.",
+      "uz": "Qaranglar, novvoyxonaning rasmiy sahifasida besh daqiqa oldin e’lon joylashibdi! Ma’lum bo‘lishicha ko‘chishmayotgan ekan; faqat yonidagi do‘konni ham ijaraga olib novvoyxonani kengaytirishar ekan.",
+      "ru": "Смотрите, пять минут назад на официальной странице пекарни вышло объявление! По-видимому, они никуда не переезжают, а просто арендуют соседнее помещение и расширяют пекарню."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hayret ettim! Demek mahalle grubundaki o mesaj tamamen uydurmaymış; aslında ben de paylaşmadan önce güvenilir bir kaynaktan kontrol etmeliymişim.",
+      "uz": "Hayratlandim! Demak mahalla guruhidagi o‘sha xabar butunlay uydirma ekan; aslida men ham boshqalarga aytishdan oldin ishonchli manbadan tekshirishim kerak ekan.",
+      "ru": "Вот это да! Значит, то сообщение в районном чате было полной выдумкой; на самом деле мне и самой следовало проверить информацию в надёжном источнике, прежде чем делиться."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hem de bak, yeni açılacak bölümde genç çıraklara geleneksel ekmek yapımı öğretilecekmiş; görünüşe göre yakında burası daha da kalabalık olacak.",
+      "uz": "Yana qara, yangi ochiladigan bo‘limda yosh shogirdlarga an’anaviy non yopish o‘rgatilar ekan; ko‘rinishidan yaqinda bu yer yanada gavjum bo‘ladi.",
+      "ru": "И посмотри, в новом отделении молодых учеников будут учить традиционному хлебопечению; судя по всему, скоро здесь станет ещё оживлённее."
+    },
+    {
+      "speaker": "Ceren",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Gerçekte ne kadar sevindirici bir gelişmeymiş! Güya kapanıyormuş diye üzülen herkes şimdi derin bir nefes almıştır.",
+      "uz": "Haqiqatda qanchalik quvonarli yangilik ekan! Go‘yo yopilyapti deb xafa bo‘lgan hamma endi yengil nafas olgandir.",
+      "ru": "На деле какая радостная новость! Все, кто расстроился, услышав, что она якобы закрывается, сейчас наверняка вздохнули с облегчением."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle! Bundan sonra somut bir kanıt görmeden hiçbir söylentiye inanmayacağım; bu küçük yanılgı bana çok iyi bir ders oldu.",
+      "uz": "Albatta! Bundan keyin aniq dalil ko‘rmasdan hech qanday mish-mishga ishonmayman; bu kichik yanglishish menga juda yaxshi saboq bo‘ldi.",
+      "ru": "Точно! Впредь я не буду верить никаким слухам без конкретных доказательств; это небольшое заблуждение стало для меня отличным уроком."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_16_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Kafedagi suhbatda mashhur novvoyxona haqida mahalla guruhida tarqalgan mish-mish va rasmiy sahifadagi haqiqat o‘rtasida qanday farq bor?",
+    "textRu": "В чём разница между слухом в районном чате и официальным объявлением о знаменитой пекарне согласно диалогу в кафе?",
+    "options": [
+      "Mish-mishda novvoyxona yopilishi aytilgan; haqiqatda esa usta ijara oshgani uchun boshqa shaharga ko‘chib ketgan",
+      "Mish-mishda go‘yo ijara uch barobar oshib novvoyxona boshqa dahaga ko‘chishi aytilgan; haqiqatda esa ular yon do‘konni ijaraga olib kengaymoqda va yosh shogirdlar tayyorlamoqchi",
+      "Mish-mishda simit narxi arzonlashishi aytilgan; haqiqatda esa novvoyxona faqat dam olish kunlari ishlaydigan bo‘lgan",
+      "Mish-mishda yangi kafe ochilishi aytilgan; haqiqatda esa bino egasi do‘konni butunlay sotib yuborgan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Selin guruhdagi mish-mishda «kirayı üç katına çıkarmışmış, ... başka bir semte taşınıyormuş» deyilganini aytadi; Ceren va Emre rasmiy e’londa «sadece yan dükkânı da kiralayıp fırını büyüteceklermiş» va «genç çıraklara ... öğretilecekmiş» deb yozilganini o‘qiydi.",
+    "explanationRu": "По слухам из чата, аренда якобы выросла втрое и пекарня переезжает, но в официальном объявлении сказано, что они арендуют соседнее помещение для расширения и обучения молодых учеников.",
+    "explanations": [
+      "Usta boshqa shaharga ko‘chmagan — bu aynan tasdiqlanmagan mish-mishning bir qismi edi.",
+      "To‘g‘ri! Mish-mish va rasmiy e’londagi asl holat aniq solishtirilgan.",
+      "Simit narxi yoki faqat dam olish kunlari ishlash haqida suhbatda gap yo‘q.",
+      "Bino egasi do‘konni sotgani haqida hech narsa aytilmagan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Rivayet tizimi · Eshitilgan zamon",
+      "badgeRu": "Система Rivayet · Пересказывательные времена",
+      "title": "O‘z ko‘zingiz bilan ko‘rmagan xabarni aytish: -mış (-imiş)",
+      "titleRu": "Передача чужих слов и осознания: присоединение -mış (-imiş)",
+      "turkishText": "taşınıyormuş · açılacakmış · yaparmış / kalmazmış · bitirmişmiş",
+      "pronunciation": "Zamon qo‘shimchasi + -(y)mış/-miş/-muş/-müş + shaxs qo‘shimchasi (-ım, -sın, -Ø, -ız, -sınız, -lar)",
+      "uzExplanation": "Turk tilida asosiy zamonga «imiş» (-mış/-miş/-muş/-müş) qo‘shilganda Rivayet (rivoyat qo‘shma zamoni) hosil bo‘ladi. U (1) boshqadan eshitilgan xabarni («...ekan»), (2) kutilmagan kashf va hayratni va (3) «-mışmış» shaklida kinoyali shubhani («go‘yo ...ganmish») bildiradi.",
+      "ruExplanation": "Присоединение «imiş» (-mış/-miş/-muş/-müş) к основе времени образует сложные времена Rivayet. Они передают (1) сведения с чужих слов, (2) внезапное осознание или удивление и (3) ироническое сомнение в форме «-mışmış»."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Hozirgi, kelasi va keng zamon rivoyati",
+      "badgeRu": "Rivayet настоящего, будущего и широкого времён",
+      "title": "-ıyormuş · -(y)acakmış · -armış / -mazmış",
+      "titleRu": "-ıyormuş · -(y)acakmış · -armış / -mazmış",
+      "turkishText": "Komşumuz taşınıyormuş. | Metro baharda açılacakmış. | Usta dörtte kalkarmış, hiç geç kalmazmış.",
+      "pronunciation": "-ıyormuş (...ayotgan ekan) · -(y)acakmış (...ar ekan/moqchi ekan) · -armış (...ar ekan, odat)",
+      "uzExplanation": "«-ıyormuş» — hozir sodir bo‘layotgan yoki yaqin rejadagi eshitilgan xabar; «-(y)acakmış» — kelajakda bo‘lishi kutilayotgan eshitilgan reja; «-armış / -mazmış» — eshitilgan doimiy odat, rivoyat yoki ertak tili. Diqqat: «-yor» ning oxirgi unlisi «o» bo‘lgani uchun har doim «-muş» ulanadi: «taşınıyormuş»!",
+      "ruExplanation": "«-ıyormuş» передаёт услышанное текущее действие, «-(y)acakmış» — услышанный план на будущее, «-armış / -mazmış» — привычку с чужих слов или стиль легенд. После «-yor» (гласная «o») всегда ставится «-muş»: «taşınıyormuş»!"
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Kinoya va modal rivoyatlar",
+      "badgeRu": "Ирония и модальный Rivayet",
+      "title": "-mışmış (shubha/kinoya), -malıymış (zarurat) va -saymış (shart)",
+      "titleRu": "-mışmış (недоверие/ирония), -malıymış (долженствование) и -saymış (условие)",
+      "turkishText": "Güya raporu bitirmişmiş! | Belgeleri önceden onaylatmalıymışız. | Erken başvursaymış oda alacakmış.",
+      "pronunciation": "-mışmış (go‘yo ...ganmish!) · -malıymış (...ishi kerak ekan) · -saymış (...ganida ekan)",
+      "uzExplanation": "Ikki marta «-mış» (-mışmış) zamonaviy turk tilida deyarli har doim «sözde / güya» bilan kinoya va ishonchsizlikni bildiradi. «-malıymış» — biror majburiyatni kech anglaganda («tasdiqlatishimiz kerak ekan»), «-saymış» esa boshqadan eshitilgan shartni bildiradi (unlidan keyin «y» qo‘shiladi!).",
+      "ruExplanation": "Удвоенная форма «-mışmış» почти всегда выражает иронию и недоверие (часто со словами «sözde / güya»). «-malıymış» передаёт запоздало осознанную обязанность, а «-saymış» — условие с чужих слов; после гласной обязательна «y»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Manba va tekshiruv leksikasi",
+      "badgeRu": "Лексика проверки информации",
+      "title": "Xabarni saralash: duyum, kaynak, kanıt va yanılgı",
+      "titleRu": "Проверка фактов: duyum, kaynak, kanıt и yanılgı",
+      "turkishText": "söylendiğine göre · anlaşılan · görünüşe göre · kulaktan kulağa · sözde · güya · güvenilir kaynak · kanıtlamak",
+      "pronunciation": "[söy-len-di-i-NE gö-re · an-la-şı-LAN · GÜ-ya · ku-lak-TAN ku-la-a · ka-nıt-la-MAK]",
+      "uzExplanation": "«Söylendiğine göre» (aytishlaricha), «anlaşılan / görünüşe göre» (ko‘rinishidan), «kulaktan kulağa» (og‘izdan og‘izga), «abartmak» (bo‘rttirmoq) va «uydurma» (to‘qima) — har qanday yangilikni tanqidiy muhokama qilish uchun asosiy B1 so‘zlardir.",
+      "ruExplanation": "«Söylendiğine göre» (как говорят), «anlaşılan / görünüşe göre» (судя по всему), «kulaktan kulağa» (из уст в уста), «abartmak» (преувеличивать) и «uydurma» (выдумка) — базовая лексика B1 для критического обсуждения новостей."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "«ekan / emish» mos keladi, ammo «y» va shaxs qo‘shimchasi joyiga diqqat!",
+      "titleRu": "Сходство с «ekan / emish», но берегитесь буферной «y» и порядка аффиксов!",
+      "turkishText": "Belgeleri önceden onaylatmalıymışız. | Ben de yanlış anlamışım, o taşınıyormuş.",
+      "pronunciation": "onaylatmalıymışız (TO‘G‘RI) · onaylatmalıyızmış (XATO!) · onaylatmalımışız (XATO!)",
+      "uzExplanation": "O‘zbek tilidagi «ekan / emish» ma’no jihatdan turkcha Rivayetga juda yaqin. Biroq ikki xatodan saqlaning: (1) «-malı» va «-sa» unli bilan tugagani uchun «-mış» dan oldin albatta «y» qo‘yiladi («onaylatmalıymışız», «başvursaymış»); (2) shaxs qo‘shimchasi har doim «-mış» dan KEYIN qo‘shiladi («taşınıyormuşsun», «onaylatmalıymışız»).",
+      "ruExplanation": "Узбекские «ekan / emish» очень близки к турецкому Rivayet по смыслу, но следите за двумя правилами: (1) после гласной в «-malı» и «-sa» обязательна «y» («onaylatmalıymışız»); (2) личное окончание всегда идёт ПОСЛЕ «-mış».",
+      "wrongUzbekTransfer": "Belgeleri önceden onaylatmalıyızmış, o da yarın taşınıyorımış. (❌)",
+      "naturalTurkish": "Belgeleri önceden onaylatmalıymışız, o da yarın taşınıyormuş."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Eshitish va manba!",
+      "badgeRu": "Ложный друг · Слух и источник!",
+      "title": "kaynak ≠ qaynoq (issiq) · duyum ≠ tuyg‘u (hissiyot)!",
+      "titleRu": "kaynak — источник, а НЕ кипяток; duyum — слух/сведение, а НЕ чувство!",
+      "turkishText": "güvenilir kaynak · kaynar su  |  duyum almak · duygu / his",
+      "pronunciation": "[kay-NAK = manba/buloq · kay-NAR = qaynoq · du-YUM = eshitilgan xabar]",
+      "uzExplanation": "O‘zbekcha «qaynoq» (qaynab turgan, issiq) turkchada «kaynar / sıcak» bo‘ladi; «kaynak» esa «manba» (xabar manbasi, suv bulog‘i)! Shuningdek, «duymak» — quloq bilan «eshitmoq», «duyum» esa «eshitilgan norasmiy xabar» dir («tuyg‘u / hissiyot» esa turkchada «duygu / his» bo‘ladi).",
+      "ruExplanation": "В узбекском «qaynoq» — кипящий/горячий (по-турецки «kaynar»), а «kaynak» означает «источник, родник». Кроме того, «duymak» — слышать, а «duyum» — неофициальный слух, сведение (а не «чувство», для которого используется «duygu»).",
+      "wrongUzbekTransfer": "Çay çok kaynak olmuş; ayrıca bu haber sadece bir duygu değil, resmî açıklama. (❌)",
+      "naturalTurkish": "Çay çok sıcak olmuş; ayrıca bu haber sadece bir duyum değil, güvenilir kaynaktan resmî açıklama."
+    }
+  ],
+  "grammarLab": {
+    "title": "Rivayet zanjiri: taşı → taşın → taşınıyor → taşınıyormuş → taşınıyormuşuz",
+    "titleRu": "Цепочка Rivayet: taşı → taşın → taşınıyor → taşınıyormuş → taşınıyormuşuz",
+    "root": "taşı",
+    "rootMeaningUz": "tashimoq, ko‘chirmoq",
+    "rootMeaningRu": "носить, переносить",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-n",
+        "surfaceForm": "taşın",
+        "triggerVowel": "ı (o‘zlik nisbati)",
+        "ruleNoteUz": "«taşı-» fe’liga «-n» o‘zlik qo‘shimchasi qo‘shilib «ko‘chmoq» (yangi uy/joyga) ma’nosini beradi.",
+        "ruleNoteRu": "Возвратный аффикс «-n» превращает «taşı-» (носить) в «taşın-» (переезжать).",
+        "meaningUz": "ko‘chmoq (boshqa joyga)",
+        "meaningRu": "переезжать"
+      },
+      {
+        "suffix": "-ıyor",
+        "surfaceForm": "taşınıyor",
+        "triggerVowel": "ı (kalın, düz)",
+        "ruleNoteUz": "«ı» unlisiga mos ravishda hozirgi zamon «-ıyor» qo‘shiladi.",
+        "ruleNoteRu": "По 4-сторонней гармонии гласных после «ı» добавляется «-ıyor».",
+        "meaningUz": "ko‘chyapti",
+        "meaningRu": "переезжает"
+      },
+      {
+        "suffix": "-muş",
+        "surfaceForm": "taşınıyormuş",
+        "triggerVowel": "o (kalın, yuvarlak)",
+        "ruleNoteUz": "«-yor» qo‘shimchasidagi oxirgi unli lablangan «o» bo‘lgani uchun rivoyat qo‘shimchasi doim «-muş» shaklida keladi.",
+        "ruleNoteRu": "Поскольку «-yor» заканчивается на огублённую «o», показатель Rivayet всегда принимает форму «-muş».",
+        "meaningUz": "ko‘chayotgan ekan",
+        "meaningRu": "оказывается / говорят, переезжает"
+      },
+      {
+        "suffix": "-uz",
+        "surfaceForm": "taşınıyormuşuz",
+        "triggerVowel": "u (kalın, yuvarlak)",
+        "ruleNoteUz": "1-shaxs ko‘plik («Biz») qo‘shimchasi «-muş» dan keyin «-uz» shaklida eng oxiriga qo‘shiladi.",
+        "ruleNoteRu": "Окончание «Biz» добавляется в самом конце после «-muş» в форме «-uz».",
+        "meaningUz": "(aytishlaricha) biz ko‘chayotgan ekanmiz",
+        "meaningRu": "(говорят) мы переезжаем"
+      }
+    ],
+    "challengePromptUz": "«Hujjatlarni ariza sanasidan oldin tasdiqlatishimiz kerak ekan» gapida «onaylatmak» fe’lining to‘g‘ri Rivayet shakli qaysi?",
+    "challengePromptRu": "Выберите верную форму Rivayet для фразы «Оказывается, нам нужно было заверить документы заранее»:",
+    "challengeStem": "Belgeleri başvuru tarihinden önce ___ (onaylat + -malı + -ymış + biz)",
+    "challengeOptions": [
+      "onaylatmalımışız",
+      "onaylatmalıyızmış",
+      "onaylatmalıymışız",
+      "onaylatmalıymuşuz"
+    ],
+    "correctOptionIndex": 2,
+    "explanationUz": "«onaylatmalı» unli («ı») bilan tugagani uchun birlashtiruvchi «y» + «-mış» + «-ız» (Biz) qo‘shiladi: «onaylatmalıymışız».",
+    "explanationRu": "После гласной «ı» в «onaylatmalı» обязательна буферная «y», затем «-mış» (гармония по ı) и личное окончание «-ız»: «onaylatmalıymışız»."
+  },
+  "speaking": {
+    "scenario": "Kafeda do‘stingiz bilan shaharda tarqalgan xabarni muhokama qilish va uni ishonchli manbadan aniqlashtirish",
+    "scenarioRu": "Обсуждение городской новости с другом в кафе и проверка её по надёжному источнику",
+    "targetPhrase": "Söylendiğine göre yeni kültür merkezi önümüzdeki ay açılacakmış ama sosyal medyadaki bazı haberler abartılı olabiliyor; resmî sayfadan bakalım.",
+    "pronunciationGuide": "[söy-len-di-i-NE gö-re ye-Nİ kül-TÜR mer-ke-zi ö-nü-müz-de-Kİ ay a-çı-la-CAK-mış · A-ma sos-YAL med-ya-da-Kİ BA-zı ha-ber-LER a-bar-tı-LI o-la-bi-Lİ-yor · res-Mİ: say-fa-DAN ba-ka-LIM]",
+    "meaningUz": "Aytishlaricha, yangi madaniyat markazi kelasi oy ochilar ekan, ammo ijtimoiy tarmoqlardagi ayrim xabarlar bo‘rttirilgan bo‘lishi mumkin; rasmiy sahifadan qaraylik.",
+    "meaningRu": "Как говорят, новый культурный центр откроется в следующем месяце, но некоторые новости в соцсетях бывают преувеличенными; давай посмотрим на официальной странице.",
+    "roleplayPromptTr": "Mahallenizde veya okulunuzda son günlerde kulaktan kulağa yayılan ilginç bir haber duydunuz mu? Söylenenler doğru muymuş yoksa abartılı mıymış?",
+    "roleplayPromptUz": "Mahallangizda yoki o‘qish joyingizda so‘nggi kunlarda og‘izdan og‘izga tarqalgan qiziq xabar eshitdingizmi? Aytilganlar rost ekanmi yoki bo‘rttirilgan ekanmi?",
+    "roleplayPromptRu": "Слышали ли вы в последнее время какую-нибудь интересную новость, разнёсшуюся по вашему району или университету? Оказалось ли это правдой или преувеличением?",
+    "modelReplies": [
+      "Evet, geçen hafta üniversite kütüphanesinin yaz boyu tamamen kapanacağı konuşuluyormuş. Ancak kütüphane müdürlüğü resmî duyuru yapmış; aslında sadece üst kat yenilenecekmiş ve alt salon her gün açık kalacakmış.",
+      "Söylendiğine göre sokağımızdaki eski sinema yeniden açılacakmış. Önceleri bunun bir dedikodu olduğundan şüphelendim ama yerel gazetede fotoğraflı kanıt görünce gerçekten çok sevindim."
+    ],
+    "tipsUz": [
+      "Rivayet shakllarida ham urg‘u odatda «-mış» dan OLDINGI bo‘g‘inga tushadi: [ta-şı-nı-YOR-muş], [a-çı-la-CAK-mış], [ya-PAR-mış].",
+      "Kinoya va shubha bildirmasdan oddiy xabar yetkazmoqchi bo‘lsangiz, «-mışmış» emas, bitta «-mış» («bitirmiş», «açılacakmış») ishlating."
+    ],
+    "tipsRu": [
+      "В формах Rivayet ударение обычно падает на слог ПЕРЕД «-mış»: [та-шы-ны-ЙОР-муш], [а-чы-ла-ДЖАК-мыш], [я-ПАР-мыш].",
+      "Если вы передаёте новость нейтрально, без насмешки, используйте одиночное «-mış / -acakmış», а не ироничное «-mışmış»."
+    ]
+  },
+  "reading": {
+    "title": "Og‘izdan og‘izga tarqalgan mahalla mish-mishi va haqiqat",
+    "titleRu": "Районная молва из уст в уста и реальность",
+    "passageTr": "İstanbul'un sakin bir semtinde elli yılı aşkın süredir hizmet veren küçük bir kitapçı ve kafe hakkında geçen ay ilginç bir söylenti kulaktan kulağa hızla yayıldı. Mahallede konuşulanlara göre dükkânın yaşlı sahibi artık yorulmuş, gelecek ay kepenk kapatıyormuş ve tarihî ahşap bina büyük bir alışveriş şirketine satılacakmış. Hatta bazı komşular, sözde yeni şirketin binayı hemen yıkıp yerine yüksek bir iş merkezi yapacağını bile iddia ediyormuş. Söylendiğine göre eskiden semtin öğrencileri her akşam orada toplanır, geç saatlere kadar sessizce kitap okurmuş; kimse o sıcak ortamın bozulmasına razı olmuyormuş.\n\nBu duyum kısa sürede sosyal medyada da yankı bulunca yerel bir muhabir konuyu araştırmak için doğrudan kitapçıya gitmiş. Görünüşe göre kapıdaki tadilat tabelasını gören birkaç kişi yanlış bir sonuca varmış ve haberi aktarırken ayrıntıları fazlasıyla abartmış. Muhabir dükkân sahibiyle konuştuğunda gerçeğin bambaşka olduğunu hayretle öğrenmiş: Bina satılmıyormuş, tam tersine üst kattaki eski depo genç yazarların atölye düzenleyebileceği yeni bir okuma salonuna dönüştürülecekmiş. Üstelik usta kitapçı, güya her şeyi bırakmışmış şeklindeki dedikodulara gülümseyerek karşılık vermiş ve sağlığı elverdikçe işinin başında kalacağını belirtmiş.\n\nBu küçük olay mahalle sakinlerine önemli bir gerçeği yeniden hatırlattı: Bir fısıltı ya da doğrulanmamış bir aktarım ne kadar inandırıcı görünürse görünsün, güvenilir bir kaynaktan teyit edilmeden paylaşıldığında kolayca yanılgıya yol açabilir. Somut kanıt aramak, hem abartılı uydurma haberlere aldanmamızı önler hem de doğru bilginin yayılmasına katkı sağlar.",
+    "question": {
+      "id": "q_tr_b1_16_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Matnning birinchi xatboshisiga ko‘ra mahallada tarqalgan mish-mishda tarixiy kitob do‘koni va kafe bilan nima sodir bo‘ladi deb gapirishgan?",
+      "textRu": "Что, согласно слуху в первом абзаце, должно было произойти со старинным книжным магазином и кафе?",
+      "options": [
+        "Do‘kon egasi yangi filiallar ochib, kechasigacha yosh yozuvchilar bilan uchrashuvlar o‘tkazadi deb",
+        "Keksa egasi charchagani uchun kelasi oy do‘konni yopayotgani, tarixiy yog‘och bino esa yirik savdo kompaniyasiga sotilib buzilishi haqida",
+        "Mahalla talabalari binoni sotib olib, uni bepul kutubxonaga aylantirishi haqida",
+        "Bino ijarasi pasaygani uchun kitob do‘koni boshqa shaharga ko‘chirilishi haqida"
+      ],
+      "correctIndex": 1,
+      "explanation": "Birinchi xatboshida «yaşlı sahibi artık yorulmuş, gelecek ay kepenk kapatıyormuş ve tarihî ahşap bina büyük bir alışveriş şirketine satılacakmış» va «binayı hemen yıkıp yerine yüksek bir iş merkezi yapacağını bile iddia ediyormuş» deyilgan.",
+      "explanationRu": "В первом абзаце указано: по слухам, пожилой владелец устал, закрывает магазин, а деревянное здание продаётся крупной компании, которая якобы снесёт его под бизнес-центр.",
+      "explanations": [
+        "Yangi o‘quv zali va yosh yozuvchilar ustaxonasi — bu mish-mish emas, keyin aniqlangan haqiqat edi.",
+        "To‘g‘ri! Do‘kon yopilishi va binoning sotilib buzilishi haqidagi gap-so‘zlar birinchi xatboshida aniq berilgan.",
+        "Talabalar binoni sotib olishi haqida matnda hech narsa deyilmagan.",
+        "Ijara pasayishi va boshqa shaharga ko‘chish matnda tilga olinmagan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_16_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Mahalliy muxbir kitob do‘koniga borib surishtirganida bu noto‘g‘ri mish-mish aslida nimadan kelib chiqqani ma’lum bo‘lgan?",
+        "textRu": "Что, как выяснил местный журналист, на самом деле стало причиной появления ложного слуха?",
+        "options": [
+          "Eshikdagi ta’mirlash («tadilat») lavhasini ko‘rgan bir necha kishi noto‘g‘ri xulosa chiqargan va xabarni yetkazayotganda tafsilotlarni bo‘rttirib yuborgan",
+          "Do‘kon egasi hazillashib ijtimoiy tarmoqqa yolg‘on xabar joylashtirgan",
+          "Yirik savdo kompaniyasi reklama uchun bino oldiga o‘z bayrog‘ini ilib qo‘ygan",
+          "Mahalla gazetasi xato maqola chop etib, keyin uzr so‘ragan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ikkinchi xatboshida «kapıdaki tadilat tabelasını gören birkaç kişi yanlış bir sonuca varmış ve haberi aktarırken ayrıntıları fazlasıyla abartmış» deb izohlangan.",
+        "explanationRu": "Во втором абзаце объясняется, что несколько человек увидели табличку о ремонте («tadilat tabelası»), сделали неверный вывод и при пересказе сильно преувеличили детали.",
+        "explanations": [
+          "To‘g‘ri! Ta’mirlash lavhasini noto‘g‘ri talqin qilish va bo‘rttirib aytish mish-mishning asl sababi bo‘lgan.",
+          "Do‘kon egasi hazil qilib yolg‘on xabar tarqatmagan.",
+          "Savdo kompaniyasi bayroq ilgani haqida matnda gap yo‘q.",
+          "Xato maqola chop etilgani emas, balki og‘zaki mish-mish ijtimoiy tarmoqqa ko‘chgani aytilgan."
+        ]
+      },
+      {
+        "id": "q_tr_b1_16_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshidagi xulosaga ko‘ra tasdiqlanmagan xabarlarga aldanmaslik uchun nima qilish kerak?",
+        "textRu": "Что, согласно выводу в третьем абзаце, нужно делать, чтобы не поддаться обману неподтверждённых новостей?",
+        "options": [
+          "Ijtimoiy tarmoqlardagi barcha mahalla guruhlaridan butunlay chiqib ketish kerak",
+          "Xabar qanchalik ishonarli ko‘rinmasin, uni ulashishdan oldin ishonchli manbadan tasdiqlatish va aniq dalil («somut kanıt») izlash kerak",
+          "Faqat keksa qo‘shnilar aytgan shivir-shivir xabarlarga tayanish kerak",
+          "Har qanday ta’mirlash ishini darhol yopilish belgisi deb qabul qilish kerak"
+        ],
+        "correctIndex": 1,
+        "explanation": "Uchinchi xatboshida «güvenilir bir kaynaktan teyit edilmeden paylaşıldığında kolayca yanılgıya yol açabilir. Somut kanıt aramak ... aldanmamızı önler» deyilgan.",
+        "explanationRu": "В третьем абзаце подчёркивается необходимость проверять сведения по надёжному источнику («güvenilir bir kaynak») и искать конкретные доказательства («somut kanıt»).",
+        "explanations": [
+          "Guruhlardan chiqib ketish emas, axborotni tekshirish tavsiya qilingan.",
+          "To‘g‘ri! Ishonchli manba orqali tekshirish va aniq dalil izlash muallifning asosiy xulosasidir.",
+          "Matn aynan tekshirilmagan «fısıltı» (shivir-shivir) ga ishonmaslikka chaqiradi.",
+          "Ta’mirlashni yopilish deb o‘ylash aynan matndagi yanglishish («yanılgı») edi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_16_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni to‘g‘ri turkcha tartibda joylashtiring («Aytishlaricha, yangi metro liniyasi kelasi bahor xizmatga ochilar ekan»):",
+      "textRu": "Расставьте слова в верном порядке («Как говорят, новая линия метро откроется для пассажиров следующей весной»):",
+      "orderedTokens": [
+        "Söylendiğine",
+        "göre",
+        "yeni",
+        "metro",
+        "hattı",
+        "önümüzdeki",
+        "bahar",
+        "hizmete",
+        "açılacakmış"
+      ],
+      "acceptedAnswers": [
+        "Söylendiğine göre yeni metro hattı önümüzdeki bahar hizmete açılacakmış",
+        "Söylendiğine göre yeni metro hattı önümüzdeki bahar hizmete açılacakmış."
+      ],
+      "explanation": "Kirish iborasi («Söylendiğine göre») boshida, ega («yeni metro hattı»), payt holi («önümüzdeki bahar») va Rivayet kesimi («hizmete açılacakmış») oxirida keladi.",
+      "explanationRu": "Вводное выражение «Söylendiğine göre» ставится в начале, затем подлежащее, обстоятельство времени и сказуемое в форме Rivayet («hizmete açılacakmış») в конце.",
+      "wrongFeedback": "Gapni «Söylendiğine göre» bilan boshlang, «hizmete açılacakmış» kesimini esa eng oxiriga qo‘ying.",
+      "wrongFeedbackRu": "Начните с «Söylendiğine göre» и поставьте сказуемое «hizmete açılacakmış» в самый конец."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_16_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 100,
+      "text": "O‘qish joyingizda, ishingizda yoki mahallangizda og‘izdan og‘izga tarqalib, keyin ishonchli manba orqali asl haqiqati ma’lum bo‘lgan biror voqea yoki xabar haqida kamida 100 so‘zlik turkcha matn yozing. Matnda «-ıyormuş», «-(y)acakmış», «-armış/-mazmış», «-mışmış» (yoki «-malıymış») shakllaridan hamda «söylendiğine göre», «güya / sözde», «aslında», «güvenilir kaynak», «abartmak», «yanılmak» kabi so‘zlardan foydalaning.",
+      "textRu": "Напишите текст на турецком языке (не менее 100 слов) о слухе на работе, в университете или районе, истинность которого удалось проверить через надёжный источник. Используйте формы «-ıyormuş», «-(y)acakmış», «-armış/-mazmış», «-mışmış» (или «-malıymış») и лексику «söylendiğine göre», «güya / sözde», «aslında», «güvenilir kaynak», «abartmak», «yanılmak».",
+      "contextSnippet": "Yordamchi qoliplar: Söylendiğine göre ... -ıyormuş / -acakmış | Güya ... -mışmış | Anlaşılan aslında ... | Güvenilir kaynaktan öğrenince ... | ... kontrol etmeliymişim",
+      "sampleResponse": "Geçen ay üniversitemizdeki yabancı diller merkezinde kulaktan kulağa çok şaşırtıcı bir söylenti yayıldı. Söylendiğine göre kütüphanenin gece çalışma salonu artık tamamen kapatılıyormuş ve sınav döneminde öğrenciler yalnızca sabah saatlerinde içeri alınacakmış. Hatta bazı kişiler sözde bütün eski bilgisayarlar çoktan kaldırılmışmış diye abartılı hikâyeler bile uyduruyordu. Oysa eski mezunların anlattığına göre bu salon yıllardır gece yarısına kadar açık kalır, öğrenciler orada sessizce ders çalışır ve hiç zaman kaybetmezmiş. Bu duyum bana biraz şüpheli geldiği için ertesi gün doğrudan öğrenci işlerinden bilgi aldım. Anlaşılan gerçekte salon kapanmıyormuş; yalnızca aydınlatma sistemi yenilenecekmiş ve çalışma iki gün içinde tamamlanacakmış. Haberlerin doğruluğunu güvenilir bir kaynaktan teyit etmeden, somut bilgiyle kanıtlamadan aktaranların ne kadar kolay yanıldığını görünce ben de her söylentiyi önce doğrulamalıymışım diye düşündüm; bu olay hepimize güzel bir ders oldu.",
+      "rubricCriteria": [
+        {
+          "id": "b1_16_w_c1",
+          "labelUz": "Matn kamida 100 ta tabiiy turkcha so‘zdan iborat bo‘lib, mish-mish, tekshiruv jarayoni va haqiqiy natija aniq bayon etilgan",
+          "labelRu": "Текст содержит не менее 100 турецких слов и последовательно раскрывает слух, проверку и реальный итог"
+        },
+        {
+          "id": "b1_16_w_c2",
+          "labelUz": "Kamida 4 xil Rivayet qo‘shma zamoni (-ıyormuş, -(y)acakmış, -armış/-mazmış, -mışmış yoki -malıymış) grammatik xatosiz ishlatilgan",
+          "labelRu": "Без ошибок употреблено не менее 4 форм Rivayet (-ıyormuş, -(y)acakmış, -armış/-mazmış, -mışmış или -malıymış)"
+        },
+        {
+          "id": "b1_16_w_c3",
+          "labelUz": "Dars lug‘atidan kamida 6 ta birlik (söylendiğine göre, kulaktan kulağa, sözde/güya, duyum, güvenilir kaynak, abartmak, yanılmak, kanıtlamak) qo‘llangan",
+          "labelRu": "Использовано минимум 6 лексических единиц урока (söylendiğine göre, kulaktan kulağa, sözde/güya, duyum, güvenilir kaynak, abartmak, yanılmak, kanıtlamak)"
+        },
+        {
+          "id": "b1_16_w_c4",
+          "labelUz": "«-yormuş» da lablangan unli uyg‘unligi va «-malıymış» da birlashtiruvchi «y» qoidasiga qat’iy rioya qilingan",
+          "labelRu": "Соблюдена гармония гласных в «-yormuş» и буферная «y» в «-malıymış»"
+        }
+      ],
+      "explanation": "Namunaviy matnda «kapatılıyormuş», «alınacakmış», «kaldırılmışmış», «kaybetmezmiş», «yenilenecekmiş» va «doğrulamalıymışım» kabi Rivayet shakllari ishonchli manba mavzusi bilan tabiiy birlashtirilgan.",
+      "explanationRu": "Образец естественно объединяет формы «kapatılıyormuş», «alınacakmış», «kaldırılmışmış», «kaybetmezmiş», «yenilenecekmiş» и «doğrulamalıymışım» в связном рассказе о проверке источника."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_16_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba «Qo‘shnimiz kelasi oy ko‘chayotgan ekan, hujjatlarni esa oldindan tasdiqlatishimiz kerak ekan» gapida unli uyg‘unligi va qo‘shimcha tartibida xato qildi. To‘g‘ri turkcha variantni tanlang:",
+      "textRu": "Ученик допустил ошибки в гармонии гласных и порядке аффиксов в формах Rivayet. Выберите верный турецкий вариант:",
+      "sentenceWithError": "Komşumuz gelecek ay taşınıyormış, biz de belgeleri önceden onaylatmalıyızmış.",
+      "options": [
+        "Komşumuz gelecek ay taşınıyormuş, biz de belgeleri önceden onaylatmalıymışız.",
+        "Komşumuz gelecek ay taşınıyormış, biz de belgeleri önceden onaylatmalıymışız.",
+        "Komşumuz gelecek ay taşınıyormuş, biz de belgeleri önceden onaylatmalımışız.",
+        "Komşumuz gelecek ay taşınıyorımış, biz de belgeleri önceden onaylatmalıyızmış."
+      ],
+      "correctIndex": 0,
+      "explanation": "«-yor» dan keyin lablangan unli uyg‘unligi sababli har doim «-muş» («taşınıyormuş»), «-malı» dan keyin esa «y» + «-mış» + «-ız» («onaylatmalıymışız») keladi.",
+      "explanationRu": "После «-yor» (гласная o) всегда идёт «-muş» («taşınıyormuş»), а в «-malı» сначала буферная «y», затем «-mış», и в конце личный аффикс «-ız»: «onaylatmalıymışız».",
+      "explanations": [
+        "To‘g‘ri! Ikkala Rivayet shakli ham («taşınıyormuş» va «onaylatmalıymışız») mukammal to‘g‘ri.",
+        "«taşınıyormış» xato: «o» lablangan unlisidan keyin «-muş» bo‘lishi shart.",
+        "«onaylatmalımışız» da unlidan keyingi birlashtiruvchi «y» tushib qolgan.",
+        "Ikkala fe’lda ham («taşınıyorımış» va «onaylatmalıyızmış») qo‘shimcha shakli va tartibi xato."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_16_001",
+      "lemma": "-ıyormuş / -iyormuş",
+      "pos": "ifade",
+      "uz": "...ayotgan ekan / emish (hozirgi zamon rivoyat shakli)",
+      "ru": "оказывается, сейчас делает / говорят, что делает",
+      "exampleTr": "Belediye sokağımızdaki eski parkı bu ay tamamen yeniliyormuş; haberi sabah muhtardan duydum.",
+      "exampleUz": "Hokimlik ko‘chamizdagi eski bog‘ni shu oy butunlay yangilayotgan ekan; bu xabarni ertalab mahalla raisidan eshitdim.",
+      "exampleRu": "Оказывается, мэрия в этом месяце полностью обновляет старый парк на нашей улице; я узнал об этом утром от главы квартала.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_002",
+      "lemma": "-mışmış / -mişmiş",
+      "pos": "ifade",
+      "uz": "...gan emish / go‘yo ...ganmish (ishonchsizlik yoki eshitilgan o‘tgan zamon)",
+      "ru": "якобы сделал, по слухам уже сделал (оттенок сомнения или пересказа)",
+      "exampleTr": "Sözde raporu dün gece bitirmişmiş ama dosyayı hâlâ sisteme yüklememiş.",
+      "exampleUz": "Go‘yo hisobotni kecha kechasi tugatganmish, lekin faylni hali ham tizimga yuklamabdi.",
+      "exampleRu": "Он якобы закончил отчёт вчера вечером, но до сих пор не загрузил файл в систему.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_003",
+      "lemma": "-armış / -ermiş",
+      "pos": "ifade",
+      "uz": "...ar ekan / ...armish (keng zamon rivoyat shakli)",
+      "ru": "говорят, обычно делает / оказывается, имеет привычку",
+      "exampleTr": "Bu fırının ustası her sabah saat dörtte kalkar ve taze simit yaparmış.",
+      "exampleUz": "Bu novvoyxonaning ustasi har tong soat to‘rtda turar va yangi simit pishirar ekan.",
+      "exampleRu": "Говорят, мастер этой пекарни каждое утро встаёт в четыре часа и печёт свежие симиты.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_004",
+      "lemma": "-mazmış / -mezmiş",
+      "pos": "ifade",
+      "uz": "...mas ekan / ...masmish (keng zamon inkor rivoyat shakli)",
+      "ru": "говорят, обычно не делает / оказывается, никогда не делает",
+      "exampleTr": "Usta marangoz siparişlerini asla eksik teslim etmezmiş; müşteriler yıllardır onun titizliğini övermiş.",
+      "exampleUz": "Mohir duradgor buyurtmalarini aslo chala topshirmas ekan; mijozlar yillardan beri uning puxtaligini maqtar ekan.",
+      "exampleRu": "Говорят, искусный столяр никогда не сдаёт заказы недоделанными; клиенты годами хвалят его аккуратность.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_005",
+      "lemma": "-malıymış / -meliymiş",
+      "pos": "ifade",
+      "uz": "...ishi kerak ekan (zarurat maylining rivoyat shakli)",
+      "ru": "оказывается, нужно было сделать / говорят, следует сделать",
+      "exampleTr": "Müzeye giriş için biletleri bir gün önceden çevrim içi almalıymışız; gişe görevlisi bunu bize yeni söyledi.",
+      "exampleUz": "Muzeyga kirish uchun chiptalarni bir kun oldin onlayn sotib olishimiz kerak ekan; kassa xodimi buni bizga endi aytdi.",
+      "exampleRu": "Оказывается, билеты в музей нужно было купить онлайн за день; кассир только что сказал нам об этом.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_006",
+      "lemma": "-saymış / -seymiş",
+      "pos": "ifade",
+      "uz": "...sa ekan / ...ganida ekan (shart maylining rivoyat shakli)",
+      "ru": "если бы только сделал, говорят, стоило бы сделать",
+      "exampleTr": "Erken başvursaymış yurtta tek kişilik oda alma şansı çok daha yüksek olacakmış.",
+      "exampleUz": "Erta ariza topshirganida ekan, yotoqxonada bir kishilik xona olish imkoniyati ancha yuqori bo‘lar ekan.",
+      "exampleRu": "Говорят, если бы он подал заявку раньше, шансов получить одноместную комнату в общежитии было бы намного больше.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_007",
+      "lemma": "rivayet",
+      "pos": "isim",
+      "uz": "rivoyat; eshitilgan zamon shakli",
+      "ru": "предание, молва; пересказывательная форма глагола",
+      "exampleTr": "Eski bir rivayete göre bu tepedeki çeşmeden su içenler şehre mutlaka geri dönermiş.",
+      "exampleUz": "Qadimgi bir rivoyatga ko‘ra bu tepalikdagi buloqdan suv ichganlar shaharga albatta qaytib kelarmish.",
+      "exampleRu": "Согласно старинному преданию, те, кто выпьет воды из этого источника на холме, обязательно вернутся в город.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_008",
+      "lemma": "dedikodu",
+      "pos": "isim",
+      "uz": "mish-mish, g‘iybat",
+      "ru": "сплетни, слухи, пересуды",
+      "exampleTr": "İş yerinde dolaşan dedikodulara inanmak yerine resmî duyuruyu beklemek daha doğrudur.",
+      "exampleUz": "Ish joyida yurgan mish-mishlarga ishonish o‘rniga rasmiy e’lonni kutish to‘g‘riroqdir.",
+      "exampleRu": "Вместо того чтобы верить слухам на работе, правильнее дождаться официального объявления.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_009",
+      "lemma": "söylendiğine göre",
+      "pos": "ifade",
+      "uz": "aytishlaricha, gap-so‘zlarga qaraganda",
+      "ru": "как говорят, по слухам",
+      "exampleTr": "Söylendiğine göre tarihî vapur iskelesi restorasyondan sonra sonbaharda yeniden açılacakmış.",
+      "exampleUz": "Aytishlaricha, tarixiy kema bandargohi ta’mirlashdan so‘ng kuzda qayta ochilar ekan.",
+      "exampleRu": "Как говорят, исторический паромный причал снова откроется осенью после реставрации.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_010",
+      "lemma": "anlaşılan",
+      "pos": "zarf",
+      "uz": "ko‘rinishidan, ma’lum bo‘lishicha",
+      "ru": "по-видимому, судя по всему, как видно",
+      "exampleTr": "Anlaşılan bugün trafik çok yoğunmuş; arkadaşlarımız toplantıya yarım saat geç katılacak.",
+      "exampleUz": "Ko‘rinishidan bugun tirbandlik juda kuchli ekan, do‘stlarimiz yig‘ilishga yarim soat kech qo‘shiladi.",
+      "exampleRu": "По-видимому, сегодня на дорогах сильные пробки, наши друзья присоединятся к встрече на полчаса позже.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_011",
+      "lemma": "görünüşe göre",
+      "pos": "ifade",
+      "uz": "ko‘rinishidan, tashqi alomatlarga qaraganda",
+      "ru": "судя по всему, по всей видимости",
+      "exampleTr": "Görünüşe göre yeni sergi beklediğimizden çok daha fazla ziyaretçi çekiyormuş.",
+      "exampleUz": "Ko‘rinishidan yangi ko‘rgazma kutganimizdan ancha ko‘p tashrif buyuruvchini jalb qilayotgan ekan.",
+      "exampleRu": "Судя по всему, новая выставка привлекает гораздо больше посетителей, чем мы ожидали.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_012",
+      "lemma": "sözde",
+      "pos": "sıfat",
+      "uz": "go‘yo, og‘izdagi, soxta",
+      "ru": "якобы, так называемый, мнимый",
+      "exampleTr": "Sözde büyük bir indirim yapmışlar ama ürünün fiyatı geçen haftakiyle neredeyse aynı.",
+      "exampleUz": "Go‘yo katta chegirma qilishganmish, lekin mahsulot narxi o‘tgan haftadagi bilan deyarli bir xil.",
+      "exampleRu": "Они якобы устроили большую распродажу, но цена товара почти такая же, как на прошлой неделе.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_013",
+      "lemma": "güya",
+      "pos": "zarf",
+      "uz": "go‘yo, emishki (kinoya va shubha)",
+      "ru": "якобы, будто бы (с иронией или недоверием)",
+      "exampleTr": "Güya bütün hafta sonu sınava çalışmış ama temel kavramları bile hatırlayamıyor.",
+      "exampleUz": "Go‘yo butun dam olish kuni imtihonga tayyorlanganmish, lekin asosiy tushunchalarni ham eslay olmayapti.",
+      "exampleRu": "Он якобы все выходные готовился к экзамену, но не может вспомнить даже базовые понятия.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_014",
+      "lemma": "aslında",
+      "pos": "zarf",
+      "uz": "aslida, haqiqatda",
+      "ru": "на самом деле, вообще-то, по сути",
+      "exampleTr": "Herkes onun çok sert biri olduğunu sanıyormuş ama aslında son derece yardımsevermiş.",
+      "exampleUz": "Hamma uni juda qattiqqo‘l deb o‘ylar ekan, ammo aslida nihoyatda mehribon ekan.",
+      "exampleRu": "Все думали, что он очень строгий человек, но на самом деле он оказался чрезвычайно отзывчивым.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_015",
+      "lemma": "gerçekte",
+      "pos": "zarf",
+      "uz": "haqiqatda, amalda",
+      "ru": "в действительности, на деле",
+      "exampleTr": "Haberde bina tamamen yıkılmış gibi anlatılmış ama gerçekte yalnızca çatısı hasar görmüş.",
+      "exampleUz": "Xabarda bino butunlay qulagandek tasvirlangan, lekin haqiqatda faqat tomi zarar ko‘rgan ekan.",
+      "exampleRu": "В новости описали так, будто здание полностью разрушено, но в действительности пострадала только крыша.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_016",
+      "lemma": "kulaktan kulağa",
+      "pos": "zarf",
+      "uz": "og‘izdan og‘izga, bir-biridan eshitib",
+      "ru": "из уст в уста, по сарафанному радио",
+      "exampleTr": "Küçük lokantanın lezzeti kulaktan kulağa yayılmış, artık hafta sonları yer bulunmuyormuş.",
+      "exampleUz": "Kichik oshxonaning mazasi og‘izdan og‘izga tarqalibdi, endi dam olish kunlari joy topilmas ekan.",
+      "exampleRu": "Слава о вкусной кухне маленького ресторана разнеслась из уст в уста, и теперь по выходным там не найти свободных мест.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_017",
+      "lemma": "haber almak",
+      "pos": "fiil",
+      "uz": "xabar topmoq, ma’lumot olmoq",
+      "ru": "получать известия, узнавать новости",
+      "exampleTr": "Yurt dışına taşınan kuzenimden dün nihayet haber aldık; yeni işine çok çabuk alışmış.",
+      "exampleUz": "Xorijga ko‘chgan amakivachchamdan kecha nihoyat xabar oldik, yangi ishiga juda tez ko‘nikibdi.",
+      "exampleRu": "Вчера мы наконец получили весточку от двоюродного брата, переехавшего за границу: он очень быстро освоился на новой работе.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_018",
+      "lemma": "duyum",
+      "pos": "isim",
+      "uz": "eshitilgan xabar, norasmiy darak",
+      "ru": "слух, неофициальная информация",
+      "exampleTr": "Sadece birkaç duyuma dayanarak bu kadar önemli bir kararı hemen açıklayamayız.",
+      "exampleUz": "Faqat bir nechta norasmiy gapga tayanib bunday muhim qarorni darhol e’lon qila olmaymiz.",
+      "exampleRu": "Опираясь лишь на отдельные слухи, мы не можем сразу объявлять столь важное решение.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_019",
+      "lemma": "kaynak",
+      "pos": "isim",
+      "uz": "manba, asos",
+      "ru": "источник, первоисточник",
+      "exampleTr": "Sosyal medyada okuduğun bir bilgiyi paylaşmadan önce mutlaka güvenilir bir kaynaktan kontrol et.",
+      "exampleUz": "Ijtimoiy tarmoqlarda o‘qigan ma’lumotingni ulashishdan oldin albatta ishonchli manbadan tekshir.",
+      "exampleRu": "Прежде чем делиться информацией из соцсетей, обязательно проверь её в надёжном источнике.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_020",
+      "lemma": "ispatlamak",
+      "pos": "fiil",
+      "uz": "isbotlamoq, dalillamoq",
+      "ru": "доказывать, подтверждать фактами",
+      "exampleTr": "Araştırmacı ekibin sunduğu belgeler bu tarihî rivayetin doğru olduğunu ispatladı.",
+      "exampleUz": "Tadqiqotchilar jamoasi taqdim etgan hujjatlar bu tarixiy rivoyatning to‘g‘riligini isbotladi.",
+      "exampleRu": "Документы, представленные исследовательской группой, доказали правдивость этого исторического предания.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_021",
+      "lemma": "kanıt",
+      "pos": "isim",
+      "uz": "dalil, isbot",
+      "ru": "доказательство, улика, свидетельство",
+      "exampleTr": "Gazeteci iddiasını destekleyecek somut bir kanıt göstermeden haberi yayımlamak istemedi.",
+      "exampleUz": "Jurnalist o‘z da’vosini tasdiqlovchi aniq dalil ko‘rsatmasdan xabarni chop etishni istamadi.",
+      "exampleRu": "Журналист не захотел публиковать новость, не представив убедительных доказательств своего утверждения.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_022",
+      "lemma": "kanıtlamak",
+      "pos": "fiil",
+      "uz": "dalillamoq, isbotlab bermoq",
+      "ru": "доказывать, обосновывать доказательствами",
+      "exampleTr": "Yeni arkeolojik kazılar bu bölgede beş bin yıl önce yerleşim olduğunu kanıtlamış.",
+      "exampleUz": "Yangi arxeologik qazishmalar bu hududda besh ming yil avval aholi yashaganini isbotlabdi.",
+      "exampleRu": "Новые археологические раскопки доказали, что пять тысяч лет назад в этом регионе было поселение.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_023",
+      "lemma": "şüphe",
+      "pos": "isim",
+      "uz": "shubha, gumon",
+      "ru": "сомнение, подозрение",
+      "exampleTr": "İki farklı tanığın anlattıkları birbiriyle çelişince dinleyenlerin içinde büyük bir şüphe uyandı.",
+      "exampleUz": "Ikki turli guvohning hikoyasi bir-biriga zid kelgach, tinglovchilarda katta shubha uyg‘ondi.",
+      "exampleRu": "Когда рассказы двух свидетелей разошлись, у слушателей возникло сильное сомнение.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_024",
+      "lemma": "şüphelenmek",
+      "pos": "fiil",
+      "uz": "shubhalanmoq, gumonsiramoq",
+      "ru": "подозревать, сомневаться",
+      "exampleTr": "Hesabına tanımadığı bir şehirden giriş yapıldığını görünce hemen bir sorundan şüphelendi.",
+      "exampleUz": "Hisobiga notanish shahardan kirilganini ko‘rgach, darhol biror muammodan shubhalandi.",
+      "exampleRu": "Увидев вход в свой аккаунт из незнакомого города, он сразу заподозрил неладное.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_025",
+      "lemma": "şüpheli",
+      "pos": "sıfat",
+      "uz": "shubhali, gumonli",
+      "ru": "подозрительный, сомнительный",
+      "exampleTr": "Kaynağı belirsiz ve şüpheli haberlere itibar etmeden önce resmî açıklamaları okumalıyız.",
+      "exampleUz": "Manbasi noaniq va shubhali xabarlarga ishonishdan avval rasmiy bayonotlarni o‘qishimiz kerak.",
+      "exampleRu": "Прежде чем доверять сомнительным новостям без указания источника, нам следует читать официальные сообщения.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_026",
+      "lemma": "inanılır",
+      "pos": "sıfat",
+      "uz": "ishonarli, aqlga sig‘adigan",
+      "ru": "правдоподобный, заслуживающий доверия",
+      "exampleTr": "Bize anlattığı mazeret ilk bakışta pek inanılır gelmedi ama belgeyi görünce ikna olduk.",
+      "exampleUz": "Bizga aytgan bahonasi ilk qarashda uncha ishonarli tuyulmadi, ammo hujjatni ko‘rgach ishondik.",
+      "exampleRu": "Оправдание, которое он нам рассказал, сначала показалось не слишком правдоподобным, но, увидев документ, мы поверили.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_027",
+      "lemma": "güvenilir",
+      "pos": "sıfat",
+      "uz": "ishonchli, e’tiborli",
+      "ru": "надёжный, достоверный",
+      "exampleTr": "Güncel ekonomik verileri takip etmek için yalnızca güvenilir kurumların raporlarını okuyorum.",
+      "exampleUz": "Dolzarb iqtisodiy ma’lumotlarni kuzatish uchun faqat ishonchli tashkilotlar hisobotlarini o‘qiyman.",
+      "exampleRu": "Чтобы следить за актуальными экономическими данными, я читаю отчёты только надёжных организаций.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_028",
+      "lemma": "abartmak",
+      "pos": "fiil",
+      "uz": "bo‘rttirmoq, mubolag‘a qilmoq",
+      "ru": "преувеличивать, раздувать",
+      "exampleTr": "Kerem yaşadığı basit olayları bile anlatırken biraz abartırmış, arkadaşları buna hep gülermiş.",
+      "exampleUz": "Kerem boshidan o‘tgan oddiy voqealarni ham aytib berayotganda biroz bo‘rttirar ekan, do‘stlari bunga doim kular ekan.",
+      "exampleRu": "Говорят, Керем слегка преувеличивает, даже рассказывая самые простые истории, и друзья всегда над этим смеются.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_029",
+      "lemma": "abartılı",
+      "pos": "sıfat",
+      "uz": "bo‘rttirilgan, mubolag‘ali",
+      "ru": "преувеличенный, чрезмерный",
+      "exampleTr": "Reklam metnindeki abartılı vaatler yüzünden pek çok müşteri ürüne temkinli yaklaşıyor.",
+      "exampleUz": "Reklama matnidagi bo‘rttirilgan va’dalar tufayli ko‘plab xaridorlar mahsulotga ehtiyotkorlik bilan yondashmoqda.",
+      "exampleRu": "Из-за преувеличенных обещаний в тексте рекламы многие покупатели относятся к товару настороженно.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_030",
+      "lemma": "uydurmak",
+      "pos": "fiil",
+      "uz": "to‘qib chiqarmoq, uydirmoq",
+      "ru": "выдумывать, сочинять (небылицы)",
+      "exampleTr": "Geciktiği için karmaşık bir hikâye uydurmuş ama gerçek sebebi kısa sürede ortaya çıktı.",
+      "exampleUz": "Kechikkani uchun murakkab bir hikoya to‘qib chiqargan ekan, ammo asl sababi tez orada ma’lum bo‘ldi.",
+      "exampleRu": "Из-за опоздания он выдумал сложную историю, но истинная причина вскоре выяснилась.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_031",
+      "lemma": "uydurma",
+      "pos": "sıfat",
+      "uz": "uydirma, to‘qima, yolg‘on",
+      "ru": "вымышленный, надуманный, сфабрикованный",
+      "exampleTr": "İnternette dolaşan bu uydurma haberin hiçbir gerçekliği olmadığı kısa sürede anlaşıldı.",
+      "exampleUz": "Internetda tarqalgan bu uydirma xabarning hech qanday asosi yo‘qligi tez orada ma’lum bo‘ldi.",
+      "exampleRu": "Вскоре выяснилось, что эта вымышленная новость, гулявшая в интернете, не имеет под собой никакой основы.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_032",
+      "lemma": "aktarım",
+      "pos": "isim",
+      "uz": "yetkazish, naql qilish, ko‘chirib aytish",
+      "ru": "передача, пересказ, трансляция",
+      "exampleTr": "Sözlü aktarım sırasında küçük ayrıntılar çoğu zaman değişir ve farklı biçimlerde hatırlanır.",
+      "exampleUz": "Og‘zaki yetkazish jarayonida mayda tafsilotlar ko‘pincha o‘zgaradi va turlicha eslab qolinadi.",
+      "exampleRu": "При устной передаче мелкие детали часто меняются и запоминаются по-разному.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_033",
+      "lemma": "nakletmek",
+      "pos": "fiil",
+      "uz": "naql qilmoq, bayon qilib bermoq",
+      "ru": "пересказывать, излагать, передавать",
+      "exampleTr": "Tarihçi yaşlı köylülerin anlattığı eski anıları kitapta olduğu gibi nakletmiş.",
+      "exampleUz": "Tarixchi keksa qishloqliklar aytib bergan eski xotiralarni kitobda qanday bo‘lsa shunday naql qilgan ekan.",
+      "exampleRu": "Историк передал в книге старые воспоминания пожилых сельчан именно так, как они их рассказывали.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_034",
+      "lemma": "fısıltı",
+      "pos": "isim",
+      "uz": "shivir-shivir, pichirlash",
+      "ru": "шёпот, перешёптывание",
+      "exampleTr": "Salonda ışıklar sönünce arka sıralardaki fısıltılar hemen kesildi ve oyun başladı.",
+      "exampleUz": "Zalda chiroqlar o‘chgach, orqa qatorlardagi shivir-shivirlar darhol tindi va spektakl boshlandi.",
+      "exampleRu": "Как только в зале погас свет, перешёптывание в задних рядах сразу стихло, и спектакль начался.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_035",
+      "lemma": "hayret etmek",
+      "pos": "fiil",
+      "uz": "hayratlanmoq, taajjublanmoq",
+      "ru": "изумляться, удивляться, поражаться",
+      "exampleTr": "Altı ayda bu kadar akıcı Türkçe konuşmaya başlamasına sınıf arkadaşları bile hayret etmiş.",
+      "exampleUz": "Olti oyda shunchalik ravon turkcha gapira boshlaganiga sinfdoshlari ham hayratlanibdi.",
+      "exampleRu": "Даже одноклассники удивились тому, что всего за полгода он заговорил по-турецки так бегло.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_036",
+      "lemma": "hayret",
+      "pos": "isim",
+      "uz": "hayrat, taajjub",
+      "ru": "изумление, удивление",
+      "exampleTr": "Eski fabrikanın bir kültür merkezine dönüştüğünü görünce büyük bir hayret yaşadım.",
+      "exampleUz": "Eski fabrikaning madaniyat markaziga aylanganini ko‘rib katta hayratga tushdim.",
+      "exampleRu": "Я испытал огромное удивление, увидев, что старую фабрику превратили в культурный центр.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_037",
+      "lemma": "aldanmak",
+      "pos": "fiil",
+      "uz": "aldanmoq, chalg‘imoq",
+      "ru": "обманываться, поддаваться обману",
+      "exampleTr": "Sadece dış görünüşe bakarak karar verenler bazen kolayca aldanabiliyor.",
+      "exampleUz": "Faqat tashqi ko‘rinishga qarab qaror chiqaradiganlar ba’zan osonlikcha aldanib qolishi mumkin.",
+      "exampleRu": "Те, кто судит только по внешности, иногда легко обманываются.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_038",
+      "lemma": "yanılmak",
+      "pos": "fiil",
+      "uz": "adashmoq, yanglishmoq",
+      "ru": "ошибаться, заблуждаться",
+      "exampleTr": "İlk toplantıda onun hakkında yanlış bir izlenim edinmiştim, zamanla yanıldığımı anladım.",
+      "exampleUz": "Birinchi uchrashuvda u haqida noto‘g‘ri taassurot olgan edim, vaqt o‘tib yanglishganimni tushundim.",
+      "exampleRu": "На первой встрече у меня сложилось о нём неверное впечатление, но со временем я понял, что ошибался.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_039",
+      "lemma": "yanılgı",
+      "pos": "isim",
+      "uz": "yanglishish, xato tasavvur",
+      "ru": "заблуждение, ошибка",
+      "exampleTr": "Yabancı bir dilin yalnızca kelime ezberleyerek öğrenileceğini düşünmek büyük bir yanılgıdır.",
+      "exampleUz": "Chet tilini faqat so‘z yodlash bilan o‘rganish mumkin deb o‘ylash katta yanglishishdir.",
+      "exampleRu": "Думать, что иностранный язык можно выучить только заучиванием слов, — большое заблуждение.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_16_040",
+      "lemma": "yayılmak",
+      "pos": "fiil",
+      "uz": "tarqalmoq, yoyilmoq",
+      "ru": "распространяться, разноситься",
+      "exampleTr": "Şirketin yeni bir ofis açacağı haberi çalışanlar arasında birkaç saat içinde yayılmış.",
+      "exampleUz": "Kompaniya yangi ofis ochishi haqidagi xabar xodimlar orasida bir necha soat ichida tarqalibdi.",
+      "exampleRu": "Новость о том, что компания откроет новый офис, разнеслась среди сотрудников за пару часов.",
+      "topic": "Qo‘shma zamonlar — Rivayet (-ıyormuş, -mışmış, -(y)acakmış, -armış)",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_16_1",
+      "front": "Söylendiğine göre",
+      "ipa": "[söy-len-di-i-NE gö-re]",
+      "partOfSpeech": "ifade",
+      "backUz": "Aytishlaricha, gap-so‘zlarga qaraganda",
+      "backRu": "Как говорят, по слухам",
+      "example": "Söylendiğine göre bu tarihî müze gelecek ay tamamen ücretsiz olacakmış.",
+      "exampleUz": "Aytishlaricha, bu tarixiy muzey kelasi oy butunlay bepul bo‘lar ekan.",
+      "exampleRu": "Как говорят, в следующем месяце вход в этот исторический музей станет бесплатным."
+    },
+    {
+      "id": "fc_tr_b1_16_2",
+      "front": "Anlaşılan",
+      "ipa": "[an-la-şı-LAN]",
+      "partOfSpeech": "zarf",
+      "backUz": "Ko‘rinishidan, ma’lum bo‘lishicha",
+      "backRu": "По-видимому, как видно",
+      "example": "Anlaşılan bugün köprüde yoğun trafik varmış, toplantı biraz geç başlayacak.",
+      "exampleUz": "Ko‘rinishidan bugun ko‘prikda tirbandlik kuchli ekan, yig‘ilish biroz kech boshlanadi.",
+      "exampleRu": "По-видимому, сегодня на мосту сильная пробка, встреча начнётся немного позже."
+    },
+    {
+      "id": "fc_tr_b1_16_3",
+      "front": "Güya",
+      "ipa": "[GÜ-ya]",
+      "partOfSpeech": "zarf",
+      "backUz": "Go‘yo, emishki (kinoya va shubha)",
+      "backRu": "Якобы, будто бы (с иронией)",
+      "example": "Güya bütün hafta sonu raporu yazmışmış ama elinde tek bir sayfa bile yok.",
+      "exampleUz": "Go‘yo butun dam olish kuni hisobotni yozganmish, lekin qo‘lida bir varaq ham yo‘q.",
+      "exampleRu": "Он якобы все выходные писал отчёт, но у него нет ни единой страницы."
+    },
+    {
+      "id": "fc_tr_b1_16_4",
+      "front": "Kulaktan kulağa",
+      "ipa": "[ku-lak-TAN ku-la-a]",
+      "partOfSpeech": "zarf",
+      "backUz": "Og‘izdan og‘izga, bir-biridan eshitib",
+      "backRu": "Из уст в уста, по сарафанному радио",
+      "example": "Küçük lokantanın ünü kulaktan kulağa yayılmış, artık akşamları yer bulunmuyormuş.",
+      "exampleUz": "Kichik oshxonaning shuhrati og‘izdan og‘izga tarqalibdi, endi kechqurunlari joy topilmas ekan.",
+      "exampleRu": "Слава маленького ресторана разнеслась из уст в уста, и по вечерам там уже нет свободных мест."
+    },
+    {
+      "id": "fc_tr_b1_16_5",
+      "front": "Duyum",
+      "ipa": "[du-YUM]",
+      "partOfSpeech": "isim",
+      "backUz": "Eshitilgan xabar, norasmiy darak",
+      "backRu": "Слух, неофициальное сведение",
+      "example": "Sadece doğrulanmamış bir duyuma dayanarak hemen karar vermemeliyiz.",
+      "exampleUz": "Faqat tasdiqlanmagan norasmiy gapga tayanib darhol qaror chiqarmasligimiz kerak.",
+      "exampleRu": "Нам не следует спешить с выводами, опираясь лишь на неподтверждённый слух."
+    },
+    {
+      "id": "fc_tr_b1_16_6",
+      "front": "Kanıtlamak",
+      "ipa": "[ka-nıt-la-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Dalillamoq, isbotlab bermoq",
+      "backRu": "Доказывать, подтверждать фактами",
+      "example": "Yeni belgeler bu eski şehir rivayetinin gerçek bir olaya dayandığını kanıtlamış.",
+      "exampleUz": "Yangi hujjatlar bu eski shahar rivoyati haqiqiy voqeaga asoslanganini isbotlabdi.",
+      "exampleRu": "Новые документы доказали, что это старинное городское предание основано на реальных событиях."
+    },
+    {
+      "id": "fc_tr_b1_16_7",
+      "front": "Abartmak",
+      "ipa": "[a-bart-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Bo‘rttirmoq, mubolag‘a qilmoq",
+      "backRu": "Преувеличивать, раздувать",
+      "example": "Olayları anlatırken biraz abartırmış, bu yüzden arkadaşları ona hemen inanmazmış.",
+      "exampleUz": "Voqealarni aytib berayotganda biroz bo‘rttirar ekan, shuning uchun do‘stlari unga darhol ishonmas ekan.",
+      "exampleRu": "Говорят, он немного преувеличивает в рассказах, поэтому друзья не сразу ему верят."
+    },
+    {
+      "id": "fc_tr_b1_16_8",
+      "front": "Yanılgı",
+      "ipa": "[ya-nıl-GI]",
+      "partOfSpeech": "isim",
+      "backUz": "Yanglishish, xato tasavvur",
+      "backRu": "Заблуждение, ошибочное представление",
+      "example": "Her sosyal medya paylaşımını doğru sanmak günümüzde çok yaygın bir yanılgıdır.",
+      "exampleUz": "Ijtimoiy tarmoqdagi har bir postni to‘g‘ri deb o‘ylash bugungi kunda keng tarqalgan yanglishishdir.",
+      "exampleRu": "Считать правдой любую публикацию в соцсетях — очень распространённое сегодня заблуждение."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_16_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emre: Duyduğuma göre bu restoranın aşçısı yemek tariflerini yıllardır kimseyle paylaşmazmış, doğru mu?",
+        "Ceren: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Kafeda eshitilgan mish-mishni ishonchli ma’lumot va Rivayet shakllari bilan aniqlashtiruvchi eng tabiiy javobni tanlang:",
+      "textRu": "Выберите наиболее естественную реплику, уточняющую услышанный слух с помощью форм Rivayet и надёжного источника:",
+      "options": [
+        "Aslında ben de öyle sanıyordum ama dün dergideki röportajını okudum; gelecek ay bütün tariflerini içeren bir kitap çıkaracakmış!",
+        "Hayır, yemek tariflerini dün akşam bizzat ben yazdım, o yüzden hiç kimse okumuyordu.",
+        "Evet, aşçı her sabah metroya biniyordu çünkü restoran çoktan kapatılmıştı.",
+        "Sözde restoranın sıcak çayı çok kaynakmış ama ben hiç kahve içmem."
+      ],
+      "correctIndex": 0,
+      "explanation": "O‘z taxmini («sanıyordum») bilan jurnaldan o‘qigan yangi ma’lumotni («kitap çıkaracakmış») qiyoslash B1 muloqotiga to‘liq mos keladi.",
+      "explanationRu": "Сопоставление прежнего мнения («sanıyordum») с новой информацией из интервью («kitap çıkaracakmış») — идеально естественный ответ уровня B1.",
+      "explanations": [
+        "To‘g‘ri! «Aslında ben de öyle sanıyordum» + «kitap çıkaracakmış» rivoyat ohangini a’lo darajada beradi.",
+        "Savol oshpazning odati haqida, suhbatdoshning o‘zi retsept yozgani mavzuga mos emas.",
+        "Restoran yopilgani va metroga chiqish savolga javob bermaydi.",
+        "«kaynak» so‘zi «qaynoq» ma’nosida xato qo‘llangan (yalancı eş değer tuzog‘i)."
+      ]
+    },
+    {
+      "id": "q_tr_b1_16_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Rivayet nutqida tez-tez qo‘llanadigan iboralarni aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте частотные выражения дискурса Rivayet с их точным значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "söylendiğine göre",
+          "right": "aytishlaricha, gap-so‘zlarga qaraganda"
+        },
+        {
+          "id": "p2",
+          "left": "güya",
+          "right": "go‘yo, emishki (kinoya va shubha)"
+        },
+        {
+          "id": "p3",
+          "left": "kulaktan kulağa",
+          "right": "og‘izdan og‘izga, bir-biridan eshitib"
+        },
+        {
+          "id": "p4",
+          "left": "yanılgı",
+          "right": "yanglishish, xato tasavvur"
+        }
+      ],
+      "explanation": "söylendiğine göre = aytishlaricha, güya = go‘yo/emishki, kulaktan kulağa = og‘izdan og‘izga, yanılgı = yanglishish.",
+      "explanationRu": "söylendiğine göre — как говорят, güya — якобы, kulaktan kulağa — из уст в уста, yanılgı — заблуждение."
+    },
+    {
+      "id": "q_tr_b1_16_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "«Sözde raporu dün gece bitirmişmiş ama dosyayı hâlâ sisteme yüklememiş» gapidagi «bitirmişmiş» shakli qanday ma’no ohangini beradi?",
+      "textRu": "Какой смысловой оттенок передаёт форма «bitirmişmiş» в предложении «Sözde raporu dün gece bitirmişmiş ama dosyayı hâlâ sisteme yüklememiş»?",
+      "options": [
+        "So‘zlovchi hisobot kecha tugaganini o‘z ko‘zi bilan ko‘rib tasdiqlamoqda",
+        "So‘zlovchi bu da’voga ishonmayotganini, kinoya va shubha bilan takrorlayotganini bildirmoqda",
+        "So‘zlovchi kelasi hafta hisobot tugashi haqida rasmiy e’lon bermoqda",
+        "So‘zlovchi o‘tmishdagi doimiy odatni iliq sog‘inch bilan eslamoqda"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ikki karra rivoyat shakli («-mışmış») va «sözde / güya» so‘zlari birgalikda kuchli shubha, ishonchsizlik va kinoyani ifodalaydi.",
+      "explanationRu": "Удвоенная форма «-mışmış» вместе со словом «sözde» выражает явное сомнение, недоверие и иронию по поводу чужого заявления.",
+      "explanations": [
+        "O‘z ko‘zi bilan ko‘rilgan voqea oddiy «bitirdi» bilan aytiladi.",
+        "To‘g‘ri! «sözde ... bitirmişmiş» aynan ishonchsizlik va kinoya ohangini beradi.",
+        "Kelasi zamon rejasi «bitirecekmiş» bilan ifodalanadi.",
+        "O‘tmish odati «bitirirdi» (-ardı) bilan beriladi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_16_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Avvalgi rahbarimiz uchrashuvlarga aslo kechikmas ekan; aytishlaricha, hamma uning tartibliligini maqtar ekan» gapining eng tabiiy Rivayet shakli qaysi?",
+    "textRu": "Закрепление: выберите наиболее естественный вариант с формами Rivayet для фразы «Говорят, наш прежний руководитель никогда не опаздывал на встречи, и все хвалили его пунктуальность»:",
+    "options": [
+      "Eski yöneticimiz randevularına asla geç kalmazmış; söylendiğine göre herkes onun dakikliğini övermiş.",
+      "Eski yöneticimiz randevularına asla geç kalmıyordu; söylendiğine göre herkes onun dakikliğini övdü.",
+      "Eski yöneticimiz randevularına asla geç kalmayacaktı; söylendiğine göre herkes onun dakikliğini övecek.",
+      "Eski yöneticimiz randevularına asla geç kalmamışmış; söylendiğine göre herkes onun dakikliğini övmeliymiş."
+    ],
+    "correctIndex": 0,
+    "explanation": "Eshitilgan doimiy odat va xususiyat keng zamon rivoyati («kalmazmış», «övermiş») bilan ifodalanadi.",
+    "explanationRu": "Привычное действие и характеристика, известные с чужих слов, передаются через Rivayet широкого времени: «kalmazmış», «övermiş».",
+    "explanations": [
+      "To‘g‘ri! «geç kalmazmış» (-mazmış) va «övermiş» (-ermiş) eshitilgan odatni aniq bildiradi.",
+      "«kalmıyordu» va «övdü» o‘z ko‘zi bilan ko‘rgan (guvoh) shaxs tilidan aytiladi, «söylendiğine göre» bilan moslashmaydi.",
+      "«kalmayacaktı» amalga oshmagan rejani bildiradi, doimiy odatni emas.",
+      "«kalmamışmış» kinoya beradi, «övmeliymiş» esa zarurat («maqtashi kerak ekan») ma’nosini qo‘shib yuboradi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "kaynak",
+      "turkishMeaningUz": "manba (axborot, bilim manbasi); suv bulog‘i; payvandlash",
+      "turkishMeaningRu": "источник (информации), родник, сварка",
+      "uzbekLookalike": "qaynoq",
+      "uzbekMeaning": "qaynab turgan, juda issiq (TR: kaynar / çok sıcak)",
+      "exampleTr": "Sosyal medyada gördüğün her haberi önce güvenilir bir kaynaktan kontrol etmelisin."
+    },
+    {
+      "turkish": "duyum",
+      "turkishMeaningUz": "eshitilgan norasmiy xabar, darak («duymak» = eshitmoq)",
+      "turkishMeaningRu": "слух, неофициальное сведение (от «duymak» — слышать)",
+      "uzbekLookalike": "tuyg‘u / tuymoq",
+      "uzbekMeaning": "hissiyot, sezgi (TR: duygu / hissetmek)",
+      "exampleTr": "Sadece birkaç duyuma dayanarak bu kadar önemli bir kararı açıklayamayız."
+    }
+  ],
+  "coversAuditGaps": [
+    "Compound evidential/hearsay tenses (Rivayet: -ıyormuş, -mışmış, -(y)acakmış, -armış/-mazmış) and modal rivayets (-malıymış, -saymış)",
+    "Pragmatic distinction between neutral hearsay, sudden realization, and ironic skepticism (-mışmış + sözde/güya)",
+    "Uzbek-Turkish false-friend and morphophonemic accuracy (kaynak vs kaynar, duyum vs duygu, buffer -y- and suffix ordering)"
+  ],
+  "culturalNoteUz": "Turk tilida guvohlik kategoriyasi (evidentiality) juda qat’iy his qilinadi: o‘zingiz ko‘rmagan xabarni «-dı» bilan aytsangiz, suhbatdoshingiz sizni voqea joyida bo‘lgan deb o‘ylaydi! Turk xalq ertaklari ham «Bir varmış, bir yokmuş...» va «-armış / -ermiş» Rivayet zamoni bilan boshlanadi.",
+  "culturalNoteRu": "В турецком языке категория очевидности ощущается очень остро: если рассказать о не увиденном лично событии через «-dı», собеседник решит, что вы были очевидцем. Турецкие народные сказки также традиционно начинаются с «Bir varmış, bir yokmuş...» и строятся на формах Rivayet «-armış / -ermiş».",
+  "reviewStatus": "published"
+}

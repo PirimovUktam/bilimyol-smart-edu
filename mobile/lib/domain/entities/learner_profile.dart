@@ -71,11 +71,21 @@ class FlashcardSrsRecord {
 }
 
 class LearnerProfile {
+  static const Set<String> staffOrTeacherRoles = {
+    'super_admin',
+    'admin',
+    'moderator',
+    'teacher',
+  };
+
   final String id;
   final String name;
   final String lastName;
   final String? username;
   final String? avatarUrl;
+  final String role;
+  final String accountStatus;
+  final String? statusReason;
   final String selectedCourseId;
   final OnboardingGoal goal;
   final int dailyMinutes;
@@ -101,6 +111,9 @@ class LearnerProfile {
     this.lastName = '',
     this.username,
     this.avatarUrl,
+    this.role = 'student',
+    this.accountStatus = 'active',
+    this.statusReason,
     required this.selectedCourseId,
     required this.goal,
     required this.dailyMinutes,
@@ -119,6 +132,9 @@ class LearnerProfile {
     required this.createdAt,
   });
 
+  bool get isSuspended => accountStatus != 'active';
+  bool get isStaffOrTeacher => staffOrTeacherRoles.contains(role);
+
   String get fullName =>
       [name, lastName].where((part) => part.isNotEmpty).join(' ');
 
@@ -128,6 +144,9 @@ class LearnerProfile {
     String? lastName,
     String? username,
     bool clearUsername = false,
+    String? role,
+    String? accountStatus,
+    String? statusReason,
     String? selectedCourseId,
     OnboardingGoal? goal,
     int? dailyMinutes,
@@ -151,6 +170,9 @@ class LearnerProfile {
       lastName: lastName ?? this.lastName,
       username: clearUsername ? null : username ?? this.username,
       avatarUrl: avatarUrl,
+      role: role ?? this.role,
+      accountStatus: accountStatus ?? this.accountStatus,
+      statusReason: statusReason ?? this.statusReason,
       selectedCourseId: selectedCourseId ?? this.selectedCourseId,
       goal: goal ?? this.goal,
       dailyMinutes: dailyMinutes ?? this.dailyMinutes,

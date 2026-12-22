@@ -939,7 +939,7 @@
         "skillId": { "$ref": "#/$defs/SkillId" },
         "skillDomain": { "type": "string", "enum": ["vocabulary", "grammar", "listening", "reading"] },
         "difficulty": { "type": "string", "enum": ["easy", "medium", "hard"] },
-        "cefrLevel": { "type": "string", "enum": ["A1", "A2", "B1"] },
+        "cefrLevel": { "type": "string", "enum": ["A1", "A2", "B1", "B2", "C1", "C2"] },
         "topic": { "type": "string", "minLength": 2 },
         "questionType": { "type": "string", "const": "multiple_choice" },
         "isPlacement": { "type": "boolean", "const": true },
@@ -987,12 +987,12 @@
         "courseId": { "type": "string", "const": "course_eng_01" },
         "cefrRange": {
           "type": "array",
-          "const": ["A1", "A2", "B1"]
+          "const": ["A1", "A2", "B1", "B2", "C1", "C2"]
         },
         "questions": {
           "type": "array",
-          "minItems": 12,
-          "maxItems": 12,
+          "minItems": 24,
+          "maxItems": 24,
           "items": { "$ref": "#/$defs/PlacementQuestion" }
         }
       }

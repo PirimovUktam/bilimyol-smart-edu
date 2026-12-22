@@ -226,11 +226,11 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      expect(find.text('CEFR A1–B1 marşruti'), findsOneWidget);
-      expect(find.text('CEFR A1–C2 marşruti'), findsNothing);
+      expect(find.text('CEFR A1–C2 marşruti'), findsOneWidget);
+      expect(find.text('CEFR A1–B1 marşruti'), findsNothing);
       expect(find.text('Maqsadli maşq'), findsWidgets);
 
-      // Open SRS modal while A2/B1 are locked -> A2/B1 flashcards must be excluded
+      // Open SRS modal while A2-C2 are locked -> A2-C2 flashcards must be excluded
       await tester.tap(find.text('SRS Takrorlaş'));
       await tester.pumpAndSettle();
       final deckFinder = find.byType(FlashcardDeckWidget);
@@ -248,20 +248,27 @@ void main() {
       await tester.tap(find.byIcon(Icons.close_rounded));
       await tester.pumpAndSettle();
 
-      // Scroll to B2-C2 DEFERRED tiles and tap B2 -> no raw 'node_eng_b1_exit' leaked
+      // Scroll to B2 wired section and tap locked B2 node -> no DEFERRED badge and no raw 'node_eng_b1_exit' leaked
       final scrollable = find.byType(Scrollable).first;
       await tester.scrollUntilVisible(
         find.text('B2 — Örtadan yuqori daraja'),
         300,
         scrollable: scrollable,
-        maxScrolls: 80,
+        maxScrolls: 120,
       );
-      expect(find.text('Keyingi bosqiç (DEFERRED)'), findsWidgets);
-      await tester.tap(find.text('B2 — Örtadan yuqori daraja'));
+      expect(find.textContaining('DEFERRED'), findsNothing);
+      await tester.scrollUntilVisible(
+        find.text('Intervyu dalillari: Third Conditional va Passive'),
+        300,
+        scrollable: scrollable,
+        maxScrolls: 40,
+      );
+      await tester.tap(
+        find.text('Intervyu dalillari: Third Conditional va Passive'),
+      );
       await tester.pumpAndSettle();
       expect(find.byType(SnackBar), findsOneWidget);
       expect(find.textContaining('node_eng_b1_exit'), findsNothing);
-      expect(find.textContaining('DEFERRED'), findsWidgets);
     },
   );
 

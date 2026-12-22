@@ -1,0 +1,1604 @@
+{
+  "id": "lesson_tr_c2_23",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "C2",
+  "estimatedMinutes": 35,
+  "episodeTitle": "23-qism · Noyob frazeologizmlar, ikilemeler va tovush-ma’no uyg‘unligi",
+  "title": "Noyob frazeologizmlar, ikkilamchi so‘zlar (`ikilemeler`) va tovush-ma’no uyg‘unligi",
+  "titleRu": "Редкая фразеология, парные слова (`ikilemeler`) и фоносемантическая гармония",
+  "summary": "Turk tilining noyob frazeologizmlari (`zülfüyâre dokunmak`, `kraldan çok kralcı`, `çam devirmek`, `balık kavağa çıkınca`, `tereyağından kıl çeker gibi`, `eski çamlar bardak oldu`, `yelkenleri suya indirmek`, `kuyruğu dik tutmak`), `ikilemeler` tizimi (`allak bullak`, `apar topar`, `paldır küldür`, `süklüm püklüm`, `m'li ikileme`, `yakın/karşıt anlamlı ikileme`), `yansıma sözcük` va tovush-ma’no uyg‘unligi (`ses simgeciliği`, `ses-anlam uyumu`, `pekiştirmeli sıfat`, `deyimleşme`, `donuk mecaz`, `iç uyak`).",
+  "summaryRu": "Редкие турецкие фразеологизмы (`zülfüyâre dokunmak`, `kraldan çok kralcı`, `çam devirmek`, `balık kavağa çıkınca`, `tereyağından kıl çeker gibi`), система парных слов `ikilemeler` (`allak bullak`, `apar topar`, `paldır küldür`, `süklüm püklüm`, `m'li ikileme`), звукоподражание и фоносемантика (`yansıma sözcük`, `ses simgeciliği`, `ses-anlam uyumu`, `deyimleşme`, `donuk mecaz`, `iç uyak`).",
+  "canDoUz": "Badiiy, publitsistik va jonli bahslarda noyob turkcha frazeologizmlarni, `yansıma sözcük` va `ikilemeler`ning tovush-ma’no nozikligini (`ses simgeciliği`, `ses-anlam uyumu`, `iç uyak`) aniq his etib, `deyimleşme`, `kalıplaşma` va `eş dizimlilik` qoidalariga muvofiq tabiiy va ta’sirchan C2 uslubda qo‘llay olaman.",
+  "canDoRu": "Могу тонко воспринимать и органично использовать редкие турецкие фразеологизмы, парные слова (`ikilemeler`) и звукоподражательные образы в художественной, публицистической и устной речи уровня C2 с учётом `ses-anlam uyumu`, `deyimleşme`, `kalıplaşma` и `eş dizimlilik`.",
+  "sceneVisualId": "scene_cultural_festival",
+  "sceneVisualAltUz": "Istanbul adabiyot va hikoyachilik festivali ustaxonasida leksikolog, hajvchi yozuvchi, shoira va teatr rejissyori turkcha ikkilamchi so‘zlar, taqlid tovushlar va noyob iboralar haqida jonli suhbat qurmoqda.",
+  "sceneVisualAltRu": "На мастерской стамбульского фестиваля литературы и словесности лексиколог, писатель-сатирик, поэтесса и театральный режиссёр обсуждают турецкие парные слова, звукосимволизм и редкие идиомы.",
+  "hookUz": "Turk tilida «tezkor va shovqin bilan kirdi» deyish bilan «`paldır küldür` içeri daldı» deyish o‘rtasida osmon bilan yercha farq bor! Nega `şırıl şırıl` quloqqa salqin suv shildirashini, `patır kütür` og‘ir gumburlashni, `süklüm püklüm` esa boshini egib chiqqan xijolatli odamni bir zumda ko‘z oldingizga keltiradi? Nega «nozik joyiga tegmoq» uchun `zülfüyâre dokunmak`, «qovun tushirmoq» uchun esa `çam devirmek` deyiladi? Bugun Doç. Dr. Aslı, hajvchi yozuvchi Barış, shoira Zeynep va teatr rejissyori Murat bilan adabiyot festivalida turk tilining eng noyob frazeologik va fonosemantik xazinasini ochamiz!",
+  "hookRu": "В турецком языке сказать «быстро и шумно вошёл» — совсем не то же самое, что «`paldır küldür` içeri daldı»! Почему `şırıl şırıl` мгновенно рождает образ журчащего ручья, `süklüm püklüm` — понурого стыда, а редкие идиомы вроде `zülfüyâre dokunmak` и `çam devirmek` придают речи подлинный блеск носителя? Сегодня на литературном фестивале с доц. Аслы, писателем Барышем, поэтессой Зейнеп и режиссёром Муратом осваиваем высший пласт турецкой фразеологии и фоносемантики!",
+  "dialogueAudioId": "audio_tr_c2_23",
+  "dialogueLines": [
+    {
+      "speaker": "Doç. Dr. Aslı",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Edebiyat ve Anlatı Festivali'nin söz varlığı atölyesine hoş geldiniz. Bugün Türkçenin yalnızca sözlük anlamıyla değil, kulağa çarpan tınısıyla da anlam üreten o büyülü katmanına bakacağız: İkilemeler, ses simgeciliği ve nadir deyimler.",
+      "uz": "Adabiyot va hikoyachilik festivalining lug‘at boyligi ustaxonasiga xush kelibsiz. Bugun turk tilining nafaqat lug‘aviy ma’nosi, balki quloqqa uriladigan tovush jozibasi bilan ham ma’no yaratuvchi o‘sha sehrli qatlamiga qaraymiz: `ikilemeler`, tovush ramziyligi (`ses simgeciliği`) va noyob iboralar (`nadir deyimler`).",
+      "ru": "Добро пожаловать на мастерскую лексики Фестиваля литературы и словесности. Сегодня мы обратимся к тому удивительному пласту турецкого языка, где смысл рождается не только из словарного значения, но и из самого звучания: `ikilemeler`, звукосимволизм и редкие идиомы."
+    },
+    {
+      "speaker": "Barış",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Aslı Hocam, köşe yazarı olarak benim en büyük silahım tam da bu katman! Mesela geçen hafta bir bürokratın gereksiz işgüzarlığını eleştirirken düz cümle kurmak yerine «kraldan çok kralcı kesilip zülfüyâre dokunmaktan korkanlar» diye yazdım. İnanın, tek bir söz kalıbı iki sayfalık kuramsal eleştiriden daha hızlı hedefine ulaşıyor!",
+      "uz": "Aslı ustoz, kolumnist sifatida mening eng katta qurolim aynan shu qatlam! Masalan, o‘tgan hafta bir amaldorning ortiqcha tilyog‘lamaligini tanqid qilayotib oddiy gap tuzish o‘rniga «`kraldan çok kralcı` bo‘lib, `zülfüyâre dokunmak`dan qo‘rqadiganlar» deb yozdim. Ishoning, bitta barqaror nutqiy qolip (`söz kalıbı`) ikki sahifalik nazariy tanqiddan ko‘ra tezroq nishonga tegadi!",
+      "ru": "Профессор Аслы, для меня как колумниста этот пласт — главное оружие! На прошлой неделе, критикуя чрезмерное усердие чиновника, вместо сухого абзаца я написал о тех, кто «`kraldan çok kralcı` и боится `zülfüyâre dokunmak`». Поверьте, одна точная формула (`söz kalıbı`) бьёт в цель быстрее двух страниц теории!"
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Aynı büyüyü şiirde ve çeviride ikilemelerle yaşıyoruz, Barış. Şu ses-anlam uyumuna kulak verin: Derenin «şırıl şırıl» akışında ince ve akıcı sesler sükûneti taşırken merdivenden «paldır küldür» yahut «patır kütür» inen birinde sert patlamalı ünsüzler bütün gürültüyü kulağımızın içinde canlandırıyor. Üstelik bu yansıma sözcükler yalnızca sesi taklit etmiyor, anlatıya benzersiz bir ses akışı ve iç uyak katıyor.",
+      "uz": "Xuddi shu sehrni she’riyat va tarjimada `ikilemeler` bilan his qilamiz, Barış. Mana bu tovush va ma’no uyg‘unligiga (`ses-anlam uyumu`) quloq soling: soyning «`şırıl şırıl`» oqishida mayin va sirg‘aluvchi tovushlar sukunatni tashisa, zinadan «`paldır küldür`» yoki «`patır kütür`» tushayotgan kishida jarangsiz portlovchi undoshlar butun shovqinni qulog‘imiz ichida jonlantiradi. Ustiga-ustak bu taqlid so‘zlar (`yansıma sözcük`) shunchaki tovushga taqlid qilib qolmay, bayonga betakror tovush oqimi (`ses akışı`) va ichki qofiya (`iç uyak`) qo‘shadi.",
+      "ru": "То же волшебство в поэзии и переводе создают `ikilemeler`, Барыш. Вслушайтесь в это соответствие звука и смысла (`ses-anlam uyumu`): в «`şırıl şırıl`» журчание ручья несёт покой, а в «`paldır küldür`» или «`patır kütür`» взрывные согласные мгновенно оживляют грохот. Эти звукоподражания дарят тексту неповторимый `ses akışı` и внутреннюю рифму (`iç uyak`)."
+    },
+    {
+      "speaker": "Murat",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Tiyatro provalarında bunu oyunculara bizzat bedenle hissettiriyorum. Bir oyuncu sahneye «apar topar» ve «palas pandıras» girdiğinde temposu başka olur, hatasını fark edip «süklüm püklüm» köşeye çekildiğinde bambaşka! Hatta bir karakter cevap veremeyip «kem küm etmeye» yahut istenen işi yapmamak için «mırın kırın etmeye» başladığında seyirci metnin alt metnini tek bir açıklamaya bile gerek kalmadan anlar.",
+      "uz": "Teatr repetitsiyalarida buni aktyorlarga bevosita tana harakati bilan his ettiraman. Aktyor sahnaga «`apar topar`» va «`palas pandıras`» kirganida tempi boshqacha bo‘ladi, xatosini anglab «`süklüm püklüm`» burchakka chekinganida butkul boshqacha! Hatto qahramon javob topolmay «`kem küm etmek`»ga yoki so‘ralgan ishni qilmaslik uchun «`mırın kırın etmek`»ga o‘tganda, tomoshabin matn tagma’nosini hech qanday izohsiz tushunadi.",
+      "ru": "На театральных репетициях я даю актёрам прочувствовать это телом. Вбежать на сцену «`apar topar`» и «`palas pandıras`» — один темпоритм, а уйти в угол «`süklüm püklüm`» — совсем другой! Когда герой начинает мямлить (`kem küm etmek`) или увиливать (`mırın kırın etmek`), зритель считывает подтекст без единого пояснения."
+    },
+    {
+      "speaker": "Doç. Dr. Aslı",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Murat'ın verdiği örnekler dil biliminde kalıplaşma ve deyimleşme süreçlerinin canlı kanıtı. İkilemeleri sınıflandırırken dört ayrı damar görüyoruz: «kılık kıyafet, hısım akraba, mal mülk, eş dost» gibi yakın anlamlı ikilemeler; «ileri geri, er geç» gibi karşıt anlamlı ikilemeler; «eğri büğrü, abuk sabuk, saçma sapan, allak bullak» gibi ses yinelemeli kalıplar; bir de Türkçenin o muzip m'li ikilemeleri!",
+      "uz": "Murat keltirgan misollar tilshunoslikdagi qoliplashuv (`kalıplaşma`) va frazeologizatsiya (`deyimleşme`) jarayonlarining tirik isbotidir. `İkilemeler`ni tasniflaganda to‘rt alohida tomirni ko‘ramiz: «`kılık kıyafet`, `hısım akraba`, `mal mülk`, `eş dost`» kabi yaqin ma’noli juft so‘zlar (`yakın anlamlı ikileme`); «`ileri geri`, `er geç`» kabi zid ma’noli juft so‘zlar (`karşıt anlamlı ikileme`); «`eğri büğrü`, `abuk sabuk`, `saçma sapan`, `allak bullak`» kabi tovush takrorli qoliplar; yana turk tilining o‘sha sho‘x `m'li ikileme`lari!",
+      "ru": "Примеры Мурата — живое доказательство процессов `kalıplaşma` и `deyimleşme`. В классификации парных слов выделяются четыре ветви: синонимические (`yakın anlamlı ikileme`: `kılık kıyafet`, `hısım akraba`, `mal mülk`, `eş dost`), антонимические (`karşıt anlamlı ikileme`), звукоповторные (`allak bullak`, `abuk sabuk`, `saçma sapan`) и озорная турецкая `m'li ikileme`!"
+    },
+    {
+      "speaker": "Barış",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bayılırım m'li ikilemeye! «Bana bahane mahane uydurma, toplantı moplantı deyip işi sürüncemede bırakma!» dediğinizde o küçümseyici ironi başka hiçbir dille bire bir çevrilemez. Üstelik araya başka sözcük sokamaz, sırayı tersine çeviremezsiniz: «topar apar» ya da «pırtı pılı» derseniz bütün eş dizimlilik ve ritim bir anda darmadağın olur!",
+      "uz": "`M'li ikileme`ni juda yaxshi ko‘raman! «Menga `bahane mahane` to‘qima, `toplantı moplantı` deb ishni cho‘zib yurma (`sürüncemede bırakma`)!» deganingizda o‘sha mensimas kinoyani boshqa hech bir tilga so‘zma-so‘z o‘girib bo‘lmaydi. Ustiga-ustak orasiga boshqa so‘z tiqib yoki tartibini teskari qilib bo‘lmaydi: «*topar apar» yo «*pırtı pılı» desangiz, butun kollokatsiya (`eş dizimlilik`) va marom bir zumda tit-pit (`darmadağın`) bo‘ladi!",
+      "ru": "Обожаю `m'li ikileme`! Стоит сказать «`bahane mahane` uydurma, `toplantı moplantı` deyip işi `sürüncemede` bırakma!» — и эту пренебрежительную иронию не перевести дословно ни на один язык. И порядок слов незыблем: скажи «*topar apar» вместо «apar topar», и вся сочетаемость (`eş dizimlilik`) рассыплется вдребезги (`darmadağın`)!"
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bir de bu ikilemelerin yanında Türkçenin pekiştirmeli sıfatları var: «darmadağın, büsbütün, çırılçıplak, sırılsıklam». Halk şiirindeki hece ölçüsüyle birleştiğinde bu yapılar dizeye müthiş bir yoğunluk verir. Ama doğrusu, yabancı okurlar için asıl meydan okuma, kökeni tarihsel bir fıkraya ya da gündelik bir gözleme dayanan nadir deyimler: «eski çamlar bardak oldu» yahut «Dimyat'a pirince giderken evdeki bulgurdan olmak» gibi.",
+      "uz": "Yana ushbu juft so‘zlar yonida turk tilining kuchaytirma sifatlari (`pekiştirmeli sıfat`) bor: «`darmadağın`, `büsbütün`, `çırılçıplak`, `sırılsıklam`». Xalq she’riyatidagi barmoq vazni (`hece ölçüsü`) bilan qo‘shilganda bu tuzilmalar misraga ulkan zichlik beradi. Lekin rosti, xorijlik o‘quvchilar uchun asl sinov — ildizi tarixiy latifa yoki kundalik kuzatuvga borib taqaladigan noyob iboralardir: «`eski çamlar bardak oldu`» yoki «`Dimyat'a pirince giderken evdeki bulgurdan olmak`» kabi.",
+      "ru": "А рядом с ними стоят интенсивные прилагательные (`pekiştirmeli sıfat`): `darmadağın`, `büsbütün`, `çırılçıplak`. В сочетании с силлабическим размером (`hece ölçüsü`) они придают стиху особую плотность. Но главное испытание для изучающих язык — редкие идиомы с историческим подтекстом вроде `eski çamlar bardak oldu` или `Dimyat'a pirince giderken evdeki bulgurdan olmak`."
+    },
+    {
+      "speaker": "Murat",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Geçen sezon sahnelediğimiz oyunda tam böyle bir sahne vardı! Kibirli bir yönetici hem «kırk tarakta bezi olup» her işe burnunu sokuyor, hem de çalışanların «iki ayağını bir pabuca sokup» projeyi «baştan savma» bitirtmeye çalışıyordu. Sonunda işler ters gidince boş bulunup büyük bir «çam devirdi» ve toplantıda pervasızca «eski çamlar bardak oldu» deyince herkes küçük dilini yuttu!",
+      "uz": "O‘tgan mavsum sahnalashtirgan spektaklimizda xuddi shunday sahna bor edi! Kibrli bir rahbar ham «`kırk tarakta bezi olmak`» bilan har bir ishga aralashar, ham xodimlarning «`iki ayağını bir pabuca sokmak`» bilan loyihani yuzaki (`baştan savma`) tugattirishga urinar edi. Oxir-oqibat ishlar teskari ketganda g‘aflatda qolib (`boş bulunmak`) katta «qovun tushirdi» (`çam devirmek`) va yig‘ilishda butun qoidalar o‘zgarganini aytganda hamma hayratdan dong qotdi (`küçük dilini yutmak`)!",
+      "ru": "В спектакле прошлого сезона у нас была точно такая сцена! Самонадеянный начальник хватался за сто дел сразу (`kırk tarakta bezi olmak`), загонял подчинённых в угол спешкой (`iki ayağını bir pabuca sokmak`) ради халтурной сдачи (`baştan savma`). В конце концов он сгоряча допустил чудовищную бестактность (`çam devirmek`), и все онемели от изумления (`küçük dilini yutmak`)!"
+    },
+    {
+      "speaker": "Barış",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hahaha, tipik bir kara mizah! Benim en çok güldüğüm bir başka çift de «dostlar alışverişte görsün» ile «balık kavağa çıkınca». Biri göstermelik, içi boş gayreti yerden yere vuruyor; öteki ise asla tutulmayacak bir vaadi zarif bir alayla boşa çıkarıyor. İnsanın bunları okurken «canına minnet» diyesi geliyor, değil mi?",
+      "uz": "Xaxaxa, tipik qora yumor! Men eng ko‘p kuladigan yana bir juftlik — «`dostlar alışverişte görsün`» bilan «`balık kavağa çıkınca`». Biri xo‘jako‘rsin, ichi bo‘sh harakatni yer bilan yakson qiladi; ikkinchisi esa hech qachon bajarilmaydigan va’dani nafis kinoya bilan puchga chiqaradi. Kishi bularni o‘qiganda «ayni muddao (`canına minnet`)!» degisi keladi, shunday emasmi?",
+      "ru": "Ха-ха, классическая сатира! Ещё одна моя любимая пара — `dostlar alışverişte görsün` и `balık kavağa çıkınca`. Первая едко обличает показушную суету, вторая с изящной иронией развенчивает несбыточное обещание."
+    },
+    {
+      "speaker": "Doç. Dr. Aslı",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Üstelik bu deyimler zamanla donuk mecaz hâline gelmiş bazı sözcüklerin tersine hâlâ canlı, somut imgeler taşır. «Pireyi deve yapmak» abartıyı, «devede kulak» önemsiz küçüklüğü, «bindiği dalı kesmek» kendi zararına davranmayı, «çanak tutmak» ise olumsuz bir gelişmeye bilerek ya da bilmeyerek zemin hazırlamayı gözümüzün önüne serer. «Kedi ciğere bakar gibi» dediğinizde hasret bile neredeyse dokunulur hâle gelir.",
+      "uz": "Ustiga-ustak bu iboralar vaqt o‘tishi bilan so‘ngan metaforaga (`donuk mecaz`) aylanib qolgan ayrim so‘zlardan farqli ravishda hanuz tirik, aniq obrazlar tashiydi. «`Pireyi deve yapmak`» mubolag‘ani, «`devede kulak`» arzimas ulushni, «`bindiği dalı kesmek`» o‘z zarariga harakat qilishni, «`çanak tutmak`» esa salbiy jarayonga bilib yo bilmay zamin hozirlashni ko‘z oldimizda gavdalantiradi. «`Kedi ciğere bakar gibi`» deganingizda hasrat ham deyarli qo‘l bilan ushlasa bo‘ladigan tus oladi.",
+      "ru": "Причём в отличие от стёртых метафор (`donuk mecaz`) эти идиомы сохраняют живую зримость: `pireyi deve yapmak` рисует преувеличение, `devede kulak` — ничтожную долю, `bindiği dalı kesmek` — удар по собственному суку, `çanak tutmak` — попустительство беде, а `kedi ciğere bakar gibi` делает тоску почти осязаемой."
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Yalnız C2 düzeyinde bir yazarın bilmesi gereken çok ince bir tuzak var: Deyimlerin de kendine özgü bir kullanım sınırı ve duygusal tonu vardır. Aynı olay için «haddini aşmak» sert bir sitem taşırken «yelkenleri suya indirmek» yumuşamayı, «kuyruğu dik tutmak» ise yenilgi anında bile onurunu bırakmamayı anlatır. Her paragrafa gelişigüzel yirmi deyim doldurmak anlatımı zenginleştirmez, tersine kabak tadı verir!",
+      "uz": "Faqat C2 darajadagi muallif bilishi lozim bo‘lgan juda nozik tuzoq bor: iboralarning ham o‘ziga xos qo‘llanish chegarasi va hissiy ohangi bo‘ladi. Aynan bir voqea uchun «`haddini aşmak`» keskin ta’na tashisa, «`yelkenleri suya indirmek`» yumshashni, «`kuyruğu dik tutmak`» esa mag‘lubiyat lahzasida ham g‘ururni qo‘ldan bermaslikni ifodalaydi. Har bir xatboshiga pala-partish yigirma iborani tiqishtirish bayonni boyitmaydi, aksincha me’daga tegadi (`kabak tadı vermek`)!",
+      "ru": "Но на уровне C2 важно помнить тонкую ловушку: у каждой идиомы свой регистр и эмоциональный оттенок. `Haddini aşmak` несёт резкий упрёк, `yelkenleri suya indirmek` — уступку, `kuyruğu dik tutmak` — стойкое достоинство. А если набить абзац двадцатью идиомами наугад, текст не станет богаче — он быстро приестся (`kabak tadı vermek`)!"
+    },
+    {
+      "speaker": "Murat",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Çok haklısın Zeynep! İyi bir sahne diyaloğunda sistem «tıkır tıkır» işlerken işçiler «harıl harıl» çalışır, dedikoducular köşede «fısır fısır» konuşur ama en kritik anda tek bir «tereyağından kıl çeker gibi» ya da «taş üstünde taş bırakmamak» deyimi sahneyi mühürler. Aşırıya kaçılınca o etki buharlaşır.",
+      "uz": "Juda haqsan, Zeynep! Yaxshi sahna dialogida tizim soatdek (`tıkır tıkır`) ishlab, ishchilar qizg‘in (`harıl harıl`) mehnat qilar ekan, g‘iybatchilar burchakda pichir-pichir (`fısır fısır`) gaplashadi, ammo eng hal qiluvchi lahzada yagona «`tereyağından kıl çeker gibi`» yoki «`taş üstünde taş bırakmamak`» iborasi sahnani muhrlaydi. Haddan oshib ketilsa, o‘sha ta’sir bug‘lanib ketadi.",
+      "ru": "Ты совершенно права, Зейнеп! В сильной сцене механизм работает как часы (`tıkır tıkır`), рабочие трудятся вовсю (`harıl harıl`), сплетники шепчутся (`fısır fısır`), а в кульминации одна-единственная идиома вроде `tereyağından kıl çeker gibi` или `taş üstünde taş bırakmamak` ставит точку. При переборе эффект исчезает."
+    },
+    {
+      "speaker": "Barış",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bir de gözü yükseklerde olan ama enine boyuna plan yapmadan pılı pırtıyı toplayıp yola çıkanların «ham hayal» hikâyeleri var! Kıyıda köşede tek tük kalan eski ustalar bu deyimleri sular seller gibi bilirken genç kuşağın yalan yanlış kullanımlarını görünce insan ağzıyla kuş tutsa da onları ikna edemeyeceğini hissediyor.",
+      "uz": "Yana katta marralarni ko‘zlab (`gözü yükseklerde olmak`), lekin atroflicha (`enine boyuna`) reja tuzmasdan lash-lushini (`pılı pırtı`) yig‘ib yo‘lga chiqadiganlarning «xom xayol» (`ham hayal`) hikoyalari bor! Chekka-chekkalarda (`kıyıda köşede`) onda-sonda (`tek tük`) qolgan keksa ustalar bu iboralarni suvdek ravon (`sular seller gibi`) bilar ekan, yosh avlodning chala-chulpa (`yalan yanlış`) qo‘llashlarini ko‘rganda og‘zi bilan qush tutsa ham (`ağzıyla kuş tutmak`) ularni ishontirib bo‘lmaydigandek tuyuladi.",
+      "ru": "А ещё истории про тех, у кого высокие амбиции (`gözü yükseklerde olmak`), но кто без глубокого плана (`enine boyuna`) собирает пожитки (`pılı pırtı`) ради пустой мечты (`ham hayal`)! Старые мастера знают эти обороты назубок (`sular seller gibi`), и небрежное употребление (`yalan yanlış`) режет им слух."
+    },
+    {
+      "speaker": "Doç. Dr. Aslı",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Öyleyse atölyemizin altın kuralı şu olsun: İkilemeleri ve nadir deyimleri yalnızca ezberlenecek ıvır zıvır listeler gibi değil, Türkçenin ses mimarisi ve kültürel hafızası olarak enine boyuna kavrayalım. Şimdi elimizdeki metin parçalarında ses-anlam uyumunu ve bağlamsal deyim seçimini birlikte inceleyelim!",
+      "uz": "Unday bo‘lsa, ustaxonamizning oltin qoidasi shu bo‘lsin: `ikilemeler` va noyob iboralarni shunchaki yodlab olinadigan mayda-chuyda (`ıvır zıvır`) ro‘yxatlar emas, balki turk tilining tovush me’morchiligi va madaniy xotirasi sifatida atroflicha (`enine boyuna`) anglaylik. Endi qo‘limizdagi matn parchalarida tovush-ma’no uyg‘unligi va kontekstual ibora tanlovini birga tahlil qilaylik!",
+      "ru": "Пусть золотым правилом нашей мастерской будет такое: осваивать парные слова и редкие идиомы не как список мелочей (`ıvır zıvır`) для зубрёжки, а как звуковую архитектуру и культурную память турецкого языка. Перейдём к разбору примеров!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c2_23_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Adabiyot festivali ustaxonasida Barış `m'li ikileme` va `ikilemeler`ning tarkibiy qat’iyligi haqida nimani ta’kidladi, Zeynep esa C2 darajadagi mualliflarni qaysi uslubiy xavfdan ogohlantirdi?",
+    "textRu": "Что подчеркнул Барыш относительно `m'li ikileme` и устойчивости парных слов, и от какой стилистической ошибки уровня C2 предостерегла Зейнеп?",
+    "options": [
+      "Barış `m'li ikileme` («bahane mahane», «toplantı moplantı») o‘ziga xos kinoya yaratishini va juft so‘zlarning tartibini almashtirish (`*topar apar`) `eş dizimlilik` hamda ritmni `darmadağın` qilishini aytdi; Zeynep esa har bir xatboshiga pala-partish ko‘plab ibora tiqishtirish uslubni boyitmasdan, aksincha `kabak tadı vermek` darajasida zerikarli qilishidan ogohlantirdi",
+      "Barış `ikilemeler`ning so‘z tartibini istagancha almashtirish mumkinligini, Zeynep esa C2 matnining har bir jumlasida kamida uchta noyob ibora bo‘lishi shartligini ta’kidladi",
+      "Barış `zülfüyâre dokunmak` va `kraldan çok kralcı` iboralari rasmiy publitsistikada umuman qo‘llanmasligini, Zeynep esa `pekiştirmeli sıfat`lar faqat og‘zaki ko‘cha tiliga xosligini aytdi",
+      "Barış `donuk mecaz`lar tirik iboralardan ko‘ra kuchliroq ekanini, Zeynep esa `yansıma sözcük`lar tovush-ma’no uyg‘unligiga ega emasligini bildirdi"
+    ],
+    "correctIndex": 0,
+    "explanation": "6-replikada Barış `m'li ikileme`ning tarjima qilib bo‘lmas kinoyasi va juft so‘zlar tartibining o‘zgarmasligini (`*topar apar` → `eş dizimlilik` buzilishi) asoslaydi; 11-replikada Zeynep iboralarni o‘rinsiz va haddan ziyod qalashtirish `kabak tadı vermek`ka olib kelishidan ogohlantiradi.",
+    "explanationRu": "В 6-й реплике Барыш объясняет ироничность `m'li ikileme` и нерушимость порядка компонентов, а в 11-й Зейнеп предупреждает, что чрезмерное нагромождение идиом создаёт обратный эффект (`kabak tadı vermek`).",
+    "explanations": [
+      "To‘g‘ri! Barışning `m'li ikileme` + `eş dizimlilik` qoidasi hamda Zeynepning uslubiy me’yor (`kabak tadı vermek`) ogohlantirishi dialogga 100% mos.",
+      "Barış aynan tartibni teskari qilib bo‘lmasligini, Zeynep esa haddan ko‘p ibora tiqishtirish zararli ekanini aytgan.",
+      "Barış bu ikki iborani aynan o‘z kolumnasining asosiy quroli sifatida keltirgan, Zeynep esa `pekiştirmeli sıfat`larni she’riy zichlik manbai sifatida maqtagan.",
+      "Aslı tirik iboralarni `donuk mecaz`dan ajratgan, Zeynep esa `yansıma sözcük`larni `ses-anlam uyumu`ning yorqin misoli sifatida ko‘rsatgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Tovush Me’morchiligi · İkilemeler",
+      "badgeRu": "Звуковая архитектура · İkilemeler",
+      "title": "Turkcha `ikilemeler`ning 4 asosiy turi va o‘zgarmas `kalıplaşma` qonuni",
+      "titleRu": "4 основных типа турецких `ikilemeler` и закон незыблемого порядка (`kalıplaşma`)",
+      "turkishText": "1. yakın anlamlı: kılık kıyafet · hısım akraba · mal mülk · eş dost  |  2. ses yinelemeli: allak bullak · apar topar · eğri büğrü · süklüm püklüm  |  3. yansıma: şırıl şırıl · paldır küldür · tıkır tıkır · fısır fısır  |  4. m'li ikileme: bahane mahane · toplantı moplantı",
+      "pronunciation": "Qoida: `ikilemeler` orasiga vergul qo‘yilmaydi (`apar, topar` ❌ → `apar topar` ✅) va o‘rinlari almashtirilmaydi (`*pırtı pılı` ❌)!",
+      "uzExplanation": "Turk tilida `ikilemeler` (juft va takroriy so‘zlar) qat’iy fonetik qonuniyatlarga bo‘ysunadi:\n• Qisqa yoki unli bilan boshlanuvchi so‘z odatda birinchi keladi (`apar topar`, `eğri büğrü`, `ıvır zıvır`, `eş dost`).\n• `M'li ikileme`: ikkinchi so‘zning bosh undoshi `m-` ga almashadi (`kitap mitap`, `bahane mahane`), unli bilan boshlansa oldiga `m-` qo‘shiladi (`iş miş`, `okul mokul`) va «shunga o‘xshash arzimas narsalar» degan kinoya beradi.\n• TDK imlosi: juft so‘zlar doim alohida yoziladi va orasiga vergul qo‘yilmaydi (`allak bullak`, `saçma sapan`, `enine boyuna`).",
+      "ruExplanation": "Турецкие парные слова (`ikilemeler`) подчиняются строгим законам: 1) пишутся раздельно и без запятой между компонентами; 2) порядок компонентов закреплён (`kalıplaşma`: `apar topar`, `pılı pırtı`); 3) `m'li ikileme` заменяет начальный согласный на `m-` (или добавляет `m-` перед гласной), внося оттенок иронии или обобщения («всякие там...»)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Fonosemantika · Ses-Anlam Uyumu",
+      "badgeRu": "Фоносемантика · Ses-Anlam Uyumu",
+      "title": "`Yansıma sözcük`, `ses simgeciliği`, `pekiştirmeli sıfat` va `iç uyak`",
+      "titleRu": "`Yansıma sözcük`, `ses simgeciliği`, `pekiştirmeli sıfat` и `iç uyak`",
+      "turkishText": "paldır küldür · patır kütür (sert gürültü)  ↔  şırıl şırıl · fısır fısır (yumuşak akış)  ↔  tıkır tıkır · harıl harıl (düzenli ritim)  |  pekiştirme: darmadağın · büsbütün · çırılçıplak",
+      "pronunciation": "[pal-DIR kül-dür · şı-RIL şı-rıl · tı-KIR tı-kır · ha-RIL ha-rıl · DAR-ma-da-ın]",
+      "uzExplanation": "Tovush ramziyligi (`ses simgeciliği`) va `ses-anlam uyumu` turk nasri hamda she’riyatiga o‘ziga xos ritm (`ses akışı`, `hece ölçüsü`, `iç uyak`) beradi:\n• **Portlovchi `p/t/k` + qalin/lablangan unlilar** (`paldır küldür`, `patır kütür`): shovqin, tartibsizlik, qo‘qqis zarba.\n• **Sirg‘aluvchi `ş/f` + tor unlilar** (`şırıl şırıl`, `fısır fısır`): mayin suv oqishi, shivir-shivir, sokin harakat.\n• **Takroriy ritmik undoshlar** (`tıkır tıkır`, `harıl harıl`): soatdek uzluksiz marom yoki qizg‘in mehnat.\n• **`Pekiştirmeli sıfat`**: birinchi bo‘g‘inga `m/p/r/s` qo‘shib kuchaytirish (`büsbütün`, `darmadağın`, `çırılçıplak`, `sapasağlam`).",
+      "ruExplanation": "Звукосимволизм (`ses simgeciliği`) работает системно: взрывные `p/t/k` (`paldır küldür`, `patır kütür`) передают резкий шум, щелевые `ş/f` (`şırıl şırıl`, `fısır fısır`) — мягкий поток и шёпот, а `tıkır tıkır` и `harıl harıl` — ровный ритм. Интенсивные прилагательные (`pekiştirmeli sıfat`: `darmadağın`, `çırılçıplak`) усиливают признак через префиксальное удвоение."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Noyob Siyosiy-Publitsistik Iboralar",
+      "badgeRu": "Редкие публицистические идиомы",
+      "title": "Kuchli kinoya va tanqidiy ohang beruvchi 7 noyob turkcha `deyim`",
+      "titleRu": "7 редких турецких идиом с острой иронией и критическим оттенком",
+      "turkishText": "zülfüyâre dokunmak · kraldan çok kralcı · çam devirmek · çanak tutmak · bindiği dalı kesmek · dostlar alışverişte görsün · eski çamlar bardak oldu",
+      "pronunciation": "[zül-fü-ya:-RE do-kun-mak · ÇAM de-vir-mek · ça-NAK tut-mak · kral-DAN çok kral-cı]",
+      "uzExplanation": "• `Zülfüyâre dokunmak`: nufuzli shaxs yo tizimning og‘riqli, taqiqlangan nozik joyiga tegib ketmoq.\n• `Kraldan çok kralcı`: rahbarning o‘zidan ham o‘tib haddan ziyod maddohlik yoki qattiqqo‘llik qiluvchi.\n• `Çam devirmek`: o‘ylamay noqulay, o‘rinsiz gap aytib uyatga qolmoq (o‘zbekcha «qovun tushirmoq»!).\n• `Çanak tutmak`: salbiy hodisaga bilib yo bilmay zamin hozirlamoq.\n• `Bindiği dalı kesmek`: o‘z oyog‘iga bolta urmoq; `Dostlar alışverişte görsün`: xo‘jako‘rsinga nomigagina ish qilmoq; `Eski çamlar bardak oldu`: eski zamon va qoidalar butkul o‘tib ketdi.",
+      "ruExplanation": "• `Zülfüyâre dokunmak` — задеть больное место влиятельных лиц.\n• `Kraldan çok kralcı` — быть святее папы римского.\n• `Çam devirmek` — ляпнуть бестактность, сесть в лужу.\n• `Çanak tutmak` — подыгрывать беде, расчищать ей дорогу.\n• `Bindiği dalı kesmek` — рубить сук, на котором сидишь; `dostlar alışverişte görsün` — делать для галочки; `eski çamlar bardak oldu` — прежние времена миновали."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Ma’no Nozikligi va Hayotiy Obrazlar",
+      "badgeRu": "Нюансы смысла и живые образы",
+      "title": "Xatti-harakat, mashaqqat va hayratni ifodalovchi 8 C2 frazeologizm",
+      "titleRu": "8 фразеологизмов C2 для оценки поведения, усилий и удивления",
+      "turkishText": "tereyağından kıl çeker gibi · iki ayağını bir pabuca sokmak · balık kavağa çıkınca · kırk tarakta bezi olmak · kabak tadı vermek · yelkenleri suya indirmek · kuyruğu dik tutmak · küçük dilini yutmak",
+      "pronunciation": "[te-re-ya-ın-DAN kıl çe-ker gi-bi · ka-BAK ta-dı ver-mek · yel-ken-le-Rİ su-ya in-dir-mek]",
+      "uzExplanation": "• `Tereyağından kıl çeker gibi`: xamirdan qil sug‘urgandek, o‘ta silliq va sezdirmay.\n• `İki ayağını bir pabuca sokmak`: qattiq shoshiltirib tang ahvolga solmoq.\n• `Balık kavağa çıkınca`: tuyaning dumi yerga tekkanda (hech qachon bo‘lmaydi!).\n• `Kırk tarakta bezi olmak`: bir paytda qirqta ishning boshini tutib chalg‘ib yurmoq.\n• `Kabak tadı vermek`: hadeb takrorlanib me’daga tegmoq; `Yelkenleri suya indirmek`: qarshilikdan voz kechib yumshamoq; `Kuyruğu dik tutmak`: qiyin paytda ham g‘urur va matonatni yo‘qotmaslik; `Küçük dilini yutmak`: qattiq hayratdan dong qotmoq.",
+      "ruExplanation": "• `Tereyağından kıl çeker gibi` — как по маслу, виртуозно легко.\n• `İki ayağını bir pabuca sokmak` — загнать в угол спешкой.\n• `Balık kavağa çıkınca` — когда рак на горе свистнет.\n• `Kırk tarakta bezi olmak` — хвататься за сто дел сразу.\n• `Kabak tadı vermek` — набить оскомину; `yelkenleri suya indirmek` — пойти на попятную; `kuyruğu dik tutmak` — не падать духом; `küçük dilini yutmak` — обомлеть."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Frazeologik Paralellar",
+      "badgeRu": "Узбекский ↔ Турецкий · Фразеологические параллели",
+      "title": "O‘zbekcha iboralarni kalka qilmang: aniq turkcha muqobillar xaritasi!",
+      "titleRu": "Не калькируйте узбекские идиомы: карта точных турецких эквивалентов!",
+      "turkishText": "çam devirmek (pot kırmak)  |  balık kavağa çıkınca (asla gerçekleşmeyecek)  |  tereyağından kıl çeker gibi (kolayca, sezdirmeden)  |  devede kulak (önemsiz pay)  |  pireyi deve yapmak (abartmak)",
+      "pronunciation": "Öztürkçe ↔ o‘zlashma atamalar: `deyim` ↔ `tabir` · `yansıma sözcük` ↔ `onomatope` · `iç uyak` ↔ `seci / iç kafiye` · `donuk mecaz` ↔ `ölü metafor` · `eş dizimlilik` ↔ `kollokasyon`",
+      "uzExplanation": "O‘zbek va turk tillarida ko‘plab ma’noviy jihatdan bir xil, ammo obrazi butkul boshqa iboralar mavjud! O‘zbekcha iborani so‘zma-so‘z tarjima qilish C2 nutqida darhol kalka sifatida seziladi:\n• «qovun tushirmoq» ≠ `*kavun düşürmek` → ✅ `çam devirmek`!\n• «tuyaning dumi yerga tekkanda» ≠ `*devenin kuyruğu yere değince` → ✅ `balık kavağa çıkınca`!\n• «xamirdan qil sug‘urgandek» ≠ `*hamurdan kıl çeker gibi` → ✅ `tereyağından kıl çeker gibi`!\n• «dengizdan tomchi» (arzimas ulush) → ✅ `devede kulak`!\n• «ko‘p foyda quvib boridan ayrilmoq» → ✅ `Dimyat'a pirince giderken evdeki bulgurdan olmak`!",
+      "ruExplanation": "Многие узбекские и турецкие идиомы совпадают по смыслу, но опираются на разные образы — калькирование недопустимо: «qovun tushirmoq» → `çam devirmek`, «tuyaning dumi yerga tekkanda» → `balık kavağa çıkınca`, «xamirdan qil sug‘urgandek» → `tereyağından kıl çeker gibi`, «dengizdan tomchi» → `devede kulak`, «pashshadan fil yasamoq» → `pireyi deve yapmak`.",
+      "wrongUzbekTransfer": "Toplantıda boş bulunup büyük bir kavun düşürdü, o yüzden proje devenin kuyruğu yere değince biter. (❌)",
+      "naturalTurkish": "Toplantıda boş bulunup büyük bir çam devirdi; bu gidişle proje balık kavağa çıkınca biter!"
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Frazeologiya!",
+      "badgeRu": "Ложные друзья · Фразеология!",
+      "title": "kılık ≠ qiliq (hulq) · boş bulunmak ≠ bo‘sh bo‘lmoq · ham hayal ≠ «ham» bog‘lovchisi!",
+      "titleRu": "kılık ≠ повадка (внешний облик) · boş bulunmak ≠ быть свободным · ham ≠ союз «тоже»!",
+      "turkishText": "kılık kıyafet (= dış görünüş / giyim) ≠ davranış  |  boş bulunmak (= dalgınlıkla düşünüp taşınmadan davranmak) ≠ müsait olmak  |  ham hayal (= gerçekleşmez düş)",
+      "pronunciation": "[kı-LIK kı-ya:-fet = tashqi kiyim-kechak · BOŞ bu-lun-mak = bexosdan o‘ylamay qilib qo‘ymoq · HAM ha-yal = xom xayol]",
+      "uzExplanation": "Ushbu dars lug‘atidagi uchta o‘ta makkor `yalancı eş değer`:\n1) `Kılık` (`kılık kıyafet`): o‘zbekchada «qiliq» = xulq-atvor, odat yoki sho‘xlik (`yomon qiliq`). Turkchada esa `kılık` **tashqi ko‘rinish, kiyim-kechak, qiyofa** (`kılık değiştirmek` = qiyofasini o‘zgartirmoq)! Xulq-atvor uchun `tavır / davranış / huy` ishlatiladi.\n2) `Boş bulunmak`: o‘zbekchada «bo‘sh bo‘lmoq» = vaqti bo‘lishi (`müsait olmak`). Turkcha `boş bulunmak` esa **g‘aflatda qolmoq, hushyorlikni yo‘qotib o‘ylamay gapirib yo ish qilib qo‘ymoq**!\n3) `Ham` (`ham hayal`): o‘zbekcha `ham` («shuningdek») bog‘lovchisiga o‘xshaydi, ammo turkcha `ham` = **xom, pishmagan, puch** (`ham hayal` = xom xayol, `ham madde` = xomashyo)!",
+      "ruExplanation": "Три ложных друга в фразеологическом слое:\n1) `Kılık` (`kılık kıyafet`) — НЕ повадка/привычка (узб. «qiliq»), а внешний вид, одежда, облик (для «повадка/поведение» — `huy / davranış`).\n2) `Boş bulunmak` — НЕ «быть свободным по времени» (`müsait olmak`), а «оплошать, сказать или сделать что-то не подумав, врасплох».\n3) `Ham` (`ham hayal`) — НЕ союз «тоже», а «сырой, незрелый, несбыточный» (`ham hayal` — пустая фантазия).",
+      "wrongUzbekTransfer": "Bu çocuğun kılık kıyafeti çok kötü, kimseye saygı göstermiyor; yarın boş bulunursam seninle görüşürüz. (❌)",
+      "naturalTurkish": "Bu çocuğun davranışları çok kaba; yarın müsait olursam görüşürüz, toplantıda sakın boş bulunup çam devirme!"
+    }
+  ],
+  "grammarLab": {
+    "title": "Frazeologizatsiya morfologiyasi: de → deyim → deyimleş → deyimleşme",
+    "titleRu": "Морфология фразеологизации: de → deyim → deyimleş → deyimleşme",
+    "root": "de",
+    "rootMeaningUz": "demoq, aytmoq",
+    "rootMeaningRu": "говорить, называть",
+    "harmonyType": "2-way/4-way (ince düz: e/i) + kaynaştırma (y) + isim-fiil (-me)",
+    "chain": [
+      {
+        "suffix": "-yim",
+        "surfaceForm": "deyim",
+        "triggerVowel": "e (ince, düz) + y (kaynaştırma) → -yim (fiilden isim)",
+        "ruleNoteUz": "«de-» fe’l o‘zagiga biriktiruvchi «y» va `-im` qo‘shilib «turg‘un ibora, frazeologizm» oti yasaladi.",
+        "ruleNoteRu": "К корню «de-» через соединительный «y» присоединяется `-im`, образуя термин «идиома, фразеологизм».",
+        "meaningUz": "ibora, frazeologizm",
+        "meaningRu": "идиома, фразеологизм"
+      },
+      {
+        "suffix": "-leş",
+        "surfaceForm": "deyimleş",
+        "triggerVowel": "i (ince) → -leş (isimden oluş fiili)",
+        "ruleNoteUz": "Ingichka unli uyg‘unligida `-leş` qo‘shilib «erkin birikmaning turg‘un iboraga aylanishi» fe’lini yasaydi.",
+        "ruleNoteRu": "По гармонии мягких гласных суффикс `-leş` образует глагол «становиться фразеологизмом».",
+        "meaningUz": "iboraga aylanmoq, frazeologizatsiyalanmoq",
+        "meaningRu": "фразеологизироваться"
+      },
+      {
+        "suffix": "-me",
+        "surfaceForm": "deyimleşme",
+        "triggerVowel": "e (ince) → -me (isim-fiil)",
+        "ruleNoteUz": "Ingichka «e» unlisidan keyin `-me` harakat nomi qo‘shilib «frazeologizatsiya» tilshunoslik atamasini hosil qiladi.",
+        "ruleNoteRu": "После мягкой «e» суффикс `-me` образует лингвистический термин «фразеологизация».",
+        "meaningUz": "frazeologizatsiya (turg‘un iboraga aylanish jarayoni)",
+        "meaningRu": "фразеологизация, идиоматизация"
+      }
+    ],
+    "challengePromptUz": "Turk tilidagi `m'li ikileme` (m-tovushli juftlama) qoidasiga ko‘ra, «toplantı», «bahane» va «iş» so‘zlarining to‘g‘ri juftlangan shakli qaysi qatorda berilgan?",
+    "challengePromptRu": "В какой строке верно образована турецкая `m'li ikileme` для слов «toplantı», «bahane» и «iş»?",
+    "challengeStem": "Önemsizleştirici ironi katan doğru m'li ikileme üçlüsü: ___",
+    "challengeOptions": [
+      "toplantı moplantı · bahane mahane · iş miş",
+      "toplantı mtoplantı · bahane mbahane · iş imiş",
+      "toplantı boplantı · bahane pahane · iş piş",
+      "moplantı toplantı · mahane bahane · miş iş"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "Undosh bilan boshlangan so‘zda birinchi undosh `m` ga almashadi (`toplantı → moplantı`, `bahane → mahane`), unli bilan boshlangan so‘zning esa oldiga `m` qo‘shiladi (`iş → miş`), va asl so‘z doim birinchi turadi.",
+    "explanationRu": "У слов на согласный начальный согласный заменяется на `m` (`toplantı → moplantı`, `bahane → mahane`), а перед гласным `m` добавляется в начало (`iş → miş`); исходное слово всегда стоит первым."
+  },
+  "speaking": {
+    "scenario": "Adabiy muhokama yoki jonli sharhda noyob turkcha iboralar va `ikilemeler`ni me’yorida qo‘llab, ma’muriy xo‘jako‘rsinlik va o‘ylamay qilingan xatolarga kinoyali, ammo nafis C2 baho berish",
+    "scenarioRu": "Устное выступление на литературной дискуссии с уместным, неперегруженным использованием редких идиом и `ikilemeler` для изящной иронической оценки показухи и опрометчивых решений",
+    "targetPhrase": "Aylardır sürüncemede kalan bir işi dostlar alışverişte görsün diye baştan savma bitirmeye kalkışmak, bindiği dalı kesmekten farksızdır; oysa enine boyuna düşünülen işler tıkır tıkır yürür.",
+    "pronunciationGuide": "[ay-LAR-dır sü-rün-ce-me-de ka-lan bir i-şi · dost-lar a-lış-ve-riş-TE gör-sün di-ye baş-tan sav-MA bi-tir-me-ye kal-kış-mak · bin-di-i da-lı kes-mek-TEN fark-SIZ-dır · oy-sa e-ni-NE bo-yu-na dü-şü-nü-len iş-ler tı-KIR tı-kır yü-rür]",
+    "meaningUz": "Oylab cho‘zilib yotgan ishni xo‘jako‘rsinga yuzaki tugatishga urinish o‘zi o‘tirgan shoxni kesishdan farq qilmaydi; holbuki atroflicha o‘ylangan ishlar soatdek bir tekis yuradi.",
+    "meaningRu": "Пытаться наспех и для галочки закрыть дело, тянувшееся месяцами, всё равно что рубить сук, на котором сидишь; тогда как продуманные дела идут как по часам.",
+    "roleplayPromptTr": "Kültür dergisi söyleşisinde bir okur «Türkçe deyimleri ve ikilemeleri çok seviyorum, o yüzden her cümleme iki üç nadir deyim ekliyorum ama editörler metnimi yorucu buluyor» diye yakınıyor. Bir dil ve üslup uzmanı olarak hem ses-anlam uyumunun gücünü öven hem de ölçülü kullanım ilkesini anlatan canlı bir C2 yanıtı nasıl verirsiniz?",
+    "roleplayPromptUz": "Madaniyat jurnali suhbatida bir o‘quvchi «Turkcha ibora va `ikilemeler`ni juda yaxshi ko‘raman, shuning uchun har bir gapimga ikki-uchta noyob ibora qo‘shaman, lekin muharrirlar matnimni charchatuvchi deyishyapti» deb noliyapti. Til va uslub mutaxassisi sifatida ham `ses-anlam uyumu` kuchini e’tirof etuvchi, ham me’yor tamoyilini tushuntiruvchi jonli C2 javobini qanday berasiz?",
+    "roleplayPromptRu": "На встрече литературного журнала читатель жалуется: «Я обожаю турецкие идиомы и парные слова, вставляю по две-три в каждую фразу, но редакторы считают текст утомительным». Как специалист по стилистике, какой живой ответ уровня C2 вы дадите о силе `ses-anlam uyumu` и чувстве меры?",
+    "modelReplies": [
+      "Türkçenin ikilemelerine ve nadir deyimlerine duyduğunuz tutku çok kıymetli çünkü «paldır küldür» yahut «tereyağından kıl çeker gibi» gibi söz kalıpları metne benzersiz bir ses akışı ve imge gücü katar. Ne var ki her cümleyi deyimlerle doldurmak, ne yazık ki kısa sürede kabak tadı verir ve anlatımın doğal dengesini allak bullak eder. Usta bir yazar deyimi sıradan süs gibi değil, tam vurucu noktada okuru yakalayan bir mühür gibi seçer; böylece tek bir yerinde ifade, bütün paragrafı tereyağından kıl çeker gibi taşır.",
+      "Editörlerin uyarısı deyimlere karşı oldukları için değil, anlatımın nefes almasını istedikleri içindir. Ses simgeciliği taşıyan yansıma sözcükler ve «zülfüyâre dokunmak» gibi keskin deyimler, sade bir zeminde parlar; oysa arka arkaya yığıldıklarında eş dizimlilik ve ritim yorulur. Önerim şu: Metni enine boyuna kurarken çoğu yerde duru anlatımı koruyun, ancak duygusal ya da ironik doruk noktasında tek bir güçlü ikileme veya deyimle sahneyi unutulmaz kılın."
+    ],
+    "tipsUz": [
+      "`tıkır tıkır`, `enine boyuna`, `baştan savma` kabi juft so‘zlarda ikkala bo‘lakni uzmasdan, bir butun ohangdor blok (`ses akışı`) sifatida talaffuz qiling; urg‘uni iboraning ma’noviy cho‘qqisiga bering.",
+      "O‘zbekcha iboralarni to‘g‘ridan-to‘g‘ri tarjima qilmang (`*kavun düşürmek` emas `çam devirmek`, `*hamurdan kıl çeker gibi` emas `tereyağından kıl çeker gibi`)."
+    ],
+    "tipsRu": [
+      "Произносите парные слова (`tıkır tıkır`, `enine boyuna`, `baştan savma`) как единый ритмический блок без разрыва, выделяя интонационную вершину идиомы.",
+      "Избегайте калькирования узбекских образов: используйте подлинные турецкие эквиваленты (`çam devirmek`, `tereyağından kıl çeker gibi`, `balık kavağa çıkınca`)."
+    ]
+  },
+  "reading": {
+    "title": "Sesin Büyüsü ve Kalıbın Hafızası: Türkçede İkilemeler, Ses Simgeciliği ve Nadir Deyimler",
+    "titleRu": "Магия звука и память формулы: парные слова, звукосимволизм и редкие идиомы в турецком языке",
+    "passageTr": "Bir dilin en yüksek anlatım gücü, çoğu zaman soyut felsefe terimlerinden çok, yüzyıllar boyunca halkın kulağında yontulmuş söz kalıplarında ve ses oyunlarında saklıdır. Türkçeyi ana dil düzeyinde işiten ve kullanan bir zihin için ikilemeler, yansıma sözcükler ve nadir deyimler yalnızca metne renk katan ikincil süsler değil; düşüncenin ritmini, ironinin dozunu ve duygunun sıcaklığını belirleyen temel yapı taşlarıdır. Üstelik bu geniş alan, dil bilimi açısından rastlantısal bir yığın değil, son derece sıkı fonetik ve anlamsal kurallarla örülmüş bir mimaridir. Söz dizimi içinde zamanla sabitlenen kalıplaşma ve deyimleşme süreçleri, sıradan sözcükleri birleştirerek parçalarının toplamından çok daha yoğun bir anlatım enerjisine kavuşturur. Bu nedenle aynı kavramı düz bir açıklamayla iki cümlede anlatmak yerine tek bir ikileme yahut isabetli bir deyim seçmek, okurun zihninde hem görsel hem işitsel bir sahneyi anında canlandırır.\n\nTürkçe ikileme dizgesi, ses ile anlam arasındaki ince ortaklığın en berrak sergisidir. İlk grupta «kılık kıyafet, hısım akraba, mal mülk, eş dost» gibi yakın anlamlı ikilemeler bulunur; bu yapılar anlamı pekiştirirken aynı zamanda kapsamı genişleterek toplumsal bir bütünlük duygusu uyandırır. İkinci grupta «ileri geri, er geç, az çok» gibi karşıt anlamlı ikilemeler yer alır ve karşıtlık üzerinden kapsayıcı bir denge kurar. Üçüncü ve kulağa en çarpıcı gelen grupta ise ses yinelemesine ve iç uyağa dayanan «allak bullak, apar topar, eğri büğrü, pılı pırtı, ıvır zıvır, çer çöp, abuk sabuk, saçma sapan, süklüm püklüm, palas pandıras» gibi kalıplar vardır. Bu kalıplarda sözcük sırası keyfî biçimde değiştirilemez; eş dizimlilik kuralı gereği ses akışı daima kısadan uzuna, dar sesten genişe yahut kalıplaşmış ezgiye uyarak akar. Dördüncü olarak Türkçenin kendine özgü m'li ikileme mekanizması («kitap mitap, bahane mahane, toplantı moplantı») devreye girer ve konuşucuya başka dillerde tek hamlede yakalanması güç bir küçümseme, gevşetme yahut ince alay imkânı sunar.\n\nBu ses mimarisinin öteki kanadında yansıma sözcükler, pekiştirmeli sıfatlar ve ses simgeciliği yer alır. Klasik dil bilimi uzun süre sözcük ile anlam arasındaki bağı bütünüyle nedensiz saysa da Türkçedeki ses-anlam uyumu bu katı varsayımı sürekli zorlar. Bir derenin «şırıl şırıl» akışı ya da gizli bir fısıltının «fısır fısır» yayılışı, sürtünmeli ünsüzler ve ince seslerle dingin bir hareket duygusu yaratır. Buna karşılık merdivenden «paldır küldür» yahut «patır kütür» yuvarlanan bir ağırlık, sert patlamalı ünsüzlerin ardışıklığıyla kaosu ve ani gürültüyü doğrudan kulağa taşır. Benzer biçimde bir düzeneğin «tıkır tıkır» işlemesi düzenli ritmi, atölyede «harıl harıl» çalışmak kesintisiz emeği, «zar zor» başarmak ağır direnci, «tek tük» görünmek ise seyrekliği ses dokusuyla hissettirir. «Darmadağın, büsbütün, çırılçıplak» gibi pekiştirmeli sıfatlar ve halk şiirinin hece ölçüsüyle birleşen bu ses akışı, Türkçeye neredeyse müzikal bir yoğunluk kazandırır.\n\nÖte yandan dilin kültürel hafızasını en canlı biçimde taşıyan katman, gündelik kullanımdan uzaklaştıkça değeri artan nadir deyimlerdir. Kimi sözcükler yüzyıllar içinde kökenindeki eğretilemeyi yitirerek donuk mecaz hâline gelirken gerçek deyimler somut bir öyküyü ve keskin bir toplumsal yargıyı canlı tutar. Örneğin kamuoyunda yahut kurum içi dengelerde güçlü bir odağın hassas noktasına dokunmayı anlatan «zülfüyâre dokunmak», yöneticiden daha sert davranan işgüzarları iğneleyen «kraldan çok kralcı» ve göstermelik gayreti hicveden «dostlar alışverişte görsün», Türkçenin eleştirel zekâsını birer cümlelik yoğunluğa sığdırır. Aynı biçimde «çam devirmek» pot kırmayı, «çanak tutmak» kötü bir sonuca zemin hazırlamayı, «bindiği dalı kesmek» kendi çıkarına zarar vermeyi, «iki ayağını bir pabuca sokmak» acımasız aceleciliği, «kırk tarakta bezi olmak» ise dağınık meşguliyeti benzersiz bir görsellikle betimler. İmkânsız vaatler karşısında «balık kavağa çıkınca», aşırı abartıda «pireyi deve yapmak», gülünç küçüklükte «devede kulak», açgözlü riske girişip elindekini de yitirmede «Dimyat'a pirince giderken evdeki bulgurdan olmak» gibi ifadeler, konuşucuya eşsiz bir düşünsel çeviklik kazandırır.\n\nAncak C2 düzeyinde gerçek bir dil ustalığı, bu zengin söz varlığını yığmakla değil, bağlama ve üslup dengesine göre enine boyuna tartarak kullanmakla ölçülür. Boş bulunup ölçüsüzce sıralanan, yalan yanlış yerlerde harcanan deyimler kısa sürede kabak tadı verir; hatta resmî bir yazıda yersiz bir sokak deyimi kullanmak, yazarın anlatım ciddiyetini allak bullak edebilir. Buna karşılık tam zamanında seçilen bir «eski çamlar bardak oldu», yenilgi karşısında «yelkenleri suya indirmek» yerine «kuyruğu dik tutmak» ya da karmaşık bir sorunu «tereyağından kıl çeker gibi» çözmek, metne hem derinlik hem de unutulmaz bir doğallık katar. Kısacası ikilemeleri, yansıma sözcükleri ve nadir deyimleri ses-anlam uyumu içinde sular seller gibi kavrayan bir kullanıcı, artık Türkçeyi yalnızca dışarıdan tercüme eden biri değil, dilin iç müziğiyle düşünen gerçek bir söz ustasıdır.",
+    "question": {
+      "id": "q_tr_c2_23_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 2 va 3-xatboshilariga ko‘ra, turkcha `ikilemeler` va `yansıma sözcük`lar qaysi jihatdan «so‘z bilan ma’no o‘rtasidagi bog‘liqlik butkul tasodifiy» degan klassik qarashga qarshi chiqadi?",
+      "textRu": "В чём, согласно 2-му и 3-му абзацам, турецкие `ikilemeler` и `yansıma sözcük` оспаривают классический тезис о полной произвольности связи между звуком и смыслом?",
+      "options": [
+        "Sirg‘aluvchi tovushlar va tor unlilar (`şırıl şırıl`, `fısır fısır`) sokin harakat va shivirni, qattiq portlovchi undoshlar ketma-ketligi (`paldır küldür`, `patır kütür`) to‘satdan shovqin va tartibsizlikni, bir tekis ritm (`tıkır tıkır`, `harıl harıl`) esa uzluksiz harakatni bevosita tovush to‘qimasi orqali his ettiradi (`ses-anlam uyumu`)",
+        "Turk tilidagi barcha so‘zlar faqat qadimiy taqlid tovushlardan kelib chiqqani uchun hech qanday mavhum tushuncha mavjud emas",
+        "`İkilemeler`dagi so‘z tartibini istalgancha almashtirish mumkin bo‘lgani uchun har bir so‘zlovchi o‘zi yangi fonetik qonun o‘ylab topadi",
+        "`M'li ikileme` faqat suv va shamol tovushlarini ifodalash uchun qo‘llanadi"
+      ],
+      "correctIndex": 0,
+      "explanation": "3-xatboshida `şırıl şırıl` / `fısır fısır` (sirg‘aluvchi va mayin tovushlar) bilan `paldır küldür` / `patır kütür` (qattiq portlovchi undoshlar) hamda `tıkır tıkır` / `harıl harıl` (ritmik uzluksizlik) orqali `ses-anlam uyumu` aniq isbotlangan.",
+      "explanationRu": "В 3-м абзаце на контрасте `şırıl şırıl` / `fısır fısır`, `paldır küldür` / `patır kütür` и `tıkır tıkır` / `harıl harıl` доказана живая фоносемантическая связь (`ses-anlam uyumu`).",
+      "explanations": [
+        "To‘g‘ri! Fonetik xususiyatlar bilan semantik tasvir o‘rtasidagi aniq uyg‘unlik (`ses-anlam uyumu`) matnga 100% mos.",
+        "Matnda mavhum tushunchalar yo‘q deyilmagan; aksincha, birinchi xatboshida mavhum falsafa atamalari bilan xalq qoliplari qiyoslangan.",
+        "2-xatboshida so‘z tartibi o‘zboshimchalik bilan o‘zgartirilmasligi va `eş dizimlilik` qoidasiga bo‘ysunishi qat’iy ta’kidlangan.",
+        "`M'li ikileme` tabiat tovushlari uchun emas, mensimaslik yoki yengil kinoya (`kitap mitap`, `bahane mahane`) uchun ishlatiladi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c2_23_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 4-xatboshisiga binoan, `donuk mecaz` (so‘ngan metafora) bilan haqiqiy noyob `deyim`lar o‘rtasidagi asosiy farq nimada va muallif tanqidiy zakovat namunasi sifatida qaysi uch iborani bir guruhda keltirgan?",
+        "textRu": "В чём, согласно 4-му абзацу, главное отличие живых редких идиом от `donuk mecaz` и какие три идиомы автор объединил как примеры критического остроумия?",
+        "options": [
+          "`Donuk mecaz` asrlar davomida ildizidagi ko‘chma obrazini yo‘qotgan bo‘lsa, haqiqiy iboralar jonli voqea va keskin ijtimoiy bahoni tirik saqlaydi; muallif tanqidiy zakovat namunasi sifatida «`zülfüyâre dokunmak`», «`kraldan çok kralcı`» va «`dostlar alışverişte görsün`» iboralarini bir guruhda keltirgan",
+          "`Donuk mecaz` faqat she’riyatda ishlatiladi, haqiqiy iboralar esa hech qanday tasvirga ega emas",
+          "Muallif «`allak bullak`», «`apar topar`» va «`ıvır zıvır`» so‘zlarini eng qadimiy `donuk mecaz`lar deb atagan",
+          "Muallif «`balık kavağa çıkınca`» iborasini rasmiy va’dalarning ishonchliligi ramzi sifatida keltirgan"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida `donuk mecaz` ildizidagi metaforani yo‘qotishi, haqiqiy iboralar esa somut hikoya va ijtimoiy hukmni tirik saqlashi aytilib, tanqidiy zakovat namunasi sifatida `zülfüyâre dokunmak`, `kraldan çok kralcı` va `dostlar alışverişte görsün` sanab o‘tiladi.",
+        "explanationRu": "В 4-м абзаце противопоставлены утратившая образность `donuk mecaz` и живые идиомы, а в качестве триады критического остроумия приведены `zülfüyâre dokunmak`, `kraldan çok kralcı` и `dostlar alışverişte görsün`.",
+        "explanations": [
+          "To‘g‘ri! `Donuk mecaz` vs tirik ibora farqi hamda uch tanqidiy frazeologizm matnga 100% mos.",
+          "Matn aynan haqiqiy iboralar jonli somut tasvirga («somut bir öykü») ega ekanini ta’kidlaydi.",
+          "Bu uch birlik 2-xatboshida tovush takrorli `ikilemeler` sifatida tasniflangan.",
+          "«`Balık kavağa çıkınca`» ishonchli va’da emas, hech qachon amalga oshmaydigan («imkânsız vaatler») va’da haqida."
+        ]
+      },
+      {
+        "id": "q_tr_c2_23_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning yakuniy 5-xatboshisiga ko‘ra, C2 darajadagi haqiqiy so‘z ustasini iboralarni shunchaki yodlab qalashtiruvchi muallifdan nima ajratib turadi?",
+        "textRu": "Что, согласно 5-му абзацу, отличает подлинного мастера слова уровня C2 от автора, просто нагромождающего выученные идиомы?",
+        "options": [
+          "Usta muallif ibora va `ikilemeler`ni kontekst va uslub muvozanatiga ko‘ra atroflicha (`enine boyuna`) tortib, faqat o‘z o‘rnida va me’yorida qo‘llaydi; aks holda haddan ortiq va o‘rinsiz qo‘llangan iboralar `kabak tadı vermek` bilan matn jiddiyligini `allak bullak` qiladi",
+          "Usta muallif rasmiy hujjatlarda iloji boricha ko‘proq ko‘cha iboralarini ishlatib matnni soddalashtiradi",
+          "Usta muallif iboralardan butunlay voz kechib faqat mavhum ilmiy atamalardan foydalanadi",
+          "Usta muallif har bir jumlada kamida bitta `m'li ikileme` va bitta `yansıma sözcük` bo‘lishini majburiy qoida deb biladi"
+        ],
+        "correctIndex": 0,
+        "explanation": "5-xatboshida haqiqiy C2 ustalik so‘z boyligini qalashtirish bilan emas, kontekst va uslub muvozanatiga ko‘ra `enine boyuna` tortib, me’yorida qo‘llash bilan o‘lchanishi ta’kidlanadi.",
+        "explanationRu": "В 5-м абзаце подчёркнуто, что мастерство C2 измеряется не нагромождением идиом, а их выверенным контекстуальным и стилистическим отбором.",
+        "explanations": [
+          "To‘g‘ri! Me’yor, kontekstual moslik va uslubiy muvozanat matn xulosasiga to‘liq mos.",
+          "5-xatboshida rasmiy yozuvda o‘rinsiz ko‘cha iborasi matn jiddiyligini buzishi ochiq ogohlantirilgan.",
+          "Muallif iboralardan voz kechishni emas, ularni to‘g‘ri lahza va me’yorda qo‘llashni uqtiradi.",
+          "Bunday mexanik majburiyat matnda «kabak tadı verir» deya tanqid qilinadi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c2_23_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "Tilshunoslikda erkin so‘z birikmasining vaqt o‘tishi bilan ko‘chma ma’noli turg‘un iboraga aylanish jarayonini («frazeologizatsiya») bildiruvchi 10 harfli Öztürkçe atamani yozing:",
+      "textRu": "Впишите 10-буквенный исконно турецкий (Öztürkçe) термин языкознания для фразеологизации (превращения свободного сочетания в устойчивую идиому):",
+      "blankTemplate": "Sıradan sözcüklerin zamanla somut anlamından sıyrılıp kalıcı ve mecazlı bir söz kalıbına dönüşmesi süreci, dil biliminde ___ olarak tanımlanır.",
+      "acceptedAnswers": [
+        "deyimleşme",
+        "Deyimleşme"
+      ],
+      "explanation": "Erkin so‘z birikmasining turg‘un iboraga aylanishi (frazeologizatsiya) turk tilshunosligida `deyimleşme` (`deyim + -leş + -me`) deb ataladi.",
+      "explanationRu": "Процесс фразеологизации (идиоматизации) в турецком языкознании называется `deyimleşme`.",
+      "wrongFeedback": "`deyim` so‘ziga `-leş` va `-me` qo‘shimchalarini ulab 10 harfli atamani yozing: deyimleşme.",
+      "wrongFeedbackRu": "Образуйте 10-буквенный термин от `deyim` с помощью `-leş` и `-me`: deyimleşme."
+    },
+    "freePrompt": {
+      "id": "q_tr_c2_23_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 250,
+      "text": "Adabiy-uslubiy sharhlovchi sifatida kamida 250 so‘zlik turkcha `deneme / köşe yazısı` yozing: mavzu — «Nega turk tilidagi `ikilemeler`, `yansıma sözcük`lar va noyob frazeologizmlarni boshqa tillarga so‘zma-so‘z o‘girish deyarli imkonsiz va ularni matnda me’yorida qo‘llash san’ati nimadan iborat?». Matningizda: 1) `ses simgeciliği`, `ses-anlam uyumu`, `deyimleşme`, `kalıplaşma`, `donuk mecaz`, `eş dizimlilik`, `iç uyak` va `m'li ikileme` tushunchalaridan kamida beshtasini tahliliy ravishda qo‘llang; 2) ushbu darsdagi noyob iboralar va juft so‘zlardan kamida sakkiztasini (masalan, `allak bullak`, `paldır küldür`, `şırıl şırıl`, `süklüm püklüm`, `zülfüyâre dokunmak`, `çam devirmek`, `balık kavağa çıkınca`, `tereyağından kıl çeker gibi`, `kabak tadı vermek`, `yelkenleri suya indirmek`, `kuyruğu dik tutmak`) tabiiy va me’yorli kontekstda ishlating.",
+      "textRu": "В роли литературного эссеиста напишите на турецком языке колонку (`deneme / köşe yazısı`) объёмом не менее 250 слов на тему: почему турецкие `ikilemeler`, `yansıma sözcük` и редкие идиомы почти непереводимы дословно и в чём искусство их уместного употребления. Органично включите не менее пяти лингвистических терминов (`ses simgeciliği`, `ses-anlam uyumu`, `deyimleşme`, `kalıplaşma`, `donuk mecaz`, `eş dizimlilik`, `iç uyak`, `m'li ikileme`) и не менее восьми идиом и парных слов урока.",
+      "contextSnippet": "Tavsiya etilgan ohang: jonli, kinoyali-ziyoli `deneme` uslubi — nazariy tahlil + jonli hayotiy misollar + me’yor haqida xulosa.",
+      "sampleResponse": "Türkçeyi yabancı bir dilden çeviren ya da bu dilde edebî metin kaleme alan herkesin eninde sonunda yüzleştiği büyüleyici bir eşik vardır: İkilemeler, yansıma sözcükler ve nadir deyimler. Düz bir sözlük bakışıyla bakıldığında ıvır zıvır gibi görünen bu söz kalıpları, aslında dilin kalp atışını ve kültürel hafızasını taşır. Söz gelimi bir romanda suyun «şırıl şırıl» aktığını ya da telaşlı bir konuğun kapıdan «paldır küldür» daldığını başka bir dile aktarırken yalnızca hareketi anlatmak yetmez çünkü Türkçedeki ses simgeciliği ve ses-anlam uyumu, kulağın içinde doğrudan bir sahne kurar. Aynı biçimde «toplantı moplantı» yahut «bahane mahane» gibi m'li ikilemeler, tek hamlede hem iç uyak hem de ince bir küçümseme ironisi üretir; kalıplaşma ve eş dizimlilik kuralları yüzünden bu sözlerin sırasını bile değiştiremezsiniz.\n\nNadir deyimler ise yüzyıllık deyimleşme sürecinin ardından donuk mecaz olmaktan kurtulup diri kalmış birer küçük öykü gibidir. Bir köşe yazısında otoritenin hassas noktasına temas eden cesur bir eleştiriyi «zülfüyâre dokunmak» diye özetlediğinizde yahut yersiz bir sözle ortamı geren konuşmacı için «boş bulunup çam devirdi» dediğinizde, okur uzun açıklamalara gerek kalmadan resmin bütününü görür. Tutulmayacak bir vaadi «balık kavağa çıkınca» diye gülümseyerek boşa çıkarmak, karmaşık bir düğümü «tereyağından kıl çeker gibi» çözmek ya da güçlük karşısında «yelkenleri suya indirmek» yerine «kuyruğu dik tutmak», anlatıma taklit edilemez bir canlılık verir.\n\nGelgelelim bu hazineyi kullanmak da enine boyuna düşünülmüş bir üslup terbiyesi ister. Her satıra gelişigüzel deyim yığmak, metni zenginleştirmek şöyle dursun, kısa sürede kabak tadı verir ve cümlelerin doğal ses akışını allak bullak eder; yanlış bağlamda kullanılan bir ifade ise yazarı eleştirmenler karşısında süklüm püklüm bırakabilir. Gerçek ustalık, duru bir zemin üzerinde tam zamanında seçilmiş tek bir söz kalıbıyla okurun hafızasında silinmez bir iz bırakabilmektir.",
+      "rubricCriteria": [
+        {
+          "id": "c2_23_w_c1",
+          "labelUz": "Kamida 250 ta tabiiy, obrazli va badiiy-publitsistik turkcha so‘z hamda uch xatboshili izchil `deneme` kompozitsiyasi saqlangan",
+          "labelRu": "Не менее 250 выразительных турецких слов в стиле литературного эссе (`deneme`) и связная трёхчастная композиция"
+        },
+        {
+          "id": "c2_23_w_c2",
+          "labelUz": "Kamida 5 ta nazariy atama (`ses simgeciliği`, `ses-anlam uyumu`, `deyimleşme`, `kalıplaşma`, `donuk mecaz`, `eş dizimlilik`, `iç uyak`, `m'li ikileme`) to‘g‘ri qo‘llangan",
+          "labelRu": "Верно использовано не менее 5 терминов (`ses simgeciliği`, `ses-anlam uyumu`, `deyimleşme`, `kalıplaşma`, `donuk mecaz`, `eş dizimlilik`, `iç uyak`, `m'li ikileme`)"
+        },
+        {
+          "id": "c2_23_w_c3",
+          "labelUz": "Darsdagi noyob iboralar va `ikilemeler`dan kamida 8 tasi kalka qilinmasdan, tabiiy kontekst va to‘g‘ri imlo bilan (vergulsiz juft so‘zlar!) ishlatilgan",
+          "labelRu": "Не менее 8 редких идиом и парных слов урока употреблены естественно, без калек и с верной орфографией (без запятых внутри `ikilemeler`)"
+        },
+        {
+          "id": "c2_23_w_c4",
+          "labelUz": "Xulosada me’yorli qo‘llash va `kabak tadı vermek` xavfidan saqlanish uslubiy tamoyili asoslangan",
+          "labelRu": "В финале обоснован принцип стилистической меры и защиты от перегрузки (`kabak tadı vermek`)"
+        }
+      ],
+      "explanation": "Namunaviy esse (270+ so‘z) tovush-ma’no uyg‘unligi, `m'li ikileme`, `deyimleşme` va 13 dan ortiq noyob turkcha ibora hamda juft so‘zlarni o‘ta tabiiy C2 badiiy-publitsistik ohangda birlashtiradi.",
+      "explanationRu": "Образцовое эссе (более 270 слов) органично соединяет фоносемантический анализ с более чем тринадцатью редкими идиомами и парными словами на безупречном уровне C2."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c2_23_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek o‘rganuvchi quyidagi turkcha gapda uchta jiddiy xatoga yo‘l qo‘ydi: 1) `kılık` so‘zini «qiliq/xulq» ma’nosida ishlatdi; 2) «qovun tushirmoq» va «xamirdan qil sug‘urgandek» iboralarini so‘zma-so‘z kalka qildi; 3) `apar topar` orasiga vergul qo‘ydi. C2 talabiga to‘liq mos tuzatishni tanlang:",
+      "textRu": "Учащийся допустил три ошибки: употребил `kılık` в значении «поведение», буквально скалькировал две узбекские идиомы и поставил запятую внутри `apar topar`. Выберите безупречное исправление уровня C2:",
+      "sentenceWithError": "Toplantıya apar, topar gelen yönetici, kaba kılık kıyafeti yüzünden büyük bir kavun düşürdü ama danışmanı krizi hamurdan kıl çeker gibi çözdü.",
+      "options": [
+        "Toplantıya apar topar gelen yönetici, kaba davranışları yüzünden büyük bir çam devirdi ama danışmanı krizi tereyağından kıl çeker gibi çözdü.",
+        "Toplantıya apar, topar gelen yönetici, kaba kılık kıyafeti yüzünden büyük bir çam devirdi ama danışmanı krizi hamurdan kıl çeker gibi çözdü.",
+        "Toplantıya topar apar gelen yönetici, kaba davranışları yüzünden büyük bir kavun düşürdü ama danışmanı krizi tereyağından kıl çeker gibi çözdü.",
+        "Toplantıya apar topar gelen yönetici, kaba kılık kıyafeti yüzünden büyük bir çam devirdi ama danışmanı krizi balık kavağa çıkınca çözdü."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variant barcha xatolarni birdan bartaraf etadi: `apar topar` (vergulsiz va to‘g‘ri tartibda), `kaba davranışları` (`kılık kıyafet` kiyim-kechak degani!), `çam devirdi` («qovun tushirdi») va `tereyağından kıl çeker gibi` («xamirdan qil sug‘urgandek»).",
+      "explanationRu": "1-й вариант исправляет все ошибки: `apar topar` без запятой, `davranışları` вместо `kılık kıyafeti`, `çam devirdi` вместо кальки и `tereyağından kıl çeker gibi`.",
+      "explanations": [
+        "To‘g‘ri! Ham TDK juft so‘z imlosi, ham `kılık` soxta do‘sti, ham ikkala iboraning haqiqiy turkcha muqobili benuqson.",
+        "`apar, topar` verguli, `kılık kıyafeti` xatosi va `hamurdan kıl çeker gibi` kalkasi tuzatilmagan.",
+        "`topar apar` tartibni buzgan (`kalıplaşma` xatosi) va `kavun düşürdü` kalkasi qolgan.",
+        "`kılık kıyafeti` noto‘g‘ri va `balık kavağa çıkınca` («hech qachon») ma’noni butkul teskariga aylantirgan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c2_23_001",
+      "lemma": "allak bullak",
+      "pos": "sıfat",
+      "uz": "ostin-ustun, chalg‘ib-chalkashib ketgan (tartibsiz yoki sarosimali holat)",
+      "ru": "перевёрнутый вверх дном, в полном смятении",
+      "exampleTr": "Arşivden çıkan tek bir belge, yıllardır kesin sanılan kronolojiyi bir gecede allak bullak etmeye yetti.",
+      "exampleUz": "Arxivdan chiqqan yagona hujjat yillar davomida aniq deb hisoblangan xronologiyani bir kechada ostin-ustun qilishga yetdi.",
+      "exampleRu": "Единственный документ из архива за одну ночь перевернул вверх дном хронологию, годами считавшуюся бесспорной.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_002",
+      "lemma": "apar topar",
+      "pos": "zarf",
+      "uz": "shosha-pisha, hovliqib, shoshilinch ravishda",
+      "ru": "второпях, спешно, сломя голову",
+      "exampleTr": "Tartışmalı yasa tasarısının komisyondan apar topar geçirilmesi, hukuk çevrelerinde yoğun usul eleştirilerine yol açtı.",
+      "exampleUz": "Bahsli qonun loyihasining komissiyadan shosha-pisha o‘tkazilishi huquq doiralarida jiddiy protsessual tanqidlarga sabab bo‘ldi.",
+      "exampleRu": "Спешное проведение спорного законопроекта через комиссию вызвало в юридических кругах резкую критику процедуры.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_003",
+      "lemma": "abuk sabuk",
+      "pos": "sıfat",
+      "uz": "bemaza, aljirashga o‘xshash, tuturiqsiz",
+      "ru": "бессвязный, вздорный, нелепый",
+      "exampleTr": "Ciddi bir panelde bilimsel dayanaktan yoksun abuk sabuk iddiaların ortaya atılması, tartışmanın niteliğini hızla düşürdü.",
+      "exampleUz": "Jiddiy panelda ilmiy asossiz bemaza iddaolarning o‘rtaga tashlanishi munozara sifatini tezda tushirib yubordi.",
+      "exampleRu": "Выдвижение на серьёзной панели вздорных заявлений без научной опоры быстро снизило уровень дискуссии.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_004",
+      "lemma": "eğri büğrü",
+      "pos": "sıfat",
+      "uz": "egri-bugri, qing‘ir-qiyshiq",
+      "ru": "кривой, извилистый, корявый",
+      "exampleTr": "Eski liman mahallesinin eğri büğrü taş sokakları, modern ızgara kent planlarına inat hâlâ Orta Çağ dokusunu koruyor.",
+      "exampleUz": "Eski port mahallasining egri-bugri tosh ko‘chalari zamonaviy katakli shahar rejalariga qaramay, hanuz o‘rta asr qiyofasini saqlab turibdi.",
+      "exampleRu": "Извилистые каменные улочки старого портового квартала вопреки современной сетчатой застройке до сих пор хранят средневековый облик.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_005",
+      "lemma": "pılı pırtı",
+      "pos": "isim",
+      "uz": "lash-lush, bor-bud narsalar, ko‘ch-ko‘ron",
+      "ru": "пожитки, скарб, вещички",
+      "exampleTr": "Şirketin şubeyi kapatacağını öğrenen kiracı, ertesi sabah pılı pırtısını toplayıp kentten ayrıldı.",
+      "exampleUz": "Kompaniya filialni yopishini bilgan ijarachi ertasi kuni tongda lash-lushini yig‘ishtirib shahardan jo‘nab ketdi.",
+      "exampleRu": "Узнав о закрытии филиала компании, арендатор на следующее утро собрал пожитки и уехал из города.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_006",
+      "lemma": "ıvır zıvır",
+      "pos": "isim",
+      "uz": "mayda-chuyda, arzimas ikir-chikir narsalar",
+      "ru": "мелочёвка, пустяки, всякая всячина",
+      "exampleTr": "Editör, metindeki ana savı gölgeleyen ıvır zıvır ayrıntıları acımadan temizleyerek yazıya keskin bir odak kazandırdı.",
+      "exampleUz": "Muharrir matndagi asosiy da’voga soya soluvchi mayda-chuyda tafsilotlarni ayamay tozalab, maqolaga aniq fokus berdi.",
+      "exampleRu": "Редактор безжалостно очистил текст от пустяковых деталей, затенявших главный тезис, и придал статье чёткий фокус.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_007",
+      "lemma": "çer çöp",
+      "pos": "isim",
+      "uz": "xas-xashak, chiqindi, keraksiz qoldiqlar",
+      "ru": "сор, хлам, мелкий мусор",
+      "exampleTr": "Bilgi kirliliğinin arttığı dijital çağda nitelikli araştırmayı çer çöpten ayırmak, güçlü bir eleştirel okuryazarlık gerektirir.",
+      "exampleUz": "Axborot ifloslanishi ortgan raqamli davrda sifatli tadqiqotni keraksiz xas-xashakdan ajratish kuchli tanqidiy savodxonlikni talab qiladi.",
+      "exampleRu": "В цифровую эпоху информационного шума отличать качественное исследование от информационного хлама позволяет лишь развитая критическая грамотность.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_008",
+      "lemma": "darmadağın",
+      "pos": "sıfat",
+      "uz": "tit-pit, parokanda, chilparchin bo‘lgan",
+      "ru": "разгромленный, совершенно растрёпанный, в прах",
+      "exampleTr": "Ekonomik sarsıntı, küçük esnafın yıllardır özenle koruduğu tedarik düzenini birkaç ay içinde darmadağın etti.",
+      "exampleUz": "Iqtisodiy larza kichik tadbirkorlar yillar davomida avaylab saqlagan ta’minot tartibini bir necha oy ichida parokanda qildi.",
+      "exampleRu": "Экономическое потрясение за несколько месяцев полностью разрушило систему поставок, которую малый бизнес выстраивал годами.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_009",
+      "lemma": "paldır küldür",
+      "pos": "zarf",
+      "uz": "taraqa-turuq qilib, o‘ylab o‘tirmay shovqin bilan, to‘satdan",
+      "ru": "с грохотом, сломя голову, бухты-барахты",
+      "exampleTr": "Hazırlıksız biçimde toplantıya paldır küldür girip yüksek sesle itiraz etmek, masadaki hassas dengeyi anında bozdu.",
+      "exampleUz": "Tayyorgarliksiz holda majlisga shovqin-suron bilan kirib baland ovozda e’tiroz bildirish stoldagi nozik muvozanatni bir zumda buzdi.",
+      "exampleRu": "Ворваться на совещание без подготовки с шумными возражениями означало мгновенно нарушить хрупкий баланс за столом переговоров.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_010",
+      "lemma": "patır kütür",
+      "pos": "zarf",
+      "uz": "taqir-tuqur, gumbur-gumbur shovqin bilan",
+      "ru": "с грохотом и треском, гулко",
+      "exampleTr": "Ahşap merdivenlerden patır kütür inen çocukların sesi, eski konağın dingin sessizliğini bir anda şenlendirdi.",
+      "exampleUz": "Yog‘och zinapoyalardan taqir-tuqur tushayotgan bolalarning tovushi eski qo‘rg‘onning osoyishta sukunatini bir zumda jonlantirdi.",
+      "exampleRu": "Гулкий топот детей, сбегавших по деревянной лестнице, мгновенно оживил тихий покой старинного особняка.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_011",
+      "lemma": "tıkır tıkır",
+      "pos": "zarf",
+      "uz": "soatdek, bir tekis va nuqsonsiz ravishda",
+      "ru": "как по маслу, как часы, безотказно",
+      "exampleTr": "Otomasyon yazılımı güncellendikten sonra lojistik merkezindeki tüm dağıtım süreçleri aksamadan tıkır tıkır işlemeye başladı.",
+      "exampleUz": "Avtomatlashtirish dasturi yangilangach, logistika markazidagi barcha tarqatish jarayonlari uzilishsiz, soatdek ishlay boshladi.",
+      "exampleRu": "После обновления программного обеспечения автоматизации все процессы распределения в логистическом центре заработали как часы.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_012",
+      "lemma": "şırıl şırıl",
+      "pos": "zarf",
+      "uz": "shildir-shildir, jildirab (suv oqishining yoqimli tovushi)",
+      "ru": "журча, мелодично струясь",
+      "exampleTr": "Avludaki mermer şadırvandan şırıl şırıl akan su, sıcak yaz öğlelerinde kütüphaneye eşsiz bir huzur katıyordu.",
+      "exampleUz": "Hovlidagi marmar favvoradan shildir-shildir oqayotgan suv jazirama yoz peshinlarida kutubxonaga betakror halovat baxsh etardi.",
+      "exampleRu": "Вода, мелодично журчащая из мраморного фонтана во дворе, дарила библиотеке неповторимый покой в знойные летние полудни.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_013",
+      "lemma": "harıl harıl",
+      "pos": "zarf",
+      "uz": "qizg‘in, tinimsiz, g‘ayrat bilan",
+      "ru": "усердно, лихорадочно, не покладая рук",
+      "exampleTr": "Kongre tarihinin yaklaşmasıyla birlikte düzenleme ekibi, bildiri kitabının son düzeltmeleri üzerinde gece gündüz harıl harıl çalışıyor.",
+      "exampleUz": "Kongress sanasi yaqinlashgani sari tashkiliy jamoa ma’ruzalar to‘plamining so‘nggi tuzatishlari ustida kecha-kunduz tinimsiz ishlamoqda.",
+      "exampleRu": "С приближением даты конгресса оргкомитет день и ночь лихорадочно трудится над финальной правкой сборника докладов.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_014",
+      "lemma": "fısır fısır",
+      "pos": "zarf",
+      "uz": "pichir-pichir qilib, shivirlab",
+      "ru": "шёпотом, шушукаясь",
+      "exampleTr": "Salondaki ışıklar söner sönmez arka sıralarda fısır fısır konuşan izleyiciler, sunucunun nazik bakışıyla hemen sustu.",
+      "exampleUz": "Zaldagi chiroqlar o‘chishi bilanoq orqa qatorlarda pichir-pichir gaplashayotgan tomoshabinlar boshlovchining muloyim nigohidan darhol jim bo‘ldi.",
+      "exampleRu": "Как только в зале погас свет, зрители, шушукавшиеся на задних рядах, мгновенно умолкли под вежливым взглядом ведущего.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_015",
+      "lemma": "mırın kırın etmek",
+      "pos": "deyim",
+      "uz": "g‘ing‘ishimoq, bahona topib istar-istamas bo‘yin tovlamoq",
+      "ru": "мяться, отнекиваться, искать отговорки",
+      "exampleTr": "Sözleşmedeki denetim maddesi gündeme gelince yüklenici firma önce mırın kırın etti ama hukuki zorunluluk karşısında geri adım attı.",
+      "exampleUz": "Shartnomadagi nazorat bandi ko‘tarilgach, pudratchi kompaniya avval istar-istamas bahona qildi, ammo huquqiy majburiyat oldida chekindi.",
+      "exampleRu": "Когда речь зашла о пункте договора о проверке, подрядчик сначала помялся и стал отнекиваться, но перед юридическим требованием уступил.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_016",
+      "lemma": "kem küm etmek",
+      "pos": "deyim",
+      "uz": "duduqlanmoq, javob topolmay g‘o‘ldiramoq",
+      "ru": "мямлить, запинаться, путаться в словах",
+      "exampleTr": "Bütçe açığının nedenine dair doğrudan bir soru yöneltilince konuşmacı bir süre kem küm etti ve ardından konuyu değiştirmeye çalıştı.",
+      "exampleUz": "Byudjet taqchilligi sababi haqida to‘g‘ridan-to‘g‘ri savol berilgach, notiq biroz duduqlanib qoldi va keyin mavzuni burishga urindi.",
+      "exampleRu": "Когда прозвучал прямой вопрос о причине бюджетного дефицита, докладчик немного помямлил, а затем попытался сменить тему.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_017",
+      "lemma": "sürüncemede kalmak",
+      "pos": "deyim",
+      "uz": "cho‘zilib ketmoq, paysalga solinib noaniq ahvolda qolib ketmoq",
+      "ru": "затянуться, повиснуть в неопределённости",
+      "exampleTr": "Kurumlar arası yetki belirsizliği giderilmediği için restorasyon ihalesi iki yılı aşkın süredir sürüncemede kaldı.",
+      "exampleUz": "Idoralararo vakolat noaniqligi bartaraf etilmagani sababli restavratsiya tenderi ikki yildan ortiq vaqtdan beri paysalga solinib qolib ketdi.",
+      "exampleRu": "Из-за неустранённой неясности полномочий между ведомствами тендер на реставрацию затянулся более чем на два года.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_018",
+      "lemma": "süklüm püklüm",
+      "pos": "zarf",
+      "uz": "mullamushukdek, boshini egib xijolat va bo‘shashgan holda",
+      "ru": "понуро, с виноватым видом, поджав хвост",
+      "exampleTr": "İddiasının dayandığı belgenin hatalı olduğu anlaşılınca az önce yüksek perdeden konuşan yorumcu, yerinden süklüm püklüm ayrıldı.",
+      "exampleUz": "Da’vosi tayangan hujjat xato ekani ma’lum bo‘lgach, boyagina baland ohangda gapirgan sharhlovchi o‘rnidan boshini egib chiqib ketdi.",
+      "exampleRu": "Когда выяснилось, что документ в основе его заявления ошибочен, комментатор, недавно говоривший свысока, понуро покинул своё место.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_019",
+      "lemma": "yaka paça",
+      "pos": "zarf",
+      "uz": "yoqasidan olib, majburlab, sudrab",
+      "ru": "силком, за шиворот, с применением силы",
+      "exampleTr": "Oturum düzenini sabote eden göstericinin güvenlik görevlilerince yaka paça salondan çıkarılması, kamuoyunda sert tepki doğurdu.",
+      "exampleUz": "Majlis tartibini buzgan namoyishchining xavfsizlik xodimlari tomonidan majburlab zaldan chiqarilishi jamoatchilikda keskin norozilik uyg‘otdi.",
+      "exampleRu": "Силовое выдворение охраной участника, сорвавшего порядок заседания, вызвало резкую реакцию в обществе.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_020",
+      "lemma": "zar zor",
+      "pos": "zarf",
+      "uz": "zo‘rg‘a, amallab, katta mashaqqat bilan",
+      "ru": "еле-еле, с огромным трудом",
+      "exampleTr": "Sert kış koşullarında ulaşımın kesildiği dağ köyüne yardım konvoyu ancak akşam karanlığında zar zor ulaşabildi.",
+      "exampleUz": "Qattiq qish sharoitida yo‘llar yopilgan tog‘ qishlog‘iga yordam karvoni faqat shom qorong‘isida zo‘rg‘a yetib bora oldi.",
+      "exampleRu": "Колонна с помощью еле-еле добралась до отрезанной суровой зимой горной деревни лишь в вечерних сумерках.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_021",
+      "lemma": "tek tük",
+      "pos": "zarf",
+      "uz": "onda-sonda, siyrak, bitta-yarimta",
+      "ru": "изредка, кое-где, единично",
+      "exampleTr": "Eski taş ustalarının geleneğini sürdüren atölyelere bugün Anadolu'nun yalnızca birkaç kentinde tek tük rastlanmaktadır.",
+      "exampleUz": "Qadimiy tosh ustalarining an’anasini davom ettirayotgan ustaxonalarga bugun Anadoluning atigi bir necha shahrida onda-sonda duch kelinadi.",
+      "exampleRu": "Мастерские, продолжающие традиции старых каменщиков, сегодня лишь изредка встречаются всего в нескольких городах Анатолии.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_022",
+      "lemma": "yalan yanlış",
+      "pos": "zarf",
+      "uz": "yolg‘on-yashiq, chala-chulpa va noto‘g‘ri tarzda",
+      "ru": "как попало и неверно, с выдумками и ошибками",
+      "exampleTr": "Olay yerini görmeden sosyal medyada dolaşıma sokulan yalan yanlış bilgiler, kriz yönetimini ciddi biçimde zorlaştırdı.",
+      "exampleUz": "Voqea joyini ko‘rmay turib ijtimoiy tarmoqlarda tarqatilgan yolg‘on-yashiq ma’lumotlar inqiroz boshqaruvini jiddiy qiyinlashtirdi.",
+      "exampleRu": "Ложные и искажённые сведения, запущенные в соцсети без проверки на месте событий, серьёзно осложнили кризисное управление.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_023",
+      "lemma": "palas pandıras",
+      "pos": "zarf",
+      "uz": "qo‘qqisdan, kutilmaganda, tayyorgarliksiz va shoshilinch",
+      "ru": "стремглав, врасплох, наспех",
+      "exampleTr": "Gece yarısı gelen acil telefon üzerine palas pandıras giyinip havaalanına yetişmeye çalıştı.",
+      "exampleUz": "Yarim tunda kelgan shoshilinch qo‘ng‘iroqdan so‘ng shosha-pisha kiyinib aeroportga ulgurishga harakat qildi.",
+      "exampleRu": "После экстренного ночного звонка он наспех оделся и помчался успеть в аэропорт.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_024",
+      "lemma": "enine boyuna",
+      "pos": "zarf",
+      "uz": "atroflicha, har tomonlama, chuqur va batafsil",
+      "ru": "вдоль и поперёк, всесторонне, обстоятельно",
+      "exampleTr": "Kurul, stratejik yatırımın çevresel ve toplumsal maliyetlerini enine boyuna tartıştıktan sonra nihai kararını açıkladı.",
+      "exampleUz": "Kengash strategik investitsiyaning ekologik va ijtimoiy xarajatlarini har tomonlama muhokama qilgach, yakuniy qarorini e’lon qildi.",
+      "exampleRu": "Совет объявил окончательное решение лишь после того, как всесторонне обсудил экологические и социальные издержки стратегического проекта.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_025",
+      "lemma": "kıyıda köşede",
+      "pos": "zarf",
+      "uz": "chekka-chekkalarda, ko‘zdan pana burchaklarda",
+      "ru": "по углам, в укромных местах, на отшибе",
+      "exampleTr": "Büyük yayınevlerinin gözden kaçırdığı nice özgün eser, kıyıda köşede kalmış küçük sahaflarda keşfedilmeyi bekliyor.",
+      "exampleUz": "Yirik nashriyotlar nazaridan chetda qolgan qancha betakror asarlar chekka burchaklardagi kichik bukinist do‘konlarida kashf etilishini kutmoqda.",
+      "exampleRu": "Множество самобытных книг, ускользнувших от крупных издательств, ждут своего открытия в укромных букинистических лавках.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_026",
+      "lemma": "kılık kıyafet",
+      "pos": "isim",
+      "uz": "ust-bosh, tashqi ko‘rinish va kiyim-kechak",
+      "ru": "внешний вид, одежда, облик",
+      "exampleTr": "Edebiyat sosyolojisi, roman kahramanlarının kılık kıyafet tasvirlerinden dönemin toplumsal statü kodlarını ustalıkla çözümler.",
+      "exampleUz": "Adabiyot sotsiologiyasi roman qahramonlarining kiyim-kechak tasvirlaridan o‘sha davrning ijtimoiy maqom kodlarini mahorat bilan tahlil qiladi.",
+      "exampleRu": "Социология литературы мастерски расшифровывает статусные коды эпохи по описаниям одежды и облика романных героев.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_027",
+      "lemma": "hısım akraba",
+      "pos": "isim",
+      "uz": "qarindosh-urug‘, quda-anda",
+      "ru": "родня, родственники и свойственники",
+      "exampleTr": "Büyük kentlere göç sonrası bile bayram sofralarında tüm hısım akrabanın bir araya gelmesi, dayanışma bağlarını canlı tutar.",
+      "exampleUz": "Yirik shaharlarga ko‘chishdan keyin ham bayram dasturxonlarida barcha qarindosh-urug‘ning jamlanishi hamjihatlik rishtalarini tirik saqlaydi.",
+      "exampleRu": "Даже после переезда в мегаполисы сбор всей родни за праздничным столом сохраняет живыми узы солидарности.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_028",
+      "lemma": "mal mülk",
+      "pos": "isim",
+      "uz": "mol-mulk, boylik va ko‘chmas mulk",
+      "ru": "имущество, добро, состояние",
+      "exampleTr": "Şeriyye sicillerindeki tereke listeleri, sıradan kentlilerin geride bıraktığı mal mülk dağılımını şaşırtıcı bir ayrıntıyla ortaya koyar.",
+      "exampleUz": "Shar’iya sijillaridagi meros ro‘yxatlari oddiy shaharliklar qoldirgan mol-mulk taqsimotini hayratlanarli aniqlikda ko‘rsatib beradi.",
+      "exampleRu": "Посмертные описи в шариатских реестрах с поразительной точностью раскрывают распределение имущества обычных горожан.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_029",
+      "lemma": "eş dost",
+      "pos": "isim",
+      "uz": "yor-birodar, do‘st-oshna",
+      "ru": "друзья и знакомые, близкий круг",
+      "exampleTr": "Kurumsal atamalarda liyakat yerine eş dost ilişkilerinin öne çıkması, kamu kurumlarına duyulan toplumsal güveni aşındırır.",
+      "exampleUz": "Lavozimlarga tayinlashda munosiblik o‘rniga tanish-bilish va yor-birodarlik munosabatlari ustun kelishi davlat idoralariga ishonchni yemiradi.",
+      "exampleRu": "Преобладание связей среди друзей и знакомых над меритократией при назначениях подрывает общественное доверие к институтам.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_030",
+      "lemma": "baştan savma",
+      "pos": "sıfat",
+      "uz": "yuzaki, xo‘jako‘rsinga, pala-partish qilingan",
+      "ru": "халтурный, небрежный, сделанный спустя рукава",
+      "exampleTr": "Hakem kurulu, kaynak taraması zayıf ve baştan savma hazırlanmış taslağı köklü düzeltme isteğiyle yazara geri gönderdi.",
+      "exampleUz": "Taqrizchilar kengashi manbalari sust va pala-partish tayyorlangan qo‘lyozmani tubdan qayta ishlash talabi bilan muallifga qaytardi.",
+      "exampleRu": "Коллегия рецензентов вернула автору рукопись со слабым обзором источников и небрежным оформлением на глубокую переработку.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_031",
+      "lemma": "ağzıyla kuş tutmak",
+      "pos": "deyim",
+      "uz": "og‘zi bilan qush tutmoq (imkonsiz ishni uddalasa ham ko‘nglini ololmaslik)",
+      "ru": "сделать невозможное (и всё равно не угодить)",
+      "exampleTr": "Ön yargılı bir jüri karşısında aday ağzıyla kuş tutsa bile adil bir değerlendirme elde etmesi son derece güçtür.",
+      "exampleUz": "Xurofotli hakamlar hay’ati qarshisida nomzod og‘zi bilan qush tutsa ham adolatli baho olishi nihoyatda qiyin.",
+      "exampleRu": "Перед предвзятым жюри кандидату крайне трудно добиться справедливой оценки, даже если он совершит невозможное.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_032",
+      "lemma": "ateş pahası",
+      "pos": "deyim",
+      "uz": "otning kallasidek qimmat, haddan tashqari qimmat",
+      "ru": "бешеных денег стоит, баснословно дорогой",
+      "exampleTr": "Soylulaştırma dalgasının vurduğu merkez mahallelerde en küçük dairelerin kiraları bile artık ateş pahasına ulaşmış durumda.",
+      "exampleUz": "Jentrifikatsiya to‘lqini urgan markaziy mahallalarda eng kichik xonadonlarning ijarasi ham endi haddan tashqari qimmatlashib ketgan.",
+      "exampleRu": "В центральных кварталах, охваченных джентрификацией, аренда даже самых скромных квартир теперь стоит баснословных денег.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_033",
+      "lemma": "balık kavağa çıkınca",
+      "pos": "deyim",
+      "uz": "tuyaning dumi yerga tekkanda (hech qachon amalga oshmaydigan va’da haqida)",
+      "ru": "когда рак на горе свистнет (никогда)",
+      "exampleTr": "Somut bir takvime bağlanmayan reform vaatlerini dinleyen uzman, bu gidişle projenin ancak balık kavağa çıkınca biteceğini söyledi.",
+      "exampleUz": "Aniq muddatga bog‘lanmagan islohot va’dalarini eshitgan mutaxassis bu ketishda loyiha tuyaning dumi yerga tekkandagina bitishini aytdi.",
+      "exampleRu": "Выслушав обещания реформ без чёткого графика, эксперт заметил, что такими темпами проект завершится, когда рак на горе свистнет.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_034",
+      "lemma": "bindiği dalı kesmek",
+      "pos": "deyim",
+      "uz": "o‘zi o‘tirgan shoxni kesmoq (o‘z manfaatiga o‘zi bolta urmoq)",
+      "ru": "рубить сук, на котором сидишь",
+      "exampleTr": "Kısa vadeli kâr uğruna temel araştırma bütçesini kısan bir teknoloji şirketi, uzun vadede kendi bindiği dalı kesmiş olur.",
+      "exampleUz": "Qisqa muddatli foyda uchun fundamental tadqiqot byudjetini qisqartirgan texnologiya kompaniyasi uzoq muddatda o‘zi o‘tirgan shoxni kesgan bo‘ladi.",
+      "exampleRu": "Технологическая компания, урезающая бюджет фундаментальных исследований ради сиюминутной прибыли, в перспективе рубит сук, на котором сидит.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_035",
+      "lemma": "boş bulunmak",
+      "pos": "deyim",
+      "uz": "g‘aflatda qolmoq, bexosdan o‘ylamay gapirib yo harakat qilib qo‘ymoq",
+      "ru": "оплошать, проговориться по рассеянности",
+      "exampleTr": "Gazetecinin beklenmedik sorusu karşısında bir an boş bulunan sözcü, henüz açıklanmamış takvimi ağzından kaçırdı.",
+      "exampleUz": "Jurnalistning kutilmagan savoli qarshisida bir lahza g‘aflatda qolgan matbuot kotibi hali e’lon qilinmagan jadvalni og‘zidan chiqarib qo‘ydi.",
+      "exampleRu": "На миг оплошав перед неожиданным вопросом журналиста, пресс-секретарь проговорился о ещё не объявленном графике.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_036",
+      "lemma": "canına minnet",
+      "pos": "deyim",
+      "uz": "jon-dili bilan rozi, ayni muddao (bundan ortig‘ini orzu ham qilmagan)",
+      "ru": "только рад, с превеликим удовольствием",
+      "exampleTr": "Rakipleri müzakere masasını terk edince zaten zaman kazanmaya çalışan tarafın canına minnet oldu.",
+      "exampleUz": "Raqiblari muzokara stolini tark etgach, shundoq ham vaqt yutishga urinayotgan tomon uchun bu ayni muddao bo‘ldi.",
+      "exampleRu": "Когда оппоненты покинули стол переговоров, сторона, и без того тянувшая время, была этому только рада.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_037",
+      "lemma": "çam devirmek",
+      "pos": "deyim",
+      "uz": "qovun tushirmoq, noqulay va o‘rinsiz gap bilan uyatga qolmoq",
+      "ru": "сесть в лужу, сморозить бестактность",
+      "exampleTr": "Ev sahibi ülkenin tarihî hassasiyetlerini bilmeden espri yapmaya kalkan konuk, açılış yemeğinde büyük bir çam devirdi.",
+      "exampleUz": "Mezbon mamlakatning tarixiy nozik jihatlarini bilmay hazil qilishga uringan mehmon ochilish kechasida katta qovun tushirdi.",
+      "exampleRu": "Гость, попытавшийся пошутить без учёта исторической чувствительности принимающей страны, допустил на приёме грубую бестактность.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_038",
+      "lemma": "çanak tutmak",
+      "pos": "deyim",
+      "uz": "zamin hozirlamoq, salbiy hodisaga bilib yo bilmay yo‘l ochib bermoq",
+      "ru": "подливать масла в огонь, способствовать (чему-то дурному)",
+      "exampleTr": "Denetimsiz kredi genişlemesi, konut piyasasında dar gelirlileri dışlayan spekülatif bir fiyat balonuna çanak tuttu.",
+      "exampleUz": "Nazoratsiz kredit kengayishi uy-joy bozorida kam daromadlilarni siqib chiqaruvchi spekulyativ narx pufagiga yo‘l ochib berdi.",
+      "exampleRu": "Бесконтрольное расширение кредитования способствовало возникновению спекулятивного пузыря на рынке жилья, вытеснившего малоимущих.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_039",
+      "lemma": "devede kulak",
+      "pos": "deyim",
+      "uz": "dengizdan tomchi, tuyaning qulog‘idek arzimas ulush",
+      "ru": "капля в море",
+      "exampleTr": "Bölgesel iklim uyum fonuna ayrılan mevcut kaynak, önümüzdeki on yılın altyapı ihtiyacının yanında adeta devede kulak kalıyor.",
+      "exampleUz": "Mintaqaviy iqlimga moslashish jamg‘armasiga ajratilgan mavjud mablag‘ kelgusi o‘n yillik infratuzilma ehtiyoji oldida dengizdan tomchidek qolmoqda.",
+      "exampleRu": "Средства, выделенные на региональный фонд адаптации к климату, кажутся каплей в море на фоне инфраструктурных нужд ближайшего десятилетия.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_040",
+      "lemma": "Dimyat'a pirince giderken evdeki bulgurdan olmak",
+      "pos": "ifade",
+      "uz": "ko‘proq foyda quvib qo‘ldagi boridan ham ayrilmoq",
+      "ru": "погнавшись за большим, потерять и то, что имел",
+      "exampleTr": "Denizaşırı pazarda agresif büyüme uğruna yerleşik müşteri tabanını ihmal eden şirket, Dimyat'a pirince giderken evdeki bulgurdan oldu.",
+      "exampleUz": "Xorij bozorida shiddatli o‘sish ilinjida o‘rnashgan mijozlar bazasini e’tiborsiz qoldirgan kompaniya ko‘pni quvib boridan ham ayrildi.",
+      "exampleRu": "Компания, пренебрегшая постоянной базой клиентов ради агрессивной экспансии за рубеж, в погоне за большим потеряла и то, что имела.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_041",
+      "lemma": "dostlar alışverişte görsün",
+      "pos": "deyim",
+      "uz": "xo‘jako‘rsinga, nomigagina ish qilgan bo‘lib ko‘rinish uchun",
+      "ru": "для видимости, для отвода глаз, ради галочки",
+      "exampleTr": "Gerçek bir etki ölçümü yapmadan yalnızca dostlar alışverişte görsün diye düzenlenen danışma toplantıları, paydaşlarda hayal kırıklığı yarattı.",
+      "exampleUz": "Haqiqiy ta’sir bahosini o‘tkazmay, faqat xo‘jako‘rsinga tashkil etilgan maslahat yig‘ilishlari manfaatdor tomonlarda hafsalani pir qildi.",
+      "exampleRu": "Консультационные встречи, проведённые лишь ради галочки без реальной оценки эффекта, вызвали разочарование у заинтересованных сторон.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_042",
+      "lemma": "el bebek gül bebek",
+      "pos": "zarf",
+      "uz": "erkalatib, avaylab-asrab, guldek parvarishlab",
+      "ru": "в тепличных условиях, как хрупкий цветок, в неге и заботе",
+      "exampleTr": "El bebek gül bebek büyütülen roman kahramanı, ilk gerçek toplumsal sarsıntıda yaşamın sert gerçekleriyle yüzleşmek zorunda kalır.",
+      "exampleUz": "Guldek avaylab-asrab o‘stirilgan roman qahramoni ilk jiddiy ijtimoiy larzada hayotning qattiq haqiqatlari bilan yuzlashishga majbur bo‘ladi.",
+      "exampleRu": "Герой романа, выросший в тепличных условиях, при первом серьёзном общественном потрясении вынужден столкнуться с суровой реальностью.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_043",
+      "lemma": "eski çamlar bardak oldu",
+      "pos": "ifade",
+      "uz": "eski davrlar o‘tib ketdi, endi zamon ham, qoidalar ham butunlay o‘zgardi",
+      "ru": "прежние времена давно прошли, всё изменилось",
+      "exampleTr": "Basılı gazetelerin tek başına kamuoyunu belirlediği dönem geride kaldı; dijital medyada artık eski çamlar bardak oldu.",
+      "exampleUz": "Bosma gazetalar yakka o‘zi jamoatchilik fikrini belgilagan davr ortda qoldi; raqamli mediada endi eski zamonlar o‘tib ketdi.",
+      "exampleRu": "Эпоха, когда печатные газеты единолично формировали общественное мнение, миновала; в цифровых медиа прежние порядки давно канули в Лету.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_044",
+      "lemma": "gözü yükseklerde olmak",
+      "pos": "deyim",
+      "uz": "katta marralarni ko‘zlamoq, yuksak ambitsiyaga ega bo‘lmoq",
+      "ru": "высоко метить, иметь большие амбиции",
+      "exampleTr": "Gözü yükseklerde olan genç akademisyen, daha doktora aşamasında uluslararası en saygın dergileri hedefleyerek araştırmalarını tasarladı.",
+      "exampleUz": "Katta marralarni ko‘zlagan yosh tadqiqotchi hali doktorantura bosqichidayoq eng nufuzli xalqaro jurnallarni nishonga olib izlanishlarini rejalashtirdi.",
+      "exampleRu": "Высоко метящий молодой учёный уже на этапе докторантуры выстраивал свои исследования с прицелом на самые престижные международные журналы.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_045",
+      "lemma": "haddini aşmak",
+      "pos": "deyim",
+      "uz": "haddidan oshmoq, me’yor va vakolat chegarasini buzmoq",
+      "ru": "переходить границы, заходить слишком далеко",
+      "exampleTr": "Eleştiri özgürlüğü sert yargıları kapsar ama kişisel onuru zedeleyen hakaretler demokratik tartışma sınırında haddini aşmaktır.",
+      "exampleUz": "Tanqid erkinligi keskin baholarni qamrab oladi, ammo shaxsiy sha’nni kamsituvchi haqoratlar demokratik munozara doirasida haddidan oshishdir.",
+      "exampleRu": "Свобода критики допускает резкие суждения, но оскорбления, задевающие личное достоинство, переходят границы демократической дискуссии.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_046",
+      "lemma": "ham hayal",
+      "pos": "tamlama",
+      "uz": "xom xayol, puch orzu",
+      "ru": "пустая мечта, химера, несбыточная иллюзия",
+      "exampleTr": "Altyapı yatırımı yapmadan yalnızca yasal düzenlemeyle bölgesel kalkınma beklemek, uzmanlara göre gerçekleşmesi imkânsız bir ham hayaldir.",
+      "exampleUz": "Infratuzilmaga sarmoya kiritmay turib faqat qonun hujjati bilan mintaqaviy taraqqiyot kutish mutaxassislar fikricha amalga oshmaydigan xom xayoldir.",
+      "exampleRu": "Ожидать регионального развития лишь за счёт законов без вложений в инфраструктуру, по мнению экспертов, — несбыточная иллюзия.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_047",
+      "lemma": "iki ayağını bir pabuca sokmak",
+      "pos": "deyim",
+      "uz": "ikkala oyog‘ini bir etikka tiqmoq (qattiq shoshiltirib, tang ahvolga solmoq)",
+      "ru": "загнать в угол спешкой, торопить без передышки",
+      "exampleTr": "Yönetimin raporu iki gün erkene çekerek analistlerin iki ayağını bir pabuca sokması, veri doğrulama kalitesini riske attı.",
+      "exampleUz": "Rahbariyatning hisobot muddatini ikki kun oldinga surib tahlilchilarni shoshiltirib tang ahvolga solishi ma’lumotlarni tekshirish sifatini xavf ostiga qo‘ydi.",
+      "exampleRu": "Решение руководства перенести срок отчёта на два дня раньше, загнав аналитиков в жёсткий цейтнот, поставило под угрозу качество проверки данных.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_048",
+      "lemma": "kabak tadı vermek",
+      "pos": "deyim",
+      "uz": "me’daga tegmoq, hadeb takrorlanaverib zerikarli va bemaza bo‘lib qolmoq",
+      "ru": "приесться, набить оскомину, стать невыносимо скучным",
+      "exampleTr": "Aynı basmakalıp sloganların her hafta tekrarlanması, en sadık izleyiciler açısından bile artık kabak tadı vermeye başladı.",
+      "exampleUz": "Bir xil siyqasi chiqqan shiorlarning har hafta takrorlanaverishi hatto eng sodiq tomoshabinlar uchun ham me’daga tegishni boshladi.",
+      "exampleRu": "Еженедельное повторение одних и тех же избитых лозунгов уже набило оскомину даже самым преданным зрителям.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_049",
+      "lemma": "kedi ciğere bakar gibi",
+      "pos": "deyim",
+      "uz": "mushuk jigarga tikilgandek (qo‘l yetmas narsaga hasrat va ishtiyoq bilan boqish)",
+      "ru": "как кот на сметану (с жадной тоской глядя на недосягаемое)",
+      "exampleTr": "Bütçe kesintisi nedeniyle yeni teleskobu alamayan gök bilimciler, fuardaki modele kedi ciğere bakar gibi uzun uzun baktı.",
+      "exampleUz": "Byudjet qisqarishi tufayli yangi teleskopni sotib ololmagan astronomlar ko‘rgazmadagi modelga mushuk jigarga tikilgandek uzoq termulishdi.",
+      "exampleRu": "Астрономы, не сумевшие купить новый телескоп из-за сокращения бюджета, с жадной тоской разглядывали выставочную модель.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_050",
+      "lemma": "kırk tarakta bezi olmak",
+      "pos": "deyim",
+      "uz": "qirqta ishning boshini tutmoq, bir vaqtda haddan ko‘p yumushga qo‘l urmoq",
+      "ru": "хвататься за сто дел сразу, распыляться",
+      "exampleTr": "Kırk tarakta bezi olan danışman, aynı anda yedi projeye yetişmeye çalışırken kritik ayrıntıları gözden kaçırdı.",
+      "exampleUz": "Bir vaqtda qirqta ishning boshini tutgan maslahatchi yettita loyihaga baravar ulgurishga urinib muhim tafsilotlarni nazardan qochirdi.",
+      "exampleRu": "Консультант, хватавшийся за десятки дел одновременно, пытаясь успеть в семи проектах сразу, упустил критические детали.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_051",
+      "lemma": "kraldan çok kralcı",
+      "pos": "deyim",
+      "uz": "shohdan ham shohparastroq (rahbarning o‘zidan o‘tib o‘ta oshirib yuboruvchi)",
+      "ru": "святее папы римского, больший роялист, чем сам король",
+      "exampleTr": "Merkezdeki yöneticilerin bile talep etmediği katı yasakları kendi inisiyatifiyle uygulayan müdür, kurum içinde kraldan çok kralcı tavrıyla tanınıyordu.",
+      "exampleUz": "Hatto markaziy rahbarlar ham talab qilmagan qattiq cheklovlarni o‘z tashabbusi bilan joriy etgan mudir muassasada shohdan ham shohparastroq fe’li bilan tanilgandi.",
+      "exampleRu": "Директор, по собственной инициативе вводивший жёсткие запреты, которых не требовал даже центр, прослыл большим роялистом, чем сам король.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_052",
+      "lemma": "kuyruğu dik tutmak",
+      "pos": "deyim",
+      "uz": "bo‘sh kelmaslik, qiyin vaziyatda ham g‘urur va matonatni yo‘qotmaslik",
+      "ru": "держать хвост пистолетом, не падать духом и не ронять достоинства",
+      "exampleTr": "Ağır piyasa daralmasına rağmen kuyruğu dik tutmayı başaran kooperatif, üreticilerine güven vererek krizi atlattı.",
+      "exampleUz": "Bozorning qattiq torayishiga qaramay bo‘sh kelmagan kooperativ ishlab chiqaruvchilariga ishonch bag‘ishlab inqirozdan o‘tib oldi.",
+      "exampleRu": "Кооператив, сумевший сохранить выдержку и достоинство несмотря на сильное сжатие рынка, вселил уверенность в производителей и преодолел кризис.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_053",
+      "lemma": "küçük dilini yutmak",
+      "pos": "deyim",
+      "uz": "og‘zi ochilib qolmoq, qattiq hayratdan dong qotmoq",
+      "ru": "онеметь от изумления, обомлеть",
+      "exampleTr": "Müzayedede sıradan bir harita sanılan levhanın on altıncı yüzyıla ait tek nüsha olduğu açıklanınca koleksiyonerler adeta küçük dilini yuttu.",
+      "exampleUz": "Auksionda oddiy xarita deb o‘ylangan lavha o‘n oltinchi asrga oid yagona nusxa ekani e’lon qilingach, kolleksionerlar hayratdan dong qotib qoldi.",
+      "exampleRu": "Когда на аукционе объявили, что лист, принятый за обычную карту, является единственным экземпляром шестнадцатого века, коллекционеры буквально онемели.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_054",
+      "lemma": "pireyi deve yapmak",
+      "pos": "deyim",
+      "uz": "pashshadan fil yasamoq, kichik masalani haddan ziyod bo‘rttirmoq",
+      "ru": "делать из мухи слона",
+      "exampleTr": "Teknik bir yazım hatasını büyük bir diplomatik kriz gibi sunarak pireyi deve yapmak, sorumlu habercilik anlayışıyla bağdaşmaz.",
+      "exampleUz": "Texnik imlo xatosini ulkan diplomatik inqirozdek ko‘rsatib pashshadan fil yasash mas’uliyatli jurnalistika tamoyillariga to‘g‘ri kelmaydi.",
+      "exampleRu": "Раздувать из технической опечатки крупный дипломатический кризис, делая из мухи слона, несовместимо с ответственной журналистикой.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_055",
+      "lemma": "saçma sapan",
+      "pos": "sıfat",
+      "uz": "ma’nosiz, bema’ni, mantiqdan butkul yiroq",
+      "ru": "нелепый, абсурдный, бредовый",
+      "exampleTr": "Komplo kuramlarının saçma sapan iddialarını ciddiye alıp çürütmek yerine veriye dayalı şeffaf iletişim kurmak daha verimlidir.",
+      "exampleUz": "Fitna nazariyalarining bema’ni iddaolarini jiddiy olib raddiya berishdan ko‘ra dalillarga tayangan shaffof muloqot o‘rnatish samaraliroq.",
+      "exampleRu": "Вместо того чтобы всерьёз опровергать абсурдные вымыслы теорий заговора, гораздо эффективнее выстраивать прозрачную коммуникацию на фактах.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_056",
+      "lemma": "sular seller gibi",
+      "pos": "zarf",
+      "uz": "suvdek ravon, hech tutilmasdan yoddan va bemalol",
+      "ru": "как по писаному, свободно и бегло, назубок",
+      "exampleTr": "Osmanlı diplomatikasını yıllarca çalışmış olan uzman, karmaşık vakfiye metinlerini bile duraksamadan sular seller gibi okuyordu.",
+      "exampleUz": "Usmonli diplomatikasini yillar davomida o‘rgangan mutaxassis hatto murakkab vaqfnoma matnlarini ham to‘xtalmasdan suvdek ravon o‘qir edi.",
+      "exampleRu": "Специалист, годами изучавший османскую дипломатику, без запинки и свободно читал даже сложнейшие тексты вакфных грамот.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_057",
+      "lemma": "taş üstünde taş bırakmamak",
+      "pos": "deyim",
+      "uz": "tosh ustida tosh qoldirmaslik, butunlay yakson qilmoq",
+      "ru": "не оставить камня на камне",
+      "exampleTr": "Eleştirmen, eserin kuramsal çelişkilerini tek tek sergileyen kapsamlı yazısında önceki yorumlardan adeta taş üstünde taş bırakmadı.",
+      "exampleUz": "Tanqidchi asarning nazariy ziddiyatlarini birma-bir ochib bergan keng qamrovli maqolasida avvalgi talqinlardan go‘yo tosh ustida tosh qoldirmadi.",
+      "exampleRu": "В обстоятельной статье, последовательно вскрывшей теоретические противоречия работы, критик буквально не оставил камня на камне от прежних трактовок.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_058",
+      "lemma": "tereyağından kıl çeker gibi",
+      "pos": "deyim",
+      "uz": "xamirdan qil sug‘urgandek (o‘ta silliq, qiyinchiliksiz va sezdirmay)",
+      "ru": "как по маслу, без сучка и задоринки, виртуозно легко",
+      "exampleTr": "Deneyimli arabulucu, aylardır kilitlenen tazminat pazarlığını iki saatlik sakin bir oturumda tereyağından kıl çeker gibi çözdü.",
+      "exampleUz": "Tajribali vositachi oylab boshi berk ko‘chada qolgan tovon muzokarasini ikki soatlik bosiq uchrashuvda xamirdan qil sug‘urgandek hal qildi.",
+      "exampleRu": "Опытный посредник за двухчасовую спокойную встречу без сучка и задоринки разрешил спор о компенсации, месяцами остававшийся в тупике.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_059",
+      "lemma": "yelkenleri suya indirmek",
+      "pos": "deyim",
+      "uz": "yelkanlarni tushirmoq (qarshilikdan voz kechib yumshamoq, taslim bo‘lmoq)",
+      "ru": "сбавить тон, пойти на попятную, сложить оружие",
+      "exampleTr": "Başlangıçta hiçbir tavize yanaşmayan müdür, hukuk müşavirinin açık uyarısından sonra hemen yelkenleri suya indirdi.",
+      "exampleUz": "Boshida hech qanday yon berishga ko‘nmagan rahbar huquq maslahatchisining ochiq ogohlantirishidan keyin darhol yumshab yon berdi.",
+      "exampleRu": "Руководитель, поначалу не соглашавшийся ни на какие уступки, после прямого предупреждения юрисконсульта сразу сбавил тон.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_060",
+      "lemma": "zülfüyâre dokunmak",
+      "pos": "deyim",
+      "uz": "nozik joyiga tegmoq (nufuzli shaxs yo tizimning og‘riqli nuqtasiga tegib ketmoq)",
+      "ru": "задеть за живое (влиятельных лиц), наступить на больную мозоль",
+      "exampleTr": "Bağımsız denetim raporu, ihale süreçlerindeki ayrıcalıkları sorgulayarak etkili çevrelerde zülfüyâre dokundu.",
+      "exampleUz": "Mustaqil audit hisoboti tender jarayonlaridagi imtiyozlarni savol ostiga olib, ayrim nufuzli doiralarning nozik joyiga tegib ketdi.",
+      "exampleRu": "Отчёт независимого аудита, поставив под вопрос привилегии в тендерах, задел за живое ряд влиятельных кругов.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_061",
+      "lemma": "yansıma sözcük",
+      "pos": "tamlama",
+      "uz": "taqlid so‘z, onomatopeya",
+      "ru": "звукоподражательное слово, ономатопея",
+      "exampleTr": "Türkçede 'fısıldamak', 'gürlemek' ve 'çıtırtı' gibi yansıma sözcükler, doğadaki sesleri doğrudan dilin kök yapısına taşır.",
+      "exampleUz": "Turk tilida 'fısıldamak', 'gürlemek' va 'çıtırtı' kabi taqlid so‘zlar tabiatdagi tovushlarni bevosita tilning o‘zak tuzilishiga olib kiradi.",
+      "exampleRu": "Такие звукоподражательные слова турецкого языка, как 'fısıldamak', 'gürlemek' и 'çıtırtı', переносят звуки природы прямо в корневую структуру языка.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_062",
+      "lemma": "ses simgeciliği",
+      "pos": "tamlama",
+      "uz": "tovush ramziyligi, fonosemantika",
+      "ru": "звукосимволизм, фоносемантика",
+      "exampleTr": "İnce ünlülerin küçüklük ve hafiflik, kalın ünlülerin ise hacim ve ağırlık çağrıştırması, edebî metinlerde ses simgeciliği yoluyla duyguyu derinleştirir.",
+      "exampleUz": "Ingichka unlilarning kichiklik va yengillik, yo‘g‘on unlilarning esa hajm va og‘irlik uyg‘otishi badiiy matnlarda tovush ramziyligi orqali hissiyotni chuqurlashtiradi.",
+      "exampleRu": "Способность передних гласных вызывать ассоциации с малостью и лёгкостью, а задних — с массивностью углубляет художественный образ через звукосимволизм.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_063",
+      "lemma": "ses-anlam uyumu",
+      "pos": "tamlama",
+      "uz": "tovush va ma’no uyg‘unligi",
+      "ru": "соответствие звука и смысла, фоноэстетическая гармония",
+      "exampleTr": "Usta şairin dizelerindeki sert patlayıcı ünsüzler, fırtınanın şiddetini okura kulaktan hissettiren kusursuz bir ses-anlam uyumu kuruyor.",
+      "exampleUz": "Usta shoir misralaridagi qattiq portlovchi undoshlar bo‘ron shiddatini o‘quvchiga quloq orqali his ettiruvchi mukammal tovush-ma’no uyg‘unligini yaratadi.",
+      "exampleRu": "Твёрдые взрывные согласные в строках мастера создают безупречную гармонию звука и смысла, заставляя читателя буквально слышать ярость бури.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_064",
+      "lemma": "m'li ikileme",
+      "pos": "tamlama",
+      "uz": "m-tovushli juftlama (kitap mitap, okul mokul kabi turkcha ikkilamchi shakl)",
+      "ru": "m-редупликация (эхо-повтор типа kitap mitap)",
+      "exampleTr": "Türkçeye özgü m'li ikileme, 'toplantı moplantı' örneğinde olduğu gibi konuşurun hem genelleme yapmasını hem de hafif bir küçümseme tonu eklemesini sağlar.",
+      "exampleUz": "Turk tiliga xos m-tovushli juftlama 'toplantı moplantı' misolidagidek so‘zlovchiga ham umumlashtirish, ham yengil mensimaslik ohangi qo‘shish imkonini beradi.",
+      "exampleRu": "Специфическая для турецкого m-редупликация, как в примере 'toplantı moplantı', позволяет говорящему одновременно обобщить понятие и добавить оттенок пренебрежения.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_065",
+      "lemma": "pekiştirmeli sıfat",
+      "pos": "tamlama",
+      "uz": "kuchaytirma sifat (masmavi, büsbütün, çırılçıplak kabi)",
+      "ru": "усилительное (интенсивное) прилагательное",
+      "exampleTr": "Anlatımda 'çok temiz' yerine 'tertemiz' veya 'bütünüyle açık' yerine 'apaçık' gibi pekiştirmeli sıfat kullanmak, cümleye ritmik bir yoğunluk kazandırır.",
+      "exampleUz": "Bayonda 'çok temiz' o‘rniga 'tertemiz' yoki 'bütünüyle açık' o‘rniga 'apaçık' kabi kuchaytirma sifat qo‘llash gapga ritmik zichlik baxsh etadi.",
+      "exampleRu": "Употребление усилительных прилагательных вроде 'tertemiz' вместо 'çok temiz' придаёт турецкой фразе ритмическую плотность и выразительность.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_066",
+      "lemma": "yakın anlamlı ikileme",
+      "pos": "tamlama",
+      "uz": "yaqin ma’noli juft so‘z (sağ salim, ses seda, doğru dürüst kabi)",
+      "ru": "синонимическое парное слово (редупликация)",
+      "exampleTr": "Halk anlatılarında sık geçen 'doğru dürüst' ya da 'ses seda' gibi yakın anlamlı ikilemeler, anlamı tek sözcüğün sınırından çıkarıp pekiştirir.",
+      "exampleUz": "Xalq og‘zaki ijodida ko‘p uchraydigan 'doğru dürüst' yoki 'ses seda' kabi yaqin ma’noli juft so‘zlar ma’noni yakka so‘z doirasidan chiqarib kuchaytiradi.",
+      "exampleRu": "Синонимические парные сочетания вроде 'doğru dürüst' или 'ses seda' в народной речи расширяют и усиливают смысл сверх возможностей одного слова.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_067",
+      "lemma": "karşıt anlamlı ikileme",
+      "pos": "tamlama",
+      "uz": "zid ma’noli juft so‘z (ileri geri, az çok, er geç kabi)",
+      "ru": "антонимическое парное слово (редупликация)",
+      "exampleTr": "'İleri geri konuşmak' ve 'er geç öğrenmek' ifadelerindeki karşıt anlamlı ikilemeler, iki zıt ucu birleştirerek kapsayıcı bir anlam alanı kurar.",
+      "exampleUz": "'İleri geri konuşmak' va 'er geç öğrenmek' iboralaridagi zid ma’noli juft so‘zlar ikki qarama-qarshi qutbni birlashtirib keng ma’no maydoni hosil qiladi.",
+      "exampleRu": "Антонимические пары в выражениях 'ileri geri konuşmak' и 'er geç öğrenmek' соединяют две крайности, создавая обобщённое значение.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_068",
+      "lemma": "deyimleşme",
+      "pos": "isim",
+      "uz": "frazeologizatsiya, so‘z birikmasining turg‘un iboraga aylanishi",
+      "ru": "фразеологизация, идиоматизация",
+      "exampleTr": "Somut bir eylemi anlatan söz öbeğinin zamanla mecazi ve bölünmez bir bütün kazanması, dil tarihinde deyimleşme süreci olarak incelenir.",
+      "exampleUz": "Aniq harakatni bildiruvchi so‘z birikmasining vaqt o‘tishi bilan ko‘chma va ajralmas butunlik kasb etishi til tarixida frazeologizatsiya jarayoni sifatida o‘rganiladi.",
+      "exampleRu": "Приобретение свободным словосочетанием со временем переносного и неделимого значения изучается в истории языка как процесс идиоматизации.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_069",
+      "lemma": "kalıplaşma",
+      "pos": "isim",
+      "uz": "qoliplashuv, birikma tarkibi va tartibining o‘zgarmas tus olishi",
+      "ru": "лексикализация, закрепление в устойчивой форме",
+      "exampleTr": "İkilemelerde sözcük sırasının 'sağ salim' yerine 'salim sağ' biçiminde değiştirilememesi, ses uyumuna dayalı güçlü bir kalıplaşmanın sonucudur.",
+      "exampleUz": "Juft so‘zlarda so‘z tartibini 'sağ salim' o‘rniga 'salim sağ' deb o‘zgartirib bo‘lmasligi tovush uyg‘unligiga asoslangan kuchli qoliplashuv natijasidir.",
+      "exampleRu": "Невозможность поменять порядок слов в паре 'sağ salim' на 'salim sağ' является следствием прочной фонетической и структурной фиксации.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_070",
+      "lemma": "donuk mecaz",
+      "pos": "tamlama",
+      "uz": "so‘ngan (o‘lik) metafora (ko‘chma kelib chiqishi sezilmay qolgan so‘z)",
+      "ru": "стёртая (мёртвая) метафора",
+      "exampleTr": "'Masaya yatırmak' ya da 'dağın eteği' gibi ifadeler, gündelik kullanımda özgün eğretileme çarpıcılığını yitirerek donuk mecaza dönüşmüştür.",
+      "exampleUz": "'Masaya yatırmak' yoki 'dağın eteği' kabi iboralar kundalik qo‘llanishda dastlabki metaforik keskinligini yo‘qotib, so‘ngan metaforaga aylangan.",
+      "exampleRu": "Выражения вроде 'masaya yatırmak' или 'dağın eteği' в повседневном обиходе утратили первоначальную образную остроту, превратившись в стёртые метафоры.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_071",
+      "lemma": "söz kalıbı",
+      "pos": "tamlama",
+      "uz": "nutqiy qolip, barqaror lisoniy formula",
+      "ru": "речевая формула, устойчивый оборот",
+      "exampleTr": "Taziye, kutlama ve uğurlama durumlarında doğru söz kalıbını seçmek, ileri düzey bir konuşurun kültürel inceliğinin en belirgin kanıtıdır.",
+      "exampleUz": "Ta’ziya, tabrik va kuzatish holatlarida to‘g‘ri nutqiy qolipni tanlay olish yuqori darajali so‘zlovchining madaniy nozikligining eng yaqqol dalilidir.",
+      "exampleRu": "Выбор точной речевой формулы для соболезнования, поздравления или прощания служит лучшим показателем культурной чуткости носителя уровня C2.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_072",
+      "lemma": "eş dizimlilik",
+      "pos": "isim",
+      "uz": "kollokatsiya, so‘zlarning tabiiy birikuvchanlik mosligi",
+      "ru": "коллокация, лексическая сочетаемость",
+      "exampleTr": "Türkçede 'ağır eleştiri' denirken 'kalın eleştiri'nin kulağa daha yapay gelmesi, sözcükler arasındaki köklü eş dizimlilik alışkanlığından kaynaklanır.",
+      "exampleUz": "Turk tilida 'ağır eleştiri' tabiiy eshitilib, boshqa birikmalarning sun’iyroq tuyulishi so‘zlar o‘rtasidagi chuqur kollokatsion odatdan kelib chiqadi.",
+      "exampleRu": "То, что в турецком естественно звучит 'ağır eleştiri', а иные сочетания кажутся искусственными, обусловлено устоявшейся лексической сочетаемостью.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_073",
+      "lemma": "ses akışı",
+      "pos": "tamlama",
+      "uz": "tovush oqimi, matnning jarangdorlik va ohangdorlik maromi",
+      "ru": "звуковой поток, благозвучное течение речи",
+      "exampleTr": "Deneme yazarı, taslağını yüksek sesle okuyarak kulakta takılma yaratan heceleri ayıklar ve metnin ses akışını pürüzsüzleştirir.",
+      "exampleUz": "Esse muallifi qoralamasini ovoz chiqarib o‘qib, quloqqa noqulay botadigan bo‘g‘inlarni saralaydi va matnning tovush oqimini silliqlaydi.",
+      "exampleRu": "Эссеист перечитывает черновик вслух, чтобы убрать режущие слух сочетания слогов и сделать звуковой поток текста безупречно плавным.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_074",
+      "lemma": "hece ölçüsü",
+      "pos": "tamlama",
+      "uz": "barmoq vazni (bo‘g‘inlar soni tengligiga asoslangan she’riy o‘lchov)",
+      "ru": "силлабический размер (хедже)",
+      "exampleTr": "Âşık edebiyatından Cumhuriyet şiirine uzanan hece ölçüsü, Türkçenin doğal durak ve vurgu düzeniyle kusursuz bir ritmik bağ kurar.",
+      "exampleUz": "Oshiqlar adabiyotidan Respublika she’riyatigacha yetib kelgan barmoq vazni turk tilining tabiiy turoq va urg‘u tizimi bilan mukammal ritmik bog‘liqlik hosil qiladi.",
+      "exampleRu": "Силлабический размер хедже, протянувшийся от поэзии ашиков до республиканской лирики, органично сочетается с естественным ритмом турецкого языка.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_23_075",
+      "lemma": "iç uyak",
+      "pos": "tamlama",
+      "uz": "ichki qofiya (misra yoki nasriy jumla ichidagi ohangdoshlik)",
+      "ru": "внутренняя рифма",
+      "exampleTr": "Klasik nesir ustaları ve çağdaş köşe yazarları, dikkat çekici bir savı belleğe kazımak için cümle ortasında zarif bir iç uyak kurabilir.",
+      "exampleUz": "Mumtoz nasr ustalari va zamonaviy ustun mualliflari diqqatga sazovor fikrni xotiraga muhrlash uchun jumla o‘rtasida nafis ichki qofiya yaratishlari mumkin.",
+      "exampleRu": "Мастера классической прозы и современные колумнисты нередко используют изящную внутреннюю рифму в середине фразы, чтобы закрепить яркую мысль в памяти.",
+      "topic": "Noyob frazeologizmlar, ikkilamchi so‘zlar (ikilemeler) va tovush-ma’no uyg‘unligi",
+      "cefrLevel": "C2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c2_23_1",
+      "front": "Allak bullak",
+      "ipa": "[al-LAK bul-lak]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Ostin-ustun, chalg‘ib-chalkashib ketgan (tartibsiz yoki sarosimali holat)",
+      "backRu": "Перевёрнутый вверх дном, в полном смятении",
+      "example": "Beklenmedik karar, aylardır özenle kurulan yayın programını bir anda allak bullak etti.",
+      "exampleUz": "Kutilmagan qaror oylab sinchkovlik bilan tuzilgan nashr dasturini bir zumda ostin-ustun qilib yubordi.",
+      "exampleRu": "Неожиданное решение вмиг перевернуло вверх дном издательскую программу, строившуюся месяцами."
+    },
+    {
+      "id": "fc_tr_c2_23_2",
+      "front": "Apar topar",
+      "ipa": "[a-PAR to-par]",
+      "partOfSpeech": "zarf",
+      "backUz": "Shosha-pisha, hovliqib, shoshilinch ravishda",
+      "backRu": "Впопыхах, наспех, в спешке",
+      "example": "Fırtına uyarısı gelince açık hava sahnesindeki bütün ses cihazları apar topar içeri taşındı.",
+      "exampleUz": "Bo‘ron ogohlantirishi kelgach, ochiq sahnadagi barcha ovoz uskunalari shosha-pisha ichkariga olib kirildi.",
+      "exampleRu": "После штормового предупреждения всю аппаратуру с открытой сцены впопыхах перенесли внутрь."
+    },
+    {
+      "id": "fc_tr_c2_23_3",
+      "front": "Paldır küldür",
+      "ipa": "[pal-DIR kül-dür]",
+      "partOfSpeech": "zarf",
+      "backUz": "Taraqa-turuq qilib, o‘ylab o‘tirmay shovqin bilan, to‘satdan",
+      "backRu": "С шумом и грохотом, сломя голову, очертя голову",
+      "example": "Tartışmayı dinlemeden salona paldır küldür girip hüküm vermesi herkesi şaşırttı.",
+      "exampleUz": "Bahsni tinglamasdan zalga shovqin bilan kirib hukm chiqarishi hammani hayron qoldirdi.",
+      "exampleRu": "Всех поразило, что он с шумом ворвался в зал и вынес суждение, даже не выслушав дискуссию."
+    },
+    {
+      "id": "fc_tr_c2_23_4",
+      "front": "Mırın kırın etmek",
+      "ipa": "[mı-RIN kı-rın et-mek]",
+      "partOfSpeech": "deyim",
+      "backUz": "G‘ing‘ishimoq, bahona topib istar-istamas bo‘yin tovlamoq",
+      "backRu": "Мяться, отнекиваться, неохотно увиливать",
+      "example": "Görev paylaşımında herkes gönüllü olurken yalnızca o mırın kırın edip sorumluluktan kaçtı.",
+      "exampleUz": "Vazifa taqsimotida hamma ko‘ngilli bo‘lib turganda faqat u g‘ing‘ishib mas’uliyatdan qochdi.",
+      "exampleRu": "При распределении обязанностей все вызвались добровольно, и лишь он мялся, уходя от ответственности."
+    },
+    {
+      "id": "fc_tr_c2_23_5",
+      "front": "Çam devirmek",
+      "ipa": "[ÇAM de-vir-mek]",
+      "partOfSpeech": "deyim",
+      "backUz": "Qovun tushirmoq, noqulay va o‘rinsiz gap aytib uyatga qolmoq",
+      "backRu": "Сказать бестактность, попасть впросак, сесть в лужу",
+      "example": "Konuğun geçmişini bilmeden alaycı bir şaka yapınca bütün salonun önünde büyük bir çam devirdi.",
+      "exampleUz": "Mehmonning o‘tmishini bilmasdan kinoyali hazil qilib yuborgach, butun zal oldida katta qovun tushirdi.",
+      "exampleRu": "Отпустив язвительную шутку, не зная биографии гостя, он чудовищно оплошал перед всем залом."
+    },
+    {
+      "id": "fc_tr_c2_23_6",
+      "front": "Zülfüyâre dokunmak",
+      "ipa": "[zül-fü-ya:-RE do-kun-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Nozik joyiga tegmoq (nufuzli shaxs yo tizimning og‘riqli, xavfli nuqtasiga tegib ketmoq)",
+      "backRu": "Задеть за живое влиятельных лиц, наступить на больную мозоль",
+      "example": "Araştırmacı gazetecinin mali denetim yazısı zülfüyâre dokununca dergide hararetli bir tartışma başladı.",
+      "exampleUz": "Tadqiqotchi jurnalistning moliyaviy nazorat haqidagi maqolasi nozik joyga tegib ketgach, jurnalda qizg‘in bahs boshlandi.",
+      "exampleRu": "Когда расследование журналиста о финансовом контроле задело влиятельных лиц за живое, в редакции разгорелся жаркий спор."
+    },
+    {
+      "id": "fc_tr_c2_23_7",
+      "front": "Yansıma sözcük",
+      "ipa": "[yan-sı-MA söz-cük]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Taqlid so‘z, onomatopeya (tabiat va harakat tovushlariga taqlid qilib yasalgan so‘z)",
+      "backRu": "Звукоподражательное слово, ономатопея",
+      "example": "«Şırıl şırıl» ve «patır kütür» gibi yansıma sözcükler, Türkçenin anlatımına eşsiz bir işitsel canlılık katar.",
+      "exampleUz": "«Şırıl şırıl» va «patır kütür» kabi taqlid so‘zlar turk tilining ifodasiga betakror eshitish jonliligi baxsh etadi.",
+      "exampleRu": "Звукоподражательные слова вроде «şırıl şırıl» и «patır kütür» придают турецкой речи редкую акустическую живость."
+    },
+    {
+      "id": "fc_tr_c2_23_8",
+      "front": "Deyimleşme",
+      "ipa": "[de-yim-leş-ME]",
+      "partOfSpeech": "isim",
+      "backUz": "Frazeologizatsiya (erkin so‘z birikmasining ko‘chma ma’noli turg‘un iboraga aylanishi)",
+      "backRu": "Фразеологизация, идиоматизация",
+      "example": "Yüzyıllar süren deyimleşme süreci sayesinde sıradan fiil öbekleri keskin toplumsal mecazlara dönüşür.",
+      "exampleUz": "Asrlar davom etgan frazeologizatsiya jarayoni tufayli oddiy fe’l birikmalari o‘tkir ijtimoiy metaforalarga aylanadi.",
+      "exampleRu": "Благодаря многовековому процессу фразеологизации обычные глагольные сочетания превращаются в меткие социальные метафоры."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c2_23_m1",
+      "skillDomain": "vocab",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Dergi Editörü: Geçen haftaki eleştiri yazınız birkaç yöneticiyi epey rahatsız etti; bazıları sizden geri adım atmanızı bekliyor. Yeni yazıda tonu tamamen yumuşatıp susmayı mı düşünüyorsunuz?",
+        "Köşe Yazarı: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Tanqidiy maqolasi nufuzli shaxslarning nozik joyiga tekkan, biroq bosim ostida taslim bo‘lmasdan matonatini saqlab qolmoqchi bo‘lgan kolumnistning eng tabiiy va nafis C2 javobini tanlang:",
+      "textRu": "Выберите наиболее естественный и изящный ответ колумниста уровня C2, чья статья задела влиятельных лиц, но который не намерен сдаваться под давлением:",
+      "options": [
+        "Eleştirimin zülfüyâre dokunduğunu biliyorum; ancak ilk baskıda yelkenleri suya indirmek yerine, haddini aşmayan ölçülü bir dille kuyruğu dik tutmayı ve kanıtlarımı enine boyuna savunmayı tercih ederim.",
+        "Yazımın kraldan çok kralcı olduğunu kabul ediyorum; o yüzden yarın apar topar bütün pılı pırtıyı toplayıp süklüm püklüm özür dileyeceğim.",
+        "Bence bu konu pireyi deve yapmak değil, aksine dostlar alışverişte görsün diye baştan savma yazdığım bir ham hayalden ibaret.",
+        "Editör Bey, eski çamlar bardak oldu; artık balık kavağa çıkınca bile bütün eleştirileri taş üstünde taş bırakmadan sular seller gibi iptal edeceğim."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variant barcha to‘rtta iborani ayni ma’noviy va pragmatik aniqlikda birlashtirgan: `zülfüyâre dokunmak` (nozik joyiga tegmoq), `yelkenleri suya indirmek` (taslim bo‘lib yumshamoq), `haddini aşmayan` (me’yordan oshmaydigan), `kuyruğu dik tutmak` (g‘urur va matonatni saqlamoq) va `enine boyuna` (atroflicha).",
+      "explanationRu": "1-й вариант безупречно сочетает все идиомы: `zülfüyâre dokunmak`, `yelkenleri suya indirmek`, `haddini aşmayan`, `kuyruğu dik tutmak` и `enine boyuna`.",
+      "explanations": [
+        "To‘g‘ri! Barcha frazeologizmlar kontekst va qahramon pozitsiyasiga 100% mos.",
+        "Bu javob taslim bo‘lishni bildiradi va `kraldan çok kralcı` iborasini noto‘g‘ri ma’noda ishlatgan.",
+        "Muallif o‘z jiddiy maqolasini «xo‘jako‘rsin, yuzaki xom xayol» deb kamsitmoqda — kontekstga zid.",
+        "Iboralar bir-biriga zid ma’noda pala-partish qalashtirilgan (`kabak tadı` va mantiqiy buzilish)."
+      ]
+    },
+    {
+      "id": "q_tr_c2_23_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "To‘rtta noyob turkcha frazeologizmni ularning aniq pragmatik va ma’noviy ta’rifi bilan juftlang:",
+      "textRu": "Сопоставьте четыре редких турецких фразеологизма с их точным прагматическим значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "zülfüyâre dokunmak",
+          "right": "Nufuzli shaxs yoki tizimning og‘riqli, daxlsiz sanalgan nozik nuqtasiga tegib ketmoq"
+        },
+        {
+          "id": "p2",
+          "left": "kraldan çok kralcı",
+          "right": "Rahbarning o‘zidan ham o‘tib haddan tashqari maddohlik yo qattiqqo‘llik ko‘rsatuvchi kishi"
+        },
+        {
+          "id": "p3",
+          "left": "balık kavağa çıkınca",
+          "right": "Hech qachon amalga oshmaydigan va’da yoki imkonsiz muddatni kinoya bilan ifodalash"
+        },
+        {
+          "id": "p4",
+          "left": "çam devirmek",
+          "right": "O‘ylamay noqulay, o‘rinsiz gap aytib o‘zini va boshqalarni xijolatga qo‘ymoq"
+        }
+      ],
+      "explanation": "Har to‘rtala noyob frazeologizm (`zülfüyâre dokunmak`, `kraldan çok kralcı`, `balık kavağa çıkınca`, `çam devirmek`) aniq pragmatik ta’rifi bilan to‘g‘ri juftlandi.",
+      "explanationRu": "Все четыре редкие идиомы точно соотнесены со своими прагматическими определениями."
+    },
+    {
+      "id": "q_tr_c2_23_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi turkcha jumlalardan qaysi birida barcha juft so‘zlar (`ikilemeler`), kuchaytirma sifat (`pekiştirmeli sıfat`) va ibora ham imlo (TDK), ham `ses-anlam uyumu`, ham ma’no jihatidan 100% benuqson qo‘llangan?",
+      "textRu": "В каком предложении все парные слова (`ikilemeler`), усилительное прилагательное и идиома употреблены абсолютно безупречно по орфографии TDK, фоносемантике и смыслу?",
+      "options": [
+        "Dere kıyısındaki atölyede ustalar harıl harıl çalışıp siparişleri tıkır tıkır yetiştirirken bahçedeki su şırıl şırıl akıyordu; ancak aceleci müdür ustaların iki ayağını bir pabuca sokunca düzen bir anda darmadağın oldu.",
+        "Dere kıyısındaki atölyede ustalar fısır, fısır çalışıp siparişleri paldır küldür yetiştirirken bahçedeki su patır kütür akıyordu; düzen ise bir anda topar apar oldu.",
+        "Dere kıyısındaki atölyede ustalar tek tük çalışıp siparişleri süklüm püklüm yetiştirirken müdür işleri tereyağından kıl çeker gibi darmadağın etti.",
+        "Dere kıyısındaki atölyede ustalar mırın, kırın çalışıp siparişleri saçma, sapan yetiştirirken su harıl harıl akıyordu."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda barcha juft so‘zlar vergulsiz yozilgan va tovush-ma’no uyg‘unligiga mukammal mos: `harıl harıl çalışmak` (qizg‘in ishlash), `tıkır tıkır yetiştirmek` (soatdek yetkazish), `şırıl şırıl akmak` (mayin jildirash), `iki ayağını bir pabuca sokmak` (tang shoshiltirish) va `darmadağın olmak` (parokanda bo‘lish).",
+      "explanationRu": "В 1-м варианте безупречно соблюдены орфография без запятых и фоносемантика: `harıl harıl`, `tıkır tıkır`, `şırıl şırıl`, `iki ayağını bir pabuca sokmak`, `darmadağın`.",
+      "explanations": [
+        "To‘g‘ri! Barcha beshta birlik ham TDK imlosi, ham kollokatsiya (`eş dizimlilik`), ham tovush-ma’no uyg‘unligiga to‘liq mos.",
+        "Vergul xatosi (`fısır, fısır`), noto‘g‘ri tartib (`*topar apar`) va suv oqishiga `patır kütür` qo‘llash (`ses-anlam uyumu` buzilishi) bor.",
+        "`Süklüm püklüm yetiştirmek` va `tereyağından kıl çeker gibi darmadağın etti` semantik jihatdan bir-biriga zid.",
+        "`mırın, kırın` va `saçma, sapan`da TDK imlo xatosi (vergul!), ustiga-ustak suv `harıl harıl` emas `şırıl şırıl` oqadi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c2_23_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: 1) Katta foyda quvib qo‘ldagi boridan ham ayrilmoq; 2) o‘z manfaatiga o‘zi bolta urmoq; 3) hadeb takrorlanaverib zerikarli va bemaza bo‘lib qolmoq — turk frazeologiyasida ketma-ket qaysi uch ibora bilan ifodalanadi?",
+    "textRu": "Закрепление: какими тремя турецкими идиомами последовательно передаются значения 1) погнаться за большей выгодой и потерять имеющееся, 2) рубить сук, на котором сидишь, 3) приесться и набить оскомину?",
+    "options": [
+      "Dimyat'a pirince giderken evdeki bulgurdan olmak — bindiği dalı kesmek — kabak tadı vermek",
+      "tereyağından kıl çeker gibi — ağzıyla kuş tutmak — kuyruğu dik tutmak",
+      "kedi ciğere bakar gibi — devede kulak — küçük dilini yutmak",
+      "kırk tarakta bezi olmak — canına minnet — eski çamlar bardak oldu"
+    ],
+    "correctIndex": 0,
+    "explanation": "1) `Dimyat'a pirince giderken evdeki bulgurdan olmak`, 2) `bindiği dalı kesmek`, 3) `kabak tadı vermek`.",
+    "explanationRu": "1) `Dimyat'a pirince giderken evdeki bulgurdan olmak` (погнаться за большим и потерять имеющееся), 2) `bindiği dalı kesmek` (рубить сук, на котором сидишь), 3) `kabak tadı vermek` (набить оскомину, надоесть).",
+    "explanations": [
+      "To‘g‘ri! Har uchala frazeologizm o‘z aniq ma’nosi bilan ketma-ket berilgan.",
+      "Bular o‘ta silliq bajarish, imkonsiz ishni qilsa ham ko‘nglini ololmaslik va g‘ururni saqlash iboralaridir.",
+      "Bular hasrat bilan tikilish, arzimas ulush va hayratdan dong qotish iboralaridir.",
+      "Bular qirq ishga chalg‘ish, jon-dili bilan rozi bo‘lish va eski zamon o‘tganini bildirish iboralaridir."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "kılık",
+      "turkishMeaningUz": "tashqi ko‘rinish, ust-bosh, kiyim-kechak yoki qiyofa (`kılık kıyafet`, `kılık değiştirmek`); xulq-atvor/qiliq = `tavır / davranış / huy`",
+      "turkishMeaningRu": "внешний вид, одежда, облик (`kılık kıyafet`); поведение/повадка = `tavır / davranış / huy`",
+      "uzbekLookalike": "qiliq",
+      "uzbekMeaning": "o‘zbekchada «xulq-atvor, odat, qilmish, sho‘xlik» (masalan, yomon qiliq)",
+      "exampleTr": "Tiyatro oyuncusu rolü gereği birkaç dakika içinde bambaşka bir kılık kıyafete büründü."
+    },
+    {
+      "turkish": "boş bulunmak",
+      "turkishMeaningUz": "g‘aflatda qolmoq, hushyorlikni yo‘qotib bexosdan o‘ylamay gapirib yo harakat qilib qo‘ymoq; vaqti bo‘sh bo‘lmoq = `müsait olmak`",
+      "turkishMeaningRu": "оплошать, сказать или сделать что-то не подумав, врасплох; быть свободным = `müsait olmak`",
+      "uzbekLookalike": "bo‘sh bo‘lmoq",
+      "uzbekMeaning": "o‘zbekchada «ishdan xoli, vaqti bo‘sh, band emas» ma’nosida qo‘llanadi",
+      "exampleTr": "Canlı yayında bir an boş bulunup gizli kalması gereken proje adını ağzından kaçırdı."
+    },
+    {
+      "turkish": "ham",
+      "turkishMeaningUz": "xom, pishmagan, ishlov berilmagan, puch (`ham hayal`, `ham madde`); o‘zbekcha «ham» (shuningdek) = `da / de / hem`",
+      "turkishMeaningRu": "сырой, незрелый, несбыточный (`ham hayal`, `ham madde`); узб. «ham» (также) = `da / de`",
+      "uzbekLookalike": "ham",
+      "uzbekMeaning": "o‘zbekchada «shuningdek, -da, hatto» ma’nosidagi yuklama-bog‘lovchi",
+      "exampleTr": "Sağlam bir bütçe olmadan bu dev projeyi iki ayda bitirmek yalnızca ham hayaldir."
+    }
+  ],
+  "coversAuditGaps": [
+    "C2 rare Turkish phraseology and idiom mastery (zülfüyâre dokunmak, kraldan çok kralcı, çam devirmek, çanak tutmak, bindiği dalı kesmek, balık kavağa çıkınca, Dimyat'a pirince giderken evdeki bulgurdan olmak, tereyağından kıl çeker gibi, kabak tadı vermek, yelkenleri suya indirmek, kuyruğu dik tutmak, dostlar alışverişte görsün, eski çamlar bardak oldu) without Uzbek calques",
+    "Turkish reduplication (ikilemeler: yakın anlamlı, karşıt anlamlı, ses yinelemeli, m'li ikileme), intensive adjectives (pekiştirmeli sıfat), onomatopoeia and phonosemantics (yansıma sözcük, ses simgeciliği, ses-anlam uyumu, iç uyak, ses akışı), deyimleşme/kalıplaşma/eş dizimlilik, and false friends (kılık, boş bulunmak, ham)"
+  ],
+  "culturalNoteUz": "Turk tili — og‘zaki hikoyachilik (`meddahlık`, `orta oyunu`, `Karagöz`), xalq she’riyati (`hece ölçüsü`, `âşık geleneği`) va zamonaviy gazeta ustunchiligi (`köşe yazısı`) orqali shakllangan nihoyatda musiqiy tildir. Shu bois `ikilemeler` va `yansıma sözcük`lar turk nutqida faqat bezak emas, balki voqeani eshituvchining ko‘z o‘ngida va qulog‘ida jonlantiradigan badiiy quroldir. `Dimyat'a pirince giderken evdeki bulgurdan olmak` (Misrning Dimyot shahri guruchi) yoki `zülfüyâre dokunmak` (klassik devon she’riyati obrazi) kabi noyob iboralarni o‘z o‘rnida qo‘llay olish turk madaniyatining chuqur kodlarini C2 saviyasida egallaganingizning eng yorqin belgisidir.",
+  "culturalNoteRu": "Турецкий язык, взращённый традицией устного сказительства (`meddahlık`), народной поэзии (`hece ölçüsü`) и блестящей публицистики (`köşe yazısı`), глубоко музыкален. Парные слова (`ikilemeler`), звукоподражания и редкие идиомы с историко-литературной памятью (`Dimyat'a pirince giderken evdeki bulgurdan olmak`, `zülfüyâre dokunmak`) служат не украшением, а живым инструментом точности и выразительности на уровне C2.",
+  "reviewStatus": "published"
+}

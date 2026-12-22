@@ -5,7 +5,7 @@ const rootDir = process.cwd();
 const contentDir = path.join(rootDir, 'content', 'english');
 
 const LEVEL_ORDER = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
-const REQUIRED_LEVELS = new Set(['a1', 'a2', 'b1']);
+const REQUIRED_LEVELS = new Set(['a1', 'a2', 'b1', 'b2', 'c1', 'c2']);
 
 const schema = JSON.parse(fs.readFileSync(path.join(contentDir, 'curriculum-schema.json'), 'utf8'));
 const skeleton = JSON.parse(fs.readFileSync(path.join(contentDir, 'cefr-skeleton.json'), 'utf8'));
@@ -436,7 +436,7 @@ for (const { lvl, doc } of loadedLevels) {
   }
 }
 
-// 6. Placement bank validation (A1-B1 calibrated, zero B2-C2, zero 'Audio context:' leaks)
+// 6. Placement bank validation (A1-C2, 24 items, 6 audio, zero 'Audio context:' leaks)
 const placementPath = path.join(contentDir, 'placement-questions.json');
 assert(fs.existsSync(placementPath), 'Missing placement-questions.json');
 let placementCount = 0;
@@ -450,7 +450,15 @@ if (fs.existsSync(placementPath)) {
     'skill_eng_listening',
     'skill_eng_reading',
   ]);
-  const expectedDifficultyByCefr = { A1: 'easy', A2: 'medium', B1: 'hard' };
+  const expectedDifficultyByCefr = {
+    A1: 'easy',
+    A2: 'medium',
+    B1: 'hard',
+    B2: 'hard',
+    C1: 'hard',
+    C2: 'hard',
+  };
+  const allCefrLevels = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
   const skillLevels = new Map([...expectedSkills].map((s) => [s, new Set()]));
   const placementIds = new Set();
   const placementPromptsUz = new Set();
@@ -459,12 +467,12 @@ if (fs.existsSync(placementPath)) {
 
   const questions = placementDoc.questions ?? [];
   placementCount = questions.length;
-  assert(questions.length === 12, `placement-questions.json must contain 12 items, got ${questions.length}`);
-  assert(placementAudioBySource.size === 3, `placement-media.json must contain 3 approved audio items, got ${placementAudioBySource.size}`);
+  assert(questions.length === 24, `placement-questions.json must contain 24 items, got ${questions.length}`);
+  assert(placementAudioBySource.size === 6, `placement-media.json must contain 6 approved audio items, got ${placementAudioBySource.size}`);
 
   for (const q of questions) {
     assert(!placementIds.has(q.id), `Duplicate placement question id '${q.id}'`);
-    assert(!seenQuestionIds.has(q.id), `Placement question id '${q.id}' collides with M1-M3 lesson question`);
+    assert(!seenQuestionIds.has(q.id), `Placement question id '${q.id}' collides with lesson question`);
     placementIds.add(q.id);
 
     const pUz = normPrompt(q.text);
@@ -475,7 +483,7 @@ if (fs.existsSync(placementPath)) {
     placementPromptsRu.add(pRu);
 
     assert(!/audio\s*context:/i.test(q.text) && !/audio\s*context:/i.test(q.textRu), `${q.id}: forbidden 'Audio context:' text in prompt`);
-    assert(['A1', 'A2', 'B1'].includes(q.cefrLevel), `${q.id}: invalid placement cefrLevel '${q.cefrLevel}' (A1-B1 only)`);
+    assert(allCefrLevels.includes(q.cefrLevel), `${q.id}: invalid placement cefrLevel '${q.cefrLevel}' (A1-C2 only)`);
     assert(
       expectedDifficultyByCefr[q.cefrLevel] === q.difficulty,
       `${q.id}: cefrLevel '${q.cefrLevel}' must pair with difficulty '${expectedDifficultyByCefr[q.cefrLevel]}'`,
@@ -545,8 +553,8 @@ if (fs.existsSync(placementPath)) {
   for (const skill of expectedSkills) {
     const levelsSet = skillLevels.get(skill);
     assert(
-      levelsSet && levelsSet.size === 3 && levelsSet.has('A1') && levelsSet.has('A2') && levelsSet.has('B1'),
-      `placement-questions.json skill '${skill}' must cover exactly A1, A2, B1`,
+      levelsSet && levelsSet.size === 6 && allCefrLevels.every((lvl) => levelsSet.has(lvl)),
+      `placement-questions.json skill '${skill}' must cover all A1-C2 levels`,
     );
   }
   assert(distinctCorrectIndices.size >= 3, `placement-questions.json correctIndex must span >= 3 positions, got ${distinctCorrectIndices.size}`);

@@ -1,0 +1,1131 @@
+{
+  "id": "lesson_tr_b1_20",
+  "skillId": "skill_tr_writing",
+  "skillDomain": "writing",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "20-qism · Madaniyat festivali: kino, kitob va ko‘rgazma taqrizi yozish",
+  "title": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+  "titleRu": "Культура: написание рецензий на фильмы, книги и выставки",
+  "summary": "Kino, adabiyot, teatr va tasviriy san’at lug‘ati (sergi, galeri, yönetmen, senaryo, başrol, kurgu, belgesel, prömiyer, üslup, akıcı, sürükleyici, özgün, düşündürücü, eleştiri, inceleme) hamda spoiler bermasdan xolis va muvozanatli B1 taqriz («inceleme / eleştiri») yozish mahorati.",
+  "summaryRu": "Лексика кино, литературы, театра и изобразительного искусства (sergi, galeri, yönetmen, senaryo, başrol, kurgu, belgesel, prömiyer, üslup, akıcı, sürükleyici, özgün, düşündürücü, eleştiri, inceleme) и навыки написания взвешенной рецензии уровня B1 без спойлеров.",
+  "canDoUz": "Ko‘rgan filmim, o‘qigan kitobim yoki tashrif buyurgan ko‘rgazmam haqida syujet yakunini oshkor qilmasdan qisqa mazmun («özet»), kuchli tomonlar va xolis tanqidni («-sa da / buna karşın») uyg‘unlashtirgan 100+ so‘zlik B1 taqriz yoza olaman.",
+  "canDoRu": "Могу написать связную и взвешенную рецензию уровня B1 (от 100 слов) на фильм, книгу или выставку: кратко пересказать сюжет без спойлеров, оценить сильные стороны и мягко отметить недостатки с помощью «-sa da / buna karşın».",
+  "sceneVisualId": "scene_cultural_festival",
+  "sceneVisualAltUz": "Madaniyat festivali va san’at galereyasi foyesida kino tanqidchisi, adabiyot blogeri, kurator va tomoshabinning hujjatli film premyerasi hamda ko‘rgazma taassurotlari yuzasidan suhbati.",
+  "sceneVisualAltRu": "Беседа кинокритика, книжного блогера, куратора галереи и зрителя в фойе культурного фестиваля после премьеры документального фильма и открытия выставки.",
+  "hookUz": "Yaxshi film yoki kitob taqrizi faqat «Çok güzeldi!» deyish bilan tugamaydi. Turk tilida mazmunli «eleştiri / inceleme» yozish uchun «kurgu» (syujet va montaj — texnik qurilma emas!), «tablo» (rassomlik kartinasi — elektron ekran emas!), «akıcı üslup», «sürükleyici» va «ilk sahneler biraz yavaş gelse de...» kabi muvozanatli baholash qoliplari zarur!",
+  "hookRu": "Хорошая рецензия на фильм или книгу не сводится к «Çok güzeldi!». Для выразительного отзыва на турецком нужны точные термины — «kurgu» (сюжет/монтаж), «tablo» (картина/полотно), «akıcı üslup», «sürükleyici» — и сбалансированные уступительные конструкции вроде «ilk sahneler yavaş gelse de...».",
+  "dialogueAudioId": "audio_tr_b1_20",
+  "dialogueLines": [
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Festivalin açılış akşamındaki belgesel prömiyerini nasıl buldunuz arkadaşlar? Gösterim bitince bütün salon yönetmeni dakikalarca ayakta alkışladı.",
+      "uz": "Festivalning ochilish oqshomidagi hujjatli film premyerasi sizlarga qanday taassurot qoldirdi, do‘stlar? Namoyish tugagach, butun zal rejissyorni daqiqalar davomida tik turib olqishladi.",
+      "ru": "Как вам премьера документального фильма на открытии фестиваля, друзья? После окончания показа весь зал несколько минут стоя аплодировал режиссёру."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Ben belgeseli gerçekten çok beğendim Deniz! Özellikle İpek Yolu şehirlerinin mimarisini anlatan görsel sahneler ve arşiv kayıtları son derece özgündü.",
+      "uz": "Menga hujjatli film rostdan ham juda yoqdi, Deniz! Ayniqsa Ipak yo‘li shaharlari me’morchiligini ko‘rsatgan vizual sahnalar va arxiv yozuvlari nihoyatda o‘ziga xos edi.",
+      "ru": "Мне документальный фильм действительно очень понравился, Дениз! Особенно визуальные сцены об архитектуре городов Шёлкового пути и архивные кадры были невероятно самобытными."
+    },
+    {
+      "speaker": "Murat",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Katılıyorum ama dengeli bir eleştiri yapmak gerekirse orta bölümdeki röportajlar yer yer biraz uzun ve sıkıcı gelse de filmin kurgusu izleyiciyi final sahnesine kadar canlı tuttu.",
+      "uz": "Qo‘shilaman, biroq xolis tanqid qiladigan bo‘lsak, o‘rta qismdagi intervyular ba’zi joylarda biroz uzun va zerikarli tuyulgan bo‘lsa-da, filmning montaji tomoshabinni yakuniy sahnagacha jonli ushlab turdi.",
+      "ru": "Согласен, но если дать взвешенную оценку, то хотя интервью в середине местами казались длинноватыми и скучноватыми, монтаж удерживал интерес зрителя до самой финальной сцены."
+    },
+    {
+      "speaker": "Ece",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ne güzel bir yorum Murat! Gösterimden sonra üst kattaki sanat galerisine uğradınız mı? Oradaki sergi de belgeselle aynı temayı işliyor.",
+      "uz": "Qanday yaxshi sharh, Murat! Namoyishdan keyin yuqori qavatdagi san’at galereyasiga kirdingizmi? U yerdagi ko‘rgazma ham hujjatli film bilan bir xil mavzuni yoritadi.",
+      "ru": "Какой тонкий комментарий, Мурат! Вы заходили после показа в художественную галерею на верхнем этаже? Тамошняя выставка раскрывает ту же тему, что и фильм."
+    },
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Evet Ece, biraz önce gezdik. Salonun girişindeki mermer heykel ve eski limanları betimleyen yağlı boya tablolar harika bir ışıklandırmayla sergilenmiş.",
+      "uz": "Ha, Ece, biroz oldin aylandik. Zal kirishidagi marmar haykal va eski bandargohlarni tasvirlovchi moybo‘yoq kartinalar ajoyib yoritish bilan namoyishga qo‘yilibdi.",
+      "ru": "Да, Эдже, мы только что её осмотрели. Мраморная скульптура у входа и картины маслом со старыми гаванями выставлены с потрясающим освещением."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Ben yarın kültür blogum için kapsamlı bir inceleme yazacağım. Belgeselin uyarlandığı tarihî romanı da geçen ay okumuştum; yazarın dili oldukça akıcı, olay örgüsü ise sürükleyiciydi.",
+      "uz": "Men ertaga madaniyat blogim uchun keng qamrovli taqriz yozaman. Hujjatli film asos qilib olingan tarixiy romanni ham o‘tgan oy o‘qigan edim; yozuvchining tili juda ravon, voqealar rivoji esa maroqli edi.",
+      "ru": "Завтра я напишу подробный обзор для своего культурного блога. Я в прошлом месяце прочёл и исторический роман, по мотивам которого снят фильм: язык автора очень плавный, а сюжет захватывающий."
+    },
+    {
+      "speaker": "Murat",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Senaryo romandaki ana karakterin iç dünyasını çok duygusal biçimde yansıtmış. Yalnız incelemende eserin sonunu açık etmeden kısa bir özet vermeye dikkat et, yoksa okumayanlar üzülür!",
+      "uz": "Ssenariy romandagi bosh qahramonning ichki dunyosini juda ta’sirchan tarzda aks ettirgan. Faqat taqrizingda asarning yakunini oshkor qilmasdan qisqacha mazmun berishga e’tibor ber, aks holda o‘qimaganlar ranjishadi!",
+      "ru": "Сценарий очень трогательно передал внутренний мир главного героя романа. Только в своём обзоре постарайся дать краткое содержание, не раскрывая финал, иначе те, кто ещё не читал, расстроятся!"
+    },
+    {
+      "speaker": "Ece",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Çok haklısın! Ayrıca yarın akşam aynı sahnede genç şairlerin şiir dinletisi ve kısa öykü söyleşisi var; katılırsanız festival programının en düşündürücü etkinliğini yakalarsınız.",
+      "uz": "Juda haqsan! Bundan tashqari, ertaga kechqurun xuddi shu sahnada yosh shoirlarning she’rxonlik kechasi va qisqa hikoya suhbati bor; qatnashsangiz, festival dasturining eng o‘ylantiruvchi tadbirini qo‘ldan boy bermaysiz.",
+      "ru": "Совершенно верно! К тому же завтра вечером на этой же сцене пройдут поэтические чтения молодых поэтов и встреча по коротким рассказам — если придёте, застанете самое глубокое событие фестиваля."
+    },
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Mutlaka geliriz Ece! Eleştirmen gözüyle baktığımda bile bu yılki festival hem görsel hem edebî açıdan gerçek bir başyapıt niteliği taşıyor.",
+      "uz": "Albatta kelamiz, Ece! Tanqidchi nigohi bilan qaraganimda ham bu yilgi festival ham vizual, ham adabiy jihatdan haqiqiy durdona darajasida.",
+      "ru": "Обязательно придём, Эдже! Даже с точки зрения критика нынешний фестиваль и визуально, и литературно представляет собой настоящий шедевр."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "O hâlde şimdilik serginin ziyaretçi defterine kısa bir yorum bırakalım, yarın akşamki söyleşide tekrar buluşup izlenimlerimizi paylaşırız.",
+      "uz": "Unda hozircha ko‘rgazmaning tashrif buyuruvchilar daftariga qisqa izoh qoldiraylik, ertaga kechki suhbatda yana ko‘rishib taassurotlarimizni bo‘lishamiz.",
+      "ru": "Тогда давайте сейчас оставим короткий отзыв в книге посетителей выставки, а завтра вечером снова встретимся на дискуссии и поделимся впечатлениями."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_20_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Festival foyesidagi suhbatga ko‘ra Murat hujjatli film haqida qanday muvozanatli baho beradi va Keremga blog taqrizi uchun nima maslahat beradi?",
+    "textRu": "Какую взвешенную оценку документальному фильму даёт Мурат и какой совет он даёт Керему для его обзора в блоге?",
+    "options": [
+      "Filmni butunlay zerikarli deydi va Keremga uni umuman maqtamaslikni maslahat beradi",
+      "O‘rta qismdagi intervyular ba’zan uzun tuyulgan bo‘lsa-da, montaj tomoshabinni finalgacha qiziqtirib turganini aytadi; Keremga esa yakunini oshkor qilmasdan qisqa mazmun berishni tavsiya qiladi",
+      "Faqat galereyadagi haykalni maqtaydi va Keremga roman o‘rniga myuzikl haqida yozishni aytadi",
+      "Rejissyorning ishini tanqid qiladi va Keremga barcha sahnalarni batafsil yozib chiqishni tavsiya qiladi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Murat «orta bölümdeki röportajlar yer yer biraz uzun ve sıkıcı gelse de filmin kurgusu izleyiciyi final sahnesine kadar canlı tuttu» deydi va Keremga «eserin sonunu açık etmeden kısa bir özet vermeye dikkat et» deb maslahat beradi.",
+    "explanationRu": "Мурат отмечает, что хотя интервью в середине местами затянуты, монтаж удерживал внимание до финала, и советует Керему написать краткое содержание без спойлеров («sonunu açık etmeden»).",
+    "explanations": [
+      "Murat filmni butunlay zerikarli demagan, aksincha montaji va ssenariysini maqtagan.",
+      "To‘g‘ri! Muvozanatli tanqid («uzun gelse de kurgusu canlı tuttu») va spoilersiz qisqa mazmun tavsiyasi dialogda aniq berilgan.",
+      "Haykalni Deniz tilga olgan, myuzikl esa suhbatda umuman yo‘q.",
+      "Murat barcha sahnalarni oshkor qilishni emas, aynan yakunini oshkor qilmaslikni so‘ragan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "B1 Taqriz arxitekturasi",
+      "badgeRu": "Структура рецензии B1",
+      "title": "Kino, kitob yoki ko‘rgazma taqrizining 4 oltin bosqichi",
+      "titleRu": "4 обязательных блока рецензии на фильм, книгу или выставку",
+      "turkishText": "1. Tanıtım ve Özet (sonunu açık etmeden) · 2. Güçlü Yönler (kurgu, üslup, görsel) · 3. Dengeli Eleştiri · 4. Öneri",
+      "pronunciation": "özet (qisqa mazmun) · tema (asosiy g‘oya) · eleştiri / inceleme (taqriz) · tavsiye (tavsiya)",
+      "uzExplanation": "Sifatli B1 taqriz 4 qismdan iborat: 1) Asar nomi, rejissyor/muallif va yakunini oshkor qilmaydigan qisqa «özet»; 2) Kuchli jihatlar (senaryo, oyunculuk, akıcı üslup, görsel düzenleme); 3) Biror kichik kamchilikni xolis ko‘rsatish; 4) Kimlarga tavsiya etilishi.",
+      "ruExplanation": "Грамотная рецензия уровня B1 строится из 4 блоков: 1) представление и краткий пересказ («özet») без спойлеров; 2) сильные стороны; 3) взвешенная критика небольших минусов; 4) итоговая рекомендация."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Muvozanatli baholash qoliplari",
+      "badgeRu": "Конструкции взвешенной оценки",
+      "title": "«-sa da / -se de» va «buna karşın» bilan xolis tanqid",
+      "titleRu": "Уступительные связки «-sa da / -se de» и «buna karşın» в рецензии",
+      "turkishText": "İlk bölümler biraz sıkıcı gelse de ikinci yarısı sürükleyiciydi. | Diyaloglar uzun olmasına rağmen oyunculuk harikaydı.",
+      "pronunciation": "Fe’l+-sa da / -se de (...sa ham) · -masına rağmen (...ganiga qaramay) · buna karşın (shunga qaramay)",
+      "uzExplanation": "Taqrizni ishonarli qiladigan eng kuchli vosita — ziddiyatli bog‘lash! Ijobiy va salbiy tomonlarni «-sa da / -se de», «-masına rağmen» yoki «ancak / buna karşın» bilan bitta silliq gapda birlashtiring.",
+      "ruExplanation": "Убедительная рецензия всегда опирается на контраст плюсов и минусов через «-sa da / -se de» (хотя и...), «-masına rağmen» (несмотря на то что) и «buna karşın» (тем не менее)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Baholovchi sifatlar va sifatdoshlar",
+      "badgeRu": "Оценочные прилагательные и причастия",
+      "title": "«Güzel» o‘rniga boy B1 badiiy baho sifatlari",
+      "titleRu": "Выразительные прилагательные B1 вместо простого «güzel»",
+      "turkishText": "akıcı · sürükleyici · özgün · duygusal · düşündürücü · sıkıcı · etkileyici · unutulmaz",
+      "pronunciation": "[a-kı-CI · sü-rük-le-yi-Cİ · öz-GÜN · duy-gu-SAL · dü-şün-dü-rü-CÜ · sı-kı-CI]",
+      "uzExplanation": "«Kitap çok güzeldi» o‘rniga aniq baho bering: tili yengil bo‘lsa — «akıcı», qo‘ldan qo‘yib bo‘lmasa — «sürükleyici», boshqalarga o‘xshamasa — «özgün», qalbni larzaga solsa — «duygusal», fikrlashga chorlasa — «düşündürücü»!",
+      "ruExplanation": "Заменяйте общее «güzel» точными эпитетами: «akıcı» (лёгкий, плавный слог), «sürükleyici» (захватывающий), «özgün» (самобытный), «duygusal» (трогательный), «düşündürücü» (глубокий, заставляющий задуматься)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Kino, adabiyot va ko‘rgazma",
+      "badgeRu": "Кино, литература и выставки",
+      "title": "Madaniyat sahifasi kalit so‘zlari",
+      "titleRu": "Ключевая лексика культурного обозрения",
+      "turkishText": "yönetmen · senaryo · başrol · belgesel · prömiyer · gösterim · öykü · üslup · sergi · galeri · heykel · başyapıt",
+      "pronunciation": "[yö-net-MEN · se-NAR-yo · BAŞ-rol · bel-ge-SEL · prö-mi-YER · üs-LUP · BAŞ-ya-pıt]",
+      "uzExplanation": "«belgesel» — hujjatli film; «öykü» — qisqa badiiy hikoya; «prömiyer» — ilk namoyish; «üslup» — yozuvchi yoki rejissyor uslubi; «başyapıt» — durdona asar; «yorumlamak» — asarni o‘zicha talqin qilmoq.",
+      "ruExplanation": "«belgesel» — документальный фильм, «öykü» — рассказ, «prömiyer» — премьера, «üslup» — стиль/слог, «başyapıt» — шедевр, «yorumlamak» — интерпретировать."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "Taqrizda «beğenmek» (yoqtirib baholash) vs «sevmek» (umumiy mehr)!",
+      "titleRu": "«beğenmek» (понравиться/оценить) vs «sevmek» (любить вообще) в рецензии!",
+      "turkishText": "Dün izlediğim belgeseli çok beğendim.  |  Genellikle tarihî belgeseller izlemeyi severim.",
+      "pronunciation": "Aniq asardan taassurot = beğenmek · Umumiy janrga muhabbat = sevmek",
+      "uzExplanation": "O‘zbek tilida «Film menga juda yoqdi» ham, «Men hujjatli filmlarni yaxshi ko‘raman» ham yaqin. Turkcha taqrizda esa ko‘rgan aniq film, kitob yoki ko‘rgazmangizga baho berganda «beğendim / çok beğenildi» eng tabiiy fe’ldir; umumiy janr haqida esa «belgesel izlemeyi severim» deyiladi.",
+      "ruExplanation": "Оценивая конкретный просмотренный фильм, книгу или выставку, в турецком естественно использовать «beğendim / çok beğenildi», а для общих предпочтений в жанрах — «sevmek» («belgesel izlemeyi severim»).",
+      "wrongUzbekTransfer": "Dünkü sergi bana çok beğendi ve herkes yönetmeni alkışladı. (❌)",
+      "naturalTurkish": "Dünkü sergiyi çok beğendim ve gösterim sonunda herkes yönetmeni coşkuyla alkışladı."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · San’at va kino!",
+      "badgeRu": "Ложный друг · Искусство и кино!",
+      "title": "tablo ≠ faqat elektron ekran · kurgu ≠ texnik qurilma!",
+      "titleRu": "tablo — картина (полотно), а kurgu — сюжет/монтаж (НЕ прибор)!",
+      "turkishText": "yağlı boya tablo  |  filmin kurgusu · bilim kurgu",
+      "pronunciation": "[tab-LO = rassomlik kartinasi / jadval · kur-GU = syujet tuzilishi / montaj]",
+      "uzExplanation": "O‘zbek tilida «tablo» ko‘pincha aeroport yoki stadiondagi elektron ekranni bildiradi. Turk tilida esa san’at galereyasidagi moybo‘yoq rassomlik asari aynan «tablo» deyiladi! Shuningdek, «kurgu» so‘zini «qurilma» (TR: cihaz) bilan chalg‘itmang: kinoda «kurgu» — montaj va syujet tuzilishi, «bilim kurgu» esa ilmiy fantastikadir.",
+      "ruExplanation": "В турецком «tablo» в искусстве означает живописную картину/полотно («yağlı boya tablo»), а не электронное табло. Слово «kurgu» означает монтаж, сюжетную конструкцию или вымысел («bilim kurgu» — научная фантастика), а не технический прибор.",
+      "wrongUzbekTransfer": "Atölyede yeni bir elektronik kurgu çalıştırdım, stadyumun dev tablosunda da skoru izledim. (❌)",
+      "naturalTurkish": "Galerideki yağlı boya tabloyu ve filmin sürükleyici kurgusunu çok beğendim."
+    }
+  ],
+  "grammarLab": {
+    "title": "Taqriz sifati zanjiri: düşün → düşündür → düşündürücü → düşündürücüydü",
+    "titleRu": "Цепочка оценочного прилагательного: düşün → düşündür → düşündürücü → düşündürücüydü",
+    "root": "düşün",
+    "rootMeaningUz": "o‘ylamoq, fikr yuritmoq",
+    "rootMeaningRu": "думать, размышлять",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-dür",
+        "surfaceForm": "düşündür-",
+        "triggerVowel": "ü (ince, yuvarlak)",
+        "ruleNoteUz": "Orttirma nisbat qo‘shimchasi ingichka lablangan «ü» dan keyin «-dür» bo‘lib «o‘ylantirmoq» fe’lini yasaydi.",
+        "ruleNoteRu": "Понудительный аффикс после мягкой губной «ü» принимает форму «-dür» («заставлять задуматься»).",
+        "meaningUz": "o‘ylantirmoq",
+        "meaningRu": "заставлять задуматься"
+      },
+      {
+        "suffix": "-ücü",
+        "surfaceForm": "düşündürücü",
+        "triggerVowel": "ü (ince, yuvarlak)",
+        "ruleNoteUz": "Sifat yasovchi «-(y)ıcı/-ici/-ucu/-ücü» qo‘shimchasi 4-yo‘nalishli uyg‘unlikda «-ücü» bo‘lib keladi.",
+        "ruleNoteRu": "Словообразовательный аффикс прилагательных по 4-сторонней гармонии гласных принимает форму «-ücü».",
+        "meaningUz": "o‘ylantiruvchi, mushohadaga chorlovchi",
+        "meaningRu": "заставляющий задуматься, глубокий"
+      },
+      {
+        "suffix": "-(y)dü",
+        "surfaceForm": "düşündürücüydü",
+        "triggerVowel": "ü (ince, yuvarlak) + y birlashtiruvchi",
+        "ruleNoteUz": "Unli bilan tugagan sifatga o‘tgan zamon ek-fiil «-(y)dü» ulanib taqrizdagi baho kesimini hosil qiladi.",
+        "ruleNoteRu": "К прилагательному на гласную присоединяется прошедшая форма ek-fiil «-ydü» для итоговой оценки в рецензии.",
+        "meaningUz": "o‘ylantiruvchi edi",
+        "meaningRu": "был заставляющим задуматься"
+      }
+    ],
+    "challengePromptUz": "«Sarguzasht romanining kutilmagan syujeti nihoyatda maroqli (o‘ziga tortuvchi) edi» gapida «sürükle» fe’lidan yasalgan to‘g‘ri shaklni tanlang:",
+    "challengePromptRu": "Выберите верную форму от глагола «sürükle» во фразе «Неожиданный сюжет приключенческого романа был чрезвычайно захватывающим»:",
+    "challengeStem": "Macera romanının beklenmedik kurgusu son derece ___ (sürükle + -(y)ici + -(y)di)",
+    "challengeOptions": [
+      "sürükleyiciydi",
+      "sürükleyicıydı",
+      "sürükleyücüydü",
+      "sürükleyici idiydi"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "«sürükle» ingichka va lablanmagan «e» bilan tugaydi → «y» bilan «-yici» + «-ydi» = «sürükleyiciydi».",
+    "explanationRu": "Глагол «sürükle» оканчивается на мягкую негубную «e», поэтому правильно «sürükle + -yici + -ydi» = «sürükleyiciydi»."
+  },
+  "speaking": {
+    "scenario": "Madaniyat klubi yoki festivalda yaqinda ko‘rgan film yoki o‘qigan kitob haqida xolis taqriz aytish",
+    "scenarioRu": "Устная взвешенная рецензия на недавно просмотренный фильм или прочитанную книгу в культурном клубе",
+    "targetPhrase": "İlk sahneler biraz yavaş gelse de belgeselin özgün kurgusu ve görsel üslubu son derece düşündürücüydü; özellikle tarih ve sanat meraklılarına kesinlikle öneririm.",
+    "pronunciationGuide": "[ilk sah-ne-LER Bİ-raz ya-VAŞ gel-SE de bel-ge-se-LİN öz-GÜN kur-gu-SU ve gör-SEL üs-lu-BU son de-re-CE dü-şün-dü-rü-CÜY-dü · ö-zel-LİK-le ta-RİH ve sa-NAT me-rak-lı-la-rı-NA ke-sin-LİK-le ö-ne-Rİ-rim]",
+    "meaningUz": "Dastlabki sahnalar biroz sekin tuyulgan bo‘lsa-da, hujjatli filmning o‘ziga xos montaji va vizual uslubi nihoyatda o‘ylantiruvchi edi; ayniqsa tarix va san’at ishqibozlariga albatta tavsiya qilaman.",
+    "meaningRu": "Хотя первые сцены казались немного медленными, оригинальный монтаж и визуальный стиль документального фильма оказались очень глубокими; особенно рекомендую любителям истории и искусства.",
+    "roleplayPromptTr": "Merhaba! Az önce gösterimden çıktınız galiba. Filmi nasıl buldunuz, en çok hangi yönünü beğendiniz ve arkadaşlarımıza önerir misiniz?",
+    "roleplayPromptUz": "Salom! Hozirgina namoyishdan chiqdingiz shekilli. Film sizga qanday taassurot qoldirdi, eng ko‘p qaysi jihatini yoqtirdingiz va do‘stlarimizga tavsiya qilasizmi?",
+    "roleplayPromptRu": "Здравствуйте! Вы, кажется, только что вышли с показа. Как вам фильм, что понравилось больше всего и порекомендуете ли вы его нашим друзьям?",
+    "modelReplies": [
+      "Merhaba! Filmi gerçekten çok beğendim. Başrol oyuncusunun doğal performansı ve yönetmenin sade ama duygusal üslubu beni çok etkiledi. Orta bölümdeki diyaloglar biraz uzun gelse de son sahneye kadar tempo düşmedi; iyi kurgulanmış yapımları seven herkese öneririm.",
+      "Açıkçası beklediğimden çok daha düşündürücü bir belgeseldi. Özellikle arşiv görüntüleri ve müzik seçimi çok özgündü. İlk on dakika biraz yavaş ilerlese de konunun içine girince gözünüzü ekrandan ayıramıyorsunuz; mutlaka izlenmeli."
+    ],
+    "tipsUz": [
+      "Og‘zaki taqrizda «Açıkçası...», «Dengeli bir değerlendirme yapmak gerekirse...» va «...gelse de» iboralari fikringizni tabiiy va ishonarli qiladi.",
+      "«prömiyer», «senaryo», «üslup» va «başyapıt» so‘zlarida bo‘g‘in urg‘usini aniq bering."
+    ],
+    "tipsRu": [
+      "Вводные фразы «Açıkçası...» и уступительные связки «...gelse de» делают устную рецензию зрелой и естественной.",
+      "Следите за ударением в заимствованных и сложных терминах: «prömiYER», «seNARyo», «üsLUP», «BAŞyapıt»."
+    ]
+  },
+  "reading": {
+    "title": "Madaniyat jurnalidan namunaviy taqriz: «Bo‘g‘ozning sokin guvohlari» hujjatli filmi va ko‘rgazmasi",
+    "titleRu": "Образец рецензии из культурного журнала: документальный фильм и выставка «Тихие свидетели Босфора»",
+    "passageTr": "Bu yılki şehir kültür festivalinin en çok konuşulan yapımlarından biri, genç yönetmen Selin Karaca'nın «Boğaz'ın Sessiz Tanıkları» adlı belgeseli oldu. Sonunu açık etmeden özetlemek gerekirse cuma akşamı prömiyeri yapılan film, yüzyıllardır İstanbul kıyılarında yaşayan eski tekne ustalarının, martıların ve tarihî iskelelerin değişen şehirle kurduğu bağı anlatıyor. Belgeselin gösterimiyle eş zamanlı olarak kültür merkezinin üst katındaki sanat galerisinde de aynı temayı işleyen kapsamlı bir fotoğraf ve yağlı boya tablo sergisi açıldı.\n\nBelgeselin en güçlü yönü, hiç kuşkusuz özgün görsel dili ve akıcı kurgusu. Yönetmen yalnızca eski arşiv kayıtlarını sıralamakla kalmamış; günümüzdeki ustaların günlük yaşamını doğal ve son derece duygusal sahnelerle izleyiciye aktarmış. Özellikle sabah sisinde çekilen açılış sahnesi ve sakin müzik seçimi, izleyiciyi daha ilk dakikada atmosferin içine çekiyor. Senaryo, abartılı bir anlatım yerine samimi bir üslup benimsediği için iki saate yakın süre boyunca tempo neredeyse hiç düşmüyor ve yapım oldukça sürükleyici bir akış yakalıyor.\n\nDengeli bir eleştiri yapmak gerekirse belgeselin tek küçük eksiği ikinci bölümdeki bazı uzman röportajlarının yer yer gereğinden uzun tutulması. Bu kısımlar zaman zaman biraz sıkıcı gelse de filmin bütünü son derece düşündürücü bir izlenim bırakıyor; nitekim gösterim sonunda bütün salon ekibi uzun süre alkışladı. Üst kattaki galeride yer alan siyah beyaz fotoğraflar ve girişteki zarif heykel ise belgeselin bıraktığı etkiyi başarıyla tamamlıyor. Kısacası, bu inceleme kapsamında hem filmi hem sergiyi şehir kültürünü, tarihi ve nitelikli belgesel sinemasını seven herkese gönül rahatlığıyla tavsiye edebiliriz.",
+    "question": {
+      "id": "q_tr_b1_20_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Taqriz muallifi «Boğaz'ın Sessiz Tanıkları» hujjatli filmining eng kuchli jihatini nimada ko‘radi?",
+      "textRu": "В чём автор рецензии видит самую сильную сторону документального фильма «Boğaz'ın Sessiz Tanıkları»?",
+      "options": [
+        "Mashhur myuzikl qo‘shiqchilari ishtiroki va baland ovozli effektlarda",
+        "O‘ziga xos vizual tili, ravon montaji va samimiy uslubli ssenariysida",
+        "Faqat zamonaviy binolarni tanqid qiluvchi keskin bahslarda",
+        "Filmning juda qisqa — atigi yarim soat davom etishida"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ikkinchi xatboshida «Belgeselin en güçlü yönü, hiç kuşkusuz özgün görsel dili ve akıcı kurgusu» hamda «Senaryo ... samimi bir üslup benimsediği için ... sürükleyici bir akış yakalıyor» deb yozilgan.",
+      "explanationRu": "Во втором абзаце указано, что главные достоинства фильма — оригинальный визуальный язык, плавный монтаж («özgün görsel dili ve akıcı kurgusu») и искренний стиль сценария.",
+      "explanations": [
+        "Myuzikl qo‘shiqchilari yoki baland effektlar matnda yo‘q, aksincha sokin musiqa maqtalgan.",
+        "To‘g‘ri! «özgün görsel dili», «akıcı kurgusu» va «samimi bir üslup» eng kuchli tomonlar sifatida ko‘rsatilgan.",
+        "Keskin bahslar haqida matnda hech narsa deyilmagan.",
+        "Matnda film qariyb ikki soat («iki saate yakın süre») davom etishi aytilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_20_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Uchinchi xatboshiga ko‘ra muallif xolis tanqid («dengeli bir eleştiri») doirasida filmning qaysi yagona kichik kamchiligini ko‘rsatgan?",
+        "textRu": "Какой единственный небольшой недостаток фильма отмечает автор в рамках взвешенной критики в третьем абзаце?",
+        "options": [
+          "Kirish sahnasidagi tasvir sifatining pastligi",
+          "Ikkinchi qismdagi ayrim mutaxassis intervyularining ba’zi joylarda keragidan uzun qoldirilgani",
+          "Galereyadagi ko‘rgazma chiptalarining juda qimmatligi",
+          "Yakuniy sahnaning umuman tushunarsiz tugashi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Uchinchi xatboshida «belgeselin tek küçük eksiği ikinci bölümdeki bazı uzman röportajlarının yer yer gereğinden uzun tutulması» deb aniq ko‘rsatilgan.",
+        "explanationRu": "В третьем абзаце прямо отмечен единственный минус — местами слишком затянутые интервью со специалистами во второй части.",
+        "explanations": [
+          "Aksincha, tonggi tuman ichida olingan kirish sahnasi juda maqtalgan.",
+          "To‘g‘ri! Ayrim mutaxassis intervyularining cho‘zilgani yagona kichik kamchilik sifatida aytilgan.",
+          "Chipta narxlari haqida taqrizda hech narsa yozilmagan.",
+          "Yakuniy sahna tushunarsiz ekani aytilmagan; aksincha tomoshabinlar uzoq qarsak chalgan."
+        ]
+      },
+      {
+        "id": "q_tr_b1_20_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Taqriz matnida yuqori qavatdagi san’at galereyasi («üst kattaki sanat galerisi») hujjatli film bilan qanday bog‘langan?",
+        "textRu": "Как художественная галерея на верхнем этаже связана с документальным фильмом согласно рецензии?",
+        "options": [
+          "Galereya film bilan bir xil mavzudagi surat, moybo‘yoq kartinalar va haykal orqali film qoldirgan taassurotni to‘ldiradi",
+          "Galereyada faqat film ssenariysining qo‘lyozmalari sotiladi",
+          "Galereya hujjatli filmga butunlay qarama-qarshi mavzudagi zamonaviy komikslarni namoyish etadi",
+          "Galereya namoyishdan bir oy keyin boshqa shaharda ochiladi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Birinchi va uchinchi xatboshilarda galereyada ayni mavzudagi fotosuratlar, moybo‘yoq kartinalar («yağlı boya tablo») va kirishdagi haykal film qoldirgan ta’sirni muvaffaqiyatli to‘ldirishi («etkiyi başarıyla tamamlıyor») yozilgan.",
+        "explanationRu": "В первом и третьем абзацах говорится, что выставка фотографий, картин маслом и скульптуры раскрывает ту же тему и удачно дополняет впечатление от фильма.",
+        "explanations": [
+          "To‘g‘ri! Bir xil mavzudagi ko‘rgazma film qoldirgan ta’sirni to‘ldiradi.",
+          "Ssenariy qo‘lyozmalari sotilishi haqida matnda ma’lumot yo‘q.",
+          "Matnda komikslar emas, oq-qora fotosuratlar, moybo‘yoq kartinalar va haykal tilga olingan.",
+          "Ko‘rgazma film namoyishi bilan bir vaqtda («eş zamanlı olarak») shu madaniyat markazida ochilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_20_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "«Dastlabki sahnalar biroz sekin tuyulsa ham, filmning yakuni nihoyatda ta’sirchan edi» gapida «gelmek» fe’lini ziddiyatli shart («-sa da / -se de») shaklida yozing:",
+      "textRu": "Допишите глагол «gelmek» в уступительной форме («-sa da / -se de») в предложении «Хотя первые сцены кажутся немного медленными, финал фильма был чрезвычайно трогательным»:",
+      "blankTemplate": "İlk sahneler biraz yavaş ___ de filmin sonu son derece duygusaldı.",
+      "acceptedAnswers": [
+        "gelse",
+        "Gelse"
+      ],
+      "explanation": "«gel» ingichka unlili negiz bo‘lgani uchun shart qo‘shimchasi «-se» shaklida qo‘shiladi: «gelse de» (tuyulsa ham / tuyulgan bo‘lsa-da).",
+      "explanationRu": "Основа «gel» с мягкой гласной требует аффикса «-se»: «gelse de» (хотя и кажется).",
+      "wrongFeedback": "«gel» negiziga ingichka shart qo‘shimchasi «-se» ni ulang: gelse.",
+      "wrongFeedbackRu": "Присоедините к основе «gel» мягкий уступительный аффикс «-se»: gelse."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_20_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 100,
+      "text": "Yaqinda ko‘rgan bitta film, hujjatli film, o‘qigan kitob yoki tashrif buyurgan ko‘rgazmangiz haqida kamida 100 so‘zlik turkcha taqriz («inceleme / eleştiri») yozing. Taqrizingizda 1) asar nomi va spoilersiz qisqa mazmun («özet»), 2) kuchli jihatlar («üslup, kurgu, görsel, başrol, akıcı, sürükleyici, özgün»), 3) «-sa da / ancak» bilan kichik bir xolis tanqid va 4) kimlarga tavsiya etishingizni yozing.",
+      "textRu": "Напишите на турецком развёрнутую рецензию («inceleme / eleştiri», не менее 100 слов) на недавно просмотренный фильм, документальную ленту, прочитанную книгу или выставку. Включите: 1) название и краткое содержание без спойлеров, 2) сильные стороны, 3) один мягкий критический штрих через «-sa da / ancak» и 4) рекомендацию.",
+      "contextSnippet": "Yordamchi qoliplar: Geçen hafta izlediğim / okuduğum ... | Sonunu açık etmeden özetlemek gerekirse ... | ... biraz ... gelse de ... son derece sürükleyici / düşündürücüydü | Özellikle ... seven herkese öneririm.",
+      "sampleResponse": "Geçen hafta sonu şehir merkezindeki küçük bir kültür salonunda izlediğim «Kış Treninde Üç Gün» adlı bağımsız filmi gerçekten çok beğendim. Sonunu açık etmeden özetlemek gerekirse film, tesadüfen aynı kompartımanda yolculuk yapan üç farklı kuşaktan karakterin kar fırtınası nedeniyle uzayan yolculuk boyunca birbirlerini tanımasını anlatıyor. Yönetmenin sade ve özgün görsel üslubu, özellikle karlı istasyonlarda çekilen açılış sahnesinden itibaren izleyiciyi hemen içine çekiyor. Başrol oyuncularının doğal performansı ve akıcı diyaloglar sayesinde hikâye son derece duygusal ve düşündürücü bir atmosfer kazanıyor. Dengeli bir eleştiri yapmak gerekirse filmin ilk yirmi dakikası biraz yavaş ve sakin ilerlese de ikinci yarıdaki güçlü kurgu merak duygusunu finale kadar canlı tutuyor. Gösterim bittiğinde bütün salon ekibi uzun süre alkışladı. Derin karakter incelemelerini ve samimi sinema dilini seven herkese bu etkileyici yapımı gönül rahatlığıyla tavsiye ediyorum.",
+      "rubricCriteria": [
+        {
+          "id": "b1_20_w_c1",
+          "labelUz": "Kamida 100 ta tabiiy turkcha so‘z hamda 4 bosqichli taqriz tuzilishi (tanishtiruv+özet, kuchli tomonlar, xolis tanqid, tavsiya) saqlangan",
+          "labelRu": "Минимум 100 естественных турецких слов и полная 4-частная структура рецензии"
+        },
+        {
+          "id": "b1_20_w_c2",
+          "labelUz": "Muvozanatli baholash vositalari (-sa da / ancak / buna karşın) va aniq baholovchi sifatlar (akıcı, özgün, duygusal, düşündürücü va b.) qo‘llangan",
+          "labelRu": "Использованы уступительные связки (-sa da / ancak) и точные оценочные прилагательные B1"
+        },
+        {
+          "id": "b1_20_w_c3",
+          "labelUz": "Syujet yakuni oshkor qilinmagan (spoilersiz özet) va madaniyat/san’at atamalari to‘g‘ri ishlatilgan",
+          "labelRu": "Соблюдён формат пересказа без спойлеров и верно употреблена культурная лексика урока"
+        }
+      ],
+      "explanation": "Namunaviy taqriz 125+ so‘zdan iborat bo‘lib, spoilersiz qisqa mazmun, rejissyor uslubi, aktyorlar ijrosi, «ilerlese de» bilan muvozanatli tanqid va aniq tavsiyani o‘z ichiga olgan.",
+      "explanationRu": "Образец объёмом более 125 слов демонстрирует классическую структуру B1-рецензии без спойлеров с выразительной лексикой и взвешенным контрастом."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_20_trap",
+      "skillDomain": "writing",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba taqrizda ikki zid fikrni («birinchi yarmi biroz zerikarli tuyulsa-da, ikkinchi yarmi juda maroqli edi») bog‘lashda ziddiyat qolipi («-sa da») o‘rniga sabab qolipi («-dığı için») ni ishlatib qo‘ydi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "В рецензии ученик соединил два контрастных суждения союзом причины («-dığı için») вместо уступки («-sa da»). Выберите правильное предложение:",
+      "sentenceWithError": "Filmin ilk yarısı biraz sıkıcı geldiği için ikinci yarısı çok sürükleyiciydi ve bütün salon yönetmeni ayakta alkışladı.",
+      "options": [
+        "Filmin ilk yarısı biraz sıkıcı gelse de ikinci yarısı çok sürükleyiciydi ve bütün salon yönetmeni ayakta alkışladı.",
+        "Filmin ilk yarısı biraz sıkıcı geldiğinden ikinci yarısı çok sürükleyiciydi ve bütün salon yönetmeni ayakta alkışladı.",
+        "Filmin ilk yarısı biraz sıkıcı geldiği için ikinci yarısı da çok özgündü ve herkes salonu terk etti.",
+        "Filmin ilk yarısı biraz sıkıcı gelmek üzere ikinci yarısı çok sürükleyiciydi ve bütün salon yönetmeni ayakta alkışladı."
+      ],
+      "correctIndex": 0,
+      "explanation": "«sıkıcı» (salbiy) va «sürükleyici» (ijobiy) zid baholar bo‘lgani uchun ularni sabab («-dığı için») emas, ziddiyat («gelse de» = tuyulsa-da) bog‘lashi kerak.",
+      "explanationRu": "Контрастные оценки «sıkıcı» и «sürükleyici» должны соединяться уступительной связкой «gelse de» («хотя и казалась»), а не причиной «geldiği için».",
+      "explanations": [
+        "To‘g‘ri! «biraz sıkıcı gelse de ikinci yarısı çok sürükleyiciydi» xolis taqrizning mukammal B1 qolipidir.",
+        "«geldiğinden» ham sabab bildiradi — zid ma’noli ikki qismni bog‘lay olmaydi.",
+        "Bu variantda ham sabab xatosi saqlanib qolgan va yakuni ma’noga zid.",
+        "«gelmek üzere» («...ish arafasida / maqsadida») bu kontekstga butunlay nomuvofiq."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_20_001",
+      "lemma": "kültür",
+      "pos": "isim",
+      "uz": "madaniyat",
+      "ru": "культура",
+      "exampleTr": "Şehirdeki yeni kültür merkezi her ay konserler, söyleşiler ve film gösterimleri düzenliyor.",
+      "exampleUz": "Shahardagi yangi madaniyat markazi har oyda konsertlar, suhbatlar va film namoyishlari o‘tkazadi.",
+      "exampleRu": "Новый культурный центр в городе каждый месяц проводит концерты, творческие встречи и кинопоказы.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_002",
+      "lemma": "sanat",
+      "pos": "isim",
+      "uz": "san’at",
+      "ru": "искусство",
+      "exampleTr": "Modern sanat eserlerini daha yakından tanımak için hafta sonu rehberli müze turuna katıldık.",
+      "exampleUz": "Zamonaviy san’at asarlarini yaqindan tanish uchun dam olish kuni gid bilan muzey sayohatiga qatnashdik.",
+      "exampleRu": "Чтобы ближе познакомиться с произведениями современного искусства, в выходные мы сходили на экскурсию по музею с гидом.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_003",
+      "lemma": "sergi",
+      "pos": "isim",
+      "uz": "ko‘rgazma",
+      "ru": "выставка",
+      "exampleTr": "İstanbul'daki fotoğraf sergisi eski mahalle yaşamını yansıtan siyah beyaz kareleriyle çok beğenildi.",
+      "exampleUz": "Istanbuldagi fotoko‘rgazma eski mahalla hayotini aks ettiruvchi oq-qora suratlari bilan juda ma’qullandi.",
+      "exampleRu": "Фотовыставка в Стамбуле очень понравилась посетителям чёрно-белыми кадрами старой городской жизни.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_004",
+      "lemma": "galeri",
+      "pos": "isim",
+      "uz": "galereya, ko‘rgazma zali",
+      "ru": "галерея",
+      "exampleTr": "Beyoğlu'ndaki küçük sanat galerisi bu ay genç seramik ustalarının eserlerine yer veriyor.",
+      "exampleUz": "Beyo‘g‘ludagi kichik san’at galereyasi bu oy yosh kulolchilik ustalari asarlariga joy ajratmoqda.",
+      "exampleRu": "Небольшая художественная галерея в Бейоглу в этом месяце представляет работы молодых мастеров керамики.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_005",
+      "lemma": "roman",
+      "pos": "isim",
+      "uz": "roman",
+      "ru": "роман",
+      "exampleTr": "Geçen hafta bitirdiğim bu tarihî roman güçlü betimlemeleri sayesinde okuyucuyu hemen içine çekiyor.",
+      "exampleUz": "O‘tgan hafta tugatgan bu tarixiy roman kuchli tasvirlari tufayli o‘quvchini darhol o‘ziga rom etadi.",
+      "exampleRu": "Этот исторический роман, который я дочитал на прошлой неделе, сразу захватывает читателя яркими описаниями.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_006",
+      "lemma": "şiir",
+      "pos": "isim",
+      "uz": "she’r, nazm",
+      "ru": "стихотворение, поэзия",
+      "exampleTr": "Edebiyat gecesinde öğrenciler hem Türk hem de Özbek klasiklerinden seçilmiş şiirler okudu.",
+      "exampleUz": "Adabiyot kechasida talabalar ham turk, ham o‘zbek klassiklaridan tanlangan she’rlarni o‘qidilar.",
+      "exampleRu": "На литературном вечере студенты прочитали избранные стихотворения турецких и узбекских классиков.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_007",
+      "lemma": "şair",
+      "pos": "isim",
+      "uz": "shoir",
+      "ru": "поэт",
+      "exampleTr": "Ünlü şair günlük konuşma dilinin sade güzelliğini dizelerine ustalıkla taşımasıyla tanınıyor.",
+      "exampleUz": "Mashhur shoir kundalik so‘zlashuv tilining sodda go‘zalligini misralariga mahorat bilan singdirishi bilan tanilgan.",
+      "exampleRu": "Известный поэт славится тем, что мастерски переносит простую красоту разговорной речи в свои строки.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_008",
+      "lemma": "öykü",
+      "pos": "isim",
+      "uz": "hikoya (kichik epik janr)",
+      "ru": "рассказ, новелла",
+      "exampleTr": "Yazarın yeni öykü kitabı sıradan şehir insanlarının umutlarını kısa ama etkili metinlerle anlatıyor.",
+      "exampleUz": "Yozuvchining yangi hikoyalar kitobi oddiy shahar odamlarining umidlarini qisqa, ammo ta’sirli matnlar bilan yoritadi.",
+      "exampleRu": "Новый сборник рассказов писателя в коротких, но выразительных текстах передаёт надежды обычных горожан.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_009",
+      "lemma": "senaryo",
+      "pos": "isim",
+      "uz": "ssenariy",
+      "ru": "сценарий",
+      "exampleTr": "Filmin senaryosu o kadar özenle yazılmış ki iki saat boyunca tempo bir an bile düşmüyor.",
+      "exampleUz": "Filmning ssenariysi shunchalik puxta yozilganki, ikki soat davomida sur’at bir lahza ham susaymaydi.",
+      "exampleRu": "Сценарий фильма написан настолько тщательно, что на протяжении двух часов темп ни на секунду не падает.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_010",
+      "lemma": "yönetmen",
+      "pos": "isim",
+      "uz": "rejissyor",
+      "ru": "режиссёр",
+      "exampleTr": "Genç yönetmen ilk uzun metrajlı filmiyle uluslararası festivalde en iyi kurgu ödülünü kazandı.",
+      "exampleUz": "Yosh rejissyor ilk to‘liq metrajli filmi bilan xalqaro festivalda eng yaxshi montaj mukofotini qo‘lga kiritdi.",
+      "exampleRu": "Молодой режиссёр получил приз за лучший монтаж на международном фестивале со своим первым полнометражным фильмом.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_011",
+      "lemma": "oyuncu",
+      "pos": "isim",
+      "uz": "aktyor, aktrisa",
+      "ru": "актёр, актриса",
+      "exampleTr": "Tiyatro oyunundaki tüm oyuncular doğal performanslarıyla salondaki izleyicilerden tam not aldı.",
+      "exampleUz": "Teatr spektaklidagi barcha aktyorlar tabiiy ijrolari bilan zaldagi tomoshabinlardan yuqori baho oldi.",
+      "exampleRu": "Все актёры в театральной постановке получили высшую оценку зрителей благодаря своей естественной игре.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_012",
+      "lemma": "başrol",
+      "pos": "isim",
+      "uz": "bosh rol",
+      "ru": "главная роль",
+      "exampleTr": "Filmde başrolü üstlenen sanatçı bu rol için aylarca keman dersi aldığını röportajda anlattı.",
+      "exampleUz": "Filmda bosh rolni ijro etgan san’atkor ushbu rol uchun oylab skripka darsi olganini intervyuda aytdi.",
+      "exampleRu": "Артист, исполнивший главную роль в фильме, рассказал в интервью, что месяцами брал уроки скрипки ради этой роли.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_013",
+      "lemma": "karakter",
+      "pos": "isim",
+      "uz": "qahramon, personaj, xarakter",
+      "ru": "персонаж, герой, характер",
+      "exampleTr": "Romandaki ana karakterin zaman içindeki değişimi hikâyeye güçlü bir gerçekçilik kazandırıyor.",
+      "exampleUz": "Romandagi bosh qahramonning vaqt o‘tishi bilan o‘zgarishi hikoyaga kuchli hayotiylik baxsh etadi.",
+      "exampleRu": "Развитие главного персонажа романа со временем придаёт истории убедительную реалистичность.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_014",
+      "lemma": "kurgu",
+      "pos": "isim",
+      "uz": "syujet tuzilishi, montaj, badiiy to‘qima",
+      "ru": "сюжетная композиция, монтаж, вымысел",
+      "exampleTr": "Polisiye romanın sürprizlerle dolu kurgusu son sayfaya kadar merak duygusunu canlı tutuyor.",
+      "exampleUz": "Detektiv romanning kutilmagan burilishlarga boy syujeti oxirgi sahifagacha qiziqishni saqlab turadi.",
+      "exampleRu": "Полный неожиданных поворотов сюжет детективного романа удерживает интригу до самой последней страницы.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_015",
+      "lemma": "sahne",
+      "pos": "isim",
+      "uz": "sahna, kadr, epizod",
+      "ru": "сцена, эпизод",
+      "exampleTr": "Filmin açılış sahnesi karlı bir tren istasyonunda geçiyor ve izleyiciyi hemen atmosfere sokuyor.",
+      "exampleUz": "Filmning kirish sahnasi qorli temir yo‘l vokzalida kechadi va tomoshabinni darhol muhitga olib kiradi.",
+      "exampleRu": "Открывающая сцена фильма происходит на заснеженном вокзале и сразу погружает зрителя в атмосферу.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_016",
+      "lemma": "görsel",
+      "pos": "sıfat",
+      "uz": "vizual, tasviriy, ko‘rishga oid",
+      "ru": "визуальный, зрительный",
+      "exampleTr": "Sergi salonundaki görsel düzenleme ve yumuşak ışıklandırma tabloların renklerini çok güzel öne çıkarıyor.",
+      "exampleUz": "Ko‘rgazma zalidagi vizual bezak va mayin yoritish kartinalar ranglarini juda chiroyli ajratib ko‘rsatadi.",
+      "exampleRu": "Визуальное оформление выставочного зала и мягкое освещение прекрасно подчёркивают цвета картин.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_017",
+      "lemma": "müzikal",
+      "pos": "isim",
+      "uz": "myuzikl",
+      "ru": "мюзикл",
+      "exampleTr": "Canlı orkestra eşliğinde sahnelenen müzikal hem dansları hem de kostümleriyle unutulmaz bir akşamdı.",
+      "exampleUz": "Jonli orkestr jo‘rligida sahnalashtirilgan myuzikl ham raqslari, ham liboslari bilan unutilmas oqshom bo‘ldi.",
+      "exampleRu": "Мюзикл в сопровождении живого оркестра подарил незабываемый вечер благодаря танцам и костюмам.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_018",
+      "lemma": "belgesel",
+      "pos": "isim",
+      "uz": "hujjatli film",
+      "ru": "документальный фильм",
+      "exampleTr": "İpek Yolu şehirlerinin mimarisini tanıtan bu belgesel kapsamlı arşiv görüntüleriyle büyük ilgi gördü.",
+      "exampleUz": "Ipak yo‘li shaharlari me’morchiligini tanishtiruvchi ushbu hujjatli film boy arxiv kadrlari bilan katta qiziqish uyg‘otdi.",
+      "exampleRu": "Этот документальный фильм об архитектуре городов Шёлкового пути вызвал большой интерес благодаря богатым архивным кадрам.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_019",
+      "lemma": "gösterim",
+      "pos": "isim",
+      "uz": "namoyish, kinoprokat",
+      "ru": "показ, демонстрация, прокат",
+      "exampleTr": "Bağımsız sinema festivalindeki akşam gösterimi için biletler satışa çıktığı gün tükendi.",
+      "exampleUz": "Mustaqil kino festivalidagi kechki namoyish chiptalari sotuvga chiqqan kunning o‘zida tugadi.",
+      "exampleRu": "Билеты на вечерний показ фестиваля независимого кино раскупили в первый же день продаж.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_020",
+      "lemma": "prömiyer",
+      "pos": "isim",
+      "uz": "premyera, ilk namoyish",
+      "ru": "премьера",
+      "exampleTr": "Yeni tiyatro oyununun prömiyeri cuma akşamı belediye sahnesinde yoğun bir katılımla gerçekleşti.",
+      "exampleUz": "Yangi teatr spektaklining premyerasi juma oqshomi shahar sahnasida ko‘plab tomoshabinlar ishtirokida bo‘lib o‘tdi.",
+      "exampleRu": "Премьера нового спектакля состоялась в пятницу вечером на муниципальной сцене при полном зале.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_021",
+      "lemma": "eleştiri",
+      "pos": "isim",
+      "uz": "tanqid, taqriz",
+      "ru": "критика, рецензия, отзыв",
+      "exampleTr": "Dengeli bir kitap eleştirisi yazarken eserin hem güçlü yönlerini hem de eksik kaldığı noktaları belirtmek gerekir.",
+      "exampleUz": "Xolis kitob taqrizi yozayotganda asarning ham kuchli tomonlarini, ham kamchiliklarini ko‘rsatish kerak.",
+      "exampleRu": "При написании взвешенной рецензии на книгу нужно отметить как сильные стороны произведения, так и его слабые места.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_022",
+      "lemma": "eleştirmen",
+      "pos": "isim",
+      "uz": "tanqidchi, munaqqid",
+      "ru": "критик, рецензент",
+      "exampleTr": "Sinema eleştirmenleri filmin görüntü yönetimini övdü ancak diyalogların yer yer uzun olduğunu yazdı.",
+      "exampleUz": "Kino tanqidchilari filmning operatorlik ishini maqtadi, biroq dialoglar ayrim joylarda cho‘zilganini yozdi.",
+      "exampleRu": "Кинокритики похвалили операторскую работу фильма, но отметили, что диалоги местами затянуты.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_023",
+      "lemma": "inceleme",
+      "pos": "isim",
+      "uz": "taqriz, sharh, tahlil",
+      "ru": "обзор, разбор, исследование",
+      "exampleTr": "Okuma kulübümüz için hazırladığım kitap incelemesi derginin kültür sayfasında yayımlandı.",
+      "exampleUz": "Kitobxonlik klubimiz uchun tayyorlagan kitob taqrizim jurnalning madaniyat sahifasida bosilib chiqdi.",
+      "exampleRu": "Книжный обзор, который я подготовил для нашего читательского клуба, опубликовали в культурном разделе журнала.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_024",
+      "lemma": "yorum",
+      "pos": "isim",
+      "uz": "izoh, fikr-mulohaza, sharh",
+      "ru": "комментарий, отзыв, трактовка",
+      "exampleTr": "Sergiyi gezdikten sonra ziyaretçi defterine izlenimlerimi özetleyen kısa bir yorum bıraktım.",
+      "exampleUz": "Ko‘rgazmani aylangandan so‘ng tashrif buyuruvchilar daftariga taassurotlarimni jamlagan qisqa izoh qoldirdim.",
+      "exampleRu": "После осмотра выставки я оставил в книге отзывов короткий комментарий со своими впечатлениями.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_025",
+      "lemma": "yorumlamak",
+      "pos": "fiil",
+      "uz": "sharhlamoq, talqin qilmoq",
+      "ru": "толковать, интерпретировать, комментировать",
+      "exampleTr": "Her izleyici filmin açık uçlu final sahnesini kendi hayat deneyimlerine göre farklı yorumluyor.",
+      "exampleUz": "Har bir tomoshabin filmning ochiq yakuniy sahnasini o‘z hayotiy tajribasiga ko‘ra turlicha talqin qiladi.",
+      "exampleRu": "Каждый зритель по-своему интерпретирует открытый финал фильма, исходя из собственного жизненного опыта.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_026",
+      "lemma": "özet",
+      "pos": "isim",
+      "uz": "qisqacha mazmun, xulosa",
+      "ru": "краткое содержание, резюме",
+      "exampleTr": "Bir film tanıtımı yazarken sonunu açık etmeden olay örgüsünün kısa bir özetini vermek önemlidir.",
+      "exampleUz": "Film taqrizi yozayotganda yakunini oshkor qilmasdan voqealar rivojining qisqacha mazmunini berish muhim.",
+      "exampleRu": "В обзоре фильма важно дать краткое содержание сюжета, не раскрывая концовку.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_027",
+      "lemma": "özetlemek",
+      "pos": "fiil",
+      "uz": "qisqacha bayon qilmoq, umumlashtirmoq",
+      "ru": "резюмировать, кратко излагать",
+      "exampleTr": "Yazar söyleşinin sonunda üç yüz sayfalık kitabının ana mesajını üç cümlede ustaca özetledi.",
+      "exampleUz": "Yozuvchi suhbat yakunida uch yuz sahifalik kitobining asosiy g‘oyasini uch jumlada mahorat bilan umumlashtirdi.",
+      "exampleRu": "В конце встречи писатель мастерски изложил главную идею своей трёхсотстраничной книги в трёх предложениях.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_028",
+      "lemma": "tema",
+      "pos": "isim",
+      "uz": "mavzu, asosiy g‘oya",
+      "ru": "тема, лейтмотив",
+      "exampleTr": "Bu yılki uluslararası fotoğraf yarışmasının ana teması büyük şehirlerde değişen komşuluk ilişkileri oldu.",
+      "exampleUz": "Bu yilgi xalqaro fototanlovning asosiy mavzusi yirik shaharlarda o‘zgarayotgan qo‘shnichilik munosabatlari bo‘ldi.",
+      "exampleRu": "Главной темой международного фотоконкурса в этом году стали меняющиеся соседские отношения в мегаполисах.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_029",
+      "lemma": "üslup",
+      "pos": "isim",
+      "uz": "uslub, ifoda tarzi",
+      "ru": "стиль, слог, манера изложения",
+      "exampleTr": "Yazarın samimi ve sade üslubu karmaşık tarihî olayları bile herkesin kolayca anlamasını sağlıyor.",
+      "exampleUz": "Yozuvchining samimiy va sodda uslubi murakkab tarixiy voqealarni ham hamma oson tushunishiga yordam beradi.",
+      "exampleRu": "Искренний и простой слог автора помогает каждому легко понять даже сложные исторические события.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_030",
+      "lemma": "akıcı",
+      "pos": "sıfat",
+      "uz": "ravon, o‘qishli",
+      "ru": "беглый, плавный, легко читаемый",
+      "exampleTr": "Kitabın dili o kadar akıcıydı ki tren yolculuğu boyunca elimden bırakmadan yarısını bitirdim.",
+      "exampleUz": "Kitobning tili shunchalik ravon ediki, poyezd safari davomida qo‘limdan qo‘ymay yarmini tugatdim.",
+      "exampleRu": "Язык книги был настолько лёгким и плавным, что за время поездки на поезде я, не отрываясь, прочёл половину.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_031",
+      "lemma": "sürükleyici",
+      "pos": "sıfat",
+      "uz": "o‘ziga tortuvchi, maroqli, qiziqarli",
+      "ru": "захватывающий, увлекательный",
+      "exampleTr": "Arkadaşımın önerdiği bu sürükleyici macera romanını yalnızca iki akşamda okuyup bitirdim.",
+      "exampleUz": "Do‘stim tavsiya qilgan bu maroqli sarguzasht romanini atigi ikki kechada o‘qib tugatdim.",
+      "exampleRu": "Этот захватывающий приключенческий роман, который посоветовал друг, я прочёл всего за два вечера.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_032",
+      "lemma": "özgün",
+      "pos": "sıfat",
+      "uz": "o‘ziga xos, original, betakror",
+      "ru": "оригинальный, самобытный",
+      "exampleTr": "Ressam geleneksel motifleri çağdaş çizgilerle birleştirerek kendine son derece özgün bir tarz oluşturmuş.",
+      "exampleUz": "Rassom an’anaviy naqshlarni zamonaviy chiziqlar bilan uyg‘unlashtirib o‘ziga xos betakror uslub yaratgan.",
+      "exampleRu": "Соединив традиционные мотивы с современными линиями, художник создал по-настоящему самобытный стиль.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_033",
+      "lemma": "sıkıcı",
+      "pos": "sıfat",
+      "uz": "zerikarli, kishini bezdiradigan",
+      "ru": "скучный, утомительный",
+      "exampleTr": "İlk bölümlerde uzun açıklamalar biraz sıkıcı gelse de romanın ikinci yarısı oldukça hareketliydi.",
+      "exampleUz": "Dastlabki boblarda uzun izohlar biroz zerikarli tuyulgan bo‘lsa-da, romanning ikkinchi yarmi juda jonli edi.",
+      "exampleRu": "Хотя в первых главах длинные описания казались немного скучными, вторая половина романа была весьма динамичной.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_034",
+      "lemma": "duygusal",
+      "pos": "sıfat",
+      "uz": "ta’sirchan, hissiyotli",
+      "ru": "эмоциональный, трогательный, душевный",
+      "exampleTr": "Aile bağlarını anlatan bu duygusal film salondaki pek çok izleyicinin gözlerini doldurdu.",
+      "exampleUz": "Oilaviy rishtalardan hikoya qiluvchi bu ta’sirchan film zaldagi ko‘plab tomoshabinlarning ko‘ziga yosh keltirdi.",
+      "exampleRu": "Этот трогательный фильм о семейных узах растрогал до слёз многих зрителей в зале.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_035",
+      "lemma": "düşündürücü",
+      "pos": "sıfat",
+      "uz": "o‘ylantiruvchi, mushohadaga chorlovchi",
+      "ru": "заставляющий задуматься, глубокий",
+      "exampleTr": "Teknolojinin günlük alışkanlıklarımızı nasıl değiştirdiğini anlatan oyun son derece düşündürücüydü.",
+      "exampleUz": "Texnologiya kundalik odatlarimizni qanday o‘zgartirayotganini ko‘rsatgan spektakl juda o‘ylantiruvchi edi.",
+      "exampleRu": "Спектакль о том, как технологии меняют наши повседневные привычки, оказался очень глубоким и заставил задуматься.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_036",
+      "lemma": "başyapıt",
+      "pos": "isim",
+      "uz": "durdona asar, shoh asar",
+      "ru": "шедевр",
+      "exampleTr": "Eleştirmenler tarafından dünya edebiyatının bir başyapıtı sayılan bu eseri mutlaka orijinalinden okumak istiyorum.",
+      "exampleUz": "Tanqidchilar tomonidan jahon adabiyotining durdona asari deb e’tirof etilgan ushbu kitobni albatta asl tilida o‘qimoqchiman.",
+      "exampleRu": "Я обязательно хочу прочитать в оригинале это произведение, которое критики считают шедевром мировой литературы.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_037",
+      "lemma": "tablo",
+      "pos": "isim",
+      "uz": "kartina, rassomlik asari; jadval",
+      "ru": "картина, полотно; таблица",
+      "exampleTr": "Müzenin ana salonundaki yağlı boya tablo ince fırça darbeleriyle ziyaretçilerin uzun süre dikkatini çekiyor.",
+      "exampleUz": "Muzeyning asosiy zalidagi moybo‘yoq kartina nozik mo‘yqalam chizgilari bilan tashrif buyuruvchilar diqqatini uzoq tortadi.",
+      "exampleRu": "Картина маслом в главном зале музея надолго приковывает внимание посетителей тонкими мазками кисти.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_038",
+      "lemma": "heykel",
+      "pos": "isim",
+      "uz": "haykal",
+      "ru": "скульптура, статуя",
+      "exampleTr": "Parkın girişindeki mermer heykel şehrin tarihî mirasını simgeleyen en önemli sanat eserlerinden biridir.",
+      "exampleUz": "Bog‘ kirishidagi marmar haykal shaharning tarixiy merosini ramziy ifodalovchi eng muhim san’at asarlaridan biridir.",
+      "exampleRu": "Мраморная скульптура у входа в парк — одно из важнейших произведений искусства, символизирующих историческое наследие города.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_039",
+      "lemma": "alkışlamak",
+      "pos": "fiil",
+      "uz": "qarsak chalmoq, olqishlamoq",
+      "ru": "аплодировать, рукоплескать",
+      "exampleTr": "Konser bittiğinde bütün salon ayağa kalkıp genç piyanisti dakikalarca coşkuyla alkışladı.",
+      "exampleUz": "Konsert tugagach, butun zal o‘rnidan turib yosh pianinochini daqiqalar davomida jo‘shqin qarsaklar bilan olqishladi.",
+      "exampleRu": "Когда концерт завершился, весь зал встал и несколько минут с восторгом аплодировал молодому пианисту.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_20_040",
+      "lemma": "beğenmek",
+      "pos": "fiil",
+      "uz": "yoqtirmoq, ma’qullamoq",
+      "ru": "нравиться, одобрять, оценивать по достоинству",
+      "exampleTr": "Geçen akşam izlediğimiz belgeseli çok beğendim; özellikle Anadolu mutfağını anlatan bölüm harikaydı.",
+      "exampleUz": "Kecha oqshom ko‘rgan hujjatli filmimiz menga juda yoqdi, ayniqsa Onado‘li oshxonasiga bag‘ishlangan qismi ajoyib edi.",
+      "exampleRu": "Мне очень понравился документальный фильм, который мы смотрели вчера вечером, особенно часть об анатолийской кухне.",
+      "topic": "Madaniyat, kino, kitob va ko‘rgazma taqrizi yozish",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_20_1",
+      "front": "Sergi",
+      "ipa": "[ser-Gİ]",
+      "partOfSpeech": "isim",
+      "backUz": "Ko‘rgazma",
+      "backRu": "Выставка",
+      "example": "Sanat galerisinde açılan fotoğraf sergisi ziyaretçilerden büyük ilgi gördü.",
+      "exampleUz": "San’at galereyasida ochilgan fotoko‘rgazma tashrif buyuruvchilarda katta qiziqish uyg‘otdi.",
+      "exampleRu": "Фотовыставка, открывшаяся в художественной галерее, вызвала большой интерес у посетителей."
+    },
+    {
+      "id": "fc_tr_b1_20_2",
+      "front": "Yönetmen",
+      "ipa": "[yö-net-MEN]",
+      "partOfSpeech": "isim",
+      "backUz": "Rejissyor",
+      "backRu": "Режиссёр",
+      "example": "Genç yönetmen ilk uzun metrajlı filmiyle festivalde en iyi kurgu ödülünü aldı.",
+      "exampleUz": "Yosh rejissyor ilk to‘liq metrajli filmi bilan festivalda eng yaxshi montaj mukofotini oldi.",
+      "exampleRu": "Молодой режиссёр получил на фестивале приз за лучший монтаж за свой первый полнометражный фильм."
+    },
+    {
+      "id": "fc_tr_b1_20_3",
+      "front": "Kurgu",
+      "ipa": "[kur-GU]",
+      "partOfSpeech": "isim",
+      "backUz": "Syujet tuzilishi, montaj, badiiy to‘qima",
+      "backRu": "Сюжетная композиция, монтаж, вымысел",
+      "example": "Polisiye romanın sürprizlerle dolu kurgusu son sayfaya kadar heyecanı canlı tutuyor.",
+      "exampleUz": "Detektiv romanning kutilmagan burilishlarga boy syujeti oxirgi sahifagacha hayajonni saqlab turadi.",
+      "exampleRu": "Полный неожиданностей сюжет детективного романа удерживает интригу до последней страницы."
+    },
+    {
+      "id": "fc_tr_b1_20_4",
+      "front": "Belgesel",
+      "ipa": "[bel-ge-SEL]",
+      "partOfSpeech": "isim",
+      "backUz": "Hujjatli film",
+      "backRu": "Документальный фильм",
+      "example": "İpek Yolu mimarisini tanıtan bu belgesel zengin arşiv görüntüleriyle çok beğenildi.",
+      "exampleUz": "Ipak yo‘li me’morchiligini tanishtiruvchi bu hujjatli film boy arxiv kadrlari bilan juda ma’qullandi.",
+      "exampleRu": "Этот документальный фильм об архитектуре Шёлкового пути очень понравился богатыми архивными кадрами."
+    },
+    {
+      "id": "fc_tr_b1_20_5",
+      "front": "Eleştiri",
+      "ipa": "[e-leş-ti-Rİ]",
+      "partOfSpeech": "isim",
+      "backUz": "Tanqid, taqriz",
+      "backRu": "Критика, рецензия, отзыв",
+      "example": "Dengeli bir kitap eleştirisi eserin hem güçlü hem eksik yönlerini nesnel biçimde anlatır.",
+      "exampleUz": "Xolis kitob taqrizi asarning ham kuchli, ham kamchilikli tomonlarini obyektiv bayon qiladi.",
+      "exampleRu": "Взвешенная книжная рецензия объективно описывает и сильные, и слабые стороны произведения."
+    },
+    {
+      "id": "fc_tr_b1_20_6",
+      "front": "Üslup",
+      "ipa": "[üs-LUP]",
+      "partOfSpeech": "isim",
+      "backUz": "Uslub, ifoda tarzi",
+      "backRu": "Стиль, слог, манера изложения",
+      "example": "Yazarın samimi ve sade üslubu karmaşık tarihî olayları herkes için anlaşılır kılıyor.",
+      "exampleUz": "Yozuvchining samimiy va sodda uslubi murakkab tarixiy voqealarni hamma uchun tushunarli qiladi.",
+      "exampleRu": "Искренний и простой слог автора делает понятными даже сложные исторические события."
+    },
+    {
+      "id": "fc_tr_b1_20_7",
+      "front": "Sürükleyici",
+      "ipa": "[sü-rük-le-yi-Cİ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "O‘ziga tortuvchi, maroqli, qiziqarli",
+      "backRu": "Захватывающий, увлекательный",
+      "example": "Arkadaşımın önerdiği bu sürükleyici romanı yalnızca iki akşamda okuyup bitirdim.",
+      "exampleUz": "Do‘stim tavsiya qilgan bu maroqli romanni atigi ikki kechada o‘qib tugatdim.",
+      "exampleRu": "Этот захватывающий роман, посоветованный другом, я прочёл всего за два вечера."
+    },
+    {
+      "id": "fc_tr_b1_20_8",
+      "front": "Düşündürücü",
+      "ipa": "[dü-şün-dü-rü-CÜ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "O‘ylantiruvchi, mushohadaga chorlovchi",
+      "backRu": "Заставляющий задуматься, глубокий",
+      "example": "Şehir yaşamının değişimini ele alan tiyatro oyunu izleyiciler için son derece düşündürücüydü.",
+      "exampleUz": "Shahar hayoti o‘zgarishini yoritgan teatr spektakli tomoshabinlar uchun juda o‘ylantiruvchi edi.",
+      "exampleRu": "Спектакль о переменах в городской жизни оказался чрезвычайно глубоким для зрителей."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_20_m1",
+      "skillDomain": "writing",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Kültür Editörü: Yeni okuduğunuz roman hakkında dergimize kısa bir inceleme yazmak ister misiniz? Kitabı tek cümlede nasıl değerlendirirsiniz?",
+        "Okur: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Madaniyat jurnali muharririga kitob haqida xolis va boy B1 baho beruvchi eng tabiiy javobni tanlang:",
+      "textRu": "Выберите наиболее выразительный и взвешенный отзыв уровня B1 для редактора культурного журнала:",
+      "options": [
+        "Evet, kitabın tüm sonunu ilk cümlede açık etmek istiyorum ama üslubu hiç okumadım.",
+        "Memnuniyetle! İlk bölümler biraz sakin ilerlese de akıcı üslubu ve özgün kurgusuyla son derece düşündürücü bir romandı.",
+        "Hayır, romanın elektronik tablosu bozuktu ve oyuncular sahneyi beğenmedi.",
+        "Kitabı çok sıkıcı bulduğum için başyapıt sayıyorum ve hiç kimseye önermiyorum."
+      ],
+      "correctIndex": 1,
+      "explanation": "Muvozanatli ziddiyat («sakin ilerlese de») va aniq adabiy baho («akıcı üslubu», «özgün kurgusu», «düşündürücü») professional B1 kitob taqriziga mukammal mos.",
+      "explanationRu": "Взвешенная уступка («sakin ilerlese de») в сочетании с точными терминами («akıcı üslubu», «özgün kurgusu», «düşündürücü») идеально подходит для литературного отзыва.",
+      "explanations": [
+        "Asarni o‘qimasdan va yakunini oshkor qilib taqriz yozish noto‘g‘ri.",
+        "To‘g‘ri! Muvozanatli baho va adabiy taqriz atamalari mukammal uyg‘unlashgan.",
+        "Romanning «elektronik tablosu» yoki aktyorlari bo‘lmaydi — bu soxta do‘st va janr aralashtiruvi.",
+        "Juda zerikarli asarni bir vaqtda durdona («başyapıt») deyish mantiqiy ziddiyat."
+      ]
+    },
+    {
+      "id": "q_tr_b1_20_m2",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni to‘g‘ri turkcha tartibda joylashtiring («Tanqidchilar filmning o‘ziga xos montajini va kuchli vizual uslubini ma’qulladilar»):",
+      "textRu": "Расставьте слова в правильном порядке («Критики одобрили оригинальный монтаж и сильный визуальный стиль фильма»):",
+      "orderedTokens": [
+        "Eleştirmenler",
+        "filmin",
+        "özgün",
+        "kurgusunu",
+        "ve",
+        "güçlü",
+        "görsel",
+        "üslubunu",
+        "beğendi"
+      ],
+      "acceptedAnswers": [
+        "Eleştirmenler filmin özgün kurgusunu ve güçlü görsel üslubunu beğendi",
+        "Eleştirmenler filmin özgün kurgusunu ve güçlü görsel üslubunu beğendi."
+      ],
+      "explanation": "Ega («Eleştirmenler») gap boshida, uyushiq tushum to‘ldiruvchilari («filmin özgün kurgusunu ve güçlü görsel üslubunu») o‘rtada va kesim («beğendi») eng oxirida keladi.",
+      "explanationRu": "Подлежащее «Eleştirmenler» стоит в начале, однородные дополнения в винительном падеже — в середине, а сказуемое «beğendi» — в конце.",
+      "wrongFeedback": "«Eleştirmenler» gap boshida, «filmin özgün kurgusunu ve güçlü görsel üslubunu» o‘rtada, «beğendi» esa eng oxirida turadi.",
+      "wrongFeedbackRu": "Поставьте «Eleştirmenler» в начало, а «beğendi» — в самый конец."
+    },
+    {
+      "id": "q_tr_b1_20_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Sergi salonundaki büyük yağlı boya tablo ve belgeselin sürükleyici kurgusu ziyaretçiler tarafından çok beğenildi» gapining aniq o‘zbekcha tarjimasi qaysi?",
+      "textRu": "Какой перевод предложения «Sergi salonundaki büyük yağlı boya tablo ve belgeselin sürükleyici kurgusu ziyaretçiler tarafından çok beğenildi» является точным?",
+      "options": [
+        "Ko‘rgazma zalidagi katta elektron ekran va hujjatli filmning texnik qurilmasi tashrif buyuruvchilarga juda yoqdi",
+        "Ko‘rgazma zalidagi katta moybo‘yoq kartina va hujjatli filmning maroqli syujet-montaji tashrif buyuruvchilar tomonidan juda ma’qullandi",
+        "Teatr sahnasidagi kichik haykal va romanning qisqacha xulosasi tanqidchilar tomonidan keskin tanqid qilindi",
+        "Galereyadagi marmar devor va myuziklning ssenariysi tomoshabinlar tomonidan olqishlandi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Turk tilida «yağlı boya tablo» = moybo‘yoq kartina (elektron ekran emas!), «kurgu» = montaj / syujet tuzilishi (texnik qurilma emas!), «çok beğenildi» = juda ma’qullandi / yoqdi.",
+      "explanationRu": "«yağlı boya tablo» — картина маслом, «kurgu» — монтаж/сюжетная композиция, «çok beğenildi» — очень понравилось.",
+      "explanations": [
+        "Bu ikkala yalancı eş değer tuzog‘i: «tablo ≠ elektron ekran» va «kurgu ≠ texnik qurilma»!",
+        "To‘g‘ri! «yağlı boya tablo» (moybo‘yoq kartina) va «sürükleyici kurgusu» (maroqli syujet-montaji) aniq tarjima qilingan.",
+        "Gapda haykal, roman yoki keskin tanqid haqida so‘z yuritilmagan.",
+        "Marmar devor va myuzikl asl turkcha gapda mavjud emas."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_20_reinf",
+    "skillDomain": "writing",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Film taqrizi yozayotganda yakunini oshkor qilmasdan voqealar rivojining qisqacha mazmunini berish hamda asarning kuchli va kuchsiz jihatlarini xolis sharhlash kerak» gapining eng tabiiy B1 turkcha shakli qaysi?",
+    "textRu": "Закрепление: выберите наиболее естественный вариант B1 для правила написания рецензии «При написании обзора фильма нужно дать краткое содержание сюжета без спойлеров и взвешенно оценить сильные и слабые стороны»:",
+    "options": [
+      "Bir film incelemesi yazarken sonunu açık etmeden olay örgüsünün kısa bir özetini vermek, eserin hem güçlü hem de eksik yönlerini dengeli biçimde yorumlamak gerekir.",
+      "Bir film incelemesi yazarken sonunu hemen açık ederek tüm sahneleri tek tek anlatmak ve yalnızca sıkıcı yönlerini alkışlamak gerekir.",
+      "Bir film incelemesi yazarken yönetmenin adını gizlemek ve kurgu yerine yalnızca elektronik tabloları eleştirmek gerekir.",
+      "Bir film incelemesi yazarken sonunu açık etmeden özetlemek yasaktır ve üslup hakkında hiç yorum yapmamak gerekir."
+    ],
+    "correctIndex": 0,
+    "explanation": "«sonunu açık etmeden» (yakunini oshkor qilmasdan), «kısa bir özetini vermek» (qisqa mazmun berish) va «dengeli biçimde yorumlamak» (xolis sharhlash) taqriz yozishning oltin B1 qolipidir.",
+    "explanationRu": "Выражения «sonunu açık etmeden», «kısa bir özetini vermek» и «dengeli biçimde yorumlamak» точно передают правила написания хорошей рецензии.",
+    "explanations": [
+      "To‘g‘ri! Barcha taqriz tamoyillari va B1 atamalari mukammal birlashtirilgan.",
+      "Yakunini darhol oshkor qilish va zerikarli tomonlarni olqishlash mantiqsiz.",
+      "Rejissyor nomini yashirish va «elektronik tablolar» mavzuga zid.",
+      "Spoilersiz mazmun berish taqiqlanmagan — aksincha taqrizning asosiy qoidasidir."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "tablo",
+      "turkishMeaningUz": "rassomlik kartinasi, polotno (yağlı boya tablo); shuningdek jadval",
+      "turkishMeaningRu": "картина, живописное полотно; таблица",
+      "uzbekLookalike": "tablo",
+      "uzbekMeaning": "ko‘proq stadion yoki aeroportdagi elektron ekran (TR: ekran / gösterge panosu)",
+      "exampleTr": "Müzenin ana salonundaki yağlı boya tablo ince fırça darbeleriyle büyük beğeni topladı."
+    },
+    {
+      "turkish": "kurgu",
+      "turkishMeaningUz": "syujet tuzilishi, film montaji, badiiy to‘qima (bilim kurgu = ilmiy fantastika)",
+      "turkishMeaningRu": "сюжетная композиция, монтаж, художественный вымысел",
+      "uzbekLookalike": "qurilma / qurgu",
+      "uzbekMeaning": "texnik apparat, mexanizm (TR: cihaz / düzenek)",
+      "exampleTr": "Genç yönetmen ilk uzun metrajlı filmiyle festivalde en iyi kurgu ödülünü kazandı."
+    }
+  ],
+  "coversAuditGaps": [
+    "Arts, cinema, literature & exhibition review vocabulary (sergi, galeri, yönetmen, senaryo, başrol, kurgu, belgesel, prömiyer, üslup, akıcı, sürükleyici, özgün, düşündürücü)",
+    "Structured 100+ word B1 cultural review writing (non-spoiler özet, evaluative adjectives, balanced critique with -sa da / buna karşın, audience recommendation)",
+    "Uzbek L1 contrastive accuracy: review verb choice (beğenmek vs sevmek), concession vs cause (-sa da vs -dığı için), and arts false friends (tablo, kurgu)"
+  ],
+  "culturalNoteUz": "Turkiyada bahor va kuz oylarida «İstanbul Film Festivali», «Antalya Altın Portakal Film Festivali» hamda «İstanbul Bienali» kabi yirik madaniy tadbirlar o‘tkaziladi. Kino va teatr zallarida tomosha tugagach «Elinize sağlık / Harika bir gösterimdi» deb olqishlash, ko‘rgazma chiqishida esa «Ziyaretçi Defteri» ga samimiy taassurot yozib qoldirish chiroyli an’anadir.",
+  "culturalNoteRu": "Весной и осенью в Турции проходят крупные культурные события — Стамбульский кинофестиваль, кинофестиваль «Золотой апельсин» в Анталье и Стамбульская биеннале. В художественных галереях принято оставлять короткий отзыв в книге посетителей («Ziyaretçi Defteri»).",
+  "reviewStatus": "published"
+}

@@ -12,10 +12,10 @@
     "questionType": "multiple_choice",
     "evaluationMode": "deterministic",
     "options": [
-      "Elinize sağlık, ben mühendisim.",
+      "Elinize sağlık, ben burada yeni bir mühendisim.",
       "Çok teşekkür ederim, sağ olun, şimdi daha iyiyim.",
-      "Afiyet olsun, yarın görüşürüz.",
-      "Hoş bulduk, hesap lütfen."
+      "Afiyet olsun, yemekten sonra yarın yine görüşürüz.",
+      "Hoş bulduk, her şey çok güzeldi, hesap lütfen."
     ],
     "correctIndex": 1,
     "difficulty": "easy",
@@ -28,7 +28,7 @@
       "«Hoş bulduk» va «hesap lütfen» mehmondorchilik va restoran iboralari."
     ],
     "mistakeFeedbackByOption": {
-      "Elinize sağlık, ben mühendisim.": {
+      "Elinize sağlık, ben burada yeni bir mühendisim.": {
         "uz": "«Elinize sağlık» ovqat pishirgan kishiga aytiladi.",
         "ru": "На пожелание «Geçmiş olsun!» отвечают благодарностью «Teşekkür ederim, sağ olun!»."
       },
@@ -36,11 +36,11 @@
         "uz": "To‘g‘ri! Rahmat aytib ahvolingiz yaxshilanganini bildirish eng tabiiy javob.",
         "ru": "На пожелание «Geçmiş olsun!» отвечают благодарностью «Teşekkür ederim, sağ olun!»."
       },
-      "Afiyet olsun, yarın görüşürüz.": {
+      "Afiyet olsun, yemekten sonra yarın yine görüşürüz.": {
         "uz": "«Afiyet olsun» ovqatlanayotgan kishiga tilanadi.",
         "ru": "На пожелание «Geçmiş olsun!» отвечают благодарностью «Teşekkür ederim, sağ olun!»."
       },
-      "Hoş bulduk, hesap lütfen.": {
+      "Hoş bulduk, her şey çok güzeldi, hesap lütfen.": {
         "uz": "«Hoş bulduk» va «hesap lütfen» mehmondorchilik va restoran iboralari.",
         "ru": "На пожелание «Geçmiş olsun!» отвечают благодарностью «Teşekkür ederim, sağ olun!»."
       }
@@ -60,9 +60,9 @@
     "evaluationMode": "deterministic",
     "options": [
       "Merhaba, perşembe günkü randevumu acaba cuma öğleden sonraya aldırabilir miyim?",
-      "Merhaba, perşembe günü dişçi nerede çalışıyormuş?",
-      "Merhaba, dün randevu aldım ama yarın hava çok güzel olacak.",
-      "Merhaba, perşembe günü gelmiyorum, cuma saat ikide oradayım."
+      "Merhaba, perşembe günü dişçi hangi mahalledeki başka klinikte çalışıyormuş?",
+      "Merhaba, dün randevu aldım ama yarın akşam hava gerçekten çok güzel olacak.",
+      "Merhaba, perşembe günü kesinlikle gelmiyorum, cuma saat ikide doğrudan oradayım."
     ],
     "correctIndex": 0,
     "difficulty": "medium",
@@ -79,15 +79,15 @@
         "uz": "To‘g‘ri! «acaba» va «-(y)abilir miyim?» xushmuomalalik hamda aniqlik beradi.",
         "ru": "«acaba ... aldırabilir miyim?» — естественная вежливая просьба о переносе записи на уровне B1."
       },
-      "Merhaba, perşembe günü dişçi nerede çalışıyormuş?": {
+      "Merhaba, perşembe günü dişçi hangi mahalledeki başka klinikte çalışıyormuş?": {
         "uz": "Uchrashuvni ko‘chirish haqida hech narsa so‘ralmagan.",
         "ru": "«acaba ... aldırabilir miyim?» — естественная вежливая просьба о переносе записи на уровне B1."
       },
-      "Merhaba, dün randevu aldım ama yarın hava çok güzel olacak.": {
+      "Merhaba, dün randevu aldım ama yarın akşam hava gerçekten çok güzel olacak.": {
         "uz": "Ob-havo haqidagi gap vaziyatga aloqasiz.",
         "ru": "«acaba ... aldırabilir miyim?» — естественная вежливая просьба о переносе записи на уровне B1."
       },
-      "Merhaba, perşembe günü gelmiyorum, cuma saat ikide oradayım.": {
+      "Merhaba, perşembe günü kesinlikle gelmiyorum, cuma saat ikide doğrudan oradayım.": {
         "uz": "Buyruq ohangida, klinika jadvalini so‘ramasdan aytilgan.",
         "ru": "«acaba ... aldırabilir miyim?» — естественная вежливая просьба о переносе записи на уровне B1."
       }
@@ -106,9 +106,9 @@
     "questionType": "multiple_choice",
     "evaluationMode": "deterministic",
     "options": [
-      "Bu fikir tamamen gereksiz, zaten hiçbir şirket vergi indirimine önem vermez.",
-      "Vergiler geçen ay arttı ama benim ofisim Beşiktaş'ta.",
-      "Evet, vergi indirimi çok güzel bir şey, herkese hayırlı olsun.",
+      "Bu öneri baştan sona tamamen gereksiz ve gerçeklikten uzak; zaten piyasadaki hiçbir işletme vergi indirimini ciddiye almıyor, bu konuyu burada tartışmaya bile değmez.",
+      "Vergi oranları geçen ay biraz değişti ama benim danışmanlık ofisim Beşiktaş'ta bulunuyor ve bu hafta içi akşam saatlerinde şehir merkezinde trafik oldukça yoğun oluyor.",
+      "Evet, bence vergi indirimi kesinlikle çok harika ve faydalı bir fikir; küçük işletmelerin hepsi buna çok sevinecektir, şimdiden herkese hayırlı ve uğurlu olmasını diliyorum.",
       "Bu önerinin kısa vadede maliyetleri hafifleteceğini kabul etmekle birlikte, mesleki eğitim ve kredi erişimi desteklenmeksizin istihdamda kalıcı bir sıçrama beklenemeyeceğini düşünüyorum."
     ],
     "correctIndex": 3,
@@ -118,20 +118,20 @@
     "explanations": [
       "Haddan tashqari keskin va dalilsiz rad etish.",
       "Mavzudan mutlaqo chetga chiqqan javob.",
-      "Tahlilsiz qisqa ma’qullash, C1 darajasiga yetmaydi.",
+      "Tahlil va dalilsiz soddalashtirilgan ma’qullash, C1 diplomatik bahs darajasiga yetmaydi.",
       "To‘g‘ri! Avval ijobiy tomonni tan olish, so‘ng tizimli dalil bilan muvozanatlash."
     ],
     "mistakeFeedbackByOption": {
-      "Bu fikir tamamen gereksiz, zaten hiçbir şirket vergi indirimine önem vermez.": {
+      "Bu öneri baştan sona tamamen gereksiz ve gerçeklikten uzak; zaten piyasadaki hiçbir işletme vergi indirimini ciddiye almıyor, bu konuyu burada tartışmaya bile değmez.": {
         "uz": "Haddan tashqari keskin va dalilsiz rad etish.",
         "ru": "Конструкция «... kabul etmekle birlikte, ... -meksizin ...» сочетает дипломатичность и точный аргумент уровня C1."
       },
-      "Vergiler geçen ay arttı ama benim ofisim Beşiktaş'ta.": {
+      "Vergi oranları geçen ay biraz değişti ama benim danışmanlık ofisim Beşiktaş'ta bulunuyor ve bu hafta içi akşam saatlerinde şehir merkezinde trafik oldukça yoğun oluyor.": {
         "uz": "Mavzudan mutlaqo chetga chiqqan javob.",
         "ru": "Конструкция «... kabul etmekle birlikte, ... -meksizin ...» сочетает дипломатичность и точный аргумент уровня C1."
       },
-      "Evet, vergi indirimi çok güzel bir şey, herkese hayırlı olsun.": {
-        "uz": "Tahlilsiz qisqa ma’qullash, C1 darajasiga yetmaydi.",
+      "Evet, bence vergi indirimi kesinlikle çok harika ve faydalı bir fikir; küçük işletmelerin hepsi buna çok sevinecektir, şimdiden herkese hayırlı ve uğurlu olmasını diliyorum.": {
+        "uz": "Tahlil va dalilsiz soddalashtirilgan ma’qullash, C1 diplomatik bahs darajasiga yetmaydi.",
         "ru": "Конструкция «... kabul etmekle birlikte, ... -meksizin ...» сочетает дипломатичность и точный аргумент уровня C1."
       },
       "Bu önerinin kısa vadede maliyetleri hafifleteceğini kabul etmekle birlikte, mesleki eğitim ve kredi erişimi desteklenmeksizin istihdamda kalıcı bir sıçrama beklenemeyeceğini düşünüyorum.": {
@@ -210,10 +210,10 @@
     "questionType": "multiple_choice",
     "evaluationMode": "deterministic",
     "options": [
-      "Bursadagi mehmonxonalar bepul ekanini do‘stlaridan eshitishdi",
-      "Emel havo sharida uchishdan qo‘rqishini aytdi",
+      "Bursadagi mehmonxonalar bu dam olish kunlari bepul xizmat ko‘rsatishini do‘stlaridan eshitishdi",
+      "Emel balandlikdan cho‘chishi sababli havo sharida uchishdan mutlaqo qo‘rqishini ochiq aytdi",
       "Kapadokyada kuchli shamol tufayli havo sharlari uchmasligi mumkin va Bursaga 2 soatda yetish osonroq",
-      "Kapadokyaga barcha avtobus chiptalari tugab qolgan"
+      "Shanba kuni Kapadokyaga boradigan barcha shaharlararo avtobus chiptalari allaqachon tugab qolgan"
     ],
     "correctIndex": 2,
     "difficulty": "medium",
@@ -238,11 +238,11 @@
       "reviewStatus": "approved"
     },
     "mistakeFeedbackByOption": {
-      "Bursadagi mehmonxonalar bepul ekanini do‘stlaridan eshitishdi": {
+      "Bursadagi mehmonxonalar bu dam olish kunlari bepul xizmat ko‘rsatishini do‘stlaridan eshitishdi": {
         "uz": "Bepul mehmonxona haqida suhbatda gap yo‘q.",
         "ru": "Из-за сильного ветра в Каппадокии шары могут отменить, а до Бурсы всего 2 часа на морском автобусе."
       },
-      "Emel havo sharida uchishdan qo‘rqishini aytdi": {
+      "Emel balandlikdan cho‘chishi sababli havo sharida uchishdan mutlaqo qo‘rqishini ochiq aytdi": {
         "uz": "Aksincha, Emel «Balon turu hep hayalimdi» (doim orzuim edi) dedi.",
         "ru": "Из-за сильного ветра в Каппадокии шары могут отменить, а до Бурсы всего 2 часа на морском автобусе."
       },
@@ -250,7 +250,7 @@
         "uz": "To‘g‘ri! Ob-havo sababi va 2 soatlik qulay yo‘l qarorni belgiladi.",
         "ru": "Из-за сильного ветра в Каппадокии шары могут отменить, а до Бурсы всего 2 часа на морском автобусе."
       },
-      "Kapadokyaga barcha avtobus chiptalari tugab qolgan": {
+      "Shanba kuni Kapadokyaga boradigan barcha shaharlararo avtobus chiptalari allaqachon tugab qolgan": {
         "uz": "Chiptalar tugagani tilga olinmagan.",
         "ru": "Из-за сильного ветра в Каппадокии шары могут отменить, а до Бурсы всего 2 часа на морском автобусе."
       }
@@ -269,9 +269,9 @@
     "evaluationMode": "deterministic",
     "options": [
       "Sifatli taqriz jarayonini rag‘batlantirmasdan faqat maqolalar sonini oshirish ilmiy ishonchlilikni zaiflashtirishi mumkin",
-      "Tadqiqotchilar maqolalarni onlayn o‘qish imkoniyatidan butunlay mahrum bo‘lgan",
-      "Ilmiy jurnallar endi faqat bosma shaklda chop etilishi shart",
-      "Ochiq kirishli jurnallarda maqolalar soni so‘nggi besh yilda ikki baravar kamayib ketgan"
+      "Zamonaviy tadqiqotchilar ilmiy maqolalarni elektron shaklda onlayn o‘qish imkoniyatidan butunlay mahrum bo‘lib qolgan",
+      "Xalqaro akademik talablarga ko‘ra barcha ilmiy jurnallar bundan buyon faqat an’anaviy bosma shaklda chop etilishi shart",
+      "Ochiq kirishli ilmiy jurnallarda nashr etilayotgan maqolalar soni so‘nggi besh yilda qariyb ikki baravar kamayib ketgan"
     ],
     "correctIndex": 0,
     "difficulty": "hard",
@@ -300,15 +300,15 @@
         "uz": "To‘g‘ri! «Nitelikli hakemliği ödüllendirmeksizin... bilimsel güvenilirliği zedeleyebilir» fikrining aniq xulosasi.",
         "ru": "Гость подчеркнул, что рост количества статей без поддержки качественного рецензирования угрожает научному доверию."
       },
-      "Tadqiqotchilar maqolalarni onlayn o‘qish imkoniyatidan butunlay mahrum bo‘lgan": {
+      "Zamonaviy tadqiqotchilar ilmiy maqolalarni elektron shaklda onlayn o‘qish imkoniyatidan butunlay mahrum bo‘lib qolgan": {
         "uz": "Ochiq kirish kengaygani ta’kidlangan, mahrumlik emas.",
         "ru": "Гость подчеркнул, что рост количества статей без поддержки качественного рецензирования угрожает научному доверию."
       },
-      "Ilmiy jurnallar endi faqat bosma shaklda chop etilishi shart": {
+      "Xalqaro akademik talablarga ko‘ra barcha ilmiy jurnallar bundan buyon faqat an’anaviy bosma shaklda chop etilishi shart": {
         "uz": "Bosma nashr majburiyati haqida gap yo‘q.",
         "ru": "Гость подчеркнул, что рост количества статей без поддержки качественного рецензирования угрожает научному доверию."
       },
-      "Ochiq kirishli jurnallarda maqolalar soni so‘nggi besh yilda ikki baravar kamayib ketgan": {
+      "Ochiq kirishli ilmiy jurnallarda nashr etilayotgan maqolalar soni so‘nggi besh yilda qariyb ikki baravar kamayib ketgan": {
         "uz": "Aksincha, maqolalar soni ikki baravar oshgani («iki katına çıktı») aytildi.",
         "ru": "Гость подчеркнул, что рост количества статей без поддержки качественного рецензирования угрожает научному доверию."
       }
@@ -650,9 +650,9 @@
     "questionType": "multiple_choice",
     "evaluationMode": "deterministic",
     "options": [
-      "Yarim tunda tarqatiladigan sho‘rva haqini oldindan undirish uchun",
-      "Faqat sayyohlarning kirishini cheklash uchun",
-      "Kutubxonalarni kechasi soat 22:00 da yopish uchun",
+      "Yarim tunda talabalarga tarqatiladigan issiq sho‘rva haqini oldindan undirish uchun",
+      "Imtihon haftalarida faqat chet ellik sayyohlarning zalga kirishini cheklash uchun",
+      "Shahar hokimiyati kutubxonalarini har kechasi soat 22:00 da yopib qo‘yish uchun",
       "Imtihon davrlaridagi rekord bandlik tufayli joy yetishmovchiligining oldini olish uchun"
     ],
     "correctIndex": 3,
@@ -666,15 +666,15 @@
       "To‘g‘ri! Joy yetishmovchiligini oldini olish maqsadida."
     ],
     "mistakeFeedbackByOption": {
-      "Yarim tunda tarqatiladigan sho‘rva haqini oldindan undirish uchun": {
+      "Yarim tunda talabalarga tarqatiladigan issiq sho‘rva haqini oldindan undirish uchun": {
         "uz": "Sho‘rva bepul («ücretsiz») beriladi.",
         "ru": "В тексте указана точная причина: «Yer sıkıntısını önlemek için» (чтобы предотвратить нехватку мест)."
       },
-      "Faqat sayyohlarning kirishini cheklash uchun": {
+      "Imtihon haftalarida faqat chet ellik sayyohlarning zalga kirishini cheklash uchun": {
         "uz": "Sayyohlar haqida ma’lumot yo‘q.",
         "ru": "В тексте указана точная причина: «Yer sıkıntısını önlemek için» (чтобы предотвратить нехватку мест)."
       },
-      "Kutubxonalarni kechasi soat 22:00 da yopish uchun": {
+      "Shahar hokimiyati kutubxonalarini har kechasi soat 22:00 da yopib qo‘yish uchun": {
         "uz": "Kutubxonalar 24 soat ochiq.",
         "ru": "В тексте указана точная причина: «Yer sıkıntısını önlemek için» (чтобы предотвратить нехватку мест)."
       },
@@ -698,9 +698,9 @@
     "evaluationMode": "deterministic",
     "options": [
       "Miya vazifalarni bir paytda bajarmay tez-tez sakragani uchun har safar «o‘tish narxi» paydo bo‘lib diqqatni yemiradi va yanglishish ehtimolini oshiradi",
-      "Texnologik vositalar diqqatni jamlashga mutlaqo yordam bermaydi",
-      "Miya bir kunda faqat bitta oddiy vazifani bajarishga qodir",
-      "Ko‘p vazifa bilan shug‘ullanuvchilar o‘zlarini har doim sekin ishlayotgandek his qiladi"
+      "Zamonaviy raqamli va texnologik vositalar ish jarayonida chuqur diqqatni jamlash hamda xatolarni kamaytirishga hech qanday sharoitda mutlaqo yordam bermaydi",
+      "Inson miyasi biologik tuzilishi jihatidan butun bir ish kuni davomida faqat bitta oddiy vazifani bajarishga qodir, qolgan harakatlarni esa umuman qabul qilmaydi",
+      "Bir vaqtda ko‘p vazifa bilan shug‘ullanadigan xodimlar boshidanoq o‘zlarini har doim juda sekin va samarasiz ishlayotgandek his qilib tushkunlikka tushadi"
     ],
     "correctIndex": 0,
     "difficulty": "hard",
@@ -717,15 +717,15 @@
         "uz": "To‘g‘ri! Matndagi «sıçrama → geçiş maliyeti → odaklanma aşınması + hata payı artışı» zanjirini aniq bergan.",
         "ru": "Мозг не работает параллельно, а постоянно переключается, что порождает «цену переключения», истощает фокус и растит число ошибок."
       },
-      "Texnologik vositalar diqqatni jamlashga mutlaqo yordam bermaydi": {
+      "Zamonaviy raqamli va texnologik vositalar ish jarayonida chuqur diqqatni jamlash hamda xatolarni kamaytirishga hech qanday sharoitda mutlaqo yordam bermaydi": {
         "uz": "Texnologiya haqida umumiy inkor berilmagan.",
         "ru": "Мозг не работает параллельно, а постоянно переключается, что порождает «цену переключения», истощает фокус и растит число ошибок."
       },
-      "Miya bir kunda faqat bitta oddiy vazifani bajarishga qodir": {
+      "Inson miyasi biologik tuzilishi jihatidan butun bir ish kuni davomida faqat bitta oddiy vazifani bajarishga qodir, qolgan harakatlarni esa umuman qabul qilmaydi": {
         "uz": "Matnda kuniga faqat 1 ta vazifa cheklovi yo‘q.",
         "ru": "Мозг не работает параллельно, а постоянно переключается, что порождает «цену переключения», истощает фокус и растит число ошибок."
       },
-      "Ko‘p vazifa bilan shug‘ullanuvchilar o‘zlarini har doim sekin ishlayotgandek his qiladi": {
+      "Bir vaqtda ko‘p vazifa bilan shug‘ullanadigan xodimlar boshidanoq o‘zlarini har doim juda sekin va samarasiz ishlayotgandek his qilib tushkunlikka tushadi": {
         "uz": "Matn aksincha odamlarga «daha üretken olduğu izlenimini verse de» (samaraliroqdek tuyulsa-da) deydi.",
         "ru": "Мозг не работает параллельно, а постоянно переключается, что порождает «цену переключения», истощает фокус и растит число ошибок."
       }
@@ -789,10 +789,10 @@
     "questionType": "multiple_choice",
     "evaluationMode": "deterministic",
     "options": [
-      "İş ilanını gördüm, çok beğendim, hadi görüşürüz!",
-      "CV dosyamı attım, hemen bakıp beni ararsanız süper olur.",
+      "İnternetteki iş ilanını dün akşam gördüm, koşullarını gerçekten çok beğendim, yakında haberleşiriz, hadi görüşürüz!",
+      "CV dosyamı az önce e-postaya attım, bugün içinde hemen bakıp beni telefondan ararsanız gerçekten süper olur.",
       "Öz geçmişim ekte bilgilerinize sunulmuştur; ilginiz için teşekkür eder, olumlu dönüşünüzü beklerim.",
-      "Öz geçmişimi okumadan karar vermeyin lütfen, kolay gelsin."
+      "Gönderdiğim öz geçmişimi sonuna kadar dikkatlice okumadan sakın kesin bir karar vermeyin lütfen, şimdiden kolay gelsin."
     ],
     "correctIndex": 2,
     "difficulty": "medium",
@@ -805,11 +805,11 @@
       "Buyruq va norasmiy ohang aralashib ketgan."
     ],
     "mistakeFeedbackByOption": {
-      "İş ilanını gördüm, çok beğendim, hadi görüşürüz!": {
+      "İnternetteki iş ilanını dün akşam gördüm, koşullarını gerçekten çok beğendim, yakında haberleşiriz, hadi görüşürüz!": {
         "uz": "«hadi görüşürüz» korporativ murojaatga mutlaqo to‘g‘ri kelmaydi.",
         "ru": "«Öz geçmişim ekte bilgilerinize sunulmuştur; ilginiz için teşekkür eder, olumlu dönüşünüzü beklerim» — стандарт деловой переписки B2."
       },
-      "CV dosyamı attım, hemen bakıp beni ararsanız süper olur.": {
+      "CV dosyamı az önce e-postaya attım, bugün içinde hemen bakıp beni telefondan ararsanız gerçekten süper olur.": {
         "uz": "«attım», «süper olur» — og‘zaki norasmiy uslub.",
         "ru": "«Öz geçmişim ekte bilgilerinize sunulmuştur; ilginiz için teşekkür eder, olumlu dönüşünüzü beklerim» — стандарт деловой переписки B2."
       },
@@ -817,7 +817,7 @@
         "uz": "To‘g‘ri! Rasmiy registr, majhul nisbat va xushmuomala yakun.",
         "ru": "«Öz geçmişim ekte bilgilerinize sunulmuştur; ilginiz için teşekkür eder, olumlu dönüşünüzü beklerim» — стандарт деловой переписки B2."
       },
-      "Öz geçmişimi okumadan karar vermeyin lütfen, kolay gelsin.": {
+      "Gönderdiğim öz geçmişimi sonuna kadar dikkatlice okumadan sakın kesin bir karar vermeyin lütfen, şimdiden kolay gelsin.": {
         "uz": "Buyruq va norasmiy ohang aralashib ketgan.",
         "ru": "«Öz geçmişim ekte bilgilerinize sunulmuştur; ilginiz için teşekkür eder, olumlu dönüşünüzü beklerim» — стандарт деловой переписки B2."
       }
@@ -866,6 +866,877 @@
       "İlk tasarımda maliyetler düşük öngörülmüştü; oysaki saha verileri bakım giderlerinin de hızla arttığını gösterdi.": {
         "uz": "To‘g‘ri! Barcha uch imlo va tinish belgisi me’yori TDK ga 100% mos.",
         "ru": "«tasarımda» слитно (падеж), «oysaki» слитно (SOMBAHÇEMİ), «giderlerinin de» раздельно (союз)."
+      }
+    }
+  },
+  {
+    "id": "q_tr_place_19",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_speaking",
+    "skillDomain": "speaking",
+    "cefrLevel": "A2",
+    "isPlacement": true,
+    "text": "Do‘konda kecha olgan ko‘ylagingiz kichkina chiqdi. Uni bir o‘lcham kattarog‘iga almashtirishni xushmuomalalik bilan qanday so‘raysiz?",
+    "textRu": "Купленная вчера рубашка оказалась мала. Как вежливо попросить в магазине обменять её на размер побольше?",
+    "contextSnippet": "Satıcı: Buyurun, size nasıl yardımcı olabilirim?\nSiz: ___",
+    "questionType": "multiple_choice",
+    "evaluationMode": "deterministic",
+    "options": [
+      "Bu gömleği dün aldım ama rengini hiç sevmedim, değiştirmek istemiyorum, hemen paramı geri verin.",
+      "Affedersiniz, bu mağaza hafta içi akşam saat kaçta kapanıyor ve yarın sabah kaçta açılıyor acaba?",
+      "Bu gömlek gerçekten çok ucuzmuş, aynı bedenden iki tane daha almak istiyorum, paketler misiniz?",
+      "Merhaba, bu gömleği dün aldım ama küçük geldi. Fişim yanımda, bir beden büyüğüyle değiştirebilir miyim?"
+    ],
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "explanation": "«küçük geldi», «fişim yanımda» va «bir beden büyüğüyle değiştirebilir miyim?» — A2 darajasidagi kundalik xarid vaziyati uchun eng tabiiy va madaniy murojaat.",
+    "explanationRu": "Фразы «küçük geldi», «fişim yanımda» и «bir beden büyüğüyle değiştirebilir miyim?» — естественная вежливая просьба об обмене на уровне A2.",
+    "explanations": [
+      "Haddan tashqari qo‘pol ohangda va o‘lcham almashtirish emas, pulni qaytarish talab qilingan.",
+      "Bu gap do‘konning yopilish vaqtini so‘raydi, kiyim almashtirishga aloqasi yo‘q.",
+      "Almashtirish o‘rniga yana ikkita qo‘shimcha ko‘ylak sotib olish so‘ralgan.",
+      "To‘g‘ri! Sababni aytib, chek borligini bildirib, kattaroq o‘lchamga almashtirishni madaniy so‘ragan."
+    ],
+    "mistakeFeedbackByOption": {
+      "Bu gömleği dün aldım ama rengini hiç sevmedim, değiştirmek istemiyorum, hemen paramı geri verin.": {
+        "uz": "Haddan tashqari qo‘pol ohangda va o‘lcham almashtirish emas, pulni qaytarish talab qilingan.",
+        "ru": "Фразы «küçük geldi», «fişim yanımda» и «bir beden büyüğüyle değiştirebilir miyim?» — естественная вежливая просьба об обмене на уровне A2."
+      },
+      "Affedersiniz, bu mağaza hafta içi akşam saat kaçta kapanıyor ve yarın sabah kaçta açılıyor acaba?": {
+        "uz": "Bu gap do‘konning yopilish vaqtini so‘raydi, kiyim almashtirishga aloqasi yo‘q.",
+        "ru": "Фразы «küçük geldi», «fişim yanımda» и «bir beden büyüğüyle değiştirebilir miyim?» — естественная вежливая просьба об обмене на уровне A2."
+      },
+      "Bu gömlek gerçekten çok ucuzmuş, aynı bedenden iki tane daha almak istiyorum, paketler misiniz?": {
+        "uz": "Almashtirish o‘rniga yana ikkita qo‘shimcha ko‘ylak sotib olish so‘ralgan.",
+        "ru": "Фразы «küçük geldi», «fişim yanımda» и «bir beden büyüğüyle değiştirebilir miyim?» — естественная вежливая просьба об обмене на уровне A2."
+      },
+      "Merhaba, bu gömleği dün aldım ama küçük geldi. Fişim yanımda, bir beden büyüğüyle değiştirebilir miyim?": {
+        "uz": "To‘g‘ri! Sababni aytib, chek borligini bildirib, kattaroq o‘lchamga almashtirishni madaniy so‘ragan.",
+        "ru": "Фразы «küçük geldi», «fişim yanımda» и «bir beden büyüğüyle değiştirebilir miyim?» — естественная вежливая просьба об обмене на уровне A2."
+      }
+    }
+  },
+  {
+    "id": "q_tr_place_20",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_speaking",
+    "skillDomain": "speaking",
+    "cefrLevel": "B2",
+    "isPlacement": true,
+    "text": "Loyiha menejeri mijoz juma kunigacha qo‘shimcha vazifa ham kutayotganini aytdi. Sifatni pasaytirmasdan bosqichli va amaliy yechim taklif etuvchi B2 javobini tanlang:",
+    "textRu": "Руководитель проекта говорит, что клиент хочет получить дополнительную задачу к пятнице. Выберите профессиональный ответ уровня B2 с поэтапным решением:",
+    "contextSnippet": "Proje Yöneticisi: Müşteri raporun yanı sıra yeni grafik arayüzünü de cuma gününe kadar görmek istiyor. Ekip yetiştirebilir mi?\nSiz: ___",
+    "questionType": "multiple_choice",
+    "evaluationMode": "deterministic",
+    "options": [
+      "İkisini birden cumaya yetiştirmek kaliteyi düşürebilir; isterseniz raporu cuma teslim edelim, arayüzün ilk taslağını ise salı sabahı sunalım.",
+      "Müşteri geçen ay da buna benzer kapsamlı bir rapor istemişti; üstelik ekip içindeki donanım sorunları hâlâ tam olarak giderilemedi.",
+      "Böyle son dakika istekleri ekibe karşı hiç adil değil; bu koşullar altında ne raporu ne de arayüzü zamanında hazırlayamayız.",
+      "Tabii, hiç sorun yok; kalite kontrollerini atlayıp tüm ekibi bu gece sabaha kadar ofiste tutarak ikisini de cumaya bitiririz."
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "explanation": "B2 kasbiy muloqotida muammoni yumshoq asoslash («kaliteyi düşürebilir») va darhol muqobil jadval taklif qilish («isterseniz ... teslim edelim, ... ise ... sunalım») eng samarali yondashuvdir.",
+    "explanationRu": "В деловом общении уровня B2 мягкое обозначение риска («kaliteyi düşürebilir») сочетается с конструктивным поэтапным планом.",
+    "explanations": [
+      "To‘g‘ri! Sifat xavfini xushmuomalalik bilan tushuntirib, aniq ikki bosqichli muddat taklif qilingan.",
+      "Mavzudan chetga chiqilgan va asosiy savolga javob berilmagan.",
+      "Keskin rad etish va muqobil yechimsiz norozilik kasbiy etika darajasiga mos emas.",
+      "Sifat va jamoa imkoniyatini hisobga olmasdan amalga oshmaydigan va’da berilgan."
+    ],
+    "mistakeFeedbackByOption": {
+      "İkisini birden cumaya yetiştirmek kaliteyi düşürebilir; isterseniz raporu cuma teslim edelim, arayüzün ilk taslağını ise salı sabahı sunalım.": {
+        "uz": "To‘g‘ri! Sifat xavfini xushmuomalalik bilan tushuntirib, aniq ikki bosqichli muddat taklif qilingan.",
+        "ru": "В деловом общении уровня B2 мягкое обозначение риска («kaliteyi düşürebilir») сочетается с конструктивным поэтапным планом."
+      },
+      "Müşteri geçen ay da buna benzer kapsamlı bir rapor istemişti; üstelik ekip içindeki donanım sorunları hâlâ tam olarak giderilemedi.": {
+        "uz": "Mavzudan chetga chiqilgan va asosiy savolga javob berilmagan.",
+        "ru": "В деловом общении уровня B2 мягкое обозначение риска («kaliteyi düşürebilir») сочетается с конструктивным поэтапным планом."
+      },
+      "Böyle son dakika istekleri ekibe karşı hiç adil değil; bu koşullar altında ne raporu ne de arayüzü zamanında hazırlayamayız.": {
+        "uz": "Keskin rad etish va muqobil yechimsiz norozilik kasbiy etika darajasiga mos emas.",
+        "ru": "В деловом общении уровня B2 мягкое обозначение риска («kaliteyi düşürebilir») сочетается с конструктивным поэтапным планом."
+      },
+      "Tabii, hiç sorun yok; kalite kontrollerini atlayıp tüm ekibi bu gece sabaha kadar ofiste tutarak ikisini de cumaya bitiririz.": {
+        "uz": "Sifat va jamoa imkoniyatini hisobga olmasdan amalga oshmaydigan va’da berilgan.",
+        "ru": "В деловом общении уровня B2 мягкое обозначение риска («kaliteyi düşürebilir») сочетается с конструктивным поэтапным планом."
+      }
+    }
+  },
+  {
+    "id": "q_tr_place_21",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_speaking",
+    "skillDomain": "speaking",
+    "cefrLevel": "C2",
+    "isPlacement": true,
+    "text": "Kengash raisining kinoyali-diplomatik e’tirozini («doğrusu hayli cesur; kâğıt üzerinde ... Ne var ki ...») to‘g‘ri ilg‘ab, yuksak registrni saqlagan holda C2 darajasida javob bering:",
+    "textRu": "Выберите ответ уровня C2, который тонко улавливает дипломатическую иронию председателя («doğrusu hayli cesur; kâğıt üzerinde...») и сохраняет высокий деловой регистр:",
+    "contextSnippet": "Kurul Başkanı: Raporunuzun üç yıl içinde maliyeti sıfırlayacağı yönündeki öngörüsü doğrusu hayli cesur; kâğıt üzerinde her kalem kusursuz örtüşüyor. Ne var ki saha verileri pek o kadar iyimser konuşmuyor.\nSiz: ___",
+    "questionType": "multiple_choice",
+    "evaluationMode": "deterministic",
+    "options": [
+      "Saha verilerinin bağlamından koparılarak yorumlandığını düşünüyorum; bunca emekle hazırlanan varsayımlarımızın bu denli küçümsenmesini doğrusu haksız buluyorum.",
+      "Maliyetlerin üç yılda sıfırlanması anlaşılan gerçekçi bulunmuyor; bu durumda vakit kaybetmeden tüm projeyi şimdiden rafa kaldırıp bütçeyi başka alana aktaralım.",
+      "Haklısınız, iyimser senaryomuzun saha gerçekleriyle sınanmaya muhtaç olduğu açık; dilerseniz risk payını yansıtan daha temkinli bir ara projeksiyonla revizyonu pazartesiye kadar sunayım.",
+      "Çok teşekkür ederim, raporumuzdaki mali kalemleri kusursuz ve cesur bulmanıza gerçekten memnun oldum; kurulun onayıyla yarın doğrudan uygulama aşamasına geçelim."
+    ],
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "Raisning «hayli cesur» va «kâğıt üzerinde kusursuz» iboralari aslida nozik shubha va kinoyani bildiradi. C2 nutqida bu ishorani ilg‘ab, zaif tomonni xotirjam tan olish («saha gerçekleriyle sınanmaya muhtaç») va bosiq diplomatik yechim («dilerseniz ... daha temkinli bir ara projeksiyonla») taklif qilish zarur.",
+    "explanationRu": "Реплика председателя содержит тонкую дипломатическую иронию; ответ уровня C2 спокойно признаёт уязвимость оптимистичного прогноза и предлагает взвешенную ревизию.",
+    "explanations": [
+      "Hissiy va mudofaa ohangida aytilgan, rasmiy-diplomatik registr buzilgan.",
+      "Muvozanatli tuzatish taklif qilish o‘rniga loyihadan birdan voz kechilgan.",
+      "To‘g‘ri! Kinoyali tanqidni nozik anglab, bosiq e’tirof va aniq risk hisobli reviziya taklif etilgan.",
+      "«Kâğıt üzerinde kusursuz» iborasidagi kinoyani ilg‘amay, uni to‘g‘ridan-to‘g‘ri maqtov deb qabul qilgan."
+    ],
+    "mistakeFeedbackByOption": {
+      "Saha verilerinin bağlamından koparılarak yorumlandığını düşünüyorum; bunca emekle hazırlanan varsayımlarımızın bu denli küçümsenmesini doğrusu haksız buluyorum.": {
+        "uz": "Hissiy va mudofaa ohangida aytilgan, rasmiy-diplomatik registr buzilgan.",
+        "ru": "Реплика председателя содержит тонкую дипломатическую иронию; ответ уровня C2 спокойно признаёт уязвимость оптимистичного прогноза и предлагает взвешенную ревизию."
+      },
+      "Maliyetlerin üç yılda sıfırlanması anlaşılan gerçekçi bulunmuyor; bu durumda vakit kaybetmeden tüm projeyi şimdiden rafa kaldırıp bütçeyi başka alana aktaralım.": {
+        "uz": "Muvozanatli tuzatish taklif qilish o‘rniga loyihadan birdan voz kechilgan.",
+        "ru": "Реплика председателя содержит тонкую дипломатическую иронию; ответ уровня C2 спокойно признаёт уязвимость оптимистичного прогноза и предлагает взвешенную ревизию."
+      },
+      "Haklısınız, iyimser senaryomuzun saha gerçekleriyle sınanmaya muhtaç olduğu açık; dilerseniz risk payını yansıtan daha temkinli bir ara projeksiyonla revizyonu pazartesiye kadar sunayım.": {
+        "uz": "To‘g‘ri! Kinoyali tanqidni nozik anglab, bosiq e’tirof va aniq risk hisobli reviziya taklif etilgan.",
+        "ru": "Реплика председателя содержит тонкую дипломатическую иронию; ответ уровня C2 спокойно признаёт уязвимость оптимистичного прогноза и предлагает взвешенную ревизию."
+      },
+      "Çok teşekkür ederim, raporumuzdaki mali kalemleri kusursuz ve cesur bulmanıza gerçekten memnun oldum; kurulun onayıyla yarın doğrudan uygulama aşamasına geçelim.": {
+        "uz": "«Kâğıt üzerinde kusursuz» iborasidagi kinoyani ilg‘amay, uni to‘g‘ridan-to‘g‘ri maqtov deb qabul qilgan.",
+        "ru": "Реплика председателя содержит тонкую дипломатическую иронию; ответ уровня C2 спокойно признаёт уязвимость оптимистичного прогноза и предлагает взвешенную ревизию."
+      }
+    }
+  },
+  {
+    "id": "q_tr_place_22",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_listening",
+    "skillDomain": "listening",
+    "cefrLevel": "A2",
+    "isPlacement": true,
+    "text": "Audiosuhbatga ko‘ra Zeynep nima uchun tovuq olmadi va qanday taomlar buyurtma qildi?",
+    "textRu": "Почему Зейнеп отказалась от курицы и что именно заказала в аудиодиалоге?",
+    "questionType": "multiple_choice",
+    "evaluationMode": "deterministic",
+    "options": [
+      "Duxovkada pishgan tovuq tugab qolgani uchun faqat bir stakan sovuq ayron va yangi non buyurtma qildi",
+      "Go‘sht yemagani uchun yasmiq sho‘rva, zaytun yog‘li ko‘k loviya hamda sovuq ayron buyurtma qildi",
+      "Ishga juda shoshilayotgani uchun faqat yengil sabzavotli salat va bir piyola issiq choy buyurtma qildi",
+      "Yasmiq sho‘rva go‘sht bulyonida pishgani uchun faqat duxovkadagi tovuq va limonli suv tanladi"
+    ],
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "explanation": "Zeynep «ben et yemiyorum» (go‘sht yemayman) dedi va sabzavotli yasmiq sho‘rva («mercimek çorbası»), zaytun yog‘li ko‘k loviya («zeytinyağlı taze fasulye») hamda sovuq ayron («soğuk bir ayran») buyurtma qildi.",
+    "explanationRu": "Зейнеп сказала, что не ест мясо («ben et yemiyorum»), и заказала чечевичный суп, зелёную фасоль в оливковом масле и холодный айран.",
+    "explanations": [
+      "Ofitsiant tovuq tugaganini emas, aksincha yangi ekanini aytdi.",
+      "To‘g‘ri! Go‘sht yemagani sababli sho‘rva, ko‘k loviya va ayron tanladi.",
+      "Salat va choy suhbatda umuman tilga olinmagan.",
+      "Ofitsiant sho‘rva butunlay sabzavot bulyonida («tamamen sebze suyuyla») pishishini ta’kidladi."
+    ],
+    "media": {
+      "id": "audio_tr_place_04",
+      "kind": "audio",
+      "language": "tr",
+      "title": "Diagnostika · Dinleme",
+      "titleUz": "Diagnostika · Dinleme",
+      "titleRu": "Диагностика · Аудирование",
+      "source": "/lesson-media/turkish/audio_tr_place_04.mp3",
+      "transcript": "Garson: Hoş geldiniz efendim, ne arzu edersiniz? Bugün mercimek çorbası ve fırında tavuk çok taze.\nZeynep: Teşekkürler, ben et yemiyorum. Bir kâse mercimek çorbası ile zeytinyağlı taze fasulye alabilir miyim?\nGarson: Tabii efendim, çorbamız tamamen sebze suyuyla pişiyor. Yanında içecek ister misiniz?\nZeynep: Evet, soğuk bir ayran ve biraz limon lütfen.",
+      "durationSeconds": 29.25,
+      "reviewStatus": "approved"
+    },
+    "mistakeFeedbackByOption": {
+      "Duxovkada pishgan tovuq tugab qolgani uchun faqat bir stakan sovuq ayron va yangi non buyurtma qildi": {
+        "uz": "Ofitsiant tovuq tugaganini emas, aksincha yangi ekanini aytdi.",
+        "ru": "Зейнеп сказала, что не ест мясо («ben et yemiyorum»), и заказала чечевичный суп, зелёную фасоль в оливковом масле и холодный айран."
+      },
+      "Go‘sht yemagani uchun yasmiq sho‘rva, zaytun yog‘li ko‘k loviya hamda sovuq ayron buyurtma qildi": {
+        "uz": "To‘g‘ri! Go‘sht yemagani sababli sho‘rva, ko‘k loviya va ayron tanladi.",
+        "ru": "Зейнеп сказала, что не ест мясо («ben et yemiyorum»), и заказала чечевичный суп, зелёную фасоль в оливковом масле и холодный айран."
+      },
+      "Ishga juda shoshilayotgani uchun faqat yengil sabzavotli salat va bir piyola issiq choy buyurtma qildi": {
+        "uz": "Salat va choy suhbatda umuman tilga olinmagan.",
+        "ru": "Зейнеп сказала, что не ест мясо («ben et yemiyorum»), и заказала чечевичный суп, зелёную фасоль в оливковом масле и холодный айран."
+      },
+      "Yasmiq sho‘rva go‘sht bulyonida pishgani uchun faqat duxovkadagi tovuq va limonli suv tanladi": {
+        "uz": "Ofitsiant sho‘rva butunlay sabzavot bulyonida («tamamen sebze suyuyla») pishishini ta’kidladi.",
+        "ru": "Зейнеп сказала, что не ест мясо («ben et yemiyorum»), и заказала чечевичный суп, зелёную фасоль в оливковом масле и холодный айран."
+      }
+    }
+  },
+  {
+    "id": "q_tr_place_23",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_listening",
+    "skillDomain": "listening",
+    "cefrLevel": "B2",
+    "isPlacement": true,
+    "text": "Uch mutaxassis suhbatiga ko‘ra velosiped ijarasidagi pasayishni bartaraf etish uchun qaysi ustuvor chora ma’qullandi?",
+    "textRu": "Какая приоритетная мера была одобрена в обсуждении трёх специалистов для преодоления спада велопроката?",
+    "questionType": "multiple_choice",
+    "evaluationMode": "deterministic",
+    "options": [
+      "Sakkizta bekatni metro almashish nuqtalariga ko‘chirish, yoritishni kuchaytirish va ilovadagi to‘lov xatosini tuzatish",
+      "Qish mavsumida barcha bekatlarni vaqtincha yopib, mavjud velosipedlarni omborda saqlash va bahorda qayta ochish",
+      "Mobil ilovadan butunlay voz kechib, barcha bekatlarda faqat naqd pul yoki qog‘oz chipta bilan to‘lov joriy etish",
+      "Talabalar uchun ijara tarifini ikki baravar oshirib, yig‘ilgan mablag‘ hisobidan yangi budjet va velosiped parki shakllantirish"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "explanation": "Burak yangi velosiped olish o‘rniga 8 ta bekatni metro chiqishlariga ko‘chirish va yoritishni kuchaytirishni taklif qildi, Selin esa bunga qo‘shilib dasturchilar to‘lov oynasidagi xatoni shu oy ichida tuzatishini qo‘shdi.",
+    "explanationRu": "Вместо закупки новых велосипедов решили перенести восемь станций к узлам метро, усилить освещение и исправить ошибку оплаты в приложении.",
+    "explanations": [
+      "To‘g‘ri! Burak va Selin aynan shu uch amaliy qadam bo‘yicha kelishib oldi.",
+      "Bekatlarni qishda yopish haqida hech qanday taklif bildirilmagan.",
+      "Ilovadan voz kechish emas, aksincha undagi to‘lov xatosini tuzatish rejalashtirildi.",
+      "Tarifni oshirish suhbatda muhokama qilinmadi."
+    ],
+    "media": {
+      "id": "audio_tr_place_05",
+      "kind": "audio",
+      "language": "tr",
+      "title": "Diagnostika · Dinleme",
+      "titleUz": "Diagnostika · Dinleme",
+      "titleRu": "Диагностика · Аудирование",
+      "source": "/lesson-media/turkish/audio_tr_place_05.mp3",
+      "transcript": "Selin: Arkadaşlar, belediyenin paylaşımlı bisiklet istasyonlarında son üç ayda kullanım yüzde otuz beş gerilemiş. Sizce bunun temel nedeni yalnızca kış yağışları mı?\nBurak: Yağmur elbette etkili ama saha raporlarına bakılırsa istasyonların yarıya yakını ana metro çıkışlarından uzak kalıyor; üstelik akşam saatlerinde aydınlatma yetersiz.\nDeniz: Buna bir de mobil uygulamada kart tanımlama adımının sık sık hata vermesini ekleyelim. Özellikle üniversite öğrencileri ilk denemede vazgeçiyor.\nBurak: Yeni bisiklet satın almak yerine öncelikle sekiz istasyonu metro aktarma noktalarına taşıyıp ışıklandırmayı güçlendirmeliyiz.\nSelin: Katılıyorum; eş zamanlı olarak yazılım ekibinden ödeme ekranındaki hatayı bu ay bitmeden gidermesini isteyelim.",
+      "durationSeconds": 50.48,
+      "reviewStatus": "approved"
+    },
+    "mistakeFeedbackByOption": {
+      "Sakkizta bekatni metro almashish nuqtalariga ko‘chirish, yoritishni kuchaytirish va ilovadagi to‘lov xatosini tuzatish": {
+        "uz": "To‘g‘ri! Burak va Selin aynan shu uch amaliy qadam bo‘yicha kelishib oldi.",
+        "ru": "Вместо закупки новых велосипедов решили перенести восемь станций к узлам метро, усилить освещение и исправить ошибку оплаты в приложении."
+      },
+      "Qish mavsumida barcha bekatlarni vaqtincha yopib, mavjud velosipedlarni omborda saqlash va bahorda qayta ochish": {
+        "uz": "Bekatlarni qishda yopish haqida hech qanday taklif bildirilmagan.",
+        "ru": "Вместо закупки новых велосипедов решили перенести восемь станций к узлам метро, усилить освещение и исправить ошибку оплаты в приложении."
+      },
+      "Mobil ilovadan butunlay voz kechib, barcha bekatlarda faqat naqd pul yoki qog‘oz chipta bilan to‘lov joriy etish": {
+        "uz": "Ilovadan voz kechish emas, aksincha undagi to‘lov xatosini tuzatish rejalashtirildi.",
+        "ru": "Вместо закупки новых велосипедов решили перенести восемь станций к узлам метро, усилить освещение и исправить ошибку оплаты в приложении."
+      },
+      "Talabalar uchun ijara tarifini ikki baravar oshirib, yig‘ilgan mablag‘ hisobidan yangi budjet va velosiped parki shakllantirish": {
+        "uz": "Tarifni oshirish suhbatda muhokama qilinmadi.",
+        "ru": "Вместо закупки новых велосипедов решили перенести восемь станций к узлам метро, усилить освещение и исправить ошибку оплаты в приложении."
+      }
+    }
+  },
+  {
+    "id": "q_tr_place_24",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_listening",
+    "skillDomain": "listening",
+    "cefrLevel": "C2",
+    "isPlacement": true,
+    "text": "Prof. Hakanning «ne mutlu bize ki üç yüz yıllık hanlar artık dün teslim edilmiş bir alışveriş merkezi gibi ışıldıyor» degan mulohazasi hamda suhbat yakuniga ko‘ra ikki olim qaysi nuqtada yakdil bo‘ldi?",
+    "textRu": "Учитывая реплику профессора Хакана («как будто сданный вчера торговый центр») и итог беседы, в чём сошлись оба исследователя?",
+    "questionType": "multiple_choice",
+    "evaluationMode": "deterministic",
+    "options": [
+      "Tarixiy inshootlarni faqat sayyohlar kiradigan yopiq vitrinaga aylantirish mahalla xotirasini asrash va daromad oshirishning yagona chorasi deb topildi",
+      "Prof. Hakan zamon izlarini o‘chiruvchi «yaltiratish»ni kinoya qildi; ikki olim binoni konstruktiv mustahkamlab, tarixiy qatlam va mahalla hayotini saqlashda yakdil bo‘ldi",
+      "Prof. Hakan uch yuz yillik karvonsaroylarning savdo markazidek yaltirab qolganini samimiy maqtadi va eski binolarni zamonaviy uslubda qayta qurishni yoqladi",
+      "Ikki olim ham tarixiy binolarga har qanday texnik aralashuvni taqiqlab, ularning tabiiy ravishda buzilishiga yo‘l qo‘yish lozimligini ta’kidladi"
+    ],
+    "correctIndex": 1,
+    "difficulty": "hard",
+    "explanation": "Prof. Hakan «ne mutlu bize ki ...» orqali keskin kinoya («iğneleme») ishlatib, tarixiy izlar o‘chirilayotganini tanqid qildi; suhbat yakunida esa ikki olim konstruktiv mustahkamlash bilan tarixiy xotira hamda jonli mahalla aloqasini birga saqlashda hamfikr bo‘ldi.",
+    "explanationRu": "Профессор Хакан с иронией раскритиковал стирание следов времени; в итоге оба учёных сошлись на необходимости сочетать конструктивное укрепление с сохранением исторических слоёв и живой связи с кварталом.",
+    "explanations": [
+      "Prof. Hakan aynan binoni faqat turistik vitrinaga qamashga qarshi chiqdi.",
+      "To‘g‘ri! Ham kinoya ma’nosi, ham ikki olimning yakuniy kelishuvi aniq ifodalangan.",
+      "Kinoyali gapni to‘g‘ridan-to‘g‘ri maqtov deb talqin qilgan — aslida Hakan bu holatni tanqid qildi.",
+      "Doç. Defne ham, Prof. Hakan ham tayanch tizimini mustahkamlash zarurligini aniq e’tirof etdi."
+    ],
+    "media": {
+      "id": "audio_tr_place_06",
+      "kind": "audio",
+      "language": "tr",
+      "title": "Diagnostika · Dinleme",
+      "titleUz": "Diagnostika · Dinleme",
+      "titleRu": "Диагностика · Аудирование",
+      "source": "/lesson-media/turkish/audio_tr_place_06.mp3",
+      "transcript": "Sunucu: Kültür Eleştirisi programında bugün tarihî kent dokusunun yeniden işlevlendirilmesini konuşuyoruz. Prof. Dr. Hakan Bey, son yıllardaki restorasyon projelerini nasıl okuyorsunuz?\nProf. Hakan: Doğrusu hayranlık verici bir titizlikle yüzyıllık taşların üzerindeki bütün zaman izlerini kazımayı başardık; ne mutlu bize ki üç yüz yıllık hanlar artık dün teslim edilmiş bir alışveriş merkezi gibi ışıldıyor!\nDoç. Defne: Hakan Hoca'nın iğnelemesine katılmakla birlikte şunu da teslim etmeliyiz: Taşıyıcı sistemi çökmek üzere olan yapıları müdahalesiz bırakmak koruma değil, terk etmektir.\nProf. Hakan: Kuşkusuz; itirazım yapısal sağlamlaştırmaya değil, yapının toplumsal belleğini ve mahalleyle kurduğu organik ilişkiyi silip onu salt turistik bir vitrine hapsetmeye.\nDoç. Defne: İşte tam burada uzlaşıyoruz: Gerçek koruma, ne yapıyı çürümeye terk etmek ne de onu steril bir sahne dekoruna dönüştürmektir; zamanın katmanlarını okunur kılarak bugünün yaşamına katmaktır.",
+      "durationSeconds": 61.568,
+      "reviewStatus": "approved"
+    },
+    "mistakeFeedbackByOption": {
+      "Tarixiy inshootlarni faqat sayyohlar kiradigan yopiq vitrinaga aylantirish mahalla xotirasini asrash va daromad oshirishning yagona chorasi deb topildi": {
+        "uz": "Prof. Hakan aynan binoni faqat turistik vitrinaga qamashga qarshi chiqdi.",
+        "ru": "Профессор Хакан с иронией раскритиковал стирание следов времени; в итоге оба учёных сошлись на необходимости сочетать конструктивное укрепление с сохранением исторических слоёв и живой связи с кварталом."
+      },
+      "Prof. Hakan zamon izlarini o‘chiruvchi «yaltiratish»ni kinoya qildi; ikki olim binoni konstruktiv mustahkamlab, tarixiy qatlam va mahalla hayotini saqlashda yakdil bo‘ldi": {
+        "uz": "To‘g‘ri! Ham kinoya ma’nosi, ham ikki olimning yakuniy kelishuvi aniq ifodalangan.",
+        "ru": "Профессор Хакан с иронией раскритиковал стирание следов времени; в итоге оба учёных сошлись на необходимости сочетать конструктивное укрепление с сохранением исторических слоёв и живой связи с кварталом."
+      },
+      "Prof. Hakan uch yuz yillik karvonsaroylarning savdo markazidek yaltirab qolganini samimiy maqtadi va eski binolarni zamonaviy uslubda qayta qurishni yoqladi": {
+        "uz": "Kinoyali gapni to‘g‘ridan-to‘g‘ri maqtov deb talqin qilgan — aslida Hakan bu holatni tanqid qildi.",
+        "ru": "Профессор Хакан с иронией раскритиковал стирание следов времени; в итоге оба учёных сошлись на необходимости сочетать конструктивное укрепление с сохранением исторических слоёв и живой связи с кварталом."
+      },
+      "Ikki olim ham tarixiy binolarga har qanday texnik aralashuvni taqiqlab, ularning tabiiy ravishda buzilishiga yo‘l qo‘yish lozimligini ta’kidladi": {
+        "uz": "Doç. Defne ham, Prof. Hakan ham tayanch tizimini mustahkamlash zarurligini aniq e’tirof etdi.",
+        "ru": "Профессор Хакан с иронией раскритиковал стирание следов времени; в итоге оба учёных сошлись на необходимости сочетать конструктивное укрепление с сохранением исторических слоёв и живой связи с кварталом."
+      }
+    }
+  },
+  {
+    "id": "q_tr_place_25",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_vocab",
+    "skillDomain": "vocab",
+    "cefrLevel": "A1",
+    "isPlacement": true,
+    "text": "«Stol ustida bir stakan issiq choy va yangi non bor» ma’nosiga eng to‘g‘ri keladigan A1 turkcha gapni tanlang:",
+    "textRu": "Выберите турецкое предложение уровня A1, точно соответствующее фразе «На столе есть стакан горячего чая и свежий хлеб»:",
+    "questionType": "multiple_choice",
+    "evaluationMode": "deterministic",
+    "options": [
+      "Masada bir bardak soğuk çay ve bayat ekmek var.",
+      "Masada bir bardak sıcak çay ve taze ekmek var.",
+      "Sandalyede bir bardak sıcak çay ve taze ekmek var.",
+      "Masada bir tabak sıcak çay ve taze ekmek var."
+    ],
+    "correctIndex": 1,
+    "difficulty": "easy",
+    "explanation": "Turkchada: stol = «masa», stakan = «bardak», issiq = «sıcak», yangi (qotmagan non uchun) = «taze», non = «ekmek».",
+    "explanationRu": "По-турецки: стол — «masa», стакан — «bardak», горячий — «sıcak», свежий — «taze», хлеб — «ekmek».",
+    "explanations": [
+      "«soğuk» (sovuq) va «bayat» (qotgan/eski) berilgan ma’noga zid.",
+      "To‘g‘ri! «Masada bir bardak sıcak çay ve taze ekmek var.» barcha A1 so‘zlarni aniq bergan.",
+      "«sandalye» — stul, stol emas.",
+      "«tabak» — tarelka/likopcha, stakan emas."
+    ],
+    "mistakeFeedbackByOption": {
+      "Masada bir bardak soğuk çay ve bayat ekmek var.": {
+        "uz": "«soğuk» (sovuq) va «bayat» (qotgan/eski) berilgan ma’noga zid.",
+        "ru": "По-турецки: стол — «masa», стакан — «bardak», горячий — «sıcak», свежий — «taze», хлеб — «ekmek»."
+      },
+      "Masada bir bardak sıcak çay ve taze ekmek var.": {
+        "uz": "To‘g‘ri! «Masada bir bardak sıcak çay ve taze ekmek var.» barcha A1 so‘zlarni aniq bergan.",
+        "ru": "По-турецки: стол — «masa», стакан — «bardak», горячий — «sıcak», свежий — «taze», хлеб — «ekmek»."
+      },
+      "Sandalyede bir bardak sıcak çay ve taze ekmek var.": {
+        "uz": "«sandalye» — stul, stol emas.",
+        "ru": "По-турецки: стол — «masa», стакан — «bardak», горячий — «sıcak», свежий — «taze», хлеб — «ekmek»."
+      },
+      "Masada bir tabak sıcak çay ve taze ekmek var.": {
+        "uz": "«tabak» — tarelka/likopcha, stakan emas.",
+        "ru": "По-турецки: стол — «masa», стакан — «bardak», горячий — «sıcak», свежий — «taze», хлеб — «ekmek»."
+      }
+    }
+  },
+  {
+    "id": "q_tr_place_26",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_vocab",
+    "skillDomain": "vocab",
+    "cefrLevel": "B1",
+    "isPlacement": true,
+    "text": "«Kuchli qor sababli chorshanbadagi uchrashuvni kelasi haftaga ___ (keyinga qoldirdik / ko‘chirdik), ammo uni butunlay bekor qilmadik.» Bo‘shliqqa qaysi B1 fe’li eng aniq mos keladi?",
+    "textRu": "Какой глагол уровня B1 точнее всего означает «отложить / перенести встречу на следующую неделю» (не отменяя её)?",
+    "questionType": "multiple_choice",
+    "evaluationMode": "deterministic",
+    "options": [
+      "iptal ettik",
+      "geciktik",
+      "erteledik",
+      "vazgeçtik"
+    ],
+    "correctIndex": 2,
+    "difficulty": "medium",
+    "explanation": "«ertelemek» — rejalashtirilgan ishni keyingi sanaga qoldirmoq / ko‘chirmoq; «iptal etmek» esa butunlay bekor qilmoq, «gecikmek» esa o‘zi kechikib qolmoq ma’nosini beradi.",
+    "explanationRu": "«ertelemek» означает «отложить / перенести на более поздний срок», тогда как «iptal etmek» — «отменить полностью», а «gecikmek» — «опоздать».",
+    "explanations": [
+      "«iptal etmek» butunlay bekor qilishni bildiradi, gapning ikkinchi qismiga zid.",
+      "«gecikmek» o‘timsiz fe’l bo‘lib, «kechikib qoldik» ma’nosini bildiradi.",
+      "To‘g‘ri! «toplantıyı gelecek haftaya erteledik» — B1 darajasidagi aniq kollokatsiya.",
+      "«vazgeçmek» — voz kechmoq, chiqish kelishigi (-den) bilan boshqariladi."
+    ],
+    "mistakeFeedbackByOption": {
+      "iptal ettik": {
+        "uz": "«iptal etmek» butunlay bekor qilishni bildiradi, gapning ikkinchi qismiga zid.",
+        "ru": "«ertelemek» означает «отложить / перенести на более поздний срок», тогда как «iptal etmek» — «отменить полностью», а «gecikmek» — «опоздать»."
+      },
+      "geciktik": {
+        "uz": "«gecikmek» o‘timsiz fe’l bo‘lib, «kechikib qoldik» ma’nosini bildiradi.",
+        "ru": "«ertelemek» означает «отложить / перенести на более поздний срок», тогда как «iptal etmek» — «отменить полностью», а «gecikmek» — «опоздать»."
+      },
+      "erteledik": {
+        "uz": "To‘g‘ri! «toplantıyı gelecek haftaya erteledik» — B1 darajasidagi aniq kollokatsiya.",
+        "ru": "«ertelemek» означает «отложить / перенести на более поздний срок», тогда как «iptal etmek» — «отменить полностью», а «gecikmek» — «опоздать»."
+      },
+      "vazgeçtik": {
+        "uz": "«vazgeçmek» — voz kechmoq, chiqish kelishigi (-den) bilan boshqariladi.",
+        "ru": "«ertelemek» означает «отложить / перенести на более поздний срок», тогда как «iptal etmek» — «отменить полностью», а «gecikmek» — «опоздать»."
+      }
+    }
+  },
+  {
+    "id": "q_tr_place_27",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_vocab",
+    "skillDomain": "vocab",
+    "cefrLevel": "C2",
+    "isPlacement": true,
+    "text": "Berilgan gapdagi bo‘shliqda rasmiy «inkâr etmeksizin» iborasining sof turkcha (öztürkçe) C2 muqobili qaysi variantda nozik ma’nosi bilan to‘g‘ri berilgan?",
+    "textRu": "Какой вариант уровня C2 является точным исконно турецким (öztürkçe) соответствием официального «inkâr etmeksizin» (не отрицая) для пропуска в данном предложении?",
+    "contextSnippet": "Tarihçi, arşiv belgelerinin ortaya koyduğu iktisadi daralmayı ___ aynı dönemin kültürel üretkenliğini de gözden kaçırmadı.",
+    "questionType": "multiple_choice",
+    "evaluationMode": "deterministic",
+    "options": [
+      "yüksünmeksizin",
+      "yadırgamaksızın",
+      "yatıştırmaksızın",
+      "yadsımaksızın"
+    ],
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "«yadsımak» — rasmiy-arabcha «inkâr etmek» fe’lining yuksak ilmiy-adabiy öztürkçe muqobilidir; «yadsımaksızın» (inkor etmasdan) akademik C2 uslubining nozik ko‘rsatkichidir.",
+    "explanationRu": "«yadsımak» — высокий исконно турецкий эквивалент глагола «inkâr etmek» («отрицать»); форма «yadsımaksızın» характерна для академического стиля C2.",
+    "explanations": [
+      "«yüksünmek» — biror ishni og‘ir sanab erinmoq yoki og‘rinmoq.",
+      "«yadırgamak» — g‘alati yoki begona deb bilmoq, «inkor etmoq» emas.",
+      "«yatıştırmak» — keskinlik yoki g‘azabni tinchlantirmoq.",
+      "To‘g‘ri! «yadsımaksızın» — «inkâr etmeksizin» iborasining aniq C2 öztürkçe muqobili."
+    ],
+    "mistakeFeedbackByOption": {
+      "yüksünmeksizin": {
+        "uz": "«yüksünmek» — biror ishni og‘ir sanab erinmoq yoki og‘rinmoq.",
+        "ru": "«yadsımak» — высокий исконно турецкий эквивалент глагола «inkâr etmek» («отрицать»); форма «yadsımaksızın» характерна для академического стиля C2."
+      },
+      "yadırgamaksızın": {
+        "uz": "«yadırgamak» — g‘alati yoki begona deb bilmoq, «inkor etmoq» emas.",
+        "ru": "«yadsımak» — высокий исконно турецкий эквивалент глагола «inkâr etmek» («отрицать»); форма «yadsımaksızın» характерна для академического стиля C2."
+      },
+      "yatıştırmaksızın": {
+        "uz": "«yatıştırmak» — keskinlik yoki g‘azabni tinchlantirmoq.",
+        "ru": "«yadsımak» — высокий исконно турецкий эквивалент глагола «inkâr etmek» («отрицать»); форма «yadsımaksızın» характерна для академического стиля C2."
+      },
+      "yadsımaksızın": {
+        "uz": "To‘g‘ri! «yadsımaksızın» — «inkâr etmeksizin» iborasining aniq C2 öztürkçe muqobili.",
+        "ru": "«yadsımak» — высокий исконно турецкий эквивалент глагола «inkâr etmek» («отрицать»); форма «yadsımaksızın» характерна для академического стиля C2."
+      }
+    }
+  },
+  {
+    "id": "q_tr_place_28",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_grammar",
+    "skillDomain": "grammar",
+    "cefrLevel": "A2",
+    "isPlacement": true,
+    "text": "«Kecha kechasi qor yog‘ibdi, ertalab hamma yoq oppoq ekan!» — o‘zingiz ko‘rmay, ertalab natijadan anglagan hodisani bildiruvchi A2 zamon shakli qaysi gapda to‘g‘ri?",
+    "textRu": "В каком предложении уровня A2 верно употреблено неочевидное прошедшее время для действия, о котором узнали по результату: «Ночью, оказывается, выпал снег — утром всё было белым»?",
+    "questionType": "multiple_choice",
+    "evaluationMode": "deterministic",
+    "options": [
+      "Dün gece kar yağacak, sabah her yer bembeyaz olacak.",
+      "Dün gece kar yağar, sabah her yer bembeyazdır.",
+      "Dün gece kar yağıyor, sabah her yer bembeyaz olur.",
+      "Dün gece kar yağmış, sabah her yer bembeyazmış!"
+    ],
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "explanation": "Turkchada «-mış / -miş» (duyulan/fark edilen geçmiş zaman) so‘zlovchi bevosita guvoh bo‘lmagan, natijadan keyin sezgan yoki eshitgan hodisani bildiradi (o‘zbekcha «-ibdi / ekan»).",
+    "explanationRu": "Аффикс «-mış / -miş» выражает действие или состояние, о котором говорящий узнал косвенно или по результату.",
+    "explanations": [
+      "«yağacak / olacak» — kelasi zamon, o‘tgan tun haqida ishlatilmaydi.",
+      "«yağar / bembeyazdır» — umumiy qonuniyat (geniş zaman), aniq o‘tgan kechani bildirmaydi.",
+      "«yağıyor» (hozirgi zamon) va «olur» «dün gece» bilan zamon jihatdan mos emas.",
+      "To‘g‘ri! «yağmış» va «bembeyazmış» natijadan anglangan o‘tgan zamonni aniq beradi."
+    ],
+    "mistakeFeedbackByOption": {
+      "Dün gece kar yağacak, sabah her yer bembeyaz olacak.": {
+        "uz": "«yağacak / olacak» — kelasi zamon, o‘tgan tun haqida ishlatilmaydi.",
+        "ru": "Аффикс «-mış / -miş» выражает действие или состояние, о котором говорящий узнал косвенно или по результату."
+      },
+      "Dün gece kar yağar, sabah her yer bembeyazdır.": {
+        "uz": "«yağar / bembeyazdır» — umumiy qonuniyat (geniş zaman), aniq o‘tgan kechani bildirmaydi.",
+        "ru": "Аффикс «-mış / -miş» выражает действие или состояние, о котором говорящий узнал косвенно или по результату."
+      },
+      "Dün gece kar yağıyor, sabah her yer bembeyaz olur.": {
+        "uz": "«yağıyor» (hozirgi zamon) va «olur» «dün gece» bilan zamon jihatdan mos emas.",
+        "ru": "Аффикс «-mış / -miş» выражает действие или состояние, о котором говорящий узнал косвенно или по результату."
+      },
+      "Dün gece kar yağmış, sabah her yer bembeyazmış!": {
+        "uz": "To‘g‘ri! «yağmış» va «bembeyazmış» natijadan anglangan o‘tgan zamonni aniq beradi.",
+        "ru": "Аффикс «-mış / -miş» выражает действие или состояние, о котором говорящий узнал косвенно или по результату."
+      }
+    }
+  },
+  {
+    "id": "q_tr_place_29",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_grammar",
+    "skillDomain": "grammar",
+    "cefrLevel": "B2",
+    "isPlacement": true,
+    "text": "«Komissiya arizamizni hali ko‘rib chiqqan-chiqmaganini bilmaymiz» gapida o‘zlashtirma so‘roq ergash gapi va kelishik boshqaruvi qaysi B2 variantida to‘g‘ri?",
+    "textRu": "В каком варианте уровня B2 безупречно построено косвенное вопросительное придаточное («рассмотрела ли комиссия нашу заявку») и падежное управление?",
+    "questionType": "multiple_choice",
+    "evaluationMode": "deterministic",
+    "options": [
+      "Komisyonun başvurumuzu henüz inceleyerek incelemediğini bilmiyoruz.",
+      "Komisyonun başvurumuzu henüz inceleyip incelemeyecek bilmiyoruz.",
+      "Komisyonun başvurumuzu henüz inceleyip incelemediğinden bilmiyoruz.",
+      "Komisyonun başvurumuzu henüz inceleyip incelemediğini bilmiyoruz."
+    ],
+    "correctIndex": 3,
+    "difficulty": "medium",
+    "explanation": "«...-gan-maganini» («... qildimi-yo‘qmi») ma’nosi «-(y)ıp + fe’l + -madık + egalik + tushum kelishigi» bilan yasaladi; «bilmek» tushum kelishigini (-ni) talab qiladi: «inceleyip incelemediğini bilmiyoruz».",
+    "explanationRu": "Косвенный вопрос «ли» образуется моделью «-(y)ıp ... -madık + притяжательный аффикс + винительный падеж» (управление глагола «bilmek»).",
+    "explanations": [
+      "«-erek» ravishdoshi bu o‘zlashtirma so‘roq qolipida «-(y)ıp» o‘rnini bosa olmaydi.",
+      "«incelemeyecek» ham zamon jihatdan mos emas, ham otlashgan tushum shakliga (-mediğini) o‘tkazilmagan.",
+      "«bilmek» fe’li chiqish kelishigi (-nden) emas, tushum kelishigi (-ni) bilan qo‘llanadi.",
+      "To‘g‘ri! Qaratqich «Komisyonun», «inceleyip incelemediğini» va «bilmiyoruz» boshqaruvi to‘liq mos."
+    ],
+    "mistakeFeedbackByOption": {
+      "Komisyonun başvurumuzu henüz inceleyerek incelemediğini bilmiyoruz.": {
+        "uz": "«-erek» ravishdoshi bu o‘zlashtirma so‘roq qolipida «-(y)ıp» o‘rnini bosa olmaydi.",
+        "ru": "Косвенный вопрос «ли» образуется моделью «-(y)ıp ... -madık + притяжательный аффикс + винительный падеж» (управление глагола «bilmek»)."
+      },
+      "Komisyonun başvurumuzu henüz inceleyip incelemeyecek bilmiyoruz.": {
+        "uz": "«incelemeyecek» ham zamon jihatdan mos emas, ham otlashgan tushum shakliga (-mediğini) o‘tkazilmagan.",
+        "ru": "Косвенный вопрос «ли» образуется моделью «-(y)ıp ... -madık + притяжательный аффикс + винительный падеж» (управление глагола «bilmek»)."
+      },
+      "Komisyonun başvurumuzu henüz inceleyip incelemediğinden bilmiyoruz.": {
+        "uz": "«bilmek» fe’li chiqish kelishigi (-nden) emas, tushum kelishigi (-ni) bilan qo‘llanadi.",
+        "ru": "Косвенный вопрос «ли» образуется моделью «-(y)ıp ... -madık + притяжательный аффикс + винительный падеж» (управление глагола «bilmek»)."
+      },
+      "Komisyonun başvurumuzu henüz inceleyip incelemediğini bilmiyoruz.": {
+        "uz": "To‘g‘ri! Qaratqich «Komisyonun», «inceleyip incelemediğini» va «bilmiyoruz» boshqaruvi to‘liq mos.",
+        "ru": "Косвенный вопрос «ли» образуется моделью «-(y)ıp ... -madık + притяжательный аффикс + винительный падеж» (управление глагола «bilmek»)."
+      }
+    }
+  },
+  {
+    "id": "q_tr_place_30",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_grammar",
+    "skillDomain": "grammar",
+    "cefrLevel": "C2",
+    "isPlacement": true,
+    "text": "C2 darajasidagi «değil ..., ... bile» konstruksiyasi qaysi gapda mantiqiy darajalanish va sintaktik qutblilikka to‘liq mos?",
+    "textRu": "В каком предложении уровня C2 конструкция «değil ..., ... bile» безупречно соблюдает и прагматическую градацию, и синтаксическую полярность?",
+    "questionType": "multiple_choice",
+    "evaluationMode": "deterministic",
+    "options": [
+      "Proje ekibi değil uluslararası ödüle aday gösterilmek, ön elemeyi bile başarıyla geçti.",
+      "Proje ekibi değil ön elemeyi geçmek, uluslararası ödüle aday gösterilmeyi bile başaramadı.",
+      "Proje ekibi değil uluslararası ödüle aday gösterilmek, ön elemeyi bile geçemedi.",
+      "Proje ekibi değil uluslararası ödüle aday gösterildi, ön elemeyi bile geçemedi."
+    ],
+    "correctIndex": 2,
+    "difficulty": "hard",
+    "explanation": "«değil X, Y bile + olumsuz yüklem» qolipida: 1) «değil» dan keyin qiyinroq/yuqoriroq daraja («uluslararası ödüle aday gösterilmek») infinitivda keladi, 2) «bile» oldidan eng quyi chegara («ön elemeyi») qo‘yiladi, 3) kesim bo‘lishsiz («geçemedi») bo‘lishi shart.",
+    "explanationRu": "В модели «değil X, Y bile + отрицательное сказуемое» после «değil» идёт более высокая ступень в инфинитиве, перед «bile» — минимальный порог, а сказуемое обязательно отрицательное.",
+    "explanations": [
+      "Qutblilik buzilgan: «değil X, Y bile» bo‘lishli kesim («başarıyla geçti») bilan mantiqan zid keladi.",
+      "Pragmatik darajalanish teskari berilgan: dastlabki saralash xalqaro mukofotga nomzodlikdan quyi bosqichdir.",
+      "To‘g‘ri! Yuqori daraja (infinitiv) → quyi chegara («bile») → bo‘lishsiz kesim to‘liq saqlangan.",
+      "«değil» dan keyin tuslangan zamon fe’li («gösterildi») emas, harakat nomi («gösterilmek») kelishi kerak."
+    ],
+    "mistakeFeedbackByOption": {
+      "Proje ekibi değil uluslararası ödüle aday gösterilmek, ön elemeyi bile başarıyla geçti.": {
+        "uz": "Qutblilik buzilgan: «değil X, Y bile» bo‘lishli kesim («başarıyla geçti») bilan mantiqan zid keladi.",
+        "ru": "В модели «değil X, Y bile + отрицательное сказуемое» после «değil» идёт более высокая ступень в инфинитиве, перед «bile» — минимальный порог, а сказуемое обязательно отрицательное."
+      },
+      "Proje ekibi değil ön elemeyi geçmek, uluslararası ödüle aday gösterilmeyi bile başaramadı.": {
+        "uz": "Pragmatik darajalanish teskari berilgan: dastlabki saralash xalqaro mukofotga nomzodlikdan quyi bosqichdir.",
+        "ru": "В модели «değil X, Y bile + отрицательное сказуемое» после «değil» идёт более высокая ступень в инфинитиве, перед «bile» — минимальный порог, а сказуемое обязательно отрицательное."
+      },
+      "Proje ekibi değil uluslararası ödüle aday gösterilmek, ön elemeyi bile geçemedi.": {
+        "uz": "To‘g‘ri! Yuqori daraja (infinitiv) → quyi chegara («bile») → bo‘lishsiz kesim to‘liq saqlangan.",
+        "ru": "В модели «değil X, Y bile + отрицательное сказуемое» после «değil» идёт более высокая ступень в инфинитиве, перед «bile» — минимальный порог, а сказуемое обязательно отрицательное."
+      },
+      "Proje ekibi değil uluslararası ödüle aday gösterildi, ön elemeyi bile geçemedi.": {
+        "uz": "«değil» dan keyin tuslangan zamon fe’li («gösterildi») emas, harakat nomi («gösterilmek») kelishi kerak.",
+        "ru": "В модели «değil X, Y bile + отрицательное сказуемое» после «değil» идёт более высокая ступень в инфинитиве, перед «bile» — минимальный порог, а сказуемое обязательно отрицательное."
+      }
+    }
+  },
+  {
+    "id": "q_tr_place_31",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_reading",
+    "skillDomain": "reading",
+    "cefrLevel": "A1",
+    "isPlacement": true,
+    "text": "Nonvoyxona e’loniga ko‘ra issiq simit va pog‘acha soat nechada tayyor bo‘ladi va yakshanba kuni nonvoyxona soat nechagacha ochiq?",
+    "textRu": "Согласно объявлению пекарни, во сколько готовы горячие симиты и погачи и до которого часа она открыта в воскресенье?",
+    "contextSnippet": "MAHALLE FIRINI DUYURUSU: Fırınımız her gün sabah 07.00'de açılır. Sıcak simit ve poğaça saat 07.30'da hazırdır. Pazar günleri sadece öğlene kadar (12.00) açığız. Çay ikramımız ücretsizdir.",
+    "questionType": "multiple_choice",
+    "evaluationMode": "deterministic",
+    "options": [
+      "07:30 da tayyor · yakshanba kuni 12:00 gacha ochiq",
+      "12:00 da tayyor · yakshanba kuni kechgacha ochiq",
+      "07:00 da tayyor · yakshanba kuni butunlay yopiq",
+      "07:30 da tayyor · faqat dushanba kuni ochiq"
+    ],
+    "correctIndex": 0,
+    "difficulty": "easy",
+    "explanation": "Matnda «Sıcak simit ve poğaça saat 07.30'da hazırdır» (07:30 da tayyor) va «Pazar günleri sadece öğlene kadar (12.00) açığız» (yakshanba tushgacha — 12:00 gacha ochiq) deb yozilgan.",
+    "explanationRu": "В тексте указано: «07.30'da hazırdır» (готовы в 07:30) и «Pazar günleri sadece öğlene kadar (12.00) açığız» (в воскресенье открыто до 12:00).",
+    "explanations": [
+      "To‘g‘ri! 07:30 da issiq pishiriqlar chiqadi, yakshanba esa 12:00 gacha ishlaydi.",
+      "12:00 pishiriq chiqish vaqti emas, yakshanba yopilish vaqti.",
+      "07:00 — nonvoyxona ochilish vaqti; yakshanba yopiq emas, 12:00 gacha ochiq.",
+      "Nonvoyxona har kuni ochiq («her gün»)."
+    ],
+    "mistakeFeedbackByOption": {
+      "07:30 da tayyor · yakshanba kuni 12:00 gacha ochiq": {
+        "uz": "To‘g‘ri! 07:30 da issiq pishiriqlar chiqadi, yakshanba esa 12:00 gacha ishlaydi.",
+        "ru": "В тексте указано: «07.30'da hazırdır» (готовы в 07:30) и «Pazar günleri sadece öğlene kadar (12.00) açığız» (в воскресенье открыто до 12:00)."
+      },
+      "12:00 da tayyor · yakshanba kuni kechgacha ochiq": {
+        "uz": "12:00 pishiriq chiqish vaqti emas, yakshanba yopilish vaqti.",
+        "ru": "В тексте указано: «07.30'da hazırdır» (готовы в 07:30) и «Pazar günleri sadece öğlene kadar (12.00) açığız» (в воскресенье открыто до 12:00)."
+      },
+      "07:00 da tayyor · yakshanba kuni butunlay yopiq": {
+        "uz": "07:00 — nonvoyxona ochilish vaqti; yakshanba yopiq emas, 12:00 gacha ochiq.",
+        "ru": "В тексте указано: «07.30'da hazırdır» (готовы в 07:30) и «Pazar günleri sadece öğlene kadar (12.00) açığız» (в воскресенье открыто до 12:00)."
+      },
+      "07:30 da tayyor · faqat dushanba kuni ochiq": {
+        "uz": "Nonvoyxona har kuni ochiq («her gün»).",
+        "ru": "В тексте указано: «07.30'da hazırdır» (готовы в 07:30) и «Pazar günleri sadece öğlene kadar (12.00) açığız» (в воскресенье открыто до 12:00)."
+      }
+    }
+  },
+  {
+    "id": "q_tr_place_32",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_reading",
+    "skillDomain": "reading",
+    "cefrLevel": "B1",
+    "isPlacement": true,
+    "text": "E’longa ko‘ra Moda bog‘idagi kitob almashish tadbirining qoidalari haqida qaysi fikr to‘g‘ri?",
+    "textRu": "Какое утверждение о правилах книжного обмена в парке Мода соответствует объявлению?",
+    "contextSnippet": "KADIKÖY KİTAP TAKAS GÜNLERİ: Her ayın son cumartesi günü Moda Parkı'nda düzenlenen kitap takas etkinliğine herkes ücretsiz katılabiliyor. Katılımcılar evde okuyup bitirdikleri en fazla üç kitabı getirip masa görevlisine teslim ediyor ve karşılığında istedikleri başka kitapları seçebiliyor. Ders kitapları ve yıpranmış dergiler kabul edilmiyor; yağmurlu havalarda etkinlik parkın yanındaki kültür merkezine taşınıyor.",
+    "questionType": "multiple_choice",
+    "evaluationMode": "deterministic",
+    "options": [
+      "Har bir ishtirokchi ko‘pi bilan uchta kitob topshirib boshqasini tanlaydi; yomg‘irli havoda tadbir madaniyat markaziga ko‘chiriladi",
+      "Tadbir har shanba kuni faqat talabalar uchun pullik chipta bilan o‘tkaziladi; kitoblar faqat ro‘yxatdan o‘tganlarga beriladi",
+      "Har bir ishtirokchi kamida beshta yangi kitob topshirishi shart; yomg‘ir yog‘sa tadbir keyingi oyga butunlay qoldiriladi",
+      "Ishtirokchilar istalgancha darslik hamda eskirgan jurnallarni olib kelishi mumkin; yomg‘irda tadbir ochiq havoda qoladi"
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "explanation": "Matnda ko‘pi bilan uchta kitob («en fazla üç kitabı») topshirib boshqasini tanlash mumkinligi va yomg‘irda tadbir yonidagi madaniyat markaziga ko‘chirilishi («kültür merkezine taşınıyor») aniq ko‘rsatilgan.",
+    "explanationRu": "Участники приносят максимум три книги («en fazla üç kitabı»), а в дождь мероприятие переносится в соседний культурный центр.",
+    "explanations": [
+      "To‘g‘ri! Uchta kitob cheklovi ham, yomg‘irdagi manzil o‘zgarishi ham matnga to‘liq mos.",
+      "Tadbir har shanba emas, oyning oxirgi shanbasida va hamma uchun bepul («herkes ücretsiz») o‘tkaziladi.",
+      "Cheklov kamida beshta emas, ko‘pi bilan uchta kitob; yomg‘irda ham bekor qilinmaydi, madaniyat markaziga ko‘chiriladi.",
+      "Darsliklar va eskirgan jurnallar qabul qilinmasligi («kabul edilmiyor») va yomg‘irda bino ichiga ko‘chirilishi alohida aytilgan."
+    ],
+    "mistakeFeedbackByOption": {
+      "Har bir ishtirokchi ko‘pi bilan uchta kitob topshirib boshqasini tanlaydi; yomg‘irli havoda tadbir madaniyat markaziga ko‘chiriladi": {
+        "uz": "To‘g‘ri! Uchta kitob cheklovi ham, yomg‘irdagi manzil o‘zgarishi ham matnga to‘liq mos.",
+        "ru": "Участники приносят максимум три книги («en fazla üç kitabı»), а в дождь мероприятие переносится в соседний культурный центр."
+      },
+      "Tadbir har shanba kuni faqat talabalar uchun pullik chipta bilan o‘tkaziladi; kitoblar faqat ro‘yxatdan o‘tganlarga beriladi": {
+        "uz": "Tadbir har shanba emas, oyning oxirgi shanbasida va hamma uchun bepul («herkes ücretsiz») o‘tkaziladi.",
+        "ru": "Участники приносят максимум три книги («en fazla üç kitabı»), а в дождь мероприятие переносится в соседний культурный центр."
+      },
+      "Har bir ishtirokchi kamida beshta yangi kitob topshirishi shart; yomg‘ir yog‘sa tadbir keyingi oyga butunlay qoldiriladi": {
+        "uz": "Cheklov kamida beshta emas, ko‘pi bilan uchta kitob; yomg‘irda ham bekor qilinmaydi, madaniyat markaziga ko‘chiriladi.",
+        "ru": "Участники приносят максимум три книги («en fazla üç kitabı»), а в дождь мероприятие переносится в соседний культурный центр."
+      },
+      "Ishtirokchilar istalgancha darslik hamda eskirgan jurnallarni olib kelishi mumkin; yomg‘irda tadbir ochiq havoda qoladi": {
+        "uz": "Darsliklar va eskirgan jurnallar qabul qilinmasligi («kabul edilmiyor») va yomg‘irda bino ichiga ko‘chirilishi alohida aytilgan.",
+        "ru": "Участники приносят максимум три книги («en fazla üç kitabı»), а в дождь мероприятие переносится в соседний культурный центр."
+      }
+    }
+  },
+  {
+    "id": "q_tr_place_33",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_reading",
+    "skillDomain": "reading",
+    "cefrLevel": "C2",
+    "isPlacement": true,
+    "text": "Ilmiy-adabiy parchaga ko‘ra muallif «sodiq tarjima» va klassik asarlarning qayta tarjima qilinishi haqida qanday asosiy tezisni ilgari surmoqda?",
+    "textRu": "Какой главный тезис о «верном переводе» и повторных переводах классики выдвигает автор этого академического отрывка?",
+    "contextSnippet": "ÇEVİRİ VE KÜLTÜREL BELLEK ÜZERİNE: Bir edebî metni başka bir dile aktarmak, çoğu kez sanıldığı gibi yalnızca sözcükler arasında eş değerlik kurmaya dayanan mekanik bir aktarım değildir; aksine, her çeviri, kaynak metnin kendi çağında taşıdığı suskunlukları, sezdirimleri ve toplumsal gerilimleri hedef dilin güncel duyarlığıyla yeniden müzakere eden yorumlayıcı bir müdahaledir. Bu nedenle «sadık çeviri» kavramı tekil ve donmuş bir ölçüte indirgenemez: Kaynak metnin söz dizimsel kırılmalarını korumak uğruna hedef okuru tamamen yabancılaştıran bir yaklaşım metnin estetik nefesini boğabildiği gibi, onu yerel alışkanlıklara pürüzsüzce uyduran aşırı yerlileştirme de eserin ötekiliğini ve tarihsel mesafesini görünmez kılar. Nitelikli çevirmen, bu iki uç arasında kalıcı bir uzlaşı aramaktan ziyade, metnin direncini canlı tutan üretken bir gerilimi göze alabilen okurdur. Öyle ki bir klasiğin farklı kuşaklarca yeniden çevrilmesi, önceki çevirilerin yetersizliğinden çok, dilin ve tarihsel bilincin sürekli devinim içinde olmasının doğal sonucudur.",
+    "questionType": "multiple_choice",
+    "evaluationMode": "deterministic",
+    "options": [
+      "Oldingi tarjimalarda jiddiy grammatik va badiiy nuqsonlar to‘planib qolgani uchun har bir yangi avlod klassik asarni boshidan tuzatib chiqishga majbur bo‘ladi",
+      "Sifatli tarjimon begonallashtirish va mahalliylashtirish o‘rtasida barcha davrlar uchun o‘zgarmas, qat’iy va yagona murosaviy mezon o‘rnatishi shart",
+      "Mukammal tarjima matnni mahalliy o‘quvchi odatlariga mutlaqo silliq moslashtirib, asarning tarixiy masofasi va o‘ziga xosligini yo‘qotish orqali erishiladi",
+      "Tarjima mexanik so‘z almashtirish emas, talqinli muloqotdir; klassiklarni qayta tarjima qilish oldingi tarjima zaifligidan emas, til va tarixiy ong harakatidan tug‘iladi"
+    ],
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "Muallif tarjimani mexanik ko‘chirish («mekanik aktarım») emas, talqinli aralashuv («yorumlayıcı bir müdahale») deb ta’riflaydi; haddan ziyod begonallashtirishni ham, haddan ziyod mahalliylashtirishni ham tanqid qiladi va qayta tarjima sababi oldingi tarjimalar zaifligi emas, til va tarixiy ong harakati («sürekli devinim») ekanini asoslaydi.",
+    "explanationRu": "Автор трактует перевод как интерпретативное вмешательство, критикует обе крайности и объясняет повторные переводы классики постоянным движением языка и исторического сознания, а не слабостью прежних переводов.",
+    "explanations": [
+      "Matn aynan buning aksini aytadi: «önceki çevirilerin yetersizliğinden çok» (oldingi tarjimalar yetishmovchiligidan ko‘ra ...).",
+      "Muallif «tekil ve donmuş bir ölçüte indirgenemez» va «kalıcı bir uzlaşı aramaktan ziyade» deb o‘zgarmas yagona mezon g‘oyasini rad etadi.",
+      "Muallif aksincha haddan ziyod mahalliylashtirish («aşırı yerlileştirme») asarning o‘ziga xosligi va tarixiy masofasini yo‘qotishini tanqid qilgan.",
+      "To‘g‘ri! Matndagi ham tarjima tabiati, ham klassiklarni qayta tarjima qilish sababi haqidagi markaziy tezisni aniq umumlashtirgan."
+    ],
+    "mistakeFeedbackByOption": {
+      "Oldingi tarjimalarda jiddiy grammatik va badiiy nuqsonlar to‘planib qolgani uchun har bir yangi avlod klassik asarni boshidan tuzatib chiqishga majbur bo‘ladi": {
+        "uz": "Matn aynan buning aksini aytadi: «önceki çevirilerin yetersizliğinden çok» (oldingi tarjimalar yetishmovchiligidan ko‘ra ...).",
+        "ru": "Автор трактует перевод как интерпретативное вмешательство, критикует обе крайности и объясняет повторные переводы классики постоянным движением языка и исторического сознания, а не слабостью прежних переводов."
+      },
+      "Sifatli tarjimon begonallashtirish va mahalliylashtirish o‘rtasida barcha davrlar uchun o‘zgarmas, qat’iy va yagona murosaviy mezon o‘rnatishi shart": {
+        "uz": "Muallif «tekil ve donmuş bir ölçüte indirgenemez» va «kalıcı bir uzlaşı aramaktan ziyade» deb o‘zgarmas yagona mezon g‘oyasini rad etadi.",
+        "ru": "Автор трактует перевод как интерпретативное вмешательство, критикует обе крайности и объясняет повторные переводы классики постоянным движением языка и исторического сознания, а не слабостью прежних переводов."
+      },
+      "Mukammal tarjima matnni mahalliy o‘quvchi odatlariga mutlaqo silliq moslashtirib, asarning tarixiy masofasi va o‘ziga xosligini yo‘qotish orqali erishiladi": {
+        "uz": "Muallif aksincha haddan ziyod mahalliylashtirish («aşırı yerlileştirme») asarning o‘ziga xosligi va tarixiy masofasini yo‘qotishini tanqid qilgan.",
+        "ru": "Автор трактует перевод как интерпретативное вмешательство, критикует обе крайности и объясняет повторные переводы классики постоянным движением языка и исторического сознания, а не слабостью прежних переводов."
+      },
+      "Tarjima mexanik so‘z almashtirish emas, talqinli muloqotdir; klassiklarni qayta tarjima qilish oldingi tarjima zaifligidan emas, til va tarixiy ong harakatidan tug‘iladi": {
+        "uz": "To‘g‘ri! Matndagi ham tarjima tabiati, ham klassiklarni qayta tarjima qilish sababi haqidagi markaziy tezisni aniq umumlashtirgan.",
+        "ru": "Автор трактует перевод как интерпретативное вмешательство, критикует обе крайности и объясняет повторные переводы классики постоянным движением языка и исторического сознания, а не слабостью прежних переводов."
+      }
+    }
+  },
+  {
+    "id": "q_tr_place_34",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_writing",
+    "skillDomain": "writing",
+    "cefrLevel": "A1",
+    "isPlacement": true,
+    "text": "«Ertaga kutubxonaga kelasanmi?» gapida so‘roq yuklamasi va unli uyg‘unligi qaysi A1 variantida TDK imlo me’yoriga to‘liq mos yozilgan?",
+    "textRu": "В каком варианте уровня A1 предложение «Ты придёшь завтра в библиотеку?» полностью соответствует нормам орфографии TDK и гармонии гласных?",
+    "questionType": "multiple_choice",
+    "evaluationMode": "deterministic",
+    "options": [
+      "Sen yarın kütüphaneye geliyor mu sun?",
+      "Sen yarın kütüphaneye geliyormusun?",
+      "Sen yarın kütüphaneye geliyor misin?",
+      "Sen yarın kütüphaneye geliyor musun?"
+    ],
+    "correctIndex": 3,
+    "difficulty": "easy",
+    "explanation": "So‘roq yuklamasi fe’ldan ajratib yoziladi («geliyor musun?»), «-yor» dagi «o» unlisiga ko‘ra «mu» tanlanadi va 2-shaxs «-sun» qo‘shimchasi «mu» ga qo‘shib yoziladi.",
+    "explanationRu": "Частица «mu» пишется отдельно от «geliyor» (гармония после «o» → «mu»), а личный аффикс «-sun» пишется слитно с ней: «geliyor musun?».",
+    "explanations": [
+      "Shaxs qo‘shimchasi «-sun» yuklamadan ajratib yozilgan («mu sun» xato).",
+      "So‘roq yuklamasi fe’lga qo‘shib yuborilgan («geliyormusun» xato).",
+      "«geliyor» so‘zining oxirgi unlisi «o» bo‘lgani uchun «misin» emas, «musun» bo‘lishi shart.",
+      "To‘g‘ri! Alohida yozilish, 4-tarmoqli unli uyg‘unligi (o → u) va qo‘shib yozilgan «-sun» to‘liq to‘g‘ri."
+    ],
+    "mistakeFeedbackByOption": {
+      "Sen yarın kütüphaneye geliyor mu sun?": {
+        "uz": "Shaxs qo‘shimchasi «-sun» yuklamadan ajratib yozilgan («mu sun» xato).",
+        "ru": "Частица «mu» пишется отдельно от «geliyor» (гармония после «o» → «mu»), а личный аффикс «-sun» пишется слитно с ней: «geliyor musun?»."
+      },
+      "Sen yarın kütüphaneye geliyormusun?": {
+        "uz": "So‘roq yuklamasi fe’lga qo‘shib yuborilgan («geliyormusun» xato).",
+        "ru": "Частица «mu» пишется отдельно от «geliyor» (гармония после «o» → «mu»), а личный аффикс «-sun» пишется слитно с ней: «geliyor musun?»."
+      },
+      "Sen yarın kütüphaneye geliyor misin?": {
+        "uz": "«geliyor» so‘zining oxirgi unlisi «o» bo‘lgani uchun «misin» emas, «musun» bo‘lishi shart.",
+        "ru": "Частица «mu» пишется отдельно от «geliyor» (гармония после «o» → «mu»), а личный аффикс «-sun» пишется слитно с ней: «geliyor musun?»."
+      },
+      "Sen yarın kütüphaneye geliyor musun?": {
+        "uz": "To‘g‘ri! Alohida yozilish, 4-tarmoqli unli uyg‘unligi (o → u) va qo‘shib yozilgan «-sun» to‘liq to‘g‘ri.",
+        "ru": "Частица «mu» пишется отдельно от «geliyor» (гармония после «o» → «mu»), а личный аффикс «-sun» пишется слитно с ней: «geliyor musun?»."
+      }
+    }
+  },
+  {
+    "id": "q_tr_place_35",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_writing",
+    "skillDomain": "writing",
+    "cefrLevel": "B1",
+    "isPlacement": true,
+    "text": "«Majlisda hamma narsa muhokama qilindi, ammo birorta ishtirokchi ko‘plab tafsilotlarni qayd etmadi» gapida qo‘shma va ajratib yoziladigan so‘zlar qaysi B1 variantida TDK imlo me’yoriga to‘liq mos?",
+    "textRu": "В каком предложении уровня B1 («На совещании обсудили всё, но ни один участник не записал многие детали») слитное и раздельное написание полностью соответствует нормам TDK?",
+    "questionType": "multiple_choice",
+    "evaluationMode": "deterministic",
+    "options": [
+      "Toplantıda her şey konuşuldu ama hiçbir katılımcı birçok ayrıntıyı not almadı.",
+      "Toplantıda her şey konuşuldu ama hiç bir katılımcı birçok ayrıntıyı not almadı.",
+      "Toplantıda herşey konuşuldu ama hiç bir katılımcı bir çok ayrıntıyı not almadı.",
+      "Toplantıda herşey konuşuldu ama hiçbir katılımcı birçok ayrıntıyı not almadı."
+    ],
+    "correctIndex": 0,
+    "difficulty": "medium",
+    "explanation": "TDK qoidasiga ko‘ra «şey» so‘zi doimo alohida yoziladi («her şey»), gumon olmosh-sifatlari «hiçbir» va «birçok» esa doimo qo‘shib yoziladi.",
+    "explanationRu": "По правилам TDK слово «şey» всегда пишется раздельно («her şey»), а «hiçbir» и «birçok» — слитно.",
+    "explanations": [
+      "To‘g‘ri! «her şey» alohida, «hiçbir» va «birçok» qo‘shib yozilgan.",
+      "«hiçbir» ajratib yozilgan («hiç bir» xato).",
+      "Uchala so‘z ham TDK me’yoriga zid yozilgan («herşey», «hiç bir», «bir çok»).",
+      "«her şey» qo‘shib yuborilgan («herşey» xato)."
+    ],
+    "mistakeFeedbackByOption": {
+      "Toplantıda her şey konuşuldu ama hiçbir katılımcı birçok ayrıntıyı not almadı.": {
+        "uz": "To‘g‘ri! «her şey» alohida, «hiçbir» va «birçok» qo‘shib yozilgan.",
+        "ru": "По правилам TDK слово «şey» всегда пишется раздельно («her şey»), а «hiçbir» и «birçok» — слитно."
+      },
+      "Toplantıda her şey konuşuldu ama hiç bir katılımcı birçok ayrıntıyı not almadı.": {
+        "uz": "«hiçbir» ajratib yozilgan («hiç bir» xato).",
+        "ru": "По правилам TDK слово «şey» всегда пишется раздельно («her şey»), а «hiçbir» и «birçok» — слитно."
+      },
+      "Toplantıda herşey konuşuldu ama hiç bir katılımcı bir çok ayrıntıyı not almadı.": {
+        "uz": "Uchala so‘z ham TDK me’yoriga zid yozilgan («herşey», «hiç bir», «bir çok»).",
+        "ru": "По правилам TDK слово «şey» всегда пишется раздельно («her şey»), а «hiçbir» и «birçok» — слитно."
+      },
+      "Toplantıda herşey konuşuldu ama hiçbir katılımcı birçok ayrıntıyı not almadı.": {
+        "uz": "«her şey» qo‘shib yuborilgan («herşey» xato).",
+        "ru": "По правилам TDK слово «şey» всегда пишется раздельно («her şey»), а «hiçbir» и «birçok» — слитно."
+      }
+    }
+  },
+  {
+    "id": "q_tr_place_36",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_writing",
+    "skillDomain": "writing",
+    "cefrLevel": "C2",
+    "isPlacement": true,
+    "text": "Nashr darajasidagi quyidagi C2 akademik jumlalardan qaysi biri ajratib yoziladigan birikmalar, qisqartma qo‘shimchasi hamda tinish belgilari bo‘yicha TDK imlo me’yorlariga to‘liq benuqson mos keladi?",
+    "textRu": "Какой из приведённых академических вариантов уровня C2 полностью соответствует нормам TDK в отношении раздельного написания сочетаний, аффиксации аббревиатур и пунктуации?",
+    "questionType": "multiple_choice",
+    "evaluationMode": "deterministic",
+    "options": [
+      "Yayın kurulu, biçem, tutarlılık, ve kaynakça standartlarının yanı sıra kavramsal bütünlüğü de gözetti, bu doğrultuda metni artarda iki kör hakem incelemesinden geçirip, TDK'nın yazım ilkelerine göre son biçimine kavuşturdu.",
+      "Yayın kurulu; biçem, tutarlılık ve kaynakça standartlarının yanı sıra kavramsal bütünlüğü de gözetti; bu doğrultuda metni art arda iki kör hakem incelemesinden geçirip, TDK'nın yazım ilkelerine göre son biçimine kavuşturdu.",
+      "Yayın kurulu; biçem, tutarlılık ve kaynakça standartlarının yanısıra kavramsal bütünlüğü de gözetti; bu doğrultuda metni ard arda iki kör hakem incelemesinden geçirip TDK'nın yazım ilkelerine göre son biçimine kavuşturdu.",
+      "Yayın kurulu; biçem, tutarlılık ve kaynakça standartlarının yanı sıra kavramsal bütünlüğü de gözetti; bu doğrultuda metni art arda iki kör hakem incelemesinden geçirip TDK'nin yazım ilkelerine göre son biçimine kavuşturdu."
+    ],
+    "correctIndex": 3,
+    "difficulty": "hard",
+    "explanation": "TDK nashr me’yorlari: 1) «yanı sıra» va «art arda» (t jaranglilashmaydi!) alohida yoziladi, 2) katta harfli qisqartma «K» harfi «ke» deb o‘qilgani uchun «TDK'nin» («TDK'nın» emas!), 3) bitta «-(y)ıp» ravishdoshidan («geçirip») keyin vergul qo‘yilmaydi, 4) ichida vergul bo‘lgan gaplarni nuqtali vergul (;) ajratadi.",
+    "explanationRu": "По нормам TDK: «yanı sıra» и «art arda» пишутся раздельно (без озвончения t→d), после аббревиатуры «TDK» ставится «'nin» (от чтения «ke»), после одиночного деепричастия «geçirip» запятая не ставится, а части с внутренними запятыми разделяются точкой с запятой.",
+    "explanations": [
+      "«ve» oldida ortiqcha vergul, «artarda» qo‘shib yozilgan, «geçirip,» dan keyin vergul va «TDK'nın» xato.",
+      "Bitta ravishdosh («geçirip,») ortidan ortiqcha vergul qo‘yilgan va «TDK'nin» o‘rniga «TDK'nın» yozilgan.",
+      "«yanısıra» qo‘shib yozilgan, «ard arda»da t harfi noo‘rin jaranglilashgan va «TDK'nın» xato.",
+      "To‘g‘ri! Barcha nashr-tahrir imlosi, tinish belgilari va akademik bog‘lanish me’yorlari TDK ga 100% mos."
+    ],
+    "mistakeFeedbackByOption": {
+      "Yayın kurulu, biçem, tutarlılık, ve kaynakça standartlarının yanı sıra kavramsal bütünlüğü de gözetti, bu doğrultuda metni artarda iki kör hakem incelemesinden geçirip, TDK'nın yazım ilkelerine göre son biçimine kavuşturdu.": {
+        "uz": "«ve» oldida ortiqcha vergul, «artarda» qo‘shib yozilgan, «geçirip,» dan keyin vergul va «TDK'nın» xato.",
+        "ru": "По нормам TDK: «yanı sıra» и «art arda» пишутся раздельно (без озвончения t→d), после аббревиатуры «TDK» ставится «'nin» (от чтения «ke»), после одиночного деепричастия «geçirip» запятая не ставится, а части с внутренними запятыми разделяются точкой с запятой."
+      },
+      "Yayın kurulu; biçem, tutarlılık ve kaynakça standartlarının yanı sıra kavramsal bütünlüğü de gözetti; bu doğrultuda metni art arda iki kör hakem incelemesinden geçirip, TDK'nın yazım ilkelerine göre son biçimine kavuşturdu.": {
+        "uz": "Bitta ravishdosh («geçirip,») ortidan ortiqcha vergul qo‘yilgan va «TDK'nin» o‘rniga «TDK'nın» yozilgan.",
+        "ru": "По нормам TDK: «yanı sıra» и «art arda» пишутся раздельно (без озвончения t→d), после аббревиатуры «TDK» ставится «'nin» (от чтения «ke»), после одиночного деепричастия «geçirip» запятая не ставится, а части с внутренними запятыми разделяются точкой с запятой."
+      },
+      "Yayın kurulu; biçem, tutarlılık ve kaynakça standartlarının yanısıra kavramsal bütünlüğü de gözetti; bu doğrultuda metni ard arda iki kör hakem incelemesinden geçirip TDK'nın yazım ilkelerine göre son biçimine kavuşturdu.": {
+        "uz": "«yanısıra» qo‘shib yozilgan, «ard arda»da t harfi noo‘rin jaranglilashgan va «TDK'nın» xato.",
+        "ru": "По нормам TDK: «yanı sıra» и «art arda» пишутся раздельно (без озвончения t→d), после аббревиатуры «TDK» ставится «'nin» (от чтения «ke»), после одиночного деепричастия «geçirip» запятая не ставится, а части с внутренними запятыми разделяются точкой с запятой."
+      },
+      "Yayın kurulu; biçem, tutarlılık ve kaynakça standartlarının yanı sıra kavramsal bütünlüğü de gözetti; bu doğrultuda metni art arda iki kör hakem incelemesinden geçirip TDK'nin yazım ilkelerine göre son biçimine kavuşturdu.": {
+        "uz": "To‘g‘ri! Barcha nashr-tahrir imlosi, tinish belgilari va akademik bog‘lanish me’yorlari TDK ga 100% mos.",
+        "ru": "По нормам TDK: «yanı sıra» и «art arda» пишутся раздельно (без озвончения t→d), после аббревиатуры «TDK» ставится «'nin» (от чтения «ke»), после одиночного деепричастия «geçirip» запятая не ставится, а части с внутренними запятыми разделяются точкой с запятой."
       }
     }
   }

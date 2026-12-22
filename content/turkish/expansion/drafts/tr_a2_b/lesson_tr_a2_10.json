@@ -1,0 +1,980 @@
+{
+  "id": "lesson_tr_a2_10",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "A2",
+  "estimatedMinutes": 22,
+  "episodeTitle": "10-qism · Ofisda uch xil «ki» siri",
+  "title": "Bog‘lovchi ki, sifat yasovchi -ki (evdeki, dünkü) va olmosh -ki (benimki, seninki) farqi",
+  "titleRu": "Различие союза ki, словообразовательного аффикса -ki (evdeki, dünkü) и местоименного -ki (benimki, seninki)",
+  "summary": "Alohida yoziladigan bog‘lovchi ki va qo‘shib yoziladigan istisnolar (belki, sanki, mademki, oysaki), makon-vaqt sifati -ki (evdeki, dünkü, bugünkü) hamda egalik olmoshi -ki (benimki, seninki) tizimi.",
+  "summaryRu": "Раздельный союз ki и слитные исключения (belki, sanki, mademki, oysaki), аффикс прилагательных места и времени -ki (evdeki, dünkü, bugünkü), а также местоименный -ki (benimki, seninki).",
+  "canDoUz": "Turk tilidagi uch xil ki/-ki ni imlo va ma’no jihatidan aniq ajrata olaman, narsa-buyumlarni joyi va vaqtiga ko‘ra (-daki, dünkü, yarınki) hamda egasiga ko‘ra (benimki, sizinki) erkin taqqoslay olaman.",
+  "canDoRu": "Могу точно различать три вида ki/-ki в турецком языке по смыслу и правописанию, а также свободно указывать на предметы по месту, времени (-daki, dünkü, yarınki) и принадлежности (benimki, sizinki).",
+  "sceneVisualId": "scene_modern_office",
+  "sceneVisualAltUz": "Zamonaviy ofisda ikki hamkasb stoldagi papkalar va bugungi yig‘ilish rejalarini muhokama qilmoqda.",
+  "sceneVisualAltRu": "Двое коллег в современном офисе обсуждают папки на столе и план сегодняшнего совещания.",
+  "hookUz": "Ofisda stol ustida ikkita bir xil papka, ikkita qora qalam va ikki xil reja turibdi. «Stoldagi papka meniki, sumkadagisi seniki; yaxshiyamki kechagi qaydlar yonimizda!» — birgina «ki» turk tilida uchta butunlay boshqa vazifani bajaradi. Keling, ularni bir marta va butunlay aniq farqlab olamiz!",
+  "hookRu": "На офисном столе лежат две одинаковые папки и два одинаковых блокнота. «Папка на столе — моя, а та, что в сумке — твоя; хорошо, что вчерашние записи с нами!» Одно короткое «ki» выполняет в турецком три разные функции — разберём их чётко и навсегда!",
+  "dialogueAudioId": "audio_tr_a2_10",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Günaydın Ahmet! Bugünkü toplantı saat ikide başlıyor, dünkü notlarımızı getirdin mi?",
+      "uz": "Xayrli tong, Ahmet! Bugungi yig‘ilish soat ikkida boshlanadi, kechagi qaydlarimizni olib keldingmi?",
+      "ru": "Доброе утро, Ахмет! Сегодняшнее совещание начинается в два часа, ты принёс наши вчерашние записи?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Günaydın Emel! İyi ki dün akşam hepsini çantama koymuşum, hepsi burada. Peki masadaki mavi dosya kimin?",
+      "uz": "Xayrli tong, Emel! Yaxshiyamki kecha kechqurun hammasini sumkamga solib qo‘ygan ekanman, hammasi shu yerda. Xo‘sh, stoldagi ko‘k papka kimniki?",
+      "ru": "Доброе утро, Эмель! Хорошо, что я вчера вечером положил всё в сумку, всё здесь. А чья синяя папка на столе?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Masadaki dosya benimki, çantadaki küçük defter ise seninki. İkisi birbirine o kadar benziyor ki az kalsın karıştırıyordum.",
+      "uz": "Stoldagi papka meniki, sumkadagi kichkina daftar esa seniki. Ikkalasi bir-biriga shunchalik o‘xshaydiki, sal qolsa adashtirib yuborayotgan edim.",
+      "ru": "Папка на столе — моя, а маленький блокнот в сумке — твой. Они так похожи друг на друга, что я чуть не перепутала их."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Haklısın! Benim telefonumun şarjı bitiyor, kısa bir mesaj için seninkini kullanabilir miyim?",
+      "uz": "Haqsan! Mening telefonimning quvvati tugayapti, qisqa xabar uchun senikidan foydalansam bo‘ladimi?",
+      "ru": "Ты права! Мой телефон разряжается, можно я воспользуюсь твоим для короткого сообщения?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Tabii ki, alabilirsin. Bu arada yandaki odadaki yeni müdürle tanıştın mı? Herkes onu sert sanıyordu, oysaki çok kibar biri.",
+      "uz": "Albatta, olishing mumkin. Aytgancha, qo‘shni xonadagi yangi mudir bilan tanishdingmi? Hamma uni qattiqqo‘l deb o‘ylar edi, holbuki juda muloyim inson ekan.",
+      "ru": "Конечно, бери. Кстати, ты познакомился с новым руководителем из соседнего кабинета? Все считали его строгим, а ведь он очень вежливый человек."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Evet, sabahki kahve molasında konuştuk. Çok sıcak davrandı, sanki yıllardır aynı ofiste çalışıyoruz!",
+      "uz": "Ha, ertalabki qahva tanaffusida gaplashdik. Go‘yo yillardan beri bir ofisda ishlayotgandek juda samimiy munosabatda bo‘ldi.",
+      "ru": "Да, мы поговорили на утреннем перерыве на кофе. Он вёл себя так тепло, словно мы уже много лет работаем в одном офисе."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Ne güzel! Bizim proje sunumumuz bugün, onlarınki ise yarınki toplantıda yapılacak.",
+      "uz": "Qanday yaxshi! Bizning loyiha taqdimotimiz bugun, ularniki esa ertangi yig‘ilishda bo‘lib o‘tadi.",
+      "ru": "Как здорово! Презентация нашего проекта сегодня, а их состоится на завтрашнем собрании."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Mademki öğle arasına kadar boş vaktimiz var, karşıdaki fırından taze poğaça alıp köşedeki kafede biraz oturalım mı?",
+      "uz": "Modomiki tushlik tanaffusigacha bo‘sh vaqtimiz bor ekan, ro‘paradagi nonvoyxonadan issiq pog‘acha olib, burchakdagi kafeda biroz o‘tiramizmi?",
+      "ru": "Раз уж до обеденного перерыва у нас есть свободное время, может, купим свежей погачи в пекарне напротив и немного посидим в угловом кафе?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Harika fikir! Belki yukarıdaki ekipten Selin de bize katılır, hemen ona haber verelim.",
+      "uz": "Ajoyib fikr! Balki yuqori qavatdagi jamoadan Selin ham bizga qo‘shilar, darhol unga xabar beraylik.",
+      "ru": "Отличная идея! Может быть, Селин из команды этажом выше тоже к нам присоединится, давай сразу ей сообщим."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a2_10_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Ofisdagi suhbatga ko‘ra qaysi ma’lumot to‘g‘ri?",
+    "textRu": "Какое утверждение верно согласно диалогу в офисе?",
+    "options": [
+      "Stoldagi ko‘k papka Ahmetniki, bugungi taqdimot esa ertaga ko‘chirildi",
+      "Stoldagi ko‘k papka Emelniki, qo‘shni xonadagi yangi mudir esa juda muloyim inson",
+      "Ahmet kechagi qaydlarni uyda unutib qoldirdi va qo‘ng‘iroq uchun Emelning telefonini so‘radi",
+      "Yig‘ilish kechqurun bo‘ladi va ular ro‘paradagi do‘kondan daftar sotib olmoqchi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Emel «Masadaki dosya benimki» va yangi mudir haqida «oysaki çok kibar biri» deb aytadi; Ahmet kechagi qaydlarni olib kelgan.",
+    "explanationRu": "Эмель говорит: «Masadaki dosya benimki», а о новом руководителе — «oysaki çok kibar biri»; вчерашние заметки Ахмет принёс с собой.",
+    "explanations": [
+      "Stoldagi ko‘k papka Emelniki («Masadaki dosya benimki»), ularning taqdimoti esa bugun bo‘ladi.",
+      "To‘g‘ri! Stoldagi papka Emelga tegishli, yangi mudir esa tashqaridan qattiqqo‘l ko‘rinsa-da, aslida juda muloyim («kibar»).",
+      "Ahmet kechagi qaydlarni unutmagan («İyi ki dün akşam hepsini çantama koymuşum, hepsi burada»).",
+      "Bugungi yig‘ilish soat ikkida boshlanadi, ular esa ro‘paradagi nonvoyxonadan pog‘acha olmoqchi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "3 xil ki · Katta farq",
+      "badgeRu": "3 вида ki · Главное различие",
+      "title": "Birgina «ki» — uch xil vazifa va imlo",
+      "titleRu": "Одно «ki» — три разные функции и правила письма",
+      "turkishText": "Biliyorum ki  |  evdeki · dünkü  |  benimki · seninki",
+      "pronunciation": "Alohida «ki» = bog‘lovchi · Qo‘shilgan «-ki» = sifat yoki olmosh",
+      "uzExplanation": "Turk tilida «ki» uch ko‘rinishda uchraydi: 1) Ikki gapni bog‘lovchi «ki» (alohida yoziladi); 2) Joy va vaqt bildirib sifat yasovchi «-ki» (qo‘shib yoziladi: evdeki, sabahki); 3) Otning o‘rnini bosuvchi egalik olmoshi «-ki» (qo‘shib yoziladi: benimki, seninki).",
+      "ruExplanation": "В турецком языке «ki» бывает трёх видов: 1) союз «ki» (пишется раздельно); 2) аффикс прилагательных места/времени «-ki» (слитно: evdeki, sabahki); 3) местоименный аффикс «-ki» (слитно: benimki, seninki)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "1-tur · Bog‘lovchi ki",
+      "badgeRu": "Тип 1 · Союз ki",
+      "title": "Bog‘lovchi «ki» alohida yoziladi (va 6 ta mashhur istisno!)",
+      "titleRu": "Союз «ki» пишется раздельно (и знаменитые слитные исключения!)",
+      "turkishText": "O kadar hızlı konuştu ki...  |  İyi ki geldin!  |  belki · sanki · mademki · oysaki",
+      "pronunciation": "Alohida: o kadar ... ki, iyi ki, demek ki · Qo‘shib: sanki, oysaki, mademki, belki",
+      "uzExplanation": "Fe’l yoki gapdan keyin keladigan bog‘lovchi «ki» har doim ALOHIDA yoziladi: «Anladım ki bu iş kolay değil», «İyi ki şemsiyemi almışım». Faqat tarixan qotib qolgan bir nechta so‘zlar qo‘shib yoziladi: «sanki», «oysaki», «mademki», «belki», «halbuki», «çünkü».",
+      "ruExplanation": "Союз «ki» после глаголов и выражений всегда пишется РАЗДЕЛЬНО («O kadar hızlı konuştu ki», «İyi ki geldin»). Слитно пишутся лишь лексикализованные исключения: sanki, oysaki, mademki, belki, halbuki, çünkü."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "2-tur · Sifat yasovchi -ki",
+      "badgeRu": "Тип 2 · Аффикс прилагательного -ki",
+      "title": "Joy va vaqt sifati: «-daki / -deki» va «dünkü / bugünkü» istisnosi",
+      "titleRu": "Прилагательные места и времени: «-daki / -deki» и исключения «dünkü / bugünkü»",
+      "turkishText": "evdeki · masadaki · sokaktaki · yarınki · sabahki  |  dünkü · bugünkü",
+      "pronunciation": "Unli uyg‘unligiga bo‘ysunmaydi: faqat «dünkü» va «bugünkü» -kü oladi!",
+      "uzExplanation": "Joy nomlariga o‘rin-payt kelishigidan keyin «-ki» qo‘shilib sifat yasaydi: «masadaki belgeler» (stoldagi hujjatlar), «köşedeki kafe» (burchakdagi kafe). Vaqt so‘zlariga to‘g‘ridan-to‘g‘ri qo‘shiladi: «sabahki», «akşamki», «yarınki». Diqqat: «-ki» odatda o‘zgarmaydi («yarınki», «akşamki»), faqat «dünkü» va «bugünkü» so‘zlarida «-kü» ga aylanadi!",
+      "ruExplanation": "К словам места «-ki» крепится после местного падежа («evdeki», «sokaktaki»), к словам времени — напрямую («yarınki», «sabahki»). Аффикс не подчиняется гармонии гласных, кроме двух исключений: «dünkü» и «bugünkü»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "3-tur · Olmosh -ki",
+      "badgeRu": "Тип 3 · Местоименный -ki",
+      "title": "Otni takrorlamaslik uchun: benimki, seninki, onlarınki",
+      "titleRu": "Вместо повторения существительного: benimki, seninki, onlarınki",
+      "turkishText": "benimki · seninki · onunki · bizimki · sizinki · onlarınki  →  seninkini",
+      "pronunciation": "[be-nim-Kİ · se-nin-Kİ · se-nin-ki-Nİ (kelishikdan oldin «n»!)]",
+      "uzExplanation": "Oldin aytilgan otni qayta takrorlamaslik uchun qaratqich kelishigidan keyin «-ki» qo‘shiladi: «Senin çantan hafif, benimki ağır». Agar bunday olmoshdan keyin yana kelishik qo‘shilsa, albatta «n» bog‘lovchi undoshi kiradi: «seninkini» (senikini), «benimkinde» (menikida), «sizinkinden» (siznikidan).",
+      "ruExplanation": "Чтобы не повторять существительное, к форме родительного падежа добавляется «-ki» («benimki», «Ahmet'inki»). Перед любым следующим падежным аффиксом обязательно появляется соединительная «n»: seninkini, benimkinde."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "O‘zbekcha «gapirdiki» va «kechagi» imlo tuzog‘i!",
+      "titleRu": "Ловушка узбекской орфографии: «konuştu ki» и «dünkü»!",
+      "turkishText": "O kadar hızlı konuştu ki...  |  evdeki  |  dünkü  |  yarınki",
+      "pronunciation": "Fe’ldan keyin «ki» alohida · Joy/vaqtda «-ki» qo‘shib · «dünkü/bugünkü» = -kü",
+      "uzExplanation": "O‘zbek tilida «shunchalik tez gapirdiki» qo‘shib yoziladi, shuning uchun talabalar turkchada ham «konuştuki» yoki «iyiki» deb qo‘shib yozib qo‘yishadi. Yana bir xato: «yarınkı» yoki «dünki» yozish. Esda tuting: «konuştu ki» va «iyi ki» ALOHIDA; «evdeki» va «yarınki» QO‘SHIB; «dünkü» va «bugünkü» esa «-kü» bilan yoziladi!",
+      "ruExplanation": "В узбекском «gapirdiki» пишется слитно, поэтому учащиеся ошибочно пишут «konuştuki» или «iyiki». В турецком союз «ki» всегда отделяется пробелом, а «dünkü / bugünkü» требуют «-kü», тогда как «yarınki / akşamki» остаются с «-ki».",
+      "wrongUzbekTransfer": "Dünki toplantıda o kadar çok konuştuki ev deki notlarımı unuttum. (❌)",
+      "naturalTurkish": "Dünkü toplantıda o kadar çok konuştu ki evdeki notlarımı unuttum."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Xulq-atvor tuzog‘i!",
+      "badgeRu": "Ложный друг · Черты характера!",
+      "title": "kibar ≠ kibrli (mag‘rur)!",
+      "titleRu": "kibar — вежливый, а НЕ высокомерный (kibrli)!",
+      "turkishText": "kibar  |  nazik  |  kibirli",
+      "pronunciation": "[ki-BAR = muloyim/odobli · ki-bir-Lİ = kibrli/mag‘rur]",
+      "uzExplanation": "O‘zbek tilidagi «kibr / kibrli» so‘ziga juda o‘xshagani uchun talabalar turkcha «kibar» so‘zini «mag‘rur» deb o‘ylab qolishadi. Aslida «kibar» — juda muloyim, odobli va xushmuomala degani! «Kibrli / mag‘rur» uchun turk tilida «kibirli» ishlatiladi.",
+      "ruExplanation": "Из-за сходства с узбекским «kibrli» (высокомерный) слово «kibar» часто понимают неверно. В турецком «kibar» означает «вежливый, галантный, деликатный», а для значения «высокомерный» используется «kibirli».",
+      "wrongUzbekTransfer": "Yeni müdür çok kibar, bu yüzden kimseye selam vermiyor. (❌)",
+      "naturalTurkish": "Herkes onu sert sanıyor, oysaki yeni müdür çok kibar ve güler yüzlü biri."
+    }
+  ],
+  "grammarLab": {
+    "title": "Olmosh -ki va kelishik zanjiri: sen → senin → seninki → seninkini",
+    "titleRu": "Цепочка местоименного -ki и падежа: sen → senin → seninki → seninkini",
+    "root": "sen",
+    "rootMeaningUz": "sen (2-shaxs birlik)",
+    "rootMeaningRu": "ты (2-е лицо ед. ч.)",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-in",
+        "surfaceForm": "senin",
+        "triggerVowel": "e (ince, düz)",
+        "ruleNoteUz": "Qaratqich kelishigi ingichka «e» unlisidan keyin «-in» bo‘lib qo‘shiladi.",
+        "ruleNoteRu": "Родительный падеж после мягкой «e» принимает форму «-in».",
+        "meaningUz": "sening",
+        "meaningRu": "твой (при существительном)"
+      },
+      {
+        "suffix": "-ki",
+        "surfaceForm": "seninki",
+        "triggerVowel": "o‘zgarmas -ki",
+        "ruleNoteUz": "Olmosh yasovchi «-ki» qo‘shib yoziladi va oldin aytilgan otning o‘rnini bosadi.",
+        "ruleNoteRu": "Местоименный аффикс «-ki» пишется слитно и заменяет упомянутое существительное.",
+        "meaningUz": "seniki",
+        "meaningRu": "твой / твоя / твоё (самостоятельно)"
+      },
+      {
+        "suffix": "-ni",
+        "surfaceForm": "seninkini",
+        "triggerVowel": "i (ince) + bog‘lovchi «n»",
+        "ruleNoteUz": "«-ki» dan keyin tushum kelishigi qo‘shilganda orada albatta «n» undoshi paydo bo‘ladi.",
+        "ruleNoteRu": "Перед падежным аффиксом после «-ki» обязательно вставляется соединительная «n».",
+        "meaningUz": "senikini (masalan, telefoningni)",
+        "meaningRu": "твой / твою (вин. п.)"
+      }
+    ],
+    "challengePromptUz": "«Kechagi yig‘ilish» birikmasida «dün» so‘ziga qaysi sifat yasovchi -ki shakli qo‘shiladi?",
+    "challengePromptRu": "Какая форма аффикса -ki верна для сочетания «вчерашнее собрание»?",
+    "challengeStem": "___ toplantı çok verimli geçti. (dün + -ki)",
+    "challengeOptions": ["Dünki", "Dünkü", "Dün ki", "Dünku"],
+    "correctOptionIndex": 1,
+    "explanationUz": "«dün» va «bugün» so‘zlari sifat yasovchi «-ki» ning mashhur istisnosidir: ular qo‘shib va «-kü» bilan yoziladi («dünkü», «bugünkü»).",
+    "explanationRu": "Слова «dün» и «bugün» — два известных исключения, которые принимают форму «-kü» и пишутся слитно: «dünkü», «bugünkü»."
+  },
+  "speaking": {
+    "scenario": "Ofisda hujjatlar va shaxsiy buyumlarni -ki yordamida ajratib tushuntirish",
+    "scenarioRu": "Уточнение принадлежности документов и вещей в офисе с помощью -ki",
+    "targetPhrase": "Masadaki mavi dosya benimki, çantadaki küçük defter ise seninki; iyi ki dünkü notları unutmadın.",
+    "pronunciationGuide": "[ma-sa-da-Kİ MA-vi DOS-ya be-nim-Kİ · çan-ta-da-Kİ kü-ÇÜK def-TER i-se se-nin-Kİ · i-Yİ ki dün-KÜ not-la-RI u-NUT-ma-dın]",
+    "meaningUz": "Stoldagi ko‘k papka meniki, sumkadagi kichkina daftar esa seniki; yaxshiyamki kechagi qaydlarni unutmading.",
+    "meaningRu": "Синяя папка на столе — моя, а маленький блокнот в сумке — твой; хорошо, что ты не забыл вчерашние записи.",
+    "roleplayPromptTr": "Affedersiniz, masada iki siyah kalem ve iki defter var. Hangisi sizinki, bugünkü toplantı notları nerede?",
+    "roleplayPromptUz": "Kechirasiz, stolda ikkita qora ruchka va ikkita daftar turibdi. Qaysi biri sizniki, bugungi yig‘ilish qaydlari qayerda?",
+    "roleplayPromptRu": "Простите, на столе две чёрные ручки и два блокнота. Который из них ваш, и где записи к сегодняшнему совещанию?",
+    "modelReplies": [
+      "Sağdaki kalem benimki, ortadaki defter ise arkadaşımınki. Bugünkü notlar çantadaki mavi dosyada duruyor.",
+      "Köşedeki siyah defter benimki, yandaki ince defter ise sizinki. Dünkü ve bugünkü notları masadaki klasöre koydum."
+    ],
+    "tipsUz": [
+      "«İyi ki» iborasida urg‘u birinchi qismda («i-Yİ ki») bo‘lib, bog‘lovchi «ki» alohida, yengil ohangda aytiladi.",
+      "Olmosh «-ki» ga kelishik qo‘shganda «n» tovushini aniq talaffuz qiling: «seninkini», «benimkinde», «sizinkinden»."
+    ],
+    "tipsRu": [
+      "В выражении «iyi ki» ударение падает на «iyi», а союз «ki» произносится легко и безударно.",
+      "Чётко проговаривайте соединительную «n» при склонении местоимений на «-ki»: seninkini, benimkinde."
+    ]
+  },
+  "reading": {
+    "title": "Ofisdagi band chorshanba va yangi loyiha",
+    "titleRu": "Насыщенная среда в офисе и новый проект",
+    "passageTr": "Zeynep iki ay önce Kadıköy'de modern bir ofiste çalışmaya başladı. Şimdiki ofisi önceki iş yerine göre çok daha aydınlık ve düzenli. Çarşamba sabahı masasına oturduğu zaman önemli bir dosya aradı. Masadaki bütün belgeleri dikkatlice kontrol etti ama dünkü toplantı notlarını bulamadı. O kadar telaşlandı ki çantasını tekrar açıp içine baktı. İyi ki not defterini akşamdan çantadaki küçük cebe koymuştu! Öğleye doğru arkadaşı Kerem yanına geldi. İkisinin de bilgisayarı gri renkteydi; Kerem'inki biraz daha eskiydi, Zeynep'inki ise geçen hafta alınmıştı. Bugünkü sunum onların bölümünün ilk büyük projesiydi, yandaki ekibin sunumu ise yarınki programda yer alıyordu. Herkes yeni şube müdürünün çok sert olduğunu düşünüyordu, oysaki o sabahki kısa görüşmede son derece kibar davrandı ve ekibe moral verdi. Sunum o kadar başarılı geçti ki herkes birbirini tebrik etti. Mademki işler erken bitti, ekipçe karşıdaki fırından simit alıp köşedeki kafede biraz dinlendiler. Sanki uzun bir haftanın bütün yorgunluğu bir anda gitti.",
+    "question": {
+      "id": "q_tr_a2_10_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Matnga ko‘ra Zeynep kechagi yig‘ilish qaydlarini qayerdan topdi?",
+      "textRu": "Где Зейнеп нашла записи вчерашнего совещания согласно тексту?",
+      "options": [
+        "Stoldagi barcha hujjatlarning eng tagidan",
+        "Sumkasidagi kichik cho‘ntakdan",
+        "Qo‘shni jamoa boshlig‘ining xonasidan",
+        "Ro‘paradagi nonvoyxonadan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «Masadaki bütün belgeleri kontrol etti ama bulamadı... İyi ki not defterini akşamdan çantadaki küçük cebe koymuştu!» deyilgan.",
+      "explanationRu": "В тексте указано: «İyi ki not defterini akşamdan çantadaki küçük cebe koymuştu!»",
+      "explanations": [
+        "Zeynep stoldagi hujjatlarni tekshirgan, lekin u yerdan topa olmagan.",
+        "To‘g‘ri! Kechqurun o‘zi daftarini sumkadagi kichik cho‘ntakka solib qo‘ygan ekan.",
+        "Qo‘shni jamoa ertangi taqdimot bilan bog‘liq tilga olingan, daftar u yerda emas edi.",
+        "Ro‘paradagi nonvoyxonadan ular taqdimotdan keyin simit sotib olishgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a2_10_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matndagi «Kerem'inki» va «Zeynep'inki» so‘zlari nimaga ishora qilmoqda?",
+        "textRu": "На что указывают местоименные формы «Kerem'inki» и «Zeynep'inki» в тексте?",
+        "options": [
+          "Ularning yangi ofisdagi ish stollariga",
+          "Ularning kulrang kompyuterlariga",
+          "Ularning kechagi yig‘ilish daftarlariga",
+          "Ularning bugungi va ertangi taqdimotlariga"
+        ],
+        "correctIndex": 1,
+        "explanation": "Oldingi gapda «İkisinin de bilgisayarı gri renkteydi; Kerem'inki biraz daha eskiydi, Zeynep'inki ise geçen hafta alınmıştı» deyilgan.",
+        "explanationRu": "В предыдущей части фразы речь идёт о компьютерах: «İkisinin de bilgisayarı gri renkteydi».",
+        "explanations": [
+          "Stollar haqida solishtirish qilinmagan.",
+          "To‘g‘ri! «-inki» qo‘shimchasi «bilgisayar» so‘zini takrorlamaslik uchun ishlatilgan.",
+          "Daftar faqat Zeynepning sumkasidan topilgani aytilgan.",
+          "Taqdimotlar keyingi gapda «onların bölümünün projesi» va «yandaki ekibin sunumu» tarzida berilgan."
+        ]
+      },
+      {
+        "id": "q_tr_a2_10_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Yangi filial mudiri haqida matnda qanday kutilmagan xulosa berilgan?",
+        "textRu": "Какой неожиданный факт о новом руководителе филиала раскрывается в тексте?",
+        "options": [
+          "Hamma uni qattiqqo‘l deb o‘ylardi, holbuki u juda muloyim bo‘lib chiqdi",
+          "U taqdimotni ertangi kunga qoldirdi va jamoani tanqid qildi",
+          "U jamoa bilan burchakdagi kafeda tushlik qilishni rad etdi",
+          "U faqat avvalgi ish joyidagi hamkasblari bilan suhbatlashdi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnda «Herkes yeni şube müdürünün çok sert olduğunu düşünüyordu, oysaki o sabahki kısa görüşmede son derece kibar davrandı» deyilgan.",
+        "explanationRu": "В тексте написано: «Herkes yeni şube müdürünün çok sert olduğunu düşünüyordu, oysaki o sabahki kısa görüşmede son derece kibar davrandı».",
+        "explanations": [
+          "To‘g‘ri! «oysaki» ziddiyat bog‘lovchisi va «kibar» (muloyim) sifati aynan shu farqni ko‘rsatadi.",
+          "Aksincha, taqdimot bugun o‘tkazilgan va juda muvaffaqiyatli yakunlangan.",
+          "Matnda mudirning kafega bormagani yoki rad etgani haqida gap yo‘q.",
+          "Avvalgi ish joyi Zeynepning ofisini solishtirishda tilga olingan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a2_10_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "«Bugungi» sifatini «-ki» ning istisno qoidasiga muvofiq to‘g‘ri imloda yozing (bugün + -ki):",
+      "textRu": "Впишите прилагательное «сегодняшний» с учётом исключения для аффикса -ki (bugün + -ki):",
+      "blankTemplate": "— ___ toplantı saat ikide başlayacak, bütün belgeler hazır mı?\n— Evet, masadaki mavi dosyada hepsi duruyor.",
+      "acceptedAnswers": ["Bugünkü", "bugünkü"],
+      "explanation": "«bugün» va «dün» so‘zlariga sifat yasovchi «-ki» istisno tarzida «-kü» bo‘lib qo‘shiladi: «Bugünkü».",
+      "explanationRu": "Слова «bugün» и «dün» — исключения, к которым аффикс присоединяется в форме «-kü»: «Bugünkü».",
+      "wrongFeedback": "Eslang: «dün» va «bugün» so‘zlarida «-ki» emas, qo‘shib yoziladigan «-kü» ishlatiladi → Bugünkü.",
+      "wrongFeedbackRu": "Помните: к «dün» и «bugün» аффикс -ki присоединяется слитно в форме «-kü» → Bugünkü."
+    },
+    "freePrompt": {
+      "id": "q_tr_a2_10_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 50,
+      "text": "Ish joyingiz, o‘quv xonangiz yoki stolingizdagi narsalarni do‘stingizniki bilan solishtirib kamida 50 so‘zlik turkcha matn yozing. Matnda kamida ikkita joy/vaqt sifati (-daki, dünkü, bugünkü, yarınki), ikkita egalik olmoshi (benimki, seninki, onunki) hamda bitta ki bog‘lovchisi (iyi ki, o kadar ... ki, belki, oysaki) ishlating.",
+      "textRu": "Напишите текст на турецком не короче 50 слов, сравнив своё рабочее место или вещи с вещами друга. Используйте минимум два прилагательных на -ki (masadaki, dünkü, bugünkü и др.), два местоимения на -ki (benimki, seninki, onunki) и один союз с ki (iyi ki, o kadar ... ki, belki, oysaki).",
+      "contextSnippet": "Yordamchi qoliplar: Masadaki ... benimki, yandaki ... ise onunki. | Dünkü / Bugünkü ... | İyi ki ... | O kadar ... ki ...",
+      "sampleResponse": "Şimdiki çalışma odam önceki odama göre çok daha ferah ve düzenli. Masadaki siyah bilgisayar benimki, yandaki küçük tablet ise kardeşimin. Benimki biraz ağır ama ekranı büyük, onunki ise çok hafif. Çantadaki mavi defterde dünkü Türkçe dersinin notları duruyor. Bugünkü ödev o kadar ilginçti ki bütün soruları keyifle bitirdim. İyi ki sözlüğümü yanıma almışım, yeni kelimeleri hemen kontrol ettim. Belki yarınki dersten sonra karşıdaki kafede arkadaşlarımla tekrar yaparız.",
+      "rubricCriteria": [
+        {
+          "id": "a2_10_w_c1",
+          "labelUz": "Kamida 50 ta tabiiy turkcha so‘z yozilgan va A2 daraja tuzilmalari to‘g‘ri qo‘llangan",
+          "labelRu": "Написано не менее 50 естественных турецких слов с корректной грамматикой уровня A2"
+        },
+        {
+          "id": "a2_10_w_c2",
+          "labelUz": "Kamida 2 ta sifat yasovchi -ki (masadaki, dünkü, bugünkü, yarınki va b.) va 2 ta olmosh -ki (benimki, onunki va b.) qo‘shib to‘g‘ri yozilgan",
+          "labelRu": "Верно и слитно употреблены минимум 2 прилагательных на -ki и 2 местоименных формы (benimki, onunki и др.)"
+        },
+        {
+          "id": "a2_10_w_c3",
+          "labelUz": "Bog‘lovchi ki (iyi ki, o kadar ... ki) alohida, istisnolar esa (belki, sanki, oysaki, mademki) qo‘shib to‘g‘ri imloda berilgan",
+          "labelRu": "Соблюдено раздельное написание союза ki и слитное написание исключений (belki, sanki, oysaki, mademki)"
+        }
+      ],
+      "explanation": "Namunaviy matnda uchala «ki» turi aniq farqlangan: sifatlar (şimdiki, önceki, masadaki, yandaki, çantadaki, dünkü, bugünkü, yarınki, karşıdaki), olmoshlar (benimki, onunki) hamda bog‘lovchilar (o kadar ... ki, iyi ki, belki).",
+      "explanationRu": "В образце чётко разграничены все три типа ki: прилагательные, местоимения (benimki, onunki) и союзы (o kadar ... ki, iyi ki, belki)."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a2_10_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "Quyidagi turkcha gapda uch xil «ki» imlosida xato qilingan. To‘g‘ri yozilgan variantni tanlang:",
+      "textRu": "В следующем турецком предложении допущены ошибки в написании трёх видов «ki». Выберите полностью правильный вариант:",
+      "sentenceWithError": "Dünki derste o kadar hızlı konuştuki ev deki notlarımı karıştırdım.",
+      "options": [
+        "Dünki derste o kadar hızlı konuştu ki evdeki notlarımı karıştırdım.",
+        "Dünkü derste o kadar hızlı konuştuki evdeki notlarımı karıştırdım.",
+        "Dünkü derste o kadar hızlı konuştu ki evdeki notlarımı karıştırdım.",
+        "Dünkü derste o kadar hızlı konuştu ki ev deki notlarımı karıştırdım."
+      ],
+      "correctIndex": 2,
+      "explanation": "«dünkü» istisno tarzida «-kü» oladi, bog‘lovchi «ki» fe’ldan alohida («konuştu ki»), sifat yasovchi «-ki» esa qo‘shib yoziladi («evdeki»).",
+      "explanationRu": "«dünkü» пишется с -kü, союз «ki» после глагола — раздельно («konuştu ki»), а аффикс прилагательного — слитно («evdeki»).",
+      "explanations": [
+        "«Dünki» noto‘g‘ri — «dün» so‘zi istisno ravishda «dünkü» shaklini oladi.",
+        "Bog‘lovchi «ki» fe’lga qo‘shilmaydi, «konuştu ki» deb alohida yozilishi shart.",
+        "To‘g‘ri! Uchala qoida ham («Dünkü», «konuştu ki», «evdeki») mukammal bajarilgan.",
+        "Sifat yasovchi «-ki» alohida yozilmaydi: «ev deki» emas, «evdeki» bo‘ladi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a2_10_001",
+      "lemma": "ki",
+      "pos": "bağlaç",
+      "uz": "-ki (ergashtiruvchi bog‘lovchi, alohida yoziladi)",
+      "ru": "что, чтобы (союз, пишется раздельно)",
+      "exampleTr": "O kadar hızlı konuştular ki son söylediklerini tam anlayamadım.",
+      "exampleUz": "Ular shunchalik tez gapirishdiki, oxirgi aytganlarini to‘liq tushuna olmadim.",
+      "exampleRu": "Они говорили так быстро, что я не смог полностью понять их последние слова.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_002",
+      "lemma": "iyi ki",
+      "pos": "ifade",
+      "uz": "yaxshiyamki / xayriyat",
+      "ru": "хорошо что, к счастью",
+      "exampleTr": "İyi ki şemsiyemi yanıma almışım, az önce şiddetli yağmur başladı.",
+      "exampleUz": "Yaxshiyamki soyabonimni yonimga olgan ekanman, hozirgina kuchli yomg‘ir boshlandi.",
+      "exampleRu": "Хорошо, что я взял с собой зонт, только что начался сильный дождь.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_003",
+      "lemma": "belki",
+      "pos": "zarf",
+      "uz": "balki / ehtimol (qo‘shib yoziladi)",
+      "ru": "может быть, возможно",
+      "exampleTr": "Belki hafta sonu Bursa'ya gidip teleferiğe bineriz.",
+      "exampleUz": "Balki dam olish kuni Bursaga borib kanat yo‘liga chiqarmiz.",
+      "exampleRu": "Может быть, на выходных мы съездим в Бурсу и прокатимся на канатной дороге.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_004",
+      "lemma": "sanki",
+      "pos": "bağlaç",
+      "uz": "go‘yo / xuddi (qo‘shib yoziladi)",
+      "ru": "словно, будто, как будто",
+      "exampleTr": "Bugün hava o kadar sıcak ki sanki temmuz ayındayız.",
+      "exampleUz": "Bugun havo shunchalik issiqki, go‘yo iyul oyidamiz.",
+      "exampleRu": "Сегодня так жарко, словно на дворе июль.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_005",
+      "lemma": "mademki",
+      "pos": "bağlaç",
+      "uz": "modomiki / shunday ekan (qo‘shib yoziladi)",
+      "ru": "раз уж, коль скоро",
+      "exampleTr": "Mademki akşam boşsun, gel birlikte yeni açılan restorana gidelim.",
+      "exampleUz": "Modomiki kechqurun bo‘sh ekansan, kel, birga yangi ochilgan restoranga boraylik.",
+      "exampleRu": "Раз уж ты вечером свободен, давай вместе сходим в недавно открывшийся ресторан.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_006",
+      "lemma": "oysaki",
+      "pos": "bağlaç",
+      "uz": "holbuki / vaholanki (qo‘shib yoziladi)",
+      "ru": "тогда как, между тем, а ведь",
+      "exampleTr": "Herkes onun çok sert biri olduğunu sanıyor, oysaki çok nazik bir insandır.",
+      "exampleUz": "Hamma uni juda qattiqqo‘l odam deb o‘ylaydi, holbuki juda muloyim inson.",
+      "exampleRu": "Все думают, что он очень строгий, а ведь он очень вежливый человек.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_007",
+      "lemma": "benimki",
+      "pos": "zamir",
+      "uz": "meniki (olmosh yasovchi -ki)",
+      "ru": "мой, моя, моё (местоименный -ki)",
+      "exampleTr": "Senin çantan çok hafifmiş, benimki ise kitaplarla dolu olduğu için ağır.",
+      "exampleUz": "Sening sumkang juda yengil ekan, meniki esa kitoblarga to‘la bo‘lgani uchun og‘ir.",
+      "exampleRu": "Твоя сумка, оказывается, очень лёгкая, а моя тяжёлая, потому что полна книг.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_008",
+      "lemma": "seninki",
+      "pos": "zamir",
+      "uz": "seniki",
+      "ru": "твой, твоя, твоё",
+      "exampleTr": "Benim telefonumun şarjı bitti, kısa bir arama için seninkini kullanabilir miyim?",
+      "exampleUz": "Mening telefonimning quvvati tugadi, qisqa qo‘ng‘iroq uchun senikidan foydalansam bo‘ladimi?",
+      "exampleRu": "Мой телефон разрядился, можно мне воспользоваться твоим для короткого звонка?",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_009",
+      "lemma": "onunki",
+      "pos": "zamir",
+      "uz": "uniki",
+      "ru": "его, её (принадлежащий ему/ей)",
+      "exampleTr": "Benim odam bahçeye bakıyor, onunki ise doğrudan denizi görüyor.",
+      "exampleUz": "Mening xonam bog‘ga qaraydi, uniki esa to‘g‘ridan-to‘g‘ri dengizga qaragan.",
+      "exampleRu": "Моя комната выходит в сад, а его выходит прямо на море.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_010",
+      "lemma": "bizimki",
+      "pos": "zamir",
+      "uz": "bizniki",
+      "ru": "наш, наша, наше",
+      "exampleTr": "Sizin otobüsünüz az önce kalktı, bizimki on dakika sonra hareket edecek.",
+      "exampleUz": "Sizning avtobusingiz hozirgina jo‘nadi, bizniki o‘n daqiqadan keyin yo‘lga chiqadi.",
+      "exampleRu": "Ваш автобус только что отправился, а наш поедет через десять минут.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_011",
+      "lemma": "sizinki",
+      "pos": "zamir",
+      "uz": "sizniki",
+      "ru": "ваш, ваша, ваше",
+      "exampleTr": "Masada iki siyah anahtar var, hangisi sizinki acaba?",
+      "exampleUz": "Stolda ikkita qora kalit turibdi, qaysi biri sizniki ekan?",
+      "exampleRu": "На столе лежат два чёрных ключа, какой же из них ваш?",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_012",
+      "lemma": "onlarınki",
+      "pos": "zamir",
+      "uz": "ularniki",
+      "ru": "их (принадлежащий им)",
+      "exampleTr": "Bizim proje sunumumuz salı günü, onlarınki ise perşembe sabahı yapılacak.",
+      "exampleUz": "Bizning loyiha taqdimotimiz seshanba kuni, ularniki esa payshanba ertalab o‘tkaziladi.",
+      "exampleRu": "Презентация нашего проекта во вторник, а их состоится в четверг утром.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_013",
+      "lemma": "evdeki",
+      "pos": "sıfat",
+      "uz": "uydagi",
+      "ru": "домашний, находящийся дома",
+      "exampleTr": "Evdeki eski kitapları düzenleyip mahalle kütüphanesine bağışladık.",
+      "exampleUz": "Uydagi eski kitoblarni tartibga solib, mahalla kutubxonasiga hadya qildik.",
+      "exampleRu": "Мы разобрали старые книги дома и передали их в районную библиотеку.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_014",
+      "lemma": "dünkü",
+      "pos": "sıfat",
+      "uz": "kechagi (-kü istisno shakli)",
+      "ru": "вчерашний (исключение с -kü)",
+      "exampleTr": "Dünkü derste öğrendiğimiz yeni kelimeleri bu sabah tekrar ettim.",
+      "exampleUz": "Kechagi darsda o‘rgangan yangi so‘zlarimizni bugun ertalab takrorladim.",
+      "exampleRu": "Сегодня утром я повторил новые слова, которые мы выучили на вчерашнем уроке.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_015",
+      "lemma": "bugünkü",
+      "pos": "sıfat",
+      "uz": "bugungi (-kü istisno shakli)",
+      "ru": "сегодняшний (исключение с -kü)",
+      "exampleTr": "Bugünkü toplantı saat ikide başlayacak, lütfen geç kalmayalım.",
+      "exampleUz": "Bugungi yig‘ilish soat ikkida boshlanadi, iltimos kechikmaylik.",
+      "exampleRu": "Сегодняшнее собрание начнётся в два часа, давайте не опоздаем.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_016",
+      "lemma": "yarınki",
+      "pos": "sıfat",
+      "uz": "ertangi",
+      "ru": "завтрашний",
+      "exampleTr": "Yarınki sınav için bütün önemli dil bilgisi konularını özetledim.",
+      "exampleUz": "Ertangi imtihon uchun barcha muhim grammatika mavzularini qisqacha yozib chiqdim.",
+      "exampleRu": "Для завтрашнего экзамена я законспектировал все важные темы по грамматике.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_017",
+      "lemma": "sabahki",
+      "pos": "sıfat",
+      "uz": "ertalabki / tonggi",
+      "ru": "утренний",
+      "exampleTr": "Sabahki vapuru kaçırdığım için bir sonraki seferi beklemek zorunda kaldım.",
+      "exampleUz": "Ertalabki paromni o‘tkazib yuborganim uchun keyingi reysni kutishga majbur bo‘ldim.",
+      "exampleRu": "Так как я опоздал на утренний паром, мне пришлось ждать следующий рейс.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_018",
+      "lemma": "akşamki",
+      "pos": "sıfat",
+      "uz": "kechki / oqshomgi",
+      "ru": "вечерний",
+      "exampleTr": "Akşamki film saat dokuzda başlıyor, biletlerimizi şimdiden alalım.",
+      "exampleUz": "Kechki film soat to‘qqizda boshlanadi, chiptalarimizni hozirdanoq olaylik.",
+      "exampleRu": "Вечерний фильм начинается в девять часов, давайте купим билеты заранее.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_019",
+      "lemma": "şimdiki",
+      "pos": "sıfat",
+      "uz": "hozirgi",
+      "ru": "нынешний, теперешний",
+      "exampleTr": "Şimdiki evim iş yerime çok yakın, her gün yürüyerek gidiyorum.",
+      "exampleUz": "Hozirgi uyim ish joyimga juda yaqin, har kuni piyoda boraman.",
+      "exampleRu": "Мой нынешний дом очень близко к работе, я каждый день хожу пешком.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_020",
+      "lemma": "önceki",
+      "pos": "sıfat",
+      "uz": "avvalgi / oldingi",
+      "ru": "предыдущий, прежний",
+      "exampleTr": "Önceki telefonumun kamerası bozulduğu için yenisini aldım.",
+      "exampleUz": "Avvalgi telefonimning kamerasi buzilgani uchun yangisini sotib oldim.",
+      "exampleRu": "Поскольку у моего предыдущего телефона сломалась камера, я купил новый.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_021",
+      "lemma": "sonraki",
+      "pos": "sıfat",
+      "uz": "keyingi / navbatdagi",
+      "ru": "следующий, последующий",
+      "exampleTr": "Sonraki durakta inip sağdaki sokağa yürümeyi unutmayın.",
+      "exampleUz": "Keyingi bekatda tushib, o‘ng tomondagi ko‘chaga yurishni unutmang.",
+      "exampleRu": "Не забудьте выйти на следующей остановке и повернуть на улицу справа.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_022",
+      "lemma": "yandaki",
+      "pos": "sıfat",
+      "uz": "yondagi / qo‘shni",
+      "ru": "соседний, находящийся рядом",
+      "exampleTr": "Yandaki masada oturan turistler bizden fotoğraflarını çekmemizi rica etti.",
+      "exampleUz": "Yondagi stolda o‘tirgan sayyohlar bizdan ularni suratga olib qo‘yishimizni iltimos qilishdi.",
+      "exampleRu": "Туристы за соседним столиком попросили нас сфотографировать их.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_023",
+      "lemma": "karşıdaki",
+      "pos": "sıfat",
+      "uz": "qarshidagi / ro‘paradagi",
+      "ru": "находящийся напротив, противоположный",
+      "exampleTr": "Karşıdaki fırından sabahları her zaman taze simit ve poğaça alırız.",
+      "exampleUz": "Ro‘paradagi nonvoyxonadan ertalablari har doim issiq simit va pog‘acha olamiz.",
+      "exampleRu": "В пекарне напротив мы каждое утро покупаем свежие симиты и погачу.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_024",
+      "lemma": "aşağıdaki",
+      "pos": "sıfat",
+      "uz": "pastdagi / quyidagi",
+      "ru": "нижний, нижеследующий",
+      "exampleTr": "Aşağıdaki soruları metne göre dikkatlice cevaplayın.",
+      "exampleUz": "Quyidagi savollarga matnga muvofiq diqqat bilan javob bering.",
+      "exampleRu": "Внимательно ответьте на нижеследующие вопросы по тексту.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_025",
+      "lemma": "yukarıdaki",
+      "pos": "sıfat",
+      "uz": "yuqoridagi / tepadagi",
+      "ru": "верхний, вышеуказанный",
+      "exampleTr": "Yukarıdaki raftan büyük tencereyi bana uzatabilir misin?",
+      "exampleUz": "Yuqoridagi javondan katta qozonni menga uzata olasanmi?",
+      "exampleRu": "Можешь подать мне большую кастрюлю с верхней полки?",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_026",
+      "lemma": "ortadaki",
+      "pos": "sıfat",
+      "uz": "o‘rtadagi",
+      "ru": "средний, находящийся посередине",
+      "exampleTr": "Vitrinin içindeki üç ceketten ortadaki bana çok yakıştı.",
+      "exampleUz": "Vitrinadagi uchta kostyumdan o‘rtadagisi menga juda yarashdi.",
+      "exampleRu": "Из трёх пиджаков на витрине средний мне очень подошёл.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_027",
+      "lemma": "köşedeki",
+      "pos": "sıfat",
+      "uz": "burchakdagi",
+      "ru": "угловой, находящийся на углу",
+      "exampleTr": "Köşedeki manavda bu mevsimde çok tatlı üzüm ve incir satılıyor.",
+      "exampleUz": "Burchakdagi meva-sabzavot do‘konida bu mavsumda juda shirin uzum va anjir sotilyapti.",
+      "exampleRu": "В овощной лавке на углу в этом сезоне продают очень сладкий виноград и инжир.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_028",
+      "lemma": "sokaktaki",
+      "pos": "sıfat",
+      "uz": "ko‘chadagi",
+      "ru": "уличный, находящийся на улице",
+      "exampleTr": "Sokaktaki kediler için her sabah kapının önüne su ve mama koyuyoruz.",
+      "exampleUz": "Ko‘chadagi mushuklar uchun har tong eshik oldiga suv va yem qo‘yamiz.",
+      "exampleRu": "Каждое утро мы ставим у двери воду и корм для уличных кошек.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_029",
+      "lemma": "masadaki",
+      "pos": "sıfat",
+      "uz": "stoldagi",
+      "ru": "находящийся на столе",
+      "exampleTr": "Masadaki belgeleri karıştırmayın, hepsini tarih sırasına göre dizdim.",
+      "exampleUz": "Stoldagi hujjatlarni aralashtirmang, hammasini sana tartibi bo‘yicha terib qo‘ydim.",
+      "exampleRu": "Не перемешивайте документы на столе, я разложил их все по датам.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_10_030",
+      "lemma": "çantadaki",
+      "pos": "sıfat",
+      "uz": "sumkadagi",
+      "ru": "находящийся в сумке",
+      "exampleTr": "Çantadaki küçük defteri çıkarıp telefon numarasını hemen not ettim.",
+      "exampleUz": "Sumkadagi kichik daftarni chiqarib, telefon raqamini darhol yozib oldim.",
+      "exampleRu": "Я достал маленький блокнот из сумки и сразу записал номер телефона.",
+      "topic": "Bog‘lovchi ki, sifat yasovchi -ki va olmosh -ki",
+      "cefrLevel": "A2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a2_10_1",
+      "front": "İyi ki",
+      "ipa": "[i-Yİ ki]",
+      "partOfSpeech": "ifade",
+      "backUz": "Yaxshiyamki / xayriyat (alohida yoziladi)",
+      "backRu": "Хорошо что, к счастью (пишется раздельно)",
+      "example": "İyi ki notlarımı akşamdan çantama koymuşum.",
+      "exampleUz": "Yaxshiyamki qaydlarimni kechqurundan sumkamga solib qo‘ygan ekanman.",
+      "exampleRu": "Хорошо, что я ещё с вечера положил записи в сумку."
+    },
+    {
+      "id": "fc_tr_a2_10_2",
+      "front": "Mademki",
+      "ipa": "[MA-dem-ki]",
+      "partOfSpeech": "bağlaç",
+      "backUz": "Modomiki / shunday ekan (qo‘shib yoziladi)",
+      "backRu": "Раз уж, коль скоро (пишется слитно)",
+      "example": "Mademki boş vaktimiz var, biraz kahve içelim.",
+      "exampleUz": "Modomiki bo‘sh vaqtimiz bor ekan, biroz qahva ichaylik.",
+      "exampleRu": "Раз уж у нас есть свободное время, давай выпьем кофе."
+    },
+    {
+      "id": "fc_tr_a2_10_3",
+      "front": "Oysaki",
+      "ipa": "[OY-sa-ki]",
+      "partOfSpeech": "bağlaç",
+      "backUz": "Holbuki / vaholanki (qo‘shib yoziladi)",
+      "backRu": "А ведь, тогда как (пишется слитно)",
+      "example": "Herkes onu sert sanıyor, oysaki çok kibar biri.",
+      "exampleUz": "Hamma uni qattiqqo‘l deb o‘ylaydi, holbuki juda muloyim inson.",
+      "exampleRu": "Все считают его строгим, а ведь он очень вежливый человек."
+    },
+    {
+      "id": "fc_tr_a2_10_4",
+      "front": "Benimki",
+      "ipa": "[be-nim-Kİ]",
+      "partOfSpeech": "zamir",
+      "backUz": "Meniki (egalik olmoshi -ki)",
+      "backRu": "Мой, моя, моё (местоименный -ki)",
+      "example": "Masadaki mavi dosya benimki, diğeri seninki.",
+      "exampleUz": "Stoldagi ko‘k papka meniki, narigisi seniki.",
+      "exampleRu": "Синяя папка на столе — моя, а другая — твоя."
+    },
+    {
+      "id": "fc_tr_a2_10_5",
+      "front": "Dünkü",
+      "ipa": "[dün-KÜ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Kechagi (-kü istisnosi)",
+      "backRu": "Вчерашний (исключение на -kü)",
+      "example": "Dünkü toplantıda önemli kararlar aldık.",
+      "exampleUz": "Kechagi yig‘ilishda muhim qarorlar qabul qildik.",
+      "exampleRu": "На вчерашнем совещании мы приняли важные решения."
+    },
+    {
+      "id": "fc_tr_a2_10_6",
+      "front": "Bugünkü",
+      "ipa": "[bu-gün-KÜ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Bugungi (-kü istisnosi)",
+      "backRu": "Сегодняшний (исключение на -kü)",
+      "example": "Bugünkü sunum saat ikide başlayacak.",
+      "exampleUz": "Bugungi taqdimot soat ikkida boshlanadi.",
+      "exampleRu": "Сегодняшняя презентация начнётся в два часа."
+    },
+    {
+      "id": "fc_tr_a2_10_7",
+      "front": "Karşıdaki",
+      "ipa": "[kar-şı-da-Kİ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Ro‘paradagi / qarshidagi",
+      "backRu": "Находящийся напротив",
+      "example": "Karşıdaki fırından her sabah taze simit alıyoruz.",
+      "exampleUz": "Ro‘paradagi nonvoyxonadan har tong issiq simit olamiz.",
+      "exampleRu": "Мы каждое утро покупаем свежие симиты в пекарне напротив."
+    },
+    {
+      "id": "fc_tr_a2_10_8",
+      "front": "Masadaki",
+      "ipa": "[ma-sa-da-Kİ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Stoldagi",
+      "backRu": "Находящийся на столе",
+      "example": "Masadaki belgeleri tarih sırasına göre dizdim.",
+      "exampleUz": "Stoldagi hujjatlarni sana tartibi bo‘yicha terib chiqdim.",
+      "exampleRu": "Я разложил документы на столе по порядку дат."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a2_10_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emel: Masada iki siyah anahtar ve iki çanta duruyor, hangisi sizinki?",
+        "Ahmet: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Suhbatda ham sifat yasovchi -ki, ham olmosh -ki ni to‘g‘ri qo‘llagan eng tabiiy javobni tanlang:",
+      "textRu": "Выберите наиболее естественный ответ, где верно употреблены и прилагательное -ki, и местоимение -ki:",
+      "options": [
+        "Sağ da ki anahtar benim ki, yan da ki çanta ise arkadaşımın ki.",
+        "Sağdaki anahtar benimki, yandaki çanta ise arkadaşımınki.",
+        "Sağdakı anahtar benimkı, yandakı çanta ise arkadaşımınkı.",
+        "Sağdaki anahtar benim, yandaki çanta ise arkadaşım ki."
+      ],
+      "correctIndex": 1,
+      "explanation": "Sifat yasovchi «-ki» (sağdaki, yandaki) va olmosh «-ki» (benimki, arkadaşımınki) qo‘shib yoziladi hamda qalin unlidan keyin ham «-ki» bo‘lib qoladi.",
+      "explanationRu": "Оба аффикса (sağdaki, yandaki и benimki, arkadaşımınki) пишутся слитно и не меняются на -kı после твёрдых гласных.",
+      "explanations": [
+        "Sifat va olmosh yasovchi «-ki» hech qachon alohida yozilmaydi.",
+        "To‘g‘ri! «sağdaki», «benimki», «yandaki» va «arkadaşımınki» to‘liq to‘g‘ri.",
+        "«-ki» qo‘shimchasi «-kı» shakliga o‘tmaydi (faqat «dünkü / bugünkü» istisno).",
+        "«arkadaşım ki» noto‘g‘ri — qaratqich kelishigi va qo‘shib yozish kerak: «arkadaşımınki»."
+      ]
+    },
+    {
+      "id": "q_tr_a2_10_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "«ki» bilan tuzilgan bog‘lovchi va iboralarni ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте союзы и выражения с «ki» с их точным переводом:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "oysaki",
+          "right": "holbuki / vaholanki"
+        },
+        {
+          "id": "p2",
+          "left": "mademki",
+          "right": "modomiki / shunday ekan"
+        },
+        {
+          "id": "p3",
+          "left": "sanki",
+          "right": "go‘yo / xuddi"
+        },
+        {
+          "id": "p4",
+          "left": "iyi ki",
+          "right": "yaxshiyamki / xayriyat"
+        }
+      ],
+      "explanation": "oysaki = holbuki, mademki = modomiki, sanki = go‘yo, iyi ki = yaxshiyamki (faqat «iyi ki» alohida yoziladi).",
+      "explanationRu": "oysaki — а ведь, mademki — раз уж, sanki — словно, iyi ki — хорошо что (раздельно)."
+    },
+    {
+      "id": "q_tr_a2_10_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Qaysi gapdagi «-ki» OLMOSH (ilgi zamiri) vazifasida kelib, oldin aytilgan otning o‘rnini bosgan?",
+      "textRu": "В каком предложении «-ki» выступает как местоименный аффикс (ilgi zamiri), заменяя существительное?",
+      "options": [
+        "Yarınki sınav için bütün konuları özetledim.",
+        "Köşedeki kafede her sabah taze çay içiyoruz.",
+        "Bizim otobüsümüz geldi, sizinki beş dakika sonra gelecek.",
+        "Hava o kadar soğuk ki eldivenlerimi hemen taktım."
+      ],
+      "correctIndex": 2,
+      "explanation": "«sizinki» so‘zi «sizin otobüsünüz» birikmasidagi «otobüs» otining o‘rnini bosib, egalik olmoshi vazifasini bajarmoqda.",
+      "explanationRu": "«sizinki» заменяет слово «otobüs» («sizin otobüsünüz»), то есть это местоименный аффикс -ki.",
+      "explanations": [
+        "«Yarınki» — vaqt bildiruvchi sifat yasovchi «-ki» (qaysi imtihon? ertangi).",
+        "«Köşedeki» — joy bildiruvchi sifat yasovchi «-ki» (qaysi kafe? burchakdagi).",
+        "To‘g‘ri! «sizinki» = «sizin otobüsünüz» — otning o‘rnini bosuvchi olmosh «-ki».",
+        "«o kadar ... ki» — ikki gapni bog‘lovchi alohida «ki»."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a2_10_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «-ki» imlosi hamda «kibar» so‘zining ma’nosi to‘g‘ri qo‘llangan gapni toping:",
+    "textRu": "Закрепление: выберите предложение, где верны и правописание «-ki», и значение слова «kibar»:",
+    "options": [
+      "Herkes yandaki ofisteki müdürü sert sanıyor, oysaki çok kibar biri ve yarınki sunumda bize destek olacak.",
+      "Herkes yan daki ofisteki müdürü sert sanıyor, oysa ki çok kibar biri ve yarınkı sunumda bize destek olacak.",
+      "Yandaki ofiste çalışan müdür çok kibar, bu yüzden kimseye yardım etmiyor.",
+      "Yandaki ofisdeki müdür iyiki geldi ama bugünki dosya benim ki değil."
+    ],
+    "correctIndex": 0,
+    "explanation": "«yandaki», «ofisteki», «oysaki», «yarınki» to‘g‘ri yozilgan va «kibar» (muloyim) ziddiyatli kontekstda tabiiy ishlatilgan.",
+    "explanationRu": "Формы «yandaki», «ofisteki», «oysaki», «yarınki» написаны без ошибок, а «kibar» верно употреблено в контрастном контексте с «oysaki».",
+    "explanations": [
+      "To‘g‘ri! Barcha «-ki» shakllari, «oysaki» ziddiyati va «kibar» so‘zi to‘liq to‘g‘ri.",
+      "«yan daki» qo‘shib («yandaki»), «oysaki» qo‘shib, «yarınki» esa «-ki» bilan yoziladi.",
+      "«kibar» — kibrli emas, muloyim degani; shuning uchun ikkinchi qism ma’noga zid.",
+      "«ofisdeki» emas «ofisteki», «iyiki» emas «iyi ki», «bugünki» emas «bugünkü», «benim ki» emas «benimki» bo‘ladi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "kibar",
+      "turkishMeaningUz": "muloyim / odobli / xushmuomala",
+      "turkishMeaningRu": "вежливый, галантный, деликатный",
+      "uzbekLookalike": "kibr / kibrli",
+      "uzbekMeaning": "mag‘rur, takabbur (TR: kibirli)",
+      "exampleTr": "Yandaki bölümün yeni müdürü çok kibar, herkese güler yüzle yaklaşıyor."
+    },
+    {
+      "turkish": "duymak",
+      "turkishMeaningUz": "eshitmoq / quloqqa chalinmoq",
+      "turkishMeaningRu": "слышать, узнавать",
+      "uzbekLookalike": "tuymoq",
+      "uzbekMeaning": "his qilmoq, sezmoq (TR: hissetmek)",
+      "exampleTr": "Koridordaki gürültüyü duydun mu? Yukarıdaki katta tamirat varmış."
+    }
+  ],
+  "coversAuditGaps": [
+    "Three-way distinction of Turkish ki: separate conjunction ki (plus lexicalized sanki/oysaki/mademki/belki), adjectival locative/temporal -ki (including dünkü/bugünkü exceptions), and pronominal -ki (benimki/seninki + buffer -n- before case suffixes)",
+    "Orthographic interference between Uzbek attached -ki/-gi and Turkish separate conjunction ki"
+  ],
+  "culturalNoteUz": "Turkiyadagi ofis va kundalik suhbatlarda «İyi ki varsın!» (Yaxshiyamki borsan!) va «İyi ki doğdun!» (Tug‘ilgan kuning muborak — so‘zma-so‘z: yaxshiyamki tug‘ilding!) iboralari samimiy minnatdorlik va tabrikning eng sevimli shakllaridir.",
+  "culturalNoteRu": "В Турции выражения «İyi ki varsın!» (Как хорошо, что ты есть!) и «İyi ki doğdun!» (С днём рождения!) — одни из самых тёплых и частых фраз благодарности и поздравления.",
+  "reviewStatus": "published"
+}

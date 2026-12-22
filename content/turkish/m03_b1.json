@@ -2179,9 +2179,10 @@
           "questionType": "writing_prompt",
           "evaluationMode": "self_assessed",
           "difficulty": "medium",
-          "text": "Internet provayderingizga 4–5 gapdan iborat rasmiy turkcha e-mail yozing: «Sayın Yetkili» bilan boshlang, uyingizda kechadan beri internet nosozligi («internet arızası») borligini va modemni qayta yoqqaningizni ayting, ertaga tushdan keyin texnik servis randevusi so‘rang va rasmiy xayrlashing.",
-          "textRu": "Напишите официальное письмо интернет-провайдеру из 4–5 предложений: начните с «Sayın Yetkili», опишите неисправность интернета («internet arızası») со вчерашнего дня и перезагрузку модема, попросите визит мастера на завтра после обеда и завершите вежливой формулой.",
-          "sampleResponse": "Sayın Yetkili,\nDairemizde dünden beri internet bağlantısı çalışmıyor. Modemi birkaç kez yeniden başlattım ancak internet arızası devam ediyor. Mümkünse yarın öğleden sonra için teknik servis randevusu oluşturabilir misiniz?\nYardımınız için teşekkür eder, iyi çalışmalar dilerim.\nSaygılarımla,\nSardor Karimov",
+          "minWords": 80,
+          "text": "Internet provayderingizga kamida 80 so‘zdan iborat rasmiy turkcha e-mail yozing: «Sayın Yetkili» bilan boshlang, uyingizda kechadan beri internet nosozligi («internet arızası») borligini va modemni qayta yoqqaningizni ayting, ertaga tushdan keyin texnik servis randevusi so‘rang va rasmiy xayrlashing.",
+          "textRu": "Напишите официальное письмо интернет-провайдеру (не менее 80 слов): начните с «Sayın Yetkili», опишите неисправность интернета («internet arızası») со вчерашнего дня и перезагрузку модема, попросите визит мастера на завтра после обеда и завершите вежливой формулой.",
+          "sampleResponse": "Sayın Yetkili,\n\nDairemizde dünden beri internet bağlantısı hiç çalışmıyor ve hem derslerimi hem de çevrim içi işlerimi aksamadan yürütemiyorum. Modemi birkaç kez kapatıp yeniden başlattım; ayrıca tüm kabloları ve bağlantı ışıklarını tek tek kontrol ettim ancak internet arızası hâlâ devam ediyor. Sorunun en kısa sürede incelenip giderilmesi benim için büyük önem taşıyor. Mümkünse yarın öğleden sonra 14.00 ile 17.00 saatleri arasında dairemiz için bir teknik servis randevusu oluşturabilir misiniz? Abone numaram 482915 olup güncel telefon ve adres bilgilerim sisteminizde kayıtlıdır. Randevu onayını yazılı olarak bildirmenizi rica ederim.\n\nYardımınız için teşekkür eder, iyi çalışmalar dilerim.\nSaygılarımla,\nSardor Karimov",
           "rubricCriteria": [
             {
               "id": "crit_tr_b1_06_greeting",

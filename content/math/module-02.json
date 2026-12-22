@@ -1,6 +1,7 @@
 {
   "courseId": "course_math_01",
   "roadmapOrderStart": 86,
+  "moduleTitleRu": "Проценты, пропорции и основы алгебры",
   "skills": [
     {
       "id": "skill_math_percent",
@@ -8,7 +9,9 @@
       "code": "MATH_PCT",
       "description": "Foizning ma’nosi, foiz masalalari va o‘sish-kamayishni hisoblash.",
       "order": 0,
-      "icon": "calculator"
+      "icon": "calculator",
+      "nameRu": "Проценты",
+      "descriptionRu": "Смысл процента, задачи на проценты и расчёт увеличения и уменьшения."
     },
     {
       "id": "skill_math_ratio",
@@ -16,7 +19,9 @@
       "code": "MATH_RATIO",
       "description": "Nisbat, proporsiya, masshtab va proporsional bo‘lish.",
       "order": 2,
-      "icon": "calculator"
+      "icon": "calculator",
+      "nameRu": "Отношение и пропорция",
+      "descriptionRu": "Отношение, пропорция, масштаб и пропорциональное деление."
     }
   ],
   "lessons": [
@@ -36,44 +41,108 @@
       "checks": [
         {
           "text": "300 ning 20% i nechaga teng?",
-          "options": ["60", "20", "600"],
+          "options": [
+            "60",
+            "20",
+            "600"
+          ],
           "correctIndex": 0,
           "explanation": "20% = 20/100 = 0,2. 300 × 0,2 = 60. Tekshirish: 300 ning 1% i 3, demak 20% i 20 × 3 = 60.",
           "checkpoint": "application",
-          "verify": "n(answer) === 300 * 20 / 100"
+          "verify": "n(answer) === 300 * 20 / 100",
+          "textRu": "Чему равны 20% от 300?",
+          "optionsRu": [
+            "60",
+            "20",
+            "600"
+          ],
+          "explanationRu": "20% = 20/100 = 0,2. 300 × 0,2 = 60. Проверка: 1% от 300 равен 3, значит 20% равны 20 × 3 = 60."
         },
         {
           "text": "40 soni 200 ning necha foizini tashkil etadi?",
-          "options": ["20%", "40%", "5%"],
+          "options": [
+            "20%",
+            "40%",
+            "5%"
+          ],
           "correctIndex": 0,
           "explanation": "Qism ÷ butun × 100%: 40 ÷ 200 = 0,2, keyin 0,2 × 100% = 20%.",
           "checkpoint": "application",
-          "verify": "n(answer.split('%')[0]) === 40 / 200 * 100"
+          "verify": "n(answer.split('%')[0]) === 40 / 200 * 100",
+          "textRu": "Сколько процентов число 40 составляет от 200?",
+          "optionsRu": [
+            "20%",
+            "40%",
+            "5%"
+          ],
+          "explanationRu": "Часть ÷ целое × 100%: 40 ÷ 200 = 0,2, затем 0,2 × 100% = 20%."
         },
         {
           "text": "250 ning 4% i nechaga teng?",
-          "options": ["10", "100", "4"],
+          "options": [
+            "10",
+            "100",
+            "4"
+          ],
           "correctIndex": 0,
           "explanation": "1% = 250 ÷ 100 = 2,5. Demak 4% = 4 × 2,5 = 10.",
           "checkpoint": "application",
-          "verify": "n(answer) === 250 * 4 / 100"
+          "verify": "n(answer) === 250 * 4 / 100",
+          "textRu": "Чему равны 4% от 250?",
+          "optionsRu": [
+            "10",
+            "100",
+            "4"
+          ],
+          "explanationRu": "1% = 250 ÷ 100 = 2,5. Значит 4% = 4 × 2,5 = 10."
         },
         {
           "text": "1% kasr sifatida nimaga teng?",
-          "options": ["1/100", "1/10", "1"],
+          "options": [
+            "1/100",
+            "1/10",
+            "1"
+          ],
           "correctIndex": 0,
           "explanation": "Foiz yuzdan birlar: 1% = 1/100 = 0,01. Tekshirish: 0,01 × 100 = 1.",
           "checkpoint": "retrieval",
-          "verify": "n(answer.split('/')[0]) / n(answer.split('/')[1]) === 1 / 100"
+          "verify": "n(answer.split('/')[0]) / n(answer.split('/')[1]) === 1 / 100",
+          "textRu": "Чему равен 1% в виде дроби?",
+          "optionsRu": [
+            "1/100",
+            "1/10",
+            "1"
+          ],
+          "explanationRu": "Процент — это сотая доля: 1% = 1/100 = 0,01. Проверка: 0,01 × 100 = 1."
         },
         {
           "text": "50% butunning qanday qismi?",
-          "options": ["Yarim", "Chorak", "To‘liq"],
+          "options": [
+            "Yarim",
+            "Chorak",
+            "To‘liq"
+          ],
           "correctIndex": 0,
           "explanation": "50% = 50/100 = 1/2, ya’ni butunning yarmi.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Какую часть целого составляют 50%?",
+          "optionsRu": [
+            "Половину",
+            "Четверть",
+            "Всё целое"
+          ],
+          "explanationRu": "50% = 50/100 = 1/2, то есть половина целого."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Основы процентов",
+      "summaryRu": "Понимание и вычисление процента как сотой доли целого.",
+      "hookRu": "Вы наверняка видели в магазине вывеску «Скидка 20%». На сколько подешевеет куртка за 100 000 сумов? Проценты учат работать с сотыми долями целого, и на этом уроке мы ответим на этот вопрос.",
+      "ruleRu": "1% = 1/100 = 0,01, то есть процент — это сотые доли. p% = p/100. Чтобы найти p процентов от числа: 1) умножьте число на p/100; 2) чтобы узнать, сколько процентов часть составляет от целого, вычислите часть ÷ целое × 100%.",
+      "exampleRu": "Простейший случай: 15% от 100 равно 15, так как 100 × 15/100 = 15. Теперь 15% от 200 равно 200 × 15/100 = 30. Проверка: 1% от 200 равен 2, значит 15% равны 15 × 2 = 30.",
+      "guidedRu": "Найдём 4% от 250. Удобно сначала найти 1%: 250 ÷ 100 = 2,5. Затем 4% = 4 × 2,5 = 10. Ошибка: умножить 250 на 4 и забыть разделить на 100 (250 × 4 = 1000); на самом деле 1000 ÷ 100 = 10. Дополнительный совет: результат должен быть значительно меньше половины от 250 — это сразу проверяет вычисление.",
+      "recallRu": "Процент — это сотые доли: 1% = 0,01, p% = p/100. p% от числа = число × p/100. Процент части = часть ÷ целое × 100%.",
+      "finishRu": "Вы научились записывать процент в виде дроби и находить процент от числа; на следующем уроке перейдём к задачам на скидки и рост."
     },
     {
       "id": "lesson_math_percent_problems_01",
@@ -91,45 +160,109 @@
       "checks": [
         {
           "text": "60 000 so‘mlik buyumga 10% chegirma qilindi. Yangi narx qancha?",
-          "options": ["54 000", "50 000", "66 000"],
+          "options": [
+            "54 000",
+            "50 000",
+            "66 000"
+          ],
           "correctIndex": 0,
           "explanation": "100% − 10% = 90% = 0,9. Yangi narx: 60 000 × 0,9 = 54 000. Chegirma summasi 6 000 so‘m.",
           "checkpoint": "application",
-          "verify": "Number(answer.replace(/\\s/g, '')) === 60000 * 0.9"
+          "verify": "Number(answer.replace(/\\s/g, '')) === 60000 * 0.9",
+          "textRu": "На товар стоимостью 60 000 сумов сделали скидку 10%. Какова новая цена?",
+          "optionsRu": [
+            "54 000",
+            "50 000",
+            "66 000"
+          ],
+          "explanationRu": "100% − 10% = 90% = 0,9. Новая цена: 60 000 × 0,9 = 54 000. Сумма скидки — 6 000 сумов."
         },
         {
           "text": "Son 50 dan 60 ga oshdi. Necha foiz oshdi?",
-          "options": ["20%", "10%", "25%"],
+          "options": [
+            "20%",
+            "10%",
+            "25%"
+          ],
           "correctIndex": 0,
           "explanation": "O‘sish = 60 − 50 = 10. O‘sish foizi = 10 ÷ 50 × 100% = 20%. Bo‘lish eski qiymatga, ya’ni 50 ga nisbatan olinadi.",
           "checkpoint": "application",
-          "verify": "n(answer.split('%')[0]) === (60 - 50) / 50 * 100"
+          "verify": "n(answer.split('%')[0]) === (60 - 50) / 50 * 100",
+          "textRu": "Число выросло с 50 до 60. На сколько процентов оно выросло?",
+          "optionsRu": [
+            "20%",
+            "10%",
+            "25%"
+          ],
+          "explanationRu": "Прирост = 60 − 50 = 10. Процент роста = 10 ÷ 50 × 100% = 20%. Делим именно на старое значение, то есть на 50."
         },
         {
           "text": "200 000 so‘m omonat yiliga 5% o‘sadi. Bir yildan keyin qancha bo‘ladi?",
-          "options": ["210 000", "205 000", "220 000"],
+          "options": [
+            "210 000",
+            "205 000",
+            "220 000"
+          ],
           "correctIndex": 0,
           "explanation": "O‘sish koeffitsiyenti: 1 + 5/100 = 1,05. Yangi summa: 200 000 × 1,05 = 210 000.",
           "checkpoint": "application",
-          "verify": "Number(answer.replace(/\\s/g, '')) === 210000"
+          "verify": "Number(answer.replace(/\\s/g, '')) === 210000",
+          "textRu": "Вклад 200 000 сумов растёт на 5% в год. Сколько станет через год?",
+          "optionsRu": [
+            "210 000",
+            "205 000",
+            "220 000"
+          ],
+          "explanationRu": "Коэффициент роста: 1 + 5/100 = 1,05. Новая сумма: 200 000 × 1,05 = 210 000."
         },
         {
           "text": "20% chegirma narxni necha marta kamaytiradi?",
-          "options": ["0,8 marta", "0,2 marta", "1,2 marta"],
+          "options": [
+            "0,8 marta",
+            "0,2 marta",
+            "1,2 marta"
+          ],
           "correctIndex": 0,
           "explanation": "100% − 20% = 80% = 0,8. Yangi narx = eski × 0,8, demak narx 0,8 marta bo‘ladi.",
           "checkpoint": "retrieval",
-          "verify": "n(answer.split(' ')[0]) === 0.8"
+          "verify": "n(answer.split(' ')[0]) === 0.8",
+          "textRu": "Во сколько раз скидка 20% изменяет цену (на какой множитель она умножается)?",
+          "optionsRu": [
+            "В 0,8 раза",
+            "В 0,2 раза",
+            "В 1,2 раза"
+          ],
+          "explanationRu": "100% − 20% = 80% = 0,8. Новая цена = старая × 0,8, то есть цена составляет 0,8 от прежней."
         },
         {
           "text": "Narx 25% oshdi. Yangi narx eskisidan necha foiz katta?",
-          "options": ["25%", "125%", "75%"],
+          "options": [
+            "25%",
+            "125%",
+            "75%"
+          ],
           "correctIndex": 0,
           "explanation": "100% + 25% = 125%. Yangi narx eskisining 125% ini tashkil qiladi, demak eskisidan 25% katta.",
           "checkpoint": "retrieval",
-          "verify": "n(answer.split('%')[0]) === 25"
+          "verify": "n(answer.split('%')[0]) === 25",
+          "textRu": "Цена выросла на 25%. На сколько процентов новая цена больше старой?",
+          "optionsRu": [
+            "25%",
+            "125%",
+            "75%"
+          ],
+          "explanationRu": "100% + 25% = 125%. Новая цена составляет 125% от старой, значит она больше старой на 25%."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Задачи на проценты",
+      "summaryRu": "Вычисление скидок, увеличения и уменьшения с помощью процентов.",
+      "hookRu": "Цена была 80 000 сумов, сделали скидку 25%. Какой станет новая цена? В задачах на проценты важно не только вычислять, но и видеть разницу «до и после». На этом уроке мы научимся рассчитывать скидки, рост и снижение.",
+      "ruleRu": "Увеличение: новое = старое × (1 + p/100). Уменьшение: новое = старое × (1 − p/100). Здесь p — число процентов, а 1 ± p/100 — коэффициент: при росте он больше 1, при уменьшении — меньше 1. Цена после скидки = цена × (100 − p)/100. Процент роста = (новое − старое) ÷ старое × 100%, то есть рост измеряется относительно исходного значения.",
+      "exampleRu": "Простейший случай: при скидке 10% получаем 100 − 10 = 90, новая цена равна старой × 0,9. Теперь скидка 25% на 80 000 сумов: 80 000 × 0,75 = 60 000. Проверка: сумма скидки 80 000 × 25/100 = 20 000, 80 000 − 20 000 = 60 000.",
+      "guidedRu": "В задаче на скидку есть два пути: сначала найти сумму скидки и вычесть её, или сразу умножить на (100 − p)%. Оба дают одинаковый результат. Ошибка: считать две последовательные скидки по 20% «скидкой 40%»; на самом деле 0,8 × 0,8 = 0,64, то есть общее снижение составляет лишь 36%. Дополнительный совет: при последовательных изменениях не складывайте проценты, а перемножайте коэффициенты.",
+      "recallRu": "Увеличение: × (1 + p/100). Уменьшение: × (1 − p/100). Процент роста вычисляется относительно старого значения.",
+      "finishRu": "Вы научились рассчитывать скидки и рост в процентах; на уроке об отношениях этот навык обобщится с помощью пропорций."
     },
     {
       "id": "lesson_math_ratio_01",
@@ -147,43 +280,107 @@
       "checks": [
         {
           "text": "3 : 4 nisbatda birinchi qism 6 bo‘lsa, ikkinchi qism nechchi bo‘ladi?",
-          "options": ["8", "7", "12"],
+          "options": [
+            "8",
+            "7",
+            "12"
+          ],
           "correctIndex": 0,
           "explanation": "Birinchi qism 2 marta kattalashdi (3 → 6), nisbat saqlanishi uchun ikkinchisi ham: 4 × 2 = 8. Tekshirish: 6 : 8 = 3 : 4.",
           "checkpoint": "application",
-          "verify": "n(answer) === 6 * 4 / 3"
+          "verify": "n(answer) === 6 * 4 / 3",
+          "textRu": "Если в отношении 3 : 4 первая величина равна 6, чему равна вторая величина?",
+          "optionsRu": [
+            "8",
+            "7",
+            "12"
+          ],
+          "explanationRu": "Первая величина увеличилась в 2 раза (3 → 6), чтобы отношение сохранилось, вторую тоже умножаем на 2: 4 × 2 = 8. Проверка: 6 : 8 = 3 : 4."
         },
         {
           "text": "x/5 = 6/10 proporsiyada x nechaga teng?",
-          "options": ["3", "6", "12"],
+          "options": [
+            "3",
+            "6",
+            "12"
+          ],
           "correctIndex": 0,
           "explanation": "Ko‘ndalang ko‘paytiramiz: 10x = 5 × 6 = 30, demak x = 3. Tekshirish: 3/5 = 6/10.",
           "checkpoint": "application",
-          "verify": "n(answer) === 5 * 6 / 10"
+          "verify": "n(answer) === 5 * 6 / 10",
+          "textRu": "Чему равно x в пропорции x/5 = 6/10?",
+          "optionsRu": [
+            "3",
+            "6",
+            "12"
+          ],
+          "explanationRu": "Умножаем крест-накрест: 10x = 5 × 6 = 30, значит x = 3. Проверка: 3/5 = 6/10."
         },
         {
           "text": "12 ta olma va 18 ta nok. Olma : nok nisbati qisqartirilganda?",
-          "options": ["2 : 3", "3 : 2", "12 : 18"],
+          "options": [
+            "2 : 3",
+            "3 : 2",
+            "12 : 18"
+          ],
           "correctIndex": 0,
           "explanation": "Ikkala sonni umumiy bo‘luvchi 6 ga bo‘lamiz: 12 ÷ 6 = 2, 18 ÷ 6 = 3. Natija 2 : 3.",
           "checkpoint": "application",
-          "verify": "n(answer.split(' : ')[0]) / n(answer.split(' : ')[1]) === 12 / 18"
+          "verify": "n(answer.split(' : ')[0]) / n(answer.split(' : ')[1]) === 12 / 18",
+          "textRu": "Есть 12 яблок и 18 груш. Чему равно сокращённое отношение яблок к грушам?",
+          "optionsRu": [
+            "2 : 3",
+            "3 : 2",
+            "12 : 18"
+          ],
+          "explanationRu": "Делим оба числа на общий делитель 6: 12 ÷ 6 = 2, 18 ÷ 6 = 3. Результат 2 : 3."
         },
         {
           "text": "a : b nisbatda b nimani bildiradi?",
-          "options": ["Ikkinchi miqdorning qismlar sonini", "Birinchi miqdorning qismlar sonini", "Jami qismlarni"],
+          "options": [
+            "Ikkinchi miqdorning qismlar sonini",
+            "Birinchi miqdorning qismlar sonini",
+            "Jami qismlarni"
+          ],
           "correctIndex": 0,
           "explanation": "Nisbatning o‘ng hadi b ikkinchi miqdorning qismlar sonini bildiradi; chap had a esa birinchi miqdorniki.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Что обозначает b в отношении a : b?",
+          "optionsRu": [
+            "Количество частей второй величины",
+            "Количество частей первой величины",
+            "Общее количество частей"
+          ],
+          "explanationRu": "Правый член отношения b показывает число частей второй величины, а левый член a — первой величины."
         },
         {
           "text": "Proporsiyada o‘rta hadlar ko‘paytmasi nimaga teng?",
-          "options": ["Chetki hadlar ko‘paytmasiga", "Hadlar yig‘indisiga", "Nisbatlar farqiga"],
+          "options": [
+            "Chetki hadlar ko‘paytmasiga",
+            "Hadlar yig‘indisiga",
+            "Nisbatlar farqiga"
+          ],
           "correctIndex": 0,
           "explanation": "a/b = c/d da chetki hadlar a va d, o‘rta hadlar b va c. Ko‘ndalang ko‘paytirsak, a·d = b·c: demak o‘rta hadlar ko‘paytmasi chetki hadlar ko‘paytmasiga teng.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Чему равно произведение средних членов пропорции?",
+          "optionsRu": [
+            "Произведению крайних членов",
+            "Сумме членов",
+            "Разности отношений"
+          ],
+          "explanationRu": "В пропорции a/b = c/d крайние члены — a и d, средние — b и c. При перекрёстном умножении a·d = b·c: произведение средних членов равно произведению крайних."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Отношение и пропорция",
+      "summaryRu": "Соотношение частей двух величин и основное свойство пропорции.",
+      "hookRu": "Рецепт коктейля: 2 части сока и 3 части воды. Сколько каждого ингредиента нужно, чтобы приготовить 10 стаканов напитка? Отношение сохраняет соотношение между частями, а на этом уроке мы научимся с ним работать.",
+      "ruleRu": "Отношение a : b показывает количество частей двух величин: a — части первой величины, b — части второй величины. Если составлена пропорция a/b = c/d, то a·d = b·c, то есть произведение крайних членов равно произведению средних членов. Чтобы сохранить отношение, умножайте или делите обе части на одно и то же число.",
+      "exampleRu": "Простейший случай: если в отношении 2 : 3 умножить обе части на 2, получится 4 : 6 — соотношение не меняется. Теперь для 10 стаканов: всего 2 + 3 = 5 частей, одна часть = 10 ÷ 5 = 2 стакана. Сока 2 × 2 = 4, воды 3 × 2 = 6. Проверка: 4 + 6 = 10 и 4 : 6 = 2 : 3.",
+      "guidedRu": "Найдём неизвестное в пропорции x/5 = 6/10. Умножим крест-накрест: 10x = 5 × 6 = 30, значит x = 3. Проверка: 3/5 = 6/10. Ошибка: принимать число частей за общее количество; например, в отношении 2 : 3 всего 5 частей, а не 2 и не 3. Дополнительный совет: подставьте найденное значение в исходную пропорцию для проверки.",
+      "recallRu": "Отношение — это соотношение частей. В пропорции произведение крайних членов равно произведению средних членов.",
+      "finishRu": "Вы научились упрощать отношения и находить неизвестный член пропорции; на следующем уроке применим это к масштабу."
     },
     {
       "id": "lesson_math_scale_01",
@@ -201,44 +398,108 @@
       "checks": [
         {
           "text": "Masshtab 1 : 200 000. Xaritada 4 sm real necha km?",
-          "options": ["8", "4", "20"],
+          "options": [
+            "8",
+            "4",
+            "20"
+          ],
           "correctIndex": 0,
           "explanation": "4 × 200 000 = 800 000 sm. 1 km = 100 000 sm, demak 800 000 ÷ 100 000 = 8 km.",
           "checkpoint": "application",
-          "verify": "n(answer) === 4 * 200000 / 100000"
+          "verify": "n(answer) === 4 * 200000 / 100000",
+          "textRu": "Масштаб 1 : 200 000. Скольким реальным километрам соответствуют 4 см на карте?",
+          "optionsRu": [
+            "8",
+            "4",
+            "20"
+          ],
+          "explanationRu": "4 × 200 000 = 800 000 см. В 1 км 100 000 см, значит 800 000 ÷ 100 000 = 8 км."
         },
         {
           "text": "30 ta konfet 2 : 3 nisbatda bo‘lindi. Katta qism nechta?",
-          "options": ["18", "12", "15"],
+          "options": [
+            "18",
+            "12",
+            "15"
+          ],
           "correctIndex": 0,
           "explanation": "Jami qismlar: 2 + 3 = 5. Bir qism = 30 ÷ 5 = 6. Katta qism 3 × 6 = 18. Tekshirish: 12 + 18 = 30.",
           "checkpoint": "application",
-          "verify": "n(answer) === 30 * 3 / 5"
+          "verify": "n(answer) === 30 * 3 / 5",
+          "textRu": "30 конфет разделили в отношении 2 : 3. Сколько конфет в большей части?",
+          "optionsRu": [
+            "18",
+            "12",
+            "15"
+          ],
+          "explanationRu": "Всего частей: 2 + 3 = 5. Одна часть = 30 ÷ 5 = 6. Большая часть: 3 × 6 = 18. Проверка: 12 + 18 = 30."
         },
         {
           "text": "1 : 50 masshtabdagi chizmada 6 sm real necha sm?",
-          "options": ["300", "56", "50"],
+          "options": [
+            "300",
+            "56",
+            "50"
+          ],
           "correctIndex": 0,
           "explanation": "Masshtab 1 : 50, ya’ni 1 sm chizma = 50 sm real. 6 × 50 = 300 sm. Tekshirish: 300 ÷ 50 = 6.",
           "checkpoint": "application",
-          "verify": "n(answer) === 6 * 50"
+          "verify": "n(answer) === 6 * 50",
+          "textRu": "На чертеже в масштабе 1 : 50 отрезок равен 6 см. Сколько это сантиметров в реальности?",
+          "optionsRu": [
+            "300",
+            "56",
+            "50"
+          ],
+          "explanationRu": "Масштаб 1 : 50 означает, что 1 см на чертеже = 50 см в реальности. 6 × 50 = 300 см. Проверка: 300 ÷ 50 = 6."
         },
         {
           "text": "Masshtab 1 : k nimani bildiradi?",
-          "options": ["Chizmadagi 1 birlik = real k birlik", "Real 1 birlik = chizmadagi k birlik", "Chizmada k ta obyekt"],
+          "options": [
+            "Chizmadagi 1 birlik = real k birlik",
+            "Real 1 birlik = chizmadagi k birlik",
+            "Chizmada k ta obyekt"
+          ],
           "correctIndex": 0,
           "explanation": "Masshtab chizma o‘lchamining real o‘lchamga nisbati: chizmadagi 1 birlik real k birlikka teng.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Что означает масштаб 1 : k?",
+          "optionsRu": [
+            "1 единица на чертеже = k реальных единиц",
+            "1 реальная единица = k единиц на чертеже",
+            "На чертеже k объектов"
+          ],
+          "explanationRu": "Масштаб — это отношение размера на чертеже к реальному размеру: 1 единица на чертеже равна k реальным единицам."
         },
         {
           "text": "120 ni 1 : 3 nisbatda bo‘lsak, kichik qism nechta?",
-          "options": ["30", "90", "40"],
+          "options": [
+            "30",
+            "90",
+            "40"
+          ],
           "correctIndex": 0,
           "explanation": "Jami qismlar: 1 + 3 = 4. Bir qism = 120 ÷ 4 = 30. Kichik qism 30, katta qism 90. Tekshirish: 30 + 90 = 120.",
           "checkpoint": "retrieval",
-          "verify": "n(answer) === 120 / 4"
+          "verify": "n(answer) === 120 / 4",
+          "textRu": "Если разделить 120 в отношении 1 : 3, чему равна меньшая часть?",
+          "optionsRu": [
+            "30",
+            "90",
+            "40"
+          ],
+          "explanationRu": "Всего частей: 1 + 3 = 4. Одна часть = 120 ÷ 4 = 30. Меньшая часть 30, большая — 90. Проверка: 30 + 90 = 120."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Масштаб и пропорциональное деление",
+      "summaryRu": "Масштаб карты и деление величины на части в данном отношении.",
+      "hookRu": "На карте 1 см соответствует 5 км. Если расстояние между двумя городами на карте составляет 7 см, каково реальное расстояние? Масштаб — практическое применение отношения, и на этом уроке мы научимся с ним работать.",
+      "ruleRu": "Масштаб 1 : k означает, что 1 единица на чертеже равна k реальным единицам. Деление числа N на части в отношении a : b : c: 1) всего частей = a + b + c; 2) одна часть = N ÷ (a + b + c); 3) умножьте величину одной части на каждое число отношения.",
+      "exampleRu": "Простейший пример: в масштабе 1 : 100 длина 2 см = 200 см = 2 м. Теперь 1 : 500 000: 3 см = 3 × 500 000 = 1 500 000 см. Поскольку 1 км = 100 000 см, получаем 1 500 000 ÷ 100 000 = 15 км. Проверка: 15 км = 15 × 100 000 = 1 500 000 см.",
+      "guidedRu": "Разделим 30 конфет в отношении 2 : 3. Всего частей: 2 + 3 = 5. Одна часть = 30 ÷ 5 = 6. Меньшая часть 2 × 6 = 12, большая часть 3 × 6 = 18. Ошибка: при переводе см в км забыть разделить на 100 000; помните, что 1 км = 100 000 см. Дополнительный совет: проверьте сумму частей — 12 + 18 = 30.",
+      "recallRu": "Масштаб 1 : k — 1 единица на чертеже равна k реальным единицам. При пропорциональном делении одна часть = всего ÷ сумма частей.",
+      "finishRu": "Вы освоили масштаб и пропорциональное деление; на уроке алгебры обобщим это с помощью переменных."
     },
     {
       "id": "lesson_math_algebra_intro_01",
@@ -256,43 +517,107 @@
       "checks": [
         {
           "text": "x + 7 = 15 bo‘lsa, x nechaga teng?",
-          "options": ["8", "7", "22"],
+          "options": [
+            "8",
+            "7",
+            "22"
+          ],
           "correctIndex": 0,
           "explanation": "Ikkala tomondan 7 ayiramiz: x = 15 − 7 = 8. Tekshirish: 8 + 7 = 15.",
           "checkpoint": "application",
-          "verify": "n(answer) === 15 - 7"
+          "verify": "n(answer) === 15 - 7",
+          "textRu": "Если x + 7 = 15, чему равно x?",
+          "optionsRu": [
+            "8",
+            "7",
+            "22"
+          ],
+          "explanationRu": "Вычитаем 7 из обеих частей: x = 15 − 7 = 8. Проверка: 8 + 7 = 15."
         },
         {
           "text": "3x = 21 bo‘lsa, x nechaga teng?",
-          "options": ["7", "18", "63"],
+          "options": [
+            "7",
+            "18",
+            "63"
+          ],
           "correctIndex": 0,
           "explanation": "Ikkala tomonni 3 ga bo‘lamiz: x = 21 ÷ 3 = 7. Tekshirish: 3 × 7 = 21.",
           "checkpoint": "application",
-          "verify": "n(answer) === 21 / 3"
+          "verify": "n(answer) === 21 / 3",
+          "textRu": "Если 3x = 21, чему равно x?",
+          "optionsRu": [
+            "7",
+            "18",
+            "63"
+          ],
+          "explanationRu": "Делим обе части на 3: x = 21 ÷ 3 = 7. Проверка: 3 × 7 = 21."
         },
         {
           "text": "2x + 5 = 13 bo‘lsa, x nechaga teng?",
-          "options": ["4", "9", "6"],
+          "options": [
+            "4",
+            "9",
+            "6"
+          ],
           "correctIndex": 0,
           "explanation": "Avval 5 ni ayiramiz: 2x = 13 − 5 = 8. Keyin 2 ga bo‘lamiz: x = 4. Tekshirish: 2 × 4 + 5 = 13.",
           "checkpoint": "application",
-          "verify": "n(answer) === (13 - 5) / 2"
+          "verify": "n(answer) === (13 - 5) / 2",
+          "textRu": "Если 2x + 5 = 13, чему равно x?",
+          "optionsRu": [
+            "4",
+            "9",
+            "6"
+          ],
+          "explanationRu": "Сначала вычитаем 5: 2x = 13 − 5 = 8. Затем делим на 2: x = 4. Проверка: 2 × 4 + 5 = 13."
         },
         {
           "text": "3x + 2x ifodani soddalashtiring.",
-          "options": ["5x", "6x", "5x²"],
+          "options": [
+            "5x",
+            "6x",
+            "5x²"
+          ],
           "correctIndex": 0,
           "explanation": "O‘xshash hadlar bir xil harf qismiga ega, shuning uchun koeffitsiyentlar qo‘shiladi: 3x + 2x = (3 + 2)x = 5x.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Упростите выражение 3x + 2x.",
+          "optionsRu": [
+            "5x",
+            "6x",
+            "5x²"
+          ],
+          "explanationRu": "Подобные слагаемые имеют одинаковую буквенную часть, поэтому коэффициенты складываются: 3x + 2x = (3 + 2)x = 5x."
         },
         {
           "text": "O‘zgaruvchi nima?",
-          "options": ["Noma’lum sonni bildiruvchi harf", "Doimiy ma’lum son", "Amal belgisi"],
+          "options": [
+            "Noma’lum sonni bildiruvchi harf",
+            "Doimiy ma’lum son",
+            "Amal belgisi"
+          ],
           "correctIndex": 0,
           "explanation": "O‘zgaruvchi (masalan, x) noma’lum sonni bildiruvchi belgi; u masalaga qarab turli qiymat olishi mumkin.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Что такое переменная?",
+          "optionsRu": [
+            "Буква, обозначающая неизвестное число",
+            "Постоянное известное число",
+            "Знак действия"
+          ],
+          "explanationRu": "Переменная (например, x) — это символ, обозначающий неизвестное число; в зависимости от задачи она может принимать разные значения."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Основы алгебры",
+      "summaryRu": "Переменная, выражение и приведение подобных слагаемых.",
+      "hookRu": "«Я задумал число, прибавил 5 и получил 12.» Какое это было число? Обозначим неизвестное число буквой x: x + 5 = 12. Алгебра решает такие задачи общим методом, и на этом уроке мы с неё начнём.",
+      "ruleRu": "Переменная (x, a, y) обозначает неизвестное число. Выражение: 3x + 2, где 3x = 3 × x. Порядок действий: сначала скобки, затем умножение и деление, в конце сложение и вычитание. Подобные слагаемые имеют одинаковую буквенную часть: 3x + 2x = 5x.",
+      "exampleRu": "Простейший случай: x + 5 = 12, значит x = 12 − 5 = 7. Теперь 2x + 3 = 11: вычтем 3 из обеих частей, получим 2x = 8; разделим обе части на 2, получим x = 4. Проверка: 2 × 4 + 3 = 11.",
+      "guidedRu": "Если в выражении 3x + 2 дано x = 4, подставляем 4 вместо буквы и соблюдаем порядок действий: 3 × 4 + 2 = 14. Ошибка: читать 3x как «3 и x» и складывать 3 + 4 = 7; на самом деле 3x = 3 × x — это произведение. Дополнительный совет: сначала выполните умножение, затем сложение.",
+      "recallRu": "Переменная — это неизвестное число. Подобные слагаемые можно складывать. В уравнении к обеим частям применяют одно и то же действие.",
+      "finishRu": "Вы начали работать с переменными и выражениями; на следующем уроке научимся полноценно решать уравнения."
     },
     {
       "id": "lesson_math_linear_eq_01",
@@ -310,43 +635,107 @@
       "checks": [
         {
           "text": "4x − 3 = 17 tenglamani yeching.",
-          "options": ["5", "4", "20"],
+          "options": [
+            "5",
+            "4",
+            "20"
+          ],
           "correctIndex": 0,
           "explanation": "3 ni o‘ng tomonga o‘tkazamiz: 4x = 17 + 3 = 20. 4 ga bo‘lamiz: x = 5. Tekshirish: 4 × 5 − 3 = 17.",
           "checkpoint": "application",
-          "verify": "n(answer) === (17 + 3) / 4"
+          "verify": "n(answer) === (17 + 3) / 4",
+          "textRu": "Решите уравнение 4x − 3 = 17.",
+          "optionsRu": [
+            "5",
+            "4",
+            "20"
+          ],
+          "explanationRu": "Переносим 3 в правую часть: 4x = 17 + 3 = 20. Делим на 4: x = 5. Проверка: 4 × 5 − 3 = 17."
         },
         {
           "text": "2(x + 3) = 14 bo‘lsa, x nechaga teng?",
-          "options": ["4", "5", "7"],
+          "options": [
+            "4",
+            "5",
+            "7"
+          ],
           "correctIndex": 0,
           "explanation": "Avval 2 ga bo‘lamiz: x + 3 = 7, demak x = 4. Tekshirish: 2(4 + 3) = 14.",
           "checkpoint": "application",
-          "verify": "n(answer) === 14 / 2 - 3"
+          "verify": "n(answer) === 14 / 2 - 3",
+          "textRu": "Если 2(x + 3) = 14, чему равно x?",
+          "optionsRu": [
+            "4",
+            "5",
+            "7"
+          ],
+          "explanationRu": "Сначала делим на 2: x + 3 = 7, значит x = 4. Проверка: 2(4 + 3) = 14."
         },
         {
           "text": "7x + 2 = 3x + 18 bo‘lsa, x nechaga teng?",
-          "options": ["4", "5", "2"],
+          "options": [
+            "4",
+            "5",
+            "2"
+          ],
           "correctIndex": 0,
           "explanation": "x li hadlarni bir tomonga, sonlarni boshqa tomonga yig‘amiz: 7x − 3x = 18 − 2, demak 4x = 16 va x = 4. Tekshirish: 7 × 4 + 2 = 30, 3 × 4 + 18 = 30.",
           "checkpoint": "application",
-          "verify": "n(answer) === (18 - 2) / (7 - 3)"
+          "verify": "n(answer) === (18 - 2) / (7 - 3)",
+          "textRu": "Если 7x + 2 = 3x + 18, чему равно x?",
+          "optionsRu": [
+            "4",
+            "5",
+            "2"
+          ],
+          "explanationRu": "Собираем члены с x в одной части, числа — в другой: 7x − 3x = 18 − 2, значит 4x = 16 и x = 4. Проверка: 7 × 4 + 2 = 30, 3 × 4 + 18 = 30."
         },
         {
           "text": "Tenglamada hadni boshqa tomonga o‘tkazganda nima o‘zgaradi?",
-          "options": ["Ishorasi", "Faqat koeffitsiyenti", "Hech narsa"],
+          "options": [
+            "Ishorasi",
+            "Faqat koeffitsiyenti",
+            "Hech narsa"
+          ],
           "correctIndex": 0,
           "explanation": "Had boshqa tomonga qarama-qarshi ishora bilan o‘tadi, chunki ikkala tomondan bir xil son ayiriladi: x + 3 = 7 → x = 7 − 3.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Что меняется при переносе члена уравнения в другую часть?",
+          "optionsRu": [
+            "Его знак",
+            "Только его коэффициент",
+            "Ничего"
+          ],
+          "explanationRu": "Член переносится в другую часть с противоположным знаком, так как из обеих частей вычитается одно и то же число: x + 3 = 7 → x = 7 − 3."
         },
         {
           "text": "ax + b = c tenglamada a = 0 bo‘lsa nima bo‘ladi?",
-          "options": ["Tenglama chiziqli bo‘lmay qoladi", "x = c/b", "x = 0"],
+          "options": [
+            "Tenglama chiziqli bo‘lmay qoladi",
+            "x = c/b",
+            "x = 0"
+          ],
           "correctIndex": 0,
           "explanation": "a = 0 bo‘lsa x hadi yo‘qoladi: 0 × x + b = c, ya’ni b = c qolaveradi. U to‘g‘ri bo‘lsa cheksiz yechim, bo‘lmasa yechim yo‘q; tenglama chiziqli bo‘lmay qoladi.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Что произойдёт в уравнении ax + b = c, если a = 0?",
+          "optionsRu": [
+            "Уравнение перестанет быть линейным",
+            "x = c/b",
+            "x = 0"
+          ],
+          "explanationRu": "Если a = 0, член с x исчезает: 0 × x + b = c, то есть остаётся b = c. Если равенство верно — бесконечно много решений, если нет — решений нет; уравнение перестаёт быть линейным."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Линейные уравнения",
+      "summaryRu": "Решение и проверка уравнений вида ax + b = c.",
+      "hookRu": "Такси: посадка стоит 5 000 сумов и каждый километр — 2 000 сумов. Если вы заплатили 15 000 сумов, сколько километров вы проехали? Это находится с помощью уравнения 5 000 + 2 000x = 15 000. На этом уроке мы научимся решать линейные уравнения.",
+      "ruleRu": "Если к обеим частям уравнения применить одно и то же действие (сложение, вычитание, умножение, деление), равенство сохраняется. При переносе члена из одной части в другую его знак меняется на противоположный. В уравнении ax + b = c числа a, b, c известны, x — неизвестное; тогда x = (c − b)/a при a ≠ 0.",
+      "exampleRu": "Простейший пример: x + 3 = 7 → x = 7 − 3 = 4. Теперь задача про такси: 5 000 + 2 000x = 15 000. Вычитаем 5 000 из обеих частей: 2 000x = 10 000. Делим на 2 000: x = 5 км. Проверка: 5 000 + 2 000 × 5 = 15 000.",
+      "guidedRu": "Решим 2(x + 3) = 14. Если есть скобки, сначала раскрываем их: 2x + 6 = 14. Затем 2x = 8 и x = 4. Проверка: 2(4 + 3) = 14. Ошибка: при переносе члена забыть поменять знак минус; член переносится в другую часть с противоположным знаком. Дополнительный совет: после решения подставьте ответ в исходное уравнение для проверки.",
+      "recallRu": "В уравнении член переносится с противоположным знаком. Проверяйте решение подстановкой в исходное уравнение.",
+      "finishRu": "Вы научились решать линейные уравнения; в следующих модулях перейдём к системам уравнений и функциям."
     }
   ]
 }

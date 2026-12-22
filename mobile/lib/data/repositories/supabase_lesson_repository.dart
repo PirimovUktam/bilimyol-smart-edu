@@ -476,6 +476,9 @@ class SupabaseLessonRepository implements ILessonRepository {
       turkishSpeaking: _turkishSpeaking(
         raw['turkishSpeaking'] ?? raw['turkish_speaking'],
       ),
+      turkishVocabBank: _turkishVocabBank(
+        raw['turkishVocabBank'] ?? raw['turkish_vocab_bank'],
+      ),
       interactiveQuestion: rawQuestion is Map
           ? _question(
               Map<String, dynamic>.from(rawQuestion),
@@ -549,6 +552,37 @@ class SupabaseLessonRepository implements ILessonRepository {
       correctOptionIndex: ((m['correctOptionIndex'] ?? m['correct_option_index']) as num?)?.toInt() ?? 0,
       explanationUz: (m['explanationUz'] ?? m['explanation_uz'])?.toString() ?? '',
       explanationRu: (m['explanationRu'] ?? m['explanation_ru'])?.toString() ?? '',
+    );
+  }
+
+  static TurkishVocabBank? _turkishVocabBank(Object? value) {
+    if (value is! Map) return null;
+    final m = Map<String, dynamic>.from(value);
+    final rawItems = m['items'];
+    if (rawItems is! List || rawItems.isEmpty) return null;
+    final items = rawItems
+        .whereType<Map>()
+        .map((entry) {
+          final item = Map<String, dynamic>.from(entry);
+          return TurkishVocabBankItem(
+            id: _string(item['id']),
+            lemma: _string(item['lemma']),
+            pos: _string(item['pos']),
+            uz: _string(item['uz']),
+            ru: _string(item['ru']),
+            exampleTr: _string(item['exampleTr'] ?? item['example_tr']),
+            exampleUz: _string(item['exampleUz'] ?? item['example_uz']),
+            exampleRu: _string(item['exampleRu'] ?? item['example_ru']),
+            topic: _string(item['topic']),
+            cefrLevel: _string(item['cefrLevel'] ?? item['cefr_level']),
+          );
+        })
+        .where((e) => e.lemma.isNotEmpty)
+        .toList(growable: false);
+    if (items.isEmpty) return null;
+    return TurkishVocabBank(
+      audioSrc: (m['audioSrc'] ?? m['audio_src'])?.toString(),
+      items: items,
     );
   }
 
@@ -688,11 +722,15 @@ class SupabaseLessonRepository implements ILessonRepository {
       officialCefrDisclaimerRu:
           raw['officialCefrDisclaimerRu'] as String? ??
           raw['official_cefr_disclaimer_ru'] as String?,
+      translationSource:
+          raw['translationSource'] as String? ??
+          raw['translation_source'] as String? ??
+          (raw['metadata'] as Map?)?['translationSource'] as String? ??
+          (raw['metadata'] as Map?)?['translation_source'] as String?,
       turkishEditorial: TurkishEditorialStatus.tryParse(
         ((raw['turkish_content'] ?? raw['turkishContent']) as Map?)?['editorial'],
       ),
       isTysMockExam:
-          _string(raw['id']) == 'lesson_tr_tys_99' ||
           ((raw['turkish_content'] ?? raw['turkishContent']) as Map?)?['tysExam'] !=
               null,
       steps: steps,

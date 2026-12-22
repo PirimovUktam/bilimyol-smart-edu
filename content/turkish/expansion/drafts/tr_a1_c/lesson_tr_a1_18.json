@@ -1,0 +1,933 @@
+{
+  "id": "lesson_tr_a1_18",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "A1",
+  "estimatedMinutes": 20,
+  "episodeTitle": "18-qism · Shahar transporti, aloqa va «ile / -(y)la»",
+  "title": "ile / -(y)la vosita va birgalik qo‘shimchasi hamda transport va aloqa vositalari",
+  "titleRu": "Послелог ile / аффикс -(y)la (орудие и совместность), транспорт и средства связи",
+  "summary": "«ile» ko‘makchisi va «-(y)la / -(y)le» vosita hamda birgalik qo‘shimchasi, kishilik olmoshlari (benimle, seninle, kiminle), shahar transporti (araba, metro, gemi, dolmuş, uçak), aloqa vositalari va kundalik buyumlar.",
+  "summaryRu": "Послелог «ile» и аффикс «-(y)la / -(y)le» для обозначения средства передвижения, орудия и совместности, личные местоимения (benimle, seninle, kiminle), городской транспорт, средства связи и бытовые предметы.",
+  "canDoUz": "Qaysi transportda va kim bilan ketayotganimni, qaysi aloqa yoki ro‘zg‘or vositasidan foydalanayotganimni «ile / -(y)la / -(y)le» yordamida xatosiz ayta olaman hamda «neyle?» va «kiminle?» savollariga tabiiy javob bera olaman.",
+  "canDoRu": "Могу безошибочно говорить, на каком транспорте и с кем еду, какими средствами связи и предметами пользуюсь с помощью «ile / -(y)la / -(y)le», а также естественно отвечать на вопросы «neyle?» и «kiminle?».",
+  "sceneVisualId": "scene_city_metro",
+  "sceneVisualAltUz": "Istanbul metrosi va shahar transporti bekatida yo‘lovchilar hamda telefon orqali bog‘lanayotgan do‘stlar.",
+  "sceneVisualAltRu": "Станция стамбульского метро и городского транспорта с пассажирами и друзьями, общающимися по телефону.",
+  "hookUz": "Tasavvur qiling: Istanbulda kechki tirbandlik boshlandi, siz esa ukangiz bilan aeroportga onangizni kutib olgani ketyapsiz. Turk tilida «metroda» yoki «samolyotda» emas, aynan «metroyla» va «uçakla» deyilishini hamda «kim bilan?» degan savolga qanday javob berishni o‘rganamiz!",
+  "hookRu": "Представьте: в Стамбуле начинаются вечерние пробки, а вы с братом едете в аэропорт встречать маму. Научимся правильно употреблять «metroyla», «uçakla», «benimle» и называть транспорт и средства связи по-турецки!",
+  "dialogueAudioId": "audio_tr_a1_18",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Merhaba Sardor! Bugün havalimanına neyle gidiyorsun? Akşam saatlerinde trafik çok yoğun.",
+      "uz": "Salom Sardor! Bugun aeroportga nimada ketyapsan? Kechki soatlarda tirbandlik juda kuchli.",
+      "ru": "Привет, Сардор! На чём ты сегодня едешь в аэропорт? В вечерние часы пробки очень сильные."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Merhaba Emel! Havalimanına arabayla gitmiyorum, metroyla gidiyorum çünkü metro çok hızlı ve rahat.",
+      "uz": "Salom Emel! Aeroportga mashinada ketmayapman, metroda ketyapman, chunki metro juda tez va qulay.",
+      "ru": "Привет, Эмель! Я не еду в аэропорт на машине, еду на метро, потому что метро очень быстрое и удобное."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Çok iyi bir fikir! Peki havalimanına kiminle gidiyorsun? Yalnız mısın?",
+      "uz": "Juda yaxshi fikr! Xo‘sh, aeroportga kim bilan ketyapsan? Yolg‘izmisan?",
+      "ru": "Отличная идея! А с кем ты едешь в аэропорт? Ты один?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Hayır, yalnız değilim. Kardeşim benimle geliyor, birlikte gidiyoruz. Uçakla Taşkent'ten annem geliyor!",
+      "uz": "Yo‘q, yolg‘iz emasman. Ukam men bilan kelyapti, birga ketyapmiz. Samolyotda Toshkentdan onam kelyapti!",
+      "ru": "Нет, я не один. Мой брат идёт со мной, мы едем вместе. Из Ташкента на самолёте прилетает моя мама!"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Ne güzel bir haber! Annenle cep telefonuyla mı haberleşiyorsun?",
+      "uz": "Qanday yaxshi xabar! Onang bilan uyali telefon orqali xabarlashyapsanmi?",
+      "ru": "Какая прекрасная новость! Ты держишь связь с мамой по мобильному телефону?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Evet, her gün internetle görüntülü arama yapıyoruz. Bazen de hızlıca sesli mesaj gönderiyorum.",
+      "uz": "Ha, har kuni internet orqali videoqo‘ng‘iroq qilamiz. Ba’zan tezda ovozli xabar ham yuboraman.",
+      "ru": "Да, каждый день мы созваниваемся по видеосвязи через интернет. Иногда я также быстро отправляю голосовое сообщение."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Harika! Peki yarın annenle iskeleden gemiyle mi yoksa sarı dolmuşla mı geziyorsun?",
+      "uz": "Ajoyib! Xo‘sh, ertaga onang bilan pristandan kemada sayr qilasanmi yoki sariq dolmushdami?",
+      "ru": "Замечательно! А завтра вы с мамой гуляете на корабле от пристани или на жёлтом долмуше?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Sabah Beşiktaş İskelesi'nden büyük gemiyle geziyoruz, akşam da evde beraber sıcak çorba içiyoruz. Havalimanından seni arıyorum, görüşürüz!",
+      "uz": "Ertalab Beshiktosh pristanidan katta kemada aylanamiz, kechqurun esa uyda birga issiq sho‘rva ichamiz. Aeroportdan senga qo‘ng‘iroq qilaman, ko‘rishguncha!",
+      "ru": "Утром мы прогуляемся на большом корабле от пристани Бешикташ, а вечером дома вместе поедим горячего супа. Я позвоню тебе из аэропорта, до встречи!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a1_18_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Dialogga ko‘ra Sardor aeroportga qaysi transportda va kim bilan ketmoqda?",
+    "textRu": "На каком транспорте и с кем Сардор едет в аэропорт согласно диалогу?",
+    "options": [
+      "Mashinada, yolg‘iz o‘zi",
+      "Metroda, ukasi bilan birga",
+      "Sariq dolmushda, Emel bilan birga",
+      "Kemada, onasi bilan birga"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sardor «Havalimanına arabayla gitmiyorum, metroyla gidiyorum» va «Kardeşim benimle geliyor, birlikte gidiyoruz» deydi.",
+    "explanationRu": "Сардор говорит: «Havalimanına arabayla gitmiyorum, metroyla gidiyorum» и «Kardeşim benimle geliyor, birlikte gidiyoruz».",
+    "explanations": [
+      "Sardor «arabayla gitmiyorum» (mashinada ketmayapman) va «yalnız değilim» (yolg‘iz emasman) deb inkor qiladi.",
+      "To‘g‘ri! Tirbandlik kuchli bo‘lgani uchun u ukasi bilan birga metroda aeroportga ketmoqda.",
+      "Dolmush va kema ertangi sayr haqida tilga olingan, Emel esa aeroportga bormayapti.",
+      "Onasi Toshkentdan samolyotda kelyapti, kemada sayr esa ertaga bo‘ladi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Vosita va birgalik · 2-yo‘nalishli uyg‘unlik",
+      "badgeRu": "Орудие и совместность · 2-сторонняя гармония",
+      "title": "«ile» ko‘makchisi va «-(y)la / -(y)le» qo‘shimchasi",
+      "titleRu": "Послелог «ile» и аффикс «-(y)la / -(y)le»",
+      "turkishText": "uçak ile = uçakla · araba ile = arabayla · gemi ile = gemiyle · minibüs ile = minibüsle",
+      "pronunciation": "Qalin (a, ı, o, u) → -(y)la · Ingichka (e, i, ö, ü) → -(y)le",
+      "uzExplanation": "«ile» (bilan / orqali) alohida ham yoziladi, lekin jonli nutqda ko‘pincha so‘zga «-la / -le» bo‘lib ulanadi. So‘z unli bilan tugasa, o‘rtada albatta «y» bog‘lovchi undoshi qo‘shiladi: araba → arabayla, metro → metroyla, gemi → gemiyle!",
+      "ruExplanation": "Послелог «ile» (с / на / с помощью) обычно присоединяется к слову как «-la / -le» по 2-сторонней гармонии гласных. После гласной вставляется соединительная «y»: araba → arabayla, metro → metroyla, gemi → gemiyle!"
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Kishilik olmoshlari",
+      "badgeRu": "Личные местоимения",
+      "title": "Kim bilan? — benimle · seninle · onunla · kiminle",
+      "titleRu": "С кем? — benimle · seninle · onunla · kiminle",
+      "turkishText": "benimle · seninle · onunla · bizimle · sizinle · onlarla · kiminle? · neyle?",
+      "pronunciation": "[be-NİM-le · se-NİN-le · o-NUN-la · bi-ZİM-le · ki-MİN-le · NEY-le]",
+      "uzExplanation": "Birlik va ko‘plik kishilik olmoshlariga (onlar dan tashqari!) va «kim» so‘rog‘iga «-le/-la» dan oldin qaratqich kelishigi qo‘shiladi: benimle (men bilan), seninle (sen bilan), onunla (u bilan), bizimle (biz bilan), sizinle (siz bilan), kiminle (kim bilan), ammo onlarla (ular bilan).",
+      "ruExplanation": "К личным местоимениям (кроме onlar) и к «kim» перед «-le/-la» добавляется родительный падеж: benimle, seninle, onunla, bizimle, sizinle, kiminle, но onlarla."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Transport va stansiyalar",
+      "badgeRu": "Транспорт и станции",
+      "title": "Shahar transporti va jo‘nash nuqtalari",
+      "titleRu": "Городской транспорт и пункты отправления",
+      "turkishText": "araba · uçak · gemi · minibüs · dolmuş · havalimanı · otogar · iskele · yaya",
+      "pronunciation": "[ha-va-li-ma-NI · o-to-GAR · is-ke-LE · dol-MUŞ · ya-YA]",
+      "uzExplanation": "Samolyot — havalimanı (aeroport), shaharlararo avtobus — otogar (avtovokzal), kema/parom — iskele (pristan). Piyoda yurish uchun «yaya» qo‘shimchasiz ishlatiladi: «Okula yaya gidiyorum».",
+      "ruExplanation": "Самолёт — havalimanı (аэропорт), междугородний автобус — otogar (автовокзал), корабль — iskele (пристань). «Пешком» — «yaya» без аффикса: «Okula yaya gidiyorum»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Aloqa va ro‘zg‘or vositalari",
+      "badgeRu": "Связь и бытовые предметы",
+      "title": "Aloqa vositalari va kundalik buyumlar bilan «-(y)la»",
+      "titleRu": "Средства связи и бытовые предметы с «-(y)la»",
+      "turkishText": "cep telefonuyla · bilgisayarla · internetle · çatalla · kaşıkla · bıçakla · anahtarla",
+      "pronunciation": "[cep te-le-fo-NUY-la · bil-gi-sa-YAR-la · ça-TAL-la · ka-ŞIK-la · a-nah-TAR-la]",
+      "uzExplanation": "«-(y)la/-(y)le» nafaqat transport, balki asbob va aloqa vositasini ham bildiradi: «Çorbayı kaşıkla içiyorum» (Sho‘rvani qoshiq bilan ichyapman), «Kapıyı anahtarla açıyorum» (Eshikni kalit bilan ochyapman), «Bilgisayarla çalışıyorum» (Kompyuterda ishlayapman).",
+      "ruExplanation": "«-(y)la/-(y)le» обозначает и орудие действия или средство связи: «Çorbayı kaşıkla içiyorum» (ем суп ложкой), «Kapıyı anahtarla açıyorum» (открываю дверь ключом), «Bilgisayarla çalışıyorum»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "«MetroDA» emas — «MetroYLA»! «SamolyotDA» emas — «UçakLA»!",
+      "titleRu": "Не «metroda», а «metroyla»! Не «uçakta», а «uçakla»!",
+      "turkishText": "Metroyla gidiyorum.  |  Uçakla geliyorum.  |  Çatalla yiyorum.",
+      "pronunciation": "Harakat vositasi = -(y)la / -(y)le (hech qachon -da/-de emas!)",
+      "uzExplanation": "O‘zbek tilida «metroda boraman, mashinada ketaman, samolyotda kelaman» deb o‘rin-payt (-da) ishlatamiz. Turk tilida esa harakat vositasi ALBATTA «-(y)la / -(y)le» bilan aytiladi! «Metroda gidiyorum» deyish xato — «Metrodayım» faqat «hozir metro ichidaman» ma’nosini beradi.",
+      "ruExplanation": "В отличие от узбекского («metroda boraman»), по-турецки способ передвижения всегда выражается через «-(y)la / -(y)le»: «Metroyla gidiyorum», «Uçakla geliyorum». «Metrodayım» означает лишь местонахождение «я сейчас в метро».",
+      "wrongUzbekTransfer": "Ben her sabah işe metroda gidiyorum, kardeşim de benle geliyor. (❌)",
+      "naturalTurkish": "Ben her sabah işe metroyla gidiyorum, kardeşim de benimle geliyor."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Diqqat!",
+      "badgeRu": "Ложный друг · Внимание!",
+      "title": "dolmuş ≠ to‘lib ketgan! · beraber ≠ barobar (teng)!",
+      "titleRu": "dolmuş — маршрутное такси, а beraber — «вместе»!",
+      "turkishText": "sarı dolmuş  |  kardeşimle beraber  |  arkadaşımla birlikte",
+      "pronunciation": "[dol-MUŞ = yo‘nalishli taksi · be-ra-BER = birga / birgalikda]",
+      "uzExplanation": "O‘zbek tilida «to‘lmish / to‘lgan» sifat bo‘lsa, turk tilida «dolmuş» — bu shaharda qatnaydigan maxsus yo‘nalishli taksi (marshrutka)! Shuningdek, «beraber» o‘zbekchadagi «barobar/teng» emas, ko‘pincha «birga / birgalikda» (birlikte) ma’nosida keladi: «Beraber gidiyoruz» (Birga ketyapmiz).",
+      "ruExplanation": "Слово «dolmuş» в Турции — это маршрутное такси (долмуш), а не просто «переполненный». А «beraber» в повседневной речи почти всегда означает «вместе» (синоним «birlikte»), а не «поровну».",
+      "wrongUzbekTransfer": "Bu otobüs çok dolu, demek ki bu bir dolmuş! (❌)",
+      "naturalTurkish": "Kadıköy'den Taksim'e sarı dolmuşla gidiyoruz, kardeşimle beraber yoldayız."
+    }
+  ],
+  "grammarLab": {
+    "title": "Birgalik zanjiri: arkadaş → arkadaşlar → arkadaşlarım → arkadaşlarımla",
+    "titleRu": "Цепочка совместности: arkadaş → arkadaşlar → arkadaşlarım → arkadaşlarımla",
+    "root": "arkadaş",
+    "rootMeaningUz": "do‘st",
+    "rootMeaningRu": "друг",
+    "harmonyType": "2-way",
+    "chain": [
+      {
+        "suffix": "-lar",
+        "surfaceForm": "arkadaşlar",
+        "triggerVowel": "a (kalın)",
+        "ruleNoteUz": "So‘zning oxirgi unlisi qalin «a» bo‘lgani uchun ko‘plik qo‘shimchasi «-lar» shaklida qo‘shiladi.",
+        "ruleNoteRu": "Последняя гласная «a» — твёрдая, поэтому множественное число принимает форму «-lar».",
+        "meaningUz": "do‘stlar",
+        "meaningRu": "друзья"
+      },
+      {
+        "suffix": "-ım",
+        "surfaceForm": "arkadaşlarım",
+        "triggerVowel": "a (kalın, düz)",
+        "ruleNoteUz": "1-shaxs birlik egalik qo‘shimchasi qalin va lablanmagan «a» dan keyin «-ım» bo‘lib ulanadi.",
+        "ruleNoteRu": "Аффикс принадлежности 1-го лица ед. ч. после твёрдой негубной «a» имеет форму «-ım».",
+        "meaningUz": "mening do‘stlarim",
+        "meaningRu": "мои друзья"
+      },
+      {
+        "suffix": "-la",
+        "surfaceForm": "arkadaşlarımla",
+        "triggerVowel": "ı (kalın)",
+        "ruleNoteUz": "Oxirgi unli qalin «ı» va so‘z undosh «m» bilan tugagani uchun vosita-birgalik qo‘shimchasi «-la» shaklida ulanadi.",
+        "ruleNoteRu": "Последняя гласная твёрдая «ı», основа оканчивается на согласный «m», поэтому присоединяется «-la».",
+        "meaningUz": "do‘stlarim bilan",
+        "meaningRu": "с моими друзьями"
+      }
+    ],
+    "challengePromptUz": "«Gemi» (kema) so‘ziga «kemada / kema bilan» ma’nosini beruvchi vosita qo‘shimchasi qanday ulanadi?",
+    "challengePromptRu": "Какая форма слова «gemi» (корабль) с аффиксом -(y)la/-(y)le означает «на корабле»?",
+    "challengeStem": "gemi + -(y)la / -(y)le → ???",
+    "challengeOptions": ["gemila", "gemiyla", "gemiyle", "gemile"],
+    "correctOptionIndex": 2,
+    "explanationUz": "«gemi» unli bilan tugagani uchun «y» bog‘lovchi undoshi qo‘shiladi, oxirgi unli ingichka «i» bo‘lgani uchun esa «-le» tanlanadi: gemiyle.",
+    "explanationRu": "Слово «gemi» оканчивается на гласную (нужна «y»), а мягкая «i» требует «-le»: gemiyle."
+  },
+  "speaking": {
+    "scenario": "Do‘stingizga universitetga yoki aeroportga nimada va kim bilan borishingizni aytib berish",
+    "scenarioRu": "Рассказ другу о том, на чём и с кем вы добираетесь до университета или аэропорта",
+    "targetPhrase": "Ben sabahları okula kardeşimle birlikte metroyla gidiyorum, akşam ailemle görüntülü arama yapıyorum.",
+    "pronunciationGuide": "[ben sa-bah-la-RI o-ku-LA kar-de-ŞİM-le bir-lik-TE met-ROY-la gi-Dİ-yo-rum · ak-ŞAM a-i-LEM-le gö-rün-tü-LÜ a-ra-MA ya-PI-yo-rum]",
+    "meaningUz": "Men ertalablari maktabga ukam bilan birga metroda boraman, kechqurun oilam bilan videoqo‘ng‘iroq qilaman.",
+    "meaningRu": "По утрам я езжу в школу на метро вместе с братом, а вечером созваниваюсь с семьёй по видеосвязи.",
+    "roleplayPromptTr": "Merhaba! Sen her gün okula veya işe neyle ve kiminle gidiyorsun? Ailenle neyle haberleşiyorsun?",
+    "roleplayPromptUz": "Salom! Sen har kuni o‘qishga yoki ishga nimada va kim bilan borasan? Oilang bilan nima orqali xabarlashasan?",
+    "roleplayPromptRu": "Привет! На чём и с кем ты каждый день ездишь на учёбу или работу? Как ты держишь связь с семьёй?",
+    "modelReplies": [
+      "Merhaba! Ben her gün üniversiteye arkadaşımla birlikte metroyla gidiyorum. Ailemle de her akşam internetle görüntülü arama yapıyoruz.",
+      "Benim işim yakın, bu yüzden genellikle yaya gidiyorum. Akşamları annemle cep telefonuyla konuşuyorum ve ona sesli mesaj gönderiyorum."
+    ],
+    "tipsUz": [
+      "«-(y)la / -(y)le» qo‘shimchasi urg‘u olmaydi! Urg‘u undan oldingi bo‘g‘inga tushadi: [met-ROY-la], [u-ÇAK-la], [a-ra-BAY-la], [be-NİM-le].",
+      "Transport aytganda hech qachon «metroda gidiyorum» demang; «metroyla / otobüsle / minibüsle / yaya gidiyorum» qoliplarini avtomatlang."
+    ],
+    "tipsRu": [
+      "Аффикс «-(y)la / -(y)le» всегда безударный: ударение падает на слог перед ним — [мет-РОЙ-ла], [у-ЧАК-ла], [бе-НИМ-ле].",
+      "Для способа передвижения не используйте местный падеж (-da): всегда говорите «metroyla / otobüsle / uçakla / yaya gidiyorum»."
+    ]
+  },
+  "reading": {
+    "title": "Istanbulda bir kun: qaysi transportda qayerga?",
+    "titleRu": "Один день в Стамбуле: на чём и куда?",
+    "passageTr": "Benim adım Kerem ve İstanbul'da yaşıyorum. Evim şehir merkezine biraz uzak, bu yüzden her gün farklı ulaşım araçları kullanıyorum. Sabahları metroyla üniversiteye gidiyorum çünkü sabah trafiği çok yoğun ve metroda hiç trafik yok. Derslerden sonra arkadaşlarımla birlikte yaya sahile iniyoruz ve iskeleden büyük gemiyle karşıya geçiyoruz. Deniz havası ve gemiyle yolculuk gerçekten çok keyifli! Öğleden sonra bazen sarı dolmuşla ya da minibüsle kütüphaneye ulaşıyorum. Orada bilgisayarla ödev yapıyorum ve hızlı internetle yeni kelimeler araştırıyorum. Akşamları Taşkent'teki kuzenimle cep telefonuyla görüntülü arama yapıyoruz. Yoğun günlerde ise ona kısaca sesli mesaj gönderiyorum. Hafta sonları otogardan otobüsle ya da havalimanından uçakla yeni şehirlere gitmek istiyorum.",
+    "question": {
+      "id": "q_tr_a1_18_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Matnga ko‘ra Kerem nima uchun ertalab universitetga metroda boradi?",
+      "textRu": "Почему Керем ездит утром в университет на метро согласно тексту?",
+      "options": [
+        "Chunki ertalab tirbandlik kuchli va metroda tirbandlik yo‘q",
+        "Chunki uning uyi universitetga juda yaqin va metro bepul",
+        "Chunki ertalab kemalar va avtobuslar ishlamaydi",
+        "Chunki kuzeni metroda ishlaydi va uni kutadi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Matnda «Sabahları metroyla üniversiteye gidiyorum çünkü sabah trafiği çok yoğun ve metroda hiç trafik yok» deyilgan.",
+      "explanationRu": "В тексте указано: «Sabahları metroyla üniversiteye gidiyorum çünkü sabah trafiği çok yoğun ve metroda hiç trafik yok».",
+      "explanations": [
+        "To‘g‘ri! Ertalabki yo‘l tirbandligi kuchli, metroda esa tirbandlik yo‘qligi uchun u metroni tanlaydi.",
+        "Uyi shahar markazidan biroz uzoq ekani yozilgan, metroning bepulligi esa tilga olinmagan.",
+        "Kemalar va avtobuslar ishlamasligi haqida matnda hech narsa deyilmagan.",
+        "Kuzeni Toshkentda yashaydi, u bilan kechqurun telefon orqali gaplashadi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a1_18_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Darslardan keyin Kerem do‘stlari bilan qanday qilib narigi sohilga o‘tadi?",
+        "textRu": "Как Керем с друзьями переправляется на другой берег после занятий?",
+        "options": [
+          "Avtovokzaldan shaharlararo avtobusda",
+          "Aeroportdan kichik samolyotda",
+          "Piyoda sohilga tushib, pristandan katta kemada",
+          "Mashinada va metroda"
+        ],
+        "correctIndex": 2,
+        "explanation": "Matnda «yaya sahile iniyoruz ve iskeleden büyük gemiyle karşıya geçiyoruz» deb yozilgan.",
+        "explanationRu": "В тексте написано: «yaya sahile iniyoruz ve iskeleden büyük gemiyle karşıya geçiyoruz».",
+        "explanations": [
+          "Avtovokzal (otogar) faqat dam olish kunlaridagi sayohat rejasi uchun tilga olingan.",
+          "Aeroport va samolyot ham boshqa shaharlarga borish istagi haqida aytilgan.",
+          "To‘g‘ri! Ular piyoda sohilga tushishadi va pristandan katta kemada narigi sohilga o‘tishadi.",
+          "Matnda mashinadan foydalanish tilga olinmagan."
+        ]
+      },
+      {
+        "id": "q_tr_a1_18_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Kerem Toshkentdagi kuzeni bilan odatda qanday xabarlashadi va band kunlarda nima yuboradi?",
+        "textRu": "Как Керем обычно общается с двоюродным братом в Ташкенте и что отправляет в загруженные дни?",
+        "options": [
+          "Odatda xat yuboradi, band kunlarda esa umuman bog‘lanmaydi",
+          "Odatda uyali telefonda videoqo‘ng‘iroq qiladi, band kunlarda esa qisqa ovozli xabar yuboradi",
+          "Faqat kompyuterda e-posta yozadi, telefonda gaplashmaydi",
+          "Har kuni kutubxonadan oddiy qo‘ng‘iroq qiladi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «cep telefonuyla görüntülü arama yapıyoruz. Yoğun günlerde ise ona kısaca sesli mesaj gönderiyorum» deyilgan.",
+        "explanationRu": "В тексте: «cep telefonuyla görüntülü arama yapıyoruz. Yoğun günlerde ise ona kısaca sesli mesaj gönderiyorum».",
+        "explanations": [
+          "Matnda qog‘oz xat yoki umuman bog‘lanmaslik haqida aytilmagan.",
+          "To‘g‘ri! Kechqurunlari videoqo‘ng‘iroq (görüntülü arama), band kunlarda esa ovozli xabar (sesli mesaj).",
+          "Kompyuterni u kutubxonada uy vazifasi uchun ishlatadi.",
+          "Kutubxonadan qo‘ng‘iroq qilishi yozilmagan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a1_18_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "«Odatda metroda boraman» gapida «metro» so‘ziga to‘g‘ri vosita qo‘shimchasini (-(y)la / -(y)le) ulab yozing:",
+      "textRu": "Допишите слово «metro» с правильным аффиксом средства передвижения (-(y)la / -(y)le) в фразе «Обычно я езжу на метро»:",
+      "blankTemplate": "— Sabahları okula neyle gidiyorsun?\n— Genellikle ___ gidiyorum, bazen de yaya gidiyorum.",
+      "acceptedAnswers": ["metroyla", "Metroyla", "metro ile", "Metro ile"],
+      "explanation": "«metro» unli («o») bilan tugaydi, shuning uchun «y» undoshi qo‘shiladi va qalin «o» dan keyin «-la» keladi: metroyla.",
+      "explanationRu": "Слово «metro» оканчивается на твёрдую гласную «o», поэтому вставляется «y» и добавляется «-la»: metroyla.",
+      "wrongFeedback": "«metro» so‘zi unli bilan tugagan — o‘rtada «y» va qalin uyg‘unlikda «-la» qo‘shing: metroyla.",
+      "wrongFeedbackRu": "После гласной «o» добавьте соединительную «y» и твёрдый аффикс «-la»: metroyla."
+    },
+    "freePrompt": {
+      "id": "q_tr_a1_18_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 30,
+      "text": "Kundalik harakatingiz va aloqa odatlaringiz haqida kamida 30 so‘zlik turkcha matn yozing: ishga/o‘qishga qaysi transportda borishingizni (kamida 3 ta «-(y)la / -(y)le» shakli), kim bilan birga yurishingizni («birlikte» yoki «beraber») va yaqinlaringiz bilan qanday aloqa qilishingizni yozing.",
+      "textRu": "Напишите связный текст на турецком не короче 30 слов о вашем транспорте и общении: на чём вы ездите на учёбу/работу (минимум 3 формы с «-(y)la / -(y)le»), с кем («birlikte» или «beraber») и как связываетесь с близкими.",
+      "contextSnippet": "Yordamchi qoliplar: Sabahları ... ile / -(y)la gidiyorum. | ... ile birlikte / beraber ... | Akşamları cep telefonuyla / internetle ...",
+      "sampleResponse": "Merhaba! Ben her sabah okula metroyla gidiyorum çünkü sabahları caddede çok trafik var. Bazen kardeşimle birlikte sarı dolmuşla ya da yaya gidiyoruz. Dersten sonra kütüphanede bilgisayarla çalışıyorum. Akşamları ailemle cep telefonuyla konuşuyorum ve pazar günleri internetle görüntülü arama yapıyoruz. Uzun yolculuklarda ise uçakla gitmek istiyorum.",
+      "rubricCriteria": [
+        {
+          "id": "a1_18_w_c1",
+          "labelUz": "Kamida 30 ta turkcha so‘z yozilgan va transport/aloqa mavzusi izchil yoritilgan",
+          "labelRu": "Объём не менее 30 турецких слов, связно раскрыта тема транспорта и связи"
+        },
+        {
+          "id": "a1_18_w_c2",
+          "labelUz": "Kamida 3 ta «-(y)la / -(y)le» (masalan, metroyla, dolmuşla, telefonla, bilgisayarla, uçakla) to‘g‘ri unli uyg‘unligida qo‘llangan",
+          "labelRu": "Минимум 3 формы с «-(y)la / -(y)le» употреблены с верной гармонией гласных и буферной «y»"
+        },
+        {
+          "id": "a1_18_w_c3",
+          "labelUz": "Birgalik («birlikte» yoki «beraber») va «-da/-de» o‘rniga to‘g‘ri «-(y)la» ishlatilgan",
+          "labelRu": "Использовано слово совместности («birlikte» или «beraber») и верно применено «-(y)la» вместо «-da»"
+        }
+      ],
+      "explanation": "Namunaviy matn 45 so‘zdan iborat bo‘lib, «metroyla, kardeşimle, dolmuşla, bilgisayarla, ailemle, cep telefonuyla, internetle, uçakla» shakllarini A1 darajada tabiiy qo‘llaydi.",
+      "explanationRu": "Образец состоит из 45 слов и естественно использует формы с «-(y)la / -(y)le» для транспорта, совместности и связи на уровне A1."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a1_18_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Men har kuni ishga avtobusda boraman, akam ham men bilan kelyapti» gapida transport va olmosh qo‘shimchasida xato qildi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик допустил ошибки переноса в предложении «Я каждый день езжу на работу на автобусе, брат тоже идёт со мной». Выберите верный турецкий вариант:",
+      "sentenceWithError": "Ben her gün işe otobüste gidiyorum, abim de benle geliyor.",
+      "options": [
+        "Ben her gün işe otobüsla gidiyorum, abim de benimla geliyor.",
+        "Ben her gün işe otobüsle gidiyorum, abim de benimle geliyor.",
+        "Ben her gün işe otobüste gidiyorum, abim de benimle geliyor.",
+        "Ben her gün işe otobüsyle gidiyorum, abim de benle geliyor."
+      ],
+      "correctIndex": 1,
+      "explanation": "Transport vositasida «-te» emas, ingichka «ü» dan keyin «-le» («otobüsle»), «men bilan» uchun esa standart yozuvda «benimle» qo‘llanadi.",
+      "explanationRu": "Для транспорта вместо «-te» нужен аффикс «-le» после мягкой «ü» («otobüsle»), а для «со мной» — «benimle».",
+      "explanations": [
+        "«otobüs» («ü») va «benim» («i») ingichka unli bilan tugaydi, shuning uchun «-la» emas, «-le» kerak.",
+        "To‘g‘ri! «otobüsle» (avtobusda) va «benimle» (men bilan) 2-yo‘nalishli uyg‘unlikka to‘liq mos.",
+        "«otobüste gidiyorum» — o‘zbekcha «avtobusda» dan kalka; turkchada harakat vositasi «otobüsle».",
+        "«otobüs» undosh bilan tugaydi («y» kerak emas) va «benle» o‘rniga adabiy «benimle» ishlatiladi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a1_18_001",
+      "lemma": "neyle",
+      "pos": "zamir",
+      "uz": "nima bilan / nimada",
+      "ru": "чем, на чём",
+      "exampleTr": "Sen her sabah okula neyle gidiyorsun? Metroyla mı yoksa otobüsle mi?",
+      "exampleUz": "Sen har tong maktabga nimada borasan? Metrodami yoki avtobusdami?",
+      "exampleRu": "На чём ты каждое утро ездишь в школу? На метро или на автобусе?",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_002",
+      "lemma": "kiminle",
+      "pos": "zamir",
+      "uz": "kim bilan",
+      "ru": "с кем",
+      "exampleTr": "Bu hafta sonu kiminle tatile gidiyorsun?",
+      "exampleUz": "Bu dam olish kunlari kim bilan ta’tilga ketyapsan?",
+      "exampleRu": "С кем ты едешь отдыхать в эти выходные?",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_003",
+      "lemma": "birlikte",
+      "pos": "zarf",
+      "uz": "birga / birgalikda",
+      "ru": "вместе",
+      "exampleTr": "Ben sınıf arkadaşımla birlikte Türkçe ödevlerimi yapıyorum.",
+      "exampleUz": "Men sinfdosh do‘stim bilan birga turk tili vazifalarimni bajaraman.",
+      "exampleRu": "Я делаю домашние задания по турецкому вместе с одноклассником.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_004",
+      "lemma": "beraber",
+      "pos": "zarf",
+      "uz": "birga / barobar",
+      "ru": "вместе, совместно",
+      "exampleTr": "Akşam işten sonra kardeşimle beraber eve yürüyoruz.",
+      "exampleUz": "Kechqurun ishdan keyin ukam bilan birga uyga piyoda qaytamiz.",
+      "exampleRu": "Вечером после работы мы вместе с братом идём домой пешком.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_005",
+      "lemma": "araba",
+      "pos": "isim",
+      "uz": "mashina / avtomobil",
+      "ru": "машина, автомобиль",
+      "exampleTr": "Babam hafta sonları bizi arabayla deniz kenarına götürüyor.",
+      "exampleUz": "Otam dam olish kunlari bizni mashinada dengiz bo‘yiga olib boradi.",
+      "exampleRu": "По выходным папа возит нас на машине к морю.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_006",
+      "lemma": "uçak",
+      "pos": "isim",
+      "uz": "samolyot",
+      "ru": "самолёт",
+      "exampleTr": "Taşkent'ten İstanbul'a uçakla yaklaşık beş saatte varıyoruz.",
+      "exampleUz": "Toshkentdan Istanbulga samolyotda taxminan besh soatda yetib boramiz.",
+      "exampleRu": "Из Ташкента в Стамбул мы долетаем на самолёте примерно за пять часов.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_007",
+      "lemma": "gemi",
+      "pos": "isim",
+      "uz": "kema",
+      "ru": "корабль, судно",
+      "exampleTr": "Yazın turistler büyük gemiyle adalara keyifli bir tur yapıyor.",
+      "exampleUz": "Yozda sayyohlar katta kemada orollarga maroqli sayohat qiladi.",
+      "exampleRu": "Летом туристы совершают приятную прогулку на большом корабле к островам.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_008",
+      "lemma": "minibüs",
+      "pos": "isim",
+      "uz": "marshrutka / mikroavtobus",
+      "ru": "маршрутка, микроавтобус",
+      "exampleTr": "Mahallemizden şehir merkezine her on dakikada bir minibüs geçiyor.",
+      "exampleUz": "Mahallamizdan shahar markaziga har o‘n daqiqada bir marshrutka o‘tadi.",
+      "exampleRu": "Из нашего района в центр города каждые десять минут ходит маршрутка.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_009",
+      "lemma": "dolmuş",
+      "pos": "isim",
+      "uz": "yo‘nalishli taksi (dolmush)",
+      "ru": "маршрутное такси (долмуш)",
+      "exampleTr": "Sarı dolmuşla Kadıköy'den Taksim'e kısa sürede gidiyoruz.",
+      "exampleUz": "Sariq dolmushda Kadiko‘ydan Taksim maydoniga qisqa vaqtda yetib boramiz.",
+      "exampleRu": "На жёлтом долмуше мы быстро доезжаем из Кадыкёя до Таксима.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_010",
+      "lemma": "havalimanı",
+      "pos": "isim",
+      "uz": "aeroport",
+      "ru": "аэропорт",
+      "exampleTr": "Uçağımız sabah erken kalkıyor, bu yüzden havalimanına taksiyle gidiyoruz.",
+      "exampleUz": "Samolyotimiz ertalab erta uchadi, shu sababli aeroportga taksida boryapmiz.",
+      "exampleRu": "Наш самолёт вылетает рано утром, поэтому мы едем в аэропорт на такси.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_011",
+      "lemma": "otogar",
+      "pos": "isim",
+      "uz": "avtovokzal",
+      "ru": "автовокзал",
+      "exampleTr": "Ankara otobüsü saat dokuzda otogardan hareket ediyor.",
+      "exampleUz": "Anqara avtobusi soat to‘qqizda avtovokzaldan jo‘naydi.",
+      "exampleRu": "Автобус в Анкару отправляется с автовокзала в девять часов.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_012",
+      "lemma": "iskele",
+      "pos": "isim",
+      "uz": "pristan / kema bekati",
+      "ru": "пристань, причал",
+      "exampleTr": "Beşiktaş İskelesi'nden vapurla on beş dakikada karşıya geçiyoruz.",
+      "exampleUz": "Beshiktosh pristanidan parom bilan o‘n besh daqiqada narigi sohilda bo‘lamiz.",
+      "exampleRu": "От пристани Бешикташ мы за пятнадцать минут переправляемся на пароме на другой берег.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_013",
+      "lemma": "trafik",
+      "pos": "isim",
+      "uz": "tirbandlik / yo‘l harakati",
+      "ru": "дорожное движение, пробки",
+      "exampleTr": "Akşam saatlerinde trafik yoğun oluyor, bu yüzden metroyla dönüyorum.",
+      "exampleUz": "Kechki soatlarda tirbandlik kuchli bo‘ladi, shuning uchun metroda qaytaman.",
+      "exampleRu": "В вечерние часы на дорогах пробки, поэтому я возвращаюсь на метро.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_014",
+      "lemma": "yolculuk",
+      "pos": "isim",
+      "uz": "safar / sayohat",
+      "ru": "поездка, путешествие",
+      "exampleTr": "Hızlı trenle yolculuk hem çok rahat hem de çok kısa sürüyor.",
+      "exampleUz": "Tezyurar poyezdda safar ham juda qulay, ham juda qisqa davom etadi.",
+      "exampleRu": "Поездка на скоростном поезде и очень удобная, и очень короткая.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_015",
+      "lemma": "yaya",
+      "pos": "zarf",
+      "uz": "piyoda",
+      "ru": "пешком",
+      "exampleTr": "Kurs evime çok yakın, bu yüzden her gün yaya gidiyorum.",
+      "exampleUz": "Kurs uyimga juda yaqin, shu sababli har kuni piyoda boraman.",
+      "exampleRu": "Курсы очень близко к моему дому, поэтому я каждый день хожу пешком.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_016",
+      "lemma": "cep telefonu",
+      "pos": "tamlama",
+      "uz": "uyali telefon",
+      "ru": "мобильный телефон",
+      "exampleTr": "Cep telefonuyla aileme her akşam kısa bir mesaj atıyorum.",
+      "exampleUz": "Uyali telefon orqali oilamga har oqshom qisqa xabar yuboraman.",
+      "exampleRu": "Каждый вечер я отправляю семье короткое сообщение с мобильного телефона.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_017",
+      "lemma": "bilgisayar",
+      "pos": "isim",
+      "uz": "kompyuter",
+      "ru": "компьютер",
+      "exampleTr": "Bilgisayarla sunum hazırlıyorum ve öğretmene e-posta gönderiyorum.",
+      "exampleUz": "Kompyuterda taqdimot tayyorlayman va o‘qituvchiga elektron pochta yuboraman.",
+      "exampleRu": "На компьютере я готовлю презентацию и отправляю преподавателю электронное письмо.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_018",
+      "lemma": "internet",
+      "pos": "isim",
+      "uz": "internet",
+      "ru": "интернет",
+      "exampleTr": "İnternetle otel rezervasyonu yapmak artık sadece iki dakika sürüyor.",
+      "exampleUz": "Internet orqali mehmonxona bron qilish endi bor-yo‘g‘i ikki daqiqa oladi.",
+      "exampleRu": "Бронирование отеля через интернет теперь занимает всего две минуты.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_019",
+      "lemma": "görüntülü arama",
+      "pos": "tamlama",
+      "uz": "videoqo‘ng‘iroq",
+      "ru": "видеозвонок",
+      "exampleTr": "Pazar günleri dedemle ve ninemle görüntülü arama yapıyoruz.",
+      "exampleUz": "Yakshanba kunlari bobom va buvim bilan videoqo‘ng‘iroq qilamiz.",
+      "exampleRu": "По воскресеньям мы созваниваемся по видеосвязи с дедушкой и бабушкой.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_020",
+      "lemma": "sesli mesaj",
+      "pos": "tamlama",
+      "uz": "ovozli xabar",
+      "ru": "голосовое сообщение",
+      "exampleTr": "Yolda mesaj yazmak zor, bu yüzden arkadaşıma sesli mesaj bırakıyorum.",
+      "exampleUz": "Yo‘lda xabar yozish qiyin, shu sababli do‘stimga ovozli xabar qoldiraman.",
+      "exampleRu": "В дороге писать сообщение трудно, поэтому я оставляю другу голосовое сообщение.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_021",
+      "lemma": "aramak",
+      "pos": "fiil",
+      "uz": "qo‘ng‘iroq qilmoq / qidirmoq",
+      "ru": "звонить; искать",
+      "exampleTr": "Havalimanından lütfen beni hemen ara.",
+      "exampleUz": "Aeroportdan iltimos menga darhol qo‘ng‘iroq qil.",
+      "exampleRu": "Пожалуйста, сразу позвони мне из аэропорта.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_022",
+      "lemma": "konuşmak",
+      "pos": "fiil",
+      "uz": "gaplashmoq / so‘zlashmoq",
+      "ru": "разговаривать, говорить",
+      "exampleTr": "Türk arkadaşlarımla her gün telefonda Türkçe konuşuyorum.",
+      "exampleUz": "Turk do‘stlarim bilan har kuni telefonda turkcha gaplashaman.",
+      "exampleRu": "Я каждый день разговариваю по-турецки с турецкими друзьями по телефону.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_023",
+      "lemma": "haberleşmek",
+      "pos": "fiil",
+      "uz": "xabarlashmoq / aloqada bo‘lmoq",
+      "ru": "связываться, поддерживать связь",
+      "exampleTr": "Uzak şehirdeki ailemle her gün telefonla haberleşiyoruz.",
+      "exampleUz": "Uzoq shahardagi oilam bilan har kuni telefon orqali xabarlashamiz.",
+      "exampleRu": "Мы каждый день поддерживаем связь по телефону с семьёй в другом городе.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_024",
+      "lemma": "ulaşmak",
+      "pos": "fiil",
+      "uz": "yetib bormoq / bog‘lanmoq",
+      "ru": "добираться; дозваниваться",
+      "exampleTr": "Yeni metro hattıyla şehir merkezine yirmi dakikada ulaşıyoruz.",
+      "exampleUz": "Yangi metro yo‘nalishi bilan shahar markaziga yigirma daqiqada yetib boramiz.",
+      "exampleRu": "По новой линии метро мы добираемся до центра города за двадцать минут.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_025",
+      "lemma": "çatal",
+      "pos": "isim",
+      "uz": "sanchqi (vilka)",
+      "ru": "вилка",
+      "exampleTr": "Salatayı ve makarnayı çatalla yiyoruz.",
+      "exampleUz": "Salat va makaronni sanchqi bilan yeymiz.",
+      "exampleRu": "Салат и макароны мы едим вилкой.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_026",
+      "lemma": "kaşık",
+      "pos": "isim",
+      "uz": "qoshiq",
+      "ru": "ложка",
+      "exampleTr": "Sıcak mercimek çorbasını kaşıkla içiyorum.",
+      "exampleUz": "Issiq yasmiq sho‘rvasini qoshiq bilan ichyapman.",
+      "exampleRu": "Я ем горячий чечевичный суп ложкой.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_027",
+      "lemma": "bıçak",
+      "pos": "isim",
+      "uz": "pichoq",
+      "ru": "нож",
+      "exampleTr": "Taze ekmeği keskin bir bıçakla ince ince dilimliyorum.",
+      "exampleUz": "Yangi nonni o‘tkir pichoq bilan yupqa qilib to‘g‘rayapman.",
+      "exampleRu": "Я тонко нарезаю свежий хлеб острым ножом.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_18_028",
+      "lemma": "anahtar",
+      "pos": "isim",
+      "uz": "kalit",
+      "ru": "ключ",
+      "exampleTr": "Akşamları kendi anahtarımla kapıyı sessizce açıyorum.",
+      "exampleUz": "Kechqurunlari o‘z kalitim bilan eshikni sekin ochaman.",
+      "exampleRu": "По вечерам я тихо открываю дверь своим ключом.",
+      "topic": "ile / -(y)la qo‘shimchasi, transport va aloqa vositalari",
+      "cefrLevel": "A1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a1_18_1",
+      "front": "Neyle",
+      "ipa": "[NEY-le]",
+      "partOfSpeech": "zamir",
+      "backUz": "Nima bilan / nimada",
+      "backRu": "Чем, на чём",
+      "example": "Sen her sabah üniversiteye neyle gidiyorsun?",
+      "exampleUz": "Sen har tong universitetga nimada borasan?",
+      "exampleRu": "На чём ты каждое утро ездишь в университет?"
+    },
+    {
+      "id": "fc_tr_a1_18_2",
+      "front": "Kiminle",
+      "ipa": "[ki-MİN-le]",
+      "partOfSpeech": "zamir",
+      "backUz": "Kim bilan",
+      "backRu": "С кем",
+      "example": "Bugün havalimanına kiminle gidiyorsun?",
+      "exampleUz": "Bugun aeroportga kim bilan ketyapsan?",
+      "exampleRu": "С кем ты сегодня едешь в аэропорт?"
+    },
+    {
+      "id": "fc_tr_a1_18_3",
+      "front": "Dolmuş",
+      "ipa": "[dol-MUŞ]",
+      "partOfSpeech": "isim",
+      "backUz": "Yo‘nalishli taksi (dolmush)",
+      "backRu": "Маршрутное такси (долмуш)",
+      "example": "Biz sarı dolmuşla şehir merkezine gidiyoruz.",
+      "exampleUz": "Biz sariq dolmushda shahar markaziga boryapmiz.",
+      "exampleRu": "Мы едем в центр города на жёлтом долмуше."
+    },
+    {
+      "id": "fc_tr_a1_18_4",
+      "front": "İskele",
+      "ipa": "[is-ke-LE]",
+      "partOfSpeech": "isim",
+      "backUz": "Pristan / kema bekati",
+      "backRu": "Пристань, причал",
+      "example": "Beşiktaş İskelesi'nden büyük gemiyle karşıya geçiyoruz.",
+      "exampleUz": "Beshiktosh pristanidan katta kemada narigi sohilga o‘tyapmiz.",
+      "exampleRu": "От пристани Бешикташ мы переправляемся на большом корабле на другой берег."
+    },
+    {
+      "id": "fc_tr_a1_18_5",
+      "front": "Yaya",
+      "ipa": "[ya-YA]",
+      "partOfSpeech": "zarf",
+      "backUz": "Piyoda",
+      "backRu": "Пешком",
+      "example": "Evim kursa çok yakın, bu yüzden yaya gidiyorum.",
+      "exampleUz": "Uyim kursga juda yaqin, shu sababli piyoda boraman.",
+      "exampleRu": "Мой дом очень близко к курсам, поэтому я хожу пешком."
+    },
+    {
+      "id": "fc_tr_a1_18_6",
+      "front": "Görüntülü arama",
+      "ipa": "[gö-rün-tü-LÜ a-ra-MA]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Videoqo‘ng‘iroq",
+      "backRu": "Видеозвонок",
+      "example": "Her akşam ailemle internetle görüntülü arama yapıyoruz.",
+      "exampleUz": "Har oqshom oilam bilan internet orqali videoqo‘ng‘iroq qilamiz.",
+      "exampleRu": "Каждый вечер мы созваниваемся с семьёй по видеосвязи через интернет."
+    },
+    {
+      "id": "fc_tr_a1_18_7",
+      "front": "Sesli mesaj",
+      "ipa": "[ses-Lİ me-SAJ]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ovozli xabar",
+      "backRu": "Голосовое сообщение",
+      "example": "Yoğun günlerde arkadaşıma cep telefonuyla sesli mesaj gönderiyorum.",
+      "exampleUz": "Band kunlarda do‘stimga uyali telefondan ovozli xabar yuboraman.",
+      "exampleRu": "В загруженные дни я отправляю другу голосовое сообщение с мобильного."
+    },
+    {
+      "id": "fc_tr_a1_18_8",
+      "front": "Anahtar",
+      "ipa": "[a-nah-TAR]",
+      "partOfSpeech": "isim",
+      "backUz": "Kalit",
+      "backRu": "Ключ",
+      "example": "Kapıyı kendi anahtarımla sessizce açıyorum.",
+      "exampleUz": "Eshikni o‘z kalitim bilan sekin ochyapman.",
+      "exampleRu": "Я тихо открываю дверь своим ключом."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a1_18_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emel: Hafta sonu Bursa'ya neyle ve kiminle gidiyorsun?",
+        "Sardor: ___"
+      ],
+      "difficulty": "easy",
+      "text": "«Neyle?» va «Kiminle?» savollarining ikkalasiga ham to‘g‘ri turkcha qo‘shimchalar bilan javob beruvchi jumlani tanlang:",
+      "textRu": "Выберите ответ, который грамматически правильно отвечает на оба вопроса «Neyle?» и «Kiminle?»:",
+      "options": [
+        "Bursa'ya otobüste ve kuzenimda gidiyorum.",
+        "Bursa'ya otobüsle ve kuzenimle birlikte gidiyorum.",
+        "Bursa'ya otobüsla ve kuzenimla beraber gidiyorum.",
+        "Bursa'ya otobüsyle ve kuzenimde gidiyorum."
+      ],
+      "correctIndex": 1,
+      "explanation": "«otobüs» («ü») va «kuzenim» («i») ingichka unlilar bilan tugaydi hamda undoshga bitadi, shuning uchun «-le» qo‘shiladi: «otobüsle ve kuzenimle birlikte».",
+      "explanationRu": "Слова «otobüs» и «kuzenim» оканчиваются на согласный с мягкой последней гласной, поэтому верно «otobüsle ve kuzenimle birlikte».",
+      "explanations": [
+        "Transport va birgalik uchun o‘rin-payt kelishigi (-te/-da) emas, «-(y)la/-(y)le» ishlatiladi.",
+        "To‘g‘ri! Ham transport (otobüsle), ham birgalik (kuzenimle birlikte) xatosiz berilgan.",
+        "«otobüs» va «kuzenim» ingichka unlili so‘zlar — «-la» emas, «-le» bo‘ladi.",
+        "«otobüs» undosh bilan tugagani uchun «y» qo‘shilmaydi, «kuzenimde» esa «kuzenimnikida» degani."
+      ]
+    },
+    {
+      "id": "q_tr_a1_18_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Transport, aloqa va kundalik vositalar nomlarini o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте турецкие слова по теме транспорта, связи и быта с их переводом:",
+      "matchPairs": [
+        { "id": "p1", "left": "Dolmuş", "right": "Yo‘nalishli taksi" },
+        { "id": "p2", "left": "İskele", "right": "Pristan / kema bekati" },
+        { "id": "p3", "left": "Çatal", "right": "Sanchqi (vilka)" },
+        { "id": "p4", "left": "Otogar", "right": "Avtovokzal" }
+      ],
+      "explanation": "Dolmuş = yo‘nalishli taksi, İskele = pristan/kema bekati, Çatal = sanchqi (vilka), Otogar = avtovokzal.",
+      "explanationRu": "Dolmuş — маршрутное такси, İskele — пристань, Çatal — вилка, Otogar — автовокзал."
+    },
+    {
+      "id": "q_tr_a1_18_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Biz sen bilan birga boramiz, ular bilan esa telefonda xabarlashamiz» gapining to‘g‘ri turkcha shakli qaysi?",
+      "textRu": "Выберите правильный турецкий перевод фразы «Мы едем вместе с тобой, а с ними держим связь по телефону»:",
+      "options": [
+        "Biz senle beraber gidiyoruz, onlarınla ise telefonda haberleşiyoruz.",
+        "Biz seninla beraber gidiyoruz, onlarla ise telefonda haberleşiyoruz.",
+        "Biz seninle beraber gidiyoruz, onlarla ise telefonla haberleşiyoruz.",
+        "Biz seninde beraber gidiyoruz, onlarda ise telefonla haberleşiyoruz."
+      ],
+      "correctIndex": 2,
+      "explanation": "«sen» + -in + -le → «seninle», «onlar» qaratqichsiz → «onlarla», «telefon orqali» → «telefonla».",
+      "explanationRu": "«С тобой» = «seninle», «с ними» = «onlarla» (без -ın), «по телефону» = «telefonla».",
+      "explanations": [
+        "Standart turkchada «seninle», «onlarla» (onlarınla emas!) va vosita sifatida «telefonla» qo‘llanadi.",
+        "«senin» ingichka «i» bilan tugaydi («seninle» bo‘ladi, «seninla» emas).",
+        "To‘g‘ri! «seninle beraber», «onlarla» va «telefonla» — uchalasi ham benuqson.",
+        "«seninde» va «onlarda» — o‘rin-payt kelishigi bo‘lib, birgalik ma’nosini bermaydi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a1_18_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Qaysi qatorda barcha 4 ta so‘zga «-(y)la / -(y)le» vosita qo‘shimchasi to‘g‘ri ulangan?",
+    "textRu": "Закрепление: в каком варианте аффикс «-(y)la / -(y)le» правильно присоединён ко всем 4 словам?",
+    "options": [
+      "arabala · gemile · kaşıkla · minibüsla",
+      "arabayla · gemiyle · kaşıkla · minibüsle",
+      "arabayle · gemiyla · kaşıkle · minibüsle",
+      "arabayla · gemiyle · kaşıkyla · minibüsyle"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unli bilan tugagan «araba» → «arabayla» (qalin), «gemi» → «gemiyle» (ingichka); undosh bilan tugagan «kaşık» → «kaşıkla» (qalin), «minibüs» → «minibüsle» (ingichka).",
+    "explanationRu": "После гласной нужна «y» (arabayla, gemiyle), после согласной — нет (kaşıkla, minibüsle), по 2-сторонней гармонии гласных.",
+    "explanations": [
+      "«araba» va «gemi» unli bilan tugagani uchun «y» kerak, «minibüs» esa ingichka «-le» oladi.",
+      "To‘g‘ri! Barcha 4 so‘zda ham «y» qoidasi, ham 2-yo‘nalishli unli uyg‘unligi to‘liq to‘g‘ri.",
+      "«araba» qalin (-la), «gemi» ingichka (-le), «kaşık» esa qalin (-la) oladi.",
+      "«kaşık» va «minibüs» undosh bilan tugaydi, shuning uchun ularga «y» qo‘shilmaydi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "dolmuş",
+      "turkishMeaningUz": "yo‘nalishli taksi / marshrutka (dolmush)",
+      "turkishMeaningRu": "маршрутное такси (долмуш)",
+      "uzbekLookalike": "to‘lmish / to‘lgan",
+      "uzbekMeaning": "to‘lib ketgan narsa (TR: dolu)",
+      "exampleTr": "Kadıköy'den sarı dolmuşla şehir merkezine gidiyoruz."
+    },
+    {
+      "turkish": "beraber",
+      "turkishMeaningUz": "birga / birgalikda (sinonimi: birlikte)",
+      "turkishMeaningRu": "вместе, совместно",
+      "uzbekLookalike": "barobar",
+      "uzbekMeaning": "teng, bir xil darajada (TR: eşit)",
+      "exampleTr": "Akşam kardeşimle beraber evde sıcak çorba içiyoruz."
+    }
+  ],
+  "coversAuditGaps": [
+    "Instrumental and comitative suffix ile / -(y)la / -(y)le with 2-way vowel harmony, buffer -y-, and personal pronouns (benimle/seninle/onunla/bizimle/sizinle/onlarla/kiminle/neyle)",
+    "Prevent Uzbek L1 locative (-da) transfer on transport vehicles (metroyla instead of metroda) and communication/everyday tools"
+  ],
+  "culturalNoteUz": "Istanbulda sariq «dolmuş»lar va ko‘k «minibüs»lar juda mashhur. Yo‘l haqini haydovchiga uzatish uchun oldindagi yo‘lovchiga «Bir kişi, lütfen!» deb pul beriladi va qaytim (para üstü) ham xuddi shunday qo‘ldan-qo‘lga qaytib keladi.",
+  "culturalNoteRu": "В Стамбуле очень популярны жёлтые «долмуши» и синие «минибусы». Деньги за проезд обычно передают водителю через впереди сидящих пассажиров со словами «Bir kişi, lütfen!», и сдача возвращается тем же способом из рук в руки.",
+  "reviewStatus": "published"
+}

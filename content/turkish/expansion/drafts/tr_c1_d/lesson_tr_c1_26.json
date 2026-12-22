@@ -1,0 +1,1359 @@
+{
+  "id": "lesson_tr_c1_26",
+  "skillId": "skill_tr_writing",
+  "skillDomain": "writing",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "26-qism · Akademik seminarda ikki manbani sintez qilib qiyosiy esse yozish",
+  "title": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+  "titleRu": "Сравнительное и критическое эссе: синтез двух источников (220+ слов)",
+  "summary": "Ikki muqobil akademik yoki publitsistik manbani kesishma mutolaa (`çapraz okuma`) asosida tahlil qilish, umumiy tahlil o‘qi (`ortak eksen`) bo‘ylab kesishuv va farqlanish nuqtalarini (`kesişim / ayrışma noktası`) aniqlash, muvozanatli `dolaylı aktarım` (parafraz), `eleştirel şerh` va `sonuç sentezi` yordamida 220+ so‘zlik C1 qiyosiy-tanqidiy esse yozish metodikasi.",
+  "summaryRu": "Методика написания сравнительного критического эссе C1 (220+ слов) на основе двух источников: перекрёстное чтение (`çapraz okuma`), выделение общей оси анализа (`ortak eksen`), точек схождения и расхождения (`kesişim / ayrışma noktası`), корректное перефразирование (`dolaylı aktarım`), критическая оговорка (`eleştirel şerh`) и итоговый синтез (`sonuç sentezi`).",
+  "canDoUz": "Ikki turli manbani alohida-alohida bayon qilmasdan yagona tahlil o‘qi (`ortak eksen`) atrofida o‘zaro bog‘lay olaman; ularning dalil kuchini (`dayanak gücü`) tanqidiy baholab, ma’noni buzmasdan (`anlamı çarpıtmadan`) o‘z so‘zim bilan 220+ so‘zlik yaxlit C1 qiyosiy esse yoza olaman.",
+  "canDoRu": "Могу сопоставлять два источника вокруг единой оси анализа (`ortak eksen`) вместо раздельного пересказа, критически оценивать доказательную силу аргументов и писать цельное сравнительное эссе уровня C1 (220+ слов) без искажения смысла исходных текстов.",
+  "sceneVisualId": "scene_academic_seminar",
+  "sceneVisualAltUz": "Universitetning akademik yozuv seminarida dotsent, magistrant, yozuv markazi maslahatchisi va ilmiy jurnal muharriri ikki manbali qiyosiy-tanqidiy esse sintezini muhokama qilmoqda.",
+  "sceneVisualAltRu": "На университетском семинаре по академическому письму доцент, магистрант, консультант центра письма и редактор научного журнала обсуждают синтез двух источников в сравнительном эссе.",
+  "hookUz": "C1 va TYS yozma imtihonlarida ko‘pchilik talaba ikki manbali topshiriqda bir xil xatoga yo‘l qo‘yadi: birinchi xatboshida 1-matnni, ikkinchi xatboshida 2-matnni alohida qisqartirib yozib qo‘yadi. Holbuki haqiqiy `kaynak sentezi` — ikki manbani bitta fikr o‘qi (`ortak eksen`) ustida yuzlashtirish, bo‘shliqlarni aniqlash (`boşluk tespit etmek`) va mustaqil `özgün konum` qurishdir! Bugun akademik yozuv seminarida Leyla ustoz, Emre, Pelin va Burak bilan 220+ so‘zlik mukammal sintez esse me’morchiligini ko‘rib chiqamiz.",
+  "hookRu": "В письменных заданиях C1 и TYS многие кандидаты совершают одну и ту же ошибку: просто пересказывают первый текст в одном абзаце и второй — в следующем. Но подлинный синтез источников (`kaynak sentezi`) — это сведение двух текстов на общей оси анализа (`ortak eksen`), выявление пробелов (`boşluk tespit etmek`) и выработка собственной позиции (`özgün konum`). Сегодня на семинаре вместе с доцентом Лейлой, Эмре, Пелин и Бураком разберём архитектуру критического эссе от 220 слов!",
+  "dialogueAudioId": "audio_tr_c1_26",
+  "dialogueLines": [
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Akademik Yazma Seminerimize hoş geldiniz, arkadaşlar. Bugün yüksek lisans öğrencimiz Emre, Yazma Merkezi danışmanı Pelin ve hakemli dergi yardımcı editörü Burak ile çift kaynaklı karşılaştırmalı deneme yazımını masaya yatırıyoruz. Emre, dün teslim ettiğin ilk taslakta iki metni özetlemişsin ama henüz gerçek bir kaynak sentezi kuramamışsın; sence aradaki temel fark nerede başlıyor?",
+      "uz": "Akademik yozuv seminarimizga xush kelibsiz, do‘stlar. Bugun magistrantimiz Emre, Yozuv markazi maslahatchisi Pelin va taqrizli jurnal muharriri yordamchisi Burak bilan ikki manbali qiyosiy esse yozishni muhokama qilamiz. Emre, kecha topshirgan birinchi qoralamangda ikki matnni xulosa qilgansan, biroq hali haqiqiy manbalar sintezini qura olmagansan; seningcha, oradagi asosiy farq qayerdan boshlanadi?",
+      "ru": "Добро пожаловать на наш семинар по академическому письму, коллеги. Сегодня вместе с магистрантом Эмре, консультантом Центра письма Пелин и заместителем редактора рецензируемого журнала Бураком мы разбираем сравнительное эссе по двум источникам. Эмре, в твоём вчерашнем черновике оба текста пересказаны, но подлинного синтеза источников пока нет; как ты думаешь, с чего начинается главное различие?"
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haklısınız, Hocam. Taslağıma yeniden baktığımda ikinci paragrafta ilk makaleyi, üçüncü paragrafta ise ikinci makaleyi birbirinden kopuk biçimde özetlediğimi fark ettim. Oysaki bu iki metin aynı kentsel ulaşım sorununa değiniyor; yani onları tek tek anlatmak yerine ortak bir eksen belirleyip aynı paragraf içinde karşılaştırmam gerekiyordu.",
+      "uz": "Haqsiz, ustoz. Qoralamamga qayta qaraganimda ikkinchi xatboshida birinchi maqolani, uchinchi xatboshida esa ikkinchi maqolani bir-biridan uzilgan holda qisqartirganimni payqadim. Vaholanki bu ikki matn ayni bir shahar transporti muammosiga to‘xtaladi; ya’ni ularni yakka-yakka bayon qilish o‘rniga umumiy o‘q belgilab, bitta xatboshi ichida qiyoslashim kerak edi.",
+      "ru": "Вы правы, преподаватель. Перечитав черновик, я заметил, что во втором абзаце отдельно пересказал первую статью, а в третьем — вторую. Между тем оба текста посвящены одной проблеме городского транспорта; мне следовало задать общую ось анализа и сопоставить их внутри одного абзаца."
+    },
+    {
+      "speaker": "Pelin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Tam da bu noktada çapraz okuma tekniği devreye giriyor, Emre. Yazmaya başlamadan önce iki metni art arda değil yan yana okuyup iki temel listeyi çıkarmak çok işe yarar: Birincisi, her iki kaynakta da ortaklaşan kesişim noktası ve uzlaşma noktası; ikincisi, yazarların tam bu noktada ayrıştığı görüş ayrılığı eksenleri. Böylece paragraf bütünlüğü kendiliğinden bir analiz çerçevesine oturur.",
+      "uz": "Aynan shu nuqtada kesishma mutolaa (`çapraz okuma`) usuli ishga tushadi, Emre. Yozishni boshlashdan oldin ikki matnni ketma-ket emas, yonma-yon o‘qib ikkita asosiy ro‘yxat tuzish juda qo‘l keladi: birinchisi — har ikki manbada mushtarak bo‘lgan kesishish va yakdillik nuqtasi; ikkinchisi — mualliflar aynan qayerda ajralishini ko‘rsatuvchi fikrlar tafovuti o‘qlari. Shunda xatboshi yaxlitligi o‘z-o‘zidan tahlil doirasiga tushadi.",
+      "ru": "Именно здесь вступает техника перекрёстного чтения (`çapraz okuma`), Эмре. Перед написанием полезно читать тексты параллельно и выписать два списка: во-первых, точки пересечения и согласия, общие для обоих источников; во-вторых, оси расхождения взглядов. Тогда целостность абзацев сама ляжет в чёткую аналитическую рамку."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Editör gözüyle bir tehlikeye daha dikkat çekmek isterim. Bazı yazarlar karşılaştırma yaparken farkında olmadan tek yanlı bir tutum sergiliyor; birinci kaynağa dört beş cümle ayırırken ikinci kaynağı tek bir cümleyle geçiştiriyor. Hâlbuki nitelikli bir eleştirel incelemede denge gözetmek ve iki kaynağa eşit ağırlık tanımak, metnin akademik inandırıcılığı açısından vazgeçilmezdir.",
+      "uz": "Muharrir nigohi bilan yana bir xavfga e’tibor qaratmoqchiman. Ayrim mualliflar qiyoslash chog‘ida sezmagan holda bir tomonlama munosabat ko‘rsatadi: birinchi manbaga to‘rt-beshta gap ajratib, ikkinchi manbani bitta gap bilan o‘tkazib yuboradi. Holbuki sifatli tanqidiy tahlilda muvozanat saqlash (`denge gözetmek`) va ikki manbaga teng ulush (`eşit ağırlık`) ajratish matnning akademik ishonchliligi uchun muqarrar shartdir.",
+      "ru": "Как редактор обращу внимание ещё на один риск. Некоторые авторы при сопоставлении невольно становятся односторонними: первому источнику посвящают пять предложений, а второй упоминают вскользь. Между тем в качественном критическом разборе соблюдение баланса и равного веса источников необходимо для академического доверия."
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok yerinde bir uyarı, Burak. Peki iki kaynağı dengeleyerek özetlemek yeterli midir? Hayır! C1 düzeyinde okur sizden bir de eleştirel süzgeç kullanmanızı bekler: Hangi yazarın argüman zinciri güçlü kanıt taşıyor, hangisinde yöntem açısından boşluk tespit ediyorsunuz?",
+      "uz": "Juda o‘rinli ogohlantirish, Burak. Xo‘sh, ikki manbani muvozanat bilan umumlashtirishning o‘zi kifoyami? Yo‘q! C1 darajasida o‘quvchi sizdan yana tanqidiy elak (`eleştirel süzgeç`) qo‘llashingizni kutadi: qaysi muallifning dalillar zanjiri kuchli isbotga ega, qaysi birida metodologiya jihatidan bo‘shliq aniqlaysiz?",
+      "ru": "Очень точное замечание, Бурак. Но достаточно ли просто сбалансированно пересказать два источника? Нет! На уровне C1 читатель ждёт ещё и критического фильтра: у кого цепочка аргументов опирается на веские доказательства, а где вы выявляете методологический пробел?"
+    },
+    {
+      "speaker": "Pelin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Üstelik bu eleştiriyi kurarken dolaylı aktarım becerisi belirleyici rol oynuyor. Yazarların cümlelerini tırnak içine alıp kopyalamak yerine, kendi sözcükleriyle ve anlamı çarpıtmadan özetleyici aktarım yapmak gerekir. Söz gelimi «İlk yazarın aksine ikinci araştırmacı, yalnızca altyapı yatırımının toplu taşıma alışkanlığını dönüştüremeyeceğini ileri sürmektedir» biçimindeki bir sentez cümlesi hem metne sadık kalır hem de ikili ilişkiyi tek solukta kurar.",
+      "uz": "Boz ustiga, ushbu tanqidni qurishda bilvosita yetkazish (`dolaylı aktarım`) mahorati hal qiluvchi o‘rin tutadi. Mualliflarning gaplarini qo‘shtirnoqqa olib ko‘chirish o‘rniga o‘z so‘zlari bilan va ma’noni buzmasdan ixcham bayon qilish kerak. Masalan, «İlk yazarın aksine ikinci araştırmacı, yalnızca altyapı yatırımının toplu taşıma alışkanlığını dönüştüremeyeceğini ileri sürmektedir» ko‘rinishidagi sintez gapi ham asl matnga sodiq qoladi, ham ikki manba aloqasini bir nafasda bog‘laydi.",
+      "ru": "Причём в такой критике решающую роль играет косвенная передача (`dolaylı aktarım`). Вместо механического копирования цитат нужно пересказывать суть своими словами, не искажая смысла. Например, синтезирующее предложение с оборотом «İlk yazarın aksine ikinci araştırmacı... ileri sürmektedir» сохраняет верность текстам и сразу связывает две позиции."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki iki yazar zıt kutuplarda değil de tamamlayıcı görüşler sunuyorsa hangi bağlantı ögelerini seçmeliyim? Sadece «bunun tersine» demek bazen gerçeği abartmak olur gibi geliyor.",
+      "uz": "Xo‘sh, agar ikki muallif qarama-qarshi qutblarda emas, balki bir-birini to‘ldiruvchi qarashlar taqdim etayotgan bo‘lsa, qaysi bog‘lovchi vositalarni tanlashim kerak? Faqat «bunun tersine» deyish ba’zan farqni bo‘rttirib yuborgandek tuyuladi.",
+      "ru": "А если два автора стоят не на противоположных полюсах, а дополняют друг друга, какие связующие средства лучше выбрать? Мне кажется, что «bunun tersine» в таком случае преувеличит противоречие."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Harika bir sezgi, Emre. Eğer ikinci metin birincinin savını farklı bir veriyle destekliyorsa «buna paralel biçimde» yahut «benzer çizgide» ifadeleri kusursuz işler; buna karşılık odak değişiyorsa «iki metin arasında tamamlayıcı bir ilişki bulunmakla birlikte, uygulama maliyeti konusunda tam bu noktada ayrışmaktadırlar» diyebilirsin. Bu incelik, yazarın metinlere mesafeli yaklaştığını ve kavramsal ayrım yapabildiğini hemen gösterir.",
+      "uz": "Ajoyib sezgi, Emre. Agar ikkinchi matn birinchisining tezisini boshqa ma’lumot bilan quvvatlasa, «buna paralel biçimde» yoki «benzer çizgide» iboralari benuqson ishlaydi; aksincha, urg‘u o‘zgarsa «iki metin arasında tamamlayıcı bir ilişki bulunmakla birlikte, uygulama maliyeti konusunda tam bu noktada ayrışmaktadırlar» deyishing mumkin. Bu noziklik muallif matnlarga xolis masofa bilan yondashganini va konseptual chegara chiza olishini darhol ko‘rsatadi.",
+      "ru": "Отличное чутьё, Эмре. Когда второй текст подкрепляет тезис первого другими данными, идеально работают обороты «buna paralel biçimde» или «benzer çizgide»; если же смещается акцент, можно написать, что между текстами есть взаимодополнение, но в вопросе издержек они расходятся именно в этой точке. Такой нюанс сразу показывает аналитическую дистанцию автора."
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Ayrıca kendi özgün konumunuzu belirlerken kesin ve sert yargılar yerine ölçülü bir eleştirel şerh düşmek çok daha etkilidir. «İlk kaynağın tarihsel verileri güçlü olmakla birlikte güncel saha örneklerinden yoksun kalması, savın ikna düzeyini kısmen sınırlamaktadır» dediğinizde hem nazik hem de derinlikli bir duruş belirlemiş olursunuz.",
+      "uz": "Bundan tashqari, o‘z mustaqil pozitsiyangizni (`özgün konum`) belgilayotganda keskin va qat’iy hukmlar o‘rniga vazmin tanqidiy izoh (`eleştirel şerh`) kiritish ancha ta’sirchanroq bo‘ladi. «Birinchi manbaning tarixiy ma’lumotlari kuchli bo‘lishiga qaramay, dolzarb amaliy misollardan mahrumligi da’voning ishontirish darajasini qisman cheklaydi» deganingizda ham nazokatli, ham teran nuqtayi nazar shakllantirgan bo‘lasiz.",
+      "ru": "Кроме того, формулируя собственную позицию (`özgün konum`), гораздо убедительнее вводить сдержанную критическую оговорку (`eleştirel şerh`) вместо резких вердиктов: например, признать силу исторических данных первого источника, но отметить, что отсутствие свежих полевых примеров частично ограничивает его убедительность."
+    },
+    {
+      "speaker": "Pelin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Son olarak sözcük sınırı meselesini de unutmayalım. İki yüz yirmi sözcük ve üzeri bir karşılaştırmalı denemede gereksiz tekrardan kaçınmak, yoğun anlatım kurmak ve her paragrafı yeni bir fikir geçişiyle bağlamak gerekir. Sonuç paragrafında ise iki yazarın söylediklerini yeniden tekrarlamak yerine, her iki bakış açısını daha üst bir düzlemde birleştiren bir sonuç sentezi yazılmalıdır.",
+      "uz": "Nihoyat, so‘z hajmi chegarasi (`sözcük sınırı`) masalasini ham unutmaylik. Ikki yuz yigirma so‘z va undan ortiq qiyosiy esseda ortiqcha takrordan saqlanish, zich bayon (`yoğun anlatım`) qurish va har bir xatboshini yangi fikr o‘tishi bilan bog‘lash lozim. Xulosa qismida esa ikki muallif aytganlarini yana qaytarish o‘rniga har ikki qarashni yuqoriroq bosqichda birlashtiruvchi yakuniy sintez (`sonuç sentezi`) yozilishi kerak.",
+      "ru": "Наконец, не забудем про объём (`sözcük sınırı`). В сравнительном эссе от 220 слов важно избегать лишних повторов, добиваться ёмкого изложения и связывать абзацы чёткими переходами мысли. А в заключении вместо повторения обоих источников нужно дать итоговый синтез (`sonuç sentezi`), объединяющий оба взгляда на более высоком уровне."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Şimdi bütün mimari kafamda netleşti: Girişte ortak ekseni tanımlayacağım, gelişme paragraflarında kesişim ve ayrışma noktalarını dolaylı aktarımla harmanlayıp zayıf noktalarına eleştirel şerh düşeceğim; kapanışta ise kendi özgün konumumu bütünleyici bir bakışla sentezleyeceğim.",
+      "uz": "Endi butun arxitektura xayolimda tiniqlashdi: kirishda umumiy o‘qni belgilayman, asosiy xatboshilarda kesishish va farqlanish nuqtalarini bilvosita bayon bilan uyg‘unlashtirib zaif jihatlariga tanqidiy izoh kiritaman; yakunda esa o‘z mustaqil pozitsiyamni yaxlitlovchi nigoh bilan sintez qilaman.",
+      "ru": "Теперь вся архитектура стала ясной: во введении задам общую ось, в основной части через перефразирование соединю точки схождения и расхождения с критической оговоркой к слабым местам, а в финале сформулирую собственную позицию в обобщающем синтезе."
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika bir özet oldu, Emre. Gelecek hafta ikinci taslakları birlikte değerlendirirken mantık örgüsü ve geçiş cümlelerinin akıcılığına odaklanacağız; katkılarınız için teşekkürler.",
+      "uz": "Ajoyib umumlashtirish bo‘ldi, Emre. Kelasi hafta ikkinchi qoralamalarni birgalikda baholaganda mantiqiy to‘qima (`mantık örgüsü`) va o‘tish gaplarining ravonligiga e’tibor qaratamiz; hissangiz uchun rahmat.",
+      "ru": "Прекрасное резюме, Эмре. На следующей неделе при разборе вторых черновиков сосредоточимся на логической связности (`mantık örgüsü`) и плавности переходных предложений; спасибо за участие."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_26_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Akademik yozuv seminaridagi muhokamaga ko‘ra, Burak qiyosiy essedagi qaysi muvozanat xavfidan ogohlantirdi va Pelin xulosa qismini (`sonuç sentezi`) qanday yozishni tavsiya qildi?",
+    "textRu": "О какой ошибке баланса предупредил Бурак на семинаре, и как Пелин рекомендовала писать заключительный синтез (`sonuç sentezi`)?",
+    "options": [
+      "Burak ikki manbadan faqat bittasiga ko‘p o‘rin berib ikkinchisini bitta gap bilan o‘tkazib yuborish (`tek yanlı`) xavfini aytdi; Pelin esa xulosada ikki muallifni qaytadan takrorlamay, ikkala qarashni yuqoriroq bosqichda birlashtirishni tavsiya qildi",
+      "Burak ikki manbadan eng uzunini to‘liq qo‘shtirnoqda ko‘chirishni taklif qildi; Pelin esa xulosada yangi uchinchi manba kiritishni shart deb bildi",
+      "Burak faqat birinchi manbani maqtab ikkinchisini butunlay inkor qilishni qo‘llab-quvvatladi; Pelin esa 220 so‘zlik chegaradan oshmaslik uchun kirish qismini olib tashlashni aytdi",
+      "Burak «buna paralel biçimde» iborasini ilmiy esselarda ishlatmaslik kerakligini ta’kidladi; Pelin esa xulosada ikki matnning birinchi jumlalarini aynan takrorlashni maslahat berdi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Burak 4-replikada bir manbaga 4–5 gap ajratib, ikkinchisini bitta gap bilan o‘tkazish `tek yanlı` xato ekanini, `denge gözetmek` va `eşit ağırlık` zarurligini ta’kidlaydi; Pelin 10-replikada xulosada avvalgi fikrlarni takrorlamasdan ikkala qarashni yuqoriroq bosqichda birlashtiruvchi `sonuç sentezi` yozishni maslahat beradi.",
+    "explanationRu": "Бурак предостерёг от одностороннего перекоса (`tek yanlı`), призывая соблюдать баланс (`denge gözetmek`), а Пелин рекомендовала в заключении не повторять источники, а объединить оба взгляда в итоговом синтезе (`sonuç sentezi`).",
+    "explanations": [
+      "To‘g‘ri! Har ikki mutaxassisning seminardagi aniq tavsiyalari to‘liq aks ettirilgan.",
+      "Pelin 6-replikada qo‘shtirnoqda ko‘chirish o‘rniga o‘z so‘zi bilan `dolaylı aktarım` qilishni ta’kidlagan.",
+      "Burak aynan `tek yanlı` (bir tomonlama) yondashuvga qarshi chiqib, teng ulushni yoqlagan.",
+      "Burak 8-replikada to‘ldiruvchi qarashlar uchun «buna paralel biçimde» mukammal ishlashini aytgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Sintez Me’morchiligi · C1",
+      "badgeRu": "Архитектура синтеза · C1",
+      "title": "Ikki alohida xulosa ≠ `kaynak sentezi`: Eksen (o‘q) usuli!",
+      "titleRu": "Два отдельных пересказа ≠ `kaynak sentezi`: метод общей оси!",
+      "turkishText": "Giriş (Ortak eksen) → Gelişme 1 (Kesişim & tamamlayıcı görüş) → Gelişme 2 (Ayrışma & eleştirel şerh) → Sonuç sentezi (Özgün konum)",
+      "pronunciation": "«İki metni art arda değil, ortak bir analiz çerçevesi içinde yan yana okutun»",
+      "uzExplanation": "Kuchsiz qiyosiy esseda 1-xatboshi faqat A matnini, 2-xatboshi faqat B matnini takrorlaydi. C1 darajasidagi `çift kaynaklı karşılaştırmalı deneme` esa mavzuni umumiy o‘qlarga (`ortak eksen`) bo‘ladi va har bir asosiy xatboshida har ikki manbani `eşit ağırlık` bilan yuzlashtirib, o‘z tanqidiy bahosini qo‘shadi.",
+      "ruExplanation": "Слабое эссе пересказывает сначала текст A, затем текст B. Сравнительное эссе уровня C1 делит тему на общие аналитические оси (`ortak eksen`), сталкивая оба источника внутри каждого абзаца с равным весом (`eşit ağırlık`) и авторской критикой."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Qiyosiy Diskurs Ko‘priklari",
+      "badgeRu": "Сравнительные дискурсивные связки",
+      "title": "Ikki manbani bitta gapda bog‘lovchi sintez qoliplari",
+      "titleRu": "Синтезирующие конструкции, связывающие два текста в одной фразе",
+      "turkishText": "Her iki kaynakta da ... | Buna paralel biçimde ... | İlk yazarın aksine ... | Bunun tersine ... | Tam bu noktada ayrışmaktadırlar",
+      "pronunciation": "[her i-Kİ kay-nak-ta da · ilk ya-za-RIN ak-si-ne · tam bu nok-ta-DA ay-rış-mak-TA-dır-lar]",
+      "uzExplanation": "1) Moslik uchun: `Her iki kaynakta da ... vurgulanmaktadır`, `A'nın görüşüne paralel biçimde B de ...`. 2) To‘ldiruvchanlik uchun: `İki metin arasında tamamlayıcı bir ilişki bulunmakla birlikte...`. 3) Ziddiyat uchun: `İlk yazarın aksine ikinci araştırmacı...`, `Bunun tersine...`, `İki yaklaşım tam bu noktada ayrışmaktadır`.",
+      "ruExplanation": "1) Сходство: `Her iki kaynakta da...`, `Buna paralel biçimde...`. 2) Дополнение: `İki metin arasında tamamlayıcı bir ilişki bulunmakla birlikte...`. 3) Противопоставление: `İlk yazarın aksine...`, `Bunun tersine...`, `Tam bu noktada ayrışmaktadırlar`."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Dolaylı Aktarım & Şerh",
+      "badgeRu": "Косвенная передача и оговорка",
+      "title": "Ma’noni buzmasdan (`anlamı çarpıtmadan`) parafraz va tanqidiy sharh",
+      "titleRu": "Точное перефразирование (`dolaylı aktarım`) и дипломатическая критика",
+      "turkishText": "... -dığını ileri sürmektedir  |  ... -dığına dikkat çekmekle birlikte  |  ... göz ardı etmesi dayanak gücünü sınırlamaktadır",
+      "pronunciation": "«Metne sadık kal + kendi sözcükleriyle aktar + ölçülü eleştirel şerh düş»",
+      "uzExplanation": "Asl matndan nusxa ko‘chirmasdan `-dığını ileri sürmek / savunmak / öne çıkarmak` nominalizatsiyalaridan foydalaning. Tanqid bildirganda keskin inkor emas, balki diplomatik `-makla birlikte` va `kısmen sınırlamaktadır` konstruksiyasi orqali `boşluk tespit etmek` va `eleştirel şerh` berish C1 standartidir.",
+      "ruExplanation": "Вместо дословного копирования используйте номинализации `-dığını ileri sürmek / savunmak / öne çıkarmak`. Критику оформляйте дипломатично — через уступительное `-makla birlikte` и смягчённую оценку (`dayanak gücünü kısmen sınırlamaktadır`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Tanqidiy Baholash Leksikasi",
+      "badgeRu": "Лексика критической оценки",
+      "title": "Dalil kuchi va xulosa sintezi uchun 10 ta C1 atama",
+      "titleRu": "10 терминов C1 для оценки аргументации и итогового синтеза",
+      "turkishText": "çapraz okuma · karşılaştırma ölçütü · eleştirel süzgeç · dayanak gücü · kanıt değeri · argüman zinciri · zayıf nokta · özgün konum · yoğun anlatım · sonuç sentezi",
+      "pronunciation": "[çap-RAZ o-ku-ma · da-ya-NAK gü-cü · öz-GÜN ko-num · so-NUÇ sen-te-zi]",
+      "uzExplanation": "Esse davomida `çapraz değerlendirme` orqali ikki muallifning `dayanak gücü` (dalil kuchi) va `kanıt değeri` (isbot qiymati) solishtiriladi; `zayıf nokta` aniqlanadi; oxirida esa ortiqcha takrorsiz `yoğun anlatım` bilan muallifning mustaqil `özgün konum` ini aks ettiruvchi `sonuç sentezi` yoziladi.",
+      "ruExplanation": "В ходе перекрёстной оценки (`çapraz değerlendirme`) сопоставляются доказательная сила (`dayanak gücü`) и ценность аргументов (`kanıt değeri`), выявляются слабые места (`zayıf nokta`), а в конце ёмко формулируется авторская позиция (`özgün konum`) и итоговый синтез (`sonuç sentezi`)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Esse Tuzoqlari",
+      "badgeRu": "Узбекский ↔ Турецкий · Ловушки эссе",
+      "title": "«Metine» emas «metne», «bir taraflı» emas «tek yanlı»!",
+      "titleRu": "«Metne», а не «metine»; «tek yanlı», а не калька «bir taraflı»!",
+      "turkishText": "metne sadık kalmak (ünlü düşmesi!)  |  tek yanlı (≠ bir taraflı)  |  ilk yazarın aksine  |  hâlbuki / oysaki",
+      "pronunciation": "metin + -e → metne!  |  fikir + -i → fikri!  |  şekil + -de → şekilde!",
+      "uzExplanation": "1) O‘zbek tilida «matnga» deymiz; turk tilida `metin` so‘ziga unli bilan boshlanuvchi qo‘shimcha qo‘shilganda ikkinchi bo‘g‘indagi `i` tushadi (`ünlü düşmesi`): `metne sadık kalmak`, `metnin ekseni` (`metine` XATO!). 2) «Bir tomonlama» — turk akademik uslubida `tek yanlı` (`tek taraflı` dan ko‘ra ilmiyroq). 3) «Birinchi matn aytadiki...» kalkasi o‘rniga zich `-dığını savunmaktadır` qolipini ishlating.",
+      "ruExplanation": "1) В слове `metin` перед гласным аффиксом происходит выпадение гласной (`ünlü düşmesi`): `metne sadık kalmak`, `metnin ekseni` (не «metine»!). 2) Вместо кальки «bir taraflı» в академическом турецком используется `tek yanlı`. 3) Вместо «birinci metin diyor ki...» применяйте номинализацию `-dığını savunmaktadır`.",
+      "wrongUzbekTransfer": "Bu karşılaştırmalı deneyde metine sadık kalarak bir taraflı olmadan birinci metin diyor ki... (❌)",
+      "naturalTurkish": "Bu karşılaştırmalı denemede metne sadık kalarak ve tek yanlı bir tutumdan kaçınarak ilk kaynağın savunduğu temel ekseni değerlendiriyorum."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Akademik Yozuv!",
+      "badgeRu": "Ложные друзья · Академическое письмо!",
+      "title": "deneme («esse») ≠ deney («tajriba»)!  şerh ≠ oddiy «sharh»!",
+      "titleRu": "deneme («эссе») ≠ deney («эксперимент»); şerh ≠ бытовой «комментарий»!",
+      "turkishText": "karşılaştırmalı deneme (= edebî ve akademik inceleme yazısı)  |  laboratuvar deneyi (= bilimsel test)  |  eleştirel şerh (= resmî veya akademik itiraz kaydı)",
+      "pronunciation": "[de-ne-ME = esse · de-NEY = tajriba · e-leş-ti-REL şerh]",
+      "uzExplanation": "1) O‘zbek talabalari `deneme` so‘zini ko‘pincha faqat «sinab ko‘rish / tajriba» deb o‘ylashadi. Holbuki turk adabiyoti va akademik yozuvida `deneme` — «esse» janri (`karşılaştırmalı deneme` = qiyosiy esse); ilmiy tajriba esa `deney` dir! 2) O‘zbek tilida `sharh` — har qanday tushuntirish/izoh (`TR: yorum / açıklama`); turk akademik-huquqiy tilida `şerh` esa muayyan qaror yoki tezisga qo‘yilgan jiddiy, ko‘pincha e’tirozli tanqidiy qayd (`eleştirel şerh`, `muhalefet şerhi`) ni anglatadi.",
+      "ruExplanation": "1) В турецком `deneme` — литературно-академический жанр «эссе» (`karşılaştırmalı deneme`), тогда как научный эксперимент — это `deney`! 2) В отличие от нейтрального узбекского «sharh» (`TR: yorum / açıklama`), турецкое `şerh` в академическом и правовом языке означает весомую критическую оговорку или особое мнение (`eleştirel şerh`, `muhalefet şerhi`).",
+      "wrongUzbekTransfer": "Sınavda iki metin hakkında bir karşılaştırmalı deney yazdım ve sonunda kısa bir şerh verdim. (❌)",
+      "naturalTurkish": "Sınavda iki kaynağa dayalı bir karşılaştırmalı deneme yazdım ve ikinci yazarın veri seçimine ölçülü bir eleştirel şerh düştüm."
+    }
+  ],
+  "grammarLab": {
+    "title": "Sintez va yaxlitlashtirish zanjiri: bütün → bütünle → bütünleyici → bütünleyicilik → bütünleyiciliğinden",
+    "titleRu": "Цепочка интегрирующего анализа: bütün → bütünle → bütünleyici → bütünleyicilik → bütünleyiciliğinden",
+    "root": "bütün",
+    "rootMeaningUz": "butun, yaxlit",
+    "rootMeaningRu": "целый, целостный",
+    "harmonyType": "2-way + 4-way + kaynaştırma (y, n) + ünsüz yumuşaması (k→ğ)",
+    "chain": [
+      {
+        "suffix": "-le",
+        "surfaceForm": "bütünle",
+        "triggerVowel": "ü (ince) → -le (isimden fiil)",
+        "ruleNoteUz": "Ingichka «ü» unlisidan keyin «-le» qo‘shilib «birlashtirib yaxlit holga keltirmoq» fe’lini yasaydi.",
+        "ruleNoteRu": "После мягкой «ü» суффикс «-le» образует глагол «объединять в единое целое».",
+        "meaningUz": "yaxlitlamoq, to‘ldirib butun qilmoq",
+        "meaningRu": "объединять, приводить к целостности"
+      },
+      {
+        "suffix": "-yici",
+        "surfaceForm": "bütünleyici",
+        "triggerVowel": "e (ince, düz, ünlüyle biter) → kaynaştırma y + -ici",
+        "ruleNoteUz": "Unli bilan tugagan negizga «y» orttirma undoshi orqali «-ici» qo‘shilib «yaxlitlashtiruvchi, integratsiyalovchi» sifatini hosil qiladi (`bütünleyici bakış`).",
+        "ruleNoteRu": "Через соединительную «y» добавляется «-ici», образуя прилагательное «интегрирующий, обобщающий» (`bütünleyici bakış`).",
+        "meaningUz": "yaxlitlashtiruvchi, birlashtiruvchi",
+        "meaningRu": "интегрирующий, обобщающий"
+      },
+      {
+        "suffix": "-lik",
+        "surfaceForm": "bütünleyicilik",
+        "triggerVowel": "i (ince, düz) → -lik (soyut isim)",
+        "ruleNoteUz": "«-lik» mavhum ot yasovchisi qiyosiy tahlilning yaxlitlik fazilatini ifodalaydi.",
+        "ruleNoteRu": "Суффикс «-lik» образует абстрактное существительное «интегрирующий характер, целостность подхода».",
+        "meaningUz": "yaxlitlashtiruvchilik",
+        "meaningRu": "интегрирующий характер, целостность"
+      },
+      {
+        "suffix": "-i + -nden",
+        "surfaceForm": "bütünleyiciliğinden",
+        "triggerVowel": "k → ğ (yumuşama) + -i (3. tekil iyelik) + n (zamir n'si) + -den",
+        "ruleNoteUz": "«-i» egaligi oldidan «k» undoshi «ğ» ga yumshaydi; «-den» kelishigi oldidan 3-shaxs «n» tovushi qo‘shiladi («uning yaxlitlashtiruvchiligidan»).",
+        "ruleNoteRu": "Перед «-i» согласный «k» озвончается в «ğ», а перед «-den» вставляется местоименное «n» («от его интегрирующего характера»).",
+        "meaningUz": "uning yaxlitlashtiruvchiligidan",
+        "meaningRu": "от его интегрирующего характера"
+      }
+    ],
+    "challengePromptUz": "Ikki manbani bir gapda muvozanatli sintez qiluvchi quyidagi C1 akademik jumlada bo‘sh o‘rinlarni mantiqan eng aniq to‘ldiruvchi juftlik qaysi?",
+    "challengePromptRu": "Какая пара связок наиболее точно завершает синтезирующее предложение уровня C1?",
+    "challengeStem": "___ dijital araçların bilgiye erişimi hızlandırdığı kabul edilmektedir; ancak ___ ikinci yazar, bu hızın derin okuma becerisini zayıflattığına dikkat çekmektedir.",
+    "challengeOptions": [
+      "Her iki kaynakta da ... ilk yazarın aksine",
+      "Bunun tersine ... benzer çizgide",
+      "İlk yazarın aksine ... her iki kaynakta da",
+      "Tek yanlı olarak ... anlamı çarpıtmadan"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "Birinchi bo‘lim ikki manbadagi umumiy kelishuv nuqtasini (`Her iki kaynakta da`), nuqtali vergul va `ancak` dan keyingi ikkinchi bo‘lim esa farqlanish nuqtasini (`ilk yazarın aksine`) mantiqan mukammal bog‘laydi.",
+    "explanationRu": "Первая часть вводит точку согласия обоих источников (`Her iki kaynakta da`), а вторая после `ancak` — точку расхождения (`ilk yazarın aksine`)."
+  },
+  "speaking": {
+    "scenario": "Akademik seminarda ikki qarama-qarshi maqolaning sintezini va o‘z mustaqil pozitsiyangizni qisqacha asoslab berish",
+    "scenarioRu": "Краткая устная защита синтеза двух контрастных статей и собственной критической позиции на академическом семинаре",
+    "targetPhrase": "Her iki kaynakta da dijitalleşmenin verimlilik sağladığı kabul edilmekle birlikte, ilk yazarın aksine ikinci araştırma insan gözetiminin zayıflamasına eleştirel bir şerh düşmektedir.",
+    "pronunciationGuide": "[her i-Kİ kay-nak-ta da di-ji-tal-leş-me-nin ve-rim-li-lik sa:-la-dı-ı ka-bul e-dil-mek-le bir-lik-te · ilk ya-za-RIN ak-si-ne i-kin-ci a-raş-tır-ma in-san gö-ze-ti-mi-nin za-yıf-la-ma-sı-na e-leş-ti-REL bir şerh düş-mek-TE-dir]",
+    "meaningUz": "Har ikki manbada ham raqamlashtirish samaradorlik keltirishi e’tirof etilishi bilan birga, birinchi muallifdan farqli o‘laroq ikkinchi tadqiqot inson nazorati susayishiga tanqidiy izoh bermoqda.",
+    "meaningRu": "Хотя в обоих источниках признаётся рост эффективности от цифровизации, в отличие от первого автора второе исследование вносит критическую оговорку об ослаблении человеческого контроля.",
+    "roleplayPromptTr": "Seminer yöneticisi sizden sözlü değerlendirme istiyor: «Okuduğunuz ilk metin, üniversitelerde tamamen çevrim içi eğitimin fırsat eşitliğini artırdığını savunuyor; ikinci metin ise kampüs etkileşiminin yok olmasının akademik niteliği düşürdüğünü öne sürüyor. Bu iki kaynağı ortak bir eksende sentezleyip kendi özgün konumunuzu C1 akademik Türkçesiyle özetler misiniz?»",
+    "roleplayPromptUz": "Seminar rahbari sizdan og‘zaki baho so‘rayapti: «O‘qigan birinchi matningiz universitetlarda to‘liq onlayn ta’lim imkoniyatlar tengligini oshirishini yoqlaydi; ikkinchi matn esa kampus muloqoti yo‘qolishi akademik sifatni tushirishini da’vo qiladi. Ushbu ikki manbani umumiy o‘qda sintez qilib, o‘z mustaqil pozitsiyangizni C1 akademik turk tilida qisqacha bayon qilasizmi?»",
+    "roleplayPromptRu": "Руководитель семинара просит вас выступить с устным синтезом: «Первый текст защищает полное онлайн-обучение как путь к равенству возможностей, а второй утверждает, что утрата кампусного общения снижает академическое качество. Синтезируйте оба источника на общей оси и сформулируйте собственную позицию на уровне C1».",
+    "modelReplies": [
+      "Her iki kaynakta da yükseköğretimde erişilebilirlik ile akademik kalite arasındaki gerilim ortak eksen olarak öne çıkıyor. İlk yazarın aksine ikinci metin, ekran temelli derslerin laboratuvar ve seminer kültürünü ikame edemeyeceğini vurguluyor; ben ise bu iki yaklaşımı zıt kutuplar yerine hibrit eğitim modelinde birleşen tamamlayıcı görüşler olarak değerlendiriyorum.",
+      "Çapraz okuma yapıldığında iki metnin aslında aynı sorunun farklı boyutlarına odaklandığı görülüyor. İlk kaynağın coğrafi engelleri kaldırmaya dair kanıt değeri yüksek olsa da toplumsal etkileşim ihtiyacını göz ardı etmesi önemli bir zayıf nokta; dolayısıyla en dengeli sonuç sentezi, teorik derslerde çevrim içi esnekliği korurken uygulamalı seminerleri yüz yüze sürdürmektir."
+    ],
+    "tipsUz": [
+      "Ikki manbani og‘zaki qiyoslaganda «1-matn shunday deydi, 2-matn bunday deydi» demasdan, darhol «Her iki kaynakta da...; ancak ilk yazarın aksine...» deya yagona sintez gapi bilan boshlang.",
+      "O‘z pozitsiyangizni keskin inkor bilan emas, «... kanıt değeri yüksek olsa da ... zayıf nokta oluşturmaktadır» kabi diplomatik `eleştirel şerh` orqali asoslang."
+    ],
+    "tipsRu": [
+      "Избегайте раздельного пересказа «первый текст говорит..., второй говорит...»; сразу объединяйте источники формулой «Her iki kaynakta da...; ancak ilk yazarın aksine...».",
+      "Подкрепляйте собственную позицию дипломатической оговоркой (`... kanıt değeri yüksek olsa da ... zayıf nokta oluşturmaktadır`)."
+    ]
+  },
+  "reading": {
+    "title": "Çift Kaynaklı Karşılaştırmalı Denemede Eleştirel Sentez Yöntemi",
+    "titleRu": "Методика критического синтеза в сравнительном эссе по двум источникам",
+    "passageTr": "İleri düzey akademik yazmada, özellikle de iki yüz yirmi sözcük ve üzerindeki çift kaynaklı karşılaştırmalı denemelerde yazarın başarısını belirleyen asıl ölçüt, iki metni peş peşe özetleyebilmesi değil, onları ortak bir analiz çerçevesi içinde konuşturabilmesidir. Çoğu öğrenci, kaynak gösterimi yaptığını düşünerek ikinci paragrafta yalnızca birinci makalenin savlarını sıralar; üçüncü paragrafta ise ikinci makaleye geçerek okuru iki kopuk özetle baş başa bırakır. Oysaki gerçek bir kaynak sentezi, çapraz okuma sürecinde belirlenen net bir karşılaştırma ölçütü üzerinden iki metin arasındaki kesişim noktalarını, uzlaşma alanlarını, görüş ayrılıklarını ve örtük boşlukları tek bir mantık örgüsü hâlinde dokumayı gerektirir. Böylece metin, mekanik bir aktarım derlemesi olmaktan çıkıp çok boyutlu bir akademik tartışma zeminine dönüşür.\n\nBu yöntemi somutlaştırmak için yükseköğretimde yapay zekâ destekli kişiselleştirilmiş öğrenme araçlarını tartışan iki farklı kaynağı ele alalım. İlk kaynak olan eğitim teknolojileri raporu, algoritmik değerlendirme sistemlerinin her öğrencinin hızına ve hata örüntüsüne göre anlık geri bildirim ürettiğini, bu sayede kalabalık amfilerde dahi bireysel rehberlik boşluğunu kapattığını ileri sürmektedir; ayrıca ölçme verilerinin otomatik işlenmesiyle öğretim üyelerinin idari yükünün hafiflediğini vurgulamaktadır. İkinci kaynak olan felsefe ve pedagoji makalesi ise buna paralel biçimde dijital araçların bilgiye erişimi hızlandırdığını ve rutin alıştırmalarda pratiklik sunduğunu kabul etmekle birlikte, tam bu noktada ayrışmaktadır: İkinci yazar, sürekli hazır yönlendirme altında çalışan öğrencilerin belirsizlikle başa çıkma, kendi araştırma sorusunu üretme ve bağımsız bir eleştirel süzgeç geliştirme yetisini yitirdiğini savunmaktadır. Görüldüğü üzere, bu iki metin yüzeyde zıt kutuplar gibi dursa da esasında «öğrenme niteliğinin neyle ölçüldüğü» ortak ekseninde birleşmektedir.\n\nEleştirel inceleme aşamasında yazarın iki kaynağa eşit ağırlık vererek denge gözetmesi ve tek yanlı bir yargıya savrulmaması şarttır. Çapraz değerlendirme yapıldığında, ilk metnin nicel başarı verileri ve kontrol grubu ölçümleri güçlü kanıt değeri taşısa da deneyin yalnızca sekiz haftalık kısa bir dönemi kapsaması yöntemsel bir zayıf nokta doğurmaktadır; uzun vadeli kalıcı öğrenme ve eleştirel aktarım becerisi konusunda açık bir boşluk tespit etmek mümkündür. Bunun tersine, ikinci yazarın kavramsal çözümlemesi felsefi açıdan tutarlı ve derinlikli bir argüman zinciri sunmasına karşın güncel saha verilerinden ve sınıf içi gözlemlerden yoksun kalması, savın uygulama düzeyindeki ikna düzeyini kısmen sınırlamaktadır. İşte bu karşılaştırmalı değerlendirmeyi doğrudan uzun alıntılara boğmadan, kendi sözcükleriyle, metne sadık kalarak ve anlamı çarpıtmadan özetleyici aktarım biçiminde kurmak, C1 düzeyindeki dolaylı aktarım ustalığının temel göstergesidir.\n\nNihayetinde iyi kurgulanmış bir karşılaştırmalı deneme, paragraf bütünlüğünü koruyan zarif geçiş cümleleri, isabetli bağlantı ögeleri, akıcı fikir geçişleri ve yoğun anlatım aracılığıyla okuru yazarın kendi özgün konumuna taşır. Sonuç paragrafı, önceki satırların mekanik bir tekrarı olmaktan çıkıp iki yaklaşımı daha üst bir kavramsal düzlemde bütünleştiren sonuç sentezine dönüşmelidir: Söz konusu iki metin ışığında, yapay zekâ araçlarının ölçme hızını ve erişim esnekliğini insan danışmanlığının eleştirel derinliğiyle dengeleyen karma bir pedagojik modelin en tutarlı çözüm olduğu söylenebilir. Gereksiz tekrardan kaçınarak sözcük sınırını verimli kullanan, her iki kaynağa mesafeli yaklaşıp ölçülü eleştirel şerh düşebilen ve net bir duruş belirleyebilen bir yazar, akademik yazmada gerçek yetkinliğe ulaşmış demektir.",
+    "question": {
+      "id": "q_tr_c1_26_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning birinchi va ikkinchi xatboshilariga ko‘ra, sun’iy intellekt vositalari haqidagi ikki namuna manba qayerda kesishadi va qaysi nuqtada bir-biridan ajraladi?",
+      "textRu": "В чём, согласно первому и второму абзацам, сходятся и в какой точке расходятся два приведённых в пример источника об инструментах ИИ в образовании?",
+      "options": [
+        "Ikkalasi ham raqamli vositalar axborotga kirishni tezlashtirishini va ta’lim sifatini o‘lchash umumiy o‘qini tan oladi; biroq ikkinchi muallif doimiy algoritmik yo‘naltirish talabalarning mustaqil tanqidiy qobiliyatini zaiflashtirishini ta’kidlab ajraladi",
+        "Birinchi manba barcha o‘qituvchilarni algoritmlar bilan almashtirishni talab qiladi, ikkinchi manba esa universitetlarda kompyuterdan foydalanishni butunlay taqiqlaydi",
+        "Ikkala manba ham algoritmlar ta’lim tezligiga hech qanday ta’sir ko‘rsatmasligini aytadi va faqat darsliklar narxi masalasida bahslashadi",
+        "Birinchi manba falsafa va pedagogika maqolasi bo‘lib, faqat sakkiz haftalik tajribani tanqid qiladi; ikkinchi manba esa faqat dasturlash kodlarini tahlil qiladi"
+      ],
+      "correctIndex": 0,
+      "explanation": "2-xatboshida ikkinchi muallif raqamli vositalar axborotga kirishni tezlashtirishini tan olishi (`buna paralel biçimde ... kabul etmekle birlikte`), ikkala matn «öğrenme niteliğinin neyle ölçüldüğü» umumiy o‘qida birlashishi, biroq ikkinchi muallif doimiy tayyor yo‘naltirish mustaqil tanqidiy elakni zaiflashtirishi nuqtasida ajralishi aniq bayon qilingan.",
+      "explanationRu": "Во втором абзаце указано, что оба источника признают ускорение доступа к информации и сходятся на общей оси критериев качества обучения, но второй автор расходится с первым в оценке влияния постоянных алгоритмических подсказок на критическое мышление.",
+      "explanations": [
+        "To‘g‘ri! Kesishish nuqtasi ham, ajralish nuqtasi (`tam bu noktada ayrışmaktadır`) ham matnga to‘liq mos.",
+        "Matnda o‘qituvchilarni almashtirish yoki kompyuterni taqiqlash haqida keskin da’volar yo‘q.",
+        "Har ikki manba raqamli vositalar axborotga kirishni tezlashtirishini tan oladi.",
+        "Birinchi manba ta’lim texnologiyalari hisoboti, ikkinchi manba esa falsafa va pedagogika maqolasidir."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_26_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshida muallif har ikki manbaning qaysi metodologik zaif nuqtalarini (`zayıf nokta`) aniqlagan?",
+        "textRu": "Какие методологические слабые места (`zayıf nokta`) обоих источников выявлены в третьем абзаце?",
+        "options": [
+          "Birinchi manbada imlo xatolari ko‘pligi, ikkinchi manbada esa sarlavha yo‘qligi",
+          "Birinchi manba tajribasi faqat sakkiz haftalik qisqa muddatni qamrab olib uzoq muddatli bilimga dalil bermagani; ikkinchi manba esa chuqur konseptual tahlilga ega bo‘lsa-da dolzarb amaliy dala ma’lumotlaridan mahrumligi",
+          "Birinchi manba faqat falsafiy taxminlarga tayanganligi, ikkinchi manba esa haddan tashqari ko‘p statistik jadvallarga to‘laligi",
+          "Har ikki manbaning ham qisqa bo‘lib 220 so‘z chegarasiga yetmaganligi"
+        ],
+        "correctIndex": 1,
+        "explanation": "3-xatboshida birinchi manbaning tajribasi atigi 8 haftalik qisqa davrni qamragani bois uzoq muddatli o‘rganishda bo‘shliq borligi, ikkinchi manba esa chuqur dalillar zanjiriga qaramay dolzarb dala ma’lumotlaridan (`güncel saha verilerinden`) mahrumligi ko‘rsatilgan.",
+        "explanationRu": "В третьем абзаце отмечено: первый источник опирается лишь на 8-недельный эксперимент (пробел по долгосрочному эффекту), а второму при глубоком концептуальном анализе не хватает свежих полевых данных.",
+        "explanations": [
+          "Imlo yoki sarlavha haqida matnda gapirilmagan.",
+          "To‘g‘ri! Har ikki manbadagi muvozanatli metodologik zaifliklar aniq keltirilgan.",
+          "Aksincha, birinchi manba miqdoriy ma’lumotlarga, ikkinchisi esa konseptual tahlilga tayanadi.",
+          "220 so‘z chegarasi talaba yozadigan qiyosiy essega tegishli, asl manbalarga emas."
+        ]
+      },
+      {
+        "id": "q_tr_c1_26_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "To‘rtinchi xatboshiga ko‘ra, yuqori saviyali xulosa sintezi (`sonuç sentezi`) qanday vazifani bajarishi kerak?",
+        "textRu": "Какую задачу должен выполнять качественный итоговый синтез (`sonuç sentezi`) согласно четвёртому абзацу?",
+        "options": [
+          "Oldingi xatboshilardagi har bir jumlani aynan takrorlab, matn hajmini kengaytirish",
+          "Faqat birinchi muallifni to‘liq g‘olib deb e’lon qilib, ikkinchi manbani butunlay rad etish",
+          "Avvalgi qatorlarni mexanik takrorlamasdan, har ikki manba dalillaridan kelib chiqib yaxlitlashtiruvchi nigoh va muallifning mustaqil pozitsiyasini taklif etish",
+          "O‘quvchiga hech qanday xulosa bermasdan, yangi mavzuga oid savollar qoldirib yakunlash"
+        ],
+        "correctIndex": 2,
+        "explanation": "4-xatboshida xulosa qismi «önceki satırların mekanik bir tekrarı olmaktan çıkıp iki yaklaşımı daha üst bir kavramsal düzlemde bütünleştiren sonuç sentezine dönüşmelidir» deya muallifning muvozanatli `özgün konum` ini (gibrid pedagogik model) taqdim etishi ko‘rsatilgan.",
+        "explanationRu": "В четвёртом абзаце сказано, что заключение должно выйти за рамки механического повтора и стать интегрирующим синтезом, выражающим самостоятельную позицию автора.",
+        "explanations": [
+          "Matnda aynan mexanik takrordan va `gereksiz tekrardan kaçınmak` zarurligi ta’kidlangan.",
+          "Matn bir tomonlama hukmni emas, balki har ikki manbaning kuchli jihatlarini uyg‘unlashtirishni yoqlaydi.",
+          "To‘g‘ri! Yaxlitlashtiruvchi nigoh (`bütünleyici bakış`) va `özgün konum` — C1 xulosa sintezining yuragi.",
+          "Matn aniq va izchil xulosa sintezi bilan yakunlashni talab qiladi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_26_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "Ikki manba o‘rtasidagi qarama-qarshilikni ifodalovchi sintez gapida `ilk yazarın ___` («birinchi muallifdan farqli o‘laroq») birikmasidagi yetishmayotgan so‘zni yozing:",
+      "textRu": "Впишите недостающее слово в выражении `ilk yazarın ___` («в отличие от первого автора») в синтезирующем предложении:",
+      "blankTemplate": "Her iki kaynakta da uzaktan çalışmanın zaman tasarrufu sağladığı belirtilmektedir; ancak ilk yazarın ___, ikinci araştırmacı kurum içi dayanışmanın zayıfladığına dikkat çekmektedir.",
+      "acceptedAnswers": [
+        "aksine",
+        "Aksine"
+      ],
+      "explanation": "Qaratqich kelishigi (`ilk yazarın`) dan keyin ziddiyatli qiyoslash uchun `aksine` so‘zi qo‘llaniladi: «ilk yazarın aksine» (= birinchi muallifdan farqli o‘laroq).",
+      "explanationRu": "После родительного падежа (`ilk yazarın`) для противопоставления используется послелог `aksine`: «ilk yazarın aksine».",
+      "wrongFeedback": "«Birinchi muallifdan farqli o‘laroq» birikmasi turk tilida «ilk yazarın aksine» tarzida yoziladi.",
+      "wrongFeedbackRu": "Выражение «в отличие от первого автора» по-турецки звучит как «ilk yazarın aksine»."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_26_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 220,
+      "text": "Quyidagi ikki qisqa manbani kesishma mutolaa (`çapraz okuma`) asosida sintez qilib, kamida 220 so‘zlik C1 darajadagi turkcha qiyosiy-tanqidiy esse (`çift kaynaklı karşılaştırmalı deneme`) yozing:\n• 1-manba (Ta’lim texnologiyalari sharhi): Elektron darsliklar va raqamli kutubxonalar talabalarga istalgan hududdan minglab ilmiy manbalarga bir necha soniyada kirish, kalit so‘z bo‘yicha qidirish va matnlarni tez yangilash imkonini beradi.\n• 2-manba (Kognitiv psixologiya tadqiqoti): Ekrandan uzoq vaqt o‘qish chalg‘ituvchi bildirishnomalar sababli diqqatni parchalaydi; bosma kitobda esa sahifa fazoviy xotirasi kuchliroq ishlagani bois murakkab akademik matnlarni chuqur eslab qolish darajasi yuqoriroqdir.\nMatningizda: 1) umumiy o‘q (`ortak eksen`), kesishuv va farqlanish nuqtalarini bitta tahliliy oqimda birlashtiring; 2) `her iki kaynakta da`, `ilk yazarın aksine`, `buna paralel biçimde` / `bunun tersine`, `tam bu noktada ayrışmaktadır` qoliplaridan kamida uchtasini ishlating; 3) har ikki manbaning `zayıf nokta` siga diplomatik `eleştirel şerh` bering va mustaqil `sonuç sentezi` bilan yakunlang.",
+      "textRu": "Напишите сравнительно-критическое эссе уровня C1 на турецком языке объёмом не менее 220 слов, синтезируя два кратких источника:\n• Источник 1 (обзор образовательных технологий): цифровые учебники и библиотеки обеспечивают мгновенный доступ к тысячам трудов, поиск по ключевым словам и быстрое обновление данных.\n• Источник 2 (исследование по когнитивной психологии): длительное чтение с экрана дробит внимание из-за уведомлений, тогда как бумажная книга задействует пространственную память страницы и способствует более глубокому усвоению сложных текстов.\nТребования: 1) задайте общую ось анализа (`ortak eksen`) без раздельного пересказа; 2) примените минимум три сравнительные связки (`her iki kaynakta da`, `ilk yazarın aksine`, `buna paralel biçimde`, `bunun tersine`, `tam bu noktada ayrışmaktadır`); 3) дайте взвешенную критическую оговорку (`eleştirel şerh`) к слабым местам обоих источников и завершите итоговым синтезом (`sonuç sentezi`).",
+      "contextSnippet": "Esse rejasi (220+ so‘z): 1) Kirish + `ortak eksen` → 2) Kesishuv va dalil qiyosi (`her iki kaynakta da`, `ilk yazarın aksine`) → 3) Har ikki manbadagi `zayıf nokta` ga `eleştirel şerh` → 4) `özgün konum` va `sonuç sentezi`.",
+      "sampleResponse": "Üniversite eğitiminde bilgiye erişim hızı ile derin kavrama niteliği arasındaki denge, basılı ve dijital okuma tartışmalarının ortak eksenini oluşturmaktadır. Eğitim teknolojileri incelemesi ile bilişsel psikoloji araştırması arasında yapılan çapraz okuma, her iki kaynakta da akademik okuma verimliliğini yükseltme kaygısının merkezde yer aldığını göstermektedir. Buna paralel biçimde her iki metin de okuma ortamının öğrencinin araştırma alışkanlıklarını doğrudan biçimlendirdiğini kabul etmektedir; ancak iki yaklaşım, hangi bilişsel ölçütün öncelikli olduğu konusunda tam bu noktada ayrışmaktadır.\n\nİlk yazarın aksine bilişsel psikoloji araştırmacısı, ekran üzerinden yürütülen uzun süreli okumalarda bildirimler nedeniyle dikkatin parçalandığını ve basılı kâğıt üzerindeki mekânsal sayfa hafızasının karmaşık metinleri anlamlandırmada daha yüksek kanıt değeri taşıdığını ileri sürmektedir. Bunun tersine ilk kaynak, dijital kütüphanelerin coğrafi sınırları ortadan kaldırarak güncel literatüre saniyeler içinde erişim sağladığını ve anahtar sözcük taramasıyla araştırmacılara ciddi zaman kazandırdığını vurgulamaktadır.\n\nEleştirel bir süzgeçten geçirildiğinde her iki metinde de ölçülü şerh gerektiren zayıf noktalar tespit edilmektedir. İlk kaynağın yalnızca erişim kolaylığına odaklanıp ekran yorgunluğu ile dikkat dağınıklığını göz ardı etmesi dayanak gücünü kısmen sınırlamaktadır; hâlbuki ikinci araştırmanın da yeni kuşak okuyucuların etkileşimli dijital not alma becerilerini hesaba katmaması yöntemsel bir boşluk oluşturmaktadır. Kendi özgün konumumu belirlerken iki metni zıt kutuplar yerine tamamlayıcı görüşler biçiminde okumak daha tutarlı görünmektedir.\n\nSonuç sentezi olarak, akademik okuma ortamını tek yanlı bir tercihe indirgemek yerine amaca göre bütünleyici bir strateji izlenmelidir: Hızlı kaynak taraması ve güncel veri takibi için dijital arşivlerden yararlanılırken yoğun kavramsal çözümleme gerektiren temel eserlerde basılı metinlere öncelik verilmesi en dengeli yoldur.",
+      "rubricCriteria": [
+        {
+          "id": "c1_26_w_c1",
+          "labelUz": "Kamida 220 ta turkcha so‘z va ikki manbani alohida emas, umumiy o‘q (`ortak eksen`) bo‘ylab sintez qiluvchi izchil kompozitsiya",
+          "labelRu": "Не менее 220 турецких слов и цельная композиция вокруг общей оси анализа вместо раздельного пересказа"
+        },
+        {
+          "id": "c1_26_w_c2",
+          "labelUz": "Ikkala manbaga teng ulush (`eşit ağırlık`) ajratilgan va kamida uchta sintez ko‘prigi (`her iki kaynakta da`, `ilk yazarın aksine`, `buna paralel biçimde`, `bunun tersine`, `tam bu noktada ayrışmaktadır`) qo‘llangan",
+          "labelRu": "Соблюдён баланс источников и использованы минимум три сравнительно-синтезирующие связки"
+        },
+        {
+          "id": "c1_26_w_c3",
+          "labelUz": "Har ikki manbaning mazmuni o‘z so‘zi bilan (`dolaylı aktarım`) ma’noni buzmasdan yetkazilgan va har ikkisiga vazmin tanqidiy izoh (`eleştirel şerh`) berilgan",
+          "labelRu": "Оба источника корректно перефразированы и снабжены взвешенной критической оговоркой"
+        },
+        {
+          "id": "c1_26_w_c4",
+          "labelUz": "Mustaqil `özgün konum` ni ifodalovchi yakuniy sintez (`sonuç sentezi`) va TDK imlo aniqligi (`kâğıt`, `hâlbuki`, `metne`, nuqtali vergul) ta’minlangan",
+          "labelRu": "Сформулирован итоговый синтез с собственной позицией и соблюдена орфография TDK (`kâğıt`, `hâlbuki`, `metne`, точка с запятой)"
+        }
+      ],
+      "explanation": "Namunaviy esse 235 dan ortiq so‘zdan iborat bo‘lib, ikki manbani `ortak eksen` atrofida sintez qiladi, barcha asosiy qiyosiy ko‘priklarni (`her iki kaynakta da`, `buna paralel biçimde`, `tam bu noktada ayrışmaktadır`, `ilk yazarın aksine`, `bunun tersine`) qo‘llaydi, ikkala manbadagi metodologik zaifliklarga diplomatik `eleştirel şerh` beradi va muvozanatli `sonuç sentezi` bilan yakunlanadi.",
+      "explanationRu": "Образец эссе объёмом более 235 слов синтезирует оба источника вокруг единой оси, использует полный набор сравнительных связок, содержит сбалансированную критику слабых мест обоих текстов и завершается интегрирующим итоговым синтезом."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_26_trap",
+      "skillDomain": "writing",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "Quyidagi akademik esse jumlasida yalancı eş değer (`deney`), unli tushishi xatosi (`metine`), kalka (`bir taraflı`) va SOMBAHÇEMİ imlo xatosi (`halbüki`) uchraydi. Barcha to‘rtta xatosi TDK va C1 akademik uslubiga muvofiq tuzatilgan variantni tanlang:",
+      "textRu": "В предложении из академического эссе допущены четыре ошибки: ложный друг (`deney`), отсутствие выпадения гласной (`metine`), калька (`bir taraflı`) и орфографическая ошибка (`halbüki`). Выберите полностью исправленный вариант:",
+      "sentenceWithError": "Bu karşılaştırmalı deneyde yazar metine sadık kalmış, bir taraflı bir tutumdan kaçınmıştır; halbüki sonuç sentezi zayıf kalmıştır.",
+      "options": [
+        "Bu karşılaştırmalı denemede yazar metne sadık kalmış, tek yanlı bir tutumdan kaçınmıştır; hâlbuki sonuç sentezi zayıf kalmıştır.",
+        "Bu karşılaştırmalı deneyde yazar metne sadık kalmış, tek yanlı bir tutumdan kaçınmıştır; hâlbuki sonuç sentezi zayıf kalmıştır.",
+        "Bu karşılaştırmalı denemede yazar metine sadık kalmış, tek yanlı bir tutumdan kaçınmıştır; halbüki sonuç sentezi zayıf kalmıştır.",
+        "Bu karşılaştırmalı denemede yazar metne sadık kalmış, bir taraflı bir tutumdan kaçınmıştır; halbüki sonuç sentezi zayıf kalmıştır."
+      ],
+      "correctIndex": 0,
+      "explanation": "1) Qiyosiy esse = `karşılaştırmalı deneme` (`deney` = laboratoriya tajribasi); 2) `metin + -e` unli tushishi bilan `metne` bo‘ladi; 3) akademik uslubda «bir tomonlama» = `tek yanlı`; 4) SOMBAHÇEMİ va TDK qoidasiga ko‘ra to‘g‘ri imlo `hâlbuki` (`â` va `u` bilan).",
+      "explanationRu": "1) Сравнительное эссе = `karşılaştırmalı deneme` (`deney` — эксперимент); 2) `metin + -e` → `metne` (выпадение гласной); 3) академический термин — `tek yanlı`; 4) норма TDK — `hâlbuki`.",
+      "explanations": [
+        "To‘g‘ri! Barcha to‘rtala xato (leksik, fonetik, uslubiy va TDK imlo) to‘liq tuzatilgan.",
+        "`deney` (tajriba) o‘rniga `deneme` (esse) yozilishi shart.",
+        "`metine` (unli tushishi buzilgan) va `halbüki` (TDK imlosiga zid) xatolari qolib ketgan.",
+        "`bir taraflı` kalka va `halbüki` imlo xatosi saqlanib qolgan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_26_001",
+      "lemma": "kaynak sentezi",
+      "pos": "tamlama",
+      "uz": "manbalar sintezi, bir nechta manbani uyg‘unlashtirib tahlil qilish",
+      "ru": "синтез источников",
+      "exampleTr": "Başarılı bir kaynak sentezi iki makaleyi ayrı ayrı özetlemek yerine ortak temalar etrafında birleştirir.",
+      "exampleUz": "Muvaffaqiyatli manbalar sintezi ikki maqolani alohida-alohida qisqartirish o‘rniga umumiy mavzular atrofida birlashtiradi.",
+      "exampleRu": "Успешный синтез источников не пересказывает две статьи по отдельности, а объединяет их вокруг общих тем.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_002",
+      "lemma": "çift kaynaklı",
+      "pos": "sıfat",
+      "uz": "ikki manbali, ikki matnga tayangan",
+      "ru": "опирающийся на два источника",
+      "exampleTr": "Çift kaynaklı yazma görevinde her iki yazarın temel savını dengeli biçimde temsil etmek zorunludur.",
+      "exampleUz": "Ikki manbali yozma topshirig‘ida har ikki muallifning asosiy da’vosini muvozanatli aks ettirish shart.",
+      "exampleRu": "В письменном задании по двум источникам необходимо сбалансированно представить основные тезисы обоих авторов.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_003",
+      "lemma": "karşılaştırmalı deneme",
+      "pos": "tamlama",
+      "uz": "qiyosiy esse",
+      "ru": "сравнительное эссе",
+      "exampleTr": "Karşılaştırmalı deneme yazarken yalnızca benzerlikleri sıralamak yetmez; temel ayrışma nedenleri de açıklanmalıdır.",
+      "exampleUz": "Qiyosiy esse yozayotganda faqat o‘xshashliklarni sanab o‘tish yetarli emas; asosiy farqlanish sabablari ham izohlanishi kerak.",
+      "exampleRu": "При написании сравнительного эссе недостаточно перечислить сходства; следует объяснить и ключевые причины расхождений.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_004",
+      "lemma": "eleştirel inceleme",
+      "pos": "tamlama",
+      "uz": "tanqidiy tahlil va tadqiq",
+      "ru": "критический разбор, критический анализ",
+      "exampleTr": "Öğrenciden beklenen şey metni pasifçe aktarmak değil kanıtların geçerliliğini sorgulayan bir eleştirel inceleme sunmaktır.",
+      "exampleUz": "Talabadan kutiladigan narsa matnni sust ko‘chirish emas, dalillar asosliligini tekshiruvchi tanqidiy tahlil taqdim etishdir.",
+      "exampleRu": "От студента требуется не пассивный пересказ текста, а критический разбор, проверяющий обоснованность аргументов.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_005",
+      "lemma": "ortak eksen",
+      "pos": "tamlama",
+      "uz": "umumiy o‘q, ikki manbani bog‘lovchi bosh chiziq",
+      "ru": "общая ось, сквозная линия сопоставления",
+      "exampleTr": "İki metni rastgele karşılaştırmak yerine verimlilik ve toplumsal adalet gibi ortak bir eksen etrafında ele aldık.",
+      "exampleUz": "Ikki matnni tasodifiy taqqoslash o‘rniga samaradorlik va ijtimoiy adolat kabi umumiy o‘q atrofida ko‘rib chiqdik.",
+      "exampleRu": "Вместо хаотичного сравнения мы рассмотрели оба текста вокруг общей оси: эффективности и социальной справедливости.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_006",
+      "lemma": "kesişim noktası",
+      "pos": "tamlama",
+      "uz": "kesishish nuqtasi, fikrlar tutashadigan joy",
+      "ru": "точка пересечения",
+      "exampleTr": "İki makalenin temel kesişim noktası dijital okuryazarlığın erken yaşta kazandırılması gerekliliğidir.",
+      "exampleUz": "Ikki maqolaning asosiy kesishish nuqtasi raqamli savodxonlikni erta yoshdan shakllantirish zaruratidir.",
+      "exampleRu": "Главной точкой пересечения обеих статей является необходимость формировать цифровую грамотность с раннего возраста.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_007",
+      "lemma": "ayrışma noktası",
+      "pos": "tamlama",
+      "uz": "farqlanish nuqtasi, yondashuvlar ajraladigan joy",
+      "ru": "точка расхождения",
+      "exampleTr": "Yazarlar sorunun tanımında hemfikir olsalar da çözümün finansmanında keskin bir ayrışma noktası ortaya çıkıyor.",
+      "exampleUz": "Mualliflar muammo ta’rifida yakdil bo‘lsalar-da, yechimni moliyalashtirishda keskin farqlanish nuqtasi ko‘zga tashlanadi.",
+      "exampleRu": "Хотя авторы согласны в определении проблемы, в вопросе финансирования решения возникает резкая точка расхождения.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_008",
+      "lemma": "uzlaşma noktası",
+      "pos": "tamlama",
+      "uz": "yakdillik nuqtasi, kelishuv nuqtasi",
+      "ru": "точка согласия, точка соприкосновения",
+      "exampleTr": "Sentez paragrafında karşıt iki rapor arasındaki olası uzlaşma noktalarını belirginleştirmek yazıyı güçlendirir.",
+      "exampleUz": "Sintez xatboshisida qarama-qarshi ikki hisobot o‘rtasidagi ehtimoliy kelishuv nuqtalarini ko‘rsatish esseni kuchaytiradi.",
+      "exampleRu": "Выделение возможных точек согласия между двумя противоположными отчётами в абзаце синтеза заметно усиливает эссе.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_009",
+      "lemma": "görüş ayrılığı",
+      "pos": "tamlama",
+      "uz": "fikrlar qarama-qarshiligi, qarashlardagi tafovut",
+      "ru": "расхождение во взглядах, разногласие",
+      "exampleTr": "Metinler arasındaki görüş ayrılığı aslında kullanılan ölçme yöntemlerinin farklı olmasından kaynaklanmaktadır.",
+      "exampleUz": "Matnlar o‘rtasidagi fikrlar tafovuti aslida qo‘llangan o‘lchash usullari turlicha ekanidan kelib chiqadi.",
+      "exampleRu": "Расхождение во взглядах между текстами на деле проистекает из различия применяемых методов измерения.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_010",
+      "lemma": "benzer çizgide",
+      "pos": "zarf",
+      "uz": "o‘xshash yo‘nalishda, hamohang chiziqda",
+      "ru": "в схожем русле, в том же ключе",
+      "exampleTr": "İkinci araştırmacı da benzer çizgide ilerleyerek yerel yönetimlerin rolünün artırılmasını savunuyor.",
+      "exampleUz": "Ikkinchi tadqiqotchi ham o‘xshash yo‘nalishda fikr yuritib, mahalliy boshqaruv organlari rolini oshirishni yoqlaydi.",
+      "exampleRu": "Второй исследователь рассуждает в схожем русле, выступая за усиление роли органов местного самоуправления.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_011",
+      "lemma": "zıt kutup",
+      "pos": "tamlama",
+      "uz": "qarama-qarshi qutb",
+      "ru": "противоположный полюс",
+      "exampleTr": "Görünürde iki zıt kutupta duran bu yaklaşımlar uzun vadeli hedeflerde şaşırtıcı biçimde birleşmektedir.",
+      "exampleUz": "Tashqaridan ikki qarama-qarshi qutbda turgandek ko‘ringan bu yondashuvlar uzoq muddatli maqsadlarda hayratlanarli darajada birlashadi.",
+      "exampleRu": "Эти подходы, на первый взгляд находящиеся на противоположных полюсах, удивительным образом сходятся в долгосрочных целях.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_012",
+      "lemma": "tamamlayıcı görüş",
+      "pos": "tamlama",
+      "uz": "bir-birini to‘ldiruvchi qarash",
+      "ru": "взаимодополняющая точка зрения",
+      "exampleTr": "İki metni rakip tezler olarak değil birbirinin eksiklerini kapatan tamamlayıcı görüşler olarak okumak mümkündür.",
+      "exampleUz": "Ikki matnni raqib tezislar sifatida emas, bir-birining kamchiligini to‘ldiruvchi qarashlar sifatida o‘qish mumkin.",
+      "exampleRu": "Оба текста можно читать не как соперничающие тезисы, а как взаимодополняющие взгляды, восполняющие пробелы друг друга.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_013",
+      "lemma": "bütünleyici bakış",
+      "pos": "tamlama",
+      "uz": "yaxlitlashtiruvchi nigoh, integratsiyalovchi yondashuv",
+      "ru": "интегрирующий (обобщающий) взгляд",
+      "exampleTr": "Ekonomik verileri sosyolojik gözlemlerle birleştiren bütünleyici bakış konuyu çok daha sağlıklı aydınlatıyor.",
+      "exampleUz": "Iqtisodiy ma’lumotlarni sotsiologik kuzatuvlar bilan birlashtiruvchi yaxlit nigoh masalani ancha chuqur yoritadi.",
+      "exampleRu": "Интегрирующий взгляд, объединяющий экономические данные с социологическими наблюдениями, гораздо глубже раскрывает проблему.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_014",
+      "lemma": "çapraz okuma",
+      "pos": "tamlama",
+      "uz": "ikki matnni solishtirib o‘zaro tekshiruvchi mutolaa",
+      "ru": "перекрёстное чтение источников",
+      "exampleTr": "Yazmaya başlamadan önce yapılan dikkatli bir çapraz okuma iki kaynak arasındaki gizli çelişkileri ortaya çıkarır.",
+      "exampleUz": "Yozishni boshlashdan oldin olib borilgan sinchkov solishtirma mutolaa ikki manba o‘rtasidagi yashirin ziddiyatlarni ochib beradi.",
+      "exampleRu": "Внимательное перекрёстное чтение перед началом письма выявляет скрытые противоречия между двумя источниками.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_015",
+      "lemma": "çapraz değerlendirme",
+      "pos": "tamlama",
+      "uz": "qiyosiy-kesishma baholash",
+      "ru": "перекрёстная оценка",
+      "exampleTr": "İstatistiksel bulguların saha gözlemleriyle çapraz değerlendirilmesi raporun güvenilirliğini belirgin biçimde artırdı.",
+      "exampleUz": "Statistik natijalarni dala kuzatuvlari bilan solishtirib baholash hisobotning ishonchliligini sezilarli oshirdi.",
+      "exampleRu": "Перекрёстная оценка статистических данных с полевыми наблюдениями заметно повысила надёжность отчёта.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_016",
+      "lemma": "karşılaştırma ölçütü",
+      "pos": "tamlama",
+      "uz": "taqqoslash mezoni",
+      "ru": "критерий сравнения",
+      "exampleTr": "Giriş bölümünde açık bir karşılaştırma ölçütü belirlemek gelişme paragraflarının dağılmasını önler.",
+      "exampleUz": "Kirish qismida aniq taqqoslash mezonini belgilash asosiy xatboshilarning tarqalib ketishining oldini oladi.",
+      "exampleRu": "Определение чёткого критерия сравнения во введении предотвращает разбросанность основных абзацев.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_017",
+      "lemma": "analiz çerçevesi",
+      "pos": "tamlama",
+      "uz": "tahlil doirasi, analitik qolip",
+      "ru": "аналитическая рамка",
+      "exampleTr": "Her iki makaleyi maliyet, erişilebilirlik ve sürdürülebilirlik boyutlarını içeren ortak bir analiz çerçevesinde inceledik.",
+      "exampleUz": "Har ikki maqolani xarajat, qulaylik va barqarorlik jihatlarini qamragan umumiy tahlil doirasida ko‘rib chiqdik.",
+      "exampleRu": "Обе статьи мы рассмотрели в единой аналитической рамке, включающей стоимость, доступность и устойчивость.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_018",
+      "lemma": "eksen belirlemek",
+      "pos": "fiil",
+      "uz": "tahlil o‘qini belgilamoq",
+      "ru": "задать ось анализа",
+      "exampleTr": "İki yüz yirmi sözcüklük yoğun bir denemede zaman kazanmak için önce temel eksen belirlemek gerekir.",
+      "exampleUz": "Ikki yuz yigirma so‘zli zich esseda vaqt tejash uchun avvalo asosiy tahlil o‘qini belgilab olish zarur.",
+      "exampleRu": "Чтобы сэкономить время в ёмком эссе на двести двадцать слов, нужно сначала задать главную ось анализа.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_019",
+      "lemma": "denge gözetmek",
+      "pos": "deyim",
+      "uz": "ikki manba o‘rtasida muvozanat saqlamoq",
+      "ru": "соблюдать баланс",
+      "exampleTr": "Sentez yazısında bir kaynağa aşırı ağırlık vermeyip her iki tarafın argümanları arasında denge gözetmek şarttır.",
+      "exampleUz": "Sintez inshosida bir manbaga ortiqcha urg‘u berib yubormay, har ikki tomon dalillari o‘rtasida muvozanat saqlash shart.",
+      "exampleRu": "В синтезирующем эссе нельзя перегружать текст одним источником — важно соблюдать баланс между аргументами обеих сторон.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_020",
+      "lemma": "eşit ağırlık",
+      "pos": "tamlama",
+      "uz": "teng ulush, ikki manbaga bir xil e’tibor",
+      "ru": "равный вес, равнозначная представленность",
+      "exampleTr": "Değerlendirme rubriği iki kaynağa da metin boyunca eşit ağırlık verilip verilmediğini ölçmektedir.",
+      "exampleUz": "Baholash mezoni matn davomida har ikki manbaga teng e’tibor berilgan-berilmaganini tekshiradi.",
+      "exampleRu": "Критерии оценивания проверяют, уделён ли в тексте равный вес обоим источникам.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_021",
+      "lemma": "tek yanlı",
+      "pos": "sıfat",
+      "uz": "bir tomonlama, noxolis",
+      "ru": "односторонний, предвзятый",
+      "exampleTr": "Karşıt kanıtları yok sayan tek yanlı bir okuma akademik yazının inandırıcılığını ciddi biçimde zedeler.",
+      "exampleUz": "Qarshi dalillarni e’tiborsiz qoldiradigan bir tomonlama talqin akademik matnning ishonarliligiga jiddiy putur yetkazadi.",
+      "exampleRu": "Односторонняя трактовка, игнорирующая контраргументы, серьёзно подрывает убедительность академического текста.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_022",
+      "lemma": "çok boyutlu",
+      "pos": "sıfat",
+      "uz": "ko‘p qirrali, ko‘p o‘lchamli",
+      "ru": "многомерный, многоаспектный",
+      "exampleTr": "Enerji dönüşümü tek bir iktisadi göstergeye indirgenemeyecek kadar çok boyutlu bir meseledir.",
+      "exampleUz": "Energetik o‘tish yagona iqtisodiy ko‘rsatkichga sig‘maydigan darajada ko‘p qirrali masaladir.",
+      "exampleRu": "Энергетический переход — настолько многоаспектный вопрос, что его нельзя свести к одному экономическому показателю.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_023",
+      "lemma": "eleştirel süzgeç",
+      "pos": "tamlama",
+      "uz": "tanqidiy elak (filtr)",
+      "ru": "критический фильтр",
+      "exampleTr": "Her iki raporda sunulan rakamları eleştirel süzgeçten geçirmeden doğrudan kabul etmek metodolojik hatadır.",
+      "exampleUz": "Har ikki hisobotda keltirilgan raqamlarni tanqidiy elakdan o‘tkazmay to‘g‘ridan-to‘g‘ri qabul qilish uslubiy xatodir.",
+      "exampleRu": "Принимать цифры из обоих отчётов на веру, не пропуская их через критический фильтр, — методологическая ошибка.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_024",
+      "lemma": "dayanak gücü",
+      "pos": "tamlama",
+      "uz": "dalil kuchi, asoslanganlik darajasi",
+      "ru": "доказательная сила",
+      "exampleTr": "İlk metin güçlü bir retorik kullansa da geniş örneklem verisine yaslanan ikinci makalenin dayanak gücü daha yüksektir.",
+      "exampleUz": "Birinchi matn kuchli ritorikaga ega bo‘lsa-da, keng tanlama ma’lumotlariga tayangan ikkinchi maqolaning dalil kuchi yuqoriroq.",
+      "exampleRu": "Хотя первый текст опирается на яркую риторику, доказательная сила второй статьи с крупной выборкой выше.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_025",
+      "lemma": "kanıt değeri",
+      "pos": "tamlama",
+      "uz": "dalillik qiymati",
+      "ru": "доказательная ценность",
+      "exampleTr": "Kişisel anekdotlara dayanan iddiaların karşılaştırmalı akademik değerlendirmede kanıt değeri sınırlıdır.",
+      "exampleUz": "Shaxsiy hikoyalarga asoslangan da’volarning qiyosiy akademik baholashdagi dalillik qiymati cheklangan.",
+      "exampleRu": "Утверждения, основанные на личных случаях, имеют ограниченную доказательную ценность в сравнительном академическом анализе.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_026",
+      "lemma": "argüman zinciri",
+      "pos": "tamlama",
+      "uz": "dalillar zanjiri",
+      "ru": "цепочка аргументов",
+      "exampleTr": "Gelişme bölümündeki argüman zinciri tek bir kopuk halka barındırdığında sonuç iddiası havada kalır.",
+      "exampleUz": "Asosiy qismdagi dalillar zanjirida bitta uzilgan halqa bo‘lsa ham, yakuniy xulosa havoda osilib qoladi.",
+      "exampleRu": "Если в цепочке аргументов основной части есть хотя бы одно разорванное звено, итоговый вывод повисает в воздухе.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_027",
+      "lemma": "mantık örgüsü",
+      "pos": "tamlama",
+      "uz": "mantiqiy to‘qima, fikr izchilligi",
+      "ru": "логическая канва, логическая связность",
+      "exampleTr": "İki kaynağı paragraf düzeyinde karşılaştıran sağlam bir mantık örgüsü okurun metni zahmetsizce izlemesini sağlar.",
+      "exampleUz": "Ikki manbani xatboshi darajasida solishtiruvchi puxta mantiqiy to‘qima o‘quvchiga matnni oson kuzatish imkonini beradi.",
+      "exampleRu": "Крепкая логическая канва, сопоставляющая оба источника на уровне абзацев, позволяет читателю легко следить за ходом мысли.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_028",
+      "lemma": "geçiş cümlesi",
+      "pos": "tamlama",
+      "uz": "xatboshilararo bog‘lovchi o‘tish gapi",
+      "ru": "переходное предложение",
+      "exampleTr": "Birinci temadan ikincisine geçerken kurulan özenli bir geçiş cümlesi metindeki yapısal kopukluğu giderir.",
+      "exampleUz": "Birinchi mavzudan ikkinchisiga o‘tishda puxta tuzilgan o‘tish gapi matndagi tarkibiy uzilishni bartaraf etadi.",
+      "exampleRu": "Продуманное переходное предложение между первой и второй темой устраняет структурный разрыв в тексте.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_029",
+      "lemma": "bağlantı ögesi",
+      "pos": "tamlama",
+      "uz": "bog‘lovchi matn elementi (diskurs vositasi)",
+      "ru": "связующий элемент текста",
+      "exampleTr": "Karşıtlık bildiren bağlantı ögelerini çeşitlendirmek aynı bağlaçların tekrarından doğan tekdüzeliği engeller.",
+      "exampleUz": "Zidlik bildiruvchi bog‘lovchi elementlarni xilma-xillashtirish bir xil bog‘lovchilar takroridan kelib chiqadigan bir xillikning oldini oladi.",
+      "exampleRu": "Разнообразие связующих элементов со значением противопоставления помогает избежать однообразия от повторения одних и тех же союзов.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_030",
+      "lemma": "paragraf bütünlüğü",
+      "pos": "tamlama",
+      "uz": "xatboshi yaxlitligi",
+      "ru": "единство и целостность абзаца",
+      "exampleTr": "Her paragrafın tek bir karşılaştırma ölçütüne odaklanması paragraf bütünlüğünü korumanın en etkili yoludur.",
+      "exampleUz": "Har bir xatboshining yagona taqqoslash mezoniga qaratilishi xatboshi yaxlitligini saqlashning eng samarali yo‘lidir.",
+      "exampleRu": "Сосредоточение каждого абзаца на одном критерии сравнения — самый надёжный способ сохранить его целостность.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_031",
+      "lemma": "fikir geçişi",
+      "pos": "tamlama",
+      "uz": "bir fikrdan ikkinchisiga mantiqiy o‘tish",
+      "ru": "переход мысли",
+      "exampleTr": "Aynı cümle içinde iki yazarın verilerini karşılaştırmak kesintisiz ve doğal bir fikir geçişi oluşturur.",
+      "exampleUz": "Bir gap ichida ikki muallif ma’lumotlarini qiyoslash uzluksiz va tabiiy fikr o‘tishini hosil qiladi.",
+      "exampleRu": "Сопоставление данных двух авторов в рамках одной фразы создаёт плавный и естественный переход мысли.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_032",
+      "lemma": "özgün konum",
+      "pos": "tamlama",
+      "uz": "muallifning mustaqil tanqidiy pozitsiyasi",
+      "ru": "самостоятельная авторская позиция",
+      "exampleTr": "Üst düzey bir sentez denemesi kaynakları özetlemenin ötesine geçip yazarın kendi özgün konumunu açıkça temellendirir.",
+      "exampleUz": "Yuqori saviyali sintez essesi manbalarni qisqartirib bayon qilishdan oshib, muallifning mustaqil pozitsiyasini aniq asoslaydi.",
+      "exampleRu": "Синтезирующее эссе высокого уровня выходит за рамки пересказа источников и чётко обосновывает собственную позицию автора.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_033",
+      "lemma": "duruş belirlemek",
+      "pos": "fiil",
+      "uz": "aniq nuqtayi nazarni shakllantirmoq",
+      "ru": "определить собственную позицию",
+      "exampleTr": "İki metindeki güçlü ve zayıf yönleri tarttıktan sonra sonuç bölümünde net bir duruş belirlemek gerekir.",
+      "exampleUz": "Ikki matndagi kuchli va zaif jihatlarni taroziga solib ko‘rgach, xulosa qismida aniq pozitsiya belgilash lozim.",
+      "exampleRu": "Взвесив сильные и слабые стороны обоих текстов, в заключении необходимо чётко определить свою позицию.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_034",
+      "lemma": "mesafeli yaklaşmak",
+      "pos": "fiil",
+      "uz": "xolis masofa saqlab yondashmoq",
+      "ru": "подходить с аналитической дистанцией",
+      "exampleTr": "Yazarların duygusal genellemelerine mesafeli yaklaşmak nesnel bir akademik ton kurmanıza yardımcı olur.",
+      "exampleUz": "Mualliflarning hissiy umumlashtirishlariga xolis masofa bilan yondashish obyektiv akademik ohang yaratishingizga yordam beradi.",
+      "exampleRu": "Сдержанный дистанцированный подход к эмоциональным обобщениям авторов помогает выстроить объективный академический тон.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_035",
+      "lemma": "eleştirel şerh",
+      "pos": "tamlama",
+      "uz": "tanqidiy izoh, muayyan fikrga e’tirozli qayd",
+      "ru": "критическая оговорка, критический комментарий",
+      "exampleTr": "İkinci kaynağın önerisine katılmakla birlikte uygulama maliyetine ilişkin kısa bir eleştirel şerh ekledim.",
+      "exampleUz": "Ikkinchi manbaning taklifiga qo‘shilsam-da, joriy etish xarajatiga oid qisqa tanqidiy izoh ilova qildim.",
+      "exampleRu": "Согласившись с предложением второго источника, я добавил краткую критическую оговорку относительно затрат на внедрение.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_036",
+      "lemma": "boşluk tespit etmek",
+      "pos": "fiil",
+      "uz": "manbadagi mantiqiy yoki daliliy bo‘shliqni aniqlamoq",
+      "ru": "выявить пробел в аргументации",
+      "exampleTr": "İki yazıyı yan yana koyduğumuzda ilk metnin kırsal bölgeleri dışarıda bıraktığı önemli bir boşluk tespit ettik.",
+      "exampleUz": "Ikki maqolani yonma-yon qo‘yganimizda birinchi matn qishloq hududlarini chetda qoldirgan muhim bo‘shliqni aniqladik.",
+      "exampleRu": "Сопоставив два текста, мы выявили существенный пробел: первая статья полностью упустила сельские регионы.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_037",
+      "lemma": "zayıf nokta",
+      "pos": "tamlama",
+      "uz": "zaif tomon, himoyasiz jihat",
+      "ru": "слабое место, уязвимая сторона",
+      "exampleTr": "Bu yaklaşımın en belirgin zayıf noktası kısa vadeli anket sonuçlarına dayanarak uzun vadeli öngörüler yapmasıdır.",
+      "exampleUz": "Ushbu yondashuvning eng yaqqol zaif tomoni qisqa muddatli so‘rovnoma natijalariga tayanib uzoq muddatli bashoratlar qilishidir.",
+      "exampleRu": "Наиболее заметное слабое место этого подхода — построение долгосрочных прогнозов на основе краткосрочных опросов.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_038",
+      "lemma": "güçlü kanıt",
+      "pos": "tamlama",
+      "uz": "kuchli, ishonarli dalil",
+      "ru": "веское доказательство",
+      "exampleTr": "On yıllık karşılaştırmalı okul verileri ikinci yazarın savını destekleyen son derece güçlü bir kanıt sunuyor.",
+      "exampleUz": "O‘n yillik qiyosiy maktab ma’lumotlari ikkinchi muallif da’vosini quvvatlovchi nihoyatda kuchli dalil beradi.",
+      "exampleRu": "Десятилетние сравнительные данные по школам предоставляют весьма веское доказательство в пользу тезиса второго автора.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_039",
+      "lemma": "ikna düzeyi",
+      "pos": "tamlama",
+      "uz": "ishontirish darajasi",
+      "ru": "уровень убедительности",
+      "exampleTr": "İki metnin ikna düzeyini değerlendirirken yalnızca üsluba değil sunulan verilerin güncelliğine de bakılmalıdır.",
+      "exampleUz": "Ikki matnning ishontirish darajasini baholayotganda faqat uslubga emas, keltirilgan ma’lumotlarning dolzarbligiga ham qarash kerak.",
+      "exampleRu": "Оценивая уровень убедительности обоих текстов, нужно смотреть не только на стиль, но и на актуальность данных.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_040",
+      "lemma": "dolaylı aktarım",
+      "pos": "tamlama",
+      "uz": "o‘z so‘zi bilan bilvosita yetkazish (parafraz)",
+      "ru": "косвенная передача, перефразирование",
+      "exampleTr": "Kısa bir sentez metninde uzun blok alıntılar yerine özlü bir dolaylı aktarım tercih edilmelidir.",
+      "exampleUz": "Qisqa sintez matnida uzun ko‘chirmalar o‘rniga lo‘nda bilvosita bayon tanlanishi kerak.",
+      "exampleRu": "В компактном синтезирующем тексте вместо длинных прямых цитат следует отдавать предпочтение ёмкому перефразированию.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_041",
+      "lemma": "özetleyici aktarım",
+      "pos": "tamlama",
+      "uz": "ixchamlashtirib bayon qilish",
+      "ru": "обобщающий пересказ",
+      "exampleTr": "İlk iki cümlede yapılan özetleyici aktarım okura iki kaynağın temel gerilimini hızla kavratır.",
+      "exampleUz": "Dastlabki ikki gapda keltirilgan ixcham bayon o‘quvchiga ikki manba o‘rtasidagi asosiy ziddiyatni tez anglatadi.",
+      "exampleRu": "Обобщающий пересказ в первых двух предложениях быстро знакомит читателя с главным противоречием источников.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_042",
+      "lemma": "kendi sözcükleriyle",
+      "pos": "zarf",
+      "uz": "o‘z so‘zlari bilan (aynan ko‘chirmasdan)",
+      "ru": "своими словами",
+      "exampleTr": "Yazarın savını kendi sözcükleriyle yeniden kurabilen öğrenci metni gerçekten özümsediğini kanıtlar.",
+      "exampleUz": "Muallif da’vosini o‘z so‘zlari bilan qayta ifodalay oladigan talaba matnni chinakamiga hazm qilganini isbotlaydi.",
+      "exampleRu": "Студент, способный переформулировать тезис автора своими словами, доказывает подлинное понимание текста.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_043",
+      "lemma": "kaynak gösterimi",
+      "pos": "tamlama",
+      "uz": "manbani ko‘rsatish tartibi",
+      "ru": "указание источника, оформление ссылок",
+      "exampleTr": "Sentez denemesinde tutarlı kaynak gösterimi hangi görüşün hangi metne ait olduğunu okur için şeffaf kılar.",
+      "exampleUz": "Sintez essesida izchil manba ko‘rsatish qaysi fikr qaysi matnga tegishli ekanini o‘quvchi uchun ravshan qiladi.",
+      "exampleRu": "Последовательное указание источников в синтезирующем эссе делает прозрачным для читателя, какая мысль какому тексту принадлежит.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_044",
+      "lemma": "metne sadık kalmak",
+      "pos": "deyim",
+      "uz": "asl matn mazmuniga sodiq qolmoq",
+      "ru": "оставаться верным исходному тексту",
+      "exampleTr": "Özetleme sırasında metne sadık kalmak yazarın söylemediği bir iddiayı ona yüklememek anlamına gelir.",
+      "exampleUz": "Qisqartirib bayon qilishda asl matnga sodiq qolish muallif aytmagan da’voni unga nisbat bermaslik demakdir.",
+      "exampleRu": "Оставаться верным исходному тексту при пересказе означает не приписывать автору утверждений, которых он не делал.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_045",
+      "lemma": "anlamı çarpıtmadan",
+      "pos": "zarf",
+      "uz": "ma’noni buzmasdan",
+      "ru": "не искажая смысла",
+      "exampleTr": "İki kaynağı anlamı çarpıtmadan kısaltabilmek yüksek bir sözcük dağarcığı ve söz dizimi hâkimiyeti gerektirir.",
+      "exampleUz": "Ikki manbani ma’noni buzmasdan ixchamlashtira olish boy lug‘at zaxirasi va sintaksis mahoratini talab qiladi.",
+      "exampleRu": "Умение сжать два источника, не искажая смысла, требует богатого словарного запаса и уверенного владения синтаксисом.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_046",
+      "lemma": "sentez cümlesi",
+      "pos": "tamlama",
+      "uz": "ikki manbani bitta xulosaga jamlovchi gap",
+      "ru": "синтезирующее предложение",
+      "exampleTr": "Paragraf sonunda yer alan güçlü bir sentez cümlesi iki metnin verilerini tek bir üst yargıda buluşturur.",
+      "exampleUz": "Xatboshi oxiridagi kuchli sintez gapi ikki matn ma’lumotlarini bitta umumlashtiruvchi hukmda birlashtiradi.",
+      "exampleRu": "Сильное синтезирующее предложение в конце абзаца сводит данные обоих текстов в единое обобщающее суждение.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_047",
+      "lemma": "iki metin arasında",
+      "pos": "ifade",
+      "uz": "ikki matn oralig‘ida (qiyosiy aloqa)",
+      "ru": "между двумя текстами",
+      "exampleTr": "İki metin arasında belirgin bir yöntem farkı bulunsa da ortak toplumsal kaygılar açıkça göze çarpmaktadır.",
+      "exampleUz": "Ikki matn o‘rtasida yaqqol uslubiy farq bo‘lsa-da, umumiy ijtimoiy xavotirlar ochiq ko‘zga tashlanadi.",
+      "exampleRu": "Хотя между двумя текстами есть заметное методологическое различие, общие социальные тревоги проступают отчётливо.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_048",
+      "lemma": "ilk yazarın aksine",
+      "pos": "ifade",
+      "uz": "birinchi muallifdan farqli o‘laroq",
+      "ru": "в отличие от первого автора",
+      "exampleTr": "İlk yazarın aksine ikinci kaynak hızlı yasal düzenlemelerin yenilikçiliği frenleyebileceğini ileri sürüyor.",
+      "exampleUz": "Birinchi muallifdan farqli o‘laroq, ikkinchi manba shoshilinch huquqiy cheklovlar innovatsiyani sekinlashtirishi mumkinligini ilgari suradi.",
+      "exampleRu": "В отличие от первого автора, второй источник утверждает, что поспешное регулирование способно затормозить инновации.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_049",
+      "lemma": "her iki kaynakta da",
+      "pos": "ifade",
+      "uz": "har ikki manbada ham",
+      "ru": "в обоих источниках",
+      "exampleTr": "Her iki kaynakta da öğretmen eğitiminin niteliği kalıcı reformun ön koşulu olarak vurgulanmaktadır.",
+      "exampleUz": "Har ikki manbada ham o‘qituvchi tayyorlash sifati barqaror islohotning dastlabki sharti sifatida ta’kidlanadi.",
+      "exampleRu": "В обоих источниках качество подготовки учителей подчёркивается как необходимое условие устойчивой реформы.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_050",
+      "lemma": "buna paralel biçimde",
+      "pos": "ifade",
+      "uz": "shunga hamohang tarzda",
+      "ru": "параллельно с этим, аналогичным образом",
+      "exampleTr": "Birinci rapor enerji maliyetlerini inceliyor; buna paralel biçimde ikinci çalışma çevresel etkiyi ölçüyor.",
+      "exampleUz": "Birinchi hisobot energiya xarajatlarini tahlil qiladi; shunga hamohang tarzda ikkinchi tadqiqot ekologik ta’sirni o‘lchaydi.",
+      "exampleRu": "Первый отчёт анализирует энергетические издержки; параллельно с этим второе исследование измеряет экологический эффект.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_051",
+      "lemma": "bunun tersine",
+      "pos": "ifade",
+      "uz": "buning aksiga, teskarisiga",
+      "ru": "напротив, в противоположность этому",
+      "exampleTr": "A metni merkezî planlamayı önerirken bunun tersine B metni yerel inisiyatiflerin önceliğini savunmaktadır.",
+      "exampleUz": "A matni markazlashtirilgan rejalashtirishni taklif qilsa, buning aksiga B matni mahalliy tashabbuslar ustuvorligini himoya qiladi.",
+      "exampleRu": "Если текст А предлагает централизованное планирование, то в противоположность этому текст Б отстаивает приоритет местных инициатив.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_052",
+      "lemma": "tam bu noktada ayrışmak",
+      "pos": "ifade",
+      "uz": "aynan shu nuqtada fikran ajralmoq",
+      "ru": "расходиться именно в этом пункте",
+      "exampleTr": "İki araştırmacı sorunun aciliyeti konusunda birleşiyor ancak öncelikli çözüm aracı konusunda tam bu noktada ayrışıyorlar.",
+      "exampleUz": "Ikki tadqiqotchi muammoning dolzarbligida yakdil, biroq ustuvor yechim vositasida aynan shu nuqtada fikran ajraladilar.",
+      "exampleRu": "Оба исследователя сходятся в остроте проблемы, но расходятся именно в вопросе приоритетного инструмента решения.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_053",
+      "lemma": "sözcük sınırı",
+      "pos": "tamlama",
+      "uz": "so‘z hajmi chegarasi",
+      "ru": "ограничение по количеству слов, лимит слов",
+      "exampleTr": "İki yüz yirmi sözcüklük sözcük sınırını aşarken gereksiz doldurma ifadeler yerine analitik derinlik sunmak gerekir.",
+      "exampleUz": "Ikki yuz yigirma so‘zli chegaradan o‘tayotganda ortiqcha to‘ldiruvchi gaplar o‘rniga tahliliy teranlik berish lozim.",
+      "exampleRu": "Достигая порога в двести двадцать слов, важно наполнять текст аналитической глубиной, а не пустыми формулами.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_054",
+      "lemma": "yoğun anlatım",
+      "pos": "tamlama",
+      "uz": "zich, sermazmun akademik bayon",
+      "ru": "ёмкое, информационно плотное изложение",
+      "exampleTr": "Nominal yapılar ve doğru zarf-fiillerle kurulan yoğun anlatım kısıtlı alanda çok daha fazla düşünce aktarır.",
+      "exampleUz": "Otlashgan qurilmalar va to‘g‘ri ravishdoshlar bilan tuzilgan zich bayon cheklangan hajmda ancha ko‘p fikr yetkazadi.",
+      "exampleRu": "Плотное изложение с номинативными конструкциями и точными деепричастиями передаёт больше смысла в ограниченном объёме.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_055",
+      "lemma": "gereksiz tekrardan kaçınmak",
+      "pos": "ifade",
+      "uz": "ortiqcha takrordan saqlanmoq",
+      "ru": "избегать лишних повторов",
+      "exampleTr": "Taslağı son kez okurken gereksiz tekrardan kaçınmak için aynı işlevi gören cümleleri tek yapıda birleştirdim.",
+      "exampleUz": "Qoralamani oxirgi marta tekshirayotib ortiqcha takrordan saqlanish uchun bir xil vazifadagi gaplarni bitta tuzilmaga birlashtirdim.",
+      "exampleRu": "При финальной вычитке черновика я объединил дублирующие фразы в одну конструкцию, чтобы избежать лишних повторов.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_26_056",
+      "lemma": "sonuç sentezi",
+      "pos": "tamlama",
+      "uz": "yakuniy sintez, umumlashtiruvchi xulosa",
+      "ru": "итоговый синтез",
+      "exampleTr": "Kapanış paragrafındaki sonuç sentezi iki kaynağın sunduğu en sağlam unsurları birleştirerek yeni bir öneri geliştirdi.",
+      "exampleUz": "Yakuniy xatboshidagi umumlashtiruvchi sintez ikki manbadagi eng asosli jihatlarni birlashtirib, yangi taklif ishlab chiqdi.",
+      "exampleRu": "Итоговый синтез в заключительном абзаце объединил наиболее убедительные элементы обоих источников и выдвинул новое предложение.",
+      "topic": "Qiyosiy va tanqidiy esse: ikki manbani sintez qilib yozish (220+ so‘z)",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_26_1",
+      "front": "Kaynak sentezi",
+      "ipa": "[kay-NAK sen-te-zi]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Manbalar sintezi — ikki yoki undan ortiq manbani yagona tahliliy oqimda uyg‘unlashtirish",
+      "backRu": "Синтез источников — объединение двух и более текстов в едином аналитическом русле",
+      "example": "Başarılı bir kaynak sentezi, iki metni ayrı ayrı özetlemek yerine ortak temalar etrafında karşılaştırır.",
+      "exampleUz": "Muvaffaqiyatli manbalar sintezi ikki matnni alohida qisqartirish o‘rniga umumiy mavzular atrofida qiyoslaydi.",
+      "exampleRu": "Успешный синтез источников сопоставляет два текста вокруг общих тем вместо раздельного пересказа."
+    },
+    {
+      "id": "fc_tr_c1_26_2",
+      "front": "Ortak eksen",
+      "ipa": "[or-TAK ek-sen]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Umumiy o‘q — ikki manbani o‘zaro qiyoslash uchun bog‘lab turuvchi bosh chiziq",
+      "backRu": "Общая ось — сквозная линия анализа, связывающая два источника",
+      "example": "Farklı disiplinlerden seçilen bu iki makaleyi fırsat eşitliği kavramı ortak ekseninde birleştirdik.",
+      "exampleUz": "Turli fanlardan tanlangan ushbu ikki maqolani imkoniyatlar tengligi tushunchasining umumiy o‘qida birlashtirdik.",
+      "exampleRu": "Мы объединили эти две статьи из разных дисциплин вокруг общей оси равенства возможностей."
+    },
+    {
+      "id": "fc_tr_c1_26_3",
+      "front": "Ayrışma noktası",
+      "ipa": "[ay-rış-MA nok-ta-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Farqlanish nuqtasi — ikki muallif qarashlari bir-biridan ajraladigan asosiy joy",
+      "backRu": "Точка расхождения — конкретный пункт, в котором позиции авторов расходятся",
+      "example": "İki rapor arasındaki temel ayrışma noktası, kamu finansmanının hangi ölçekte sürdürülmesi gerektiğidir.",
+      "exampleUz": "Ikki hisobot orasidagi asosiy farqlanish nuqtasi — davlat moliyalashtirishi qaysi miqyosda davom ettirilishi masalasidir.",
+      "exampleRu": "Главная точка расхождения между двумя отчётами — масштаб дальнейшего государственного финансирования."
+    },
+    {
+      "id": "fc_tr_c1_26_4",
+      "front": "Çapraz okuma",
+      "ipa": "[çap-RAZ o-ku-ma]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Kesishma mutolaa — ikki matnni yonma-yon qo‘yib dalil va tezislarini o‘zaro tekshirib o‘qish",
+      "backRu": "Перекрёстное чтение — параллельное сопоставительное чтение двух источников",
+      "example": "Çapraz okuma yapıldığında ilk yazarın göz ardı ettiği demografik etkenin ikinci kaynakta öne çıktığı görülür.",
+      "exampleUz": "Kesishma mutolaa qilinganda birinchi muallif e’tibordan qochirgan demografik omil ikkinchi manbada oldinga chiqqani ko‘rinadi.",
+      "exampleRu": "При перекрёстном чтении становится видно, что упущенный первым автором демографический фактор выходит на первый план во втором источнике."
+    },
+    {
+      "id": "fc_tr_c1_26_5",
+      "front": "Denge gözetmek",
+      "ipa": "[den-GE gö-zet-mek]",
+      "partOfSpeech": "deyim",
+      "backUz": "Ikki manba va qarash o‘rtasida xolis muvozanat saqlamoq",
+      "backRu": "Соблюдать баланс и аналитическую беспристрастность между источниками",
+      "example": "Karşılaştırmalı bir denemede her iki kaynağa eşit ağırlık vererek denge gözetmek akademik dürüstlük gereğidir.",
+      "exampleUz": "Qiyosiy esseda har ikki manbaga teng ulush ajratib muvozanat saqlash akademik halollik talabidir.",
+      "exampleRu": "Соблюдать баланс, уделяя обоим источникам равный вес в сравнительном эссе, — требование академической добросовестности."
+    },
+    {
+      "id": "fc_tr_c1_26_6",
+      "front": "Eleştirel süzgeç",
+      "ipa": "[e-leş-ti-REL süz-geç]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Tanqidiy elak (filtr) — manba dalillarining ishonchliligi va mantiqini sinovdan o‘tkazish mezoni",
+      "backRu": "Критический фильтр — аналитическая проверка надёжности и логики аргументов",
+      "example": "Okunan her istatistiği eleştirel süzgeçten geçirmek, yöntem boşluklarını erkenden fark etmeyi sağlar.",
+      "exampleUz": "O‘qilgan har bir statistik ma’lumotni tanqidiy elakdan o‘tkazish metodologik bo‘shliqlarni ertaroq payqash imkonini beradi.",
+      "exampleRu": "Пропускать каждую статистику через критический фильтр позволяет вовремя обнаруживать методологические пробелы."
+    },
+    {
+      "id": "fc_tr_c1_26_7",
+      "front": "Dolaylı aktarım",
+      "ipa": "[do-lay-LI ak-ta-rım]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Bilvosita yetkazish (parafraz) — manba fikrini ko‘chirmasdan o‘z so‘zi bilan aniq bayon qilish",
+      "backRu": "Косвенная передача, перефразирование источника своими словами без искажения смысла",
+      "example": "Doğrudan alıntıları sınırlı tutup dolaylı aktarım kullanmak, denemenin özgün üslubunu korur.",
+      "exampleUz": "To‘g‘ridan-to‘g‘ri iqtiboslarni cheklab, bilvosita bayondan foydalanish essening o‘ziga xos uslubini saqlab qoladi.",
+      "exampleRu": "Ограничение прямых цитат в пользу перефразирования сохраняет цельный авторский стиль эссе."
+    },
+    {
+      "id": "fc_tr_c1_26_8",
+      "front": "Sonuç sentezi",
+      "ipa": "[so-NUÇ sen-te-zi]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Yakuniy sintez — ikki manba xulosasini yuqoriroq bosqichda umumlashtirib muallif pozitsiyasini jamlovchi yakun",
+      "backRu": "Итоговый синтез — обобщающее заключение, объединяющее источники на новом уровне",
+      "example": "Güçlü bir sonuç sentezi, önceki paragrafları tekrarlamak yerine bütünleyici bir çözüm çerçevesi önerir.",
+      "exampleUz": "Kuchli yakuniy sintez oldingi xatboshilarni takrorlash o‘rniga yaxlitlashtiruvchi yechim doirasini taklif etadi.",
+      "exampleRu": "Сильный итоговый синтез не повторяет предыдущие абзацы, а предлагает интегрирующую рамку решения."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_26_m1",
+      "skillDomain": "writing",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Öğrenci: Hocam, iki kaynaklı denememde önce ilk makaleyi eksiksiz özetledim, ardından ikinci makaleyi ayrı bir bölümde özetledim ama yine de düşük puan aldım. Eksik olan nedir?",
+        "Danışman: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Yozuv markazi maslahatchisining C1 qiyosiy-tanqidiy sintez talabini eng aniq tushuntirib beruvchi javobini tanlang:",
+      "textRu": "Выберите ответ консультанта центра письма, наиболее точно объясняющий требование критического синтеза уровня C1:",
+      "options": [
+        "İki metni birbirinden kopuk biçimde özetlemek kaynak sentezi değildir; ortak bir eksen belirleyip kesişim ve ayrışma noktalarını aynı paragraflarda çapraz değerlendirmeli, ayrıca zayıf noktalara eleştirel şerh düşerek özgün konumunu kurmalısın.",
+        "İki metni özetlemek yerine yalnızca beğendiğin ilk kaynağın en uzun cümlelerini tırnak içinde kopyalayıp ikinci kaynağı tamamen dışarıda bırakmalısın.",
+        "Karşılaştırmalı denemede kendi özgün konumunu asla belirtmemelisin; yalnızca sözcük sınırını doldurmak için aynı düşünceleri farklı paragraflarda tekrar etmelisin.",
+        "İlk kaynağa dört paragraf, ikinci kaynağa ise yalnızca tek bir geçiş cümlesi ayırırsan denge gözetmiş olursun."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-javob C1 qiyosiy-tanqidiy essening barcha asosiy mezonlarini jamlaydi: uzuq-yuluq ikki xulosa o‘rniga `ortak eksen` bo‘ylab `çapraz değerlendirme`, `eleştirel şerh` va `özgün konum`.",
+      "explanationRu": "Первый ответ точно называет критерии синтеза C1: общая ось анализа, перекрёстная оценка схождений и расхождений в общих абзацах, критическая оговорка и собственная позиция.",
+      "explanations": [
+        "To‘g‘ri! Sintez metodikasining barcha tayanch tamoyillari aniq izohlangan.",
+        "Bir manbani chiqarib tashlash va ko‘chirish `denge gözetmek` hamda `dolaylı aktarım` qoidalariga mutlaqo zid.",
+        "C1 tanqidiy esseda `özgün konum` shart, takror (`gereksiz tekrar`) esa bahoni pasaytiradi.",
+        "4 xatboshiga 1 gap — muvozanat emas, balki yaqqol `tek yanlı` (bir tomonlama) nomutanosiblikdir."
+      ]
+    },
+    {
+      "id": "q_tr_c1_26_m2",
+      "skillDomain": "writing",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Qiyosiy-tanqidiy esse yozishdagi to‘rtta C1 atamani uning aniq amaliy vazifasi bilan juftlang:",
+      "textRu": "Сопоставьте четыре термина уровня C1 по сравнительно-критическому письму с их практической функцией:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "çapraz okuma",
+          "right": "Ikki matnni yonma-yon solishtirib kesishuv va farqlanish nuqtalarini aniqlash"
+        },
+        {
+          "id": "p2",
+          "left": "dolaylı aktarım",
+          "right": "Manba fikrini aynan ko‘chirmasdan o‘z so‘zi bilan ma’noni buzmay yetkazish"
+        },
+        {
+          "id": "p3",
+          "left": "eleştirel şerh",
+          "right": "Manbadagi metodologik bo‘shliq yoki zaif dalilga vazmin tanqidiy qayd bildirish"
+        },
+        {
+          "id": "p4",
+          "left": "sonuç sentezi",
+          "right": "Ikki manbani yuqoriroq bosqichda birlashtirib muallifning mustaqil xulosasini jamlash"
+        }
+      ],
+      "explanation": "Har to‘rtala akademik yozuv atamasi qiyosiy esse bosqichidagi aniq vazifasiga moslashtirildi.",
+      "explanationRu": "Все четыре термина академического письма точно соотнесены с их ролью в структуре сравнительного эссе."
+    },
+    {
+      "id": "q_tr_c1_26_m3",
+      "skillDomain": "writing",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi to‘rtta xatboshi parchasidan qaysi biri `metne sadık kalmak`, `denge gözetmek` va `eleştirel şerh` mezonlariga C1 darajasida ENG MUKAMMAL javob beradi?",
+      "textRu": "Какой из четырёх фрагментов абзаца уровня C1 наиболее точно соответствует критериям верности тексту (`metne sadık kalmak`), баланса (`denge gözetmek`) и критической оговорки (`eleştirel şerh`)?",
+      "options": [
+        "İlk yazar tamamen saçmalıyor; ikinci yazar ise her konuda kusursuz haklı olduğu için başka hiçbir kanıta bakmaya gerek yoktur.",
+        "Birinci makale şehir içi bisiklet yollarından söz eder. İkinci makale ise metro yatırımlarından söz eder. İkisi de ulaşımla ilgilidir.",
+        "Her iki kaynakta da özel araç bağımlılığının azaltılması ortak hedef olarak benimsenmektedir; ancak ilk yazarın aksine ikinci rapor, mevsimsel koşullar nedeniyle yalnızca bisiklet altyapısına yaslanmanın yetersiz kalacağını savunmaktadır. İkinci kaynağın iklim etkenini vurgulaması güçlü bir kanıt değeri taşırken yüksek metro maliyetlerine çözüm önermemesi dikkat çekici bir boşluk bırakmaktadır.",
+        "İlk metin çok uzun, ikinci metin ise çok kısadır; bu nedenle denemede yalnızca ilk metnin dört paragrafını kendi cümlelerimle aktarıp ikinci metne değinmeden bitiriyorum."
+      ],
+      "correctIndex": 2,
+      "explanation": "3-variant har ikki manbani `ortak hedef` da bog‘laydi, `ilk yazarın aksine` bilan ziddiyatni ochadi, ikkinchi manbaning ham kuchli tomonini (`güçlü kanıt değeri`), ham bo‘shlig‘ini (`boşluk bırakmaktadır`) diplomatik tarzda baholaydi.",
+      "explanationRu": "Третий вариант объединяет оба источника общей целью, вводит контраст через `ilk yazarın aksine` и сбалансированно отмечает как сильную сторону, так и пробел второго источника.",
+      "explanations": [
+        "Keskin hissiy baho (`saçmalıyor`, `kusursuz haklı`) xolis akademik masofani (`mesafeli yaklaşmak`) butunlay buzadi.",
+        "Bu juda yuzaki, A2–B1 darajasidagi uzuq-yuluq bayon bo‘lib, tahlil va tanqidiy sintez yo‘q.",
+        "To‘g‘ri! Muvozanat, sintez ko‘prigi va vazmin tanqidiy izoh mukammal uyg‘unlashgan.",
+        "Ikkinchi manbani tashlab ketish `çift kaynaklı` topshiriq shartini buzadi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_26_reinf",
+    "skillDomain": "writing",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Ikkinchi manba birinchi manbaning da’vosini inkor qilmay, balki boshqa sohadagi o‘xshash dalillar bilan quvvatlayotgan bo‘lsa, ikki gapni bog‘lash uchun qaysi diskurs ko‘prigi ENG TO‘G‘RI tanlanadi?",
+    "textRu": "Закрепление: какая дискурсивная связка наиболее уместна, если второй источник не опровергает первый, а подкрепляет его тезис схожими данными из другой области?",
+    "options": [
+      "İlk yazarın aksine",
+      "Bunun tersine",
+      "Buna paralel biçimde",
+      "Tam bu noktada ayrışarak"
+    ],
+    "correctIndex": 2,
+    "explanation": "O‘xshash yo‘nalishdagi to‘ldiruvchi dalilni bog‘lash uchun «shunga hamohang tarzda» ma’nosini beruvchi `buna paralel biçimde` ishlatiladi; qolgan uchtasi ziddiyat va ajralishni bildiradi.",
+    "explanationRu": "Для согласующихся и взаимодополняющих данных служит связка `buna paralel biçimde` («параллельно с этим / аналогичным образом»), тогда как остальные три выражают контраст.",
+    "explanations": [
+      "`İlk yazarın aksine` — birinchi muallifga qarama-qarshi fikrni kiritadi.",
+      "`Bunun tersine` — teskari, zid yo‘nalishni bildiradi.",
+      "To‘g‘ri! `Buna paralel biçimde` ikki manba o‘rtasidagi hamohanglik va o‘zaro qo‘llab-quvvatlashni ifodalaydi.",
+      "`Tam bu noktada ayrışarak` — fikran ajralish nuqtasini bildiradi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "deneme",
+      "turkishMeaningUz": "esse (adabiy-tahliliy yozma janr: karşılaştırmalı deneme); sinov ma’nosi ham bor, lekin laboratoriya tajribasi — «deney»",
+      "turkishMeaningRu": "эссе (литературно-аналитический жанр); научный эксперимент — «deney»",
+      "uzbekLookalike": "sinov / tajriba",
+      "uzbekMeaning": "ilmiy tajriba / eksperiment (TR: deney)",
+      "exampleTr": "İki akademik makaleyi sentezleyen karşılaştırmalı denemede yöntem deneyleri de kısaca değerlendirilmelidir."
+    },
+    {
+      "turkish": "şerh",
+      "turkishMeaningUz": "tanqidiy qayd, e’tirozli izoh, huquqiy-akademik qo‘shimcha mulohaza (eleştirel şerh, muhalefet şerhi)",
+      "turkishMeaningRu": "критическая оговорка, особое мнение, аналитический комментарий (eleştirel şerh)",
+      "uzbekLookalike": "sharh",
+      "uzbekMeaning": "oddiy tushuntirish, voqea yoki o‘yin sharhi (TR: yorum, açıklama)",
+      "exampleTr": "İkinci yazarın veri tabanına ilişkin ölçülü bir eleştirel şerh düşmek, denemenin analiz derinliğini artırır."
+    }
+  ],
+  "coversAuditGaps": [
+    "C1 comparative and critical synthesis essay architecture (220+ words): cross-reading (çapraz okuma), axis-based synthesis (ortak eksen) over block-by-block summaries, balanced weighting (denge gözetmek, eşit ağırlık), and integrative conclusion (sonuç sentezi)",
+    "Academic Turkish paraphrasing (dolaylı aktarım), diplomatic critical hedging (eleştirel şerh), synthesis connectors (her iki kaynakta da, ilk yazarın aksine, buna paralel biçimde, bunun tersine), and TDK/Uzbek traps (metin→metne, deneme vs deney, tek yanlı, hâlbuki)"
+  ],
+  "culturalNoteUz": "Turk universitetlari va TYS C1 baholash rubrikalarida qiyosiy esse (`karşılaştırmalı deneme`) yozuvchidan «o‘quvchi-tahlilchi» yetukligini talab qiladi: Nurullah Ataç va Sabahattin Eyüboğlu an’anasidan kelib chiqqan «deneme» janri quruq ma’lumot yig‘indisi emas, balki fikrlarni o‘zaro bahsga chorlab, nazokatli masofa bilan mustaqil xulosaga kelish madaniyatidir.",
+  "culturalNoteRu": "В турецких университетах и рубриках оценки TYS C1 сравнительное эссе (`karşılaştırmalı deneme`) проверяет зрелость аналитического мышления: восходящая к Нуруллаху Атачу и Сабахаттину Эйюбоглу традиция жанра «deneme» ценит не механический пересказ, а диалог источников и взвешенную самостоятельность вывода.",
+  "reviewStatus": "published"
+}

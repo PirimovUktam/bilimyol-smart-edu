@@ -114,15 +114,23 @@ class LessonMedia {
     return null;
   }
 
+  static final RegExp _remoteTurkishMediaRegex = RegExp(
+    r'^https://bilimyol\.uz/lesson-media/turkish/[a-z0-9_-]+\.[a-z0-9]+$',
+  );
+
   static String? resolveAssetPath(String? rawPath) {
     if (rawPath == null) return null;
     final trimmed = rawPath.trim();
     if (trimmed.isEmpty) return null;
     if (trimmed.contains('..') ||
         trimmed.contains('?') ||
-        trimmed.contains('#') ||
-        trimmed.startsWith('http://') ||
-        trimmed.startsWith('https://')) {
+        trimmed.contains('#')) {
+      return null;
+    }
+    if (_remoteTurkishMediaRegex.hasMatch(trimmed)) {
+      return 'assets/lesson_media/turkish/${trimmed.substring('https://bilimyol.uz/lesson-media/turkish/'.length)}';
+    }
+    if (trimmed.startsWith('http://') || trimmed.startsWith('https://')) {
       return null;
     }
     if (_canonicalPathRegex.hasMatch(trimmed)) {

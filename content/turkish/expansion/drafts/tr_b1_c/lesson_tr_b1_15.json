@@ -1,0 +1,1141 @@
+{
+  "id": "lesson_tr_b1_15",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "15-qism · Oila albomi va o‘tmish hikoyalari (Hikâye zamonlari)",
+  "title": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+  "titleRu": "Сложные времена — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+  "summary": "Turk tilida o‘tmish voqealarini jonli hikoya qilishning to‘rt asosiy hikoya qo‘shma zamoni: davomli fon (-ıyordu), uzoq o‘tgan (-mıştı), amalga oshmagan reja yoki sal qolsa yuz beradigan holat (-(y)acaktı) va o‘tmish odatlari (-ardı/-mazdı).",
+  "summaryRu": "Четыре основные формы повествовательного прошедшего времени (Hikâye) в турецком языке: длительный фон (-ıyordu), давнопрошедшее (-mıştı), нереализованное намерение или едва не случившееся действие (-(y)acaktı) и прошлые привычки (-ardı/-mazdı).",
+  "canDoUz": "O‘tmishdagi xotiralar, uzilib qolgan jarayonlar, oldinroq tugagan voqealar, amalga oshmay qolgan rejalar hamda avvalgi odatlarimni to‘rtta Hikâye qo‘shma zamonini (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı) aniq farqlagan holda ravon hikoya qila olaman.",
+  "canDoRu": "Могу связно рассказывать о прошлых воспоминаниях, прерванных процессах, более ранних событиях, несбывшихся планах и прошлых привычках, точно различая все четыре формы Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı).",
+  "sceneVisualId": "scene_turkish_home",
+  "sceneVisualAltUz": "Istanbuldagi shinam turk xonadonida bobo va nabiralar choy ustida eski sandiqdan chiqqan fotoalbom va eskirgan soatni tomosha qilib o‘tmish hikoyalarini suhbatlashmoqda.",
+  "sceneVisualAltRu": "В уютной турецкой гостиной дедушка и внучки за чаем рассматривают старый фотоальбом и старинные часы из сундука, вспоминая семейные истории.",
+  "hookUz": "«Aynan uydan chiqmoqchi bo‘lib turganimda yomg‘ir boshlandi, poyezd esa allaqachon ketib bo‘lgan edi!» — o‘tmish voqealarini kino kadridek qatlam-qatlam tasvirlash uchun oddiy -dı yetmaydi. Bu darsda Hikâye qo‘shma zamonlarining to‘rtalasi bilan haqiqiy hikoyachidek so‘zlashni o‘rganamiz!",
+  "hookRu": "«Как раз когда я собирался выходить из дома, начался дождь, а поезд уже давно ушёл!» — для объёмного рассказа о прошлом одного -dı недостаточно. В этом уроке мы освоим все четыре формы Hikâye, чтобы говорить как настоящий рассказчик!",
+  "dialogueAudioId": "audio_tr_b1_15",
+  "dialogueLines": [
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Dede, tavan arasındaki eski sandığı düzenlerken senin şu eskimiş cep saatini ve sararmış tren biletlerini buldum; bunların bir hikâyesi var mı?",
+      "uz": "Bobojon, chordoqdagi eski sandiqni tartibga keltirayotib sizning ana bu eskirgan cho‘ntak soatingiz va sarg‘aygan poyezd chiptalarini topdim; bularning biror hikoyasi bormi?",
+      "ru": "Дедушка, разбирая старый сундук на чердаке, я нашла твои старинные карманные часы и пожелтевшие билеты на поезд; у них есть своя история?"
+    },
+    {
+      "speaker": "Kemal Dede",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Ah kızım, onları görünce içimi birden büyük bir özlem kapladı. O zamanlar İstanbul'dan Eskişehir'e giden trenler şimdikinden çok daha uzun sürerdi.",
+      "uz": "Oh qizim, ularni ko‘rib yuragimni birdan katta sog‘inch qamrab oldi. O‘sha paytlarda Istanbuldan Eskishehirga boradigan poyezdlar hozirgidan ancha uzoq davom etardi.",
+      "ru": "Ах, дочка, при виде их меня сразу охватила сильная ностальгия. В те времена поезда из Стамбула в Эскишехир шли намного дольше, чем сейчас."
+    },
+    {
+      "speaker": "Merve",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Demek o yıllarda sık sık yolculuk yapıyordun dede! Peki üzerinde tarih yazılı bu biletler neden hiç kullanılmamış gibi duruyor?",
+      "uz": "Demak, o‘sha yillarda tez-tez safar qilardingiz-da, bobo! Xo‘sh, nega ustida sana yozilgan bu chiptalar umuman ishlatilmagandek turibdi?",
+      "ru": "Значит, в те годы ты часто путешествовал, дедушка! А почему эти билеты с указанной датой выглядят так, будто ими вообще не воспользовались?"
+    },
+    {
+      "speaker": "Kemal Dede",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Çünkü o kış büyükannenle Bursa üzerinden Ankara'ya gidecektik fakat yola çıkmadan bir gün önce şiddetli bir tipi başladı ve tüm seferler aksadı.",
+      "uz": "Chunki o‘sha qishda buving bilan Bursa orqali Anqaraga bormoqchi edik; biroq yo‘lga chiqishdan bir kun oldin kuchli bo‘ron boshlandi va barcha qatnovlar izdan chiqdi.",
+      "ru": "Потому что той зимой мы с бабушкой собирались поехать через Бурсу в Анкару; однако за день до выезда началась сильная метель, и все рейсы сорвались."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Yani tatil planınız tamamen yarım mı kaldı? İstasyon gişesine gittiğinizde yeni bilet bulamamış mıydınız?",
+      "uz": "Ya’ni ta’til rejangiz butunlay yarim yo‘lda qoldimi? Vokzal kassasiga borganingizda yangi chipta topa olmaganmidingiz?",
+      "ru": "То есть ваш план отпуска полностью сорвался? Когда вы пришли в кассу вокзала, разве вы не смогли найти новые билеты?"
+    },
+    {
+      "speaker": "Kemal Dede",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Biz Haydarpaşa'ya vardığımızda ertesi günün biletleri çoktan tükenmişti. Tam eve dönmek için vapura binecekken eski bir üniversite arkadaşıma rastladım.",
+      "uz": "Biz Haydarpashaga yetib borganimizda ertangi kunning chiptalari allaqachon tugab bo‘lgan edi. Aynan uyga qaytish uchun kemaga chiqmoqchi bo‘lib turganimizda eski universitet do‘stimga duch kelib qoldim.",
+      "ru": "Когда мы добрались до Хайдарпаши, билеты на следующий день уже давно закончились. Как раз когда мы собирались сесть на паром домой, я встретил старого университетского друга."
+    },
+    {
+      "speaker": "Merve",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ne güzel bir tesadüf! Eskiden cep telefonu yoktu, insanlar birbirine haber vermeden kolay kolay buluşamazdı, değil mi?",
+      "uz": "Qanday go‘zal tasodif! Ilgari uyali telefon yo‘q edi, odamlar bir-biriga xabar bermasdan osonlikcha uchrasha olmas edi, shunday emasmi?",
+      "ru": "Какое прекрасное совпадение! Раньше не было мобильных телефонов, и люди не могли просто так встретиться без предупреждения, правда?"
+    },
+    {
+      "speaker": "Kemal Dede",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Haklısın, o zamanlar mahallede ev telefonu bile pek bulunmazdı; biz çoğunlukla mektup yazardık ya da ara sıra postaneden görüşürdük.",
+      "uz": "Haqsan, o‘sha paytlarda mahallada uy telefoni ham kamdan-kam topilardi; biz ko‘pincha xat yozardik yoki ora-sira pochtaxonadan gaplashardik.",
+      "ru": "Ты права, в те времена в районе даже домашний телефон редко встречался; мы чаще всего писали письма или время от времени звонили с почты."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki arkadaşınla karşılaştıktan sonra ne oldu? Sıradan bir gün gibi başlayan o sabah senin için gerçekten bir dönüm noktası mı olmuştu?",
+      "uz": "Xo‘sh, do‘stingiz bilan uchrashganingizdan keyin nima bo‘ldi? Oddiy bir kundek boshlangan o‘sha tong siz uchun chindan ham burilish nuqtasi bo‘lganmidi?",
+      "ru": "И что же произошло после встречи с другом? То утро, начавшееся как обычный день, действительно стало для тебя поворотным моментом?"
+    },
+    {
+      "speaker": "Kemal Dede",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Evet Defne! O arkadaşım yeni bir mimarlık atölyesi kuruyordu ve bana ortaklık teklif etti; seyahatimizi iptal etmeseydik az kalsın hayatımın en büyük fırsatını kaçıracaktım.",
+      "uz": "Ha, Defne! O‘sha do‘stim yangi me’morchilik ustaxonasi ochayotgan edi va menga hamkorlik taklif qildi; safarimizni bekor qilmaganimizda sal qolsa hayotimdagi eng katta imkoniyatni boy berar edim.",
+      "ru": "Да, Дефне! Тот друг как раз открывал новую архитектурную мастерскую и предложил мне партнёрство; если бы мы не отменили поездку, я чуть было не упустил главный шанс своей жизни."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_15_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Kemal boboning hikoyasiga ko‘ra ular nega Anqaraga bora olishmagan va Haydarpashada qanday kutilmagan voqea yuz bergan?",
+    "textRu": "Почему, согласно рассказу дедушки Кемаля, они не смогли поехать в Анкару и какое неожиданное событие произошло в Хайдарпаше?",
+    "options": [
+      "Chiptalarni uyda unutishgani uchun safar qoldirilgan; vokzalda esa eski cho‘ntak soatini topib olishgan",
+      "Kuchli bo‘ron sababli qatnovlar buzilgan; kemaga chiqmoqchi bo‘lib turganda eski do‘sti bilan uchrashib, me’morchilik ustaxonasiga hamkorlik taklifi olgan",
+      "Poyezd juda tez yurgani uchun chipta ololmagan; keyin pochtaxonada do‘stidan xat olgan",
+      "Buvisi kasal bo‘lib qolgani uchun safar bekor qilingan; o‘sha kuni hech kim bilan uchrashmagan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kemal bobo «şiddetli bir tipi başladı ve tüm seferler aksadı» va «Tam eve dönmek için vapura binecekken eski bir üniversite arkadaşıma rastladım ... bana ortaklık teklif etti» deb hikoya qiladi.",
+    "explanationRu": "Дедушка Кемаль рассказывает, что рейсы сорвались из-за сильной метели («şiddetli bir tipi»), а когда он уже собирался сесть на паром («tam vapura binecekken»), встретил университетского друга, предложившего партнёрство.",
+    "explanations": [
+      "Chiptalar uyda unutilmagan, ularni Defne yillar o‘tib sandiqdan topgan.",
+      "To‘g‘ri! Bo‘ron tufayli safar buzilishi va kemaga chiqayotganda hamkorlik taklifi olish dialogga to‘liq mos.",
+      "Poyezdlar o‘sha paytda tez emas, aksincha hozirgidan ancha uzoq davom etardi.",
+      "Buvining kasalligi haqida dialogda hech narsa deyilmagan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Hikâye tizimi · 4 asosiy shakl",
+      "badgeRu": "Система Hikâye · 4 основные формы",
+      "title": "O‘tmishni kino kadridek hikoya qilish: -dı (-idi) qo‘shilishi",
+      "titleRu": "Рассказ о прошлом в деталях: присоединение -dı (-idi)",
+      "turkishText": "çalışıyordum · gitmişti · çıkacaktık · içerdik / geçmezdi",
+      "pronunciation": "Zamon qo‘shimchasi + -(y)dı/-ti + shaxs qo‘shimchasi (-m, -n, -Ø, -k, -nız, -lar)",
+      "uzExplanation": "Turk tilida asosiy zamon (-ıyor, -mış, -(y)acak, -ar/-maz) ustiga o‘tgan zamon ko‘makchisi «idi» (-dı/-ti) qo‘shilganda Hikâye (hikoya qo‘shma zamoni) hosil bo‘ladi. Har bir shakl o‘tmishdagi boshqa-boshqa qatlamni (fon, oldingi natija, amalga oshmagan reja, odat) ko‘rsatadi.",
+      "ruExplanation": "Когда к основе времени (-ıyor, -mış, -(y)acak, -ar/-maz) добавляется показатель прошедшего «idi» (-dı/-ti), образуется сложное время Hikâye. Каждая из 4 форм передаёт свой смысловой слой прошлого: процесс, предшествование, несбывшийся план или привычку."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Fon va oldingi voqea",
+      "badgeRu": "Длительный фон и предшествование",
+      "title": "-ıyordu (davomli fon) va -mıştı (uzoq o‘tgan zamon)",
+      "titleRu": "-ıyordu (процесс в прошлом) и -mıştı (давнопрошедшее)",
+      "turkishText": "Kütüphanede çalışıyordum, ansızın yağmur başladı. | İstasyona vardığımızda son tren çoktan gitmişti.",
+      "pronunciation": "-ıyordu (ayotgan edi) · -mıştı (gan edi · çoktan / henüz bilan)",
+      "uzExplanation": "«-ıyordu» o‘tmishda davom etib turgan fon harakatini (ko‘pincha «ansızın / birdenbire» bilan uziladigan jarayonni) bildiradi. «-mıştı» esa boshqa bir o‘tgan voqeadan OLDIN tugab bo‘lgan hodisani («çoktan tükenmişti», «henüz başlamamıştı») ifodalaydi.",
+      "ruExplanation": "«-ıyordu» описывает длительный фон в прошлом, часто прерываемый внезапным действием (-dı). «-mıştı» (плюсквамперфект) обозначает событие, завершившееся РАНЬШЕ другого момента в прошлом (часто с «çoktan», «henüz»)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Reja va odat",
+      "badgeRu": "Несбывшийся план и привычки",
+      "title": "-(y)acaktı (amalga oshmagan reja) va -ardı / -mazdı (odat)",
+      "titleRu": "-(y)acaktı (нереализованное намерение) и -ardı / -mazdı (привычки)",
+      "turkishText": "Bursa'ya gidecektik ama seferler aksadı. | Az kalsın düşecektim! | Dedem her akşam çay içerdi, geç kalmazdı.",
+      "pronunciation": "-(y)acaktı (moqchi edi / sal qolsa...) · -ardı / -mazdı (ar edi / mas edi)",
+      "uzExplanation": "«-(y)acaktı» ikki muhim vazifaga ega: (1) amalga oshmay qolgan reja («gidecektik ama...») va (2) «az kalsın / neredeyse» bilan «sal qolsa yuz berardi» ma’nosi («Az kalsın uçağı kaçıracaktım»). «-ardı / -mazdı» esa o‘tmishdagi takroriy odat va xotiralarni («o zamanlar», «çoğunlukla», «ara sıra») bildiradi.",
+      "ruExplanation": "«-(y)acaktı» выражает (1) сорвавшееся намерение («gidecektik ama...») и (2) едва не случившееся событие с «az kalsın / neredeyse». «-ardı / -mazdı» описывает регулярные привычки и уклад прошлого («o zamanlar», «çoğunlukla»)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Hikoya ravishlari va fe’llar",
+      "badgeRu": "Наречия и глаголы повествования",
+      "title": "Voqealar oqimini jonlantiruvchi B1 kalit iboralar",
+      "titleRu": "Ключевые выражения B1 для живого повествования",
+      "turkishText": "tam ... -acakken · çoktan · henüz · ansızın · az kalsın · yarım kalmak · dönüm noktası · farkına varmak",
+      "pronunciation": "[çok-TAN · HE-nüz · AN-sı-zın · az KAL-sın · ya-RIM kal-mak · dö-NÜM nok-ta-sı]",
+      "uzExplanation": "«Tam evden çıkacakken» (aynan uydan chiqmoqchi bo‘lib turganimda), «çoktan» (allaqachon), «henüz» (hali), «ansızın / birdenbire» (to‘satdan), «yarım kalmak» (chala qolmoq) va «dönüm noktası» (burilish nuqtasi) hikoya zamonlarining eng tabiiy hamrohlaridir.",
+      "ruExplanation": "Выражения «tam ... -acakken» (как раз когда собирался...), «çoktan» (уже давно), «henüz» (ещё не), «ansızın» (внезапно), «yarım kalmak» (остаться незавершённым) и «dönüm noktası» (поворотный момент) естественно сочетаются с временами Hikâye."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "Shaxs qo‘shimchasi doim -dı dan KEYIN; «az kalsın» esa -(y)acaktı bilan!",
+      "titleRu": "Личный аффикс всегда ПОСЛЕ -dı; «az kalsın» требует -(y)acaktı!",
+      "turkishText": "Biz kütüphanede çalışıyorduk. | Az kalsın otobüsü kaçıracaktım.",
+      "pronunciation": "çalışıyorduk (TO‘G‘RI) · çalışıyoruzdu (XATO!) · kaçıracaktım (TO‘G‘RI)",
+      "uzExplanation": "O‘zbek tilida «ishlayotgan edik» tuzilmasida ham shaxs qo‘shimchasi oxirida keladi, biroq ba’zi o‘quvchilar turkchada «çalışıyorumdu / gideceğizdi» deb xato qiladi — shaxs qo‘shimchasi FAQAT -dı dan keyin qo‘shiladi (-dum, -dun, -duk, -dunuz). Yana bir muhim qoida: «az kalsın / neredeyse» (sal qolsa) bilan oddiy -dı emas, «-(y)acaktı» qo‘llanadi!",
+      "ruExplanation": "Личный аффикс всегда ставится в самом конце, после -dı («çalışıyorduk», «gidecektik», а не «çalışıyoruzdu»). Кроме того, с «az kalsın / neredeyse» (чуть было не) в турецком используется «-(y)acaktı», а не простое «-dı».",
+      "wrongUzbekTransfer": "Biz Bursa'ya gideceğizdi ama az kalsın treni kaçırdım. (❌)",
+      "naturalTurkish": "Biz Bursa'ya gidecektik ama az kalsın treni kaçıracaktım."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Ma’no siljishi!",
+      "badgeRu": "Ложный друг · Сдвиг значения!",
+      "title": "hasret ≠ dard-alam (shikoyat) · sürmek ≠ surmoq (itarmoq)!",
+      "titleRu": "hasret — светлая тоска/скука, а не жалоба; sürmek — длиться!",
+      "turkishText": "memlekete hasret duymak · yolculuk üç saat sürerdi",
+      "pronunciation": "[has-RET = sog‘inch · sür-MEK = davom etmoq / haydamoq]",
+      "uzExplanation": "O‘zbek tilida «hasrat» ko‘pincha g‘am-alam yoki shikoyat («hasratini to‘kdi») ma’nosida keladi. Turk tilida esa «hasret» — yurtga, yaqinlarga bo‘lgan chuqur «sog‘inch» («özlem») dir! «Yolculuk üç saat sürerdi» gapidagi «sürmek» esa vaqtga nisbatan «surmoq» (itarmoq) emas, «davom etmoq / cho‘zilmoq» demakdir.",
+      "ruExplanation": "В узбекском «hasrat» часто означает горе или жалобы, тогда как в турецком «hasret» — это глубокая тоска и скука по дому или близким (синоним «özlem»). Глагол «sürmek» со временем означает «длиться, продолжаться».",
+      "wrongUzbekTransfer": "Arkadaşım bana bütün hasretini döktü; sonra masayı pencereye sürdü. (❌)",
+      "naturalTurkish": "Arkadaşım bana dertlerini anlattı, sonra masayı pencereye itti; ailesine büyük hasret duyuyordu çünkü yolculuk üç saat sürerdi."
+    }
+  ],
+  "grammarLab": {
+    "title": "Gelecek zamanın hikâyesi zanjiri: git → gidecek → gidecekti → gidecektik",
+    "titleRu": "Цепочка будущего в прошедшем: git → gidecek → gidecekti → gidecektik",
+    "root": "git",
+    "rootMeaningUz": "bormoq, ketmoq",
+    "rootMeaningRu": "идти, ехать",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-ecek (t→d)",
+        "surfaceForm": "gidecek",
+        "triggerVowel": "i (ince) + t→d",
+        "ruleNoteUz": "«git-» fe’liga unli bilan boshlanuvchi «-ecek» qo‘shilganda «t» undoshi yumshab «d» ga aylanadi.",
+        "ruleNoteRu": "При присоединении гласного аффикса «-ecek» к основе «git-» конечная «t» озвончается в «d».",
+        "meaningUz": "boradi / bormoqchi",
+        "meaningRu": "поедет / собирается поехать"
+      },
+      {
+        "suffix": "-ti (d→t)",
+        "surfaceForm": "gidecekti",
+        "triggerVowel": "e (ince, düz) · k jarangsiz → -ti",
+        "ruleNoteUz": "Jarangsiz «k» undoshidan keyin hikoya qo‘shimchasi «-di» jaranglidan jarangsizga o‘tib «-ti» bo‘ladi.",
+        "ruleNoteRu": "После глухой «k» показатель прошедшего «-di» оглушается и превращается в «-ti».",
+        "meaningUz": "bormoqchi edi (amalga oshmagan reja)",
+        "meaningRu": "собирался поехать (нереализованный план)"
+      },
+      {
+        "suffix": "-k",
+        "surfaceForm": "gidecektik",
+        "triggerVowel": "i (1-shaxs ko‘plik)",
+        "ruleNoteUz": "1-shaxs ko‘plik («Biz») qo‘shimchasi hikoya shaklining eng oxiriga «-k» tarzida ulanadi («gideceğizdi» emas!).",
+        "ruleNoteRu": "Личный аффикс 1-го лица мн. ч. («Biz») крепится в самом конце в виде «-k» (не «gideceğizdi»!).",
+        "meaningUz": "bormoqchi edik",
+        "meaningRu": "мы собирались поехать"
+      }
+    ],
+    "challengePromptUz": "«Biz o‘sha oqshom kutubxonada dars qilayotgan edik» gapida fe’lning to‘g‘ri Hikâye shakli qaysi?",
+    "challengePromptRu": "Выберите верную форму Hikâye для фразы «В тот вечер мы занимались в библиотеке»:",
+    "challengeStem": "Biz o akşam kütüphanede ders ___ (çalış + -ıyor + -du + biz)",
+    "challengeOptions": [
+      "çalışıyoruzdu",
+      "çalışıyorduk",
+      "çalışıyorduz",
+      "çalışıyoruduk"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«çalış-» + «-ıyor» + «-du» (lablangan «o» dan keyin «-du») + «-k» («Biz») = «çalışıyorduk».",
+    "explanationRu": "К основе «çalışıyor-» после огублённой «o» добавляется «-du», а затем окончание «Biz» «-k»: «çalışıyorduk»."
+  },
+  "speaking": {
+    "scenario": "Do‘stingizga o‘tmishda amalga oshmay qolgan rejangiz va kutilmagan burilish nuqtasini hikoya qilish",
+    "scenarioRu": "Рассказ другу о сорвавшемся плане из прошлого и неожиданном поворотном моменте",
+    "targetPhrase": "Hafta sonu Bursa'ya gidecektik ama tam evden çıkacakken yoğun yağmur başladı; biz de planı iptal edip evde eski fotoğraflara baktık.",
+    "pronunciationGuide": "[haf-TA so-nu BUR-sa-ya gi-de-CEK-tik · A-ma tam ev-DEN çı-ka-CAK-ken yo-UN ya:-MUR baş-la-DI · biz de pla-NI ip-TAL e-dip ev-DE es-Kİ fo-to:-raf-la-RA bak-TIK]",
+    "meaningUz": "Dam olish kuni Bursaga bormoqchi edik, ammo aynan uydan chiqmoqchi bo‘lib turganimizda kuchli yomg‘ir boshlandi; biz ham rejani bekor qilib uyda eski suratlarga qaradik.",
+    "meaningRu": "На выходных мы собирались поехать в Бурсу, но как раз когда собирались выходить из дома, начался сильный дождь; тогда мы отменили план и смотрели дома старые фотографии.",
+    "roleplayPromptTr": "Geçen yıllarda yapmayı planladığınız ama beklenmedik bir olay yüzünden yarım kalan bir yolculuğu veya projeyi anlatabilir misiniz? O sırada neler oluyordu?",
+    "roleplayPromptUz": "O‘tgan yillarda rejalashtirgan, biroq kutilmagan hodisa sababli yarim yo‘lda qolgan biror safar yoki loyihangizni aytib bera olasizmi? O‘sha paytda nimalar bo‘layotgan edi?",
+    "roleplayPromptRu": "Можете рассказать о поездке или проекте из прошлого, которые вы планировали, но они прервались из-за неожиданного события? Что происходило в тот момент?",
+    "modelReplies": [
+      "Geçen yaz arkadaşlarımla Kapadokya'ya gidecektik ve otel rezervasyonumuzu haftalar önce yapmıştık. Ancak tam bavullarımızı hazırlıyorduk ki şirketimden acil bir proje haberi geldi; tatilimizi ertelemek zorunda kaldık.",
+      "Üniversite yıllarında her yaz memlekete trenle giderdik. Bir keresinde istasyona ulaştığımızda fırtına yüzünden seferler gecikmişti; az kalsın konferansa yetişemeyecektim ama son anda başka bir otobüs buldum."
+    ],
+    "tipsUz": [
+      "«-ıyordum / -acaktım / -ardım» shakllarida urg‘u odatda «-dı» dan OLDINGI bo‘g‘inga tushadi: [gi-de-CEK-tik], [ça-lı-şı-YOR-duk], [i-ÇER-dik].",
+      "Voqeani jonli qilish uchun avval «-ıyordu / -acaktı» bilan fon yarating, so‘ngra «ansızın / tam o anda» bilan kutilmagan burilishni oddiy «-dı» da bering."
+    ],
+    "tipsRu": [
+      "В формах Hikâye ударение обычно падает на слог ПЕРЕД «-dı»: [ги-де-ДЖЕК-тик], [ча-лы-шы-ЙОР-дук], [и-ЧЕР-дик].",
+      "Для выразительности сначала задайте фон через «-ıyordu / -acaktı», а затем введите внезапный поворот с «ansızın / tam o anda» и простым «-dı»."
+    ]
+  },
+  "reading": {
+    "title": "Chordoqdagi sandiq va yarim yo‘lda qolgan safar",
+    "titleRu": "Сундук на чердаке и прерванное путешествие",
+    "passageTr": "Sıradan bir pazar sabahı gibi başlamıştı ama o gün ailemizin geçmişine dair hiç bilmediğim bir hikâyeye tanık olacaktım. Dedemin Kadıköy'deki eski evini boyamadan önce tavan arasındaki ahşap sandığı boşaltıyorduk. Ben sararmış defterleri raflara diziyordum, kardeşim Merve ise eski albümleri temizliyordu. Tam sandığın kapağını kapatacakken köşede eskimiş bir cep saati ile 1984 tarihli iki tren bileti gördüm.\n\nO zamanlar dedem genç bir mimardı ve çoğunlukla küçük kamu binaları tasarlıyordu. Bize anlattığına göre, o yıl şubat ayında babaannemle birlikte Ankara'daki büyük bir mimarlık sergisine katılmaya niyetlenmişlerdi. Günler öncesinden biletlerini almışlar, hatta sergi sonrası eski dostlarını ziyaret etmek için ayrıntılı bir gezi programı bile hazırlamışlardı. Ancak yolculuk sabahı hava birdenbire bozdu; şehirde yoğun kar yağışı başladı ve ara sıra görülen rüzgâr kısa sürede sert bir tipiye dönüştü. Onlar Haydarpaşa Garı'na ulaştıklarında sabah seferlerinin neredeyse tamamı çoktan iptal edilmişti.\n\nÖnceleri bu aksaklık yüzünden epey üzülmüşlerdi çünkü aylardır bekledikleri gezi yarım kalmıştı. Tam o anda istasyonun bekleme salonunda dedemin üniversiteden eski bir hocası yanlarına geldi. Hocası yeni bir restorasyon projesi yürütüyordu ve güvenilir bir yardımcı arıyordu. Dedem, o yolculuk gerçekleşseydi bu tesadüfün hiç yaşanmayacağının sonradan farkına varmış. Bugün bile o günü derin bir özlemle anar ve ne zaman eski saatine baksa bazen yarım kalan planların insanın hayatında en beklenmedik dönüm noktası olabileceğini söyler. Bu sakin aile hikâyesi o günden beri aklımda kaldı.",
+    "question": {
+      "id": "q_tr_b1_15_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Matnga ko‘ra hikoyachi va Merve chordoqdagi yog‘och sandiqni nega bo‘shatishayotgan edi va u yerdan nima topishdi?",
+      "textRu": "Почему, согласно тексту, рассказчик и Мерве освобождали деревянный сундук на чердаке и что они там нашли?",
+      "options": [
+        "Eski uyni sotishdan oldin buyumlarni tashlashayotgan edi; sandiqdan eski rasm chizish daftari topishdi",
+        "Bobosining Kadiko‘ydagi eski uyini bo‘yashdan oldin sandiqni bo‘shatishayotgan edi; eskirgan cho‘ntak soati va 1984-yilgi ikki poyezd chiptasini topishdi",
+        "Buvining tug‘ilgan kuniga sovg‘a izlashayotgan edi; sandiqdan Anqaradagi ko‘rgazma katalogini topishdi",
+        "Yangi kutubxona ochish uchun kitoblarni saralashayotgan edi; sandiqdan eski uy telefoni topishdi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Birinchi xatboshida «Dedemin Kadıköy'deki eski evini boyamadan önce tavan arasındaki ahşap sandığı boşaltıyorduk» va «eskimiş bir cep saati ile 1984 tarihli iki tren bileti gördüm» deyilgan.",
+      "explanationRu": "В первом абзаце указано: они освобождали сундук перед покраской старого дома в Кадыкёе и нашли старинные карманные часы и два билета на поезд 1984 года.",
+      "explanations": [
+        "Uyni sotish emas, bo‘yashdan oldin sandiq bo‘shatilayotgan edi.",
+        "To‘g‘ri! Uyni bo‘yashdan oldingi tayyorgarlik hamda cho‘ntak soati va 1984-yilgi ikki chipta matnda aynan keltirilgan.",
+        "Sovg‘a izlash yoki ko‘rgazma katalogi haqida matnda aytilmagan.",
+        "Kutubxona ochish va uy telefoni matnda tilga olinmagan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_15_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Bobosi va buvisi 1984-yil fevral oyida Haydarpasha vokzaliga yetib borganlarida qanday vaziyatga duch kelishgan?",
+        "textRu": "С какой ситуацией столкнулись дедушка и бабушка в феврале 1984 года, когда добрались до вокзала Хайдарпаша?",
+        "options": [
+          "Ko‘rgazma bir hafta oldinga ko‘chirilgani haqida xat olishgan",
+          "Kuchli qor va bo‘ron sababli ertalabki qatnovlarning deyarli barchasi allaqachon bekor qilingan edi",
+          "Poyezd besh daqiqa oldin jo‘nab ketgani uchun chiptalarini almashtirishgan",
+          "Vokzalda elektr uzilib qolgani uchun chiptalarni kassa orqali olisholmagan"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ikkinchi xatboshida «şehirde yoğun kar yağışı başladı ... sert bir tipiye dönüştü. Onlar Haydarpaşa Garı'na ulaştıklarında sabah seferlerinin neredeyse tamamı çoktan iptal edilmişti» deyilgan.",
+        "explanationRu": "Во втором абзаце сказано: из-за сильного снегопада и метели почти все утренние рейсы уже были отменены к моменту их прибытия.",
+        "explanations": [
+          "Ko‘rgazma sanasi ko‘chirilgani haqida xat kelmagan.",
+          "To‘g‘ri! Qor-bo‘ron tufayli ertalabki qatnovlar «çoktan iptal edilmişti».",
+          "Ular poyezdga kechikmagan, balki qatnovlar bekor qilingan edi.",
+          "Vokzalda elektr uzilishi matnda yo‘q."
+        ]
+      },
+      {
+        "id": "q_tr_b1_15_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshiga ko‘ra bobosi yillar o‘tib o‘sha chala qolgan safar haqida qanday xulosaga kelgan?",
+        "textRu": "К какому выводу спустя годы пришёл дедушка относительно той сорвавшейся поездки согласно третьему абзацу?",
+        "options": [
+          "Qish oylarida poyezd o‘rniga doim avtobusda safar qilish kerakligini anglagan",
+          "Ba’zan yarim yo‘lda qolgan rejalar inson hayotidagi eng kutilmagan burilish nuqtasi bo‘lishi mumkinligini tushungan",
+          "Eski soatlarni sandiqda saqlash o‘rniga ustaxonada ishlatish afzalligini aytgan",
+          "Restoratsiya loyihasiga qo‘shilmagani uchun haligacha afsuslanishini bildirgan"
+        ],
+        "correctIndex": 1,
+        "explanation": "Uchinchi xatboshida «bazen yarım kalan planların insanın hayatında en beklenmedik dönüm noktası olabileceğini söyler» deb xulosa qilingan.",
+        "explanationRu": "В третьем абзаце дедушка делает вывод, что иногда прерванные планы («yarım kalan planlar») становятся самым неожиданным поворотным моментом («dönüm noktası») в жизни.",
+        "explanations": [
+          "Avtobusda safar qilish haqida matnda maslahat yo‘q.",
+          "To‘g‘ri! Chala qolgan safar tufayli u eski ustozini uchratib, restoratsiya loyihasiga qo‘shilgan va bu uning hayotida «dönüm noktası» bo‘lgan.",
+          "Soatni ustaxonada ishlatish haqida gap yo‘q.",
+          "U loyihaga qo‘shilgan va o‘sha kunni sog‘inch bilan eslaydi, afsuslanmaydi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_15_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "Amalga oshmay qolgan o‘tmish rejasini bildirish uchun «gitmek» fe’lini 1-shaxs ko‘plik («Biz») Hikâye (gelecek zamanın hikâyesi) shaklida yozing:",
+      "textRu": "Напишите глагол «gitmek» в форме будущего в прошедшем («Biz», нереализованное намерение):",
+      "blankTemplate": "Hafta sonu ailemle Bursa'ya ___ ama yoğun kar yağışı yüzünden planımızı iptal ettik.",
+      "acceptedAnswers": [
+        "gidecektik",
+        "Gidecektik"
+      ],
+      "explanation": "«git-» (t→d yumshash) + «-ecek» + «-ti» (k→t benzeşme) + «-k» (Biz) = «gidecektik» (bormoqchi edik).",
+      "explanationRu": "«git-» (t→d) + «-ecek» + «-ti» (оглушение после k) + «-k» (Biz) = «gidecektik» (мы собирались поехать).",
+      "wrongFeedback": "«git-» fe’lida «t→d» yumshashi va «k» dan keyin «-ti» benzeşmesi bo‘ladi; «Biz» uchun oxiriga «-k» ulang: gidecektik.",
+      "wrongFeedbackRu": "Не забудьте озвончение t→d в «git-», оглушение «-ti» после «k» и окончание «-k» для «Biz»: gidecektik."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_15_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 100,
+      "text": "O‘tmishda rejalashtirgan, ammo kutilmagan voqea tufayli o‘zgarib ketgan bir kuningiz yoki bolalik xotirangiz haqida kamida 100 so‘zlik turkcha hikoya yozing. Matnda to‘rtala Hikâye zamonini (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı) hamda kamida beshta dars iborasini («o zamanlar», «çoktan», «ansızın», «az kalsın», «yarım kalmak», «dönüm noktası», «farkına varmak» va b.) qo‘llang.",
+      "textRu": "Напишите рассказ на турецком языке (не менее 100 слов) о детском воспоминании или дне, когда ваши планы неожиданно изменились. Используйте все четыре формы Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı) и минимум пять выражений из урока («o zamanlar», «çoktan», «ansızın», «az kalsın», «yarım kalmak», «dönüm noktası», «farkına varmak» и др.).",
+      "contextSnippet": "Yordamchi qoliplar: O zamanlar her yaz ... -ardık | Bir gün tam ... -acakken ansızın ... | ... çoktan ... -mıştı | Az kalsın ... -acaktım | Sonradan farkına vardım ki...",
+      "sampleResponse": "Üniversitenin ilk yılında her hafta sonu arkadaşlarımla kütüphanede buluşur, akşama kadar birlikte ders çalışırdık; o zamanlar hiç kimse planlarımızı kolay kolay aksatmazdı. Bir kasım cumartesisi de sınavlara hazırlanmak için büyük bir tarih müzesini gezecektik ve ardından proje notlarımızı toparlayacaktık. Sabah ben kahvaltımı hazırlıyordum, ev arkadaşım ise bilgisayarındaki sunumu kontrol ediyordu. Tam evden çıkacakken dışarıda ansızın şiddetli bir fırtına koptu ve mahalledeki elektrikler birdenbire kesildi. Biz otobüs durağına ulaştığımızda şehir merkezine giden ilk iki sefer çoktan iptal edilmişti. Kaldırım çok kaygandı, az kalsın merdivenlerden inerken ayağım kayıp düşecektim. Müze gezimiz yarım kaldı ama mahalledeki küçük bir kitapçıda fırtınanın dinmesini beklerken çok değerli bir akademisyenle tanıştık. Onun önerdiği kaynaklar dönem ödevimde gerçek bir dönüm noktası olmuştu; sonradan bazen aksayan planların güzel kapılar açtığının farkına vardım.",
+      "rubricCriteria": [
+        {
+          "id": "b1_15_w_c1",
+          "labelUz": "Hikoya kamida 100 ta tabiiy turkcha so‘zdan iborat bo‘lib, kirish, kutilmagan burilish va xulosa mantiqiy izchillikda tuzilgan",
+          "labelRu": "Рассказ содержит не менее 100 естественных турецких слов и имеет логичную структуру: завязка, поворот, вывод"
+        },
+        {
+          "id": "b1_15_w_c2",
+          "labelUz": "To‘rtala Hikâye shakli (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı) to‘g‘ri zamon vazifasida va xatosiz shaxs qo‘shimchalari bilan qo‘llangan",
+          "labelRu": "Все четыре формы Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı) использованы по назначению с верными личными окончаниями"
+        },
+        {
+          "id": "b1_15_w_c3",
+          "labelUz": "Kamida 5 ta dars lug‘ati birligi (o zamanlar, tam ... -acakken, ansızın, çoktan, az kalsın, yarım kalmak, dönüm noktası, farkına varmak) tabiiy ishlatilgan",
+          "labelRu": "Естественно употреблено минимум 5 слов/выражений урока (o zamanlar, tam ... -acakken, ansızın, çoktan, az kalsın, yarım kalmak, dönüm noktası, farkına varmak)"
+        },
+        {
+          "id": "b1_15_w_c4",
+          "labelUz": "«az kalsın» bilan «-(y)acaktı» qo‘llangan va o‘zbekcha kalkalarga (masalan, «gideceğizdi») yo‘l qo‘yilmagan",
+          "labelRu": "С «az kalsın» использована форма «-(y)acaktı», без ошибок в порядке личных аффиксов"
+        }
+      ],
+      "explanation": "Namunaviy hikoyada o‘tmish odati (-ırdık / aksatmazdı), amalga oshmagan reja (gezecektik / toparlayacaktık), fon jarayoni (hazırlıyordum / kontrol ediyordu), oldingi natija (iptal edilmişti / olmuştu) va «az kalsın düşecektim» qolipi mukammal uyg‘unlashtirilgan.",
+      "explanationRu": "В образце гармонично объединены прошлые привычки (-ırdık / aksatmazdı), сорвавшийся план (gezecektik), фон (hazırlıyordum), давнопрошедшее (iptal edilmişti) и конструкция «az kalsın düşecektim»."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_15_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Biz dam olish kuni Bursaga bormoqchi edik, lekin sal qolsa poyezdga kech qolardim» mazmunidagi gapda shaxs qo‘shimchasi va zamon shaklini noto‘g‘ri qo‘lladi. To‘g‘ri turkcha variantni tanlang:",
+      "textRu": "Ученик ошибся в порядке личного аффикса и форме глагола после «az kalsın». Выберите правильный турецкий вариант:",
+      "sentenceWithError": "Hafta sonu Bursa'ya gideceğizdi ama az kalsın treni kaçırdım.",
+      "options": [
+        "Hafta sonu Bursa'ya gidecektik ama az kalsın treni kaçıracaktım.",
+        "Hafta sonu Bursa'ya gideceğizdi ama az kalsın treni kaçırıyordum.",
+        "Hafta sonu Bursa'ya gidiyorduk ama az kalsın treni kaçırmıştım.",
+        "Hafta sonu Bursa'ya giderdik ama az kalsın treni kaçırdım."
+      ],
+      "correctIndex": 0,
+      "explanation": "«Biz» shaxsi uchun kelasi zamon hikoyasi «gidecektik» («gideceğizdi» emas!), «az kalsın» bilan esa sal qolsa sodir bo‘ladigan holat «kaçıracaktım» shaklida beriladi.",
+      "explanationRu": "Будущее в прошедшем для «Biz» — «gidecektik» (личное окончание -k в конце), а с «az kalsın» требуется форма «-(y)acaktı»: «kaçıracaktım».",
+      "explanations": [
+        "To‘g‘ri! «gidecektik» (amalga oshmagan reja) va «az kalsın kaçıracaktım» (sal qolsa kech qolardim) to‘liq to‘g‘ri.",
+        "«gideceğizdi» shakli turk tilida xato — shaxs qo‘shimchasi -ti dan keyin kelishi shart.",
+        "«kaçırmıştım» poyezdga rostdan ham kech qolganini bildiradi, «az kalsın» esa voqea yuz bermaganini anglatadi.",
+        "«az kalsın» bilan oddiy «kaçırdım» emas, «kaçıracaktım» ishlatiladi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_15_001",
+      "lemma": "-ıyordu / -iyordu",
+      "pos": "ifade",
+      "uz": "...ayotgan edi (hozirgi zamonning hikoya shakli)",
+      "ru": "прошедшее длительное время (делал в тот момент)",
+      "exampleTr": "Ben kütüphanede ders çalışıyordum; o sırada dışarıda şiddetli bir yağmur başladı.",
+      "exampleUz": "Men kutubxonada dars qilayotgan edim, o‘sha paytda tashqarida kuchli yomg‘ir boshlandi.",
+      "exampleRu": "Я занимался в библиотеке, и в тот момент на улице начался сильный дождь.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_002",
+      "lemma": "-mıştı / -mişti",
+      "pos": "ifade",
+      "uz": "...gan edi (uzoq o‘tgan zamon — hikoya shakli)",
+      "ru": "давнопрошедшее время (сделал раньше другого события)",
+      "exampleTr": "Biz istasyona vardığımızda son tren beş dakika önce hareket etmişti.",
+      "exampleUz": "Biz vokzalga yetib borganimizda oxirgi poyezd besh daqiqa oldin jo‘nab ketgan edi.",
+      "exampleRu": "Когда мы добрались до вокзала, последний поезд уже отправился пять минут назад.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_003",
+      "lemma": "-(y)acaktı / -(y)ecekti",
+      "pos": "ifade",
+      "uz": "...moqchi edi, ...ar edi (amalga oshmay qolgan reja)",
+      "ru": "собирался сделать (нереализованное намерение в прошлом)",
+      "exampleTr": "Yeni müze sergisini gezecektik ama tadilat nedeniyle girişler kapalıydı.",
+      "exampleUz": "Yangi muzey ko‘rgazmasini tomosha qilmoqchi edik, ammo ta’mirlash sababli kirish yopiq edi.",
+      "exampleRu": "Мы собирались посетить новую музейную выставку, но из-за ремонта вход был закрыт.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_004",
+      "lemma": "-ardı / -erdi",
+      "pos": "ifade",
+      "uz": "...ar edi (o‘tmishdagi doimiy odat)",
+      "ru": "обычно делал раньше (привычное действие в прошлом)",
+      "exampleTr": "Dedem her yaz akşamı bahçede çay içerdi ve bize eski hatıralarını anlatırdı.",
+      "exampleUz": "Bobom har yoz oqshomi bog‘da choy ichar edi va bizga eski xotiralarini aytib berardi.",
+      "exampleRu": "Дедушка каждый летний вечер пил чай в саду и рассказывал нам старые воспоминания.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_005",
+      "lemma": "-mazdı / -mezdi",
+      "pos": "ifade",
+      "uz": "...mas edi (o‘tmishdagi inkor odat)",
+      "ru": "обычно не делал раньше (отрицательная привычка в прошлом)",
+      "exampleTr": "Eskiden bu mahallede geceleri pek araba geçmezdi, sokaklar tamamen sessiz olurdu.",
+      "exampleUz": "Ilgari bu mahallada kechalari uncha mashina o‘tmas edi, ko‘chalar butunlay jimjit bo‘lardi.",
+      "exampleRu": "Раньше в этом районе по ночам почти не ездили машины, улицы были совершенно тихими.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_006",
+      "lemma": "tam ... -acakken",
+      "pos": "ifade",
+      "uz": "aynan ...moqchi bo‘lib turganda",
+      "ru": "как раз когда собирался сделать что-либо",
+      "exampleTr": "Tam evden çıkacakken telefonum çaldı ve kurye kapıda olduğunu söyledi.",
+      "exampleUz": "Aynan uydan chiqmoqchi bo‘lib turganimda telefonim jiringladi va kuryer eshikda ekanini aytdi.",
+      "exampleRu": "Как раз когда я собирался выходить из дома, зазвонил телефон, и курьер сказал, что стоит у двери.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_007",
+      "lemma": "o zamanlar",
+      "pos": "zarf",
+      "uz": "o‘sha paytlarda, o‘sha davrlarda",
+      "ru": "в те времена, тогда",
+      "exampleTr": "O zamanlar cep telefonu yaygın değildi, insanlar buluşmadan önce ev telefonundan haberleşirdi.",
+      "exampleUz": "O‘sha paytlarda uyali telefon keng tarqalmagan edi, odamlar uchrashishdan oldin uy telefonidan bog‘lanardi.",
+      "exampleRu": "В те времена мобильные телефоны не были распространены, и люди договаривались о встречах по домашнему телефону.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_008",
+      "lemma": "bir zamanlar",
+      "pos": "zarf",
+      "uz": "bir zamonlar, qachonlardir",
+      "ru": "однажды, когда-то давно",
+      "exampleTr": "Bir zamanlar bu eski bina şehrin en ünlü kitapçısına ev sahipliği yapıyordu.",
+      "exampleUz": "Bir zamonlar bu eski binoda shaharning eng mashhur kitob do‘koni joylashgan edi.",
+      "exampleRu": "Когда-то в этом старом здании располагался самый известный книжный магазин города.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_009",
+      "lemma": "henüz",
+      "pos": "zarf",
+      "uz": "hali, hanuz",
+      "ru": "ещё (не), пока",
+      "exampleTr": "Sabah istasyona ulaştığımızda bilet gişesi henüz açılmamıştı, yolcular sırada bekliyordu.",
+      "exampleUz": "Ertalab vokzalga yetib borganimizda chipta kassasi hali ochilmagan edi, yo‘lovchilar navbatda kutayotgan edi.",
+      "exampleRu": "Когда утром мы добрались до вокзала, билетная касса ещё не открылась, а пассажиры ждали в очереди.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_010",
+      "lemma": "çoktan",
+      "pos": "zarf",
+      "uz": "allaqachon, ancha oldin",
+      "ru": "давно, уже давно",
+      "exampleTr": "Müzenin gişesine ulaştığımızda günün tüm biletleri çoktan tükenmişti.",
+      "exampleUz": "Muzey kassasiga yetib borganimizda kunning barcha chiptalari allaqachon tugab bo‘lgan edi.",
+      "exampleRu": "Когда мы дошли до кассы музея, все билеты на этот день уже давно закончились.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_011",
+      "lemma": "ansızın",
+      "pos": "zarf",
+      "uz": "to‘satdan, kutilmaganda",
+      "ru": "внезапно, неожиданно",
+      "exampleTr": "Sahilde sakin sakin yürüyorduk ki ansızın sert bir rüzgâr çıkmaya başladı.",
+      "exampleUz": "Sohilda bamaylixotir sayr qilayotgan edik, to‘satdan kuchli shamol ko‘tarila boshladi.",
+      "exampleRu": "Мы спокойно прогуливались по набережной, как вдруг внезапно поднялся резкий ветер.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_012",
+      "lemma": "birdenbire",
+      "pos": "zarf",
+      "uz": "birdaniga, nogohon",
+      "ru": "вдруг, внезапно, разом",
+      "exampleTr": "Film en heyecanlı sahnesindeydi ki mahalledeki elektrikler birdenbire kesildi.",
+      "exampleUz": "Film eng hayajonli sahnasida edi, birdaniga mahallada elektr o‘chib qoldi.",
+      "exampleRu": "Фильм был на самом захватывающем моменте, как вдруг в районе внезапно отключили электричество.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_013",
+      "lemma": "tam o anda",
+      "pos": "zarf",
+      "uz": "xuddi o‘sha lahzada, ayni damda",
+      "ru": "именно в тот момент",
+      "exampleTr": "Tam o anda kapı açıldı ve yıllardır görmediğim lise arkadaşım içeri girdi.",
+      "exampleUz": "Xuddi o‘sha lahzada eshik ochildi va yillardan beri ko‘rmagan litsey do‘stim ichkariga kirdi.",
+      "exampleRu": "Именно в тот момент открылась дверь, и вошёл мой школьный друг, которого я не видел много лет.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_014",
+      "lemma": "önceleri",
+      "pos": "zarf",
+      "uz": "avvallari, dastlabki paytlarda",
+      "ru": "поначалу, раньше",
+      "exampleTr": "Önceleri yeni şehre alışmakta zorlanıyordum, zamanla kendime güzel bir düzen kurdum.",
+      "exampleUz": "Avvallari yangi shaharga ko‘nikishda qiynalayotgan edim, vaqt o‘tishi bilan o‘zimga yaxshi tartib o‘rnatdim.",
+      "exampleRu": "Поначалу мне было трудно привыкнуть к новому городу, но со временем я наладил удобный ритм жизни.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_015",
+      "lemma": "sonradan",
+      "pos": "zarf",
+      "uz": "keyinchalik, keyinroq",
+      "ru": "впоследствии, потом, позже",
+      "exampleTr": "Bu kitabın yazarıyla aynı üniversitede okuduğumuzu sonradan öğrendim.",
+      "exampleUz": "Bu kitob muallifi bilan bir universitetda o‘qiganimizni keyinchalik bildim.",
+      "exampleRu": "Позже я узнал, что мы учились в одном университете с автором этой книги.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_016",
+      "lemma": "evvelce",
+      "pos": "zarf",
+      "uz": "avvalroq, ilgari, bundan burun",
+      "ru": "прежде, ранее",
+      "exampleTr": "Evvelce bu konuda başka bir karar almıştık ancak yeni şartlar planımızı değiştirdi.",
+      "exampleUz": "Avvalroq bu borada boshqa qaror qabul qilgan edik, biroq yangi sharoitlar rejamizni o‘zgartirdi.",
+      "exampleRu": "Ранее мы приняли другое решение по этому вопросу, однако новые обстоятельства изменили наш план.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_017",
+      "lemma": "ara sıra",
+      "pos": "zarf",
+      "uz": "ora-sira, ba’zan, onda-sonda",
+      "ru": "время от времени, изредка",
+      "exampleTr": "Üniversite yıllarında ara sıra hafta sonları trenle komşu şehirlere giderdik.",
+      "exampleUz": "Universitet yillarida ora-sira dam olish kunlari poyezdda qo‘shni shaharlarga borar edik.",
+      "exampleRu": "В студенческие годы мы время от времени ездили по выходным на поезде в соседние города.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_018",
+      "lemma": "çoğunlukla",
+      "pos": "zarf",
+      "uz": "ko‘pincha, aksariyat hollarda",
+      "ru": "в основном, по большей части, чаще всего",
+      "exampleTr": "Eski iş yerimde raporları çoğunlukla cuma öğleden sonra yöneticiye teslim ederdim.",
+      "exampleUz": "Eski ish joyimda hisobotlarni ko‘pincha juma kuni tushdan keyin rahbarga topshirar edim.",
+      "exampleRu": "На прежней работе я чаще всего сдавал отчёты руководителю в пятницу после обеда.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_019",
+      "lemma": "neredeyse",
+      "pos": "zarf",
+      "uz": "deyarli, sal qolsa",
+      "ru": "почти, чуть не",
+      "exampleTr": "Bavulumu kontrol ederken pasaportumu masada unuttuğumu fark ettim, neredeyse uçağı kaçıracaktım.",
+      "exampleUz": "Chamadonimni tekshirayotganda pasportimni stolda unutganimni payqadim, sal qolsa samolyotga kech qolardim.",
+      "exampleRu": "Проверяя чемодан, я заметил, что забыл паспорт на столе, и чуть не опоздал на самолёт.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_020",
+      "lemma": "az kalsın",
+      "pos": "zarf",
+      "uz": "sal bo‘lmasa, oz qolsa",
+      "ru": "чуть было не, едва не",
+      "exampleTr": "Kaldırım buz tutmuştu, az kalsın merdivenlerden inerken ayağım kayıp düşecektim.",
+      "exampleUz": "Yo‘lak muzlab qolgan edi, sal bo‘lmasa zinadan tushayotganda oyog‘im sirpanib yiqilayozdim.",
+      "exampleRu": "Тротуар покрылся льдом, и я чуть было не поскользнулся на ступеньках.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_021",
+      "lemma": "hikâye",
+      "pos": "isim",
+      "uz": "hikoya, qissa; hikoya qo‘shma zamoni",
+      "ru": "история, рассказ; форма прошедшего повествовательного времени",
+      "exampleTr": "Anneannemin çocukluğuna dair anlattığı her hikâye beni bambaşka bir döneme götürürdü.",
+      "exampleUz": "Buvimning bolaligiga oid aytib bergan har bir hikoyasi meni tamoman boshqa davrga olib ketar edi.",
+      "exampleRu": "Каждая история, которую бабушка рассказывала о своём детстве, переносила меня в совсем другую эпоху.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_022",
+      "lemma": "anlatıcı",
+      "pos": "isim",
+      "uz": "hikoyachi, roviy",
+      "ru": "рассказчик, повествователь",
+      "exampleTr": "Romandaki anlatıcı yıllar önce yaşadığı olayı sakin ama derin bir dille aktarıyordu.",
+      "exampleUz": "Romandagi roviy yillar avval boshidan kechirgan voqeani sokin, ammo teran tilda bayon qilayotgan edi.",
+      "exampleRu": "Рассказчик в романе описывал события прошлых лет спокойным, но глубоким языком.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_023",
+      "lemma": "tanık olmak",
+      "pos": "fiil",
+      "uz": "guvoh bo‘lmoq",
+      "ru": "стать свидетелем",
+      "exampleTr": "Balkonda kahve içerken meydandaki ilginç sokak konserine tesadüfen tanık olmuştum.",
+      "exampleUz": "Balkonda qahva ichayotib maydondagi qiziqarli ko‘cha konsertiga tasodifan guvoh bo‘lgan edim.",
+      "exampleRu": "Попивая кофе на балконе, я случайно стал свидетелем интересного уличного концерта на площади.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_024",
+      "lemma": "şahit",
+      "pos": "isim",
+      "uz": "guvoh, shohid",
+      "ru": "свидетель, очевидец",
+      "exampleTr": "Kaza sırasında durakta bekleyen iki yolcu polise gördüklerini anlatan şahit oldu.",
+      "exampleUz": "Halokat chog‘ida bekatda kutib turgan ikki yo‘lovchi politsiyaga ko‘rganlarini aytgan guvoh bo‘ldi.",
+      "exampleRu": "Двое пассажиров, ждавших на остановке во время аварии, выступили свидетелями перед полицией.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_025",
+      "lemma": "aksamak",
+      "pos": "fiil",
+      "uz": "oqsamoq, reja buzilmoq, to‘xtab qolmoq",
+      "ru": "срываться, идти с перебоями, хромать (о деле)",
+      "exampleTr": "Baskı makinesindeki arıza yüzünden gazetenin dağıtımı sabah saatlerinde biraz aksamıştı.",
+      "exampleUz": "Bosma mashinasidagi nosozlik tufayli gazetani tarqatish ertalabki soatlarda biroz kechikkan edi.",
+      "exampleRu": "Из-за поломки печатного станка утренняя доставка газеты прошла с перебоями.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_026",
+      "lemma": "iptal etmek",
+      "pos": "fiil",
+      "uz": "bekor qilmoq",
+      "ru": "отменять, аннулировать",
+      "exampleTr": "Fırtına uyarısı gelince kaptan boğaz turunu son anda iptal etmek zorunda kaldı.",
+      "exampleUz": "Bo‘ron haqida ogohlantirish kelgach, kapitan bo‘g‘oz sayohatini so‘nggi daqiqada bekor qilishga majbur bo‘ldi.",
+      "exampleRu": "Когда пришло штормовое предупреждение, капитан был вынужден в последний момент отменить прогулку по проливу.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_027",
+      "lemma": "geciktirmek",
+      "pos": "fiil",
+      "uz": "kechiktirmoq, cho‘zmoq",
+      "ru": "задерживать, откладывать",
+      "exampleTr": "Gümrükteki ek belge kontrolü kargomuzun teslimatını iki gün geciktirmişti.",
+      "exampleUz": "Bojxonadagi qo‘shimcha hujjat tekshiruvi yukimizni yetkazib berishni ikki kunga kechiktirgan edi.",
+      "exampleRu": "Дополнительная проверка документов на таможне задержала доставку нашей посылки на два дня.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_028",
+      "lemma": "niyetlenmek",
+      "pos": "fiil",
+      "uz": "niyat qilmoq, chog‘lanmoq",
+      "ru": "намереваться, собираться",
+      "exampleTr": "Bu yaz yüzme kursuna yazılmaya niyetlenmiştik ancak iş yoğunluğundan fırsat bulamadık.",
+      "exampleUz": "Bu yoz suzish kursiga yozilishni niyat qilgan edik, biroq ish ko‘pligidan imkon topolmadik.",
+      "exampleRu": "Этим летом мы намеревались записаться на курсы плавания, однако из-за загруженности на работе не нашли времени.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_029",
+      "lemma": "tasarlamak",
+      "pos": "fiil",
+      "uz": "rejalashtirmoq, loyihalamoq",
+      "ru": "проектировать, планировать, задумывать",
+      "exampleTr": "Genç mimar öğrencilik yıllarında bile çevre dostu binalar tasarlıyordu.",
+      "exampleUz": "Yosh me’mor talabalik yillaridayoq ekologik toza binolarni loyihalayotgan edi.",
+      "exampleRu": "Молодой архитектор ещё в студенческие годы проектировал экологичные здания.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_030",
+      "lemma": "yarım kalmak",
+      "pos": "fiil",
+      "uz": "yarim yo‘lda qolmoq, chala qolmoq",
+      "ru": "оставаться незавершённым, прерываться на полпути",
+      "exampleTr": "Bilgisayarım aniden kapanınca iki saattir yazdığım makale maalesef yarım kaldı.",
+      "exampleUz": "Kompyuterim to‘satdan o‘chib qolgani uchun ikki soatdan beri yozayotgan maqolam afsuski chala qoldi.",
+      "exampleRu": "Когда компьютер внезапно выключился, статья, которую я писал два часа, к сожалению, осталась незавершённой.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_031",
+      "lemma": "gerçekleşmek",
+      "pos": "fiil",
+      "uz": "amalga oshmoq, ro‘yobga chiqmoq",
+      "ru": "осуществляться, сбываться, происходить",
+      "exampleTr": "Çocukluğumdan beri kurduğum yurt dışında eğitim görme hayali sonunda gerçekleşti.",
+      "exampleUz": "Bolaligimdan beri qilgan xorijda tahsil olish orzum nihoyat amalga oshdi.",
+      "exampleRu": "Мечта об учёбе за границей, которую я лелеял с детства, наконец сбылась.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_032",
+      "lemma": "sürmek",
+      "pos": "fiil",
+      "uz": "davom etmoq, cho‘zilmoq; haydamoq",
+      "ru": "длиться, продолжаться; водить",
+      "exampleTr": "Eskiden Taşkent'ten Semerkant'a yapılan otobüs yolculuğu şimdikinden çok daha uzun sürerdi.",
+      "exampleUz": "Ilgari Toshkentdan Samarqandga avtobusda safar qilish hozirgidan ancha uzoq davom etardi.",
+      "exampleRu": "Раньше поездка на автобусе из Ташкента в Самарканд длилась намного дольше, чем сейчас.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_033",
+      "lemma": "kesilmek",
+      "pos": "fiil",
+      "uz": "uzilmoq, to‘xtab qolmoq (elektr, aloqa, yomg‘ir)",
+      "ru": "прерываться, отключаться, прекращаться",
+      "exampleTr": "Tünelden geçerken telefon sinyali kesildiği için görüşmemize sonra devam edecektik.",
+      "exampleUz": "Tunneldan o‘tayotganda telefon signali uzilib qolgani uchun suhbatimizni keyin davom ettirmoqchi edik.",
+      "exampleRu": "Поскольку в тоннеле пропала связь, мы собирались продолжить разговор позже.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_034",
+      "lemma": "farkına varmak",
+      "pos": "fiil",
+      "uz": "payqab qolmoq, anglab yetmoq",
+      "ru": "осознать, заметить, понять",
+      "exampleTr": "Yıllar sonra eski defterlerimi karıştırırken ne kadar çok şey öğrendiğimin farkına vardım.",
+      "exampleUz": "Yillar o‘tib eski daftarlarimni varaqlayotib qanchalik ko‘p narsa o‘rganganimni anglab yetdim.",
+      "exampleRu": "Листая старые тетради спустя годы, я осознал, как многому научился.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_035",
+      "lemma": "aklında kalmak",
+      "pos": "deyim",
+      "uz": "esida qolmoq, xotirasida saqlanmoq",
+      "ru": "оставаться в памяти, запоминаться",
+      "exampleTr": "İlk öğretmenimin sınıfta kurduğu o motive edici cümle yıllardır aklımda kaldı.",
+      "exampleUz": "Birinchi o‘qituvchimning sinfda aytgan o‘sha ruhlantiruvchi gapi yillardan beri esimda qolgan.",
+      "exampleRu": "Та вдохновляющая фраза, которую моя первая учительница сказала в классе, осталась в моей памяти на долгие годы.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_036",
+      "lemma": "hasret",
+      "pos": "isim",
+      "uz": "sog‘inch, qo‘msash",
+      "ru": "тоска, сильная скука по кому-либо",
+      "exampleTr": "Uzun süre ailesinden ayrı yaşadığı için memleket yemeklerine büyük hasret duyuyordu.",
+      "exampleUz": "Uzoq vaqt oilasidan alohida yashagani uchun yurt taomlariga katta sog‘inch his qilayotgan edi.",
+      "exampleRu": "Поскольку он долго жил вдали от семьи, он испытывал сильную тоску по домашней кухне.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_037",
+      "lemma": "özlem",
+      "pos": "isim",
+      "uz": "sog‘inch, qo‘msash",
+      "ru": "тоска, ностальгия, стремление",
+      "exampleTr": "Eski okul fotoğrafına bakarken arkadaşlarıyla geçirdiği günleri derin bir özlemle andı.",
+      "exampleUz": "Eski maktab suratiga qarar ekan, do‘stlari bilan o‘tkazgan kunlarini chuqur sog‘inch bilan yodga oldi.",
+      "exampleRu": "Глядя на старую школьную фотографию, он с глубокой ностальгией вспомнил дни, проведённые с друзьями.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_038",
+      "lemma": "dönüm noktası",
+      "pos": "tamlama",
+      "uz": "burilish nuqtasi, hal qiluvchi bosqich",
+      "ru": "поворотный момент, переломный этап",
+      "exampleTr": "İstanbul'da kazandığı o yaz stajı genç mühendisin kariyerinde gerçek bir dönüm noktası olmuştu.",
+      "exampleUz": "Istanbulda qo‘lga kiritgan o‘sha yozgi amaliyot yosh muhandisning karyerasida haqiqiy burilish nuqtasi bo‘lgan edi.",
+      "exampleRu": "Та летняя стажировка в Стамбуле стала настоящим поворотным моментом в карьере молодого инженера.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_039",
+      "lemma": "eskimiş",
+      "pos": "sıfat",
+      "uz": "eskirgan, ko‘hnargan",
+      "ru": "устаревший, поношенный, обветшалый",
+      "exampleTr": "Tavan arasındaki sandıktan dedemin eskimiş saatini ve birkaç sararmış fotoğrafı çıkardık.",
+      "exampleUz": "Chordoqdagi sandiqdan bobomning eskirgan soatini va bir nechta sarg‘aygan suratlarni oldik.",
+      "exampleRu": "Из сундука на чердаке мы достали старые часы дедушки и несколько пожелтевших фотографий.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_15_040",
+      "lemma": "sıradan",
+      "pos": "sıfat",
+      "uz": "oddiy, odatiy",
+      "ru": "обычный, заурядный, рядовой",
+      "exampleTr": "Sıradan bir salı sabahı gibi başlamıştı ama aldığım telefon bütün haftamı güzelleştirdi.",
+      "exampleUz": "Oddiy bir seshanba tongidek boshlangan edi, ammo kelgan qo‘ng‘iroq butun haftamni bezab yubordi.",
+      "exampleRu": "День начинался как обычное вторничное утро, но один звонок украсил всю мою неделю.",
+      "topic": "Qo‘shma zamonlar — Hikâye (-ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı)",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_15_1",
+      "front": "Çoktan",
+      "ipa": "[çok-TAN]",
+      "partOfSpeech": "zarf",
+      "backUz": "Allaqachon, ancha oldin",
+      "backRu": "Давно, уже давно",
+      "example": "Gişeye vardığımızda akşamki konserin bütün biletleri çoktan tükenmişti.",
+      "exampleUz": "Kassaga yetib borganimizda kechki konsertning barcha chiptalari allaqachon tugab bo‘lgan edi.",
+      "exampleRu": "Когда мы дошли до кассы, все билеты на вечерний концерт уже давно закончились."
+    },
+    {
+      "id": "fc_tr_b1_15_2",
+      "front": "Ansızın",
+      "ipa": "[AN-sı-zın]",
+      "partOfSpeech": "zarf",
+      "backUz": "To‘satdan, kutilmaganda",
+      "backRu": "Внезапно, неожиданно",
+      "example": "Parkta yürüyorduk ki ansızın şiddetli bir rüzgâr çıkmaya başladı.",
+      "exampleUz": "Bog‘da sayr qilayotgan edik, to‘satdan kuchli shamol ko‘tarila boshladi.",
+      "exampleRu": "Мы гуляли в парке, как вдруг внезапно поднялся сильный ветер."
+    },
+    {
+      "id": "fc_tr_b1_15_3",
+      "front": "Az kalsın",
+      "ipa": "[az KAL-sın]",
+      "partOfSpeech": "zarf",
+      "backUz": "Sal bo‘lmasa, oz qolsa",
+      "backRu": "Чуть было не, едва не",
+      "example": "Pasaportumu masada unuttuğumu son anda fark ettim, az kalsın uçağı kaçıracaktım.",
+      "exampleUz": "Pasportimni stolda unutganimni so‘nggi lahzada payqadim, sal bo‘lmasa samolyotga kech qolardim.",
+      "exampleRu": "В последний момент я заметил, что забыл паспорт на столе, и чуть было не опоздал на самолёт."
+    },
+    {
+      "id": "fc_tr_b1_15_4",
+      "front": "Niyetlenmek",
+      "ipa": "[ni-yet-len-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Niyat qilmoq, chog‘lanmoq",
+      "backRu": "Намереваться, собираться",
+      "example": "Bu bahar resim kursuna başlamaya niyetlenmiştik ama çalışma saatlerimiz uymadı.",
+      "exampleUz": "Bu bahor rasm kursini boshlashni niyat qilgan edik, ammo ish soatlarimiz to‘g‘ri kelmadi.",
+      "exampleRu": "Этой весной мы намеревались пойти на курсы рисования, но график работы не совпал."
+    },
+    {
+      "id": "fc_tr_b1_15_5",
+      "front": "Yarım kalmak",
+      "ipa": "[ya-RIM kal-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Yarim yo‘lda qolmoq, chala qolmoq",
+      "backRu": "Оставаться незавершённым",
+      "example": "Elektrikler birdenbire kesilince iki saattir yazdığım rapor yarım kaldı.",
+      "exampleUz": "Elektr birdaniga o‘chib qolgani uchun ikki soatdan beri yozayotgan hisobotim chala qoldi.",
+      "exampleRu": "Когда внезапно отключили свет, отчёт, который я писал два часа, остался незавершённым."
+    },
+    {
+      "id": "fc_tr_b1_15_6",
+      "front": "Farkına varmak",
+      "ipa": "[far-kı-NA var-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Payqab qolmoq, anglab yetmoq",
+      "backRu": "Осознать, заметить",
+      "example": "Eski defterlerimi okurken birkaç yılda ne kadar geliştiğimin farkına vardım.",
+      "exampleUz": "Eski daftarlarimni o‘qiyotib bir necha yil ichida qanchalik o‘sganimni anglab yetdim.",
+      "exampleRu": "Читая свои старые тетради, я осознал, насколько вырос за несколько лет."
+    },
+    {
+      "id": "fc_tr_b1_15_7",
+      "front": "Hasret",
+      "ipa": "[has-RET]",
+      "partOfSpeech": "isim",
+      "backUz": "Sog‘inch (yurtga, yaqinlarga)",
+      "backRu": "Тоска, сильная скука по кому-либо",
+      "example": "Yurt dışında yaşadığı yıllarda ailesine ve memleket yemeklerine büyük hasret duyuyordu.",
+      "exampleUz": "Xorijda yashagan yillarida oilasiga va yurt taomlariga katta sog‘inch his qilayotgan edi.",
+      "exampleRu": "В годы жизни за границей он испытывал сильную тоску по семье и домашней кухне."
+    },
+    {
+      "id": "fc_tr_b1_15_8",
+      "front": "Dönüm noktası",
+      "ipa": "[dö-NÜM nok-ta-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Burilish nuqtasi, hal qiluvchi bosqich",
+      "backRu": "Поворотный момент, переломный этап",
+      "example": "O yaz katıldığı uluslararası atölye kariyerinde gerçek bir dönüm noktası olmuştu.",
+      "exampleUz": "O‘sha yozda qatnashgan xalqaro ustaxona uning karyerasida haqiqiy burilish nuqtasi bo‘lgan edi.",
+      "exampleRu": "Международный семинар, в котором он участвовал тем летом, стал поворотным моментом в его карьере."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_15_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Merve: Dün akşamki boğaz turuna neden katılamadınız? Biletleri günler önce almıştınız!",
+        "Defne: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Amalga oshmay qolgan reja va uning kutilmagan sababini Hikâye zamonlari bilan eng tabiiy tushuntiradigan javobni tanlang:",
+      "textRu": "Выберите наиболее естественный ответ с временами Hikâye, объясняющий сорвавшийся план и его неожиданную причину:",
+      "options": [
+        "Evet, mutlaka katılacaktık ama tam evden çıkacakken şiddetli bir fırtına çıktı ve kaptan turu iptal etti.",
+        "Evet, katılacağız ama dün akşam fırtına çıktığı için her zaman iptal ederiz.",
+        "Evet, katılacaktınız ama ben her yaz akşamı bahçede çay içerdim.",
+        "Hayır, biletleri yarın alacaktım çünkü fırtına henüz gelecek hafta başlayacak."
+      ],
+      "correctIndex": 0,
+      "explanation": "Amalga oshmagan reja uchun «katılacaktık», ayni lahzada to‘xtab qolgan harakat uchun «tam evden çıkacakken» va natija uchun «iptal etti» eng aniq B1 javobidir.",
+      "explanationRu": "Нереализованный план передаётся через «katılacaktık», прерванный момент — через «tam evden çıkacakken», а факт отмены — через «iptal etti».",
+      "explanations": [
+        "To‘g‘ri! «katılacaktık» + «tam evden çıkacakken» + «iptal etti» B1 hikoya uslubiga to‘liq mos.",
+        "O‘tgan oqshomdagi voqea uchun kelasi «katılacağız» va odatiy «iptal ederiz» zamon jihatdan mos emas.",
+        "«katılacaktınız» (Siz) savolga shaxs jihatdan zid va bog‘da choy ichish mavzuga aloqasiz.",
+        "Kecha oqshomgi tur haqidagi savolga kelasi hafta haqida javob berish mantiqsiz."
+      ]
+    },
+    {
+      "id": "q_tr_b1_15_m2",
+      "skillDomain": "grammar",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Hikâye qo‘shma zamoni shakllarini ularning asosiy grammatik vazifasi bilan juftlang:",
+      "textRu": "Сопоставьте формы сложного времени Hikâye с их основным грамматическим значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "ders çalışıyordum",
+          "right": "o‘tmishda davom etayotgan fon harakati"
+        },
+        {
+          "id": "p2",
+          "left": "biletler çoktan tükenmişti",
+          "right": "boshqa o‘tgan voqeadan oldin tugagan holat"
+        },
+        {
+          "id": "p3",
+          "left": "Bursa'ya gidecektik",
+          "right": "amalga oshmay qolgan reja va niyat"
+        },
+        {
+          "id": "p4",
+          "left": "her yaz çay içerdik",
+          "right": "o‘tmishdagi takroriy odat va an’ana"
+        }
+      ],
+      "explanation": "-ıyordu = fon jarayoni, -mıştı = uzoq o‘tgan zamon (oldingi natija), -(y)acaktı = amalga oshmagan reja, -ardı = o‘tmish odati.",
+      "explanationRu": "-ıyordu — длительный фон, -mıştı — давнопрошедшее, -(y)acaktı — несбывшийся план, -ardı — привычка в прошлом."
+    },
+    {
+      "id": "q_tr_b1_15_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Eskiden Taşkent'ten Semerkant'a yolculuk uzun sürerdi ama ailemize duyduğumuz hasret yolu kısaltırdı» gapining aniq o‘zbekcha tarjimasi qaysi?",
+      "textRu": "Какой перевод предложения «Eskiden Taşkent'ten Semerkant'a yolculuk uzun sürerdi ama ailemize duyduğumuz hasret yolu kısaltırdı» является точным?",
+      "options": [
+        "Ilgari Toshkentdan Samarqandga safar uzoq davom etardi, ammo oilamizga bo‘lgan sog‘inchimiz yo‘lni qisqartirardi",
+        "Ilgari Toshkentdan Samarqandga mashina tez surilardi, ammo oilamizga qilgan shikoyatimiz yo‘lni qisqartirardi",
+        "Hozir Toshkentdan Samarqandga safar uzoq davom etyapti, ammo oilamizga bo‘lgan g‘am-alamimiz kamaydi",
+        "Ilgari Toshkentdan Samarqandga bormoqchi edik, ammo yo‘l uzoqligi sababli safar yarim yo‘lda qoldi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bu gapda «sürmek» = davom etmoq, «hasret» = sog‘inch, «sürerdi / kısaltırdı» esa o‘tmish odatini bildiruvchi geniş zamanın hikâyesi (-ardı) shaklidir.",
+      "explanationRu": "В этом предложении «sürmek» — длиться, «hasret» — тоска/скука по близким, а формы «sürerdi / kısaltırdı» передают регулярность в прошлом.",
+      "explanations": [
+        "To‘g‘ri! Ham «sürmek» (davom etmoq), ham «hasret» (sog‘inch), ham -ardı o‘tmish odati aniq tarjima qilingan.",
+        "«surmoq» va «shikoyat» — o‘zbekcha yalancı eş değer xatosi.",
+        "Gapda «Eskiden ... sürerdi» o‘tmish haqida, hozirgi zamon emas.",
+        "Gapda amalga oshmagan reja (-(y)acaktı) emas, o‘tmishdagi doimiy holat (-ardı) tasvirlangan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_15_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: «Biz yig‘ilish zaliga kirganimizda taqdimot hali boshlanmagan edi, mehmonlar esa joylariga o‘tirayotgan edi» gapining eng aniq turkcha shakli qaysi?",
+    "textRu": "Закрепление: выберите наиболее точный перевод предложения «Когда мы вошли в зал заседаний, презентация ещё не началась, а гости рассаживались по местам»:",
+    "options": [
+      "Toplantı salonuna girdiğimizde sunum henüz başlamamıştı, konuklar ise yerlerine oturuyordu.",
+      "Toplantı salonuna girdiğimizde sunum henüz başlamayacaktı, konuklar ise yerlerine otururdu.",
+      "Toplantı salonuna girdiğimizde sunum çoktan başlamıyordu, konuklar ise yerlerine oturacaktı.",
+      "Toplantı salonuna girdiğimizde sunum henüz başlamazdı, konuklar ise yerlerine oturmuştu."
+    ],
+    "correctIndex": 0,
+    "explanation": "Boshqa o‘tgan voqea paytida hali sodir bo‘lmagan holat «henüz başlamamıştı» (-mamıştı), o‘sha lahzada davom etib turgan fon jarayoni esa «oturuyordu» (-ıyordu) bilan beriladi.",
+    "explanationRu": "Незавершившееся к тому моменту действие передаётся через «henüz başlamamıştı» (-mıştı), а идущий в тот момент фоновый процесс — через «oturuyordu» (-ıyordu).",
+    "explanations": [
+      "To‘g‘ri! «henüz başlamamıştı» (hali boshlanmagan edi) va «oturuyordu» (o‘tirayotgan edi) aniq mos.",
+      "«başlamayacaktı» (boshlanmoqchi emas edi) va «otururdu» (odatda o‘tirardi) bu sahna ma’nosini buzadi.",
+      "«çoktan başlamıyordu» mantiqan va grammatik jihatdan noto‘g‘ri birikma.",
+      "«başlamazdı» o‘tmish odatini bildiradi, aniq bir yig‘ilish lahzasini emas."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "hasret",
+      "turkishMeaningUz": "chuqur sog‘inch, qo‘msash (yurtga, yaqinlarga)",
+      "turkishMeaningRu": "глубокая тоска, скука по дому или близким",
+      "uzbekLookalike": "hasrat",
+      "uzbekMeaning": "dard-alam, shikoyat, nolish (TR: dert / yakınma)",
+      "exampleTr": "Yurt dışında okuduğu yıllarda ailesine büyük hasret duyuyordu."
+    },
+    {
+      "turkish": "sürmek",
+      "turkishMeaningUz": "davom etmoq, cho‘zilmoq (vaqt haqida); transport haydamoq",
+      "turkishMeaningRu": "длиться, продолжаться (о времени); водить",
+      "uzbekLookalike": "surmoq",
+      "uzbekMeaning": "siljitmoq, itarmoq, chetga olmoq (TR: itmek / kaydırmak)",
+      "exampleTr": "Eskiden bu iki şehir arasındaki tren yolculuğu altı saat sürerdi."
+    }
+  ],
+  "coversAuditGaps": [
+    "Compound past narrative tenses (Hikâye: -ıyordu, -mıştı, -(y)acaktı, -ardı/-mazdı) and personal suffix placement after -dı",
+    "Unfulfilled past intentions and near-miss structures (tam ... -acakken, az kalsın / neredeyse + -(y)acaktı)",
+    "Uzbek-Turkish semantic shift prevention in narrative vocabulary (hasret vs dert, sürmek vs itmek)"
+  ],
+  "culturalNoteUz": "Turkiyada o‘tmish xotiralari va oilaviy hikoyalar ko‘pincha «bir zamanlar» yoki «eskiden» so‘zlari hamda «-ardı / -erdi» qo‘shma zamoni bilan iliq ohangda aytiladi. Ayniqsa Istanbuldagi tarixiy Haydarpasha vokzali va Bo‘g‘oz kemalari («vapur») ko‘plab turk hikoyalari va oilaviy xotiralarining ajralmas ramzidir.",
+  "culturalNoteRu": "В Турции семейные воспоминания часто начинаются со слов «bir zamanlar» или «eskiden» и строятся на тёплой форме прошедших привычек «-ardı / -erdi». Исторический вокзал Хайдарпаша и стамбульские паромы («vapur») — частые и любимые символы турецких рассказов о прошлом.",
+  "reviewStatus": "published"
+}

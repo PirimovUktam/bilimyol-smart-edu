@@ -1,0 +1,275 @@
+{
+  "moduleId": "tr_a2_c",
+  "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
+  "auditedAt": "2026-12-19",
+  "humanReviewStatus": "pending",
+  "humanReviewNote": "Independent AI editorial pass complete; native Turkish human linguist sign-off remains pending.",
+  "totalLessonsAudited": 8,
+  "totalFindingsFixed": 36,
+  "lessons": {
+    "lesson_tr_a2_15": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 6,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[7].ru, flashcards[2].exampleRu",
+          "issue": "Ungrammatical doubled Russian negative «ничего не не хватает» / «ничего не не хватало».",
+          "fix": "Revised to idiomatic Russian «всё на месте — всего хватает» in dialogueLines[7].ru and «ни в чём не было недостатка» in fc_tr_a2_15_3."
+        },
+        {
+          "severity": "moderate",
+          "field": "reading.followUpQuestions[0].text (q_tr_a2_15_read2)",
+          "issue": "Uzbek lexical mistranslation «tadbirkor talabalar» («entrepreneurial students») instead of dishes tasted at the event («tadbirda»).",
+          "fix": "Corrected prompt to «Muallif tadbirda tatib ko‘rgan taomlari haqida qanday fikr bildirgan?»."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[0,2,3].pronunciation, speaking.pronunciationGuide, flashcards[2,5,6,7].ipa",
+          "issue": "Multiple Turkish word-stress errors: negative «-me» mis-stressed as «et-ME» (pre-stressing: «ET-me»), compound «hiç-BİR» / «hiç-bi-Rİ» («HİÇ-bir» / «HİÇ-bi-ri»), «bir-ÇO-ğu» («BİR-ço-ğu»), «her-han-Gİ» («her-HAN-gi»), «bu-ra-DA» («BU-ra-da»), and literal «ğ» in «ço-ĞU» («ço-U»).",
+          "fix": "Corrected all phonetic stress markers across carousel[0,2,3], speaking.pronunciationGuide, and flashcards[2,5,6,7]."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[2,9].tr/uz/ru, speaking.roleplayPromptTr/Uz/Ru",
+          "issue": "Interrogative comma splices in dialogueLines[2] and speaking.roleplayPromptTr («Eksik bir şey var mı, salonda kimse kaldı mı?»), plus unmotivated plural «hepiniz» addressed to singular Emel («arayabilirsin ... hepiniz») in dialogueLines[9].",
+          "fix": "Split spliced questions cleanly with «.»/«?» across TR/UZ/RU and grounded «hepiniz» with «sen ve ekibindeki arkadaşlar hepiniz» in line 9."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[6].uz",
+          "issue": "Translated refreshments «ikramlar» (tea and cookies) narrowly as «taomlar» (cooked dishes).",
+          "fix": "Updated Uzbek line 6 to «mehmonlar uchun noz-ne’matlar»."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[22,26].exampleTr/Uz",
+          "issue": "Missing comma between parallel predicates in vb_tr_a2_15_023 («biri benim diğeri ise kardeşimin») and religious-register Uzbek «ziyorat qilishni» for tourist historical sites in vb_tr_a2_15_027.",
+          "fix": "Punctuated vb_tr_a2_15_023 as «İki bilet aldım; biri benim, diğeri ise kardeşimin.», updated vb_tr_a2_15_027 exampleUz to «borib ko‘rishni», and synced vocab/tr_a2_c.json."
+        }
+      ]
+    },
+    "lesson_tr_a2_16": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[4,5].tr/uz/ru",
+          "issue": "Logical and epistemic breaks: line 4 linked two busy reasons with contrastive «ama» («işleri altıya kadar sürüyormuş ama dersten dolayı geç kalabilir»), and in line 5 Ahmet—still riding the metro—claimed the café behind the station was «not very crowded today».",
+          "fix": "Revised line 4 to «Onun dersi saat altıya kadar sürüyormuş ama yine de bize katılacak; sadece biraz geç kalabilir» and line 5 to habitual «yağmurlu günlerde orası pek kalabalık olmuyor» with aligned UZ/RU translations."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[9].tr/uz/ru",
+          "issue": "Ambiguous bare «Metro neredeyse vardı» (homographic with existential «var idi») and forced «senin kadar hızlı yürüyüp» while Emel is standing still waiting.",
+          "fix": "Revised to «Metro neredeyse istasyona vardı, iki dakika sonra yanındayım; benim kadar sen de üşüdün herhâlde!» with matching UZ/RU translations."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[1,2].pronunciation, speaking.pronunciationGuide, speaking.tipsUz[0], speaking.tipsRu[0], flashcards[0,4,5].ipa",
+          "issue": "Turkish word-stress errors: «rağ-MEN» / «ra:-MEN» (initial-stressed «RAA-men» / «RA:-men»), «i-ti-ba-REN» («i-ti-BA-ren»), clitic «gi-Bİ» («Gİ-bi»), and personal suffix «o-la-ca-ĞIM» (pre-stressed «o-la-CA-ım»), plus literal «ğ» in «yo-ĞUN» and «doğ-RU».",
+          "fix": "Standardized all stress markers and silent-ğ notations across carousel[1,2], speaking.pronunciationGuide, speaking.tipsUz/Ru[0], and flashcards[0,4,5]."
+        },
+        {
+          "severity": "minor",
+          "field": "reading.passageTr",
+          "issue": "Unanchored «Pazartesi gününden itibaren ... çalışmaya başladım» sounded forward-looking despite past-tense «başladım».",
+          "fix": "Anchored with «Geçen pazartesi gününden itibaren yeni bir ofiste çalışmaya başladım»."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[4,29].exampleTr/Uz/Ru, flashcards[4].example/Uz/Ru",
+          "issue": "Repetitive «Akşama doğru sahile doğru» in vb_tr_a2_16_005 / fc_tr_a2_16_5 and non-idiomatic «Şehir gürültüsünün uzağında» in vb_tr_a2_16_030.",
+          "fix": "Smoothed vb_tr_a2_16_005 / fc_tr_a2_16_5 to «Akşamüstü sahile doğru uzun bir yürüyüş yaptık», revised vb_tr_a2_16_030 to «Şehrin uzağında sakin bir köyde...», aligned UZ/RU, and synced vocab/tr_a2_c.json."
+        }
+      ]
+    },
+    "lesson_tr_a2_17": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 6,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "dialogueLines[1..3,8].tr/uz/ru, listeningQuestion.explanations[3]",
+          "issue": "Internal timeline contradiction: line 1 stated cousin Kerem arrived from Izmir yesterday («Dün kuzenim Kerem İzmir'den geldi»), yet lines 2–5 discussed his first week at language class («İlk hafta») and gradual city adaptation; line 3 also used awkward «yeni ev işlerinde» and line 8 omitted possessive in «baş ağrısı vardı».",
+          "fix": "Updated line 1 to «Dün geçen ay İzmir'den taşınan kuzenim Kerem'e uğradım», synced line 2 («Kerem'le görüşmene»), line 3 («yeni evinin işlerinde»), line 8 («baş ağrım var demiştin»), and listeningQuestion.explanations[3]."
+        },
+        {
+          "severity": "moderate",
+          "field": "reading.passageTr",
+          "issue": "Redundant stacking «ücretsiz internetten faydalanmak hakkında güzel bilgilerden bahsetti» and contextually forced «Bugün artık bu adresten ... eminim» in a six-month city adaptation reflection.",
+          "fix": "Revised to idiomatic «ücretsiz internetten faydalanma yollarından bahsetti» and «Bugün artık bu kararımdan ve yeni düzenimden eminim»."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.pronunciationGuide",
+          "issue": "Turkish word-stress errors: pre-stressed «-yor» mis-marked as «kor-ku-YOR-dum» («kor-KU-yor-dum») and initial-stressed «ama» mis-marked as «a-MA» («A-ma»).",
+          "fix": "Corrected pronunciationGuide to «kor-KU-yor-dum» and «A-ma»."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[8,10,27,32], flashcards[7]",
+          "issue": "Missing question mark in vb_tr_a2_17_009 («Bu adresten emin misin çünkü...»), ablative error «üniversiteden tanıştığı» (needs locative «üniversitede») in vb_tr_a2_17_028, calqued Uzbek «ko‘zimni yumib ishonaman» in vb_tr_a2_17_011, and interrogative comma splice in vb_tr_a2_17_033 / fc_tr_a2_17_8.",
+          "fix": "Split vb_tr_a2_17_009 and vb_tr_a2_17_033 / fc_tr_a2_17_8 into properly punctuated sentences, fixed locative «üniversitede tanıştığı», polished vb_tr_a2_17_011 exampleUz to «hech ikkilanmay ishonaman», and synced vocab/tr_a2_c.json."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[6].tr/uz/ru, speaking.roleplayPromptTr/Uz/Ru",
+          "issue": "Two distinct questions comma-spliced («nelerden hoşlanıyor, hangi hobilerle ilgileniyor?»).",
+          "fix": "Separated both questions properly with «?» across TR, UZ, and RU."
+        },
+        {
+          "severity": "minor",
+          "field": "carousel[5].wrongUzbekTransfer",
+          "issue": "Included unglossed secondary clause «ve bugün hiç üzülmedim» that distracted from the «danışmak ≠ tanışmak» false friend highlighted in the note.",
+          "fix": "Focused wrongUzbekTransfer clearly on «Kursta yeni arkadaşlarla danıştım. (❌ Yangi do‘stlar bilan tanishdim emas, maslahatlashdim bo‘lib qoldi!)»."
+        }
+      ]
+    },
+    "lesson_tr_a2_18": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 4,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "reading.passageTr, vocabBank[6]",
+          "issue": "Non-idiomatic passenger collocation «üç numaralı banttan bagaj teslimi yaptım», awkward «Otobüsün güzergâhı kısa sürdü» (a journey lasts short, not a route), and unrealistic city-center bus featuring an intercity «muavin» serving tea and ending at an «otogar».",
+          "fix": "Revised baggage claim to «bagaj teslim alanındaki üç numaralı banttan bavulumu aldım», routed the YHT leg to Eskişehir followed by an intercity bus to Konya Otogarı with natural «güzergâhı çok güzeldi, yolculuk rahat geçti», updated vb_tr_a2_18_007, and synced vocab/tr_a2_c.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.targetPhrase, speaking.pronunciationGuide, speaking.meaningUz, speaking.meaningRu",
+          "issue": "Pragmatic mismatch asking for baggage claim («выдача багажа») alongside outbound boarding gate, plus major Turkish word-stress errors: «an-ka-RA» («AN-ka-ra»), «nu-ma-RA» («nu-MA-ra»), «ne-re-DE» («NE-re-de»), and literal «ğ» in «u-ça-ĞI» («u-ça-I»).",
+          "fix": "Changed outbound airport question to «bekleme salonu nerede?» across TR/UZ/RU and corrected all stress notations in speaking.pronunciationGuide."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[5,6].tr/uz/ru",
+          "issue": "Line 5 used «Ankara Garı'ndaki trenimiz» instead of reinforcing the lesson's ablative rule («Ankara Garı'ndan hareket edecek»), and line 6 asked awkwardly «Koltuk numaramız kaçıncı vagondaydı?».",
+          "fix": "Revised line 5 to «Trenimiz ise Ankara Garı'ndan 15.30'da hareket edecek» and line 6 to «Koltuklarımız kaçıncı vagondaydı?» with aligned UZ/RU translations."
+        },
+        {
+          "severity": "minor",
+          "field": "carousel[0].pronunciation, flashcards[2].ipa",
+          "issue": "Rendered silent «ğ» literally as «çağ-RI» instead of vowel-lengthened «çaa-RI».",
+          "fix": "Standardized both notations to «çaa-RI»."
+        }
+      ]
+    },
+    "lesson_tr_a2_19": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 3,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "carousel[4].turkishText",
+          "issue": "TDK Yazım Kılavuzu apostrophe violation on institution name: «İstanbul Üniversitesi'nden» (institution names do not take apostrophes before inflectional suffixes).",
+          "fix": "Removed the apostrophe to TDK-compliant «İstanbul Üniversitesinden»."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[2].pronunciation, speaking.pronunciationGuide",
+          "issue": "Turkish word-stress errors: Arabic loanword «man-za-RA» (initial-stressed «MAN-za-ra»), French loanword «a-töl-YE» («a-TÖL-ye»), and place name «ka-pa-dok-ya-NIN» («ka-pa-DOK-ya-nın»).",
+          "fix": "Corrected all three stress notations and added circumflex «ta-ri-HÎ» in carousel[2]."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[3].ru",
+          "issue": "Ungrammatical Russian comparative «Даже ещё впечатляюще!».",
+          "fix": "Corrected to grammatically agreeing «Даже ещё более впечатляющим!»."
+        }
+      ]
+    },
+    "lesson_tr_a2_20": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[0,3].tr",
+          "issue": "TDK orthography and punctuation errors: missing circumflex in «resmi bir rapor» («resmî»), forbidden comma before conjunction «çünkü» («uygundur, çünkü»), and single quotes instead of Turkish double quotes around the email subject.",
+          "fix": "Corrected to «resmî bir rapor», removed the comma before «çünkü», and wrapped the subject line in standard double quotes."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[0].pronunciation, speaking.pronunciationGuide, speaking.tipsUz[1], speaking.tipsRu[1], flashcards[0].ipa",
+          "issue": "Multiple Turkish word-stress errors: pre-stressed «-yor» as «bek-li-YO-rum» («bek-Lİ-yo-rum»), pre-stressed negative «-me-» as «ge-le-me-di-ĞİM» («ge-LE-me-di-im») and «gö-rüş-me-ye-Lİ» («gö-RÜŞ-me-ye-li»), «cu-mar-te-Sİ» («cu-MAR-te-si»), «mut-la-KA» («MUT-la-ka»), «ü-ze-RE» («ü-ZE-re»), and vocative «ca-NIM dos-TUM» («CA-nım DOS-tum»).",
+          "fix": "Corrected all stress markers across carousel[0], speaking.pronunciationGuide, speaking.tipsUz/Ru[1], and fc_tr_a2_20_1."
+        },
+        {
+          "severity": "moderate",
+          "field": "reading.followUpQuestions[0].options[1] (q_tr_a2_20_read2)",
+          "issue": "Uzbek mistranslation rendered Turkish «baş başa» (one-on-one / just the two of them) as «yolg‘iz» (alone).",
+          "fix": "Corrected to accurate Uzbek «yakkama-yakka qahva ichib uchrashishni»."
+        },
+        {
+          "severity": "minor",
+          "field": "writing.freePrompt.sampleResponse, vocabBank[3,4].exampleTr/Uz/Ru",
+          "issue": "Interrogative comma splices in sampleResponse («Nasılsın, umarım...») and vb_tr_a2_20_004/005 («haberleşemedik, neler yapıyorsun?», «nasılsın, yeni işine alışabildin mi?»).",
+          "fix": "Separated questions cleanly with «?»/«.» across TR/UZ/RU and synced vocab/tr_a2_c.json."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[2].exampleTr/Uz/Ru",
+          "issue": "Non-idiomatic Turkish collocation «yeni evinde seni kutlamak» for congratulating someone on a new home.",
+          "fix": "Revised to idiomatic «yeni evini kutlamak için hafta sonu ziyarete gelmek istiyorum», aligned UZ/RU, and synced vocab/tr_a2_c.json."
+        }
+      ]
+    },
+    "lesson_tr_a2_21": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 4,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "dialogueLines[0,8,9].tr/uz/ru",
+          "issue": "Chronological contradiction across lines 7–9: while the waiter had just promised to re-cook the meal and serve coffee after dinner, Emel immediately jumped to «yemekten sonra adisyona bakınca» and Ahmet bade farewell with «tekrar bekleriz!»; line 0 also used stiff «salatamız hâlâ eksik görünüyor».",
+          "fix": "Smoothed line 0 to «salatamız eksik kalmış, hâlâ gelmedi», anchored line 8 to the running table slip («masadaki adisyona az önce göz attım»), and updated line 9 to «yemeklerinizi hemen yeniliyorum; afiyet olsun!» with aligned UZ/RU translations."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[2,3].pronunciation, speaking.pronunciationGuide, flashcards[5].ipa",
+          "issue": "Turkish word-stress errors: negative aorist «ol-MAZ-sa» (pre-stressing: «OL-maz-sa») and initial-stressed «bi-RAZ» («Bİ-raz»), plus literal «ğ» in «çiğ» («çi:») and «yağ-LI» («yaa-LI»).",
+          "fix": "Corrected stress and silent-ğ notations across carousel[2,3], speaking.pronunciationGuide, and fc_tr_a2_21_6."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[1].ru, writing.freePrompt.explanationRu",
+          "issue": "Colloquial Russian waiter apology «Очень извиняюсь» and approximate Russian word count «более 85 слов» vs exact 87 words in Uzbek.",
+          "fix": "Updated dialogueLines[1].ru to polite literary «Приношу свои извинения» and aligned explanationRu to exact «из 87 слов»."
+        },
+        {
+          "severity": "minor",
+          "field": "speaking.targetPhrase, uzbekTrap.question.options[0], reinforcement.options[0], vocabBank[8,9,11,12,14..19,23,24,29], flashcards[4,6]",
+          "issue": "Declarative observations comma-spliced into follow-up polite interrogative requests («...soğumuş, rica etsem ısıtabilir misiniz?», «...çatlak görünüyor, değiştirebilir miyiz?», etc.), plus pleonastic Russian «немного слишком кислой» in vb_tr_a2_21_013.",
+          "fix": "Separated declarative statements from follow-up questions with «.» per TDK Yazım Kılavuzu across TR/UZ/RU, smoothed vb_tr_a2_21_013 exampleRu to «слегка кисловатой», and synced vocab/tr_a2_c.json."
+        }
+      ]
+    },
+    "lesson_tr_a2_22": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 3,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[0,9].tr/uz/ru, writing.freePrompt.sampleResponse, writing.freePrompt.explanation/explanationRu",
+          "issue": "Register mismatch in Uzbek line 0 («Xush kelibsiz» formal vs informal «sen» throughout; TR «gezisi» → «gezin»), unidiomatic past-tense «mutlaka seyahat sigortası yaptırdım» in line 9 and sampleResponse, calqued «birkaç güzel hatıra aldım», and awkward «konaklama ayırttım».",
+          "fix": "Standardized informal «Xush kelibsan» / «gezin» in line 0, replaced past-tense «mutlaka» with «seyahat sigortası da yaptırdım», changed «hatıra aldım» to «hediyelik eşya aldım» and «konaklama ayırttım» to «konaklama rezervasyonu yaptım», and updated sampleResponse word count to 83 in UZ/RU explanations."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.targetPhrase, speaking.meaningUz/Ru, masteryQuestions[0].options[0..3]",
+          "issue": "Non-idiomatic collocation «iskeleye giden yönü tarif edebilir misiniz?» (Turkish uses «yolu tarif etmek») and interrogative comma splices («dâhil mi, bir de ...?») in speaking.targetPhrase and all four options of q_tr_a2_22_m1.",
+          "fix": "Changed «yönü» to idiomatic «yolu» in speaking.targetPhrase/meaningUz/Ru and split all spliced questions properly with «.»/«?» across speaking and q_tr_a2_22_m1."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[0,1,2].pronunciation, speaking.pronunciationGuide, flashcards[2,3].ipa",
+          "issue": "Multiple Turkish word-stress errors: loanwords «ro-TA» («RO-ta»), «büt-ÇE» («BÜT-çe»), «si-gor-TA» («si-GOR-ta»), long-first-vowel Arabic participles «da-HİL» («DA:-hil»), «ha-RİÇ» («HA:-riç»), «a-CİL» («A:-cil»), adverbs «ön-CE» («ÖN-ce»), «son-RA» («SON-ra»), «rağ-MEN» («RAA-men»), clitic «i-ÇİN» («İ-çin»), and pre-stressed «-yor» as «is-ti-YO-rum» («is-Tİ-yo-rum»).",
+          "fix": "Corrected every stress notation across carousel[0,1,2], speaking.pronunciationGuide, and flashcards[2,3]."
+        }
+      ]
+    }
+  }
+}

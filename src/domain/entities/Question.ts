@@ -57,6 +57,7 @@ export interface Question {
   questionType?: QuestionType;
   evaluationMode?: QuestionEvaluationMode;
   options: string[];
+  optionsRu?: string[];
   correctIndex?: number;
   acceptedAnswers?: string[];
   blankTemplate?: string;
@@ -139,7 +140,10 @@ export function evaluateWordMatch(
     const chosen = submittedPairs[pair.id];
     if (typeof chosen !== 'string') return false;
     const trimmed = chosen.trim();
-    return trimmed === pair.id || normalizeFreeTextAnswer(trimmed, language) === normalizeFreeTextAnswer(pair.right, language);
+    if (!trimmed) return false;
+    const normalizedChosen = normalizeFreeTextAnswer(trimmed, language);
+    const normalizedRight = normalizeFreeTextAnswer(pair.right, language);
+    return normalizedRight.length > 0 && normalizedChosen === normalizedRight;
   });
 }
 

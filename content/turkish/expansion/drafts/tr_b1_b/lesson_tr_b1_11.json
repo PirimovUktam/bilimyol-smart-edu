@@ -1,0 +1,1098 @@
+{
+  "id": "lesson_tr_b1_11",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "11-qism · Ishxona yig‘ilishida o‘zlik (-n/-ıl) va birgalik (-ş) nisbatlari",
+  "title": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+  "titleRu": "Возвратный (dönüşlü: -n/-ıl) и взаимный (işteş: -ş) залоги глагола",
+  "summary": "O‘zlik nisbati (dönüşlü çatı: -n/-ın/-ıl) va uning majhul nisbatdan (edilgen) aniq farqi, birgalik nisbati (işteş çatı: -ş/-ış/-laş) bilan o‘zaro va jamoaviy harakatlarni ifodalash, fe’l boshqaruvi (-dan korunmak, -dan kaçınmak, -la yetinmek, -la uzlaşmak) hamda ishxona jamoaviy muloqoti.",
+  "summaryRu": "Возвратный залог (dönüşlü çatı: -n/-ın/-ıl) и его отличие от страдательного (edilgen), взаимный и совместный залог (işteş çatı: -ş/-ış/-laş), падежное управление глаголов (-dan korunmak, -dan kaçınmak, -la yetinmek, -la uzlaşmak) и коммуникация в рабочем коллективе.",
+  "canDoUz": "Kundalik hayot va ishxona yig‘ilishlarida harakat egasining o‘ziga qaytishini (-n/-ıl o‘zlik nisbati) hamda ikki yoki undan ortiq kishining o‘zaro va birgalikdagi harakatlarini (-ş/-laş birgalik nisbati) to‘g‘ri kelishik boshqaruvi bilan ravon ifodalay olaman.",
+  "canDoRu": "Могу свободно и грамматически точно использовать возвратный залог (-n/-ıl) для действий, направленных на самого субъекта, и взаимный залог (-ş/-laş) для взаимных и совместных действий в повседневной и деловой речи.",
+  "sceneVisualId": "scene_workplace_meeting",
+  "sceneVisualAltUz": "Zamonaviy ofis yig‘ilish xonasida hamkasblarning qo‘l berib ko‘rishib, loyiha vazifalarini o‘zaro taqsimlayotgan holati.",
+  "sceneVisualAltRu": "Коллеги в современном переговорном зале офиса приветствуют друг друга рукопожатием и распределяют задачи проекта.",
+  "hookUz": "«Kiyimlar yuvildi» (majhul) va «Sportchi issiq suvda yuvindi» (o‘zlik) — ikkalasi ham turkchada «yıkandı» bo‘ladi! Yoki ofisda «salomlashdik, qo‘l berib ko‘rishdik, vazifalarni bo‘lishdik, murosa qildik» kabi jonli o‘zaro harakatlarni qanday yasaymiz? Ishxona yig‘ilishidagi haqiqiy vaziyat orqali o‘zlik va birgalik nisbatlarining barcha sirlarini ochamiz!",
+  "hookRu": "В турецком «yıkandı» может означать и «бельё постиралось» (страдательный залог), и «спортсмен помылся» (возвратный залог)! А как передать взаимные действия в офисе — «поздоровались, пожали руки, разделили задачи, договорились»? Разберём возвратный и взаимный залоги на живом примере рабочего совещания!",
+  "dialogueAudioId": "audio_tr_b1_11",
+  "dialogueLines": [
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın ekip! Hafta sonundan sonra herkesin bu kadar dinç görünmesi harika. Barış, geçmiş olsun, kısa bir soğuk algınlığından sonra tamamen toparlandın mı?",
+      "uz": "Xayrli tong, jamoa! Dam olish kunlaridan keyin hamma shunchalik tetik ko‘rinishi ajoyib. Barish, o‘tib ketgani rost bo‘lsin, qisqa shamollashdan keyin butunlay o‘zingni tiklab oldingmi?",
+      "ru": "Доброе утро, команда! Замечательно видеть всех такими бодрыми после выходных. Барыш, с выздоровлением — ты полностью оправился после небольшой простуды?"
+    },
+    {
+      "speaker": "Barış",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok teşekkürler Selin! İki gün evde kanepeye uzanıp dinlendim, dengeli beslendim ve soğuktan korundum; şimdi kendimi çok iyi hissediyorum.",
+      "uz": "Katta rahmat, Selin! Ikki kun uyda divanga cho‘zilib dam oldim, muvozanatli ovqatlandim va sovuqdan saqlandim; hozir o‘zimni juda yaxshi his qilyapman.",
+      "ru": "Большое спасибо, Селин! Два дня я отдыхал дома на диване, сбалансированно питался и берёгся от холода; сейчас чувствую себя отлично."
+    },
+    {
+      "speaker": "Merve",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Hoş geldin Barış! Ben ekibe geçen hafta katıldım ama ilk günden beri kimseyle konuşmaktan çekinmedim; sabah kapıda herkesle güler yüzle selamlaşıp tokalaştık, hemen kaynaştık.",
+      "uz": "Xush kelibsan, Barish! Men jamoaga o‘tgan hafta qo‘shildim, lekin birinchi kundanoq hech kim bilan gaplashishdan tortinmadim; ertalab eshikda hamma bilan ochiq chehra bilan salomlashib qo‘l berib ko‘rishdik, tezda kirishib ketdik.",
+      "ru": "С возвращением, Барыш! Я присоединилась к команде на прошлой неделе, но с первого дня не стеснялась общаться; утром у входа мы со всеми приветливо поздоровались, пожали руки и сразу сдружились."
+    },
+    {
+      "speaker": "Barış",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Ne güzel duymak! Geçen ay başka bir departmanla teslim tarihi konusunda biraz tartışmıştık ama dürüstçe konuşup kısa sürede barıştık ve ortak bir takvim üzerinde uzlaştık.",
+      "uz": "Buni eshitish qanday yoqimli! O‘tgan oy boshqa bo‘lim bilan topshirish muddati borasida biroz bahslashgan edik, lekin ochiq gaplashib qisqa vaqtda yarashib oldik va umumiy jadval ustida kelishuvga erishdik.",
+      "ru": "Как приятно это слышать! В прошлом месяце мы немного поспорили с другим отделом из-за сроков сдачи, но откровенно поговорили, быстро помирились и пришли к согласию по общему графику."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Evet, sorun çıktığında kendi kendine söylenip yakınmak yerine açıkça yardımlaşmak her zaman çözüm getiriyor. Şimdi yeni sprintin görevlerini adil bir biçimde bölüşelim.",
+      "uz": "Ha, muammo chiqqanda o‘zicha ming‘irlab nolish o‘rniga ochiqchasiga bir-biriga ko‘maklashish har doim yechim olib keladi. Endi yangi sprint vazifalarini adolatli tarzda bo‘lishib olaylik.",
+      "ru": "Да, когда возникает проблема, вместо того чтобы ворчать и жаловаться, открытая взаимопомощь всегда приносит решение. Теперь давайте справедливо разделим задачи нового спринта."
+    },
+    {
+      "speaker": "Merve",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Tasarım testlerini Barış ile birlikte yürütürsek zamandan kazanırız. Gereksiz ayrıntılarla oyalanmaktan kaçınırsak sunumu perşembe öğleden önce bitirebiliriz.",
+      "uz": "Dizayn sinovlarini Barish bilan birga olib borsak, vaqtdan yutamiz. Keraksiz mayda-chuydalar bilan chalg‘ishdan tiyilsak, taqdimotni payshanba tushdan oldin tugata olamiz.",
+      "ru": "Если мы проведём тесты дизайна вместе с Барышем, то сэкономим время. Если избежим задержек на лишние мелочи, сможем закончить презентацию в четверг до обеда."
+    },
+    {
+      "speaker": "Barış",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika fikir! Sadece temel testlerle yetinmeyelim, gerçek kullanıcı geri bildirimlerini de inceleyelim. Akşamları da proje grubundan kısaca mesajlaşırız.",
+      "uz": "Ajoyib fikr! Faqat asosiy sinovlar bilan kifoyalanmaylik, haqiqiy foydalanuvchilar fikr-mulohazalarini ham ko‘rib chiqaylik. Kechqurunlari ham loyiha guruhida qisqacha xabarlashib turamiz.",
+      "ru": "Отличная идея! Давайте не ограничиваться базовыми тестами, а изучим и реальные отзывы пользователей. Вечерами будем коротко переписываться в проектной группе."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok dengeli bir yaklaşım! Üstelik Barış bu kadar iyi sonuçlar üretmesine rağmen hiçbir zaman kendi başarısıyla övünmez, hep ekibi öne çıkarır.",
+      "uz": "Juda muvozanatli yondashuv! Ustiga-ustak, Barish shunchalik yaxshi natijalar ko‘rsatishiga qaramay hech qachon o‘z muvaffaqiyati bilan maqtanmaydi, doim jamoani oldinga chiqaradi.",
+      "ru": "Очень взвешенный подход! К тому же Барыш, несмотря на такие высокие результаты, никогда не хвастается собственными успехами и всегда выдвигает на первый план команду."
+    },
+    {
+      "speaker": "Merve",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Gerçekten öyle! Öğle arasında kahve içerken biraz şakalaşıp dertleşmek de bütün haftanın stresini azaltıyor.",
+      "uz": "Rostdan ham shunday! Tushlik tanaffusida qahva ichib biroz hazillashib dardlashish ham butun haftaning stressini kamaytiradi.",
+      "ru": "Это точно! Да и пошутить, поговорить по душам за кофе в обеденный перерыв снимает стресс всей недели."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "O hâlde öğleden sonra tekrar bir araya gelene kadar herkese kolay gelsin! A, şu dosya yere düştü; çıkmadan önce eğilip alayım da masaya koyayım.",
+      "uz": "Unday bo‘lsa, tushdan keyin yana uchrashgunimizcha hammaga omad! Voy, mana bu papka yerga tushib ketdi; chiqishdan oldin egilib olay-da stolga qo‘yay.",
+      "ru": "Тогда желаю всем продуктивной работы до нашей дневной встречи! Перед выходом подниму вот эту папку — она упала на пол, наклонюсь и положу на стол."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_11_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Ishxona yig‘ilishidagi suhbatga ko‘ra Barish o‘tgan oy boshqa bo‘lim bilan yuzaga kelgan kelishmovchilikni qanday hal qilgan?",
+    "textRu": "Как, согласно диалогу на рабочем совещании, Барыш и команда уладили разногласие с другим отделом в прошлом месяце?",
+    "options": [
+      "Ular boshqa bo‘limdan shikoyat qilib, loyihani butunlay to‘xtatgan",
+      "Ular ochiq gaplashib qisqa vaqtda yarashib olgan («barıştık») va umumiy jadval ustida kelishuvga erishgan («uzlaştık»)",
+      "Ular taqdimotni bekor qilib, faqat asosiy sinovlar bilan kifoyalangan",
+      "Ular boshqa bo‘lim xodimlari bilan xabarlashishni to‘xtatgan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Barish «dürüstçe konuşup kısa sürede barıştık ve ortak bir takvim üzerinde uzlaştık» deb aytadi.",
+    "explanationRu": "Барыш рассказывает, что они откровенно поговорили, быстро помирились («barıştık») и пришли к согласию по общему графику («uzlaştık»).",
+    "explanations": [
+      "Aksincha, Selin nolish o‘rniga ochiq hamkorlik qilishni maqtaydi.",
+      "To‘g‘ri! Ochiq suhbat orqali yarashib («barıştık») va umumiy jadvalda kelishuvga erishgan («uzlaştık»).",
+      "Barish faqat asosiy sinovlar bilan kifoyalanmaslikni («yetinmeyelim») taklif qildi.",
+      "Ular loyiha guruhida kechqurunlari xabarlashib turishga («mesajlaşırız») kelishib oldilar."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "2 muhim nisbat · Çatı",
+      "badgeRu": "2 важных залога · Çatı",
+      "title": "O‘zlik (Dönüşlü) va Birgalik (İşteş) nisbatlari qanday ishlaydi?",
+      "titleRu": "Как работают возвратный (Dönüşlü) и взаимный (İşteş) залоги?",
+      "turkishText": "Dönüşlü (-n / -ıl): yıkandı · tarandı · korundu  |  İşteş (-ş / -laş): selamlaştılar · bölüştük · uzlaştılar",
+      "pronunciation": "[-n / -ın / -ıl = o‘ziga qaytuvchi · -ş / -ış / -laş = o‘zaro / birgalikda]",
+      "uzExplanation": "O‘zlik nisbatida ega harakatni o‘zi bajaradi va natijasini ham o‘zida his qiladi («Çocuk yıkandı, tarandı, süslendi»). Birgalik nisbatida esa kamida ikki tomon harakatni bir-biriga nisbatan («tokalaşmak, barışmak, mesajlaşmak») yoki birgalikda («gülüşmek, yarışmak, kaynaşmak») bajaradi.",
+      "ruExplanation": "В возвратном залоге субъект сам совершает действие и сам испытывает его результат («yıkandı, tarandı»). Во взаимном залоге действие совершается взаимно («tokalaşmak, barışmak») или совместно («gülüşmek, kaynaşmak»)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Dönüşlü (-n / -ıl) vs Edilgen",
+      "badgeRu": "Возвратный vs Страдательный",
+      "title": "Bir xil qo‘shimcha — ikki xil ma’no: O‘zlikni Majhuldan ajrating!",
+      "titleRu": "Один аффикс — два смысла: отличаем Dönüşlü от Edilgen!",
+      "turkishText": "Sporcu sıcak suyla yıkandı. (Dönüşlü)  |  Çamaşırlar makinede yıkandı. (Edilgen)",
+      "pronunciation": "Haqiqiy faol ega bormi? Ha → Dönüşlü  ·  Bajaruvchi noma’lum → Edilgen",
+      "uzExplanation": "«-n / -ın / -ıl» qo‘shimchasi ham o‘zlik, ham majhul nisbatda uchraydi. Farqlashning oltin qoidasi: agar ega harakatni O‘ZI ixtiyoriy bajarsa — O‘ZLIK («Kedi koltuğun altına gizlendi», «Genç adam pencereye yaslandı»); agar harakatni boshqa birov bajargan bo‘lsa — MAJHUL («Belgeler dolapta gizlendi»).",
+      "ruExplanation": "Аффиксы «-n/-ın/-ıl» совпадают у возвратного и страдательного залогов. Главное отличие: если подлежащее само активно выполняет действие — это dönüşlü («Kedi gizlendi»); если действие совершено кем-то со стороны — это edilgen («Belgeler gizlendi»)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "İşteş (-ş / -ış / -laş)",
+      "badgeRu": "Взаимный залог (-ş / -ış / -laş)",
+      "title": "Fe’ldan «-ş/-ış», otdan esa «-laş/-leş» bilan birgalik yasash",
+      "titleRu": "Образование взаимных глаголов через «-ş/-ış» и «-laş/-leş»",
+      "turkishText": "bak → bakışmak · gül → gülüşmek · böl → bölüşmek  |  selam → selamlaşmak · mesaj → mesajlaşmak · dert → dertleşmek",
+      "pronunciation": "[ba-kış-MAK · bö-lüş-MEK · se-lam-laş-MAK · me-saj-laş-MAK · uz-laş-MAK]",
+      "uzExplanation": "Fe’l o‘zaklariga «-(ı/i/u/ü)ş» qo‘shilib o‘zaro yoki birgalik harakati yasaladi («bakışmak, gülüşmek, bölüşmek»). Ot o‘zaklaridan esa «-laş / -leş» qo‘shimchasi bilan juda unumli birgalik fe’llari hosil bo‘ladi: «selamlaşmak, vedalaşmak, kucaklaşmak, tokalaşmak, şakalaşmak, dertleşmek, yardımlaşmak, mesajlaşmak»!",
+      "ruExplanation": "От глаголов взаимные формы образуются аффиксом «-(ı/i/u/ü)ş» («bakışmak, bölüşmek»), а от существительных — очень продуктивным аффиксом «-laş/-leş» («selamlaşmak, vedalaşmak, yardımlaşmak, mesajlaşmak»)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Kelishik boshqaruvi · Muhim jadval",
+      "badgeRu": "Падежное управление глаголов",
+      "title": "O‘zlik va birgalik fe’llari qaysi kelishikni talab qiladi?",
+      "titleRu": "С какими падежами употребляются глаголы урока?",
+      "turkishText": "-dan korunmak / kaçınmak / çekinmek / yakınmak  |  -la yetinmek / övünmek / uzlaşmak / barışmak  |  -a yaslanmak / sığınmak",
+      "pronunciation": "[-DAN ko-run-MAK · -DAN ka-çın-MAK · -LA ye-tin-MEK · -LA uz-laş-MAK · -A sı-ın-MAK]",
+      "uzExplanation": "1) Chiqish kelishigi (-dan/-den): «soğuktan korunmak, aşırı şekerden kaçınmak, konuşmaktan çekinmek, gürültüden yakınmak». 2) Vosita (-la/-le / ile): «ders kitabıyla yetinmek, başarısıyla övünmek, komşusuyla barışmak». 3) Jo‘nalish (-a/-e): «pencereye yaslanmak, kitapçıya sığınmak, kanepeye uzanmak».",
+      "ruExplanation": "1) Исходный (-dan): «soğuktan korunmak, şekerden kaçınmak, konuşmaktan çekinmek, durumdan yakınmak». 2) Инструментальный (-la): «kitapla yetinmek, başarıyla övünmek, arkadaşıyla barışmak». 3) Дательный (-a): «pencereye yaslanmak, kitapçıya sığınmak»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · O‘zlik tuzog‘i!",
+      "badgeRu": "Узбекский ↔ Турецкий · Ловушка возвратности",
+      "title": "«saklanmak» ≠ «saqlanmoq (himoyalanmoq)»! To‘g‘risi: «korunmak»",
+      "titleRu": "«saklanmak» — прятаться, а «беречься/защищаться» — «korunmak»!",
+      "turkishText": "Soğuktan korunmak  |  Ağacın arkasına saklanmak  |  Zararlı gıdalardan kaçınmak",
+      "pronunciation": "[ko-run-MAK = saqlanmoq/himoyalanmoq · sak-lan-MAK = yashirinmoq/berkinmoq]",
+      "uzExplanation": "O‘zbek tilida «kasallikdan saqlanmoq / sovuqdan saqlanmoq» deymiz. Shu sababli o‘zbek o‘quvchilar turkchada «*soğuktan saklanmak» deb qo‘yishadi — turk qulog‘iga bu «sovuqdan berkinib yashirinmoq» bo‘lib kulgili eshitiladi! Himoyalanish uchun «korunmak», biror narsadan tiyilish uchun esa «kaçınmak» ishlating.",
+      "ruExplanation": "Из-за узбекского «saqlanmoq» учащиеся ошибочно переводят «беречься от холода» как «*soğuktan saklanmak». В турецком «saklanmak» — это «прятаться», а «защищаться/беречься» — «korunmak»!",
+      "wrongUzbekTransfer": "Kışın gripten saklanmak için düzenli besleniyoruz. (❌)",
+      "naturalTurkish": "Kışın gripten korunmak için düzenli besleniyoruz."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Ofis suhbati!",
+      "badgeRu": "Ложный друг · Жаловаться, а не приближаться!",
+      "title": "yakınmak ≠ «yaqinlashmoq»! (yakınmak = nolimoq, shikoyat qilmoq)",
+      "titleRu": "yakınmak — жаловаться/сетовать, а НЕ «приближаться»!",
+      "turkishText": "gürültüden yakınmak  |  hedefe yaklaşmak  |  arkadaşıyla barışmak",
+      "pronunciation": "[ya-kın-MAK = shikoyat qilmoq · yak-laş-MAK = yaqinlashmoq · ba-rış-MAK = yarashmoq]",
+      "uzExplanation": "«yakın» (yaqin) so‘ziga o‘xshagani uchun «yakınmak» ni ko‘pchilik «yaqinlashmoq» deb o‘ylaydi! Aslida «yakınmak» (-dan bilan) — «shikoyat qilmoq, nolimoq» («otopark yetersizliğinden yakınıyor»). «Yaqinlashmoq» esa «yaklaşmak» dir. Xuddi shunday, «barışmak» o‘zbekcha «borishmoq» (bordi-keldi) emas, «yarashmoq» demakdir!",
+      "ruExplanation": "Несмотря на сходство с «yakın» (близкий), глагол «yakınmak» означает «жаловаться, сетовать» («gürültüden yakınıyor»). «Приближаться» — это «yaklaşmak». А «barışmak» — это «мириться», а не узбекское «borishmoq»!",
+      "wrongUzbekTransfer": "Yeni komşularımızla hemen yakındık ve birbirimize barıştık. (❌)",
+      "naturalTurkish": "Yeni komşularımızla hemen kaynaştık; kimse gürültüden yakınmıyor."
+    }
+  ],
+  "grammarLab": {
+    "title": "Birgalik fe’li va undosh uyg‘unligi: selam → selamlaş → selamlaştı → selamlaştık",
+    "titleRu": "Взаимный залог и ассимиляция: selam → selamlaş → selamlaştı → selamlaştık",
+    "root": "selam",
+    "rootMeaningUz": "salom",
+    "rootMeaningRu": "привет, приветствие",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-laş",
+        "surfaceForm": "selamlaş",
+        "triggerVowel": "a (kalın)",
+        "ruleNoteUz": "Otdan o‘zaro harakat (birgalik nisbati) yasovchi «-laş» qalin «a» ga mos holda qo‘shiladi.",
+        "ruleNoteRu": "Аффикс «-laş» образует взаимный глагол от существительного с твёрдой гласной «a».",
+        "meaningUz": "salomlash-",
+        "meaningRu": "здороваться друг с другом"
+      },
+      {
+        "suffix": "-tı",
+        "surfaceForm": "selamlaştı",
+        "triggerVowel": "a (kalın) + ş (sert ünsüz)",
+        "ruleNoteUz": "«ş» jarangsiz (sert) undosh bo‘lgani uchun o‘tgan zamon «-dı» emas, «-tı» ga aylanadi (ünsüz benzeşmesi).",
+        "ruleNoteRu": "После глухой «ş» аффикс прошедшего времени оглушается: «-dı» → «-tı».",
+        "meaningUz": "salomlashdi",
+        "meaningRu": "поздоровался / поздоровались"
+      },
+      {
+        "suffix": "-k",
+        "surfaceForm": "selamlaştık",
+        "triggerVowel": "1. çoğul kişi (biz)",
+        "ruleNoteUz": "Shohidlik o‘tgan zamonning 1-shaxs ko‘plik («biz») qo‘shimchasi «-k» ulanadi.",
+        "ruleNoteRu": "К форме прошедшего времени присоединяется личный показатель 1-го лица мн. ч. «-k».",
+        "meaningUz": "salomlashdik",
+        "meaningRu": "мы поздоровались"
+      }
+    ],
+    "challengePromptUz": "«Ikki tomon uzoq muzokaralardan so‘ng umumiy yechim ustida kelishuvga erishdi» gapida «uzlaşmak» fe’lining o‘tgan zamon ko‘plik shakli qaysi?",
+    "challengePromptRu": "Какая форма прошедшего времени от «uzlaşmak» верна во фразе «После долгих переговоров обе стороны пришли к согласию по общему решению»?",
+    "challengeStem": "Uzun görüşmelerin ardından iki taraf nihayet ortak bir çözüm üzerinde ___. (uzlaş- + -dı + onlar)",
+    "challengeOptions": [
+      "uzlaşdılar",
+      "uzlaştılar",
+      "uzlaştiler",
+      "uzlaşdiler"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«uzlaş-» jarangsiz «ş» undoshi va qalin «a» unlisi bilan tugaydi → «-dı» jarangsizlashib «-tı» bo‘ladi, ko‘plik ham qalin «-lar»: «uzlaştılar».",
+    "explanationRu": "Основа «uzlaş-» оканчивается на глухую «ş» и твёрдую «a» → «-tı» + «-lar» = «uzlaştılar»."
+  },
+  "speaking": {
+    "scenario": "Ishxona yig‘ilishida jamoaning o‘zaro hamkorligi va vazifa taqsimoti haqida gapirish",
+    "scenarioRu": "Обсуждение командного взаимодействия и распределения задач на рабочем совещании",
+    "targetPhrase": "Toplantıya başlamadan önce hepimiz samimi bir şekilde selamlaştık, görevleri adilce bölüştük ve ortak bir plan üzerinde uzlaştık.",
+    "pronunciationGuide": "[top-lan-tı-YA baş-LA-ma-dan ÖN-ce HE-pi-miz sa-mi-Mİ bir şe-kil-DE se-lam-laş-TIK · gö-rev-le-Rİ a-DİL-ce bö-lüş-TÜK ve or-TAK bir plan ü-ze-rin-DE uz-laş-TIK]",
+    "meaningUz": "Yig‘ilishni boshlashdan oldin barchamiz samimiy tarzda salomlashdik, vazifalarni adolatli bo‘lishib oldik va umumiy reja ustida kelishuvga erishdik.",
+    "meaningRu": "Перед началом собрания мы все тепло поздоровались, справедливо разделили обязанности и пришли к согласию по общему плану.",
+    "roleplayPromptTr": "Yeni ekibinize kısa sürede nasıl alıştınız? Yoğun dönemlerde aranızdaki iletişimi nasıl dengede tutuyorsunuz?",
+    "roleplayPromptUz": "Yangi jamoangizga qisqa vaqtda qanday ko‘nikdingiz? Tig‘iz davrlarda o‘zaro muloqotingizni qanday muvozanatda ushlab turasiz?",
+    "roleplayPromptRu": "Как вы так быстро освоились в новой команде? Как вам удаётся сохранять баланс в общении в напряжённые периоды?",
+    "modelReplies": [
+      "İlk günden beri kimseyle konuşmaktan çekinmedim; kahve molalarında şakalaşıp dertleştik ve kısa sürede kaynaştık.",
+      "Yoğun haftalarda şikâyet edip yakınmak yerine görevleri bölüşerek yardımlaşıyoruz, küçük anlaşmazlıklarda ise hemen konuşup uzlaşıyoruz."
+    ],
+    "tipsUz": [
+      "«selamlaştık, bölüştük, uzlaştık» kabi «-ş» dan keyingi «-tı/-ti/-tu/-tü» jarangsiz tovushini aniq «t» bilan talaffuz qiling («d» emas!).",
+      "«korunmak, kaçınmak, yakınmak» fe’llarini har doim «-dan/-den» chiqish kelishigi bilan juft holda mashq qiling."
+    ],
+    "tipsRu": [
+      "После глухого «ş» чётко произносите глухой «t» в прошедшем времени: selamlaştık, bölüştük, uzlaştık.",
+      "Отрабатывайте глаголы «korunmak, kaçınmak, yakınmak» сразу в связке с исходным падежом (-dan/-den)."
+    ]
+  },
+  "reading": {
+    "title": "Ish madaniyati maqolasi: «Yangi jamoada kirishib ketish va hamkorlik san’ati»",
+    "titleRu": "Статья о корпоративной культуре: «Искусство сближения и сотрудничества в новой команде»",
+    "passageTr": "Yeni bir iş yerinde çalışmaya başladığımız ilk günlerde kendimizi biraz gergin hissetmemiz ve iş arkadaşlarımızla konuşmaktan çekinmemiz oldukça doğaldır. Ancak sağlıklı bir çalışma ortamı kurmanın yolu, masamızın arkasına gizlenip sessizce beklemekten değil, ekiple bilinçli biçimde kaynaşmaktan geçer. Sabah ofise girer girmez güler yüzle selamlaşmak, yeni tanıştığımız meslektaşlarla güvenle tokalaşmak ve molalarda kısaca şakalaşmak aradaki buzları hızla eritir. Deneyimli yöneticiler, yüksek verimli ekiplerin sırrının yalnızca bireysel başarıyla övünmek olmadığını vurgular. Gerçek anlamda güçlü bir ekipte çalışanlar, zorlu proje dönemlerinde kendi kendine söylenmek ya da sürekli iş yükünden yakınmak yerine sorumlulukları adil biçimde bölüşür ve ihtiyaç duyulduğunda tereddüt etmeden yardımlaşır. Elbette her yoğun iş ortamında farklı fikirler çarpışabilir ve bazen gergin bakışmalar yaşanabilir. Önemli olan, kırgınlıkları büyütmekten kaçınmak, aynı masada açıkça dertleşip dinlemek ve sonunda ortak bir çözümde uzlaşmaktır. Küçük yanlış anlaşılmaların ardından samimiyetle barışabilen ekipler, sektörde çok daha güçlü biçimde yarışır ve hedeflerine birlikte ulaşır. Bunun yanında çalışanların kendi sağlığını ihmal etmemesi de büyük önem taşır. Yoğun bir sprint haftasından sonra evde biraz kanepeye uzanıp dinlenmek, dengeli beslenmek ve kronik stresten korunmak, kişinin pazartesi gününe hızla toparlanarak başlamasını sağlar. Ani hava değişimlerinde ofise gelmeden önce sıcak giyinmek, molalarda pencerenin kenarına yaslanıp birkaç dakika nefes almak ve gereksiz işlerle oyalanmaktan uzak durmak da zihni tazeler. Sadece günlük görevleri bitirmekle yetinmeyip hem kendisine özen gösteren hem de ekip arkadaşlarıyla düzenli mesajlaşıp vedalaşmayı unutmayan profesyoneller, iş hayatında uzun vadeli mutluluk yakalar.",
+    "question": {
+      "id": "q_tr_b1_11_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Maqola muallifiga ko‘ra yangi ish joyida sog‘lom muhit yaratishning eng to‘g‘ri yo‘li qaysi?",
+      "textRu": "В чём, по мнению автора статьи, заключается правильный путь к созданию здоровой атмосферы на новом рабочем месте?",
+      "options": [
+        "Stol ortida yashirinib, boshqalar o‘zi gap ochishini jim kutish",
+        "Jamoa bilan ongli ravishda kirishib ketish: ochiq chehra bilan salomlashish, qo‘l berib ko‘rishish va tanaffuslarda samimiy hazillashish",
+        "Birinchi kundanoq boshqa bo‘limlar bilan qattiq raqobatlashish va o‘z yutuqlari bilan maqtanish",
+        "Barcha vazifalarni yolg‘iz o‘zi bajarib, hech kim bilan xabarlashmaslik"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «masamızın arkasına gizlenip sessizce beklemekten değil, ekiple bilinçli biçimde kaynaşmaktan geçer» va «selamlaşmak, tokalaşmak, şakalaşmak» ta’kidlangan.",
+      "explanationRu": "Автор подчёркивает, что нужно не прятаться за столом, а осознанно сближаться с коллективом: здороваться, пожимать руки и дружелюбно общаться на перерывах.",
+      "explanations": [
+        "Muallif aynan stol ortiga berkinib jim kutishni («gizlenip sessizce beklemekten değil») noto‘g‘ri deb rad etadi.",
+        "To‘g‘ri! Jamoa bilan faol «kaynaşmak», «selamlaşmak», «tokalaşmak» va «şakalaşmak» muzlarni tez eritadi.",
+        "Matnda yakka muvaffaqiyat bilan maqtanmaslik («övünmek olmadığını») uqtirilgan.",
+        "Aksincha, vazifalarni bo‘lishish («bölüşmek») va hamkasblar bilan xabarlashish muhimligi aytilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_11_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Kuchli jamoalar og‘ir loyiha davrida va fikrlar to‘qnashganda qanday yo‘l tutadi?",
+        "textRu": "Как поступают сильные команды в трудные проектные периоды и при столкновении мнений?",
+        "options": [
+          "Yuklamadan tinimsiz nolishadi va har kim o‘z muammosini yashiradi",
+          "Xafagarchilikni kattalashtirib, loyihani boshqa jamoaga topshirishadi",
+          "Vazifalarni adolatli bo‘lishib bir-biriga ko‘maklashadi, xafagarchilikdan tiyilib ochiq suhbat orqali kelishuvga erishadi",
+          "Faqat rahbarning buyrug‘ini kutib, o‘zaro munozaradan butunlay voz kechishadi"
+        ],
+        "correctIndex": 2,
+        "explanation": "Matnda «sorumlulukları adil biçimde bölüşür ve ... yardımlaşır», «kırgınlıkları büyütmekten kaçınmak, ... ortak bir çözümde uzlaşmaktır» deyilgan.",
+        "explanationRu": "Сильные команды справедливо делят ответственность, помогают друг другу, избегают раздувания обид и приходят к общему решению.",
+        "explanations": [
+          "Matnda nolish («yakınmak») va o‘zicha ming‘irlash («söylenmek») o‘rniga hamkorlik qilish tavsiya etiladi.",
+          "Xafagarchilikni kattalashtirishdan tiyilish («kırgınlıkları büyütmekten kaçınmak») zarurligi aytilgan.",
+          "To‘g‘ri! «bölüşür», «yardımlaşır», «kaçınmak» va «uzlaşmak» aynan shu strategiyani ifodalaydi.",
+          "Matnda xodimlarning faol dardlashishi va birgalikda yechim topishi ta’kidlangan."
+        ]
+      },
+      {
+        "id": "q_tr_b1_11_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Maqola yakuniga ko‘ra tig‘iz haftadan keyin dushanbaga tez tiklanib («toparlanarak») kirish uchun nima yordam beradi?",
+        "textRu": "Что, согласно заключению статьи, помогает быстро восстановиться («toparlanarak») к понедельнику после напряжённой недели?",
+        "options": [
+          "Dam olish kunlari ham tanaffussiz ofisda ishlash",
+          "Uyda biroz cho‘zilib dam olish, muvozanatli ovqatlanish va surunkali stressdan saqlanish",
+          "Faqat kundalik vazifalarni bajarib, hamkasblar bilan aloqani uzish",
+          "Har kuni kechqurun boshqa kompaniyalar bilan musobaqalashish"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «evde biraz kanepeye uzanıp dinlenmek, dengeli beslenmek ve kronik stresten korunmak, kişinin pazartesi gününe hızla toparlanarak başlamasını sağlar» deyilgan.",
+        "explanationRu": "В тексте указано: немного прилечь отдохнуть дома, сбалансированно питаться и беречься от хронического стресса.",
+        "explanations": [
+          "Matnda dam olish va sog‘liqqa e’tibor berish zarurligi aytilgan, tanaffussiz ishlash emas.",
+          "To‘g‘ri! «uzanıp dinlenmek», «dengeli beslenmek» va «stresten korunmak» tez tiklanishni ta’minlaydi.",
+          "Aksincha, faqat kundalik ishlar bilan kifoyalanmaslik («yetinmeyip») va aloqada qolish tavsiya qilingan.",
+          "Musobaqalashish («yarışmak») jamoaning bozordagi kuchi sifatida tilga olingan, dam olish usuli sifatida emas."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_11_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni to‘g‘ri turkcha tartibda joylashtiring («Uzoq muzokaralardan so‘ng ikki jamoa umumiy yechimda kelishuvga erishdi»):",
+      "textRu": "Расставьте слова в правильном порядке («После долгих переговоров две команды пришли к согласию по общему решению»):",
+      "orderedTokens": [
+        "Uzun",
+        "görüşmelerin",
+        "ardından",
+        "iki",
+        "ekip",
+        "ortak",
+        "çözümde",
+        "uzlaştı"
+      ],
+      "acceptedAnswers": [
+        "Uzun görüşmelerin ardından iki ekip ortak çözümde uzlaştı",
+        "Uzun görüşmelerin ardından iki ekip ortak çözümde uzlaştı."
+      ],
+      "explanation": "Payt birikmasi boshida («Uzun görüşmelerin ardından»), so‘ngra ega («iki ekip»), o‘rin-payt to‘ldiruvchisi («ortak çözümde») va birgalik nisbatidagi kesim eng oxirida («uzlaştı») keladi.",
+      "explanationRu": "В начале стоит временная группа («Uzun görüşmelerin ardından»), затем подлежащее («iki ekip»), дополнение («ortak çözümde») и взаимный глагол «uzlaştı» в конце.",
+      "wrongFeedback": "«Uzun görüşmelerin ardından» gap boshida, «iki ekip» undan keyin, «uzlaştı» fe’li esa eng oxirida turadi.",
+      "wrongFeedbackRu": "Поставьте «Uzun görüşmelerin ardından» в начало, затем «iki ekip», а «uzlaştı» — в самый конец."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_11_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 100,
+      "text": "Ishxonangiz, o‘quv guruhingiz yoki do‘stlaringiz bilan o‘tgan sermazmun bir kun yoxud loyiha uchrashuvi haqida kamida 100 so‘zlik turkcha hikoya yozing. Kamida 4 ta o‘zlik nisbati fe’li (masalan, yıkanmak, taranmak, korunmak, toparlanmak, çekinmek, kaçınmak, uzanmak, beslenmek) va kamida 4 ta birgalik nisbati fe’li (masalan, selamlaşmak, tokalaşmak, kaynaşmak, bölüşmek, yardımlaşmak, uzlaşmak, barışmak, şakalaşmak, mesajlaşmak) ishlating.",
+      "textRu": "Напишите рассказ на турецком не короче 100 слов о насыщенном дне или проектной встрече на работе, в вузе или с друзьями. Используйте минимум 4 возвратных глагола (-n/-ıl) и минимум 4 взаимных глагола (-ş/-laş).",
+      "contextSnippet": "Yordamchi qoliplar: Sabah erken kalkıp yıkandım ve ... | Ofise/okula varınca arkadaşlarla selamlaşıp ... | Görevleri adilce bölüştük ve ... | Gereksiz tartışmalardan kaçınarak ortak bir kararda uzlaştık | Eve dönünce kanepeye uzanıp ...",
+      "sampleResponse": "Geçen pazartesi yeni proje toplantımız için sabah erkenden kalktım, sıcak suyla yıkandım, aynanın karşısında hızla tarandım ve özenle giyindim. Soğuk rüzgârdan korunmak için kalın bir palto alıp yola çıktım. Ofise girdiğimde bütün ekip arkadaşlarımla güler yüzle selamlaştım, yeni katılan mühendisle de tokalaştık. İlk başta ortam biraz resmîydi ama kahve içerken şakalaşıp kısa sürede kaynaştık. Toplantı boyunca kimse iş yükünden yakınmadı; aksine bütün görevleri adil bir biçimde bölüştük ve zor kısımlarda birbirimizle yardımlaştık. Teslim tarihi konusunda farklı fikirler çıksa da gerginlikten kaçındık ve yarım saat içinde ortak bir takvimde uzlaştık. Akşam herkesle vedalaşıp eve döndüm, sağlıklı beslendim ve kanepeye uzanıp biraz dinlenerek ertesi güne hızla toparlandım.",
+      "rubricCriteria": [
+        {
+          "id": "b1_11_w_c1",
+          "labelUz": "Matn kamida 100 ta tabiiy turkcha so‘zdan iborat va voqealar mantiqiy ketma-ketlikda bayon etilgan",
+          "labelRu": "Текст содержит не менее 100 естественных турецких слов и выстроен логически"
+        },
+        {
+          "id": "b1_11_w_c2",
+          "labelUz": "Kamida 4 ta o‘zlik nisbati fe’li (yıkanmak, taranmak, korunmak, kaçınmak, uzanmak, toparlanmak va b.) to‘g‘ri ishlatilgan",
+          "labelRu": "Верно употреблены минимум 4 глагола возвратного залога"
+        },
+        {
+          "id": "b1_11_w_c3",
+          "labelUz": "Kamida 4 ta birgalik nisbati fe’li (selamlaşmak, tokalaşmak, kaynaşmak, bölüşmek, yardımlaşmak, uzlaşmak va b.) to‘g‘ri ishlatilgan",
+          "labelRu": "Верно употреблены минимум 4 глагола взаимного залога"
+        },
+        {
+          "id": "b1_11_w_c4",
+          "labelUz": "Kelishik boshqaruvi (-dan korunmak / kaçınmak / yakınmak) va jarangsiz undosh uyg‘unligi (-ştı) xatosiz bajarilgan",
+          "labelRu": "Соблюдены падежное управление (-dan korunmak/kaçınmak) и оглушение после «ş» (-ştı)"
+        }
+      ],
+      "explanation": "Namunaviy matnda o‘zlik fe’llari (yıkandım, tarandım, korunmak, yakınmadı, kaçındık, beslendim, uzanıp, toparlandım) va birgalik fe’llari (selamlaştım, tokalaştık, şakalaşıp, kaynaştık, bölüştük, yardımlaştık, uzlaştık, vedalaşıp) tabiiy uyg‘unlashgan.",
+      "explanationRu": "В образце органично соединены возвратные и взаимные глаголы с правильным управлением и ассимиляцией согласных."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_11_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Qish oylarida shamollashdan saqlanish uchun muvozanatli ovqatlanishimiz va qo‘shnilar bilan tez-tez ko‘maklashishimiz kerak» gapida ikkita soxta do‘st («saklanmak» va «yakınmak») tuzog‘iga tushdi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик попал в ловушку двух ложных друзей («saklanmak» и «yakınmak») в предложении «Зимой, чтобы беречься от простуды, нужно сбалансированно питаться и часто помогать друг другу с соседями». Выберите верный вариант:",
+      "sentenceWithError": "Kış aylarında soğuk algınlığından saklanmak için dengeli beslenmeli ve komşularla sık sık yakınmalıyız.",
+      "options": [
+        "Kış aylarında soğuk algınlığından gizlenmek için dengeli beslenmeli ve komşularla sık sık söylenmeliyiz.",
+        "Kış aylarında soğuk algınlığından korunmak için dengeli beslenmeli ve komşularla sık sık yardımlaşmalıyız.",
+        "Kış aylarında soğuk algınlığından saklanmak için dengeli beslenmeli ve komşularla sık sık barışmalıyız.",
+        "Kış aylarında soğuk algınlığından sığınmak için dengeli beslenmeli ve komşularla sık sık övünmeliyiz."
+      ],
+      "correctIndex": 1,
+      "explanation": "«saklanmak» — yashirinmoq (himoyalanmoq emas!), «yakınmak» — nolimoq (yaqinlashmoq/ko‘maklashmoq emas!). Kasallikdan himoyalanish = «korunmak», bir-biriga ko‘maklashish = «yardımlaşmak».",
+      "explanationRu": "«saklanmak» — прятаться, «yakınmak» — жаловаться. «Беречься/защищаться» — это «korunmak», «помогать друг другу» — «yardımlaşmak».",
+      "explanations": [
+        "«gizlenmek» ham yashirinmoq, «söylenmek» esa ming‘irlab norozilik bildirish demakdir.",
+        "To‘g‘ri! «soğuk algınlığından korunmak» va «komşularla yardımlaşmalıyız» to‘liq aniq va tabiiy.",
+        "«saklanmak» xatosi saqlanib qolgan, «barışmalıyız» esa yarashishimiz kerak ma’nosini beradi.",
+        "«sığınmak» boshpana izlash, «övünmek» esa maqtanish demakdir."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_11_001",
+      "lemma": "yıkanmak",
+      "pos": "fiil",
+      "uz": "yuvinmoq, cho‘milmoq",
+      "ru": "мыться, умываться",
+      "exampleTr": "Antrenmandan eve dönünce hemen sıcak suyla yıkandım ve kendimi çok dinç hissettim.",
+      "exampleUz": "Mashg‘ulotdan uyga qaytgach darhol issiq suvda yuvindim va o‘zimni juda tetik his qildim.",
+      "exampleRu": "Вернувшись домой с тренировки, я сразу помылся горячей водой и почувствовал себя очень бодро.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_002",
+      "lemma": "taranmak",
+      "pos": "fiil",
+      "uz": "sochini taramoq",
+      "ru": "причёсываться, расчёсываться",
+      "exampleTr": "İş görüşmesine çıkmadan önce aynanın karşısında dikkatlice tarandı ve ceketini düzeltti.",
+      "exampleUz": "Ish suhbatiga chiqishdan oldin oyna qarshisida diqqat bilan sochini taradi va kostyumini to‘g‘riladi.",
+      "exampleRu": "Перед выходом на собеседование он тщательно причесался перед зеркалом и поправил пиджак.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_003",
+      "lemma": "süslenmek",
+      "pos": "fiil",
+      "uz": "bezanmoq, yasanmoq",
+      "ru": "наряжаться, прихорашиваться",
+      "exampleTr": "Kız kardeşim mezuniyet töreni için saatlerce özenle süslendi ve çok şık göründü.",
+      "exampleUz": "Singlim bitiruv marosimi uchun soatlab qunt bilan yasandi va juda ko‘rkam ko‘rindi.",
+      "exampleRu": "Моя сестра часами тщательно наряжалась на выпускную церемонию и выглядела очень элегантно.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_004",
+      "lemma": "kurulanmak",
+      "pos": "fiil",
+      "uz": "artinmoq, qurinmoq",
+      "ru": "вытираться, обсыхать",
+      "exampleTr": "Denizden çıktıktan sonra rüzgârda üşümemek için temiz bir havluyla hızlıca kurulandık.",
+      "exampleUz": "Dengizdan chiqqanimizdan keyin shamolda sovqotmaslik uchun toza sochiq bilan tezda artindik.",
+      "exampleRu": "Выйдя из моря, мы быстро вытерлись чистым полотенцем, чтобы не замёрзнуть на ветру.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_005",
+      "lemma": "saklanmak",
+      "pos": "fiil",
+      "uz": "yashirinmoq, berkinmoq",
+      "ru": "прятаться, скрываться",
+      "exampleTr": "Çocuklar parkta saklambaç oynarken büyük çınar ağaçlarının arkasına saklandılar.",
+      "exampleUz": "Bolalar bog‘da bekinmachoq o‘ynayotganda katta chinor daraxtlari ortiga yashirindilar.",
+      "exampleRu": "Играя в прятки в парке, дети спрятались за большими платанами.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_006",
+      "lemma": "gizlenmek",
+      "pos": "fiil",
+      "uz": "pinhon bo‘lmoq, bekinmoq",
+      "ru": "скрываться, укрываться, таиться",
+      "exampleTr": "Ürkek kedi dışarıdaki gürültüden korkup koltuğun altına gizlendi.",
+      "exampleUz": "Qo‘rqoq mushuk tashqaridagi shovqindan cho‘chib divan ostiga bekinib oldi.",
+      "exampleRu": "Пугливый кот испугался шума снаружи и спрятался под диваном.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_007",
+      "lemma": "sığınmak",
+      "pos": "fiil",
+      "uz": "panoh topmoq, boshpana izlamoq",
+      "ru": "укрываться, искать убежище",
+      "exampleTr": "Aniden bastıran sağanak yağmurdan kurtulmak için yakındaki kitapçıya sığındık.",
+      "exampleUz": "To‘satdan boshlangan jala yomg‘irdan qochish uchun yaqin atrofdagi kitob do‘koniga kirib panoh topdik.",
+      "exampleRu": "Чтобы спастись от внезапно хлынувшего ливня, мы укрылись в ближайшем книжном магазине.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_008",
+      "lemma": "korunmak",
+      "pos": "fiil",
+      "uz": "o‘zini himoya qilmoq, saqlanmoq",
+      "ru": "защищаться, предохраняться, беречься",
+      "exampleTr": "Kış aylarında soğuk algınlığından korunmak için düzenli uyku ve dengeli beslenme şarttır.",
+      "exampleUz": "Qish oylarida shamollashdan saqlanish uchun muntazam uyqu va muvozanatli ovqatlanish shart.",
+      "exampleRu": "Чтобы защититься от простуды в зимние месяцы, необходимы регулярный сон и сбалансированное питание.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_009",
+      "lemma": "övünmek",
+      "pos": "fiil",
+      "uz": "maqtanmoq, faxrlanmoq",
+      "ru": "гордиться, хвастаться",
+      "exampleTr": "Önemli projelere imza atmasına rağmen hiçbir zaman kendi başarılarıyla övünmez.",
+      "exampleUz": "Muhim loyihalarga qo‘l urganiga qaramay hech qachon o‘z muvaffaqiyatlari bilan maqtanmaydi.",
+      "exampleRu": "Несмотря на реализацию важных проектов, он никогда не хвастается собственными успехами.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_010",
+      "lemma": "yakınmak",
+      "pos": "fiil",
+      "uz": "nolimoq, shikoyat qilmoq",
+      "ru": "жаловаться, сетовать",
+      "exampleTr": "Komşularımız son haftalarda mahalledeki otopark yetersizliğinden sık sık yakınıyor.",
+      "exampleUz": "Qo‘shnilarimiz so‘nggi haftalarda mahalladagi avtoturargoh yetishmasligidan tez-tez nolimoqda.",
+      "exampleRu": "Наши соседи в последние недели часто жалуются на нехватку парковочных мест в районе.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_011",
+      "lemma": "söylenmek",
+      "pos": "fiil",
+      "uz": "o‘zicha ming‘irlamoq, norozi bo‘lib gapirmoq",
+      "ru": "ворчать, бормотать недовольно себе под нос",
+      "exampleTr": "Otobüse yetişemeyince durakta bir süre kendi kendine söylenip durdu.",
+      "exampleUz": "Avtobusga ulgura olmagach bekatda bir muddat o‘zicha ming‘irlab turdi.",
+      "exampleRu": "Не успев на автобус, он некоторое время ворчал себе под нос на остановке.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_012",
+      "lemma": "uzanmak",
+      "pos": "fiil",
+      "uz": "cho‘zilmoq, yotib dam olmoq",
+      "ru": "прилечь, вытянуться, протянуться",
+      "exampleTr": "Yoğun iş gününün ardından salondaki kanepeye uzanıp yarım saat dinlendim.",
+      "exampleUz": "Tig‘iz ish kunidan so‘ng mehmonxonadagi divanga cho‘zilib yarim soat dam oldim.",
+      "exampleRu": "После напряжённого рабочего дня я прилёг на диван в гостиной и полчаса отдохнул.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_013",
+      "lemma": "yaslanmak",
+      "pos": "fiil",
+      "uz": "suyanmoq, tayanmoq",
+      "ru": "прислоняться, опираться, откидываться",
+      "exampleTr": "Genç adam pencerenin kenarına yaslanarak yağmurun altında akan trafiği izledi.",
+      "exampleUz": "Yigit deraza chetiga suyanib yomg‘ir ostidagi transport oqimini kuzatdi.",
+      "exampleRu": "Молодой человек прислонился к краю окна и наблюдал за движением машин под дождём.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_014",
+      "lemma": "eğilmek",
+      "pos": "fiil",
+      "uz": "egilmoq, engashmoq",
+      "ru": "наклоняться, нагибаться",
+      "exampleTr": "Yere düşen anahtarları almak için hafifçe eğildi ve çantasını sandalyeye bıraktı.",
+      "exampleUz": "Yerga tushgan kalitlarni olish uchun biroz egildi va sumkasini stulga qo‘ydi.",
+      "exampleRu": "Он слегка наклонился, чтобы поднять упавшие ключи, и положил сумку на стул.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_015",
+      "lemma": "çekinmek",
+      "pos": "fiil",
+      "uz": "tortinmoq, hadiksiramoq",
+      "ru": "стесняться, робеть, остерегаться",
+      "exampleTr": "İlk gün sınıfta yeni arkadaşlarıyla konuşmaktan biraz çekindi ama sonra hemen alıştı.",
+      "exampleUz": "Birinchi kuni sinfda yangi do‘stlari bilan gaplashishdan biroz tortindi, lekin keyin tez ko‘nikib ketdi.",
+      "exampleRu": "В первый день он немного стеснялся разговаривать с новыми одногруппниками, но потом быстро освоился.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_016",
+      "lemma": "kaçınmak",
+      "pos": "fiil",
+      "uz": "o‘zini tiymoq, chetlanmoq",
+      "ru": "избегать, воздерживаться",
+      "exampleTr": "Sağlıklı bir yaşam sürmek isteyen herkes aşırı şekerli gıdalardan kaçınmalıdır.",
+      "exampleUz": "Sog‘lom turmush kechirishni istagan har bir kishi haddan tashqari shakarli taomlardan tiyilishi kerak.",
+      "exampleRu": "Каждый, кто хочет вести здоровый образ жизни, должен избегать чрезмерно сладкой пищи.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_017",
+      "lemma": "yetinmek",
+      "pos": "fiil",
+      "uz": "qanoatlanmoq, kifoyalanmoq",
+      "ru": "довольствоваться, ограничиваться",
+      "exampleTr": "Sadece ders kitabıyla yetinmek yerine her gün farklı kaynaklardan Türkçe metinler okuyorum.",
+      "exampleUz": "Faqat darslik bilan kifoyalanish o‘rniga har kuni turli manbalardan turkcha matnlar o‘qiyman.",
+      "exampleRu": "Вместо того чтобы ограничиваться только учебником, я каждый день читаю турецкие тексты из разных источников.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_018",
+      "lemma": "toparlanmak",
+      "pos": "fiil",
+      "uz": "o‘zini qo‘lga olmoq; narsalarini yig‘ishtirmoq",
+      "ru": "собираться с силами; собираться, приводить себя в порядок",
+      "exampleTr": "Kısa bir hastalıktan sonra hızla toparlandı ve pazartesi günü tekrar derslere başladı.",
+      "exampleUz": "Qisqa kasallikdan so‘ng tez o‘zini tiklab oldi va dushanba kuni yana darslarni boshladi.",
+      "exampleRu": "После недолгой болезни он быстро оправился и в понедельник снова приступил к занятиям.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_019",
+      "lemma": "oyalanmak",
+      "pos": "fiil",
+      "uz": "chalg‘imoq, vaqt o‘tkazmoq, band bo‘lib qolmoq",
+      "ru": "заниматься чем-то чтобы скоротать время, отвлекаться, мешкать",
+      "exampleTr": "Uçağımız rötar yapınca bekleme salonunda kitap okuyarak biraz oyalandık.",
+      "exampleUz": "Samolyotimiz kechikib qolgach kutish zalida kitob o‘qib biroz vaqt o‘tkazdik.",
+      "exampleRu": "Когда наш рейс задержали, мы немного скоротали время в зале ожидания за чтением книги.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_020",
+      "lemma": "beslenmek",
+      "pos": "fiil",
+      "uz": "ovqatlanmoq, oziqlanmoq",
+      "ru": "питаться",
+      "exampleTr": "Sporcular performanslarını korumak için protein ve vitamin açısından zengin beslenirler.",
+      "exampleUz": "Sportchilar natijalarini saqlab qolish uchun oqsil va vitaminlarga boy tarzda ovqatlanadilar.",
+      "exampleRu": "Чтобы поддерживать форму, спортсмены питаются пищей, богатой белками и витаминами.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_021",
+      "lemma": "selamlaşmak",
+      "pos": "fiil",
+      "uz": "salomlashmoq, so‘rashmoq",
+      "ru": "здороваться друг с другом, приветствовать друг друга",
+      "exampleTr": "Sabah ofise giren bütün çalışanlar güler yüzle selamlaşıp yerlerine geçtiler.",
+      "exampleUz": "Ertalab ofisga kirgan barcha xodimlar ochiq chehra bilan salomlashib o‘z joylariga o‘tishdi.",
+      "exampleRu": "Утром все сотрудники, войдя в офис, приветливо поздоровались друг с другом и разошлись по местам.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_022",
+      "lemma": "vedalaşmak",
+      "pos": "fiil",
+      "uz": "xayrlashmoq, vidolashmoq",
+      "ru": "прощаться друг с другом",
+      "exampleTr": "Havalimanında ailesiyle duygusal bir şekilde vedalaştıktan sonra pasaport kontrolüne ilerledi.",
+      "exampleUz": "Aeroportda oilasi bilan ta’sirli tarzda xayrlashganidan keyin pasport nazoratiga yo‘l oldi.",
+      "exampleRu": "Трогательно попрощавшись с семьёй в аэропорту, он направился к паспортному контролю.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_023",
+      "lemma": "kucaklaşmak",
+      "pos": "fiil",
+      "uz": "quchoqlashmoq",
+      "ru": "обниматься друг с другом",
+      "exampleTr": "Uzun yıllar sonra tekrar bir araya gelen iki kuzen sevinçle kucaklaştı.",
+      "exampleUz": "Ko‘p yillardan keyin yana ko‘rishgan ikki amakivachcha quvonch bilan quchoqlashdi.",
+      "exampleRu": "Два двоюродных брата, снова встретившиеся спустя долгие годы, радостно обнялись.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_024",
+      "lemma": "tokalaşmak",
+      "pos": "fiil",
+      "uz": "qo‘l berib ko‘rishmoq",
+      "ru": "пожимать друг другу руки",
+      "exampleTr": "Anlaşma imzalandıktan sonra iki şirketin temsilcileri gülümseyerek tokalaştılar.",
+      "exampleUz": "Shartnoma imzolanganidan keyin ikki kompaniya vakillari tabassum bilan qo‘l berib ko‘rishdilar.",
+      "exampleRu": "После подписания соглашения представители обеих компаний с улыбкой пожали друг другу руки.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_025",
+      "lemma": "bakışmak",
+      "pos": "fiil",
+      "uz": "bir-biriga qaramoq, ko‘z urishtirmoq",
+      "ru": "переглядываться",
+      "exampleTr": "Öğretmen beklenmedik bir soru sorunca bütün öğrenciler şaşkınlıkla bakıştılar.",
+      "exampleUz": "O‘qituvchi kutilmagan savol bergach barcha talabalar hayrat bilan bir-biriga qarashdi.",
+      "exampleRu": "Когда преподаватель задал неожиданный вопрос, все студенты удивлённо переглянулись.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_026",
+      "lemma": "gülüşmek",
+      "pos": "fiil",
+      "uz": "birga kulishmoq",
+      "ru": "смеяться вместе, пересмеиваться",
+      "exampleTr": "Eski okul anılarını hatırlayan arkadaşlar masanın etrafında neşeyle gülüştüler.",
+      "exampleUz": "Eski maktab xotiralarini eslagan do‘stlar stol atrofida quvnoq kulishdilar.",
+      "exampleRu": "Вспоминая старые школьные истории, друзья весело смеялись вокруг стола.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_027",
+      "lemma": "dertleşmek",
+      "pos": "fiil",
+      "uz": "dardlashmoq, hasratlashmoq",
+      "ru": "делиться переживаниями, изливать друг другу душу",
+      "exampleTr": "Akşamları çay içip dertleşmek insanın günün bütün yorgunluğunu unutmasını sağlar.",
+      "exampleUz": "Kechqurunlari choy ichib dardlashish insonning kun bo‘yi yiqqan charchog‘ini unutishiga yordam beradi.",
+      "exampleRu": "Вечернее чаепитие и задушевная беседа помогают забыть всю усталость дня.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_028",
+      "lemma": "şakalaşmak",
+      "pos": "fiil",
+      "uz": "hazillashmoq",
+      "ru": "шутить друг с другом, подшучивать",
+      "exampleTr": "Teneffüste koridorda toplanan öğrenciler aralarında samimi bir şekilde şakalaşıyorlardı.",
+      "exampleUz": "Tanaffusda yo‘lakda to‘plangan talabalar o‘zaro samimiy hazillashayotgan edilar.",
+      "exampleRu": "Собравшиеся в коридоре на перемене студенты дружелюбно подшучивали друг над другом.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_029",
+      "lemma": "yardımlaşmak",
+      "pos": "fiil",
+      "uz": "bir-biriga yordam bermoq, ko‘maklashmoq",
+      "ru": "помогать друг другу, оказывать взаимопомощь",
+      "exampleTr": "Zorlu sınav haftasında sınıf arkadaşlarımızla not paylaşarak yardımlaştık.",
+      "exampleUz": "Qiyin imtihon haftasida sinfdoshlarimiz bilan konspekt almashib bir-birimizga ko‘maklashdik.",
+      "exampleRu": "В трудную экзаменационную неделю мы помогали друг другу с одногруппниками, обмениваясь конспектами.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_030",
+      "lemma": "bölüşmek",
+      "pos": "fiil",
+      "uz": "bo‘lishmoq, taqsimlashmoq",
+      "ru": "делить между собой",
+      "exampleTr": "Proje üzerindeki bütün görevleri ekip üyeleri arasında adil bir biçimde bölüştük.",
+      "exampleUz": "Loyihadagi barcha vazifalarni jamoa a’zolari o‘rtasida adolatli tarzda bo‘lishib oldik.",
+      "exampleRu": "Мы справедливо разделили все задачи по проекту между участниками команды.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_031",
+      "lemma": "uzlaşmak",
+      "pos": "fiil",
+      "uz": "kelishuvga erishmoq, murosa qilmoq",
+      "ru": "приходить к соглашению, находить компромисс",
+      "exampleTr": "Apartman sakinleri bahçenin yenilenme bütçesi konusunda kısa sürede uzlaştı.",
+      "exampleUz": "Uy aholisi hovlini yangilash byudjeti borasida qisqa vaqt ichida kelishuvga erishdi.",
+      "exampleRu": "Жильцы дома быстро пришли к согласию по бюджету обновления двора.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_032",
+      "lemma": "barışmak",
+      "pos": "fiil",
+      "uz": "yarashmoq",
+      "ru": "мириться друг с другом",
+      "exampleTr": "Küçük bir yanlış anlaşılmadan dolayı darılan iki arkadaş konuşarak kısa sürede barıştılar.",
+      "exampleUz": "Kichik tushunmovchilik sababli xafalashgan ikki do‘st gaplashib tez orada yarashib oldilar.",
+      "exampleRu": "Два друга, поссорившиеся из-за мелкого недоразумения, поговорили и вскоре помирились.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_033",
+      "lemma": "yarışmak",
+      "pos": "fiil",
+      "uz": "musobaqalashmoq, bellashmoq",
+      "ru": "соревноваться, состязаться",
+      "exampleTr": "Bu yılki uluslararası bilim olimpiyatında kırktan fazla ülkeden öğrenci yarışacak.",
+      "exampleUz": "Bu yilgi xalqaro fan olimpiadasida qirqdan ortiq mamlakatdan kelgan o‘quvchilar bellashadi.",
+      "exampleRu": "На международной научной олимпиаде в этом году будут соревноваться школьники более чем из сорока стран.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_034",
+      "lemma": "kaynaşmak",
+      "pos": "fiil",
+      "uz": "kirishib ketmoq, do‘stlashib ketmoq",
+      "ru": "сближаться, сплачиваться, находить общий язык",
+      "exampleTr": "Tanışma gezisi sayesinde farklı sınıflardan gelen yeni öğrenciler hemen kaynaştılar.",
+      "exampleUz": "Tanishuv sayohati sharofati bilan turli sinflardan kelgan yangi talabalar tezda kirishib ketishdi.",
+      "exampleRu": "Благодаря ознакомительной поездке новые студенты из разных групп быстро сдружились.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_11_035",
+      "lemma": "mesajlaşmak",
+      "pos": "fiil",
+      "uz": "xabarlashmoq, yozishmoq (telefon orqali)",
+      "ru": "переписываться сообщениями",
+      "exampleTr": "Farklı şehirlerde yaşamamıza rağmen en yakın arkadaşımla neredeyse her gün mesajlaşıyoruz.",
+      "exampleUz": "Turli shaharlarda yashashimizga qaramay eng yaqin do‘stim bilan deyarli har kuni xabarlashamiz.",
+      "exampleRu": "Несмотря на то что мы живём в разных городах, мы почти каждый день переписываемся с лучшим другом.",
+      "topic": "O‘zlik (dönüşlü: -n/-ıl) va birgalik (işteş: -ş) nisbatlari",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_11_1",
+      "front": "Korunmak",
+      "ipa": "[ko-run-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "O‘zini himoya qilmoq, saqlanmoq (-dan bilan)",
+      "backRu": "Защищаться, беречься, предохраняться",
+      "example": "Soğuk havalarda hastalıktan korunmak için düzenli uyuyup dengeli beslenmeliyiz.",
+      "exampleUz": "Sovuq kunlarda kasallikdan saqlanish uchun muntazam uxlab muvozanatli ovqatlanishimiz kerak.",
+      "exampleRu": "В холодную погоду, чтобы уберечься от болезни, нужно регулярно спать и сбалансированно питаться."
+    },
+    {
+      "id": "fc_tr_b1_11_2",
+      "front": "Yakınmak",
+      "ipa": "[ya-kın-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Nolimoq, shikoyat qilmoq («yaqinlashmoq» emas!)",
+      "backRu": "Жаловаться, сетовать (не «приближаться»!)",
+      "example": "Çalışanlar ofisteki yüksek gürültüden ve dar toplantı odasından sık sık yakınıyor.",
+      "exampleUz": "Xodimlar ofisdagi baland shovqin va tor yig‘ilish xonasidan tez-tez nolimoqda.",
+      "exampleRu": "Сотрудники часто жалуются на сильный шум в офисе и тесную переговорную."
+    },
+    {
+      "id": "fc_tr_b1_11_3",
+      "front": "Kaçınmak",
+      "ipa": "[ka-çın-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "O‘zini tiymoq, chetlanmoq (-dan bilan)",
+      "backRu": "Избегать, воздерживаться",
+      "example": "Toplantıda gereksiz tartışmalardan kaçınıp doğrudan çözüme odaklandık.",
+      "exampleUz": "Yig‘ilishda keraksiz bahslardan tiyilib bevosita yechimga e’tibor qaratdik.",
+      "exampleRu": "На собрании мы избежали лишних споров и сосредоточились прямо на решении."
+    },
+    {
+      "id": "fc_tr_b1_11_4",
+      "front": "Toparlanmak",
+      "ipa": "[to-par-lan-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "O‘zini tiklab olmoq / qo‘lga olmoq; yig‘ishtirinmoq",
+      "backRu": "Оправиться, собраться с силами; собраться",
+      "example": "Kısa bir dinlenmenin ardından hızla toparlandı ve yeni projeye enerjiyle başladı.",
+      "exampleUz": "Qisqa dam olishdan so‘ng tez o‘zini tiklab oldi va yangi loyihani g‘ayrat bilan boshladi.",
+      "exampleRu": "После небольшого отдыха он быстро восстановил силы и энергично начал новый проект."
+    },
+    {
+      "id": "fc_tr_b1_11_5",
+      "front": "Tokalaşmak",
+      "ipa": "[to-ka-laş-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Qo‘l berib ko‘rishmoq",
+      "backRu": "Пожимать друг другу руки",
+      "example": "Görüşme başarıyla bitince iki ekibin temsilcileri gülümseyerek tokalaştılar.",
+      "exampleUz": "Uchrashuv muvaffaqiyatli tugagach ikki jamoa vakillari tabassum bilan qo‘l berib ko‘rishdilar.",
+      "exampleRu": "Когда встреча успешно завершилась, представители двух команд с улыбкой пожали друг другу руки."
+    },
+    {
+      "id": "fc_tr_b1_11_6",
+      "front": "Bölüşmek",
+      "ipa": "[bö-lüş-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Bo‘lishmoq, o‘zaro taqsimlashmoq",
+      "backRu": "Делить между собой",
+      "example": "Yoğun haftada bütün sunum görevlerini ekip arkadaşlarımızla eşit biçimde bölüştük.",
+      "exampleUz": "Tig‘iz haftada barcha taqdimot vazifalarini jamoadoshlarimiz bilan teng bo‘lishib oldik.",
+      "exampleRu": "В напряжённую неделю мы поровну разделили все задачи по презентации между коллегами."
+    },
+    {
+      "id": "fc_tr_b1_11_7",
+      "front": "Uzlaşmak",
+      "ipa": "[uz-laş-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Kelishuvga erishmoq, murosa qilmoq",
+      "backRu": "Приходить к согласию, находить компромисс",
+      "example": "Farklı önerileri dinledikten sonra bütün bölüm ortak bir çalışma planında uzlaştı.",
+      "exampleUz": "Turli takliflarni tinglaganimizdan keyin butun bo‘lim umumiy ish rejasida kelishuvga erishdi.",
+      "exampleRu": "Выслушав разные предложения, весь отдел пришёл к согласию по общему плану работы."
+    },
+    {
+      "id": "fc_tr_b1_11_8",
+      "front": "Kaynaşmak",
+      "ipa": "[kay-naş-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Kirishib ketmoq, tez do‘stlashib ketmoq",
+      "backRu": "Сближаться, сплачиваться, находить общий язык",
+      "example": "Ortak kahvaltı etkinliği sayesinde yeni katılan çalışanlar ekiple hemen kaynaştı.",
+      "exampleUz": "Umumiy nonushta tadbiri tufayli yangi kelgan xodimlar jamoa bilan tezda kirishib ketdi.",
+      "exampleRu": "Благодаря общему завтраку новые сотрудники быстро сблизились с коллективом."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_11_m1",
+      "skillDomain": "grammar",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Selin: Bu haftaki iş yükümüz biraz ağır görünüyor. Kimsenin tek başına yorulmaması için nasıl ilerleyelim?",
+        "Barış: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Jamoa rahbarining savoliga birgalik (-ş/-laş) va o‘zlik (-n) nisbati fe’llarini eng to‘g‘ri qo‘llab javob beruvchi jumlani tanlang:",
+      "textRu": "Выберите реплику, в которой взаимный и возвратный залоги употреблены наиболее грамотно и естественно:",
+      "options": [
+        "Hiç merak etme Selin, görevleri adilce bölüşelim, zor kısımlarda yardımlaşalım ve gereksiz detaylarla oyalanmaktan kaçınalım.",
+        "Hiç merak etme Selin, görevleri adilce bölüşelim, zor kısımlarda yakınalım ve gereksiz detaylarla saklanmaktan övünelim.",
+        "Hiç merak etme Selin, görevlerde adilce tokalaşalım, zor kısımları söylenelim ve gereksiz detaylara barışmaktan çekinelim.",
+        "Hiç merak etme Selin, görevlerden adilce vedalaşalım, zor kısımlarla uzanalım ve gereksiz detaylardan taranalım."
+      ],
+      "correctIndex": 0,
+      "explanation": "«görevleri bölüşelim» (vazifalarni bo‘lishaylik), «yardımlaşalım» (ko‘maklashaylik) va «oyalanmaktan kaçınalım» (chalg‘ishdan tiyilaylik) mantiqan va grammatik jihatdan mukammal.",
+      "explanationRu": "«bölüşelim», «yardımlaşalım» и «oyalanmaktan kaçınalım» точны по смыслу и грамматике.",
+      "explanations": [
+        "To‘g‘ri! Uchala fe’l ham vaziyatga va kelishik boshqaruviga to‘liq mos.",
+        "«yakınalım» (noliyaylik) va «saklanmaktan övünelim» (berkinish bilan maqtanaylik) mantiqsiz.",
+        "«görevlerde tokalaşalım» va «detaylara barışmaktan» noto‘g‘ri birikmalar.",
+        "«görevlerden vedalaşalım» va «detaylardan taranalım» (soch taraylik) butunlay mantiqsiz."
+      ]
+    },
+    {
+      "id": "q_tr_b1_11_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "O‘zlik va birgalik nisbatidagi muhim turkcha fe’llarni aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте ключевые возвратные и взаимные глаголы с их точным значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "yakınmak",
+          "right": "nolimoq, shikoyat qilmoq"
+        },
+        {
+          "id": "p2",
+          "left": "saklanmak",
+          "right": "yashirinmoq, berkinmoq"
+        },
+        {
+          "id": "p3",
+          "left": "uzlaşmak",
+          "right": "kelishuvga erishmoq, murosa qilmoq"
+        },
+        {
+          "id": "p4",
+          "left": "kaynaşmak",
+          "right": "kirishib ketmoq, tez do‘stlashmoq"
+        }
+      ],
+      "explanation": "yakınmak = nolimoq/shikoyat qilmoq, saklanmak = yashirinmoq/berkinmoq, uzlaşmak = kelishuvga erishmoq, kaynaşmak = kirishib ketmoq.",
+      "explanationRu": "yakınmak — жаловаться, saklanmak — прятаться, uzlaşmak — приходить к компромиссу, kaynaşmak — сближаться."
+    },
+    {
+      "id": "q_tr_b1_11_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Quyidagi gaplardan qaysi birida «-n/-ıl» qo‘shimchali fe’l MAJHUL (edilgen) emas, balki haqiqiy O‘ZLIK (dönüşlü) nisbatida qo‘llangan?",
+      "textRu": "В каком из предложений глагол с аффиксом «-n/-ıl» употреблён именно в возвратном залоге (dönüşlü), а не в страдательном (edilgen)?",
+      "options": [
+        "Yarışmadan önce bütün spor salonu görevliler tarafından özenle temizlendi ve süslendi.",
+        "Mezuniyet töreninden önce kız kardeşim aynanın karşısında uzun süre tarandı ve özenle süslendi.",
+        "Bütün başvuru dosyaları güvenli bir arşiv dolabında yıllarca saklandı.",
+        "Kışlık çamaşırlar akşam saatlerinde yüksek derecede yıkandı."
+      ],
+      "correctIndex": 1,
+      "explanation": "«kız kardeşim ... tarandı ve süslendi» gapida ega (singlim) harakatni O‘ZI bajarib, o‘z ustida qo‘llaydi — bu haqiqiy o‘zlik (dönüşlü) nisbatidir! Qolgan uch gapda harakatni boshqa shaxs bajargan (majhul/edilgen).",
+      "explanationRu": "В «kız kardeşim tarandı ve süslendi» субъект сам выполняет действие на себе — это истинный возвратный залог (dönüşlü). В остальных трёх вариантах — страдательный залог (edilgen).",
+      "explanations": [
+        "Sport zalini xodimlar bezagan («görevliler tarafından süslendi») — bu majhul nisbat.",
+        "To‘g‘ri! Singlim o‘z sochini o‘zi taradi va o‘zi yasandi — haqiqiy o‘zlik (dönüşlü) nisbati.",
+        "Hujjatlar o‘zi berkinmaydi, ularni kimdir saqlagan — majhul nisbat.",
+        "Kiyimlar o‘zi yuvinmaydi, ularni mashina/odam yuvgan — majhul nisbat."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_11_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Faqat darslik bilan kifoyalanish o‘rniga yangi do‘stlar bilan tezda kirishib ketdik va kichik tushunmovchilikdan so‘ng tezda yarashib oldik» gapining to‘g‘ri turkcha shakli qaysi?",
+    "textRu": "Закрепление: выберите грамматически верный перевод фразы «Вместо того чтобы ограничиваться только учебником, мы быстро сблизились с новыми друзьями и после небольшого недоразумения вскоре помирились»:",
+    "options": [
+      "Sadece ders kitabıyla yetinmek yerine yeni arkadaşlarla hemen kaynaştık ve küçük bir yanlış anlaşılmadan sonra hızla barıştık.",
+      "Sadece ders kitabından yetinmek yerine yeni arkadaşları hemen kaynaşdık ve küçük bir yanlış anlaşılmadan sonra hızla barışdık.",
+      "Sadece ders kitabına yetinmek yerine yeni arkadaşlarla hemen yakındık ve küçük bir yanlış anlaşılmadan sonra hızla saklandık.",
+      "Sadece ders kitabıyla övünmek yerine yeni arkadaşlarla hemen söylendik ve küçük bir yanlış anlaşılmadan sonra hızla vedalaştık."
+    ],
+    "correctIndex": 0,
+    "explanation": "«ders kitabıyla yetinmek» (-la yetinmek = kifoyalanmoq), «kaynaştık» (ş→t jarangsizlashuvi + kirishib ketdik), «barıştık» (yarashib oldik).",
+    "explanationRu": "«ders kitabıyla yetinmek» (-la), «kaynaştık» и «barıştık» (с оглушением после «ş») полностью точны.",
+    "explanations": [
+      "To‘g‘ri! «-la yetinmek» boshqaruvi, «kaynaştık» va «barıştık» to‘liq to‘g‘ri.",
+      "«yetinmek» chiqish (-dan) emas, vosita (-la) oladi; «ş» dan keyin «-dık» emas «-tık» yoziladi.",
+      "«yakındık» (nolidik) va «saklandık» (yashirindik) ma’noga butunlay zid.",
+      "«övünmek» (maqtanmoq), «söylendik» (ming‘irladik) va «vedalaştık» (xayrlashdik) noto‘g‘ri ma’no beradi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "yakınmak",
+      "turkishMeaningUz": "nolimoq, shikoyat qilmoq (-dan bilan)",
+      "turkishMeaningRu": "жаловаться, сетовать (с исходным падежом)",
+      "uzbekLookalike": "yaqinlashmoq",
+      "uzbekMeaning": "masofani qisqartirmoq, yaqin kelmoq (TR: yaklaşmak)",
+      "exampleTr": "Komşularımız son haftalarda mahalledeki otopark yetersizliğinden sık sık yakınıyor."
+    },
+    {
+      "turkish": "saklanmak",
+      "turkishMeaningUz": "yashirinmoq, berkinmoq",
+      "turkishMeaningRu": "прятаться, скрываться",
+      "uzbekLookalike": "saqlanmoq",
+      "uzbekMeaning": "o‘zini himoya qilmoq, ehtiyot bo‘lmoq (TR: korunmak)",
+      "exampleTr": "Çocuklar parkta saklambaç oynarken büyük çınar ağaçlarının arkasına saklandılar."
+    },
+    {
+      "turkish": "barışmak",
+      "turkishMeaningUz": "yarashmoq, sulh tuzmoq",
+      "turkishMeaningRu": "мириться друг с другом",
+      "uzbekLookalike": "borishmoq",
+      "uzbekMeaning": "bir-birining uyiga bordi-keldi qilmoq (TR: gidip gelmek / görüşmek)",
+      "exampleTr": "Küçük bir yanlış anlaşılmadan dolayı darılan iki arkadaş konuşarak kısa sürede barıştılar."
+    }
+  ],
+  "coversAuditGaps": [
+    "Reflexive voice (dönüşlü çatı: -n/-ın/-ıl) morphology and active-subject disambiguation from passive voice (edilgen çatı)",
+    "Reciprocal and collective voice (işteş çatı: verb + -ş/-ış and noun + -laş/-leş) with consonant assimilation (-ştı) and case government (-dan korunmak/kaçınmak/yakınmak, -la yetinmek/uzlaşmak)",
+    "Uzbek L1 false friends in voice-derived verbs (yakınmak ≠ yaklaşmak; saklanmak ≠ korunmak; barışmak ≠ borishmoq)"
+  ],
+  "culturalNoteUz": "Turkiya ish madaniyatida ertalab hamkasblar bilan ochiq chehra bilan «selamlaşmak» va rasmiy uchrashuvlarda qat’iy, samimiy «tokalaşmak» muhim odob sanaladi. Tushlik va choy tanaffuslarida («çay molası») biroz «şakalaşmak» va «dertleşmek» jamoaning tez «kaynaşması» va muammolarda oson «uzlaşması» ga katta yordam beradi.",
+  "culturalNoteRu": "В турецкой деловой культуре важно доброжелательное утреннее приветствие («selamlaşmak») и уверенное рукопожатие («tokalaşmak») на встречах. Короткие чайные перерывы, дружелюбные шутки («şakalaşmak») и доверительное общение («dertleşmek») помогают коллективу быстро сплотиться («kaynaşmak») и легче находить компромиссы («uzlaşmak»).",
+  "reviewStatus": "published"
+}

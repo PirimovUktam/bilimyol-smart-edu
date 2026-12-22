@@ -1,0 +1,858 @@
+{
+  "id": "lesson_tr_a1_12",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "A1",
+  "estimatedMinutes": 20,
+  "episodeTitle": "12-qism · To‘rt fasl, ob-havo va kiyim tanlash",
+  "title": "Ranglar, kiyimlar, fasllar, oylar, sanalar va ob-havo",
+  "titleRu": "Цвета, одежда, времена года, месяцы, даты и погода",
+  "summary": "Asosiy ranglar va qarama-qarshi sifatlar (büyük/küçük, eski/yeni, sıcak/soğuk, kolay/zor), kiyim-kechak, 4 fasl, 12 oy, sanalar va ob-havo matnlarini o‘qib tushunish.",
+  "summaryRu": "Основные цвета и базовые прилагательные (büyük/küçük, eski/yeni, sıcak/soğuk, kolay/zor), одежда, 4 времени года, 12 месяцев, даты и чтение текстов о погоде.",
+  "canDoUz": "Ranglar, kiyimlar, to‘rt fasl, oylar va sanalarni ayta olaman hamda qisqa ob-havo va mavsumiy kiyim matnlarini o‘qib tushuna olaman.",
+  "canDoRu": "Могу называть цвета, одежду, времена года, месяцы и даты, а также читать и понимать короткие тексты о погоде и сезонной одежде.",
+  "sceneVisualId": "scene_bazaar_market",
+  "sceneVisualAltUz": "Istanbuldagi rang-barang kiyim-kechak rastalari, faslga mos jaketlar, soyabonlar va xaridorlar.",
+  "sceneVisualAltRu": "Красочные ряды с сезонной одеждой, куртками и зонтами на рынке в Стамбуле.",
+  "hookUz": "Istanbulda aprel oyida ertalab quyosh charaqlab turadi, tushdan keyin esa to‘satdan yomg‘ir yog‘ishi mumkin! To‘rt fasl, oylar, ranglar, asosiy sifatlar va ob-havoga mos kiyim tanlashni jonli dialog hamda o‘qish matni orqali o‘rganamiz.",
+  "hookRu": "В апреле в Стамбуле утром светит солнце, а днём может внезапно пойти дождь! Освоим времена года, месяцы, цвета, базовые прилагательные и выбор одежды по погоде на живом диалоге и тексте для чтения.",
+  "dialogueAudioId": "audio_tr_a1_12",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Günaydın Sardor! Bugün on dört Nisan, hava nasıl acaba?",
+      "uz": "Xayrli tong, Sardor! Bugun o‘n to‘rtinchi aprel, ob-havo qanday ekan?",
+      "ru": "Доброе утро, Сардор! Сегодня четырнадцатое апреля, какая интересно погода?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Günaydın Emel! Sabah güneşli ama öğleden sonra hava yağmurlu ve biraz soğuk oluyor.",
+      "uz": "Xayrli tong, Emel! Ertalab quyoshli, lekin tushdan keyin havo yomg‘irli va biroz sovuq bo‘ladi.",
+      "ru": "Доброе утро, Эмель! Утром солнечно, но после обеда погода дождливая и немного прохладная."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Öyle mi? O zaman ben mavi gömleğimin üstüne ince siyah ceket giyiyorum. Çantama da şemsiye koyuyorum.",
+      "uz": "Shundaymi? Unda men ko‘k ko‘ylagim ustidan yupqa qora jaket kiyaman. Sumkamga soyabon ham solib qo‘yaman.",
+      "ru": "Правда? Тогда поверх голубой рубашки я надеваю лёгкую чёрную куртку. И зонт в сумку положу."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Çok iyi fikir! Benim de rahat spor ayakkabım ve gri pantolonum hazır.",
+      "uz": "Juda yaxshi fikr! Mening ham qulay sport poyabzalim va kulrang shimim tayyor.",
+      "ru": "Отличная идея! Мои удобные кроссовки и серые брюки тоже готовы."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "İlkbahar mevsimini çok seviyorum çünkü parklar yeşil oluyor ve her yerde kırmızı, sarı laleler açıyor.",
+      "uz": "Bahor faslini juda yaxshi ko‘raman, chunki bog‘lar yashil bo‘ladi va hamma yerda qizil, sariq lolalar ochiladi.",
+      "ru": "Я очень люблю весну, потому что парки зеленеют и повсюду цветут красные и жёлтые тюльпаны."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Ben de ilkbaharı ve yazı seviyorum. Kışın, özellikle şubat ayında hava çok soğuk oluyor.",
+      "uz": "Men ham bahor va yozni yaxshi ko‘raman. Qishda, ayniqsa fevral oyida havo juda sovuq bo‘ladi.",
+      "ru": "Я тоже люблю весну и лето. Зимой, особенно в феврале, бывает очень холодно."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Haklısın! Temmuz ayında ise hava çok sıcak, o zaman beyaz kıyafetler giyiyoruz.",
+      "uz": "Haqsan! Iyul oyida esa havo juda issiq, o‘shanda oq kiyimlar kiyamiz.",
+      "ru": "Ты прав! А в июле погода очень жаркая, тогда мы носим белую одежду."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a1_12_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Dialogga ko‘ra Emel tushdan keyingi yomg‘irli ob-havo uchun nima kiyadi va sumkasiga nima soladi?",
+    "textRu": "Что Эмель надевает и кладёт в сумку на случай дневного дождя согласно диалогу?",
+    "options": [
+      "Oq ko‘ylak, kulrang shim va qalin qishki palto.",
+      "Ko‘k ko‘ylagi ustidan yupqa qora jaket kiyadi va sumkasiga soyabon soladi.",
+      "Qizil ayollar libosi kiyadi va quyosh ko‘zoynagi oladi.",
+      "Sariq sviter kiyadi va qulay sport poyabzali oladi."
+    ],
+    "correctIndex": 1,
+    "explanation": "Emel «mavi gömleğimin üstüne ince siyah ceket giyiyorum. Çantama da şemsiye koyuyorum» dedi.",
+    "explanationRu": "Эмель сказала: «mavi gömleğimin üstüne ince siyah ceket giyiyorum. Çantama da şemsiye koyuyorum».",
+    "explanations": [
+      "Oq kiyimlar iyul oyi uchun aytilgan, kulrang shim esa Sardorniki.",
+      "To‘g‘ri! Ko‘k ko‘ylak + yupqa qora jaket + sumkada soyabon.",
+      "Qizil libos dialogda tilga olinmagan.",
+      "Qulay sport poyabzalini Sardor tayyorlagan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "4 fasl va 12 oy",
+      "badgeRu": "4 времени года и 12 месяцев",
+      "title": "To‘rt fasl va yilning o‘n ikki oyi",
+      "titleRu": "Времена года и двенадцать месяцев",
+      "turkishText": "İlkbahar (Mart, Nisan, Mayıs) · Yaz (Haziran, Temmuz, Ağustos) · Sonbahar (Eylül, Ekim, Kasım) · Kış (Aralık, Ocak, Şubat)",
+      "pronunciation": "[ilk-ba-HAR · yaz · son-ba-HAR · kış · şu-BAT · ni-SAN · tem-MUZ]",
+      "uzExplanation": "Turk tilida oylar nomlari o‘zbekchadan ancha farq qiladi: Ocak (yanvar), Şubat (fevral), Mart, Nisan (aprel), Mayıs, Haziran (iyun), Temmuz (iyul), Ağustos, Eylül (sentabr), Ekim (oktabr), Kasım (noyabr), Aralık (dekabr). Aniq sana: «14 Şubat'ta», «15 Nisan'da».",
+      "ruExplanation": "Названия многих турецких месяцев отличаются от международных: Ocak (январь), Şubat (февраль), Nisan (апрель), Haziran (июнь), Temmuz (июль), Eylül (сентябрь), Ekim (октябрь), Kasım (ноябрь), Aralık (декабрь)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Ranglar, shakllar va sifatlar",
+      "badgeRu": "Цвета, формы и базовые прилагательные",
+      "title": "Asosiy ranglar va qarama-qarshi sifat juftlari",
+      "titleRu": "Основные цвета и пары антонимов",
+      "turkishText": "kırmızı · mavi · yeşil · sarı · beyaz · siyah  |  büyük/küçük · eski/yeni · sıcak/soğuk · kolay/zor",
+      "pronunciation": "Shakllar: kare (kvadrat) · daire (doira) · üçgen (uchburchak)",
+      "uzExplanation": "Kundalik tasvir uchun 4 ta eng muhim antonim jufti: büyük/küçük (katta/kichik), eski/yeni (eski/yangi), sıcak/soğuk (issiq/sovuq), kolay/zor (oson/qiyin). Rang va shakl sifati otdan oldin keladi: «kırmızı ceket», «küçük kare masa».",
+      "ruExplanation": "Главные пары антонимов: büyük/küçük (большой/маленький), eski/yeni (старый/новый), sıcak/soğuk (горячий/холодный), kolay/zor (лёгкий/трудный). Формы: kare, daire, üçgen."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Kiyim-kechak va ob-havo",
+      "badgeRu": "Одежда и погода",
+      "title": "Mavsumiy kiyimlar va ob-havo so‘zlari",
+      "titleRu": "Сезонная одежда и слова о погоде",
+      "turkishText": "gömlek · pantolon · ceket · ayakkabı · elbise · şemsiye  |  güneşli · yağmurlu · bulutlu · rüzgârlı · soğuk",
+      "pronunciation": "[göm-LEK = ko‘ylak · a-yak-ka-BI = poyabzal · şem-si-YE = soyabon]",
+      "uzExplanation": "Kiyish fe’li — «giymek» (gömlek giyiyorum, spor ayakkabı giyiyorum). Ob-havo so‘rash: «Bugün hava nasıl?» — «Hava güneşli / yağmurlu / çok soğuk / ılık.»",
+      "ruExplanation": "Глагол «надевать/носить» — «giymek». Вопрос о погоде: «Bugün hava nasıl?» — «Hava güneşli / yağmurlu / soğuk / ılık»."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Sana va fasl qoidasi",
+      "badgeRu": "Даты и времена года",
+      "title": "«Yazın / Kışın» va «14 Şubat'ta» qanday yoziladi?",
+      "titleRu": "Формы «yazın / kışın» и запись дат «14 Şubat'ta»",
+      "turkishText": "yazın · kışın · ilkbaharda · sonbaharda  |  14 Şubat'ta · nisan ayında",
+      "pronunciation": "«yazda / kışta» EMAS → «yazın / kışın»!",
+      "uzExplanation": "«Yozda» va «qishda» degan payt ravishlari «-ın» bilan yasaladi: «yazın», «kışın» («ilkbaharda», «sonbaharda» esa odatiy «-da» oladi). Aniq sana bilan oy nomi bosh harf bilan yoziladi va apostrof qo‘yiladi («14 Şubat'ta»), aniq sana bo‘lmasa kichik harfda yoziladi («nisan ayında»).",
+      "ruExplanation": "«Летом» и «зимой» переводятся особыми формами «yazın» и «kışın» (а весной/осенью — «ilkbaharda / sonbaharda»). При точной дате название месяца пишется с заглавной буквы и апострофом («14 Şubat'ta»), а без конкретной даты — со строчной («nisan ayında»)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "Ob-havo sifatlari (-lı/-li/-lu/-lü) va «kar» so‘zi",
+      "titleRu": "Погодные прилагательные (-lı/-li/-lu/-lü) и слово «kar»",
+      "turkishText": "güneş → güneşli · yağmur → yağmurlu · kar → karlı · bulut → bulutlu",
+      "uzExplanation": "Turk tilida «kar» — QOR degani («Kışın kar yağıyor» = Qishda qor yog‘adi; o‘zbekcha «kar» = eshitmaydigan bilan adashtirmang!). Shuningdek o‘zbekcha «qishda/yozda» ni «kışta/yazda» demasdan «kışın / yazın» deng.",
+      "ruExplanation": "По-турецки «kar» означает «снег» («Kışın kar yağıyor»). Для времён года используйте естественные формы «kışın» и «yazın», а не «kışta/yazda».",
+      "wrongUzbekTransfer": "Kışta çok kar yağıyor ve yazda hava sıcak. (❌)",
+      "naturalTurkish": "Kışın çok kar yağıyor ve yazın hava çok sıcak."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Diqqat!",
+      "badgeRu": "Ложный друг · Внимание!",
+      "title": "elbise ≠ barcha kiyim (libos)!",
+      "titleRu": "elbise — это «женское платье», а НЕ любая одежда!",
+      "turkishText": "elbise  ≠  kıyafet / giysi",
+      "pronunciation": "[el-bi-SE ≠ kı-ya-FET]",
+      "uzExplanation": "O‘zbek tilida «libos» erkak va ayollar kiyadigan umumiy kiyimni bildiradi. Turk tilida esa «elbise» kundalik nutqda AYOL KO‘YLAGI demakdir! Erkak kiyimi yoki umumiy kiyim-kechak haqida gapirganda «kıyafet» yoki «giysi» ishlating.",
+      "ruExplanation": "В современном турецком «elbise» означает женское платье. Для одежды вообще (и мужской одежды) используйте «kıyafet» или «giysi».",
+      "wrongUzbekTransfer": "Ahmet kendine yeni bir elbise alıyor. (❌ Ahmet o‘ziga ayollar ko‘ylagi olyapti!)",
+      "naturalTurkish": "Ahmet kendine yeni kıyafetler (gömlek ve pantolon) alıyor."
+    }
+  ],
+  "grammarLab": {
+    "title": "Ob-havo sifati (-lı/-li/-lu/-lü) va gap zanjiri: yağmur → yağmurlu → yağmurlu günlerde",
+    "titleRu": "Прилагательные погоды (-lı/-li/-lu/-lü): yağmur → yağmurlu → yağmurlu günlerde",
+    "root": "yağmur",
+    "rootMeaningUz": "yomg‘ir",
+    "rootMeaningRu": "дождь",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-lu",
+        "surfaceForm": "yağmurlu",
+        "triggerVowel": "u (kalın, yuvarlak)",
+        "ruleNoteUz": "Oxirgi unli «u» (qalin va lablangan) bo‘lgani uchun 4-yo‘nalishli «-lu» qo‘shilib sifat yasaladi.",
+        "ruleNoteRu": "Последняя гласная «u» (твёрдая, губная) требует варианта «-lu».",
+        "meaningUz": "yomg‘irli",
+        "meaningRu": "дождливый"
+      },
+      {
+        "suffix": "+ günler",
+        "surfaceForm": "yağmurlu günler",
+        "triggerVowel": "sifat + ko‘plik ot",
+        "ruleNoteUz": "Sifat otdan oldin keladi va ko‘plik qo‘shimchasini olmaydi: yağmurlu günler.",
+        "ruleNoteRu": "Прилагательное стоит перед существительным и не принимает -ler: yağmurlu günler.",
+        "meaningUz": "yomg‘irli kunlar",
+        "meaningRu": "дождливые дни"
+      },
+      {
+        "suffix": "-de",
+        "surfaceForm": "yağmurlu günlerde",
+        "triggerVowel": "e (ince · r jarangli → -de)",
+        "ruleNoteUz": "O‘rin-payt kelishigi (qachon?): yağmurlu günlerde şemsiye alıyoruz.",
+        "ruleNoteRu": "Местный падеж (когда?): yağmurlu günlerde şemsiye alıyoruz.",
+        "meaningUz": "yomg‘irli kunlarda",
+        "meaningRu": "в дождливые дни"
+      }
+    ],
+    "challengePromptUz": "«güneş» (quyosh — oxirgi unlisi ingichka «e») so‘zidan «quyoshli» sifatini to‘g‘ri yasang:",
+    "challengePromptRu": "Образуйте прилагательное «солнечный» от слова «güneş» (последняя гласная мягкая «e»):",
+    "challengeStem": "Yarın hava çok ___ ve ılık.",
+    "challengeOptions": ["güneşli", "güneşlı", "güneşlu", "güneşlü"],
+    "correctOptionIndex": 0,
+    "explanationUz": "«güneş» so‘zining oxirgi unlisi ingichka va lablanmagan «e» bo‘lgani uchun 4-yo‘nalishli uyg‘unlikda «-li» qo‘shiladi: güneşli.",
+    "explanationRu": "Последняя гласная слова «güneş» — мягкая негубная «e», поэтому добавляется «-li»: güneşli."
+  },
+  "speaking": {
+    "scenario": "Ob-havoga qarab kiyim tanlash va sevimli fasl haqida suhbat",
+    "scenarioRu": "Выбор одежды по погоде и разговор о любимом времени года",
+    "targetPhrase": "İlkbaharda hava ılık ve güneşli ama yağmurlu günlerde şemsiye alıyorum.",
+    "pronunciationGuide": "[ilk-ba-har-DA ha-VA ı-LIK ve gü-neş-Lİ · A-ma yağ-mur-LU gün-ler-DE şem-si-YE a-LI-yo-rum]",
+    "meaningUz": "Bahorda havo iliq va quyoshli, lekin yomg‘irli kunlarda soyabon olaman.",
+    "meaningRu": "Весной погода тёплая и солнечная, но в дождливые дни я беру зонт.",
+    "roleplayPromptTr": "Senin en sevdiğin mevsim hangisi? Bugün hava nasıl ve ne giyiyorsun?",
+    "roleplayPromptUz": "Sening eng sevimli fasling qaysi? Bugun ob-havo qanday va nima kiyyapsan?",
+    "roleplayPromptRu": "Какое твоё любимое время года? Какая сегодня погода и что на тебе надето?",
+    "modelReplies": [
+      "Ben ilkbahar mevsimini çok seviyorum. Bugün hava serin, bu yüzden mavi gömlek ve siyah ceket giyiyorum.",
+      "Ben yaz mevsimini seviyorum çünkü temmuz ayında hava güneşli ve sıcak oluyor."
+    ],
+    "tipsUz": [
+      "«yağmurlu» va «soğuk» so‘zlarida «ğ» ni yumshoq cho‘zib ayting: [yaa-mur-lu], [so-uk].",
+      "Erkak kiyimi haqida gapirganda «elbise» emas, «kıyafet», «gömlek», «pantolon», «ceket» so‘zlarini ishlating."
+    ],
+    "tipsRu": [
+      "В словах «yağmurlu» и «soğuk» не произносите «ğ» твёрдо — она мягко удлиняет гласную.",
+      "Для мужской или общей одежды используйте «kıyafet», «gömlek», «pantolon», «ceket», а не «elbise»."
+    ]
+  },
+  "reading": {
+    "title": "Istanbulda to‘rt fasl va kiyim maslahatlari",
+    "titleRu": "Четыре времени года в Стамбуле и советы по одежде",
+    "passageTr": "İstanbul'da dört mevsim çok farklı ve güzel. Kış mevsiminde, özellikle ocak ve şubat aylarında hava soğuk ve rüzgârlı oluyor. Bazen kar yağıyor ve eski sokaklar tamamen beyaz oluyor. Bu soğuk günlerde kalın siyah ceket ve kışlık ayakkabı giyiyoruz. İlkbahar, yani mart, nisan ve mayıs aylarında hava ılık ama bazen yağmurlu; bu yüzden çantamızda her zaman küçük bir şemsiye taşıyoruz. 15 Nisan'da büyük parklarda kırmızı ve sarı laleler açıyor. Yazın, özellikle temmuz ayında hava çok sıcak ve güneşli. İnsanlar açık mavi gömlek, beyaz kıyafetler ve rahat pantolon giyiyor. Sonbaharda yapraklar sarı oluyor, okullar yeniden açılıyor ve serin akşamlar başlıyor.",
+    "question": {
+      "id": "q_tr_a1_12_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Matnga ko‘ra Istanbulda ayniqsa qaysi oylarda havo sovuq va shamolli bo‘ladi?",
+      "textRu": "В какие месяцы погода в Стамбуле бывает особенно холодной и ветреной согласно тексту?",
+      "options": [
+        "Mart va aprel (mart ve nisan) oylarida.",
+        "Iyun va iyul (haziran ve temmuz) oylarida.",
+        "Yanvar va fevral (ocak ve şubat) oylarida.",
+        "Sentabr va oktabr (eylül ve ekim) oylarida."
+      ],
+      "correctIndex": 2,
+      "explanation": "Matnda «Kış mevsiminde, özellikle ocak ve şubat aylarında hava soğuk ve rüzgârlı oluyor» deb yozilgan.",
+      "explanationRu": "В тексте указано: «özellikle ocak ve şubat aylarında hava soğuk ve rüzgârlı oluyor».",
+      "explanations": [
+        "Mart va aprel oylarida havo iliq, ba’zan yomg‘irli bo‘ladi.",
+        "Iyulda havo juda issiq va quyoshli bo‘ladi.",
+        "To‘g‘ri! «ocak» = yanvar, «şubat» = fevral.",
+        "Kuz oylarida barglar sarg‘ayadi va salqin oqshomlar boshlanadi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a1_12_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Matnga ko‘ra bahor oylarida odamlar nima uchun sumkalarida kichik soyabon olib yurishadi?",
+        "textRu": "Почему весной люди носят в сумке небольшой зонт согласно тексту?",
+        "options": [
+          "Chunki bahorda havo iliq bo‘lsa-da, ba’zan yomg‘irli bo‘ladi.",
+          "Chunki bahorda har kuni qalin qor yog‘adi.",
+          "Chunki aprel oyida havo juda issiq bo‘ladi.",
+          "Chunki bog‘larda maktablar yopiladi."
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnda bahorda havo iliq, lekin ba’zan yomg‘irli («ılık ama bazen yağmurlu») bo‘lishi aytilgan.",
+        "explanationRu": "В тексте говорится, что весной погода тёплая, но иногда дождливая («ılık ama bazen yağmurlu»).",
+        "explanations": [
+          "To‘g‘ri! «bazen yağmurlu» bo‘lgani uchun har doim kichik soyabon olib yurishadi.",
+          "Qor qish faslida (yanvar–fevralda) yog‘adi.",
+          "Juda issiq havo iyul (temmuz) oyida bo‘ladi.",
+          "Maktablar kuzda qayta ochiladi, bahorda soyabon bilan bog‘liq emas."
+        ]
+      },
+      {
+        "id": "q_tr_a1_12_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Iyul (temmuz) oyidagi issiq va quyoshli kunlarda odamlar qanday kiyimlar kiyishadi?",
+        "textRu": "Какую одежду люди носят в жаркие солнечные дни июля (temmuz) согласно тексту?",
+        "options": [
+          "Qalin qora jaket va qishki poyabzal.",
+          "Kichik soyabon va qalin qishki palto.",
+          "Sariq va qizil lolali bayram libosi.",
+          "Och ko‘k ko‘ylak, oq kiyimlar va qulay shim."
+        ],
+        "correctIndex": 3,
+        "explanation": "Matnda «İnsanlar açık mavi gömlek, beyaz kıyafetler ve rahat pantolon giyiyor» deb aniq berilgan.",
+        "explanationRu": "В тексте прямо написано: «açık mavi gömlek, beyaz kıyafetler ve rahat pantolon giyiyor».",
+        "explanations": [
+          "Qalin qora jaket va qishki poyabzal qishki sovuq kunlarda kiyiladi.",
+          "Soyabon bahor yomg‘iri uchun tilga olingan.",
+          "Qizil va sariq lolalar bog‘larda ochiladi, kiyim emas.",
+          "To‘g‘ri! Och ko‘k ko‘ylak (açık mavi gömlek), oq kiyimlar (beyaz kıyafetler) va qulay shim (rahat pantolon)."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a1_12_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "«Qishda havo juda sovuq va ba’zan qor yog‘adi» gapidagi bo‘sh joyni «qishda» ma’nosidagi tabiiy turkcha so‘z bilan to‘ldiring:",
+      "textRu": "Заполните пропуск естественным турецким словом «зимой» («Зимой очень холодно и иногда идёт снег»):",
+      "blankTemplate": "___ hava çok soğuk ve bazen kar yağıyor.",
+      "acceptedAnswers": [
+        "Kışın",
+        "kışın",
+        "Kış mevsiminde",
+        "kış mevsiminde"
+      ],
+      "explanation": "Turk tilida «qishda» = «kışın» (yoki to‘liq «kış mevsiminde»); «kışta» deyilmaydi!",
+      "explanationRu": "«Зимой» по-турецки — «kışın» (или «kış mevsiminde»), но не «kışta».",
+      "wrongFeedback": "«Qishda» uchun «kışta» emas, tabiiy «Kışın» shaklini yozing.",
+      "wrongFeedbackRu": "Для «зимой» используйте естественную форму «Kışın», а не «kışta»."
+    },
+    "freePrompt": {
+      "id": "q_tr_a1_12_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 30,
+      "text": "Turk tilida kamida 30 so‘z yozib, eng sevimli faslingiz, undagi oylar, ob-havo hamda o‘sha faslda kiyadigan kiyim va ranglaringiz haqida hikoya qiling.",
+      "textRu": "Напишите на турецком не менее 30 слов о вашем любимом времени года, его месяцах, погоде, а также одежде и цветах, которые вы носите в этот сезон.",
+      "contextSnippet": "Namuna reja: 1) Sevimli faslingiz va oyi. 2) U paytda ob-havo qanday? 3) Qaysi rangdagi kiyim va poyabzallarni kiyasiz?",
+      "sampleResponse": "Benim en sevdiğim mevsim ilkbahar. Nisan ayında hava güneşli ve ılık oluyor, bütün parklar yeşil oluyor. Ben bu mevsimde açık mavi gömlek, siyah pantolon ve rahat beyaz spor ayakkabı giyiyorum. Yağmurlu günlerde ise ince bir ceket ve küçük bir şemsiye alıyorum.",
+      "rubricCriteria": [
+        {
+          "id": "a1_12_w_c1",
+          "labelUz": "Kamida 1 ta fasl, 1 ta oy va 2 ta ob-havo so‘zi (güneşli, yağmurlu, soğuk, sıcak, ılık) to‘g‘ri ishlatilgan.",
+          "labelRu": "Верно употреблены минимум 1 время года, 1 месяц и 2 слова о погоде."
+        },
+        {
+          "id": "a1_12_w_c2",
+          "labelUz": "Kamida 2 ta rang va 2 ta kiyim/aksessuar nomi (gömlek, pantolon, ceket, ayakkabı, şemsiye) qo‘llangan.",
+          "labelRu": "Использовано не менее 2 цветов и 2 предметов одежды или аксессуаров."
+        },
+        {
+          "id": "a1_12_w_c3",
+          "labelUz": "Matn kamida 30 so‘zdan iborat va «yazın / kışın» hamda «elbise / kıyafet» qoidalari saqlangan.",
+          "labelRu": "Объём не менее 30 слов, соблюдены правила yazın/kışın и elbise/kıyafet."
+        }
+      ],
+      "explanation": "Fasl, oy, ob-havo va kiyimlarni bitta qisqa hikoyada jamlash A1 darajada kundalik tasvir ko‘nikmasini mustahkamlaydi.",
+      "explanationRu": "Соединение времён года, погоды, цветов и одежды в одном тексте закрепляет ключевую лексику уровня A1."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a1_12_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "«Kışta» va erkak kiyimi uchun «elbise» ishlatilgan xato gapning to‘g‘ri turkcha variantini tanlang:",
+      "textRu": "Исправьте ошибки «kışta» и «elbise» (для мужской одежды) в предложении:",
+      "sentenceWithError": "Kışta hava çok soğuk, bu yüzden kardeşim Ahmet kendine yeni bir elbise alıyor.",
+      "options": [
+        "Kışta hava çok soğuk, bu yüzden kardeşim Ahmet kendine yeni kıyafet alıyor.",
+        "Kışın hava çok soğuk, bu yüzden kardeşim Ahmet kendine yeni bir elbise alıyor.",
+        "Kışın hava çok sıcak, bu yüzden kardeşim Ahmet kendine eski elbise alıyor.",
+        "Kışın hava çok soğuk, bu yüzden kardeşim Ahmet kendine yeni bir ceket alıyor."
+      ],
+      "correctIndex": 3,
+      "explanation": "«Qishda» = «Kışın» (kışta emas!), erkak kiyimi uchun esa «elbise» (ayollar ko‘ylagi) emas, «ceket / kıyafet» ishlatiladi.",
+      "explanationRu": "«Зимой» — «Kışın», а для мужской одежды вместо «elbise» (платье) говорят «ceket» или «kıyafet».",
+      "explanations": [
+        "«Kışta» noto‘g‘ri — tabiiy turkcha shakl «Kışın».",
+        "Ahmet (erkak kishi) uchun «elbise» (ayollar ko‘ylagi) deyish xato.",
+        "Qishda havo issiq emas va «elbise» xatosi saqlanib qolgan.",
+        "To‘g‘ri! «Kışın» va «yeni bir ceket» har ikki xatoni to‘liq tuzatadi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a1_12_001",
+      "lemma": "kırmızı",
+      "pos": "sıfat",
+      "uz": "qizil",
+      "ru": "красный",
+      "exampleTr": "Vitrindeki o kırmızı ceket bugün indirimde, çok şık duruyor.",
+      "exampleUz": "Vitrinadagi u qizil jaket bugun chegirmada, juda bejirim ko‘rinyapti.",
+      "exampleRu": "Тот красный пиджак на витрине сегодня со скидкой, он очень стильно смотрится.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_002",
+      "lemma": "mavi",
+      "pos": "sıfat",
+      "uz": "ko‘k / moviy",
+      "ru": "синий, голубой",
+      "exampleTr": "Gökyüzü bugün masmavi, deniz de açık mavi görünüyor.",
+      "exampleUz": "Osmon bugun tip-tiniq ko‘k, dengiz ham och moviy ko‘rinyapti.",
+      "exampleRu": "Небо сегодня ярко-голубое, и море выглядит светло-синим.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_003",
+      "lemma": "yeşil",
+      "pos": "sıfat",
+      "uz": "yashil",
+      "ru": "зелёный",
+      "exampleTr": "İlkbaharda bütün ağaçlar ve parklar yeniden yeşil oluyor.",
+      "exampleUz": "Bahorda barcha daraxtlar va bog‘lar qaytadan yashil bo‘ladi.",
+      "exampleRu": "Весной все деревья и парки снова становятся зелёными.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_004",
+      "lemma": "sarı",
+      "pos": "sıfat",
+      "uz": "sariq",
+      "ru": "жёлтый",
+      "exampleTr": "Sonbaharda parktaki bütün ağaçların yaprakları sarı oluyor.",
+      "exampleUz": "Kuzda bog‘dagi barcha daraxtlarning barglari sariq bo‘ladi.",
+      "exampleRu": "Осенью листья всех деревьев в парке становятся жёлтыми.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_005",
+      "lemma": "beyaz",
+      "pos": "sıfat",
+      "uz": "oq",
+      "ru": "белый",
+      "exampleTr": "Kışın kar yağıyor ve bütün sokaklar beyaz oluyor.",
+      "exampleUz": "Qishda qor yog‘adi va barcha ko‘chalar oq bo‘ladi.",
+      "exampleRu": "Зимой идёт снег, и все улицы становятся белыми.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_006",
+      "lemma": "siyah",
+      "pos": "sıfat",
+      "uz": "qora",
+      "ru": "чёрный",
+      "exampleTr": "Resmî toplantılar için genellikle siyah pantolon ve beyaz gömlek giyiyorum.",
+      "exampleUz": "Rasmiy uchrashuvlar uchun odatda qora shim va oq ko‘ylak kiyaman.",
+      "exampleRu": "На официальные встречи я обычно надеваю чёрные брюки и белую рубашку.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_007",
+      "lemma": "gömlek",
+      "pos": "isim",
+      "uz": "ko‘ylak (yoqali klassik ko‘ylak)",
+      "ru": "рубашка, сорочка",
+      "exampleTr": "Bu açık mavi gömlek sana gerçekten çok yakışıyor.",
+      "exampleUz": "Bu och ko‘k ko‘ylak senga rostdan ham juda yarashyapti.",
+      "exampleRu": "Эта светло-голубая рубашка тебе действительно очень идёт.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_008",
+      "lemma": "pantolon",
+      "pos": "isim",
+      "uz": "shim",
+      "ru": "брюки, штаны",
+      "exampleTr": "Bu gri pantolon biraz uzun, terziye götürüyorum.",
+      "exampleUz": "Bu kulrang shim biroz uzun ekan, tikuvchiga olib boryapman.",
+      "exampleRu": "Эти серые брюки немного длинноваты, я несу их к портному.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_009",
+      "lemma": "ceket",
+      "pos": "isim",
+      "uz": "jaket / pidjak",
+      "ru": "куртка, пиджак",
+      "exampleTr": "Akşamları hava serinliyor, yanına ince bir ceket al.",
+      "exampleUz": "Kechqurunlari havo salqinlashyapti, o‘zing bilan yupqa jaket ol.",
+      "exampleRu": "По вечерам становится прохладно, возьми с собой лёгкую куртку.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_010",
+      "lemma": "ayakkabı",
+      "pos": "isim",
+      "uz": "poyabzal / tufli",
+      "ru": "обувь, туфли",
+      "exampleTr": "Uzun yürüyüşler için her zaman rahat spor ayakkabı giyiyorum.",
+      "exampleUz": "Uzoq sayrlar uchun har doim qulay sport poyabzali kiyaman.",
+      "exampleRu": "Для долгих прогулок я всегда надеваю удобную спортивную обувь.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_011",
+      "lemma": "elbise",
+      "pos": "isim",
+      "uz": "libos / ayollar ko‘ylagi",
+      "ru": "платье, одежда",
+      "exampleTr": "Ablam düğün için uzun ve zarif bir elbise seçiyor.",
+      "exampleUz": "Opam to‘y uchun uzun va nafis libos tanlayapti.",
+      "exampleRu": "Моя старшая сестра выбирает длинное и элегантное платье на свадьбу.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_012",
+      "lemma": "şemsiye",
+      "pos": "isim",
+      "uz": "soyabon",
+      "ru": "зонт",
+      "exampleTr": "Bugün hava çok bulutlu, çantana mutlaka şemsiye koy.",
+      "exampleUz": "Bugun havo juda bulutli, sumkangga albatta soyabon sol.",
+      "exampleRu": "Сегодня очень облачно, обязательно положи зонт в сумку.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_013",
+      "lemma": "ilkbahar",
+      "pos": "isim",
+      "uz": "bahor",
+      "ru": "весна",
+      "exampleTr": "Ben ilkbahar mevsimini çok seviyorum çünkü hava ılık oluyor.",
+      "exampleUz": "Men bahor faslini juda yaxshi ko‘raman, chunki havo iliq bo‘ladi.",
+      "exampleRu": "Я очень люблю весну, потому что погода бывает тёплой.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_014",
+      "lemma": "yaz",
+      "pos": "isim",
+      "uz": "yoz",
+      "ru": "лето",
+      "exampleTr": "Yaz mevsiminde Antalya'da hava çok sıcak ve güneşli oluyor.",
+      "exampleUz": "Yoz faslida Antaliyada havo juda issiq va quyoshli bo‘ladi.",
+      "exampleRu": "Летом в Анталье погода бывает очень жаркой и солнечной.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_015",
+      "lemma": "sonbahar",
+      "pos": "isim",
+      "uz": "kuz",
+      "ru": "осень",
+      "exampleTr": "Sonbahar aylarında sık sık hafif rüzgâr ve yağmur oluyor.",
+      "exampleUz": "Kuz oylarida tez-tez mayin shamol va yomg‘ir bo‘ladi.",
+      "exampleRu": "В осенние месяцы часто бывают лёгкий ветер и дождь.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_016",
+      "lemma": "kış",
+      "pos": "isim",
+      "uz": "qish",
+      "ru": "зима",
+      "exampleTr": "Kışın kalın palto, bere ve eldiven olmadan dışarı çıkmıyorum.",
+      "exampleUz": "Qishda qalin palto, bosh kiyim va qo‘lqopsiz tashqariga chiqmayman.",
+      "exampleRu": "Зимой я не выхожу на улицу без тёплого пальто, шапки и перчаток.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_017",
+      "lemma": "şubat",
+      "pos": "isim",
+      "uz": "fevral",
+      "ru": "февраль",
+      "exampleTr": "Kardeşimin doğum günü 14 Şubat'ta, ailece kutluyoruz.",
+      "exampleUz": "Ukamning tug‘ilgan kuni 14-fevralda, oilaviy nishonlaymiz.",
+      "exampleRu": "День рождения моего брата 14 февраля, мы отмечаем его всей семьёй.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_018",
+      "lemma": "nisan",
+      "pos": "isim",
+      "uz": "aprel",
+      "ru": "апрель",
+      "exampleTr": "İstanbul'da nisan ayında bütün parklarda renkli laleler açıyor.",
+      "exampleUz": "Istanbulda aprel oyida barcha bog‘larda rang-barang lolalar ochiladi.",
+      "exampleRu": "В апреле в Стамбуле во всех парках цветут разноцветные тюльпаны.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_019",
+      "lemma": "temmuz",
+      "pos": "isim",
+      "uz": "iyul",
+      "ru": "июль",
+      "exampleTr": "Temmuz ayında üniversiteler tatil oluyor ve köye gidiyoruz.",
+      "exampleUz": "Iyul oyida universitetlar ta’tilga chiqadi va qishloqqa boramiz.",
+      "exampleRu": "В июле в университетах начинаются каникулы, и мы едем в деревню.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_020",
+      "lemma": "yağmurlu",
+      "pos": "sıfat",
+      "uz": "yomg‘irli",
+      "ru": "дождливый",
+      "exampleTr": "Bugün hava çok yağmurlu, otobüs durağında şemsiyeyle bekliyoruz.",
+      "exampleUz": "Bugun havo juda yomg‘irli, avtobus bekatida soyabon bilan kutyapmiz.",
+      "exampleRu": "Сегодня очень дождливая погода, мы ждём на автобусной остановке с зонтами.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_021",
+      "lemma": "güneşli",
+      "pos": "sıfat",
+      "uz": "quyoshli",
+      "ru": "солнечный",
+      "exampleTr": "Yarın hava güneşli ve ılık, sahilde uzun yürüyüş yapıyoruz.",
+      "exampleUz": "Ertaga havo quyoshli va iliq, sohilda uzoq sayr qilamiz.",
+      "exampleRu": "Завтра погода солнечная и тёплая, мы идём на долгую прогулку по набережной.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_12_022",
+      "lemma": "soğuk",
+      "pos": "sıfat",
+      "uz": "sovuq",
+      "ru": "холодный",
+      "exampleTr": "Dışarısı bu sabah çok soğuk, kalın kazak giyin.",
+      "exampleUz": "Tashqari bugun ertalab juda sovuq, qalin sviter kiying.",
+      "exampleRu": "На улице сегодня утром очень холодно, наденьте тёплый свитер.",
+      "topic": "Ranglar, kiyimlar, fasllar, oylar va ob-havo",
+      "cefrLevel": "A1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a1_12_1",
+      "front": "Gömlek",
+      "ipa": "[göm-LEK]",
+      "partOfSpeech": "isim",
+      "backUz": "Ko‘ylak (yoqali klassik ko‘ylak)",
+      "backRu": "Рубашка, сорочка",
+      "example": "Beyaz gömlek ve siyah pantolon giyiyorum.",
+      "exampleUz": "Oq ko‘ylak va qora shim kiyyapman.",
+      "exampleRu": "Я надеваю белую рубашку и чёрные брюки."
+    },
+    {
+      "id": "fc_tr_a1_12_2",
+      "front": "Ayakkabı",
+      "ipa": "[a-yak-ka-BI]",
+      "partOfSpeech": "isim",
+      "backUz": "Poyabzal / tufli",
+      "backRu": "Обувь, туфли",
+      "example": "Uzun yürüyüş için rahat spor ayakkabı giyiyorum.",
+      "exampleUz": "Uzoq sayr uchun qulay sport poyabzali kiyaman.",
+      "exampleRu": "Для долгой прогулки я надеваю удобные кроссовки."
+    },
+    {
+      "id": "fc_tr_a1_12_3",
+      "front": "Elbise",
+      "ipa": "[el-bi-SE]",
+      "partOfSpeech": "isim",
+      "backUz": "Ayollar ko‘ylagi / libos (umumiy kiyim = kıyafet)",
+      "backRu": "Женское платье (общая одежда = kıyafet)",
+      "example": "Ablam düğün için uzun kırmızı bir elbise seçiyor.",
+      "exampleUz": "Opam to‘y uchun uzun qizil libos tanlayapti.",
+      "exampleRu": "Старшая сестра выбирает длинное красное платье на свадьбу."
+    },
+    {
+      "id": "fc_tr_a1_12_4",
+      "front": "Şemsiye",
+      "ipa": "[şem-si-YE]",
+      "partOfSpeech": "isim",
+      "backUz": "Soyabon",
+      "backRu": "Зонт",
+      "example": "Yağmurlu günlerde çantamda her zaman küçük şemsiye var.",
+      "exampleUz": "Yomg‘irli kunlarda sumkamda har doim kichik soyabon bor.",
+      "exampleRu": "В дождливые дни у меня в сумке всегда есть маленький зонт."
+    },
+    {
+      "id": "fc_tr_a1_12_5",
+      "front": "İlkbahar",
+      "ipa": "[ilk-ba-HAR]",
+      "partOfSpeech": "isim",
+      "backUz": "Bahor fasli",
+      "backRu": "Весна",
+      "example": "İlkbaharda hava ılık oluyor ve parklar yeşil oluyor.",
+      "exampleUz": "Bahorda havo iliq bo‘ladi va bog‘lar yashil bo‘ladi.",
+      "exampleRu": "Весной погода тёплая, а парки становятся зелёными."
+    },
+    {
+      "id": "fc_tr_a1_12_6",
+      "front": "Sonbahar",
+      "ipa": "[son-ba-HAR]",
+      "partOfSpeech": "isim",
+      "backUz": "Kuz fasli",
+      "backRu": "Осень",
+      "example": "Sonbaharda ağaçların yaprakları sarı oluyor.",
+      "exampleUz": "Kuzda daraxtlarning barglari sariq bo‘ladi.",
+      "exampleRu": "Осенью листья деревьев становятся жёлтыми."
+    },
+    {
+      "id": "fc_tr_a1_12_7",
+      "front": "Yağmurlu",
+      "ipa": "[yaa-mur-LU]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Yomg‘irli",
+      "backRu": "Дождливый",
+      "example": "Öğleden sonra hava yağmurlu ve biraz serin.",
+      "exampleUz": "Tushdan keyin havo yomg‘irli va biroz salqin.",
+      "exampleRu": "После обеда погода дождливая и немного прохладная."
+    },
+    {
+      "id": "fc_tr_a1_12_8",
+      "front": "Güneşli",
+      "ipa": "[gü-neş-Lİ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Quyoshli",
+      "backRu": "Солнечный",
+      "example": "Temmuz ayında hava çok güneşli ve sıcak oluyor.",
+      "exampleUz": "Iyul oyida havo juda quyoshli va issiq bo‘ladi.",
+      "exampleRu": "В июле погода бывает очень солнечной и жаркой."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a1_12_m1",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Qaysi qatorda qarama-qarshi ma’noli turkcha tasvir sifatlari barchasi to‘g‘ri juftlangan?",
+      "textRu": "В какой строке все пары турецких антонимичных прилагательных составлены правильно?",
+      "options": [
+        "sıcak – güneşli, büyük – yeni, kolay – mavi",
+        "büyük – küçük, eski – yeni, sıcak – soğuk, kolay – zor",
+        "kırmızı – beyaz, yaşlı – soğuk, ince – sarı",
+        "yağmurlu – ılık, eski – kolay, siyah – uzun"
+      ],
+      "correctIndex": 1,
+      "explanation": "büyük/küçük (katta/kichik), eski/yeni (eski/yangi), sıcak/soğuk (issiq/sovuq), kolay/zor (oson/qiyin).",
+      "explanationRu": "büyük–küçük (большой–маленький), eski–yeni (старый–новый), sıcak–soğuk (горячий–холодный), kolay–zor (лёгкий–трудный).",
+      "explanations": [
+        "«sıcak – güneşli» zid ma’noli emas, «kolay – mavi» ham mos juft emas.",
+        "To‘g‘ri! Barcha 4 juftlik aniq qarama-qarshi sifatlardan iborat.",
+        "«yaşlı – soğuk» va «ince – sarı» antonim juftlar emas.",
+        "«eski – kolay» va «siyah – uzun» bir-biriga zid sifatlar emas."
+      ]
+    },
+    {
+      "id": "q_tr_a1_12_m2",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "«Fevral — qish oyi, aprel — bahor oyi, iyul — yoz oyi» jumlasining to‘g‘ri turkcha muqobili qaysi?",
+      "textRu": "Какой турецкий вариант точно передаёт «Февраль — зимний месяц, апрель — весенний, июль — летний»?",
+      "options": [
+        "Nisan kış ayı, temmuz ilkbahar ayı, şubat yaz ayı.",
+        "Şubat sonbahar ayı, nisan kış ayı, temmuz ilkbahar ayı.",
+        "Şubat kış ayı, nisan ilkbahar ayı, temmuz yaz ayı.",
+        "Temmuz kış ayı, şubat ilkbahar ayı, nisan sonbahar ayı."
+      ],
+      "correctIndex": 2,
+      "explanation": "şubat = fevral (qish), nisan = aprel (bahor), temmuz = iyul (yoz).",
+      "explanationRu": "şubat — февраль (зима), nisan — апрель (весна), temmuz — июль (лето).",
+      "explanations": [
+        "Nisan (aprel) qish oyi emas, temmuz (iyul) esa bahor oyi emas.",
+        "Şubat (fevral) kuz oyi emas, qish oyi.",
+        "To‘g‘ri! Barcha uch oy o‘z fasli bilan aniq juftlangan.",
+        "Temmuz — yoz oyi, qish emas."
+      ]
+    },
+    {
+      "id": "q_tr_a1_12_m3",
+      "skillDomain": "reading",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emel: Bugün hava çok bulutlu ve rüzgârlı. Ne giyiyorsun?",
+        "Sardor: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Bulutli va shamolli ob-havo haqidagi savolga mazmunan eng mos javobni tanlang:",
+      "textRu": "Выберите наиболее подходящий по смыслу ответ на вопрос о пасмурной и ветреной погоде:",
+      "options": [
+        "İnce bir ceket giyiyorum ve çantama şemsiye koyuyorum.",
+        "Temmuz ayında hava çok sıcak ve güneşli oluyor.",
+        "Bugün hava çok sıcak, bu yüzden kalın kışlık palto giyiyorum.",
+        "Dört mevsim ilkbahar, yaz, sonbahar ve kış."
+      ],
+      "correctIndex": 0,
+      "explanation": "Bulutli va shamolli kunda yupqa jaket kiyib, sumkaga soyabon solish eng mantiqiy javobdir.",
+      "explanationRu": "В облачную и ветреную погоду логично надеть куртку и взять с собой зонт.",
+      "explanations": [
+        "To‘g‘ri! Bulutli-shamolli havoga mos kiyim (ceket) va aksessuar (şemsiye).",
+        "Bu javob «Ne giyiyorsun?» (Nima kiyyapsan?) savoliga javob bermaydi.",
+        "Issiq havoda qalin qishki palto kiyish mantiqqa zid.",
+        "Fasllar ro‘yxati savolga javob bo‘lmaydi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a1_12_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Mustahkamlash: Turk tilida «elbise» so‘zi kundalik nutqda ko‘pincha nimani bildiradi va umumiy kiyim-kechak qanday ataladi?",
+    "textRu": "Закрепление: что обычно означает «elbise» в повседневной турецкой речи и как называется одежда вообще?",
+    "options": [
+      "Elbise — faqat qishki poyabzal; umumiy kiyim — şemsiye.",
+      "Elbise — erkaklar shimi; ayol kiyimi — pantolon.",
+      "Elbise — fasl nomi; kiyim uchun — mevsim.",
+      "Elbise — ayollar ko‘ylagi; umumiy kiyim-kechak — kıyafet / giysi."
+    ],
+    "correctIndex": 3,
+    "explanation": "Turk tilida «elbise» ayollar ko‘ylagini bildiradi; erkak kiyimi yoki umumiy kiyim-kechak uchun «kıyafet / giysi» ishlatiladi.",
+    "explanationRu": "«Elbise» в турецком — женское платье, а общая одежда — «kıyafet / giysi».",
+    "explanations": [
+      "Poyabzal — «ayakkabı», soyabon — «şemsiye».",
+      "Shim — «pantolon», «elbise» emas.",
+      "Fasl — «mevsim», kiyim emas.",
+      "To‘g‘ri! «elbise» (ayollar ko‘ylagi) vs «kıyafet / giysi» (umumiy kiyim)."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "elbise",
+      "turkishMeaningUz": "ayollar ko‘ylagi (umumiy kiyim — «kıyafet» / «giysi»)",
+      "turkishMeaningRu": "женское платье (одежда вообще — «kıyafet» / «giysi»)",
+      "uzbekLookalike": "libos",
+      "uzbekMeaning": "erkak va ayollar uchun umumiy kiyim",
+      "exampleTr": "Ablam düğün için uzun bir elbise seçiyor, ben ise yeni kıyafet alıyorum."
+    }
+  ],
+  "coversAuditGaps": [
+    "Months, seasons & weather",
+    "Colors, shapes & basic descriptive adjectives (big/small, old/new, hot/cold, easy/hard)",
+    "Clothing & accessories"
+  ],
+  "culturalNoteUz": "Turkiyada aprel oyida Istanbulning barcha katta bog‘larida (ayniqsa Emirgan va Gülhane bog‘larida) mashhur «Lale Festivali» (Lola festivali) o‘tkazilib, millionlab qizil, sariq va binafsha lolalar ochiladi.",
+  "culturalNoteRu": "Каждый апрель в больших парках Стамбула (особенно в Эмиргане и Гюльхане) проходит знаменитый Фестиваль тюльпанов («Lale Festivali»), когда расцветают миллионы разноцветных тюльпанов.",
+  "reviewStatus": "published"
+}

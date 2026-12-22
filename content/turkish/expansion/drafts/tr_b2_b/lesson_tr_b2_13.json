@@ -1,0 +1,1176 @@
+{
+  "id": "lesson_tr_b2_13",
+  "skillId": "skill_tr_writing",
+  "skillDomain": "writing",
+  "cefrLevel": "B2",
+  "estimatedMinutes": 28,
+  "episodeTitle": "13-qism · Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+  "title": "Rasmiy ariza (dilekçe), korporativ faoliyat hisoboti va xizmat yozishmalari",
+  "titleRu": "Официальное заявление (dilekçe), корпоративный отчёт и служебная переписка",
+  "summary": "Davlat idoralariga yo‘llanadigan rasmiy dilekçe va üst yazı me’moriyati (makam, sayı, ilgi, hitap, ek, kaşe, mühür, ıslak/elektronik imza), ast-üst muloqot iyerarxiyasi (gereğini arz ederim vs rica ederim), korporativ faaliyet raporu va yönetici özeti yozish, ma’lumotlar tahlili (veri analizi, çizelge, performans göstergesi) hamda B2 darajali shaxssiz majhul, ikki karra orttirma va rasmiy bog‘lovchilar (ne var ki, buna karşılık, -dığı takdirde, oysaki).",
+  "summaryRu": "Архитектура официального заявления (dilekçe) и сопроводительного письма (üst yazı): makam, sayı, ilgi, hitap, ek, kaşe, mühür, собственноручная и электронная подпись; субординация формул (gereğini arz ederim vs rica ederim); составление корпоративного отчёта (faaliyet raporu) и резюме для руководства (yönetici özeti) с анализом данных и KPI, а также безличный пассив, двойной каузатив и союзы высокого регистра B2.",
+  "canDoUz": "Davlat muassasasi yoki korporativ rahbariyatga TDK va rasmiy ish yuritish standartlariga to‘liq mos dilekçe, üst yazı hamda ko‘rsatkichlarga asoslangan yönetici özeti (150+ so‘z) yoza olaman, hujjat aylanishi bosqichlari va imzo-tasdiq jarayonlarini aniq bayon qila olaman.",
+  "canDoRu": "Могу составлять официальные заявления (dilekçe), сопроводительные письма (üst yazı) и аналитические резюме корпоративных отчётов (150+ слов) в полном соответствии со стандартами турецкого делопроизводства, точно применяя формулы субординации и официальную терминологию документооборота.",
+  "sceneVisualId": "scene_legal_office",
+  "sceneVisualAltUz": "Huquq va ma’muriy ishlar bo‘limida to‘rt mutaxassisning rasmiy ariza paketi, elektron imzo hujjatlari va choraklik faoliyat hisoboti jadvalini muhokama qilayotgan sahnasi.",
+  "sceneVisualAltRu": "Четверо специалистов юридико-административного отдела обсуждают пакет официального заявления, документы с электронной подписью и таблицу квартального отчёта о деятельности.",
+  "hookUz": "Turkiyada vazirlikka yoki bosh direktorga xat yozayotganda bitta noto‘g‘ri yakuniy ibora — «arz ederim» o‘rniga «rica ederim» deb qo‘yish — butun rasmiy yozishma ohangini buzib qo‘yishi mumkin! Bugun Nilüfer, Tolga, Pınar va Hakan bilan huquqiy-ma’muriy ofisda ham rasmiy dilekçe hamda üst yazı tayyorlaymiz, ham choraklik faaliyet raporu raqamlarini B2 akademik-korporativ uslubda tahlil qilamiz.",
+  "hookRu": "В турецком делопроизводстве одна неверная концовка — «rica ederim» вместо «arz ederim» при обращении в вышестоящую инстанцию — нарушает официальный этикет! Сегодня вместе с Нилюфер, Толгой, Пынар и Хаканом в юридическом офисе мы оформим официальный пакет dilekçe и üst yazı и проанализируем показатели квартального корпоративного отчёта на уровне B2.",
+  "dialogueAudioId": "audio_tr_b2_13",
+  "dialogueLines": [
+    {
+      "speaker": "Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın, arkadaşlar. İl Ticaret Müdürlüğü makamına sunacağımız depo genişletme dilekçesi ile üçüncü çeyrek faaliyet raporunun son kontrolünü bugün tamamlamalıyız. Önce üst yazıdaki sayı ve ilgi bölümleri doğrulandı mı?",
+      "uz": "Xayrli tong, hamkasblar. Viloyat savdo boshqarmasiga taqdim etadigan omborni kengaytirish arizamiz hamda uchinchi chorak faoliyat hisobotining yakuniy tekshiruvini bugun tugatishimiz kerak. Avvalo kuzatuv xatidagi ro‘yxat raqami va asos hujjat bandlari tasdiqlandimi?",
+      "ru": "Доброе утро, коллеги. Сегодня мы должны завершить финальную проверку заявления о расширении склада для Управления торговли и отчёта о деятельности за третий квартал. Прежде всего, проверены ли графы исходящего номера и ссылки в сопроводительном письме?"
+    },
+    {
+      "speaker": "Pınar",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Evet, Nilüfer Hanım, geçen ay kurumdan gelen resmî yazının tarih ve sayısını ilgi kısmına işledim; ayrıca dilekçe hakkı kapsamında talep ettiğimiz ek süreyi net biçimde gerekçelendirdim. Ne var ki şube temsilcisinin hazırladığı ilk taslakta hitap ve kapanış ifadesi hatalıydı.",
+      "uz": "Ha, Nilüfer xonim, o‘tgan oy idoradan kelgan rasmiy xatning sana va raqamini «ilgi» qismiga kiritdim; shuningdek, ariza bilan murojaat huquqi doirasida so‘rayotgan qo‘shimcha muddatni aniq asosladim. Biroq filial vakili tayyorlagan ilk qoralamada murojaat va yakun iborasi xato yozilgan edi.",
+      "ru": "Да, Нилюфер-ханым, я внесла дату и номер официального письма, пришедшего из ведомства в прошлом месяце, в графу «ilgi», а также чётко обосновала запрашиваемое продление срока в рамках права на обращение. Однако в первом черновике филиала обращение и концовка были ошибочными."
+    },
+    {
+      "speaker": "Tolga",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Nasıl bir hata vardı, Pınar? Üst makama yazılan bir metinde «gereğini rica ederim» ifadesini mi kullanmışlar? Oysaki resmî yazışma kurallarına göre asttan üst onay merciine gönderilen belgelerde kesinlikle «gereğini arz ederim» denilir.",
+      "uz": "Qanday xato bor edi, Pınar? Yuqori idoraga yozilgan matnda «gereğini rica ederim» iborasini ishlatib yuborishibdimi? Vaholanki, rasmiy yozishma qoidalariga ko‘ra quyidan yuqori tasdiqlovchi organga yuboriladigan hujjatlarda albatta «gereğini arz ederim» deyiladi.",
+      "ru": "Какая там была ошибка, Пынар? Неужели в письме в вышестоящую инстанцию написали «gereğini rica ederim»? Ведь по правилам официальной переписки в документах, направляемых вышестоящему органу, обязательно пишется «gereğini arz ederim»."
+    },
+    {
+      "speaker": "Pınar",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Tam isabet, Tolga! Üstelik «Sayın Yetkili» yerine doğrudan «İl Ticaret Müdürlüğü Makamına» başlığını yerleştirdim ve kapanışı «bilgilerinize sunar, gereğini saygılarımla arz ederim» şeklinde düzelttim. Şube müdürü yoğunluktan bu ayrıntıyı gözden kaçırmış olmalıdır.",
+      "uz": "Xuddi topding, Tolga! Buning ustiga «Sayın Yetkili» o‘rniga bevosita «İl Ticaret Müdürlüğü Makamına» sarlavhasini qo‘ydim va yakunini «bilgilerinize sunar, gereğini saygılarımla arz ederim» shaklida tuzatdim. Filial mudiri ish ko‘pligidan bu tafsilotni e’tibordan qochirgan bo‘lsa kerak.",
+      "ru": "Точно в цель, Толга! Более того, вместо «Sayın Yetkili» я поставила прямую шапку «İl Ticaret Müdürlüğü Makamına» и исправила концовку на «bilgilerinize sunar, gereğini saygılarımla arz ederim». Директор филиала, должно быть, упустил эту деталь из-за загруженности."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Ekler konusunda da dikkatli olalım. Yönetmelik uyarınca ticaret sicili ve güncellenmiş yetki belgesini noter aracılığıyla onaylattırdık; şirket kaşesi ile ıslak imza taşıyan asıl nüshayı da dosyaya ekledik. Buna karşılık, yeni depo adresine ait ikametgâh ve tebligat kaydı henüz sisteme düşmemiş.",
+      "uz": "Ilovalar borasida ham ehtiyotkor bo‘laylik. Nizom talabiga ko‘ra savdo reyestri va yangilangan vakolat guvohnomasini notarius orqali tasdiqlattirdik; korxona shtampi va jonli imzo qo‘yilgan asl nusxani ham jildga qo‘shdik. Bunga qarshi, yangi ombor manziliga oid ro‘yxat va rasmiy xabarnoma manzili hali tizimga tushmabdi.",
+      "ru": "С приложениями тоже нужно быть внимательными. Согласно регламенту, мы заверили у нотариуса выписку из торгового реестра и обновлённое свидетельство о полномочиях и подшили в дело оригинал со штампом компании и собственноручной подписью. Напротив, запись адреса нового склада и адрес официальных уведомлений ещё не отразились в системе."
+    },
+    {
+      "speaker": "Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok önemli bir eksiklik yakalamışsın, Hakan. Tebligat adresi güncel olmadığı takdirde müdürlüğün göndereceği resmî bildirge elimize zamanında ulaşmaz ve süreç aksar. İdari işler uzmanı eliyle kaydı bugün ivedilikle güncellettirip onaylı suretini ekli belgeler arasına koyduralım.",
+      "uz": "Juda muhim kamchilikni topibsan, Hakan. Rasmiy xabarnoma manzili yangilanmagan taqdirda boshqarma yuboradigan rasmiy xabar qo‘limizga o‘z vaqtida yetib kelmaydi va jarayon cho‘ziladi. Ma’muriy ishlar mutaxassisi orqali yozuvni bugun zudlik bilan yangilattirib, tasdiqlangan nusxasini ilova qilingan hujjatlar safiga qo‘ydiraylik.",
+      "ru": "Ты заметил очень важный пробел, Хакан. Если адрес для официальных уведомлений не актуализирован, официальное извещение управления не дойдёт до нас вовремя и процесс затормозится. Давайте сегодня же в срочном порядке обновим запись через специалиста административного отдела и приложим заверенную копию."
+    },
+    {
+      "speaker": "Tolga",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bu arada üçüncü çeyrek faaliyet raporunun yönetici özetini ve veri analizi çizelgesini bitirdim. Elektronik imza kullanımına geçtiğimizden beri ortalama evrak onay süresi kırk altı saatten on sekiz saate indi; bu da yüzde altmış bir oranında hızlanma anlamına geliyor.",
+      "uz": "Shu orada uchinchi chorak faoliyat hisobotining rahbarlik xulosasi va ma’lumotlar tahlili jadvalini yakunladim. Elektron raqamli imzoga o‘tganimizdan beri hujjatlarni tasdiqlashning o‘rtacha muddati qirq olti soatdan o‘n sakkiz soatga tushdi; bu esa oltmish bir foizlik tezlashuv demakdir.",
+      "ru": "Между тем я завершил резюме для руководства и таблицу анализа данных для отчёта за третий квартал. С момента перехода на электронную подпись среднее время согласования документов сократилось с сорока шести часов до восемнадцати, что означает ускорение на шестьдесят один процент."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Rakamlar gerçekten etkileyici, kuşkusuz yönetim kurulu bu performans göstergesini olumlu karşılayacaktır. Peki dijital arşivleme tarafında durum nasıl? Geçen çeyrekte bölge ofislerinden gelen tutanakların yüzde on dokuzu eksik paraf yüzünden iade edilmişti.",
+      "uz": "Raqamlar chindan ham ta’sirli, shubhasiz boshqaruv kengashi bu samaradorlik ko‘rsatkichini ijobiy kutib oladi. Xo‘sh, raqamli arxivlash tarafida vaziyat qanday? O‘tgan chorakda hududiy ofislardan kelgan bayonnomalarning o‘n to‘qqiz foizi qisqa kelishuv imzosi yetishmagani uchun qaytarilgan edi.",
+      "ru": "Цифры действительно впечатляют, несомненно, совет директоров положительно оценит этот показатель эффективности. А как обстоят дела с цифровым архивированием? В прошлом квартале девятнадцать процентов протоколов из региональных офисов были возвращены из-за отсутствия визы согласования."
+    },
+    {
+      "speaker": "Tolga",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Her ne kadar arşiv doğruluk oranı yüzde doksan altı virgül dörde yükselse de iki bölge şubesinde toplantı sonrası tutanak tutma alışkanlığı hâlâ oturmamış. Çizelgede bu yüzde on dörtlük gecikme payını özellikle vurguladım ki muhatap birimler gerekli önlemi alsın.",
+      "uz": "Arxiv aniqlik darajasi to‘qson olti butun to‘rt foizga ko‘tarilgan bo‘lsa-da, ikkita hududiy filialda yig‘ilishdan so‘ng bayonnoma tuzish odati hali to‘liq shakllanmabdi. Jadvalda ushbu o‘n to‘rt foizlik kechikish ulushini alohida ajratib ko‘rsatdimki, tegishli bo‘limlar zarur chorani ko‘rsin.",
+      "ru": "Хотя точность архивирования выросла до девяноста шести целых четырёх десятых процента, в двух региональных филиалах практика составления протоколов после совещаний всё ещё не устоялась. В таблице я особо выделил эту долю задержек в четырнадцать процентов, чтобы ответственные подразделения приняли меры."
+    },
+    {
+      "speaker": "Pınar",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kurumsal yazışma kılavuzumuza göre önce ilgili birim müdürünün parafı alınır, ardından belge elektronik imza ile onaylanarak dijital arşive dosyalanır. Bu akış şemasını yönetici özetinin son paragrafına eklersek muhataplar için çok daha açıklayıcı olur.",
+      "uz": "Korporativ yozishma qo‘llanmamizga ko‘ra avvalo tegishli bo‘lim boshlig‘ining qisqa kelishuv imzosi olinadi, so‘ng hujjat elektron imzo bilan tasdiqlanib, raqamli arxivga jildlanadi. Shu ketma-ketlikni rahbarlik xulosasining oxirgi xatboshisiga qo‘shsak, adresatlar uchun ancha tushunarli bo‘ladi.",
+      "ru": "Согласно нашему регламенту корпоративной переписки, сначала ставится виза руководителя профильного отдела, затем документ утверждается электронной подписью и подшивается в цифровой архив. Если добавить эту схему в последний абзац резюме, для адресатов всё станет гораздо яснее."
+    },
+    {
+      "speaker": "Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika öneri, Pınar. Raporun son hâlini öğleden önce dış mali danışmanımıza incelettirip saat on beşte genel müdüre elektronik imza ve kurum mührü onayı için sunalım; böylece hem dilekçe paketimiz hem faaliyet raporumuz eksiksiz biçimde kayda geçer.",
+      "uz": "Ajoyib taklif, Pınar. Hisobotning yakuniy ko‘rinishini tushdan oldin tashqi moliyaviy maslahatchimizga tekshirtirib, soat o‘n beshda bosh direktorga elektron imzo va muassasa muhri tasdig‘i uchun taqdim etaylik; shunda ham ariza paketimiz, ham faoliyat hisobotimiz bekamu ko‘st qayd etiladi.",
+      "ru": "Отличное предложение, Пынар. До обеда передадим итоговый вариант отчёта на проверку нашему внешнему финансовому консультанту, а в пятнадцать часов представим генеральному директору для электронной подписи и утверждения печатью организации; так и пакет заявления, и отчёт будут оформлены безупречно."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Anlaştık. Ben şimdi tebligat kaydını güncelletip ekli evrak listesini son kez kontrol ediyorum; saat on dörtte bütün dosyaları paraflanmış olarak masanızda görebilirsiniz.",
+      "uz": "Kelishdik. Men hozir rasmiy xabarnoma yozuvini yangilatib, ilova qilingan hujjatlar ro‘yxatini oxirgi marta tekshiraman; soat o‘n to‘rtda barcha jildlarni kelishuv imzosi bilan stolingizda ko‘rasiz.",
+      "ru": "Договорились. Я сейчас организую обновление адреса уведомлений и в последний раз проверю опись приложенных документов; в четырнадцать часов все папки с визами согласования будут у вас на столе."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b2_13_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Huquq va ma’muriy ishlar bo‘limidagi suhbatga ko‘ra hujjatlar paketini yuborishdan oldin qaysi kamchiliklarni zudlik bilan bartaraf etish va hisobotda nimani aks ettirishga kelishib olindi?",
+    "textRu": "Согласно беседе в юридико-административном отделе, какие пробелы решили срочно устранить перед отправкой пакета и что отразить в отчёте?",
+    "options": [
+      "Elektron imzodan voz kechib barcha hisobotlarni faqat qog‘oz arxivga o‘tkazish va «rica ederim» yakunini saqlab qolish",
+      "Yangi omborning rasmiy xabarnoma manzilini («tebligat») zudlik bilan yangilattirish, hisobotni tashqi maslahatchiga tekshirtirish va rahbarlik xulosasiga («yönetici özeti») qisqa kelishuv imzosi→e-imza→arxivlash tartibini kiritish",
+      "Savdo reyestri hamda vakolat guvohnomasini («yetki belgesi») notariusdan bekor qildirish va ikki hududiy filialdagi 14% kechikishni jadvaldan olib tashlash",
+      "Arizani («dilekçe») to‘g‘ridan-to‘g‘ri bosh direktorga emas, avval filial mudiriga qaytarish va tasdiqlash muddatini 46 soatgacha uzaytirish"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hakan yangi omborning tebligat yozuvi tizimga tushmaganini aytadi va Nilüfer uni «ivedilikle güncellettirip» qo‘shishni, hisobotni tashqi maslahatchiga «incelettirip» taqdim etishni, Pınar esa yönetici özetiga paraf → elektronik imza → dijital arşiv oqimini kiritishni taklif qiladi.",
+    "explanationRu": "Хакан указывает на необновлённый адрес уведомлений (tebligat), Нилюфер поручает срочно обновить его и передать отчёт на проверку внешнему консультанту, а Пынар предлагает добавить в резюме схему «виза → электронная подпись → архив».",
+    "explanations": [
+      "Aksincha, elektronik imza hujjat tasdig‘ini 61% ga tezlashtirgan, yuqori makamga esa «rica ederim» emas, «arz ederim» yoziladi.",
+      "To‘g‘ri! Suhbatdagi barcha amaliy qarorlar (tebligat yangilash, tashqi tekshiruv va yönetici özeti qo‘shimchasi) aniq jamlangan.",
+      "Yetki belgesi allaqachon notariusda tasdiqlattirilgan, 14% kechikish esa muhatap bo‘limlar chora ko‘rishi uchun ataylab jadvalda ko‘rsatilgan.",
+      "46 soat — elektron imzoga o‘tishdan oldingi eski ko‘rsatkich bo‘lib, u 18 soatgacha qisqartirilgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Resmî Yazışma · 6 ustunli me’moriyat",
+      "badgeRu": "Официальная переписка · 6 элементов",
+      "title": "Turkcha dilekçe va üst yazı ning rasmiy tuzilmasi",
+      "titleRu": "Официальная архитектура турецкого dilekçe и üst yazı",
+      "turkishText": "Makam başlığı → Sayı / Konu / İlgi → Gerekçeli metin → Gereğini arz ederim → Islak / Elektronik imza + Kaşe → Ekler",
+      "pronunciation": "«İl Ticaret Müdürlüğü Makamına · Sayı · Konu · İlgi · Ekler»",
+      "uzExplanation": "Turkiyada idoraviy xat («resmî yazı») va ariza («dilekçe») qat’iy ketma-ketlikka tayanadi: eng tepada murojaat qilinayotgan «makam» nomi, so‘ng hujjat raqami («Sayı»), mavzu («Konu») va avvalgi xatga havola («İlgi»), asosli matn, iyerarxiyaga mos yakun, «ıslak imza» yoki «elektronik imza» hamda «ekli» hujjatlar ro‘yxati yoziladi.",
+      "ruExplanation": "Турецкое официальное письмо (resmî yazı) и заявление (dilekçe) имеют строгую структуру: наименование инстанции (makam), номер (Sayı), тема (Konu), ссылка на предыдущий документ (İlgi), мотивированный текст, формула вежливости по субординации, подпись/печать и перечень приложений (Ekler)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Iyerarxiya va shaxssiz majhul · B2",
+      "badgeRu": "Субординация и безличный пассив · B2",
+      "title": "Arz vs Rica, -dığı takdirde va shaxssiz rasmiy uslub",
+      "titleRu": "Arz vs Rica, союз -dığı takdirde и безличный официальный стиль",
+      "turkishText": "Ast → Üst: gereğini arz ederim  |  Üst → Ast: gereğini rica ederim  |  Eşit: arz ve rica ederim  |  ... -dığı takdirde işleme alınır",
+      "pronunciation": "[ge-re-Yİ-ni ARZ e-de-rim · -dı-ĞI tak-dir-DE · iş-le-ME a-lı-nır]",
+      "uzExplanation": "Rasmiy uslubda fuqaro yoki quyi bo‘lim yuqori organga doim «arz ederim / bilgilerinize sunarım» yozadi; yuqori idora quyiga «rica ederim» deydi. Shart qo‘yishda «-sa» o‘rniga rasmiy «-dığı takdirde» (bajarilgan taqdirda) va betaraf qoida uchun shaxssiz majhul («incelenir, dosyalanır, arşivlenir») ishlatiladi.",
+      "ruExplanation": "В деловом этикете нижестоящий орган или гражданин всегда пишет «arz ederim / bilgilerinize sunarım», а вышестоящий — «rica ederim». Для официальных условий используется оборот «-dığı takdirde» («в случае если»), а для процедур — безличный пассив («incelenir, dosyalanır, arşivlenir»)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Korporativ hisobot sintaksisi · B2",
+      "badgeRu": "Синтаксис корпоративного отчёта · B2",
+      "title": "Faaliyet raporu: raqam sharhi, ziddiyat va ikki karra orttirma",
+      "titleRu": "Корпоративный отчёт: цифры, контраст и двойной каузатив",
+      "turkishText": "her ne kadar ... -sa da · ne var ki · buna karşılık · oysaki  |  notere onaylattırılmak · dış uzmana incelettirilmek",
+      "pronunciation": "[ne VAR ki · bu-na kar-şı-LIK · OY-sa-ki · o-nay-lat-tı-rıl-MAK]",
+      "uzExplanation": "Korporativ «faaliyet raporu» va «yönetici özeti» da quruq raqam sanash yetarli emas: yutuq va muammoni «her ne kadar oran yükselse de ...», «ne var ki ...» va «buna karşılık ...» bilan muvozanatlang; tashqi organ orqali tasdiqlashni esa ikki karra orttirma + majhul («notere onaylattırılmış yetki belgesi») bilan aniq ifodalang.",
+      "ruExplanation": "В отчётах («faaliyet raporu», «yönetici özeti») показатели балансируют уступительными связками «her ne kadar ... -sa da», «ne var ki», «buna karşılık», «oysaki». Внешнее заверение через третьих лиц точно передаётся двойным каузативом в пассиве («notere onaylattırılmış»)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Hujjat aylanishi leksikasi · B2",
+      "badgeRu": "Лексика документооборота · B2",
+      "title": "Imzo, kelishuv, bayonnoma va hisobot atamalari",
+      "titleRu": "Термины подписания, согласования, протоколов и отчётов",
+      "turkishText": "üst yazı · onay mercii · paraf · tutanak tutmak · yetki belgesi · ikametgâh · bildirge · çizelge · veri analizi · performans göstergesi · ivedilikle · muhatap",
+      "pronunciation": "[o-NAY mer-ci-i · pa-RAF · tu-ta-NAK · i-ka:-met-GÂH · i-ve-di-LİK-le · mu-ha:-TAP]",
+      "uzExplanation": "«paraf» — hujjat imzoga kirishidan oldin bo‘lim mas’ullari qo‘yadigan qisqa kelishuv imzosi; «kaşe» — kompaniya shtampi, «mühür» — davlat idorasi gerbli muhri; «üst yazı» — ilovalarni yuboruvchi kuzatuv xati; «ivedilikle» — zudlik bilan; «muhatap» — xat yo‘llangan adresat yoki mas’ul tomon.",
+      "ruExplanation": "«paraf» — виза согласования перед финальной подписью; «kaşe» — штамп компании, «mühür» — гербовая печать ведомства; «üst yazı» — сопроводительное письмо; «ivedilikle» — незамедлительно; «muhatap» — адресат, контрагент."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Rasmiy uslub farqlari",
+      "badgeRu": "Узбекский ↔ Турецкий · Тонкости делопроизводства",
+      "title": "«Rica ederim» tuzog‘i, «resmî/ikametgâh» imlosi va ergash gap o‘rni",
+      "titleRu": "Ловушка «rica ederim», циркумфлекс TDK и порядок придаточных",
+      "turkishText": "Gereğini saygılarımla arz ederim.  |  Ekli çizelgede yer alan performans göstergeleri  |  resmî yazışma · ikametgâh",
+      "pronunciation": "O‘zbekcha «iltimos qilaman» ≠ har doim «rica ederim»! · TDK: resmî, ikametgâh!",
+      "uzExplanation": "1) O‘zbek tilida rahbarga «iltimos qilaman» deyish juda hurmatli sanaladi, lekin turkcha rasmiy arizada yuqori organga «rica ederim» deyish buyruq ohangiga o‘xshab qoladi — doim «arz ederim» yozing! 2) Turkchada uzun aniqlovchi («ekli çizelgede yer alan») otdan OLDIN keladi. 3) TDK imlosida «resmî» va «ikametgâh» so‘zlarida şapka («î/â») saqlanadi.",
+      "ruExplanation": "1) В узбекском «iltimos qilaman» вежливо к начальнику, но в турецких официальных письмах «rica ederim» используют сверху вниз; гражданин и подчинённый пишут «arz ederim». 2) Причастный оборот всегда стоит ПЕРЕД определяемым словом. 3) По нормам TDK в словах «resmî» и «ikametgâh» пишется циркумфлекс.",
+      "wrongUzbekTransfer": "Sayın Bakanlığa sunulan dilekçemin gereğini rica ederim. (❌)",
+      "naturalTurkish": "Sayın Bakanlık Makamına sunulan dilekçemin gereğini saygılarımla arz ederim."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Hujjat tuzoqlari!",
+      "badgeRu": "Ложные друзья · Официальные бумаги!",
+      "title": "tebligat ≠ targ‘ibot!  makam ≠ maqom (daraja)!  ilgi ≠ oddiy qiziqish!",
+      "titleRu": "tebligat — юр. извещение (НЕ пропаганда!), makam — инстанция, ilgi — ссылка на документ!",
+      "turkishText": "resmî tebligat  |  ilgili makam  |  İlgi: 12.08.2026 tarihli yazı  |  tanıtım / propaganda",
+      "pronunciation": "[teb-li:-GAT = rasmiy yuridik xabarnoma · ma-KAM = vakolatli idora]",
+      "uzExplanation": "O‘zbek tilidagi «targ‘ibot / tablig‘» (reklama, tashviqot) so‘zi bilan adashtirmang: turk tilida «tebligat» — davlat yoki sud tomonidan qonuniy kuchga ega rasmiy xabarnoma yetkazishdir («tanıtım / propaganda» emas!). «makam» bu yerda musiqa yoki unvon emas, balki vakolatli idora («Valilik Makamı»); xat boshidagi «İlgi:» esa oldingi yozishmaga asos havolasidir.",
+      "ruExplanation": "Не путайте с узбекским «targ‘ibot» (пропаганда/продвижение): «tebligat» в турецком — официальное юридическое извещение/вручение повестки или уведомления. «makam» в делопроизводстве — ведомство/инстанция, а графа «İlgi:» — ссылка на предыдущий документ.",
+      "wrongUzbekTransfer": "Yeni ürünümüzün tebligatı için bir tanıtım makamı hazırladık. (❌)",
+      "naturalTurkish": "Yeni ürünümüzün tanıtım raporunu ilgili makama sunduk ve resmî tebligat adresimizi güncelledik."
+    }
+  ],
+  "grammarLab": {
+    "title": "Rasmiy tasdiq zanjiri: onay → onayla → onaylat → onaylattır → onaylattırılır",
+    "titleRu": "Цепочка официального заверения: onay → onayla → onaylat → onaylattır → onaylattırılır",
+    "root": "onay",
+    "rootMeaningUz": "tasdiq, ma’qullash, ruxsat",
+    "rootMeaningRu": "одобрение, утверждение",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-la",
+        "surfaceForm": "onayla",
+        "triggerVowel": "a (kalın) → -la",
+        "ruleNoteUz": "Otdan fe’l yasovchi «-la» qo‘shimchasi «onay» otini «tasdiqlamoq» fe’liga aylantiradi.",
+        "ruleNoteRu": "Глаголообразующий аффикс «-la» превращает существительное «onay» в глагол «утверждать».",
+        "meaningUz": "tasdiqlamoq, ma’qullamoq",
+        "meaningRu": "утверждать, одобрять"
+      },
+      {
+        "suffix": "-t",
+        "surfaceForm": "onaylat",
+        "triggerVowel": "a (ünlü sonrası ettirgen) → -t",
+        "ruleNoteUz": "Unli bilan tugagan ko‘p bo‘g‘inli «onayla-» fe’liga birinchi orttirma qo‘shimchasi «-t» shaklida ulanadi: «tasdiqlatmoq».",
+        "ruleNoteRu": "К многосложной основе на гласную «onayla-» первый каузатив присоединяется как «-t»: «отдать на заверение».",
+        "meaningUz": "tasdiqlatmoq (masalan, notariusga)",
+        "meaningRu": "заверить / утвердить у кого-либо"
+      },
+      {
+        "suffix": "-tır",
+        "surfaceForm": "onaylattır",
+        "triggerVowel": "a + t (ünsüz benzeşmesi) → -tır",
+        "ruleNoteUz": "Ikkinchi orttirma qo‘shimchasi jarangsiz «t» dan keyin «-tır» bo‘lib, uchinchi shaxs (masalan, xodim/vositachi) orqali tasdiqlattirishni bildiradi.",
+        "ruleNoteRu": "Второй каузатив после глухого «t» принимает вид «-tır», выражая действие через посредника (двойной каузатив).",
+        "meaningUz": "birov orqali tasdiqlattirmoq",
+        "meaningRu": "велеть заверить через посредника"
+      },
+      {
+        "suffix": "-ılır",
+        "surfaceForm": "onaylattırılır",
+        "triggerVowel": "ı (kalın, düz) → edilgen -ıl + geniş zaman -ır",
+        "ruleNoteUz": "Majhul «-ıl» va rasmiy qoidani bildiruvchi keng zamon «-ır» qo‘shilib, nizomlardagi shaxssiz korporativ uslubni yaratadi.",
+        "ruleNoteRu": "Пассив «-ıl» и широкое время «-ır» формируют безличный нормативный стиль корпоративных регламентов.",
+        "meaningUz": "(qoida bo‘yicha birov orqali) tasdiqlattiriladi",
+        "meaningRu": "заверяется (через уполномоченное лицо по регламенту)"
+      }
+    ],
+    "challengePromptUz": "Rasmiy nizom gapida «Ekli yetki belgesi notere eksiksiz onaylattırıldığı ___ dilekçe beş iş günü içinde sonuçlandırılır» bo‘shlig‘iga qaysi rasmiy shart bog‘lamasi mos keladi?",
+    "challengePromptRu": "Какой официальный условный элемент подходит в регламентную фразу «Ekli yetki belgesi notere eksiksiz onaylattırıldığı ___ dilekçe beş iş günü içinde sonuçlandırılır»?",
+    "challengeStem": "Ekli yetki belgesi notere eksiksiz onaylattırıldığı ___ dilekçe beş iş günü içinde sonuçlandırılır.",
+    "challengeOptions": [
+      "takdirde",
+      "oysaki",
+      "ne var ki",
+      "hâlinde değil"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "«-dığı takdirde» (bajarilgan taqdirda) — rasmiy ariza, nizom va shartnomalarda eng ko‘p ishlatiladigan B2/C1 shart tuzilmasi.",
+    "explanationRu": "«-dığı takdirde» («в случае если / при условии что») — ключевая официальная условная конструкция в заявлениях и регламентах."
+  },
+  "speaking": {
+    "scenario": "Boshqaruv kengashida choraklik faaliyet raporu va rasmiy dilekçe holati bo‘yicha 60 soniyalik brifing berish",
+    "scenarioRu": "60-секундный брифинг на совете директоров о квартальном отчёте и статусе официального заявления",
+    "targetPhrase": "Üçüncü çeyrek faaliyet raporunun yönetici özetini bilgilerinize sunar, ekli yetki belgesi onaylattırıldığı takdirde dilekçenin ivedilikle işleme alınacağını arz ederim.",
+    "pronunciationGuide": "[ü-çün-CÜ çey-REK fa-a:-li-YET ra-po-ru-nun yö-ne-ti-Cİ ö-ze-ti-ni bil-gi-le-ri-ni-ZE su-NAR · ek-Lİ yet-Kİ bel-ge-si o-nay-lat-tı-rıl-dı-I tak-dir-DE di-lek-çe-NİN i-ve-di-LİK-le iş-le-ME a-lı-na-ca-ı-nı ARZ e-de-rim]",
+    "meaningUz": "Uchinchi chorak faoliyat hisobotining rahbarlik xulosasini ma’lumotingizga taqdim etaman va ilova qilingan vakolat guvohnomasi tasdiqlattirilgan taqdirda ariza zudlik bilan ko‘rib chiqilishini ma’lum qilaman.",
+    "meaningRu": "Представляю к вашему сведению резюме отчёта о деятельности за третий квартал и докладываю, что при условии заверения прилагаемого свидетельства о полномочиях заявление будет принято в работу незамедлительно.",
+    "roleplayPromptTr": "İyi günler. İl Ticaret Müdürlüğüne sunacağımız dilekçe dosyasındaki son durum nedir ve üçüncü çeyrek performans göstergeleri ne gösteriyor?",
+    "roleplayPromptUz": "Xayrli kun. Viloyat savdo boshqarmasiga topshiradigan ariza jildidagi oxirgi holat qanday va uchinchi chorak samaradorlik ko‘rsatkichlari nimani ko‘rsatmoqda?",
+    "roleplayPromptRu": "Добрый день. Каков текущий статус папки с заявлением для Управления торговли и что показывают показатели эффективности за третий квартал?",
+    "modelReplies": [
+      "Sayın Genel Müdürüm, üst yazı ve ekli yetki belgesi noterden onaylattırıldı; ne var ki yeni depo için tebligat adresi bugün güncelleniyor. Buna karşılık üçüncü çeyrek veri analizimiz, elektronik imza sayesinde onay süresinin yüzde altmış bir kısaldığını gösteriyor.",
+      "Bilgilerinize sunarım: dilekçe paketindeki sayı, ilgi ve paraf kontrolleri tamamlandı. Eksik ikametgâh kaydı sisteme işlendiği takdirde bütün evrak bugün ivedilikle ilgili makama ulaştırılacak ve faaliyet raporu dijital arşive dosyalanacaktır."
+    ],
+    "tipsUz": [
+      "«arz ederim» va «bilgilerinize sunarım» iboralarini sokin, ravon ohangda va bo‘g‘inlarni yutmasdan talaffuz qiling — bu B2 rasmiy nutqda ishonch uyg‘otadi.",
+      "«ikametgâh» [i-ka-met-GÂH] va «resmî» [res-MÎ] so‘zlarida cho‘ziq unlilarni yumshoq saqlang, «paraf» va «tebligat» atamalarida esa urg‘uni oxirgi bo‘g‘inga bering."
+    ],
+    "tipsRu": [
+      "Произносите формулы «arz ederim» и «bilgilerinize sunarım» спокойно и чётко, не проглатывая слоги — это формирует уверенный официальный тон B2.",
+      "В словах «ikametgâh» и «resmî» сохраняйте мягкость и долготу гласных с циркумфлексом, а в «paraf» и «tebligat» ставьте ударение на последний слог."
+    ]
+  },
+  "reading": {
+    "title": "Dijitalleşen Kurumsal Yazışmalar: 2026 Üçüncü Çeyrek Faaliyet Raporu ve Dilekçe Standardı İncelemesi",
+    "titleRu": "Цифровизация корпоративной переписки: обзор отчёта за III квартал 2026 года и стандартов dilekçe",
+    "passageTr": "Türkiye'de hem kamu kurumlarıyla yürütülen resmî yazışma süreçleri hem de şirket içi raporlama kültürü son üç yılda köklü bir dönüşüm geçirmiştir. Anayasa güvencesi altındaki dilekçe hakkı, vatandaşlara ve tüzel kişilere yetkili makamlara doğrudan başvurma olanağı tanır; ne var ki biçimsel eksiklikler nedeniyle her yıl binlerce başvuru incelemeye alınmadan iade edilmektedir. İstanbul'da on iki bölge müdürlüğünü kapsayan ve toplam bin dört yüz seksen resmî yazıyı değerlendiren 2026 üçüncü çeyrek faaliyet raporu, bu tablonun somut nedenlerini kapsamlı bir veri analizi ile gözler önüne sermektedir.\n\nRaporun yönetici özetinde yer alan performans göstergeleri ilk bakışta oldukça olumlu bir ivmeye işaret etmektedir. Kurumsal düzeyde elektronik imza kullanım oranı bir önceki yılın aynı dönemindeki yüzde altmış ikiden yüzde doksan üçe yükselmiş; buna karşılık onay merciinde geçen ortalama işlem süresi altı virgül beş iş gününden iki virgül iki iş gününe gerilemiştir. Benzer biçimde, dijital arşiv sistemine aktarılan evrakın doğru sınıflandırılma oranı yüzde doksan yedi virgül bire ulaşmıştır. Bu iyileşmede, her bir üst yazının gönderim öncesinde sorumlu birim amirinin parafından geçirilmesi ve dış denetçilere düzenli olarak incelettirilmesi kuşkusuz belirleyici rol oynamıştır.\n\nOysaki aynı çizelgenin alt kırılımları incelendiğinde kurum dışı yazışmaların yüzde on yedisinde hâlâ ciddi usul aksaklıkları yaşandığı görülmektedir. Başvuruların gecikmesinin başlıca nedenleri arasında doğru makam başlığının yazılmaması, önceki yazışmayı gösteren sayı ve ilgi alanlarının boş bırakılması ile ekli yetki belgesi veya güncel ikametgâh kaydının dosyaya konulmaması öne çıkmaktadır. Ayrıca hukuki geçerlilik taşıyan tebligat adresinin bildirilmemesi, ilgili müdürlükten gönderilen resmî bildirgelerin muhataba zamanında ulaşmasını engellemektedir. Uzmanlar, üst makama yönelik dilekçelerde «gereğini rica ederim» yerine mutlaka «gereğini arz ederim» kalıbının seçilmesi gerektiğini vurgulamaktadır.\n\nSonuç olarak raporda, kurumsal verimliliğin kalıcı hâle gelmesi için tüm şubelerde standart kontrol listeleri üzerinden tutanak tutulması, kurumsal yazışmalarda uygun hitap ile saygılarımla kapanışına titizlikle uyulması ve ıslak imza veya mühür gerektiren istisnai belgelerin şirket kaşesiyle birlikte eksiksiz dosyalanması önerilmektedir. Uygulamada önce sayı, ilgi ve eklerin eksiksizliğine bakılır, ardından dijital arşivleme aşamasına geçilir; bu standartlar ivedilikle hayata geçirildiği takdirde iade oranının yıl sonunda yüzde beşin altına ineceği ve resmî yazışma süreçlerinde örnek bir şeffaflığa ulaşılacağı düşünülmektedir.",
+    "question": {
+      "id": "q_tr_b2_13_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "2026-yil 3-chorak faoliyat hisobotidagi ma’lumotlar tahliliga ko‘ra elektron imzo va raqamli arxivda katta yutuqqa erishilganiga qaramay, tashqi yozishmalarning 17 foizi nima sababdan kechikmoqda?",
+      "textRu": "Согласно анализу данных отчёта за III квартал 2026 года, почему 17% внешней переписки всё ещё задерживается несмотря на успехи электронного документооборота?",
+      "options": [
+        "Elektron imzo qonuniy kuchga ega bo‘lmagani va barcha idoralar qog‘oz arizaga qaytgani uchun",
+        "To‘g‘ri idora sarlavhasi («makam»), ro‘yxat raqami va asos havolasi («sayı/ilgi»), ilova qilingan vakolat guvohnomasi («yetki belgesi»), manzil ma’lumotnomasi («ikametgâh») yoki dolzarb xabarnoma manzili («tebligat») kabi rasmiy usul talablari to‘liq bajarilmagani uchun",
+        "Tashqi auditorlar barcha hisobotlarni rad etgani va tasdiqlash muddati 6,5 kundan 12 kungacha cho‘zilgani uchun",
+        "Fuqarolarning ariza berish huquqi («dilekçe hakkı») vaqtincha cheklangani hamda raqamli arxiv aniqligi 62 foizga tushib ketgani uchun"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnning 3-xatboshisida 17% usul kamchiliklarining asosiy sabablari sifatida noto‘g‘ri idora sarlavhasi («makam başlığı»), bo‘sh qolgan «sayı/ilgi» bandlari, yetishmayotgan vakolat guvohnomasi/manzil ma’lumotnomasi va ko‘rsatilmagan «tebligat» manzili aniq sanalgan.",
+      "explanationRu": "В третьем абзаце прямо перечислены причины задержки 17% обращений: неверная шапка инстанции (makam), пустые графы sayı и ilgi, отсутствие приложенных yetki belgesi или ikametgâh и неуказанный адрес tebligat.",
+      "explanations": [
+        "Aksincha, elektron imzo ulushi 62% dan 93% gacha ko‘tarilgan va tasdiqlash muddati 2,2 ish kunigacha qisqargan.",
+        "To‘g‘ri! Matndagi barcha rasmiy usul kamchiliklari (makam, sayı/ilgi, ekler, tebligat) aniq jamlangan.",
+        "Tasdiqlash muddati uzaymagan, balki 6,5 ish kunidan 2,2 ish kuniga tushgan; tashqi tekshiruv esa ijobiy omil sifatida baholangan.",
+        "Dilekçe hakkı konstitutsiyaviy kafolat ostida, raqamli arxiv aniqligi esa 97,1% ga yetgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b2_13_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matndagi ko‘rsatkichlar (performans göstergeleri) qiyosiga ko‘ra quyidagi bayonotlardan qaysi biri TO‘G‘RI?",
+        "textRu": "Какое из следующих утверждений о показателях эффективности (performans göstergeleri) соответствует тексту?",
+        "options": [
+          "Tasdiqlovchi organda («onay mercii») o‘rtacha ko‘rib chiqish muddati 6,5 ish kunidan 2,2 ish kunigacha qisqargan va raqamli arxiv aniqligi 97,1% ga yetgan",
+          "Tahlil faqat bitta shahardagi 120 ta ariza asosida o‘tkazilgan va elektron imzo ulushi 93% dan 62% ga tushgan",
+          "Yuqori organga yuboriladigan arizalarda («dilekçe») «gereğini arz ederim» o‘rniga «gereğini rica ederim» yozish tavsiya qilingan",
+          "Standartlar zudlik bilan joriy etilsa ham qaytarilish ulushi yil oxirigacha 17% dan yuqori saqlanib qolishi prognoz qilingan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnda aynan onay mercii muddati 6,5 kundan 2,2 ish kuniga tushgani va raqamli arxivda to‘g‘ri tasniflash darajasi 97,1% ga yetgani keltirilgan.",
+        "explanationRu": "В тексте указано, что среднее время согласования сократилось с 6,5 до 2,2 рабочего дня, а точность классификации в цифровом архиве достигла 97,1%.",
+        "explanations": [
+          "To‘g‘ri! Ikkala raqamli ko‘rsatkich ham matndagi ma’lumotlarga aynan mos keladi.",
+          "Tahlil 12 ta hududiy boshqarmadagi 1480 ta rasmiy xatni qamrab olgan, e-imza ulushi esa 62% dan 93% ga o‘sgan.",
+          "Matnda aynan aksincha: yuqori organga «rica ederim» emas, «arz ederim» yozish shartligi ta’kidlangan.",
+          "Standartlar zudlik bilan tatbiq etilgan taqdirda qaytarilish ulushi 5% dan pastga tushishi kutilmoqda."
+        ]
+      },
+      {
+        "id": "q_tr_b2_13_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning yakuniy xatboshisidagi «Bu standartlar ivedilikle hayata geçirildiği takdirde...» jumlasiga ko‘ra muallif qaysi shart va natijani bog‘lamoqda?",
+        "textRu": "Какое условие и какой результат связывает автор в заключительном абзаце фразой «Bu standartlar ivedilikle hayata geçirildiği takdirde...»?",
+        "options": [
+          "Bayonnoma tuzish («tutanak tutmak») bekor qilingan taqdirda barcha filiallarda xodimlar soni ikki baravar kamayishi",
+          "Barcha filiallarda standart tekshiruv ro‘yxatlari bo‘yicha bayonnoma tuzish va istisno hujjatlarni imzo hamda shtamp («kaşe») bilan to‘liq jildlash zudlik bilan joriy etilsa, qaytarilish ulushi 5% dan pastga tushishi",
+          "Faqat jonli imzo («ıslak imza») va muhr («mühür») saqlab qolinib, elektron imzo to‘xtatilgan taqdirda hujjat aylanishi shaffoflashishi",
+          "Rasmiy xabarnoma manzili («tebligat») o‘rniga og‘zaki qo‘ng‘iroqqa o‘tilgan taqdirda qaytarilish ulushi nolga tushishi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Yakuniy xatboshida barcha filiallarda standart ro‘yxatlar asosida «tutanak tutulması» va istisno hujjatlarning «ıslak imza / mühür / kaşe» bilan eksiksiz jildlanishi zudlik bilan («ivedilikle») amalga oshirilgan taqdirda qaytarilish ulushi 5% dan pastga tushishi bayon etilgan.",
+        "explanationRu": "В последнем абзаце указано: если незамедлительно внедрить протоколирование по чек-листам во всех филиалах и полную подшивку исключительных бумажных документов с печатью/штампом, доля возвратов упадёт ниже 5%.",
+        "explanations": [
+          "Matnda bayonnoma tuzishni bekor qilish yoki xodim qisqartirish haqida so‘z yuritilmagan.",
+          "To‘g‘ri! Shart (standart tutanak + eksiksiz jildlashni zudlik bilan joriy etish) va kutilayotgan natija (<5% qaytarilish) aniq bog‘langan.",
+          "Matn elektron imzodan voz kechishni emas, faqat uni talab qiluvchi istisno hujjatlarni to‘g‘ri jildlashni tavsiya qiladi.",
+          "Rasmiy bildirge va tebligat o‘rniga og‘zaki qo‘ng‘iroq taklif qilinmagan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b2_13_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "Rasmiy xatdagi shart konstruksiyasini («tasdiqlattirilgan taqdirda») to‘ldirish uchun yetishmayotgan bitta rasmiy so‘zni yozing:",
+      "textRu": "Впишите одно недостающее официальное слово, чтобы завершить условную конструкцию («в случае если будет заверено») в официальном письме:",
+      "blankTemplate": "Sayın Müdürlüğünüze sunulan faaliyet raporunun ekli yetki belgesi noter tarafından onaylattırıldığı ___ başvurunun beş iş günü içinde işleme alınacağı bildirilmiştir.",
+      "acceptedAnswers": [
+        "takdirde",
+        "Takdirde"
+      ],
+      "explanation": "Turk tilida rasmiy hujjat va yozishmalarda «-dığı takdirde» (bajarilgan taqdirda) eng nufuzli shart tuzilmasidir.",
+      "explanationRu": "В турецкой деловой и официальной переписке конструкция «-dığı takdirde» («в случае если / при условии что») является стандартом высокого регистра.",
+      "wrongFeedback": "«-dığı ...» rasmiy shart qolipini to‘ldiruvchi «takdirde» so‘zini yozing.",
+      "wrongFeedbackRu": "Впишите слово «takdirde», завершающее официальную условную конструкцию «-dığı takdirde»."
+    },
+    "freePrompt": {
+      "id": "q_tr_b2_13_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 150,
+      "text": "Kamida 150 so‘zlik rasmiy turkcha ariza (dilekçe) va unga ilova qilinadigan qisqa korporativ xulosa (yönetici özeti) yozing. Vaziyat: kompaniyangiz logistika markazining faoliyat ruxsatnomasini uzaytirish uchun viloyat savdo boshqarmasiga («İl Ticaret Müdürlüğü Makamına») murojaat qilyapsiz. Hujjatda: 1) Makam, Sayı, Konu, İlgi bandlari; 2) kamida ikkita raqamli performans göstergesi (foiz yoki muddat qisqarishi); 3) «ne var ki», «buna karşılık» va «-dığı takdirde» bog‘lamalari; 4) bitta ikki karra orttirma yoki shaxssiz majhul shakl; 5) «gereğini saygılarımla arz ederim» yakuni va «Ekler» ro‘yxati bo‘lsin.",
+      "textRu": "Напишите на турецком языке официальное заявление (dilekçe) с кратким корпоративным резюме (yönetici özeti) объёмом не менее 150 слов. Ситуация: вы обращаетесь в Управление торговли («İl Ticaret Müdürlüğü Makamına») для продления разрешения на работу логистического центра. Включите: 1) реквизиты Makam, Sayı, Konu, İlgi; 2) минимум два числовых показателя KPI; 3) связки «ne var ki», «buna karşılık» и «-dığı takdirde»; 4) двойной каузатив или безличный пассив; 5) концовку «gereğini saygılarımla arz ederim» и перечень «Ekler».",
+      "contextSnippet": "Qolip: T.C. ... İl Ticaret Müdürlüğü Makamına | Sayı: ... | Konu: ... | İlgi: ... | Her ne kadar ... -sa da ... | Ne var ki ... | Buna karşılık ... | ... -dığı takdirde ... | Gereğini saygılarımla arz ederim. | Ekler:",
+      "sampleResponse": "İSTANBUL İL TİCARET MÜDÜRLÜĞÜ MAKAMINA\n\nSayı: 2026/418-HUK\nKonu: İhracat Lojistik Deposu Çalışma İzninin Uzatılması ve Üçüncü Çeyrek Yönetici Özeti\nİlgi: 14.07.2026 tarihli ve 2026/192 sayılı resmî yazınız.\n\nSayın Müdürlüğünüzün ilgide kayıtlı yazısı uyarınca, şirketimizin Tuzla bölgesinde faaliyet gösteren ihracat lojistik deposuna ilişkin yıllık çalışma izninin yirmi dört ay süreyle uzatılmasını talep etmekteyiz. Kurumsal dijital dönüşüm kapsamında hazırlattığımız 2026 üçüncü çeyrek faaliyet raporunun yönetici özeti ve veri analizi çizelgesi ekte bilgilerinize sunulmaktadır.\n\nSöz konusu performans göstergeleri incelendiğinde, elektronik imza altyapısına geçişle birlikte evrak onay süremizin kırk sekiz saatten on dokuz saate indiği ve dijital arşiv doğruluk oranımızın yüzde doksan yediye ulaştığı görülmektedir. Ne var ki artan sevkiyat hacmi nedeniyle iki aktarma biriminde ilave depolama alanına gereksinim duyulmuştur. Buna karşılık, tüm güvenlik denetimleri bağımsız uzmanlara eksiksiz denetlettirilmiş ve güncellenen yetki belgesi noter aracılığıyla onaylattırılmıştır. Başvurumuz uygun görülerek çalışma iznimiz uzatıldığı takdirde bölge ihracat kapasitemizin yüzde yirmi iki oranında artacağı öngörülmektedir.\n\nTebligat adresimizin ve ekli belgelerimizin ilgili onay merciince ivedilikle değerlendirilmesi hususunda gereğini saygılarımla arz ederim.\n\nAd Soyad / İdari İşler Müdürü\nElektronik İmzalıdır\n\nEkler:\n1. Noter Onaylı Yetki Belgesi ve Şirket Kaşeli İmza Sirküleri\n2. Güncel İkametgâh ve Tebligat Adresi Bildirgesi\n3. 2026 Üçüncü Çeyrek Faaliyet Raporu Yönetici Özeti ve Çizelgesi",
+      "rubricCriteria": [
+        {
+          "id": "b2_13_w_c1",
+          "labelUz": "Kamida 150 ta turkcha so‘z hamda to‘liq rasmiy dilekçe/üst yazı rekvizitlari (Makam, Sayı, Konu, İlgi, Ekler)",
+          "labelRu": "Не менее 150 турецких слов и полные реквизиты официального документа (Makam, Sayı, Konu, İlgi, Ekler)"
+        },
+        {
+          "id": "b2_13_w_c2",
+          "labelUz": "Iyerarxik rasmiy yakun («gereğini saygılarımla arz ederim» / «bilgilerinize sunarım») to‘g‘ri qo‘llangan",
+          "labelRu": "Корректная субординационная концовка («gereğini saygılarımla arz ederim» / «bilgilerinize sunarım»)"
+        },
+        {
+          "id": "b2_13_w_c3",
+          "labelUz": "Kamida ikkita raqamli performans göstergesi hamda B2 bog‘lamalari (ne var ki, buna karşılık, -dığı takdirde) tabiiy ishlatilgan",
+          "labelRu": "Естественно интегрированы минимум два числовых показателя KPI и связки B2 (ne var ki, buna karşılık, -dığı takdirde)"
+        },
+        {
+          "id": "b2_13_w_c4",
+          "labelUz": "Ikki karra orttirma (onaylattırılmış / denetlettirilmiş) yoki shaxssiz majhul hamda TDK imlosi (resmî, ikametgâh) saqlangan",
+          "labelRu": "Применены двойной каузатив или безличный пассив и соблюдена орфография TDK (resmî, ikametgâh)"
+        }
+      ],
+      "explanation": "Namunaviy rasmiy hujjat barcha dilekçe rekvizitlarini (Makam, Sayı, Konu, İlgi, Ekler), choraklik KPI ma’lumotlarini (48→19 soat, 97%, +22%), B2 bog‘lamalarini (ne var ki, buna karşılık, -dığı takdirde) va ikki karra orttirma shakllarini (denetlettirilmiş, onaylattırılmıştır) o‘z ichiga oladi.",
+      "explanationRu": "Образец содержит все обязательные реквизиты заявления, числовые KPI, связки уровня B2 (ne var ki, buna karşılık, -dığı takdirde) и формы двойного каузатива (denetlettirilmiş, onaylattırılmıştır)."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b2_13_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek mutaxassis bosh direktorga yozgan rasmiy xatida ikki qo‘pol uslub-ma’no xatosiga yo‘l qo‘ydi: «targ‘ibot» ma’nosida «tebligat» so‘zini yozdi va rahbarga «gereğini rica ederim» deb murojaat qildi. Eng to‘g‘ri turkcha variantni tanlang:",
+      "textRu": "Специалист допустил в официальном письме генеральному директору две грубые ошибки: употребил «tebligat» в значении «продвижение/реклама» и написал вышестоящему руководителю «gereğini rica ederim». Выберите правильный турецкий вариант:",
+      "sentenceWithError": "Sayın Genel Müdürüm, yeni ürünümüzün tebligat raporunu ekte bilgilerinize sunar, gereğini rica ederim.",
+      "options": [
+        "Sayın Genel Müdürüm, yeni ürünümüzün tebligat raporunu ekte bilgilerinize sunar, gereğini arz ederim.",
+        "Sayın Genel Müdürüm, yeni ürünümüzün tanıtım raporunu ekte bilgilerinize sunar, gereğini rica ederim.",
+        "Sayın Genel Müdürüm, yeni ürünümüzün tanıtım raporunu ekte bilgilerinize sunar, gereğini arz ederim.",
+        "Sayın Genel Müdürüm, yeni ürünümüzün ikametgâh raporunu ekte bilgilerinize sunar, gereğini arz ve rica ederim."
+      ],
+      "correctIndex": 2,
+      "explanation": "«tebligat» — targ‘ibot/reklama emas, yuridik rasmiy xabarnomadir (mahsulot targ‘iboti = «tanıtım»); quyi xodim Bosh direktorga «rica ederim» emas, «gereğini arz ederim» deb yozadi.",
+      "explanationRu": "«tebligat» означает юридическое извещение, а не рекламу/продвижение («tanıtım»); подчинённый обращается к генеральному директору формулой «gereğini arz ederim».",
+      "explanations": [
+        "Yakun «arz ederim» tuzatilgan, biroq «tebligat raporu» hali ham xato («tanıtım raporu» bo‘lishi kerak).",
+        "«tanıtım raporu» to‘g‘ri, ammo Bosh direktorga «rica ederim» deb yozish rasmiy iyerarxiyaga zid.",
+        "To‘g‘ri! Ham «tanıtım raporu» (targ‘ibot hisoboti), ham yuqori rahbarga mos «gereğini arz ederim» mukammal tuzatilgan.",
+        "«ikametgâh» — yashash manzili ma’lumotnomasi, «arz ve rica ederim» esa teng darajali idoralar orasida ishlatiladi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b2_13_001",
+      "lemma": "sayın",
+      "pos": "sıfat",
+      "uz": "hurmatli (rasmiy murojaat)",
+      "ru": "уважаемый (официальное обращение)",
+      "exampleTr": "Sayın Dekanım, akademik izin talebime ilişkin belgeleri ekte takdirlerinize sunuyorum.",
+      "exampleUz": "Hurmatli dekan, akademik ta’til so‘rovimga oid hujjatlarni ilovada e’tiboringizga taqdim etaman.",
+      "exampleRu": "Уважаемый господин декан, прилагаю к настоящему письму документы, касающиеся моего заявления об академическом отпуске.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_002",
+      "lemma": "saygılarımla",
+      "pos": "ifade",
+      "uz": "hurmat bilan (rasmiy xat yakunida)",
+      "ru": "с уважением (в конце официального письма)",
+      "exampleTr": "Konuyla ilgili geri dönüşünüzü bekler, çalışmalarınızda başarılar dilerim; saygılarımla.",
+      "exampleUz": "Masala yuzasidan javobingizni kutib qolaman va ishlaringizda muvaffaqiyat tilayman; hurmat bilan.",
+      "exampleRu": "Ожидаю вашего ответа по данному вопросу и желаю успехов в работе; с уважением.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_003",
+      "lemma": "gereğini arz ederim",
+      "pos": "ifade",
+      "uz": "tegishli chora ko‘rishingizni so‘rayman (rasmiy ariza yakuni)",
+      "ru": "прошу принять необходимые меры (стандартная концовка заявления)",
+      "exampleTr": "Kayıt bilgilerimdeki adres değişikliğinin sisteme işlenmesi hususunda gereğini arz ederim.",
+      "exampleUz": "Ro‘yxatga olish ma’lumotlarimdagi manzil o‘zgarishini tizimga kiritish yuzasidan tegishli chora ko‘rishingizni so‘rayman.",
+      "exampleRu": "Прошу принять необходимые меры для внесения изменения адреса в мои регистрационные данные в системе.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_004",
+      "lemma": "bilgilerinize sunarım",
+      "pos": "ifade",
+      "uz": "ma’lumot uchun e’tiboringizga havola etaman",
+      "ru": "довожу до вашего сведения, представляю к сведению",
+      "exampleTr": "İkinci çeyrek bütçe gerçekleşme tablosunu ekteki dosyada bilgilerinize sunarım.",
+      "exampleUz": "Ikkinchi chorak budjet ijrosi jadvalini ilovadagi faylda ma’lumot uchun taqdim etaman.",
+      "exampleRu": "Представляю к вашему сведению таблицу исполнения бюджета за второй квартал в приложенном файле.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_005",
+      "lemma": "makam",
+      "pos": "isim",
+      "uz": "idoraviy organ, rahbarlik idorasi",
+      "ru": "инстанция, ведомство, руководящий орган",
+      "exampleTr": "Resmî dilekçelerde ilk satıra başvurunun yöneltildiği ilgili makamın tam adı yazılır.",
+      "exampleUz": "Rasmiy arizalarda birinchi qatorga murojaat yo‘llanayotgan tegishli idoraning to‘liq nomi yoziladi.",
+      "exampleRu": "В официальных заявлениях в первой строке указывается полное наименование инстанции, в которую направляется обращение.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_006",
+      "lemma": "ilgi",
+      "pos": "isim",
+      "uz": "asos qilinayotgan oldingi hujjat («Ilgi:» bandi)",
+      "ru": "ссылка на входящий / предыдущий документ",
+      "exampleTr": "Kurumlar arası yazışmalarda önceki yazıya atıf yapmak için belgenin üst kısmında ilgi bölümü açılır.",
+      "exampleUz": "Idoralararo yozishmalarda avvalgi xatga havola berish uchun hujjatning yuqori qismida «ilgi» bandi keltiriladi.",
+      "exampleRu": "В межведомственной переписке для ссылки на предыдущее письмо в верхней части документа указывается графа «основание/ссылка».",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_007",
+      "lemma": "sayı",
+      "pos": "isim",
+      "uz": "hujjatning ro‘yxatga olish raqami («Sayı:» bandi)",
+      "ru": "исходящий регистрационный номер документа",
+      "exampleTr": "Giden evrak kayıt defterinden alınan resmî sayı, yazının arşivde kolayca bulunmasını sağlar.",
+      "exampleUz": "Chiquvchi hujjatlar daftarchasidan olingan rasmiy raqam xatni arxivdan oson topishni ta’minlaydi.",
+      "exampleRu": "Официальный исходящий номер из журнала регистрации позволяет легко найти письмо в архиве.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_008",
+      "lemma": "hitap",
+      "pos": "isim",
+      "uz": "murojaat shakli (xat boshidagi)",
+      "ru": "обращение (в начале письма)",
+      "exampleTr": "Kurumsal e-postalarda muhatabın unvanına uygun nazik bir hitap kullanmak profesyonel imajı destekler.",
+      "exampleUz": "Korporativ elektron xatlarda adresatning unvoniga mos muloyim murojaat ishlatish professional nufuzni oshiradi.",
+      "exampleRu": "Использование вежливого обращения в соответствии со статусом адресата в деловой почте поддерживает профессиональный имидж.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_009",
+      "lemma": "ek",
+      "pos": "isim",
+      "uz": "ilova (hujjatga biriktirilgan fayl yoki qog‘oz)",
+      "ru": "приложение (к документу или письму)",
+      "exampleTr": "Başvuru dilekçesinin altında toplam üç ek bulunduğu açıkça maddeler hâlinde listelenmelidir.",
+      "exampleUz": "Ariza matni ostida jami uchta ilova borligi bandma-band aniq ko‘rsatilishi lozim.",
+      "exampleRu": "В нижней части заявления необходимо чётко перечислить по пунктам все три приложения.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_010",
+      "lemma": "ekli",
+      "pos": "sıfat",
+      "uz": "ilova qilingan, biriktirilgan",
+      "ru": "приложенный, прилагаемый",
+      "exampleTr": "Ekli çizelgede tüm departmanların altı aylık eğitim katılım oranları ayrıntılı olarak yer almaktadır.",
+      "exampleUz": "Ilova qilingan jadvalda barcha bo‘limlarning olti oylik trening ishtirok ko‘rsatkichlari batafsil keltirilgan.",
+      "exampleRu": "В приложенной таблице подробно представлены показатели участия всех отделов в обучении за полгода.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_011",
+      "lemma": "kaşe",
+      "pos": "isim",
+      "uz": "shtamp, korxona muhri",
+      "ru": "штамп, печать организации",
+      "exampleTr": "Gümrük beyannamesinin geçerli sayılması için belgenin üzerinde şirket yetkilisinin imzası ve kaşe bulunmalıdır.",
+      "exampleUz": "Bojxona deklaratsiyasi haqiqiy hisoblanishi uchun hujjatda kompaniya vakili imzosi va shtamp bo‘lishi shart.",
+      "exampleRu": "Чтобы таможенная декларация считалась действительной, на документе должны стоять подпись представителя компании и печать.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_012",
+      "lemma": "mühür",
+      "pos": "isim",
+      "uz": "rasmiy muhr (davlat idorasi muhri)",
+      "ru": "официальная / гербовая печать",
+      "exampleTr": "Yurt dışındaki kurumlara sunulacak diploma suretlerinin üzerinde fakültenin soğuk mühür baskısı aranmaktadır.",
+      "exampleUz": "Xorijdagi muassasalarga taqdim etiladigan diplom nusxalarida fakultetning rasmiy muhri bo‘lishi talab etiladi.",
+      "exampleRu": "На копиях дипломов, подаваемых в зарубежные учреждения, требуется наличие официальной печати факультета.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_013",
+      "lemma": "ıslak imza",
+      "pos": "tamlama",
+      "uz": "jonli (qo‘lda qalam bilan qo‘yilgan) imzo",
+      "ru": "собственноручная («живая») подпись",
+      "exampleTr": "Ön başvuruyu taratılmış kopyayla yapabilirsiniz; ancak kesin kayıt sırasında ıslak imza taşıyan asıl belge istenir.",
+      "exampleUz": "Dastlabki arizani skanerlangan nusxa bilan topshirishingiz mumkin; biroq yakuniy ro‘yxatga olishda jonli imzoli asl hujjat talab qilinadi.",
+      "exampleRu": "Предварительную заявку можно подать со сканом, однако при окончательной регистрации потребуется оригинал с собственноручной подписью.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_014",
+      "lemma": "elektronik imza",
+      "pos": "tamlama",
+      "uz": "elektron raqamli imzo",
+      "ru": "электронная подпись",
+      "exampleTr": "Kamu kurumları arasındaki resmî yazışmaların neredeyse tamamı artık güvenli elektronik imza ile onaylanıyor.",
+      "exampleUz": "Davlat idoralari o‘rtasidagi rasmiy yozishmalarning deyarli barchasi endi xavfsiz elektron imzo bilan tasdiqlanmoqda.",
+      "exampleRu": "Почти вся официальная переписка между государственными учреждениями теперь утверждается защищённой электронной подписью.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_015",
+      "lemma": "evrak",
+      "pos": "isim",
+      "uz": "rasmiy hujjatlar, ish qog‘ozlari",
+      "ru": "документация, официальные бумаги",
+      "exampleTr": "Gelen evrak birimi, dilekçenize bir kayıt numarası vererek dosyanızı ilgili müdürlüğe havale edecektir.",
+      "exampleUz": "Kiruvchi hujjatlar bo‘limi arizangizga ro‘yxat raqami berib, hujjatingizni tegishli boshqarmaga yo‘naltiradi.",
+      "exampleRu": "Отдел входящей документации присвоит вашему заявлению регистрационный номер и направит дело в профильное управление.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_016",
+      "lemma": "resmî yazı",
+      "pos": "tamlama",
+      "uz": "rasmiy xat (idoraviy hujjat)",
+      "ru": "официальное письмо",
+      "exampleTr": "Belediyeden gelen resmî yazı, kültür merkezindeki tadilatın eylül ayında tamamlanacağını bildiriyor.",
+      "exampleUz": "Hokimlikdan kelgan rasmiy xatda madaniyat markazidagi ta’mirlash sentabr oyida yakunlanishi ma’lum qilingan.",
+      "exampleRu": "В официальном письме из муниципалитета сообщается, что ремонт культурного центра завершится в сентябре.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_017",
+      "lemma": "üst yazı",
+      "pos": "tamlama",
+      "uz": "kuzatuv xati (hujjatlar paketini yuborish xati)",
+      "ru": "сопроводительное письмо",
+      "exampleTr": "Rektörlüğe iletilecek fakülte kurulu kararlarının mutlaka kısa ve açık bir üst yazı ile gönderilmesi gerekir.",
+      "exampleUz": "Rektoratga yuboriladigan fakultet kengashi qarorlari albatta qisqa va aniq kuzatuv xati bilan jo‘natilishi kerak.",
+      "exampleRu": "Решения совета факультета, направляемые в ректорат, обязательно должны сопровождаться кратким и чётким сопроводительным письмом.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_018",
+      "lemma": "resmî yazışma",
+      "pos": "tamlama",
+      "uz": "rasmiy yozishma (ish yuritish)",
+      "ru": "официальная переписка, делопроизводство",
+      "exampleTr": "Yeni başlayan uzmanlara ilk hafta kurumun resmî yazışma kuralları ve şablonları hakkında eğitim veriliyor.",
+      "exampleUz": "Ishga yangi kirgan mutaxassislarga birinchi haftada muassasaning rasmiy yozishma qoidalari va shablonlari bo‘yicha trening o‘tiladi.",
+      "exampleRu": "В первую неделю новым специалистам проводят обучение правилам официальной переписки и корпоративным шаблонам.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_019",
+      "lemma": "dilekçe hakkı",
+      "pos": "tamlama",
+      "uz": "ariza va shikoyat bilan murojaat qilish huquqi",
+      "ru": "право на подачу заявления / петиции",
+      "exampleTr": "Anayasal güvence altındaki dilekçe hakkı, vatandaşların yetkili makamlara yazılı başvuruda bulunabilmesini sağlar.",
+      "exampleUz": "Konstitutsiya bilan kafolatlangan ariza berish huquqi fuqarolarga vakolatli organlarga yozma murojaat qilish imkonini beradi.",
+      "exampleRu": "Гарантированное конституцией право на петицию позволяет гражданам обращаться в уполномоченные органы в письменной форме.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_020",
+      "lemma": "faaliyet raporu",
+      "pos": "tamlama",
+      "uz": "faoliyat hisoboti (yillik yoki choraklik)",
+      "ru": "отчёт о деятельности",
+      "exampleTr": "Yıllık faaliyet raporu, derneğin yıl boyunca yürüttüğü projeleri ve mali harcamalarını şeffaf biçimde özetliyor.",
+      "exampleUz": "Yillik faoliyat hisoboti uyushmaning yil davomida amalga oshirgan loyihalari va moliyaviy xarajatlarini shaffof tarzda jamlaydi.",
+      "exampleRu": "Годовой отчёт о деятельности прозрачно суммирует проекты, реализованные ассоциацией за год, и её финансовые расходы.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_021",
+      "lemma": "yönetici özeti",
+      "pos": "tamlama",
+      "uz": "rahbarlik xulosasi (hisobot boshidagi qisqa sharh)",
+      "ru": "резюме для руководства",
+      "exampleTr": "Kırk sayfalık pazar araştırmasının başına karar alıcılar için tek sayfalık net bir yönetici özeti ekledik.",
+      "exampleUz": "Qirq betlik bozor tadqiqotining boshiga qaror qabul qiluvchilar uchun bir betlik aniq rahbarlik xulosasini qo‘shdik.",
+      "exampleRu": "В начало сорокастраничного исследования рынка мы добавили чёткое одностраничное резюме для руководства.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_022",
+      "lemma": "tutanak",
+      "pos": "isim",
+      "uz": "bayonnoma, dalolatnoma",
+      "ru": "протокол, акт",
+      "exampleTr": "Kargo paketinin teslim sırasında hasarlı olduğu tespit edilince kuryeyle birlikte resmî bir tutanak düzenlendi.",
+      "exampleUz": "Yuk qutisi topshirish paytida shikastlangani aniqlangach, kuryer bilan birga rasmiy dalolatnoma tuzildi.",
+      "exampleRu": "Когда при вручении выяснилось, что посылка повреждена, вместе с курьером был составлен официальный акт.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_023",
+      "lemma": "tutanak tutmak",
+      "pos": "fiil",
+      "uz": "bayonnoma / dalolatnoma tuzmoq",
+      "ru": "составлять протокол / акт",
+      "exampleTr": "Sınav kurallarını ihlal eden bir durum yaşandığında salon başkanı derhâl ayrıntılı tutanak tutar.",
+      "exampleUz": "Imtihon qoidalarini buzish holati yuz berganda zal mas’uli darhol batafsil dalolatnoma tuzadi.",
+      "exampleRu": "При нарушении правил экзамена старший по аудитории немедленно составляет подробный протокол.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_024",
+      "lemma": "arşiv",
+      "pos": "isim",
+      "uz": "arxiv",
+      "ru": "архив",
+      "exampleTr": "Mali mevzuata göre fatura ve sözleşme asıllarının en az beş yıl boyunca güvenli arşivde saklanması zorunludur.",
+      "exampleUz": "Moliyaviy qonunchilikka ko‘ra hisob-faktura va shartnomalarning asl nusxalarini kamida besh yil xavfsiz arxivda saqlash majburiy.",
+      "exampleRu": "Согласно финансовому законодательству, оригиналы счетов и договоров должны храниться в защищённом архиве не менее пяти лет.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_025",
+      "lemma": "arşivlemek",
+      "pos": "fiil",
+      "uz": "arxivlamoq, saqlashga joylashtirmoq",
+      "ru": "архивировать",
+      "exampleTr": "Tamamlanan projeye ait bütün yazışmaları tarih ve konu koduna göre dijital sistemde düzenli biçimde arşivledik.",
+      "exampleUz": "Yakunlangan loyihaga oid barcha yozishmalarni sana va mavzu kodi bo‘yicha raqamli tizimda tartibli arxivladik.",
+      "exampleRu": "Всю переписку по завершённому проекту мы аккуратно заархивировали в цифровой системе по дате и коду темы.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_026",
+      "lemma": "dosyalamak",
+      "pos": "fiil",
+      "uz": "jildga solmoq, hujjatlarni tartiblab joylamoq",
+      "ru": "подшивать в дело, систематизировать документы",
+      "exampleTr": "Sekreter, imzası tamamlanan bütün personel sözleşmelerini sicil numarasına göre alfabetik olarak dosyaladı.",
+      "exampleUz": "Kotiba imzolanishi tugallangan barcha xodimlar shartnomalarini xizmat raqami bo‘yicha alifbo tartibida jildlarga joyladi.",
+      "exampleRu": "Секретарь подшила все подписанные трудовые договоры в папки по табельным номерам в алфавитном порядке.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_027",
+      "lemma": "onay",
+      "pos": "isim",
+      "uz": "tasdiq, ruxsat, ma’qullash",
+      "ru": "одобрение, утверждение, согласование",
+      "exampleTr": "Bütçe üstü ek harcama talebi mali işler müdürünün yazılı onayı olmadan işleme alınmamaktadır.",
+      "exampleUz": "Budjetdan tashqari qo‘shimcha xarajat so‘rovi moliya bo‘limi boshlig‘ining yozma tasdig‘isiz ijroga olinmaydi.",
+      "exampleRu": "Запрос на дополнительные расходы сверх бюджета не принимается в работу без письменного одобрения финансового директора.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_028",
+      "lemma": "onay mercii",
+      "pos": "tamlama",
+      "uz": "tasdiqlovchi organ / vakolatli instansiya",
+      "ru": "утверждающая инстанция",
+      "exampleTr": "Uluslararası iş birliği protokollerinde son onay mercii olarak üniversite yönetim kurulu yetkilendirilmiştir.",
+      "exampleUz": "Xalqaro hamkorlik bayonnomalarida yakuniy tasdiqlovchi organ sifatida universitet boshqaruv kengashi vakolatlangan.",
+      "exampleRu": "В протоколах о международном сотрудничестве окончательной утверждающей инстанцией уполномочен совет управления университета.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_029",
+      "lemma": "paraf",
+      "pos": "isim",
+      "uz": "qisqa imzo (hujjatni kelishish vizasi)",
+      "ru": "параф, виза согласования",
+      "exampleTr": "Çok sayfalı ticari sözleşmelerde sonradan sayfa değiştirilmesini önlemek için her sayfanın altına paraf atılır.",
+      "exampleUz": "Ko‘p sahifali tijorat shartnomalarida keyinchalik sahifa almashtirilishining oldini olish uchun har bir sahifa ostiga qisqa imzo qo‘yiladi.",
+      "exampleRu": "В многостраничных коммерческих договорах на каждой странице ставится параф, чтобы исключить последующую подмену листов.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_030",
+      "lemma": "yetki belgesi",
+      "pos": "tamlama",
+      "uz": "vakolat guvohnomasi / litsenziya",
+      "ru": "свидетельство о полномочиях / лицензия",
+      "exampleTr": "Şirket adına bankada hesap açabilmek için güncel ticaret sicil gazetesiyle birlikte yetki belgesi sunulmalıdır.",
+      "exampleUz": "Kompaniya nomidan bankda hisob ochish uchun amaldagi tijorat reyestri bilan birga vakolat guvohnomasi taqdim etilishi shart.",
+      "exampleRu": "Чтобы открыть банковский счёт от имени компании, вместе с выпиской из торгового реестра нужно предъявить документ о полномочиях.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_031",
+      "lemma": "ikametgâh",
+      "pos": "isim",
+      "uz": "yashash manzili (manzil ma’lumotnomasi)",
+      "ru": "место жительства, справка о регистрации по адресу",
+      "exampleTr": "Yurt başvurusu için gereken ikametgâh belgesini e-Devlet kapısından barkodlu olarak birkaç saniyede indirebilirsiniz.",
+      "exampleUz": "Yotoqxonaga ariza topshirish uchun zarur manzil ma’lumotnomasini e-Devlet portalidan shtrix-kodli holda bir necha soniyada yuklab olishingiz mumkin.",
+      "exampleRu": "Справку о месте жительства для подачи заявки в общежитие можно за несколько секунд скачать со штрихкодом через портал e-Devlet.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_032",
+      "lemma": "tebligat",
+      "pos": "isim",
+      "uz": "rasmiy xabarnoma yetkazish (yuridik)",
+      "ru": "официальное извещение / вручение уведомления",
+      "exampleTr": "Kayıtlı elektronik posta sistemi sayesinde kurumlara yapılan resmî tebligatlar anında doğrulanabiliyor.",
+      "exampleUz": "Ro‘yxatdan o‘tgan elektron pochta tizimi orqali tashkilotlarga yuborilgan rasmiy xabarnomalar darhol tasdiqlanmoqda.",
+      "exampleRu": "Благодаря системе зарегистрированной электронной почты официальные извещения организациям подтверждаются мгновенно.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_033",
+      "lemma": "bildirge",
+      "pos": "isim",
+      "uz": "bayonot, deklaratsiya, rasmiy xabarnoma",
+      "ru": "декларация, коммюнике, официальное заявление",
+      "exampleTr": "Zirvenin sonunda katılımcı ülkeler ortak çevre hedeflerini içeren on maddelik sonuç bildirgesini yayımladı.",
+      "exampleUz": "Sammit yakunida ishtirokchi davlatlar umumiy ekologik maqsadlarni qamrab olgan o‘n bandlik yakuniy deklaratsiyani e’lon qildi.",
+      "exampleRu": "По итогам саммита страны-участницы опубликовали итоговую декларацию из десяти пунктов с общими экологическими целями.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_034",
+      "lemma": "çizelge",
+      "pos": "isim",
+      "uz": "jadval, vedomost, grafik",
+      "ru": "ведомость, график, таблица",
+      "exampleTr": "Haftalık nöbet çizelgesi her pazartesi sabahı bölüm panosunda ve iç iletişim portalında paylaşılır.",
+      "exampleUz": "Haftalik navbatchilik jadvali har dushanba ertalab bo‘lim e’lonlar taxtasi va ichki aloqa portalida ulashiladi.",
+      "exampleRu": "Еженедельный график дежурств публикуется каждый понедельник утром на доске отдела и во внутреннем портале.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_035",
+      "lemma": "veri analizi",
+      "pos": "tamlama",
+      "uz": "ma’lumotlar tahlili",
+      "ru": "анализ данных",
+      "exampleTr": "Üç aylık müşteri memnuniyeti anketine dayanan veri analizi, mobil uygulamadaki iki kritik sorunu ortaya çıkardı.",
+      "exampleUz": "Uch oylik mijozlar qoniqishi so‘rovnomasiga asoslangan ma’lumotlar tahlili mobil ilovadagi ikkita muhim muammoni aniqladi.",
+      "exampleRu": "Анализ данных на основе квартального опроса удовлетворённости клиентов выявил две критические проблемы в мобильном приложении.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_036",
+      "lemma": "performans göstergesi",
+      "pos": "tamlama",
+      "uz": "samaradorlik ko‘rsatkichi (KPI)",
+      "ru": "показатель эффективности (KPI)",
+      "exampleTr": "Her projenin başında başarının nesnel olarak ölçülebilmesi için somut performans göstergeleri belirlenir.",
+      "exampleUz": "Har bir loyiha boshida muvaffaqiyatni xolis baholash uchun aniq samaradorlik ko‘rsatkichlari belgilanadi.",
+      "exampleRu": "В начале каждого проекта определяются конкретные показатели эффективности для объективной оценки успеха.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_037",
+      "lemma": "kurumsal",
+      "pos": "sıfat",
+      "uz": "korporativ, muassasaga xos",
+      "ru": "корпоративный, институциональный",
+      "exampleTr": "Kurumsal kimlik kılavuzu, şirketin tüm rapor ve sunumlarında ortak bir görsel dil kullanılmasını sağlar.",
+      "exampleUz": "Korporativ uslub qo‘llanmasi kompaniyaning barcha hisobot va taqdimotlarida yagona vizual til qo‘llanilishini ta’minlaydi.",
+      "exampleRu": "Руководство по корпоративному стилю обеспечивает единый визуальный язык во всех отчётах и презентациях компании.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_038",
+      "lemma": "yazışma",
+      "pos": "isim",
+      "uz": "yozishma, xat almashish",
+      "ru": "переписка",
+      "exampleTr": "Sözlü mutabakatların ileride yanlış anlaşılmaması için tüm kritik kararların e-posta yazışmasıyla teyit edilmesi önerilir.",
+      "exampleUz": "Og‘zaki kelishuvlar keyinchalik noto‘g‘ri talqin qilinmasligi uchun barcha muhim qarorlarni elektron yozishma orqali tasdiqlash tavsiya etiladi.",
+      "exampleRu": "Во избежание разночтений устных договорённостей рекомендуется подтверждать все важные решения в электронной переписке.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_039",
+      "lemma": "ivedilikle",
+      "pos": "zarf",
+      "uz": "zudlik bilan, kechiktirmasdan (rasmiy)",
+      "ru": "незамедлительно, в срочном порядке",
+      "exampleTr": "Güvenlik güncellemesine ilişkin teknik raporun ilgili birimlerce ivedilikle incelenmesi talep edilmiştir.",
+      "exampleUz": "Xavfsizlik yangilanishiga oid texnik hisobot tegishli bo‘limlar tomonidan zudlik bilan ko‘rib chiqilishi so‘raldi.",
+      "exampleRu": "От профильных подразделений потребовали незамедлительно рассмотреть технический отчёт об обновлении безопасности.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_13_040",
+      "lemma": "muhatap",
+      "pos": "isim",
+      "uz": "adresat, murojaat qilinayotgan tomon",
+      "ru": "адресат, контрагент, собеседник",
+      "exampleTr": "Etkili bir iş yazısı kaleme alırken muhatabın konu hakkındaki bilgi düzeyini ve beklentisini gözetmek gerekir.",
+      "exampleUz": "Ta’sirchan xizmat xati yozishda adresatning mavzu haqidagi xabardorlik darajasi va kutishini hisobga olish lozim.",
+      "exampleRu": "Составляя эффективное деловое письмо, необходимо учитывать уровень осведомлённости и ожидания адресата.",
+      "topic": "Rasmiy ariza (dilekçe), korporativ hisobot va xizmat yozishmalari",
+      "cefrLevel": "B2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b2_13_1",
+      "front": "Gereğini arz ederim",
+      "ipa": "[ge-re-Yİ-ni ARZ e-de-rim]",
+      "partOfSpeech": "ifade",
+      "backUz": "Tegishli chora ko‘rishingizni so‘rayman (yuqori organga rasmiy yakun)",
+      "backRu": "Прошу принять необходимые меры (официальная концовка вышестоящему)",
+      "example": "Adres değişikliğinin sicil kayıtlarına işlenmesi hususunda gereğini arz ederim.",
+      "exampleUz": "Manzil o‘zgarishini reyestr yozuvlariga kiritish yuzasidan tegishli chora ko‘rishingizni so‘rayman.",
+      "exampleRu": "Прошу принять необходимые меры для внесения изменения адреса в реестровые записи."
+    },
+    {
+      "id": "fc_tr_b2_13_2",
+      "front": "Bilgilerinize sunarım",
+      "ipa": "[bil-gi-le-ri-ni-ZE su-NA-rım]",
+      "partOfSpeech": "ifade",
+      "backUz": "Ma’lumot uchun e’tiboringizga havola etaman",
+      "backRu": "Довожу до вашего сведения, представляю к сведению",
+      "example": "Üçüncü çeyrek performans göstergelerini içeren çizelgeyi ekte bilgilerinize sunarım.",
+      "exampleUz": "Uchinchi chorak samaradorlik ko‘rsatkichlarini o‘z ichiga olgan jadvalni ilovada ma’lumotingizga taqdim etaman.",
+      "exampleRu": "Представляю к вашему сведению в приложении таблицу с показателями эффективности за третий квартал."
+    },
+    {
+      "id": "fc_tr_b2_13_3",
+      "front": "Makam",
+      "ipa": "[ma-KAM]",
+      "partOfSpeech": "isim",
+      "backUz": "Vakolatli idora, rahbarlik organi (rasmiy yozishmada)",
+      "backRu": "Инстанция, ведомство, руководящий орган",
+      "example": "Dilekçenin en üst satırına başvurunun yöneltildiği yetkili makam açıkça yazılır.",
+      "exampleUz": "Arizaning eng yuqori qatoriga murojaat yo‘llanayotgan vakolatli idora aniq yoziladi.",
+      "exampleRu": "В самой верхней строке заявления чётко указывается уполномоченная инстанция, куда направляется обращение."
+    },
+    {
+      "id": "fc_tr_b2_13_4",
+      "front": "Üst yazı",
+      "ipa": "[ÜST ya-zı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Kuzatuv xati (hujjatlar to‘plamini rasmiy yuborish xati)",
+      "backRu": "Сопроводительное письмо (к пакету документов)",
+      "example": "Onaylı faaliyet raporu, sayı ve ilgi bilgilerini içeren bir üst yazı ile bakanlığa iletildi.",
+      "exampleUz": "Tasdiqlangan faoliyat hisoboti ro‘yxat raqami va asos havolasini o‘z ichiga olgan kuzatuv xati bilan vazirlikka yuborildi.",
+      "exampleRu": "Утверждённый отчёт о деятельности был направлен в министерство с сопроводительным письмом, содержащим номер и ссылку."
+    },
+    {
+      "id": "fc_tr_b2_13_5",
+      "front": "Faaliyet raporu",
+      "ipa": "[fa-a:-li-YET ra-po-ru]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Faoliyat hisoboti (choraklik yoki yillik korporativ hisobot)",
+      "backRu": "Отчёт о деятельности (квартальный или годовой)",
+      "example": "Yıllık faaliyet raporu, şirketin büyüme oranlarını nesnel veri analiziyle ortaya koyuyor.",
+      "exampleUz": "Yillik faoliyat hisoboti kompaniyaning o‘sish sur’atlarini xolis ma’lumotlar tahlili orqali ko‘rsatib beradi.",
+      "exampleRu": "Годовой отчёт о деятельности раскрывает темпы роста компании с помощью объективного анализа данных."
+    },
+    {
+      "id": "fc_tr_b2_13_6",
+      "front": "Onay mercii",
+      "ipa": "[o-NAY mer-ci-i]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Tasdiqlovchi organ, vakolatli instansiya",
+      "backRu": "Утверждающая инстанция",
+      "example": "Bütçe değişikliği ancak ilgili onay merciinin elektronik imzasıyla yürürlüğe girer.",
+      "exampleUz": "Budjet o‘zgartirishi faqat tegishli tasdiqlovchi organning elektron imzosi bilan kuchga kiradi.",
+      "exampleRu": "Изменение бюджета вступает в силу только после электронной подписи утверждающей инстанции."
+    },
+    {
+      "id": "fc_tr_b2_13_7",
+      "front": "Tebligat",
+      "ipa": "[teb-li:-GAT]",
+      "partOfSpeech": "isim",
+      "backUz": "Rasmiy yuridik xabarnoma yetkazish («targ‘ibot» emas!)",
+      "backRu": "Официальное юридическое извещение (НЕ пропаганда!)",
+      "example": "Resmî tebligatların aksamaması için yeni ofis adresimiz ticaret siciline bildirildi.",
+      "exampleUz": "Rasmiy xabarnomalar uzilib qolmasligi uchun yangi ofis manzilimiz savdo reyestriga ma’lum qilindi.",
+      "exampleRu": "Чтобы официальные извещения доходили без задержек, наш новый адрес офиса был сообщён в торговый реестр."
+    },
+    {
+      "id": "fc_tr_b2_13_8",
+      "front": "İvedilikle",
+      "ipa": "[i-ve-di-LİK-le]",
+      "partOfSpeech": "zarf",
+      "backUz": "Zudlik bilan, kechiktirmasdan (rasmiy uslub)",
+      "backRu": "Незамедлительно, в срочном порядке",
+      "example": "Eksik paraf içeren ihale tutanaklarının ivedilikle tamamlanarak arşive aktarılması istendi.",
+      "exampleUz": "Qisqa kelishuv imzosi yetishmayotgan tender bayonnomalarini zudlik bilan to‘ldirib arxivga o‘tkazish so‘raldi.",
+      "exampleRu": "Потребовали незамедлительно дополнить протоколы тендера с недостающими визами и передать их в архив."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b2_13_m1",
+      "skillDomain": "writing",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Mert: İl Müdürlüğüne göndereceğimiz üst yazıya bütün belgeleri ekledim ama bir önceki yazışmanın numarasını nereye yazacağımı ve kapanışı nasıl bitireceğimi tam bilemedim.",
+        "Selin: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Turkiya rasmiy ish yuritish qoidalariga ko‘ra Selinning eng to‘g‘ri va aniq maslahati qaysi?",
+      "textRu": "Какой совет Селин наиболее точно соответствует правилам турецкого официального делопроизводства?",
+      "options": [
+        "Önceki yazışmanın tarih ve sayısını «İlgi» bölümüne yaz, ekleri alt kısımda sırala ve üst makam olduğu için metni «gereğini arz ederim» diyerek bitir.",
+        "Önceki yazışmayı «İkametgâh» bölümüne yaz, kapanışı ise üst makama daha samimi görünmek için «gereğini rica ederim» şeklinde tamamla.",
+        "Sayı ve ilgi kısımlarını tamamen boş bırak çünkü elektronik imza eklendiği takdirde makam başlığına da gerek kalmaz.",
+        "Belgenin sonuna yalnızca «tebligat» yaz ve üst yazı yerine sözlü telefon bildirgesiyle yetin."
+      ],
+      "correctIndex": 0,
+      "explanation": "Avvalgi xatga havola «İlgi» bo‘limida beriladi, ilovalar pastda «Ekler» sifatida sanaladi va yuqori organga doim «gereğini arz ederim» bilan yakunlanadi.",
+      "explanationRu": "Ссылка на предыдущее письмо указывается в графе «İlgi», приложения перечисляются внизу, а обращение в вышестоящую инстанцию завершается формулой «gereğini arz ederim».",
+      "explanations": [
+        "To‘g‘ri! Barcha uchta rasmiy standart (İlgi, Ekler, gereğini arz ederim) aniq ko‘rsatilgan.",
+        "«İkametgâh» yashash manzilidir, yuqori idoraga «rica ederim» yozish esa rasmiy iyerarxiyani buzadi.",
+        "Elektron imzo bo‘lsa ham makam, sayı va ilgi rekvizitlari majburiy bo‘lib qoladi.",
+        "«tebligat» yuridik xabarnoma degani, rasmiy murojaatda og‘zaki qo‘ng‘iroq üst yazı o‘rnini bosa olmaydi."
+      ]
+    },
+    {
+      "id": "q_tr_b2_13_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Rasmiy hujjat aylanishi va korporativ hisobot atamalarini ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте термины официального документооборота и корпоративной отчётности с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "paraf",
+          "right": "hujjatni imzoga kiritishdan oldingi qisqa kelishuv imzosi"
+        },
+        {
+          "id": "p2",
+          "left": "üst yazı",
+          "right": "hujjatlar paketini yuborish uchun yoziladigan kuzatuv xati"
+        },
+        {
+          "id": "p3",
+          "left": "yönetici özeti",
+          "right": "hisobot boshidagi rahbarlik uchun qisqa tahliliy xulosa"
+        },
+        {
+          "id": "p4",
+          "left": "tebligat",
+          "right": "qonuniy kuchga ega rasmiy yuridik xabarnoma yetkazish"
+        }
+      ],
+      "explanation": "paraf = kelishuv vizasi, üst yazı = kuzatuv xati, yönetici özeti = rahbarlik xulosasi, tebligat = rasmiy yuridik xabarnoma.",
+      "explanationRu": "paraf — виза согласования, üst yazı — сопроводительное письмо, yönetici özeti — резюме для руководства, tebligat — официальное юридическое извещение."
+    },
+    {
+      "id": "q_tr_b2_13_m3",
+      "skillDomain": "writing",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Korporativ faoliyat hisobotining rahbarlik xulosasi (yönetici özeti) uchun B2 grammatikasi (ikki karra orttirma, ziddiyat bog‘lovchisi, rasmiy shart va shaxssiz majhul) eng mukammal qo‘llangan gap qaysi?",
+      "textRu": "Какое предложение для резюме корпоративного отчёта (yönetici özeti) грамматически и стилистически безупречно на уровне B2?",
+      "options": [
+        "Elektronik imza kullanımı yüzde doksan üçe yükseldi; ne var ki eksik yetki belgeleri notere onaylattırılmadığı takdirde başvurular onay merciinde bekletilir.",
+        "Elektronik imza kullanımı yüzde doksan üçe yükseldi; oysaki eksik yetki belgeleri dış danışmanla onaylamadığı için başvurular biz bekletiyoruz.",
+        "Elektronik imza kullanımı yüzde doksan üçe yükseldi; buna karşılık tebligat tanıtımını kaşesiz rica ederim.",
+        "Elektronik imza kullanımı yüzde doksan üçe yükseldi; takdirde onay mercii dosyalamaya hiç bakmaz."
+      ],
+      "correctIndex": 0,
+      "explanation": "«ne var ki» ziddiyat ko‘prigi, «onaylattırılmadığı takdirde» (ikki karra orttirma + majhul + rasmiy shart) va «bekletilir» (shaxssiz majhul) mukammal uyg‘unlikda tuzilgan.",
+      "explanationRu": "Уступительная связка «ne var ki», двойной каузатив в пассиве с условием «onaylattırılmadığı takdirde» и безличный пассив «bekletilir» образуют эталонный стиль B2.",
+      "explanations": [
+        "To‘g‘ri! Barcha B2 tuzilmalari (ne var ki, onaylattırılmadığı takdirde, bekletilir) va korporativ atamalar benuqson.",
+        "«dış danışmanla onaylamadığı» nisbat va kelishik jihatidan buzilgan, «başvurular biz bekletiyoruz» sintaktik xato.",
+        "«tebligat tanıtımı» soxta do‘st xatosi, «rica ederim» esa bu kontekstga mos emas.",
+        "«takdirde» mustaqil bog‘lovchi sifatida jumla boshida kelmaydi (-dığı takdirde shaklida ishlatiladi)."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b2_13_reinf",
+    "skillDomain": "writing",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Kuzatuv xatiga ilova qilingan vakolat guvohnomasi notariusda tasdiqlattirilib zudlik bilan vakolatli organga taqdim etilgan taqdirda, ariza besh ish kuni ichida ko‘rib chiqiladi» gapining eng aniq rasmiy turkcha tarjimasi qaysi?",
+    "textRu": "Закрепление: выберите наиболее точный официальный турецкий перевод фразы «В случае если приложенное к сопроводительному письму свидетельство о полномочиях будет заверено у нотариуса и незамедлительно представлено в уполномоченную инстанцию, заявление рассмотрят в течение пяти рабочих дней»:",
+    "options": [
+      "Üst yazıya ekli yetki belgesi noterde onaylattırılıp ivedilikle yetkili makama sunulduğu takdirde dilekçe beş iş günü içinde değerlendirilir.",
+      "Üst yazıya ekli ikametgâh belgesi noterde paraf yapılıp yavaşça muhataba rica edildiği zaman dilekçe arşivlenir.",
+      "Faaliyet raporuna ekli tebligat bildirgesi kaşesiz gönderildiği oysaki beş iş günü içinde tutanak tutulur.",
+      "Dilekçe hakkı çizelgesi noterde dosyalandığı buna karşılık onay mercii beş iş günü bekler."
+    ],
+    "correctIndex": 0,
+    "explanation": "«üst yazıya ekli yetki belgesi» (kuzatuv xatiga ilova qilingan vakolat guvohnomasi), «noterde onaylattırılıp» (notariusda tasdiqlattirilib), «ivedilikle yetkili makama sunulduğu takdirde» (zudlik bilan vakolatli organga taqdim etilgan taqdirda) va «değerlendirilir» (ko‘rib chiqiladi) to‘liq mos.",
+    "explanationRu": "Все официальные термины и конструкции («üst yazıya ekli yetki belgesi», «noterde onaylattırılıp», «ivedilikle yetkili makama sunulduğu takdirde», «değerlendirilir») переданы точно.",
+    "explanations": [
+      "To‘g‘ri! Rasmiy atamalar, ikki karra orttirma, -dığı takdirde va shaxssiz majhul mukammal qo‘llangan.",
+      "«ikametgâh» (manzil ma’lumotnomasi), «yavaşça» va «rica edildiği» berilgan ma’noga zid.",
+      "«tebligat bildirgesi» va «oysaki» sintaktik va ma’no jihatidan noto‘g‘ri bog‘langan.",
+      "«dilekçe hakkı çizelgesi» va «buna karşılık» shart ma’nosini bermaydi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "tebligat",
+      "turkishMeaningUz": "qonuniy kuchga ega rasmiy yuridik xabarnoma yetkazish",
+      "turkishMeaningRu": "официальное юридическое извещение, вручение уведомления",
+      "uzbekLookalike": "targ‘ibot / tablig‘",
+      "uzbekMeaning": "tashviqot, reklama, targ‘ib qilish (TR: tanıtım / propaganda)",
+      "exampleTr": "Yeni şubemizin tebligat adresi ticaret siciline ivedilikle bildirildi."
+    },
+    {
+      "turkish": "makam",
+      "turkishMeaningUz": "vakolatli davlat idorasi yoki rahbarlik organi",
+      "turkishMeaningRu": "инстанция, ведомство, руководящий орган",
+      "uzbekLookalike": "maqom",
+      "uzbekMeaning": "daraja, mavqe yoki klassik musiqa janri (TR rasmiy yozishmada: idoraviy organ)",
+      "exampleTr": "Dilekçemizi ilgili bakanlık makamına üst yazı ve ekleriyle birlikte sunduk."
+    },
+    {
+      "turkish": "gereğini rica ederim",
+      "turkishMeaningUz": "yuqori idoradan quyiga yo‘llanadigan rasmiy topshiriq yakuni",
+      "turkishMeaningRu": "официальная концовка сверху вниз (поручение подчинённому органу)",
+      "uzbekLookalike": "iltimos qilaman",
+      "uzbekMeaning": "har qanday rahbarga aytiladigan yumshoq o‘tinch (TR da yuqoriga: gereğini arz ederim!)",
+      "exampleTr": "Bakanlık şubelere «rica ederim», vatandaşlar ise bakanlığa «arz ederim» yazar."
+    }
+  ],
+  "coversAuditGaps": [
+    "Official Turkish administrative correspondence architecture (dilekçe, üst yazı, makam, sayı, ilgi, ekler, paraf, kaşe, mühür, ıslak vs elektronik imza, tebligat)",
+    "Hierarchical closing register conventions (arz ederim vs rica ederim vs arz ve rica ederim) and impersonal passive / formal conditional (-dığı takdirde) governance",
+    "Corporate activity reporting (faaliyet raporu, yönetici özeti, veri analizi, çizelge, performans göstergesi) with quantitative commentary and 150+ word B2 formal document production"
+  ],
+  "culturalNoteUz": "Turkiyada «Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik» qoidalariga ko‘ra davlat va korporativ hujjatlarda murojaat iyerarxiyasi juda qat’iy saqlanadi: quyi bo‘lim yoki fuqaro yuqori idoraga doim «arz ederim», yuqori idora quyiga «rica ederim», teng maqomli idoralar esa «arz ve rica ederim» yozadi. Bugungi kunda «e-Devlet» va «KEP» (Kayıtlı Elektronik Posta) orqali yuborilgan elektronik imzali dilekçe hamda tebligatlar qog‘ozdagi ıslak imza bilan teng huquqiy kuchga ega.",
+  "culturalNoteRu": "В Турции регламент официальной переписки строго закрепляет субординацию: нижестоящий орган или гражданин пишет «arz ederim», вышестоящий — «rica ederim», а равные инстанции — «arz ve rica ederim». Сегодня заявления и официальные уведомления (tebligat) с электронной подписью, переданные через «e-Devlet» и систему «KEP», обладают такой же юридической силой, как бумажные документы с собственноручной подписью.",
+  "reviewStatus": "published"
+}

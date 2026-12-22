@@ -1,0 +1,1286 @@
+{
+  "id": "lesson_tr_b2_16",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "B2",
+  "estimatedMinutes": 28,
+  "episodeTitle": "16-qism · Tahririyat yig‘ilishi: xabar tili, freyming va tagma’no",
+  "title": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+  "titleRu": "Язык СМИ, редакционные статьи и чтение скрытой авторской позиции",
+  "summary": "Turkiya ommaviy axborot vositalari tili va tahririyat tuzilmasi (köşe yazısı, başyazı, yayın politikası, yayın kurulu, genel yayın yönetmeni, yazı işleri, sürmanşet, spot, haber kaynağı), axborot ishonchliligi va faktcheking (doğrulama, teyit, tekzip, nesnellik, dezenformasyon, sansür, otosansür, tık tuzağı), shuningdek freyming (çerçeveleme), diskurs (söylem), tagma’no (alt metin, satır aralarını okumak), kinoya (kinaye, ironi, örtük eleştiri) va tanqidiy o‘qish (eleştirel okuma, medya okuryazarlığı).",
+  "summaryRu": "Язык турецких СМИ и структура редакции (köşe yazısı, başyazı, yayın politikası, genel yayın yönetmeni, sürmanşet, spot), фактчекинг и журналистская этика (doğrulama, teyit, tekzip, nesnellik, dezenformasyon, sansür, otosansür, tık tuzağı), а также анализ фрейминга (çerçeveleme), подтекста (alt metin, satır aralarını okumak), иронии (kinaye, ironi) и скрытой авторской позиции.",
+  "canDoUz": "Turk tilidagi gazeta xabarlari, bosh maqola (başyazı) va kolumnist maqolalarida (köşe yazısı) fakt bilan shaxsiy talqinni ajrata olaman, freyming (çerçeveleme), klikbeyt (tık tuzağı), kinoya (kinaye/ironi) va satrlar orasidagi yashirin muallif pozitsiyasini (alt metin) aniq ilg‘ay olaman.",
+  "canDoRu": "Могу отличать проверенные факты от оценочных интерпретаций в турецких новостях, передовых статьях (başyazı) и авторских колонках (köşe yazısı), распознавая фрейминг, кликбейт, иронию и скрытую позицию автора между строк.",
+  "sceneVisualId": "scene_news_studio",
+  "sceneVisualAltUz": "Zamonaviy yangiliklar studiyasi va tahririyat bo‘limida bosh muharrir, muharrirlar va sharhlovchining birinchi sahifa maqolalari va faktcheking natijalarini muhokama qilayotgan sahnasi.",
+  "sceneVisualAltRu": "Главный редактор, редакторы и обозреватель в современной новостной редакции обсуждают материалы первой полосы и результаты фактчекинга.",
+  "hookUz": "Ayni bir shahar qarorini bir gazeta «Tarixiy sarmoya» deb, boshqasi esa «Budjet isrofi» deb sarlavhaga chiqaradi — ikkalasi ham bir xil raqamlarga tayanadi! OAV matnida muallif ochiq aytmagan yashirin tanqid (`örtük eleştiri`), nozik kinoya (`kinaye / ironi`) va freymingni (`çerçeveleme`) qanday fosh qilishni bugun Defne, Burak, Seda va Kerem bilan tahririyat majlisida o‘rganamiz!",
+  "hookRu": "Одно и то же решение мэрии одна газета выносит в шапку как «Историческая инвестиция», а другая — как «Растрата бюджета», опираясь на те же цифры! Сегодня вместе с Дефне, Бураком, Седой и Керемом на редакционной планёрке научимся распознавать фрейминг, кликбейт, иронию и скрытую позицию автора между строк!",
+  "dialogueAudioId": "audio_tr_b2_16",
+  "dialogueLines": [
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın, yazı işleri ekibi. Yarınki basılı gazete ve dijital ana sayfa için sürmanşet adaylarını masaya yatırıyoruz. Genel yayın yönetmeni olarak ilk uyarım net: iki bağımsız haber kaynağından teyit alınmayan hiçbir iddiayı son dakika bandına çıkarmayacağız.",
+      "uz": "Xayrli tong, tahririyat jamoasi. Ertangi bosma gazeta va raqamli bosh sahifa uchun yuqori sarlavha nomzodlarini muhokamaga qo‘yyapmiz. Bosh muharrir sifatida birinchi ogohlantirishim aniq: ikkita mustaqil axborot manbasidan tasdiq olinmagan birorta da’voni tezkor xabarlar lentasiga chiqarmaymiz.",
+      "ru": "Доброе утро, команда редакции. Выносим на обсуждение кандидатов в шапку завтрашнего печатного номера и главной страницы сайта. Как главный редактор сразу предупреждаю: ни одно утверждение без подтверждения из двух независимых источников не попадёт в ленту срочных новостей."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haklısınız, Defne Hanım. Sabah sosyal medyada hızla yayılan belediye bütçesi grafiğini bağımsız doğrulama ekibine incelettirdik; oysaki tablodaki son iki yıl bilinçli olarak kesilip bağlamından koparılmış. Bu açıkça yanıltıcı bir algı yönetimi ve dezenformasyon örneği.",
+      "uz": "Haqsiz, Defne xonim. Ertalab ijtimoiy tarmoqlarda tez tarqalgan hokimiyat budjeti grafigini mustaqil faktcheking jamoasiga tekshirtirdik; vaholanki, jadvaldagi oxirgi ikki yil ataylab kesib olinib kontekstdan uzilgan ekan. Bu ochiqdan-ochiq chalg‘ituvchi tasavvur boshqaruvi va dezinformatsiya namunasidir.",
+      "ru": "Вы правы, Дефне-ханым. Утром мы отдали на проверку независимой группе фактчекинга график муниципального бюджета, быстро разошедшийся в соцсетях; оказалось, что последние два года намеренно обрезали и вырвали из контекста. Это явный пример манипулятивного управления восприятием и дезинформации."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Veri masası olarak okur davranışlarını inceledik. Son kamuoyu yoklaması ve medya okuryazarlığı raporuna göre okuyucuların yüzde altmış sekizi yalnızca sürmanşet ile spot kısmına bakıp haberi paylaşıyor. Ne var ki sansasyonel tık tuzağı kullanan siteler ilk gün trafik kazansa da altı ayda abonelerinin yüzde kırk altısını kaybediyor.",
+      "uz": "Ma’lumotlar bo‘limi sifatida o‘quvchilar xulq-atvorini tahlil qildik. So‘nggi ijtimoiy so‘rovnoma va mediasavodxonlik hisobotiga ko‘ra, o‘quvchilarning oltmish sakkiz foizi faqat yuqori sarlavha va kirish izohiga qarab xabarni ulashmoqda. Biroq sensatsion klikbeyt ishlatadigan saytlar birinchi kuni trafik yutsa-da, olti oyda obunachilarining qirq olti foizini yo‘qotmoqda.",
+      "ru": "В отделе данных мы изучили поведение читателей. Согласно последнему опросу и отчёту по медиаграмотности, шестьдесят восемь процентов читателей делятся новостью, просмотрев лишь шапку и лид. Однако сайты, использующие сенсационный кликбейт, хоть и собирают трафик в первый день, за полгода теряют сорок шесть процентов подписчиков."
+    },
+    {
+      "speaker": "Seda",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kerem'in paylaştığı oranlar çok çarpıcı; nitekim geçen hafta aynı ulaşım düzenlemesini iki rakip gazetenin nasıl farklı çerçevelediğini gördük. Biri projeyi «yeşil dönüşüm yatırımı» diye sunarken diğeri «sürücülere ağır darbe» başlığıyla kışkırtıcı bir söylem kurdu.",
+      "uz": "Kerem ulashgan ko‘rsatkichlar juda ta’sirli; darhaqiqat, o‘tgan hafta ayni bir transport islohotini ikki raqib gazeta qanday turlicha freyming qilganini ko‘rdik. Biri loyihani «yashil transformatsiya sarmoyasi» deb taqdim etgan bo‘lsa, ikkinchisi «haydovchilarga og‘ir zarba» sarlavhasi bilan provokatsion diskurs qurdi.",
+      "ru": "Цифры Керема весьма показательны; действительно, на прошлой неделе мы видели, как две конкурирующие газеты по-разному подали одну и ту же транспортную реформу. Одна назвала проект «инвестицией в зелёный переход», а другая выстроила провокационный дискурс с заголовком «тяжёлый удар по водителям»."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Üstelik o yanlı haberde belediye sözcüsünün basın açıklaması tek bir cümleye indirilerek gerçek anlamı çarpıtılmış. Hâliyle kurum ertesi gün aynı sütunda yayımlanmak üzere hukuk ekibine resmî bir tekzip metni hazırlattırıp gazeteye gönderdi.",
+      "uz": "Qolaversa, o‘sha bir yoqlama xabarda hokimiyat matbuot kotibining bayonoti bitta jumlaga qisqartirilib, asl ma’nosi buzib ko‘rsatilgan. Tabiiyki, tashkilot ertasi kuni ayni ustunda chop etish uchun huquq jamoasiga rasmiy raddiya matnini tayyorlattirib gazetaga yubordi.",
+      "ru": "Более того, в той предвзятой заметке пресс-релиз представителя мэрии свели к одной фразе, исказив подлинный смысл. Естественно, на следующий день ведомство поручило юристам подготовить официальное опровержение для публикации в той же колонке."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bizim yayın politikamızda nesnellik ve güvenilirlik tirajdan da anlık tıklanmadan da önce gelir. Haber metni hazırlanırken yargılayıcı sıfatlardan ve gereksiz abartıdan kaçınılır; tartışmanın bütün taraflarına eşit söz hakkı tanınır.",
+      "uz": "Bizning tahririyat siyosatimizda xolislik va ishonchlilik adaddan ham, oniy bosishlar sonidan ham ustun turadi. Xabar matni tayyorlanayotganda hukm chiqaruvchi sifatlardan va ortiqcha mubolag‘adan tiyilinadi; bahsning barcha tomonlariga teng so‘z huquqi beriladi.",
+      "ru": "В нашей редакционной политике объективность и достоверность стоят выше тиража и сиюминутных кликов. При подготовке новостного текста избегают оценочных эпитетов и лишних преувеличений, а всем сторонам спора предоставляется равное право голоса."
+    },
+    {
+      "speaker": "Seda",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Haber metni elbette tamamen nesnel olmalı; buna karşılık yarınki köşe yazısında ve hafta sonu başyazısında yorum alanı biraz daha geniş. Kaleme aldığım taslakta kent planlamasındaki gecikmelere alaycı olmadan ince bir kinaye ile gönderme yaptım.",
+      "uz": "Xabar matni albatta to‘liq xolis bo‘lishi lozim; bunga javoban ertangi mualliflik maqolasi va hafta oxiri bosh maqolasida tahlil maydoni biroz kengroq. Qalamga olgan qoralamamda shaharsozlikdagi kechikishlarga masxaromuz bo‘lmagan holda nozik kinoya bilan ishora qildim.",
+      "ru": "Новостной текст, конечно, должен быть полностью объективным; в то же время в завтрашней авторской колонке и воскресной передовице пространство для комментария шире. В написанном мной черновике я без насмешливости сделала тонкую ироничную отсылку к задержкам в городском планировании."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Seda'nın yazısını okudum, satır aralarında çok güçlü bir alt metin var; ancak ironi fazla örtük kalırsa eleştirel okuma alışkanlığı henüz gelişmemiş okuyucular yazarın projeyi övdüğünü sanabilir. Küçük bir netleştirme spotu eklersek yanlış anlaşılma riski kalmaz.",
+      "uz": "Sedaning maqolasini o‘qidim, satrlar orasida juda kuchli tagma’no bor; biroq ironiya haddan tashqari yashirin qolsa, tanqidiy o‘qish ko‘nikmasi hali shakllanmagan o‘quvchilar muallif loyihani maqtayapti deb o‘ylab qolishi mumkin. Qisqa aniqlashtiruvchi kirish izohi qo‘shsak, noto‘g‘ri tushunish xavfi qolmaydi.",
+      "ru": "Я прочитал статью Седы — между строк заложен очень сильный подтекст, но если ирония окажется слишком завуалированной, читатели без навыка критического чтения могут подумать, что автор хвалит проект. Если добавить короткий уточняющий лид, риска неверного толкования не останется."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bir de reklam veren bir inşaat şirketinin adının geçtiği dosya haberini konuşmalıyız. Yayın kurulunda bazı arkadaşlar reklam geliri kaybından çekiniyor; ne var ki kendi kendimize otosansür uygularsak açık sansürden ne farkı kalır?",
+      "uz": "Shuningdek, reklama beruvchi qurilish kompaniyasi nomi tilga olingan tahliliy surishtiruv maqolasi haqida ham gaplashishimiz kerak. Tahririyat hay’atidagi ayrim hamkasblar reklama daromadini yo‘qotishdan xavotirlanmoqda; biroq o‘z-o‘zimizga senzura qo‘llasak, ochiq senzuradan nima farqi qoladi?",
+      "ru": "Нам также нужно обсудить расследование, где фигурирует строительная компания-рекламодатель. Некоторые коллеги в редколлегии опасаются потери рекламных доходов; но если мы сами применим самоцензуру, чем это отличается от прямой цензуры?"
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle otosansüre geçit vermeyiz zira basın özgürlüğü yalnızca dış müdahalelere değil ticari baskılara karşı da korunmalıdır. Ancak şirket temsilcisiyle bugünkü basın toplantısında görüşülüp yanıt hakkı metne eklendiği takdirde dosya yayımlanacaktır.",
+      "uz": "O‘z-o‘zini senzuraga aslo yo‘l qo‘ymaymiz; zero matbuot erkinligi nafaqat tashqi aralashuvlardan, balki tijoriy bosimlardan ham himoya qilinishi lozim. Biroq kompaniya vakili bilan bugungi matbuot anjumanida bog‘lanilib, javob huquqi matnga kiritilgan taqdirda surishtiruv chop etiladi.",
+      "ru": "Мы ни в коем случае не допустим самоцензуры, ибо свободу прессы нужно защищать не только от внешнего вмешательства, но и от коммерческого давления. Однако материал выйдет при условии, что на сегодняшней пресс-конференции будет взят комментарий представителя компании и включён в текст."
+    },
+    {
+      "speaker": "Seda",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Çok dengeli bir karar. Böylece propagandadan uzak, veriye dayalı ve okuyucunun satır aralarını okuyarak kendi yargısına ulaşabildiği nitelikli bir gazete çıkarmış oluruz.",
+      "uz": "Juda muvozanatli qaror. Shu tariqa targ‘ibotdan xoli, dalilga tayangan va o‘quvchi satrlar orasini o‘qib o‘z xulosasiga kela oladigan sifatli gazeta chiqargan bo‘lamiz.",
+      "ru": "Очень взвешенное решение. Так мы выпустим качественную газету без пропаганды, основанную на фактах, где читатель может читать между строк и делать собственные выводы."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Anlaştık; Burak bütün verileri hukuk birimine doğrulattırsın, Kerem grafiğin eksiksiz kaynağını eklesin, Seda da spotu güncellesin. Saat beşte yayın kurulu son onayı verecek.",
+      "uz": "Kelishdik; Burak barcha ma’lumotlarni huquq bo‘limiga tekshirtirib tasdiqlatsin, Kerem grafikning to‘liq manbasini qo‘shsin, Seda esa kirish izohini yangilasin. Soat beshda tahririyat hay’ati yakuniy tasdiqni beradi.",
+      "ru": "Договорились: Бурак проверит все данные через юридический отдел, Керем добавит полный источник к графику, а Седа обновит лид. В пять часов редколлегия даст финальное одобрение."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b2_16_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Tahririyat yig‘ilishida bosh muharrir Defne reklama beruvchi qurilish kompaniyasi haqidagi surishtiruv maqolasi bo‘yicha qanday yakuniy qaror qabul qildi?",
+    "textRu": "Какое итоговое решение приняла главный редактор Дефне относительно расследования о строительной компании-рекламодателе?",
+    "options": [
+      "Reklama daromadini saqlab qolish uchun maqolani o‘z-o‘zini senzura («otosansür») asosida butunlay bekor qildi",
+      "O‘z-o‘zini senzuraga yo‘l qo‘ymaydi, biroq kompaniya vakiliga matbuot anjumanida javob huquqi berilib matnga kiritilgan va ma’lumotlar huquq bo‘limida tasdiqlatilgan taqdirda maqolani chop etishga qaror qildi",
+      "Maqolani klikbeyt («tık tuzağı») sarlavhasi bilan zudlik bilan manbasiz holda tezkor xabarlar lentasiga chiqarishni buyurdi",
+      "Maqolani faqat bosma gazetadan olib tashlab, Seda yozgan kinoyali bosh maqola bilan almashtirdi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Defne «otosansüre geçit vermeyiz» deb ta’kidlaydi va kompaniya vakiliga javob huquqi berilib matnga qo‘shilgan taqdirda, shuningdek Burak ma’lumotlarni huquq bo‘limiga tasdiqlattirgach chop etilishini belgilaydi.",
+    "explanationRu": "Дефне отвергает самоцензуру («otosansüre geçit vermeyiz») и решает опубликовать материал при условии включения комментария компании и юридической верификации данных.",
+    "explanations": [
+      "Aksincha, Defne «Kesinlikle otosansüre geçit vermeyiz» deb tijoriy bosimga bo‘ysunmaslikni aytdi.",
+      "To‘g‘ri! Ham tijoriy o‘z-o‘zini senzurani rad etish, ham javob huquqi va huquqiy tekshiruv sharti aniq ko‘rsatilgan.",
+      "Defne yig‘ilish boshidayoq ikki mustaqil manbadan tasdiqsiz («teyit»siz) xabar chiqarmaslik va klikbeyt («tık tuzağı») ishlatmaslikni talab qilgan.",
+      "Sedaning kolumnasi shaharsozlik kechikishlari haqida alohida maqola bo‘lib, surishtiruv o‘rniga qo‘yilmagan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "OAV arxitekturasi · Janrlar farqi",
+      "badgeRu": "Архитектура СМИ · Различие жанров",
+      "title": "Xolis xabar (haber metni) vs Bosh maqola (başyazı) va Kolumna (köşe yazısı)",
+      "titleRu": "Объективная новость (haber metni) vs Передовица (başyazı) и Колонка (köşe yazısı)",
+      "turkishText": "Sürmanşet → Spot → Haber metni (nesnel)  |  Başyazı (yayın politikası)  |  Köşe yazısı (kişisel yorum ve alt metin)",
+      "pronunciation": "[sür-man-ŞET · BAŞ-ya-zı · kö-ŞE ya-zı-sı]",
+      "uzExplanation": "Tanqidiy o‘quvchi matnni ochishi bilanoq janrni ajratadi: `haber metni` faqat tasdiqlangan dalilni xolis (`nesnel`) uzatishi shart; `başyazı` gazetaning rasmiy `yayın politikası` ni ifodalaydi; `köşe yazısı` esa `köşe yazarı` ning shaxsiy tahlili, `kinaye` va `alt metin` i bo‘ladigan janrdir.",
+      "ruExplanation": "Критичный читатель сразу различает жанр: `haber metni` обязан объективно передавать проверенные факты, `başyazı` выражает официальную редакционную политику, а `köşe yazısı` содержит авторскую оценку, иронию и подтекст."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Yashirin pozitsiya signallari · B2",
+      "badgeRu": "Маркеры скрытой позиции · B2",
+      "title": "Matnda muallifning yashirin munosabatini fosh etuvchi 4 grammatik belgi",
+      "titleRu": "4 грамматических маркера скрытой авторской позиции",
+      "turkishText": "1) Mesafeli «-mış»  |  2) Öznesiz edilgen («gidildi»)  |  3) Kinayeli tırnak («dev reform»)  |  4) Yargılayıcı sıfatlar",
+      "pronunciation": "«sözde / güya / iddiasına göre / öne sürüldü / ne hikmetse»",
+      "uzExplanation": "1) Jurnalist shubha yoki kinoya bildirganda tasdiqlanmagan da’voni `-mış` bilan beradi (`bütçe güya tasarruf sağlamış`). 2) Majhul nisbat aybdorni yashiradi (`ödenek kesildi` — kim kesdi?). 3) Qo‘shtirnoq ichidagi ijobiy so‘z (`«hızlı» komisyon`) `ironi / kinaye` signalidir. 4) `kışkırtıcı`, `yanıltıcı`, `aceleci` kabi sifatlar `örtük` bahoni oshkor qiladi.",
+      "ruExplanation": "1) Дистанцирующее `-mış` сигнализирует о недоверии или иронии. 2) Пассив без агента скрывает ответственного (`ödenek kesildi`). 3) Кавычки вокруг хвалебных слов (`«hızlı» komisyon`) маркируют иронию. 4) Оценочные прилагательные раскрывают скрытую позицию (`örtük eleştiri`)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Freyming va tagma’no · Satır arası",
+      "badgeRu": "Фрейминг и подтекст · Satır arası",
+      "title": "Çerçeveleme, alt metin, kinaye va satır aralarını okumak",
+      "titleRu": "Çerçeveleme, alt metin, kinaye и чтение между строк",
+      "turkishText": "«yatırım» ↔ «israf»  |  «düzenleme» ↔ «kısıtlama»  |  satır aralarını okumak  |  gönderme yapmak",
+      "pronunciation": "[çer-çe-ve-le-ME · ALT me-tin · ki-na:-YE · sa-TIR a-ra-la-rı-nı o-ku-mak]",
+      "uzExplanation": "`Çerçeveleme` (freyming) — ayni bir voqeani qaysi burchakdan yoritib o‘quvchida ma’lum tasavvur (`algı yönetimi`) uyg‘otishdir. Tajribali o‘quvchi sarlavha bilan cheklanmay, `satır aralarını okur`, matndagi `alt metin`, tarixiy/adabiy ishoralar (`-e gönderme yapmak`) va yumshoq `kinaye` ni ilg‘aydi.",
+      "ruExplanation": "`Çerçeveleme` (фрейминг) — подача одного и того же факта в выгодной рамке для управления восприятием (`algı yönetimi`). Опытный читатель читает между строк (`satır aralarını okumak`), замечая подтекст (`alt metin`), аллюзии (`-e gönderme yapmak`) и иронию (`kinaye`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Faktcheking va matbuot etikasi · B2",
+      "badgeRu": "Фактчекинг и этика СМИ · B2",
+      "title": "Axborot gigiyenasi: doğrulama, teyit, tekzip, tık tuzağı va otosansür",
+      "titleRu": "Информационная гигиена: doğrulama, teyit, tekzip, tık tuzağı и otosansür",
+      "turkishText": "doğrulama · teyit · tekzip · dezenformasyon · çarpıtmak · manipülasyon · sansür · otosansür · tık tuzağı · medya okuryazarlığı",
+      "pronunciation": "[do:-ru-la-MA · te-YİT · tek-ZİP · o-to-san-SÜR · TIK tu-za-ı]",
+      "uzExplanation": "`doğrulama` va `teyit` — axborotni nashrdan oldin tekshirib tasdiqlash; `tekzip` — xato xabardan so‘ng e’lon qilinadigan rasmiy raddiya; `tık tuzağı` — aldamchi klikbeyt sarlavha; `çarpıtmak` — iqtibos yoki grafik ma’nosini buzib ko‘rsatish; `otosansür` — tashqi taqiqsiz, qo‘rquv yoki tijoriy manfaat sabab o‘z-o‘zini cheklash.",
+      "ruExplanation": "`doğrulama` и `teyit` — фактчекинг и подтверждение; `tekzip` — официальное опровержение в прессе; `tık tuzağı` — кликбейт; `çarpıtmak` — искажать смысл; `otosansür` — самоцензура из-за страха или коммерческой выгоды."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Jurnalistika iboralari",
+      "badgeRu": "Узбекский ↔ Турецкий · Журналистские формулы",
+      "title": "«satır aralarını okumak», «-e gönderme yapmak» va «kaleme almak»",
+      "titleRu": "«satır aralarını okumak», «-e gönderme yapmak» и «kaleme almak»",
+      "turkishText": "satır aralarını okumak (-larını!)  |  bir olaya gönderme yapmak (-e!)  |  başyazı kaleme almak",
+      "pronunciation": "«satır arasında» emas → «satır aralarını»  ·  «olayı» emas → «olaya gönderme yapmak»",
+      "uzExplanation": "O‘zbek tilidagi «satrlar orasida o‘qimoq» ta’sirida o‘quvchilar `satır arasında okumak` deb xato yozadi; tabiiy turkcha idioma DOIM ko‘plik va tushum kelishigida `satır aralarını okumak` shaklida keladi! Shuningdek, «ishora qilmoq» fe’li `gönderme yapmak` jo‘nalish kelishigini (`-e/-a`) boshqaradi: `klasik bir romana gönderme yapmak`.",
+      "ruExplanation": "В турецкой идиоме «читать между строк» используется множественное число и винительный падеж: `satır aralarını okumak` (а не `satır arasında`). Глагол `gönderme yapmak` («делать отсылку») строго управляет дательным падежом: `bir olaya gönderme yapmak`.",
+      "wrongUzbekTransfer": "Okuyucu satır arasında okuyarak eski bir olayı gönderme yapan cümleyi buldu. (❌)",
+      "naturalTurkish": "Okuyucu satır aralarını okuyarak eski bir olaya gönderme yapan cümleyi buldu."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · OAV lug‘ati tuzoqlari!",
+      "badgeRu": "Ложные друзья · Медиалексика!",
+      "title": "basın ≠ bosim (baskı)!  yayın ≠ yoyilish!  spot ≠ sport!",
+      "titleRu": "basın — пресса (НЕ давление!), yayın — публикация/эфир, spot — вводный лид статьи!",
+      "turkishText": "basın özgürlüğü (medya)  |  ticari baskı (zorlama)  |  yayın politikası  |  haber spotu",
+      "pronunciation": "[ba-SIN = matbuot · bas-KI = bosim · ya-YIN = nashr/efir · SPOT = sarlavha osti kirish izohi]",
+      "uzExplanation": "1) O‘zbekcha «bosim» turkchada `baskı` deyiladi; `basın` esa «matbuot, pressa» (`basın toplantısı` = matbuot anjumani, `basın açıklaması` = press-reliz)! 2) `yayın` — shunchaki «yoyilish» emas, balki «nashr, efir, translyatsiya» (`yayın kurulu` = tahririyat hay’ati). 3) Jurnalistikada `spot` — gazeta sarlavhasi ostidagi qisqa kirish xulosa (lid)dir.",
+      "ruExplanation": "1) Узб. «bosim» (давление) по-турецки — `baskı`, тогда как `basın` означает «пресса, СМИ» (`basın özgürlüğü`, `basın toplantısı`). 2) `yayın` — это издание, публикация, эфир (`yayın politikası`). 3) `spot` в журналистике — вводный подзаголовок (лид) под заголовком статьи.",
+      "wrongUzbekTransfer": "Reklam verenlerin basını yüzünden editör haberi kaldırdı. (❌)",
+      "naturalTurkish": "Reklam verenlerin baskısı yüzünden otosansür uygulamak basın özgürlüğüne aykırıdır."
+    }
+  ],
+  "grammarLab": {
+    "title": "Faktcheking orttirma zanjiri: doğru → doğrula → doğrulat → doğrulattır → doğrulattırmadan",
+    "titleRu": "Каузативная цепочка фактчекинга: doğru → doğrula → doğrulat → doğrulattır → doğrulattırmadan",
+    "root": "doğru",
+    "rootMeaningUz": "to‘g‘ri, haqqoniy",
+    "rootMeaningRu": "верный, достоверный",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-la",
+        "surfaceForm": "doğrula",
+        "triggerVowel": "u (kalın) → -la",
+        "ruleNoteUz": "Sifatdan fe’l yasovchi «-la» qo‘shilib «dalilini tekshirib tasdiqlamoq» (faktcheking qilmoq) fe’lini hosil qiladi.",
+        "ruleNoteRu": "Суффикс «-la» образует от прилагательного глагол «верифицировать, подтверждать факты».",
+        "meaningUz": "tasdiqlamoq, faktini tekshirmoq",
+        "meaningRu": "верифицировать, подтверждать"
+      },
+      {
+        "suffix": "-t",
+        "surfaceForm": "doğrulat",
+        "triggerVowel": "a (unlidan keyin -t)",
+        "ruleNoteUz": "Unli bilan tugagan ko‘p bo‘g‘inli fe’lga «-t» qo‘shilib birinchi orttirma («tekshirtirmoq») yasaladi.",
+        "ruleNoteRu": "К многосложному глаголу на гласную добавляется «-t» — первый каузатив («отдать на проверку»).",
+        "meaningUz": "tekshirtirib tasdiqlatmoq",
+        "meaningRu": "поручать проверить/подтвердить"
+      },
+      {
+        "suffix": "-tır",
+        "surfaceForm": "doğrulattır",
+        "triggerVowel": "a + t (sert ünsüz) → -tır",
+        "ruleNoteUz": "Ikki karra orttirma («-t-tır»): tahririyat rahbari uchinchi mutaxassis/bo‘lim orqali faktlarni qayta tasdiqlattiradi.",
+        "ruleNoteRu": "Двойной каузатив («-t-tır»): руководитель редакции организует перепроверку фактов через сторонних экспертов.",
+        "meaningUz": "mutaxassislar orqali qayta tekshirtirmoq",
+        "meaningRu": "организовать перепроверку через экспертов"
+      },
+      {
+        "suffix": "-madan",
+        "surfaceForm": "doğrulattırmadan",
+        "triggerVowel": "ı (kalın) → -madan",
+        "ruleNoteUz": "Inkor holat ravishdoshi «-madan» («... qilmasdan turib») xabarni tekshirtirmasdan chiqarmaslik qoidasini ifodalaydi.",
+        "ruleNoteRu": "Отрицательное деепричастие «-madan» («не сделав чего-либо») задаёт строгое условие до публикации.",
+        "meaningUz": "qayta tekshirtirib tasdiqlatmasdan",
+        "meaningRu": "не отдав на перепроверку"
+      }
+    ],
+    "challengePromptUz": "Bosh muharrirning faktcheking talabini ikki karra orttirma va inkor ravishdosh bilan aniq ifodalovchi shaklni tanlang:",
+    "challengePromptRu": "Выберите верную форму двойного каузатива с отрицательным деепричастием для требования главного редактора:",
+    "challengeStem": "Genel yayın yönetmeni, çelişkili istatistikleri uzmanlara ___ haberin ilk sayfada yayımlanmasını reddetti.",
+    "challengeOptions": [
+      "doğrulattırmadan",
+      "doğrulattırarak",
+      "doğrulamaktan",
+      "doğrulanır"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "«uzmanlara doğrulattırmadan» — «mutaxassislarga tekshirtirib tasdiqlatmasdan» ma’nosida «reddetti» (rad etdi) kesimi bilan mantiqan va grammatik jihatdan aniq mos keladi.",
+    "explanationRu": "«uzmanlara doğrulattırmadan» («не перепроверив через экспертов») идеально согласуется с дательным падежом агента («uzmanlara») и сказуемым «reddetti»."
+  },
+  "speaking": {
+    "scenario": "Tahririyat yig‘ilishida shov-shuvli klikbeyt sarlavha va tasdiqlanmagan grafikni tanqid qilib, xolis faktchekingli nashr taklifini himoya qilish",
+    "scenarioRu": "Аргументированная критика кликбейтного заголовка и непроверенного графика на редакционной планёрке",
+    "targetPhrase": "İki bağımsız kaynaktan teyit alınmadan sansasyonel bir sürmanşet atmak, uzun vadede güvenilirliğimizi zedeler ve tekzip riski doğurur.",
+    "pronunciationGuide": "[i-Kİ ba-ım-SIZ kay-nak-TAN te-YİT a-LIN-ma-dan san-sas-yo-NEL bir sür-man-ŞET at-MAK · u-ZUN va:-de-DE gü-ve-ni-lir-li-yi-mi-Zİ ze-de-LER ve tek-ZİP ris-ki do-u-RUR]",
+    "meaningUz": "Ikkita mustaqil manbadan tasdiq olmasdan shov-shuvli yuqori sarlavha qo‘yish uzoq muddatda ishonchliligimizga putur yetkazadi va raddiya xavfini tug‘diradi.",
+    "meaningRu": "Выносить сенсационную шапку без подтверждения из двух независимых источников в долгосрочной перспективе подрывает нашу достоверность и создаёт риск опровержения.",
+    "roleplayPromptTr": "Bu haber sosyal medyada şimdiden binlerce kez paylaşıldı; rakiplerden geri kalmamak için hemen tık tuzağı bir başlıkla yayımlayalım mı?",
+    "roleplayPromptUz": "Bu xabar ijtimoiy tarmoqlarda allaqachon minglab marta ulashildi; raqiblardan ortda qolmaslik uchun darhol klikbeyt sarlavha bilan chiqaraveraylikmi?",
+    "roleplayPromptRu": "Эта новость уже набрала тысячи репостов в соцсетях; может, опубликуем её немедленно с кликбейтным заголовком, чтобы не отстать от конкурентов?",
+    "modelReplies": [
+      "Hız önemli olsa da doğrulama yapılmadığı takdirde dezenformasyona aracılık etmiş oluruz. Önce verileri bağımsız kaynaklara doğrulattıralım, ardından nesnel bir haber metni ve açık bir spotla yayımlayalım.",
+      "Kısa vadeli trafik uğruna yanıltıcı bir başlık atmak yayın politikamıza aykırıdır; nitekim tık tuzağı kullanan siteler hızla okur güvenini yitiriyor ve resmî tekzip yayımlamak zorunda kalıyor."
+    ],
+    "tipsUz": [
+      "«sürmanşet», «tekzip» [tek-ZİP], «teyit» [te-YİT] va «otosansür» [o-to-san-SÜR] so‘zlarida oxirgi bo‘g‘inga tiniq urg‘u bering.",
+      "Tanqidiy tahlil aytganda «oysaki» va «ne var ki» orqali fakt bilan talqin o‘rtasidagi farqni bosiq ohangda ajratib ko‘rsating."
+    ],
+    "tipsRu": [
+      "Ставьте чёткое ударение на последний слог в терминах «sürmanşet», «tekzip», «teyit» и «otosansür».",
+      "При медиаанализе спокойно отделяйте факты от оценок с помощью связок «oysaki» и «ne var ki»."
+    ]
+  },
+  "reading": {
+    "title": "Manşetin Gölgesindeki Alt Metin: Eleştirel Okuma ve Medyada Çerçeveleme",
+    "titleRu": "Подтекст в тени заголовка: критическое чтение и фрейминг в СМИ",
+    "passageTr": "Dijital haber akışının saniyeler içinde yenilendiği günümüzde bir metni gerçekten anlayabilmek, yalnızca sözcüklerin sözlük karşılıklarını bilmekle sınırlı değildir. İstanbul'daki bir iletişim fakültesinin 2026 yılında dört bin iki yüz okurla gerçekleştirdiği medya okuryazarlığı araştırması, dijital okuma alışkanlıklarındaki çarpıcı bir açığı ortaya koymuştur. Verilere göre katılımcıların yüzde altmış dördü yalnızca sürmanşet ve spot bölümüne göz atarak olay hakkında kesin yargıya varmakta, haber kaynağını ve istatistik tarihini kontrol edenlerin oranı ise yüzde yirmi birde kalmaktadır. Araştırma ayrıca tık tuzağı ve sansasyonel başlıkların ilk yirmi dört saatte sayfa görüntülenmesini yüzde otuz yedi artırdığını ortaya koymakta; ne var ki bu yaklaşımın altı ay içinde düzenli abonelik sadakatini yüzde kırk altı düşürdüğünü göstermektedir.\n\nOkuyucunun algısını şekillendiren en güçlü araçlardan biri medyada çerçeveleme tekniğidir. Aynı kentsel ulaşım düzenlemesi, iki farklı yayın organında bambaşka bir söylemle sunulabilir. Birinci gazete, bütçe kalemlerini, uzman görüşlerini ve belediyenin basın açıklamasını dengeli biçimde aktararak nesnel bir haber metni hazırlar. Buna karşılık ikinci gazete, grafiğin yalnızca yüksek maliyetli ilk çeyreğini kesip kullanarak yanıltıcı bir görsel kurar, kışkırtıcı sıfatlarla algı yönetimi yürütür ve karşı tarafın sözlerini çarpıtır. Böyle durumlarda mağdur kurum hukuk birimine resmî tekzip hazırlattırır; ancak ilk gün yayılan dezenformasyon çoğu zaman düzeltme metninden çok daha fazla kişiye ulaşmış olur.\n\nYazarın gizli tutumunu kavramak ise özellikle köşe yazısı ve başyazı türlerinde gerçek bir ustalık gerektirir. Şu tipik köşe yazısı paragrafını ele alalım: «Büyük müjde! Üç yıldır toplanan kent komisyonumuz nihayet olağanüstü bir hızla yeni bir alt çalışma grubu daha kurmayı başarmış; bu tempo sürdüğü takdirde önümüzdeki on yıl içinde bisiklet yolu taslağını da görme şerefine erişeceğiz.» İlk bakışta övgü gibi duran bu satırlar, aslında bürokratik yavaşlığa yöneltilmiş keskin bir kinaye ve örtük eleştiri taşır. Yazar, «olağanüstü hız» ve «şerefine erişmek» ifadeleriyle ince bir ironi kurarak geçmişteki yarım kalan projelere gönderme yapmaktadır; satır aralarını okumayan bir okur ise bu alt metni bütünüyle kaçırabilir.\n\nSonuç olarak nitelikli gazetecilik yalnızca açık sansüre değil, reklam veya tiraj kaygısından doğan otosansüre karşı da direnmeyi gerektirir. Genel yayın yönetmeni ve yayın kurulu, sahadan gelen her veriyi bağımsız doğrulama ve teyit süreçlerinden geçirttiği nispette basın özgürlüğü ile kamu güveni korunur. Okuyucunun görevi ise eleştirel okuma disipliniyle olguları propagandadan ayırmak, abartı ve alaycı manipülasyon tuzağına düşmeden metnin ardındaki gerçek niyeti sorgulamaktır.",
+    "question": {
+      "id": "q_tr_b2_16_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "2026-yilda 4200 o‘quvchi ishtirokida o‘tkazilgan mediasavodxonlik tadqiqoti klikbeyt (`tık tuzağı`) sarlavhalari haqida qanday xulosa bergan?",
+      "textRu": "Какой вывод о кликбейтных заголовках (`tık tuzağı`) сделало исследование медиаграмотности среди 4200 читателей (2026)?",
+      "options": [
+        "Klikbeyt sarlavhalar dastlabki 24 soatda ko‘rishlarni 37% oshirsa-da, 6 oy ichida doimiy obunachilar sadoqatini 46% pasaytiradi",
+        "Klikbeyt sarlavhalar o‘quvchilarning 64 foizini manbani chuqur tekshirishga undaydi",
+        "Shov-shuvli sarlavhalar olti oyda obunachilar sonini 37% oshirib, ishonchlilikni 46% kuchaytiradi",
+        "O‘quvchilarning 79 foizi har doim statistika sanasi va axborot manbasini tekshirib chiqadi"
+      ],
+      "correctIndex": 0,
+      "explanation": "1-xatboshida «tık tuzağı ve sansasyonel başlıkların ilk yirmi dört saatte sayfa görüntülenmesini yüzde otuz yedi artırdığını ortaya koymakta; ne var ki bu yaklaşımın altı ay içinde düzenli abonelik sadakatini yüzde kırk altı düşürdüğünü göstermektedir» deb aniq yozilgan.",
+      "explanationRu": "В первом абзаце указано: кликбейт увеличивает просмотры на 37% в первые сутки, но за шесть месяцев снижает лояльность постоянных подписчиков на 46%.",
+      "explanations": [
+        "To‘g‘ri! Qisqa muddatli +37% o‘sish va uzoq muddatli -46% sadoqat yo‘qotilishi matnga aynan mos.",
+        "64% ko‘rsatkichi faqat sarlavha va spotga qarab hukm chiqaradiganlar ulushi; manbani tekshiradiganlar bor-yo‘g‘i 21%.",
+        "Yo‘nalish butunlay teskari — 46% bu pasayish, o‘sish emas.",
+        "Aksincha, manba va sanani tekshiradiganlar atigi 21%."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b2_16_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 3-xatboshisida keltirilgan kolumnist parchasida («...olağanüstü bir hızla yeni bir alt çalışma grubu daha kurmayı başarmış...») muallifning HAQIQIY yashirin pozitsiyasi (`alt metin`) nima?",
+        "textRu": "Какова подлинная скрытая позиция (`alt metin`) автора в приведённой в 3-м абзаце выдержке из колонки («...olağanüstü bir hızla yeni bir alt çalışma grubu daha kurmayı başarmış...»)?",
+        "options": [
+          "Muallif shahar komissiyasining tezkor faoliyatini va yangi guruh tuzganini samimiy maqtayapti",
+          "Muallif tashqi ko‘rinishidan maqtovga o‘xshash iboralar orqali aslida byurokratik sustkashlik va amaliy natija yo‘qligini nozik kinoya (`kinaye / ironi`) bilan tanqid qilyapti",
+          "Muallif shaharda velosiped yo‘llari qurilishiga mutlaqo qarshi chiqyapti",
+          "Muallif hech qanday shaxsiy munosabat bildirmay, faqat xolis statistik xabar uzatyapti"
+        ],
+        "correctIndex": 1,
+        "explanation": "Uch yil ichida faqat yana bitta kichik ishchi guruh tuzilishi, «-mış» masofali zamoni va «önümüzdeki on yıl içinde taslağını görme şerefine erişeceğiz» iborasi ochiq kinoya (`ironi / örtük eleştiri`) bo‘lib, byurokratik sekinlikni tanqid qiladi.",
+        "explanationRu": "Упоминание трёх лет ради создания очередной подгруппы, дистанцирующее «-mış» и фраза о «чести увидеть проект в ближайшие десять лет» — яркая ирония и скрытая критика бюрократической медлительности.",
+        "explanations": [
+          "Bu yuzaki o‘qish tuzog‘i: «olağanüstü hız» uch yillik kechikish bilan qasddan ziddiyatga qo‘yilgan.",
+          "To‘g‘ri! Muallif maqtov niqobi ostida byurokratik sustkashlikni nozik kinoya bilan fosh etmoqda.",
+          "Muallif velosiped yo‘liga emas, loyiha yillar davomida qog‘ozda qolib ketayotganiga e’tiroz bildirmoqda.",
+          "Bu xolis xabar matni emas, balki yaqqol mualliflik bahosi bor kolumnadir."
+        ]
+      },
+      {
+        "id": "q_tr_b2_16_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matnning 2- va 4-xatboshilariga ko‘ra `tekzip` va `otosansür` o‘rtasidagi asosiy muammolar qanday izohlangan?",
+        "textRu": "Как во 2-м и 4-м абзацах объясняются проблемы, связанные с `tekzip` и `otosansür`?",
+        "options": [
+          "Raddiya (`tekzip`) chiqarilganda ham dastlabki dezinformatsiya ko‘pincha tuzatishdan ko‘proq odamga yetib ulgurgan bo‘ladi; `otosansür` esa tashqi taqiqsiz, reklama yoki tiraj xavotiridan kelib chiqib matbuot erkinligiga zarar yetkazadi",
+          "Raddiya (`tekzip`) har doim dastlabki xabardan ikki barobar ko‘p o‘qiladi, `otosansür` esa xolislikni oshiruvchi foydali chora sanaladi",
+          "`Tekzip` faqat bosma gazetalarda qo‘llanadi, `otosansür` esa faqat rasmiy davlat taqiqlari orqali amalga oshiriladi",
+          "Bosh muharrir va tahririyat hay’ati tirajni oshirish uchun o‘z-o‘zini senzurani qo‘llashi shart deb tavsiya etiladi"
+        ],
+        "correctIndex": 0,
+        "explanation": "2-xatboshida dastlabki dezinformatsiya ko‘pincha raddiya (`tekzip`) matnidan ko‘proq kishiga yetib borishi, 4-xatboshida esa reklama yoki tiraj tashvishidan tug‘iladigan `otosansür` ga qarshi turish zarurligi ta’kidlangan.",
+        "explanationRu": "Во 2-м абзаце отмечено, что исходная дезинформация обычно охватывает больше людей, чем последующее опровержение (`tekzip`), а в 4-м — что самоцензура (`otosansür`) рождается из страха потерять рекламу или тираж.",
+        "explanations": [
+          "To‘g‘ri! Ikkala tushunchaning ham matndagi aniq tahlili to‘liq va to‘g‘ri berilgan.",
+          "Aksincha, dastlabki yolg‘on ko‘proq tarqaladi va `otosansür` qarshilik ko‘rsatilishi zarur bo‘lgan salbiy holatdir.",
+          "Tashqi taqiq — bu `sansür`, ichki tijoriy xavotir esa `otosansür`.",
+          "Matnda aynan `otosansür` ga qarshi turish lozimligi aytilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b2_16_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "Tanqidiy o‘qish haqidagi B2 turkcha gapni to‘g‘ri so‘z tartibida joylashtiring («Tanqidiy o‘qish qiladigan o‘quvchilar satrlar orasini o‘qib yashirin tanqidni payqaydi»):",
+      "textRu": "Составьте предложение о критическом чтении в правильном турецком порядке слов («Читатели, практикующие критическое чтение, читая между строк, замечают скрытую критику»):",
+      "orderedTokens": [
+        "Eleştirel",
+        "okuma",
+        "yapan",
+        "okuyucular",
+        "satır",
+        "aralarını",
+        "okuyarak",
+        "örtük",
+        "eleştiriyi",
+        "fark",
+        "eder"
+      ],
+      "acceptedAnswers": [
+        "Eleştirel okuma yapan okuyucular satır aralarını okuyarak örtük eleştiriyi fark eder",
+        "Eleştirel okuma yapan okuyucular satır aralarını okuyarak örtük eleştiriyi fark eder.",
+        "Eleştirel okuma yapan okuyucular, satır aralarını okuyarak örtük eleştiriyi fark eder",
+        "Eleştirel okuma yapan okuyucular, satır aralarını okuyarak örtük eleştiriyi fark eder."
+      ],
+      "explanation": "Avval aniqlovchi guruh va ega («Eleştirel okuma yapan okuyucular»), so‘ng ravishdoshli idioma («satır aralarını okuyarak»), tushum kelishigidagi to‘ldiruvchi («örtük eleştiriyi») va kesim («fark eder») joylashadi.",
+      "explanationRu": "Сначала подлежащее с причастным оборотом («Eleştirel okuma yapan okuyucular»), затем деепричастная идиома («satır aralarını okuyarak»), прямое дополнение («örtük eleştiriyi») и сказуемое («fark eder»).",
+      "wrongFeedback": "Gapni «Eleştirel okuma yapan okuyucular» bilan boshlang, so‘ng «satır aralarını okuyarak» va «örtük eleştiriyi fark eder» ketma-ketligini qo‘ying.",
+      "wrongFeedbackRu": "Начните с «Eleştirel okuma yapan okuyucular», далее «satır aralarını okuyarak» и завершите «örtük eleştiriyi fark eder»."
+    },
+    "freePrompt": {
+      "id": "q_tr_b2_16_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 150,
+      "text": "Kamida 150 so‘zlik turkcha «Eleştirel Medya Analizi» (Tanqidiy OAV tahlili) yozing. Vaziyat: bitta ijtimoiy yangilikni (masalan, shahar markazida avtomobil harakatini cheklash yoki universitetlarda raqamli imtihon tizimiga o‘tishni) ikki xil gazeta turlicha yoritdi. Tahlilingizda: 1) ikki nashrning `çerçeveleme` (freyming) va `söylem` farqini taqqoslang (`sürmanşet`, `spot`, `tık tuzağı`, `yanlı` vs `nesnellik`); 2) kolumnist maqolasidagi (`köşe yazısı`) `alt metin`, `kinaye / ironi` va `örtük` tanqidni ochib bering (`satır aralarını okumak`, `-e gönderme yapmak`); 3) `doğrulama`, `teyit`, `tekzip`, `otosansür` va `medya okuryazarlığı` ahamiyati bilan xulosa chiqaring.",
+      "textRu": "Напишите на турецком языке критический медиаанализ («Eleştirel Medya Analizi») объёмом не менее 150 слов. Ситуация: две газеты по-разному осветили одну общественную реформу (например, ограничение автотранспорта в центре города). Включите: 1) сравнение фрейминга (`çerçeveleme`) и дискурса (`söylem`, `sürmanşet`, `spot`, `tık tuzağı`, `yanlı` vs `nesnellik`); 2) разбор подтекста (`alt metin`), иронии (`kinaye / ironi`) и скрытой критики в авторской колонке (`köşe yazısı`, `satır aralarını okumak`, `-e gönderme yapmak`); 3) вывод о роли фактчекинга (`doğrulama`, `teyit`), `tekzip`, `otosansür` и `medya okuryazarlığı`.",
+      "contextSnippet": "Qolip: Aynı kamusal kararın iki farklı gazetede bambaşka biçimde sunulması medyadaki çerçeveleme gücünü açıkça göstermektedir. | Birinci yayın organı ... nesnel bir haber metni ... | Buna karşılık ikinci gazete ... tık tuzağı ... | Öte yandan köşe yazarının kaleme aldığı metinde ... satır aralarını okuyarak ... | Sonuç olarak doğrulama, teyit ve medya okuryazarlığı ...",
+      "sampleResponse": "Aynı kentsel ulaşım kararının iki farklı gazetede bambaşka biçimlerde sunulması, çağdaş medyadaki çerçeveleme ve söylem gücünü çarpıcı biçimde göstermektedir. Birinci gazete, belediyenin basın açıklamasını, bağımsız ulaşım mühendislerinin verilerini ve esnaf temsilcilerinin çekincelerini dengeli biçimde aktararak nesnel bir haber metni hazırlamıştır. Haberin spotunda projenin hem çevresel kazanımları hem de geçiş dönemindeki maliyetleri abartıdan uzak bir dille özetlenmiş, bütün istatistikler iki ayrı haber kaynağından teyit ettirilmiştir.\n\nBuna karşılık ikinci gazete, ilk sayfadan sansasyonel bir sürmanşet ve tık tuzağı niteliğinde kışkırtıcı bir başlık kullanarak açık bir algı yönetimi yürütmüştür. İlgili grafiğin yalnızca en olumsuz çeyreği bağlamından koparılarak gerçek tablo çarpıtılmış; hâliyle ertesi gün ilgili kurum resmî bir tekzip metni yayımlattırmak zorunda kalmıştır. Öte yandan gazetenin hafta sonu ekinde bir köşe yazarının kaleme aldığı yazıda açık suçlama yerine ince bir kinaye ve ironi dikkat çekmektedir. Yazar, eski başarısız projelere gönderme yaparak karar alıcılara yönelik örtük bir eleştiri sunmakta; ancak yalnızca satır aralarını okuyabilen okurlar bu alt metni kavrayabilmektedir.\n\nSonuç olarak dijital çağda güvenilirlik, tiraj kaygısıyla yapılan otosansürden ve yanlı propagandadan uzak durmaya bağlıdır. Yayın kurulları doğrulama ilkelerini koruduğu ve okuyucular medya okuryazarlığı ile eleştirel okuma alışkanlığı kazandığı takdirde sağlıklı bir basın özgürlüğü yaşatılabilir.",
+      "rubricCriteria": [
+        {
+          "id": "b2_16_w_c1",
+          "labelUz": "Kamida 150 ta turkcha so‘z hamda uch qismli tahliliy tuzilma (qiyosiy xabar tahlili → kolumna tagma’nosi → mediasavodxonlik xulosasi)",
+          "labelRu": "Не менее 150 турецких слов и трёхчастная аналитическая структура (сравнение новостей → разбор подтекста колонки → вывод о медиаграмотности)"
+        },
+        {
+          "id": "b2_16_w_c2",
+          "labelUz": "OAV va freyming terminologiyasi (`çerçeveleme`, `sürmanşet`, `spot`, `tık tuzağı`, `algı yönetimi`, `tekzip`, `nesnellik`) aniq qo‘llangan",
+          "labelRu": "Точно использована медиалексика (`çerçeveleme`, `sürmanşet`, `spot`, `tık tuzağı`, `algı yönetimi`, `tekzip`, `nesnellik`)"
+        },
+        {
+          "id": "b2_16_w_c3",
+          "labelUz": "Yashirin pozitsiya va turkcha idiomalar (`satır aralarını okumak`, `-e gönderme yapmak`, `kaleme almak`, `kinaye / ironi`, `alt metin`) xatosiz ishlatilgan",
+          "labelRu": "Безошибочно применены идиомы и маркеры скрытой позиции (`satır aralarını okumak`, `-e gönderme yapmak`, `kaleme almak`, `kinaye / ironi`, `alt metin`)"
+        },
+        {
+          "id": "b2_16_w_c4",
+          "labelUz": "B2 bog‘lovchilari (`buna karşılık`, `hâliyle`, `öte yandan`, `-dığı takdirde`) va rasmiy ohang izchil saqlangan",
+          "labelRu": "Выдержан официальный аналитический стиль с B2-связками (`buna karşılık`, `hâliyle`, `öte yandan`, `-dığı takdirde`)"
+        }
+      ],
+      "explanation": "Namunaviy tahlilda ikki gazeta qiyosi (nesnel haber metni vs tık tuzağı va algı yönetimi), kolumna tagma’nosi (kinaye, ironi, satır aralarını okumak, gönderme yapmak) hamda faktcheking va mediasavodxonlik xulosasi (teyit, tekzip, otosansür, basın özgürlüğü) bir butun holda yoritilgan.",
+      "explanationRu": "Образец целостно объединяет сравнение подачи новостей, анализ подтекста и иронии в авторской колонке, а также вывод о фактчекинге и медиаграмотности."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b2_16_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek o‘quvchi OAV haqidagi gapda «bosim» o‘rniga soxta do‘st «basın» ni, «satır aralarını okumak» o‘rniga «satır arasında okumak» ni va «-e gönderme yapmak» da noto‘g‘ri kelishikni ishlatdi. To‘liq to‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик перепутал «baskı» (давление) с «basın» (пресса), исказил идиому «satır aralarını okumak» и ошибся в падежном управлении «-e gönderme yapmak». Выберите полностью верный турецкий вариант:",
+      "sentenceWithError": "Reklam verenlerin basını nedeniyle otosansür artıyor; bu yüzden okuyucular satır arasında okuyarak gizli olayı gönderme yapan ifadeleri seçmelidir.",
+      "options": [
+        "Reklam verenlerin baskısı nedeniyle otosansür artıyor; bu yüzden okuyucular satır arasında okuyarak gizli olaya gönderme yapan ifadeleri seçmelidir.",
+        "Reklam verenlerin basını nedeniyle otosansür artıyor; bu yüzden okuyucular satır aralarını okuyarak gizli olaya gönderme yapan ifadeleri seçmelidir.",
+        "Reklam verenlerin baskısı nedeniyle otosansür artıyor; bu yüzden okuyucular satır aralarını okuyarak gizli olaya gönderme yapan ifadeleri seçmelidir.",
+        "Reklam verenlerin baskısı nedeniyle otosansür artıyor; bu yüzden okuyucular satır aralarını okuyarak gizli olaydan gönderme yapan ifadeleri seçmelidir."
+      ],
+      "correctIndex": 2,
+      "explanation": "1) Bosim = «baskı» («basın» = matbuot); 2) Idioma = «satır aralarını okumak» (ko‘plik + tushum); 3) «-e gönderme yapmak» jo‘nalish kelishigini talab qiladi («gizli olaya gönderme yapan»).",
+      "explanationRu": "1) Давление — «baskı» (а «basın» — пресса); 2) идиома — «satır aralarını okumak»; 3) глагол «gönderme yapmak» управляет дательным падежом («gizli olaya»).",
+      "explanations": [
+        "«baskısı» va «olaya» to‘g‘ri, ammo «satır arasında okuyarak» idiomasi xato («satır aralarını okuyarak» kerak).",
+        "«basını» — yalancı eş değer xatosi (matbuot ma’nosini berib qolgan; «baskısı» kerak).",
+        "To‘g‘ri! Uchala nuqta ham («baskısı», «satır aralarını okuyarak», «gizli olaya gönderme yapan») mukammal tuzatilgan.",
+        "«olaydan gönderme yapan» chiqish kelishigi noto‘g‘ri (`-e/-a` kerak)."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b2_16_001",
+      "lemma": "köşe yazısı",
+      "pos": "tamlama",
+      "uz": "mualliflik rukni maqolasi, kolumnistika",
+      "ru": "авторская колонка (в газете/журнале)",
+      "exampleTr": "Usta gazeteci bugünkü köşe yazısında yerel yönetimlerin kültür bütçelerini yeterince verimli kullanamadığını eleştirdi.",
+      "exampleUz": "Tajribali jurnalist bugungi mualliflik maqolasida mahalliy hokimiyatlar madaniyat budjetidan yetarlicha samarali foydalana olmayotganini tanqid qildi.",
+      "exampleRu": "Опытный журналист в сегодняшней авторской колонке раскритиковал местные власти за недостаточно эффективное использование культурного бюджета.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_002",
+      "lemma": "köşe yazarı",
+      "pos": "tamlama",
+      "uz": "kolumnist, sharhlovchi jurnalist",
+      "ru": "колумнист, обозреватель",
+      "exampleTr": "Deneyimli köşe yazarı, ekonomik gelişmeleri sıradan okuyucunun kolayca kavrayabileceği sade bir dille analiz ediyor.",
+      "exampleUz": "Tajribali sharhlovchi iqtisodiy jarayonlarni oddiy o‘quvchi oson tushunadigan sodda tilda tahlil qiladi.",
+      "exampleRu": "Опытный колумнист анализирует экономические события простым языком, понятным обычному читателю.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_003",
+      "lemma": "başyazı",
+      "pos": "isim",
+      "uz": "bosh maqola, tahririyat maqolasi",
+      "ru": "передовая статья, редакционная статья",
+      "exampleTr": "Gazetenin hafta sonu sayısındaki başyazı, eğitim reformunun uzun vadeli toplumsal etkilerine odaklanıyordu.",
+      "exampleUz": "Gazetaning hafta oxiri sonidagi bosh maqola ta’lim islohotining uzoq muddatli ijtimoiy ta’sirlariga qaratilgan edi.",
+      "exampleRu": "Передовая статья в воскресном номере газеты была посвящена долгосрочным социальным последствиям реформы образования.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_004",
+      "lemma": "yayın politikası",
+      "pos": "tamlama",
+      "uz": "tahririyat siyosati, nashr yo‘nalishi",
+      "ru": "редакционная политика",
+      "exampleTr": "Bağımsız dergi, yayın politikası gereği hiçbir ticari markanın sponsorlu haberine sayfalarında yer vermiyor.",
+      "exampleUz": "Mustaqil jurnal tahririyat siyosatiga ko‘ra birorta tijorat brendining homiylik xabarini sahifalarida chop etmaydi.",
+      "exampleRu": "Независимый журнал в соответствии со своей редакционной политикой не публикует спонсируемые материалы коммерческих брендов.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_005",
+      "lemma": "yayın kurulu",
+      "pos": "tamlama",
+      "uz": "tahririyat hay’ati",
+      "ru": "редакционная коллегия",
+      "exampleTr": "Tartışmalı dosya haberi yayımlanmadan önce yayın kurulu tüm belgeleri hukuk danışmanlarıyla birlikte inceledi.",
+      "exampleUz": "Bahsli tahliliy maqola chop etilishidan oldin tahririyat hay’ati barcha hujjatlarni huquq maslahatchilari bilan birga ko‘rib chiqdi.",
+      "exampleRu": "Перед публикацией резонансного расследования редакционная коллегия изучила все документы совместно с юристами.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_006",
+      "lemma": "genel yayın yönetmeni",
+      "pos": "tamlama",
+      "uz": "bosh muharrir",
+      "ru": "главный редактор",
+      "exampleTr": "Genel yayın yönetmeni sabah toplantısında muhabirlerden yalnızca doğrulanmış verilere dayanarak haber yazmalarını istedi.",
+      "exampleUz": "Bosh muharrir ertalabki majlisda muxbirlardan faqat tasdiqlangan ma’lumotlarga tayanib xabar yozishni so‘radi.",
+      "exampleRu": "Главный редактор на утренней планёрке потребовал от корреспондентов писать новости исключительно на основе проверенных фактов.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_007",
+      "lemma": "editör",
+      "pos": "isim",
+      "uz": "muharrir",
+      "ru": "редактор",
+      "exampleTr": "Kültür sayfası editörü, röportaj metnindeki gereksiz tekrarları çıkararak okuyucunun dikkatini ana mesajda topladı.",
+      "exampleUz": "Madaniyat sahifasi muharriri intervyu matnidagi ortiqcha takrorlarni olib tashlab, o‘quvchi diqqatini asosiy g‘oyaga qaratdi.",
+      "exampleRu": "Редактор раздела культуры убрал лишние повторы из текста интервью и сфокусировал внимание читателя на главной мысли.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_008",
+      "lemma": "yazı işleri",
+      "pos": "tamlama",
+      "uz": "tahririyat bo‘limi, materiallarni nashrga tayyorlash bo‘limi",
+      "ru": "редакция, редакционный отдел",
+      "exampleTr": "Seçim akşamı yazı işleri masasında bütün muhabirler ve sayfa tasarımcıları sabaha kadar kesintisiz çalıştı.",
+      "exampleUz": "Saylov oqshomida tahririyat bo‘limida barcha muxbirlar va sahifa dizaynerlari tonggacha tanaffussiz ishladi.",
+      "exampleRu": "В вечер выборов в редакционном отделе все корреспонденты и верстальщики работали без перерыва до самого утра.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_009",
+      "lemma": "sürmanşet",
+      "pos": "isim",
+      "uz": "yuqori sarlavha (gazeta nomi tepasidagi asosiy sarlavha)",
+      "ru": "шапка, заголовок над логотипом газеты",
+      "exampleTr": "Ulusal gazetelerin çoğu, bilim insanlarının yeni enerji buluşunu ilk sayfadan sürmanşetle okuyuculara duyurdu.",
+      "exampleUz": "Milliy gazetalarning aksariyati olimlarning yangi energiya kashfiyotini birinchi sahifadagi yuqori sarlavhada e’lon qildi.",
+      "exampleRu": "Большинство общенациональных газет вынесли новость о новом энергетическом открытии учёных в шапку первой полосы.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_010",
+      "lemma": "spot",
+      "pos": "isim",
+      "uz": "sarlavha ostidagi qisqa kirish izoh (lid)",
+      "ru": "лид, вводный подзаголовок статьи",
+      "exampleTr": "Okuyucular uzun makalelere geçmeden önce genellikle başlığın hemen altındaki spot bölümüne bakarak konunun özünü anlar.",
+      "exampleUz": "O‘quvchilar uzun maqolalarga o‘tishdan avval odatda sarlavha ostidagi qisqa kirish qismiga qarab mavzu mohiyatini anglaydi.",
+      "exampleRu": "Прежде чем читать длинную статью, читатели обычно просматривают лид под заголовком, чтобы уловить суть темы.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_011",
+      "lemma": "haber metni",
+      "pos": "tamlama",
+      "uz": "xabar matni, yangilik maqolasi",
+      "ru": "новостной текст",
+      "exampleTr": "Nitelikli bir haber metni, kişisel yorumlardan arındırılmış olmalı ve olayın beş temel sorusuna net yanıt vermelidir.",
+      "exampleUz": "Sifatli xabar matni shaxsiy mulohazalardan xoli bo‘lishi va voqeaning beshta asosiy savoliga aniq javob berishi kerak.",
+      "exampleRu": "Качественный новостной текст должен быть свободен от личных оценок и давать чёткие ответы на пять ключевых вопросов о событии.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_012",
+      "lemma": "haber kaynağı",
+      "pos": "tamlama",
+      "uz": "axborot manbasi, xabar manbasi",
+      "ru": "источник новостей / информации",
+      "exampleTr": "Araştırmacı gazetecilikte tek bir haber kaynağıyla yetinmek yerine bilginin en az iki bağımsız kaynaktan doğrulanması gerekir.",
+      "exampleUz": "Surishtiruv jurnalistikasida bitta axborot manbasi bilan cheklanmasdan, ma’lumotni kamida ikkita mustaqil manbadan tekshirish lozim.",
+      "exampleRu": "В расследовательской журналистике вместо одного источника необходимо проверять сведения как минимум по двум независимым источникам.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_013",
+      "lemma": "basın açıklaması",
+      "pos": "tamlama",
+      "uz": "matbuot bayonoti, press-reliz",
+      "ru": "пресс-релиз, заявление для прессы",
+      "exampleTr": "Kurum sözcüsü, gündemdeki iddialara yanıt vermek amacıyla öğleden sonra yazılı bir basın açıklaması yayımladı.",
+      "exampleUz": "Tashkilot matbuot kotibi kun tartibidagi da’volarga javob berish maqsadida tushdan keyin yozma matbuot bayonoti e’lon qildi.",
+      "exampleRu": "Официальный представитель ведомства во второй половине дня опубликовал письменный пресс-релиз в ответ на прозвучавшие обвинения.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_014",
+      "lemma": "basın toplantısı",
+      "pos": "tamlama",
+      "uz": "matbuot anjumani",
+      "ru": "пресс-конференция",
+      "exampleTr": "Zirve bitiminde düzenlenen ortak basın toplantısında yabancı muhabirler bölgesel iş birliği projelerini sordu.",
+      "exampleUz": "Sammit yakunida o‘tkazilgan qo‘shma matbuot anjumanida xorijiy muxbirlar mintaqaviy hamkorlik loyihalari haqida savol berdi.",
+      "exampleRu": "На совместной пресс-конференции по итогам саммита иностранные корреспонденты задали вопросы о проектах регионального сотрудничества.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_015",
+      "lemma": "basın özgürlüğü",
+      "pos": "tamlama",
+      "uz": "matbuot erkinligi",
+      "ru": "свобода прессы",
+      "exampleTr": "Demokratik toplumlarda basın özgürlüğü, yurttaşların doğru ve çok yönlü bilgiye ulaşma hakkının temel güvencesidir.",
+      "exampleUz": "Demokratik jamiyatlarda matbuot erkinligi fuqarolarning to‘g‘ri va har tomonlama axborot olish huquqining asosiy kafolatidir.",
+      "exampleRu": "В демократических обществах свобода прессы является базовой гарантией права граждан на достоверную и всестороннюю информацию.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_016",
+      "lemma": "sansür",
+      "pos": "isim",
+      "uz": "senzura, axborot cheklovi",
+      "ru": "цензура",
+      "exampleTr": "Uluslararası rapor, dijital platformlarda şeffaf olmayan içerik kısıtlamalarının yeni bir sansür biçimine dönüşebileceği uyarısında bulundu.",
+      "exampleUz": "Xalqaro hisobot raqamli platformalardagi shaffof bo‘lmagan kontent cheklovlari yangi senzura shakliga aylanishi mumkinligi haqida ogohlantirdi.",
+      "exampleRu": "Международный доклад предупредил, что непрозрачные ограничения контента на цифровых платформах могут превратиться в новую форму цензуры.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_017",
+      "lemma": "otosansür",
+      "pos": "isim",
+      "uz": "o‘z-o‘zini senzura qilish",
+      "ru": "самоцензура",
+      "exampleTr": "Reklam gelirlerini kaybetme kaygısı bazı medya kuruluşlarında açık yasaklardan bile daha güçlü bir otosansür yaratmaktadır.",
+      "exampleUz": "Reklama daromadini yo‘qotish xavotiri ayrim media tashkilotlarida ochiq taqiqlardan ham kuchliroq o‘z-o‘zini senzurani yuzaga keltirmoqda.",
+      "exampleRu": "Опасение потерять доходы от рекламы порождает в некоторых медиаорганизациях самоцензуру, более сильную, чем прямые запреты.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_018",
+      "lemma": "dezenformasyon",
+      "pos": "isim",
+      "uz": "dezinformatsiya, qasddan tarqatilgan yolg‘on axborot",
+      "ru": "дезинформация",
+      "exampleTr": "Kriz dönemlerinde hızla yayılan dezenformasyon, halk sağlığı konusunda yanlış kararlar alınmasına yol açabilmektedir.",
+      "exampleUz": "Inqiroz davrlarida tez tarqaladigan dezinformatsiya jamoat salomatligi borasida noto‘g‘ri qarorlar qabul qilinishiga olib kelishi mumkin.",
+      "exampleRu": "Дезинформация, стремительно распространяющаяся в кризисные периоды, может приводить к ошибочным решениям в сфере общественного здоровья.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_019",
+      "lemma": "yanıltıcı",
+      "pos": "sıfat",
+      "uz": "chalg‘ituvchi, adashtiruvchi",
+      "ru": "вводящий в заблуждение, обманчивый",
+      "exampleTr": "Bağlamından koparılmış grafikler ve yanıltıcı başlıklar okuyucunun ekonomik tabloyu olduğundan farklı algılamasına sebep olur.",
+      "exampleUz": "Kontekstdan uzib olingan grafiklar va chalg‘ituvchi sarlavhalar o‘quvchining iqtisodiy manzarani aslidan boshqacha qabul qilishiga sabab bo‘ladi.",
+      "exampleRu": "Вырванные из контекста графики и вводящие в заблуждение заголовки заставляют читателя воспринимать экономическую картину искажённо.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_020",
+      "lemma": "çarpıtmak",
+      "pos": "fiil",
+      "uz": "buzib ko‘rsatmoq, tahrif qilmoq",
+      "ru": "искажать, передёргивать",
+      "exampleTr": "Konuşmacı, röportajdaki sözlerinin birkaç cümleye indirilerek gerçek anlamının çarpıtıldığını belirtti.",
+      "exampleUz": "Ma’ruzachi intervyudagi so‘zlari bir necha jumlaga qisqartirilib, asl ma’nosi buzib ko‘rsatilganini ta’kidladi.",
+      "exampleRu": "Спикер заявил, что его слова из интервью были сведены к нескольким фразам, из-за чего их подлинный смысл оказался искажён.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_021",
+      "lemma": "manipülasyon",
+      "pos": "isim",
+      "uz": "manipulyatsiya, fikrni yashirin boshqarish",
+      "ru": "манипуляция",
+      "exampleTr": "Eleştirel okuma alışkanlığı gelişmiş bireyler, duygusal sözcük seçimleriyle yapılan haber manipülasyonunu çabucak fark eder.",
+      "exampleUz": "Tanqidiy o‘qish ko‘nikmasi rivojlangan insonlar hissiy so‘z tanlash orqali qilingan xabar manipulyatsiyasini darhol payqaydi.",
+      "exampleRu": "Люди с развитым навыком критического чтения быстро замечают новостную манипуляцию, основанную на эмоциональном подборе слов.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_022",
+      "lemma": "algı yönetimi",
+      "pos": "tamlama",
+      "uz": "jamoatchilik tasavvurini boshqarish",
+      "ru": "управление общественным восприятием",
+      "exampleTr": "İletişim uzmanlarına göre bazı kampanyalar sorunları çözmek yerine kısa vadeli algı yönetimine ağırlık veriyor.",
+      "exampleUz": "Kommunikatsiya mutaxassislarining fikricha, ayrim kampaniyalar muammolarni hal qilish o‘rniga qisqa muddatli jamoatchilik tasavvurini boshqarishga urg‘u beradi.",
+      "exampleRu": "По мнению специалистов по коммуникациям, некоторые кампании вместо решения проблем делают ставку на краткосрочное управление восприятием.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_023",
+      "lemma": "çerçeveleme",
+      "pos": "isim",
+      "uz": "freyming, voqeani ma’lum rakursda taqdim etish",
+      "ru": "фрейминг, подача события в определённой рамке",
+      "exampleTr": "Aynı belediye kararının bir gazetede yatırım, diğerinde israf diye sunulması medyadaki çerçeveleme gücünü gösterir.",
+      "exampleUz": "Ayni bir hokimiyat qarorining bir gazetada sarmoya, boshqasida isrof deb berilishi OAVdagi freyming kuchini ko‘rsatadi.",
+      "exampleRu": "То, что одно и то же решение мэрии в одной газете подаётся как инвестиция, а в другой как расточительство, демонстрирует силу фрейминга в СМИ.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_024",
+      "lemma": "alt metin",
+      "pos": "tamlama",
+      "uz": "tagma’no, yashirin mazmun",
+      "ru": "подтекст, скрытый смысл",
+      "exampleTr": "Dış politika yorumcusunun son derece nazik ifadelerle kaleme aldığı makalede keskin bir uyarı niteliğinde alt metin vardı.",
+      "exampleUz": "Tashqi siyosat sharhlovchisi nihoyatda muloyim iboralar bilan yozgan maqolada keskin ogohlantirish ruhidagi tagma’no bor edi.",
+      "exampleRu": "В статье внешнеполитического обозревателя, написанной в предельно вежливых выражениях, содержался подтекст с резким предупреждением.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_025",
+      "lemma": "satır arası",
+      "pos": "tamlama",
+      "uz": "satrlar orasi, bevosita aytilmagan ishora",
+      "ru": "подтекст, смысл между строк",
+      "exampleTr": "Diplomatik açıklamalardaki gerçek niyeti anlayabilmek için yüzeydeki sözcüklerden çok satır arasına dikkat etmek gerekir.",
+      "exampleUz": "Diplomatik bayonotlardagi haqiqiy niyatni anglash uchun sirtdagi so‘zlardan ko‘ra satrlar orasiga e’tibor qaratish kerak.",
+      "exampleRu": "Чтобы понять истинные намерения в дипломатических заявлениях, нужно обращать внимание не столько на буквальные слова, сколько на смысл между строк.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_026",
+      "lemma": "satır aralarını okumak",
+      "pos": "deyim",
+      "uz": "satrlar orasini o‘qimoq, yashirin ma’noni ilg‘amoq",
+      "ru": "читать между строк",
+      "exampleTr": "Deneyimli okuyucular, gazete başyazılarında satır aralarını okuyarak yazarın açıkça söylemediği çekinceleri sezebilir.",
+      "exampleUz": "Tajribali o‘quvchilar tahririyat maqolalarida satrlar orasini o‘qib, muallif ochiq aytmagan xavotirlarni seza oladi.",
+      "exampleRu": "Опытные читатели умеют читать между строк в редакционных статьях и улавливать сомнения, о которых автор не говорит прямо.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_027",
+      "lemma": "örtük",
+      "pos": "sıfat",
+      "uz": "yashirin, bilvosita, parda ortidagi",
+      "ru": "скрытый, имплицитный, завуалированный",
+      "exampleTr": "Metinde açık bir suçlama yer almasa da seçilen sıfatlar aracılığıyla yönetime yönelik örtük bir eleştiri hissediliyor.",
+      "exampleUz": "Matnda ochiq ayblov bo‘lmasa-da, tanlangan sifatlar orqali rahbariyatga qaratilgan yashirin tanqid sezilib turadi.",
+      "exampleRu": "Хотя в тексте нет прямого обвинения, через подбор прилагательных ощущается скрытая критика в адрес руководства.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_028",
+      "lemma": "kinaye",
+      "pos": "isim",
+      "uz": "kinoya, piching",
+      "ru": "ирония, колкий намёк",
+      "exampleTr": "Yazar, bürokrasideki yavaşlığı anlatırken doğrudan şikâyet etmek yerine ince bir kinaye kullanmayı tercih etmiş.",
+      "exampleUz": "Muallif byurokratiyadagi sustkashlikni tasvirlar ekan, to‘g‘ridan-to‘g‘ri shikoyat qilish o‘rniga nozik kinoya ishlatishni ma’qul ko‘rgan.",
+      "exampleRu": "Описывая медлительность бюрократии, автор предпочёл тонкую иронию вместо прямых жалоб.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_029",
+      "lemma": "ironi",
+      "pos": "isim",
+      "uz": "ironiya, kesatiq",
+      "ru": "ирония",
+      "exampleTr": "Makaledeki ironi fark edilmediğinde yazarın tam tersini savunduğu yönünde yanlış bir izlenim doğabilir.",
+      "exampleUz": "Maqoladagi ironiya payqalmaganda muallif butunlay aksini yoqlayotgandek noto‘g‘ri taassurot tug‘ilishi mumkin.",
+      "exampleRu": "Если не заметить иронию в статье, может сложиться ложное впечатление, будто автор отстаивает прямо противоположную позицию.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_030",
+      "lemma": "alaycı",
+      "pos": "sıfat",
+      "uz": "masxaromuz, kesatiqli",
+      "ru": "насмешливый, саркастический",
+      "exampleTr": "Ciddi bir toplumsal sorunu alaycı bir üslupla ele alan yazı sosyal medyada okuyucuların tepkisini çekti.",
+      "exampleUz": "Jiddiy ijtimoiy muammoni masxaromuz ohangda yoritgan maqola ijtimoiy tarmoqlarda o‘quvchilarning e’tiroziga sabab bo‘ldi.",
+      "exampleRu": "Статья, освещавшая серьёзную социальную проблему в насмешливом тоне, вызвала возмущение читателей в социальных сетях.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_031",
+      "lemma": "kışkırtıcı",
+      "pos": "sıfat",
+      "uz": "ig‘vogar, provokatsion",
+      "ru": "провокационный, подстрекательский",
+      "exampleTr": "Etik habercilik ilkeleri, toplumsal grupları karşı karşıya getiren kışkırtıcı başlıkların kullanılmasını kesinlikle reddeder.",
+      "exampleUz": "Axloqiy jurnalistika tamoyillari ijtimoiy guruhlarni bir-biriga qarshi qo‘yadigan provokatsion sarlavhalardan foydalanishni qat’iyan rad etadi.",
+      "exampleRu": "Принципы этичной журналистики категорически отвергают использование провокационных заголовков, сталкивающих социальные группы.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_032",
+      "lemma": "abartı",
+      "pos": "isim",
+      "uz": "mubolag‘a, bo‘rttirish",
+      "ru": "преувеличение, гипербола",
+      "exampleTr": "Haber dilinde gereksiz abartıdan kaçınmak, metnin inandırıcılığını ve kurumun saygınlığını korumaya yardımcı olur.",
+      "exampleUz": "Xabar tilida ortiqcha mubolag‘adan tiyilish matnning ishonarliligini va nashrning nufuzini saqlashga yordam beradi.",
+      "exampleRu": "Отказ от излишних преувеличений в новостном языке помогает сохранять достоверность текста и авторитет издания.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_033",
+      "lemma": "sansasyonel",
+      "pos": "sıfat",
+      "uz": "sensatsion, shov-shuvli",
+      "ru": "сенсационный",
+      "exampleTr": "Ciddi gazeteler kısa vadede çok okunmak uğruna sansasyonel haberlere yönelmek yerine araştırmacı dosya içerikleri üretir.",
+      "exampleUz": "Jiddiy gazetalar qisqa muddatda ko‘p o‘qilish uchun sensatsion xabarlarga berilish o‘rniga tahliliy surishtiruv materiallari tayyorlaydi.",
+      "exampleRu": "Серьёзные газеты вместо погони за сенсационными новостями ради быстрых просмотров готовят глубокие расследовательские материалы.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_034",
+      "lemma": "tık tuzağı",
+      "pos": "tamlama",
+      "uz": "klikbeyt, bosishga undovchi aldamchi sarlavha",
+      "ru": "кликбейт, заголовок-приманка",
+      "exampleTr": "İçerikle ilgisi olmayan tık tuzağı başlıklar ilk anda ziyaretçi çekse de uzun vadede haber sitesine duyulan güveni zedeler.",
+      "exampleUz": "Mazmunga aloqasi bo‘lmagan klikbeyt sarlavhalar dastlab o‘quvchi jalb qilsa-da, uzoq muddatda yangiliklar saytiga bo‘lgan ishonchga putur yetkazadi.",
+      "exampleRu": "Кликбейтные заголовки, не соответствующие содержанию, могут привлечь трафик поначалу, но в долгосрочной перспективе подрывают доверие к сайту.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_035",
+      "lemma": "kamuoyu yoklaması",
+      "pos": "tamlama",
+      "uz": "ijtimoiy fikr so‘rovnomasi",
+      "ru": "опрос общественного мнения",
+      "exampleTr": "Son kamuoyu yoklaması, seçmenlerin büyük çoğunluğunun şehir içi ulaşım projelerini ilk sıraya koyduğunu ortaya çıkardı.",
+      "exampleUz": "So‘nggi ijtimoiy so‘rovnoma saylovchilarning katta qismi shahar ichidagi transport loyihalarini birinchi o‘ringa qo‘yishini ko‘rsatdi.",
+      "exampleRu": "Последний опрос общественного мнения показал, что подавляющее большинство избирателей ставит на первое место проекты городского транспорта.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_036",
+      "lemma": "tiraj",
+      "pos": "isim",
+      "uz": "adadi, tiraj (bosma nashr nusxasi soni)",
+      "ru": "тираж",
+      "exampleTr": "Dijital aboneliklerin yaygınlaşmasıyla birlikte basılı gazetelerin tirajı son on yılda belirgin ölçüde düştü.",
+      "exampleUz": "Raqamli obunalar keng tarqalishi bilan birga bosma gazetalarning adadi so‘nggi o‘n yilda sezilarli darajada kamaydi.",
+      "exampleRu": "С распространением цифровых подписок тиражи печатных газет за последнее десятилетие заметно снизились.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_037",
+      "lemma": "tekzip",
+      "pos": "isim",
+      "uz": "raddiya (matbuotdagi rasmiy tuzatish/inkor)",
+      "ru": "опровержение (в прессе)",
+      "exampleTr": "Haberde yer alan hatalı mali verilerin ardından ilgili şirket aynı sayfada yayımlanmak üzere resmî bir tekzip metni gönderdi.",
+      "exampleUz": "Xabarda keltirilgan noto‘g‘ri moliyaviy ma’lumotlardan so‘ng tegishli kompaniya ayni sahifada chop etish uchun rasmiy raddiya matnini yubordi.",
+      "exampleRu": "После публикации ошибочных финансовых данных соответствующая компания направила официальный текст опровержения для размещения на той же полосе.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_038",
+      "lemma": "doğrulama",
+      "pos": "isim",
+      "uz": "faktcheking, dalillarni tekshirib tasdiqlash",
+      "ru": "верификация, фактчекинг",
+      "exampleTr": "Bağımsız doğrulama platformları, sosyal medyada hızla dolaşıma giren fotoğrafların çekildiği gerçek tarihleri tespit ediyor.",
+      "exampleUz": "Mustaqil faktcheking platformalari ijtimoiy tarmoqlarda tez tarqalayotgan fotosuratlar olingan haqiqiy sanalarni aniqlab bermoqda.",
+      "exampleRu": "Независимые платформы фактчекинга устанавливают реальные даты съёмки фотографий, стремительно расходящихся в соцсетях.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_039",
+      "lemma": "teyit",
+      "pos": "isim",
+      "uz": "tasdiq, haqqoniyligini tekshirish",
+      "ru": "подтверждение, проверка достоверности",
+      "exampleTr": "Editör masası, sahadan gelen acil bilginin resmî makamlardan teyit alınmadan son dakika bandına çıkarılmamasını istedi.",
+      "exampleUz": "Tahririyat bo‘limi joydan kelgan shoshilinch ma’lumotni rasmiy idoralardan tasdiq olmasdan tezkor xabarlar lentasiga chiqarmaslikni talab qildi.",
+      "exampleRu": "Редакция потребовала не выпускать срочную информацию с места событий в ленту молний без подтверждения от официальных органов.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_040",
+      "lemma": "güvenilirlik",
+      "pos": "isim",
+      "uz": "ishonchlilik, nufuzlilik",
+      "ru": "достоверность, надёжность",
+      "exampleTr": "Bir haber ajansının uluslararası alandaki güvenilirliği, hızından çok hatasız ve dengeli aktarım yapmasına bağlıdır.",
+      "exampleUz": "Axborot agentligining xalqaro maydondagi ishonchliligi tezligidan ko‘ra xatosiz va muvozanatli uzatish qobiliyatiga bog‘liq.",
+      "exampleRu": "Надёжность информационного агентства на международной арене зависит не столько от скорости, сколько от точности и сбалансированности подачи.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_041",
+      "lemma": "nesnellik",
+      "pos": "isim",
+      "uz": "xolislik, obyektivlik",
+      "ru": "объективность",
+      "exampleTr": "Haber yazımında nesnellik, tartışmanın bütün taraflarına eşit söz hakkı verilmesi ve yargılayıcı sıfatlardan kaçınılmasıyla sağlanır.",
+      "exampleUz": "Xabar yozishda xolislik bahsning barcha tomonlariga teng so‘z berish va hukm chiqaruvchi sifatlardan tiyilish orqali ta’minlanadi.",
+      "exampleRu": "Объективность в журналистике достигается предоставлением равного слова всем сторонам спора и отказом от оценочных эпитетов.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_042",
+      "lemma": "yanlı",
+      "pos": "sıfat",
+      "uz": "bir yoqlama, noxolis, tarafkash",
+      "ru": "предвзятый, ангажированный",
+      "exampleTr": "Yalnızca tek bir uzman görüşüne yer veren yanlı haberler okuyucunun konuyu bütün boyutlarıyla değerlendirmesini zorlaştırır.",
+      "exampleUz": "Faqat bitta mutaxassis fikriga o‘rin beradigan bir yoqlama xabarlar o‘quvchining mavzuni barcha qirralari bilan baholashini qiyinlashtiradi.",
+      "exampleRu": "Предвзятые репортажи, приводящие мнение лишь одного эксперта, мешают читателю оценить проблему со всех сторон.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_043",
+      "lemma": "eleştirel okuma",
+      "pos": "tamlama",
+      "uz": "tanqidiy o‘qish",
+      "ru": "критическое чтение",
+      "exampleTr": "Eleştirel okuma becerisi kazanan öğrenciler, bir makaledeki kanıtlanmış olgular ile yazarın kişisel yorumlarını kolayca ayırır.",
+      "exampleUz": "Tanqidiy o‘qish ko‘nikmasini egallagan talabalar maqoladagi tasdiqlangan faktlar bilan muallifning shaxsiy talqinini oson ajratadi.",
+      "exampleRu": "Студенты, освоившие критическое чтение, легко отличают проверенные факты в статье от личных интерпретаций автора.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_044",
+      "lemma": "söylem",
+      "pos": "isim",
+      "uz": "diskurs, nutqiy yo‘nalish va ritorika",
+      "ru": "дискурс, риторика",
+      "exampleTr": "Araştırma, çevre krizini ele alan gazetelerin son beş yılda daha aciliyet vurgulayan bir söylem benimsediğini ortaya koydu.",
+      "exampleUz": "Tadqiqot ekologik inqirozni yorituvchi gazetalar so‘nggi besh yilda shoshilinchlikni ko‘proq ta’kidlovchi diskursni qabul qilganini ko‘rsatdi.",
+      "exampleRu": "Исследование показало, что газеты, освещающие экологический кризис, за последние пять лет перешли к более тревожному дискурсу.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_045",
+      "lemma": "propaganda",
+      "pos": "isim",
+      "uz": "targ‘ibot, propaganda",
+      "ru": "пропаганда",
+      "exampleTr": "Savaş dönemlerinde yayımlanan afişler ve radyo bültenleri, tarihçiler tarafından propaganda tekniklerinin önemli örnekleri olarak incelenir.",
+      "exampleUz": "Urush davrlarida chiqarilgan plakatlar va radio eshittirishlari tarixchilar tomonidan targ‘ibot usullarining muhim namunalari sifatida o‘rganiladi.",
+      "exampleRu": "Плакаты и радиосводки военных лет изучаются историками как показательные примеры приёмов пропаганды.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_046",
+      "lemma": "medya okuryazarlığı",
+      "pos": "tamlama",
+      "uz": "mediasavodxonlik",
+      "ru": "медиаграмотность",
+      "exampleTr": "Liselerde seçmeli ders olarak okutulan medya okuryazarlığı, gençlerin dijital içerikleri sorgulayarak tüketmesini amaçlamaktadır.",
+      "exampleUz": "Litseylarda tanlov fani sifatida o‘qitiladigan mediasavodxonlik yoshlarning raqamli kontentni tahlil qilib qabul qilishini ko‘zlaydi.",
+      "exampleRu": "Медиаграмотность, преподаваемая в лицеях как факультативный предмет, направлена на осознанное и критическое потребление цифрового контента.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_047",
+      "lemma": "gönderme yapmak",
+      "pos": "deyim",
+      "uz": "ishora qilmoq, havola bermoq",
+      "ru": "делать отсылку, намекать на",
+      "exampleTr": "Yazar, son paragrafta klasik bir romana gönderme yaparak çağdaş kent yaşamındaki yalnızlık duygusunu vurguladı.",
+      "exampleUz": "Muallif yakuniy xatboshida mumtoz romanga ishora qilib, zamonaviy shahar hayotidagi yolg‘izlik tuyg‘usini ta’kidladi.",
+      "exampleRu": "В заключительном абзаце автор сделал отсылку к классическому роману, подчеркнув чувство одиночества в современной городской жизни.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_16_048",
+      "lemma": "kaleme almak",
+      "pos": "deyim",
+      "uz": "qalamga olmoq, yozmoq (maqola, asar)",
+      "ru": "написать (статью, произведение), взяться за перо",
+      "exampleTr": "Ünlü tarihçi, Anadolu'daki eski ticaret yollarını inceleyen beş bölümlük yazı dizisini titizlikle kaleme aldı.",
+      "exampleUz": "Mashhur tarixchi Onado‘lidagi qadimgi savdo yo‘llarini o‘rganuvchi besh qismli maqolalar turkumini sinchkovlik bilan qalamga oldi.",
+      "exampleRu": "Известный историк тщательно написал цикл из пяти статей, посвящённый древним торговым путям Анатолии.",
+      "topic": "OAV tili, tahririyat maqolalari va yashirin muallif pozitsiyasini o‘qish",
+      "cefrLevel": "B2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b2_16_1",
+      "front": "Köşe yazısı",
+      "ipa": "[kö-ŞE ya-zı-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Mualliflik rukni maqolasi, kolumna",
+      "backRu": "Авторская колонка (в газете/журнале)",
+      "example": "Deneyimli gazeteci bugünkü köşe yazısında kent bütçesini eleştirel biçimde inceledi.",
+      "exampleUz": "Tajribali jurnalist bugungi mualliflik maqolasida shahar budjetini tanqidiy tahlil qildi.",
+      "exampleRu": "Опытный журналист в сегодняшней колонке критически проанализировал городской бюджет."
+    },
+    {
+      "id": "fc_tr_b2_16_2",
+      "front": "Başyazı",
+      "ipa": "[BAŞ-ya-zı]",
+      "partOfSpeech": "isim",
+      "backUz": "Bosh maqola, tahririyat maqolasi",
+      "backRu": "Передовая / редакционная статья",
+      "example": "Pazar sayısındaki başyazı gazetenin eğitim reformuna ilişkin yayın politikasını yansıtıyordu.",
+      "exampleUz": "Yakshanba sonidagi bosh maqola gazetaning ta’lim islohotiga oid tahririyat siyosatini aks ettirardi.",
+      "exampleRu": "Передовица воскресного номера отражала редакционную политику газеты по реформе образования."
+    },
+    {
+      "id": "fc_tr_b2_16_3",
+      "front": "Çerçeveleme",
+      "ipa": "[çer-çe-ve-le-ME]",
+      "partOfSpeech": "isim",
+      "backUz": "Freyming, voqeani ma’lum rakursda taqdim etish",
+      "backRu": "Фрейминг, подача события в определённой рамке",
+      "example": "Aynı verinin bir yerde başarı, diğerinde kriz diye sunulması çerçeveleme örneğidir.",
+      "exampleUz": "Ayni bir raqamning bir joyda yutuq, boshqasida inqiroz deb berilishi freyming namunasidir.",
+      "exampleRu": "Подача одних и тех же данных в одном месте как успеха, а в другом как кризиса — пример фрейминга."
+    },
+    {
+      "id": "fc_tr_b2_16_4",
+      "front": "Satır aralarını okumak",
+      "ipa": "[sa-TIR a-ra-la-rı-nı o-ku-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Satrlar orasini o‘qimoq, yashirin ma’noni ilg‘amoq",
+      "backRu": "Читать между строк",
+      "example": "Diplomatik açıklamaları değerlendiren uzmanlar, satır aralarını okuyarak asıl mesajı hemen kavrar.",
+      "exampleUz": "Diplomatik bayonotlarni tahlil qiluvchi mutaxassislar satrlar orasini o‘qib, asosiy xabarni darhol anglaydi.",
+      "exampleRu": "Эксперты, анализирующие дипломатические заявления, читая между строк, сразу улавливают главный посыл."
+    },
+    {
+      "id": "fc_tr_b2_16_5",
+      "front": "Örtük",
+      "ipa": "[ör-TÜK]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Yashirin, bilvosita, parda ortidagi",
+      "backRu": "Скрытый, имплицитный, завуалированный",
+      "example": "Köşe yazısında doğrudan suçlama yok ama seçilen sıfatlarda örtük bir eleştiri var.",
+      "exampleUz": "Mualliflik maqolasida ochiq ayblov yo‘q, lekin tanlangan sifatlarda yashirin tanqid bor.",
+      "exampleRu": "В колонке нет прямого обвинения, но в подборе прилагательных чувствуется скрытая критика."
+    },
+    {
+      "id": "fc_tr_b2_16_6",
+      "front": "Tık tuzağı",
+      "ipa": "[TIK tu-za-ı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Klikbeyt, bosishga undovchi aldamchi sarlavha",
+      "backRu": "Кликбейт, заголовок-приманка",
+      "example": "Tık tuzağı başlıklar kısa sürede trafik çekse de uzun vadede güvenilirliği zedeler.",
+      "exampleUz": "Klikbeyt sarlavhalar qisqa muddatda trafik tortsa-da, uzoq muddatda ishonchlilikka zarar yetkazadi.",
+      "exampleRu": "Кликбейтные заголовки привлекают быстрый трафик, но в долгосрочной перспективе подрывают доверие."
+    },
+    {
+      "id": "fc_tr_b2_16_7",
+      "front": "Tekzip",
+      "ipa": "[tek-ZİP]",
+      "partOfSpeech": "isim",
+      "backUz": "Raddiya (matbuotdagi rasmiy inkor / tuzatish)",
+      "backRu": "Опровержение (в прессе)",
+      "example": "Hatalı mali verilerin ardından şirket aynı sayfada yayımlanmak üzere tekzip gönderdi.",
+      "exampleUz": "Noto‘g‘ri moliyaviy raqamlardan so‘ng kompaniya ayni sahifada chiqarish uchun raddiya yubordi.",
+      "exampleRu": "После публикации неверных финансовых данных компания направила опровержение для той же полосы."
+    },
+    {
+      "id": "fc_tr_b2_16_8",
+      "front": "Otosansür",
+      "ipa": "[o-to-san-SÜR]",
+      "partOfSpeech": "isim",
+      "backUz": "O‘z-o‘zini senzura qilish (tashqi taqiqsiz cheklanish)",
+      "backRu": "Самоцензура",
+      "example": "Reklam kaybı endişesi bazı kurumlarda açık yasaklardan güçlü bir otosansür doğurur.",
+      "exampleUz": "Reklama yo‘qotish xavotiri ayrim nashrlarda ochiq taqiqlardan kuchliroq o‘z-o‘zini senzurani keltirib chiqaradi.",
+      "exampleRu": "Страх потерять рекламу порождает в некоторых изданиях самоцензуру сильнее прямых запретов."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b2_16_m1",
+      "skillDomain": "reading",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Muhabir: Sosyal medyada dolaşan bu ses kaydı çok sansasyonel; hemen ilk sayfadan sürmanşet yapalım mı?",
+        "Genel Yayın Yönetmeni: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Xolis jurnalistika va faktcheking tamoyillariga eng mos keluvchi bosh muharrir javobini tanlang:",
+      "textRu": "Выберите ответ главного редактора, наиболее полно соответствующий стандартам фактчекинга и журналистской этики:",
+      "options": [
+        "Hiç beklemeyelim, tık tuzağı bir başlık atıp doğrulama olmadan hemen yayımlayalım ki tiraj artsın.",
+        "Önce bağımsız haber kaynaklarından teyit almadan ve kaydı uzmanlara doğrulattırmadan yayımlayamayız; aksi takdirde dezenformasyon yaymış olur ve tekzip riskiyle karşılaşırız.",
+        "Reklam verenler kızmasın diye hiçbir araştırma yapmadan otosansür uygulayalım ve bütün verileri çarpıtalım.",
+        "Haber metnini alaycı ve kışkırtıcı sıfatlarla süsleyip yalnızca tek tarafın görüşünü verelim."
+      ],
+      "correctIndex": 1,
+      "explanation": "Bosh muharrir ikki mustaqil manbadan «teyit» va mutaxassislarga «doğrulattırma» shartini qo‘yib, «dezenformasyon» va «tekzip» xavfidan saqlanishni ta’kidlaydi.",
+      "explanationRu": "Главный редактор настаивает на подтверждении из независимых источников и экспертной верификации, чтобы избежать дезинформации и опровержений.",
+      "explanations": [
+        "Tekshirilmagan xabarni klikbeyt bilan chiqarish OAV etikasiga zid.",
+        "To‘g‘ri! Faktcheking (`teyit / doğrulattırma`), dezinformatsiyadan tiyilish va raddiya (`tekzip`) xavfini boshqarish aniq ifodalangan.",
+        "O‘z-o‘zini senzura («otosansür») va ma’lumotlarni buzib ko‘rsatish jurnalistikaga mutlaqo zid.",
+        "Xabar matnida masxaromuz va bir yoqlama uslub xolislikni buzadi."
+      ]
+    },
+    {
+      "id": "q_tr_b2_16_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "OAV va tanqidiy o‘qish atamalarini ularning aniq o‘zbekcha izohi bilan juftlang:",
+      "textRu": "Сопоставьте термины СМИ и критического чтения с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "sürmanşet",
+          "right": "gazeta nomining tepasiga chiqariladigan eng yuqori sarlavha"
+        },
+        {
+          "id": "p2",
+          "left": "tekzip",
+          "right": "xato xabarga nisbatan matbuotda chop etiladigan rasmiy raddiya"
+        },
+        {
+          "id": "p3",
+          "left": "kinaye",
+          "right": "sirtdan ijobiy ko‘rinib, aslida tanqidni ko‘zlovchi nozik piching"
+        },
+        {
+          "id": "p4",
+          "left": "otosansür",
+          "right": "tashqi taqiqsiz, xavotir yoki manfaat sabab o‘z-o‘zini cheklash"
+        }
+      ],
+      "explanation": "sürmanşet = gazeta nomi tepasidagi sarlavha, tekzip = rasmiy raddiya, kinaye = nozik kinoya/piching, otosansür = o‘z-o‘zini senzura qilish.",
+      "explanationRu": "sürmanşet — шапка над логотипом, tekzip — опровержение, kinaye — тонкая ирония, otosansür — самоцензура."
+    },
+    {
+      "id": "q_tr_b2_16_m3",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Tahririyat kolumnasidagi quyidagi jumlani o‘qing: «Yeni dijital başvuru sistemimiz o kadar kusursuz işliyormuş ki vatandaşlar ekranın açılmasını beklerken üç fincan çay içecek vakit buluyor.» Muallif bu yerda qanday uslub va pozitsiyani qo‘llagan?",
+      "textRu": "Прочтите фразу из газетной колонки: «Yeni dijital başvuru sistemimiz o kadar kusursuz işliyormuş ki vatandaşlar ekranın açılmasını beklerken üç fincan çay içecek vakit buluyor.» Какой приём и какую позицию использует автор?",
+      "options": [
+        "Muallif yangi raqamli tizimning tezligini rasmiy dalillar bilan xolis maqtamoqda",
+        "Muallif «kusursuz işliyormuş» (-mış + haddan tashqari maqtov) va «uch chashka choy» mubolag‘asi orqali tizimning nihoyatda sekin ishlashini kinoya (`ironi / örtük eleştiri`) bilan tanqid qilmoqda",
+        "Muallif fuqarolarga kutish paytida choy ichish foydali ekani haqida sog‘lom turmush tavsiyasi bermoqda",
+        "Muallif tizim xavfsizligi buzilgani haqida rasmiy raddiya (`tekzip`) e’lon qilmoqda"
+      ],
+      "correctIndex": 1,
+      "explanation": "«kusursuz işliyormuş» (masofali `-mış` bilan shubhali iqtibos) va sahifa ochilguncha uch chashka choy ichishga ulgurish tasviri klassik `kinaye / ironi` bo‘lib, tizimning sekinligiga qaratilgan yashirin tanqiddir.",
+      "explanationRu": "Сочетание дистанцирующего «-mış» («kusursuz işliyormuş») и бытового преувеличения о трёх чашках чая — классическая ирония, критикующая медленную работу системы.",
+      "explanations": [
+        "«kusursuz» so‘zi to‘g‘ridan-to‘g‘ri maqtov emas, keyingi qism bilan keskin ziddiyatga kirishgan ironiyadir.",
+        "To‘g‘ri! Masofali `-mış` va kesatiqli qiyos orqali tizimning sustligi kinoya bilan tanqid qilinmoqda.",
+        "Choy ichish so‘zma-so‘z tavsiya emas, kutish vaqtining uzoqligini ko‘rsatuvchi mubolag‘ali detaldir.",
+        "Bu rasmiy raddiya (`tekzip`) emas, balki sharhlovchi kolumnasidan kinoyali iqtibosdir."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b2_16_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Basın», «baskı», «yayın» va «spot» so‘zlari haqiqiy turkcha jurnalistika ma’nosida qo‘llangan yagona to‘g‘ri gap qaysi?",
+    "textRu": "Закрепление: выберите единственное предложение, где слова «basın», «baskı», «yayın» и «spot» употреблены в своих точных турецких значениях:",
+    "options": [
+      "Yayın kurulu, dış baskılara boyun eğmeden basın özgürlüğünü savundu ve haberin hemen altına nesnel bir spot ekledi.",
+      "Basın kurulu, ticari basınlara karşı koyup haberin altına spor amaçlı bir spot koydu.",
+      "Yayın toplantısında gazeteciler kan basını ölçtürdü ve tirajı artırmak için tekzip yazdı.",
+      "Editör, reklam basını yüzünden yayılım kuruluyla görüştü ve spordan bir spot okudu."
+    ],
+    "correctIndex": 0,
+    "explanation": "«Yayın kurulu» (tahririyat hay’ati), «dış baskılar» (tashqi bosimlar), «basın özgürlüğü» (matbuot erkinligi) va «nesnel bir spot» (xolis kirish izohi) — barcha atamalar 100% aniq.",
+    "explanationRu": "Все четыре термина («yayın kurulu», «dış baskılar», «basın özgürlüğü», «nesnel bir spot») употреблены абсолютно точно.",
+    "explanations": [
+      "To‘g‘ri! Barcha soxta do‘stlar va jurnalistika atamalari aniq farqlangan.",
+      "«ticari basınlar» (bosim = baskı!) va «spor amaçlı spot» yalancı eş değer xatosi.",
+      "«kan basını» emas «kan basıncı» / «tansiyon»; «yayın toplantısı» va «tekzip» ham mazmunan noto‘g‘ri.",
+      "«reklam basını» (bosim = baskı!), «yayılım kurulu» (yayın kurulu!) va «spordan bir spot» barchasi soxta do‘st xatolaridir."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "basın",
+      "turkishMeaningUz": "matbuot, pressa, ommaviy axborot vositalari",
+      "turkishMeaningRu": "пресса, средства массовой информации",
+      "uzbekLookalike": "bosim",
+      "uzbekMeaning": "tazyiq, siquv, bosim kuchi (TR: baskı / basınç)",
+      "exampleTr": "Demokratik toplumlarda basın özgürlüğü ticari baskılara karşı da korunmalıdır."
+    },
+    {
+      "turkish": "yayın",
+      "turkishMeaningUz": "nashr, efir, translyatsiya (gazeta, radio, TV, podkast)",
+      "turkishMeaningRu": "издание, публикация, вещание, эфир",
+      "uzbekLookalike": "yoyish / yoyilish",
+      "uzbekMeaning": "kengayib tarqalish (TR: yayılma)",
+      "exampleTr": "Yayın kurulu, teyit edilmemiş iddiaları yayın politikasına aykırı buldu."
+    },
+    {
+      "turkish": "spot",
+      "turkishMeaningUz": "jurnalistikada sarlavha ostidagi qisqa kirish xulosa (lid)",
+      "turkishMeaningRu": "вводный подзаголовок (лид) под заголовком статьи",
+      "uzbekLookalike": "sport / dog‘",
+      "uzbekMeaning": "jismoniy tarbiya (TR: spor) yoki dog‘ (TR: leke)",
+      "exampleTr": "Birçok dijital okur uzun makaleye geçmeden önce yalnızca başlık ve spotu okuyor."
+    }
+  ],
+  "coversAuditGaps": [
+    "Turkish media and newsroom discourse lexicon (köşe yazısı, başyazı, yayın politikası, genel yayın yönetmeni, yazı işleri, sürmanşet, spot, haber kaynağı, basın açıklaması, tiraj)",
+    "Critical reading of hidden author stance, framing, irony, and pragmatic distance markers (çerçeveleme, söylem, alt metin, satır aralarını okumak, örtük, kinaye, ironi, alaycı, -mış distancing)",
+    "Fact-checking, information hygiene, and press-ethics vocabulary (doğrulama, teyit, tekzip, dezenformasyon, manipülasyon, algı yönetimi, tık tuzağı, sansür, otosansür, medya okuryazarlığı)"
+  ],
+  "culturalNoteUz": "Turkiya matbuot an’anasida «köşe yazısı» (mualliflik rukni) nihoyatda nufuzli janr hisoblanadi: ko‘plab o‘quvchilar gazetani avvalo o‘zlari kuzatadigan taniqli kolumnistlarning maqolalaridan boshlaydi. Turk tilida siyosiy va ijtimoiy tanqid ko‘pincha ochiq haqorat orqali emas, balki nozik «kinaye» (ironiya), maqol va mumtoz adabiyotga «gönderme» (ishora) qilish yo‘li bilan beriladi — shuning uchun «satır aralarını okumak» B2–C1 o‘quvchisi uchun eng muhim madaniy kalitdir.",
+  "culturalNoteRu": "В турецкой журналистской традиции авторская колонка («köşe yazısı») занимает особое место: многие читатели открывают газету именно ради любимых обозревателей. Общественная критика в Турции часто выражается не в лоб, а через тонкую иронию («kinaye»), пословицы и культурные аллюзии («gönderme»), поэтому умение читать между строк («satır aralarını okumak») — ключевой навык на уровне B2–C1.",
+  "reviewStatus": "published"
+}

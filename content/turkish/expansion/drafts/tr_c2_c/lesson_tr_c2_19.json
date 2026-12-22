@@ -1,0 +1,1610 @@
+{
+  "id": "lesson_tr_c2_19",
+  "skillId": "skill_tr_speaking",
+  "skillDomain": "speaking",
+  "cefrLevel": "C2",
+  "estimatedMinutes": 35,
+  "episodeTitle": "19-qism · Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+  "title": "Ekspert himoyasi: qiyin, keskin va kutilmagan e’tirozlarga ravon akademik javob",
+  "titleRu": "Экспертная защита: свободный академический ответ на сложные и неожиданные возражения",
+  "summary": "Doktorlik himoyasi (`doktora savunması`), taqrizchi e’tirozlari (`hakem eleştirisi`, `yanıt mektubu`) va ekspert panellarida murakkab savollarga to‘rt bosqichli C2 himoya strategiyasi (`kısmi haklılık tanımak`, `ön kabulü sorgulamak`, `kanıt yükü` / `ispat yükümlülüğü`, `kapsamı hatırlatmak`), `polemiğe girmemek` hamda `kaçamak yanıt`siz ilmiy vazminlik mahorati.",
+  "summaryRu": "Четырёхступенчатая стратегия академической защиты уровня C2 на защите диссертации (`doktora savunması`), в ответах рецензентам (`hakem eleştirisi`, `yanıt mektubu`) и экспертных панелях: взвешенная уступка (`kısmi haklılık tanımak`), вскрытие скрытых предпосылок (`ön kabulü sorgulamak`), распределение бремени доказывания (`kanıt yükü` / `ispat yükümlülüğü`) и защита без уклонений и полемики.",
+  "canDoUz": "Ilmiy himoya, taqriz bahsi yoki ekspert panelida keskin, kinoyali va kutilmagan e’tirozlarga `sakinliğini korumak` va `ilkesel tutum sergilemek` tamoyillari asosida javob qaytara olaman; o‘rinli tanqidni `kısmi haklılık tanımak` orqali e’tirof etib, savol negizidagi yashirin farazni (`ön kabulü sorgulamak`) fosh qila olaman hamda `ampirik destek sunmak` va `dayanak zinciri` bilan o‘z tezisimni C2 darajasida ishonchli himoya qila olaman.",
+  "canDoRu": "Могу на уровне C2 уверенно и сдержанно отвечать на резкие, ироничные и неожиданные возражения на научной защите или экспертной панели: признавать обоснованную часть критики (`kısmi haklılık tanımak`), вскрывать скрытые предпосылки (`ön kabulü sorgulamak`), выстраивать `dayanak zinciri` и защищать `savunulabilir konum` без уклончивости и личных выпадов.",
+  "sceneVisualId": "scene_academic_seminar",
+  "sceneVisualAltUz": "Universitet ilmiy kengash zalida doktorlik dissertatsiyasi himoyasi: hay’at a’zolari va tadqiqotchi o‘rtasida qizg‘in, ammo vazmin akademik savol-javob bo‘lib o‘tmoqda.",
+  "sceneVisualAltRu": "Защита докторской диссертации в университетском зале учёного совета: между членами комиссии и исследователем идёт напряжённая, но выдержанная академическая дискуссия.",
+  "hookUz": "Tasavvur qiling: doktorlik himoyasida (`doktora savunması`) hay’at a’zosi jilmayib, ammo zaharxanda kinoya bilan so‘raydi: «Bitta arxivga tayanib butun mintaqa haqida hukm chiqarish biroz jasoratli emasmi?» Hissiyotga berilib «Siz noto‘g‘ri tushundingiz!» desangiz `polemiğe girmek` tuzog‘iga tushasiz; mavzudan qochsangiz `kaçamak yanıt` bo‘ladi; butunlay taslim bo‘lsangiz `tezini savunmak` barbod bo‘ladi. Bugun Prof. Dr. Nermin, Doç. Dr. Tarık, doktorant Selin va Prof. Dr. Orhan bilan haqiqiy ekspert himoyasining to‘rt bosqichli C2 me’morchiligini o‘rganamiz!",
+  "hookRu": "Представьте: на защите диссертации (`doktora savunması`) член комиссии с лёгкой иронией спрашивает: «Не слишком ли смело делать выводы о целом регионе по одному архиву?» Вспыхнете — ввяжетесь в `polemiğe girmek`; уйдёте от ответа — выйдет `kaçamak yanıt`; сдадитесь — провалите `tezini savunmak`. Сегодня вместе с проф. Нермин, доц. Тарыком, соискательницей Селин и проф. Орханом разберём четырёхступенчатую архитектуру экспертной защиты уровня C2!",
+  "dialogueAudioId": "audio_tr_c2_19",
+  "dialogueLines": [
+    {
+      "speaker": "Prof. Dr. Nermin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Sayın jüri üyeleri, doktora savunma oturumunun ikinci bölümüne, yani eleştiri ve yanıt aşamasına geçiyoruz. Selin Hanım, on sekizinci yüzyıl Anadolu ve Orta Asya su yönetimi vakıflarını karşılaştıran tezinizin sunumunu dinledik. Şimdi sözü, hakem raporunda en keskin çekinceleri dile getiren Doç. Dr. Tarık Bey'e veriyorum.",
+      "uz": "Hurmatli hay’at a’zolari, doktorlik himoya majlisining ikkinchi bosqichiga — ya’ni tanqid va javob qismiga o‘tamiz. Selin xonim, o‘n sakkizinchi asr Onado‘li va Markaziy Osiyo suv boshqaruvi vaqflarini qiyoslagan dissertatsiyangiz taqdimotini tingladik. Endi so‘zni taqriz hisobotida eng keskin e’tiroz-cheklovlarni bildirgan Doç. Dr. Tarık beyga beraman.",
+      "ru": "Уважаемые члены комиссии, переходим ко второй части заседания по защите — этапу критики и ответов. Госпожа Селин, мы выслушали презентацию вашей диссертации о сравнении вакфов водопользования XVIII века в Анатолии и Центральной Азии. Теперь передаю слово доценту Тарыку, высказавшему наиболее острые оговорки в отзыве."
+    },
+    {
+      "speaker": "Doç. Dr. Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Teşekkürler Nermin Hocam. Selin Hanım, doğrusu tezinizin akıcı üslubu insanı etkiliyor; ne var ki şu çarpıcı sonuca nasıl bu kadar rahat ulaştığınızı merak ettim: Yalnızca iki kentin şeriye sicillerine bakıp bütün bozkır ve Anadolu havzası için tek tip bir özerklik yasası ilan etmek, pek de mütevazı bir iddia sayılmaz, öyle değil mi?",
+      "uz": "Rahmat, Nermin ustoz. Selin xonim, rosti dissertatsiyangizning ravon uslubi kishini maftun qiladi; biroq ushbu shov-shuvli xulosaga qanday qilib bunchalik xotirjam yetib kelganingiz meni qiziqtirdi: faqat ikki shaharning shar’iy qaydlariga qarab butun dasht va Onado‘li havzasi uchun bir xil muxtoriyat qonunini e’lon qilish unchalik kamtarona da’vo sanalmasa kerak, shunday emasmi?",
+      "ru": "Благодарю, профессор Нермин. Госпожа Селин, признаться, плавный слог вашей работы впечатляет; однако меня заинтересовало, как вы столь спокойно пришли к такому смелому выводу: опираясь лишь на судебные реестры двух городов, провозглашать единый закон автономии для всей степи и Анатолии — заявка, мягко говоря, не слишком скромная, не правда ли?"
+    },
+    {
+      "speaker": "Dr. Adayı Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Değerli eleştiriniz için teşekkür ederim, Tarık Hocam. Öncelikle yanlış bir algıyı düzeltmek isterim; nitekim sorunuzun temelinde tezin tüm havza için evrensel bir yasa önerdiği yönünde bir ön kabul bulunuyor. Oysa dördüncü bölümde de açıkça belirttiğim üzere ben tek tip bir yasa değil, iki karşılaştırmalı vaka üzerinden yerel uzlaşı mekanizmalarının ortak yapısal örüntüsünü modellemekteyim.",
+      "uz": "Qimmatli tanqidingiz uchun rahmat, Tarık ustoz. Avvalo bir noto‘g‘ri tasavvurni tuzatib o‘tmoqchiman; zero savolingiz negizida dissertatsiya butun havza uchun universal qonun taklif qilyapti degan yashirin faraz yotibdi. Holbuki to‘rtinchi bobda ham ochiq qayd etganimdek, men bir xil qonunni emas, balki ikki qiyosiy keys asosida mahalliy kelishuv mexanizmlarining umumiy tuzilmaviy modelini tahlil qilmoqdaman.",
+      "ru": "Благодарю за ценное замечание, господин Тарык. Прежде всего я хотела бы исправить неверное представление: в основе вашего вопроса лежит скрытая предпосылка, будто диссертация провозглашает универсальный закон для всего региона. Между тем, как чётко указано в четвёртой главе, я формулирую не единый закон, а моделирую общую структурную закономерность локальных механизмов согласования на основе двух сравнительных кейсов."
+    },
+    {
+      "speaker": "Doç. Dr. Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Güzel bir kavram daraltması. Ama ben hâlâ ikna olmuş değilim. Kaldı ki elinizdeki Konya kayıtlarında 1742 tarihli kuraklık belgesi tam tersi bir tablo çiziyor: Merkezî idare doğrudan su dağıtımına el koymuş. Bu aykırı bulguyu geçiştirip kuramsal şemanızı kurtarmaya çalışmıyor musunuz?",
+      "uz": "Chiroyli tushuncha toraytirishi; lekin men hanuz ishonch hosil qilganim yo‘q. Boz ustiga qo‘lingizdagi Ko‘nya qaydlarida 1742-yilgi qurg‘oqchilik hujjati buning mutlaqo aksini ko‘rsatyapti: markaziy ma’muriyat suv taqsimotini bevosita o‘z qo‘liga olgan. Ushbu anomal natijani chetlab o‘tib, nazariy sxemangizni saqlab qolishga urinmayapsizmi?",
+      "ru": "Красивое сужение понятия, но я всё ещё не убеждён. Более того, в ваших же коньяских записях документ о засухе 1742 года рисует прямо противоположную картину: центральная власть напрямую вмешалась в распределение воды. Не пытаетесь ли вы обойти этот аномальный результат ради спасения своей теоретической схемы?"
+    },
+    {
+      "speaker": "Dr. Adayı Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bu itiraz yerindedir, Hocam; 1742 kaydının metinde daha görünür tartışılması gerektiği yönündeki haklı eleştirinizi kabul ediyorum ve bu eksikliği teslim ediyorum. Ancak sorunuzu iki katmanda yanıtlayayım: İlk olarak o belge olağan dönemleri değil, üç yıl süren ağır bir kıtlık olağanüstülüğünü yansıtıyor. İkincisi, tam da bu nedenle müdahale ertesi yıl kadı sicillerinde yerini yeniden vakıf heyetine bırakıyor; yani aykırı görünen bu bulgu, modelimizin olağan ile istisnai eşik ayrımını zayıflatmıyor, aksine ampirik destek sunuyor.",
+      "uz": "Bu e’tiroz o‘rinli, ustoz; 1742-yilgi qayd matnda yanada yaqqolroq muhokama qilinishi zarurligi haqidagi asosli tanqidingizni qabul qilaman va bu kamchilikni ochiq e’tirof etaman. Biroq savolingizga ikki qatlamda javob beray: birinchidan, o‘sha hujjat odatiy davrlarni emas, uch yil davom etgan og‘ir qahatchilik favqulodda holatini aks ettiradi. Ikkinchidan, aynan shu sababdan aralashuv keyingi yili qozi qaydlarida yana vaqf hay’atiga o‘rnini bo‘shatib beradi; ya’ni anomal ko‘ringan ushbu natija modelimizdagi odatiy va istisno chegara farqini zaiflashtirmaydi, aksincha empirik dalil taqdim etadi.",
+      "ru": "Это возражение вполне уместно, господин доцент; я принимаю вашу справедливую критику о том, что запись 1742 года стоило разобрать заметнее, и честно признаю это упущение. Однако позвольте ответить в двух плоскостях: во-первых, этот документ отражает не штатный режим, а чрезвычайную ситуацию трёхлетней засухи. Во-вторых, именно поэтому уже на следующий год в судебных реестрах управление возвращается к совету вакфа: таким образом, кажущаяся аномальной находка не разрушает, а эмпирически подтверждает наше разграничение обычного и чрезвычайного порогов."
+    },
+    {
+      "speaker": "Prof. Dr. Orhan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "İzninizle burada yöntemsel bir parantez açmak istiyorum. Selin Hanım kaçamak yanıt vermeden doğrudan aykırı veriyi yorumladı ve savunmasını temellendirdi. Fakat benim başka bir çekincem var: Karşılaştırma yaptığınız Buhara vakfiyelerinde vergi muafiyeti kayıtları ile su hakkı devri belgeleri aynı kümede analiz edilmiş. Burada kavram karışıklığını önlemek adına iki belge türünü ayırmak gerekmez miydi?",
+      "uz": "Ijozatingiz bilan bu yerda metodologik qavs ochmoqchiman. Selin xonim olib qochmasdan to‘g‘ridan-to‘g‘ri anomal ma’lumotni sharhladi va himoyasini asoslab berdi. Biroq mening boshqa bir e’tirozli mulohazam bor: siz qiyoslagan Buxoro vaqfnomalarida soliq imtiyozi qaydlari bilan suv huquqini o‘tkazish hujjatlari bitta to‘plamda tahlil qilingan. Bu yerda tushunchalar chalkashligining oldini olish uchun ikki hujjat turini ajratish kerak emasmidi?",
+      "ru": "С вашего позволения сделаю здесь методологическую ремарку. Госпожа Селин без уклончивых ответов напрямую интерпретировала противоречащие данные и обосновала защиту. Но у меня есть другая оговорка: в сопоставляемых бухарских вакфнаме записи о налоговых льготах и акты передачи прав на воду анализируются в одном массиве. Не следовало ли разделить эти два типа документов во избежание смешения понятий?"
+    },
+    {
+      "speaker": "Dr. Adayı Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Orhan Hocam, bu çekinceyi paylaşıyorum. Zira hukuki işlevleri bakımından bu iki belge türü arasında önemli bir ayrım yapmak gerekir. Nitekim ekler bölümündeki üçüncü tabloda bu belgeleri ayrı kodladık; ancak ana metindeki özet grafikte birleştirdiğimiz için bir kavram bulanıklığı doğmuş. Düzeltme raporunda bu grafiği iki ayrı katmana bölerek zayıf noktayı onarmayı taahhüt ediyorum.",
+      "uz": "Orhan ustoz, ushbu xavotir-cheklovni men ham qo‘llab-quvvatlayman; zero huquqiy vazifasi jihatidan bu ikki hujjat turi o‘rtasida muhim chegara ajratib ko‘rsatish zarur. Darhaqiqat, ilovalar bo‘limidagi uchinchi jadvalda bu hujjatlarni alohida kodlaganmiz; biroq asosiy matndagi yakuniy grafikda birlashtirganimiz sababli tushuncha noaniqligi yuzaga kelibdi. Tuzatishlar hisobotida ushbu grafikni ikki alohida qatlamga ajratib zaif nuqtani mustahkamlashni zimmamga olaman.",
+      "ru": "Профессор Орхан, я разделяю эту оговорку, поскольку по правовой функции между этими двумя видами актов действительно необходимо провести чёткое разграничение. В третьей таблице приложения мы закодировали их раздельно, но объединение в сводном графике основного текста создало терминологическую размытость. В отчёте о правках я обязуюсь разделить этот график на два слоя и устранить слабое место."
+    },
+    {
+      "speaker": "Doç. Dr. Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki bir adım daha ileri gideyim, Selin Hanım: Çağdaş iklim krizi karşısında bu tarihsel vakıf modellerinin bugünkü belediye su şirketlerine doğrudan uygulanıp uygulanamayacağını neden test etmediniz? Güncel politika önerisi olmayan bir tarih tezi biraz havada kalmıyor mu?",
+      "uz": "Xo‘sh, yana bir qadam ilgari ketay, Selin xonim: zamonaviy iqlim inqirozi sharoitida ushbu tarixiy vaqf modellarini bugungi shahar suv kompaniyalariga bevosita tatbiq etish mumkin yoki mumkin emasligini nega sinab ko‘rmadingiz? Dolzarb siyosiy tavsiyasi yo‘q tarix dissertatsiyasi biroz havoda osilib qolmaydimi?",
+      "ru": "Тогда пойду ещё на шаг дальше, госпожа Селин: почему вы не проверили, применимы ли эти исторические модели вакфов напрямую к современным муниципальным водоканалам в условиях климатического кризиса? Не повисает ли в воздухе историческая диссертация без актуальных политических рекомендаций?"
+    },
+    {
+      "speaker": "Dr. Adayı Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Açıkçası bu noktada şerh düşmek isterim, Tarık Hocam. Bir tarih ve kurumsal iktisat tezinden çağdaş belediye mevzuatına yönelik doğrudan uygulama testi beklemek, disiplinler arası sınırları zorluyor. Bu eleştiri çalışmamızın kapsamını aşıyor; kaldı ki on sekizinci yüzyıl mülkiyet rejimini bugünün kamu hukukuna bire bir uyarlamak ciddi bir anakronizm doğururdu. Buna karşılık sonuç bölümündeki kurumsal ilkeler, çağdaş su yönetimi uzmanlarıyla yürütülecek bir sonraki çalışmada ele alınabilir.",
+      "uz": "Ochiqchasiga shu o‘rinda muhim izoh-shart qo‘shmoqchiman, Tarık ustoz. Tarix va institutsional iqtisodiyot dissertatsiyasidan zamonaviy shahar qonunchiligi bo‘yicha bevosita amaliy sinov kutish fanlararo chegaralarni buzadi. Bu tanqid tadqiqotimiz qamrovidan tashqariga chiqadi; boz ustiga o‘n sakkizinchi asr mulkchilik rejimini bugungi ommaviy huquqqa aynan ko‘chirish jiddiy anaxronizm tug‘dirgan bo‘lardi. Buning o‘rniga xulosa qismidagi institutsional tamoyillar zamonaviy suv boshqaruvi mutaxassislari bilan olib boriladigan keyingi tadqiqotda ko‘rib chiqilishi mumkin.",
+      "ru": "Откровенно говоря, в этом пункте я хотела бы сделать оговорку, господин Тарык. Ожидать от диссертации по истории и институциональной экономике прямого тестирования на современном муниципальном законодательстве — значит нарушать границы дисциплины. Эта критика выходит за рамки нашего исследования; к тому же буквальный перенос режима собственности XVIII века на сегодняшнее публичное право породил бы серьёзный анахронизм. Зато сформулированные в заключении институциональные принципы могут быть рассмотрены в следующем междисциплинарном исследовании."
+    },
+    {
+      "speaker": "Prof. Dr. Nermin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok yerinde bir kapsam hatırlatması oldu. Fakat Tarık Bey'in ilk sorusundaki rakip kuram boyutunu da atlamayalım: Merkezî devlet otoritesini belirleyici gören klasik hidrolik imparatorluk tezine karşı sizin savınızın ağırlık merkezi tam olarak nerededir? Burada ispat yükümlülüğü kimin omuzlarında?",
+      "uz": "Juda o‘rinli qamrov eslatmasi bo‘ldi. Biroq Tarık beyning birinchi savolidagi raqib nazariya jihatini ham o‘tkazib yubormaylik: markaziy davlat hokimiyatini hal qiluvchi deb biluvchi klassik gidravlik imperiya tezisiga qarshi sizning tezisingizning asosiy og‘irlik markazi aynan qayerda? Bu yerda isbotlash majburiyati kimning yelkasida?",
+      "ru": "Очень уместное напоминание о рамках работы. Но не упустим и аспект конкурирующей теории из первого вопроса Тарыка: где именно находится центр тяжести вашего тезиса в споре с классической теорией гидравлических империй, отводящей решающую роль центру? На чьих плечах здесь лежит обязанность доказывания?"
+    },
+    {
+      "speaker": "Dr. Adayı Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Savımın ağırlık merkezi, merkezî iradenin mutlak yokluğu değil, yerel su mütevellileri ile merkez arasındaki sürekli pazarlık dengesidir. Rakip kuram tek yönlü bir devlet tekeli varsayıyor; ancak incelediğim yüz on dört sicil kaydında yerel itirazların yüzde altmış sekizinde uzlaşıyla sonuçlandığını belgeledim. Yeni bir karşı model önerdiğim için ilk kanıt yükü elbette bana aittir ve bu dayanak zincirini nicel tablolarla sundum; buna karşılık mutlak merkeziyetçilik iddiasını sürdürenlerin bu karşı örnekleri açıklayacak karşı kanıt sunması gerekir. Zira arşivde aksini gösteren bir bulgu yok.",
+      "uz": "Tezisimning asosiy og‘irlik markazi markaziy irodaning mutlaq yo‘qligi emas, balki mahalliy suv mutavallilari bilan markaz o‘rtasidagi uzluksiz muzokara muvozanatidir. Raqib nazariya bir tomonlama davlat monopoliyasini faraz qiladi; biroq men tadqiq etgan bir yuz o‘n to‘rt qayd ichida mahalliy e’tirozlarning oltmish sakkiz foizi kelishuv bilan yakunlanganini hujjatlashtirdim. Yangi muqobil model taklif qilganim uchun dastlabki isbotlash burchi albatta menga tegishli va bu dalillar zanjirini miqdoriy jadvallar bilan taqdim etdim; bunga javoban mutlaq markazlashuv da’vosini davom ettiruvchilar ushbu aks misollarni izohlaydigan qarshi dalil keltirishi shart, zero arxivda aksini ko‘rsatuvchi biror natija mavjud emas.",
+      "ru": "Центр тяжести моего тезиса — не полное отсутствие центральной воли, а постоянное переговорное равновесие между локальными попечителями вакфов и центром. Конкурирующая теория постулирует одностороннюю государственную монополию, тогда как в изученных мною ста четырнадцати реестровых записях шестьдесят восемь процентов локальных споров завершились компромиссом. Поскольку я выдвигаю альтернативную модель, первичное бремя доказывания, безусловно, лежит на мне, и я представила эту цепочку обоснований в количественных таблицах; однако сторонникам абсолютного централизма теперь необходимо предъявить контрдоказательства, объясняющие эти контрпримеры, ведь данных об обратном в архиве не обнаружено."
+    },
+    {
+      "speaker": "Prof. Dr. Orhan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Doğrusu aynı veriyi farklı okumak mümkün olsa da bu dayanak zinciri kuramsal açıdan tutarlı ve savunulabilir bir konum kuruyor. Üstelik adayın kışkırtmaya kapılmadan, polemiğe girmeden ve sınırları kabul ederek geri adım atmaması, olgun bir bilimsel öz güven göstergesi.",
+      "uz": "Rosti, ayni ma’lumotni boshqacha talqin qilish mumkin bo‘lsa-da, ushbu dalillar zanjiri nazariy jihatdan izchil va himoya qilib bo‘ladigan pozitsiyani barpo etyapti. Boz ustiga nomzodning provokatsiyaga uchmasdan, befoyda polemikaga kirishmasdan va chegaralarni tan olgan holda asosli fikridan orqaga chekinmasligi yetuk ilmiy ishonch nishonasidir.",
+      "ru": "Признаться, хотя одни и те же данные допускают разное прочтение, эта цепочка обоснований выстраивает теоретически последовательную и защитимую позицию. К тому же умение соискательницы не поддаваться на провокацию, не ввязываться в полемику и, признавая границы, не отступать от ядра аргумента свидетельствует о зрелой научной уверенности."
+    },
+    {
+      "speaker": "Doç. Dr. Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haklısınız Orhan Hocam, ben de hakkını teslim edeyim: Selin Hanım zorlayıcı eleştiriye göğüs gerdi, hiçbir soruyu geçiştirmeden yanıtladı ve düzeltme raporunda özet grafiği ayrıştırmayı kabul ederek yapıcı bir karşılık verdi. Benim açımdan itirazlarım tatmin edici biçimde giderilmiştir.",
+      "uz": "Haqsiz, Orhan ustoz, men ham munosib bahosini beray: Selin xonim keskin tanqidga mardonavor bardosh berdi, birorta savolni olib qochmasdan javob berdi va tuzatishlar hisobotida yakuniy grafikni ajratishga rozi bo‘lib konstruktiv javob qaytardi. Mening tomonimdan e’tirozlarim qoniqarli tarzda bartaraf etildi.",
+      "ru": "Вы правы, профессор Орхан, отдам должное: госпожа Селин достойно выдержала натиск критики, ответила на каждый вопрос без увиливания и дала конструктивный ответ, согласившись разделить сводный график в отчёте о правках. С моей стороны возражения удовлетворительно сняты."
+    },
+    {
+      "speaker": "Prof. Dr. Nermin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "O hâlde jüri değerlendirmesi için kısa bir ara veriyoruz. Selin Hanım, sakinliğinizi koruyarak tutumunuzu netleştirdiğiniz ve ilkesel bir savunma sergilediğiniz için teşekkür ederiz.",
+      "uz": "U holda hay’at baholashi uchun qisqa tanaffus e’lon qilamiz. Selin xonim, vazminligingizni saqlagan holda pozitsiyangizni aniq belgilab berganingiz va prinsipial himoya namoyish etganingiz uchun tashakkur bildiramiz.",
+      "ru": "В таком случае объявляем короткий перерыв для совещания комиссии. Госпожа Селин, благодарим вас за выдержку, ясность позиции и принципиальную защиту."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c2_19_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Doktorlik himoyasidagi dialogda Selin xonim Doç. Dr. Tarıkning 1742-yilgi Ko‘nya qurg‘oqchilik qaydi haqidagi keskin e’tiroziga qanday ko‘p bosqichli strategiya bilan javob qaytardi?",
+    "textRu": "Какую многоступенчатую стратегию применила госпожа Селин в диалоге, отвечая на резкое возражение доцента Тарыка о коньяской записи о засухе 1742 года?",
+    "options": [
+      "Avval o‘sha hujjat asosiy matnda yaqqolroq yoritilishi kerakligini tan oldi (`eksikliği teslim etmek`), so‘ngra ikki qatlamda bu holat favqulodda qahatchilik ekanini va ertasi yili boshqaruv yana vaqf hay’atiga qaytganini ko‘rsatib, anomal natijani o‘z modeliga `ampirik destek`ka aylantirdi",
+      "1742-yilgi qaydning ishonchliligini to‘liq inkor qilib, Doç. Dr. Tarıkni arxiv hujjatlarini yuzaki o‘qishda aybladi",
+      "Bu masala dissertatsiya qamrovidan tashqarida ekanini aytib, 1742-yilgi hujjatni muhokama qilishdan butunlay bosh tortdi",
+      "E’tirozni eshitgach o‘z nazariy modelidan voz kechdi va klassik gidravlik imperiya nazariyasini to‘liq qabul qildi"
+    ],
+    "correctIndex": 0,
+    "explanation": "5-replikada Selin avval «Bu itiraz yerindedir... bu eksikliği teslim ediyorum» deb o‘rinli qismini qabul qiladi, keyin «sorunuzu iki katmanda yanıtlayayım» orqali favqulodda holat va keyingi yilgi qaytish faktini ko‘rsatib, `aykırı bulgu`ni model foydasiga dalilga aylantiradi.",
+    "explanationRu": "В 5-й реплике Селин сначала признаёт обоснованную часть замечания (`bu eksikliği teslim ediyorum`), затем отвечает в двух плоскостях и превращает кажущуюся аномалию 1742 года в эмпирическое подтверждение (`ampirik destek`) своей модели.",
+    "explanations": [
+      "To‘g‘ri! Konsessiya (`eksikliği teslim etmek`) + ikki qatlamli tahlil + `aykırı bulguyu açıklamak` zanjiri dialogga 100% mos.",
+      "Selin `kişisel saldırıdan kaçınmak` va `polemiğe girmemek` tamoyiliga amal qildi, hech kimni ayblamadi.",
+      "`Bu eleştiri çalışmamızın kapsamını aşıyor` javobini u 1742-yilgi qaydga emas, 9-replikadagi zamonaviy munitsipal suv kompaniyalari haqidagi savolga nisbatan ishlatdi.",
+      "Selin `geri adım atmamak` pozitsiyasini saqlab, modelining og‘irlik markazini 114 ta hujjatdagi 68% ko‘rsatkich bilan himoya qildi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "4 Bosqichli Himoya · C2",
+      "badgeRu": "4 этапа защиты · C2",
+      "title": "Ekspert himoyasining to‘rt bosqichli C2 me’morchiligi",
+      "titleRu": "Четырёхступенчатая архитектура экспертной защиты C2",
+      "turkishText": "1. Sakinlik & Kısmi Teslim  →  2. Çerçeveleme & Ön Kabul Analizi  →  3. Dayanak Zinciri & Ampirik Destek  →  4. Kapsam Sınırı & Gelecek Ufku",
+      "pronunciation": "Kuchli himoya — har bir e’tirozni ko‘r-ko‘rona rad etish emas, uni mantiqiy qatlamlarga ajratib boshqarishdir!",
+      "uzExplanation": "C2 darajasidagi akademik himoya (`doktora savunması`, `savunma oturumu`) to‘rt ongli harakatdan iborat: 1) `sakinliğini korumak` va asosli jihatni e’tirof etish (`kısmi haklılık tanımak`, `eksikliği teslim etmek`); 2) savoldagi yashirin farazni ochib tashlash (`ön kabulü sorgulamak`, `tanımı daraltmak`, `bağlamı yeniden kurmak`); 3) `kanıt yükü`ni to‘g‘ri taqsimlab `ampirik destek sunmak` va `aykırı bulguyu açıklamak`; 4) tadqiqot doirasini himoyalash (`kapsamı hatırlatmak`, `bir sonraki çalışmada ele alınabilir`).",
+      "ruExplanation": "Академическая защита уровня C2 строится из четырёх осознанных шагов: 1) сохранение выдержки и признание обоснованной части критики (`kısmi haklılık tanımak`); 2) вскрытие скрытых предпосылок (`ön kabulü sorgulamak`) и уточнение рамок; 3) распределение бремени доказывания (`kanıt yükü`) и предъявление эмпирических аргументов; 4) защита границ исследования (`kapsamı hatırlatmak`)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Diskurs Qoliplari · C2",
+      "badgeRu": "Дискурсивные формулы · C2",
+      "title": "Keskin e’tirozni jilovlovchi 6 oltin akademik burilish qolipi",
+      "titleRu": "6 золотых академических формул для управления острым возражением",
+      "turkishText": "Bu itiraz yerindedir; ne var ki...  |  Öncelikle yanlış bir algıyı düzeltmek isterim...  |  Bu noktada şerh düşmek isterim...  |  Sorunuzu iki katmanda yanıtlayayım...  |  Tam da bu nedenle...  |  Bu eleştiri çalışmamızın kapsamını aşıyor.",
+      "pronunciation": "[bu i:-ti-RAZ ye-rin-DE-dir · bu nok-ta-DA şerh düş-mek is-TE-rim · TAM da bu ne-DEN-le]",
+      "uzExplanation": "Ushbu qoliplar tinglovchi va hay’at ongida nutqning mantiqiy xaritasi (`dayanak zinciri`)ni darhol ko‘rsatadi:\n• **Konsessiya + burilish**: `Bu itiraz yerindedir; ancak / ne var ki...` (yoki `Bu çekinceyi paylaşıyorum; bununla birlikte...`)\n• **Qayta ramkalash**: `Burada önemli bir ayrım yapmak gerekir` / `Öncelikle yanlış bir algıyı düzeltmek isterim`\n• **E’tirozni o‘z tezisi foydasiga burish**: `Tam da bu nedenle...` («Aynan shu sababdan...»)\n• **Qamrov chegarasi**: `Bu eleştiri çalışmamızın kapsamını aşıyor; ancak bir sonraki çalışmada ele alınabilir.`",
+      "ruExplanation": "Эти формулы мгновенно задают логическую карту ответа (`dayanak zinciri`) для жюри и аудитории:\n• **Уступка + поворот**: `Bu itiraz yerindedir; ne var ki...` / `Bu çekinceyi paylaşıyorum...`\n• **Переосмысление рамки**: `Burada önemli bir ayrım yapmak gerekir` / `Öncelikle yanlış bir algıyı düzeltmek isterim`\n• **Разворот аргумента в свою пользу**: `Tam da bu nedenle...`\n• **Граница исследования**: `Bu eleştiri çalışmamızın kapsamını aşıyor...`"
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Öztürkçe ↔ Arab-Fors Juftliklari",
+      "badgeRu": "Дублеты: Öztürkçe ↔ Арабо-персидские",
+      "title": "Himoya va dalillash uslubidagi C2 sinonimik juftliklar",
+      "titleRu": "Стилистические дублеты C2 в языке защиты и аргументации",
+      "turkishText": "kanıt yükü ↔ ispat yükümlülüğü  |  sav ↔ tez / iddia  |  çekince ↔ şerh  |  dayanak ↔ delil  |  kuram ↔ nazariye  |  yanıt ↔ karşılık  |  ihtiyatlı yanıt ↔ kaçamak yanıt",
+      "pronunciation": "[ka-NIT yü-kü · is-PAT yü-küm-lü-lü-ü · çe-kin-CE · şerh · ih-ti-yat-LI ya-nıt · ka-ça-MAK ya-nıt]",
+      "uzExplanation": "Akademik himoyada Öztürkçe va arab-fors o‘zlashma juftliklarini takrorsiz uyg‘unlashtirish C2 uslubini boyitadi:\n• `kanıt yükü` (tiniq ilmiy-huquqiy) ↔ `ispat yükümlülüğü` (rasmiy-huquqiy)\n• `çekince` (ehtiyotkor e’tiroz) ↔ `şerh` (qaror yoki bayonotga kiritiladigan rasmiy izoh-shart)\n• `ihtiyatlı yanıt` (o‘lchovli, ehtiyotkor ilmiy javob — IJOBIY) ↔ `kaçamak yanıt` (olib qochuvchi, mavzuni chetlab o‘tuvchi javob — SALBIY!)\n• `geçiştirmeden yanıtlamak` (jiddiy va to‘liq javob berish) ↔ `polemiğe girmemek` (befoyda tortishuvga berilmaslik).",
+      "ruExplanation": "Умелое чередование дублетов Öztürkçe и арабо-персидских заимствований обогащает стиль C2:\n• `kanıt yükü` ↔ `ispat yükümlülüğü` (бремя доказывания)\n• `çekince` ↔ `şerh` (оговорка / особое примечание)\n• `ihtiyatlı yanıt` (взвешенный осторожный ответ — ПЛЮС) ↔ `kaçamak yanıt` (уклончивый ответ — МИНУС!)\n• `geçiştirmeden yanıtlamak` (ответить по существу) ↔ `polemiğe girmemek` (не ввязываться в полемику)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Akademik Institutlar · C2",
+      "badgeRu": "Академические институты · C2",
+      "title": "Taqriz, himoya hay’ati va rasmiy ekspertiza atamalari",
+      "titleRu": "Терминология рецензирования, диссертационного совета и экспертизы",
+      "turkishText": "hakem raporu · hakem eleştirisi · yanıt mektubu · düzeltme raporu  |  savunma jürisi · jüri sorusu · doktora savunması  |  uzman görüşü ≠ bilirkişi raporu",
+      "pronunciation": "[ha-KEM ra-po-ru · ya-NIT mek-tu-bu · sa-vun-MA jü-ri-si · bi-lir-ki-Şİ ra-po-ru]",
+      "uzExplanation": "• **Ilmiy nashr jarayoni**: jurnal taqrizchisi (`hakem`) `hakem raporu` yozadi; muallif har bir `hakem eleştirisi`ga bandma-band asoslangan `yanıt mektubu` (rebuttal letter) va bajarilgan o‘zgarishlar ro‘yxati — `düzeltme raporu` bilan javob qaytaradi.\n• **Dissertatsiya jarayoni**: `doktora savunması` / `savunma oturumu`da `savunma jürisi` tomonidan berilgan `jüri sorusu`ga `bilimsel öz güven` bilan javob beriladi.\n• **Nozik huquqiy-ilmiy farq**: `uzman görüşü` — taraflar yoki muassasa so‘ragan mutaxassis fikri; `bilirkişi raporu` esa — sud yoki rasmiy organ tayinlagan qonuniy ekspertiza hisobotidir!",
+      "ruExplanation": "• **Рецензирование статей**: рецензент (`hakem`) пишет `hakem raporu`, а автор отвечает по пунктам через `yanıt mektubu` (rebuttal letter) и `düzeltme raporu`.\n• **Защита диссертации**: на `savunma oturumu` кандидат отвечает на `jüri sorusu` перед `savunma jürisi`.\n• **Тонкое различие**: `uzman görüşü` — частное или институциональное экспертное мнение, тогда как `bilirkişi raporu` — официальное заключение назначенного судом эксперта."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Pragmatik Muvozanat",
+      "badgeRu": "Узбекский ↔ Турецкий · Прагматический баланс",
+      "title": "«Siz noto‘g‘ri tushundingiz!» demang: turk akademik himoyasida «yuz asrash» madaniyati",
+      "titleRu": "Не говорите «Siz yanlış anladınız!»: культура «сохранения лица» в турецкой академической защите",
+      "turkishText": "Sert ve savunmacı: «Beni yanlış anladınız, böyle bir şey demedim!»  →  C2 diplomatik: «Öncelikle yanlış bir algıyı düzeltmek isterim; bu noktada önemli bir ayrım yapmak gerekir.»",
+      "pronunciation": "Diqqat: e’tirozchini shaxsan ayblamang — tushunmovchilikni shaxssiz (`yanlış bir algı`, `yanlış anlaşılmayı gidermek`) qilib hal eting!",
+      "uzExplanation": "O‘zbek tilidan to‘g‘ridan-to‘g‘ri ko‘chirganda ba’zi tadqiqotchilar ikki chekkaga og‘ib ketishadi: 1) haddan tashqari keskin mudofaa («Siz meni noto‘g‘ri tushundingiz!», «Bu savol mantiqsiz!») — bu turk hay’atida `polemiğe girmek` va `kişisel saldırı` sifatida qabul qilinadi; 2) aksincha, haddan tashqari kamtarin bo‘lib «Ha, albatta, mening xatom» deb butun tezisdan chekinish. Turk C2 me’yori — aybni shaxsga emas, tushuncha chegarasiga yo‘naltirish (`kavram karışıklığını önlemek`, `tanımı daraltmak`) va `sınırları kabul etmek` bilan birga `geri adım atmamak`dir!",
+      "ruExplanation": "При переносе родных моделей в турецкую защиту встречаются две крайности: резкая оборона («Siz beni yanlış anladınız!»), воспринимаемая как `polemiğe girmek`, или чрезмерная уступчивость с потерей тезиса. Норма C2 — переводить фокус с личности оппонента на точность понятий (`yanlış bir algıyı düzeltmek`, `kavram karışıklığını önlemek`) и сочетать признание границ с твёрдостью аргументации (`geri adım atmamak`).",
+      "wrongUzbekTransfer": "Hocam, siz benim tezimi yanlış anladınız, sorunuz çok mantıksız; ayrıca bu konuda başka hiçbir şey söylemek istemiyorum. (❌)",
+      "naturalTurkish": "Değerli sorunuz için teşekkür ederim, Hocam; öncelikle yanlış bir algıyı gidermek isterim: Çalışmamızın kapsamı gereği burada iki kavram arasında önemli bir ayrım yapmak gerekir."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Himoya Tuzoqlari!",
+      "badgeRu": "Ложные друзья · Ловушки защиты!",
+      "title": "hakem ≠ sudya (hâkim) · şerh düşmek ≠ oddiy sharh · teslim etmek ≠ taslim bo‘lmoq!",
+      "titleRu": "hakem ≠ судья (hâkim) · şerh düşmek ≠ просто комментарий · teslim etmek ≠ сдаться!",
+      "turkishText": "hakem raporu ≠ hâkim  |  bu noktada şerh düşmek  |  eksikliği / hakkını teslim etmek ≠ teslim olmak",
+      "pronunciation": "[ha-KEM = taqrizchi/arbitr · ha:-KİM = sudya · şerh düş-MEK · tes-LİM et-mek ≠ tes-LİM ol-mak]",
+      "uzExplanation": "1) `Hakem` (qisqa «a»): ilmiy jurnal taqrizchisi (`hakem eleştirisi`, `hakemli dergi`) yoki sport hakami; sudya esa cho‘ziq «â» bilan `hâkim`! 2) `Şerh düşmek`: o‘zbekcha umumiy «sharh bermoq» (`yorum yapmak`) EMAS — akademik va huquqiy turk tilida qaror yoki tezisning ma’lum bandiga **o‘zining maxsus cheklovi, e’tirozi yoki qaydini rasman qo‘shib qo‘yish** demakdir! 3) `Teslim etmek` vs `teslim olmak`: o‘zbekcha «taslim bo‘lmoq» = turkcha `teslim olmak` (mag‘lubiyatni tan olish); ammo turk himoyasidagi `eksikliği teslim etmek` / `hakkını teslim etmek` iborasi **«kamchilikni halol e’tirof etmoq / munosib bahosini bermoq»** degan yuksak ilmiy halollik ma’nosini beradi!",
+      "ruExplanation": "1) `Hakem` (краткое «a») — научный рецензент (`hakem raporu`) или арбитр, тогда как судья — `hâkim` (долгое «â»). 2) `Şerh düşmek` — не просто «прокомментировать» (`yorum yapmak`), а внести официальную оговорку или особое замечание по конкретному пункту. 3) `Teslim etmek` в сочетании `eksikliği / hakkını teslim etmek` означает «честно признать недочёт / отдать должное», а НЕ «сдаться» (`teslim olmak`)!",
+      "wrongUzbekTransfer": "Sayın Hâkimler, ben bu eleştiriye teslim olmuyorum ama son maddeye uzun şerh ediyorum. (❌)",
+      "naturalTurkish": "Değerli Hakemler, ilgili bölümdeki eksikliği teslim ediyorum; ancak son maddeye bu noktada şerh düşmek isterim."
+    }
+  ],
+  "grammarLab": {
+    "title": "Himoya barqarorligi morfologiyasi: savun → savunul → savunulabil → savunulabilir",
+    "titleRu": "Морфология устойчивости аргументации: savun → savunul → savunulabil → savunulabilir",
+    "root": "savun",
+    "rootMeaningUz": "himoya qilmoq, dalillar bilan yoqlamoq",
+    "rootMeaningRu": "защищать, отстаивать аргументами",
+    "harmonyType": "4-way (yuvarlak kalın: u) + edilgen (-ul) + yeterlilik (-abil) + sıfat-fiil (-ir)",
+    "chain": [
+      {
+        "suffix": "-ul",
+        "surfaceForm": "savunul",
+        "triggerVowel": "u (kalın, yuvarlak) + n → -ul (edilgen çatı)",
+        "ruleNoteUz": "O‘zak «n» undoshi bilan tugagani uchun majhul nisbat `-n` emas, `-l` oilasidan olinadi; oxirgi unli qalin lablangan «u» bo‘lgani bois `-ul` ulanadi.",
+        "ruleNoteRu": "Поскольку основа оканчивается на «n», страдательный залог берёт вариант с «l»; после твёрдой губной «u» присоединяется `-ul`.",
+        "meaningUz": "himoya qilinmoq",
+        "meaningRu": "защищаться (быть защищаемым)"
+      },
+      {
+        "suffix": "-abil",
+        "surfaceForm": "savunulabil",
+        "triggerVowel": "u (kalın) → -a + bil (yeterlilik birleşik fiili)",
+        "ruleNoteUz": "Qalin «u» unlisidan keyin imkoniyat shaklining qalin boshlanuvchisi `-a` keladi va `-bil` qo‘shiladi: «himoya qilinishi mumkin bo‘lmoq».",
+        "ruleNoteRu": "После твёрдой «u» ставится `-a` + неизменяемый компонент `-bil`: «мочь быть защищённым».",
+        "meaningUz": "himoya qilinishi mumkin bo‘lmoq",
+        "meaningRu": "мочь быть обоснованно защищённым"
+      },
+      {
+        "suffix": "-ir",
+        "surfaceForm": "savunulabilir",
+        "triggerVowel": "i (ince, düz, bil- içindeki son ünlü) → -ir (sıfat-fiil)",
+        "ruleNoteUz": "`-bil` tarkibidagi oxirgi unli ingichka «i» bo‘lgani uchun keng zamon sifatdoshi `-ır` emas, **`-ir`** bo‘lib qo‘shiladi: `savunulabilir konum` (himoya qilib bo‘ladigan asosli pozitsiya).",
+        "ruleNoteRu": "Последняя гласная внутри `-bil` — мягкая «i», поэтому причастие настоящего-будущего времени имеет форму **`-ir`**: `savunulabilir konum`.",
+        "meaningUz": "himoya qilib bo‘ladigan, ilmiy jihatdan asosli",
+        "meaningRu": "защитимый, научно обоснованный"
+      }
+    ],
+    "challengePromptUz": "«Kuchli dalillar zanjiri va ochiq chegaralarga tayangan tadqiqotchi hay’at oldida nazariy jihatdan izchil va himoya qilib bo‘ladigan (`...`) pozitsiya yaratadi» gapida morfologik jihatdan benuqson shaklni tanlang:",
+    "challengePromptRu": "Выберите морфологически безупречную форму для предложения «Исследователь, опирающийся на прочную цепочку доводов и чёткие границы, выстраивает перед комиссией теоретически последовательную и защитимую (`...`) позицию»:",
+    "challengeStem": "Sağlam bir dayanak zincirine ve açık sınırlara yaslanan araştırmacı, jüri karşısında kuramsal açıdan tutarlı ve ___ bir konum kurar.",
+    "challengeOptions": [
+      "savunulabilir",
+      "savunulabilır",
+      "savunınabilir",
+      "savunulubilir"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "`savun-` (n bilan tugaydi → `-ul`), qalin «u» dan keyin imkoniyat `-abil-`, `-bil` ichidagi ingichka «i» dan keyin esa sifatdosh `-ir`: to‘g‘ri shakl faqat `savunulabilir`.",
+    "explanationRu": "Страдательный `-ul` после `n` и `u`, затем `-abil-` и мягкое `-ir` после `i` в `-bil`: верна только форма `savunulabilir`."
+  },
+  "speaking": {
+    "scenario": "Doktorlik himoyasi yoki xalqaro ekspert panelida yashirin farazga qurilgan kutilmagan va keskin e’tirozga vazmin, ikki qatlamli akademik javob qaytarish",
+    "scenarioRu": "Спокойный двухуровневый академический ответ на неожиданное и резкое возражение со скрытой предпосылкой на защите диссертации или международной экспертной панели",
+    "targetPhrase": "Değerli eleştiriniz için teşekkür ederim; bu noktada şerh düşmek isterim ki sorunuzdaki ön kabulü ayırdığımızda aykırı görünen bu bulgu savımızı çürütmüyor, tam da bu nedenle dayanak zincirimizi güçlendiriyor.",
+    "pronunciationGuide": "[de-er-Lİ e-leş-ti-ri-niz i-çin te-şek-KÜR e-de-rim · bu nok-ta-DA şerh düş-mek is-TE-rim ki · so-ru-nuz-DA-ki ön ka-bu:-lü a-yır-dı-ı-mız-DA · ay-kı-RI gö-rü-nen bu bul-GU sa-vı-mı-zı çü-RÜT-mü-yor · TAM da bu ne-DEN-le da-ya-NAK zin-ci-ri-mi-zi güç-len-di-Rİ-yor]",
+    "meaningUz": "Qimmatli tanqidingiz uchun rahmat; shu o‘rinda muhim izoh-shart qo‘shmoqchimanki, savolingizdagi yashirin farazni ajratib ko‘rsak, anomal ko‘ringan ushbu natija tezisimizni rad etmaydi, aksincha aynan shu sababdan dalillar zanjirimizni mustahkamlaydi.",
+    "meaningRu": "Благодарю за ценную критику; в этом пункте хотел бы сделать оговорку: если отделить скрытую предпосылку вашего вопроса, кажущийся аномальным результат не опровергает наш тезис, а именно по этой причине укрепляет нашу цепочку обоснований.",
+    "roleplayPromptTr": "Doktora savunma oturumundasınız. Bir jüri üyesi hafif alaycı bir tonla şöyle soruyor: «Örnekleminizde üç kurum sizin modelinize uymamış; bu açık çelişkiyi saklayarak tezinizi kurtarmaya çalışmanız bilimsel açıdan sorunlu değil mi? Ayrıca bu modelin on yıl sonra geçerli olacağını neden kanıtlamadınız?» Sakinliğinizi koruyarak, polemiğe girmeden ve kaçamak yanıt vermeden bu iki katmanlı itiraza nasıl karşılık verirsiniz?",
+    "roleplayPromptUz": "Doktorlik himoyasi majlisidasiz. Hay’at a’zosi biroz istehzoli ohangda so‘rayapti: «Tanlanmangizdagi uchta muassasa modelingizga tushmabdi; bu ochiq ziddiyatni yashirib tezisingizni qutqarishga urinishingiz ilmiy jihatdan muammoli emasmi? Bundan tashqari, bu model o‘n yildan keyin ham amal qilishini nega isbotlamadingiz?» Vazminligingizni saqlab, polemikaga kirishmasdan va `kaçamak yanıt` bermasdan ushbu ikki qatlamli e’tirozga qanday javob qaytarasiz?",
+    "roleplayPromptRu": "Вы на защите диссертации. Член комиссии с лёгкой иронией спрашивает: «Три учреждения в вашей выборке не вписались в модель; не проблематично ли с научной точки зрения пытаться скрыть это противоречие ради спасения тезиса? И почему вы не доказали, что модель будет работать через десять лет?» Как вы ответите спокойно, без полемики и уклончивости на оба слоя возражения?",
+    "modelReplies": [
+      "Önemli bir noktaya işaret ettiğiniz için teşekkür ederim, Hocam. Öncelikle yanlış bir algıyı düzeltmek isterim: Söz konusu üç aykırı bulgu tezde saklanmamış, aksine beşinci bölümde ayrı bir alt başlık altında yorumlanmıştır. Sorunuzu iki katmanda yanıtlayayım: İlk olarak bu üç kurum olağanüstü geçiş döneminde incelendiği için istisnai eşik koşullarını göstermekte ve tam da bu nedenle modelimizin geçerlilik sınırlarını netleştirmektedir. İkinci sorunuzdaki on yıllık öngörü talebi ise tarihsel-kesitsel çalışmamızın kapsamını aşıyor; ancak ortaya koyduğumuz göstergeler, boylamsal bir sonraki çalışmada ele alınabilir.",
+      "Bu çekinceyi paylaştığınız için sağ olun, Hocam; üç aykırı örneğin sunumda daha geniş yer bulması gerektiği eleştirisini haklı buluyor ve bu eksikliği teslim ediyorum. Bununla birlikte bu verilerin çelişki oluşturduğu yönündeki ön kabulü sorgulamak gerekir: İlgili kurumlar farklı bir düzenleyici çerçeveye tabi olduklarından karşı örnek olarak modelin hangi koşullarda işlediğini ampirik biçimde doğruluyorlar. Uzun vadeli tahmin boyutu ise mevcut araştırma tasarımımızın kapsamı dışındadır; eldeki kanıt zinciri bugünkü savımız için kuramsal açıdan tutarlı ve savunulabilir bir konum sunmaktadır."
+    ],
+    "tipsUz": [
+      "Istehzoli savolga javob berishdan oldin yarim soniya pauza qilib, nafasni tekislang va `şerh düşmek`, `ön kabulü ayırdığımızda`, `tam da bu nedenle` iboralarida ovoz sur’atini biroz sekinlashtiring — bu hay’atda yuksak `bilimsel öz güven` uyg‘otadi.",
+      "Ikki qismli savol kelganda darhol «Sorunuzu iki katmanda yanıtlayayım: İlk olarak..., ikinci olarak...» qolipini ishlating; shunda ham `kaçamak yanıt` shubhasini yo‘qotasiz, ham vaqtni aniq boshqarasiz."
+    ],
+    "tipsRu": [
+      "Перед ответом на ироничный вопрос сделайте полсекундную паузу, выровняйте дыхание и слегка замедлите темп на `şerh düşmek` и `tam da bu nedenle` — это создаёт ощущение зрелой `bilimsel öz güven`.",
+      "При двусоставном вопросе сразу вводите каркас «Sorunuzu iki katmanda yanıtlayayım: İlk olarak..., ikinci olarak...» — так вы исключите подозрение в `kaçamak yanıt` и удержите структуру."
+    ]
+  },
+  "reading": {
+    "title": "Bilimsel Savunmanın Mimarisi: Zorlayıcı İtirazlar Karşısında Duruş, Kanıt Yükü ve Yapıcı Çürütme Sanatı",
+    "titleRu": "Архитектура научной защиты: выдержка, бремя доказывания и искусство конструктивного опровержения перед лицом жёсткой критики",
+    "passageTr": "Akademik dünyanın en çetin sözlü ve yazılı sınavı, kusursuz bir metin kaleme almak ya da parlak bir sunum yapmak değildir; asıl sınav, doktora savunması salonunda, hakemli dergi değerlendirmesinde yahut uluslararası bir uzman panelinde hiç beklenmedik, keskin ve kimi zaman örtük bir alay barındıran itirazlarla yüz yüze kalındığında başlar. Pek çok deneyimli araştırmacı bile bu yüksek gerilimli anlarda iki zıt uçtan birine savrulur. İlk uç, savunmacı bir refleksle polemiğe girmek, kişisel saldırı sınırına yaklaşmak ve en haklı eleştiriyi dahi kategorik biçimde reddetmektir. İkinci uç ise otorite karşısında hızla geri adım atmak, kaçamak yanıtlarla sorunun etrafından dolanmak ya da tezinin temel direklerini savunmasız bırakmaktır. Oysa ileri düzey bir uzman, ne kibre dönüşen bir inat ne de bilimsel öz güvenden yoksun bir boyun eğiş sergiler; zorlayıcı eleştiriye göğüs germeyi bir münazara galibiyeti değil, ortak hakikat arayışının disiplinli bir aşaması olarak kavrar.\n\nEtkili bir savunma stratejisi, öncelikle duygusal öz denetimle başlar. Kışkırtıcı veya iğneleyici bir jüri sorusu yöneltildiğinde sakinliğini korumak, kışkırtmaya kapılmamak ve ilkesel tutum sergilemek, yalnızca nezaket gereği değil, dinleyicinin bilişsel güvenini kazanmanın da ilk koşuludur. Konuşmacı ses tonunu sabit tuttuğunda ve kişisel saldırıdan kaçındığında, salondaki odak noktası niyet tartışmasından çıkarak doğrudan kanıtların niteliğine yönelir. Bu ilk eşiğin hemen ardından, akademide çoğu zaman yanlış anlaşılan bir hamle gelir: kısmi haklılık tanımak ve sınırları kabul etmek. Birçok aday, haklı eleştiriyi kabul etmenin ya da küçük bir eksikliği teslim etmenin savunmayı zayıflatacağından korkar. Hâlbuki tam tersi geçerlidir: Yöntemsel bir kısıtı açık yüreklilikle kabullenip zayıf noktayı onarmaya yönelik somut bir adım öneren araştırmacı, savunulabilir konumunu güçlendirir ve dinleyicide entelektüel dürüstlük kanaati uyandırır. Üstelik bu yapıcı karşılık, gereksiz cepheleri kapatarak adayın tüm dikkatini savın ağırlık merkezine yoğunlaştırmasına olanak tanır.\n\nSavunmanın ikinci büyük katmanı, kavramsal çerçeveleme ve örtük varsayım çözümlemesidir. Zorlayıcı soruların hatırı sayılır bir bölümü, içinde sınanmamış bir ön kabul taşır; söz gelimi «Modeliniz bütün tarihsel dönemleri açıklayamadığına göre neden geçerli sayılsın?» biçimindeki bir itiraz, bilimsel bir modelin ancak evrensel olduğunda değer taşıyacağı varsayımını gizlice dayatır. Böylesi bir durumda doğrudan evet ya da hayır demek, karşı tarafın kurduğu dar kafese hapsolmak demektir. Deneyimli bir konuşmacı, önce yanlış anlaşılmayı gidermek ve kavram karışıklığını önlemek amacıyla bağlamı yeniden kurar, tanımı daraltır ve «Burada önemli bir ayrım yapmak gerekir» yahut «Öncelikle yanlış bir algıyı düzeltmek isterim» gibi yapısal köprülerle varsayımı açığa çıkarır. Ardından gizli varsayımı çürütmek ve itirazdaki mantıksal boşluğu göstermek, gergin bir tartışmayı anında berrak bir kavramsal ayrıma dönüştürür.\n\nÜçüncü katman, kanıt mimarisi ve ispat yükümlülüğü dengesidir. Akademik tartışmada kanıt yükü, kural olarak yeni bir sav veya alternatif açıklama getiren tarafa aittir; araştırmacı, savunmasını temellendirmek için tutarlı bir dayanak zinciri ve denetlenebilir ampirik destek sunmak zorundadır. Ancak bir kez sistematik veri ve karşı örneklerle desteklenen bir model ortaya konulduktan sonra, bu modeli yalnızca soyut bir şüpheyle reddetmek bilimsel açıdan yeterli olmaz; bu aşamada rakip kuramı savunan tarafın da kanıt yetersizliğine işaret etmesi ya da somut karşı kanıt sunması beklenir. Özellikle aykırı bulguyu açıklamak ve karşıt veriyi yorumlamak, bir uzmanın gerçek olgunluğunu ölçen turnusol kâğıdıdır. Aykırı bir gözlemi halının altına süpürmek yerine onun hangi özel sınır koşullarından kaynaklandığını göstermek, çoğu zaman «Tam da bu nedenle» köprüsüyle ilk bakışta tehdit gibi duran veriyi tezin kendi sınır teorisini doğrulayan bir kanıta dönüştürür.\n\nElbette aynı ilkeler sözlü savunma oturumuyla sınırlı değildir; yazılı hakem raporu yanıtlarında, düzeltme raporlarında ve kurumsal incelemelerde de benzer bir mimari işler. Hakemli dergilere gönderilen bir yanıt mektubunda her hakem eleştirisi geçiştirmeden yanıtlanmalı, yapılan değişiklikler sayfa ve paragraf numaralarıyla belgelenmeli, katılınmayan noktalarda ise diplomatik yanıt ve ihtiyatlı yanıt üslubuyla «Bu noktada şerh düşmek isterim» yahut «Aynı veriyi farklı okumak mümkün» çerçevesinde gerekçeli bir duruş korunmalıdır. Benzer biçimde hukuki veya teknik ihtilaflarda tarafların sunduğu uzman görüşü ile mahkemelerin talep ettiği bilirkişi raporu arasında yalnızca kurumsal yetki değil, aynı zamanda tarafsızlık ve denetlenebilir dayanak zinciri bakımından da katı bir standart farkı bulunur; her iki metinde de açık vermemek, iddianın sınırlarını dürüstçe çizmekle mümkündür.\n\nSon olarak, uzman savunmasının en incelikli becerisi kapsamı hatırlatmak ve tutumunu netleştirmektir. Her araştırma, zorunlu olarak belirli bir zaman aralığına, örnekleme ve kuramsal merceğe odaklanır. İtiraz bu sınırların dışına taştığında savunmacı bir telaşa kapılmadan «Bu eleştiri çalışmamızın kapsamını aşıyor; ancak elde edilen bulgular bir sonraki çalışmada ele alınabilir» diyebilmek, hem gereksiz spekülasyonları önler hem de kuramsal açıdan tutarlı bir ufuk açar. Kısacası bir tezi gerçek anlamda savunmak, her soruya kusursuz ve nihai bir cevap bildiğini iddia etmek değildir; aksine, neyi kanıtladığını, neyi kanıtlamadığını ve nerede aksini gösteren bir bulgu olmadığını şeffaflıkla ortaya koyarak duruşunu korumak, böylece eleştiriyi bilginin niteliğini yükselten bir ortaklığa dönüştürmektir.",
+    "question": {
+      "id": "q_tr_c2_19_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 2-xatboshisiga ko‘ra, kichik metodologik cheklovni ochiq tan olish (`eksikliği teslim etmek`, `sınırları kabul etmek`) nima uchun himoyani zaiflashtirmaydi, aksincha mustahkamlaydi?",
+      "textRu": "Согласно 2-му абзацу текста, почему открытое признание методологического ограничения (`eksikliği teslim etmek`, `sınırları kabul etmek`) не ослабляет, а укрепляет защиту?",
+      "options": [
+        "Chunki intellektual halollik tuyg‘usini uyg‘otadi, keraksiz tortishuv jabhalarini yopadi va tadqiqotchiga barcha e’tiborini `savın ağırlık merkezi`ga qaratish imkonini beradi",
+        "Chunki barcha kamchiliklarni tan olgan nomzoddan hay’at a’zolari boshqa hech qanday qo‘shimcha dalil talab qilmaydi",
+        "Chunki bu usul nomzodga qiyin savollarga `kaçamak yanıt` berib tezroq bahsni yakunlash imkonini beradi",
+        "Chunki u dissertatsiyaning markaziy tezisidan butunlay voz kechishni va raqib nazariyani qabul qilishni anglatadi"
+      ],
+      "correctIndex": 0,
+      "explanation": "2-xatboshida ochiq tan olish va tuzatish taklif qilish «savunulabilir konumunu güçlendirir ve dinleyicide entelektüel dürüstlük kanaati uyandırır», shuningdek «gereksiz cepheleri kapatarak adayın tüm dikkatini savın ağırlık merkezine yoğunlaştırmasına olanak tanır» deyilgan.",
+      "explanationRu": "Во 2-м абзаце указано, что честное признание ограничений укрепляет доверие к интеллектуальной честности автора, закрывает ненужные фронты спора и позволяет сосредоточиться на центре тяжести аргумента (`savın ağırlık merkezi`).",
+      "explanations": [
+        "To‘g‘ri! Matndagi uchta asosiy strategik foyda — halollik ishonchi, ortiqcha jabhalarni yopish va asosiy o‘zakka diqqatni jamlash — aniq jamlangan.",
+        "Matnda hay’at boshqa dalil so‘ramaydi degan fikr yo‘q; aksincha 4-xatboshida `dayanak zinciri` va `ampirik destek` majburiyligi ta’kidlanadi.",
+        "Muallif `kaçamak yanıt`ni 1-xatboshida salbiy qutb sifatida keskin rad etadi.",
+        "Konsessiya tezisdan voz kechish emas, balki kichik nuqsonni tan olib asosiy o‘zakda sobit turishdir."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c2_19_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matn muallifi 3-xatboshida yashirin faraz (`ön kabul`) yuklangan e’tirozga to‘g‘ridan-to‘g‘ri «ha» yoki «yo‘q» deb javob qaytarishni nima uchun xavfli hisoblaydi?",
+        "textRu": "Почему автор в 3-м абзаце считает опасным отвечать прямо «да» или «нет» на возражение со скрытой предпосылкой (`ön kabul`)?",
+        "options": [
+          "Chunki bunday javob tadqiqotchini raqib tuzgan tor mantiqiy qafasga qamab qo‘yadi; buning o‘rniga avval `bağlamı yeniden kurmak` va `varsayımı açığa çıkarmak` orqali yashirin farazni rad etish zarur",
+          "Chunki akademik turk tilida «evet» va «hayır» so‘zlarini himoya zalida ishlatish rasman taqiqlangan",
+          "Chunki bunday savollar har doim tadqiqot qamrovidan tashqarida bo‘ladi va ularga umuman javob bermaslik kerak",
+          "Chunki bevosita «ha» yoki «yo‘q» javobi faqat `bilirkişi raporu` yozilayotgandagina qo‘llanadi"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida «Böylesi bir durumda doğrudan evet ya da hayır demek, karşı tarafın kurduğu dar kafese hapsolmak demektir» deyilib, avval `bağlamı yeniden kurmak`, `tanımı daraltmak`, `varsayımı açığa çıkarmak` va `gizli varsayımı çürütmek` tavsiya etiladi.",
+        "explanationRu": "В 3-м абзаце сказано, что прямой ответ «да» или «нет» загоняет выступающего в узкую клетку оппонента; вместо этого нужно восстановить контекст и обнажить скрытую предпосылку.",
+        "explanations": [
+          "To‘g‘ri! Yashirin farazli savolning mantiqiy tuzog‘i va undan chiqish mexanizmi aniq ko‘rsatilgan.",
+          "Matnda bunday rasmiy taqiq haqida hech narsa deyilmagan.",
+          "Bunday savollarga javob berilmaydi emas, balki ularning yashirin farazi tahlil qilinib raddiya beriladi.",
+          "`bilirkişi raporu` 5-xatboshida alohida kontekstda tilga olingan."
+        ]
+      },
+      {
+        "id": "q_tr_c2_19_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 4 va 5-xatboshilariga ko‘ra, `kanıt yükü` taqsimoti hamda `uzman görüşü` bilan `bilirkişi raporu` o‘rtasidagi farq qanday izohlangan?",
+        "textRu": "Как в 4-м и 5-м абзацах объясняются распределение `kanıt yükü` и различие между `uzman görüşü` и `bilirkişi raporu`?",
+        "options": [
+          "Dastlabki `kanıt yükü` yangi model taklif qiluvchi tomonda bo‘ladi, ammo u empirik dalillar keltirgach raqib ham mavhum shubha o‘rniga `karşı kanıt` ko‘rsatishi shart; `uzman görüşü` bilan sud tayinlaydigan `bilirkişi raporu` esa institutsional vakolat, betaraflik va tekshiriladigan `dayanak zinciri` mezonlari bilan farqlanadi",
+          "`Kanıt yükü` har doim faqat hay’at a’zolari zimmasida bo‘ladi; `uzman görüşü` va `bilirkişi raporu` esa mutlaqo bir xil ma’noli sinonimlardir",
+          "Anomal natija (`aykırı bulgu`) uchraganda uni darhol hisobotdan o‘chirish kerak; `yanıt mektubu`da esa hech qanday sahifa havolasi berilmaydi",
+          "`Bilirkişi raporu` faqat doktorlik dissertatsiyalari uchun yoziladi, `hakem raporu` esa faqat sud jarayonlarida qo‘llanadi"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshi `kanıt yükü`ning ikki bosqichli muvozanatini (yangi da’vo → ampirik dalil → raqibdan `karşı kanıt` talabi), 5-xatboshi esa taraflar taqdim etadigan `uzman görüşü` bilan sudlar talab qiladigan `bilirkişi raporu` o‘rtasidagi vakolat va betaraflik farqini aniq ochib beradi.",
+        "explanationRu": "В 4-м абзаце раскрыт баланс бремени доказывания, а в 5-м — различие между `uzman görüşü` (представляемым сторонами) и `bilirkişi raporu` (запрашиваемым судом) по полномочиям и стандартам беспристрастности.",
+        "explanations": [
+          "To‘g‘ri! Har ikkala xatboshidagi nazariy va institutsional farqlar aniq aks ettirilgan.",
+          "Yangi model keltirgan tomon dastlabki `kanıt yükü`ni o‘zi ko‘taradi, shuningdek `uzman görüşü` va `bilirkişi raporu` bir xil emas.",
+          "4-xatboshida `aykırı bulgu`ni yashirish qoralanadi, 5-xatboshida esa `yanıt mektubu`da sahifa va xatboshi raqamlarini ko‘rsatish shartligi aytiladi.",
+          "`bilirkişi raporu` sudlarga, `hakem raporu` esa ilmiy jurnallarga tegishli — bu variant ikkalasini almashtirib qo‘ygan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c2_19_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "Ekspert himoyasining C2 tamoyilini ifodalovchi ushbu turkcha akademik jumlani to‘g‘ri sintaktik tartibda yig‘ing («Kutilmagan e’tirozga duch kelganda provokatsiyaga uchmasdan savoldagi yashirin farazni ochib tashlay oladigan tadqiqotchi dalillar zanjiri bilan himoyasini mustahkamlaydi»):",
+      "textRu": "Соберите академическое предложение уровня C2 о принципе экспертной защиты в верном синтаксическом порядке:",
+      "orderedTokens": [
+        "Beklenmedik bir itirazla karşılaştığında",
+        "kışkırtmaya kapılmadan sorudaki gizli varsayımı",
+        "açığa çıkarabilen araştırmacı,",
+        "sağlam bir dayanak zinciriyle",
+        "savunmasını temellendirerek güçlendirir"
+      ],
+      "acceptedAnswers": [
+        "Beklenmedik bir itirazla karşılaştığında kışkırtmaya kapılmadan sorudaki gizli varsayımı açığa çıkarabilen araştırmacı, sağlam bir dayanak zinciriyle savunmasını temellendirerek güçlendirir.",
+        "Beklenmedik bir itirazla karşılaştığında kışkırtmaya kapılmadan sorudaki gizli varsayımı açığa çıkarabilen araştırmacı, sağlam bir dayanak zinciriyle savunmasını temellendirerek güçlendirir"
+      ],
+      "explanation": "Avval payt ergash gapi (`Beklenmedik bir itirazla karşılaştığında`), so‘ng sifatdoshli yoyiq ega guruhi (`kışkırtmaya kapılmadan sorudaki gizli varsayımı` + `açığa çıkarabilen araştırmacı,`), vosita to‘ldiruvchisi (`sağlam bir dayanak zinciriyle`) va nihoyat ravishdoshli kesim (`savunmasını temellendirerek güçlendirir`) keladi.",
+      "explanationRu": "Порядок: придаточное времени → распространённое причастное подлежащее → дополнение средства (`sağlam bir dayanak zinciriyle`) → деепричастие и сказуемое (`savunmasını temellendirerek güçlendirir`).",
+      "wrongFeedback": "Tartib: 1) «Beklenmedik bir itirazla karşılaştığında» → 2) «kışkırtmaya kapılmadan sorudaki gizli varsayımı» → 3) «açığa çıkarabilen araştırmacı,» → 4) «sağlam bir dayanak zinciriyle» → 5) «savunmasını temellendirerek güçlendirir».",
+      "wrongFeedbackRu": "Порядок: 1) «Beklenmedik bir itirazla karşılaştığında» → 2) «kışkırtmaya kapılmadan sorudaki gizli varsayımı» → 3) «açığa çıkarabilen araştırmacı,» → 4) «sağlam bir dayanak zinciriyle» → 5) «savunmasını temellendirerek güçlendirir»."
+    },
+    "freePrompt": {
+      "id": "q_tr_c2_19_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 250,
+      "text": "Nufuzli turk ilmiy jurnali taqrizchisining (`hakem raporu`) uchta keskin tanqidiga javoban nashr darajasida kamida 250 so‘zlik rasmiy `yanıt mektubu` (rebuttal letter) yozing: 1) taqrizchining metodologik kamchilik haqidagi o‘rinli tanqidini qabul qiling (`kısmi haklılık tanımak`, `eksikliği teslim etmek`, `zayıf noktayı onarmak`); 2) anomal natija modelingizni buzadi degan yashirin farazni dalillar bilan rad eting (`ön kabulü sorgulamak`, `aykırı bulguyu açıklamak`, `ampirik destek sunmak`, `tam da bu nedenle`); 3) tadqiqot doirasidan tashqaridagi qo‘shimcha talabni diplomatik chegaralang (`bu noktada şerh düşmek isterim`, `bu eleştiri çalışmamızın kapsamını aşıyor`, `bir sonraki çalışmada ele alınabilir`).",
+      "textRu": "Напишите официальное ответное письмо рецензенту (`yanıt mektubu`) объёмом не менее 250 слов на три острых замечания из `hakem raporu`: 1) примите обоснованную методическую критику (`kısmi haklılık tanımak`, `eksikliği teslim etmek`, `zayıf noktayı onarmak`); 2) аргументированно опровергните скрытую предпосылку о том, что аномальный результат рушит модель (`ön kabulü sorgulamak`, `aykırı bulguyu açıklamak`, `ampirik destek sunmak`, `tam da bu nedenle`); 3) дипломатично ограничьте требование, выходящее за рамки работы (`bu noktada şerh düşmek isterim`, `kapsamı hatırlatmak`, `bir sonraki çalışmada ele alınabilir`).",
+      "contextSnippet": "Tuzilma: [Sayın Editör ve Değerli Hakem,] → [1. Yöntemsel Eleştiriye Yapıcı Karşılık] → [2. Aykırı Bulgu ve Gizli Varsayıma Ampirik Yanıt] → [3. Kapsam Sınırı ve Şerh] → [Saygılarımla].",
+      "sampleResponse": "Sayın Editör ve Değerli Hakem,\n\nMakalemize ayırdığınız titiz emek ve savunmamızı güçlendiren yapıcı değerlendirmeleriniz için içtenlikle teşekkür ederiz. Hakem raporunda iletilen üç temel itirazı hiçbir noktayı geçiştirmeden ve ilkesel bir açıklıkla aşağıda madde madde ve katmanlı biçimde yanıtlıyoruz; yapılan tüm güncellemeler ekteki düzeltme raporunda sayfa numaralarıyla belgelenmiştir.\n\n1. Örneklem kodlamasındaki kavramsal ayrım eleştirisi: Bu itiraz yerindedir ve ilgili çekinceyi tümüyle paylaşıyoruz. Yöntem bölümünde iki farklı kurumsal belge türünün özet grafikte tek kategoride sunulmasının kavram karışıklığına yol açabileceği yönündeki haklı eleştiriyi kabul ediyor, bu eksikliği açıkça teslim ediyoruz. Zayıf noktayı onarmak amacıyla dördüncü tablo ve ikinci grafik iki ayrı katmana bölünmüş, ayrıca tanım daraltılarak her belge grubunun hukuki işlevi dipnot yerine doğrudan ana metinde netleştirilmiştir.\n\n2. Aykırı bulgunun kuramsal tutarlılığı zedelediği iddiası: Öncelikle yanlış bir algıyı düzeltmek isteriz. Zira bu itirazın gerisinde tek bir istisnai gözlemin bütün kuramsal modeli geçersiz kılacağı yönünde bir ön kabul yer almaktadır. Sorunuzu iki katmanda yanıtlayalım: İlk olarak incelenen yüz on dört arşiv kaydı içinde istisnai davranış sergileyen üç vaka, olağan dönemleri değil, ağır kuraklık kaynaklı olağanüstü müdahale yıllarını temsil etmektedir. İkinci olarak takip eden yıllarda yönetimin yeniden yerel kurullara devredilmesi, tam da bu nedenle modelimizin olağan ve istisnai eşik ayrımına güçlü bir ampirik destek sunmaktadır; eldeki derlemde aksini gösteren bir bulgu yoktur ve dayanak zincirimiz kuramsal açıdan tutarlı, savunulabilir bir konum sağlamaktadır.\n\n3. Çağdaş belediye yönetmeliklerine yönelik doğrudan uygulama testi önerisi: Bu noktada şerh düşmek isteriz. Tarihsel kurumsal iktisat çerçevesinde tasarlanan bir çalışmadan güncel kamu hukuku simülasyonu beklemek, çalışmamızın kapsamını aşmaktadır ve dönemsel bağlamı zedeleyebilecek bir anakronizm riski taşır. Buna karşılık sonuç bölümündeki analitik ilkeler, kamu yönetimi uzmanlarıyla yürütülecek bir sonraki çalışmada ele alınabilir. Değerli katkılarınız için yeniden teşekkür eder, saygılarımızı sunarız.",
+      "rubricCriteria": [
+        {
+          "id": "c2_19_w_c1",
+          "labelUz": "Kamida 250 ta tabiiy akademik turkcha so‘z va rasmiy `yanıt mektubu` (rebuttal letter) janr tuzilmasi to‘liq saqlangan",
+          "labelRu": "Минимум 250 естественных академических турецких слов и строгое соблюдение жанровой структуры `yanıt mektubu`"
+        },
+        {
+          "id": "c2_19_w_c2",
+          "labelUz": "1-bandda o‘rinli tanqid qabul qilinib (`eksikliği teslim etmek`, `zayıf noktayı onarmak`), aniq tuzatish qadami ko‘rsatilgan",
+          "labelRu": "В 1-м пункте обоснованная критика признана (`eksikliği teslim etmek`) и указана конкретная правка"
+        },
+        {
+          "id": "c2_19_w_c3",
+          "labelUz": "2-bandda yashirin faraz (`ön kabul`) ochilib, `aykırı bulgu` dalillar (`ampirik destek`, `dayanak zinciri`) bilan izohlangan",
+          "labelRu": "Во 2-м пункте вскрыта скрытая предпосылка (`ön kabul`), а аномальный результат объяснён эмпирически"
+        },
+        {
+          "id": "c2_19_w_c4",
+          "labelUz": "3-bandda `şerh düşmek` va `kapsamı hatırlatmak` diplomatik tarzda qo‘llangan; matnda na `polemiğe girmek`, na `kaçamak yanıt` bor",
+          "labelRu": "В 3-м пункте дипломатично очерчены границы исследования (`şerh düşmek`, `kapsam`) без полемики и уклончивости"
+        }
+      ],
+      "explanation": "Namunaviy `yanıt mektubu` (275+ so‘z) uchta har xil turdagi taqrizchi e’tirozini — asosli metodologik kamchilikni, yashirin farazga qurilgan anomal natija da’vosini va qamrovdan tashqaridagi talabni — yuksak `diplomatik yanıt`, `ihtiyatlı yanıt` va `dayanak zinciri` bilan bandma-band hal qiladi.",
+      "explanationRu": "Образцовое письмо `yanıt mektubu` (более 275 слов) по пунктам разбирает три типа возражений рецензента — обоснованный недочёт, скрытую предпосылку вокруг аномального результата и выход за рамки исследования — в безупречном академическом регистре C2."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c2_19_trap",
+      "skillDomain": "speaking",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek tadqiqotchi himoya paytida uchta jiddiy interferensiya xatosiga yo‘l qo‘ydi: `hakem` o‘rniga `hâkim` (sudya), `şerh düşmek` o‘rniga `şerh etmek`, `eksikliği teslim etmek` o‘rniga `teslim olmak` hamda tajovuzkor «yanlış anladınız» qolipini ishlatdi. Eng to‘g‘ri va diplomatik C2 tuzatishni tanlang:",
+      "textRu": "Исследователь на защите допустил три серьёзные ошибки интерференции: спутал `hakem` и `hâkim`, `şerh düşmek` и `şerh etmek`, `teslim etmek` и `teslim olmak`, а также использовал резкое «yanlış anladınız». Выберите безупречное исправление уровня C2:",
+      "sentenceWithError": "Sayın Hâkimler, siz tezimi yanlış anladınız; ben eksikliğe teslim olmuyorum ama bu konuda uzun şerh etmek istiyorum.",
+      "options": [
+        "Değerli Hakemler, öncelikle yanlış bir algıyı düzeltmek isterim; haklı gördüğüm noktada eksikliği teslim ediyorum; ancak bu hususta şerh düşmek isterim.",
+        "Sayın Hâkimler, yanlış anlaşılmayı gidermek için tamamen teslim oluyorum ve hakem raporuna şerh ediyorum.",
+        "Değerli Hakemler, siz yine beni yanlış anladınız; bu saçma itiraza kaçamak yanıt verip polemiğe girmek istiyorum.",
+        "Sayın Bilirkişiler, bu itirazın kapsamını teslim oluyorum ve hiç şerh düşmeden geri adım atıyorum."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda taqrizchiga `Değerli Hakemler`, shaxssiz tuzatishga `öncelikle yanlış bir algıyı düzeltmek isterim`, kamchilikni halol e’tirof etishga `eksikliği teslim ediyorum` va maxsus e’tirozli qayd kiritishga `bu hususta şerh düşmek isterim` mukammal qo‘llangan.",
+      "explanationRu": "В 1-м варианте верно исправлены все ошибки: `Hakemler` вместо `Hâkimler`, безличное `yanlış bir algıyı düzeltmek`, `eksikliği teslim ediyorum` (признаю недочёт, а не сдаюсь) и `şerh düşmek isterim`.",
+      "explanations": [
+        "To‘g‘ri! Barcha leksik yalancı eş değer xatolari va pragmatik dag‘allik mukammal bartaraf etilgan.",
+        "`Hâkimler` (sudyalar!), `teslim oluyorum` (taslim bo‘lyapman!) va `şerh ediyorum` hali ham xato.",
+        "`siz yine beni yanlış anladınız`, `saçma itiraz`, `kaçamak yanıt`, `polemiğe girmek` akademik madaniyatga mutlaqo zid.",
+        "`Bilirkişiler` sud eksperti degani, `kapsamını teslim oluyorum` esa grammatik va ma’noviy jihatdan xato."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c2_19_001",
+      "lemma": "eleştiriyi yanıtlamak",
+      "pos": "fiil",
+      "uz": "tanqidga javob qaytarmoq",
+      "ru": "отвечать на критику",
+      "exampleTr": "Jüri üyelerinin yönelttiği yöntemsel eleştiriyi soğukkanlı biçimde yanıtlamak için her sorunun altında yatan temel kaygıyı hızla tespit etmek gerekir.",
+      "exampleUz": "Hay’at a’zolari bildirgan metodologik tanqidga vazmin javob berish uchun har bir savol ortida yotgan asosiy xavotirni tezda aniqlash zarur.",
+      "exampleRu": "Чтобы хладнокровно ответить на методологическую критику членов комиссии, нужно быстро распознать главную суть каждого вопроса.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_002",
+      "lemma": "itirazı çürütmek",
+      "pos": "fiil",
+      "uz": "e’tirozni dalillar bilan rad etmoq (puchga chiqarmoq)",
+      "ru": "опровергнуть возражение",
+      "exampleTr": "Aday, kontrol deneylerinin ek tablolarını göstererek örneklem seçiminin yanlı olduğu yönündeki itirazı ikna edici biçimde çürüttü.",
+      "exampleUz": "Nomzod nazorat tajribalarining qo‘shimcha jadvallarini ko‘rsatib, tanlama og‘ishiga oid e’tirozni ishonarli tarzda rad etdi.",
+      "exampleRu": "Представив дополнительные таблицы контрольных опытов, соискатель убедительно опроверг возражение о смещённости выборки.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_003",
+      "lemma": "itiraza açıklık getirmek",
+      "pos": "fiil",
+      "uz": "e’tirozli masalaga aniqlik kiritmoq",
+      "ru": "внести ясность в ответ на возражение",
+      "exampleTr": "Konuşmacı, kullanılan veri dönüştürme formülünü tahtada adım adım göstererek teknik itiraza tam bir açıklık getirdi.",
+      "exampleUz": "Ma’ruzachi qo‘llanilgan ma’lumot o‘zgartirish formulasini doskada qadamma-qadam ko‘rsatib, texnik e’tirozga to‘liq aniqlik kiritdi.",
+      "exampleRu": "Пошагово разобрав на доске формулу преобразования данных, докладчик внёс полную ясность в ответ на техническое возражение.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_004",
+      "lemma": "savunmayı güçlendirmek",
+      "pos": "fiil",
+      "uz": "himoya pozitsiyasini mustahkamlamoq",
+      "ru": "усилить линию защиты",
+      "exampleTr": "Uluslararası karşılaştırmalı güncel çalışmalardan somut veriler eklemek, doktora tezi savunmasını belirgin ölçüde güçlendirdi.",
+      "exampleUz": "Xalqaro qiyosiy yangi tadqiqotlardan aniq dalillar keltirish doktorlik dissertatsiyasi himoyasini sezilarli darajada mustahkamladi.",
+      "exampleRu": "Привлечение конкретных данных из новейших международных сравнительных работ заметно усилило защиту докторской диссертации.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_005",
+      "lemma": "savunmayı temellendirmek",
+      "pos": "fiil",
+      "uz": "himoyani ilmiy asosga qo‘ymoq",
+      "ru": "обосновать защиту",
+      "exampleTr": "Kişisel kanaatlere başvurmak yerine birincil arşiv belgeleriyle savunmayı temellendirmek, eleştirel jüri karşısında en etkili yaklaşımdır.",
+      "exampleUz": "Shaxsiy mulohazalarga tayanish o‘rniga birlamchi arxiv hujjatlari bilan himoyani asoslash tanqidiy hay’at oldida eng samarali yondashuvdir.",
+      "exampleRu": "Обоснование защиты первоисточниками из архивов, а не личными мнениями — наиболее действенный подход перед критически настроенным жюри.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_006",
+      "lemma": "tezini savunmak",
+      "pos": "fiil",
+      "uz": "o‘z dissertatsiyasi yoki tezisini himoya qilmoq",
+      "ru": "защищать свой тезис (диссертацию)",
+      "exampleTr": "Araştırmacı, iki saat süren yoğun soru-cevap oturumu boyunca kavramsal tutarlılıktan ödün vermeden tezini başarıyla savundu.",
+      "exampleUz": "Tadqiqotchi ikki soat davom etgan keskin savol-javob majlisi mobaynida konseptual izchillikdan chekinmay o‘z tezisini muvaffaqiyatli himoya qildi.",
+      "exampleRu": "На протяжении двухчасовой напряжённой сессии вопросов исследователь успешно защитил свой тезис, не поступившись концептуальной стройностью.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_007",
+      "lemma": "duruşunu korumak",
+      "pos": "fiil",
+      "uz": "o‘z ilmiy pozitsiyasini saqlab qolmoq",
+      "ru": "сохранять свою позицию (выдержку)",
+      "exampleTr": "Peş peşe gelen zorlayıcı itirazlar altında paniklemeden sakin duruşunu korumak, uzmanın konuya olan derin hâkimiyetini kanıtlar.",
+      "exampleUz": "Ketma-ket yog‘ilgan qiyin e’tirozlar ostida sarosimaga tushmay vazmin pozitsiyasini saqlab qolish ekspertning mavzuni chuqur bilishini tasdiqlaydi.",
+      "exampleRu": "Способность сохранять спокойную позицию под градом сложных возражений без паники свидетельствует о глубоком владении предметом.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_008",
+      "lemma": "tutumunu netleştirmek",
+      "pos": "fiil",
+      "uz": "o‘z yondashuv va pozitsiyasini aniq belgilab olmoq",
+      "ru": "чётко обозначить свою позицию",
+      "exampleTr": "İki rakip kuram arasında nerede durduğu sorulunca aday, özgün kavramsal sınırlar çizerek kuramsal tutumunu netleştirdi.",
+      "exampleUz": "Ikki raqib nazariya o‘rtasida qayerda turishi so‘ralganda nomzod aniq konseptual chegaralar chizib o‘z nazariy pozitsiyasini oydinlashtirdi.",
+      "exampleRu": "На вопрос о своём месте между двумя конкурирующими теориями кандидат очертил ясные концептуальные границы и чётко обозначил свою позицию.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_009",
+      "lemma": "geri adım atmamak",
+      "pos": "deyim",
+      "uz": "orqaga chekinmaslik (asosli ilmiy fikrida sobit turmoq)",
+      "ru": "не отступать, твёрдо стоять на своём",
+      "exampleTr": "Verilerle güçlü biçimde desteklenen ana bulgusundan geri adım atmayan araştırmacı, buna karşın tali yorumlarda esneklik gösterdi.",
+      "exampleUz": "Dalillar bilan mustahkam tasdiqlangan asosiy xulosasidan chekinmagan tadqiqotchi ikkilamchi talqinlarda esa moslashuvchanlik ko‘rsatdi.",
+      "exampleRu": "Не отступая от главного вывода, прочно подкреплённого данными, исследователь вместе с тем проявил гибкость во второстепенных трактовках.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_010",
+      "lemma": "kısmi haklılık tanımak",
+      "pos": "fiil",
+      "uz": "qisman haqligini tan olmoq (oqilona konsessiya strategiyasi)",
+      "ru": "признать частичную правоту (оппонента)",
+      "exampleTr": "Eleştirmene kısmi haklılık tanıyıp ardından kendi modelinin neden yine de daha açıklayıcı olduğunu göstermek, en olgun savunma tekniğidir.",
+      "exampleUz": "Tanqidchining qisman haqligini tan olib, so‘ngra o‘z modeli baribir nima uchun ko‘proq izoh kuchiga egaligini ko‘rsatish eng yetuk himoya usulidir.",
+      "exampleRu": "Признать частичную правоту оппонента, а затем показать, почему собственная модель всё же обладает большей объяснительной силой — самая зрелая тактика защиты.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_011",
+      "lemma": "haklı eleştiriyi kabul etmek",
+      "pos": "fiil",
+      "uz": "asosli tanqidni qabul qilmoq",
+      "ru": "принять справедливую критику",
+      "exampleTr": "Baskı altında diretmek yerine haklı eleştiriyi açıkça kabul etmek, konuşmacının bilimsel dürüstlüğüne duyulan saygıyı artırır.",
+      "exampleUz": "Bosim ostida o‘jarlik qilish o‘rniga asosli tanqidni ochiq qabul qilish ma’ruzachining ilmiy halolligiga bo‘lgan hurmatni oshiradi.",
+      "exampleRu": "Открытое принятие справедливой критики вместо упрямства под давлением повышает уважение к научной честности докладчика.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_012",
+      "lemma": "sınırları kabul etmek",
+      "pos": "fiil",
+      "uz": "tadqiqot chegaralarini tan olmoq",
+      "ru": "признать границы (пределы) исследования",
+      "exampleTr": "Çalışmanın coğrafi ve zamansal sınırlarını baştan kabul etmek, kapsam dışı alanlara yönelik haksız genelleme eleştirilerini etkisizleştirir.",
+      "exampleUz": "Tadqiqotning geografik va zamonaviy chegaralarini boshidan tan olish qamrovdan tashqari sohalarga oid noo‘rin umumlashtirish tanqidlarini zararsizlantiradi.",
+      "exampleRu": "Признание географических и временных границ работы с самого начала нейтрализует упрёки в неоправданном обобщении на смежные области.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_013",
+      "lemma": "eksikliği teslim etmek",
+      "pos": "fiil",
+      "uz": "kamchilikni ochiq e’tirof etmoq",
+      "ru": "честно признать упущение (недостаток)",
+      "exampleTr": "Veri setinde kırsal kesimin yeterince temsil edilmediğine dair eksikliği teslim eden yazar, bunu izleyen makalenin odak noktası olarak konumlandırdı.",
+      "exampleUz": "Ma’lumotlar to‘plamida qishloq aholisi yetarlicha qamrab olinmagani kamchiligini tan olgan muallif buni keyingi maqolaning asosiy yo‘nalishi etib belgiladi.",
+      "exampleRu": "Честно признав недостаточную представленность сельских районов в выборке, автор обозначил это как фокус следующей публикации.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_014",
+      "lemma": "yanlış anlaşılmayı gidermek",
+      "pos": "fiil",
+      "uz": "tushunmovchilikni bartaraf etmoq",
+      "ru": "устранить недоразумение",
+      "exampleTr": "Savunmaya başlamadan önce terimin kullanımına ilişkin olası bir yanlış anlaşılmayı gidermek, sonraki soruların daha verimli akmasını sağladı.",
+      "exampleUz": "Himoyani boshlashdan avval atama qo‘llanishiga oid ehtimoliy tushunmovchilikni bartaraf etish keyingi savollarning yanada samarali o‘tishini ta’minladi.",
+      "exampleRu": "Устранение возможного недоразумения вокруг употребления термина в самом начале защиты сделало дальнейшие вопросы гораздо более плодотворными.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_015",
+      "lemma": "kavram karışıklığını önlemek",
+      "pos": "fiil",
+      "uz": "tushunchalar chalkashligining oldini olmoq",
+      "ru": "предотвратить подмену (смешение) понятий",
+      "exampleTr": "Uzman, etkililik ile verimlilik arasındaki ayrımı açıkça çizerek tartışmada doğabilecek kavram karışıklığını zamanında önledi.",
+      "exampleUz": "Ekspert natijadorlik va samaradorlik o‘rtasidagi farqni aniq chizib berib, bahsda yuzaga kelishi mumkin bo‘lgan tushunchalar chalkashligini o‘z vaqtida oldini oldi.",
+      "exampleRu": "Чётко разграничив результативность и эффективность, эксперт своевременно предотвратил смешение понятий в дискуссии.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_016",
+      "lemma": "tanımı daraltmak",
+      "pos": "fiil",
+      "uz": "ta’rif doirasini aniqlashtirib toraytirmoq",
+      "ru": "сузить определение",
+      "exampleTr": "Kapsam eleştirisi geldiğinde konuşmacı, çalışmada yalnızca kurumsal düzeydeki uygulamaları kastettiğini belirterek tanımı daralttı.",
+      "exampleUz": "Qamrov bo‘yicha tanqid tushganda ma’ruzachi tadqiqotda faqat institutsional darajadagi amaliyotlarni nazarda tutganini aytib ta’rifni toraytirdi.",
+      "exampleRu": "После замечания о слишком широком охвате докладчик сузил определение, уточнив, что речь идёт исключительно об институциональных практиках.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_017",
+      "lemma": "kapsamı hatırlatmak",
+      "pos": "fiil",
+      "uz": "tadqiqot qamrovini eslatib o‘tmoq",
+      "ru": "напомнить о рамках (охвате) исследования",
+      "exampleTr": "Soru projenin hedeflemediği bir ülkeye kayınca araştırmacı, nazik bir ifadeyle çalışmanın tarihsel kapsamını hatırlattı.",
+      "exampleUz": "Savol loyiha qamramagan boshqa mamlakatga og‘ib ketganda tadqiqotchi odob bilan ishning tarixiy doirasini eslatib o‘tdi.",
+      "exampleRu": "Когда вопрос перешёл на страну, не входившую в проект, исследователь вежливо напомнил о хронологических и географических рамках работы.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_018",
+      "lemma": "bağlamı yeniden kurmak",
+      "pos": "fiil",
+      "uz": "kontekstni qayta tiklamoq (iqtibos yoki faktni asl muhitiga qaytarmoq)",
+      "ru": "восстановить контекст",
+      "exampleTr": "Metinden cımbızlanan tek bir cümle üzerinden yöneltilen itiraza karşı yazar, bölümün bütününü özetleyerek bağlamı yeniden kurdu.",
+      "exampleUz": "Matndan yulib olingan yakka gap asosida bildirilgan e’tirozga qarshi muallif bobning yaxlit mazmunini eslatib kontekstni qayta tikladi.",
+      "exampleRu": "В ответ на возражение по вырванной из текста фразе автор кратко изложил логику всей главы и восстановил контекст.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_019",
+      "lemma": "ön kabulü sorgulamak",
+      "pos": "fiil",
+      "uz": "savol negizidagi yashirin farazni shubha ostiga olmoq",
+      "ru": "поставить под сомнение исходную предпосылку",
+      "exampleTr": "Yönlendirici bir soruyla karşılaşan konuşmacı, doğrudan evet ya da hayır demek yerine sorunun dayandığı gizli ön kabulü sorguladı.",
+      "exampleUz": "Yo‘naltiruvchi savolga duch kelgan ma’ruzachi darhol «ha» yoki «yo‘q» deyish o‘rniga savol asosidagi yashirin farazni savol ostiga oldi.",
+      "exampleRu": "Столкнувшись с наводящим вопросом, докладчик вместо прямого «да» или «нет» поставил под сомнение скрытую предпосылку самого вопроса.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_020",
+      "lemma": "varsayımı açığa çıkarmak",
+      "pos": "fiil",
+      "uz": "yashirin farazni ochib tashlamoq",
+      "ru": "выявить (обнажить) скрытое допущение",
+      "exampleTr": "Eleştirel bir savunmada karşı argümanın dile getirilmemiş varsayımını açığa çıkarmak, tartışmanın ağırlık merkezini hızla değiştirir.",
+      "exampleUz": "Tanqidiy himoyada qarshi argumentning aytilmagan farazini ochib berish bahsning og‘irlik markazini tezda o‘zgartiradi.",
+      "exampleRu": "В критической защите выявление невысказанного допущения оппонента быстро смещает центр тяжести полемики.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_021",
+      "lemma": "gizli varsayımı çürütmek",
+      "pos": "fiil",
+      "uz": "yashirin farazni rad etmoq",
+      "ru": "опровергнуть скрытое допущение",
+      "exampleTr": "Sadece yüzeydeki itiraza değil, onun yaslandığı gizli varsayımı çürütmeye odaklanan yanıt, jüride büyük takdir topladı.",
+      "exampleUz": "Faqat yuzadagi e’tirozga emas, balki uning negizidagi yashirin farazni rad etishga qaratilgan javob hay’atning katta e’tirofiga sazovor bo‘ldi.",
+      "exampleRu": "Ответ, нацеленный не на поверхностный упрёк, а на опровержение скрытого допущения, вызвал высокое одобрение комиссии.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_022",
+      "lemma": "mantıksal boşluğu göstermek",
+      "pos": "fiil",
+      "uz": "mantiqiy uzilish (bo‘shliq)ni ko‘rsatib bermoq",
+      "ru": "указать на логический пробел",
+      "exampleTr": "İki öncül arasındaki mantıksal boşluğu sakin bir dille göstermek, sesini yükseltmeden itirazı etkisiz kılmanın en etkili yoludur.",
+      "exampleUz": "Ikki shart o‘rtasidagi mantiqiy bo‘shliqni vazmin tilda ko‘rsatib berish ovoz ko‘tarmasdan e’tirozni kuchsizlantirishning eng samarali usulidir.",
+      "exampleRu": "Спокойное указание на логический пробел между двумя посылками — лучший способ нейтрализовать возражение без повышения тона.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_023",
+      "lemma": "kanıt yetersizliğine işaret etmek",
+      "pos": "fiil",
+      "uz": "dalil yetishmasligiga ishora qilmoq",
+      "ru": "указать на недостаточность доказательств",
+      "exampleTr": "Uzman, rakip önerinin ilginç olduğunu teslim etmekle birlikte henüz ampirik kanıt yetersizliğine işaret ederek kendi yaklaşımını korudu.",
+      "exampleUz": "Ekspert raqib taklif qiziq ekanini tan olgan holda hali empirik dalillar yetishmasligiga ishora qilib o‘z yondashuvini himoya qildi.",
+      "exampleRu": "Признав интересность альтернативной гипотезы, эксперт указал на недостаточность её эмпирических доказательств и отстоял свой подход.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_024",
+      "lemma": "ampirik destek sunmak",
+      "pos": "fiil",
+      "uz": "empirik dalil va tayanch keltirmoq",
+      "ru": "представить эмпирическое подтверждение",
+      "exampleTr": "Kuramsal savunmanın havada kalmaması için konuşmacı, üç farklı ilden toplanan saha verileriyle somut ampirik destek sundu.",
+      "exampleUz": "Nazariy himoya havoda qolmasligi uchun ma’ruzachi uchta turli viloyatdan yig‘ilgan dala ma’lumotlari bilan aniq empirik dalil keltirdi.",
+      "exampleRu": "Чтобы теоретическая защита не осталась голословной, докладчик привёл конкретное эмпирическое подтверждение по данным из трёх регионов.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_025",
+      "lemma": "karşı örnek vermek",
+      "pos": "fiil",
+      "uz": "aks misol (kontrmisol) keltirmoq",
+      "ru": "привести контрпример",
+      "exampleTr": "Evrensel bir kural gibi sunulan itirazı tek hamlede sarsmanın en kestirme yolu, o iddianın geçersiz kaldığı somut bir karşı örnek vermektir.",
+      "exampleUz": "Umumiy qonun kabi aytilgan e’tirozni bir urinishda zaiflashtirishning eng qisqa yo‘li o‘sha da’vo ishlamaydigan aniq aks misol keltirishdir.",
+      "exampleRu": "Самый короткий способ поколебать возражение, поданное как универсальное правило, — привести конкретный контрпример, где оно не работает.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_026",
+      "lemma": "karşıt veriyi yorumlamak",
+      "pos": "fiil",
+      "uz": "qarama-qarshi ma’lumotni ilmiy sharhlamoq",
+      "ru": "интерпретировать противоречащие данные",
+      "exampleTr": "Hipotezle örtüşmeyen bir alt gruptaki karşıt veriyi gizlemek yerine kuramsal olarak yorumlamak, çalışmanın inandırıcılığını katbekat artırır.",
+      "exampleUz": "Gipotezaga mos kelmagan kichik guruhdagi qarama-qarshi ma’lumotni yashirish o‘rniga uni nazariy sharhlash tadqiqot ishonarliligini bir necha barobar oshiradi.",
+      "exampleRu": "Теоретическая интерпретация противоречащих данных в подгруппе вместо их замалчивания многократно усиливает убедительность исследования.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_027",
+      "lemma": "aykırı bulguyu açıklamak",
+      "pos": "fiil",
+      "uz": "anomal (kutilmagan) natijani izohlab bermoq",
+      "ru": "объяснить аномальный (нетипичный) результат",
+      "exampleTr": "Aday, son çeyrekte beliren aykırı bulguyu yerel mevzuat değişikliğinin gecikmeli etkisiyle bağlantılı biçimde tutarlı olarak açıkladı.",
+      "exampleUz": "Nomzod oxirgi chorakda paydo bo‘lgan kutilmagan natijani mahalliy qonunchilik o‘zgarishining kechikkan ta’siri bilan bog‘lab izchil izohlab berdi.",
+      "exampleRu": "Соискатель стройно объяснил аномальный результат последнего квартала отложенным эффектом изменений в местном законодательстве.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_028",
+      "lemma": "alternatif açıklama getirmek",
+      "pos": "fiil",
+      "uz": "muqobil tushuntirish taqdim etmoq",
+      "ru": "предложить альтернативное объяснение",
+      "exampleTr": "Gözlemlenen korelasyona hakemin önerdiği dışsal etken açısından alternatif açıklama getirildi; ancak ek kontrol testleri bu etkeni eledi.",
+      "exampleUz": "Kuzatilgan korrelyatsiyaga taqrizchi taklif qilgan tashqi omil nuqtayi nazaridan muqobil izoh keltirildi, ammo qo‘shimcha nazorat testlari bu omilni istisno qildi.",
+      "exampleRu": "Наблюдаемой корреляции было предложено альтернативное объяснение через внешний фактор рецензента, однако дополнительные тесты исключили его.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_029",
+      "lemma": "rakip kuramı değerlendirmek",
+      "pos": "fiil",
+      "uz": "raqib nazariyani xolis baholamoq",
+      "ru": "оценить конкурирующую теорию",
+      "exampleTr": "Savunma sırasında rakip kuramı karalamadan güçlü ve eksik yanlarıyla adil biçimde değerlendirmek, konuşmacının bilimsel olgunluğunu yansıtır.",
+      "exampleUz": "Himoya chog‘ida raqib nazariyani kamsitmasdan kuchli va ojiz jihatlari bilan xolis baholash ma’ruzachining ilmiy yetukligini namoyon etadi.",
+      "exampleRu": "Справедливая оценка сильных и слабых сторон конкурирующей теории без очернения отражает научную зрелость докладчика.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_030",
+      "lemma": "sakinliğini korumak",
+      "pos": "fiil",
+      "uz": "xotirjamlik va vazminlikni saqlamoq",
+      "ru": "сохранять спокойствие",
+      "exampleTr": "Beklenmedik ve sert bir soru karşısında birkaç saniye nefes alıp sakinliğini korumak, zihnin tutarlı bir argüman kurmasını sağlar.",
+      "exampleUz": "Kutilmagan va keskin savol qarshisida bir necha soniya nafas rostlab xotirjamlikni saqlash ongning izchil dalil tuzishiga yordam beradi.",
+      "exampleRu": "Способность перевести дух и сохранить спокойствие перед неожиданным резким вопросом позволяет уму выстроить стройный аргумент.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_031",
+      "lemma": "kışkırtmaya kapılmamak",
+      "pos": "fiil",
+      "uz": "provokatsiyaga uchmaslik (hissiyotga berilmaslik)",
+      "ru": "не поддаваться на провокацию",
+      "exampleTr": "İğneleyici bir üslupla yöneltilen eleştiriye karşın kışkırtmaya kapılmamak, konuşmacıya tartışmanın ahlaki ve entelektüel üstünlüğünü kazandırır.",
+      "exampleUz": "Pichingli ohangda aytilgan tanqidga qaramay provokatsiyaga uchmaslik ma’ruzachiga munozarada axloqiy va intellektual ustunlik beradi.",
+      "exampleRu": "Умение не поддаться на провокацию вопреки язвительному тону критики обеспечивает докладчику моральное и интеллектуальное преимущество.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_032",
+      "lemma": "polemiğe girmemek",
+      "pos": "fiil",
+      "uz": "befoyda tortishuvga (polemikaga) kirishmaslik",
+      "ru": "не ввязываться в бесплодную полемику",
+      "exampleTr": "Bilimsel verilerden kopan ideolojik bir çıkış karşısında polemiğe girmemek ve soruyu yeniden yöntem eksenine çekmek en sağlıklı stratejidir.",
+      "exampleUz": "Ilmiy dalillardan uzoqlashgan mafkuraviy chiqish qarshisida tortishuvga kirishmasdan savolni yana metodologiya o‘qiga qaytarish eng to‘g‘ri strategiyadir.",
+      "exampleRu": "Не ввязываться в полемику при идеологическом выпаде, далёком от фактов, и вернуть разговор к методологии — самая здравая стратегия.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_033",
+      "lemma": "kişisel saldırıdan kaçınmak",
+      "pos": "fiil",
+      "uz": "shaxsiyatga tegishdan (ad hominem hujumdan) tiyilmoq",
+      "ru": "избегать перехода на личности",
+      "exampleTr": "Argümanı hedef alıp kişisel saldırıdan kaçınmak, en hararetli uzman tartışmalarında bile bilimsel meşruiyetin değişmez ölçütüdür.",
+      "exampleUz": "Argumentni nishonga olib shaxsiyatga tegishdan tiyilish eng qizg‘in ekspert bahslarida ham ilmiy legitimlikning o‘zgarmas mezonidir.",
+      "exampleRu": "Критика самого аргумента и отказ от перехода на личности — неизменный критерий научной состоятельности даже в самых жарких спорах.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_034",
+      "lemma": "ilkesel tutum sergilemek",
+      "pos": "fiil",
+      "uz": "prinsipial pozitsiya namoyish etmoq",
+      "ru": "проявлять принципиальную позицию",
+      "exampleTr": "Veri gizliliği konusunda kendisine yöneltilen tüm baskılara karşın ilkesel tutum sergileyen ekip, etik standartlardan taviz vermedi.",
+      "exampleUz": "Ma’lumotlar maxfiyligi borasida qilingan barcha bosimlarga qaramay prinsipial pozitsiya ko‘rsatgan jamoa axloqiy standartlardan chekinmadi.",
+      "exampleRu": "Проявив принципиальную позицию вопреки давлению в вопросе конфиденциальности данных, команда не поступилась этическими стандартами.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_035",
+      "lemma": "hakem eleştirisi",
+      "pos": "tamlama",
+      "uz": "taqrizchi tanqidi",
+      "ru": "критическое замечание рецензента",
+      "exampleTr": "Dergiden gelen her hakem eleştirisi, madde madde ayrıştırılarak hangi satırda nasıl bir düzeltme yapıldığıyla birlikte yanıtlanmıştır.",
+      "exampleUz": "Jurnaldan kelgan har bir taqrizchi tanqidi bandma-band ajratilib, qaysi satrda qanday tuzatish kiritilgani bilan birga javob qaytarilgan.",
+      "exampleRu": "На каждое критическое замечание рецензента из журнала дан постатейный ответ с указанием конкретных правок по строкам.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_036",
+      "lemma": "hakem raporu",
+      "pos": "tamlama",
+      "uz": "taqriz xulosasi (hisoboti)",
+      "ru": "рецензия (отзыв рецензента)",
+      "exampleTr": "İki bağımsız uzmandan gelen ayrıntılı hakem raporu, makalenin yöntemsel bölümünde kapsamlı bir revizyon yapılmasını öngörmektedir.",
+      "exampleUz": "Ikki mustaqil ekspertdan kelgan batafsil taqriz xulosasi maqolaning metodologiya bo‘limida keng qamrovli qayta ishlashni talab qilmoqda.",
+      "exampleRu": "Подробные рецензии двух независимых экспертов предписывают основательную доработку методологического раздела статьи.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_037",
+      "lemma": "düzeltme raporu",
+      "pos": "tamlama",
+      "uz": "tuzatishlar hisoboti (reviziya jarayonida bajarilgan o‘zgarishlar ro‘yxati)",
+      "ru": "отчёт о внесённых правках",
+      "exampleTr": "Yazar ekibi, güncellenmiş makale metniyle birlikte tüm eleştirilere verilen karşılıkları çizelge hâlinde sunan bir düzeltme raporu iletti.",
+      "exampleUz": "Mualliflar jamoasi yangilangan maqola matni bilan birga barcha tanqidlarga berilgan javoblarni jadval shaklida aks ettiruvchi tuzatishlar hisobotini yubordi.",
+      "exampleRu": "Вместе с обновлённой рукописью авторы направили отчёт о правках в табличном виде со всеми ответами на замечания.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_038",
+      "lemma": "yanıt mektubu",
+      "pos": "tamlama",
+      "uz": "javob xati (taqrizchilarga yo‘llanadigan asoslantirilgan rebuttal maktubi)",
+      "ru": "ответное письмо рецензентам (rebuttal letter)",
+      "exampleTr": "Saygılı ve kanıta dayalı bir yanıt mektubu, hakemin katılmadığınız önerilerini bile ikna edici biçimde reddetmenize olanak tanır.",
+      "exampleUz": "Hurmatli va dalillarga tayangan javob xati taqrizchining siz qo‘shilmaydigan takliflarini ham ishonarli tarzda rad etishga imkon beradi.",
+      "exampleRu": "Уважительное и аргументированное ответное письмо позволяет убедительно отклонить даже те предложения рецензента, с которыми вы не согласны.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_039",
+      "lemma": "savunma jürisi",
+      "pos": "tamlama",
+      "uz": "himoya hay’ati (dissertatsiya himoyasini baholovchi ilmiy kengash)",
+      "ru": "диссертационный совет (комиссия по защите)",
+      "exampleTr": "Beş profesörden oluşan savunma jürisi, adayın kuramsal derinliğini ve ani itirazlar karşısındaki akıcılığını oy birliğiyle takdir etti.",
+      "exampleUz": "Besh nafar professordan iborat himoya hay’ati nomzodning nazariy chuqurligi va kutilmagan e’tirozlar oldidagi ravonligini bir ovozdan yuqori baholadi.",
+      "exampleRu": "Комиссия по защите из пяти профессоров единогласно отметила теоретическую глубину соискателя и его уверенность при ответах на неожиданные возражения.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_040",
+      "lemma": "jüri sorusu",
+      "pos": "tamlama",
+      "uz": "hay’at a’zosi savoli",
+      "ru": "вопрос члена комиссии (жюри)",
+      "exampleTr": "Dış jüri üyesinden gelen beklenmedik jüri sorusu, çalışmanın temel bulgularının farklı hukuk sistemlerine uyarlanabilirliğini sınadı.",
+      "exampleUz": "Tashqi hay’at a’zosidan tushgan kutilmagan savol tadqiqotning asosiy xulosalari boshqa huquqiy tizimlarga moslashtirilishi mumkinligini sinadi.",
+      "exampleRu": "Неожиданный вопрос внешнего члена комиссии проверил применимость главных выводов исследования к иным правовым системам.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_041",
+      "lemma": "savunma oturumu",
+      "pos": "tamlama",
+      "uz": "himoya majlisi",
+      "ru": "заседание по защите",
+      "exampleTr": "Akademik topluluğa açık yürütülen savunma oturumu, tezin kuramsal katkısının geniş bir uzman çevresince tartışılmasına vesile oldu.",
+      "exampleUz": "Ilmiy jamoatchilik uchun ochiq o‘tkazilgan himoya majlisi dissertatsiyaning nazariy hissasini keng mutaxassislar davrasida muhokama qilishga xizmat qildi.",
+      "exampleRu": "Открытое для научного сообщества заседание по защите позволило обсудить теоретический вклад диссертации в широком кругу специалистов.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_042",
+      "lemma": "doktora savunması",
+      "pos": "tamlama",
+      "uz": "doktorlik dissertatsiyasi himoyasi",
+      "ru": "защита докторской диссертации",
+      "exampleTr": "Başarılı bir doktora savunması, yalnızca yazılı metni özetlemek değil, araştırmacının alanın en zorlu sorularını bağımsızca yanıtlayabildiğini göstermektir.",
+      "exampleUz": "Muvaffaqiyatli doktorlik himoyasi faqat yozma matnni so‘zlab berish emas, balki tadqiqotchi sohaning eng murakkab savollariga mustaqil javob bera olishini isbotlashdir.",
+      "exampleRu": "Успешная защита докторской диссертации — это не пересказ текста, а доказательство способности самостоятельно отвечать на сложнейшие вопросы области.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_043",
+      "lemma": "uzman görüşü",
+      "pos": "tamlama",
+      "uz": "ekspert xulosasi (mutaxassis fikri)",
+      "ru": "экспертное заключение (мнение специалиста)",
+      "exampleTr": "Tartışmalı teknik verilerin yorumlanması aşamasında bağımsız bir kuruluştan alınan uzman görüşü, savunma hattını ciddi biçimde güçlendirdi.",
+      "exampleUz": "Bahsli texnik ma’lumotlarni sharhlash bosqichida mustaqil muassasadan olingan ekspert xulosasi himoya chizig‘ini jiddiy mustahkamladi.",
+      "exampleRu": "Экспертное заключение независимой организации по интерпретации спорных технических данных серьёзно укрепило линию защиты.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_044",
+      "lemma": "bilirkişi raporu",
+      "pos": "tamlama",
+      "uz": "sud-texnik yoki rasmiy ekspertiza hisoboti",
+      "ru": "заключение судебного эксперта",
+      "exampleTr": "Duruşmada sunulan bilirkişi raporu, karmaşık mali kayıtların uluslararası muhasebe standartlarına aykırılık taşımadığını ortaya koydu.",
+      "exampleUz": "Sud majlisida taqdim etilgan ekspertiza hisoboti murakkab moliyaviy yozuvlar xalqaro buxgalteriya standartlariga zid emasligini ko‘rsatdi.",
+      "exampleRu": "Представленное в суде заключение эксперта подтвердило отсутствие нарушений международных стандартов в сложной финансовой отчётности.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_045",
+      "lemma": "kanıt yükü",
+      "pos": "tamlama",
+      "uz": "isbotlash burchi (da’voni dalillash mas’uliyati kimga tushishi)",
+      "ru": "бремя доказывания",
+      "exampleTr": "Yerleşik bilimsel uzlaşıya aykırı yeni bir iddia ileri sürüldüğünde kanıt yükü doğal olarak bu olağan dışı tezi savunan araştırmacıya düşer.",
+      "exampleUz": "Qaror topgan ilmiy konsensusga zid yangi da’vo ilgari surilganda isbotlash burchi tabiiyki ushbu noodatiy tezisni himoya qilayotgan tadqiqotchi zimmasiga tushadi.",
+      "exampleRu": "При выдвижении нового утверждения вопреки научному консенсусу бремя доказывания естественно ложится на исследователя, защищающего этот тезис.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_046",
+      "lemma": "ispat yükümlülüğü",
+      "pos": "tamlama",
+      "uz": "isbotlash majburiyati",
+      "ru": "обязанность доказывания",
+      "exampleTr": "Savunma sırasında karşı tarafın iddiasını çürütmeye çalışırken ispat yükümlülüğünü haksız biçimde kendi üzerinize almamaya özen göstermelisiniz.",
+      "exampleUz": "Himoya chog‘ida qarshi tomonning da’vosini rad etishga urinayotganda isbotlash majburiyatini asossiz ravishda o‘z zimmangizga olib qo‘ymaslikka e’tibor bering.",
+      "exampleRu": "Опровергая тезис оппонента во время защиты, важно не принимать на себя необоснованно обязанность доказывания чужих посылок.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_047",
+      "lemma": "savın ağırlık merkezi",
+      "pos": "tamlama",
+      "uz": "tezisning asosiy og‘irlik markazi (tayanch yadrosi)",
+      "ru": "центр тяжести аргумента (тезиса)",
+      "exampleTr": "Küçük ayrıntılar üzerindeki ikincil itirazlar savın ağırlık merkezini sarsmadığı sürece ana sonucun geçerliliği korunur.",
+      "exampleUz": "Kichik tafsilotlarga oid ikkilamchi e’tirozlar tezisning asosiy og‘irlik markazini silkitmaguncha bosh xulosaning kuchi saqlanib qoladi.",
+      "exampleRu": "Пока второстепенные замечания по мелочам не затрагивают центр тяжести аргумента, основной вывод сохраняет свою силу.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_048",
+      "lemma": "dayanak zinciri",
+      "pos": "tamlama",
+      "uz": "dalillar zanjiri",
+      "ru": "цепочка обоснований (аргументов)",
+      "exampleTr": "Birincil kaynaktan istatistiksel teste ve kuramsal çıkarıma uzanan dayanak zinciri ne kadar sıkıysa itirazlara direnç o denli yükselir.",
+      "exampleUz": "Birlamchi manbadan statistik sinovga va nazariy xulosaga cho‘zilgan dalillar zanjiri qanchalik zich bo‘lsa, e’tirozlarga bardoshlilik shunchalik oshadi.",
+      "exampleRu": "Чем плотнее выстроена цепочка обоснований от первоисточника к статистике и выводу, тем выше устойчивость позиции к возражениям.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_049",
+      "lemma": "çürütme stratejisi",
+      "pos": "tamlama",
+      "uz": "raddiya strategiyasi (qarshi tezisni tizimli inkor etish rejasi)",
+      "ru": "стратегия опровержения",
+      "exampleTr": "Etkili bir çürütme stratejisi, önce rakip iddiayı en güçlü biçimiyle özetler ardından hangi somut kanıtla çöktüğünü adım adım gösterir.",
+      "exampleUz": "Samarali raddiya strategiyasi avval raqib da’vosini eng kuchli ko‘rinishida ifodalaydi, so‘ngra qaysi aniq dalil bilan qulashini bosqichma-bosqich ko‘rsatadi.",
+      "exampleRu": "Действенная стратегия опровержения сначала излагает аргумент оппонента в его сильнейшем виде, а затем шаг за шагом показывает, какими фактами он разрушается.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_050",
+      "lemma": "ikna stratejisi",
+      "pos": "tamlama",
+      "uz": "ishontirish strategiyasi",
+      "ru": "стратегия убеждения",
+      "exampleTr": "Akademik panellerde tek tip retorik yerine izleyici profiline göre veriyi, örneği ve kuramsal çerçeveyi harmanlayan bir ikna stratejisi işe yarar.",
+      "exampleUz": "Akademik panellarda bir xil ritorika o‘rniga auditoriya tarkibiga qarab dalil, misol va nazariy doirani uyg‘unlashtiruvchi ishontirish strategiyasi samara beradi.",
+      "exampleRu": "На научных панелях вместо шаблонной риторики работает стратегия убеждения, сочетающая данные, примеры и теорию под профиль аудитории.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_051",
+      "lemma": "savunma stratejisi",
+      "pos": "tamlama",
+      "uz": "himoya strategiyasi",
+      "ru": "стратегия защиты",
+      "exampleTr": "Zorlu bir uzman değerlendirmesine girmeden önce olası en sert beş itiraza karşı kanıt temelli bir savunma stratejisi hazırlamak gerekir.",
+      "exampleUz": "Murakkab ekspert baholashiga kirishdan avval ehtimoliy eng keskin beshta e’tirozga qarshi dalillarga tayangan himoya strategiyasini tayyorlash zarur.",
+      "exampleRu": "Перед сложной экспертной оценкой необходимо подготовить основанную на фактах стратегию защиты против пяти самых жёстких возможных возражений.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_052",
+      "lemma": "yapıcı karşılık",
+      "pos": "tamlama",
+      "uz": "konstruktiv (bunyodkor) javob",
+      "ru": "конструктивный ответ",
+      "exampleTr": "Sert eleştiriye dahi ortak araştırma ufkunu genişleten yapıcı bir karşılık vermek, oturumun havasını rekabetten iş birliğine çevirir.",
+      "exampleUz": "Hatto keskin tanqidga ham umumiy tadqiqot ufqini kengaytiruvchi konstruktiv javob qaytarish majlis muhitini raqobatdan hamkorlikka o‘giradi.",
+      "exampleRu": "Конструктивный ответ даже на жёсткую критику, расширяющий общий исследовательский горизонт, переводит атмосферу из соперничества в сотрудничество.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_053",
+      "lemma": "diplomatik yanıt",
+      "pos": "tamlama",
+      "uz": "diplomatik (vazmin va odobli) javob",
+      "ru": "дипломатичный ответ",
+      "exampleTr": "Henüz yayımlanmamış hassas kurumsal veriler sorulduğunda uzman, gizlilik ilkelerine atıf yapan ölçülü ve diplomatik bir yanıt verdi.",
+      "exampleUz": "Hali e’lon qilinmagan nozik tashkiliy ma’lumotlar haqida so‘ralganda ekspert maxfiylik tamoyillariga ishora qiluvchi vazmin va diplomatik javob berdi.",
+      "exampleRu": "На вопрос о неопубликованных конфиденциальных данных эксперт дал сдержанный дипломатичный ответ со ссылкой на обязательства о неразглашении.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_054",
+      "lemma": "ihtiyatlı yanıt",
+      "pos": "tamlama",
+      "uz": "ehtiyotkor javob (ortiqcha qat’iylikdan tiyilgan ilmiy javob)",
+      "ru": "осторожный (взвешенный) ответ",
+      "exampleTr": "Ön bulgular henüz kesinleşmediği için konuşmacı, politik sonuçlar hakkındaki spekülatif soruya verilerin sınırını koruyan ihtiyatlı bir yanıt verdi.",
+      "exampleUz": "Dastlabki natijalar hali yakuniy tasdiqlanmagani bois ma’ruzachi siyosiy oqibatlar haqidagi taxminiy savolga ma’lumotlar chegarasini saqlagan ehtiyotkor javob berdi.",
+      "exampleRu": "Поскольку предварительные данные ещё не окончательны, на спекулятивный вопрос о политических следствиях докладчик дал осторожный ответ в пределах фактов.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_055",
+      "lemma": "kaçamak yanıt",
+      "pos": "tamlama",
+      "uz": "qochirim (chalg‘ituvchi, to‘g‘ridan-to‘g‘ri javob bermaydigan) javob",
+      "ru": "уклончивый ответ",
+      "exampleTr": "Uzman bir jüri önünde sorunun özünü dolanan kaçamak yanıtlar vermek, bilmediğini dürüstçe söylemekten çok daha fazla güven kaybettirir.",
+      "exampleUz": "Mutaxassis hay’at oldida savol mohiyatini aylanib o‘tuvchi qochirim javoblar berish bilmasligini halol tan olishdan ko‘ra ko‘proq ishonchni yo‘qotadi.",
+      "exampleRu": "Уклончивые ответы, обходящие суть вопроса перед экспертной комиссией, подрывают доверие куда сильнее, чем честное признание пробела.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_056",
+      "lemma": "doğrudan yanıtlamak",
+      "pos": "fiil",
+      "uz": "to‘g‘ridan-to‘g‘ri javob bermoq",
+      "ru": "ответить напрямую",
+      "exampleTr": "Sözü gereksiz girişlerle uzatmadan eleştirinin tam kalbini doğrudan yanıtlamak, hem zamanı verimli kullanır hem de öz güven yansıtır.",
+      "exampleUz": "So‘zni keraksiz kirishlar bilan cho‘zmasdan tanqidning aynan markaziga to‘g‘ridan-to‘g‘ri javob berish ham vaqtni tejaydi, ham ishonch uyg‘otadi.",
+      "exampleRu": "Прямой ответ в самую суть критики без затянутых вступлений экономит время и демонстрирует уверенность исследователя.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_057",
+      "lemma": "geçiştirmeden yanıtlamak",
+      "pos": "fiil",
+      "uz": "olib qochmasdan (jiddiy va batafsil) javob bermoq",
+      "ru": "ответить без увиливания (по существу)",
+      "exampleTr": "Konuşmacı, yöntemdeki en hassas noktayı hedef alan soruyu geçiştirmeden yanıtlayarak tüm salonun saygısını kazandı.",
+      "exampleUz": "Ma’ruzachi metodologiyadagi eng nozik nuqtani nishonga olgan savolga olib qochmasdan batafsil javob berib butun zal hurmatini qozondi.",
+      "exampleRu": "Ответив по существу и без увиливания на вопрос о самом уязвимом месте метода, докладчик завоевал уважение всего зала.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_058",
+      "lemma": "karşı kanıt sunmak",
+      "pos": "fiil",
+      "uz": "qarshi dalil taqdim etmoq",
+      "ru": "предъявить контраргумент (контрдоказательство)",
+      "exampleTr": "Yöntemin yalnızca küçük örneklemlerde çalıştığı öne sürülünce araştırmacı, bin beş yüz katılımcılı yeni veri setinden karşı kanıt sundu.",
+      "exampleUz": "Metod faqat kichik tanlamalarda ishlaydi deb da’vo qilinganda tadqiqotchi bir ming besh yuz ishtirokchili yangi ma’lumotlar bazasidan qarshi dalil keltirdi.",
+      "exampleRu": "В ответ на утверждение, что метод работает лишь на малых выборках, исследователь предъявил контрдоказательство на массиве из полутора тысяч участников.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_059",
+      "lemma": "bu itiraz yerindedir",
+      "pos": "ifade",
+      "uz": "bu e’tiroz o‘rinli (raqibning asosli mulohazasini madaniyatli tan olish qolipi)",
+      "ru": "это возражение вполне уместно (обоснованно)",
+      "exampleTr": "Veri döneminin kısalığına ilişkin bu itiraz yerindedir; ancak çalışmamız ilk aşama eğilimlerini haritalamayı amaçlamaktadır.",
+      "exampleUz": "Ma’lumotlar davrining qisqaligiga oid bu e’tiroz o‘rinli, biroq tadqiqotimiz dastlabki bosqich tendensiyalarini xaritalashni maqsad qilgan.",
+      "exampleRu": "Это возражение о краткости периода наблюдений вполне обоснованно, однако наше исследование ставит целью картирование ранних тенденций.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_060",
+      "lemma": "bu noktada şerh düşmek isterim",
+      "pos": "ifade",
+      "uz": "shu o‘rinda muhim izoh-shart qo‘shmoqchiman",
+      "ru": "в этом пункте я хотел бы сделать оговорку",
+      "exampleTr": "Genel çerçeveye katılıyorum; ancak kurumsal özerklik tanımı konusunda bu noktada şerh düşmek isterim.",
+      "exampleUz": "Umumiy tizimga qo‘shilaman, biroq institutsional muxtoriyat ta’rifi borasida shu o‘rinda muhim izoh-shart kiritmoqchiman.",
+      "exampleRu": "Я согласен с общей рамкой, но в вопросе определения институциональной автономии хотел бы сделать оговорку.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_061",
+      "lemma": "burada önemli bir ayrım yapmak gerekir",
+      "pos": "ifade",
+      "uz": "bu yerda muhim bir chegarani ajratib ko‘rsatish zarur",
+      "ru": "здесь необходимо провести важное разграничение",
+      "exampleTr": "Hukuki geçerlilik ile toplumsal meşruiyet çoğu kez iç içe geçiyor; oysa burada önemli bir ayrım yapmak gerekir.",
+      "exampleUz": "Huquqiy kuchga egalik va ijtimoiy legitimlik ko‘pincha qorishib ketadi, holbuki bu yerda muhim bir farqni ajratib ko‘rsatish zarur.",
+      "exampleRu": "Юридическая действительность и социальная легитимность нередко смешиваются, однако здесь необходимо провести важное разграничение.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_062",
+      "lemma": "bu eleştiri çalışmamızın kapsamını aşıyor",
+      "pos": "ifade",
+      "uz": "bu tanqid tadqiqotimiz qamrovidan tashqariga chiqadi",
+      "ru": "эта критика выходит за рамки нашего исследования",
+      "exampleTr": "Karşılaştırmalı küresel hukuk boyutunu açmanız değerli fakat bu eleştiri çalışmamızın kapsamını aşıyor ve ayrı bir araştırma gerektiriyor.",
+      "exampleUz": "Qiyosiy global huquq jihatini ko‘targaningiz qimmatli, biroq bu tanqid tadqiqotimiz qamrovidan tashqariga chiqadi va alohida tadqiqotni talab qiladi.",
+      "exampleRu": "Поднятый вами аспект сравнительного мирового права ценен, но эта критика выходит за рамки нашего исследования и требует отдельной работы.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_063",
+      "lemma": "tam da bu nedenle",
+      "pos": "ifade",
+      "uz": "aynan shu sababdan (e’tirozni o‘z tezisi foydasiga buruvchi mantiqiy ko‘prik)",
+      "ru": "именно по этой причине",
+      "exampleTr": "Yerel kurumların veri yapıları birbirinden çok farklıdır, tam da bu nedenle standart anket yerine çoklu durum çalışmasını seçtik.",
+      "exampleUz": "Mahalliy muassasalarning ma’lumot tizimlari bir-biridan keskin farq qiladi, aynan shu sababdan standart so‘rovnoma o‘rniga ko‘p holatli tadqiqotni tanladik.",
+      "exampleRu": "Структуры данных в местных учреждениях сильно различаются — именно по этой причине мы выбрали множественное кейс-стади вместо стандартного опроса.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_064",
+      "lemma": "bu çekinceyi paylaşıyorum",
+      "pos": "ifade",
+      "uz": "ushbu xavotir-cheklovni men ham qo‘llab-quvvatlayman (hamfikr ekanini bildirish)",
+      "ru": "я разделяю эту оговорку (опасение)",
+      "exampleTr": "Modelin kırsal örnekleme genellenmesi konusundaki hassasiyeti önemsiyorum ve açıkçası bu çekinceyi paylaşıyorum.",
+      "exampleUz": "Modelni qishloq tanlamasiga umumlashtirish borasidagi noziklikni muhim deb bilaman va ochig‘i ushbu xavotirni men ham bo‘lishaman.",
+      "exampleRu": "Я придаю большое значение деликатности обобщения модели на сельскую выборку и, честно говоря, разделяю эту оговорку.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_065",
+      "lemma": "öncelikle yanlış bir algıyı düzeltmek isterim",
+      "pos": "ifade",
+      "uz": "avvalo bir noto‘g‘ri tasavvurni tuzatib o‘tmoqchiman",
+      "ru": "прежде всего я хотел бы исправить неверное представление",
+      "exampleTr": "Öncelikle yanlış bir algıyı düzeltmek isterim: Metodolojimizde kontrol grubunu hiçbir aşamada dışlamadık.",
+      "exampleUz": "Avvalo bir noto‘g‘ri tasavvurni tuzatib o‘tmoqchiman: metodologiyamizda nazorat guruhini hech bir bosqichda chiqarib tashlamadik.",
+      "exampleRu": "Прежде всего я хотел бы исправить неверное представление: в нашей методологии мы ни на одном этапе не исключали контрольную группу.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_066",
+      "lemma": "sorunuzu iki katmanda yanıtlayayım",
+      "pos": "ifade",
+      "uz": "savolingizga ikki qatlamda (ikki jihatdan) javob beray",
+      "ru": "позвольте ответить на ваш вопрос в двух плоскостях",
+      "exampleTr": "Hem kuramsal hem de uygulama boyutunu içeren bu kapsamlı sorunuzu iki katmanda yanıtlayayım.",
+      "exampleUz": "Ham nazariy, ham amaliy jihatni qamrab olgan bu keng qamrovli savolingizga ikki qatlamda javob beray.",
+      "exampleRu": "Позвольте ответить на ваш содержательный вопрос, затрагивающий и теорию, и практику, в двух плоскостях.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_067",
+      "lemma": "aksini gösteren bir bulgu yok",
+      "pos": "ifade",
+      "uz": "aksini ko‘rsatuvchi biror dalil (natija) mavjud emas",
+      "ru": "данных, свидетельствующих об обратном, не обнаружено",
+      "exampleTr": "Duyarlılık testleri üç ayrı alt grupta yinelendi ve temel hipotezimizin aksini gösteren bir bulgu yok.",
+      "exampleUz": "Sezgirlik testlari uchta alohida kichik guruhda takrorlandi va asosiy gipotezamizning aksini ko‘rsatuvchi biror natija yo‘q.",
+      "exampleRu": "Тесты чувствительности были повторены в трёх подгруппах, и данных, свидетельствующих об обратном к нашей гипотезе, не обнаружено.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_068",
+      "lemma": "bir sonraki çalışmada ele alınabilir",
+      "pos": "ifade",
+      "uz": "keyingi tadqiqotda ko‘rib chiqilishi mumkin (kelajak istiqboliga oqilona yo‘naltirish)",
+      "ru": "может быть рассмотрено в следующем исследовании",
+      "exampleTr": "Beş yıllık uzun dönemli takip öneriniz son derece ufuk açıcı ve yeni fonlanan bir sonraki çalışmada ele alınabilir.",
+      "exampleUz": "Besh yillik uzoq muddatli kuzatuv taklifingiz nihoyatda foydali bo‘lib, yangi moliyalashtiriladigan keyingi tadqiqotda ko‘rib chiqilishi mumkin.",
+      "exampleRu": "Ваше предложение о пятилетнем лонгитюдном наблюдении крайне перспективно и может быть рассмотрено в следующем исследовании.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_069",
+      "lemma": "aynı veriyi farklı okumak mümkün",
+      "pos": "ifade",
+      "uz": "ayni ma’lumotni boshqacha talqin qilish mumkin",
+      "ru": "одни и те же данные допускают разное прочтение",
+      "exampleTr": "Kuramsal merceğe göre aynı veriyi farklı okumak mümkün; ancak sunduğumuz model en az varsayımla en yüksek açıklayıcılığı sağlıyor.",
+      "exampleUz": "Nazariy nuqtayi nazarga qarab ayni ma’lumotni turlicha o‘qish mumkin, ammo biz taqdim etgan model eng kam faraz bilan eng yuqori izoh kuchini beradi.",
+      "exampleRu": "В зависимости от теоретической оптики одни и те же данные допускают разное прочтение, но наша модель даёт наибольшую объяснительную силу при минимуме допущений.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_070",
+      "lemma": "kuramsal açıdan tutarlı",
+      "pos": "sıfat",
+      "uz": "nazariy jihatdan izchil",
+      "ru": "теоретически последовательный (непротиворечивый)",
+      "exampleTr": "Eleştiriye yanıt olarak güncellenen kavramsal şema, artık tüm alt değişkenleri kapsayan ve kuramsal açıdan tutarlı bir bütünlük sunmaktadır.",
+      "exampleUz": "Tanqidga javoban yangilangan konseptual sxema endi barcha quyi o‘zgaruvchilarni qamrab oluvchi va nazariy jihatdan izchil yaxlitlikni taqdim etmoqda.",
+      "exampleRu": "Обновлённая в ответ на критику концептуальная схема теперь образует теоретически последовательное единство, охватывающее все подпеременные.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_071",
+      "lemma": "savunulabilir konum",
+      "pos": "tamlama",
+      "uz": "himoya qilib bo‘ladigan (asosli va mustahkam) pozitsiya",
+      "ru": "защитимая (обоснованная) позиция",
+      "exampleTr": "Aşırı uç iddialardan kaçınıp kanıt sınırlarına sadık kalmak, uzman jürisi karşısında her zaman savunulabilir bir konum üretir.",
+      "exampleUz": "Keskin chetki da’volardan tiyilib dalillar chegarasiga sodiq qolish ekspert hay’ati oldida hamisha himoya qilinadigan pozitsiyani ta’minlaydi.",
+      "exampleRu": "Отказ от крайних утверждений и верность границам фактов всегда формируют защитимую позицию перед экспертной комиссией.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_072",
+      "lemma": "zayıf noktayı onarmak",
+      "pos": "fiil",
+      "uz": "zaif nuqtani mustahkamlamoq (tuzatmoq)",
+      "ru": "укрепить (устранить) слабое место",
+      "exampleTr": "Deneme savunması sırasında saptanan zayıf noktayı ek istatistiksel doğrulamayla onarmak, adayın asıl sınavda tam başarı almasını sağladı.",
+      "exampleUz": "Sinov himoyasi paytida aniqlangan zaif nuqtani qo‘shimcha statistik tekshiruv bilan mustahkamlash nomzodning asosiy himoyada to‘liq muvaffaqiyat qozonishini ta’minladi.",
+      "exampleRu": "Устранение выявленного на предзащите слабого места дополнительной статистической проверкой обеспечило соискателю полный успех на защите.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_073",
+      "lemma": "açık vermemek",
+      "pos": "deyim",
+      "uz": "zaif joy qoldirmaslik, xatoga yo‘l qo‘ymaslik",
+      "ru": "не оставлять уязвимых мест (брешей)",
+      "exampleTr": "Hukuki argümantasyonda tüm emsal kararları önceden taramak, karşı tarafın çapraz sorularında açık vermemenin temel koşuludur.",
+      "exampleUz": "Huquqiy dalillashda barcha pretsedent qarorlarni oldindan o‘rganib chiqish qarshi tomonning o‘tkir savollarida zaif joy qoldirmaslikning asosiy shartidir.",
+      "exampleRu": "Предварительное изучение всех прецедентов в юридической аргументации — главное условие того, чтобы не оставлять уязвимых мест на перекрёстном опросе.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_074",
+      "lemma": "eleştiriye göğüs germek",
+      "pos": "deyim",
+      "uz": "tanqidga mardonavor bardosh bermoq",
+      "ru": "мужественно выдержать натиск критики",
+      "exampleTr": "Yenilikçi bir tez ortaya koyan her bilim insanı, yerleşik paradigmayı savunan çevrelerin sert eleştirilerine göğüs germeye hazır olmalıdır.",
+      "exampleUz": "Yangicha tezis ilgari surgan har bir olim qaror topgan paradigmani himoya qiluvchi doiralarning keskin tanqidlariga bardosh berishga tayyor bo‘lishi kerak.",
+      "exampleRu": "Каждый учёный, выдвигающий новаторский тезис, должен быть готов стойко выдержать жёсткую критику сторонников устоявшейся парадигмы.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_19_075",
+      "lemma": "bilimsel öz güven",
+      "pos": "tamlama",
+      "uz": "ilmiy ishonch (kibrga o‘tmagan, chuqur bilimga tayangan dadillik)",
+      "ru": "научная уверенность в себе",
+      "exampleTr": "Kibre kapılmadan veri ve yönteme yaslanan bilimsel öz güven, en zorlu savunma oturumlarında bile konuşmacının sesine ikna edici bir berraklık katar.",
+      "exampleUz": "Kibrga berilmasdan dalil va metodga tayanuvchi ilmiy ishonch eng og‘ir himoya majlislarida ham ma’ruzachi ovoziga ishonarli tiniqlik baxsh etadi.",
+      "exampleRu": "Лишённая высокомерия научная уверенность, опирающаяся на факты и метод, придаёт голосу выступающего убедительную ясность даже на самой трудной защите.",
+      "topic": "Ekspert himoyasi: qiyin va kutilmagan e’tirozlarga ravon akademik javob",
+      "cefrLevel": "C2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c2_19_1",
+      "front": "İtirazı çürütmek",
+      "ipa": "[i:-ti-ra:-ZI çü-rüt-mek]",
+      "partOfSpeech": "fiil",
+      "backUz": "E’tirozni dalillar va mantiqiy asoslar bilan rad etmoq (puchga chiqarmoq)",
+      "backRu": "Опровергнуть возражение с помощью фактов и логической аргументации",
+      "example": "Araştırmacı, nicel bulgularla desteklediği karşı örnekler sayesinde jüri üyesinin yöntemsel itirazını ikna edici biçimde çürüttü.",
+      "exampleUz": "Tadqiqotchi miqdoriy natijalar bilan mustahkamlangan aks misollar yordamida hay’at a’zosining metodologik e’tirozini ishonarli tarzda rad etdi.",
+      "exampleRu": "Благодаря контрпримерам, подкреплённым количественными данными, исследователь убедительно опроверг методологическое возражение члена жюри."
+    },
+    {
+      "id": "fc_tr_c2_19_2",
+      "front": "Kısmi haklılık tanımak",
+      "ipa": "[kıs-Mİ: hak-lı-lık ta-nı-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Raqib e’tirozining asosli qismini tan olmoq (oqilona konsessiya strategiyasi)",
+      "backRu": "Признать частичную правоту оппонента (стратегия взвешенной уступки)",
+      "example": "Güçlü bir savunma her eleştiriyi reddetmek değil, yerinde uyarılara kısmi haklılık tanıyarak tezinin çekirdeğini korumaktır.",
+      "exampleUz": "Kuchli himoya har bir tanqidni rad etish emas, balki o‘rinli ogohlantirishlarga qisman haqlilik tan olgan holda tezis o‘zagini himoyalashdir.",
+      "exampleRu": "Сильная защита — это не отрицание любой критики, а защита ядра тезиса при признании частичной правоты уместных замечаний."
+    },
+    {
+      "id": "fc_tr_c2_19_3",
+      "front": "Ön kabulü sorgulamak",
+      "ipa": "[ÖN ka-bu:-lü sor-gu-la-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Savol yoki e’tiroz negizidagi yashirin farazni shubha ostiga olib tahlil qilmoq",
+      "backRu": "Поставить под сомнение скрытую исходную предпосылку вопроса или возражения",
+      "example": "Tuzak içeren bir jüri sorusuna doğrudan yanıt vermek yerine önce sorunun ardındaki ön kabulü sorgulamak gerekir.",
+      "exampleUz": "Tuzoqqa ega hay’at savoliga to‘g‘ridan-to‘g‘ri javob berish o‘rniga avval savol ortidagi yashirin farazni taftish qilish kerak.",
+      "exampleRu": "Вместо прямого ответа на вопрос с подвохом следует сначала поставить под сомнение скрытую предпосылку, лежащую в его основе."
+    },
+    {
+      "id": "fc_tr_c2_19_4",
+      "front": "Kanıt yükü",
+      "ipa": "[ka-NIT yü-kü]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Isbotlash burchi (da’voni dalillash mas’uliyati kimga tushishi; jufti: `ispat yükümlülüğü`)",
+      "backRu": "Бремя доказывания (книжная пара: `ispat yükümlülüğü`)",
+      "example": "Yerleşik kurama karşı yeni bir açıklama öneren araştırmacı, tartışmanın başında kanıt yükünü üstlenmek zorundadır.",
+      "exampleUz": "Barqarorlashgan nazariyaga qarshi yangi izoh taklif etayotgan tadqiqotchi bahs boshida isbotlash burchini o‘z zimmasiga olishi shart.",
+      "exampleRu": "Исследователь, выдвигающий новое объяснение против устоявшейся теории, в начале спора обязан взять на себя бремя доказывания."
+    },
+    {
+      "id": "fc_tr_c2_19_5",
+      "front": "Dayanak zinciri",
+      "ipa": "[da-ya-NAK zin-ci-ri]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Dalillar va mantiqiy asoslarning uzluksiz zanjiri",
+      "backRu": "Связная цепочка обоснований и доказательств",
+      "example": "Savunma boyunca kurulan sağlam dayanak zinciri, jüri üyelerinin yöntemsel çekincelerini büyük ölçüde giderdi.",
+      "exampleUz": "Himoya davomida qurilgan mustahkam dalillar zanjiri hay’at a’zolarining metodologik shubhalarini sezilarli darajada bartaraf etdi.",
+      "exampleRu": "Прочная цепочка обоснований, выстроенная в ходе защиты, в значительной степени сняла методологические оговорки комиссии."
+    },
+    {
+      "id": "fc_tr_c2_19_6",
+      "front": "Yanıt mektubu",
+      "ipa": "[ya-NIT mek-tu-bu]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Taqrizchilarga yo‘llanadigan bandma-band asoslangan javob xati (rebuttal letter)",
+      "backRu": "Аргументированное ответное письмо рецензентам (rebuttal letter)",
+      "example": "Hakem eleştirilerini sayfa referanslarıyla karşılayan titiz bir yanıt mektubu, makalenin kabul sürecini hızlandırır.",
+      "exampleUz": "Taqrizchi tanqidlariga sahifa havolalari bilan javob beruvchi sinchkov javob xati maqolaning qabul qilinish jarayonini tezlashtiradi.",
+      "exampleRu": "Тщательное ответное письмо рецензентам со ссылками на страницы ускоряет принятие статьи к публикации."
+    },
+    {
+      "id": "fc_tr_c2_19_7",
+      "front": "Kaçamak yanıt",
+      "ipa": "[ka-ça-MAK ya-nıt]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Qochirim, chalg‘ituvchi, savolning mohiyatini chetlab o‘tuvchi javob",
+      "backRu": "Уклончивый ответ, уход от сути вопроса",
+      "example": "Deneyimli bir jüri, ihtiyatlı ve ölçülü bir yanıt ile soruyu geçiştiren kaçamak yanıt arasındaki farkı anında sezer.",
+      "exampleUz": "Tajribali hay’at ehtiyotkor-vazmin ilmiy javob bilan savoldan olib qochuvchi javob o‘rtasidagi farqni darhol sezadi.",
+      "exampleRu": "Опытная комиссия мгновенно отличает взвешенный осторожный ответ от уклончивой отговорки."
+    },
+    {
+      "id": "fc_tr_c2_19_8",
+      "front": "Savunulabilir konum",
+      "ipa": "[sa-vu-nu-la-bi-LİR ko-num]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Himoya qilib bo‘ladigan, dalil va nazariya bilan mustahkamlangan pozitsiya",
+      "backRu": "Защитимая, аргументированно обоснованная научная позиция",
+      "example": "Sınırlarını dürüstçe çizen bir çalışma, aşırı genelleme yapan iddialı bir metinden çok daha savunulabilir bir konum üretir.",
+      "exampleUz": "Chegaralarini halol chizgan tadqiqot haddan tashqari umumlashtiruvchi balandparvoz matndan ko‘ra ancha mustahkam himoya qilib bo‘ladigan pozitsiya yaratadi.",
+      "exampleRu": "Исследование, честно очерчивающее свои границы, создаёт куда более защитимую позицию, чем претенциозный текст с чрезмерными обобщениями."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c2_19_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Jüri Üyesi: Sayın aday, kırk iki belediyelik örnekleminizde dört kent sizin öngördüğünüz eğilimin tersine davranmış; üstelik bu çalışmanın gelecek on yıldaki enerji fiyatlarını da öngörmemesi bana göre ciddi bir boşluk. Bu iki hususa ne dersiniz?",
+        "Aday: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Hay’at a’zosining ikki qismli (anomal ma’lumot + qamrovdan tashqari talab) keskin savoliga C2 darajasida eng mukammal, diplomatik va dalilli javobni tanlang:",
+      "textRu": "Выберите наиболее точный, дипломатичный и аргументированный ответ уровня C2 на двусоставный острый вопрос члена комиссии (аномальные данные + требование вне рамок работы):",
+      "options": [
+        "Sorunuzu iki katmanda yanıtlayayım, Hocam: İlk olarak söz konusu dört kent yerel mevzuat muafiyeti nedeniyle istisnai koşullara sahip olduğundan modelimizin geçerlilik eşiğini ampirik biçimde doğruluyor. İkinci hususa gelince, bu noktada şerh düşmek isterim; on yıllık enerji fiyatı tahmini çalışmamızın kapsamını aşıyor; ancak bulgularımız bir sonraki ekonometrik çalışmada ele alınabilir.",
+        "Hocam, siz dört kenti yanlış okumuşsunuz ve enerji fiyatları sorunuz tamamen yersiz; polemiğe girmek istemiyorum ama bu eleştirilerin ikisini de bütünüyle reddediyorum.",
+        "Haklısınız Hocam, o dört kent tüm tezimi çürütüyor; gerçekten çok büyük bir hata yapmışım, isterseniz bütün bölümü baştan silip enerji fiyatlarını da ekleyeyim.",
+        "Bu konular oldukça karmaşık olduğundan kesin bir şey söylemek zor; genel olarak belediyeler farklı davranabiliyor, dolayısıyla gelecekte her şey değişebilir."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variant ikki qatlamli tuzilma (`Sorunuzu iki katmanda yanıtlayayım`), `aykırı bulguyu açıklamak` (istisno chegarasi) hamda `şerh düşmek` + `kapsamı hatırlatmak` + `bir sonraki çalışmada ele alınabilir` formulalarini mukammal uyg‘unlashtirgan.",
+      "explanationRu": "1-й вариант безупречно сочетает двухуровневую структуру, объяснение аномальных кейсов через пороговые условия и дипломатичное очерчивание границ исследования (`şerh düşmek`, `kapsam`).",
+      "explanations": [
+        "To‘g‘ri! `geçiştirmeden yanıtlamak`, `aykırı bulguyu açıklamak` va `kapsamı hatırlatmak` mukammal jamlangan.",
+        "Tajovuzkor rad etish va shaxsiyatga yaqinlashish (`yanlış okumuşsunuz`, `tamamen yersiz`) `polemiğe girmemek` tamoyilini buzadi.",
+        "Asossiz to‘liq taslim bo‘lish (`geri adım atmamak` tamoyilining buzilishi) va qamrovdan chiqib ketish.",
+        "Bu klassik `kaçamak yanıt` — na anomal to‘rt shahar izohlangan, na qamrov chegarasi aniqlashtirilgan."
+      ]
+    },
+    {
+      "id": "q_tr_c2_19_m2",
+      "skillDomain": "speaking",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Ekspert himoyasidagi to‘rtta C2 strategik harakatini ularning aniq kommunikativ funksiyasi bilan juftlang:",
+      "textRu": "Сопоставьте четыре стратегических хода экспертной защиты уровня C2 с их точной коммуникативной функцией:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "ön kabulü sorgulamak",
+          "right": "Savol negiziga yashirincha singdirilgan va sinovdan o‘tmagan boshlang‘ich farazni ochib tahlil qilish"
+        },
+        {
+          "id": "p2",
+          "left": "kısmi haklılık tanımak",
+          "right": "Tanqidning o‘rinli qismini halol e’tirof etib, asosiy tezis o‘zagini himoyalash uchun konsessiya qurish"
+        },
+        {
+          "id": "p3",
+          "left": "kapsamı hatırlatmak",
+          "right": "Tadqiqotning vaqt, tanlanma va nazariy doirasidan tashqariga chiqqan talabni vazmin chegaralash"
+        },
+        {
+          "id": "p4",
+          "left": "aykırı bulguyu açıklamak",
+          "right": "Umumiy qonuniyatdan og‘gan anomal natijani maxsus chegara shartlari orqali ilmiy izohlab berish"
+        }
+      ],
+      "explanation": "Har to‘rtala C2 himoya strategiyasi o‘zining aniq akademik-kommunikativ vazifasi bilan to‘g‘ri juftlandi.",
+      "explanationRu": "Все четыре стратегии защиты уровня C2 точно соотнесены со своими коммуникативными функциями."
+    },
+    {
+      "id": "q_tr_c2_19_m3",
+      "skillDomain": "speaking",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Ilmiy himoyada `ihtiyatlı yanıt` (ehtiyotkor-vazmin ilmiy javob) bilan `kaçamak yanıt` (qochirim javob) o‘rtasidagi tub farq qaysi variantda eng aniq ifodalangan?",
+      "textRu": "В каком варианте наиболее точно отражено принципиальное различие между `ihtiyatlı yanıt` и `kaçamak yanıt` на научной защите?",
+      "options": [
+        "`İhtiyatlı yanıt` savolning mohiyatiga to‘g‘ridan-to‘g‘ri kirib, dalillar chegarasi va shartlarini aniq ko‘rsatadi; `kaçamak yanıt` esa mavhum va umumiy so‘zlar bilan asosiy muammoni chetlab o‘tadi",
+        "`İhtiyatlı yanıt` faqat yozma `yanıt mektubu`da ishlatiladi, `kaçamak yanıt` esa og‘zaki himoyada eng samarali strategiya sanaladi",
+        "`İhtiyatlı yanıt` raqibni keskin tanqid qilishni, `kaçamak yanıt` esa barcha e’tirozlarga so‘zsiz rozi bo‘lishni anglatadi",
+        "Ikkala ibora ham to‘liq sinonim bo‘lib, qiyin savoldan qochish mahoratini ifodalaydi"
+      ],
+      "correctIndex": 0,
+      "explanation": "`İhtiyatlı yanıt` — ilmiy aniqlik va ehtiyotkor modallik bilan to‘g‘ridan-to‘g‘ri javob berish (ijobiy C2 me’yor), `kaçamak yanıt` esa savolning o‘zagidan qochishdir (salbiy nuqson).",
+      "explanationRu": "`İhtiyatlı yanıt` — ответ по существу с точной оговоркой границ доказательств (плюс), а `kaçamak yanıt` — уход от сути вопроса за общими словами (минус).",
+      "explanations": [
+        "To‘g‘ri! Akademik vazminlik (`ihtiyatlı yanıt`) bilan javobdan bo‘yin tovlash (`kaçamak yanıt`) o‘rtasidagi chegara mukammal ochilgan.",
+        "`Kaçamak yanıt` og‘zaki himoyada samarali strategiya emas, balki hay’at ishonchini yo‘qotuvchi jiddiy kamchilikdir.",
+        "Raqibni keskin tanqid qilish `polemiğe girmek`, so‘zsiz taslim bo‘lish esa `geri adım atmak`dir.",
+        "Bu ikki tushuncha sinonim emas, balki baholash jihatidan qarama-qarshidir."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c2_19_reinf",
+    "skillDomain": "speaking",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Quyidagi uchta akademik ma’no — 1) isbotlash burchining Öztürkçe va rasmiy-huquqiy jufti; 2) qaror yoki e’tirozga maxsus izoh-cheklov kiritish iborasi; 3) kamchilikni halol e’tirof etish birikmasi — qaysi qatorda benuqson berilgan?",
+    "textRu": "Закрепление: в каком ряду безошибочно приведены 1) дублетная пара для бремени доказывания, 2) формула внесения особой оговорки и 3) выражение честного признания недочёта?",
+    "options": [
+      "kanıt yükü / ispat yükümlülüğü — şerh düşmek — eksikliği teslim etmek",
+      "kaçamak yanıt / uzman görüşü — şerh etmek — eksikliğe teslim olmak",
+      "hakem raporu / bilirkişi raporu — polemiğe girmek — geri adım atmak",
+      "savunma jürisi / yanıt mektubu — kışkırtmaya kapılmak — açık vermek"
+    ],
+    "correctIndex": 0,
+    "explanation": "1) `kanıt yükü` ↔ `ispat yükümlülüğü`; 2) `şerh düşmek` (rasmiy izoh-cheklov qo‘shish); 3) `eksikliği teslim etmek` (kamchilikni halol tan olish).",
+    "explanationRu": "1) `kanıt yükü` ↔ `ispat yükümlülüğü` (бремя доказывания); 2) `şerh düşmek` (внести особую оговорку); 3) `eksikliği teslim etmek` (честно признать недочёт).",
+    "explanations": [
+      "To‘g‘ri! Har uchala akademik juftlik va fe’l boshqaruvi benuqson.",
+      "`şerh etmek` va `eksikliğe teslim olmak` — o‘zbekcha interferensiyadan kelib chiqadigan xato shakllar.",
+      "Bu qatorda taqriz hujjatlari va salbiy bahs xatti-harakatlari aralashib ketgan.",
+      "`kışkırtmaya kapılmak` va `açık vermek` — himoyada yo‘l qo‘ymaslik kerak bo‘lgan xatolar."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "hakem",
+      "turkishMeaningUz": "ilmiy maqola taqrizchisi (`hakemli dergi`, `hakem raporu`) yoki sport/arbitraj hakami (sudya = `hâkim`!)",
+      "turkishMeaningRu": "научный рецензент (`hakem raporu`) или спортивный/третейский арбитр (судья = `hâkim`!)",
+      "uzbekLookalike": "hakam / hokim",
+      "uzbekMeaning": "o‘zbekchada «hakam» ko‘proq faqat sport/tanlov hakami; ilmiy taqrizchi — «taqrizchi», sudya — «sudya»",
+      "exampleTr": "Makalemiz, çift kör hakem değerlendirmesinden gelen iki ayrı hakem raporu doğrultusunda kapsamlı biçimde güncellendi."
+    },
+    {
+      "turkish": "şerh düşmek",
+      "turkishMeaningUz": "qaror, bayonnoma yoki bahsning muayyan bandiga o‘zining maxsus e’tirozli izohi/cheklovini kiritmoq",
+      "turkishMeaningRu": "внести особую оговорку или возражение по конкретному пункту решения или дискуссии",
+      "uzbekLookalike": "sharh (bermoq)",
+      "uzbekMeaning": "o‘zbekchada umumiy «izoh, tushuntirish, sharh» (TR: `yorum / açıklama`)",
+      "exampleTr": "Komisyonun genel sonuçlarına katılmakla birlikte üçüncü maddedeki zaman aralığına bu noktada şerh düşmek isterim."
+    },
+    {
+      "turkish": "teslim etmek (eksikliği / hakkını)",
+      "turkishMeaningUz": "haqiqatni, kamchilikni yoki suhbatdoshning haqligini halol e’tirof etmoq (taslim bo‘lish = `teslim olmak`!)",
+      "turkishMeaningRu": "честно признать недочёт или отдать должное правоте оппонента (сдаться = `teslim olmak`!)",
+      "uzbekLookalike": "taslim (bo‘lmoq)",
+      "uzbekMeaning": "o‘zbekchada «taslim bo‘lmoq» — yengilib bo‘yin egmoq (TR: `teslim olmak / geri adım atmak`)",
+      "exampleTr": "Veri setindeki bu boşluğu açıkça teslim etmek, tezden vazgeçmek değil, savunulabilir bir bilimsel konum kurmaktır."
+    }
+  ],
+  "coversAuditGaps": [
+    "C2 high-stakes academic oral defense and rebuttal mastery (doktora savunması, hakem eleştirisi, yanıt mektubu, düzeltme raporu, uzman görüşü vs bilirkişi raporu)",
+    "Four-stage objection-handling discourse: strategic concession (kısmi haklılık tanımak, eksikliği teslim etmek), presupposition deconstruction (ön kabulü sorgulamak, gizli varsayımı çürütmek), burden-of-proof calibration (kanıt yükü / ispat yükümlülüğü, aykırı bulguyu açıklamak), and scope bounding without polemics or evasion (polemiğe girmemek, kaçamak yanıt)"
+  ],
+  "culturalNoteUz": "Turkiya universitetlaridagi `doktora savunması` va `doçentlik` jarayonlarida hay’at a’zolarining keskin savollari ko‘pincha nomzodning bilimini emas, balki uning `bilimsel öz güven`i va bosim ostidagi `sakinliğini korumak` mahoratini sinashga qaratilgan bo‘ladi. Hay’at a’zosiga «Hocam» deb vazmin murojaat qilish, har qanday kinoyali savolga ham minnatdorlik bilan kirishish («Değerli uyarınız için teşekkür ederim, Hocam»), o‘rinli kamchilikni halol e’tirof etish (`eksikliği teslim etmek`) va bahsli bandda `şerh düşmek` — turk akademik madaniyatida yetuk olimlikning bosh mezonidir.",
+  "culturalNoteRu": "На защитах докторских диссертаций (`doktora savunması`) в турецких университетах жёсткие и порой ироничные вопросы жюри часто проверяют не столько память соискателя, сколько его научную выдержку (`sakinliğini korumak`) и зрелость (`bilimsel öz güven`). Спокойное обращение «Hocam», благодарность за критику, честное признание границ (`eksikliği teslim etmek`) и умение дипломатично внести оговорку (`şerh düşmek`) считаются в турецкой академической культуре главным признаком зрелого учёного.",
+  "reviewStatus": "published"
+}

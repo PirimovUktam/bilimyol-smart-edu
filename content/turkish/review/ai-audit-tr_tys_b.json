@@ -1,0 +1,185 @@
+{
+  "moduleId": "tr_tys_b",
+  "aiQaVersion": "turkish-expansion-ai-qa-2026-12-21",
+  "auditedAt": "2026-12-21",
+  "humanReviewStatus": "pending",
+  "humanReviewNote": "Independent AI editorial pass complete; native Turkish human linguist sign-off remains pending.",
+  "totalLessonsAudited": 5,
+  "totalFindingsFixed": 24,
+  "lessons": {
+    "lesson_tr_tys_04": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 4,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "reinforcement (q_tr_tys_04_reinf: explanation, explanationRu)",
+          "issue": "Positional option references («2-variant» / «2-й вариант») become factually incorrect after deterministic MCQ option shuffling in prepare-turkish.mjs.",
+          "fix": "Replaced with position-agnostic phrasing («To‘g‘ri variant» / «верный вариант»)."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[0,9,10].tr, grammarLab.challengeStem, speaking.modelReplies[0], reading.passageTr, writing.freePrompt.sampleResponse, vocabBank[7].exampleTr (vb_tr_tys_04_008)",
+          "issue": "TDK orthography and punctuation violations: apostrophe on institution name («Yunus Emre Enstitüsü'nün» → «Yunus Emre Enstitüsünün»), commas/semicolons before «ama»/«ancak»/«çünkü»/«oysa», single converb comma («kılarken,»), and missing commas after contrastive «değil».",
+          "fix": "Corrected all TDK institution-name inflections and punctuation across lesson sections and vocabBank, and synced vocab/tr_tys_b.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[0].pronunciation, speaking.pronunciationGuide, flashcards[0,1,2,3,4,7].ipa",
+          "issue": "Turkish phonology and stress errors: consonantal «ğ» in pronunciation/IPA guides («tek-ni-ği», «se-çe-ne-Ğİ», «kay-dı-ĞI», «doğ-ru-LUK tu-za-ĞI», «tek-ni-Ğİ»), misplaced stress on «-yor» verbs («ör-tü-şü-YOR», «a-yık-lı-YO-rum» instead of pre-«-yor» stress), and multiple primary stress capitals in compound flashcard IPA guides.",
+          "fix": "Standardized silent-«ğ» notation, pre-«-yor» stress («ör-tü-ŞÜ-yor», «a-yık-LI-yo-rum»), and single primary compound stress across all affected fields."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[9].uz, reading.followUpQuestions[1].explanations[2]",
+          "issue": "Non-standard Uzbek orthography «nuqtai nazar» («nuqtayi nazar») and undelimited Turkish phrase «geriye gönderme yapan» inside Uzbek prose.",
+          "fix": "Corrected Uzbek spelling to «nuqtayi nazar» and wrapped inline Turkish phrase in backticks."
+        }
+      ]
+    },
+    "lesson_tr_tys_05": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 4,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "masteryQuestions[1] (q_tr_tys_05_m2)",
+          "issue": "Sentence-order placement spoiler attached a trailing comma to orderedTokens[2] («konuk uzman,»), telegraphing token placement.",
+          "fix": "Removed trailing comma from orderedTokens[2], expanded acceptedAnswers to all four punctuated/unpunctuated variants, and aligned explanation, explanationRu, wrongFeedback, and wrongFeedbackRu."
+        },
+        {
+          "severity": "moderate",
+          "field": "reading.followUpQuestions[0].explanation (q_tr_tys_05_read2), masteryQuestions[2] (q_tr_tys_05_m3: explanation, explanationRu)",
+          "issue": "Positional option references («3-variant», «1-variant», «1-й вариант») break under deterministic MCQ option shuffling.",
+          "fix": "Replaced with position-agnostic phrasing across Uzbek and Russian explanations."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[6].tr, speaking.modelReplies[1], reading.passageTr, writing.question.blankTemplate, writing.freePrompt.sampleResponse, vocabBank[14].exampleTr (vb_tr_tys_05_015), masteryQuestions[2].dialogueContext[0], masteryQuestions[2].options[0]",
+          "issue": "TDK orthography, circumflex, and punctuation violations: apostrophe on institution name («Yunus Emre Enstitüsü'nün» → «Yunus Emre Enstitüsünün»), missing circumflexes on adjectival «merkezî» (3 occurrences including vocabBank[14]), semicolons before «ancak» (5 occurrences), and single converb commas («ilerlerken,», «kaymadan,»).",
+          "fix": "Corrected all TDK spellings, circumflexes, and punctuation across lesson sections and vocabBank, and synced vocab/tr_tys_b.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[0,1].pronunciation, speaking.pronunciationGuide, flashcards[0,1,2,3,4,5,7].ipa, writing.freePrompt.text",
+          "issue": "Missing syllable boundary in «öngö-rü-MÜ» («ön-gö-rü-MÜ»), pronounced silent «ğ» («ha-zır-lı-ğı», «de-ği-şik-li-Ğİ»), multiple primary stress capitals in compound IPA guides, and undelimited Turkish phrase «(özet değerlendirme)» in Uzbek prompt.",
+          "fix": "Corrected Turkish syllabification, silent-«ğ» notation, single compound phrasal stress, and backtick delimiting."
+        }
+      ]
+    },
+    "lesson_tr_tys_06": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "dialogueLines[7] (tr, uz, ru)",
+          "issue": "Quantitative error claimed that an increase from %22 to %34 yields a relative gain exceeding 55% («elli beşin üzerindedir» / «ellik besh foizdan ortiqdir» / «превышает 55%»), whereas (34 − 22) / 22 = 54.545...% (strictly below 55%).",
+          "fix": "Corrected all three languages to accurately state over 54% («yüzde elli dördün üzerindedir» / «ellik to‘rt foizdan ortiqdir» / «превышает 54%»)."
+        },
+        {
+          "severity": "moderate",
+          "field": "masteryQuestions[0] (q_tr_tys_06_m1: explanation, explanationRu)",
+          "issue": "Positional option references («1-variant» / «1-й вариант») break under deterministic MCQ option shuffling.",
+          "fix": "Replaced with position-agnostic phrasing («To‘g‘ri variant» / «Верный вариант»)."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[1,8,9].tr, speaking.modelReplies[0], reading.passageTr, writing.freePrompt.sampleResponse, vocabBank[14].exampleTr (vb_tr_tys_06_015)",
+          "issue": "TDK circumflex and punctuation violations: missing circumflexes on «resmî» (2 occurrences), semicolon/commas before «oysa»/«ancak», semicolon immediately after converb «iken;», and single converb commas («eklemeden,», «Sonuç olarak,»).",
+          "fix": "Corrected all circumflexes and TDK punctuation across lesson sections and vocabBank, and synced vocab/tr_tys_b.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "writing.freePrompt (q_tr_tys_06_write_free: explanation, explanationRu), carousel[1,3].pronunciation, speaking.pronunciationGuide",
+          "issue": "Word-count overstatement claimed «~170» words whereas sampleResponse has 163 words (passes >=125), plus consonantal «ğ» in pronunciation guides («du-ra-ğan-laş-MAK», «an-la-şıl-dı-ğı»).",
+          "fix": "Updated word-count notes to exact 163 words and standardized silent-«ğ» notation («du-ra-an-laş-MAK», «an-la-şıl-dı-ı»)."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[25].exampleUz (vb_tr_tys_06_026), flashcards[7].exampleUz, reading.followUpQuestions[1].explanation, masteryQuestions[1].explanations[1]",
+          "issue": "Non-standard Uzbek orthography «nuqtai nazaridan» («nuqtayi nazaridan») and undelimited Turkish «yüzde puan» inside Uzbek explanations.",
+          "fix": "Corrected Uzbek spelling to «nuqtayi nazaridan», formatted «foiz punkti / `yüzde puan`», and synced vocab/tr_tys_b.json."
+        }
+      ]
+    },
+    "lesson_tr_tys_07": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 6,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "writing.question (q_tr_tys_07_write: text, textRu)",
+          "issue": "Direct answer spoiler printed the complete verbatim Turkish target sentence («Kanaatimce uzaktan eğitim erişim kolaylığı sağlasa da madalyonun diğer yüzünde yüz yüze etkileşimin zayıflama riski bulunmaktadır.») inside the sentence_order prompt.",
+          "fix": "Replaced the Turkish answer spoiler with Uzbek and Russian semantic glosses that cue the sentence without exposing token order."
+        },
+        {
+          "severity": "moderate",
+          "field": "uzbekTrap.question (q_tr_tys_07_trap), masteryQuestions[0] (q_tr_tys_07_m1) (explanation, explanationRu)",
+          "issue": "Positional option references («1-variant» / «1-й вариант») break under deterministic MCQ option shuffling.",
+          "fix": "Replaced with position-agnostic phrasing («To‘g‘ri variant» / «Верный вариант»)."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[0,5,6,9,10,11].tr, speaking.roleplayPromptTr, reading.passageTr, vocabBank[2,20,22,26].exampleTr, flashcards[1].example, masteryQuestions[0].dialogueContext[0], masteryQuestions[0].options[0], falseFriends[1].exampleTr",
+          "issue": "TDK orthography and punctuation violations: joined compounds «anadili» («ana dili») and «özgüvenini» («öz güvenini»), commas/semicolons before «ama»/«çünkü»/«ancak»/«zira»/«yoksa», single converb comma («Hâl böyle olunca,»), comma before independent-clause «dolayısıyla», and missing commas after contrastive «değil».",
+          "fix": "Corrected all TDK spellings and punctuation across all affected fields and vocabBank, and synced vocab/tr_tys_b.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "writing.freePrompt (q_tr_tys_07_write_free: explanation, explanationRu), carousel[2,5].pronunciation, speaking.pronunciationGuide, flashcards[2,3,6].ipa",
+          "issue": "Word-count overstatement claimed «~175» words whereas sampleResponse has 165 words (passes >=125), plus consonantal «ğ» in six pronunciation/IPA guides («doğ-ru-SU», «sağ-la-sa», «di-ğer», «de-ğer-len-dir-mek», «de-rin-li-ği», «ken-di-li-ğin-den-LİK»).",
+          "fix": "Updated word-count claims to exact 165 words and standardized silent-«ğ» notation across all six guides."
+        },
+        {
+          "severity": "minor",
+          "field": "canDoUz, dialogueLines[1].uz, speaking.roleplayPromptUz, speaking.tipsUz[1], reading.followUpQuestions[1].options[0], writing.freePrompt.text, vocabBank[2,16,26], flashcards[1]",
+          "issue": "Non-standard Uzbek orthography «nuqtai nazar» appeared in 12 fields.",
+          "fix": "Corrected all 12 occurrences to standard Uzbek «nuqtayi nazar» and synced vocab/tr_tys_b.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.modelReplies[1], reading.passageTr, writing.freePrompt.sampleResponse",
+          "issue": "Remaining TDK single-converb comma violations after «Hâl böyle olunca,» across three fields.",
+          "fix": "Removed the three commas after converb «olunca» in accordance with TDK punctuation rules."
+        }
+      ]
+    },
+    "lesson_tr_tys_mock_02": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "sections.reading.passages[0].textTr, sections.listening.clips[1].titleTr, sections.listening.clips[9] (titleTr, lines[0].tr, questions[0].options[3], questions[2].options[1]), sections.speaking.independent (sampleResponse, explanation, explanationRu)",
+          "issue": "TDK compound-word and circumflex errors: «birebir rehberliğe» («bire bir rehberliğe»), «Gaziantep Tarihi Hanlarının» («Gaziantep Tarihî Hanlarının»), «Çevrimiçi»/«çevrimiçi» («Çevrim İçi»/«çevrim içi»), «resmi damgayla» («resmî damgayla»), «dilbilim profesörlerinin» («dil bilim profesörlerinin»), and «özgüvenini»/«özgüven» («öz güvenini»/«öz güven»).",
+          "fix": "Corrected all TDK compounds and circumflexes across Reading, Listening, and Speaking, and updated the synced q_tr_tys_m2_s0 sampleResponse word count from 164 to 165 in explanation and explanationRu."
+        },
+        {
+          "severity": "moderate",
+          "field": "sections.reading.passages[0,4].textTr, sections.reading.passages[0].questions[3].options[1], sections.listening.clips[0,2,3,5,7,8,9].lines[].tr, sections.listening.clips[8].questions[0].options[0..3], sections.writing.tasks[0,1] (contextSnippet, sampleResponse), sections.speaking.independent.sampleResponse, sections.speaking.interactive[0,2,3,5,6] (contextSnippet, sampleResponse)",
+          "issue": "TDK punctuation violations across all four exam sections: commas/semicolons before «çünkü»/«ancak»/«fakat»/«oysa»/«yoksa» (including all four options of q_tr_tys_m2_l25), single converb and conditional commas («dağıtmadan,», «buluşurken,», «yükselirken,», «savunurken,», «desteklese de,», «üretse de,», «aşındırsa da,», «Sonuç olarak,», «İlk/İkinci/Üçüncü olarak,»), and missing commas after «; aksine,» and contrastive «değil,».",
+          "fix": "Corrected all TDK punctuation across Reading, Listening, Writing, and Speaking without altering audio speaker turns or exam question keys."
+        },
+        {
+          "severity": "minor",
+          "field": "sections.reading.passages[3].questions[2].explanations[3] (q_tr_tys_m2_r18), sections.reading.passages[4].questions[4].explanations[3] (q_tr_tys_m2_r25)",
+          "issue": "Turkish lexical leaks («kılavuzlar», «Kırsal tepalarga») inside Uzbek diagnostic explanations.",
+          "fix": "Replaced with natural Uzbek («kasbiy yo‘riqnomalar», «Qishloq tepaliklariga»)."
+        },
+        {
+          "severity": "minor",
+          "field": "sections.listening.clips[3].questions[0,1,2].text (q_tr_tys_m2_l10, q_tr_tys_m2_l11, q_tr_tys_m2_l12)",
+          "issue": "Turkish dotted capital «İ» embedded in Uzbek question stems («İzmir qirg‘og‘i»).",
+          "fix": "Standardized all three Uzbek stems to «Izmir qirg‘og‘i»."
+        },
+        {
+          "severity": "critical",
+          "field": "sections.reading, sections.listening (questions), sections.writing, sections.speaking, reinforcement",
+          "issue": "Verbose passages, options, and multi-replicated explanations caused compiled lesson_tr_tys_mock_02 plus final metadata batch (20261220100155_turkish_expansion_part56.sql) to exceed the 700 KB SQL migration ceiling (870,328 bytes).",
+          "fix": "Tightened all 8 reading passages (preserving every fact/metaphor and TDK accuracy), concise MCQ stems/options/explanations/explanationRu, writing/speaking rubrics and explanations, and reinforcement without altering any audio transcript lines or writing sampleResponse word counts (186w >= 125w, 299w >= 200w), keeping the final migration strictly under 700 KB."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1359 @@
+{
+  "id": "lesson_tr_c1_16",
+  "skillId": "skill_tr_listening",
+  "skillDomain": "listening",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "16-qism · Makroiqtisodiy podkast: pul-kredit siyosati, bozor kutilmalari va tahlil",
+  "title": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+  "titleRu": "Аудирование макроэкономического обзора и финансово-аналитического подкаста",
+  "summary": "Ko‘p spikerli turkcha moliyaviy-iqtisodiy podkast va tahliliy brifinglarni anglash: markaziy bank kommunikatsiyasi (`şahin duruş` vs `güvercin duruş`, `sözlü yönlendirme`, `sıkı para politikası`, `politika faizi`), inflyatsiya dinamikasi (`çekirdek enflasyon`, `dezenflasyon` vs `deflasyon` vs `stagflasyon`, `baz etkisi`, `mevsimsellikten arındırılmış`), tashqi va fiskal muvozanat (`gayrisafi yurt içi hasıla`, `maliye politikası`, `bütçe açığı`, `cari fazla`, `ödemeler dengesi`, `kur oynaklığı`), bozor reaksiyasi (`fiyatlamak`, `risk primi`, `kredi notu`, `reel getiri`, `yumuşak iniş`, `öngörülebilirlik`).",
+  "summaryRu": "Восприятие на слух многоголосых турецких финансово-экономических подкастов: коммуникация центробанка (`şahin duruş` vs `güvercin duruş`, `sözlü yönlendirme`, `sıkı para politikası`, `politika faizi`), динамика инфляции (`çekirdek enflasyon`, `dezenflasyon` vs `deflasyon` vs `stagflasyon`, `baz etkisi`, `mevsimsellikten arındırılmış`), внешнее и бюджетное равновесие (`gayrisafi yurt içi hasıla`, `maliye politikası`, `bütçe açığı`, `cari fazla`, `ödemeler dengesi`, `kur oynaklığı`) и реакция рынков (`fiyatlamak`, `risk primi`, `kredi notu`, `reel getiri`, `yumuşak iniş`).",
+  "canDoUz": "Tez sur’atdagi 4 spikerli turkcha makroiqtisodiy podkast va moliyaviy sharhlarni tinglab, markaziy bankning qattiqqo‘l (`şahin`) va yumshoq (`güvercin`) ohanglarini, `dezenflasyon` bilan `deflasyon` farqini, `baz etkisi` hamda bozorning kutilmalarni oldindan narxlarga singdirishini (`fiyatlamak`) aniq tahlil qila olaman.",
+  "canDoRu": "Могу воспринимать на слух динамичные турецкие макроэкономические подкасты с четырьмя спикерами, распознавать «ястребиную» (`şahin`) и «голубиную» (`güvercin`) риторику центробанка, различать `dezenflasyon` и `deflasyon`, оценивать эффект базы (`baz etkisi`) и реакцию рынков (`fiyatlamak`).",
+  "sceneVisualId": "scene_finance_economy",
+  "sceneVisualAltUz": "Istanbuldagi moliyaviy tahlil studiyasida boshlovchi va uch nafar makroiqtisodchi markaziy bankning foiz qarori hamda choraklik iqtisodiy ko‘rsatkichlar bo‘yicha jonli podkast yozmoqda.",
+  "sceneVisualAltRu": "В студии финансовой аналитики в Стамбуле ведущая и три экономиста записывают подкаст о решении центробанка по ключевой ставке и квартальных макропоказателях.",
+  "hookUz": "Moliyaviy podkastda tahlilchi «Merkez Bankası şahin duruşunu korudu, piyasa bunu çoktan fiyatlamıştı; dezenflasyon patikası baz etkisiyle değil çekirdek enflasyondaki soğumayla kalıcılaşır» deganida har bir nozik ishorani darhol ilg‘ay olasizmi? Diqqat qiling: `dezenflasyon` narxlar tushishi (`deflasyon`) emas, inflyatsiya sur’ati sekinlashishi; `emtia` esa o‘zbekcha «imtiyoz» emas, birja xomashyosi! Bugun Istanbuldagi «Piyasa Pusulası» podkast studiyasida Ece, Murat, Pınar va Caner bilan C1 darajadagi makroiqtisodiy tinglash ko‘nikmasini charxlaymiz!",
+  "hookRu": "Сможете ли вы на слух уловить каждый смысловой нюанс фразы аналитика: «Центробанк сохранил ястребиную позицию, рынок давно это заложил в цены, а траектория дезинфляции закрепится не за счёт эффекта базы, а благодаря охлаждению базовой инфляции»? Помните: `dezenflasyon` — это замедление инфляции, а не снижение цен (`deflasyon`), а `emtia` — биржевое сырьё, а не «льгота»! Сегодня в стамбульской подкаст-студии «Piyasa Pusulası» вместе с Эдже, Муратом, Пынар и Джанером прокачаем аудирование макроэкономики на уровне C1!",
+  "dialogueAudioId": "audio_tr_c1_16",
+  "dialogueLines": [
+    {
+      "speaker": "Ece",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Piyasa Pusulası podkastının yeni bölümüne hoş geldiniz. Ben Ece. Bugün Para Politikası Kurulunun politika faizini sabit tutma kararını, son açıklanan gayrisafi yurt içi hasıla verilerini ve küresel risk iştahını üç değerli konuğumuzla masaya yatırıyoruz. Murat Bey, karar metnindeki tonu nasıl okudunuz; merkez bankası şahin duruşunu sürdürüyor mu, yoksa güvercin duruşa geçmeye mi hazırlanıyor?",
+      "uz": "«Piyasa Pusulası» podkastining yangi soniga xush kelibsiz. Men Ece. Bugun Pul-kredit siyosati qo‘mitasining asosiy foiz stavkasini o‘zgarishsiz qoldirish qarorini, yaqinda e’lon qilingan yalpi ichki mahsulot ko‘rsatkichlarini va global risk ishtahasini uch nafar qadrli mehmonimiz bilan tahlil qilamiz. Murat bey, qaror matnidagi ohangni qanday o‘qidingiz; markaziy bank qattiqqo‘l (`şahin`) pozitsiyasini saqlayaptimi yoki yumshoq (`güvercin`) pozitsiyaga o‘tishga tayyorlanyaptimi?",
+      "ru": "Добро пожаловать в новый выпуск подкаста «Piyasa Pusulası». С вами Эдже. Сегодня мы обсуждаем решение Комитета по денежно-кредитной политике сохранить ключевую ставку, свежие данные по ВВП и глобальный аппетит к риску с тремя экспертами. Мурат-бей, как вы считали тональность коммюнике: центробанк сохраняет ястребиную позицию или готовится к голубиному развороту?"
+    },
+    {
+      "speaker": "Murat",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Teşekkürler, Ece Hanım. Karar metnindeki sözlü yönlendirme oldukça net ve kararlı: Kurul, sıkı para politikası duruşunu korumakla kalmıyor, enflasyon görünümünde belirgin bir bozulma olursa ek sıkılaştırma kapısını da açık bırakıyor. Dolayısıyla aceleci bir güvercin duruş beklemek yanıltıcı olur. Piyasa beklentisi de zaten faizin sabit kalması yönündeydi; yani piyasalar bu kararı günler öncesinden büyük ölçüde fiyatlamıştı.",
+      "uz": "Rahmat, Ece xonim. Qaror matnidagi og‘zaki yo‘naltirish (`sözlü yönlendirme`) nihoyatda aniq va qat’iy: qo‘mita nafaqat qattiq pul-kredit siyosatini saqlab qolyapti, balki inflyatsiya istiqbolida sezilarli yomonlashuv kuzatilsa, qo‘shimcha qattiqlashtirish eshigini ham ochiq qoldiryapti. Shu bois shoshilinch yumshoq pozitsiya kutish chalg‘ituvchi bo‘ladi. Bozor kutilmasi ham allaqachon stavka o‘zgarmasligi tomonida edi; ya’ni bozorlar bu qarorni bir necha kun avval katta darajada narxlarga singdirib (`fiyatlamak`) ulgurgan edi.",
+      "ru": "Спасибо, Эдже-ханым. Вербальная интервенция в тексте решения предельно чёткая и твёрдая: комитет не просто сохраняет жёсткую денежную политику, но и оставляет дверь открытой для дополнительного ужесточения при ухудшении прогноза инфляции. Ждать поспешного голубиного разворота было бы ошибкой. Рыночные ожидания и так сводились к сохранению ставки — рынки заранее заложили это решение в цены."
+    },
+    {
+      "speaker": "Pınar",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Tahvil ve kredi piyasası cephesinden ben de önemli bir ayrıntı ekleyeyim. Kararın ardından devlet tahvili faizlerinde belirgin bir sakinleşme ve ülkenin risk priminde sınırlı bir gerileme gördük. Yabancı yatırımcı açısından asıl mesele yalnızca yüksek nominal faiz değil, öngörülebilirlik ve pozitif reel getiri sunabilmektir. Kredi notu görünümündeki iyileşme sürerse sermaye girişi güçlenir ve Hazinenin borçlanma maliyeti kademeli olarak düşer.",
+      "uz": "Obligatsiya va kredit bozori tomonidan men ham muhim bir tafsilotni qo‘shay. Qarordan so‘ng davlat obligatsiyalari foizlarida sezilarli tinchlanish va mamlakatning risk mukofotida (`risk primi`) cheklangan pasayish kuzatdik. Xorijiy investor nuqtayi nazaridan asosiy masala nafaqat yuqori nominal foiz, balki bashorat qilinuvchanlik (`öngörülebilirlik`) va ijobiy real daromadlilik (`reel getiri`) taqdim eta olishdir. Kredit reytingi istiqbolidagi yaxshilanish davom etsa, kapital oqib kelishi kuchayadi va G‘aznachilikning qarz jalb qilish qiymati bosqichma-bosqich pasayadi.",
+      "ru": "Добавлю важную деталь со стороны рынка облигаций и кредита. После решения мы увидели заметное успокоение доходностей гособлигаций и умеренное снижение страновой премии за риск (`risk primi`). Для иностранного инвестора ключевое — не просто высокая номинальная ставка, а предсказуемость и положительная реальная доходность. Если улучшение прогноза кредитного рейтинга продолжится, приток капитала усилится, а стоимость заимствования для казначейства постепенно снизится."
+    },
+    {
+      "speaker": "Caner",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Pınar Hanım'ın finansal istikrar vurgusuna katılmakla birlikte reel sektör açısından tablonun iki ucu keskin bıçak olduğunu hatırlatmak zorundayım. Sıkı likidite koşulları iç talebi soğutuyor ve bu durum fiyat istikrarı için gerekli; hâlbuki sanayi üretimi ile kapasite kullanım oranı çeyreklik bazda ivme kaybediyor. Tüketici güven endeksi ve imalat öncü göstergeleri, birçok ihracatçının finansman giderleri nedeniyle kâr marjı baskısı yaşadığını açıkça gösteriyor.",
+      "uz": "Pınar xonimning moliyaviy barqarorlik haqidagi ta’kidiga qo‘shilgan holda, real sektor nuqtayi nazaridan manzara ikki tomoni o‘tkir tig‘ ekanini eslatishga majburman. Qattiq likvidlik sharoitlari ichki talabni sovitmoqda va bu narxlar barqarorligi uchun zarur; holbuki sanoat ishlab chiqarishi hamda ishlab chiqarish quvvatlaridan foydalanish koeffitsiyenti choraklik asosda sur’at yo‘qotmoqda. Iste’molchi ishonchi indeksi va qayta ishlash sanoati ilg‘or indikatorlari ko‘plab eksportchilar moliyalashtirish xarajatlari tufayli foyda marjasi (`kâr marjı`) bosimi ostida ekanini ochiq ko‘rsatyapti.",
+      "ru": "Соглашаясь с акцентом Пынар-ханым на финансовой стабильности, вынужден напомнить, что для реального сектора картина — палка о двух концах. Жёсткая ликвидность охлаждает внутренний спрос, что нужно для ценовой стабильности; между тем промышленное производство и загрузка мощностей теряют темп в поквартальном выражении. Индекс потребительского доверия и опережающие индикаторы показывают сильное давление на маржу прибыли экспортёров."
+    },
+    {
+      "speaker": "Ece",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Tam da bu noktada dinleyicilerimizin en sık karıştırdığı iki kavramı açalım, Murat Bey: Son verilerde yıllık enflasyon hız kestiğinde sosyal medyada «deflasyon başladı, fiyatlar düşecek» yorumları yapıldı. Ayrıca bu gerilemenin ne kadarı geçici baz etkisinden, ne kadarı kalıcı bir dezenflasyon eğiliminden kaynaklanıyor?",
+      "uz": "Aynan shu nuqtada tinglovchilarimiz eng ko‘p chalkashtiradigan ikki tushunchani ochib beraylik, Murat bey: so‘nggi ma’lumotlarda yillik inflyatsiya sur’ati pasayganda ijtimoiy tarmoqlarda «deflatsiya boshlandi, narxlar arzonlashadi» degan izohlar yozildi. Shuningdek, bu pasayishning qanchasi vaqtinchalik baza effektidan, qanchasi esa barqaror dezinflatsiya tendensiyasidan kelib chiqmoqda?",
+      "ru": "Как раз здесь давайте проясним два понятия, которые слушатели путают чаще всего, Мурат-бей: после замедления годовой инфляции в соцсетях заговорили о «начале дефляции и падении цен». И какая доля этого снижения объясняется временным эффектом базы, а какая — устойчивой дезинфляцией?"
+    },
+    {
+      "speaker": "Murat",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok hayati bir düzeltme yapalım: Deflasyon, genel fiyat düzeyinin mutlak olarak düşmesidir ve derin durgunluklarda görülür; oysa bugün hedeflediğimiz süreç dezenflasyondur, yani fiyatların artmaya devam etmesine karşın artış hızının belirgin biçimde yavaşlamasıdır. Bunu sağlıklı ölçebilmek için manşet rakama değil, mevsimsellikten arındırılmış aylık çekirdek enflasyon eğilimine bakmak gerekir. Zira yalnızca geçen yılın yüksek rakamlarından doğan baz etkisi sonbaharda devreden çıkacaktır.",
+      "uz": "Juda muhim tuzatish kiritaylik: deflatsiya — narxlar umumiy darajasining mutlaq pasayishidir va u chuqur turg‘unliklarda kuzatiladi; vaholanki, bugun biz ko‘zlayotgan jarayon dezinflatsiyadir, ya’ni narxlar o‘sishda davom etsa-da, o‘sish sur’atining sezilarli sekinlashuvidir. Buni sog‘lom o‘lchash uchun sarlavha raqamiga emas, mavsumiy omillardan tozalangan oylik bazaviy inflyatsiya (`çekirdek enflasyon`) tendensiyasiga qarash lozim; zero faqat o‘tgan yilgi yuqori raqamlardan yuzaga kelgan baza effekti kuzda o‘z ta’sirini yo‘qotadi.",
+      "ru": "Сделаем крайне важное уточнение: дефляция — это абсолютное снижение общего уровня цен при глубоком спаде; сегодня же мы нацелены на дезинфляцию — заметное замедление темпов роста цен. Чтобы оценивать её корректно, нужно смотреть не на заголовочную цифру, а на сезонно скорректированную месячную базовую инфляцию, ведь эффект базы от высоких прошлогодних значений осенью сойдёт на нет."
+    },
+    {
+      "speaker": "Pınar",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Para politikasının tek başına omuzlayamayacağı ikinci büyük ayak ise maliye politikasıdır. Kamu harcamalarında sıkı bütçe disiplini sağlanıp bütçe açığı kontrol altına alınmadıkça, merkez bankasının tek başına fiyat istikrarını kalıcı kılması güçleşir. Nitekim «ayağını yorganına göre uzatmak» kuralı kamu maliyesinde de geçerlidir; maliye ve para politikası eş güdümlü ilerlediğinde kur oynaklığı azalır ve ani bir devalüasyon korkusu yatışır.",
+      "uz": "Pul-kredit siyosati yolg‘iz o‘zi ko‘tara olmaydigan ikkinchi ulkan tayanch esa byudjet-soliq (`maliye`) siyosatidir. Davlat xarajatlarida qat’iy byudjet intizomi ta’minlanib, byudjet taqchilligi nazoratga olinmaguncha markaziy bankning yolg‘iz o‘zi narxlar barqarorligini barqarorlashtirishi qiyinlashadi. Darhaqiqat, «ko‘rpaga qarab oyoq uzatish» qoidasi davlat moliyasida ham amal qiladi; fiskal va monetar siyosat uyg‘un yurganda valyuta kursi volatilligi kamayadi va keskin devalvatsiya xavotiri bosiladi.",
+      "ru": "Вторая мощная опора, которую денежная политика не вытянет в одиночку, — это фискальная политика. Пока в госрасходах не закреплена строгая бюджетная дисциплина и бюджетный дефицит не взят под контроль, центробанку трудно закрепить ценовую стабильность. При синхронной работе фискальной и монетарной политики волатильность курса снижается, а страх резкой девальвации стихает."
+    },
+    {
+      "speaker": "Caner",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Dış denge tarafında ise dikkat çekici bir dönüşüm var, Ece Hanım. Enerji ve küresel emtia fiyatları yatay seyreder ve dış talep toparlanırsa dış ticaret açığı daralabilir; hatta yaz aylarındaki turizm gelirleriyle ödemeler dengesi geçici de olsa cari fazla verebilir. Ancak bunun kalıcı olabilmesi için kısa vadeli sıcak para yerine teknoloji odaklı doğrudan yabancı yatırım çekmek ve yapısal reform gündemini hızlandırmak şart.",
+      "uz": "Tashqi muvozanat tomonida esa e’tiborga molik o‘zgarish bor, Ece xonim. Energiya va global birja xomashyosi (`emtia`) narxlari barqaror qolib, tashqi talab tiklansa, tashqi savdo taqchilligi torayishi mumkin; hatto yoz oylaridagi turizm daromadlari hisobiga to‘lov balansi vaqtinchalik bo‘lsa-da joriy hisob profitsitini (`cari fazla`) berishi mumkin. Biroq buning barqaror bo‘lishi uchun qisqa muddatli «issiq pul» o‘rniga texnologiyaga yo‘naltirilgan to‘g‘ridan-to‘g‘ri xorijiy investitsiya jalb etish hamda tarkibiy islohotlar kun tartibini jadallashtirish shart.",
+      "ru": "На стороне внешнего баланса наметился примечательный сдвиг, Эдже-ханым. Если цены на энергоносители и мировое сырьё останутся стабильными, а внешний спрос восстановится, дефицит внешней торговли сузится, и с летними доходами туризма платёжный баланс может временно выйти в профицит текущего счёта. Но для устойчивости вместо краткосрочного спекулятивного капитала нужны технологические прямые иностранные инвестиции и структурные реформы."
+    },
+    {
+      "speaker": "Ece",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki önümüzdeki dört çeyrek için temel senaryonuz nedir? Ekonomi sert bir resesyon ya da küresel bir arz şokuyla stagflasyon tuzağına mı sürüklenir, yoksa kontrollü bir yumuşak iniş mümkün mü?",
+      "uz": "Xo‘sh, kelgusi to‘rt chorak uchun asosiy ssenariyingiz qanday? Iqtisodiyot keskin retsessiyaga yoki global taklif shoki bilan stagflatsiya tuzog‘iga tortiladimi, yoxud nazorat ostidagi yumshoq pasayish (`yumuşak iniş`) mumkinmi?",
+      "ru": "Каков же ваш базовый сценарий на ближайшие четыре квартала? Скатится ли экономика в жёсткую рецессию или ловушку стагфляции из-за глобального шока предложения, или управляемая мягкая посадка всё же возможна?"
+    },
+    {
+      "speaker": "Murat",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Temkinli iyimserlik taşıyorum, Ece Hanım. Küresel jeopolitik bir arz şoku emtia fiyatlarını yeniden sıçratmadığı ve bütçe disiplini gevşemediği takdirde, büyümenin bir miktar yavaşladığı ama işsizliğin sıçramadığı bir yumuşak iniş senaryosu hâlâ masada. En büyük kırılganlık, erken bir faiz indirimiyle piyasa beklentilerinin yeniden bozulması ve sermaye çıkışının tetiklenmesi olur.",
+      "uz": "Ehtiyotkor nekbinlik (`temkinli iyimserlik`) saqlayapman, Ece xonim. Global geosiyosiy taklif shoki xomashyo narxlarini qayta sakratmagan va byudjet intizomi bo‘shashmagan taqdirda, iqtisodiy o‘sish biroz sekinlashadigan, ammo ishsizlik keskin oshmaydigan yumshoq pasayish ssenariysi hanuz kun tartibida. Eng katta zaiflik (`kırılganlık`) — barvaqt foiz pasaytirish orqali bozor kutilmalarining qayta buzilishi va kapital chiqib ketishining qo‘zg‘alishi bo‘ladi.",
+      "ru": "Я придерживаюсь сдержанного оптимизма, Эдже-ханым. Если геополитический шок предложения не подбросит цены на сырьё и бюджетная дисциплина не ослабнет, сценарий мягкой посадки — с замедлением роста без скачка безработицы — остаётся на столе. Главная уязвимость — преждевременное снижение ставки, способное разбалансировать ожидания и спровоцировать отток капитала."
+    },
+    {
+      "speaker": "Pınar",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bireysel ve kurumsal yatırımcılar için de kısaca özetleyeyim: Yüksek faiz ortamında halka arz iştahı seçici hâle geldi; dolayısıyla portföy yönetiminde tek bir varlık sınıfına yüklenmek yerine dengeli devlet tahvili getirisi ile düzenli temettü ödeyen nakit akışı güçlü şirketleri harmanlamak, ekonomik görünüm netleşene dek en rasyonel strateji gibi görünüyor.",
+      "uz": "Yakka tartibdagi va institutsional investorlar uchun ham qisqacha xulosa qilay: yuqori foiz muhitida aksiyalarni ommaviy joylashtirish (`halka arz`) ishtahasi saralovchan tus oldi; shu bois investitsiya portfelini boshqarishda yagona aktiv turiga tayanish o‘rniga muvozanatli davlat obligatsiyasi daromadliligi bilan muntazam dividend (`temettü`) to‘lovchi, pul oqimi kuchli kompaniyalarni uyg‘unlashtirish iqtisodiy istiqbol oydinlashgunicha eng oqilona strategiyaga o‘xshaydi.",
+      "ru": "Кратко резюмирую для частных и институциональных инвесторов: при высоких ставках интерес к IPO (`halka arz`) стал избирательным, поэтому в портфеле разумнее сочетать доходность гособлигаций с компаниями, генерирующими стабильный денежный поток и регулярные дивиденды (`temettü`), пока экономический прогноз полностью не прояснится."
+    },
+    {
+      "speaker": "Ece",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Murat Bey, Pınar Hanım ve Caner Bey; bu kapsamlı ve dengeli makroekonomik analiz için çok teşekkür ediyorum. Değerli dinleyiciler, gelecek hafta dış ticaret verileri ve küresel merkez bankalarının kararlarıyla yeniden karşınızda olacağız; hoşça kalın.",
+      "uz": "Murat bey, Pınar xonim va Caner bey; ushbu keng qamrovli va muvozanatli makroiqtisodiy tahlil uchun katta rahmat aytaman. Aziz tinglovchilar, kelasi hafta tashqi savdo ko‘rsatkichlari va jahon markaziy banklari qarorlari bilan yana huzuringizda bo‘lamiz; xayr, omon bo‘ling.",
+      "ru": "Мурат-бей, Пынар-ханым и Джанер-бей, огромное спасибо за столь глубокий и сбалансированный макроэкономический разбор. Уважаемые слушатели, встретимся на следующей неделе с обзором внешней торговли и решений мировых центробанков; до свидания."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_16_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "«Piyasa Pusulası» podkastiga ko‘ra, Murat va Caner joriy makroiqtisodiy vaziyat haqida qaysi asosiy farq va xatarlarni ta’kidlashdi?",
+    "textRu": "Какие ключевые различия и риски текущей макроэкономической ситуации подчеркнули Мурат и Джанер в подкасте «Piyasa Pusulası»?",
+    "options": [
+      "Murat «dezenflasyon» narxlar tushishi (`deflasyon`) emas, o‘sish sur’ati sekinlashuvi ekanini va barvaqt foiz tushirish eng katta xatarligini aytdi; Caner esa qattiq likvidlik narx barqarorligi uchun zarur bo‘lsa-da, sanoat ishlab chiqarishi va eksportchilar foyda marjasiga bosim qilayotganini ta’kidladi",
+      "Murat markaziy bank tez orada yumshoq (`güvercin`) pozitsiyaga o‘tib foizni keskin tushirishini aytdi; Caner esa qattiq likvidlik eksportchilar foyda marjasini rekord darajaga ko‘targanini bildirdi",
+      "Murat inflyatsiyani o‘lchashda faqat o‘tgan yilgi baza effektiga tayanish yetarli ekanini ta’kidladi; Caner esa tashqi muvozanat uchun faqat qisqa muddatli «issiq pul» jalb qilishni tavsiya qildi",
+      "Murat bozorlar foiz qaroridan mutlaqo hayratda qolganini aytdi; Caner esa ichki talab haddan tashqari qizib ketgani tufayli sanoat quvvatlari yetmayotganini bildirdi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Murat 2-, 6- va 10-replikalarda markaziy bankning `şahin duruş` i, bozorlar qarorni oldindan `fiyatla`gani, `dezenflasyon` ≠ `deflasyon` ekani va barvaqt foiz tushirish eng katta `kırılganlık` ekanini; Caner esa 4-replikada qattiq likvidlik «iki ucu keskin bıçak» bo‘lib, `sanayi üretimi` va eksportchilar `kâr marjı` ga bosim berayotganini ta’kidladi.",
+    "explanationRu": "Мурат разъяснил отличие дезинфляции от дефляции и назвал главным риском преждевременное снижение ставки, а Джанер отметил, что жёсткая ликвидность, необходимая для ценовой стабильности, одновременно давит на промпроизводство и маржу прибыли экспортёров.",
+    "explanations": [
+      "To‘g‘ri! Har ikki ekspertning podkastdagi asosiy tahliliy pozitsiyasi 100% aniq aks ettirilgan.",
+      "Murat aynan shoshilinch `güvercin duruş` kutish chalg‘ituvchi ekanini, Caner esa eksportchilar `kâr marjı` bosim ostidaligini aytgan.",
+      "Murat baza effekti kuzda tugashini va `çekirdek enflasyon` ni kuzatish kerakligini, Caner esa «sıcak para» o‘rniga `doğrudan yabancı yatırım` zarurligini ta’kidlagan.",
+      "Murat bozorlar qarorni oldindan `fiyatla`ganini, Caner esa sanoat ishlab chiqarishi sur’at yo‘qotayotganini aytgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Makroiqtisodiy Podkast · C1",
+      "badgeRu": "Макроэкономический подкаст · C1",
+      "title": "Markaziy bank tilini qanday «o‘qish» kerak? Şahin vs Güvercin & Sözlü Yönlendirme",
+      "titleRu": "Как расшифровывать язык центробанка? Şahin, Güvercin и Sözlü Yönlendirme",
+      "turkishText": "şahin duruş · güvercin duruş · sözlü yönlendirme · sıkı para politikası · politika faizi · piyasa beklentisi · fiyatlamak",
+      "pronunciation": "«Piyasa bu kararı çoktan fiyatlamıştı» = «Bozor bu qarorni allaqachon narxlarda aks ettirib bo‘lgan edi»",
+      "uzExplanation": "Turk moliyaviy podkastlarida markaziy bank bayonotidagi bitta so‘z milliardlab dollar harakatini belgilaydi: `şahin duruş` (qattiqqo‘l, inflyatsiyaga qarshi yuqori foiz tarafdori), `güvercin duruş` (yumshoq, iqtisodiy o‘sish va foiz pasaytirish tarafdori), `sözlü yönlendirme` (forward guidance — rasmiy matn orqali bozor kutilmasini boshqarish). Agar bozor biror qarorni oldindan kutib narxlarga singdirib qo‘ygan bo‘lsa, turk tahlilchilari `fiyatlamak` fe’lini ishlatadi!",
+      "ruExplanation": "В турецких финансовых подкастах ключевые метафоры — `şahin duruş` (ястребиная позиция за высокие ставки против инфляции), `güvercin duruş` (голубиная позиция за смягчение) и `sözlü yönlendirme` (вербальная интервенция / forward guidance). Глагол `fiyatlamak` означает, что рынок заранее заложил ожидание в котировки."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Inflyatsiya va Sikllar · 4 farq",
+      "badgeRu": "Инфляция и циклы · 4 отличия",
+      "title": "Dezenflasyon ≠ Deflasyon ≠ Stagflasyon · Baz Etkisi & Çekirdek Enflasyon",
+      "titleRu": "Dezenflasyon, Deflasyon, Stagflasyon, Baz Etkisi и Çekirdek Enflasyon",
+      "turkishText": "dezenflasyon (artış hızının yavaşlaması)  ≠  deflasyon (fiyatların mutlak düşmesi)  ≠  stagflasyon (durgunluk + yüksek enflasyon)  ≠  resesyon (daralma)  |  çekirdek enflasyon · baz etkisi · mevsimsellikten arındırılmış · çeyreklik bazda",
+      "pronunciation": "[de-zenf-las-YON · def-las-YON · stagf-las-YON · re-ses-YON · mev-sim-sel-lik-TEN a-rın-dı-rıl-MIŞ]",
+      "uzExplanation": "Iqtisodiy tinglashda eng ko‘p uchraydigan to‘rtta nozik farq: `dezenflasyon` — inflyatsiya sur’atining pasayishi (masalan, 50% dan 30% ga, ammo narxlar hali ham o‘sadi); `deflasyon` — narxlar umumiy darajasining pasayishi; `stagflasyon` — iqtisodiy turg‘unlik + yuqori inflyatsiya bir vaqtda; `resesyon` — ketma-ket choraklarda iqtisodiy qisqarish. Statistikada vaqtinchalik `baz etkisi` dan chalg‘imaslik uchun `mevsimsellikten arındırılmış` oylik `çekirdek enflasyon` kuzatiladi.",
+      "ruExplanation": "Четыре важнейших различия: `dezenflasyon` — замедление темпов инфляции (цены всё ещё растут, но медленнее); `deflasyon` — падение общего уровня цен; `stagflasyon` — стагнация при высокой инфляции; `resesyon` — спад экономики. Чтобы отсеять временный `baz etkisi`, аналитики смотрят на сезонно скорректированную (`mevsimsellikten arındırılmış`) базовую инфляцию."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Fiskal, Tashqi va Bozor Muvozanati",
+      "badgeRu": "Фискальный, внешний и рыночный баланс",
+      "title": "Bütçe Disiplini, Ödemeler Dengesi, Risk Primi va Yumuşak İniş",
+      "titleRu": "Бюджетная дисциплина, платёжный баланс, премия за риск и мягкая посадка",
+      "turkishText": "maliye politikası · bütçe açığı · bütçe disiplini · cari fazla · ödemeler dengesi · dış ticaret açığı · kur oynaklığı · devlet tahvili · reel getiri · risk primi · kredi notu · borçlanma maliyeti · doğrudan yabancı yatırım · yumuşak iniş · yapısal reform",
+      "pronunciation": "[ö-de-me-LER den-ge-si · ca:-Rİ: faz-la · borç-lan-MA ma:-li-ye-ti · yu-mu-ŞAK i-niş]",
+      "uzExplanation": "Narxlar barqarorligi (`fiyat istikrarı`) uchun monetar siyosat (`sıkı para politikası`) va fiskal siyosat (`maliye politikası`, `bütçe disiplini`) uyg‘un bo‘lishi kerak. `risk primi` tushib, `kredi notu` oshganda `borçlanma maliyeti` kamayadi va `sermaye girişi` kuchayadi. Real sektor ko‘rsatkichlari (`sanayi üretimi`, `kapasite kullanım oranı`, `öncü gösterge`, `tüketici güven endeksi`) chuqur retsessiyasiz sovisa, bunga `yumuşak iniş` deyiladi.",
+      "ruExplanation": "Для ценовой стабильности (`fiyat istikrarı`) монетарная политика должна подкрепляться бюджетной дисциплиной (`bütçe disiplini`). Снижение премии за риск (`risk primi`) и рост кредитного рейтинга удешевляют заимствования (`borçlanma maliyeti`). Замедление экономики без глубокого спада называется мягкой посадкой (`yumuşak iniş`)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Podkastda Hedging va Shart Zanjirlari",
+      "badgeRu": "Хеджирование и условные конструкции в аналитике",
+      "title": "Moliyaviy tahlilchilarning ehtiyotkor uslubi (`-madıkça`, `-dığı takdirde`, `-a karşın`)",
+      "titleRu": "Дипломатичное хеджирование аналитиков (`-madıkça`, `-dığı takdirde`, `-a karşın`)",
+      "turkishText": "bütçe açığı kontrol altına alınmadıkça · arz şoku yaşanmadığı takdirde · iç talep soğumasına karşın · temkinli iyimserlik · iki ucu keskin bıçak · kırılganlık · öngörülebilirlik",
+      "pronunciation": "«...-madıkça» (...-maguncha) · «...-dığı takdirde» (... taqdirda) · «...-mesine karşın» (...-ga qaramay)",
+      "uzExplanation": "C1 darajadagi iqtisodiy sharhlarda mutaxassislar keskin bashorat bermaydi, balki shartli va muvozanatli tuzilmalar bilan fikrini himoyalaydi (hedging): `bütçe disiplini sağlanmadıkça` (... ta’minlanmaguncha), `arz şoku yaşanmadığı takdirde` (... yuz bermagan taqdirda), `fiyatlar artmaya devam etmesine karşın` (... davom etishiga qaramay), `en rasyonel strateji gibi görünüyor`, `temkinli iyimserlik taşıyorum`. Bu bog‘lovchi ishoralar tinglash testida spikerning haqiqiy pozitsiyasini aniqlashning kalitidir!",
+      "ruExplanation": "В аналитических подкастах уровня C1 эксперты избегают категоричных прогнозов, используя маркеры хеджирования и условия: `-madıkça` (пока не), `-dığı takdirde` (в случае если), `-mesine karşın` (несмотря на), `temkinli iyimserlik`. Именно эти маркеры раскрывают истинную позицию спикера при аудировании."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Moliya kalkalari",
+      "badgeRu": "Узбекский ↔ Турецкий · Финансовые кальки",
+      "title": "«YaIM», «dividend», «IPO», «to‘lov balansi» va «ochiq byudjet» tuzoqlari",
+      "titleRu": "Точные турецкие термины вместо финансовых калек",
+      "turkishText": "gayrisafi yurt içi hasıla (GSYH) · temettü · halka arz · ödemeler dengesi · bütçe açığı · cari fazla · kur oynaklığı · çekirdek enflasyon",
+      "pronunciation": "«bütçe açığı» = byudjet taqchilligi (defitsit!) · «şeffaf bütçe» = shaffof/ochiq byudjet!",
+      "uzExplanation": "O‘zbek tilida keng ishlatiladigan «dividend, IPO, defitsit, profisit, volatillik» so‘zlari turk moliyaviy podkastlarida boshqacha yangraydi: dividend = `temettü`, IPO = `halka arz`, defitsit = `açık` (`bütçe açığı`, `dış ticaret açığı`), profisit = `fazla` (`cari fazla`), volatillik = `oynaklık` (`kur oynaklığı`), bazaviy inflyatsiya = `çekirdek enflasyon`, asosiy stavka = `politika faizi`! Diqqat: `bütçe açığı` ni aslo «ochiq byudjet» deb tarjima qilmang — u «byudjet taqchilligi (kamomadi)» degani!",
+      "ruExplanation": "Привычные термины «дивиденд, IPO, дефицит, профицит, волатильность» в турецких обзорах звучат иначе: `temettü`, `halka arz`, `açık` (`bütçe açığı`, `dış ticaret açığı`), `fazla` (`cari fazla`), `oynaklık` (`kur oynaklığı`). Не переводите `bütçe açığı` как «открытый бюджет» — это именно бюджетный дефицит!",
+      "wrongUzbekTransfer": "Şirketin dividend ödemesi ve IPO süreci, açık bütçe yüzünden yüksek volatillik yaşadı. (❌)",
+      "naturalTurkish": "Şirketin temettü dağıtımı ve halka arz süreci, bütçe açığı kaynaklı yüksek kur oynaklığından etkilendi."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Iqtisodiy tuzoqlar!",
+      "badgeRu": "Ложные друзья · Экономические ловушки!",
+      "title": "emtia ≠ imtiyoz (imtiyaz / muafiyet)!  kâr (foyda) ≠ kar (qor)!",
+      "titleRu": "emtia (биржевое сырьё) ≠ узб. imtiyoz (льгота); kâr (прибыль) ≠ kar (снег)",
+      "turkishText": "emtia fiyatları (ham madde) · imtiyaz / muafiyet (ayrıcalık)  |  kâr marjı (kazanç oranı) · kar yağışı (kış yağışı)",
+      "pronunciation": "[em-ti-A = birja xomashyosi · KÂ:R mar-jı = foyda marjasi (yumshoq k!) · KAR = qor]",
+      "uzExplanation": "1) O‘zbek tilidagi «imtiyoz» (yengillik, preferensiya) turkchada `imtiyaz`, `ayrıcalık` yoki `muafiyet` dir. Turkcha `emtia` esa arabcha «mato» so‘zining ko‘pligi bo‘lib, moliya tilida «birja xomashyosi va tovarlari» (neft, oltin, mis, bug‘doy — `emtia fiyatları`) ma’nosini beradi! 2) Sirkumfleksli `kâr` («foyda», `kâr marjı`) bilan sirkumflekssiz `kar` («qor») ni yozuvda ham, yumshoq `k` talaffuzida ham qat’iy ajrating!",
+      "ruExplanation": "1) Узбекское «imtiyoz» (льгота, привилегия) по-турецки — `imtiyaz / muafiyet`, тогда как `emtia` в экономике означает «биржевое сырьё, сырьевые товары» (`emtia fiyatları`). 2) Слово `kâr` с циркумфлексом («прибыль», `kâr marjı`) строго отличается от `kar` («снег») и в написании, и мягким произношением «k».",
+      "wrongUzbekTransfer": "İhracatçılara vergi emtiası tanındığı için şirketlerin kar marjı hızla yükseldi. (❌)",
+      "naturalTurkish": "İhracatçılara vergi muafiyeti tanınması ve emtia fiyatlarının gerilemesiyle şirketlerin kâr marjı toparlandı."
+    }
+  ],
+  "grammarLab": {
+    "title": "Moliyaviy ot yasash zanjiri: öngör → öngörül → öngörülebil → öngörülebilir → öngörülebilirlik",
+    "titleRu": "Словообразовательная цепочка финансового термина: öngör → öngörül → öngörülebil → öngörülebilir → öngörülebilirlik",
+    "root": "öngör",
+    "rootMeaningUz": "oldindan ko‘rmoq, bashorat qilmoq",
+    "rootMeaningRu": "предвидеть, прогнозировать",
+    "harmonyType": "2-way + 4-way + edilgen (-ül) + yeterlilik (-ebil) + geniş zaman (-ir) + soyut isim (-lik)",
+    "chain": [
+      {
+        "suffix": "-ül",
+        "surfaceForm": "öngörül",
+        "triggerVowel": "ö (ince, yuvarlak) → -ül (edilgen çatı)",
+        "ruleNoteUz": "Ingichka va lablangan «ö» unlisidan keyin majhul nisbat «-ül» qo‘shiladi: «oldindan ko‘rilmoq, nazarda tutilmoq».",
+        "ruleNoteRu": "После мягкой огублённой «ö» аффикс страдательного залога принимает форму «-ül»: «предусматриваться».",
+        "meaningUz": "oldindan ko‘rilmoq, bashorat qilinmoq",
+        "meaningRu": "предвидеться, предусматриваться"
+      },
+      {
+        "suffix": "-ebil",
+        "surfaceForm": "öngörülebil",
+        "triggerVowel": "ü (ince) → -(y)ebil (yeterlilik birleşik fiili)",
+        "ruleNoteUz": "Imkoniyat ko‘makchi fe’li «-ebil» qo‘shilib «bashorat qilinishi mumkin bo‘lmoq» ma’nosini beradi.",
+        "ruleNoteRu": "Аффикс возможности «-ebil» добавляет значение «мочь быть предсказанным».",
+        "meaningUz": "bashorat qilinishi mumkin bo‘lmoq",
+        "meaningRu": "быть потенциально предсказуемым"
+      },
+      {
+        "suffix": "-ir",
+        "surfaceForm": "öngörülebilir",
+        "triggerVowel": "i (ince, düz) → -ir (geniş zaman sıfat-fiili)",
+        "ruleNoteUz": "Keng zamon sifatdoshi «-ir» qo‘shilib C1 iqtisodiy sifatini hosil qiladi: «öngörülebilir para politikası».",
+        "ruleNoteRu": "Причастие широкого времени «-ir» образует прилагательное «предсказуемый»: «öngörülebilir para politikası».",
+        "meaningUz": "bashorat qilinadigan, oldindan ko‘ra bilish mumkin",
+        "meaningRu": "предсказуемый"
+      },
+      {
+        "suffix": "-lik",
+        "surfaceForm": "öngörülebilirlik",
+        "triggerVowel": "i (ince, düz) → -lik (soyut isim yapım eki)",
+        "ruleNoteUz": "«-lik» mavhum ot yasovchisi investorlar eng ko‘p izlaydigan asosiy makroiqtisodiy atamani yasaydi: «bashorat qilinuvchanlik».",
+        "ruleNoteRu": "Суффикс «-lik» образует ключевой макроэкономический термин — «предсказуемость».",
+        "meaningUz": "bashorat qilinuvchanlik",
+        "meaningRu": "предсказуемость"
+      }
+    ],
+    "challengePromptUz": "Makroiqtisodiy sharhdagi bo‘shliqqa «bashorat qilinuvchanlik» ma’nosini to‘g‘ri tushum kelishigida (k→ğ yumshashi bilan!) beruvchi shaklni tanlang:",
+    "challengePromptRu": "Выберите форму слова «предсказуемость» в винительном падеже (с озвончением k→ğ) для макроэкономического обзора:",
+    "challengeStem": "Merkez bankasının tutarlı sözlü yönlendirmesi, yabancı sermayenin aradığı kurumsal ___ güçlendirmektedir.",
+    "challengeOptions": [
+      "öngörülebilirlik",
+      "öngörülebilirliği",
+      "öngörülebilirlikten",
+      "öngörülebiliri"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«güçlendirmektedir» o‘timli fe’li aniq tushum kelishigini (`-i`) talab qiladi; «öngörülebilirlik» + `-i` qo‘shilganda `k→ğ` yumshashi yuz beradi: `öngörülebilirliği`.",
+    "explanationRu": "Переходный глагол «güçlendirmektedir» требует винительного падежа (`-i`), перед которым конечная «k» озвончается в «ğ»: `öngörülebilirliği`."
+  },
+  "speaking": {
+    "scenario": "Moliyaviy tahlil podkastida markaziy bank qarori, inflyatsiya dinamikasi va yumshoq pasayish istiqbolini 1 daqiqada sharhlash",
+    "scenarioRu": "Минутный аналитический комментарий в финансовом подкасте о решении центробанка, инфляции и сценарии мягкой посадки",
+    "targetPhrase": "Piyasalar politika faizinin sabit tutulmasını önceden fiyatlamıştı; ancak kalıcı dezenflasyonun yalnızca geçici baz etkisine değil, çekirdek enflasyondaki soğuma ile sıkı bütçe disiplinine dayanması öngörülebilirliği ve yumuşak iniş olasılığını güçlendirecektir.",
+    "pronunciationGuide": "[pi-ya-sa-lar po-li-ti-ka fa:-i-zi-nin sa:-BİT tu-tul-ma-sı-nı ön-ce-den fi-yat-la-MIŞ-tı · AN-cak ka-lı-cı de-zenf-las-yo-nun YAL-nız-ca ge-çi-ci BAZ et-ki-si-ne de-yil · çe-kir-dek enf-las-yon-da-ki so-u-ma i-le sı-kı büt-çe di-sip-li-ni-ne da-yan-ma-sı ön-gö-rü-le-bi-lir-li-yi ve yu-mu-ŞAK i-niş o-la-sı-lı-ı-nı güç-len-di-re-CEK-tir]",
+    "meaningUz": "Bozorlar asosiy foiz stavkasining o‘zgarmasdan qolishini oldindan narxlarga singdirib bo‘lgan edi; biroq barqaror dezinflatsiya faqat vaqtinchalik baza effektiga emas, bazaviy inflyatsiyadagi sovish va qat’iy byudjet intizomiga tayansa, bu bashorat qilinuvchanlikni hamda yumshoq pasayish ehtimolini kuchaytiradi.",
+    "meaningRu": "Рынки заранее заложили сохранение ключевой ставки в цены; однако опора устойчивой дезинфляции не на временный эффект базы, а на охлаждение базовой инфляции и бюджетную дисциплину укрепит предсказуемость и шансы на мягкую посадку.",
+    "roleplayPromptTr": "Bir ekonomi podkastına konuk oldunuz. Sunucu size şu soruyu yöneltiyor: «Enflasyon oranı geriledi, artık deflasyona mı girdik? Merkez bankası sanayi üretimini desteklemek için hemen faiz indirip güvercin duruşa geçmeli mi?» Temkinli ve kanıta dayalı bir makroekonomik yanıt verin.",
+    "roleplayPromptUz": "Iqtisodiy podkastga mehmon bo‘lib keldingiz. Boshlovchi sizga shunday savol berdi: «Inflyatsiya ko‘rsatkichi pasaydi, demak deflatsiyaga kirdikmi? Markaziy bank sanoat ishlab chiqarishini qo‘llash uchun darhol foizni tushirib yumshoq pozitsiyaga o‘tishi kerakmi?» Ehtiyotkor va dalillarga tayangan makroiqtisodiy javob bering.",
+    "roleplayPromptRu": "Вы гость экономического подкаста. Ведущий спрашивает: «Инфляция снизилась — значит, мы уже в дефляции? Стоит ли центробанку немедленно снизить ставку и перейти к голубиной позиции ради поддержки промышленности?» Дайте взвешенный, аргументированный макроэкономический ответ.",
+    "modelReplies": [
+      "Öncelikle önemli bir kavramsal ayrım yapalım: Fiyatların düşmesi anlamına gelen deflasyona değil, fiyat artış hızının yavaşladığı dezenflasyon sürecine giriyoruz. Sanayi üretimindeki yavaşlamayı görmezden gelemeyiz; ancak mevsimsellikten arındırılmış çekirdek enflasyon kalıcı biçimde gerilemeden erken bir güvercin duruşa geçmek, piyasa beklentilerini bozup risk primini ve kur oynaklığını yeniden tetikleyebilir.",
+      "Reel sektörün finansman maliyeti baskısı gerçek olsa da aceleci bir faiz indirimi iki ucu keskin bıçak niteliğindedir. Bütçe disipliniyle desteklenen sıkı para politikası ve tutarlı sözlü yönlendirme korunduğu takdirde, ekonomiyi derin bir resesyona sürüklemeden yumuşak iniş sağlamak ve uzun vadeli doğrudan yabancı yatırım çekmek çok daha mümkün görünmektedir."
+    ],
+    "tipsUz": [
+      "Moliyaviy tahlil nutqida ishonchlilik uchun «öncelikle kavramsal bir ayrım yapalım», «görmezden gelemeyiz ancak...», «... takdirde» kabi muvozanatli C1 kirish va hedging iboralaridan foydalaning.",
+      "«kâr marjı» [KÂ:R mar-jı], «cari fazla» [ca:-Rİ: faz-la] va «dezenflasyon» [de-zenf-las-YON] talaffuzlariga alohida e’tibor bering."
+    ],
+    "tipsRu": [
+      "Для убедительности аналитической речи используйте сбалансированные связки и хеджирование: «öncelikle kavramsal bir ayrım yapalım», «görmezden gelemeyiz ancak...», «... takdirde».",
+      "Обратите внимание на мягкое «k» в «kâr marjı» и долготу в «cari fazla»."
+    ]
+  },
+  "reading": {
+    "title": "Küresel Sıkılaşma Döngüsünde Dezenflasyon Patikası, Risk Primi ve Yumuşak İniş Arayışı",
+    "titleRu": "Траектория дезинфляции, премия за риск и поиск мягкой посадки в цикле глобального ужесточения",
+    "passageTr": "Küresel finans piyasalarının yüksek belirsizliklerle sınandığı dönemlerde makroekonomi yorumculuğu, yalnızca açıklanan verileri tekrarlamaktan değil; merkez bankalarının satır aralarındaki sözlü yönlendirme sinyallerini, maliye politikası ile para politikası arasındaki eş güdümü ve reel sektör kırılganlıklarını eş zamanlı okuyabilmekten geçer. Enflasyonla mücadelenin kararlı biçimde yürütüldüğü bir ekonomide para otoritesi, politika faizini uzun süre yüksek düzeyde tutarak sıkı para politikası uygular ve şahin duruşunu korur. Finansal piyasalar ise çoğu zaman kararın açıklandığı anı beklemez; öncü göstergeler ve piyasa beklentisi doğrultusunda olası adımları haftalar öncesinden fiyatlar. Bu nedenle karar gününde varlık fiyatlarını asıl hareketlendiren unsur, faiz oranının kendisinden ziyade metindeki tonun güvercin duruşa kayıp kaymadığı, likidite yönetiminin ne ölçüde sıkı tutulacağı ve ileriye dönük beklentilerin nasıl çıpalanacağıdır.\n\nKamuoyu tartışmalarında sıkça birbirine karıştırılan üç kavramın kesin sınırlarla ayrılması, sağlıklı bir ekonomik görünüm analizi için şarttır. Genel fiyat düzeyinin mutlak biçimde gerilemesi olan deflasyon, tüketimi ve yatırımı erteleyerek derin bir resesyon doğurabilir; buna karşın durgunluk ile yüksek enflasyonun aynı anda yaşanması stagflasyon olarak tanımlanır ve politika yapıcıların hareket alanını son derece daraltır. Günümüzde merkez bankalarının hedeflediği süreç ise ne deflasyon ne de stagflasyondur; temel amaç, fiyatların artış hızını kalıcı biçimde aşağı çeken dezenflasyondur. Yıllık manşet rakamdaki geçici düşüşler çoğu kez bir önceki yılın yüksek artışlarından kaynaklanan baz etkisi ile açıklanır; hâlbuki fiyat istikrarının gerçekten güçlenip güçlenmediğini anlamak için mevsimsellikten arındırılmış aylık çekirdek enflasyon eğilimini kesintisiz biçimde izlemek gerekir.\n\nÖte yandan para politikası tek başına mucize yaratamaz; maliye politikası tarafında bütçe disiplini sağlanıp bütçe açığı daraltılmadıkça likidite fazlalığı iç talebi canlı tutmaya devam eder. «Ayağını yorganına göre uzatmak» ilkesi doğrultusunda kamu harcamalarının rasyonelleştirilmesi, hem finansal istikrarı hem de uluslararası derecelendirme kuruluşlarının kredi notu değerlendirmelerini doğrudan iyileştirir. Ülkenin risk primi geriledikçe devlet tahvili faizleri dengelenir, Hazinenin borçlanma maliyeti düşer ve yerli-yabancı yatırımcılara kurumsal öngörülebilirlik ile pozitif reel getiri sunulur. Bu güven iklimi, ani sermaye çıkışına açık kısa vadeli ve oynak portföy akımları yerine teknoloji ve üretim odaklı doğrudan yabancı yatırım çekilmesine zemin hazırlar; böylece kur oynaklığı sınırlanır ve olası bir devalüasyon baskısı belirgin ölçüde zayıflar.\n\nNe var ki sıkılaşma süreci reel ekonomi açısından iki ucu keskin bıçak niteliğindedir. İç talebin kontrollü biçimde soğuması dış ticaret açığını daraltıp ödemeler dengesinde dönemsel cari fazla verilmesini kolaylaştırsa da sanayi üretimi, kapasite kullanım oranı ve tüketici güven endeksi çeyreklik bazda ivme kaybedebilir. Yüksek finansman giderleri ihracatçı ve sanayici şirketlerin kâr marjı üzerinde baskı oluştururken sermaye piyasalarında halka arz iştahı daha seçici hâle gelir ve kurumsal portföy yöneticileri düzenli temettü ödeyen, nakit akışı güçlü ve borçluluğu düşük şirketlere yönelir. Küresel emtia fiyatlarını sıçratacak yeni bir arz şoku yaşanmadığı, dış talep kademeli olarak toparlandığı ve verimliliği artıran yapısal reform gündemi kararlılıkla sürdürüldüğü takdirde, gayrisafi yurt içi hasıla büyümesini sert bir çöküşe uğratmadan enflasyonu dizginleyen bir yumuşak iniş senaryosu hâlâ erişilebilir görünmektedir. En büyük kırılganlık ise enflasyon verileri tam olarak olgunlaşmadan erken gevşemeye gidilerek piyasa güveninin, sermaye girişinin ve zorlukla kazanılan fiyat istikrarı kredibilitesinin riske atılmasıdır.",
+    "question": {
+      "id": "q_tr_c1_16_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 1- va 2-xatboshilariga ko‘ra, foiz qarori kunida moliyaviy bozorlarni eng ko‘p harakatga keltiradigan omil hamda barqaror dezinflatsiyani o‘lchash mezoni qaysi qatorda aniq ko‘rsatilgan?",
+      "textRu": "Какой фактор сильнее всего двигает рынки в день решения по ставке и какой критерий верно измеряет устойчивую дезинфляцию согласно 1-му и 2-му абзацам?",
+      "options": [
+        "Bozorlar stavkaning o‘zini oldindan narxlarga singdirgani (`fiyatlamak`) uchun qaror kunida matndagi ohangning yumshoq (`güvercin`) tomonga o‘zgargan-o‘zgarmagani hal qiluvchi bo‘ladi; dezinflatsiyani esa baza effekti emas, mavsumiylikdan tozalangan oylik `çekirdek enflasyon` ko‘rsatadi",
+        "Bozorlar hech qachon oldindan kutilma shakllantirmaydi va faqat e’lon qilingan nominal foizga reaksiya beradi; barqaror dezinflatsiya esa faqat yillik baza effekti orqali o‘lchanadi",
+        "Markaziy banklarning asosiy maqsadi umumiy narxlarni mutlaq tushiruvchi `deflasyon` ga erishish bo‘lib, buning uchun `stagflasyon` darajasini oshirish zarur",
+        "Qaror matnidagi `sözlü yönlendirme` bozorlarga hech qanday ta’sir ko‘rsatmaydi; `dezenflasyon` esa iqtisodiy turg‘unlik va yuqori inflyatsiyaning birga kelishidir"
+      ],
+      "correctIndex": 0,
+      "explanation": "1-xatboshida bozorlar qarorni oldindan `fiyatla`gani bois qaror kunida matn ohangi (`güvercin duruşa kayıp kaymadığı`) hal qiluvchi ekani; 2-xatboshida esa `dezenflasyon` ni vaqtinchalik `baz etkisi` emas, `mevsimsellikten arındırılmış aylık çekirdek enflasyon` bilan kuzatish zarurligi ta’kidlangan.",
+      "explanationRu": "В 1-м абзаце указано, что рынки заранее закладывают ставку в цены и реагируют на сдвиг тона к голубиному; во 2-м — что устойчивость дезинфляции измеряется сезонно скорректированной месячной базовой инфляцией.",
+      "explanations": [
+        "To‘g‘ri! Har ikki xatboshining asosiy makroiqtisodiy tahlili 100% aniq umumlashtirilgan.",
+        "Matnda bozorlar qarorni haftalar oldin `fiyatla`shi va `baz etkisi` vaqtinchalik ekani aytilgan.",
+        "Matnda maqsad `deflasyon` emas, `dezenflasyon` ekani qat’iy ta’kidlangan.",
+        "`sözlü yönlendirme` asosiy harakatlantiruvchi omil; turg‘unlik + yuqori inflyatsiya esa `dezenflasyon` emas, `stagflasyon` dir."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_16_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 3-xatboshisiga ko‘ra, byudjet intizomi (`bütçe disiplini`) va fiskal-monetar uyg‘unlik qanday ijobiy zanjirli natija keltirib chiqaradi?",
+        "textRu": "Какую позитивную цепочку эффектов порождает бюджетная дисциплина и координация фискальной и монетарной политики согласно 3-му абзацу?",
+        "options": [
+          "Kredit reytingi yaxshilanib risk mukofoti (`risk primi`) pasayadi, davlatning qarz jalb qilish qiymati tushadi, ijobiy real daromadlilik va bashorat qilinuvchanlik ortib qisqa muddatli kapital o‘rniga to‘g‘ridan-to‘g‘ri xorijiy investitsiya keladi hamda valyuta volatilligi kamayadi",
+          "Byudjet taqchilligi kengayishi hisobiga ichki talab kuchayadi, natijada devalvatsiya tezlashib davlat obligatsiyalari foizlari keskin oshadi",
+          "Monetar siyosat fiskal siyosatga muhtoj bo‘lmagan holda yolg‘iz o‘zi qisqa muddatli spekulyativ kapitalni cheksiz ko‘paytiradi",
+          "Risk mukofoti oshgani sayin G‘aznachilikning qarz jalb qilish qiymati avtomatik ravishda nolga tushadi"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida `bütçe disiplini` → `kredi notu` yaxshilanishi → `risk primi` va `borçlanma maliyeti` pasayishi → `öngörülebilirlik` + `reel getiri` → `doğrudan yabancı yatırım` → `kur oynaklığı` kamayishi zanjiri izchil bayon etilgan.",
+        "explanationRu": "В 3-м абзаце описана цепочка: бюджетная дисциплина → улучшение рейтинга → снижение премии за риск и стоимости заимствования → предсказуемость и реальная доходность → приток ПИИ и снижение волатильности курса.",
+        "explanations": [
+          "To‘g‘ri! Barcha makromoliyaviy sabab-oqibat zanjiri matnga 100% mos.",
+          "Matnda aynan byudjet taqchilligini toraytirish va devalvatsiya bosimini kamaytirish haqida so‘z boradi.",
+          "Matnning 3-xatboshisi «para politikası tek başına mucize yaratamaz» deb boshlanadi.",
+          "`risk primi` oshganda emas, pasayganda `borçlanma maliyeti` tushadi."
+        ]
+      },
+      {
+        "id": "q_tr_c1_16_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 4-xatboshisiga ko‘ra, qattiqlashtirish siyosati nima uchun «iki ucu keskin bıçak» deb baholangan va «yumuşak iniş» uchun eng katta xavf (`kırılganlık`) nimada?",
+        "textRu": "Почему в 4-м абзаце цикл ужесточения назван «палкой о двух концах» (`iki ucu keskin bıçak`) и в чём главная уязвимость (`kırılganlık`) для мягкой посадки?",
+        "options": [
+          "Ichki talabning sovishi tashqi savdo taqchilligini toraytirsa-da, sanoat ishlab chiqarishi va kompaniyalar foyda marjasiga bosim qiladi; eng katta xavf esa ma’lumotlar pishib yetilmay turib barvaqt yumshatishga o‘tish va bozor ishonchini yo‘qotishdir",
+          "Ichki talabning sovishi tashqi savdo taqchilligini keskin kengaytiradi; eng katta xavf esa tarkibiy islohotlarni juda tez amalga oshirishdir",
+          "Qattiqlashtirish faqat dividend to‘laydigan kompaniyalarga zarar yetkazadi; eng katta xavf esa inflyatsiyaning juda tez pasayib ketishidir",
+          "Yuqori foizlar barcha kompaniyalarning halka arz (`IPO`) sur’atini mislsiz oshiradi; eng katta xavf esa xorijiy investitsiyalarning haddan ortiq ko‘payishidir"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida bir tomondan `dış ticaret açığı` torayib `cari fazla` imkoni ochilishi, ikkinchi tomondan `sanayi üretimi`, `kapasite kullanım oranı` va `kâr marjı` bosim ostida qolishi; eng katta `kırılganlık` esa ma’lumotlar pishmasdan barvaqt yumshatishga (`erken gevşeme`) o‘tish ekani qayd etilgan.",
+        "explanationRu": "В 4-м абзаце показано противоречие: охлаждение внутреннего спроса сужает торговый дефицит, но давит на промпроизводство и маржу; главная уязвимость — преждевременное смягчение до закрепления данных.",
+        "explanations": [
+          "To‘g‘ri! Ham «iki ucu keskin bıçak» ziddiyati, ham eng katta zaiflik matndan aniq chiqarilgan.",
+          "Ichki talab sovishi tashqi savdo taqchilligini kengaytirmaydi, aksincha toraytiradi; tarkibiy islohotlar esa zarur shart sifatida ko‘rsatilgan.",
+          "Portfel menejerlari aynan muntazam `temettü` to‘lovchi kuchli kompaniyalarga yo‘nalishi aytilgan.",
+          "Yuqori foizda `halka arz` ishtahasi ko‘paymaydi, aksincha saralovchan (`seçici`) bo‘lib qoladi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_16_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "Makroiqtisodiy sharh jumlasida narxlarning mutlaq tushishi emas, balki inflyatsiya o‘sish sur’atining sekinlashuvini bildiruvchi aniq atamani yozing:",
+      "textRu": "Впишите точный макроэкономический термин, обозначающий замедление темпов роста цен (а не их абсолютное падение):",
+      "blankTemplate": "Fiyatların mutlak olarak düştüğü deflasyon yerine, fiyat artış hızının kalıcı biçimde yavaşladığı ___ patikasını güçlendirmek merkez bankasının temel önceliğidir.",
+      "acceptedAnswers": [
+        "dezenflasyon",
+        "Dezenflasyon"
+      ],
+      "explanation": "Narxlarning mutlaq pasayishi = `deflasyon`; narx o‘sish sur’atining barqaror sekinlashuvi esa `dezenflasyon` dir.",
+      "explanationRu": "Абсолютное снижение цен — `deflasyon`, а устойчивое замедление темпов инфляции — `dezenflasyon`.",
+      "wrongFeedback": "«Deflasyon» (narx tushishi) bilan chalkashtirmang: inflyatsiya sur’atining pasayishi — «dezenflasyon».",
+      "wrongFeedbackRu": "Не путайте с «deflasyon»: замедление темпов инфляции называется «dezenflasyon»."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_16_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "Siz xalqaro investitsiya jamg‘armasining makroiqtisodiy tahlilchisisiz. Markaziy bankning so‘nggi foiz qarori va «Piyasa Pusulası» podkastidagi bahslar asosida investorlar uchun kamida 200 so‘zlik choraklik turkcha tahliliy hisobot (`Çeyreklik Makroekonomik Değerlendirme ve Yatırımcı Özeti`) yozing: `sıkı para politikası`, `şahin duruş`, `sözlü yönlendirme`, `fiyatlamak`, `dezenflasyon` vs `deflasyon`, `baz etkisi`, `çekirdek enflasyon`, `bütçe disiplini`, `risk primi`, `reel getiri`, `sanayi üretimi`, `kâr marjı`, `yumuşak iniş` va `öngörülebilirlik` atamalarini hamda ehtiyotkor tahliliy uslubni (hedging) qo‘llang.",
+      "textRu": "Вы макроэкономический аналитик международного инвестфонда. По итогам решения центробанка и подкаста «Piyasa Pusulası» напишите квартальный аналитический брифинг для инвесторов (`Çeyreklik Makroekonomik Değerlendirme ve Yatırımcı Özeti`, минимум 200 слов) на турецком языке с использованием терминов `sıkı para politikası`, `şahin duruş`, `sözlü yönlendirme`, `fiyatlamak`, `dezenflasyon` vs `deflasyon`, `baz etkisi`, `çekirdek enflasyon`, `bütçe disiplini`, `risk primi`, `reel getiri`, `sanayi üretimi`, `kâr marjı`, `yumuşak iniş`, `öngörülebilirlik` и аналитического хеджирования.",
+      "contextSnippet": "Tuzilma: 1) Markaziy bank qarori va bozor reaksiyasi (`politika faizi`, `şahin duruş`, `sözlü yönlendirme`, `fiyatlamak`) → 2) Inflyatsiya va fiskal-tashqi muvozanat (`dezenflasyon` ≠ `deflasyon`, `baz etkisi`, `çekirdek enflasyon`, `bütçe disiplini`, `risk primi`, `reel getiri`) → 3) Real sektor xatarlari, yumshoq pasayish shartlari va portfel tavsiyasi (`sanayi üretimi`, `kâr marjı`, `arz şoku`, `yumuşak iniş`, `devlet tahvili`, `temettü`, `öngörülebilirlik`).",
+      "sampleResponse": "Sayın Yatırımcılar, Para Politikası Kurulunun politika faizini sabit tutma kararı piyasa beklentisiyle tam örtüşmüş olup finansal varlıklar tarafından günler öncesinden büyük ölçüde fiyatlanmıştır. Buna karşın karar metnindeki güçlü sözlü yönlendirme, merkez bankasının şahin duruşunu koruduğunu ve fiyat istikrarı kalıcı biçimde tesis edilmedikçe erken bir güvercin duruşa geçmeyeceğini ortaya koymaktadır. Bu tutarlılık, ülke risk priminde ölçülü bir gerilemeyi desteklerken devlet tahvili piyasasında pozitif reel getiri arayışındaki sermaye girişini ve uzun vadeli doğrudan yabancı yatırım ilgisini canlı tutmaktadır.\n\nEnflasyon dinamiklerini değerlendirirken deflasyon ile dezenflasyon ayrımını net tutmak gerekir. Zira hedefimiz fiyatların mutlak düşüşü değil, artış hızının sürdürülebilir biçimde yavaşlamasıdır. Önümüzdeki aylarda yıllık veriyi aşağı çeken baz etkisi zayıflayacağından, mevsimsellikten arındırılmış aylık çekirdek enflasyon eğilimi ile maliye politikası tarafındaki bütçe disiplini belirleyici olacaktır. Kamu harcamalarında denge korunduğu ve bütçe açığı daraltıldığı takdirde, kredi notu görünümü iyileşecek, kur oynaklığı sınırlanacak ve Hazinenin borçlanma maliyeti kademeli olarak düşecektir.\n\nReel sektör cephesinde ise tablo temkinli iyimserlik gerektirmektedir. Sıkı likidite iç talebi soğutup dış ticaret açığını daraltsa ve ödemeler dengesinde dönemsel cari fazla potansiyeli yaratsa da sanayi üretimi, kapasite kullanım oranı ve ihracatçı şirketlerin kâr marjı çeyreklik bazda baskı altındadır. Küresel emtia fiyatlarında yeni bir arz şoku yaşanmadığı ve yapısal reform gündemi korunduğu sürece, sert bir resesyona girmeden yumuşak iniş olasılığı hâlâ güçlüdür. Bu aşamada portföy stratejisinde öngörülebilirlik netleşene dek dengeli devlet tahvili ağırlığı ile düzenli temettü ödeyen nakit akışı güçlü şirketlerin birleştirilmesini en rasyonel yaklaşım olarak görmekteyiz.",
+      "rubricCriteria": [
+        {
+          "id": "c1_16_w_c1",
+          "labelUz": "Kamida 200 ta turkcha so‘z va institutsional investorlar brifingi uslubi mantiqiy bo‘limlar bilan izchil saqlangan",
+          "labelRu": "Минимум 200 турецких слов и выдержанный стиль аналитического брифинга для инвесторов"
+        },
+        {
+          "id": "c1_16_w_c2",
+          "labelUz": "Markaziy bank kommunikatsiyasi (`şahin duruş`, `sözlü yönlendirme`, `fiyatlamak`) va inflyatsiya farqlari (`dezenflasyon` ≠ `deflasyon`, `baz etkisi`, `çekirdek enflasyon`) aniq tahlil qilingan",
+          "labelRu": "Точно разобраны сигналы центробанка (`şahin duruş`, `sözlü yönlendirme`, `fiyatlamak`) и инфляционные нюансы (`dezenflasyon` ≠ `deflasyon`, `baz etkisi`, `çekirdek enflasyon`)"
+        },
+        {
+          "id": "c1_16_w_c3",
+          "labelUz": "Fiskal muvozanat (`bütçe disiplini`, `risk primi`, `reel getiri`), real sektor bosimi (`sanayi üretimi`, `kâr marjı`) va portfel tavsiyasi (`devlet tahvili`, `temettü`, `yumuşak iniş`) muvozanatli bog‘langan",
+          "labelRu": "Сбалансированно увязаны фискальный баланс, давление на реальный сектор и портфельная рекомендация"
+        },
+        {
+          "id": "c1_16_w_c4",
+          "labelUz": "Ehtiyotkor tahliliy hedging (`-madıkça`, `-dığı takdirde`, `temkinli iyimserlik`) va TDK imlosi (`kâr marjı`, `hâlâ`, `;`) benuqson qo‘llangan",
+          "labelRu": "Безупречно применены аналитическое хеджирование и орфография TDK (`kâr marjı`, `hâlâ`, `;`)"
+        }
+      ],
+      "explanation": "Namunaviy choraklik sharh 230 dan ortiq so‘zdan iborat bo‘lib, monetar siyosat, inflyatsiya tahlili, fiskal intizom va investor strategiyasini C1 darajada mukammal sintez qiladi.",
+      "explanationRu": "Образец квартального обзора объёмом свыше 230 слов синтезирует монетарную политику, инфляционный анализ, бюджетную дисциплину и инвестиционную стратегию на уровне C1."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_16_trap",
+      "skillDomain": "listening",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "Quyidagi moliyaviy sharh jumlasida o‘zbekcha yalancı eş değerlar va tushuncha chalkashliklari («emtia» ≠ imtiyoz, «kar» ≠ kâr, «deflasyon» ≠ dezenflasyon, «dividend / IPO» kalkalari) tufayli beshta xato bor. Iqtisodiy va TDK jihatdan 100% to‘g‘ri variantni tanlang:",
+      "textRu": "В следующем предложении финансового обзора допущено пять ошибок из-за ложных друзей и терминологической путаницы («emtia», «kar», «deflasyon», «dividend / IPO»). Выберите единственный безупречный вариант:",
+      "sentenceWithError": "Vergi emtiası sayesinde şirketlerin kar marjı yükseldi; fiyat artış hızının yavaşladığı bu deflasyon döneminde düzenli dividend ödeyen firmaların IPO süreci hızlandı.",
+      "options": [
+        "Vergi muafiyeti ve emtia fiyatlarındaki denge sayesinde şirketlerin kâr marjı yükseldi; fiyat artış hızının yavaşladığı bu dezenflasyon döneminde düzenli temettü ödeyen firmaların halka arz süreci hızlandı.",
+        "Vergi emtiası sayesinde şirketlerin kâr marjı yükseldi; fiyat artış hızının yavaşladığı bu dezenflasyon döneminde düzenli temettü ödeyen firmaların halka arz süreci hızlandı.",
+        "Vergi muafiyeti sayesinde şirketlerin kar marjı yükseldi; fiyat artış hızının yavaşladığı bu deflasyon döneminde düzenli temettü ödeyen firmaların halka arz süreci hızlandı.",
+        "Vergi muafiyeti sayesinde şirketlerin kâr marjı yükseldi; fiyat artış hızının yavaşladığı bu stagflasyon döneminde düzenli dividend ödeyen firmaların IPO süreci hızlandı."
+      ],
+      "correctIndex": 0,
+      "explanation": "Besh tuzatish: 1) soliq imtiyozi = `vergi muafiyeti` (`emtia` — birja xomashyosi!); 2) foyda marjasi = sirkumfleksli `kâr marjı` (`kar` — qor!); 3) narx o‘sish sur’ati sekinlashuvi = `dezenflasyon` (`deflasyon` — narx tushishi); 4) dividend = `temettü`; 5) IPO = `halka arz`.",
+      "explanationRu": "Пять исправлений: 1) налоговая льгота = `vergi muafiyeti` (`emtia` — сырьё); 2) маржа прибыли = `kâr marjı` с циркумфлексом; 3) замедление инфляции = `dezenflasyon`; 4) дивиденды = `temettü`; 5) IPO = `halka arz`.",
+      "explanations": [
+        "To‘g‘ri! Barcha besh moliyaviy atama va sirkumfleks (`kâr`) 100% benuqson.",
+        "«vergi emtiası» xatosi saqlangan — `emtia` imtiyoz emas, birja xomashyosidir.",
+        "«kar marjı» (sirkumflekssiz — qor!) va «deflasyon» (`dezenflasyon` bo‘lishi kerak) xatolari qolgan.",
+        "«stagflasyon» (turg‘unlik + yuqori inflyatsiya), «dividend» va «IPO» kalkalari noto‘g‘ri."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_16_001",
+      "lemma": "makroekonomi",
+      "pos": "isim",
+      "uz": "makroiqtisodiyot",
+      "ru": "макроэкономика",
+      "exampleTr": "Haftalık ekonomi yayınında konuk uzmanlar küresel makroekonomi dinamiklerinin gelişen piyasalara etkisini değerlendirdi.",
+      "exampleUz": "Haftalik iqtisodiy dasturda mehmon ekspertlar global makroiqtisodiyot dinamikasining rivojlanayotgan bozorlarga ta’sirini baholadilar.",
+      "exampleRu": "В еженедельном экономическом выпуске приглашённые эксперты оценили влияние глобальной макроэкономики на развивающиеся рынки.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_002",
+      "lemma": "gayrisafi yurt içi hasıla",
+      "pos": "tamlama",
+      "uz": "yalpi ichki mahsulot (YaIM)",
+      "ru": "валовой внутренний продукт (ВВП)",
+      "exampleTr": "Açıklanan verilere göre gayrisafi yurt içi hasıla yılın üçüncü çeyreğinde hizmet sektörünün katkısıyla yüzde üç büyüdü.",
+      "exampleUz": "E’lon qilingan ma’lumotlarga ko‘ra, yalpi ichki mahsulot yilning uchinchi choragida xizmatlar sohasi hisobiga uch foizga o‘sdi.",
+      "exampleRu": "По опубликованным данным, валовой внутренний продукт в третьем квартале вырос на три процента за счёт сектора услуг.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_003",
+      "lemma": "maliye politikası",
+      "pos": "tamlama",
+      "uz": "byudjet-soliq (fiskal) siyosat",
+      "ru": "фискальная (бюджетно-налоговая) политика",
+      "exampleTr": "Enflasyonla mücadelede kalıcı sonuç alınabilmesi için para politikası ile maliye politikasının eş güdümlü ilerlemesi gerekir.",
+      "exampleUz": "Inflyatsiyaga qarshi kurashda barqaror natijaga erishish uchun pul siyosati va byudjet-soliq siyosati uyg‘un borishi kerak.",
+      "exampleRu": "Для устойчивых результатов в борьбе с инфляцией денежно-кредитная и фискальная политика должны действовать согласованно.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_004",
+      "lemma": "sıkı para politikası",
+      "pos": "tamlama",
+      "uz": "qattiq pul-kredit siyosati",
+      "ru": "жёсткая денежно-кредитная политика",
+      "exampleTr": "Merkez bankasının uyguladığı sıkı para politikası kredi büyümesini yavaşlatarak iç talebi dengelemeyi hedefliyor.",
+      "exampleUz": "Markaziy bank yuritayotgan qattiq pul-kredit siyosati kredit o‘sishini sekinlashtirib, ichki talabni muvozanatlashtirishni maqsad qilgan.",
+      "exampleRu": "Жёсткая денежно-кредитная политика центрального банка нацелена на замедление роста кредитования и балансировку внутреннего спроса.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_005",
+      "lemma": "politika faizi",
+      "pos": "tamlama",
+      "uz": "asosiy foiz stavkasi",
+      "ru": "ключевая процентная ставка",
+      "exampleTr": "Piyasa katılımcılarının büyük çoğunluğu bu ayki toplantıda politika faizinin sabit tutulmasını bekliyor.",
+      "exampleUz": "Bozor ishtirokchilarining katta qismi shu oydagi yig‘ilishda asosiy foiz stavkasi o‘zgarishsiz qolishini kutmoqda.",
+      "exampleRu": "Большинство участников рынка ожидает сохранения ключевой процентной ставки без изменений на заседании в этом месяце.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_006",
+      "lemma": "çekirdek enflasyon",
+      "pos": "tamlama",
+      "uz": "bazaviy inflyatsiya",
+      "ru": "базовая инфляция",
+      "exampleTr": "Enerji ve işlenmemiş gıda hariç hesaplanan çekirdek enflasyon fiyat artışlarının ana eğilimini daha net yansıtır.",
+      "exampleUz": "Energiya va qayta ishlanmagan oziq-ovqatsiz hisoblanadigan bazaviy inflyatsiya narxlar o‘sishining asosiy yo‘nalishini aniqroq aks ettiradi.",
+      "exampleRu": "Базовая инфляция, рассчитываемая без учёта энергии и необработанных продуктов питания, точнее отражает устойчивый тренд цен.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_007",
+      "lemma": "dezenflasyon",
+      "pos": "isim",
+      "uz": "dezinflatsiya (inflyatsiya sur’atining pasayishi)",
+      "ru": "дезинфляция (замедление темпов инфляции)",
+      "exampleTr": "Analistlere göre dezenflasyon sürecinin hızlanması hizmet fiyatlarındaki katılığın kırılmasına bağlıdır.",
+      "exampleUz": "Tahlilchilar fikricha, dezinflatsiya jarayonining tezlashishi xizmat narxlaridagi qattiqlik yumshashiga bog‘liq.",
+      "exampleRu": "По мнению аналитиков, ускорение процесса дезинфляции зависит от преодоления жёсткости цен в сфере услуг.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_008",
+      "lemma": "stagflasyon",
+      "pos": "isim",
+      "uz": "stagflatsiya (iqtisodiy turg‘unlik va yuqori inflyatsiya)",
+      "ru": "стагфляция (застой при высокой инфляции)",
+      "exampleTr": "Üretimin duraksadığı bir dönemde maliyetlerin hızla artması birçok ekonomide stagflasyon endişesini büyüttü.",
+      "exampleUz": "Ishlab chiqarish sustlashgan davrda xarajatlarning tez oshishi ko‘plab iqtisodiyotlarda stagflatsiya xavotirini kuchaytirdi.",
+      "exampleRu": "Быстрый рост издержек на фоне замедления производства усилил опасения стагфляции во многих экономиках.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_009",
+      "lemma": "resesyon",
+      "pos": "isim",
+      "uz": "retsessiya, iqtisodiy pasayish",
+      "ru": "рецессия, экономический спад",
+      "exampleTr": "Üst üste iki çeyrek negatif büyüme kaydeden bölge ekonomisi teknik olarak resesyon dönemine girdi.",
+      "exampleUz": "Ketma-ket ikki chorak manfiy o‘sish qayd etgan mintaqa iqtisodiyoti texnik jihatdan retsessiya davriga kirdi.",
+      "exampleRu": "Зафиксировав отрицательный рост два квартала подряд, региональная экономика технически вошла в рецессию.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_010",
+      "lemma": "deflasyon",
+      "pos": "isim",
+      "uz": "deflatsiya (narxlar umumiy darajasining pasayishi)",
+      "ru": "дефляция (общее снижение уровня цен)",
+      "exampleTr": "Uzun süreli deflasyon tüketicilerin harcamalarını ertelemesine yol açarak ekonomik canlılığı zayıflatabilir.",
+      "exampleUz": "Uzoq davom etgan deflatsiya iste’molchilarni xarajatlarni kechiktirishga undab, iqtisodiy faollikni susaytirishi mumkin.",
+      "exampleRu": "Затяжная дефляция может побудить потребителей откладывать покупки и тем самым ослабить экономическую активность.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_011",
+      "lemma": "bütçe açığı",
+      "pos": "tamlama",
+      "uz": "byudjet taqchilligi (defitsiti)",
+      "ru": "бюджетный дефицит",
+      "exampleTr": "Kamu harcamalarındaki artış nedeniyle genişleyen bütçe açığının yeni vergi düzenlemeleriyle dengelenmesi planlanıyor.",
+      "exampleUz": "Davlat xarajatlari oshishi sabab kengaygan byudjet taqchilligini yangi soliq choralari bilan muvozanatlash rejalashtirilmoqda.",
+      "exampleRu": "Расширившийся из-за роста госрасходов бюджетный дефицит планируется сбалансировать за счёт новых налоговых мер.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_012",
+      "lemma": "bütçe disiplini",
+      "pos": "tamlama",
+      "uz": "byudjet intizomi",
+      "ru": "бюджетная дисциплина",
+      "exampleTr": "Orta vadeli programda bütçe disiplininin korunması yatırımcı güvenini artıran en temel çıpa olarak öne çıkarılıyor.",
+      "exampleUz": "O‘rta muddatli dasturda byudjet intizomini saqlash investorlar ishonchini oshiruvchi asosiy tayanch sifatida ko‘rsatilmoqda.",
+      "exampleRu": "В среднесрочной программе сохранение бюджетной дисциплины выделяется как главный якорь доверия инвесторов.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_013",
+      "lemma": "cari fazla",
+      "pos": "tamlama",
+      "uz": "joriy hisob profitsiti (ortiqchaligi)",
+      "ru": "профицит текущего счёта",
+      "exampleTr": "Turizm gelirlerindeki güçlü artış ve enerji ithalatının gerilemesi yaz aylarında cari fazla verilmesini sağladı.",
+      "exampleUz": "Turizm daromadlarining kuchli o‘sishi va energiya importi qisqarishi yoz oylarida joriy hisob profitsitiga erishishni ta’minladi.",
+      "exampleRu": "Уверенный рост доходов от туризма и снижение импорта энергоносителей обеспечили профицит текущего счёта в летние месяцы.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_014",
+      "lemma": "ödemeler dengesi",
+      "pos": "tamlama",
+      "uz": "to‘lov balansi",
+      "ru": "платёжный баланс",
+      "exampleTr": "Ödemeler dengesi istatistikleri bir ülkenin dış dünyayla yürüttüğü mal, hizmet ve sermaye akışlarını özetler.",
+      "exampleUz": "To‘lov balansi statistikasi mamlakatning tashqi dunyo bilan tovar, xizmat va kapital oqimlarini umumlashtiradi.",
+      "exampleRu": "Статистика платёжного баланса обобщает потоки товаров, услуг и капитала между страной и остальным миром.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_015",
+      "lemma": "dış ticaret açığı",
+      "pos": "tamlama",
+      "uz": "tashqi savdo taqchilligi",
+      "ru": "дефицит внешней торговли",
+      "exampleTr": "Yüksek katma değerli ürün ihracatının payı arttıkça dış ticaret açığının kademeli olarak daralması öngörülüyor.",
+      "exampleUz": "Yuqori qo‘shilgan qiymatli mahsulot eksporti ulushi ortgani sayin tashqi savdo taqchilligi bosqichma-bosqich qisqarishi prognoz qilinmoqda.",
+      "exampleRu": "По мере роста доли экспорта продукции с высокой добавленной стоимостью прогнозируется постепенное сокращение торгового дефицита.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_016",
+      "lemma": "kur oynaklığı",
+      "pos": "tamlama",
+      "uz": "valyuta kursi o‘zgaruvchanligi (volatilligi)",
+      "ru": "волатильность валютного курса",
+      "exampleTr": "Artan kur oynaklığı ithal girdi kullanan sanayi işletmelerinin uzun vadeli fiyatlama yapmasını güçleştiriyor.",
+      "exampleUz": "Valyuta kursi o‘zgaruvchanligining kuchayishi import xomashyosidan foydalanuvchi sanoat korxonalarining uzoq muddatli narx belgilashini qiyinlashtiradi.",
+      "exampleRu": "Рост волатильности валютного курса затрудняет долгосрочное ценообразование для предприятий, зависящих от импортного сырья.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_017",
+      "lemma": "devalüasyon",
+      "pos": "isim",
+      "uz": "devalvatsiya (valyuta qadrining tushirilishi)",
+      "ru": "девальвация",
+      "exampleTr": "Sabit kur rejimi uygulayan ülkelerde ani bir devalüasyon kısa vadede ihracatı desteklese de ithalat maliyetini yükseltir.",
+      "exampleUz": "Belgilangan kurs rejimini qo‘llovchi mamlakatlarda keskin devalvatsiya qisqa muddatda eksportni qo‘llab-quvvatlasa-da, import narxini oshiradi.",
+      "exampleRu": "В странах с фиксированным курсом резкая девальвация может краткосрочно поддержать экспорт, но повышает стоимость импорта.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_018",
+      "lemma": "likidite",
+      "pos": "isim",
+      "uz": "likvidlik (pul aylanma erkinligi)",
+      "ru": "ликвидность",
+      "exampleTr": "Küresel merkez bankaları piyasadaki fazla likiditeyi çekmek amacıyla açık piyasa işlemlerini sıkılaştırdı.",
+      "exampleUz": "Jahon markaziy banklari bozordagi ortiqcha likvidlikni tortib olish maqsadida ochiq bozor amaliyotlarini qattiqlashtirdi.",
+      "exampleRu": "Ведущие центральные банки ужесточили операции на открытом рынке, чтобы изъять избыточную ликвидность.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_019",
+      "lemma": "sermaye girişi",
+      "pos": "tamlama",
+      "uz": "kapital oqib kelishi",
+      "ru": "приток капитала",
+      "exampleTr": "Ülkenin makroekonomik görünümündeki iyileşmeyle birlikte tahvil piyasasına güçlü bir yabancı sermaye girişi gözlendi.",
+      "exampleUz": "Mamlakat makroiqtisodiy istiqboli yaxshilanishi bilan obligatsiyalar bozoriga xorijiy kapitalning kuchli oqib kelishi kuzatildi.",
+      "exampleRu": "На фоне улучшения макроэкономического прогноза на рынке облигаций зафиксирован мощный приток иностранного капитала.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_020",
+      "lemma": "sermaye çıkışı",
+      "pos": "tamlama",
+      "uz": "kapital chiqib ketishi",
+      "ru": "отток капитала",
+      "exampleTr": "Jeopolitik gerilimlerin tırmandığı dönemlerde gelişmekte olan piyasalardan güvenli limanlara doğru sermaye çıkışı hızlanır.",
+      "exampleUz": "Geosiyosiy keskinlik kuchaygan davrlarda rivojlanayotgan bozorlardan xavfsiz aktivlarga qarab kapital chiqib ketishi tezlashadi.",
+      "exampleRu": "В периоды обострения геополитической напряжённости ускоряется отток капитала с развивающихся рынков в защитные активы.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_021",
+      "lemma": "doğrudan yabancı yatırım",
+      "pos": "tamlama",
+      "uz": "to‘g‘ridan-to‘g‘ri xorijiy investitsiya",
+      "ru": "прямые иностранные инвестиции",
+      "exampleTr": "Kısa vadeli portföy akımlarından farklı olarak doğrudan yabancı yatırım istihdam ve teknoloji transferi açısından kalıcı fayda sağlar.",
+      "exampleUz": "Qisqa muddatli portfel oqimlaridan farqli ravishda to‘g‘ridan-to‘g‘ri xorijiy investitsiya bandlik va texnologiya transferi uchun barqaror foyda keltiradi.",
+      "exampleRu": "В отличие от краткосрочных портфельных потоков, прямые иностранные инвестиции приносят устойчивую пользу для занятости и трансфера технологий.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_022",
+      "lemma": "tahvil",
+      "pos": "isim",
+      "uz": "obligatsiya",
+      "ru": "облигация",
+      "exampleTr": "Şirket enerji yatırımlarını finanse etmek amacıyla beş yıl vadeli kurumsal tahvil ihracına hazırlanıyor.",
+      "exampleUz": "Kompaniya energetika loyihalarini moliyalashtirish maqsadida besh yillik korporativ obligatsiya chiqarishga tayyorlanmoqda.",
+      "exampleRu": "Для финансирования энергетических проектов компания готовится к выпуску пятилетних корпоративных облигаций.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_023",
+      "lemma": "devlet tahvili",
+      "pos": "tamlama",
+      "uz": "davlat obligatsiyasi",
+      "ru": "государственная облигация",
+      "exampleTr": "On yıllık devlet tahvili faizlerindeki geri çekilme enflasyon beklentilerinin iyileştiğine işaret etmektedir.",
+      "exampleUz": "O‘n yillik davlat obligatsiyalari daromadliligi pasayishi inflyatsiya kutilmalari yaxshilanayotganidan darak beradi.",
+      "exampleRu": "Снижение доходности десятилетних государственных облигаций свидетельствует об улучшении инфляционных ожиданий.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_024",
+      "lemma": "getiri",
+      "pos": "isim",
+      "uz": "daromadlilik, keltiriladigan foyda",
+      "ru": "доходность",
+      "exampleTr": "Yatırımcılar yüksek getiri arayışıyla hareket ederken varlık sınıfları arasındaki risk dengesini ihmal etmemelidir.",
+      "exampleUz": "Investorlar yuqori daromadlilik izlar ekan, aktiv turlari o‘rtasidagi risk muvozanatini e’tibordan chetda qoldirmasliklari kerak.",
+      "exampleRu": "Стремясь к высокой доходности, инвесторы не должны пренебрегать балансом рисков между классами активов.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_025",
+      "lemma": "reel getiri",
+      "pos": "tamlama",
+      "uz": "real (inflyatsiyadan tozalangan) daromadlilik",
+      "ru": "реальная доходность",
+      "exampleTr": "Mevduat faizleri beklenen enflasyonun üzerinde seyrettiğinde tasarruf sahipleri pozitif reel getiri elde eder.",
+      "exampleUz": "Omonat foizlari kutilayotgan inflyatsiyadan yuqori bo‘lganda jamg‘arma egalari ijobiy real daromadlilikka ega bo‘ladilar.",
+      "exampleRu": "Когда ставки по депозитам превышают ожидаемую инфляцию, вкладчики получают положительную реальную доходность.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_026",
+      "lemma": "risk primi",
+      "pos": "tamlama",
+      "uz": "risk mukofoti (ustamasi)",
+      "ru": "премия за риск",
+      "exampleTr": "Ülkenin beş yıllık risk primindeki düşüş uluslararası piyasalardan daha uygun koşullarla kaynak bulmayı kolaylaştırdı.",
+      "exampleUz": "Mamlakatning besh yillik risk mukofoti pasayishi xalqaro bozorlardan qulayroq shartlarda mablag‘ jalb qilishni osonlashtirdi.",
+      "exampleRu": "Снижение пятилетней премии за риск страны облегчило привлечение финансирования на международных рынках на более выгодных условиях.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_027",
+      "lemma": "kredi notu",
+      "pos": "tamlama",
+      "uz": "kredit reytingi",
+      "ru": "кредитный рейтинг",
+      "exampleTr": "Uluslararası derecelendirme kuruluşunun kredi notunu yükseltmesi borsa endeksinde hızlı bir alım dalgası başlattı.",
+      "exampleUz": "Xalqaro reyting agentligining kredit reytingini oshirishi birja indeksida tez xarid to‘lqinini boshlab berdi.",
+      "exampleRu": "Повышение кредитного рейтинга международным агентством вызвало волну активных покупок на фондовом рынке.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_028",
+      "lemma": "borçlanma maliyeti",
+      "pos": "tamlama",
+      "uz": "qarz jalb qilish qiymati",
+      "ru": "стоимость заимствования",
+      "exampleTr": "Küresel faiz oranlarının yüksek kalması özellikle dış finansmana bağımlı şirketlerin borçlanma maliyetini artırdı.",
+      "exampleUz": "Global foiz stavkalarining yuqori saqlanishi ayniqsa tashqi moliyaga bog‘liq kompaniyalarning qarz jalb qilish xarajatini oshirdi.",
+      "exampleRu": "Сохранение высоких мировых ставок увеличило стоимость заимствования особенно для компаний, зависящих от внешнего финансирования.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_029",
+      "lemma": "iç talep",
+      "pos": "tamlama",
+      "uz": "ichki talab",
+      "ru": "внутренний спрос",
+      "exampleTr": "Tüketici kredilerindeki kısıtlamaların ardından iç talepte kademeli bir soğuma işaretleri görülmeye başlandı.",
+      "exampleUz": "Iste’mol kreditlaridagi cheklovlardan so‘ng ichki talabda bosqichma-bosqich sovish belgilari ko‘rina boshladi.",
+      "exampleRu": "После ограничений на потребительское кредитование стали проявляться признаки постепенного охлаждения внутреннего спроса.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_030",
+      "lemma": "dış talep",
+      "pos": "tamlama",
+      "uz": "tashqi talab",
+      "ru": "внешний спрос",
+      "exampleTr": "Avrupa ekonomisindeki yavaşlama ihracat ağırlıklı üretim yapan sektörlerde dış talep görünümünü baskılıyor.",
+      "exampleUz": "Yevropa iqtisodiyotidagi sekinlashuv eksportga yo‘naltirilgan tarmoqlarda tashqi talab istiqboliga bosim o‘tkazmoqda.",
+      "exampleRu": "Замедление европейской экономики оказывает давление на перспективы внешнего спроса для экспортно ориентированных отраслей.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_031",
+      "lemma": "arz şoku",
+      "pos": "tamlama",
+      "uz": "taklif shoki (keskin tanqislik zarbasi)",
+      "ru": "шок предложения",
+      "exampleTr": "Küresel nakliye rotalarındaki aksaklıklar sanayi üretiminde yeni bir arz şoku yaşanabileceği tartışmasını alevlendirdi.",
+      "exampleUz": "Xalqaro yuk tashish yo‘nalishlaridagi uzilishlar sanoatda yangi taklif shoki yuz berishi mumkinligi haqidagi bahsni kuchaytirdi.",
+      "exampleRu": "Перебои на мировых транспортных маршрутах вновь обострили дискуссию о риске нового шока предложения в промышленности.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_032",
+      "lemma": "fiyat istikrarı",
+      "pos": "tamlama",
+      "uz": "narxlar barqarorligi",
+      "ru": "ценовая стабильность",
+      "exampleTr": "Merkez bankasının temel görevi olarak tanımlanan fiyat istikrarı uzun vadeli yatırım kararlarının ön koşuludur.",
+      "exampleUz": "Markaziy bankning asosiy vazifasi sifatida belgilangan narxlar barqarorligi uzoq muddatli investitsiya qarorlarining zarur shartidir.",
+      "exampleRu": "Ценовая стабильность, закреплённая как главная задача центрального банка, является необходимым условием долгосрочных инвестиций.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_033",
+      "lemma": "finansal istikrar",
+      "pos": "tamlama",
+      "uz": "moliyaviy barqarorlik",
+      "ru": "финансовая стабильность",
+      "exampleTr": "Bankacılık sisteminin sermaye yeterliliği oranı finansal istikrarın korunması açısından yakından izlenmektedir.",
+      "exampleUz": "Bank tizimining kapital yetarliligi darajasi moliyaviy barqarorlikni saqlash nuqtayi nazaridan yaqindan kuzatilmoqda.",
+      "exampleRu": "Коэффициент достаточности капитала банковской системы пристально отслеживается ради поддержания финансовой стабильности.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_034",
+      "lemma": "emtia",
+      "pos": "isim",
+      "uz": "birja xomashyosi, xomashyo tovarlari",
+      "ru": "сырьевые товары, биржевое сырьё",
+      "exampleTr": "Altın, petrol ve bakır gibi temel emtia piyasalarındaki sert hareketler küresel enflasyon projeksiyonlarını etkiler.",
+      "exampleUz": "Oltin, neft va mis kabi asosiy xomashyo bozorlaridagi keskin tebranishlar global inflyatsiya prognozlariga ta’sir qiladi.",
+      "exampleRu": "Резкие колебания на рынках базового сырья, таких как золото, нефть и медь, влияют на прогнозы мировой инфляции.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_035",
+      "lemma": "emtia fiyatları",
+      "pos": "tamlama",
+      "uz": "xomashyo narxlari",
+      "ru": "цены на сырьевые товары",
+      "exampleTr": "Küresel emtia fiyatlarındaki ılımlı seyir enerji ithalatçısı ülkelerin üretim maliyetlerini bir miktar hafifletti.",
+      "exampleUz": "Global xomashyo narxlarining mo‘tadil saqlanishi energiya import qiluvchi mamlakatlarning ishlab chiqarish xarajatlarini biroz yengillashtirdi.",
+      "exampleRu": "Умеренная динамика мировых цен на сырьё несколько снизила производственные издержки стран-импортёров энергии.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_036",
+      "lemma": "tüketici güven endeksi",
+      "pos": "tamlama",
+      "uz": "iste’molchi ishonchi indeksi",
+      "ru": "индекс потребительского доверия",
+      "exampleTr": "Son ankette tüketici güven endeksinin yüz eşiğinin altında kalması hane halkının harcama konusunda temkinli olduğunu gösteriyor.",
+      "exampleUz": "So‘nggi so‘rovda iste’molchi ishonchi indeksi yuzlik chegaradan pastda qolishi uy xo‘jaliklari xarajatda ehtiyotkor ekanini ko‘rsatmoqda.",
+      "exampleRu": "Нахождение индекса потребительского доверия ниже отметки сто указывает на осторожность домохозяйств в расходах.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_037",
+      "lemma": "sanayi üretimi",
+      "pos": "tamlama",
+      "uz": "sanoat ishlab chiqarishi",
+      "ru": "промышленное производство",
+      "exampleTr": "Yüksek teknolojili imalat kalemlerindeki toparlanma geçen ay sanayi üretimi verilerini beklentilerin üzerine taşıdı.",
+      "exampleUz": "Yuqori texnologiyali ishlab chiqarish tarmoqlaridagi tiklanish o‘tgan oyda sanoat ishlab chiqarishi ko‘rsatkichlarini kutilganidan yuqori olib chiqdi.",
+      "exampleRu": "Восстановление в высокотехнологичной обработке вывело показатели промышленного производства за прошлый месяц выше ожиданий.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_038",
+      "lemma": "kapasite kullanım oranı",
+      "pos": "tamlama",
+      "uz": "ishlab chiqarish quvvatlaridan foydalanish koeffitsiyenti",
+      "ru": "коэффициент загрузки производственных мощностей",
+      "exampleTr": "İmalat sanayisinde kapasite kullanım oranının yüzde yetmiş sekize gerilemesi sipariş akışındaki yavaşlamayı yansıtıyor.",
+      "exampleUz": "Qayta ishlash sanoatida quvvatlardan foydalanish darajasi yetmish sakkiz foizga tushishi buyurtmalar oqimi sekinlashganini aks ettiradi.",
+      "exampleRu": "Снижение загрузки мощностей в обрабатывающей промышленности до семидесяти восьми процентов отражает замедление притока заказов.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_039",
+      "lemma": "baz etkisi",
+      "pos": "tamlama",
+      "uz": "baza effekti (o‘tgan yilgi daraja ta’siri)",
+      "ru": "эффект базы",
+      "exampleTr": "Podcast sunucusu yıllık enflasyondaki keskin düşüşün önemli bir kısmının geçen yılki yüksek baz etkisinden kaynaklandığını vurguladı.",
+      "exampleUz": "Podkast boshlovchisi yillik inflyatsiyadagi keskin pasayishning muhim qismi o‘tgan yilgi yuqori baza effektidan kelib chiqqanini ta’kidladi.",
+      "exampleRu": "Ведущий подкаста подчеркнул, что значительная часть резкого снижения годовой инфляции объясняется высоким эффектом базы прошлого года.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_040",
+      "lemma": "mevsimsellikten arındırılmış",
+      "pos": "sıfat",
+      "uz": "mavsumiy omillardan tozalangan",
+      "ru": "сезонно скорректированный",
+      "exampleTr": "Aylık işsizlik verilerini doğru yorumlayabilmek için mevsimsellikten arındırılmış serilere bakmak daha sağlıklıdır.",
+      "exampleUz": "Oylik ishsizlik ko‘rsatkichlarini to‘g‘ri talqin qilish uchun mavsumiy omillardan tozalangan qatorlarga qarash aniqroq bo‘ladi.",
+      "exampleRu": "Для корректного анализа ежемесячной безработицы надёжнее ориентироваться на сезонно скорректированные ряды.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_041",
+      "lemma": "çeyreklik bazda",
+      "pos": "zarf",
+      "uz": "choraklik asosda (oldingi chorakka nisbatan)",
+      "ru": "в поквартальном выражении",
+      "exampleTr": "Yıllık büyüme yüksek görünse de ekonomi çeyreklik bazda bir önceki döneme kıyasla sınırlı bir ivme kaydetti.",
+      "exampleUz": "Yillik o‘sish yuqori ko‘rinsa-da, iqtisodiyot choraklik asosda avvalgi davrga nisbatan cheklangan sur’at qayd etdi.",
+      "exampleRu": "Хотя годовой рост выглядит высоким, в поквартальном выражении экономика показала сдержанную динамику к прошлому периоду.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_042",
+      "lemma": "öncü gösterge",
+      "pos": "tamlama",
+      "uz": "ilg‘or (oldindan darak beruvchi) indikator",
+      "ru": "опережающий индикатор",
+      "exampleTr": "Satın alma yöneticileri endeksi büyüme eğilimini aylar öncesinden haber veren güvenilir bir öncü gösterge sayılır.",
+      "exampleUz": "Xarid menejerlari indeksi o‘sish tendensiyasini bir necha oy oldin bildiruvchi ishonchli ilg‘or indikator hisoblanadi.",
+      "exampleRu": "Индекс деловой активности считается надёжным опережающим индикатором, заранее сигнализирующим о динамике роста.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_043",
+      "lemma": "yapısal reform",
+      "pos": "tamlama",
+      "uz": "tarkibiy islohot",
+      "ru": "структурная реформа",
+      "exampleTr": "Ekonomistler verimliliği artıran yapısal reformlar olmadan yalnızca faiz kararlarıyla kalıcı refah sağlanamayacağını savunuyor.",
+      "exampleUz": "Iqtisodchilar unumdorlikni oshiruvchi tarkibiy islohotlarsiz faqat foiz qarorlari bilan barqaror farovonlikka erishib bo‘lmasligini ta’kidlamoqda.",
+      "exampleRu": "Экономисты утверждают, что без структурных реформ, повышающих производительность, одними решениями по ставкам устойчивого роста не добиться.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_044",
+      "lemma": "yumuşak iniş",
+      "pos": "tamlama",
+      "uz": "yumshoq pasayish (inqirozsiz sovitish)",
+      "ru": "мягкая посадка (экономики)",
+      "exampleTr": "İstihdamda sert kayıplar yaşamadan enflasyonu aşağı çekebilmek merkez bankalarının hedeflediği yumuşak iniş senaryosudur.",
+      "exampleUz": "Bandlikda keskin yo‘qotishlarsiz inflyatsiyani pasaytira olish markaziy banklar ko‘zlagan yumshoq pasayish ssenariysidir.",
+      "exampleRu": "Снижение инфляции без резкого роста безработицы представляет собой сценарий мягкой посадки, к которому стремятся центробанки.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_045",
+      "lemma": "kırılganlık",
+      "pos": "isim",
+      "uz": "zaiflik, tashqi zarbalarga sezuvchanlik",
+      "ru": "уязвимость, хрупкость",
+      "exampleTr": "Kısa vadeli dış borç stokunun yüksek olması ekonominin küresel faiz şoklarına karşı kırılganlığını artırır.",
+      "exampleUz": "Qisqa muddatli tashqi qarz hajmining yuqoriligi iqtisodiyotning global foiz shoklariga nisbatan zaifligini oshiradi.",
+      "exampleRu": "Высокий объём краткосрочного внешнего долга повышает уязвимость экономики к глобальным процентным шокам.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_046",
+      "lemma": "fiyatlamak",
+      "pos": "fiil",
+      "uz": "(bozor) kutilmani narxlarda aks ettirmoq",
+      "ru": "закладывать в цену (о рынке)",
+      "exampleTr": "Hisse piyasası yılın ikinci yarısında beklenen faiz indirimlerini haftalar öncesinden fiyatlamaya başlamıştı.",
+      "exampleUz": "Aksiyalar bozori yilning ikkinchi yarmida kutilayotgan foiz pasayishlarini bir necha hafta oldin narxlarda aks ettira boshlagan edi.",
+      "exampleRu": "Фондовый рынок за несколько недель заранее начал закладывать в котировки ожидаемое снижение ставок во втором полугодии.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_047",
+      "lemma": "öngörülebilirlik",
+      "pos": "isim",
+      "uz": "bashorat qilinuvchanlik, oldindan ko‘ra bilish imkoni",
+      "ru": "предсказуемость",
+      "exampleTr": "Vergi mevzuatında ve kur politikasında öngörülebilirlik sağlandığında sanayiciler yeni fabrika yatırımlarını hızlandırır.",
+      "exampleUz": "Soliq qonunchiligi va valyuta siyosatida bashorat qilinuvchanlik ta’minlanganda sanoatchilar yangi zavod investitsiyalarini tezlashtiradi.",
+      "exampleRu": "При обеспечении предсказуемости налогового законодательства и валютной политики промышленники ускоряют запуск новых производств.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_048",
+      "lemma": "şahin duruş",
+      "pos": "tamlama",
+      "uz": "qattiqqo‘l (inflyatsiyaga qarshi keskin) pozitsiya",
+      "ru": "ястребиная позиция (в денежной политике)",
+      "exampleTr": "Para politikası metnindeki şahin duruş bankanın gerekirse ilave sıkılaştırmadan çekinmeyeceği mesajını verdi.",
+      "exampleUz": "Pul siyosati bayonotidagi qattiqqo‘l pozitsiya bank zarur bo‘lsa qo‘shimcha qattiqlashtirishdan qaytmasligi signalini berdi.",
+      "exampleRu": "Ястребиная риторика заявления по монетарной политике дала сигнал о готовности регулятора к дополнительному ужесточению.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_049",
+      "lemma": "güvercin duruş",
+      "pos": "tamlama",
+      "uz": "yumshoq (o‘sishni rag‘batlantiruvchi) pozitsiya",
+      "ru": "голубиная позиция (в денежной политике)",
+      "exampleTr": "Başkanın basın toplantısındaki güvercin duruşu tahvil getirilerinin gün içinde hızla gevşemesine yol açtı.",
+      "exampleUz": "Raisning matbuot anjumanidagi yumshoq pozitsiyasi obligatsiya daromadliligi kun davomida tez pasayishiga olib keldi.",
+      "exampleRu": "Голубиный тон главы регулятора на пресс-конференции привёл к быстрому снижению доходности облигаций в течение дня.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_050",
+      "lemma": "sözlü yönlendirme",
+      "pos": "tamlama",
+      "uz": "og‘zaki yo‘naltirish (markaziy bank kommunikatsiya vositasi)",
+      "ru": "вербальная интервенция, ориентир политики (forward guidance)",
+      "exampleTr": "Merkez bankaları yalnızca faiz adımlarıyla değil tutarlı sözlü yönlendirme yoluyla da piyasa beklentilerini şekillendirir.",
+      "exampleUz": "Markaziy banklar nafaqat foiz qarorlari, balki izchil og‘zaki yo‘naltirish orqali ham bozor kutilmalarini shakllantiradi.",
+      "exampleRu": "Центробанки формируют ожидания рынков не только изменением ставок, но и последовательными вербальными ориентирами.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_051",
+      "lemma": "piyasa beklentisi",
+      "pos": "tamlama",
+      "uz": "bozor kutilmasi",
+      "ru": "рыночные ожидания",
+      "exampleTr": "Açıklanan çeyrek kârı piyasa beklentisinin üzerinde gelince şirketin hisseleri seans açılışında değer kazandı.",
+      "exampleUz": "E’lon qilingan choraklik foyda bozor kutilmasidan yuqori chiqqach, kompaniya aksiyalari sessiya ochilishida qimmatlashdi.",
+      "exampleRu": "Поскольку квартальная прибыль превзошла рыночные ожидания, акции компании выросли на открытии торгов.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_052",
+      "lemma": "temettü",
+      "pos": "isim",
+      "uz": "dividend (aksiyadorlarga taqsimlanadigan foyda)",
+      "ru": "дивиденд",
+      "exampleTr": "Düzenli temettü dağıtan şirketler özellikle uzun vadeli kurumsal fonların portföylerinde öncelikli yer tutar.",
+      "exampleUz": "Muntazam dividend to‘lovchi kompaniyalar ayniqsa uzoq muddatli institutsional fondlar portfelida ustuvor o‘rin egallaydi.",
+      "exampleRu": "Компании, регулярно выплачивающие дивиденды, занимают приоритетное место в портфелях долгосрочных институциональных фондов.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_053",
+      "lemma": "halka arz",
+      "pos": "tamlama",
+      "uz": "aksiyalarni ommaviy joylashtirish (IPO)",
+      "ru": "первичное публичное размещение акций (IPO)",
+      "exampleTr": "Teknoloji şirketi halka arz gelirinin yarısını yeni veri merkezi yatırımlarına ayıracağını izahnamede duyurdu.",
+      "exampleUz": "Texnologiya kompaniyasi aksiyalarni ommaviy joylashtirishdan tushgan mablag‘ning yarmini yangi ma’lumotlar markaziga yo‘naltirishini ma’lum qildi.",
+      "exampleRu": "Технологическая компания объявила в проспекте, что направит половину средств от IPO на строительство нового дата-центра.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_054",
+      "lemma": "portföy",
+      "pos": "isim",
+      "uz": "investitsiya portfeli",
+      "ru": "инвестиционный портфель",
+      "exampleTr": "Dalgalı dönemlerde riski dağıtmak için portföyün farklı sektörlere ve sabit getirili araçlara bölünmesi önerilir.",
+      "exampleUz": "Tebranishli davrlarda riskni taqsimlash uchun portfelni turli tarmoqlar va barqaror daromadli vositalarga bo‘lish tavsiya etiladi.",
+      "exampleRu": "В периоды волатильности для снижения риска рекомендуется диверсифицировать портфель по отраслям и инструментам с фиксированным доходом.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_055",
+      "lemma": "kâr marjı",
+      "pos": "tamlama",
+      "uz": "foyda marjasi",
+      "ru": "маржа прибыли",
+      "exampleTr": "Ham madde fiyatlarındaki artışın satış fiyatlarına tam yansıtılamaması perakende zincirlerinin kâr marjını daralttı.",
+      "exampleUz": "Xomashyo narxlari o‘sishini sotuv narxlariga to‘liq o‘tkaza olmaslik chakana savdo tarmoqlarining foyda marjasini qisqartirdi.",
+      "exampleRu": "Невозможность полностью переложить рост цен на сырьё в розничные цены сузила маржу прибыли торговых сетей.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_16_056",
+      "lemma": "ekonomik görünüm",
+      "pos": "tamlama",
+      "uz": "iqtisodiy istiqbol / prognoz",
+      "ru": "экономический прогноз, перспективы экономики",
+      "exampleTr": "Yayımlanan üç aylık ekonomik görünüm raporu yıl sonu büyüme tahminini aşağı yönlü revize etmiştir.",
+      "exampleUz": "E’lon qilingan choraklik iqtisodiy istiqbol hisoboti yil yakuni o‘sish prognozini pastga tomon qayta ko‘rib chiqdi.",
+      "exampleRu": "Опубликованный квартальный обзор экономических перспектив пересмотрел прогноз годового роста в сторону понижения.",
+      "topic": "Makroiqtisodiy sharh va moliyaviy tahlil podkastini tinglash",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_16_1",
+      "front": "Çekirdek enflasyon",
+      "ipa": "[çe-kir-DEK enf-las-yon]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Bazaviy inflyatsiya (energiya va oziq-ovqat tebranishlaridan tozalangan asosiy tendensiya)",
+      "backRu": "базовая инфляция",
+      "example": "Enerji ve gıda hariç hesaplanan çekirdek enflasyon, fiyatların kalıcı eğilimini daha net yansıtır.",
+      "exampleUz": "Energiya va oziq-ovqatsiz hisoblanadigan bazaviy inflyatsiya narxlarning barqaror tendensiyasini aniqroq aks ettiradi.",
+      "exampleRu": "Базовая инфляция без учёта энергии и продовольствия точнее отражает устойчивый тренд цен."
+    },
+    {
+      "id": "fc_tr_c1_16_2",
+      "front": "Dezenflasyon",
+      "ipa": "[de-zenf-las-YON]",
+      "partOfSpeech": "isim",
+      "backUz": "Dezinflatsiya (narxlar tushishi emas, inflyatsiya o‘sish sur’atining pasayishi)",
+      "backRu": "дезинфляция (замедление темпов инфляции)",
+      "example": "Dezenflasyon süreci fiyatların mutlak düşüşünü değil, yıllık artış hızının kademeli yavaşlamasını ifade eder.",
+      "exampleUz": "Dezinflatsiya jarayoni narxlarning mutlaq pasayishini emas, yillik o‘sish sur’atining bosqichma-bosqich sekinlashuvini bildiradi.",
+      "exampleRu": "Дезинфляция означает не падение цен, а постепенное замедление темпов их годового роста."
+    },
+    {
+      "id": "fc_tr_c1_16_3",
+      "front": "Baz etkisi",
+      "ipa": "[BAZ et-ki-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Baza effekti (o‘tgan yilgi yuqori yoki past darajaning joriy yillik ko‘rsatkichga statistik ta’siri)",
+      "backRu": "эффект базы",
+      "example": "Yıllık enflasyondaki hızlı düşüşün önemli bir bölümü geçen yılın yüksek rakamlarından doğan baz etkisinden kaynaklandı.",
+      "exampleUz": "Yillik inflyatsiyadagi tez pasayishning katta qismi o‘tgan yilgi yuqori ko‘rsatkichlardan kelib chiqqan baza effektiga bog‘liq bo‘ldi.",
+      "exampleRu": "Значительная часть быстрого снижения годовой инфляции объяснялась эффектом базы от высоких цифр прошлого года."
+    },
+    {
+      "id": "fc_tr_c1_16_4",
+      "front": "Şahin duruş",
+      "ipa": "[şa:-HİN du-ruş]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Qattiqqo‘l pozitsiya (markaziy bankning inflyatsiyaga qarshi yuqori foiz siyosati)",
+      "backRu": "ястребиная позиция (в денежно-кредитной политике)",
+      "example": "Merkez bankası karar metninde enflasyonla mücadelede kararlı bir şahin duruş sergileyerek piyasa beklentilerini çıpaladı.",
+      "exampleUz": "Markaziy bank qaror matnida inflyatsiyaga qarshi qat’iy qattiqqo‘l pozitsiya namoyon etib bozor kutilmalarini mustahkamladi.",
+      "exampleRu": "В коммюнике центробанк продемонстрировал твёрдую ястребиную позицию, заякорив рыночные ожидания."
+    },
+    {
+      "id": "fc_tr_c1_16_5",
+      "front": "Sözlü yönlendirme",
+      "ipa": "[söz-LÜ yön-len-dir-me]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Og‘zaki yo‘naltirish (markaziy bankning kelgusi siyosat haqida kommunikatsiya vositasi)",
+      "backRu": "вербальная интервенция, ориентир политики (forward guidance)",
+      "example": "Merkez bankası faizi sabit tutarken net bir sözlü yönlendirme ile erken gevşeme beklentilerini dengeledi.",
+      "exampleUz": "Markaziy bank foizni o‘zgarmasdan qoldirar ekan, aniq og‘zaki yo‘naltirish bilan barvaqt yumshatish kutilmalarini muvozanatladi.",
+      "exampleRu": "Сохранив ставку неизменной, центробанк чёткой вербальной интервенцией уравновесил ожидания раннего смягчения."
+    },
+    {
+      "id": "fc_tr_c1_16_6",
+      "front": "Fiyatlamak",
+      "ipa": "[fi-yat-la-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "(Bozor) kutilmani oldindan narx va kotirovkalarda aks ettirmoq",
+      "backRu": "закладывать в цену (о финансовых рынках)",
+      "example": "Piyasalar politika faizinin sabit bırakılacağını günler öncesinden fiyatladığı için karar anında sert dalgalanma yaşanmadı.",
+      "exampleUz": "Bozorlar asosiy foiz stavkasi o‘zgarishsiz qolishini bir necha kun oldin narxlarga singdirgani uchun qaror paytida keskin tebranish bo‘lmadi.",
+      "exampleRu": "Поскольку рынки заранее заложили сохранение ставки в цены, в момент объявления решения резких колебаний не возникло."
+    },
+    {
+      "id": "fc_tr_c1_16_7",
+      "front": "Risk primi",
+      "ipa": "[RİSK pri-mi]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Risk mukofoti / ustamasi (mamlakat yoki qarz oluvchining xatar darajasi ko‘rsatkichi)",
+      "backRu": "премия за риск",
+      "example": "Bütçe disiplininin güçlenmesiyle ülkenin risk primi geriledi ve uluslararası piyasalarda borçlanma maliyeti düştü.",
+      "exampleUz": "Byudjet intizomi mustahkamlangani sari mamlakatning risk mukofoti pasaydi va xalqaro bozorlarda qarz jalb qilish qiymati tushdi.",
+      "exampleRu": "С укреплением бюджетной дисциплины премия за риск страны снизилась, а стоимость заимствования на мировых рынках упала."
+    },
+    {
+      "id": "fc_tr_c1_16_8",
+      "front": "Yumuşak iniş",
+      "ipa": "[yu-mu-ŞAK i-niş]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Yumshoq pasayish (chuqur retsessiyaga kirmasdan iqtisodiyotni sovitib inflyatsiyani tushirish)",
+      "backRu": "мягкая посадка (экономики без рецессии)",
+      "example": "Ekonomistler sıkı para politikasının işsizliği sıçratmadan enflasyonu düşüreceği bir yumuşak iniş senaryosunu tartışıyor.",
+      "exampleUz": "Iqtisodchilar qattiq pul-kredit siyosati ishsizlikni keskin oshirmasdan inflyatsiyani pasaytiradigan yumshoq pasayish ssenariysini muhokama qilmoqda.",
+      "exampleRu": "Экономисты обсуждают сценарий мягкой посадки, при котором жёсткая политика снизит инфляцию без скачка безработицы."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_16_m1",
+      "skillDomain": "listening",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Sunucu: Son veride yıllık enflasyon geriledi ama aylık mevsimsellikten arındırılmış çekirdek enflasyon hâlâ dirençli. Merkez bankasının bir sonraki toplantıda hemen faiz indirip güvercin duruşa geçmesini bekler misiniz?",
+        "Baş Ekonomist: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Bosh iqtisodchining podkast tahliliga mos, ehtiyotkor va makroiqtisodiy jihatdan 100% asosli javobini tanlang:",
+      "textRu": "Выберите взвешенный и макроэкономически безупречный ответ главного экономиста для подкаста:",
+      "options": [
+        "Yıllık verideki gerileme büyük ölçüde geçici baz etkisinden besleniyor; çekirdek enflasyonda kalıcı soğuma ve bütçe disiplini teyit edilmedikçe erken bir güvercin duruş piyasa beklentilerini bozup risk primini yeniden yükseltebilir.",
+        "Evet, yıllık oran düştüğüne göre deflasyon başlamıştır; merkez bankası likiditeyi hemen genişleterek iç talebi hızlandırmalıdır.",
+        "Merkez bankasının sözlü yönlendirmesi piyasaları hiç etkilemez; dolayısıyla faiz indirimi risk primini her zaman sıfıra indirir.",
+        "Çekirdek enflasyonun yüksek kalması stagflasyonun sona erdiğini kanıtlar ve bütçe açığının artırılması gerektiğini gösterir."
+      ],
+      "correctIndex": 0,
+      "explanation": "Yillik ko‘rsatkichdagi pasayish vaqtinchalik `baz etkisi` ga bog‘liq bo‘lishi mumkin; `çekirdek enflasyon` sovimay turib barvaqt `güvercin duruş` ga o‘tish `piyasa beklentisi` ni buzadi va `risk primi` ni ko‘taradi.",
+      "explanationRu": "Снижение годового показателя может объясняться временным эффектом базы; преждевременный голубиный разворот при стойкой базовой инфляции разбалансирует ожидания и поднимет премию за риск.",
+      "explanations": [
+        "To‘g‘ri! `baz etkisi`, `çekirdek enflasyon`, `bütçe disiplini` va `risk primi` mantiqiy zanjiri benuqson.",
+        "Inflyatsiya sur’atining pasayishi `deflasyon` emas, `dezenflasyon` dir; ichki talabni qizdirish inflyatsiyani kuchaytiradi.",
+        "`sözlü yönlendirme` bozorlarga kuchli ta’sir ko‘rsatadi, barvaqt pasaytirish esa `risk primi` ni oshirishi mumkin.",
+        "`çekirdek enflasyon` ning yuqoriligi byudjet taqchilligini oshirishga emas, aksincha qattiq intizomga chaqiradi."
+      ]
+    },
+    {
+      "id": "q_tr_c1_16_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Makroiqtisodiy podkastda uchragan har bir atamani uning aniq iqtisodiy ta’rifi bilan juftlang:",
+      "textRu": "Сопоставьте каждый макроэкономический термин из подкаста с его точным определением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "stagflasyon",
+          "right": "Iqtisodiy turg‘unlik va yuqori inflyatsiyaning bir vaqtning o‘zida kuzatilishi"
+        },
+        {
+          "id": "p2",
+          "left": "reel getiri",
+          "right": "Nominal foiz yoki daromaddan inflyatsiya ta’siri ayirib tashlangandagi haqiqiy foyda"
+        },
+        {
+          "id": "p3",
+          "left": "cari fazla",
+          "right": "Mamlakat to‘lov balansida tashqi tushumlarning tashqi to‘lovlardan ortiq kelishi (profitsit)"
+        },
+        {
+          "id": "p4",
+          "left": "öncü gösterge",
+          "right": "Iqtisodiy o‘sish yoki pasayish burilishini oldindan darak beruvchi statistik indikator"
+        }
+      ],
+      "explanation": "Har to‘rtala makroiqtisodiy atama (`stagflasyon`, `reel getiri`, `cari fazla`, `öncü gösterge`) o‘zining aniq iqtisodiy mazmuniga moslashtirildi.",
+      "explanationRu": "Все четыре макроэкономических термина (`stagflasyon`, `reel getiri`, `cari fazla`, `öncü gösterge`) точно соотнесены с их определениями."
+    },
+    {
+      "id": "q_tr_c1_16_m3",
+      "skillDomain": "listening",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Moliyaviy tahlilchi jonli efirda shunday dedi: «Enerji gibi emtia fiyatlarında yeni bir arz şoku yaşanmadığı takdirde dahi bütçe açığı daraltılmadıkça yalnızca sıkı para politikasıyla kalıcı cari fazla ve yumuşak iniş elde etmek kolay değildir.» Ushbu murakkab mulohazaning eng aniq ma’nosi qaysi?",
+      "textRu": "Аналитик в эфире сказал: «Enerji gibi emtia fiyatlarında yeni bir arz şoku yaşanmadığı takdirde dahi bütçe açığı daraltılmadıkça yalnızca sıkı para politikasıyla kalıcı cari fazla ve yumuşak iniş elde etmek kolay değildir.» Какой смысл наиболее точно передаёт это высказывание?",
+      "options": [
+        "Hatto energiya kabi xomashyo narxlarida yangi taklif shoki yuz bermagan taqdirda ham, byudjet taqchilligi qisqartirilmaguncha faqat qattiq pul-kredit siyosatining o‘zi bilan barqaror joriy hisob profitsiti va yumshoq pasayishga erishish oson emas",
+        "Energiya xomashyosi narxlari keskin oshsagina faqat qattiq pul-kredit siyosati orqali byudjet taqchilligini ko‘paytirib yumshoq pasayishga erishish mumkin",
+        "Byudjet taqchilligini kengaytirish orqali markaziy bank ishtirokisiz ham joriy hisob profitsitini kafolatlash juda oson",
+        "Soliq imtiyozlari bekor qilinsa, taklif shoki yuz berishi bilanoq avtomatik ravishda barqaror yumshoq pasayish boshlanadi"
+      ],
+      "correctIndex": 0,
+      "explanation": "`bütçe açığı daraltılmadıkça` (byudjet taqchilligi qisqartirilmaguncha), `emtia fiyatlarında yeni bir arz şoku yaşanmadığı takdirde dahi` (xomashyo narxlarida yangi taklif shoki bo‘lmagan taqdirda ham), `yalnızca sıkı para politikasıyla` (faqat qattiq pul-kredit siyosati bilan) — tahlilchi fiskal va monetar siyosat uyg‘unligini ta’kidlamoqda.",
+      "explanationRu": "Спикер подчёркивает необходимость координации фискальной и монетарной политики: даже без нового сырьевого шока предложения, пока не сокращён бюджетный дефицит, одной лишь жёсткой денежной политикой трудно добиться устойчивого профицита и мягкой посадки.",
+      "explanations": [
+        "To‘g‘ri! Barcha uch shart-cheklov bog‘lamasi (`-madıkça`, `-madığı takdirde dahi`, `yalnızca`) aniq talqin qilingan.",
+        "Tahlilchi taklif shoki bo‘lishini emas, bo‘lmagan taqdirda ham byudjet intizomi shartligini aytmoqda.",
+        "Matnda byudjet taqchilligini kengaytirish emas, aynan toraytirish (`daraltılmadıkça`) zarurligi uqtirilgan.",
+        "`emtia` soliq imtiyozi emas, birja xomashyosi; taklif shoki esa yumshoq pasayishga xavf tug‘diradi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_16_reinf",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Markaziy bank kommunikatsiyasiga oid «şahin duruş», «güvercin duruş» va «fiyatlamak» atamalari qaysi qatorda 100% to‘g‘ri izohlangan?",
+    "textRu": "Закрепление: в каком варианте термины коммуникации центробанка «şahin duruş», «güvercin duruş» и «fiyatlamak» разъяснены на 100% верно?",
+    "options": [
+      "«şahin duruş» = inflyatsiyaga qarshi qattiq/yuqori foiz pozitsiyasi; «güvercin duruş» = o‘sishni qo‘llovchi yumshoq/past foiz pozitsiyasi; «fiyatlamak» = bozorning kutilmani oldindan narxlarda aks ettirishi",
+      "«şahin duruş» = foizni darhol tushirish tarafdori; «güvercin duruş» = foizni keskin oshirish tarafdori; «fiyatlamak» = faqat chakana do‘konlarda yorliq yopishtirish",
+      "«şahin duruş» = byudjet taqchilligini oshirish; «güvercin duruş» = valyutani devalvatsiya qilish; «fiyatlamak» = dividend to‘lash",
+      "Har uchala atama ham faqat aksiyalarni ommaviy joylashtirish (`halka arz`) bosqichida qo‘llanadi"
+    ],
+    "correctIndex": 0,
+    "explanation": "`şahin duruş` — inflyatsiyaga qarshi qattiqqo‘l monetar pozitsiya, `güvercin duruş` — o‘sishni rag‘batlantiruvchi yumshoq pozitsiya, `fiyatlamak` esa bozor kutilmasining narxlarda oldindan aks etishidir.",
+    "explanationRu": "`şahin duruş` — ястребиная жёсткая политика, `güvercin duruş` — голубиная мягкая политика, `fiyatlamak` — закладывание рыночных ожиданий в цену.",
+    "explanations": [
+      "To‘g‘ri! Uchala moliyaviy kommunikatsiya atamasi aniq va to‘g‘ri tushuntirilgan.",
+      "`şahin` va `güvercin` ning ma’nolari teskarisiga almashtirilgan, `fiyatlamak` esa bozor kutilmasini narxga singdirishdir.",
+      "Bu atamalar byudjet taqchilligi yoki dividend to‘lashni anglatmaydi.",
+      "Ular birinchi navbatda markaziy bank siyosati va umumiy makroiqtisodiy tahlil tiliga xos."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "emtia",
+      "turkishMeaningUz": "birja xomashyosi, xomashyo tovarlari (neft, oltin, bug‘doy, metallar)",
+      "turkishMeaningRu": "биржевое сырьё, сырьевые товары (нефть, золото, зерно, металлы)",
+      "uzbekLookalike": "imtiyoz",
+      "uzbekMeaning": "yengillik, soliq yoki huquqiy preferensiya (TR: imtiyaz / muafiyet / ayrıcalık)",
+      "exampleTr": "Küresel emtia fiyatlarındaki artış enerji ithal eden ülkelerin dış ticaret açığını genişletmektedir."
+    },
+    {
+      "turkish": "bütçe açığı",
+      "turkishMeaningUz": "byudjet taqchilligi (defitsiti — xarajatlarning daromadlardan oshib ketishi)",
+      "turkishMeaningRu": "бюджетный дефицит (превышение расходов над доходами)",
+      "uzbekLookalike": "ochiq byudjet",
+      "uzbekMeaning": "jamoatchilik uchun shaffof e’lon qilingan byudjet (TR: şeffaf bütçe / açık bütçe verisi)",
+      "exampleTr": "Sıkı bütçe disiplini sayesinde bütçe açığının gayrisafi yurt içi hasılaya oranı kademeli olarak gerilemiştir."
+    }
+  ],
+  "coversAuditGaps": [
+    "C1 multi-speaker Turkish macroeconomic and financial podcast listening comprehension: central bank communication (şahin duruş, güvercin duruş, sözlü yönlendirme, fiyatlamak), inflation dynamics (dezenflasyon vs deflasyon vs stagflasyon, çekirdek enflasyon, baz etkisi, mevsimsellikten arındırılmış)",
+    "Fiscal-monetary coordination and market risk terminology (gayrisafi yurt içi hasıla, maliye politikası, bütçe açığı, cari fazla, ödemeler dengesi, risk primi, kredi notu, borçlanma maliyeti, reel getiri, yumuşak iniş, öngörülebilirlik, kâr marjı, temettü, halka arz) with diplomatic analytical hedging"
+  ],
+  "culturalNoteUz": "Turkiyada iqtisodiy kun tartibini kuzatishda Türkiye Cumhuriyet Merkez Bankası (TCMB) ning har oylik Para Politikası Kurulu (PPK) qaror matnlari, TÜİK (Türkiye İstatistik Kurumu) ning inflyatsiya va YaIM byulletenlari hamda Bloomberg HT, «Dünya» va «Nasıl Bir Ekonomi» nashrlarining podkastlari C1 tinglash ko‘nikmasini rivojlantirish uchun eng nufuzli manbalar hisoblanadi.",
+  "culturalNoteRu": "В Турции главными источниками живой макроэкономической речи уровня C1 служат ежемесячные коммюнике Комитета по денежно-кредитной политике ЦБ Турции (TCMB/PPK), бюллетени института статистики TÜİK, а также аналитические эфиры и подкасты Bloomberg HT, «Dünya» и «Nasıl Bir Ekonomi».",
+  "reviewStatus": "published"
+}

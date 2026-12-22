@@ -1,0 +1,1614 @@
+{
+  "id": "lesson_tr_c2_14",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "C2",
+  "estimatedMinutes": 35,
+  "episodeTitle": "14-qism · Huquq idorasida konstitutsiyaviy nazorat, normalar iyerarxiyasi va yurisprudensiya muhokamasi",
+  "title": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+  "titleRu": "Конституционное право и дискуссия по юриспруденции (600+ слов)",
+  "summary": "600+ so‘zlik konstitutsiyaviy huquq va yurisprudensiya matnlarini o‘qib tahlil qilish; `anayasacılık`, `kuvvetler ayrılığı`, `normlar hiyerarşisi`, `somut / soyut norm denetimi`, `bireysel başvuru`, `hakların özü`, `ölçülülük denetimi`, `masumiyet karinesi`, `geriye yürümezlik`, `kıyas yasağı`, `yargısal aktivizm / kısıtlama`, `hukuki pozitivizm / doğal hukuk / hukuki realizm`, huquqiy öztürkçe vs klassik usmonli-arabcha dubletlari (`yasa / kanun`, `yürürlükten kalkmış / mülga`, `yargıç / hâkim`, `yaptırım / müeyyide`) hamda 250+ so‘zlik huquqiy-tahliliy fikrnoma yozish.",
+  "summaryRu": "Глубокий анализ текстов по конституционному праву и юриспруденции (600+ слов): `anayasacılık`, `kuvvetler ayrılığı`, `normlar hiyerarşisi`, `somut / soyut norm denetimi`, `bireysel başvuru`, `ölçülülük denetimi`, `masumiyet karinesi`, `geriye yürümezlik`, `kıyas yasağı`, юридические дублеты (`yasa / kanun`, `mülga`, `yaptırım / müeyyide`) и аналитическое заключение от 250 слов.",
+  "canDoUz": "600+ so‘zlik murakkab konstitutsiyaviy huquq va sud amaliyoti (`içtihat`) matnlarini erkin tahlil qila olaman; `norm denetimi` turlarini, `ölçülülük denetimi` mezonlarini, `yargısal aktivizm` bilan `yargısal kısıtlama` muvozanatini, huquq falsafasi maktablarini va huquqiy uslub dubletlarini aniq farqlab, 250+ so‘zlik asoslantirilgan yuridik tahlil yoza olaman.",
+  "canDoRu": "Могу свободно анализировать сложные тексты по конституционному праву и судебной практике объёмом более 600 слов, различать виды конституционного контроля, школы философии права и юридические дублеты, а также писать аргументированное правовое заключение от 250 слов.",
+  "sceneVisualId": "scene_legal_office",
+  "sceneVisualAltUz": "Anqaradagi huquq idorasining kutubxonasida to‘rt nafar konstitutsiyaviy huquq olimi va tajribali advokatlar sud qarorlari, alohida fikr bayonnomalari hamda normalar iyerarxiyasi yuzasidan qizg‘in bahs olib bormoqda.",
+  "sceneVisualAltRu": "В библиотеке юридической фирмы в Анкаре четыре специалиста по конституционному праву и опытные адвокаты ведут дискуссию о судебных решениях, особых мнениях судей и иерархии норм.",
+  "hookUz": "Parlament qabul qilgan qonun asosiy huquqlarning mohiyatiga (`hakların özü`) daxl qilsa, sud qayerda to‘xtashi kerak: faol `yargısal aktivizm` bilan adolatni tiklashimi yoki `yargısal kısıtlama` ni saqlab qonun chiqaruvchi irodasiga hurmat ko‘rsatishimi? Bugun Anqaradagi huquq idorasida Av. Deniz, Prof. Dr. Metin, Dr. Esra va Av. Cenk bilan konstitutsiyaviy yurisprudensiyaning eng nozik qatlamlarini tahlil qilamiz.",
+  "hookRu": "Если принятый парламентом закон затрагивает саму суть основных прав (`hakların özü`), где должен остановиться суд: проявить судебный активизм или сдержанность? Вместе с Дениз, Метином, Эсрой и Дженком разберём тонкости конституционной юриспруденции на материале текста 650+ слов.",
+  "dialogueAudioId": "audio_tr_c2_14",
+  "dialogueLines": [
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Anayasa Mahkemesinin son gerekçeli kararını ve ekindeki karşı oy yazısını az önce inceledim. Açıkçası, ölçülülük denetimi aşamasında çoğunluk görüşüyle azınlık görüşünün bu denli sert ayrışmasına uzun zamandır rastlamamıştım. Metin Hocam, hukuk güvenliği açısından bu ayrışmayı nasıl okuyorsunuz?",
+      "uz": "Konstitutsiyaviy sudning so‘nggi asoslantirilgan qarori va unga ilova qilingan alohida fikr bayonnomasini (`karşı oy yazısı`) hozirgina ko‘rib chiqdim. Ochig‘i, mutanosiblik tekshiruvi (`ölçülülük denetimi`) bosqichida ko‘pchilik va ozchilik qarashlarining bunchalik keskin ajralishiga ancha vaqtdan beri duch kelmagan edim. Metin ustoz, huquqiy xavfsizlik nuqtayi nazaridan bu tafovutni qanday izohlaysiz?",
+      "ru": "Я только что изучила последнее мотивированное решение Конституционного суда и приложенное к нему особое мнение. Честно говоря, давно не видела столь резкого расхождения большинства и меньшинства на этапе проверки соразмерности. Профессор Метин, как вы читаете это расхождение с точки зрения правовой определённости?"
+    },
+    {
+      "speaker": "Metin",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Öncelikle şunu teslim edelim, Deniz Hanım: Karşı oy yazıları bir mahkemenin zaafı değil, anayasacılık kültürünün canlılık belirtisidir. Zira normlar hiyerarşisinde anayasaya uygunluk yalnızca mekanik bir metin karşılaştırması değildir; yasama yetkisinin sınırları ile temel hak ve özgürlüklerin özü arasında her davada yeniden ince bir denge kurulur.",
+      "uz": "Avvalo shuni tan olaylik, Deniz xonim: alohida fikr bayonnomalari sudning zaifligi emas, konstitutsionalizm madaniyatining hayotiylik belgisidir. Zero normalar iyerarxiyasida konstitutsiyaga muvofiqlik shunchaki mexanik matn qiyoslash emas; qonun chiqarish vakolati chegaralari bilan asosiy huquq va erkinliklar mohiyati (`hakların özü`) o‘rtasida har bir ishda qaytadan nozik muvozanat o‘rnatiladi.",
+      "ru": "Прежде всего признаем, Дениз-ханым: особые мнения — не слабость суда, а признак жизненности культуры конституционализма. Ведь соответствие конституции в иерархии норм — не механическая сверка текстов; в каждом деле заново выстраивается тонкий баланс между пределами законодательной власти и сутью основных прав."
+    },
+    {
+      "speaker": "Esra",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Tam da bu dengede somut norm denetimi ile bireysel başvuru yolunun kesişimi kritik bir rol oynuyor. İdare hukuku pratiğinde sıkça görüyoruz: İdarenin kanuniliği ilkesi ihlal edildiğinde ya da hukuki belirlilik zedelendiğinde, yurttaşın elindeki hak arama özgürlüğü ancak etkin ve bağımsız bir yargısal denetimle anlam kazanıyor.",
+      "uz": "Aynan shu muvozanatda konkret norma nazorati (`somut norm denetimi`) bilan individual konstitutsiyaviy shikoyat (`bireysel başvuru`) yo‘lining kesishuvi hal qiluvchi rol o‘ynaydi. Ma’muriy huquq amaliyotida tez-tez ko‘ramiz: ma’muriyatning qonuniyligi tamoyili buzilganda yoki huquqiy aniqlikka putur yetganda, fuqaro qo‘lidagi huquqiy himoyalanish erkinligi faqat samarali va mustaqil sud nazorati bilan ma’no kasb etadi.",
+      "ru": "Именно в этом балансе критическую роль играет пересечение конкретного нормоконтроля и индивидуальной конституционной жалобы. В административной практике мы часто видим: при нарушении принципа законности администрации или правовой определённости свобода обращения за защитой обретает смысл лишь при действенном и независимом судебном контроле."
+    },
+    {
+      "speaker": "Cenk",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Kusura bakmayın ama akademideki o zarif denge formülleri, duruşma salonuna inince pek de öyle pürüzsüz işlemiyor! Bir bakıyorsunuz, mahkeme yargısal aktivizmin dozunu kaçırıp neredeyse kanun koyucunun yerine geçiyor; ertesi yıl aynı heyet yargısal kısıtlama diyerek apaçık bir hak ihlaline göz yumuyor. Gelin de müvekkile hukuk güvenliğinden söz edin!",
+      "uz": "Ma’zur tuting-u, ammo akademiyadagi o‘sha nafis muvozanat formulalari sud zaliga (`duruşma salonu`) tushgach unchalik silliq ishlamaydi! Bir qarabsizki, sud sud aktivizmi me’yoridan oshib deyarli qonun chiqaruvchining o‘rnini egallab qo‘yadi; kelasi yili esa o‘sha hay’atning o‘zi sud vazminligi (`yargısal kısıtlama`) bahonasida ochiq-oydin huquq buzilishiga ko‘z yumadi. Endi borib himoyangizdagi shaxsga huquqiy xavfsizlikdan gapiring-chi!",
+      "ru": "Простите, но эти изящные академические формулы баланса в зале заседаний работают далеко не так гладко! То суд перегибает с судебным активизмом и чуть ли не подменяет законодателя, то на следующий год та же коллегия, ссылаясь на судебную сдержанность, закрывает глаза на явное нарушение прав. Попробуйте после этого объяснить клиенту, что такое правовая безопасность!"
+    },
+    {
+      "speaker": "Metin",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Cenk Bey'in sitemi hiç de haksız değil; üstelik, bu serzeniş hukuk felsefesindeki en eski bölünmeyi yeniden önümüze koyuyor. Hukuki pozitivizm bize «geçerli norm, usulüne uygun konmuş pozitif hukuktur» derken doğal hukuk geleneği adalet çekirdeğinden kopan bir kuralın meşruiyetini sorgular. Hukuki realizm ise «gerçek hukuk, kitapta yazan değil, mahkemenin fiilen verdiğidir» diyerek sizin duruşma gözleminize göz kırpar.",
+      "uz": "Cenk beyning e’tirozi aslo noo‘rin emas; boz ustiga, bu gina huquq falsafasidagi eng qadimiy bo‘linishni yana oldimizga qo‘yadi. Huquqiy pozitivizm bizga «amal qiluvchi norma — belgilangan tartibda qabul qilingan pozitiv huquqdir» desa, tabiiy huquq an’anasi adolat yadrosidan uzilgan qoidaning qonuniyligini shubha ostiga oladi. Huquqiy realizm esa «haqiqiy huquq kitobda yozilgani emas, sud amalda chiqargan qarordir» deya sizning sud zalidagi kuzatishingizga ko‘z qisib qo‘yadi.",
+      "ru": "Упрёк Дженк-бея вполне обоснован, и он вновь выводит нас к древнейшему расколу философии права. Правовой позитивизм говорит: «действительна норма, принятая по процедуре», естественное право оспаривает легитимность нормы без ядра справедливости, а правовой реализм подмигивает вашему наблюдению: «настоящее право — это то, что фактически решает суд»."
+    },
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İşte tam bu yüzden yorum yöntemlerini keyfîlikten arındırmak şart. Bir kanun maddesi incelenirken yalnızca sözel ifadeye sıkışmak yerine sistematik yorum ve tarihsel yorum birlikte işletilmeli. Ama konu ceza hukukuna geldiğinde genişletici yorumun sınırları son derece katıdır: Suçta ve cezada kanunilik ile kıyas yasağı hiçbir gerekçeyle esnetilemez.",
+      "uz": "Aynan shuning uchun ham talqin usullarini o‘zboshimchalikdan tozalash shart. Qonun moddasi tahlil qilinayotganda faqat so‘zma-so‘z matnga qamalib qolmasdan tizimli talqin (`sistematik yorum`) va tarixiy talqin (`tarihsel yorum`) birgalikda ishga solinishi kerak; biroq masala jinoyat huquqiga kelganda kengaytiruvchi talqin chegaralari nihoyatda qat’iy: jinoyat va jazoda qonuniylik hamda analogiya taqiqi (`kıyas yasağı`) hech qanday vaj bilan yumshatib bo‘lmaydi.",
+      "ru": "Именно поэтому методы толкования необходимо очистить от произвола. При разборе статьи закона следует сочетать систематическое и историческое толкование; но в уголовном праве пределы расширительного толкования предельно жёсткие: законность преступлений и наказаний и запрет аналогии не подлежат смягчению ни под каким предлогом."
+    },
+    {
+      "speaker": "Cenk",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Hele hele geriye yürümezlik ve masumiyet karinesi söz konusu olduğunda, daraltıcı yorumdan şaşmamak gerekir! Geçen ay baktığımız dosyada, aleyhe yeni bir yaptırım hükmü yürürlükten kalkmış eski bir düzenlemenin yerine geçmiş ve neredeyse geçmişe yürütülmeye çalışılmıştı. Mülga bir maddenin yarattığı kazanılmış hak öyle bir çırpıda silinemez.",
+      "uz": "Ayniqsa orqaga qaytmaslik (`geriye yürümezlik`) va aybsizlik prezumpsiyasi (`masumiyet karinesi`) haqida gap ketganda, toraytiruvchi talqindan og‘ishmaslik shart! O‘tgan oyda biz ko‘rib chiqqan ishda ayblanuvchi zarariga qabul qilingan yangi sanksiya normasi o‘z kuchini yo‘qotgan (`yürürlükten kalkmış`) eski tartib o‘rniga o‘tib, deyarli o‘tmishga tatbiq etilmoqchi bo‘lgan edi. Bekor qilingan (`mülga`) modda asosida vujudga kelgan qo‘lga kiritilgan huquq (`kazanılmış hak`) bir zarbda o‘chirib tashlanishi mumkin emas.",
+      "ru": "Особенно когда речь идёт о недопустимости обратной силы и презумпции невиновности, нельзя отступать от ограничительного толкования! В деле прошлого месяца новую отягчающую санкцию чуть было не применили задним числом вместо утратившей силу нормы. Приобретённое право (`kazanılmış hak`), возникшее по ныне отменённой (`mülga`) статье, нельзя перечеркнуть одним росчерком."
+    },
+    {
+      "speaker": "Esra",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Aynı hassasiyet adil yargılanma hakkının bütün bileşenleri için geçerli: tabii hâkim ilkesi, silahların eşitliği, çelişmeli yargılama, aleni yargılama ve makul sürede yargılanma. Yargı bağımsızlığı kurumsal bir kalkan ise yargı tarafsızlığı da hâkimin somut dosyadaki içsel pusulasıdır; biri eksik kalırsa kesin hüküm bile toplumsal meşruiyetini yitirir.",
+      "uz": "Xuddi shu noziklik adolatli sudlov huquqining barcha tarkibiy qismlariga taalluqlidir: tabiiy sudya tamoyili (`tabii hâkim ilkesi`), protsessual tenglik (`silahların eşitliği`), tortishuvli sudlov (`çelişmeli yargılama`), ochiq sud (`aleni yargılama`) va oqilona muddatda sudlanish. Sud mustaqilligi institutsional qalqon bo‘lsa, sud xolisligi (`yargı tarafsızlığı`) sudyaning muayyan ishdagi ichki kompasidir; ulardan biri yetishmasa, hatto qat’iy hukm (`kesin hüküm`) ham ijtimoiy qonuniyligini yo‘qotadi.",
+      "ru": "Та же строгость касается всех элементов права на справедливое судебное разбирательство: принципа законного судьи, равенства сторон, состязательности, гласности и разумного срока. Если независимость суда — институциональный щит, то беспристрастность — внутренний компас судьи; без любого из них даже окончательное решение утрачивает общественную легитимность."
+    },
+    {
+      "speaker": "Metin",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bir de Türk hukuk dilinin o büyüleyici katmanlı yapısına dikkat edin. Aynı dilekçede hem «yasa», «yargı», «yaptırım», «gerekçe» gibi arı öztürkçe terimleri hem de «kanun», «mülga», «karine», «içtihat», «müeyyide» gibi yüzyıllık klasik hukuk söz varlığını bir arada kullanıyoruz. Meğer bu çift katmanlı terminoloji yalnızca bir üslup alışkanlığı değil, hukuk tarihimizin canlı hafızasıymış.",
+      "uz": "Yana turk huquq tilining o‘sha maftunkor ko‘p qatlamli tuzilishiga e’tibor bering. Bitta arizaning o‘zida ham `yasa`, `yargı`, `yaptırım`, `gerekçe` kabi sof turkiy atamalarni, ham `kanun`, `mülga`, `karine`, `içtihat`, `müeyyide` kabi asrlik klassik huquq lug‘atini birgalikda ishlatamiz. Qarangki, bu ikki qatlamli terminologiya shunchaki uslubiy odat emas, balki huquq tariximizning tirik xotirasi ekan.",
+      "ru": "Обратите также внимание на многослойность турецкого юридического языка. В одном документе мы одновременно используем исконно тюркские термины (`yasa`, `yargı`, `yaptırım`, `gerekçe`) и вековой классический юридический пласт (`kanun`, `mülga`, `karine`, `içtihat`, `müeyyide`). Оказывается, эта двуслойность — не просто привычка стиля, а живая память правовой истории."
+    },
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle, hocam; örneğin anayasa değişikliği tartışmalarında asli kurucu iktidar ile tali kurucu iktidar arasındaki ayrımı ve değiştirilemez hükümlerin niteliğini anlatırken her terimin milimetrik ağırlığı vardır. Soyut norm denetimi yoluyla açılan bir iptal davasında tek bir kavram kayması bütün savunma hattını zayıflatabilir.",
+      "uz": "Albatta, ustoz; masalan, konstitutsiyaga o‘zgartirish kiritish (`anayasa değişikliği`) bahslarida asl ta’sis hokimiyati (`kurucu iktidar`) bilan ikkilamchi ta’sis hokimiyati (`tali kurucu iktidar`) o‘rtasidagi farqni hamda o‘zgartirib bo‘lmaydigan normalar (`değiştirilemez hükümler`) mohiyatini tushuntirishda har bir atamaning millimetrli vazni bor. Abstrakt norma nazorati orqali ochilgan bekor qilish da’vosida (`iptal davası`) bitta tushuncha siljishi butun himoya chizig‘ini zaiflashtirishi mumkin.",
+      "ru": "Безусловно, профессор; например, при обсуждении поправок в конституцию, разграничении первичной и производной учредительной власти и статуса неизменяемых положений каждый термин имеет миллиметровый вес. В иске об отмене в рамках абстрактного нормоконтроля одно смещение понятия способно ослабить всю линию защиты."
+    },
+    {
+      "speaker": "Esra",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Üstelik yürütme erkinin yetki gaspına varan bir işlem yapmasıyla basit bir usul hatası arasında dağlar kadar fark vardır; ilki işlemi baştan yok hükmünde kılarken ikincisi hukuka aykırılık derecesine göre iptal edilebilir. Medeni hukukta ise hak ehliyeti ile fiil ehliyeti arasındaki ince sınır yine benzer bir kavramsal kesinlik gerektirir.",
+      "uz": "Bundan tashqari, ijro etuvchi hokimiyatning vakolatni o‘zlashtirib olish (`yetki gaspı`) darajasiga yetgan harakati bilan oddiy protsessual xato o‘rtasida yer bilan osmoncha farq bor: birinchisi hujjatni boshidanoq yo‘q hukmida qilsa, ikkinchisi g‘ayriqonuniylik (`hukuka aykırılık`) darajasiga qarab bekor qilinishi mumkin. Fuqarolik huquqida esa huquq layoqati (`hak ehliyeti`) bilan muomala layoqati (`fiil ehliyeti`) o‘rtasidagi nozik chegara xuddi shunday tushunchaviy aniqlikni talab etadi.",
+      "ru": "Кроме того, между узурпацией полномочий исполнительной властью (`yetki gaspı`) и рядовым процедурным нарушением — огромная разница: первое делает акт изначально ничтожным, второе влечёт оспоримость. В гражданском праве такой же понятийной точности требует разграничение правоспособности (`hak ehliyeti`) и дееспособности (`fiil ehliyeti`)."
+    },
+    {
+      "speaker": "Cenk",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Peki ya kanunun bütünüyle sustuğu bir hukuk boşluğu doğduğunda? Hâkimin takdir yetkisi tam orada devreye giriyor ama farklı daireler birbirine zıt emsal kararlar üretince vatandaş hangi kurala güveneceğini şaşırıyor. İşte içtihat birleştirme mekanizması o kaosu dizginlemek için var, tabii geç kalmadığı sürece!",
+      "uz": "Xo‘sh, qonun butunlay sukut saqlagan huquqiy bo‘shliq (`hukuk boşluğu`) yuzaga kelganda-chi? Sudyaning ixtiyoriy baholash vakolati (`hâkimin takdir yetkisi`) aynan o‘sha yerda ishga tushadi, biroq turli sud palatalari bir-biriga zid pretsedent qarorlar (`emsal karar`) chiqarganda fuqaro qaysi qoidaga ishonishini bilmay qoladi. Sud amaliyotini birxillashtirish (`içtihat birleştirme`) mexanizmi aynan shu tartibsizlikni jilovlash uchun mavjud — albatta, kechikib qolmasa!",
+      "ru": "А как быть при пробеле в праве (`hukuk boşluğu`), когда закон молчит? Здесь включается судейское усмотрение, но когда разные палаты выносят противоречивые прецедентные решения, гражданин теряет ориентир. Механизм унификации судебной практики (`içtihat birleştirme`) создан именно для обуздания этого хаоса — если, конечно, не запаздывает!"
+    },
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Sonuçta anayasal düzenin gücü, bağlayıcı kararların kâğıt üzerinde kalmamasında, aynı zamanda laiklik ilkesi, sosyal devlet ve kanun önünde eşitlik gibi temel direklerin gündelik yargı pratiğinde somutlaşmasında yatıyor.",
+      "uz": "Oxir-oqibat, konstitutsiyaviy tuzumning qudrati majburiy qarorlarning qog‘ozda qolib ketmasligida hamda dunyoviylik tamoyili, ijtimoiy davlat va qonun oldida tenglik kabi tayanch ustunlarning kundalik sud amaliyotida voqelikka aylanishida mujassamdir.",
+      "ru": "В конечном счёте сила конституционного строя состоит в том, чтобы обязательные решения не оставались на бумаге, а принципы светскости, социального государства и равенства перед законом воплощались в повседневной судебной практике."
+    },
+    {
+      "speaker": "Metin",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok isabetli bir kapanış. Gelin şimdi masadaki kapsamlı anayasa hukuku incelemesini okuyup yargısal yorumun meşruiyet sınırlarını birlikte mercek altına alalım.",
+      "uz": "Nihoyatda aniq yakun. Keling, endi stoldagi keng qamrovli konstitutsiyaviy huquq tadqiqotini o‘qib, sud talqinining qonuniy chegaralarini birgalikda sinchiklab ko‘rib chiqaylik.",
+      "ru": "Весьма точный итог. Теперь давайте прочтём подробное исследование по конституционному праву на нашем столе и вместе разберём границы легитимности судебного толкования."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c2_14_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Huquq idorasidagi muhokamada Metin, Cenk, Deniz va Esra `karşı oy yazısı`, `yargısal aktivizm / kısıtlama` va `kıyas yasağı` haqida qanday aniq fikrlarni ilgari surdilar?",
+    "textRu": "Какие точные тезисы высказали Метин, Дженк, Дениз и Эсра о `karşı oy yazısı`, `yargısal aktivizm / kısıtlama` и `kıyas yasağı`?",
+    "options": [
+      "Metin `karşı oy yazısı` ni sud zaifligi deb baholadi; Deniz esa jinoyat huquqida `kıyas yasağı` ni kengaytirish zarurligini bildirdi",
+      "Metin `karşı oy yazısı` ni konstitutsionalizm hayotiyligi belgisi deb atadi; Cenk sudlarning goh `yargısal aktivizm` bilan qonun chiqaruvchi o‘rnini egallashi, goh `yargısal kısıtlama` ortiga yashirinib huquq buzilishiga ko‘z yumishini tanqid qildi; Deniz esa jinoyat huquqida `suçta ve cezada kanunilik` hamda `kıyas yasağı` ni hech qanday vaj bilan yumshatib bo‘lmasligini ta’kidladi",
+      "Esra `yetki gaspı` oddiy protsessual xato bilan bir xil oqibat keltirib chiqarishini, Cenk esa `mülga` qonun asosidagi `kazanılmış hak` darhol bekor qilinishini aytdi",
+      "Deniz `hukuki pozitivizm` va `doğal hukuk` o‘rtasida hech qanday farq qolmaganini, Metin esa huquq tilidan barcha klassik arabcha atamalarni chiqarib tashlash kerakligini bildirdi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Metin 2-replikada `karşı oy` ni konstitutsionalizm madaniyatining tiriklik belgisi dedi; Cenk 4-replikada sud aktivizmi va sud vazminligi o‘rtasidagi ziddiyatli tebranishni tanqid qildi; Deniz 6-replikada jinoyat huquqidagi qat’iy `kıyas yasağı` ni ta’kidladi.",
+    "explanationRu": "Метин назвал особые мнения признаком жизненности конституционализма, Дженк раскритиковал крайности активизма и сдержанности, а Дениз подчеркнула незыблемость законности и запрета аналогии в уголовном праве.",
+    "explanations": [
+      "Aksincha: Metin `karşı oy` ni konstitutsionalizmning hayotiylik belgisi dedi, Deniz esa `kıyas yasağı` ni hech qanday vaj bilan yumshatib bo‘lmasligini aytdi.",
+      "To‘g‘ri! Uchala spikerning asosiy huquqiy pozitsiyalari to‘liq va aniq aks ettirilgan.",
+      "Esra `yetki gaspı` bilan oddiy protsessual xato o‘rtasida ulkan farq borligini, Cenk esa `kazanılmış hak` ni bir zarbda o‘chirib bo‘lmasligini ta’kidlagan.",
+      "Metin ikki qatlamli huquqiy terminologiyani (öztürkçe + klassik) huquq tarixining tirik xotirasi sifatida e’tirof etdi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Konstitutsiyaviy Nazorat · Asosiy Ustunlar",
+      "badgeRu": "Конституционный контроль · Опоры системы",
+      "title": "Normlar hiyerarşisi · Somut / Soyut denetim · Bireysel başvuru",
+      "titleRu": "Normlar hiyerarşisi · Somut / Soyut denetim · Bireysel başvuru",
+      "turkishText": "anayasacılık · kuvvetler ayrılığı · normlar hiyerarşisi · somut norm denetimi · soyut norm denetimi · bireysel başvuru",
+      "pronunciation": "[a-na-ya-sa-cı-LIK · norm-LAR hi-ye-rar-şi-si · so-MUT / so-YUT norm de-ne-ti-mi]",
+      "uzExplanation": "Konstitutsiyaviy nazorat uch mexanizm orqali ishlaydi: 1) **Soyut norm denetimi** — muayyan sud ishidan mustaqil ravishda parlament qabul qilgan qonunga qarshi kiritiladigan `iptal davası`; 2) **Somut norm denetimi** — aniq sud ishi chog‘ida qo‘llanilayotgan normaning konstitutsiyaga zidligi bo‘yicha murojaat; 3) **Bireysel başvuru** — ichki sud yo‘llari tugagach fuqaroning asosiy huquqi buzilgani yuzasidan Konstitutsiyaviy sudga individual shikoyati.",
+      "ruExplanation": "Три механизма конституционного контроля: 1) `soyut norm denetimi` (абстрактный контроль через `iptal davası`), 2) `somut norm denetimi` (конкретный контроль в ходе судебного дела), 3) `bireysel başvuru` (индивидуальная жалоба гражданина)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Huquqiy Sintaksis · Norma va Cheklov Tili",
+      "badgeRu": "Юридический синтаксис · Язык норм и ограничений",
+      "title": "Yuridik turk tilining majburiyat, taqiq va istisno konstruksiyalari",
+      "titleRu": "Конструкции обязывания, запрета и исключения в турецком праве",
+      "turkishText": "... özüne dokunulmaksızın  |  ... aykırı olmamak kaydıyla  |  ... geçmişe yürütülemez  |  ... yok hükmündedir",
+      "pronunciation": "-mAksIzIn (daxl qilmasdan) · -mAmAk kaydıyla (sharti bilan) · -(I)lAmAz (taqiq)",
+      "uzExplanation": "Turk konstitutsiyaviy matnlari nihoyatda aniq sintaktik qoliplarga tayanadi: `temel hakların özüne dokunulmaksızın` (asosiy huquqlar mohiyatiga daxl qilmasdan), `ölçülülük ilkesine aykırı olmamak kaydıyla` (mutanosiblik tamoyiliga zid bo‘lmaslik sharti bilan), `aleyhe olan hükümler geçmişe yürütülemez` (zararga ishlovchi normalar o‘tmishga tatbiq etilmaydi), `yetki gaspı hâlinde işlem yok hükmündedir` (vakolat o‘zlashtirilganda harakat yo‘q hukmidadir).",
+      "ruExplanation": "Точные формулы турецких правовых текстов: `özüne dokunulmaksızın` («не затрагивая сути»), `... aykırı olmamak kaydıyla` («при условии непротиворечия...»), `geçmişe yürütülemez` («не имеет обратной силы»), `yok hükmündedir` («ничтожен»)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Adolatli Sudlov & Talqin Usullari",
+      "badgeRu": "Справедливый суд и методы толкования",
+      "title": "Masumiyet karinesi · Kıyas yasağı · Ölçülülük denetimi · Yorum türleri",
+      "titleRu": "Masumiyet karinesi · Kıyas yasağı · Ölçülülük denetimi · Виды толкования",
+      "turkishText": "ölçülülük denetimi · masumiyet karinesi · silahların eşitliği · çelişmeli yargılama · sistematik / tarihsel / daraltıcı / genişletici yorum",
+      "pronunciation": "[öl-çü-lü-LÜK de-ne-ti-mi · ma:-su:-mi-YET ka-ri-ne-si · kı-YAS ya-sa-ı]",
+      "uzExplanation": "• `ölçülülük denetimi` uch pog‘onada tekshiriladi: `elverişlilik` (maqsadga yaroqlilik), `gereklilik` (zarurlik) va `orantılılık` (mutanosiblik). • Jinoyat huquqida `suçta ve cezada kanunilik`, `geriye yürümezlik` va `kıyas yasağı` kengaytiruvchi talqinga qat’iy to‘siq qo‘yadi. • `silahların eşitliği` va `çelişmeli yargılama` adolatli sudlov (`adil yargılanma hakkı`) ning yuragidir.",
+      "ruExplanation": "• Проверка соразмерности (`ölçülülük denetimi`) включает пригодность, необходимость и пропорциональность. • В уголовном праве `kanunilik`, `geriye yürümezlik` и `kıyas yasağı` блокируют расширительное толкование. • `silahların eşitliği` и `çelişmeli yargılama` — ядро справедливого суда."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Uslubiy Dubletlar · Öztürkçe ↔ Klassik Huquq",
+      "badgeRu": "Стилистические дублеты · Öztürkçe ↔ Классическое право",
+      "title": "Turk yurisprudensiyasida ikki leksik qatlamning jonli uyg‘unligi",
+      "titleRu": "Живое сосуществование двух лексических пластов в турецкой юриспруденции",
+      "turkishText": "yasa / kanun · yargıç / hâkim · yaptırım / müeyyide · yürürlükten kalkmış / mülga · gerekçe / esbabımucibe · emsal karar / içtihat",
+      "pronunciation": "[ya-SA / ka-NUN · yap-tı-RIM / mü-ey-yi-DE · mül-GA: · iç-ti-HAT]",
+      "uzExplanation": "Turk qonunlari va Oliy sud qarorlarida bu ikki qatlam yonma-yon ishlatiladi: masalan, Konstitutsiyada `kanun önünde eşitlik`, `idarenin kanuniliği` deyilsa, parlament loyihasida `yasa teklifi`, `yasama yetkisi` qo‘llanadi. `yürürlükten kalkmış` (zamonaviy tushunarli shakl) va `mülga` (rasmiy qisqa yuridik sifat) bir xil ma’no beradi, ammo rasmiy qarorlarda `mülga 765 sayılı Kanun` qolipi keng qo‘llanadi.",
+      "ruExplanation": "В турецких законах и решениях высших судов оба пласта соседствуют: `kanun önünde eşitlik` и `yasa teklifi`, `yürürlükten kalkmış` и лаконичное официальное `mülga` (`mülga kanun`), `yaptırım` и `müeyyide`, `emsal karar` и `içtihat`."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Yuridik Kalka Tuzog‘i",
+      "badgeRu": "Узбекский ↔ Турецкий · Юридические кальки",
+      "title": "«Qonun orqaga qaytmaydi» = «geriye yürümezlik», «geriye dönmezlik» emas!",
+      "titleRu": "«Отсутствие обратной силы» = «geriye yürümezlik», а НЕ «geriye dönmezlik»!",
+      "turkishText": "geriye yürümezlik ilkesi  |  yürürlükten kalkmak  |  hak ehliyeti / fiil ehliyeti",
+      "pronunciation": "yürürlük = qonunning amal qilishi · yürürlüğe girmek = kuchga kirmoq · yürürlükten kalkmak = kuchini yo‘qotmoq",
+      "uzExplanation": "O‘zbek tilida qonunning amal qilishi «kuchga kirmoq / kuchini yo‘qotmoq / orqaga qaytmaslik» deya ifodalanadi; talabalar buni so‘zma-so‘z tarjima qilib «kanun güce girdi» yoki «geriye dönmezlik» deb yozishadi. Turk huquq tilida qat’iy terminlar oilasi `yürü-` o‘zagidan quriladi: `yürürlüğe girmek`, `yürürlükten kalkmak`, `geriye yürümezlik`!",
+      "ruExplanation": "В турецком праве вся терминология действия закона строится от корня `yürü-`: `yürürlüğe girmek` (вступать в силу), `yürürlükten kalkmak` (утрачивать силу), `geriye yürümezlik` (отсутствие обратной силы) — не калькируйте «güce girmek» или «geriye dönmezlik»!",
+      "wrongUzbekTransfer": "Yeni kanun geçen ay güce girdi ama geriye dönmezlik kuralı yüzünden eski davalara uygulanamaz. (❌)",
+      "naturalTurkish": "Yeni kanun geçen ay yürürlüğe girdi; ancak geriye yürümezlik ilkesi uyarınca geçmiş olaylara uygulanamaz."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Huquqshunoslik!",
+      "badgeRu": "Ложные друзья · Юриспруденция!",
+      "title": "duruşma ≠ qomat/turish! · karine ≠ qorin! · ehliyet ≠ axloq/ahliyat!",
+      "titleRu": "duruşma ≠ осанка! · karine ≠ живот! · ehliyet ≠ нравственность!",
+      "turkishText": "aleni duruşma | masumiyet karinesi | hak ehliyeti ve fiil ehliyeti",
+      "pronunciation": "[du-ruş-MA = sud majlisi · ka-ri-NE = prezumpsiya · eh-li-YET = huquqiy layoqat / haydovchilik guvohnomasi]",
+      "uzExplanation": "1) `duruş` — turish, qomat, pozitsiya; `duruşma` esa qat’iy yuridik atama: sud majlisi, sud eshituvi (`duruşma salonu`). 2) `karine` — huquqiy prezumpsiya (`masumiyet karinesi` = aybsizlik prezumpsiyasi). 3) `ehliyet` — kundalik tilda haydovchilik guvohnomasi, fuqarolik huquqida esa `hak ehliyeti` (huquq layoqati) va `fiil ehliyeti` (muomala layoqati). 4) `içtihat` — o‘zbekcha «ijtihod» (diniy-ilmiy izlanish) dan tashqari zamonaviy turk huquqida «barqaror sud amaliyoti, oliy sud pretsedenti» ni bildiradi!",
+      "ruExplanation": "1) `duruşma` — судебное заседание (в отличие от `duruş` — осанка/позиция). 2) `karine` — правовая презумпция (`masumiyet karinesi`). 3) `ehliyet` — правоспособность/дееспособность в праве (и водительские права в быту). 4) `içtihat` — устоявшаяся судебная практика (юриспруденция высших судов).",
+      "wrongUzbekTransfer": "Sanığın duruşunda suçsuzluk tahmini korunmalı ve mahkemenin dini içtihadı birleştirilmelidir. (❌)",
+      "naturalTurkish": "Sanığın duruşmasında masumiyet karinesi korunmalı ve yüksek mahkemeler arasında içtihat birleştirmeye gidilmelidir."
+    }
+  ],
+  "grammarLab": {
+    "title": "Konstitutsiyaviy atama zanjiri: ölç → ölçü → ölçülü → ölçülülük → ölçülülüğün",
+    "titleRu": "Словообразовательная цепочка конституционного термина: ölç → ölçü → ölçülü → ölçülülük → ölçülülüğün",
+    "root": "ölç",
+    "rootMeaningUz": "o‘lchamoq, chamalamoq",
+    "rootMeaningRu": "измерять, соизмерять",
+    "harmonyType": "4-way (ince, yuvarlak) + ünsüz yumuşaması (k → ğ)",
+    "chain": [
+      {
+        "suffix": "-ü",
+        "surfaceForm": "ölçü",
+        "triggerVowel": "ö (ince, yuvarlak) → -ü",
+        "ruleNoteUz": "Ingichka va lablangan `ö` unlisidan keyin 4-yo‘nalishli uyg‘unlik bo‘yicha `-ü` qo‘shilib `ölçü` (me’yor, o‘lchov) oti yasaladi.",
+        "ruleNoteRu": "После мягкой огублённой `ö` по 4-сторонней гармонии добавляется `-ü`: `ölçü` («мера, критерий»).",
+        "meaningUz": "o‘lchov, me’yor",
+        "meaningRu": "мера, критерий"
+      },
+      {
+        "suffix": "-lü",
+        "surfaceForm": "ölçülü",
+        "triggerVowel": "ü (ince, yuvarlak) → -lü",
+        "ruleNoteUz": "Otdan sifat yasovchi `-lü` ulanib, «me’yorli, mutanosib, haddan oshmagan» sifatini hosil qiladi (`ölçülü sınırlama`).",
+        "ruleNoteRu": "Суффикс `-lü` образует прилагательное `ölçülü` («соразмерный, умеренный»).",
+        "meaningUz": "mutanosib, me’yorli",
+        "meaningRu": "соразмерный"
+      },
+      {
+        "suffix": "-lük",
+        "surfaceForm": "ölçülülük",
+        "triggerVowel": "ü (ince, yuvarlak) → -lük",
+        "ruleNoteUz": "Mavhum ot yasovchi `-lük` bilan konstitutsiyaviy huquqning markaziy tamoyili — «mutanosiblik» (`ölçülülük ilkesi / denetimi`) yasaladi.",
+        "ruleNoteRu": "Абстрактный суффикс `-lük` образует ключевой конституционный принцип — «соразмерность» (`ölçülülük`).",
+        "meaningUz": "mutanosiblik (tamoyili)",
+        "meaningRu": "соразмерность (принцип)"
+      },
+      {
+        "suffix": "-ün",
+        "surfaceForm": "ölçülülüğün",
+        "triggerVowel": "ü (ince, yuvarlak) + unli oldidan k → ğ yumshashi",
+        "ruleNoteUz": "Qaratqich kelishigi `-ün` qo‘shilganda `ölçülülük` oxiridagi `k` undoshi `ğ` ga yumshaydi: `sınırlamanın ölçülülüğün gereklerine uygunluğu`.",
+        "ruleNoteRu": "Перед родительным падежом `-ün` конечное `k` озвончается в `ğ`: `ölçülülüğün` («соразмерности»).",
+        "meaningUz": "mutanosiblikning",
+        "meaningRu": "соразмерности"
+      }
+    ],
+    "challengePromptUz": "«Asosiy huquqlarni cheklash mutanosiblikning barcha talablariga javob berishi va o‘tmishga tatbiq etilmasligi shart» mazmunini benuqson yuridik turk tilida yakunlovchi juftlikni tanlang:",
+    "challengePromptRu": "Выберите юридически и фонетически точную пару для фразы «Ограничение основных прав должно отвечать всем требованиям соразмерности и не может иметь обратной силы»:",
+    "challengeStem": "Temel haklara yönelik bir sınırlama, ___ bütün gereklerini karşılamak zorunda olduğu gibi aleyhe olarak geçmişe de ___.",
+    "challengeOptions": [
+      "ölçülülükün · döndürülemez",
+      "ölçülülüğün · yürütülemez",
+      "ölçülülüğın · yürütülemez",
+      "ölçülülüğün · güce giremez"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "`ölçülülük + -ün` → `k → ğ` yumshashi bilan `ölçülülüğün`; qonunning o‘tmishga tatbiq etilmasligi esa yuridik turkchada qat’iy `geçmişe yürütülemez` dir.",
+    "explanationRu": "При озвончении `k → ğ` и мягкой огублённой гармонии получается `ölçülülüğün`, а запрет обратной силы выражается строго как `geçmişe yürütülemez`."
+  },
+  "speaking": {
+    "scenario": "Konstitutsiyaviy huquq simpoziumida sud nazorati, mutanosiblik tekshiruvi va sud aktivizmi/vazminligi chegarasi yuzasidan C2 darajasida asoslangan chiqish qilish",
+    "scenarioRu": "Аргументированное выступление уровня C2 на симпозиуме по конституционному праву о судебном контроле, принципе соразмерности и балансе судебного активизма и сдержанности",
+    "targetPhrase": "Anayasal denetim, yasama yetkisinin demokratik alanını daraltmadan temel hakların özünü ve hukuk güvenliğini ölçülülük denetimi aracılığıyla korumakla yükümlüdür.",
+    "pronunciationGuide": "[a-na-ya-SAL de-ne-tim · ya-sa-MA yet-ki-si-nin de-mok-ra-TİK a-la-nı-nı da-RALT-ma-dan · te-MEL hak-la-rın ö-zü-NÜ ve hu-KUK gü-ven-li-i-ni öl-çü-lü-LÜK de-ne-ti-mi a-ra-cı-LI:-yla ko-ru-MAK-la yü-küm-LÜ-dür]",
+    "meaningUz": "Konstitutsiyaviy nazorat qonun chiqarish vakolatining demokratik maydonini toraytirmagan holda asosiy huquqlarning mohiyati va huquqiy xavfsizlikni mutanosiblik tekshiruvi orqali himoya qilishga majburdir.",
+    "meaningRu": "Конституционный контроль обязан защищать суть основных прав и правовую безопасность посредством проверки соразмерности, не сужая демократическое поле законодательной власти.",
+    "roleplayPromptTr": "Sizce bir anayasa mahkemesi, temel hak ihlali iddiası karşısında ne ölçüde yargısal aktivizm göstermeli ve nerede yargısal kısıtlama sınırına çekilmelidir? Görüşünüzü normlar hiyerarşisi ve kuvvetler ayrılığı açısından temellendirir misiniz?",
+    "roleplayPromptUz": "Sizningcha, konstitutsiyaviy sud asosiy huquq buzilishi da’vosi oldida qaysi darajagacha `yargısal aktivizm` ko‘rsatishi va qayerda `yargısal kısıtlama` chegarasiga chekinishi lozim? Fikringizni `normlar hiyerarşisi` va `kuvvetler ayrılığı` asosida dalillaysizmi?",
+    "roleplayPromptRu": "В какой мере, на ваш взгляд, конституционный суд должен проявлять судебный активизм при жалобе на нарушение основных прав и где обязан остановиться в рамках судебной сдержанности? Обоснуйте с позиций иерархии норм и разделения властей.",
+    "modelReplies": [
+      "Kanımca yargısal aktivizm ile yargısal kısıtlama arasındaki meşru sınır, kuvvetler ayrılığı ile hakların özü ilkelerinin kesiştiği yerde belirlenir. Sosyal ve ekonomik politika tercihleri öncelikle kanun koyucunun takdir alanına girer; bu sahada mahkemenin yerindelik denetimi yapması yasama yetkisine müdahale sayılır. Buna karşılık bir düzenleme temel hakların özüne dokunuyor, hukuki belirliliği ortadan kaldırıyor ya da ölçülülük denetiminin gereklilik basamağında kalıyorsa yargısal kısıtlama adına suskun kalmak anayasacılık fikrini işlevsizleştirir.",
+      "Bu soruna yalnızca ikili bir karşıtlık olarak değil, gerekçeli karar kalitesi ve sistematik yorum disiplini açısından yaklaşmak gerekir. Mahkeme bir bireysel başvuruda ya da somut norm denetiminde hak ihlalini tespit ederken kendi takdirini kanun koyucunun yerine ikame etmeden anayasal ilkeleri şeffaf biçimde açımlamalıdır; karşı oy yazıları ve istikrarlı emsal kararlar da bu dengenin kamuoyu önünde denetlenmesini sağlar."
+    ],
+    "tipsUz": [
+      "Yuridik nutqda subyektiv emotsiya o‘rniga `uyarınca`, `... kaydıyla`, `... dokunulmaksızın`, `... ikame etmeden` kabi aniq huquqiy-analitik bog‘lamalarni ishlating.",
+      "Tushunchalar juftligini (masalan, `yargı bağımsızlığı` vs `yargı tarafsızlığı`, `somut` vs `soyut norm denetimi`, `hak ehliyeti` vs `fiil ehliyeti`) aniq farqlab talaffuz qiling."
+    ],
+    "tipsRu": [
+      "В юридической речи избегайте бытовой эмоциональности: используйте точные аналитические связки (`uyarınca`, `... kaydıyla`, `... dokunulmaksızın`, `... ikame etmeden`).",
+      "Чётко разграничивайте парные понятия (`yargı bağımsızlığı / tarafsızlığı`, `somut / soyut norm denetimi`, `hak / fiil ehliyeti`)."
+    ]
+  },
+  "reading": {
+    "title": "Normlar Hiyerarşisinde Ölçülülük, Hukuk Güvenliği ve Yargısal Yorumun Sınırları",
+    "titleRu": "Соразмерность в иерархии норм, правовая безопасность и пределы судебного толкования",
+    "passageTr": "Modern anayasacılık düşüncesinin temelinde yalın ama tarih boyunca uğruna ağır bedeller ödenmiş bir ilke yatar: Devlet iktidarı sınırsız değildir ve kendini bağlayan üstün bir normatif düzene tabidir. Bu üstünlük, Hans Kelsen'in sistematikleştirdiği normlar hiyerarşisi mimarisinde somutlaşır; buna göre alt basamaktaki her idari işlem, yönetmelik ve kanun, geçerliliğini bir üst normdan ve nihayetinde anayasadan alır. Ne var ki kâğıt üzerinde ilan edilmiş bir anayasal düzen, kuvvetler ayrılığı mekanizmasıyla ve etkin bir anayasal denetimle desteklenmediği sürece siyasal çoğunlukların anlık tercihlerine karşı kırılgan kalır. Yasama yetkisi ile yürütme erkinin meşruiyet sınırlarını gözeten bağımsız bir yargı organı bulunmadığında, hukuk güvenliği ile hukuki belirlilik yalnızca kuramsal temennilere indirgenir. Bu çerçevede asli kurucu iktidar tarafından konulan değiştirilemez hükümler ile tali kurucu iktidarın anayasa değişikliği yaparken uymakla yükümlü olduğu usul kuralları, devletin laiklik ilkesi, sosyal devlet niteliği ve kanun önünde eşitlik gibi temel sütunlarını güvence altına alır.\n\nAnayasaya uygunluk denetimi, çağdaş hukuk sistemlerinde farklı usullerle işletilir. Soyut norm denetimi, yürürlüğe giren bir kanunun somut bir uyuşmazlıktan bağımsız biçimde iptal davası yoluyla Anayasa Mahkemesi önüne taşınmasını sağlar; somut norm denetimi ise görülmekte olan bir davada uygulanacak hükmün anayasaya aykırılık iddiasıyla yüksek mahkemeye gönderilmesine dayanır. Buna ek olarak bireysel başvuru mekanizması, olağan yargı yollarını tüketen yurttaşın temel hak ve özgürlüklerinin kamu gücü tarafından ihlal edildiği savıyla doğrudan anayasal koruma istemesine olanak tanır. Ancak bu denetim yetkisi, beraberinde hukuk biliminin en çetin tartışmasını da getirir: Bir yüksek mahkeme, temel haklara getirilen bir kısıtlamayı denetlerken hangi noktada demokratik yasama iradesine saygı duyarak yargısal kısıtlama ilkesine çekilmeli, hangi noktada ise hakların özünü korumak adına daha etkin bir yargısal aktivizm üstlenmelidir?\n\nBu gerilimin dengelenmesinde en işlevsel analitik araç ölçülülük denetimidir. Ölçülülük, bir hak sınırlamasının yalnızca meşru bir amaç taşımasını yeterli görmez; öngörülen aracın bu amaca ulaşmaya elverişli olmasını, daha hafif bir tedbirle aynı sonuca ulaşılamaması anlamında gerekli bulunmasını ve nihayet bireye yüklenen külfet ile elde edilecek kamu yararı arasında makul bir orantı kurulmasını şart koşar. Bir kanun hükmü bu üç aşamalı süzgeçten geçemediğinde, anayasal düzeyde hak ihlali doğar. Buna paralel olarak ceza ve idare hukukunda koruyucu duvarlar daha da sıkıdır: Suçta ve cezada kanunilik ilkesi uyarınca kıyas yasağı kesin biçimde uygulanır, aleyhe getirilen yeni yaptırım gücü taşıyan kurallarda geriye yürümezlik ilkesi esnetilemez ve mülga olmuş bir düzenleme altında doğmuş kazanılmış haklar keyfî biçimde ortadan kaldırılamaz. Benzer biçimde idarenin kanuniliği ilkesi gereği yürütme organı kanundan almadığı bir yetkiyi kullanamaz; açık bir yetki gaspı söz konusuysa işlem sıradan bir hukuka aykırılık değil, baştan yok hükmünde sayılan ağır bir sakatlık taşır.\n\nYargısal korumanın meşruiyeti, yalnızca maddi hukuk kurallarının doğruluğuna değil, usul güvencelerinin titizlikle işletilmesine de bağlıdır. Adil yargılanma hakkı; tabii hâkim ilkesi, masumiyet karinesi, savunma hakkı, silahların eşitliği, çelişmeli yargılama, aleni yargılama ve makul sürede yargılanma güvencelerinin bütününden oluşur. Bu zincirin herhangi bir halkası koptuğunda, örneğin taraflardan biri aleyhine sunulan kanıtları çelişmeli bir oturumda tartışma olanağından yoksun bırakıldığında, yargı bağımsızlığı şeklen korunmuş görünse bile yargı tarafsızlığı ağır yara alır. Mahkemenin açıkladığı gerekçeli karar, hükmün yalnızca bağlayıcı karar ve kesin hüküm niteliği taşımasını değil, taraflarca ve hukuk topluluğunca akılcı biçimde denetlenebilmesini sağlar. Çoğunluk görüşüne katılmayan üyelerin kaleme aldığı karşı oy ve karşı oy yazısı ise alternatif hukuki yorum yollarını canlı tutarak gelecekteki içtihat dönüşümlerine düşünsel zemin hazırlar.\n\nNihayetinde bütün bu pratik sorunlar, hukuk felsefesinin temel kuramlarına açılır. Herbert Hart'ın rafine ettiği hukuki pozitivizm, geçerli hukuk normunu ahlaki içerikten ayırarak hukuki belirliliği ve öngörülebilirliği korur; buna karşılık Gustav Radbruch gibi düşünürlerin güncellediği doğal hukuk anlayışı, adaletten tahammül edilemez ölçüde uzaklaşan bir pozitif hukuk kuralının meşruiyetini yitireceğini savunur. Hukuki realizm ise kanun metni kadar mahkeme pratiklerinin, hâkimin takdir yetkisinin ve toplumsal bağlamın hukuku fiilen nasıl şekillendirdiğine odaklanır. Gerçekten de kanun koyucunun öngöremediği bir hukuk boşluğu ortaya çıktığında, hâkim keyfî davranamaz; sistematik yorum ve tarihsel yorum yöntemlerini kullanarak genişletici yorum ile daraltıcı yorum arasındaki hassas dengeyi gözetmek zorundadır. Medeni alandaki hak ehliyeti ile fiil ehliyeti ayrımlarından üst mahkemelerin içtihat birleştirme kararlarına kadar uzanan bu geniş mimari, hukukun donmuş bir metin yığını değil, sürekli gerekçelendirilen canlı bir akıl ve adalet düzeni olduğunu gösterir.",
+    "question": {
+      "id": "q_tr_c2_14_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnga ko‘ra, `ölçülülük denetimi` biror asosiy huquq cheklovining konstitutsiyaga muvofiqligini baholashda qaysi uchta ketma-ket mezonni shart qilib qo‘yadi?",
+      "textRu": "Какие три последовательных критерия предъявляет `ölçülülük denetimi` при оценке ограничения основного права согласно тексту?",
+      "options": [
+        "Qonunning faqat parlament ko‘pchiligi bilan qabul qilinishi, darhol kuchga kirishi va `mülga` bo‘lmasligi",
+        "Tanlangan vositaning qonuniy maqsadga erishishga yaroqliligi (`elverişlilik`), yengilroq chora bilan o‘sha natijaga erishib bo‘lmasligi ma’nosidagi zarurligi (`gereklilik`) hamda shaxs zimmasidagi yuk bilan jamoatchilik manfaati o‘rtasidagi oqilona nisbat (`orantılılık`)",
+        "Sudyaning shaxsiy axloqiy qarashi, `tarihsel yorum` ustunligi va `karşı oy yazısı` ning mavjud emasligi",
+        "Faqat `soyut norm denetimi` dan o‘tishi, `yargısal aktivizm` ning qo‘llanishi va `içtihat birleştirme` qarori chiqarilishi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnning 3-xatboshisida `ölçülülük denetimi` ning uch bosqichi aniq sanab o‘tilgan: maqsadga yaroqlilik (`elverişli olması`), yengilroq chora bilan natijaga yetib bo‘lmaslik ma’nosidagi zarurlik (`gerekli bulunması`) va shaxsiy yuk bilan jamoatchilik manfaati o‘rtasidagi oqilona mutanosiblik (`makul bir orantı`).",
+      "explanationRu": "В 3-м абзаце перечислены три ступени проверки соразмерности: пригодность средства (`elverişlilik`), необходимость (`gereklilik`) и разумная пропорциональность между бременем для лица и общественной пользой (`orantılılık`).",
+      "explanations": [
+        "Parlament ko‘pchiligi qonuniy maqsad yoki shakl sharti bo‘lishi mumkin, ammo bu `ölçülülük denetimi` ning uch mezoni emas.",
+        "To‘g‘ri! Mutanosiblik tekshiruvining uchala klassik bosqichi matndan aniq va to‘liq keltirilgan.",
+        "Matnda sudyaning shaxsiy qarashi emas, xolis va oqilona sinov mezonlari ta’kidlangan; `karşı oy` esa muqobil talqinni boyitadi.",
+        "`Ölçülülük denetimi` ham `bireysel başvuru`, ham `somut/soyut norm denetimi` da qo‘llanadi va bu shartlarga bog‘lanmagan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c2_14_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 3- va 4-xatboshilariga ko‘ra, `yetki gaspı` hamda `çelişmeli yargılama` buzilishi qanday huquqiy oqibatlarga olib keladi?",
+        "textRu": "К каким правовым последствиям приводят `yetki gaspı` и нарушение `çelişmeli yargılama` согласно 3-му и 4-му абзацам текста?",
+        "options": [
+          "`Yetki gaspı` oddiy protsessual nuqson bo‘lib, faqat ma’muriy jarima bilan cheklanadi; `çelişmeli yargılama` buzilishi esa sud mustaqilligi saqlansa muammo tug‘dirmaydi",
+          "Ochiq `yetki gaspı` harakatni oddiy g‘ayriqonuniylikdan ko‘ra boshidanoq yo‘q hukmidagi (`yok hükmünde`) og‘ir nuqsonga aylantiradi; `çelişmeli yargılama` uzilganda esa sud mustaqilligi shaklan saqlangan ko‘rinsa ham, sud xolisligi (`yargı tarafsızlığı`) jiddiy zarar ko‘radi",
+          "`Yetki gaspı` faqat `kıyas yasağı` orqali bartaraf etiladi, `çelişmeli yargılama` esa faqat `soyut norm denetimi` da talab qilinadi",
+          "Har ikki holatda ham `kesin hüküm` avtomatik ravishda `doğal hukuk` qoidasiga aylanadi"
+        ],
+        "correctIndex": 1,
+        "explanation": "3-xatboshida `açık bir yetki gaspı söz konusuysa işlem sıradan bir hukuka aykırılık değil, baştan yok hükmünde sayılan ağır bir sakatlık taşır`, 4-xatboshida esa `çelişmeli` muhokamadan mahrum etilganda `yargı bağımsızlığı şeklen korunmuş görünse bile yargı tarafsızlığı ağır yara alır` deb ko‘rsatilgan.",
+        "explanationRu": "В тексте указано: явная узурпация полномочий делает акт изначально ничтожным (`yok hükmünde`), а лишение состязательности тяжело ранит беспристрастность суда даже при формальной независимости.",
+        "explanations": [
+          "Matn aynan buning aksini ta’kidlaydi: `yetki gaspı` oddiy nuqson emas, `çelişmeli yargılama` buzilishi esa sud xolisligini og‘ir yaralaydi.",
+          "To‘g‘ri! Ikkala huquqiy institutning oqibati matn mazmuniga to‘liq muvofiq berilgan.",
+          "`Kıyas yasağı` jinoyat huquqiga, `çelişmeli yargılama` esa adolatli sudlov kafolatlariga taalluqli.",
+          "Matnda bunday avtomatik o‘tish haqida hech narsa deyilmagan."
+        ]
+      },
+      {
+        "id": "q_tr_c2_14_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning yakuniy xatboshisida huquq falsafasining uchta maktabi — `hukuki pozitivizm`, `doğal hukuk` va `hukuki realizm` — bir-biridan qanday ajratib ko‘rsatilgan?",
+        "textRu": "Как в заключительном абзаце текста разграничены три школы философии права — `hukuki pozitivizm`, `doğal hukuk` и `hukuki realizm`?",
+        "options": [
+          "Pozitivizm huquqni axloqiy mezonlar bilan birlashtiradi, tabiiy huquq faqat sud amaliyotiga tayanadi, realizm esa qonun matnini mutlaqlashtiradi",
+          "Pozitivizm amaldagi huquq normasini axloqiy mazmundan ajratib huquqiy aniqlik va bashorat qilinishini himoya qiladi; tabiiy huquq adolatdan chidab bo‘lmas darajada uzoqlashgan pozitiv normaning qonuniyligini rad etadi; realizm esa qonun matni qatorida sud amaliyoti, sudya diskretsiyasi va ijtimoiy kontekst huquqni amalda qanday shakllantirishiga e’tibor qaratadi",
+          "Uchala maktab ham `hukuk boşluğu` holatida sudya cheksiz ixtiyoriy qaror chiqarishi mumkinligini e’tirof etadi",
+          "Pozitivizm `karşı oy` ni taqiqlaydi, tabiiy huquq `bireysel başvuru` ni rad etadi, realizm esa `normlar hiyerarşisi` ni yagona manba deb biladi"
+        ],
+        "correctIndex": 1,
+        "explanation": "5-xatboshida Hartning `hukuki pozitivizm` i (`hukuki belirlilik ve öngörülebilirlik`), Radbruchning `doğal hukuk` qarashi (`adaletten tahammül edilemez ölçüde uzaklaşan...`) hamda `hukuki realizm` (`mahkeme pratikleri, hâkimin takdir yetkisi ve toplumsal bağlam`) aniq ajratilgan.",
+        "explanationRu": "В 5-м абзаце чётко противопоставлены позитивизм Харта (правовая определённость), естественное право Радбруха (предел вопиющей несправедливости) и правовой реализм (судебная практика и социальный контекст).",
+        "explanations": [
+          "Uchala maktabning ta’riflari bir-biri bilan almashtirib qo‘yilgan.",
+          "To‘g‘ri! Uchta huquq falsafasi maktabining asosiy urg‘ulari aniq va to‘liq keltirilgan.",
+          "Matnda `hukuk boşluğu` holatida sudya o‘zboshimchalik qila olmasligi (`hâkim keyfî davranamaz`) qat’iy ta’kidlangan.",
+          "Matnda bu maktablarga bunday taqiq yoki rad etishlar nisbat berilmagan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c2_14_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "Konstitutsiyaviy va jinoyat huquqida yangi og‘irlashtiruvchi qoidaning avval sodir bo‘lgan voqealarga tatbiq etilmasligini anglatuvchi aniq turkcha yuridik atamani bo‘sh joyga yozing:",
+      "textRu": "Впишите в пропуск точный турецкий юридический термин, означающий запрет обратной силы закона (неприменение нового отягчающего правила к прошлым событиям):",
+      "blankTemplate": "Suçta ve cezada kanunilik ile ___ ilkesi uyarınca, sanığın aleyhine düzenlenen yeni bir yaptırım hükmü yürürlüğe girmesinden önceki fiillere uygulanamaz.",
+      "acceptedAnswers": [
+        "geriye yürümezlik",
+        "Geriye yürümezlik"
+      ],
+      "explanation": "Turk huquq tilida qonunning orqaga qaytmasligi (orqaga kuchga ega emasligi) tamoyili qat’iy `geriye yürümezlik` (ilkesi) deb ataladi (`geriye dönmezlik` — noto‘g‘ri kalka!).",
+      "explanationRu": "Принцип отсутствия обратной силы закона в турецком праве строго именуется `geriye yürümezlik`.",
+      "wrongFeedback": "Turk yuridik atamasi `yürü-` o‘zagidan yasaladi: `geriye yürümezlik`.",
+      "wrongFeedbackRu": "Турецкий юридический термин образуется от корня `yürü-`: `geriye yürümezlik`."
+    },
+    "freePrompt": {
+      "id": "q_tr_c2_14_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 250,
+      "text": "«Konstitutsiyaviy sudda `yargısal aktivizm` bilan `yargısal kısıtlama` o‘rtasidagi muvozanat qanday o‘rnatilishi lozim va `ölçülülük denetimi` bu muvozanatda qanday rol o‘ynaydi?» mavzusida kamida 250 so‘zlik C2 darajasidagi huquqiy-tahliliy fikrnoma (`hukuki mütalaa / analitik deneme`) yozing. Matningizda: 1) `normlar hiyerarşisi`, `kuvvetler ayrılığı` va `hakların özü` tamoyillarini bog‘lang; 2) `somut/soyut norm denetimi` yoki `bireysel başvuru` doirasida `ölçülülük denetimi` ning 3 pog‘onasini izohlang; 3) `hukuk güvenliği`, `gerekçeli karar`, `karşı oy yazısı` hamda huquq falsafasi (`hukuki pozitivizm` vs `doğal hukuk`) nuqtayi nazarini sintez qiling; 4) `geriye yürümezlik`, `yürürlükten kalkmak`, `duruşma`, `masumiyet karinesi` kabi yuridik atamalarni o‘zbekcha kalkalarsiz qo‘llang.",
+      "textRu": "Напишите аналитическое правовое эссе уровня C2 (не менее 250 слов) на тему «Как должен выстраиваться баланс между `yargısal aktivizm` и `yargısal kısıtlama` в конституционном правосудии и какова роль `ölçülülük denetimi`?». Свяжите `normlar hiyerarşisi`, `kuvvetler ayrılığı` и `hakların özü`, раскройте три ступени соразмерности, синтезируйте позиции `hukuki pozitivizm` и `doğal hukuk`, избегая калек.",
+      "contextSnippet": "Yordamchi yuridik tayanchlar: «... özüne dokunulmaksızın» · «ölçülülük denetiminin elverişlilik, gereklilik ve orantılılık basamakları» · «gerekçeli karar ve karşı oy yazısı» · «hukuki belirlilik ile demokratik yasama iradesi arasındaki denge»",
+      "sampleResponse": "Anayasa yargısının en hassas meşruiyet düğümü, yargısal aktivizm ile yargısal kısıtlama arasındaki ince çizginin nerede kurulacağı sorusunda düğümlenir. Modern anayasacılık, normlar hiyerarşisi gereği yasama yetkisinin üstünde bağlayıcı bir anayasal düzen bulunduğunu kabul eder; ancak kuvvetler ayrılığı ilkesi, Anayasa Mahkemesinin demokratik meşruiyete sahip kanun koyucunun yerine geçerek siyasal tercih üretmesini de açıkça yasaklar. Dolayısıyla yüksek mahkeme ne salt hukuki pozitivizmin dar şekilciliğine sığınarak temel hak ve özgürlüklerin aşınmasına seyirci kalabilir ne de doğal hukuk adına anayasa metninden bağımsız bir yerindelik denetimi kurabilir.\n\nBu ikilemi rasyonel ve denetlenebilir bir çerçeveye oturtan temel araç, ölçülülük denetimidir. Gerek somut norm denetimi ve soyut norm denetimi yoluyla açılan iptal davalarında gerekse bireysel başvuru incelemelerinde mahkeme, hakların özüne dokunulmaksızın getirildiği ileri sürülen her kısıtlamayı üç basamakta sınar: Öngörülen tedbir meşru amaca ulaşmaya elverişli midir, daha hafif bir araçla aynı sonuca erişmek mümkün müdür ve bireye yüklenen külfet kamu yararıyla orantılı mıdır? Özellikle ceza hukuku ve yaptırım gücü içeren düzenlemelerde suçta ve cezada kanunilik, kıyas yasağı, masumiyet karinesi ve geriye yürümezlik ilkeleri bu denetimin aşılması imkânsız duvarlarını oluşturur; mülga bir kuralın doğurduğu kazanılmış hakların ya da hukuki belirliliğin zedelenmesi hiçbir aciliyet gerekçesiyle meşrulaştırılamaz.\n\nÖte yandan yargısal denetimin toplumsal güven kazanması, yalnızca sonucun isabetine değil, kararın yöntemine de bağlıdır. Sistematik yorum ve tarihsel yorum disiplinini açıkça sergileyen bir gerekçeli karar, mahkemenin keyfî değil, ilkesel davrandığını ortaya koyar; azınlık üyelerinin kaleme aldığı karşı oy yazıları ise hukuk güvenliğini sarsmadan içtihat gelişimine eleştirel bir ufuk açar. Sonuç olarak sağlıklı bir anayasa yargısı, politika tercihlerinde yargısal kısıtlamaya özen gösterirken temel hakların özü ve adil yargılanma hakkı tehdit altına girdiğinde kararlı bir anayasal koruma sağlamayı başarabilen dengeli yargıdır.",
+      "rubricCriteria": [
+        {
+          "id": "c2_14_w_c1",
+          "labelUz": "Kamida 250 ta tabiiy yuridik turkcha so‘z, mantiqiy kompozitsiya va rasmiy-akademik registr izchil saqlangan",
+          "labelRu": "Минимум 250 слов естественного юридического турецкого языка, стройная логика и выдержанный официально-академический регистр"
+        },
+        {
+          "id": "c2_14_w_c2",
+          "labelUz": "`Normlar hiyerarşisi`, `kuvvetler ayrılığı`, `hakların özü` hamda `yargısal aktivizm / kısıtlama` muvozanati chuqur tahlil qilingan",
+          "labelRu": "Глубоко раскрыт баланс `yargısal aktivizm / kısıtlama` через `normlar hiyerarşisi`, `kuvvetler ayrılığı` и `hakların özü`"
+        },
+        {
+          "id": "c2_14_w_c3",
+          "labelUz": "`Ölçülülük denetimi` ning uch bosqichi, `gerekçeli karar`, `karşı oy yazısı` va huquq falsafasi nuqtayi nazari o‘zaro bog‘langan",
+          "labelRu": "Увязаны три ступени `ölçülülük denetimi`, `gerekçeli karar`, `karşı oy yazısı` и философско-правовая перспектива"
+        },
+        {
+          "id": "c2_14_w_c4",
+          "labelUz": "O‘zbekcha yuridik kalkalar (`geriye dönmezlik`, `güce girmek`, `suçsuzluk tahmini`) mutlaqo uchramaydi",
+          "labelRu": "Полностью отсутствуют юридические кальки из узбекского языка"
+        }
+      ],
+      "explanation": "Namunaviy huquqiy-tahliliy esse (265+ so‘z) konstitutsiyaviy sud nazoratining qonuniylik chegaralarini, mutanosiblik tekshiruvining 3 pog‘onasini, jinoyat huquqi kafolatlarini va asoslantirilgan qaror/alohida fikr madaniyatini benuqson yuridik turk tilida yoritadi.",
+      "explanationRu": "Образцовое эссе (265+ слов) раскрывает пределы конституционного контроля, три ступени соразмерности, уголовно-правовые гарантии и культуру мотивированных решений на безупречном юридическом турецком языке."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c2_14_trap",
+      "skillDomain": "reading",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek huquqshunos turkcha tahliliy xatida «Ochiq sud majlisida aybsizlik prezumpsiyasi himoya qilinishi va o‘tgan yili o‘z kuchini yo‘qotgan qonun o‘rniga kuchga kirgan og‘irroq norma orqaga qaytmaslik tamoyili bo‘yicha tatbiq etilmasligi lozim» gapini yozishda bir nechta kalka va yalancı eş değer xatosiga yo‘l qo‘ydi. Mutlaqo to‘g‘ri yuridik variantni tanlang:",
+      "textRu": "Юрист допустил несколько ошибок калькирования и ложных друзей в аналитическом заключении. Выберите юридически безупречный вариант на турецком языке:",
+      "sentenceWithError": "Aleni duruşta suçsuzluk tahmini korunmalı ve geçen yıl güçten düşen kanunun yerine güce giren daha ağır hüküm geriye dönmezlik kuralı gereği uygulanmamalıdır.",
+      "options": [
+        "Aleni duruşmada masumiyet karinesi korunmalı ve geçen yıl yürürlükten kalkan kanunun yerine yürürlüğe giren daha ağır hüküm geriye yürümezlik ilkesi gereği uygulanmamalıdır.",
+        "Aleni duruşta masumiyet karinesi korunmalı ve geçen yıl yürürlükten düşen kanunun yerine güce giren daha ağır hüküm geriye yürümezlik kuralı gereği uygulanmamalıdır.",
+        "Aleni duruşmada suçsuzluk tahmini korunmalı ve geçen yıl mülga giren kanunun yerine yürürlüğe düşen daha ağır hüküm geriye dönmezlik ilkesi gereği uygulanmamalıdır.",
+        "Aleni duruşmada masumiyet karinesi korunmalı ve geçen yıl yürürlükten kalkan kanunun yerine yürürlüğe giren daha ağır hüküm kıyas yasağı nedeniyle geçmişe yürütülmelidir."
+      ],
+      "correctIndex": 0,
+      "explanation": "1) «Ochiq sud majlisi» = `aleni duruşma` (`duruş` — qomat/pozitsiya!); 2) «Aybsizlik prezumpsiyasi» = `masumiyet karinesi`; 3) «O‘z kuchini yo‘qotgan / kuchga kirgan» = `yürürlükten kalkan` / `yürürlüğe giren`; 4) «Orqaga qaytmaslik» = `geriye yürümezlik`.",
+      "explanationRu": "Точные юридические термины: `aleni duruşma`, `masumiyet karinesi`, `yürürlükten kalkan`, `yürürlüğe giren`, `geriye yürümezlik`.",
+      "explanations": [
+        "To‘g‘ri! Barcha beshta yuridik atama va fe’l birikmalari (`duruşma`, `masumiyet karinesi`, `yürürlükten kalkmak`, `yürürlüğe girmek`, `geriye yürümezlik`) benuqson.",
+        "`Duruş`, `yürürlükten düşen` va `güce giren` yuridik turk tilida noto‘g‘ri kalka birikmalardir.",
+        "`Suçsuzluk tahmini`, `mülga giren`, `yürürlüğe düşen` va `geriye dönmezlik` qo‘pol leksik-grammatik xatolardir.",
+        "Oxirida `geçmişe yürütülmelidir` (o‘tmishga tatbiq etilishi shart!) deb ma’no butunlay teskarisiga o‘girilgan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c2_14_001",
+      "lemma": "anayasacılık",
+      "pos": "isim",
+      "uz": "konstitutsionalizm (davlat hokimiyatini konstitutsiya bilan cheklash ta’limoti)",
+      "ru": "конституционализм",
+      "exampleTr": "Çağdaş anayasacılık, devlet iktidarını temel haklar ve yargı denetimi aracılığıyla öngörülebilir sınırlar içinde tutmayı amaçlar.",
+      "exampleUz": "Zamonaviy konstitutsionalizm davlat hokimiyatini asosiy huquqlar va sud nazorati orqali oldindan ko‘ra bilish mumkin bo‘lgan chegaralarda ushlab turishni ko‘zlaydi.",
+      "exampleRu": "Современный конституционализм стремится удерживать государственную власть в предсказуемых пределах с помощью основных прав и судебного контроля.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_002",
+      "lemma": "anayasal düzen",
+      "pos": "tamlama",
+      "uz": "konstitutsiyaviy tuzum",
+      "ru": "конституционный строй",
+      "exampleTr": "Demokratik anayasal düzen, yalnızca seçim sandığına değil, aynı zamanda kurumsal denge ve denetleme mekanizmalarına dayanır.",
+      "exampleUz": "Demokratik konstitutsiyaviy tuzum faqat saylov qutisiga emas, balki institutsional muvozanat va tiyib turish mexanizmlariga ham tayanadi.",
+      "exampleRu": "Демократический конституционный строй опирается не только на выборы, но и на институциональную систему сдержек и противовесов.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_003",
+      "lemma": "anayasal denetim",
+      "pos": "tamlama",
+      "uz": "konstitutsiyaviy nazorat (qonunlarning konstitutsiyaga muvofiqligini tekshirish)",
+      "ru": "конституционный контроль",
+      "exampleTr": "Bağımsız yüksek mahkemeler tarafından yürütülen anayasal denetim, yasama çoğunluğunun azınlık haklarını aşındırmasını engelleyen temel güvencedir.",
+      "exampleUz": "Mustaqil oliy sudlar tomonidan amalga oshiriladigan konstitutsiyaviy nazorat qonun chiqaruvchi ko‘pchilikning ozchilik huquqlarini yemirishi oldini oluvchi asosiy kafolatdir.",
+      "exampleRu": "Конституционный контроль, осуществляемый независимыми высшими судами, служит главной гарантией против ущемления прав меньшинства парламентским большинством.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_004",
+      "lemma": "anayasaya uygunluk",
+      "pos": "tamlama",
+      "uz": "konstitutsiyaga muvofiqlik",
+      "ru": "конституционность, соответствие конституции",
+      "exampleTr": "Kanunların anayasaya uygunluk incelemesi yapılırken hem şekil kurallarına uyulup uyulmadığı hem de esas bakımından hak dengesi değerlendirilir.",
+      "exampleUz": "Qonunlarning konstitutsiyaga muvofiqligi tekshirilayotganda ham shakl qoidalariga rioya etilgani, ham mazmunan huquqlar muvozanati baholanadi.",
+      "exampleRu": "При проверке законов на соответствие конституции оценивается как соблюдение процедурных требований, так и материальный баланс прав.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_005",
+      "lemma": "anayasaya aykırılık",
+      "pos": "tamlama",
+      "uz": "konstitutsiyaga zidlik",
+      "ru": "неконституционность",
+      "exampleTr": "İlk derece mahkemesi, davada uygulayacağı kuralda ciddi bir anayasaya aykırılık kanısına varırsa dosyayı yüksek mahkemeye taşır.",
+      "exampleUz": "Birinchi instansiya sudi ishda qo‘llaydigan normada jiddiy konstitutsiyaga zidlik bor degan xulosaga kelsa, ishni oliy sudga yuboradi.",
+      "exampleRu": "Если суд первой инстанции усматривает серьёзную неконституционность нормы, подлежащей применению в деле, он направляет запрос в высший суд.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_006",
+      "lemma": "kuvvetler ayrılığı",
+      "pos": "tamlama",
+      "uz": "hokimiyatlar bo‘linishi tamoyili",
+      "ru": "разделение властей",
+      "exampleTr": "Kuvvetler ayrılığı ilkesi, yasama ile yürütme ve yargı işlevlerinin tek elde toplanmasını önleyerek keyfî yönetime set çeker.",
+      "exampleUz": "Hokimiyatlar bo‘linishi tamoyili qonun chiqaruvchi, ijro etuvchi va sud funksiyalarining bir qo‘lda jamlanishini oldini olib, o‘zboshimcha boshqaruvga to‘siq qo‘yadi.",
+      "exampleRu": "Принцип разделения властей препятствует сосредоточению законодательной, исполнительной и судебной функций в одних руках, ставя заслон произволу.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_007",
+      "lemma": "yasama yetkisi",
+      "pos": "tamlama",
+      "uz": "qonun chiqarish vakolati",
+      "ru": "законодательная компетенция, полномочие",
+      "exampleTr": "Anayasaya göre asli ve genel nitelikteki yasama yetkisi parlamentoya aittir ve bu yetki yürütme organına süresiz devredilemez.",
+      "exampleUz": "Konstitutsiyaga binoan birlamchi va umumiy qonun chiqarish vakolati parlamentga tegishli bo‘lib, bu vakolat ijro hokimiyatiga muddatsiz o‘tkazilishi mumkin emas.",
+      "exampleRu": "Согласно конституции, первичная законодательная власть принадлежит парламенту и не может быть бессрочно передана исполнительному органу.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_008",
+      "lemma": "yürütme erki",
+      "pos": "tamlama",
+      "uz": "ijro etuvchi hokimiyat",
+      "ru": "исполнительная власть",
+      "exampleTr": "Yürütme erki, kanunların çizdiği çerçeve içinde düzenleyici işlemler tesis eder; ancak temel hakları kanunsuz biçimde sınırlandıramaz.",
+      "exampleUz": "Ijro etuvchi hokimiyat qonunlar belgilagan doirada me’yoriy hujjatlar qabul qiladi, biroq asosiy huquqlarni qonunsiz cheklay olmaydi.",
+      "exampleRu": "Исполнительная власть издаёт подзаконные акты в рамках, очерченных законом, но не вправе ограничивать основные права без законодательного основания.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_009",
+      "lemma": "yargı bağımsızlığı",
+      "pos": "tamlama",
+      "uz": "sud mustaqilligi",
+      "ru": "независимость судебной власти",
+      "exampleTr": "Yargı bağımsızlığı yalnızca hâkimlerin siyasal baskıdan korunması değil, aynı zamanda kurumsal bütçe ve atama güvencelerinin sağlanmasıdır.",
+      "exampleUz": "Sud mustaqilligi nafaqat sudyalarning siyosiy bosimdan himoyalanishi, balki institutsional budjet va tayinlash kafolatlarining ta’minlanishidir.",
+      "exampleRu": "Независимость судебной власти означает не только защиту судей от политического давления, но и наличие институциональных гарантий финансирования и назначений.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_010",
+      "lemma": "yargı tarafsızlığı",
+      "pos": "tamlama",
+      "uz": "sud xolisligi (beg‘arazligi)",
+      "ru": "беспристрастность суда",
+      "exampleTr": "Yargı tarafsızlığı ilkesi, hâkimin uyuşmazlık taraflarına eşit mesafede durmasını ve dışarıdan bakıldığında da kuşkuya yer vermemesini gerektirir.",
+      "exampleUz": "Sud xolisligi tamoyili sudyaning nizo taraflariga teng masofada turishini va tashqaridan qaralganda ham shubha uyg‘otmasligini talab qiladi.",
+      "exampleRu": "Принцип беспристрастности суда требует от судьи равной удалённости от сторон спора и отсутствия оснований для сомнений со стороны общества.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_011",
+      "lemma": "hukuk güvenliği",
+      "pos": "tamlama",
+      "uz": "huquqiy xavfsizlik (qonunlarning barqarorligi va oldindan bashorat qilinishi)",
+      "ru": "правовая определённость и безопасность",
+      "exampleTr": "Bireylerin ekonomik ve kişisel planlarını geleceğe dönük kurabilmesi, devletin hukuk güvenliği ilkesine bağlı kalmasıyla doğrudan ilişkilidir.",
+      "exampleUz": "Fuqarolarning iqtisodiy va shaxsiy rejalarini kelajakka qarab tuza olishi davlatning huquqiy xavfsizlik tamoyiliga sodiq qolishi bilan bevosita bog‘liq.",
+      "exampleRu": "Способность граждан строить долгосрочные личные и экономические планы напрямую зависит от соблюдения государством принципа правовой безопасности.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_012",
+      "lemma": "hukuki belirlilik",
+      "pos": "tamlama",
+      "uz": "huquqiy aniqlik (normaning tushunarli, aniq va bir ma’noli bo‘lishi)",
+      "ru": "правовая определённость",
+      "exampleTr": "Muğlak ve aşırı geniş ifadelerle kaleme alınan yaptırım maddeleri, hukuki belirlilik şartını karşılamadığı için iptal edilmektedir.",
+      "exampleUz": "Mavhum va haddan tashqari keng iboralar bilan yozilgan sanksiya moddalari huquqiy aniqlik shartiga javob bermagani uchun bekor qilinmoqda.",
+      "exampleRu": "Нормы о санкциях, сформулированные расплывчато и чрезмерно широко, отменяются как не отвечающие требованию правовой определённости.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_013",
+      "lemma": "kanun önünde eşitlik",
+      "pos": "tamlama",
+      "uz": "qonun oldida tenglik",
+      "ru": "равенство перед законом",
+      "exampleTr": "Kanun önünde eşitlik, aynı hukuki durumda bulunan kişilere nesnel ve makul bir neden olmaksızın farklı muamele yapılamamasını ifade eder.",
+      "exampleUz": "Qonun oldida tenglik bir xil huquqiy holatdagi shaxslarga obyektiv va asosli sababsiz turlicha munosabatda bo‘lmaslikni anglatadi.",
+      "exampleRu": "Равенство перед законом означает недопустимость различного обращения с лицами в сходном правовом положении без объективного и разумного основания.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_014",
+      "lemma": "temel hak ve özgürlükler",
+      "pos": "tamlama",
+      "uz": "asosiy huquq va erkinliklar",
+      "ru": "основные права и свободы",
+      "exampleTr": "Anayasal metinlerde temel hak ve özgürlükler yalnızca kanunla ve demokratik toplum düzeninin gereklerine uygun biçimde sınırlandırılabilir.",
+      "exampleUz": "Konstitutsiyaviy matnlarda asosiy huquq va erkinliklar faqat qonun bilan hamda demokratik jamiyat tartibi talablariga muvofiq tarzda cheklanishi mumkin.",
+      "exampleRu": "В конституционном праве основные права и свободы могут ограничиваться исключительно законом и лишь в соответствии с требованиями демократического общества.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_015",
+      "lemma": "hakların özü",
+      "pos": "tamlama",
+      "uz": "huquqlarning mohiyati (cheklash chog‘ida ham daxl qilib bo‘lmaydigan o‘zak)",
+      "ru": "сущность права, неприкосновенное ядро права",
+      "exampleTr": "Bir hakkın kullanılmasını fiilen imkânsız hâle getiren her düzenleme, anayasanın güvence altına aldığı hakların özüne dokunmuş sayılır.",
+      "exampleUz": "Biror huquqdan foydalanishni amalda imkonsiz qilib qo‘yadigan har qanday qoida konstitutsiya kafolatlagan huquqlarning mohiyatiga daxl qilgan hisoblanadi.",
+      "exampleRu": "Любое регулирование, делающее реализацию права фактически невозможной, признаётся посягающим на сущность права, охраняемую конституцией.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_016",
+      "lemma": "ölçülülük denetimi",
+      "pos": "tamlama",
+      "uz": "mutanosiblik tekshiruvi (cheklovning yaroqliligi, zarurligi va o‘lchovliligini baholash)",
+      "ru": "проверка соразмерности (пропорциональности)",
+      "exampleTr": "Yüksek mahkeme, ölçülülük denetimi sırasında seçilen aracın amaca elverişli, gerekli ve orantılı olup olmadığını üç aşamada sınar.",
+      "exampleUz": "Oliy sud mutanosiblik tekshiruvi chog‘ida tanlangan chora maqsadga muvofiq, zarur va proporsional ekanini uch bosqichda sinaydi.",
+      "exampleRu": "В ходе проверки соразмерности высший суд в три этапа оценивает, является ли выбранная мера пригодной, необходимой и пропорциональной цели.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_017",
+      "lemma": "laiklik ilkesi",
+      "pos": "tamlama",
+      "uz": "dunyoviylik tamoyili",
+      "ru": "принцип светскости",
+      "exampleTr": "Laiklik ilkesi, devletin tüm inançlar karşısında tarafsız kalmasını ve din ile vicdan özgürlüğünü eşit biçimde güvencelemesini öngörür.",
+      "exampleUz": "Dunyoviylik tamoyili davlatning barcha e’tiqodlarga nisbatan xolis turishini hamda din va vijdon erkinligini teng kafolatlashini nazarda tutadi.",
+      "exampleRu": "Принцип светскости предполагает нейтралитет государства по отношению ко всем вероисповеданиям и равную защиту свободы совести и религии.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_018",
+      "lemma": "sosyal devlet",
+      "pos": "tamlama",
+      "uz": "ijtimoiy davlat (fuqarolarga munosib turmush va ijtimoiy himoya yaratuvchi davlat)",
+      "ru": "социальное государство",
+      "exampleTr": "Sosyal devlet anlayışı, fırsat eşitliğini güçlendirmek ve kırılgan kesimleri korumak amacıyla devlete pozitif yükümlülükler yükler.",
+      "exampleUz": "Ijtimoiy davlat tushunchasi imkoniyatlar tengligini kuchaytirish va zaif qatlamlarni himoyalash maqsadida davlat zimmasiga faol majburiyatlar yuklaydi.",
+      "exampleRu": "Концепция социального государства возлагает на государство позитивные обязанности по укреплению равенства возможностей и защите уязвимых групп.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_019",
+      "lemma": "normlar hiyerarşisi",
+      "pos": "tamlama",
+      "uz": "huquqiy normalar iyerarxiyasi",
+      "ru": "иерархия правовых норм",
+      "exampleTr": "Kelsen'in kuramsallaştırdığı normlar hiyerarşisi uyarınca alt basamaktaki hiçbir yönetmelik üstündeki kanuna ve anayasaya aykırı hüküm içeremez.",
+      "exampleUz": "Kelzen nazariylashtirgan normalar iyerarxiyasiga ko‘ra, quyi bosqichdagi hech bir nizom o‘zidan yuqori qonun va konstitutsiyaga zid qoida o‘z ichiga ololmaydi.",
+      "exampleRu": "Согласно иерархии норм, теоретически обоснованной Кельзеном, ни один нижестоящий регламент не может противоречить закону и конституции.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_020",
+      "lemma": "kurucu iktidar",
+      "pos": "tamlama",
+      "uz": "ta’sis hokimiyati (konstitutsiyani yaratuvchi oliy hokimiyat)",
+      "ru": "учредительная власть",
+      "exampleTr": "Anayasa hukukunda asli kurucu iktidar, mevcut bir anayasal kurala bağlı kalmaksızın yeni bir temel hukuk düzeni tesis eden güçtür.",
+      "exampleUz": "Konstitutsiyaviy huquqda birlamchi ta’sis hokimiyati mavjud konstitutsiyaviy qoidaga bog‘lanmasdan yangi asosiy huquqiy tartib o‘rnatuvchi kuchdir.",
+      "exampleRu": "В конституционном праве первичная учредительная власть представляет собой силу, создающую новый базовый правопорядок вне рамок прежней конституции.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_021",
+      "lemma": "tali kurucu iktidar",
+      "pos": "tamlama",
+      "uz": "ikkilamchi ta’sis hokimiyati (konstitutsiyaga belgilangan tartibda o‘zgartirish kirituvchi organ)",
+      "ru": "производная (вторичная) учредительная власть",
+      "exampleTr": "Tali kurucu iktidar, anayasayı değiştirirken metnin öngördüğü nitelikli çoğunluk ve değiştirilemezlik sınırlarına uymak zorundadır.",
+      "exampleUz": "Ikkilamchi ta’sis hokimiyati konstitutsiyaga o‘zgartirish kiritar ekan, matnda belgilangan malakali ko‘pchilik va o‘zgartirilmaslik chegaralariga amal qilishi shart.",
+      "exampleRu": "Производная учредительная власть при внесении поправок в конституцию обязана соблюдать требования квалифицированного большинства и пределы неизменяемости.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_022",
+      "lemma": "değiştirilemez hükümler",
+      "pos": "tamlama",
+      "uz": "o‘zgartirib bo‘lmaydigan normalar (konstitutsiyaning himoyalangan o‘zak moddalari)",
+      "ru": "неизменяемые положения (конституции)",
+      "exampleTr": "Pek çok çağdaş anayasada cumhuriyet biçimi ve temel hak rejimi, anayasal kimliği korumak amacıyla değiştirilemez hükümler arasına alınmıştır.",
+      "exampleUz": "Ko‘plab zamonaviy konstitutsiyalarda respublika shakli va asosiy huquqlar tizimi konstitutsiyaviy o‘zlikni asrash maqsadida o‘zgartirib bo‘lmaydigan normalar qatoriga kiritilgan.",
+      "exampleRu": "Во многих современных конституциях республиканская форма правления и режим основных прав включены в неизменяемые положения для защиты конституционной идентичности.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_023",
+      "lemma": "anayasa değişikliği",
+      "pos": "tamlama",
+      "uz": "konstitutsiyaga o‘zgartirish kiritish",
+      "ru": "конституционная поправка, изменение конституции",
+      "exampleTr": "Geniş toplumsal uzlaşıya dayanmayan bir anayasa değişikliği, hukuki geçerlilik kazansa bile uzun vadede kurumsal meşruiyet tartışmaları doğurabilir.",
+      "exampleUz": "Keng ijtimoiy kelishuvga tayanmagan konstitutsiyaviy o‘zgartirish huquqiy kuchga kirsa ham, uzoq muddatda institutsional legitimlik bahslarini keltirib chiqarishi mumkin.",
+      "exampleRu": "Конституционная поправка, не опирающаяся на широкий общественный консенсус, даже обретя юридическую силу, может породить в долгосрочной перспективе споры о легитимности.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_024",
+      "lemma": "bireysel başvuru",
+      "pos": "tamlama",
+      "uz": "individual konstitutsiyaviy shikoyat (fuqaroning Konstitutsiyaviy sudga murojaati)",
+      "ru": "индивидуальная конституционная жалоба",
+      "exampleTr": "Olağan kanun yollarını tüketen her yurttaş, anayasal bir hakkının kamu gücü tarafından ihlal edildiği iddiasıyla bireysel başvuru yapabilir.",
+      "exampleUz": "Odatiy huquqiy himoya vositalarini tugatgan har bir fuqaro konstitutsiyaviy huquqi davlat organi tomonidan buzilgani da’vosi bilan individual murojaat kiritishi mumkin.",
+      "exampleRu": "Каждый гражданин, исчерпавший обычные средства правовой защиты, вправе подать индивидуальную жалобу о нарушении его конституционного права публичной властью.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_025",
+      "lemma": "norm denetimi",
+      "pos": "tamlama",
+      "uz": "norma nazorati (qonun hujjatlarining konstitutsiyaga muvofiqligini sudda tekshirish)",
+      "ru": "нормоконтроль",
+      "exampleTr": "Norm denetimi, anayasanın yalnızca siyasal bir bildiri olarak kalmayıp doğrudan uygulanabilir üstün bir hukuk belgesine dönüşmesini sağlar.",
+      "exampleUz": "Norma nazorati konstitutsiyaning shunchaki siyosiy bayonot bo‘lib qolmay, bevosita qo‘llaniladigan oliy huquqiy hujjatga aylanishini ta’minlaydi.",
+      "exampleRu": "Нормоконтроль обеспечивает превращение конституции из политической декларации в непосредственно действующий высший правовой акт.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_026",
+      "lemma": "iptal davası",
+      "pos": "tamlama",
+      "uz": "bekor qilish to‘g‘risidagi da’vo (normativ hujjatni bekor qilish uchun kiritilgan ariza)",
+      "ru": "иск об аннулировании (признании недействительным)",
+      "exampleTr": "Ana muhalefet grubu, yürürlüğe giren yasanın beş maddesinin anayasaya aykırı olduğu gerekçesiyle süresinde iptal davası açmıştır.",
+      "exampleUz": "Asosiy muxolifat fraksiyasi kuchga kirgan qonunning beshta moddasi konstitutsiyaga zid ekani asosida belgilangan muddatda bekor qilish da’vosini kiritdi.",
+      "exampleRu": "Основная оппозиционная фракция в установленный срок подала иск об аннулировании пяти статей вступившего в силу закона как неконституционных.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_027",
+      "lemma": "somut norm denetimi",
+      "pos": "tamlama",
+      "uz": "konkret norma nazorati (aniq sud ishi jarayonida qonunning konstitutsiyaviyligini tekshirish)",
+      "ru": "конкретный нормоконтроль",
+      "exampleTr": "Görülmekte olan bir davada uygulanacak hükmün anayasaya aykırılığı ileri sürüldüğünde mahkeme somut norm denetimi yolunu işletebilir.",
+      "exampleUz": "Ko‘rib chiqilayotgan ishda qo‘llaniladigan normaning konstitutsiyaga zidligi ilgari surilganda sud konkret norma nazorati tartibini ishga solishi mumkin.",
+      "exampleRu": "Когда в ходе рассматриваемого дела заявляется о неконституционности подлежащей применению нормы, суд может запустить процедуру конкретного нормоконтроля.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_028",
+      "lemma": "soyut norm denetimi",
+      "pos": "tamlama",
+      "uz": "abstrakt norma nazorati (muayyan nizodan mustaqil ravishda qonunni tekshirish)",
+      "ru": "абстрактный нормоконтроль",
+      "exampleTr": "Soyut norm denetimi, henüz belirli bir uyuşmazlık doğmadan yetkili organların başvurusuyla bir kanunun genel geçerliliğini denetler.",
+      "exampleUz": "Abstrakt norma nazorati hali muayyan nizo yuzaga kelmasidan avval vakolatli organlar murojaati asosida qonunning umumiy konstitutsiyaviyligini tekshiradi.",
+      "exampleRu": "Абстрактный нормоконтроль проверяет конституционность закона по обращению уполномоченных органов ещё до возникновения конкретного судебного спора.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_029",
+      "lemma": "anayasa mahkemesi",
+      "pos": "tamlama",
+      "uz": "Konstitutsiyaviy sud",
+      "ru": "Конституционный суд",
+      "exampleTr": "Anayasa Mahkemesi, verdiği emsal nitelikli ihlal kararlarıyla yalnızca başvurucunun hakkını değil, tüm yargı pratiğini de yönlendirir.",
+      "exampleUz": "Konstitutsiyaviy sud chiqargan pretsedent xususiyatidagi qarorlari bilan nafaqat murojaatchining huquqini, balki butun sud amaliyotini ham yo‘naltiradi.",
+      "exampleRu": "Вынося прецедентные решения о нарушениях, Конституционный суд защищает не только права заявителя, но и задаёт ориентиры всей судебной практике.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_030",
+      "lemma": "karşı oy",
+      "pos": "tamlama",
+      "uz": "alohida fikr, qarshi ovoz (sud hay’ati ko‘pchiligidan farqli sudya fikri)",
+      "ru": "особое мнение (судьи)",
+      "exampleTr": "Çoğunluk kararına katılmayan üç üyenin kaleme aldığı karşı oy gerekçeleri, sonraki yıllarda içtihat dönüşümüne zemin hazırlamıştır.",
+      "exampleUz": "Ko‘pchilik qaroriga qo‘shilmagan uch nafar a’zo yozgan alohida fikr asoslari keyingi yillarda sud amaliyoti yangilanishiga zamin yaratgan.",
+      "exampleRu": "Аргументы особого мнения трёх судей, не согласившихся с большинством, в последующие годы подготовили почву для пересмотра судебной практики.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_031",
+      "lemma": "karşı oy yazısı",
+      "pos": "tamlama",
+      "uz": "alohida fikr bayonnomasi (qarshi ovoz bergan sudyaning yozma asosnomasi)",
+      "ru": "письменное особое мнение",
+      "exampleTr": "Resmî Gazete'de yayımlanan kapsamlı karşı oy yazısı, anayasa doktrininde ifade özgürlüğü sınırlarının yeniden tartışılmasını tetikledi.",
+      "exampleUz": "Rasmiy gazetada chop etilgan keng qamrovli alohida fikr bayonnomasi konstitutsiyaviy doktrinada so‘z erkinligi chegaralarining qayta muhokamasiga turtki berdi.",
+      "exampleRu": "Опубликованное в Официальном вестнике развёрнутое письменное особое мнение дало толчок новому обсуждению границ свободы слова в конституционной доктрине.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_032",
+      "lemma": "gerekçeli karar",
+      "pos": "tamlama",
+      "uz": "asoslantirilgan qaror (dalil va huquqiy mantiq to‘liq yoritilgan sud qarori)",
+      "ru": "мотивированное решение",
+      "exampleTr": "Mahkemelerin ikna edici bir gerekçeli karar yazma yükümlülüğü, yargısal denetimin şeffaflığını ve tarafların adalete güvenini besler.",
+      "exampleUz": "Sudlarning ishonarli asoslantirilgan qaror yozish majburiyati sud nazoratining shaffofligi va taraflarning adolatga ishonchini mustahkamlaydi.",
+      "exampleRu": "Обязанность судов составлять убедительное мотивированное решение укрепляет прозрачность правосудия и доверие сторон к справедливости.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_033",
+      "lemma": "bağlayıcı karar",
+      "pos": "tamlama",
+      "uz": "majburiy kuchga ega qaror",
+      "ru": "обязательное решение",
+      "exampleTr": "Yüksek mahkemenin verdiği bağlayıcı karar; yasama, yürütme ve yargı organları ile tüm idari makamlar açısından uyulması zorunlu bir hüküm doğurur.",
+      "exampleUz": "Oliy sud chiqargan majburiy qaror qonun chiqaruvchi, ijro etuvchi va sud organlari hamda barcha ma’muriy idoralar uchun bajarilishi shart bo‘lgan kuchga ega.",
+      "exampleRu": "Обязательное решение высшего суда влечёт непреложные правовые последствия для законодательных, исполнительных, судебных и всех административных органов.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_034",
+      "lemma": "kesin hüküm",
+      "pos": "tamlama",
+      "uz": "qat’iy hukm, res judicata (qayta ko‘rib chiqilmaydigan yakuniy sud qarori)",
+      "ru": "вступившее в законную силу решение (res judicata)",
+      "exampleTr": "Hukuki istikrarı koruyan kesin hüküm ilkesi, aynı taraflar arasında aynı konuda sonuçlanmış bir uyuşmazlığın yeniden yargılanmasını önler.",
+      "exampleUz": "Huquqiy barqarorlikni himoya qiluvchi qat’iy hukm tamoyili ayni taraflar o‘rtasida ayni mavzuda yakunlangan nizoning qayta sudlanishini oldini oladi.",
+      "exampleRu": "Принцип законной силы решения, охраняющий правовую стабильность, не допускает повторного разбирательства уже разрешённого спора между теми же сторонами.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_035",
+      "lemma": "yargısal aktivizm",
+      "pos": "tamlama",
+      "uz": "sud aktivizmi (sudning qonunlarni keng talqin qilib faol huquq yaratishi)",
+      "ru": "судебный активизм",
+      "exampleTr": "Eleştirmenler, anayasa metninin açık sınırlarını aşan yargısal aktivizm eğiliminin demokratik yasama iradesini zayıflatabileceğini ileri sürer.",
+      "exampleUz": "Tanqidchilar konstitutsiya matnining aniq chegaralaridan chiqadigan sud aktivizmi moyilligi demokratik qonun chiqaruvchi irodani zaiflashtirishi mumkinligini ta’kidlaydi.",
+      "exampleRu": "Критики утверждают, что судебный активизм, выходящий за ясные пределы конституционного текста, способен ослабить демократическую волю законодателя.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_036",
+      "lemma": "yargısal kısıtlama",
+      "pos": "tamlama",
+      "uz": "sud vazminligi (sudning qonun chiqaruvchi vakolatiga aralashishdan tiyilishi)",
+      "ru": "судебная сдержанность (самоограничение)",
+      "exampleTr": "Yargısal kısıtlama anlayışını benimseyen hâkimler, açık bir anayasaya aykırılık bulunmadıkça parlamentonun yerindelik tercihlerine müdahale etmez.",
+      "exampleUz": "Sud vazminligi yondashuvini tanlagan sudyalar ochiq konstitutsiyaga zidlik bo‘lmaguncha parlamentning maqsadga muvofiqlik qarorlariga aralashmaydi.",
+      "exampleRu": "Судьи, придерживающиеся доктрины судебного самоограничения, не вмешиваются в политическую целесообразность решений парламента при отсутствии явной неконституционности.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_037",
+      "lemma": "tabii hâkim ilkesi",
+      "pos": "tamlama",
+      "uz": "tabiiy sudya tamoyili (ishni voqeadan avval qonun bilan belgilangan sud ko‘rishi)",
+      "ru": "принцип надлежащего (законного) судьи",
+      "exampleTr": "Tabii hâkim ilkesi, bir uyuşmazlığın doğmasından sonra yalnızca o olaya özgü olağanüstü mahkemeler kurulmasını kesin olarak yasaklar.",
+      "exampleUz": "Tabiiy sudya tamoyili nizo kelib chiqqanidan so‘ng faqat o‘sha voqea uchun favqulodda sudlar tuzilishini qat’iyan taqiqlaydi.",
+      "exampleRu": "Принцип законного судьи категорически запрещает учреждение чрезвычайных судов задним числом специально для уже возникшего спора.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_038",
+      "lemma": "masumiyet karinesi",
+      "pos": "tamlama",
+      "uz": "aybsizlik prezumpsiyasi",
+      "ru": "презумпция невиновности",
+      "exampleTr": "Masumiyet karinesi uyarınca hakkında kesinleşmiş mahkûmiyet kararı bulunmayan hiç kimse kamuoyu veya resmî makamlar önünde suçlu ilan edilemez.",
+      "exampleUz": "Aybsizlik prezumpsiyasiga binoan ustidan qonuniy kuchga kirgan ayblov hukmi chiqmagan hech bir shaxs jamoatchilik yoki rasmiy idoralar oldida jinoyatchi deb e’lon qilinishi mumkin emas.",
+      "exampleRu": "В силу презумпции невиновности никто не может быть объявлен виновным публично или официальными органами до вступления обвинительного приговора в законную силу.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_039",
+      "lemma": "suçta ve cezada kanunilik",
+      "pos": "tamlama",
+      "uz": "jinoyat va jazoda qonuniylik tamoyili (nulla poena sine lege)",
+      "ru": "принцип законности преступлений и наказаний",
+      "exampleTr": "Suçta ve cezada kanunilik ilkesi gereğince işlendiği sırada yürürlükteki kanunda açıkça suç sayılmayan bir fiil nedeniyle kimse cezalandırılamaz.",
+      "exampleUz": "Jinoyat va jazoda qonuniylik tamoyiliga ko‘ra, sodir etilgan paytda amaldagi qonunda ochiq jinoyat deb belgilanmagan qilmish uchun hech kim jazolanishi mumkin emas.",
+      "exampleRu": "В соответствии с принципом законности никто не может быть наказан за деяние, которое на момент совершения не признавалось преступлением действующим законом.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_040",
+      "lemma": "geriye yürümezlik",
+      "pos": "isim",
+      "uz": "orqaga qaytmaslik (qonunning avvalgi davrga tatbiq etilmasligi)",
+      "ru": "отсутствие обратной силы закона",
+      "exampleTr": "Aleyhe düzenlemelerin geriye yürümezliği ilkesi, bireyleri sonradan çıkarılan ağırlaştırıcı kuralların sürpriz yaptırımlarından korur.",
+      "exampleUz": "Og‘irlashtiruvchi qoidalarning orqaga qaytmaslik tamoyili fuqarolarni keyinroq qabul qilingan qattiqroq normalarning kutilmagan sanksiyalaridan himoya qiladi.",
+      "exampleRu": "Принцип отсутствия обратной силы отягчающих норм защищает граждан от внезапных санкций на основании принятых позднее более строгих правил.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_041",
+      "lemma": "kazanılmış hak",
+      "pos": "tamlama",
+      "uz": "qo‘lga kiritilgan huquq (amaldagi qonun asosida qat’iy shakllangan huquq)",
+      "ru": "приобретённое право",
+      "exampleTr": "Yeni yürürlüğe giren vergi düzenlemesinin daha önce tamamlanmış hukuki işlemlerden doğan kazanılmış haklara dokunmaması beklenir.",
+      "exampleUz": "Yangi kuchga kirgan soliq tartiboti avval yakunlangan huquqiy bitimlardan kelib chiqqan qo‘lga kiritilgan huquqlarga daxl qilmasligi kutiladi.",
+      "exampleRu": "Ожидается, что новое налоговое регулирование не затронет приобретённых прав, возникших из ранее завершённых правовых сделок.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_042",
+      "lemma": "hak arama özgürlüğü",
+      "pos": "tamlama",
+      "uz": "huquqiy himoyalanish erkinligi (sudlarga erkin murojaat etish huquqi)",
+      "ru": "свобода обращения за судебной защитой",
+      "exampleTr": "Aşırı yüksek yargılama harçları, dar gelirli yurttaşların mahkemeye erişimini fiilen engelleyerek hak arama özgürlüğünü zedeleyebilir.",
+      "exampleUz": "Haddan tashqari yuqori sud bojlari kam daromadli fuqarolarning sudga murojaat etishini amalda cheklab, huquqiy himoyalanish erkinligiga putur yetkazishi mumkin.",
+      "exampleRu": "Чрезмерно высокие судебные пошлины могут фактически блокировать доступ малообеспеченных граждан к правосудию и ущемлять свободу судебной защиты.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_043",
+      "lemma": "adil yargılanma hakkı",
+      "pos": "tamlama",
+      "uz": "adolatli sudlov huquqi",
+      "ru": "право на справедливое судебное разбирательство",
+      "exampleTr": "Adil yargılanma hakkı yalnızca bağımsız bir mahkeme önünde duruşmaya çıkmayı değil, kararın makul sürede ve gerekçeli verilmesini de kapsar.",
+      "exampleUz": "Adolatli sudlov huquqi faqat mustaqil sud majlisida qatnashishni emas, balki qarorning oqilona muddatda va asoslantirilgan holda chiqarilishini ham qamrab oladi.",
+      "exampleRu": "Право на справедливое судебное разбирательство охватывает не только рассмотрение дела независимым судом, но и вынесение мотивированного решения в разумный срок.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_044",
+      "lemma": "savunma hakkı",
+      "pos": "tamlama",
+      "uz": "himoyalanish huquqi",
+      "ru": "право на защиту",
+      "exampleTr": "İddia makamının sunduğu temel delillere sanığın ve müdafiinin zamanında erişememesi, savunma hakkının ağır biçimde ihlali anlamına gelir.",
+      "exampleUz": "Ayblov tomoni taqdim etgan asosiy dalillarga ayblanuvchi va advokatining o‘z vaqtida kira olmasligi himoyalanish huquqining qo‘pol buzilishini anglatadi.",
+      "exampleRu": "Невозможность для обвиняемого и его защитника своевременно ознакомиться с ключевыми доказательствами обвинения означает грубое нарушение права на защиту.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_045",
+      "lemma": "silahların eşitliği",
+      "pos": "tamlama",
+      "uz": "taraflarning protsessual tengligi («qurollar tengligi» tamoyili)",
+      "ru": "равенство процессуальных возможностей (равенство сторон)",
+      "exampleTr": "Silahların eşitliği ilkesi, davadaki her iki tarafın da delil sunma ve tanık dinletme konusunda eş değer usuli olanaklara sahip olmasını şart koşar.",
+      "exampleUz": "Taraflarning protsessual tengligi tamoyili suddagi har ikki taraf dalil keltirish va guvohlarni so‘roq qilishda teng protsessual imkoniyatlarga ega bo‘lishini shart qiladi.",
+      "exampleRu": "Принцип равенства сторон требует, чтобы обе стороны процесса располагали равноценными процессуальными возможностями представления доказательств и допроса свидетелей.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_046",
+      "lemma": "çelişmeli yargılama",
+      "pos": "tamlama",
+      "uz": "tortishuvli sudlov (taraflarning dalillarni o‘zaro bahsda tekshirishi)",
+      "ru": "состязательное судопроизводство",
+      "exampleTr": "Çelişmeli yargılama esası gereği mahkeme, taraflardan birinin bilgisine ve itirazına sunulmamış hiçbir belgeyi hükmüne dayanak yapamaz.",
+      "exampleUz": "Tortishuvli sudlov asosiga ko‘ra, sud taraflardan birining e’tiboriga va e’tiroziga taqdim etilmagan hech bir hujjatni o‘z hukmiga asos qila olmaydi.",
+      "exampleRu": "В силу принципа состязательности суд не может положить в основу решения ни один документ, с которым одна из сторон не имела возможности ознакомиться и оспорить его.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_047",
+      "lemma": "aleni yargılama",
+      "pos": "tamlama",
+      "uz": "ochiq sud muhokamasi (sud majlislarining jamoatchilik uchun ochiqligi)",
+      "ru": "гласное (открытое) судебное разбирательство",
+      "exampleTr": "Aleni yargılama güvencesi, kamuoyunun adalet dağıtımını doğrudan gözlemlemesini sağlayarak gizli ve keyfî karar riskini azaltır.",
+      "exampleUz": "Ochiq sudlov kafolati jamoatchilikning odil sudlovni bevosita kuzatishini ta’minlab, yashirin va o‘zboshimcha qarorlar xavfini kamaytiradi.",
+      "exampleRu": "Гарантия гласного разбирательства позволяет обществу непосредственно контролировать отправление правосудия, снижая риск тайных и произвольных решений.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_048",
+      "lemma": "makul sürede yargılanma",
+      "pos": "tamlama",
+      "uz": "oqilona muddatda sudlanish huquqi",
+      "ru": "судебное разбирательство в разумный срок",
+      "exampleTr": "Yıllarca sürüncemede kalan bir ticari dava, nihayetinde haklı taraf lehine sonuçlansa bile makul sürede yargılanma hakkını ihlal etmiş sayılır.",
+      "exampleUz": "Yillar davomida cho‘zilib ketgan tijoriy ish pirovardida haq tomon foydasiga hal bo‘lsa ham, oqilona muddatda sudlanish huquqini buzgan hisoblanadi.",
+      "exampleRu": "Затянувшийся на годы коммерческий процесс даже при итоговой победе правой стороны признаётся нарушающим право на разбирательство в разумный срок.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_049",
+      "lemma": "hukuk felsefesi",
+      "pos": "tamlama",
+      "uz": "huquq falsafasi",
+      "ru": "философия права",
+      "exampleTr": "Hukuk felsefesi, yürürlükteki kuralların teknik uygulanmasından öte adaletin kaynağını ve hukuka itaat yükümlülüğünün sınırlarını sorgular.",
+      "exampleUz": "Huquq falsafasi amaldagi qoidalarning texnik qo‘llanishidan tashqari adolat manbaini va qonunga itoat majburiyati chegaralarini tadqiq qiladi.",
+      "exampleRu": "Философия права выходит за рамки технического применения норм, исследуя истоки справедливости и пределы обязанности повиноваться закону.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_050",
+      "lemma": "pozitif hukuk",
+      "pos": "tamlama",
+      "uz": "pozitiv huquq (muayyan davlatda amalda bo‘lgan rasmiy huquq normalari majmui)",
+      "ru": "позитивное право",
+      "exampleTr": "Pozitif hukuk, belirli bir ülkede ve belirli bir zaman diliminde yetkili makamlarca konulmuş yazılı ve yürürlükteki kurallar bütünüdür.",
+      "exampleUz": "Pozitiv huquq muayyan mamlakatda va muayyan davrda vakolatli organlar tomonidan o‘rnatilgan yozma va amaldagi qoidalar majmuidir.",
+      "exampleRu": "Позитивное право представляет собой совокупность действующих писаных норм, установленных компетентными органами в конкретном государстве и в данное время.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_051",
+      "lemma": "doğal hukuk",
+      "pos": "tamlama",
+      "uz": "tabiiy huquq (insonga tug‘ilishdan xos bo‘lgan ustun axloqiy-huquqiy tamoyillar)",
+      "ru": "естественное право",
+      "exampleTr": "Doğal hukuk geleneği, insan onurunu ağır biçimde çiğneyen bir yasanın biçimsel olarak doğru çıkarılsa bile gerçek anlamda hukuk sayılamayacağını savunur.",
+      "exampleUz": "Tabiiy huquq an’anasi inson qadr-qimmatini qo‘pol ravishda toptaydigan qonun shaklan to‘g‘ri qabul qilingan bo‘lsa ham, haqiqiy huquq sanalmasligini himoya qiladi.",
+      "exampleRu": "Традиция естественного права утверждает, что закон, грубо попирающий человеческое достоинство, не может считаться подлинным правом даже при формальной безупречности его принятия.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_052",
+      "lemma": "hukuki pozitivizm",
+      "pos": "tamlama",
+      "uz": "huquqiy pozitivizm (huquqning haqiqiyligini axloqdan emas, rasmiy manbadan keltirib chiqaruvchi ta’limot)",
+      "ru": "правовой позитивизм",
+      "exampleTr": "Hukuki pozitivizm, bir kuralın hukuken geçerli olması ile ahlaken adil olması arasında kavramsal bir ayrım yapılması gerektiğini vurgular.",
+      "exampleUz": "Huquqiy pozitivizm qoidaning yuridik jihatdan amal qilishi bilan axloqan adolatli bo‘lishi o‘rtasida konseptual chegara qo‘yish zarurligini ta’kidlaydi.",
+      "exampleRu": "Правовой позитивизм подчёркивает необходимость концептуально различать юридическую действительность нормы и её моральную справедливость.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_053",
+      "lemma": "hukuki realizm",
+      "pos": "tamlama",
+      "uz": "huquqiy realizm (huquqni kitobdagi matnda emas, sudlarning amaliy qarorlarida ko‘ruvchi yo‘nalish)",
+      "ru": "правовой реализм",
+      "exampleTr": "Hukuki realizm akımı, yasa metinlerinin soyut sözcüklerinden çok mahkemelerin fiilen nasıl karar verdiğini çözümlemeye odaklanır.",
+      "exampleUz": "Huquqiy realizm oqimi qonun matnlarining mavhum so‘zlaridan ko‘ra sudlarning amalda qanday qaror qabul qilishini tahlil etishga e’tibor qaratadi.",
+      "exampleRu": "Школа правового реализма сосредоточивается не столько на абстрактной букве закона, сколько на анализе того, как суды реально принимают решения.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_054",
+      "lemma": "normatif düzen",
+      "pos": "tamlama",
+      "uz": "normativ tartibot (majburiy qoidalar tizimi)",
+      "ru": "нормативный порядок",
+      "exampleTr": "Karmaşık bir toplumda barışçıl birlikte yaşama, ahlak kurallarının yanında yaptırımla desteklenen tutarlı bir normatif düzen gerektirir.",
+      "exampleUz": "Murakkab jamiyatda tinch hamjihatlikda yashash axloq qoidalari qatorida sanksiya bilan mustahkamlangan izchil normativ tartibotni talab qiladi.",
+      "exampleRu": "Мирное сосуществование в сложном обществе требует наряду с моральными правилами стройного нормативного порядка, подкреплённого санкциями.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_055",
+      "lemma": "hukuk normu",
+      "pos": "tamlama",
+      "uz": "huquq normasi",
+      "ru": "правовая норма",
+      "exampleTr": "Her hukuk normu kural olarak belirli bir olgu tarifini ve bu olgunun gerçekleşmesi hâlinde devreye girecek hukuki sonucu içerir.",
+      "exampleUz": "Har bir huquq normasi odatda muayyan faktik holat tavsifini va ushbu holat yuz berganda qo‘llaniladigan yuridik oqibatni o‘z ichiga oladi.",
+      "exampleRu": "Каждая правовая норма, как правило, содержит описание определённого фактического состава и юридическое последствие, наступающее при его реализации.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_056",
+      "lemma": "yaptırım gücü",
+      "pos": "tamlama",
+      "uz": "sanksiya kuchi (huquqiy qoidani majburiy ijro ettirish salohiyati)",
+      "ru": "санкционная (принудительная) сила",
+      "exampleTr": "Uluslararası sözleşmelerin etkinliği, büyük ölçüde ihlal hâlinde işleyecek açık ve caydırıcı bir yaptırım gücüne sahip olmalarına bağlıdır.",
+      "exampleUz": "Xalqaro shartnomalarning samaradorligi ko‘p jihatdan buzilish holatida ishga tushadigan aniq va tiyib turuvchi sanksiya kuchiga egaligiga bog‘liq.",
+      "exampleRu": "Эффективность международных договоров во многом зависит от наличия чёткой и сдерживающей санкционной силы на случай их нарушения.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_057",
+      "lemma": "hukuk boşluğu",
+      "pos": "tamlama",
+      "uz": "huquqiy bo‘shliq (qonunda ham, odatda ham tartibga solinmagan holat)",
+      "ru": "пробел в праве",
+      "exampleTr": "Yapay zekâ kaynaklı telif uyuşmazlıklarında ortaya çıkan hukuk boşluğu, hâkimin genel ilkelerden hareketle hukuk yaratmasını gündeme getirmektedir.",
+      "exampleUz": "Sun’iy intellekt bilan bog‘liq mualliflik nizolarida yuzaga chiqqan huquqiy bo‘shliq sudyaning umumiy tamoyillardan kelib chiqib huquq yaratishini kun tartibiga qo‘ymoqda.",
+      "exampleRu": "Пробел в праве, возникший в спорах об авторских правах на произведения искусственного интеллекта, актуализирует вопрос о судейском правотворчестве на основе общих принципов.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_058",
+      "lemma": "hâkimin takdir yetkisi",
+      "pos": "tamlama",
+      "uz": "sudyaning ixtiyoriy baholash vakolati (diskretsiya)",
+      "ru": "судейское усмотрение",
+      "exampleTr": "Hâkimin takdir yetkisi sınırsız bir keyfîlik alanı değil, hukuka ve hakkaniyete uygun biçimde somut olayı değerlendirme sorumluluğudur.",
+      "exampleUz": "Sudyaning baholash vakolati cheksiz o‘zboshimchalik maydoni emas, balki aniq ishni qonun va adolatga muvofiq baholash mas’uliyatidir.",
+      "exampleRu": "Судейское усмотрение — это не зона безграничного произвола, а обязанность оценивать конкретное дело в соответствии с правом и справедливостью.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_059",
+      "lemma": "kıyas yasağı",
+      "pos": "tamlama",
+      "uz": "analogiya taqiqi (jinoyat huquqida qonunni o‘xshashlik bo‘yicha kengaytirishni taqiqlash)",
+      "ru": "запрет аналогии закона",
+      "exampleTr": "Ceza hukukunda geçerli olan kıyas yasağı, kanunda açıkça yer almayan bir eylemin benzer bir suç maddesiyle cezalandırılmasını engeller.",
+      "exampleUz": "Jinoyat huquqida amal qiladigan analogiya taqiqi qonunda ochiq ko‘rsatilmagan harakatni o‘xshash jinoyat moddasi bilan jazolashga yo‘l qo‘ymaydi.",
+      "exampleRu": "Действующий в уголовном праве запрет аналогии исключает наказание за деяние, прямо не предусмотренное законом, по сходной статье.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_060",
+      "lemma": "genişletici yorum",
+      "pos": "tamlama",
+      "uz": "kengaytiruvchi talqin (norma ma’nosini so‘z doirasidan kengroq qo‘llash)",
+      "ru": "расширительное толкование",
+      "exampleTr": "Özgürlüklerin korunması söz konusu olduğunda mahkemeler hak lehine genişletici yorum yöntemine başvurmayı tercih eder.",
+      "exampleUz": "Erkinliklarni himoya qilish masalasi ko‘tarilganda sudlar huquq foydasiga kengaytiruvchi talqin usuliga murojaat qilishni afzal ko‘radi.",
+      "exampleRu": "Когда речь идёт о защите свобод, суды склонны прибегать к расширительному толкованию в пользу права.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_061",
+      "lemma": "daraltıcı yorum",
+      "pos": "tamlama",
+      "uz": "toraytiruvchi talqin (norma qo‘llanish doirasini cheklab sharhlash)",
+      "ru": "ограничительное толкование",
+      "exampleTr": "Temel haklara istisna getiren sınırlama hükümleri, anayasa yargısında her zaman daraltıcı yorum ilkesine tabi tutulur.",
+      "exampleUz": "Asosiy huquqlardan istisno belgilovchi cheklash normalari konstitutsiyaviy sudlovda hamisha toraytiruvchi talqin tamoyiliga bo‘ysundiriladi.",
+      "exampleRu": "Ограничительные нормы, устанавливающие исключения из основных прав, в конституционном правосудии неизменно подлежат ограничительному толкованию.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_062",
+      "lemma": "sistematik yorum",
+      "pos": "tamlama",
+      "uz": "tizimli talqin (normani butun qonunchilik tizimi ichidagi o‘rniga qarab sharhlash)",
+      "ru": "систематическое толкование",
+      "exampleTr": "Bir maddeyi tek başına okumak yerine kanunun bütünlüğü içinde ele alan sistematik yorum, çelişkili sonuçları önler.",
+      "exampleUz": "Moddani yakka o‘zini o‘qish o‘rniga qonun yaxlitligi ichida ko‘rib chiqadigan tizimli talqin ziddiyatli natijalarning oldini oladi.",
+      "exampleRu": "Систематическое толкование, рассматривающее статью не изолированно, а в единстве всего закона, предотвращает противоречивые выводы.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_063",
+      "lemma": "tarihsel yorum",
+      "pos": "tamlama",
+      "uz": "tarixiy talqin (qonunni uning qabul qilinish sharoiti va muhokama bayonnomalari asosida sharhlash)",
+      "ru": "историческое толкование",
+      "exampleTr": "Tarihsel yorum yöntemi, maddenin kabul edildiği dönemdeki meclis tutanaklarına ve gerekçe metinlerine başvurarak ilk amacı aydınlatır.",
+      "exampleUz": "Tarixiy talqin usuli modda qabul qilingan davrdagi parlament bayonnomalari va asosnoma matnlariga tayanib dastlabki maqsadni oydinlashtiradi.",
+      "exampleRu": "Метод исторического толкования проясняет первоначальный замысел нормы, обращаясь к парламентским стенограммам и пояснительным запискам эпохи её принятия.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_064",
+      "lemma": "kanun koyucu",
+      "pos": "tamlama",
+      "uz": "qonun chiqaruvchi (parlament, qonun yaratuvchi hokimiyat)",
+      "ru": "законодатель",
+      "exampleTr": "Kanun koyucu, toplumsal ihtiyaçlar değiştikçe yürürlükteki düzenlemeleri güncelleme konusunda geniş bir takdir alanına sahiptir.",
+      "exampleUz": "Qonun chiqaruvchi ijtimoiy ehtiyojlar o‘zgargan sari amaldagi tartibotlarni yangilash borasida keng baholash doirasiga ega.",
+      "exampleRu": "Законодатель обладает широкой свободой усмотрения при обновлении действующего регулирования по мере изменения общественных потребностей.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_065",
+      "lemma": "yasa teklifi",
+      "pos": "tamlama",
+      "uz": "qonun loyihasi taklifi (deputatlar tomonidan kiritilgan qonun tashabbusi)",
+      "ru": "законопроект, законодательная инициатива",
+      "exampleTr": "Meclis başkanlığına sunulan yasa teklifi, önce ilgili ihtisas komisyonunda tüm maddeleriyle ayrıntılı biçimde müzakere edildi.",
+      "exampleUz": "Parlament raisligiga kiritilgan qonun loyihasi avval tegishli ixtisoslashgan qo‘mitada barcha moddalari bilan batafsil muhokama qilindi.",
+      "exampleRu": "Внесённый в президиум парламента законопроект был сначала постатейно и подробно обсуждён в профильной комиссии.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_066",
+      "lemma": "yürürlükten kalkmak",
+      "pos": "fiil",
+      "uz": "o‘z kuchini yo‘qotmoq (qonun yoki moddaning amal qilishi to‘xtashi)",
+      "ru": "утратить силу (о законе)",
+      "exampleTr": "Anayasa Mahkemesi tarafından iptal edilen fıkra, kararın Resmî Gazete'de yayımlanmasından altı ay sonra kendiliğinden yürürlükten kalkacaktır.",
+      "exampleUz": "Konstitutsiyaviy sud tomonidan bekor qilingan band qaror Rasmiy gazetada e’lon qilinganidan olti oy o‘tib o‘z-o‘zidan kuchini yo‘qotadi.",
+      "exampleRu": "Отменённый Конституционным судом пункт автоматически утратит силу через шесть месяцев после публикации решения в Официальном вестнике.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_067",
+      "lemma": "mülga",
+      "pos": "sıfat",
+      "uz": "bekor qilingan, o‘z kuchini yo‘qotgan (norma yoki qonun haqida)",
+      "ru": "отменённый, утративший силу",
+      "exampleTr": "Mahkeme kararında mülga bir tüzük hükmüne atıf yapılması, temyiz incelemesinde doğrudan bozma sebebi olarak değerlendirildi.",
+      "exampleUz": "Sud qarorida o‘z kuchini yo‘qotgan nizom normasiga havola qilinishi kassatsiya tekshiruvida bevosita bekor qilish asosi sifatida baholandi.",
+      "exampleRu": "Ссылка в судебном решении на утратившее силу положение регламента была признана в кассации прямым основанием для отмены.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_068",
+      "lemma": "hak ehliyeti",
+      "pos": "tamlama",
+      "uz": "huquq layoqati (huquq va majburiyatlarga ega bo‘lish qobiliyati)",
+      "ru": "правоспособность",
+      "exampleTr": "Medeni hukukta her gerçek kişi, sağ olarak tamamıyla doğduğu andan itibaren istisnasız biçimde hak ehliyeti kazanır.",
+      "exampleUz": "Fuqarolik huquqida har bir jismoniy shaxs tirik tug‘ilgan paytdan boshlab istisnosiz ravishda huquq layoqatiga ega bo‘ladi.",
+      "exampleRu": "В гражданском праве каждое физическое лицо с момента рождения живым без исключений приобретает правоспособность.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_069",
+      "lemma": "fiil ehliyeti",
+      "pos": "tamlama",
+      "uz": "muomala layoqati (o‘z harakati bilan huquq yaratish va majburiyat olish qobiliyati)",
+      "ru": "дееспособность",
+      "exampleTr": "Tam fiil ehliyetine sahip olabilmek için kişinin ayırt etme gücünü haiz olması, ergin bulunması ve kısıtlı olmaması gerekir.",
+      "exampleUz": "To‘liq muomala layoqatiga ega bo‘lish uchun shaxs ongli idrok qobiliyatiga ega, voyaga yetgan va cheklanmagan bo‘lishi zarur.",
+      "exampleRu": "Для обладания полной дееспособностью лицо должно быть вменяемым, совершеннолетним и не ограниченным в правах судом.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_070",
+      "lemma": "hukuka aykırılık",
+      "pos": "tamlama",
+      "uz": "g‘ayriqonuniylik, huquqqa zidlik",
+      "ru": "противоправность",
+      "exampleTr": "İdari yargıda bir işlemin yetki, şekil, sebep, konu ve maksat unsurlarından birindeki sakatlığı açık bir hukuka aykırılık oluşturur.",
+      "exampleUz": "Ma’muriy sudlovda hujjatning vakolat, shakl, sabab, predmet yoki maqsad unsurlaridan biridagi nuqson ochiq huquqqa zidlikni tashkil etadi.",
+      "exampleRu": "В административном судопроизводстве порок любого из элементов акта — компетенции, формы, основания, предмета или цели — образует явную противоправность.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_071",
+      "lemma": "idarenin kanuniliği",
+      "pos": "tamlama",
+      "uz": "ma’muriyatning qonuniyligi tamoyili (ijro idorasi faqat qonun asosida harakat qilishi)",
+      "ru": "принцип законности администрации",
+      "exampleTr": "İdarenin kanuniliği ilkesi uyarınca hiçbir kamu kurumu kanundan kaynaklanmayan bir yetkiyi kendiliğinden ihdas edip kullanamaz.",
+      "exampleUz": "Ma’muriyatning qonuniyligi tamoyiliga ko‘ra, hech bir davlat idorasi qonundan kelib chiqmagan vakolatni o‘zboshimchalik bilan joriy etib qo‘llay olmaydi.",
+      "exampleRu": "В силу принципа законности администрации ни один государственный орган не вправе самостоятельно учреждать и применять полномочия, не основанные на законе.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_072",
+      "lemma": "yetki gaspı",
+      "pos": "tamlama",
+      "uz": "vakolatni o‘zlashtirib olish (idora yoki shaxsning mutlaqo o‘ziga tegishli bo‘lmagan hokimiyatni egallashi)",
+      "ru": "узурпация полномочий (власти)",
+      "exampleTr": "Yargı organına münhasır bir tasarrufu idari bir makamın üstlenmesi ağır bir yetki gaspı sayılır ve işlemi yoklukla malul kılar.",
+      "exampleUz": "Faqat sud organiga xos vakolatni ma’muriy idoraning o‘z zimmasiga olishi og‘ir vakolatni o‘zlashtirish sanaladi va hujjatni boshidanoq haqiqiy emas (yo‘q hukmida) qiladi.",
+      "exampleRu": "Присвоение административным органом полномочия, принадлежащего исключительно суду, считается грубой узурпацией власти и делает акт ничтожным.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_073",
+      "lemma": "emsal karar",
+      "pos": "tamlama",
+      "uz": "pretsedent qaror (o‘xshash ishlar uchun namuna bo‘ladigan sud qarori)",
+      "ru": "прецедентное решение",
+      "exampleTr": "Bölge adliye mahkemesinin tüketici lehine verdiği emsal karar, ülke genelinde bekleyen yüzlerce benzer dosyada yol gösterici oldu.",
+      "exampleUz": "Mintaqaviy apellyatsiya sudining iste’molchi foydasiga chiqargan pretsedent qarori mamlakat bo‘ylab kutilayotgan yuzlab o‘xshash ishlar uchun yo‘l ko‘rsatuvchi bo‘ldi.",
+      "exampleRu": "Прецедентное решение регионального апелляционного суда в пользу потребителя стало ориентиром для сотен аналогичных дел по всей стране.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_074",
+      "lemma": "içtihat birleştirme",
+      "pos": "tamlama",
+      "uz": "sud amaliyotini birxillashtirish (turli sud palatalari qarorlaridagi tafovutni bartaraf etish)",
+      "ru": "унификация судебной практики",
+      "exampleTr": "Farklı daireler arasındaki çelişkili uygulamaları gidermek için çıkarılan içtihat birleştirme kararları, tüm mahkemeleri bağlayıcı nitelik taşır.",
+      "exampleUz": "Turli sud hay’atlari o‘rtasidagi ziddiyatli amaliyotlarni bartaraf etish uchun qabul qilingan sud amaliyotini birxillashtirish qarorlari barcha sudlar uchun majburiydir.",
+      "exampleRu": "Постановления об унификации судебной практики, устраняющие расхождения между разными коллегиями, носят обязательный характер для всех судов.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_14_075",
+      "lemma": "yargısal denetim",
+      "pos": "tamlama",
+      "uz": "sud nazorati (ijro va ma’muriyat harakatlarining qonuniyligini sud orqali tekshirish)",
+      "ru": "судебный контроль",
+      "exampleTr": "Hukuk devletinde idarenin hiçbir eylem ve işlemi yargısal denetim dışında bırakılamaz. Zira hesap verebilirlik bu yolla somutlaşır.",
+      "exampleUz": "Huquqiy davlatda ma’muriyatning hech bir harakati yoki hujjati sud nazoratidan tashqarida qoldirilishi mumkin emas, zero hisobdorlik aynan shu yo‘l bilan ro‘yobga chiqadi.",
+      "exampleRu": "В правовом государстве ни одно действие или акт администрации не может быть выведено из-под судебного контроля, поскольку именно так реализуется подотчётность.",
+      "topic": "Konstitutsiyaviy huquq va yurisprudensiya muhokamasi (600+ so‘z)",
+      "cefrLevel": "C2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c2_14_1",
+      "front": "Anayasacılık",
+      "ipa": "[a-na-ya-sa-cı-LIK]",
+      "partOfSpeech": "isim",
+      "backUz": "Konstitutsionalizm (davlat hokimiyatini konstitutsiya bilan cheklash ta’limoti)",
+      "backRu": "Конституционализм",
+      "example": "Çağdaş anayasacılık, devlet iktidarının üstün bir normatif düzen ve bağımsız yargı aracılığıyla sınırlandırılmasını öngörür.",
+      "exampleUz": "Zamonaviy konstitutsionalizm davlat hokimiyatining ustun normativ tartibot va mustaqil sud orqali cheklanishini nazarda tutadi.",
+      "exampleRu": "Современный конституционализм предполагает ограничение государственной власти верховенством конституции и независимым судом."
+    },
+    {
+      "id": "fc_tr_c2_14_2",
+      "front": "Ölçülülük denetimi",
+      "ipa": "[öl-çü-lü-LÜK de-ne-ti-mi]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Mutanosiblik tekshiruvi (cheklovning yaroqliligi, zarurligi va o‘lchovliligini baholash)",
+      "backRu": "Проверка соразмерности (пропорциональности)",
+      "example": "Anayasa Mahkemesi, temel haklara getirilen her kısıtlamayı elverişlilik, gereklilik ve orantılılık basamaklarından oluşan ölçülülük denetimine tabi tutar.",
+      "exampleUz": "Konstitutsiyaviy sud asosiy huquqlarga qo‘yilgan har bir cheklovni yaroqlilik, zarurlik va mutanosiblik bosqichlaridan iborat tekshiruvdan o‘tkazadi.",
+      "exampleRu": "Конституционный суд подвергает каждое ограничение основных прав проверке соразмерности по критериям пригодности, необходимости и пропорциональности."
+    },
+    {
+      "id": "fc_tr_c2_14_3",
+      "front": "Bireysel başvuru",
+      "ipa": "[bi-rey-SEL baş-vu-ru]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Individual konstitutsiyaviy shikoyat (fuqaroning Konstitutsiyaviy sudga murojaati)",
+      "backRu": "Индивидуальная конституционная жалоба",
+      "example": "Olağan yargı yollarını tüketen yurttaş, temel hakkının kamu gücü tarafından ihlal edildiği savıyla Anayasa Mahkemesine bireysel başvuru yapabilir.",
+      "exampleUz": "Odatiy sud bosqichlarini o‘tab bo‘lgan fuqaro asosiy huquqi davlat hokimiyati tomonidan buzilgani da’vosi bilan Konstitutsiyaviy sudga individual shikoyat kiritishi mumkin.",
+      "exampleRu": "Исчерпав обычные средства судебной защиты, гражданин вправе подать индивидуальную жалобу в Конституционный суд о нарушении основного права."
+    },
+    {
+      "id": "fc_tr_c2_14_4",
+      "front": "Karşı oy yazısı",
+      "ipa": "[kar-ŞI oy ya-zı-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Alohida fikr bayonnomasi (qarshi ovoz bergan sudyaning yozma asosnomasi)",
+      "backRu": "Особое мнение судьи (письменное обоснование)",
+      "example": "Yüksek mahkeme kararlarına eklenen karşı oy yazısı, çoğunluk görüşüne alternatif yorum yollarını hukuk literatürüne kazandırır.",
+      "exampleUz": "Oliy sud qarorlariga ilova qilinadigan alohida fikr bayonnomasi ko‘pchilik qarashiga muqobil talqin yo‘llarini huquq adabiyotiga olib kiradi.",
+      "exampleRu": "Прилагаемое к решению высшего суда особое мнение судьи вводит в правовую доктрину альтернативные пути толкования."
+    },
+    {
+      "id": "fc_tr_c2_14_5",
+      "front": "Masumiyet karinesi",
+      "ipa": "[ma:-su:-mi-YET ka-ri-ne-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Aybsizlik prezumpsiyasi (sudning qat’iy hukmi chiqqunga qadar shaxsning aybsiz hisoblanishi)",
+      "backRu": "Презумпция невиновности",
+      "example": "Masumiyet karinesi uyarınca, kesin hüküm kuruluncaya dek hiç kimse suçlu ilan edilemez ve ispat külfeti iddia makamında kalır.",
+      "exampleUz": "Aybsizlik prezumpsiyasi bo‘yicha, sudning qat’iy hukmi chiqqunga qadar hech kim aybdor deb e’lon qilinmaydi va isbotlash yuki ayblov tomonida qoladi.",
+      "exampleRu": "В силу презумпции невиновности никто не может считаться виновным до вступления приговора в законную силу, а бремя доказывания лежит на обвинении."
+    },
+    {
+      "id": "fc_tr_c2_14_6",
+      "front": "Geriye yürümezlik",
+      "ipa": "[ge-ri-YE yü-rü-mez-lik]",
+      "partOfSpeech": "isim",
+      "backUz": "Orqaga qaytmaslik (yangi qonunning avvalgi davrga tatbiq etilmasligi)",
+      "backRu": "Отсутствие обратной силы закона",
+      "example": "Hukuk güvenliğini güvence altına alan geriye yürümezlik ilkesi, aleyhe düzenlemelerin geçmiş olaylara uygulanmasını yasaklar.",
+      "exampleUz": "Huquqiy xavfsizlikni kafolatlovchi orqaga qaytmaslik tamoyili shaxs zarariga bo‘lgan yangi normalarning o‘tgan voqealarga tatbiq etilishini taqiqlaydi.",
+      "exampleRu": "Принцип отсутствия обратной силы, гарантирующий правовую безопасность, запрещает применять ухудшающие нормы к прошлым событиям."
+    },
+    {
+      "id": "fc_tr_c2_14_7",
+      "front": "Kıyas yasağı",
+      "ipa": "[kı-YAS ya-sa-ı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Analogiya taqiqi (jinoyat huquqida qonunni o‘xshashlik bo‘yicha kengaytirishni taqiqlash)",
+      "backRu": "Запрет аналогии в уголовном праве",
+      "example": "Ceza hukukunda kıyas yasağı, kanunda açıkça suç sayılmayan bir fiilin benzer başka bir madde üzerinden cezalandırılmasını engeller.",
+      "exampleUz": "Jinoyat huquqida analogiya taqiqi qonunda ochiq-oydin jinoyat deb ko‘rsatilmagan qilmishni o‘xshash boshqa modda bilan jazolashning oldini oladi.",
+      "exampleRu": "Запрет аналогии в уголовном праве не допускает наказания деяния, прямо не указанного в законе, по сходству с другой статьёй."
+    },
+    {
+      "id": "fc_tr_c2_14_8",
+      "front": "Mülga",
+      "ipa": "[mül-GA:]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Bekor qilingan, o‘z kuchini yo‘qotgan (qonun yoki modda haqida; zamonaviy dubleti: yürürlükten kalkmış)",
+      "backRu": "Отменённый, утративший силу (о законе или норме)",
+      "example": "Kararda mülga yasa döneminde doğmuş kazanılmış hakların yeni düzenlemeyle geriye dönük biçimde ortadan kaldırılamayacağı vurgulandı.",
+      "exampleUz": "Qarorda o‘z kuchini yo‘qotgan qonun davrida yuzaga kelgan qo‘lga kiritilgan huquqlarni yangi tartib bilan orqaga qarab bekor qilib bo‘lmasligi ta’kidlandi.",
+      "exampleRu": "В решении подчёркнуто, что права, приобретённые в период действия ныне отменённого закона, не могут быть аннулированы новым актом задним числом."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c2_14_m1",
+      "skillDomain": "reading",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Stajyer Avukat: Üstat, müvekkilimizin görülmekte olan ceza davasında uygulanan kanun maddesinin Anayasa'ya açıkça aykırı olduğunu düşünüyoruz; bu durumda Anayasa Mahkemesine doğrudan soyut norm denetimi davası mı açmalıyız?",
+        "Kıdemli Anayasa Hukukçusu: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Konstitutsiyaviy nazorat turlarini (`soyut norm denetimi`, `somut norm denetimi`, `bireysel başvuru`) aniq ajratib beruvchi eng to‘g‘ri ustoz advokat javobini tanlang:",
+      "textRu": "Выберите юридически точный ответ старшего юриста, верно разграничивающий `soyut norm denetimi`, `somut norm denetimi` и `bireysel başvuru`:",
+      "options": [
+        "Evet, her yurttaş dilediği kanun için doğrudan soyut norm denetimi yoluyla iptal davası açabilir.",
+        "Hayır; soyut norm denetimi yalnızca anayasada sayılan yetkili organların açabileceği iptal davasıdır. Görülmekte olan bir davada anayasaya aykırılık iddiasını mahkemeden somut norm denetimi yoluyla Anayasa Mahkemesine taşımasını talep eder, olağan yollar tükendikten sonra hak ihlali sürerse bireysel başvuruya gideriz.",
+        "Gerek yok; ceza hâkimi kendi takdir yetkisiyle kanunu mülga ilan edip yerine kıyas yoluyla yeni bir yaptırım koyabilir.",
+        "Bu durumda yalnızca idarenin kanuniliği ilkesine dayanarak içtihat birleştirme başvurusu yapılmalıdır."
+      ],
+      "correctIndex": 1,
+      "explanation": "Oddiy fuqaro yoki advokat `soyut norm denetimi` (`iptal davası`) ocholmaydi; ko‘rilayotgan ishda sud orqali `somut norm denetimi` so‘raladi, barcha sud bosqichlari tugagach esa `bireysel başvuru` kiritiladi.",
+      "explanationRu": "Абстрактный нормоконтроль доступен лишь уполномоченным конституцией органам; в конкретном деле заявляется ходатайство о `somut norm denetimi`, а после исчерпания инстанций подаётся `bireysel başvuru`.",
+      "explanations": [
+        "Fuqarolar bevosita `soyut norm denetimi` orqali bekor qilish da’vosi qo‘zg‘ata olmaydi.",
+        "To‘g‘ri! Uchala konstitutsiyaviy nazorat mexanizmining protsessual chegarasi benuqson tushuntirilgan.",
+        "Sudya qonunni o‘zboshimchalik bilan `mülga` qila olmaydi va jinoyat huquqida `kıyas yasağı` amal qiladi.",
+        "`İçtihat birleştirme` oliy sud palatalari o‘rtasidagi qaror tafovutini bartaraf etish mexanizmidir."
+      ]
+    },
+    {
+      "id": "q_tr_c2_14_m2",
+      "skillDomain": "reading",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Konstitutsiyaviy huquq va yurisprudensiyaga oid to‘rtta C2 atamani ularning aniq ta’riflari bilan juftlang:",
+      "textRu": "Соотнесите четыре конституционно-правовых термина уровня C2 с их точными определениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "tabii hâkim ilkesi",
+          "right": "Nizoni voqea sodir bo‘lishidan avval qonun bilan aniq belgilab qo‘yilgan vakolatli sud ko‘rib chiqishi kafolati"
+        },
+        {
+          "id": "p2",
+          "left": "silahların eşitliği",
+          "right": "Sud jarayonida har ikki tarafga dalil taqdim etish va o‘zini himoya qilishda teng protsessual imkoniyat yaratilishi"
+        },
+        {
+          "id": "p3",
+          "left": "yetki gaspı",
+          "right": "Bir idora yoki shaxsning mutlaqo o‘ziga tegishli bo‘lmagan hokimiyat vakolatini egallab, harakatni boshidanoq yo‘q hukmida qilishi"
+        },
+        {
+          "id": "p4",
+          "left": "tali kurucu iktidar",
+          "right": "Amaldagi konstitutsiyada belgilangan maxsus tartib va chegaralar doirasida konstitutsiyaga o‘zgartirish kirituvchi organ"
+        }
+      ],
+      "explanation": "`Tabii hâkim ilkesi` — voqeadan avval qonun bilan belgilangan sud; `silahların eşitliği` — protsessual tenglik; `yetki gaspı` — vakolatni o‘zlashtirish; `tali kurucu iktidar` — ikkilamchi ta’sis hokimiyati.",
+      "explanationRu": "Точные соответствия: `tabii hâkim ilkesi` (принцип законного судьи), `silahların eşitliği` (равенство сторон), `yetki gaspı` (узурпация полномочий), `tali kurucu iktidar` (производная учредительная власть)."
+    },
+    {
+      "id": "q_tr_c2_14_m3",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Fuqarolik va konstitutsiyaviy huquqdagi nozik atamalar juftligi (`hak ehliyeti / fiil ehliyeti`, `yargı bağımsızlığı / tarafsızlığı`, `mülga / yürürlük`) qaysi gapda mutlaqo to‘g‘ri qo‘llangan?",
+      "textRu": "В каком предложении юридические пары терминов употреблены абсолютно точно?",
+      "options": [
+        "Her birey sağ doğmakla hak ehliyetine kavuşur, ancak kendi işlemleriyle borç altına girebilmek için ayırt etme gücü ve erginliğe bağlı fiil ehliyetine sahip olması gerekir.",
+        "Her birey doğduğu anda fiil ehliyetine kavuşur, ancak yalnızca yargı bağımsızlığı varsa hak ehliyeti kazanabilir.",
+        "Yürürlükten kalkmış mülga bir kanun, mahkemenin genişletici yorumuyla yeniden suç yaratmak için kullanılabilir.",
+        "Hâkimin takdir yetkisi, suçta ve cezada kanunilik ilkesini aşarak kıyas yoluyla yeni yaptırım gücü üretmeye imkân tanır."
+      ],
+      "correctIndex": 0,
+      "explanation": "Huquq layoqati (`hak ehliyeti`) tirik tug‘ilish bilan vujudga keladi, muomala layoqati (`fiil ehliyeti`) esa aql-idrok (`ayırt etme gücü`) va voyaga yetish (`erginlik`) bilan bog‘liq.",
+      "explanationRu": "Правоспособность (`hak ehliyeti`) возникает с рождением, а дееспособность (`fiil ehliyeti`) требует способности к осознанию и совершеннолетия.",
+      "explanations": [
+        "To‘g‘ri! Fuqarolik huquqidagi `hak ehliyeti` va `fiil ehliyeti` farqi benuqson va aniq ifodalangan.",
+        "`Hak ehliyeti` va `fiil ehliyeti` o‘rni almashtirib qo‘yilgan va `yargı bağımsızlığı` bilan noo‘rin bog‘langan.",
+        "`Mülga` qonun bilan ham, kengaytiruvchi talqin bilan ham yangi jinoyat yaratib bo‘lmaydi (`kanunilik` va `kıyas yasağı`).",
+        "Jinoyat huquqida sudya diskretsiyasi `kıyas yasağı` va `kanunilik` tamoyilini buza olmaydi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c2_14_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: «Turli sud palatalari o‘rtasidagi qaror tafovutini bartaraf etib huquqiy xavfsizlikni mustahkamlash uchun sud amaliyotini birxillashtirish qarori qabul qilindi va u barcha sudlar uchun majburiy kuchga ega bo‘ldi» mazmunining eng aniq yuridik turkcha shakli qaysi?",
+    "textRu": "Закрепление: выберите наиболее точное юридическое соответствие на турецком языке для фразы «Для устранения расхождений между палатами и укрепления правовой безопасности принято обязательное для всех судов решение об унификации судебной практики»:",
+    "options": [
+      "Farklı daireler arasındaki karar ayrılığını gidererek hukuk güvenliğini pekiştirmek amacıyla içtihat birleştirme kararı alındı ve bu karar tüm mahkemeler için bağlayıcı karar niteliği kazandı.",
+      "Farklı daireler arasındaki duruş ayrılığını bozarak doğal hukuku kaldırmak amacıyla yetki gaspı kararı alındı ve bu karar mülga niteliği kazandı.",
+      "Farklı mahkemeler arasındaki masumiyet karinesini gidererek kıyas yasağını genişletmek amacıyla soyut norm denetimi yapıldı.",
+      "Farklı daireler arasındaki karşı oy yazılarını yasaklayarak yargısal aktivizmi tekelleştirmek amacıyla yasa teklifi sunuldu."
+    ],
+    "correctIndex": 0,
+    "explanation": "«Qaror tafovutini bartaraf etmoq» = `karar ayrılığını gidermek`, «huquqiy xavfsizlikni mustahkamlash» = `hukuk güvenliğini pekiştirmek`, «sud amaliyotini birxillashtirish» = `içtihat birleştirme`, «majburiy kuchga ega qaror» = `bağlayıcı karar`.",
+    "explanationRu": "Точные юридические соответствия: `karar ayrılığını gidermek`, `hukuk güvenliğini pekiştirmek`, `içtihat birleştirme kararı`, `bağlayıcı karar`.",
+    "explanations": [
+      "To‘g‘ri! Barcha konstitutsiyaviy-yuridik terminlar ham leksik, ham sintaktik jihatdan mukammal.",
+      "`Duruş ayrılığı`, `yetki gaspı kararı` va `mülga` asl mazmunga mutlaqo zid va noto‘g‘ri.",
+      "`Masumiyet karinesi` va `kıyas yasağı` bu kontekstga umuman aloqador emas.",
+      "`Karşı oy` ni taqiqlash va `yasa teklifi` sud amaliyotini birxillashtirishga tegishli emas."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "duruşma",
+      "turkishMeaningUz": "sud majlisi, sud eshituvi (`aleni duruşma`, `duruşma salonu`)",
+      "turkishMeaningRu": "судебное заседание, слушание дела в суде",
+      "uzbekLookalike": "turish / durish (TR: duruş)",
+      "uzbekMeaning": "qomat, tik turish, pozitsiya (TR: duruş — sud majlisi uchun `duruşma`!)",
+      "exampleTr": "Aleni yargılama ilkesi gereği duruşma salonu kamuoyuna açık tutuldu ve taraflara eşit söz hakkı verildi."
+    },
+    {
+      "turkish": "karine",
+      "turkishMeaningUz": "huquqiy prezumpsiya, qonuniy taxmin (`masumiyet karinesi`)",
+      "turkishMeaningRu": "правовая презумпция (`masumiyet karinesi` — презумпция невиновности)",
+      "uzbekLookalike": "qorin / qarina",
+      "uzbekMeaning": "qorin (TR: karın) — huquqiy prezumpsiya ma’nosidagi `karine` bilan mutlaqo boshqa so‘z!",
+      "exampleTr": "Masumiyet karinesi, kesinleşmiş bir mahkûmiyet kararı olmaksızın kişinin suçlu sayılamayacağını güvence altına alır."
+    },
+    {
+      "turkish": "ehliyet",
+      "turkishMeaningUz": "fuqarolik huquqida layoqat (`hak ehliyeti`, `fiil ehliyeti`); kundalik tilda haydovchilik guvohnomasi",
+      "turkishMeaningRu": "правоспособность/дееспособность в праве; водительское удостоверение в быту",
+      "uzbekLookalike": "ahliyat / axloq",
+      "uzbekMeaning": "odob-axloq yoki umumiy munosiblik (huquqiy layoqat uchun turkchada qat’iy `hak/fiil ehliyeti`!)",
+      "exampleTr": "Medeni hukukta hak ehliyeti doğumla kazanılırken fiil ehliyeti için erginlik ve ayırt etme gücü aranır."
+    }
+  ],
+  "coversAuditGaps": [
+    "Unadapted 650+ word Turkish constitutional law and jurisprudence reading comprehension (anayasacılık, normlar hiyerarşisi, somut/soyut norm denetimi, bireysel başvuru, ölçülülük denetimi, yargısal aktivizm vs kısıtlama)",
+    "Mastery of dual-layer Turkish legal terminology (öztürkçe: yasa/yargı/yaptırım/geriye yürümezlik vs classical Ottoman-Arabic legal terms: kanun/mülga/karine/içtihat/müeyyide) and normative syntax",
+    "Elimination of Uzbek-Turkish legal L1 calques (geriye yürümezlik vs geriye dönmezlik, yürürlüğe girmek vs güce girmek, duruşma vs duruş, masumiyet karinesi, hak/fiil ehliyeti)"
+  ],
+  "culturalNoteUz": "Turkiya huquq tizimi 1926-yildan boshlab kontinental Yevropa (xususan Shveysariya Fuqarolik kodeksi va Germaniya/Fransiya konstitutsiyaviy-ma’muriy maktablari) an’anasi bilan chuqur uyg‘unlashgan, 2012-yildan e’tiboran esa Konstitutsiyaviy sudga individual shikoyat (`bireysel başvuru`) instituti kiritilishi bilan boy ichki `içtihat` yaratilgan. Rasmiy Gazeta (`Resmî Gazete`) da e’lon qilinadigan `gerekçeli karar` va `karşı oy yazısı` matnlarida ham sof turkiy atamalar (`yasa`, `yaptırım`, `ölçülülük`), ham tarixiy yuridik istilohlar (`mülga`, `karine`, `içtihat`, `esbabımucibe`) birgalikda yashaydi.",
+  "culturalNoteRu": "Правовая система Турции с 1926 года развивается в русле континентального права, а введение института индивидуальной конституционной жалобы (`bireysel başvuru`) в 2012 году сформировало богатейший корпус решений (`gerekçeli karar`) и особых мнений (`karşı oy yazısı`) в `Resmî Gazete`. В них естественно сосуществуют современный пласт `öztürkçe` (`yasa`, `yaptırım`, `ölçülülük`) и классическая юридическая терминология (`mülga`, `karine`, `içtihat`).",
+  "reviewStatus": "published"
+}

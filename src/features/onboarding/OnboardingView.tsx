@@ -83,7 +83,7 @@ export function OnboardingView({ onComplete, onBack, editing = false }: {
     : plan.loading || !path ? 'loading' : 'empty';
 
   return (
-    <div className="learning-page max-w-296 space-y-5 sm:space-y-7">
+    <div className="learning-page max-w-296 space-y-5 pb-12 sm:space-y-7 sm:pb-14">
       <header className="space-y-2">
         <Button variant="ghost" size="sm" className="-ml-3 text-slatefine" disabled={pending} onClick={onBack} leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />}>{t(editing ? 'courses.back' : 'courses.backSubjects')}</Button>
         {course && <p className="pt-1 text-sm font-bold text-brand-dark">{course.title}</p>}
@@ -143,11 +143,11 @@ export function OnboardingView({ onComplete, onBack, editing = false }: {
                   ))}
                 </div>
               </fieldset>
-              <p className="text-xs text-slatefine">{t('studyPlan.sharedPreferences')}</p>
+              <p className="pb-4 text-xs leading-relaxed text-slatefine">{t('studyPlan.sharedPreferences')}</p>
             </div>
           </div>
 
-          <div className="sticky bottom-[calc(4.25rem+env(safe-area-inset-bottom))] z-20 min-w-0 space-y-2 border-t border-hairline bg-paper px-3 py-2 lg:bottom-2 lg:col-start-1 lg:row-start-3">
+          <div className="sticky bottom-[calc(4.25rem+env(safe-area-inset-bottom))] z-20 min-w-0 space-y-2 rounded-2xl border border-hairline bg-paper px-3 py-3 shadow-sm lg:static lg:col-start-1 lg:row-start-3">
             {error && <p role="alert" className="rounded-xl border border-coral/45 bg-coral/10 px-4 py-3 text-sm text-ink">{error}</p>}
             <div className="flex flex-col gap-2">
               <Button className="min-h-11 w-full disabled:border-hairline! disabled:bg-sand! disabled:bg-none! disabled:text-slatefine! disabled:shadow-none!" type="submit" disabled={!level || pending} isLoading={pending} leftIcon={<BookOpen aria-hidden="true" className="size-4" />} rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>

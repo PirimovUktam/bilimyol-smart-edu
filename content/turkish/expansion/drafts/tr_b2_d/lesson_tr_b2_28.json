@@ -1,0 +1,1383 @@
+{
+  "id": "lesson_tr_b2_28",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "B2",
+  "estimatedMinutes": 28,
+  "episodeTitle": "28-qism · B2→C1 akademik ko‘prigi: ilmiy uslub, manba ko‘rsatish va TYS B2 mezonlari",
+  "title": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+  "titleRu": "Мост B2→C1: переход к академическому турецкому языку и критерии TYS B2",
+  "summary": "B2 mustaqil foydalanuvchi darajasidan C1 malakali foydalanuvchi (yetkin kullanıcı) bosqichiga o‘tish ko‘prigi: akademik til va ilmiy uslub (edilgen anlatım, nesnel üslup, soyutlama, kavramlaştırma, isimleştirme, karmaşık cümle, yan tümce), ilmiy etika va manba ko‘rsatish (metin içi atıf, dipnot düşmek, doğrudan/dolaylı alıntı, yeniden ifade etme, özetleme, hakem değerlendirmesi), ma’no nozikliklari (temel anlam, yan anlam, mecaz, nüans, yakın anlamlı) hamda rasmiy TYS (Yunus Emre Enstitüsü) baholash mezonlari, minimal baraj ballari (8/6/16/16), çeldirici tahlili va öz değerlendirme.",
+  "summaryRu": "Мост перехода от независимого пользователя B2 к опытному пользователю C1 (yetkin kullanıcı): академический язык и научный стиль (edilgen anlatım, nesnel üslup, soyutlama, kavramlaştırma, isimleştirme, karmaşık cümle, yan tümce), научная этика и цитирование (metin içi atıf, dipnot düşmek, doğrudan/dolaylı alıntı, yeniden ifade etme, özetleme, hakem değerlendirmesi), тонкости значения (temel anlam, yan anlam, mecaz, nüans) и официальные критерии TYS (Yunus Emre Enstitüsü), минимальные пороги (8/6/16/16), работа с дистракторами (çeldirici) и самооценка.",
+  "canDoUz": "Kundalik va yarim rasmiy B2 turk tilidan akademik turk tiliga (xolis uslub, majhul bayon, otlashtirish va murakkab ergash gaplarga) ongli o‘ta olaman, ilmiy matnlarda bevosita va bilvosita iqtibos hamda manba ko‘rsatish qoidalarini farqlay olaman hamda TYS imtihonining to‘rt bo‘limi, minimal baraj ballari va chalg‘ituvchi variantlarni (çeldirici) tahlil qila olaman.",
+  "canDoRu": "Могу осознанно переходить от повседневного турецкого уровня B2 к академическому стилю (объективность, пассивные конструкции, номинализация и сложные предложения), различать правила прямого и косвенного цитирования в научных текстах, а также ориентироваться в четырёх разделах TYS, минимальных порогах и стратегии отсеивания дистракторов (çeldirici).",
+  "sceneVisualId": "scene_tys_exam",
+  "sceneVisualAltUz": "TYS imtihoniga va magistraturaga tayyorgarlik markazida professor hamda ikki nafar tadqiqotchi-talaba akademik maqola tahlili va TYS baholash mezonlari jadvalini ko‘rib chiqmoqda.",
+  "sceneVisualAltRu": "В центре подготовки к экзамену TYS и магистратуре профессор и двое студентов-исследователей разбирают научную статью и таблицу критериев оценивания TYS.",
+  "hookUz": "Siz B2 modulini yakunlash arafasidasiz — demak, kundalik va ishbilarmonlik turkchasida erkin muloqot qila olasiz! Biroq universitet ma’ruzalari, ilmiy maqolalar va rasmiy TYS (Türkçe Yeterlilik Sınavı) B2→C1 chegarasi sizdan mutlaqo yangi saviyani kutadi: hissiy iboralar o‘rniga «nesnel üslup», sodda gaplar o‘rniga «isimleştirme» va «yan tümce», taxminiy o‘qish o‘rniga esa «çeldirici» va «anlam inceliği» ni ilg‘ash. Bugun Prof. Dr. Leyla, Hakan va Zeynep bilan B2→C1 ko‘prigini ishonchli kesib o‘tamiz!",
+  "hookRu": "Вы на пороге завершения уровня B2 и уже уверенно общаетесь на повседневном и деловом турецком! Однако университетские лекции, научные статьи и рубеж B2→C1 экзамена TYS (Türkçe Yeterlilik Sınavı) требуют качественного скачка: объективного научного стиля («nesnel üslup»), номинализации («isimleştirme»), корректного цитирования и умения распознавать дистракторы («çeldirici»). Сегодня с проф. Лейлой, Хаканом и Зейнеп выстроим надёжный мост из B2 в C1!",
+  "dialogueAudioId": "audio_tr_b2_28",
+  "dialogueLines": [
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hoş geldiniz, arkadaşlar. Bugünkü danışmanlık oturumunda B2 düzeyini tamamlayıp Türkiye'de yükseköğretim ve TYS yeterlilik sınavı hedefleyen öğrencilerin C1 akademik dile nasıl geçeceğini konuşuyoruz. Hakan, geçen hafta yazdığın denemeyi bölümdeki iki okutmana incelettirdik; puanlama anahtarı sonuçlarına birlikte bakalım mı?",
+      "uz": "Xush kelibsiz, do‘stlar. Bugungi maslahat sessiyasida B2 darajasini yakunlab, Turkiyada oliy ta’lim va TYS til malakasi imtihonini maqsad qilgan talabalar C1 akademik tiliga qanday o‘tishini muhokama qilamiz. Hakan, o‘tgan hafta yozgan inshoingni kafedradagi ikki o‘qituvchiga tekshirtirdik; baholash rubrikasi natijalariga birga qaraylikmi?",
+      "ru": "Добро пожаловать, друзья. На сегодняшней консультации мы обсудим, как учащимся, завершившим B2 и нацеленным на вуз в Турции и экзамен TYS, перейти к академическому языку C1. Хакан, на прошлой неделе мы отдали твоё эссе на проверку двум преподавателям кафедры; посмотрим вместе результаты по шкале оценивания?"
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Elbette, hocam; zaten en çok merak ettiğim konu o. Son deneme sınavında toplam altmış sekiz puan aldım; ne var ki yazılı anlatımda on dört puanda kaldığım için B2 sertifikası koşulunu sağlayamadığımı görünce çok şaşırdım. Toplam puan kırk altı ile altmış dokuz arasında olduğu hâlde neden yeterli sayılmadı?",
+      "uz": "Albatta, ustoz; meni eng ko‘p qiziqtirayotgan masala ham aynan shu. So‘nggi sinov imtihonida jami oltmish sakkiz ball oldim; biroq yozma nutqda o‘n to‘rt ballda qolganim sababli B2 sertifikati shartini bajara olmaganimni ko‘rib juda hayron qoldim. Umumiy ball qirq olti bilan oltmish to‘qqiz orasida bo‘lsa-da, nima uchun yetarli hisoblanmadi?",
+      "ru": "Конечно, профессор, именно это меня больше всего и волнует. На последнем пробном экзамене я набрал шестьдесят восемь баллов в сумме; однако был сильно удивлён, увидев, что не выполнил условие сертификата B2 из-за четырнадцати баллов за письменную часть. Почему этого не хватило, хотя общая сумма в диапазоне от сорока шести до шестидесяти девяти?"
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok önemli bir noktaya değindin, Hakan. Yunus Emre Enstitüsünün güncel değerlendirme ölçütlerine göre TYS'de yalnızca toplam puan değil, her dört becerideki baraj puanı da zorunludur: okuma anlamada en az sekiz, dinleme anlamada en az altı, yazılı anlatımda ve sözlü anlatımda ise en az on altı puan alınması beklenir. Tek bir alanda bile baraj puanı aşılamadığı takdirde toplam puan yüksek olsa da belge verilmez.",
+      "uz": "Juda muhim nuqtaga to‘xtalding, Hakan. Yunus Emro institutining amaldagi baholash mezonlariga ko‘ra TYS imtihonida faqat umumiy ball emas, balki barcha to‘rt ko‘nikmadagi minimal baraj bali ham majburiydir: o‘qib tushunishda kamida sakkiz, tinglab tushunishda kamida olti, yozma va og‘zaki nutqda esa kamida o‘n olti ball olish talab etiladi. Hatto bitta bo‘limda ham baraj bali oshilmagan taqdirda umumiy ball yuqori bo‘lsa ham sertifikat berilmaydi.",
+      "ru": "Ты затронул крайне важный момент, Хакан. По актуальным критериям Института Юнуса Эмре на TYS важна не только сумма баллов, но и проходной порог в каждом из четырёх разделов: минимум восемь баллов по чтению, минимум шесть по аудированию и минимум по шестнадцать баллов по письму и говорению. Если порог не пройден хотя бы в одном разделе, сертификат не выдаётся даже при высокой общей сумме."
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ben de iki yıl önce B2'den C1'e geçerken aynı eşikte zorlanmıştım, Hakan. Oysaki puanlama anahtarını dikkatle incelediğimde sorunun dil bilgisi eksikliği değil, biçem ve cümle çeşitliliği olduğunu fark ettim. Günlük sohbet dilinde «bence bu çok kötü» diye yazdığımız bir fikri akademik yazımda nesnel üslup ve edilgen anlatım kullanarak «bu yaklaşımın uzun vadede yetersiz kaldığı gözlemlenmektedir» şeklinde kurmamız gerekiyor.",
+      "uz": "Men ham ikki yil oldin B2 dan C1 ga o‘tayotganimda xuddi shu ostonada qiynalgan edim, Hakan. Vaholanki, ball qo‘yish rubrikasini diqqat bilan o‘rganganimda muammo grammatika yetishmasligi emas, balki uslub va gap tuzilishlari xilma-xilligi ekanini angladim. Kundalik so‘zlashuvda «bence bu çok kötü» deb yozadigan fikrimizni akademik yozuvda xolis uslub va majhul bayon bilan «bu yaklaşımın uzun vadede yetersiz kaldığı gözlemlenmektedir» tarzida tuzishimiz kerak.",
+      "ru": "Два года назад при переходе с B2 на C1 я столкнулась с тем же барьером, Хакан. Однако, внимательно изучив шкалу оценивания, я поняла, что проблема не в пробелах грамматики, а в стиле и разнообразии конструкций. Мысль, которую в быту мы пишем как «bence bu çok kötü», в академическом письме нужно оформлять через объективный стиль и пассив: «bu yaklaşımın uzun vadede yetersiz kaldığı gözlemlenmektedir»."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Demek ki kısa basit cümleleri art arda dizmek yerine sıfat-fiil ve isimleştirme ekleriyle yan tümce kurmak, metin bütünlüğü ve mantıksal akış açısından belirleyici oluyor. Peki ya okuma anlama bölümündeki uzun bilimsel metinler? Bazen kelimenin temel anlamını biliyorum ama metinde yan anlam ya da mecaz kullanıldığı için çeldirici şıkka düşüyorum.",
+      "uz": "Demak, qisqa sodda gaplarni ketma-ket tizish o‘rniga sifatdosh va otlashtirish qo‘shimchalari bilan ergash gap tuzish matn yaxlitligi va mantiqiy izchillik jihatidan hal qiluvchi ahamiyatga ega ekan. Xo‘sh, o‘qib tushunish bo‘limidagi uzun ilmiy matnlar-chi? Ba’zan so‘zning asosiy ma’nosini bilaman, lekin matnda qo‘shimcha ma’no yoki ko‘chma ma’no ishlatilgani uchun chalg‘ituvchi variantga tushib qolaman.",
+      "ru": "Значит, вместо цепочки коротких простых фраз именно построение придаточных с причастиями и номинализацией решает задачу целостности текста и логического потока. А как быть с длинными научными текстами в разделе чтения? Иногда я знаю основное значение слова, но из-за переносного смысла или метафоры попадаюсь на дистрактор."
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok isabetli bir öz değerlendirme. TYS okuma anlamada altmış dakikada kırk soru yanıtlanır ve güçlü çeldiriciler metindeki sözcükleri aynen alıp anlam inceliğini tersine çevirir. Bu yüzden yalnızca tek bir kelimeye bakmak yerine bağlam içindeki nüansı yakalamak, yakın anlamlı ifadeleri eş anlamlı sanmamak ve metinle çelişen seçenekleri eleme yöntemiyle hızla ayırmak gerekir.",
+      "uz": "Juda aniq o‘z-o‘zini baholash. TYS o‘qib tushunish bo‘limida oltmish daqiqada qirqta savolga javob beriladi va kuchli chalg‘ituvchi variantlar matndagi so‘zlarni aynan olib, ma’no nozikligini teskarisiga burib qo‘yadi. Shu bois faqat bitta so‘zga qaramasdan kontekstdagi nyuansni ilg‘ash, ma’nosi yaqin iboralarni to‘liq sinonim deb o‘ylamaslik va matnga zid variantlarni chiqarib tashlash usuli bilan tezda ajratish lozim.",
+      "ru": "Очень точная самооценка. В разделе чтения TYS на сорок вопросов отводится шестьдесят минут, и сильные дистракторы берут слова прямо из текста, разворачивая тонкий смысл наоборот. Поэтому нужно смотреть не на отдельное слово, а на нюанс в контексте, не путать близкие по смыслу слова с полными синонимами и быстро отсеивать противоречащие тексту варианты методом исключения."
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Yüksek lisans ve doktora aşamasına geçildiğinde bir de bilimsel etik ve kaynak gösterme boyutu devreye giriyor. Örneğin literatür taraması yaparken bir akademisyenin cümlesini tırnak içinde doğrudan alıntı olarak aktarmak başka, aynı düşünceyi kendi sözcük dağarcığımızla yeniden ifade etme yoluyla dolaylı alıntı yapmak bambaşkadır. Her iki durumda da metin içi atıf ya da gerekirse açıklayıcı dipnot düşmek zorunludur.",
+      "uz": "Magistratura va doktorantura bosqichiga o‘tilganda yana ilmiy etika va manba ko‘rsatish jihati ham qo‘shiladi. Masalan, ilmiy adabiyotlar tahlilini qilayotganda bir olimning jumlasini qo‘shtirnoq ichida bevosita iqtibos sifatida keltirish boshqa, xuddi shu fikrni o‘z so‘z boyligimiz bilan qayta ifodalab bilvosita iqtibos qilish butunlay boshqa narsadir. Har ikki holatda ham matn ichidagi havola yoki zarur bo‘lsa izohli snoska kiritish majburiydir.",
+      "ru": "А на этапе магистратуры и докторантуры добавляется ещё и научная этика с правилами цитирования. Например, при обзоре литературы передать фразу учёного в кавычках как прямую цитату — одно, а переформулировать ту же мысль собственным словарным запасом как косвенное цитирование — совсем другое. В обоих случаях обязательна внутритекстовая ссылка или пояснительная сноска."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki dergiye gönderilen bir çalışma ya da konferans bildirisi nasıl denetleniyor? Geçen gün bir makalede «hakem değerlendirmesi» ifadesini görünce ilk anda mahkeme ya da spor hakemi sandım; oysaki akademik bağlamda bambaşka bir terimmiş!",
+      "uz": "Xo‘sh, jurnalga yuborilgan tadqiqot yoki konferensiya ma’ruzasi qanday tekshiriladi? O‘tgan kuni bir maqolada «hakem değerlendirmesi» iborasini ko‘rib, birinchi lahzada sudya yoki sport hakami deb o‘ylabman; vaholanki, akademik kontekstda mutlaqo boshqa atama ekan!",
+      "ru": "А как проверяется статья, направленная в журнал, или доклад для конференции? На днях я увидел в статье термин «hakem değerlendirmesi» и сначала подумал о суде или спортивном арбитре, а в академическом контексте это, оказывается, совсем другое понятие!"
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok güzel bir farkındalık! Hakem değerlendirmesi, bir makalenin yayımlanmadan önce alanında uzman iki bağımsız araştırmacı tarafından özgünlük, yöntem ve terminoloji açısından incelenmesidir. Tıpkı tez savunması ya da sözlü bildiri gibi bu süreçte de soyutlama, kavramlaştırma ve özetleme gücü öne çıkar.",
+      "uz": "Juda yaxshi ziyraklik! «Hakem değerlendirmesi» — bu maqolaning chop etilishidan oldin sohaning ikki mustaqil tadqiqotchisi tomonidan originallik, metod va terminologiya jihatidan taqrizdan o‘tkazilishidir. Xuddi dissertatsiya himoyasi yoki og‘zaki ilmiy ma’ruza kabi bu jarayonda ham abstraksiyalash, konseptuallashtirish va xulosalash mahorati birinchi o‘ringa chiqadi.",
+      "ru": "Отличная наблюдательность! «Hakem değerlendirmesi» (рецензирование) — это экспертиза статьи двумя независимыми специалистами на предмет оригинальности, методологии и терминологии до публикации. Как и на защите диссертации или устном докладе, здесь на первый план выходят навыки абстрагирования, концептуализации и резюмирования."
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ayrıca sözlü anlatım ve dinleme anlama tarafını da ihmal etmemek gerekir. Her ne kadar pek çok aday yalnızca okuma ve yazmaya odaklansa da TYS konuşma oturumunda anlaşılır telaffuz, doğal kalıp ifadeler ve on beş dakikalık süreçte fikrini tutarlı gerekçelendirme yetisi on altı barajını rahatça aşmayı sağlar.",
+      "uz": "Bundan tashqari, og‘zaki nutq va tinglab tushunish tomonini ham e’tiborsiz qoldirmaslik kerak. Har qancha ko‘p nomzod faqat o‘qish va yozishga e’tibor qaratsa-da, TYS gapirish sessiyasida aniq talaffuz, tabiiy barqaror iboralar va o‘n besh daqiqalik jarayonda fikrini izchil asoslash qobiliyati o‘n olti ballik barajdan bemalol o‘tishni ta’minlaydi.",
+      "ru": "К тому же нельзя упускать из виду устную речь и аудирование. Хотя многие кандидаты концентрируются только на чтении и письме, на устной части TYS именно чёткое произношение, естественные устойчивые выражения и умение последовательно аргументировать позицию за пятнадцать минут позволяют уверенно преодолеть порог в шестнадцать баллов."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Anladım; demek ki C1 yetkin kullanıcı düzeyine ulaşmak için hem farklı metin türlerinden düzenli okuyup söz varlığımı genişletmeliyim hem de her hafta en az iki yüz sözcüklük bir deneme yazıp karmaşık cümle ve atıf kuralları açısından öz değerlendirme yapmalıyım.",
+      "uz": "Tushundim; demak, C1 malakali foydalanuvchi darajasiga chiqish uchun ham turli matn turlaridan muntazam o‘qib lug‘at boyligimni kengaytirishim, ham har hafta kamida ikki yuz so‘zlik insho yozib murakkab gap va havola qoidalari bo‘yicha o‘z-o‘zimni baholashim kerak ekan.",
+      "ru": "Понял: значит, чтобы выйти на уровень опытного пользователя C1, мне нужно регулярно читать тексты разных жанров для расширения словарного состава и каждую неделю писать эссе минимум на двести слов с самопроверкой по сложным предложениям и правилам цитирования."
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle öyle, Hakan. Üstelik yalnızca ezber yapmak yerine her hafta bir bilimsel makale özetini Zeynep'e okutturup düzeltme aldığın takdirde, birkaç ay içinde yetmiş puan üstü C1 bandına hazır hâle geleceksin. B2 yolculuğunu tamamladığın için tebrik ederim; C1 modülüne güçlü bir köprüyle geçiyoruz!",
+      "uz": "Xuddi shunday, Hakan. Qolaversa, faqat yodlash o‘rniga har hafta bitta ilmiy maqola xulosasini Zeynepga o‘qitib tahrir olgan taqdiringda, bir necha oy ichida yetmish balldan yuqori C1 pog‘onasiga tayyor bo‘lasan. B2 bosqichini yakunlaganing bilan tabriklayman; C1 moduliga mustahkam ko‘prik bilan o‘tyapmiz!",
+      "ru": "Совершенно верно, Хакан. Более того, если вместо механического заучивания ты каждую неделю будешь отдавать резюме научной статьи на проверку Зейнеп и работать над правками, через несколько месяцев будешь готов к диапазону C1 выше семидесяти баллов. Поздравляю с завершением B2 — переходим в модуль C1 по надёжному мосту!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b2_28_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Maslahat sessiyasi dialogiga ko‘ra Hakan sinov imtihonida jami 68 ball olganiga qaramay nima uchun B2 sertifikati shartini bajara olmadi va Zeynep uning yozuvidagi asosiy muammoni nimada ko‘rdi?",
+    "textRu": "Почему согласно диалогу Хакан не выполнил условие сертификата B2, набрав 68 баллов в сумме, и в чём Зейнеп увидела главную проблему его письменных работ?",
+    "options": [
+      "Yozma nutqda 14 ball olib, majburiy 16 ballik minimal barajdan o‘ta olmagani uchun; Zeynep muammo grammatikada emas, balki «biçem» (xolis uslub, majhul bayon) va «cümle çeşitliliği» yetishmasligida ekanini aytdi",
+      "O‘qib tushunishda 8 balldan kam olgani uchun; Zeynep unga faqat qisqa sodda gaplar va hissiy iboralar yozishni tavsiya qildi",
+      "Umumiy 68 ball B2 chegarasi (70–100) dan past bo‘lgani uchun; Zeynep faqat talaffuz ustida ishlash yetarli ekanini ta’kidladi",
+      "Tinglab tushunishda 16 ballik barajdan o‘ta olmagani uchun; Prof. Leyla unga har hafta kamida beshta bevosita iqtibos yodlashni buyurdi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Prof. Leyla TYS da B2 uchun 46–69 umumiy ball bilan birga 4 bo‘lim baraji (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16) majburiy ekanini, Hakan esa yozma nutqda 14 ballda qolganini tushuntiradi; Zeynep esa asosiy ehtiyoj «biçem», «nesnel üslup», «edilgen anlatım» va «cümle çeşitliliği» ekanini ta’kidlaydi.",
+    "explanationRu": "Проф. Лейла объясняет, что для сертификата B2 помимо суммы 46–69 нужно преодолеть все 4 порога (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16), а Хакан получил 14 за письмо; Зейнеп указывает на нехватку академического стиля («biçem», «nesnel üslup», «edilgen anlatım») и разнообразия синтаксиса («cümle çeşitliliği»).",
+    "explanations": [
+      "To‘g‘ri! 14 < 16 yozma baraj sababi ham, Zeynepning «biçem» va «cümle çeşitliliği» tashxisi ham dialogga 100% mos.",
+      "Hakan o‘qishda emas, yozma nutqda 14 ball olgan; Zeynep esa aksincha qisqa hissiy gaplardan xolis akademik uslubga o‘tishni maslahat bergan.",
+      "70–100 — bu B2 emas, C1 chegarasi; B2 uchun umumiy diapazon 46–69 balldir.",
+      "Tinglab tushunish minimal baraji 16 emas, 6 ball; 16 ballik baraj yozma va og‘zaki nutqqa tegishli."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "B2 → C1 Sakrash xaritasi",
+      "badgeRu": "Карта перехода B2 → C1",
+      "title": "«Bağımsız kullanıcı» (B2) dan «Yetkin kullanıcı» (C1) ga 4 ta sifat o‘zgarishi",
+      "titleRu": "4 качественных сдвига от «Bağımsız kullanıcı» (B2) к «Yetkin kullanıcı» (C1)",
+      "turkishText": "akademik dil · soyutlama · kavramlaştırma · anlam inceliği · nüans · yetkin kullanıcı",
+      "pronunciation": "Kundalik hikoya (B2) → Ilmiy tahlil va abstraksiyalash (C1)",
+      "uzExplanation": "B2 darajasida siz aniq voqealar va ijtimoiy mavzularda bemalol bahslasha olasiz. C1 («yetkin kullanıcı») ga o‘tish esa 4 ko‘nikmani talab qiladi: 1) shaxsiy hissiyot o‘rniga «nesnel üslup» va «bilimsel üslup»; 2) faktlarni «soyutlama» va «kavramlaştırma» orqali umumlashtirish; 3) «söz varlığı» va «nüans» (temel/yan/mecaz) ni aniq sezish; 4) «metin bütünlüğü» va «mantıksal akış» ni saqlash.",
+      "ruExplanation": "На B2 вы свободно обсуждаете конкретные события и социальные темы. Переход к C1 («yetkin kullanıcı») требует 4 сдвигов: 1) объективный научный стиль вместо субъективности; 2) абстрагирование («soyutlama») и концептуализация («kavramlaştırma»); 3) точность смысловых оттенков («nüans», «anlam inceliği»); 4) цельность и логика большого текста."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Akademik sintaksis · C1 ko‘prigi",
+      "badgeRu": "Академический синтаксис · Мост к C1",
+      "title": "Edilgen anlatım · İsimleştirme · Karmaşık cümle · Yan tümce",
+      "titleRu": "Пассивное изложение, номинализация и сложные предложения",
+      "turkishText": "Bence bu yöntem işe yarıyor (B1) → Bu yöntemin uzun vadede verimliliği artırdığı gözlemlenmektedir (B2→C1)",
+      "pronunciation": "«edilgen anlatım · isimleştirme (-ma/-mak/-ış/-dık) · cümle çeşitliliği»",
+      "uzExplanation": "Akademik turk tilining yuragi — fe’llarni otlashtirish («isimleştirme»: -ma/-mak/-ış/-dık/-acak) va shaxssiz majhul bayondir («edilgen anlatım»: gözlemlenmektedir, değerlendirilmektedir, ortaya konmaktadır). Uzun «karmaşık cümle» ni o‘qiyotganda avval gap oxiridagi bosh kesimni toping, so‘ng ichki «yan tümce» larni qatlam-qatlam ajrating!",
+      "ruExplanation": "Ядро академического турецкого — номинализация глаголов («isimleştirme»: -ma/-mak/-ış/-dık/-acak) и безлично-пассивное изложение («edilgen anlatım»: gözlemlenmektedir, ortaya konmaktadır). При чтении длинного сложного предложения сначала находите главное сказуемое в конце, а затем разбирайте вложенные придаточные («yan tümce»)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Ilmiy etika va manbalar",
+      "badgeRu": "Научная этика и источники",
+      "title": "Manba ko‘rsatish: Doğrudan alıntı · Dolaylı alıntı · Yeniden ifade etme",
+      "titleRu": "Цитирование: прямая цитата, косвенное цитирование и перефразирование",
+      "turkishText": "bilimsel etik · kaynak gösterme · metin içi atıf · dipnot düşmek · doğrudan alıntı · dolaylı alıntı · yeniden ifade etme · özetleme · literatür",
+      "pronunciation": "[me-TİN i-çi a-tıf · dip-NOT düş-mek · ha-KEM de-yer-len-dir-me-si]",
+      "uzExplanation": "Oliy ta’lim («yükseköğretim») da «özgünlük» va «bilimsel etik» eng qat’iy talabdir: boshqa muallif jumlasini qo‘shtirnoqda aynan keltirish — «doğrudan alıntı», mazmunini o‘z so‘zlaringiz bilan qayta qurish («yeniden ifade etme») va havola berish — «dolaylı alıntı». Har ikkisida ham «metin içi atıf» (masalan, Kaya, 2025) yoki sahifa ostida «dipnot düşmek» shart! Ilmiy maqola esa «hakem değerlendirmesi» (peer review) dan o‘tadi.",
+      "ruExplanation": "В вузе («yükseköğretim») обязательны оригинальность и научная этика: дословное цитирование в кавычках — «doğrudan alıntı», переформулировка своими словами («yeniden ifade etme») со ссылкой — «dolaylı alıntı». В обоих случаях необходимы «metin içi atıf» или сноска («dipnot düşmek»). Перед публикацией статьи проходят рецензирование («hakem değerlendirmesi»)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "TYS (YEE) Rasmiy mezonlari",
+      "badgeRu": "Официальные критерии TYS (YEE)",
+      "title": "4 bo‘lim × 25 ball va majburiy minimal «baraj puanı» tizimi",
+      "titleRu": "4 раздела × 25 баллов и обязательные минимальные пороги «baraj puanı»",
+      "turkishText": "Okuma (40 soru · ≥8)  |  Dinleme (30 soru · ≥6)  |  Yazılı anlatım (≥125 + ≥200 sözcük · ≥16)  |  Sözlü anlatım (1+7 görev · ≥16)",
+      "pronunciation": "B2 = 46–69 ball + 4 baraj · C1 = 70–100 ball + 4 baraj",
+      "uzExplanation": "Yunus Emre Enstitüsü rasmiy TYS (yeterlilik sınavı) da umumiy ball 100, vaqt esa 180 daqiqa. B2 sertifikati uchun 46–69, C1 uchun 70–100 ball to‘plash bilan birga har bir bo‘limning «baraj puanı» (Okuma ≥8, Dinleme ≥6, Yazılı anlatım ≥16, Sözlü anlatım ≥16) dan o‘tish SHART! Testda kuchli «çeldirici» larni «eleme yöntemi» bilan ajrating, yozuv va gapirishda esa «puanlama anahtarı» bo‘yicha muntazam «öz değerlendirme» qiling.",
+      "ruExplanation": "На официальном экзамене TYS (180 мин, 100 баллов) для сертификата B2 нужно 46–69 баллов, для C1 — 70–100 баллов ПРИ ОБЯЗАТЕЛЬНОМ прохождении всех 4 порогов («baraj puanı»: Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16). В тестах отсеивайте сильные дистракторы («çeldirici») методом исключения («eleme yöntemi») и регулярно проводите самооценку по рубрике («puanlama anahtarı»)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Ma’no va uslub",
+      "badgeRu": "Узбекский ↔ Турецкий · Смысловые тонкости",
+      "title": "Temel anlam · Yan anlam · Mecaz va xolis akademik registr",
+      "titleRu": "Прямое, производное и переносное значение + объективный регистр",
+      "turkishText": "temel anlam vs yan anlam vs mecaz  |  eş anlamlı ≠ her zaman yakın anlamlı  |  biçem · metin türü · kalıp ifade",
+      "pronunciation": "«Bence kesinlikle harika!» (❌) → «Bulgular bu yaklaşımın olumlu sonuçlar doğurduğunu göstermektedir.» (✅)",
+      "uzExplanation": "O‘zbek tilida so‘zlashuvchilar B2 insholarida ko‘pincha «Menimcha bu juda to‘g‘ri/yomon» kabi subyektiv va keskin hukmlar yozib qo‘yadilar. Akademik turk tilida («bilimsel üslup») qat’iy va hissiy sifatlar o‘rniga «gözlemlenmektedir», «ileri sürülmektedir», «değerlendirilebilir» kabi vazmin «kalıp ifade» lar tanlanadi. Shuningdek, «yakın anlamlı» so‘zlar (masalan, «etki / sonuç / yansıma») har bir kollokatsiyada bir-birini almashtira olmaydi.",
+      "ruExplanation": "В академическом турецком избегайте категоричных субъективных оценок вроде «Bence bu kesinlikle harika/kötü»; заменяйте их сдержанными формулами («gözlemlenmektedir», «ileri sürülmektedir», «değerlendirilebilir»). Помните также, что близкие по значению слова («yakın anlamlı») не всегда взаимозаменяемы в коллокациях.",
+      "wrongUzbekTransfer": "Bence bu makale kesinlikle çok süper ve herkesin bunu bilmesi lazım. (❌)",
+      "naturalTurkish": "Söz konusu makale, alandaki güncel literatüre özgün ve ölçülebilir bir katkı sunması bakımından önem taşımaktadır."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Akademik atamalar!",
+      "badgeRu": "Ложные друзья · Академические термины!",
+      "title": "hakem ≠ hokim (shahar rahbari)!  bildiri ≠ oddiy e’lon (bildirishnoma)!",
+      "titleRu": "hakem — рецензент/арбитр (НЕ мэр!), bildiri — научный доклад (НЕ объявление!)",
+      "turkishText": "hakem değerlendirmesi (bağımsız uzman incelemesi)  |  kongrede bildiri sunmak  |  tez savunması",
+      "pronunciation": "[ha-KEM = ilmiy taqrizchi / sport hakami · bil-di-Rİ = ilmiy konferensiya ma’ruzasi]",
+      "uzExplanation": "1) O‘zbek tilida «hokim» — shahar yoki viloyat rahbari (TR: belediye başkanı / vali), «hâkim» (uzun a: bilan) turkchada sudya, «hakem» esa ilmiy jurnal taqrizchisi («hakem değerlendirmesi» = peer review) yoki sport hakamidir! 2) O‘zbek tilida «bildirish / bildirishnoma» oddiy xabar yoki e’lonni anglatsa, akademik turk tilida «bildiri» — ilmiy kongress yoki simpoziumda taqdim etiladigan rasmiy ilmiy ma’ruzadir (oddiy e’lon esa «duyuru / bildirim»).",
+      "ruExplanation": "1) Узб. «hokim» (глава города/области) — это «belediye başkanı / vali», тур. «hâkim» — судья, а «hakem» в академической среде означает рецензента научного журнала («hakem değerlendirmesi» = peer review). 2) «bildiri» в научном контексте — не просто уведомление («bildirim / duyuru»), а официальный научный доклад на конференции.",
+      "wrongUzbekTransfer": "Makalem şehrin hakemine gitti ve panoda bir bildiri astılar. (❌)",
+      "naturalTurkish": "Makalem iki bağımsız akademisyenin hakem değerlendirmesinden geçti; kongrede ise sözlü bir bildiri sundum."
+    }
+  ],
+  "grammarLab": {
+    "title": "Akademik otlashtirish zanjiri: kavram → kavramlaş → kavramlaştır → kavramlaştırma → kavramlaştırması",
+    "titleRu": "Цепочка академической номинализации: kavram → kavramlaş → kavramlaştır → kavramlaştırma → kavramlaştırması",
+    "root": "kavram",
+    "rootMeaningUz": "tushuncha, konsept",
+    "rootMeaningRu": "понятие, концепт",
+    "harmonyType": "2-way + 4-way + benzeşme (ş→t) + kaynaştırma (s)",
+    "chain": [
+      {
+        "suffix": "-laş",
+        "surfaceForm": "kavramlaş",
+        "triggerVowel": "a (kalın) → -laş (otdan fe’l yasash)",
+        "ruleNoteUz": "Qalin «a» unlisidan keyin «-laş» qo‘shilib «tushuncha shakliga kirmoq» o‘timsiz fe’lini hosil qiladi.",
+        "ruleNoteRu": "После твёрдой «a» суффикс «-laş» образует глагол «оформляться в понятие».",
+        "meaningUz": "tushunchaga aylanmoq",
+        "meaningRu": "превращаться в понятие"
+      },
+      {
+        "suffix": "-tır",
+        "surfaceForm": "kavramlaştır",
+        "triggerVowel": "a (kalın, düz) + ş→t (ünsüz benzeşmesi)",
+        "ruleNoteUz": "Jarangsiz «ş» dan keyin orttirma «-dır» jarangsizlashib «-tır» ga aylanadi: «konseptuallashtirmoq».",
+        "ruleNoteRu": "После глухой «ş» каузатив оглушается в «-tır»: «концептуализировать».",
+        "meaningUz": "konseptuallashtirmoq",
+        "meaningRu": "концептуализировать"
+      },
+      {
+        "suffix": "-ma",
+        "surfaceForm": "kavramlaştırma",
+        "triggerVowel": "ı (kalın) → -ma (isimleştirme / harakat nomi)",
+        "ruleNoteUz": "Qalin unlidan keyin «-ma» qo‘shilib fe’lni akademik otga aylantiradi («isimleştirme»): «konseptuallashtirish».",
+        "ruleNoteRu": "Аффикс «-ma» номинализирует глагол («isimleştirme»), образуя термин «концептуализация».",
+        "meaningUz": "konseptuallashtirish (tushuncha sifatida ifodalash)",
+        "meaningRu": "концептуализация"
+      },
+      {
+        "suffix": "-sı",
+        "surfaceForm": "kavramlaştırması",
+        "triggerVowel": "a (unli) + s (kaynaştırma) + ı (3-shaxs egalik)",
+        "ruleNoteUz": "Unli bilan tugagan otga 3-shaxs egalik «-ı» ulanayotganda oraga «s» bog‘lovchi undoshi kiradi: «yazarın kavramlaştırması».",
+        "ruleNoteRu": "При присоединении аффикса 3-го лица «-ı» к основе на гласную вставляется соединительная «s»: «концептуализация автора».",
+        "meaningUz": "(uning) konseptuallashtirishi",
+        "meaningRu": "(его/её) концептуализация"
+      }
+    ],
+    "challengePromptUz": "Akademik matnda «tadqiqotchining ushbu hodisani konseptuallashtirishi ilmiy adabiyotda katta qiziqish uyg‘otdi» gapini to‘g‘ri shaklda to‘ldiring:",
+    "challengePromptRu": "Выберите верную форму для академического предложения «Концептуализация этого явления исследователем вызвала большой интерес в научной литературе»:",
+    "challengeStem": "Araştırmacının bu olguyu ___ literatürde büyük ilgi uyandırdı.",
+    "challengeOptions": [
+      "kavramlaşdırması",
+      "kavramlaştırması",
+      "kavramlaştırmayı",
+      "kavramlaştırmesi"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«ş» dan keyin «-tır» (benzeşme), qalin unli uyg‘unligida «-ma» (isimleştirme) va qaratqichli «Araştırmacının ...» ega birikmasida 3-shaxs egalik «-sı» keladi: «kavramlaştırması».",
+    "explanationRu": "После «ş» требуется «-tır», по твёрдой гармонии «-ma», а в изафетной конструкции с «Araştırmacının» ставится притяжательный аффикс 3-го лица «-sı»: «kavramlaştırması»."
+  },
+  "speaking": {
+    "scenario": "TYS og‘zaki imtihonida yoki magistratura suhbatida akademik turk tiliga o‘tish va o‘z-o‘zini baholash strategiyasini asoslash",
+    "scenarioRu": "Обоснование стратегии перехода к академическому турецкому и самооценки на устном экзамене TYS или собеседовании в магистратуру",
+    "targetPhrase": "Günlük konuşma dilinden akademik dile geçerken nesnel üslup, edilgen anlatım ve isimleştirme yapılarını dengeli kullandığımız takdirde metin bütünlüğünü koruyarak yetkin kullanıcı düzeyine ulaşabiliriz.",
+    "pronunciationGuide": "[gün-LÜK ko-nuş-MA di-lin-den a-ka-de-MİK di-le ge-ÇER-ken nes-NEL üs-lup · e-dil-GEN an-la-tım ve i-sim-leş-tir-ME ya-pı-la-rı-nı den-ge-Lİ kul-lan-dı-ı-MIZ tak-dir-DE me-TİN bü-tün-lü-yü-nü ko-ru-ya-RAK yet-KİN kul-la-nı-cı dü-ze-yi-ne u-la-şa-bi-Lİ-riz]",
+    "meaningUz": "Kundalik so‘zlashuv tilidan akademik tilga o‘tishda xolis uslub, majhul bayon va otlashtirish tuzilmalarini muvozanatli qo‘llagan taqdirimizda matn yaxlitligini saqlab, malakali foydalanuvchi (C1) darajasiga erisha olamiz.",
+    "meaningRu": "Если при переходе от разговорного к академическому языку мы сбалансированно используем объективный стиль, пассивные конструкции и номинализацию, то сможем сохранить целостность текста и достичь уровня опытного пользователя (C1).",
+    "roleplayPromptTr": "Yükseköğretim düzeyinde akademik yazıma geçerken B2 öğrencileri en çok hangi alanlarda zorlanıyor ve TYS baraj puanlarını aşmak için nasıl bir öz değerlendirme planı izlenmelidir?",
+    "roleplayPromptUz": "Oliy ta’lim darajasida akademik yozuvga o‘tishda B2 talabalari eng ko‘p qaysi sohalarda qiynaladi va TYS baraj ballaridan o‘tish uchun qanday o‘z-o‘zini baholash rejasiga amal qilinishi kerak?",
+    "roleplayPromptRu": "В каких областях учащиеся B2 испытывают наибольшие трудности при переходе к академическому письму в вузе и какого плана самооценки стоит придерживаться для преодоления пороговых баллов TYS?",
+    "modelReplies": [
+      "B2 öğrencileri genellikle günlük dilden nesnel ve bilimsel üsluba geçerken zorlanıyor çünkü kısa basit cümleler yerine yan tümce, isimleştirme ve edilgen anlatım kurmak alışkanlık gerektirir. TYS baraj puanlarını aşmak için her hafta iki yüz sözcüklük bir deneme yazıp puanlama anahtarına göre öz değerlendirme yapmak ve okuma sorularında çeldiricileri eleme yöntemiyle analiz etmek son derece etkilidir.",
+      "En temel zorluk, bir metnin yalnızca temel anlamını değil bağlam içindeki nüans ve mecazlarını yakalayabilmektir. Düzenli literatür okuması yapıp dolaylı alıntı ve özetleme pratiği geliştirdiğimiz takdirde hem yazma hem de konuşma barajını rahatça aşarak C1 yetkin kullanıcı düzeyine hazırlanabiliriz."
+    ],
+    "tipsUz": [
+      "«değerlendirme ölçütü» va «metin bütünlüğü» kabi qo‘shma atamalarda «ğ» harfini qattiq talaffuz qilmang — ingichka unlilar orasida yumshoq «y» tovushi bilan o‘qing: [de-yer-len-dir-ME], [bü-tün-lü-yü].",
+      "TYS «sözlü anlatım» qismida javobingizni «Öncelikle...», «Buna karşılık...», «Sonuç olarak...» kabi izchil bog‘lovchilar bilan uch qismga bo‘lib bayon qilsangiz, «mantıksal akış» dan yuqori ball olasiz."
+    ],
+    "tipsRu": [
+      "В академических терминах «değerlendirme ölçütü» и «metin bütünlüğü» буква «ğ» между передними гласными звучит как мягкий переход «й»: [де-йер-лен-дир-МЕ], [бю-тюн-лю-ю].",
+      "В устной части TYS структурируйте ответ связками «Öncelikle...», «Buna karşılık...», «Sonuç olarak...» — это прямо усиливает оценку за логическую связность («mantıksal akış»)."
+    ]
+  },
+  "reading": {
+    "title": "Bağımsız Kullanıcıdan Yetkin Kullanıcıya: Akademik Türkçeye Geçiş ve TYS Değerlendirme Ölçütleri",
+    "titleRu": "От независимого пользователя к опытному: переход к академическому турецкому и критерии оценивания TYS",
+    "passageTr": "Avrupa Dilleri Ortak Çerçeve Metni doğrultusunda B2 basamağını tamamlayan bir öğrenci, günlük ve mesleki alanlarda bağımsız kullanıcı konumuna ulaşmıştır; ne var ki Türkiye'de yükseköğretim görmeyi, lisansüstü tez savunmasına hazırlanmayı veya uluslararası kongrelerde sözlü bildiri sunmayı hedefleyenler için asıl dönüm noktası B2 ile C1 arasındaki akademik köprüdür. Bu geçiş yalnızca yeni terimler ezberlemekten ibaret değildir; aksine düşünceyi nesnel üslup, soyutlama, kavramlaştırma ve mantıksal akış ilkeleriyle yeniden örgütlemeyi gerektirir.\n\nAkademik dil ile günlük konuşma biçemi arasındaki ilk belirgin fark söz dizimi ve anlatım tutumunda ortaya çıkar. Günlük iletişimde birinci tekil şahısla kurulan kısa, duygusal ve öznel yargılar doğal karşılanır; oysaki bilimsel metinlerde süreci ve kanıtı öne çıkaran edilgen anlatım ile temkinli kalıp ifadeler tercih edilir. Aynı biçimde cümle çeşitliliği sağlamak amacıyla sıfat-fiil, zarf-fiil ve isimleştirme ekleriyle örülen karmaşık cümleler ve iç içe yan tümceler, akademik yazımın temel omurgasını oluşturur. Öte yandan sözcük dağarcığının derinleşmesi, bir sözcüğün yalnızca sözlükteki temel anlamını değil bağlam içindeki yan anlam ve mecaz boyutlarını da kavrayabilmeyi, yakın anlamlı kelimeleri her zaman eş anlamlı saymadan aralarındaki anlam inceliği ve nüansı ayırt edebilmeyi zorunlu kılar.\n\nYükseköğretim ortamında dil becerisi kadar bilimsel etik ve özgünlük de belirleyicidir. Alanındaki güncel literatür üzerinde çalışan bir araştırmacı veya akademisyen, yararlandığı görüşleri dürüstçe kaynak gösterme kurallarına uygun biçimde aktarmalıdır. Başka bir yazarın cümlesini tırnak içinde değiştirmeden vermek doğrudan alıntı, o düşünceyi kendi söz varlığıyla yeniden ifade etme ve özetleme yoluyla aktarmak ise dolaylı alıntı olarak tanımlanır; her iki yöntemde de metin içi atıf yapmak ve gerektiğinde açıklayıcı dipnot düşmek esastır. Bilimsel dergilere gönderilen çalışmaların yayımlanmadan önce bağımsız uzmanların hakem değerlendirmesinden geçirilmesi ve editörlere denetlettirilmesi de bu standartların korunmasını sağlar.\n\nBu akademik yeterlilik, Yunus Emre Enstitüsünün yüz seksen dakikalık Türkçe Yeterlilik Sınavı (TYS) değerlendirme ölçütlerine de doğrudan yansır. Sınav dört temel beceriden oluşur ve her bölüm yirmi beş puan üzerinden dereceli puanlama anahtarı ile ölçülür: okuma anlamada altmış dakikada kırk soru, dinleme anlamada kırk beş dakikada otuz soru, yazılı anlatımda altmış dakikada iki görev (en az yüz yirmi beş ve iki yüz sözcük) ve sözlü anlatımda on beş dakikada bir bağımsız, yedi karşılıklı konuşma görevi yer alır. Adayların B2 belgesi için kırk altı ile altmış dokuz, C1 belgesi için yetmiş ile yüz arası toplam puana ulaşması tek başına yetmez; okuma için sekiz, dinleme için altı, yazma ve konuşma için on altışar puanlık baraj puanını da eksiksiz geçmesi gerekir. Buna karşılık farklı metin türlerini düzenli okuyarak güçlü çeldiricileri eleme yöntemiyle ayırt eden, anlaşılır telaffuz ve metin bütünlüğü üzerinde sistemli öz değerlendirme yapan adaylar, bu eşiği güvenle aşarak C1 yetkin kullanıcı düzeyine sağlam bir adım atar.",
+    "question": {
+      "id": "q_tr_b2_28_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Matnga ko‘ra B2 darajasidan C1 akademik turk tiliga o‘tishda nima uchun shunchaki yangi atamalar yodlashning o‘zi yetarli emas?",
+      "textRu": "Почему согласно тексту для перехода от B2 к академическому турецкому C1 недостаточно просто заучивать новые термины?",
+      "options": [
+        "Chunki bu o‘tish fikrni xolis uslub («nesnel üslup»), abstraksiyalash («soyutlama»), konseptuallashtirish, majhul bayon va otlashtirishga tayangan murakkab gaplar orqali qayta tashkil etishni talab qiladi",
+        "Chunki C1 darajasida barcha ilmiy atamalar o‘rniga faqat kundalik so‘zlashuv iboralari ishlatiladi",
+        "Chunki TYS imtihonida o‘qish va yozish bo‘limlari baholanmaydi, faqat talaffuz tekshiriladi",
+        "Chunki akademik matnlarda birinchi shaxs bilan qisqa va hissiy hukmlar yozish majburiy hisoblanadi"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 va 2-xatboshilarda akademik ko‘prik shunchaki atama yodlash emas, balki «nesnel üslup, soyutlama, kavramlaştırma, mantıksal akış, edilgen anlatım, isimleştirme» va «karmaşık cümle» lar bilan fikrni qayta qurish ekani tushuntirilgan.",
+      "explanationRu": "В первом и втором абзацах подчёркивается, что переход к академическому турецкому требует перестройки изложения на основе объективного стиля, абстрагирования, концептуализации, пассива, номинализации и сложных предложений.",
+      "explanations": [
+        "To‘g‘ri! Matndagi asosiy tezis aynan shu tarkibiy va uslubiy o‘zgarishlarga tayanadi.",
+        "Aksincha, ilmiy matnlar terminologiya va ma’no nozikliklariga boy bo‘ladi.",
+        "TYS barcha 4 ko‘nikmani (Okuma, Dinleme, Yazılı anlatım, Sözlü anlatım) teng 25 balldan baholaydi.",
+        "Hissiy va birinchi shaxsdagi qisqa hukmlar kundalik tilga xos bo‘lib, ilmiy matnda «edilgen anlatım» va «nesnel üslup» afzal ko‘riladi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b2_28_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matndagi ilmiy etika bo‘limiga ko‘ra «doğrudan alıntı» va «dolaylı alıntı» o‘rtasidagi farq hamda ularning umumiy talabi nima?",
+        "textRu": "В чём согласно разделу о научной этике различие между «doğrudan alıntı» и «dolaylı alıntı» и каково их общее требование?",
+        "options": [
+          "«Doğrudan alıntı» — jumlani qo‘shtirnoqda o‘zgartirmay keltirish, «dolaylı alıntı» — fikrni o‘z so‘zlari bilan qayta ifodalab/xulosalab berish; ikkalasida ham «metin içi atıf» (va kerak bo‘lsa dipnot) shart",
+          "«Doğrudan alıntı» da manba ko‘rsatiladi, «dolaylı alıntı» da esa o‘z so‘zlari ishlatilgani uchun manba ko‘rsatish shart emas",
+          "«Dolaylı alıntı» faqat konferensiya og‘zaki ma’ruzalarida ishlatiladi va ilmiy jurnallarda taqiqlanadi",
+          "Har ikki usulda ham muallif nomi yashiriladi va faqat jurnal hakemlari nomi yoziladi"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida «doğrudan alıntı» qo‘shtirnoqda o‘zgartirmay berish, «dolaylı alıntı» esa «kendi söz varlığıyla yeniden ifade etme ve özetleme» ekani hamda «her iki yöntemde de metin içi atıf yapmak» shartligi aniq yozilgan.",
+        "explanationRu": "В третьем абзаце указано: прямая цитата передаёт слова автора без изменений в кавычках, косвенная — перефразирует их своими словами, и в обоих случаях обязательна внутритекстовая ссылка.",
+        "explanations": [
+          "To‘g‘ri! Ikkala usulning farqi ham, umumiy «metin içi atıf» talabi ham matnga to‘liq mos.",
+          "Matnda aynan «her iki yöntemde de metin içi atıf yapmak esastır» deb ta’kidlangan — bilvosita iqtibosda ham manba ko‘rsatish majburiy!",
+          "Bilvosita iqtibos ilmiy maqolalarda keng va asosiy usul sifatida qo‘llanadi.",
+          "Muallif nomini yashirish ilmiy etikaga zid; aksincha halol manba ko‘rsatish shart."
+        ]
+      },
+      {
+        "id": "q_tr_b2_28_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matndagi TYS baholash mezonlariga ko‘ra quyidagi nomzodlardan qaysi biri B2 sertifikatini OLISH shartlariga to‘liq javob beradi?",
+        "textRu": "Какой из кандидатов полностью соответствует условиям получения сертификата B2 согласно критериям TYS в тексте?",
+        "options": [
+          "«Okuma»: 15, «Dinleme»: 12, «Yazılı anlatım»: 17, «Sözlü anlatım»: 18 (Jami: 62 ball)",
+          "«Okuma»: 22, «Dinleme»: 20, «Yazılı anlatım»: 14, «Sözlü anlatım»: 15 (Jami: 71 ball)",
+          "«Okuma»: 7, «Dinleme»: 15, «Yazılı anlatım»: 18, «Sözlü anlatım»: 18 (Jami: 58 ball)",
+          "«Okuma»: 10, «Dinleme»: 5, «Yazılı anlatım»: 16, «Sözlü anlatım»: 16 (Jami: 47 ball)"
+        ],
+        "correctIndex": 0,
+        "explanation": "B2 sertifikati uchun jami 46–69 ball VA har 4 bo‘limda minimal baraj (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16) bajarilishi shart. Faqat 1-nomzod (15≥8, 12≥6, 17≥16, 18≥16; jami 62) barcha shartlarni bajargan!",
+        "explanationRu": "Для сертификата B2 требуется сумма 46–69 баллов И выполнение всех 4 минимумов (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16). Этим условиям отвечает только первый кандидат (15, 12, 17, 18; сумма 62).",
+        "explanations": [
+          "To‘g‘ri! Barcha 4 minimal baraj (15≥8, 12≥6, 17≥16, 18≥16) bajarilgan va jami 62 ball B2 (46–69) oralig‘ida.",
+          "Jami 71 ball yuqori bo‘lsa-da, «Yazılı anlatım» (14<16) va «Sözlü anlatım» (15<16) minimal barajdan past!",
+          "«Okuma» bali (7<8) minimal barajdan past qolgani uchun sertifikat berilmaydi.",
+          "«Dinleme» bali (5<6) minimal barajdan past qolgani uchun sertifikat berilmaydi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b2_28_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "Rasmiy TYS qoidasini ifodalovchi gapdagi bo‘shliqqa «o‘tish balini / chegaraviy balni» (baraj puanı + tushum kelishigi) birikmasini aniq turkcha imloda yozing:",
+      "textRu": "Вставьте в предложение о правилах TYS словосочетание «проходной балл» в винительном падеже (baraj puanı + винительный падеж):",
+      "blankTemplate": "TYS'den B2 veya C1 sertifikası alabilmek için yalnızca toplam puanda değil her bir beceri alanında da ___ aşmak gerekir.",
+      "acceptedAnswers": [
+        "baraj puanını",
+        "Baraj puanını"
+      ],
+      "explanation": "«baraj puanı» (aniqsiz izofa, 3-shaxs egalik «-ı» bilan tugagan) tushum kelishigini olganda oraga «n» bog‘lovchi undoshi kiradi: «baraj puanı + n + ı → baraj puanını».",
+      "explanationRu": "При присоединении винительного падежа к изафету «baraj puanı» с аффиксом 3-го лица «-ı» вставляется соединительная «n»: «baraj puanını».",
+      "wrongFeedback": "«baraj puanı» izofasiga 3-shaxs egalikdan keyin «-nı» tushum kelishigini ulang: baraj puanını.",
+      "wrongFeedbackRu": "Присоедините к изафету «baraj puanı» винительный падеж через соединительную «n»: baraj puanını."
+    },
+    "freePrompt": {
+      "id": "q_tr_b2_28_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 150,
+      "text": "Kamida 150 so‘zlik turkcha akademik mulohaza va o‘quv rejasi inshosi («B2'den C1 Akademik Türkçeye Geçiş ve TYS Hazırlık Stratejim») yozing. Quyidagi 4 jihatni qamrab oling: 1) Kundalik B2 tilidan akademik tilga o‘tishdagi asosiy o‘zgarishlar («akademik dil», «nesnel üslup», «edilgen anlatım», «isimleştirme», «karmaşık cümle», «cümle çeşitliliği»); 2) Ilmiy etika va manba bilan ishlash qoidalari («bilimsel etik», «kaynak gösterme», «doğrudan alıntı» / «dolaylı alıntı», «yeniden ifade etme», «metin içi atıf»); 3) TYS ning 4 bo‘limi va minimal baraj talablariga tayyorgarlik («baraj puanı», «çeldirici», «eleme yöntemi», «puanlama anahtarı», «öz değerlendirme»); 4) B2 bog‘lovchilari («her ne kadar ... -sa da», «ne var ki», «oysaki», «buna karşılık», «-dığı takdirde») yordamida C1 «yetkin kullanıcı» maqsadini asoslash.",
+      "textRu": "Напишите на турецком языке академическое эссе-стратегию объёмом не менее 150 слов («B2'den C1 Akademik Türkçeye Geçiş ve TYS Hazırlık Stratejim»). Отразите 4 аспекта: 1) ключевые сдвиги при переходе к академическому стилю («akademik dil», «nesnel üslup», «edilgen anlatım», «isimleştirme», «karmaşık cümle», «cümle çeşitliliği»); 2) научная этика и цитирование («bilimsel etik», «kaynak gösterme», «doğrudan/dolaylı alıntı», «yeniden ifade etme», «metin içi atıf»); 3) подготовка к 4 разделам TYS и минимальным порогам («baraj puanı», «çeldirici», «eleme yöntemi», «puanlama anahtarı», «öz değerlendirme»); 4) связки уровня B2 и вывод о цели C1 («yetkin kullanıcı»).",
+      "contextSnippet": "Qolip: Her ne kadar B2 düzeyi günlük iletişimde güçlü bir temel sunsa da... | Ne var ki akademik yazım... | Öncelikle nesnel üslup, edilgen anlatım ve isimleştirme... | İkinci olarak bilimsel etik ve dolaylı alıntı... | TYS'de baraj puanı... sistemli öz değerlendirme yapıldığı takdirde C1 yetkin kullanıcı...",
+      "sampleResponse": "Her ne kadar B2 düzeyi günlük ve mesleki iletişimde bağımsız bir kullanıcı olmak için güçlü bir temel sunsa da yükseköğretim ve bilimsel üretim ortamı daha kapsamlı bir akademik dil yetkinliği gerektirmektedir. Ne var ki pek çok öğrenci yalnızca yeni terimler ezberlemenin yeterli olacağını düşünmektedir; oysaki asıl dönüşüm biçem, söz dizimi ve eleştirel okuma alışkanlıklarında gerçekleşir.\n\nÖncelikle akademik yazım becerisini geliştirmek için kişisel ve duygusal ifadelerden uzaklaşıp nesnel üslup ile edilgen anlatım kalıplarını benimsemek şarttır. Kısa basit cümleleri tekrar etmek yerine isimleştirme ve yan tümce yapılarıyla cümle çeşitliliği kurulduğunda hem metin bütünlüğü hem de mantıksal akış belirgin biçimde güçlenir. İkinci olarak bilimsel etik ilkeleri çerçevesinde kaynak gösterme disiplini kazanılmalıdır: doğrudan alıntılar ölçülü kullanılmalı, temel düşünceler yeniden ifade etme yoluyla dolaylı alıntı biçiminde özetlenmeli ve metin içi atıf kurallarına eksiksiz uyulmalıdır.\n\nSon olarak Türkçe Yeterlilik Sınavı (TYS) hazırlığında yalnızca toplam puana değil, dört becerideki baraj puanı gerekliliklerine odaklanılmalıdır. Yalnızca okuma testlerinde güçlü çeldiricileri eleme yöntemiyle çözümlemek yazma ve konuşma eşiklerini aşmaya yetmez; buna karşılık her hafta farklı metin türlerinden alıştırma yapılıp telaffuz, anlam inceliği ve puanlama anahtarı doğrultusunda dürüst bir öz değerlendirme yürütüldüğü takdirde, C1 yetkin kullanıcı basamağına güvenle ulaşmak mümkündür.",
+      "rubricCriteria": [
+        {
+          "id": "b2_28_w_c1",
+          "labelUz": "Kamida 150 ta turkcha so‘z hamda mantiqiy tuzilma (B2→C1 muammosi → akademik uslub va sintaksis → ilmiy etika → TYS strategiyasi va xulosa)",
+          "labelRu": "Не менее 150 турецких слов и чёткая логическая структура (проблема B2→C1 → стиль и синтаксис → научная этика → стратегия TYS и вывод)"
+        },
+        {
+          "id": "b2_28_w_c2",
+          "labelUz": "Akademik uslub va sintaksis atamalari («nesnel üslup», «edilgen anlatım», «isimleştirme», «yan tümce», «metin bütünlüğü») to‘g‘ri qo‘llangan",
+          "labelRu": "Корректно применены понятия академического стиля и синтаксиса"
+        },
+        {
+          "id": "b2_28_w_c3",
+          "labelUz": "Ilmiy etika («kaynak gösterme», «doğrudan/dolaylı alıntı», «yeniden ifade etme», «metin içi atıf») hamda TYS mezonlari («baraj puanı», «çeldirici», «öz değerlendirme») yoritilgan",
+          "labelRu": "Освещены правила научной этики, цитирования и критерии TYS"
+        },
+        {
+          "id": "b2_28_w_c4",
+          "labelUz": "B2 bog‘lovchilari («her ne kadar ... -sa da», «ne var ki», «oysaki», «buna karşılık», «-dığı takdirde») hamda shaxssiz majhul xatosiz ishlatilgan",
+          "labelRu": "Безошибочно использованы союзы уровня B2 и безлично-пассивные конструкции"
+        }
+      ],
+      "explanation": "Namunaviy esse 185 dan ortiq so‘zdan iborat bo‘lib, xolis akademik uslub, shaxssiz majhul («kazanılmalıdır», «odaklanılmalıdır», «yürütüldüğü takdirde»), manba ko‘rsatish va TYS baraj strategiyasini yuqori B2→C1 saviyasida jamlaydi.",
+      "explanationRu": "Образец эссе (более 185 слов) демонстрирует объективный академический стиль, безлично-пассивные конструкции, правила цитирования и стратегию подготовки к порогам TYS на уровне перехода B2→C1."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b2_28_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek tadqiqotchi akademik maqola haqidagi gapda soxta do‘stlar («hakem» va «bildiri») hamda subyektiv uslub xatosiga yo‘l qo‘ydi. Akademik turk tiliga 100% mos, xatosiz variantni tanlang:",
+      "textRu": "В предложении о научной статье исследователь допустил ошибки ложных друзей («hakem», «bildiri») и разговорного стиля. Выберите полностью корректный академический вариант:",
+      "sentenceWithError": "Bence şehrin hakemine gönderdiğimiz makale çok süper oldu ve kongre panosuna bir bildiri astılar.",
+      "options": [
+        "İki bağımsız araştırmacının hakem değerlendirmesinden geçen makale dergiye kabul edildi ve bulgular uluslararası kongrede sözlü bildiri olarak sunuldu.",
+        "Şehrin hakeminin okuduğu makale bence çok güzel oldu ve kongre girişine uzun bir bildiri yapıştırıldı.",
+        "Hâkim değerlendirmesinden geçen makale doğrudan alıntı yapılmadan kaynak gösterilmedi ve bildirim olarak okundu.",
+        "Akademik dilde hakem değerlendirmesi sadece spor yarışmalarında yapılır, bildiri ise belediye duyurusudur."
+      ],
+      "correctIndex": 0,
+      "explanation": "Akademik turk tilida «hakem değerlendirmesi» — mustaqil olimlarning ilmiy taqrizi (shahar hokimi emas!), «sözlü bildiri sunmak» — konferensiyada ilmiy ma’ruza o‘qish (devorga yopishtiriladigan e’lon emas!), uslub esa «bence çok süper» emas, xolis va majhul bo‘lishi kerak.",
+      "explanationRu": "В академическом турецком «hakem değerlendirmesi» означает научное рецензирование (а не оценку мэра), «sözlü bildiri sunmak» — выступить с научным докладом, а стиль должен быть объективным и пассивным.",
+      "explanations": [
+        "To‘g‘ri! «hakem değerlendirmesi» (ilmiy taqriz), «sözlü bildiri olarak sunuldu» (ilmiy ma’ruza) va xolis majhul uslub mukammal qo‘llangan.",
+        "«şehrin hakemi», «bence çok güzel» va «bildiri yapıştırıldı» ham soxta do‘st, ham uslub xatolarini saqlab qolgan.",
+        "«hâkim» sudya degani, ilmiy etika ham buzilgan («kaynak gösterilmedi»).",
+        "Bu ta’rif mutlaqo noto‘g‘ri: «hakem değerlendirmesi» ilmiy jurnallarda qo‘llanadi, shahar e’loni esa «duyuru» deyiladi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b2_28_001",
+      "lemma": "akademik dil",
+      "pos": "tamlama",
+      "uz": "akademik til, ilmiy til",
+      "ru": "академический язык",
+      "exampleTr": "Günlük konuşma dilinden akademik dile geçerken duygusal ifadeler yerine nesnel ve kanıta dayalı kalıplar seçilir.",
+      "exampleUz": "Kundalik so‘zlashuv tilidan akademik tilga o‘tishda hissiy iboralar o‘rniga xolis va dalilga tayangan qoliplar tanlanadi.",
+      "exampleRu": "При переходе от разговорного к академическому языку вместо эмоциональных фраз выбирают объективные и доказательные конструкции.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_002",
+      "lemma": "akademik yazım",
+      "pos": "tamlama",
+      "uz": "akademik yozuv, ilmiy yozish madaniyati",
+      "ru": "академическое письмо",
+      "exampleTr": "Akademik yazım kuralları, her iddianın açık bir mantık sırasıyla geliştirilmesini ve güvenilir kaynaklarla desteklenmesini gerektirir.",
+      "exampleUz": "Akademik yozuv qoidalari har bir da’voning aniq mantiqiy ketma-ketlikda rivojlantirilishi va ishonchli manbalar bilan asoslanishini talab qiladi.",
+      "exampleRu": "Правила академического письма требуют логичного развития каждого тезиса и его подкрепления надёжными источниками.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_003",
+      "lemma": "bilimsel metin",
+      "pos": "tamlama",
+      "uz": "ilmiy matn",
+      "ru": "научный текст",
+      "exampleTr": "B2 düzeyini tamamlayan öğrenciler, artık terim yoğunluğu yüksek bilimsel metinlerin ana argümanlarını takip edebilmektedir.",
+      "exampleUz": "B2 darajasini yakunlagan o‘quvchilar endi atamalar zich joylashgan ilmiy matnlarning asosiy argumentlarini kuzatib bora oladi.",
+      "exampleRu": "Учащиеся, завершившие уровень B2, уже способны следить за основными аргументами научных текстов с высокой плотностью терминов.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_004",
+      "lemma": "bilimsel üslup",
+      "pos": "tamlama",
+      "uz": "ilmiy uslub",
+      "ru": "научный стиль",
+      "exampleTr": "Bilimsel üslupta kesin hüküm bildiren abartılı sıfatlar yerine ölçülü ve temkinli değerlendirmeler tercih edilir.",
+      "exampleUz": "Ilmiy uslubda qat’iy hukm bildiruvchi mubolag‘ali sifatlar o‘rniga vazmin va ehtiyotkor baholashlar afzal ko‘riladi.",
+      "exampleRu": "В научном стиле вместо категоричных и преувеличенных эпитетов предпочитают сдержанные и взвешенные формулировки.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_005",
+      "lemma": "edilgen anlatım",
+      "pos": "tamlama",
+      "uz": "majhul nisbatli bayon",
+      "ru": "страдательный (пассивный) стиль изложения",
+      "exampleTr": "Araştırma raporlarında süreci öne çıkarmak amacıyla birinci tekil şahıs yerine çoğunlukla edilgen anlatım kullanılır.",
+      "exampleUz": "Tadqiqot hisobotlarida jarayonni birinchi o‘ringa chiqarish maqsadida birinchi shaxs o‘rniga ko‘pincha majhul nisbatli bayon qo‘llanadi.",
+      "exampleRu": "В исследовательских отчётах для акцента на процессе вместо первого лица обычно используется пассивное изложение.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_006",
+      "lemma": "nesnel üslup",
+      "pos": "tamlama",
+      "uz": "xolis uslub, obyektiv ohang",
+      "ru": "объективный стиль",
+      "exampleTr": "Yazar, tartışmalı bir çevre politikasını incelerken kişisel ön yargılarından sıyrılarak tamamen nesnel bir üslup korumuştur.",
+      "exampleUz": "Muallif bahsli ekologiya siyosatini tahlil qilishda shaxsiy qarashlaridan xoli bo‘lib, to‘liq obyektiv uslubni saqlagan.",
+      "exampleRu": "Анализируя спорную экологическую политику, автор отстранился от личных предубеждений и выдержал полностью объективный стиль.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_007",
+      "lemma": "soyutlama",
+      "pos": "isim",
+      "uz": "abstraksiyalash, umumlashtirish",
+      "ru": "абстрагирование, абстракция",
+      "exampleTr": "C1 düzeyine geçişte somut olayları anlatmanın ötesine geçip karmaşık kavramlar üzerinden soyutlama yapabilmek gerekir.",
+      "exampleUz": "C1 darajasiga o‘tishda aniq voqealarni tasvirlashdan nariga o‘tib, murakkab tushunchalar orqali abstrakt fikrlay olish zarur.",
+      "exampleRu": "При переходе на уровень C1 нужно выйти за рамки описания конкретных событий и уметь абстрагировать сложные понятия.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_008",
+      "lemma": "kavramlaştırma",
+      "pos": "isim",
+      "uz": "konseptuallashtirish, tushuncha shaklida ifodalash",
+      "ru": "концептуализация",
+      "exampleTr": "Türkçede fiilleri adlaştırarak yapılan kavramlaştırma, akademik metinlere hem yoğunluk hem de kavramsal netlik kazandırır.",
+      "exampleUz": "Turk tilida fe’llarni otlashtirish orqali amalga oshiriladigan konseptuallashtirish akademik matnlarga ixchamlik va aniqlik beradi.",
+      "exampleRu": "Концептуализация через номинализацию глаголов в турецком языке придаёт академическим текстам ёмкость и понятийную точность.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_009",
+      "lemma": "terim",
+      "pos": "isim",
+      "uz": "atama, ilmiy termin",
+      "ru": "термин",
+      "exampleTr": "Hukuk, ekonomi ve eğitim alanlarına özgü terimleri bağlam içinde öğrenmek akademik okuma hızını belirgin biçimde artırır.",
+      "exampleUz": "Huquq, iqtisodiyot va ta’lim sohalariga xos atamalarni kontekstda o‘rganish akademik o‘qish tezligini sezilarli oshiradi.",
+      "exampleRu": "Изучение терминов права, экономики и образования в контексте заметно повышает скорость академического чтения.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_010",
+      "lemma": "terminoloji",
+      "pos": "isim",
+      "uz": "terminologiya, atamalar tizimi",
+      "ru": "терминология",
+      "exampleTr": "Yüksek lisans derslerine başlamadan önce kendi bölümünün temel Türkçe terminolojisine hâkim olmak büyük avantaj sağlar.",
+      "exampleUz": "Magistratura darslarini boshlashdan oldin o‘z mutaxassisligining asosiy turkcha terminologiyasini egallash katta ustunlik beradi.",
+      "exampleRu": "Владение базовой турецкой терминологией своей специальности до начала магистратуры даёт серьёзное преимущество.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_011",
+      "lemma": "özgünlük",
+      "pos": "isim",
+      "uz": "originallik, o‘ziga xoslik",
+      "ru": "оригинальность, самобытность",
+      "exampleTr": "Akademik bir makalenin değerlendirilmesinde yalnızca dil doğruluğu değil ileri sürülen görüşün özgünlüğü de ölçülür.",
+      "exampleUz": "Akademik maqolani baholashda faqat til to‘g‘riligi emas, balki ilgari surilgan fikrning originalligi ham inobatga olinadi.",
+      "exampleRu": "При оценке академической статьи учитывается не только языковая правильность, но и оригинальность выдвинутой идеи.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_012",
+      "lemma": "bilimsel etik",
+      "pos": "tamlama",
+      "uz": "ilmiy etika, tadqiqot odobi",
+      "ru": "научная этика",
+      "exampleTr": "Verileri çarpıtmamak ve yararlanılan tüm yazarlara dürüstçe atıf yapmak, bilimsel etiğin vazgeçilmez gereğidir.",
+      "exampleUz": "Ma’lumotlarni buzib ko‘rsatmaslik va foydalanilgan barcha mualliflarga halol havola berish ilmiy etikaning ajralmas talabidir.",
+      "exampleRu": "Неискажение данных и честное цитирование всех использованных авторов — неотъемлемое требование научной этики.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_013",
+      "lemma": "kaynak gösterme",
+      "pos": "tamlama",
+      "uz": "manba ko‘rsatish, havola berish",
+      "ru": "указание источника, библиографическая ссылка",
+      "exampleTr": "Doğru kaynak gösterme alışkanlığı, üniversite öğrencilerini hem intihal riskinden korur hem de yazılarına güvenilirlik katar.",
+      "exampleUz": "Manbani to‘g‘ri ko‘rsatish odati universitet talabalarini plagiat xavfidan asraydi va matnlariga ishonchlilik bag‘ishlaydi.",
+      "exampleRu": "Привычка корректно указывать источники защищает студентов от риска плагиата и придаёт их работам убедительность.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_014",
+      "lemma": "dipnot düşmek",
+      "pos": "deyim",
+      "uz": "izoh/havola kiritmoq",
+      "ru": "сделать сноску, добавить примечание",
+      "exampleTr": "Yazar, tarihî bir kavramın bugünkü kullanımından farkını açıklamak için sayfanın altına kısa bir dipnot düşmüştür.",
+      "exampleUz": "Muallif tarixiy atamaning bugungi qo‘llanishidan farqini izohlash uchun sahifa ostiga qisqa havola kiritgan.",
+      "exampleRu": "Автор сделал краткую сноску внизу страницы, чтобы пояснить отличие исторического термина от современного употребления.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_015",
+      "lemma": "metin içi atıf",
+      "pos": "tamlama",
+      "uz": "matn ichidagi havola",
+      "ru": "внутритекстовая ссылка",
+      "exampleTr": "Güncel akademik dergilerin büyük çoğunluğu, yazarın soyadı ve yayın yılına dayanan metin içi atıf sistemini kullanmaktadır.",
+      "exampleUz": "Zamonaviy ilmiy jurnallarning aksariyati muallif familiyasi va nashr yiliga asoslangan matn ichidagi havola tizimidan foydalanadi.",
+      "exampleRu": "Большинство современных научных журналов использует систему внутритекстовых ссылок с указанием фамилии автора и года публикации.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_016",
+      "lemma": "doğrudan alıntı",
+      "pos": "tamlama",
+      "uz": "bevosita iqtibos, aynan ko‘chirma",
+      "ru": "прямая цитата",
+      "exampleTr": "Başka bir yazarın cümlesini tırnak içinde hiç değiştirmeden aktaran doğrudan alıntılar metinde ölçülü kullanılmalıdır.",
+      "exampleUz": "Boshqa muallifning jumlasini qo‘shtirnoq ichida o‘zgartirmay keltiruvchi bevosita iqtiboslar matnda me’yorida ishlatilishi kerak.",
+      "exampleRu": "Прямые цитаты, дословно передающие слова другого автора в кавычках, следует использовать в тексте умеренно.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_017",
+      "lemma": "dolaylı alıntı",
+      "pos": "tamlama",
+      "uz": "bilvosita iqtibos, mazmuniy havola",
+      "ru": "косвенное цитирование",
+      "exampleTr": "Okuduğu kaynağı kendi cümleleriyle özetleyip referans veren öğrenci, dolaylı alıntı tekniğini başarıyla uygulamış olur.",
+      "exampleUz": "O‘qigan manbasini o‘z so‘zlari bilan xulosalab havola bergan talaba bilvosita iqtibos usulini muvaffaqiyatli qo‘llagan bo‘ladi.",
+      "exampleRu": "Студент, пересказавший источник своими словами с указанием ссылки, успешно применяет приём косвенного цитирования.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_018",
+      "lemma": "yeniden ifade etme",
+      "pos": "tamlama",
+      "uz": "boshqa so‘zlar bilan qayta ifodalash (parafraz)",
+      "ru": "перефразирование",
+      "exampleTr": "Etkili yeniden ifade etme becerisi, anlamı bozmadan cümle yapısını ve sözcük seçimini tamamen yenileyebilmeyi gerektirir.",
+      "exampleUz": "Samarali qayta ifodalash ko‘nikmasi mazmunni buzmagan holda gap tuzilishi va so‘z tanlovini butunlay yangilay olishni talab qiladi.",
+      "exampleRu": "Навык грамотного перефразирования требует умения полностью обновить структуру фразы и лексику без искажения смысла.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_019",
+      "lemma": "özetleme",
+      "pos": "isim",
+      "uz": "qisqacha xulosalash, ixchamlashtirish",
+      "ru": "резюмирование, реферирование",
+      "exampleTr": "On sayfalık bir makalenin temel savlarını tek paragrafta toplamak, ileri düzey özetleme pratiği kazandırır.",
+      "exampleUz": "O‘n sahifalik maqolaning asosiy tezislarini bitta xatboshida jamlash yuqori darajadagi xulosalash ko‘nikmasini shakllantiradi.",
+      "exampleRu": "Сведение ключевых тезисов десятистраничной статьи к одному абзацу вырабатывает продвинутый навык резюмирования.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_020",
+      "lemma": "literatür",
+      "pos": "isim",
+      "uz": "ilmiy adabiyotlar majmuyi",
+      "ru": "научная литература (по теме)",
+      "exampleTr": "Bu alandaki güncel literatür, çocuklarda iki dilliliğin sanıldığı gibi gecikmeye değil zihinsel esnekliğe yol açtığını gösteriyor.",
+      "exampleUz": "Ushbu sohadagi dolzarb ilmiy adabiyotlar bolalarda ikki tillilik o‘ylanganidek ortda qolishga emas, balki aqliy moslashuvchanlikka olib kelishini ko‘rsatmoqda.",
+      "exampleRu": "Актуальная научная литература в этой области показывает, что двуязычие у детей ведёт к умственной гибкости, а не к задержке развития.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_021",
+      "lemma": "bildiri",
+      "pos": "isim",
+      "uz": "ilmiy ma’ruza (konferensiya dokladi)",
+      "ru": "научный доклад (на конференции)",
+      "exampleTr": "Doktora öğrencisi, Ankara'da düzenlenen uluslararası dil bilimi kongresinde araştırma bulgularını sözlü bildiri olarak sundu.",
+      "exampleUz": "Doktorant Anqarada bo‘lib o‘tgan xalqaro tilshunoslik kongressida tadqiqot natijalarini og‘zaki ma’ruza sifatida taqdim etdi.",
+      "exampleRu": "Докторант представил результаты своего исследования в формате устного доклада на международном лингвистическом конгрессе в Анкаре.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_022",
+      "lemma": "tez savunması",
+      "pos": "tamlama",
+      "uz": "dissertatsiya himoyasi",
+      "ru": "защита диссертации",
+      "exampleTr": "Yüksek lisans adayları, tez savunmasında jüri üyelerinin yönteme ve sonuçlara ilişkin ayrıntılı sorularını yanıtlar.",
+      "exampleUz": "Magistrlik dissertatsiyasi himoyasida nomzodlar hay’at a’zolarining metod va xulosalarga oid batafsil savollariga javob beradi.",
+      "exampleRu": "На защите магистерской диссертации соискатели отвечают на подробные вопросы жюри о методологии и выводах работы.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_023",
+      "lemma": "yükseköğretim",
+      "pos": "isim",
+      "uz": "oliy ta’lim",
+      "ru": "высшее образование",
+      "exampleTr": "Türkiye'de yükseköğretim kurumlarına başvuran uluslararası öğrencilerden çoğunlukla en az B2 veya C1 Türkçe belgesi istenir.",
+      "exampleUz": "Turkiyadagi oliy ta’lim muassasalariga hujjat topshiruvchi xorijiy talabalardan ko‘pincha kamida B2 yoki C1 turk tili sertifikati talab qilinadi.",
+      "exampleRu": "От иностранных абитуриентов, поступающих в вузы Турции, обычно требуется сертификат турецкого языка не ниже уровня B2 или C1.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_024",
+      "lemma": "akademisyen",
+      "pos": "isim",
+      "uz": "oliy ta’lim o‘qituvchisi, ilmiy xodim, akademik",
+      "ru": "учёный, преподаватель вуза, академический работник",
+      "exampleTr": "Farklı üniversitelerden gelen akademisyenler, yabancı dil olarak Türkçe öğretiminde ölçme yöntemlerini ortak çalıştayda tartıştı.",
+      "exampleUz": "Turli universitetlardan kelgan olimlar turk tilini xorijiy til sifatida o‘qitishda baholash usullarini qo‘shma seminarda muhokama qildi.",
+      "exampleRu": "Учёные из разных университетов обсудили методы оценивания в преподавании турецкого как иностранного на совместном семинаре.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_025",
+      "lemma": "araştırmacı",
+      "pos": "isim",
+      "uz": "tadqiqotchi",
+      "ru": "исследователь",
+      "exampleTr": "Genç araştırmacılar, ulusal ve uluslararası dergilerde yayın yapabilmek için akademik yazım atölyelerine katılıyor.",
+      "exampleUz": "Yosh tadqiqotchilar milliy va xalqaro jurnallarda maqola chop ettirish uchun akademik yozuv ustaxonalarida qatnashmoqda.",
+      "exampleRu": "Молодые исследователи посещают практикумы по академическому письму, чтобы публиковаться в национальных и международных журналах.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_026",
+      "lemma": "hakem değerlendirmesi",
+      "pos": "tamlama",
+      "uz": "taqrizchilar bahosi, ilmiy retsenziyalash (peer review)",
+      "ru": "рецензирование (peer review)",
+      "exampleTr": "Dergiye gönderilen her makale, yayımlanmadan önce alanında uzman iki bağımsız hakemin değerlendirmesinden geçer.",
+      "exampleUz": "Jurnalga yuborilgan har bir maqola chop etilishidan oldin sohaning ikki mustaqil eksperti taqrizidan o‘tadi.",
+      "exampleRu": "Каждая статья, направленная в журнал, перед публикацией проходит рецензирование двумя независимыми экспертами.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_027",
+      "lemma": "metin türü",
+      "pos": "tamlama",
+      "uz": "matn turi, janr",
+      "ru": "тип текста, жанр",
+      "exampleTr": "Resmî dilekçe, bilimsel özet ve eleştirel deneme gibi her metin türü kendine özgü bir düzen ve üslup gerektirir.",
+      "exampleUz": "Rasmiy ariza, ilmiy annotatsiya va tanqidiy esse kabi har bir matn turi o‘ziga xos tuzilish va uslubni talab qiladi.",
+      "exampleRu": "Каждый тип текста — официальное заявление, научная аннотация или критическое эссе — требует своей структуры и стиля.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_028",
+      "lemma": "biçem",
+      "pos": "isim",
+      "uz": "badiiy/ilmiy uslub, yozish tarzi",
+      "ru": "стиль, слог",
+      "exampleTr": "C1 düzeyine yaklaşan yazar, hedef kitlenin beklentisine göre resmî veya yarı resmî biçem arasında bilinçli geçiş yapabilir.",
+      "exampleUz": "C1 darajasiga yaqinlashgan muallif auditoriya talabiga qarab rasmiy va yarim rasmiy uslub o‘rtasida ongli almashuv qila oladi.",
+      "exampleRu": "Автор, приближающийся к уровню C1, способен осознанно переключаться между официальным и полуофициальным стилем в зависимости от аудитории.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_029",
+      "lemma": "söz varlığı",
+      "pos": "tamlama",
+      "uz": "lug‘at boyligi, tilning leksik fondi",
+      "ru": "словарный состав, лексический запас",
+      "exampleTr": "Zengin bir söz varlığına sahip olmak, aynı düşünceyi tekrar etmeden farklı inceliklerle anlatabilmeyi sağlar.",
+      "exampleUz": "Boy lug‘at zaxirasiga ega bo‘lish ayni bir fikrni takrorlamasdan turli ma’no qirralari bilan ifodalash imkonini beradi.",
+      "exampleRu": "Богатый словарный состав позволяет выражать одну и ту же мысль с разными оттенками без однообразных повторов.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_030",
+      "lemma": "sözcük dağarcığı",
+      "pos": "tamlama",
+      "uz": "so‘z boyligi, shaxsiy lug‘at zaxirasi",
+      "ru": "словарный запас (индивидуальный)",
+      "exampleTr": "Farklı alanlardan makaleler ve köşe yazıları okumak, öğrencinin pasif sözcük dağarcığını hızla aktif kullanıma taşır.",
+      "exampleUz": "Turli sohalardagi maqolalar va publitsistik matnlarni o‘qish o‘quvchining passiv so‘z boyligini tezda faol qo‘llanishga o‘tkazadi.",
+      "exampleRu": "Чтение статей и колонок из разных областей быстро переводит пассивный словарный запас учащегося в активное употребление.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_031",
+      "lemma": "anlam inceliği",
+      "pos": "tamlama",
+      "uz": "ma’no nozikligi, nozik tafovut",
+      "ru": "тонкость смысла, смысловой оттенок",
+      "exampleTr": "İleri düzey Türkçe öğrenenler, yakın anlamlı fiiller arasındaki küçük anlam inceliklerini fark ederek daha doğru seçimler yapar.",
+      "exampleUz": "Yuqori darajada turk tilini o‘rganuvchilar ma’nodosh fe’llar orasidagi kichik ma’no nozikliklarini ilg‘ab, aniqroq tanlov qiladi.",
+      "exampleRu": "Изучающие турецкий на продвинутом уровне улавливают тонкие смысловые оттенки между близкими глаголами и точнее подбирают слова.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_032",
+      "lemma": "nüans",
+      "pos": "isim",
+      "uz": "nyuans, nozik ma’no farqi",
+      "ru": "нюанс, тонкое различие",
+      "exampleTr": "TYS'nin yüksek puan basamaklarında adaydan metindeki örtük eleştirileri ve ince nüansları yakalaması beklenir.",
+      "exampleUz": "TYS imtihonining yuqori ball pog‘onalarida nomzoddan matndagi yashirin tanqidlar va nozik nyuanslarni ilg‘ashi kutiladi.",
+      "exampleRu": "На высоких ступенях экзамена TYS от кандидата ожидается умение улавливать скрытую критику и тонкие нюансы текста.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_033",
+      "lemma": "eş anlamlı",
+      "pos": "sıfat",
+      "uz": "sinonim, ma’nodosh",
+      "ru": "синонимичный, синоним",
+      "exampleTr": "Deneme yazarken sürekli aynı kelimeyi yinelemek yerine bağlama uygun eş anlamlı sözcükler kullanmak puanı yükseltir.",
+      "exampleUz": "Esse yozayotganda doim bitta so‘zni takrorlash o‘rniga kontekstga mos sinonimlardan foydalanish ballni oshiradi.",
+      "exampleRu": "Использование уместных синонимов в эссе вместо постоянного повторения одного и того же слова повышает итоговую оценку.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_034",
+      "lemma": "yakın anlamlı",
+      "pos": "sıfat",
+      "uz": "ma’nosi yaqin (kvazisinonim)",
+      "ru": "близкий по значению",
+      "exampleTr": "Yakın anlamlı iki sözcük her cümlede birbirinin yerine geçemez çünkü sözcük birlikteliği kuralları farklılık gösterebilir.",
+      "exampleUz": "Ma’nosi yaqin ikki so‘z har bir gapda bir-birining o‘rnini bosa olmaydi, chunki so‘z birikish qoidalari farq qilishi mumkin.",
+      "exampleRu": "Два близких по значению слова не всегда взаимозаменяемы в предложении, поскольку правила их сочетаемости могут различаться.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_035",
+      "lemma": "mecaz",
+      "pos": "isim",
+      "uz": "ko‘chma ma’no, metafora",
+      "ru": "переносное значение, метафора",
+      "exampleTr": "Köşe yazılarında sık geçen mecaz ifadeleri doğru çözebilmek için kelimeleri yalnızca sözlükteki ilk anlamıyla okumamak gerekir.",
+      "exampleUz": "Publitsistik maqolalarda ko‘p uchraydigan ko‘chma ma’noli iboralarni to‘g‘ri tushunish uchun so‘zlarni faqat lug‘atdagi ilk ma’nosida o‘qimaslik lozim.",
+      "exampleRu": "Чтобы верно понимать метафоры в публицистических колонках, нельзя читать слова только в их первом словарном значении.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_036",
+      "lemma": "yan anlam",
+      "pos": "tamlama",
+      "uz": "qo‘shimcha / hosila ma’no",
+      "ru": "переносный / дополнительный смысл, производное значение",
+      "exampleTr": "Bir kelimenin temel anlamıyla ilişkili olarak kazandığı yan anlamları bilmek, okuma anlama sorularında büyük kolaylık sağlar.",
+      "exampleUz": "So‘zning asosiy ma’nosi bilan bog‘liq holda hosil bo‘lgan qo‘shimcha ma’nolarini bilish o‘qib tushunish savollarida katta yordam beradi.",
+      "exampleRu": "Знание производных значений слова, связанных с его основным смыслом, значительно облегчает задания на понимание прочитанного.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_037",
+      "lemma": "temel anlam",
+      "pos": "tamlama",
+      "uz": "asosiy / to‘g‘ri ma’no",
+      "ru": "основное (прямое) значение",
+      "exampleTr": "Sözlüklerde bir maddenin ilk sırasında genellikle kelimenin toplumda en yaygın kullanılan temel anlamı verilir.",
+      "exampleUz": "Lug‘atlarda maqolaning birinchi o‘rnida odatda so‘zning jamiyatda eng keng tarqalgan asosiy ma’nosi beriladi.",
+      "exampleRu": "В словарях под первым пунктом статьи обычно приводится наиболее распространённое основное значение слова.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_038",
+      "lemma": "kalıp ifade",
+      "pos": "tamlama",
+      "uz": "barqaror ibora, nutq qolipi",
+      "ru": "устойчивое выражение, речевое клише",
+      "exampleTr": "Akademik metinlere özgü kalıp ifadeleri doğal biçimde kullanmak, yazının akıcılığını ve profesyonel görünümünü güçlendirir.",
+      "exampleUz": "Akademik matnlarga xos barqaror iboralarni tabiiy tarzda qo‘llash yozuv ravonligi va kasbiy saviyasini oshiradi.",
+      "exampleRu": "Естественное употребление академических устойчивых выражений усиливает плавность и профессиональный уровень текста.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_039",
+      "lemma": "cümle çeşitliliği",
+      "pos": "tamlama",
+      "uz": "gap turlari xilma-xilligi",
+      "ru": "разнообразие синтаксических конструкций",
+      "exampleTr": "TYS yazılı anlatım değerlendirmesinde yalnızca kısa basit cümleler yerine dengeli bir cümle çeşitliliği aranmaktadır.",
+      "exampleUz": "TYS yozma nutq baholashida faqat qisqa sodda gaplar emas, balki muvozanatli gap tuzilishlari xilma-xilligi talab qilinadi.",
+      "exampleRu": "При оценивании письменной части TYS ожидается сбалансированное разнообразие предложений, а не только короткие простые фразы.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_040",
+      "lemma": "karmaşık cümle",
+      "pos": "tamlama",
+      "uz": "murakkab qo‘shma gap",
+      "ru": "сложное предложение",
+      "exampleTr": "Sıfat-fiil ve zarf-fiil ekleriyle kurulan karmaşık cümleler, Türkçe akademik metinlerin temel omurgasını oluşturur.",
+      "exampleUz": "Sifatdosh va ravishdosh qo‘shimchalari bilan tuziladigan murakkab gaplar turkcha akademik matnlarning asosiy negizini tashkil etadi.",
+      "exampleRu": "Сложные предложения с причастными и деепричастными конструкциями образуют структурную основу турецких академических текстов.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_041",
+      "lemma": "yan tümce",
+      "pos": "tamlama",
+      "uz": "ergash gap, tobe bo‘lakli tuzilma",
+      "ru": "придаточное предложение, зависимая клауза",
+      "exampleTr": "Uzun bir akademik cümleyi çözümlerken önce ana yüklemi belirlemek, sonra yan tümceleri ayırmak anlamayı kolaylaştırır.",
+      "exampleUz": "Uzun akademik gapni tahlil qilganda avval bosh kesimni aniqlash, so‘ngra ergash bo‘laklarni ajratish tushunishni osonlashtiradi.",
+      "exampleRu": "При разборе длинного академического предложения сначала выделяют главное сказуемое, а затем придаточные части — это облегчает понимание.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_042",
+      "lemma": "isimleştirme",
+      "pos": "isim",
+      "uz": "otlashtirish (fe’l va gapni ot birikmasiga aylantirish)",
+      "ru": "номинализация, субстантивация",
+      "exampleTr": "İsimleştirme ekleri sayesinde birden fazla eylem tek bir yoğun ve resmî cümlede etkili biçimde birleştirilebilir.",
+      "exampleUz": "Otlashtirish qo‘shimchalari yordamida bir nechta harakat bitta ixcham va rasmiy gapda samarali birlashtirilishi mumkin.",
+      "exampleRu": "Благодаря суффиксам номинализации несколько действий можно лаконично объединить в одном ёмком официальном предложении.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_043",
+      "lemma": "metin bütünlüğü",
+      "pos": "tamlama",
+      "uz": "matn yaxlitligi",
+      "ru": "целостность текста",
+      "exampleTr": "Giriş, gelişme ve sonuç paragrafları tek bir tez etrafında birleştiğinde yüksek düzeyde metin bütünlüğü sağlanır.",
+      "exampleUz": "Kirish, asosiy qism va xulosa xatboshilari yagona tezis atrofida birlashganda yuqori darajadagi matn yaxlitligiga erishiladi.",
+      "exampleRu": "Когда введение, основная часть и заключение объединены вокруг одного тезиса, достигается высокая целостность текста.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_044",
+      "lemma": "mantıksal akış",
+      "pos": "tamlama",
+      "uz": "mantiqiy izchillik, fikrlar oqimi",
+      "ru": "логическая последовательность / связность",
+      "exampleTr": "Paragraflar arasında kopukluk yaşanmaması için her yeni argüman bir önceki düşüncenin mantıksal akışını sürdürmelidir.",
+      "exampleUz": "Xatboshilar orasida uzilish bo‘lmasligi uchun har bir yangi dalil avvalgi fikrning mantiqiy izchilligini davom ettirishi kerak.",
+      "exampleRu": "Чтобы между абзацами не было разрывов, каждый новый аргумент должен продолжать логическую линию предыдущей мысли.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_045",
+      "lemma": "yeterlilik",
+      "pos": "isim",
+      "uz": "malaka darajasi, til bilish darajasi (proficiency)",
+      "ru": "компетенция, уровень владения (языком)",
+      "exampleTr": "Avrupa Dilleri Ortak Çerçeve Metni, yabancı dil yeterliliğini A1'den C2'ye kadar altı temel basamakta tanımlar.",
+      "exampleUz": "Yevropa tillarining umumiy mezonlari xorijiy tilni bilish darajasini A1 dan C2 gacha oltita asosiy bosqichda belgilaydi.",
+      "exampleRu": "Общеевропейские компетенции владения иностранным языком определяют шесть основных ступеней от A1 до C2.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_046",
+      "lemma": "yeterlilik sınavı",
+      "pos": "tamlama",
+      "uz": "til darajasini aniqlash imtihoni (masalan, TYS)",
+      "ru": "экзамен на подтверждение уровня (например, TYS)",
+      "exampleTr": "Yunus Emre Enstitüsünün düzenlediği Türkçe Yeterlilik Sınavı, adayların dört temel dil becerisini uluslararası ölçütlerle ölçer.",
+      "exampleUz": "Yunus Emro instituti tomonidan o‘tkaziladigan Turk tili darajasi imtihoni (TYS) nomzodlarning to‘rt asosiy til ko‘nikmasini xalqaro mezonlarda baholaydi.",
+      "exampleRu": "Экзамен на знание турецкого языка (TYS), проводимый Институтом Юнуса Эмре, оценивает четыре базовых навыка по международным критериям.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_047",
+      "lemma": "değerlendirme ölçütü",
+      "pos": "tamlama",
+      "uz": "baholash mezoni",
+      "ru": "критерий оценивания",
+      "exampleTr": "Sınava hazırlanırken konuşma ve yazma bölümlerinin değerlendirme ölçütlerini önceden incelemek stratejik bir avantaj sunar.",
+      "exampleUz": "Imtihonga tayyorlanishda gapirish va yozish bo‘limlarining baholash mezonlarini oldindan o‘rganish strategik ustunlik beradi.",
+      "exampleRu": "Заблаговременное изучение критериев оценивания устной и письменной частей при подготовке к экзамену даёт стратегическое преимущество.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_048",
+      "lemma": "puanlama anahtarı",
+      "pos": "tamlama",
+      "uz": "ball qo‘yish jadvali / rubrikasi",
+      "ru": "ключ оценивания, шкала баллов (рубрика)",
+      "exampleTr": "Dereceli puanlama anahtarı, öğrencinin görev tamamlama, sözcük zenginliği ve dil bilgisi doğruluğu açısından eksiklerini netleştirir.",
+      "exampleUz": "Darajali ball qo‘yish rubrikasi o‘quvchining topshiriqni bajarish, so‘z boyligi va grammatik to‘g‘rilik bo‘yicha kamchiliklarini aniqlashtiradi.",
+      "exampleRu": "Уровневая шкала оценивания чётко выявляет пробелы учащегося в выполнении задания, богатстве лексики и грамматической точности.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_049",
+      "lemma": "baraj puanı",
+      "pos": "tamlama",
+      "uz": "o‘tish bali, minimal chegaraviy ball",
+      "ru": "проходной балл, пороговый балл",
+      "exampleTr": "Yüksek lisans bursu başvurusunda adayların yabancı dil testinde belirlenen baraj puanının üzerinde sonuç alması beklenir.",
+      "exampleUz": "Magistratura stipendiyasiga ariza topshirishda nomzodlarning xorijiy til testida belgilangan minimal o‘tish balidan yuqori natija ko‘rsatishi kutiladi.",
+      "exampleRu": "При подаче заявки на магистерскую стипендию от кандидатов ожидается результат выше установленного проходного балла на языковом тесте.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_050",
+      "lemma": "okuma anlama",
+      "pos": "tamlama",
+      "uz": "o‘qib tushunish (imtihon bo‘limi)",
+      "ru": "чтение и понимание текста (раздел экзамена)",
+      "exampleTr": "TYS okuma anlama bölümünde adaylar, altmış dakika içinde kırk soruyu farklı türlerdeki metinlere dayanarak yanıtlar.",
+      "exampleUz": "TYS o‘qib tushunish bo‘limida nomzodlar oltmish daqiqa ichida turli janrdagi matnlar asosida qirqta savolga javob beradi.",
+      "exampleRu": "В разделе чтения экзамена TYS кандидаты за шестьдесят минут отвечают на сорок вопросов по текстам разных жанров.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_051",
+      "lemma": "dinleme anlama",
+      "pos": "tamlama",
+      "uz": "tinglab tushunish (imtihon bo‘limi)",
+      "ru": "аудирование (раздел экзамена)",
+      "exampleTr": "Dinleme anlama oturumunda ses kayıtları yalnızca bir veya iki kez çalındığı için soruları kayıttan önce gözden geçirmek kritik önem taşır.",
+      "exampleUz": "Tinglab tushunish sessiyasida audioyozuvlar faqat bir yoki ikki marta qo‘yilgani uchun savollarni yozuvdan oldin ko‘zdan kechirish juda muhim.",
+      "exampleRu": "Поскольку на аудировании записи проигрываются ограниченное число раз, критически важно просмотреть вопросы до начала звучания.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_052",
+      "lemma": "yazılı anlatım",
+      "pos": "tamlama",
+      "uz": "yozma nutq (imtihon bo‘limi)",
+      "ru": "письменная речь (раздел экзамена)",
+      "exampleTr": "Yazılı anlatım sınavında ilk görev yönlendirmeli bir metin üretmeyi, ikinci görev ise en az iki yüz sözcüklük bir tartışma yazısı yazmayı içerir.",
+      "exampleUz": "Yozma nutq imtihonida birinchi topshiriq yo‘naltirilgan matn tuzishni, ikkinchi topshiriq esa kamida ikki yuz so‘zlik mulohaza inshosini yozishni o‘z ichiga oladi.",
+      "exampleRu": "Письменная часть экзамена включает первое задание с заданной ситуацией и второе — аргументированное эссе объёмом не менее двухсот слов.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_053",
+      "lemma": "sözlü anlatım",
+      "pos": "tamlama",
+      "uz": "og‘zaki nutq (imtihon bo‘limi)",
+      "ru": "устная речь (раздел экзамена)",
+      "exampleTr": "Sözlü anlatım değerlendirmesinde adayın doğal akıcılığı, görüşünü gerekçelendirme gücü ve karşılıklı konuşmayı sürdürme becerisi ölçülür.",
+      "exampleUz": "Og‘zaki nutqni baholashda nomzodning tabiiy ravonligi, fikrini asoslash qobiliyati va dialog olib borish mahorati o‘lchanadi.",
+      "exampleRu": "При оценивании устной речи проверяются естественная беглость, умение обосновывать позицию и поддерживать диалог.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_054",
+      "lemma": "telaffuz",
+      "pos": "isim",
+      "uz": "talaffuz",
+      "ru": "произношение",
+      "exampleTr": "Anlaşılır bir telaffuz ve doğru sözcük vurgusu, konuşma sınavında iletilen mesajın dinleyici tarafından zahmetsizce kavranmasını sağlar.",
+      "exampleUz": "Tushunarli talaffuz va to‘g‘ri so‘z urg‘usi gapirish imtihonida aytilgan fikrning tinglovchi tomonidan qiynalmasdan anglanishini ta’minlaydi.",
+      "exampleRu": "Чёткое произношение и верное словесное ударение позволяют экзаменатору без усилий понимать речь на устном экзамене.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_055",
+      "lemma": "çeldirici",
+      "pos": "isim",
+      "uz": "chalg‘ituvchi variant (testdagi distraktor)",
+      "ru": "дистрактор, отвлекающий вариант ответа",
+      "exampleTr": "Okuma sorularındaki güçlü çeldiriciler, metinde geçen kelimeleri içerdiği hâlde anlamı tersine çevirerek dikkatsiz adayları yanıltabilir.",
+      "exampleUz": "O‘qish testlaridagi kuchli chalg‘ituvchi variantlar matndagi so‘zlarni o‘z ichiga olsa-da, ma’noni teskarisiga burib, e’tiborsiz nomzodlarni adashtirishi mumkin.",
+      "exampleRu": "Сильные дистракторы в тестах по чтению содержат слова из текста, но искажают смысл, сбивая невнимательных кандидатов.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_056",
+      "lemma": "eleme yöntemi",
+      "pos": "tamlama",
+      "uz": "chiqarib tashlash usuli (noto‘g‘ri variantlarni elash)",
+      "ru": "метод исключения",
+      "exampleTr": "Zor bir çoktan seçmeli soruda metinle açıkça çelişen şıkları eleme yöntemiyle ayırmak doğru yanıta ulaşma şansını artırır.",
+      "exampleUz": "Murakkab test savolida matnga ochiqdan-ochiq zid keluvchi variantlarni chiqarib tashlash usuli bilan ajratish to‘g‘ri javob topish imkonini oshiradi.",
+      "exampleRu": "В сложном тестовом вопросе отсеивание вариантов, явно противоречащих тексту, методом исключения повышает шансы выбрать верный ответ.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_057",
+      "lemma": "öz değerlendirme",
+      "pos": "tamlama",
+      "uz": "o‘z-o‘zini baholash",
+      "ru": "самооценка, самопроверка",
+      "exampleTr": "Her deneme sınavının ardından hata türlerini kaydederek öz değerlendirme yapmak, C1 hedefine giden yolu kısaltır.",
+      "exampleUz": "Har bir sinov imtihonidan so‘ng xato turlarini qayd etib o‘z-o‘zini baholash C1 maqsadiga eltuvchi yo‘lni qisqartiradi.",
+      "exampleRu": "Самопроверка с фиксацией типов ошибок после каждого пробного экзамена ускоряет движение к цели уровня C1.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_28_058",
+      "lemma": "yetkin kullanıcı",
+      "pos": "tamlama",
+      "uz": "erkin va malakali til foydalanuvchisi (C1–C2 bosqichi)",
+      "ru": "опытный / свободный пользователь языка (уровень C1–C2)",
+      "exampleTr": "B2 düzeyinde bağımsız kullanıcı konumuna ulaşan öğrenci, akademik okuma ve yazma pratiğiyle C1 yetkin kullanıcı basamağına hazırlanır.",
+      "exampleUz": "B2 darajasida mustaqil til foydalanuvchisiga aylangan o‘quvchi akademik o‘qish va yozish amaliyoti bilan C1 malakali foydalanuvchi bosqichiga tayyorlanadi.",
+      "exampleRu": "Учащийся, достигший статуса независимого пользователя на уровне B2, через практику академического чтения и письма готовится к ступени опытного пользователя C1.",
+      "topic": "B2→C1 ko‘prik darsi: akademik turk tiliga o‘tish va TYS B2 mezonlari",
+      "cefrLevel": "B2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b2_28_1",
+      "front": "Edilgen anlatım",
+      "ipa": "[e-dil-GEN an-la-tım]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Majhul nisbatli bayon (ilmiy-xolis uslubning asosi)",
+      "backRu": "Страдательный (пассивный) стиль изложения",
+      "example": "Bilimsel raporlarda nesnelliği korumak için birinci şahıs yerine genellikle edilgen anlatım tercih edilir.",
+      "exampleUz": "Ilmiy hisobotlarda xolislikni saqlash uchun birinchi shaxs o‘rniga odatda majhul nisbatli bayon afzal ko‘riladi.",
+      "exampleRu": "В научных отчётах для сохранения объективности вместо первого лица обычно предпочитают пассивное изложение."
+    },
+    {
+      "id": "fc_tr_b2_28_2",
+      "front": "Kavramlaştırma",
+      "ipa": "[kav-ram-laş-tır-MA]",
+      "partOfSpeech": "isim",
+      "backUz": "Konseptuallashtirish, tushuncha shaklida umumlashtirish",
+      "backRu": "Концептуализация",
+      "example": "Saha gözlemlerini kuramsal bir çerçeveye oturtmak güçlü bir kavramlaştırma becerisi gerektirir.",
+      "exampleUz": "Amaliy kuzatuvlarni nazariy doiraga solish kuchli konseptuallashtirish mahoratini talab qiladi.",
+      "exampleRu": "Помещение полевых наблюдений в теоретические рамки требует сильного навыка концептуализации."
+    },
+    {
+      "id": "fc_tr_b2_28_3",
+      "front": "Metin içi atıf",
+      "ipa": "[me-TİN i-çi a-tıf]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Matn ichidagi ilmiy havola (masalan, muallif va yil)",
+      "backRu": "Внутритекстовая библиографическая ссылка",
+      "example": "Her dolaylı alıntının sonunda yazarın soyadı ve yayın yılıyla metin içi atıf gösterilmelidir.",
+      "exampleUz": "Har bir bilvosita iqtibos oxirida muallif familiyasi va nashr yili bilan matn ichidagi havola ko‘rsatilishi kerak.",
+      "exampleRu": "В конце каждого косвенного цитирования должна стоять внутритекстовая ссылка с фамилией автора и годом публикации."
+    },
+    {
+      "id": "fc_tr_b2_28_4",
+      "front": "Dolaylı alıntı",
+      "ipa": "[do-lay-LI a-lın-tı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Bilvosita iqtibos (manba fikrini o‘z so‘zlari bilan havolali berish)",
+      "backRu": "Косвенное цитирование",
+      "example": "Kaynak metni kendi sözcükleriyle özetleyip atıf veren öğrenci, dolaylı alıntı tekniğini doğru uygulamış olur.",
+      "exampleUz": "Manba matnini o‘z so‘zlari bilan xulosalab havola bergan talaba bilvosita iqtibos usulini to‘g‘ri qo‘llagan bo‘ladi.",
+      "exampleRu": "Студент, пересказавший источник своими словами со ссылкой, грамотно применяет косвенное цитирование."
+    },
+    {
+      "id": "fc_tr_b2_28_5",
+      "front": "Hakem değerlendirmesi",
+      "ipa": "[ha-KEM de-yer-len-dir-me-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ilmiy taqrizchilar bahosi / retsenziyalash (peer review; «hokim» emas!)",
+      "backRu": "Научное рецензирование (peer review)",
+      "example": "Dergiye gönderilen her çalışma, yayımlanmadan önce iki bağımsız uzmanın hakem değerlendirmesinden geçer.",
+      "exampleUz": "Jurnalga yuborilgan har bir tadqiqot chop etilishidan oldin ikki mustaqil mutaxassisning taqrizidan o‘tadi.",
+      "exampleRu": "Каждая работа, поданная в журнал, перед публикацией проходит рецензирование двумя независимыми экспертами."
+    },
+    {
+      "id": "fc_tr_b2_28_6",
+      "front": "İsimleştirme",
+      "ipa": "[i-sim-leş-tir-ME]",
+      "partOfSpeech": "isim",
+      "backUz": "Otlashtirish (fe’l va ergash gapni ot birikmasiga aylantirish)",
+      "backRu": "Номинализация, субстантивация",
+      "example": "İsimleştirme ekleri sayesinde birden fazla yargı tek bir yoğun akademik cümlede birleştirilebilir.",
+      "exampleUz": "Otlashtirish qo‘shimchalari yordamida bir nechta hukm bitta ixcham akademik gapda birlashtirilishi mumkin.",
+      "exampleRu": "С помощью аффиксов номинализации несколько суждений можно объединить в одном ёмком академическом предложении."
+    },
+    {
+      "id": "fc_tr_b2_28_7",
+      "front": "Baraj puanı",
+      "ipa": "[ba-RAJ pu-a-nı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Minimal o‘tish bali (TYS ning har bir bo‘limi uchun majburiy chegara)",
+      "backRu": "Проходной / минимальный пороговый балл",
+      "example": "Konuşma veya yazma oturumundan birinde baraj puanının altında kalan adaylar sonraki sınav döneminde yeniden başvuru yapar.",
+      "exampleUz": "Gapirish yoki yozish sessiyalaridan birida minimal o‘tish balidan past olgan nomzodlar keyingi imtihon mavsumida qayta ariza topshiradi.",
+      "exampleRu": "Кандидаты, набравшие ниже порогового балла в устной или письменной части, подают заявку повторно в следующем экзаменационном периоде."
+    },
+    {
+      "id": "fc_tr_b2_28_8",
+      "front": "Çeldirici",
+      "ipa": "[çel-di-ri-Cİ]",
+      "partOfSpeech": "isim",
+      "backUz": "Chalg‘ituvchi test varianti (distraktor)",
+      "backRu": "Дистрактор, отвлекающий вариант ответа",
+      "example": "Güçlü çeldiriciler metindeki kelimeleri içerdiği hâlde anlamı tersine çevirerek dikkatsiz adayları yanıltır.",
+      "exampleUz": "Kuchli chalg‘ituvchi variantlar matndagi so‘zlarni o‘z ichiga olsa-da, ma’noni teskarisiga burib e’tiborsiz nomzodlarni adashtiradi.",
+      "exampleRu": "Сильные дистракторы используют слова из текста, но искажают смысл, вводя в заблуждение невнимательных кандидатов."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b2_28_m1",
+      "skillDomain": "reading",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Aday: Son TYS denememde okuma ve dinlemeden toplam 40 puan aldım, konuşmadan 17 aldım ama yazılı anlatımda 15 puanda kaldım. Toplam 72 puanım olduğu için C1 sertifikası alabilir miyim?",
+        "Danışman: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Rasmiy TYS baholash mezonlariga ko‘ra maslahatchining ham aniq, ham konstruktiv B2→C1 javobini tanlang:",
+      "textRu": "Выберите точный и конструктивный ответ консультанта в соответствии с официальными критериями TYS:",
+      "options": [
+        "Maalesef hayır; toplam puanınız 70'in üzerinde olsa da yazılı anlatımda 16 olan baraj puanını aşamadığınız takdirde belge verilmez. Önümüzdeki haftalarda cümle çeşitliliği, edilgen anlatım ve metin bütünlüğü üzerine öz değerlendirme yaparak bu bir puanlık farkı kolayca kapatabilirsiniz.",
+        "Elbette alabilirsiniz çünkü toplam puan 70'i geçtiği anda tek tek becerilerdeki baraj puanına artık bakılmaz.",
+        "C1 alamazsınız ama toplam puanınız 46'nın üzerinde olduğu için yazılı anlatımdan 15 alsanız bile B2 sertifikası otomatik olarak verilir.",
+        "Yazılı anlatım barajı 6 puan olduğu için zaten geçmişsiniz; yalnızca okuma anlamada çeldiricilere çalışmanız yeterlidir."
+      ],
+      "correctIndex": 0,
+      "explanation": "TYS qoidasiga ko‘ra istalgan bo‘lim minimal barajdan (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16) past bo‘lsa, umumiy ball 72 bo‘lsa ham na C1, na B2 sertifikati beriladi!",
+      "explanationRu": "По правилам TYS, если хотя бы один навык ниже минимума (Yazma 15 < 16), сертификат (ни C1, ни B2) не выдаётся независимо от общей суммы 72.",
+      "explanations": [
+        "To‘g‘ri! 15 < 16 baraj qoidasi ham aniq tushuntirilgan, ham yozuvni kuchaytirish yo‘li ko‘rsatilgan.",
+        "Umumiy ball yuqori bo‘lsa ham to‘rtala minimal baraj majburiy tekshiriladi.",
+        "B2 sertifikati uchun ham barcha 4 baraj (jumladan, Yazılı anlatım ≥16) bajarilishi shart.",
+        "6 ballik baraj yozma nutqqa emas, tinglab tushunishga tegishli."
+      ]
+    },
+    {
+      "id": "q_tr_b2_28_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Akademik turk tili va TYS ga oid har bir atamani uning aniq izohi bilan juftlang:",
+      "textRu": "Сопоставьте каждый термин академического турецкого и TYS с его точным определением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "doğrudan alıntı",
+          "right": "Boshqa muallif jumlasini qo‘shtirnoq ichida aynan o‘zgartirmay havola bilan keltirish"
+        },
+        {
+          "id": "p2",
+          "left": "dolaylı alıntı",
+          "right": "Manba fikrini o‘z so‘zlari bilan qayta ifodalab («yeniden ifade etme») havola berish"
+        },
+        {
+          "id": "p3",
+          "left": "hakem değerlendirmesi",
+          "right": "Ilmiy maqolani nashrdan oldin sohaning mustaqil mutaxassislari tomonidan taqrizdan o‘tkazish"
+        },
+        {
+          "id": "p4",
+          "left": "çeldirici",
+          "right": "Matndagi so‘zlarni o‘z ichiga olsa-da, ma’noni buzib nomzodni adashtiruvchi test varianti"
+        }
+      ],
+      "explanation": "«doğrudan alıntı» = aynan ko‘chirma, «dolaylı alıntı» = o‘z so‘zlari bilan havolali bayon, «hakem değerlendirmesi» = ilmiy peer review, «çeldirici» = test distraktori.",
+      "explanationRu": "«doğrudan alıntı» = прямая цитата, «dolaylı alıntı» = косвенное цитирование, «hakem değerlendirmesi» = рецензирование, «çeldirici» = дистрактор."
+    },
+    {
+      "id": "q_tr_b2_28_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi jumlalardan qaysi biri ilmiy maqola annotatsiyasi uchun «nesnel üslup», «edilgen anlatım» va «isimleştirme» talablariga eng mukammal javob beradi?",
+      "textRu": "Какое предложение наилучшим образом отвечает требованиям объективного стиля, пассивного изложения и номинализации для аннотации научной статьи?",
+      "options": [
+        "Bu çalışmada iki dilli öğrencilerin akademik söz varlığını geliştirme süreçleri incelenmiş ve sistemli özetleme uygulamasının anlama başarısını belirgin biçimde artırdığı ortaya konmuştur.",
+        "Ben bu makalede iki dilli öğrencileri inceledim ve bence özet yazmak harika bir şekilde herkese çok faydalı oluyor.",
+        "İki dilli öğrenciler akademik kelimeleri kesinlikle çok sevmiyorlar ama bence öğretmenler onları hemen zorlamalı.",
+        "Bu çalışmada ben bütün kaynaklardan doğrudan kopyaladım, dolayısıyla hiçbir dipnot düşmeye gerek görmedim."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda xolis uchinchi shaxs va majhul bayon («incelenmiş», «ortaya konmuştur»), otlashtirish («geliştirme süreçleri», «özetleme uygulamasının ... artırdığı») va ilmiy aniqlik mukammal birlashgan.",
+      "explanationRu": "В первом предложении образцово объединены объективный пассив («incelenmiş», «ortaya konmuştur») и академическая номинализация («geliştirme süreçleri», «uygulamasının ... artırdığı»).",
+      "explanations": [
+        "To‘g‘ri! «nesnel üslup», «edilgen anlatım» va «isimleştirme» talablari to‘liq bajarilgan.",
+        "«Ben ... inceledim» va «bence ... harika» — subyektiv kundalik so‘zlashuv uslubi.",
+        "Keskin va hissiy hukmlar («kesinlikle çok sevmiyorlar», «bence ... zorlamalı») ilmiy uslubga zid.",
+        "Manba ko‘rsatmasdan ko‘chirish «bilimsel etik» ni qo‘pol ravishda buzadi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b2_28_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: TYS «okuma anlama» matnida «Bu yeni düzenleme sektördeki tıkanıklığı açan bir anahtar oldu» jumlasidagi «anahtar» so‘zining ma’no turi qaysi va bu farqni bilish nimaga xizmat qiladi?",
+    "textRu": "Закрепление: какой тип значения имеет слово «anahtar» в предложении «Bu yeni düzenleme sektördeki tıkanıklığı açan bir anahtar oldu» и зачем важно различать его на TYS Okuma?",
+    "options": [
+      "«Mecaz» (ko‘chma ma’no: yechim vositasi); so‘zning asosiy va ko‘chma ma’nolarini farqlash kuchli «çeldirici» (chalg‘ituvchi variant) tuzog‘iga tushmaslikka yordam beradi",
+      "«Temel anlam» (eshik qulfini ochadigan metall kalit); TYS matnlarida so‘zlar har doim faqat lug‘atdagi birinchi ma’nosida keladi",
+      "«Doğrudan alıntı» (bevosita iqtibos); bu faqat ilmiy maqola oxiridagi adabiyotlar ro‘yxatida qo‘llanadi",
+      "«Baraj puanı» (o‘tish bali); bu faqat tinglab tushunish bo‘limidagi audioyozuvlarga tegishli"
+    ],
+    "correctIndex": 0,
+    "explanation": "«anahtar» ning «temel anlam» i metall kalit, bu gapda esa «muammoni hal qiluvchi asosiy yechim» («mecaz») ma’nosida kelgan. TYS «okuma anlama» da aynan «temel anlam» vs «yan anlam / mecaz» farqini sezish «çeldirici» larni «eleme yöntemi» bilan ajratishga yordam beradi.",
+    "explanationRu": "Основное значение слова «anahtar» — металлический ключ, а в данном контексте оно употреблено метафорически («mecaz» — ключевое решение). Различение прямого и переносного смысла защищает от дистракторов («çeldirici») на TYS Okuma.",
+    "explanations": [
+      "To‘g‘ri! Bu yerda «anahtar» ko‘chma ma’noda («mecaz») kelgan va buni anglash chalg‘ituvchi variantlardan himoya qiladi.",
+      "Gapda metall kalit haqida emas, sohadagi muammoning yechimi haqida so‘z bormoqda.",
+      "«Doğrudan alıntı» ma’no turi emas, iqtibos keltirish usulidir.",
+      "«Baraj puanı» — imtihonning minimal o‘tish bali atamasi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "hakem",
+      "turkishMeaningUz": "ilmiy jurnal taqrizchisi (peer reviewer) yoki sport hakami",
+      "turkishMeaningRu": "рецензент научного журнала или спортивный арбитр",
+      "uzbekLookalike": "hokim",
+      "uzbekMeaning": "shahar yoki viloyat rahbari (TR: belediye başkanı / vali)",
+      "exampleTr": "Makalemiz, alanında uzman iki bağımsız akademisyenin hakem değerlendirmesinden başarıyla geçti."
+    },
+    {
+      "turkish": "bildiri",
+      "turkishMeaningUz": "ilmiy konferensiya yoki kongressdagi rasmiy ma’ruza (doklad)",
+      "turkishMeaningRu": "научный доклад на конференции или конгрессе",
+      "uzbekLookalike": "bildirish / bildirishnoma",
+      "uzbekMeaning": "oddiy xabar, ogohlantirish yoki e’lon (TR: bildirim / duyuru)",
+      "exampleTr": "Genç araştırmacı, Ankara'daki dil bilimi kongresinde saha bulgularını sözlü bildiri olarak sundu."
+    }
+  ],
+  "coversAuditGaps": [
+    "B2-to-C1 academic Turkish transition: objective register (nesnel üslup), passive scientific discourse (edilgen anlatım), nominalization (isimleştirme), and academic citation ethics (doğrudan/dolaylı alıntı, metin içi atıf, dipnot düşmek)",
+    "Official TYS (Yunus Emre Enstitüsü) B2/C1 assessment criteria, mandatory 4-skill minimum thresholds (8/6/16/16), distractor elimination (çeldirici / eleme yöntemi), and structured self-evaluation"
+  ],
+  "culturalNoteUz": "Turkiya universitetlarida magistratura va doktorantura bosqichida ilmiy maqolalar ko‘pincha «çift kör hakemlik» (ikki tomonlama anonim taqriz — muallif va taqrizchi bir-birining ismini bilmaydi) tizimi orqali baholanadi; shuning uchun «bilimsel etik» va «metin içi atıf» qoidalariga qat’iy amal qilish akademik nufuzning asosiy mezonidir.",
+  "culturalNoteRu": "В турецких вузах на уровне магистратуры и докторантуры научные статьи обычно проходят двойное слепое рецензирование («çift kör hakemlik» — автор и рецензенты анонимны друг для друга), поэтому строгое соблюдение научной этики и правил цитирования является ключевым критерием академической репутации.",
+  "reviewStatus": "published"
+}

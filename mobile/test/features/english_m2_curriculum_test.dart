@@ -59,7 +59,7 @@ void main() {
 
       final engCourse = seedCourses.firstWhere((c) => c.id == 'course_eng_01');
       expect(engCourse.lessons.first, 'lesson_eng_listening_01');
-      expect(engCourse.lessons.length, 33);
+      expect(engCourse.lessons.length, 53);
       for (final a1Id in a1LessonsData.keys) {
         expect(engCourse.lessons, contains(a1Id));
       }
@@ -587,7 +587,9 @@ void main() {
       await tester.pumpAndSettle();
 
       // Step 2: listening MCQ (skill_eng_listening)
-      await tester.tap(find.text('20:30'));
+      final opt2030 = find.text('20:30');
+      await tester.ensureVisible(opt2030);
+      await tester.tap(opt2030);
       await tester.pumpAndSettle();
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
@@ -818,7 +820,10 @@ void main() {
       await container.read(courseStateNotifierProvider.notifier).selectCourse('course_eng_01');
       await container.read(lessonSessionNotifierProvider.notifier).startLesson('lesson_eng_a1_exit');
 
-      final exitReinf = a1LessonsData['lesson_eng_a1_exit']!.reinforcementExercise;
+      final exitReinf = container
+          .read(lessonSessionNotifierProvider)
+          .lesson!
+          .reinforcementExercise;
       await tester.pumpWidget(
         UncontrolledProviderScope(
           container: container,
@@ -856,7 +861,9 @@ void main() {
       expect(find.text('Waiter: «Good afternoon! What would you like?»'), findsOneWidget);
       expect(tester.takeException(), isNull);
 
-      await tester.tap(find.text('A cup of green tea and a sandwich, please.'));
+      final teaOpt = find.text('A cup of green tea and a sandwich, please.');
+      await tester.ensureVisible(teaOpt);
+      await tester.tap(teaOpt);
       await tester.pumpAndSettle();
       final checkRuBtn = find.text('Проверить ответ');
       await tester.ensureVisible(checkRuBtn);

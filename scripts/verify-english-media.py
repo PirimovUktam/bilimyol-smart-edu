@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT_DIR = ROOT / "content" / "english"
 LEVEL_ORDER = ["a1", "a2", "b1", "b2", "c1", "c2"]
-REQUIRED_LEVELS = ("a1", "a2", "b1")
+REQUIRED_LEVELS = ("a1", "a2", "b1", "b2", "c1", "c2")
 CANONICAL_PATH_RE = re.compile(r"^/lesson-media/english/(?:[a-z0-9_-]+/)*[a-z0-9_-]+\.(wav|png)$")
 FORBIDDEN_SVG_TEXT_RE = re.compile(r"<(text|tspan|textPath)[\s>]", re.IGNORECASE)
 FORBIDDEN_PLACEHOLDER_RE = re.compile(r"\b(TBD|TODO|Lorem ipsum|Coming soon|Placeholder|Tez kunda)\b", re.IGNORECASE)
@@ -336,11 +336,6 @@ def verify_pubspec(approved_media: dict) -> list[str]:
         expected_entry = f"- assets/lesson_media/english/{subdir}/"
         if expected_entry not in pubspec_asset_lines:
             errors.append(f"mobile/pubspec.yaml missing '{expected_entry}'")
-
-    for deferred_lvl in ("b2", "c1", "c2"):
-        forbidden_entry = f"- assets/lesson_media/english/{deferred_lvl}/"
-        if forbidden_entry in pubspec_asset_lines:
-            errors.append(f"mobile/pubspec.yaml must not contain deferred entry '{forbidden_entry}'")
     return errors
 
 
@@ -1045,23 +1040,24 @@ def verify_curriculum_and_skeleton(
         errors.append("placement-questions.json documentType must be 'placement_bank'")
     if placement_doc.get("courseId") != "course_eng_01":
         errors.append("placement-questions.json courseId must be 'course_eng_01'")
-    if placement_doc.get("cefrRange") != ["A1", "A2", "B1"]:
-        errors.append("placement-questions.json cefrRange must be ['A1', 'A2', 'B1']")
+    if placement_doc.get("cefrRange") != ["A1", "A2", "B1", "B2", "C1", "C2"]:
+        errors.append("placement-questions.json cefrRange must be ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']")
 
     placement_audio_by_src = {
         item.get("canonicalSource"): item
         for item in placement_media_doc.get("audio", [])
         if item.get("kind") == "audio"
     }
-    if len(placement_audio_by_src) != 3:
-        errors.append(f"placement-media.json must define 3 audio items, got {len(placement_audio_by_src)}")
+    if len(placement_audio_by_src) != 6:
+        errors.append(f"placement-media.json must define 6 audio items, got {len(placement_audio_by_src)}")
 
     placement_qs = placement_doc.get("questions", [])
-    if len(placement_qs) != 12:
-        errors.append(f"placement-questions.json must contain 12 items, got {len(placement_qs)}")
+    if len(placement_qs) != 24:
+        errors.append(f"placement-questions.json must contain 24 items, got {len(placement_qs)}")
 
     expected_skills = ("skill_eng_vocab", "skill_eng_grammar", "skill_eng_listening", "skill_eng_reading")
-    expected_diff_by_cefr = {"A1": "easy", "A2": "medium", "B1": "hard"}
+    expected_diff_by_cefr = {"A1": "easy", "A2": "medium", "B1": "hard", "B2": "hard", "C1": "hard", "C2": "hard"}
+    all_cefr_set = {"A1", "A2", "B1", "B2", "C1", "C2"}
     skill_levels: dict[str, set[str]] = {s: set() for s in expected_skills}
     placement_ids: set[str] = set()
     placement_prompts_uz: dict[str, str] = {}
@@ -1089,8 +1085,8 @@ def verify_curriculum_and_skeleton(
 
         cefr = q.get("cefrLevel", "")
         diff = q.get("difficulty", "")
-        if cefr not in ("A1", "A2", "B1"):
-            errors.append(f"{owner}: invalid placement cefrLevel '{cefr}' (A1-B1 only)")
+        if cefr not in all_cefr_set:
+            errors.append(f"{owner}: invalid placement cefrLevel '{cefr}' (A1-C2 only)")
         elif expected_diff_by_cefr[cefr] != diff:
             errors.append(f"{owner}: cefrLevel '{cefr}' must pair with difficulty '{expected_diff_by_cefr[cefr]}', got '{diff}'")
 
@@ -1190,8 +1186,8 @@ def verify_curriculum_and_skeleton(
                 errors.append(f"{owner}: non-listening placement item must not include media or audioSimText")
 
     for skill_id in expected_skills:
-        if skill_levels[skill_id] != {"A1", "A2", "B1"}:
-            errors.append(f"placement-questions.json skill '{skill_id}' must cover A1/A2/B1, got {sorted(skill_levels[skill_id])}")
+        if skill_levels[skill_id] != all_cefr_set:
+            errors.append(f"placement-questions.json skill '{skill_id}' must cover A1..C2, got {sorted(skill_levels[skill_id])}")
     if len(distinct_correct_indices) < 3:
         errors.append(f"placement-questions.json correctIndex must span >= 3 positions, got {sorted(distinct_correct_indices)}")
 

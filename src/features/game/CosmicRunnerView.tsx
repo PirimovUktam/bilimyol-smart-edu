@@ -37,7 +37,7 @@ import {
   type RunnerStatus,
 } from "./gameEngine";
 import { drawRunnerScene } from "./gameScene";
-import { getRunnerFrameSounds, getRunnerResultSounds, isRunnerSoundEnabled, playRunnerSound, setRunnerSoundEnabled } from "./gameAudio";
+import { getRunnerFrameSounds, getRunnerResultSounds, isRunnerSoundEnabled, playRunnerSound, setRunnerSoundEnabled, suspendRunnerAudio } from "./gameAudio";
 
 const SECTOR_NAMES = [
   { uz: "Yorug‘lik bekati", ru: "Станция света" },
@@ -88,7 +88,7 @@ const formatNumber = (value: number, language: string) =>
     maximumFractionDigits: 0,
   }).format(Math.floor(value));
 
-export function CosmicRunnerView() {
+export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
   const { language } = useTranslation();
   const ru = language === "ru";
   const t = (uz: string, russian: string) => ru ? russian : uz;
@@ -193,13 +193,20 @@ export function CosmicRunnerView() {
 
   useEffect(() => {
     const onVisibilityChange = () => {
-      if (document.hidden && gameRef.current.status === "running") {
-        togglePause();
+      if (document.visibilityState === "hidden" || document.hidden) {
+        suspendRunnerAudio();
+        if (gameRef.current.status === "running") {
+          // Pause silently when tab becomes hidden so no pause sound leaks in background.
+          commit(toggleRunnerPause(gameRef.current));
+        }
       }
     };
     document.addEventListener("visibilitychange", onVisibilityChange);
-    return () => document.removeEventListener("visibilitychange", onVisibilityChange);
-  }, [togglePause]);
+    return () => {
+      document.removeEventListener("visibilitychange", onVisibilityChange);
+      suspendRunnerAudio();
+    };
+  }, [commit]);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -358,10 +365,22 @@ export function CosmicRunnerView() {
   return (
     <main className="game-page cosmic-game mx-auto w-full max-w-7xl px-4 py-5 sm:px-7 sm:py-8" aria-labelledby="game-title">
       <header className="cosmic-header">
-        <a href="/" className="cosmic-back-link">
+        <button
+          type="button"
+          onClick={() => {
+            suspendRunnerAudio();
+            if (onBack) {
+              onBack();
+            } else {
+              window.history.pushState(null, "", "/");
+              window.dispatchEvent(new PopStateEvent("popstate"));
+            }
+          }}
+          className="cosmic-back-link cursor-pointer border-0 bg-transparent"
+        >
           <ArrowLeft aria-hidden="true" className="size-4" />
           {t("BilimYo‘lga qaytish", "Вернуться в BilimYo‘l")}
-        </a>
+        </button>
         <span className="cosmic-brand-mark"><Orbit aria-hidden="true" className="size-4" /> BILIMYO‘L · ZIYO PARVOZI</span>
       </header>
 

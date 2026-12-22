@@ -1,0 +1,1395 @@
+{
+  "id": "lesson_tr_b2_27",
+  "skillId": "skill_tr_speaking",
+  "skillDomain": "speaking",
+  "cefrLevel": "B2",
+  "estimatedMinutes": 28,
+  "episodeTitle": "27-qism · Korporativ taqdimot va Q&A sessiyasi: sahna mahorati va vizual sharh",
+  "title": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+  "titleRu": "Проведение презентации (sunum): вступление, ссылки на визуальные данные и вопросы аудитории",
+  "summary": "Professional turkcha taqdimot (sunum) tuzilmasi: rasmiy kirish va mavzu doirasini belgilash (sözlerime başlamadan önce, çerçeve çizmek, akış planı), slayd va grafik-sxemalarga ishora qilish (ekranda gördüğünüz gibi, şemada görüldüğü üzere, vurgulanan kısım, bir sonraki slayta geçmek), sahna mahorati va nutq ritmini boshqarish (sahne hâkimiyeti, nefes kontrolü, es vermek, tempoyu ayarlamak, ara özet) hamda auditoriya savollarini (Q&A) diplomatik boshqarish (yerinde bir soru, soruyu yinelemek, soruyu açmak, netleştirmek, kapsam dışında, oturum sonrasında).",
+  "summaryRu": "Структура профессиональной презентации на турецком языке: официальное вступление и очерчивание рамок темы (sözlerime başlamadan önce, çerçeve çizmek, akış planı), ссылки на слайды и схемы (ekranda gördüğünüz gibi, şemada görüldüğü üzere, vurgulanan kısım, bir sonraki slayta geçmek), владение сценой и темпом речи (sahne hâkimiyeti, nefes kontrolü, es vermek, tempoyu ayarlamak, ara özet), а также дипломатичное ведение сессии вопросов и ответов (yerinde bir soru, soruyu yinelemek, soruyu açmak, netleştirmek, kapsam dışında, oturum sonrasında).",
+  "canDoUz": "Ishxona yoki akademik konferensiyada turk tilida tizimli taqdimot (sunum) boshlay olaman, infografika va jarayon sxemalaridagi muhim nuqtalarga aniq ishora qila olaman, nutq sur’ati va pauzalarni boshqarib reglamentga rioya qila olaman hamda auditoriyaning murakkab yoki mavzudan tashqari savollariga xushmuomala va aniq javob bera olaman.",
+  "canDoRu": "Могу проводить структурированную презентацию на турецком языке на деловой встрече или конференции, точно ссылаться на графики и схемы, управлять темпом речи и регламентом, а также уверенно и дипломатично отвечать на сложные или выходящие за рамки темы вопросы аудитории.",
+  "sceneVisualId": "scene_workplace_meeting",
+  "sceneVisualAltUz": "Zamonaviy korporativ majlislar zalida ma’ruzachi katta ekrandagi jarayon sxemasi va grafik ustida taqdimot o‘tkazmoqda, moderator va hamkasblar savol-javobda faol ishtirok etmoqda.",
+  "sceneVisualAltRu": "В современном конференц-зале докладчик проводит презентацию у большого экрана со схемой процесса и графиком, а модератор и коллеги активно участвуют в сессии вопросов и ответов.",
+  "hookUz": "Slaydlaringiz mukammal tayyorlangan bo‘lsa ham, taqdimotning haqiqiy ta’siri ekrandagi matnni shunchaki o‘qishda emas, balki auditoriya bilan jonli muloqot o‘rnatish, grafikdagi muhim nuqtaga aniq ishora berish va kutilmagan savollarni xotirjam boshqarishda namoyon bo‘ladi! Bugun Istanbuldagi «Yeşil Lojistik 2026» korporativ majlisida Selin, Kerem va Derya bilan birga kirishdan tortib Q&A sessiyasigacha bo‘lgan barcha B2 taqdimot qoliplarini amalda o‘zlashtiramiz.",
+  "hookRu": "Даже безупречные слайды не спасут выступление, если просто читать текст с экрана: успех презентации строится на контакте с залом, точных отсылках к визуальным данным и уверенном ведении сессии вопросов и ответов. Сегодня на корпоративном совещании «Yeşil Lojistik 2026» в Стамбуле вместе с Селин, Керемом и Дерьёй освоим все речевые модели презентации уровня B2 — от вступления до Q&A.",
+  "dialogueAudioId": "audio_tr_b2_27",
+  "dialogueLines": [
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Değerli meslektaşlarım, üçüncü çeyrek değerlendirme toplantımıza hoş geldiniz. Bugünkü oturumda sürdürülebilir dağıtım pilotunu ele alıyoruz; yoğun gündem nedeniyle tüm konuşmacılardan on beş dakikalık süreye uymaları rica edilmektedir. Selin Hanım, başlamadan önce slaytlarınızı tasarım ekibine sadeleştirtip projeksiyon bağlantısını kontrol ettirdiğiniz için teşekkür ederiz; söz sizde.",
+      "uz": "Hurmatli hamkasblar, uchinchi chorak yakunlari bo‘yicha yig‘ilishimizga xush kelibsiz. Bugungi sessiyada barqaror yetkazib berish tajriba loyihasini ko‘rib chiqamiz; tig‘iz kun tartibi sababli barcha ma’ruzachilardan o‘n besh daqiqalik reglamentga rioya qilishlari so‘raladi. Selin xonim, boshlashdan oldin slaydlaringizni dizayn jamoasiga soddalashtirtirib, proyektor ulanishini tekshirtirganingiz uchun rahmat; so‘z sizda.",
+      "ru": "Уважаемые коллеги, добро пожаловать на итоговое совещание за третий квартал. На сегодняшней сессии мы рассматриваем пилотный проект устойчивой доставки; из-за плотной повестки всех докладчиков просят укладываться в пятнадцатиминутный регламент. Селин-ханым, спасибо, что заранее поручили команде дизайна упростить слайды и проверили подключение проектора; вам слово."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok teşekkürler, Kerem Bey. Sözlerime başlamadan önce bu pilot çalışmaya emek veren tüm saha ekiplerine teşekkür etmek isterim. Kısaca kendimi tanıtayım: ben Selin Aydın, lojistik dönüşüm koordinatörüyüm. Kapak slaydımızın hemen ardından içindekiler sayfasında gördüğünüz akış planı doğrultusunda önce ana hatlarıyla çerçeve çizeceğim, ardından saha bulgularını paylaşıp önerilerimizi tartışmaya açacağım.",
+      "uz": "Katta rahmat, Kerem bey. So‘zimni boshlashdan oldin ushbu tajriba loyihasiga hissa qo‘shgan barcha joylardagi jamoalarga minnatdorlik bildirmoqchiman. Qisqacha o‘zimni tanishtiray: men Selin Aydin, logistika transformatsiyasi koordinatoriman. Sarlavha slaydimizdan so‘ng mundarija sahifasida ko‘rib turgan rejamiz asosida avval umumiy jihatlari bilan mavzu doirasini belgilab beraman, so‘ngra amaliy natijalarni ulashib, takliflarimizni muhokamaga qo‘yaman.",
+      "ru": "Большое спасибо, Керем-бей. Прежде чем начать выступление, хочу поблагодарить все полевые команды, вложившие труд в этот пилотный проект. Кратко представлюсь: я Селин Айдын, координатор трансформации логистики. Сразу после титульного слайда согласно плану в содержании я сначала в общих чертах обрисую рамки темы, затем поделюсь результатами и вынесу наши предложения на обсуждение."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Şimdi izninizle bir sonraki slayta geçip konuya giriş yapalım. Ekranda gördüğünüz gibi karmaşık nakliye giderlerini tek sayfalık bir infografik biçiminde görselleştirdik. Şemada görüldüğü üzere siparişi toplama, elektrikli araçla sevk ve teslimat onayı üç adımda ilerliyor; koyu yeşille vurgulanan kısım, üçüncü çeyrekte yakıt maliyetinin yüzde yirmi sekiz, gecikme oranının ise yüzde otuz dört düştüğünü açıkça gösteriyor.",
+      "uz": "Endi ruxsatingiz bilan keyingi slaydga o‘tib, asosiy mavzuga kirish qilaylik. Ekranda ko‘rib turganingizdek, murakkab tashish xarajatlarini bir sahifali infografika shaklida vizuallashtirdik. Sxemada ko‘rsatilganidek, buyurtmani jamlash, elektr transportda jo‘natish va yetkazib berish tasdig‘i uch bosqichda kechadi; to‘q yashil rangda ajratib ko‘rsatilgan qism uchinchi chorakda yonilg‘i xarajati yigirma sakkiz foizga, kechikish ulushi esa o‘ttiz to‘rt foizga kamayganini yaqqol ko‘rsatmoqda.",
+      "ru": "Теперь с вашего позволения перейдём к следующему слайду и начнём изложение темы. Как вы видите на экране, мы визуализировали сложные транспортные расходы в виде одностраничной инфографики. Как видно на схеме, сбор заказа, отправка электротранспортом и подтверждение доставки идут в три этапа; выделенная тёмно-зелёным часть наглядно показывает снижение расходов на топливо на двадцать восемь процентов и доли задержек на тридцать четыре процента в третьем квартале."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kısa bir moderatör notu eklememe izin verin: slaytlarınızda her ekrana beşten fazla madde işareti doldurmak yerine birkaç anahtar kelime ve sade bir akış şeması kullanmanız gerçekten güçlü bir görsel destek olmuş. Ne var ki birçok kurumsal sunumda aşırı slayt geçişi yüzünden izleyicinin dikkati dağılıyor; oysaki siz lazer işaretçiyle yalnızca kritik veriye odaklanarak dikkatleri toplamayı başardınız.",
+      "uz": "Qisqa moderator izohi qo‘shishimga ruxsat bering: slaydlaringizda har bir ekranni beshtadan ortiq ro‘yxat bandi bilan to‘ldirish o‘rniga bir nechta kalit so‘z va sodda jarayon sxemasidan foydalanganingiz haqiqatan ham kuchli vizual tayanch bo‘lgan. Biroq ko‘plab korporativ taqdimotlarda haddan ortiq slayd animatsiyalari sababli tinglovchi diqqati bo‘linadi; vaholanki, siz lazer ko‘rsatkich bilan faqat eng muhim ma’lumotga urg‘u berib, barchaning diqqatini jamlashga muvaffaq bo‘ldingiz.",
+      "ru": "Позвольте короткую ремарку модератора: то, что вместо перегрузки слайда более чем пятью пунктами списка вы оставили несколько ключевых слов и простую блок-схему, стало отличной визуальной опорой. Однако на многих корпоративных презентациях излишние переходы между слайдами рассеивают внимание; вы же с помощью лазерной указки сфокусировали зал исключительно на ключевых данных."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Nazik değerlendirmeniz için teşekkürler. İkinci alt başlığa geçiş yapmadan önce kısa bir ara özet sunayım: İzmir depomuzdan verdiğimiz somut örnek, elektrikli filonun kısa menzilli şehir içi rotalarda kârlı olduğunu kanıtladı. Şimdi kapanışı yaparken üç temel hedefi hatırlatmak istiyorum: şarj altyapısını genişletmek, rota yazılımını güncellemek ve ekibi eğitmek. Dinlediğiniz için teşekkür ederim; paylaşmak istediğiniz bir yorum veya sorusu olan var mı?",
+      "uz": "Lutfan bildirgan bahoingiz uchun rahmat. Ikkinchi kichik sarlavhaga o‘tishdan oldin qisqa oraliq xulosa keltiray: Izmir omborimizdan keltirgan aniq misolimiz elektr avtoparki qisqa masofali shahar ichi yo‘nalishlarida foydali ekanini isbotladi. Endi taqdimotni yakunlar ekanman, uchta asosiy maqsadni eslatib o‘tmoqchiman: quvvatlash infratuzilmasini kengaytirish, marshrut dasturini yangilash va jamoani o‘qitish. Tinglaganingiz uchun rahmat; bildirmoqchi bo‘lgan fikringiz yoki savoli borlar bormi?",
+      "ru": "Благодарю за тёплую оценку. Прежде чем перейти ко второму подзаголовку, сделаю короткое промежуточное резюме: конкретный пример нашего склада в Измире доказал рентабельность электропарка на коротких городских маршрутах. Завершая выступление, напомню три главные цели: расширение зарядной инфраструктуры, обновление ПО маршрутизации и обучение команды. Спасибо за внимание; есть ли у кого-нибудь комментарии или вопросы?"
+    },
+    {
+      "speaker": "Derya",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Merhaba, ben veri analiz biriminden Derya; el kaldırıp söz istedim çünkü paylaştığınız süreç diyagramında kafama takılan bir ayrıntı var. Üçüncü çeyrekteki yüzde otuz dörtlük gecikme düşüşü yalnızca yurt içi depoları mı kapsıyor, yoksa gümrük kaynaklı sınır ötesi beklemeler de aynı ölçekte mi hesaplandı?",
+      "uz": "Salom, men ma’lumotlar tahlili bo‘limidan Deryaman; qo‘l ko‘tarib so‘z so‘radim, chunki siz ko‘rsatgan jarayon diagrammasida meni o‘ylantirgan bir tafsilot bor. Uchinchi chorakdagi o‘ttiz to‘rt foizlik kechikish kamayishi faqat ichki omborlarni qamrab oladimi yoki bojxona sababli chegara orti kutishlari ham xuddi shu shkalada hisoblandimi?",
+      "ru": "Здравствуйте, я Дерья из отдела анализа данных; я подняла руку и попросила слова, потому что меня заинтересовала одна деталь на вашей диаграмме процесса. Снижение задержек на тридцать четыре процента в третьем квартале относится только к внутренним складам, или простои на границе из-за таможни тоже учтены в том же масштабе?"
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Gerçekten çok yerinde bir soru, Derya Hanım. Arka sıralardaki arkadaşlarımızın da duyması için soruyu yineleyeyim: Derya Hanım, yüzde otuz dörtlük iyileşmenin gümrük beklemelerini kapsayıp kapsamadığını sordu. Hemen netleştireyim: ekrandaki veriler yalnızca yurt içi şehir içi dağıtım ağından derlenmiştir; buna karşılık gümrük süreçleri ayrı bir dış ticaret göstergesi olarak izlenmektedir. Sorunuzu biraz daha açabilir misiniz, özellikle hangi sınır kapısı verisini merak ediyordunuz?",
+      "uz": "Haqiqatan ham juda o‘rinli savol, Derya xonim. Orqa qatorlardagi hamkasblarimiz ham eshitishi uchun savolni takrorlay: Derya xonim o‘ttiz to‘rt foizlik yaxshilanish bojxona kutishlarini ham o‘z ichiga oladimi-yo‘qmi deb so‘radilar. Darhol aniqlashtiray: ekrandagi ma’lumotlar faqat ichki shahar ichi tarqatish tarmog‘idan jamlangan; bunga qarama-qarshi ravishda bojxona jarayonlari alohida tashqi savdo ko‘rsatkichi sifatida kuzatiladi. Savolingizni biroz kengaytirib bera olasizmi, ayniqsa qaysi chegara punkti ma’lumotlari sizni qiziqtirayotgan edi?",
+      "ru": "Действительно очень уместный вопрос, Дерья-ханым. Повторю вопрос, чтобы слышали коллеги в задних рядах: Дерья-ханым спросила, включает ли улучшение на тридцать четыре процента таможенные задержки. Сразу проясню: данные на экране собраны только по внутренней городской сети доставки; напротив, таможенные процессы отслеживаются как отдельный показатель внешней торговли. Не могли бы вы немного уточнить вопрос — данные какого именно пограничного пункта вас интересуют?"
+    },
+    {
+      "speaker": "Derya",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Teşekkür ederim. Ben özellikle Balkan koridorundaki uluslararası soğuk zincir sevkiyatlarında elektrikli tırların şarj süresinin maliyete nasıl yansıyacağı konusunda biraz detaya inmek istemiştim.",
+      "uz": "Rahmat. Men ayniqsa Bolqon yo‘lagidagi xalqaro sovuq zanjir yuk tashishlarida elektr yuk mashinalarini quvvatlash vaqti xarajatga qanday ta’sir qilishi bo‘yicha biroz tafsilotga chuqurlashmoqchi edim.",
+      "ru": "Спасибо. Мне хотелось немного углубиться в детали того, как время зарядки электрофур отразится на себестоимости международных перевозок с холодовой цепью по Балканскому коридору."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Anlıyorum, uluslararası soğuk zincir taşımacılığı bu çeyrekteki şehir içi pilotumuzun kapsamı dışında kalıyor; dolayısıyla zamanı aşmamak adına şimdi fazla ayrıntıya girmek istemem. Ne var ki uzun menzilli elektrikli çekici testlerimiz kasım ayında tamamlandığı takdirde karşılaştırmalı tabloyu sizinle paylaşabiliriz. Dilerseniz oturum sonrasında ilk taslak hesaplamaları birlikte inceleyelim.",
+      "uz": "Tushundim, xalqaro sovuq zanjir tashishlari ushbu chorakdagi shahar ichi tajriba loyihamiz doirasidan tashqarida qoladi; shu bois vaqtdan oshib ketmaslik uchun hozir mayda tafsilotlarga kirishmoqchi emasman. Biroq uzoq masofali elektr shatakchi sinovlarimiz noyabr oyida yakunlangan taqdirda qiyosiy jadvalni siz bilan ulasha olamiz. Xohlasangiz, sessiyadan keyin dastlabki hisob-kitoblarni birga ko‘rib chiqaylik.",
+      "ru": "Понимаю, международные перевозки с холодовой цепью выходят за рамки нашего городского пилота в этом квартале, поэтому, чтобы не превысить время, не буду сейчас вдаваться в подробности. Однако при условии завершения испытаний магистральных электротягачей в ноябре мы сможем поделиться сравнительной таблицей. Если хотите, давайте вместе посмотрим предварительные расчёты после сессии."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika bir yönlendirme oldu, Selin Hanım; böylece oturum konu dışı tartışmalara kaymadan tam zamanında ilerliyor. Değerli katkınız için size de teşekkür ederiz, Derya Hanım. Bu arada çevrim içi katılımcılarımız ekran paylaşımı sırasında açtığımız etkileşimli ankette ikinci aşamaya yüzde seksen dört oranında destek verdiler.",
+      "uz": "Juda ajoyib boshqaruv bo‘ldi, Selin xonim; shu tariqa sessiya mavzudan tashqari bahslarga og‘ib ketmasdan aniq vaqtida davom etmoqda. Qimmatli mulohazangiz uchun sizga ham rahmat, Derya xonim. Aytgancha, onlayn ishtirokchilarimiz ekranni ulashish chog‘ida ochgan interaktiv so‘rovnomamizda ikkinchi bosqichni sakson to‘rt foiz bilan qo‘llab-quvvatladilar.",
+      "ru": "Прекрасная модерация, Селин-ханым; благодаря этому сессия идёт строго по времени и не уходит в дискуссии не по теме. Спасибо и вам за ценный вклад, Дерья-ханым. Кстати, онлайн-участники в интерактивном опросе во время демонстрации экрана поддержали второй этап на восемьдесят четыре процента."
+    },
+    {
+      "speaker": "Derya",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bence bu yüksek etkileşim, yalnızca verilerin gücünden değil sunum tekniğinizden de kaynaklanıyor. İlk dakikalarda en deneyimli konuşmacılar bile kürsü heyecanı yaşayabilir; oysaki siz doğru nefes kontrolü, dengeli jest ve mimikler, yerli yerinde duraksamalar ve kısa esler vererek tempoyu harika ayarladınız, sahne hâkimiyetiniz ve akıcı anlatımınızla salonun ilgisini canlı tuttunuz.",
+      "uz": "Menimcha, bu yuqori faollik nafaqat ma’lumotlar kuchidan, balki taqdimot texnikangizdan ham kelib chiqmoqda. Dastlabki daqiqalarda eng tajribali ma’ruzachilar ham minbar hayajonini boshdan kechirishi mumkin; vaholanki, siz to‘g‘ri nafas boshqaruvi, me’yoriy qo‘l harakatlari va yuz ifodalari, o‘rinli to‘xtalishlar va qisqa pauzalar orqali sur’atni ajoyib sozladingiz, sahna mahoratingiz va ravon bayoningiz bilan zal qiziqishini so‘ndirmay ushlab turdingiz.",
+      "ru": "На мой взгляд, такая высокая вовлечённость связана не только с силой данных, но и с вашей техникой подачи. В первые минуты даже опытные спикеры могут испытывать волнение у трибуны; вы же благодаря правильному контролю дыхания, умеренным жестам и мимике, уместным паузам и коротким остановкам прекрасно отрегулировали темп и за счёт владения сценой и плавного изложения удержали живой интерес зала."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok mutlu oldum, gerçekten motive edici bir geri bildirim. Toplantıdan önce veri doğrulama kuruluna tüm rakamları son kez kontrol ettirip iki kez yüksek sesle prova yapmamın faydasını gördüm. Tüm slaytları ve kaynak tablolarını oturum sonrasında ortak klasöre yükleyeceğim; katılımınız ve katkılarınız için tekrar teşekkür ederim.",
+      "uz": "Juda xursand bo‘ldim, haqiqatan ham ruhlantiruvchi fikr-mulohaza. Yig‘ilishdan oldin ma’lumotlarni tasdiqlash kengashiga barcha raqamlarni so‘nggi bor tekshirtirib, ikki marta ovoz chiqarib mashq qilganimning foydasini ko‘rdim. Barcha slaydlar va manba jadvallarini sessiyadan so‘ng umumiy jildga yuklayman; ishtirokingiz va mulohazalaringiz uchun yana bir bor rahmat.",
+      "ru": "Мне очень приятно, по-настоящему вдохновляющая обратная связь. Мне очень помогло то, что перед встречей я отдала все цифры на финальную проверку совету по валидации данных и дважды отрепетировала речь вслух. После сессии я загружу все слайды и исходные таблицы в общую папку; ещё раз спасибо за участие и ваши дополнения."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b2_27_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Korporativ taqdimot dialogiga ko‘ra Selin Deryaning xalqaro sovuq zanjir tashishlari haqidagi savolini qanday boshqardi va onlayn auditoriya so‘rovnomasi qanday natija berdi?",
+    "textRu": "Как Селин отреагировала на вопрос Дерьи о международных перевозках с холодовой цепью и каков результат онлайн-опроса согласно диалогу?",
+    "options": [
+      "U savolni takrorlab ichki tarmoq ma’lumotlarini aniqlashtirdi, xalqaro yo‘nalish tajriba loyihasi doirasidan tashqarida ekanini aytib sessiyadan keyin ko‘rib chiqishni taklif qildi; onlayn ishtirokchilarning 84% i 2-bosqichni qo‘llab-quvvatladi",
+      "U darhol Bolqon yo‘lagi bo‘yicha 10 daqiqalik qo‘shimcha jadval ochib reglamentdan chiqib ketdi; onlayn ishtirokchilarning 34% i loyihaga qarshi ovoz berdi",
+      "U Deryaning savolini mavzudan tashqari deb rad etdi va bojxona ma’lumotlari uchinchi chorak jadvaliga kiritilganini tasdiqladi; 28% onlayn ishtirokchi 2-bosqichni ma’qulladi",
+      "Kerem texnik nosozlik sababli ekran ulashishni yopdi va barcha savollarni keyingi oydagi majlisga qoldirdi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Selin avval «soruyu yineleyeyim» deb savolni zal uchun takrorladi, ma’lumotlar faqat ichki tarqatish tarmog‘iga tegishli ekanini aniqlashtirdi, xalqaro sovuq zanjir «kapsam dışında» ekanini aytib «oturum sonrasında» ko‘rishni taklif qildi; Kerem esa onlayn so‘rovnomada 84% qo‘llab-quvvatlash bo‘lganini aytdi.",
+    "explanationRu": "Селин повторила вопрос для зала, уточнила, что данные касаются только внутренней городской сети, вежливо указала, что международная холодовая цепь выходит за рамки пилота («kapsam dışında»), и предложила обсудить расчёты после сессии; Керем сообщил о 84% поддержки онлайн-участников.",
+    "explanations": [
+      "To‘g‘ri! Savolni takrorlash, aniqlashtirish, doiradan tashqari qismini sessiyadan keyinga yo‘naltirish va 84% natija dialogga to‘liq mos.",
+      "34% — onlayn qarshi ovoz emas, balki 3-chorakdagi kechikish ulushining kamayish ko‘rsatkichi; Selin reglamentga qat’iy rioya qilgan.",
+      "28% — yonilg‘i xarajatining kamayishi; bojxona jarayonlari alohida ko‘rsatkichda kuzatiladi va Selin savolni hurmat bilan «yerinde bir soru» deb baholagan.",
+      "Ekran ulashish muammosiz ishlagan va interaktiv so‘rovnoma muvaffaqiyatli o‘tgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Sunum arxitekturasi · 4 bosqich",
+      "badgeRu": "Архитектура презентации · 4 этапа",
+      "title": "Taqdimotning oltin zanjiri: Kirish → Vizual sharh → Oraliq xulosa → Q&A",
+      "titleRu": "Золотая цепочка презентации: Вступление → Визуал → Резюме → Q&A",
+      "turkishText": "kapak slaydı → içindekiler / akış planı → çerçeve çizmek → ara özet → kapanışı yapmak",
+      "pronunciation": "«Sözlerime başlamadan önce... · Ana hatlarıyla... · Dinlediğiniz için teşekkür ederim»",
+      "uzExplanation": "B2 darajasidagi rasmiy taqdimot to‘rt aniq tayanchga quriladi: 1) «kendini tanıtmak», «sözlerime başlamadan önce» va «akış planı» bilan «çerçeve çizmek»; 2) har bir slaydda 5 tadan ko‘p «madde işareti» emas, balki «anahtar kelime» va «görsel destek» ishlatish; 3) bo‘limlar orasida «ara özet» va «somut örnek» berib «geçiş yapmak»; 4) «süreye uymak» va kuchli «kapanışı yapmak».",
+      "ruExplanation": "Презентация уровня B2 опирается на 4 шага: 1) представиться («kendini tanıtmak») и очертить рамки («çerçeve çizmek», «akış planı»); 2) на слайдах — ключевые слова и визуальная опора вместо простыней текста; 3) промежуточные резюме («ara özet») и конкретные примеры («somut örnek») при переходах; 4) соблюдение регламента («süreye uymak») и сильное завершение."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Vizual ma’lumotga ishora",
+      "badgeRu": "Ссылки на визуальные данные",
+      "title": "Grafik, sxema va slaydga tabiiy turkcha ishora qoliplari",
+      "titleRu": "Естественные турецкие формулы отсылки к слайдам и схемам",
+      "turkishText": "bir sonraki slayta geçmek · ekranda gördüğünüz gibi · şemada görüldüğü üzere · vurgulanan kısım · görselleştirmek · infografik · akış şeması · diyagram",
+      "pronunciation": "[ek-ran-DA gör-dü-yü-nüz gi-bi · şe-ma-DA gö-rül-dü-YÜ ü-ze-RE]",
+      "uzExplanation": "Slaydga o‘tayotganda «İzninizle bir sonraki slayta geçelim» deng. Grafik va jadvalni sharhlaganda esa «Ekranda gördüğünüz gibi...», «Şemada görüldüğü üzere...», «Koyu renkle vurgulanan kısım...» qoliplari nutqingizni darhol korporativ va akademik B2 darajasiga olib chiqadi. Onlayn majlisda «ekran paylaşımı», zalda esa «projeksiyon» va «lazer işaretçi» atamalari qo‘llanadi.",
+      "ruExplanation": "Для переключения используйте «İzninizle bir sonraki slayta geçelim». При комментировании графиков и таблиц опирайтесь на «Ekranda gördüğünüz gibi...», «Şemada görüldüğü üzere...», «... ile vurgulanan kısım». Для онлайн-встреч актуально «ekran paylaşımı», для зала — «projeksiyon» и «lazer işaretçi»."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "B2 Rasmiy sintaksis · Taqdimotda",
+      "badgeRu": "Синтаксис B2 в презентации",
+      "title": "Shaxssiz majhul (-Il-), ikki karra orttirma (-t-tır-) va rasmiy bog‘lovchilar",
+      "titleRu": "Безличный пассив, двойной каузатив и официальные союзы в докладе",
+      "turkishText": "şemada görüldüğü üzere ... hesaplanmaktadır  |  rakamları kurula kontrol ettirdik  |  ne var ki · buna karşılık · oysaki · -dığı takdirde",
+      "pronunciation": "«veriler derlenmiştir · sadeleştirtip · tamamlandığı takdirde»",
+      "uzExplanation": "Taqdimotda shaxsiy fikrni emas, jarayon va natijani oldinga chiqarish uchun majhul nisbat («veriler derlenmiştir», «süreye uymaları rica edilmektedir») va boshqa jamoaga bajartirilgan tayyorgarlik uchun orttirma/ikki karra orttirma («slaytları tasarım ekibine sadeleştirtmek», «rakamları kurula kontrol ettirmek») ishlatiladi. Ziddiyat va shart uchun «ne var ki», «oysaki», «buna karşılık» va «-dığı takdirde» bog‘lovchilari nutqni puxta bog‘laydi.",
+      "ruExplanation": "Чтобы выдвинуть на первый план данные и процесс, применяйте страдательный залог («veriler derlenmiştir», «rica edilmektedir»), а для делегированных действий — каузатив и двойной каузатив («sadeleştirtmek», «kontrol ettirmek»). Логические связки «ne var ki», «oysaki», «buna karşılık» и «-dığı takdirde» придают речи связность B2."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Q&A va sahna mahorati",
+      "badgeRu": "Q&A и владение сценой",
+      "title": "Auditoriya savollarini diplomatik boshqarish va nutq ritmi",
+      "titleRu": "Дипломатичное ведение Q&A и управление ритмом речи",
+      "turkishText": "sorusu olan var mı? · yerinde bir soru · soruyu yinelemek · soruyu açmak · netleştirmek · detaya inmek · kapsam dışında · konu dışı · oturum sonrasında",
+      "pronunciation": "«sahne hâkimiyeti · kürsü heyecanı · nefes kontrolü · es vermek · tempoyu ayarlamak»",
+      "uzExplanation": "Qiyin savol tushganda sarosimaga tushmang — 4 bosqichli taktika ishlating: 1) baholang («Çok yerinde bir soru»); 2) zal uchun takrorlang («soruyu yineleyeyim»); 3) kerak bo‘lsa aniqlashtiring («sorunuzu biraz açabilir misiniz?» / «hemen netleştireyim»); 4) reglamentdan chiqadigan yoki loyihaga kirmaydigan savolni xushmuomala yo‘naltiring («bu konu kapsam dışında kalıyor; dilerseniz oturum sonrasında görüşelim»).",
+      "ruExplanation": "При сложном вопросе держите 4-шаговый алгоритм: 1) поблагодарите («Çok yerinde bir soru»); 2) повторите для зала («soruyu yineleyeyim»); 3) уточните («sorunuzu biraz açabilir misiniz?» / «hemen netleştireyim»); 4) если вопрос не входит в рамки — мягко перенаправьте («kapsam dışında kalıyor; oturum sonrasında görüşelim»)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Sunum kalkalari",
+      "badgeRu": "Узбекский ↔ Турецкий · Презентационные кальки",
+      "title": "Taqdimotda uchraydigan o‘zbekcha kalkalarni tabiiy turkcha qoliplarga almashtiring",
+      "titleRu": "Замените узбекские презентационные кальки на естественные турецкие формулы",
+      "turkishText": "sunum yapmak · bir sonraki slayta geçmek · süreye uymak · söz istemek · tartışmaya açmak · soruyu yinelemek",
+      "pronunciation": "«slaydni o‘tkazmoq» ❌ slaydı geçirmek → ✅ bir sonraki slayta geçmek",
+      "uzExplanation": "O‘zbek tilidan to‘g‘ridan-to‘g‘ri tarjima qilinganda «taqdimot qilmoq» → *takdimat etmek* (❌, to‘g‘risi: «sunum yapmak»), «vaqtga rioya qilmoq» → *vakte uymak* (❌, to‘g‘risi: «süreye uymak»), «keyingi slaydga o‘tkazmoq» → *slaydı geçirmek* (❌, to‘g‘risi: «bir sonraki slayta geçmek»), «so‘z so‘ramoq» → *söz sormak* (❌, to‘g‘risi: «söz istemek»), «muhokamaga qo‘ymoq» → *müzakereye koymak* (❌, to‘g‘risi: «tartışmaya açmak») kalkalari yuzaga keladi.",
+      "ruExplanation": "Избегайте дословных калек: вместо *takdimat etmek* — «sunum yapmak», вместо *slaydı geçirmek* — «bir sonraki slayta geçmek», вместо *söz sormak* — «söz istemek», вместо *vakte uymak* — «süreye uymak», вместо *müzakereye koymak* — «tartışmaya açmak».",
+      "wrongUzbekTransfer": "Şimdi slaydı geçirip öneriyi müzakereye koyalım, söz soran var mı? (❌)",
+      "naturalTurkish": "Şimdi bir sonraki slayta geçip öneriyi tartışmaya açalım; söz isteyen veya sorusu olan var mı?"
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Sunum tuzoqlari!",
+      "badgeRu": "Ложные друзья · Ловушки презентации!",
+      "title": "es vermek ≠ es (aql/xotira) bermoq!  oturum ≠ choyxona o‘tirishi!",
+      "titleRu": "es vermek — сделать паузу (НЕ «дать память»!), oturum — сессия заседания!",
+      "turkishText": "cümle arasında es vermek  |  oturum sonrasında görüşmek  |  madde işareti",
+      "pronunciation": "[ES ver-mek = qisqa pauza olmoq · o-tu-RUM = rasmiy majlis sessiyasi]",
+      "uzExplanation": "1) O‘zbek tilida «es» — aql, xotira («esga tushmoq»), shuning uchun «es vermek» iborasini ko‘rgan talaba uni xotira bilan bog‘lab adashishi mumkin; turk tilida esa musiqiy pauza («es») atamasidan olingan «es vermek» — nutq orasida ongli qisqa pauza qilib nafas rostlash demakdir! 2) «oturum» o‘zbekcha do‘stlar davrasidagi «o‘tirish» (ziyofat) emas, balki konferensiya, parlament yoki ish yig‘ilishining rasmiy «sessiyasi»dir («oturum sonrasında» = sessiyadan so‘ng). 3) «madde» faqat kimyoviy modda emas, slayddagi ro‘yxat bandi («madde işareti») hamdir!",
+      "ruExplanation": "1) Узб. «es» означает «память/ум», но турецкое «es vermek» (от муз. паузы) значит «сделать короткую выразительную паузу в речи». 2) «oturum» — это не дружеские посиделки («o‘tirish»), а официальная сессия конференции или совещания («oturum sonrasında»). 3) «madde işareti» — маркер пункта списка (буллит), а не химическое вещество.",
+      "wrongUzbekTransfer": "Konuşurken dinleyicilere es verin ve akşamki oturumda çay içelim. (❌)",
+      "naturalTurkish": "Konuşurken cümle aralarında küçük esler verin; ayrıntıları ise oturum sonrasında birlikte konuşalım."
+    }
+  ],
+  "grammarLab": {
+    "title": "Taqdimot fe’l zanjiri: görsel → görselleş → görselleştir → görselleştiril → görselleştirildikçe",
+    "titleRu": "Словообразовательная цепочка: görsel → görselleş → görselleştir → görselleştiril → görselleştirildikçe",
+    "root": "görsel",
+    "rootMeaningUz": "vizual, ko‘rinishga oid",
+    "rootMeaningRu": "визуальный, наглядный",
+    "harmonyType": "2-way + 4-way + benzeşme (ş→t) + çatı",
+    "chain": [
+      {
+        "suffix": "-leş",
+        "surfaceForm": "görselleş",
+        "triggerVowel": "e (ince) → -leş (sifatdan o‘timsiz fe’l)",
+        "ruleNoteUz": "Ingichka «e» unlisidan keyin «-leş» qo‘shilib «vizual ko‘rinishga ega bo‘lmoq» ma’nosini beradi.",
+        "ruleNoteRu": "После мягкой «e» суффикс «-leş» образует непереходный глагол «становиться наглядным».",
+        "meaningUz": "vizuallashmoq",
+        "meaningRu": "становиться визуальным"
+      },
+      {
+        "suffix": "-tir",
+        "surfaceForm": "görselleştir",
+        "triggerVowel": "e (ince, düz) + ş→t (ünsüz benzeşmesi)",
+        "ruleNoteUz": "Jarangsiz «ş» dan keyin orttirma nisbat «-dir» emas, jarangsizlashib «-tir» bo‘ladi: «vizuallashtirmoq».",
+        "ruleNoteRu": "После глухой «ş» каузативный аффикс оглушается в «-tir»: «визуализировать».",
+        "meaningUz": "vizuallashtirmoq (grafik/sxemaga aylantirmoq)",
+        "meaningRu": "визуализировать"
+      },
+      {
+        "suffix": "-il",
+        "surfaceForm": "görselleştiril",
+        "triggerVowel": "i (ince, düz) → -il (majhul nisbat)",
+        "ruleNoteUz": "Majhul nisbat «-il» qo‘shilib akademik va korporativ bayonga xos xolis shakl («vizuallashtirilmoq») hosil bo‘ladi.",
+        "ruleNoteRu": "Страдательный залог «-il» формирует объективную форму «визуализироваться».",
+        "meaningUz": "vizuallashtirilmoq",
+        "meaningRu": "быть визуализированным"
+      },
+      {
+        "suffix": "-dikçe",
+        "surfaceForm": "görselleştirildikçe",
+        "triggerVowel": "i (ince) → -dikçe (ravishdosh: ...gani sari)",
+        "ruleNoteUz": "«-dikçe» ravishdoshi ikki jarayonning parallel o‘sishini bildiradi: «ma’lumotlar vizuallashtirilgani sari».",
+        "ruleNoteRu": "Деепричастие «-dikçe» передаёт соразмерность: «по мере того как данные визуализируются».",
+        "meaningUz": "vizuallashtirilgani sari",
+        "meaningRu": "по мере визуализации"
+      }
+    ],
+    "challengePromptUz": "«Murakkab byudjet ma’lumotlari sodda sxemalar bilan vizuallashtirilgani sari tinglovchilarning tushunishi osonlashadi» gapini to‘g‘ri shaklda yakunlang:",
+    "challengePromptRu": "Выберите грамматически точную форму для фразы «По мере того как сложные бюджетные данные визуализируются простыми схемами, аудитории легче их воспринимать»:",
+    "challengeStem": "Karmaşık bütçe verileri sade şemalarla ___ dinleyicilerin kavraması kolaylaşır.",
+    "challengeOptions": [
+      "görselleşdirildikçe",
+      "görselleştirildikçe",
+      "görselleştirdikçe",
+      "görselleştirıldıkça"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«ş» jarangsiz undoshidan keyin «-tir» (ünsüz benzeşmesi), majhul nisbat uchun «-il», ingichka «i» unlisiga mos ravishda «-dikçe» qo‘shiladi: «görselleştirildikçe».",
+    "explanationRu": "После глухой «ş» ставится «-tir», затем пассив «-il» и деепричастие по гармонии мягких гласных «-dikçe»: «görselleştirildikçe»."
+  },
+  "speaking": {
+    "scenario": "Korporativ yoki ilmiy yig‘ilishda grafik slaydni tanishtirib, auditoriyadan kelgan murakkab savolni diplomatik boshqarish",
+    "scenarioRu": "Представление слайда с графиком на деловой или научной встрече и дипломатичный ответ на сложный вопрос из зала",
+    "targetPhrase": "Şemada görüldüğü üzere elektrikli filo geçişi yakıt giderlerindeki belirgin düşüşü ortaya koymaktadır; şimdi kısa bir ara özetle önerilerimizi tartışmaya açmak istiyorum.",
+    "pronunciationGuide": "[şe-ma-DA gö-rül-dü-YÜ ü-ze-RE e-lek-trik-Lİ fi-lo ge-çi-şi ya-KIT gi-der-le-rin-de-ki be-lir-GİN dü-şü-şü or-ta-YA koy-mak-TA-dır · ŞİM-di kı-SA bir a-RA ö-ZET-le ö-ne-ri-le-ri-mi-Zİ tar-tış-ma-YA aç-MAK is-Tİ-yo-rum]",
+    "meaningUz": "Sxemada ko‘rsatilganidek, elektr avtoparkiga o‘tish yonilg‘i xarajatlaridagi sezilarli pasayishni namoyon etmoqda; endi qisqa oraliq xulosa bilan takliflarimizni muhokamaga qo‘ymoqchiman.",
+    "meaningRu": "Как видно на схеме, переход на электропарк наглядно показывает заметное снижение расходов на топливо; теперь я хочу с кратким промежуточным резюме вынести наши предложения на обсуждение.",
+    "roleplayPromptTr": "Sunumunuz için teşekkürler! Ekran paylaşımındaki akış şemasında vurgulanan üçüncü aşamayı biraz netleştirebilir misiniz? Ayrıca bu aşama yurt dışı şubelerin bütçesini de kapsıyor mu?",
+    "roleplayPromptUz": "Taqdimotingiz uchun rahmat! Ekranni ulashishdagi jarayon sxemasida ajratib ko‘rsatilgan uchinchi bosqichni biroz aniqlashtirib bera olasizmi? Shuningdek, bu bosqich xorijiy filiallar byudjetini ham qamrab oladimi?",
+    "roleplayPromptRu": "Спасибо за презентацию! Не могли бы вы немного прояснить третий этап, выделенный на блок-схеме при демонстрации экрана? Охватывает ли он также бюджет зарубежных филиалов?",
+    "modelReplies": [
+      "Çok yerinde bir soru, teşekkür ederim. Herkesin duyması için soruyu yineleyeyim: üçüncü aşamanın kapsamı ve yurt dışı bütçesi soruldu. Hemen netleştireyim: ekranda gördüğünüz akış şeması yalnızca yurt içi pilot şubeleri içermektedir; yurt dışı şubeler bu aşamada kapsam dışında bırakılmıştır. Dilerseniz uluslararası bütçe öngörülerini oturum sonrasında birlikte inceleyebiliriz.",
+      "Değerli katkınız için teşekkürler. Üçüncü aşamada vurgulanan kısım, teslimat süresini kısaltan yeni rota yazılımına geçiş sürecini gösteriyor. Ne var ki yurt dışı şubelerimizin mevzuatı farklı olduğundan o kalem bugünkü sunumun kapsamı dışında kalıyor; yerel pilot başarıyla tamamlandığı takdirde uluslararası aşamaya geçilecek."
+    ],
+    "tipsUz": [
+      "«Şemada görüldüğü üzere» [şe-ma-DA gö-rül-dü-YÜ ü-ze-RE] iborasidan keyin yarim soniya «es vermek» (qisqa pauza qilish) auditoriya nigohini ekranga qaratishga yordam beradi.",
+      "Q&A da savolni eshitiboq shoshilib javob berish o‘rniga avval «Yerinde bir soru» bilan qadrlang, nafas rostlang («nefes kontrolü») va so‘ngra «Hemen netleştireyim» bilan javobni boshlang."
+    ],
+    "tipsRu": [
+      "После вводного «Şemada görüldüğü üzere» делайте короткую паузу («es vermek») на полсекунды, чтобы слушатели успели перевести взгляд на график.",
+      "В блоке Q&A не отвечайте поспешно: сначала отметьте ценность вопроса («Yerinde bir soru»), выровняйте дыхание («nefes kontrolü») и чётко структурируйте ответ через «Hemen netleştireyim»."
+    ]
+  },
+  "reading": {
+    "title": "Etkili Kurumsal ve Akademik Sunumun Mimarisi: Görsel Destekten Soru-Cevap Yönetimine",
+    "titleRu": "Архитектура эффективной деловой и академической презентации: от визуальной опоры до управления вопросами",
+    "passageTr": "Çağdaş iş dünyasında ve üniversite sempozyumlarında bir araştırmanın ya da projenin değeri yalnızca elde edilen sonuçlarla değil, bu bulguların dinleyicilere ne kadar açık ve ikna edici biçimde aktarıldığıyla da ölçülür. İstanbul ve Ankara'daki çeşitli kurumlarda gerçekleştirilen yüz seksen kurumsal ve akademik sunumun iletişim uzmanlarına incelettirildiği 2026 tarihli bir alan araştırması, başarıyı belirleyen üç temel ekseni ortaya koymuştur: tutarlı yapılandırma, sade görsel destek ve soğukkanlı soru-cevap yönetimi.\n\nİlk eksen olan yapılandırma aşamasında, sunumun henüz ilk doksan saniyesinde dinleyiciyle güven bağı kurulması kritik önem taşır. Etkili konuşmacılar kapak slaydında kendilerini kısaca tanıttıktan sonra içindekiler bölümü üzerinden net bir akış planı sunar ve «sözlerime başlamadan önce» kalıbıyla konunun genel çerçevesini çizer. Araştırma verilerine göre ana hatlarıyla yol haritasını önceden paylaşan ve her alt başlık arasında kısa bir ara özet ile günlük yaşamdan somut örnekler veren konuşmacıların mesajları, izleyici tarafından yüzde kırk iki oranında daha yüksek doğrulukla hatırlanmaktadır. Ne var ki birçok sunumda slaytlar uzun paragraflar ve beşten fazla madde işareti ile doldurulduğu için dinleyici ekrandaki metni okumaya çalışırken konuşmacıdan kopmaktadır. Buna karşılık yalnızca seçilmiş anahtar kelimeler, sade bir infografik, anlaşılır bir diyagram ya da süreç adımlarını özetleyen bir akış şeması kullanıldığında görsel destek anlatımı gölgelemek yerine güçlendirir. «Ekranda gördüğünüz gibi», «şemada görüldüğü üzere» ve «vurgulanan kısım» gibi yönlendirici ifadeler ise hem yüz yüze salonlarda lazer işaretçiyle hem de çevrim içi toplantılarda ekran paylaşımı sırasında dikkati tam olarak hedef veriye taşır.\n\nİkinci eksen sahne hâkimiyeti ve ses yönetimidir. En deneyimli uzmanların bile oturum başında kürsü heyecanı yaşaması doğaldır; oysaki düzenli prova ve bilinçli nefes kontrolü sayesinde bu gerginlik hızla dengelenebilir. Araştırma, aşırı hızlı konuşmak yerine kritik bulgulardan sonra bilinçli duraksamalar yapan, cümle aralarında küçük esler vererek tempoyu ayarlayan ve ölçülü jest ile mimikler kullanan konuşmacıların salonun ilgisini canlı tutmada belirgin biçimde daha başarılı olduğunu göstermektedir. Ayrıca projeksiyon ve ses sisteminin oturum öncesinde teknik ekibe denetlettirilmesi, abartılı slayt geçişlerinden kaçınılması ve belirlenen süreye uyulması, konuşmacının profesyonelliğini doğrudan pekiştirir.\n\nÜçüncü ve en zorlayıcı eksen ise kapanışı yaptıktan sonra başlayan etkileşimli soru-cevap bölümüdür. «Dinlediğiniz için teşekkür ederim; sorusu olan var mı?» ifadesiyle konuyu tartışmaya açan konuşmacı, el kaldırıp söz isteyen dinleyicileri dikkatle dinlemeli ve gerekirse arka sıralar için soruyu yinelemelidir. Karmaşık bir soruda «yerinde bir soru» diyerek katkıyı takdir etmek, belirsiz noktaları «sorunuzu biraz açabilir misiniz?» biçiminde netleştirmek ve ana hedeften sapan veya kapsam dışında kalan konu dışı ayrıntıları nazikçe oturum sonrasına bırakmak, zaman yönetimini korur. Sonuç olarak görsel tasarım, akıcı anlatım ve diplomatik soru yönetimi bir bütün olarak ele alındığı takdirde, her sunum tek yönlü bir bilgi aktarımından çıkıp kalıcı bir etkileşime dönüşür.",
+    "question": {
+      "id": "q_tr_b2_27_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "180 ta korporativ va akademik taqdimot tahliliga bag‘ishlangan 2026-yilgi tadqiqotda muvaffaqiyatni belgilovchi qaysi uchta asosiy o‘q aniqlangan?",
+      "textRu": "Какие три основные оси успеха выявлены в исследовании 2026 года на основе анализа 180 деловых и академических презентаций?",
+      "options": [
+        "Izchil tuzilma (yapılandırma), sodda vizual tayanch (sade görsel destek) va xotirjam savol-javob boshqaruvi (soğukkanlı soru-cevap yönetimi)",
+        "Slaydlarga uzun xatboshilar joylashtirish, murakkab slayd animatsiyalari qo‘shish va savol-javob bo‘limini qisqartirish",
+        "Faqat baland ovozda tez gapirish, lazer ko‘rsatkichdan voz kechish va barcha byudjet jadvallarini bitta slaydda ko‘rsatish",
+        "Tinglovchilarga oldindan reja bermaslik, savollarni takrorlamaslik va faqat yuzma-yuz zallarda taqdimot qilish"
+      ],
+      "correctIndex": 0,
+      "explanation": "1-xatboshida muvaffaqiyatning uch asosiy o‘qi aniq keltirilgan: «tutarlı yapılandırma, sade görsel destek ve soğukkanlı soru-cevap yönetimi».",
+      "explanationRu": "В первом абзаце прямо названы три ключевые оси успеха: последовательная структура, лаконичная визуальная опора и хладнокровное управление сессией вопросов и ответов.",
+      "explanations": [
+        "To‘g‘ri! Uchala ustun matnning birinchi xatboshisida aynan shu tartibda ko‘rsatilgan.",
+        "Matn uzun xatboshilar va «abartılı» (ortiqcha) slayd o‘tishlarini aynan diqqatni bo‘luvchi xato sifatida tanqid qiladi.",
+        "Matnda tez gapirish o‘rniga «tempoyu ayarlamak» va «es vermek», lazer ko‘rsatkichdan esa o‘rinli foydalanish tavsiya etiladi.",
+        "Aksincha, yo‘l xaritasini oldindan ulashish eslab qolishni 42% ga oshirishi ta’kidlangan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b2_27_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matnga ko‘ra dastlabki 90 soniyada «akış planı» ni ulashish, oraliq xulosa («ara özet») va aniq misollar berish qanday o‘lchanadigan ta’sir ko‘rsatadi?",
+        "textRu": "Какой измеримый эффект согласно тексту даёт предварительный показ плана выступления, промежуточных резюме и конкретных примеров?",
+        "options": [
+          "Tinglovchilarning asosiy fikrlarni aniq eslab qolish darajasi 42 foizga yuqori bo‘ladi",
+          "Taqdimot vaqti ikki barobar uzayadi va savol-javobga vaqt qolmaydi",
+          "Slaydlardagi ro‘yxat bandlari sonini beshtadan oshirish zarurati tug‘iladi",
+          "Tinglovchilar ma’ruzachidan uzilib faqat ekrandagi matnni o‘qiy boshlaydi"
+        ],
+        "correctIndex": 0,
+        "explanation": "2-xatboshida yo‘l xaritasini oldindan ulashgan, oraliq xulosa va hayotiy misol bergan ma’ruzachilarning xabarlari «yüzde kırk iki oranında daha yüksek doğrulukla hatırlanmaktadır» deyilgan.",
+        "explanationRu": "Во втором абзаце указано, что сообщения спикеров, заранее дающих план, промежуточные резюме и конкретные примеры, запоминаются с точностью на 42% выше.",
+        "explanations": [
+          "To‘g‘ri! Matndagi aniq raqamli dalil: 42% yuqori aniqlikda eslab qolish.",
+          "Matnda vaqt uzayishi emas, aksincha tartibli tuzilma va reglamentga rioya qilish afzalligi yoritilgan.",
+          "Beshtadan ortiq «madde işareti» maqolada salbiy holat sifatida tilga olingan.",
+          "Ekranga yopishib qolish slaydlar uzun xatboshilar bilan to‘ldirilganda yuz beradi, reja va oraliq xulosa berganda emas."
+        ]
+      },
+      {
+        "id": "q_tr_b2_27_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matndagi uchinchi eksenga (savol-javob boshqaruviga) ko‘ra, taqdimot doirasidan tashqaridagi («kapsam dışında» / «konu dışı») savol berilganda ma’ruzachi qanday yo‘l tutishi kerak?",
+        "textRu": "Как согласно третьему разделу текста докладчику следует поступить с вопросом, выходящим за рамки темы («kapsam dışında» / «konu dışı»)?",
+        "options": [
+          "Savolni butunlay e’tiborsiz qoldirib darhol keyingi ma’ruzachiga so‘z berishi kerak",
+          "Hissani e’tirof etib, asosiy maqsaddan chetga chiqadigan tafsilotlarni xushmuomala tarzda sessiyadan keyingi suhbatga («oturum sonrasına») qoldirishi kerak",
+          "Reglamentni buzib bo‘lsa ham barcha chetki tafsilotlarni zaldagi barchaga batafsil tushuntirib berishi kerak",
+          "Savol bergan tinglovchidan mikrofonni olib, savolni yozma ariza bilan yuborishini talab qilishi kerak"
+        ],
+        "correctIndex": 1,
+        "explanation": "4-xatboshida «ana hedeften sapan veya kapsam dışında kalan konu dışı ayrıntıları nazikçe oturum sonrasına bırakmak, zaman yönetimini korur» deb aniq ko‘rsatilgan.",
+        "explanationRu": "В четвёртом абзаце сказано, что вежливый перенос подробностей, выходящих за рамки темы, на время после сессии сохраняет тайм-менеджмент.",
+        "explanations": [
+          "Savolni e’tiborsiz qoldirish diplomatik Q&A madaniyatiga zid; matn hissa uchun minnatdorlik bildirishni uqtiradi.",
+          "To‘g‘ri! Xushmuomalalik bilan «oturum sonrasına bırakmak» ham hurmatni, ham vaqt boshqaruvini saqlaydi.",
+          "Matn «süreye uyulması» va vaqt boshqaruvini saqlash muhimligini ta’kidlaydi.",
+          "Yozma ariza talab qilish haqida matnda umuman gapirilmagan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b2_27_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "Taqdimotda vizual sxemaga aniq ishora beruvchi rasmiy B2 turkcha gapni to‘g‘ri so‘z tartibida yig‘ing («Sxemada ko‘rsatilganidek, ajratib ko‘rsatilgan qism uchinchi chorakdagi o‘sishni aks ettiradi»):",
+      "textRu": "Соберите официальное турецкое предложение уровня B2 со ссылкой на визуальную схему в правильном порядке слов («Как видно на схеме, выделенная часть отражает рост в третьем квартале»):",
+      "orderedTokens": [
+        "Şemada",
+        "görüldüğü",
+        "üzere",
+        "vurgulanan",
+        "kısım",
+        "üçüncü",
+        "çeyrekteki",
+        "artışı",
+        "yansıtmaktadır"
+      ],
+      "acceptedAnswers": [
+        "Şemada görüldüğü üzere vurgulanan kısım üçüncü çeyrekteki artışı yansıtmaktadır",
+        "Şemada görüldüğü üzere vurgulanan kısım üçüncü çeyrekteki artışı yansıtmaktadır.",
+        "Şemada görüldüğü üzere, vurgulanan kısım üçüncü çeyrekteki artışı yansıtmaktadır",
+        "Şemada görüldüğü üzere, vurgulanan kısım üçüncü çeyrekteki artışı yansıtmaktadır."
+      ],
+      "explanation": "Kirish ishora qolipi («Şemada görüldüğü üzere») + ega («vurgulanan kısım») + aniq to‘ldiruvchi («üçüncü çeyrekteki artışı») + rasmiy kesim («yansıtmaktadır»).",
+      "explanationRu": "Вводная отсылка («Şemada görüldüğü üzere») + подлежащее («vurgulanan kısım») + прямое дополнение («üçüncü çeyrekteki artışı») + официальное сказуемое («yansıtmaktadır»).",
+      "wrongFeedback": "Gapni «Şemada görüldüğü üzere» kirish qolipi bilan boshlang, so‘ng «vurgulanan kısım» egasini qo‘ying va «artışı yansıtmaktadır» bilan yakunlang.",
+      "wrongFeedbackRu": "Начните с «Şemada görüldüğü üzere», затем поставьте подлежащее «vurgulanan kısım» и завершите «üçüncü çeyrekteki artışı yansıtmaktadır»."
+    },
+    "freePrompt": {
+      "id": "q_tr_b2_27_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 150,
+      "text": "Kamida 150 so‘zlik turkcha taqdimot nutqi ssenariysi («Yeşil Kampüs veya Dijital Kütüphane Projesi Sunumu ve Soru-Cevap Yönetimi») yozing. Matningizda quyidagi 4 qism aks etsin: 1) Rasmiy kirish, o‘zini tanishtirish va reja («sözlerime başlamadan önce», «akış planı», «çerçeve çizmek», «ana hatlarıyla»); 2) Vizual ma’lumotga ishora va aniq raqamli sharh («bir sonraki slayta geçmek», «ekranda gördüğünüz gibi» yoki «şemada görüldüğü üzere», «vurgulanan kısım», «infografik» / «akış şeması»); 3) Oraliq xulosa, hayotiy misol va reglamentga rioya («ara özet», «somut örnek», «süreye uymak», «kapanışı yapmak»); 4) Q&A yakuni va doiradan tashqari savolga diplomatik javob namunasi («sorusu olan var mı?», «yerinde bir soru», «soruyu yinelemek», «netleştirmek», «kapsam dışında», «oturum sonrasında») hamda B2 bog‘lovchilari («ne var ki», «buna karşılık», «-dığı takdirde»).",
+      "textRu": "Напишите на турецком языке сценарий презентационного выступления и ответа на Q&A объёмом не менее 150 слов («Yeşil Kampüs veya Dijital Kütüphane Projesi Sunumu»). Включите 4 части: 1) официальное вступление и план («sözlerime başlamadan önce», «akış planı», «çerçeve çizmek», «ana hatlarıyla»); 2) ссылку на визуал с цифрами («bir sonraki slayta geçmek», «ekranda gördüğünüz gibi» / «şemada görüldüğü üzere», «vurgulanan kısım», «infografik» / «akış şeması»); 3) промежуточное резюме, конкретный пример и закрытие («ara özet», «somut örnek», «süreye uymak», «kapanışı yapmak»); 4) образец дипломатичного ответа на вопрос за рамками темы («sorusu olan var mı?», «yerinde bir soru», «soruyu yinelemek», «netleştirmek», «kapsam dışında», «oturum sonrasında») и союзы B2.",
+      "contextSnippet": "Qolip: Sözlerime başlamadan önce... | Akış planı doğrultusunda önce ana hatlarıyla çerçeve çizeceğim... | Bir sonraki slayta geçtiğimizde şemada görüldüğü üzere vurgulanan kısım... | Ne var ki... Buna karşılık... | Çok yerinde bir soru; herkes için soruyu yineleyeyim... kapsam dışında kaldığından oturum sonrasında...",
+      "sampleResponse": "Saygıdeğer katılımcılar, hoş geldiniz. Sözlerime başlamadan önce bu projenin hayata geçirilmesinde emeği bulunan tüm araştırma ekibine teşekkür etmek isterim. Kısaca kendimi tanıtayım: ben Emre Karahan, üniversitemizin dijital dönüşüm uzmanıyım. Bugün on beş dakikalık süreye uyarak paylaştığımız akış planı doğrultusunda önce ana hatlarıyla çerçeve çizeceğim, ardından pilot verileri inceleyip önerilerimizi tartışmaya açacağım.\n\nİzninizle bir sonraki slayta geçelim. Ekranda gördüğünüz gibi iki yıllık kütüphane kullanım rakamlarını tek bir infografik üzerinde görselleştirdik. Şemada görüldüğü üzere koyu maviyle vurgulanan kısım, çevrim içi kaynak erişiminin son iki yılda yüzde kırk altı arttığını göstermektedir. Buna karşılık basılı dergi ödünç alma oranı yüzde on dokuz gerilemiştir; oysaki iki yıl önce öğrencilerin çoğu yalnızca basılı kaynaklara yöneliyordu. Kısaca bir ara özet yapıp somut örnek vermek gerekirse mühendislik fakültesindeki pilot uygulamada öğrencilerin makale arama süresi yarı yarıya kısalmıştır. Ne var ki mevcut sistem yalnızca bir fakültede aktiftir; veri tabanı yenileme bütçesi zamanında onaylandığı takdirde bu kazanım tüm fakültelere yaygınlaştırılabilir.\n\nKapanışı yaparken destekleriniz ve sabırla dinlediğiniz için teşekkür ederim; sorusu olan var mı? Arka sıradan gelen bu soru gerçekten çok yerinde bir soru; herkesin duyması için soruyu yineleyeyim: lisansüstü tez arşivinin dış erişime açılıp açılmayacağı soruldu. Hemen netleştireyim: telif düzenlemeleri bu aşamada kapsam dışında kalmaktadır; buna karşılık ön analiz taslağımız hazırdır, dilerseniz ayrıntıları oturum sonrasında birlikte değerlendirebiliriz.",
+      "rubricCriteria": [
+        {
+          "id": "b2_27_w_c1",
+          "labelUz": "Kamida 150 ta turkcha so‘z hamda to‘rt bosqichli taqdimot tuzilmasi (kirish → vizual sharh → oraliq xulosa va yakun → Q&A javobi)",
+          "labelRu": "Не менее 150 турецких слов и 4-этапная структура (вступление → визуал → резюме и закрытие → ответ в Q&A)"
+        },
+        {
+          "id": "b2_27_w_c2",
+          "labelUz": "Kamida 4 ta kirish va vizual ishora qolipi («sözlerime başlamadan önce», «akış planı», «ekranda gördüğünüz gibi», «şemada görüldüğü üzere», «vurgulanan kısım», «görselleştirmek»)",
+          "labelRu": "Использовано минимум 4 формулы вступления и ссылки на визуал"
+        },
+        {
+          "id": "b2_27_w_c3",
+          "labelUz": "Q&A diplomatik boshqaruv qoliplari («yerinde bir soru», «soruyu yinelemek», «netleştirmek», «kapsam dışında», «oturum sonrasında») o‘rinli qo‘llangan",
+          "labelRu": "Уместно применены дипломатичные формулы ведения Q&A"
+        },
+        {
+          "id": "b2_27_w_c4",
+          "labelUz": "B2 bog‘lovchilari («ne var ki», «buna karşılık», «oysaki», «-dığı takdirde») hamda rasmiy majhul/kollokatsiyalar xatosiz ishlatilgan",
+          "labelRu": "Безошибочно использованы союзы уровня B2 и официальный регистр"
+        }
+      ],
+      "explanation": "Namunaviy taqdimot matni 200 dan ortiq so‘zdan iborat bo‘lib, rasmiy kirish, infografik va sxemaga ishora, oraliq xulosa, reglamentga rioya, Q&A da savolni takrorlash va doiradan tashqari qismini sessiyadan keyinga yo‘naltirish hamda B2 bog‘lovchilarini to‘liq namoyon etadi.",
+      "explanationRu": "Образец выступления (более 200 слов) включает официальное вступление, ссылку на инфографику и схему, промежуточное резюме, соблюдение регламента, повтор вопроса в Q&A, вежливый перенос внетемной части на время после сессии и связки уровня B2."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b2_27_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek ma’ruzachi taqdimot va Q&A chog‘ida uchta sintaktik kalka va soxta do‘st xatosiga yo‘l qo‘ydi («slaydı geçirip», «müzakereye koymak», «söz soran»). Barcha xatolarni to‘g‘ri bartaraf etgan B2 turkcha gapni tanlang:",
+      "textRu": "Во время презентации и Q&A докладчик допустил три ошибки калькирования («slaydı geçirip», «müzakereye koymak», «söz soran»). Выберите естественный турецкий вариант уровня B2:",
+      "sentenceWithError": "Şimdi öbür slaydı geçirip öneriyi müzakereye koymak istiyorum; acaba söz soran veya sorusu olan var mı?",
+      "options": [
+        "Şimdi bir sonraki slayta geçip öneriyi tartışmaya açmak istiyorum; acaba söz isteyen veya sorusu olan var mı?",
+        "Şimdi öbür slaydı geçirip öneriyi tartışmaya açmak istiyorum; acaba söz soran var mı?",
+        "Şimdi bir sonraki slayta geçip öneriyi müzakereye koymak istiyorum; acaba söz isteyen var mı?",
+        "Şimdi öbür slayta geçirip öneriyi tartışmaya koymak istiyorum; acaba söz soran veya sorusu olan var mı?"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tabiiy turk tilida: «bir sonraki slayta geçmek» (keyingi slaydga o‘tmoq), «tartışmaya açmak» (muhokamaga qo‘ymoq) va «söz istemek» (so‘z so‘ramoq) qo‘llanadi.",
+      "explanationRu": "В естественном турецком используются устойчивые выражения «bir sonraki slayta geçmek», «tartışmaya açmak» и «söz istemek».",
+      "explanations": [
+        "To‘g‘ri! Uchala kalka ham («bir sonraki slayta geçip», «tartışmaya açmak», «söz istemek») aniq va tabiiy tuzatilgan.",
+        "«slaydı geçirip» va «söz soran» kalkalari saqlanib qolgan.",
+        "«müzakereye koymak» o‘zbekcha «muhokamaga qo‘ymoq» dan kalka bo‘lib qolgan («tartışmaya açmak» kerak).",
+        "«slayta geçirip», «tartışmaya koymak» va «söz soran» birikmalarining barchasi noto‘g‘ri."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b2_27_001",
+      "lemma": "slayt",
+      "pos": "isim",
+      "uz": "slayd (taqdimot sahifasi)",
+      "ru": "слайд (презентации)",
+      "exampleTr": "Her slayta uzun paragraflar koymak yerine yalnızca temel verileri ve kısa başlıkları yerleştirmek daha etkilidir.",
+      "exampleUz": "Har bir slaydga uzun xatboshilar joylashtirish o‘rniga faqat asosiy ma’lumotlar va qisqa sarlavhalarni qo‘yish samaraliroqdir.",
+      "exampleRu": "Вместо размещения длинных абзацев на каждом слайде эффективнее ограничиться ключевыми данными и краткими заголовками.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_002",
+      "lemma": "kapak slaydı",
+      "pos": "tamlama",
+      "uz": "muqova slaydi, sarlavha slaydi",
+      "ru": "титульный слайд",
+      "exampleTr": "Kapak slaydında sunumun başlığı, konuşmacının adı, kurum bilgisi ve tarih okunaklı biçimde yer almalıdır.",
+      "exampleUz": "Sarlavha slaydida taqdimot nomi, ma’ruzachining ismi, muassasa ma’lumoti va sana aniq ko‘rinadigan tarzda yozilishi kerak.",
+      "exampleRu": "На титульном слайде должны чётко отображаться название презентации, имя докладчика, организация и дата.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_003",
+      "lemma": "içindekiler",
+      "pos": "isim",
+      "uz": "mundarija, taqdimot rejasi",
+      "ru": "содержание, оглавление",
+      "exampleTr": "Sunumun başında kısa bir içindekiler sayfası paylaşmak, dinleyicilerin konuşma akışını önceden görmesini sağlar.",
+      "exampleUz": "Taqdimot boshida qisqa mundarija sahifasini ko‘rsatish tinglovchilarga nutq oqimini oldindan tasavvur qilish imkonini beradi.",
+      "exampleRu": "Показ краткого слайда с содержанием в начале выступления помогает слушателям заранее увидеть логику презентации.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_004",
+      "lemma": "akış planı",
+      "pos": "tamlama",
+      "uz": "taqdimot bosqichlari rejasi",
+      "ru": "план выступления, структура подачи",
+      "exampleTr": "Yirmi dakikalık sunum için hazırladığımız akış planı; giriş, saha bulguları, öneriler ve soru-cevap bölümlerinden oluşuyor.",
+      "exampleUz": "Yigirma daqiqalik taqdimot uchun tayyorlagan rejamiz kirish, tadqiqot natijalari, takliflar va savol-javob bo‘limlaridan iborat.",
+      "exampleRu": "Наш план двадцатиминутной презентации включает вступление, результаты исследования, рекомендации и блок вопросов и ответов.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_005",
+      "lemma": "çerçeve çizmek",
+      "pos": "deyim",
+      "uz": "mavzu chegarasini belgilab bermoq",
+      "ru": "очертить рамки, задать контекст",
+      "exampleTr": "Ayrıntılı istatistiklere geçmeden önce ilk iki dakikada konunun genel çerçevesini çizmek istiyorum.",
+      "exampleUz": "Batafsil statistikaga o‘tishdan oldin dastlabki ikki daqiqada mavzuning umumiy doirasini belgilab bermoqchiman.",
+      "exampleRu": "Прежде чем перейти к подробной статистике, я хотел бы за первые две минуты очертить общие рамки темы.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_006",
+      "lemma": "konuya giriş yapmak",
+      "pos": "fiil",
+      "uz": "mavzuga kirish qilmoq, asosiy mavzuni boshlamoq",
+      "ru": "перейти к теме, начать изложение темы",
+      "exampleTr": "Konuşmacı, şaşırtıcı bir anket verisi paylaşarak konuya doğrudan ve etkili biçimde giriş yaptı.",
+      "exampleUz": "Ma’ruzachi hayratlanarli so‘rovnoma ma’lumotini keltirib, mavzuga bevosita va ta’sirli kirish qildi.",
+      "exampleRu": "Докладчик эффектно и сразу перешёл к теме, приведя неожиданные данные опроса.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_007",
+      "lemma": "kendini tanıtmak",
+      "pos": "fiil",
+      "uz": "o‘zini tanishtirmoq",
+      "ru": "представиться",
+      "exampleTr": "Kürsüye çıkan her konuşmacı, ilk cümlede adını ve uzmanlık alanını belirterek kısaca kendini tanıttı.",
+      "exampleUz": "Minbarga chiqqan har bir ma’ruzachi dastlabki jumlada ismi va mutaxassislik sohasini aytib, qisqacha o‘zini tanishtirdi.",
+      "exampleRu": "Каждый выступающий, выйдя к трибуне, в первой фразе кратко представился, назвав имя и область специализации.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_008",
+      "lemma": "sözlerime başlamadan önce",
+      "pos": "ifade",
+      "uz": "so‘zimni boshlashdan oldin",
+      "ru": "прежде чем начать своё выступление",
+      "exampleTr": "Sözlerime başlamadan önce bu sempozyumun düzenlenmesinde emeği geçen tüm ekibe içtenlikle teşekkür etmek isterim.",
+      "exampleUz": "So‘zimni boshlashdan oldin ushbu simpoziumni tashkil etishda hissa qo‘shgan barcha jamoaga samimiy minnatdorlik bildirmoqchiman.",
+      "exampleRu": "Прежде чем начать выступление, хочу искренне поблагодарить всю команду за организацию этого симпозиума.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_009",
+      "lemma": "ana hatlarıyla",
+      "pos": "zarf",
+      "uz": "umumiy chizgilar bilan, qisqacha asosiy jihatlari bilan",
+      "ru": "в общих чертах, в основных пунктах",
+      "exampleTr": "Zamanımız sınırlı olduğu için projenin teknik altyapısını bugün yalnızca ana hatlarıyla özetleyeceğim.",
+      "exampleUz": "Vaqtimiz cheklanganligi sababli loyihaning texnik infratuzilmasini bugun faqat umumiy jihatlari bilan xulosalab beraman.",
+      "exampleRu": "Поскольку время ограничено, сегодня я изложу техническую базу проекта лишь в общих чертах.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_010",
+      "lemma": "bir sonraki slayta geçmek",
+      "pos": "ifade",
+      "uz": "keyingi slaydga o‘tmoq",
+      "ru": "перейти к следующему слайду",
+      "exampleTr": "Temel verileri incelediğimize göre şimdi izninizle bir sonraki slayta geçip bölgesel karşılaştırmaya bakalım.",
+      "exampleUz": "Asosiy ma’lumotlarni ko‘rib chiqqanimizga ko‘ra, endi ruxsatingiz bilan keyingi slaydga o‘tib, hududiy taqqoslashga qaraylik.",
+      "exampleRu": "Поскольку мы разобрали базовые данные, давайте с вашего позволения перейдём к следующему слайду и посмотрим региональное сравнение.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_011",
+      "lemma": "ekranda gördüğünüz gibi",
+      "pos": "ifade",
+      "uz": "ekranda ko‘rib turganingizdek",
+      "ru": "как вы видите на экране",
+      "exampleTr": "Ekranda gördüğünüz gibi son üç yılda güneş enerjisi kurulum maliyeti neredeyse yarı yarıya düşmüştür.",
+      "exampleUz": "Ekranda ko‘rib turganingizdek, so‘nggi uch yilda quyosh energiyasi qurilmalarini o‘rnatish xarajati deyarli ikki barobar kamaygan.",
+      "exampleRu": "Как вы видите на экране, за последние три года стоимость установки солнечных панелей снизилась почти вдвое.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_012",
+      "lemma": "şemada görüldüğü üzere",
+      "pos": "ifade",
+      "uz": "sxemada ko‘rsatilganidek",
+      "ru": "как видно на схеме",
+      "exampleTr": "Şemada görüldüğü üzere başvuru dosyası sırasıyla ön inceleme, teknik değerlendirme ve nihai onay aşamalarından geçer.",
+      "exampleUz": "Sxemada ko‘rsatilganidek, ariza hujjati ketma-ket dastlabki tekshiruv, texnik baholash va yakuniy tasdiq bosqichlaridan o‘tadi.",
+      "exampleRu": "Как видно на схеме, заявка последовательно проходит предварительную проверку, техническую экспертизу и окончательное утверждение.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_013",
+      "lemma": "vurgulanan kısım",
+      "pos": "tamlama",
+      "uz": "ajratib ko‘rsatilgan qism",
+      "ru": "выделенная часть / фрагмент",
+      "exampleTr": "Tabloda koyu renkle vurgulanan kısım, projenin en yüksek verimliliğe ulaştığı üçüncü çeyreği temsil ediyor.",
+      "exampleUz": "Jadvalda to‘q rang bilan ajratib ko‘rsatilgan qism loyiha eng yuqori samaradorlikka erishgan uchinchi chorakni ifodalaydi.",
+      "exampleRu": "Выделенная тёмным цветом часть таблицы отражает третий квартал, когда проект достиг максимальной эффективности.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_014",
+      "lemma": "görselleştirmek",
+      "pos": "fiil",
+      "uz": "vizuallashtirmoq, tasviriy ko‘rinishga keltirmoq",
+      "ru": "визуализировать",
+      "exampleTr": "Karmaşık bütçe rakamlarını sade grafiklerle görselleştirmek, dinleyicilerin temel mesajı anında kavramasına yardımcı olur.",
+      "exampleUz": "Murakkab byudjet raqamlarini sodda grafiklar orqali vizuallashtirish tinglovchilarga asosiy fikrni darhol ilg‘ashga yordam beradi.",
+      "exampleRu": "Визуализация сложных бюджетных цифр с помощью простых графиков помогает слушателям мгновенно уловить главную мысль.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_015",
+      "lemma": "infografik",
+      "pos": "isim",
+      "uz": "infografika",
+      "ru": "инфографика",
+      "exampleTr": "Kentin yıllık geri dönüşüm sonuçları, halkın kolayca paylaşabileceği tek sayfalık bir infografik hâlinde hazırlandı.",
+      "exampleUz": "Shaharning yillik qayta ishlash natijalari aholi osongina ulasha oladigan bir sahifali infografika shaklida tayyorlandi.",
+      "exampleRu": "Годовые результаты переработки отходов в городе были оформлены в виде одностраничной инфографики, удобной для распространения.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_016",
+      "lemma": "diyagram",
+      "pos": "isim",
+      "uz": "diagramma, chizma sxema",
+      "ru": "диаграмма, схема",
+      "exampleTr": "Üç değişken arasındaki kesişimi anlatmak için slaydın sol tarafına sade bir Venn diyagramı yerleştirdik.",
+      "exampleUz": "Uchta o‘zgaruvchi o‘rtasidagi kesishuvni tushuntirish uchun slaydning chap tomoniga sodda Venn diagrammasini joylashtirdik.",
+      "exampleRu": "Чтобы пояснить пересечение трёх переменных, мы разместили простую диаграмму Венна в левой части слайда.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_017",
+      "lemma": "akış şeması",
+      "pos": "tamlama",
+      "uz": "jarayon sxemasi, blok-sxema",
+      "ru": "блок-схема, схема процесса",
+      "exampleTr": "Müşteri şikâyetlerinin nasıl çözümlendiğini gösteren akış şeması, ekipteki görev dağılımını net biçimde ortaya koyuyor.",
+      "exampleUz": "Mijozlar shikoyatlari qanday hal qilinishini ko‘rsatuvchi jarayon sxemasi jamoadagi vazifalar taqsimotini aniq namoyon etadi.",
+      "exampleRu": "Блок-схема обработки жалоб клиентов чётко показывает распределение обязанностей внутри команды.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_018",
+      "lemma": "madde işareti",
+      "pos": "tamlama",
+      "uz": "ro‘yxat belgisi (bullet point)",
+      "ru": "маркер списка (буллит)",
+      "exampleTr": "Bir slaytta beşten fazla madde işareti kullanmak, izleyicinin dikkatini dağıtır ve metni okumayı güçleştirir.",
+      "exampleUz": "Bir slaydda beshtadan ortiq ro‘yxat bandidan foydalanish tinglovchi diqqatini bo‘ladi va matnni o‘qishni qiyinlashtiradi.",
+      "exampleRu": "Использование более пяти пунктов с маркерами на одном слайде рассеивает внимание аудитории и затрудняет чтение.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_019",
+      "lemma": "anahtar kelime",
+      "pos": "tamlama",
+      "uz": "kalit so‘z",
+      "ru": "ключевое слово",
+      "exampleTr": "Slaytları tam cümlelerle doldurmak yerine ekranda yalnızca birkaç anahtar kelime bırakıp açıklamayı sözlü yapmak gerekir.",
+      "exampleUz": "Slaydlarni to‘liq gaplar bilan to‘ldirish o‘rniga ekranda faqat bir nechta kalit so‘z qoldirib, izohni og‘zaki berish kerak.",
+      "exampleRu": "Вместо заполнения слайдов полными предложениями стоит оставить на экране лишь несколько ключевых слов и дать пояснения устно.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_020",
+      "lemma": "görsel destek",
+      "pos": "tamlama",
+      "uz": "vizual yordamchi material",
+      "ru": "визуальная поддержка / опора",
+      "exampleTr": "İyi tasarlanmış bir görsel destek, konuşmacının anlattıklarını tekrar etmek yerine onları somutlaştırıp güçlendirir.",
+      "exampleUz": "Yaxshi ishlab chiqilgan vizual material ma’ruzachi aytayotgan gaplarni takrorlash o‘rniga ularni aniqlashtirib kuchaytiradi.",
+      "exampleRu": "Грамотно оформленная визуальная опора не дублирует слова докладчика, а конкретизирует и усиливает их.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_021",
+      "lemma": "projeksiyon",
+      "pos": "isim",
+      "uz": "proyektor, tasvir tushirish qurilmasi",
+      "ru": "проектор, проекция",
+      "exampleTr": "Oturum başlamadan on dakika önce projeksiyon bağlantısını ve ses düzenini test etmek olası aksilikleri önler.",
+      "exampleUz": "Majlis boshlanishidan o‘n daqiqa oldin proyektor ulanishi va ovoz tizimini tekshirib ko‘rish ehtimoliy nosozliklarning oldini oladi.",
+      "exampleRu": "Проверка подключения проектора и звука за десять минут до начала сессии предотвращает возможные технические сбои.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_022",
+      "lemma": "lazer işaretçi",
+      "pos": "tamlama",
+      "uz": "lazer ko‘rsatkich (ukazka)",
+      "ru": "лазерная указка",
+      "exampleTr": "Konuşmacı, büyük perdedeki grafiğin tepe noktasını dinleyicilere göstermek için lazer işaretçi kullandı.",
+      "exampleUz": "Ma’ruzachi katta ekrandagi grafikning cho‘qqi nuqtasini tinglovchilarga ko‘rsatish uchun lazer ko‘rsatkichdan foydalandi.",
+      "exampleRu": "Докладчик воспользовался лазерной указкой, чтобы показать аудитории пиковую точку графика на большом экране.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_023",
+      "lemma": "ekran paylaşımı",
+      "pos": "tamlama",
+      "uz": "ekranni ulashish (onlayn taqdimotda)",
+      "ru": "демонстрация экрана",
+      "exampleTr": "Çevrim içi toplantıda ekran paylaşımını açmadan önce tüm kişisel sekmeleri ve bildirimleri kapatmayı unutmayın.",
+      "exampleUz": "Onlayn uchrashuvda ekranni ulashishdan oldin barcha shaxsiy oynalar va bildirishnomalarni yopishni unutmang.",
+      "exampleRu": "Перед запуском демонстрации экрана на онлайн-встрече не забудьте закрыть все личные вкладки и уведомления.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_024",
+      "lemma": "slayt geçişi",
+      "pos": "tamlama",
+      "uz": "slaydlar almashinuvi",
+      "ru": "переход между слайдами",
+      "exampleTr": "Abartılı animasyonlar yerine sade ve tutarlı bir slayt geçişi seçmek, akademik sunumun ciddiyetini korur.",
+      "exampleUz": "Haddan ortiq animatsiyalar o‘rniga sodda va izchil slayd almashinuvini tanlash akademik taqdimot jiddiyligini saqlaydi.",
+      "exampleRu": "Выбор простого и единообразного перехода между слайдами вместо избыточной анимации сохраняет серьёзность академической презентации.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_025",
+      "lemma": "ilgiyi canlı tutmak",
+      "pos": "deyim",
+      "uz": "qiziqishni so‘ndirmay saqlab turmoq",
+      "ru": "поддерживать живой интерес",
+      "exampleTr": "Ara ara dinleyicilere kısa sorular yöneltmek, uzun bir sunum boyunca salonun ilgisini canlı tutmanın en iyi yoludur.",
+      "exampleUz": "Vaqti-vaqti bilan tinglovchilarga qisqa savollar berib turish uzun taqdimot davomida auditoriya qiziqishini saqlab turishning eng yaxshi usulidir.",
+      "exampleRu": "Периодические короткие вопросы к аудитории — лучший способ поддерживать живой интерес зала на протяжении долгого выступления.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_026",
+      "lemma": "dikkatleri toplamak",
+      "pos": "deyim",
+      "uz": "barchaning diqqatini o‘ziga qaratmoq",
+      "ru": "собрать / привлечь внимание аудитории",
+      "exampleTr": "Konuşmacı, kısa bir sessizlik verip ardından çarpıcı bir istatistik paylaşarak tüm salonun dikkatlerini topladı.",
+      "exampleUz": "Ma’ruzachi qisqa sukut saqlab, ortidan ta’sirli statistikani aytib, butun zal diqqatini o‘ziga qaratdi.",
+      "exampleRu": "Сделав короткую паузу и затем приведя яркую статистику, оратор собрал внимание всего зала.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_027",
+      "lemma": "etkileşim",
+      "pos": "isim",
+      "uz": "o‘zaro muloqot, interaktiv aloqa",
+      "ru": "взаимодействие, интерактивность",
+      "exampleTr": "Sunum sırasında izleyiciyle kurulan sıcak etkileşim, tek yönlü bir aktarıma göre çok daha akılda kalıcı olur.",
+      "exampleUz": "Taqdimot davomida auditoriya bilan o‘rnatilgan samimiy o‘zaro aloqa bir tomonlama nutqqa qaraganda ancha esda qolarli bo‘ladi.",
+      "exampleRu": "Тёплое взаимодействие со слушателями во время презентации запоминается гораздо лучше, чем односторонний монолог.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_028",
+      "lemma": "etkileşimli",
+      "pos": "sıfat",
+      "uz": "interaktiv, ikki tomonlama faol",
+      "ru": "интерактивный",
+      "exampleTr": "Anlık oylama araçlarıyla desteklenen etkileşimli sunumlar, çevrim içi katılımcıların da sürece aktif biçimde katılmasını sağlıyor.",
+      "exampleUz": "Tezkor ovoz berish vositalari bilan boyitilgan interaktiv taqdimotlar onlayn ishtirokchilarning ham jarayonda faol qatnashishini ta’minlaydi.",
+      "exampleRu": "Интерактивные презентации с инструментами мгновенного голосования позволяют онлайн-участникам активно включаться в процесс.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_029",
+      "lemma": "jest",
+      "pos": "isim",
+      "uz": "imo-ishora, qo‘l harakati",
+      "ru": "жест",
+      "exampleTr": "Doğal ve ölçülü el jestleri kullanmak, konuşmacının öz güvenini yansıtır ve önemli noktaları pekiştirir.",
+      "exampleUz": "Tabiiy va me’yoriy qo‘l harakatlaridan foydalanish ma’ruzachining o‘ziga ishonchini aks ettiradi va muhim fikrlarni kuchaytiradi.",
+      "exampleRu": "Естественные и умеренные жесты руками передают уверенность оратора и усиливают ключевые тезисы.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_030",
+      "lemma": "mimik",
+      "pos": "isim",
+      "uz": "mimika, yuz ifodasi",
+      "ru": "мимика, выражение лица",
+      "exampleTr": "İçten bir gülümseme ve konunun tonuna uygun mimikler, dinleyiciyle saniyeler içinde güven bağı kurar.",
+      "exampleUz": "Samimiy tabassum va mavzu ohangiga mos yuz ifodalari tinglovchi bilan bir necha soniyada ishonch rishtasini o‘rnatadi.",
+      "exampleRu": "Искренняя улыбка и мимика, соответствующая тону темы, за считанные секунды устанавливают доверие со слушателями.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_031",
+      "lemma": "sahne hâkimiyeti",
+      "pos": "tamlama",
+      "uz": "sahnani va auditoriyani boshqara olish mahorati",
+      "ru": "владение сценой и аудиторией",
+      "exampleTr": "Kürsünün arkasına saklanmadan salona dönük konuşmak, deneyimli konuşmacıların sahne hâkimiyetini hemen belli eder.",
+      "exampleUz": "Minbar ortiga yashirinmasdan zalga yuzlanib gapirish tajribali ma’ruzachilarning sahna mahoratini darhol ko‘rsatib beradi.",
+      "exampleRu": "Выступление лицом к залу без попытки спрятаться за трибуной сразу выдаёт уверенное владение сценой опытного спикера.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_032",
+      "lemma": "kürsü heyecanı",
+      "pos": "tamlama",
+      "uz": "minbar hayajoni, omma oldida chiqish hayajoni",
+      "ru": "волнение перед публичным выступлением",
+      "exampleTr": "Sunumdan önce yüksek sesle iki kez prova yapmak, ilk dakikalardaki kürsü heyecanını büyük ölçüde azaltır.",
+      "exampleUz": "Taqdimotdan oldin ovoz chiqarib ikki marta mashq qilish dastlabki daqiqalardagi minbar hayajonini ancha kamaytiradi.",
+      "exampleRu": "Двукратная репетиция вслух перед презентацией в значительной степени снижает волнение в первые минуты выступления.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_033",
+      "lemma": "nefes kontrolü",
+      "pos": "tamlama",
+      "uz": "nafasni boshqarish",
+      "ru": "контроль дыхания",
+      "exampleTr": "Doğru nefes kontrolü sayesinde uzun cümleleri sesiniz titremeden ve kelimeleri yutmadan rahatça kurabilirsiniz.",
+      "exampleUz": "To‘g‘ri nafas boshqaruvi tufayli uzun jumlalarni ovozingiz qaltiramasdan va so‘zlarni yutmasdan bemalol ayta olasiz.",
+      "exampleRu": "Благодаря правильному контролю дыхания вы сможете спокойно произносить длинные фразы без дрожи в голосе и проглатывания слов.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_034",
+      "lemma": "duraksama",
+      "pos": "isim",
+      "uz": "to‘xtalib qolish, pauza",
+      "ru": "пауза, заминка",
+      "exampleTr": "Önemli bir bulguyu paylaştıktan sonra iki saniyelik bilinçli bir duraksama, bilginin izleyicide yerleşmesini sağlar.",
+      "exampleUz": "Muhim xulosani aytgandan so‘ng ikki soniyalik ongli pauza qilish ma’lumotning tinglovchi ongida o‘rnashishiga yordam beradi.",
+      "exampleRu": "Осознанная двухсекундная пауза после озвучивания важного вывода даёт аудитории время его осмыслить.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_035",
+      "lemma": "es vermek",
+      "pos": "deyim",
+      "uz": "qisqa pauza olmoq, nafas rostlamoq",
+      "ru": "сделать короткую паузу (в речи)",
+      "exampleTr": "Hızlı konuşmak yerine cümle aralarında küçük esler vermek, anlatımı hem daha anlaşılır hem de daha etkileyici kılar.",
+      "exampleUz": "Shoshilib gapirish o‘rniga jumlalar orasida qisqa pauzalar berish nutqni ham tushunarliroq, ham ta’sirliroq qiladi.",
+      "exampleRu": "Небольшие паузы между фразами вместо быстрой речи делают изложение одновременно более понятным и выразительным.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_036",
+      "lemma": "tempoyu ayarlamak",
+      "pos": "fiil",
+      "uz": "nutq sur’atini sozlamoq",
+      "ru": "регулировать темп (речи / презентации)",
+      "exampleTr": "Dinleyicilerin not aldığını fark eden konuşmacı, teknik bölümlerde konuşma temposunu bilinçli olarak ayarladı.",
+      "exampleUz": "Tinglovchilar yozib olayotganini payqagan ma’ruzachi texnik bo‘limlarda nutq sur’atini ongli ravishda sozladi.",
+      "exampleRu": "Заметив, что слушатели делают записи, докладчик осознанно отрегулировал темп речи в технических разделах.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_037",
+      "lemma": "akıcı anlatım",
+      "pos": "tamlama",
+      "uz": "ravon bayon, silliq nutq",
+      "ru": "свободное / плавное изложение",
+      "exampleTr": "Bölümler arasında doğru geçiş ifadeleri kullanmak, dinleyiciyi yormayan tutarlı ve akıcı bir anlatım oluşturur.",
+      "exampleUz": "Bo‘limlar o‘rtasida to‘g‘ri bog‘lovchi iboralardan foydalanish tinglovchini charchatmaydigan izchil va ravon bayonni hosil qiladi.",
+      "exampleRu": "Умелое использование переходных выражений между разделами создаёт связное и плавное изложение, не утомляющее аудиторию.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_038",
+      "lemma": "somut örnek",
+      "pos": "tamlama",
+      "uz": "aniq hayotiy misol",
+      "ru": "конкретный пример",
+      "exampleTr": "Soyut bir kuralı anlattıktan hemen sonra günlük yaşamdan somut bir örnek vermek, konunun akılda kalmasını kolaylaştırır.",
+      "exampleUz": "Mavhum qoidani tushuntirgandan so‘ng darhol kundalik hayotdan aniq misol keltirish mavzuning esda qolishini osonlashtiradi.",
+      "exampleRu": "Конкретный пример из повседневной жизни сразу после объяснения абстрактного правила облегчает запоминание темы.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_039",
+      "lemma": "alt başlık",
+      "pos": "tamlama",
+      "uz": "kichik sarlavha, quyi bo‘lim nomi",
+      "ru": "подзаголовок",
+      "exampleTr": "Uzun sunumu üç belirgin alt başlık etrafında yapılandırmak, karmaşık verilerin takip edilmesini oldukça kolaylaştırdı.",
+      "exampleUz": "Uzun taqdimotni uchta aniq kichik sarlavha atrofida tuzish murakkab ma’lumotlarni kuzatib borishni ancha osonlashtirdi.",
+      "exampleRu": "Структурирование длинной презентации вокруг трёх чётких подзаголовков значительно облегчило восприятие сложных данных.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_040",
+      "lemma": "ara özet",
+      "pos": "tamlama",
+      "uz": "oraliq xulosa",
+      "ru": "промежуточное резюме",
+      "exampleTr": "Yeni bölüme geçmeden önce iki cümlelik kısa bir ara özet yapmak, dinleyicilerin zihnindeki parçaları birleştirir.",
+      "exampleUz": "Yangi bo‘limga o‘tishdan oldin ikki jumlalik qisqa oraliq xulosa qilish tinglovchilar ongida ma’lumotlarni yaxlitlaydi.",
+      "exampleRu": "Краткое промежуточное резюме из двух фраз перед переходом к новому разделу помогает слушателям связать материал воедино.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_041",
+      "lemma": "geçiş yapmak",
+      "pos": "fiil",
+      "uz": "keyingi qismga / mavzuga o‘tmoq",
+      "ru": "сделать переход (к следующей части)",
+      "exampleTr": "Maliyet tablosunu inceledik; şimdi müsaadenizle projenin uygulama takvimine geçiş yapmak istiyorum.",
+      "exampleUz": "Xarajatlar jadvalini ko‘rib chiqdik; endi ruxsatingiz bilan loyihani amalga oshirish jadvaliga o‘tmoqchiman.",
+      "exampleRu": "Мы рассмотрели таблицу расходов; теперь с вашего позволения я хочу перейти к графику реализации проекта.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_042",
+      "lemma": "süreye uymak",
+      "pos": "fiil",
+      "uz": "reglamentga / ajratilgan vaqtga rioya qilmoq",
+      "ru": "укладываться в регламент / отведённое время",
+      "exampleTr": "Konferans programının aksamaması için tüm konuşmacılardan kendilerine ayrılan on beş dakikalık süreye uymaları rica edildi.",
+      "exampleUz": "Konferensiya dasturi kechikmasligi uchun barcha ma’ruzachilardan o‘zlariga ajratilgan o‘n besh daqiqalik vaqtga rioya qilish so‘raldi.",
+      "exampleRu": "Чтобы не сбить программу конференции, всех докладчиков попросили строго укладываться в отведённые пятнадцать минут.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_043",
+      "lemma": "kapanışı yapmak",
+      "pos": "fiil",
+      "uz": "taqdimotni yakunlamoq, xotima yasamoq",
+      "ru": "завершить выступление, сделать заключительную часть",
+      "exampleTr": "Konuşmacı, temel üç öneriyi tekrar hatırlatıp iletişim bilgilerini ekrana yansıtarak güçlü bir kapanış yaptı.",
+      "exampleUz": "Ma’ruzachi uchta asosiy taklifni yana bir bor eslatib, aloqa ma’lumotlarini ekranga chiqargan holda ta’sirli xotima yasadi.",
+      "exampleRu": "Докладчик эффектно завершил выступление, ещё раз напомнив три главных предложения и выведя контакты на экран.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_044",
+      "lemma": "sorusu olan var mı?",
+      "pos": "ifade",
+      "uz": "savoli borlar bormi?",
+      "ru": "есть ли у кого-нибудь вопросы?",
+      "exampleTr": "Sunumumuzun sonuna geldik; şimdi paylaşmak istediğiniz bir yorum veya sorusu olan var mı?",
+      "exampleUz": "Taqdimotimiz yakuniga yetdi; endi bildirmoqchi bo‘lgan fikringiz yoki savoli borlar bormi?",
+      "exampleRu": "Мы подошли к концу презентации; есть ли у кого-нибудь комментарии или вопросы?",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_045",
+      "lemma": "yerinde bir soru",
+      "pos": "ifade",
+      "uz": "o‘rinli savol, ayni muddao savol",
+      "ru": "уместный / точный вопрос",
+      "exampleTr": "Gerçekten çok yerinde bir soru yönelttiniz; bu ayrıntı bir sonraki aşamada planladığımız pilot çalışmayla doğrudan ilgili.",
+      "exampleUz": "Haqiqatan ham juda o‘rinli savol berdingiz; bu tafsilot keyingi bosqichda rejalashtirgan tajriba loyihamiz bilan bevosita bog‘liq.",
+      "exampleRu": "Вы задали действительно очень уместный вопрос; эта деталь напрямую связана с пилотным проектом следующего этапа.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_046",
+      "lemma": "soruyu açmak",
+      "pos": "fiil",
+      "uz": "savolga aniqlik kiritishni so‘ramoq, savolni kengaytirmoq",
+      "ru": "уточнить / раскрыть вопрос",
+      "exampleTr": "Sizi doğru anladığımdan emin olmak için sorunuzu biraz daha açabilir misiniz?",
+      "exampleUz": "Sizni to‘g‘ri tushunganimdan ishonch hosil qilish uchun savolingizni biroz kengaytirib bera olasizmi?",
+      "exampleRu": "Чтобы я был уверен, что правильно вас понял, не могли бы вы немного уточнить свой вопрос?",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_047",
+      "lemma": "soruyu yinelemek",
+      "pos": "fiil",
+      "uz": "savolni takrorlamoq (butun zal eshitishi uchun)",
+      "ru": "повторить вопрос (для всей аудитории)",
+      "exampleTr": "Arka sıralardaki dinleyicilerin de duyabilmesi için konuşmacı yanıt vermeden önce mikrofonla soruyu yineledi.",
+      "exampleUz": "Orqa qatorlardagi tinglovchilar ham eshitishi uchun ma’ruzachi javob berishdan oldin mikrofonda savolni takrorladi.",
+      "exampleRu": "Чтобы слушатели в задних рядах тоже услышали, докладчик перед ответом повторил вопрос в микрофон.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_048",
+      "lemma": "netleştirmek",
+      "pos": "fiil",
+      "uz": "aniqlashtirmoq, ravshanlashtirmoq",
+      "ru": "прояснить, уточнить",
+      "exampleTr": "İki grafik arasındaki ölçek farkı yanlış anlaşılmasın diye bu noktayı özellikle netleştirmek istiyorum.",
+      "exampleUz": "Ikki grafik o‘rtasidagi shkala farqi noto‘g‘ri tushunilmasligi uchun bu jihatni alohida aniqlashtirmoqchiman.",
+      "exampleRu": "Чтобы разница в масштабе двух графиков не вызвала недоразумения, я хочу особо прояснить этот момент.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_049",
+      "lemma": "detaya inmek",
+      "pos": "deyim",
+      "uz": "tafsilotga chuqurlashmoq",
+      "ru": "вдаваться в детали, углубляться в подробности",
+      "exampleTr": "Genel tabloyu paylaştıktan sonra soru-cevap bölümünde teknik formüllerle ilgili daha fazla detaya inebiliriz.",
+      "exampleUz": "Umumiy manzarani taqdim etgach, savol-javob bo‘limida texnik formulalar bo‘yicha ko‘proq tafsilotga kirishimiz mumkin.",
+      "exampleRu": "После обзора общей картины мы сможем подробнее углубиться в технические формулы в блоке вопросов и ответов.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_050",
+      "lemma": "ayrıntıya girmek",
+      "pos": "deyim",
+      "uz": "mayda tafsilotlarga kirishmoq",
+      "ru": "вдаваться в подробности",
+      "exampleTr": "Süremizin son üç dakikasına girdiğimiz için fazla ayrıntıya girmeden temel sonuca odaklanacağım.",
+      "exampleUz": "Vaqtimizning so‘nggi uch daqiqasiga kirganimiz sababli ortiqcha tafsilotlarga berilmasdan asosiy xulosaga to‘xtalaman.",
+      "exampleRu": "Поскольку остались последние три минуты, я не буду вдаваться в подробности и сосредоточусь на главном выводе.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_051",
+      "lemma": "konu dışı",
+      "pos": "sıfat",
+      "uz": "mavzudan tashqari, mavzuga aloqasiz",
+      "ru": "не по теме, выходящий за рамки темы",
+      "exampleTr": "Moderatör, tartışmanın dağılmaması için konu dışı soruları oturum sonrasındaki sohbete bırakmayı önerdi.",
+      "exampleUz": "Moderator muhokama chetga chiqib ketmasligi uchun mavzudan tashqari savollarni majlisdan keyingi suhbatga qoldirishni taklif qildi.",
+      "exampleRu": "Чтобы дискуссия не ушла в сторону, модератор предложил перенести вопросы не по теме на общение после сессии.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_052",
+      "lemma": "kapsam dışında",
+      "pos": "ifade",
+      "uz": "tadqiqot/taqdimot doirasidan tashqarida",
+      "ru": "за рамками охвата / исследования",
+      "exampleTr": "Vergi düzenlemeleri bu çalışmanın kapsamı dışında kaldığı için o konuda kesin bir değerlendirme yapmam doğru olmaz.",
+      "exampleUz": "Soliq tartibotlari ushbu tadqiqot doirasidan tashqarida qolgani uchun bu masalada qat’iy baho berishim to‘g‘ri bo‘lmaydi.",
+      "exampleRu": "Поскольку налоговое регулирование остаётся за рамками данного исследования, мне было бы некорректно давать окончательную оценку.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_053",
+      "lemma": "oturum sonrasında",
+      "pos": "zarf",
+      "uz": "sessiyadan / majlisdan keyin",
+      "ru": "после заседания / сессии",
+      "exampleTr": "Sunum slaytlarını ve veri kaynaklarını incelemek isteyen katılımcılar oturum sonrasında yanıma uğrayabilir.",
+      "exampleUz": "Taqdimot slaydlari va ma’lumot manbalarini ko‘rmoqchi bo‘lgan ishtirokchilar sessiyadan so‘ng oldimga kelishlari mumkin.",
+      "exampleRu": "Участники, желающие ознакомиться со слайдами и источниками данных, могут подойти ко мне после сессии.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_054",
+      "lemma": "katkı",
+      "pos": "isim",
+      "uz": "hissa, qo‘shimcha mulohaza",
+      "ru": "вклад, дополнение (в дискуссию)",
+      "exampleTr": "Soru-cevap bölümünde dinleyicilerden gelen yapıcı katkılar, araştırma ekibine yeni bakış açıları kazandırdı.",
+      "exampleUz": "Savol-javob bo‘limida tinglovchilardan kelgan konstruktiv mulohazalar tadqiqot jamoasiga yangi qarashlar baxsh etdi.",
+      "exampleRu": "Конструктивные дополнения слушателей в блоке вопросов и ответов открыли исследовательской группе новые ракурсы.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_055",
+      "lemma": "söz istemek",
+      "pos": "fiil",
+      "uz": "so‘z so‘ramoq (savol yoki fikr bildirish uchun)",
+      "ru": "попросить слова",
+      "exampleTr": "Ön sıradaki iki araştırmacı, grafikteki bölgesel farklarla ilgili soru sormak üzere moderatörden söz istedi.",
+      "exampleUz": "Old qatordagi ikki tadqiqotchi grafikdagi hududiy farqlar yuzasidan savol berish uchun moderatordan so‘z so‘radi.",
+      "exampleRu": "Двое исследователей из первого ряда попросили у модератора слова, чтобы задать вопрос о региональных различиях на графике.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_056",
+      "lemma": "el kaldırmak",
+      "pos": "fiil",
+      "uz": "qo‘l ko‘tarmoq",
+      "ru": "поднять руку",
+      "exampleTr": "Çevrim içi oturumda yorum yapmak isteyen katılımcılar ekranın altındaki düğmeye basarak dijital olarak el kaldırdı.",
+      "exampleUz": "Onlayn sessiyada fikr bildirmoqchi bo‘lgan ishtirokchilar ekran ostidagi tugmani bosib raqamli tarzda qo‘l ko‘tardi.",
+      "exampleRu": "Участники онлайн-сессии, желающие высказаться, нажали кнопку внизу экрана, чтобы виртуально поднять руку.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_057",
+      "lemma": "tartışmaya açmak",
+      "pos": "deyim",
+      "uz": "muhokamaga qo‘ymoq",
+      "ru": "вынести на обсуждение, открыть дискуссию",
+      "exampleTr": "Sunumun sonunda bu öneriyi salondaki uzmanların değerlendirmesi için tartışmaya açmak istiyorum.",
+      "exampleUz": "Taqdimot yakunida ushbu taklifni zaldagi mutaxassislar baholashi uchun muhokamaga qo‘ymoqchiman.",
+      "exampleRu": "В конце презентации я хочу вынести это предложение на обсуждение экспертов, присутствующих в зале.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_27_058",
+      "lemma": "dinlediğiniz için teşekkür ederim",
+      "pos": "ifade",
+      "uz": "tinglaganingiz uchun rahmat",
+      "ru": "спасибо за внимание (что выслушали)",
+      "exampleTr": "Sabırla dinlediğiniz için teşekkür ederim; şimdi sorularınızı yanıtlamaktan büyük memnuniyet duyarım.",
+      "exampleUz": "Sabr bilan tinglaganingiz uchun rahmat; endi savollaringizga javob berishdan mamnun bo‘laman.",
+      "exampleRu": "Спасибо за то, что внимательно выслушали; теперь я с удовольствием отвечу на ваши вопросы.",
+      "topic": "Taqdimot (sunum) qilish: kirish, vizual ma’lumotga ishora va auditoriya savollari",
+      "cefrLevel": "B2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b2_27_1",
+      "front": "Akış planı",
+      "ipa": "[a-KIŞ pla-nı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Taqdimot bosqichlari rejasi",
+      "backRu": "План выступления, структура подачи",
+      "example": "On beş dakikalık sunum için hazırladığımız akış planı giriş, bulgular ve soru-cevap bölümlerinden oluşuyor.",
+      "exampleUz": "O‘n besh daqiqalik taqdimot uchun tayyorlagan rejamiz kirish, natijalar va savol-javob bo‘limlaridan iborat.",
+      "exampleRu": "Наш план пятнадцатиминутной презентации состоит из вступления, результатов и блока вопросов и ответов."
+    },
+    {
+      "id": "fc_tr_b2_27_2",
+      "front": "Çerçeve çizmek",
+      "ipa": "[çer-çe-VE çiz-mek]",
+      "partOfSpeech": "deyim",
+      "backUz": "Mavzu chegarasini va kontekstini belgilab bermoq",
+      "backRu": "Очертить рамки темы, задать контекст",
+      "example": "Ayrıntılı tablolara geçmeden önce ilk iki dakikada konunun genel çerçevesini çizmek istiyorum.",
+      "exampleUz": "Batafsil jadvallarga o‘tishdan oldin dastlabki ikki daqiqada mavzuning umumiy doirasini belgilab bermoqchiman.",
+      "exampleRu": "Прежде чем перейти к подробным таблицам, за первые две минуты я хочу очертить общие рамки темы."
+    },
+    {
+      "id": "fc_tr_b2_27_3",
+      "front": "Şemada görüldüğü üzere",
+      "ipa": "[şe-ma-DA gö-rül-dü-YÜ ü-ze-RE]",
+      "partOfSpeech": "ifade",
+      "backUz": "Sxemada ko‘rsatilganidek / ko‘rinib turganidek",
+      "backRu": "Как видно на схеме",
+      "example": "Şemada görüldüğü üzere başvuru dosyası üç aşamalı denetimden geçerek onaylanmaktadır.",
+      "exampleUz": "Sxemada ko‘rsatilganidek, ariza hujjati uch bosqichli tekshiruvdan o‘tib tasdiqlanadi.",
+      "exampleRu": "Как видно на схеме, заявка утверждается после прохождения трёхступенчатой проверки."
+    },
+    {
+      "id": "fc_tr_b2_27_4",
+      "front": "Görselleştirmek",
+      "ipa": "[gör-sel-leş-tir-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Vizuallashtirmoq, grafik/tasvir ko‘rinishiga keltirmoq",
+      "backRu": "Визуализировать",
+      "example": "Bölgesel iklim verilerini etkileşimli haritalarla görselleştirmek, izleyicilerin uzun vadeli eğilimi anında görmesini sağlar.",
+      "exampleUz": "Hududiy iqlim ma’lumotlarini interaktiv xaritalar bilan vizuallashtirish tinglovchilarning uzoq muddatli tendensiyani darhol ko‘rishini ta’minlaydi.",
+      "exampleRu": "Визуализация региональных климатических данных с помощью интерактивных карт позволяет слушателям сразу увидеть долгосрочный тренд."
+    },
+    {
+      "id": "fc_tr_b2_27_5",
+      "front": "Sahne hâkimiyeti",
+      "ipa": "[sah-NE ha:-ki-mi-ye-ti]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Sahnani va auditoriyani ishonchli boshqarish mahorati",
+      "backRu": "Уверенное владение сценой и аудиторией",
+      "example": "Kürsünün arkasına saklanmadan salona dönük konuşmak, güçlü bir sahne hâkimiyeti göstergesidir.",
+      "exampleUz": "Minbar ortiga yashirinmasdan zalga yuzlanib gapirish kuchli sahna mahorati belgisidir.",
+      "exampleRu": "Выступление лицом к залу, не прячась за трибуной, — признак уверенного владения сценой."
+    },
+    {
+      "id": "fc_tr_b2_27_6",
+      "front": "Es vermek",
+      "ipa": "[ES ver-mek]",
+      "partOfSpeech": "deyim",
+      "backUz": "Nutq orasida qisqa ongli pauza olmoq («es/xotira bermoq» emas!)",
+      "backRu": "Сделать короткую выразительную паузу в речи",
+      "example": "Önemli bir istatistikten hemen sonra iki saniyelik es vermek, bilginin akılda kalmasını güçlendirir.",
+      "exampleUz": "Muhim statistikadan darhol keyin ikki soniyalik pauza qilish ma’lumotning esda qolishini kuchaytiradi.",
+      "exampleRu": "Двухсекундная пауза сразу после важной статистики усиливает запоминаемость информации."
+    },
+    {
+      "id": "fc_tr_b2_27_7",
+      "front": "Soruyu yinelemek",
+      "ipa": "[so-ru-YU yi-ne-le-mek]",
+      "partOfSpeech": "fiil",
+      "backUz": "Savolni butun zal eshitishi uchun takrorlamoq",
+      "backRu": "Повторить вопрос (для всей аудитории)",
+      "example": "Arka sıradaki katılımcıların da duyabilmesi için konuşmacı yanıtlamadan önce mikrofonda soruyu yineledi.",
+      "exampleUz": "Orqa qatordagi ishtirokchilar ham eshitishi uchun ma’ruzachi javob berishdan oldin mikrofonda savolni takrorladi.",
+      "exampleRu": "Чтобы участники в задних рядах тоже слышали, спикер перед ответом повторил вопрос в микрофон."
+    },
+    {
+      "id": "fc_tr_b2_27_8",
+      "front": "Kapsam dışında",
+      "ipa": "[kap-SAM dı-şın-da]",
+      "partOfSpeech": "ifade",
+      "backUz": "Loyiha yoki taqdimot doirasidan tashqarida",
+      "backRu": "Вне рамок (исследования / презентации)",
+      "example": "Uluslararası vergi düzenlemeleri bugünkü pilot çalışmamızın kapsamı dışında kalmaktadır.",
+      "exampleUz": "Xalqaro soliq qoidalari bugungi tajriba tadqiqotimiz doirasidan tashqarida qolmoqda.",
+      "exampleRu": "Международное налоговое регулирование остаётся за рамками нашего сегодняшнего пилотного проекта."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b2_27_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Dinleyici: Sunumunuzda İzmir pilotunu anlattınız ama gelecek yıl Avrupa şubeleri için hukuki sözleşmelerin tüm maddelerini de şimdi tek tek açıklayabilir misiniz?",
+        "Konuşmacı: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Vaqt chegaralangan konferensiya Q&A sessiyasida ma’ruzachining ham xushmuomala, ham reglamentga rioya qiluvchi eng professional B2 javobini tanlang:",
+      "textRu": "Выберите наиболее профессиональный и дипломатичный ответ докладчика уровня B2, соблюдающий регламент во время Q&A на конференции:",
+      "options": [
+        "Çok yerinde bir soru, katkınız için teşekkürler. Ancak Avrupa şubelerinin sözleşme maddeleri bugünkü İzmir pilotunun kapsamı dışında kalıyor; süreye uymak adına şu an fazla ayrıntıya girmeyelim, dilerseniz oturum sonrasında taslak notları birlikte inceleyelim.",
+        "Bu tamamen konu dışı ve gereksiz bir soru; lütfen sadece benim kapak slaydımda yazan başlıklarla ilgili soru sorun.",
+        "Zamanımız bitti ama yine de kırk beş dakika boyunca Avrupa hukuk sözleşmelerinin tüm maddelerini şimdi buradan okuyacağım.",
+        "Sorunuzu anlamadım, projeksiyon bozulduğu için hemen ekran paylaşımını kapatıp salondan çıkıyorum."
+      ],
+      "correctIndex": 0,
+      "explanation": "Professional Q&A odobiga ko‘ra ma’ruzachi avval hissa uchun minnatdorlik bildiradi («yerinde bir soru, katkınız için teşekkürler»), so‘ng mavzu chegarasini («kapsam dışında») va reglamentni («süreye uymak») eslatib, muhokamani «oturum sonrasında» davom ettirishni taklif qiladi.",
+      "explanationRu": "По этикету Q&A докладчик благодарит за вопрос («yerinde bir soru»), мягко обозначает границы темы («kapsam dışında») и регламент («süreye uymak») и предлагает обсудить детали после сессии («oturum sonrasında»).",
+      "explanations": [
+        "To‘g‘ri! Hurmat, aniq chegaralash («kapsam dışında»), vaqt intizomi («süreye uymak») va yechim («oturum sonrasında») mukammal uyg‘unlashgan.",
+        "Tinglovchining savolini «gereksiz» deb rad etish kasbiy nutq odobiga butunlay zid.",
+        "Reglamentni 45 daqiqaga buzish «süreye uymak» qoidasini qo‘pol buzadi.",
+        "Professional javob berish o‘rniga sessiyani tark etish noto‘g‘ri strategiya."
+      ]
+    },
+    {
+      "id": "q_tr_b2_27_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Taqdimot (sunum) davomida ishlatiladigan har bir turkcha iborani uning aniq vazifasi bilan juftlang:",
+      "textRu": "Сопоставьте каждое турецкое презентационное выражение с его точной коммуникативной функцией:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "çerçeve çizmek",
+          "right": "Kirish qismida mavzuning umumiy chegarasi va maqsadini belgilab berish"
+        },
+        {
+          "id": "p2",
+          "left": "şemada görüldüğü üzere",
+          "right": "Tinglovchi nigohini ekrandagi grafik yoki jarayon chizmasiga yo‘naltirish"
+        },
+        {
+          "id": "p3",
+          "left": "es vermek",
+          "right": "Muhim fikrdan so‘ng qisqa ongli pauza qilib nutq ritmini boshqarish"
+        },
+        {
+          "id": "p4",
+          "left": "soruyu yinelemek",
+          "right": "Q&A da berilgan savolni butun zal va onlayn tinglovchilar eshitishi uchun takrorlash"
+        }
+      ],
+      "explanation": "«çerçeve çizmek» — mavzu chegarasini chizish, «şemada görüldüğü üzere» — vizual ishora, «es vermek» — qisqa pauza olish, «soruyu yinelemek» — savolni zal uchun takrorlash.",
+      "explanationRu": "«çerçeve çizmek» — очертить рамки темы, «şemada görüldüğü üzere» — ссылка на схему, «es vermek» — короткая пауза, «soruyu yinelemek» — повторить вопрос для аудитории."
+    },
+    {
+      "id": "q_tr_b2_27_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi taqdimot jumlalaridan qaysi biri ham to‘g‘ri vizual ishora, ham ikki karra orttirma / shaxssiz majhul, ham rasmiy B2 bog‘lovchisini XATOSIZ birlashtirgan?",
+      "textRu": "Какое презентационное предложение безошибочно сочетает ссылку на визуал, каузатив/пассив и официальный союз уровня B2?",
+      "options": [
+        "Ekranda gördüğünüz gibi tüm anket verileri bağımsız uzmanlara denetlettirilmiştir; ne var ki bölgesel ayrım henüz tamamlanmadığı takdirde nihai bütçe onaylanmayacaktır.",
+        "Ekranda gördüğünüz gibi tüm anket verileri uzmanlara denetledik; oysaki bu slaytı geçirmek için söz sorduk.",
+        "Şemada göründüğü için vurgulanan kısım çok uzundur ama oturumda çay içerek es verelim.",
+        "Kapak slaydında kendimizi tanıttırıp bütün dinleyicilere beşten fazla madde işareti okutulduk."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda «Ekranda gördüğünüz gibi» vizual ishorasi, «denetlettirilmiştir» (ikki karra orttirma + majhul), «ne var ki» va «tamamlanmadığı takdirde» rasmiy bog‘lovchilari to‘liq va xatosiz qo‘llangan.",
+      "explanationRu": "В первом варианте грамматически точно объединены ссылка на экран («Ekranda gördüğünüz gibi»), двойной каузатив в пассиве («denetlettirilmiştir») и связки «ne var ki» + «-madığı takdirde».",
+      "explanations": [
+        "To‘g‘ri! Barcha grammatik va uslubiy B2 elementlari tabiiy va nuqsonsiz tuzilgan.",
+        "«uzmanlara denetledik» noto‘g‘ri nisbat («denetlettirdik» kerak), «slaytı geçirmek» va «söz sorduk» esa o‘zbekcha kalkalar.",
+        "«Şemada göründüğü için» xato qolip («görüldüğü üzere» kerak) va «oturumda çay içmek» soxta do‘st xatosi.",
+        "«kendimizi tanıttırıp» va «okutulduk» fe’l nisbatlari mazmunan va grammatik jihatdan buzuq."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b2_27_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Konuşmacı önemli bir veriyi paylaştıktan sonra iki saniye es verdi, ardından soruyu netleştirip ayrıntıları oturum sonrasına bıraktı» gapining aniq o‘zbekcha ma’nosi qaysi?",
+    "textRu": "Закрепление: каков точный смысл турецкого предложения «Konuşmacı önemli bir veriyi paylaştıktan sonra iki saniye es verdi, ardından soruyu netleştirip ayrıntıları oturum sonrasına bıraktı»?",
+    "options": [
+      "Ma’ruzachi muhim ma’lumotni ulashgach ikki soniya qisqa pauza qildi, so‘ng savolga aniqlik kiritib tafsilotlarni sessiyadan keyinga qoldirdi",
+      "Ma’ruzachi tinglovchilarga ikki soniyalik xotira mashqi berdi, so‘ng savolni yopib kechki ziyofatga taklif qildi",
+      "Ma’ruzachi ikki soniya ichida slaydlarni o‘chirib qo‘ydi va savolga javob berishdan bosh tortdi",
+      "Ma’ruzachi nutqini tezlashtirib, mavzudan tashqari barcha tafsilotlarni majlis o‘rtasida muhokama qildi"
+    ],
+    "correctIndex": 0,
+    "explanation": "«es vermek» = qisqa ongli pauza olmoq («es/xotira bermoq» emas!), «netleştirmek» = aniqlashtirmoq, «oturum sonrasında» = rasmiy sessiyadan keyin («ziyofat o‘tirishi» emas!).",
+    "explanationRu": "«es vermek» = сделать короткую паузу, «netleştirmek» = прояснить/уточнить, «oturum sonrasına bırakmak» = оставить на время после официальной сессии.",
+    "explanations": [
+      "To‘g‘ri! Barcha uchta muhim ibora («es verdi», «netleştirip», «oturum sonrasına bıraktı») aniq tarjima qilingan.",
+      "«es vermek» xotira mashqi emas, «oturum» esa kechki ziyofat emas — ikkala «yalancı eş değer» tuzog‘iga tushilgan.",
+      "Matnda slaydni o‘chirish yoki javobdan bosh tortish haqida gap yo‘q.",
+      "Aksincha, pauza berilgan va ortiqcha tafsilotlar sessiyadan keyinga qoldirilgan."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "es vermek",
+      "turkishMeaningUz": "nutq orasida qisqa ongli pauza olmoq, nafas rostlamoq",
+      "turkishMeaningRu": "сделать короткую выразительную паузу в речи",
+      "uzbekLookalike": "es (xotira / aql)",
+      "uzbekMeaning": "xotira, hush («esga tushmoq» = TR: aklına gelmek)",
+      "exampleTr": "Önemli bir grafik bulgusunu açıkladıktan sonra iki saniyelik es vermek anlatımı çok daha etkili kılar."
+    },
+    {
+      "turkish": "oturum",
+      "turkishMeaningUz": "konferensiya, majlis yoki parlamentning rasmiy sessiyasi",
+      "turkishMeaningRu": "официальная сессия заседания или конференции",
+      "uzbekLookalike": "o‘tirish (ziyofat / suhbat)",
+      "uzbekMeaning": "do‘stlar davrasidagi o‘tirish, ziyofat (TR: buluşma / davet / sohbet)",
+      "exampleTr": "Kapsam dışında kalan teknik ayrıntıları oturum sonrasında araştırma ekibimizle birlikte değerlendirebiliriz."
+    }
+  ],
+  "coversAuditGaps": [
+    "B2 structured corporate and academic presentation skills: opening framing, visual/data referencing, pace/pause control, and diplomatic Q&A management",
+    "High-register presentation collocations and Uzbek L1 presentation calque remediation (bir sonraki slayta geçmek, tartışmaya açmak, söz istemek, süreye uymak, es vermek, oturum sonrasında)"
+  ],
+  "culturalNoteUz": "Turkiyadagi rasmiy va akademik anjumanlarda ma’ruzachiga «Değerli konuşmacı» yoki «Hocam / Hanımefendi / Beyefendi» deb murojaat qilish, savol berishdan oldin qo‘l ko‘tarib o‘zini va tashkilotini qisqacha tanishtirish («Ben ... biriminden ...»), ma’ruzachi esa savolni «Çok yerinde bir soru, katkınız için teşekkürler» deya iliq qarshilashi madaniy me’yor hisoblanadi.",
+  "culturalNoteRu": "На деловых и академических конференциях в Турции принято начинать вопрос с поднятия руки и краткого представления себя и организации, обращаться к докладчику «Hocam / Beyefendi / Hanımefendi», а спикеру — доброжелательно принимать вопрос формулой «Çok yerinde bir soru, katkınız için teşekkürler».",
+  "reviewStatus": "published"
+}

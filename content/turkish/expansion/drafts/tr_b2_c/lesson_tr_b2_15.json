@@ -1,0 +1,1272 @@
+{
+  "id": "lesson_tr_b2_15",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "B2",
+  "estimatedMinutes": 28,
+  "episodeTitle": "15-qism · Huquqiy idorada shartnoma shartlari va sabab-oqibat tahlili",
+  "title": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+  "titleRu": "Конструкции причины, следствия и условия высокого регистра (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+  "summary": "Huquqiy, ma’muriy va akademik B2 uslubida murakkab shart konstruksiyalari (-dığı/-madığı takdirde, -ması/-maması hâlinde, -ması durumunda, -ması kaydıyla, -mak koşuluyla/şartıyla, -dığı müddetçe, -dığı nispette, meğerki), yuqori darajali sabab-natija bog‘lamalari (-ması sebebiyle/nedeniyle/neticesinde, -masından dolayı/ötürü, zira, nitekim, dolayısıyla, hâliyle, bu itibarla, bu bakımdan, bu doğrultuda, öyle ki, o kadar ki) hamda sabab-oqibat fe’l birikmalari (sebep olmak, doğurmak, zemin hazırlamak, önünü açmak, ivme kazandırmak, sekteye uğratmak).",
+  "summaryRu": "Сложные условные конструкции высокого регистра (-dığı/-madığı takdirde, -ması/-maması hâlinde, -ması durumunda, -ması kaydıyla, -mak koşuluyla/şartıyla, -dığı müddetçe, -dığı nispette, meğerki), причинно-следственные связки (-ması sebebiyle/nedeniyle/neticesinde, -masından dolayı/ötürü, zira, nitekim, dolayısıyla, hâliyle, bu itibarla, öyle ki) и глагольные коллокации причины и следствия в деловой и юридической речи.",
+  "canDoUz": "Shartnoma, rasmiy hisobot va tahliliy nutqda murakkab shart (-dığı takdirde, -ması hâlinde, -ması kaydıyla, meğerki) hamda sabab-oqibat (zira, nitekim, dolayısıyla, -masından ötürü, bu itibarla) tuzilmalarini aniq morfologik boshqaruv bilan qo‘llay olaman.",
+  "canDoRu": "Могу точно использовать в договорах, аналитических отчётах и официальной речи условные и причинно-следственные конструкции высокого регистра (-dığı takdirde, -ması hâlinde, -ması kaydıyla, zira, nitekim, dolayısıyla, -masından ötürü), соблюдая морфологическое и падежное управление.",
+  "sceneVisualId": "scene_legal_office",
+  "sceneVisualAltUz": "Huquqiy maslahat idorasida to‘rt nafar yurist va moliyaviy tahlilchining xalqaro ta’minot shartnomasi bandlarini muhokama qilayotgan sahnasi.",
+  "sceneVisualAltRu": "Четверо юристов и финансовых аналитиков в юридическом офисе обсуждают условия международного договора поставки.",
+  "hookUz": "Kundalik nutqda «agar kechiksa, jarima bo‘ladi» deyish oson; biroq shartnoma, ilmiy maqola yoki TYS inshosida «hujjatlar belgilangan muddatda topshirilmagan taqdirda huquqiy jarayon boshlanadi; zero noaniq bandlar jiddiy nizolar tug‘diradi» darajasiga chiqish zarur. Bugun Selin, Hakan, Merve va Tarık bilan huquqiy idorada `-dığı takdirde`, `-ması hâlinde`, `zira`, `nitekim` va `dolayısıyla` tizimini mukammal egallaymiz!",
+  "hookRu": "В быту легко сказать «если опоздает, будет штраф», но в договоре, статье или эссе TYS нужен высокий регистр: «в случае непредставления документов в срок инициируется правовая процедура, ибо неясные пункты порождают споры». Вместе с Селин, Хаканом, Мерве и Тарыком разберём систему `-dığı takdirde`, `-ması hâlinde`, `zira`, `nitekim` и `dolayısıyla`!",
+  "dialogueAudioId": "audio_tr_b2_15",
+  "dialogueLines": [
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın, arkadaşlar; uluslararası yazılım ve lojistik sözleşmesinin son taslağını değerlendirmek üzere toplandık. Metni dün dış danışmanlara da incelettirdik zira belirsiz bırakılan tek bir madde bile ileride ciddi hukuki uyuşmazlıklar doğurabilir.",
+      "uz": "Xayrli tong, do‘stlar, xalqaro dasturiy ta’minot va logistika shartnomasining yakuniy loyihasini baholash uchun yig‘ildik. Matnni kecha tashqi maslahatchilarga ham tekshirtirib oldik; zero noaniq qoldirilgan bitta band ham kelajakda jiddiy huquqiy nizolar keltirib chiqarishi mumkin.",
+      "ru": "Доброе утро, коллеги, мы собрались оценить финальный проект международного договора по ПО и логистике. Вчера мы отдали текст на проверку внешним консультантам, ибо даже один расплывчатый пункт способен в будущем породить серьёзные юридические споры."
+    },
+    {
+      "speaker": "Merve",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Nitekim geçen yılki iç denetim raporumuz bunu rakamlarla doğruladı. İncelediğimiz yüz kırk sözleşmedeki gecikme davalarının yüzde otuz sekizi, teslimat koşullarının açıkça tanımlanmaması sebebiyle ortaya çıkmış; buna karşılık net yaptırım sınırları konulan sözleşmelerde anlaşmazlıklar yüzde altmış iki oranında azalmış.",
+      "uz": "Darhaqiqat, o‘tgan yilgi ichki audit hisobotimiz buni raqamlar bilan tasdiqladi. Ko‘rib chiqilgan bir yuz qirqta shartnomadagi kechikish nizolarining o‘ttiz sakkiz foizi yetkazib berish shartlari aniq belgilanmagani sababli kelib chiqqan; bunga javoban aniq sanksiya chegaralari qo‘yilgan shartnomalarda nizolar oltmish ikki foizga kamaygan.",
+      "ru": "Действительно, наш прошлогодний отчёт внутреннего аудита подтвердил это цифрами. Тридцать восемь процентов споров о просрочках в ста сорока проверенных договорах возникли из-за нечёткого описания условий поставки, тогда как в контрактах с ясными рамками санкций число споров снизилось на шестьдесят два процента."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Öyleyse dördüncü maddeyi yeniden kuralım: yedek parçaların on beş iş günü içinde gümrüğe ulaştırılmaması hâlinde tedarikçi günlük tazminat öder. Ayrıca güvenlik testleri eksiksiz tamamlandığı takdirde sevkiyat izni otomatik olarak devreye girer.",
+      "uz": "Unday bo‘lsa, to‘rtinchi bandni qayta tuzaylik: ehtiyot qismlar o‘n besh ish kuni ichida bojxona punktiga yetkazilmagan taqdirda yetkazib beruvchi kunlik jarima to‘laydi. Shuningdek, xavfsizlik sinovlari to‘liq yakunlangan taqdirda yuk jo‘natish ruxsatnomasi avtomatik ishga tushadi.",
+      "ru": "Тогда переформулируем четвёртый пункт: в случае недоставки запчастей на таможню в течение пятнадцати рабочих дней поставщик выплачивает ежедневную неустойку. Кроме того, при условии полного прохождения тестов безопасности разрешение на отгрузку активируется автоматически."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bir dakika, Hakan Bey; önerinize kısmen katılıyorum; ne var ki liman yoğunluğu veya ağır hava koşulları nedeniyle yaşanan dışsal gecikmeler tedarikçinin elinde değildir. Bu itibarla mücbir sebep kaydını da açıkça eklememiz şart; olmadığı takdirde karşı taraf taslağı imzalamaya yanaşmayacaktır.",
+      "uz": "Bir daqiqa, Hakan bey; taklifingizga qisman qo‘shilaman, biroq port tirbandligi yoki og‘ir ob-havo sharoiti sababli yuzaga keladigan tashqi kechikishlar yetkazib beruvchining qo‘lida emas. Shu e’tibor bilan fors-major qaydini ham ochiq qo‘shishimiz shart; aks holda qarshi tomon loyihani imzolashga rozi bo‘lmaydi.",
+      "ru": "Минутку, Хакан-бей; я частично согласен с вашим предложением, однако внешние задержки из-за перегруженности портов или суровой погоды не зависят от поставщика. Ввиду этого необходимо чётко внести оговорку о форс-мажоре; в противном случае другая сторона не согласится подписать проект."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Tarık Bey çok yerinde bir noktaya değindi. Mücbir sebebin kırk sekiz saat içinde resmî belgelerle bildirilmesi kaydıyla tazminat süresi dondurulur; ancak yazılı bildirim yapılmadığı takdirde standart ceza maddesi yürürlükte kalır. Böylece hakkaniyetli bir neden-sonuç ilişkisi kurulmuş olur.",
+      "uz": "Tarık bey juda o‘rinli nuqtaga to‘xtaldi. Fors-major holati qirq sakkiz soat ichida rasmiy hujjatlar bilan ma’lum qilinishi sharti bilan jarima muddati muzlatiladi; biroq yozma xabarnoma berilmagan taqdirda standart jarima bandi kuchda qoladi. Shu tariqa adolatli sabab-oqibat bog‘liqligi o‘rnatiladi.",
+      "ru": "Тарык-бей затронул очень важный момент. При условии уведомления о форс-мажоре с официальными документами в течение сорока восьми часов начисление неустойки приостанавливается, однако при отсутствии письменного уведомления стандартный штраф остаётся в силе. Так выстраивается справедливая причинно-следственная связь."
+    },
+    {
+      "speaker": "Merve",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ödeme takvimine de bakalım. Son çeyrekte döviz kurlarının dalgalanmasından ötürü iki alt yüklenici nakit akışı sıkıntısı yaşadı; hâliyle teslimat hızları sekteye uğradı ve üretim hattı dolaylı olarak etkilendi.",
+      "uz": "To‘lov jadvaliga ham qaraylik. So‘nggi chorakda valyuta kurslari tebranishi bois ikki subpudratchi pul oqimi tanqisligiga duch keldi; tabiiyki, ularning yetkazib berish sur’ati izdan chiqdi va ishlab chiqarish liniyasi bilvosita zarar ko‘rdi.",
+      "ru": "Посмотрим и на график платежей. В последнем квартале из-за колебаний валютных курсов два субподрядчика столкнулись с нехваткой оборотных средств; естественно, темпы их поставок нарушились, что косвенно затронуло производственную линию."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haklısınız; o kadar ki ekim ayında bir hattı üç günlüğüne durdurmak zorunda kaldık. Dolayısıyla bütçe sınırını aşmamak koşuluyla erken fatura ödemesini bir teşvik aracı olarak kullanmak iş birliğine ciddi ivme kazandıracaktır.",
+      "uz": "Haqsiz; shu qadarki, oktabr oyida bitta liniyani uch kunga to‘xtatishga majbur bo‘ldik. Binobarin, budjet chegarasidan oshmaslik sharti bilan hisob-fakturani erta to‘lashni rag‘bat vositasi sifatida qo‘llash hamkorlikka jiddiy turtki beradi.",
+      "ru": "Вы правы; до такой степени, что в октябре нам пришлось остановить одну линию на три дня. Следовательно, использование досрочной оплаты счетов как стимула при условии невыхода за рамки бюджета придаст сотрудничеству мощный импульс."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bu bakımdan yedinci maddeye karşılıklı şeffaflık ilkesini ekleyelim: taraflar aylık stok raporlarını düzenli paylaştığı müddetçe otuz günlük ödeme vadesi on beş güne çekilir. İki kurum arasındaki güven arttığı nispette hukuki uyuşmazlık maliyeti de düşmektedir.",
+      "uz": "Shu jihatdan yettinchi bandga o‘zaro shaffoflik tamoyilini qo‘shaylik: tomonlar oylik zaxira hisobotlarini muntazam ulashib turar ekan, o‘ttiz kunlik to‘lov muddati o‘n besh kunga qisqartiriladi. Ikki tashkilot o‘rtasidagi ishonch qay darajada ortsa, huquqiy nizolar xarajati ham shu nisbatda kamayadi.",
+      "ru": "В этом отношении добавим в седьмой пункт принцип взаимной прозрачности: пока стороны регулярно обмениваются ежемесячными отчётами по остаткам, тридцатидневный срок оплаты сокращается до пятнадцати дней. В той мере, в какой растёт доверие между организациями, снижаются и издержки на юридические споры."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Veri güvenliği de vazgeçilmez bir ön koşuldur. Müşteri kayıtlarının üçüncü kişilerle paylaşılmaması ve şifreli sunucuda saklanması şartıyla ortak dijital portalın önünü açıyoruz; oysaki eski metinde bu güvence hiç yer almıyordu.",
+      "uz": "Ma’lumotlar xavfsizligi ham voz kechib bo‘lmaydigan asosiy dastlabki shartdir. Mijoz qaydlari uchinchi shaxslarga berilmasligi va shifrlangan serverda saqlanishi sharti bilan umumiy raqamli portalga yo‘l ochyapmiz; vaholanki, eski matnda bu kafolat umuman yo‘q edi.",
+      "ru": "Безопасность данных также является обязательным предварительным условием. Мы открываем дорогу общему цифровому порталу при условии неразглашения данных клиентов третьим лицам и их хранения на зашифрованном сервере, тогда как в прежней редакции этой гарантии вообще не было."
+    },
+    {
+      "speaker": "Merve",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Veri ihlali yaşanması durumunda sözleşmenin tek taraflı feshedilebileceğini açıkça yazalım zira olası bir sızıntı marka itibarımızı doğrudan doğruya zedeler ve ağır idari cezalara sebep olur.",
+      "uz": "Ma’lumotlar buzilishi yuz bergan holatda shartnoma bir tomonlama bekor qilinishi mumkinligini ochiq yozaylik; zero ehtimoliy sizib chiqish brend obro‘yimizga bevosita putur yetkazadi va og‘ir ma’muriy jarimalarga sabab bo‘ladi.",
+      "ru": "Прямо пропишем, что в случае утечки данных договор может быть расторгнут в одностороннем порядке, ибо возможная утечка напрямую ударит по репутации бренда и повлечёт крупные административные штрафы."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bunun üzerine hukuk ekibi son düzeltmeleri bu akşam tamamlar. Ancak önümüzdeki ayın başında imza törenine yetişmemiz kolay görünmüyor; meğerki bütün bölüm müdürleri nihai onaylarını yarın öğlene kadar iletsin.",
+      "uz": "Shundan so‘ng huquq jamoasi oxirgi tuzatishlarni bugun kechqurun yakunlaydi. Biroq kelasi oy boshidagi imzolash marosimiga ulgurishimiz oson ko‘rinmayapti; magarki barcha bo‘lim boshliqlari yakuniy tasdiqlarini ertaga tushgacha yetkazsin.",
+      "ru": "После этого юридическая группа внесёт финальные правки сегодня вечером. Однако успеть к церемонии подписания в начале следующего месяца непросто, разве что все руководители отделов пришлют окончательное согласование до завтрашнего полудня."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bu doğrultuda bütün yöneticilere özet bilgi notunu hemen gönderip taslağı genel müdüre onaylattıracağım. Her hâlükârda bu düzenleme, uzun vadeli ve sorunsuz bir ortaklığa sağlam zemin hazırladı; katkılarınız için teşekkürler.",
+      "uz": "Shu yo‘nalishda barcha rahbarlarga qisqa ma’lumotnomani darhol yuborib, loyihani bosh direktorga tasdiqlattiraman. Har qanday holatda ham bu tartibot uzoq muddatli va muammosiz hamkorlikka mustahkam zamin yaratdi; hissangiz uchun rahmat.",
+      "ru": "В этом направлении я немедленно разошлю краткую справку всем руководителям и передам проект на утверждение генеральному директору. В любом случае эта редакция подготовила прочную почву для долгосрочного и бесперебойного партнёрства; благодарю за вклад."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b2_15_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Huquqiy idoradagi muhokamaga ko‘ra fors-major holatida jarima muddati qaysi shart bilan muzlatiladi va 30 kunlik to‘lov muddati qachon 15 kunga qisqartiriladi?",
+    "textRu": "Согласно обсуждению в юридическом офисе, при каком условии приостанавливается неустойка при форс-мажоре и когда 30-дневный срок оплаты сокращается до 15 дней?",
+    "options": [
+      "Fors-major og‘zaki aytilganda jarima bekor qilinadi, to‘lov muddati esa faqat narx 38% tushirilganda qisqartiriladi",
+      "Fors-major 48 soat ichida rasmiy hujjatlar bilan ma’lum qilinishi sharti bilan («bildirilmesi kaydıyla») jarima muddati muzlatiladi; tomonlar oylik zaxira hisobotlarini muntazam ulashib turar ekan («paylaştığı müddetçe») to‘lov muddati 15 kunga tushiriladi",
+      "Fors-major har qanday holatda ham jarimani bekor qilmaydi, 15 kunlik to‘lov muddati esa faqat ma’lumotlar buzilganda qo‘llanadi",
+      "Tashqi maslahatchilar imzolagan taqdirda barcha jarimalar butunlay olib tashlanadi va to‘lov muddati 45 kunga uzaytiriladi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Selin «Mücbir sebebin kırk sekiz saat içinde resmî belgelerle bildirilmesi kaydıyla tazminat süresi dondurulur» deydi; Tarık esa «taraflar aylık stok raporlarını düzenli paylaştığı müddetçe otuz günlük ödeme vadesi on beş güne çekilir» shartini kiritadi.",
+    "explanationRu": "Селин формулирует условие: неустойка приостанавливается при документальном уведомлении о форс-мажоре в течение 48 часов («bildirilmesi kaydıyla»), а Тарык предлагает сократить срок оплаты до 15 дней, пока стороны регулярно делятся ежемесячными отчётами по остаткам («paylaştığı müddetçe»).",
+    "explanations": [
+      "Og‘zaki xabar yetarli emas (yozma hujjat talab qilinadi), 38% esa narx chegirmasi emas, balki noaniq bandlardan kelib chiqqan nizolar ulushi.",
+      "To‘g‘ri! Har ikki shart — 48 soatda rasmiy bildirishnoma (`-ması kaydıyla`) va oylik zaxira hisobotlarini muntazam almashish (`-dığı müddetçe`) aniq keltirilgan.",
+      "Selin rasmiy xabarnoma bo‘lsa jarima muddati muzlatilishini aytadi; ma’lumotlar buzilishida esa shartnoma bir tomonlama bekor qilinadi.",
+      "Tashqi maslahatchilar matnni ko‘zdan kechirgan, lekin barcha jarimalar bekor qilinmagan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Yuqori registr · Shart va sabab xaritasi",
+      "badgeRu": "Высокий регистр · Карта условия и причины",
+      "title": "Kundalik «-sa / çünkü» dan huquqiy-akademik B2 uslubiga o‘tish",
+      "titleRu": "Переход от бытовых «-sa / çünkü» к официальному регистру B2",
+      "turkishText": "-dığı takdirde · -ması hâlinde · -ması kaydıyla · zira · nitekim · dolayısıyla · bu itibarla",
+      "pronunciation": "«shart (koşul) → tasdiq (nitekim) → sabab (zira / -masından ötürü) → natija (dolayısıyla)»",
+      "uzExplanation": "B2 rasmiy nutqida, shartnomalarda va akademik insholarda oddiy «eğer ... -sa», «çünkü» va «bu yüzden» o‘rnini aniqroq konstruksiyalar egallaydi: shart uchun `-dığı takdirde / -ması hâlinde / -ması kaydıyla`, rasmiy sabab uchun `zira / -masından ötürü`, daliliy tasdiq uchun `nitekim`, mantiqiy yakun uchun esa `dolayısıyla / bu itibarla` qo‘llanadi.",
+      "ruExplanation": "В деловом и академическом регистре B2 бытовые «eğer ... -sa», «çünkü» и «bu yüzden» заменяются точными конструкциями: условие — `-dığı takdirde / -ması hâlinde / -ması kaydıyla`, причина — `zira / -masından ötürü`, подтверждение фактом — `nitekim`, логический вывод — `dolayısıyla / bu itibarla`."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Shart tizimi · Morfologik aniqlik",
+      "badgeRu": "Система условия · Морфологическая точность",
+      "title": "-dığı takdirde vs -ması hâlinde / durumunda / kaydıyla va meğerki",
+      "titleRu": "-dığı takdirde vs -ması hâlinde / durumunda / kaydıyla и союз meğerki",
+      "turkishText": "teslim edildiği takdirde (-dık!)  |  teslim edilmesi hâlinde (-ma!)  |  sınırı aşmamak koşuluyla  |  meğerki uysun",
+      "pronunciation": "[tes-LİM e-dil-di-Yİ tak-dir-DE · e-dil-me-Sİ ha:-lin-DE · ME-yer-ki UY-sun]",
+      "uzExplanation": "1) `takdirde` oldidan DOIM `-dık / -madık` sifatdoshi keladi (`alındığı takdirde`, `ödenmediği takdirde`). 2) `hâlinde`, `durumunda` va `kaydıyla` oldidan DOIM `-ma / -mama` harakat nomi keladi (`iptal edilmesi hâlinde`, `bildirilmesi kaydıyla`). 3) Umumiy yoki bir xil egali shartda `-mak koşuluyla / şartıyla / kaydıyla` ishlatiladi. 4) `meğerki` («magarki, faqatgina ... bo‘lsin») bog‘lovchisi istak/buyruq mayli bilan keladi (`meğerki herkes uysun`).",
+      "ruExplanation": "1) Перед `takdirde` всегда стоит причастие `-dık / -madık` (`alındığı takdirde`). 2) Перед `hâlinde`, `durumunda` и `kaydıyla` — отглагольное имя `-ma / -mama` (`iptal edilmesi hâlinde`). 3) При совпадении субъекта или обобщённом условии используется инфинитив `-mak koşuluyla / şartıyla / kaydıyla`. 4) Союз `meğerki` («разве что») требует желательного/повелительного наклонения (`meğerki herkes uysun`)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Sabab va natija farqi · Nitekim ≠ Dolayısıyla",
+      "badgeRu": "Причина и следствие · Nitekim ≠ Dolayısıyla",
+      "title": "zira · nitekim · dolayısıyla · hâliyle · -ması sebebiyle · -masından dolayı",
+      "titleRu": "zira · nitekim · dolayısıyla · hâliyle · -ması sebebiyle · -masından dolayı",
+      "turkishText": "zira (neden)  |  nitekim (örnekle doğrulama)  |  dolayısıyla (mantıksal sonuç)  |  öyle ki / o kadar ki",
+      "pronunciation": "[Zİ:-ra · Nİ-te-kim · do-la-yı-SIY-la · ha:-LİY-le]",
+      "uzExplanation": "Ko‘p talabalar `nitekim` va `dolayısıyla` ni adashtiradi: `dolayısıyla` va `bundan dolayı / bu itibarla` sababdan kelib chiqqan NATIJA ni bildiradi; `nitekim` esa avval aytilgan da’voni real fakt yoki misol bilan TASDIQLAYDI («Haqiqatan ham / Darhaqiqat...»). Sabab iboralarida esa `-ması sebebiyle / nedeniyle` kelishiksiz, `-masından dolayı / ötürü` esa qat’iy chiqish kelishigi (`-dan`) bilan ishlatiladi.",
+      "ruExplanation": "Частая ошибка — путать `nitekim` и `dolayısıyla`: `dolayısıyla` и `bundan dolayı` вводят логическое СЛЕДСТВИЕ, тогда как `nitekim` («и действительно, как и ожидалось») подтверждает предыдущий тезис фактом или примером. В причинных оборотах `-ması sebebiyle / nedeniyle` идут без падежа, а `-masından dolayı / ötürü` строго требуют исходного падежа (`-dan`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Akademik-huquqiy fe’l birikmalari · B2",
+      "badgeRu": "Глагольные коллокации причины и следствия · B2",
+      "title": "Oqibatni kuchli va aniq ifodalovchi fe’llar va iboralar",
+      "titleRu": "Выразительные глаголы и обороты для описания последствий",
+      "turkishText": "sebep olmak · doğurmak · zemin hazırlamak · önünü açmak · ivme kazandırmak · sekteye uğratmak · ön koşul · her hâlükârda",
+      "pronunciation": "[do-ur-MAK · ze-MİN ha-zır-la-mak · iv-ME ka-zan-dır-mak · sek-te-YE u-rat-mak]",
+      "uzExplanation": "Faqat «etkilemek» bilan cheklanmang! Ijobiy oqibat uchun: `zemin hazırlamak` (zamin yaratmoq), `önünü açmak` (yo‘l ochmoq), `ivme kazandırmak` (turtki/tezlik bermoq). Salbiy oqibat uchun: `sekteye uğratmak` (izdan chiqarmoq), `uyuşmazlık doğurmak` (nizo keltirib chiqarmoq), `sebep olmak` (sabab bo‘lmoq). Daraja uchun: `dolaylı olarak` (bilvosita) va `doğrudan doğruya` (bevosita).",
+      "ruExplanation": "Не ограничивайтесь глаголом «etkilemek»! Для позитивных последствий: `zemin hazırlamak` (подготавливать почву), `önünü açmak` (открывать дорогу), `ivme kazandırmak` (придавать импульс). Для негативных: `sekteye uğratmak` (нарушать ход), `uyuşmazlık doğurmak` (порождать споры), `sebep olmak` (вызывать)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Morfologik tuzoq!",
+      "badgeRu": "Узбекский ↔ Турецкий · Морфологическая ловушка!",
+      "title": "«-ması takdirde» va «-ması dolayı» XATO! Juftlikni adashtirmang",
+      "titleRu": "Не путайте пары: только «-dığı takdirde», «-ması hâlinde» и «-masından dolayı»!",
+      "turkishText": "teslim edildiği takdirde (✅)  |  teslim edilmesi hâlinde (✅)  |  gecikmesinden dolayı (✅)  |  gecikmesi sebebiyle (✅)",
+      "pronunciation": "-dığı ↔ takdirde  ·  -ması ↔ hâlinde / durumunda / sebebiyle  ·  -masından ↔ dolayı / ötürü",
+      "uzExplanation": "O‘zbek tilida «topshirilmagani sababli / topshirilmagan taqdirda» qoliplarida `-gan` va `-ish` shakllari ko‘pincha almashib kelaveradi. Turk tilida esa bu juftliklar temir qoidaga bo‘ysunadi: `takdirde` bilan faqat `-dığı/-madığı`, `hâlinde / durumunda / sebebiyle / nedeniyle` bilan faqat `-ması/-maması`, `dolayı / ötürü` bilan esa albatta chiqish kelishigi `-masından / -mamasından` ishlatiladi!",
+      "ruExplanation": "В турецком языке сочетаемость этих оборотов строго фиксирована: с `takdirde` — только `-dığı/-madığı`, с `hâlinde / durumunda / sebebiyle / nedeniyle` — только `-ması/-maması`, а с `dolayı / ötürü` обязательно добавляется исходный падеж `-masından / -mamasından`.",
+      "wrongUzbekTransfer": "Belgelerin geç teslim edilmesi takdirde ve gecikmesi dolayı ceza uygulanır. (❌)",
+      "naturalTurkish": "Belgeler geç teslim edildiği takdirde ve gecikmesinden dolayı ceza uygulanır."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Huquqiy va kundalik tuzoqlar!",
+      "badgeRu": "Ложные друзья · Юридический и бытовой регистр!",
+      "title": "zira ≠ ziravor (kimyon)!  takdir ≠ qismat (kader)!  doğurmak ≠ faqat tug‘moq!",
+      "titleRu": "zira — «ибо» (НЕ зира/тмин!), takdir — оценка/условие (НЕ судьба!), doğurmak — порождать последствия!",
+      "turkishText": "zira (= çünkü)  |  -dığı takdirde  |  hukuki sonuç doğurmak  |  kimyon (baharat)",
+      "pronunciation": "[Zİ:-ra = zero, chunki · tak-DİR = baholash / shart holati · kim-YON = osh zirasi]",
+      "uzExplanation": "1) O‘zbek tilida «zira» oshga solinadigan xushbo‘y ziravor; turk tilida u ziravor `kimyon` deyiladi, `zira` esa rasmiy yozma nutqda «zero, chunki» ma’nosidagi sabab bog‘lovchisi! 2) O‘zbekcha «taqdir (qismat)» turkchada `kader`; `takdir` esa «qadrlash, baholash» va `-dığı takdirde` qolipida «holat / shart» ma’nosini beradi. 3) Rasmiy matnda `doğurmak` — «oqibat, muammo yoki huquqiy nizo keltirib chiqarmoq» demakdir.",
+      "ruExplanation": "1) Узб. пряность «zira» по-турецки называется `kimyon`, а турецкое `zira` — книжный причинный союз «ибо, так как». 2) «Судьба» по-турецки — `kader`, тогда как `takdir` означает «оценка, признание» и входит в условный оборот `-dığı takdirde`. 3) В юридическом языке `doğurmak` значит «порождать (споры, последствия)».",
+      "wrongUzbekTransfer": "Pilava biraz zira ekledim çünkü benim takdirim böyleymiş. (❌)",
+      "naturalTurkish": "Bu maddenin açıkça yazılması şarttır zira belirsiz ifadeler ciddi hukuki sonuçlar doğurur."
+    }
+  ],
+  "grammarLab": {
+    "title": "Shart konstruksiyasi zanjiri: uygula → uygulan → uygulanma → uygulanmaması → uygulanmaması hâlinde",
+    "titleRu": "Цепочка условной конструкции: uygula → uygulan → uygulanma → uygulanmaması → uygulanmaması hâlinde",
+    "root": "uygula",
+    "rootMeaningUz": "tatbiq qilmoq, amalga oshirmoq",
+    "rootMeaningRu": "применять, исполнять",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-n",
+        "surfaceForm": "uygulan",
+        "triggerVowel": "a (unlidan keyin -n)",
+        "ruleNoteUz": "Unli bilan tugagan fe’l negiziga «-n» majhul nisbat qo‘shimchasi qo‘shilib «tatbiq qilinmoq» ma’nosini beradi.",
+        "ruleNoteRu": "К основе на гласную присоединяется аффикс пассива «-n»: «применяться, исполняться».",
+        "meaningUz": "tatbiq qilinmoq, bajarilmoq",
+        "meaningRu": "применяться, исполняться"
+      },
+      {
+        "suffix": "-ma",
+        "surfaceForm": "uygulanma",
+        "triggerVowel": "a (kalın) → -ma",
+        "ruleNoteUz": "Birinchi «-ma» fe’lning inkor qo‘shimchasi bo‘lib, harakat bajarilmasligini bildiradi.",
+        "ruleNoteRu": "Первый аффикс «-ma» выражает отрицание действия.",
+        "meaningUz": "tatbiq qilinmaslik",
+        "meaningRu": "не применяться"
+      },
+      {
+        "suffix": "-ması",
+        "surfaceForm": "uygulanmaması",
+        "triggerVowel": "a (kalın) → -ma + -s-ı",
+        "ruleNoteUz": "Ikkinchi «-ma» harakat nomini yasaydi, «-s-ı» esa 3-shaxs egalik qo‘shimchasi bo‘lib «bajarilmasligi» ot birikmasini hosil qiladi.",
+        "ruleNoteRu": "Второе «-ma» образует отглагольное имя, а «-s-ı» (притяжательность 3-го лица) даёт значение «неисполнение (чего-либо)».",
+        "meaningUz": "tatbiq qilinmasligi, bajarilmasligi",
+        "meaningRu": "неисполнение, неприменение"
+      },
+      {
+        "suffix": "+ hâlinde",
+        "surfaceForm": "uygulanmaması hâlinde",
+        "triggerVowel": "-ması + hâlinde",
+        "ruleNoteUz": "«hâlinde» ko‘makchisi «-ması / -maması» harakat nomidan keyin qo‘shilib, rasmiy-huquqiy inkor shartini yasaydi.",
+        "ruleNoteRu": "Послелог «hâlinde» сочетается с «-ması / -maması» и формирует официальное отрицательное условие.",
+        "meaningUz": "tatbiq qilinmagan / bajarilmagan taqdirda",
+        "meaningRu": "в случае неприменения / неисполнения"
+      }
+    ],
+    "challengePromptUz": "Rasmiy shartnoma jumlasida morfologik juftligi 100% to‘g‘ri bo‘lgan shart tuzilmasini tanlang:",
+    "challengePromptRu": "Выберите морфологически верную условную конструкцию для официального пункта договора:",
+    "challengeStem": "Güvenlik kurallarının otuz gün içinde ___ yasal süreç başlatılır.",
+    "challengeOptions": [
+      "uygulanmadığı hâlinde",
+      "uygulanmaması takdirde",
+      "uygulanmaması hâlinde",
+      "uygulanmasından takdirde"
+    ],
+    "correctOptionIndex": 2,
+    "explanationUz": "«hâlinde» faqat «-ması / -maması» bilan juftlashadi (`uygulanmaması hâlinde`), «takdirde» esa faqat «-dığı / -madığı» bilan keladi (`uygulanmadığı takdirde`).",
+    "explanationRu": "«hâlinde» сочетается строго с «-ması / -maması» (`uygulanmaması hâlinde`), а «takdirde» — только с «-dığı / -madığı» (`uygulanmadığı takdirde`)."
+  },
+  "speaking": {
+    "scenario": "Huquqiy maslahatchi sifatida hamkor kompaniya vakiliga shartnomadagi majburiyat shartlari, fors-major qoidasi va jarima oqibatlarini rasmiy tilda tushuntirish",
+    "scenarioRu": "Объяснение представителю компании-партнёра договорных условий, оговорки о форс-мажоре и последствий нарушений в официальном регистре",
+    "targetPhrase": "Belgeler kırk sekiz saat içinde sunulduğu takdirde tazminat dondurulur zira açık kurallar uzun vadeli iş birliğine sağlam zemin hazırlar.",
+    "pronunciationGuide": "[bel-ge-LER kırk se-KİZ sa-AT i-çin-de su-nul-du-U tak-dir-DE taz-mi:-NAT don-du-ru-LUR · Zİ:-ra a-ÇIK ku-ral-LAR u-ZUN va:-de-Lİ İŞ bir-li-yi-ne sa:-LAM ze-MİN ha-zır-LAR]",
+    "meaningUz": "Hujjatlar qirq sakkiz soat ichida taqdim etilgan taqdirda jarima muzlatiladi; zero aniq qoidalar uzoq muddatli hamkorlikka mustahkam zamin yaratadi.",
+    "meaningRu": "При условии предоставления документов в течение сорока восьми часов начисление неустойки приостанавливается, ибо чёткие правила готовят прочную почву для долгосрочного сотрудничества.",
+    "roleplayPromptTr": "Yeni tedarik sözleşmemizde teslimat gecikmesi ve veri güvenliği ihlali yaşanırsa tam olarak hangi hukuki sonuçlar doğacaktır?",
+    "roleplayPromptUz": "Yangi ta’minot shartnomamizda yetkazib berish kechikishi va ma’lumotlar xavfsizligi buzilishi yuz bersa, aniq qanday huquqiy oqibatlar kelib chiqadi?",
+    "roleplayPromptRu": "Какие именно юридические последствия наступят по нашему новому договору поставки при задержке доставки и нарушении безопасности данных?",
+    "modelReplies": [
+      "Mücbir sebebin kırk sekiz saat içinde belgelenmesi kaydıyla ek süre tanınır; ancak bildirim yapılmadığı takdirde günlük tazminat işler. Veri ihlali yaşanması hâlinde ise sözleşme tek taraflı feshedilebilir zira bilgi güvenliği temel ön koşulumuzdur.",
+      "Ödemelerin zamanında yapılmasından dolayı nakit akışınız korunur; buna karşılık teslimatın on beş günü aşması durumunda yaptırım devreye girer. Bu itibarla bütün maddelerin baştan netleştirilmesi her hâlükârda her iki tarafın yararınadır."
+    ],
+    "tipsUz": [
+      "«takdirde» va «hâlinde» iboralaridan keyin qisqa nafas pauzasi qiling — bu shart va natija chegarasini tinglovchiga aniq eshittiradi.",
+      "«zira» [Zİ:-ra] va «hâliyle» [ha:-LİY-le] so‘zlarida birinchi unlini biroz cho‘zib, ravon va vazmin ohangda talaffuz qiling."
+    ],
+    "tipsRu": [
+      "Делайте короткую интонационную паузу сразу после «takdirde» и «hâlinde», чтобы чётко отделить условие от следствия.",
+      "В словах «zira» и «hâliyle» слегка удлиняйте первый гласный и сохраняйте спокойный официальный темп."
+    ]
+  },
+  "reading": {
+    "title": "Kurumsal Sözleşmelerde Koşul ve Neden-Sonuç Maddelerinin Hukuki Etkisi",
+    "titleRu": "Юридическое значение условных и причинно-следственных положений в корпоративных договорах",
+    "passageTr": "Küresel ticaret hacminin genişlemesiyle birlikte şirketler arası sözleşmelerin dili sıradan bir prosedür olmaktan çıkmış, doğrudan doğruya risk yönetiminin temel aracına dönüşmüştür. Ankara merkezli Ticari Tahkim Gözlemevinin 2026 yılında dört yüz seksen orta ve büyük ölçekli işletmeyle yürüttüğü kapsamlı inceleme, metinlerdeki neden-sonuç ilişkisinin ne kadar belirleyici olduğunu rakamlarla ortaya koymuştur. Araştırmaya göre, ticari uyuşmazlıkların yüzde kırk biri yükümlülük sınırlarının muğlak bırakılması sebebiyle mahkemeye taşınmaktadır. Buna karşılık, yaptırım ve istisna koşullarını açık biçimde tanımlayan sözleşmelerde anlaşmazlıkların çözüm süresi yüzde elli sekiz kısalmakta, hukuki giderler yüzde otuz dört azalmakta ve sözleşme yenileme oranı yüzde doksan bire ulaşmaktadır.\n\nİncelemede öne çıkan bir ihracat lojistiği vakası, tek bir bağlacın ticari kaderi nasıl değiştirdiğini açıkça göstermektedir. İlk sözleşme taslağında gümrük gecikmeleri hakkında yalnızca genel bir iyi niyet ifadesi yer almış; oysaki liman yoğunluğundan ötürü yaşanan dokuz günlük aksama iki taraf arasında ağır bir tazminat krizi doğurmuştur. Nitekim krizin büyümesi üzerine sevkiyat iki hafta boyunca sekteye uğramış, hâliyle alıcı firmanın perakende satış planı da dolaylı olarak zarar görmüştür. Bunun üzerine iki şirket metni bağımsız ticaret hukukçularına yeniden incelettirmiş ve bütün kritik aşamaları kesin koşul kalıplarına bağlamıştır.\n\nYeni düzenlemede, yükleme belgelerinin kırk sekiz saat içinde sisteme girilmesi kaydıyla mücbir sebep ertelemesinin otomatik işleyeceği; ancak yazılı bildirim yapılmadığı takdirde günlük gecikme cezasının uygulanacağı hükme bağlanmıştır. Ayrıca kalite denetimlerinin eksiksiz tamamlanması ve veri güvenliğinin sağlanması temel ön koşul kabul edilmiştir. Öte yandan, stok raporlarının düzenli paylaşılması şartıyla otuz günlük fatura vadesi on beş güne çekilmiştir; öyle ki nakit akışı güçlenen tedarikçinin teslimat performansı bir çeyrekte belirgin ivme kazanmıştır. Aynı zamanda bütçe sınırını aşmamak koşuluyla sezonluk ek kapasite primi eklenmiş, bu doğrultuda iki kurumun depo planlaması ortak yazılım üzerinden senkronize edilmiştir.\n\nUzmanlar, sözleşme hukukunda netliğin yalnızca ceza kesmek için değil karşılıklı güvene zemin hazırlamak için gerekli olduğunu vurgulamaktadır. Zira yükümlülükler şeffaf biçimde tanımlandığı müddetçe taraflar beklenmedik krizlerde bile paniğe kapılmadan çözüm üretir; güven arttığı nispette yeni yatırımların önü açılır. Dolayısıyla bu itibarla hazırlanan metinler, olası bir aksaklık yaşanması hâlinde bile ticari ortaklığı koruyan en güçlü güvence sayılır ve gereksiz davaların önüne geçilir.",
+    "question": {
+      "id": "q_tr_b2_15_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "2026-yilda 480 ta korxona o‘rtasida o‘tkazilgan tadqiqot natijalariga ko‘ra aniq shart va sanksiya bandlariga ega shartnomalar qanday natija bergan?",
+      "textRu": "Согласно исследованию 480 предприятий (2026), к каким результатам привели договоры с чётко прописанными условиями и санкциями?",
+      "options": [
+        "Nizolarni hal qilish muddati 58% qisqargan, huquqiy xarajatlar 34% kamaygan va shartnomani yangilash ulushi 91% ga yetgan",
+        "Nizolarning 41% i faqat 48 soatlik fors-major qoidasi sababli sudga oshirilgan",
+        "Huquqiy xarajatlar 58% oshgan, lekin to‘lov muddati 34 kunga qisqartirilgan",
+        "Shartnomalarning 91% i tashqi maslahatchilarsiz bekor qilingan va nizolar 41% ga ko‘paygan"
+      ],
+      "correctIndex": 0,
+      "explanation": "1-xatboshida aniq shart va istisnolarni belgilagan shartnomalarda nizolarni hal qilish muddati 58% qisqargani, huquqiy xarajatlar 34% kamaygani va shartnomani yangilash ulushi 91% ga yetgani aniq ko‘rsatilgan.",
+      "explanationRu": "В первом абзаце указано: в договорах с чёткими условиями срок урегулирования споров сокращается на 58%, юридические издержки падают на 34%, а доля продления контрактов достигает 91%.",
+      "explanations": [
+        "To‘g‘ri! 58% tezroq yechim, 34% kamroq huquqiy xarajat va 91% yangilanish ko‘rsatkichlari matnga aynan mos.",
+        "41% ko‘rsatkichi 48 soatlik qoida tufayli emas, balki majburiyat chegaralari noaniq («muğlak») qoldirilgani sababli sudga tushgan nizolar ulushidir.",
+        "Raqamlar va yo‘nalishlar chalkashtirilgan: xarajatlar oshmagan, balki 34% kamaygan.",
+        "Matn mazmuniga butunlay teskari — aniq shartlar hamkorlikni mustahkamlagan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b2_15_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matndagi eksport logistikasi misolida dastlabki shartnoma inqirozi nimadan kelib chiqdi va yangi tahrirda qanday chora ko‘rildi?",
+        "textRu": "Чем был вызван кризис в примере из экспортной логистики и какие меры приняли в новой редакции договора?",
+        "options": [
+          "Dastlabki matnda bojxona kechikishlari uchun faqat umumiy ezgu niyat iborasi bor edi; yangi tahrirda 48 soatlik rasmiy bildirishnoma sharti (`-ması kaydıyla`), jarima chegarasi va muntazam hisobot evaziga 15 kunlik to‘lov muddati belgilandi",
+          "Tashuvchi kompaniya ma’lumotlar xavfsizligini buzgani uchun shartnoma butunlay bekor qilindi va sud jarayoni boshlandi",
+          "Port tirbandligi sababli barcha sifat tekshiruvlari bekor qilindi va to‘lov muddati 30 kundan 60 kunga uzaytirildi",
+          "Xaridor firma chakana savdo rejasini yashirgani uchun yetkazib beruvchi ikki haftaga jarima to‘ladi"
+        ],
+        "correctIndex": 0,
+        "explanation": "2- va 3-xatboshilarda dastlabki matndagi noaniq umumiy ibora 9 kunlik port kechikishida tovon inqiroziga sabab bo‘lgani, keyin esa hujjatlarni 48 soat ichida kiritish sharti, bildirilmaganda jarima va muntazam hisobot evaziga 15 kunlik to‘lov muddati joriy etilgani bayon qilingan.",
+        "explanationRu": "Во 2-м и 3-м абзацах объясняется: расплывчатая фраза в первом проекте породила спор при 9-дневной задержке, поэтому в новой редакции прописали 48-часовое уведомление о форс-мажоре, штраф при его отсутствии и сокращение срока оплаты до 15 дней при регулярной отчётности.",
+        "explanations": [
+          "To‘g‘ri! Barcha sabab-oqibat zanjiri va yangi shartlar aniq aks ettirilgan.",
+          "Matnda ma’lumotlar buzilishi haqida emas, port tirbandligi va noaniq matn haqida so‘z boradi.",
+          "Aksincha, sifat nazorati asosiy «ön koşul» deb belgilangan va to‘lov muddati 15 kunga qisqartirilgan.",
+          "Chakana savdo rejasi yashirilmagan — yuk tashish izdan chiqqani oqibatida bilvosita zarar ko‘rgan."
+        ]
+      },
+      {
+        "id": "q_tr_b2_15_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 2-xatboshisidagi «Nitekim krizin büyümesi üzerine sevkiyat iki hafta boyunca sekteye uğramış...» jumlasida «nitekim» bog‘lovchisi qanday vazifani bajaradi?",
+        "textRu": "Какую функцию выполняет союз «nitekim» во втором абзаце («Nitekim krizin büyümesi üzerine sevkiyat iki hafta boyunca sekteye uğramış...»)?",
+        "options": [
+          "Avvalgi jumlaga keskin ziddiyat («lekin, aksincha») qo‘yadi",
+          "Shart va istisno («agar ... bo‘lmasa») ma’nosini kiritadi",
+          "Avvalgi jumlada aytilgan da’voni real oqibat va aniq fakt bilan tasdiqlaydi («darhaqiqat, kutilganidek...»)",
+          "Muallifning gumon va ishonchsizligini («ehtimol, balki») bildiradi"
+        ],
+        "correctIndex": 2,
+        "explanation": "«Nitekim» avvalgi fikr («ağır bir tazminat krizi doğurmuştur») chindan ham yuz berganini aniq oqibat («sevkiyat iki hafta boyunca sekteye uğramış») orqali tasdiqlovchi B2 bog‘lovchisidir.",
+        "explanationRu": "«Nitekim» («и действительно, как и следовало ожидать») подтверждает высказанный ранее тезис конкретным фактом и развитием событий.",
+        "explanations": [
+          "Ziddiyat uchun «ne var ki», «oysaki» yoki «buna karşılık» ishlatiladi.",
+          "Shart uchun «-dığı takdirde» yoki «-ması hâlinde» qo‘llanadi.",
+          "To‘g‘ri! «Nitekim» avvalgi fikrning hayotiy fakt bilan tasdig‘ini kiritadi.",
+          "Gumon uchun «herhâlde» yoki «olsa gerek» ishlatiladi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b2_15_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "«-madığı ___» shart konstruksiyasini («zarur xavfsizlik choralari o‘z vaqtida ko‘rilmagan taqdirda») to‘g‘ri yakunlovchi bitta turkcha so‘zni yozing:",
+      "textRu": "Впишите одно турецкое слово, грамматически верно завершающее условную конструкцию «-madığı ___» («в случае если необходимые меры безопасности не будут приняты вовремя»):",
+      "blankTemplate": "Gerekli güvenlik önlemleri zamanında alınmadığı ___, üretim hattındaki aksaklıklar daha da büyüyebilir.",
+      "acceptedAnswers": [
+        "takdirde",
+        "Takdirde"
+      ],
+      "explanation": "«-dığı / -madığı» sifatdoshidan keyin qat’iy ravishda «takdirde» keladi («alınmadığı takdirde»); «hâlinde» esa faqat «-ması / -maması» bilan ishlatiladi («alınmaması hâlinde»).",
+      "explanationRu": "После причастия «-dığı / -madığı» строго используется «takdirde» («alınmadığı takdirde»), тогда как «hâlinde» требует формы «-ması / -maması».",
+      "wrongFeedback": "«-madığı» sifatdoshiga mos keladigan yagona shart so‘zi: takdirde («hâlinde» faqat «-maması» bilan keladi).",
+      "wrongFeedbackRu": "С формой «-madığı» сочетается строго «takdirde» («hâlinde» требует «-maması»)."
+    },
+    "freePrompt": {
+      "id": "q_tr_b2_15_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 150,
+      "text": "Kamida 150 so‘zlik turkcha rasmiy «Sözleşme Uyum ve Koşul Bildirimi» (Shartnoma shartlari va sabab-oqibat bildirishnomasi) yozing. Vaziyat: xalqaro yetkazib beruvchi hamkoringizga yangi yilgi shartnoma shartlarini tushuntiryapsiz. Matnda quyidagilarni to‘g‘ri qo‘llang: 1) kamida ikki xil shart konstruksiyasi (`-dığı takdirde`, `-maması hâlinde`, `-ması kaydıyla`, `-mak koşuluyla` yoki `-dığı müddetçe`); 2) kamida uchta sabab-natija bog‘lamasi (`zira`, `nitekim`, `dolayısıyla`, `-masından ötürü`, `bu itibarla`, `hâliyle`); 3) kamida ikkita akademik-huquqiy fe’l birikmasi (`doğurmak`, `sekteye uğratmak`, `zemin hazırlamak`, `ivme kazandırmak`, `ön koşul`).",
+      "textRu": "Напишите на турецком языке официальное уведомление о договорных условиях («Sözleşme Uyum ve Koşul Bildirimi») объёмом не менее 150 слов. Ситуация: вы направляете деловому партнёру разъяснение обновлённых условий контракта. Включите: 1) минимум две условные конструкции (`-dığı takdirde`, `-maması hâlinde`, `-ması kaydıyla`, `-mak koşuluyla` или `-dığı müddetçe`); 2) минимум три причинно-следственные связки (`zira`, `nitekim`, `dolayısıyla`, `-masından ötürü`, `bu itibarla`, `hâliyle`); 3) минимум две коллокации причины и следствия (`doğurmak`, `sekteye uğratmak`, `zemin hazırlamak`, `ivme kazandırmak`, `ön koşul`).",
+      "contextSnippet": "Qolip: Sayın İş Ortağımız, | Geçtiğimiz yıl yaşanan ... -masından ötürü sözleşme maddelerini güncelledik; nitekim ... | ... -dığı takdirde ... | ... -maması hâlinde ... | Zira ... | Dolayısıyla / Bu itibarla ... sağlam bir zemin hazırlayacaktır.",
+      "sampleResponse": "Sayın İş Ortağımız,\n\nGeçtiğimiz çeyrekte gümrük süreçlerinin beklenenden uzun sürmesinden ötürü sevkiyat takvimimizde ciddi aksaklıklar yaşanmış, hâliyle bölge depolarımızın dağıtım düzeni birkaç kez sekteye uğramıştır. Nitekim son altı aylık performans raporlarımızda gecikmelerin önemli bir bölümünün sözleşmedeki belirsiz bildirim süreleri sebebiyle ortaya çıktığı görülmüştür. Bu itibarla yeni dönem tedarik sözleşmemizi hukuk ekibimize yeniden incelettirip neden-sonuç ilişkisi açık maddelerle güncelledik.\n\nYeni düzenlemeye göre, mücbir sebep durumlarının kırk sekiz saat içinde resmî evrakla belgelenmesi kaydıyla teslimat süresi ek ceza uygulanmaksızın uzatılır. Ancak yazılı bildirim zamanında yapılmadığı takdirde günlük gecikme tazminatı otomatik olarak işler; ayrıca yükümlülüklerin otuz gün boyunca yerine getirilmemesi hâlinde sözleşmeyi feshetme hakkımız saklı kalır. Kalite sertifikalarının eksiksiz paylaşılması ve veri güvenliğine uyulması ise ortak dijital sistemin temel ön koşuludur zira şeffaf olmayan bir süreç ileride ağır hukuki uyuşmazlıklar doğurabilir.\n\nBuna karşılık, aylık stok verileri düzenli aktarıldığı müddetçe ve bütçe sınırını aşmamak koşuluyla fatura ödeme vademizi on beş güne indiriyoruz. Dolayısıyla bu dengeli modelin ticari iş birliğimize güçlü bir ivme kazandıracağına ve her hâlükârda uzun vadeli güvene zemin hazırlayacağına inanıyoruz.\n\nSaygılarımla,\nHukuk ve Tedarik Koordinasyon Müdürlüğü",
+      "rubricCriteria": [
+        {
+          "id": "b2_15_w_c1",
+          "labelUz": "Kamida 150 ta turkcha so‘z hamda rasmiy-huquqiy yozishma tuzilmasi (murojaat → asos/statistika → shartlar va istisnolar → yakuniy xulosa)",
+          "labelRu": "Не менее 150 турецких слов и чёткая структура официального уведомления (обращение → основания → условия и исключения → вывод)"
+        },
+        {
+          "id": "b2_15_w_c2",
+          "labelUz": "Shart juftliklari morfologik jihatdan 100% to‘g‘ri (-dığı/-madığı takdirde, -ması/-maması hâlinde, -ması kaydıyla, -mak koşuluyla)",
+          "labelRu": "Условные конструкции морфологически безупречны (-dığı/-madığı takdirde, -ması/-maması hâlinde, -ması kaydıyla, -mak koşuluyla)"
+        },
+        {
+          "id": "b2_15_w_c3",
+          "labelUz": "Sabab, tasdiq va natija bog‘lamalari (zira, nitekim, dolayısıyla, -masından ötürü, bu itibarla, hâliyle) o‘z semantik vazifasida ishlatilgan",
+          "labelRu": "Связки причины, подтверждения и следствия (zira, nitekim, dolayısıyla, -masından ötürü, bu itibarla, hâliyle) употреблены точно по смыслу"
+        },
+        {
+          "id": "b2_15_w_c4",
+          "labelUz": "Akademik-huquqiy fe’l birikmalari (sekteye uğratmak, doğurmak, ivme kazandırmak, zemin hazırlamak, ön koşul) tabiiy qo‘llangan",
+          "labelRu": "Естественно использованы деловые коллокации (sekteye uğratmak, doğurmak, ivme kazandırmak, zemin hazırlamak, ön koşul)"
+        }
+      ],
+      "explanation": "Namunaviy matnda barcha morfologik juftliklar («-masından ötürü», «belgelenmesi kaydıyla», «yapılmadığı takdirde», «yerine getirilmemesi hâlinde», «aktarıldığı müddetçe», «aşmamak koşuluyla»), sabab-tasdiq-natija farqi («nitekim», «zira», «dolayısıyla», «bu itibarla») va ikki karra orttirma («incelettirip») mukammal uyg‘unlashgan.",
+      "explanationRu": "В образце точно соблюдена сочетаемость всех условных и причинных конструкций, разграничены «nitekim», «zira» и «dolayısıyla», а также использован двойной каузатив («incelettirip»)."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b2_15_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba rasmiy shartnoma jumlasida «takdirde» oldidan sifatdosh o‘rniga harakat nomi (-mesi) ishlatdi va «dolayı» oldidan chiqish kelishigini (-ndan) tushirib qoldirdi. To‘liq to‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Учащийся ошибочно поставил отглагольное имя (-mesi) перед «takdirde» и опустил исходный падеж (-ndan) перед «dolayı». Выберите полностью верный турецкий вариант:",
+      "sentenceWithError": "Belgeler eksik teslim edilmesi takdirde başvuru reddedilir; ayrıca sürenin aşılması dolayı ek ücret talep edilir.",
+      "options": [
+        "Belgeler eksik teslim edildiği takdirde başvuru reddedilir; ayrıca sürenin aşılması dolayı ek ücret talep edilir.",
+        "Belgeler eksik teslim edilmesi takdirde başvuru reddedilir; ayrıca sürenin aşılmasından dolayı ek ücret talep edilir.",
+        "Belgeler eksik teslim edildiği takdirde başvuru reddedilir; ayrıca sürenin aşılmasından dolayı ek ücret talep edilir.",
+        "Belgeler eksik teslim edildiği hâlinde başvuru reddedilir; ayrıca sürenin aşılmasından sebebiyle ek ücret talep edilir."
+      ],
+      "correctIndex": 2,
+      "explanation": "«takdirde» oldidan «-dığı» sifatdoshi («teslim edildiği takdirde»), «dolayı» oldidan esa albatta chiqish kelishigi «-masından» («aşılmasından dolayı») kelishi shart.",
+      "explanationRu": "Перед «takdirde» необходимо причастие «-dığı» («teslim edildiği takdirde»), а перед «dolayı» — исходный падеж «-masından» («aşılmasından dolayı»).",
+      "explanations": [
+        "Birinchi qism to‘g‘ri, biroq «sürenin aşılması dolayı» da chiqish kelishigi («-ndan») yetishmayapti.",
+        "Ikkinchi qism to‘g‘ri, lekin «teslim edilmesi takdirde» morfologik juftlikni buzadi.",
+        "To‘g‘ri! «teslim edildiği takdirde» va «aşılmasından dolayı» — ikkala rasmiy B2 qolipi ham 100% to‘g‘ri.",
+        "«edildiği hâlinde» va «aşılmasından sebebiyle» ikkala juftlikni ham teskari buzgan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b2_15_001",
+      "lemma": "-dığı takdirde",
+      "pos": "ifade",
+      "uz": "... qilgan taqdirda, agar ... bo‘lsa",
+      "ru": "в случае если..., при условии что...",
+      "exampleTr": "Başvuru belgeleri belirtilen tarihe kadar teslim edildiği takdirde adaylar mülakat aşamasına davet edilecektir.",
+      "exampleUz": "Ariza hujjatlari belgilangan sanagacha topshirilgan taqdirda nomzodlar suhbat bosqichiga taklif etiladi.",
+      "exampleRu": "В случае если документы будут сданы до указанной даты, кандидаты будут приглашены на этап собеседования.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_002",
+      "lemma": "-ması hâlinde",
+      "pos": "ifade",
+      "uz": "... bo‘lgan holda, ... taqdirda",
+      "ru": "в случае (совершения действия)",
+      "exampleTr": "Uçuşun olumsuz hava koşulları yüzünden iptal edilmesi hâlinde yolculara ücretsiz konaklama sağlanmaktadır.",
+      "exampleUz": "Parvoz noqulay ob-havo sharoiti tufayli bekor qilingan taqdirda yo‘lovchilarga bepul turar joy ta’minlanadi.",
+      "exampleRu": "В случае отмены рейса из-за неблагоприятных погодных условий пассажирам предоставляется бесплатное проживание.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_003",
+      "lemma": "-madığı takdirde",
+      "pos": "ifade",
+      "uz": "... qilmagan taqdirda, agar ... bo‘lmasa",
+      "ru": "в случае если не..., при невыполнении...",
+      "exampleTr": "Kalite kontrol belgeleri sevk tarihinden önce sisteme yüklenmediği takdirde gümrük işlemleri otomatik olarak beklemeye alınır.",
+      "exampleUz": "Sifat nazorati hujjatlari jo‘natish sanasidan oldin tizimga yuklanmagan taqdirda bojxona rasmiylashtiruvi avtomatik ravishda kutishga olinadi.",
+      "exampleRu": "В случае если документы контроля качества не будут загружены в систему до даты отгрузки, таможенное оформление автоматически приостанавливается.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_004",
+      "lemma": "-maması hâlinde",
+      "pos": "ifade",
+      "uz": "... bo‘lmagan holda, ... bajarilmagan taqdirda",
+      "ru": "в случае отсутствия / невыполнения...",
+      "exampleTr": "Yıllık bakım raporlarının yetkili kuruma sunulmaması hâlinde tesisin işletme ruhsatı geçici olarak askıya alınır.",
+      "exampleUz": "Yillik texnik xizmat hisobotlari vakolatli idoraga taqdim etilmagan holda korxonaning faoliyat litsenziyasi vaqtincha to‘xtatiladi.",
+      "exampleRu": "В случае непредставления ежегодных отчётов о техобслуживании в уполномоченный орган лицензия на эксплуатацию объекта временно приостанавливается.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_005",
+      "lemma": "-ması kaydıyla",
+      "pos": "ifade",
+      "uz": "... qayd etilishi / bajarilishi sharti bilan",
+      "ru": "при условии что..., с оговоркой что...",
+      "exampleTr": "Müze yönetimi, fotoğraf çekiminde flaş kullanılmaması kaydıyla araştırmacıların tarihî salonda çalışmasına onay verdi.",
+      "exampleUz": "Muzey rahbariyati suratga olishda chiroq chaqnashi ishlatilmasligi sharti bilan tadqiqotchilarning tarixiy zalda ishlashiga ruxsat berdi.",
+      "exampleRu": "Администрация музея одобрила работу исследователей в историческом зале при условии неприменения фотовспышки при съёмке.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_006",
+      "lemma": "-mak kaydıyla",
+      "pos": "ifade",
+      "uz": "... qilish sharti bilan",
+      "ru": "при условии (сделать что-либо)",
+      "exampleTr": "Kütüphane, nadir eserleri yalnızca okuma salonunda incelemek kaydıyla araştırmacıların erişimine açıyor.",
+      "exampleUz": "Kutubxona noyob asarlarni faqat o‘quv zalida ko‘zdan kechirish sharti bilan tadqiqotchilar foydalanishiga ochmoqda.",
+      "exampleRu": "Библиотека открывает исследователям доступ к редким изданиям при условии их изучения исключительно в читальном зале.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_007",
+      "lemma": "-mak koşuluyla",
+      "pos": "ifade",
+      "uz": "... bajarish sharti bilan",
+      "ru": "при условии (выполнить что-либо)",
+      "exampleTr": "Yönetim kurulu, bütçe sınırını aşmamak koşuluyla yeni laboratuvar donanımının alınmasını onayladı.",
+      "exampleUz": "Boshqaruv kengashi budjet chegarasidan oshmaslik sharti bilan yangi laboratoriya jihozlarini sotib olishni ma’qulladi.",
+      "exampleRu": "Совет директоров одобрил закупку нового лабораторного оборудования при условии невыхода за рамки бюджета.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_008",
+      "lemma": "-mak şartıyla",
+      "pos": "ifade",
+      "uz": "... qilish sharti bilan",
+      "ru": "с условием (сделать что-либо)",
+      "exampleTr": "Üniversite, haftalık devamsızlık sınırına uymak şartıyla çalışan öğrencilere akşam oturumlarına katılma hakkı tanıyor.",
+      "exampleUz": "Universitet haftalik dars qoldirish chegarasiga rioya qilish sharti bilan ishlaydigan talabalarga kechki mashg‘ulotlarga qatnashish huquqini bermoqda.",
+      "exampleRu": "Университет предоставляет работающим студентам право посещать вечерние занятия при условии соблюдения лимита пропусков.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_009",
+      "lemma": "-ması durumunda",
+      "pos": "ifade",
+      "uz": "... yuz bergan holatda, ... bo‘lgan taqdirda",
+      "ru": "в случае возникновения / наступления...",
+      "exampleTr": "Elektrik kesintisinin iki saatten uzun sürmesi durumunda yedek jeneratörler otomatik olarak devreye girer.",
+      "exampleUz": "Elektr uzilishi ikki soatdan uzoq davom etgan holatda zaxira generatorlar avtomatik ravishda ishga tushadi.",
+      "exampleRu": "В случае если отключение электричества продлится более двух часов, резервные генераторы включаются автоматически.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_010",
+      "lemma": "-dığı müddetçe",
+      "pos": "ifade",
+      "uz": "... muddat davomida, ... ekan",
+      "ru": "до тех пор пока..., пока...",
+      "exampleTr": "Toplumsal diyalog kanalları açık tutulduğu müddetçe en karmaşık anlaşmazlıklar bile barışçıl biçimde çözülebilir.",
+      "exampleUz": "Ijtimoiy muloqot kanallari ochiq saqlanar ekan, eng murakkab kelishmovchiliklar ham tinch yo‘l bilan hal etilishi mumkin.",
+      "exampleRu": "До тех пор пока каналы общественного диалога остаются открытыми, даже самые сложные разногласия можно решить мирным путём.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_011",
+      "lemma": "-dığı nispette",
+      "pos": "ifade",
+      "uz": "... darajada, ... nisbatda",
+      "ru": "в той мере, в какой...; пропорционально тому как...",
+      "exampleTr": "Kamu kurumları karar süreçlerini şeffaflaştırdığı nispette vatandaşların sisteme duyduğu güven artmaktadır.",
+      "exampleUz": "Davlat idoralari qaror qabul qilish jarayonlarini qay darajada shaffoflashtirsa, fuqarolarning tizimga bo‘lgan ishonchi ham shu nisbatda ortadi.",
+      "exampleRu": "В той мере, в какой государственные учреждения делают процесс принятия решений прозрачным, растёт доверие граждан к системе.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_012",
+      "lemma": "-ması sebebiyle",
+      "pos": "ifade",
+      "uz": "... sababli, ... bois",
+      "ru": "по причине того что..., ввиду...",
+      "exampleTr": "Bölgedeki şiddetli kar yağışının ulaşımı aksatması sebebiyle valilik okullarda eğitime bir gün ara verdi.",
+      "exampleUz": "Hududdagi kuchli qor yog‘ishi transport harakatini izdan chiqargani sababli hokimlik maktablarda ta’limni bir kunga to‘xtatdi.",
+      "exampleRu": "Ввиду того что сильный снегопад в регионе нарушил транспортное сообщение, губернаторство приостановило занятия в школах на один день.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_013",
+      "lemma": "-ması nedeniyle",
+      "pos": "ifade",
+      "uz": "... tufayli, ... sababidan",
+      "ru": "из-за того что..., вследствие...",
+      "exampleTr": "Ham madde fiyatlarının küresel ölçekte yükselmesi nedeniyle birçok üretici yıl sonu tarifelerini güncellemek zorunda kaldı.",
+      "exampleUz": "Xomashyo narxlari global miqyosda oshgani tufayli ko‘plab ishlab chiqaruvchilar yil yakuni tariflarini yangilashga majbur bo‘ldi.",
+      "exampleRu": "Из-за роста цен на сырьё в мировом масштабе многие производители были вынуждены обновить тарифы в конце года.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_014",
+      "lemma": "-masından dolayı",
+      "pos": "ifade",
+      "uz": "... sababli, ... tufayli",
+      "ru": "вследствие того что..., из-за...",
+      "exampleTr": "Toplantıya katılacak uzmanların uçuşlarının gecikmesinden dolayı açılış oturumu kırk beş dakika ertelendi.",
+      "exampleUz": "Majlisda qatnashadigan mutaxassislarning parvozlari kechikkani sababli ochilish sessiyasi qirq besh daqiqaga kechiktirildi.",
+      "exampleRu": "Из-за задержки рейсов экспертов, участвующих в заседании, открытие сессии было перенесено на сорок пять минут.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_015",
+      "lemma": "-masından ötürü",
+      "pos": "ifade",
+      "uz": "... tufayli, ... boisdan",
+      "ru": "ввиду того что..., по причине...",
+      "exampleTr": "Projenin beklenen takvime yetişmemesinden ötürü koordinasyon ekibi çalışma planını baştan düzenledi.",
+      "exampleUz": "Loyiha kutilgan jadvalga ulgurmagani bois muvofiqlashtirish guruhi ish rejasini boshidan tuzib chiqdi.",
+      "exampleRu": "Ввиду того что проект не укладывался в запланированный график, координационная группа заново перестроила план работы.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_016",
+      "lemma": "-ması neticesinde",
+      "pos": "ifade",
+      "uz": "... natijasida, ... oqibatida",
+      "ru": "в результате того что..., по итогам...",
+      "exampleTr": "İki kurumun ortak veri tabanı oluşturması neticesinde başvuru inceleme süresi yarı yarıya kısaldı.",
+      "exampleUz": "Ikki tashkilot umumiy ma’lumotlar bazasini yaratgani natijasida arizalarni ko‘rib chiqish muddati ikki barobar qisqardi.",
+      "exampleRu": "В результате создания двумя ведомствами общей базы данных срок рассмотрения заявок сократился вдвое.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_017",
+      "lemma": "zira",
+      "pos": "bağlaç",
+      "uz": "zero, chunki (rasmiy/yozma sabab bog‘lovchisi)",
+      "ru": "ибо, так как, поскольку",
+      "exampleTr": "Bu düzenlemenin hemen yürürlüğe girmesi şarttır zira mevcut uygulama hem zaman hem kaynak kaybına yol açmaktadır.",
+      "exampleUz": "Ushbu tartibning darhol kuchga kirishi shart, zero amaldagi tartibot ham vaqt, ham resurs yo‘qotilishiga olib kelmoqda.",
+      "exampleRu": "Необходимо, чтобы это постановление вступило в силу немедленно, ибо действующая практика ведёт к потере и времени, и ресурсов.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_018",
+      "lemma": "hâliyle",
+      "pos": "zarf",
+      "uz": "tabiiyki, o‘z-o‘zidan, shunga yarasha",
+      "ru": "естественно, разумеется, стало быть",
+      "exampleTr": "Enerji maliyetleri son çeyrekte hızla yükseldi; hâliyle ulaşım ve lojistik sektöründe yeni fiyat ayarlamaları kaçınılmaz oldu.",
+      "exampleUz": "So‘nggi chorakda energiya xarajatlari keskin oshdi; tabiiyki, transport va logistika sohasida yangi narx o‘zgarishlari muqarrar bo‘lib qoldi.",
+      "exampleRu": "Затраты на энергию резко выросли в последнем квартале; естественно, корректировка цен в сфере транспорта и логистики стала неизбежной.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_019",
+      "lemma": "bundan dolayı",
+      "pos": "ifade",
+      "uz": "shu sababli, shuning uchun",
+      "ru": "поэтому, вследствие этого",
+      "exampleTr": "Kent merkezindeki otopark kapasitesi artık ihtiyacı karşılamıyor; bundan dolayı belediye raylı sistem yatırımlarını önceliklendirdi.",
+      "exampleUz": "Shahar markazidagi avtoturargohlar sig‘imi endi ehtiyojni qoplamayapti; shu sababli hokimiyat temiryo‘l transporti sarmoyalariga ustuvorlik berdi.",
+      "exampleRu": "Вместимость парковок в центре города уже не покрывает спрос; вследствие этого муниципалитет сделал приоритетом инвестиции в рельсовый транспорт.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_020",
+      "lemma": "bundan ötürü",
+      "pos": "ifade",
+      "uz": "shu bois, shu tufayli",
+      "ru": "по этой причине, из-за этого",
+      "exampleTr": "Raporun son bölümünde metodoloji yeterince açıklanmamıştı; bundan ötürü hakem kurulu ek düzeltme talep etti.",
+      "exampleUz": "Hisobotning yakuniy qismida metodologiya yetarlicha izohlanmagan edi; shu bois taqrizchilar hay’ati qo‘shimcha tuzatish talab qildi.",
+      "exampleRu": "В заключительной части отчёта методология была раскрыта недостаточно; по этой причине рецензионный совет потребовал доработки.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_021",
+      "lemma": "bu itibarla",
+      "pos": "ifade",
+      "uz": "shu e’tibor bilan, shundan kelib chiqib",
+      "ru": "ввиду этого, в этом отношении",
+      "exampleTr": "Yeni yönetmelik hem üreticiyi hem tüketiciyi korumayı hedefliyor; bu itibarla sektör temsilcilerinden geniş destek gördü.",
+      "exampleUz": "Yangi nizom ham ishlab chiqaruvchini, ham iste’molchini himoya qilishni ko‘zlaydi; shu bois soha vakillaridan keng qo‘llab-quvvatlash oldi.",
+      "exampleRu": "Новый регламент призван защищать как производителей, так и потребителей; ввиду этого он получил широкую поддержку представителей отрасли.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_022",
+      "lemma": "bu bakımdan",
+      "pos": "ifade",
+      "uz": "shu jihatdan, bu nuqtayi nazardan",
+      "ru": "в этом отношении, с этой точки зрения",
+      "exampleTr": "Erken çocukluk dönemi dil gelişiminin en hızlı olduğu evredir; bu bakımdan aile içi iletişim büyük önem taşır.",
+      "exampleUz": "Ilk bolalik davri nutq rivojlanishi eng tezkor kechadigan bosqichdir; shu jihatdan oilaviy muloqot katta ahamiyat kasb etadi.",
+      "exampleRu": "Раннее детство является этапом наиболее быстрого речевого развития; в этом отношении общение внутри семьи имеет огромное значение.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_023",
+      "lemma": "bu doğrultuda",
+      "pos": "ifade",
+      "uz": "shu yo‘nalishda, shunga muvofiq tarzda",
+      "ru": "в этом направлении, в русле этого",
+      "exampleTr": "Bakanlık dijital dönüşümü hızlandırmayı kararlaştırdı ve bu doğrultuda tüm taşra birimlerine yeni yazılım paketleri gönderdi.",
+      "exampleUz": "Vazirlik raqamli transformatsiyani jadallashtirishga qaror qildi va shu yo‘nalishda barcha hududiy bo‘linmalarga yangi dasturiy paketlar yubordi.",
+      "exampleRu": "Министерство решило ускорить цифровую трансформацию и в этом направлении направило во все региональные подразделения новые программные пакеты.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_024",
+      "lemma": "neticesinde",
+      "pos": "edat",
+      "uz": "natijasida, oqibatida",
+      "ru": "в результате, вследствие",
+      "exampleTr": "Aylarca süren diplomatik görüşmeler neticesinde iki ülke arasında yeni bir ticaret anlaşması imzalandı.",
+      "exampleUz": "Oylab davom etgan diplomatik muzokaralar natijasida ikki davlat o‘rtasida yangi savdo bitimi imzolandi.",
+      "exampleRu": "В результате продолжавшихся месяцами дипломатических переговоров между двумя странами было подписано новое торговое соглашение.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_025",
+      "lemma": "sonucunda",
+      "pos": "edat",
+      "uz": "natijasida, yakunida",
+      "ru": "в результате, по итогам",
+      "exampleTr": "Yapılan kapsamlı saha denetimleri sonucunda enerji tasarrufu sağlayan üç öncelikli iyileştirme alanı belirlendi.",
+      "exampleUz": "O‘tkazilgan keng qamrovli joylardagi tekshiruvlar natijasida energiya tejashni ta’minlaydigan uchta ustuvor takomillashtirish yo‘nalishi aniqlandi.",
+      "exampleRu": "По итогам проведённых масштабных полевых проверок были определены три приоритетных направления для экономии энергии.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_026",
+      "lemma": "hasebiyle",
+      "pos": "edat",
+      "uz": "munosabati bilan, sababli (rasmiy uslub)",
+      "ru": "ввиду, по случаю, в силу",
+      "exampleTr": "Kurumun kuruluş yıl dönümü hasebiyle hafta sonunda halka açık bir kültür sergisi düzenlenecektir.",
+      "exampleUz": "Tashkilot tashkil etilganining yilligi munosabati bilan hafta oxirida jamoatchilik uchun ochiq madaniy ko‘rgazma tashkil etiladi.",
+      "exampleRu": "По случаю годовщины основания учреждения в выходные дни будет организована открытая для публики культурная выставка.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_027",
+      "lemma": "nedeniyle",
+      "pos": "edat",
+      "uz": "sababli, tufayli",
+      "ru": "по причине, из-за",
+      "exampleTr": "Altyapı yenileme çalışmaları nedeniyle ana bulvar pazar akşamına kadar araç trafiğine kapalı kalacaktır.",
+      "exampleUz": "Infratuzilmani yangilash ishlari sababli asosiy shohko‘cha yakshanba oqshomigacha transport harakati uchun yopiq bo‘ladi.",
+      "exampleRu": "Из-за работ по обновлению инфраструктуры главный бульвар останется закрытым для движения транспорта до вечера воскресенья.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_028",
+      "lemma": "sebebiyle",
+      "pos": "edat",
+      "uz": "sababidan, tufayli",
+      "ru": "вследствие, по причине",
+      "exampleTr": "Aşırı kuraklık sebebiyle barajlardaki su seviyesi son on yılın en düşük düzeyine geriledi.",
+      "exampleUz": "Haddan tashqari qurg‘oqchilik sababidan suv omborlaridagi suv sathi so‘nggi o‘n yildagi eng past darajaga tushib ketdi.",
+      "exampleRu": "Вследствие сильной засухи уровень воды в водохранилищах опустился до самого низкого показателя за последние десять лет.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_029",
+      "lemma": "dolaylı olarak",
+      "pos": "zarf",
+      "uz": "bilvosita tarzda, bevosita bo‘lmagan holda",
+      "ru": "косвенно, опосредованно",
+      "exampleTr": "Tedarik zincirindeki küçük bir gecikme bile perakende fiyatlarını dolaylı olarak yukarı çekmektedir.",
+      "exampleUz": "Ta’minot zanjiridagi kichik bir kechikish ham chakana narxlarni bilvosita yuqoriga ko‘taradi.",
+      "exampleRu": "Даже небольшая задержка в цепочке поставок косвенно подталкивает розничные цены вверх.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_030",
+      "lemma": "doğrudan doğruya",
+      "pos": "zarf",
+      "uz": "to‘g‘ridan-to‘g‘ri, bevosita",
+      "ru": "напрямую, непосредственно",
+      "exampleTr": "Bu yasal değişiklik yalnızca büyük şirketleri değil küçük ölçekli aile işletmelerini de doğrudan doğruya etkileyecektir.",
+      "exampleUz": "Ushbu qonuniy o‘zgarish nafaqat yirik kompaniyalarga, balki kichik oilaviy korxonalarga ham bevosita ta’sir ko‘rsatadi.",
+      "exampleRu": "Это законодательное изменение напрямую затронет не только крупные компании, но и малые семейные предприятия.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_031",
+      "lemma": "kaçınılmaz olarak",
+      "pos": "zarf",
+      "uz": "muqarrar ravishda, istisnosiz tarzda",
+      "ru": "неизбежно, неминуемо",
+      "exampleTr": "Planlama yapılmadan büyüyen şehirlerde trafik yoğunluğu ve konut sıkıntısı kaçınılmaz olarak derinleşir.",
+      "exampleUz": "Rejasiz kengayayotgan shaharlarda tirbandlik va uy-joy tanqisligi muqarrar ravishda chuqurlashadi.",
+      "exampleRu": "В городах, растущих без планирования, пробки и нехватка жилья неизбежно усугубляются.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_032",
+      "lemma": "buna bağlı olarak",
+      "pos": "ifade",
+      "uz": "shunga bog‘liq holda, buning oqibatida",
+      "ru": "в связи с этим, в зависимости от этого",
+      "exampleTr": "Uzaktan eğitim yaygınlaştı ve buna bağlı olarak dijital ölçme araçlarına duyulan gereksinim belirgin biçimde arttı.",
+      "exampleUz": "Masofaviy ta’lim keng tarqaldi va shunga bog‘liq holda raqamli baholash vositalariga ehtiyoj sezilarli darajada ortdi.",
+      "exampleRu": "Дистанционное обучение получило широкое распространение, и в связи с этим потребность в цифровых инструментах оценивания заметно возросла.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_033",
+      "lemma": "buna paralel olarak",
+      "pos": "ifade",
+      "uz": "shunga parallel ravishda, bir vaqtda",
+      "ru": "параллельно с этим, наряду с этим",
+      "exampleTr": "Kente göç eden genç nüfus çoğaldı; buna paralel olarak kültür merkezlerinin ve kütüphanelerin sayısı da yükseltildi.",
+      "exampleUz": "Shaharga ko‘chib kelayotgan yoshlar soni ko‘paydi; shunga parallel ravishda madaniyat markazlari va kutubxonalar soni ham oshirildi.",
+      "exampleRu": "Число переезжающей в город молодёжи увеличилось; параллельно с этим возросло и количество культурных центров и библиотек.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_034",
+      "lemma": "bunun neticesinde",
+      "pos": "ifade",
+      "uz": "buning natijasida, shuning oqibatida",
+      "ru": "в результате этого, вследствие этого",
+      "exampleTr": "Fabrika atık sularını arıtan modern bir tesis kuruldu; bunun neticesinde nehirdeki biyolojik çeşitlilik yeniden canlandı.",
+      "exampleUz": "Zavod oqova suvlarini tozalaydigan zamonaviy inshoot qurildi; buning natijasida daryodagi biologik xilma-xillik qayta tiklandi.",
+      "exampleRu": "На заводе построили современную установку очистки сточных вод; в результате этого биологическое разнообразие реки возродилось.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_035",
+      "lemma": "bunun üzerine",
+      "pos": "ifade",
+      "uz": "shundan so‘ng, buning ortidan (javob chorasi sifatida)",
+      "ru": "после этого, вслед за этим",
+      "exampleTr": "Kullanıcılar yeni ara yüzdeki yavaşlıktan şikâyet etti; bunun üzerine mühendisler aynı hafta içinde kapsamlı bir yama yayımladı.",
+      "exampleUz": "Foydalanuvchilar yangi interfeysdagi sekinlikdan shikoyat qildi; shundan so‘ng muhandislar o‘sha haftaning o‘zida keng ko‘lamli tuzatish chiqardi.",
+      "exampleRu": "Пользователи пожаловались на медленную работу нового интерфейса; вслед за этим инженеры в ту же неделю выпустили масштабное исправление.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_036",
+      "lemma": "öyle ki",
+      "pos": "bağlaç",
+      "uz": "shundayki, shu darajadaki",
+      "ru": "так что, до такой степени что",
+      "exampleTr": "Sergi beklenenden çok daha fazla ilgi gördü; öyle ki müze yönetimi ziyaret saatlerini gece yarısına kadar uzattı.",
+      "exampleUz": "Ko‘rgazma kutilganidan ancha ko‘p qiziqish uyg‘otdi; shundayki, muzey rahbariyati tashrif soatlarini yarim tungacha uzaytirdi.",
+      "exampleRu": "Выставка вызвала гораздо больший интерес, чем ожидалось; так что администрация музея продлила часы посещения до полуночи.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_037",
+      "lemma": "o kadar ki",
+      "pos": "bağlaç",
+      "uz": "shu qadarki, hatto",
+      "ru": "настолько что, до того что",
+      "exampleTr": "Konuşmacının sunduğu veriler dinleyicileri derinden etkiledi; o kadar ki oturum bitiminde kimse salondan ayrılmak istemedi.",
+      "exampleUz": "Ma’ruzachi taqdim etgan ma’lumotlar tinglovchilarga chuqur ta’sir qildi; shu qadarki, sessiya tugagach hech kim zalni tark etishni istamadi.",
+      "exampleRu": "Представленные оратором данные глубоко впечатлили слушателей; настолько, что по окончании сессии никто не хотел покидать зал.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_038",
+      "lemma": "meğerki",
+      "pos": "bağlaç",
+      "uz": "magarki, faqatgina ... sharti bilan",
+      "ru": "разве что, при условии если только",
+      "exampleTr": "Bu uzun projeyi zamanında bitirmemiz pek kolay görünmüyor; meğerki ekipteki herkes görev dağılımına harfiyen uysun.",
+      "exampleUz": "Bu uzoq loyihani o‘z vaqtida yakunlashimiz unchalik oson ko‘rinmayapti; magarki jamoadagi hamma vazifa taqsimotiga so‘zsiz rioya qilsin.",
+      "exampleRu": "Завершить этот длительный проект в срок представляется непросто, разве что каждый в команде будет неукоснительно соблюдать распределение задач.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_039",
+      "lemma": "olmadığı takdirde",
+      "pos": "ifade",
+      "uz": "bo‘lmagan taqdirda, aks holda",
+      "ru": "в противном случае, при отсутствии",
+      "exampleTr": "Yazılı izin belgesi olmadığı takdirde tarihî yapıların içinde profesyonel çekim yapılmasına müsaade edilmemektedir.",
+      "exampleUz": "Yozma ruxsatnoma bo‘lmagan taqdirda tarixiy obidalar ichida professional suratga olishga yo‘l qo‘yilmaydi.",
+      "exampleRu": "При отсутствии письменного разрешения профессиональная съёмка внутри исторических памятников не допускается.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_040",
+      "lemma": "her hâlükârda",
+      "pos": "zarf",
+      "uz": "har qanday holatda ham, nima bo‘lganda ham",
+      "ru": "в любом случае, при любых обстоятельствах",
+      "exampleTr": "Hava durumu hafta sonu değişse bile doğa yürüyüşü için hazırlanan alternatif rota her hâlükârda uygulanacaktır.",
+      "exampleUz": "Dam olish kunlari ob-havo o‘zgarsa ham, tabiat qo‘ynidagi sayr uchun tayyorlangan muqobil yo‘nalish har qanday holatda ham amalga oshiriladi.",
+      "exampleRu": "Даже если погода на выходных изменится, подготовленный альтернативный маршрут для пешего похода будет реализован в любом случае.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_041",
+      "lemma": "sebep olmak",
+      "pos": "fiil",
+      "uz": "sabab bo‘lmoq, keltirib chiqarmoq",
+      "ru": "служить причиной, вызывать",
+      "exampleTr": "Denetimsiz yapılaşma ve dere yataklarının daraltılması şiddetli yağışlarda büyük sel felaketlerine sebep olmaktadır.",
+      "exampleUz": "Nazoratsiz qurilish va soy o‘zanlarining toraytirilishi kuchli yomg‘irlar paytida yirik sel ofatlariga sabab bo‘lmoqda.",
+      "exampleRu": "Бесконтрольная застройка и сужение русел рек приводят к масштабным наводнениям при сильных дождях.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_042",
+      "lemma": "doğurmak",
+      "pos": "fiil",
+      "uz": "tug‘dirmoq, oqibat keltirib chiqarmoq",
+      "ru": "порождать, вызывать (последствия)",
+      "exampleTr": "Sözleşmedeki belirsiz maddeler ilerleyen aylarda iki şirket arasında ciddi hukuki uyuşmazlıklar doğurabilir.",
+      "exampleUz": "Shartnomadagi noaniq bandlar kelgusi oylarda ikki kompaniya o‘rtasida jiddiy huquqiy nizolarni keltirib chiqarishi mumkin.",
+      "exampleRu": "Расплывчатые пункты договора могут породить серьёзные юридические споры между двумя компаниями в ближайшие месяцы.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_043",
+      "lemma": "zemin hazırlamak",
+      "pos": "deyim",
+      "uz": "zamin yaratmoq, shart-sharoit hozirlamoq",
+      "ru": "подготавливать почву, создавать предпосылки",
+      "exampleTr": "Üniversiteler arası ortak yüksek lisans programları uzun vadeli bilimsel iş birliklerine zemin hazırlamaktadır.",
+      "exampleUz": "Universitetlararo qo‘shma magistratura dasturlari uzoq muddatli ilmiy hamkorliklarga zamin yaratmoqda.",
+      "exampleRu": "Совместные межуниверситетские магистерские программы подготавливают почву для долгосрочного научного сотрудничества.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_044",
+      "lemma": "önünü açmak",
+      "pos": "deyim",
+      "uz": "yo‘l ochmoq, imkoniyat yaratmoq",
+      "ru": "открывать дорогу, способствовать развитию",
+      "exampleTr": "Genç girişimcilere sağlanan vergi muafiyeti yenilikçi teknoloji şirketlerinin hızla büyümesinin önünü açtı.",
+      "exampleUz": "Yosh tadbirkorlarga berilgan soliq imtiyozi innovatsion texnologiya kompaniyalarining tez o‘sishiga yo‘l ochdi.",
+      "exampleRu": "Налоговые льготы, предоставленные молодым предпринимателям, открыли дорогу быстрому росту инновационных технологических компаний.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_045",
+      "lemma": "ivme kazandırmak",
+      "pos": "deyim",
+      "uz": "turtki bermoq, jadallashtirmoq",
+      "ru": "придавать импульс, ускорять",
+      "exampleTr": "Yeni hızlı tren hattının hizmete girmesi iki bölge arasındaki kültürel ve ticari hareketliliğe büyük ivme kazandırdı.",
+      "exampleUz": "Yangi tezyurar poyezd liniyasining ishga tushirilishi ikki hudud o‘rtasidagi madaniy va savdo harakatchanligiga katta turtki berdi.",
+      "exampleRu": "Ввод в эксплуатацию новой линии скоростного поезда придал мощный импульс культурной и торговой активности между двумя регионами.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_046",
+      "lemma": "sekteye uğratmak",
+      "pos": "deyim",
+      "uz": "to‘xtatib qo‘ymoq, izdan chiqarmoq",
+      "ru": "приостанавливать, нарушать нормальный ход",
+      "exampleTr": "Limanlardaki beklenmedik yoğunluk uluslararası kargo sevkiyatını iki hafta boyunca ciddi biçimde sekteye uğrattı.",
+      "exampleUz": "Portlardagi kutilmagan tirbandlik xalqaro yuk tashish jarayonini ikki hafta davomida jiddiy ravishda izdan chiqardi.",
+      "exampleRu": "Неожиданная перегруженность портов на две недели серьёзно нарушила международные грузовые перевозки.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_047",
+      "lemma": "neden-sonuç ilişkisi",
+      "pos": "tamlama",
+      "uz": "sabab-oqibat aloqasi",
+      "ru": "причинно-следственная связь",
+      "exampleTr": "İyi bir akademik inceleme yalnızca olayları sıralamakla kalmaz; olaylar arasındaki neden-sonuç ilişkisini de açıkça ortaya koyar.",
+      "exampleUz": "Yaxshi ilmiy tahlil nafaqat voqealarni sanab o‘tadi, balki ular o‘rtasidagi sabab-oqibat aloqasini ham aniq ochib beradi.",
+      "exampleRu": "Хороший научный анализ не ограничивается перечислением событий, а ясно раскрывает причинно-следственную связь между ними.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_15_048",
+      "lemma": "ön koşul",
+      "pos": "tamlama",
+      "uz": "dastlabki shart, majburiy asosiy shart",
+      "ru": "предварительное условие, предпосылка",
+      "exampleTr": "Yüksek lisans bursuna başvurabilmek için ileri düzey yabancı dil belgesine sahip olmak temel ön koşul sayılmaktadır.",
+      "exampleUz": "Magistratura stipendiyasiga ariza topshirish uchun yuqori darajadagi chet tili sertifikatiga ega bo‘lish asosiy dastlabki shart hisoblanadi.",
+      "exampleRu": "Для подачи заявки на магистерскую стипендию наличие сертификата о высоком уровне владения иностранным языком считается базовым предварительным условием.",
+      "topic": "Sabab, natija va shartning yuqori darajali bog‘lamalari (-dığı takdirde, -ması hâlinde, nitekim, dolayısıyla)",
+      "cefrLevel": "B2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b2_15_1",
+      "front": "-dığı takdirde",
+      "ipa": "[-dı-I tak-dir-DE]",
+      "partOfSpeech": "ifade",
+      "backUz": "... qilgan taqdirda, agar ... bo‘lsa (rasmiy shart)",
+      "backRu": "в случае если..., при условии что...",
+      "example": "Belgeler zamanında teslim edildiği takdirde başvuru aynı hafta değerlendirilir.",
+      "exampleUz": "Hujjatlar o‘z vaqtida topshirilgan taqdirda ariza o‘sha haftaning o‘zida ko‘rib chiqiladi.",
+      "exampleRu": "В случае если документы будут сданы вовремя, заявку рассмотрят на той же неделе."
+    },
+    {
+      "id": "fc_tr_b2_15_2",
+      "front": "-ması hâlinde",
+      "ipa": "[-ma-SI ha:-lin-DE]",
+      "partOfSpeech": "ifade",
+      "backUz": "... bo‘lgan holda, ... taqdirda (-ma/-mama bilan!)",
+      "backRu": "в случае (совершения/несовершения действия)",
+      "example": "Sözleşme koşullarının ihlal edilmesi hâlinde yazılı ihtar gönderilir.",
+      "exampleUz": "Shartnoma shartlari buzilgan holda yozma ogohlantirish yuboriladi.",
+      "exampleRu": "В случае нарушения условий договора направляется письменное предупреждение."
+    },
+    {
+      "id": "fc_tr_b2_15_3",
+      "front": "-ması kaydıyla",
+      "ipa": "[-ma-SI kay-DIY-la]",
+      "partOfSpeech": "ifade",
+      "backUz": "... qayd etilishi / bajarilishi sharti bilan",
+      "backRu": "при условии что..., с оговоркой что...",
+      "example": "Gizlilik sözleşmesinin imzalanması kaydıyla dış denetçiler mali kayıtlara erişebilir.",
+      "exampleUz": "Maxfiylik bitimi imzolanishi sharti bilan tashqi auditorlar moliyaviy qaydlarga kira oladi.",
+      "exampleRu": "Внешние аудиторы могут получить доступ к финансовым записям при условии подписания соглашения о конфиденциальности."
+    },
+    {
+      "id": "fc_tr_b2_15_4",
+      "front": "-masından ötürü",
+      "ipa": "[-ma-sın-DAN ö-tü-RÜ]",
+      "partOfSpeech": "ifade",
+      "backUz": "... tufayli, ... boisdan (-dan chiqish kelishigi bilan!)",
+      "backRu": "ввиду того что..., по причине...",
+      "example": "Uçuşların ertelenmesinden ötürü hukuk oturumu öğleden sonraya alındı.",
+      "exampleUz": "Parvozlar kechiktirilgani bois huquqiy majlis tushdan keyinga ko‘chirildi.",
+      "exampleRu": "Ввиду переноса рейсов юридическое заседание перенесли на вторую половину дня."
+    },
+    {
+      "id": "fc_tr_b2_15_5",
+      "front": "Zira",
+      "ipa": "[Zİ:-ra]",
+      "partOfSpeech": "bağlaç",
+      "backUz": "Zero, chunki (rasmiy sabab bog‘lovchisi; ziravor «kimyon» emas!)",
+      "backRu": "Ибо, так как, поскольку (НЕ пряность зира/тмин!)",
+      "example": "Bu maddeyi netleştirmeliyiz zira belirsiz ifadeler hukuki risk doğurur.",
+      "exampleUz": "Ushbu bandni aniqlashtirishimiz kerak, zero noaniq iboralar huquqiy xavf tug‘diradi.",
+      "exampleRu": "Нам следует уточнить этот пункт, ибо расплывчатые формулировки порождают правовой риск."
+    },
+    {
+      "id": "fc_tr_b2_15_6",
+      "front": "Bu itibarla",
+      "ipa": "[bu i:-ti-BA:R-la]",
+      "partOfSpeech": "ifade",
+      "backUz": "Shu e’tibor bilan, shundan kelib chiqib",
+      "backRu": "Ввиду этого, в этом отношении",
+      "example": "Yeni yönetmelik şeffaflığı artırıyor; bu itibarla sektörde geniş destek buldu.",
+      "exampleUz": "Yangi nizom shaffoflikni oshirmoqda; shu e’tibor bilan sohada keng qo‘llab-quvvatlandi.",
+      "exampleRu": "Новый регламент повышает прозрачность; ввиду этого он получил широкую поддержку в отрасли."
+    },
+    {
+      "id": "fc_tr_b2_15_7",
+      "front": "Sekteye uğratmak",
+      "ipa": "[sek-te-YE u-rat-MAK]",
+      "partOfSpeech": "deyim",
+      "backUz": "Izdan chiqarmoq, normal jarayonni to‘xtatib qo‘ymoq",
+      "backRu": "Нарушать нормальный ход, приостанавливать",
+      "example": "Limanlardaki beklenmedik gecikme tedarik zincirini iki hafta sekteye uğrattı.",
+      "exampleUz": "Portlardagi kutilmagan kechikish ta’minot zanjirini ikki hafta izdan chiqardi.",
+      "exampleRu": "Неожиданная задержка в портах на две недели нарушила цепочку поставок."
+    },
+    {
+      "id": "fc_tr_b2_15_8",
+      "front": "Ön koşul",
+      "ipa": "[ÖN ko-şul]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Dastlabki shart, majburiy asosiy shart",
+      "backRu": "Предварительное условие, предпосылка",
+      "example": "Veri güvenliğine uyum, ortak dijital portala erişimin temel ön koşuludur.",
+      "exampleUz": "Ma’lumotlar xavfsizligiga rioya qilish umumiy raqamli portalga kirishning asosiy dastlabki shartidir.",
+      "exampleRu": "Соблюдение безопасности данных является базовым предварительным условием доступа к общему цифровому порталу."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b2_15_m1",
+      "skillDomain": "grammar",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Yönetici: Tedarikçi firma, belgeleri zamanında iletmezse nasıl bir yaptırım işleyecek ve bu maddeyi neden sözleşmeye koyduk?",
+        "Avukat: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Huquqshunosning javobida shart (`-madığı takdirde`) va sabab-natija (`zira / dolayısıyla`) eng to‘g‘ri qo‘llangan B2 variantini tanlang:",
+      "textRu": "Выберите вариант ответа юриста, в котором конструкции условия (`-madığı takdirde`) и причины/следствия (`zira / dolayısıyla`) употреблены безупречно:",
+      "options": [
+        "Belgeler kırk sekiz saat içinde iletilmediği takdirde günlük tazminat işler zira net olmayan maddeler ciddi uyuşmazlıklar doğuruyor; dolayısıyla bu düzenleme her iki tarafı da koruyor.",
+        "Belgeler kırk sekiz saat içinde iletilmemesi takdirde günlük tazminat işler; nitekim net maddeler uyuşmazlık doğuruyor.",
+        "Belgeler kırk sekiz saat içinde iletilmediği hâlinde günlük tazminat işler zira şeffaflık süreci sekteye uğratıyor.",
+        "Belgeler kırk sekiz saat içinde iletilmesinden sebebiyle günlük tazminat işler; meğerki kimse sözleşmeyi okumasın."
+      ],
+      "correctIndex": 0,
+      "explanation": "«iletilmediği takdirde» (to‘g‘ri morfologik juftlik), «zira» (sabab: noaniq bandlar nizo tug‘diradi) va «dolayısıyla» (natija: shu bois bu tartib har ikki tomonni himoya qiladi) mantiqan va grammatik jihatdan mukammal.",
+      "explanationRu": "Сочетания «iletilmediği takdirde», «zira» (причина) и «dolayısıyla» (следствие) полностью верны как грамматически, так и по смыслу.",
+      "explanations": [
+        "To‘g‘ri! Shart, sabab va natija bog‘lamalari yuqori huquqiy uslubda xatosiz bog‘langan.",
+        "«iletilmemesi takdirde» xato juftlik (`iletilmediği takdirde` yoki `iletilmemesi hâlinde` bo‘lishi kerak).",
+        "«iletilmediği hâlinde» xato juftlik va shaffoflik jarayonni izdan chiqaradi deyish mantiqan noto‘g‘ri.",
+        "«iletilmesinden sebebiyle» ortiqcha chiqish kelishigiga ega (`iletilmesi sebebiyle`) va mazmunan noto‘g‘ri."
+      ]
+    },
+    {
+      "id": "q_tr_b2_15_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Yuqori darajali shart va sabab-oqibat iboralarini aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте условные и причинно-следственные выражения высокого регистра с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "zira",
+          "right": "zero, chunki (rasmiy yozma sabab bog‘lovchisi)"
+        },
+        {
+          "id": "p2",
+          "left": "meğerki",
+          "right": "magarki, faqatgina ... bo‘lsin sharti bilan"
+        },
+        {
+          "id": "p3",
+          "left": "her hâlükârda",
+          "right": "har qanday holatda ham, nima bo‘lganda ham"
+        },
+        {
+          "id": "p4",
+          "left": "sekteye uğratmak",
+          "right": "normal jarayonni to‘xtatib qo‘ymoq, izdan chiqarmoq"
+        }
+      ],
+      "explanation": "zira = zero/chunki, meğerki = magarki/faqatgina, her hâlükârda = har qanday holatda ham, sekteye uğratmak = izdan chiqarmoq.",
+      "explanationRu": "zira — ибо, meğerki — разве что, her hâlükârda — в любом случае, sekteye uğratmak — нарушать нормальный ход."
+    },
+    {
+      "id": "q_tr_b2_15_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "«Zira», «takdir» va «doğurmak» so‘zlari haqiqiy turkcha rasmiy ma’nosida qo‘llangan yagona to‘g‘ri gap qaysi?",
+      "textRu": "В каком предложении слова «zira», «takdir» и «doğurmak» употреблены в своих подлинных турецких значениях?",
+      "options": [
+        "Yemeğe zira koymadığımız takdirde bu akşamki takdirimiz yani kaderimiz değişir.",
+        "Sözleşmede açık bir süre sınırı belirlenmelidir zira muğlak ifadeler ileride ciddi uyuşmazlıklar doğurabilir; ek protokol imzalandığı takdirde bu risk tamamen ortadan kalkar.",
+        "Hâkim mahkemede zira baharatını takdir etti ve yeni bir çocuk doğurmak istediğini yazdı.",
+        "Müşteri hizmetleri her hâlükârda zira kullanmalıdır; aksi takdirde kimyon doğurur."
+      ],
+      "correctIndex": 1,
+      "explanation": "«zira» = zero/chunki, «uyuşmazlıklar doğurabilir» = nizolar keltirib chiqarishi mumkin, «imzalandığı takdirde» = imzolangan taqdirda — barcha uchala yalancı eş değer o‘z haqiqiy turkcha vazifasida ishlatilgan.",
+      "explanationRu": "«zira» (ибо), «uyuşmazlıklar doğurabilir» (может породить споры) и «imzalandığı takdirde» (в случае подписания) употреблены абсолютно точно.",
+      "explanations": [
+        "O‘zbekcha «zira» (ziravor) turkchada «kimyon», «taqdir (qismat)» esa «kader» deyiladi.",
+        "To‘g‘ri! Uchala so‘z ham rasmiy turk tilining aniq grammatik va leksik ma’nosida qo‘llangan.",
+        "«zira» ziravor emas va huquqiy kontekstda bu gap butunlay noto‘g‘ri.",
+        "So‘zlar yalancı eş değer ta’sirida ma’nosiz aralashtirilgan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b2_15_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Manbalar ochiq ko‘rsatilishi sharti bilan arxiv ochildi; darhaqiqat, bu qadam ilmiy tadqiqotlarga katta turtki berdi, binobarin xalqaro hamkorlikka ham zamin yaratdi» gapining eng aniq turkcha tarjimasi qaysi?",
+    "textRu": "Закрепление: выберите наиболее точный турецкий перевод предложения «Архив открыли при условии явного указания источников; действительно, этот шаг придал большой импульс научным исследованиям и, следовательно, подготовил почву для международного сотрудничества»:",
+    "options": [
+      "Kaynakların açıkça belirtilmesi kaydıyla arşiv açıldı; nitekim bu adım bilimsel araştırmalara büyük ivme kazandırdı, dolayısıyla uluslararası iş birliğine de zemin hazırladı.",
+      "Kaynakların açıkça belirtildiği kaydıyla arşiv açıldı; oysaki bu adım araştırmaları sekteye uğrattı, meğerki iş birliği bozulsun.",
+      "Kaynakların açıkça belirtilmesi takdirde arşiv açıldı zira bu adım araştırmalardan dolayı zemin hazırladı.",
+      "Kaynakların açıkça belirtilmesinden sebebiyle arşiv açıldı; hâliyle hiçbir ön koşul kalmadı."
+    ],
+    "correctIndex": 0,
+    "explanation": "«belirtilmesi kaydıyla» (ko‘rsatilishi sharti bilan), «nitekim» (darhaqiqat), «ivme kazandırdı» (turtki berdi), «dolayısıyla» (binobarin) va «zemin hazırladı» (zamin yaratdi) mazmun va morfologiya jihatidan 100% mos.",
+    "explanationRu": "Все элементы («belirtilmesi kaydıyla», «nitekim», «ivme kazandırdı», «dolayısıyla», «zemin hazırladı») точно соответствуют исходной фразе.",
+    "explanations": [
+      "To‘g‘ri! Barcha shart, tasdiq, natija bog‘lamalari va akademik fe’l birikmalari mukammal moslashgan.",
+      "«belirtildiği kaydıyla» xato juftlik (`-ması kaydıyla` kerak) va «sekteye uğrattı» ma’noga zid.",
+      "«belirtilmesi takdirde» xato juftlik (`belirtildiği takdirde` kerak) va sabab-natija o‘rni buzilgan.",
+      "«belirtilmesinden sebebiyle» ortiqcha chiqish kelishigi bilan xato tuzilgan va mazmun noto‘g‘ri."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "zira",
+      "turkishMeaningUz": "zero, chunki (rasmiy yozma sabab bog‘lovchisi)",
+      "turkishMeaningRu": "ибо, так как, поскольку (книжный союз)",
+      "uzbekLookalike": "zira",
+      "uzbekMeaning": "osh va taomlarga solinadigan ziravor (TR: kimyon)",
+      "exampleTr": "Bu maddenin açıkça yazılması şarttır zira belirsizlik hukuki uyuşmazlık doğurur."
+    },
+    {
+      "turkish": "takdir",
+      "turkishMeaningUz": "baholash, qadrlash; «-dığı takdirde» da «shart / holat»",
+      "turkishMeaningRu": "оценка, признание; в «-dığı takdirde» — «в случае»",
+      "uzbekLookalike": "taqdir",
+      "uzbekMeaning": "qismat, peshonaga yozilgan narsa (TR: kader)",
+      "exampleTr": "Başvuru belgeleri eksiksiz teslim edildiği takdirde süreç hızla tamamlanır."
+    },
+    {
+      "turkish": "doğurmak",
+      "turkishMeaningUz": "keltirib chiqarmoq, oqibat / nizo tug‘dirmoq (rasmiy-huquqiy)",
+      "turkishMeaningRu": "порождать, вызывать последствия или споры (офиц.)",
+      "uzbekLookalike": "tug‘moq (faqat biologik ma’noda qabul qilish)",
+      "uzbekMeaning": "faqat bola tug‘ish ma’nosida tushunish (rasmiy tilda esa «oqibat tug‘dirmoq»)",
+      "exampleTr": "Sözleşmedeki belirsiz ifadeler ilerleyen aylarda ağır tazminat davaları doğurabilir."
+    }
+  ],
+  "coversAuditGaps": [
+    "High-register Turkish conditional clauses and strict participle vs verbal-noun pairing (-dığı/-madığı takdirde vs -ması/-maması hâlinde/durumunda/kaydıyla, -mak koşuluyla/şartıyla, -dığı müddetçe, -dığı nispette, meğerki + optative)",
+    "Formal causal, confirmatory, and consequential discourse markers (zira, nitekim vs dolayısıyla, hâliyle, bu itibarla, bu bakımdan, bu doğrultuda, -ması sebebiyle/nedeniyle vs -masından dolayı/ötürü, öyle ki, o kadar ki)",
+    "Legal and academic cause-effect verb collocations (sebep olmak, doğurmak, zemin hazırlamak, önünü açmak, ivme kazandırmak, sekteye uğratmak, neden-sonuç ilişkisi, ön koşul)"
+  ],
+  "culturalNoteUz": "Turkiyada rasmiy shartnomalar, universitet nizomlari va vazirlik qarorlarida «-dığı takdirde», «-ması hâlinde», «bu itibarla» va «zira» kabi qoliplar nihoyatda faol ishlatiladi. Ayniqsa huquqiy hujjatlarda bir dona jumla ichida bir nechta shart va istisno zanjirlanishi odatiy holdir; bu qoliplarni aniq ajratish Turkiyada ijara, ish yoki o‘qish shartnomasini xavfsiz imzolash uchun hal qiluvchi ahamiyatga ega.",
+  "culturalNoteRu": "В Турции конструкции «-dığı takdirde», «-ması hâlinde», «bu itibarla» и «zira» повсеместно применяются в договорах, университетских регламентах и официальных постановлениях. Умение точно считывать цепочки условий и исключений в юридических текстах критически важно при подписании контрактов на аренду, работу или обучение в Турции.",
+  "reviewStatus": "published"
+}

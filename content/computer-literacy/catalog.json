@@ -17,78 +17,100 @@
     {
       "id": "skill_computer_00",
       "name": "Kompyuter savodxonligiga birinchi qadam",
+      "nameRu": "Первый шаг к компьютерной грамотности",
       "code": "COMP-00",
       "description": "Qo‘rquvni kamaytiring, kompyuter yordamida kundalik vazifani tanlang va xavfsiz ish boshlang.",
+      "descriptionRu": "Снизьте неуверенность, выберите повседневную задачу для компьютера и начните безопасную работу.",
       "order": 1
     },
     {
       "id": "skill_computer_01",
       "name": "Kompyuter qurilmalari va ularning vazifalari",
+      "nameRu": "Устройства компьютера и их функции",
       "code": "COMP-01",
       "description": "Kompyuterning tashqi va ichki qismlarini kundalik vazifalar bilan bog‘lab o‘rganing.",
+      "descriptionRu": "Изучите внешние и внутренние компоненты компьютера на примере повседневных задач.",
       "order": 2
     },
     {
       "id": "skill_computer_02",
       "name": "Sichqoncha va klaviaturadan foydalanish",
+      "nameRu": "Использование мыши и клавиатуры",
       "code": "COMP-02",
       "description": "Sichqoncha va klaviatura bilan boshqarish, matn terish va tahrirlashni amaliy mashqlarda o‘rganing.",
+      "descriptionRu": "Освойте управление мышью и клавиатурой, набор и редактирование текста на практических упражнениях.",
       "order": 3
     },
     {
       "id": "skill_computer_03",
       "name": "Windows 11 operatsion tizimi",
+      "nameRu": "Операционная система Windows 11",
       "code": "COMP-03",
       "description": "Windows ish stolini boshqarish, sozlamalarni topish va qurilmani o‘zingizga moslashni o‘rganing.",
+      "descriptionRu": "Научитесь управлять рабочим столом Windows, находить нужные параметры и настраивать устройство под себя.",
       "order": 4
     },
     {
       "id": "skill_computer_04",
       "name": "Fayllar va papkalar bilan ishlash",
+      "nameRu": "Работа с файлами и папками",
       "code": "COMP-04",
       "description": "File Explorerda fayllarni yaratish, izlash, tartiblash, tiklash va zaxiralashni o‘rganing.",
+      "descriptionRu": "Научитесь создавать, искать, упорядочивать, восстанавливать и резервировать файлы в File Explorer.",
       "order": 5
     },
     {
       "id": "skill_computer_05",
       "name": "Dasturlar va ilovalar bilan ishlash",
+      "nameRu": "Работа с программами и приложениями",
       "code": "COMP-05",
       "description": "Ilovani tanlash, xavfsiz o‘rnatish, yangilash, olib tashlash va hujjat bilan ishlash vositalarini o‘rganing.",
+      "descriptionRu": "Научитесь выбирать, безопасно устанавливать, обновлять и удалять приложения, а также пользоваться инструментами работы с документами.",
       "order": 6
     },
     {
       "id": "skill_computer_06",
       "name": "Internet va brauzerdan foydalanish",
+      "nameRu": "Использование интернета и браузера",
       "code": "COMP-06",
       "description": "Internetga ulanish, brauzerda sahifa ochish, qidiruv va yuklamalarni xavfsiz boshqarish.",
+      "descriptionRu": "Подключение к интернету, открытие веб-страниц в браузере, безопасный поиск и управление загрузками.",
       "order": 7
     },
     {
       "id": "skill_computer_07",
       "name": "Elektron pochta va onlayn muloqot",
+      "nameRu": "Электронная почта и онлайн-общение",
       "code": "COMP-07",
       "description": "Elektron xat yozish, fayl biriktirish va bulutdagi hujjatga mos ruxsat berish.",
+      "descriptionRu": "Написание электронных писем, прикрепление файлов и настройка подходящего доступа к документам в облаке.",
       "order": 8
     },
     {
       "id": "skill_computer_08",
       "name": "Ofis dasturlari bilan ishlash",
+      "nameRu": "Работа с офисными программами",
       "code": "COMP-08",
       "description": "Matn hujjati, elektron jadval, oddiy formulalar va taqdimot tayyorlash.",
+      "descriptionRu": "Создание текстовых документов, электронных таблиц, простых формул и презентаций.",
       "order": 9
     },
     {
       "id": "skill_computer_09",
       "name": "Kompyuter xavfsizligi va raqamli savodxonlik",
+      "nameRu": "Компьютерная безопасность и цифровая грамотность",
       "code": "COMP-09",
       "description": "Hisobni, shaxsiy ma’lumotni va qurilmani kundalik raqamli xatarlardan asrash.",
+      "descriptionRu": "Защита учётных записей, персональных данных и устройства от повседневных цифровых угроз.",
       "order": 10
     },
     {
       "id": "skill_computer_10",
       "name": "Muammolarni hal qilish va yakuniy loyiha",
+      "nameRu": "Решение неполадок и итоговый проект",
       "code": "COMP-10",
       "description": "Oddiy nosozliklarni xavfsiz tekshirish va kursdagi ko‘nikmalarni yakuniy vazifada qo‘llash.",
+      "descriptionRu": "Безопасная проверка простых неполадок и применение всех навыков курса в итоговом проекте.",
       "order": 11
     }
   ],

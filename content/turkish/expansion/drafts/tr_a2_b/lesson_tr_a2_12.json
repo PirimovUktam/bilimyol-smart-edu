@@ -1,0 +1,972 @@
+{
+  "id": "lesson_tr_a2_12",
+  "skillId": "skill_tr_writing",
+  "skillDomain": "writing",
+  "cefrLevel": "A2",
+  "estimatedMinutes": 22,
+  "episodeTitle": "12-qism · Maqsad, sabab va yechim: -mak için, diye, çünkü, bu yüzden",
+  "title": "Maqsad va sabab konstruksiyalari: -mak için, diye, çünkü, bu yüzden",
+  "titleRu": "Конструкции цели и причины: -mak için, diye, çünkü, bu yüzden",
+  "summary": "Maqsad bildiruvchi -mak için va diye, sabab-natija bog‘lovchilari (çünkü, bu yüzden, bu nedenle, bu sebeple) hamda ijobiy sayesinde va salbiy yüzünden ko‘makchilari bilan mantiqiy matn yozish.",
+  "summaryRu": "Конструкции цели -mak için и diye, связки причины и следствия (çünkü, bu yüzden, bu nedenle, bu sebeple), а также положительное sayesinde и отрицательное yüzünden для связного письма.",
+  "canDoUz": "Biror ishning maqsadini (-mak için, diye), sababini (çünkü, yüzünden, sayesinde) va natijasini (bu yüzden, bu nedenle, bu sebeple) bog‘lab, muammo va yechim haqida A2 darajada izchil matn yoza olaman.",
+  "canDoRu": "Могу логично связывать цель (-mak için, diye), причину (çünkü, yüzünden, sayesinde) и следствие (bu yüzden, bu nedenle, bu sebeple) и писать связные тексты о проблемах и решениях на уровне A2.",
+  "sceneVisualId": "scene_problem_solution",
+  "sceneVisualAltUz": "Muammo va yechim rejasini daftar hamda sxemada muhokama qilayotgan o‘quvchilar tasviri.",
+  "sceneVisualAltRu": "Иллюстрация обсуждения проблемы, целей и плана решения с заметками и схемой.",
+  "hookUz": "«Nega bunday bo‘ldi?» va «Buni nima maqsadda qilyapsan?» — kundalik hayot va yozuvda eng ko‘p uchraydigan ikki savol! Bugun «-mak için» bilan «diye» ni, «çünkü» bilan «bu yüzden» ni va eng muhimi «sayesinde» (ijobiy) bilan «yüzünden» (salbiy) farqini amalda mustahkamlaymiz.",
+  "hookRu": "«Почему это случилось?» и «С какой целью ты это делаешь?» — два главных вопроса связной речи и письма! Сегодня научимся безошибочно сочетать «-mak için», «diye», «çünkü», «bu yüzden», а также отличать положительное «sayesinde» от отрицательного «yüzünden».",
+  "dialogueAudioId": "audio_tr_a2_12",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Merhaba Ahmet! Bugün biraz yorgun görünüyorsun, dün akşam geç saatlere kadar mı çalıştın?",
+      "uz": "Salom Ahmet! Bugun biroz charchagan ko‘rinasan, kecha kechqurun allamahalgacha ishladingmi?",
+      "ru": "Привет, Ахмет! Ты сегодня выглядишь немного уставшим, вчера работал допоздна?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Merhaba Emel! Evet, bütün akşam bilgisayardaki hatayı düzeltmekle uğraştım, bu yüzden biraz az uyudum.",
+      "uz": "Salom Emel! Ha, kech bo‘yi kompyuterdagi xatoni tuzatish bilan ovora bo‘ldim, shuning uchun biroz kam uxladim.",
+      "ru": "Привет, Эмель! Да, весь вечер возился с исправлением ошибки на компьютере, поэтому немного не выспался."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Geçmiş olsun! Soruna kalıcı bir çözüm bulabildin mi bari?",
+      "uz": "O‘tib ketsin! Hech bo‘lmasa muammoga doimiy yechim topa oldingmi?",
+      "ru": "Ничего себе! Ты хотя бы смог найти надёжное решение проблемы?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Evet, sonunda başardım. Eski bir güncelleme yüzünden dosyalar açılmıyordu, yeni bir yedekleme programı sayesinde bütün belgeleri kurtardım.",
+      "uz": "Ha, oxiri uddaladim. Eski yangilanish tufayli fayllar ochilmayotgan edi, yangi zaxira dasturi sharofati bilan barcha hujjatlarni qutqardim.",
+      "ru": "Да, в итоге справился. Из-за старого обновления файлы не открывались, но благодаря новой программе резервного копирования я спас все документы."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Çok sevindim! Ben de bu ay zaman kaybetmemek için çalışma programımı yeniden düzenlemeye karar verdim.",
+      "uz": "Juda xursandman! Men ham bu oy vaqt yo‘qotmaslik uchun o‘qish rejamni qaytadan tuzishga qaror qildim.",
+      "ru": "Очень рада! Я тоже решила в этом месяце перестроить свой учебный график, чтобы не терять время."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Harika bir karar! Peki bu yılki en büyük hedefin ne?",
+      "uz": "Ajoyib qaror! Xo‘sh, bu yilgi eng katta maqsading nima?",
+      "ru": "Отличное решение! А какая у тебя главная цель на этот год?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Yıl sonuna kadar Türkçede B1 düzeyine ulaşmak istiyorum çünkü gelecek yaz İzmir'de bir staj başvurusu yapacağım.",
+      "uz": "Yil oxirigacha turk tilida B1 darajasiga yetmoqchiman, chunki kelasi yoz Izmirda amaliyotga ariza topshiraman.",
+      "ru": "Хочу до конца года достичь уровня B1 по турецкому, потому что следующим летом буду подаваться на стажировку в Измире."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Ne güzel bir amaç! Yazma becerini geliştirmek için her hafta kısa metinler yazmak çok faydalı oluyor.",
+      "uz": "Qanday ajoyib maqsad! Yozish ko‘nikmangni rivojlantirish uchun har hafta qisqa matnlar yozish juda foydali bo‘ladi.",
+      "ru": "Какая прекрасная цель! Чтобы развить навык письма, очень полезно каждую неделю писать небольшие тексты."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Kesinlikle! Bir de derse geç kalmayayım diye sabahları artık yarım saat daha erken kalkıyorum, bu nedenle günüm çok rahat geçiyor.",
+      "uz": "Albatta! Yana darsga kechikmay deb ertalablari endi yarim soat ertaroq turyapman, shu sababli kunim juda xotirjam o‘tyapti.",
+      "ru": "Точно! А ещё, чтобы не опаздывать на занятия, я теперь встаю по утрам на полчаса раньше, поэтому мой день проходит очень спокойно."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a2_12_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Dialogga ko‘ra Ahmet hujjatlarni qanday qutqardi va Emel nima uchun B1 darajasini maqsad qilgan?",
+    "textRu": "Как Ахмет спас документы и почему Эмель поставила цель достичь уровня B1 согласно диалогу?",
+    "options": [
+      "Ahmet yangi kompyuter sotib oldi; Emel esa shu oy Izmirga ko‘chib o‘tyapti",
+      "Ahmet yangi zaxira dasturi sharofati bilan hujjatlarni qutqardi; Emel kelasi yoz Izmirda amaliyotga topshirmoqchi",
+      "Ahmet fayllarni qayta tiklay olmadi; Emel esa faqat talaffuzini yaxshilash uchun kursga qatnayapti",
+      "Ahmet darsga kechikib qolgani uchun kam uxladi; Emel esa ishdan bo‘shashga qaror qildi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ahmet «yeni bir yedekleme programı sayesinde bütün belgeleri kurtardım», Emel esa «çünkü gelecek yaz İzmir'de bir staj başvurusu yapacağım» deydi.",
+    "explanationRu": "Ахмет спас документы благодаря программе резервного копирования («sayesinde»), а Эмель готовится к летней стажировке в Измире («çünkü»).",
+    "explanations": [
+      "Ahmet yangi kompyuter sotib olmagan, muammoni dastur orqali hal qilgan.",
+      "To‘g‘ri! Ikkala sabab va maqsad ham dialogdagi faktlarga to‘liq mos.",
+      "Ahmet «sonunda başardım» deb fayllarni to‘liq qutqarganini aytadi.",
+      "Ahmet kompyuter xatosini tuzatish bilan band bo‘lgani uchun kam uxlagan, Emel esa o‘qish rejasini tartibga solgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Maqsad + Sabab + Natija",
+      "badgeRu": "Цель + Причина + Следствие",
+      "title": "Fikrlarni mantiqiy zanjirga ulaydigan 4 oltin vosita",
+      "titleRu": "4 главных инструмента логической связности",
+      "turkishText": "-mak için  |  diye  |  çünkü  |  bu yüzden / bu nedenle",
+      "pronunciation": "Maqsad: -mak için, diye · Sabab: çünkü · Natija: bu yüzden, bu nedenle, bu sebeple",
+      "uzExplanation": "Yaxshi yozilgan A2 matnda gaplar shunchaki ketma-ket kelmaydi — ular maqsad («nima uchun?»), sabab («nega?») va natija («shuning uchun nima bo‘ldi?») bilan bog‘lanadi. Bu 4 qolip yozma nutqingizni darhol ravonlashtiradi.",
+      "ruExplanation": "В связном тексте уровня A2 предложения объединены логикой цели («-mak için», «diye»), причины («çünkü») и следствия («bu yüzden», «bu nedenle», «bu sebeple»)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Maqsad · -mak için va diye",
+      "badgeRu": "Цель · -mak için и diye",
+      "title": "«-mak/-mek için» (umumiy maqsad) va «diye» (istak/qo‘rquv bilan)",
+      "titleRu": "«-mak/-mek için» и разговорно-живое «diye»",
+      "turkishText": "Türkçe öğrenmek için çalışıyorum.  |  Trafiğe kalmayalım diye erken çıktık.",
+      "pronunciation": "Qalin → -mak için · Ingichka → -mek için · Istak mayli (-alım / -ayım / -sın) + diye",
+      "uzExplanation": "Ega bir xil bo‘lganda «-mak/-mek için» eng qulay qolip: «Zaman kaybetmemek için plan yaptım». Ikki xil ega bo‘lsa yoki «bo‘lmasin / ulguraylik deb» ma’nosi kuchli bo‘lsa, istak mayli + «diye» juda tabiiy eshitiladi: «Geç kalmayalım diye erken çıktık», «Çocuk üşümesin diye pencereyi kapattım».",
+      "ruExplanation": "«-mak/-mek için» используется при одном подлежащем («öğrenmek için»). «diye» особенно естественно после желательного/повелительного наклонения, в том числе при разных подлежащих («kalmayalım diye», «üşümesin diye»)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Sabab vs Natija tartibi",
+      "badgeRu": "Порядок причины и следствия",
+      "title": "«çünkü» sababni kiritadi, «bu yüzden / bu nedenle» — natijani!",
+      "titleRu": "«çünkü» вводит причину, а «bu yüzden / bu nedenle» — следствие!",
+      "turkishText": "Pikniğe gidemedik çünkü yağmur yağıyor.  ↔  Yağmur yağıyor, bu nedenle pikniğe gidemedik.",
+      "pronunciation": "[Natija] + çünkü + [Sabab]  |  [Sabab] + bu yüzden / bu nedenle / bu sebeple + [Natija]",
+      "uzExplanation": "«çünkü» dan keyin HAR DOIM sabab keladi («Gidemedik çünkü yağmur yağıyor»). Aksincha, «bu yüzden», «bu nedenle» va «bu sebeple» dan keyin HAR DOIM natija keladi («Yağmur yağıyor, bu sebeple evde kaldık»). Tartibni aralashtirib yubormang!",
+      "ruExplanation": "После «çünkü» всегда следует ПРИЧИНА, а после «bu yüzden / bu nedenle / bu sebeple» — СЛЕДСТВИЕ. Менять их местами нельзя!"
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Ijobiy vs Salbiy sabab",
+      "badgeRu": "Положительная vs Отрицательная причина",
+      "title": "«sayesinde» (sharofati bilan 👍) vs «yüzünden» (dastidan 👎)",
+      "titleRu": "«sayesinde» (благодаря 👍) против «yüzünden» (из-за 👎)",
+      "turkishText": "Düzenli çalışma sayesinde başardım.  |  Yoğun sis yüzünden vapur iptal oldu.",
+      "pronunciation": "Ijobiy natija → sayesinde · Salbiy natija → yüzünden (olmosh bilan: senin sayende / onun yüzünden)",
+      "uzExplanation": "Ikkala ko‘makchi ham otdan keyin kelib sabab bildiradi, lekin bahosi qarama-qarshi: yaxshi natija bo‘lsa «sayesinde» («Öğretmenimizin açık anlatımı sayesinde kavradım»), yomon/noqulay natija bo‘lsa «yüzünden» («Trafik yüzünden geç kaldım») qo‘llanadi.",
+      "ruExplanation": "Оба послелога указывают на причину, но строго разделяются по оценке: для положительного результата используется «sayesinde» (благодаря), для отрицательного — «yüzünden» (из-за)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "Salbiy sababda «sayesinde» va teskari «çünkü» tuzog‘i!",
+      "titleRu": "Ошибки с «sayesinde» для плохих событий и путаница «çünkü / bu yüzden»!",
+      "turkishText": "Yoğun trafik yüzünden geç kaldım çünkü köprüde kaza vardı.",
+      "pronunciation": "Yomon natija = yüzünden (sayesinde ❌) · Sabab oldida = çünkü (bu yüzden ❌)",
+      "uzExplanation": "O‘zbek tilida «tufayli» ham ijobiy, ham salbiy vaziyatda ishlatiladi, lekin turk tilida «trafik sayesinde geç kaldım» deyish mutlaqo g‘ayritabiiy (go‘yo kechikkaningizdan xursanddek)! Yomon sabab uchun doim «yüzünden», yaxshi sabab uchun «sayesinde» tanlang.",
+      "ruExplanation": "В отличие от нейтрального узбекского «tufayli», в турецком нельзя сказать «trafik sayesinde geç kaldım»: негативная причина требует строго «yüzünden».",
+      "wrongUzbekTransfer": "Yoğun sis sayesinde vapur iptal oldu, bu yüzden hava çok kötüydü. (❌)",
+      "naturalTurkish": "Yoğun sis yüzünden vapur iptal oldu çünkü hava çok kötüydü."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Fe’llar tuzog‘i!",
+      "badgeRu": "Ложный друг · Глаголы!",
+      "title": "sağlamak ≠ sog‘aymoq · uğraşmak ≠ uchrashmoq!",
+      "titleRu": "sağlamak — обеспечивать (НЕ выздоравливать); uğraşmak — возиться (НЕ встречаться)!",
+      "turkishText": "ulaşım sağlamak  |  hatayla uğraşmak  |  iyileşmek  |  buluşmak",
+      "pronunciation": "[sağ-la-MAK = ta’minlamoq · uğ-raş-MAK = ovora bo‘lmoq/shug‘ullanmoq]",
+      "uzExplanation": "«sağlamak» so‘zida «sağ» borligi uchun talabalar uni «sog‘aymoq / davolamoq» deb o‘ylashadi — aslida u «ta’minlamoq / sharoit yaratmoq» («Yeni metro hızlı ulaşım sağlıyor»). «uğraşmak» esa «uchrashmoq» («buluşmak») emas, balki «biror ish yoki muammo bilan ovora bo‘lmoq / shug‘ullanmoq» deganidir!",
+      "ruExplanation": "«sağlamak» означает «обеспечивать, создавать условия» (а выздоравливать — «iyileşmek»). «uğraşmak» означает «заниматься, возиться с делом» (а встречаться — «buluşmak»).",
+      "wrongUzbekTransfer": "Akşam arkadaşlarımla kafede uğraştık. (❌)",
+      "naturalTurkish": "Akşam arkadaşlarımla kafede buluştuk; sabah ise projeyle uğraştım."
+    }
+  ],
+  "grammarLab": {
+    "title": "Maqsad zanjiri: geliş → geliştir → geliştirmek → geliştirmek için",
+    "titleRu": "Цепочка цели: geliş → geliştir → geliştirmek → geliştirmek için",
+    "root": "geliş",
+    "rootMeaningUz": "rivojlanmoq",
+    "rootMeaningRu": "развиваться",
+    "harmonyType": "2-way",
+    "chain": [
+      {
+        "suffix": "-tir",
+        "surfaceForm": "geliştir",
+        "triggerVowel": "ş (jarangsiz) + i (ince)",
+        "ruleNoteUz": "Orttirma qo‘shimcha jarangsiz «ş» va ingichka «i» dan keyin «-tir» bo‘lib qo‘shiladi: rivojlantirmoq.",
+        "ruleNoteRu": "Понудительный аффикс после глухого «ş» и мягкой «i» принимает форму «-tir»: развивать.",
+        "meaningUz": "rivojlantir (o‘zak)",
+        "meaningRu": "развивай (основа)"
+      },
+      {
+        "suffix": "-mek",
+        "surfaceForm": "geliştirmek",
+        "triggerVowel": "i (ince)",
+        "ruleNoteUz": "2-yo‘nalishli uyg‘unlikka ko‘ra ingichka unlidan keyin harakat nomi «-mek» shaklida keladi.",
+        "ruleNoteRu": "По 2-сторонней гармонии гласных после мягкой «i» ставится инфинитив «-mek».",
+        "meaningUz": "rivojlantirish / rivojlantirmoq",
+        "meaningRu": "развивать (инфинитив)"
+      },
+      {
+        "suffix": "için",
+        "surfaceForm": "geliştirmek için",
+        "triggerVowel": "maqsad ko‘makchisi",
+        "ruleNoteUz": "«-mak/-mek» dan keyin «için» kelib aniq maqsad konstruksiyasini hosil qiladi.",
+        "ruleNoteRu": "Послелог «için» после инфинитива образует конструкцию цели «чтобы развить».",
+        "meaningUz": "rivojlantirish uchun",
+        "meaningRu": "чтобы развить, для развития"
+      }
+    ],
+    "challengePromptUz": "«Qalin tuman tufayli ertalabki parom qatnovlari bekor qilindi» gapida salbiy sabab ko‘makchisini tanlang:",
+    "challengePromptRu": "Выберите правильный послелог отрицательной причины в предложении «Из-за густого тумана утренние рейсы парома отменены»:",
+    "challengeStem": "Yoğun sis ___ sabahki vapur seferleri iptal edildi.",
+    "challengeOptions": ["sayesinde", "yüzünden", "çünkü", "diye"],
+    "correctOptionIndex": 1,
+    "explanationUz": "Parom qatnovining bekor qilinishi salbiy hodisa bo‘lgani uchun otdan keyin «yüzünden» qo‘llanadi («sayesinde» faqat ijobiy natija uchun).",
+    "explanationRu": "Отмена рейсов — негативное событие, поэтому после существительного требуется «yüzünden», а не положительное «sayesinde»."
+  },
+  "speaking": {
+    "scenario": "Shaxsiy maqsadingiz va biror muammoni qanday hal qilganingizni tushuntirish",
+    "scenarioRu": "Объяснение своей цели и способа решения повседневной проблемы",
+    "targetPhrase": "Türkçemi geliştirmek için her akşam pratik yapıyorum; düzenli tekrar sayesinde artık çok daha rahat konuşuyorum.",
+    "pronunciationGuide": "[türk-çe-Mİ ge-liş-tir-MEK i-çin her ak-ŞAM pra-TİK ya-PI-yo-rum · dü-zen-Lİ tek-RAR sa-ye-sin-DE AR-tık çok da-HA ra-HAT ko-nu-ŞU-yo-rum]",
+    "meaningUz": "Turk tilimni rivojlantirish uchun har oqshom mashq qilaman; muntazam takrorlash sharofati bilan endi ancha bemalol gapiryapman.",
+    "meaningRu": "Чтобы улучшить свой турецкий, я практикуюсь каждый вечер; благодаря регулярному повторению теперь я говорю гораздо свободнее.",
+    "roleplayPromptTr": "Neden Türkçe öğreniyorsun? Ders çalışırken ne gibi zorluklar yaşıyorsun ve bunlar için nasıl bir çözüm buldun?",
+    "roleplayPromptUz": "Nima uchun turk tilini o‘rganyapsan? Dars qilishda qanday qiyinchiliklarga duch kelyapsan va ular uchun qanday yechim topding?",
+    "roleplayPromptRu": "Почему ты изучаешь турецкий? С какими трудностями сталкиваешься при учёбе и какое решение нашёл?",
+    "modelReplies": [
+      "Türkiye'de yüksek lisans kazanmak için Türkçe öğreniyorum. Eskiden zaman azlığı yüzünden düzenli çalışamıyordum, bu yüzden her sabah yirmi dakikalık bir program yaptım.",
+      "İş hayatımda rahat konuşabilmek için çalışıyorum. Kelimeleri unutmayayım diye her akşam kısa cümleler yazıyorum, bu yöntem sayesinde hızlı ilerliyorum."
+    ],
+    "tipsUz": [
+      "«-mak için» ni aytayotganda «geliştirmek için» ni bir nafasda, «-mek» va «için» orasida uzun pauzasiz ayting.",
+      "Salbiy sababda «yüzünden», ijobiy yutuqda «sayesinde» so‘ziga yengil urg‘u berib gapirsangiz, nutqingiz juda tabiiy chiqadi."
+    ],
+    "tipsRu": [
+      "Произносите «-mak için» слитно на одном дыхании («geliştirmek_için»), без длинной паузы.",
+      "Чётко различайте интонацией и выбором слова негативную причину («yüzünden») и позитивную («sayesinde»)."
+    ]
+  },
+  "reading": {
+    "title": "Kichik qaror, katta natija: vaqt va xarajat muammosiga yechim",
+    "titleRu": "Маленькое решение — большой результат: как справиться с нехваткой времени и лишними тратами",
+    "passageTr": "Geçen yıl hem zamanımı hem de bütçemi yönetmekte zorlanıyordum. Her sabah son otobüsü kaçırdığım için işe taksiyle gitmeye mecbur kalıyordum, bu nedenle her ay gereksiz harcamalarım artıyordu. Ayrıca yoğun trafik yüzünden sık sık geç kalıyor, bütün gün yorgun hissediyordum. Bir akşam oturdum ve bu soruna kalıcı bir çözüm bulmak için net bir karar verdim. İlk amacım daha düzenli ve sağlıklı bir hayat kurmaktı. Sabahları telaşla evden çıkmayayım diye akşamdan bütün gerekli evrakları ve kıyafetlerimi hazırlamaya başladım. Para biriktirmek için dışarıdan kahve almak yerine evden termosla çay götürdüm. Aynı zamanda doğayı korumak için alışverişte plastik poşet yerine bez çanta kullanıyorum. Başta biraz çabalamak gerekti çünkü eski alışkanlıkları değiştirmek kolay değildi. Ancak üç hafta sonra harika bir sonuç aldım. Bu küçük ama faydalı değişiklikler sayesinde artık hem zamandan tasarruf ediyorum hem de her ay önemli bir miktar para biriktirmeyi başarıyorum. Düzenli plan bana gün içinde büyük bir huzur sağlıyor.",
+    "question": {
+      "id": "q_tr_a2_12_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Matnga ko‘ra muallifning o‘tgan yili keraksiz xarajatlari nima sababdan oshib borayotgan edi?",
+      "textRu": "Почему в прошлом году у автора росли лишние расходы согласно тексту?",
+      "options": [
+        "Har kuni yangi kiyimlar va sumkalar sotib olgani uchun",
+        "Oxirgi avtobusni o‘tkazib yuborib, ishga taksida borishga majbur bo‘lgani uchun",
+        "Uy egasi ijara haqini ikki baravar oshirgani uchun",
+        "Har hafta boshqa shaharga sayohat qilgani uchun"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «Her sabah son otobüsü kaçırdığım için işe taksiyle gitmeye mecbur kalıyordum, bu nedenle her ay gereksiz harcamalarım artıyordu» deyilgan.",
+      "explanationRu": "В тексте указано: автор опаздывал на последний автобус и был вынужден ездить на работу на такси («bu nedenle her ay gereksiz harcamalarım artıyordu»).",
+      "explanations": [
+        "Kiyimlarni kechqurundan tayyorlab qo‘yish haqida aytilgan, ularni har kuni sotib olish emas.",
+        "To‘g‘ri! Avtobusga kechikib taksida yurish keraksiz xarajatlarni oshirgan.",
+        "Matnda uy egasi yoki ijara haqi tilga olinmagan.",
+        "Sayohatlar haqida gap yo‘q — muammo kundalik ishga qatnash bilan bog‘liq."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a2_12_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Muallif ertalab shoshilib chiqmaslik uchun («telaşla evden çıkmayayım diye») qanday yechim topdi?",
+        "textRu": "Какое решение нашёл автор, чтобы не выходить утром в спешке?",
+        "options": [
+          "Kerakli hujjatlar va kiyimlarini kechqurundan tayyorlab qo‘ya boshladi",
+          "Ish joyiga yaqin yangi uyga ko‘chib o‘tdi",
+          "Taksini bir kun oldin buyurtma qila boshladi",
+          "Ertalab nonushta qilishdan butunlay voz kechdi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnda «Sabahları telaşla evden çıkmayayım diye akşamdan bütün gerekli evrakları ve kıyafetlerimi hazırlamaya başladım» deyilgan.",
+        "explanationRu": "В тексте написано: «akşamdan bütün gerekli evrakları ve kıyafetlerimi hazırlamaya başladım».",
+        "explanations": [
+          "To‘g‘ri! Kechqurundan hujjat va kiyimlarni tayyorlash ertalabki shoshilishga barham bergan.",
+          "Yangi uyga ko‘chish haqida matnda hech narsa deyilmagan.",
+          "Aksincha, muallif taksi xarajatidan qutulishni maqsad qilgan.",
+          "Nonushtadan voz kechish emas, uydan termosda choy olib ketish aytilgan."
+        ]
+      },
+      {
+        "id": "q_tr_a2_12_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matn oxiridagi «Düzenli plan bana gün içinde büyük bir huzur sağlıyor» gapida «sağlamak» qaysi ma’noda kelgan?",
+        "textRu": "В каком значении употреблён глагол «sağlamak» в последнем предложении текста?",
+        "options": [
+          "Kasallikdan sog‘aytirmoq / davolamoq",
+          "Ta’minlamoq / imkoniyat va xotirjamlik yaratmoq",
+          "Pulni yo‘qotmoq / sarflab yubormoq",
+          "Do‘stlar bilan kafeda uchrashmoq"
+        ],
+        "correctIndex": 1,
+        "explanation": "Turk tilida «sağlamak» — «ta’minlamoq / yaratib bermoq» (bu yerda: muntazam reja menga katta xotirjamlik ta’minlaydi).",
+        "explanationRu": "В турецком «sağlamak» значит «обеспечивать, давать» (регулярный план обеспечивает спокойствие).",
+        "explanations": [
+          "Bu yalancı eş değer tuzog‘i: «sog‘aymoq» = «iyileşmek», «sağlamak» emas.",
+          "To‘g‘ri! «huzur sağlıyor» = xotirjamlik ta’minlaydi / yaratadi.",
+          "«yo‘qotmoq» — «kaybetmek».",
+          "«uchrashmoq» — «buluşmak»."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a2_12_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "Natijadan keyin sababni kirituvchi bog‘lovchini bo‘sh joyga yozing:",
+      "textRu": "Впишите союз, который вводит причину после следствия:",
+      "blankTemplate": "— Bugün parka neden gidemediniz?\n— Parka gidemedik ___ sabahtan beri çok şiddetli yağmur yağıyor.",
+      "acceptedAnswers": ["çünkü", "Çünkü"],
+      "explanation": "Birinchi qism natija («Parka gidemedik»), ikkinchi qism sabab («yağmur yağıyor») bo‘lgani uchun o‘rtada «çünkü» keladi.",
+      "explanationRu": "Первая часть — следствие, вторая — причина, поэтому между ними ставится союз «çünkü».",
+      "wrongFeedback": "Natijadan keyin sababni tushuntirish uchun «chunki» ma’nosidagi turkcha bog‘lovchini yozing: çünkü.",
+      "wrongFeedbackRu": "Чтобы объяснить причину после следствия, впишите турецкий союз со значением «потому что»: çünkü."
+    },
+    "freePrompt": {
+      "id": "q_tr_a2_12_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 50,
+      "text": "O‘zingizning biror muhim maqsadingiz (masalan, til o‘rganish, sog‘lom turmush tarzi yoki vaqtni tejash) va unga yetishish yo‘lidagi muammo–yechim haqida kamida 50 so‘zlik turkcha paragraf yozing. Matnda -mak için, diye, çünkü, bu yüzden (yoki bu nedenle) hamda sayesinde yoki yüzünden so‘zlaridan foydalaning.",
+      "textRu": "Напишите абзац на турецком не короче 50 слов о своей важной цели (например, изучение языка, здоровье или экономия времени) и решении возникшей трудности. Используйте -mak için, diye, çünkü, bu yüzden (или bu nedenle), а также sayesinde или yüzünden.",
+      "contextSnippet": "Yordamchi qoliplar: ... -mak için ... karar verdim. | Eskiden ... yüzünden ... | ... diye ... | Çünkü ... | Bu nedenle / Bu yüzden ... | ... sayesinde ...",
+      "sampleResponse": "Bu yıl en büyük hedefim Türkçeyi çok daha akıcı konuşabilmek çünkü gelecek sonbaharda İstanbul'da yüksek lisans başvurusu yapmak istiyorum. Eskiden iş yoğunluğu yüzünden düzenli ders çalışamıyordum, bu nedenle kelimeleri çabuk unutuyordum. Bu soruna kalıcı bir çözüm bulmak için yeni bir çalışma planı hazırlamaya karar verdim. Zaman kaybetmeyeyim diye her sabah işe gitmeden önce yirmi dakika dinleme pratiği yapıyorum ve akşamları kısa notlar yazıyorum. Düzenli tekrar ve öğretmenimin faydalı tavsiyeleri sayesinde artık çok daha rahat cümle kurmayı başarıyorum.",
+      "rubricCriteria": [
+        {
+          "id": "a2_12_w_c1",
+          "labelUz": "Kamida 50 ta turkcha so‘z yozilgan va maqsad–muammo–yechim mantiqiy ketma-ketlikda ochib berilgan",
+          "labelRu": "Написано не менее 50 турецких слов с логичной структурой «цель — проблема — решение»"
+        },
+        {
+          "id": "a2_12_w_c2",
+          "labelUz": "Maqsad konstruksiyalari (-mak için va diye) to‘g‘ri shaklda qo‘llangan",
+          "labelRu": "Верно использованы конструкции цели (-mak için и diye)"
+        },
+        {
+          "id": "a2_12_w_c3",
+          "labelUz": "Sabab-natija vositalari (çünkü, bu yüzden/bu nedenle, yüzünden/sayesinde) ma’no va tartibiga mos ishlatilgan",
+          "labelRu": "Соблюдены порядок и оценочная окраска связок причины и следствия (çünkü, bu yüzden/bu nedenle, yüzünden/sayesinde)"
+        }
+      ],
+      "explanation": "Namunaviy matnda maqsad (konuşabilmek, bulmak için, kaybetmeyeyim diye), sabab (çünkü, yoğunluğu yüzünden, tekrar sayesinde) va natija (bu nedenle) o‘z o‘rnida aniq ishlatilgan.",
+      "explanationRu": "В образце точно выстроены цель, причина и следствие с правильным выбором yüzünden и sayesinde."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a2_12_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "Quyidagi gapda salbiy sabab ko‘makchisi hamda «çünkü / bu yüzden» o‘rni aralashtirib yuborilgan. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "В этом предложении перепутаны послелог причины и связка «çünkü / bu yüzden». Выберите правильный вариант:",
+      "sentenceWithError": "Yoğun trafik sayesinde işe geç kaldım; bu yüzden köprüde büyük bir kaza vardı.",
+      "options": [
+        "Yoğun trafik sayesinde işe geç kaldım çünkü köprüde büyük bir kaza vardı.",
+        "Yoğun trafik yüzünden işe geç kaldım, bu yüzden köprüde büyük bir kaza vardı.",
+        "Yoğun trafik yüzünden işe geç kaldım çünkü köprüde büyük bir kaza vardı.",
+        "Yoğun trafik diye işe geç kaldım, sayesinde köprüde büyük bir kaza vardı."
+      ],
+      "correctIndex": 2,
+      "explanation": "Ishga kechikish salbiy natija bo‘lgani uchun «yüzünden» kerak; ikkinchi qism esa tirbandlik sababini tushuntirgani uchun «çünkü» qo‘llanadi.",
+      "explanationRu": "Опоздание — негативный результат, поэтому нужно «yüzünden»; вторая часть объясняет причину пробки, поэтому требуется «çünkü».",
+      "explanations": [
+        "«sayesinde» faqat ijobiy natija uchun ishlatiladi; tirbandlik tufayli kechikishda «yüzünden» shart.",
+        "«bu yüzden» dan keyin natija keladi, lekin «köprüde büyük bir kaza vardı» — natija emas, sabab.",
+        "To‘g‘ri! «trafik yüzünden» (salbiy sabab) va «çünkü köprüde büyük bir kaza vardı» (sabab izohi) mukammal.",
+        "«diye» otdan keyin bunday sabab yasamaydi, «sayesinde» ham bog‘lovchi sifatida gap boshida kelmaydi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a2_12_001",
+      "lemma": "-mak için",
+      "pos": "ifade",
+      "uz": "-ish uchun (maqsad konstruksiyasi)",
+      "ru": "чтобы, для того чтобы",
+      "exampleTr": "Türkçeyi akıcı konuşmak için her gün düzenli pratik yapıyorum.",
+      "exampleUz": "Turk tilida ravon gapirish uchun har kuni muntazam mashq qilaman.",
+      "exampleRu": "Чтобы свободно говорить по-турецки, я регулярно практикуюсь каждый день.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_002",
+      "lemma": "için",
+      "pos": "edat",
+      "uz": "uchun (maqsad va sabab ko‘makchisi)",
+      "ru": "для, ради, из-за",
+      "exampleTr": "Bu çiçekleri annemin doğum günü için sabah pazardan aldım.",
+      "exampleUz": "Bu gullarni onamning tug‘ilgan kuni uchun ertalab bozordan sotib oldim.",
+      "exampleRu": "Эти цветы я купил утром на рынке ко дню рождения мамы.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_003",
+      "lemma": "çünkü",
+      "pos": "bağlaç",
+      "uz": "chunki",
+      "ru": "потому что, так как",
+      "exampleTr": "Bugün pikniğe gidemedik çünkü sabah saatlerinden beri yağmur yağıyor.",
+      "exampleUz": "Bugun sayrga bora olmadik, chunki ertalabdan beri yomg‘ir yog‘yapti.",
+      "exampleRu": "Сегодня мы не смогли поехать на пикник, потому что с самого утра идёт дождь.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_004",
+      "lemma": "diye",
+      "pos": "edat",
+      "uz": "deb (maqsad yoki sabab ma’nosida)",
+      "ru": "чтобы, с мыслью о том что",
+      "exampleTr": "Trafiğe kalmayalım diye evden yarım saat daha erken çıktık.",
+      "exampleUz": "Tirbandlikda qolmaylik deb uydan yarim soat ertaroq chiqdik.",
+      "exampleRu": "Мы вышли из дома на полчаса раньше, чтобы не попасть в пробку.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_005",
+      "lemma": "bu nedenle",
+      "pos": "bağlaç",
+      "uz": "shu sababli / shu bois",
+      "ru": "по этой причине, поэтому",
+      "exampleTr": "Yol çalışması vardı, bu nedenle servis her zamankinden geç geldi.",
+      "exampleUz": "Yo‘lda ta’mirlash ishlari bor edi, shu sababli servis odatdagidan kechroq keldi.",
+      "exampleRu": "Шли дорожные работы, по этой причине служебный автобус приехал позже обычного.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_006",
+      "lemma": "bu sebeple",
+      "pos": "bağlaç",
+      "uz": "shu sababdan",
+      "ru": "в связи с этим, поэтому",
+      "exampleTr": "Sınav tarihi değişti, bu sebeple çalışma programımızı yeniden düzenledik.",
+      "exampleUz": "Imtihon sanasi o‘zgardi, shu sababdan tayyorgarlik rejamizni qaytadan tuzdik.",
+      "exampleRu": "Дата экзамена изменилась, в связи с этим мы пересмотрели график подготовки.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_007",
+      "lemma": "yüzünden",
+      "pos": "edat",
+      "uz": "tufayli / dastidan (odatda salbiy sabab)",
+      "ru": "из-за (обычно отрицательная причина)",
+      "exampleTr": "Yoğun sis yüzünden sabahki bütün vapur seferleri iptal edildi.",
+      "exampleUz": "Qalin tuman tufayli ertalabki barcha parom qatnovlari bekor qilindi.",
+      "exampleRu": "Из-за густого тумана все утренние рейсы паромов были отменены.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_008",
+      "lemma": "sayesinde",
+      "pos": "edat",
+      "uz": "sharofati bilan / tufayli (ijobiy sabab)",
+      "ru": "благодаря (положительная причина)",
+      "exampleTr": "Öğretmenimizin açık anlatımı sayesinde bu konuyu kolayca kavradım.",
+      "exampleUz": "O‘qituvchimizning tushunarli izohi sharofati bilan bu mavzuni osongina o‘zlashtirdim.",
+      "exampleRu": "Благодаря понятному объяснению нашего преподавателя я легко усвоил эту тему.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_009",
+      "lemma": "sebep",
+      "pos": "isim",
+      "uz": "sabab",
+      "ru": "причина",
+      "exampleTr": "Elektrik kesintisinin gerçek sebebini henüz öğrenemedik.",
+      "exampleUz": "Elektr uzilishining asl sababini hali bilib ololmadik.",
+      "exampleRu": "Мы пока не смогли узнать настоящую причину отключения электричества.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_010",
+      "lemma": "amaç",
+      "pos": "isim",
+      "uz": "maqsad",
+      "ru": "цель",
+      "exampleTr": "Bu kursa kaydolmaktaki temel amacım iş hayatında rahatça konuşabilmek.",
+      "exampleUz": "Bu kursga yozilishdagi asosiy maqsadim ish faoliyatida bemalol gapira olish.",
+      "exampleRu": "Моя главная цель записи на этот курс — свободно говорить в рабочей среде.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_011",
+      "lemma": "hedef",
+      "pos": "isim",
+      "uz": "ko‘zlangan maqsad / marra",
+      "ru": "цель, ориентир",
+      "exampleTr": "Bu yıl sonuna kadar B1 düzeyine ulaşmak en büyük hedefim.",
+      "exampleUz": "Shu yil oxirigacha B1 darajasiga yetish eng katta maqsadim.",
+      "exampleRu": "Достичь уровня B1 к концу этого года — моя главная цель.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_012",
+      "lemma": "sonuç",
+      "pos": "isim",
+      "uz": "natija",
+      "ru": "результат, итог",
+      "exampleTr": "Düzenli tekrar yaptık ve sınavda beklediğimizden daha iyi bir sonuç aldık.",
+      "exampleUz": "Muntazam takrorladik va imtihonda kutganimizdan ham yaxshiroq natija oldik.",
+      "exampleRu": "Мы регулярно повторяли материал и получили на экзамене результат лучше ожидаемого.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_013",
+      "lemma": "çözüm",
+      "pos": "isim",
+      "uz": "yechim",
+      "ru": "решение (проблемы)",
+      "exampleTr": "Bu soruna en kısa sürede kalıcı bir çözüm bulmamız gerekiyor.",
+      "exampleUz": "Bu muammoga eng qisqa muddatda doimiy yechim topishimiz kerak.",
+      "exampleRu": "Нам нужно в кратчайшие сроки найти надёжное решение этой проблемы.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_014",
+      "lemma": "karar",
+      "pos": "isim",
+      "uz": "qaror",
+      "ru": "решение (выбор)",
+      "exampleTr": "Yeni şehre taşınma kararı ailemiz için büyük bir değişiklik oldu.",
+      "exampleUz": "Yangi shaharga ko‘chish qarori oilamiz uchun katta o‘zgarish bo‘ldi.",
+      "exampleRu": "Решение переехать в новый город стало большой переменой для нашей семьи.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_015",
+      "lemma": "karar vermek",
+      "pos": "fiil",
+      "uz": "qaror qilmoq",
+      "ru": "принимать решение, решаться",
+      "exampleTr": "Daha sağlıklı yaşamak için her gün yürüyüş yapmaya karar verdim.",
+      "exampleUz": "Sog‘lomroq yashash uchun har kuni piyoda sayr qilishga qaror qildim.",
+      "exampleRu": "Чтобы вести более здоровый образ жизни, я решил каждый день гулять пешком.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_016",
+      "lemma": "çabalamak",
+      "pos": "fiil",
+      "uz": "harakat qilmoq / urinmoq / tirishmoq",
+      "ru": "стараться, прилагать усилия",
+      "exampleTr": "Burs kazanmak için aylardır gece gündüz çabalıyor.",
+      "exampleUz": "Stipendiya yutib olish uchun oylardan beri kecha-yu kunduz harakat qilyapti.",
+      "exampleRu": "Он уже несколько месяцев день и ночь старается, чтобы получить стипендию.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_017",
+      "lemma": "uğraşmak",
+      "pos": "fiil",
+      "uz": "shug‘ullanmoq / ovora bo‘lmoq",
+      "ru": "заниматься, возиться, хлопотать",
+      "exampleTr": "Bütün öğleden sonra bilgisayardaki hatayı düzeltmekle uğraştım.",
+      "exampleUz": "Tushdan kechgacha kompyuterdagi xatoni tuzatish bilan ovora bo‘ldim.",
+      "exampleRu": "Весь день после обеда я возился с исправлением ошибки в компьютере.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_018",
+      "lemma": "başarmak",
+      "pos": "fiil",
+      "uz": "uddalamoq / muvaffaq bo‘lmoq",
+      "ru": "добиваться успеха, справляться",
+      "exampleTr": "Pes etmeden çalıştığı için sonunda bu zor projeyi başardı.",
+      "exampleUz": "Taslim bo‘lmasdan ishlagani uchun oxiri bu qiyin loyihani uddaladi.",
+      "exampleRu": "Поскольку он работал не сдаваясь, в конце концов справился с этим сложным проектом.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_019",
+      "lemma": "kazanmak",
+      "pos": "fiil",
+      "uz": "yutmoq / qo‘lga kiritmoq / pul topmoq",
+      "ru": "выигрывать, зарабатывать, поступать",
+      "exampleTr": "İyi bir üniversite kazanmak için deneme sınavlarını hiç aksatmıyor.",
+      "exampleUz": "Yaxshi universitetga kirish uchun sinov imtihonlarini hech qoldirmayapti.",
+      "exampleRu": "Чтобы поступить в хороший университет, он не пропускает ни одного пробного экзамена.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_020",
+      "lemma": "kaybetmek",
+      "pos": "fiil",
+      "uz": "yo‘qotmoq / yutqazmoq",
+      "ru": "терять, проигрывать",
+      "exampleTr": "Zaman kaybetmemek için bütün belgeleri evden çıkmadan hazırladım.",
+      "exampleUz": "Vaqt yo‘qotmaslik uchun barcha hujjatlarni uydan chiqishdan oldin tayyorlab qo‘ydim.",
+      "exampleRu": "Чтобы не терять времени, я подготовил все документы до выхода из дома.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_021",
+      "lemma": "gerekli",
+      "pos": "sıfat",
+      "uz": "zarur / kerakli",
+      "ru": "необходимый, нужный",
+      "exampleTr": "Başvuru için gerekli bütün evrakları tek bir dosyada topladım.",
+      "exampleUz": "Ariza uchun kerakli barcha hujjatlarni bitta papkaga jamladim.",
+      "exampleRu": "Я собрал все необходимые для заявки документы в одну папку.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_022",
+      "lemma": "gereksiz",
+      "pos": "sıfat",
+      "uz": "keraksiz / behuda",
+      "ru": "ненужный, лишний",
+      "exampleTr": "Para biriktirmek için bu ay gereksiz harcamalardan uzak duruyorum.",
+      "exampleUz": "Pul jamg‘arish uchun bu oy keraksiz xarajatlardan tiyilyapman.",
+      "exampleRu": "Чтобы накопить деньги, в этом месяце я воздерживаюсь от лишних трат.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_023",
+      "lemma": "önemli",
+      "pos": "sıfat",
+      "uz": "muhim / ahamiyatli",
+      "ru": "важный, значимый",
+      "exampleTr": "Yabancı dil öğrenirken dinleme pratiği yapmak son derece önemlidir.",
+      "exampleUz": "Chet tilini o‘rganishda tinglab tushunish mashqini qilish nihoyatda muhimdir.",
+      "exampleRu": "При изучении иностранного языка практика аудирования чрезвычайно важна.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_024",
+      "lemma": "faydalı",
+      "pos": "sıfat",
+      "uz": "foydali",
+      "ru": "полезный",
+      "exampleTr": "Her akşam on beş dakika sesli okumak telaffuz için çok faydalıdır.",
+      "exampleUz": "Har oqshom o‘n besh daqiqa ovoz chiqarib o‘qish talaffuz uchun juda foydalidir.",
+      "exampleRu": "Читать вслух по пятнадцать минут каждый вечер очень полезно для произношения.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_025",
+      "lemma": "zararlı",
+      "pos": "sıfat",
+      "uz": "zararli",
+      "ru": "вредный",
+      "exampleTr": "Çok fazla şekerli içecek tüketmek diş sağlığı için zararlıdır.",
+      "exampleUz": "Juda ko‘p shakarli ichimliklar ichish tish salomatligi uchun zararlidir.",
+      "exampleRu": "Употреблять слишком много сладких напитков вредно для здоровья зубов.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_026",
+      "lemma": "mecbur",
+      "pos": "sıfat",
+      "uz": "majbur",
+      "ru": "вынужденный, обязанный",
+      "exampleTr": "Son otobüsü kaçırdığım için eve taksiyle dönmeye mecbur kaldım.",
+      "exampleUz": "Oxirgi avtobusni o‘tkazib yuborganim uchun uyga taksida qaytishga majbur bo‘ldim.",
+      "exampleRu": "Поскольку я опоздал на последний автобус, мне пришлось вернуться домой на такси.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_027",
+      "lemma": "neden olmak",
+      "pos": "fiil",
+      "uz": "sabab bo‘lmoq / keltirib chiqarmoq",
+      "ru": "вызывать, становиться причиной",
+      "exampleTr": "Yanlış anlaşılan bir mesaj iki arkadaş arasında küskünlüğe neden oldu.",
+      "exampleUz": "Noto‘g‘ri tushunilgan bitta xabar ikki do‘st orasida arazlashishga sabab bo‘ldi.",
+      "exampleRu": "Неправильно понятое сообщение стало причиной обиды между двумя друзьями.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_028",
+      "lemma": "sağlamak",
+      "pos": "fiil",
+      "uz": "ta’minlamoq",
+      "ru": "обеспечивать",
+      "exampleTr": "Yeni metro hattı şehrin iki yakası arasında hızlı ulaşım sağlıyor.",
+      "exampleUz": "Yangi metro yo‘nalishi shaharning ikki sohili o‘rtasida tezkor qatnovni ta’minlamoqda.",
+      "exampleRu": "Новая линия метро обеспечивает быстрое сообщение между двумя берегами города.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_029",
+      "lemma": "geliştirmek",
+      "pos": "fiil",
+      "uz": "rivojlantirmoq / takomillashtirmoq",
+      "ru": "развивать, улучшать",
+      "exampleTr": "Yazma becerimi geliştirmek için her hafta kısa bir günlük tutuyorum.",
+      "exampleUz": "Yozish ko‘nikmamni rivojlantirish uchun har hafta qisqa kundalik yuritaman.",
+      "exampleRu": "Чтобы развить навык письма, я каждую неделю веду небольшой дневник.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_12_030",
+      "lemma": "korumak",
+      "pos": "fiil",
+      "uz": "himoya qilmoq / asramoq",
+      "ru": "защищать, беречь",
+      "exampleTr": "Doğayı korumak için plastik poşet yerine bez çanta kullanıyoruz.",
+      "exampleUz": "Tabiatni asrash uchun plastik paket o‘rniga mato sumkadan foydalanamiz.",
+      "exampleRu": "Чтобы беречь природу, мы используем тканевые сумки вместо пластиковых пакетов.",
+      "topic": "Maqsad va sabab konstruksiyalari",
+      "cefrLevel": "A2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a2_12_1",
+      "front": "Çünkü",
+      "ipa": "[ÇÜN-kü]",
+      "partOfSpeech": "bağlaç",
+      "backUz": "Chunki (sababni kiritadi)",
+      "backRu": "Потому что, так как",
+      "example": "Dışarı çıkamadık çünkü bütün gün yağmur yağdı.",
+      "exampleUz": "Tashqariga chiqa olmadik, chunki kun bo‘yi yomg‘ir yog‘di.",
+      "exampleRu": "Мы не смогли выйти на улицу, потому что весь день шёл дождь."
+    },
+    {
+      "id": "fc_tr_a2_12_2",
+      "front": "Diye",
+      "ipa": "[di-YE]",
+      "partOfSpeech": "edat",
+      "backUz": "Deb (maqsad yoki sabab ma’nosida)",
+      "backRu": "Чтобы, с мыслью о том что",
+      "example": "Derse geç kalmayalım diye evden erken çıktık.",
+      "exampleUz": "Darsga kechikmaylik deb uydan erta chiqdik.",
+      "exampleRu": "Мы вышли из дома пораньше, чтобы не опоздать на урок."
+    },
+    {
+      "id": "fc_tr_a2_12_3",
+      "front": "Bu nedenle",
+      "ipa": "[bu ne-DEN-le]",
+      "partOfSpeech": "bağlaç",
+      "backUz": "Shu sababli / shu bois (natija kiritadi)",
+      "backRu": "По этой причине, поэтому",
+      "example": "Yol çalışması vardı, bu nedenle otobüs geç geldi.",
+      "exampleUz": "Yo‘lda ta’mirlash bor edi, shu sababli avtobus kech keldi.",
+      "exampleRu": "Шли дорожные работы, поэтому автобус пришёл поздно."
+    },
+    {
+      "id": "fc_tr_a2_12_4",
+      "front": "Yüzünden",
+      "ipa": "[yü-zün-DEN]",
+      "partOfSpeech": "edat",
+      "backUz": "Tufayli / dastidan (salbiy sabab)",
+      "backRu": "Из-за (отрицательная причина)",
+      "example": "Yoğun sis yüzünden sabahki vapurlar iptal edildi.",
+      "exampleUz": "Qalin tuman tufayli ertalabki paromlar bekor qilindi.",
+      "exampleRu": "Из-за густого тумана утренние паромы отменили."
+    },
+    {
+      "id": "fc_tr_a2_12_5",
+      "front": "Sayesinde",
+      "ipa": "[sa-ye-sin-DE]",
+      "partOfSpeech": "edat",
+      "backUz": "Sharofati bilan (ijobiy sabab)",
+      "backRu": "Благодаря (положительная причина)",
+      "example": "Düzenli tekrar sayesinde sınavda yüksek puan aldım.",
+      "exampleUz": "Muntazam takrorlash sharofati bilan imtihonda yuqori ball oldim.",
+      "exampleRu": "Благодаря регулярному повторению я получил высокий балл на экзамене."
+    },
+    {
+      "id": "fc_tr_a2_12_6",
+      "front": "Amaç",
+      "ipa": "[a-MAÇ]",
+      "partOfSpeech": "isim",
+      "backUz": "Maqsad",
+      "backRu": "Цель",
+      "example": "Bu kursa gelmekteki amacım akıcı Türkçe konuşmak.",
+      "exampleUz": "Bu kursga kelishdagi maqsadim ravon turkcha gapirish.",
+      "exampleRu": "Моя цель посещения этого курса — свободно говорить по-турецки."
+    },
+    {
+      "id": "fc_tr_a2_12_7",
+      "front": "Çözüm",
+      "ipa": "[çö-ZÜM]",
+      "partOfSpeech": "isim",
+      "backUz": "Yechim",
+      "backRu": "Решение (проблемы)",
+      "example": "Bu soruna birlikte kalıcı bir çözüm bulduk.",
+      "exampleUz": "Bu muammoga birgalikda doimiy yechim topdik.",
+      "exampleRu": "Мы вместе нашли надёжное решение этой проблемы."
+    },
+    {
+      "id": "fc_tr_a2_12_8",
+      "front": "Başarmak",
+      "ipa": "[ba-şar-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Uddalamoq / muvaffaq bo‘lmoq",
+      "backRu": "Добиваться успеха, справляться",
+      "example": "Çok çabaladık ve sonunda projeyi zamanında bitirmeyi başardık.",
+      "exampleUz": "Ko‘p harakat qildik va nihoyat loyihani o‘z vaqtida yakunlashni uddaladik.",
+      "exampleRu": "Мы много старались и в конце концов смогли завершить проект вовремя."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a2_12_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emel: Bu ay neden hiç dışarıdan kahve almıyorsun, her sabah termosla geliyorsun?",
+        "Ahmet: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Maqsad va natijani tabiiy turkcha konstruksiyalar bilan tushuntiruvchi eng to‘g‘ri javobni tanlang:",
+      "textRu": "Выберите наиболее естественный ответ, грамотно передающий цель и следствие:",
+      "options": [
+        "Para biriktirmek için gereksiz harcamaları azalttım, bu yüzden termos kullanıyorum.",
+        "Para biriktirmek çünkü gereksiz harcamaları azalttım, diye termos kullanıyorum.",
+        "Para biriktirmek yüzünden gereksiz harcamaları azalttım, bu yüzden termos kullanamıyorum.",
+        "Para biriktirmek sayesinde gereksiz harcamaları azalttım çünkü termos getirmedim."
+      ],
+      "correctIndex": 0,
+      "explanation": "«Para biriktirmek için» (pul jamg‘arish uchun — maqsad) va «bu yüzden» (shuning uchun — natija) mukammal birikma hosil qilgan.",
+      "explanationRu": "«Para biriktirmek için» (цель) и «bu yüzden» (следствие) образуют грамматически и логически верный ответ.",
+      "explanations": [
+        "To‘g‘ri! Maqsad («-mak için») va natija («bu yüzden») aniq va tabiiy qo‘llangan.",
+        "«-mak çünkü» qolipi mavjud emas va «diye» gap boshida natija bog‘lovchisi sifatida kelmaydi.",
+        "«yüzünden» fe’ldan keyin «-mak yüzünden» shaklida kelmaydi va ikkinchi qism kontekstga zid.",
+        "«-mak sayesinde» xato shakl hamda «termos getirmedim» savolga zid."
+      ]
+    },
+    {
+      "id": "q_tr_a2_12_m2",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni to‘g‘ri tartibda joylashtirib «Tirbandlikda qolmaylik deb uydan erta chiqdik» gapini tuzing:",
+      "textRu": "Расставьте слова в правильном порядке, чтобы получить предложение «Мы вышли из дома пораньше, чтобы не попасть в пробку»:",
+      "orderedTokens": [
+        "Trafiğe",
+        "kalmayalım",
+        "diye",
+        "evden",
+        "erken",
+        "çıktık"
+      ],
+      "acceptedAnswers": [
+        "Trafiğe kalmayalım diye evden erken çıktık",
+        "Trafiğe kalmayalım diye evden erken çıktık."
+      ],
+      "explanation": "Maqsad ergash qismi («Trafiğe kalmayalım diye») gap boshida, asosiy harakat («evden erken çıktık») esa undan keyin keladi.",
+      "explanationRu": "Придаточная часть цели («Trafiğe kalmayalım diye») ставится перед главным действием («evden erken çıktık»).",
+      "wrongFeedback": "Avval maqsad qismini («Trafiğe kalmayalım diye»), so‘ngra asosiy gapni («evden erken çıktık») joylashtiring.",
+      "wrongFeedbackRu": "Сначала соберите оборот с «diye» («Trafiğe kalmayalım diye»), а затем главную часть («evden erken çıktık»)."
+    },
+    {
+      "id": "q_tr_a2_12_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Öğretmenimizin açık anlatımı sayesinde konuyu çabuk kavradım; akşam ise sadece yazma ödeviyle uğraştım» gapining aniq ma’nosi qaysi?",
+      "textRu": "Какой перевод предложения «Öğretmenimizin açık anlatımı sayesinde konuyu çabuk kavradım; akşam ise sadece yazma ödeviyle uğraştım» верный?",
+      "options": [
+        "O‘qituvchimiz tufayli mavzuni tushunmadim; kechqurun esa yozma vazifa bo‘yicha do‘stlarim bilan uchrashdim",
+        "O‘qituvchimizning tushunarli izohi sharofati bilan mavzuni tez o‘zlashtirdim; kechqurun esa faqat yozma vazifa bilan shug‘ullandim",
+        "O‘qituvchimiz dastidan vazifa qiyin bo‘ldi; kechqurun esa xotirjam sog‘ayib oldim",
+        "O‘qituvchimizdan keyin mavzuni unutdim; kechqurun esa vazifani yo‘qotib qo‘ydim"
+      ],
+      "correctIndex": 1,
+      "explanation": "«sayesinde» — ijobiy sabab («sharofati bilan»), «uğraşmak» esa — biror ish bilan shug‘ullanmoq / ovora bo‘lmoq («uchrashmoq» emas!).",
+      "explanationRu": "«sayesinde» выражает положительную причину («благодаря»), а «uğraşmak» означает «заниматься / корпеть над делом» (не «встречаться»).",
+      "explanations": [
+        "«sayesinde» ijobiy natijani bildiradi, «uğraşmak» esa «uchrashmoq» («buluşmak») emas.",
+        "To‘g‘ri! Ikkala kalit so‘z («sayesinde» va «uğraşmak») aniq tarjima qilingan.",
+        "«dastidan» = «yüzünden», «sog‘aymoq» esa «iyileşmek».",
+        "Gapda unutish («unutmak») yoki yo‘qotish («kaybetmek») yo‘q."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a2_12_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: maqsad, sabab va natija bog‘lamalari to‘liq mantiqiy va grammatik to‘g‘ri qo‘llangan gapni tanlang:",
+    "textRu": "Закрепление: выберите предложение, в котором цель, причина и следствие связаны логически и грамматически верно:",
+    "options": [
+      "Sınav tarihi değişti, bu sebeple çalışma programımızı yeniden düzenledik ve hedefimize ulaşmak için her gün pratik yapıyoruz.",
+      "Sınav tarihi değişti çünkü çalışma programımızı yeniden düzenledik ve hedefimize ulaşmak diye pratik yapıyoruz.",
+      "Sınav tarihi değişti, bu yüzden eski programımız sayesinde sınavı kaybettik.",
+      "Sınav tarihi değiştiği için bu nedenle çalışmaya karar vermedik yüzünden."
+    ],
+    "correctIndex": 0,
+    "explanation": "Sabab («Sınav tarihi değişti») → «bu sebeple» → natija («programımızı yeniden düzenledik») hamda maqsad («ulaşmak için») mukammal tartibda.",
+    "explanationRu": "Причина → «bu sebeple» → следствие и цель «ulaşmak için» выстроены безошибочно.",
+    "explanations": [
+      "To‘g‘ri! «bu sebeple» natijani, «ulaşmak için» esa maqsadni aniq ifodalagan.",
+      "«çünkü» bu yerda mantiqni teskari qiladi va «-mak diye» noto‘g‘ri tuzilma.",
+      "«kaybettik» salbiy natija bo‘lgani uchun «sayesinde» o‘rniga «yüzünden» kerak edi.",
+      "«-dığı için» va «bu nedenle» birga takrorlanmaydi, «yüzünden» ham gap oxirida qo‘llanmaydi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "sağlamak",
+      "turkishMeaningUz": "ta’minlamoq / imkoniyat yaratmoq",
+      "turkishMeaningRu": "обеспечивать, создавать условия",
+      "uzbekLookalike": "sog‘aymoq",
+      "uzbekMeaning": "tuzalmoq, shifo topmoq (TR: iyileşmek)",
+      "exampleTr": "Yeni metro hattı şehrin iki yakası arasında hızlı ulaşım sağlıyor."
+    },
+    {
+      "turkish": "uğraşmak",
+      "turkishMeaningUz": "shug‘ullanmoq / biror ish bilan ovora bo‘lmoq",
+      "turkishMeaningRu": "заниматься, возиться, хлопотать",
+      "uzbekLookalike": "uchrashmoq",
+      "uzbekMeaning": "ko‘rishmoq, uchrashuv o‘tkazmoq (TR: buluşmak / karşılaşmak)",
+      "exampleTr": "Bütün akşam bilgisayardaki hatayı düzeltmekle uğraştım."
+    }
+  ],
+  "coversAuditGaps": [
+    "Purpose constructions (-mak/-mek için vs optative/imperative + diye) for same-subject and different-subject goals",
+    "Cause-effect discourse ordering (çünkü vs bu yüzden/bu nedenle/bu sebeple) and evaluative cause postpositions (sayesinde vs yüzünden)"
+  ],
+  "culturalNoteUz": "Turkiyada kimdir muammosini yengib o‘tsa yoki qiyin vaziyatdan chiqsa, suhbatdosh «Geçmiş olsun!» (O‘tib ketsin!) deb hamdardlik bildiradi — bu ibora faqat kasallikda emas, kompyuter buzilishi, imtihon stressi yoki kichik ko‘ngilsizlikda ham keng ishlatiladi.",
+  "culturalNoteRu": "В Турции фразой «Geçmiş olsun!» (Пусть останется в прошлом!) поддерживают не только при болезни, но и после любых мелких неприятностей — поломки компьютера, стресса или неудачного дня.",
+  "reviewStatus": "published"
+}

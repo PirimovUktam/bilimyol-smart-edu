@@ -9,7 +9,7 @@
       "titleRu": "Итоговый контроль A1 · Первые шаги и повседневное общение",
       "summary": "A1 modulidagi 6 ko‘nikma (tinglash, o‘qish, grammatika, lug‘at, gapirish, yozish) bo‘yicha yakuniy tekshiruv.",
       "summaryRu": "Итоговая проверка по 6 навыкам модуля A1 (аудирование, чтение, грамматика, лексика, говорение, письмо).",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 15,
       "sceneVisualId": "scene_tys_exam",
       "listeningAudioId": "audio_tr_a1_99",
       "listeningLines": [
@@ -172,6 +172,69 @@
           "explanationRu": "Корень «iç-» с мягкой «i» принимает «-iyor» и «-um»: «içiyorum».",
           "wrongFeedback": "«iç-» negiziga 4-yo‘nalishli «-iyor» va 1-shaxs «-um» qo‘shing.",
           "wrongFeedbackRu": "Присоедините к корню «iç-» аффикс настоящего времени и личное окончание 1-го лица."
+        },
+        {
+          "id": "q_tr_a1_99_write_prod",
+          "skillDomain": "writing",
+          "cefrLevel": "A1",
+          "questionType": "writing_prompt",
+          "evaluationMode": "self_assessed",
+          "difficulty": "easy",
+          "minWords": 30,
+          "text": "A1 Yakuniy yozish (kamida 30 so‘z): Turkiyalik yangi do‘stingizga o‘zingiz, yashayotgan mahallangiz va odatiy ish kuningiz haqida kamida 30 so‘zlik qisqa tanishuv xati yozing. Kasbingiz yoki o‘qishingiz, «var/yok», o‘rin kelishigi (-da/-ta) va «-iyor» zamonidan foydalaning.",
+          "textRu": "Итоговое письмо A1 (минимум 30 слов): Напишите короткое письмо-знакомство (не менее 30 слов) новому другу из Турции о себе, своём районе и обычном буднем дне. Используйте профессию/учёбу, «var/yok», местный падеж (-da/-ta) и настоящее время «-iyor».",
+          "contextSnippet": "A1 Yazma Görevi (En az 30 sözcük): Türkiye'den yeni bir arkadaşınıza kendinizi, mahallenizi ve sıradan bir gününüzü anlatan kısa bir mesaj yazınız.",
+          "sampleResponse": "Merhaba! Benim adım Dilnoza, yirmi iki yaşındayım ve üniversitede mimarlık okuyorum. Semerkant'ta küçük ama çok sakin bir mahallede oturuyorum. Evimizin yanında güzel bir park ve küçük bir fırın var ama büyük bir alışveriş merkezi yok. Her sabah saat 07.30'da kalkıyorum, kahvaltı yapıyorum ve otobüsle okula gidiyorum. Akşamları evde çay içiyorum, biraz Türkçe çalışıyorum ve dinleniyorum.",
+          "rubricCriteria": [
+            {
+              "id": "crit_tr_a1_99_w1",
+              "labelUz": "Hajm va mazmun: kamida 30 so‘z, o‘zini tanishtirish, mahalla tasviri va kun tartibi qamrab olingan",
+              "labelRu": "Объём и содержание: не менее 30 слов, есть представление о себе, описание района и распорядка дня"
+            },
+            {
+              "id": "crit_tr_a1_99_w2",
+              "labelUz": "A1 grammatikasi: «-iyor» hozirgi zamon, «var/yok» va o‘rin kelishigi (-da/-ta) unli uyg‘unligi bilan to‘g‘ri qo‘llangan",
+              "labelRu": "Грамматика A1: верно использованы настоящее время «-iyor», «var/yok» и местный падеж (-da/-ta)"
+            },
+            {
+              "id": "crit_tr_a1_99_w3",
+              "labelUz": "Tabiiy A1 lug‘at va turkcha harflar (ç, ğ, ı, İ, ö, ş, ü) imlosi to‘g‘ri saqlangan",
+              "labelRu": "Естественная лексика A1 и верная турецкая орфография (ç, ğ, ı, İ, ö, ş, ü)"
+            }
+          ],
+          "explanation": "A1 yakuniy yozma javobda qisqa, tushunarli gaplar bilan 3 qismni bog‘lang: tanishuv (adım, yaşındayım, okuyorum), mahalla (var/yok, mahallede) va kundalik odatlar (kalkıyorum, gidiyorum, çalışıyorum).",
+          "explanationRu": "В итоговом письме A1 соедините три коротких блока: представление о себе, описание района (var/yok) и повседневный распорядок (-iyor)."
+        },
+        {
+          "id": "q_tr_a1_99_speak_prod",
+          "skillDomain": "speaking",
+          "cefrLevel": "A1",
+          "questionType": "speaking_prompt",
+          "evaluationMode": "self_assessed",
+          "difficulty": "easy",
+          "text": "A1 Yakuniy gapirish: Mahalladagi kichik qahvaxonada o‘zingiz va do‘stingiz uchun nonushta hamda ichimlik buyurtma qiling, jami narxini so‘rang va karta bilan to‘lashni xushmuomalalik bilan ayting.",
+          "textRu": "Итоговое говорение A1: В небольшом районном кафе закажите завтрак и напитки для себя и друга, спросите общую сумму и вежливо попросите оплатить картой.",
+          "contextSnippet": "A1 Konuşma Görevi: Mahallenizdeki küçük bir kafede kendiniz ve arkadaşınız için yiyecek ve içecek sipariş ediniz, toplam fiyatı sorunuz ve kartla ödemek istediğinizi kibarca söyleyiniz.",
+          "sampleResponse": "Günaydın! İki kişiyiz; iki peynirli börek, bir sade poğaça, bir fincan Türk kahvesi ve bir bardak sıcak çay alabilir miyiz? Bunlar toplam ne kadar tutuyor? Çok teşekkür ederim, kartla ödeyebilir miyim? Kolay gelsin!",
+          "rubricCriteria": [
+            {
+              "id": "crit_tr_a1_99_s1",
+              "labelUz": "Vazifa to‘liqligi: salomlashuv, 2 kishilik buyurtma, narx so‘rash va karta bilan to‘lash aytilgan",
+              "labelRu": "Полнота задачи: есть приветствие, заказ на двоих, вопрос о цене и просьба оплатить картой"
+            },
+            {
+              "id": "crit_tr_a1_99_s2",
+              "labelUz": "Xushmuomalalik: «alabilir miyiz? / ödeyebilir miyim?», «teşekkür ederim», «kolay gelsin» iboralari o‘rinli qo‘llangan",
+              "labelRu": "Вежливость: уместно использованы «alabilir miyiz? / ödeyebilir miyim?», «teşekkür ederim», «kolay gelsin»"
+            },
+            {
+              "id": "crit_tr_a1_99_s3",
+              "labelUz": "Aniq talaffuz va o‘lchov so‘zlari: «bir fincan», «bir bardak», «ne kadar tutuyor?» tabiiy aytilgan",
+              "labelRu": "Чёткое произношение и счётные слова: «bir fincan», «bir bardak», «ne kadar tutuyor?»"
+            }
+          ],
+          "explanation": "Kafeda tabiiy A1 muloqot uchun salomlashuvdan so‘ng aniq miqdor va idish nomlarini («iki peynirli börek», «bir fincan kahve», «bir bardak çay») ayting, narxni «ne kadar tutuyor?» deb so‘rang va «kolay gelsin» bilan yakunlang.",
+          "explanationRu": "Для естественного диалога A1 в кафе назовите порции и посуду («bir fincan», «bir bardak»), уточните сумму через «ne kadar tutuyor?» и завершите тёплым «kolay gelsin»."
         }
       ],
       "reinforcement": {
@@ -207,7 +270,7 @@
       "titleRu": "Итоговый контроль A2 · Прошедшее и будущее время, падежи, путешествия",
       "summary": "A2 modulidagi -dı o‘tgan zamon, -(y)acak kelasi zamon, kelishiklar (-i/-e/-den), taqqoslash (daha/en) va kundalik xizmatlar bo‘yicha yakuniy test.",
       "summaryRu": "Итоговый тест модуля A2: прошедшее время (-dı), будущее (-(y)acak), падежи, сравнение и бытовые ситуации.",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 16,
       "sceneVisualId": "scene_tys_exam",
       "listeningAudioId": "audio_tr_a2_99",
       "listeningLines": [
@@ -377,6 +440,69 @@
             "«yeni işi başladım» — o‘zbekcha «ishni boshladim» kalkasi (TR: işe başladım).",
             "Kelishiklar butunlay boshqa funksiyada."
           ]
+        },
+        {
+          "id": "q_tr_a2_99_write_prod",
+          "skillDomain": "writing",
+          "cefrLevel": "A2",
+          "questionType": "writing_prompt",
+          "evaluationMode": "self_assessed",
+          "difficulty": "medium",
+          "minWords": 50,
+          "text": "A2 Yakuniy yozish (kamida 50 so‘z): Do‘stingizga o‘tgan dam olish kuni borgan shahar sayohatingiz haqida kamida 50 so‘zlik turkcha xabar yozing. O‘tgan zamon (-dı), ikki joyni qiyoslash («-dan daha» va «en»), transport hamda kelasi oy rejangizni (-(y)acak) qo‘shing.",
+          "textRu": "Итоговое письмо A2 (минимум 50 слов): Напишите другу сообщение на турецком (не менее 50 слов) о поездке в другой город на прошлых выходных. Используйте прошедшее время (-dı), сравнение двух мест («-dan daha» и «en»), транспорт и планы на следующий месяц (-(y)acak).",
+          "contextSnippet": "A2 Yazma Görevi (En az 50 sözcük): Geçen hafta sonu yaptığınız kısa bir şehir gezisini, gördüğünüz yerleri karşılaştırarak ve gelecek ayki planınızı belirterek bir arkadaşınıza yazınız.",
+          "sampleResponse": "Selam Emre! Geçen hafta sonu ailemle birlikte hızlı trenle Eskişehir'e gittim. Cumartesi sabahı tarihî Odunpazarı evlerini gezdik ve müzede çok güzel fotoğraflar çektik. Öğleden sonra Porsuk Çayı kenarında yürüdük; burası İstanbul'un kalabalık caddelerinden daha sakin ve çok daha ucuzdu. Akşam şehrin en meşhur lokantasında sıcak çibörek yedik. Pazar akşamı yorgun ama çok mutlu döndük. Gelecek ay tatilde Bursa'ya gideceğiz ve teleferikle Uludağ'a çıkacağız. Sen de bizimle gelmek ister misin? Görüşmek üzere!",
+          "rubricCriteria": [
+            {
+              "id": "crit_tr_a2_99_w1",
+              "labelUz": "Hajm va zamonlar: kamida 50 so‘z, o‘tgan zamon (-dı) va kelasi zamon (-(y)acak) izchil qo‘llangan",
+              "labelRu": "Объём и времена: не менее 50 слов, последовательно использованы прошедшее (-dı) и будущее (-(y)acak) время"
+            },
+            {
+              "id": "crit_tr_a2_99_w2",
+              "labelUz": "Qiyoslash va kelishiklar: «-dan daha» va «en» darajalari hamda -e/-de/-den/-(y)la kelishiklari to‘g‘ri tuzilgan",
+              "labelRu": "Сравнение и падежи: верно употреблены степени «-dan daha», «en» и падежи -e/-de/-den/-(y)la"
+            },
+            {
+              "id": "crit_tr_a2_99_w3",
+              "labelUz": "Fonetik qoidalar (yumshash: gideceğiz, çıkacağız; qattiqlashuv: gittim, çektik) va TDK imlosi saqlangan",
+              "labelRu": "Соблюдены озвончение (gideceğiz, çıkacağız), оглушение (gittim, çektik) и орфография TDK"
+            }
+          ],
+          "explanation": "A2 yakuniy xabarda o‘tgan sayohat (-dı: gittim, gezdik, yürüdük), qiyoslash (caddelerinden daha sakin, en meşhur) va kelasi reja (-(y)acak: gideceğiz, çıkacağız) bir butun mantiqiy ketma-ketlikda berilgan.",
+          "explanationRu": "В образце A2 органично соединены рассказ о поездке (-dı), сравнение мест (-dan daha / en) и будущие планы (-(y)acak) с верным чередованием согласных."
+        },
+        {
+          "id": "q_tr_a2_99_speak_prod",
+          "skillDomain": "speaking",
+          "cefrLevel": "A2",
+          "questionType": "speaking_prompt",
+          "evaluationMode": "self_assessed",
+          "difficulty": "medium",
+          "text": "A2 Yakuniy gapirish: Tish klinikasi qabulxonasiga qo‘ng‘iroq qilib, ertangi uchrashuvingizni boshqa kunga ko‘chirishni so‘rang: sababini o‘tgan zamonda tushuntiring, «-(y)abilir miyiz?» bilan yangi vaqt taklif qiling va minnatdorchilik bildiring.",
+          "textRu": "Итоговое говорение A2: Позвоните в регистратуру стоматологической клиники, чтобы перенести завтрашний приём на другой день: объясните причину в прошедшем времени, предложите новое время через «-(y)abilir miyiz?» и поблагодарите.",
+          "contextSnippet": "A2 Konuşma Görevi: Bir diş kliniğini arayıp yarınki randevunuzu başka bir güne ertelemek istediğinizi, nedenini ve yeni uygun saati kibarca anlatınız.",
+          "sampleResponse": "Merhaba, iyi günler. Benim adım Timur Alimov. Yarın saat 11.00 için diş kontrolü randevum vardı ama iş yerinde önemli bir toplantım çıktı. Acaba randevumu perşembe günü saat 16.00'ya alabilir miyiz? O saat sizin için uygunsa beni o saate yazabilir misiniz? İlginiz için çok teşekkür ederim, iyi günler.",
+          "rubricCriteria": [
+            {
+              "id": "crit_tr_a2_99_s1",
+              "labelUz": "Maqsad va sabab: ism-sharif, mavjud uchrashuv vaqti va ko‘chirish sababi aniq bayon etilgan",
+              "labelRu": "Цель и причина: чётко названы имя, текущее время приёма и причина переноса"
+            },
+            {
+              "id": "crit_tr_a2_99_s2",
+              "labelUz": "Imkoniyat va xushmuomalalik: «acaba ... alabilir miyiz?», «yazabilir misiniz?» qoliplari to‘g‘ri qo‘llangan",
+              "labelRu": "Вежливая модальность: верно использованы «acaba ... alabilir miyiz?» и «yazabilir misiniz?»"
+            },
+            {
+              "id": "crit_tr_a2_99_s3",
+              "labelUz": "Aniq vaqt ifodasi va telefon odobi: salomlashuv, kun/soat kelishigi («saat 16.00'ya») va minnatdorchilik bor",
+              "labelRu": "Точное обозначение времени и телефонный этикет: приветствие, падеж времени («saat 16.00'ya») и благодарность"
+            }
+          ],
+          "explanation": "Telefon orqali randevu o‘zgartirishda avval mavjud vaqtni ayting («randevum vardı»), sababni qisqa tushuntiring («toplantım çıktı»), so‘ng «Acaba ... alabilir miyiz?» bilan xushmuomala taklif kiriting.",
+          "explanationRu": "При переносе записи по телефону сначала назовите прежнее время («randevum vardı»), кратко объясните причину и вежливо предложите новый слот через «Acaba ... alabilir miyiz?»."
         }
       ],
       "reinforcement": {
@@ -412,7 +538,7 @@
       "titleRu": "Итоговый контроль B1 · Аорист, эвиденциальность (-mış), модальность и работа",
       "summary": "B1 modulidagi geniş zaman (-r), -mış (kuzatilmagan/eshitilgan o‘tgan zamon), -malı/-meli, -(y)abilir va bog‘lovchilar bo‘yicha kompleks tekshiruv.",
       "summaryRu": "Комплексная проверка B1: аорист (-r), косвенное прошедшее (-mış), долженствование (-malı), возможность (-(y)abilir) и союзы.",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 18,
       "sceneVisualId": "scene_tys_exam",
       "listeningAudioId": "audio_tr_b1_99",
       "listeningLines": [
@@ -575,6 +701,74 @@
           "explanationRu": "От «iç-» (мягкая гласная) образуется «iç + meli + y + iz» → «içmeliyiz».",
           "wrongFeedback": "«iç-» ga ingichka unlili zaruriyat qo‘shimchasi + «y» + 1-shaxs ko‘plik (-iz) qo‘shing.",
           "wrongFeedbackRu": "Присоедините к «iç-» аффикс долженствования, соединительную «y» и окончание «мы»."
+        },
+        {
+          "id": "q_tr_b1_99_write_prod",
+          "skillDomain": "writing",
+          "cefrLevel": "B1",
+          "questionType": "writing_prompt",
+          "evaluationMode": "self_assessed",
+          "difficulty": "medium",
+          "minWords": 100,
+          "text": "B1 Yakuniy yozish (kamida 100 so‘z): «Masofaviy ish (evden çalışma) va ofisda ishlashning afzallik hamda qiyinchiliklari» mavzusida kamida 100 so‘zlik izchil turkcha fikr-mulohaza yozing. Matnda shart (-sa), zaruriyat (-malı/-meli), kamida bitta eshitilgan ma’lumot (-mış) va B1 bog‘lovchilarini (ancak, ayrıca, bu yüzden) qo‘llang.",
+          "textRu": "Итоговое письмо B1 (минимум 100 слов): Напишите связный текст-рассуждение (не менее 100 слов) на турецком о плюсах и трудностях удалённой работы и работы в офисе. Используйте условие (-sa), долженствование (-malı/-meli), хотя бы одну форму -mış (с чужих слов) и связки B1 (ancak, ayrıca, bu yüzden).",
+          "contextSnippet": "B1 Yazma Görevi (En az 100 sözcük): Evden çalışma ile ofisten çalışma düzenini karşılaştırınız; her iki modelin avantajlarını, zorluklarını ve verimli çalışmak için kendi önerilerinizi yazınız.",
+          "sampleResponse": "Son yıllarda birçok şirket çalışanlarına haftanın birkaç günü evden çalışma hakkı tanıyor. Bu sistemin en büyük avantajı, trafikte kaybedilen zamanı azaltması ve çalışanlara günlerini daha esnek planlama fırsatı vermesidir. Geçen hafta bir arkadaşımdan duydum; onların şirketinde hibrit sisteme geçildikten sonra çalışanların genel memnuniyeti belirgin biçimde artmış. Ancak evde çalışmanın da bazı zorlukları bulunuyor. Örneğin iş ve dinlenme saatleri birbirine karışabiliyor; ayrıca yüz yüze iletişim azaldığı için işe yeni başlayanlar ekibe daha geç alışabiliyor. Bu yüzden eğer evden çalışıyorsak kendimize mutlaka ayrı bir çalışma masası hazırlamalı ve belirli molalar vermeliyiz. Öte yandan, haftada en az iki gün ofise gitmek takım ruhunu canlı tutar ve sorunların hızlıca çözülmesini sağlar. Kısacası, iki yöntemi dengeli biçimde birleştirmek hem verimlilik hem de sağlıklı bir yaşam düzeni için en doğru yaklaşımdır.",
+          "rubricCriteria": [
+            {
+              "id": "crit_tr_b1_99_w1",
+              "labelUz": "Hajm va tuzilma: kamida 100 so‘z, afzalliklar, qiyinchiliklar va shaxsiy tavsiya izchil berilgan",
+              "labelRu": "Объём и структура: не менее 100 слов, последовательно раскрыты плюсы, трудности и личные рекомендации"
+            },
+            {
+              "id": "crit_tr_b1_99_w2",
+              "labelUz": "B1 grammatikasi: -sa shart mayli, -malı/-meli zaruriyat va -mış eshitilgan xabar to‘g‘ri qo‘llangan",
+              "labelRu": "Грамматика B1: верно использованы условие (-sa), долженствование (-malı/-meli) и эвиденциальность (-mış)"
+            },
+            {
+              "id": "crit_tr_b1_99_w3",
+              "labelUz": "Bog‘lovchilar: «ancak», «ayrıca», «bu yüzden», «öte yandan», «kısacası» fikrlarni ravon bog‘lagan",
+              "labelRu": "Логические связки: «ancak», «ayrıca», «bu yüzden», «öte yandan», «kısacası» обеспечивают плавность"
+            },
+            {
+              "id": "crit_tr_b1_99_w4",
+              "labelUz": "Leksika va imlo: «birçok», «birkaç», «yüz yüze» kabi TDK me’yorlari hamda kasbiy atamalar to‘g‘ri yozilgan",
+              "labelRu": "Лексика и орфография: соблюдены нормы TDK («birçok», «birkaç», «yüz yüze») и деловая лексика"
+            }
+          ],
+          "explanation": "B1 yakuniy matnida ikkala tomon muvozanatli qiyoslanadi, eshitilgan tajriba «-mış» («artmış») bilan kiritiladi va yechim qismi «eğer ... -sak ... -malıyız» tuzilmasi orqali amaliy maslahat bilan yakunlanadi.",
+          "explanationRu": "В образце B1 сбалансированно сопоставлены оба формата работы, чужой опыт передан через «-mış» («artmış»), а практический совет оформлен связкой «eğer ... -sak ... -malıyız»."
+        },
+        {
+          "id": "q_tr_b1_99_speak_prod",
+          "skillDomain": "speaking",
+          "cefrLevel": "B1",
+          "questionType": "speaking_prompt",
+          "evaluationMode": "self_assessed",
+          "difficulty": "medium",
+          "text": "B1 Yakuniy gapirish: Yaqinda tomosha qilgan filmingiz, o‘qigan kitobingiz yoki qatnashgan madaniy tadbiringiz haqida do‘stingizga 1 daqiqalik izchil hikoya qilib bering: nimasi yoqdi, qaysi jihati hayratda qoldirdi va nega tavsiya qilasiz?",
+          "textRu": "Итоговое говорение B1: Расскажите другу (примерно 1 минута) о недавно просмотренном фильме, прочитанной книге или культурном событии: что вам понравилось, что удивило и почему вы советуете это посетить.",
+          "contextSnippet": "B1 Konuşma Görevi: Yakın zamanda izlediğiniz bir film, okuduğunuz bir kitap veya katıldığınız bir kültür etkinliğini arkadaşınıza anlatınız; beğendiğiniz yönleri ve neden önerdiğinizi paylaşınız.",
+          "sampleResponse": "Geçen pazar şehir tiyatrosunda çok etkileyici bir oyun izledim. Oyun, küçük bir Anadolu kasabasında yaşayan bir müzik öğretmeninin hikâyesini anlatıyordu. Başta biraz uzun olur diye düşünmüştüm ama sahne tasarımı ve canlı müzikler gerçekten harikaymış; iki saat nasıl geçti hiç anlamadım. Özellikle oyuncuların doğal konuşması ve mizahi sahneleri çok hoşuma gitti. Eğer gelecek hafta sonu boş vaktin olursa mutlaka bilet almalısın; bence sen de izlerken hem çok gülecek hem de çok duygulanacaksın.",
+          "rubricCriteria": [
+            {
+              "id": "crit_tr_b1_99_s1",
+              "labelUz": "Hikoya tuzilmasi: qachon/qayerda bo‘lgani, mazmuni, taassurot va aniq tavsiya bog‘langan gaplarda aytilgan",
+              "labelRu": "Структура рассказа: указаны место/время, сюжет, впечатления и чёткая рекомендация"
+            },
+            {
+              "id": "crit_tr_b1_99_s2",
+              "labelUz": "B1 zamon va modallik: «anlatıyordu», «harikaymış», «olursa», «almalısın» tabiiy o‘rinlarda qo‘llangan",
+              "labelRu": "Времена и модальность B1: уместно употреблены «anlatıyordu», «harikaymış», «olursa», «almalısın»"
+            },
+            {
+              "id": "crit_tr_b1_99_s3",
+              "labelUz": "«Soxta do‘st» xatolaridan xoli jonli lug‘at («acayip» o‘rniga «harika») va ravon ohang saqlangan",
+              "labelRu": "Живая лексика без ложных друзей («harika» вместо «acayip») и естественная интонация"
+            }
+          ],
+          "explanation": "Madaniy taassurotni B1 darajasida so‘zlashda kutilmagan ijobiy tuyg‘u uchun «harikaymış» (-miş), tavsiya uchun esa «eğer ... olursa mutlaka ... -malısın» qolipini qo‘llash nutqni juda tabiiy qiladi.",
+          "explanationRu": "В рассказе уровня B1 живые эмоции передаются формой «harikaymış» (-miş), а дружеская рекомендация — связкой «eğer ... olursa mutlaka ... -malısın»."
         }
       ],
       "reinforcement": {
@@ -610,7 +804,7 @@
       "titleRu": "Итоговый контроль B2 · Причастия (-an/-dık), залоги и академический текст",
       "summary": "B2 modulidagi -an/-dık/-(y)acak sifatdoshlari, majhul va orttirma nisbatlar (çatı), murakkab zamonlar (-ıyordu) hamda rasmiy shikoyat/bahs tili nazorati.",
       "summaryRu": "Проверка модуля B2: причастия (-an/-dık/-(y)acak), залоги (пассив и каузатив), сложные времена и официальный дискурс.",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 20,
       "sceneVisualId": "scene_tys_exam",
       "listeningAudioId": "audio_tr_b2_99",
       "listeningLines": [
@@ -780,6 +974,79 @@
             "«tarafından» dan keyin aniq nisbat («onayladı») emas, majhul («onaylandı») kelishi shart.",
             "«imzalamış» va orttirma «onaylattı» bu kontekstga mos emas."
           ]
+        },
+        {
+          "id": "q_tr_b2_99_write_prod",
+          "skillDomain": "writing",
+          "cefrLevel": "B2",
+          "questionType": "writing_prompt",
+          "evaluationMode": "self_assessed",
+          "difficulty": "hard",
+          "minWords": 150,
+          "text": "B2 Yakuniy yozish (kamida 150 so‘z): «Shahar jamoat kutubxonalarini zamonaviy ta’lim, guruh muhokamasi va kechki mutolaa markazlariga aylantirish zarurmi?» mavzusida kamida 150 so‘zlik tuzilmali B2 tahliliy matn yozing. Matnda -an/-dık sifatdoshlari, majhul yoki orttirma nisbat hamda rasmiy bog‘lovchilarni (bunun yanı sıra, öte yandan, dolayısıyla) qo‘llang.",
+          "textRu": "Итоговое письмо B2 (минимум 150 слов): Напишите структурированный аналитический текст уровня B2 (не менее 150 слов) на турецком: «Нужно ли преобразовывать городские публичные библиотеки в современные центры обучения, групповой работы и вечернего чтения?». Используйте причастия -an/-dık, пассивный или каузативный залог и связки (bunun yanı sıra, öte yandan, dolayısıyla).",
+          "contextSnippet": "B2 Yazma Görevi (En az 150 sözcük): Halk kütüphanelerinin yalnızca kitap ödünç alınan sessiz mekânlar olarak mı kalması, yoksa grup çalışmaları ve dijital kaynaklarla modern öğrenme merkezlerine mi dönüştürülmesi gerektiğini gerekçeleriyle tartışınız.",
+          "sampleResponse": "Dijital bilgi kaynaklarının hızla yaygınlaştığı günümüzde halk kütüphanelerinin kent yaşamındaki işlevi yeniden tartışılmaktadır. Geleneksel anlayışta yalnızca sessizce kitap okunan bu kurumların çağdaş öğrenme gereksinimlerine yanıt verebilen çok yönlü merkezlere dönüştürülmesi büyük önem taşımaktadır.\n\nÖncelikle, üniversite öğrencileri ve serbest çalışan gençler için güvenli, erişilebilir ve ücretsiz çalışma alanları bulmak giderek zorlaşmaktadır. Kütüphanelerde ses yalıtımlı grup çalışma odalarının oluşturulması, hızlı internet altyapısının sağlanması ve akşam saatlerine kadar hizmet verilmesi eğitimde fırsat eşitliğini güçlendirecektir. Bunun yanı sıra, mahalle sakinlerini bir araya getiren yazar söyleşileri, dil atölyeleri ve temel dijital okuryazarlık seminerleri düzenlendiğinde kütüphaneler yaşayan kültür odaklarına dönüşmektedir.\n\nÖte yandan, bu yeniliklerin kütüphanelerin en temel özelliği olan dingin okuma ortamını bozabileceği yönünde haklı çekinceler dile getirilmektedir. Buna karşılık, mimari planlama doğru yapıldığı takdirde iki yaklaşım birbiriyle çelişmek zorunda değildir. Örneğin üst katların mutlak sessizlik gerektiren araştırma salonlarına ayrılması, zemin katın ise topluluk etkinliklerine ve iş birliğine açık tutulması her kesimin beklentisini dengeler.\n\nDolayısıyla belediyelerin mevcut binaları kapatmak yerine kullanıcı görüşlerini dikkate alarak kademeli biçimde yeniletmesi gerekmektedir. Sonuç olarak hem dinginliği koruyan hem de modern öğrenme araçlarını sunan kütüphaneler kent kültürünü canlı tutacak ve kuşaklar arası bilgi paylaşımını kalıcı biçimde destekleyecektir.",
+          "rubricCriteria": [
+            {
+              "id": "crit_tr_b2_99_w1",
+              "labelUz": "Hajm va tuzilma: kamida 150 so‘z, tezis, dalillar, qarshi fikrga muvozanatli javob va xulosa aniq ajratilgan",
+              "labelRu": "Объём и структура: не менее 150 слов, чёткие тезис, аргументы, ответ на возражение и заключение"
+            },
+            {
+              "id": "crit_tr_b2_99_w2",
+              "labelUz": "B2 sifatdoshlar va nisbatlar: -an/-dık sifatdoshlari hamda majhul/orttirma nisbat (tartışılmaktadır, yeniletmesi) aniq qo‘llangan",
+              "labelRu": "Причастия и залоги B2: точно использованы -an/-dık и пассив/каузатив (tartışılmaktadır, yeniletmesi)"
+            },
+            {
+              "id": "crit_tr_b2_99_w3",
+              "labelUz": "Diskurs bog‘lovchilari: «Öncelikle», «Bunun yanı sıra», «Öte yandan», «Buna karşılık», «Dolayısıyla» izchil ishlatilgan",
+              "labelRu": "Дискурсивные связки: последовательно применены «Öncelikle», «Bunun yanı sıra», «Öte yandan», «Dolayısıyla»"
+            },
+            {
+              "id": "crit_tr_b2_99_w4",
+              "labelUz": "Rasmiy B2 leksika va TDK imlosi («yanı sıra», «iş birliği», «bir araya») xatosiz saqlangan",
+              "labelRu": "Официальная лексика B2 и орфография TDK («yanı sıra», «iş birliği», «bir araya») без ошибок"
+            }
+          ],
+          "explanation": "B2 darajasidagi tahliliy matn bir fikrni shunchaki yoqlamaydi: u qarshi dalilni («dingin okuma ortamını bozabileceği») tan oladi, amaliy muvozanat taklif qiladi va sifatdoshlar hamda majhul/orttirma nisbatlarni aniq boshqaradi.",
+          "explanationRu": "Аналитический текст уровня B2 учитывает контраргумент, предлагает практический компромисс и уверенно сочетает причастия с пассивным и каузативным залогами."
+        },
+        {
+          "id": "q_tr_b2_99_speak_prod",
+          "skillDomain": "speaking",
+          "cefrLevel": "B2",
+          "questionType": "speaking_prompt",
+          "evaluationMode": "self_assessed",
+          "difficulty": "hard",
+          "text": "B2 Yakuniy gapirish: Loyiha baholash yig‘ilishida bo‘limlararo aloqa uzilishlari va muddat kechikishlari muammosiga aniq yechim taklif qiling. Asosiy sababni ayting, kamida ikki amaliy chorani majhul/orttirma nisbat bilan bayon eting va kutilayotgan natijani xulosalang.",
+          "textRu": "Итоговое говорение B2: На проектном совещании предложите конкретное решение проблемы срывов сроков и слабой координации между отделами: назовите причину, сформулируйте минимум две практические меры с пассивом/каузативом и подведите итог.",
+          "contextSnippet": "B2 Konuşma Görevi: Bir proje değerlendirme toplantısında bölümler arası iletişim kopukluğu ve teslim gecikmelerini azaltmak için uygulanabilir iki çözüm önerisi sununuz.",
+          "sampleResponse": "Arkadaşlar, son iki projede yaşadığımız teslim gecikmelerinin temel nedeni ekip yetersizliği değil, bölümler arasında güncellenen görevlerin aynı kanaldan izlenmemesidir. Bu sorunu çözmek için iki somut adım atmamız gerektiğini düşünüyorum. İlk olarak her pazartesi sabahı on beş dakikalık kısa eş güdüm toplantıları yapılmalı ve haftalık öncelikler tek bir ortak tabloya kaydedilmelidir. İkinci olarak büyük teslimatlardan bir hafta önce bağımsız bir kalite kontrolü yaptırılmalı ve olası riskler erkenden ekiplere bildirilmelidir. Bu iki adım düzenli biçimde uygulandığında hem son dakika stresinin azalacağına hem de müşteri memnuniyetinin belirgin ölçüde artacağına inanıyorum.",
+          "rubricCriteria": [
+            {
+              "id": "crit_tr_b2_99_s1",
+              "labelUz": "Konstruktiv tuzilma: sabab tashxisi, ikki bosqichli yechim («İlk olarak», «İkinci olarak») va kutilayotgan foyda mavjud",
+              "labelRu": "Конструктивная структура: диагностика причины, два конкретных шага и прогнозируемый результат"
+            },
+            {
+              "id": "crit_tr_b2_99_s2",
+              "labelUz": "B2 grammatika: sifatdoshlar («yaşadığımız», «güncellenen») hamda majhul/orttirma nisbat («yapılmalı», «yaptırılmalı») aniq",
+              "labelRu": "Грамматика B2: точные причастия («yaşadığımız», «güncellenen») и залоги («yapılmalı», «yaptırılmalı»)"
+            },
+            {
+              "id": "crit_tr_b2_99_s3",
+              "labelUz": "Professional ohang: ayblovsiz, dalilli korporativ nutq («eş güdüm», «teslim gecikmesi», «kalite kontrolü»)",
+              "labelRu": "Деловой тон: без обвинений, с профессиональной лексикой («eş güdüm», «kalite kontrolü»)"
+            },
+            {
+              "id": "crit_tr_b2_99_s4",
+              "labelUz": "Ravonlik: «hem ... hem de» va «-dığında» bog‘lovchilari bilan uzluksiz, ishonchli talaffuz",
+              "labelRu": "Беглость: связная и уверенная речь с конструкциями «hem ... hem de» и «-dığında»"
+            }
+          ],
+          "explanation": "Ish yig‘ilishidagi B2 taklif nutqida odamlarni emas, jarayonni tahlil qiling; majhul («yapılmalı, kaydedilmelidir») va orttirma («yaptırılmalı») shakllar professional mas’uliyat va tizimli fikrlashni ko‘rsatadi.",
+          "explanationRu": "В деловом выступлении B2 фокус смещается с обвинений на процесс; пассивные и каузативные формы («yapılmalı», «yaptırılmalı») придают речи системность и профессионализм."
         }
       ],
       "reinforcement": {
@@ -815,7 +1082,7 @@
       "titleRu": "Итоговый контроль C1 · Академическая номинализация, деепричастия и эссе",
       "summary": "C1 darajasidagi -maksızın, -dıkça, -masına rağmen, akademik nominalizatsiya (-ması/-dığı), iboralar va rasmiy nutq nazorati.",
       "summaryRu": "Проверка уровня C1: деепричастия (-maksızın, -dıkça), уступительные конструкции, академическая номинализация и идиомы.",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 22,
       "sceneVisualId": "scene_tys_exam",
       "listeningAudioId": "audio_tr_c1_99",
       "listeningLines": [
@@ -978,6 +1245,79 @@
           "explanationRu": "Глухая «t» и твёрдая «a» в «art-» дают «arttıkça» (по мере роста).",
           "wrongFeedback": "«art-» jarangsiz «t» bilan tugaydi — FıSTıKÇı ŞaHaP qoidasiga ko‘ra d→t o‘zgarishini unutmang.",
           "wrongFeedbackRu": "Учтите оглушение после глухой «t» в основе «art-»."
+        },
+        {
+          "id": "q_tr_c1_99_write_prod",
+          "skillDomain": "writing",
+          "cefrLevel": "C1",
+          "questionType": "writing_prompt",
+          "evaluationMode": "self_assessed",
+          "difficulty": "hard",
+          "minWords": 200,
+          "text": "C1 Yakuniy yozish (kamida 200 so‘z): «Oliy ta’limda talabalarni birinchi kursdanoq tor ixtisoslikka yo‘naltirish ma’qulmi yoki dastlabki yillarda fanlararo (disiplinler arası) keng asos berish samaraliroqmi?» mavzusida kamida 200 so‘zlik 4 xatboshili akademik esse yozing. -maksızın, -dıkça, -masına rağmen va akademik nominalizatsiyalarni izchil qo‘llang.",
+          "textRu": "Итоговое письмо C1 (минимум 200 слов): Напишите академическое эссе уровня C1 (не менее 200 слов, 4 абзаца) на тему: «Эффективнее ли ранняя узкая специализация с первого курса или широкая междисциплинарная база в начале обучения в вузе?». Последовательно используйте -maksızın, -dıkça, -masına rağmen и академическую номинализацию.",
+          "contextSnippet": "C1 Yazma Görevi (En az 200 sözcük): Yükseköğretimde erken dönemde dar bir alana odaklanmak mı, yoksa ilk yıllarda disiplinler arası geniş bir temel edinmek mi mezunları geleceğin karmaşık sorunlarına daha iyi hazırlar? Akademik bir deneme yazınız.",
+          "sampleResponse": "Hızla dönüşen iş gücü piyasası ve bilimsel araştırmaların artan karmaşıklığı, yükseköğretim müfredatlarının nasıl kurgulanması gerektiği sorusunu yeniden gündeme taşımıştır. Pek çok sektörün yüksek teknik derinliğe sahip uzmanlar talep etmesine rağmen, üniversite eğitiminin ilk yıllarında disiplinler arası güçlü bir temel sunulması uzun vadede erken ve dar uzmanlaşmaya kıyasla çok daha sürdürülebilir bir akademik donanım kazandırmaktadır.\n\nİlk olarak çağdaş küresel sorunlar tek bir bilim dalının kavramsal sınırları içinde çözülemeyecek kadar çok katmanlıdır. İklim krizi, veri güvenliği veya kentsel sağlık politikaları gibi alanlar; mühendislik bilgisinin yanı sıra hukuk, iktisat ve etik muhakeme becerilerini de zorunlu kılmaktadır. Bu bağlamda öğrenci, komşu disiplinlerin yöntemlerini tanımaksızın yalnızca dar bir teknik alana hapsolduğunda alanlar arası iş birliği gerektiren gerçek yaşam problemlerini bütüncül biçimde okuyamamaktadır. Nitekim farklı fakültelerden ortak seçmeli dersler alan mezunların kariyerlerinin ilerleyen aşamalarında yeni meslek dallarına uyum sağlama hızının belirgin ölçüde yüksek olduğu gözlemlenmektedir.\n\nÖte yandan, erken uzmanlaşmayı savunan çevreler, sınırlı lisans süresinin geniş kuramsal derslerle bölünmesinin mezunların doğrudan mesleki yeterliliğini zayıflatacağını öne sürmektedir. Her ne kadar tıp veya ileri mühendislik gibi alanlarda yoğun uygulamalı eğitimin vazgeçilmez olduğu yadsınamasa da bu durum ilk iki yıldaki yöntem çeşitliliğini dışlamayı gerektirmez. Aksine, eleştirel okuma, istatistiksel düşünme ve bilim felsefesi gibi çekirdek dersler güçlendikçe öğrencinin ileri sınıflardaki teknik uzmanlaşması da derinleşmektedir.\n\nSonuç itibarıyla, yükseköğretimin temel amacı yalnızca bugünün araçlarını kullanan teknikerler değil, yarının öngörülemeyen sorunlarını çözebilecek düşünsel esnekliğe sahip uzmanlar yetiştirmektir. Geniş bir disiplinler arası temeli kademeli uzmanlaşmayla bütünleştiren dengeli müfredatlar, hem bilimsel üretkenlik hem de toplumsal gelişim açısından en isabetli yaklaşımdır.",
+          "rubricCriteria": [
+            {
+              "id": "crit_tr_c1_99_w1",
+              "labelUz": "Hajm va akademik arxitektura: kamida 200 so‘z, 4 xatboshi (Giriş + Tez, Gelişme, Karşı Görüş + Çürütme, Sonuç)",
+              "labelRu": "Объём и композиция: не менее 200 слов, 4 чётких абзаца (тезис, аргументация, контраргумент с опровержением, вывод)"
+            },
+            {
+              "id": "crit_tr_c1_99_w2",
+              "labelUz": "C1 ravishdosh va nominalizatsiyalar: «talep etmesine rağmen», «tanımaksızın», «güçlendikçe» va -ması/-dığı aniq qo‘llangan",
+              "labelRu": "Синтаксис C1: точно применены «-masına rağmen», «-maksızın», «-dıkça» и академические номинализации"
+            },
+            {
+              "id": "crit_tr_c1_99_w3",
+              "labelUz": "Yuksak izchillik: «Bu bağlamda», «Nitekim», «Öte yandan», «Her ne kadar ... yadsınamasa da», «Sonuç itibarıyla»",
+              "labelRu": "Академическая связность: «Bu bağlamda», «Nitekim», «Öte yandan», «Her ne kadar ... da», «Sonuç itibarıyla»"
+            },
+            {
+              "id": "crit_tr_c1_99_w4",
+              "labelUz": "Ilmiy registr va TDK aniqligi: «disiplinler arası», «iş gücü», «iş birliği», «pek çok» xatosiz yozilgan",
+              "labelRu": "Научный регистр и точность TDK: «disiplinler arası», «iş gücü», «iş birliği», «pek çok» без ошибок"
+            }
+          ],
+          "explanation": "C1 yakuniy essesi uchta asosiy C1 sintaktik ko‘rsatkichini tabiiy birlashtiradi: to‘siqsizlik (-masına rağmen), inkor ravishdoshi (-maksızın) va izchil o‘sish (-dıkça). 3-xatboshidagi «Her ne kadar ... yadsınamasa da» raddiyasi akademik yetuklikni tasdiqlaydi.",
+          "explanationRu": "Итоговое эссе C1 органично объединяет уступительную конструкцию (-masına rağmen), деепричастия -maksızın и -dıkça, а также зрелое опровержение контраргумента через «Her ne kadar ... yadsınamasa da»."
+        },
+        {
+          "id": "q_tr_c1_99_speak_prod",
+          "skillDomain": "speaking",
+          "cefrLevel": "C1",
+          "questionType": "speaking_prompt",
+          "evaluationMode": "self_assessed",
+          "difficulty": "hard",
+          "text": "C1 Yakuniy gapirish: Ilmiy-ommabop forumda «Qisqa formatli algoritmik media kontentning chuqur mutolaa va diqqat madaniyatiga ta’siri» mavzusida 2 daqiqalik mantiqiy og‘zaki sharh bering: tezis, sababiy tahlil, muvozanatli qarshi nuqtai nazar va amaliy taklif bilan yakunlang.",
+          "textRu": "Итоговое говорение C1: Выступите на научно-популярном форуме с 2-минутным аналитическим комментарием о влиянии короткого алгоритмического медиаконтента на глубокое чтение и культуру внимания: тезис, причинный анализ, сбалансированная оговорка и практическое предложение.",
+          "contextSnippet": "C1 Konuşma Görevi: Bir kültür ve eğitim panelinde kısa formatlı algoritmik içeriklerin derin okuma alışkanlığına etkisini değerlendiriniz; hem riskleri hem olumlu olanakları ele alarak somut bir öneri sununuz.",
+          "sampleResponse": "Değerli katılımcılar, kısa formatlı ve algoritma güdümlü dijital içeriklerin yaygınlaşması, çağdaş toplumun bilgiyle kurduğu ilişkiyi köklü biçimde dönüştürmektedir. Bu tür formatların bilgiye erişimi demokratikleştirmesine ve karmaşık konuları geniş kitlelere ilk adımda sevdirmesine rağmen, bu akışın uzun soluklu metinlere odaklanma sabrını zayıflattığı açıkça görülmektedir. Sürekli hızlı uyaranlara maruz kaldıkça zihin, derinlemesine çözümleme yerine anlık özetlere yönelmekte; bunun sonucunda eleştirel sorgulama refleksi geri planda kalmaktadır. Elbette çözümü bu platformları bütünüyle dışlamakta aramak gerçekçi değildir. Bunun yerine eğitim kurumlarının ve yayıncıların kısa içerikleri bir hedef olarak değil, okuyucuyu nitelikli kitaplara ve uzun araştırmalara yönlendiren bir eşik olarak tasarlaması gerekir. Özetle, dijital hız ile düşünsel derinlik arasında bilinçli bir denge kurabildiğimiz ölçüde sağlıklı bir okuma kültürünü koruyabiliriz.",
+          "rubricCriteria": [
+            {
+              "id": "crit_tr_c1_99_s1",
+              "labelUz": "Analitik nutq qamrovi: ijobiy jihat, kognitiv xavf, realistik ogohlantirish va aniq taklif izchil berilgan",
+              "labelRu": "Аналитический охват: раскрыты позитивный эффект, когнитивный риск, реалистичная оговорка и конкретное предложение"
+            },
+            {
+              "id": "crit_tr_c1_99_s2",
+              "labelUz": "C1 og‘zaki sintaksis: «-masına rağmen», «-dıkça», «-diğimiz ölçüde» kabi murakkab qoliplar ravon ishlatilgan",
+              "labelRu": "Синтаксис устной речи C1: бегло использованы «-masına rağmen», «-dıkça», «-diğimiz ölçüde»"
+            },
+            {
+              "id": "crit_tr_c1_99_s3",
+              "labelUz": "Akademik-ommabop leksika: «algoritma güdümlü», «uzun soluklu», «derinlemesine çözümleme», «eleştirel sorgulama»",
+              "labelRu": "Точная лексика C1: «algoritma güdümlü», «uzun soluklu», «derinlemesine çözümleme», «eleştirel sorgulama»"
+            },
+            {
+              "id": "crit_tr_c1_99_s4",
+              "labelUz": "Auditoriyaga murojaat va xulosa: «Değerli katılımcılar» kirishi va «Özetle» bilan ishonchli yakun",
+              "labelRu": "Контакт с аудиторией: уверенное вступление «Değerli katılımcılar» и чёткое резюме «Özetle»"
+            }
+          ],
+          "explanation": "C1 forum nutqi bir yoqlama tanqiddan qochadi: avval yangi formatning ijobiy tomonini «-masına rağmen» bilan e’tirof etadi, kognitiv ta’sirni «-dıkça» bilan tahlil qiladi va oxirida amaliy muvozanat modelini taklif etadi.",
+          "explanationRu": "Выступление уровня C1 избегает односторонней критики: оно признаёт плюсы нового формата через «-masına rağmen», раскрывает механизм через «-dıkça» и предлагает взвешенное решение."
         }
       ],
       "reinforcement": {
@@ -1013,7 +1353,7 @@
       "titleRu": "Итоговый контроль C2 · Прагматика, риторика, переговоры и синтез",
       "summary": "C2 modulidagi pragmatik yuklamalar, devrik cümle, shartnoma tili va madaniyatlararo mediasiya bo‘yicha yakuniy baholash.",
       "summaryRu": "Итоговая оценка модуля C2: прагматические частицы, инверсия, язык контрактов и межкультурная медиация.",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 25,
       "sceneVisualId": "scene_tys_exam",
       "listeningAudioId": "audio_tr_c2_99",
       "listeningLines": [
@@ -1183,6 +1523,79 @@
             "Yuqori organga «rica ederim» yozish rasmiy yozishma qoidasiga zid.",
             "«dava» (sud da’vosi) ma’noni butkul o‘zgartirib yuborgan."
           ]
+        },
+        {
+          "id": "q_tr_c2_99_write_prod",
+          "skillDomain": "writing",
+          "cefrLevel": "C2",
+          "questionType": "writing_prompt",
+          "evaluationMode": "self_assessed",
+          "difficulty": "hard",
+          "minWords": 250,
+          "text": "C2 Yakuniy yozish (kamida 250 so‘z): «Avtomatlashtirilgan tarjima texnologiyalari davrida tilning badiiy nozikligi, iboralar xotirasi va madaniy tarjimonlikning o‘rni» mavzusida kamida 250 so‘zlik C2 darajasidagi tanqidiy-falsafiy esse yozing. Pragmatik bog‘lovchilar (bilakis, nitekim, kaldı ki, oysa), kamida bitta uslubiy urg‘uli sintaktik burilish va yuksak leksik aniqlikni namoyon eting.",
+          "textRu": "Итоговое письмо C2 (минимум 250 слов): Напишите критико-философское эссе уровня C2 (не менее 250 слов) на турецком: «Художественные оттенки языка, память идиом и роль культурного перевода в эпоху автоматизированного машинного перевода». Используйте прагматические маркеры (bilakis, nitekim, kaldı ki, oysa), выразительный синтаксис и высокую лексическую точность.",
+          "contextSnippet": "C2 Yazma Görevi (En az 250 sözcük): Otomatik çeviri sistemlerinin giderek kusursuzlaştığı bir çağda, bir dilin deyim dünyasını, ince ironisini ve kültürel belleğini aktarmada insan çevirmenliğinin ve edebî duyarlılığın neden hâlâ vazgeçilmez olduğunu derinlikli bir denemeyle çözümleyiniz.",
+          "sampleResponse": "Günümüzde yapay zekâ temelli çeviri sistemleri teknik belgeleri, ticari yazışmaları ve gündelik haber metinlerini şaşırtıcı bir hızla farklı dillere aktarabilmektedir. Bu olağanüstü teknolojik ilerleme, ilk bakışta diller arasındaki sınırların tümüyle silindiği ve insan çevirmenliğinin tarihsel ömrünü tamamladığı izlenimini doğurmaktadır. Oysa dil, yalnızca sözlük karşılıklarının yan yana dizildiği mekanik bir işaretler dizgesi değildir; bir toplumun yüzyıllar boyunca biriktirdiği mizahı, kederi, nezaket inceliklerini ve tarihsel göndermelerini barındıran canlı bir bellek alanıdır.\n\nYalnızca açıkça dile getirilen hükümlerde değil, bir tümcenin söylenmeden bırakılan boşluğunda gizlidir gerçek anlam. Makine çevirisi istatistiksel olasılıklara dayanarak yüzeydeki sözcükleri ustalıkla eşleştirebilir. Ne var ki bir deyimin ardındaki ince ironiyi, bir hitaptaki toplumsal mesafeyi ya da bağlama göre bambaşka bir duygu yüklenen tek bir edatın tınısını sezmekte sıkça yetersiz kalır. Nitekim Türkçede «gönül almak», «ince eleyip sık dokumak» veya sezdirim yükü bağlamdan bağlama değişen «meğer» ile «hani» gibi unsurlar, düz bir bilgi aktarımıyla karşılandığında bütün ruhsal derinliğini yitirir. Kaldı ki çeviri eylemi iki dil arasında pasif bir köprü kurmakla sınırlı değildir; bilakis, bir kültürün dünya algısını başka bir kültürün duyarlılığında incitmeden yeniden yaratma sanatıdır.\n\nBu noktada teknolojinin rolünü büsbütün reddetmek de isabetli bir tutum olmayacaktır. Otomatik araçların standartlaştırılmış ve tekrarlayıcı metinlerde sağladığı zaman kazanımı, uzman çevirmenlerin ve dil bilimcilerin edebî, hukuki ve diplomatik metinlerdeki çok katmanlı yorum çalışmalarına yoğunlaşmasına olanak tanımaktadır. Bir başka deyişle, yapay zekâ nitelikli kültürel aracılığı ortadan kaldırmamakta; aksine, yüzeysel çeviri ile yaratıcı yorum arasındaki farkı her zamankinden daha görünür kılmaktadır.\n\nSonuç olarak küresel etkileşimin hız kazandığı çağımızda dilsel çeşitliliğin ve kültürel özgünlüğün korunması, sözcüklerin yalnızca sözlük değerini değil tarihsel vicdanını da işitebilen insan duyarlılığına bağlıdır. Otomatik sistemler iletişimin kapısını aralayabilir. Ancak iki toplumun gerçekten birbirini anlamasını sağlayan kalıcı yakınlık, yalnızca incelikli bir kültürel çeviri bilinciyle inşa edilebilir.",
+          "rubricCriteria": [
+            {
+              "id": "crit_tr_c2_99_w1",
+              "labelUz": "Hajm va konseptual chuqurlik: kamida 250 so‘z, ko‘p qatlamli tezis, madaniy misollar, muvozanatli sintez va falsafiy yakun",
+              "labelRu": "Объём и концептуальная глубина: не менее 250 слов, многослойный тезис, культурные примеры и взвешенный синтез"
+            },
+            {
+              "id": "crit_tr_c2_99_w2",
+              "labelUz": "Pragmatik bog‘lovchilar va ritorika: «Oysa», «Ne var ki», «Nitekim», «Kaldı ki», «bilakis», «Bir başka deyişle» va devrik urg‘u",
+              "labelRu": "Прагматика и риторика: «Oysa», «Ne var ki», «Nitekim», «Kaldı ki», «bilakis», «Bir başka deyişle» и инверсия"
+            },
+            {
+              "id": "crit_tr_c2_99_w3",
+              "labelUz": "C2 leksik noziklik: «işaretler dizgesi», «toplumsal mesafe», «tarihsel vicdan», «kültürel aracılık» kabi boy birikmalar",
+              "labelRu": "Лексическая точность C2: тонкие академические и художественные коллокации без клише"
+            },
+            {
+              "id": "crit_tr_c2_99_w4",
+              "labelUz": "Benuqson TDK imlosi: sirkumflekslar («yapay zekâ», «edebî», «hâlâ») va ajratib yozish («dil bilimcilerin», «yan yana», «ne var ki»)",
+              "labelRu": "Безупречная орфография TDK: циркумфлексы («yapay zekâ», «edebî», «hâlâ») и раздельное написание"
+            }
+          ],
+          "explanation": "C2 darajasidagi deneme/esse nafaqat mantiqiy dalil, balki uslubiy musiqiylik ham yaratadi: 2-xatboshidagi devrik jumla («... boşluğunda gizlidir gerçek anlam») badiiy urg‘u beradi, «bilakis / nitekim / kaldı ki / bir başka deyişle» esa teran pragmatik zanjir hosil qiladi.",
+          "explanationRu": "Эссе уровня C2 сочетает аргументацию со стилистической выразительностью: инверсия во втором абзаце усиливает акцент, а связки «bilakis», «nitekim», «kaldı ki» и «bir başka deyişle» выстраивают тонкую прагматическую линию."
+        },
+        {
+          "id": "q_tr_c2_99_speak_prod",
+          "skillDomain": "speaking",
+          "cefrLevel": "C2",
+          "questionType": "speaking_prompt",
+          "evaluationMode": "self_assessed",
+          "difficulty": "hard",
+          "text": "C2 Yakuniy gapirish: Xalqaro shahar merosi va barqaror turizm sammitining yopilishida ikki qarama-qarshi tomon — tarixiy mahallalarni qat’iy muhofaza qilish tarafdorlari hamda turizm daromadini kengaytirishni istovchi tadbirkorlar — pozitsiyalarini uyg‘unlashtiruvchi C2 darajasidagi yakuniy mediasiya nutqini so‘zlang.",
+          "textRu": "Итоговое говорение C2: На закрытии международного саммита по городскому наследию и устойчивому туризму произнесите заключительную медиационную речь уровня C2, объединяющую две позиции — строгую охрану исторических кварталов и стремление бизнеса расширить туристические доходы.",
+          "contextSnippet": "C2 Konuşma Görevi: Tarihî kent dokusunun korunması ile turizm gelirlerinin artırılması arasında gerilim yaşayan iki paydaş grubunu ortak bir vizyonda buluşturan, incelikli ve sentezleyici bir kapanış konuşması yapınız.",
+          "sampleResponse": "Saygıdeğer konuklar, gün boyunca dinlediğimiz tüm sunumlar aslında karşıt gibi görünen iki kaygının aynı temel soruda kesiştiğini gösterdi: Tarihî kentlerimizi hem bugün yaşatıp hem de geleceğe nasıl taşıyacağız? Bir yanda kültürel dokunun ticarileşme baskısı altında aşınmasından endişe eden koruma uzmanları, diğer yanda yerel esnafın ve istihdamın nefes almasını savunan sektör temsilcileri bulunuyor. Buradan hareketle, koruma ile kalkınmayı birbirini dışlayan iki kutup olarak görmek yanıltıcıdır; bilakis, özgün kimliğini yitirmiş bir kent uzun vadede ziyaretçi çekiciliğini de hızla kaybeder. Nitekim dünyada başarıya ulaşan modeller, ziyaretçi yoğunluğunu dört mevsime yayan, yerel zanaatı destekleyen ve elde edilen gelirin belirli bir payını doğrudan restorasyona aktaran dengeli yönetim anlayışına dayanmaktadır. Bir başka deyişle, ortak paydamız kısa vadeli kalabalık değil, nitelikli ve sürdürülebilir kent yaşamıdır. Bu bilinçle oluşturacağımız ortak izleme kurulunun tüm paydaşlar için kalıcı bir güven zemini kuracağına inanıyor, katkılarınız için teşekkür ediyorum.",
+          "rubricCriteria": [
+            {
+              "id": "crit_tr_c2_99_s1",
+              "labelUz": "Mediasiya va sintez: ikkala tomon xavotiri xolis ifodalangan va umumiy strategik yechim («ortak payda») shakllantirilgan",
+              "labelRu": "Медиация и синтез: беспристрастно отражены интересы обеих сторон и сформулировано общее стратегическое решение"
+            },
+            {
+              "id": "crit_tr_c2_99_s2",
+              "labelUz": "C2 pragmatik-ritorik vositalar: «Buradan hareketle», «bilakis», «Nitekim», «Bir başka deyişle» tabiiy oqimda qo‘llangan",
+              "labelRu": "Прагматика и риторика C2: естественно использованы «Buradan hareketle», «bilakis», «Nitekim», «Bir başka deyişle»"
+            },
+            {
+              "id": "crit_tr_c2_99_s3",
+              "labelUz": "Diplomatik registr va boy leksika: «kültürel doku», «birbirini dışlayan iki kutup», «dengeli yönetim», «güven zemini»",
+              "labelRu": "Дипломатический регистр: богатая терминология и выразительные метафоры без перегруженности"
+            },
+            {
+              "id": "crit_tr_c2_99_s4",
+              "labelUz": "Yuqori nutq madaniyati: ritorik savol, ravon sintaktik pauzalar va protokolda munosib yopilish iborasi",
+              "labelRu": "Высокая культура речи: риторический вопрос, выверенный ритм и безупречное протокольное завершение"
+            }
+          ],
+          "explanation": "C2 darajasidagi diplomatik mediasiya nutqi ikki raqib pozitsiyani sun’iy murosa bilan emas, yuqori darajali umumiy tamoyil orqali birlashtiradi («özgün kimliğini yitirmiş bir kent ... çekiciliğini de hızla kaybeder») va aniq institutsional qadam («ortak izleme kurulu») taklif qiladi.",
+          "explanationRu": "Медиационная речь уровня C2 объединяет стороны через общий стратегический принцип, подкрепляет его примером («Nitekim») и завершается конкретным институциональным шагом («ortak izleme kurulu»)."
         }
       ],
       "reinforcement": {

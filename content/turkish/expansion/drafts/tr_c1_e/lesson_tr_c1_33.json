@@ -1,0 +1,1697 @@
+{
+  "id": "lesson_tr_c1_33",
+  "skillId": "skill_tr_writing",
+  "skillDomain": "writing",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "33-qism · Huquqiy idora amaliyoti: rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati",
+  "title": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+  "titleRu": "Написание официального отказа, апелляции и мотивированного письма-возражения",
+  "summary": "Huquqiy-ma’muriy yozishma amaliyoti: muassasa nomidan xushmuomala va asoslangan rasmiy rad javobi (`resmî ret yazısı`) tuzish, ariza egasi sifatida dalillarga tayangan apellyatsiya va e’tiroz arizasi (`gerekçeli itiraz dilekçesi`) yozish, `İlgi / Sayı / Konu` protokol tuzilmasi, `tebliğ tarihi` va `yasal süre içinde` qoidalari, `maddi hata` vs `usul hatası` farqi hamda `arz ederim` vs `rica ederim` iyerarxik tamoyili.",
+  "summaryRu": "Практикум официально-правового письма: составление корректного мотивированного отказа (`resmî ret yazısı`) и юридически выверенного апелляционного возражения (`gerekçeli itiraz dilekçesi`), протокольная структура `İlgi / Sayı / Konu`, правила исчисления сроков (`tebliğ tarihi`, `yasal süre içinde`), разграничение `maddi hata` и `usul hatası`, а также иерархическая норма `arz ederim` vs `rica ederim`.",
+  "canDoUz": "Turk tilining rasmiy-ma’muriy va huquqiy uslubida ham muassasa nomidan xushmuomala, shaffof asoslangan rad javobini, ham ariza egasi nomidan `ilgi yazı`, `tebliğ tarihi`, `mevzuat hükmü`, `maddi hata`, `hakkaniyet ilkesi`, `onaylı suret` va `yasal haklarım saklı kalmak kaydıyla` qoliplari bilan mukammal e’tiroz arizasini (`itiraz dilekçesi`) C1 aniqligida yoza olaman.",
+  "canDoRu": "Могу составлять на официальном турецком языке уровня C1 как корректные мотивированные письма-отказы от имени учреждения, так и доказательные апелляционные заявления (`itiraz dilekçesi`) с точным использованием `ilgi yazı`, `tebliğ tarihi`, `mevzuat hükmü`, `maddi hata`, `hakkaniyet ilkesi`, `onaylı suret` и формулы `yasal haklarım saklı kalmak kaydıyla`.",
+  "sceneVisualId": "scene_legal_office",
+  "sceneVisualAltUz": "Huquqiy maslahat ofisida ma’muriy huquq advokati, doktora tadqiqotchisi, korporativ huquq maslahatchisi va katta huquqiy maslahatchi rasmiy rad qarori hamda apellyatsiya arizasi loyihasini ko‘rib chiqmoqda.",
+  "sceneVisualAltRu": "В юридическом офисе адвокат по административному праву, докторант-заявитель, корпоративный юрист и старший правовой советник разбирают официальное решение об отказе и проект апелляционного заявления.",
+  "hookUz": "Tasavvur qiling: bir yil davomida tayyorlangan ilmiy stipendiya arizangizga qisqagina «Başvurunuz uygun görülmemiştir» degan asoslanmagan rad javobi (`gerekçesiz karar`) keldi; boz ustiga, ball hisoblash jadvalida ochiq-oydin `puan hesaplama yanlışı` bor! Bunday paytda hissiyotga berilib «Adaletsizlik yapıyorsunuz!» deb yozsangiz, arizangiz kuchsizlanadi; aksincha `tebliğ tarihi`, `sayılı karar`, `maddi hata`, `onaylı suret` va `arz ve talep ederim` qoliplari bilan yozilgan sovuqqon `itiraz dilekçesi` qarorni bekor qildirishi mumkin. Bugun Aslı, Tarık, Mine va Hakan bey bilan rasmiy rad va apellyatsiya san’atini mukammal o‘rganamiz!",
+  "hookRu": "Представьте: на вашу заявку на научную стипендию пришёл сухой немотивированный отказ (`gerekçesiz karar`) с явной ошибкой подсчёта баллов (`puan hesaplama yanlışı`). Эмоциональное письмо лишь ослабит позицию; напротив, выверенное апелляционное заявление (`itiraz dilekçesi`) со ссылками на `tebliğ tarihi`, `sayılı karar`, `maddi hata`, `onaylı suret` и формулу `arz ve talep ederim` способно добиться пересмотра решения. Разберём обе стороны официальной переписки с Аслы, Тарыком, Мине и Хакан-беем!",
+  "dialogueAudioId": "audio_tr_c1_33",
+  "dialogueLines": [
+    {
+      "speaker": "Aslı",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hoş geldiniz Tarık Bey. Dosyanızı önüme aldım; araştırma bursu başvuru reddine ilişkin yazıyı ve ekindeki puan çizelgesini ayrıntılarıyla inceledik. İlk dikkatimi çeken husus şu: Seçici kurul size yalnızca tek cümlelik bir olumsuz yanıt göndermiş, somut ret gerekçesi göstermemiş. Hâlbuki idari işlemlerde şeffaf gerekçelendirme temel bir hukuk kuralıdır.",
+      "uz": "Xush kelibsiz, Tarık bey. Hujjatlaringizni oldimga qo‘ydim; tadqiqot stipendiyasi arizasining rad etilishiga doir xatni va unga ilova qilingan ballar jadvalini batafsil ko‘rib chiqdik. Birinchi e’tiborimni tortgan jihat shu: saralash komissiyasi sizga faqat bir jumlalik salbiy javob yuborgan, aniq rad etish asosini ko‘rsatmagan. Holbuki ma’muriy qarorlarda shaffof asoslantirish asosiy huquq qoidasidir.",
+      "ru": "Добро пожаловать, Тарык-бей. Я изучила ваше досье: письмо об отклонении заявки на исследовательскую стипендию и приложенную таблицу баллов. Первое, что бросается в глаза: отборочная комиссия прислала односложный отрицательный ответ без конкретного обоснования. Между тем прозрачная мотивировка — базовое правило административных решений."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haklısınız Aslı Hanım, üstelik asıl şaşırtıcı olanı çizelgedeki maddi hata: Uluslararası hakemli dergide yayımlanan iki makalem değerlendirmeye alınmamış, bu yüzden puan hesaplama yanlışı ortaya çıkmış. Açıkçası o an çok öfkelendim ve hemen «Bu keyfî uygulamayı kınıyorum» diye sert bir yazı yazmaya kalktım ama sonra haklıyken haksız duruma düşmemek için size danışmak istedim.",
+      "uz": "Haqsiz Aslı xonim, ustiga-ustak eng ajablanarlisi jadvaldagi faktik xato: xalqaro taqrizli jurnalda chop etilgan ikki maqolam baholashga kiritilmagan, shu bois ball hisoblash xatosi kelib chiqqan. Ochig‘i, o‘sha lahzada juda g‘azablandim va darhol «Bu o‘zboshimcha amaliyotni qoralayman» deb keskin xat yozishga chog‘landim; lekin keyin haq bo‘la turib nohaq vaziyatga tushib qolmaslik uchun siz bilan maslahatlashishni istadim.",
+      "ru": "Вы правы, Аслы-ханым, но ещё поразительнее фактическая ошибка в таблице: две мои статьи в международных рецензируемых журналах не учтены, из-за чего возникла ошибка подсчёта баллов. Честно говоря, в первый момент я разозлился и хотел написать резкое письмо про произвол, но решил посоветоваться с вами, чтобы, будучи правым, не проиграть из-за тона."
+    },
+    {
+      "speaker": "Mine",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Çok isabetli bir karar vermişsiniz, Tarık Bey! Ben kurumlara resmî ret yazıları hazırlarken bile üslubun ne kadar belirleyici olduğunu her gün görüyorum. Kurumsal bir ret mektubunda başvuruyu nazikçe geri çevirmek için «mevcut koşullar çerçevesinde», «kontenjan yetersizliği nedeniyle» veya «bütçe kısıtı dolayısıyla olumlu değerlendirilememiştir» gibi nesnel ve edilgen ifadeler seçilir; üstüne «üzülerek bildiririz» ve «anlayışınız için teşekkür ederiz» eklenir. Ne var ki nezaket, gerekçesiz karar verme hakkı doğurmaz.",
+      "uz": "Juda to‘g‘ri qaror qilibsiz, Tarık bey! Men muassasalarga rasmiy rad xatlarini tayyorlayotganda ham uslub qanchalik hal qiluvchi ekanini har kuni ko‘raman. Korporativ rad xatida arizani xushmuomalalik bilan qaytarish uchun «mevcut koşullar çerçevesinde», «kontenjan yetersizliği nedeniyle» yoki «bütçe kısıtı dolayısıyla olumlu değerlendirilememiştir» kabi xolis va majhul iboralar tanlanadi; ustiga «üzülerek bildiririz» va «anlayışınız için teşekkür ederiz» qo‘shiladi. Biroq xushmuomalalik asoslanmagan qaror chiqarish huquqini bermaydi.",
+      "ru": "Очень верное решение, Тарык-бей! Я сама каждый день составляю официальные письма-отказы для учреждений и знаю, сколь важен регистр. Чтобы вежливо отклонить заявку, используют нейтральные пассивные формулы: «mevcut koşullar çerçevesinde», «kontenjan yetersizliği nedeniyle» или «olumlu değerlendirilememiştir», добавляя «üzülerek bildiririz» и «anlayışınız için teşekkür ederiz». Но вежливость не даёт права на немотивированный отказ."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Mine Hanım'ın işaret ettiği çerçeve hukuken son derece önemli. Şimdi Tarık Bey'in itiraz dilekçesini sağlam bir mimariyle kuralım. Birinci kural süredir: İtiraz süresi kararın yazıldığı gün değil, size ulaştığı «tebliğ tarihi» itibarıyla başlar. Dolayısıyla süre aşımı riskine girmemek için dilekçemizi mutlaka yasal süre içinde ve kayıt numarası alarak teslim etmeliyiz.",
+      "uz": "Mine xonim ko‘rsatgan doira huquqiy jihatdan nihoyatda muhim. Endi Tarık beyning e’tiroz arizasini mustahkam me’morchilik bilan quraylik. Birinchi qoida — muddatdir: e’tiroz bildirish muddati qaror yozilgan kundan emas, sizga rasman yetib kelgan «tebliğ tarihi» dan boshlab hisoblanadi. Shu bois muddat o‘tib ketishi xavfiga tushmaslik uchun arizamizni albatta qonuniy muddat ichida va ro‘yxatga olish raqamini olib topshirishimiz shart.",
+      "ru": "Рамка, о которой сказала Мине-ханым, юридически крайне важна. Теперь выстроим апелляционное заявление Тарык-бея. Первое правило — срок: срок обжалования исчисляется не с даты составления решения, а с даты официального вручения («tebliğ tarihi»). Чтобы избежать пропуска срока, заявление нужно подать в установленный законом срок с получением регистрационного номера."
+    },
+    {
+      "speaker": "Aslı",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İkinci kural biçimsel tutarlılıktır. Dilekçenin üst kısmında yetkili itiraz merciini doğru yazdıktan sonra mutlaka «İlgi» satırında kurumun tarihli bildirimini, sayılı kararını ve dosya numarasını anmalıyız. Böylece inceleme kurulu hangi resmî kayda itiraz edildiğini ilk saniyede görür. Ardından değerlendirme hatasını duygusal sıfatlarla değil, belgelenebilir karşı delillerle ortaya koyarız.",
+      "uz": "Ikkinchi qoida — shakliy izchillikdir. Arizaning yuqori qismida vakolatli apellyatsiya organini to‘g‘ri yozgandan so‘ng albatta «İlgi» satrida muassasaning sanali bildirishnomasini, sonli qarorini va ish raqamini ko‘rsatishimiz kerak. Shunda tekshiruv komissiyasi qaysi rasmiy qaydga e’tiroz bildirilayotganini birinchi soniyadayoq ko‘radi. So‘ngra baholash xatosini hissiy sifatlar bilan emas, hujjat bilan tasdiqlanadigan qarshi dalillar bilan isbotlaymiz.",
+      "ru": "Второе правило — формальная точность. Указав в шапке компетентную апелляционную инстанцию, в строке «İlgi» обязательно ссылаемся на дату уведомления, номер решения и номер дела. Так комиссия мгновенно видит, какая официальная запись оспаривается. Далее ошибку оценивания доказываем не эмоциями, а документально подтверждаемыми контрдоводами."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki dergi kayıtlarının ve kabul mektuplarının normal çıktısını eklesem yeterli olur mu, yoksa onaylı suret mi sunmalıyım? Bir de dilekçede hem puanın düzeltilmesini hem de reddin iptalini aynı anda isteyebilir miyim?",
+      "uz": "Xo‘sh, jurnal qaydlari va qabul xatlarining oddiy qog‘oz nusxasini ilova qilsam yetarli bo‘ladimi yoki tasdiqlangan nusxa taqdim etishim kerakmi? Yana arizada ham ballning tuzatilishini, ham rad qarorining bekor qilinishini bir vaqtda so‘ray olamanmi?",
+      "ru": "Достаточно ли приложить обычные распечатки журнальных записей и писем о принятии, или нужна заверенная копия? И могу ли я в одном заявлении просить и об исправлении баллов, и об отмене отказа?"
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Belgelerin onaylı suretini ve başvuru sırasında sistemin verdiği teyit belgesini numaralandırılmış bir ekler listesi hâlinde sunmamız elinizi çok güçlendirir. Talepte ise kademeli bir yapı kuracağız: Öncelikle mevzuat hükmüne açıkça aykırı düşen puan hesaplama yanlışının tashih edilmesini, dosyanın hakkaniyet ilkesi ve eşit muamele gözetilerek tarafsız incelemeyle yeniden değerlendirilmesini ve mevcut ret kararının iptalini talep edeceğiz.",
+      "uz": "Hujjatlarning tasdiqlangan nusxasini va ariza topshirish paytida tizim bergan tasdiqnomani raqamlangan ilovalar ro‘yxati shaklida taqdim etishimiz pozitsiyangizni ancha kuchaytiradi. Talab qismida esa bosqichma-bosqich tuzilma quramiz: avvalo qonunchilik normasiga ochiqdan-ochiq zid kelgan ball hisoblash xatosining rasman tuzatilishini, ishning adolat va teng munosabat tamoyillariga rioya qilingan holda xolis tekshiruv bilan qayta baholanishini hamda mavjud rad qarorining bekor qilinishini so‘raymiz.",
+      "ru": "Приложение заверенных копий документов и справки-подтверждения из системы в виде пронумерованного перечня приложений серьёзно усилит вашу позицию. А в просительной части выстроим каскад: сначала исправление (`tashih`) ошибки подсчёта баллов, явно противоречащей норме регламента, затем беспристрастный пересмотр дела с учётом принципов справедливости и равного обращения, и отмена решения об отказе."
+    },
+    {
+      "speaker": "Mine",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bir de resmî Türkçede sık düşülen ince bir üslup tuzağını hatırlatayım: Üst makama veya bir değerlendirme komisyonuna yazılan itiraz dilekçesi kesinlikle «rica ederim» diye bitmez! «Rica ederim» üstün asta yazdığı resmî kapanıştır. Başvuru sahibi kuruma seslenirken daima «Gereğini bilgilerinize saygılarımla arz ve talep ederim» kalıbını kullanır.",
+      "uz": "Yana rasmiy turk tilida ko‘p uchraydigan nozik bir uslub tuzog‘ini eslatay: yuqori turuvchi organga yoki baholash komissiyasiga yozilgan e’tiroz arizasi aslo «rica ederim» deb tugamaydi! «Rica ederim» — yuqori rahbarning quyi xodimga yozadigan rasmiy yakunidir. Ariza egasi muassasaga murojaat qilganda doim «Gereğini bilgilerinize saygılarımla arz ve talep ederim» qolipini ishlatadi.",
+      "ru": "Напомню и тонкую стилистическую ловушку официального турецкого: заявление в вышестоящую инстанцию или комиссию ни в коем случае не завершается словами «rica ederim»! Формула «rica ederim» используется сверху вниз. Заявитель всегда завершает обращение словами «Gereğini bilgilerinize saygılarımla arz ve talep ederim»."
+    },
+    {
+      "speaker": "Aslı",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki idare bu itiraz dilekçesine rağmen olumsuz tutumunu sürdürürse hangi kanun yolları açılır, Hakan Bey? Tarık Bey'in akademik takvimi çok sıkışık, bursun gecikmesi hâlinde telafisi güç zarar doğabilir.",
+      "uz": "Xo‘sh, ma’muriyat ushbu e’tiroz arizasiga qaramay salbiy pozitsiyasida qolsa, qaysi qonuniy shikoyat yo‘llari ochiladi, Hakan bey? Tarık beyning akademik taqvimi juda tig‘iz, stipendiya kechikkan taqdirda qoplab bo‘lmas zarar yuzaga kelishi mumkin.",
+      "ru": "А какие способы правовой защиты открываются, Хакан-бей, если администрация сохранит отказ вопреки апелляции? Академический график Тарык-бея очень плотный, задержка стипендии может причинить трудновосполнимый ущерб."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "İşte bu yüzden dilekçenin son paragrafına «tüm yasal haklarım saklı kalmak kaydıyla» şerhini mutlaka düşüyoruz. İdari itiraz olumsuz sonuçlanırsa, öncelikle ücretsiz ve hızlı bir yol olan Kamu Denetçiliği Kurumuna başvurulabilir; eş zamanlı olarak idare mahkemesinde kararın iptali ile birlikte telafisi güç zarar gerekçesiyle yürütmenin durdurulması talep edilebilir. İlk derece kararından sonra ise istinaf yolu açıktır.",
+      "uz": "Xuddi shu sababli arizaning oxirgi xatboshisiga «tüm yasal haklarım saklı kalmak kaydıyla» (barcha qonuniy huquqlarim o‘z kuchida saqlanishi sharti bilan) qaydini albatta kiritamiz. Ma’muriy e’tiroz salbiy yakunlansa, avvalo bepul va tezkor yo‘l bo‘lgan Ombudsman institutiga (Kamu Denetçiliği Kurumu) murojaat qilish mumkin; bir vaqtning o‘zida ma’muriy sudda qarorni bekor qilish bilan birga qoplab bo‘lmas zarar asosi bilan ijroni to‘xtatib turishni (`yürütmenin durdurulması`) talab qilish mumkin. Birinchi instansiya qaroridan keyin esa apellyatsiya (`istinaf`) yo‘li ochiq.",
+      "ru": "Именно поэтому в последний абзац заявления обязательно включаем оговорку «tüm yasal haklarım saklı kalmak kaydıyla». Если административная жалоба будет отклонена, можно обратиться в институт омбудсмена (Kamu Denetçiliği Kurumu) или подать в административный суд иск об отмене решения вместе с ходатайством о приостановлении исполнения (`yürütmenin durdurulması`) из-за трудновосполнимого ущерба; а далее открыта апелляция (`istinaf`)."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Söz uçar yazı kalır derler ya, ne kadar doğruymuş! Hem kurumların nazik ret dilini hem de usulüne uygun, somut gerekçeli bir itiraz dilekçesinin nasıl kurulduğunu bugün tüm ayrıntılarıyla kavradım. Eksik belge olmadığını kanıtlayan teyit belgemle iki makalemin onaylı suretini hemen çıkarıp getiriyorum.",
+      "uz": "«So‘z uchar, yozuv qolar» deydilar-ku, naqadar to‘g‘ri ekan! Bugun ham muassasalarning xushmuomala rad etish tilini, ham tartib-qoidaga muvofiq, aniq asoslangan e’tiroz arizasi qanday tuzilishini barcha tafsilotlari bilan anglab yetdim. Yetishmayotgan hujjat yo‘qligini isbotlovchi tasdiqnomam bilan ikki maqolamning tasdiqlangan nusxasini darhol tayyorlab olib kelaman.",
+      "ru": "Недаром говорят: «слово улетает, написанное остаётся»! Сегодня я во всех тонкостях понял и вежливый язык официальных отказов, и архитектуру безупречного апелляционного заявления. Сейчас же подготовлю справку-подтверждение об отсутствии недостающих документов и заверенные копии обеих статей."
+    },
+    {
+      "speaker": "Aslı",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika, Tarık Bey. Mademki elimizde çelişen hususu açıkça kanıtlayan somut belgeler var, o hâlde taslağı bugün son hâline getirip yasal süre dolmadan resmî kayda aldıralım. Hak kaybı yaşamamanız için süreci adım adım takip edeceğiz.",
+      "uz": "Ajoyib, Tarık bey. Modomiki qo‘limizda ziddiyatli jihatni ochiq isbotlaydigan aniq hujjatlar bor; u holda qoralamani bugun yakuniy holiga keltirib, qonuniy muddat tugamasdan rasmiy qaydga oldiraylik. Huquqingizga putur yetmasligi uchun jarayonni bosqichma-bosqich kuzatib boramiz.",
+      "ru": "Отлично, Тарык-бей. Раз у нас есть конкретные документы, прямо доказывающие противоречие, доведём черновик до финала сегодня же и зарегистрируем его до истечения законного срока. Будем сопровождать процесс шаг за шагом, чтобы не допустить ущемления ваших прав."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_33_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Huquqiy maslahat uchrashuviga ko‘ra, Hakan bey va Mine xonim e’tiroz arizasining muddati, rasmiy yakuniy qolipi va ma’muriy e’tiroz rad etilgan taqdirdagi keyingi choralar haqida qaysi aniq ko‘rsatmalarni berdilar?",
+    "textRu": "Какие точные указания дали Хакан-бей и Мине-ханым относительно срока подачи апелляции, формулы завершения письма и дальнейших шагов в случае повторного отказа?",
+    "options": [
+      "E’tiroz muddati qaror yozilgan kundan emas, «tebliğ tarihi» dan hisoblanadi; yuqori organga ariza «rica ederim» bilan emas, «arz ve talep ederim» bilan yakunlanadi; «tüm yasal haklarım saklı kalmak kaydıyla» qaydi bilan Ombudsman (Kamu Denetçiliği) hamda ma’muriy sudda «kararın iptali» va «yürütmenin durdurulması» yo‘llari ochiq qoldiriladi",
+      "E’tiroz muddati ariza topshirilgan kundan boshlab bir yilni tashkil etadi va har qanday yuqori komissiyaga «rica ederim» deb yozish eng hurmatli shakl hisoblanadi",
+      "Hujjatlarning oddiy skrinshoti yetarli bo‘lib, «İlgi» satrini yozmaslik hamda «keyfî uygulama» deb keskin hissiy ayblov qo‘yish arizani tezlashtiradi",
+      "Agar komissiya e’tirozni qabul qilmasa, qaror darhol uzil-kesil kuchga kiradi va sudga yoki «istinaf» instansiyasiga murojaat qilish imkonsiz bo‘ladi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hakan bey 4- va 10-replikalarda `tebliğ tarihi`, `tüm yasal haklarım saklı kalmak kaydıyla`, `Kamu Denetçiliği Kurumu`, `kararın iptali`, `yürütmenin durdurulması` va `istinaf` yo‘llarini tushuntiradi; Mine xonim esa 8-replikada yuqori organga `rica ederim` emas, `arz ve talep ederim` yozilishini ta’kidlaydi.",
+    "explanationRu": "Хакан-бей разъясняет исчисление срока с `tebliğ tarihi`, оговорку о сохранении законных прав, обращение к омбудсмену и в административный суд с требованием отмены решения и приостановления исполнения, а Мине-ханым подчёркивает необходимость `arz ve talep ederim` вместо `rica ederim`.",
+    "explanations": [
+      "To‘g‘ri! Muddat, iyerarxik yakun va keyingi huquqiy himoya mexanizmlari uchrashuv mazmuniga 100% mos.",
+      "Muddat `tebliğ tarihi` dan hisoblanadi, `rica ederim` esa yuqoridan quyiga yoziladigan qolipdir.",
+      "Aslı xonim `İlgi` satrini majburiy deb aytdi, Hakan bey esa `onaylı suret` va dalillarga tayangan xolis uslubni talab qildi.",
+      "10-replikada Ombudsman, ma’muriy sud va `istinaf` yo‘llari ochiq ekani aniq ko‘rsatilgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Ikki Tomonlama Registr · C1",
+      "badgeRu": "Две стороны переписки · C1",
+      "title": "Xushmuomala rasmiy rad javobi vs dalilga tayangan apellyatsiya arizasi",
+      "titleRu": "Вежливый официальный отказ vs доказательная апелляция",
+      "turkishText": "Ret: «Mevcut koşullar çerçevesinde olumlu değerlendirilememiştir.»  |  İtiraz: «Maddi hatanın tashih edilerek kararın yeniden gözden geçirilmesini arz ve talep ederim.»",
+      "pronunciation": "Rad javobi = xolis, majhul, nazokatli!  |  E’tiroz xati = sanali, raqamli, dalilli, vazmin!",
+      "uzExplanation": "C1 darajasida huquqiy-ma’muriy yozishma ikki qutbni birdek egallashni talab qiladi: 1) **Muassasa nomidan rasmiy rad javobi (`resmî ret yazısı`)** — shaxsni kamsitmasdan, shaxssiz majhul nisbat va aniq `ret gerekçesi` bilan xushmuomala rad etish; 2) **Ariza egasi nomidan apellyatsiya (`itiraz dilekçesi`)** — hissiyot va haqoratsiz, faqat `ilgi yazı`, `mevzuat hükmü`, `karşı delil` va `onaylı suret` ga tayanib qarorni qayta ko‘rib chiqishga erishish.",
+      "ruExplanation": "На уровне C1 важно владеть обеими сторонами делового регистра: 1) **официальный отказ** — корректно и безлично сформулированный с прозрачной мотивировкой (`ret gerekçesi`); 2) **апелляционное заявление** — без эмоций, строго опирающееся на `ilgi yazı`, `mevzuat hükmü`, `karşı delil` и `onaylı suret`."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Protokol Sintaksisi · Arz vs Rica",
+      "badgeRu": "Протокольный синтаксис · Arz vs Rica",
+      "title": "`İlgi / Sayı / Konu` arxitekturasi va `arz ederim` ↔ `rica ederim` qoidasi",
+      "titleRu": "Архитектура `İlgi / Sayı / Konu` и правило `arz ederim` ↔ `rica ederim`",
+      "turkishText": "İlgi: ... tarihli ve ... sayılı yazınız.  |  Konu: ... kararına ilişkin itiraz ve yeniden değerlendirme talebi.  |  Gereğini bilgilerinize arz ve talep ederim.",
+      "pronunciation": "Yuqori idoraga → ARZ EDERİM!  |  Quyi bo‘limga → RİCA EDERİM!  |  Teng idoraga → ARZ VE RİCA EDERİM!",
+      "uzExplanation": "Turk rasmiy yozishmasining oltin qoidasi: **fuqaro yoki quyi tashkilot yuqori idoraga (`üst makam`) aslo `rica ederim` deb yozmaydi!** Doim `arz ederim` yoki `arz ve talep ederim` ishlatiladi. Rad javobida esa shaxsiy ayblovdan qochish uchun majhul + imkonsizlik shakli qo‘llanadi: `uygun görülmemiştir`, `karşılanamamaktadır`, `değerlendirmeye alınamamıştır`, `olumlu değerlendirilememiştir`.",
+      "ruExplanation": "Золотое правило турецкого делопроизводства: **гражданин или нижестоящий орган никогда не пишет в вышестоящую инстанцию «rica ederim»!** Всегда используется `arz ederim` или `arz ve talep ederim`. В письмах-отказах применяют безличный пассив: `uygun görülmemiştir`, `karşılanamamaktadır`, `olumlu değerlendirilememiştir`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Rasmiy Rad Leksikasi",
+      "badgeRu": "Лексика официального отказа",
+      "title": "Muassasa nomidan nazokatli va aniq asoslangan rad etish qoliplari",
+      "titleRu": "Корректные и аргументированные формулы официального отказа",
+      "turkishText": "ret gerekçesi · üzülerek bildirmek · mevcut koşullar çerçevesinde · kontenjan yetersizliği · bütçe kısıtı · eksik belge · biçimsel eksiklik · süre aşımı · gelecek dönem başvurusu · anlayışınız için teşekkür ederiz",
+      "pronunciation": "[kon-ten-JAN ye-ter-siz-li-yi · bi-çim-SEL ek-sik-lik · sü-RE a-şı-mı]",
+      "uzExplanation": "Qonuniy va madaniyatli rad javobi ikki shartni bajarishi lozim: a) **xushmuomala ohang** (`üzülerek bildiririz`, `nazikçe geri çevirmek`, `gelecek dönem başvurunuzu memnuniyetle değerlendireceğimizi`, `anlayışınız için teşekkür ederiz`); b) **shaffof sabab** (`kontenjan yetersizliği`, `bütçe kısıtı`, `öncelik sırası`, `şartları taşımamak`, `eksik belge`, `biçimsel eksiklik`, `süre aşımı`). Sababsiz rad — `gerekçesiz karar` bo‘lib, sudda bekor qilinishiga sabab bo‘ladi.",
+      "ruExplanation": "Законный и корректный отказ сочетает два элемента: а) **деликатный тон** (`üzülerek bildiririz`, `anlayışınız için teşekkür ederiz`); б) **прозрачную причину** (`kontenjan yetersizliği`, `bütçe kısıtı`, `eksik belge`, `biçimsel eksiklik`, `süre aşımı`). Отказ без мотивировки (`gerekçesiz karar`) уязвим при обжаловании."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Apellyatsiya & Ma’muriy Huquq",
+      "badgeRu": "Апелляция и административное право",
+      "title": "Kuchli e’tiroz arizasi va sud himoyasining tayanch atamalari",
+      "titleRu": "Опорная терминология апелляционного заявления и правовой защиты",
+      "turkishText": "tebliğ tarihi · yasal süre içinde · hukuki dayanak · mevzuat hükmü · maddi hata · usul hatası · hakkaniyet ilkesi · ölçülülük ilkesi · keyfî uygulama · tashih etmek · kararın iptali · yürütmenin durdurulması · kamu denetçiliği · istinaf",
+      "pronunciation": "[teb-Lİ: ta:-ri-hi · hak-ka:-ni-YET il-ke-si · tas-Hİ:H et-mek · is-ti-NA:F]",
+      "uzExplanation": "Xato turlarini aniq ajrating: `maddi hata` — raqam, ism yoki `puan hesaplama yanlışı` kabi faktik xato; `usul hatası` — belgilangan tartib-protsedura buzilishi; `değerlendirme hatası` — mezonni noto‘g‘ri qo‘llash. Tayaniladigan huquqiy tamoyillar: `hakkaniyet ilkesi` (adolat), `eşit muamele` (teng munosabat), `ölçülülük ilkesi` (mutanosiblik). Keyingi bosqichlar: `tashih` (tuzatish), `kararın iptali` (bekor qilish), `yürütmenin durdurulması` (ijroni to‘xtatish), `kamu denetçiliği` (ombudsman) va `istinaf` (sud apellyatsiyasi).",
+      "ruExplanation": "Точно различайте виды ошибок: `maddi hata` (фактическая/счётная ошибка), `usul hatası` (процедурное нарушение), `değerlendirme hatası` (ошибка оценки). Правовые принципы: `hakkaniyet ilkesi`, `eşit muamele`, `ölçülülük ilkesi`. Инструменты защиты: `tashih`, `kararın iptali`, `yürütmenin durdurulması`, `kamu denetçiliği` и `istinaf`."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Rasmiy Yozishma Farqlari",
+      "badgeRu": "Узбекский ↔ Турецкий · Тонкости делопроизводства",
+      "title": "O‘zbekcha «iltimos qilaman» ni `rica ederim` deb tarjima qilmang va `tebliğ` ni unutmang!",
+      "titleRu": "Не переводите «прошу рассмотреть» как `rica ederim` в вышестоящий орган!",
+      "turkishText": "Saygılarımla arz ve talep ederim. (üst makama)  |  onaylı suret (resmî belge kopyası)  |  tebliğ tarihi (bildirimin ulaştığı gün)",
+      "pronunciation": "TDK imlosi: keyfî · resmî · hâlbuki · oysaki · mademki · açıkça aykırı · kapsam dışı",
+      "uzExplanation": "1) O‘zbek tilida vazirga ham, xodimga ham «ko‘rib chiqishingizni iltimos qilaman» deyish tabiiy; turk rasmiy uslubida esa yuqori organga `rica ederim` yozish jiddiy protokol xatosi sanaladi — doim `arz ederim` / `arz ve talep ederim` yozing! 2) «Qaror chiqqan sana» (`karar tarihi`) bilan «qaror sizga rasman yetib kelgan sana» (`tebliğ tarihi`) farqli; `itiraz süresi` aynan `tebliğ tarihi` dan boshlanadi. 3) «Hujjatning tasdiqlangan nusxasi» — `onaylı suret`, «ro‘yxatga olish raqami» — `kayıt numarası`.",
+      "ruExplanation": "1) В узбекском «iltimos qilaman» универсально, а в турецком деловом стиле обращение к вышестоящей инстанции должно завершаться `arz ederim` / `arz ve talep ederim`, а не `rica ederim`. 2) Срок обжалования идёт с `tebliğ tarihi` (даты вручения), а не даты принятия решения. 3) Заверенная копия — `onaylı suret`, а не `fotoğraf`.",
+      "wrongUzbekTransfer": "İlgi kararın yeniden bakılmasını ve diploma fotoğrafımın kabul edilmesini Sayın Kurulunuzdan rica ederim. (❌)",
+      "naturalTurkish": "İlgi sayılı kararın, ekte sunulan onaylı suretler ışığında yeniden gözden geçirilmesini Sayın Kurulunuzun bilgilerine arz ve talep ederim."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Huquqiy Tuzoqlar!",
+      "badgeRu": "Ложные друзья · Юридические ловушки!",
+      "title": "arz etmek ≠ shikoyat qilish! · suret ≠ fotosurat! · usul ≠ faqat o‘qitish usuli!",
+      "titleRu": "arz etmek ≠ жаловаться! · suret ≠ фотография! · usul ≠ только методика!",
+      "turkishText": "arz etmek (üst makama saygıyla sunmak)  |  onaylı suret (resmî belge kopyası)  |  usul hatası (işlem ve süreç kuralı ihlali)",
+      "pronunciation": "[ARZ et-mek · o-nay-LI su:-ret · u-SU:L ha-ta:-sı]",
+      "uzExplanation": "1) O‘zbek tilida «arz qilmoq» ko‘pincha shikoyat va nolish ma’nosini beradi; turk rasmiy yozishmasida esa `arz etmek` — shikoyat bo‘lmasa ham, yuqori organga hurmat bilan ma’lumot yoki iltimos taqdim etishdir (`Bilgilerinize arz ederim`). 2) `Suret` o‘zbekcha «surat / rasm» (`fotoğraf / resim`) emas, huquqiy-ma’muriy tilda **hujjat nusxasi** (`onaylı suret`, `aslı gibidir sureti`)! 3) `Usul` huquqda «protsessual tartib» (`usul hatası` — protsedura buzilishi; mazmun esa `esas` deyiladi).",
+      "ruExplanation": "1) В узбекском «arz qilmoq» ассоциируется с жалобой, но в турецком `arz etmek` — вежливая официальная формула представления информации или просьбы вышестоящей инстанции. 2) `Suret` в документах — не «фотография» (`fotoğraf`), а «копия документа» (`onaylı suret`). 3) В праве `usul` — процессуальный порядок (`usul hatası`), в отличие от существа дела (`esas`).",
+      "wrongUzbekTransfer": "Ben şikâyetçi değilim, bu yüzden arz etmek istemiyorum; ekte pasaportumun onaylı fotoğrafını gönderdim. (❌)",
+      "naturalTurkish": "Başvuruma ilişkin destekleyici belgelerin onaylı suretini ekte dikkatinize sunuyor, gereğini bilgilerinize arz ediyorum."
+    }
+  ],
+  "grammarLab": {
+    "title": "Rasmiy rad javobi fe’l zanjiri: değerlendir → değerlendiril → değerlendirileme → değerlendirilememiş → değerlendirilememiştir",
+    "titleRu": "Глагольная цепочка официального отказа: değerlendir → değerlendiril → değerlendirileme → değerlendirilememiş → değerlendirilememiştir",
+    "root": "değerlendir",
+    "rootMeaningUz": "baholamoq, ko‘rib chiqmoq",
+    "rootMeaningRu": "оценивать, рассматривать",
+    "harmonyType": "4-way + 2-way + ünsüz benzeşmesi (ş → t)",
+    "chain": [
+      {
+        "suffix": "-il",
+        "surfaceForm": "değerlendiril",
+        "triggerVowel": "i (ince, düz) → -il (edilgen çatı)",
+        "ruleNoteUz": "Shaxsiy ayblovsiz, xolis korporativ ohang yaratish uchun `-il` majhul nisbat qo‘shimchasi qo‘shiladi: «baholanmoq».",
+        "ruleNoteRu": "Для нейтрального официального тона добавляется пассивный суффикс `-il`: «оцениваться, рассматриваться».",
+        "meaningUz": "baholanmoq, ko‘rib chiqilmoq",
+        "meaningRu": "рассматриваться, оцениваться"
+      },
+      {
+        "suffix": "-eme",
+        "surfaceForm": "değerlendirileme",
+        "triggerVowel": "i (ince) → -(y)eme (yeterlik olumsuz)",
+        "ruleNoteUz": "Imkoniyat fe’lining inkor shakli `-(y)ama/-(y)eme` qo‘shilib, rad etishni «xohlamadik» emas, «mavjud sharoitda imkonsiz bo‘ldi» tarzida yumshatadi.",
+        "ruleNoteRu": "Отрицательная форма возможности `-(y)eme` смягчает отказ: «не смогло быть оценено (ввиду объективных условий)».",
+        "meaningUz": "baholana olmaslik",
+        "meaningRu": "не мочь быть оценённым"
+      },
+      {
+        "suffix": "-miş",
+        "surfaceForm": "değerlendirilememiş",
+        "triggerVowel": "e (ince, düz) → -miş (resmî tespit geçmişi)",
+        "ruleNoteUz": "Rasmiy qaror va bayonnomalarda holatni xolis qayd etuvchi `-miş` o‘tgan zamon qo‘shimchasi ulanadi.",
+        "ruleNoteRu": "В официальных актах и уведомлениях для фиксации принятого решения присоединяется `-miş`.",
+        "meaningUz": "baholana olmagan",
+        "meaningRu": "не смогло получить оценку"
+      },
+      {
+        "suffix": "-tir",
+        "surfaceForm": "değerlendirilememiştir",
+        "triggerVowel": "i (ince, düz) + sert ünsüz «ş» → -tir (bildirme eki)",
+        "ruleNoteUz": "«ş» jarangli emas, jarangsiz (`Fıstıkçı Şahap`) undosh bo‘lgani uchun `-dir` qo‘shimchasi `-tir` ga aylanib rasmiy qaror yakunini beradi.",
+        "ruleNoteRu": "После глухой «ş» (правило `Fıstıkçı Şahap`) предикативный аффикс `-dir` оглушается в `-tir`, завершая официальную формулу.",
+        "meaningUz": "(ijobiy) baholana olmadi (rasmiy rad kesimi)",
+        "meaningRu": "не смогло быть оценено положительно (официальная формула)"
+      }
+    ],
+    "challengePromptUz": "«Arizangiz kvota yetishmasligi sababli mavjud sharoitlar doirasida ijobiy baholana olmadi» rasmiy rad jumlasida to‘g‘ri fe’l va kelishik shaklini tanlang:",
+    "challengePromptRu": "Выберите верную официальную форму отказа для предложения «Ваша заявка не смогла быть оценена положительно в рамках сложившихся условий ввиду нехватки квот»:",
+    "challengeStem": "Başvurunuz, kontenjan yetersizliği nedeniyle mevcut koşullar çerçevesinde olumlu ___.",
+    "challengeOptions": [
+      "değerlendirilememiştir",
+      "değerlendirememiştir",
+      "değerlendirilmemişdir",
+      "değerlendirmemiştir"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "Ega «Başvurunuz» (ariza) bo‘lgani uchun majhul nisbat (`-il`), yumshatuvchi imkonsizlik inkori (`-eme`), rasmiy `-miş` va «ş» dan keyin jarangsiz `-tir` kerak: `değerlendirilememiştir`.",
+    "explanationRu": "При подлежащем «Başvurunuz» требуются пассив (`-il`), отрицательная возможность (`-eme`), официальный перфект `-miş` и оглушённое `-tir`: `değerlendirilememiştir`."
+  },
+  "speaking": {
+    "scenario": "Grant komissiyasi mas’uli bilan qisqa rasmiy uchrashuvda faktik xato yuzasidan vazmin, dalillarga tayangan og‘zaki apellyatsiya pozitsiyasini taqdim etish",
+    "scenarioRu": "Спокойное и аргументированное устное представление апелляционной позиции на официальной встрече с представителем грантовой комиссии по поводу фактической ошибки",
+    "targetPhrase": "İlgi tarihli ve sayılı ret kararını saygıyla inceledim; ancak puan çizelgesinde belgelenebilir bir maddi hata bulunduğu için onaylı suretlerle birlikte yeniden değerlendirme talebimi yasal süre içinde dikkatinize sunuyorum.",
+    "pronunciationGuide": "[il-Gİ ta:-rih-Lİ ve sa-yı-LI ret ka-ra:-rı-nı say-GIY-la in-ce-le-DİM · AN-cak pu-AN çi-zel-ge-sin-de bel-ge-le-ne-bi-LİR bir mad-Dİ: ha-ta: bu-lun-du-u i-çin o-nay-LI su:-ret-LER-le bir-lik-te YE-ni-den de-yer-len-dir-ME ta-le-bi-mi ya-SAL sü-re i-çin-de dik-ka-ti-ni-ZE su-NU-yo-rum]",
+    "meaningUz": "Asos qilib olingan sanali va sonli rad qarorini hurmat bilan ko‘rib chiqdim; biroq ballar jadvalida hujjat bilan tasdiqlanadigan faktik xato mavjudligi sababli tasdiqlangan nusxalar bilan birga qayta baholash haqidagi so‘rovimni qonuniy muddat ichida e’tiboringizga havola etmoqdaman.",
+    "meaningRu": "Я с уважением ознакомился с решением об отказе от указанной даты и номера; однако ввиду наличия документально подтверждаемой фактической ошибки в таблице баллов я в установленный законом срок представляю вашему вниманию ходатайство о пересмотре с приложением заверенных копий.",
+    "roleplayPromptTr": "Başvurunuz seçici kurulun ortak değerlendirmesiyle reddedildi; kararın yeniden gözden geçirilmesini hangi somut hukuki dayanak ve belgelerle talep ediyorsunuz?",
+    "roleplayPromptUz": "Arizangiz saralash komissiyasining umumiy bahosi bilan rad etildi; qarorning qayta ko‘rib chiqilishini qaysi aniq huquqiy asos va hujjatlar bilan talab qilmoqdasiz?",
+    "roleplayPromptRu": "Ваша заявка была отклонена решением отборочной комиссии; на каких конкретных правовых основаниях и документах вы требуете пересмотра решения?",
+    "modelReplies": [
+      "Öncelikle kurulun emeğine saygı duyduğumu belirtmek isterim. Ancak değerlendirme yönetmeliğinin 12. maddesine açıkça aykırı biçimde, sistem kayıt teyit belgesinde yer alan iki uluslararası yayınım puanlamaya dâhil edilmemiştir. Onaylı suretleri ekler listesinde sunuyor, bu maddi hatanın tashih edilerek dosyamın eşit muamele ilkesi gereğince yeniden incelenmesini arz ediyorum.",
+      "Ret bildiriminde eksik belge gerekçesi gösterilmiş; hâlbuki başvuru sırasında sistemin ürettiği teyit belgesi tüm destekleyici belgelerin eksiksiz yüklendiğini kanıtlamaktadır. Hak kaybına ve telafisi güç bir zarara yol açılmaması adına, bu çelişen hususun tarafsız bir incelemeyle giderilmesini ve kararın yeniden gözden geçirilmesini talep ediyorum."
+    ],
+    "tipsUz": [
+      "Og‘zaki apellyatsiyada «Siz xato qildingiz!» emas, shaxssiz va faktik iboralar ishlating: `puanlamaya dâhil edilmemiştir`, `belgelenebilir bir maddi hata bulunmaktadır`.",
+      "Har bir da’voni darhol hujjatga bog‘lang (`teyit belgesi`, `onaylı suret`, `mevzuat hükmü`) va yakunda `arz ederim` bilan hurmatli masofani saqlang."
+    ],
+    "tipsRu": [
+      "В устной апелляции избегайте личных упрёков; опирайтесь на безличные пассивные формулы: `puanlamaya dâhil edilmemiştir`, `belgelenebilir bir maddi hata bulunmaktadır`.",
+      "Каждый аргумент сразу подкрепляйте ссылкой на документ (`teyit belgesi`, `onaylı suret`, `mevzuat hükmü`) и завершайте формулой `arz ederim`."
+    ]
+  },
+  "reading": {
+    "title": "İdari İşlemlerde Gerekçeli Ret, İtiraz Dilekçesinin Mimarisi ve Hukuki Güvenlik İlkesi",
+    "titleRu": "Мотивированный отказ в административных процедурах, архитектура апелляционного заявления и принцип правовой определённости",
+    "passageTr": "Modern kamu yönetimi ve kurumsal hukuk düzeninde bir başvurunun olumsuz sonuçlanması tek başına hukuka aykırılık oluşturmaz; asıl belirleyici olan, bu ret kararının hangi ölçütlere dayanarak ve nasıl bir şeffaf gerekçelendirme ile ilgilisine bildirildiğidir. Üniversiteler, burs komisyonları, meslek odaları veya kamu kurumları; kontenjan yetersizliği, bütçe kısıtı, öncelik sırası, şartları taşımamak, eksik belge, biçimsel eksiklik yahut süre aşımı gibi nesnel sebeplerle bir talebi nazikçe geri çevirebilirler. İyi kaleme alınmış bir resmî ret yazısı, başvuru sahibinin emeğine saygı gösteren edilgen ve ölçülü bir dil kullanır: «Başvurunuz mevcut koşullar çerçevesinde olumlu değerlendirilememiştir» ya da «talebiniz bu dönem itibarıyla karşılanamamaktadır» gibi ifadelerle karar üzülerek bildirilir, gelecek dönem başvurusu için yapıcı bir kapı aralanır ve anlayış için teşekkür edilir. Oysaki nezaket kalıplarının arkasına sığınılarak somut gerekçe sunulmaktan kaçınıldığında, ortaya hukuk devleti ilkeleriyle bağdaşmayan bir «gerekçesiz karar» çıkar; bu durum aynı zamanda başvuru sahibinin denetim ve itiraz hakkını fiilen zedeler.\n\nGerekçesiz veya mevzuat hükmüne açıkça aykırı bir olumsuz yanıtla karşılaşan başvuru sahibinin en etkili hukuki aracı, usulüne uygun biçimde hazırlanmış bir «itiraz dilekçesi»dir. Bu metnin başarısı, öfkeli bir sitem tonundan değil; disiplinli bir belge mimarisinden ve somut kanıt zincirinden doğar. İlk olarak dilekçenin yetkili itiraz merciine veya üst makama hitaben düzenlenmesi ve «İlgi» bölümünde kurumun tarihli bildiriminin, sayılı kararının, kayıt numarasının ve dosya numarasının eksiksiz anılması gerekir. Ardından usul açısından hayati bir eşik olan zamanlama gelir: İtiraz süresi, kararın kurum içinde imzalandığı gün değil, başvuru sahibine resmen ulaştığı «tebliğ tarihi» itibarıyla işlemeye başlar; dolayısıyla hak kaybı ve süre aşımı yaşanmaması için dilekçe mutlaka yasal süre içinde verilerek resmî kayıt altına alınmalıdır.\n\nİtirazın esasına gelindiğinde, dilekçe sahibi itiraz ettiği kusurun hukuki niteliğini doğru adlandırmalıdır. Kurulun zorunlu bir inceleme adımını atlaması veya savunma hakkı tanımaması «usul hatası» iken puan hesaplama yanlışı, belgelenmiş bir yayının çizelgeye hiç aktarılmaması ya da kimlik-tarih kaydının yanlış girilmesi «maddi hata» kapsamına girer; ölçütlerin keyfî uygulama yoluyla tutarsız yorumlanması ise «değerlendirme hatası»dır. İtiraz dilekçesinde bu çelişen hususlar, ilgili mevzuat hükmü ile birlikte hakkaniyet ilkesi, eşit muamele ve ölçülülük ilkesi çerçevesinde soğukkanlılıkla sergilenir. Her iddia mutlaka karşı delil ve destekleyici belge ile desteklenir; başvurunun eksiksiz yapıldığını kanıtlayan teyit belgesi ile belgelerin onaylı sureti, numaralandırılmış bir ekler listesi ve açıklayıcı ek hâlinde dosyaya eklenir. Zira belgelenebilir olmayan hiçbir sözlü beyan idari incelemede bağlayıcı kanıt sayılmaz.\n\nSonuç ve talep bölümü ise metnin hukuki omurgasını tamamlar. Burada maddi hatanın tashih edilmesi, dosyanın tarafsız incelemeyle yeniden gözden geçirilmesi ve hukuka aykırı ret kararının iptali açıkça istenir; resmî yazışma protokolü gereği üst makama «rica ederim» değil, daima «Gereğini bilgilerinize saygılarımla arz ve talep ederim» diye hitap edilir. Hâlbuki bazı başvuru sahipleri dilekçeye «tüm yasal haklarım saklı kalmak kaydıyla» kaydını düşmeyi ihmal ederler. Mademki idari başvuru olumsuz sonuçlandığında karar henüz kesinleşmiş sayılmaz, bu ihtirazi kayıt sayesinde ilgilinin Kamu Denetçiliği Kurumuna başvurma, idare mahkemesinde telafisi güç zarar gerekçesiyle yürütmenin durdurulmasını isteme ve nihai karar öncesinde istinaf dâhil tüm kanun yollarını işletme güvencesi eksiksiz biçimde korunmuş olur. Böylece hem idarenin hukuki güvenilirliği güçlenir hem de vatandaşın hak arama özgürlüğü güvence altında kalır.",
+    "question": {
+      "id": "q_tr_c1_33_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 3-xatboshisiga ko‘ra, «usul hatası», «maddi hata» va «değerlendirme hatası» tushunchalari bir-biridan qanday aniq farqlanadi?",
+      "textRu": "Как, согласно 3-му абзацу текста, точно разграничиваются понятия «usul hatası», «maddi hata» и «değerlendirme hatası»?",
+      "options": [
+        "Majburiy protsedura bosqichini tashlab ketish yoki himoya huquqini bermaslik — «usul hatası»; ball hisoblash xatosi yoki mavjud maqolani jadvalga kiritmaslik — «maddi hata»; mezonlarni o‘zboshimchalik bilan nomutanosib talqin qilish esa — «değerlendirme hatası» dir",
+        "Barcha uchala atama bir xil ma’noni bildirib, faqat «süre aşımı» (muddat o‘tib ketishi) holatlarida qo‘llanadi",
+        "«Maddi hata» faqat budjet yetishmasligini, «usul hatası» esa xat oxirida «arz ederim» o‘rniga «rica ederim» yozilishini anglatadi",
+        "«Değerlendirme hatası» faqat sudning yakuniy «istinaf» bosqichida yuzaga keladigan texnik imlo xatosidir"
+      ],
+      "correctIndex": 0,
+      "explanation": "3-xatboshida har uchala huquqiy xato turi aniq ta’riflangan: majburiy tekshiruv bosqichini o‘tkazib yuborish = `usul hatası`; `puan hesaplama yanlışı` / hujjatni kiritmaslik = `maddi hata`; mezonlarni `keyfî uygulama` bilan nomuvofiq talqin qilish = `değerlendirme hatası`.",
+      "explanationRu": "В 3-м абзаце даны точные определения всех трёх категорий: пропуск обязательного процедурного этапа — `usul hatası`, ошибка подсчёта баллов или невнесение данных — `maddi hata`, произвольное непоследовательное толкование критериев — `değerlendirme hatası`.",
+      "explanations": [
+        "To‘g‘ri! Uchala ma’muriy xato turi 3-xatboshiga 100% mos ravishda ajratilgan.",
+        "Matnda bu uchala tushuncha qat’iy farqlangan, «süre aşımı» esa muddat qoidasiga taalluqlidir.",
+        "«Maddi hata» moliyaviy budjet yetishmasligi (`bütçe kısıtı`) emas, balki faktik/hisob-kitob xatosidir!",
+        "«Değerlendirme hatası» komissiyaning baholash mezonlarini nomuvofiq qo‘llashidir, sud imlo xatosi emas."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_33_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "1- va 2-xatboshilarga ko‘ra, rasmiy rad javobida xushmuomalalik va e’tiroz muddati haqida qaysi xulosa to‘g‘ri?",
+        "textRu": "Какой вывод о вежливости официального отказа и сроке обжалования верен согласно 1-му и 2-му абзацам?",
+        "options": [
+          "Xushmuomala majhul iboralar ortiga yashirinib aniq sabab ko‘rsatmaslik huquq davlatiga zid «gerekçesiz karar» yaratadi; e’tiroz muddati esa qaror muassasada imzolangan kundan emas, ariza egasiga rasman yetib kelgan «tebliğ tarihi» dan boshlanadi",
+          "Agar rad xatida «üzülerek bildiririz» va «anlayışınız için teşekkür ederiz» deb yozilgan bo‘lsa, muassasa hech qanday rad etish asosini ko‘rsatishga majbur emas",
+          "E’tiroz muddati ariza topshirilgan kundan boshlab hisoblanadi va «İlgi» satrida qaror raqamini ko‘rsatish ixtiyoriy hisoblanadi",
+          "Rasmiy rad xatida xushmuomala bo‘lish uchun har doim faol shaxsiy ohang («Biz sizin dosyanızı beğenmedik») ishlatilishi shart"
+        ],
+        "correctIndex": 0,
+        "explanation": "1-xatboshi oxirida xushmuomalalik ortiga yashirinib `somut gerekçe` bermaslik `gerekçesiz karar` yaratishi, 2-xatboshi oxirida esa `itiraz süresi` aynan `tebliğ tarihi` dan boshlanishi ko‘rsatilgan.",
+        "explanationRu": "В конце 1-го абзаца отмечено, что вежливость не заменяет мотивировки (`gerekçesiz karar`), а во 2-м — что срок обжалования начинается именно с `tebliğ tarihi`.",
+        "explanations": [
+          "To‘g‘ri! Ikkala tamoyil matndagi huquqiy asoslarga benuqson mos keladi.",
+          "1-xatboshida aynan buning aksi — sababsiz rad etish huquq davlati tamoyiliga zid ekani yozilgan.",
+          "2-xatboshida `İlgi` satri majburiy ekani va muddat `tebliğ tarihi` dan boshlanishi aniq qayd etilgan.",
+          "1-xatboshida rad xatida shaxsiy ayblov emas, xolis majhul til (`olumlu değerlendirilememiştir`) qo‘llanishi yozilgan."
+        ]
+      },
+      {
+        "id": "q_tr_c1_33_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "4-xatboshiga ko‘ra, e’tiroz arizasida «tüm yasal haklarım saklı kalmak kaydıyla» qaydini kiritish qanday amaliy huquqiy kafolatni saqlab qoladi?",
+        "textRu": "Какую практическую правовую гарантию, согласно 4-му абзацу, сохраняет оговорка «tüm yasal haklarım saklı kalmak kaydıyla» в апелляционном заявлении?",
+        "options": [
+          "Ma’muriy e’tiroz salbiy yakunlangan taqdirda Ombudsman (Kamu Denetçiliği Kurumu) ga murojaat qilish, ma’muriy sudda qoplab bo‘lmas zarar asosi bilan ijroni to‘xtatib turishni (`yürütmenin durdurulması`) so‘rash hamda `istinaf` kabi barcha qonuniy shikoyat yo‘llaridan foydalanish kafolatini",
+          "Ariza egasiga hech qanday tasdiqlovchi hujjat va `onaylı suret` taqdim etmasdan avtomatik stipendiya olish huquqini",
+          "Muassasaga qonuniy muddat tugagandan keyin ham qarorni sababsiz o‘zgartirish vakolatini",
+          "Yuqori organga yozilgan xatni «rica ederim» iborasi bilan yakunlash ruxsatini"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshining oxirgi jumlasida ushbu qayd (`ihtirazi kayıt`) Ombudsman, ma’muriy sudda `yürütmenin durdurulması` va `istinaf` dâhil barcha `kanun yolları` ni himoya qilishi aniq bayon etilgan.",
+        "explanationRu": "В последнем предложении 4-го абзаца указано, что эта оговорка защищает право обратиться к омбудсмену, ходатайствовать в административном суде о приостановлении исполнения и использовать все инстанции, включая `istinaf`.",
+        "explanations": [
+          "To‘g‘ri! 4-xatboshidagi barcha huquqiy kafolatlar to‘liq va aniq sanab o‘tilgan.",
+          "3-xatboshida har bir da’vo `karşı delil` va `onaylı suret` bilan asoslanishi shartligi aytilgan.",
+          "Bu qayd muassasa emas, ariza egasining qonuniy himoya huquqlarini asraydi.",
+          "Yuqori organga doim `arz ve talep ederim` yoziladi, bu qayd uni o‘zgartirmaydi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_33_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "Rasmiy e’tiroz arizasining (apellyatsiya xatining) yakuniy talab jumlasini turk ma’muriy-huquqiy uslubiga 100% mos sintaktik tartibda yig‘ing («Asos qilib olingan sanali va sonli qarordagi faktik xatoning rasman tuzatilishini hamda arizamning qayta ko‘rib chiqilishini barcha qonuniy huquqlarim saqlangan holda hurmat bilan arz va talab etaman»):",
+      "textRu": "Соберите итоговое просительное предложение официального апелляционного заявления в верном синтаксическом порядке:",
+      "orderedTokens": [
+        "İlgi tarihli ve sayılı karardaki",
+        "belgelenebilir maddi hatanın tashih edilerek",
+        "başvurumun eşit muamele ilkesi gereğince",
+        "yeniden gözden geçirilmesini tüm yasal haklarım saklı kalmak kaydıyla",
+        "bilgilerinize saygılarımla arz ve talep ederim"
+      ],
+      "acceptedAnswers": [
+        "İlgi tarihli ve sayılı karardaki belgelenebilir maddi hatanın tashih edilerek başvurumun eşit muamele ilkesi gereğince yeniden gözden geçirilmesini tüm yasal haklarım saklı kalmak kaydıyla bilgilerinize saygılarımla arz ve talep ederim.",
+        "İlgi tarihli ve sayılı karardaki belgelenebilir maddi hatanın tashih edilerek başvurumun eşit muamele ilkesi gereğince yeniden gözden geçirilmesini tüm yasal haklarım saklı kalmak kaydıyla bilgilerinize saygılarımla arz ve talep ederim"
+      ],
+      "explanation": "Rasmiy apellyatsiya yakuni avval bahsli qarorga havola (`İlgi tarihli ve sayılı karardaki`), so‘ng ravishdoshli talab (`...maddi hatanın tashih edilerek`), asosiy tushum kelishigidagi maqsad (`başvurumun ... yeniden gözden geçirilmesini`), huquqiy shart (`tüm yasal haklarım saklı kalmak kaydıyla`) va nihoyat yuqori organga xos rasmiy kesim (`bilgilerinize saygılarımla arz ve talep ederim`) tartibida tuziladi.",
+      "explanationRu": "Итоговая формула апелляции строится строго по порядку: ссылка на решение (`İlgi tarihli ve sayılı karardaki`), деепричастный оборот об исправлении (`...tashih edilerek`), основное требование в винительном падеже (`başvurumun ... yeniden gözden geçirilmesini`), правовая оговорка и заключительный глагол `arz ve talep ederim`.",
+      "wrongFeedback": "Gapni «İlgi tarihli ve sayılı karardaki» bilan boshlang, so‘ng «...tashih edilerek», «başvurumun eşit muamele ilkesi gereğince», «yeniden gözden geçirilmesini ... kaydıyla» va oxirida «bilgilerinize saygılarımla arz ve talep ederim» ni qo‘ying.",
+      "wrongFeedbackRu": "Начните с «İlgi tarihli ve sayılı karardaki», далее поставьте «...tashih edilerek», «başvurumun eşit muamele ilkesi gereğince», «yeniden gözden geçirilmesini ... kaydıyla» и завершите «bilgilerinize saygılarımla arz ve talep ederim»."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_33_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "Universitet yoki stipendiya saralash komissiyasining «eksik belge» yoki «puan hesaplama yanlışı» sababli chiqargan rad qarori ustidan kamida 200 so‘zlik C1 darajadagi rasmiy e’tiroz arizasi (`Gerekçeli İtiraz Dilekçesi`) yozing. Matningizda yuqori idora sarlavhasi, `İlgi`, `Konu`, `tebliğ tarihi`, `yasal süre içinde`, `maddi hata`, `mevzuat hükmü`, `hakkaniyet ilkesi / eşit muamele`, `onaylı suret`, `tashih`, `kararın iptali`, `tüm yasal haklarım saklı kalmak kaydıyla`, `arz ve talep ederim` yakuni hamda raqamlangan `Ekler` ro‘yxati bo‘lishi shart.",
+      "textRu": "Напишите официальное апелляционное заявление (`Gerekçeli İtiraz Dilekçesi`) уровня C1 объёмом не менее 200 слов об обжаловании решения комиссии об отказе из-за ошибочной ссылки на недостающий документ или ошибки подсчёта баллов. Обязательно включите адресат, строки `İlgi` и `Konu`, ссылки на `tebliğ tarihi`, `yasal süre içinde`, `maddi hata`, `mevzuat hükmü`, `hakkaniyet ilkesi / eşit muamele`, `onaylı suret`, `tashih`, `kararın iptali`, оговорку о сохранении законных прав, концовку `arz ve talep ederim` и нумерованный список `Ekler`.",
+      "contextSnippet": "Dilekçe shabloni: [YETKİLİ KURUL BAŞKANLIĞINA] → İlgi / Konu → 1. Olay ve Tebliğ Tarihi → 2. Maddi Hata ve Hukuki Dayanak (karşı delil, mevzuat hükmü, hakkaniyet ilkesi) → 3. Sonuç ve Talep (tashih, kararın iptali, yasal hakları saklı tutma, arz ve talep ederim) → Ekler Listesi.",
+      "sampleResponse": "BİLİMSEL ARAŞTIRMA BURSLARI DEĞERLENDİRME KOMİSYONU BAŞKANLIĞINA\n\nİlgi: 14.11.2026 tarihli ve 2026/418 sayılı bildirim (Dosya No: 2026-DR-0942).\nKonu: Araştırma bursu başvuru reddine ilişkin karardaki maddi hatanın tashih edilmesi, başvurunun yeniden gözden geçirilmesi ve ret kararının iptali talebidir.\n\nSayın Başkanlık,\n\nİlgi tarihli ve sayılı bildirim 18.11.2026 tebliğ tarihinde tarafıma ulaşmış olup söz konusu yazıda doktora araştırma bursu başvurumun yetersiz puan ve eksik belge gerekçesiyle olumlu değerlendirilemediği bildirilmiştir. Hak kaybına uğramamak adına, 15 günlük yasal süre içinde somut gerekçelerimi ve destekleyici belgelerimi yüksek dikkatinize sunmaktayım.\n\nİlk olarak, ret gerekçesinde eksik olduğu öne sürülen uluslararası hakemli dergi yayınlarım başvuru ekranına eksiksiz yüklenmiştir; ekte sunduğum resmî kayıt ve teyit belgesi bu hususu açıkça kanıtlamaktadır. Hâlbuki değerlendirme çizelgesinde bu iki makale kapsam dışı bırakılmış ve doğrudan bir puan hesaplama yanlışı doğmuştur. İkinci olarak, Burs Yönetmeliği'nin 12. maddesi uyarınca hakemli yayınlara tanınması zorunlu olan 15 ek puanın hesaplanmaması, ilgili mevzuat hükmüne açıkça aykırı olduğu gibi hakkaniyet ilkesi ve eşit muamele gereklilikleriyle de bağdaşmamaktadır. Mademki bu çelişen husus belgelenebilir karşı delillerle ortadadır, mevcut ret kararının kesinleşmesi hâlinde akademik takvimim bakımından telafisi güç zarar doğacaktır.\n\nYukarıda arz edilen haklı gerekçelerle, dosyamdaki maddi hatanın tashih edilmesini, başvurumun ekte sunulan onaylı suretler ışığında tarafsız incelemeyle yeniden değerlendirilmesini ve ilgi sayılı ret kararının iptalini, kamu denetçiliği ile idari yargı nezdindeki tüm yasal haklarım saklı kalmak kaydıyla bilgilerinize saygılarımla arz ve talep ederim.\n\nEkler:\n1. Başvuru sistemine ait resmî teyit belgesi (1 sayfa)\n2. İki uluslararası hakemli makalenin onaylı sureti (24 sayfa)\n3. Puan hesaplama farkını gösteren açıklayıcı ek çizelge (2 sayfa)",
+      "rubricCriteria": [
+        {
+          "id": "c1_33_w_c1",
+          "labelUz": "Kamida 200 ta turkcha so‘z hamda to‘liq turk `dilekçe` formati (Sarlavha, İlgi, Konu, asoslash, talab, Ekler ro‘yxati)",
+          "labelRu": "Минимум 200 турецких слов и полная протокольная структура турецкого `dilekçe` (шапка, İlgi, Konu, обоснование, требование, Ekler)"
+        },
+        {
+          "id": "c1_33_w_c2",
+          "labelUz": "`tebliğ tarihi`, `yasal süre içinde`, `maddi hata`, `mevzuat hükmü`, `hakkaniyet ilkesi`, `onaylı suret`, `tashih`, `kararın iptali` va `telafisi güç zarar` atamalari aniq huquqiy kontekstda qo‘llangan",
+          "labelRu": "В юридически точном контексте употреблены `tebliğ tarihi`, `yasal süre içinde`, `maddi hata`, `mevzuat hükmü`, `hakkaniyet ilkesi`, `onaylı suret`, `tashih`, `kararın iptali`, `telafisi güç zarar`"
+        },
+        {
+          "id": "c1_33_w_c3",
+          "labelUz": "Hissiy ayblovlardan xoli vazmin uslub, «tüm yasal haklarım saklı kalmak kaydıyla» qaydi hamda yuqori idoraga xos «arz ve talep ederim» yakuni bajarilgan",
+          "labelRu": "Выдержан беспристрастный тон, включена оговорка о сохранении законных прав и верная концовка «arz ve talep ederim»"
+        },
+        {
+          "id": "c1_33_w_c4",
+          "labelUz": "TDK imlosi (`resmî`, `hâlbuki`, `mademki`, `kapsam dışı`, nuqtali vergul) xatosiz saqlangan",
+          "labelRu": "Безошибочно соблюдена орфография TDK (`resmî`, `hâlbuki`, `mademki`, `kapsam dışı`, точка с запятой)"
+        }
+      ],
+      "explanation": "Namunaviy apellyatsiya arizasi 245 dan ortiq so‘zdan iborat bo‘lib, haqiqiy turk ma’muriy huquqi amaliyotidagi `Gerekçeli İtiraz Dilekçesi` formatini (İlgi, Konu, tebliğ tarihi, maddi hata, mevzuat hükmü, karşı delil, onaylı suret, tashih, kararın iptali, arz ve talep ederim, Ekler) benuqson aks ettirgan.",
+      "explanationRu": "Образец апелляционного заявления объёмом свыше 245 слов безупречно воспроизводит реальный формат турецкого административного `Gerekçeli İtiraz Dilekçesi`."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_33_trap",
+      "skillDomain": "writing",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba grant komissiyasiga yozgan apellyatsiya xatining yakunida uchta xatoga yo‘l qo‘ydi (yuqori organga `rica ederim` ishlatish, «tasdiqlangan nusxa» o‘rniga `onaylı fotoğraf` yozish hamda `resmi / halbuki` TDK imlo xatosi). Barcha xatolar to‘g‘ri tuzatilgan variantni tanlang:",
+      "textRu": "Учащийся допустил три ошибки в заключении апелляционного письма (`rica ederim` в вышестоящую инстанцию, `onaylı fotoğraf` вместо заверенной копии и орфография TDK `resmi / halbuki`). Выберите полностью правильный вариант:",
+      "sentenceWithError": "Başvurumda eksik belge bulunmamaktadır, halbuki resmi teyit belgesi ile diplomamın onaylı fotoğrafını ekte sunuyor; kararın yeniden incelenmesini Kurulunuzdan rica ederim.",
+      "options": [
+        "Başvurumda eksik belge bulunmamaktadır; hâlbuki resmî teyit belgesi ile diplomamın onaylı suretini ekte sunuyor, kararın yeniden gözden geçirilmesini Kurulunuzun bilgilerine arz ve talep ederim.",
+        "Başvurumda eksik belge bulunmamaktadır; hâlbuki resmî teyit belgesi ile diplomamın onaylı suretini ekte sunuyor, kararın yeniden gözden geçirilmesini Kurulunuzdan rica ederim.",
+        "Başvurumda eksik belge bulunmamaktadır; halbuki resmi teyit belgesi ile diplomamın onaylı fotoğrafını ekte sunuyor, kararın yeniden gözden geçirilmesini Kurulunuzun bilgilerine arz ederim.",
+        "Başvurumda eksik belge bulunmamaktadır; oysa ki resmî teyit belgesi ile diplomamın fotoğraf suretini ekte sunuyor, kararın iptalini rica ve talep ederim."
+      ],
+      "correctIndex": 0,
+      "explanation": "Uchta tuzatish: 1) yuqori komissiyaga `rica ederim` emas, `arz ve talep ederim` yoziladi; 2) hujjatning tasdiqlangan nusxasi = `onaylı suret` (`fotoğraf` emas!); 3) TDK imlosi bo‘yicha `hâlbuki` va `resmî` uzaytirish belgisi bilan yoziladi.",
+      "explanationRu": "Три исправления: 1) в адрес комиссии пишется `arz ve talep ederim`, а не `rica ederim`; 2) заверенная копия = `onaylı suret`; 3) по TDK — `hâlbuki` и `resmî` с циркумфлексом.",
+      "explanations": [
+        "To‘g‘ri! Barcha protokol qoidalari (`arz ve talep ederim`, `onaylı suret`) va TDK imlosi (`hâlbuki`, `resmî`) benuqson tuzatilgan.",
+        "Yuqori organga hanuz `rica ederim` yozilgan — bu rasmiy yozishma iyerarxiyasini buzadi.",
+        "`Halbuki`, `resmi` va `onaylı fotoğraf` xatolari tuzatilmagan.",
+        "`Oysa ki` qo‘shib (`oysaki`) yozilishi shart, `fotoğraf sureti` g‘aliz va yuqori organga `rica` ishlatilmaydi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_33_001",
+      "lemma": "ret kararı",
+      "pos": "tamlama",
+      "uz": "rad etish qarori",
+      "ru": "решение об отказе",
+      "exampleTr": "Komisyon tarafından verilen ret kararı yasal gerekçeleriyle birlikte başvuru sahibine yazılı olarak bildirildi.",
+      "exampleUz": "Komissiya tomonidan qabul qilingan rad etish qarori qonuniy asoslari bilan birga ariza beruvchiga yozma ravishda ma’lum qilindi.",
+      "exampleRu": "Принятое комиссией решение об отказе было направлено заявителю в письменной форме с указанием правовых оснований.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_002",
+      "lemma": "ret gerekçesi",
+      "pos": "tamlama",
+      "uz": "rad etish asosi (sababi)",
+      "ru": "основание для отказа",
+      "exampleTr": "Şeffaf bir idari işlemde ret gerekçesi muğlak ifadelerle geçiştirilmeden somut mevzuat maddesine dayandırılmalıdır.",
+      "exampleUz": "Shaffof ma’muriy jarayonda rad etish asosi noaniq iboralar bilan cheklanmasdan aniq qonunchilik moddasiga tayangan bo‘lishi kerak.",
+      "exampleRu": "В прозрачной административной процедуре основание для отказа должно опираться на конкретную норму закона, а не на расплывчатые формулировки.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_003",
+      "lemma": "olumsuz yanıt",
+      "pos": "tamlama",
+      "uz": "salbiy (rad) javob",
+      "ru": "отрицательный ответ, отказ",
+      "exampleTr": "Kurumsal nezaket gereği olumsuz yanıt yazılarında dahi başvuru sahibinin emeğine saygı gösteren ölçülü bir dil kullanılır.",
+      "exampleUz": "Korporativ odobga ko‘ra hatto salbiy javob xatlarida ham ariza beruvchining mehnatiga hurmat bildiruvchi bosiq til qo‘llanadi.",
+      "exampleRu": "Согласно деловому этикету даже в письмах с отрицательным ответом используется сдержанный тон, выражающий уважение к труду заявителя.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_004",
+      "lemma": "olumsuz değerlendirmek",
+      "pos": "fiil",
+      "uz": "salbiy baholamoq",
+      "ru": "дать отрицательную оценку, отклонить",
+      "exampleTr": "Araştırma önerisi yöntem bölümündeki belirsizlikler nedeniyle proje kurulu tarafından bu dönem için olumsuz değerlendirildi.",
+      "exampleUz": "Tadqiqot taklifi metodologiya bo‘limidagi noaniqliklar sababli loyiha kengashi tomonidan ushbu davr uchun salbiy baholandi.",
+      "exampleRu": "Из-за неясностей в разделе методологии проектная комиссия дала отрицательную оценку заявке в текущем цикле.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_005",
+      "lemma": "kabul görmemek",
+      "pos": "fiil",
+      "uz": "qabul qilinmaslik, ma’qullanmaslik",
+      "ru": "не быть принятым, не получить одобрения",
+      "exampleTr": "Belgelerle desteklenmeyen sözlü itirazlar yönetmelik uyarınca resmî inceleme sürecinde kabul görmemektedir.",
+      "exampleUz": "Hujjatlar bilan tasdiqlanmagan og‘zaki e’tirozlar nizomga muvofiq rasmiy tekshiruv jarayonida qabul qilinmaydi.",
+      "exampleRu": "Устные возражения, не подкреплённые документами, согласно регламенту не принимаются в официальной процедуре рассмотрения.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_006",
+      "lemma": "uygun görülmemek",
+      "pos": "fiil",
+      "uz": "maqsadga muvofiq deb topilmaslik",
+      "ru": "быть признанным нецелесообразным / неподходящим",
+      "exampleTr": "Ek süre talebiniz proje takvimindeki kesin teslim yükümlülükleri nedeniyle ne yazık ki uygun görülmemiştir.",
+      "exampleUz": "Qo‘shimcha muddat haqidagi so‘rovingiz loyiha jadvalidagi qat’iy topshirish majburiyatlari tufayli afsuski maqsadga muvofiq deb topilmadi.",
+      "exampleRu": "К сожалению, ваша просьба о продлении срока не была признана возможной ввиду жёстких обязательств по графику проекта.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_007",
+      "lemma": "değerlendirmeye alınmamak",
+      "pos": "fiil",
+      "uz": "ko‘rib chiqishga qabul qilinmaslik",
+      "ru": "не приниматься к рассмотрению",
+      "exampleTr": "İlan edilen son tarihten sonra ulaşan başvurular sistem tarafından otomatik olarak kapatıldığı için değerlendirmeye alınmaz.",
+      "exampleUz": "E’lon qilingan oxirgi muddatdan keyin kelib tushgan arizalar tizim tomonidan avtomatik yopilgani bois ko‘rib chiqishga qabul qilinmaydi.",
+      "exampleRu": "Заявки, поступившие после установленного крайнего срока, не принимаются к рассмотрению, поскольку система закрывает приём автоматически.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_008",
+      "lemma": "üzülerek bildirmek",
+      "pos": "ifade",
+      "uz": "afsus bilan ma’lum qilmoq",
+      "ru": "с сожалением сообщать",
+      "exampleTr": "Bu dönemdeki yoğun başvuru sayısı nedeniyle burs talebinizi karşılayamadığımızı üzülerek bildiririz.",
+      "exampleUz": "Ushbu davrdagi arizalar sonining ko‘pligi sababli stipendiya so‘rovingizni qondira olmasligimizni afsus bilan ma’lum qilamiz.",
+      "exampleRu": "С сожалением сообщаем, что из-за большого числа заявок в этом периоде мы не можем удовлетворить ваш запрос на стипендию.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_009",
+      "lemma": "karşılanamamak",
+      "pos": "fiil",
+      "uz": "qondirila olmaslik (talab yoki ehtiyoj)",
+      "ru": "не мочь быть удовлетворённым (о запросе)",
+      "exampleTr": "Mevcut teknik kapasite sınırları göz önüne alındığında tüm katılımcıların aynı anda laboratuvar kullanma isteği karşılanamamaktadır.",
+      "exampleUz": "Mavjud texnik quvvat cheklovlari inobatga olinganda, barcha ishtirokchilarning bir vaqtda laboratoriyadan foydalanish istagi qondirila olmaydi.",
+      "exampleRu": "С учётом текущих технических ограничений запрос всех участников на одновременное использование лаборатории не может быть удовлетворён.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_010",
+      "lemma": "mevcut koşullar çerçevesinde",
+      "pos": "ifade",
+      "uz": "mavjud shart-sharoitlar doirasida",
+      "ru": "в рамках сложившихся условий",
+      "exampleTr": "Mevcut koşullar çerçevesinde sözleşme bedelinde ek bir indirim yapılması kurumumuz açısından mümkün görünmemektedir.",
+      "exampleUz": "Mavjud shart-sharoitlar doirasida shartnoma qiymatiga qo‘shimcha chegirma berish muassasamiz uchun imkonsiz ko‘rinmoqda.",
+      "exampleRu": "В рамках сложившихся условий предоставление дополнительной скидки к стоимости контракта не представляется возможным для нашего учреждения.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_011",
+      "lemma": "kontenjan yetersizliği",
+      "pos": "tamlama",
+      "uz": "kvota (o‘rin) yetishmasligi",
+      "ru": "нехватка квот / мест",
+      "exampleTr": "Başvurunuz gerekli akademik nitelikleri taşısa da kontenjan yetersizliği sebebiyle yedek listeye alınmıştır.",
+      "exampleUz": "Arizangiz zarur akademik talablarga javob bersa-da, kvota yetishmasligi sababli zaxira ro‘yxatiga kiritildi.",
+      "exampleRu": "Хотя ваша заявка соответствует академическим требованиям, из-за нехватки мест она включена в резервный список.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_012",
+      "lemma": "şartları taşımamak",
+      "pos": "ifade",
+      "uz": "belgilangan shartlarga javob bermaslik",
+      "ru": "не соответствовать требованиям",
+      "exampleTr": "Ön inceleme sonucunda yabancı dil yeterliliği yönünden ilan şartlarını taşımayan adaylara gerekçeli bildirim gönderildi.",
+      "exampleUz": "Dastlabki tekshiruv natijasida chet tili darajasi bo‘yicha e’lon shartlariga javob bermagan nomzodlarga asoslangan xabarnoma yuborildi.",
+      "exampleRu": "По итогам предварительной проверки кандидатам, не соответствующим требованиям по уровню иностранного языка, были направлены мотивированные уведомления.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_013",
+      "lemma": "eksik belge",
+      "pos": "tamlama",
+      "uz": "yetishmayotgan (to‘liq bo‘lmagan) hujjat",
+      "ru": "недостающий документ",
+      "exampleTr": "Başvuru dosyasındaki eksik belge uyarısı adaylara beş iş günü içinde tamamlama fırsatı tanıyacak şekilde iletilmelidir.",
+      "exampleUz": "Ariza hujjatlaridagi yetishmayotgan hujjat haqidagi ogohlantirish nomzodlarga besh ish kuni ichida to‘ldirish imkonini beradigan tarzda yuborilishi lozim.",
+      "exampleRu": "Уведомление о недостающем документе в пакете заявки должно направляться с предоставлением пяти рабочих дней на его досылку.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_014",
+      "lemma": "usul hatası",
+      "pos": "tamlama",
+      "uz": "protsessual (tartib-qoida) xatosi",
+      "ru": "процедурная ошибка, нарушение процедуры",
+      "exampleTr": "İtiraz dilekçesinde kararın yalnızca esası değil, oylama sırasında yapılan açık usul hatası da ayrıntılarıyla ortaya konuldu.",
+      "exampleUz": "E’tiroz arizasida qarorning nafaqat mazmuni, balki ovoz berish chog‘ida yo‘l qo‘yilgan ochiq tartib-qoida xatosi ham batafsil bayon qilindi.",
+      "exampleRu": "В апелляционной жалобе подробно изложено не только несогласие по существу, но и явная процедурная ошибка, допущенная при голосовании.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_015",
+      "lemma": "biçimsel eksiklik",
+      "pos": "tamlama",
+      "uz": "shakliy kamchilik, rasmiylashtirish nuqsoni",
+      "ru": "формальный недостаток",
+      "exampleTr": "Tarih ve imza eksikliği gibi giderilebilir bir biçimsel eksiklik yüzünden başvurunun doğrudan reddedilmesi hakkaniyete aykırı bulundu.",
+      "exampleUz": "Sana va imzo yo‘qligi kabi bartaraf etilishi mumkin bo‘lgan shakliy kamchilik tufayli arizani darhol rad etish adolatga zid deb topildi.",
+      "exampleRu": "Прямой отказ в заявке из-за устранимого формального недостатка, такого как отсутствие даты и подписи, был признан несправедливым.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_016",
+      "lemma": "süre aşımı",
+      "pos": "tamlama",
+      "uz": "muddatdan o‘tib ketish",
+      "ru": "пропуск срока, превышение срока",
+      "exampleTr": "Sistemdeki teknik kesinti belgelenebildiği için başvurudaki iki saatlik gecikme süre aşımı olarak değerlendirilmedi.",
+      "exampleUz": "Tizimdagi texnik uzilish hujjat bilan tasdiqlangani sababli ariza topshirishdagi ikki soatlik kechikish muddatdan o‘tish deb hisoblanmadi.",
+      "exampleRu": "Поскольку технический сбой системы удалось документально подтвердить, двухчасовая задержка подачи не была сочтена пропуском срока.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_017",
+      "lemma": "başvuru reddi",
+      "pos": "tamlama",
+      "uz": "arizaning rad etilishi",
+      "ru": "отклонение заявки",
+      "exampleTr": "Vize veya burs sürecinde başvuru reddi ile karşılaşan adayların hangi yolla itiraz edebileceği karar metninde açıkça yer almalıdır.",
+      "exampleUz": "Viza yoki stipendiya jarayonida arizasi rad etilgan nomzodlar qaysi tartibda e’tiroz bildira olishi qaror matnida aniq ko‘rsatilishi shart.",
+      "exampleRu": "В тексте решения об отклонении заявки на визу или стипендию должен быть чётко указан порядок обжалования.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_018",
+      "lemma": "bütçe kısıtı",
+      "pos": "tamlama",
+      "uz": "budjet cheklovi",
+      "ru": "бюджетное ограничение",
+      "exampleTr": "Projenizin toplumsal faydası yüksek bulunmakla birlikte bu mali yıldaki bütçe kısıtı sebebiyle fon aktarımı onaylanamamıştır.",
+      "exampleUz": "Loyihangizning ijtimoiy foydasi yuqori baholangan bo‘lsa-da, ushbu moliya yilidagi budjet cheklovi sababli mablag‘ ajratish tasdiqlanmadi.",
+      "exampleRu": "Несмотря на высокую социальную значимость вашего проекта, выделение финансирования не было одобрено из-за бюджетных ограничений текущего года.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_019",
+      "lemma": "öncelik sırası",
+      "pos": "tamlama",
+      "uz": "ustuvorlik tartibi",
+      "ru": "порядок приоритетности, очерёдность",
+      "exampleTr": "Destek programında kaynaklar daha önce hibe almamış bölgesel girişimlere öncelik sırası tanınarak dağıtılmaktadır.",
+      "exampleUz": "Qo‘llab-quvvatlash dasturida mablag‘lar avval grant olmagan hududiy tashabbuslarga ustuvorlik tartibi berilgan holda taqsimlanadi.",
+      "exampleRu": "В программе поддержки ресурсы распределяются с предоставлением приоритета региональным инициативам, ранее не получавшим грантов.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_020",
+      "lemma": "seçici kurul",
+      "pos": "tamlama",
+      "uz": "saralash komissiyasi",
+      "ru": "отборочная комиссия",
+      "exampleTr": "Seçici kurul bütün dosyaları kimlik bilgileri gizlenmiş olarak inceledikten sonra nihai listeyi gerekçeli tutanakla açıkladı.",
+      "exampleUz": "Saralash komissiyasi barcha hujjatlarni shaxsiy ma’lumotlari yashirilgan holda o‘rganib chiqqach, yakuniy ro‘yxatni asoslangan bayonnoma bilan e’lon qildi.",
+      "exampleRu": "Отборочная комиссия рассмотрела все досье в обезличенном виде и обнародовала итоговый список вместе с мотивированным протоколом.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_021",
+      "lemma": "değerlendirme komisyonu",
+      "pos": "tamlama",
+      "uz": "baholash komissiyasi",
+      "ru": "оценочная комиссия",
+      "exampleTr": "Değerlendirme komisyonu tarafından hazırlanan puan çizelgesinde ikinci kriterin yanlış katsayıyla çarpıldığı fark edildi.",
+      "exampleUz": "Baholash komissiyasi tomonidan tuzilgan ball jadvalida ikkinchi mezon noto‘g‘ri koeffitsiyentga ko‘paytirilgani aniqlandi.",
+      "exampleRu": "В оценочной ведомости, составленной оценочной комиссией, обнаружилось умножение второго критерия на неверный коэффициент.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_022",
+      "lemma": "yetersiz bulunmak",
+      "pos": "fiil",
+      "uz": "yetarli emas deb topilmoq",
+      "ru": "быть признанным недостаточным",
+      "exampleTr": "İlk aşamada sunulan denklik belgesi kurum tarafından yetersiz bulunduğu için başvuru sahibi ek transkript iletmek zorunda kaldı.",
+      "exampleUz": "Dastlabki bosqichda taqdim etilgan ekvivalentlik hujjati muassasa tomonidan yetarli emas deb topilgani bois arizachi qo‘shimcha transkript yuborishga majbur bo‘ldi.",
+      "exampleRu": "Поскольку представленное на первом этапе свидетельство об эквивалентности было признано недостаточным, заявителю пришлось направить дополнительный транскрипт.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_023",
+      "lemma": "gelecek dönem başvurusu",
+      "pos": "tamlama",
+      "uz": "keyingi davr uchun ariza",
+      "ru": "заявка на следующий период",
+      "exampleTr": "Kurum reddedilen adaylarla geri bildirim raporunu paylaşarak gelecek dönem başvurusu için dosyalarını güçlendirme çağrısında bulundu.",
+      "exampleUz": "Muassasa rad etilgan nomzodlarga tahliliy xulosa taqdim etib, keyingi davr arizasi uchun hujjatlarini kuchaytirishga chaqirdi.",
+      "exampleRu": "Учреждение направило отклонённым кандидатам отчёт с обратной связью и предложило усилить досье для заявки на следующий период.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_024",
+      "lemma": "anlayışınız için teşekkür ederiz",
+      "pos": "ifade",
+      "uz": "tushunganingiz uchun tashakkur bildiramiz",
+      "ru": "благодарим вас за понимание",
+      "exampleTr": "Mevzuat sınırları nedeniyle talebinizi yerine getiremediğimizi bildirir, anlayışınız için teşekkür ederiz.",
+      "exampleUz": "Qonunchilik doirasidagi cheklovlar sababli so‘rovingizni bajara olmasligimizni ma’lum qilib, tushunganingiz uchun tashakkur bildiramiz.",
+      "exampleRu": "Сообщаем, что в силу законодательных ограничений не можем удовлетворить ваш запрос, и благодарим вас за понимание.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_025",
+      "lemma": "nazikçe geri çevirmek",
+      "pos": "ifade",
+      "uz": "xushmuomalalik bilan rad etmoq",
+      "ru": "вежливо отклонить",
+      "exampleTr": "Akademik takvimi son derece yoğun olan profesör ek hakemlik davetini alternatif bir uzman önererek nazikçe geri çevirdi.",
+      "exampleUz": "Akademik jadvali nihoyatda tig‘iz bo‘lgan professor qo‘shimcha taqrizchilik taklifini muqobil mutaxassis tavsiya etgan holda xushmuomalalik bilan rad etdi.",
+      "exampleRu": "Профессор с крайне плотным академическим графиком вежливо отклонил приглашение выступить рецензентом, предложив альтернативного эксперта.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_026",
+      "lemma": "olumlu değerlendirilememek",
+      "pos": "fiil",
+      "uz": "ijobiy baholana olmaslik",
+      "ru": "не мочь получить положительную оценку",
+      "exampleTr": "Bölüm başkanlığına iletilen yatay geçiş başvurusu not ortalaması koşulu sağlanmadığından olumlu değerlendirilememiştir.",
+      "exampleUz": "Kafedra mudirligiga topshirilgan o‘qishni ko‘chirish arizasi o‘rtacha ball talabi bajarilmagani sababli ijobiy baholana olmadi.",
+      "exampleRu": "Заявление о переводе, поданное на кафедру, не смогло получить положительную оценку из-за несоответствия требованиям к среднему баллу.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_027",
+      "lemma": "kapsam dışı bırakılmak",
+      "pos": "fiil",
+      "uz": "qamrovdan chetda qoldirilmoq",
+      "ru": "быть исключённым из сферы действия",
+      "exampleTr": "İtiraz yazısında araştırma projesinin temel ölçütleri karşıladığı hâlde keyfî biçimde kapsam dışı bırakıldığı ileri sürüldü.",
+      "exampleUz": "E’tiroz xatida tadqiqot loyihasi asosiy mezonlarga javob bergan bo‘lsa-da, asossiz ravishda qamrovdan chetda qoldirilgani ta’kidlandi.",
+      "exampleRu": "В письме с возражением утверждается, что исследовательский проект был произвольно исключён из программы, хотя соответствовал основным критериям.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_028",
+      "lemma": "itiraz dilekçesi",
+      "pos": "tamlama",
+      "uz": "e’tiroz (apellyatsiya) arizasi",
+      "ru": "апелляционное заявление, письменное возражение",
+      "exampleTr": "Etkili bir itiraz dilekçesi duygusal sitemler yerine somut belge, tarih ve yönetmelik maddelerine dayanan sakin bir üslup taşır.",
+      "exampleUz": "Samarali e’tiroz arizasi hissiy ginalar o‘rniga aniq hujjat, sana va nizom moddalariga tayangan vazmin uslubga ega bo‘ladi.",
+      "exampleRu": "Эффективное апелляционное заявление выдержано в спокойном стиле и опирается на факты, даты и пункты регламента вместо эмоциональных упрёков.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_029",
+      "lemma": "itiraz hakkı",
+      "pos": "tamlama",
+      "uz": "e’tiroz bildirish huquqi",
+      "ru": "право на обжалование / возражение",
+      "exampleTr": "Sınav sonuçlarının açıklanmasının ardından adayların yedi gün boyunca yazılı itiraz hakkı bulunduğu duyuruda açıkça belirtildi.",
+      "exampleUz": "Imtihon natijalari e’lon qilingandan so‘ng nomzodlarda yetti kun davomida yozma e’tiroz bildirish huquqi mavjudligi e’londa aniq ko‘rsatildi.",
+      "exampleRu": "В объявлении чётко указано, что после публикации результатов экзамена кандидаты имеют право подать письменную апелляцию в течение семи дней.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_030",
+      "lemma": "itiraz süresi",
+      "pos": "tamlama",
+      "uz": "e’tiroz bildirish muddati",
+      "ru": "срок подачи апелляции / возражения",
+      "exampleTr": "İdari bildirimde itiraz süresi gösterilmemişse hak kaybı yaşanmaması için süre başlangıcı tebliğ eksikliği üzerinden tartışılabilir.",
+      "exampleUz": "Ma’muriy bildirishnomada e’tiroz muddati ko‘rsatilmagan bo‘lsa, huquq yo‘qotilmasligi uchun muddat boshi xabardor qilish nuqsoni nuqtayi nazaridan bahslanishi mumkin.",
+      "exampleRu": "Если в административном уведомлении не указан срок обжалования, начало течения срока может оспариваться во избежание утраты прав.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_031",
+      "lemma": "itiraz mercii",
+      "pos": "tamlama",
+      "uz": "apellyatsiya (e’tiroz ko‘ruvchi) organi",
+      "ru": "инстанция для обжалования, апелляционный орган",
+      "exampleTr": "İlk kararı veren birimden bağımsız bir itiraz mercii bulunması karar süreçlerine duyulan kurumsal güveni pekiştirir.",
+      "exampleUz": "Dastlabki qarorni qabul qilgan bo‘limdan mustaqil apellyatsiya organining mavjudligi qaror jarayonlariga bo‘lgan ishonchni mustahkamlaydi.",
+      "exampleRu": "Наличие апелляционного органа, независимого от подразделения, принявшего первичное решение, укрепляет институциональное доверие.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_032",
+      "lemma": "yeniden değerlendirme",
+      "pos": "isim",
+      "uz": "qayta baholash, qayta ko‘rib chiqish",
+      "ru": "переоценка, повторное рассмотрение",
+      "exampleTr": "Dosyaya eklenen yeni hakem raporu ışığında başvuru kurulu adayın puanlamasını yeniden değerlendirme gündemine aldı.",
+      "exampleUz": "Hujjatlar yig‘majildiga qo‘shilgan yangi taqriz hisoboti asosida komissiya nomzod ballarini qayta baholash kun tartibiga kiritdi.",
+      "exampleRu": "В свете нового рецензентского отчёта, приобщённого к делу, комиссия вынесла баллы кандидата на повторное рассмотрение.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_033",
+      "lemma": "yeniden inceleme talebi",
+      "pos": "tamlama",
+      "uz": "qayta tekshirish haqidagi so‘rov",
+      "ru": "ходатайство о повторной проверке",
+      "exampleTr": "Akademik yayın puanının eksik hesaplandığını belgeleyen öğretim görevlisi dekanlığa resmî bir yeniden inceleme talebi sundu.",
+      "exampleUz": "Ilmiy nashr ballari kam hisoblanganini hujjat bilan tasdiqlagan o‘qituvchi dekanatga rasmiy qayta tekshirish so‘rovini topshirdi.",
+      "exampleRu": "Преподаватель, документально подтвердивший занижение баллов за публикации, подал в деканат официальное ходатайство о повторной проверке.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_034",
+      "lemma": "üst makama başvurmak",
+      "pos": "ifade",
+      "uz": "yuqori turuvchi organga murojaat qilmoq",
+      "ru": "обратиться в вышестоящую инстанцию",
+      "exampleTr": "İlk itirazın gerekçesiz reddedilmesi üzerine başvuru sahibi yasal süresi içinde üst makama başvurmak zorunda kaldı.",
+      "exampleUz": "Birinchi e’tiroz asossiz rad etilgach, ariza beruvchi qonuniy muddat ichida yuqori turuvchi organga murojaat qilishga majbur bo‘ldi.",
+      "exampleRu": "После немотивированного отклонения первичного возражения заявителю пришлось в установленный срок обратиться в вышестоящую инстанцию.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_035",
+      "lemma": "istinaf",
+      "pos": "isim",
+      "uz": "apellyatsiya (sud qarori ustidan shikoyat instansiyasi)",
+      "ru": "апелляция (судебная инстанция)",
+      "exampleTr": "İlk derece mahkemesinin kararına karşı iki hafta içinde bölge adliye mahkemesinde istinaf yoluna başvuruldu.",
+      "exampleUz": "Birinchi instansiya sudi qarori ustidan ikki hafta ichida mintaqaviy apellyatsiya sudiga shikoyat kiritildi.",
+      "exampleRu": "На решение суда первой инстанции в двухнедельный срок была подана апелляция в региональный апелляционный суд.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_036",
+      "lemma": "kanun yolu",
+      "pos": "tamlama",
+      "uz": "qonuniy shikoyat yo‘li (instansiyasi)",
+      "ru": "способ правовой защиты, порядок обжалования",
+      "exampleTr": "İdari yargıda kararın kesinleşmesinden önce tüketilmesi gereken kanun yolu seçenekleri tebligatta açıkça yazılır.",
+      "exampleUz": "Ma’muriy sud ishlarida qaror kuchga kirishidan oldin foydalanish mumkin bo‘lgan qonuniy shikoyat yo‘llari bildirishnomada aniq yoziladi.",
+      "exampleRu": "В административном судопроизводстве доступные способы обжалования до вступления решения в силу прямо указываются в уведомлении.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_037",
+      "lemma": "hukuki dayanak",
+      "pos": "tamlama",
+      "uz": "huquqiy asos",
+      "ru": "правовое основание",
+      "exampleTr": "İtiraz metninin inandırıcı olabilmesi için ileri sürülen her savın açık bir hukuki dayanak ile desteklenmesi gerekir.",
+      "exampleUz": "E’tiroz matni ishonarli bo‘lishi uchun ilgari surilgan har bir da’vo aniq huquqiy asos bilan quvvatlanishi zarur.",
+      "exampleRu": "Чтобы текст возражения был убедительным, каждый выдвигаемый довод должен подкрепляться чётким правовым основанием.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_038",
+      "lemma": "mevzuat hükmü",
+      "pos": "tamlama",
+      "uz": "qonunchilik normasi (qoidasi)",
+      "ru": "норма законодательства, положение нормативного акта",
+      "exampleTr": "Kurumun uyguladığı ek kısıtlama yürürlükteki yönetmeliğin ilgili mevzuat hükmü ile doğrudan çelişmektedir.",
+      "exampleUz": "Muassasa joriy etgan qo‘shimcha cheklov amaldagi nizomning tegishli qonunchilik normasiga bevosita ziddir.",
+      "exampleRu": "Введённое учреждением дополнительное ограничение прямо противоречит соответствующей норме действующего положения.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_039",
+      "lemma": "açıkça aykırı",
+      "pos": "sıfat",
+      "uz": "ochiqdan-ochiq zid",
+      "ru": "явно противоречащий",
+      "exampleTr": "Başvuru kılavuzunda yer almayan bir şartın sonradan öne sürülmesi hukuki öngörülebilirlik ilkesine açıkça aykırıdır.",
+      "exampleUz": "Ariza yo‘riqnomasida mavjud bo‘lmagan shartning keyinchalik talab qilinishi huquqiy oldindan bashorat qilinish tamoyiliga ochiqdan-ochiq ziddir.",
+      "exampleRu": "Выдвижение задним числом требования, отсутствующего в правилах подачи заявки, явно противоречит принципу правовой определённости.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_040",
+      "lemma": "maddi hata",
+      "pos": "tamlama",
+      "uz": "faktik / texnik xato (hisob-kitob yoki qayd xatosi)",
+      "ru": "фактическая / техническая ошибка",
+      "exampleTr": "Sınav kâğıdındaki toplama işleminde yapılan açık bir maddi hata tespit edilince puanlama aynı gün düzeltildi.",
+      "exampleUz": "Imtihon varaqasidagi qo‘shish amalida yaqqol texnik xato aniqlangach, ballar o‘sha kuniyoq tuzatildi.",
+      "exampleRu": "Как только была выявлена явная техническая ошибка при сложении баллов на экзаменационном листе, оценка была исправлена в тот же день.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_041",
+      "lemma": "değerlendirme hatası",
+      "pos": "tamlama",
+      "uz": "baholash xatosi",
+      "ru": "ошибка оценивания",
+      "exampleTr": "Bağımsız ikinci okuyucu adayın yazılı kompozisyonunda ciddi bir değerlendirme hatası yapıldığını raporladı.",
+      "exampleUz": "Mustaqil ikkinchi tekshiruvchi nomzodning yozma inshosida jiddiy baholash xatosiga yo‘l qo‘yilganini qayd etdi.",
+      "exampleRu": "Независимый второй эксперт зафиксировал в отчёте серьёзную ошибку оценивания письменной работы кандидата.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_042",
+      "lemma": "puan hesaplama yanlışı",
+      "pos": "tamlama",
+      "uz": "ball hisoblashdagi xato",
+      "ru": "ошибка при подсчёте баллов",
+      "exampleTr": "Yabancı dil sertifikasının dönüştürme tablosunda oluşan puan hesaplama yanlışı yüzünden sıralama listesi yeniden yayımlandı.",
+      "exampleUz": "Chet tili sertifikatini konvertatsiya qilish jadvalidagi ball hisoblash xatosi sababli reyting ro‘yxati qayta e’lon qilindi.",
+      "exampleRu": "Из-за ошибки при подсчёте баллов в таблице перевода языкового сертификата рейтинговый список был опубликован повторно.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_043",
+      "lemma": "hakkaniyet ilkesi",
+      "pos": "tamlama",
+      "uz": "adolat va insof tamoyili",
+      "ru": "принцип справедливости",
+      "exampleTr": "Eşit başarı gösteren iki adaydan yalnızca birine ek fırsat tanınması temel hakkaniyet ilkesiyle bağdaşmamaktadır.",
+      "exampleUz": "Teng natija ko‘rsatgan ikki nomzoddan faqat biriga qo‘shimcha imkoniyat berilishi asosiy adolat tamoyiliga to‘g‘ri kelmaydi.",
+      "exampleRu": "Предоставление дополнительной возможности лишь одному из двух кандидатов с равными результатами несовместимо с принципом справедливости.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_044",
+      "lemma": "eşit muamele",
+      "pos": "tamlama",
+      "uz": "teng munosabat",
+      "ru": "равное обращение",
+      "exampleTr": "Kamu kurumları tüm başvuru sahiplerine nesnel ölçütler doğrultusunda eşit muamele göstermekle yükümlüdür.",
+      "exampleUz": "Davlat muassasalari barcha ariza beruvchilarga xolis mezonlar asosida teng munosabat ko‘rsatishga majburdir.",
+      "exampleRu": "Государственные органы обязаны обеспечивать равное обращение ко всем заявителям на основе объективных критериев.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_045",
+      "lemma": "ölçülülük ilkesi",
+      "pos": "tamlama",
+      "uz": "mutanosiblik tamoyili",
+      "ru": "принцип соразмерности / пропорциональности",
+      "exampleTr": "Küçük bir bildirim gecikmesi için tüm bursun iptal edilmesi idare hukukundaki ölçülülük ilkesine aykırı bulundu.",
+      "exampleUz": "Kichik bir xabardor qilish kechikishi uchun butun stipendiyani bekor qilish ma’muriy huquqdagi mutanosiblik tamoyiliga zid deb topildi.",
+      "exampleRu": "Отмена всей стипендии из-за незначительной задержки уведомления была признана нарушением принципа соразмерности в административном праве.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_046",
+      "lemma": "keyfî uygulama",
+      "pos": "tamlama",
+      "uz": "o‘zboshimcha (asossiz) amaliyot",
+      "ru": "произвольная практика, произвол",
+      "exampleTr": "Yazılı kriterlerin kamuya açık yayımlanması değerlendirme aşamasında olası her türlü keyfî uygulamanın önüne geçer.",
+      "exampleUz": "Yozma mezonlarning ochiq e’lon qilinishi baholash bosqichida har qanday ehtimoliy o‘zboshimcha yondashuvning oldini oladi.",
+      "exampleRu": "Открытая публикация письменных критериев предотвращает любую возможную произвольную практику на этапе оценки.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_047",
+      "lemma": "gerekçesiz karar",
+      "pos": "tamlama",
+      "uz": "asoslanmagan qaror",
+      "ru": "немотивированное решение",
+      "exampleTr": "İdare hukukunda kişinin itiraz hakkını fiilen kullanmasını zorlaştıran her gerekçesiz karar yargısal denetime açıktır.",
+      "exampleUz": "Ma’muriy huquqda shaxsning e’tiroz huquqidan amalda foydalanishini qiyinlashtiruvchi har bir asoslanmagan qaror sud nazoratiga tortilishi mumkin.",
+      "exampleRu": "В административном праве любое немотивированное решение, затрудняющее реализацию права на обжалование, подлежит судебному контролю.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_048",
+      "lemma": "kararın iptali",
+      "pos": "tamlama",
+      "uz": "qarorning bekor qilinishi",
+      "ru": "отмена решения",
+      "exampleTr": "Dilekçe sonunda usul yönünden sakat olan idari kararın iptali ve başvuru sürecinin yenilenmesi talep edildi.",
+      "exampleUz": "Ariza yakunida tartib-qoida jihatidan nuqsonli bo‘lgan ma’muriy qarorni bekor qilish va ariza jarayonini yangilash so‘raldi.",
+      "exampleRu": "В заключении заявления содержалось требование об отмене процедурно порочного административного решения и возобновлении рассмотрения заявки.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_049",
+      "lemma": "düzeltme talebi",
+      "pos": "tamlama",
+      "uz": "tuzatish kiritish talabi",
+      "ru": "требование об исправлении",
+      "exampleTr": "Not dökümünde yanlış girilen ders kredisi için öğrenci işlerine belgeli bir düzeltme talebi iletildi.",
+      "exampleUz": "Baholar varaqasida noto‘g‘ri kiritilgan fan krediti yuzasidan talabalar bo‘limiga hujjatli tuzatish talabi yuborildi.",
+      "exampleRu": "В учебную часть было направлено документально подтверждённое требование об исправлении неверно указанных кредитов в выписке оценок.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_050",
+      "lemma": "hak kaybı",
+      "pos": "tamlama",
+      "uz": "huquq yo‘qotilishi, manfaatga putur yetishi",
+      "ru": "утрата права, ущемление прав",
+      "exampleTr": "Kayıt döneminin kapanmasına kısa süre kaldığından adayın herhangi bir hak kaybı yaşamaması için dosyanın ivedilikle incelenmesi istendi.",
+      "exampleUz": "Ro‘yxatdan o‘tish muddati tugashiga oz qolgani bois nomzodning huquqi yo‘qolmasligi uchun ishni zudlik bilan ko‘rib chiqish so‘raldi.",
+      "exampleRu": "Ввиду скорого закрытия регистрации было запрошено срочное рассмотрение дела, чтобы кандидат не понес утраты прав.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_051",
+      "lemma": "telafisi güç zarar",
+      "pos": "tamlama",
+      "uz": "qoplab bo‘lmas zarar",
+      "ru": "трудновосполнимый ущерб",
+      "exampleTr": "İşlemin derhâl uygulanması hâlinde öğrencinin akademik yılını kaybetmesine yol açacak telafisi güç zarar doğacağı vurgulandı.",
+      "exampleUz": "Qaror darhol ijro etilgan taqdirda talabaning o‘quv yilini yo‘qotishiga olib keluvchi qoplab bo‘lmas zarar yuzaga kelishi ta’kidlandi.",
+      "exampleRu": "Было подчёркнуто, что немедленное исполнение акта причинит трудновосполнимый ущерб, лишив студента учебного года.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_052",
+      "lemma": "yürütmenin durdurulması",
+      "pos": "tamlama",
+      "uz": "ijroni to‘xtatib turish",
+      "ru": "приостановление исполнения (решения)",
+      "exampleTr": "İdare mahkemesi hukuka aykırılık emaresi güçlü olduğu için dava sonuçlanıncaya dek yürütmenin durdurulması kararı verdi.",
+      "exampleUz": "Ma’muriy sud qonunbuzarlik alomati kuchli bo‘lgani bois da’vo hal bo‘lgunga qadar ijroni to‘xtatib turish haqida ajrim chiqardi.",
+      "exampleRu": "Административный суд вынес определение о приостановлении исполнения решения до окончания разбирательства ввиду явных признаков незаконности.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_053",
+      "lemma": "kamu denetçiliği",
+      "pos": "tamlama",
+      "uz": "ombudsman (jamoatchilik nazorati instituti)",
+      "ru": "институт омбудсмена, уполномоченный по правам",
+      "exampleTr": "Kurum içi itirazdan sonuç alamayan vatandaş yargı sürecinden önce ücretsiz bir mekanizma olan Kamu Denetçiliği Kurumuna başvurdu.",
+      "exampleUz": "Muassasa ichidagi e’tirozdan natija ololmagan fuqaro sud jarayonidan oldin bepul mexanizm bo‘lgan ombudsman idorasiga murojaat qildi.",
+      "exampleRu": "Не добившись результата во внутренней апелляции, гражданин до обращения в суд подал жалобу в бесплатный институт омбудсмена.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_054",
+      "lemma": "nihai karar",
+      "pos": "tamlama",
+      "uz": "yakuniy qaror",
+      "ru": "окончательное решение",
+      "exampleTr": "Üst kurul tüm belgeleri ve komisyon savunmasını inceledikten sonra otuz gün içinde nihai kararını duyuracaktır.",
+      "exampleUz": "Yuqori kengash barcha hujjatlar va komissiya izohini o‘rganib chiqqach, o‘ttiz kun ichida yakuniy qarorini e’lon qiladi.",
+      "exampleRu": "Высший совет после изучения всех документов и пояснений комиссии объявит своё окончательное решение в течение тридцати дней.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_055",
+      "lemma": "kesinleşmek",
+      "pos": "fiil",
+      "uz": "qonuniy kuchga kirmoq, uzil-kesil bo‘lmoq",
+      "ru": "вступить в законную силу, стать окончательным",
+      "exampleTr": "Yasal itiraz süresi içinde herhangi bir başvuru yapılmadığı takdirde kurulun açıkladığı yerleştirme sonucu kesinleşir.",
+      "exampleUz": "Qonuniy e’tiroz muddati ichida biror murojaat kelib tushmasa, komissiya e’lon qilgan taqsimot natijasi uzil-kesil kuchga kiradi.",
+      "exampleRu": "Если в установленный срок обжалования не поступает никаких заявлений, объявленный комиссией результат распределения становится окончательным.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_056",
+      "lemma": "ilgi yazı",
+      "pos": "tamlama",
+      "uz": "asos qilib olinayotgan oldingi rasmiy xat",
+      "ru": "исходное письмо, письмо по ссылке (в переписке)",
+      "exampleTr": "İtiraz dilekçesinin ilk paragrafında kurumun gönderdiği ilgi yazının tarih ve sayısına mutlaka atıf yapılmalıdır.",
+      "exampleUz": "E’tiroz arizasining birinchi xatboshisida muassasa yuborgan oldingi rasmiy xatning sanasi va raqamiga albatta havola berilishi kerak.",
+      "exampleRu": "В первом абзаце апелляционного письма обязательно нужно сослаться на дату и исходящий номер исходного письма учреждения.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_057",
+      "lemma": "sayılı karar",
+      "pos": "tamlama",
+      "uz": "...-sonli qaror",
+      "ru": "решение за номером ...",
+      "exampleTr": "Üniversite yönetim kurulunun 2026/48 sayılı kararıyla yürürlüğe giren yeni yönerge tüm fakültelere duyuruldu.",
+      "exampleUz": "Universitet boshqaruv kengashining 2026/48-sonli qarori bilan kuchga kirgan yangi yo‘riqnoma barcha fakultetlarga yetkazildi.",
+      "exampleRu": "Новая инструкция, введённая в действие решением учёного совета за номером 2026/48, была доведена до всех факультетов.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_058",
+      "lemma": "tarihli bildirim",
+      "pos": "tamlama",
+      "uz": "...-sanali bildirishnoma",
+      "ru": "уведомление от (такой-то) даты",
+      "exampleTr": "Tarafıma iletilen 14 Mayıs 2026 tarihli bildirimde yer alan puan indiriminin yeniden gözden geçirilmesini arz ederim.",
+      "exampleUz": "Menga yuborilgan 2026-yil 14-may sanali bildirishnomadagi ball kamaytirilishini qayta ko‘rib chiqishingizni so‘rayman.",
+      "exampleRu": "Прошу пересмотреть снижение баллов, указанное в направленном мне уведомлении от 14 мая 2026 года.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_059",
+      "lemma": "kayıt numarası",
+      "pos": "tamlama",
+      "uz": "ro‘yxatga olish raqami",
+      "ru": "регистрационный номер",
+      "exampleTr": "Evrak teslim edildikten sonra sürecin takibi için kurumun verdiği gelen evrak kayıt numarası özenle saklanmalıdır.",
+      "exampleUz": "Hujjat topshirilgandan so‘ng jarayonni kuzatish uchun muassasa bergan kirish hujjati ro‘yxat raqami ehtiyotkorlik bilan saqlanishi lozim.",
+      "exampleRu": "После подачи документов следует бережно сохранить выданный учреждением регистрационный номер входящего обращения для отслеживания статуса.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_060",
+      "lemma": "dosya numarası",
+      "pos": "tamlama",
+      "uz": "ish (hujjatlar yig‘majildi) raqami",
+      "ru": "номер дела / досье",
+      "exampleTr": "Ek belgelerin yanlış birime yönlendirilmemesi için her sayfanın üst köşesine ilgili dosya numarası eklenmelidir.",
+      "exampleUz": "Qo‘shimcha hujjatlar noto‘g‘ri bo‘limga tushib qolmasligi uchun har bir sahifaning yuqori burchagiga tegishli ish raqami yozilishi kerak.",
+      "exampleRu": "Чтобы дополнительные материалы не попали в другое подразделение, в верхнем углу каждой страницы следует указать номер дела.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_061",
+      "lemma": "ekler listesi",
+      "pos": "tamlama",
+      "uz": "ilovalar ro‘yxati",
+      "ru": "перечень приложений",
+      "exampleTr": "Dilekçenin alt bölümüne numaralandırılmış bir ekler listesi koymak inceleme uzmanının belgelere hızla ulaşmasını sağlar.",
+      "exampleUz": "Arizaning quyi qismiga raqamlangan ilovalar ro‘yxatini kiritish tekshiruvchi mutaxassisga hujjatlarni tez topish imkonini beradi.",
+      "exampleRu": "Размещение пронумерованного перечня приложений внизу заявления помогает эксперту быстро находить нужные документы.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_062",
+      "lemma": "destekleyici belge",
+      "pos": "tamlama",
+      "uz": "tasdiqlovchi (quvvatlovchi) hujjat",
+      "ru": "подтверждающий документ",
+      "exampleTr": "Mazeret sınavı başvurusu hastane raporu gibi resmî bir destekleyici belge eklendiğinde komisyonca onaylandı.",
+      "exampleUz": "Uzrli sabab bilan qayta imtihon topshirish arizasi shifoxona ma’lumotnomasi kabi rasmiy tasdiqlovchi hujjat ilova qilingach, komissiya tomonidan ma’qullandi.",
+      "exampleRu": "Заявление на пересдачу по уважительной причине было одобрено комиссией после приобщения официального подтверждающего документа из больницы.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_063",
+      "lemma": "onaylı suret",
+      "pos": "tamlama",
+      "uz": "tasdiqlangan nusxa",
+      "ru": "заверенная копия",
+      "exampleTr": "Yurt dışından alınan diplomanın aslı yerine noter veya konsolosluk tarafından düzenlenmiş onaylı sureti de kabul edilmektedir.",
+      "exampleUz": "Xorijda olingan diplomning asli o‘rniga notarius yoki konsullik tomonidan rasmiylashtirilgan tasdiqlangan nusxasi ham qabul qilinadi.",
+      "exampleRu": "Вместо оригинала зарубежного диплома допускается подача его копии, заверенной нотариусом или консульством.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_064",
+      "lemma": "resmî kayıt",
+      "pos": "tamlama",
+      "uz": "rasmiy qayd (reestr yozuvi)",
+      "ru": "официальная запись, регистрационная запись",
+      "exampleTr": "E-devlet portalından alınan barkodlu resmî kayıt başvuru tarihindeki ikamet durumunu tartışmasız biçimde kanıtladı.",
+      "exampleUz": "Elektron hukumat portalidan olingan shtrix-kodli rasmiy qayd ariza topshirilgan sanadagi yashash manzilini shubhasiz isbotladi.",
+      "exampleRu": "Официальная выписка со штрихкодом с портала госуслуг бесспорно подтвердила место проживания на дату подачи заявления.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_065",
+      "lemma": "somut gerekçe",
+      "pos": "tamlama",
+      "uz": "aniq asos (dalil)",
+      "ru": "конкретное обоснование",
+      "exampleTr": "Komisyonun ret bildiriminde hangi ölçütün neden yetersiz kaldığını açıklayan somut gerekçe sunmaması itirazın ana eksenini oluşturdu.",
+      "exampleUz": "Komissiyaning rad xabarnomasida qaysi mezon nega yetarli bo‘lmaganini tushuntiruvchi aniq asos keltirilmagani e’tirozning bosh o‘qini tashkil etdi.",
+      "exampleRu": "Отсутствие в уведомлении об отказе конкретного обоснования того, какой именно критерий не выполнен, стало главной осью апелляции.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_066",
+      "lemma": "yazılı açıklama",
+      "pos": "tamlama",
+      "uz": "yozma tushuntirish",
+      "ru": "письменное разъяснение",
+      "exampleTr": "Sözlü görüşmeden sonra yanlış anlamaya yer bırakmamak için ilgili birimden ayrıntılı bir yazılı açıklama talep edildi.",
+      "exampleUz": "Og‘zaki suhbatdan so‘ng tushunmovchilikka o‘rin qoldirmaslik uchun tegishli bo‘limdan batafsil yozma tushuntirish so‘raldi.",
+      "exampleRu": "После устной беседы во избежание недоразумений у профильного подразделения было запрошено подробное письменное разъяснение.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_067",
+      "lemma": "yazılı bildirim",
+      "pos": "tamlama",
+      "uz": "yozma xabarnoma",
+      "ru": "письменное уведомление",
+      "exampleTr": "Sözleşme şartlarına göre fesih veya itiraz niyetinin yalnızca telefonla değil, taahhütlü yazılı bildirim ile iletilmesi şarttır.",
+      "exampleUz": "Shartnoma shartlariga ko‘ra bekor qilish yoki e’tiroz niyati faqat telefon orqali emas, balki buyurtmali yozma xabarnoma bilan yuborilishi shart.",
+      "exampleRu": "По условиям договора намерение о расторжении или возражении должно направляться не просто по телефону, а заказным письменным уведомлением.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_068",
+      "lemma": "tebliğ tarihi",
+      "pos": "tamlama",
+      "uz": "rasmiy topshirilgan (bildirilgan) sana",
+      "ru": "дата официального вручения / уведомления",
+      "exampleTr": "İtiraz hakkının kullanımındaki on beş günlük yasal süre kararın yazıldığı gün değil, resmî tebliğ tarihi itibarıyla işlemeye başlar.",
+      "exampleUz": "E’tiroz huquqidan foydalanishdagi o‘n besh kunlik qonuniy muddat qaror yozilgan kundan emas, balki rasmiy topshirilgan sanadan boshlab hisoblanadi.",
+      "exampleRu": "Пятнадцатидневный законный срок обжалования начинает исчисляться не с даты составления решения, а с даты его официального вручения.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_069",
+      "lemma": "yasal süre içinde",
+      "pos": "ifade",
+      "uz": "qonuniy muddat ichida",
+      "ru": "в установленный законом срок",
+      "exampleTr": "Başvurumuzun yasal süre içinde kayda alındığını gösteren elektronik alındı belgesi dilekçenin ilk ekinde sunulmuştur.",
+      "exampleUz": "Murojaatimiz qonuniy muddat ichida ro‘yxatga olinganini ko‘rsatuvchi elektron kvitansiya arizaning birinchi ilovasida taqdim etilgan.",
+      "exampleRu": "Электронная квитанция, подтверждающая регистрацию нашего обращения в установленный законом срок, приложена под первым номером.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_070",
+      "lemma": "gereğince işlem yapmak",
+      "pos": "ifade",
+      "uz": "(qonun-qoida) talabiga binoan chora ko‘rmoq",
+      "ru": "действовать в соответствии с (нормой / предписанием)",
+      "exampleTr": "Kurumun ilgili yönetmelik maddeleri gereğince işlem yaparak hatalı kaydı düzeltmesi talep edilmektedir.",
+      "exampleUz": "Muassasadan tegishli nizom moddalari talabiga binoan chora ko‘rib, noto‘g‘ri qayd etilgan ma’lumotni tuzatishi so‘ralmoqda.",
+      "exampleRu": "Запрашивается принятие учреждением мер в соответствии с пунктами регламента и исправление ошибочной записи.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_071",
+      "lemma": "dikkatinize sunmak",
+      "pos": "ifade",
+      "uz": "e’tiboringizga havola etmoq",
+      "ru": "представить вашему вниманию",
+      "exampleTr": "Değerlendirme raporunda gözden kaçtığı anlaşılan uluslararası yayın listesini ekte dikkatinize sunmaktayım.",
+      "exampleUz": "Baholash hisobotida nazardan chetda qolgani anglashilgan xalqaro nashrlar ro‘yxatini ilovada e’tiboringizga havola etmoqdaman.",
+      "exampleRu": "В приложении представляю вашему вниманию список международных публикаций, очевидно оставшийся без внимания в отчёте об оценке.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_072",
+      "lemma": "yeniden gözden geçirilmesini talep etmek",
+      "pos": "ifade",
+      "uz": "qayta ko‘rib chiqilishini so‘ramoq",
+      "ru": "ходатайствовать о пересмотре",
+      "exampleTr": "Yukarıda sıralanan belgeler ışığında ret kararının komisyonca yeniden gözden geçirilmesini talep etmekteyim.",
+      "exampleUz": "Yuqorida keltirilgan hujjatlar asosida rad qarorining komissiya tomonidan qayta ko‘rib chiqilishini so‘rayman.",
+      "exampleRu": "В свете вышеперечисленных документов я ходатайствую о пересмотре решения об отказе комиссией.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_073",
+      "lemma": "haklı gerekçelerle",
+      "pos": "zarf",
+      "uz": "asosli sabablar bilan",
+      "ru": "по уважительным / веским основаниям",
+      "exampleTr": "Öğrenci sağlık sorununu belgeleyerek kayıt dondurma başvurusunu haklı gerekçelerle destekledi.",
+      "exampleUz": "Talaba sog‘lig‘i bilan bog‘liq muammoni hujjatlashtirib, o‘qishni vaqtincha to‘xtatish arizasini asosli sabablar bilan quvvatladi.",
+      "exampleRu": "Студент документально подтвердил проблемы со здоровьем и подкрепил заявление об академическом отпуске вескими основаниями.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_074",
+      "lemma": "şeffaf gerekçelendirme",
+      "pos": "tamlama",
+      "uz": "shaffof asoslantirish",
+      "ru": "прозрачная мотивировка",
+      "exampleTr": "Burs ve atama süreçlerinde şeffaf gerekçelendirme yapılması gereksiz itiraz yükünü azaltarak kurumsal adaleti güçlendirir.",
+      "exampleUz": "Stipendiya va tayinlov jarayonlarida shaffof asoslantirish o‘rinsiz e’tirozlar yukini kamaytirib, muassasa adolatini mustahkamlaydi.",
+      "exampleRu": "Прозрачная мотивировка при распределении стипендий и назначениях снижает поток лишних жалоб и укрепляет институциональную справедливость.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_075",
+      "lemma": "tarafsız inceleme",
+      "pos": "tamlama",
+      "uz": "xolis tekshiruv",
+      "ru": "беспристрастная проверка",
+      "exampleTr": "Başvuru sahibi önceki değerlendirmede yer almamış bağımsız bir kurul tarafından tarafsız inceleme yapılmasını istedi.",
+      "exampleUz": "Ariza beruvchi avvalgi baholashda qatnashmagan mustaqil hay’at tomonidan xolis tekshiruv o‘tkazilishini so‘radi.",
+      "exampleRu": "Заявитель попросил провести беспристрастную проверку независимой комиссией, не участвовавшей в первичном оценивании.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_076",
+      "lemma": "belgelenebilir",
+      "pos": "sıfat",
+      "uz": "hujjat bilan tasdiqlanadigan",
+      "ru": "документально подтверждаемый",
+      "exampleTr": "İtiraz kurulu yalnızca öznel beyanları değil, doğrulanabilir ve belgelenebilir olguları esas alarak karar verir.",
+      "exampleUz": "Apellyatsiya kengashi shunchaki subyektiv bayonotlarni emas, balki tekshiriladigan va hujjat bilan tasdiqlanadigan faktlarni asos qilib oladi.",
+      "exampleRu": "Апелляционный совет выносит решение на основе проверяемых и документально подтверждаемых фактов, а не субъективных заявлений.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_077",
+      "lemma": "çelişen husus",
+      "pos": "tamlama",
+      "uz": "ziddiyatli jihat (band)",
+      "ru": "противоречащее обстоятельство / пункт",
+      "exampleTr": "İlan metni ile ret bildirimi arasında çelişen hususları iki sütunlu bir karşılaştırma tablosunda açıkça sıraladım.",
+      "exampleUz": "E’lon matni bilan rad bildirishnomasi o‘rtasidagi ziddiyatli jihatlarni ikki ustunli qiyosiy jadvalda aniq sanab o‘tdim.",
+      "exampleRu": "Противоречащие друг другу пункты в тексте объявления и уведомлении об отказе я наглядно свёл в сравнительную таблицу из двух столбцов.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_078",
+      "lemma": "açıklayıcı ek",
+      "pos": "tamlama",
+      "uz": "izohlovchi ilova",
+      "ru": "пояснительное приложение",
+      "exampleTr": "Teknik terimlerin yanlış yorumlanmaması için dilekçeye kurumun kendi kılavuzundan alıntılar içeren bir açıklayıcı ek konuldu.",
+      "exampleUz": "Texnik atamalar noto‘g‘ri talqin qilinmasligi uchun arizaga muassasaning o‘z yo‘riqnomasidan iqtiboslarni o‘z ichiga olgan izohlovchi ilova qo‘shildi.",
+      "exampleRu": "Во избежание неверного толкования терминов к заявлению было приложено пояснительное приложение с выдержками из регламента самого учреждения.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_079",
+      "lemma": "karşı delil",
+      "pos": "tamlama",
+      "uz": "qarshi dalil",
+      "ru": "опровергающее доказательство, контрдовод",
+      "exampleTr": "Belgenin zamanında yüklendiğini gösteren sistem zaman damgası komisyonun gecikme iddiasına güçlü bir karşı delil sundu.",
+      "exampleUz": "Hujjat o‘z vaqtida yuklanganini ko‘rsatuvchi tizim vaqt belgisi komissiyaning kechikish haqidagi da’vosiga kuchli qarshi dalil bo‘ldi.",
+      "exampleRu": "Системная метка времени о своевременной загрузке документа стала веским опровергающим доказательством против довода комиссии об опоздании.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_080",
+      "lemma": "tashih",
+      "pos": "isim",
+      "uz": "rasmiy tuzatish (xatoni to‘g‘rilash)",
+      "ru": "исправление, корректировка (официальная)",
+      "exampleTr": "Kimlik bilgilerindeki harf yanlışlığı için nüfus müdürlüğüne başvurularak resmî kayıtta tashih işlemi yaptırıldı.",
+      "exampleUz": "Shaxsiy ma’lumotlardagi harf xatosi yuzasidan fuqarolik holati bo‘limiga murojaat qilinib, rasmiy qaydga tuzatish kiritildi.",
+      "exampleRu": "Из-за опечатки в персональных данных было подано обращение в органы учёта и проведено официальное исправление записи.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_081",
+      "lemma": "tashih etmek",
+      "pos": "fiil",
+      "uz": "tuzatmoq, rasman to‘g‘rilamoq",
+      "ru": "исправлять, вносить поправку",
+      "exampleTr": "Komisyon itirazı haklı bularak yayımlanan tutanaktaki hesaplama yanlışını kırk sekiz saat içinde tashih etti.",
+      "exampleUz": "Komissiya e’tirozni asosli deb topib, e’lon qilingan bayonnomadagi hisob-kitob xatosini qirq sakkiz soat ichida tuzatdi.",
+      "exampleRu": "Признав апелляцию обоснованной, комиссия в течение сорока восьми часов исправила расчётную ошибку в опубликованном протоколе.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_082",
+      "lemma": "teyit belgesi",
+      "pos": "tamlama",
+      "uz": "tasdiqnoma (qabul qilinganlik haqida hujjat)",
+      "ru": "подтверждающая справка, документ-подтверждение",
+      "exampleTr": "Elektronik itiraz formu gönderildiğinde sistemin ürettiği zaman damgalı teyit belgesi mutlaka bilgisayara indirilmelidir.",
+      "exampleUz": "Elektron e’tiroz shakli yuborilganda tizim yaratadigan vaqt belgili tasdiqnoma albatta kompyuterga yuklab olinishi kerak.",
+      "exampleRu": "При отправке электронной формы апелляции обязательно следует сохранить на компьютере выдаваемое системой подтверждение с отметкой времени.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_33_083",
+      "lemma": "yasal hakları saklı tutmak",
+      "pos": "ifade",
+      "uz": "barcha qonuniy huquqlarni o‘zida saqlab qolmoq",
+      "ru": "сохранять за собой все законные права",
+      "exampleTr": "İdari başvuru yolunun tüketilmesinin ardından yargıya gitme konusunda tüm yasal hakları saklı tuttuğumu beyan ederim.",
+      "exampleUz": "Ma’muriy murojaat yo‘li tugaganidan so‘ng sudga murojaat qilish bo‘yicha barcha qonuniy huquqlarimni o‘zimda saqlab qolishimni bildiraman.",
+      "exampleRu": "Заявляю, что сохраняю за собой все законные права на обращение в суд после исчерпания административного порядка обжалования.",
+      "topic": "Rasmiy rad javobi, apellyatsiya va asoslangan e’tiroz xati yozish",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_33_1",
+      "front": "Ret gerekçesi",
+      "ipa": "[RET ge-rek-çe-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Rad etish asosi (sababi — shaffof va hujjatga tayangan ma’muriy asos)",
+      "backRu": "Основание для отказа (прозрачная мотивировка решения)",
+      "example": "İdari hukuk gereğince her olumsuz yanıtta başvuru sahibinin denetleyebileceği açık bir ret gerekçesi yer almalıdır.",
+      "exampleUz": "Ma’muriy huquq talabiga ko‘ra har bir salbiy javobda ariza egasi tekshira oladigan ochiq rad etish asosi ko‘rsatilishi lozim.",
+      "exampleRu": "По административному праву каждый отказ должен содержать ясное основание, которое заявитель может проверить."
+    },
+    {
+      "id": "fc_tr_c1_33_2",
+      "front": "İtiraz dilekçesi",
+      "ipa": "[i:-ti-RA:Z di-lek-çe-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "E’tiroz (apellyatsiya) arizasi — rasmiy qaror ustidan asoslangan yozma murojaat",
+      "backRu": "Апелляционное заявление, письменное возражение на официальное решение",
+      "example": "Somut karşı delillerle desteklenen itiraz dilekçesi yasal süre içinde değerlendirme komisyonuna teslim edildi.",
+      "exampleUz": "Aniq qarshi dalillar bilan quvvatlangan e’tiroz arizasi qonuniy muddat ichida baholash komissiyasiga topshirildi.",
+      "exampleRu": "Апелляционное заявление, подкреплённое конкретными контрдоводами, было подано в оценочную комиссию в законный срок."
+    },
+    {
+      "id": "fc_tr_c1_33_3",
+      "front": "Tebliğ tarihi",
+      "ipa": "[teb-Lİ: ta:-ri-hi]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Rasmiy topshirilgan (bildirilgan) sana — e’tiroz muddati aynan shu kundan hisoblanadi",
+      "backRu": "Дата официального вручения / уведомления (от неё исчисляется срок обжалования)",
+      "example": "On beş günlük itiraz süresi kararın yazıldığı gün değil, tebliğ tarihi itibarıyla işlemeye başlar.",
+      "exampleUz": "O‘n besh kunlik e’tiroz bildirish muddati qaror yozilgan kundan emas, rasmiy topshirilgan sanadan boshlab hisoblanadi.",
+      "exampleRu": "Пятнадцатидневный срок обжалования исчисляется не со дня вынесения решения, а с даты официального вручения."
+    },
+    {
+      "id": "fc_tr_c1_33_4",
+      "front": "Maddi hata",
+      "ipa": "[mad-Dİ: ha-ta:]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Faktik / texnik xato (ball hisoblash, ism yoki hujjat qaydidagi obyektiv xato; «moliyaviy zarar» emas!)",
+      "backRu": "Фактическая / техническая ошибка (ошибка подсчёта или записи, а не финансовый убыток)",
+      "example": "Puan çizelgesindeki toplama yanlışının açık bir maddi hata olduğu tespit edilince karar hızla düzeltildi.",
+      "exampleUz": "Ballar jadvalidagi qo‘shish xatosi ochiq-oydin faktik xato ekani aniqlangach, qaror tezda tuzatildi.",
+      "exampleRu": "После выявления явной фактической ошибки при сложении баллов в таблице решение было оперативно исправлено."
+    },
+    {
+      "id": "fc_tr_c1_33_5",
+      "front": "Hakkaniyet ilkesi",
+      "ipa": "[hak-ka:-ni-YET il-ke-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Adolat va insof tamoyili (barcha arizachilarga xolis va adolatli yondashuv)",
+      "backRu": "Принцип справедливости и добросовестности",
+      "example": "Eşit koşullardaki adaylardan yalnızca birinin belgesini kapsam dışı bırakmak hakkaniyet ilkesiyle bağdaşmaz.",
+      "exampleUz": "Teng sharoitdagi nomzodlardan faqat birining hujjatini qamrovdan chetda qoldirish adolat tamoyiliga zid keladi.",
+      "exampleRu": "Исключать документ лишь одного из кандидатов в равных условиях несовместимо с принципом справедливости."
+    },
+    {
+      "id": "fc_tr_c1_33_6",
+      "front": "Yürütmenin durdurulması",
+      "ipa": "[yü-rüt-me-NİN dur-du-rul-ma-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ijroni to‘xtatib turish (sud yakuniy qarorgacha qoplab bo‘lmas zararni oldini olish chorasi)",
+      "backRu": "Приостановление исполнения решения (обеспечительная мера в административном суде)",
+      "example": "Akademik kayıt hakkının kaybolmaması için telafisi güç zarar gerekçesiyle yürütmenin durdurulması talep edildi.",
+      "exampleUz": "Akademik ro‘yxatga olish huquqi yo‘qotilmasligi uchun qoplab bo‘lmas zarar asosi bilan ijroni to‘xtatib turish so‘raldi.",
+      "exampleRu": "Чтобы не утратить право на зачисление, было подано ходатайство о приостановлении исполнения решения ввиду трудновосполнимого ущерба."
+    },
+    {
+      "id": "fc_tr_c1_33_7",
+      "front": "Onaylı suret",
+      "ipa": "[o-nay-LI su:-ret]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Tasdiqlangan nusxa (`suret` — fotosurat emas, hujjat nusxasi!)",
+      "backRu": "Заверенная копия документа (`suret` — копия, а не фотография!)",
+      "example": "İtiraz dilekçesinin ekler listesine diploma ve dil belgesinin onaylı sureti eklendi.",
+      "exampleUz": "E’tiroz arizasining ilovalar ro‘yxatiga diplom va til sertifikatining tasdiqlangan nusxasi kiritildi.",
+      "exampleRu": "В перечень приложений к апелляционному заявлению были включены заверенные копии диплома и языкового сертификата."
+    },
+    {
+      "id": "fc_tr_c1_33_8",
+      "front": "Tashih etmek",
+      "ipa": "[tas-Hİ:H et-mek]",
+      "partOfSpeech": "fiil",
+      "backUz": "Rasman tuzatmoq, xatoni to‘g‘rilamoq (ma’muriy qayd yoki qarordagi nuqsonni)",
+      "backRu": "Официально исправлять, вносить корректировку (в запись или решение)",
+      "example": "Komisyon, resmî kayıtlardaki puan hesaplama yanlışını tashih ederek adayın sıralamasını güncelledi.",
+      "exampleUz": "Komissiya rasmiy qaydlardagi ball hisoblash xatosini rasman tuzatib, nomzodning reyting o‘rnini yangiladi.",
+      "exampleRu": "Комиссия официально исправила ошибку подсчёта баллов в реестре и обновила рейтинг кандидата."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_33_m1",
+      "skillDomain": "writing",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Başvuru Sahibi: Avukat Hanım, burs komisyonuna yazacağım itiraz dilekçesini nasıl bitirmeliyim ki hem üst makama saygılı olsun hem de olası bir ret durumunda mahkeme yolum kapanmasın?",
+        "İdare Hukuku Avukatı: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Ma’muriy huquq advokatining turk rasmiy yozishma protokoliga va huquqiy himoya qoidalariga 100% mos keluvchi eng to‘g‘ri tavsiyasini tanlang:",
+      "textRu": "Выберите рекомендацию адвоката, на 100% соответствующую турецкому протоколу делопроизводства и защите процессуальных прав:",
+      "options": [
+        "Son paragrafta maddi hatanın tashih edilerek kararın yeniden gözden geçirilmesini isteyin; mutlaka «tüm yasal haklarım saklı kalmak kaydıyla» şerhini düşüp «bilgilerinize saygılarımla arz ve talep ederim» diyerek bitirin.",
+        "Üst makama yazarken «rica ederim» ifadesini kullanın ve mahkemeye gitmeyeceğinizi göstermek için yasal haklardan hiç söz etmeyin.",
+        "«İlgi» satırını ve dosya numarasını yazmanıza gerek yok; yalnızca «bu keyfî uygulamayı şiddetle kınıyorum» cümlesiyle bitirmeniz yeterlidir.",
+        "«Gerekçesiz kararınızı derhâl iptal etmenizi emrediyorum» yazın ve ekler listesine belgelerin onaylı fotoğrafını koyun."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda uchta asosiy qoida jamlangan: aniq talab (`tashih` + `yeniden gözden geçirilmesini`), sud huquqini himoyalovchi `tüm yasal haklarım saklı kalmak kaydıyla` qaydi va yuqori organga xos `arz ve talep ederim` yakuni.",
+      "explanationRu": "В 1-м варианте объединены три ключевые нормы: чёткое требование пересмотра, оговорка о сохранении законных прав и иерархически верная концовка `arz ve talep ederim`.",
+      "explanations": [
+        "To‘g‘ri! Ham huquqiy kafolat, ham rasmiy turk protokol yakuni benuqson tavsiya etilgan.",
+        "Yuqori organga `rica ederim` yozilmaydi; qonuniy huquqlarni saqlab qolish qaydi esa himoya uchun muhimdir.",
+        "`İlgi` va `dosya numarası` majburiy, hissiy ayblov esa arizani kuchsizlantiradi.",
+        "Komissiyaga `emrediyorum` deb yozish protokolga mutlaqo zid, «tasdiqlangan nusxa» esa `onaylı suret` bo‘ladi."
+      ]
+    },
+    {
+      "id": "q_tr_c1_33_m2",
+      "skillDomain": "writing",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Rasmiy rad va apellyatsiya yozishmasiga oid to‘rtta C1 atamani ularning aniq huquqiy-ma’muriy vazifasi bilan juftlang:",
+      "textRu": "Соотнесите четыре термина официально-правовой переписки уровня C1 с их точным значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "ilgi yazı",
+          "right": "Yangi yozishmada sana va raqami ko‘rsatilib asos qilib olinayotgan avvalgi rasmiy xat"
+        },
+        {
+          "id": "p2",
+          "left": "süre aşımı",
+          "right": "Qonunchilikda belgilangan ariza yoki e’tiroz bildirish muddatidan o‘tib ketish holati"
+        },
+        {
+          "id": "p3",
+          "left": "telafisi güç zarar",
+          "right": "Qaror ijro etilganda keyinchalik o‘rnini qoplab bo‘lmaydigan jiddiy huquqiy yoki moddiy zarar"
+        },
+        {
+          "id": "p4",
+          "left": "kamu denetçiliği",
+          "right": "Fuqarolarning davlat idoralari qarorlari ustidan bepul shikoyatlarini xolis ko‘ruvchi ombudsman instituti"
+        }
+      ],
+      "explanation": "Har to‘rtala ma’muriy-huquqiy atama amaliy yozishma va shikoyat tizimidagi aniq ma’nosiga moslashtirildi.",
+      "explanationRu": "Все четыре административно-правовых термина точно сопоставлены со своими определениями."
+    },
+    {
+      "id": "q_tr_c1_33_m3",
+      "skillDomain": "writing",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Muassasa nomidan yoziladigan xushmuomala, shaffof asoslangan va TDK imlosiga muvofiq rasmiy rad javobini (`resmî ret yazısı`) tanlang:",
+      "textRu": "Выберите официальный ответ об отказе от имени учреждения, сочетающий корректный тон, прозрачную мотивировку и точную орфографию TDK:",
+      "options": [
+        "12.10.2026 tarihli başvurunuz, değerlendirme komisyonumuzca incelenmiş olup kontenjan yetersizliği ve bütçe kısıtı nedeniyle mevcut koşullar çerçevesinde bu dönem için olumlu değerlendirilemediğini üzülerek bildiririz; gelecek dönem başvurularınızı memnuniyetle bekler, anlayışınız için teşekkür ederiz.",
+        "Başvurunuzu okuduk ama hiç beğenmedik; gerekçe açıklamaya mecbur değiliz, bir daha bu kuruma başvurmayın.",
+        "Başvurunuz resmi olarak değerlendirilmemişdir; halbuki kontenjan yetersizliği dolayısıyla kapsam dışı bırakdık, arz ederim.",
+        "Dosyanız süre aşımı olmadan reddedilmiştir; ancak hiçbir somut ret gerekçesi ve kanun yolu bildirilmesine gerek görülmemiştir."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda shaxssiz majhul uslub (`incelenmiş olup`, `olumlu değerlendirilemediğini`), xushmuomala ohang (`üzülerek bildiririz`, `anlayışınız için teşekkür ederiz`) va aniq obyektiv asoslar (`kontenjan yetersizliği`, `bütçe kısıtı`) birlashgan.",
+      "explanationRu": "В 1-м варианте сочетаются безличный пассивный регистр, деликатный тон и прозрачное указание объективных причин отказа.",
+      "explanations": [
+        "To‘g‘ri! Professional turk muassasasining namunaviy `resmî ret yazısı` uslubiga 100% mos.",
+        "Qo‘pol, hissiy va asoslanmagan (`gerekçesiz karar`) uslub rasmiy yozishmaga mutlaqo yot.",
+        "`Resmi`, `halbuki` da TDK uzaytirish belgisi tushgan, `değerlendirilmemişdir` (`-tir`) va `bırakdık` (`bıraktık`) da undosh moslashuvi buzilgan, shuningdek muassasa fuqaro nomiga `arz ederim` deb yozmaydi.",
+        "Aniq `ret gerekçesi` bermaslik va `kanun yolu` ni yashirish ma’muriy huquq prinsiplariga ziddir."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_33_reinf",
+    "skillDomain": "writing",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Tizim tasdiqnomasi barcha hujjatlar to‘liq yuklanganini isbotlamoqda; shu bois qaror bekor qilinib, xolis tekshiruv o‘tkazilishini barcha qonuniy huquqlarim saqlangan holda arz etaman» ma’nosini eng aniq beruvchi rasmiy turkcha gapni tanlang:",
+    "textRu": "Закрепление: выберите официальное турецкое предложение, наиболее точно передающее смысл «Системная справка-подтверждение доказывает полную загрузку документов; поэтому прошу отменить решение и провести беспристрастную проверку с сохранением всех моих законных прав»:",
+    "options": [
+      "Resmî teyit belgesi tüm destekleyici belgelerin eksiksiz yüklendiğini kanıtlamaktadır; bu nedenle ret kararının iptalini ve tarafsız inceleme yapılmasını tüm yasal haklarım saklı kalmak kaydıyla arz ederim.",
+      "Resmi teyit fotoğrafı bütün dosyaların eksik yüklendiğini göstermektedir; bu nedenle ret kararının kesinleşmesini rica ederim.",
+      "Keyfî teyit belgesi süre aşımını kanıtlamaktadır; bu nedenle maddi hatanın yürütülmesini üst makamdan rica ve emrederim.",
+      "Onaylı suret başvurumun kapsam dışı olduğunu kanıtlamaktadır; bu nedenle gerekçesiz kararın devamını arz ederim."
+    ],
+    "correctIndex": 0,
+    "explanation": "«Tasdiqnoma» = `resmî teyit belgesi`, «tasdiqlovchi hujjatlar» = `destekleyici belgeler`, «qarorning bekor qilinishi» = `ret kararının iptali`, «xolis tekshiruv» = `tarafsız inceleme`, «barcha qonuniy huquqlarim saqlangan holda» = `tüm yasal haklarım saklı kalmak kaydıyla`, yakun = `arz ederim`.",
+    "explanationRu": "Точные соответствия: `resmî teyit belgesi`, `destekleyici belgeler`, `ret kararının iptali`, `tarafsız inceleme`, `tüm yasal haklarım saklı kalmak kaydıyla`, `arz ederim`.",
+    "explanations": [
+      "To‘g‘ri! Barcha huquqiy atamalar, TDK imlosi va `arz ederim` protokoli benuqson qo‘llangan.",
+      "`Fotoğraf`, `eksik`, `kesinleşmesini` va `rica ederim` jumlani ma’no va protokol jihatidan butunlay buzgan.",
+      "`Keyfî`, `süre aşımı`, `rica ve emrederim` mutlaqo noto‘g‘ri va ziddiyatli.",
+      "`Kapsam dışı` va `gerekçesiz kararın devamı` talab maqsadiga teskari ma’no beradi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "arz etmek",
+      "turkishMeaningUz": "yuqori idoraga hurmat bilan ma’lum qilmoq, taqdim etmoq (shikoyat bo‘lmasa ham har bir rasmiy xatda!)",
+      "turkishMeaningRu": "почтительно представлять, доводить до сведения вышестоящей инстанции",
+      "uzbekLookalike": "arz qilmoq",
+      "uzbekMeaning": "shikoyat qilmoq, dod-faryod aytmoq (TR shikoyat: şikâyet etmek / itiraz etmek)",
+      "exampleTr": "Destekleyici belgelerin onaylı suretlerini ekte yüksek bilgilerinize saygılarımla arz ederim."
+    },
+    {
+      "turkish": "suret",
+      "turkishMeaningUz": "hujjatning rasmiy nusxasi (`onaylı suret` — tasdiqlangan nusxa)",
+      "turkishMeaningRu": "копия документа (`onaylı suret` — заверенная копия)",
+      "uzbekLookalike": "surat",
+      "uzbekMeaning": "fotosurat, tasvir, rasm (TR: fotoğraf / resim)",
+      "exampleTr": "Başvuru dosyasına diplomanın aslı yerine noter onaylı suretinin eklenmesi yeterlidir."
+    },
+    {
+      "turkish": "maddi hata",
+      "turkishMeaningUz": "hisob-kitob, raqam, ism yoki qaydga oid faktik/texnik xato (moliyaviy zarar emas!)",
+      "turkishMeaningRu": "фактическая или счётная ошибка в документе (не финансовый убыток!)",
+      "uzbekLookalike": "moddiy zarar / moddiy xato",
+      "uzbekMeaning": "pul-mulkka oid zarar (TR: mali zarar / maddi zarar — `maddi hata` esa faktik xato!)",
+      "exampleTr": "Puan çizelgesindeki toplama yanlışının açık bir maddi hata olduğu görülünce karar tashih edildi."
+    }
+  ],
+  "coversAuditGaps": [
+    "C1 administrative-legal correspondence: drafting courteous, transparently motivated institutional rejection letters (resmî ret yazısı) using impersonal passive modality (olumlu değerlendirilememiştir, uygun görülmemiştir, karşılanamamaktadır) and objective grounds",
+    "Drafting structured, evidence-backed Turkish appeal letters (gerekçeli itiraz dilekçesi): İlgi/Sayı/Konu architecture, tebliğ tarihi deadline calculation, maddi hata vs usul hatası vs değerlendirme hatası, onaylı suret & ekler listesi, reserving legal remedies (kamu denetçiliği, yürütmenin durdurulması, istinaf), and strict arz ederim vs rica ederim hierarchy"
+  ],
+  "culturalNoteUz": "Turkiya davlat boshqaruvi va universitet tizimida «Dilekçe Hakkı» (ariza va e’tiroz bildirish huquqi) Konstitutsiya bilan kafolatlangan bo‘lib, har bir yozma murojaat qayd raqami (`kayıt numarası`) bilan qabul qilinadi va belgilangan muddatda asoslangan javob berilishi shart. Rasmiy yozishmada `arz ederim` (quyi → yuqori) bilan `rica ederim` (yuqori → quyi) o‘rtasidagi iyerarxik farq shu qadar qat’iyki, hatto davlat xizmatchilari ham buning uchun maxsus «Resmî Yazışma Kuralları» qo‘llanmasiga amal qiladilar.",
+  "culturalNoteRu": "В государственной и университетской системе Турции право на подачу письменного обращения и апелляции («Dilekçe Hakkı») гарантировано Конституцией: каждое заявление регистрируется под входящим номером (`kayıt numarası`) и требует мотивированного ответа. Различие между `arz ederim` (снизу вверх) и `rica ederim` (сверху вниз) строго регламентировано официальными правилами делопроизводства («Resmî Yazışma Kuralları»).",
+  "reviewStatus": "published"
+}

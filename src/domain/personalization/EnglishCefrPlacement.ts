@@ -1,22 +1,43 @@
 import type { CefrLevelId, Question, QuestionAnswerSubmission } from '../entities/Question';
 
-export type PlacementCefrLevel = 'Pre-A1' | 'A1' | 'A2' | 'B1';
+export type PlacementCefrLevel = 'Pre-A1' | 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
 
-function resolveQuestionCefrTier(question: Question): 'A1' | 'A2' | 'B1' {
-  if (question.cefrLevel === 'B1' || question.cefrLevel === 'B2' || question.cefrLevel === 'C1' || question.cefrLevel === 'C2') {
-    return 'B1';
+const CEFR_RANK_TO_LEVEL: readonly PlacementCefrLevel[] = [
+  'Pre-A1',
+  'A1',
+  'A2',
+  'B1',
+  'B2',
+  'C1',
+  'C2',
+];
+
+export function englishQuestionCefrRank(question: Question): number {
+  switch (question.cefrLevel) {
+    case 'C2':
+      return 6;
+    case 'C1':
+      return 5;
+    case 'B2':
+      return 4;
+    case 'B1':
+      return 3;
+    case 'A2':
+      return 2;
+    case 'A1':
+    case 'Pre-A1':
+      return 1;
+    default:
+      if (question.difficulty === 'hard') return 3;
+      if (question.difficulty === 'medium') return 2;
+      return 1;
   }
-  if (question.cefrLevel === 'A2') return 'A2';
-  if (question.cefrLevel === 'A1' || question.cefrLevel === 'Pre-A1') return 'A1';
-  if (question.difficulty === 'hard') return 'B1';
-  if (question.difficulty === 'medium') return 'A2';
-  return 'A1';
 }
 
 /**
- * Calibrated English CEFR placement tier capped strictly at B1 (B2–C2 are DEFERRED).
- * Never manufactures completed lessons/nodes, though previously earned exit nodes
- * act as a floor without ever exceeding B1.
+ * Expert-estimated (not empirically calibrated via IRT/Rasch) English CEFR
+ * placement tier (`Pre-A1`..`C2`). Never manufactures completed lessons/nodes,
+ * though previously earned exit nodes act as a floor.
  */
 export function computeEnglishPlacementCefr(
   questions: Question[],
@@ -31,69 +52,76 @@ export function computeEnglishPlacementCefr(
     }
   }
 
-  let answered = 0;
-  let correct = 0;
-  let a1Total = 0;
-  let a1Correct = 0;
-  let a2Total = 0;
-  let a2Correct = 0;
-  let b1Total = 0;
-  let b1Correct = 0;
-
+  const skillMaxRank = new Map<string, number>();
   deduped.forEach((sub) => {
     const q = questionsById.get(sub.questionId)!;
-    answered += 1;
-    if (sub.isCorrect) correct += 1;
-
-    const tier = resolveQuestionCefrTier(q);
-    if (tier === 'A1') {
-      a1Total += 1;
-      if (sub.isCorrect) a1Correct += 1;
-    } else if (tier === 'A2') {
-      a2Total += 1;
-      if (sub.isCorrect) a2Correct += 1;
-    } else {
-      b1Total += 1;
-      if (sub.isCorrect) b1Correct += 1;
-    }
+    const prev = skillMaxRank.get(q.skillId) ?? 0;
+    const rank = sub.isCorrect ? englishQuestionCefrRank(q) : 0;
+    skillMaxRank.set(q.skillId, Math.max(prev, rank));
   });
 
-  const overall = answered > 0 ? correct / answered : 0;
-  const a1Acc = a1Total > 0 ? a1Correct / a1Total : overall;
-  const higherTotal = a2Total + b1Total;
-  const higherCorrect = a2Correct + b1Correct;
-  const higherAcc = higherTotal > 0 ? higherCorrect / higherTotal : overall;
-  const b1Acc = b1Total > 0 ? b1Correct / b1Total : higherAcc;
-  const a2Acc = a2Total > 0 ? a2Correct / a2Total : higherAcc;
-
-  let placed: PlacementCefrLevel = 'Pre-A1';
-  if (answered > 0) {
-    if (overall >= 0.875 && a1Acc >= 0.75 && higherAcc >= 0.75 && b1Acc >= 0.5) {
-      placed = 'B1';
-    } else if (overall >= 0.625 && a1Acc >= 0.5 && a2Acc >= 0.5) {
-      placed = 'A2';
-    } else if (overall >= 0.375) {
-      placed = 'A1';
-    } else {
-      placed = 'Pre-A1';
-    }
+  let placedRank = 0;
+  if (skillMaxRank.size > 0) {
+    const sorted = Array.from(skillMaxRank.values()).sort((a, b) => a - b);
+    placedRank = sorted.length >= 4 ? sorted[1] : sorted[0];
   }
 
-  if (completedNodeIds.includes('node_eng_a2_exit')) {
-    return 'B1';
-  }
-  if (completedNodeIds.includes('node_eng_a1_exit') && (placed === 'Pre-A1' || placed === 'A1')) {
-    return 'A2';
-  }
-  return placed;
+  let floorRank = 0;
+  if (completedNodeIds.includes('node_eng_c1_exit')) floorRank = Math.max(floorRank, 6);
+  else if (completedNodeIds.includes('node_eng_b2_exit')) floorRank = Math.max(floorRank, 5);
+  else if (completedNodeIds.includes('node_eng_b1_exit')) floorRank = Math.max(floorRank, 4);
+  else if (completedNodeIds.includes('node_eng_a2_exit')) floorRank = Math.max(floorRank, 3);
+  else if (completedNodeIds.includes('node_eng_a1_exit')) floorRank = Math.max(floorRank, 2);
+
+  const finalRank = Math.max(placedRank, floorRank);
+  return CEFR_RANK_TO_LEVEL[Math.min(6, Math.max(0, finalRank))];
 }
 
 export function getEnglishPlacementEntryNodeId(cefr: CefrLevelId | PlacementCefrLevel): string {
-  if (cefr === 'B1' || cefr === 'B2' || cefr === 'C1' || cefr === 'C2') {
-    return 'node_eng_b1_m1_travel';
+  switch (cefr) {
+    case 'C2':
+      return 'node_eng_c2_m1_negotiation';
+    case 'C1':
+      return 'node_eng_c1_m1_seminar';
+    case 'B2':
+      return 'node_eng_b2_m1_interview';
+    case 'B1':
+      return 'node_eng_b1_m1_travel';
+    case 'A2':
+      return 'node_eng_a2_m1_directions';
+    default:
+      return 'node_eng_a1_m1_greetings';
   }
-  if (cefr === 'A2') {
-    return 'node_eng_a2_m1_directions';
+}
+
+export function getEnglishPlacementUnlockedNodeIds(cefr?: string): string[] {
+  switch (cefr?.trim().toUpperCase()) {
+    case 'C2':
+      return [
+        'node_eng_a2_m1_directions',
+        'node_eng_b1_m1_travel',
+        'node_eng_b2_m1_interview',
+        'node_eng_c1_m1_seminar',
+        'node_eng_c2_m1_negotiation',
+      ];
+    case 'C1':
+      return [
+        'node_eng_a2_m1_directions',
+        'node_eng_b1_m1_travel',
+        'node_eng_b2_m1_interview',
+        'node_eng_c1_m1_seminar',
+      ];
+    case 'B2':
+      return [
+        'node_eng_a2_m1_directions',
+        'node_eng_b1_m1_travel',
+        'node_eng_b2_m1_interview',
+      ];
+    case 'B1':
+      return ['node_eng_a2_m1_directions', 'node_eng_b1_m1_travel'];
+    case 'A2':
+      return ['node_eng_a2_m1_directions'];
+    default:
+      return [];
   }
-  return 'node_eng_a1_m1_greetings';
 }

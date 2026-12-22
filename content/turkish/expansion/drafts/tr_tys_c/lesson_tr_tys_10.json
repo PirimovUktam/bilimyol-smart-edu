@@ -1,0 +1,1053 @@
+{
+  "id": "lesson_tr_tys_10",
+  "skillId": "skill_tr_speaking",
+  "skillDomain": "speaking",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 30,
+  "episodeTitle": "10-qism · TYS 180 daqiqalik imtihon simulyatsiyasi: minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+  "title": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+  "titleRu": "Стратегия 180-минутной симуляции TYS: минимальные пороги (8/6/16/16) и управление временем",
+  "summary": "Yunus Emre Enstitüsü 2026-11-23 TYS formati (jami 180 daqiqa, 3 sessiya, har bo‘lim 25 ball, majburiy minimal barajlar: Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16; B2: 46–69, C1: 70–100) bo‘yicha to‘liq `sınav simülasyonu` strategiyasi: `oturum düzeni`, `süre yönetimi`, `kaydırma hatası` va `zaman tuzağı` dan himoya, `nefes payı bırakmak`, `kelime kotası`, `son kontrol süresi`, `sınav kondisyonu` hamda hayajonsiz `serinkanlı` boshqaruv.",
+  "summaryRu": "Полная стратегия 180-минутной симуляции экзамена TYS по формату Yunus Emre Enstitüsü от 2026-11-23 (3 сессии, по 25 баллов на каждый раздел, обязательные пороги: Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16; B2: 46–69, C1: 70–100): тайм-менеджмент (`süre yönetimi`), защита от смещения строк (`kaydırma hatası`) и временных ловушек, квота слов (`kelime kotası`), выносливость и хладнокровие.",
+  "canDoUz": "180 daqiqalik to‘liq TYS simulyatsiyasida 3 sessiya jadvalini (`oturum düzeni`) va barcha 4 bo‘lim barajini (8/6/16/16) hisobga olgan holda har bosqich uchun aniq vaqt rejasini tuzib, `kaydırma hatası` va `zaman tuzağı` dan saqlana olaman hamda stress ostida ham `serinkanlı` qolib jarayon boshqaruvini qo‘lda saqlay olaman (`dizginleri ele almak`).",
+  "canDoRu": "Могу планировать и выполнять 180-минутную симуляцию TYS с учётом трёх сессий (`oturum düzeni`) и всех четырёх минимальных порогов (8/6/16/16), избегать смещения строк в бланке и временных ловушек, контролировать лимит слов и сохранять хладнокровие (`serinkanlı`) до завершения экзамена.",
+  "sceneVisualId": "scene_tys_exam",
+  "sceneVisualAltUz": "TYS imtihon simulyatsiyasi auditoriyasida koordinator, murabbiy va nomzodlar 180 daqiqalik jadval, 8/6/16/16 minimal barajlar hamda javob varaqasi bilan vaqt taqsimotini mashq qilmoqda.",
+  "sceneVisualAltRu": "В аудитории симуляции TYS координатор, тренер и кандидаты отрабатывают 180-минутный регламент, минимальные пороги 8/6/16/16 и работу с бланком ответов.",
+  "hookUz": "Tasavvur qiling: nomzod umumiy 74 ball (C1 oralig‘i!) to‘pladi, lekin Yazma bo‘limida vaqti yetmay 15/25 ball oldi — natijada B2 sertifikati ham berilmadi! Chunki Yunus Emre Enstitüsü 2026-11-23 formatida 180 daqiqa davomida 4 ta alohida `bölüm barajı` (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16) qat’iy ishlaydi. Bugun Koordinatör Deniz, Eğitmen Hakan hamda nomzodlar Elif va Timur bilan 180 daqiqalik to‘liq TYS taktikasini daqiqama-daqiqa chizamiz!",
+  "hookRu": "Представьте: кандидат набрал 74 балла (диапазон C1!), но из-за нехватки времени в разделе Yazma получил 15 из 25 — и не получил даже сертификат B2! По регламенту Yunus Emre Enstitüsü (2026-11-23) за 180 минут необходимо преодолеть все 4 порога (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16). Разберём поминутную тактику вместе с координатором Дениз, тренером Хаканом, Элиф и Тимуром!",
+  "dialogueAudioId": "audio_tr_tys_10",
+  "dialogueLines": [
+    {
+      "speaker": "Koordinatör Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Merhaba arkadaşlar, bugünkü tam süreli sınav simülasyonu brifingimize hoş geldiniz. Yunus Emre Enstitüsünün 2026-11-23 formatına göre TYS toplam yüz seksen dakika sürer ve üç oturum düzeni içinde uygulanır. İlk oturumda altmış dakikalık Okuma hemen ardından mola olmadan kırk beş dakikalık Dinleme ile devam eder; ikinci oturum altmış dakikalık Yazma, üçüncü oturum ise on beş dakikalık Konuşma bölümünden oluşur.",
+      "uz": "Salom do‘stlar, bugungi to‘liq vaqtli imtihon simulyatsiyasi brifingimizga xush kelibsiz. Yunus Emre Enstitüsü ning 2026-11-23 formatiga ko‘ra TYS jami 180 daqiqa davom etadi va uch sessiya tartibida (`oturum düzeni`) o‘tkaziladi. Birinchi sessiyada 60 daqiqalik Okuma darhol ortidan tanaffussiz 45 daqiqalik Dinleme bilan davom etadi; ikkinchi sessiya 60 daqiqalik Yazma, uchinchi sessiya esa 15 daqiqalik Konuşma bo‘limidan iborat.",
+      "ru": "Здравствуйте, друзья, добро пожаловать на брифинг полноформатной симуляции экзамена. По формату Yunus Emre Enstitüsü (2026-11-23) TYS длится 180 минут и проходит в три сессии: в первой 60 минут чтения сразу без перерыва сменяются 45 минутами аудирования, вторая сессия — 60 минут письма, третья — 15 минут говорения."
+    },
+    {
+      "speaker": "Eğitmen Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Puanlama ölçeğini de baştan netleştirelim. Dört becerinin puan ağırlığı eşittir, her biri yirmi beş puandır. B2 sertifika düzeyi için toplamda kırk altı ila altmış dokuz, C1 düzeyi için yetmiş ila yüz puan gerekir. Ancak kritik kural şudur: Okumadan en az sekiz, Dinlemeden en az altı, Yazma ve Konuşmadan ise en az on altışar puanlık bölüm barajını aşmazsanız toplam puanınız yetmişi geçse bile sertifika düzenlenmez.",
+      "uz": "Baholash shkalasini (`puanlama ölçeği`) ham boshidan aniqlashtirib olaylik. To‘rt ko‘nikmaning ball salmog‘i teng — har biri 25 ball. B2 sertifikat darajasi uchun jami 46–69, C1 darajasi uchun 70–100 ball kerak. Biroq hal qiluvchi qoida shuki: Okuma dan kamida 8, Dinleme dan kamida 6, Yazma va Konuşma dan esa kamida 16 tadan bo‘lim barajidan (`bölüm barajı`) o‘tmasangiz, umumiy ballingiz 70 dan oshsa ham sertifikat berilmaydi.",
+      "ru": "Уточним сразу шкалу оценивания. Вес всех четырёх навыков одинаков — по 25 баллов. Для уровня B2 нужно 46–69 баллов, для C1 — 70–100. Но главное правило таково: без преодоления минимального порога по каждому разделу (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16) сертификат не выдаётся, даже если сумма превышает 70."
+    },
+    {
+      "speaker": "Aday Elif",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Hocam, geçen haftaki denemede tam da bundan korktum! Okumada iki şık arasında kalıp tek bir zor soruya takılıp kaldım. Son beş dakikada cevap kâğıdını hızla doldururken az kalsın kaydırma hatası yapıyordum, sonra da Dinleme başladığında hiç odaklanamadım.",
+      "uz": "Ustoz, o‘tgan haftagi mashq sinovida aynan shundan qo‘rqdim! Okuma da ikki variant o‘rtasida ikkilanib (`iki şık arasında kalmak`) bitta qiyin savolda to‘xtab qoldim (`soruya takılıp kalmak`). Oxirgi besh daqiqada javob varaqasini shoshilib to‘ldirayotganda qator siljitish xatosi (`kaydırma hatası`) qilib qo‘yishimga bir bahya qoldi, keyin Dinleme boshlanganda umuman diqqat jamlay olmadim.",
+      "ru": "Преподаватель, на прошлой неделе я как раз этого испугалась! В чтении я застряла на одном трудном вопросе между двумя вариантами. В последние пять минут, торопясь заполнить бланк, чуть не допустила ошибку смещения строк, а потом на аудировании вообще не смогла сосредоточиться."
+    },
+    {
+      "speaker": "Koordinatör Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok tipik bir zaman tuzağı yaşadın, Elif. Okuma oturumunda her kırk soruyu tek tek aynı anda çözmeye çalışmak yerine önce net bildiğin maddelerle sağlıklı bir tempo tutturmalısın. İki şık arasında doksan saniyeden fazla oyalanırsan yanına belirgin bir geri dönüş işareti koy ve geç; ayrıca yanıtlarını her beş soruda bir cevap kâğıdına aktararak kaydırma hatasını tamamen sıfırla.",
+      "uz": "Juda tipik vaqt tuzog‘iga (`zaman tuzağı`) tushibsan, Elif. Okuma sessiyasida barcha 40 savolni bittalab bir zumda yechishga urinish o‘rniga avval aniq biladigan savollaring bilan barqaror sur’at (`tempo tutturmak`) yo‘lga qo‘yishing kerak. Ikki variant o‘rtasida 90 soniyadan ortiq ushlanib qolsang, yoniga aniq qayta ko‘rish belgisini (`geri dönüş işareti`) qo‘yib o‘tib ket; shuningdek javoblarni har besh savolda javob varaqasiga ko‘chirib, qator siljishi xatosini butunlay yo‘qot.",
+      "ru": "Ты попала в классическую временную ловушку, Элиф. В чтении нужно сперва поймать рабочий темп на ясных вопросах. Если колеблешься между двумя вариантами дольше 90 секунд, ставь пометку для возврата и иди дальше, а ответы переноси в бланк каждые пять вопросов, чтобы полностью исключить смещение строк."
+    },
+    {
+      "speaker": "Aday Timur",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Benim en büyük endişem Yazma oturumu, Hakan Hocam. Altmış dakikada iki ayrı görev var ve asgari baraj on altı puan. İlk görevde grafik açıklarken süre yirmi beş dakikaya sarkınca ikinci görevdeki iki yüz sözcüklük denemede kelime kotasını zar zor tutturabildim.",
+      "uz": "Mening eng katta xavotirim Yazma sessiyasi, Hakan ustoz. Oltmish daqiqada ikkita alohida topshiriq bor va minimal baraj 16 ball. Birinchi topshiriqda grafik sharhlayotganda vaqt 25 daqiqaga cho‘zilib ketgach (`sarkmak`), ikkinchi topshiriqdagi 200 so‘zlik esseda so‘z chegarasini (`kelime kotası`) zo‘rg‘a bajardim.",
+      "ru": "Больше всего меня тревожит сессия письма, Хакан-ходжа. За шестьдесят минут нужно выполнить два задания при минимальном пороге 16 баллов. Когда описание графика в первом задании затянулось до 25 минут, во втором эссе на 200 слов я еле уложился в квоту слов."
+    },
+    {
+      "speaker": "Eğitmen Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika bir gözlem, Timur. Yazma oturumu için net süre yönetimi planı şudur: Birinci görevde en az yüz yirmi beş sözcük için en fazla yirmi dakika harca, kesinlikle yirmi ikinci dakikaya sarkma. İkinci görev için kırk dakikalık nefes payı bırak: ilk beş dakika taslak aşaması, yirmi sekiz dakika yazım, son yedi dakika ise son kontrol süresi olsun.",
+      "uz": "Ajoyib kuzatish, Timur. Yazma sessiyasi uchun aniq vaqt boshqaruvi (`süre yönetimi`) rejasi mana bunday: birinchi topshiriqda kamida 125 so‘z uchun ko‘pi bilan 20 daqiqa sarfla, aslo 22-daqiqaga cho‘zilib ketma. Ikkinchi topshiriq uchun 40 daqiqalik zaxira vaqt qoldir (`nefes payı bırakmak`): dastlabki 5 daqiqa rejalashtirish (`taslak aşaması`), 28 daqiqa yozish va oxirgi 7 daqiqa yakuniy tekshiruv (`son kontrol süresi`) bo‘lsin.",
+      "ru": "Отличное наблюдение, Тимур. Чёткий план на Yazma таков: на первое задание (≥125 слов) максимум 20 минут, ни в коем случае не затягивать дальше. На второе оставь 40 минут запаса: 5 минут на черновик плана, 28 минут на написание и 7 минут на финальную проверку."
+    },
+    {
+      "speaker": "Aday Elif",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Peki kelime kotasını kontrol ederken her sözcüğü tek tek saymak çok vakit almıyor mu? Sınav yönergesine uyduğumuzdan pratik olarak nasıl emin olacağız?",
+      "uz": "Xo‘sh, so‘z chegarasini tekshirayotganda har bir so‘zni bittalab sanash ko‘p vaqt olmaydimi? Imtihon yo‘riqnomasiga (`sınav yönergesi`) amal qilganimizga amaliy jihatdan qanday ishonch hosil qilamiz?",
+      "ru": "А разве поштучный подсчёт слов для проверки квоты не отнимает слишком много времени? Как на практике убедиться, что требования инструкции выполнены?"
+    },
+    {
+      "speaker": "Eğitmen Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Elbette tek tek saymayacaksın! Simülasyon denemelerinde kendi el yazınla bir satıra ortalama kaç sözcük yazdığını önceden hesapla. Örneğin satır başına dokuz sözcük yazıyorsan birinci görevde en az on altı satır, ikinci görevde ise en az yirmi beş satır yazdığında kelime kotasını rahatça garantiye almış olursun.",
+      "uz": "Albatta bittalab sanamaysan! Simulyatsiya mashqlarida o‘z husnixating bilan bitta qatorga o‘rtacha nechta so‘z yozishingni oldindan hisoblab ol. Masalan, qatoriga to‘qqizta so‘z yozsang, birinchi topshiriqda kamida 16 qator, ikkinchi topshiriqda esa kamida 25 qator yozganingda so‘z chegarasini bemalol kafolatlab qo‘ygan (`garantiye almak`) bo‘lasan.",
+      "ru": "Конечно, считать по одному слову не нужно! На пробниках заранее посчитай, сколько слов в среднем помещается у тебя в одной строке. Если, например, девять слов, то 16 строк в первом задании и 25 во втором надёжно гарантируют выполнение квоты."
+    },
+    {
+      "speaker": "Aday Timur",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Peki yüz seksen dakika boyunca zihinsel yorgunlukla nasıl başa çıkacağız? Özellikle ikinci oturumun sonunda odaklanma sürem düşüyor ve Konuşma öncesi sınav kaygısı artıyor.",
+      "uz": "Xo‘sh, 180 daqiqa davomida aqliy charchoqni qanday yengamiz? Ayniqsa ikkinchi sessiya oxirida diqqatni jamlash davomiyligim (`odaklanma süresi`) pasayadi va Konuşma oldidan imtihon xavotiri (`sınav kaygısı`) kuchayadi.",
+      "ru": "А как справляться с умственной усталостью на протяжении всех 180 минут? Особенно к концу второй сессии у меня падает концентрация и перед говорением растёт тревожность."
+    },
+    {
+      "speaker": "Koordinatör Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bu tamamen sınav kondisyonu meselesi, Timur. Gerçek sınavdan önce en az iki kez tek oturumda kesintisiz yüz seksen dakikalık prova yapın. Oturum aralarında telefon ekranına bakıp eski soruların cevabını tartışmayın; birkaç dakika su içip kısa yürüyüş yapmak beyni tazeler ve odaklanma süresini uzatır.",
+      "uz": "Bu butunlay imtihon chidamliligi (`sınav kondisyonu`) masalasi, Timur. Haqiqiy imtihondan oldin kamida ikki marta bir o‘tirishda uzluksiz 180 daqiqalik sinov o‘tkazing. Sessiyalar oralig‘ida telefon ekraniga tikilib oldingi savollarning javobini muhokama qilmang; bir necha daqiqa suv ichib qisqa yurib kelish miyani yangilaydi va diqqatni jamlash davomiyligini uzaytiradi.",
+      "ru": "Это целиком вопрос экзаменационной выносливости, Тимур. До настоящего экзамена пройдите минимум две непрерывные 180-минутные пробы. В перерывах не смотрите в телефон и не обсуждайте прошлые вопросы — вода и короткая прогулка освежают мозг и продлевают концентрацию."
+    },
+    {
+      "speaker": "Aday Elif",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bir de Dinleme sırasında kayıttaki bir ayrıntıyı kaçırdığımda hemen panik havasına kapılıp sonraki iki soruyu da kaybediyorum. O anda ne yapmalıyım?",
+      "uz": "Yana Dinleme paytida yozuvdagi bitta tafsilotni o‘tkazib yuborsam, darhol vahima kayfiyatiga tushib (`panik havasına kapılmak`) keyingi ikki savolni ham boy beraman. O‘sha lahzada nima qilishim kerak?",
+      "ru": "А когда на аудировании я пропускаю одну деталь записи, то сразу поддаюсь панике и теряю ещё два следующих вопроса. Что делать в такой момент?"
+    },
+    {
+      "speaker": "Koordinatör Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "O anda tek kural serinkanlı kalıp kaçan soruyu zihnen kapatmaktır. Bir sorunun kaybı barajın altında kalmanıza yol açmaz ama panik yüzünden gelen zincirleme kayıplar tehlikelidir. Derin bir nefes alıp bir sonraki soru köküne gözünüzü çevirdiğiniz anda dizginleri yeniden ele almış olursunuz.",
+      "uz": "O‘sha lahzadagi yagona qoida — bosiq (`serinkanlı`) qolib, o‘tib ketgan savolni xayolan yopishdir. Bitta savolni yo‘qotish barajdan past qolishingizga (`barajın altında kalmak`) olib kelmaydi, lekin vahima tufayli keladigan zanjirli yo‘qotishlar xavfli. Chuqur nafas olib ko‘zingizni keyingi savol o‘zagiga qaratgan zahoti nazoratni qayta qo‘lga olgan (`dizginleri ele almak`) bo‘lasiz.",
+      "ru": "Единственное правило в тот момент — сохранять хладнокровие и мысленно закрыть пропущенный вопрос. Один пропуск не опустит вас ниже порога, опасна цепная реакция паники. Сделайте вдох и переведите взгляд на следующий вопрос — так вы сразу вернёте себе контроль."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_tys_10_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "180 daqiqalik TYS simulyatsiyasi brifingiga ko‘ra Koordinatör Deniz va Eğitmen Hakan Yazma vaqt taqsimoti hamda Okuma javob varaqasi xavfsizligi bo‘yicha qaysi aniq taktikani tavsiya qildilar?",
+    "textRu": "Какую конкретную тактику по распределению времени в Yazma и заполнению бланка в Okuma рекомендовали координатор Дениз и тренер Хакан?",
+    "options": [
+      "Okuma da har 5 savolda javoblarni `cevap kâğıdı` ga ko‘chirish va 90 soniyadan ortiq ikkilangan savolga `geri dönüş işareti` qo‘yib o‘tish; Yazma da 1-topshiriqni ≤20 daqiqada tugatib, 2-topshiriqqa 40 daqiqa (5 reja + 28 yozish + 7 yakuniy tekshiruv) qoldirish",
+      "Okuma dagi barcha 40 javobni oxirgi 3 daqiqada bir yo‘la optik varaqaga ko‘chirish va Yazma da 1-topshiriqqa 35 daqiqa sarflab, 2-topshiriqni rejasiz yozish",
+      "Har ikki Yazma topshirig‘ida so‘zlarni bittalab sanab chiqish va Dinleme da bir savol o‘tib ketsa, uni eslash uchun keyingi yozuvni e’tiborsiz qoldirish",
+      "Okuma va Dinleme dan jami 50 ball olish evaziga Yazma barajini (≥16/25) hisobga olmasdan faqat Konuşma ga e’tibor qaratish"
+    ],
+    "correctIndex": 0,
+    "explanation": "Deniz har 5 savolda javob varaqasini belgilash va 90 soniyadan oshgan qiyin savolga `geri dönüş işareti` qo‘yib o‘tishni; Hakan esa Yazma 60 daqiqasini 20 daq (1-topshiriq) + 40 daq (5 reja + 28 yozish + 7 `son kontrol süresi`) ko‘rinishida taqsimlashni buyurdi.",
+    "explanationRu": "Дениз рекомендовала переносить ответы в бланк каждые 5 вопросов и помечать трудные задания после 90 секунд, а Хакан — делить 60 минут Yazma как 20 минут на 1-е задание и 40 минут (5 план + 28 письмо + 7 проверка) на 2-е.",
+    "explanations": [
+      "To‘g‘ri! Brifingdagi ham Okuma, ham Yazma bo‘yicha raqamli vaqt va xavfsizlik qoidalari to‘liq aks etgan.",
+      "Oxirgi daqiqada ko‘chirish `kaydırma hatası` xavfini oshiradi; 1-topshiriqning cho‘zilishi (`sarkmak`) esa aynan tanqid qilingan xatodir.",
+      "Hakan so‘zlarni bittalab sanamasdan qator boshiga o‘rtacha so‘z sonini bilishni, Deniz esa o‘tib ketgan savolni xayolan yopib `serinkanlı` qolishni uqtirdi.",
+      "4 bo‘lim barajidan (8/6/16/16) birortasidan past qolinsa (`barajın altında kalmak`), umumiy ball yuqori bo‘lsa ham sertifikat berilmaydi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "2026-11-23 YEE TYS · 180 Daqiqa · 3 Sessiya",
+      "badgeRu": "YEE TYS 2026-11-23 · 180 минут · 3 сессии",
+      "title": "180 daqiqalik `oturum düzeni` va 8/6/16/16 barajlar xaritasi",
+      "titleRu": "Схема 3 сессий (`oturum düzeni`) и порогов 8/6/16/16",
+      "turkishText": "1. Oturum: Okuma (60 dk, 40 soru, ≥8/25) + Dinleme (45 dk, 30 soru, ≥6/25) | 2. Oturum: Yazma (60 dk, 2 görev, ≥16/25) | 3. Oturum: Konuşma (15 dk, 1+7 görev, ≥16/25)",
+      "pronunciation": "B2: 46–69 ball · C1: 70–100 ball (faqat barcha 4 bo‘lim barajidan o‘tilganda!)",
+      "uzExplanation": "TYS da har bir ko‘nikmaning `puan ağırlığı` teng (25 balldan = 100 ball). Eng keng tarqalgan xato — faqat umumiy ballga qarab, minimal barajlarni unutishdir. Ayniqsa Yazma (≥16/25) va Konuşma (≥16/25) bo‘limlarida baraj yuqori bo‘lib, bu ikki sessiyada 15 ball olgan nomzod umumiy 75+ ball to‘plagan bo‘lsa ham sertifikat ololmaydi.",
+      "ruExplanation": "Вес всех четырёх разделов равен (по 25 баллов = 100). Главная ошибка — следить лишь за суммой и забывать о порогах. В Yazma и Konuşma порог особенно высок (≥16/25): набрав 15 баллов в одном из них, кандидат не получает сертификат даже при сумме 75+."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "1. Oturum (105 daq) · Okuma + Dinleme Taktikasi",
+      "badgeRu": "1-я сессия (105 мин) · Тактика Okuma + Dinleme",
+      "title": "`Zaman tuzağı`, `geri dönüş işareti` va `kaydırma hatası` dan himoya",
+      "titleRu": "Защита от временных ловушек и смещения строк в бланке",
+      "turkishText": "tempo tutturmak → soruya takılıp kalmamak → geri dönüş işareti → her 5 soruda cevap kâğıdı → serinkanlı Dinleme geçişi",
+      "pronunciation": "[za-MAN tu-za-ı · kay-dır-MA ha-ta-sı · se-rin-kan-LI]",
+      "uzExplanation": "Okuma (60 daq / 40 savol) da har savolga o‘rtacha 1,5 daqiqa to‘g‘ri keladi. 1) Qisqa va aniq savollar bilan dastlabki 20 daqiqada `tempo tutturmak` va ≥8 barajini `garantiye almak`; 2) `İki şık arasında kalmak` holatida 90 soniyadan ko‘p qolmay `geri dönüş işareti` qo‘yish; 3) Har 5 savolda `cevap kâğıdı` ga ko‘chirib `kaydırma hatası` ni yo‘qotish; 4) Tanaffussiz boshlanadigan Dinleme ga `serinkanlı` o‘tish!",
+      "ruExplanation": "В Okuma (60 мин / 40 вопросов) на один вопрос в среднем 1,5 минуты: 1) поймать темп на ясных вопросах и гарантировать порог ≥8; 2) при сомнениях дольше 90 сек ставить пометку возврата; 3) переносить ответы в бланк каждые 5 вопросов; 4) хладнокровно перейти к Dinleme без перерыва."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "2. Oturum (60 daq) · Yazma 20 + 40 Formulasi",
+      "badgeRu": "2-я сессия (60 мин) · Формула Yazma 20 + 40",
+      "title": "`Nefes payı bırakmak`: 1-topshiriqqa 20 daq, 2-topshiriqqa 40 daq",
+      "titleRu": "Запас времени: 20 минут на 1-е задание и 40 минут на 2-е",
+      "turkishText": "1. Görev (≥125 sözcük, 10 puan): 3 dk taslak + 14 dk yazım + 3 dk kontrol  |  2. Görev (≥200 sözcük, 15 puan): 5 dk taslak + 28 dk yazım + 7 dk son kontrol süresi",
+      "pronunciation": "[ne-FES pa-yı bı-rak-mak · ke-li-ME ko-ta-sı · tas-LAK a-şa-ma-sı]",
+      "uzExplanation": "Yazma baraji ≥16/25! Agar 1-topshiriq 25–30 daqiqaga cho‘zilib ketsa (`sarkmak`), 15 ballik 2-topshiriq (≥200 so‘z) xom qoladi va nomzod 14–15 ballda `barajın altında kalmak` xavfiga tushadi. Har bir satrda o‘rtacha so‘z soningizni oldindan biling (`kelime kotası` ni satr bilan nazorat qilish) va oxirgi 7 daqiqani albatta `son kontrol süresi` ga ajrating!",
+      "ruExplanation": "Порог Yazma — ≥16/25. Если 1-е задание затягивается до 25–30 минут (`sarkmak`), 15-балльное эссе (≥200 слов) страдает. Зная среднее число слов в строке, контролируйте `kelime kotası` без подсчёта каждого слова и всегда оставляйте 7 минут на финальную проверку."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "3. Oturum (15 daq) va 180 Daqiqalik Aqliy Bardoshlilik",
+      "badgeRu": "3-я сессия (15 мин) и экзаменационная выносливость",
+      "title": "`Sınav kondisyonu`, `odaklanma süresi` va `dizginleri ele almak`",
+      "titleRu": "Выносливость, концентрация и сохранение контроля",
+      "turkishText": "sınav kaygısı → panik havasına kapılmamak → oturum arasında dijital mola → Konuşmada ilk 3 saniye nefes ve yapılandırılmış giriş",
+      "pronunciation": "[sı-NAV kon-dis-yo-nu · o-dak-lan-MA sü-re-si · diz-gin-le-Rİ e-le al-mak]",
+      "uzExplanation": "180 daqiqa davomida yuqori aniqlikni saqlash — sport kabi mashq qilinadigan `sınav kondisyonu` dir. 1) Imtihondan 2 hafta oldin kamida 2 marta uzluksiz 180 daqiqalik `sınav simülasyonu` o‘tkazing; 2) Sessiya tanaffuslarida telefon tekshirmay, suv ichib ko‘z va miyaga dam bering; 3) Konuşma boshida 2–3 soniya bosiq nafas olib, kirish gapi bilan darhol `dizginleri ele almak`!",
+      "ruExplanation": "Сохранять точность 180 минут — это тренируемая выносливость (`sınav kondisyonu`): проведите минимум 2 полные симуляции за две недели до теста, в перерывах откажитесь от телефона ради отдыха глаз и мозга, а в начале Konuşma спокойным вдохом сразу возьмите контроль в свои руки."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Imtihon Strategiyasi Kalkalari",
+      "badgeRu": "Узбекский ↔ Турецкий · Экзаменационные кальки",
+      "title": "«Vaqt yetmadi» va «barcha bo‘limni o‘tdim» gaplarining tabiiy turkchasi",
+      "titleRu": "Естественные турецкие формулы вместо дословных узбекских калек",
+      "turkishText": "Süreyi yetiştiremedim.  |  Dört bölüm barajını da aştım.  |  İlk görev yirmi beş dakikaya sarktı.",
+      "pronunciation": "«Barajdan o‘tdim» = barajı aştım  ·  «Vaqtim cho‘zilib ketdi» = süre sarktı",
+      "uzExplanation": "O‘zbek tilidan so‘zma-so‘z tarjima qilganda talabalar ko‘pincha «barajdan geçtim» yoki «vaktim uzun oldu» deb aytadi. Turk tilida rasmiy va C1 uslubida: «chegaradan o‘tmoq» = `barajı aşmak` (yoki `barajı geçmek`), «past qolmoq» = `barajın altında kalmak`, «muddatdan chiqib cho‘zilmoq» = `sarkmak`, «vaqtni yetkaza olmaslik» = `süreyi yetiştirememek` ishlatiladi.",
+      "ruExplanation": "Избегайте калек вроде «barajdan geçtim» или «vaktim uzun oldu». В естественном турецком C1 используются устойчивые выражения: `barajı aşmak`, `barajın altında kalmak`, `süre sarkmak`, `süreyi yetiştirememek`.",
+      "wrongUzbekTransfer": "Birinci görev uzun oldu, bu yüzden ikinci görevde barajdan geçemedim. (❌)",
+      "naturalTurkish": "Birinci görev planlanan sürenin dışına sarktığı için ikinci görevde kelime kotasını yetiştirmekte zorlandım."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Imtihon Atamalari!",
+      "badgeRu": "Ложные друзья · Экзаменационные термины!",
+      "title": "asgari (minimal) ≠ askariy (harbiy)! · oturum (sessiya) ≠ o‘tirish (ziyofat)! · şık (variant) ≠ faqat bashang!",
+      "titleRu": "asgari (минимальный) · oturum (сессия) · şık (вариант ответа в тесте)",
+      "turkishText": "asgari puan barajı  |  üçüncü oturum düzeni  |  iki şık arasında kalmak",
+      "pronunciation": "[as-ga-Rİ = minimal · as-ke-Rİ = harbiy · o-tu-RUM = sessiya · şık = test varianti]",
+      "uzExplanation": "1) **`asgari`**: «harbiy / askariy» EMAS (`askerî`), balki **«eng kam, minimal»** demakdir (`asgari baraj puanı` = minimal o‘tish balli)!\n2) **`oturum`**: o‘zbekcha «o‘tirish / ziyofat» emas, balki konferensiya, majlis yoki **imtihon sessiyasi** (`1. Oturum: Okuma + Dinleme`).\n3) **`şık`**: sifat sifatida «didli, bashang» bo‘lsa-da, test muhitida ot bo‘lib **«test varianti (A/B/C/D)»** ma’nosini beradi (`iki şık arasında kalmak`).",
+      "ruExplanation": "1) **`asgari`** — «минимальный» (`asgari puan`), а НЕ «военный» (`askerî`)! 2) **`oturum`** — официальная экзаменационная или конференционная сессия, а не застолье. 3) **`şık`** в тестовом контексте — «вариант ответа (A/B/C/D)» (`iki şık arasında kalmak`).",
+      "wrongUzbekTransfer": "Sınavın askeri puanını bilmiyorum ve akşamki oturumda şık elbiseyle şık seçtim. (❌)",
+      "naturalTurkish": "Sınavın asgari bölüm barajlarını baştan bildiğim için birinci oturumda iki şık arasında kaldığımda paniklemedim."
+    }
+  ],
+  "grammarLab": {
+    "title": "Diqqatni boshqarish zanjiri: odak → odaklan → odaklanma → odaklanmamız → odaklanmamızı",
+    "titleRu": "Цепочка концентрации: odak → odaklan → odaklanma → odaklanmamız → odaklanmamızı",
+    "root": "odak",
+    "rootMeaningUz": "markaz, fokus, diqqat nuqtasi",
+    "rootMeaningRu": "фокус, центр внимания",
+    "harmonyType": "2-way/4-way (kalın: a/ı) + iyelik (-mız) + belirtme (-ı)",
+    "chain": [
+      {
+        "suffix": "-lan",
+        "surfaceForm": "odaklanmak",
+        "triggerVowel": "a (kalın) → -lan",
+        "ruleNoteUz": "Otdan fe’l yasovchi `-lan` qalin `a` unlisidan keyin qo‘shilib «diqqatni jamlamoq, fokuslanmoq» fe’lini hosil qiladi.",
+        "ruleNoteRu": "Глагольный аффикс `-lan` после твёрдой `a` образует глагол «сосредоточиваться, фокусироваться».",
+        "meaningUz": "diqqatni jamlamoq",
+        "meaningRu": "сосредоточиваться"
+      },
+      {
+        "suffix": "-ma",
+        "surfaceForm": "odaklanma",
+        "triggerVowel": "a (kalın) → -ma",
+        "ruleNoteUz": "Harakat nomi (isim-fiil) `-ma` qalin unli uyg‘unligida qo‘shilib `odaklanma süresi` (diqqatni jamlash davomiyligi) birikmasini yasaydi.",
+        "ruleNoteRu": "Отглагольное имя `-ma` по твёрдой гармонии даёт существительное «концентрация» (`odaklanma süresi`).",
+        "meaningUz": "diqqatni jamlash",
+        "meaningRu": "концентрация внимания"
+      },
+      {
+        "suffix": "-mız",
+        "surfaceForm": "odaklanmamız",
+        "triggerVowel": "a (kalın, düz) → -mız",
+        "ruleNoteUz": "Unli bilan tugagan harakat nomiga 1-shaxs ko‘plik egalik qo‘shimchasi 4-yo‘nalishli uyg‘unlikda `-mız` shaklida ulanadi.",
+        "ruleNoteRu": "К имени действия на гласную добавляется притяжательный аффикс 1-го лица мн. ч. `-mız` (твёрдая негубная гармония).",
+        "meaningUz": "bizning diqqatni jamlashimiz",
+        "meaningRu": "наша концентрация"
+      },
+      {
+        "suffix": "-ı",
+        "surfaceForm": "odaklanmamızı",
+        "triggerVowel": "ı (kalın, düz) → -ı",
+        "ruleNoteUz": "`korumak` / `bozmak` / `artırmak` kabi o‘timli fe’llar aniq to‘ldiruvchi (`belirtme hâli` `-ı`) talab qiladi: `odaklanmamızı korumak`.",
+        "ruleNoteRu": "Переходные глаголы (`korumak`, `artırmak`) требуют винительного падежа `-ı`: `odaklanmamızı korumak`.",
+        "meaningUz": "diqqatni jamlashimizni",
+        "meaningRu": "нашу концентрацию (вин. п.)"
+      }
+    ],
+    "challengePromptUz": "«180 daqiqalik imtihon davomida diqqatni jamlashimizni saqlash» ma’nosini beruvchi to‘g‘ri turkcha shakl qaysi?",
+    "challengePromptRu": "Какая морфологически верная форма передаёт «сохранять нашу концентрацию» в 180-минутном экзамене?",
+    "challengeStem": "Yüz seksen dakikalık sınav boyunca ___ korumak için oturum aralarında ekranlardan uzak durmalıyız.",
+    "challengeOptions": [
+      "odaklanmamızı",
+      "odaklanmamızi",
+      "odaklenmamızı",
+      "odaklanmamıza"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "`odak` qalin unlili o‘zak bo‘lgani uchun barcha qo‘shimchalar qalin unli uyg‘unligida (`-lan-ma-mız-ı`) keladi; `korumak` fe’li esa jo‘nalish `-a` emas, tushum `-ı` kelishigini boshqaradi: **`odaklanmamızı`**.",
+    "explanationRu": "От твёрдой основы `odak` все аффиксы идут по твёрдой гармонии (`-lan-ma-mız-ı`), а глагол `korumak` требует винительного падежа `-ı`: **`odaklanmamızı`**."
+  },
+  "speaking": {
+    "scenario": "TYS Karşılıklı Konuşma formatida imtihon stressi, vaqt boshqaruvi va baraj tizimi haqidagi savolga C1 darajasida bosiq va tuzilmali javob berish",
+    "scenarioRu": "Структурированный спокойный ответ уровня C1 в формате TYS Karşılıklı Konuşma о стрессе на экзамене, тайм-менеджменте и системе порогов",
+    "targetPhrase": "Bölüm barajlarını baştan bilip gerçekçi bir süre yönetimi kurduğunuzda sınav kaygısı azalır ve yüz seksen dakika boyunca dizginleri elinizde tutarsınız.",
+    "pronunciationGuide": "[bö-LÜM ba-raj-la-rı-nı baş-tan bi-lip · sü-RE yö-ne-ti-mi kur-du-u-nuz-da · diz-gin-le-Rİ e-li-niz-de tu-tar-sı-nız]",
+    "meaningUz": "Bo‘lim barajlarini boshidanoq bilib, real vaqt boshqaruvi tuzganingizda imtihon xavotiri kamayadi va 180 daqiqa davomida nazoratni qo‘lingizda saqlaysiz.",
+    "meaningRu": "Когда вы заранее знаете пороги разделов и выстраиваете реалистичный тайм-менеджмент, экзаменационная тревожность снижается, и вы удерживаете контроль все 180 минут.",
+    "roleplayPromptTr": "Karşılıklı Konuşma (Soru 5/7): Sizce uzun süreli dil yeterlik sınavlarında başarıyı daha çok dil bilgisi düzeyi mi yoksa süre yönetimi ve sınav kondisyonu mu belirler? Kendi deneyiminizden örnek vererek açıklayınız.",
+    "roleplayPromptUz": "Karşılıklı Konuşma (5/7-savol): Sizningcha, uzoq davom etadigan til bilish imtihonlarida muvaffaqiyatni ko‘proq til darajasi belgilaydimi yoki vaqt boshqaruvi hamda imtihon chidamliligimi? O‘z tajribangizdan misol keltirib tushuntiring.",
+    "roleplayPromptRu": "Karşılıklı Konuşma (Вопрос 5/7): На ваш взгляд, успех на длительных языковых экзаменах в большей степени зависит от уровня владения языком или от тайм-менеджмента и экзаменационной выносливости? Поясните на своём опыте.",
+    "modelReplies": [
+      "Doğrusu, bu iki etkeni birbirinden ayırmak mümkün değil ancak kritik anda dengeyi belirleyen unsur çoğu kez süre yönetimidir. Kanaatimce güçlü bir dil altyapısı olmadan C1 bandına ulaşmak imkânsızdır; yine de yüz seksen dakikalık bir sınavda tek bir zor soruya takılıp kalmak ya da Yazma bölümünde ilk görevin süresini sarkıtmak, iyi bilen bir adayı bile barajın altında bırakabilir. Örneğin ben tam süreli sınav simülasyonlarına başladıktan sonra ilk görevde yirmi dakika sınırına sadık kalıp son yedi dakikayı kontrole ayırdım ve puanım belirgin biçimde yükseldi. Netice itibarıyla dil yeterliği temeldir, sınav kondisyonu ise o yeterliği kâğıda yansıtmanın anahtarıdır.",
+      "Kanaatimce yüksek dil düzeyi gerekli bir ön koşuldur fakat tek başına yeterli değildir. Uzun oturumlarda odaklanma süresi düştüğünde aday bildiği kurallarda bile dikkatsizlik ya da kaydırma hatası yapabiliyor. Madalyonun diğer yüzünde ise sistemli bir sınav simülasyonuyla tempo tutturmayı öğrenen aday, sınav kaygısını yönetip serinkanlı kalabiliyor. Uzun vadede bakıldığında dil bilgisini düzenli süre yönetimi antrenmanıyla destekleyen adaylar hem tüm bölüm barajlarını güvenle aşar hem de gerçek performanslarını tam olarak gösterebilir."
+    ],
+    "tipsUz": [
+      "Konuşma sessiyasida imtihon vaqt boshqaruvi haqida gapirganda `süre yönetimi`, `sınav kondisyonu`, `bölüm barajı`, `serinkanlı` va `dizginleri ele almak` kabi aniq C1 birikmalaridan foydalaning.",
+      "Savolda «o‘z tajribangizdan misol keltiring» talabi bo‘lsa, `Örneğin...` bilan konkret simulyatsiya tajribangizni (masalan, 20 + 40 daqiqa taqsimoti) qisqa va aniq ayting."
+    ],
+    "tipsRu": [
+      "В ответе используйте точные выражения уровня C1: `süre yönetimi`, `sınav kondisyonu`, `bölüm barajı`, `serinkanlı`, `dizginleri ele almak`.",
+      "Если в вопросе просят пример из личного опыта, обязательно введите через `Örneğin...` конкретную практику из симуляции (например, правило 20 + 40 минут)."
+    ]
+  },
+  "reading": {
+    "title": "180 daqiqalik TYS sinovining strategik xaritasi: minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+    "titleRu": "Стратегическая карта 180-минутного TYS: минимальные пороги (8/6/16/16) и управление временем",
+    "passageTr": "Yunus Emre Enstitüsünün 2026-11-23 tarihli TYS uygulaması, toplam yüz seksen dakikalık üç oturum düzeni içinde dört temel dil becerisini eşit puan ağırlığıyla ölçer. Her bölüm yirmi beş puan üzerinden değerlendirilir; sertifika alabilmek için toplamda B2 düzeyinde kırk altı ila altmış dokuz, C1 düzeyinde ise yetmiş ila yüz puan toplamak gerekir. Ancak pek çok adayın ilk denemelerde gözden kaçırdığı hayati bir kural vardır: Dört becerinin her birinde belirlenen asgari bölüm barajını aşmak zorunludur. Okuma oturumunda en az sekiz, Dinlemede en az altı, Yazma ve Konuşma oturumlarında ise en az on altışar puan alınmadan toplam puan yetmişi aşsa dahi sertifika düzenlenmez. Bu nedenle hazırlık sürecinde yalnızca güçlü olunan beceriden yüksek puan hedeflemek yerine her dört bölümde barajı erkenden garantiye almak temel ilkedir.\n\nBirinci oturum yüz beş dakika boyunca kesintisiz sürer: Altmış dakikalık Okuma bölümünde kırk soru, hemen ardından ara verilmeden kırk beş dakikalık Dinleme bölümünde otuz soru çözülür. Okuma kısmında en tehlikeli zaman tuzağı, iki şık arasında kalınıp tek bir soruya takılıp kalmaktır. Deneyimli eğitmenler ilk otuz dakikada net bilinen maddelerle sağlıklı bir tempo tutturmayı, doksan saniyeyi aşan soruların yanına belirgin bir geri dönüş işareti koyup ilerlemeyi ve kaydırma hatasını sıfırlamak için her beş soruda bir cevap kâğıdını işaretlemeyi önerir. Dinleme oturumunda ise bir kayıt ayrıntısı kaçırıldığında panik havasına kapılmak yerine serinkanlı kalıp sıradaki soruya odaklanmak zincirleme kayıpları önler.\n\nİkinci oturum olan altmış dakikalık Yazma bölümünde iki ayrı görev bulunur: En az yüz yirmi beş sözcüklük birinci görev (on puan) ve en az iki yüz sözcüklük akademik deneme (on beş puan). İlk görev yirmi dakikayı aşıp yirmi beşinci dakikaya sarktığında ikinci görev için gereken taslak aşaması daralır ve aday kelime kotasını doldurmakta zorlanır. İdeal süre yönetimi, birinci görevi en fazla yirmi dakikada tamamlayıp ikinci görev için kırk dakikalık nefes payı bırakmak ve son yedi dakikayı mutlaka son kontrol süresine ayırmaktır. Üçüncü oturum olan on beş dakikalık Konuşma öncesinde ise zihinsel yorgunlukla baş edebilmek için gerçek sınavdan önce tam süreli sınav simülasyonlarıyla sınav kondisyonu kazanmak gerekir. Oturum aralarında ekranlardan uzak durup odaklanma süresini koruyan adaylar, sınav kaygısını yöneterek yüz seksen dakika boyunca dizginleri ellerinde tutar.",
+    "question": {
+      "id": "q_tr_tys_10_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 1-abzatsiga ko‘ra TYS da umumiy 70+ ball to‘plagan nomzod nima sababdan sertifikat ololmay qolishi mumkin?",
+      "textRu": "Почему, согласно 1-му абзацу текста, кандидат, набравший 70+ баллов в сумме, всё равно может не получить сертификат TYS?",
+      "options": [
+        "To‘rt til ko‘nikmasidan kamida bittasida belgilangan minimal bo‘lim barajidan (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16) past ball olgani uchun",
+        "To‘rt bo‘limning ball salmog‘i har xil bo‘lib, faqat Okuma va Dinleme jami 70 balldan kam bo‘lgani uchun",
+        "180 daqiqalik imtihon o‘rniga uchta sessiyani ketma-ket bitta kunda topshirgani uchun",
+        "B2 darajasi faqat 70 balldan yuqori natija bilan berilib, 46–69 ball oralig‘i bekor qilingani uchun"
+      ],
+      "correctIndex": 0,
+      "explanation": "1-abzatsda aniq yozilgan: Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16 asgari `bölüm barajı` dan biri bajarilmasa, umumiy ball 70 dan oshsa ham sertifikat berilmaydi.",
+      "explanationRu": "В 1-м абзаце прямо указано: если не преодолён минимальный порог хотя бы в одном разделе (8/6/16/16), сертификат не выдаётся даже при сумме выше 70.",
+      "explanations": [
+        "To‘g‘ri! Barcha to‘rt bo‘lim barajidan o‘tish majburiy shartdir.",
+        "Matnda to‘rt ko‘nikmaning `puan ağırlığı` teng — har biri 25 balldan ekani aytilgan.",
+        "Uch sessiyaning 180 daqiqalik tartibda o‘tkazilishi rasmiy formatning o‘zidir.",
+        "Matnda 46–69 ball B2, 70–100 ball C1 ekani aniq ko‘rsatilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_tys_10_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "2-abzatsga ko‘ra 1. Oturumda (Okuma 60 daq + tanaffussiz Dinleme 45 daq) nomzodga qaysi amaliy choralar zanjiri tavsiya etiladi?",
+        "textRu": "Какой комплекс практических мер рекомендован кандидату в 1-й сессии (Okuma 60 мин + Dinleme 45 мин без перерыва) во 2-м абзаце?",
+        "options": [
+          "Okuma da dastlabki 30 daqiqada aniq savollar bilan sur’at olish, 90 soniyadan oshgan qiyin savolga qayta ko‘rish belgisini qo‘yish, har 5 savolda javob varaqasini to‘ldirish va Dinleme da bir tafsilot o‘tib ketsa vahimaga tushmay keyingi savolga o‘tish",
+          "Okuma va Dinleme o‘rtasida 20 daqiqalik tanaffus olib, barcha javoblarni keyinroq tekshirish va ikki variantda qolganda 5 daqiqa o‘ylash",
+          "Okuma ning barcha 40 savolini qat’iy ketma-ketlikda birortasini tashlab ketmasdan yechish va faqat oxirgi 2 daqiqada optik varaqaga belgilash",
+          "Dinleme da bitta tafsilotni o‘tkazib yuborganda uni tiklash uchun keyingi 2 savolni bo‘sh qoldirib kutib turish"
+        ],
+        "correctIndex": 0,
+        "explanation": "2-abzatsda to‘rtta aniq taktika berilgan: ilk 30 daqiqada `tempo tutturmak`, 90 soniyadan oshgan savolga `geri dönüş işareti`, har 5 savolda `cevap kâğıdı` (qator siljishini nolga tushirish) va Dinleme da `serinkanlı` qolib keyingi savolga diqqat qaratish.",
+        "explanationRu": "Во 2-м абзаце перечислены 4 меры: темп в первые 30 минут, пометка возврата после 90 секунд, заполнение бланка каждые 5 вопросов и хладнокровный переход к следующему вопросу на аудировании.",
+        "explanations": [
+          "To‘g‘ri! 2-abzatsdagi barcha taktikalar aniq va to‘liq keltirilgan.",
+          "Matnda Okuma dan keyin Dinleme tanaffussiz (`ara verilmeden`) boshlanishi va bitta savolda uzoq qolish `zaman tuzağı` ekani ta’kidlangan.",
+          "Bitta savolda to‘xtab qolish va oxirgi daqiqada ko‘chirish eng xavfli xatolar sifatida ko‘rsatilgan.",
+          "Dinleme da o‘tib ketgan tafsilotga yopishish zanjirli yo‘qotishlarga olib keladi."
+        ]
+      },
+      {
+        "id": "q_tr_tys_10_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "3-abzatsda Yazma sessiyasidagi «20 + 40 daqiqa» rejasi hamda 180 daqiqalik chidamlilik (`sınav kondisyonu`) haqida qanday xulosa chiqarilgan?",
+        "textRu": "Какой вывод сделан в 3-м абзаце о схеме «20 + 40 минут» в Yazma и о 180-минутной выносливости (`sınav kondisyonu`)?",
+        "options": [
+          "1-topshiriq 20 daqiqadan oshib ketsa (`sarkmak`), 2-topshiriq rejalashtirishi va so‘z chegarasi zarar ko‘radi; 40 daqiqalik zaxira ichida oxirgi 7 daqiqa yakuniy tekshiruvga ajratilishi, chidamlilik esa to‘liq simulyatsiyalar va ekransiz tanaffuslar orqali mustahkamlanishi kerak",
+          "1-topshiriq 15 ball, 2-topshiriq esa 10 ball bo‘lgani uchun vaqtning asosiy qismini birinchi topshiriqqa sarflash lozim",
+          "Yakuniy tekshiruv vaqtini butunlay bekor qilib, oxirgi soniyagacha yangi abzats qo‘shish so‘z chegarasini oshiradi",
+          "Sessiyalar oralig‘ida telefondan foydalanib oldingi javoblarni tekshirish `odaklanma süresi` ni eng tez tiklaydi"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-abzats: 1-topshiriq (10 ball, ≥125 so‘z) ≤20 daq, 2-topshiriq (15 ball, ≥200 so‘z) uchun 40 daq `nefes payı` + oxirgi 7 daq `son kontrol süresi`; to‘liq simulyatsiyalar va ekransiz tanaffus `sınav kondisyonu` hamda `odaklanma süresi` ni asraydi.",
+        "explanationRu": "В 3-м абзаце: 1-е задание ≤20 мин, на 2-е — 40 мин запаса с 7 минутами финальной проверки; выносливость тренируется полными симуляциями, а концентрация сохраняется отдыхом от экранов.",
+        "explanations": [
+          "To‘g‘ri! 3-abzatsning ham vaqt taqsimoti, ham psixologik chidamlilik xulosasi to‘liq mos.",
+          "Ballar teskari: 1-topshiriq 10 ball (≥125 so‘z), 2-topshiriq 15 ball (≥200 so‘z).",
+          "Matnda oxirgi 7 daqiqani albatta `son kontrol süresi` ga ajratish shartligi uqtirilgan.",
+          "Aksincha, sessiya oralig‘ida ekranlardan uzoq turish tavsiya etiladi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_tys_10_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "TYS Yazma sessiyasidagi vaqt boshqaruvi qoidasini («Birinchi topshiriq yigirma daqiqadan cho‘zilib ketmagan taqdirda ikkinchi topshiriq uchun qirq daqiqalik zaxira vaqt qoldirib, yakuniy tekshiruvni xotirjam bajara olasiz») to‘g‘ri tartibda yig‘ing:",
+      "textRu": "Соберите в правильном порядке предложение о тайм-менеджменте TYS Yazma («Если первое задание не затянется дольше двадцати минут, вы сможете оставить сорок минут запаса на второе задание и спокойно провести финальную проверку»):",
+      "orderedTokens": [
+        "İlk görev yirmi dakikadan fazla sarkmadığı takdirde",
+        "ikinci görev için kırk dakikalık nefes payı bırakarak",
+        "kelime kotasını rahatça karşılayabilir",
+        "ve son kontrol süresini serinkanlı biçimde",
+        "tamamlayabilirsiniz"
+      ],
+      "acceptedAnswers": [
+        "İlk görev yirmi dakikadan fazla sarkmadığı takdirde ikinci görev için kırk dakikalık nefes payı bırakarak kelime kotasını rahatça karşılayabilir ve son kontrol süresini serinkanlı biçimde tamamlayabilirsiniz.",
+        "İlk görev yirmi dakikadan fazla sarkmadığı takdirde ikinci görev için kırk dakikalık nefes payı bırakarak kelime kotasını rahatça karşılayabilir ve son kontrol süresini serinkanlı biçimde tamamlayabilirsiniz"
+      ],
+      "explanation": "Avval shart ergash gapi (`İlk görev yirmi dakikadan fazla sarkmadığı takdirde`), so‘ng ravishdoshli vosita (`ikinci görev için kırk dakikalık nefes payı bırakarak`), birinchi natija (`kelime kotasını rahatça karşılayabilir`), ikkinchi birikma (`ve son kontrol süresini serinkanlı biçimde`) va umumiy kesim (`tamamlayabilirsiniz`) keladi.",
+      "explanationRu": "Сначала условный оборот (`... sarkmadığı takdirde`), затем деепричастная группа (`... nefes payı bırakarak`), первая часть сказуемого (`... karşılayabilir`), вторая группа и финальный глагол `tamamlayabilirsiniz`.",
+      "wrongFeedback": "Gapni «İlk görev yirmi dakikadan fazla sarkmadığı takdirde» bilan boshlang, keyin «ikinci görev için kırk dakikalık nefes payı bırakarak», «kelime kotasını rahatça karşılayabilir», «ve son kontrol süresini serinkanlı biçimde» va oxirida «tamamlayabilirsiniz» ni qo‘ying.",
+      "wrongFeedbackRu": "Начните с «İlk görev yirmi dakikadan fazla sarkmadığı takdirde», далее «ikinci görev için kırk dakikalık nefes payı bırakarak», «kelime kotasını rahatça karşılayabilir», «ve son kontrol süresini serinkanlı biçimde» и завершите «tamamlayabilirsiniz»."
+    },
+    "freePrompt": {
+      "id": "q_tr_tys_10_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 125,
+      "text": "TYS 180 daqiqalik shaxsiy imtihon strategiyasi bayonoti (≥125 so‘z): Sizning o‘quv guruhingiz TYS imtihoniga tayyorlanmoqda. 180 daqiqalik uch sessiya (`oturum düzeni`), to‘rt bo‘lim baraji (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16) va eng zaif bo‘limingizda vaqtni qanday boshqarishingiz haqida C1 uslubida aniq harakat rejasini yozing. Matnda kamida 5 ta dars atamasini (`sınav simülasyonu`, `bölüm barajı`, `süre yönetimi`, `geri dönüş işareti`, `kaydırma hatası`, `nefes payı bırakmak`, `kelime kotası`, `son kontrol süresi`, `serinkanlı`) tabiiy qo‘llang.",
+      "textRu": "Личный план-стратегия на 180-минутный экзамен TYS (≥125 слов): напишите в стиле C1 структурированный план прохождения трёх сессий (`oturum düzeni`) с учётом четырёх порогов (8/6/16/16) и тайм-менеджмента в вашем самом сложном разделе. Включите не менее 5 терминов урока (`sınav simülasyonu`, `bölüm barajı`, `süre yönetimi`, `kaydırma hatası`, `nefes payı bırakmak`, `kelime kotası`, `son kontrol süresi`, `serinkanlı`).",
+      "contextSnippet": "3 qismli harakat rejasi:\n1) Maqsad va barajlar xaritasi (180 daqiqa, 4 bo‘lim baraji 8/6/16/16, C1 70–100 maqsadi).\n2) 1. Oturum (Okuma + Dinleme) va 2. Oturum (Yazma 20 + 40 daq) bo‘yicha aniq vaqt va xavfsizlik qoidalari.\n3) 3. Oturum (Konuşma) va 180 daqiqalik `sınav kondisyonu` / stress boshqaruvi xulosasi.",
+      "sampleResponse": "Yüz seksen dakikalık TYS oturum düzeninde yüksek bir C1 puanına ulaşmak için yalnızca dil bilgisine değil, disiplinli bir süre yönetimine de dayanmak gerektiğine inanıyorum. Öncelikli hedefim, toplamda yetmiş puanı aşarken Okumada en az sekiz, Dinlemede altı, Yazma ve Konuşmada ise on altışar puanlık bölüm barajlarını baştan garantiye almaktır.\n\nBirinci oturumda Okumanın ilk yarım saatinde net soruları hızlıca çözerek sağlam bir tempo tutturmayı planlıyorum. İki şık arasında doksan saniyeden uzun kalırsam yanına geri dönüş işareti koyup ilerleyeceğim; ayrıca kaydırma hatasını önlemek için yanıtlarımı her beş soruda bir cevap kâğıdına aktaracağım. Ara verilmeden başlayan Dinleme bölümünde ise bir ayrıntıyı kaçırsam bile serinkanlı kalarak hemen sonraki soruya odaklanacağım.\n\nİkinci oturum olan Yazmada birinci görevi en fazla yirmi dakikada tamamlayıp ikinci görev için kırk dakikalık nefes payı bırakacağım. Satır başına ortalama sözcük sayımı bildiğim için kelime kotasını rahatça tutturacak, son yedi dakikayı ise kesinlikle son kontrol süresine ayıracağım. Son iki haftada yapacağım iki tam sınav simülasyonuyla sınav kondisyonumu güçlendirip yüz seksen dakika boyunca dizginleri elimde tutmayı hedefliyorum.",
+      "rubricCriteria": [
+        {
+          "id": "tys_10_w_c1",
+          "labelUz": "Hajm va tuzilma: kamida 125 so‘z (maqsad 155–185 so‘z); kirish (barajlar va maqsad), asosiy qism (1. va 2. Oturum taktikalari) va xulosa (konditsiya va nazorat) mantiqan ajratilgan",
+          "labelRu": "Объём и структура: минимум 125 слов (цель 155–185); чётко выделены введение (пороги и цель), основная часть (1-я и 2-я сессии) и вывод"
+        },
+        {
+          "id": "tys_10_w_c2",
+          "labelUz": "2026-11-23 TYS formati aniqligi: 180 daqiqa, 3 sessiya tartibi, minimal barajlar (8/6/16/16) va Yazma 20 + 40 daqiqa taqsimoti xatosiz aks etgan",
+          "labelRu": "Точность формата TYS (2026-11-23): верно отражены 180 минут, 3 сессии, пороги 8/6/16/16 и схема 20 + 40 минут для Yazma"
+        },
+        {
+          "id": "tys_10_w_c3",
+          "labelUz": "C1 leksik boyligi: kamida 5 ta maqsad atama (`süre yönetimi`, `bölüm barajı`, `geri dönüş işareti`, `kaydırma hatası`, `nefes payı bırakmak`, `son kontrol süresi`, `serinkanlı`) tabiiy kontekstda qo‘llangan",
+          "labelRu": "Лексика C1: не менее 5 целевых терминов урока естественно интегрированы в контекст"
+        },
+        {
+          "id": "tys_10_w_c4",
+          "labelUz": "Til aniqligi va o‘zbekcha kalkalarsiz uslub: `asgari` / `oturum` / `şık` to‘g‘ri ma’noda, fe’l kelishik boshqaruvi (`barajı aşmak`, `süreye sarkmak`) va tinish belgilari to‘g‘ri qo‘llangan",
+          "labelRu": "Грамотность и естественность: нет узбекских калек и ложных друзей, верно управление глаголов и пунктуация"
+        }
+      ],
+      "explanation": "Namunaviy bayonot 163 so‘zdan iborat bo‘lib, barcha 3 sessiya, 8/6/16/16 barajlari, har 5 savolda javob varaqasini belgilash, Yazma 20 + 40 daqiqa formulasi hamda 10 dan ortiq C1 atamasini izchil birlashtiradi.",
+      "explanationRu": "Образец (163 слова) объединяет все 3 сессии, пороги 8/6/16/16, перенос ответов каждые 5 вопросов, формулу 20 + 40 в Yazma и более 10 терминов C1."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_tys_10_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "Nomzod TYS barajlari va vaqt boshqaruvi haqida gapirar ekan, `asgari` (`askerî`), `barajdan geçmek` va `uzun olmak` kabi o‘zbekcha interferensiya xatolariga yo‘l qo‘ydi. C1 darajasidagi eng tabiiy turkcha gapni tanlang:",
+      "textRu": "Говоря о порогах и тайм-менеджменте TYS, кандидат допустил ложного друга (`askerî` вместо `asgari`) и узбекские кальки. Выберите наиболее естественный вариант уровня C1:",
+      "sentenceWithError": "Yazma oturumunda ilk görev çok uzun oldu, bu yüzden askeri puan barajdan geçemedim.",
+      "options": [
+        "Yazma oturumunda ilk görev planlanan sürenin dışına sarktığı için ikinci görevde asgari bölüm barajını aşmakta zorlandım.",
+        "Yazma oturumunda ilk görev çok uzun oldu, bu yüzden askeri puan barajını geçemedim.",
+        "Yazma oturumunda ilk görev çok sarktı, bu yüzden askerî barajdan altında kaldım.",
+        "Yazma oturumda ilk görev süresi çok büyüdü ve asgari şık barajını düşürdüm."
+      ],
+      "correctIndex": 0,
+      "explanation": "Minimal = `asgari` (`askerî` = harbiy!), belgilangan vaqtdan cho‘zilib ketmoq = `sarkmak`, barajdan o‘tmoq = `barajı aşmak` (`-ı` tushum kelishigi bilan!).",
+      "explanationRu": "«Минимальный» = `asgari` (а не `askerî` — военный), «затянуться сверх срока» = `sarkmak`, «преодолеть порог» = `barajı aşmak` (винительный падеж `-ı`).",
+      "explanations": [
+        "To‘g‘ri! `sarkmak`, `asgari bölüm barajı` va `barajı aşmak` to‘liq tabiiy C1 birikmalaridir.",
+        "`askeri` (harbiy) false-friend xatosi saqlanib qolgan va `çok uzun oldu` kalka bo‘lib qolgan.",
+        "`askerî` noto‘g‘ri va `barajdan altında kaldım` kelishik xatosi (to‘g‘risi: `barajın altında kaldım`).",
+        "`Yazma oturumda` birikmasida egalik qo‘shimchasi tushib qolgan (`Yazma oturumunda`), `süresi büyüdü` va `şık barajı` esa turk tilida tabiiy emas."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_tys_10_001",
+      "lemma": "sınav simülasyonu",
+      "pos": "tamlama",
+      "uz": "imtihon simulyatsiyasi (real vaqt va shartlarda o‘tkaziladigan to‘liq sinov)",
+      "ru": "симуляция экзамена (пробный экзамен в реальных условиях)",
+      "exampleTr": "Gerçek sınavdan iki hafta önce tam süreli bir sınav simülasyonu yapmak, hangi bölümde hız kaybettiğinizi net biçimde ortaya çıkarır.",
+      "exampleUz": "Haqiqiy imtihondan ikki hafta oldin to‘liq vaqtli imtihon simulyatsiyasini o‘tkazish qaysi bo‘limda sur’at yo‘qotayotganingizni aniq ko‘rsatadi.",
+      "exampleRu": "Прохождение полноформатной симуляции экзамена за две недели до теста чётко показывает, в каком разделе вы теряете темп.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_002",
+      "lemma": "oturum düzeni",
+      "pos": "tamlama",
+      "uz": "imtihon sessiyalari tartibi (TYS ning 3 bosqichli jadvali)",
+      "ru": "порядок экзаменационных сессий",
+      "exampleTr": "TYS'nin üç aşamalı oturum düzenini önceden bilmek, adayların zihinsel enerjisini yüz seksen dakikaya dengeli dağıtmasını sağlar.",
+      "exampleUz": "TYS ning uch bosqichli sessiya tartibini oldindan bilish nomzodlarga aqliy kuchini yuz sakson daqiqaga teng taqsimlash imkonini beradi.",
+      "exampleRu": "Заранее зная трёхэтапный порядок сессий TYS, кандидаты могут равномерно распределить умственные силы на сто восемьдесят минут.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_003",
+      "lemma": "bölüm barajı",
+      "pos": "tamlama",
+      "uz": "bo‘lim bo‘yicha minimal o‘tish chegarasi (8/6/16/16)",
+      "ru": "пороговый балл по разделу",
+      "exampleTr": "Toplam puanınız yüksek olsa bile dört beceriden herhangi birinde bölüm barajını geçemezseniz sertifika almaya hak kazanamazsınız.",
+      "exampleUz": "Umumiy ballingiz yuqori bo‘lsa ham, to‘rt ko‘nikmadan birortasida bo‘lim barajidan o‘ta olmasangiz sertifikat olish huquqiga ega bo‘lmaysiz.",
+      "exampleRu": "Даже при высоком суммарном балле, если не преодолеть пороговый балл хотя бы по одному из четырёх разделов, сертификат не выдаётся.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_004",
+      "lemma": "asgari",
+      "pos": "sıfat",
+      "uz": "eng kam, minimal (zaruriy quyi chegara)",
+      "ru": "минимальный, наименьший допустимый",
+      "exampleTr": "Yazma ve konuşma oturumlarında sertifika için aranan asgari puanın yirmi beş üzerinden on altı olduğunu aklınızdan çıkarmayın.",
+      "exampleUz": "Yozish va gapirish sessiyalarida sertifikat uchun talab qilinadigan minimal ball yigirma beshdan o‘n olti ekanini yoddan chiqarmang.",
+      "exampleRu": "Помните, что минимальный проходной балл в разделах письма и говорения составляет шестнадцать из двадцати пяти.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_005",
+      "lemma": "puanlama ölçeği",
+      "pos": "tamlama",
+      "uz": "baholash shkalasi (46–69 B2, 70–100 C1)",
+      "ru": "шкала оценивания",
+      "exampleTr": "Resmî puanlama ölçeğine göre kırk altı ile altmış dokuz arası B2, yetmiş ve üzeri puanlar ise C1 düzeyini belgeler.",
+      "exampleUz": "Rasmiy baholash shkalasiga ko‘ra qirq oltidan oltmish to‘qqizgacha B2, yetmish va undan yuqori ballar esa C1 darajasini tasdiqlaydi.",
+      "exampleRu": "Согласно официальной шкале оценивания, диапазон от сорока шести до шестидесяти девяти баллов подтверждает уровень B2, а от семидесяти и выше — C1.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_006",
+      "lemma": "puan ağırlığı",
+      "pos": "tamlama",
+      "uz": "bo‘limning umumiy balldagi salmog‘i (har bo‘lim 25 ball)",
+      "ru": "вес балла, доля раздела в общей оценке",
+      "exampleTr": "TYS'de dört dil becerisinin puan ağırlığı eşit olduğundan tek bir alana yüklenmek yerine dengeli bir çalışma planı izlenmelidir.",
+      "exampleUz": "TYS da to‘rt til ko‘nikmasining ball salmog‘i teng bo‘lgani uchun bitta yo‘nalishga yopishib qolmay, muvozanatli tayyorgarlik rejasiga amal qilish kerak.",
+      "exampleRu": "Поскольку вес всех четырёх навыков в TYS одинаков, следует придерживаться сбалансированного плана подготовки, а не делать ставку на один раздел.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_007",
+      "lemma": "sertifika düzeyi",
+      "pos": "tamlama",
+      "uz": "sertifikat darajasi (B2 yoki C1)",
+      "ru": "уровень сертификата",
+      "exampleTr": "Hedeflediği üniversitenin istediği sertifika düzeyine ulaşabilmek için aday son ayda özellikle Yazma bölümüne ağırlık verdi.",
+      "exampleUz": "Ko‘zlagan universiteti talab qiladigan sertifikat darajasiga yetish uchun nomzod oxirgi oyda ayniqsa Yazma bo‘limiga urg‘u berdi.",
+      "exampleRu": "Чтобы достичь уровня сертификата, требуемого выбранным вузом, в последний месяц кандидат сосредоточился на разделе письма.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_008",
+      "lemma": "sınav yönergesi",
+      "pos": "tamlama",
+      "uz": "imtihon yo‘riqnomasi (qoidalar va topshiriq shartlari)",
+      "ru": "экзаменационная инструкция",
+      "exampleTr": "Oturum başlamadan önce sınav yönergesini dikkatle okumak, hem sözcük sınırını hem de biçimsel beklentileri yanlış anlamayı önler.",
+      "exampleUz": "Sessiya boshlanishidan oldin imtihon yo‘riqnomasini diqqat bilan o‘qib chiqish so‘z chegarasi hamda shakliy talablarni noto‘g‘ri tushunishning oldini oladi.",
+      "exampleRu": "Внимательное чтение экзаменационной инструкции до начала сессии предотвращает недопонимание лимита слов и формальных требований.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_009",
+      "lemma": "cevap kâğıdı",
+      "pos": "tamlama",
+      "uz": "javob varaqasi",
+      "ru": "бланк ответов",
+      "exampleTr": "Okuma bölümünde yanıtları kitapçıkta bekletmek yerine her beş soruda bir cevap kâğıdına geçirmek, son dakikalardaki telaşı azaltır.",
+      "exampleUz": "Okuma bo‘limida javoblarni savollar kitobchasida ushlab turmay, har besh savolda javob varaqasiga ko‘chirib borish oxirgi daqiqalardagi shoshilishni kamaytiradi.",
+      "exampleRu": "Перенос ответов в бланк каждые пять вопросов, а не в самом конце раздела чтения, снижает спешку на последних минутах.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_010",
+      "lemma": "kaydırma hatası",
+      "pos": "tamlama",
+      "uz": "qatorni siljitib belgilash xatosi (javob varaqasida)",
+      "ru": "ошибка смещения строк при заполнении бланка",
+      "exampleTr": "Boş bıraktığınız bir sorunun numarasını kontrol etmezseniz takip eden tüm yanıtları etkileyen yıkıcı bir kaydırma hatası yapabilirsiniz.",
+      "exampleUz": "Bo‘sh qoldirgan savolingiz raqamini tekshirmasangiz, keyingi barcha javoblarga ta’sir qiladigan og‘ir qator siljishi xatosiga yo‘l qo‘yishingiz mumkin.",
+      "exampleRu": "Если не сверять номер пропущенного вопроса, можно допустить разрушительную ошибку смещения строк, затрагивающую все последующие ответы.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_011",
+      "lemma": "barajı aşmak",
+      "pos": "fiil",
+      "uz": "minimal chegaradan (barajdan) o‘tmoq",
+      "ru": "преодолеть пороговый балл",
+      "exampleTr": "Aday, Dinleme bölümündeki en zor panel kaydında bile temel soruları doğru yanıtlayarak barajı rahatça aştı.",
+      "exampleUz": "Nomzod Dinleme bo‘limidagi eng qiyin panel yozuvida ham asosiy savollarga to‘g‘ri javob berib, barajdan bemalol o‘tdi.",
+      "exampleRu": "Кандидат уверенно преодолел пороговый балл, верно ответив на ключевые вопросы даже в самой сложной записи панельной дискуссии в разделе аудирования.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_012",
+      "lemma": "barajın altında kalmak",
+      "pos": "fiil",
+      "uz": "minimal o‘tish ballidan past qolmoq",
+      "ru": "оказаться ниже порогового балла",
+      "exampleTr": "Okuma ve Dinlemeden yüksek puan toplayan pek çok öğrenci, Yazmada zamanı yetiştiremediği için barajın altında kalabiliyor.",
+      "exampleUz": "Okuma va Dinleme dan yuqori ball to‘plagan ko‘plab o‘quvchilar Yazma da vaqtni yetkaza olmagani sababli barajdan past qolib ketishi mumkin.",
+      "exampleRu": "Многие студенты, набравшие высокие баллы за чтение и аудирование, оказываются ниже порога из-за нехватки времени в разделе письма.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_013",
+      "lemma": "süre yönetimi",
+      "pos": "tamlama",
+      "uz": "vaqtni boshqarish (har bo‘lim va topshiriqqa aniq daqiqa taqsimlash)",
+      "ru": "управление временем (тайм-менеджмент)",
+      "exampleTr": "TYS'de dil bilgisi kadar etkili süre yönetimi de belirleyicidir; özellikle altmış dakikalık Yazma oturumu planlı bölünmelidir.",
+      "exampleUz": "TYS da til bilimi qanchalik muhim bo‘lsa, samarali vaqt boshqaruvi ham shunchalik hal qiluvchi; ayniqsa oltmish daqiqalik Yazma sessiyasi rejali taqsimlanishi lozim.",
+      "exampleRu": "На TYS эффективное управление временем не менее решающе, чем знание языка; особенно важно грамотно распределить шестидесятиминутную сессию письма.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_014",
+      "lemma": "tempo tutturmak",
+      "pos": "fiil",
+      "uz": "barqaror ishlash sur’atini yo‘lga qo‘ymoq",
+      "ru": "поймать и удерживать рабочий темп",
+      "exampleTr": "İlk on soruyu sakin biçimde çözerek sağlıklı bir tempo tutturduğunuzda uzun akademik metinler gözünüzü korkutmaz.",
+      "exampleUz": "Dastlabki o‘nta savolni xotirjam yechib, barqaror sur’atni yo‘lga qo‘yib olganingizda uzun akademik matnlar sizni cho‘chitmaydi.",
+      "exampleRu": "Когда вы спокойно решаете первые десять вопросов и ловите уверенный рабочий темп, длинные академические тексты уже не пугают.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_015",
+      "lemma": "zaman tuzağı",
+      "pos": "tamlama",
+      "uz": "vaqt tuzog‘i (haddan ortiq daqiqa yutib yuboradigan chalg‘ituvchi savol)",
+      "ru": "временная ловушка",
+      "exampleTr": "İki benzer seçenek arasında beş dakika kaybetmek, gerideki kolay soruları kaçırmanıza neden olan klasik bir zaman tuzağıdır.",
+      "exampleUz": "Bir-biriga o‘xshash ikki variant ustida besh daqiqa yo‘qotish keyingi oson savollardan quruq qolishingizga olib keladigan klassik vaqt tuzog‘idir.",
+      "exampleRu": "Потеря пяти минут на выборе между двумя похожими вариантами — классическая временная ловушка, из-за которой вы не успеваете решить лёгкие задания в конце.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_016",
+      "lemma": "soruya takılıp kalmak",
+      "pos": "fiil",
+      "uz": "bitta savolda to‘xtab qolib vaqt boy bermoq",
+      "ru": "застрять на одном вопросе",
+      "exampleTr": "Tek bir zor soruya takılıp kalmak yerine onu işaretleyip ilerlemek, altmış dakikalık Okuma oturumunda puanı korumanın en akıllı yoludur.",
+      "exampleUz": "Bitta qiyin savolda to‘xtab qolish o‘rniga uni belgilab oldinga o‘tish oltmish daqiqalik Okuma sessiyasida ballni saqlab qolishning eng oqilona yo‘lidir.",
+      "exampleRu": "Вместо того чтобы застревать на одном трудном вопросе, разумнее пометить его и идти дальше — это лучший способ сохранить баллы за шестьдесят минут чтения.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_017",
+      "lemma": "geri dönüş işareti",
+      "pos": "tamlama",
+      "uz": "qayta ko‘rish belgisi (keyinroq tekshirish uchun qo‘yiladigan shartli belgi)",
+      "ru": "пометка для возврата к вопросу",
+      "exampleTr": "Emin olmadığınız maddelerin yanına net bir geri dönüş işareti koyarsanız son on dakikada hangi sorulara bakacağınızı anında bulursunuz.",
+      "exampleUz": "Ishonchingiz komil bo‘lmagan savollar yoniga aniq qayta ko‘rish belgisini qo‘ysangiz, oxirgi o‘n daqiqada qaysi savollarni tekshirishni darhol topasiz.",
+      "exampleRu": "Если ставить чёткую пометку для возврата рядом с сомнительными пунктами, в последние десять минут вы сразу найдёте, какие вопросы перепроверить.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_018",
+      "lemma": "iki şık arasında kalmak",
+      "pos": "fiil",
+      "uz": "ikki variant o‘rtasida ikkilanib qolmoq",
+      "ru": "колебаться между двумя вариантами ответа",
+      "exampleTr": "İki şık arasında kaldığınızda soru kökündeki kapsam sınırına tekrar bakmak, abartılı olan seçeneği hemen elemenizi sağlar.",
+      "exampleUz": "Ikki variant o‘rtasida ikkilanib qolganingizda savol o‘zagidagi qamrov chegarasiga qayta qarash bo‘rttirilgan variantni darhol chiqarib tashlashga yordam beradi.",
+      "exampleRu": "Когда вы колеблетесь между двумя вариантами, повторный взгляд на рамки вопроса помогает сразу отсечь чрезмерно обобщённый вариант.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_019",
+      "lemma": "son kontrol süresi",
+      "pos": "tamlama",
+      "uz": "yakuniy tekshiruv vaqti (oxirgi 5–8 daqiqa)",
+      "ru": "время на финальную проверку",
+      "exampleTr": "Yazma bölümünde ayırdığım yedi dakikalık son kontrol süresi sayesinde üç önemli ek hatasını sınav bitmeden düzeltebildim.",
+      "exampleUz": "Yazma bo‘limida ajratgan yetti daqiqalik yakuniy tekshiruv vaqti tufayli uchta muhim qo‘shimcha xatosini imtihon tugamasidan tuzata oldim.",
+      "exampleRu": "Благодаря семи минутам, отведённым на финальную проверку в разделе письма, я успел исправить три важные ошибки в аффиксах до конца экзамена.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_020",
+      "lemma": "nefes payı bırakmak",
+      "pos": "deyim",
+      "uz": "zaxira vaqt qoldirmoq (shoshilmaslik uchun oraliq zaxira saqlamoq)",
+      "ru": "оставлять запас времени, оставлять пространство для манёвра",
+      "exampleTr": "İlk görevi yirmi dakikada tamamlayıp ikinci görev için nefes payı bırakmak, kapsamlı bir akademik metin yazmayı kolaylaştırır.",
+      "exampleUz": "Birinchi topshiriqni yigirma daqiqada tugatib, ikkinchi topshiriq uchun zaxira vaqt qoldirish keng qamrovli akademik matn yozishni osonlashtiradi.",
+      "exampleRu": "Завершив первое задание за двадцать минут и оставив запас времени для второго, гораздо проще написать содержательное академическое эссе.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_021",
+      "lemma": "sarkmak",
+      "pos": "fiil",
+      "uz": "belgilangan muddatdan chiqib ketmoq, cho‘zilib ketmoq",
+      "ru": "затягиваться, выходить за отведённые временные рамки",
+      "exampleTr": "Birinci görevdeki grafik yorumu yirmi beş dakikaya sarkarsa ikinci deneme için gereken planlama süresi ciddi biçimde daralır.",
+      "exampleUz": "Birinchi topshiriqdagi grafik sharhi yigirma besh daqiqaga cho‘zilib ketsa, ikkinchi esse uchun zarur rejalashtirish vaqti jiddiy qisqaradi.",
+      "exampleRu": "Если описание графика в первом задании затянется до двадцати пяти минут, время на планирование второго эссе резко сократится.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_022",
+      "lemma": "kelime kotası",
+      "pos": "tamlama",
+      "uz": "talab etilgan minimal so‘z chegarasi (125 / 200 so‘z)",
+      "ru": "минимальная квота (лимит) слов",
+      "exampleTr": "Satır başına ortalama sözcük sayınızı önceden bilmek, sınavda tek tek saymadan kelime kotasını aştığınızı görmenizi sağlar.",
+      "exampleUz": "Har qatorga o‘rtacha nechta so‘z yozishingizni oldindan bilish imtihonda bittalab sanamasdan so‘z chegarasidan oshganingizni ko‘rishga yordam beradi.",
+      "exampleRu": "Зная заранее среднее число слов в своей строке, вы сможете на экзамене без поштучного подсчёта понять, что минимальная квота слов выполнена.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_023",
+      "lemma": "taslak aşaması",
+      "pos": "tamlama",
+      "uz": "qoralama va rejalashtirish bosqichi",
+      "ru": "этап черновика (наброска плана)",
+      "exampleTr": "Taslak aşamasını atlayıp doğrudan yazmaya başlayan adaylar, genellikle ikinci paragrafta tekrarlara düşüp vakit kaybeder.",
+      "exampleUz": "Rejalashtirish bosqichini tashlab, to‘g‘ridan-to‘g‘ri yozishga kirishgan nomzodlar odatda ikkinchi abzatsda takrorlarga tushib vaqt yo‘qotadi.",
+      "exampleRu": "Кандидаты, пропускающие этап черновика и сразу начинающие писать, обычно уже во втором абзаце впадают в повторы и теряют время.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_024",
+      "lemma": "sınav kondisyonu",
+      "pos": "tamlama",
+      "uz": "180 daqiqalik imtihonga aqliy bardoshlilik va chidamlilik",
+      "ru": "экзаменационная выносливость (форма)",
+      "exampleTr": "Yüz seksen dakika boyunca yüksek dikkatle performans göstermek, yalnızca dil düzeyi değil, düzenli denemelerle kazanılan bir sınav kondisyonu ister.",
+      "exampleUz": "Yuz sakson daqiqa davomida yuqori diqqat bilan ishlash nafaqat til darajasini, balki muntazam mashq sinovlari orqali shakllanadigan imtihon chidamliligini ham talab qiladi.",
+      "exampleRu": "Сохранять высокую концентрацию сто восемьдесят минут подряд требует не только уровня языка, но и экзаменационной выносливости, наработанной тренировками.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_025",
+      "lemma": "odaklanma süresi",
+      "pos": "tamlama",
+      "uz": "diqqatni uzluksiz jamlash davomiyligi",
+      "ru": "продолжительность концентрации внимания",
+      "exampleTr": "Oturum aralarında telefon ekranına bakmak yerine kısa yürüyüş yapmak, bir sonraki bölümdeki odaklanma süresini belirgin biçimde uzatır.",
+      "exampleUz": "Sessiyalar oralig‘ida telefon ekraniga tikilish o‘rniga qisqa yurib kelish keyingi bo‘limdagi diqqatni jamlash davomiyligini sezilarli uzaytiradi.",
+      "exampleRu": "Короткая прогулка в перерыве между сессиями вместо просмотра телефона заметно продлевает концентрацию внимания в следующем разделе.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_026",
+      "lemma": "sınav kaygısı",
+      "pos": "tamlama",
+      "uz": "imtihon xavotiri, hayajonli stress",
+      "ru": "экзаменационная тревожность",
+      "exampleTr": "Yüksek sınav kaygısı, Dinleme oturumunda özellikle ilk kayıttaki anahtar ifadelerin kaçırılmasına yol açabilir.",
+      "exampleUz": "Kuchli imtihon xavotiri Dinleme sessiyasida ayniqsa birinchi yozuvdagi tayanch iboralarni o‘tkazib yuborishga sabab bo‘lishi mumkin.",
+      "exampleRu": "Высокая экзаменационная тревожность может привести к тому, что в разделе аудирования вы упустите ключевые фразы уже в первой записи.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_027",
+      "lemma": "serinkanlı",
+      "pos": "sıfat",
+      "uz": "bosiq, sovuqqon, vazmin",
+      "ru": "хладнокровный, невозмутимый, спокойный",
+      "exampleTr": "Dinleme kaydında bir soruyu kaçırsanız bile serinkanlı kalıp sıradaki maddeye odaklanmak zincirleme hatayı engeller.",
+      "exampleUz": "Tinglash yozuvida bitta savolni o‘tkazib yuborsangiz ham bosiq qolib keyingi savolga e’tibor qaratish zanjirli xatoning oldini oladi.",
+      "exampleRu": "Даже упустив один вопрос на аудировании, важно оставаться хладнокровным и переключиться на следующий пункт, чтобы избежать цепной реакции ошибок.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_028",
+      "lemma": "panik havasına kapılmak",
+      "pos": "deyim",
+      "uz": "vahima kayfiyatiga tushib qolmoq",
+      "ru": "поддаться панике",
+      "exampleTr": "Saatin hızla ilerlediğini görünce panik havasına kapılmak, bildiğiniz kuralları bile yanlış uygulamanıza neden olur.",
+      "exampleUz": "Soat tez o‘tayotganini ko‘rib vahima kayfiyatiga tushib qolish bilgan qoidalaringizni ham noto‘g‘ri qo‘llashingizga sabab bo‘ladi.",
+      "exampleRu": "Поддаться панике при виде бегущего времени — верный способ допустить ошибки даже в тех правилах, которые вы отлично знаете.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_029",
+      "lemma": "garantiye almak",
+      "pos": "deyim",
+      "uz": "kafolatlab qo‘ymoq, ishonchli ta’minlamoq",
+      "ru": "гарантировать, надёжно обеспечить",
+      "exampleTr": "Önce kısa ve doğrudan bilgi isteyen soruları çözerek asgari baraj puanını ilk yarım saatte garantiye almak büyük rahatlık verir.",
+      "exampleUz": "Avval qisqa va bevosita fakt so‘raydigan savollarni yechib, minimal baraj ballini dastlabki yarim soatda kafolatlab qo‘yish katta xotirjamlik beradi.",
+      "exampleRu": "Сначала решить короткие фактологические вопросы и за первые полчаса гарантировать себе минимальный проходной балл — это даёт огромное спокойствие.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_10_030",
+      "lemma": "dizginleri ele almak",
+      "pos": "deyim",
+      "uz": "nazoratni qo‘lga olmoq, jarayonni o‘z boshqaruviga o‘tkazmoq",
+      "ru": "взять бразды правления в свои руки, перехватить контроль",
+      "exampleTr": "Konuşma oturumunun başında birkaç saniye nefes alıp planlı bir giriş yaparak heyecana yenilmeden dizginleri ele aldı.",
+      "exampleUz": "Gapirish sessiyasining boshida bir necha soniya nafas rostlab, rejali kirish qilib, hayajonga berilmay nazoratni qo‘lga oldi.",
+      "exampleRu": "Сделав паузу на пару секунд в начале сессии говорения и начав со структурированного вступления, он не поддался волнению и взял контроль в свои руки.",
+      "topic": "TYS 180 daqiqalik imtihon simulyatsiyasi strategiyasi, minimal barajlar (8/6/16/16) va vaqt boshqaruvi",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_tys_10_1",
+      "front": "Sınav simülasyonu",
+      "ipa": "[sı-NAV si-mü-las-yo-nu]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Imtihon simulyatsiyasi (real vaqt va shartlarda to‘liq sinov)",
+      "backRu": "Симуляция экзамена (пробный тест в реальных условиях)",
+      "example": "Gerçek sınavdan iki hafta önce tam süreli bir sınav simülasyonu yapmak, hangi bölümde hız kaybettiğinizi net biçimde ortaya çıkarır.",
+      "exampleUz": "Haqiqiy imtihondan ikki hafta oldin to‘liq vaqtli imtihon simulyatsiyasini o‘tkazish qaysi bo‘limda sur’at yo‘qotayotganingizni aniq ko‘rsatadi.",
+      "exampleRu": "Прохождение полноформатной симуляции экзамена за две недели до теста чётко показывает, в каком разделе вы теряете темп."
+    },
+    {
+      "id": "fc_tr_tys_10_2",
+      "front": "Bölüm barajı",
+      "ipa": "[bö-LÜM ba-ra-jı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Bo‘lim bo‘yicha minimal o‘tish chegarasi (8/6/16/16)",
+      "backRu": "Пороговый балл по разделу",
+      "example": "Toplam puanınız yüksek olsa bile dört beceriden herhangi birinde bölüm barajını geçemezseniz sertifika almaya hak kazanamazsınız.",
+      "exampleUz": "Umumiy ballingiz yuqori bo‘lsa ham, to‘rt ko‘nikmadan birortasida bo‘lim barajidan o‘ta olmasangiz sertifikat olish huquqiga ega bo‘lmaysiz.",
+      "exampleRu": "Даже при высоком суммарном балле, если не преодолеть пороговый балл хотя бы по одному из четырёх разделов, сертификат не выдаётся."
+    },
+    {
+      "id": "fc_tr_tys_10_3",
+      "front": "Süre yönetimi",
+      "ipa": "[sü-RE yö-ne-ti-mi]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Vaqtni boshqarish (har bo‘lim va topshiriqqa aniq daqiqa taqsimlash)",
+      "backRu": "Управление временем (тайм-менеджмент)",
+      "example": "TYS'de dil bilgisi kadar etkili süre yönetimi de belirleyicidir; özellikle altmış dakikalık Yazma oturumu planlı bölünmelidir.",
+      "exampleUz": "TYS da til bilimi qanchalik muhim bo‘lsa, samarali vaqt boshqaruvi ham shunchalik hal qiluvchi; ayniqsa 60 daqiqalik Yazma sessiyasi rejali taqsimlanishi lozim.",
+      "exampleRu": "На TYS эффективное управление временем не менее решающе, чем знание языка; особенно важно грамотно распределить 60-минутную сессию письма."
+    },
+    {
+      "id": "fc_tr_tys_10_4",
+      "front": "Kaydırma hatası",
+      "ipa": "[kay-dır-MA ha-ta-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Qatorni siljitib belgilash xatosi (javob varaqasida)",
+      "backRu": "Ошибка смещения строк при заполнении бланка",
+      "example": "Boş bıraktığınız bir sorunun numarasını kontrol etmezseniz takip eden tüm yanıtları etkileyen yıkıcı bir kaydırma hatası yapabilirsiniz.",
+      "exampleUz": "Bo‘sh qoldirgan savolingiz raqamini tekshirmasangiz, keyingi barcha javoblarga ta’sir qiladigan og‘ir qator siljishi xatosiga yo‘l qo‘yishingiz mumkin.",
+      "exampleRu": "Если не сверять номер пропущенного вопроса, можно допустить разрушительную ошибку смещения строк, затрагивающую все последующие ответы."
+    },
+    {
+      "id": "fc_tr_tys_10_5",
+      "front": "Nefes payı bırakmak",
+      "ipa": "[ne-FES pa-yı bı-rak-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Zaxira vaqt qoldirmoq (shoshilmaslik uchun oraliq zaxira saqlamoq)",
+      "backRu": "Оставлять запас времени, пространство для манёвра",
+      "example": "İlk görevi yirmi dakikada tamamlayıp ikinci görev için nefes payı bırakmak, kapsamlı bir akademik metin yazmayı kolaylaştırır.",
+      "exampleUz": "Birinchi topshiriqni 20 daqiqada tugatib, ikkinchi topshiriq uchun zaxira vaqt qoldirish keng qamrovli akademik matn yozishni osonlashtiradi.",
+      "exampleRu": "Завершив первое задание за 20 минут и оставив запас времени для второго, гораздо проще написать содержательное академическое эссе."
+    },
+    {
+      "id": "fc_tr_tys_10_6",
+      "front": "Kelime kotası",
+      "ipa": "[ke-li-ME ko-ta-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Talab etilgan minimal so‘z chegarasi (125 / 200 so‘z)",
+      "backRu": "Минимальная квота (лимит) слов",
+      "example": "Satır başına ortalama sözcük sayınızı önceden bilmek, sınavda tek tek saymadan kelime kotasını aştığınızı görmenizi sağlar.",
+      "exampleUz": "Har qatorga o‘rtacha nechta so‘z yozishingizni oldindan bilish imtihonda bittalab sanamasdan so‘z chegarasidan oshganingizni ko‘rishga yordam beradi.",
+      "exampleRu": "Зная заранее среднее число слов в своей строке, вы сможете без поштучного подсчёта понять, что минимальная квота слов выполнена."
+    },
+    {
+      "id": "fc_tr_tys_10_7",
+      "front": "Sınav kondisyonu",
+      "ipa": "[sı-NAV kon-dis-yo-nu]",
+      "partOfSpeech": "tamlama",
+      "backUz": "180 daqiqalik imtihonga aqliy bardoshlilik va chidamlilik",
+      "backRu": "Экзаменационная выносливость (форма)",
+      "example": "Yüz seksen dakika boyunca yüksek dikkatle performans göstermek, yalnızca dil düzeyi değil, düzenli denemelerle kazanılan bir sınav kondisyonu ister.",
+      "exampleUz": "180 daqiqa davomida yuqori diqqat bilan ishlash nafaqat til darajasini, balki muntazam mashq sinovlari orqali shakllanadigan imtihon chidamliligini ham talab qiladi.",
+      "exampleRu": "Сохранять высокую концентрацию 180 минут подряд требует не только уровня языка, но и экзаменационной выносливости, наработанной тренировками."
+    },
+    {
+      "id": "fc_tr_tys_10_8",
+      "front": "Serinkanlı",
+      "ipa": "[se-rin-kan-LI]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Bosiq, sovuqqon, vazmin",
+      "backRu": "Хладнокровный, невозмутимый, спокойный",
+      "example": "Dinleme kaydında bir soruyu kaçırsanız bile serinkanlı kalıp sıradaki maddeye odaklanmak zincirleme hatayı engeller.",
+      "exampleUz": "Tinglash yozuvida bitta savolni o‘tkazib yuborsangiz ham bosiq qolib keyingi savolga e’tibor qaratish zanjirli xatoning oldini oladi.",
+      "exampleRu": "Даже упустив один вопрос на аудировании, важно оставаться хладнокровным и переключиться на следующий пункт, чтобы избежать цепной реакции ошибок."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_tys_10_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Eğitmen: Yarınki tam süreli TYS simülasyonunda Yazma oturumunda altmış dakikayı nasıl böleceksin ve son dakikada paniğe kapılmamak için ne yapacaksın?",
+        "Aday: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Murabbiyning Yazma vaqt boshqaruvi haqidagi savoliga C1 darajasidagi eng aniq va amaliy javobni tanlang:",
+      "textRu": "Выберите наиболее точный и практичный ответ уровня C1 на вопрос тренера о тайм-менеджменте в Yazma:",
+      "options": [
+        "İlk görevi en fazla yirmi dakikada bitirip ikinci görev için kırk dakikalık nefes payı bırakacağım; beş dakika taslak aşamasına, yirmi sekiz dakika yazıma ve son yedi dakikayı da kesinlikle son kontrol süresine ayıracağım.",
+        "Önce iki yüz sözcüklük ikinci görevi kırk beş dakikada taslaksız yazacağım, zaman kalırsa birinci göreve kısaca göz atacağım.",
+        "Her iki görevde de bütün kelimeleri tek tek sayarak elli beş dakika boyunca durmadan yazacağım, kontrol süresine gerek duymuyorum.",
+        "İlk görev yirmi sekiz dakikaya sarksın önemli değil, nasılsa Okuma puanım yüksek olduğu için Yazma barajı sorun çıkarmaz."
+      ],
+      "correctIndex": 0,
+      "explanation": "To‘g‘ri variant 20 + 40 daqiqalik muvozanatni, 5 daqiqalik `taslak aşaması` ni va oxirgi 7 daqiqalik `son kontrol süresi` ni aniq C1 atamalari bilan bayon qiladi.",
+      "explanationRu": "Верный вариант чётко формулирует схему 20 + 40 минут, 5-минутный черновик и 7-минутную финальную проверку с терминами уровня C1.",
+      "explanations": [
+        "To‘g‘ri! Barcha vaqt chegaralari va zaxira qoidalari to‘liq va aniq bajarilgan.",
+        "1-topshiriqni (10 ball) e’tiborsiz qoldirish Yazma baraji (≥16/25) dan past qolish xavfini keskin oshiradi.",
+        "Bittalab sanash vaqt yutadi, `son kontrol süresi` siz esa qo‘shimcha va tinish belgilari xatolari ko‘payadi.",
+        "Okuma balli Yazma barajini (≥16/25) hech qachon qoplay olmaydi!"
+      ]
+    },
+    {
+      "id": "q_tr_tys_10_m2",
+      "skillDomain": "speaking",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "2026-11-23 YEE TYS baholash shkalasiga ko‘ra quyidagi 4 nomzoddan qaysi biri **C1 sertifikati** olish shartini to‘liq bajargan?",
+      "textRu": "Кто из четырёх кандидатов полностью выполнил условия получения **сертификата C1** по шкале YEE TYS (2026-11-23)?",
+      "options": [
+        "Okuma: 21, Dinleme: 17, Yazma: 18, Konuşma: 17 (Jami: 73 ball)",
+        "Okuma: 24, Dinleme: 22, Yazma: 15, Konuşma: 18 (Jami: 79 ball)",
+        "Okuma: 19, Dinleme: 16, Yazma: 16, Konuşma: 17 (Jami: 68 ball)",
+        "Okuma: 23, Dinleme: 5, Yazma: 22, Konuşma: 21 (Jami: 71 ball)"
+      ],
+      "correctIndex": 0,
+      "explanation": "C1 uchun jami ≥70 ball VA barcha 4 baraj (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16) bajarilishi shart: 21/17/18/17 (Jami 73) barcha mezonlarga to‘liq javob beradi.",
+      "explanationRu": "Для C1 нужна сумма ≥70 И выполнение всех 4 порогов (8/6/16/16): вариант 21/17/18/17 (сумма 73) полностью отвечает всем условиям.",
+      "explanations": [
+        "To‘g‘ri! Jami 73 ball (70–100 C1) va barcha to‘rt baraj (21≥8, 17≥6, 18≥16, 17≥16) oshib o‘tilgan.",
+        "Jami 79 ball bo‘lsa-da, Yazma 15 < 16 barajidan past qolgani uchun sertifikat berilmaydi!",
+        "Barcha barajlar oshilgan, lekin jami 68 ball (46–69) — bu C1 emas, B2 darajasi.",
+        "Jami 71 ball bo‘lsa-da, Dinleme 5 < 6 barajidan past qolgani uchun sertifikat berilmaydi!"
+      ]
+    },
+    {
+      "id": "q_tr_tys_10_m3",
+      "skillDomain": "speaking",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "«Sınavın asgari puanını hesaplayıp ikinci oturumda iki şık arasında kalmadım» jumlasida `asgari`, `oturum` va `şık` so‘zlari o‘zbek tilida aniq qaysi ma’nolarni bildiradi?",
+      "textRu": "Какие точные значения имеют слова `asgari`, `oturum` и `şık` в экзаменационном контексте TYS?",
+      "options": [
+        "`asgari` = eng kam / minimal; `oturum` = imtihon sessiyasi; `şık` = test varianti (A/B/C/D)",
+        "`asgari` = harbiy / askariy; `oturum` = kechki ziyofat; `şık` = zamonaviy kiyim",
+        "`asgari` = eng yuqori / maksimal; `oturum` = tanaffus; `şık` = savol matni",
+        "`asgari` = ixtiyoriy; `oturum` = javob varaqasi; `şık` = ball shkalasi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Har uchala so‘z o‘zbekzabonlar uchun keng tarqalgan soxta do‘st/ma’no kengayishi tuzog‘idir: `asgari` = minimal (`askerî` = harbiy), `oturum` = imtihon sessiyasi, `şık` = test varianti.",
+      "explanationRu": "`asgari` — минимальный (не военный `askerî`), `oturum` — экзаменационная сессия, `şık` — вариант ответа в тесте.",
+      "explanations": [
+        "To‘g‘ri! Uchala imtihon atamasi ham mutlaqo aniq tarjima qilingan.",
+        "Bu uchalasi ham o‘zbekcha interferensiya (false-friend) tuzoqlaridir.",
+        "Maksimal = `azami`, tanaffus = `ara / mola`, savol matni = `soru kökü`.",
+        "Ixtiyoriy = `isteğe bağlı`, javob varaqasi = `cevap kâğıdı`, ball shkalasi = `puanlama ölçeği`."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_tys_10_reinf",
+    "skillDomain": "speaking",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: 1. Oturumda Dinleme yozuvi ketayotgan paytda 14-savolning kalit dalilini eshitmay qoldingiz. Zanjirli ball yo‘qotmaslik uchun eng to‘g‘ri strategik reaksiya qaysi?",
+    "textRu": "Закрепление: во время аудиозаписи Dinleme вы упустили ключевую деталь 14-го вопроса. Какая реакция лучше всего предотвратит цепную потерю баллов?",
+    "options": [
+      "Bosiq (`serinkanlı`) qolib 14-savolni xayolan yopish, darhol 15-savol o‘zagiga ko‘z yugurtirib keyingi yozuvga diqqatni jamlash va pauzada 14-savolga eng mantiqiy taxminni belgilash",
+      "14-savolni eslashga urinib 15- va 16-savollar audioyozuvini o‘tkazib yuborish",
+      "Javob varaqasida 14-qatorni bo‘sh qoldirib, 15-savol javobini 14-qatorga belgilab ketish",
+      "Vahimaga tushib (`panik havasına kapılmak`) qolgan barcha savollarni tasodifiy belgilab qo‘yish"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dinleme da bitta savolni yo‘qotish barajdan yiqitmaydi, ammo vahima bilan keyingi 2–3 savolni boy berish xavfli; `serinkanlı` qolib darhol 15-savolga o‘tish nazoratni (`dizginleri ele almak`) qaytaradi.",
+    "explanationRu": "Потеря одного вопроса не обрушит порог, опасна цепная реакция паники: хладнокровный переход к 15-му вопросу сразу возвращает контроль.",
+    "explanations": [
+      "To‘g‘ri! Zanjirli xatoni to‘xtatadigan va `kaydırma hatası` dan saqlaydigan eng oqilona taktika.",
+      "O‘tib ketgan bitta savol uchun keyingi ikki savolni qurbon qilish eng katta taktik xatodir.",
+      "15-savolni 14-qatorga belgilash barcha keyingi javoblarni buzadigan halokatli `kaydırma hatası` dir.",
+      "Vahimaga berilib tasodifiy belgilash barajdan past qolish xavfini yaratadi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "asgari",
+      "turkishMeaningUz": "eng kam, minimal (`asgari puan barajı` = minimal ball chegarasi)",
+      "turkishMeaningRu": "минимальный, наименьший допустимый (`asgari puan`)",
+      "uzbekLookalike": "askariy (harbiy)",
+      "uzbekMeaning": "o‘zbekcha «askariy / harbiy» turkchada `askerî` dir; `asgari` esa faqat «minimal» ma’nosini beradi",
+      "exampleTr": "Yazma ve Konuşma oturumlarında sertifika için asgari on altışar puan alınması zorunludur."
+    },
+    {
+      "turkish": "oturum",
+      "turkishMeaningUz": "rasmiy imtihon, majlis yoki konferensiya sessiyasi (`1. Oturum`)",
+      "turkishMeaningRu": "официальная сессия экзамена или заседания (`1. Oturum`)",
+      "uzbekLookalike": "o‘tirish (do‘stona ziyofat, mehmondorchilik)",
+      "uzbekMeaning": "o‘zbekcha «o‘tirish» ko‘proq norasmiy davra/ziyofatni anglatadi; turkchada `oturum` qat’iy rasmiy sessiya atamasidir",
+      "exampleTr": "TYS'nin birinci oturumu Okuma ve Dinleme bölümleriyle toplam yüz beş dakika sürer."
+    },
+    {
+      "turkish": "şık",
+      "turkishMeaningUz": "test savolidagi javob varianti A/B/C/D (`iki şık arasında kalmak`); sifatda «didli, bashang»",
+      "turkishMeaningRu": "вариант ответа в тесте (`iki şık arasında kalmak`); как прил. — «элегантный»",
+      "uzbekLookalike": "shiq / zamonaviy (faqat tashqi ko‘rinish)",
+      "uzbekMeaning": "o‘zbekzabonlar ko‘pincha faqat «bashang/chiroyli» ma’nosini biladi, vaholanki TYS yo‘riqnomasida `şık` = «test varianti» dir",
+      "exampleTr": "İki şık arasında doksan saniyeden fazla kaldığınızda soruya geri dönüş işareti koyup ilerleyin."
+    }
+  ],
+  "coversAuditGaps": [
+    "Full 180-minute 3-session TYS exam simulation playbook aligned strictly to Yunus Emre Enstitüsü 2026-11-23 format (105 min Reading+Listening without break, 60 min Writing, 15 min Speaking) and all 4 mandatory section minimums (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16; B2 46–69, C1 70–100)",
+    "Concrete time-budgeting and error-prevention toolkit: 90-second cap + geri dönüş işareti, 5-item answer-sheet transfer preventing kaydırma hatası, Writing 20+40 min split (5 plan + 28 write + 7 son kontrol süresi), line-based kelime kotası estimation, and 180-minute sınav kondisyonu",
+    "Uzbek-L1 exam terminology & false-friend remediation (asgari ≠ askariy, oturum ≠ ziyofat, şık = test option, barajı aşmak, sarkmak) plus calm recovery from missed Listening details"
+  ],
+  "culturalNoteUz": "Turkiyadagi va xorijdagi TYS markazlarida imtihon zaliga kamida 30–45 daqiqa oldin shaxsni tasdiqlovchi hujjat va imtihon ruxsatnomasi (`sınav giriş belgesi`) bilan kelish, telefon va aqlli soatlarni topshirish hamda `sınav yönergesi` ni diqqat bilan tinglash majburiy madaniy intizom hisoblanadi. Muhim eslatma: BilimYo‘l TYS simulyatsiya darslari Yunus Emre Enstitüsü ning 2026-11-23 imtihon formati asosida mustaqil tayyorgarlik uchun ishlab chiqilgan bo‘lib, rasmiy YEE sertifikati yoki empirik MTT/Rasch o‘lchovi o‘rnini bosmaydi.",
+  "culturalNoteRu": "В экзаменационных центрах TYS принято приходить за 30–45 минут до начала с удостоверением личности и пропуском (`sınav giriş belgesi`), сдавать телефон и умные часы и внимательно слушать инструкцию (`sınav yönergesi`). Важно: уроки симуляции BilimYo‘l разработаны для самостоятельной подготовки по формату Yunus Emre Enstitüsü (2026-11-23) и не заменяют официальный сертификат YEE или эмпирическую шкалу MTT/Rasch.",
+  "reviewStatus": "published"
+}

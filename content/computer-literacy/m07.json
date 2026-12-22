@@ -1,10 +1,15 @@
 {
   "id": "computer_m07",
   "title": "Elektron pochta va onlayn muloqot",
+  "titleRu": "Электронная почта и онлайн-общение",
+  "descriptionRu": "Написание электронных писем, прикрепление файлов и настройка подходящего доступа к документам в облаке.",
   "lessons": [
     {
       "title": "Elektron pochta nima va qanday ishlaydi?",
+      "titleRu": "Что такое электронная почта и как она работает?",
       "description": "Email manzili, pochta qutisi va xabar oqimini tanib, xavfsiz yuboruvchi hamda mavzuni tekshiring.",
+      "descriptionRu": "Разберитесь в структуре email-адреса, разделах почтового ящика и правилах безопасной проверки отправителя.",
+      "translationSource": "ai",
       "estimatedMinutes": 10,
       "difficulty": "easy",
       "objectives": [
@@ -12,34 +17,49 @@
         "Kirish qutisi, yuborilgan xabarlar va spam papkasining vazifasini taqqoslaydi.",
         "Shubhali xabarni ochishdan oldin yuboruvchi va kontekstni tekshiradi."
       ],
+      "objectivesRu": [
+        "Выделяет имя пользователя и домен в адресе электронной почты.",
+        "Сравнивает назначение папок «Входящие», «Отправленные» и «Спам».",
+        "Проверяет отправителя и контекст, прежде чем открывать подозрительное письмо."
+      ],
       "introduction": "O‘qituvchi topshiriqni email bilan yuborganini aytdi. Siz xatni qayerdan topish va kerakli xabarni qanday tanishni bilishingiz kerak; email manzili noto‘g‘ri bo‘lsa, xabar boshqa kishiga borishi mumkin.",
+      "introductionRu": "Учитель сказал, что отправил задание по электронной почте. Нужно знать, где найти письмо и как отличить нужное сообщение; ошибка в адресе email может привести к тому, что письмо уйдёт другому человеку.",
       "explanation": [
         "Email: internet orqali yuboriladigan elektron xat. Manzilda odatda foydalanuvchi nomi, @ belgisi va domen bo‘ladi: dilnoza@example.uz. @ belgisidan oldingi qismni va domenni to‘g‘ri yozish muhim; bitta harf xatosi boshqa manzilga olib borishi mumkin.",
         "Pochta xizmatida Inbox/Входящие kelgan xatlar, Sent/Отправленные yuborilganlar, Drafts/Черновики tugallanmagan xatlar, Spam/Спам esa xizmat shubhali deb belgilagan xatlar uchun ishlatiladi. Spam filtri xato qilishi mumkin; kutilgan xat ko‘rinmasa, spamni ehtiyotkorlik bilan ko‘ring.",
         "Xatning ko‘rinadigan ismiga qarab yuboruvchini tasdiqlab bo‘lmaydi. Manzilning domenini va nima so‘rayotganini tekshiring. Parol, tasdiqlash kodi yoki pulni shoshiltirib so‘rash xavf belgisi. Kutilmagan xatni ichidagi telefon yoki havola orqali tekshirmang; tanish rasmiy kanalni o‘zingiz oching."
       ],
+      "explanationRu": [
+        "Email — это электронное письмо, передаваемое через интернет. Адрес обычно состоит из имени пользователя, знака @ и домена, например: dilnoza@example.uz. Важно точно писать обе части до и после @: ошибка даже в одной букве способна отправить письмо на чужой адрес.",
+        "В почтовом сервисе раздел Inbox / Входящие хранит полученные письма, Sent / Отправленные — отправленные вами, Drafts / Черновики — незавершённые письма, а Spam / Спам — сообщения, которые сервис счёл подозрительными или нежелательными. Спам-фильтр может ошибаться: если ожидаемого письма нет во входящих, осторожно проверьте папку «Спам».",
+        "По одному лишь отображаемому имени нельзя подтвердить подлинность отправителя. Проверяйте полный домен адреса и суть просьбы. Срочное требование сообщить пароль, код подтверждения или перевести деньги — признак опасности. Не проверяйте неожиданное письмо по телефону или ссылке из самого письма — откройте знакомый официальный канал самостоятельно."
+      ],
       "terms": [
         {
           "term": "Email manzili",
           "meaning": "Elektron pochta qutisini aniqlaydigan manzil; unda odatda @ va domen bo‘ladi.",
+          "meaningRu": "Адрес, определяющий почтовый ящик; обычно содержит знак @ и домен.",
           "en": "Email address",
           "ru": "Адрес электронной почты"
         },
         {
           "term": "Inbox",
           "meaning": "Kelgan xatlar ko‘rinadigan bo‘lim.",
+          "meaningRu": "Раздел, в котором отображаются полученные письма.",
           "en": "Inbox",
           "ru": "Входящие"
         },
         {
           "term": "Draft",
           "meaning": "Hali yuborilmagan, saqlangan qoralama xat.",
+          "meaningRu": "Сохранённое, но ещё не отправленное письмо.",
           "en": "Draft",
           "ru": "Черновик"
         },
         {
           "term": "Spam",
           "meaning": "Xizmat keraksiz yoki shubhali deb belgilagan xatlar bo‘limi.",
+          "meaningRu": "Раздел для писем, помеченных сервисом как нежелательные или подозрительные.",
           "en": "Spam",
           "ru": "Спам"
         }
@@ -47,19 +67,25 @@
       "demonstration": [
         {
           "action": "Pochta qutisini oching",
+          "actionRu": "Откройте почтовый ящик",
           "detail": "Faqat o‘zingizning akkauntingizga kiring. Umumiy kompyuterda “remember me” ni yoqmang.",
+          "detailRu": "Входите только в свой аккаунт. На общем компьютере не включайте опцию «remember me» (запомнить меня).",
           "en": "Sign in",
           "ru": "Войти"
         },
         {
           "action": "Bo‘limlarni ko‘ring",
+          "actionRu": "Изучите разделы почты",
           "detail": "Inbox, Sent, Drafts va Spam ichidagi xatlarni vazifasiga qarab toping.",
+          "detailRu": "Найдите письма в разделах Inbox, Sent, Drafts и Spam в соответствии с их назначением.",
           "en": "Inbox / Sent / Drafts",
           "ru": "Входящие / Отправленные / Черновики"
         },
         {
           "action": "Yuboruvchini tekshiring",
+          "actionRu": "Проверьте отправителя",
           "detail": "Ko‘rinadigan ismni bosib to‘liq manzilni ko‘ring; shoshilinch so‘rov yoki parol so‘rashga javob bermang.",
+          "detailRu": "Нажмите на отображаемое имя, чтобы увидеть полный адрес; не отвечайте на срочные требования и запросы пароля.",
           "en": "From",
           "ru": "От кого"
         }
@@ -67,6 +93,7 @@
       "visual": {
         "kind": "flow",
         "title": "Email xabari yo‘li",
+        "titleRu": "Путь электронного письма",
         "labels": [
           "Yuboruvchi manzili",
           "Pochta xizmati",
@@ -74,21 +101,40 @@
           "Spam filtri ehtimoli",
           "Javob yoki arxiv"
         ],
-        "caption": "Pochta xizmati xatni saralaydi; spam papkasini tekshirish mumkin, ammo shubhali havolani ochish shart emas."
+        "labelsRu": [
+          "Адрес отправителя",
+          "Почтовый сервис",
+          "Inbox получателя",
+          "Вероятность фильтра Spam",
+          "Ответ или архив"
+        ],
+        "caption": "Pochta xizmati xatni saralaydi; spam papkasini tekshirish mumkin, ammo shubhali havolani ochish shart emas.",
+        "captionRu": "Почтовый сервис сортирует письма; папку Spam можно проверить, но открывать подозрительные ссылки в ней не нужно."
       },
       "activity": {
         "kind": "email",
         "goal": "Xatning pochta bo‘limi va yuboruvchisini to‘g‘ri aniqlang.",
+        "goalRu": "Правильно определите раздел почты и оцените отправителя письма.",
         "instructions": [
           "Xayoliy pochta qutisidagi xabar sarlavhasini ko‘ring.",
           "Manzil va so‘rovning xavf belgilarini tanlang.",
           "Inbox, Draft, Sent yoki Spam ichidan mos bo‘limni belgilang."
         ],
-        "task": "Simulyatsiyadagi maktab e’loni xatini Inbox dan toping va “parolingizni zudlik bilan yuboring” degan soxta xatni shubhali deb belgilang."
+        "instructionsRu": [
+          "Просмотрите заголовки писем в учебном почтовом ящике.",
+          "Отметьте признаки риска в адресе и просьбе.",
+          "Выберите подходящий раздел: Inbox, Draft, Sent или Spam."
+        ],
+        "task": "Simulyatsiyadagi maktab e’loni xatini Inbox dan toping va “parolingizni zudlik bilan yuboring” degan soxta xatni shubhali deb belgilang.",
+        "taskRu": "Найдите в симуляции письмо со школьным объявлением в Inbox и отметьте как подозрительное поддельное письмо с текстом «срочно пришлите ваш пароль»."
       },
       "examples": [
         "Ariza topshirgan tashkilotdan javob kutilsa, Inbox va Spam ni tekshiring; lekin havola oldidan yuboruvchini tasdiqlang.",
         "Ustozdan kutilmagan “sovg‘a yutdingiz” xati kelsa, alohida rasmiy kanal orqali so‘rang."
+      ],
+      "examplesRu": [
+        "Если вы ждёте ответ от организации на заявку, проверьте и Inbox, и Spam, но перед переходом по ссылке убедитесь в подлинности отправителя.",
+        "Если от имени учителя пришло неожиданное письмо «вы выиграли приз», уточните информацию по отдельному официальному каналу."
       ],
       "assignment": {
         "instructions": [
@@ -96,21 +142,38 @@
           "Kelgan, yuborilgan va qoralama xatlarni simulyatsiyada toping.",
           "Parol so‘ragan kutilmagan xatga xavfsiz javobni yozing."
         ],
+        "instructionsRu": [
+          "Разделите вымышленный email-адрес на части по знаку @.",
+          "Найдите в симуляции входящее, отправленное письмо и черновик.",
+          "Запишите безопасный порядок действий при получении неожиданного письма с запросом пароля."
+        ],
         "criteria": [
           "Manzil qismlarini va pochta bo‘limlarini to‘g‘ri farqlaydi.",
           "Ko‘rinadigan yuboruvchi ismi bilan haqiqiy manzilni adashtirmaydi.",
           "Parol yoki bir martalik kodni email orqali bermaydi."
+        ],
+        "criteriaRu": [
+          "Правильно различает части адреса и разделы почтового ящика.",
+          "Не путает отображаемое имя отправителя с реальным адресом.",
+          "Не передаёт пароли и одноразовые коды по электронной почте."
         ]
       },
       "quiz": [
         {
           "id": "q_lesson_computer_07_01_01",
           "prompt": "Sizga maktab portalidan javob kutilyapti, lekin Inbox da yo‘q. Qaysi joyni ko‘rish ma’qul?",
+          "promptRu": "Вы ждёте ответ со школьного портала, но в Inbox его нет. Где разумно проверить?",
           "options": [
             "Sent bo‘limiga xatni qayta-qayta yuborish",
             "Kompyuterning Recycle Bin i",
             "Brauzer tarixi",
             "Spam bo‘limini ham ehtiyotkorlik bilan tekshirish"
+          ],
+          "optionsRu": [
+            "Снова и снова отправлять письмо в раздел Sent",
+            "В папке Recycle Bin компьютера",
+            "В истории браузера",
+            "Осторожно проверить также раздел Spam"
           ],
           "correctIndex": 3,
           "explanations": [
@@ -118,16 +181,29 @@
             "Recycle Bin kompyuterda o‘chirilgan fayllar uchun.",
             "Tarix email papkalarini ko‘rsatmaydi.",
             "To‘g‘ri: spam filtri kerakli xatni ham xato saralashi mumkin."
+          ],
+          "explanationsRu": [
+            "Sent хранит отправленные вами письма и не покажет входящий ответ.",
+            "Recycle Bin (Корзина) предназначена для удалённых файлов на компьютере.",
+            "История браузера не показывает папки почтового ящика.",
+            "Верно: спам-фильтр иногда ошибочно переносит туда нужное письмо."
           ]
         },
         {
           "id": "q_lesson_computer_07_01_02",
           "prompt": "Email manzili dilnoza@school.uz ko‘rinishida. Qaysi qism domen?",
+          "promptRu": "Адрес электронной почты выглядит как dilnoza@school.uz. Какая часть является доменом?",
           "options": [
             "dilnoza",
             "school.uz",
             "@",
             "Xat mavzusi"
+          ],
+          "optionsRu": [
+            "dilnoza",
+            "school.uz",
+            "@",
+            "Тема письма"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -135,16 +211,29 @@
             "To‘g‘ri: @ dan keyingi school.uz pochta domeni.",
             "@ qismlarni ajratuvchi belgi.",
             "Mavzu manzilning qismi emas."
+          ],
+          "explanationsRu": [
+            "Это имя пользователя перед знаком @.",
+            "Верно: часть school.uz после знака @ — это почтовый домен.",
+            "Знак @ лишь разделяет части адреса.",
+            "Тема не является частью адреса электронной почты."
           ]
         },
         {
           "id": "q_lesson_computer_07_01_03",
           "prompt": "Xat tanish tashkilot nomidan kelgan, ammo to‘liq yuboruvchi manzili notanish va parolingizni so‘raydi. Nima qilasiz?",
+          "promptRu": "Письмо пришло от имени знакомой организации, но полный адрес незнакомый и в тексте требуют пароль. Как вы поступите?",
           "options": [
             "Ko‘rinadigan ism tanish ekan deb parolni yuboraman",
             "Xatga javob berib kodni so‘rayman",
             "Parolni bermay, tashkilotning rasmiy kanalidan tekshiraman",
             "Xatni barcha tanishlarga uzataman"
+          ],
+          "optionsRu": [
+            "Отправлю пароль, раз отображаемое имя знакомое",
+            "Отвечу на это письмо и спрошу код",
+            "Не буду сообщать пароль и проверю информацию через официальный канал организации",
+            "Перешлю письмо всем знакомым"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -152,16 +241,29 @@
             "Shubhali xabarning o‘zida javob berish tekshiruv bo‘lmaydi.",
             "To‘g‘ri: yuboruvchini mustaqil rasmiy kanal orqali tekshiring va maxfiy ma’lumot bermang.",
             "Uzatish firibgarlikni boshqalarga tarqatishi mumkin."
+          ],
+          "explanationsRu": [
+            "Отображаемое имя легко подделать — это не подтверждение.",
+            "Ответ на само подозрительное письмо не является независимой проверкой.",
+            "Верно: проверьте отправителя через отдельный официальный канал и не раскрывайте секретные данные.",
+            "Пересылка может распространить мошенничество среди других людей."
           ]
         },
         {
           "id": "q_lesson_computer_07_01_04",
           "prompt": "Siz tugallanmagan xatni yopdingiz va keyin davom ettirmoqchisiz. Qayerdan qidirasiz?",
+          "promptRu": "Вы закрыли недописанное письмо и хотите продолжить позже. Где его искать?",
           "options": [
             "Drafts / Черновики",
             "Sent / Отправленные",
             "Spam / Спам",
             "Contacts / Контакты"
+          ],
+          "optionsRu": [
+            "Черновики (Drafts)",
+            "Отправленные (Sent)",
+            "Спам (Spam)",
+            "Контакты (Contacts)"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -169,16 +271,29 @@
             "Sent faqat yuborilgan xatlarni ko‘rsatadi.",
             "Spam shubhali yoki keraksiz xatlar uchun.",
             "Contacts manzillar ro‘yxati."
+          ],
+          "explanationsRu": [
+            "Верно: в черновиках сохраняются ещё не отправленные письма.",
+            "В «Отправленных» находятся только уже отправленные сообщения.",
+            "В «Спаме» лежат подозрительные и нежелательные письма.",
+            "«Контакты» — это список сохранённых адресов."
           ]
         },
         {
           "id": "q_lesson_computer_07_01_05",
           "prompt": "Kutilmagan xat ichida “hisobingiz bloklanadi” degan havola va tasdiqlash kodi so‘ralgan. Xavfsiz qaror qaysi?",
+          "promptRu": "В неожиданном письме есть ссылка с угрозой «аккаунт будет заблокирован» и просьба ввести код подтверждения. Какое решение безопасно?",
           "options": [
             "Havolaga kirib, kodni yozish",
             "Xatni ochiq qoldirib, kodni yuborish",
             "Parolni yuboruvchi bilan bo‘lishish",
             "Havolani bosmay, xizmat saytini o‘zim kiritib yoki rasmiy yordamdan so‘rash"
+          ],
+          "optionsRu": [
+            "Перейти по ссылке и ввести код",
+            "Оставить письмо открытым и отправить код",
+            "Поделиться паролем с отправителем",
+            "Не нажимать на ссылку, а самому ввести адрес сервиса или обратиться в официальную поддержку"
           ],
           "correctIndex": 3,
           "explanations": [
@@ -186,6 +301,12 @@
             "Ochiq qoldirish kodni xavfsiz qilmaydi.",
             "Tasdiqlash kodini hech kimga bermang.",
             "To‘g‘ri: shoshiltiruvchi xabarni xizmatning mustaqil, rasmiy manbasi bilan tekshiring."
+          ],
+          "explanationsRu": [
+            "Неожиданная ссылка может вести на фишинговый сайт для кражи данных.",
+            "То, что письмо открыто, не делает передачу кода безопасной.",
+            "Код подтверждения и пароль нельзя сообщать никому.",
+            "Верно: срочные угрозы нужно проверять через независимый официальный ресурс сервиса."
           ]
         }
       ],
@@ -193,11 +314,20 @@
         "Email manzili xatni kerakli qutiga yo‘naltiradi; Inbox, Sent, Drafts va Spam vazifalari farq qiladi.",
         "Yuboruvchi, so‘rov va havolani mustaqil tekshiring; maxfiy kodni bermang."
       ],
+      "summaryRu": [
+        "Адрес email направляет письмо в нужный ящик; у Inbox, Sent, Drafts и Spam разные роли.",
+        "Всегда проверяйте отправителя, просьбу и ссылки независимо и никому не передавайте секретные коды."
+      ],
       "commonMistakes": [
         "Ko‘rinadigan tashkilot nomini haqiqiy yuboruvchi deb bilish.",
         "Kutilgan xatni topish uchun Spam ichidagi havolalarni shoshilib ochish."
       ],
+      "commonMistakesRu": [
+        "Принимать отображаемое название организации за настоящего отправителя.",
+        "Торопливо открывать ссылки внутри папки Spam в поисках нужного письма."
+      ],
       "reminder": "Keyingi darsda xatni maqsadga mos yozish va yuborishdan oldin tekshirishni o‘rganasiz.",
+      "reminderRu": "На следующем уроке вы научитесь грамотно писать письма и проверять их перед отправкой.",
       "sources": [
         "https://support.google.com/mail/answer/8494?hl=en",
         "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing"
@@ -210,7 +340,10 @@
     },
     {
       "title": "Email yozish, yuborish va qabul qilish",
+      "titleRu": "Написание, отправка и получение писем",
       "description": "Mavzusi aniq, muloyim va to‘liq email yozib, oluvchini tekshirib yuboring.",
+      "descriptionRu": "Составляйте вежливые и понятные письма с точной темой и проверяйте получателя перед отправкой.",
+      "translationSource": "ai",
       "estimatedMinutes": 10,
       "difficulty": "easy",
       "objectives": [
@@ -218,34 +351,49 @@
         "To, Cc va Bcc maydonlarining odatiy vazifasini farqlaydi.",
         "Yuborishdan oldin oluvchi, mavzu, matn va ilovani tekshiradi."
       ],
+      "objectivesRu": [
+        "Пишет электронное письмо с подходящей темой и вежливым приветствием.",
+        "Различает обычное назначение полей To, Cc и Bcc.",
+        "Перед отправкой проверяет получателя, тему, текст и вложение."
+      ],
       "introduction": "O‘qituvchiga topshiriqni kechikish sababini tushuntirib, muddat so‘ramoqchisiz. Qisqa va hurmatli xat oluvchiga vaziyatni tez tushunishga yordam beradi.",
+      "introductionRu": "Вы хотите объяснить учителю причину задержки задания и попросить продлить срок. Короткое и вежливое письмо поможет получателю быстро понять ситуацию.",
       "explanation": [
         "Yaxshi email mavzusi xat nima haqida ekanini qisqa aytadi: “Matematika topshirig‘i: 8-B, Dilnoza”. Matnda salomlashuv, maqsad, kerakli tafsilot va muloyim yakun bo‘ladi. Bitta xatda bitta asosiy vazifa bo‘lsin.",
         "To: asosiy qabul qiluvchi, Cc: boshqalarga ochiq nusxa, Bcc: boshqa qabul qiluvchilar manzilini o‘zaro ko‘rsatmasdan nusxa yuborish uchun. Bcc ni maxfiylik ehtiyoji bo‘lsa va tashkilot qoidasi ruxsat etsa ishlating; bu yashirin nazorat uchun emas.",
         "Yuborish tugmasi xatni darhol jo‘natishi mumkin. Avval oluvchi manzilini, ayniqsa avtomatik to‘ldirish tanlovini, mavzuni, ohangni, imlo va ilovani tekshiring. Xato yuborsangiz, xizmatda qisqa “undo send” muddati bo‘lishi mumkin, lekin bunga tayanmang."
       ],
+      "explanationRu": [
+        "Хорошая тема письма (Subject) кратко сообщает суть: «Задание по математике — 8-Б, Дильноза». В тексте должны быть приветствие, цель обращения, нужные детали и вежливое завершение. Одно письмо лучше посвящать одной основной теме.",
+        "Поле To (Кому) — основной получатель, Cc (Копия) — открытая копия, видимая всем адресатам, Bcc (Скрытая копия) — копия без показа адресов получателей друг другу. Используйте Bcc, когда требуется приватность и это разрешено правилами организации, а не для скрытого контроля.",
+        "Кнопка отправки может отправить письмо мгновенно. Сначала проверьте адрес получателя (особенно при автозаполнении), тему, тон, грамотность и наличие вложения. В некоторых сервисах есть короткая опция «undo send» (отмена отправки), но полагаться на неё не стоит."
+      ],
       "terms": [
         {
           "term": "Subject",
           "meaning": "Emailning qisqa mavzusi.",
+          "meaningRu": "Краткая тема электронного письма.",
           "en": "Subject",
           "ru": "Тема"
         },
         {
           "term": "To",
           "meaning": "Xatning asosiy qabul qiluvchisi.",
+          "meaningRu": "Основной получатель письма.",
           "en": "To",
           "ru": "Кому"
         },
         {
           "term": "Cc",
           "meaning": "Ochiq nusxa; manzillar boshqa qabul qiluvchilarga ko‘rinadi.",
+          "meaningRu": "Открытая копия: адреса видны другим получателям.",
           "en": "Cc",
           "ru": "Копия"
         },
         {
           "term": "Bcc",
           "meaning": "Yashirin nusxa; qabul qiluvchilar odatda boshqa Bcc manzillarini ko‘rmaydi.",
+          "meaningRu": "Скрытая копия: получатели обычно не видят другие адреса из поля Bcc.",
           "en": "Bcc",
           "ru": "Скрытая копия"
         }
@@ -253,19 +401,25 @@
       "demonstration": [
         {
           "action": "Yangi xat oching",
+          "actionRu": "Создайте новое письмо",
           "detail": "Compose/New message ni tanlang va To maydoniga qabul qiluvchining manzilini tekshirib kiriting.",
+          "detailRu": "Нажмите Compose / New message (Написать) и аккуратно введите адрес получателя в поле To.",
           "en": "Compose",
           "ru": "Написать"
         },
         {
           "action": "Mavzu va matn yozing",
+          "actionRu": "Заполните тему и текст",
           "detail": "Mavzuni vazifaga mos belgilang; salomlashuv, aniq iltimos va ism bilan yakunlang.",
+          "detailRu": "Укажите тему по сути задачи; добавьте приветствие, чёткую просьбу и подпишитесь своим именем.",
           "en": "Subject / Message",
           "ru": "Тема / Сообщение"
         },
         {
           "action": "Jo‘natishdan oldin ko‘rib chiqing",
+          "actionRu": "Перечитайте перед отправкой",
           "detail": "To, Cc/Bcc, imlo va va’da qilingan fayl biriktirilganini tekshirib Send ni bosing.",
+          "detailRu": "Проверьте To, Cc/Bcc, правописание и прикреплённый файл, если он упоминается, затем нажмите Send.",
           "en": "Send",
           "ru": "Отправить"
         }
@@ -273,6 +427,7 @@
       "visual": {
         "kind": "diagram",
         "title": "Aniq email tuzilishi",
+        "titleRu": "Структура понятного письма",
         "labels": [
           "Kimga: to‘g‘ri manzil",
           "Mavzu: vazifa va kontekst",
@@ -280,21 +435,40 @@
           "Qisqa asosiy matn",
           "Hurmatli yakun va ism"
         ],
-        "caption": "Oluvchi va mavzuni xat yozib bo‘lgach ham tekshiring; boshqa odamning o‘xshash manzilini tanlab yubormang."
+        "labelsRu": [
+          "Кому: точный адрес",
+          "Тема: задача и контекст",
+          "Приветствие",
+          "Краткий основной текст",
+          "Вежливое завершение и имя"
+        ],
+        "caption": "Oluvchi va mavzuni xat yozib bo‘lgach ham tekshiring; boshqa odamning o‘xshash manzilini tanlab yubormang.",
+        "captionRu": "Проверяйте получателя и тему даже после написания текста, чтобы случайно не выбрать похожий адрес другого человека."
       },
       "activity": {
         "kind": "email",
         "goal": "Vazifani bajaradigan, xushmuomala xatni simulyatsiyada tuzing.",
+        "goalRu": "Составьте в симуляции вежливое письмо, решающее учебную задачу.",
         "instructions": [
           "Qoralama oluvchisi va mavzusini kiriting.",
           "Asosiy iltimosni ikki-uch aniq gapda yozing.",
           "Yuborishdan oldingi tekshiruv ro‘yxatini bajaring."
         ],
-        "task": "Ustozga “Tarix loyihasi uchun 2 kun qo‘shimcha muddat” mavzusida muloyim so‘rov yozing; sabab va taklif qilingan yangi sanani kiriting."
+        "instructionsRu": [
+          "Заполните получателя и тему в черновике.",
+          "Сформулируйте основную просьбу в двух-трёх понятных предложениях.",
+          "Пройдите чек-лист проверки перед отправкой."
+        ],
+        "task": "Ustozga “Tarix loyihasi uchun 2 kun qo‘shimcha muddat” mavzusida muloyim so‘rov yozing; sabab va taklif qilingan yangi sanani kiriting.",
+        "taskRu": "Напишите учителю вежливый запрос на тему «2 дополнительных дня для проекта по истории»; укажите причину и предложите новую дату."
       },
       "examples": [
         "Ishga ariza yuborishda lavozim nomini mavzuga yozib, rezyumeni ilova qiling.",
         "Guruhga xat yuborishda barcha manzillar bir-biriga ko‘rinishi kerakmi, avval o‘ylang."
+      ],
+      "examplesRu": [
+        "При отправке отклика на вакансию укажите название должности в теме письма и прикрепите резюме.",
+        "Перед отправкой письма группе подумайте, должны ли адреса всех получателей быть видны друг другу."
       ],
       "assignment": {
         "instructions": [
@@ -302,21 +476,38 @@
           "Mavzuda fan va topshiriqni ko‘rsating, matnda nima so‘rayotganingizni ayting.",
           "Oluvchi, imlo va ilova bor-yo‘qligini yuborishdan oldin tekshiring."
         ],
+        "instructionsRu": [
+          "Напишите короткое письмо учителю в учебном аккаунте-симуляции.",
+          "Укажите предмет и задание в теме, а в тексте ясно сформулируйте просьбу.",
+          "Перед отправкой проверьте получателя, орфографию и наличие вложения."
+        ],
         "criteria": [
           "Mavzu xat maqsadini bildiradi.",
           "Matn muloyim, qisqa va aniq.",
           "Oluvchi va ilova to‘g‘ri tekshirilgan."
+        ],
+        "criteriaRu": [
+          "Тема отражает цель письма.",
+          "Текст вежливый, краткий и понятный.",
+          "Получатель и вложение проверены заранее."
         ]
       },
       "quiz": [
         {
           "id": "q_lesson_computer_07_02_01",
           "prompt": "O‘qituvchiga topshiriq bo‘yicha xat yuborasiz. Qaysi mavzu eng foydali?",
+          "promptRu": "Вы пишете учителю по поводу задания. Какая тема письма самая удачная?",
           "options": [
             "Tarix loyihasi: muddat bo‘yicha savol",
             "Salom",
             "Tez oching!!!",
             "Bo‘sh qoldirish"
+          ],
+          "optionsRu": [
+            "Проект по истории — вопрос о сроке сдачи",
+            "Привет",
+            "Срочно откройте!!!",
+            "Оставить поле пустым"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -324,16 +515,29 @@
             "Bu mavzu xat nima haqida ekanini yetarli ko‘rsatmaydi.",
             "Shoshiltiruvchi katta harflar professional ohangni buzadi.",
             "Bo‘sh mavzu oluvchiga xatni topishni qiyinlashtiradi."
+          ],
+          "explanationsRu": [
+            "Верно: сразу понятны предмет/проект и цель письма.",
+            "Такая тема не объясняет, о чём письмо.",
+            "Крики и восклицательные знаки нарушают деловой тон.",
+            "Письмо без темы сложнее найти и обработать."
           ]
         },
         {
           "id": "q_lesson_computer_07_02_02",
           "prompt": "Guruhdagi ikki kishiga xat yuborasiz, ular bir-birining manzilini ko‘rmasligi kerak. Qaysi maydon mos?",
+          "promptRu": "Вы отправляете письмо двум участникам группы так, чтобы они не видели адреса друг друга. Какое поле подходит?",
           "options": [
             "Cc, chunki manzillar yashirin bo‘ladi",
             "Subject",
             "Bcc, agar tashkilot qoidasi ruxsat etsa",
             "Drafts"
+          ],
+          "optionsRu": [
+            "Cc, потому что адреса там скрыты",
+            "Subject (Тема)",
+            "Bcc, если правила организации это разрешают",
+            "Drafts (Черновики)"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -341,16 +545,29 @@
             "Mavzu manzil qabul qiluvchi maydoni emas.",
             "To‘g‘ri: Bcc qabul qiluvchilarning manzillarini bir-biridan yashiradi.",
             "Drafts xatni saqlaydi, yubormaydi."
+          ],
+          "explanationsRu": [
+            "В поле Cc адреса видны всем получателям.",
+            "Subject — это тема письма, а не поле получателей.",
+            "Верно: Bcc скрывает адреса получателей друг от друга.",
+            "Drafts хранит черновики, а не отправляет копии."
           ]
         },
         {
           "id": "q_lesson_computer_07_02_03",
           "prompt": "Avtomatik to‘ldirishda Dilnoza Ismoilova va Dilnoza Ismoilova (boshqa manzil) chiqdi. Yuborishdan oldin nima muhim?",
+          "promptRu": "В автозаполнении появились два варианта: Dilnoza Ismoilova и Dilnoza Ismoilova (другой адрес). Что важно сделать перед отправкой?",
           "options": [
             "Faqat ismga qarash",
             "To maydonidagi to‘liq email manzilini solishtirish",
             "Xatni tez yuborib keyin tekshirish",
             "Qabul qiluvchini bo‘sh qoldirish"
+          ],
+          "optionsRu": [
+            "Посмотреть только на имя",
+            "Сверить полный адрес электронной почты в поле To",
+            "Быстро отправить письмо, а проверить потом",
+            "Оставить поле получателя пустым"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -358,16 +575,29 @@
             "To‘g‘ri: to‘liq manzil xatning to‘g‘ri odamga borishini tekshiradi.",
             "Yuborilgach tuzatish kech bo‘lishi mumkin.",
             "Oluvchisiz xat yuborilmaydi."
+          ],
+          "explanationsRu": [
+            "У разных людей могут быть одинаковые имена и фамилии.",
+            "Верно: проверка полного адреса гарантирует отправку нужному человеку.",
+            "После отправки исправить ошибку может быть поздно.",
+            "Без получателя письмо не отправится."
           ]
         },
         {
           "id": "q_lesson_computer_07_02_04",
           "prompt": "Xatda “hisobot ilova qilindi” deb yozdingiz. Yuborishdan oldin qaysi tekshiruv kerak?",
+          "promptRu": "Вы написали в письме «отчёт прикреплён». Что нужно проверить перед отправкой?",
           "options": [
             "Faqat matn rangini o‘zgartirish",
             "Wi-Fi parolini qo‘shish",
             "Mavzuni o‘chirib yuborish",
             "Va’da qilingan fayl biriktirilganini va to‘g‘ri fayl ekanini ko‘rish"
+          ],
+          "optionsRu": [
+            "Только цвет шрифта текста",
+            "Добавить пароль от Wi-Fi",
+            "Удалить тему письма",
+            "Убедиться, что нужный файл действительно прикреплён и это правильный файл"
           ],
           "correctIndex": 3,
           "explanations": [
@@ -375,16 +605,29 @@
             "Wi-Fi paroli emailga kiritilmasligi kerak.",
             "Mavzu xatni tushunishga yordam beradi.",
             "To‘g‘ri: ilova borligi va aynan kerakli fayl ekanini tekshiring."
+          ],
+          "explanationsRu": [
+            "Цвет текста не влияет на наличие вложения.",
+            "Пароль от Wi-Fi нельзя включать в письмо.",
+            "Тема помогает получателю понять суть письма.",
+            "Верно: проверьте само наличие вложения и то, что выбран правильный файл."
           ]
         },
         {
           "id": "q_lesson_computer_07_02_05",
           "prompt": "Qisqa rasmiy email qaysi tartibda tushunarliroq?",
+          "promptRu": "Какой порядок делает короткое деловое письмо наиболее понятным?",
           "options": [
             "Salomlashuv → maqsad va zarur tafsilot → muloyim yakun",
             "Bir nechta mavzuni aralashtirish → iltimosni yashirish",
             "Faqat “javob bering” deb yozish",
             "Barcha jumlani katta harflarda yozish"
+          ],
+          "optionsRu": [
+            "Приветствие → цель и нужные детали → вежливое завершение",
+            "Смешать несколько тем → скрыть суть просьбы",
+            "Написать только «ответьте»",
+            "Набрать все предложения заглавными буквами"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -392,6 +635,12 @@
             "Aralash mavzular asosiy vazifani yashiradi.",
             "Nima uchun javob kerakligi noma’lum qoladi.",
             "Katta harflar baqirishdek talqin qilinishi mumkin."
+          ],
+          "explanationsRu": [
+            "Верно: получатель легко понимает контекст и суть обращения.",
+            "Смешивание тем размывает главную просьбу.",
+            "Непонятно, о чём именно нужно ответить.",
+            "Текст заглавными буквами воспринимается как крик."
           ]
         }
       ],
@@ -399,11 +648,20 @@
         "Mavzu xatni topishga yordam beradi; matn qisqa, muloyim va aniq bo‘lsin.",
         "Yuborishdan oldin oluvchi, nusxa maydoni va ilovani tekshiring."
       ],
+      "summaryRu": [
+        "Тема помогает быстро найти письмо; текст должен быть кратким, вежливым и ясным.",
+        "Перед отправкой проверяйте получателя, поля копий и вложения."
+      ],
       "commonMistakes": [
         "O‘xshash ismli qabul qiluvchidan noto‘g‘risini tanlash.",
         "Ilovani unutib yuborish yoki keraksiz shaxsiy manzillarni Cc ga qo‘shish."
       ],
+      "commonMistakesRu": [
+        "Выбирать из автозаполнения не того человека с похожим именем.",
+        "Забывать прикрепить обещанный файл или добавлять лишние личные адреса в Cc."
+      ],
       "reminder": "Keyingi darsda faylni biriktirish va pochta qutisini tartibga solishni o‘rganasiz.",
+      "reminderRu": "На следующем уроке вы научитесь прикреплять файлы и наводить порядок в почтовом ящике.",
       "sources": [
         "https://support.google.com/mail/answer/2819488?hl=en"
       ],
@@ -415,7 +673,10 @@
     },
     {
       "title": "Fayl biriktirish va xabarlarni boshqarish",
+      "titleRu": "Прикрепление файлов и управление сообщениями",
       "description": "Kerakli hujjatni emailga biriktirib, katta fayl va qabul qiluvchi masalasida xavfsiz qaror qiling.",
+      "descriptionRu": "Прикрепляйте нужные документы к письмам и принимайте безопасные решения при отправке больших файлов и выборе доступа.",
+      "translationSource": "ai",
       "estimatedMinutes": 10,
       "difficulty": "easy",
       "objectives": [
@@ -423,34 +684,49 @@
         "Katta fayl uchun bulut havolasi kerak bo‘lishi mumkinligini aniqlaydi.",
         "Xabarni arxivlash, o‘chirish va belgilashni vazifaga mos qo‘llaydi."
       ],
+      "objectivesRu": [
+        "Прикрепляет правильный файл к письму, проверяя его имя и тип.",
+        "Определяет, когда для большого файла может понадобиться ссылка из облака.",
+        "Осознанно использует архивирование, удаление и метки для писем."
+      ],
       "introduction": "Siz stipendiya arizasiga hujjat yuboryapsiz. Emaildagi noto‘g‘ri ilova yoki ochiq ulashilgan havola shaxsiy ma’lumotni begona odamga ko‘rsatishi mumkin; avval fayl va oluvchini tekshiramiz.",
+      "introductionRu": "Вы отправляете документы на стипендию. Ошибочное вложение или открытая ссылка могут показать личные сведения посторонним — сначала проверим файл и получателя.",
       "explanation": [
         "Attach/Вложить faylni email xatiga nusxa sifatida qo‘shadi. Fayl nomi, hajmi va turi xat yozilayotgan vazifaga mos bo‘lsin. Maxfiy ma’lumotni ilova qilayotgan bo‘lsangiz, qabul qiluvchining manzilini alohida tekshiring va tashkilot talab qilgan himoyalangan usuldan foydalaning.",
         "Email xizmatlarida bir xat uchun fayl hajmi chegarasi bo‘lishi mumkin, u xizmat va akkauntga qarab o‘zgaradi. Katta faylni yuborishda Drive kabi xizmatdan havola ulashish taklif qilinishi mumkin; havolaga ega har kim ko‘rishi sozlamasi keng tarqalishi mumkin, shuning uchun aniq odamlarni tanlang.",
         "Archive xatni kirish qutisidan olib, odatda qidiruvda saqlab qoladi. Delete o‘chirilganlarga yuboradi; xizmatning saqlash muddati farqlanishi mumkin. Star yoki label xatni ajratadi. Amaldan oldin kerakli xat tanlanganini tekshiring."
       ],
+      "explanationRu": [
+        "Кнопка Attach / Вложить добавляет копию файла к письму. Имя, размер и тип файла должны соответствовать задаче. Если во вложении есть конфиденциальные данные, особенно тщательно проверьте адрес получателя и используйте защищённый способ передачи, требуемый организацией.",
+        "В почтовых сервисах обычно действует ограничение на размер вложений в одном письме; оно зависит от сервиса и тарифа. Для больших файлов часто предлагают отправить ссылку через облако вроде Google Drive. Настройка «доступ по ссылке для всех» может привести к утечке, поэтому указывайте конкретных получателей.",
+        "Archive (Архивировать) убирает письмо из «Входящих», но оставляет его в почте для поиска. Delete (Удалить) перемещает письмо в удалённые; срок хранения в корзине зависит от сервиса. Звёздочка (Star) или ярлык (Label) помогают выделить важное письмо. Перед действием убедитесь, что выбрано нужное сообщение."
+      ],
       "terms": [
         {
           "term": "Ilova",
           "meaning": "Email bilan birga yuboriladigan fayl.",
+          "meaningRu": "Файл, отправляемый вместе с электронным письмом.",
           "en": "Attachment",
           "ru": "Вложение"
         },
         {
           "term": "Arxivlash",
           "meaning": "Xatni Inbox dan olib, pochta qutisida saqlash.",
+          "meaningRu": "Перемещение письма из Inbox на хранение в почтовом ящике без удаления.",
           "en": "Archive",
           "ru": "Архивировать"
         },
         {
           "term": "Yorliq",
           "meaning": "Xatlarni mavzu yoki vazifa bo‘yicha guruhlash uchun belgi.",
+          "meaningRu": "Метка для группировки писем по теме или задаче.",
           "en": "Label",
           "ru": "Ярлык"
         },
         {
           "term": "Fayl hajmi chegarasi",
           "meaning": "Xizmat bir xatda qabul qiladigan ilova hajmining limiti.",
+          "meaningRu": "Максимальный допустимый объём файлов, который сервис позволяет прикрепить к одному письму.",
           "en": "Attachment size limit",
           "ru": "Ограничение размера вложения"
         }
@@ -458,19 +734,25 @@
       "demonstration": [
         {
           "action": "Ilova qo‘shing",
+          "actionRu": "Добавьте вложение",
           "detail": "Qog‘oz qisqichi belgisini bosing, kerakli faylni tanlang va fayl nomi xat ostida ko‘ringanini tekshiring.",
+          "detailRu": "Нажмите значок скрепки, выберите нужный файл и убедитесь, что его имя появилось под текстом письма.",
           "en": "Attach files",
           "ru": "Прикрепить файлы"
         },
         {
           "action": "Hajm yoki maxfiylikni baholang",
+          "actionRu": "Оцените размер и приватность",
           "detail": "Katta fayl uchun bulut havolasi chiqsa, umumiy ruxsat kimlarga berilganini ko‘ring; maxfiy faylni public qilmay yuboring.",
+          "detailRu": "Если для большого файла предлагается облачная ссылка, проверьте, кому открыт доступ; конфиденциальные файлы не делайте общедоступными.",
           "en": "Share link",
           "ru": "Поделиться ссылкой"
         },
         {
           "action": "Xatlarni tartiblang",
+          "actionRu": "Наведите порядок в письмах",
           "detail": "Inbox dagi aniq xatni tanlab Archive yoki Label ni qo‘llang; Delete tanlashdan oldin xat kerak emasligini tasdiqlang.",
+          "detailRu": "Выберите конкретное письмо в Inbox и примените Archive или Label; перед нажатием Delete убедитесь, что письмо точно не нужно.",
           "en": "Archive / Delete",
           "ru": "Архивировать / Удалить"
         }
@@ -478,6 +760,7 @@
       "visual": {
         "kind": "comparison",
         "title": "Email ilovasi yoki bulut havolasi?",
+        "titleRu": "Вложение в письмо или ссылка из облака?",
         "labels": [
           "Kichik oddiy hujjat: ilova",
           "Katta fayl: havola qulay bo‘lishi mumkin",
@@ -485,21 +768,40 @@
           "Archive: saqlanadi",
           "Delete: o‘chirilganlarga o‘tadi"
         ],
-        "caption": "Hajm limiti xizmatga qarab farq qiladi; bulut havolasining ruxsati keng ochilib ketmaganini tekshiring."
+        "labelsRu": [
+          "Небольшой обычный документ: вложение",
+          "Большой файл: удобнее ссылка",
+          "Конфиденциальный файл: конкретный человек и права",
+          "Archive: сохраняется",
+          "Delete: переходит в удалённые"
+        ],
+        "caption": "Hajm limiti xizmatga qarab farq qiladi; bulut havolasining ruxsati keng ochilib ketmaganini tekshiring.",
+        "captionRu": "Лимит размера зависит от почтового сервиса; у облачной ссылки всегда проверяйте, чтобы доступ не оказался слишком широким."
       },
       "activity": {
         "kind": "email",
         "goal": "Faylni biriktirish va xatni boshqarishdagi to‘g‘ri tanlovni bajaring.",
+        "goalRu": "Выполните правильные действия при прикреплении файла и сортировке писем.",
         "instructions": [
           "Xayoliy xatda ilova belgisini tanlang.",
           "Vaziyatga qarab ilova yoki ruxsati cheklangan havolani tanlang.",
           "Xatni arxivlash yoki o‘chirish amali oqibatini tekshiring."
         ],
-        "task": "Ustozga 1 MB topshiriq PDF biriktiring; so‘ng eski e’lonni arxivlab, shubhali xatni ochmasdan report qiling."
+        "instructionsRu": [
+          "Нажмите на значок вложения в учебном письме.",
+          "Выберите вложение или ссылку с ограниченным доступом в зависимости от ситуации.",
+          "Проверьте последствия архивирования и удаления письма."
+        ],
+        "task": "Ustozga 1 MB topshiriq PDF biriktiring; so‘ng eski e’lonni arxivlab, shubhali xatni ochmasdan report qiling.",
+        "taskRu": "Прикрепите к письму для учителя PDF-задание размером 1 МБ, затем заархивируйте старое объявление и пожалуйтесь на подозрительное письмо, не открывая его."
       },
       "examples": [
         "3 GB video faylni emailga qayta-qayta biriktirish o‘rniga, ruxsati cheklangan bulut havolasini kelishib oling.",
         "Birgalikdagi kompyuterda maxfiy fayl nusxasini Downloads ichida qoldirmang."
+      ],
+      "examplesRu": [
+        "Вместо повторных попыток прикрепить видео размером 3 ГБ к письму согласуйте отправку ограниченной облачной ссылки.",
+        "На общем компьютере не оставляйте копии конфиденциальных файлов в папке Downloads."
       ],
       "assignment": {
         "instructions": [
@@ -507,21 +809,38 @@
           "Nomini va manzilini tekshirib, “yuborildi” tasdig‘ini ko‘ring.",
           "Boshqa xayoliy katta fayl uchun faqat kerakli odamga ruxsat berilgan havola sozlang."
         ],
+        "instructionsRu": [
+          "Прикрепите учебный документ к черновику письма в симуляции.",
+          "Проверьте имя файла и адрес получателя и убедитесь в появлении статуса «отправлено».",
+          "Для другого условного большого файла настройте ссылку с доступом только для нужного человека."
+        ],
         "criteria": [
           "Ilova va qabul qiluvchi mos.",
           "Hajm limitini xizmatga xos deb tushunadi.",
           "Havola ko‘rish ruxsatini maqsadga mos cheklaydi."
+        ],
+        "criteriaRu": [
+          "Вложение и получатель соответствуют задаче.",
+          "Понимает, что лимит размера вложений зависит от сервиса.",
+          "Ограничивает права просмотра по ссылке в соответствии с целью."
         ]
       },
       "quiz": [
         {
           "id": "q_lesson_computer_07_03_01",
           "prompt": "Xatda “jadval ilova qilindi” deb yozilgan, lekin fayl nomi ko‘rinmayapti. Nima qilish kerak?",
+          "promptRu": "В тексте письма написано «таблица прикреплена», но имени файла не видно. Что нужно сделать?",
           "options": [
             "Xatni yuborib, oluvchidan topishni so‘rash",
             "Boshqa faylni tasodifan tanlash",
             "Faylni biriktirib, nomi va to‘g‘riligini tekshirish",
             "Mavzuni bo‘sh qoldirish"
+          ],
+          "optionsRu": [
+            "Отправить письмо и попросить получателя найти файл самому",
+            "Прикрепить случайный другой файл",
+            "Прикрепить файл и проверить его имя и актуальность",
+            "Оставить тему письма пустой"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -529,16 +848,29 @@
             "Noto‘g‘ri fayl maxfiylik va topshiriq xatosi keltirishi mumkin.",
             "To‘g‘ri: va’da qilingan fayl xatga qo‘shilganini tekshiring.",
             "Mavzu ilovani almashtirmaydi."
+          ],
+          "explanationsRu": [
+            "Без вложения получатель не сможет выполнить задачу.",
+            "Ошибочный файл может нарушить конфиденциальность и сорвать задание.",
+            "Верно: убедитесь, что обещанный файл действительно прикреплён.",
+            "Тема письма не заменяет вложение."
           ]
         },
         {
           "id": "q_lesson_computer_07_03_02",
           "prompt": "Juda katta video fayl emailga sig‘madi. Eng oqilona keyingi variant?",
+          "promptRu": "Очень большой видеофайл не поместился во вложение письма. Какой следующий шаг наиболее разумен?",
           "options": [
             "Hamma uchun public link yaratish",
             "Videoni noma’lum fayl almashish saytiga yuborish",
             "Fayl kengaytmasini o‘zgartirib yuborish",
             "Bulut orqali ulashib, havola ruxsatini aniq qabul qiluvchiga cheklash"
+          ],
+          "optionsRu": [
+            "Создать открытую публичную ссылку для всех",
+            "Загрузить видео на неизвестный файлообменник",
+            "Переименовать расширение файла и отправить снова",
+            "Поделиться через облако, ограничив доступ по ссылке конкретным получателем"
           ],
           "correctIndex": 3,
           "explanations": [
@@ -546,16 +878,29 @@
             "Noma’lum saytga maxfiy fayl yuborish xavf tug‘diradi.",
             "Kengaytmani almashtirish hajmni kamaytirmaydi.",
             "To‘g‘ri: katta fayl uchun xizmatdagi hajm chegarasi va ruxsatlarni tekshiring."
+          ],
+          "explanationsRu": [
+            "Публичная ссылка может открыть файл любому, кто её получит.",
+            "Отправка личных файлов на незнакомые сайты небезопасна.",
+            "Смена расширения не уменьшает размер файла.",
+            "Верно: учитывайте лимит сервиса и настраивайте ограниченный доступ в облаке."
           ]
         },
         {
           "id": "q_lesson_computer_07_03_03",
           "prompt": "Inbox da yakunlangan loyiha xatini kelajakda qidirish uchun saqlamoqchisiz, lekin kirish qutisidan olib tashlamoqchisiz. Nima tanlaysiz?",
+          "promptRu": "Вы хотите убрать из Inbox письмо по завершённому проекту, но сохранить его для будущего поиска. Что выбрать?",
           "options": [
             "Delete",
             "Archive",
             "Report spam",
             "Empty trash"
+          ],
+          "optionsRu": [
+            "Delete (Удалить)",
+            "Archive (Архивировать)",
+            "Report spam (Сообщить о спаме)",
+            "Empty trash (Очистить корзину)"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -563,16 +908,29 @@
             "To‘g‘ri: arxiv xatni Inbox dan olib, pochta qutisida saqlaydi.",
             "Spamga shikoyat qilish loyiha xati uchun emas.",
             "Trash ni bo‘shatish saqlangan xatni yo‘qotishi mumkin."
+          ],
+          "explanationsRu": [
+            "Delete отправляет письмо в удалённые.",
+            "Верно: архивирование убирает письмо из «Входящих», но сохраняет в ящике.",
+            "Жалоба на спам не подходит для рабочего письма по проекту.",
+            "Очистка корзины может безвозвратно удалить сохранённые письма."
           ]
         },
         {
           "id": "q_lesson_computer_07_03_04",
           "prompt": "Drive havolasi “Anyone with the link can view” deb turibdi, lekin hujjatda stipendiya raqami bor. Qanday o‘zgartirasiz?",
+          "promptRu": "Для ссылки Google Drive включён режим «Anyone with the link can view», а в документе указан номер стипендии. Как изменить настройку?",
           "options": [
             "Umumiy ulashishni o‘chirib, faqat kerakli odamlarning akkauntlariga ruxsat berish",
             "Havolani guruh chatiga qo‘yish",
             "Ruxsatni Editor qilish",
             "Hujjat nomini o‘zgartirish"
+          ],
+          "optionsRu": [
+            "Отключить общий доступ и выдать доступ только нужным аккаунтам",
+            "Выложить ссылку в групповой чат",
+            "Изменить права на Editor",
+            "Переименовать документ"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -580,16 +938,29 @@
             "Guruh chatidagi har kim hujjatni ko‘rishi mumkin.",
             "Editor ortiqcha tahrirlash huquqini beradi.",
             "Nomni o‘zgartirish ko‘rish ruxsatini cheklamaydi."
+          ],
+          "explanationsRu": [
+            "Верно: конфиденциальный документ должен быть открыт только нужным получателям.",
+            "В групповом чате документ сможет увидеть каждый участник.",
+            "Права Editor дают ещё и избыточную возможность редактирования.",
+            "Переименование не ограничивает права доступа."
           ]
         },
         {
           "id": "q_lesson_computer_07_03_05",
           "prompt": "Archive va Delete o‘rtasidagi farq qaysi?",
+          "promptRu": "В чём разница между Archive и Delete?",
           "options": [
             "Ikkalasi ham xatni doimiy o‘chiradi",
             "Archive fayl yuklaydi; Delete email yuboradi",
             "Archive Inbox dan olib saqlaydi; Delete o‘chirilganlarga yuboradi",
             "Delete xatni albatta qaytaradi"
+          ],
+          "optionsRu": [
+            "Обе команды навсегда удаляют письмо",
+            "Archive скачивает файл, а Delete отправляет письмо",
+            "Archive убирает письмо из Inbox и сохраняет его, а Delete перемещает в удалённые",
+            "Delete гарантированно всегда восстанавливает письмо"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -597,6 +968,12 @@
             "Bu email boshqaruv amallarining ta’rifi emas.",
             "To‘g‘ri: amallar xatga turlicha ta’sir qiladi.",
             "Delete xizmatdagi saqlash muddatiga bog‘liq; qaytarish kafolatlanmaydi."
+          ],
+          "explanationsRu": [
+            "Archive не удаляет письмо.",
+            "Это неверные определения данных команд почты.",
+            "Верно: команды по-разному влияют на судьбу письма.",
+            "После Delete срок хранения в корзине ограничен и восстановление не гарантировано."
           ]
         }
       ],
@@ -604,11 +981,20 @@
         "Ilovani va qabul qiluvchini tekshirib yuboring; katta faylda hajm limiti muhim.",
         "Bulut havolasini cheklang, Archive saqlaydi, Delete o‘chirilganlarga ko‘chiradi."
       ],
+      "summaryRu": [
+        "Проверяйте вложение и получателя перед отправкой; для больших файлов учитывайте лимит сервиса.",
+        "Ограничивайте доступ по облачной ссылке; Archive сохраняет письмо, а Delete отправляет в удалённые."
+      ],
       "commonMistakes": [
         "Ilova tanlangan deb o‘ylab, xatga biriktirilganini tekshirmaslik.",
         "“Anyone with link” ruxsatini maxfiy hujjatga qoldirish."
       ],
+      "commonMistakesRu": [
+        "Полагать, что файл прикрепился, не проверив его отображение в письме.",
+        "Оставлять доступ «Anyone with the link» у конфиденциальных документов."
+      ],
       "reminder": "Keyingi darsda Drive kabi bulut xotirasi bilan hamkorlik qilasiz.",
+      "reminderRu": "На следующем уроке вы познакомитесь с совместной работой в облачном хранилище Google Drive.",
       "sources": [
         "https://support.google.com/mail/answer/6584?hl=en",
         "https://support.google.com/drive/answer/7166529?hl=en"
@@ -621,7 +1007,10 @@
     },
     {
       "title": "Google Drive, cloud storage va onlayn hamkorlik",
+      "titleRu": "Google Drive, облачное хранилище и совместная работа онлайн",
       "description": "Bulutdagi fayl, zaxira va hamkorlikni tushunib, ko‘rish yoki tahrirlash huquqini to‘g‘ri bering.",
+      "descriptionRu": "Разберитесь с облачными файлами, резервным хранением и совместной работой, правильно назначая права просмотра и редактирования.",
+      "translationSource": "ai",
       "estimatedMinutes": 10,
       "difficulty": "easy",
       "objectives": [
@@ -629,34 +1018,49 @@
         "Faylni Viewer, Commenter yoki Editor ruxsati bilan ulashadi.",
         "Ulashilgan fayl uchun kirishni tekshiradi va kerak bo‘lsa bekor qiladi."
       ],
+      "objectivesRu": [
+        "Объясняет разницу между облачным хранилищем и локальной папкой на устройстве.",
+        "Делится файлом с правами Viewer, Commenter или Editor.",
+        "Проверяет доступ к общему файлу и при необходимости отзывает его."
+      ],
       "introduction": "Guruh loyihasiga uch kishi turli joydan hissa qo‘shishi kerak. Faylni emailda qayta-qayta yuborish o‘rniga bir nusxada hamkorlik qilish mumkin, ammo ruxsat darajasi ehtiyotkor tanlanadi.",
+      "introductionRu": "Над групповым проектом работают трое человек из разных мест. Вместо постоянной пересылки файла по почте можно работать над одной копией в облаке, но уровень доступа нужно выбирать осторожно.",
       "explanation": [
         "Bulut xotira: fayllar internet xizmatida saqlanadigan joy. Google Drive kabi xizmat faylga turli qurilmadan kirishga va hamkorlikka yordam beradi. Internet bo‘lmasa, xizmatdagi onlayn nusxaga kira olmasligingiz mumkin; ayrim xizmatlar offline rejimni alohida yoqishni talab qiladi.",
         "Ulashish ruxsatlari odatda Viewer ko‘rish, Commenter izoh qoldirish, Editor tahrirlash imkonini beradi. Eng kam kerakli huquqni bering: hujjatni faqat ko‘rishi kerak odamga Editor bermang. Link access sozlamasi barcha internet foydalanuvchilariga ochilishi mumkin, shuning uchun “restricted” yoki aniq odamlarni tanlang.",
         "Bir nechta odam bir hujjatda ishlaganda izoh va versiyalar foydali. Fayl egasi ruxsatni keyin tekshirishi, o‘zgartirishi yoki olib tashlashi mumkin. Bulutga saqlashning o‘zi to‘liq zaxira kafolati emas; muhim fayl uchun xizmat siyosati va tashkilot zaxira qoidalariga amal qiling."
       ],
+      "explanationRu": [
+        "Облачное хранилище (cloud storage) — это интернет-сервис для хранения файлов на удалённых серверах. Сервисы вроде Google Drive позволяют открывать файлы с разных устройств и работать вместе. Без интернета онлайн-версия может быть недоступна; в некоторых сервисах офлайн-режим нужно включать заранее.",
+        "Уровни доступа обычно такие: Viewer — только просмотр, Commenter — добавление комментариев, Editor — редактирование. Выдавайте минимально необходимые права: человеку, которому нужно только прочитать файл, не давайте Editor. Настройка общего доступа по ссылке может открыть документ всем в интернете, поэтому выбирайте Restricted (ограниченный доступ) или конкретных людей.",
+        "При совместной работе полезны комментарии и история версий. Владелец файла может позже проверить, изменить или отозвать доступ. Само хранение в облаке не является полной гарантией резервного копирования — для важных файлов соблюдайте политику сервиса и правила резервирования."
+      ],
       "terms": [
         {
           "term": "Bulut xotira",
           "meaning": "Internet orqali kiriladigan masofaviy saqlash xizmati.",
+          "meaningRu": "Удалённый сервис хранения файлов с доступом через интернет.",
           "en": "Cloud storage",
           "ru": "Облачное хранилище"
         },
         {
           "term": "Viewer",
           "meaning": "Faylni ko‘rish huquqi, odatda tahrir qila olmaydi.",
+          "meaningRu": "Право просматривать файл, обычно без возможности редактирования.",
           "en": "Viewer",
           "ru": "Читатель"
         },
         {
           "term": "Commenter",
           "meaning": "Hujjatga izoh qoldirish huquqi.",
+          "meaningRu": "Право оставлять комментарии в документе.",
           "en": "Commenter",
           "ru": "Комментатор"
         },
         {
           "term": "Editor",
           "meaning": "Hujjat mazmunini o‘zgartirish huquqi.",
+          "meaningRu": "Право изменять содержимое документа.",
           "en": "Editor",
           "ru": "Редактор"
         }
@@ -664,19 +1068,25 @@
       "demonstration": [
         {
           "action": "Faylni tanlang",
+          "actionRu": "Выберите файл",
           "detail": "Drive ichida kerakli hujjat yonidagi Share/Поделиться ni bosing.",
+          "detailRu": "В Google Drive нажмите Share / Поделиться рядом с нужным документом.",
           "en": "Share",
           "ru": "Поделиться"
         },
         {
           "action": "Ruxsatni moslang",
+          "actionRu": "Настройте уровень доступа",
           "detail": "Aniq odamning manzilini kiriting, Viewer yoki Commenter ni tanlang. Tahrirlash zarur bo‘lsa va kelishilgan bo‘lsa Editor bering.",
+          "detailRu": "Введите адрес конкретного человека и выберите Viewer или Commenter. Права Editor выдавайте только при необходимости и по договорённости.",
           "en": "General access / Viewer",
           "ru": "Общий доступ / Читатель"
         },
         {
           "action": "Natijani tekshiring",
+          "actionRu": "Проверьте результат",
           "detail": "Qabul qiluvchi va umumiy link kirishini qayta ko‘ring; kerak bo‘lmasa umumiy ruxsatni cheklang yoki olib tashlang.",
+          "detailRu": "Ещё раз проверьте список получателей и общий доступ по ссылке; при необходимости ограничьте или удалите доступ.",
           "en": "Restricted / Remove access",
           "ru": "Ограниченный доступ / Удалить доступ"
         }
@@ -684,6 +1094,7 @@
       "visual": {
         "kind": "comparison",
         "title": "Eng kam kerakli ruxsatni tanlang",
+        "titleRu": "Выбирайте минимально необходимые права",
         "labels": [
           "Viewer: ko‘radi",
           "Commenter: izoh qoldiradi",
@@ -691,22 +1102,42 @@
           "Restricted: tanlangan odamlar",
           "Anyone with link: havolani olganlar"
         ],
-        "caption": "Hujjatni ulashishdan oldin kim ochishi va nima qila olishini tekshiring."
+        "labelsRu": [
+          "Viewer: просматривает",
+          "Commenter: комментирует",
+          "Editor: изменяет",
+          "Restricted: только выбранные люди",
+          "Anyone with link: все, у кого есть ссылка"
+        ],
+        "caption": "Hujjatni ulashishdan oldin kim ochishi va nima qila olishini tekshiring.",
+        "captionRu": "Перед отправкой документа проверьте, кто именно сможет его открыть и какие действия ему разрешены."
       },
       "activity": {
         "kind": "sharing",
         "goal": "Guruh loyihasi uchun xavfsiz ulashish ruxsatini tanlang.",
+        "goalRu": "Выберите безопасные права доступа для группового проекта.",
         "instructions": [
           "Har bir hamkasbga kerak bo‘lgan ishni o‘qing.",
           "Faqat ko‘rish, izoh yoki tahrir huquqidan mosini tanlang.",
           "Havola ruxsatini qayta tekshirib, natijani tasdiqlang."
         ],
+        "instructionsRu": [
+          "Прочитайте, какая задача стоит перед каждым участником.",
+          "Выберите подходящую роль: только просмотр, комментирование или редактирование.",
+          "Перепроверьте настройки доступа по ссылке и подтвердите результат."
+        ],
         "task": "Maktab loyihasini uch guruhdoshga tahrirlash, ustozga izoh qoldirish, qolgan internet foydalanuvchilariga esa yopiq holda ulashing.",
-        "successCriteria": "Uch guruhdosh tahrirlaydi, ustoz izoh qoldiradi, qolgan internet foydalanuvchilariga kirish yopiq."
+        "taskRu": "Откройте доступ к школьному проекту: троим одногруппникам — редактирование, учителю — комментирование, а остальным пользователям интернета оставьте доступ закрытым.",
+        "successCriteria": "Uch guruhdosh tahrirlaydi, ustoz izoh qoldiradi, qolgan internet foydalanuvchilariga kirish yopiq.",
+        "successCriteriaRu": "Трое одногруппников могут редактировать, учитель может комментировать, а остальным пользователям интернета доступ закрыт."
       },
       "examples": [
         "Ustozga yakuniy esse ko‘rish uchun yuborilsa, Viewer yetarli bo‘lishi mumkin.",
         "Birgalikdagi reja tuzilayotganida guruh a’zolariga Editor kerak bo‘lishi mumkin; keyin kirishni ko‘rib chiqing."
+      ],
+      "examplesRu": [
+        "Если итоговое эссе отправляется учителю только на ознакомление, прав Viewer может быть достаточно.",
+        "На этапе составления общего плана участникам группы может понадобиться Editor; после завершения работы пересмотрите доступы."
       ],
       "assignment": {
         "instructions": [
@@ -714,21 +1145,38 @@
           "Guruh rahbariga Editor, ustozga Commenter, boshqa sinfga ruxsatsiz holat o‘rnating.",
           "Kimda kirish borligini ko‘rib, noto‘g‘ri ruxsatni olib tashlang."
         ],
+        "instructionsRu": [
+          "Выберите документ «План мероприятия Навруз» в симуляции Google Drive.",
+          "Назначьте руководителю группы роль Editor, учителю — Commenter, а другому классу не давайте доступа.",
+          "Проверьте список людей с доступом и отзовите лишние права."
+        ],
         "criteria": [
           "Bulut xotira va qurilmadagi nusxa farqini biladi.",
           "Ruxsat darajalarini vazifaga mos tanlaydi.",
           "Umumiy linkni tekshiradi va keraksiz kirishni yopadi."
+        ],
+        "criteriaRu": [
+          "Понимает разницу между облачным хранилищем и копией на устройстве.",
+          "Подбирает уровни доступа под конкретную задачу.",
+          "Проверяет общий доступ по ссылке и закрывает лишние права."
         ]
       },
       "quiz": [
         {
           "id": "q_lesson_computer_07_04_01",
           "prompt": "Guruhdosh hujjatni ko‘rib, lekin o‘zgartirmasligi kerak. Qaysi ruxsat mos?",
+          "promptRu": "Одногруппнику нужно прочитать документ, но он не должен его изменять. Какие права подходят?",
           "options": [
             "Editor",
             "Viewer",
             "Owner",
             "Anyone with link: Editor"
+          ],
+          "optionsRu": [
+            "Editor (Редактор)",
+            "Viewer (Читатель)",
+            "Owner (Владелец)",
+            "Anyone with link: Editor (Редактор для всех по ссылке)"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -736,16 +1184,29 @@
             "To‘g‘ri: Viewer hujjatni ko‘rish uchun yetarli.",
             "Owner fayl boshqaruvining keng huquqiga ega.",
             "Bu keraksiz darajada keng tahrir ruxsati."
+          ],
+          "explanationsRu": [
+            "Editor позволяет изменять содержимое документа.",
+            "Верно: прав Viewer достаточно для просмотра.",
+            "Owner получает широкие права управления файлом.",
+            "Это чрезмерно широкий доступ на редактирование."
           ]
         },
         {
           "id": "q_lesson_computer_07_04_02",
           "prompt": "Maktab hujjatida o‘quvchilar telefon raqami bor. Havola sozlamasida “Anyone with link” turibdi. Nima qilish kerak?",
+          "promptRu": "В школьном документе есть номера телефонов учеников, а в настройках стоит «Anyone with link». Что нужно сделать?",
           "options": [
             "Havolani ochiq guruhga joylash",
             "Hamma uchun Editor qoldirish",
             "Fayl nomini qisqartirish",
             "Ruxsatni Restricted qilib, kerakli akkauntlargagina berish"
+          ],
+          "optionsRu": [
+            "Разместить ссылку в открытой группе",
+            "Оставить права Editor для всех",
+            "Сократить имя файла",
+            "Перевести доступ в режим Restricted и открыть его только нужным аккаунтам"
           ],
           "correctIndex": 3,
           "explanations": [
@@ -753,16 +1214,29 @@
             "Hamma uchun tahrir maxfiylik va yaxlitlik xavfini oshiradi.",
             "Nomni qisqartirish kirish huquqini o‘zgartirmaydi.",
             "To‘g‘ri: maxfiy ma’lumotga faqat zarur odamlar kirishi kerak."
+          ],
+          "explanationsRu": [
+            "Открытая группа лишь расширит круг посторонних лиц.",
+            "Редактирование для всех усиливает риски для приватности и целостности данных.",
+            "Сокращение названия никак не меняет права доступа.",
+            "Верно: доступ к личным данным должен быть только у необходимых пользователей."
           ]
         },
         {
           "id": "q_lesson_computer_07_04_03",
           "prompt": "Guruhdoshga fikr bildirish kerak, lekin yakuniy matnni o‘zgartirmasligi lozim. Qaysi huquq mos?",
+          "promptRu": "Одногруппнику нужно оставить замечания, не меняя сам итоговый текст. Какая роль подходит?",
           "options": [
             "Commenter",
             "Editor",
             "Viewer",
             "Remove access"
+          ],
+          "optionsRu": [
+            "Commenter (Комментатор)",
+            "Editor (Редактор)",
+            "Viewer (Читатель)",
+            "Remove access (Удалить доступ)"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -770,16 +1244,29 @@
             "Editor matnni to‘g‘ridan-to‘g‘ri o‘zgartira oladi.",
             "Viewer faqat ko‘rishi mumkin, izoh bera olmasligi mumkin.",
             "Remove access hech qanday kirish qoldirmaydi."
+          ],
+          "explanationsRu": [
+            "Верно: роль Commenter предназначена именно для комментирования.",
+            "Editor может напрямую редактировать текст.",
+            "Viewer может только смотреть, без возможности комментировать.",
+            "Remove access полностью закрывает доступ к файлу."
           ]
         },
         {
           "id": "q_lesson_computer_07_04_04",
           "prompt": "Internet uzilganda bulut hujjati ochilmadi. Qaysi tushuncha buni izohlaydi?",
+          "promptRu": "При отключении интернета облачный документ не открылся. Какое объяснение верное?",
           "options": [
             "Fayl albatta o‘chib ketgan",
             "Wi-Fi nomi hujjat ruxsati hisoblanadi",
             "Onlayn nusxaga kirish internetga bog‘liq bo‘lishi mumkin; offline rejim oldindan sozlanadi",
             "Bulut xizmatlari hech qachon offline ishlamaydi"
+          ],
+          "optionsRu": [
+            "Файл точно удалился навсегда",
+            "Название сети Wi-Fi является правом доступа к документу",
+            "Доступ к онлайн-копии может зависеть от интернета; офлайн-режим настраивается заранее",
+            "Облачные сервисы никогда не поддерживают офлайн-режим"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -787,16 +1274,29 @@
             "Wi-Fi nomi hujjatga kirish huquqini bermaydi.",
             "To‘g‘ri: xizmat va qurilma sozlamasiga qarab offline kirish yoqilgan bo‘lishi kerak.",
             "Ba’zi xizmatlarda offline rejim bor, lekin u sozlashni talab qilishi mumkin."
+          ],
+          "explanationsRu": [
+            "Невозможность открыть файл без сети не означает, что он удалён.",
+            "Имя Wi-Fi не даёт прав доступа к документу.",
+            "Верно: в зависимости от сервиса и устройства офлайн-доступ нужно включить заранее.",
+            "У некоторых сервисов есть офлайн-режим, но он требует предварительной настройки."
           ]
         },
         {
           "id": "q_lesson_computer_07_04_05",
           "prompt": "Tadbir tugadi va tashqi ko‘ngilliga endi reja kerak emas. Qanday amal qilasiz?",
+          "promptRu": "Мероприятие завершилось, и внешнему волонтёру больше не нужен доступ к плану. Как вы поступите?",
           "options": [
             "Hamma ruxsatini doimiy Editor qilish",
             "Uning ulashish ruxsatini ko‘rib, kerak bo‘lmasa olib tashlash",
             "Faylni barcha uchun ochiq qoldirish",
             "Faqat fayl nomini yashirish"
+          ],
+          "optionsRu": [
+            "Сделаю всех постоянными Editor",
+            "Проверю его права доступа и удалю, если доступ больше не нужен",
+            "Оставлю файл открытым для всех",
+            "Просто скрою название файла"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -804,6 +1304,12 @@
             "To‘g‘ri: kirishni muntazam ko‘rib chiqib, zarur bo‘lmagan ruxsatni bekor qiling.",
             "Ochiq havola kirishni to‘xtatmaydi.",
             "Nomni yashirish ruxsat nazorati emas."
+          ],
+          "explanationsRu": [
+            "Лишние права Editor повышают риски.",
+            "Верно: регулярно проверяйте доступы и отзывайте ненужные.",
+            "Открытая ссылка не ограничивает доступ.",
+            "Скрытие имени не управляет правами доступа."
           ]
         }
       ],
@@ -811,11 +1317,20 @@
         "Bulut faylni onlayn saqlaydi va hamkorlikni osonlashtiradi; offline kirish sozlamaga bog‘liq.",
         "Eng kam kerakli ruxsatni bering va ulashish kimlarga ochiqligini qayta tekshiring."
       ],
+      "summaryRu": [
+        "Облако хранит файлы онлайн и упрощает совместную работу; офлайн-доступ зависит от настроек.",
+        "Выдавайте минимально нужные права и перепроверяйте, кому открыт доступ."
+      ],
       "commonMistakes": [
         "Barcha odamga Editor berish.",
         "Anyone with link sozlamasi faqat yuborilgan odamga ochiladi deb o‘ylash."
       ],
+      "commonMistakesRu": [
+        "Выдавать права Editor всем подряд.",
+        "Думать, что ссылка «Anyone with link» откроется только тому, кому вы её переслали."
+      ],
       "reminder": "Keyingi modulda hujjat, jadval va taqdimotlarni yaratish uchun ofis vositalarini o‘rganasiz.",
+      "reminderRu": "В следующем модуле вы изучите офисные программы для создания документов, таблиц и презентаций.",
       "sources": [
         "https://support.google.com/drive/answer/7166529?hl=en"
       ],

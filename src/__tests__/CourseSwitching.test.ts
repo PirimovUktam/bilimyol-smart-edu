@@ -23,7 +23,7 @@ describe('CourseSwitching', () => {
       'course_turkish_01',
     ]);
     expect(new Set(courses.map((course) => course.subject))).toEqual(
-      new Set(['mathematics', 'english', 'it', 'logic', 'other'])
+      new Set(['mathematics', 'english', 'it', 'logic', 'physics', 'other'])
     );
   });
 
@@ -41,7 +41,7 @@ describe('CourseSwitching', () => {
     const mathSkills = await courseRepo.getSkillsByCourseId('course_math_01');
     const engSkills = await courseRepo.getSkillsByCourseId('course_eng_01');
 
-    expect(mathSkills.length).toBe(4);
+    expect(mathSkills.length).toBe(16);
     expect(mathSkills.map((s) => s.code)).toContain('MATH-FUNC');
 
     expect(engSkills.length).toBe(4);

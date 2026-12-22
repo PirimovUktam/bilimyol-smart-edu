@@ -1,0 +1,922 @@
+{
+  "id": "lesson_tr_a1_22",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "A1",
+  "estimatedMinutes": 20,
+  "episodeTitle": "22-qism · Mehmonxona qabulxonasi, anketa va kundalik muammolar",
+  "title": "A1 integrativ amaliyot: mehmonxona qabulxonasi, anketa va kundalik kichik muammolar",
+  "titleRu": "Интегративная практика A1: ресепшен отеля, анкета и бытовые проблемы",
+  "summary": "CEFR A1 bo‘yicha barcha ko‘nikmalarni birlashtiruvchi amaliy dars: mehmonxonaga joylashish, ro‘yxat anketasini to‘ldirish (kimlik, doğum tarihi, medeni durum, meslek) hamda kundalik kichik muammolarni xushmuomala bayon qilish.",
+  "summaryRu": "Итоговая интегративная практика уровня CEFR A1: заселение в отель, заполнение регистрационной анкеты (kimlik, doğum tarihi, medeni durum, meslek) и вежливое сообщение о бытовых проблемах.",
+  "canDoUz": "Mehmonxona qabulxonasida bronimni tasdiqlay olaman, shaxsiy ro‘yxat anketasini tushunib to‘ldira olaman va xonadagi kichik muammolar (buzuq konditsioner, shovqin, sochiq yetishmasligi) bo‘yicha xushmuomala yordam so‘ray olaman.",
+  "canDoRu": "Могу подтвердить бронь на ресепшене, понять и заполнить регистрационную анкету отеля, а также вежливо попросить о помощи при небольших бытовых проблемах в номере.",
+  "sceneVisualId": "scene_cappadocia_travel",
+  "sceneVisualAltUz": "Kapadokiyadagi shinam mehmonxona qabulxonasi va sayohatchilarning ro‘yxatdan o‘tish jarayoni.",
+  "sceneVisualAltRu": "Уютный ресепшен отеля в Каппадокии и регистрация путешественников.",
+  "hookUz": "Kapadokiyaga yetib keldingiz! Endi A1 darajasida o‘rgangan barcha ko‘nikmalaringizni ishga solish vaqti keldi: qabulxonada bronni aytish, anketadagi «medeni durum» va «meslek» kataklarini to‘g‘ri to‘ldirish, parol so‘rash va xonadagi kichik muammoni xotirjam hal qilishni mashq qilamiz!",
+  "hookRu": "Вы прибыли в Каппадокию! Пришло время объединить все навыки уровня A1: подтвердить бронь на ресепшене, верно заполнить графы «medeni durum» и «meslek» в анкете, узнать пароль и спокойно решить бытовую проблему в номере!",
+  "dialogueAudioId": "audio_tr_a1_22",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "İyi akşamlar, Kapadokya Otel resepsiyonuna hoş geldiniz! Buyurun, rezervasyonunuz var mı?",
+      "uz": "Xayrli kech, Kapadokiya mehmonxonasi qabulxonasiga xush kelibsiz! Marhamat, broningiz bormi?",
+      "ru": "Добрый вечер, добро пожаловать на ресепшен отеля «Каппадокия»! Пожалуйста, у вас есть бронь?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "İyi akşamlar! Evet, benim adıma üç gecelik bir rezervasyon var. Tek kişilik ve sessiz bir oda istiyorum.",
+      "uz": "Xayrli kech! Ha, mening nomimga uch kechalik bron bor. Bir kishilik va sokin xona xohlayman.",
+      "ru": "Добрый вечер! Да, на моё имя есть бронь на три ночи. Я хочу одноместный и тихий номер."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Tabii, buyurun kayıt formu. Lütfen adınızı, doğum tarihinizi, medeni durumunuzu ve mesleğinizi yazın; bir de kimliğinizi verin.",
+      "uz": "Albatta, marhamat ro‘yxat anketasi. Iltimos, ismingiz, tug‘ilgan sanangiz, oilaviy ahvolingiz va kasbingizni yozing; yana guvohnomangizni bering.",
+      "ru": "Конечно, вот регистрационная анкета. Пожалуйста, напишите имя, дату рождения, семейное положение и профессию, а также дайте удостоверение личности."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Buyurun kimliğim. Ben bekârım, mesleğim mimar. Affedersiniz, otelin kablosuz internet şifresi nedir?",
+      "uz": "Marhamat, guvohnomam. Men bo‘ydoqman, kasbim me’mor. Kechirasiz, mehmonxonaning simsiz internet paroli nima?",
+      "ru": "Вот моё удостоверение. Я холост, моя профессия — архитектор. Извините, какой пароль от беспроводного интернета в отеле?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Şifre oda kartınızın arkasında yazıyor. Buyurun, 204 numaralı oda sizin. Görevlimiz şimdi bavulunuzu yukarı çıkarıyor.",
+      "uz": "Parol xona kartangizning orqasida yozilgan. Marhamat, 204-xona sizniki. Xodimimiz hozir chamadoningizni yuqoriga olib chiqyapti.",
+      "ru": "Пароль написан на обратной стороне вашей ключ-карты. Пожалуйста, номер 204 ваш. Наш сотрудник сейчас поднимет ваш чемодан наверх."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Çok teşekkür ederim! Yalnız bir ricam var: arkadaşım 202 numaralı odada kalıyor, orada küçük bir sorun var. Klima bozuk, oda çok sıcak ve sokaktan çok gürültü geliyor.",
+      "uz": "Katta rahmat! Faqat bir iltimosim bor: do‘stim 202-xonada qolyapti, u yerda kichik muammo bor. Konditsioner buzuq, xona juda issiq va ko‘chadan ko‘p shovqin kelyapti.",
+      "ru": "Большое спасибо! Только есть одна просьба: мой друг живёт в номере 202, там небольшая проблема. Кондиционер сломан, в номере очень жарко и с улицы идёт сильный шум."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Kusura bakmayın lütfen! Hemen teknik ekip gönderiyoruz. Ayrıca üst katta çok temiz ve sessiz bir oda var; arkadaşınız odasını değiştirmek istiyor mu?",
+      "uz": "Kechirasiz, uzr so‘rayman! Darhol texnik jamoa yuboramiz. Bundan tashqari, yuqori qavatda juda toza va sokin xona bor; do‘stingiz xonasini almashtirishni xohlaydimi?",
+      "ru": "Извините, пожалуйста! Мы сразу отправляем техника. Кроме того, на верхнем этаже есть очень чистый и тихий номер; ваш друг хочет поменять комнату?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Evet, odayı değiştirmek istiyor! Bir de lütfen iki temiz havlu, yumuşak bir yastık ve ekstra bir battaniye verin. Yardımınız için çok teşekkür ederim!",
+      "uz": "Ha, xonani almashtirishni xohlaydi! Yana iltimos, ikkita toza sochiq, yumshoq yostiq va qo‘shimcha adyol bering. Yordamingiz uchun katta rahmat!",
+      "ru": "Да, он хочет поменять номер! И ещё, пожалуйста, дайте два чистых полотенца, мягкую подушку и дополнительное одеяло. Большое спасибо за помощь!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a1_22_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Mehmonxona qabulxonasidagi dialogga ko‘ra 202-xonada qanday muammolar bor?",
+    "textRu": "Какие проблемы есть в номере 202 согласно диалогу на ресепшене отеля?",
+    "options": [
+      "Xona kartasi yo‘qolgan va internet paroli ishlamayapti",
+      "Konditsioner buzuq, xona juda issiq va ko‘chadan ko‘p shovqin kelyapti",
+      "Chamadon topilmayapti va yostiqlar juda kir",
+      "Hammomda issiq suv yo‘q va eshik yopilmayapti"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dialogda Ahmet 202-xona haqida «Klima bozuk, oda çok sıcak ve sokaktan çok gürültü geliyor» deydi.",
+    "explanationRu": "В диалоге Ахмет говорит о номере 202: «Klima bozuk, oda çok sıcak ve sokaktan çok gürültü geliyor».",
+    "explanations": [
+      "Oda kartasi va internet paroli Ahmetning 204-xonasi uchun berilgan, ularda muammo yo‘q.",
+      "To‘g‘ri! 202-xonada konditsioner buzuq, havo issiq va ko‘chadan shovqin eshitiladi.",
+      "Chamadonni xodim yuqoriga olib chiqyapti, yostiq kirligi haqida gapirilmagan.",
+      "Dialogda issiq suv yoki eshik muammosi tilga olinmagan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Mehmonxonaga kirish · Check-in",
+      "badgeRu": "Заселение в отель · Check-in",
+      "title": "Qabulxonada bron va xona tanlash",
+      "titleRu": "Бронь и выбор номера на ресепшене",
+      "turkishText": "Benim adıma üç gecelik bir rezervasyon var.  |  Tek kişilik / Çift kişilik oda",
+      "pronunciation": "[re-zer-vas-YON · tek ki-şi-LİK · çift ki-şi-LİK · o-DA kar-TI]",
+      "uzExplanation": "Qabulxonada birinchi jumla doim «Benim adıma ... gecelik bir rezervasyon var» (Mening nomimga ... kechalik bron bor). Bir kishilik xona — «tek kişilik», ikki kishilik xona — «çift kişilik», elektron kalit esa «oda kartı» deyiladi.",
+      "ruExplanation": "Базовая фраза при заселении: «Benim adıma ... gecelik bir rezervasyon var». Одноместный номер — «tek kişilik», двухместный — «çift kişilik», электронный ключ — «oda kartı»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Anketa kataklari · Kayıt Formu",
+      "badgeRu": "Графы анкеты · Kayıt Formu",
+      "title": "Ro‘yxat anketasidagi asosiy maydonlar",
+      "titleRu": "Главные поля регистрационной анкеты",
+      "turkishText": "Kimlik  ·  Doğum tarihi  ·  Medeni durum (Evli / Bekâr)  ·  Meslek",
+      "pronunciation": "[kim-LİK · do-UM ta-ri-Hİ · me-de-Nİ du-RUM · be-KÂR · mes-LEK]",
+      "uzExplanation": "Mehmonxona yoki kurs anketasida 4 muhim katak bor: «Kimlik» (guvohnoma/pasport), «Doğum tarihi» (tug‘ilgan sana), «Medeni durum» (oilaviy ahvol: «evli» = oilali, «bekâr» = turmush qurmagan) va «Meslek» (kasb).",
+      "ruExplanation": "В гостиничных и учебных анкетах встречаются 4 ключевых поля: «Kimlik» (удостоверение), «Doğum tarihi» (дата рождения), «Medeni durum» («evli» — женат/замужем, «bekâr» — холост/не замужем) и «Meslek» (профессия)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "A1 Sintez · Muammo aytish qoliplari",
+      "badgeRu": "Синтез A1 · Сообщаем о проблеме",
+      "title": "var/yok, bozuk, -iyor va buyruq mayli birgalikda",
+      "titleRu": "var/yok, bozuk, -iyor и повелительное наклонение вместе",
+      "turkishText": "Odamda bir sorun var: klima bozuk ve sıcak su yok. Lütfen odamı değiştirin.",
+      "pronunciation": "[o-dam-DA bir so-RUN var · KLİ-ma bo-ZUK · LÜT-fen o-da-MI de-yiş-Tİ-rin]",
+      "uzExplanation": "Kichik muammoni xushmuomala aytish uchun A1 ning to‘rt tayanch qolipi yetarli: 1) «Odamda bir sorun var» (var/yok); 2) «Klima bozuk / Havlu kirli» (sifat kesim); 3) «Oda kartı çalışmıyor / Çok gürültü geliyor» (-iyor inkor/tasdiq); 4) «Lütfen ... verin / değiştirin» (buyruq mayli).",
+      "ruExplanation": "Для вежливого решения проблемы достаточно четырёх опорных моделей A1: «Odamda bir sorun var» (var/yok), «Klima bozuk» (именное сказуемое), «Kart çalışmıyor» (-iyor) и «Lütfen ... verin / değiştirin» (императив)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Xona buyumlari va sifatlar",
+      "badgeRu": "Вещи в номере и прилагательные",
+      "title": "Xona qulayliklari va holat sifatlari",
+      "titleRu": "Удобства в номере и прилагательные состояния",
+      "turkishText": "havlu · yastık · battaniye · klima · bavul · şifre  |  temiz ↔ kirli · bozuk · sıcak · gürültü",
+      "pronunciation": "[hav-LU · yas-TIK · bat-ta-ni-YE · ba-VUL · ŞİF-re · gü-rül-TÜ]",
+      "uzExplanation": "Xonaga qo‘shimcha narsa so‘raganda: «Lütfen temiz bir havlu, yumuşak bir yastık ve ekstra bir battaniye verin». Qarshi ma’noli juftlar: temiz (toza) ↔ kirli (kir), sessiz (sokin) ↔ gürültülü (shovqinli).",
+      "ruExplanation": "Полезная просьба в отеле: «Lütfen temiz bir havlu, yumuşak bir yastık ve ekstra bir battaniye verin». Антонимы: temiz (чистый) ↔ kirli (грязный), sessiz (тихий) ↔ gürültü (шум)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "Egalikda «k → ğ» yumshashi va «bekâr» eslatmasi!",
+      "titleRu": "Озвончение «k → ğ» в притяжательности и слово «bekâr»!",
+      "turkishText": "benim kimliğim · benim mesleğim · benim yastığım  |  Ben bekârım.",
+      "pronunciation": "[kim-li-YİM · mes-le-YİM · yas-tı-IM · ben be-KÂ-rım]",
+      "uzExplanation": "«kimlik», «meslek», «yastık» kabi «k» bilan tugagan so‘zlarga egalik qo‘shimchasi qo‘shilganda «k → ğ» ga yumshaydi (kimliğim, mesleğim, yastığım). Shuningdek, anketadagi «bekâr» so‘zini o‘zbekcha «bekor / ishsiz» bilan adashtirmang: u «turmush qurmagan» degani!",
+      "ruExplanation": "В словах на «k» (kimlik, meslek, yastık) перед гласным притяжательного аффикса происходит озвончение k → ğ: kimliğim, mesleğim. И помните: «bekâr» в анкете — это «холост / не замужем», а не «безработный».",
+      "wrongUzbekTransfer": "Benim kimlikim burada, benim meslekim mühendis. (❌)",
+      "naturalTurkish": "Benim kimliğim burada, benim mesleğim mühendis."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Anketa tuzog‘i!",
+      "badgeRu": "Ложный друг · Анкета!",
+      "title": "meslek ≠ maslak (e’tiqod / g‘oya)!",
+      "titleRu": "meslek — профессия, а НЕ убеждение (узб. maslak)!",
+      "turkishText": "meslek  |  kimlik  |  sorun",
+      "pronunciation": "[mes-LEK = kasb · kim-LİK = guvohnoma · so-RUN = muammo]",
+      "uzExplanation": "O‘zbek tilida «maslak» — insonning g‘oyaviy e’tiqodi va hayotiy aqidasi. Turk tilida esa «meslek» har doim «kasb / mutaxassislik» (doktor, öğretmen, mühendis) demakdir! Anketada «Meslek» katagini ko‘rsangiz, kasbingizni yozing.",
+      "ruExplanation": "В узбекском «maslak» означает убеждение или идеал, тогда как турецкое «meslek» всегда означает «профессия, специальность». В графе «Meslek» указывайте именно свою профессию.",
+      "wrongUzbekTransfer": "Mesleğim barış ve dostluk, işim ise doktor. (❌)",
+      "naturalTurkish": "Benim mesleğim doktor, bir hastanede çalışıyorum."
+    }
+  ],
+  "grammarLab": {
+    "title": "A1 integrativ zanjir: oda → odalar → odalarımız → odalarımızda",
+    "titleRu": "Интегративная цепочка A1: oda → odalar → odalarımız → odalarımızda",
+    "root": "oda",
+    "rootMeaningUz": "xona (mehmonxona xonasi)",
+    "rootMeaningRu": "комната, номер в отеле",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-lar",
+        "surfaceForm": "odalar",
+        "triggerVowel": "a (kalın)",
+        "ruleNoteUz": "«oda» qalin «a» unlisi bilan tugagani uchun ko‘plik qo‘shimchasi «-lar» shaklida ulanadi.",
+        "ruleNoteRu": "После твёрдой «a» в слове «oda» множественное число образуется с помощью «-lar».",
+        "meaningUz": "xonalar",
+        "meaningRu": "номера, комнаты"
+      },
+      {
+        "suffix": "-ımız",
+        "surfaceForm": "odalarımız",
+        "triggerVowel": "a (kalın, düz)",
+        "ruleNoteUz": "1-shaxs ko‘plik («bizim») egalik qo‘shimchasi qalin-lablanmagan «a» dan keyin «-ımız» bo‘ladi.",
+        "ruleNoteRu": "Притяжательный аффикс 1-го лица мн. ч. («наши») после твёрдой негубной «a» — «-ımız».",
+        "meaningUz": "bizning xonalarimiz",
+        "meaningRu": "наши номера"
+      },
+      {
+        "suffix": "-da",
+        "surfaceForm": "odalarımızda",
+        "triggerVowel": "ı (kalın)",
+        "ruleNoteUz": "O‘rin-payt kelishigi egalikdan keyin qalin «ı» unlisiga mos ravishda «-da» bo‘lib qo‘shiladi.",
+        "ruleNoteRu": "Местный падеж ставится после притяжательного аффикса и после твёрдой «ı» принимает форму «-da».",
+        "meaningUz": "bizning xonalarimizda",
+        "meaningRu": "в наших номерах"
+      }
+    ],
+    "challengePromptUz": "«Kechirasiz, mening xonamda konditsioner ishlamayapti» gapidagi bo‘sh joyga qaysi shakl to‘g‘ri keladi?",
+    "challengePromptRu": "Какая форма подходит в пропуск во фразе «Извините, в моём номере не работает кондиционер»?",
+    "challengeStem": "Affedersiniz, ___ (oda + benim + -da) klima çalışmıyor.",
+    "challengeOptions": ["odamda", "odamde", "odamızda", "odamdan"],
+    "correctOptionIndex": 0,
+    "explanationUz": "«oda» (unli bilan tugaydi) + «-m» (mening) + «-da» (qayerda? qalin unli) → «odamda».",
+    "explanationRu": "«oda» (на гласную) + «-m» (мой) + «-da» (местный падеж после твёрдой «a») → «odamda»."
+  },
+  "speaking": {
+    "scenario": "Mehmonxona qabulxonasida bronni aytish va xonadagi kichik muammoni xushmuomala tushuntirish",
+    "scenarioRu": "Подтверждение брони и вежливое сообщение о бытовой проблеме на ресепшене отеля",
+    "targetPhrase": "Merhaba, benim adıma üç gecelik bir rezervasyon var ama odamda klima bozuk, lütfen yardım edin.",
+    "pronunciationGuide": "[MER-ha-ba · be-NİM a-dı-MA üç ge-ce-LİK bir re-zer-vas-YON var · A-ma o-dam-DA KLİ-ma bo-ZUK · LÜT-fen yar-DIM E-din]",
+    "meaningUz": "Salom, mening nomimga uch kechalik bron bor; ammo xonamda konditsioner buzuq, iltimos yordam bering.",
+    "meaningRu": "Здравствуйте, на моё имя есть бронь на три ночи; но в моём номере сломан кондиционер, пожалуйста, помогите.",
+    "roleplayPromptTr": "Hoş geldiniz! Rezervasyonunuz var mı? Giriş kaydı için lütfen kimliğinizi verin ve odanızda bir sorun var mı, söyleyin.",
+    "roleplayPromptUz": "Xush kelibsiz! Broningiz bormi? Kirish ro‘yxati uchun iltimos guvohnomangizni bering va xonangizda biror muammo bormi, ayting.",
+    "roleplayPromptRu": "Добро пожаловать! У вас есть бронь? Дайте, пожалуйста, удостоверение для регистрации и скажите, есть ли проблема в вашем номере.",
+    "modelReplies": [
+      "Hoş bulduk! Evet, iki gecelik tek kişilik bir oda rezervasyonum var. Buyurun kimliğim; ben bekârım ve mesleğim öğretmen.",
+      "Merhaba! Odamda küçük bir sorun var: oda kartım çalışmıyor ve banyoda temiz havlu yok. Lütfen yeni bir kart ve havlu verin."
+    ],
+    "tipsUz": [
+      "Muammo aytishda keskin ohangdan qoching: gapni «Affedersiniz, küçük bir sorun var...» deb boshlab, oxirida «Lütfen ... verin / değiştirin. Teşekkür ederim» deng.",
+      "«kimliğim» va «mesleğim» so‘zlarida «ğ» harfi yumshoq o‘qiladi: [kim-li-YİM], [mes-le-YİM]."
+    ],
+    "tipsRu": [
+      "Сообщая о проблеме, начинайте мягко: «Affedersiniz, küçük bir sorun var...» и заканчивайте вежливо: «Lütfen ... verin. Teşekkür ederim».",
+      "В словах «kimliğim» и «mesleğim» буква «ğ» смягчается между гласными: [ким-ли-ЙИМ], [мес-ле-ЙИМ]."
+    ]
+  },
+  "reading": {
+    "title": "Kapadokiyada ilk kun: mehmonxona kirishi va anketa",
+    "titleRu": "Первый день в Каппадокии: заселение в отель и анкета",
+    "passageTr": "Merhaba! Benim adım Leyla, yirmi sekiz yaşındayım. Ben evliyim, bekâr değilim ve mesleğim doktor. Eşim Kerem ile birlikte dört gece için Kapadokya'da güzel bir otelde kalıyoruz. Önce resepsiyona gidiyoruz ve giriş kaydı için kimliğimizi veriyoruz. Resepsiyon görevlisi bize bir kayıt formu uzatıyor. Formda adımız, doğum tarihimiz, medeni durumumuz ve mesleğimiz var. Biz çift kişilik ve balkonlu bir oda istiyoruz. Görevli bize iki oda kartı ve kablosuz internet şifresi veriyor, bavullarımızı da odaya çıkarıyor. İlk odada küçük bir sorun var: klima bozuk, oda çok sıcak ve bir havlu kirli. Biz hemen resepsiyondan yardım istiyoruz ve odamızı değiştiriyoruz. Yeni odamız dördüncü katta, çok temiz, sessiz ve hiç gürültü yok. Ayrıca rahat bir yastık ve kalın bir battaniye var. Akşam şehri geziyoruz; sokaklar dar ama elimizde harita var, bu yüzden hiç kaybolmuyoruz!",
+    "question": {
+      "id": "q_tr_a1_22_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Leyla haqidagi matnga ko‘ra uning oilaviy ahvoli, kasbi va mehmonxonada qolish muddati qanday?",
+      "textRu": "Согласно тексту, каковы семейное положение, профессия Лейлы и срок проживания в отеле?",
+      "options": [
+        "Turmush qurmagan, o‘qituvchi va ikki kecha qoladi",
+        "Oilali, shifokor va turmush o‘rtog‘i bilan to‘rt kecha qoladi",
+        "Oilali, me’mor va uch kecha qoladi",
+        "Turmush qurmagan, muhandis va bir hafta qoladi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda Leyla «Ben evliyim, bekâr değilim ve mesleğim doktor. Eşim Kerem ile birlikte dört gece için Kapadokya'da güzel bir otelde kalıyoruz» deb yozgan.",
+      "explanationRu": "В тексте указано: «Ben evliyim, bekâr değilim ve mesleğim doktor. Eşim Kerem ile birlikte dört gece için Kapadokya'da güzel bir otelde kalıyoruz».",
+      "explanations": [
+        "Leyla «bekâr değilim» (turmush qurmagan emasman) deb yozgan va kasbi o‘qituvchi emas.",
+        "To‘g‘ri! Leyla oilali («evliyim»), shifokor («doktor») va Kerem bilan to‘rt kecha qoladi.",
+        "Uning kasbi me’mor emas va muddat uch kecha emas, to‘rt kecha.",
+        "Bu ma’lumotlarning hech biri matnga mos kelmaydi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a1_22_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Leyla va Kerem birinchi xonani nima sababdan almashtirishadi?",
+        "textRu": "По какой причине Лейла и Керем меняют свой первый номер?",
+        "options": [
+          "Xona juda sovuq va ikki kishilik karavot yo‘q",
+          "Internet paroli noto‘g‘ri va chamadonlari yo‘qolgan",
+          "Konditsioner buzuq, xona juda issiq va bitta sochiq kir",
+          "Xona balkonsiz va to‘rtinchi qavatda lift ishlamayapti"
+        ],
+        "correctIndex": 2,
+        "explanation": "Matnda «İlk odada küçük bir sorun var: klima bozuk, oda çok sıcak ve bir havlu kirli» deyilgan.",
+        "explanationRu": "В тексте сказано: «İlk odada küçük bir sorun var: klima bozuk, oda çok sıcak ve bir havlu kirli».",
+        "explanations": [
+          "Aksincha, birinchi xona sovuq emas, juda issiq («çok sıcak»).",
+          "Xodim ularga internet parolini beradi va chamadonlarini olib chiqadi.",
+          "To‘g‘ri! Aynan shu uch muammo tufayli ular qabulxonadan yordam so‘rab xonani almashtirishadi.",
+          "To‘rtinchi qavat — ularning yangi, sokin va toza xonasi joylashgan qavat."
+        ]
+      },
+      {
+        "id": "q_tr_a1_22_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Yangi xona va kechki sayr haqida matnda qaysi ma’lumot to‘g‘ri keltirilgan?",
+        "textRu": "Какая информация о новом номере и вечерней прогулке соответствует тексту?",
+        "options": [
+          "Yangi xona to‘rtinchi qavatda, juda toza va sokin; qo‘llarida xarita borligi uchun shaharda adashishmaydi",
+          "Yangi xonada ko‘p shovqin bor, yostiq va adyol yetishmaydi",
+          "Kechqurun tor ko‘chalarda xaritani yo‘qotib adashib qolishadi",
+          "Yangi xona birinchi qavatda va ular kechqurun mehmonxonadan chiqishmaydi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnda «Yeni odamız dördüncü katta, çok temiz, sessiz ve hiç gürültü yok» hamda «elimizde harita var, bu yüzden hiç kaybolmuyoruz» deyilgan.",
+        "explanationRu": "В тексте написано: «Yeni odamız dördüncü katta, çok temiz, sessiz ve hiç gürültü yok» и «elimizde harita var, bu yüzden hiç kaybolmuyoruz».",
+        "explanations": [
+          "To‘g‘ri! Barcha tafsilotlar matnning oxirgi qismiga to‘liq mos keladi.",
+          "Matnda «hiç gürültü yok» va «rahat bir yastık ve kalın bir battaniye var» deyilgan.",
+          "Ular adashishmaydi («hiç kaybolmuyoruz»), chunki qo‘llarida xarita bor.",
+          "Yangi xona to‘rtinchi qavatda va ular kechqurun shaharni aylanishadi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a1_22_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "easy",
+      "text": "So‘zlarni to‘g‘ri turkcha tartibda joylashtirib, «Men xonamni almashtirishni xohlayman» gapini yig‘ing:",
+      "textRu": "Расставьте слова в правильном турецком порядке, чтобы получить фразу «Я хочу поменять свой номер»:",
+      "orderedTokens": ["Ben", "odamı", "değiştirmek", "istiyorum"],
+      "acceptedAnswers": ["Ben odamı değiştirmek istiyorum", "Ben odamı değiştirmek istiyorum."],
+      "explanation": "Turk tilida ega («Ben») boshida, tushum kelishigidagi to‘ldiruvchi («odamı») o‘rtada, «-mek istiyorum» kesim qolipi oxirida keladi.",
+      "explanationRu": "В турецком предложении подлежащее «Ben» стоит в начале, прямое дополнение «odamı» — в середине, а сказуемое «değiştirmek istiyorum» — в конце.",
+      "wrongFeedback": "Tartib: Ega (Ben) + to‘ldiruvchi (odamı) + harakat nomi (değiştirmek) + fe’l (istiyorum).",
+      "wrongFeedbackRu": "Порядок слов: Ben + odamı + değiştirmek + istiyorum."
+    },
+    "freePrompt": {
+      "id": "q_tr_a1_22_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 30,
+      "text": "Mehmonxona qabulxonasiga yoziladigan kamida 30 so‘zlik qisqa xabar (anketa ma’lumotlaringiz + xonadagi kichik muammo va iltimos) tuzing: tug‘ilgan sanangiz, oilaviy ahvolingiz (evli/bekâr), kasbingiz, bron turi (tek/çift kişilik) hamda kamida bitta muammo va xushmuomala iltimosni yozing.",
+      "textRu": "Напишите короткое сообщение на ресепшен отеля не короче 30 слов на турецком: укажите свои анкетные данные (дата рождения, evli/bekâr, профессия), тип номера (tek/çift kişilik), одну бытовую проблему и вежливую просьбу.",
+      "contextSnippet": "Yordamchi qoliplar: Doğum tarihim ..., medeni durumum ..., mesleğim ... | ... gecelik ... bir oda rezervasyonum var. | Odamda küçük bir sorun var: ... Lütfen ...",
+      "sampleResponse": "Merhaba! Benim adım Timur. Doğum tarihim 12 Mayıs 1998, medeni durumum bekâr ve mesleğim mühendis. İki gece için tek kişilik bir oda rezervasyonum var. Odam ikinci katta ama küçük bir sorun var: klima bozuk, oda çok sıcak ve dışarıdan gürültü geliyor. Lütfen odamı değiştirin ve temiz bir havlu verin. Teşekkür ederim!",
+      "rubricCriteria": [
+        {
+          "id": "a1_22_w_c1",
+          "labelUz": "Kamida 30 ta turkcha so‘z va anketa ma’lumotlari (doğum tarihi, medeni durum, meslek) to‘g‘ri egalik qo‘shimchalari bilan yozilgan",
+          "labelRu": "Минимум 30 турецких слов и анкетные данные (doğum tarihi, medeni durum, meslek) с верными притяжательными аффиксами"
+        },
+        {
+          "id": "a1_22_w_c2",
+          "labelUz": "Bron va xona turi (rezervasyon, tek/çift kişilik) hamda xonadagi muammo (bozuk, sıcak, gürültü, kirli va b.) aniq ifodalangan",
+          "labelRu": "Ясно указаны бронь, тип номера и конкретная бытовая проблема"
+        },
+        {
+          "id": "a1_22_w_c3",
+          "labelUz": "Xushmuomala iltimos (lütfen ... verin / değiştirin) va A1 daraja grammatikasi (var/yok, -iyor, buyruq mayli) xatosiz qo‘llangan",
+          "labelRu": "Вежливая просьба и грамматика A1 (var/yok, -iyor, императив) использованы без ошибок"
+        }
+      ],
+      "explanation": "Namunaviy xabarda barcha A1 ko‘nikmalari jamlangan: anketa maydonlari, egalik qo‘shimchalari (mesleğim, odam), var/yok, -iyor (geliyor) va xushmuomala buyruq mayli (değiştirin, verin).",
+      "explanationRu": "В образце объединены все ключевые навыки A1: данные анкеты, притяжательные аффиксы, var/yok, -iyor и вежливый императив."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a1_22_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Mening kasbim muhandis va men sokin xona xohlayman» gapida egalik yumshashi (k→ğ) va fe’l tuslanishida xatoga yo‘l qo‘ydi. To‘g‘ri gapni tanlang:",
+      "textRu": "Ученик допустил ошибки в озвончении (k→ğ) и спряжении глагола в предложении «Моя профессия — инженер, и я хочу тихий номер». Выберите правильный вариант:",
+      "sentenceWithError": "Benim meslek mühendis ve ben sessiz bir oda istemek.",
+      "options": [
+        "Benim mesleğim mühendis ve ben sessiz bir oda istiyorum.",
+        "Benim meslek mühendisim ve ben sessiz bir oda istemiyorum.",
+        "Benim mesleğim mühendis ve ben sessiz bir oda istemek.",
+        "Benim meslekim mühendis ve ben sessiz bir oda istiyor."
+      ],
+      "correctIndex": 0,
+      "explanation": "«benim» bilan «meslek» ga «-im» qo‘shilganda «k → ğ» bo‘ladi («benim mesleğim»); «ben» shaxsi uchun esa «istemek» fe’li «istiyorum» shaklida tuslanadi.",
+      "explanationRu": "С «benim» слово «meslek» получает «-im» с озвончением k → ğ («benim mesleğim»), а глагол «istemek» для «ben» спрягается как «istiyorum».",
+      "explanations": [
+        "To‘g‘ri! «Benim mesleğim» (k→ğ) va «ben ... istiyorum» to‘liq grammatik to‘g‘ri.",
+        "«Benim meslek» da egalik tushib qolgan, «istemiyorum» esa inkor ma’no berib yuborgan.",
+        "Gap oxirida «istemek» tuslanmay qolib ketgan; «istiyorum» bo‘lishi kerak.",
+        "«meslekim» da k→ğ yumshashi bajarilmagan, «istiyor» esa 3-shaxs shakli."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a1_22_001",
+      "lemma": "otel",
+      "pos": "isim",
+      "uz": "mehmonxona",
+      "ru": "отель, гостиница",
+      "exampleTr": "Antalya'da denize yakın ve kahvaltı dâhil güzel bir otelde kalıyoruz.",
+      "exampleUz": "Antaliyada dengizga yaqin va nonushta kiradigan chiroyli mehmonxonada qolyapmiz.",
+      "exampleRu": "В Анталье мы остановились в хорошем отеле рядом с морем с включённым завтраком.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_002",
+      "lemma": "resepsiyon",
+      "pos": "isim",
+      "uz": "qabulxona (resepshn)",
+      "ru": "ресепшен, стойка регистрации",
+      "exampleTr": "Bir sorununuz var mı? Odadaki telefondan hemen resepsiyonu arayın.",
+      "exampleUz": "Biror muammongiz bormi? Xonadagi telefondan darhol qabulxonaga qo‘ng‘iroq qiling.",
+      "exampleRu": "У вас есть какая-нибудь проблема? Сразу позвоните на ресепшен с телефона в номере.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_003",
+      "lemma": "rezervasyon",
+      "pos": "isim",
+      "uz": "bron / oldindan band qilish",
+      "ru": "бронь, бронирование",
+      "exampleTr": "Merhaba, benim adıma üç gecelik bir otel rezervasyonum var.",
+      "exampleUz": "Salom, mening nomimga uch kechalik mehmonxona bronim bor.",
+      "exampleRu": "Здравствуйте, на моё имя есть бронь в отеле на три ночи.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_004",
+      "lemma": "tek kişilik",
+      "pos": "sıfat",
+      "uz": "bir kishilik",
+      "ru": "одноместный",
+      "exampleTr": "İki gece için sessiz bir katta tek kişilik oda ayırtmak istiyorum.",
+      "exampleUz": "Ikki kecha uchun sokin qavatda bir kishilik xona band qilmoqchiman.",
+      "exampleRu": "Я хочу забронировать одноместный номер на тихом этаже на две ночи.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_005",
+      "lemma": "çift kişilik",
+      "pos": "sıfat",
+      "uz": "ikki kishilik",
+      "ru": "двухместный",
+      "exampleTr": "Eşimle birlikte balkonlu ve deniz manzaralı çift kişilik bir oda istiyoruz.",
+      "exampleUz": "Turmush o‘rtog‘im bilan balkonli va dengiz manzarali ikki kishilik xona xohlaymiz.",
+      "exampleRu": "Мы с супругом хотим двухместный номер с балконом и видом на море.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_006",
+      "lemma": "oda kartı",
+      "pos": "tamlama",
+      "uz": "xona kartasi (elektron kalit)",
+      "ru": "ключ-карта от номера",
+      "exampleTr": "Affedersiniz, oda kartım çalışmıyor, lütfen yeni bir kart verin.",
+      "exampleUz": "Kechirasiz, xona kartam ishlamayapti, iltimos yangi karta bering.",
+      "exampleRu": "Извините, моя ключ-карта от номера не работает, пожалуйста, дайте новую карту.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_007",
+      "lemma": "bavul",
+      "pos": "isim",
+      "uz": "chamadon",
+      "ru": "чемодан",
+      "exampleTr": "Çıkış saatinden sonra bavulumuzu resepsiyondaki emanet odasına bırakıyoruz.",
+      "exampleUz": "Chiqish vaqtidan keyin chamadonimizni qabulxonadagi saqlash xonasiga qoldiramiz.",
+      "exampleRu": "После времени выезда мы оставляем чемодан в камере хранения на ресепшене.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_008",
+      "lemma": "havlu",
+      "pos": "isim",
+      "uz": "sochiq",
+      "ru": "полотенце",
+      "exampleTr": "Banyoya lütfen iki tane temiz havlu daha gönderin.",
+      "exampleUz": "Hammomga iltimos yana ikkita toza sochiq yuboring.",
+      "exampleRu": "Пришлите, пожалуйста, в ванную ещё два чистых полотенца.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_009",
+      "lemma": "battaniye",
+      "pos": "isim",
+      "uz": "adyol / ko‘rpa",
+      "ru": "одеяло",
+      "exampleTr": "Gece oda biraz serin oluyor, ekstra bir battaniye istiyorum.",
+      "exampleUz": "Tunda xona biroz salqin bo‘lyapti, qo‘shimcha adyol xohlayman.",
+      "exampleRu": "Ночью в номере немного прохладно, я хочу дополнительное одеяло.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_010",
+      "lemma": "yastık",
+      "pos": "isim",
+      "uz": "yostiq",
+      "ru": "подушка",
+      "exampleTr": "Bu yastık çok sert, daha yumuşak bir yastık istiyorum, lütfen.",
+      "exampleUz": "Bu yostiq juda qattiq, yumshoqroq yostiq xohlayman, iltimos.",
+      "exampleRu": "Эта подушка очень жёсткая, я хочу более мягкую подушку, пожалуйста.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_011",
+      "lemma": "klima",
+      "pos": "isim",
+      "uz": "konditsioner",
+      "ru": "кондиционер",
+      "exampleTr": "Odamdaki klima soğutmuyor, lütfen teknik ekip gönderin.",
+      "exampleUz": "Xonamdagi konditsioner sovutmayapti, iltimos texnik xodim yuboring.",
+      "exampleRu": "Кондиционер в моём номере не охлаждает, пожалуйста, пришлите техника.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_012",
+      "lemma": "şifre",
+      "pos": "isim",
+      "uz": "parol / maxfiy kod",
+      "ru": "пароль",
+      "exampleTr": "Affedersiniz, otelin ücretsiz kablosuz internet şifresi nedir?",
+      "exampleUz": "Kechirasiz, mehmonxonaning bepul simsiz internet paroli nima?",
+      "exampleRu": "Извините, какой пароль от бесплатного беспроводного интернета в отеле?",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_013",
+      "lemma": "kimlik",
+      "pos": "isim",
+      "uz": "shaxsiy guvohnoma",
+      "ru": "удостоверение личности",
+      "exampleTr": "Giriş kaydı için lütfen pasaportunuzu veya kimliğinizi uzatın.",
+      "exampleUz": "Kirish ro‘yxatidan o‘tish uchun iltimos pasportingiz yoki guvohnomangizni bering.",
+      "exampleRu": "Для регистрации заезда протяните, пожалуйста, паспорт или удостоверение личности.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_014",
+      "lemma": "doğum tarihi",
+      "pos": "tamlama",
+      "uz": "tug‘ilgan sana",
+      "ru": "дата рождения",
+      "exampleTr": "Kayıt formunda adınızın altına lütfen doğum tarihinizi açıkça yazın.",
+      "exampleUz": "Ro‘yxat anketasida ismingiz tagiga iltimos tug‘ilgan sanangizni aniq yozing.",
+      "exampleRu": "В регистрационной анкете под именем чётко напишите, пожалуйста, вашу дату рождения.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_015",
+      "lemma": "medeni durum",
+      "pos": "tamlama",
+      "uz": "oilaviy ahvol",
+      "ru": "семейное положение",
+      "exampleTr": "Başvuru formundaki medeni durum kutucuğuna doğru seçeneği işaretliyorum.",
+      "exampleUz": "Ariza anketasidagi oilaviy ahvol katagiga to‘g‘ri variantni belgilayapman.",
+      "exampleRu": "В графе семейного положения в анкете заявления я отмечаю правильный вариант.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_016",
+      "lemma": "evli",
+      "pos": "sıfat",
+      "uz": "oilali (turmush qurgan)",
+      "ru": "женатый, замужем",
+      "exampleTr": "Ablam beş yıldır evli ve Ankara'da ailesiyle mutlu bir hayat sürüyor.",
+      "exampleUz": "Opam besh yildan beri oilali va Anqarada oilasi bilan baxtli yashaydi.",
+      "exampleRu": "Моя старшая сестра замужем уже пять лет и счастливо живёт с семьёй в Анкаре.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_017",
+      "lemma": "bekâr",
+      "pos": "sıfat",
+      "uz": "bo‘ydoq / turmush qurmagan",
+      "ru": "холостой, не замужем",
+      "exampleTr": "Ben yirmi üç yaşındayım, öğrenciyim ve henüz bekârım.",
+      "exampleUz": "Men yigirma uch yoshdaman, talabaman va hali turmush qurmaganman.",
+      "exampleRu": "Мне двадцать три года, я студент и пока не женат.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_018",
+      "lemma": "meslek",
+      "pos": "isim",
+      "uz": "kasb",
+      "ru": "профессия",
+      "exampleTr": "Formdaki meslek bölümüne yazılım mühendisi yazıyorum.",
+      "exampleUz": "Anketadagi kasb bo‘limiga dasturiy ta’minot muhandisi deb yozaman.",
+      "exampleRu": "В графе профессия в анкете я пишу инженер-программист.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_019",
+      "lemma": "sorun",
+      "pos": "isim",
+      "uz": "muammo",
+      "ru": "проблема",
+      "exampleTr": "Odamda küçük bir sorun var, banyodaki musluktan sıcak su akmıyor.",
+      "exampleUz": "Xonamda kichik muammo bor, hammomdagi jo‘mrakdan issiq suv oqmayapti.",
+      "exampleRu": "В моём номере небольшая проблема: из крана в ванной не течёт горячая вода.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_020",
+      "lemma": "yardım",
+      "pos": "isim",
+      "uz": "yordam",
+      "ru": "помощь",
+      "exampleTr": "Affedersiniz, bavulum çok ağır, lütfen biraz yardım edin.",
+      "exampleUz": "Kechirasiz, chamadonim juda og‘ir, iltimos biroz yordam bering.",
+      "exampleRu": "Извините, мой чемодан очень тяжёлый, пожалуйста, немного помогите.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_021",
+      "lemma": "kaybolmak",
+      "pos": "fiil",
+      "uz": "yo‘qolmoq / adashib qolmoq",
+      "ru": "теряться, заблудиться",
+      "exampleTr": "Elimizde harita var, bu yüzden yeni şehirde hiç kaybolmuyoruz.",
+      "exampleUz": "Qo‘limizda xarita bor, shuning uchun yangi shaharda hech adashmaymiz.",
+      "exampleRu": "У нас в руках есть карта, поэтому мы совсем не теряемся в новом городе.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_022",
+      "lemma": "bozuk",
+      "pos": "sıfat",
+      "uz": "buzuq / ishlamaydigan",
+      "ru": "сломанный, неисправный",
+      "exampleTr": "Odamdaki televizyon kumandası bozuk, lütfen yenisini getirin.",
+      "exampleUz": "Xonamdagi televizor pulti buzuq, iltimos yangisini olib keling.",
+      "exampleRu": "Пульт от телевизора в моём номере сломан, пожалуйста, принесите новый.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_023",
+      "lemma": "temiz",
+      "pos": "sıfat",
+      "uz": "toza",
+      "ru": "чистый",
+      "exampleTr": "Bu otelin odaları çok düzenli ve bütün çarşaflar her gün çok temiz.",
+      "exampleUz": "Bu mehmonxonaning xonalari juda tartibli va barcha choyshablar har kuni juda toza.",
+      "exampleRu": "Номера в этом отеле очень аккуратные, и все простыни каждый день очень чистые.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_024",
+      "lemma": "kirli",
+      "pos": "sıfat",
+      "uz": "kir / iflos",
+      "ru": "грязный",
+      "exampleTr": "Masadaki bardak biraz kirli, lütfen temiz bir bardak verin.",
+      "exampleUz": "Stoldagi stakan biroz kir, iltimos toza stakan bering.",
+      "exampleRu": "Стакан на столе немного грязный, дайте, пожалуйста, чистый стакан.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_025",
+      "lemma": "sıcak",
+      "pos": "sıfat",
+      "uz": "issiq",
+      "ru": "горячий, тёплый",
+      "exampleTr": "Oda çok sıcak, bu yüzden pencereyi açıyorum ve klimayı çalıştırıyorum.",
+      "exampleUz": "Xona juda issiq, shu sababli derazani ochaman va konditsionerni yoqaman.",
+      "exampleRu": "В комнате очень жарко, поэтому я открываю окно и включаю кондиционер.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_026",
+      "lemma": "gürültü",
+      "pos": "isim",
+      "uz": "shovqin",
+      "ru": "шум",
+      "exampleTr": "Cadde tarafından çok gürültü geliyor, daha sessiz bir oda var mı?",
+      "exampleUz": "Ko‘cha tomondan juda ko‘p shovqin kelyapti, sokinroq xona bormi?",
+      "exampleRu": "Со стороны улицы доносится сильный шум, есть ли более тихий номер?",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_22_027",
+      "lemma": "değiştirmek",
+      "pos": "fiil",
+      "uz": "almashtirmoq",
+      "ru": "менять, поменять",
+      "exampleTr": "Üst katta boş bir oda var mı? Bugün odamızı değiştirmek istiyoruz.",
+      "exampleUz": "Yuqori qavatda bo‘sh xona bormi? Bugun xonamizni almashtirmoqchimiz.",
+      "exampleRu": "Есть ли свободный номер на верхнем этаже? Мы хотим сегодня поменять номер.",
+      "topic": "A1 integrativ amaliyot: mehmonxona, anketa va kundalik muammolar",
+      "cefrLevel": "A1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a1_22_1",
+      "front": "Rezervasyon",
+      "ipa": "[re-zer-vas-YON]",
+      "partOfSpeech": "isim",
+      "backUz": "Bron / oldindan band qilish",
+      "backRu": "Бронь, бронирование",
+      "example": "Merhaba, benim adıma iki gecelik bir rezervasyon var.",
+      "exampleUz": "Salom, mening nomimga ikki kechalik bron bor.",
+      "exampleRu": "Здравствуйте, на моё имя есть бронь на две ночи."
+    },
+    {
+      "id": "fc_tr_a1_22_2",
+      "front": "Tek kişilik",
+      "ipa": "[tek ki-şi-LİK]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Bir kishilik",
+      "backRu": "Одноместный",
+      "example": "Üçüncü katta sessiz ve tek kişilik bir oda istiyorum.",
+      "exampleUz": "Uchinchi qavatda sokin va bir kishilik xona xohlayman.",
+      "exampleRu": "Я хочу тихий одноместный номер на третьем этаже."
+    },
+    {
+      "id": "fc_tr_a1_22_3",
+      "front": "Oda kartı",
+      "ipa": "[o-DA kar-TI]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Xona kartasi (elektron kalit)",
+      "backRu": "Ключ-карта от номера",
+      "example": "Affedersiniz, oda kartım çalışmıyor, lütfen yeni bir kart verin.",
+      "exampleUz": "Kechirasiz, xona kartam ishlamayapti, iltimos yangi karta bering.",
+      "exampleRu": "Извините, моя ключ-карта не работает, пожалуйста, дайте новую."
+    },
+    {
+      "id": "fc_tr_a1_22_4",
+      "front": "Havlu",
+      "ipa": "[hav-LU]",
+      "partOfSpeech": "isim",
+      "backUz": "Sochiq",
+      "backRu": "Полотенце",
+      "example": "Banyoda temiz havlu yok, lütfen iki havlu gönderin.",
+      "exampleUz": "Hammomda toza sochiq yo‘q, iltimos ikkita sochiq yuboring.",
+      "exampleRu": "В ванной нет чистого полотенца, пожалуйста, пришлите два полотенца."
+    },
+    {
+      "id": "fc_tr_a1_22_5",
+      "front": "Medeni durum",
+      "ipa": "[me-de-Nİ du-RUM]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Oilaviy ahvol (evli / bekâr)",
+      "backRu": "Семейное положение (evli / bekâr)",
+      "example": "Lütfen kayıt formuna medeni durumunuzu ve doğum tarihinizi yazın.",
+      "exampleUz": "Iltimos, ro‘yxat anketasiga oilaviy ahvolingiz va tug‘ilgan sanangizni yozing.",
+      "exampleRu": "Пожалуйста, напишите в регистрационной анкете ваше семейное положение и дату рождения."
+    },
+    {
+      "id": "fc_tr_a1_22_6",
+      "front": "Meslek",
+      "ipa": "[mes-LEK]",
+      "partOfSpeech": "isim",
+      "backUz": "Kasb («maslak» emas!)",
+      "backRu": "Профессия (не путать с узб. maslak)",
+      "example": "Benim mesleğim mimar, eşimin mesleği ise doktor.",
+      "exampleUz": "Mening kasbim me’mor, turmush o‘rtog‘imning kasbi esa shifokor.",
+      "exampleRu": "Моя профессия — архитектор, а профессия моего супруга — врач."
+    },
+    {
+      "id": "fc_tr_a1_22_7",
+      "front": "Bozuk",
+      "ipa": "[bo-ZUK]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Buzuq / ishlamaydigan",
+      "backRu": "Сломанный, неисправный",
+      "example": "Odamda klima bozuk ve hava içeride çok sıcak.",
+      "exampleUz": "Xonamda konditsioner buzuq va ichkarida havo juda issiq.",
+      "exampleRu": "В моём номере сломан кондиционер и внутри очень жарко."
+    },
+    {
+      "id": "fc_tr_a1_22_8",
+      "front": "Değiştirmek",
+      "ipa": "[de-yiş-tir-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Almashtirmoq",
+      "backRu": "Менять, поменять",
+      "example": "Sokaktan çok gürültü geliyor, bu yüzden odamızı değiştirmek istiyoruz.",
+      "exampleUz": "Ko‘chadan juda ko‘p shovqin kelyapti, shuning uchun xonamizni almashtirmoqchimiz.",
+      "exampleRu": "С улицы доносится сильный шум, поэтому мы хотим поменять наш номер."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a1_22_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emel: İyi akşamlar, resepsiyona hoş geldiniz! Odanızda bir sorun mu var?",
+        "Ahmet: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Mehmonxona qabulxonasida xonadagi kichik muammoni xushmuomala tushuntiruvchi eng mos javobni tanlang:",
+      "textRu": "Выберите наиболее уместный и вежливый ответ с описанием проблемы в номере на ресепшене:",
+      "options": [
+        "Evet, maalesef küçük bir sorun var: odamda klima bozuk, hava çok sıcak ve temiz havlu yok. Lütfen yardım edin.",
+        "Hayır, benim mesleğim bozuk ve otelin internet şifresi çok kirli.",
+        "Evet, ben bekârım, doğum tarihim üçüncü katta ve bavulum çok sessiz.",
+        "Hayır, oda çok temiz ve sessiz, bu yüzden hemen odamı değiştirmek istiyorum."
+      ],
+      "correctIndex": 0,
+      "explanation": "Muammoni aniq aytish («klima bozuk», «temiz havlu yok») va xushmuomala yordam so‘rash («Lütfen yardım edin») eng tabiiy javobdir.",
+      "explanationRu": "Чёткое описание проблемы («klima bozuk», «temiz havlu yok») и вежливая просьба («Lütfen yardım edin») — наиболее естественный ответ.",
+      "explanations": [
+        "To‘g‘ri! Muammo aniq tasvirlangan va xushmuomala yordam so‘ralgan.",
+        "«mesleğim bozuk» va «şifre kirli» mantiqsiz birikmalar.",
+        "«doğum tarihim üçüncü katta» va «bavulum sessiz» savolga mos emas.",
+        "Agar xona toza va sokin bo‘lsa, uni almashtirishga sabab yo‘q."
+      ]
+    },
+    {
+      "id": "q_tr_a1_22_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Mehmonxona va anketa lug‘atidagi turkcha so‘zlarni o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте турецкие слова из темы «отель и анкета» с их переводом:",
+      "matchPairs": [
+        { "id": "p1", "left": "doğum tarihi", "right": "tug‘ilgan sana" },
+        { "id": "p2", "left": "medeni durum", "right": "oilaviy ahvol" },
+        { "id": "p3", "left": "battaniye", "right": "adyol / ko‘rpa" },
+        { "id": "p4", "left": "gürültü", "right": "shovqin" }
+      ],
+      "explanation": "doğum tarihi = tug‘ilgan sana, medeni durum = oilaviy ahvol, battaniye = adyol/ko‘rpa, gürültü = shovqin.",
+      "explanationRu": "doğum tarihi — дата рождения, medeni durum — семейное положение, battaniye — одеяло, gürültü — шум."
+    },
+    {
+      "id": "q_tr_a1_22_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Mehmonxona ro‘yxat anketasidagi «Meslek» katagiga qaysi ma’lumot yoziladi?",
+      "textRu": "Какую информацию нужно указать в графе «Meslek» в анкете отеля?",
+      "options": [
+        "Hayotiy e’tiqodingiz va shioringiz (maslak)",
+        "Kasbingiz (masalan: doktor, öğretmen, mühendis)",
+        "Oilaviy ahvolingiz (evli yoki bekâr)",
+        "Xona raqamingiz va simsiz internet paroli"
+      ],
+      "correctIndex": 1,
+      "explanation": "Turk tilida «meslek» — kasb / mutaxassislik (o‘zbekcha «maslak» = e’tiqod bilan adashtirmang!).",
+      "explanationRu": "В турецком «meslek» означает «профессия», а не узбекское «maslak» (убеждение).",
+      "explanations": [
+        "Bu yalancı eş değer tuzog‘i: o‘zbekcha «maslak» emas, turkcha «meslek» kasbni bildiradi.",
+        "To‘g‘ri! «Meslek» katagiga kasb nomi yoziladi.",
+        "Oilaviy ahvol «Medeni durum» katagiga yoziladi.",
+        "Xona raqami va parolni mehmonxona qabulxonasi beradi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a1_22_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Mening nomimga ikki kechalik bir kishilik xona bronim bor, iltimos xona kartamni bering» gapining to‘g‘ri turkcha tarjimasi qaysi?",
+    "textRu": "Закрепление: выберите правильный перевод фразы «На моё имя есть бронь на одноместный номер на две ночи, пожалуйста, дайте мою ключ-карту»:",
+    "options": [
+      "Benim adıma iki gecelik tek kişilik oda rezervasyonum yok, oda kartımı ver.",
+      "Benim adıma iki gecelik çift kişilik oda rezervasyonum var, lütfen oda kartımı verin.",
+      "Benim adıma iki gecelik tek kişilik oda rezervasyonum var, lütfen oda kartımı verin.",
+      "Benim adım iki gece tek kişilik oda rezervasyon var, lütfen oda kartı verin."
+    ],
+    "correctIndex": 2,
+    "explanation": "«bir kishilik» = «tek kişilik», «bronim bor» = «rezervasyonum var», «xona kartamni bering» = «oda kartımı verin».",
+    "explanationRu": "«одноместный» = «tek kişilik», «есть моя бронь» = «rezervasyonum var», «дайте мою ключ-карту» = «oda kartımı verin».",
+    "explanations": [
+      "«rezervasyonum yok» inkor ma’no beradi, «ver» esa norasmiy «sen» shakli.",
+      "«çift kişilik» — ikki kishilik, savolda esa bir kishilik («tek kişilik») so‘ralgan.",
+      "To‘g‘ri! Barcha egalik, kelishik va xushmuomala buyruq shakllari aniq qo‘llangan.",
+      "«adıma», «gecelik», «rezervasyonum» va «oda kartımı» qo‘shimchalari tushib qolgan."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "meslek",
+      "turkishMeaningUz": "kasb / mutaxassislik",
+      "turkishMeaningRu": "профессия, специальность",
+      "uzbekLookalike": "maslak",
+      "uzbekMeaning": "g‘oya, e’tiqod, hayotiy aqida (TR: ülkü / inanç / ilke)",
+      "exampleTr": "Benim mesleğim öğretmen, eşimin mesleği ise doktor."
+    },
+    {
+      "turkish": "kimlik",
+      "turkishMeaningUz": "shaxsiy guvohnoma / ID karta",
+      "turkishMeaningRu": "удостоверение личности, ID-карта",
+      "uzbekLookalike": "kimlik",
+      "uzbekMeaning": "kim ekanlik, shaxsiy o‘zlik (hujjat uchun o‘zbekchada guvohnoma/pasport deyiladi)",
+      "exampleTr": "Giriş kaydı için lütfen resepsiyona kimliğinizi verin."
+    }
+  ],
+  "coversAuditGaps": [
+    "CEFR A1 integrative hotel check-in, registration form fields (kimlik, doğum tarihi, medeni durum, evli/bekâr, meslek), and polite everyday problem reporting",
+    "Classic CEFR A1 writing production: filling out a hotel registration profile and writing a 30+ word hotel stay and request note",
+    "Integrative A1 consolidation of present continuous (-iyor), nominal predicates (ek-fiil + değil), var/yok, possessives with k→ğ softening, cases, imperative, and -mak istemek"
+  ],
+  "culturalNoteUz": "Turkiyadagi mehmonxonalarga joylashishda pasport yoki shaxsiy guvohnoma («kimlik») majburiy ravishda qabulxonada ro‘yxatga olinadi. Muammo yuzaga kelganda xushmuomala «Affedersiniz, küçük bir sorun var» iborasi bilan murojaat qilish tez va iliq yordam olishning eng yaxshi yo‘lidir.",
+  "culturalNoteRu": "При заселении в отели Турции паспорт или удостоверение личности («kimlik») обязательно регистрируются на ресепшене. При любой бытовой проблеме вежливое обращение «Affedersiniz, küçük bir sorun var» помогает получить быструю и доброжелательную помощь.",
+  "reviewStatus": "published"
+}

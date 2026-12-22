@@ -22,12 +22,36 @@ import {
   ENGLISH_B1_QUESTIONS,
   ENGLISH_B1_ROADMAP_NODES,
 } from './b1';
+import {
+  ENGLISH_B2_CURRICULUM_META,
+  ENGLISH_B2_LESSONS,
+  ENGLISH_B2_LESSONS_LIST,
+  ENGLISH_B2_QUESTIONS,
+  ENGLISH_B2_ROADMAP_NODES,
+} from './b2';
+import {
+  ENGLISH_C1_CURRICULUM_META,
+  ENGLISH_C1_LESSONS,
+  ENGLISH_C1_LESSONS_LIST,
+  ENGLISH_C1_QUESTIONS,
+  ENGLISH_C1_ROADMAP_NODES,
+} from './c1';
+import {
+  ENGLISH_C2_CURRICULUM_META,
+  ENGLISH_C2_LESSONS,
+  ENGLISH_C2_LESSONS_LIST,
+  ENGLISH_C2_QUESTIONS,
+  ENGLISH_C2_ROADMAP_NODES,
+} from './c2';
 
 export * from './types';
 export * from './curriculum';
 export * from './a1';
 export * from './a2';
 export * from './b1';
+export * from './b2';
+export * from './c1';
+export * from './c2';
 export * from './flashcards';
 export * from './media';
 
@@ -35,28 +59,43 @@ export const ENGLISH_ALL_LESSONS_ORDER: string[] = [
   ...ENGLISH_A1_CURRICULUM_META.lessonsOrder,
   ...ENGLISH_A2_CURRICULUM_META.lessonsOrder,
   ...ENGLISH_B1_CURRICULUM_META.lessonsOrder,
+  ...ENGLISH_B2_CURRICULUM_META.lessonsOrder,
+  ...ENGLISH_C1_CURRICULUM_META.lessonsOrder,
+  ...ENGLISH_C2_CURRICULUM_META.lessonsOrder,
 ];
 
 export const ENGLISH_ALL_LESSONS_LIST: Lesson[] = [
   ...ENGLISH_A1_LESSONS_LIST,
   ...ENGLISH_A2_LESSONS_LIST,
   ...ENGLISH_B1_LESSONS_LIST,
+  ...ENGLISH_B2_LESSONS_LIST,
+  ...ENGLISH_C1_LESSONS_LIST,
+  ...ENGLISH_C2_LESSONS_LIST,
 ];
 
 export const ENGLISH_ALL_LESSONS: Record<string, Lesson> = {
   ...ENGLISH_A1_LESSONS,
   ...ENGLISH_A2_LESSONS,
   ...ENGLISH_B1_LESSONS,
+  ...ENGLISH_B2_LESSONS,
+  ...ENGLISH_C1_LESSONS,
+  ...ENGLISH_C2_LESSONS,
 };
 
 export const ENGLISH_ALL_ROADMAP_NODES: LearningPathNode[] = [
   ...ENGLISH_A1_ROADMAP_NODES,
   ...ENGLISH_A2_ROADMAP_NODES,
   ...ENGLISH_B1_ROADMAP_NODES,
+  ...ENGLISH_B2_ROADMAP_NODES,
+  ...ENGLISH_C1_ROADMAP_NODES,
+  ...ENGLISH_C2_ROADMAP_NODES,
 ];
 
 export const ENGLISH_ALL_QUESTIONS: Question[] = [
   ...ENGLISH_A1_QUESTIONS,
   ...ENGLISH_A2_QUESTIONS,
   ...ENGLISH_B1_QUESTIONS,
+  ...ENGLISH_B2_QUESTIONS,
+  ...ENGLISH_C1_QUESTIONS,
+  ...ENGLISH_C2_QUESTIONS,
 ];

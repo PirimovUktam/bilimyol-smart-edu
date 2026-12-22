@@ -1,0 +1,1057 @@
+{
+  "id": "lesson_tr_b1_13",
+  "skillId": "skill_tr_speaking",
+  "skillDomain": "speaking",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "13-qism · Universitet kampusi, stipendiya suhbati va rasmiy hujjatlar",
+  "title": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+  "titleRu": "Общение о системе образования, стипендиях и университетских документах",
+  "summary": "Turkiya oliy ta’lim bosqichlari (hazırlık sınıfı, lisans, yüksek lisans, doktora), stipendiya arizasi va mülakat nutqi, hujjatlar to‘plami (niyet/referans mektubu, not dökümü, denklik, ikamet izni) hamda rasmiy muloqotda dolaylı anlatım, sifatdosh va zarurat tuzilmalari.",
+  "summaryRu": "Ступени высшего образования в Турции (hazırlık sınıfı, lisans, yüksek lisans, doktora), подача на стипендию и собеседование (mülakat), пакет документов (niyet/referans mektubu, not dökümü, denklik, ikamet izni), а также косвенная речь, причастия и модальность долженствования.",
+  "canDoUz": "Universitet Talabalar bo‘limi (Öğrenci İşleri) va akademik maslahatchi bilan qabul, stipendiya, hujjatlar nostrifikatsiyasi (denklik) hamda yashash ruxsatnomasi (ikamet izni) haqida erkin muloqot qila olaman, onlayn mülakatda ta’lim maqsadlarimni ravon asoslab bera olaman.",
+  "canDoRu": "Могу свободно общаться со студенческим отделом (Öğrenci İşleri) и академическим консультантом о поступлении, стипендии, нострификации диплома (denklik) и ВНЖ (ikamet izni), а также аргументированно излагать учебные цели на собеседовании (mülakat).",
+  "sceneVisualId": "scene_campus_intro",
+  "sceneVisualAltUz": "Turkiya universiteti kampusida xalqaro talabalar bo‘limi mutaxassisi, magistratura nomzodi va grant asosida o‘qiydigan talabaning hujjatlar bo‘yicha suhbati.",
+  "sceneVisualAltRu": "Беседа специалиста студенческого отдела, абитуриента магистратуры и студента-стипендиата о документах в кампусе турецкого университета.",
+  "hookUz": "Turkiyada grant («burs») asosida bakalavriat («lisans») yoki magistratura («yüksek lisans») da o‘qishni orzu qilasizmi? «Öğrenci İşleri» ga kirganingizda «not dökümü», «denklik», «katkı payı harcı» va «ikamet izni» atamalarini bilish, shuningdek mülakatda «tez» (dissertatsiya!) rejangizni ishonchli so‘zlab berish sizni boshqa nomzodlardan bir qadam oldinga olib chiqadi!",
+  "hookRu": "Мечтаете учиться по гранту («burs») в турецком вузе на бакалавриате («lisans») или в магистратуре («yüksek lisans»)? Уверенное владение терминами «not dökümü», «denklik», «ikamet izni» и живой академической речью поможет без стресса пройти собеседование («mülakat») и оформить все документы!",
+  "dialogueAudioId": "audio_tr_b1_13",
+  "dialogueLines": [
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Merhaba Defne Hanım, ben yüksek lisans başvurusu ve burs süreci hakkında birkaç ayrıntı sormak için geldim; müsait misiniz?",
+      "uz": "Assalomu alaykum, Defne xonim, men magistraturaga ariza topshirish va stipendiya jarayoni haqida bir nechta tafsilotlarni so‘rash uchun keldim; bo‘shmisiz?",
+      "ru": "Здравствуйте, Дефне-ханым! Я пришёл уточнить несколько деталей о подаче в магистратуру и стипендиальном процессе; у вас есть минутка?"
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hoş geldiniz Kerem Bey, elbette buyurun oturun. Yanımdaki Selin de bölümümüzde tam burslu okuyan bir öğrencimiz, size kampüs deneyiminden söz edebilir.",
+      "uz": "Xush kelibsiz, Kerem bey, albatta marhamat o‘tiring. Yonimdagi Selin ham yo‘nalishimizda to‘liq grant asosida o‘qiydigan talabamiz, sizga kampus tajribasidan gapirib bera oladi.",
+      "ru": "Добро пожаловать, Керем-бей, конечно, присаживайтесь. Рядом со мной Селин — наша студентка, обучающаяся на полной стипендии; она может поделиться опытом жизни в кампусе."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Merhaba Kerem! Başta bana da bütün belgeler çok karmaşık geliyordu ama son başvuru tarihini beklemeden adım adım ilerleyince her şey kolaylaşıyor.",
+      "uz": "Salom, Kerem! Boshida menga ham barcha hujjatlar juda murakkab tuyulardi, lekin oxirgi muddatni kutmasdan bosqichma-bosqich harakat qilgach, hammasi osonlashadi.",
+      "ru": "Привет, Керем! Сначала мне тоже все документы казались очень сложными, но если действовать шаг за шагом, не дожидаясь крайнего срока, всё становится просто."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Açıkçası bilgisayar mühendisliği bölümüne başvurmak istiyordum fakat danışmanım, lisans diplomam için kayıt sırasında denklik belgesi gerekeceğini söyledi.",
+      "uz": "To‘g‘risi, kompyuter muhandisligi yo‘nalishiga ariza topshirmoqchi edim, biroq maslahatchim bakalavriat diplomim uchun ro‘yxatdan o‘tishda tenglashtirish hujjati kerak bo‘lishini aytdi.",
+      "ru": "Честно говоря, я планировал подавать на отделение компьютерной инженерии, но мой консультант сказал, что при регистрации понадобится документ об эквивалентности моего диплома бакалавра."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Evet, yurt dışından alınan diplomalarda denklik şarttır. Ayrıca sisteme mühürlü not dökümünüzü, güçlü bir niyet mektubunu ve iki öğretim üyesinden alacağınız referans mektubunu yüklemeniz gerekiyor.",
+      "uz": "Ha, xorijdan olingan diplomlarda nostrifikatsiya shart. Bundan tashqari, tizimga muhrlangan baholar ko‘chirmangizni, kuchli motivatsion xatni va ikki professor-o‘qituvchidan oladigan tavsiyanoma xatingizni yuklashingiz kerak.",
+      "ru": "Да, для зарубежных дипломов эквивалентность обязательна. Кроме того, в систему нужно загрузить заверенную выписку оценок, сильное мотивационное письмо и рекомендательные письма от двух преподавателей."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki Türkçe dil belgem henüz yoksa hemen hazırlık sınıfına mı başlıyorum, yoksa dönem harcını şimdiden mi yatırmam lazım?",
+      "uz": "Xo‘sh, turk tili sertifikatim hali bo‘lmasa, darhol tayyorlov sinfidan boshlaymanmi yoki semestr to‘lovini hozirdanoq to‘lashim kerakmi?",
+      "ru": "А если у меня пока нет сертификата по турецкому, я сразу начинаю с подготовительного курса или мне нужно заранее оплатить семестровый взнос?"
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Devlet bursu kazanırsanız hem hazırlık sınıfı hem de katkı payı harcı karşılanır. Ancak bursun devam edebilmesi için yıllık not ortalamanızın belirlenen sınırın üzerinde kalması şart.",
+      "uz": "Davlat stipendiyasini yutsangiz, ham tayyorlov sinfi, ham o‘qish to‘lovi qoplanadi. Biroq stipendiya davom etishi uchun yillik o‘rtacha bahongiz belgilangan chegaradan yuqori bo‘lib qolishi shart.",
+      "ru": "Если вы выиграете государственную стипендию, покрываются и подготовительный курс, и плата за обучение. Но чтобы стипендия сохранялась, ваш годовой средний балл должен оставаться выше установленного порога."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bir de çevrim içi mülakata hazırlanırken bölüm müfredatını ve gelecekte yazmak istediğin tez konusunu mutlaka gözden geçir; yüksek lisans mülakatlarında komisyon bu konuda çok ayrıntılı sorular soruyormuş.",
+      "uz": "Yana onlayn suhbatga tayyorlanayotganingda yo‘nalish o‘quv dasturini va kelajakda yozmoqchi bo‘lgan dissertatsiya mavzungni albatta ko‘rib chiq; magistratura suhbatlarida komissiya bu borada juda batafsil savollar berar ekan.",
+      "ru": "И ещё: готовясь к онлайн-собеседованию, обязательно изучи учебный план кафедры и тему будущей диссертации — говорят, на собеседованиях в магистратуру комиссия задаёт об этом очень подробные вопросы."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok değerli bir uyarı oldu, teşekkür ederim Selin! Kabul mektubum geldikten sonra ilk iş olarak ne yapmalıyım?",
+      "uz": "Juda qimmatli ogohlantirish bo‘ldi, rahmat Selin! Qabul xatim kelganidan keyin birinchi ish qilib nima qilishim kerak?",
+      "ru": "Очень ценный совет, спасибо, Селин! А что мне нужно сделать в первую очередь после получения письма о зачислении?"
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kabul mektubuyla vizenizi alıp kampüse geldiğinizde önce Öğrenci İşlerinde kesin kayıt yaptırmalısınız; ardından güncel öğrenci belgenizle ilk ay içinde ikamet iznine başvurmanız gerekir.",
+      "uz": "Qabul xati bilan vizangizni olib kampusga kelganingizda avval Talabalar bo‘limida rasman ro‘yxatdan o‘tishingiz kerak; so‘ngra yangi talabalik ma’lumotnomangiz bilan birinchi oy ichida yashash ruxsatnomasiga ariza topshirishingiz lozim.",
+      "ru": "Получив визу по письму о зачислении и приехав в кампус, вы сначала должны пройти окончательную регистрацию в студенческом отделе, а затем в течение первого месяца подать на ВНЖ с актуальной студенческой справкой."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_13_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Kampusdagi suhbatga ko‘ra davlat stipendiyasi davom etishi uchun qanday shart qo‘yiladi va Selin mülakat oldidan Keremga nimani tavsiya qiladi?",
+    "textRu": "Какое условие необходимо для продления государственной стипендии и что Селин советует Керему перед собеседованием согласно диалогу?",
+    "options": [
+      "Har semestrda qo‘shimcha o‘qish to‘lovi to‘lash; faqat diplom nusxasini yodlash",
+      "Yillik o‘rtacha baho belgilangan chegaradan yuqori bo‘lishi; yo‘nalish o‘quv dasturi va bo‘lajak dissertatsiya (tez) mavzusini ko‘rib chiqish",
+      "Birinchi oyda ikamet izni olmaslik; faqat tayyorlov sinfi darsliklarini o‘qish",
+      "Ikki marta amaliyot o‘tash; mülakatda komissiya savollarini yozma javoblash"
+    ],
+    "correctIndex": 1,
+    "explanation": "Defne «bursun devam edebilmesi için yıllık not ortalamanızın belirlenen sınırın üzerinde kalması şart» deydi; Selin esa «bölüm müfredatını ve gelecekte yazmak istediğin tez konusunu mutlaka gözden geçir» deb maslahat beradi.",
+    "explanationRu": "Дефне говорит, что для продления стипендии годовой средний балл должен быть выше порога, а Селин советует изучить учебный план (müfredat) и тему будущей диссертации (tez).",
+    "explanations": [
+      "Davlat stipendiyasi yutilganda harç qoplanadi («karşılanır»), diplomni yodlash haqida gap yo‘q.",
+      "To‘g‘ri! Yillik «not ortalaması» sharti hamda «müfredat» va «tez konusu» tavsiyasi dialogda aniq aytilgan.",
+      "Aksincha, birinchi oy ichida «ikamet iznine başvurmanız gerekir» deyilgan.",
+      "Dialogda ikki marta amaliyot yoki yozma mülakat tilga olinmagan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Kampus marshruti · 5 qadam",
+      "badgeRu": "Путь абитуриента · 5 шагов",
+      "title": "Arizadan yashash ruxsatnomasigacha (B1 muloqot xaritasi)",
+      "titleRu": "От заявки до вида на жительство (карта общения B1)",
+      "turkishText": "başvuru → mülakat → kabul mektubu → kesin kayıt → ikamet izni",
+      "pronunciation": "[baş-vu-RU · mü-la-KAT · ka-BUL mek-tu-bu · ke-SİN ka-YIT · i-ka-MET iz-ni]",
+      "uzExplanation": "Turkiya universitetlarida hujjat topshirish jarayoni 5 asosiy bosqichdan iborat: onlayn ariza (başvuru), suhbat (mülakat), rasmiy taklifnoma (kabul mektubu), Öğrenci İşleri da qayd (kesin kayıt) va birinchi oyda yashash ruxsatnomasi olish (ikamet izni).",
+      "ruExplanation": "Поступление в вузы Турции проходит 5 этапов: онлайн-заявка (başvuru), собеседование (mülakat), письмо о зачислении (kabul mektubu), регистрация в Öğrenci İşleri (kesin kayıt) и оформление ВНЖ (ikamet izni)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "O‘zlashtirma gap · Rasmiy nutq",
+      "badgeRu": "Косвенная речь · Академический стиль",
+      "title": "Hujjat talablarini «dolaylı anlatım» bilan yetkazish",
+      "titleRu": "Передача требований к документам в косвенной речи",
+      "turkishText": "Danışmanım denklik gerekeceğini söyledi. | Öğrenci İşleri not dökümü yüklememi istedi.",
+      "pronunciation": "-dığını / -(y)acağını söyledi · -masını istedi · -mam gerekiyor",
+      "uzExplanation": "Professor yoki kotibiyat so‘zini yetkazishda xabar gapi uchun «-dığını / -(y)acağını söyledi (belirtti)», talab va ko‘rsatma uchun esa «-masını istedi (önerdi)» qolipi ishlatiladi: «Komisyon belgeleri erken yüklememizi istedi.»",
+      "ruExplanation": "Для передачи фактов используется «-dığını / -(y)acağını söyledi (belirtti)», а для просьб и требований — «-masını istedi (önerdi)»: «Danışmanım müfredatı incelememi önerdi.»"
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Shart, zarurat va rivoyat",
+      "badgeRu": "Условие, долженствование и пересказ",
+      "title": "B1 qo‘shma zamonlari va shart-zarurat birikmalari",
+      "titleRu": "Сложные времена и модальность B1 в диалоге",
+      "turkishText": "Burs kazanırsanız harç karşılanır. | Komisyon ayrıntılı sorular soruyormuş. | Kayıt yaptırmalısınız.",
+      "pronunciation": "-(I)rsanız (real shart) · -yormuş (eshitilgan fakt) · -malı / -ması şart",
+      "uzExplanation": "Stipendiya qoidalarini tushuntirishda real shart («kazanırsanız»), zarurat («yaptırmalısınız», «kalması şart»), hamda boshqalardan eshitilgan tajribani aytishda rivoyat zamoni («soruyormuş» — so‘rar ekan) nutqni tabiiy B1 darajaga ko‘taradi.",
+      "ruExplanation": "В речи о стипендиях естественно сочетаются реальное условие («kazanırsanız»), долженствование («yaptırmalısınız», «kalması şart») и пересказывательная форма («soruyormuş» — говорят, спрашивает)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Oliy ta’lim lug‘ati",
+      "badgeRu": "Словарь высшего образования",
+      "title": "Bosqichlar va majburiy hujjatlar to‘plami",
+      "titleRu": "Ступени обучения и обязательный пакет документов",
+      "turkishText": "hazırlık sınıfı · lisans · yüksek lisans · doktora · niyet mektubu · referans mektubu · not dökümü · denklik",
+      "pronunciation": "[ha-zır-LIK sı-nı-fı · li-SANS · yük-SEK li-sans · NOT dö-kü-mü · denk-LİK]",
+      "uzExplanation": "«lisans» = bakalavriat, «yüksek lisans» = magistratura, «hazırlık sınıfı» = 1 yillik til tayyorlov kursi, «not dökümü» = baholar ko‘chirmasi (transkript), «denklik» = xorijiy diplomni tenglashtirish (nostrifikatsiya), «kontenjan» = ajratilgan kvota.",
+      "ruExplanation": "«lisans» — бакалавриат, «yüksek lisans» — магистратура, «hazırlık sınıfı» — языковой год, «not dökümü» — выписка оценок (транскрипт), «denklik» — нострификация, «kontenjan» — квота мест."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "Shaxs ko‘rsatkichi shart: «-mak lazım / istedi» emas, «-mam gerekiyor / -mamı istedi»!",
+      "titleRu": "Личный аффикс обязателен: не «-mak lazım», а «-mam gerekiyor / -mamı istedi»!",
+      "turkishText": "Belgeleri yüklemem gerekiyor. | Danışmanım not dökümü getirmemi istedi.",
+      "pronunciation": "fe’l + -ma/-me + egalik + gerekiyor / -(y)ı istedi",
+      "uzExplanation": "O‘zbek tilida «yuklashim kerak» va «olib kelishimni so‘radi» deymiz, biroq turkchada ko‘p o‘quvchilar shaxsni tushirib «Ben yüklemek lazım» yoki «benden getirmek istedi» deb xato qiladi. Turk tilida «Ben / benden» ishtirok etsa, fe’l albatta «-ma + egalik» oladi: «yüklemem gerekiyor», «getirmemi istedi». Yana eslang: «lisans» = bakalavriat (litsenziya emas!).",
+      "ruExplanation": "При указании конкретного субъекта нельзя использовать голый инфинитив на -mak с lazım/gerekiyor/istedi: обязательно ставится отглагольное имя на -ma с притяжательным аффиксом («yüklemem gerekiyor», «getirmemi istedi»). Также помните: в вузах «lisans» — это бакалавриат.",
+      "wrongUzbekTransfer": "Öğrenci İşleri benden belge getirmek istedi, ben yarın yüklemek lazım. (❌)",
+      "naturalTurkish": "Öğrenci İşleri benden belge getirmemi istedi, yarın sisteme yüklemem gerekiyor."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Akademik tuzoq!",
+      "badgeRu": "Ложный друг · Академическая ловушка!",
+      "title": "tez ≠ tez (chaqqon/shoshilinch)!",
+      "titleRu": "tez — диссертация/тезис, а НЕ «быстро»!",
+      "turkishText": "yüksek lisans tezi · tez savunmak  |  hızlı · çabuk",
+      "pronunciation": "[tez = dissertatsiya / ilmiy ish · hız-LI / ça-BUK = tez/chaqqon]",
+      "uzExplanation": "O‘zbek tilida «tez» har doim «chaqqon, shoshilinch» ma’nosini beradi. Turk universitet muhitida esa «tez» — magistrlik yoki doktorlik dissertatsiyasi («tez yazmak», «tez savunmak», «tez danışmanı»)! Kundalik nutqda «tez / chaqqon» uchun esa «hızlı» yoki «çabuk» ishlating.",
+      "ruExplanation": "В узбекском «tez» значит «быстро», но в турецкой академической среде «tez» — это диссертация или дипломная работа («tez savunmak» — защищать диссертацию). Для значения «быстро» используйте «hızlı» или «çabuk».",
+      "wrongUzbekTransfer": "Sisteme belgeleri çok tez olarak yükledim, sonra tez okudum. (❌)",
+      "naturalTurkish": "Belgeleri sisteme hızla yükledim, ardından yüksek lisans tezim üzerinde çalıştım."
+    }
+  ],
+  "grammarLab": {
+    "title": "O‘zlashtirma gap va sifatdosh zanjiri: başvur → başvurduk → başvurduğum → başvurduğumu",
+    "titleRu": "Цепочка причастия и косвенной речи: başvur → başvurduk → başvurduğum → başvurduğumu",
+    "root": "başvur",
+    "rootMeaningUz": "ariza topshirmoq, murojaat qilmoq",
+    "rootMeaningRu": "подавать заявку, обращаться",
+    "harmonyType": "consonant_mutation",
+    "chain": [
+      {
+        "suffix": "-duk",
+        "surfaceForm": "başvurduk",
+        "triggerVowel": "u (kalın, yuvarlak)",
+        "ruleNoteUz": "«-duk» sifatdosh qo‘shimchasi qalin lablangan «u» ga moslashib «başvurduk» shaklini hosil qiladi.",
+        "ruleNoteRu": "Причастие «-duk» согласуется с твёрдой губной «u», образуя основу «başvurduk».",
+        "meaningUz": "ariza topshirgan...",
+        "meaningRu": "подавший заявку..."
+      },
+      {
+        "suffix": "-um (k→ğ)",
+        "surfaceForm": "başvurduğum",
+        "triggerVowel": "u (kalın, yuvarlak) + k→ğ",
+        "ruleNoteUz": "Unli bilan boshlanuvchi 1-shaxs egalik «-um» qo‘shilganda «k» undoshi yumshab «ğ» ga aylanadi: «başvurduk + -um → başvurduğum».",
+        "ruleNoteRu": "При присоединении гласного притяжательного аффикса 1-го лица «-um» глухой «k» озвончается в «ğ»: «başvurduğum».",
+        "meaningUz": "men ariza topshirgan / topshirganim",
+        "meaningRu": "куда я подал заявку / факт моей подачи"
+      },
+      {
+        "suffix": "-u",
+        "surfaceForm": "başvurduğumu",
+        "triggerVowel": "u (kalın, yuvarlak)",
+        "ruleNoteUz": "Tushum kelishigi «-u» qo‘shilib, «söyledim / belirttim» fe’llari bilan o‘zlashtirma gap (dolaylı anlatım) quradi.",
+        "ruleNoteRu": "Винительный падеж «-u» связывает оборот с глаголом речи («söyledim / belirttim») в косвенной речи.",
+        "meaningUz": "ariza topshirganimni (aytdim)",
+        "meaningRu": "что я подал(а) заявку (сказал)"
+      }
+    ],
+    "challengePromptUz": "«Maslahatchim stipendiyaga ariza topshirishimni taklif qildi» gapini to‘g‘ri tugallang:",
+    "challengePromptRu": "Завершите фразу «Мой консультант предложил мне подать заявку на стипендию»:",
+    "challengeStem": "Danışmanım bursa ___ önerdi. (başvur + ben + dolaylı anlatım)",
+    "challengeOptions": ["başvurmak", "başvurmamı", "başvurduğumu", "başvurmam"],
+    "correctOptionIndex": 1,
+    "explanationUz": "«önermek / istemek» kabi taklif-talab fe’llari bilan «-ma + egalik + tushum kelishigi» ishlatiladi: «başvurmamı önerdi» (ariza topshirishimni taklif qildi).",
+    "explanationRu": "С глаголами совета и просьбы («önermek», «istemek») используется конструкция «-ma + притяжательный аффикс + винительный падеж»: «başvurmamı önerdi»."
+  },
+  "speaking": {
+    "scenario": "Stipendiya komissiyasi bilan onlayn mülakatda akademik maqsad va hujjatlar haqida gapirish",
+    "scenarioRu": "Рассказ об академических целях и документах на онлайн-собеседовании со стипендиальной комиссией",
+    "targetPhrase": "Not dökümümü ve iki öğretim üyesinden aldığım referans mektuplarını son başvuru tarihinden önce sisteme yükledim; mülakatta yüksek lisans hedefimi açıkça anlatmak istiyorum.",
+    "pronunciationGuide": "[not dö-kü-mü-MÜ ve i-Kİ ö:-re-TİM ü-ye-sin-DEN al-dı-IM re-fe-RANS mek-tup-la-rı-NI son baş-vu-RU ta-ri-hin-DEN ÖN-ce sis-te-ME yük-le-DİM · mü-la-kat-TA yük-SEK li-sans he-de-fi-Mİ a-ÇIK-ça an-lat-MAK is-Tİ-yo-rum]",
+    "meaningUz": "Baholar ko‘chirmamni va ikki professor-o‘qituvchidan olgan tavsiyanoma xatlarimni oxirgi muddatdan oldin tizimga yukladim; suhbatda magistratura maqsadimni aniq bayon qilmoqchiman.",
+    "meaningRu": "Я загрузил в систему выписку оценок и рекомендательные письма от двух преподавателей до крайнего срока; на собеседовании я хочу чётко рассказать о своей цели в магистратуре.",
+    "roleplayPromptTr": "Hoş geldiniz! Öncelikle neden bölümümüze başvurduğunuzu ve kabul mektubu alırsanız ilk yıl nasıl bir akademik plan izlemeyi düşündüğünüzü kısaca anlatabilir misiniz?",
+    "roleplayPromptUz": "Xush kelibsiz! Avvalo nima uchun bizning yo‘nalishimizga ariza topshirganingizni va qabul xati olsangiz, birinchi yili qanday akademik reja tuzmoqchi ekaningizni qisqacha aytib bera olasizmi?",
+    "roleplayPromptRu": "Добро пожаловать! Не могли бы вы кратко рассказать, почему подали именно на нашу специальность и какой академический план наметили на первый год в случае зачисления?",
+    "modelReplies": [
+      "Merhaba, vakit ayırdığınız için teşekkür ederim. Bölümünüzün güncel müfredatını incelediğimde özellikle araştırma laboratuvarlarının ve staj olanaklarının hedeflerime çok uygun olduğunu gördüm. Kabul mektubu alırsam ilk yıl hazırlık sınıfında Türkçemi geliştirip danışmanımla tez konum üzerinde çalışmaya başlamak istiyorum.",
+      "Teşekkür ederim. Lisans dönemimde yüksek bir not ortalamasıyla mezun oldum ve niyet mektubumda da belirttiğim gibi fakültenizin öğretim üyeleriyle ortak bir projede yer almayı amaçlıyorum. Kesin kayıt yaptırdıktan sonra ikamet iznimi tamamlayıp güz dönemine güçlü bir başlangıç yapmak istiyorum."
+    ],
+    "tipsUz": [
+      "Mülakatda rasmiy «Siz» shaklini saqlang va javobni «Öncelikle...», «Ayrıca...», «Bu nedenle...» kabi bog‘lovchilar bilan tuzing.",
+      "«mülakat», «müfredat» va «kabul mektubu» so‘zlarida unlilar aniq talaffuz qilinadi; «aldığım» so‘zida «ğ» unlini biroz cho‘zib o‘qiladi."
+    ],
+    "tipsRu": [
+      "На собеседовании придерживайтесь вежливой формы «Siz» и структурируйте ответ связками «Öncelikle...», «Ayrıca...», «Bu nedenle...».",
+      "Чётко произносите гласные в словах «mülakat», «müfredat» и «not dökümü», а «ğ» в «aldığım» мягко удлиняет предшествующий гласный."
+    ]
+  },
+  "reading": {
+    "title": "Turkiyada universitetga hujjat topshirish, stipendiya jarayoni va kampus hayotiga tayyorgarlik",
+    "titleRu": "Подача в турецкий университет, стипендиальный процесс и подготовка к жизни в кампусе",
+    "passageTr": "Son yıllarda Türkiye'deki üniversitelerde lisans, yüksek lisans ve doktora eğitimi almak isteyen uluslararası öğrencilerin sayısı hızla artmaktadır. Farklı fakültelerde geniş bir bölüm çeşitliliği ve modern kampüs olanakları sunulması, adayların bu ülkeyi tercih etmesinde önemli rol oynuyor. Ancak başarılı bir başvuru süreci, yalnızca iyi bir not ortalamasına sahip olmakla sınırlı değildir. Adayların hangi programa başvuracaklarına karar vermeden önce bölümlerin güncel müfredatını, öğretim üyelerinin çalışma alanlarını ve yıllık uluslararası öğrenci kontenjanını dikkatlice incelemeleri gerekir.\n\nÖzellikle devlet bursu veya vakıf üniversitelerinin tam burslu programlarına başvurmak isteyen öğrencilerin belgelerini son başvuru tarihinden en az bir hafta önce tamamlamaları öneriliyor. Başvuru sistemine mühürlü diploma, resmî çevirisi yapılmış not dökümü, iki akademisyenden alınmış referans mektubu ve kişisel hedefleri anlatan özgün bir niyet mektubu yüklenmelidir. Ön değerlendirmeyi geçen adaylar çevrim içi mülakata davet edilir. Geçmiş yıllarda burs kazanan öğrenciler, mülakat komisyonunun yalnızca geçmiş başarıları değil, adayın yazmayı planladığı tez konusunu ve mezuniyet sonrası staj hedeflerini de ayrıntılı biçimde sorduğunu belirtmektedir.\n\nMülakatı başarıyla tamamlayıp kabul mektubunu alan öğrenciler için yeni bir aşama başlar. Üniversiteye kesin kayıt yaptırmak amacıyla şehre gelen adayların, lise veya lisans belgeleri için denklik işlemlerini zamanında yürütmeleri beklenir. Türkçe dil yeterliği bulunmayanlar ilk yıl hazırlık sınıfında yoğun dil eğitimi görerek güz ve bahar dönemlerine hazırlanır. Kayıt tamamlandıktan sonra Öğrenci İşlerinden alınan güncel öğrenci belgesi hem indirimli ulaşım kartı çıkarmak hem de ilk ay içinde ikamet iznine başvurmak için kullanılır. Kısacası, akademik danışmanıyla düzenli iletişim kuran her öğrenci bu süreci sorunsuz biçimde yönetebilir.",
+    "question": {
+      "id": "q_tr_b1_13_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Maqolaga ko‘ra nomzodlar qaysi dasturga ariza topshirishni hal qilishdan oldin nimalarni diqqat bilan tekshirishlari kerak?",
+      "textRu": "Что абитуриентам следует внимательно изучить перед тем, как выбрать программу для подачи, согласно статье?",
+      "options": [
+        "Faqat shahardagi transport kartalari narxini va yotoqxona menyusini",
+        "Bo‘limlarning yangilangan o‘quv dasturi, professor-o‘qituvchilar tadqiqot yo‘nalishlari va yillik xorijiy talaba kvotasini",
+        "Faqat o‘tgan yilgi bitiruvchilarning o‘rtacha ish haqi hisobotlarini",
+        "Faqat tayyorlov sinfidagi dars jadvali va dam olish kunlarini"
+      ],
+      "correctIndex": 1,
+      "explanation": "Birinchi xatboshida «bölümlerin güncel müfredatını, öğretim üyelerinin çalışma alanlarını ve yıllık uluslararası öğrenci kontenjanını dikkatlice incelemeleri gerekir» deyilgan.",
+      "explanationRu": "В первом абзаце указано, что нужно изучить актуальный учебный план (müfredat), направления работы преподавателей (öğretim üyeleri) и квоту для иностранных студентов (kontenjan).",
+      "explanations": [
+        "Chegirmali transport kartasi faqat qayd yakunlangach uchinchi xatboshida tilga olingan.",
+        "To‘g‘ri! Aynan shu uch mezon — müfredat, öğretim üyelerinin çalışma alanları va kontenjan — birinchi xatboshida ko‘rsatilgan.",
+        "Bitiruvchilarning ish haqi hisobotlari matnda umuman yo‘q.",
+        "Tayyorlov sinfi uchinchi xatboshida til sertifikati yo‘qlar uchun tushuntirilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_13_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matnda oldingi yillarda stipendiya yutgan talabalar mülakat komissiyasi haqida nimani ta’kidlashgan?",
+        "textRu": "Что отмечают студенты-стипендиаты прошлых лет о работе собеседующей комиссии в тексте?",
+        "options": [
+          "Komissiya faqat maktab attestati baholarini tekshirib, boshqa savol bermasligini",
+          "Mülakat faqat yozma test shaklida o‘tkazilishini",
+          "Komissiya nafaqat o‘tmishdagi yutuqlarni, balki bo‘lajak dissertatsiya mavzusi va amaliyot maqsadlarini ham sinchiklab so‘rashini",
+          "Referans xati topshirgan nomzodlar mülakatdan ozod qilinishini"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ikkinchi xatboshida «mülakat komisyonunun yalnızca geçmiş başarıları değil, adayın yazmayı planladığı tez konusunu ve mezuniyet sonrası yapacağı staj hedeflerini de yakından sorduğunu belirtmektedir» deyilgan.",
+        "explanationRu": "Во втором абзаце подчёркнуто, что комиссия спрашивает не только о прошлых успехах, но и о планируемой теме диссертации (tez) и целях стажировки (staj).",
+        "explanations": [
+          "Aksincha, «yalnızca geçmiş başarıları değil» deb kengroq baholanishi aytilgan.",
+          "Matnda «çevrim içi mülakata davet edilir» deyilgan, yozma test emas.",
+          "To‘g‘ri! Komissiya o‘tmishdagi natijalar bilan birga «tez konusu» va «staj hedefleri» ni ham so‘raydi.",
+          "Referans xati barcha nomzodlar yuklashi shart bo‘lgan hujjatlardan biridir, mülakatdan ozod qilmaydi."
+        ]
+      },
+      {
+        "id": "q_tr_b1_13_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshiga ko‘ra «Öğrenci İşleri» dan olinadigan yangi talabalik ma’lumotnomasi («öğrenci belgesi») qaysi ikki maqsadda ishlatiladi?",
+        "textRu": "Для каких двух целей используется актуальная студенческая справка («öğrenci belgesi») из третьего абзаца?",
+        "options": [
+          "Xorijiy diplomni tarjima qilish va tavsiyanoma xati olish uchun",
+          "Chegirmali transport kartasi chiqarish va birinchi oy ichida yashash ruxsatnomasiga (ikamet izni) ariza topshirish uchun",
+          "O‘quv dasturini o‘zgartirish va stipendiya kvotasini oshirish uchun",
+          "Tayyorlov sinfidan ozod bo‘lish va dissertatsiya himoya qilish uchun"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «güncel öğrenci belgesi hem indirimli ulaşım kartı çıkarmak hem de ilk ay içinde ikamet iznine başvurmak için kullanılır» deb yozilgan.",
+        "explanationRu": "В тексте прямо сказано, что справка используется для оформления льготной транспортной карты и подачи на ВНЖ (ikamet izni) в течение первого месяца.",
+        "explanations": [
+          "Tarjima va tavsiyanoma xati qabuldan oldingi bosqichga tegishli.",
+          "To‘g‘ri! «indirimli ulaşım kartı çıkarmak» va «ikamet iznine başvurmak» aynan shu hujjat bilan bajariladi.",
+          "Talabalik ma’lumotnomasi kvota yoki o‘quv dasturini o‘zgartirmaydi.",
+          "Tayyorlov sinfidan ozod bo‘lish uchun turk tili sertifikati kerak."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_13_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "Quyidagi rasmiy bildirishnomada «yuklamoq» («yükle-») fe’lini 2-shaxs ko‘plik («Siz») uchun «gerekiyor» zarurat qolipida to‘g‘ri yozing:",
+      "textRu": "Впишите глагол «yüklemek» в правильной форме отглагольного имени для «Siz» с «gerekiyor» в официальном объявлении:",
+      "blankTemplate": "Başvurunuzun geçerli olması için mühürlü not dökümünüzü son başvuru tarihinden önce sisteme ___ gerekiyor.",
+      "acceptedAnswers": ["yüklemeniz", "Yüklemeniz"],
+      "explanation": "«Siz» uchun «yükle-» + «-me» (isim-fiil) + «-niz» (2-shaxs ko‘plik egalik) → «yüklemeniz gerekiyor» (yuklashingiz kerak).",
+      "explanationRu": "Для вежливого «Siz» к основе «yükle-» добавляется «-me» и притяжательный аффикс «-niz»: «yüklemeniz gerekiyor».",
+      "wrongFeedback": "«yükle-» fe’liga avval «-me» harakat nomi, so‘ngra «Siz» egaligi «-niz» ni qo‘shing: yüklemeniz.",
+      "wrongFeedbackRu": "Присоедините к «yükle-» аффикс «-me» и личный показатель «-niz»: yüklemeniz."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_13_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 100,
+      "text": "Turkiyadagi bir universitetning magistratura («yüksek lisans») yoki bakalavriat («lisans») dasturiga kamida 100 so‘zlik turkcha motivatsion xat («niyet mektubu») yozing. Matnda ta’lim tajribangizni, nega aynan shu fakultet va yo‘nalishni tanlaganingizni, qaysi hujjatlarni («not dökümü», «referans mektubu», «diploma») tayyorlaganingizni hamda kelajakdagi «staj» yoki «tez» rejangizni B1 bog‘lamalari (sifatdosh, ravishdosh, shart yoki dolaylı anlatım) bilan bayon qiling.",
+      "textRu": "Напишите мотивационное письмо («niyet mektubu») не менее 100 слов на турецком языке для поступления в турецкий вуз. Укажите свой учебный опыт, причины выбора факультета и специальности, подготовленные документы («not dökümü», «referans mektubu», «diploma») и планы по стажировке («staj») или диссертации («tez»), используя конструкции уровня B1.",
+      "contextSnippet": "Yordamchi tuzilmalar: Sayın Seçici Kurul Üyeleri, ... | Bölümünüzün müfredatını incelediğimde ... gördüm | Gerekli belgeleri son başvuru tarihinden önce yükledim | Kabul mektubu alırsam ... hedefliyorum",
+      "sampleResponse": "Sayın Seçici Kurul Üyeleri, ben bilgisayar mühendisliği alanında lisans eğitimimi yüksek bir not ortalamasıyla tamamladım ve fakültenizde yüksek lisans yapmak için burs başvurusunda bulunuyorum. Bölümünüzün güncel müfredatını incelediğimde özellikle veri bilimi derslerinin ve öğretim üyelerinizin yürüttüğü projelerin kariyer hedeflerimle doğrudan örtüştüğünü gördüm. Geçen yaz uluslararası bir şirkette yaptığım staj sırasında edindiğim deneyimi, Türkiye'de yazmayı planladığım tez çalışmasıyla derinleştirmek istiyorum. Gerekli bütün belgeleri, yani diplomamı, mühürlü not dökümümü ve hocalarımdan aldığım iki referans mektubunu son başvuru tarihinden önce sisteme yükledim. Kabul mektubu almam durumunda ilk yıl hazırlık sınıfında Türkçemi akademik düzeye çıkarıp kampüs araştırmalarına aktif katkı sunmayı hedefliyorum. Ayrıca çevrim içi mülakatta çalışma planımı ayrıntılı biçimde paylaşmak ve akademik danışmanımla ortak hedefler belirlemek için sabırsızlanıyorum. Başvurumu değerlendirdiğiniz için teşekkür ederim.",
+      "rubricCriteria": [
+        {
+          "id": "b1_13_w_c1",
+          "labelUz": "Matn kamida 100 ta tabiiy turkcha so‘zdan iborat bo‘lib, rasmiy murojaat va yakuniy minnatdorchilikni o‘z ichiga olgan",
+          "labelRu": "Текст содержит минимум 100 естественных турецких слов, официальное обращение и вежливое завершение"
+        },
+        {
+          "id": "b1_13_w_c2",
+          "labelUz": "Ta’lim va hujjat leksikasidan kamida 6 tasi (lisans/yüksek lisans, müfredat, not dökümü, referans mektubu, burs, tez/staj, kabul mektubu) to‘g‘ri qo‘llangan",
+          "labelRu": "Корректно использовано минимум 6 терминов урока (lisans/yüksek lisans, müfredat, not dökümü, referans mektubu, burs, tez/staj и др.)"
+        },
+        {
+          "id": "b1_13_w_c3",
+          "labelUz": "B1 grammatik vositalari — sifatdosh (-dığım/-an), ravishdosh (-dığımda/-(y)ıp) va o‘zlashtirma gap (-dığını gördüm) xatosiz qo‘llangan",
+          "labelRu": "Грамотно применены конструкции B1: причастия (-dığım/-an), деепричастия (-dığımda/-(y)ıp) и косвенная речь (-dığını gördüm)"
+        },
+        {
+          "id": "b1_13_w_c4",
+          "labelUz": "Turk tili imlo me’yorlariga (bosh harf, qo‘shimcha ajratish, unli uyg‘unligi) rioya qilingan",
+          "labelRu": "Соблюдены нормы турецкой орфографии (гармония гласных, апостроф при собственных именах, знаки препинания)"
+        }
+      ],
+      "explanation": "Namunaviy motivatsion xatda rasmiy uslub, ta’lim va hujjat atamalari, «incelediğimde», «örtüştüğünü gördüm», «yaptığım staj», «yazmayı planladığım tez» kabi B1 sifatdosh va ravishdosh zanjirlari uyg‘un qo‘llangan.",
+      "explanationRu": "В образце мотивационного письма гармонично сочетаются официальный регистр, академическая терминология и сложные конструкции B1 (причастия, деепричастия, косвенная речь)."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_13_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba Talabalar bo‘limining talabini yetkazayotib ikkala fe’lda ham shaxsga bog‘langan «-ma + egalik» o‘rniga oddiy «-mak» infinitivini qo‘llab yubordi. To‘g‘ri B1 turkcha gapni toping:",
+      "textRu": "Ученик передал требование студенческого отдела, ошибочно использовав голый инфинитив «-mak» вместо личных форм на «-ma». Выберите верный турецкий вариант B1:",
+      "sentenceWithError": "Öğrenci İşleri benden mühürlü not dökümü getirmek istedi ve ben yarın kayıt yaptırmak lazım.",
+      "options": [
+        "Öğrenci İşleri benden mühürlü not dökümü getirmemi istedi ve yarın kesin kayıt yaptırmam gerekiyor.",
+        "Öğrenci İşleri benden mühürlü not dökümü getirdiğimi istedi ve yarın kesin kayıt yaptırmam lazım değil.",
+        "Öğrenci İşleri bana mühürlü not dökümü getirmek söyledi ve ben yarın kesin kayıt yaptırıyorum lazım.",
+        "Öğrenci İşleri benden mühürlü not dökümü getirme istedi ve yarın kesin kayıt yaptırmak gerekiyor."
+      ],
+      "correctIndex": 0,
+      "explanation": "«istemek» bilan talab bildirilganda «getirmemi istedi» (-me + egalik + tushum), zaruratda esa shaxs ko‘rsatkichi bilan «yaptırmam gerekiyor» ishlatiladi.",
+      "explanationRu": "При передаче требования с «istemek» требуется «getirmemi istedi», а при личном долженствовании — «yaptırmam gerekiyor».",
+      "explanations": [
+        "To‘g‘ri! Ikkala qismda ham shaxs ko‘rsatkichli harakat nomi («getirmemi istedi» va «yaptırmam gerekiyor») mukammal ishlatilgan.",
+        "«getirdiğimi» — o‘tgan zamon faktini bildiradi, «istemek» bilan ishlatilmaydi; shuningdek «lazım değil» ma’noni teskari qiladi.",
+        "«getirmek söyledi» va «yaptırıyorum lazım» grammatik jihatdan butunlay noto‘g‘ri.",
+        "«getirme» da egalik va tushum kelishigi (-mi), «yaptırmak» da esa shaxs ko‘rsatkichi (-mam) tushib qolgan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_13_001",
+      "lemma": "üniversite",
+      "pos": "isim",
+      "uz": "universitet",
+      "ru": "университет",
+      "exampleTr": "Liseden mezun olduktan sonra Türkiye'de iyi bir üniversitede mühendislik okumak istiyorum.",
+      "exampleUz": "Litseyni bitirganimdan keyin Turkiyadagi yaxshi universitetda muhandislik yo‘nalishida o‘qimoqchiman.",
+      "exampleRu": "После окончания лицея я хочу изучать инженерию в хорошем университете в Турции.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_002",
+      "lemma": "fakülte",
+      "pos": "isim",
+      "uz": "fakultet",
+      "ru": "факультет",
+      "exampleTr": "Mühendislik Fakültesinin yeni laboratuvarları bu dönem öğrencilerin kullanımına açıldı.",
+      "exampleUz": "Muhandislik fakultetining yangi laboratoriyalari bu semestrda talabalar foydalanishiga ochildi.",
+      "exampleRu": "Новые лаборатории инженерного факультета открылись для студентов в этом семестре.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_003",
+      "lemma": "bölüm",
+      "pos": "isim",
+      "uz": "yo‘nalish, bo‘lim, kafedra",
+      "ru": "отделение, специальность, кафедра",
+      "exampleTr": "Üniversite tercihi yaparken ilgini çeken ve geleceği parlak bir bölüm seçmelisin.",
+      "exampleUz": "Universitet tanlayotganda o‘zingni qiziqtiradigan va kelajagi porloq yo‘nalishni tanlashing kerak.",
+      "exampleRu": "При выборе университета тебе следует выбрать специальность, которая тебе интересна и имеет перспективное будущее.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_004",
+      "lemma": "kampüs",
+      "pos": "isim",
+      "uz": "kampus, talabalar shaharchasi",
+      "ru": "кампус, студенческий городок",
+      "exampleTr": "Üniversitemizin kampüsü çok yeşil ve içinde yurtlar, kütüphane ile spor salonu bulunuyor.",
+      "exampleUz": "Universitetimizning kampusi juda yashil bo‘lib, ichida yotoqxonalar, kutubxona va sport zali joylashgan.",
+      "exampleRu": "Кампус нашего университета очень зелёный, и на его территории есть общежития, библиотека и спортивный зал.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_005",
+      "lemma": "lisans",
+      "pos": "isim",
+      "uz": "bakalavriat",
+      "ru": "бакалавриат",
+      "exampleTr": "Türkiye'de çoğu lisans programı hazırlık yılı hariç dört yıl sürmektedir.",
+      "exampleUz": "Turkiyada aksariyat bakalavriat dasturlari tayyorlov yilidan tashqari to‘rt yil davom etadi.",
+      "exampleRu": "В Турции большинство программ бакалавриата длится четыре года, не считая подготовительного курса.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_006",
+      "lemma": "yüksek lisans",
+      "pos": "tamlama",
+      "uz": "magistratura",
+      "ru": "магистратура",
+      "exampleTr": "Lisans eğitimimi tamamladıktan sonra bilgisayar bilimleri alanında yüksek lisans yapmayı hedefliyorum.",
+      "exampleUz": "Bakalavriat bosqichini tugatganimdan keyin kompyuter fanlari sohasida magistraturada o‘qishni maqsad qilganman.",
+      "exampleRu": "После завершения бакалавриата я планирую поступить в магистратуру по компьютерным наукам.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_007",
+      "lemma": "doktora",
+      "pos": "isim",
+      "uz": "doktorantura",
+      "ru": "докторантура, аспирантура",
+      "exampleTr": "Ablam İstanbul'da doktora eğitimini sürdürüyor ve aynı zamanda üniversitede araştırma yapıyor.",
+      "exampleUz": "Opam Istanbulda doktoranturada tahsil olmoqda va ayni paytda universitetda tadqiqot olib bormoqda.",
+      "exampleRu": "Моя старшая сестра учится в докторантуре в Стамбуле и одновременно занимается исследованиями в университете.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_008",
+      "lemma": "hazırlık sınıfı",
+      "pos": "tamlama",
+      "uz": "tayyorlov sinfi (til tayyorlov kursi)",
+      "ru": "подготовительный курс (языковой год)",
+      "exampleTr": "Türkçe dil belgesi olmayan uluslararası öğrenciler ilk yıl hazırlık sınıfında eğitim alırlar.",
+      "exampleUz": "Turk tili sertifikatiga ega bo‘lmagan xorijiy talabalar birinchi yili tayyorlov sinfida o‘qiydilar.",
+      "exampleRu": "Иностранные студенты без сертификата по турецкому языку первый год учатся на подготовительном курсе.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_009",
+      "lemma": "burs",
+      "pos": "isim",
+      "uz": "stipendiya, grant",
+      "ru": "стипендия, грант",
+      "exampleTr": "Devlet bursu kazanan öğrenciler yurt, sağlık sigortası ve aylık ödeme desteğinden yararlanır.",
+      "exampleUz": "Davlat stipendiyasini yutib olgan talabalar yotoqxona, tibbiy sug‘urta va oylik to‘lov ko‘magidan foydalanadi.",
+      "exampleRu": "Студенты, выигравшие государственную стипендию, получают общежитие, медицинскую страховку и ежемесячную выплату.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_010",
+      "lemma": "burslu",
+      "pos": "sıfat",
+      "uz": "stipendiyali, grant asosida o‘qiydigan",
+      "ru": "стипендиальный, обучающийся по гранту",
+      "exampleTr": "Yüksek sınav puanı sayesinde vakıf üniversitesinin tam burslu kontenjanına yerleşti.",
+      "exampleUz": "Yuqori imtihon bali tufayli xususiy universitetning to‘liq grant o‘rniga qabul qilindi.",
+      "exampleRu": "Благодаря высокому баллу на экзамене он поступил на полную стипендию в частный университет.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_011",
+      "lemma": "başvuru",
+      "pos": "isim",
+      "uz": "ariza, murojaat, hujjat topshirish",
+      "ru": "заявка, подача документов, заявление",
+      "exampleTr": "Burs başvurusu tamamen çevrim içi sistem üzerinden ve ücretsiz olarak yapılmaktadır.",
+      "exampleUz": "Stipendiyaga ariza topshirish to‘liq onlayn tizim orqali va bepul amalga oshiriladi.",
+      "exampleRu": "Подача заявки на стипендию осуществляется полностью через онлайн-систему и бесплатно.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_012",
+      "lemma": "başvurmak",
+      "pos": "fiil",
+      "uz": "ariza topshirmoq, murojaat qilmoq",
+      "ru": "подавать заявку, обращаться",
+      "exampleTr": "Erasmus değişim programına başvurmak için gereken belgeleri şimdiden toplamaya başladım.",
+      "exampleUz": "Erasmus almashinuv dasturiga ariza topshirish uchun kerakli hujjatlarni hozirdanoq yig‘ishni boshladim.",
+      "exampleRu": "Я уже начал собирать документы, необходимые для подачи заявки на программу обмена Erasmus.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_013",
+      "lemma": "kabul mektubu",
+      "pos": "tamlama",
+      "uz": "qabul xati, rasmiy taklifnoma",
+      "ru": "письмо о зачислении (приглашение от вуза)",
+      "exampleTr": "Üniversiteden gelen resmî kabul mektubu ile öğrenci vizesi için konsolosluğa başvurdum.",
+      "exampleUz": "Universitetdan kelgan rasmiy qabul xati bilan talaba vizasi uchun konsullikka murojaat qildim.",
+      "exampleRu": "С официальным письмом о зачислении из университета я обратился в консульство за студенческой визой.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_014",
+      "lemma": "niyet mektubu",
+      "pos": "tamlama",
+      "uz": "motivatsion xat, niyat maktubi",
+      "ru": "мотивационное письмо",
+      "exampleTr": "Niyet mektubunda bu bölümü neden seçtiğini ve gelecek hedeflerini açıkça anlatmalısın.",
+      "exampleUz": "Motivatsion xatda bu yo‘nalishni nima uchun tanlaganingni va kelajak maqsadlaringni aniq bayon qilishing kerak.",
+      "exampleRu": "В мотивационном письме тебе нужно чётко объяснить, почему ты выбрал эту специальность и каковы твои будущие цели.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_015",
+      "lemma": "referans mektubu",
+      "pos": "tamlama",
+      "uz": "tavsiyanoma xati",
+      "ru": "рекомендательное письмо",
+      "exampleTr": "Yüksek lisans başvurusu için iki profesörden imzalı referans mektubu almam gerekiyor.",
+      "exampleUz": "Magistraturaga hujjat topshirish uchun ikki professordan imzolangan tavsiyanoma xati olishim kerak.",
+      "exampleRu": "Для поступления в магистратуру мне нужно получить подписанные рекомендательные письма от двух профессоров.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_016",
+      "lemma": "not dökümü",
+      "pos": "tamlama",
+      "uz": "baholar ko‘chirmasi (transkript)",
+      "ru": "выписка оценок (транскрипт)",
+      "exampleTr": "Başvuru sistemine mühürlü not dökümünün Türkçe veya İngilizce çevirisini yüklemelisin.",
+      "exampleUz": "Ariza tizimiga muhrlangan baholar ko‘chirmasining turkcha yoki inglizcha tarjimasini yuklashing kerak.",
+      "exampleRu": "В систему подачи заявок нужно загрузить перевод заверенной выписки оценок на турецкий или английский язык.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_017",
+      "lemma": "not ortalaması",
+      "pos": "tamlama",
+      "uz": "o‘rtacha baho (GPA)",
+      "ru": "средний балл успеваемости",
+      "exampleTr": "Bursun devam edebilmesi için öğrencinin yıllık not ortalamasının belli bir seviyenin üzerinde olması şarttır.",
+      "exampleUz": "Stipendiya davom etishi uchun talabaning yillik o‘rtacha bahosi ma’lum darajadan yuqori bo‘lishi shart.",
+      "exampleRu": "Для продления стипендии годовой средний балл студента обязательно должен быть выше определённого порога.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_018",
+      "lemma": "diploma",
+      "pos": "isim",
+      "uz": "diplom",
+      "ru": "диплом",
+      "exampleTr": "Mezuniyet töreninden iki hafta sonra diplomamı fakülte sekreterliğinden teslim aldım.",
+      "exampleUz": "Bitiruv marosimidan ikki hafta o‘tgach diplomimni fakultet kotibiyatidan qabul qilib oldim.",
+      "exampleRu": "Через две недели после выпускной церемонии я получил свой диплом в секретариате факультета.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_019",
+      "lemma": "denklik",
+      "pos": "isim",
+      "uz": "diplom nostrifikatsiyasi, tenglashtirish",
+      "ru": "эквивалентность диплома (нострификация)",
+      "exampleTr": "Yurt dışından alınan lise diploması için kayıt sırasında denklik belgesi istenmektedir.",
+      "exampleUz": "Xorijdan olingan maktab attestati uchun ro‘yxatdan o‘tishda tenglashtirish hujjati talab qilinadi.",
+      "exampleRu": "При регистрации требуется документ об эквивалентности школьного аттестата, полученного за рубежом.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_020",
+      "lemma": "öğrenci belgesi",
+      "pos": "tamlama",
+      "uz": "talabalik guvohnomasi / ma’lumotnomasi",
+      "ru": "справка об обучении (студенческая справка)",
+      "exampleTr": "İndirimli ulaşım kartı çıkarmak için güncel bir öğrenci belgesi sunmanız gerekiyor.",
+      "exampleUz": "Chegirmali transport kartasini rasmiylashtirish uchun yangi talabalik ma’lumotnomasini taqdim etishingiz kerak.",
+      "exampleRu": "Для оформления льготной транспортной карты вам необходимо предъявить актуальную справку студента.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_021",
+      "lemma": "ikamet izni",
+      "pos": "tamlama",
+      "uz": "yashash ruxsatnomasi (vaqtinchalik yashash guvohnomasi)",
+      "ru": "вид на жительство (ВНЖ)",
+      "exampleTr": "Üniversiteye kesin kayıt yaptıran yabancı öğrenciler ilk ay içinde ikamet iznine başvurur.",
+      "exampleUz": "Universitetga rasman qayd qilingan xorijiy talabalar birinchi oy ichida yashash ruxsatnomasiga ariza topshiradi.",
+      "exampleRu": "Иностранные студенты, прошедшие окончательную регистрацию в вузе, в течение первого месяца подают на ВНЖ.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_022",
+      "lemma": "kayıt",
+      "pos": "isim",
+      "uz": "ro‘yxatdan o‘tish, qayd",
+      "ru": "регистрация, запись, зачисление",
+      "exampleTr": "Ders kaydı döneminde öğrenciler danışmanlarının onayıyla yeni dönem derslerini seçerler.",
+      "exampleUz": "Fanlarga yozilish davrida talabalar maslahatchilarining tasdig‘i bilan yangi semestr fanlarini tanlaydilar.",
+      "exampleRu": "В период записи на курсы студенты с одобрения своего куратора выбирают дисциплины нового семестра.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_023",
+      "lemma": "kayıt yaptırmak",
+      "pos": "fiil",
+      "uz": "ro‘yxatdan o‘tmoq, o‘qishga qayd qildirmoq",
+      "ru": "регистрироваться, оформлять зачисление",
+      "exampleTr": "Ankara'ya varır varmaz önce üniversiteye gidip kesin kayıt yaptırdım.",
+      "exampleUz": "Anqaraga yetib borishim bilan avval universitetga borib rasman ro‘yxatdan o‘tdim.",
+      "exampleRu": "Как только я приехал в Анкару, я первым делом пошёл в университет и прошёл окончательную регистрацию.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_024",
+      "lemma": "harç",
+      "pos": "isim",
+      "uz": "o‘qish to‘lovi, davlat boji",
+      "ru": "плата за обучение, госпошлина",
+      "exampleTr": "Dönem başındaki katkı payı harcını bankamatik veya mobil uygulama üzerinden yatırabilirsiniz.",
+      "exampleUz": "Semestr boshidagi o‘qish to‘lovini bankomat yoki mobil ilova orqali to‘lashingiz mumkin.",
+      "exampleRu": "Семестровый взнос за обучение вы можете оплатить через банкомат или мобильное приложение.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_025",
+      "lemma": "dönem",
+      "pos": "isim",
+      "uz": "semestr, o‘quv davri",
+      "ru": "семестр, период",
+      "exampleTr": "Güz dönemi genellikle eylül ayının son haftasında başlar ve ocak ayında sona erer.",
+      "exampleUz": "Kuzgi semestr odatda sentabr oyining oxirgi haftasida boshlanadi va yanvar oyida yakunlanadi.",
+      "exampleRu": "Осенний семестр обычно начинается в последнюю неделю сентября и заканчивается в январе.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_026",
+      "lemma": "müfredat",
+      "pos": "isim",
+      "uz": "o‘quv dasturi",
+      "ru": "учебный план, учебная программа",
+      "exampleTr": "Güncellenen müfredata veri analizi ve akademik yazma dersleri de eklendi.",
+      "exampleUz": "Yangilangan o‘quv dasturiga ma’lumotlar tahlili va akademik yozuv fanlari ham kiritildi.",
+      "exampleRu": "В обновлённый учебный план добавили также курсы по анализу данных и академическому письму.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_027",
+      "lemma": "danışman",
+      "pos": "isim",
+      "uz": "ilmiy rahbar, akademik maslahatchi",
+      "ru": "научный руководитель, академический консультант",
+      "exampleTr": "Seçmeli ders listemi kesinleştirmeden önce akademik danışmanımla ofisinde görüştüm.",
+      "exampleUz": "Tanlov fanlari ro‘yxatimni tasdiqlashdan oldin akademik maslahatchim bilan uning xonasida suhbatlashdim.",
+      "exampleRu": "Прежде чем утвердить список элективных курсов, я встретился со своим академическим консультантом в его кабинете.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_028",
+      "lemma": "öğretim üyesi",
+      "pos": "tamlama",
+      "uz": "professor-o‘qituvchi",
+      "ru": "преподаватель вуза, член профессорско-преподавательского состава",
+      "exampleTr": "Bölümümüzdeki öğretim üyeleri öğrencilerin bilimsel projelerine yakından rehberlik ediyor.",
+      "exampleUz": "Bo‘limimizdagi professor-o‘qituvchilar talabalarning ilmiy loyihalariga yaqindan rahbarlik qilmoqda.",
+      "exampleRu": "Преподаватели нашей кафедры тесно курируют научные проекты студентов.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_029",
+      "lemma": "öğrenci işleri",
+      "pos": "tamlama",
+      "uz": "talabalar bilan ishlash bo‘limi (dekanat/registratura)",
+      "ru": "студенческий отдел, деканат по работе со студентами",
+      "exampleTr": "Mühürlü transkript almak için yarın sabah Öğrenci İşlerine dilekçe vereceğim.",
+      "exampleUz": "Muhrlangan transkript olish uchun ertaga ertalab Talabalar bo‘limiga ariza topshiraman.",
+      "exampleRu": "Чтобы получить заверенный транскрипт, завтра утром я подам заявление в студенческий отдел.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_030",
+      "lemma": "staj",
+      "pos": "isim",
+      "uz": "amaliyot, stajirovka",
+      "ru": "стажировка, производственная практика",
+      "exampleTr": "Üçüncü sınıfın yazında uluslararası bir teknoloji firmasında iki aylık zorunlu staj yaptım.",
+      "exampleUz": "Uchinchi kursning yozida xalqaro texnologiya firmasida ikki oylik majburiy amaliyot o‘tadim.",
+      "exampleRu": "Летом после третьего курса я прошёл двухмесячную обязательную стажировку в международной технологической компании.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_031",
+      "lemma": "tez",
+      "pos": "isim",
+      "uz": "dissertatsiya, bitiruv malakaviy ishi",
+      "ru": "диссертация, дипломная работа",
+      "exampleTr": "Yüksek lisans tezini haziran ayında jüri önünde başarıyla savundu ve mezun oldu.",
+      "exampleUz": "Magistrlik dissertatsiyasini iyun oyida komissiya oldida muvaffaqiyatli himoya qildi va bitirdi.",
+      "exampleRu": "В июне он успешно защитил магистерскую диссертацию перед комиссией и окончил вуз.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_032",
+      "lemma": "mülakat",
+      "pos": "isim",
+      "uz": "suhbat (intervyu)",
+      "ru": "собеседование, интервью",
+      "exampleTr": "Burs komisyonuyla yapacağın çevrim içi mülakat öncesinde akademik planını iyi gözden geçir.",
+      "exampleUz": "Stipendiya komissiyasi bilan bo‘ladigan onlayn suhbatdan oldin akademik rejangni yaxshilab ko‘rib chiq.",
+      "exampleRu": "Перед онлайн-собеседованием со стипендиальной комиссией хорошо пересмотри свой академический план.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_033",
+      "lemma": "kontenjan",
+      "pos": "isim",
+      "uz": "kvota, ajratilgan o‘rinlar soni",
+      "ru": "квота, количество мест",
+      "exampleTr": "Bu yıl tıp fakültesinin uluslararası öğrenci kontenjanı geçen yıla göre artırıldı.",
+      "exampleUz": "Bu yil tibbiyot fakultetining xorijiy talabalar uchun kvotasi o‘tgan yilga nisbatan oshirildi.",
+      "exampleRu": "В этом году квота для иностранных студентов на медицинском факультете была увеличена по сравнению с прошлым годом.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_034",
+      "lemma": "belge",
+      "pos": "isim",
+      "uz": "hujjat, ma’lumotnoma",
+      "ru": "документ, справка, свидетельство",
+      "exampleTr": "Eksik belge yüzünden başvurunuzun geçersiz sayılmaması için listeyi tek tek kontrol edin.",
+      "exampleUz": "Kam hujjat tufayli arizangiz bekor qilinmasligi uchun ro‘yxatni birma-bir tekshirib chiqing.",
+      "exampleRu": "Чтобы ваша заявка не была отклонена из-за нехватки документов, проверьте список пункт за пунктом.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_13_035",
+      "lemma": "son başvuru tarihi",
+      "pos": "tamlama",
+      "uz": "hujjat topshirishning oxirgi muddati",
+      "ru": "крайний срок подачи заявки",
+      "exampleTr": "Sistemde yoğunluk yaşanabileceği için evraklarını son başvuru tarihinden birkaç gün önce yükle.",
+      "exampleUz": "Tizimda yuklama ortishi mumkinligi uchun hujjatlaringni oxirgi muddatdan bir necha kun oldin yukla.",
+      "exampleRu": "Поскольку система может быть перегружена, загрузи документы за несколько дней до крайнего срока подачи.",
+      "topic": "Ta’lim tizimi, stipendiya va universitet hujjatlari bo‘yicha muloqot",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_13_1",
+      "front": "Yüksek lisans",
+      "ipa": "[yük-SEK li-sans]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Magistratura",
+      "backRu": "Магистратура",
+      "example": "Lisans eğitimimi bitirince İstanbul'da yüksek lisans yapmak istiyorum.",
+      "exampleUz": "Bakalavriatni tugatgach Istanbulda magistraturada o‘qimoqchiman.",
+      "exampleRu": "После окончания бакалавриата я хочу поступить в магистратуру в Стамбуле."
+    },
+    {
+      "id": "fc_tr_b1_13_2",
+      "front": "Niyet mektubu",
+      "ipa": "[ni-YET mek-tu-bu]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Motivatsion xat",
+      "backRu": "Мотивационное письмо",
+      "example": "Niyet mektubunda akademik hedeflerini açık ve samimi bir dille yazmalısın.",
+      "exampleUz": "Motivatsion xatda akademik maqsadlaringni aniq va samimiy tilda yozishing kerak.",
+      "exampleRu": "В мотивационном письме нужно ясно и искренне описать свои академические цели."
+    },
+    {
+      "id": "fc_tr_b1_13_3",
+      "front": "Not dökümü",
+      "ipa": "[NOT dö-kü-mü]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Baholar ko‘chirmasi (transkript)",
+      "backRu": "Выписка оценок (транскрипт)",
+      "example": "Mühürlü not dökümünü Türkçe çevirisiyle birlikte başvuru sistemine yükledi.",
+      "exampleUz": "Muhrlangan baholar ko‘chirmasini turkcha tarjimasi bilan birga ariza tizimiga yukladi.",
+      "exampleRu": "Он загрузил в систему заверенную выписку оценок вместе с турецким переводом."
+    },
+    {
+      "id": "fc_tr_b1_13_4",
+      "front": "Denklik",
+      "ipa": "[denk-LİK]",
+      "partOfSpeech": "isim",
+      "backUz": "Diplom nostrifikatsiyasi, tenglashtirish",
+      "backRu": "Эквивалентность диплома (нострификация)",
+      "example": "Yurt dışından alınan lise diploması için kesin kayıtta denklik belgesi gerekir.",
+      "exampleUz": "Xorijdan olingan maktab attestati uchun rasmiy qaydda tenglashtirish hujjati kerak.",
+      "exampleRu": "Для зарубежного аттестата при окончательной регистрации требуется документ об эквивалентности."
+    },
+    {
+      "id": "fc_tr_b1_13_5",
+      "front": "İkamet izni",
+      "ipa": "[i-ka-MET iz-ni]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Yashash ruxsatnomasi (vaqtinchalik yashash guvohnomasi)",
+      "backRu": "Вид на жительство (ВНЖ)",
+      "example": "Öğrenci belgesini alır almaz ilk ay içinde ikamet iznine başvurdu.",
+      "exampleUz": "Talabalik ma’lumotnomasini olishi bilan birinchi oy ichida yashash ruxsatnomasiga ariza topshirdi.",
+      "exampleRu": "Как только он получил студенческую справку, в первый же месяц подал на ВНЖ."
+    },
+    {
+      "id": "fc_tr_b1_13_6",
+      "front": "Öğrenci işleri",
+      "ipa": "[ö:-ren-Cİ iş-le-ri]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Talabalar bilan ishlash bo‘limi (dekanat/registratura)",
+      "backRu": "Студенческий отдел, деканат",
+      "example": "Kesin kayıt ve güncel öğrenci belgesi için Öğrenci İşlerine uğramalısın.",
+      "exampleUz": "Rasmiy qayd va yangi talabalik ma’lumotnomasi uchun Talabalar bo‘limiga kirishing kerak.",
+      "exampleRu": "Для окончательной регистрации и свежей справки нужно зайти в студенческий отдел."
+    },
+    {
+      "id": "fc_tr_b1_13_7",
+      "front": "Mülakat",
+      "ipa": "[mü-la-KAT]",
+      "partOfSpeech": "isim",
+      "backUz": "Suhbat (intervyu)",
+      "backRu": "Собеседование, интервью",
+      "example": "Burs mülakatında bölüm müfredatını bildiğini göstermek büyük avantaj sağlar.",
+      "exampleUz": "Stipendiya suhbatida yo‘nalish o‘quv dasturini bilishingni ko‘rsatish katta ustunlik beradi.",
+      "exampleRu": "Знание учебного плана кафедры на стипендиальном собеседовании даёт большое преимущество."
+    },
+    {
+      "id": "fc_tr_b1_13_8",
+      "front": "Kontenjan",
+      "ipa": "[kon-ten-JAN]",
+      "partOfSpeech": "isim",
+      "backUz": "Kvota, ajratilgan o‘rinlar soni",
+      "backRu": "Квота, число мест",
+      "example": "Uluslararası öğrenci kontenjanı sınırlı olduğu için belgelerini eksiksiz hazırlamalısın.",
+      "exampleUz": "Xorijiy talabalar kvotasi cheklangan bo‘lgani uchun hujjatlaringni kamchiliksiz tayyorlashing kerak.",
+      "exampleRu": "Поскольку квота для иностранных студентов ограничена, нужно подготовить документы без пробелов."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_13_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Öğrenci İşleri Uzmanı: Kabul mektubunuz hayırlı olsun! Kesin kaydınız tamamlandı. İndirimli ulaşım kartı ve ikamet izni için başka bir sorunuz var mı?",
+        "Aday Öğrenci: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Talabalar bo‘limi xodimiga rasmiy va tabiiy B1 javob beruvchi eng o‘rinli replikani tanlang:",
+      "textRu": "Выберите наиболее вежливую и уместную реплику уровня B1 для специалиста студенческого отдела:",
+      "options": [
+        "Evet, denklik belgesi olmadan mezun olmak için tez savunmak istiyorum.",
+        "Teşekkür ederim! İkamet iznine başvurabilmem için güncel öğrenci belgemi bugün sizden alabilir miyim?",
+        "Hayır, harç ödemek istemiyorum. Mülakat yarın saat kaçta bitiyor?",
+        "Pardon, buradaki yemekhanede hangi ders müfredatı veriliyor?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Qayd yakunlangach «ikamet izni» ga ariza topshirish uchun aynan «güncel öğrenci belgesi» ni xushmuomala tarzda so‘rash («alabilir miyim?») vaziyatga 100% mos.",
+      "explanationRu": "После завершения регистрации для подачи на ВНЖ логично вежливо попросить актуальную справку студента («güncel öğrenci belgesi»).",
+      "explanations": [
+        "Qayd endigina tugagan talaba uchun dissertatsiya himoyasi va bitiruv mutlaqo noo‘rin.",
+        "To‘g‘ri! Rasmiy hurmat shakli va aniq hujjat nomi («güncel öğrenci belgesi») mukammal qo‘llangan.",
+        "Qabul xati va qayd allaqachon olingan, mülakat bosqichi ortda qolgan.",
+        "Oshxonada o‘quv dasturi berilmaydi — bu mantiqsiz javob."
+      ]
+    },
+    {
+      "id": "q_tr_b1_13_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Universitet va hujjat atamalarini ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте университетские термины с их точными значениями:",
+      "matchPairs": [
+        { "id": "p1", "left": "not dökümü", "right": "baholar ko‘chirmasi (transkript)" },
+        { "id": "p2", "left": "denklik", "right": "xorijiy diplomni tenglashtirish (nostrifikatsiya)" },
+        { "id": "p3", "left": "niyet mektubu", "right": "motivatsion xat" },
+        { "id": "p4", "left": "hazırlık sınıfı", "right": "bir yillik til tayyorlov kursi" }
+      ],
+      "explanation": "not dökümü = baholar ko‘chirmasi, denklik = nostrifikatsiya, niyet mektubu = motivatsion xat, hazırlık sınıfı = til tayyorlov kursi.",
+      "explanationRu": "not dökümü — транскрипт, denklik — нострификация, niyet mektubu — мотивационное письмо, hazırlık sınıfı — подготовительный языковой курс."
+    },
+    {
+      "id": "q_tr_b1_13_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Ablam gelecek ay üniversitede yüksek lisans tezini savunacak» gapining aniq o‘zbekcha tarjimasi qaysi?",
+      "textRu": "Какой перевод предложения «Ablam gelecek ay üniversitede yüksek lisans tezini savunacak» является точным?",
+      "options": [
+        "Opam kelasi oy universitetda magistraturani tezda tugatadi",
+        "Opam kelasi oy universitetda bakalavriat litsenziyasini oladi",
+        "Opam kelasi oy universitetda magistrlik dissertatsiyasini himoya qiladi",
+        "Opam kelasi oy universitetga stipendiya arizasini topshiradi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Turk tilida «yüksek lisans» = magistratura, «tez» = dissertatsiya (ilmiy ish), «tez savunmak» = dissertatsiyani himoya qilmoq.",
+      "explanationRu": "В турецком «yüksek lisans» — магистратура, «tez» — диссертация, а «tez savunmak» — защищать диссертацию.",
+      "explanations": [
+        "Bu yalancı eş değer tuzog‘i: «tez» bu yerda «tezda» ravishi emas, balki «dissertatsiya» oti!",
+        "«yüksek lisans» bakalavriat emas — magistratura, «lisans» esa litsenziya emas.",
+        "To‘g‘ri! «yüksek lisans tezini savunacak» = magistrlik dissertatsiyasini himoya qiladi.",
+        "Ariza topshirish — «başvurmak», himoya qilish esa «savunmak»."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_13_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Agar hujjatlarni oxirgi muddatdan oldin yuklamaganimizda, stipendiyaga suhbatga chaqirilmas edik» (noreal shart) gapining to‘g‘ri turkcha shakli qaysi?",
+    "textRu": "Закрепление: выберите верный турецкий перевод нереального условия «Если бы мы не загрузили документы до крайнего срока, нас бы не пригласили на собеседование»:",
+    "options": [
+      "Belgeleri son başvuru tarihinden önce yüklemeseydik burs mülakatına çağrılmazdık.",
+      "Belgeleri son başvuru tarihinden önce yüklemezsek burs mülakatına çağrılmadık.",
+      "Belgeleri son başvuru tarihinden önce yüklemediysek burs mülakatına çağırıyoruz.",
+      "Belgeleri son başvuru tarihinden önce yüklemek için burs mülakatına çağrılmalıyız."
+    ],
+    "correctIndex": 0,
+    "explanation": "O‘tgan zamondagi noreal shart uchun shart qismida «-masaydık / -meseydik» («yüklemeseydik»), natija qismida esa keng zamon hikoyasi «-mazdık / -mezdik» («çağrılmazdık») ishlatiladi.",
+    "explanationRu": "Для нереального условия в прошлом используется связка «-masaydık» («yüklemeseydik») + «-mazdık» («çağrılmazdık»).",
+    "explanations": [
+      "To‘g‘ri! «yüklemeseydik ... çağrılmazdık» — B1 noreal shart va majhul nisbatning aniq qolipi.",
+      "«yüklemezsek» real kelajak sharti bo‘lib, «çağrılmadık» bilan zamon moslashmaydi.",
+      "«çağırıyoruz» hozirgi zamon va aniq nisbatda bo‘lib, ma’noni buzadi.",
+      "«yüklemek için» maqsad bildiradi, shart ma’nosini bermaydi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "tez",
+      "turkishMeaningUz": "dissertatsiya, bitiruv ilmiy ishi",
+      "turkishMeaningRu": "диссертация, дипломная работа",
+      "uzbekLookalike": "tez",
+      "uzbekMeaning": "chaqqon, shoshilinch (TR: hızlı / çabuk)",
+      "exampleTr": "Yüksek lisans tezini danışmanının onayıyla jüri önünde başarıyla savundu."
+    },
+    {
+      "turkish": "lisans",
+      "turkishMeaningUz": "oliy ta’limning bakalavriat bosqichi",
+      "turkishMeaningRu": "бакалавриат (ступень высшего образования)",
+      "uzbekLookalike": "litsenziya",
+      "uzbekMeaning": "faqat faoliyat ruxsatnomasi (TR oliy ta’limda lisans = bakalavriat, yüksek lisans = magistratura)",
+      "exampleTr": "Dört yıllık lisans eğitimini bitirdikten sonra yüksek lisans programına başvurdu."
+    }
+  ],
+  "coversAuditGaps": [
+    "Turkish higher-education structure & scholarship discourse (lisans, yüksek lisans, doktora, hazırlık sınıfı, burs, mülakat)",
+    "Official university documentation & administrative interaction (not dökümü, niyet/referans mektubu, denklik, öğrenci işleri, ikamet izni)",
+    "B1 reported commands & personal necessity structures (-masını istedi, -mam gerekiyor) preventing Uzbek bare-infinitive transfer"
+  ],
+  "culturalNoteUz": "Turkiyadagi davlat va vaqf universitetlarida barcha rasmiy hujjatlar (talabalik ma’lumotnomasi, baholar ko‘chirmasi va qayd tasdig‘i) nafaqat «Öğrenci İşleri» bo‘limidan, balki «e-Devlet» tizimi orqali shtrix-kodli shaklda ham olinadi. Akademik rahbarlar va o‘qituvchilarga «Hocam» deb murojaat qilish samimiy va keng tarqalgan hurmat me’yoridir.",
+  "culturalNoteRu": "В университетах Турции студенческие справки и транскрипты получают не только в отделе «Öğrenci İşleri», но и в электронном виде со штрих-кодом через портал «e-Devlet». Обращение «Hocam» к преподавателям и научным руководителям — тёплая и общепринятая норма академического этикета.",
+  "reviewStatus": "published"
+}

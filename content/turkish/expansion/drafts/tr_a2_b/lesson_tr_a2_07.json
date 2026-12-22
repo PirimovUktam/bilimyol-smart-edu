@@ -1,0 +1,985 @@
+{
+  "id": "lesson_tr_a2_07",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "A2",
+  "estimatedMinutes": 22,
+  "episodeTitle": "7-qism · Kampusda muloyim iltimos va imkoniyat",
+  "title": "-(y)abil- / -(y)ama- imkoniyat, ruxsat va muloyim iltimos (yapabilir miyim? / gelemiyorum)",
+  "titleRu": "Модальность -(y)abil- / -(y)ama-: возможность, разрешение и вежливая просьба (yapabilir miyim? / gelemiyorum)",
+  "summary": "Turk tilida qobiliyat, ruxsat so‘rash va muloyim iltimos uchun -(y)abil-/-(y)ebil- qo‘shimchasi, imkonsizlikda bil qismining tushib -(y)ama-/-(y)eme- ga aylanishi hamda kundalik xushmuomalalik iboralari.",
+  "summaryRu": "Аффикс возможности и вежливой просьбы -(y)abil-/-(y)ebil-, форма невозможности -(y)ama-/-(y)eme- с выпадением bil и ключевые формулы вежливости в повседневной речи.",
+  "canDoUz": "-(y)abil- yordamida ruxsat so‘ray olaman, muloyim iltimos qila olaman hamda -(y)ama- orqali biror ishni bajara olmasligimni xushmuomalalik bilan tushuntira olaman.",
+  "canDoRu": "Могу вежливо просить разрешения и помощи с -(y)abil-, а также тактично объяснять невозможность действия с помощью -(y)ama-.",
+  "sceneVisualId": "scene_campus_intro",
+  "sceneVisualAltUz": "Universitet kampusi o‘quv zalida talabalarning dars tayyorlash va muloyim ruxsat so‘rash sahnasi.",
+  "sceneVisualAltRu": "Студенты в учебном зале университетского кампуса готовятся к презентации и вежливо просят друг друга о помощи.",
+  "hookUz": "Tasavvur qiling: kampus kutubxonasidasiz. Derazani ochishga ruxsat so‘ramoqchisiz, do‘stingizdan lug‘atini vaqtincha olib turmoqchisiz va ertangi yig‘ilishga kela olmasligingizni muloyim aytmoqchisiz. Bugun aynan «yapabilir miyim?» va «gelemiyorum» sirini o‘rganamiz!",
+  "hookRu": "Представьте: вы в университетской библиотеке. Нужно вежливо попросить открыть окно, одолжить словарь у однокурсника и тактично сказать, что вы не сможете прийти завтра. Разберём формулы «yapabilir miyim?» и «gelemiyorum»!",
+  "dialogueAudioId": "audio_tr_a2_07",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Affedersiniz Ahmet Bey, bu boş sandalyeyi yan masaya alabilir miyim?",
+      "uz": "Kechirasiz Ahmet bey, bu bo‘sh stulni qo‘shni stolga olsam bo‘ladimi?",
+      "ru": "Простите, Ахмет-бей, можно я возьму этот свободный стул к соседнему столу?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Elbette, alabilirsiniz! Hatta zahmet olmazsa şu mavi dosyayı bana verebilir misiniz?",
+      "uz": "Albatta, olishingiz mumkin! Hatto malol kelmasa, anavi ko‘k papkani menga bera olasizmi?",
+      "ru": "Конечно, берите! И если вас не затруднит, передайте, пожалуйста, ту синюю папку."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Tabii ki, buyurun. Oda biraz havasız oldu, pencereyi biraz açabilir miyim? Sizin için bir sakıncası var mı?",
+      "uz": "Albatta, marhamat. Xona biroz dim bo‘lib qoldi, derazani biroz ochsam bo‘ladimi? Sizning e’tirozingiz yo‘qmi?",
+      "ru": "Конечно, пожалуйста. В комнате стало душновато, можно я приоткрою окно? Вы не возражаете?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Hayır, hiç sakıncası yok, rahatça açabilirsiniz. Bu arada, yarınki Türkçe sunumunu birlikte yapabilir miyiz?",
+      "uz": "Yo‘q, hech qanday e’tirozim yo‘q, bemalol ochishingiz mumkin. Aytgancha, ertangi turkcha taqdimotni birga qila olamizmi?",
+      "ru": "Нет, совсем не возражаю, смело открывайте. Кстати, мы можем вместе подготовить завтрашнюю презентацию по турецкому?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Çok isterdim ama maalesef yarın öğleden sonra gelemiyorum. Dişçide randevum var, hocadan iki saat izin aldım.",
+      "uz": "Juda xohlardim, lekin afsuski ertaga tushdan keyin kela olmayapman. Tish shifokorida uchrashuvim bor, ustozdan ikki soatga ruxsat oldim.",
+      "ru": "Я бы очень хотела, но, к сожалению, завтра после обеда не могу прийти. У меня запись к стоматологу, я отпросилась у преподавателя на два часа."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Anlıyorum, geçmiş olsun! Mümkünse cumartesi sabahı kütüphanede buluşabilir miyiz?",
+      "uz": "Tushunaman, salomat bo‘ling! Imkoni bo‘lsa, shanba ertalab kutubxonada uchrasha olamizmi?",
+      "ru": "Понимаю, выздоравливайте! Если возможно, мы можем встретиться в библиотеке в субботу утром?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Cumartesi sabahı harika olur, o zaman rahatça gelebilirim. Sözlüğünüzü yarına kadar ödünç alabilir miyim?",
+      "uz": "Shanba ertalab ajoyib bo‘ladi, u paytda bemalol kela olaman. Lug‘atingizni ertagacha vaqtincha olib tursam bo‘ladimi?",
+      "ru": "Утро субботы отлично подойдёт, тогда я спокойно смогу прийти. Можно мне одолжить ваш словарь до завтра?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Tabii ki, ödünç verebilirim. Kusura bakmayın, son cümleyi not alırken tam duyamadım, saat kaçta buluşacağımızı tekrarlayabilir misiniz?",
+      "uz": "Albatta, vaqtincha berib tura olaman. Aybga buyurmang, oxirgi gapni yozib olayotib to‘liq eshita olmadim, soat nechada uchrashishimizni takrorlay olasizmi?",
+      "ru": "Конечно, могу одолжить. Извините, я записывал и не расслышал последнюю фразу, не могли бы вы повторить, во сколько мы встречаемся?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Özür dilerim, biraz hızlı konuştum. Saat onda ana kapıda buluşabiliriz, o saate yetişebilir misiniz?",
+      "uz": "Uzr so‘rayman, biroz tez gapirdim. Soat o‘nda bosh darvozada uchrasha olamiz, o‘sha soatga ulgura olasizmi?",
+      "ru": "Извините, я говорила немного быстро. Можем встретиться в десять у главных ворот, вы успеете к этому времени?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Merak etmeyin, kesinlikle yetişebilirim. Müsaadenizle ben şimdi derse geçeyim, cumartesi görüşürüz!",
+      "uz": "Xavotir olmang, albatta ulgura olaman. Ruxsatingiz bilan men endi darsga o‘tay, shanba kuni ko‘rishamiz!",
+      "ru": "Не волнуйтесь, обязательно успею. С вашего позволения, я сейчас пойду на занятие, до субботы!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a2_07_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Kampus kutubxonasidagi dialogga ko‘ra Emel nega ertaga tushdan keyin kela olmaydi va ular qachon uchrashishga kelishishadi?",
+    "textRu": "Почему Эмель не может прийти завтра после обеда и на какое время они договариваются о встрече?",
+    "options": [
+      "Emel ertaga tushdan keyin ham bo‘sh va ular soat ikkida kafeda uchrashishadi",
+      "Emelning tish shifokorida uchrashuvi bor, shuning uchun ular shanba kuni ertalab soat o‘nda uchrashishga kelishishadi",
+      "Ahmet shanba kuni band bo‘lgani uchun ular dushanba kuni kechqurun ko‘rishishadi",
+      "Emel lug‘atini topa olmagani uchun taqdimotni yakka o‘zi tayyorlashga qaror qiladi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dialogda Emel «Dişçide randevum var, hocadan iki saat izin aldım» deydi, so‘ng ular shanba ertalab soat o‘nda («cumartesi sabahı... saat onda ana kapıda») uchrashishga kelishishadi.",
+    "explanationRu": "Эмель говорит, что у неё запись к стоматологу («Dişçide randevum var»), поэтому они договариваются встретиться в субботу в десять утра у главных ворот.",
+    "explanations": [
+      "Emel ertaga tushdan keyin kela olmasligini aniq aytgan («yarın öğleden sonra gelemiyorum»).",
+      "To‘g‘ri! Emel tish shifokoriga boradi va ular shanba kuni soat 10:00 da bosh darvozada uchrashishga kelishishadi.",
+      "Ahmet shanba ertalab uchrashishni o‘zi taklif qilgan va ulgura olishini aytgan.",
+      "Emel Ahmetdan lug‘atini ertagacha vaqtincha olib turishga ruxsat so‘raydi, taqdimotni esa birga tayyorlashadi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Imkoniyat formulasi · -(y)abil-",
+      "badgeRu": "Формула возможности · -(y)abil-",
+      "title": "Qobiliyat va imkoniyat: Fe’l + -(y)abil- / -(y)ebil-",
+      "titleRu": "Способность и возможность: Глагол + -(y)abil- / -(y)ebil-",
+      "turkishText": "yapabilirim · gidebiliriz · okuyabilirsin · bulabilirsiniz",
+      "pronunciation": "[ya-pa-bi-Lİ-rim · gi-de-bi-Lİ-riz · o-ku-ya-bi-LİR-sin]",
+      "uzExplanation": "Fe’l oxirgi unlisi qalin (a, ı, o, u) bo‘lsa «-(y)abil-», ingichka (e, i, ö, ü) bo‘lsa «-(y)ebil-» qo‘shiladi. Unli bilan tugagan fe’llardan keyin «y» bog‘lovchi undoshi keladi (söyleyebilirim, okuyabilirim). So‘ng xohlagan zamon qo‘shimchasi ulanadi: yapabilirim (geniş), yapabiliyorum (şimdiki), yapabildim (geçmiş).",
+      "ruExplanation": "После твёрдых гласных добавляется «-(y)abil-», после мягких — «-(y)ebil-»; после гласной вставляется соединительная «y» (söyleyebilirim). Далее следует любое время: yapabilirim, yapabiliyorum, yapabildim."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Muloyim iltimos va ruxsat",
+      "badgeRu": "Вежливая просьба и разрешение",
+      "title": "-(y)abilir miyim? (ruxsat) va -(y)abilir misiniz? (iltimos)",
+      "titleRu": "-(y)abilir miyim? (разрешение) и -(y)abilir misiniz? (просьба)",
+      "turkishText": "Pencereyi açabilir miyim?  |  Kapıyı kapatabilir misiniz?  |  Tekrarlayabilir misin?",
+      "pronunciation": "[a-ça-bi-LİR mi-yim · ka-pa-ta-bi-LİR mi-si-niz]",
+      "uzExplanation": "O‘zingiz uchun ruxsat so‘raganda «-(y)abilir miyim?» («...sam bo‘ladimi?»), boshqa kishidan muloyim iltimos qilganda esa «-(y)abilir misin / misiniz?» («...a olasizmi?») ishlating. «Affedersiniz» yoki «Zahmet olmazsa» bilan boshlasangiz, nutqingiz yanada madaniyatli eshitiladi.",
+      "ruExplanation": "Для просьбы о разрешении используется «-(y)abilir miyim?» (можно мне...?), а для вежливой просьбы к собеседнику — «-(y)abilir misiniz?» (не могли бы вы...?)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Imkonsizlik qoidasi · -(y)ama-",
+      "badgeRu": "Невозможность · -(y)ama-",
+      "title": "Inkorda «bil» tushadi: -(y)ama- / -(y)eme-!",
+      "titleRu": "В отрицании «bil» выпадает: -(y)ama- / -(y)eme-!",
+      "turkishText": "gelemiyorum · göremiyorum · kabul edemem · yetişemeyiz",
+      "pronunciation": "[ge-LE-mi-yo-rum · gö-RE-mi-yo-rum · ka-BUL e-DE-mem]",
+      "uzExplanation": "Imkonsizlikda «-(y)abil-» ning «bil» qismi tushib qoladi va faqat «-(y)a/-(y)e» + inkor «-ma/-me» qoladi: gel + eme + m → gelemem («kela olmayman»). Unli bilan tugagan bu negizga «-yor» qo‘shilganda esa oxirgi «a/e» torayadi (daralma): gel + eme + yor + um → gelemiyorum, gör + eme + yor + um → göremiyorum!",
+      "ruExplanation": "В отрицательной форме невозможности «bil» исчезает, остаётся «-(y)a/-(y)e» + «-ma/-me»: gelemem, yetişemeyiz. Перед «-yor» конечные гласные «a/e» сужаются: gel + eme + yor + um → gelemiyorum, göremiyorum."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Xushmuomalalik kalitlari",
+      "badgeRu": "Ключи вежливости",
+      "title": "Rozilik, uzr va muloyim rad javoblari",
+      "titleRu": "Согласие, извинения и вежливый отказ",
+      "turkishText": "elbette · tabii ki · maalesef · zahmet olmazsa · müsaadenizle · sakıncası var mı?",
+      "pronunciation": "[EL-bet-te · TA-bi-i ki · MA-a-le-sef · zah-MET OL-maz-sa]",
+      "uzExplanation": "Ijobiy javobda «Elbette!», «Tabii ki!», «Hiç sakıncası yok!» deng. Rad etishda to‘g‘ridan-to‘g‘ri «Hayır» demasdan, «Çok isterdim ama maalesef gelemiyorum» yoki «Kusura bakmayın, şu an kabul edemem» deyish turk madaniyatida juda qadrlanadi.",
+      "ruExplanation": "Для согласия используйте «Elbette!», «Tabii ki!». Для мягкого отказа лучше избегать резкого «Hayır» и говорить «Çok isterdim ama maalesef...» или «Kusura bakmayın, kabul edemem»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "«Kela olmayapman» ≠ gelebilmiyorum!",
+      "titleRu": "«Не могу прийти» — это gelemiyorum, а НЕ gelebilmiyorum!",
+      "turkishText": "Toplantıya gelemiyorum.  |  Tahtayı göremiyorum.  |  Teklifi kabul edemem.",
+      "pronunciation": "Inkorda «bil» ishlatilmaydi: -(y)ama- / -(y)eme-!",
+      "uzExplanation": "O‘zbek tilida «kela ol-ma-yapman» deganda «ol-» yordamchi fe’li saqlanadi. Shu sababli o‘zbek o‘rganuvchilar turkchada ham «gelebilmiyorum» yoki «yapabilmem» deb xato yasaydilar. Turk tilida oddiy imkonsizlikda «bil» mutlaqo tushadi: gelemiyorum, yapamam, gidemiyorum!",
+      "ruExplanation": "Из-за узбекской модели «kela olmayapman» учащиеся часто сохраняют «bil» и ошибочно говорят «gelebilmiyorum». В турецком при отрицании возможности «bil» опускается: gelemiyorum, yapamam.",
+      "wrongUzbekTransfer": "Maalesef yarınki toplantıya gelebilmiyorum ve bu işi yapabilmem. (❌)",
+      "naturalTurkish": "Maalesef yarınki toplantıya gelemiyorum ve bu işi yapamam."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Fe’l tuzog‘i!",
+      "badgeRu": "Ложный друг · Глаголы!",
+      "title": "yetişmek ≠ yetarli bo‘lmoq (yetishmoq)!",
+      "titleRu": "yetişmek — успеть вовремя, а НЕ «хватать»!",
+      "turkishText": "yetişmek  |  yetmek  |  trene yetişemeyiz  |  param yetmiyor",
+      "pronunciation": "[ye-tiş-MEK = ulgurmoq · yet-MEK = yetarli bo‘lmoq]",
+      "uzExplanation": "O‘zbek tilida «pulim yetishmayapti» yoki «vaqt yetishmadi» deymiz. Ammo turk tilida «yetişmek» — poyezdga, darsga yoki biror muddatga vaqtida ulgurmoq («Trene yetişemiyoruz!»). «Yetarli bo‘lmoq» (pul, vaqt, ovqat) uchun esa «yetmek» fe’li ishlatiladi: «Param yetmiyor», «Bu su bize yeter»!",
+      "ruExplanation": "В узбекском «yetishmoq» может означать «хватать», но в турецком «yetişmek» означает «успевать ко времени» («Trene yetişemeyiz»). Для значения «хватать (денег, времени)» используется глагол «yetmek»: «Param yetmiyor».",
+      "wrongUzbekTransfer": "Bu çantayı alamıyorum çünkü param yetişmiyor. (❌)",
+      "naturalTurkish": "Koşmazsak trene yetişemeyiz; ayrıca bu çanta için param yetmiyor."
+    }
+  ],
+  "grammarLab": {
+    "title": "Imkonsizlik zanjiri: gel → geleme → gelemiyor → gelemiyorum",
+    "titleRu": "Цепочка невозможности: gel → geleme → gelemiyor → gelemiyorum",
+    "root": "gel",
+    "rootMeaningUz": "kelmoq",
+    "rootMeaningRu": "приходить",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-eme",
+        "surfaceForm": "geleme",
+        "triggerVowel": "e (ince)",
+        "ruleNoteUz": "Imkonsizlikda «-ebil» ning «bil» qismi tushadi; ingichka «e» dan keyin «-e» + inkor «-me» qo‘shiladi.",
+        "ruleNoteRu": "В отрицании «bil» выпадает; после мягкой «e» присоединяется «-e» + отрицание «-me».",
+        "meaningUz": "kela olmaslik (negiz)",
+        "meaningRu": "не мочь прийти (основа)"
+      },
+      {
+        "suffix": "-yor",
+        "surfaceForm": "gelemiyor",
+        "triggerVowel": "e → i (daralma)",
+        "ruleNoteUz": "Unli bilan tugagan «geleme-» negiziga «-yor» qo‘shilganda keng «e» unlisi tor «i» ga aylanadi (ünlü daralması).",
+        "ruleNoteRu": "При добавлении «-yor» к гласной основе «geleme-» широкая «e» сужается до «i» (сужение гласной).",
+        "meaningUz": "kela olmayapti",
+        "meaningRu": "не может прийти (сейчас / в ближайшем будущем)"
+      },
+      {
+        "suffix": "-um",
+        "surfaceForm": "gelemiyorum",
+        "triggerVowel": "o (kalın, yuvarlak)",
+        "ruleNoteUz": "«-yor» qo‘shimchasining «o» unlisidan keyin 1-shaxs birlik har doim «-um» bo‘lib ulanadi.",
+        "ruleNoteRu": "После «o» в аффиксе «-yor» 1-е лицо ед. ч. всегда принимает форму «-um».",
+        "meaningUz": "kela olmayapman",
+        "meaningRu": "я не могу прийти"
+      }
+    ],
+    "challengePromptUz": "«Kechirasiz, derazani biroz ochsam bo‘ladimi?» ruxsat savoli uchun to‘g‘ri shaklni tanlang:",
+    "challengePromptRu": "Выберите верную форму разрешения для фразы «Простите, можно я немного открою окно?»:",
+    "challengeStem": "Pardon, pencereyi biraz ___? (aç + -(y)abil- + -ir + soru + ben)",
+    "challengeOptions": [
+      "açabilir miyim",
+      "açabiliyorum mi",
+      "açamabilir miyim",
+      "açabilir misiniz"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "O‘zingiz uchun ruxsat so‘raganda fe’lga «-abil» + geniş zaman «-ir» + so‘roq «mi» + «y» + «im» qo‘shiladi: açabilir miyim?",
+    "explanationRu": "Для просьбы о разрешении для себя («я») используется модель: основа + -(y)abil- + -ir + miyim → açabilir miyim?"
+  },
+  "speaking": {
+    "scenario": "Kampus kutubxonasida muloyim ruxsat so‘rash va taklifga javob qaytarish",
+    "scenarioRu": "Вежливая просьба о разрешении и ответ на приглашение в университетской библиотеке",
+    "targetPhrase": "Affedersiniz, bu boş sandalyeyi alabilir miyim ve sözlüğünüzü yarına kadar ödünç alabilir miyim?",
+    "pronunciationGuide": "[af-fe-DER-si-niz · bu boş san-DAL-ye-yi a-la-bi-LİR mi-yim · ve söz-lü-ğü-nü-ZÜ YA-rı-na ka-DAR ö-DÜNÇ a-la-bi-LİR mi-yim]",
+    "meaningUz": "Kechirasiz, bu bo‘sh stulni olsam bo‘ladimi va lug‘atingizni ertagacha vaqtincha olib tursam bo‘ladimi?",
+    "meaningRu": "Простите, можно мне взять этот свободный стул и одолжить ваш словарь до завтра?",
+    "roleplayPromptTr": "Merhaba! Yarın akşam saat altıda kampüs kafesinde buluşup sunum için birlikte çalışabilir miyiz?",
+    "roleplayPromptUz": "Salom! Ertaga kechqurun soat oltida kampus kafesida uchrashib, taqdimot uchun birga ishlay olamizmi?",
+    "roleplayPromptRu": "Привет! Мы можем завтра вечером в шесть встретиться в кафе кампуса и вместе поработать над презентацией?",
+    "modelReplies": [
+      "Elbette, yarın saat altıda rahatça gelebilirim! İstersen ders notlarımı da yanımda getirebilirim.",
+      "Çok isterdim ama maalesef yarın akşam gelemiyorum. Mümkünse cumartesi sabahı kütüphanede buluşabilir miyiz?"
+    ],
+    "tipsUz": [
+      "So‘roq yuklamasi «miyim / misiniz» urg‘u olmaydi; asosiy urg‘u «-bi-LİR» bo‘g‘inida turadi.",
+      "«gelemiyorum» so‘zida inkor urg‘usi «-me-» dan oldingi bo‘g‘inga tushadi: [ge-LE-mi-yo-rum]."
+    ],
+    "tipsRu": [
+      "Вопросительная частица «miyim / misiniz» безударна; основное ударение падает на слог «-bi-LİR».",
+      "В форме «gelemiyorum» ударение падает на слог перед отрицанием: [ге-ЛЕ-ми-йо-рум]."
+    ]
+  },
+  "reading": {
+    "title": "Kampus kutubxonasida bir kun: yordam va muloyim muloqot",
+    "titleRu": "Один день в библиотеке кампуса: помощь и вежливое общение",
+    "passageTr": "Cuma günü öğleden sonra Selin ve Kerem üniversite kütüphanesinde önemli bir sunum için hazırlanıyordu. Salon oldukça sıcaktı, bu yüzden Selin yan masadaki öğrenciden nazikçe izin istedi: \"Affedersiniz, pencereyi biraz açabilir miyim? Sizin için bir sakıncası var mı?\" Öğrenci gülümseyerek \"Elbette, hiç sakıncası yok\" dedi. Biraz sonra Kerem bilgisayarda aradığı eski makaleyi bir türlü bulamadı. Gözlüğünü de yurdunda unuttuğu için küçük yazıları net göremiyordu. Kütüphane görevlisinin yanına gidip \"Kusura bakmayın, bu kaynağın hangi rafta olduğunu söyleyebilir misiniz?\" diye rica etti. Görevli hemen yardım etti ve kitabı iki günlüğüne ödünç alabileceğini söyledi. Akşam saat beşte kulüp başkanı onları toplantıya davet etti ama ikisi de aynı anda cevap verdi: \"Çok isterdik ama maalesef bugün gelemiyoruz, sunumu bitirmeden çıkamayız.\" Neyse ki başkan bu mazereti anlayışla kabul etti ve toplantıyı pazartesi gününe aldı. Planlı çalıştıkları için akşam yedideki son otobüse de rahatça yetişebildiler.",
+    "question": {
+      "id": "q_tr_a2_07_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Matnga ko‘ra Kerem nima sababdan kichik yozuvlarni aniq ko‘ra olmayapti?",
+      "textRu": "Почему Керем не мог чётко видеть мелкий шрифт согласно тексту?",
+      "options": [
+        "Kutubxona zali juda qorong‘i bo‘lgani uchun",
+        "Ko‘zoynagini yotoqxonasida unutib qoldirgani uchun",
+        "Kompyuter ekrani ishlamay qolgani uchun",
+        "Kitob juda eski va yirtiq bo‘lgani uchun"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «Gözlüğünü de yurdunda unuttuğu için küçük yazıları net göremiyordu» deyilgan.",
+      "explanationRu": "В тексте указано: «Gözlüğünü de yurdunda unuttuğu için küçük yazıları net göremiyordu» (забыл очки в общежитии).",
+      "explanations": [
+        "Matnda zal qorong‘i emas, balki issiq («oldukça sıcaktı») ekani aytilgan.",
+        "To‘g‘ri! Kerem ko‘zoynagini yotoqxonasida qoldirgani uchun mayda yozuvlarni aniq ko‘ra olmagan.",
+        "Kompyuter ishlamay qolgani emas, Kerem eski maqolani topa olmagani yozilgan.",
+        "Kitobning yirtiq ekani haqida matnda hech narsa deyilmagan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a2_07_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Kutubxona xodimi Keremga nima deb yordam berdi?",
+        "textRu": "Как сотрудник библиотеки помог Керему?",
+        "options": [
+          "Kitobni faqat zalda o‘qishga ruxsat berdi, tashqariga olib chiqishni taqiqladi",
+          "Darhol yordam berib, kitobni ikki kunga vaqtincha olib turishi mumkinligini aytdi",
+          "Keremdan ertaga qaytib kelishini so‘radi",
+          "Kitob boshqa shaharda ekanini va topish imkonsizligini aytdi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «Görevli hemen yardım etti ve kitabı iki günlüğüne ödünç alabileceğini söyledi» deyilgan.",
+        "explanationRu": "Сотрудник сразу помог и сказал, что книгу можно взять на два дня («iki günlüğüne ödünç alabileceğini söyledi»).",
+        "explanations": [
+          "Aksincha, kitobni ikki kunga vaqtincha olib ketishga ruxsat berilgan.",
+          "To‘g‘ri! «iki günlüğüne ödünç alabileceğini söyledi» = ikki kunga vaqtincha olib tura olishini aytdi.",
+          "Matnda ertaga qaytish haqida gap yo‘q.",
+          "Manba kutubxonada topilgan va Keremga berilgan."
+        ]
+      },
+      {
+        "id": "q_tr_a2_07_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Klub raisining taklifiga Selin va Kerem qanday javob berishdi va natija nima bo‘ldi?",
+        "textRu": "Как Селин и Керем ответили на приглашение главы клуба и чем всё закончилось?",
+        "options": [
+          "Ular taklifni qabul qilib, taqdimotni yarim yo‘lda qoldirib yig‘ilishga ketishdi",
+          "Ular muloyim uzr aytib bora olmasliklarini bildirishdi, rais esa yig‘ilishni dushanbaga ko‘chirdi",
+          "Klub raisi xafa bo‘lib, ularni klubdan chiqarib yubordi",
+          "Ular kechki yettidagi avtobusga ulgura olmay kutubxonada qolib ketishdi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ular «Çok isterdik ama maalesef bugün gelemiyoruz» deyishdi; rais bu uzrni qabul qilib yig‘ilishni dushanbaga ko‘chirdi («toplantıyı pazartesi gününe aldı»).",
+        "explanationRu": "Они вежливо извинились и сказали, что не могут прийти, а глава клуба перенёс встречу на понедельник.",
+        "explanations": [
+          "Ular «sunumu bitirmeden çıkamayız» deb taqdimotni yakunlashni tanlashdi.",
+          "To‘g‘ri! Rais ularning uzrini tushunib qabul qildi va yig‘ilishni dushanba kuniga oldi.",
+          "Rais xafa bo‘lmadi, aksincha «anlayışla kabul etti» (tushunib qabul qildi).",
+          "Ular soat yettidagi oxirgi avtobusga bemalol ulgurishdi («rahatça yetişebildiler»)."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a2_07_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "Dialogdagi bo‘sh joyga «gelmek» fe’lining hozirgi zamon imkonsizlik shaklini («Men kela olmayapman») yozing:",
+      "textRu": "Впишите форму невозможности настоящего времени глагола «gelmek» («я не могу прийти»):",
+      "blankTemplate": "— Bu akşam bizimle sinemaya geliyor musun?\n— Çok isterdim ama çok işim var, maalesef ___.",
+      "acceptedAnswers": ["gelemiyorum", "Gelemiyorum"],
+      "explanation": "«gel» + imkonsizlik «-eme» + «-yor» (daralma: e→i) + 1-shaxs «-um» → «gelemiyorum».",
+      "explanationRu": "«gel» + невозможность «-eme» + «-yor» (сужение e→i) + 1-е лицо «-um» → «gelemiyorum».",
+      "wrongFeedback": "Inkorda «bil» ishlatilmaydi! «gel + eme + yor + um» → «gelemiyorum» shaklida yozing.",
+      "wrongFeedbackRu": "В отрицании «bil» выпадает: «gel + eme + yor + um» → «gelemiyorum»."
+    },
+    "freePrompt": {
+      "id": "q_tr_a2_07_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 50,
+      "text": "Kursdoshingizga yoki o‘qituvchingizga kamida 50 so‘zlik muloyim turkcha xabar yozing: ertangi yig‘ilishga yoki darsga nega kela olmasligingizni -(y)ama- bilan tushuntiring, kamida ikkita muloyim iltimos yoki ruxsat (-(y)abilir miyim / misiniz) hamda «maalesef, mümkünse, zahmet olmazsa, ödünç almak» kabi iboralardan foydalaning.",
+      "textRu": "Напишите однокурснику или преподавателю вежливое сообщение на турецком не короче 50 слов: объясните с -(y)ama-, почему вы не можете прийти завтра, добавьте не менее двух вежливых просьб с -(y)abilir miyim/misiniz и используйте формулы вежливости (maalesef, mümkünse, zahmet olmazsa, ödünç almak).",
+      "contextSnippet": "Yordamchi qoliplar: Kusura bakmayın, maalesef yarın ... gelemiyorum. | Zahmet olmazsa ... verebilir misiniz? | Mümkünse ... ödünç alabilir miyim?",
+      "sampleResponse": "Merhaba Deniz! Kusura bakma, sana acil bir şey yazmam gerekiyor. Yarın öğleden sonra ailemle hastaneye gitmem lazım, bu yüzden maalesef grup toplantısına gelemiyorum. Çok isterdim ama o saate kesinlikle yetişemem. Zahmet olmazsa toplantıdaki önemli notları benimle paylaşabilir misin? Ayrıca mümkünse Türkçe dil bilgisi kitabını iki günlüğüne ödünç alabilir miyim? Çarşamba sabahı kampüste buluşup kitabı sana geri verebilirim. Yardımın için şimdiden çok teşekkür ederim!",
+      "rubricCriteria": [
+        {
+          "id": "a2_07_w_c1",
+          "labelUz": "Kamida 50 ta turkcha so‘z va tabiiy murojaat-xayrlashuv mavjud",
+          "labelRu": "Минимум 50 турецких слов, естественное приветствие и завершение"
+        },
+        {
+          "id": "a2_07_w_c2",
+          "labelUz": "Imkonsizlik shakli (-(y)ama- / -(y)eme-, «bil» siz!) kamida bir marta xatosiz qo‘llangan",
+          "labelRu": "Форма невозможности (-(y)ama- / -(y)eme-, без «bil») употреблена верно"
+        },
+        {
+          "id": "a2_07_w_c3",
+          "labelUz": "Kamida ikkita muloyim iltimos/ruxsat (-(y)abilir miyim / misin / misiniz) va xushmuomalalik iborasi ishlatilgan",
+          "labelRu": "Использованы не менее двух вежливых просьб с -(y)abil- и формулы вежливости"
+        }
+      ],
+      "explanation": "Namuna matnda «gelemiyorum», «yetişemem» (imkonsizlik), «paylaşabilir misin», «ödünç alabilir miyim», «verebilirim» (imkoniyat/iltimos) hamda «kusura bakma, maalesef, zahmet olmazsa, mümkünse» iboralari tabiiy qo‘llangan.",
+      "explanationRu": "В образце органично соединены формы невозможности («gelemiyorum», «yetişemem»), вежливые просьбы («paylaşabilir misin», «ödünç alabilir miyim») и формулы вежливости."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a2_07_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Ko‘zoynagimni uyda unutdim, doskadagi yozuvlarni hech ko‘ra olmayapman» gapida imkonsizlik qo‘shimchasini noto‘g‘ri yasadi. To‘g‘ri turkcha gapni toping:",
+      "textRu": "Ученик ошибся в форме невозможности во фразе «Я забыл очки дома и совсем не вижу надписи на доске». Выберите правильный вариант:",
+      "sentenceWithError": "Gözlüğümü evde unuttum, tahtadaki yazıları hiç görebilmiyorum.",
+      "options": [
+        "Gözlüğümü evde unuttum, tahtadaki yazıları hiç göremiyorum.",
+        "Gözlüğümü evde unuttum, tahtadaki yazıları hiç görebilemiyorum.",
+        "Gözlüğümü evde unuttum, tahtadaki yazıları hiç görmebiliyorum.",
+        "Gözlüğümü evde unuttum, tahtadaki yazıları hiç göremeyorum."
+      ],
+      "correctIndex": 0,
+      "explanation": "Imkonsizlikda «bil» tushadi va «-eme + yor» da «e» unlisi «i» ga torayadi: gör + eme + yor + um → göremiyorum.",
+      "explanationRu": "В отрицании «bil» выпадает, а перед «-yor» происходит сужение «e → i»: göremiyorum.",
+      "explanations": [
+        "To‘g‘ri! «göremiyorum» — imkonsizlik (-eme) + daralma (e→i) + 1-shaxs (-um).",
+        "«bil» va «-eme» birga ishlatilmaydi, «bil» qismi tushishi shart.",
+        "«görmebiliyorum» shakli turk tilida mavjud emas.",
+        "«-yor» oldidan «e» unlisi «i» ga torayishi shart: «göremeyorum» emas, «göremiyorum»."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a2_07_001",
+      "lemma": "yapabilmek",
+      "pos": "fiil",
+      "uz": "qila olmoq / bajara olmoq",
+      "ru": "мочь сделать, уметь делать",
+      "exampleTr": "Bu ödevi tek başıma yapabilirim ama son kontrol için yardımına ihtiyacım var.",
+      "exampleUz": "Bu vazifani o‘zim yolg‘iz bajara olaman, lekin yakuniy tekshiruv uchun yordamingga muhtojman.",
+      "exampleRu": "Я могу сделать это задание сам, но для финальной проверки мне нужна твоя помощь.",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_002",
+      "lemma": "gelebilmek",
+      "pos": "fiil",
+      "uz": "kela olmoq",
+      "ru": "мочь прийти, приехать",
+      "exampleTr": "Bu akşam çok işim var, maalesef toplantıya gelemiyorum.",
+      "exampleUz": "Bugun kechqurun ishim juda ko‘p, afsuski yig‘ilishga kela olmayapman.",
+      "exampleRu": "Сегодня вечером у меня много дел, к сожалению, я не могу прийти на встречу.",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_003",
+      "lemma": "gidebilmek",
+      "pos": "fiil",
+      "uz": "bora olmoq / keta olmoq",
+      "ru": "мочь пойти, поехать",
+      "exampleTr": "Hafta sonu hava güzel olursa birlikte sahile gidebiliriz.",
+      "exampleUz": "Dam olish kuni havo yaxshi bo‘lsa, birgalikda sohilga bora olamiz.",
+      "exampleRu": "Если на выходных будет хорошая погода, мы можем вместе поехать на побережье.",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_004",
+      "lemma": "alabilmek",
+      "pos": "fiil",
+      "uz": "ola olmoq / sotib ola olmoq",
+      "ru": "мочь взять, купить",
+      "exampleTr": "Pardon, bu boş sandalyeyi yan masaya alabilir miyim?",
+      "exampleUz": "Kechirasiz, bu bo‘sh stulni qo‘shni stolga olsam bo‘ladimi?",
+      "exampleRu": "Простите, могу я взять этот свободный стул к соседнему столику?",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_005",
+      "lemma": "verebilmek",
+      "pos": "fiil",
+      "uz": "bera olmoq",
+      "ru": "мочь дать, передать",
+      "exampleTr": "Bana şu mavi dosyayı bir dakikalığına verebilir misiniz?",
+      "exampleUz": "Menga anavi ko‘k papkani bir daqiqaga bera olasizmi?",
+      "exampleRu": "Не могли бы вы дать мне ту синюю папку на одну минуту?",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_006",
+      "lemma": "söyleyebilmek",
+      "pos": "fiil",
+      "uz": "ayta olmoq",
+      "ru": "мочь сказать",
+      "exampleTr": "En yakın metro istasyonunun nerede olduğunu söyleyebilir misiniz?",
+      "exampleUz": "Eng yaqin metro bekati qayerda ekanini ayta olasizmi?",
+      "exampleRu": "Не подскажете, где находится ближайшая станция метро?",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_007",
+      "lemma": "görebilmek",
+      "pos": "fiil",
+      "uz": "ko‘ra olmoq",
+      "ru": "мочь увидеть",
+      "exampleTr": "Gözlüğümü evde unuttum, tahtadaki küçük yazıları net göremiyorum.",
+      "exampleUz": "Ko‘zoynagimni uyda unutib qoldirdim, doskadagi kichik yozuvlarni aniq ko‘ra olmayapman.",
+      "exampleRu": "Я забыл очки дома и не могу чётко разглядеть мелкие надписи на доске.",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_008",
+      "lemma": "bulabilmek",
+      "pos": "fiil",
+      "uz": "topa olmoq",
+      "ru": "мочь найти",
+      "exampleTr": "Aradığınız eski kitabı belki Beyazıt'taki sahaflarda bulabilirsiniz.",
+      "exampleUz": "Siz qidirayotgan eski kitobni balki Beyazitdagi kitob rastalaridan topa olarsiz.",
+      "exampleRu": "Старую книгу, которую вы ищете, возможно, вы сможете найти у букинистов в Беязыте.",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_009",
+      "lemma": "açabilmek",
+      "pos": "fiil",
+      "uz": "ocha olmoq",
+      "ru": "мочь открыть",
+      "exampleTr": "Oda biraz havasız oldu, pencereyi biraz açabilir miyim?",
+      "exampleUz": "Xona biroz dim bo‘lib qoldi, derazani biroz ochsam bo‘ladimi?",
+      "exampleRu": "В комнате стало немного душно, можно я слегка приоткрою окно?",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_010",
+      "lemma": "kapatabilmek",
+      "pos": "fiil",
+      "uz": "yopa olmoq / o‘chira olmoq",
+      "ru": "мочь закрыть, выключить",
+      "exampleTr": "Dışarıdan çok rüzgâr geliyor, kapıyı kapatabilir misiniz?",
+      "exampleUz": "Tashqaridan juda qattiq shamol kelyapti, eshikni yopa olasizmi?",
+      "exampleRu": "Снаружи сильно дует, не могли бы вы закрыть дверь?",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_011",
+      "lemma": "izin almak",
+      "pos": "fiil",
+      "uz": "ruxsat olmoq / javob so‘ramoq",
+      "ru": "получить разрешение, отпроситься",
+      "exampleTr": "Yarın doktora gitmek için müdürden iki saat izin aldım.",
+      "exampleUz": "Ertaga shifokorga borish uchun mudirdan ikki soatga ruxsat oldim.",
+      "exampleRu": "Я отпросился у директора на два часа, чтобы завтра сходить к врачу.",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_012",
+      "lemma": "izin vermek",
+      "pos": "fiil",
+      "uz": "ruxsat bermoq",
+      "ru": "разрешать, позволять",
+      "exampleTr": "Müze görevlisi içeride flaşla fotoğraf çekmemize izin vermedi.",
+      "exampleUz": "Muzey xodimi ichkarida flesh bilan suratga olishimizga ruxsat bermadi.",
+      "exampleRu": "Сотрудник музея не разрешил нам фотографировать внутри со вспышкой.",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_013",
+      "lemma": "rica etmek",
+      "pos": "fiil",
+      "uz": "iltimos qilmoq",
+      "ru": "вежливо просить",
+      "exampleTr": "Sizden bir bardak sıcak su rica edebilir miyim?",
+      "exampleUz": "Sizdan bir stakan issiq suv iltimos qilsam bo‘ladimi?",
+      "exampleRu": "Могу я попросить у вас стакан горячей воды?",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_014",
+      "lemma": "mümkün",
+      "pos": "sıfat",
+      "uz": "mumkin / imkoni bor",
+      "ru": "возможный",
+      "exampleTr": "Mümkünse randevumu salı sabahına alabilir miyiz?",
+      "exampleUz": "Imkoni bo‘lsa, uchrashuvimni seshanba ertalabga ko‘chira olamizmi?",
+      "exampleRu": "Если возможно, можем ли мы перенести мою запись на утро вторника?",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_015",
+      "lemma": "imkânsız",
+      "pos": "sıfat",
+      "uz": "imkonsiz / ilojsiz",
+      "ru": "невозможный",
+      "exampleTr": "Bu yoğun trafikte on dakikada havaalanına ulaşmak imkânsız.",
+      "exampleUz": "Bu tirbandlikda o‘n daqiqada aeroportga yetib borish imkonsiz.",
+      "exampleRu": "В такой плотной пробке невозможно добраться до аэропорта за десять минут.",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_016",
+      "lemma": "elbette",
+      "pos": "zarf",
+      "uz": "albatta",
+      "ru": "конечно, разумеется",
+      "exampleTr": "Elbette yanıma oturabilirsiniz, burada kimse yok.",
+      "exampleUz": "Albatta yonimga o‘tirishingiz mumkin, bu yerda hech kim yo‘q.",
+      "exampleRu": "Конечно, вы можете сесть рядом со мной, здесь никого нет.",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_017",
+      "lemma": "tabii ki",
+      "pos": "ifade",
+      "uz": "albatta / shubhasiz",
+      "ru": "конечно же, само собой",
+      "exampleTr": "Tabii ki ders notlarımı seninle paylaşabilirim, yarın getiririm.",
+      "exampleUz": "Albatta dars daftarlarimni sen bilan bo‘lisha olaman, ertaga olib kelaman.",
+      "exampleRu": "Конечно же, я могу поделиться с тобой конспектами, завтра принесу.",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_018",
+      "lemma": "maalesef",
+      "pos": "zarf",
+      "uz": "afsuski",
+      "ru": "к сожалению",
+      "exampleTr": "Maalesef yarınki geziye katılamıyorum çünkü ailem ziyarete geliyor.",
+      "exampleUz": "Afsuski, ertangi sayohatga qo‘shila olmayapman, chunki oilam mehmonga kelyapti.",
+      "exampleRu": "К сожалению, я не могу присоединиться к завтрашней поездке, потому что приезжает моя семья.",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_019",
+      "lemma": "özür dilerim",
+      "pos": "ifade",
+      "uz": "uzr so‘rayman / kechirasiz",
+      "ru": "извините, прошу прощения",
+      "exampleTr": "Özür dilerim, sorunuzu tam duyamadım. Biraz daha yüksek sesle sorar mısınız?",
+      "exampleUz": "Uzr so‘rayman, savolingizni to‘liq eshita olmadim. Biroz balandroq ovozda so‘raysizmi?",
+      "exampleRu": "Извините, я не расслышал ваш вопрос. Не могли бы вы спросить чуть громче?",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_020",
+      "lemma": "affedersiniz",
+      "pos": "ünlem",
+      "uz": "kechirasiz (murojaat va uzr)",
+      "ru": "простите, извините",
+      "exampleTr": "Affedersiniz, şu ağır bavulu bagaja koymama yardım edebilir misiniz?",
+      "exampleUz": "Kechirasiz, anavi og‘ir chamadonni yukxonaga qo‘yishimga yordam bera olasizmi?",
+      "exampleRu": "Простите, не могли бы вы помочь мне положить этот тяжёлый чемодан в багажник?",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_021",
+      "lemma": "kusura bakmayın",
+      "pos": "ifade",
+      "uz": "aybga buyurmang / xafa bo‘lmang",
+      "ru": "не обессудьте, извините за беспокойство",
+      "exampleTr": "Kusura bakmayın, sizi geç saatte aradım ama acil bir şey sormam gerekiyordu.",
+      "exampleUz": "Aybga buyurmang, sizga kech payt qo‘ng‘iroq qildim, lekin shoshilinch bir narsa so‘rashim kerak edi.",
+      "exampleRu": "Извините за беспокойство, я позвонил вам так поздно, но мне нужно было срочно кое-что спросить.",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_022",
+      "lemma": "zahmet olmazsa",
+      "pos": "ifade",
+      "uz": "malol kelmasa / qiyin bo‘lmasa",
+      "ru": "если вас не затруднит",
+      "exampleTr": "Zahmet olmazsa tuzu bana uzatabilir misiniz?",
+      "exampleUz": "Malol kelmasa, tuzni menga uzata olasizmi?",
+      "exampleRu": "Если вас не затруднит, передайте, пожалуйста, соль.",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_023",
+      "lemma": "müsaadenizle",
+      "pos": "ifade",
+      "uz": "ruxsatingiz bilan",
+      "ru": "с вашего позволения",
+      "exampleTr": "Müsaadenizle ben şimdi kalkayım, yarın sabah erken uçağım var.",
+      "exampleUz": "Ruxsatingiz bilan men endi turay, ertaga ertalab barvaqt samolyotim bor.",
+      "exampleRu": "С вашего позволения, я уже пойду, завтра утром у меня ранний рейс.",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_024",
+      "lemma": "sakıncası var mı?",
+      "pos": "ifade",
+      "uz": "e’tirozingiz yo‘qmi? / qarshi emasmisiz?",
+      "ru": "вы не возражаете?",
+      "exampleTr": "Telefonumu şarja takmamın sizin için bir sakıncası var mı?",
+      "exampleUz": "Telefonimni quvvatlashga qo‘ysam, sizga hech qanday noqulayligi yo‘qmi?",
+      "exampleRu": "Вы не возражаете, если я поставлю телефон на зарядку?",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_025",
+      "lemma": "yardım etmek",
+      "pos": "fiil",
+      "uz": "yordam bermoq",
+      "ru": "помогать",
+      "exampleTr": "Taşınırken kutuları taşımama yardım edebilir misin?",
+      "exampleUz": "Ko‘chayotganimda qutilarni tashishga menga yordam bera olasanmi?",
+      "exampleRu": "Ты сможешь помочь мне перенести коробки при переезде?",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_026",
+      "lemma": "ödünç almak",
+      "pos": "fiil",
+      "uz": "vaqtincha olib turmoq / qarzga olmoq",
+      "ru": "брать взаймы, одалживать (у кого-л.)",
+      "exampleTr": "Sözlüğünü yarın akşama kadar ödünç alabilir miyim?",
+      "exampleUz": "Lug‘atingni ertaga kechgacha vaqtincha olib tursam bo‘ladimi?",
+      "exampleRu": "Можно мне одолжить твой словарь до завтрашнего вечера?",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_027",
+      "lemma": "ödünç vermek",
+      "pos": "fiil",
+      "uz": "vaqtincha berib turmoq / qarzga bermoq",
+      "ru": "давать взаймы, одалживать (кому-л.)",
+      "exampleTr": "Şemsiyeni bana ödünç verebilir misin? Dışarıda yağmur yağıyor.",
+      "exampleUz": "Soyaboningni menga vaqtincha berib tura olasanmi? Tashqarida yomg‘ir yog‘yapti.",
+      "exampleRu": "Не мог бы ты одолжить мне свой зонт? На улице идёт дождь.",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_028",
+      "lemma": "tekrarlamak",
+      "pos": "fiil",
+      "uz": "takrorlamoq",
+      "ru": "повторять",
+      "exampleTr": "Son cümleyi biraz daha yavaş tekrarlayabilir misiniz?",
+      "exampleUz": "Oxirgi gapni biroz sekinroq takrorlay olasizmi?",
+      "exampleRu": "Не могли бы вы повторить последнее предложение немного медленнее?",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_029",
+      "lemma": "yetişmek",
+      "pos": "fiil",
+      "uz": "ulgurmoq / yetib bormoq",
+      "ru": "успевать, поспевать",
+      "exampleTr": "Koşmazsak saat sekizdeki trene kesinlikle yetişemeyiz.",
+      "exampleUz": "Yugurmasak, soat sakkizdagi poyezdga aniq ulgura olmaymiz.",
+      "exampleRu": "Если мы не побежим, то точно не успеем на восьмичасовой поезд.",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_07_030",
+      "lemma": "kabul etmek",
+      "pos": "fiil",
+      "uz": "qabul qilmoq / rozi bo‘lmoq",
+      "ru": "принимать, соглашаться",
+      "exampleTr": "Çok isterdim ama bu teklifi şu an kabul edemem.",
+      "exampleUz": "Juda xohlardim, lekin bu taklifni hozir qabul qila olmayman.",
+      "exampleRu": "Я бы очень хотел, но сейчас я не могу принять это предложение.",
+      "topic": "Imkoniyat, ruxsat va muloyim iltimos",
+      "cefrLevel": "A2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a2_07_1",
+      "front": "Yapabilmek",
+      "ipa": "[ya-pa-bil-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Qila olmoq / bajara olmoq",
+      "backRu": "Мочь сделать, уметь делать",
+      "example": "Bu ödevi tek başıma yapabilirim.",
+      "exampleUz": "Bu vazifani o‘zim yolg‘iz bajara olaman.",
+      "exampleRu": "Я могу сделать это задание самостоятельно."
+    },
+    {
+      "id": "fc_tr_a2_07_2",
+      "front": "Gelebilmek",
+      "ipa": "[ge-le-bil-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Kela olmoq (inkori: gelememek)",
+      "backRu": "Мочь прийти (отриц.: gelememek)",
+      "example": "Maalesef bu akşam toplantıya gelemiyorum.",
+      "exampleUz": "Afsuski, bugun kechqurun yig‘ilishga kela olmayapman.",
+      "exampleRu": "К сожалению, сегодня вечером я не могу прийти на встречу."
+    },
+    {
+      "id": "fc_tr_a2_07_3",
+      "front": "İzin almak",
+      "ipa": "[i-ZİN al-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Ruxsat olmoq / javob so‘ramoq",
+      "backRu": "Получить разрешение, отпроситься",
+      "example": "Doktora gitmek için hocadan iki saat izin aldım.",
+      "exampleUz": "Shifokorga borish uchun ustozdan ikki soatga ruxsat oldim.",
+      "exampleRu": "Я отпросился у преподавателя на два часа, чтобы пойти к врачу."
+    },
+    {
+      "id": "fc_tr_a2_07_4",
+      "front": "Rica etmek",
+      "ipa": "[ri-CA et-mek]",
+      "partOfSpeech": "fiil",
+      "backUz": "Iltimos qilmoq",
+      "backRu": "Вежливо просить",
+      "example": "Sizden bir bardak sıcak su rica edebilir miyim?",
+      "exampleUz": "Sizdan bir stakan issiq suv iltimos qilsam bo‘ladimi?",
+      "exampleRu": "Могу я попросить у вас стакан горячей воды?"
+    },
+    {
+      "id": "fc_tr_a2_07_5",
+      "front": "Zahmet olmazsa",
+      "ipa": "[zah-MET OL-maz-sa]",
+      "partOfSpeech": "ifade",
+      "backUz": "Malol kelmasa / qiyin bo‘lmasa",
+      "backRu": "Если вас не затруднит",
+      "example": "Zahmet olmazsa kapıyı kapatabilir misiniz?",
+      "exampleUz": "Malol kelmasa, eshikni yopa olasizmi?",
+      "exampleRu": "Если вас не затруднит, закройте, пожалуйста, дверь."
+    },
+    {
+      "id": "fc_tr_a2_07_6",
+      "front": "Müsaadenizle",
+      "ipa": "[mü-sa-a-de-NİZ-le]",
+      "partOfSpeech": "ifade",
+      "backUz": "Ruxsatingiz bilan",
+      "backRu": "С вашего позволения",
+      "example": "Müsaadenizle ben şimdi derse geçeyim.",
+      "exampleUz": "Ruxsatingiz bilan men endi darsga o‘tay.",
+      "exampleRu": "С вашего позволения, я сейчас пойду на занятие."
+    },
+    {
+      "id": "fc_tr_a2_07_7",
+      "front": "Ödünç almak",
+      "ipa": "[ö-DÜNÇ al-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Vaqtincha olib turmoq / qarzga olmoq",
+      "backRu": "Одалживать, брать на время",
+      "example": "Sözlüğünü yarına kadar ödünç alabilir miyim?",
+      "exampleUz": "Lug‘atingni ertagacha vaqtincha olib tursam bo‘ladimi?",
+      "exampleRu": "Можно я одолжу твой словарь до завтра?"
+    },
+    {
+      "id": "fc_tr_a2_07_8",
+      "front": "Yetişmek",
+      "ipa": "[ye-tiş-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Ulgurmoq / vaqtida yetib bormoq",
+      "backRu": "Успевать ко времени",
+      "example": "Hızlı yürümezsek son otobüse yetişemeyiz.",
+      "exampleUz": "Tez yurmasak, oxirgi avtobusga ulgura olmaymiz.",
+      "exampleRu": "Если не пойдём быстро, мы не успеем на последний автобус."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a2_07_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emel: Yarın akşamki kitap kulübüne sen de gelebilir misin?",
+        "Ahmet: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Taklifni muloyim rad etib, boshqa kunni taklif qiluvchi eng tabiiy turkcha javobni tanlang:",
+      "textRu": "Выберите наиболее естественный вежливый отказ с предложением другого времени:",
+      "options": [
+        "Hayır, gelebilmiyorum, beni bir daha çağırma.",
+        "Çok isterdim ama maalesef yarın gelemiyorum. Mümkünse cumartesi buluşabilir miyiz?",
+        "Elbette gelemiyorum çünkü hiç sakıncası yok.",
+        "Tabii ki kabul edemem, param yetişmiyor."
+      ],
+      "correctIndex": 1,
+      "explanation": "«Çok isterdim ama maalesef yarın gelemiyorum» — eng tabiiy muloyim rad etish qolipi, ketidan «Mümkünse... buluşabilir miyiz?» bilan muqobil vaqt taklif qilinadi.",
+      "explanationRu": "«Çok isterdim ama maalesef yarın gelemiyorum» — естественный мягкий отказ с вежливым альтернативным предложением.",
+      "explanations": [
+        "«gelebilmiyorum» grammatik xato (to‘g‘risi: gelemiyorum), ohangi ham qo‘pol.",
+        "To‘g‘ri! Muloyim uzr, to‘g‘ri -(y)ama- shakli va «mümkünse + -(y)abilir miyiz?» to‘liq mos.",
+        "«Elbette» (albatta) va «gelemiyorum» (kela olmayapman) ma’no jihatidan zid.",
+        "«Tabii ki» rozilik bildiradi, «param yetişmiyor» esa xato fe’l (pul uchun «yetmiyor»)."
+      ]
+    },
+    {
+      "id": "q_tr_a2_07_m2",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni to‘g‘ri tartibda joylashtirib muloyim iltimos tuzing («Malol kelmasa, derazani biroz ocha olasizmi?»):",
+      "textRu": "Расставьте слова в правильном порядке для вежливой просьбы («Если не затруднит, не могли бы вы слегка открыть окно?»):",
+      "orderedTokens": [
+        "Zahmet",
+        "olmazsa",
+        "pencereyi",
+        "biraz",
+        "açabilir",
+        "misiniz"
+      ],
+      "acceptedAnswers": [
+        "Zahmet olmazsa pencereyi biraz açabilir misiniz?",
+        "Zahmet olmazsa pencereyi biraz açabilir misiniz"
+      ],
+      "explanation": "Muloyim kirish iborasi (Zahmet olmazsa) + aniq to‘ldiruvchi (pencereyi) + ravish (biraz) + imkoniyat fe’li va so‘roq yuklamasi (açabilir misiniz).",
+      "explanationRu": "Вежливый оборот (Zahmet olmazsa) + дополнение (pencereyi) + наречие (biraz) + глагол с -(y)abil- и вопросительной частицей (açabilir misiniz).",
+      "wrongFeedback": "«Zahmet olmazsa» gap boshida, «açabilir misiniz» esa gap oxirida kelishi kerak.",
+      "wrongFeedbackRu": "«Zahmet olmazsa» ставится в начале, а «açabilir misiniz» — в конце предложения."
+    },
+    {
+      "id": "q_tr_a2_07_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Yalancı eş değer sinovi: «Tez yurmasak, soat sakkizdagi poyezdga ulgura olmaymiz» gapining to‘g‘ri turkcha tarjimasi qaysi?",
+      "textRu": "Проверка ложных друзей: какой турецкий перевод точно передаёт фразу «Если мы не пойдём быстро, не успеем на восьмичасовой поезд»?",
+      "options": [
+        "Hızlı yürümezsek saat sekizdeki trene kesinlikle yetemeyiz.",
+        "Hızlı yürümezsek saat sekizdeki trene kesinlikle yetişebiliriz.",
+        "Hızlı yürümezsek saat sekizdeki trene kesinlikle yetişemeyiz.",
+        "Hızlı yürümezsek saat sekizdeki trene kesinlikle yetişebilmemiz."
+      ],
+      "correctIndex": 2,
+      "explanation": "Vaqtida ulgurmoq = «yetişmek»; 1-shaxs ko‘plik imkonsizlik = «yetişemeyiz» (yetiş + eme + y + iz).",
+      "explanationRu": "Успевать ко времени — «yetişmek»; отрицательная форма возможности для «мы» — «yetişemeyiz».",
+      "explanations": [
+        "«yetmek» yetarli bo‘lmoq ma’nosini beradi; poyezdga ulgurish uchun «yetişmek» kerak.",
+        "«yetişebiliriz» tasdiq shakli («ulgura olamiz»), gap esa inkor («ulgura olmaymiz»).",
+        "To‘g‘ri! «yetişemeyiz» ham fe’l tanlovi, ham -(y)ama- grammatikasi jihatidan aniq.",
+        "«yetişebilmemiz» imkonsizlik fe’l kesimi emas (noto‘g‘ri yasalma)."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a2_07_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Kechirasiz, oxirgi gapni biroz sekinroq takrorlay olasizmi?» gapida unli bilan tugagan «tekrarla-» fe’li qaysi shaklda to‘g‘ri yozilgan?",
+    "textRu": "Закрепление: выберите правильную форму глагола «tekrarla-» (на гласную) для просьбы «Извините, не могли бы вы повторить последнее предложение чуть медленнее?»:",
+    "options": [
+      "Özür dilerim, son cümleyi biraz daha yavaş tekrarlaabilir misiniz?",
+      "Özür dilerim, son cümleyi biraz daha yavaş tekrarlayabilir misiniz?",
+      "Özür dilerim, son cümleyi biraz daha yavaş tekrarlayebil misiniz?",
+      "Özür dilerim, son cümleyi biraz daha yavaş tekrarlamabilir misiniz?"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unli bilan tugagan fe’llardan keyin «y» bog‘lovchi undoshi qo‘shiladi va qalin «a» unlisi «-abil» talab qiladi: tekrarla + y + abil + ir misiniz → tekrarlayabilir misiniz?",
+    "explanationRu": "После основы на гласную вставляется «y», а твёрдая «a» требует «-abil»: tekrarlayabilir misiniz?",
+    "explanations": [
+      "Ikki unli yonma-yon kelmaydi: «tekrarla-» va «-abil» orasida «y» bog‘lovchisi shart.",
+      "To‘g‘ri! «tekrarla + y + abilir misiniz?» unli uyg‘unligi va «y» qoidasiga to‘liq mos.",
+      "«tekrarla-» qalin «a» bilan tugaydi (-abil, -ebil emas) va geniş zaman «-ir» tushib qolgan.",
+      "«tekrarlamabilir» noto‘g‘ri shakl bo‘lib, iltimos tasdiq «-(y)abilir misiniz?» bilan tuziladi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "yetişmek",
+      "turkishMeaningUz": "vaqtida ulgurmoq / yetib bormoq (poyezdga, darsga)",
+      "turkishMeaningRu": "успевать ко времени (на поезд, к сроку)",
+      "uzbekLookalike": "yetishmoq (pul/vaqt yetishmoq)",
+      "uzbekMeaning": "yetarli bo‘lmoq (TR: yetmek — «Param yetmiyor»)",
+      "exampleTr": "Hızlı yürümezsek saat sekizdeki trene yetişemeyiz."
+    },
+    {
+      "turkish": "kusura bakmayın",
+      "turkishMeaningUz": "aybga buyurmang / xafa bo‘lmang (kundalik uzr)",
+      "turkishMeaningRu": "извините за беспокойство, не обессудьте",
+      "uzbekLookalike": "qusur",
+      "uzbekMeaning": "nuqson, kamchilik (TRda «kusura bakmayın» oddiy xushmuomala uzr)",
+      "exampleTr": "Kusura bakmayın, sizi geç saatte aradım ama acil bir şey sormam gerekiyordu."
+    }
+  ],
+  "coversAuditGaps": [
+    "Ability, permission, and polite request modality -(y)abil-/-(y)ebil- across tenses (yapabilirim, yapabilir miyim?, yapabilir misiniz?)",
+    "Impossibility negation -(y)ama-/-(y)eme- with bil-deletion and vowel narrowing before -iyor (gelemiyorum, göremiyorum, kabul edemem)",
+    "Everyday Turkish politeness formulas and soft refusal strategies (zahmet olmazsa, müsaadenizle, sakıncası var mı?, maalesef)"
+  ],
+  "culturalNoteUz": "Turkiyada iltimos qilganda buyruq mayli («Kapıyı kapatın!») o‘rniga deyarli har doim «-(y)abilir misiniz?» («Kapıyı kapatabilir misiniz?») ishlatiladi. Rad javobi berishda ham «Çok isterdim ama maalesef...» deb yumshatish odob belgisi hisoblanadi.",
+  "culturalNoteRu": "В Турции в повседневных просьбах вместо прямого императива («Kapıyı kapatın!») почти всегда используют «-(y)abilir misiniz?». При отказе принято смягчать ответ оборотом «Çok isterdim ama maalesef...».",
+  "reviewStatus": "published"
+}

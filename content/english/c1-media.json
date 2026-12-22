@@ -1,0 +1,534 @@
+{
+  "schemaVersion": 1,
+  "courseId": "course_eng_01",
+  "cefrLevel": "C1",
+  "language": "en",
+  "reviewStatus": "approved",
+  "sampleRate": 22050,
+  "channels": 1,
+  "sampleWidthBytes": 2,
+  "svgSourceDir": "content/english/svg/c1",
+  "copySvgToWeb": false,
+  "webOutputDir": "public/lesson-media/english/c1",
+  "flutterOutputDir": "mobile/assets/lesson_media/english/c1",
+  "audio": [
+    {
+      "id": "media_eng_c1_m1_seminar_dialogue",
+      "lessonId": "lesson_eng_c1_m1_seminar",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c1-m1-seminar-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/c1/c1-m1-seminar-dialogue.wav",
+      "posterImage": "/lesson-media/english/c1/c1-m1-seminar-hall.png",
+      "posterAltUz": "Universitet seminari minbari, tovuş tölqinlari va tinglovçilar tasviri",
+      "posterAltRu": "Трибуна университетского семинара, звуковые волны и аудитория",
+      "titleUz": "C1 Seminar: Yaşirin şubha va inversiya",
+      "titleRu": "Семинар C1: скрытый скепсис и инверсия",
+      "transcript": "Professor: Rarely have we seen a curriculum trial claim universal gains without controlling for prior tutoring. The headline figures are intriguing, though one might question the sample size.\nDiscussant: Not only did the authors omit rural schools, they also relied on self-reported study hours. I would suggest the panel treat the projections as tentative.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Professor",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "Rarely have we seen a curriculum trial claim universal gains without controlling for prior tutoring. The headline figures are intriguing, though one might question the sample size.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Discussant",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": 0,
+          "text": "Not only did the authors omit rural schools, they also relied on self-reported study hours. I would suggest the panel treat the projections as tentative."
+        }
+      ],
+      "durationSeconds": 19.597
+    },
+    {
+      "id": "media_eng_c1_m1_tentative",
+      "lessonId": "lesson_eng_c1_m1_seminar",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c1-m1-tentative.wav",
+      "canonicalSource": "/lesson-media/english/c1/c1-m1-tentative.wav",
+      "titleUz": "Talaffuz: tentative",
+      "titleRu": "Произношение: tentative",
+      "transcript": "tentative",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "tentative"
+        }
+      ],
+      "durationSeconds": 1.596
+    },
+    {
+      "id": "media_eng_c1_m1_caveat",
+      "lessonId": "lesson_eng_c1_m1_seminar",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c1-m1-caveat.wav",
+      "canonicalSource": "/lesson-media/english/c1/c1-m1-caveat.wav",
+      "titleUz": "Talaffuz: caveat",
+      "titleRu": "Произношение: caveat",
+      "transcript": "caveat",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": 0,
+          "text": "caveat"
+        }
+      ],
+      "durationSeconds": 1.626
+    },
+    {
+      "id": "media_eng_c1_m1_implicit",
+      "lessonId": "lesson_eng_c1_m1_seminar",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c1-m1-implicit.wav",
+      "canonicalSource": "/lesson-media/english/c1/c1-m1-implicit.wav",
+      "titleUz": "Talaffuz: implicit",
+      "titleRu": "Произношение: implicit",
+      "transcript": "implicit",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "implicit"
+        }
+      ],
+      "durationSeconds": 1.591
+    },
+    {
+      "id": "media_eng_c1_m1_substantiate",
+      "lessonId": "lesson_eng_c1_m1_seminar",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c1-m1-substantiate.wav",
+      "canonicalSource": "/lesson-media/english/c1/c1-m1-substantiate.wav",
+      "titleUz": "Talaffuz: substantiate",
+      "titleRu": "Произношение: substantiate",
+      "transcript": "substantiate",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": 0,
+          "text": "substantiate"
+        }
+      ],
+      "durationSeconds": 1.643
+    },
+    {
+      "id": "media_eng_c1_u1_cp_dialogue",
+      "lessonId": "lesson_eng_c1_u1_checkpoint",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c1-u1-cp-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/c1/c1-u1-cp-dialogue.wav",
+      "posterImage": "/lesson-media/english/c1/c1-m1-seminar-hall.png",
+      "posterAltUz": "Akademik seminar muhokamasi sahnasi",
+      "posterAltRu": "Сцена академического семинара",
+      "titleUz": "C1 1-bölim sinovi: Ma’ruza ohangini baholaş",
+      "titleRu": "Проверка раздела 1 C1: оценка тона доклада",
+      "transcript": "Reviewer: The proposal reads smoothly on the surface; nevertheless, scarcely does it address data privacy once third-party plugins are enabled.\nChair: Agreed. It is essential that the research team submit an updated governance annex before ethics clearance.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Reviewer",
+          "voice": "en-AU-NatashaNeural",
+          "rate": 0,
+          "text": "The proposal reads smoothly on the surface; nevertheless, scarcely does it address data privacy once third-party plugins are enabled.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Chair",
+          "voice": "en-US-AndrewMultilingualNeural",
+          "rate": 0,
+          "text": "Agreed. It is essential that the research team submit an updated governance annex before ethics clearance."
+        }
+      ],
+      "durationSeconds": 15.262
+    },
+    {
+      "id": "media_eng_c1_m2_proposal_dialogue",
+      "lessonId": "lesson_eng_c1_m2_proposal",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c1-m2-proposal-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/c1/c1-m2-proposal-dialogue.wav",
+      "posterImage": "/lesson-media/english/c1/c1-m2-proposal-blueprint.png",
+      "posterAltUz": "Loyiha çizmasi, xavf matritsasi va samaradorlik halqasi",
+      "posterAltRu": "Чертёж проекта, матрица рисков и индикатор результата",
+      "titleUz": "C1 Loyiha taklifi: Manbalar sintezi va xavflar",
+      "titleRu": "Проектное предложение C1: синтез и риски",
+      "transcript": "Lead: Rapid expansion of cold-chain storage is expected to cut post-harvest loss by a third, yet grid instability remains a critical risk.\nEngineer: To mitigate that exposure, hybrid battery backup is proposed for each regional hub, ensuring uninterrupted refrigeration during peak load.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Lead",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": 0,
+          "text": "Rapid expansion of cold-chain storage is expected to cut post-harvest loss by a third, yet grid instability remains a critical risk.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Engineer",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "To mitigate that exposure, hybrid battery backup is proposed for each regional hub, ensuring uninterrupted refrigeration during peak load."
+        }
+      ],
+      "durationSeconds": 16.359
+    },
+    {
+      "id": "media_eng_c1_m2_mitigate",
+      "lessonId": "lesson_eng_c1_m2_proposal",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c1-m2-mitigate.wav",
+      "canonicalSource": "/lesson-media/english/c1/c1-m2-mitigate.wav",
+      "titleUz": "Talaffuz: mitigate",
+      "titleRu": "Произношение: mitigate",
+      "transcript": "mitigate",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": 0,
+          "text": "mitigate"
+        }
+      ],
+      "durationSeconds": 1.684
+    },
+    {
+      "id": "media_eng_c1_m2_viability",
+      "lessonId": "lesson_eng_c1_m2_proposal",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c1-m2-viability.wav",
+      "canonicalSource": "/lesson-media/english/c1/c1-m2-viability.wav",
+      "titleUz": "Talaffuz: viability",
+      "titleRu": "Произношение: viability",
+      "transcript": "viability",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "viability"
+        }
+      ],
+      "durationSeconds": 1.591
+    },
+    {
+      "id": "media_eng_c1_m2_allocation",
+      "lessonId": "lesson_eng_c1_m2_proposal",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c1-m2-allocation.wav",
+      "canonicalSource": "/lesson-media/english/c1/c1-m2-allocation.wav",
+      "titleUz": "Talaffuz: allocation",
+      "titleRu": "Произношение: allocation",
+      "transcript": "allocation",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": 0,
+          "text": "allocation"
+        }
+      ],
+      "durationSeconds": 1.734
+    },
+    {
+      "id": "media_eng_c1_m2_contingency",
+      "lessonId": "lesson_eng_c1_m2_proposal",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c1-m2-contingency.wav",
+      "canonicalSource": "/lesson-media/english/c1/c1-m2-contingency.wav",
+      "titleUz": "Talaffuz: contingency",
+      "titleRu": "Произношение: contingency",
+      "transcript": "contingency",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "contingency"
+        }
+      ],
+      "durationSeconds": 1.587
+    },
+    {
+      "id": "media_eng_c1_u2_cp_dialogue",
+      "lessonId": "lesson_eng_c1_u2_checkpoint",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c1-u2-cp-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/c1/c1-u2-cp-dialogue.wav",
+      "posterImage": "/lesson-media/english/c1/c1-m2-proposal-blueprint.png",
+      "posterAltUz": "Loyiha çizmasi va xavf matritsasi",
+      "posterAltRu": "Чертёж и матрица рисков проекта",
+      "titleUz": "C1 2-bölim sinovi: Byudjet va xavf tahlili",
+      "titleRu": "Проверка раздела 2 C1: бюджет и риски",
+      "transcript": "Director: Delayed procurement is widely believed to have inflated phase-one costs. What contingency does option B provide?\nPlanner: Option B introduces staggered vendor milestones, which caps overrun risk at five percent without delaying launch.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Director",
+          "voice": "en-GB-HollieNeural",
+          "rate": 0,
+          "text": "Delayed procurement is widely believed to have inflated phase-one costs. What contingency does option B provide?",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Planner",
+          "voice": "en-AU-WilliamMultilingualNeural",
+          "rate": 0,
+          "text": "Option B introduces staggered vendor milestones, which caps overrun risk at five percent without delaying launch."
+        }
+      ],
+      "durationSeconds": 14.266
+    },
+    {
+      "id": "media_eng_c1_m3_audience_dialogue",
+      "lessonId": "lesson_eng_c1_m3_audience",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c1-m3-audience-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/c1/c1-m3-audience-dialogue.wav",
+      "posterImage": "/lesson-media/english/c1/c1-m3-audience-prism.png",
+      "posterAltUz": "Bitta signalni uç alohida auditoriya yönalişiga ajratuvçi prizma",
+      "posterAltRu": "Призма, разделяющая один сигнал на три аудитории",
+      "titleUz": "C1 Auditoriyaga moslaşuv: Mutaxassis va omma",
+      "titleRu": "Адаптация под аудиторию C1",
+      "transcript": "Editor: For clinicians, keep the statistical confidence interval. For parents, however, lead with one clear takeaway: what changes at school next Monday?\nAuthor: Good call. Complex though the underlying model is, the executive brief should translate jargon into everyday decisions.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Editor",
+          "voice": "en-US-BrianMultilingualNeural",
+          "rate": 0,
+          "text": "For clinicians, keep the statistical confidence interval. For parents, however, lead with one clear takeaway: what changes at school next Monday?",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Author",
+          "voice": "en-GB-HollieNeural",
+          "rate": 0,
+          "text": "Good call. Complex though the underlying model is, the executive brief should translate jargon into everyday decisions."
+        }
+      ],
+      "durationSeconds": 18.215
+    },
+    {
+      "id": "media_eng_c1_m3_calibrate",
+      "lessonId": "lesson_eng_c1_m3_audience",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c1-m3-calibrate.wav",
+      "canonicalSource": "/lesson-media/english/c1/c1-m3-calibrate.wav",
+      "titleUz": "Talaffuz: calibrate",
+      "titleRu": "Произношение: calibrate",
+      "transcript": "calibrate",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-US-BrianMultilingualNeural",
+          "rate": 0,
+          "text": "calibrate"
+        }
+      ],
+      "durationSeconds": 1.642
+    },
+    {
+      "id": "media_eng_c1_m3_distill",
+      "lessonId": "lesson_eng_c1_m3_audience",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c1-m3-distill.wav",
+      "canonicalSource": "/lesson-media/english/c1/c1-m3-distill.wav",
+      "titleUz": "Talaffuz: distill",
+      "titleRu": "Произношение: distill",
+      "transcript": "distill",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-GB-HollieNeural",
+          "rate": 0,
+          "text": "distill"
+        }
+      ],
+      "durationSeconds": 1.634
+    },
+    {
+      "id": "media_eng_c1_m3_jargon",
+      "lessonId": "lesson_eng_c1_m3_audience",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c1-m3-jargon.wav",
+      "canonicalSource": "/lesson-media/english/c1/c1-m3-jargon.wav",
+      "titleUz": "Talaffuz: jargon",
+      "titleRu": "Произношение: jargon",
+      "transcript": "jargon",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-US-BrianMultilingualNeural",
+          "rate": 0,
+          "text": "jargon"
+        }
+      ],
+      "durationSeconds": 1.619
+    },
+    {
+      "id": "media_eng_c1_m3_salient",
+      "lessonId": "lesson_eng_c1_m3_audience",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c1-m3-salient.wav",
+      "canonicalSource": "/lesson-media/english/c1/c1-m3-salient.wav",
+      "titleUz": "Talaffuz: salient",
+      "titleRu": "Произношение: salient",
+      "transcript": "salient",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-GB-HollieNeural",
+          "rate": 0,
+          "text": "salient"
+        }
+      ],
+      "durationSeconds": 1.642
+    },
+    {
+      "id": "media_eng_c1_exit_dialogue",
+      "lessonId": "lesson_eng_c1_exit",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c1-exit-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/c1/c1-exit-dialogue.wav",
+      "posterImage": "/lesson-media/english/c1/c1-m3-audience-prism.png",
+      "posterAltUz": "C1 yakuniy sinov prizmasi",
+      "posterAltRu": "Призма итогового теста C1",
+      "titleUz": "C1 Çiqiş sinovi: Ilmiy kengaş muhokamasi",
+      "titleRu": "Итоговый тест C1: дискуссия совета",
+      "transcript": "Panelist: Compelling though the urban water savings appear, little did the initial press release reveal about agricultural trade-offs downstream.\nModerator: Precisely. The board recommends that the final briefing synthesize both datasets and tailor a plain-language summary for regional farmers.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Panelist",
+          "voice": "en-AU-WilliamMultilingualNeural",
+          "rate": 0,
+          "text": "Compelling though the urban water savings appear, little did the initial press release reveal about agricultural trade-offs downstream.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Moderator",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": 0,
+          "text": "Precisely. The board recommends that the final briefing synthesize both datasets and tailor a plain-language summary for regional farmers."
+        }
+      ],
+      "durationSeconds": 15.211
+    }
+  ],
+  "images": [
+    {
+      "id": "img_eng_c1_m1_seminar",
+      "lessonId": "lesson_eng_c1_m1_seminar",
+      "kind": "image",
+      "language": "en",
+      "reviewStatus": "approved",
+      "svgFilename": "c1-m1-seminar-hall.svg",
+      "filename": "c1-m1-seminar-hall.png",
+      "canonicalSource": "/lesson-media/english/c1/c1-m1-seminar-hall.png",
+      "width": 800,
+      "height": 600,
+      "altUz": "Universitet seminari minbari, tovuş tölqinlari va tinglovçilar tasviri",
+      "altRu": "Трибуна университетского семинара, звуковые волны и аудитория"
+    },
+    {
+      "id": "img_eng_c1_m2_proposal",
+      "lessonId": "lesson_eng_c1_m2_proposal",
+      "kind": "image",
+      "language": "en",
+      "reviewStatus": "approved",
+      "svgFilename": "c1-m2-proposal-blueprint.svg",
+      "filename": "c1-m2-proposal-blueprint.png",
+      "canonicalSource": "/lesson-media/english/c1/c1-m2-proposal-blueprint.png",
+      "width": 800,
+      "height": 600,
+      "altUz": "Loyiha çizmasi, xavf matritsasi va samaradorlik halqasi",
+      "altRu": "Чертёж проекта, матрица рисков и индикатор результата"
+    },
+    {
+      "id": "img_eng_c1_m3_audience",
+      "lessonId": "lesson_eng_c1_m3_audience",
+      "kind": "image",
+      "language": "en",
+      "reviewStatus": "approved",
+      "svgFilename": "c1-m3-audience-prism.svg",
+      "filename": "c1-m3-audience-prism.png",
+      "canonicalSource": "/lesson-media/english/c1/c1-m3-audience-prism.png",
+      "width": 800,
+      "height": 600,
+      "altUz": "Bitta signalni uç alohida auditoriya yönalişiga ajratuvçi prizma",
+      "altRu": "Призма, разделяющая один сигнал на три аудитории"
+    }
+  ]
+}

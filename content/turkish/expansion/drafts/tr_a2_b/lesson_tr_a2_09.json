@@ -1,0 +1,993 @@
+{
+  "id": "lesson_tr_a2_09",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "A2",
+  "estimatedMinutes": 22,
+  "episodeTitle": "9-qism · Klinikada ko‘rik va bo‘g‘in tushishi",
+  "title": "Bo‘g‘in tushishi (ünlü düşmesi: ağız→ağzım, burun→burnum, şehir→şehre) va tana/salomatlik",
+  "titleRu": "Выпадение гласной (ünlü düşmesi: ağız→ağzım, burun→burnum, şehir→şehre), тело и здоровье",
+  "summary": "Ikki bo‘g‘inli otlarga unli bilan boshlanuvchi qo‘shimcha qo‘shilganda 2-bo‘g‘indagi tor unlining tushishi (ünlü düşmesi: ağzım, burnum, omzum, göğsüm, şehre, vaktim) hamda tana a’zolari va klinika leksikasi.",
+  "summaryRu": "Закон выпадения узкой гласной второго слога перед гласным аффиксом (ünlü düşmesi: ağzım, burnum, omzum, göğsüm, şehre, vaktim), названия частей тела и лексика поликлиники.",
+  "canDoUz": "Unli tushishiga uchraydigan tana a’zolari va kundalik otlarni (ağzım, burnum, boynum, omzum, göğsüm, şehre, ismim) xatosiz turlay olaman hamda klinikada shikoyatlarimni aniq ayta olaman.",
+  "canDoRu": "Могу безошибочно изменять слова с выпадением гласной (ağzım, burnum, boynum, omzum, göğsüm, şehre, ismim) и точно описывать симптомы врачу в клинике.",
+  "sceneVisualId": "scene_hospital_clinic",
+  "sceneVisualAltUz": "Zamonaviy tibbiy klinikada shifokorning bemorni ko‘rikdan o‘tkazishi va salomatlik bo‘yicha maslahat berishi.",
+  "sceneVisualAltRu": "Осмотр пациента врачом в современной клинике и обсуждение симптомов и рекомендаций.",
+  "hookUz": "Klinikada shifokorga «Burnim bitgan, bo‘ynim qotib qoldi, o‘ng yelkam og‘riyapti» demoqchisiz. Nega turk tilida «burunum» emas «burnum», «omuzum» emas «omzum», «ağızım» emas «ağzım» deyiladi? Bugun ünlü düşmesi qoidasi va salomatlik lug‘atini o‘zlashtiramiz!",
+  "hookRu": "На приёме у врача нужно сказать: «У меня заложен нос, затекла шея и болит правое плечо». Почему в турецком говорят «burnum», «omzum» и «ağzım», а не «burunum» и «omuzum»? Изучим закон ünlü düşmesi и лексику здоровья!",
+  "dialogueAudioId": "audio_tr_a2_09",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Hoş geldiniz Ahmet Bey, geçmiş olsun! Bugün şikâyetiniz nedir, kendinizi nasıl hissediyorsunuz?",
+      "uz": "Xush kelibsiz, Ahmet bey, salomat bo‘ling! Bugun shikoyatingiz nima, o‘zingizni qanday his qilyapsiz?",
+      "ru": "Добро пожаловать, Ахмет-бей, поправляйтесь! На что вы сегодня жалуетесь, как себя чувствуете?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Teşekkür ederim Doktor Hanım. Dün soğukta fazla yürüdüm, galiba biraz üşüttüm. Sabahtan beri burnum tamamen tıkalı ve sürekli hapşırıyorum.",
+      "uz": "Rahmat, doktor xonim. Kecha sovuqda ko‘p yurdim, chamasi biroz shamolladim. Ertalabdan beri burnim butunlay bitib qolgan va tinmay aksiryapman.",
+      "ru": "Спасибо, доктор. Вчера я долго гулял на холоде, кажется, немного простудился. С утра нос совсем заложен и я постоянно чихаю."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Anlıyorum, biraz nezle olmuşsunuz. Lütfen ağzınızı genişçe açın, boğazınıza bakayım. Başka bir yerinizde ağrı var mı?",
+      "uz": "Tushunaman, biroz tumov bo‘libsiz. Iltimos, og‘zingizni kengroq oching, tomog‘ingizni ko‘ray. Boshqa biror joyingizda og‘riq bormi?",
+      "ru": "Понятно, у вас небольшой насморк. Пожалуйста, широко откройте рот, я посмотрю горло. Где-нибудь ещё болит?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Evet, bütün gün bilgisayar başında oturduğum için boynum tutuldu ve sağ omzum da hafifçe ağrıyor.",
+      "uz": "Ha, kun bo‘yi kompyuter oldida o‘tirganim uchun bo‘ynim qotib qoldi va o‘ng yelkam ham biroz og‘riyapti.",
+      "ru": "Да, из-за того что я весь день сидел за компьютером, у меня затекла шея и слегка болит правое плечо."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Şimdi alnınıza dokunayım, hafif ateşiniz var gibi. Bir de stetoskopla göğsünüzü ve sırtınızı dinleyeceğim, derin nefes alın lütfen.",
+      "uz": "Hozir peshonangizga qo‘l tegizay, yengil isitmangiz borga o‘xshaydi. Yana stetoskop bilan ko‘kragingiz va orqangizni eshitaman, iltimos chuqur nafas oling.",
+      "ru": "Сейчас потрогаю ваш лоб, похоже, есть небольшая температура. Ещё послушаю стетоскопом грудь и спину, сделайте глубокий вдох."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Buyurun Doktor Hanım. Geçen hafta belim de biraz ağrıyordu ama dinlenince geçti. Kalp atışım normal mi?",
+      "uz": "Marhamat, doktor xonim. O‘tgan hafta belim ham biroz og‘riyotgan edi, lekin dam olgach o‘tib ketdi. Yurak urishim me’yoridami?",
+      "ru": "Пожалуйста, доктор. На прошлой неделе у меня ещё немного болела поясница, но после отдыха прошла. Сердцебиение в норме?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Evet, kalbiniz ve ciğerleriniz çok temiz, tansiyonunuz da gayet normal. Şimdi aklıma geldi, midenizle ilgili bir sorununuz var mı?",
+      "uz": "Ha, yuragingiz va o‘pkangiz juda toza, qon bosimingiz ham ancha me’yorida. Hozir esimga keldi, oshqozoningiz bilan bog‘liq muammongiz bormi?",
+      "ru": "Да, сердце и лёгкие совершенно чистые, давление тоже в норме. Кстати, мне пришло в голову: с желудком у вас нет проблем?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Hayır, midem rahat ama geçen ay merdivenden inerken ayak bileğimi burkmuştum, o hâlâ bazen sızlıyor.",
+      "uz": "Yo‘q, oshqozonim tinch, lekin o‘tgan oy zinadan tushayotib oyoq to‘pig‘imni qayirib olgan edim, u hanuzgacha ba’zan zirqiraydi.",
+      "ru": "Нет, желудок в порядке, но в прошлом месяце я подвернул щиколотку на лестнице, и она до сих пор иногда ноет."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Onun için röntgen filmini ortopedi bölümüne gösterebilirsiniz. Size şimdilik hafif bir şurup ve burun spreyi yazıyorum; benim iznim olmadan antibiyotik kullanmayın.",
+      "uz": "Buning uchun rentgen suratini ortopediya bo‘limiga ko‘rsatishingiz mumkin. Sizga hozircha yengil sirop va burun spreyi yozaman; mening ruxsatimsiz antibiotik ichmang.",
+      "ru": "По этому поводу покажите рентгеновский снимок в отделении ортопедии. Пока я выпишу лёгкий сироп и спрей для носа; не принимайте антибиотики без моего разрешения."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Çok teşekkür ederim Doktor Hanım, isminizi ve tavsiyelerinizi not aldım. İlaçlarımı düzenli içip birkaç günde iyileşeceğim.",
+      "uz": "Katta rahmat, doktor xonim, ismingiz va tavsiyalaringizni yozib oldim. Dorilarimni muntazam ichib, bir necha kunda tuzalaman.",
+      "ru": "Большое спасибо, доктор, я записал ваше имя и рекомендации. Буду регулярно принимать лекарства и через несколько дней поправлюсь."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a2_09_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Klinikadagi ko‘rikka ko‘ra Ahmet qanday shikoyatlar bilan kelgan va shifokor unga nimani taqiqlagan?",
+    "textRu": "С какими жалобами Ахмет пришёл в клинику и что врач запретил ему делать?",
+    "options": [
+      "Ahmetning oshqozoni og‘riyapti va qon bosimi juda baland; shifokor sport qilishni taqiqladi",
+      "Ahmet shamollab qolgan (burni bitgan, aksiradi, bo‘yni va o‘ng yelkasi og‘riydi); shifokor ruxsatisiz antibiotik ichmaslikni tayinladi",
+      "Ahmetning yuragida muammo chiqdi va shifokor darhol operatsiya belgiladi",
+      "Ahmetning hech qayeri og‘rimayapti, u faqat o‘g‘lini emlatishga olib kelgan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dialogda Ahmet burni bitganini, aksirayotganini, bo‘yni va o‘ng yelkasi og‘riyotganini aytadi; shifokor esa «benim iznim olmadan antibiyotik kullanmayın» deydi.",
+    "explanationRu": "Ахмет жалуется на простуду, заложенный нос, чихание, боль в шее и правом плече; врач предупреждает не принимать антибиотики без разрешения.",
+    "explanations": [
+      "Dialogda «midem rahat» (oshqozonim tinch) va «tansiyonunuz da gayet normal» (qon bosimingiz me’yorida) deyilgan.",
+      "To‘g‘ri! Ahmet tumov bo‘lib shamollagan, bo‘yni-yelkasi og‘riydi, shifokor esa ruxsatisiz antibiotik ichmaslikni tayinlaydi.",
+      "Shifokor «kalbiniz ve ciğerleriniz çok temiz» (yuragingiz va o‘pkangiz juda toza) deb tasdiqlagan.",
+      "Ahmet o‘zi bemor sifatida ko‘rikka kelgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Fonetik qoida · Ünlü Düşmesi",
+      "badgeRu": "Фонетическое правило · Ünlü Düşmesi",
+      "title": "Bo‘g‘in tushishi nima? (ağız → ağzım, şehir → şehre)",
+      "titleRu": "Что такое выпадение гласной? (ağız → ağzım, şehir → şehre)",
+      "turkishText": "ağız + ım → ağzım  |  burun + um → burnum  |  şehir + e → şehre",
+      "pronunciation": "[ağ-ZIM · bur-NUM · şeh-RE]",
+      "uzExplanation": "Ikkinchi bo‘g‘inida tor unli (ı, i, u, ü) bo‘lgan ayrim 2 bo‘g‘inli turkcha so‘zlarga UNLI bilan boshlanuvchi qo‘shimcha (egalik -ım/-ı yoki kelishik -a/-ı) ulansa, 2-bo‘g‘indagi tor unli tushib qoladi! Undosh bilan boshlanuvchi qo‘shimchada esa tushmaydi: burun + da → burunda, şehir + ler → şehirler.",
+      "ruExplanation": "В ряде двусложных слов с узкой гласной (ı, i, u, ü) во втором слоге при добавлении аффикса, начинающегося с гласной (-ım, -ı, -a), эта гласная выпадает: ağzım, burnum, şehre. Перед согласным аффиксом гласная сохраняется: burunda, şehirler."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "1-guruh · Tana a’zolari",
+      "badgeRu": "Группа 1 · Части тела",
+      "title": "Tana a’zolarida ünlü düşmesi jadvali",
+      "titleRu": "Выпадение гласной в названиях частей тела",
+      "turkishText": "ağız→ağzım · burun→burnum · alın→alnım · boyun→boynum · omuz→omzum · göğüs→göğsüm · beyin→beynim",
+      "pronunciation": "[al-NIM · boy-NUM · om-ZUM · göğ-SÜM · bey-NİM]",
+      "uzExplanation": "Klinikada eng ko‘p ishlatiladigan bu 7 tana a’zosi unli bilan boshlanuvchi qo‘shimcha olganda albatta qisqaradi: «Ağzımı açtım», «Burnum tıkalı», «Alnım sıcak», «Boynum tutuldu», «Sağ omzum ağrıyor», «Göğsümü dinledi», «Beynin çalışması».",
+      "ruExplanation": "Семь ключевых анатомических слов с обязательным выпадением гласной перед гласным аффиксом: ağzım, burnum, alnım, boynum, omzum, göğsüm, beynim."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "2-guruh · Kundalik otlar",
+      "badgeRu": "Группа 2 · Повседневные существительные",
+      "title": "Shahardan sabrgacha: kundalik otlarda ünlü düşmesi",
+      "titleRu": "От «города» до «терпения»: повседневные слова с ünlü düşmesi",
+      "turkishText": "şehir→şehre · isim→ismim · resim→resmi · vakit→vaktim · izin→iznim · akıl→aklım · fikir→fikrim · oğul→oğlum · gönül→gönlüm · ömür→ömrüm · nehir→nehri · sabır→sabrım",
+      "pronunciation": "[is-MİM · res-Mİ · vak-TİM · iz-NİM · ak-LIM · fik-RİM · oğ-LUM]",
+      "uzExplanation": "Bu arabcha va turkiy o‘zakli kundalik so‘zlar ham xuddi shu qonunga bo‘ysunadi: «İsminizi söyleyin», «Duvardaki anatomi resmi», «Vaktim yok», «Doktorun izni olmadan», «Aklıma gelmiyor», «Benim fikrim», «Nehrin kenarında», «Annemin gönlü rahatladı».",
+      "ruExplanation": "Повседневные существительные с тем же правилом: şehre, ismim, resmi, vaktim, iznim, aklım, fikrim, oğlum, gönlüm, ömrüm, nehri, sabrım."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Tana va salomatlik lug‘ati",
+      "badgeRu": "Словарь тела и здоровья",
+      "title": "Klinikada kerakli a’zolar va salomatlik fe’llari",
+      "titleRu": "Части тела и глаголы здоровья в клинике",
+      "turkishText": "bel · sırt · diz · parmak · bilek · mide · kalp · tansiyon · nezle · hapşırmak · üşütmek · iyileşmek",
+      "pronunciation": "[sırt · bi-LEK · mi-DE · kalp · tan-si-YON · nez-LE · ü-şüt-MEK]",
+      "uzExplanation": "E’tibor bering: bir bo‘g‘inli «kalp» so‘zida unli tushishi yo‘q, undosh yumshashi bor (kalp → kalbim). «parmak → parmağım» va «bilek → bileğim» da esa k→ğ yumshashi sodir bo‘ladi. Fe’llar: üşütmek (shamollamoq), hapşırmak (aksirmoq), iyileşmek (tuzalmoq).",
+      "ruExplanation": "Обратите внимание: в односложном «kalp» идёт озвончение (kalp → kalbim), а в «parmak → parmağım» и «bilek → bileğim» — переход k→ğ. Глаголы: üşütmek (простудиться), hapşırmak (чихать), iyileşmek (выздороветь)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "O‘zbekchada tushmaydigan so‘zlarda ham turkchada unli tushadi!",
+      "titleRu": "В турецком гласная выпадает даже там, где в узбекском её нет!",
+      "turkishText": "omuz → omzum  |  göğüs → göğsüm  |  resim → resmi  |  vakit → vaktim  |  izin → iznim",
+      "pronunciation": "omuzum ❌ → omzum ✅  |  resimi ❌ → resmi ✅  |  şehire ❌ → şehre ✅",
+      "uzExplanation": "O‘zbek tilida ham «og‘iz→og‘zim, burun→burnim, shahar→shahrim» mavjud, lekin «rasm→rasmi» da unli aslda yo‘q, «vaqt» bir bo‘g‘inli. Turkchada esa «resim, vakit, izin, sabır, omuz, göğüs, nehir» ikki bo‘g‘inli bo‘lib, unli qo‘shimcha oldidan albatta qisqaradi: «omuzum ❌» emas «omzum ✅», «resimi ❌» emas «resmi ✅», «şehire ❌» emas «şehre ✅»!",
+      "ruExplanation": "Даже если узбекские аналоги (vaqt, rasm, sabr) односложные, в турецком слова «vakit, resim, sabır, izin, omuz, göğüs, şehir» двусложные и обязательно теряют вторую гласную перед гласным аффиксом: omzum, resmi, vaktim, şehre.",
+      "wrongUzbekTransfer": "Dün üşüttüm, burunum tıkalı ve sağ omuzum ağrıyor, şehire gidemiyorum. (❌)",
+      "naturalTurkish": "Dün üşüttüm, burnum tıkalı ve sağ omzum ağrıyor, şehre gidemiyorum."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Tana a’zolari!",
+      "badgeRu": "Ложный друг · Части тела!",
+      "title": "sırt ≠ sirt (tashqi yuza) va kalp = anatomik «yurak»!",
+      "titleRu": "sırt — спина (НЕ поверхность), kalp — анатомическое сердце!",
+      "turkishText": "sırt  |  yüzey  |  kalp  |  gönül",
+      "pronunciation": "[sırt = orqa/kurak · kalp = yurak · gö-NÜL = ko‘ngil]",
+      "uzExplanation": "O‘zbek tilida «sirt» — biror narsaning tashqi yuzasi (TR: «yüzey / dış»). Turk tilida esa «sırt» — insonning orqa tomoni, kurak qismi («Sırtım ağrıyor» = Orqam og‘riyapti, «sırt çantası» = ryukzak). Yana bir nozik farq: tibbiyotda yurak uchun turkchada «kalp» («kalp kontrolü»), ma’naviy qalb/ko‘ngil uchun esa «gönül» («gönlüm rahatladı») ishlatiladi!",
+      "ruExplanation": "В узбекском «sirt» — внешняя поверхность, а в турецком «sırt» означает «спина» («Sırtım ağrıyor»). В медицине сердце по-турецки — «kalp» («kalp kontrolü»), тогда как душевное сердце/душа — «gönül».",
+      "wrongUzbekTransfer": "Sırtım ağrıyor, yani derimin dış yüzeyi acıyor. (❌)",
+      "naturalTurkish": "Yüzme sporu sırt kaslarını güçlendiriyor; dedem ise her altı ayda bir kalp kontrolüne gidiyor."
+    }
+  ],
+  "grammarLab": {
+    "title": "Bo‘g‘in tushishi zanjiri: burun → burnum → burnumda → burnumdaki",
+    "titleRu": "Цепочка выпадения гласной: burun → burnum → burnumda → burnumdaki",
+    "root": "burun",
+    "rootMeaningUz": "burun",
+    "rootMeaningRu": "нос",
+    "harmonyType": "4-way + ünlü düşmesi",
+    "chain": [
+      {
+        "suffix": "-um",
+        "surfaceForm": "burnum",
+        "triggerVowel": "u (2-bo‘g‘in «u» tushadi!)",
+        "ruleNoteUz": "Unli bilan boshlanuvchi 1-shaxs egalik «-um» qo‘shilganda 2-bo‘g‘indagi tor «u» tushib qoladi: burun + um → burnum.",
+        "ruleNoteRu": "Перед гласным притяжательным аффиксом «-um» узкая «u» второго слога выпадает: burun + um → burnum.",
+        "meaningUz": "mening burnim",
+        "meaningRu": "мой нос"
+      },
+      {
+        "suffix": "-da",
+        "surfaceForm": "burnumda",
+        "triggerVowel": "u (kalın)",
+        "ruleNoteUz": "O‘rin-payt kelishigi qalin «u» dan keyin «-da» shaklida ulanadi.",
+        "ruleNoteRu": "Местный падеж после твёрдой «u» принимает форму «-da».",
+        "meaningUz": "burnimda",
+        "meaningRu": "в моём носу"
+      },
+      {
+        "suffix": "-ki",
+        "surfaceForm": "burnumdaki",
+        "triggerVowel": "-ki (o‘zgarmas)",
+        "ruleNoteUz": "Sifat yasovchi «-ki» qo‘shimchasi qattiq holatda qo‘shilib «burnimdagi» ma’nosini beradi.",
+        "ruleNoteRu": "Аффикс «-ki» образует определительную форму «находящийся в моём носу».",
+        "meaningUz": "burnimdagi",
+        "meaningRu": "тот, что в моём носу"
+      }
+    ],
+    "challengePromptUz": "«Og‘ir sumkani ko‘targach, o‘ng yelkam og‘riy boshladi» gapida «omuz + um» qanday yoziladi?",
+    "challengePromptRu": "Как верно написать «omuz + um» во фразе «У меня начало болеть правое плечо»?",
+    "challengeStem": "Ağır çantayı taşıyınca sağ ___ ağrımaya başladı. (omuz + um)",
+    "challengeOptions": [
+      "omuzum",
+      "omzum",
+      "omzüm",
+      "omuzım"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«omuz» 2-bo‘g‘inida tor «u» bor; unli «-um» qo‘shilganda «u» tushadi va «omzum» hosil bo‘ladi.",
+    "explanationRu": "В слове «omuz» при добавлении гласного аффикса «-um» выпадает вторая «u»: omzum."
+  },
+  "speaking": {
+    "scenario": "Klinikada shifokorga shikoyatlaringizni va tana og‘riqlarini tushuntirish",
+    "scenarioRu": "Описание симптомов и болей врачу на приёме в клинике",
+    "targetPhrase": "Galiba biraz üşüttüm; burnum tıkalı, boynum tutuldu ve sağ omzum hafifçe ağrıyor.",
+    "pronunciationGuide": "[GA-li-ba Bİ-raz ü-şüt-TÜM · bur-NUM tı-ka-LI · boy-NUM tu-tul-DU ve sağ om-ZUM ha-FİF-çe aa-RI-yor]",
+    "meaningUz": "Chamasi biroz shamolladim; burnim bitib qolgan, bo‘ynim qotib qoldi va o‘ng yelkam biroz og‘riyapti.",
+    "meaningRu": "Кажется, я немного простудился; нос заложен, шея затекла и слегка болит правое плечо.",
+    "roleplayPromptTr": "Geçmiş olsun! Bugün hangi şikâyetlerle kliniğe geldiniz, nereleriniz ağrıyor?",
+    "roleplayPromptUz": "Salomat bo‘ling! Bugun qanday shikoyatlar bilan klinikaga keldingiz, qayerlaringiz og‘riyapti?",
+    "roleplayPromptRu": "Поправляйтесь! С какими жалобами вы сегодня пришли в клинику, где у вас болит?",
+    "modelReplies": [
+      "Teşekkür ederim Doktor Hanım. Dün soğukta yürüdüm ve üşüttüm; sabahtan beri burnum tıkalı, sürekli hapşırıyorum ve alnım biraz sıcak.",
+      "Sağ olun Doktor Bey. Bütün gün masa başında çalıştığım için boynum tutuldu, sırtım ve belim de çok ağrıyor."
+    ],
+    "tipsUz": [
+      "«ağzım» va «göğsüm» so‘zlarida «ğ» undoshi oldingi unlini biroz cho‘zib yumshoq o‘qiladi: [aa-ZIM], [göö-SÜM].",
+      "Bo‘g‘in tushgan so‘zlarda tushib ketgan unlini aslo talaffuz qilmang: «burnum» (2 bo‘g‘in), «omzum» (2 bo‘g‘in), «ismim» (2 bo‘g‘in)."
+    ],
+    "tipsRu": [
+      "В словах «ağzım» и «göğsüm» буква «ğ» не читается как согласная, а слегка удлиняет предыдущую гласную: [аа-ЗЫМ], [гёё-СЮМ].",
+      "Произносите слова с выпавшей гласной ровно в два слога: bur-num, om-zum, boy-num, is-mim."
+    ]
+  },
+  "reading": {
+    "title": "Shahar klinikasida muntazam ko‘rik va sog‘lom hayot",
+    "titleRu": "Плановый осмотр в городской клинике и здоровый образ жизни",
+    "passageTr": "Geçen pazartesi sabahı Murat kendini biraz halsiz hissetti ve erken saatte otobüsle şehre indi. Klinikteki danışmada ismini ve doğum tarihini söyledi, sonra fazla beklemeden muayene odasına girdi. Önce güler yüzlü bir hemşire tansiyonunu ölçtü ve her şeyin normal olduğunu bildirdi. Ardından doktor stetoskopla Murat'ın göğsünü ve sırtını dikkatle dinledi, alnına dokunup ateşini kontrol etti. Murat dün rüzgârda ince ceketle yürüdüğü için biraz üşüttüğünü, burnunun tıkalı olduğunu ve bütün gün bilgisayar başında oturmaktan boynunun tutulduğunu anlattı. Ayrıca geçen hafta parkta koşarken sol dizini hafifçe incittiğini ve zaman zaman belinin de ağrıdığını ekledi. Doktor gülümseyerek kalbinin çok sağlıklı olduğunu söyledi ama spor yapmaya mutlaka vakit ayırmasını istedi. \"Her sabah nehrin kenarında yarım saat yürümek hem beynin hem de sırt kasların için harika olur. Unutma, doktorun izni olmadan antibiyotik kullanmak zararlıdır.\" dedi. Tahlil sonuçları temiz çıkınca Murat'ın gönlü sonunda rahatladı. Reçetedeki ilaçlarını düzenli içti, sabrı elden bırakmadı ve üç gün içinde tamamen iyileşti.",
+    "question": {
+      "id": "q_tr_a2_09_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Matnga ko‘ra Muratning klinikaga kelishiga qanday alomatlar sabab bo‘lgan?",
+      "textRu": "Какие симптомы привели Мурата в клинику согласно тексту?",
+      "options": [
+        "Oshqozoni yomon og‘rigan va barmog‘ini kesib olgan",
+        "Shamollab burni bitgan, bo‘yni qotib qolgan, shuningdek chap tizzasi va beli ham bezovta qilgan",
+        "Qon bosimi juda ko‘tarilib ketgan va yuragida jiddiy muammo topilgan",
+        "O‘ng bilagini sindirib olgani uchun shoshilinch operatsiyaga kelgan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda Murat yupqa kurtkada shamollagani, burni bitgani, kompyuterdan bo‘yni qotgani, yugurayotib chap tizzasini lat yedirgani va beli og‘rishi aytilgan.",
+      "explanationRu": "Мурат простудился, у него заложен нос, затекла шея от работы за компьютером, а также беспокоили левое колено и поясница.",
+      "explanations": [
+        "Matnda oshqozon og‘rig‘i yoki barmoq kesilishi haqida gap yo‘q.",
+        "To‘g‘ri! Shamollash (burni bitgan), bo‘yin qotishi, chap tizza va bel og‘rig‘i matnda aniq sanab o‘tilgan.",
+        "Aksincha, hamshira qon bosimi me’yorida ekanini, shifokor esa yuragi juda sog‘lomligini aytgan.",
+        "Matnda bilak sinishi yoki operatsiya haqida ma’lumot yo‘q."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a2_09_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Shifokor Muratga miyasi va orqa mushaklari uchun qanday tavsiya berdi?",
+        "textRu": "Какую рекомендацию врач дал Мурату для мозга и мышц спины?",
+        "options": [
+          "Har tong daryo bo‘yida yarim soat piyoda yurishni tavsiya qildi",
+          "Bir oy davomida uydan umuman chiqmaslikni buyurdi",
+          "Har kuni kechqurun achchiq ovqat yeyishni maslahat berdi",
+          "Ruxsatsiz kuchli antibiotik ichishni tavsiya qildi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Shifokor «Her sabah nehrin kenarında yarım saat yürümek hem beynin hem de sırt kasların için harika olur» deydi.",
+        "explanationRu": "Врач посоветовал каждое утро гулять по полчаса вдоль реки («Her sabah nehrin kenarında yarım saat yürümek»).",
+        "explanations": [
+          "To‘g‘ri! Daryo bo‘yida yarim soatlik tonggi sayr miya va orqa mushaklari uchun foydali ekani aytilgan.",
+          "Aksincha, shifokor sportga vaqt ajratishni va sayr qilishni so‘ragan.",
+          "Achchiq ovqat haqida matnda hech narsa deyilmagan.",
+          "Shifokor ruxsatsiz antibiotik ichish zararli ekanini qat’iy ta’kidlagan."
+        ]
+      },
+      {
+        "id": "q_tr_a2_09_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matnda qo‘llangan «şehre, göğsünü, burnunun, nehrin, gönlü» so‘zlarining umumiy grammatik xususiyati nima?",
+        "textRu": "Какое общее грамматическое явление объединяет слова «şehre, göğsünü, burnunun, nehrin, gönlü» в тексте?",
+        "options": [
+          "Barchasi fe’lning o‘tgan zamon shakllaridir",
+          "Barchasida unli bilan boshlanuvchi qo‘shimcha oldidan 2-bo‘g‘indagi tor unli tushib qolgan (ünlü düşmesi)",
+          "Barchasi ko‘plik qo‘shimchasini olgan otlardir",
+          "Barchasi hech qanday fonetik o‘zgarishsiz yozilgan"
+        ],
+        "correctIndex": 1,
+        "explanation": "şehir→şehre, göğüs→göğsünü, burun→burnunun, nehir→nehrin, gönül→gönlü — barchasida ünlü düşmesi (bo‘g‘in tushishi) sodir bo‘lgan.",
+        "explanationRu": "Во всех этих словах (şehir→şehre, göğüs→göğsünü, burun→burnunun, nehir→nehrin, gönül→gönlü) произошло выпадение гласной (ünlü düşmesi).",
+        "explanations": [
+          "Bu so‘zlar fe’l emas, turlangan otlardir.",
+          "To‘g‘ri! Har bir so‘zda 2-bo‘g‘indagi tor unli (i, ü, u) unli qo‘shimcha ta’sirida tushib qolgan.",
+          "Hech birida «-lar/-ler» ko‘plik qo‘shimchasi yo‘q.",
+          "Har birida aniq fonetik o‘zgarish (ünlü düşmesi) yuz bergan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a2_09_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "Ünlü düşmesi qoidasiga amal qilib, qavsdagi so‘zni 1-shaxs egalik shaklida («mening burnim») yozing:",
+      "textRu": "Примените правило ünlü düşmesi и впишите слово из скобок в форме 1-го лица («мой нос»):",
+      "blankTemplate": "Dün soğukta fazla yürüdüm, bu sabah ___ tamamen tıkalı ve sürekli hapşırıyorum. (burun + um)",
+      "acceptedAnswers": ["burnum", "Burnum"],
+      "explanation": "«burun» so‘ziga unli «-um» qo‘shilganda 2-bo‘g‘indagi «u» tushadi: burun + um → burnum.",
+      "explanationRu": "При добавлении «-um» к «burun» выпадает вторая гласная «u»: burnum.",
+      "wrongFeedback": "«burunum» emas! 2-bo‘g‘indagi «u» ni tushirib «burnum» deb yozing.",
+      "wrongFeedbackRu": "Не «burunum»! Выпадение гласной даёт форму «burnum»."
+    },
+    "freePrompt": {
+      "id": "q_tr_a2_09_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 50,
+      "text": "Klinikaga borgan kuningiz yoki shamollab tuzalganingiz haqida kamida 50 so‘zlik turkcha kundalik yozuvi tuzing: kamida to‘rtta bo‘g‘in tushishi (ünlü düşmesi) uchragan so‘zdan (masalan: burnum, ağzımı, alnım, boynum, omzum, göğsümü, şehre, ismim, vaktim, izni, gönlüm) hamda tana va salomatlik so‘zlaridan (sırt, bel, diz, mide, tansiyon, üşütmek, nezle, iyileşmek) foydalaning.",
+      "textRu": "Напишите дневниковую заметку о визите в клинику или выздоровлении не короче 50 слов на турецком: используйте минимум 4 слова с ünlü düşmesi (burnum, ağzımı, alnım, boynum, omzum, göğsümü, şehre, ismim, vaktim, izni, gönlüm) и лексику здоровья (sırt, bel, diz, mide, tansiyon, üşütmek, nezle, iyileşmek).",
+      "contextSnippet": "Yordamchi qoliplar: Dün biraz üşüttüm, burnum ... ve boynum ... | Doktor göğsümü ve sırtımı dinledi. | Doktorun izni olmadan ... | Üç günde iyileştim.",
+      "sampleResponse": "Geçen salı akşamı yağmurda yürüdüm ve galiba biraz üşüttüm. Ertesi sabah burnum tamamen tıkalıydı, sürekli hapşırıyordum ve bilgisayar başında oturmaktan boynum ile sağ omzum çok ağrıyordu. Hemen şehre inip yakındaki kliniğe gittim. Danışmada ismimi söyledim ve muayeneye girdim. Hemşire önce tansiyonumu ölçtü, sonra doktor stetoskopla göğsümü ve sırtımı dinledi. Midem ve kalbim tamamen normal çıktı. Doktorun izni olmadan antibiyotik kullanmadım, şurubumu düzenli içtim. Sonunda annemin gönlü rahatladı ve dört günde tamamen iyileştim.",
+      "rubricCriteria": [
+        {
+          "id": "a2_09_w_c1",
+          "labelUz": "Kamida 50 ta turkcha so‘z va mantiqiy klinika/salomatlik hikoyasi mavjud",
+          "labelRu": "Минимум 50 турецких слов и связный рассказ о здоровье/визите к врачу"
+        },
+        {
+          "id": "a2_09_w_c2",
+          "labelUz": "Kamida 4 ta ünlü düşmesi so‘zi (burnum, boynum, omzum, şehre, ismimi, göğsümü, izni, gönlü va b.) xatosiz yozilgan",
+          "labelRu": "Минимум 4 слова с ünlü düşmesi написаны орфографически верно"
+        },
+        {
+          "id": "a2_09_w_c3",
+          "labelUz": "Tana a’zolari va salomatlik fe’llari (üşütmek, hapşırmak, tansiyon, sırt, iyileşmek va b.) kontekstda to‘g‘ri qo‘llangan",
+          "labelRu": "Лексика частей тела и здоровья употреблена в естественном контексте"
+        }
+      ],
+      "explanation": "Namuna matnda 8 ta ünlü düşmesi shakli («burnum, boynum, omzum, şehre, ismimi, göğsümü, izni, gönlü») hamda «üşüttüm, hapşırıyordum, tansiyonumu, sırtımı, midem, kalbim, iyileştim» leksikasi tabiiy ishlatilgan.",
+      "explanationRu": "В образце верно использованы 8 форм с ünlü düşmesi и ключевая медицинская лексика урока."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a2_09_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba klinikadagi gapda uchta so‘zda ünlü düşmesi (bo‘g‘in tushishi) qoidasini unutdi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик забыл применить правило ünlü düşmesi в трёх словах. Выберите полностью правильный вариант:",
+      "sentenceWithError": "Ağır çantayı taşıyınca boyunum tutuldu, sağ omuzum ağrıyor ve doktorun izini olmadan ilaç içmedim.",
+      "options": [
+        "Ağır çantayı taşıyınca boynum tutuldu, sağ omuzum ağrıyor ve doktorun izni olmadan ilaç içmedim.",
+        "Ağır çantayı taşıyınca boynum tutuldu, sağ omzum ağrıyor ve doktorun izni olmadan ilaç içmedim.",
+        "Ağır çantayı taşıyınca boyunum tutuldu, sağ omzum ağrıyor ve doktorun izini olmadan ilaç içmedim.",
+        "Ağır çantayı taşıyınca boynum tutuldu, sağ omzım ağrıyor ve doktorun iznı olmadan ilaç içmedim."
+      ],
+      "correctIndex": 1,
+      "explanation": "Uchala so‘zda ham 2-bo‘g‘indagi tor unli tushadi: boyun + um → boynum, omuz + um → omzum, izin + i → izni.",
+      "explanationRu": "Во всех трёх словах выпадает вторая гласная: boyun → boynum, omuz → omzum, izin → izni.",
+      "explanations": [
+        "«omuzum» da unli tushishi bajarilmagan (to‘g‘risi: omzum).",
+        "To‘g‘ri! «boynum», «omzum» va «izni» — uchalasi ham ünlü düşmesi va unli uyg‘unligiga to‘liq mos.",
+        "«boyunum» va «izini» shakllarida tor unli tushishi kerak edi.",
+        "«omzım» va «iznı» unli uyg‘unligini buzadi (to‘g‘risi: omzum, izni)."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a2_09_001",
+      "lemma": "ağız",
+      "pos": "isim",
+      "uz": "og‘iz (ağzım)",
+      "ru": "рот (ağzım — мой рот)",
+      "exampleTr": "Dişçi muayenede ağzımı genişçe açmamı istedi.",
+      "exampleUz": "Tish shifokori ko‘rik paytida og‘zimni kengroq ochishimni so‘radi.",
+      "exampleRu": "Стоматолог попросил меня на осмотре широко открыть рот.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_002",
+      "lemma": "burun",
+      "pos": "isim",
+      "uz": "burun (burnum)",
+      "ru": "нос (burnum — мой нос)",
+      "exampleTr": "Dün soğukta fazla yürüdüm, bu sabah burnum tamamen tıkalı.",
+      "exampleUz": "Kecha sovuqda ko‘p yurdim, bugun ertalab burnim butunlay bitib qolgan.",
+      "exampleRu": "Вчера я долго гулял на холоде, и сегодня утром у меня совсем заложен нос.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_003",
+      "lemma": "alın",
+      "pos": "isim",
+      "uz": "peshona (alnım)",
+      "ru": "лоб (alnım — мой лоб)",
+      "exampleTr": "Annem alnıma dokundu ve ateşimin hafifçe yükseldiğini anladı.",
+      "exampleUz": "Onam peshonamga qo‘l tegizdi va isitmam biroz ko‘tarilganini tushundi.",
+      "exampleRu": "Мама потрогала мой лоб и поняла, что температура немного поднялась.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_004",
+      "lemma": "boyun",
+      "pos": "isim",
+      "uz": "bo‘yin (boynum)",
+      "ru": "шея (boynum — моя шея)",
+      "exampleTr": "Bütün gün bilgisayar başında oturduğum için boynum çok tutuldu.",
+      "exampleUz": "Kun bo‘yi kompyuter oldida o‘tirganim uchun bo‘ynim juda qotib qoldi.",
+      "exampleRu": "Из-за того что я весь день сидел за компьютером, у меня сильно затекла шея.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_005",
+      "lemma": "omuz",
+      "pos": "isim",
+      "uz": "yelka (omzum)",
+      "ru": "плечо (omzum — моё плечо)",
+      "exampleTr": "Ağır spor çantasını tek tarafta taşıyınca sağ omzum ağrımaya başladı.",
+      "exampleUz": "Og‘ir sport sumkasini bir tomonda ko‘tarib yurgach, o‘ng yelkam og‘riy boshladi.",
+      "exampleRu": "Когда я поносил тяжёлую спортивную сумку на одной стороне, у меня заболело правое плечо.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_006",
+      "lemma": "göğüs",
+      "pos": "isim",
+      "uz": "ko‘krak / ko‘ks (göğsüm)",
+      "ru": "грудь, грудная клетка (göğsüm)",
+      "exampleTr": "Doktor stetoskopla göğsümü dinledi ve ciğerlerimin temiz olduğunu söyledi.",
+      "exampleUz": "Shifokor stetoskop bilan ko‘kragimni eshitdi va o‘pkam toza ekanini aytdi.",
+      "exampleRu": "Врач послушал мою грудь стетоскопом и сказал, что лёгкие чистые.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_007",
+      "lemma": "beyin",
+      "pos": "isim",
+      "uz": "miya (beynim)",
+      "ru": "мозг (beynim — мой мозг)",
+      "exampleTr": "Düzenli uyku ve bol su beynin sağlıklı çalışması için çok önemlidir.",
+      "exampleUz": "Muntazam uyqu va yetarli suv miyaning sog‘lom ishlashi uchun juda muhimdir.",
+      "exampleRu": "Регулярный сон и достаточное количество воды очень важны для здоровой работы мозга.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_008",
+      "lemma": "oğul",
+      "pos": "isim",
+      "uz": "o‘g‘il (oğlum)",
+      "ru": "сын (oğlum — мой сын)",
+      "exampleTr": "Küçük oğlum geçen hafta aşı oldu ve hiç ağlamadı.",
+      "exampleUz": "Kichik o‘g‘lim o‘tgan hafta emlandi va hech yig‘lamadi.",
+      "exampleRu": "Моему младшему сыну на прошлой неделе сделали прививку, и он совсем не плакал.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_009",
+      "lemma": "gönül",
+      "pos": "isim",
+      "uz": "ko‘ngil / qalb (gönlüm)",
+      "ru": "душа, сердце (gönlüm)",
+      "exampleTr": "Tahlil sonuçları temiz çıkınca annemin gönlü sonunda rahatladı.",
+      "exampleUz": "Tahlil natijalari toza chiqqach, onamning ko‘ngli nihoyat xotirjam bo‘ldi.",
+      "exampleRu": "Когда результаты анализов оказались хорошими, у мамы наконец отлегло от сердца.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_010",
+      "lemma": "akıl",
+      "pos": "isim",
+      "uz": "aql / xotira (aklım)",
+      "ru": "ум, разум, память (aklım)",
+      "exampleTr": "Doktorun verdiği ilacın adı şu an aklıma gelmiyor, reçeteye bakayım.",
+      "exampleUz": "Shifokor yozib bergan dorining nomi hozir esimga kelmayapti, retseptga qaray.",
+      "exampleRu": "Название лекарства, которое выписал врач, сейчас не приходит мне на ум, посмотрю в рецепте.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_011",
+      "lemma": "fikir",
+      "pos": "isim",
+      "uz": "fikr / g‘oya (fikrim)",
+      "ru": "мысль, идея, мнение (fikrim)",
+      "exampleTr": "Her sabah yarım saat yürümek benim fikrimdi ve ikimize de çok iyi geldi.",
+      "exampleUz": "Har tong yarim soat piyoda yurish mening fikrim edi va ikkalamizga ham juda foyda berdi.",
+      "exampleRu": "Гулять по полчаса каждое утро было моей идеей, и нам обоим это пошло на пользу.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_012",
+      "lemma": "isim",
+      "pos": "isim",
+      "uz": "ism / nom (ismim)",
+      "ru": "имя, название (ismim)",
+      "exampleTr": "Klinikteki danışmada isminizi ve doğum tarihinizi söylemeniz yeterli.",
+      "exampleUz": "Klinikadagi qabulxonada ismingizni va tug‘ilgan sanangizni aytishingiz kifoya.",
+      "exampleRu": "В регистратуре клиники достаточно назвать ваше имя и дату рождения.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_013",
+      "lemma": "resim",
+      "pos": "isim",
+      "uz": "rasm / surat (resmi)",
+      "ru": "рисунок, картина, снимок (resmi)",
+      "exampleTr": "Muayene odasındaki insan vücudu resmi çocukların çok ilgisini çekti.",
+      "exampleUz": "Ko‘rik xonasidagi inson tanasi rasmi bolalarning katta qiziqishini uyg‘otdi.",
+      "exampleRu": "Рисунок человеческого тела в кабинете осмотра очень заинтересовал детей.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_014",
+      "lemma": "vakit",
+      "pos": "isim",
+      "uz": "vaqt / payt (vaktim)",
+      "ru": "время, пора (vaktim)",
+      "exampleTr": "İş yoğunluğundan spora gitmeye bir türlü vaktim olmuyor.",
+      "exampleUz": "Ish tig‘izligidan sportga borishga hech vaqtim bo‘lmayapti.",
+      "exampleRu": "Из-за загруженности на работе у меня никак не находится времени ходить на спорт.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_015",
+      "lemma": "ömür",
+      "pos": "isim",
+      "uz": "umr / hayot (ömrüm)",
+      "ru": "жизнь, век (ömrüm)",
+      "exampleTr": "Sağlıklı beslenen insanların ömrü genellikle daha uzun ve enerjik olur.",
+      "exampleUz": "Sog‘lom ovqatlanadigan insonlarning umri odatda uzunroq va serharakat bo‘ladi.",
+      "exampleRu": "У людей, которые питаются правильно, жизнь обычно длиннее и энергичнее.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_016",
+      "lemma": "nehir",
+      "pos": "isim",
+      "uz": "daryo (nehri)",
+      "ru": "река (nehri)",
+      "exampleTr": "Hafta sonu nehrin kenarında temiz havada uzun bir yürüyüş yaptık.",
+      "exampleUz": "Dam olish kuni daryo bo‘yida toza havoda uzoq sayr qildik.",
+      "exampleRu": "На выходных мы совершили долгую прогулку на свежем воздухе вдоль реки.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_017",
+      "lemma": "izin",
+      "pos": "isim",
+      "uz": "ruxsat / ta’til (iznim)",
+      "ru": "разрешение, отпуск (iznim)",
+      "exampleTr": "Doktorun izni olmadan antibiyotik kullanmak sağlığa zarar verir.",
+      "exampleUz": "Shifokorning ruxsatisiz antibiotik ichish salomatlikka zarar yetkazadi.",
+      "exampleRu": "Принимать антибиотики без разрешения врача вредно для здоровья.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_018",
+      "lemma": "sabır",
+      "pos": "isim",
+      "uz": "sabr / toqat (sabrım)",
+      "ru": "терпение (sabrım)",
+      "exampleTr": "Fizik tedavi biraz zaman alıyor, iyileşmek için sabrı elden bırakmamak gerekiyor.",
+      "exampleUz": "Fizioterapiya biroz vaqt oladi, tuzalish uchun sabrni qo‘ldan bermaslik kerak.",
+      "exampleRu": "Физиотерапия занимает некоторое время, для выздоровления нужно не терять терпения.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_019",
+      "lemma": "bel",
+      "pos": "isim",
+      "uz": "bel",
+      "ru": "поясница, талия",
+      "exampleTr": "Ağır koliyi eğilerek kaldırdım, şimdi belim çok fena ağrıyor.",
+      "exampleUz": "Og‘ir qutini egilib ko‘tardim, hozir belim juda yomon og‘riyapti.",
+      "exampleRu": "Я поднял тяжёлую коробку, наклонившись, и теперь у меня ужасно болит поясница.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_020",
+      "lemma": "sırt",
+      "pos": "isim",
+      "uz": "orqa / kurak qismi",
+      "ru": "спина",
+      "exampleTr": "Yüzme sporu sırt kaslarını güçlendiriyor ve duruşu düzeltiyor.",
+      "exampleUz": "Suzish sporti orqa mushaklarini mustahkamlaydi va qomatni tiklaydi.",
+      "exampleRu": "Плавание укрепляет мышцы спины и исправляет осанку.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_021",
+      "lemma": "diz",
+      "pos": "isim",
+      "uz": "tizza",
+      "ru": "колено",
+      "exampleTr": "Parkta koşarken düştüm ve sol dizimi hafifçe incittim.",
+      "exampleUz": "Bog‘da yugurayotib yiqildim va chap tizzamni biroz lat yedirdim.",
+      "exampleRu": "Во время пробежки в парке я упал и слегка ушиб левое колено.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_022",
+      "lemma": "parmak",
+      "pos": "isim",
+      "uz": "barmoq",
+      "ru": "палец",
+      "exampleTr": "Salata doğrarken yanlışlıkla işaret parmağımı biraz kestim.",
+      "exampleUz": "Salat to‘g‘rayotib bilmasdan ko‘rsatkich barmog‘imni biroz kesib oldim.",
+      "exampleRu": "Когда я резал салат, случайно немного порезал указательный палец.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_023",
+      "lemma": "bilek",
+      "pos": "isim",
+      "uz": "bilak / to‘piq",
+      "ru": "запястье, щиколотка",
+      "exampleTr": "Merdivenden hızlı inerken ayak bileğimi burktum, hemen buz koydum.",
+      "exampleUz": "Zinadan tez tushayotib oyoq to‘pig‘imni qayirib oldim, darhol muz qo‘ydim.",
+      "exampleRu": "Быстро спускаясь по лестнице, я подвернул щиколотку и сразу приложил лёд.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_024",
+      "lemma": "mide",
+      "pos": "isim",
+      "uz": "oshqozon / me’da",
+      "ru": "желудок",
+      "exampleTr": "Çok baharatlı yemekler yediğimde midem hemen yanmaya başlıyor.",
+      "exampleUz": "Juda achchiq-ziravorli taomlar yeganimda oshqozonim darhol achisha boshlaydi.",
+      "exampleRu": "Когда я ем слишком острую пищу, у меня сразу начинается изжога в желудке.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_025",
+      "lemma": "kalp",
+      "pos": "isim",
+      "uz": "yurak",
+      "ru": "сердце",
+      "exampleTr": "Dedem her altı ayda bir kalp kontrolü için kardiyolojiye gidiyor.",
+      "exampleUz": "Bobom har olti oyda bir yurak tekshiruvi uchun kardiologiyaga boradi.",
+      "exampleRu": "Дедушка каждые полгода ходит в кардиологию на проверку сердца.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_026",
+      "lemma": "tansiyon",
+      "pos": "isim",
+      "uz": "qon bosimi",
+      "ru": "артериальное давление",
+      "exampleTr": "Hemşire önce tansiyonumu ölçtü, her şey normal çıktı.",
+      "exampleUz": "Hamshira avval qon bosimimni o‘lchadi, hammasi me’yorida chiqdi.",
+      "exampleRu": "Медсестра сначала измерила моё давление, всё оказалось в норме.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_027",
+      "lemma": "nezle",
+      "pos": "isim",
+      "uz": "tumov",
+      "ru": "насморк",
+      "exampleTr": "Havalar birden soğuyunca sınıfta neredeyse herkes nezle oldu.",
+      "exampleUz": "Havo birdan sovib ketgach, sinfda deyarli hamma tumov bo‘lib qoldi.",
+      "exampleRu": "Когда резко похолодало, в классе почти все подхватили насморк.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_028",
+      "lemma": "hapşırmak",
+      "pos": "fiil",
+      "uz": "aksirmoq",
+      "ru": "чихать",
+      "exampleTr": "İlkbaharda polen alerjim yüzünden sürekli hapşırıyorum.",
+      "exampleUz": "Bahorda gul changiga allergiyam sababli tinmay aksiraman.",
+      "exampleRu": "Весной из-за аллергии на пыльцу я постоянно чихаю.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_029",
+      "lemma": "üşütmek",
+      "pos": "fiil",
+      "uz": "shamollamoq",
+      "ru": "простудиться",
+      "exampleTr": "Dün akşam ince ceketle dışarı çıktım, galiba biraz üşüttüm.",
+      "exampleUz": "Kecha kechqurun yupqa kurtkada ko‘chaga chiqdim, chamasi biroz shamolladim.",
+      "exampleRu": "Вчера вечером я вышел на улицу в лёгкой куртке, кажется, немного простудился.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_09_030",
+      "lemma": "iyileşmek",
+      "pos": "fiil",
+      "uz": "tuzalmoq / sog‘aymoq",
+      "ru": "выздоравливать, поправляться",
+      "exampleTr": "İlaçlarımı düzenli içtim ve üç gün içinde tamamen iyileştim.",
+      "exampleUz": "Dorilarimni muntazam ichdim va uch kun ichida butunlay tuzaldim.",
+      "exampleRu": "Я регулярно принимал лекарства и за три дня полностью выздоровел.",
+      "topic": "Unli tushishi (ünlü düşmesi) va tana/salomatlik",
+      "cefrLevel": "A2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a2_09_1",
+      "front": "Ağız",
+      "ipa": "[a-ĞIZ → ağ-ZIM]",
+      "partOfSpeech": "isim",
+      "backUz": "Og‘iz (egalik: ağzım)",
+      "backRu": "Рот (ağzım — мой рот)",
+      "example": "Dişçi muayenede ağzımı genişçe açmamı istedi.",
+      "exampleUz": "Tish shifokori ko‘rikda og‘zimni kengroq ochishimni so‘radi.",
+      "exampleRu": "Стоматолог попросил меня на осмотре широко открыть рот."
+    },
+    {
+      "id": "fc_tr_a2_09_2",
+      "front": "Burun",
+      "ipa": "[bu-RUN → bur-NUM]",
+      "partOfSpeech": "isim",
+      "backUz": "Burun (egalik: burnum)",
+      "backRu": "Нос (burnum — мой нос)",
+      "example": "Bu sabah burnum tamamen tıkalı.",
+      "exampleUz": "Bugun ertalab burnim butunlay bitib qolgan.",
+      "exampleRu": "Сегодня утром у меня полностью заложен нос."
+    },
+    {
+      "id": "fc_tr_a2_09_3",
+      "front": "Boyun",
+      "ipa": "[bo-YUN → boy-NUM]",
+      "partOfSpeech": "isim",
+      "backUz": "Bo‘yin (egalik: boynum)",
+      "backRu": "Шея (boynum — моя шея)",
+      "example": "Bilgisayar başında oturmaktan boynum çok tutuldu.",
+      "exampleUz": "Kompyuter oldida o‘tirishdan bo‘ynim juda qotib qoldi.",
+      "exampleRu": "От сидения за компьютером у меня сильно затекла шея."
+    },
+    {
+      "id": "fc_tr_a2_09_4",
+      "front": "Omuz",
+      "ipa": "[o-MUZ → om-ZUM]",
+      "partOfSpeech": "isim",
+      "backUz": "Yelka (egalik: omzum)",
+      "backRu": "Плечо (omzum — моё плечо)",
+      "example": "Ağır çantayı taşıyınca sağ omzum ağrımaya başladı.",
+      "exampleUz": "Og‘ir sumkani ko‘targach, o‘ng yelkam og‘riy boshladi.",
+      "exampleRu": "После тяжёлой сумки у меня заболело правое плечо."
+    },
+    {
+      "id": "fc_tr_a2_09_5",
+      "front": "Göğüs",
+      "ipa": "[gö-ĞÜS → göğ-SÜM]",
+      "partOfSpeech": "isim",
+      "backUz": "Ko‘krak / ko‘ks (egalik: göğsüm)",
+      "backRu": "Грудь, грудная клетка (göğsüm)",
+      "example": "Doktor stetoskopla göğsümü dinledi.",
+      "exampleUz": "Shifokor stetoskop bilan ko‘kragimni eshitdi.",
+      "exampleRu": "Врач послушал мою грудь стетоскопом."
+    },
+    {
+      "id": "fc_tr_a2_09_6",
+      "front": "Sırt",
+      "ipa": "[sırt]",
+      "partOfSpeech": "isim",
+      "backUz": "Orqa / kurak qismi («tashqi yuza» emas!)",
+      "backRu": "Спина (не путать с узб. sirt)",
+      "example": "Yüzme sporu sırt kaslarını güçlendiriyor.",
+      "exampleUz": "Suzish sporti orqa mushaklarini mustahkamlaydi.",
+      "exampleRu": "Плавание укрепляет мышцы спины."
+    },
+    {
+      "id": "fc_tr_a2_09_7",
+      "front": "Üşütmek",
+      "ipa": "[ü-şüt-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Shamollamoq",
+      "backRu": "Простудиться",
+      "example": "İnce ceketle dışarı çıktım, galiba biraz üşüttüm.",
+      "exampleUz": "Yupqa kurtkada ko‘chaga chiqdim, chamasi biroz shamolladim.",
+      "exampleRu": "Я вышел на улицу в лёгкой куртке и, кажется, немного простудился."
+    },
+    {
+      "id": "fc_tr_a2_09_8",
+      "front": "İyileşmek",
+      "ipa": "[i-yi-leş-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Tuzalmoq / sog‘aymoq",
+      "backRu": "Выздоравливать, поправляться",
+      "example": "İlaçlarımı düzenli içtim ve üç günde tamamen iyileştim.",
+      "exampleUz": "Dorilarimni muntazam ichdim va uch kunda butunlay tuzaldim.",
+      "exampleRu": "Я регулярно принимал лекарства и полностью выздоровел за три дня."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a2_09_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Doktor: Geçmiş olsun! Bugün şikâyetiniz nedir?",
+        "Hasta: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Klinikada shifokorga shikoyatni ünlü düşmesi qoidasiga amal qilib xatosiz aytadigan javobni tanlang:",
+      "textRu": "Выберите ответ пациента, в котором все формы с ünlü düşmesi образованы без ошибок:",
+      "options": [
+        "Galiba biraz üşüttüm; burunum tıkalı, boyunum tutuldu ve göğüsüm ağrıyor.",
+        "Galiba biraz üşüttüm; burnum tıkalı, boynum tutuldu ve sağ omzum ağrıyor.",
+        "Galiba biraz iyileştim; ağzım açık ama omuzum ve alınım çok sıcak.",
+        "Galiba biraz nezle oldum; şehire gittim ama vaktim ve ismim yok."
+      ],
+      "correctIndex": 1,
+      "explanation": "«burun→burnum», «boyun→boynum», «omuz→omzum» shakllarining uchalasi ham ünlü düşmesi qoidasiga to‘liq mos.",
+      "explanationRu": "Все три формы — «burnum», «boynum», «omzum» — верно образованы по закону ünlü düşmesi.",
+      "explanations": [
+        "«burunum, boyunum, göğüsüm» xato — 2-bo‘g‘indagi tor unli tushishi shart (burnum, boynum, göğsüm).",
+        "To‘g‘ri! Barcha tana a’zolari ünlü düşmesi bilan to‘g‘ri yozilgan va kontekstga mos.",
+        "«iyileştim» (tuzaldim) shikoyatga zid, «omuzum, alınım» esa ünlü düşmesi qoidasini buzadi.",
+        "«şehire» emas «şehre» bo‘lishi kerak, gap ma’nosi ham klinik shikoyatga mos emas."
+      ]
+    },
+    {
+      "id": "q_tr_a2_09_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Asl o‘zaklarni unli qo‘shimcha olgandagi to‘g‘ri ünlü düşmesi shakli bilan juftlang:",
+      "textRu": "Сопоставьте исходные слова с их правильной формой при выпадении гласной (ünlü düşmesi):",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "ağız + ım",
+          "right": "ağzım (og‘zim)"
+        },
+        {
+          "id": "p2",
+          "left": "göğüs + üm",
+          "right": "göğsüm (ko‘kragim)"
+        },
+        {
+          "id": "p3",
+          "left": "vakit + im",
+          "right": "vaktim (vaqtim)"
+        },
+        {
+          "id": "p4",
+          "left": "nehir + i",
+          "right": "nehri (daryosi)"
+        }
+      ],
+      "explanation": "Unli bilan boshlanuvchi qo‘shimcha oldidan 2-bo‘g‘indagi tor unli tushadi: ağzım, göğsüm, vaktim, nehri.",
+      "explanationRu": "Перед гласным аффиксом выпадает узкая гласная второго слога: ağzım, göğsüm, vaktim, nehri."
+    },
+    {
+      "id": "q_tr_a2_09_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Yalancı eş değer tekshiruvi: «Yüzme sporu sırt kaslarını güçlendiriyor ve duruşu düzeltiyor» gapidagi «sırt» so‘zi nimani anglatadi?",
+      "textRu": "Проверка ложного друга: что означает слово «sırt» во фразе «Yüzme sporu sırt kaslarını güçlendiriyor»?",
+      "options": [
+        "Terining tashqi qobig‘i va yuzasi",
+        "Inson tanasining orqa / kurak qismi",
+        "Oyoq to‘pig‘i va bilak bo‘g‘imi",
+        "Oshqozon va me’da devori"
+      ],
+      "correctIndex": 1,
+      "explanation": "O‘zbekcha «sirt» (tashqi yuza) bilan adashtirmang: turk tilida «sırt» — insonning orqa/kurak qismi (beldan yuqoridagi orqa).",
+      "explanationRu": "Не путайте с узб. «sirt» (поверхность): в турецком «sırt» — это спина.",
+      "explanations": [
+        "Bu yalancı eş değer tuzog‘i: tashqi yuza turkchada «yüzey» yoki «dış» deyiladi.",
+        "To‘g‘ri! «sırt kasları» = orqa mushaklari.",
+        "Bilak/to‘piq — «bilek».",
+        "Oshqozon — «mide»."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a2_09_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Barcha ünlü düşmesi shakllari («şehir, isim, resim, gönül») to‘g‘ri yozilgan yagona gapni toping:",
+    "textRu": "Закрепление: выберите единственное предложение, где все формы с ünlü düşmesi (şehir, isim, resim, gönül) написаны без ошибок:",
+    "options": [
+      "Sabah şehire indim, danışmada isimi söyledim ve eski aile resmini görünce annemin gönülü rahatladı.",
+      "Sabah şehre indim, danışmada ismimi söyledim ve eski aile resmini görünce annemin gönlü rahatladı.",
+      "Sabah şehre indim, danışmada ismimi söyledim ve eski aile resimi görünce annemin gönlü rahatladı.",
+      "Sabah şehire indim, danışmada ismimi söyledim ve eski aile resmini görünce annemin gönlü rahatladı."
+    ],
+    "correctIndex": 1,
+    "explanation": "To‘rtala so‘zda ham unli qo‘shimcha oldidan 2-bo‘g‘indagi tor unli tushadi: şehir→şehre, isim→ismimi, resim→resmini, gönül→gönlü.",
+    "explanationRu": "Во всех четырёх словах выпадает гласная второго слога: şehre, ismimi, resmini, gönlü.",
+    "explanations": [
+      "«şehire, isimi, gönülü» shakllarida ünlü düşmesi bajarilmagan.",
+      "To‘g‘ri! «şehre, ismimi, resmini, gönlü» — barchasi TDK imlosiga to‘liq mos.",
+      "«resimi» noto‘g‘ri — «resim + i → resmi» (resmini) bo‘lishi kerak.",
+      "«şehire» noto‘g‘ri — «şehir + e → şehre» bo‘lishi shart."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "sırt",
+      "turkishMeaningUz": "orqa / kurak qismi (tana a’zosi)",
+      "turkishMeaningRu": "спина (часть тела)",
+      "uzbekLookalike": "sirt",
+      "uzbekMeaning": "tashqi yuza, sirtqi tomon (TR: yüzey / dış)",
+      "exampleTr": "Yüzme sporu sırt kaslarını güçlendiriyor ve duruşu düzeltiyor."
+    },
+    {
+      "turkish": "kalp",
+      "turkishMeaningUz": "yurak (anatomik va tibbiy organ)",
+      "turkishMeaningRu": "сердце (анатомический орган)",
+      "uzbekLookalike": "qalb",
+      "uzbekMeaning": "ma’naviy ko‘ngil, dil (TR: gönül; anatomik yurak = kalp)",
+      "exampleTr": "Dedem her altı ayda bir kalp kontrolü için kardiyolojiye gidiyor."
+    }
+  ],
+  "coversAuditGaps": [
+    "Turkish vowel drop (ünlü düşmesi) across two-syllable body-part nouns (ağız→ağzım, burun→burnum, alın→alnım, boyun→boynum, omuz→omzum, göğüs→göğsüm, beyin→beynim)",
+    "Everyday loanword and native nouns undergoing ünlü düşmesi before vowel-initial suffixes (şehir→şehre, isim→ismim, resim→resmi, vakit→vaktim, izin→iznim, akıl→aklım, fikir→fikrim, oğul→oğlum, gönül→gönlüm, ömür→ömrüm, nehir→nehri, sabır→sabrım)",
+    "Clinic consultation vocabulary, symptom reporting, body parts, and sırt/kalp Uzbek false friends"
+  ],
+  "culturalNoteUz": "Turkiyada bemorga yoki shamollagan tanishingizga birinchi bo‘lib «Geçmiş olsun!» («O‘tgani rost bo‘lsin / Tezroq tuzaling!») deyiladi. Bu tilak nafaqat kasallikda, balki har qanday noxush voqeadan keyin ham ko‘ngil ko‘tarish uchun aytiladi.",
+  "culturalNoteRu": "В Турции при болезни или любой неприятности первым делом желают «Geçmiş olsun!» («Пусть останется в прошлом / Выздоравливайте!»). В клиниках это стандартное приветствие врача и медсестры.",
+  "reviewStatus": "published"
+}

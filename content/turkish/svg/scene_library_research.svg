@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+  </defs>
+  
+      <rect width="960" height="540" fill="url(#g_bg)"/>
+      <rect x="95" y="75" width="770" height="250" rx="22" fill="#78350F" opacity="0.9"/>
+      <rect x="125" y="105" width="710" height="90" rx="10" fill="#FEF3C7"/>
+      <rect x="145" y="120" width="44" height="75" rx="6" fill="#E11D48"/>
+      <rect x="200" y="114" width="52" height="81" rx="6" fill="#4F46E5"/>
+      <rect x="262" y="124" width="40" height="71" rx="6" fill="#059669"/>
+      <rect x="312" y="116" width="48" height="79" rx="6" fill="#D97706"/>
+      <rect x="445" y="120" width="56" height="75" rx="6" fill="#0284C7"/>
+      <rect x="512" y="115" width="44" height="80" rx="6" fill="#7C3AED"/>
+      <rect x="568" y="124" width="50" height="71" rx="6" fill="#E11D48"/>
+      <rect x="630" y="118" width="48" height="77" rx="6" fill="#0D9488"/>
+      <rect x="125" y="212" width="710" height="85" rx="10" fill="#FEF3C7"/>
+      <rect x="180" y="355" width="600" height="125" rx="24" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="4"/>
+      <path d="M295 390 Q385 368 480 398 Q575 368 665 390 L665 452 Q575 432 480 456 Q385 432 295 452 Z" fill="#EEF2FF" stroke="#4F46E5" stroke-width="4"/>
+    
+</svg>

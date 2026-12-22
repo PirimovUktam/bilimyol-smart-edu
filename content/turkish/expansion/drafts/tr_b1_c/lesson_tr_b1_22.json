@@ -1,0 +1,1174 @@
+{
+  "id": "lesson_tr_b1_22",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "22-qism · Bozorda jonli suhbat: turkcha deyimlar va soxta ekvivalentlar",
+  "title": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+  "titleRu": "Повседневные турецкие идиомы (deyimler) и узбекско-турецкие ложные друзья переводчика",
+  "summary": "Kundalik nutqda eng faol 22 ta turkcha deyim (kulak asmak, kulak misafiri olmak, gözüne girmek, etekleri zil çalmak, ağzından kaçırmak, kafaya takmak, içine sinmek, ayak uydurmak va b.) hamda o‘zbeklar eng ko‘p adashtiradigan 18 ta yalancı eş değer (hayır, kaldırmak/bırakmak, götürmek/getirmek, bulmak/olmak/almak, düşmek, kırmak, uğurlu, koyun/kavun, soymak, çorap, dönmek).",
+  "summaryRu": "22 употребительные повседневные идиомы турецкого языка (kulak asmak, kulak misafiri olmak, gözüne girmek, etekleri zil çalmak, ağzından kaçırmak, kafaya takmak, içine sinmek, ayak uydurmak и др.) и 18 ключевых узбекско-турецких ложных друзей (hayır, kaldırmak/bırakmak, götürmek/getirmek, bulmak/olmak/almak, düşmek, kırmak, uğurlu, koyun/kavun, soymak, çorap, dönmek).",
+  "canDoUz": "Kundalik turkcha muloqotda tana a’zolari ishtirokidagi mashhur deyimlarni shaxs va zamonga moslab to‘g‘ri tushuna va qo‘llay olaman, shuningdek o‘zbekcha–turkcha soxta ekvivalentlardan kelib chiqadigan kulgili va noqulay xatolarning oldini ola olaman.",
+  "canDoRu": "Могу точно понимать и употреблять в живой речи популярные турецкие идиомы с названиями частей тела, правильно изменяя их по лицам и временам, а также избегать ошибок из-за узбекско-турецких ложных друзей.",
+  "sceneVisualId": "scene_bazaar_market",
+  "sceneVisualAltUz": "Istanbulning gavjum tarixiy bozor rastalari yonida uch do‘stning turkcha deyimlar va o‘zbekcha–turkcha soxta ekvivalentlar haqidagi quvnoq suhbati.",
+  "sceneVisualAltRu": "Оживлённая беседа троих друзей возле торговых рядов стамбульского базара о турецких идиомах и ложных друзьях переводчика.",
+  "hookUz": "Turkiya bozorida sotuvchiga «Ikki kilo koyun bering» desangiz, u sizga qovun emas, qo‘y tushunishini bilarmidingiz? Yoki avtobusdan tushganda «otobüsten düştüm» desangiz, atrofdagilar «yiqilib tushibsiz-ku!» deb xavotir olishinichi? Ushbu darsda Istanbul bozori muhitida turk tiliga jon beradigan 22 ta mashhur deyimni va o‘zbek talabalari eng ko‘p tushadigan 18 ta soxta ekvivalent tuzog‘ini bir umrga o‘zlashtiramiz!",
+  "hookRu": "Знаете ли вы, что попросив на турецком базаре «iki kilo koyun», вы просите не дыню («kavun»), а овцу? А фраза «otobüsten düştüm» заставит всех подумать, что вы упали из автобуса! В этом уроке на стамбульском базаре мы освоим 22 живые турецкие идиомы и 18 важнейших ложных друзей.",
+  "dialogueAudioId": "audio_tr_b1_22",
+  "dialogueLines": [
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Baksana Nargiza, şu antika dükkânındaki bakır demlikte gözüm kaldı ama bugün senin de ağzın kulaklarına varmış; güzel bir haber mi aldın?",
+      "uz": "Qara-chi, Nargiza, ana u antikvariat do‘konidagi mis choynakda ko‘zim qoldi, lekin bugun sening ham og‘zing qulog‘ingga yetibdi; biror xushxabar oldingmi?",
+      "ru": "Смотри, Наргиза, я загляделась на медный чайник в той антикварной лавке, а у тебя сегодня улыбка до ушей — ты получила хорошую новость?"
+    },
+    {
+      "speaker": "Nargiza",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Evet Defne, yüksek lisans bursunu kazandığımı öğrenince sevinçten eteklerim zil çaldı! Ama dün bu pazarda bir an kafam karıştı: Manavdan iki kilo kavun alacaktım, yanlışlıkla koyun deyince adam bana şaşkın şaşkın baktı.",
+      "uz": "Ha, Defne, magistratura stipendiyasini yutganimni bilganimda quvonchdan terimga sig‘may ketdim! Ammo kecha shu bozorda bir zum boshim qotib qoldi: meva sotuvchidan ikki kilo qovun olmoqchi edim, adashib «koyun» (qo‘y) deganimda u menga hayron bo‘lib qaradi.",
+      "ru": "Да, Дефне, когда я узнала, что выиграла стипендию в магистратуру, я буквально запрыгала от радости! Зато вчера на этом рынке я на секунду растерялась: хотела купить два килограмма дыни («kavun»), но по ошибке сказала «koyun» (овца), и продавец удивлённо на меня посмотрел."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hiç kafaya takma Nargiza, boş ver! Geçen hafta ben de lokantada yan masadaki turistlerin sohbetine kulak misafiri oldum; biri çorba yerine çorap istemiş, diğeri ise elma soymak fiilini tamamen yanlış anlamış. Sen yine de bu şehre harika ayak uyduruyorsun.",
+      "uz": "Buni sira ko‘nglingga olma, Nargiza, qo‘l silta! O‘tgan hafta men ham oshxonada yon stoldagi sayyohlar suhbatini tasodifan eshitib qoldim; biri sho‘rva («çorba») o‘rniga paypoq («çorap») so‘ragan ekan, ikkinchisi esa olma archmoq («soymak») fe’lini butunlay boshqacha tushunibdi. Sen baribir bu shaharga juda zo‘r moslashyapsan.",
+      "ru": "Совсем не бери в голову, Наргиза, махни рукой! На прошлой неделе я невольно услышал разговор туристов в кафе: один попросил носки («çorap») вместо супа («çorba»), а другой совершенно неверно понял глагол «soymak» (чистить кожуру). Ты и так прекрасно адаптируешься к городу."
+    },
+    {
+      "speaker": "Nargiza",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Teşekkür ederim Emre! İlk aylarda olmak, almak ve bulmak fiillerini karıştırıyordum; hatta bir gün ofiste dosyayı masada bıraktım diyeceğime kaldırdım demişim, durakta da otobüsten indim yerine düştüm deyince şoför çok telaşlanmıştı.",
+      "uz": "Rahmat, Emre! Dastlabki oylarda «olmak» (bo‘lmoq), «almak» (olmoq) va «bulmak» (topmoq) fe’llarini adashtirardim; hatto bir kuni ofisda faylni stolda qoldirdim («bıraktım») deyish o‘rniga «kaldırdım» (yig‘ishtirdim/olib qo‘ydim) deb yuboribman, bekatda esa avtobusdan tushdim («indim») o‘rniga «düştüm» (yiqildim) deganimda haydovchi juda xavotirlangan edi.",
+      "ru": "Спасибо, Эмре! В первые месяцы я путала глаголы «olmak», «almak» и «bulmak»; однажды в офисе вместо «bıraktım» (оставила файл на столе) сказала «kaldırdım» (убрала), а на остановке вместо «indim» (вышла из автобуса) сказала «düştüm» (упала), чем сильно испугала водителя."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İçin rahat etsin, böyle anılar dil öğrenmenin en eğlenceli parçasıdır! Üstelik bölüm başkanınız senin çok çalışkan olduğunu, elinden geleni yaptığını ve kısa sürede hocaların gözüne girdiğini söyledi. Hiç burnun havada olmadığı için herkes seni çok seviyor.",
+      "uz": "Ko‘ngling xotirjam bo‘lsin, bunday xotiralar til o‘rganishning eng qiziqarli qismidir! Ustiga-ustak, kafedra mudiringiz sening juda mehnatkash ekaningni, qo‘lingdan kelgan barcha ishni qilayotganingni va qisqa vaqtda ustozlarning ishonchini qozonganingni aytdi. Aslo dimog‘dor bo‘lmaganing uchun hamma seni juda yaxshi ko‘radi.",
+      "ru": "Будь спокойна на душе, такие истории — самая весёлая часть изучения языка! К тому же ваш заведующий кафедрой сказал, что ты очень трудолюбива, делаешь всё возможное и быстро завоевала расположение преподавателей. Все тебя любят за то, что ты совсем не задираешь нос."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haklısın Defne, sözünü tutmayanlar kolayca gözden düşer ama Nargiza her derste hocayı can kulağıyla dinliyor. Bakın şu tezgâhın sahibi Hasan amca da çok eli açık bir esnaftır; az kalsın hafta sonu düzenleyeceğimiz sürpriz kutlamayı da ağzımdan kaçıracaktım!",
+      "uz": "Haqsan, Defne, va’dasida turmaydiganlar osongina nazardan qoladi, ammo Nargiza har darsda ustozni jon qulog‘i bilan tinglaydi. Qaranglar, ana u rastaning egasi Hasan amaki ham juda qo‘li ochiq savdogar; sal qolsa dam olish kuni uyushtirmoqchi bo‘lgan syurpriz bayramimizni ham og‘zimdan gullab qo‘yardim!",
+      "ru": "Ты права, Дефне, те, кто не держит слово, быстро теряют уважение, а Наргиза на каждом занятии слушает преподавателя с огромным вниманием. Смотрите, владелец того прилавка дядя Хасан — очень щедрый торговец; ой, я чуть не проговорился о праздничном сюрпризе, который мы готовим на выходные!"
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Emre, buna göz yumamam, o kadar dil döktüm sırrı sakla diye ama yine dayanamadın! Bu arada Nargiza, baharatçının adı tam dilimin ucunda ama çıkaramıyorum; şu sokağın sonundan sola dönünce hemen karşımıza çıkacak.",
+      "uz": "Emre, bunga ko‘z yuma olmayman, sirni saqla deb shuncha tushuntirdim-u, baribir chiday olmading! Aytgancha, Nargiza, ziravorlar do‘konining nomi xuddi tilimning uchida turibdi, lekin eslay olmayapman; ana u ko‘cha oxiridan chapga burilganimizda darhol ro‘paramizdan chiqadi.",
+      "ru": "Эмре, я не могу закрыть на это глаза, я столько тебя уговаривала сохранить секрет, а ты снова не удержался! Кстати, Наргиза, название лавки специй вертится у меня на кончике языка, но не могу вспомнить; если повернуть налево в конце той улицы, она окажется прямо перед нами."
+    },
+    {
+      "speaker": "Nargiza",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Sürpriziniz için şimdiden çok sevindim! Şimdi ben eve taze kavun ve kardeşim için yün çorap alayım, Emre de bu ağır poşeti arabaya kadar götürsün. Porselen fincanları kırmadan dikkatlice taşıyalım, ayrılırken de satıcıya yanlışlıkla hayır değil, hoşça kalın diyelim!",
+      "uz": "Syurprizingiz uchun oldindan juda xursandman! Hozir men uyga yangi qovun va ukam uchun jun paypoq olay, Emre esa bu og‘ir paketni mashinagacha olib borsin. Chinni piyolalarni sindirmasdan ehtiyotkorlik bilan ko‘taraylik, xayrlashayotganda esa sotuvchiga adashib «hayır» (yo‘q) emas, «hoşça kalın» (xayr) deylik!",
+      "ru": "Я уже заранее очень рада вашему сюрпризу! Сейчас я куплю домой свежую дыню и шерстяные носки для брата, а Эмре пусть отнесёт этот тяжёлый пакет до машины. Понесём фарфоровые чашки осторожно, чтобы не разбить, а при прощании скажем продавцу не «hayır», а «hoşça kalın»!"
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harikasın Nargiza, bütün farkları kapmışsın! Yeni aldığın fincanlar da evine uğurlu gelsin. Ayrıca kapıdaki o sevimli köpek yavrusuna da biraz su getirelim; dün sıcak havada burada kalmış.",
+      "uz": "Ajoyibsan, Nargiza, barcha farqlarni ilg‘ab olibsan! Yangi olgan piyolalaring ham uyingga qutlug‘ kelsin. Bundan tashqari, eshik yonidagi ana u yoqimtoy kuchukchaga ham biroz suv olib kelaylik; kecha issiq havoda shu yerda qolgan ekan.",
+      "ru": "Молодец, Наргиза, ты уловила все различия! Пусть новые чашки принесут удачу в твой дом. А ещё давай принесём немного воды тому милому щенку у входа — вчера в жару он оставался здесь."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İşte bu alışveriş tamamen içime sindi! Hafta sonları canın sıkılırsa yine haber ver, pazarı gezip esnafın konuşmalarına kulak asarsan kısa sürede bütün deyimleri ana dilin gibi kullanmaya başlarsın.",
+      "uz": "Mana bu xarid butunlay ko‘nglimga o‘tirdi! Dam olish kunlari zeriksang yana xabar ber, bozorni aylanib savdogarlarning gaplariga quloq solsang, qisqa vaqtda barcha deyimlarni ona tilingdek ishlata boshlaysan.",
+      "ru": "Вот эта покупка действительно пришлась мне по душе! Если на выходных станет скучно, снова пиши: прогуливаясь по базару и прислушиваясь к речи торговцев, ты быстро начнёшь употреблять все идиомы как на родном языке."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_22_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Bozordagi dialogga ko‘ra Nargizaning quvonchiga nima sabab bo‘lgan va u avvalroq qaysi soxta ekvivalent tufayli bozorda kulgili vaziyatga tushgan?",
+    "textRu": "Согласно диалогу на базаре, чему так обрадовалась Наргиза и из-за какого ложного друга она попала в забавную ситуацию на рынке?",
+    "options": [
+      "Yangi ish topgani uchun quvongan; oshxonada sho‘rva o‘rniga paypoq so‘ragan",
+      "Magistratura stipendiyasini yutgani uchun quvongan; bozorda qovun («kavun») o‘rniga adashib qo‘y («koyun») degan",
+      "Qadimiy mis choynakni arzon sotib olgani uchun quvongan; sotuvchiga xayrlashayotganda «hayır» degan",
+      "Ziravor do‘konini oson topgani uchun quvongan; avtobus haydovchisiga «kaldırdım» degan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nargiza «yüksek lisans bursunu kazandığımı öğrenince sevinçten eteklerim zil çaldı» va «iki kilo kavun alacaktım, yanlışlıkla koyun deyince adam bana şaşkın şaşkın baktı» deb hikoya qiladi.",
+    "explanationRu": "Наргиза обрадовалась стипендии в магистратуру («yüksek lisans bursunu kazandığımı öğrenince eteklerim zil çaldı»), а на рынке по ошибке сказала «koyun» (овца) вместо «kavun» (дыня).",
+    "explanations": [
+      "Sho‘rva o‘rniga paypoq so‘ragan kishi Nargiza emas, Emre oshxonada eshitib qolgan sayyoh edi.",
+      "To‘g‘ri! Magistratura stipendiyasi va «kavun / koyun» adashuvi dialogda aniq aytilgan.",
+      "Mis choynakda Defnening ko‘zi qolgan, Nargiza esa uni sotib olmagan.",
+      "Nargiza avtobusda «düştüm», ofisda esa «kaldırdım» degan, bu ikkalasini aralashtirmaslik kerak."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Deyimler · Ko‘z, quloq, qo‘l, og‘iz",
+      "badgeRu": "Идиомы · Глаз, ухо, рука, рот",
+      "title": "Turk tiliga jon beruvchi eng mashhur iboralar",
+      "titleRu": "Самые яркие повседневные идиомы турецкого",
+      "turkishText": "gözüne girmek · gözü kalmak · kulak asmak · etekleri zil çalmak · ağzı kulaklarına varmak",
+      "pronunciation": "[gö-zü-NE gir-MEK · ku-LAK as-MAK · e-tek-le-Rİ zil çal-MAK · a:-ZI ku-lak-la-rı-NA var-MAK]",
+      "uzExplanation": "Turk tilidagi «deyim» lar so‘zma-so‘z tarjima qilinmaydi, balki ko‘chma ma’no beradi: «etekleri zil çalmak» = quvonchdan terisiga sig‘maslik, «gözüne girmek» = ishonchini qozonmoq, «kulak asmak» = gapga quloq solmoq, «gözü kalmak» = havasi ketmoq.",
+      "ruExplanation": "Турецкие идиомы («deyimler») не переводятся буквально: «etekleri zil çalmak» — прыгать от радости, «gözüne girmek» — завоевать расположение, «kulak asmak» — прислушиваться, «gözü kalmak» — заглядеться."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Deyim grammatikasi · B1",
+      "badgeRu": "Грамматика идиом · B1",
+      "title": "Deyimlarda shaxs egaligi va zamon o‘zgarishi",
+      "titleRu": "Личные аффиксы и спряжение внутри идиом",
+      "turkishText": "kafası karışmak → kafam karıştı  |  içi rahat etmek → için rahat etsin  |  elinden geleni yapmak → elimizden geleni yaptık",
+      "pronunciation": "Egalik (-m/-n/-ı/-mız) + fe’l zamoni birgalikda o‘zgaradi!",
+      "uzExplanation": "Lug‘atda deyim 3-shaxsda beriladi («kafası karışmak», «ağzından kaçırmak», «etekleri zil çalmak»), lekin gapda egalik qo‘shimchasi egaga moslashadi: «kafam karıştı» (mening boshim qotdi), «eteklerim zil çaldı», «ağzımdan kaçıracaktım».",
+      "ruExplanation": "В словаре идиома даётся в 3-м лице («kafası karışmak», «ağzından kaçırmak»), но в речи притяжательный аффикс согласуется с подлежащим: «kafam karıştı», «ağzımdan kaçıracaktım», «elimizden geleni yaptık»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "His-tuyg‘u va muloqot deyimlari",
+      "badgeRu": "Идиомы эмоций и общения",
+      "title": "Kundalik suhbatda doim kerak bo‘ladigan 10 ibora",
+      "titleRu": "10 незаменимых идиом для живой беседы",
+      "turkishText": "kafaya takmak · boş vermek · içine sinmek · canı sıkılmak · can kulağıyla dinlemek · dilinin ucunda olmak · dil dökmek · ayak uydurmak",
+      "pronunciation": "[ka-fa-YA tak-MAK · i-çi-NE sin-MEK · can ku-la-IY-la din-le-MEK · a-YAK uy-dur-MAK]",
+      "uzExplanation": "Tasalli berishda «Hiç kafaya takma, boş ver, için rahat etsin!», biror narsa juda yoqsa «Tam içime sindi», yangi muhitga ko‘nikishda «ayak uydurmak», biror nomni eslay olmay turganda «dilimin ucunda» deyish nutqingizni tabiiy qiladi.",
+      "ruExplanation": "Чтобы подбодрить друга, говорят «Hiç kafaya takma, boş ver, için rahat etsin!», о полном удовлетворении — «içime sindi», об адаптации — «ayak uydurmak», о забытом слове — «dilimin ucunda»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Bozor va kundalik so‘z juftliklari",
+      "badgeRu": "Опасные пары на рынке и в быту",
+      "title": "Birgina harf ma’noni butunlay o‘zgartiradi!",
+      "titleRu": "Одна буква полностью меняет смысл!",
+      "turkishText": "koyun ↔ kavun  |  çorap ↔ çorba  |  köpek ↔ köpük  |  soymak  |  uğurlu",
+      "pronunciation": "[ko-YUN ≠ ka-VUN · ço-RAP ≠ çor-BA · kö-PEK ≠ kö-PÜK · soy-MAK = archmoq · u-ur-LU = qutlug‘]",
+      "uzExplanation": "Turkiyada «kavun» — qovun, «koyun» — qo‘y; «çorap» — paypoq, «çorba» — sho‘rva; «soymak» — meva po‘stini archmoq (o‘zbekcha so‘ymoq emas!); «uğurlu» — xayrli, omadli («Uğurlu olsun!», aslo o‘g‘ri emas!).",
+      "ruExplanation": "В турецком «kavun» — дыня, «koyun» — овца; «çorap» — носки, «çorba» — суп; «soymak» — чистить от кожуры (или грабить), а не «резать скот»; «uğurlu» — приносящий удачу (а не «вор»)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Fe’l xaritasi",
+      "badgeRu": "Узбекский ↔ Турецкий · Карта глаголов",
+      "title": "O‘zbekcha fe’llar bilan «egizak» ko‘ringan 8 ta xavfli fe’l",
+      "titleRu": "8 глаголов-двойников с обманчивым значением",
+      "turkishText": "olmak · almak · bulmak · kalmak  |  kaldırmak · bırakmak  |  götürmek · getirmek  |  inmek · düşmek  |  girmek · kırmak",
+      "pronunciation": "düşmek = yiqilmoq (tushmoq = inmek) · kırmak = sindirmoq (kirmoq = girmek) · dönmek = qaytmoq/burilmoq",
+      "uzExplanation": "O‘zbek tilidagi «bo‘lmoq = olmak», «olmoq = almak», «topmoq = bulmak», «qoldirmoq = bırakmak», «ko‘tarmoq = kaldırmak», «olib bormoq = götürmek», «olib kelmoq = getirmek», «transportdan tushmoq = inmek» (düşmek — yiqilmoq!), «kirmoq = girmek» (kırmak — sindirmoq!).",
+      "ruExplanation": "Запомните точные соответствия: «olmak» — быть/стать, «almak» — брать/купить, «bulmak» — находить, «bırakmak» — оставлять, «kaldırmak» — поднимать/убирать, «götürmek» — относить, «getirmek» — приносить, «inmek» — выходить из транспорта («düşmek» — падать), «girmek» — входить («kırmak» — разбивать).",
+      "wrongUzbekTransfer": "Otobüsten düştüm, çantamı masada kaldırdım ve odaya kırdım. (❌)",
+      "naturalTurkish": "Otobüsten indim, çantamı masada bıraktım ve odaya girdim."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Eng mashhur xato!",
+      "badgeRu": "Ложный друг · Самая частая ошибка!",
+      "title": "Xayrlashayotganda aslo «Hayır!» demang!",
+      "titleRu": "Никогда не прощайтесь словом «Hayır!»!",
+      "turkishText": "Hayır!  |  Hoşça kalın! · Görüşürüz! · İyi günler! · Güle güle!",
+      "pronunciation": "[HA-yır = qat’iy YO‘Q · HOŞ-ça KA-lın / gö-rü-ŞÜ-rüz = xayr, ko‘rishguncha]",
+      "uzExplanation": "O‘zbek tilida do‘kondan yoki ofisdan chiqayotganda «Xayr!» deymiz. Turk tilida esa «Hayır!» faqat «Yo‘q!» degani! Xayrlashayotganda ketayotgan odam «Hoşça kalın / İyi günler / Görüşürüz», qolayotgan odam esa «Güle güle!» deydi.",
+      "ruExplanation": "В турецком «Hayır!» означает категоричное «Нет!», а не прощание. Уходящий говорит «Hoşça kalın / Görüşürüz / İyi günler», а остающийся — «Güle güle!».",
+      "wrongUzbekTransfer": "Teşekkürler, yarın görüşürüz, hayır! (❌)",
+      "naturalTurkish": "Teşekkürler, yarın görüşürüz, hoşça kalın!"
+    }
+  ],
+  "grammarLab": {
+    "title": "Deyimlarda unli tushishi va kelishik zanjiri: ağız → ağzı → ağzından → ağzından kaçırmak",
+    "titleRu": "Цепочка выпадения гласного и падежа в идиоме: ağız → ağzı → ağzından → ağzından kaçırmak",
+    "root": "ağız",
+    "rootMeaningUz": "og‘iz",
+    "rootMeaningRu": "рот",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-ı (ı düşer)",
+        "surfaceForm": "ağzı",
+        "triggerVowel": "ı (kalın, düz) + ünlü düşmesi",
+        "ruleNoteUz": "Tana a’zosi «ağız» ga unli bilan boshlanuvchi 3-shaxs egalik «-ı» qo‘shilganda ikkinchi bo‘g‘indagi «ı» tushib qoladi: «ağzı kulaklarına varmak».",
+        "ruleNoteRu": "При присоединении притяжательного аффикса «-ı» к слову «ağız» выпадает узкая гласная второго слога: «ağzı».",
+        "meaningUz": "uning og‘zi",
+        "meaningRu": "его/её рот"
+      },
+      {
+        "suffix": "-ndan",
+        "surfaceForm": "ağzından",
+        "triggerVowel": "ı (kalın) + n birlashtiruvchi",
+        "ruleNoteUz": "3-shaxs egalikdan keyin chiqish kelishigi «-dan» oldidan «n» birlashtiruvchi undoshi keladi.",
+        "ruleNoteRu": "После притяжательного аффикса 3-го лица перед исходным падежом «-dan» вставляется буферная «n».",
+        "meaningUz": "uning og‘zidan",
+        "meaningRu": "изо рта (его/её)"
+      },
+      {
+        "suffix": "+ kaçırmak",
+        "surfaceForm": "ağzından kaçırmak",
+        "triggerVowel": "deyim birikmasi",
+        "ruleNoteUz": "«kaçırmak» fe’li bilan birikib «sirni bilmay og‘zidan gullab qo‘ymoq» ma’nosidagi barqaror deyimni hosil qiladi.",
+        "ruleNoteRu": "В сочетании с «kaçırmak» образует устойчивую идиому «случайно проговориться».",
+        "meaningUz": "og‘zidan gullab qo‘ymoq",
+        "meaningRu": "случайно проговориться"
+      }
+    ],
+    "challengePromptUz": "«Syurprizni bilmay og‘zimdan gullab qo‘ydim» gapida «ağız» so‘zining 1-shaxs birlik egalik + chiqish kelishigi shakli qaysi?",
+    "challengePromptRu": "Выберите верную форму слова «ağız» с 1-м лицом ед. ч. и исходным падежом для фразы «Я случайно проговорился о сюрпризе»:",
+    "challengeStem": "Sürprizi yanlışlıkla ___ kaçırdım (ağız + -ım + -dan)",
+    "challengeOptions": [
+      "ağızımdan",
+      "ağzımdan",
+      "ağzından",
+      "ağızdan"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«ağız» + «-ım» qo‘shilganda unli tushishi yuz berib «ağzım» bo‘ladi, so‘ng chiqish kelishigi «-dan» ulanadi: «ağzımdan kaçırdım».",
+    "explanationRu": "При присоединении «-ım» происходит выпадение гласного («ağzım»), затем добавляется «-dan»: «ağzımdan kaçırdım»."
+  },
+  "speaking": {
+    "scenario": "Do‘stingizga yangi shaharga moslashish jarayonidagi kulgili til sarguzashtingizni turkcha deyimlar bilan so‘zlab berish",
+    "scenarioRu": "Рассказ другу о забавном языковом недоразумении при адаптации к новому городу с использованием турецких идиом",
+    "targetPhrase": "Başta bazı kelimeler yüzünden kafam karışsa da hiç kafaya takmadım; tecrübeli dostlarıma kulak asarak ve elimden geleni yaparak kısa sürede bu şehre ayak uydurdum.",
+    "pronunciationGuide": "[baş-TA BA:-zı ke-li-me-LER yü-zün-DEN ka-FAM ka-rış-SA da hiç ka-fa-YA TAK-ma-dım · tec-rü-be-Lİ dost-la-rı-MA ku-LAK a-SA-rak ve e-lim-DEN ge-le-Nİ ya-PA-rak kı-SA sü-re-DE bu şeh-RE a-YAK uy-dur-DUM]",
+    "meaningUz": "Boshida ayrim so‘zlar tufayli boshim qotgan bo‘lsa-da, sira ko‘nglimga olmadim; tajribali do‘stlarimga quloq solib va qo‘limdan kelgan barcha ishni qilib qisqa vaqtda bu shaharga moslashib ketdim.",
+    "meaningRu": "Хотя поначалу я путался из-за некоторых слов, я совсем не принимал это близко к сердцу; прислушиваясь к опытным друзьям и делая всё возможное, я быстро привык к этому городу.",
+    "roleplayPromptTr": "Türkçe öğrenirken seni şaşırtan bir kelime ya da çok sevdiğin bir deyim oldu mu? İlk günlerde yeni ortama nasıl alıştın?",
+    "roleplayPromptUz": "Turk tilini o‘rganayotganingda seni hayratga solgan so‘z yoki juda yoqtirgan deyiming bo‘lganmi? Dastlabki kunlarda yangi muhitga qanday ko‘nikding?",
+    "roleplayPromptRu": "Было ли слово, которое удивило тебя при изучении турецкого, или особенно полюбившаяся идиома? Как ты привыкал к новой обстановке в первые дни?",
+    "modelReplies": [
+      "İlk geldiğimde pazardan kavun yerine koyun isteyince biraz kafam karıştı ama satıcı güler yüzlü olduğu için hemen içim rahat etti. En sevdiğim deyim «etekleri zil çalmak» çünkü sevinci çok canlı anlatıyor.",
+      "Başta otobüsten inmek yerine düşmek fiilini kullandığım için arkadaşlarım şaşırmıştı ancak hiç kafaya takmadım. Günlük sohbetleri can kulağıyla dinleyince kısa sürede hem deyimleri öğrendim hem de şehre ayak uydurdum."
+    ],
+    "tipsUz": [
+      "Deyim ishlatayotganda egalik qo‘shimchasini o‘zingizga moslashni unutmang: «kafası karışmak» → «kafam karıştı», «içi rahat etmek» → «içim rahat etti».",
+      "Soxta ekvivalentlarni juft-juft qilib baland ovozda mashq qiling: «koyun — kavun», «çorap — çorba», «bırakmak — kaldırmak», «inmek — düşmek»."
+    ],
+    "tipsRu": [
+      "Не забывайте менять притяжательный аффикс внутри идиомы под нужное лицо: «kafam karıştı», «içim rahat etti», «elimden geleni yaptım».",
+      "Тренируйте вслух контрастные пары ложных друзей: «koyun — kavun», «çorap — çorba», «bırakmak — kaldırmak», «inmek — düşmek»."
+    ]
+  },
+  "reading": {
+    "title": "Kundalik turk tiliga rang beruvchi deyimlar va qardosh tillardagi ma’no tuzoqlari",
+    "titleRu": "Идиомы, оживляющие повседневный турецкий, и смысловые ловушки в родственных языках",
+    "passageTr": "Bir yabancı dili orta düzeyde akıcı konuşabilmek için yalnızca dil bilgisini bilmek yetmez; o dilin günlük hayatta yaşayan deyimlerini de tanımak gerekir. Türkçede özellikle göz, kulak, ağız, el ve gönül gibi kelimelerle kurulan deyimler, duyguları tek bir cümleyle son derece canlı biçimde ifade eder. Örneğin, beklediği güzel bir haberi alan bir kişinin sevincini anlatmak için «ağzı kulaklarına vardı» ya da «etekleri zil çaldı» denir. İşinde titiz davranıp yöneticisinin beğenisini kazanan genç bir çalışan «gözüne girerken», verdiği sözleri tutmayan biri kısa sürede «gözden düşebilir». Bir sırrı istemeden söylemek «ağzından kaçırmak», yan masadaki konuşmayı tesadüfen duymak ise «kulak misafiri olmak» olarak bilinir.\n\nGünlük iletişimde bu kalıpların kişi ekleriyle değiştiğini görmek B1 öğrencileri için büyük bir adımdır. Bir arkadaşınız küçük bir hatayı fazla büyütüyorsa ona «Bunu hiç kafaya takma, boş ver, için rahat etsin» diyerek destek olabilirsiniz. Uzun süre uğraşıp sonunda sizi tamamen mutlu eden bir proje için «İçime sindi», yeni bir şehrin hızlı düzenine alışmak için ise «ayak uydurmak» deyimi kullanılır. Dersleri can kulağıyla dinleyen, büyüklerinin önerilerine kulak asan ve elinden geleni yapan öğrenciler, hiçbir zaman burnu havada davranmadıkları gibi çevrelerindeki eli açık insanların da takdirini kazanırlar.\n\nÖte yandan Özbekçe ve Türkçe gibi yakın akraba diller arasında sesçe benzeyen ama anlamca ayrılan kelimeler sık sık şaşırtıcı durumlar doğurur. Türkçede vedalaşırken «hayır» denmez çünkü bu sözcük kesin bir ret bildirir. Aynı şekilde pazardan «kavun» yerine «koyun» istemek, lokantada «çorba» yerine «çorap» söylemek ya da elma «soymak» fiilini yanlış yorumlamak gülümseten anılara yol açar. Fiillerde de dikkatli olmak şarttır: Eşyayı masada «bırakmak» ile masadan «kaldırmak», eve «getirmek» ile dışarıya «götürmek», otobüsten «inmek» ile «düşmek», odaya «girmek» ile bardağı «kırmak» tamamen farklı eylemlerdir. Bu ince ayrımları bağlam içinde öğrendiğinizde hem yeni işinizin «uğurlu» olması dileklerini doğru anlar hem de doğal Türkçeye hızla kavuşursunuz.",
+    "question": {
+      "id": "q_tr_b1_22_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Maqolaning birinchi xatboshisiga ko‘ra quyidagi deyim juftliklaridan qaysi biri bir-biriga qarama-qarshi ma’no anglatadi?",
+      "textRu": "Какая пара идиом из первого абзаца статьи имеет противоположное значение?",
+      "options": [
+        "«ağzı kulaklarına varmak» va «etekleri zil çalmak»",
+        "«gözüne girmek» va «gözden düşmek»",
+        "«ağzından kaçırmak» va «kulak misafiri olmak»",
+        "«gözüne girmek» va «etekleri zil çalmak»"
+      ],
+      "correctIndex": 1,
+      "explanation": "Birinchi xatboshida «gözüne girmek» (ishonchini/mehrini qozonmoq) va «gözden düşmek» (nazardan qolmoq, obro‘sini yo‘qotmoq) bir-biriga zid holat sifatida qiyoslangan.",
+      "explanationRu": "В первом абзаце противопоставлены «gözüne girmek» (завоевать одобрение) и «gözden düşmek» (потерять уважение).",
+      "explanations": [
+        "Ikkalasi ham kuchli quvonchni ifodalovchi yaqin ma’noli deyimlardir.",
+        "To‘g‘ri! «gözüne girmek» (ishonch qozonmoq) va «gözden düşmek» (nazardan qolmoq) aniq antonim iboralardir.",
+        "Bu ikki ibora boshqa-boshqa vaziyatlarni bildiradi (sirni gullab qo‘yish va tasodifan eshitib qolish), ammo antonim emas.",
+        "Ikkalasi ham ijobiy mazmunli iboralardir."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_22_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Ikkinchi xatboshiga ko‘ra kichik xatodan ortiqcha siqilayotgan do‘stga qaysi uchta deyim yordamida dalda berish tavsiya qilingan?",
+        "textRu": "Какими тремя идиомами, согласно второму абзацу, рекомендуется поддержать друга, который слишком переживает из-за мелкой ошибки?",
+        "options": [
+          "«burnu havada olmak», «gözden düşmek», «ağzından kaçırmak»",
+          "«içine sinmek», «ayak uydurmak», «eli açık»",
+          "«kafaya takma», «boş ver», «için rahat etsin»",
+          "«dil dökmek», «gözü kalmak», «canı sıkılmak»"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ikkinchi xatboshida aynan «Bunu hiç kafaya takma, boş ver, için rahat etsin» qolipi bilan do‘stga dalda berish misol qilib keltirilgan.",
+        "explanationRu": "Во втором абзаце приведён точный пример поддержки: «Bunu hiç kafaya takma, boş ver, için rahat etsin».",
+        "explanations": [
+          "Bu iboralar dimog‘dorlik, nazardan qolish va sirni aytib qo‘yishni bildiradi.",
+          "Bular ma’qul kelish, moslashish va saxiylik ma’nolariga ega.",
+          "To‘g‘ri! «kafaya takma» (ko‘nglingga olma), «boş ver» (qo‘l silta), «için rahat etsin» (ko‘ngling xotirjam bo‘lsin) aynan matndan olingan.",
+          "Bu iboralar dalda berish formulasi sifatida keltirilmagan."
+        ]
+      },
+      {
+        "id": "q_tr_b1_22_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshidagi o‘zbekcha–turkcha fe’l juftliklariga ko‘ra qaysi izoh TO‘G‘RI berilgan?",
+        "textRu": "Какое пояснение пар глаголов из третьего абзаца является ВЕРНЫМ?",
+        "options": [
+          "«bırakmak» — stoldan yig‘ishtirmoq, «kaldırmak» — stolda qoldirmoq",
+          "«getirmek» — uyga olib kelmoq, «götürmek» — tashqariga olib bormoq; «girmek» — xonaga kirmoq, «kırmak» — stakanni sindirmoq",
+          "«düşmek» — avtobusdan tushmoq, «inmek» — yerga yiqilmoq",
+          "«uğurlu» — yomon niyatli odam, «hayır» — xushmuomala xayrlashuv"
+        ],
+        "correctIndex": 1,
+        "explanation": "Uchinchi xatboshida «eve getirmek» (uyga olib kelmoq) vs «dışarıya götürmek» (tashqariga olib bormoq) va «odaya girmek» (xonaga kirmoq) vs «bardağı kırmak» (stakanni sindirmoq) aniq ajratilgan.",
+        "explanationRu": "В третьем абзаце чётко противопоставлены «getirmek» (приносить) — «götürmek» (относить) и «girmek» (входить) — «kırmak» (разбивать).",
+        "explanations": [
+          "Bu yerda ma’nolar teskari almashtirilgan: «bırakmak» = qoldirmoq, «kaldırmak» = ko‘tarmoq/yig‘ishtirmoq.",
+          "To‘g‘ri! Barcha to‘rtta fe’lning yo‘nalishi va ma’nosi uchinchi xatboshiga to‘liq mos.",
+          "Aksincha: transportdan tushish — «inmek», yiqilish — «düşmek».",
+          "«uğurlu» — xayrli/omadli, «hayır» esa qat’iy «yo‘q» ma’nosini beradi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_22_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni to‘g‘ri turkcha tartibda joylashtiring («Yangi shaharning tezkor ritmiga qisqa muddatda moslashdim»):",
+      "textRu": "Расставьте слова в верном порядке («Я за короткое время подстроился под быстрый ритм нового города»):",
+      "orderedTokens": [
+        "Yeni",
+        "şehrin",
+        "hızlı",
+        "temposuna",
+        "kısa",
+        "sürede",
+        "ayak",
+        "uydurdum"
+      ],
+      "acceptedAnswers": [
+        "Yeni şehrin hızlı temposuna kısa sürede ayak uydurdum",
+        "Yeni şehrin hızlı temposuna kısa sürede ayak uydurdum."
+      ],
+      "explanation": "«Yeni şehrin hızlı temposuna» (jo‘nalish kelishigidagi to‘ldiruvchi) + «kısa sürede» (payt holi) + «ayak uydurdum» (deyim-kesim) tabiiy turkcha tartibdir.",
+      "explanationRu": "Естественный порядок слов: дополнение в дательном падеже («Yeni şehrin hızlı temposuna»), обстоятельство времени («kısa sürede») и идиома-сказуемое («ayak uydurdum»).",
+      "wrongFeedback": "«ayak uydurmak» deyimini gap oxiriga («ayak uydurdum»), «Yeni şehrin hızlı temposuna» birikmasini esa gap boshiga qo‘ying.",
+      "wrongFeedbackRu": "Поставьте «Yeni şehrin hızlı temposuna» в начало, а идиому «ayak uydurdum» в конец предложения."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_22_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 100,
+      "text": "Do‘stingizga Turkiyadagi bozor yoki kafeda boshdan kechirgan qiziqarli bir kuningiz haqida kamida 100 so‘zlik turkcha xat yoki kundalik yozuvi yozing. Matnda kamida 5 ta deyim (masalan, «gözü kalmak», «kafası karışmak», «kafaya takmak», «etekleri zil çalmak», «içi rahat etmek», «içine sinmek», «ayak uydurmak», «kulak misafiri olmak») hamda kamida 3 ta o‘zbekcha–turkcha soxta ekvivalentga bog‘liq kichik sarguzashtni («kavun/koyun», «kaldırmak/bırakmak», «inmek/düşmek», «hayır/hoşça kal», «getirmek/götürmek» va b.) B1 zamon va ravishdoshlari bilan hikoya qiling.",
+      "textRu": "Напишите письмо другу или дневниковую запись не менее 100 слов на турецком о забавном дне на турецком базаре или в кафе. Используйте минимум 5 идиом урока («gözü kalmak», «kafası karışmak», «kafaya takmak», «etekleri zil çalmak», «içi rahat etmek», «içine sinmek», «ayak uydurmak», «kulak misafiri olmak») и опишите небольшую ситуацию с минимум 3 ложными друзьями («kavun/koyun», «kaldırmak/bırakmak», «inmek/düşmek», «hayır/hoşça kal», «getirmek/götürmek» и др.).",
+      "contextSnippet": "Yordamchi qoliplar: Sevgili arkadaşım, bugün pazarda ... | Başta biraz kafam karıştı çünkü ... | Neyse ki hiç kafaya takmadım ... | Sonunda bütün gün içime sindi ...",
+      "sampleResponse": "Sevgili arkadaşım, bugün Kadıköy pazarında yaşadığım eğlenceli anıları seninle paylaşmak istiyorum. Sabah otobüsten indikten sonra sokağın sonundan sola dönünce renkli bir tezgâhla karşılaştım. Oradaki el yapımı seramik tabaklarda gözüm kaldı ama bütçemi aşacağı için yalnızca eve taze kavun ve kardeşim için kalın yün çorap aldım. İlk geldiğim aylarda kavun yerine koyun istediğim için biraz kafam karışmıştı; bugün ise satıcıyla gülüşerek sohbet edince içim rahat etti. Yan tezgâhta iki öğrencinin Türkçe deyimler hakkındaki konuşmasına kulak misafiri oldum ve onları can kulağıyla dinledim. Eve dönerken ağır poşetleri birlikte götürdüğümüz arkadaşım bana sürpriz bir konser bileti aldığını söyleyince sevinçten eteklerim zil çaldı. Küçük dil hatalarını artık hiç kafaya takmıyorum, elimden geleni yaparak bu şehrin temposuna hızla ayak uyduruyorum. Satıcıya çıkarken hoşça kalın demeyi de unutmadım; kısacası, bütün gün gerçekten içime sindi!",
+      "rubricCriteria": [
+        {
+          "id": "b1_22_w_c1",
+          "labelUz": "Matn kamida 100 ta tabiiy turkcha so‘zdan iborat bo‘lib, voqea izchil va jonli B1 uslubida hikoya qilingan",
+          "labelRu": "Текст содержит минимум 100 турецких слов и живо, последовательно передаёт события на уровне B1"
+        },
+        {
+          "id": "b1_22_w_c2",
+          "labelUz": "Darsdagi kamida 5 ta deyim to‘g‘ri shaxs egaligi va zamon qo‘shimchalari bilan ishlatilgan (masalan, gözüm kaldı, kafam karıştı, eteklerim zil çaldı, içime sindi va b.)",
+          "labelRu": "Минимум 5 идиом урока употреблены с верными личными и временными формами (gözüm kaldı, kafam karıştı, eteklerim zil çaldı, içime sindi и др.)"
+        },
+        {
+          "id": "b1_22_w_c3",
+          "labelUz": "Kamida 3 ta o‘zbekcha–turkcha soxta ekvivalent («inmek/düşmek», «kavun/koyun», «çorap», «götürmek», «dönmek», «hoşça kalın/hayır» va b.) to‘g‘ri ma’noda qo‘llangan",
+          "labelRu": "Минимум 3 ложных друга («inmek/düşmek», «kavun/koyun», «çorap», «götürmek», «dönmek», «hoşça kalın/hayır» и др.) употреблены в правильном значении"
+        },
+        {
+          "id": "b1_22_w_c4",
+          "labelUz": "B1 qo‘shma zamonlari (-mıştı) va ravishdoshlari (-dıktan sonra, -ınca, -rken, -arak) hamda turkcha imlo me’yorlariga amal qilingan",
+          "labelRu": "Верно применены сложные времена (-mıştı), деепричастия (-dıktan sonra, -ınca, -rken, -arak) и турецкая орфография"
+        }
+      ],
+      "explanation": "Namunaviy xatda 8 ta deyim shaxsga mos tuslangan, bir nechta soxta ekvivalentlar tabiiy kontekstda to‘g‘ri ajratilgan va B1 bog‘lovchi vositalari bilan boyitilgan.",
+      "explanationRu": "В образце письма 8 идиом правильно согласованы по лицам, несколько ложных друзей употреблены без ошибок, а рассказ естественно связан грамматикой B1."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_22_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba «Avtobusdan tushganimdan keyin bozordan ikki kilo qovun oldim, sumkamni rastada qoldirdim va sotuvchiga „Xayr!“ dedim» gapida to‘rtta soxta ekvivalent tuzog‘iga tushib qoldi. Barcha xatolari to‘liq tuzatilgan tabiiy turkcha gapni tanlang:",
+      "textRu": "Ученик попал сразу в четыре ловушки ложных друзей во фразе «Выйдя из автобуса, я купил на базаре два килограмма дыни, оставил сумку на прилавке и сказал продавцу „До свидания!“». Выберите полностью верный турецкий вариант:",
+      "sentenceWithError": "Otobüsten düştükten sonra pazardan iki kilo koyun oldum, çantamı tezgâhta kaldırdım ve satıcıya «Hayır!» dedim.",
+      "options": [
+        "Otobüsten indikten sonra pazardan iki kilo koyun aldım, çantamı tezgâhta bıraktım ve satıcıya «Hayır!» dedim.",
+        "Otobüsten düştükten sonra pazardan iki kilo kavun oldum, çantamı tezgâhta bıraktım ve satıcıya «Hoşça kalın!» dedim.",
+        "Otobüsten indikten sonra pazardan iki kilo kavun aldım, çantamı tezgâhta bıraktım ve satıcıya «Hoşça kalın!» dedim.",
+        "Otobüsten indikten sonra pazardan iki kilo kavun buldum, çantamı tezgâhta kaldırdım ve satıcıya «Hoşça kalın!» dedim."
+      ],
+      "correctIndex": 2,
+      "explanation": "To‘rtta tuzatish zarur: transportdan tushish = «inmek» (düşmek emas), qovun olmoq = «kavun almak» (koyun olmak emas), qoldirmoq = «bırakmak» (kaldırmak emas), xayrlashuv = «Hoşça kalın!» (Hayır emas).",
+      "explanationRu": "Исправлены все 4 ложных друга: «inmek» (выйти), «kavun almak» (купить дыню), «bırakmak» (оставить) и «Hoşça kalın!» (до свидания).",
+      "explanations": [
+        "Bu variantda «koyun» (qo‘y) va «Hayır!» (yo‘q!) tuzoqlari hali ham tuzatilmagan.",
+        "«düştükten sonra» (yiqilgandan keyin) va «kavun oldum» (qovun bo‘ldim) xato.",
+        "To‘g‘ri! «indikten sonra», «kavun aldım», «bıraktım» va «Hoşça kalın!» to‘rtala xatoni ham aniq tuzatadi.",
+        "«buldum» (topdim) va «kaldırdım» (ko‘tardim/yig‘ishtirdim) ma’noni buzadi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_22_001",
+      "lemma": "kulak asmak",
+      "pos": "deyim",
+      "uz": "quloq solmoq, gapga e’tibor bermoq",
+      "ru": "прислушиваться, обращать внимание",
+      "exampleTr": "Usta aşçının önerilerine kulak asmadığım için ilk denemede hamur istediğim gibi kabarmadı.",
+      "exampleUz": "Mohir oshpazning tavsiyalariga quloq solmaganim uchun birinchi urinishda xamir istaganimdek ko‘tarilmadi.",
+      "exampleRu": "Из-за того что я не прислушался к советам опытного повара, в первый раз тесто не поднялось как надо.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_002",
+      "lemma": "kulak misafiri olmak",
+      "pos": "deyim",
+      "uz": "tasodifan eshitib qolmoq",
+      "ru": "невольно подслушать, случайно услышать разговор",
+      "exampleTr": "Kafede otururken yan masadaki öğrencilerin sınav hazırlığı hakkındaki sohbetine istemeden kulak misafiri oldum.",
+      "exampleUz": "Kafeda o‘tirib yon stoldagi talabalarning imtihonga tayyorgarlik haqidagi suhbatini beixtiyor eshitib qoldim.",
+      "exampleRu": "Сидя в кафе, я невольно услышал разговор студентов за соседним столиком о подготовке к экзамену.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_003",
+      "lemma": "gözüne girmek",
+      "pos": "deyim",
+      "uz": "ko‘ziga yaxshi ko‘rinmoq, ishonchini qozonmoq",
+      "ru": "завоевать расположение, заслужить одобрение",
+      "exampleTr": "Yeni stajyer titiz çalışması ve nazik tavırları sayesinde kısa sürede tüm yöneticilerin gözüne girdi.",
+      "exampleUz": "Yangi amaliyotchi puxta ishi va xushmuomalaligi tufayli qisqa vaqtda barcha rahbarlarning ishonchini qozondi.",
+      "exampleRu": "Благодаря аккуратной работе и вежливости новый стажёр быстро завоевал расположение всех руководителей.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_004",
+      "lemma": "gözden düşmek",
+      "pos": "deyim",
+      "uz": "nazardan qolmoq, obro‘sini yo‘qotmoq",
+      "ru": "упасть в глазах, потерять уважение",
+      "exampleTr": "Verdiği sözleri üst üste tutmayınca arkadaş çevresinde kısa sürede gözden düştü.",
+      "exampleUz": "Bergan va’dalarini ketma-ket bajarmagach, do‘stlari orasida tezda nazardan qoldi.",
+      "exampleRu": "Не сдержав обещания несколько раз подряд, он быстро потерял уважение среди друзей.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_005",
+      "lemma": "göz yummak",
+      "pos": "deyim",
+      "uz": "ko‘z yummoq, bila turib indamaslik",
+      "ru": "закрывать глаза на что-либо, попустительствовать",
+      "exampleTr": "Küçük bir dikkatsizliğe belki bir kez göz yumabiliriz ama kural ihlalleri tekrarlanmamalı.",
+      "exampleUz": "Kichik beparvolikka balki bir marta ko‘z yumishimiz mumkin, ammo qoida buzilishi takrorlanmasligi kerak.",
+      "exampleRu": "На мелкую невнимательность ещё можно один раз закрыть глаза, но нарушения правил не должны повторяться.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_006",
+      "lemma": "gözü kalmak",
+      "pos": "deyim",
+      "uz": "ko‘zi qolmoq, havasi ketmoq",
+      "ru": "заглядеться, сильно захотеть, позавидовать по-доброму",
+      "exampleTr": "Antika çarşısındaki el yapımı bakır demlikte gözüm kaldı ama bütçemi aşacağı için alamadım.",
+      "exampleUz": "Qadimiy buyumlar bozoridagi qo‘lda yasalgan mis choynakda ko‘zim qoldi, ammo budjetimdan oshgani uchun ololmadim.",
+      "exampleRu": "Я загляделся на медный чайник ручной работы на антикварном рынке, но не купил его из-за высокой цены.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_007",
+      "lemma": "elinden geleni yapmak",
+      "pos": "deyim",
+      "uz": "qo‘lidan kelgan barcha ishni qilmoq",
+      "ru": "делать всё возможное, стараться изо всех сил",
+      "exampleTr": "Konuklarımızın kendilerini evlerinde hissetmesi için ekip olarak elimizden geleni yaptık.",
+      "exampleUz": "Mehmonlarimiz o‘zlarini uylaridagidek his qilishlari uchun jamoa bo‘lib qo‘limizdan kelgan barcha ishni qildik.",
+      "exampleRu": "Мы всей командой сделали всё возможное, чтобы наши гости чувствовали себя как дома.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_008",
+      "lemma": "eli açık",
+      "pos": "deyim",
+      "uz": "qo‘li ochiq, saxiy",
+      "ru": "щедрый, с открытой душой",
+      "exampleTr": "Amcam son derece eli açık bir insandır, mahalledeki öğrencilere her fırsatta destek olur.",
+      "exampleUz": "Amakim juda qo‘li ochiq inson, mahalladagi talabalarga har qulay fursatda yordam beradi.",
+      "exampleRu": "Мой дядя чрезвычайно щедрый человек, он при каждой возможности помогает студентам из нашего района.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_009",
+      "lemma": "etekleri zil çalmak",
+      "pos": "deyim",
+      "uz": "terisiga sig‘may quvonmoq, o‘ta xursand bo‘lmoq",
+      "ru": "быть на седьмом небе от счастья, прыгать от радости",
+      "exampleTr": "Yüksek lisans kabul mektubunu e-postada görünce sevinçten etekleri zil çaldı.",
+      "exampleUz": "Magistraturaga qabul xatini elektron pochtada ko‘rgach, quvonchdan terisiga sig‘may ketdi.",
+      "exampleRu": "Увидев в почте письмо о зачислении в магистратуру, она буквально запрыгала от радости.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_010",
+      "lemma": "burnu havada olmak",
+      "pos": "deyim",
+      "uz": "dimog‘dor bo‘lmoq, burni ko‘tarilib ketmoq",
+      "ru": "задирать нос, быть высокомерным",
+      "exampleTr": "Başarılı olduğu hâlde hiç burnu havada değildir, herkese aynı samimiyetle yaklaşır.",
+      "exampleUz": "Muvaffaqiyatli bo‘lishiga qaramay aslo dimog‘dor emas, hammaga bir xil samimiyat bilan munosabatda bo‘ladi.",
+      "exampleRu": "Несмотря на свои успехи, он совсем не задирает нос и ко всем относится с одинаковой искренностью.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_011",
+      "lemma": "ağzı kulaklarına varmak",
+      "pos": "deyim",
+      "uz": "og‘zi qulog‘iga yetmoq, behad xursand bo‘lmoq",
+      "ru": "улыбаться до ушей, сиять от радости",
+      "exampleTr": "Doğum gününde beklediği gitarı hediye olarak alınca küçük kardeşimin ağzı kulaklarına vardı.",
+      "exampleUz": "Tug‘ilgan kunida orzu qilgan gitarasini sovg‘a sifatida olgach, ukamning og‘zi qulog‘iga yetdi.",
+      "exampleRu": "Получив в подарок на день рождения долгожданную гитару, мой младший брат засиял улыбкой до ушей.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_012",
+      "lemma": "ağzından kaçırmak",
+      "pos": "deyim",
+      "uz": "og‘zidan gullab qo‘ymoq, bilmay aytib yubormoq",
+      "ru": "проговориться, случайно выдать секрет",
+      "exampleTr": "Yeni şubenin açılış tarihini gizli tutacaktık ama heyecanlanıp dün toplantıda ağzından kaçırdı.",
+      "exampleUz": "Yangi filial ochilish sanasini sir tutmoqchi edik, ammo u hayajonlanib kecha yig‘ilishda og‘zidan gullab qo‘ydi.",
+      "exampleRu": "Мы собирались держать дату открытия нового филиала в тайне, но он разволновался и вчера проговорился на совещании.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_013",
+      "lemma": "kafası karışmak",
+      "pos": "deyim",
+      "uz": "boshi qotmoq, chalishib ketmoq",
+      "ru": "запутаться, сбиться с толку",
+      "exampleTr": "İki farklı dilde aynı kökten gelen ama farklı anlam taşıyan kelimeleri görünce ilk başta kafam karıştı.",
+      "exampleUz": "Ikki tilda bir o‘zakdan kelib chiqqan, ammo boshqa ma’no anglatuvchi so‘zlarni ko‘rib avvaliga boshim qotdi.",
+      "exampleRu": "Увидев слова с общим корнем, но разными значениями в двух языках, я сначала запутался.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_014",
+      "lemma": "kafaya takmak",
+      "pos": "deyim",
+      "uz": "ko‘ngliga olmoq, hadeb o‘ylayvermoq",
+      "ru": "принимать близко к сердцу, зацикливаться",
+      "exampleTr": "Geçen hafta yaptığın o küçük telaffuz hatasını hiç kafaya takma, pratik yaptıkça düzelir.",
+      "exampleUz": "O‘tgan hafta qilgan o‘sha kichik talaffuz xatongni sira ko‘nglingga olma, mashq qilganing sari to‘g‘rilanadi.",
+      "exampleRu": "Совсем не бери в голову ту мелкую ошибку в произношении с прошлой недели — с практикой всё исправится.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_015",
+      "lemma": "canı sıkılmak",
+      "pos": "deyim",
+      "uz": "zerikmoq, ko‘ngli xira bo‘lmoq",
+      "ru": "скучать, расстраиваться, тосковать",
+      "exampleTr": "Yağmur yüzünden bütün pazar evde oturunca canım sıkıldı, ben de yeni bir kitap okumaya başladım.",
+      "exampleUz": "Yomg‘ir tufayli butun yakshanba uyda o‘tirib zerikdim, shuning uchun yangi kitob o‘qishni boshladim.",
+      "exampleRu": "Просидев всё воскресенье дома из-за дождя, я заскучал и начал читать новую книгу.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_016",
+      "lemma": "can kulağıyla dinlemek",
+      "pos": "deyim",
+      "uz": "jon qulog‘i bilan diqqat qilib tinglamoq",
+      "ru": "слушать с огромным вниманием, ловить каждое слово",
+      "exampleTr": "Öğretmenimiz Türkçe deyimlerin hikâyelerini anlatırken bütün sınıf onu can kulağıyla dinledi.",
+      "exampleUz": "O‘qituvchimiz turkcha iboralarning kelib chiqishini aytib berar ekan, butun sinf uni jon qulog‘i bilan tingladi.",
+      "exampleRu": "Когда преподаватель рассказывал истории происхождения турецких идиом, весь класс слушал его с огромным вниманием.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_017",
+      "lemma": "içi rahat etmek",
+      "pos": "deyim",
+      "uz": "ko‘ngli xotirjam bo‘lmoq, ko‘ngli joyiga tushmoq",
+      "ru": "быть спокойным на душе, успокоиться",
+      "exampleTr": "Annem otobüsün sağ salim vardığını telefondan duyunca nihayet içi rahat etti.",
+      "exampleUz": "Onam avtobus eson-omon yetib borganini telefondan eshitgach, nihoyat ko‘ngli xotirjam bo‘ldi.",
+      "exampleRu": "Узнав по телефону, что автобус благополучно доехал, мама наконец успокоилась.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_018",
+      "lemma": "içine sinmek",
+      "pos": "deyim",
+      "uz": "ko‘ngliga o‘tirmoq, ma’qul tushmoq",
+      "ru": "прийтись по душе, полностью устроить",
+      "exampleTr": "Üçüncü kez düzenledikten sonra hazırladığım sunum nihayet tamamen içime sindi.",
+      "exampleUz": "Uchinchi marta tahrirlaganimdan keyin tayyorlagan taqdimotim nihoyat ko‘nglimga to‘liq o‘tirdi.",
+      "exampleRu": "После третьей правки подготовленная мной презентация наконец полностью пришлась мне по душе.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_019",
+      "lemma": "dilinin ucunda olmak",
+      "pos": "deyim",
+      "uz": "tilining uchida turmoq",
+      "ru": "вертеться на кончике языка",
+      "exampleTr": "O yönetmenin soyadı tam dilimin ucunda ama bir türlü aklıma getiremiyorum.",
+      "exampleUz": "O‘sha rejissyorning familiyasi xuddi tilimning uchida turibdi, lekin sira eslay olmayapman.",
+      "exampleRu": "Фамилия этого режиссёра вертится у меня прямо на кончике языка, но я никак не могу её вспомнить.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_020",
+      "lemma": "dil dökmek",
+      "pos": "deyim",
+      "uz": "ko‘ndirish uchun shirin gapirmoq, uzoq tushuntirmoq",
+      "ru": "уговаривать, рассыпаться в уговорах",
+      "exampleTr": "Arkadaşımı hafta sonu doğa yürüyüşüne gelmesi için yarım saat boyunca dil döküp sonunda ikna ettim.",
+      "exampleUz": "Do‘stimni dam olish kuni tabiat sayriga chiqishga yarim soat davomida shirin gapirib oxiri ko‘ndirdim.",
+      "exampleRu": "Я полчаса уговаривал друга пойти в поход на выходных и в конце концов убедил его.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_021",
+      "lemma": "ayak uydurmak",
+      "pos": "deyim",
+      "uz": "moslashmoq, hamqadam bo‘lmoq",
+      "ru": "подстраиваться, идти в ногу, адаптироваться",
+      "exampleTr": "Yeni ekibin çalışma düzenine kısa sürede ayak uydurmak işlerimizi çok kolaylaştırdı.",
+      "exampleUz": "Yangi jamoaning ish tartibiga qisqa muddatda moslashish ishlarimizni ancha yengillashtirdi.",
+      "exampleRu": "Быстрая адаптация к рабочему ритму новой команды значительно облегчила нашу работу.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_022",
+      "lemma": "boş vermek",
+      "pos": "deyim",
+      "uz": "e’tibor bermaslik, qo‘l siltamoq",
+      "ru": "махнуть рукой, не обращать внимания, забить",
+      "exampleTr": "Gereksiz tartışmaları boş ver, enerjimizi yaklaşan projeyi güzelleştirmeye harcayalım.",
+      "exampleUz": "Behuda tortishuvlarga qo‘l silta, kuchimizni yaqinlashayotgan loyihani yaxshilashga sarflaylik.",
+      "exampleRu": "Махни рукой на ненужные споры, давай направим силы на улучшение предстоящего проекта.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_023",
+      "lemma": "hayır",
+      "pos": "ünlem",
+      "uz": "yo‘q! (soxta ekvivalent: o‘zbekcha «xayr / xayrlashuv» emas)",
+      "ru": "нет! (ложный друг: не узбекское «прощай»)",
+      "exampleTr": "Türkçede vedalaşırken hayır denmez çünkü hayır kelimesi günlük dilde kesin bir ret bildirir.",
+      "exampleUz": "Turk tilida xayrlashayotganda «hayır» deyilmaydi, chunki «hayır» kundalik tilda qat’iy «yo‘q» ma’nosini beradi.",
+      "exampleRu": "В турецком языке при прощании не говорят «hayır», так как в повседневной речи это слово означает твёрдое «нет».",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_024",
+      "lemma": "kaldırmak",
+      "pos": "fiil",
+      "uz": "ko‘tarmoq, yig‘ishtirmoq, bekor qilmoq (soxta ekvivalent: «qoldirmoq» emas)",
+      "ru": "поднимать, убирать, отменять (ложный друг: не «оставлять»)",
+      "exampleTr": "Kahvaltı bittikten sonra tabakları masadan birlikte kaldırıp mutfağa götürdük.",
+      "exampleUz": "Nonushta tugagach, tarelkalarni stoldan birga yig‘ishtirib oshxonaga olib kirdik.",
+      "exampleRu": "После завтрака мы вместе убрали тарелки со стола и отнесли их на кухню.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_025",
+      "lemma": "bırakmak",
+      "pos": "fiil",
+      "uz": "qoldirmoq, tashlamoq, qo‘yib yubormoq («kaldırmak» bilan adashtirmang)",
+      "ru": "оставлять, бросать, отпускать",
+      "exampleTr": "Anahtarı resepsiyondaki görevliye bıraktım, döndüğünde oradan kolayca alabilirsin.",
+      "exampleUz": "Kalitni qabulxonadagi xodimga qoldirdim, qaytganingda u yerdan bemalol olishing mumkin.",
+      "exampleRu": "Я оставил ключ сотруднику на ресепшене, когда вернёшься, сможешь легко забрать его там.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_026",
+      "lemma": "götürmek",
+      "pos": "fiil",
+      "uz": "olib bormoq, eltmoq (soxta ekvivalent: «ko‘tarmoq» emas)",
+      "ru": "относить, отвозить, уводить (ложный друг: не «поднимать»)",
+      "exampleTr": "Bu ağır koliyi tek başına taşıma, arabayla depoya birlikte götürelim.",
+      "exampleUz": "Bu og‘ir qutini yolg‘iz ko‘tarma, mashinada omborga birga olib boraylik.",
+      "exampleRu": "Не неси эту тяжёлую коробку один, давай вместе отвезём её на склад на машине.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_027",
+      "lemma": "getirmek",
+      "pos": "fiil",
+      "uz": "olib kelmoq, keltirmoq (soxta ekvivalent: «ketmoq» emas)",
+      "ru": "приносить, привозить (ложный друг: не «уходить»)",
+      "exampleTr": "Taşkent'ten gelen misafirimiz bize memleketinden taze kuru yemiş ve çay getirmiş.",
+      "exampleUz": "Toshkentdan kelgan mehmonimiz bizga yurtidan yangi quruq meva va choy olib kelibdi.",
+      "exampleRu": "Наш гость из Ташкента привёз нам с родины свежие сухофрукты и чай.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_028",
+      "lemma": "bulmak",
+      "pos": "fiil",
+      "uz": "topmoq (soxta ekvivalent: o‘zbekcha «bo‘lmoq» emas)",
+      "ru": "находить (ложный друг: не узбекское «быть/стать»)",
+      "exampleTr": "Eski sahafta yıllardır aradığım nadir sözlüğü sonunda çok uygun bir fiyata buldum.",
+      "exampleUz": "Qadimiy kitoblar do‘konida yillardan beri izlagan nodir lug‘atni nihoyat juda qulay narxda topdim.",
+      "exampleRu": "В букинистической лавке я наконец нашёл редкий словарь, который искал много лет, по очень хорошей цене.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_029",
+      "lemma": "olmak",
+      "pos": "fiil",
+      "uz": "bo‘lmoq (soxta ekvivalent: o‘zbekcha «olmoq» emas)",
+      "ru": "быть, становиться, происходить (ложный друг: не «брать»)",
+      "exampleTr": "Çocukluğundan beri iyi bir mimar olmak istiyordu ve azmiyle bu hayaline ulaştı.",
+      "exampleUz": "Bolaligidan beri yaxshi me’mor bo‘lishni istardi va qat’iyati bilan bu orzusiga erishdi.",
+      "exampleRu": "С самого детства он хотел стать хорошим архитектором и благодаря упорству достиг своей мечты.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_030",
+      "lemma": "almak",
+      "pos": "fiil",
+      "uz": "olmoq, sotib olmoq («olmak» — bo‘lmoq bilan adashtirmang)",
+      "ru": "брать, покупать, получать",
+      "exampleTr": "Eve dönerken fırından sıcak ekmek ve manavdan iki kilo mandalina aldım.",
+      "exampleUz": "Uyga qaytayotib novvoyxonadan issiq non va meva do‘konidan ikki kilo mandarin sotib oldim.",
+      "exampleRu": "По дороге домой я купил в пекарне горячий хлеб и два килограмма мандаринов в овощной лавке.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_031",
+      "lemma": "kalmak",
+      "pos": "fiil",
+      "uz": "qolmoq («gelmek» — kelmoq bilan adashtirmang)",
+      "ru": "оставаться, проживать, останавливаться",
+      "exampleTr": "İzmir'deki konferans boyunca üniversiteye çok yakın sakin bir misafirhanede kaldık.",
+      "exampleUz": "Izmirdagi konferensiya davomida universitetga juda yaqin sokin mehmon uyda qoldik.",
+      "exampleRu": "Во время конференции в Измире мы останавливались в тихом гостевом доме совсем рядом с университетом.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_032",
+      "lemma": "düşmek",
+      "pos": "fiil",
+      "uz": "yiqilmoq, tushib ketmoq (transportdan tushish — «inmek», «düşmek» emas!)",
+      "ru": "падать, снижаться (ложный друг: выходить из транспорта — «inmek»)",
+      "exampleTr": "Otobüsten inerken düşmemek için basamaklara dikkatli bakmak ve tutunmak gerekir.",
+      "exampleUz": "Avtobusdan tushayotganda yiqilib ketmaslik uchun zinalarga diqqat bilan qarab ushlanib turish kerak.",
+      "exampleRu": "Выходя из автобуса, нужно внимательно смотреть на ступеньки и держаться, чтобы не упасть.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_033",
+      "lemma": "kırmak",
+      "pos": "fiil",
+      "uz": "sindirmoq, ko‘nglini og‘ritmoq (soxta ekvivalent: «kirmoq» — «girmek»)",
+      "ru": "ломать, разбивать, обижать (ложный друг: «входить» — «girmek»)",
+      "exampleTr": "Bulaşık yıkarken elimden kayan porselen fincanı maalesef yanlışlıkla kırdım.",
+      "exampleUz": "Idish yuvayotganda qo‘limdan sirpanib ketgan chinni piyolani afsuski bilmay sindirib qo‘ydim.",
+      "exampleRu": "Во время мытья посуды я, к сожалению, случайно разбил выскользнувшую из рук фарфоровую чашку.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_034",
+      "lemma": "uğurlu",
+      "pos": "sıfat",
+      "uz": "omadli, qutlug‘, xayrli (soxta ekvivalent: o‘zbekcha «o‘g‘ri» emas)",
+      "ru": "приносящий удачу, счастливый (ложный друг: не узбекское «вор»)",
+      "exampleTr": "Yeni ofisinizin bütün ekibinize uğurlu gelmesini ve bol başarı getirmesini diliyorum.",
+      "exampleUz": "Yangi ofisingiz butun jamoangizga qutlug‘ kelishini va ko‘p muvaffaqiyatlar keltirishini tilayman.",
+      "exampleRu": "Желаю, чтобы новый офис принёс удачу и большие успехи всей вашей команде.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_035",
+      "lemma": "köpek",
+      "pos": "isim",
+      "uz": "it, kuchuk (soxta ekvivalent: o‘zbekcha «ko‘pik» — «köpük»)",
+      "ru": "собака (ложный друг: пена — «köpük»)",
+      "exampleTr": "Komşumuzun sevimli köpeği her sabah parkta çocuklarla birlikte neşeyle koşup oynuyor.",
+      "exampleUz": "Qo‘shnimizning yoqimtoy kuchugi har tong bog‘da bolalar bilan birga quvnoq yugurib o‘ynaydi.",
+      "exampleRu": "Милая собака нашего соседа каждое утро радостно бегает и играет с детьми в парке.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_036",
+      "lemma": "koyun",
+      "pos": "isim",
+      "uz": "qo‘y (soxta ekvivalent: o‘zbekcha «qovun» — «kavun»)",
+      "ru": "овца, баран (ложный друг: дыня — «kavun»)",
+      "exampleTr": "Anadolu'nun yüksek yaylalarında yaz aylarında yüzlerce koyun yemyeşil çayırlarda otlar.",
+      "exampleUz": "Onado‘lining baland yaylovlarida yoz oylarida yuzlab qo‘ylar yam-yashil o‘tloqlarda o‘tlaydi.",
+      "exampleRu": "Летом на высоких пастбищах Анатолии сотни овец пасутся на зелёных лугах.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_037",
+      "lemma": "kavun",
+      "pos": "isim",
+      "uz": "qovun («koyun» — qo‘y bilan adashtirmang)",
+      "ru": "дыня (не путать с «koyun» — овца)",
+      "exampleTr": "Sıcak yaz akşamlarında soğuk bir dilim tatlı kavun ile beyaz peynir yemek Türkiye'de çok sevilir.",
+      "exampleUz": "Issiq yoz oqshomlarida bir tilim salqin shirin qovunni oq pishloq bilan yeyish Turkiyada juda seviladi.",
+      "exampleRu": "В тёплые летние вечера в Турции очень любят есть охлаждённую сладкую дыню с белым сыром.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_038",
+      "lemma": "soymak",
+      "pos": "fiil",
+      "uz": "archmoq (meva/sabzavotni); tunamoq (soxta ekvivalent: o‘zbekcha «so‘ymoq» emas)",
+      "ru": "чистить от кожуры; грабить (ложный друг: не «резать скот»)",
+      "exampleTr": "Salata hazırlarken önce domatesleri yıkayıp salatalıkların kabuğunu incecik soydum.",
+      "exampleUz": "Salat tayyorlayotganda avval pomidorlarni yuvib bodringlarning po‘stini yupqa qilib archdim.",
+      "exampleRu": "Готовя салат, я сначала помыл помидоры и тонко очистил огурцы от кожуры.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_039",
+      "lemma": "çorap",
+      "pos": "isim",
+      "uz": "paypoq (soxta ekvivalent: «sho‘rva» — «çorba»)",
+      "ru": "носок, чулок (не путать с «çorba» — суп)",
+      "exampleTr": "Kış soğukları bastırınca yürüyüşe çıkmadan önce mutlaka kalın yün çorap giyiyorum.",
+      "exampleUz": "Qish sovuqlari tushgach, sayrga chiqishdan oldin albatta qalin jun paypoq kiyaman.",
+      "exampleRu": "Когда наступают зимние холода, перед прогулкой я обязательно надеваю тёплые шерстяные носки.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_22_040",
+      "lemma": "dönmek",
+      "pos": "fiil",
+      "uz": "qaytmoq, burilmoq, aylanmoq («donmak» — muzlamoq bilan adashtirmang)",
+      "ru": "возвращаться, поворачивать, вращаться",
+      "exampleTr": "Sokağın sonundan sola dönünce karşında aradığın küçük kitapçıyı hemen göreceksin.",
+      "exampleUz": "Ko‘cha oxiridan chapga burilganingda ro‘parangda izlayotgan kichik kitob do‘koningni darhol ko‘rasan.",
+      "exampleRu": "Повернув налево в конце улицы, ты сразу увидишь напротив тот самый маленький книжный магазин.",
+      "topic": "Kundalik turkcha iboralar (deyimler) va o‘zbekcha soxta ekvivalentlar",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_22_1",
+      "front": "Kulak misafiri olmak",
+      "ipa": "[ku-LAK mi-sa-fi-Rİ ol-MAK]",
+      "partOfSpeech": "deyim",
+      "backUz": "Tasodifan eshitib qolmoq",
+      "backRu": "Невольно подслушать, случайно услышать",
+      "example": "Kafede otururken yan masadaki öğrencilerin sohbetine istemeden kulak misafiri oldum.",
+      "exampleUz": "Kafeda o‘tirib yon stoldagi talabalar suhbatini beixtiyor eshitib qoldim.",
+      "exampleRu": "Сидя в кафе, я невольно услышал разговор студентов за соседним столиком."
+    },
+    {
+      "id": "fc_tr_b1_22_2",
+      "front": "Gözüne girmek",
+      "ipa": "[gö-zü-NE gir-MEK]",
+      "partOfSpeech": "deyim",
+      "backUz": "Ishonchini qozonmoq, ko‘ziga yaxshi ko‘rinmoq",
+      "backRu": "Завоевать расположение, заслужить одобрение",
+      "example": "Yeni stajyer titiz çalışması sayesinde kısa sürede bütün yöneticilerin gözüne girdi.",
+      "exampleUz": "Yangi amaliyotchi puxta ishi tufayli qisqa vaqtda barcha rahbarlarning ishonchini qozondi.",
+      "exampleRu": "Благодаря аккуратной работе новый стажёр быстро завоевал расположение всех руководителей."
+    },
+    {
+      "id": "fc_tr_b1_22_3",
+      "front": "Etekleri zil çalmak",
+      "ipa": "[e-tek-le-Rİ zil çal-MAK]",
+      "partOfSpeech": "deyim",
+      "backUz": "Terisiga sig‘may quvonmoq, o‘ta xursand bo‘lmoq",
+      "backRu": "Прыгать от радости, быть на седьмом небе",
+      "example": "Yüksek lisans kabul mektubunu e-postada görünce sevinçten etekleri zil çaldı.",
+      "exampleUz": "Magistraturaga qabul xatini elektron pochtada ko‘rgach, quvonchdan terisiga sig‘may ketdi.",
+      "exampleRu": "Увидев письмо о зачислении в магистратуру, она буквально запрыгала от радости."
+    },
+    {
+      "id": "fc_tr_b1_22_4",
+      "front": "Ağzından kaçırmak",
+      "ipa": "[a:-zın-DAN ka-çır-MAK]",
+      "partOfSpeech": "deyim",
+      "backUz": "Og‘zidan gullab qo‘ymoq, bilmay aytib yubormoq",
+      "backRu": "Проговориться, случайно выдать секрет",
+      "example": "Sürpriz partiyi gizli tutacaktık ama heyecanlanıp pastayı yanlışlıkla ağzımdan kaçırdım.",
+      "exampleUz": "Syurpriz kechani sir tutmoqchi edik, ammo hayajonlanib tort haqida bilmay og‘zimdan gullab qo‘ydim.",
+      "exampleRu": "Мы собирались держать вечеринку-сюрприз в тайне, но я разволновался и случайно проговорился о торте."
+    },
+    {
+      "id": "fc_tr_b1_22_5",
+      "front": "İçine sinmek",
+      "ipa": "[i-çi-NE sin-MEK]",
+      "partOfSpeech": "deyim",
+      "backUz": "Ko‘ngliga o‘tirmoq, ma’qul tushmoq",
+      "backRu": "Прийтись по душе, полностью устроить",
+      "example": "Üçüncü kez düzenledikten sonra hazırladığım sunum nihayet tamamen içime sindi.",
+      "exampleUz": "Uchinchi marta tahrirlaganimdan keyin tayyorlagan taqdimotim nihoyat ko‘nglimga to‘liq o‘tirdi.",
+      "exampleRu": "После третьей правки подготовленная презентация наконец полностью пришлась мне по душе."
+    },
+    {
+      "id": "fc_tr_b1_22_6",
+      "front": "Ayak uydurmak",
+      "ipa": "[a-YAK uy-dur-MAK]",
+      "partOfSpeech": "deyim",
+      "backUz": "Moslashmoq, hamqadam bo‘lmoq",
+      "backRu": "Подстраиваться, идти в ногу, адаптироваться",
+      "example": "Büyük şehrin hızlı yaşam temposuna ayak uydurmak ilk aylarda biraz zaman aldı.",
+      "exampleUz": "Katta shaharning tezkor hayot ritmiga moslashish dastlabki oylarda biroz vaqt oldi.",
+      "exampleRu": "Адаптация к быстрому ритму жизни большого города заняла некоторое время в первые месяцы."
+    },
+    {
+      "id": "fc_tr_b1_22_7",
+      "front": "Götürmek",
+      "ipa": "[gö-tür-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Olib bormoq, eltmoq («ko‘tarmoq» emas!)",
+      "backRu": "Относить, отвозить (не «поднимать»!)",
+      "example": "Bu ağır koliyi tek başına taşıma, arabayla depoya birlikte götürelim.",
+      "exampleUz": "Bu og‘ir qutini yolg‘iz ko‘tarma, mashinada omborga birga olib boraylik.",
+      "exampleRu": "Не неси эту тяжёлую коробку один, давай вместе отвезём её на склад."
+    },
+    {
+      "id": "fc_tr_b1_22_8",
+      "front": "Uğurlu",
+      "ipa": "[u-ur-LU]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Omadli, qutlug‘, xayrli («o‘g‘ri» emas!)",
+      "backRu": "Приносящий удачу, счастливый (не «вор»!)",
+      "example": "Yeni ofisinizin bütün ekibinize uğurlu gelmesini ve bol başarı getirmesini diliyorum.",
+      "exampleUz": "Yangi ofisingiz butun jamoangizga qutlug‘ kelishini va ko‘p muvaffaqiyat keltirishini tilayman.",
+      "exampleRu": "Желаю, чтобы новый офис принёс удачу и большие успехи всей вашей команде."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_22_m1",
+      "skillDomain": "vocab",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Mert: Sunumda bir kelimeyi yanlış telaffuz ettim, bütün akşamdan beri bunu düşünüyorum, moralim çok bozuk.",
+        "Selin: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Kichik xatoni ko‘ngliga olib siqilayotgan do‘stga turkcha deyimlar bilan eng iliq va tabiiy tasalli beruvchi javobni tanlang:",
+      "textRu": "Выберите самый тёплый и естественный ответ с турецкими идиомами, чтобы подбодрить друга, переживающего из-за мелкой ошибки:",
+      "options": [
+        "Artık gözden düştün, bu küçük hataya kimse göz yumamaz.",
+        "Hiç kafaya takma, boş ver! Sen elinden geleni yaptın, için rahat etsin; herkes sunumunu çok beğendi.",
+        "Sana o kadar dil döktüm ama burnun havada olduğu için ağzından kaçırdın.",
+        "Çok canım sıkıldı, hemen masadaki bardakları kırıp eve dönelim."
+      ],
+      "correctIndex": 1,
+      "explanation": "«Hiç kafaya takma» (ko‘nglingga olma), «boş ver» (qo‘l silta), «elinden geleni yaptın» (qo‘lingdan kelganini qilding) va «için rahat etsin» (ko‘ngling xotirjam bo‘lsin) — haqiqiy turkcha tasalli deyimlari.",
+      "explanationRu": "Идиомы «hiç kafaya takma», «boş ver», «elinden geleni yaptın» и «için rahat etsin» идеально передают дружескую поддержку.",
+      "explanations": [
+        "Bu javob dalda berish o‘rniga do‘stning ko‘nglini yanada cho‘ktiradi.",
+        "To‘g‘ri! To‘rtta iliq deyim do‘stona tasalli kontekstiga 100% mos keladi.",
+        "«burnun havada» (dimog‘dorsan) va «ağzından kaçırdın» (gullab qo‘yding) vaziyatga aloqasiz va qo‘pol.",
+        "Stakan sindirish va zerikish haqidagi gap suhbatga butunlay zid."
+      ]
+    },
+    {
+      "id": "q_tr_b1_22_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Turkcha deyimlar va soxta ekvivalentlarni ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте турецкие идиомы и ложные друзья с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "etekleri zil çalmak",
+          "right": "terisiga sig‘may quvonmoq"
+        },
+        {
+          "id": "p2",
+          "left": "soymak",
+          "right": "meva-sabzavot po‘stini archmoq"
+        },
+        {
+          "id": "p3",
+          "left": "kırmak",
+          "right": "sindirmoq, ko‘nglini og‘ritmoq"
+        },
+        {
+          "id": "p4",
+          "left": "eli açık",
+          "right": "qo‘li ochiq, saxiy"
+        }
+      ],
+      "explanation": "etekleri zil çalmak = juda quvonmoq, soymak = archmoq, kırmak = sindirmoq, eli açık = saxiy.",
+      "explanationRu": "etekleri zil çalmak — прыгать от радости, soymak — чистить кожуру, kırmak — разбивать, eli açık — щедрый."
+    },
+    {
+      "id": "q_tr_b1_22_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Misafirimiz memleketinden tatlı kavun getirmiş; biz de elmaları soyup boş tabakları mutfağa götürdük» gapining aniq o‘zbekcha tarjimasi qaysi?",
+      "textRu": "Какой перевод предложения «Misafirimiz memleketinden tatlı kavun getirmiş; biz de elmaları soyup boş tabakları mutfağa götürdük» является точным?",
+      "options": [
+        "Mehmonimiz yurtidan shirin qovun olib kelibdi; biz esa olmalarni archib bo‘sh tarelkalarni oshxonaga olib kirdik",
+        "Mehmonimiz yurtiga semiz qo‘y olib ketibdi; biz esa olmalarni so‘yib bo‘sh tarelkalarni ko‘tardik",
+        "Mehmonimiz yurtidan qovun topibdi; biz esa olmalarni yuvib bo‘sh tarelkalarni stolda qoldirdik",
+        "Mehmonimiz yurtidan qovun olib qaytibdi; biz esa olmalarni kesib tarelkalarni sindirdik"
+      ],
+      "correctIndex": 0,
+      "explanation": "«kavun» = qovun, «getirmiş» = olib kelibdi, «soyup» = archib, «götürdük» = olib bordik / olib kirdik.",
+      "explanationRu": "«kavun» — дыня, «getirmiş» — привёз, «soyup» — очистив от кожуры, «götürdük» — отнесли.",
+      "explanations": [
+        "To‘g‘ri! Barcha to‘rtta soxta ekvivalent xavfli so‘z («kavun», «getirmek», «soymak», «götürmek») aniq tarjima qilingan.",
+        "Bu variantda «koyun» (qo‘y), «so‘ymoq» va «ko‘tarmoq» soxta ekvivalent xatolari to‘plangan.",
+        "«bulmak» (topmoq) va «bırakmak» (qoldirmoq) matnda yo‘q.",
+        "«kırmak» (sindirmoq) matnda ishlatilmagan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_22_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Do‘stimni sayrga chiqishga yarim soat shirin gapirib ko‘ndirdim va oxiri tanlagan yo‘nalishimiz uning ko‘ngliga to‘liq o‘tirdi» gapiga qaysi ikkita deyim aniq mos keladi?",
+    "textRu": "Закрепление: какие две идиомы точно подходят к ситуации «Я полчаса уговаривал друга пойти на прогулку, и в итоге выбранный маршрут полностью пришёлся ему по душе»?",
+    "options": [
+      "kulak asmak · gözden düşmek",
+      "dil dökmek · içine sinmek",
+      "dilinin ucunda olmak · burnu havada olmak",
+      "göz yummak · kafası karışmak"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ko‘ndirish uchun uzoq shirin gapirmoq — «dil dökmek», biror narsa ko‘ngliga to‘liq o‘tirishi va ma’qul kelishi — «içine sinmek»dir.",
+    "explanationRu": "Уговаривать — «dil dökmek», полностью прийтись по душе — «içine sinmek».",
+    "explanations": [
+      "«kulak asmak» — quloq solmoq, «gözden düşmek» — nazardan qolmoq.",
+      "To‘g‘ri! «dil dökmek» (shirin gapirib ko‘ndirmoq) va «içine sinmek» (ko‘ngliga o‘tirmoq) vaziyatga 100% mos.",
+      "«dilinin ucunda olmak» — eslay olmay til uchida turish, «burnu havada olmak» — dimog‘dorlik.",
+      "«göz yummak» — bila turib indamaslik, «kafası karışmak» — boshi qotmoq."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "hayır",
+      "turkishMeaningUz": "yo‘q! (qat’iy inkor)",
+      "turkishMeaningRu": "нет! (отрицание)",
+      "uzbekLookalike": "xayr",
+      "uzbekMeaning": "xayrlashuv so‘zi (TR: hoşça kal / görüşürüz / güle güle)",
+      "exampleTr": "Türkçede dükkândan çıkarken hayır değil, hoşça kalın veya iyi günler denir."
+    },
+    {
+      "turkish": "koyun",
+      "turkishMeaningUz": "qo‘y (uy hayvoni)",
+      "turkishMeaningRu": "овца, баран",
+      "uzbekLookalike": "qovun",
+      "uzbekMeaning": "poliz mevasi (TR: kavun)",
+      "exampleTr": "Manavdan iki kilo tatlı kavun aldım; köyün yaylasında ise onlarca koyun otluyordu."
+    },
+    {
+      "turkish": "düşmek",
+      "turkishMeaningUz": "yiqilmoq, qulamoq, pasaymoq",
+      "turkishMeaningRu": "падать, снижаться",
+      "uzbekLookalike": "tushmoq (transportdan)",
+      "uzbekMeaning": "avtobus/poyezddan tushmoq (TR: inmek)",
+      "exampleTr": "Otobüsten inerken basamaklara dikkat et, yağmur yüzünden kayıp düşebilirsin."
+    },
+    {
+      "turkish": "soymak",
+      "turkishMeaningUz": "meva-sabzavot po‘stini archmoq; tunamoq",
+      "turkishMeaningRu": "чистить от кожуры; грабить",
+      "uzbekLookalike": "so‘ymoq",
+      "uzbekMeaning": "hayvon so‘ymoq (TR: kesmek)",
+      "exampleTr": "Salata yapmak için salatalıkların ve elmaların kabuğunu incecik soydum."
+    },
+    {
+      "turkish": "uğurlu",
+      "turkishMeaningUz": "omadli, qutlug‘, xayrli",
+      "turkishMeaningRu": "приносящий удачу, счастливый",
+      "uzbekLookalike": "o‘g‘ri",
+      "uzbekMeaning": "o‘g‘ri (TR: hırsız)",
+      "exampleTr": "Yeni evinizin ailenize uğurlu gelmesini ve huzur getirmesini diliyorum."
+    }
+  ],
+  "coversAuditGaps": [
+    "High-frequency Turkish everyday idioms (deyimler) with body-part imagery and live possessive/tense inflection",
+    "Comprehensive Uzbek-Turkish false-friend (yalancı eş değer) mastery across daily verbs and bazaar nouns (hayır, kaldırmak/bırakmak, götürmek/getirmek, bulmak/olmak/almak, düşmek/inmek, kırmak/girmek, koyun/kavun, soymak, çorap, uğurlu, köpek, dönmek)",
+    "Contextual B1 idiom narrative writing (100+ word diary/letter blending idioms with compound tenses and verbals)"
+  ],
+  "culturalNoteUz": "Turkiyada kimdir yangi kiyim, uy yoki do‘kon olganda «Hayırlı olsun!» yoki «Uğurlu olsun! / Güle güle kullanın!» deyish juda go‘zal odatdir. Xayrlashuvda esa ketayotgan mehmon «Hoşça kalın!», uy yoki do‘kon egasi esa «Güle güle!» deydi — o‘zbekcha «xayr» deb adashib «Hayır!» (yo‘q!) demaslikka e’tibor bering.",
+  "culturalNoteRu": "В Турции при покупке новой вещи, переезде или открытии дела принято говорить «Hayırlı olsun!», «Uğurlu olsun!» или «Güle güle kullanın!». При прощании уходящий говорит «Hoşça kalın!», а остающийся — «Güle güle!», и никогда не используется слово «Hayır!» («нет»).",
+  "reviewStatus": "published"
+}

@@ -63,7 +63,7 @@ describe('M2.2 Rich Exercises, Comma Normalization & Sanitization', () => {
     expect(matchQ).toBeDefined();
     const wrongPairs: Record<string, string> = {};
     matchQ!.matchPairs!.forEach((p, idx, arr) => {
-      wrongPairs[p.id] = arr[(idx + 1) % arr.length].id;
+      wrongPairs[p.id] = arr[(idx + 1) % arr.length].right;
     });
     const matchWrong = await useCase.executeStructured(
       matchQ!,
@@ -76,7 +76,7 @@ describe('M2.2 Rich Exercises, Comma Normalization & Sanitization', () => {
 
     const rightPairs: Record<string, string> = {};
     matchQ!.matchPairs!.forEach((p) => {
-      rightPairs[p.id] = p.id;
+      rightPairs[p.id] = p.right;
     });
     const matchOk = await useCase.executeStructured(
       matchQ!,
@@ -331,8 +331,8 @@ describe('M2.2 SRS Flashcards, Polarity & Course Isolation', () => {
     const repo = new InMemoryLearnerRepository();
     const greetLesson = SEED_LESSONS['lesson_eng_a1_m1_greetings'];
     const matchQ = greetLesson.steps.find((s) => Boolean(s.interactiveQuestion))!.interactiveQuestion!;
-    const pairsForward = Object.fromEntries(matchQ.matchPairs!.map((p) => [p.id, p.id]));
-    const pairsReversed = Object.fromEntries([...matchQ.matchPairs!].reverse().map((p) => [p.id, p.id]));
+    const pairsForward = Object.fromEntries(matchQ.matchPairs!.map((p) => [p.id, p.right]));
+    const pairsReversed = Object.fromEntries([...matchQ.matchPairs!].reverse().map((p) => [p.id, p.right]));
     const res1 = await repo.submitAnswerAttempt({
       courseId: greetLesson.courseId,
       skillId: greetLesson.skillId,

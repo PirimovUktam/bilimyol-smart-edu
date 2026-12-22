@@ -1,7 +1,9 @@
 {
   "id": "computer_m05",
   "title": "Dasturlar va ilovalar bilan ishlash",
+  "titleRu": "Работа с программами и приложениями",
   "description": "Ilovani tanlash, xavfsiz o‘rnatish, yangilash, olib tashlash va hujjat bilan ishlash vositalarini o‘rganing.",
+  "descriptionRu": "Научитесь выбирать, безопасно устанавливать, обновлять и удалять приложения, а также пользоваться инструментами работы с документами.",
   "lessons": [
     {
       "title": "Dastur va ilova nima?",
@@ -23,19 +25,22 @@
           "term": "Ilova",
           "meaning": "Muayyan vazifani bajaradigan dastur.",
           "en": "App / Application",
-          "ru": "Приложение"
+          "ru": "Приложение",
+          "meaningRu": "Программа, предназначенная для выполнения определённой задачи."
         },
         {
           "term": "Veb-ilova",
           "meaning": "Brauzer orqali internetda ishlaydigan dastur yoki xizmat.",
           "en": "Web app",
-          "ru": "Веб-приложение"
+          "ru": "Веб-приложение",
+          "meaningRu": "Программа или сервис, работающие через интернет прямо в браузере."
         },
         {
           "term": "Installer",
           "meaning": "Dasturni kompyuterga o‘rnatish jarayonini bajaradigan fayl yoki vosita.",
           "en": "Installer",
-          "ru": "Установщик"
+          "ru": "Установщик",
+          "meaningRu": "Файл или инструмент, выполняющий установку программы на компьютер."
         }
       ],
       "demonstration": [
@@ -43,19 +48,25 @@
           "action": "Vazifani aniqlang",
           "detail": "Masalan, matn yozish kerak bo‘lsa, matn muharririni tanlang.",
           "en": "Word processor",
-          "ru": "Текстовый редактор"
+          "ru": "Текстовый редактор",
+          "actionRu": "Определите задачу",
+          "detailRu": "Например, если нужно написать текст, выберите текстовый редактор."
         },
         {
           "action": "Ilovani toping",
           "detail": "Start menyusida ilova nomini qidiring yoki rasmiy web-xizmatning manzilini tekshiring.",
           "en": "Start / Search",
-          "ru": "Пуск / Поиск"
+          "ru": "Пуск / Поиск",
+          "actionRu": "Найдите приложение",
+          "detailRu": "Найдите название приложения через меню Start или проверьте адрес официального веб-сервиса."
         },
         {
           "action": "Natijani tekshiring",
           "detail": "Ilova ochilgach, kerakli fayl turi va saqlash joyini aniqlang.",
           "en": "Open / Save",
-          "ru": "Открыть / Сохранить"
+          "ru": "Открыть / Сохранить",
+          "actionRu": "Проверьте результат",
+          "detailRu": "После открытия приложения уточните нужный тип файла и папку для сохранения."
         }
       ],
       "visual": {
@@ -67,7 +78,15 @@
           "Hujjatni yaratish",
           "Faylni saqlash"
         ],
-        "caption": "Avval ishni aniqlang, keyin kerakli dasturni tanlang."
+        "caption": "Avval ishni aniqlang, keyin kerakli dasturni tanlang.",
+        "titleRu": "От задачи к приложению",
+        "labelsRu": [
+          "Задача: написать текст",
+          "Подходящее приложение",
+          "Создание документа",
+          "Сохранение файла"
+        ],
+        "captionRu": "Сначала определите задачу, а затем подберите нужную программу."
       },
       "activity": {
         "kind": "apps",
@@ -78,7 +97,15 @@
           "Mos ilova yoki veb-xizmat turini tanlang.",
           "Nega shu vosita mosligini qisqa izohdan tekshiring."
         ],
-        "task": "Ariza tayyorlash, uy xarajatini hisoblash va sayt qidirish vazifalariga mos ilovani tanlang."
+        "task": "Ariza tayyorlash, uy xarajatini hisoblash va sayt qidirish vazifalariga mos ilovani tanlang.",
+        "goalRu": "Подберите тип приложения, подходящий к карточке задачи.",
+        "instructionsRu": [
+          "Прочитайте ситуацию.",
+          "Определите, связана ли задача с текстом, таблицей, изображением или интернетом.",
+          "Выберите подходящий тип приложения или веб-сервиса.",
+          "Прочитайте короткое пояснение, почему подходит именно этот инструмент."
+        ],
+        "taskRu": "Выберите подходящие приложения для подготовки заявления, подсчёта домашних расходов и поиска сайта."
       },
       "examples": [
         "Onlayn matn muharririda hujjat yaratish uchun brauzer yetarli bo‘lishi mumkin, lekin internet kerak bo‘ladi.",
@@ -93,6 +120,15 @@
         "criteria": [
           "Ilova tanlovi vazifaga mos.",
           "Veb-xizmatning internetga ehtiyoji hisobga olingan."
+        ],
+        "instructionsRu": [
+          "Запишите три повседневные задачи.",
+          "Подберите для каждой настольное приложение или веб-сервис.",
+          "Укажите, требуется ли для него подключение к интернету."
+        ],
+        "criteriaRu": [
+          "Выбор приложений соответствует задачам.",
+          "Учтена зависимость веб-сервисов от интернета."
         ]
       },
       "quiz": [
@@ -111,6 +147,19 @@
             "Kalkulyator raqamli hisob uchun.",
             "Drayver qurilma bilan ishlashga yordam beradi, hujjat yozish vositasi emas.",
             "Sound sozlamasi audio uchun."
+          ],
+          "promptRu": "Вы хотите написать заявление на одну страницу. Какой инструмент подходит?",
+          "optionsRu": [
+            "Текстовый редактор",
+            "Калькулятор",
+            "Драйвер принтера",
+            "Настройки звука (Sound)"
+          ],
+          "explanationsRu": [
+            "Текстовый редактор предназначен для набора и оформления текстовых документов.",
+            "Калькулятор служит для числовых вычислений.",
+            "Драйвер помогает компьютеру взаимодействовать с принтером, а не писать текст.",
+            "Настройки Sound управляют аудиоустройствами."
           ]
         },
         {
@@ -128,6 +177,19 @@
             "Veb-ilova internet xizmatiga bog‘liq bo‘lishi mumkin.",
             "Dastur qurilmada yoki internetda ishlashi mumkin.",
             "Hujjat avtomatik chop etilmaydi."
+          ],
+          "promptRu": "Вы редактируете документ онлайн в браузере. Какое ограничение нужно учитывать?",
+          "optionsRu": [
+            "Браузер является физической клавиатурой",
+            "При отключении интернета часть функций сервиса может перестать работать",
+            "Программы на компьютере вообще не работают",
+            "Все файлы автоматически отправляются на принтер"
+          ],
+          "explanationsRu": [
+            "Браузер — это программа (software), а клавиатура — оборудование (hardware).",
+            "Веб-приложение часто зависит от подключения к интернету.",
+            "Программы могут работать как локально на устройстве, так и в сети.",
+            "Документ не печатается автоматически."
           ]
         },
         {
@@ -145,6 +207,19 @@
             "Recycle Bin o‘chirilgan fayllar joyi.",
             "Elektron jadval kataklar va formulalar yordamida hisoblashni qo‘llaydi.",
             "Rasm ko‘ruvchi tasvirlarni ochadi."
+          ],
+          "promptRu": "Нужно собрать домашние расходы и посчитать общую сумму. Какой тип приложения лучше подходит?",
+          "optionsRu": [
+            "Музыкальный плеер",
+            "Корзина (Recycle Bin)",
+            "Электронная таблица",
+            "Просмотрщик изображений"
+          ],
+          "explanationsRu": [
+            "Музыкальный плеер воспроизводит аудио.",
+            "Recycle Bin предназначен для удалённых файлов.",
+            "Электронная таблица поддерживает расчёты в ячейках и с помощью формул.",
+            "Просмотрщик изображений открывает картинки."
           ]
         },
         {
@@ -162,6 +237,19 @@
             "Ilova hardware o‘rnini bosmaydi.",
             "Windows bitta matn muharriri emas.",
             "Windows ilovalarni boshqaradi; Kalkulyator alohida vazifa bajaradi."
+          ],
+          "promptRu": "Вы открыли приложение «Калькулятор» внутри Windows. Какое отличие указано верно?",
+          "optionsRu": [
+            "Оба они являются монитором",
+            "Калькулятор заменяет внутренние детали компьютера",
+            "Windows — это просто текстовый редактор",
+            "Windows — операционная система, а Калькулятор — приложение"
+          ],
+          "explanationsRu": [
+            "Монитор — физическое устройство вывода.",
+            "Приложение не заменяет аппаратную часть (hardware).",
+            "Windows — не отдельный текстовый редактор.",
+            "Windows управляет работой приложений, а Калькулятор выполняет конкретную задачу."
           ]
         },
         {
@@ -179,6 +267,19 @@
             "Tasodifiy tanlov ishni bajarmasligi mumkin.",
             "Rang ilova imkoniyatini isbotlamaydi.",
             "Ruxsatni o‘qib, zarur bo‘lmasa rad etish kerak."
+          ],
+          "promptRu": "Как убедиться, что выбранное приложение подходит для вашей задачи?",
+          "optionsRu": [
+            "Определить задачу и нужный результат, затем проверить описание приложения",
+            "Открыть случайный значок",
+            "Посмотреть только на цвет логотипа",
+            "Подтверждать любые разрешения, которые запросит приложение"
+          ],
+          "explanationsRu": [
+            "Сравнение вашей задачи с возможностями приложения подтверждает его пригодность.",
+            "Случайный выбор может не решить задачу.",
+            "Цвет логотипа не показывает функции программы.",
+            "Разрешения нужно читать и отклонять те, которые не требуются."
           ]
         }
       ],
@@ -199,7 +300,33 @@
       "prerequisites": [
         "lesson_computer_04_05"
       ],
-      "nextLessonId": "lesson_computer_05_02"
+      "nextLessonId": "lesson_computer_05_02",
+      "translationSource": "ai",
+      "titleRu": "Что такое программа и приложение?",
+      "descriptionRu": "Свяжите Windows, установленные приложения и веб-сервисы в браузере с повседневными задачами.",
+      "objectivesRu": [
+        "Различает операционную систему, приложение и веб-сервис на примерах.",
+        "Выбирает приложение под задачу и показывает, как безопасно его открыть."
+      ],
+      "introductionRu": "Вы хотите написать текст, посмотреть изображение или подключиться к онлайн-уроку. Для каждой из этих задач может понадобиться своя программа или онлайн-сервис.",
+      "explanationRu": [
+        "Программа или приложение выполняет на компьютере конкретную задачу. Калькулятор считает, браузер открывает сайты, текстовый редактор создаёт документы. Приложения работают внутри операционной системы, такой как Windows, и не являются физическими устройствами.",
+        "Одни приложения устанавливаются на компьютер, а другие работают через сайт в браузере. В веб-сервисе файлы могут храниться в интернете; при отключении интернета часть функций может быть недоступна. Офлайн-приложения не всегда требуют подключения к сети.",
+        "Перед выбором приложения определите, что вы хотите сделать и какой файл нужен в итоге. Для школьного текста подходит текстовый редактор, для расчётов — электронные таблицы. Существуют бесплатные веб- и настольные альтернативы: платная подписка Office нужна далеко не всегда."
+      ],
+      "examplesRu": [
+        "Для создания документа в онлайн-редакторе может хватить одного браузера, но понадобится интернет.",
+        "Встроенный «Калькулятор» удобен для простых расчётов, а для сложной таблицы понадобится табличный редактор (spreadsheet)."
+      ],
+      "summaryRu": [
+        "Приложение решает конкретную задачу, а Windows создаёт среду для работы приложений и устройств.",
+        "В зависимости от задачи выбирайте настольное приложение или веб-сервис и учитывайте потребность в интернете."
+      ],
+      "commonMistakesRu": [
+        "Считать браузер самим интернетом.",
+        "Думать, что для любого документа обязательно нужен платный Microsoft Office."
+      ],
+      "reminderRu": "На следующем уроке вы научитесь устанавливать программы только из надёжных источников."
     },
     {
       "title": "Dasturlarni ishonchli manbalardan o‘rnatish",
@@ -222,19 +349,22 @@
           "term": "Microsoft Store",
           "meaning": "Windowsda ilovalarni topish va o‘rnatish uchun Microsoft do‘koni.",
           "en": "Microsoft Store",
-          "ru": "Microsoft Store"
+          "ru": "Microsoft Store",
+          "meaningRu": "Официальный магазин Microsoft для поиска и установки приложений в Windows."
         },
         {
           "term": "Publisher",
           "meaning": "Dasturni ishlab chiqargan yoki tarqatgan nashriyotchi.",
           "en": "Publisher",
-          "ru": "Издатель"
+          "ru": "Издатель",
+          "meaningRu": "Разработчик или организация, выпустившая и распространяющая программу."
         },
         {
           "term": "SmartScreen",
           "meaning": "Windowsda shubhali sayt yoki yuklamalar haqida ogohlantirish beradigan himoya xususiyati.",
           "en": "Microsoft Defender SmartScreen",
-          "ru": "Microsoft Defender SmartScreen"
+          "ru": "Microsoft Defender SmartScreen",
+          "meaningRu": "Функция защиты Windows, предупреждающая о подозрительных сайтах и загрузках."
         }
       ],
       "demonstration": [
@@ -242,19 +372,25 @@
           "action": "Store yoki ishlab chiqaruvchi saytini tanlang",
           "detail": "Startdan Microsoft Store qidiring; boshqa ilova uchun uning rasmiy domenini mustaqil tekshiring.",
           "en": "Microsoft Store",
-          "ru": "Microsoft Store"
+          "ru": "Microsoft Store",
+          "actionRu": "Выберите Store или официальный сайт разработчика",
+          "detailRu": "Найдите Microsoft Store через Start; для другой программы самостоятельно проверьте официальный домен разработчика."
         },
         {
           "action": "Publisher ma’lumotini o‘qing",
           "detail": "Ilova nomi, ishlab chiqaruvchi, narx va qurilma talablari mosligini tekshiring.",
           "en": "Publisher",
-          "ru": "Издатель"
+          "ru": "Издатель",
+          "actionRu": "Изучите данные Publisher",
+          "detailRu": "Проверьте название приложения, издателя, цену и системные требования устройства."
         },
         {
           "action": "Ogohlantirishda to‘xtang",
           "detail": "SmartScreen yoki administrator so‘rovi tushunarsiz bo‘lsa, davom etmang va mas’ul kishidan yordam so‘rang.",
           "en": "Microsoft Defender SmartScreen warning",
-          "ru": "Предупреждение Microsoft Defender SmartScreen"
+          "ru": "Предупреждение Microsoft Defender SmartScreen",
+          "actionRu": "Остановитесь при предупреждении",
+          "detailRu": "Если предупреждение SmartScreen или запрос прав администратора непонятны, не продолжайте и обратитесь к ответственному лицу."
         }
       ],
       "visual": {
@@ -267,7 +403,16 @@
           "Ogohlantirishni baholash",
           "Faqat keyin o‘rnatish"
         ],
-        "caption": "Shubhali manba yoki tushunarsiz ogohlantirishda o‘rnatishni to‘xtating."
+        "caption": "Shubhali manba yoki tushunarsiz ogohlantirishda o‘rnatishni to‘xtating.",
+        "titleRu": "Проверка перед безопасной установкой",
+        "labelsRu": [
+          "Официальный Store или сайт",
+          "Publisher и требования",
+          "Чтение разрешений",
+          "Оценка предупреждений",
+          "Установка только после проверки"
+        ],
+        "captionRu": "При сомнительном источнике или непонятном предупреждении остановите установку."
       },
       "activity": {
         "kind": "apps",
@@ -278,7 +423,15 @@
           "Rasmiy manba yoki shubhali taklif deb belgilang.",
           "Xato tanlov izohini o‘qib, yangi misolni sinang."
         ],
-        "task": "Microsoft Store, ishlab chiqaruvchining o‘z sayti va noma’lum ‘free-download’ domenini xavfsizligi bo‘yicha tartiblang."
+        "task": "Microsoft Store, ishlab chiqaruvchining o‘z sayti va noma’lum ‘free-download’ domenini xavfsizligi bo‘yicha tartiblang.",
+        "goalRu": "Оцените предложение о загрузке по признакам безопасности.",
+        "instructionsRu": [
+          "Изучите три карточки с примерами источников.",
+          "Проверьте домен, Publisher и разрешения.",
+          "Отметьте источник как официальный или подозрительный.",
+          "Прочитайте пояснение к ошибочному выбору и проверьте новый пример."
+        ],
+        "taskRu": "Расположите по уровню надёжности Microsoft Store, официальный сайт разработчика и неизвестный домен «free-download»."
       },
       "examples": [
         "Brauzer uchun kengaytma o‘rnatishda uni ishlab chiqaruvchining rasmiy sahifasidan yoki tasdiqlangan Store’dan tanlang.",
@@ -294,6 +447,16 @@
         "criteria": [
           "Manba va nashriyotchi tekshirilgan.",
           "Xavfsizlik ogohlantirishida to‘xtash qoidasi izohlangan."
+        ],
+        "instructionsRu": [
+          "Выберите приложение, которое может пригодиться вам в учёбе.",
+          "Найдите его Publisher в Microsoft Store или на официальном сайте разработчика.",
+          "Запишите цену, запрашиваемые разрешения и совместимость с Windows.",
+          "Реальную установку выполняйте только на устройстве, где у вас есть на это право."
+        ],
+        "criteriaRu": [
+          "Источник и издатель проверены.",
+          "Объяснено правило остановки при предупреждении безопасности."
         ]
       },
       "quiz": [
@@ -312,6 +475,19 @@
             "Store yoki rasmiy ishlab chiqaruvchi sahifasi manbani tekshirishni osonlashtiradi.",
             "Reklama yuklamasi boshqa dastur bo‘lishi mumkin.",
             "Noma’lum izohdagi havola tekshirilmagan."
+          ],
+          "promptRu": "В результатах поиска неизвестный сайт предложил «бесплатный» установщик. Какой безопасный выбор сделать в первую очередь?",
+          "optionsRu": [
+            "Файл .exe из вложения электронной почты",
+            "Microsoft Store или официальный сайт разработчика программы",
+            "Самая большая рекламная кнопка Download",
+            "Неизвестная ссылка из комментария в соцсети"
+          ],
+          "explanationsRu": [
+            "Неожиданные исполняемые вложения могут оказаться опасными.",
+            "Store или официальная страница разработчика упрощают проверку подлинности источника.",
+            "Рекламная кнопка может скачать совсем другую, нежелательную программу.",
+            "Ссылка из случайного комментария не проверена."
           ]
         },
         {
@@ -329,6 +505,19 @@
             "Administrator parolini hech qachon saytga bermang.",
             "Nashriyotchi mos kelmasa, o‘rnatishni to‘xtatib rasmiy manbani tekshiring.",
             "Ogohlantirishni chetlab o‘tish xavfni oshiradi."
+          ],
+          "promptRu": "В окне установки указан неожиданный и непонятный Publisher. Что вы сделаете?",
+          "optionsRu": [
+            "Отключу SmartScreen",
+            "Введу пароль администратора в интернете",
+            "Отменю установку и заново проверю источник",
+            "Сразу нажму Run anyway"
+          ],
+          "explanationsRu": [
+            "Отключать защиту небезопасно.",
+            "Пароль администратора нельзя передавать на сайты.",
+            "Если издатель не совпадает с ожидаемым, остановите установку и найдите официальный источник.",
+            "Обход предупреждения резко повышает риск заражения."
           ]
         },
         {
@@ -346,6 +535,19 @@
             "Ogohlantirishlarni ko‘rmaslik xavfni bartaraf qilmaydi.",
             "Yana noma’lum dastur yuklash vaziyatni og‘irlashtiradi.",
             "Himoyani o‘chirishni talab qiladigan noaniq o‘rnatishga ishonmaslik kerak."
+          ],
+          "promptRu": "Программа требует отключить антивирус, но не объясняет зачем. Какое решение правильное?",
+          "optionsRu": [
+            "Отключить антивирус и продолжить",
+            "Закрыть все сообщения безопасности",
+            "Скачать на компьютер ещё одну неизвестную программу",
+            "Отменить установку и посоветоваться с ответственным специалистом"
+          ],
+          "explanationsRu": [
+            "Отключение защиты может открыть путь вредоносному ПО.",
+            "Игнорирование предупреждений не устраняет угрозу.",
+            "Загрузка ещё одной неизвестной программы лишь усугубит ситуацию.",
+            "Нельзя доверять сомнительной установке, требующей отключить защиту."
           ]
         },
         {
@@ -363,6 +565,19 @@
             "To‘lovni tekshirmaslik kutilmagan xarajatga olib keladi.",
             "Ruxsat zarur bo‘lishi mumkin, lekin mas’ul kishi qaror qilishi lozim.",
             "Ilova nomi va manbani tekshirish muhim."
+          ],
+          "promptRu": "На странице Store указано, что приложение платное и требует прав администратора. Что нужно проверить?",
+          "optionsRu": [
+            "Потребность, цену, Publisher и разрешения; при необходимости уточнить у взрослого или IT-специалиста",
+            "Подтвердить оплату, не разбираясь",
+            "Отклонить любые разрешения и всё равно установить",
+            "Нажать установку, не проверяя название приложения"
+          ],
+          "explanationsRu": [
+            "Нужно заранее понимать расходы и влияние запрашиваемых разрешений на систему.",
+            "Подтверждение без проверки приведёт к неожиданным тратам.",
+            "Некоторые разрешения могут быть нужны, но решение должен принять ответственный человек.",
+            "Проверка названия и источника всегда обязательна."
           ]
         },
         {
@@ -380,6 +595,19 @@
             "Soxta domenlar ishonchli nomga o‘xshashi mumkin; manzilni tekshiring.",
             "O‘xshash domen xavfsizlik kafolati emas.",
             "URL manbani tekshirishga yordam beradi."
+          ],
+          "promptRu": "URL неизвестного сайта очень похож на имя официального разработчика, но содержит лишние символы. Что это может означать?",
+          "optionsRu": [
+            "Любой результат поиска — официальный сайт разработчика",
+            "Это может быть поддельный домен-двойник; найдите официальный адрес отдельно",
+            "Значит, сайт точно безопасен",
+            "Читать URL вообще не нужно"
+          ],
+          "explanationsRu": [
+            "В поиске встречаются рекламные и сторонние сайты.",
+            "Мошеннические домены часто маскируются под известные названия; всегда проверяйте адрес.",
+            "Похожий домен не гарантирует безопасность.",
+            "Проверка URL помогает убедиться в подлинности источника."
           ]
         }
       ],
@@ -399,7 +627,34 @@
       "prerequisites": [
         "lesson_computer_05_01"
       ],
-      "nextLessonId": "lesson_computer_05_03"
+      "nextLessonId": "lesson_computer_05_03",
+      "translationSource": "ai",
+      "titleRu": "Установка программ из надёжных источников",
+      "descriptionRu": "Пользуйтесь Store и официальными сайтами, проверяйте издателя и запросы разрешений.",
+      "objectivesRu": [
+        "Оценивает источник программы по признакам официальности или подозрительности.",
+        "Перед установкой проверяет издателя, разрешения и совместимость с устройством.",
+        "Безопасно реагирует на неожиданные предупреждения или запросы пароля."
+      ],
+      "introductionRu": "Сайт предложил скачать бесплатную программу для просмотра PDF, но на странице сразу несколько крупных кнопок Download. Выбор правильного источника защищает от вредоносных программ и лишних дополнений.",
+      "explanationRu": [
+        "Установка программы добавляет в Windows новое приложение и файлы. Один из самых удобных способов — Microsoft Store; если нужна другая программа, переходите на официальный сайт разработчика. Кнопка на рекламном баннере в поиске может оказаться вовсе не официальной кнопкой загрузки.",
+        "Перед установкой проверьте адрес сайта, название программы, издателя (Publisher), совместимость с Windows и запрашиваемые разрешения. На официальной странице должны быть указаны цена, условия подписки и требования. Если установка требует прав администратора, согласуйте её со взрослыми или IT-специалистом.",
+        "Если появилось предупреждение Microsoft Defender SmartScreen или другое системное предупреждение безопасности Windows, не торопитесь его обходить. Когда источник файла и издатель вызывают сомнения, отмените установку. Никогда не передавайте неизвестным программам пароли, платёжные данные и не отключайте защиту по их требованию."
+      ],
+      "examplesRu": [
+        "Расширения для браузера устанавливайте с официальной страницы разработчика или из проверенного магазина расширений.",
+        "Если установщик бесплатной программы предлагает добавить лишнюю панель инструментов (toolbar), снимите ненужные галочки или отмените установку."
+      ],
+      "summaryRu": [
+        "Загружайте программы из Microsoft Store или с официального сайта разработчика.",
+        "Проверяйте издателя, адрес, цену и разрешения; не обходите непонятные предупреждения SmartScreen."
+      ],
+      "commonMistakesRu": [
+        "Принимать рекламную кнопку загрузки за официальную.",
+        "Слепо соглашаться на запрос прав администратора или требование отключить защиту."
+      ],
+      "reminderRu": "На следующем уроке вы научитесь обновлять и удалять установленные приложения."
     },
     {
       "title": "Dasturlarni yangilash va o‘chirish",
@@ -422,19 +677,22 @@
           "term": "Update",
           "meaning": "Ilova yoki tizimga yangi versiya va tuzatishlarni o‘rnatish.",
           "en": "Update",
-          "ru": "Обновление"
+          "ru": "Обновление",
+          "meaningRu": "Установка новой версии и исправлений для приложения или системы."
         },
         {
           "term": "Uninstall",
           "meaning": "Ilovani kompyuterdan olib tashlash.",
           "en": "Uninstall",
-          "ru": "Удалить"
+          "ru": "Удалить",
+          "meaningRu": "Удаление установленного приложения с компьютера."
         },
         {
           "term": "Windows Update",
           "meaning": "Windows tizim yangilanishlarini boshqaradigan xizmat.",
           "en": "Windows Update",
-          "ru": "Центр обновления Windows"
+          "ru": "Центр обновления Windows",
+          "meaningRu": "Служба управления обновлениями операционной системы Windows."
         }
       ],
       "demonstration": [
@@ -442,19 +700,25 @@
           "action": "Store ilovalarini tekshiring",
           "detail": "Microsoft Store > Library > Get updatesni oching.",
           "en": "Library / Get updates",
-          "ru": "Библиотека / Получить обновления"
+          "ru": "Библиотека / Получить обновления",
+          "actionRu": "Проверьте обновления приложений Store",
+          "detailRu": "Откройте Microsoft Store > Library > Get updates."
         },
         {
           "action": "Ilova ro‘yxatini oching",
           "detail": "Windows 11: Settings > Apps > Installed apps. Windows 10: Settings > Apps > Apps & features.",
           "en": "Installed apps / Apps & features",
-          "ru": "Установленные приложения / Приложения и возможности"
+          "ru": "Установленные приложения / Приложения и возможности",
+          "actionRu": "Откройте список приложений",
+          "detailRu": "В Windows 11: Settings > Apps > Installed apps (Параметры > Приложения > Установленные приложения). В Windows 10: Settings > Apps > Apps & features (Приложения и возможности)."
         },
         {
           "action": "Uninstalldan oldin tekshiring",
           "detail": "Ilova nomini va o‘chirish oqibatini ko‘rib, muhim faylni saqlang; keyin Uninstallni tasdiqlang.",
           "en": "Uninstall",
-          "ru": "Удалить"
+          "ru": "Удалить",
+          "actionRu": "Проверьте данные перед Uninstall",
+          "detailRu": "Убедитесь в названии программы и последствиях удаления, сохраните важные файлы и лишь затем подтвердите Uninstall."
         }
       ],
       "visual": {
@@ -467,7 +731,16 @@
           "Kerak bo‘lsa Uninstall",
           "Natijani tasdiqlash"
         ],
-        "caption": "Windows Update tizimni, Store esa Store ilovalarini yangilaydi."
+        "caption": "Windows Update tizimni, Store esa Store ilovalarini yangilaydi.",
+        "titleRu": "Жизненный цикл приложения",
+        "labelsRu": [
+          "Установка из официального источника",
+          "Проверка статуса Update",
+          "Сохранение файлов",
+          "Uninstall при необходимости",
+          "Проверка результата"
+        ],
+        "captionRu": "Windows Update обновляет систему, а Store — приложения, установленные из Store."
       },
       "activity": {
         "kind": "apps",
@@ -478,7 +751,15 @@
           "Olib tashlash misolida ilova nomi va shaxsiy fayl borligini tekshiring.",
           "Xatoni ko‘rsangiz Reset bilan qaytaring."
         ],
-        "task": "Store ilovasini yangilash, Windowsni yangilash va keraksiz o‘yin ilovasini olib tashlash yo‘llarini moslang."
+        "task": "Store ilovasini yangilash, Windowsni yangilash va keraksiz o‘yin ilovasini olib tashlash yo‘llarini moslang.",
+        "goalRu": "Выберите правильный путь для обновления и удаления приложения.",
+        "instructionsRu": [
+          "Прочитайте ситуацию: обновление из Store или обновление системы Windows.",
+          "Выберите подходящий официальный раздел.",
+          "В задании на удаление проверьте название программы и наличие личных файлов.",
+          "Если заметили ошибку, воспользуйтесь кнопкой Reset."
+        ],
+        "taskRu": "Соотнесите правильные пути для обновления приложения из Store, обновления Windows и удаления ненужной игровой программы."
       },
       "examples": [
         "Brauzer yangilanishi Store emas, ilovaning o‘z yangilash mexanizmi orqali kelishi mumkin; rasmiy manbani tekshiring.",
@@ -493,6 +774,15 @@
         "criteria": [
           "Store va Windows Update farqlangan.",
           "Windows versiyasiga mos ilova ro‘yxati topilgan."
+        ],
+        "instructionsRu": [
+          "Покажите, где проверяются обновления приложений Store.",
+          "Найдите раздел установленных приложений, подходящий для вашей версии Windows 11 или 10.",
+          "Проверьте, не затронет ли удаление программы пользовательские файлы; выполняйте удаление только при наличии разрешения."
+        ],
+        "criteriaRu": [
+          "Разделены функции Store и Windows Update.",
+          "Найден правильный раздел списка приложений для используемой версии Windows."
         ]
       },
       "quiz": [
@@ -511,6 +801,19 @@
             "Restore o‘chirilgan faylni qaytaradi.",
             "Store Library ichida ilova yangilanishlarini tekshirish mumkin.",
             "Downloads fayllarni boshqaradi, ilova yangilanishini emas."
+          ],
+          "promptRu": "Где проверить обновления для приложений, установленных через Microsoft Store?",
+          "optionsRu": [
+            "Settings > Sound (Параметры > Звук)",
+            "Recycle Bin > Restore (Корзина > Восстановить)",
+            "Microsoft Store > Library > Get updates (Microsoft Store > Библиотека > Получить обновления)",
+            "File Explorer > Downloads > Delete (Проводник > Загрузки > Удалить)"
+          ],
+          "explanationsRu": [
+            "Раздел Sound предназначен для аудиоустройств.",
+            "Restore восстанавливает удалённые файлы.",
+            "В разделе Library магазина Microsoft Store можно проверить обновления приложений.",
+            "Папка Downloads служит для работы с загруженными файлами, а не для обновлений."
           ]
         },
         {
@@ -528,6 +831,19 @@
             "Desktop fayl va yorliqlar uchun.",
             "Restart tizimni qayta yuklaydi.",
             "Windows 11da ilovalar Installed apps sahifasida ko‘rinadi."
+          ],
+          "promptRu": "Откуда в Windows 11 открывается список установленных приложений?",
+          "optionsRu": [
+            "Settings > System > Sound (Параметры > Система > Звук)",
+            "File Explorer > Desktop (Проводник > Рабочий стол)",
+            "Start > Power > Restart (Пуск > Питание > Перезагрузка)",
+            "Settings > Apps > Installed apps (Параметры > Приложения > Установленные приложения)"
+          ],
+          "explanationsRu": [
+            "Sound относится к настройкам звука.",
+            "Desktop содержит файлы и ярлыки рабочего стола.",
+            "Restart перезагружает систему.",
+            "В Windows 11 список программ находится на странице Installed apps."
           ]
         },
         {
@@ -545,6 +861,19 @@
             "Til sozlamasi ilova o‘chirish uchun emas.",
             "View > Show fayllarni ko‘rsatish opsiyalari.",
             "Lock ekranni qulflaydi."
+          ],
+          "promptRu": "Какая страница обычно используется для удаления программ в Windows 10?",
+          "optionsRu": [
+            "Settings > Apps > Apps & features (Параметры > Приложения > Приложения и возможности)",
+            "Settings > Time & Language > Language (Параметры > Время и язык > Язык)",
+            "File Explorer > View > Show (Проводник > Вид > Показать)",
+            "Start > Lock (Пуск > Заблокировать)"
+          ],
+          "explanationsRu": [
+            "В Windows 10 список приложений называется Apps & features.",
+            "Языковые настройки не служат для удаления программ.",
+            "View > Show управляет параметрами отображения файлов.",
+            "Lock блокирует экран."
           ]
         },
         {
@@ -562,6 +891,19 @@
             "Ochiq ishni saqlash va ko‘rsatmaga amal qilish ma’lumot yo‘qolishining oldini oladi.",
             "Saqlanmagan fayl yo‘qolishi mumkin.",
             "Quvvatni uzish yangilanishni buzishi mumkin."
+          ],
+          "promptRu": "Перед завершением обновления компьютер запросил Restart. Что нужно сделать?",
+          "optionsRu": [
+            "Отключить службы безопасности",
+            "Сохранить открытую работу и выполнить запрошенную перезагрузку",
+            "Закрыть несохранённый файл без сохранения",
+            "Отключить ноутбук от питания во время обновления"
+          ],
+          "explanationsRu": [
+            "Отключать защиту небезопасно.",
+            "Сохранение работы и следование инструкции предотвращают потерю данных.",
+            "Несохранённые данные будут потеряны.",
+            "Отключение питания во время обновления может повредить систему."
           ]
         },
         {
@@ -579,6 +921,19 @@
             "Kabel uzunligi uninstallga aloqasiz.",
             "Ilovani o‘chirishdan oldin nomini va bog‘liq ma’lumotlarni tekshirish muhim.",
             "Ikon rangi vazifa va ma’lumotni bildirmaydi."
+          ],
+          "promptRu": "Что нужно проверить перед удалением приложения?",
+          "optionsRu": [
+            "Очистить все файлы в Recycle Bin",
+            "Длину кабеля монитора",
+            "Название приложения, нужные пользовательские файлы и наличие прав",
+            "Только цвет значка"
+          ],
+          "explanationsRu": [
+            "Очистка корзины может навсегда удалить нужные данные.",
+            "Длина кабеля никак не связана с удалением программ.",
+            "Перед удалением важно проверить имя приложения и связанные с ним файлы.",
+            "Цвет значка не говорит о функциях и данных программы."
           ]
         }
       ],
@@ -599,7 +954,34 @@
       "prerequisites": [
         "lesson_computer_05_02"
       ],
-      "nextLessonId": "lesson_computer_05_04"
+      "nextLessonId": "lesson_computer_05_04",
+      "translationSource": "ai",
+      "titleRu": "Обновление и удаление программ",
+      "descriptionRu": "Научитесь проверять обновления приложений и удалять ненужные программы через Settings.",
+      "objectivesRu": [
+        "Находит способ обновления приложений Microsoft Store.",
+        "Показывает путь удаления ненужного приложения через Windows Settings.",
+        "Соблюдает требования к питанию и перезагрузке во время обновлений."
+      ],
+      "introductionRu": "Обновления улучшают безопасность и совместимость программ, а ненужные приложения занимают место на диске. Управляйте тем и другим через официальные разделы Windows.",
+      "explanationRu": [
+        "Для приложений из Microsoft Store проверяйте обновления в разделе Store > Library > Get updates. Другие программы могут использовать собственный официальный механизм обновления. Windows Update предназначен для самой операционной системы — не путайте его с обновлениями отдельных приложений.",
+        "Список установленных программ в Windows 11 находится в Settings/Параметры > Apps/Приложения > Installed apps/Установленные приложения, а в Windows 10 — в Settings/Параметры > Apps/Приложения > Apps & features/Приложения и возможности. Выберите Uninstall в меню рядом с нужной программой. Некоторые программы запрашивают подтверждение или права администратора; не удаляйте незнакомые системные компоненты.",
+        "Во время обновления ноутбук должен быть подключён к питанию, а при необходимости — к стабильному интернету. Если система запрашивает перезагрузку, сначала сохраните открытые документы. Удаление приложения не всегда автоматически удаляет созданные пользователем файлы, но важные документы всё равно лучше сохранить заранее."
+      ],
+      "examplesRu": [
+        "Обновление браузера может приходить не из Store, а через встроенный механизм самого браузера — убедитесь, что источник официальный.",
+        "Перед удалением старой игры проверьте, нужно ли отдельно сохранить файлы сохранений."
+      ],
+      "summaryRu": [
+        "Приложения из Store обновляются в Store Library, а система Windows — через Windows Update.",
+        "Перед Uninstall проверяйте название программы, версию Windows и сохранность личных файлов."
+      ],
+      "commonMistakesRu": [
+        "Думать, что Windows Update автоматически обновляет все сторонние программы.",
+        "Считать, что при удалении приложения личные данные гарантированно сохранятся без проверки."
+      ],
+      "reminderRu": "На следующем уроке вы отработаете создание снимков экрана, работу с буфером обмена, стандартными приложениями и печатью."
     },
     {
       "title": "Screenshot, Clipboard, standart dasturlar va chop etish",
@@ -622,19 +1004,22 @@
           "term": "Screenshot",
           "meaning": "Ekrandagi tasvirning saqlanadigan yoki ulashiladigan nusxasi.",
           "en": "Screenshot",
-          "ru": "Снимок экрана"
+          "ru": "Снимок экрана",
+          "meaningRu": "Изображение содержимого экрана, которое можно сохранить или отправить."
         },
         {
           "term": "Clipboard",
           "meaning": "Nusxa olingan ma’lumot vaqtincha joylashadigan bufer.",
           "en": "Clipboard",
-          "ru": "Буфер обмена"
+          "ru": "Буфер обмена",
+          "meaningRu": "Временная область памяти, куда помещаются скопированные данные."
         },
         {
           "term": "Default app",
           "meaning": "Muayyan fayl yoki havolani odatda ochadigan tanlangan ilova.",
           "en": "Default app",
-          "ru": "Приложение по умолчанию"
+          "ru": "Приложение по умолчанию",
+          "meaningRu": "Выбранная программа, которая по умолчанию открывает определённый тип файлов или ссылок."
         }
       ],
       "demonstration": [
@@ -642,25 +1027,33 @@
           "action": "Ekran qismini tanlang",
           "detail": "Windows+Shift+S bosing, Snipping Tool ichida kerakli to‘rtburchak maydonni belgilang.",
           "en": "Snipping Tool",
-          "ru": "Ножницы"
+          "ru": "Ножницы",
+          "actionRu": "Выделите область экрана",
+          "detailRu": "Нажмите Windows+Shift+S и выделите нужный прямоугольный участок с помощью Snipping Tool."
         },
         {
           "action": "Nusxani joylang",
           "detail": "Natija clipboardga tushgach, hujjatga Ctrl+V qiling yoki bildirishnomani ochib Save bosing.",
           "en": "Clipboard / Save",
-          "ru": "Буфер обмена / Сохранить"
+          "ru": "Буфер обмена / Сохранить",
+          "actionRu": "Вставьте или сохраните снимок",
+          "detailRu": "Когда снимок попал в Clipboard, нажмите Ctrl+V в документе либо откройте уведомление и нажмите Save."
         },
         {
           "action": "Standart ilova yo‘lini toping",
           "detail": "Settings > Apps > Default apps bo‘limida fayl turiga bog‘langan ilovani ko‘ring; kerak bo‘lmasa qiymatni o‘zgartirmang.",
           "en": "Default apps",
-          "ru": "Приложения по умолчанию"
+          "ru": "Приложения по умолчанию",
+          "actionRu": "Найдите раздел стандартных приложений",
+          "detailRu": "Откройте Settings > Apps > Default apps и посмотрите, какое приложение связано с типом файла; если не нужно, ничего не меняйте."
         },
         {
           "action": "Print previewni tekshiring",
           "detail": "Ctrl+P bosing, printer va sahifalarni tanlang; preview to‘g‘ri bo‘lsa Printni tasdiqlang.",
           "en": "Print / Preview",
-          "ru": "Печать / Предварительный просмотр"
+          "ru": "Печать / Предварительный просмотр",
+          "actionRu": "Проверьте Print Preview",
+          "detailRu": "Нажмите Ctrl+P, выберите принтер и страницы; убедившись в правильности предварительного просмотра, подтвердите Print."
         }
       ],
       "visual": {
@@ -673,7 +1066,16 @@
           "Ctrl+P",
           "Preview va Print"
         ],
-        "caption": "Yuborishdan oldin rasm yoki sahifada shaxsiy ma’lumot ko‘rinmasligini tekshiring."
+        "caption": "Yuborishdan oldin rasm yoki sahifada shaxsiy ma’lumot ko‘rinmasligini tekshiring.",
+        "titleRu": "От экрана до бумаги",
+        "labelsRu": [
+          "Снимок: Windows+Shift+S",
+          "Нужная область",
+          "Буфер обмена (Clipboard) или Сохранить (Save)",
+          "Печать: Ctrl+P",
+          "Просмотр (Preview) и Печать (Print)"
+        ],
+        "captionRu": "Перед отправкой или печатью убедитесь, что на снимке или странице не видны личные данные."
       },
       "activity": {
         "kind": "apps",
@@ -685,7 +1087,16 @@
           "Print previewda printer va sahifalarni tekshirib, simulyatsiyani tugating."
         ],
         "task": "Xatolik ko‘rsatilgan oynaning faqat kerakli qismini suratga oling, hujjatga joylang va ikki sahifali print previewni tekshiring.",
-        "successCriteria": "Skrinshotda faqat kerakli xato ko‘rinadi, shaxsiy ma’lumot berkitilgan va chop etishdan oldin sahifalar ko‘rilgan."
+        "successCriteria": "Skrinshotda faqat kerakli xato ko‘rinadi, shaxsiy ma’lumot berkitilgan va chop etishdan oldin sahifalar ko‘rilgan.",
+        "goalRu": "Проверьте результат снимка экрана и параметры перед печатью.",
+        "instructionsRu": [
+          "В симуляторе выделите нужную область экрана.",
+          "Поместите снимок в Clipboard и вставьте его в документ.",
+          "В задании Default app выберите подходящую программу для открытия файла.",
+          "Проверьте принтер и страницы в Print Preview и завершите симуляцию."
+        ],
+        "taskRu": "Сделайте снимок только нужного участка окна с ошибкой, вставьте его в документ и проверьте двухстраничный Print Preview.",
+        "successCriteriaRu": "На скриншоте видна только нужная ошибка, личные данные скрыты, а страницы проверены перед печатью."
       },
       "examples": [
         "Yordam so‘raganda butun ekranni emas, faqat kerakli qismini yuboring; ism, email yoki parol ko‘rinmasligini tekshiring.",
@@ -701,6 +1112,16 @@
           "Screenshot kerakli maydonni olgan.",
           "Clipboard va faylga saqlash farqi ko‘rsatilgan.",
           "Print previewdan oldin printer va sahifalar tekshirilgan."
+        ],
+        "instructionsRu": [
+          "Сделайте снимок небольшого участка несекретного окна с помощью Windows+Shift+S.",
+          "Вставьте снимок в документ, показав работу с буфером обмена.",
+          "Откройте Ctrl+P и проверьте выбор принтера и число страниц; реальную печать запускайте только при необходимости."
+        ],
+        "criteriaRu": [
+          "На снимке экрана захвачена именно нужная область.",
+          "Показана разница между буфером обмена и сохранением в файл.",
+          "Перед печатью проверены принтер и страницы в Print Preview."
         ]
       },
       "quiz": [
@@ -719,6 +1140,19 @@
             "Alt+Tab oynalarni almashtiradi.",
             "Windows+L qurilmani qulflaydi.",
             "Windows+Shift+S Snipping Tool tanlashini ochadi."
+          ],
+          "promptRu": "Нужно сделать снимок только части экрана. Какое сочетание клавиш подходит?",
+          "optionsRu": [
+            "Сочетание Ctrl+S",
+            "Сочетание Alt+Tab",
+            "Сочетание Windows+L",
+            "Сочетание Windows+Shift+S"
+          ],
+          "explanationsRu": [
+            "Ctrl+S сохраняет активный документ.",
+            "Alt+Tab переключает открытые окна.",
+            "Windows+L блокирует устройство.",
+            "Windows+Shift+S открывает выбор области в Snipping Tool."
           ]
         },
         {
@@ -736,6 +1170,19 @@
             "Oddiy sarlavha maxfiy bo‘lmasa xavfi kam.",
             "Ommaviy matn maxfiy bo‘lmasligi mumkin.",
             "Ikon nomi maxfiy ma’lumot emas."
+          ],
+          "promptRu": "Сочетание Windows+V открыло историю буфера обмена (clipboard history). Какие данные не следует там хранить?",
+          "optionsRu": [
+            "Пароль или банковские данные",
+            "Обычный заголовок урока",
+            "Текст публичного объявления",
+            "Несекретное название значка"
+          ],
+          "explanationsRu": [
+            "Секретный текст может сохраниться в истории буфера обмена, поэтому пароли и финансовые данные копировать туда нельзя.",
+            "Обычный учебный заголовок не представляет риска.",
+            "Публичное объявление не является конфиденциальным.",
+            "Название значка не относится к секретным данным."
           ]
         },
         {
@@ -753,6 +1200,19 @@
             "Default apps sahifasi fayl turi va havolalar uchun odatiy ilovani tanlaydi.",
             "Sound audio qurilmasi uchun.",
             "Recycle Bin o‘chirilgan fayllar uchun."
+          ],
+          "promptRu": "В Windows 11 файлы PDF каждый раз открываются в неподходящей программе. Где назначить нужное приложение?",
+          "optionsRu": [
+            "Start > Power (Пуск > Питание)",
+            "Settings > Apps > Default apps (Параметры > Приложения > Приложения по умолчанию)",
+            "Settings > System > Sound (Параметры > Система > Звук)",
+            "File Explorer > Recycle Bin (Проводник > Корзина)"
+          ],
+          "explanationsRu": [
+            "Меню Power отвечает за управление питанием.",
+            "На странице Default apps задаются программы по умолчанию для разных типов файлов и ссылок.",
+            "Раздел Sound предназначен для настройки аудио.",
+            "Recycle Bin хранит удалённые файлы."
           ]
         },
         {
@@ -770,6 +1230,19 @@
             "Qulflash chop etish sozlamasi emas.",
             "Preview va printer tanlovi keraksiz sahifa yoki noto‘g‘ri qurilmaga chiqarishni kamaytiradi.",
             "Ikon rangi sahifani ko‘rsatmaydi."
+          ],
+          "promptRu": "Что необходимо проверить перед печатью документа?",
+          "optionsRu": [
+            "Очистить историю буфера обмена",
+            "Заблокировать Windows",
+            "Print Preview, выбранный принтер и диапазон страниц",
+            "Только цвет значка файла"
+          ],
+          "explanationsRu": [
+            "Очистка истории буфера не заменяет проверку печати.",
+            "Блокировка экрана не относится к настройкам печати.",
+            "Проверка предварительного просмотра, принтера и страниц предотвращает печать лишних листов или отправку не на тот принтер.",
+            "Цвет значка не показывает макет страниц."
           ]
         },
         {
@@ -787,6 +1260,19 @@
             "Printer kabeli ekran tasviriga ta’sir qilmaydi.",
             "Lock matn kiritish uchun oynani qulflaydi.",
             "Screenshot clipboardga tushgan bo‘lsa Paste, bildirishnomadan esa Save bilan fayl saqlanadi."
+          ],
+          "promptRu": "Вы хотите вставить сделанный снимок экрана в документ. Какое действие возможно после захвата области?",
+          "optionsRu": [
+            "Удалить файл командой Delete",
+            "Отсоединить кабель принтера",
+            "Нажать Windows+L и начать ввод текста",
+            "Нажать Ctrl+V в документе или сохранить через уведомление кнопкой Save"
+          ],
+          "explanationsRu": [
+            "Команда Delete может удалить снимок.",
+            "Кабель принтера не влияет на снимок экрана.",
+            "Lock блокирует экран, не позволяя вводить текст.",
+            "Если снимок в буфере обмена, его вставляют через Paste (Ctrl+V), а через уведомление сохраняют в файл кнопкой Save."
           ]
         }
       ],
@@ -807,7 +1293,34 @@
       "prerequisites": [
         "lesson_computer_05_03"
       ],
-      "nextLessonId": "lesson_computer_06_01"
+      "nextLessonId": "lesson_computer_06_01",
+      "translationSource": "ai",
+      "titleRu": "Снимок экрана (Screenshot), Clipboard, стандартные приложения и печать",
+      "descriptionRu": "Научитесь снимать нужную область экрана, управлять скопированными данными и правильно выводить документ на печать.",
+      "objectivesRu": [
+        "Выполняет снятие фрагмента экрана сочетанием Windows+Shift+S.",
+        "Осторожно обращается с данными в буфере обмена (Clipboard).",
+        "Проверяет стандартное приложение и предварительный просмотр страницы перед печатью."
+      ],
+      "introductionRu": "Учитель попросил показать ошибку на экране, а затем нужно распечатать документ. Снимок экрана, буфер обмена и предварительный просмотр печати помогут сделать это быстро и без ошибок.",
+      "explanationRu": [
+        "Сочетание Windows+Shift+S запускает инструмент Snipping Tool («Ножницы»), позволяющий снять весь экран или выделенную область. Снимок попадает в Clipboard или может открыться через уведомление для редактирования; чтобы убедиться в сохранении, вставьте его в приложение (Paste) или сохраните файл (Save).",
+        "Clipboard (буфер обмена) временно хранит скопированный текст или изображение. Ctrl+C копирует, Ctrl+V вставляет, а Windows+V может открыть историю буфера обмена (clipboard history), если она включена — её содержимым нужно управлять осмотрительно. Не копируйте в буфер обмена пароли, банковские данные и личные фотографии.",
+        "Стандартное приложение (Default app) — это программа, которая автоматически открывает определённый тип файла или веб-ссылку. И в Windows 11, и в Windows 10 его можно настроить в Settings > Apps > Default apps. Перед печатью откройте Ctrl+P или File > Print и проверьте принтер, диапазон страниц, число копий и предварительный просмотр (preview)."
+      ],
+      "examplesRu": [
+        "Когда просите о помощи, отправляйте не весь экран, а только нужный фрагмент, убедившись, что на нём не видны имя, email или пароли.",
+        "Чтобы открывать PDF нужной программой, выберите её в разделе Default apps для файлов PDF."
+      ],
+      "summaryRu": [
+        "Windows+Shift+S снимает нужную область экрана, а Clipboard временно удерживает скопированные данные.",
+        "На странице Default apps выбирают программу для открытия файлов, а перед печатью через Ctrl+P проверяют preview и принтер."
+      ],
+      "commonMistakesRu": [
+        "Оставлять конфиденциальные данные в истории буфера обмена (clipboard history).",
+        "Отправлять документ на печать, не проверив Print Preview, страницы и выбранный принтер."
+      ],
+      "reminderRu": "В следующем модуле вы изучите интернет, работу с браузером и поиск информации."
     }
   ]
 }

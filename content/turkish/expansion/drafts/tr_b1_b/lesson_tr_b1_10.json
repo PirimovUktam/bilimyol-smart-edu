@@ -1,0 +1,1081 @@
+{
+  "id": "lesson_tr_b1_10",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "10-qism · Universitet seminarida harakat nomlari: -mak, -ma va -ış",
+  "title": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+  "titleRu": "Различие отглагольных имён (-mak, -ma, -ış) и их склонение с притяжательными аффиксами",
+  "summary": "Turk tilidagi uchta harakat nomi (-mak, -ma, -(y)ış) o‘rtasidagi semantik va grammatik farqlar, -ma/-me ning 6 shaxsda egalik hamda kelishik qo‘shimchalari bilan turlanishi, -(y)ış bilan yasalgan tarz va dinamika otlari (bakış, davranış, duruş, artış, azalış, yükseliş, düşüş) hamda akademik tadqiqot leksikasi.",
+  "summaryRu": "Семантические и грамматические различия трёх отглагольных имён (-mak, -ma, -(y)ış), склонение форм на -ma/-me с притяжательными и падежными аффиксами во всех 6 лицах, существительные образа действия и динамики на -(y)ış (bakış, davranış, duruş, artış, azalış, yükseliş, düşüş) и лексика академических исследований.",
+  "canDoUz": "Universitet ma’ruzasi, ilmiy tadqiqot va seminar muhokamalarida -mak (umumiy harakat), -ma + egalik (aniq shaxsga bog‘langan harakat) hamda -(y)ış (harakat tarzi va jarayon dinamikasi) shakllarini o‘rinli farqlab, xatosiz qo‘llay olaman.",
+  "canDoRu": "Могу точно различать и употреблять в университетских семинарах и обсуждениях исследований формы на -mak (общее действие), -ma с притяжательными аффиксами (действие конкретного лица) и -(y)ış (манера действия и динамика процессов).",
+  "sceneVisualId": "scene_university_lecture",
+  "sceneVisualAltUz": "Universitet ma’ruza zalida professor va talabalarning ilmiy tadqiqot rejasi yuzasidan qizg‘in muhokamasi.",
+  "sceneVisualAltRu": "Оживлённое обсуждение плана научного исследования преподавателем и студентами в университетской аудитории.",
+  "hookUz": "O‘zbek tilida «o‘qish, kelish, o‘sish» kabi barcha harakat nomlari bitta «-ish» qo‘shimchasi bilan yasaladi. Turk tilida esa bu vazifa uchta nozik shaklga bo‘linadi: umumiy tushuncha uchun «-mak», aniq shaxsga bog‘lab turlash uchun «-ma + egalik», harakat uslubi va o‘zgarish dinamikasi uchun «-(y)ış»! Universitet seminaridagi jonli bahs orqali ularning farqini mukammal o‘zlashtiramiz.",
+  "hookRu": "В узбекском и русском языках одно отглагольное существительное покрывает разные оттенки, а в турецком система чётко разделена на три формы: -mak для общего понятия, -ma + притяжательность для действия конкретного лица и -(y)ış для манеры действия или динамики процессов. Разберём их на живом примере университетского семинара!",
+  "dialogueAudioId": "audio_tr_b1_10",
+  "dialogueLines": [
+    {
+      "speaker": "Leyla Hoca",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın arkadaşlar! Bugünkü seminerde geçen ay başlattığımız okuma alışkanlıkları araştırmasının ilk değerlendirmesini yapacağız.",
+      "uz": "Xayrli tong, do‘stlar! Bugungi seminarda o‘tgan oy boshlagan o‘qish odatlari tadqiqotimizning dastlabki baholashini o‘tkazamiz.",
+      "ru": "Доброе утро, друзья! На сегодняшнем семинаре мы проведём первичную оценку исследования читательских привычек, которое начали в прошлом месяце."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hocam, tüm verileri toplamak başta oldukça zor görünüyordu ama Zehra ile düzenli bir planlama yapmamız işimizi epey kolaylaştırdı.",
+      "uz": "Ustoz, barcha ma’lumotlarni yig‘ish boshida ancha qiyin ko‘rinayotgan edi, lekin Zehra bilan muntazam rejalashtirishimiz ishimizni ancha osonlashtirdi.",
+      "ru": "Профессор, собирать все данные поначалу казалось довольно сложным, но то, что мы с Зехрой составили чёткий план, заметно облегчило нам работу."
+    },
+    {
+      "speaker": "Zehra",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Evet, anketlere öğrenci katılımında belirgin bir artış gözlemledik. Özellikle sesli kitaplara olan ilgide hızlı bir yükseliş, uzun makale okuma süresinde ise kısmi bir azalış var.",
+      "uz": "Ha, so‘rovnomalarda talabalar ishtirokida sezilarli o‘sish kuzatdik. Ayniqsa audiokitoblarga bo‘lgan qiziqishda tez ko‘tarilish, uzun maqola o‘qish vaqtida esa qisman kamayish bor.",
+      "ru": "Да, мы заметили ощутимый рост участия студентов в опросах. В частности, наблюдается быстрый подъём интереса к аудиокнигам и частичное снижение времени чтения длинных статей."
+    },
+    {
+      "speaker": "Leyla Hoca",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok dikkat çekici bulgular! Peki bu düşüşün arkasındaki temel nedenler konusunda sizin yaklaşımınız nedir?",
+      "uz": "Juda e’tiborga molik natijalar! Xo‘sh, bu pasayish ortidagi asosiy sabablar borasida sizning yondashuvingiz qanday?",
+      "ru": "Очень примечательные выводы! А каков ваш подход к основным причинам этого спада?"
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Öğrencilerin çoğu, sürekli gelen telefon bildirimlerinin metne odaklanmalarına engel olduğunu belirtiyor. Bu durum zamanla derinlemesine çalışma alışkanlığının zayıflamasına yol açıyor.",
+      "uz": "Talabalarning ko‘pchiligi tinimsiz keladigan telefon bildirishnomalari matnga diqqat jamlashlariga xalaqit berishini ta’kidlamoqda. Bu holat vaqt o‘tib chuqur mutolaa odati susayishiga olib kelyapti.",
+      "ru": "Большинство студентов отмечают, что постоянные уведомления на телефоне мешают им сосредоточиться на тексте. Со временем это приводит к ослаблению привычки к глубокому чтению."
+    },
+    {
+      "speaker": "Zehra",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ayrıca sınıftaki tartışma oturumlarına farklı bölümlerden öğrencilerin katılması bizim bakış açımızı genişletti. Onların olaylara bakışı ve eleştirel duruşu rapora zenginlik kattı.",
+      "uz": "Shuningdek, sinfdagi munozara mashg‘ulotlariga turli fakultetlardan talabalarning qatnashishi bizning nuqtayi nazarimizni kengaytirdi. Ularning voqealarga qarashi va tanqidiy pozitsiyasi hisobotga boylik qo‘shdi.",
+      "ru": "Кроме того, участие студентов с разных факультетов в дискуссионных сессиях расширило нашу точку зрения. Их взгляд на события и критическая позиция обогатили отчёт."
+    },
+    {
+      "speaker": "Leyla Hoca",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Sorumluluk bilinciyle hareket etmeniz ve bu yeni girişimi birlikte desteklemeniz beni gerçekten mutlu etti. Raporun son düzenlemesini cuma gününe kadar bitirmenizi öneriyorum.",
+      "uz": "Mas’uliyat hissi bilan harakat qilishingiz va bu yangi tashabbusni birgalikda qo‘llab-quvvatlashingiz meni chindan ham quvontirdi. Hisobotning yakuniy tahririni juma kunigacha tugatishingizni tavsiya qilaman.",
+      "ru": "То, что вы действуете с чувством ответственности и вместе поддерживаете эту новую инициативу, меня искренне радует. Я рекомендую вам завершить финальную правку отчёта до пятницы."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Merak etmeyin hocam, hazırlık aşamasını tamamladık sayılır. Fakülte açılış haftasının kapanış oturumunda bu sonuçları sunmayı umuyoruz.",
+      "uz": "Xavotir olmang, ustoz, tayyorgarlik bosqichini deyarli tugatdik. Fakultet ochilish haftasining yakuniy sessiyasida shu natijalarni taqdim etishni umid qilyapmiz.",
+      "ru": "Не переживайте, профессор, этап подготовки мы почти завершили. Мы надеемся представить эти результаты на заключительной сессии недели открытия факультета."
+    },
+    {
+      "speaker": "Zehra",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bölüm başkanıyla yarın yapacağımız görüşme de iyi geçerse bu araştırmanın yeni okuma kulüplerinin kurulmasına katkı sağlamasını bekliyoruz.",
+      "uz": "Kafedra mudiri bilan ertaga o‘tkazadigan suhbatimiz ham yaxshi o‘tsa, bu tadqiqot yangi mutolaa klublari tashkil etilishiga hissa qo‘shishini kutyapmiz.",
+      "ru": "Если завтрашняя встреча с заведующим кафедрой тоже пройдёт удачно, мы ожидаем, что это исследование внесёт вклад в создание новых читательских клубов."
+    },
+    {
+      "speaker": "Leyla Hoca",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika bir gidişat! Bu olgun davranışınız ve kararlı arayışınız sayesinde çok başarılı bir sunum yapacağınıza inanıyorum.",
+      "uz": "Ishlarning borishi ajoyib! Bunday bosiq muomalangiz va qat’iy izlanishingiz sharofati bilan juda muvaffaqiyatli taqdimot qilishingizga ishonaman.",
+      "ru": "Отличный ход дел! Я верю, что благодаря вашему взвешенному поведению и настойчивому поиску вы проведёте очень успешную презентацию."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_10_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Universitet seminaridagi suhbatga ko‘ra tadqiqotda nima bo‘yicha o‘sish («artış / yükseliş») va nima bo‘yicha kamayish («azalış / düşüş») kuzatilgan?",
+    "textRu": "Согласно диалогу на университетском семинаре, в чём наблюдается рост («artış / yükseliş»), а в чём — снижение («azalış / düşüş»)?",
+    "options": [
+      "Uzun maqolalar o‘qishda keskin o‘sish, audiokitoblarga qiziqishda esa pasayish kuzatilgan",
+      "Talabalar ishtiroki va audiokitoblarga qiziqishda o‘sish, uzun maqolalarni o‘qish vaqtida esa qisman kamayish kuzatilgan",
+      "So‘rovnomalarda ishtirok etuvchilar sonida kamayish, qog‘oz kitoblar savdosida esa o‘sish kuzatilgan",
+      "Fakultet seminarlari sonida pasayish, telefon bildirishnomalaridan voz kechishda esa keskin o‘sish kuzatilgan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Zehra «anketlere öğrenci katılımında belirgin bir artış», «sesli kitaplara olan ilgide hızlı bir yükseliş», «uzun makale okuma süresinde ise kısmi bir azalış var» deb aniq xabar beradi.",
+    "explanationRu": "Зехра отмечает заметный рост участия в опросах и подъём интереса к аудиокнигам при частичном снижении времени чтения длинных статей.",
+    "explanations": [
+      "Bu teskari ma’lumot: audiokitoblarda o‘sish, uzun maqola o‘qish vaqtida esa kamayish kuzatilgan.",
+      "To‘g‘ri! Ishtirokda «artış», audiokitoblarda «yükseliş», uzun maqola o‘qishda esa «azalış» qayd etilgan.",
+      "Talabalar ishtiroki kamaymagan, aksincha sezilarli darajada ortgan.",
+      "Telefon bildirishnomalari diqqat jamlashga xalaqit beruvchi omil sifatida tilga olingan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "3 harakat nomi · Asosiy xarita",
+      "badgeRu": "3 отглагольных имени · Карта",
+      "title": "-mak vs -ma vs -(y)ış: qaysi birini qachon tanlash kerak?",
+      "titleRu": "-mak vs -ma vs -(y)ış: какую форму выбрать?",
+      "turkishText": "okumak  |  bizim okumamız  |  onun okuyuşu",
+      "pronunciation": "[-MAK/-MEK = umumiy · -MA/-ME = aniq/egalikli · -(y)IŞ = tarz/dinamika]",
+      "uzExplanation": "1) «-mak/-mek» — harakatning shaxsga bog‘lanmagan umumiy nomi («Kitap okumak yararlıdır», «Araştırma yapmak istiyoruz»). 2) «-ma/-me» — aniq shaxsga bog‘lanadigan, egalik va barcha kelishiklarni oladigan harakat nomi («Senin derse katılman», «Planlama yapmamız»). 3) «-(y)ış» — harakatning bajarilish tarzi, uslubi yoki jarayon dinamikasi («bakış, davranış, artış, düşüş, açılış»).",
+      "ruExplanation": "1) «-mak/-mek» — общее название действия без привязки к лицу. 2) «-ma/-me» — конкретное действие с притяжательными и любыми падежными аффиксами («katılman», «planlamamız»). 3) «-(y)ış» — манера/способ действия или процесс/динамика («bakış, davranış, artış, düşüş»)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Egalik bilan turlanish · 6 shaxs",
+      "badgeRu": "Склонение с притяжательностью · 6 лиц",
+      "title": "Faqat «-ma/-me» barcha 6 shaxsda egalik oladi!",
+      "titleRu": "Только «-ma/-me» свободно склоняется во всех 6 лицах!",
+      "turkishText": "benim katılmam · senin katılman · onun katılması · bizim katılmamız · sizin katılmanız · onların katılmaları",
+      "pronunciation": "[ka-tıl-MAM · ka-tıl-MAN · ka-tıl-ma-SI · ka-tıl-ma-MIZ · ka-tıl-ma-NIZ · ka-tıl-ma-la-RI]",
+      "uzExplanation": "«-mak/-mek» qo‘shimchasiga HECH QACHON egalik qo‘shilmaydi («*benim gitmekim» xato!). Egalik kerak bo‘lsa darhol «-ma/-me» ga o‘ting va keyin kelishik qo‘shing: «odaklanmama engel oldu» (-a), «okumamızı önerdi» (-ı), «desteklemesi moral verdi» (-Ø), «başarılı geçmesini umuyoruz» (-ı).",
+      "ruExplanation": "К «-mak/-mek» НИКОГДА не крепятся притяжательные аффиксы (*gitmekim неверно). Используйте «-ma/-me» + притяжательность + нужный падеж: «odaklanmama engel oldu», «okumamızı önerdi», «desteklemesi»."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "-(y)ış · Tarz va dinamika otlari",
+      "badgeRu": "-(y)ış · Манера и динамика",
+      "title": "Har bir o‘sish, pasayish va nuqtayi nazar «-(y)ış» da!",
+      "titleRu": "Рост, спад, открытие и манера действия на «-(y)ış»",
+      "turkishText": "bakış · davranış · duruş · açılış · kapanış · dönüş · gidiş · artış · azalış · yükseliş · düşüş · arayış · bekleyiş",
+      "pronunciation": "[ba-KIŞ · dav-ra-NIŞ · du-RUŞ · ar-TIŞ · a-za-LIŞ · yük-se-LİŞ · dü-ŞÜŞ · a-ra-YIŞ]",
+      "uzExplanation": "«-(y)ış/-(y)iş/-(y)uş/-(y)üş» ikki katta guruhni beradi: a) biror kishining harakat tarzi va pozitsiyasi («olaylara bakışı», «sakin davranışı», «dürüst duruşu»); b) grafik, hisobot va marosimlardagi barqaror otlar («artış / azalış», «yükseliş / düşüş», «açılış / kapanış», «tatilden dönüşümüz», «heyecanlı bir bekleyiş»).",
+      "ruExplanation": "Аффикс «-(y)ış» образует две большие группы: а) манеру и позицию («bakışı, davranışı, duruşu»); б) устойчивые термины процессов и графиков («artış/azalış, yükseliş/düşüş, açılış/kapanış, dönüş, bekleyiş»)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Seminar va loyiha fe’l birikmalari",
+      "badgeRu": "Академические сочетания и глаголы",
+      "title": "-ma + egalik + kelishik bilan ishlaydigan 5 kuchli fe’l",
+      "titleRu": "5 ключевых глаголов, требующих -ma + притяжательность",
+      "turkishText": "-masına engel olmak  ·  -masına yol açmak  ·  -mesine katkı sağlamak  ·  -memizi önermek  ·  -mesini ummak",
+      "pronunciation": "[en-GEL ol-MAK (-a) · yol aç-MAK (-a) · kat-KI saa-la-MAK (-a) · ö-ner-MEK (-ı) · um-MAK (-ı)]",
+      "uzExplanation": "Bu fe’llarning kelishik boshqaruvini yodda tuting: «engel olmak», «yol açmak» va «katkı sağlamak» jo‘nalish kelishigini (-a/-e) talab qiladi («odaklanmama engel oldu», «gelişmesine katkı sağladı»); «önermek», «desteklemek» va «ummak» esa tushum kelishigini (-ı/-i) oladi («okumamızı önerdi», «kolay geçmesini umuyoruz»).",
+      "ruExplanation": "Запомните управление: «engel olmak», «yol açmak» и «katkı sağlamak» требуют дательного падежа (-a/-e), а «önermek», «desteklemek» и «ummak» — винительного (-ı/-i)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Katta tuzoq!",
+      "badgeRu": "Узбекский ↔ Турецкий · Ловушка переноса",
+      "title": "O‘zbekcha «-ishim / -ishingiz» → turkchada «-mam / -manız» (ba’zan «-ışım»)",
+      "titleRu": "Узбекское «-ishim» → турецкое «-mam», а НЕ «*-makım»!",
+      "turkishText": "Senin erken gelmen önemli.  |  Onun sakin konuşuşu herkesi etkiledi.  |  Erken gelmek önemlidir.",
+      "pronunciation": "Umumiy: -mak  ·  Shaxsli harakat: -ma + egalik  ·  Uslub/tarz: -(y)ış + egalik",
+      "uzExplanation": "O‘zbek tilida «kelish» so‘ziga to‘g‘ridan-to‘g‘ri egalik qo‘shiladi («kelishim, kelishingiz»). Shu sababli talabalar turkchada ikki xatoga yo‘l qo‘yishadi: 1) «*gelmekim» deb «-mak» ga egalik ulash; 2) oddiy fakt o‘rniga «-ış» qo‘yish («*yarın gelişinizi öneriyorum» o‘rniga «yarın gelmenizi öneriyorum» to‘g‘ri!). «-ış» faqat uslub yoki barqaror ot («dönüşümüz, bakışınız») bo‘lganda ishlatiladi.",
+      "ruExplanation": "Из-за переноса узбекского «-ish» учащиеся ошибочно добавляют притяжательность к «-mak» (*gelmekim) или ставят «-ış» вместо нейтрального «-ma». Запомните: для факта действия конкретного лица нужна форма «-ma + притяжательность» («gelmenizi öneriyorum»).",
+      "wrongUzbekTransfer": "Sizin bu seminere katılmakınız ve iki makale okumakınız gerekiyor. (❌)",
+      "naturalTurkish": "Sizin bu seminere katılmanız ve iki makale okumanız gerekiyor."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Grafik va suhbat!",
+      "badgeRu": "Ложный друг · Рост, а не вытирание!",
+      "title": "artış ≠ o‘zbekcha «artish» (tozalash)! (artış = o‘sish, ortish)",
+      "titleRu": "artış — рост/увеличение (от artmak), а НЕ «вытирание»!",
+      "turkishText": "belirgin bir artış  |  kısmi bir azalış  |  iş görüşmesi  |  silmek / temizlemek",
+      "pronunciation": "[ar-TIŞ = o‘sish/ortish · gö-rüş-ME = rasmiy suhbat/intervyu]",
+      "uzExplanation": "O‘zbek tilida «artish» (artmoq) — chang yoki suvni tozalash (TR: «silmek / kurulanmak»), «ortish» esa ko‘payish demakdir. Turk tilida «artmak» (a bilan!) aynan «ortmoq / ko‘paymoq» bo‘lib, «artış» — o‘sish, ortish degani («katılımda belirgin bir artış»). Shuningdek, «görüşme» shunchaki do‘stona ko‘rishish emas, ko‘pincha rasmiy suhbat, ish intervyusi yoki muzokaradir!",
+      "ruExplanation": "В узбекском «artish» — вытирать, но в турецком «artış» (от «artmak») означает «рост, увеличение» («ilgide artış»). Кроме того, «görüşme» — это официальное собеседование или переговоры, а не просто дружеская встреча.",
+      "wrongUzbekTransfer": "Masadaki tozu artış için temiz bir bez getirdim. (❌)",
+      "naturalTurkish": "Son aylarda çevrim içi eğitim platformlarına olan ilgide belirgin bir artış gözlemleniyor."
+    }
+  ],
+  "grammarLab": {
+    "title": "Harakat nomi + egalik + kelishik zanjiri: katıl → katılma → katılmamız → katılmamıza",
+    "titleRu": "Цепочка отглагольного имени: katıl → katılma → katılmamız → katılmamıza",
+    "root": "katıl",
+    "rootMeaningUz": "qatnash-, ishtirok et-",
+    "rootMeaningRu": "участвовать, присоединяться",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-ma",
+        "surfaceForm": "katılma",
+        "triggerVowel": "ı (kalın)",
+        "ruleNoteUz": "Shaxsga bog‘lanadigan harakat nomini yasash uchun qalin «ı» dan keyin «-ma» qo‘shiladi («-mak» egalik olmaydi!).",
+        "ruleNoteRu": "Для образования отглагольного имени, способного принимать притяжательность, после твёрдой «ı» добавляется «-ma».",
+        "meaningUz": "qatnashish (aniq harakat)",
+        "meaningRu": "участие (конкретное действие)"
+      },
+      {
+        "suffix": "-mız",
+        "surfaceForm": "katılmamız",
+        "triggerVowel": "a (kalın, düz)",
+        "ruleNoteUz": "Unli bilan tugagan «katılma» ga 1-shaxs ko‘plik («bizim») egalik qo‘shimchasi «-mız» ulanadi.",
+        "ruleNoteRu": "К основе на гласную «a» присоединяется притяжательный аффикс 1-го лица мн. ч. «-mız».",
+        "meaningUz": "bizning qatnashishimiz",
+        "meaningRu": "наше участие"
+      },
+      {
+        "suffix": "-a",
+        "surfaceForm": "katılmamıza",
+        "triggerVowel": "ı (kalın)",
+        "ruleNoteUz": "«engel olmak» yoki «izin vermek» kabi jo‘nalish kelishigini boshqaruvchi fe’llar oldida «-a» qo‘shiladi: «seminere katılmamıza engel oldu».",
+        "ruleNoteRu": "Перед глаголами с дательным управлением («engel olmak», «izin vermek») добавляется «-a»: «katılmamıza engel oldu».",
+        "meaningUz": "qatnashishimizga",
+        "meaningRu": "нашему участию"
+      }
+    ],
+    "challengePromptUz": "«Oilamning bu qarorimni qo‘llab-quvvatlashi menga katta ruhiy kuch berdi» gapida «desteklemek» fe’lining 3-shaxs egalikli harakat nomi qaysi?",
+    "challengePromptRu": "Какая форма отглагольного имени от «desteklemek» в 3-м лице верна во фразе «Поддержка моей семьёй этого решения придала мне сил»?",
+    "challengeStem": "Ailemin bu kararımı ___ bana büyük moral verdi. (destekle- + -ma + onun)",
+    "challengeOptions": [
+      "desteklemekisi",
+      "desteklemesi",
+      "desteklemesı",
+      "destekleyişini"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«destekle-» ingichka unlili fe’l → «-me» harakat nomi + bog‘lovchi «s» + 3-shaxs egalik «-i» = «desteklemesi» (ega vazifasida tushum qo‘shimchasi olinmaydi).",
+    "explanationRu": "К мягкой основе «destekle-» добавляется «-me» и притяжательный аффикс 3-го лица «-si»: «desteklemesi» (в функции подлежащего винительный падеж не нужен)."
+  },
+  "speaking": {
+    "scenario": "Universitet seminarida tadqiqot natijalari va jamoaviy reja haqida qisqa chiqish qilish",
+    "scenarioRu": "Краткое выступление на университетском семинаре о результатах исследования и командном плане",
+    "targetPhrase": "Bütün ekip üyelerinin bu araştırmaya düzenli katılması ve farklı bakış açıları sunması projemize büyük katkı sağladı.",
+    "pronunciationGuide": "[bü-TÜN e-kip ü-ye-le-ri-NİN bu a-raş-tır-ma-YA dü-zen-Lİ ka-tıl-ma-SI ve fark-LI ba-KIŞ a-çı-la-RI sun-ma-SI pro-je-mi-ZE bü-YÜK kat-KI saa-la-DI]",
+    "meaningUz": "Barcha jamoa a’zolarining bu tadqiqotda muntazam qatnashishi va turli nuqtayi nazarlar taqdim etishi loyihamizga katta hissa qo‘shdi.",
+    "meaningRu": "Регулярное участие всех членов команды в этом исследовании и представление разных точек зрения внесли большой вклад в наш проект.",
+    "roleplayPromptTr": "Seminer sunumunuz çok ilgimi çekti! Bu araştırmayı yürütürken en çok neye dikkat ettiniz ve hangi noktada zorlandınız?",
+    "roleplayPromptUz": "Seminar taqdimotingiz menda katta qiziqish uyg‘otdi! Bu tadqiqotni olib borishda eng ko‘p nimaga e’tibor berdingiz va qaysi bosqichda qiynaldingiz?",
+    "roleplayPromptRu": "Ваша презентация на семинаре меня очень заинтересовала! На что вы обращали наибольшее внимание в ходе исследования и на каком этапе возникли трудности?",
+    "modelReplies": [
+      "Teşekkür ederim! En çok doğru zaman planlaması yapmaya ve farklı bakış açılarını dinlemeye özen gösterdik; tek zorluk, yoğun sınav haftasının odaklanmamıza biraz engel olmasıydı.",
+      "İlginiz için sağ olun! Verilerin değerlendirmesini zamanında bitirmemiz iyi bir hazırlık sayesinde oldu; gelecek dönem bu girişimin daha geniş katılım sağlamasını umuyoruz."
+    ],
+    "tipsUz": [
+      "«katılması, sunması, bitirmemiz» kabi harakat nomi «-ma + egalik» so‘zlarida urg‘u oxirgi egalik bo‘g‘iniga tushadi ([ka-tıl-ma-SI], [bi-tir-me-MİZ]); inkor «-ma» da esa urg‘u oldingi bo‘g‘inda qoladi.",
+      "«sağladı» so‘zidagi «ğ» tovushi talaffuzda cho‘ziq «a» ga aylanadi: [saa-la-DI]."
+    ],
+    "tipsRu": [
+      "В конструкциях с «-ma + притяжательность» («katılması, bitirmemiz») произносите слово слитно, без паузы перед личным окончанием.",
+      "В глаголе «sağladı» буква «ğ» не читается как согласный, а слегка удлиняет предшествующую «a»: [саа-ла-ды]."
+    ]
+  },
+  "reading": {
+    "title": "Universitet gazetasi maqolasi: «Raqamli davrda talabalarning o‘qish odatlari va bahs madaniyati»",
+    "titleRu": "Статья в университетской газете: «Читательские привычки студентов и культура дискуссии в цифровую эпоху»",
+    "passageTr": "Geçtiğimiz güz döneminde üniversitemizin sosyoloji ve eğitim bilimleri bölümleri, lisans öğrencilerinin okuma alışkanlıklarını incelemek amacıyla kapsamlı bir araştırma başlattı. Altı hafta süren bu çalışma kapsamında dört yüzün üzerinde öğrenciyle anketler düzenlendi ve otuz öğrenciyle bire bir görüşme yapıldı. Açılış toplantısında projenin koordinatörü Prof. Dr. Leyla Aydın, yalnızca rakamları toplamakla yetinmek istemediklerini, gençlerin bilgiye yaklaşımını ve olaylara bakış açısını derinlemesine anlamayı hedeflediklerini vurguladı. İlk değerlendirme sonuçları son derece çarpıcı bir tablo ortaya koydu. Öğrencilerin çevrim içi eğitim platformlarına ve kısa sesli özetlere yönelmesinde belirgin bir artış, buna karşılık basılı ve uzun akademik metinleri aralıksız okuma süresinde dikkat çekici bir azalış tespit edildi. Katılımcıların büyük bölümü, ders çalışırken telefonlarından gelen sürekli bildirimlerin metne odaklanmalarına engel olduğunu ve bu durumun yüzeysel öğrenmeye yol açtığını ifade etti. Öte yandan, kampüste kurulan haftalık tartışma ve kitap kulüplerine düzenli katılım sağlayan öğrencilerde hem akademik başarıda hem de topluluk önünde akıcı konuşma becerisinde hızlı bir yükseliş gözlemlendi. Bu öğrencilerin farklı görüşlere karşı saygılı davranışı ve tartışmalardaki yapıcı duruşu, öğretim üyelerinin de takdirini kazandı. Araştırmanın kapanış raporunda, fakülte yönetiminin bu tür öğrenci girişimlerini desteklemesi ve her dönemde okuma planlamasına yönelik rehberlik sunması önerildi. Uzun bir bekleyişin ardından yayımlanan bulgular, akademisyenlerin yeni öğretim yöntemleri arayışına da ışık tuttu. Proje ekibi, yeni dönemin başlangıcında yapılacak küçük düzenlemelerin öğrencilerin kalıcı çalışma alışkanlığı kazanmasına ve sorumluluk bilincini güçlendirmesine büyük katkı sağlamasını umuyor.",
+    "question": {
+      "id": "q_tr_b1_10_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Universitet tadqiqoti natijalariga ko‘ra talabalarning uzun akademik matnlarni o‘qish vaqti kamayishiga nima sabab bo‘lmoqda?",
+      "textRu": "Что, согласно результатам университетского исследования, мешает студентам читать длинные академические тексты?",
+      "options": [
+        "Kutubxonada bosma kitoblar va jurnallarning yetishmasligi",
+        "Dars qilayotganda telefondan tinimsiz keladigan bildirishnomalarning diqqat jamlashga xalaqit berishi",
+        "Professor-o‘qituvchilarning bahs klublarini yopib qo‘yishi",
+        "Talabalarning onlayn platformalardan foydalanishni bilmasligi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «ders çalışırken telefonlarından gelen sürekli bildirimlerin metne odaklanmalarına engel olduğunu ve bu durumun yüzeysel öğrenmeye yol açtığını» aniq yozilgan.",
+      "explanationRu": "В тексте прямо сказано, что постоянные уведомления с телефона мешают сосредоточиться на тексте и приводят к поверхностному обучению.",
+      "explanations": [
+        "Matnda kutubxona fondining yetishmasligi haqida hech qanday gap yo‘q.",
+        "To‘g‘ri! Telefon bildirishnomalari diqqatni bo‘lib, yuzaki o‘rganishga olib kelmoqda.",
+        "Aksincha, bahs va kitob klublari ijobiy samara bergani va ularni qo‘llab-quvvatlash tavsiya etilgani aytilgan.",
+        "Talabalar onlayn platformalarga faol murojaat qilmoqda («belirgin bir artış»)."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_10_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Haftalik bahs va kitob klublariga muntazam qatnashgan talabalarda qanday o‘zgarish kuzatilgan?",
+        "textRu": "Какие изменения отмечены у студентов, регулярно посещающих еженедельные книжные и дискуссионные клубы?",
+        "options": [
+          "Ularda akademik muvaffaqiyat va omma oldida ravon nutq ko‘nikmalarida tez yuksalish kuzatilgan",
+          "Ularning darslarga qatnashishi kamaygan va vaqt rejalashtirishi buzilgan",
+          "Ular faqat qisqa audio xulosalarni tinglab, bosma kitoblardan butunlay voz kechgan",
+          "Ular o‘qituvchilar bilan ilmiy munozara qilishdan bosh tortgan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnda «hem akademik başarıda hem de topluluk önünde akıcı konuşma becerisinde hızlı bir yükseliş gözlemlendi» deyilgan.",
+        "explanationRu": "В тексте указано, что у этих студентов наблюдался быстрый рост академической успеваемости и навыков свободного публичного выступления.",
+        "explanations": [
+          "To‘g‘ri! Akademik yutuq va omma oldida ravon gapirishda tez ko‘tarilish («hızlı bir yükseliş») qayd etilgan.",
+          "Matnda ularning tartibi buzilgani emas, aksincha konstruktiv pozitsiyasi olqishlangani aytilgan.",
+          "Bu xususiyat klub a’zolari uchun emas, umumiy raqamli tendensiya sifatida tilga olingan.",
+          "Aksincha, ularning hurmatli muomalasi va konstruktiv pozitsiyasi professorlar tahsiniga sazovor bo‘lgan."
+        ]
+      },
+      {
+        "id": "q_tr_b1_10_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Tadqiqotning yakuniy hisobotida («kapanış raporunda») fakultet rahbariyatiga nima tavsiya etilgan?",
+        "textRu": "Что рекомендовано руководству факультета в заключительном отчёте («kapanış raporunda») исследования?",
+        "options": [
+          "Barcha onlayn darslar va audiokitoblarni universitetda taqiqlash",
+          "So‘rovnomalarni to‘xtatib, faqat yakka tartibdagi imtihonlarni qoldirish",
+          "Talabalar tashabbuslarini qo‘llab-quvvatlash va har semestrda o‘qishni rejalashtirish bo‘yicha yo‘l-yo‘riq berish",
+          "Yangi o‘quv yilida o‘qish odatlari tadqiqotini boshqa universitetga topshirish"
+        ],
+        "correctIndex": 2,
+        "explanation": "Hisobotda «fakülte yönetiminin bu tür öğrenci girişimlerini desteklemesi ve her dönemde okuma planlamasına yönelik rehberlik sunması önerildi» deyilgan.",
+        "explanationRu": "В отчёте рекомендовано, чтобы руководство факультета поддерживало такие студенческие инициативы и предлагало помощь в планировании чтения.",
+        "explanations": [
+          "Matnda raqamli vositalarni taqiqlash haqida hech qanday taklif yo‘q.",
+          "So‘rovnomalarni bekor qilish taklif qilinmagan.",
+          "To‘g‘ri! Talaba tashabbuslarini qo‘llab-quvvatlash («desteklemesi») va o‘qishni rejalashtirish bo‘yicha ko‘mak berish tavsiya etilgan.",
+          "Tadqiqotni boshqa universitetga o‘tkazish haqida matnda aytilmagan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_10_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "«Ilmiy rahbarimiz seminardan oldin ikkita yangi maqola o‘qishimizni taklif qildi» gapida «okumak» fe’lini «bizim» egaligi va tushum kelishigi (-ı) bilan to‘g‘ri shaklda yozing:",
+      "textRu": "Допишите верную форму отглагольного имени от «okumak» с притяжательностью «bizim» и винительным падежом (-ı) в предложении «Наш научный руководитель предложил нам прочитать две новые статьи до семинара»:",
+      "blankTemplate": "Danışman hocamız seminerden önce iki yeni makale ___ önerdi.",
+      "acceptedAnswers": [
+        "okumamızı",
+        "Okumamızı"
+      ],
+      "explanation": "oku + ma (harakat nomi) + mız (bizim) + ı (önermek fe’li tushum kelishigini oladi) → «okumamızı».",
+      "explanationRu": "oku + ma + mız (1-е л. мн. ч.) + ı (винительный падеж при «önermek») → «okumamızı».",
+      "wrongFeedback": "«okumak» ga egalik qo‘shilmaydi; «oku + ma + mız + ı» tartibida «okumamızı» deb yozing.",
+      "wrongFeedbackRu": "К «-mak» притяжательность не крепится; соберите «oku + ma + mız + ı» → «okumamızı»."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_10_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 100,
+      "text": "Universitet yoki kursdagi o‘qish odatlaringiz, jamoaviy loyiha rejalashtirishingiz va rivojlanish maqsadlaringiz haqida kamida 100 so‘zlik turkcha insho yozing. Matnda uchala harakat nomini ham ishlating: kamida 2 ta «-mak/-mek», kamida 3 ta egalik bilan turlangan «-ma/-me» (masalan, katılmamız, odaklanmama engel olmak, desteklemesi) va kamida 3 ta «-(y)ış» oti (masalan, bakış açısı, artış, azalış, davranış, duruş, yükseliş).",
+      "textRu": "Напишите связный текст на турецком не короче 100 слов о ваших учебных привычках, планировании командного проекта и целях развития. Обязательно используйте все три типа отглагольных имён: минимум 2 формы на -mak/-mek, 3 формы на -ma/-me с притяжательностью и 3 существительных на -(y)ış.",
+      "contextSnippet": "Yordamchi qoliplar: Düzenli çalışma alışkanlığı kazanmak için ... | Bildirimlerin odaklanmama engel olmaması için ... | Takım arkadaşlarımızın birbirini desteklemesi ... | Son aylarda okuma hızımda belirgin bir artış ... | Bu girişimin geleceğimize katkı sağlamasını umuyorum.",
+      "sampleResponse": "Üniversitede başarılı olmak için sadece derslere girmek yetmiyor, aynı zamanda düzenli bir çalışma alışkanlığı kazanmak ve doğru zaman planlaması yapmak gerekiyor. Geçen dönem telefondan gelen gereksiz bildirimlerin derslere odaklanmama engel olduğunu fark ettim. Bu durumun akademik performansımda bir düşüşe yol açmaması için yeni bir düzenleme yapmaya karar verdim. Artık her akşam telefonumu sessize alıyorum ve kütüphanede sakin bir ortamda çalışıyorum. Ayrıca arkadaşlarımla kurduğumuz haftalık tartışma kulübüne katılmamız olaylara bakış açımızı çok genişletti. Herkesin kendi sorumluluğunu yerine getirmesi ve birbirinin fikirlerini saygıyla desteklemesi ekibimize büyük katkı sağladı. Son iki ayda hem okuma hızımda hem de topluluk önünde akıcı konuşma öz güvenimde belirgin bir artış gözlemliyorum. Bu kararlı duruşumun yıl sonu değerlendirmesinde istikrarlı bir yükseliş sağlamasını umuyorum.",
+      "rubricCriteria": [
+        {
+          "id": "b1_10_w_c1",
+          "labelUz": "Matn kamida 100 ta tabiiy turkcha so‘zdan iborat va mavzu izchil ochilgan",
+          "labelRu": "Объём не менее 100 естественных турецких слов, тема раскрыта последовательно"
+        },
+        {
+          "id": "b1_10_w_c2",
+          "labelUz": "«-mak/-mek» (umumiy harakat) va egalikli «-ma/-me» (shaxsga bog‘langan harakat) bir-biridan to‘g‘ri farqlangan",
+          "labelRu": "Формы на «-mak/-mek» и притяжательные формы на «-ma/-me» корректно разграничены"
+        },
+        {
+          "id": "b1_10_w_c3",
+          "labelUz": "Kamida 3 ta «-(y)ış» oti (artış, düşüş, yükseliş, bakış açısı, duruş va b.) hamda to‘g‘ri kelishik boshqaruvi qo‘llangan",
+          "labelRu": "Использованы минимум 3 существительных на «-(y)ış» и верное падежное управление"
+        },
+        {
+          "id": "b1_10_w_c4",
+          "labelUz": "«engel olmak (-a)», «yol açmak (-a)», «katkı sağlamak (-a)» yoki «ummak (-ı)» birikmalari xatosiz ishlatilgan",
+          "labelRu": "Верно употреблены сочетания «engel olmak», «yol açmak», «katkı sağlamak» или «ummak»"
+        }
+      ],
+      "explanation": "Namuna matnda uchala harakat nomi (-mak: kazanmak, yapmak; -ma + egalik: odaklanmama, yol açmaması, katılmamız, yerine getirmesi, desteklemesi, sağlamasını; -(y)ış: düşüş, bakış açısı, artış, duruş, yükseliş) tabiiy akademik uslubda uyg‘unlashtirilgan.",
+      "explanationRu": "В образце гармонично объединены все три типа отглагольных имён (-mak, притяжательный -ma и существительные на -ış) в естественном академическом стиле."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_10_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Mening ertangi suhbatga kech kelishim katta tushunmovchilikka olib kelishi mumkin» gapida egalik qo‘shimchasini noto‘g‘ri harakat nomiga uladi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик присоединил притяжательный аффикс не к той форме отглагольного имени в предложении «Моё опоздание на завтрашнее собеседование может привести к большому недоразумению». Выберите верный вариант:",
+      "sentenceWithError": "Benim yarınki görüşmeye geç gelmekim büyük bir yanlış anlaşılmaya yol açabilir.",
+      "options": [
+        "Benim yarınki görüşmeye geç gelmem büyük bir yanlış anlaşılmaya yol açabilir.",
+        "Benim yarınki görüşmeye geç gelmeğim büyük bir yanlış anlaşılmaya yol açabilir.",
+        "Benim yarınki görüşmeye geç gelmekim büyük bir yanlış anlaşılma yol açabilir.",
+        "Benim yarınki görüşmeye geç gelmesim büyük bir yanlış anlaşılmaya yol açabilir."
+      ],
+      "correctIndex": 0,
+      "explanation": "Turk tilida «-mak/-mek» egalik qo‘shimchasi olmaydi! «Benim» bilan 1-shaxs birlik egalikli harakat nomi «-ma/-me + -m» shaklida yasaladi: «benim geç gelmem».",
+      "explanationRu": "В турецком языке форма на «-mak/-mek» не принимает притяжательных аффиксов! Для «benim» используется «gel + me + m» → «gelmem».",
+      "explanations": [
+        "To‘g‘ri! «gel + me + m» = «gelmem», «yol açabilir» esa «yanlış anlaşılmaya» jo‘nalish kelishigi bilan to‘liq mos.",
+        "«gelmeğim» shakli noto‘g‘ri: «-me» ga 1-shaxs egalik «-m» to‘g‘ridan-to‘g‘ri ulanadi («gelmem»).",
+        "«gelmekim» xatosi tuzatilmagan va «yanlış anlaşılma» da jo‘nalish kelishigi tushib qolgan.",
+        "«-si» 3-shaxs egaligi bo‘lib, «benim» ga va «-m» bilan birga qo‘shilmaydi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_10_001",
+      "lemma": "bakış",
+      "pos": "isim",
+      "uz": "nigoh, qarash tarzi",
+      "ru": "взгляд, манера смотреть",
+      "exampleTr": "Öğretmenin sınıfa attığı kararlı bakış salondaki uğultuyu bir anda kesti.",
+      "exampleUz": "O‘qituvchining sinfga tashlagan qat’iy nigohi zaldagi shovqinni bir zumda to‘xtatdi.",
+      "exampleRu": "Решительный взгляд преподавателя, брошенный на класс, мгновенно прекратил шум в аудитории.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_002",
+      "lemma": "bakış açısı",
+      "pos": "tamlama",
+      "uz": "nuqtayi nazar, dunyoqarash",
+      "ru": "точка зрения, угол зрения",
+      "exampleTr": "Farklı kültürleri tanımak insanın olaylara bakış açısını genişletmeye yardımcı olur.",
+      "exampleUz": "Turli madaniyatlarni bilish insonning voqealarga nuqtayi nazarini kengaytirishga yordam beradi.",
+      "exampleRu": "Знакомство с разными культурами помогает расширить точку зрения человека на события.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_003",
+      "lemma": "davranış",
+      "pos": "isim",
+      "uz": "xulq-atvor, muomala tarzi",
+      "ru": "поведение, поступок, манера держаться",
+      "exampleTr": "Onun zor durumlarda sergilediği sakin davranış bütün çalışma arkadaşlarına güven verdi.",
+      "exampleUz": "Uning qiyin vaziyatlarda ko‘rsatgan bosiq muomalasi barcha hamkasblariga ishonch bag‘ishladi.",
+      "exampleRu": "Его спокойное поведение в сложных ситуациях вселило уверенность во всех коллег.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_004",
+      "lemma": "duruş",
+      "pos": "isim",
+      "uz": "turish, pozitsiya, qat’iy qarash",
+      "ru": "осанка, позиция, стойкость",
+      "exampleTr": "Tartışma sırasında sergilediğin dürüst ve net duruş herkesin saygısını kazandı.",
+      "exampleUz": "Bahs chog‘ida ko‘rsatgan halol va aniq pozitsiyang hammaning hurmatini qozondi.",
+      "exampleRu": "Честная и чёткая позиция, которую ты проявил во время дискуссии, заслужила всеобщее уважение.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_005",
+      "lemma": "yaklaşım",
+      "pos": "isim",
+      "uz": "yondashuv, munosabat",
+      "ru": "подход, отношение",
+      "exampleTr": "Sorunları çözmeye yönelik yapıcı yaklaşımınız ekibimizin hızla ilerlemesini sağladı.",
+      "exampleUz": "Muammolarni hal qilishga qaratilgan konstruktiv yondashuvingiz jamoamizning tez rivojlanishini ta’minladi.",
+      "exampleRu": "Ваш конструктивный подход к решению проблем позволил нашей команде быстро продвинуться вперёд.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_006",
+      "lemma": "görüşme",
+      "pos": "isim",
+      "uz": "uchrashuv, suhbat, muzokara",
+      "ru": "встреча, беседа, собеседование, переговоры",
+      "exampleTr": "Yarın sabah insan kaynakları müdürüyle yapacağım görüşme için belgelerimi hazırladım.",
+      "exampleUz": "Ertaga ertalab kadrlar bo‘limi boshlig‘i bilan o‘tkazadigan suhbatim uchun hujjatlarimni tayyorladim.",
+      "exampleRu": "Я подготовил документы для завтрашнего утреннего собеседования с руководителем отдела кадров.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_007",
+      "lemma": "tartışma",
+      "pos": "isim",
+      "uz": "bahs, munozara",
+      "ru": "дискуссия, обсуждение, спор",
+      "exampleTr": "Sınıfta yapılan tartışma farklı fikirleri saygıyla dinlemeyi öğrenmemize katkı sağladı.",
+      "exampleUz": "Sinfda o‘tkazilgan munozara turli fikrlarni hurmat bilan tinglashni o‘rganishimizga hissa qo‘shdi.",
+      "exampleRu": "Дискуссия, проведённая в классе, помогла нам научиться с уважением выслушивать разные мнения.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_008",
+      "lemma": "araştırma",
+      "pos": "isim",
+      "uz": "tadqiqot, izlanish",
+      "ru": "исследование, изучение",
+      "exampleTr": "Üniversitede başlattığımız araştırma öğrencilerin okuma alışkanlıklarını incelemeyi amaçlıyor.",
+      "exampleUz": "Universitetda boshlagan tadqiqotimiz talabalarning o‘qish odatlarini o‘rganishni maqsad qilgan.",
+      "exampleRu": "Исследование, которое мы начали в университете, направлено на изучение читательских привычек студентов.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_009",
+      "lemma": "değerlendirme",
+      "pos": "isim",
+      "uz": "baholash, tahlil qilish",
+      "ru": "оценка, оценивание, анализ",
+      "exampleTr": "Proje tesliminden sonra jüri üyelerinin yaptığı değerlendirme oldukça adildi.",
+      "exampleUz": "Loyiha topshirilganidan keyin hakamlar hay’ati a’zolari o‘tkazgan baholash ancha adolatli bo‘ldi.",
+      "exampleRu": "Оценка, проведённая членами жюри после сдачи проекта, была весьма справедливой.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_010",
+      "lemma": "düzenleme",
+      "pos": "isim",
+      "uz": "tartibga solish, tashkil etish, tuzatish",
+      "ru": "организация, регулирование, редактирование",
+      "exampleTr": "Metindeki son düzenlemeyi tamamlamamız yaklaşık kırk dakika sürdü.",
+      "exampleUz": "Matndagi yakuniy tuzatishni yakunlashimiz taxminan qirq daqiqa davom etdi.",
+      "exampleRu": "Завершение финальной правки текста заняло у нас около сорока минут.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_011",
+      "lemma": "planlama",
+      "pos": "isim",
+      "uz": "rejalashtirish",
+      "ru": "планирование",
+      "exampleTr": "Etkinliğin başarılı geçmesi için doğru zaman planlaması yapmamız şart.",
+      "exampleUz": "Tadbir muvaffaqiyatli o‘tishi uchun vaqtni to‘g‘ri rejalashtirishimiz shart.",
+      "exampleRu": "Для успешного проведения мероприятия нам необходимо грамотное планирование времени.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_012",
+      "lemma": "hazırlık",
+      "pos": "isim",
+      "uz": "tayyorgarlik",
+      "ru": "подготовка",
+      "exampleTr": "Büyük sınav öncesinde yaptığımız düzenli hazırlık sayesinde stresimiz azaldı.",
+      "exampleUz": "Katta imtihondan oldin ko‘rgan muntazam tayyorgarligimiz tufayli stressimiz kamaydi.",
+      "exampleRu": "Благодаря регулярной подготовке перед большим экзаменом наш стресс снизился.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_013",
+      "lemma": "açılış",
+      "pos": "isim",
+      "uz": "ochilish, ochilish marosimi",
+      "ru": "открытие, церемония открытия",
+      "exampleTr": "Yeni kültür merkezinin açılışına yerel sanatçılar ve öğrenciler de katıldı.",
+      "exampleUz": "Yangi madaniyat markazining ochilishida mahalliy san’atkorlar va talabalar ham qatnashdi.",
+      "exampleRu": "В открытии нового культурного центра приняли участие местные деятели искусства и студенты.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_014",
+      "lemma": "kapanış",
+      "pos": "isim",
+      "uz": "yopilish, yakuniy qism",
+      "ru": "закрытие, завершение",
+      "exampleTr": "Festivalin kapanış konuşmasını yapmak üzere sahneye değerli bir yazar davet edildi.",
+      "exampleUz": "Festivalning yopilish nutqini so‘zlash uchun sahnaga taniqli bir yozuvchi taklif qilindi.",
+      "exampleRu": "Для произнесения заключительной речи фестиваля на сцену пригласили уважаемого писателя.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_015",
+      "lemma": "dönüş",
+      "pos": "isim",
+      "uz": "qaytish, burilish",
+      "ru": "возвращение, поворот",
+      "exampleTr": "Yaz tatilinden dönüşümüzü bir hafta ertelemek zorunda kaldık.",
+      "exampleUz": "Yozgi ta’tildan qaytishimizni bir haftaga kechiktirishga majbur bo‘ldik.",
+      "exampleRu": "Нам пришлось отложить наше возвращение из летнего отпуска на неделю.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_016",
+      "lemma": "gidiş",
+      "pos": "isim",
+      "uz": "ketish, borish; ishning borishi",
+      "ru": "отъезд, путь туда; ход дел",
+      "exampleTr": "Bu gidişle bütün ödevlerimizi cumadan önce bitirip hafta sonu rahatça dinleneceğiz.",
+      "exampleUz": "Bu borishda barcha vazifalarimizni jumadan oldin tugatib dam olish kuni bemalol hordiq chiqaramiz.",
+      "exampleRu": "Судя по такому ходу дел, мы закончим все задания до пятницы и спокойно отдохнём на выходных.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_017",
+      "lemma": "artış",
+      "pos": "isim",
+      "uz": "o‘sish, ortish, ko‘payish",
+      "ru": "рост, увеличение, повышение",
+      "exampleTr": "Son aylarda çevrim içi eğitim platformlarına olan ilgide belirgin bir artış gözlemleniyor.",
+      "exampleUz": "So‘nggi oylarda onlayn ta’lim platformalariga bo‘lgan qiziqishda sezilarli o‘sish kuzatilmoqda.",
+      "exampleRu": "В последние месяцы наблюдается заметный рост интереса к платформам онлайн-обучения.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_018",
+      "lemma": "azalış",
+      "pos": "isim",
+      "uz": "kamayish, pasayish",
+      "ru": "снижение, уменьшение, спад",
+      "exampleTr": "Toplu taşıma kullanımının yaygınlaşmasıyla şehir merkezindeki trafikte kısmi bir azalış oldu.",
+      "exampleUz": "Jamoat transportidan foydalanish kengayishi bilan shahar markazidagi tirbandlikda qisman kamayish bo‘ldi.",
+      "exampleRu": "С расширением использования общественного транспорта в центре города произошло частичное снижение пробок.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_019",
+      "lemma": "yükseliş",
+      "pos": "isim",
+      "uz": "ko‘tarilish, yuksalish",
+      "ru": "подъём, взлёт, возвышение",
+      "exampleTr": "Genç sporcunun ulusal turnuvadaki hızlı yükselişi antrenörlerini çok sevindirdi.",
+      "exampleUz": "Yosh sportchining milliy turnirdagi tez ko‘tarilishi uning murabbiylarini juda quvontirdi.",
+      "exampleRu": "Стремительный взлёт молодого спортсмена на национальном турнире очень порадовал его тренеров.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_020",
+      "lemma": "düşüş",
+      "pos": "isim",
+      "uz": "tushish, pasayish",
+      "ru": "падение, снижение",
+      "exampleTr": "Hava sıcaklığındaki ani düşüş yüzünden sabah kalın kazak giymek zorunda kaldık.",
+      "exampleUz": "Havo haroratidagi keskin pasayish tufayli ertalab qalin sviter kiyishga majbur bo‘ldik.",
+      "exampleRu": "Из-за резкого падения температуры воздуха утром нам пришлось надеть тёплые свитера.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_021",
+      "lemma": "arayış",
+      "pos": "isim",
+      "uz": "izlanish, qidirish",
+      "ru": "поиск, искание",
+      "exampleTr": "Üniversiteden mezun olduktan sonra yeni bir kariyer arayışına girmeyi planlıyorum.",
+      "exampleUz": "Universitetni bitirganimdan keyin yangi karyera izlanishiga kirishishni rejalashtiryapman.",
+      "exampleRu": "После окончания университета я планирую заняться поиском нового карьерного пути.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_022",
+      "lemma": "bekleyiş",
+      "pos": "isim",
+      "uz": "kutish, intizorlik",
+      "ru": "ожидание, выжидание",
+      "exampleTr": "Burs sonuçlarının açıklanmasından önceki haftalar hepimiz için heyecanlı bir bekleyişti.",
+      "exampleUz": "Stipendiya natijalari e’lon qilinishidan oldingi haftalar barchamiz uchun hayajonli kutish bo‘ldi.",
+      "exampleRu": "Недели перед объявлением результатов стипендии были для всех нас волнительным ожиданием.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_023",
+      "lemma": "çalışma",
+      "pos": "isim",
+      "uz": "ish, mehnat, tadqiqot ishi",
+      "ru": "работа, труд, исследование",
+      "exampleTr": "Takım hâlinde düzenli çalışma yürütmemiz projenin kalitesini belirgin biçimde artırdı.",
+      "exampleUz": "Jamoa bo‘lib muntazam ish olib borishimiz loyiha sifatini sezilarli darajada oshirdi.",
+      "exampleRu": "Систематическая командная работа заметно повысила качество нашего проекта.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_024",
+      "lemma": "konuşma",
+      "pos": "isim",
+      "uz": "nutq, so‘zlashuv, suhbat",
+      "ru": "речь, разговор, выступление",
+      "exampleTr": "Topluluk önünde akıcı bir konuşma yapabilmek için ayna karşısında prova yapıyorum.",
+      "exampleUz": "Omma oldida ravon nutq so‘zlay olish uchun oyna qarshisida mashq qilyapman.",
+      "exampleRu": "Чтобы уметь свободно выступать на публике, я репетирую перед зеркалом.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_025",
+      "lemma": "katılım",
+      "pos": "isim",
+      "uz": "ishtirok, qatnashish",
+      "ru": "участие, посещаемость",
+      "exampleTr": "Bütün öğrencilerin derse aktif katılımı öğrenme sürecini çok daha etkili hâle getiriyor.",
+      "exampleUz": "Barcha talabalarning darsda faol ishtiroki o‘rganish jarayonini ancha samarali qiladi.",
+      "exampleRu": "Активное участие всех студентов на уроке делает процесс обучения гораздо эффективнее.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_026",
+      "lemma": "beklenti",
+      "pos": "isim",
+      "uz": "umid, kutish, talab",
+      "ru": "ожидание, запрос, надежда",
+      "exampleTr": "Yeni kurstan beklentimiz günlük hayatta Türkçe konuşma hızımızı artırmaktır.",
+      "exampleUz": "Yangi kursdan kutayotganimiz kundalik hayotda turkcha gapirish tezligimizni oshirishdir.",
+      "exampleRu": "Наше ожидание от нового курса — увеличить скорость разговорной речи на турецком в повседневной жизни.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_027",
+      "lemma": "alışkanlık",
+      "pos": "isim",
+      "uz": "odat, ko‘nikma",
+      "ru": "привычка",
+      "exampleTr": "Her sabah düzenli olarak Türkçe haber okuyarak çok faydalı bir alışkanlık kazandım.",
+      "exampleUz": "Har tong muntazam ravishda turkcha yangiliklar o‘qib juda foydali odat orttirdim.",
+      "exampleRu": "Читая каждое утро новости на турецком, я выработал очень полезную привычку.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_028",
+      "lemma": "sorumluluk",
+      "pos": "isim",
+      "uz": "mas’uliyat, javobgarlik",
+      "ru": "ответственность",
+      "exampleTr": "Grup projesinde herkesin kendi sorumluluğunu zamanında yerine getirmesi gerekiyor.",
+      "exampleUz": "Guruh loyihasida har kim o‘z mas’uliyatini o‘z vaqtida bajarishi kerak.",
+      "exampleRu": "В групповом проекте каждый должен вовремя выполнять свою зону ответственности.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_029",
+      "lemma": "girişim",
+      "pos": "isim",
+      "uz": "tashabbus, urinish",
+      "ru": "инициатива, начинание, попытка",
+      "exampleTr": "Genç yazılımcıların başlattığı bu eğitim girişimi kısa sürede büyük ilgi gördü.",
+      "exampleUz": "Yosh dasturchilar boshlagan bu ta’lim tashabbusi qisqa vaqt ichida katta qiziqish uyg‘otdi.",
+      "exampleRu": "Эта образовательная инициатива, запущенная молодыми программистами, за короткое время вызвала большой интерес.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_030",
+      "lemma": "engel olmak",
+      "pos": "fiil",
+      "uz": "to‘sqinlik qilmoq, xalaqit bermoq",
+      "ru": "препятствовать, мешать",
+      "exampleTr": "Dışarıdaki yüksek gürültü derse odaklanmama engel olduğu için pencereyi kapattım.",
+      "exampleUz": "Tashqaridagi baland shovqin darsga diqqatimni jamlashimga xalaqit bergani uchun derazani yopdim.",
+      "exampleRu": "Поскольку громкий шум снаружи мешал мне сосредоточиться на уроке, я закрыл окно.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_031",
+      "lemma": "yol açmak",
+      "pos": "deyim",
+      "uz": "sabab bo‘lmoq, olib kelmoq",
+      "ru": "приводить к чему-либо, вызывать",
+      "exampleTr": "Dikkatsizce yapılan küçük bir hata bazen büyük yanlış anlaşılmalara yol açabilir.",
+      "exampleUz": "Ehtiyotsizlik bilan qilingan kichik xato ba’zan katta tushunmovchiliklarga olib kelishi mumkin.",
+      "exampleRu": "Небольшая ошибка, допущенная по невнимательности, иногда может привести к большим недоразумениям.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_032",
+      "lemma": "katkı sağlamak",
+      "pos": "ifade",
+      "uz": "hissa qo‘shmoq",
+      "ru": "вносить вклад, способствовать",
+      "exampleTr": "Haftalık konuşma kulübüne katılmamız telaffuzumuzun gelişmesine büyük katkı sağladı.",
+      "exampleUz": "Haftalik suhbat klubiga qatnashishimiz talaffuzimiz rivojlanishiga katta hissa qo‘shdi.",
+      "exampleRu": "Наше участие в еженедельном разговорном клубе внесло большой вклад в улучшение нашего произношения.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_033",
+      "lemma": "desteklemek",
+      "pos": "fiil",
+      "uz": "qo‘llab-quvvatlamoq",
+      "ru": "поддерживать",
+      "exampleTr": "Fakülte yönetiminin öğrenci kulüplerini desteklemesi kampüsteki bilimsel etkinlikleri artırdı.",
+      "exampleUz": "Fakultet rahbariyatining talaba klublarini qo‘llab-quvvatlashi kampusdagi ilmiy tadbirlarni ko‘paytirdi.",
+      "exampleRu": "То, что руководство факультета поддержало студенческие клубы, увеличило число научных мероприятий в кампусе.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_034",
+      "lemma": "önermek",
+      "pos": "fiil",
+      "uz": "taklif qilmoq, tavsiya etmoq",
+      "ru": "предлагать, рекомендовать",
+      "exampleTr": "Bölüm başkanımız sunumdan önce güncel istatistikleri rapora eklememizi önerdi.",
+      "exampleUz": "Kafedra mudirimiz taqdimotdan oldin dolzarb statistik ma’lumotlarni hisobotga qo‘shishimizni tavsiya qildi.",
+      "exampleRu": "Заведующий кафедрой порекомендовал нам добавить в отчёт актуальную статистику перед презентацией.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_10_035",
+      "lemma": "ummak",
+      "pos": "fiil",
+      "uz": "umid qilmoq, kutmoq",
+      "ru": "надеяться, рассчитывать",
+      "exampleTr": "Yarınki sınavın beklediğimizden daha kolay geçmesini ve yüksek puan almayı umuyoruz.",
+      "exampleUz": "Ertangi imtihon kutganimizdan osonroq o‘tishini va yuqori ball olishni umid qilyapmiz.",
+      "exampleRu": "Мы надеемся, что завтрашний экзамен окажется легче, чем мы ожидали, и мы получим высокий балл.",
+      "topic": "Harakat nomlari farqi (-mak, -ma, -ış) va egalik bilan turlanishi",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_10_1",
+      "front": "Bakış açısı",
+      "ipa": "[ba-KIŞ a-çı-SI]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Nuqtayi nazar, dunyoqarash",
+      "backRu": "Точка зрения, угол зрения",
+      "example": "Farklı kaynakları incelemek olaylara bakış açımızı belirgin biçimde genişletti.",
+      "exampleUz": "Turli manbalarni o‘rganish voqealarga nuqtayi nazarimizni sezilarli kengaytirdi.",
+      "exampleRu": "Изучение разных источников заметно расширило нашу точку зрения на события."
+    },
+    {
+      "id": "fc_tr_b1_10_2",
+      "front": "Davranış",
+      "ipa": "[dav-ra-NIŞ]",
+      "partOfSpeech": "isim",
+      "backUz": "Xulq-atvor, muomala tarzi",
+      "backRu": "Поведение, манера держаться",
+      "example": "Onun tartışma sırasındaki sakin davranışı salondaki herkesin saygısını kazandı.",
+      "exampleUz": "Uning munozara chog‘idagi bosiq muomalasi zaldagi hammaning hurmatini qozondi.",
+      "exampleRu": "Его спокойное поведение во время дискуссии заслужило уважение всех в зале."
+    },
+    {
+      "id": "fc_tr_b1_10_3",
+      "front": "Duruş",
+      "ipa": "[du-RUŞ]",
+      "partOfSpeech": "isim",
+      "backUz": "Pozitsiya, qat’iy qarash; qomat/turish",
+      "backRu": "Позиция, стойкость; осанка",
+      "example": "Bilimsel çalışmalarda dürüst ve net bir duruş sergilemek her zaman değerlidir.",
+      "exampleUz": "Ilmiy ishlarda halol va aniq pozitsiya namoyon etish hamisha qadrlidir.",
+      "exampleRu": "В научных исследованиях всегда ценится честная и чёткая позиция."
+    },
+    {
+      "id": "fc_tr_b1_10_4",
+      "front": "Artış",
+      "ipa": "[ar-TIŞ]",
+      "partOfSpeech": "isim",
+      "backUz": "O‘sish, ortish, ko‘payish («artib tozalash» emas!)",
+      "backRu": "Рост, увеличение, повышение",
+      "example": "Bu dönem konuşma kulübüne katılan öğrenci sayısında büyük bir artış var.",
+      "exampleUz": "Bu semestrda suhbat klubiga qatnashayotgan talabalar sonida katta o‘sish bor.",
+      "exampleRu": "В этом семестре наблюдается большой рост числа студентов, посещающих разговорный клуб."
+    },
+    {
+      "id": "fc_tr_b1_10_5",
+      "front": "Azalış",
+      "ipa": "[a-za-LIŞ]",
+      "partOfSpeech": "isim",
+      "backUz": "Kamayish, pasayish",
+      "backRu": "Снижение, уменьшение, спад",
+      "example": "Gereksiz bildirimleri kapattıktan sonra dikkat dağınıklığımda belirgin bir azalış oldu.",
+      "exampleUz": "Keraksiz bildirishnomalarni o‘chirganimdan keyin diqqatim bo‘linishida sezilarli kamayish bo‘ldi.",
+      "exampleRu": "После отключения лишних уведомлений моя рассеянность заметно снизилась."
+    },
+    {
+      "id": "fc_tr_b1_10_6",
+      "front": "Girişim",
+      "ipa": "[gi-ri-ŞİM]",
+      "partOfSpeech": "isim",
+      "backUz": "Tashabbus, urinish, yangi loyiha",
+      "backRu": "Инициатива, начинание, стартап",
+      "example": "Öğrencilerin başlattığı bu gönüllü eğitim girişimi fakülte tarafından desteklendi.",
+      "exampleUz": "Talabalar boshlagan bu ko‘ngilli ta’lim tashabbusi fakultet tomonidan qo‘llab-quvvatlandi.",
+      "exampleRu": "Эта волонтёрская образовательная инициатива студентов получила поддержку факультета."
+    },
+    {
+      "id": "fc_tr_b1_10_7",
+      "front": "Engel olmak",
+      "ipa": "[en-GEL ol-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "To‘sqinlik qilmoq, xalaqit bermoq (-a/-e bilan)",
+      "backRu": "Препятствовать, мешать (с дательным падежом)",
+      "example": "Koridordaki gürültü derse odaklanmamıza engel olduğu için kapıyı kapattık.",
+      "exampleUz": "Yo‘lakdagi shovqin darsga diqqat jamlashimizga xalaqit bergani uchun eshikni yopdik.",
+      "exampleRu": "Поскольку шум в коридоре мешал нам сосредоточиться на уроке, мы закрыли дверь."
+    },
+    {
+      "id": "fc_tr_b1_10_8",
+      "front": "Katkı sağlamak",
+      "ipa": "[kat-KI saa-la-MAK]",
+      "partOfSpeech": "ifade",
+      "backUz": "Hissa qo‘shmoq (-a/-e bilan)",
+      "backRu": "Вносить вклад, способствовать (с дательным падежом)",
+      "example": "Düzenli tekrar yapmanız kelime bilginizin hızla gelişmesine katkı sağlar.",
+      "exampleUz": "Muntazam takrorlashingiz so‘z boyligingiz tez rivojlanishiga hissa qo‘shadi.",
+      "exampleRu": "Ваше регулярное повторение способствует быстрому расширению словарного запаса."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_10_m1",
+      "skillDomain": "vocab",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Leyla Hoca: Raporun son düzenlemesini ne zaman bitirebilirsiniz? Bölüm başkanıyla görüşmemizden önce hazır olur mu?",
+        "Kerem: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Seminar rahbarining savoliga egalikli harakat nomi (-ma) va «katkı sağlamak / ummak» iboralarini to‘g‘ri qo‘llab javob beruvchi eng tabiiy variantni tanlang:",
+      "textRu": "Выберите наиболее естественный ответ преподавателю с верным употреблением притяжательной формы на -ma и изученной лексики:",
+      "options": [
+        "Evet hocam, Zehra ile düzenli planlama yapmamız sayesinde raporu yarına kadar tamamlamayı ve sunumun bölüme katkı sağlamasını umuyoruz.",
+        "Evet hocam, Zehra ile düzenli planlama yapmakımız sayesinde raporu yarına kadar tamamlamamız ve sunumun bölümden katkı sağlamakı umuyoruz.",
+        "Evet hocam, Zehra ile düzenli planlayışımız sayesinde raporda yarına kadar tamamlamakını ve sunumu bölüme engel olmasını umuyoruz.",
+        "Evet hocam, Zehra ile düzenli planlama yaptığımız sayesinde raporu yarına kadar tamamlamağa ve sunumda artış silmesini umuyoruz."
+      ],
+      "correctIndex": 0,
+      "explanation": "«planlama yapmamız» (-ma + 1-shaxs ko‘plik egalik), «tamamlamayı» (ummak uchun tushum kelishigi) va «bölüme katkı sağlamasını umuyoruz» (3-shaxs egalik + tushum) to‘liq to‘g‘ri.",
+      "explanationRu": "«planlama yapmamız», «tamamlamayı» и «katkı sağlamasını umuyoruz» грамматически и стилистически безупречны.",
+      "explanations": [
+        "To‘g‘ri! Barcha harakat nomlari, egaliklar va kelishik boshqaruvi tabiiy va xatosiz.",
+        "«yapmakımız» va «sağlamakı» noto‘g‘ri («-mak» egalik olmaydi!), «bölümden katkı» kelishigi ham xato.",
+        "«tamamlamakını» xato, «engel olmasını umuyoruz» esa ma’noga zid (to‘sqinlik qilishini umid qilamiz).",
+        "«artış silmesini» — «artış» so‘zini noto‘g‘ri tushunishdan kelib chiqqan mantiqsiz ibora."
+      ]
+    },
+    {
+      "id": "q_tr_b1_10_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Darsdagi asosiy harakat nomlari va akademik iboralarni aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте ключевые отглагольные имена и выражения урока с их точным значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "bakış açısı",
+          "right": "nuqtayi nazar, dunyoqarash"
+        },
+        {
+          "id": "p2",
+          "left": "artış",
+          "right": "o‘sish, ortish, ko‘payish"
+        },
+        {
+          "id": "p3",
+          "left": "engel olmak",
+          "right": "to‘sqinlik qilmoq, xalaqit bermoq"
+        },
+        {
+          "id": "p4",
+          "left": "yol açmak",
+          "right": "sabab bo‘lmoq, olib kelmoq"
+        }
+      ],
+      "explanation": "bakış açısı = nuqtayi nazar, artış = o‘sish/ortish, engel olmak = to‘sqinlik qilmoq, yol açmak = sabab bo‘lmoq/olib kelmoq.",
+      "explanationRu": "bakış açısı — точка зрения, artış — рост, engel olmak — препятствовать, yol açmak — приводить к чему-либо."
+    },
+    {
+      "id": "q_tr_b1_10_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Qaysi gapda uchala harakat nomining vazifasi (-mak umumiy, -ma + egalik aniq shaxsli harakat, -(y)ış tarz/dinamika) eng to‘g‘ri qo‘llangan?",
+      "textRu": "В каком предложении все три типа отглагольных имён (-mak, -ma + притяжательность и -(y)ış) употреблены грамматически верно?",
+      "options": [
+        "Yeni bir girişim başlatmak cesaret ister; ancak sizin bu araştırmayı desteklemeniz sonuçlardaki yükselişi hızlandırdı.",
+        "Yeni bir girişim başlatması cesaret ister; ancak sizin bu araştırmayı desteklemekiniz sonuçlardaki yükselmeki hızlandırdı.",
+        "Yeni bir girişim başlatış cesaret ister; ancak sizin bu araştırmaya desteklemen sonuçlarda yükselişini hızlandırdı.",
+        "Yeni bir girişim başlatmağı cesaret ister; ancak sizin bu araştırmayı desteklemesini sonuçlardaki yükselmeği hızlandırdı."
+      ],
+      "correctIndex": 0,
+      "explanation": "Umumiy fikr uchun «başlatmak», 2-shaxs ko‘plik («sizin») uchun «desteklemeniz», ko‘tarilish dinamikasi uchun «yükselişi» to‘liq to‘g‘ri tanlangan.",
+      "explanationRu": "Для общего понятия — «başlatmak», для действия «sizin» — «desteklemeniz», для динамики подъёма — «yükselişi».",
+      "explanations": [
+        "To‘g‘ri! Uchala harakat nomi (-mak, -ma + egalik, -(y)ış) o‘z o‘rnida va xatosiz ishlatilgan.",
+        "«desteklemekiniz» va «yükselmeki» shakllari noto‘g‘ri, chunki «-mak/-mek» egalik va tushum (-i) olmaydi.",
+        "«sizin ... desteklemen» shaxs mosligini buzadi («sizin» → «-meniz» bo‘lishi kerak).",
+        "«başlatmağı» va «yükselmeği» zamonaviy adabiy me’yorda xato, «sizin desteklemesini» esa shaxs jihatdan noto‘g‘ri."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_10_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Tashqaridagi shovqin darsga diqqat jamlashimga xalaqit berdi, ammo do‘stlarimning meni qo‘llab-quvvatlashi o‘qish tezligimda sezilarli o‘sish yaratdi» gapining eng aniq turkcha tarjimasi qaysi?",
+    "textRu": "Закрепление: выберите наиболее точный турецкий перевод предложения «Шум снаружи помешал мне сосредоточиться на уроке, но поддержка друзей обеспечила заметный рост скорости моего чтения»:",
+    "options": [
+      "Dışarıdaki gürültü derse odaklanmakıma engel oldu ama arkadaşlarımın beni desteklemekleri okuma hızımda belirgin bir artış sağladı.",
+      "Dışarıdaki gürültü derse odaklanmama engel oldu ama arkadaşlarımın beni desteklemesi okuma hızımda belirgin bir artış sağladı.",
+      "Dışarıdaki gürültü dersi odaklanışıma yol açtı ama arkadaşlarımın bana destekleyişi okuma hızımda kısmi bir azalış sağladı.",
+      "Dışarıdaki gürültü derse odaklanmamdan engel oldu ama arkadaşlarımın beni desteklemesini okuma hızımda belirgin bir düşüş sağladı."
+    ],
+    "correctIndex": 1,
+    "explanation": "«derse odaklanmama engel oldu» (-ma + -m + -a), «arkadaşlarımın beni desteklemesi» (-me + -si), «belirgin bir artış sağladı» (sezilarli o‘sish yaratdi).",
+    "explanationRu": "«odaklanmama engel oldu» (-ma + притяжательность + дательный), «desteklemesi» и «belirgin bir artış» — грамматически и лексически точный вариант.",
+    "explanations": [
+      "«odaklanmakıma» va «desteklemekleri» noto‘g‘ri: «-mak/-mek» egalik qo‘shimchasini qabul qilmaydi.",
+      "To‘g‘ri! Barcha harakat nomlari, kelishiklar («derse», «odaklanmama») va «artış» so‘zi aniq qo‘llangan.",
+      "«yol açtı» (sabab bo‘ldi) va «azalış» (kamayish) ma’noni butunlay o‘zgartirib yuboradi.",
+      "«engel olmak» chiqish (-dan) emas, jo‘nalish (-a) kelishigini oladi, «düşüş» esa o‘sish emas, pasayishdir."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "artış",
+      "turkishMeaningUz": "o‘sish, ortish, ko‘payish (artmak fe’lidan)",
+      "turkishMeaningRu": "рост, увеличение, повышение (от глагола artmak)",
+      "uzbekLookalike": "artish",
+      "uzbekMeaning": "artib tozalash, quritish (TR: silmek / temizlemek / kurulanmak)",
+      "exampleTr": "Son aylarda çevrim içi eğitim platformlarına olan ilgide belirgin bir artış gözlemleniyor."
+    },
+    {
+      "turkish": "görüşme",
+      "turkishMeaningUz": "rasmiy suhbat, ish intervyusi, muzokara",
+      "turkishMeaningRu": "деловая встреча, собеседование, переговоры",
+      "uzbekLookalike": "ko‘rishuv / ko‘rishish",
+      "uzbekMeaning": "do‘stlar bilan oddiygina uchrashib ko‘rishish (TR: buluşma)",
+      "exampleTr": "Yarın sabah insan kaynakları müdürüyle yapacağım görüşme için belgelerimi hazırladım."
+    }
+  ],
+  "coversAuditGaps": [
+    "Full three-way semantic and syntactic differentiation of Turkish verbal nouns (-mak infinitive vs -ma possessive-declinable noun vs -(y)ış manner/process noun)",
+    "Complete 6-person possessive declension and case government of -ma/-me clauses with academic verbs (engel olmak -a, yol açmak -a, katkı sağlamak -a, önermek -ı, desteklemek -ı, ummak -ı)",
+    "Uzbek L1 transfer remediation (*-makım → -mam) and high-frequency academic/process false friends (artış ≠ artish; görüşme ≠ buluşma)"
+  ],
+  "culturalNoteUz": "Turkiya universitetlarida «seminer» va «tartışma» (ilmiy bahs) madaniyati juda rivojlangan: talabalar o‘qituvchi fikrini hurmat bilan muhokama qiladi, muqobil «bakış açısı» taklif qiladi va hisobotlarda ko‘pincha «artış / azalış / yükseliş / düşüş» kabi aniq «-(y)ış» otlari bilan statistik xulosa beradi.",
+  "culturalNoteRu": "В турецких университетах высоко ценится культура академической дискуссии («tartışma»): студенты уважительно обсуждают аргументы, предлагают альтернативную точку зрения («bakış açısı») и в отчётах активно используют отглагольные существительные динамики на «-(y)ış» (artış, azalış, yükseliş, düşüş).",
+  "reviewStatus": "published"
+}

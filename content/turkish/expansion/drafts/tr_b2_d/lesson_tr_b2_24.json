@@ -1,0 +1,1413 @@
+{
+  "id": "lesson_tr_b2_24",
+  "skillId": "skill_tr_listening",
+  "skillDomain": "listening",
+  "cefrLevel": "B2",
+  "estimatedMinutes": 28,
+  "episodeTitle": "24-qism · Universitet amfisida: psixologiya, ta’lim va xulq-atvor fanlari ma’ruzasi",
+  "title": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+  "titleRu": "Аудирование университетской лекции по психологии, педагогике и поведенческим наукам",
+  "summary": "Universitet ma’ruza zalida (amfi) va seminarlarda akademik tinglab tushunish strategiyalari, signal iboralari va not tutma tekniği; kognitiv psixologiya va xotira (bilişsel yük, algılamak, kısa/uzun süreli bellek, dikkat dağınıklığı, odaklanmak, bilinçaltı, dürtüsel, koşullanma, bilişsel çelişki, kalıp yargı), motivatsiya va ruhiy barqarorlik (güdülenme, içsel motivasyon, empati kurmak, duygu düzenleme, öz yeterlilik, öz saygı, psikolojik sağlamlık, sosyal/performans kaygısı, erteleme davranışı, savunma mekanizması, akran baskısı) hamda zamonaviy pedagogika (etkin/kalıcı öğrenme, ezberci eğitim, ölçme ve değerlendirme, kapsayıcı eğitim, öğrenme güçlüğü, rehberlik, pekiştirme, kavramsallaştırmak).",
+  "summaryRu": "Стратегии академического аудирования на университетских лекциях (amfi) и семинарах, дискурсивные маркеры и техника конспектирования (not tutma tekniği); когнитивная психология и память (bilişsel yük, kısa/uzun süreli bellek, dikkat dağınıklığı, bilişsel çelişki, kalıp yargı), мотивация и психическая устойчивость (güdülenme, içsel motivasyon, öz yeterlilik, duygu düzenleme, psikolojik sağlamlık, performans kaygısı, erteleme davranışı, savunma mekanizması), а также современная педагогика (etkin/kalıcı öğrenme, ezberci eğitim, kapsayıcı eğitim, rehberlik, pekiştirme).",
+  "canDoUz": "Universitet darajasidagi psixologiya, pedagogika va xulq-atvor fanlari bo‘yicha ko‘p ishtirokli ma’ruza hamda seminar bahslarini tinglab, asosiy tezis, tajribaviy ma’lumotlar, sabab-oqibat zanjiri va ma’ruzachining baholovchi pozitsiyasini aniq ajrata olaman hamda samarali qayd ola olaman.",
+  "canDoRu": "Могу воспринимать на слух университетские лекции и семинарские дискуссии по психологии, педагогике и поведенческим наукам, выделяя ключевые тезисы, экспериментальные данные, причинно-следственные связи и позицию докладчика, а также вести структурированный конспект.",
+  "sceneVisualId": "scene_university_lecture",
+  "sceneVisualAltUz": "Universitetning katta ma’ruza zalida (amfida) psixologiya professori, magistrant va pedagogika fakulteti talabasining kognitiv yuklama hamda faol ta’lim grafigi bo‘yicha interaktiv ma’ruza va savol-javob mashg‘uloti.",
+  "sceneVisualAltRu": "Интерактивная лекция и сессия вопросов и ответов в университетском амфитеатре: профессор психологии, магистрант и студентка факультета педагогики обсуждают графики когнитивной нагрузки и активного обучения.",
+  "hookUz": "Universitet amfisida 90 daqiqalik turkcha psixologiya ma’ruzasini tinglayotganda hamma so‘zni yozib olishga urinsangiz, qisqa muddatli xotirangiz to‘lib ketadi («bilişsel yük»)! Buning siri — ma’ruzachining signal iboralarini ilg‘ash, asosiy tushunchalarni tizimli qayd qilish («not tutma tekniği») va turkcha akademik atamalarni o‘zbekcha soxta do‘stlardan («rehberlik» ≠ rahbarlik, «kaygı» ≠ qayg‘u, «erteleme» ≠ erta!) ajrata bilishdir. Bugun Prof. Selin, Arda va Zeynep bilan jonli amfi ma’ruzasiga kiramiz!",
+  "hookRu": "Если на 90-минутной лекции по психологии в турецком амфитеатре пытаться записать каждое слово, кратковременная память мгновенно перегрузится («bilişsel yük»)! Секрет успешного академического аудирования — улавливать сигнальные фразы лектора, владеть техникой конспектирования («not tutma tekniği») и не попадаться на ложные друзья («rehberlik», «kaygı», «erteleme»). Сегодня погрузимся в живую лекцию с проф. Селин, Ардой и Зейнеп!",
+  "dialogueAudioId": "audio_tr_b2_24",
+  "dialogueLines": [
+    {
+      "speaker": "Prof. Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın, arkadaşlar; eğitim psikolojisi ve davranış bilimleri dersimize hoş geldiniz. Bugün bu büyük amfide, kısa süreli belleğin sınırlarını aşan bilişsel yükün öğrencilerin öğrenme sürecini ve akademik başarısını nasıl etkilediğini deneysel verilerle ele alacağız.",
+      "uz": "Xayrli tong do‘stlar, ta’lim psixologiyasi va xulq-atvor fanlari darsimizga xush kelibsiz. Bugun ushbu katta ma’ruza zalida qisqa muddatli xotira chegarasidan oshib ketadigan kognitiv yuklama talabalarning o‘rganish jarayoni va akademik muvaffaqiyatiga qanday ta’sir qilishini tajriba ma’lumotlari asosida ko‘rib chiqamiz.",
+      "ru": "Доброе утро, коллеги, добро пожаловать на лекцию по психологии образования и поведенческим наукам. Сегодня в этой большой аудитории мы разберём на экспериментальных данных, как когнитивная нагрузка, превышающая пределы кратковременной памяти, влияет на процесс обучения и успеваемость студентов."
+    },
+    {
+      "speaker": "Prof. Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Burada özellikle şu ayrıma dikkat etmenizi istiyorum: slayt ekranındaki grafik, bin dört yüz üniversite öğrencisiyle yapılan son araştırmanın sonuçlarını özetliyor. Ders sırasında sürekli telefon bildirimine maruz kalan ve dikkat dağınıklığı yaşayan grupta uzun süreli belleğe aktarılan bilgi oranı yüzde otuz bir daha düşük çıkmış; buna karşılık yapılandırılmış bir not tutma tekniği uygulayanların kalıcı öğrenme puanı yüzde kırk altı artmıştır.",
+      "uz": "Bu yerda ayniqsa quyidagi farqqa e’tibor berishingizni so‘rayman: slayd ekranidagi grafik bir ming to‘rt yuz nafar universitet talabasi bilan o‘tkazilgan so‘nggi tadqiqot natijalarini umumlashtiradi. Dars davomida uzluksiz telefon bildirishnomalariga duchor bo‘lgan va diqqat tarqoqligini boshdan kechirgan guruhda uzoq muddatli xotiraga o‘tgan bilim ulushi o‘ttiz bir foiz past chiqqan; bunga javoban tizimli qayd olish texnikasini qo‘llaganlarning mustahkam o‘zlashtirish bali qirq olti foizga oshgan.",
+      "ru": "Здесь прошу обратить особое внимание на следующее различие: график на слайде обобщает итоги исследования с участием тысячи четырёхсот студентов. В группе, сталкивавшейся с постоянными уведомлениями телефона и рассеянностью внимания, доля знаний, перешедших в долговременную память, оказалась на тридцать один процент ниже; напротив, у применявших структурированную технику конспектирования показатели прочного усвоения выросли на сорок шесть процентов."
+    },
+    {
+      "speaker": "Arda",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hocam, izninizle bir soru yöneltebilir miyim? Her ne kadar öğrenciler not tutmanın ve derse odaklanmanın yararını bilse de pek çoğumuz sınav haftasında ödevleri son geceye bırakıyoruz. Bu erteleme davranışı ile bildiğimiz hâlde harekete geçememek arasındaki bilişsel çelişkiyi psikoloji nasıl kavramsallaştırıyor?",
+      "uz": "Ustoz, ruxsatingiz bilan bir savol bersam maylimi? Talabalar qayd olish va darsga diqqat jamlashning foydasini bilsa-da, ko‘pchiligimiz imtihon haftasida topshiriqlarni oxirgi tunga qoldiramiz. Ushbu ishni keyinga surish odati bilan bila turib harakat qila olmaslik o‘rtasidagi kognitiv dissonansni psixologiya qanday konseptuallashtiradi?",
+      "ru": "Профессор, позволите задать вопрос? Хотя студенты и знают пользу конспектирования и концентрации, многие из нас в экзаменационную неделю откладывают задания на последнюю ночь. Как психология концептуализирует эту прокрастинацию и когнитивный диссонанс между знанием и бездействием?"
+    },
+    {
+      "speaker": "Prof. Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok yerinde bir tespit, Arda; bunu somut bir bulguyla örneklendireyim. Araştırmamızda yoğun erteleme davranışı bildiren öğrencilerin yüzde elli sekizinde sorunun tembellikten değil yüksek performans kaygısından ve düşük öz yeterlilik algısından kaynaklandığı saptanmıştır. Birey başarısız olma korkusuyla yüzleşmekten kaçınmak için işi erteler; oysaki bu durum geçici bir rahatlama sağlasa da bilinçaltında öz saygıyı zedeler ve bir savunma mekanizmasına dönüşür.",
+      "uz": "Juda o‘rinli kuzatuv, Arda; buni aniq bir dalil bilan misollab beray. Tadqiqotimizda kuchli prokrastinatsiya kuzatilgan talabalarning ellik sakkiz foizida muammo dangasalikdan emas, balki yuqori imtihon xavotiri va o‘z qobiliyatiga past ishonch idrokidan kelib chiqishi aniqlangan. Inson muvaffaqiyatsizlik qo‘rquvi bilan yuzlashishdan qochish uchun ishni ortga suradi; vaholanki, bu holat vaqtinchalik yengillik bersa-da, ongostida o‘zini hurmat qilish hissini shikastlaydi va psixologik himoya mexanizmini keltirib chiqaradi.",
+      "ru": "Очень точное наблюдение, Арда; проиллюстрирую его конкретным фактом. В нашем исследовании у пятидесяти восьми процентов студентов с выраженной прокрастинацией причина крылась не в лени, а в высокой тревоге перед оценкой и заниженной самоэффективности. Человек откладывает дело, избегая страха неудачи; однако, давая краткое облегчение, это подрывает самоуважение в подсознании и превращается в защитный механизм."
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Eğitim bilimleri stajımda benzer bir tabloyu lise sınıflarında da gözlemledim, hocam. Öğrencilere yalnızca kurallar ve tarih listeleri ezberlettirildiğinde hem zihinsel yorgunluk hızla artıyor hem de sosyal kaygı yaşayan gençler söz almaktan çekiniyor. Ne var ki ezberci eğitim yerine vaka tartışması gibi etkin öğrenme yöntemlerine geçildiğinde derse çok daha gönüllü katılınıyor.",
+      "uz": "Ta’lim fanlari amaliyotimda shunga o‘xshash manzarani litsey sinflarida ham kuzatdim, ustoz. O‘quvchilarga faqat qoidalar va sanalar ro‘yxati yodlattirilganda ham aqliy charchoq tez ortadi, ham ijtimoiy xavotiri bor yoshlar so‘z olishdan tortinadi. Biroq yodlatishga asoslangan ta’lim o‘rniga keys muhokamasi kabi faol o‘rganish usullariga o‘tilganda darsda ancha ixtiyoriy qatnashiladi.",
+      "ru": "На практике по педагогическим наукам я наблюдала похожую картину в классах лицея, профессор. Когда учеников заставляют лишь зазубривать списки правил и дат, быстро нарастает умственная усталость, а подростки с социальной тревожностью боятся брать слово. Однако при переходе от зубрёжки к активному обучению — например, разбору кейсов — в уроке участвуют гораздо охотнее."
+    },
+    {
+      "speaker": "Prof. Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle, Zeynep; amfide ya da sınıfta yalnızca pasif biçimde dinlenerek kalıcı öğrenmeye ulaşılmaz. Yeni kavramlar öğrencilerin önceki deneyimleriyle ilişkilendirilip anlamlandırıldığı takdirde içsel motivasyon ve güdülenme doğal olarak güçlenir. Sosyal öğrenme kuramının gösterdiği üzere, öğretmen empati kurup olumlu pekiştirme kullandığında öğrenciler yeni davranışları korkmadan içselleştirir.",
+      "uz": "Albatta, Zeynep; ma’ruza zalida yoki sinfda faqat passiv tinglab o‘tirib mustahkam o‘zlashtirishga erishilmaydi. Yangi tushunchalar o‘quvchilarning avvalgi tajribalari bilan bog‘lanib mazmunan anglangan taqdirda ichki motivatsiya va undov tabiiy ravishda kuchayadi. Ijtimoiy o‘rganish nazariyasi ko‘rsatganidek, o‘qituvchi empatiya o‘rnatib ijobiy rag‘batlantirish qo‘llaganda o‘quvchilar yangi ko‘nikmalarni qo‘rqmasdan o‘zlashtirib singdiradi.",
+      "ru": "Совершенно верно, Зейнеп: пассивным слушанием в аудитории или классе прочного усвоения не добиться. Когда новые понятия осмысливаются в связке с прежним опытом учащихся, естественно усиливаются внутренняя мотивация и побуждение. Как показывает теория социального научения, когда учитель проявляет эмпатию и использует положительное подкрепление, ученики без страха глубоко усваивают новые модели поведения."
+    },
+    {
+      "speaker": "Arda",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki, hocam, sosyal medya akışlarının ve akran baskısının gençlerin dürtüsel kararlarını nasıl koşullandırdığı hakkında ne düşünüyorsunuz? Çoğu zaman kalıp yargılarla hareket edildiğini ama bireylerin bunun bilinç düzeyinde farkında olmadığını görüyoruz.",
+      "uz": "Xo‘sh ustoz, ijtimoiy tarmoq lentalari va tengdoshlar bosimi yoshlarning impulsiv qarorlarini qanday shartlantirishi haqida nima deysiz? Ko‘pincha qoliplashgan qarashlar bilan harakat qilinishini, lekin odamlar buni ong darajasida sezmasligini ko‘ramiz.",
+      "ru": "А что вы думаете, профессор, о том, как ленты соцсетей и давление сверстников обусловливают импульсивные решения молодёжи? Мы часто видим, что люди действуют под влиянием стереотипов, не осознавая этого на уровне сознания."
+    },
+    {
+      "speaker": "Prof. Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok önemli bir noktaya değindin, Arda; anlık beğeni bildirimleri klasik bir koşullanma döngüsü yaratarak dürtü kontrolünü zayıflatıyor. Bu nedenle çağdaş pedagojide okuryazarlık artık yalnızca metin okumak değil dijital uyarıcıları eleştirel biçimde algılamak anlamına geliyor. Duygu düzenleme becerisi geliştirilen gençlerde ise hem akran baskısına karşı psikolojik sağlamlık artıyor hem de kalıp yargılara yönelik toplumsal duyarlılık güçleniyor.",
+      "uz": "Juda muhim nuqtaga to‘xtalding, Arda; lahzalik «layk» bildirishnomalari klassik shartlanish halqasini yaratib, impuls nazoratini susaytiradi. Shu sababli zamonaviy pedagogikada savodxonlik endi faqat matn o‘qish emas, balki raqamli qo‘zg‘atuvchilarni tanqidiy idrok etish ma’nosini anglatadi. His-tuyg‘ularini boshqarish ko‘nikmasi rivojlantirilgan yoshlarda esa ham tengdoshlar bosimiga qarshi psixologik chidamlilik ortadi, ham stereotiplarga nisbatan ijtimoiy sezgirlik kuchayadi.",
+      "ru": "Ты затронул очень важный момент, Арда: мгновенные уведомления о лайках создают классический цикл обусловливания и ослабляют контроль импульсов. Поэтому в современной педагогике грамотность означает не просто чтение текста, а критическое восприятие цифровых стимулов. У молодых людей с развитой эмоциональной регуляцией растёт психологическая устойчивость к давлению сверстников и усиливается чуткость к стереотипам."
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bir de kapsayıcı eğitim ve sınıf yönetimi konusunda soru sormak istiyorum. Öğrenme güçlüğü yaşayan ya da geçmişte travma geçirmiş bir öğrencinin kazanımlarını adil biçimde takip etmek için ölçme ve değerlendirme araçlarını nasıl uyarlamalıyız?",
+      "uz": "Yana inklyuziv ta’lim va sinf boshqaruvi bo‘yicha savol bermoqchiman. O‘zlashtirish qiyinligiga duch kelayotgan yoki o‘tmishda ruhiy jarohat olgan o‘quvchining o‘quv natijalarini adolatli kuzatish uchun bilimni o‘lchash va baholash vositalarini qanday moslashtirishimiz kerak?",
+      "ru": "Я также хочу спросить об инклюзивном образовании и управлении классом. Как нам адаптировать инструменты измерения и оценивания, чтобы справедливо отслеживать образовательные результаты ученика с трудностями в обучении или перенесённой психологической травмой?"
+    },
+    {
+      "speaker": "Prof. Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika bir pedagojik soru, Zeynep. Tek tip çoktan seçmeli sınavlara bağlı kalmak yerine, dönem boyunca portfolyo ve sözlü sunum gibi alternatif ölçme ve değerlendirme yöntemleri uygulattırıldığında farklı hızlarda öğrenen tüm öğrenciler eşit fırsat yakalar. Üstelik okulun rehberlik servisiyle düzenli iş birliği yapılırsa öğrencilerin ruh sağlığı korunur ve sınıf yönetimi katı disiplin yerine karşılıklı güven üzerine kurulur.",
+      "uz": "Ajoyib pedagogik savol, Zeynep. Bir xil ko‘p tanlovli testlarga bog‘lanib qolish o‘rniga semestr davomida portfolio va og‘zaki taqdimot kabi muqobil baholash usullari tatbiq ettirilganda turlicha tezlikda o‘rganuvchi barcha o‘quvchilar teng imkoniyatga ega bo‘ladi. Qolaversa, maktabning psixologik-pedagogik maslahat xizmati bilan muntazam hamkorlik qilinsa, o‘quvchilarning ruhiy salomatligi asraladi va sinf boshqaruvi qattiq intizom o‘rniga o‘zaro ishonch ustiga quriladi.",
+      "ru": "Прекрасный педагогический вопрос, Зейнеп. Если вместо однотипных тестов поручать применение альтернативных методов оценивания — портфолио и устных презентаций в течение семестра — равные шансы получают ученики с разным темпом усвоения. Более того, регулярное взаимодействие со школьной службой психолого-педагогического сопровождения бережёт психическое здоровье учеников и строит управление классом на взаимном доверии."
+    },
+    {
+      "speaker": "Arda",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Öyleyse önümüzdeki hafta yapacağımız seminerde kendi dinleme becerimizi test etmek için kısa konuşma kayıtlarını arkadaşlara analiz ettirip farklı not tutma tekniklerini kıyaslayabiliriz, değil mi?",
+      "uz": "Unda kelasi hafta o‘tkazadigan seminarimizda o‘z tinglab tushunish ko‘nikmamizni sinash uchun qisqa nutq yozuvlarini do‘stlarga tahlil qildirib, turli qayd olish texnikalarini taqqoslashimiz mumkin, shunday emasmi?",
+      "ru": "Значит, на семинаре на следующей неделе для проверки нашего навыка аудирования мы можем дать коллегам проанализировать короткие аудиозаписи лекций и сравнить разные техники конспектирования, верно?"
+    },
+    {
+      "speaker": "Prof. Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Mükemmel bir öneri, Arda; özetlemek gerekirse bilişsel yükü dengede tutarak aktif dinleme ve yaşam boyu öğrenme alışkanlığı kazandığımız takdirde hem akademik başarıyı hem de psikolojik sağlamlığı birlikte inşa ederiz. Haftaya seminerde görüşmek üzere!",
+      "uz": "Ajoyib taklif, Arda; xulosa qilib aytganda, kognitiv yuklamani muvozanatda tutib faol tinglash va umrbod ta’lim odatini egallagan taqdirimizda ham akademik muvaffaqiyatni, ham psixologik chidamlilikni birgalikda quramiz. Kelasi hafta seminarda ko‘rishguncha!",
+      "ru": "Отличное предложение, Арда; подводя итог, если мы будем держать когнитивную нагрузку в равновесии и развивать навыки активного слушания и обучения на протяжении всей жизни, то укрепим одновременно и академическую успеваемость, и психологическую устойчивость. До встречи на семинаре через неделю!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b2_24_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Prof. Selinning amfidagi ma’ruzasida keltirilgan tajribaviy ma’lumotlarga ko‘ra telefon bildirishnomalari, tizimli qayd olish va prokrastinatsiya (erteleme davranışı) haqida qanday xulosaga kelingan?",
+    "textRu": "К каким выводам относительно уведомлений телефона, структурированного конспектирования и прокрастинации («erteleme davranışı») подводит эксперимент из лекции проф. Селин?",
+    "options": [
+      "Telefon bildirishnomalari uzoq muddatli xotiraga o‘tishni 31% ga pasaytiradi, tizimli qayd olish esa mustahkam o‘zlashtirishni 46% ga oshiradi; prokrastinatsiya bildirganlarning 58% ida sabab dangasalik emas, yuqori imtihon xavotiri va past «öz yeterlilik»dir",
+      "Telefon bildirishnomalari qisqa muddatli xotirani 46% ga yaxshilaydi, prokrastinatsiya esa faqat 58% talabadagi dangasalik bilan bog‘liq",
+      "Amfida faqat passiv tinglash va yodlatish («ezberci eğitim») uzoq muddatli xotirani 31% ga oshirishi isbotlangan",
+      "Professor maktabdagi «rehberlik» xizmati bilan hamkorlik qilmaslikni va faqat bir xil testlardan foydalanishni tavsiya qildi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Prof. Selin 1 400 talaba bo‘yicha grafikda telefon bildirishnomalari tufayli uzoq muddatli xotiraga o‘tish 31% past chiqqanini, «not tutma tekniği» bilan «kalıcı öğrenme» 46% oshganini va «erteleme davranışı» bildirganlarning 58% ida asosiy omil «performans kaygısı» hamda past «öz yeterlilik» ekanini ta’kidlaydi.",
+    "explanationRu": "Проф. Селин сообщает: уведомления снижают перенос в долговременную память на 31%, структурированное конспектирование повышает прочное усвоение на 46%, а у 58% прокрастинирующих студентов корень проблемы — тревога перед оценкой и низкая самоэффективность.",
+    "explanations": [
+      "To‘g‘ri! Barcha uchala foiz ko‘rsatkichi (31%, 46%, 58%) va psixologik izoh ma’ruzaga 100% mos.",
+      "Ko‘rsatkichlar va sabablar teskarisiga aralashtirilgan: bildirishnomalar pasaytiradi (31%), prokrastinatsiya esa dangasalikdan emas.",
+      "Professor aynan passiv tinglash bilan «kalıcı öğrenme»ga erishilmasligini va «ezberci eğitim» charchoqni oshirishini aytadi.",
+      "Aksincha, u portfolio/taqdimot kabi muqobil baholashni va «rehberlik» xizmati bilan muntazam hamkorlikni tavsiya qiladi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Akademik tinglash strategiyasi · B2",
+      "badgeRu": "Стратегия академического аудирования · B2",
+      "title": "Amfi ma’ruzasida signal iboralarini ilg‘ash va «not tutma tekniği»",
+      "titleRu": "Дискурсивные маркеры университетской лекции и техника конспектирования",
+      "turkishText": "Bugün ... ele alacağız · Burada şu ayrıma dikkat etmenizi istiyorum · Bunu ... örneklendireyim · Buna karşılık / Ne var ki / Oysaki · Özetlemek gerekirse",
+      "pronunciation": "[am-Fİ · se-mi-NER · NOT tut-ma tek-ni-yi · din-le-ME be-ce-ri-si]",
+      "uzExplanation": "Universitet amfisida har bir so‘zni yozib olish kognitiv yuklamani («bilişsel yük») oshirib yuboradi. Buning o‘rniga ma’ruzachining yo‘l ko‘rsatuvchi signallariga quloq tuting: mavzuni ochish («ele alacağız»), asosiy taqqoslash («şu ayrıma dikkat»), dalil-misol («örneklendireyim»), burilish («ne var ki / buna karşılık / oysaki») va yakun («özetlemek gerekirse»). Faqat kalit tushuncha, foiz va sabab-oqibat o‘qlarini yozib boring!",
+      "ruExplanation": "Попытка записать каждое слово в лекционном зале создаёт перегрузку («bilişsel yük»). Опирайтесь на сигнальные фразы докладчика: введение темы («ele alacağız»), ключевой контраст («şu ayrıma dikkat»), пример («örneklendireyim»), поворот («ne var ki / buna karşılık / oysaki») и резюме («özetlemek gerekirse»), фиксируя только термины, цифры и стрелки связей."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Ilmiy ma’ruza sintaksisi · B2",
+      "badgeRu": "Синтаксис академической лекции · B2",
+      "title": "Zich ichma-ich klauzalar, shaxssiz majhul va ikki karra orttirma",
+      "titleRu": "Вложенные клаузы, безличный пассив и двойной каузатив в лекциях",
+      "turkishText": "... kısa süreli belleğin sınırlarını aşan yükün öğrenmeyi nasıl etkilediği  |  Pasif dinlenerek ulaşılmaz.  |  ezberlettirildiğinde · uygulattırıldığında",
+      "pronunciation": "[et-ki-le-di-Yİ · u-la-şıl-MAZ · ez-ber-let-ti-ril-di-yin-DE]",
+      "uzExplanation": "Akademik ma’ruzani tinglayotganda bitta uzun gap ichida uch qavatli tuzilma kelishi odatiy hol: 1) ichma-ich sifatdosh va to‘ldiruvchi klauza («... sınırlarını aşan ... nasıl etkilediğini»); 2) shaxssiz majhul umumlashma («pasif dinlenerek kalıcı öğrenmeye ulaşılmaz», «derse daha gönüllü katılınır»); 3) ikki karra orttirma + majhul («kurallar ezberlettirildiğinde», «alternatif yöntemler uygulattırıldığında»). Tinglashda avval gap oxiridagi asosiy kesimni ushlang!",
+      "ruExplanation": "В академической речи часто встречаются трёхслойные конструкции: вложенные причастные и изъяснительные клаузы, безлично-пассивные обобщения («ulaşılmaz», «katılınır») и двойной каузатив в пассиве («ezberlettirildiğinde», «uygulattırıldığında»). При аудировании держите фокус на главном сказуемом в конце фразы."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Kognitiv psixologiya va xotira",
+      "badgeRu": "Когнитивная психология и память",
+      "title": "Idrok, xotira, ong va kognitiv ziddiyat atamalari",
+      "titleRu": "Термины восприятия, памяти, сознания и когнитивных искажений",
+      "turkishText": "bilişsel yük · algılamak · kısa/uzun süreli bellek · dikkat dağınıklığı · odaklanmak · bilinç / bilinçaltı · dürtüsel · koşullanma · bilişsel çelişki · kalıp yargı · zihinsel yorgunluk",
+      "pronunciation": "[bi-liş-SEL yük · bel-LEK · bi-LİNÇ-al-tı · dür-tü-SEL · ko-şul-lan-MA]",
+      "uzExplanation": "Kognitiv psixologiyada ma’lumot avval idrok etiladi («algılamak»), «kısa süreli bellek»dan o‘tib, takror va mazmun bog‘lash orqali «uzun süreli bellek»ka joylashadi. «dikkat dağınıklığı» bu zanjirni uzadi; fikr va harakat o‘rtasidagi ichki qarama-qarshilik esa «bilişsel çelişki» (kognitiv dissonans), qoliplashgan stereotip esa «kalıp yargı» deb ataladi.",
+      "ruExplanation": "В когнитивной психологии информация сначала воспринимается («algılamak»), проходит через «kısa süreli bellek» и благодаря осмыслению закрепляется в «uzun süreli bellek». Рассеянность («dikkat dağınıklığı») прерывает этот процесс, внутреннее противоречие между мыслью и действием называется «bilişsel çelişki», а стереотип — «kalıp yargı»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Motivatsiya, ruhiy barqarorlik va pedagogika",
+      "badgeRu": "Мотивация, устойчивость и педагогика",
+      "title": "Güdülenme, ruhiy salomatlik va zamonaviy ta’lim tizimi",
+      "titleRu": "Мотивация, психическое здоровье и современная педагогика",
+      "turkishText": "güdülenme · içsel motivasyon · öz yeterlilik · öz saygı · duygu düzenleme · psikolojik sağlamlık · sosyal/performans kaygısı · erteleme davranışı · etkin/kalıcı öğrenme · ezberci eğitim · kapsayıcı eğitim · ölçme ve değerlendirme · pekiştirme · kazanım",
+      "pronunciation": "[gü-dü-len-ME · öz ye-ter-li-LİK · er-te-le-ME · pe-kiş-tir-ME]",
+      "uzExplanation": "Zamonaviy «eğitim bilimleri» yodlatishga asoslangan «ezberci eğitim»dan faol «etkin öğrenme» va «kapsayıcı eğitim»ga o‘tmoqda. Bu jarayonda o‘quvchining ichki undovi («içsel motivasyon / güdülenme»), o‘z kuchiga ishonchi («öz yeterlilik»), his-tuyg‘ularni boshqarishi («duygu düzenleme») hamda o‘qituvchining ijobiy rag‘batlantirishi («pekiştirme») hal qiluvchi ahamiyatga ega.",
+      "ruExplanation": "Современные педагогические науки («eğitim bilimleri») переходят от зубрёжки («ezberci eğitim») к активному («etkin öğrenme») и инклюзивному («kapsayıcı eğitim») обучению. Ключевую роль играют внутренняя мотивация («içsel motivasyon»), самоэффективность («öz yeterlilik»), эмоциональная регуляция («duygu düzenleme») и положительное подкрепление («pekiştirme»)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Akademik kollokatsiyalar",
+      "badgeRu": "Узбекский ↔ Турецкий · Академические коллокации",
+      "title": "«empati kurmak», «-a odaklanmak» va «not tutmak»",
+      "titleRu": "Точные турецкие глагольные пары в психологии и педагогике",
+      "turkishText": "empati kurmak · ana fikre odaklanmak · not tutmak · bilgiyi anlamlandırmak · içselleştirmek · kazanım elde etmek",
+      "pronunciation": "«empati kurmak · derse odaklanmak · düzenli not tutmak»",
+      "uzExplanation": "O‘zbek tilida «empatiya qilmoq» yoki «diqqatni qaratmoq» ko‘rinishida ishlatiladigan birikmalar turkcha akademik nutqda o‘ziga xos fe’llar va kelishiklar bilan keladi: «biriyle empati kurmak» (hamdardlik o‘rnatmoq), «konuya odaklanmak» (-a jo‘nalish kelishigi!), «amfide not tutmak» (qayd olmoq), «kuramı örneklendirmek / kavramsallaştırmak» (misollash / konseptuallashtirish).",
+      "ruExplanation": "В академическом турецком закреплены точные сочетания: «biriyle empati kurmak» (не *empati yapmak*), «konuya odaklanmak» (дательный падеж -a), «not tutmak» (вести конспект), «bilgiyi anlamlandırmak / içselleştirmek» (осмыслить / глубоко усвоить знания).",
+      "wrongUzbekTransfer": "Öğretmen öğrencilerle empati yaptı ve derste odaklanmaları için konspekt yazdırdı. (❌)",
+      "naturalTurkish": "Öğretmen öğrencilerle empati kurdu ve derse odaklanmaları için yapılandırılmış not tutma tekniği öğretti."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Ta’lim va psixologiya tuzoqlari!",
+      "badgeRu": "Ложные друзья · Образование и психология!",
+      "title": "rehberlik ≠ rahbarlik!  kaygı ≠ qayg‘u!  erteleme ≠ erta!",
+      "titleRu": "rehberlik — консультирование (НЕ руководство!), kaygı — тревога (НЕ скорбь!), erteleme — откладывание (НЕ рано!)",
+      "turkishText": "rehberlik servisi · yöneticilik  |  performans kaygısı · üzüntü / keder  |  erteleme davranışı · erken",
+      "pronunciation": "[reh-ber-LİK = maslahat/yo‘naltirish · kay-GI = xavotir · er-te-le-ME = kechiktirish]",
+      "uzExplanation": "Uchta o‘ta keng tarqalgan akademik soxta do‘st: 1) «rehberlik» — rahbarlik/boshqaruv EMAS, balki maktab va universitetdagi psixologik-pedagogik maslahat va yo‘naltirish xizmatidir! Rahbarlik = «yöneticilik / liderlik». 2) «kaygı» — chuqur qayg‘u/motam EMAS, balki xavotir, tashvish, hayajon (anxiety)! Qayg‘u = «üzüntü / keder». 3) «erteleme» — «erta bajarish» EMAS, aksincha ishni keyinga surish, prokrastinatsiya! Erta = «erken».",
+      "ruExplanation": "Три частых академических ложных друга: 1) «rehberlik» — это психолого-педагогическое сопровождение и консультирование, а НЕ руководство/управление («yöneticilik / liderlik»); 2) «kaygı» — тревога/беспокойство (anxiety), а НЕ горе/скорбь («üzüntü / keder»); 3) «erteleme» — откладывание на потом / прокрастинация, а НЕ «рано» («erken»).",
+      "wrongUzbekTransfer": "Okulun yöneticilik servisi, sınav kederi ve erken davranışı yaşayan öğrencilere yardım etti. (❌)",
+      "naturalTurkish": "Okulun rehberlik servisi, performans kaygısı ve erteleme davranışı yaşayan öğrencilere destek oldu."
+    }
+  ],
+  "grammarLab": {
+    "title": "Psixologik-akademik so‘z yasalish zanjiri: anlam → anlamlan → anlamlandır → anlamlandırıl → anlamlandırılma → anlamlandırılması",
+    "titleRu": "Академическая словообразовательная цепочка: anlam → anlamlan → anlamlandır → anlamlandırıl → anlamlandırılma → anlamlandırılması",
+    "root": "anlam",
+    "rootMeaningUz": "ma’no, mazmun",
+    "rootMeaningRu": "смысл, значение",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-lan",
+        "surfaceForm": "anlamlan",
+        "triggerVowel": "a (kalın) → -lan (otdan fe’l yasovchi)",
+        "ruleNoteUz": "«anlam» otiga «-lan» qo‘shilib, «ma’no kasb etmoq, mazmunli bo‘lmoq» fe’lini yasaydi.",
+        "ruleNoteRu": "К основе «anlam» присоединяется аффикс «-lan», образуя глагол «обретать смысл».",
+        "meaningUz": "ma’no kasb etmoq",
+        "meaningRu": "обретать смысл"
+      },
+      {
+        "suffix": "-dır",
+        "surfaceForm": "anlamlandır",
+        "triggerVowel": "a (kalın, düz) + n (yumuşak) → -dır (orttirma)",
+        "ruleNoteUz": "Jarangli «n» dan keyin «-dır» qo‘shilib, psixologiya va pedagogikadagi muhim o‘timli fe’lni hosil qiladi: «anlamlandırmak».",
+        "ruleNoteRu": "После звонкого «n» добавляется каузатив «-dır», образуя ключевой термин «anlamlandırmak» (осмысливать, придавать смысл).",
+        "meaningUz": "mazmunini anglamoq, ma’no berib tushunmoq",
+        "meaningRu": "осмысливать, наделять смыслом"
+      },
+      {
+        "suffix": "-ıl",
+        "surfaceForm": "anlamlandırıl",
+        "triggerVowel": "ı (kalın, düz) → -ıl (majhul nisbat)",
+        "ruleNoteUz": "Qalin «ı» unlisidan keyin «-ıl» majhul qo‘shimchasi qo‘shilib, «mazmunan anglanmoq» shaklini beradi.",
+        "ruleNoteRu": "Пассивный аффикс «-ıl» образует форму «осмысливаться (кем-то)».",
+        "meaningUz": "mazmunan anglanmoq, talqin qilinmoq",
+        "meaningRu": "осмысливаться (страд. залог)"
+      },
+      {
+        "suffix": "-ma",
+        "surfaceForm": "anlamlandırılma",
+        "triggerVowel": "ı (kalın) → -ma (harakat nomi)",
+        "ruleNoteUz": "«-ma» harakat nomi jarayonni akademik otga aylantiradi.",
+        "ruleNoteRu": "Аффикс «-ma» превращает глагольную основу в отглагольное имя процесса.",
+        "meaningUz": "anglanish, ma’no berilish jarayoni",
+        "meaningRu": "осмысление (в страдательном залоге)"
+      },
+      {
+        "suffix": "-sı",
+        "surfaceForm": "anlamlandırılması",
+        "triggerVowel": "a (kalın, düz) + unli → -sı (3-shaxs egalik)",
+        "ruleNoteUz": "«-sı» egalik qo‘shimchasi «yeni bilginin önceki deneyimlerle anlamlandırılması» kabi ma’ruza birikmasini tugallaydi.",
+        "ruleNoteRu": "Притяжательный аффикс «-sı» замыкает академическую конструкцию («yeni bilginin anlamlandırılması»).",
+        "meaningUz": "uning (bilimning) mazmunan anglanishi",
+        "meaningRu": "его осмысление (осмысление нового знания)"
+      }
+    ],
+    "challengePromptUz": "Akademik ma’ruzadagi shart va sabab-oqibat mantig‘iga eng aniq mos keluvchi qo‘shimcha birikmasini tanlang:",
+    "challengePromptRu": "Выберите форму, наиболее точно передающую условно-следственную логику академической лекции:",
+    "challengeStem": "Derste sunulan soyut kavramlar günlük örneklerle ilişkilendirilip öğrencilerce anlamlandırıldığı ___, uzun süreli bellekte çok daha kalıcı biçimde yer eder.",
+    "challengeOptions": [
+      "takdirde",
+      "hâlde",
+      "için",
+      "rağmen"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "«anlamlandırıldığı takdirde» («mazmunan anglangan taqdirda») ijobiy shart-natija munosabatini ifodalaydi: shart bajarilganda bilim uzoq muddatli xotirada mustahkam o‘rnashadi.",
+    "explanationRu": "Конструкция «anlamlandırıldığı takdirde» («в случае если осмыслены») точно выражает условие, при котором знания прочно закрепляются в долговременной памяти."
+  },
+  "speaking": {
+    "scenario": "Universitet seminarida psixologiya ma’ruzasining asosiy xulosalarini og‘zaki umumlashtirish va o‘z o‘rganish tajribasi bilan bog‘lash",
+    "scenarioRu": "Устное резюмирование ключевых выводов лекции по психологии на университетском семинаре и сопоставление с личным учебным опытом",
+    "targetPhrase": "Her ne kadar ezberci eğitim kısa vadede sınav puanı getiriyor gibi görünse de bilişsel yükü dengede tutarak etkin öğrenmeye odaklandığımız takdirde kalıcı öğrenme ve içsel motivasyon güçlenir.",
+    "pronunciationGuide": "[her NE ka-dar ez-ber-Cİ e-yi-tim kı-SA va-de-de sı-NAV pu-a-nı ge-ti-Rİ-yor gi-bi gö-RÜN-se de bi-liş-SEL yü-kü den-ge-DE tu-ta-RAK et-KİN ö:-ren-me-ye o-dak-lan-dı-ı-MIZ tak-dir-DE ka-lı-CI ö:-ren-me ve iç-SEL mo-ti-vas-yon güç-le-NİR]",
+    "meaningUz": "Yodlatishga asoslangan ta’lim qisqa muddatda imtihon bali keltirayotgandek ko‘rinsa-da, kognitiv yuklamani muvozanatda tutib faol o‘rganishga diqqat qaratgan taqdirimizda mustahkam o‘zlashtirish va ichki motivatsiya kuchayadi.",
+    "meaningRu": "Хотя обучение на основе зубрёжки и кажется эффективным для краткосрочных оценок, если мы сбалансируем когнитивную нагрузку и сосредоточимся на активном обучении, укрепятся прочное усвоение знаний и внутренняя мотивация.",
+    "roleplayPromptTr": "Bugünkü psikoloji ve eğitim bilimleri dersini dinledikten sonra kendi çalışma alışkanlıklarınızda hangi değişiklikleri yapmayı düşünüyorsunuz? Özellikle dikkat dağınıklığı ve erteleme davranışıyla nasıl başa çıkacaksınız?",
+    "roleplayPromptUz": "Bugungi psixologiya va ta’lim fanlari ma’ruzasini tinglaganingizdan so‘ng o‘z o‘qish odatlaringizda qanday o‘zgarishlar qilmoqchisiz? Ayniqsa diqqat tarqoqligi va ishni keyinga surish odatini qanday yengasiz?",
+    "roleplayPromptRu": "Какие изменения в своих учебных привычках вы планируете внести после сегодняшней лекции по психологии и педагогике? Как именно вы будете справляться с рассеянностью внимания и прокрастинацией?",
+    "modelReplies": [
+      "Öncelikle ders çalışırken telefon bildirimlerini tamamen kapatıp kısa süreli belleğimin gereksiz bilişsel yükle dolmasını önleyeceğim. Ayrıca düzenli bir not tutma tekniği geliştirerek yeni bilgileri kendi örneklerimle anlamlandırmaya odaklanacağım.",
+      "Erteleme davranışının aslında performans kaygısından beslendiğini fark etmek benim için büyük bir kazanım oldu. Bundan sonra büyük ödevleri küçük adımlara bölerek öz yeterlilik inancımı güçlendirecek, gerektiğinde de üniversitenin rehberlik servisinden destek alacağım."
+    ],
+    "tipsUz": [
+      "Ma’ruza xulosasini aytganda «öncelikle», «ne var ki», «buna karşılık» va «özetlemek gerekirse» kabi diskurs bog‘lovchilarini aniq pauza bilan ayting — bu tinglovchiga fikringiz tuzilishini darhol ko‘rsatadi.",
+      "«bilişsel» [bi-liş-SEL], «güdülenme» [gü-dü-len-ME] va «öz yeterlilik» [öz ye-ter-li-LİK] atamalarida qo‘sh undoshlarni («şs», «ll») tiniq talaffuz qiling."
+    ],
+    "tipsRu": [
+      "Пересказывая лекцию, выделяйте лёгкой паузой дискурсивные маркеры («öncelikle», «ne var ki», «buna karşılık», «özetlemek gerekirse») — они задают ясную структуру устного ответа.",
+      "Чётко проговаривайте удвоенные согласные в терминах «bilişsel» и «öz yeterlilik»."
+    ]
+  },
+  "reading": {
+    "title": "Bilişsel Yükten Kalıcı Öğrenmeye: Çağdaş Psikoloji ve Eğitim Bilimleri Dersinden Notlar",
+    "titleRu": "От когнитивной нагрузки к прочному усвоению: конспект лекции по современной психологии и педагогическим наукам",
+    "passageTr": "Üniversite amfilerinde ve lise sınıflarında her gün binlerce öğrenci yoğun bilgi akışını takip etmeye çalışıyor; ne var ki sunulan içeriğin ne kadarının gerçekten uzun süreli belleğe yerleştiği eğitim bilimleri araştırmalarının en temel sorularından biridir. Davranış Bilimleri ve Pedagoji Merkezinin 2026 yılında iki bin dört yüz öğrenciyi kapsayan kapsamlı çalışmasına göre, ders esnasında birden fazla dijital bildirimle bölünen katılımcıların kısa süreli bellek işleme kapasitesi yüzde otuz dört oranında düşmektedir. Buna karşılık yalnızca dinlemekle yetinmeyip kavram haritası ve özet soruları içeren yapılandırılmış bir not tutma tekniği kullanan gruplarda, üç hafta sonraki kalıcı öğrenme düzeyi yüzde kırk sekiz daha yüksek ölçülmüştür.\n\nBu bulgular, bilişsel psikolojideki bilişsel yük kuramıyla bire bir örtüşmektedir. Kısa süreli bellek aynı anda yalnızca sınırlı sayıda bilgi parçasını işleyebilir; dolayısıyla bir saatlik derste bağlantısız terimler art arda sıralandığında zihinsel yorgunluk hızla tırmanır ve öğrencilerin ana fikre odaklanması zorlaşır. Her ne kadar geleneksel ezberci eğitim modeli öğrencilere yoğun içerik ezberlettirildiğinde sınav öncesinde yüksek puan üretiyormuş gibi algılansa da gerçekte bu yöntem bilgiyi anlamlandırmadan yüzeysel biçimde depolamaya yol açar. Oysaki tartışma, problem çözme ve vaka incelemesine dayanan etkin öğrenme ortamlarında öğrenciler yeni kavramları önceki deneyimleriyle ilişkilendirerek içselleştirir; böylece dışsal ödüllere bağımlı kalmadan güçlü bir içsel motivasyon ve sürdürülebilir güdülenme gelişir.\n\nÖğrenme sürecini yalnızca zihinsel kapasiteyle açıklamak ise eksik kalır zira duygusal etkenler akademik başarıyı doğrudan şekillendirir. Aynı çalışmada sürekli erteleme davranışı sergileyen gençlerin yüzde altmış birinde temel tetikleyicinin yüksek performans kaygısı, düşük öz yeterlilik inancı ve kırılgan öz saygı olduğu belirlenmiştir. Hata yapma korkusunu bastırmak için ödevleri son ana bırakmak kısa vadede bir savunma mekanizması gibi çalışsa da uzun vadede bilişsel çelişkiyi ve sosyal kaygıyı derinleştirir. Üstelik ergenlik ve genç yetişkinlik döneminde sosyal medya algoritmalarının beslediği koşullanma döngüleri ile akran baskısı, dürtüsel kararları ve yüzeysel kalıp yargıları pekiştirmektedir.\n\nBu noktada çağdaş pedagojinin sunduğu en etkili yanıt, kapsayıcı eğitim ve bütüncül rehberlik yaklaşımıdır. Öğretmenler öğrencilerle empati kurup sınıf yönetimini cezalandırma yerine olumlu pekiştirme temeline oturttuğunda, öğrenme güçlüğü veya geçmiş travma yaşayan bireyler bile kendilerini güvende hisseder. Tek tip sınavların yanına proje, portfolyo ve seminer değerlendirmeleri eklenip ölçme ve değerlendirme süreçleri bağımsız kurullara düzenli olarak incelettirildiği takdirde gerçek kazanımlar adil biçimde görülür. Duygu düzenleme becerisinin, eleştirel dijital okuryazarlığın ve ruh sağlığı desteğinin birlikte güçlendirildiği eğitim kurumlarında hem psikolojik sağlamlık artmakta hem de yaşam boyu öğrenme kültürü kalıcı olarak yerleşmektedir.",
+    "question": {
+      "id": "q_tr_b2_24_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Davranış Bilimleri ve Pedagoji Merkezi»ning 2026-yilgi 2 400 o‘quvchi bo‘yicha tadqiqotida qanday asosiy miqdoriy natijalar qayd etilgan?",
+      "textRu": "Какие основные количественные результаты зафиксированы в исследовании Центра поведенческих наук и педагогики (2026) среди 2400 учащихся?",
+      "options": [
+        "Raqamli bildirishnomalar qisqa muddatli xotira qayta ishlash qobiliyatini 34% ga pasaytirgan, tizimli qayd olish uch haftadan keyingi mustahkam o‘zlashtirishni 48% ga oshirgan, prokrastinatsiyaning 61% i esa yuqori «performans kaygısı» va past «öz yeterlilik» bilan bog‘liq chiqqan",
+        "Raqamli bildirishnomalar uzoq muddatli xotirani 48% ga oshirgan, tizimli qayd olish esa 34% ga pasaytirgan",
+        "Tadqiqotda prokrastinatsiya bildirganlarning 61% i kuchli ichki motivatsiyaga ega bo‘lib, hech qanday xavotir his qilmagani aniqlangan",
+        "Yodlatishga asoslangan ta’lim uch haftadan keyin faol o‘rganishga qaraganda 48% yuqori natija bergan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Matnda 2 400 o‘quvchi bo‘yicha 34% pasayish («kısa süreli bellek işleme kapasitesi»), 48% o‘sish («yapılandırılmış not tutma tekniği» bilan «kalıcı öğrenme») va 61% ko‘rsatkichi («erteleme davranışı»ning asosiy qo‘zg‘atuvchisi — «performans kaygısı», past «öz yeterlilik» va mo‘rt «öz saygı») aniq berilgan.",
+      "explanationRu": "В тексте приведены точные данные по 2400 учащимся: снижение обработки в кратковременной памяти на 34%, рост прочного усвоения на 48% при структурированном конспектировании и 61% случаев прокрастинации, вызванных тревогой перед оценкой и низкой самоэффективностью.",
+      "explanations": [
+        "To‘g‘ri! Uchala raqamli dalil (34%, 48%, 61%) ham matndagi kontekstga 100% mos.",
+        "34% va 48% ko‘rsatkichlarining ta’sir yo‘nalishi teskarisiga almashtirib yuborilgan.",
+        "61% ko‘rsatkichi aynan yuqori «performans kaygısı», past «öz yeterlilik» va «kırılgan öz saygı» bilan bog‘langan.",
+        "48% ustunlik yodlatishda emas, balki tushunchalar xaritasi va xulosa savollaridan iborat faol qayd olishda kuzatilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b2_24_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 2-xatboshisida an’anaviy «ezberci eğitim» modeli nima uchun tanqid qilinadi va «etkin öğrenme» unga qanday muqobil taklif etadi?",
+        "textRu": "Почему во втором абзаце критикуется модель «ezberci eğitim» и какую альтернативу предлагает «etkin öğrenme»?",
+        "options": [
+          "«Ezberci eğitim» imtihondan oldin ball keltirayotgandek tuyulsa-da, bilimni mazmunan anglamasdan yuzaki saqlaydi; «etkin öğrenme» esa muhokama va muammo yechish orqali yangi tushunchalarni tajriba bilan bog‘lab singdiradi va ichki motivatsiyani rivojlantiradi",
+          "«Ezberci eğitim» o‘quvchilarda kuchli ichki motivatsiya uyg‘otadi, «etkin öğrenme» esa faqat tashqi mukofotlarga tayanadi",
+          "«Ezberci eğitim» kognitiv yuklamani nolga tushiradi, «etkin öğrenme» esa qisqa muddatli xotirani zo‘riqtiradi",
+          "Matnda ikkala model ham bir xil samara berishi va hech qanday farqi yo‘qligi ta’kidlangan"
+        ],
+        "correctIndex": 0,
+        "explanation": "2-xatboshida «ezberci eğitim» bilimni anglamasdan yuzaki saqlashi («anlamlandırmadan yüzeysel biçimde depolama»), «etkin öğrenme» esa muhokama, muammo yechish va keys tahlili orqali bilimlarni tajriba bilan bog‘lab «içselleştirmek» hamda tashqi mukofotsiz «içsel motivasyon» yaratishi aytilgan.",
+        "explanationRu": "Во втором абзаце указано, что зубрёжка ведёт к поверхностному хранению без осмысления, тогда как активное обучение связывает знания с опытом, обеспечивает их глубокое усвоение и развивает внутреннюю мотивацию.",
+        "explanations": [
+          "To‘g‘ri! Ikkala yondashuv o‘rtasidagi chuqur pedagogik farq matnga aniq mos.",
+          "Tashqi mukofotsiz ichki motivatsiyani rivojlantiradigan usul — «etkin öğrenme», «ezberci eğitim» emas.",
+          "Aksincha, bog‘liqsiz atamalarni qalashtirib yodlatish kognitiv yuklama va aqliy charchoqni oshiradi.",
+          "Matnda ikki model o‘rtasida «oysaki» orqali keskin ziddiyat ko‘rsatilgan."
+        ]
+      },
+      {
+        "id": "q_tr_b2_24_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 4-xatboshisiga ko‘ra, o‘zlashtirish qiyinligi («öğrenme güçlüğü») yoki o‘tmishda travma boshdan kechirgan o‘quvchilarni qo‘llab-quvvatlashda qaysi chora-tadbirlar hal qiluvchi ahamiyatga ega?",
+        "textRu": "Согласно четвёртому абзацу, какие меры играют решающую роль в поддержке учащихся с трудностями в обучении или перенесённой травмой?",
+        "options": [
+          "Inklyuziv ta’lim va yaxlit «rehberlik», empatiya va ijobiy rag‘batlantirishga tayangan sinf boshqaruvi hamda loyiha, portfolio va seminarlarni o‘z ichiga olgan muqobil baholash tizimi",
+          "Faqat bir xil ko‘p tanlovli testlarni ko‘paytirish va qattiq jazolashga asoslangan sinf intizomi",
+          "«Rehberlik» xizmatini maktabdan ajratib, o‘quvchilarni alohida yopiq guruhlarga o‘tkazish",
+          "Raqamli savodxonlik va his-tuyg‘ularni boshqarish mashg‘ulotlarini dasturdan chiqarib tashlash"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida «kapsayıcı eğitim», «bütüncül rehberlik», «empati kurup ... olumlu pekiştirme», hamda loyiha, portfolio va seminar baholashlari («alternatif ölçme ve değerlendirme») asosiy tayanch sifatida sanab o‘tilgan.",
+        "explanationRu": "В четвёртом абзаце ключевыми названы инклюзивное образование, целостное психолого-педагогическое сопровождение, эмпатия, положительное подкрепление и альтернативное оценивание (проекты, портфолио, семинары).",
+        "explanations": [
+          "To‘g‘ri! Barcha to‘rt pedagogik tayanch 4-xatboshidan aniq olingan.",
+          "Matn aynan «cezalandırma yerine olumlu pekiştirme» va «tek tip sınavların yanına proje, portfolyo» deya bunday yondashuvni rad etadi.",
+          "«Rehberlik» xizmati va inklyuziv ta’lim o‘quvchini izolyatsiya qilish emas, birga qo‘llab-quvvatlashga qaratilgan.",
+          "Aksincha, «duygu düzenleme», «eleştirel dijital okuryazarlık» va «ruh sağlığı» birgalikda mustahkamlanishi ta’kidlangan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b2_24_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "O‘qituvchining o‘quvchilar holatini tushunib hamdardlik o‘rnatishi ma’nosini beruvchi turg‘un turkcha kollokatsiyadagi tushib qolgan so‘zni yozing:",
+      "textRu": "Впишите недостающее слово в устойчивую турецкую коллокацию со значением «проявлять эмпатию»:",
+      "blankTemplate": "— Öğretmenler öğrenme güçlüğü yaşayan öğrencilerin öz saygısını nasıl destekleyebilir?\n— Öncelikle onlarla yargılamadan ___ kurarak güvenli bir sınıf iklimi oluşturabilirler.",
+      "acceptedAnswers": [
+        "empati",
+        "Empati"
+      ],
+      "explanation": "Turk tilida «hamdardlik o‘rnatmoq, o‘zini birovning o‘rniga qo‘yib ko‘rmoq» iborasi «empati kurmak» fe’li bilan tuziladi («empati yapmak» emas!).",
+      "explanationRu": "Устойчивая турецкая коллокация — «empati kurmak» (проявлять эмпатию), а не *empati yapmak*.",
+      "wrongFeedback": "«kurmak» fe’li bilan birikib «hamdardlik o‘rnatmoq» ma’nosini beruvchi psixologiya atamasini yozing: empati.",
+      "wrongFeedbackRu": "Впишите психологический термин, сочетающийся с глаголом «kurmak»: empati."
+    },
+    "freePrompt": {
+      "id": "q_tr_b2_24_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 150,
+      "text": "Psixologiya va ta’lim fanlari bo‘yicha tinglagan universitet ma’ruzangiz yuzasidan kamida 150 so‘zlik turkcha tahliliy seminar xulosasi («Akademik Ders Değerlendirmesi: Bilişsel Yük, Motivasyon ve Etkin Öğrenme») yozing. Matnda quyidagilarni tabiiy birlashtiring: 1) kamida 6 ta dars atamasi (`bilişsel yük`, `kısa süreli bellek`, `uzun süreli bellek`, `dikkat dağınıklığı`, `not tutma tekniği`, `erteleme davranışı`, `performans kaygısı`, `öz yeterlilik`, `etkin öğrenme`, `ezberci eğitim`, `kapsayıcı eğitim`, `rehberlik`, `pekiştirme`); 2) kamida bitta shaxssiz majhul (`ulaşılmaz / katılınır / odaklanılmaz`) va bitta ikki karra orttirma (`ezberlettirilmek / uygulattırılmak`); 3) B2 bog‘lovchilari (`her ne kadar ... -sa da`, `ne var ki`, `oysaki`, `buna karşılık`, `-dığı takdirde`) va kamida bitta aniq foizli dalil.",
+      "textRu": "Напишите на турецком языке аналитическое резюме прослушанной университетской лекции («Akademik Ders Değerlendirmesi: Bilişsel Yük, Motivasyon ve Etkin Öğrenme») объёмом не менее 150 слов. Включите: 1) минимум 6 терминов урока (`bilişsel yük`, `kısa/uzun süreli bellek`, `dikkat dağınıklığı`, `not tutma tekniği`, `erteleme davranışı`, `performans kaygısı`, `etkin öğrenme`, `rehberlik`); 2) минимум один безличный пассив и один двойной каузатив; 3) союзы B2 (`her ne kadar ... -sa da`, `ne var ki`, `oysaki`, `buna karşılık`, `-dığı takdirde`) и хотя бы один процентный факт.",
+      "contextSnippet": "Qolip: Bugünkü amfi dersinde ele alınan ... araştırması, bilişsel yük ile kalıcı öğrenme arasındaki ilişkiyi ... | Her ne kadar ezberci eğitim ... | Ne var ki ... | Oysaki ... | Buna karşılık ... uygulandığı takdirde ...",
+      "sampleResponse": "Bugün eğitim psikolojisi amfisinde dinlediğimiz ders, bilişsel yük yönetimi ile akademik başarı arasındaki doğrudan ilişkiyi çarpıcı verilerle ortaya koydu. Paylaşılan araştırmaya göre ders sırasında telefon bildirimleriyle dikkat dağınıklığı yaşayan öğrencilerin uzun süreli belleğe aktardığı bilgi oranı yüzde otuz bir düşerken yapılandırılmış bir not tutma tekniği uygulayanların kalıcı öğrenme düzeyi yüzde kırk altı artmaktadır. Her ne kadar geleneksel ezberci eğitim modeli öğrencilere yoğun kavram listeleri ezberlettirildiğinde kısa vadede sınav puanı sağlıyormuş gibi algılansa da bu yaklaşım hızla zihinsel yorgunluğa yol açmaktadır.\n\nNe var ki öğrenme sürecindeki engeller yalnızca zihinsel kapasiteyle sınırlı değildir. Dinlediğimiz bulgular, yoğun erteleme davranışı gösteren gençlerin yüzde elli sekizinde asıl nedenin tembellik değil yüksek performans kaygısı ve düşük öz yeterlilik algısı olduğunu kanıtlamaktadır. Oysaki bu kaygı görmezden gelindiğinde erteleme bir savunma mekanizmasına dönüşüp öz saygıyı zedeler; amfide yalnızca pasif biçimde dinlenerek de sağlıklı bir güdülenmeye ulaşılmaz. Buna karşılık öğretmenler öğrencilerle empati kurup olumlu pekiştirme kullandığında ve alternatif ölçme ve değerlendirme yöntemleri uygulattırıldığında derse çok daha gönüllü katılınır. Kapsayıcı eğitim anlayışı ile okul rehberlik servisinin desteği birleştirildiği takdirde, öğrenciler hem yeni bilgileri kolayca anlamlandırıp içselleştirecek hem de psikolojik sağlamlık ve yaşam boyu öğrenme becerisi kazanacaktır.",
+      "rubricCriteria": [
+        {
+          "id": "b2_24_w_c1",
+          "labelUz": "Kamida 150 ta turkcha so‘z va tizimli ma’ruza tahlili tuzilmasi (asosiy tezis va raqamlar → kognitiv muammo → psixologik omillar → pedagogik yechim)",
+          "labelRu": "Минимум 150 турецких слов и чёткая структура аналитического резюме лекции"
+        },
+        {
+          "id": "b2_24_w_c2",
+          "labelUz": "Kamida 6 ta psixologiya va ta’lim atamasi (`bilişsel yük`, `not tutma tekniği`, `erteleme davranışı`, `performans kaygısı`, `öz yeterlilik`, `kapsayıcı eğitim`, `rehberlik`) to‘g‘ri qo‘llangan",
+          "labelRu": "Точно употреблены не менее 6 терминов психологии и педагогики из словаря урока"
+        },
+        {
+          "id": "b2_24_w_c3",
+          "labelUz": "Shaxssiz majhul (`ulaşılmaz`, `katılınır`), ikki karra orttirma (`ezberlettirildiğinde`, `uygulattırıldığında`) va to‘g‘ri kollokatsiya (`empati kurmak`) ishlatilgan",
+          "labelRu": "Применены безличный пассив, двойной каузатив и верные академические коллокации (`empati kurmak`)"
+        },
+        {
+          "id": "b2_24_w_c4",
+          "labelUz": "B2 bog‘lovchilari (`her ne kadar ... -sa da`, `ne var ki`, `oysaki`, `buna karşılık`, `-dığı takdirde`) va aniq foizli dalillar uyg‘un joylashtirilgan",
+          "labelRu": "Органично использованы союзы уровня B2 и конкретные процентные показатели из лекции"
+        }
+      ],
+      "explanation": "Namunaviy matnda 185 dan ortiq turkcha so‘z ichida ma’ruza statistikasi (31%, 46%, 58%), psixologiya va pedagogika atamalari, ikki karra orttirma («ezberlettirildiğinde», «uygulattırıldığında»), shaxssiz majhul («ulaşılmaz», «katılınır») hamda B2 bog‘lovchilari uyg‘un birlashtirilgan.",
+      "explanationRu": "В образце объёмом более 185 слов гармонично соединены числовые данные лекции, профильная терминология, двойной каузатив, безличный пассив и союзы уровня B2."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b2_24_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba «Maktabning psixologik maslahat xizmati imtihon xavotiri va ishni keyinga surish odatidan qiynalayotgan o‘quvchilar bilan empatiya o‘rnatib, ularning darsga diqqat jamlashiga ko‘maklashdi» gapini turkchaga o‘girishda soxta do‘st va kollokatsiya xatolariga yo‘l qo‘ydi. To‘g‘ri turkcha variantni tanlang:",
+      "textRu": "Учащийся допустил ошибки ложных друзей и коллокаций при переводе фразы «Школьная служба психолого-педагогического консультирования проявила эмпатию к ученикам, испытывающим экзаменационную тревогу и прокрастинацию, и помогла им сосредоточиться на учёбе». Выберите верный турецкий вариант:",
+      "sentenceWithError": "Okulun yöneticilik servisi, sınav kederi ve erken davranışı yaşayan öğrencilerle empati yaparak onların derse odaklanmalarına destek verdi.",
+      "options": [
+        "Okulun rehberlik servisi, performans kaygısı ve erteleme davranışı yaşayan öğrencilerle empati kurarak onların derse odaklanmalarına destek verdi.",
+        "Okulun rehberlik müdürlüğü, sınav kederi ve erken davranışı yaşayan öğrencilerle empati yaparak onların derste odaklanmalarına destek verdi.",
+        "Okulun yöneticilik servisi, sosyal kederi ve erteleme davranışı yaşayan öğrencilere empati kurarak onların dersi odaklanmalarına destek verdi.",
+        "Okulun liderlik servisi, performans üzüntüsü ve koşullanma davranışı yaşayan öğrencilerle empati tutarak onların dersten odaklanmalarına destek verdi."
+      ],
+      "correctIndex": 0,
+      "explanation": "1) Psixologik-pedagogik maslahat xizmati = «rehberlik servisi» («yöneticilik» emas!); 2) imtihon xavotiri = «performans kaygısı» («keder» emas!); 3) ishni keyinga surish odati = «erteleme davranışı» («erken» emas!); 4) «biriyle empati kurmak» va «derse odaklanmak» (-a).",
+      "explanationRu": "1) Служба консультирования — «rehberlik servisi»; 2) тревога перед оценкой — «performans kaygısı»; 3) прокрастинация — «erteleme davranışı»; 4) верные коллокации — «empati kurmak» и «derse odaklanmak» (-a).",
+      "explanations": [
+        "To‘g‘ri! «rehberlik servisi», «performans kaygısı», «erteleme davranışı», «empati kurarak» va «derse odaklanmalarına» 100% to‘g‘ri.",
+        "«sınav kederi», «erken davranışı», «empati yapmak» va «derste odaklanmak» xatolari saqlanib qolgan.",
+        "«yöneticilik servisi», «sosyal kederi» va «dersi odaklanmak» (tushum kelishigi) noto‘g‘ri.",
+        "«liderlik servisi», «performans üzüntüsü», «empati tutmak» va «dersten odaklanmak» g‘ayritabiiy va xato."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b2_24_001",
+      "lemma": "psikoloji",
+      "pos": "isim",
+      "uz": "psixologiya, ruhshunoslik",
+      "ru": "психология",
+      "exampleTr": "Bugünkü konferans, gelişim psikolojisi alanında ergenlik dönemindeki karar verme süreçlerini ele alıyor.",
+      "exampleUz": "Bugungi konferensiya rivojlanish psixologiyasi sohasida o‘smirlik davridagi qaror qabul qilish jarayonlarini ko‘rib chiqadi.",
+      "exampleRu": "Сегодняшняя конференция посвящена процессам принятия решений в подростковом возрасте в рамках психологии развития.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_002",
+      "lemma": "bilişsel",
+      "pos": "sıfat",
+      "uz": "kognitiv, idrokka oid",
+      "ru": "когнитивный, познавательный",
+      "exampleTr": "İki dil bilmenin ilerleyen yaşlarda bilişsel esnekliği koruduğu pek çok deneysel çalışmada gösterilmiştir.",
+      "exampleUz": "Ikki tilni bilish keksa yoshda ham kognitiv moslashuvchanlikni saqlab qolishi ko‘plab tajribaviy tadqiqotlarda isbotlangan.",
+      "exampleRu": "Во многих экспериментальных исследованиях показано, что владение двумя языками сохраняет когнитивную гибкость в пожилом возрасте.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_003",
+      "lemma": "bilişsel yük",
+      "pos": "tamlama",
+      "uz": "kognitiv yuklama, aqliy zo‘riqish",
+      "ru": "когнитивная нагрузка",
+      "exampleTr": "Bir derste aynı anda çok fazla yeni kural sunmak, öğrencilerin bilişsel yükünü artırarak öğrenmeyi zorlaştırır.",
+      "exampleUz": "Bir darsda bir vaqtning o‘zida haddan ortiq yangi qoida berish o‘quvchilarning kognitiv yuklamasini oshirib, o‘zlashtirishni qiyinlashtiradi.",
+      "exampleRu": "Подача слишком большого числа новых правил за один урок увеличивает когнитивную нагрузку учеников и затрудняет усвоение.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_004",
+      "lemma": "algı",
+      "pos": "isim",
+      "uz": "idrok, qabul qilish",
+      "ru": "восприятие",
+      "exampleTr": "İnsanların geçmiş deneyimleri, aynı toplumsal olayı farklı algı biçimleriyle yorumlamalarına yol açar.",
+      "exampleUz": "Odamlarning o‘tmishdagi tajribalari ayni bir ijtimoiy hodisani turlicha idrok etib talqin qilishlariga sabab bo‘ladi.",
+      "exampleRu": "Прошлый опыт людей приводит к тому, что одно и то же социальное событие интерпретируется через разные формы восприятия.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_005",
+      "lemma": "algılamak",
+      "pos": "fiil",
+      "uz": "idrok etmoq, anglamoq",
+      "ru": "воспринимать, осознавать",
+      "exampleTr": "Konuşmacı, yapıcı geri bildirimi kişisel bir eleştiri gibi algılamamak gerektiğini özellikle vurguladı.",
+      "exampleUz": "Ma’ruzachi konstruktiv fikr-mulohazani shaxsiy tanqid sifatida qabul qilmaslik kerakligini alohida ta’kidladi.",
+      "exampleRu": "Докладчик особо подчеркнул, что конструктивную обратную связь не следует воспринимать как личную критику.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_006",
+      "lemma": "bellek",
+      "pos": "isim",
+      "uz": "xotira",
+      "ru": "память",
+      "exampleTr": "Düzenli uyku, gün içinde edinilen bilgilerin bellek sisteminde kalıcı biçimde yerleşmesini destekler.",
+      "exampleUz": "Muntazam uyqu kun davomida olingan bilimlarning xotira tizimida mustahkam o‘rnashishiga yordam beradi.",
+      "exampleRu": "Регулярный сон способствует прочному закреплению полученных за день знаний в системе памяти.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_007",
+      "lemma": "kısa süreli bellek",
+      "pos": "tamlama",
+      "uz": "qisqa muddatli xotira",
+      "ru": "кратковременная память",
+      "exampleTr": "Kısa süreli bellek, aynı anda yalnızca sınırlı sayıda bilgi parçasını birkaç saniye boyunca tutabilir.",
+      "exampleUz": "Qisqa muddatli xotira bir vaqtning o‘zida faqat cheklangan miqdordagi axborot bo‘laklarini bir necha soniya saqlay oladi.",
+      "exampleRu": "Кратковременная память способна одновременно удерживать лишь ограниченное число фрагментов информации в течение нескольких секунд.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_008",
+      "lemma": "uzun süreli bellek",
+      "pos": "tamlama",
+      "uz": "uzoq muddatli xotira",
+      "ru": "долговременная память",
+      "exampleTr": "Aralıklı tekrar yöntemi, yeni sözcüklerin uzun süreli belleğe aktarılmasında son derece etkilidir.",
+      "exampleUz": "Oraliq takrorlash usuli yangi so‘zlarning uzoq muddatli xotiraga o‘tishida nihoyatda samaralidir.",
+      "exampleRu": "Метод интервального повторения чрезвычайно эффективен для перевода новых слов в долговременную память.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_009",
+      "lemma": "dikkat dağınıklığı",
+      "pos": "tamlama",
+      "uz": "diqqat tarqoqligi, chalg‘ish",
+      "ru": "рассеянность внимания",
+      "exampleTr": "Sürekli gelen telefon bildirimleri, üniversite öğrencileri arasında ciddi bir dikkat dağınıklığına neden oluyor.",
+      "exampleUz": "Uzluksiz kelayotgan telefon bildirishnomalari universitet talabalari orasida jiddiy diqqat tarqoqligiga sabab bo‘lmoqda.",
+      "exampleRu": "Постоянные уведомления на телефоне вызывают серьёзную рассеянность внимания среди студентов университетов.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_010",
+      "lemma": "odaklanmak",
+      "pos": "fiil",
+      "uz": "diqqatini jamlamoq, e’tibor qaratmoq",
+      "ru": "сосредоточиться, сфокусироваться",
+      "exampleTr": "Uzun bir akademik dersi dinlerken ana kavramlara odaklanmak, gereksiz ayrıntılarda kaybolmayı önler.",
+      "exampleUz": "Uzun akademik ma’ruzani tinglaganda asosiy tushunchalarga diqqatni jamlash ortiqcha tafsilotlarda adashib qolishning oldini oladi.",
+      "exampleRu": "Фокусировка на ключевых понятиях при прослушивании длинной академической лекции помогает не потеряться в лишних деталях.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_011",
+      "lemma": "güdülenme",
+      "pos": "isim",
+      "uz": "motivatsiya, ichki undov",
+      "ru": "мотивация, побуждение",
+      "exampleTr": "Eğitim psikologlarına göre öğrencinin derse katılımını belirleyen en güçlü etkenlerden biri güdülenmedir.",
+      "exampleUz": "Ta’lim psixologlarining fikricha, o‘quvchining darsdagi faolligini belgilovchi eng kuchli omillardan biri motivatsiyadir.",
+      "exampleRu": "По мнению психологов образования, одним из самых сильных факторов вовлечённости ученика в урок является мотивация.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_012",
+      "lemma": "içsel motivasyon",
+      "pos": "tamlama",
+      "uz": "ichki motivatsiya",
+      "ru": "внутренняя мотивация",
+      "exampleTr": "Merak duygusundan beslenen içsel motivasyon, dışarıdan verilen ödüllere kıyasla çok daha kalıcı öğrenme sağlar.",
+      "exampleUz": "Qiziqish tuyg‘usidan oziqlanadigan ichki motivatsiya tashqaridan beriladigan mukofotlarga qaraganda ancha barqaror bilim olishni ta’minlaydi.",
+      "exampleRu": "Внутренняя мотивация, питаемая любознательностью, обеспечивает гораздо более устойчивое обучение по сравнению с внешним вознаграждением.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_013",
+      "lemma": "empati",
+      "pos": "isim",
+      "uz": "empatiya, hamdardlik hissi",
+      "ru": "эмпатия, сопереживание",
+      "exampleTr": "Erken çocukluk döneminde hikâye okuma etkinlikleri, çocukların empati becerilerini belirgin biçimde geliştirir.",
+      "exampleUz": "Erta bolalik davrida ertak va hikoya o‘qish mashg‘ulotlari bolalarning empatiya ko‘nikmalarini sezilarli darajada rivojlantiradi.",
+      "exampleRu": "Занятия по чтению рассказов в раннем детстве заметно развивают у детей навыки эмпатии.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_014",
+      "lemma": "empati kurmak",
+      "pos": "fiil",
+      "uz": "o‘zini birovning o‘rniga qo‘yib ko‘rmoq, hamdard bo‘lmoq",
+      "ru": "проявлять эмпатию, ставить себя на место другого",
+      "exampleTr": "Aile danışmanları, ergenlerle empati kurabildiklerinde kuşaklar arası iletişim çatışmalarını çok daha yapıcı biçimde çözebilir.",
+      "exampleUz": "Oila maslahatchilari o‘smirlar holatini tushunib empatiya o‘rnata olganlarida avlodlararo muloqot ziddiyatlarini ancha konstruktiv hal qila oladi.",
+      "exampleRu": "Когда семейные консультанты умеют проявлять эмпатию к подросткам, они гораздо конструктивнее разрешают конфликты между поколениями.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_015",
+      "lemma": "duygu düzenleme",
+      "pos": "tamlama",
+      "uz": "his-tuyg‘ularni boshqarish",
+      "ru": "эмоциональная регуляция",
+      "exampleTr": "Duygu düzenleme becerisi gelişmiş bireyler, yoğun stres altında bile soğukkanlı kararlar alabilir.",
+      "exampleUz": "His-tuyg‘ularini boshqarish ko‘nikmasi rivojlangan insonlar kuchli stress ostida ham bosiq qarorlar qabul qila oladi.",
+      "exampleRu": "Люди с развитым навыком эмоциональной регуляции способны принимать хладнокровные решения даже в условиях сильного стресса.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_016",
+      "lemma": "öz yeterlilik",
+      "pos": "tamlama",
+      "uz": "o‘z kuchiga va qobiliyatiga ishonch (self-efficacy)",
+      "ru": "самоэффективность, вера в собственные силы",
+      "exampleTr": "Zorlu bir görevi başarıyla tamamlamak, öğrencinin akademik öz yeterlilik inancını gözle görülür biçimde yükseltir.",
+      "exampleUz": "Murakkab topshiriqni muvaffaqiyatli bajarish o‘quvchining akademik imkoniyatlariga bo‘lgan ishonchini yaqqol oshiradi.",
+      "exampleRu": "Успешное выполнение сложного задания заметно повышает веру ученика в собственную академическую эффективность.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_017",
+      "lemma": "öz saygı",
+      "pos": "tamlama",
+      "uz": "o‘zini hurmat qilish, o‘ziga baho berish",
+      "ru": "самоуважение, самооценка",
+      "exampleTr": "Çocuklukta sürekli başkalarıyla kıyaslanmak, bireyin öz saygı gelişimini olumsuz yönde etkileyebilir.",
+      "exampleUz": "Bolalikda doimiy ravishda boshqalar bilan taqqoslanish shaxsning o‘zini hurmat qilish hissining rivojlanishiga salbiy ta’sir ko‘rsatishi mumkin.",
+      "exampleRu": "Постоянное сравнение с другими в детстве может негативно сказаться на формировании самоуважения личности.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_018",
+      "lemma": "bilinç",
+      "pos": "isim",
+      "uz": "ong, shuur",
+      "ru": "сознание",
+      "exampleTr": "Davranış bilimcileri, alışkanlıkların zamanla bilinç düzeyinden otomatik tepkilere nasıl dönüştüğünü araştırıyor.",
+      "exampleUz": "Xulq-atvor fanlari olimlari odatlar vaqt o‘tishi bilan ong darajasidan avtomatik reaksiyalarga qanday aylanishini o‘rganmoqda.",
+      "exampleRu": "Исследователи поведения изучают, как привычки со временем переходят с уровня сознания в автоматические реакции.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_019",
+      "lemma": "bilinçaltı",
+      "pos": "isim",
+      "uz": "ongosti",
+      "ru": "подсознание",
+      "exampleTr": "Derste profesör, günlük tercihlerimizin bir bölümünün bilinçaltı çağrışımlarla şekillendiğini örneklerle açıkladı.",
+      "exampleUz": "Ma’ruzada professor kundalik tanlovlarimizning bir qismi ongosti assotsiatsiyalar orqali shakllanishini misollar bilan tushuntirdi.",
+      "exampleRu": "На лекции профессор на примерах объяснил, что часть наших повседневных выборов формируется под влиянием подсознательных ассоциаций.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_020",
+      "lemma": "dürtü",
+      "pos": "isim",
+      "uz": "ichki turtki, impuls",
+      "ru": "импульс, побуждение, влечение",
+      "exampleTr": "İnsanlar anlık dürtülerini kontrol edebildiklerinde uzun vadeli hedeflerine ulaşma şansları artar.",
+      "exampleUz": "Insonlar lahzalik ichki turtkilarini nazorat qila olganlarida uzoq muddatli maqsadlariga erishish ehtimoli ortadi.",
+      "exampleRu": "Когда люди умеют контролировать сиюминутные импульсы, их шансы достичь долгосрочных целей возрастают.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_021",
+      "lemma": "dürtüsel",
+      "pos": "sıfat",
+      "uz": "impulsiv, o‘ylamay qilinadigan",
+      "ru": "импульсивный",
+      "exampleTr": "Çevrim içi alışveriş sitelerinin zaman sayacı kullanması, tüketicilerde dürtüsel satın alma davranışını tetikliyor.",
+      "exampleUz": "Onlayn savdo saytlarining vaqt hisoblagichidan foydalanishi iste’molchilarda o‘ylamay xarid qilish xulqini qo‘zg‘atadi.",
+      "exampleRu": "Использование таймеров обратного отсчёта в интернет-магазинах провоцирует у потребителей импульсивное покупательское поведение.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_022",
+      "lemma": "koşullanma",
+      "pos": "isim",
+      "uz": "shartlanish (psixologiyada shartli refleks hosil bo‘lishi)",
+      "ru": "обусловливание, выработка условного рефлекса",
+      "exampleTr": "Klasik koşullanma kuramı, belirli bir sesin veya görüntünün zamanla güçlü bir duygusal tepki doğurabileceğini anlatır.",
+      "exampleUz": "Klassik shartlanish nazariyasi muayyan bir tovush yoki tasvir vaqt o‘tishi bilan kuchli hissiy reaksiya uyg‘otishi mumkinligini tushuntiradi.",
+      "exampleRu": "Теория классического обусловливания объясняет, как определённый звук или образ со временем может вызывать сильную эмоциональную реакцию.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_023",
+      "lemma": "bilişsel çelişki",
+      "pos": "tamlama",
+      "uz": "kognitiv dissonans (fikr va amal ziddiyati)",
+      "ru": "когнитивный диссонанс",
+      "exampleTr": "Sağlıklı yaşamanın önemini bildiği hâlde zararlı alışkanlıklarını sürdüren birey bilişsel çelişki yaşar.",
+      "exampleUz": "Sog‘lom turmush tarzining muhimligini bilgani holda zararli odatlarini davom ettiradigan inson kognitiv dissonansni boshdan kechiradi.",
+      "exampleRu": "Человек, осознающий важность здорового образа жизни, но продолжающий вредные привычки, испытывает когнитивный диссонанс.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_024",
+      "lemma": "kalıp yargı",
+      "pos": "tamlama",
+      "uz": "stereotip, qoliplashgan qarash",
+      "ru": "стереотип, шаблонное суждение",
+      "exampleTr": "Kültürler arası temas arttıkça farklı gruplara yönelik kalıp yargıların zamanla zayıfladığı gözlemleniyor.",
+      "exampleUz": "Madaniyatlararo muloqot ortgani sari turli guruhlarga nisbatan qoliplashgan qarashlar vaqt o‘tishi bilan susayib borishi kuzatilmoqda.",
+      "exampleRu": "По мере расширения межкультурных контактов наблюдается постепенное ослабление стереотипов в отношении различных групп.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_025",
+      "lemma": "travma",
+      "pos": "isim",
+      "uz": "ruhiy jarohat, travma",
+      "ru": "травма (психологическая)",
+      "exampleTr": "Doğal afet sonrasında çocuklar için düzenlenen oyun atölyeleri, travma etkilerinin hafifletilmesine yardımcı olur.",
+      "exampleUz": "Tabiiy ofatdan so‘ng bolalar uchun tashkil etilgan o‘yin mashg‘ulotlari ruhiy jarohat ta’sirini yumshatishga yordam beradi.",
+      "exampleRu": "Игровые мастерские для детей после стихийного бедствия помогают смягчить последствия психологической травмы.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_026",
+      "lemma": "psikolojik sağlamlık",
+      "pos": "tamlama",
+      "uz": "ruhiy barqarorlik, psixologik chidamlilik",
+      "ru": "психологическая устойчивость (резильентность)",
+      "exampleTr": "Güçlü sosyal destek ağına sahip bireylerin kriz dönemlerinde psikolojik sağlamlık düzeyi daha yüksektir.",
+      "exampleUz": "Kuchli ijtimoiy qo‘llab-quvvatlash muhitiga ega insonlarning inqiroz davrlarida psixologik chidamlilik darajasi yuqoriroq bo‘ladi.",
+      "exampleRu": "У людей с надёжной сетью социальной поддержки уровень психологической устойчивости в кризисные периоды выше.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_027",
+      "lemma": "sosyal kaygı",
+      "pos": "tamlama",
+      "uz": "ijtimoiy xavotir, odamlar oldida hayajonlanish",
+      "ru": "социальная тревожность",
+      "exampleTr": "Sosyal kaygı yaşayan öğrenciler, kalabalık seminerlerde söz almakta ve fikirlerini paylaşmakta güçlük çekebilir.",
+      "exampleUz": "Ijtimoiy xavotirni boshdan kechiruvchi talabalar gavjum seminarlarda so‘z olish va fikrlarini aytishda qiynalishi mumkin.",
+      "exampleRu": "Студенты с социальной тревожностью могут испытывать трудности при выступлении и обмене мнениями на многолюдных семинарах.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_028",
+      "lemma": "performans kaygısı",
+      "pos": "tamlama",
+      "uz": "natija ko‘rsatish xavotiri, imtihon hayajoni",
+      "ru": "тревога перед оценкой / выступлением",
+      "exampleTr": "Sınav öncesi nefes egzersizleri yapmak, yüksek performans kaygısını kontrol altına almada pratik bir yöntemdir.",
+      "exampleUz": "Imtihondan oldin nafas mashqlarini bajarish yuqori darajadagi hayajonni jilovlashda amaliy usuldir.",
+      "exampleRu": "Дыхательные упражнения перед экзаменом являются практичным способом взять под контроль сильную тревогу перед испытанием.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_029",
+      "lemma": "erteleme davranışı",
+      "pos": "tamlama",
+      "uz": "ishni keyinga surish odati, prokrastinatsiya",
+      "ru": "прокрастинация, склонность к откладыванию дел",
+      "exampleTr": "Uzmanlara göre erteleme davranışı çoğu zaman tembellikten değil başarısız olma korkusundan kaynaklanır.",
+      "exampleUz": "Mutaxassislarning fikricha, ishni ortga surish odati ko‘pincha dangasalikdan emas, balki muvaffaqiyatsizlik qo‘rquvidan kelib chiqadi.",
+      "exampleRu": "По мнению специалистов, прокрастинация чаще всего вызвана не ленью, а страхом перед неудачей.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_030",
+      "lemma": "zihinsel yorgunluk",
+      "pos": "tamlama",
+      "uz": "aqliy charchoq",
+      "ru": "умственная усталость",
+      "exampleTr": "Ara vermeden dört saat ders çalışmak zihinsel yorgunluğa yol açar ve okuduğunu anlama oranını düşürür.",
+      "exampleUz": "Tanaffussiz to‘rt soat dars qilish aqliy charchoqqa olib keladi va o‘qiganini tushunish darajasini pasaytiradi.",
+      "exampleRu": "Четыре часа учёбы без перерыва ведут к умственной усталости и снижают уровень понимания прочитанного.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_031",
+      "lemma": "ruh sağlığı",
+      "pos": "tamlama",
+      "uz": "ruhiy salomatlik",
+      "ru": "психическое здоровье",
+      "exampleTr": "Üniversitelerin öğrencilere ücretsiz danışmanlık sunması, kampüste ruh sağlığı bilincini güçlendiriyor.",
+      "exampleUz": "Universitetlarning talabalarga bepul maslahat xizmatlarini taqdim etishi kampusda ruhiy salomatlik madaniyatini mustahkamlaydi.",
+      "exampleRu": "Предоставление университетами бесплатных консультаций студентам укрепляет культуру заботы о психическом здоровье в кампусе.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_032",
+      "lemma": "savunma mekanizması",
+      "pos": "tamlama",
+      "uz": "psixologik himoya mexanizmi",
+      "ru": "защитный механизм (психики)",
+      "exampleTr": "Hatasını kabul etmek yerine sürekli dış koşulları suçlamak, psikolojide sık rastlanan bir savunma mekanizmasıdır.",
+      "exampleUz": "Xatosini tan olish o‘rniga doim tashqi sharoitlarni ayblash psixologiyada tez-tez uchraydigan himoya mexanizmidir.",
+      "exampleRu": "Постоянное обвинение внешних обстоятельств вместо признания собственной ошибки — распространённый в психологии защитный механизм.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_033",
+      "lemma": "içselleştirmek",
+      "pos": "fiil",
+      "uz": "ich-ichidan qabul qilmoq, o‘zlashtirib singdirmoq",
+      "ru": "интернализировать, глубоко усвоить",
+      "exampleTr": "Öğrenciler bir etik ilkeyi yalnızca ezberlemek yerine gerçek örnekler üzerinden tartıştıklarında daha kolay içselleştirir.",
+      "exampleUz": "Talabalar biror axloqiy tamoyilni shunchaki yodlash o‘rniga hayotiy misollar orqali muhokama qilganlarida uni osonroq singdiradi.",
+      "exampleRu": "Студенты легче глубоко усваивают этический принцип, когда обсуждают его на реальных примерах, а не просто заучивают.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_034",
+      "lemma": "duyarlılık",
+      "pos": "isim",
+      "uz": "sezgirlik, befarq bo‘lmaslik",
+      "ru": "чуткость, восприимчивость, неравнодушие",
+      "exampleTr": "Okul projeleri sayesinde öğrencilerin çevre ve toplumsal sorunlara karşı duyarlılığı belirgin biçimde arttı.",
+      "exampleUz": "Maktab loyihalari tufayli o‘quvchilarning ekologiya va ijtimoiy muammolarga nisbatan sezgirligi yaqqol ortdi.",
+      "exampleRu": "Благодаря школьным проектам чуткость учащихся к экологическим и социальным проблемам заметно возросла.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_035",
+      "lemma": "akran baskısı",
+      "pos": "tamlama",
+      "uz": "tengdoshlar bosimi",
+      "ru": "давление сверстников",
+      "exampleTr": "Ergenlik dönemindeki gençler, akran baskısı nedeniyle kendi değerleriyle çelişen kararlar almaya eğilimli olabilir.",
+      "exampleUz": "O‘smirlik davridagi yoshlar tengdoshlar bosimi tufayli o‘z qadriyatlariga zid qarorlar qabul qilishga moyil bo‘lishi mumkin.",
+      "exampleRu": "Подростки из-за давления сверстников могут быть склонны принимать решения, противоречащие их собственным ценностям.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_036",
+      "lemma": "sosyal öğrenme",
+      "pos": "tamlama",
+      "uz": "ijtimoiy o‘rganish (kuzatish orqali o‘rganish)",
+      "ru": "социальное научение",
+      "exampleTr": "Sosyal öğrenme kuramına göre çocuklar yeni davranışların büyük kısmını çevrelerindeki yetişkinleri gözlemleyerek edinir.",
+      "exampleUz": "Ijtimoiy o‘rganish nazariyasiga ko‘ra, bolalar yangi xatti-harakatlarning katta qismini atrofdagi kattalarni kuzatish orqali o‘zlashtiradi.",
+      "exampleRu": "Согласно теории социального научения, дети усваивают большую часть новых моделей поведения, наблюдая за окружающими взрослыми.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_037",
+      "lemma": "pedagoji",
+      "pos": "isim",
+      "uz": "pedagogika",
+      "ru": "педагогика",
+      "exampleTr": "Çağdaş pedagoji yaklaşımları, öğrenciyi pasif dinleyici olmaktan çıkarıp sürecin merkezine yerleştirmeyi amaçlar.",
+      "exampleUz": "Zamonaviy pedagogika yondashuvlari o‘quvchini passiv tinglovchilikdan chiqarib, ta’lim jarayonining markaziga qo‘yishni maqsad qiladi.",
+      "exampleRu": "Современные педагогические подходы стремятся вывести ученика из роли пассивного слушателя и поставить его в центр учебного процесса.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_038",
+      "lemma": "eğitim bilimleri",
+      "pos": "tamlama",
+      "uz": "ta’lim fanlari, pedagogika fanlari",
+      "ru": "педагогические науки, науки об образовании",
+      "exampleTr": "Eğitim bilimleri fakültesinde verilen seminerler, geleceğin öğretmenlerini sınıf içi zorluklara hazırlıyor.",
+      "exampleUz": "Ta’lim fanlari fakultetida o‘tiladigan seminarlar bo‘lajak o‘qituvchilarni sinfdagi qiyinchiliklarga tayyorlaydi.",
+      "exampleRu": "Семинары на факультете педагогических наук готовят будущих учителей к реальным трудностям работы в классе.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_039",
+      "lemma": "öğrenme süreci",
+      "pos": "tamlama",
+      "uz": "o‘qish-o‘rganish jarayoni",
+      "ru": "процесс обучения",
+      "exampleTr": "Öğrenme süreci boyunca yapılan hatalar bir başarısızlık değil gelişim için değerli birer veri olarak görülmelidir.",
+      "exampleUz": "O‘rganish jarayonida yo‘l qo‘yilgan xatolar muvaffaqiyatsizlik emas, balki rivojlanish uchun qimmatli ma’lumot sifatida ko‘rilishi kerak.",
+      "exampleRu": "Ошибки в процессе обучения следует рассматривать не как неудачу, а как ценные данные для дальнейшего развития.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_040",
+      "lemma": "etkin öğrenme",
+      "pos": "tamlama",
+      "uz": "faol ta’lim, interaktiv o‘rganish",
+      "ru": "активное обучение",
+      "exampleTr": "Tartışma, deney ve vaka analizine dayanan etkin öğrenme yöntemleri öğrencilerin derse ilgisini canlı tutar.",
+      "exampleUz": "Muhokama, tajriba va keys tahliliga asoslangan faol o‘rganish usullari o‘quvchilarning darsga qiziqishini saqlab turadi.",
+      "exampleRu": "Методы активного обучения, основанные на дискуссиях, экспериментах и разборе кейсов, поддерживают живой интерес учащихся к уроку.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_041",
+      "lemma": "kalıcı öğrenme",
+      "pos": "tamlama",
+      "uz": "mustahkam / uzoq saqlanadigan o‘zlashtirish",
+      "ru": "прочное (устойчивое) усвоение знаний",
+      "exampleTr": "Yeni bilginin günlük yaşamla ilişkilendirilmesi, sınav sonrası unutulmayan kalıcı öğrenmeyi mümkün kılar.",
+      "exampleUz": "Yangi bilimning kundalik hayot bilan bog‘lanishi imtihondan keyin unutilmaydigan mustahkam o‘zlashtirishni ta’minlaydi.",
+      "exampleRu": "Связывание новых знаний с повседневной жизнью делает возможным прочное усвоение, которое не стирается после экзамена.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_042",
+      "lemma": "ezberci eğitim",
+      "pos": "tamlama",
+      "uz": "yodlatishga asoslangan ta’lim",
+      "ru": "обучение, основанное на зубрёжке",
+      "exampleTr": "Eleştirel düşünmeyi geri planda bırakan ezberci eğitim modeli, hızla değişen meslek dünyasında yetersiz kalmaktadır.",
+      "exampleUz": "Tanqidiy fikrlashni ortga suradigan yodlatishga asoslangan ta’lim modeli tez o‘zgarayotgan kasblar dunyosida yetarli bo‘lmay qolmoqda.",
+      "exampleRu": "Модель обучения, основанная на зубрёжке и отодвигающая критическое мышление на второй план, оказывается несостоятельной в быстро меняющемся мире профессий.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_043",
+      "lemma": "ölçme ve değerlendirme",
+      "pos": "tamlama",
+      "uz": "bilimni o‘lchash va baholash",
+      "ru": "измерение и оценивание (в образовании)",
+      "exampleTr": "Adil bir ölçme ve değerlendirme sistemi, yalnızca sonucu değil dönem boyunca gösterilen ilerlemeyi de dikkate alır.",
+      "exampleUz": "Adolatli baholash tizimi faqat yakuniy natijani emas, balki semestr davomida erishilgan o‘sishni ham inobatga oladi.",
+      "exampleRu": "Справедливая система измерения и оценивания учитывает не только итоговый результат, но и прогресс в течение всего семестра.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_044",
+      "lemma": "kazanım",
+      "pos": "isim",
+      "uz": "o‘quv natijasi, egallangan ko‘nikma",
+      "ru": "образовательный результат, достижение, приобретённый навык",
+      "exampleTr": "Ders planının başında her üniteye ait temel kazanımlar açık ve ölçülebilir ifadelerle sıralanmıştır.",
+      "exampleUz": "Dars rejasining boshida har bir bo‘limga oid asosiy o‘quv natijalari aniq va o‘lchab bo‘ladigan iboralar bilan sanab o‘tilgan.",
+      "exampleRu": "В начале учебного плана основные образовательные результаты каждого раздела перечислены в чётких и измеримых формулировках.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_045",
+      "lemma": "sınıf yönetimi",
+      "pos": "tamlama",
+      "uz": "sinfni boshqarish",
+      "ru": "управление классом",
+      "exampleTr": "Etkili sınıf yönetimi, katı kurallar koymaktan ziyade karşılıklı saygıya dayalı düzenli bir çalışma iklimi kurmaktır.",
+      "exampleUz": "Samarali sinf boshqaruvi qattiq taqiqlar qo‘yishdan ko‘ra o‘zaro hurmatga asoslangan tartibli ish muhitini yaratishdir.",
+      "exampleRu": "Эффективное управление классом заключается не столько в жёстких запретах, сколько в создании упорядоченной атмосферы взаимного уважения.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_046",
+      "lemma": "kapsayıcı eğitim",
+      "pos": "tamlama",
+      "uz": "inklyuziv ta’lim",
+      "ru": "инклюзивное образование",
+      "exampleTr": "Kapsayıcı eğitim anlayışı, farklı öğrenme hızlarına ve gereksinimlerine sahip tüm çocukların aynı ortamda desteklenmesini hedefler.",
+      "exampleUz": "Inklyuziv ta’lim yondashuvi turlicha o‘zlashtirish tezligi va ehtiyojlarga ega barcha bolalarni yagona muhitda qo‘llab-quvvatlashni ko‘zlaydi.",
+      "exampleRu": "Концепция инклюзивного образования нацелена на поддержку всех детей с разным темпом обучения и особыми потребностями в единой среде.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_047",
+      "lemma": "öğrenme güçlüğü",
+      "pos": "tamlama",
+      "uz": "o‘zlashtirish qiyinligi",
+      "ru": "трудности в обучении",
+      "exampleTr": "Okuma veya yazma alanında öğrenme güçlüğü fark edilen öğrencilere erken aşamada bireysel destek verilmelidir.",
+      "exampleUz": "O‘qish yoki yozish sohasida o‘zlashtirish qiyinligi aniqlangan o‘quvchilarga erta bosqichda individual yordam ko‘rsatilishi kerak.",
+      "exampleRu": "Ученикам, у которых выявлены трудности в обучении чтению или письму, необходимо оказывать индивидуальную поддержку на раннем этапе.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_048",
+      "lemma": "okuryazarlık",
+      "pos": "isim",
+      "uz": "savodxonlik",
+      "ru": "грамотность",
+      "exampleTr": "Günümüzde okuryazarlık kavramı yalnızca metin okumayı değil dijital verileri eleştirel biçimde değerlendirmeyi de kapsar.",
+      "exampleUz": "Bugungi kunda savodxonlik tushunchasi faqat matn o‘qishni emas, balki raqamli ma’lumotlarni tanqidiy baholashni ham qamrab oladi.",
+      "exampleRu": "Сегодня понятие грамотности охватывает не только чтение текстов, но и критическую оценку цифровых данных.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_049",
+      "lemma": "yaşam boyu öğrenme",
+      "pos": "tamlama",
+      "uz": "umrbod ta’lim, uzluksiz o‘rganish",
+      "ru": "обучение на протяжении всей жизни",
+      "exampleTr": "Teknolojinin hızla yenilendiği çağımızda yaşam boyu öğrenme, mesleki yetkinliği korumanın temel şartı hâline geldi.",
+      "exampleUz": "Texnologiya tez yangilanayotgan davrimizda umrbod ta’lim kasbiy malakani saqlab qolishning asosiy shartiga aylandi.",
+      "exampleRu": "В нашу эпоху быстрого обновления технологий обучение на протяжении всей жизни стало главным условием сохранения профессиональной компетентности.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_050",
+      "lemma": "rehberlik",
+      "pos": "isim",
+      "uz": "psixologik-pedagogik maslahat, yo‘naltirish",
+      "ru": "психолого-педагогическое сопровождение, наставничество",
+      "exampleTr": "Lisedeki rehberlik servisi, öğrencilerin yeteneklerine uygun üniversite bölümlerini seçmelerine yardımcı oluyor.",
+      "exampleUz": "Litseydagi psixologik-pedagogik yo‘naltirish xizmati o‘quvchilarga qobiliyatiga mos universitet yo‘nalishlarini tanlashda ko‘maklashadi.",
+      "exampleRu": "Служба школьного консультирования помогает старшеклассникам выбрать университетские направления в соответствии с их способностями.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_051",
+      "lemma": "anlamlandırmak",
+      "pos": "fiil",
+      "uz": "mazmunini anglamoq, ma’no berib tushunmoq",
+      "ru": "осмысливать, придавать смысл",
+      "exampleTr": "Yeni kavramları önceki bilgilerle ilişkilendirerek anlamlandırmak, soyut kuramları kavramayı kolaylaştırır.",
+      "exampleUz": "Yangi tushunchalarni avvalgi bilimlar bilan bog‘lab anglash mavhum nazariyalarni tushunishni osonlashtiradi.",
+      "exampleRu": "Осмысление новых понятий через связь с уже имеющимися знаниями облегчает понимание абстрактных теорий.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_052",
+      "lemma": "pekiştirme",
+      "pos": "isim",
+      "uz": "mustahkamlash, rag‘batlantirish (xulq-atvorda)",
+      "ru": "подкрепление, закрепление",
+      "exampleTr": "Olumlu pekiştirme kullanıldığında öğrenciler deneme yapmaktan çekinmez ve derste daha fazla sorumluluk alır.",
+      "exampleUz": "Ijobiy rag‘batlantirish qo‘llanganda o‘quvchilar harakat qilib ko‘rishdan cho‘chimaydi va darsda ko‘proq mas’uliyat oladi.",
+      "exampleRu": "При использовании положительного подкрепления ученики не боятся пробовать новое и охотнее берут на себя ответственность на уроке.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_053",
+      "lemma": "not tutma tekniği",
+      "pos": "tamlama",
+      "uz": "konspekt yozish usuli, qayd olish texnikasi",
+      "ru": "техника ведения конспектов / заметок",
+      "exampleTr": "Etkili bir not tutma tekniği sayesinde doksan dakikalık yoğun bir dersi bile kolayca özetleyebilirsiniz.",
+      "exampleUz": "Samarali qayd olish texnikasi yordamida to‘qson daqiqalik juda mazmunli ma’ruzani ham osongina xulosalashingiz mumkin.",
+      "exampleRu": "Благодаря эффективной технике ведения конспектов можно легко резюмировать даже насыщенную девяностоминутную лекцию.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_054",
+      "lemma": "amfi",
+      "pos": "isim",
+      "uz": "katta ma’ruza zali, amfiteatr auditoriyasi",
+      "ru": "большая лекционная аудитория (амфитеатр)",
+      "exampleTr": "Psikolojiye giriş dersi kalabalık olduğu için her salı sabahı ana binadaki büyük amfide yapılıyor.",
+      "exampleUz": "Psixologiyaga kirish fani talabalari ko‘p bo‘lgani uchun har seshanba ertalab asosiy binodagi katta ma’ruza zalida o‘tiladi.",
+      "exampleRu": "Поскольку на вводном курсе психологии много студентов, лекции каждый вторник утром проходят в большой аудитории главного корпуса.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_055",
+      "lemma": "seminer",
+      "pos": "isim",
+      "uz": "seminar, ilmiy-amaliy mashg‘ulot",
+      "ru": "семинар",
+      "exampleTr": "Haftalık seminerde öğrenciler, okudukları davranış ekonomisi makalelerini eleştirel biçimde tartıştı.",
+      "exampleUz": "Haftalik seminarda talabalar o‘qigan xulq-atvor iqtisodiyoti maqolalarini tanqidiy tarzda muhokama qildi.",
+      "exampleRu": "На еженедельном семинаре студенты критически обсудили прочитанные статьи по поведенческой экономике.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_056",
+      "lemma": "dinleme becerisi",
+      "pos": "tamlama",
+      "uz": "tinglab tushunish ko‘nikmasi",
+      "ru": "навык аудирования / слушания",
+      "exampleTr": "Akademik konferans kayıtlarını düzenli takip etmek, yabancı dilde dinleme becerisini hızla ileriye taşır.",
+      "exampleUz": "Akademik konferensiya yozuvlarini muntazam kuzatib borish xorijiy tilda tinglab tushunish ko‘nikmasini tezda yuksaltiradi.",
+      "exampleRu": "Регулярное прослушивание записей академических конференций быстро развивает навык аудирования на иностранном языке.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_057",
+      "lemma": "örneklendirmek",
+      "pos": "fiil",
+      "uz": "misollar bilan tushuntirmoq, misol keltirmoq",
+      "ru": "иллюстрировать примерами, приводить примеры",
+      "exampleTr": "Konuşmacı, soyut bellek modellerini dinleyicilerin kolayca anlayabilmesi için günlük olaylarla örneklendirdi.",
+      "exampleUz": "Ma’ruzachi mavhum xotira modellarini tinglovchilar oson tushunishi uchun kundalik hodisalar bilan misollab berdi.",
+      "exampleRu": "Докладчик проиллюстрировал абстрактные модели памяти случаями из повседневной жизни, чтобы слушателям было легче их понять.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_058",
+      "lemma": "akademik başarı",
+      "pos": "tamlama",
+      "uz": "o‘qishdagi muvaffaqiyat, akademik ko‘rsatkich",
+      "ru": "академическая успеваемость",
+      "exampleTr": "Araştırmalar, düzenli çalışma alışkanlığı ile akademik başarı arasında doğrudan ve güçlü bir bağ olduğunu ortaya koyuyor.",
+      "exampleUz": "Tadqiqotlar muntazam dars qilish odati bilan akademik muvaffaqiyat o‘rtasida bevosita va kuchli bog‘liqlik borligini ko‘rsatmoqda.",
+      "exampleRu": "Исследования показывают наличие прямой и сильной связи между привычкой к регулярным занятиям и академической успеваемостью.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_24_059",
+      "lemma": "kavramsallaştırmak",
+      "pos": "fiil",
+      "uz": "tushunchaga aylantirmoq, konseptuallashtirmoq",
+      "ru": "концептуализировать, осмыслять в понятиях",
+      "exampleTr": "Psikologlar, gözlemlenen karmaşık insan tepkilerini bilimsel çerçevede kavramsallaştırmak için kuramsal modeller geliştirir.",
+      "exampleUz": "Psixologlar kuzatiladigan murakkab inson reaksiyalarini ilmiy doirada konseptuallashtirish uchun nazariy modellar ishlab chiqadi.",
+      "exampleRu": "Психологи разрабатывают теоретические модели для научной концептуализации сложных наблюдаемых реакций человека.",
+      "topic": "Psixologiya, ta’lim va xulq-atvor fanlari bo‘yicha ma’ruzani tinglash",
+      "cefrLevel": "B2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b2_24_1",
+      "front": "Bilişsel yük",
+      "ipa": "[bi-liş-SEL yük]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Kognitiv yuklama, aqliy zo‘riqish (qisqa muddatli xotiraga tushadigan yuk)",
+      "backRu": "Когнитивная нагрузка (нагрузка на рабочую/кратковременную память)",
+      "example": "Bir derste gereğinden fazla soyut kural vermek, öğrencilerin bilişsel yükünü artırarak anlamayı zorlaştırır.",
+      "exampleUz": "Bir darsda haddan tashqari ko‘p mavhum qoida berish o‘quvchilarning kognitiv yuklamasini oshirib, tushunishni qiyinlashtiradi.",
+      "exampleRu": "Подача избыточного числа абстрактных правил за один урок повышает когнитивную нагрузку учеников и затрудняет понимание."
+    },
+    {
+      "id": "fc_tr_b2_24_2",
+      "front": "Güdülenme",
+      "ipa": "[gü-dü-len-ME]",
+      "partOfSpeech": "isim",
+      "backUz": "Motivatsiya, harakatga undovchi ichki kuch",
+      "backRu": "Мотивация, внутреннее побуждение к действию",
+      "example": "Konunun gerçek hayatla bağını gören öğrencilerde derse yönelik güdülenme belirgin biçimde yükselir.",
+      "exampleUz": "Mavzuning real hayot bilan bog‘liqligini ko‘rgan o‘quvchilarda darsga bo‘lgan motivatsiya yaqqol ortadi.",
+      "exampleRu": "У учащихся, видящих связь темы с реальной жизнью, мотивация к учёбе заметно возрастает."
+    },
+    {
+      "id": "fc_tr_b2_24_3",
+      "front": "Öz yeterlilik",
+      "ipa": "[öz ye-ter-li-LİK]",
+      "partOfSpeech": "tamlama",
+      "backUz": "O‘z kuchiga va qobiliyatiga ishonch (self-efficacy)",
+      "backRu": "Самоэффективность, вера в собственные способности справиться с задачей",
+      "example": "Küçük hedefleri başarıyla tamamlamak, öğrencinin akademik öz yeterlilik inancını adım adım güçlendirir.",
+      "exampleUz": "Kichik maqsadlarni muvaffaqiyatli bajarish o‘quvchining akademik imkoniyatlariga bo‘lgan ishonchini bosqichma-bosqich mustahkamlaydi.",
+      "exampleRu": "Успешное выполнение небольших шагов постепенно укрепляет веру ученика в собственную академическую эффективность."
+    },
+    {
+      "id": "fc_tr_b2_24_4",
+      "front": "Bilişsel çelişki",
+      "ipa": "[bi-liş-SEL çe-liş-ki]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Kognitiv dissonans (bilim/e’tiqod bilan amaliy xulq o‘rtasidagi ziddiyat)",
+      "backRu": "Когнитивный диссонанс (внутренний конфликт между убеждением и действием)",
+      "example": "Düzenli çalışmanın önemini bildiği hâlde ödevini sürekli erteleyen öğrenci yoğun bir bilişsel çelişki yaşar.",
+      "exampleUz": "Muntazam o‘qishning muhimligini bilgani holda vazifasini doim keyinga suradigan talaba kuchli kognitiv dissonansni boshdan kechiradi.",
+      "exampleRu": "Студент, знающий о важности регулярных занятий, но постоянно откладывающий задания, испытывает сильный когнитивный диссонанс."
+    },
+    {
+      "id": "fc_tr_b2_24_5",
+      "front": "Performans kaygısı",
+      "ipa": "[per-for-MANS kay-gı-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Natija ko‘rsatish / imtihon xavotiri («qayg‘u / g‘am» EMAS!)",
+      "backRu": "Тревога перед оценкой / выступлением (НЕ «горе / печаль»!)",
+      "example": "Yüksek performans kaygısı yaşayan öğrenciler, bildikleri konuları bile sınav anında hatırlamakta güçlük çekebilir.",
+      "exampleUz": "Yuqori imtihon xavotirini boshdan kechiruvchi talabalar bilgan mavzularini ham imtihon paytida eslashda qiynalishi mumkin.",
+      "exampleRu": "Студенты с высокой тревогой перед оценкой могут испытывать трудности с припоминанием даже хорошо знакомых тем на экзамене."
+    },
+    {
+      "id": "fc_tr_b2_24_6",
+      "front": "Erteleme davranışı",
+      "ipa": "[er-te-le-ME dav-ra-nı-şı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ishni keyinga surish odati, prokrastinatsiya («erta bajarish» EMAS!)",
+      "backRu": "Прокрастинация, привычка откладывать дела на потом (НЕ «рано»!)",
+      "example": "Araştırmalar, erteleme davranışının çoğu zaman tembellikten değil hata yapma korkusundan doğduğunu gösteriyor.",
+      "exampleUz": "Tadqiqotlar ishni keyinga surish odati ko‘pincha dangasalikdan emas, balki xato qilish qo‘rquvidan kelib chiqishini ko‘rsatmoqda.",
+      "exampleRu": "Исследования показывают, что прокрастинация чаще всего возникает не из-за лени, а из-за страха ошибиться."
+    },
+    {
+      "id": "fc_tr_b2_24_7",
+      "front": "Rehberlik",
+      "ipa": "[reh-ber-LİK]",
+      "partOfSpeech": "isim",
+      "backUz": "Psixologik-pedagogik maslahat va yo‘naltirish xizmati («rahbarlik» EMAS!)",
+      "backRu": "Психолого-педагогическое сопровождение и консультирование (НЕ руководство!)",
+      "example": "Üniversitenin rehberlik merkezi, sınav kaygısı yaşayan öğrencilere ücretsiz bireysel görüşmeler sunuyor.",
+      "exampleUz": "Universitetning psixologik maslahat markazi imtihon xavotiri bor talabalarga bepul individual uchrashuvlar taklif qiladi.",
+      "exampleRu": "Университетский центр психологического сопровождения предлагает студентам с экзаменационной тревогой бесплатные индивидуальные консультации."
+    },
+    {
+      "id": "fc_tr_b2_24_8",
+      "front": "Anlamlandırmak",
+      "ipa": "[an-lam-lan-dır-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Mazmunini anglamoq, oldingi bilimlar bilan bog‘lab tushunmoq",
+      "backRu": "Осмысливать, придавать смысл через связь с опытом",
+      "example": "Öğrenciler karmaşık kuramları günlük örneklerle anlamlandırdığında kalıcı öğrenme kendiliğinden gerçekleşir.",
+      "exampleUz": "Talabalar murakkab nazariyalarni kundalik misollar bilan mazmunan anglaganda mustahkam o‘zlashtirish o‘z-o‘zidan yuz beradi.",
+      "exampleRu": "Когда студенты осмысливают сложные теории через повседневные примеры, прочное усвоение происходит естественно."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b2_24_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Arda: Hocam, sınav yaklaşırken bildiğim hâlde çalışmaya başlayamıyorum; sürekli masadan kalkıp telefonuma bakıyorum. Sizce bu tembellik mi, yoksa derste anlattığınız psikolojik süreçlerle mi ilgili?",
+        "Prof. Selin: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Prof. Selinning Arda holatini psixologik atamalar bilan aniq izohlab, amaliy yechim beruvchi eng tabiiy B2 javobini tanlang:",
+      "textRu": "Выберите наиболее естественный и научно точный ответ проф. Селин уровня B2:",
+      "options": [
+        "Bu durum çoğu zaman tembellik değil performans kaygısının tetiklediği bir erteleme davranışıdır; telefon bildirimlerini kapatıp görevi küçük parçalara böldüğün takdirde hem bilişsel yükün azalır hem de öz yeterlilik inancın güçlenir.",
+        "Kesinlikle ezberci eğitime dönmelisin; hiç ara vermeden beş saat çalışıldığında zihinsel yorgunluk tamamen ortadan kalkar ve kalıp yargı artar.",
+        "Bu yalnızca akran baskısıdır, dolayısıyla amfide pasif dinlemeye devam edip rehberlik servisinden uzak durmalısın.",
+        "Kısa süreli belleğin tamamen dolduğu için uzun süreli belleği kapatmalı ve bütün dersleri son geceye ertelemelisin."
+      ],
+      "correctIndex": 0,
+      "explanation": "Prof. Selin holatni «performans kaygısı» bilan bog‘liq «erteleme davranışı» sifatida to‘g‘ri tashxislaydi va «bilişsel yük»ni kamaytirib «öz yeterlilik»ni oshirish bo‘yicha ilmiy-amaliy tavsiya beradi.",
+      "explanationRu": "Проф. Селин точно определяет явление как прокрастинацию, вызванную тревогой перед оценкой, и даёт научно обоснованный совет по снижению когнитивной нагрузки и росту самоэффективности.",
+      "explanations": [
+        "To‘g‘ri! Barcha psixologik atamalar, «-dığı takdirde» tuzilmasi va ilmiy maslahat dars mazmuniga mukammal mos.",
+        "Tanaffussiz besh soat yodlash aqliy charchoqni yo‘qotmaydi, aksincha kuchaytiradi.",
+        "Amfida passiv tinglash samarasiz, «rehberlik» xizmatidan uzoq turish esa mutlaqo noto‘g‘ri tavsiya.",
+        "Uzoq muddatli xotirani yopib qo‘yib hamma darsni oxirgi tunga qoldirish mantiqsiz."
+      ]
+    },
+    {
+      "id": "q_tr_b2_24_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Psixologiya va ta’lim fanlariga oid turkcha atamalarni ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте турецкие термины психологии и педагогики с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "kalıp yargı",
+          "right": "muayyan guruh haqidagi qoliplashgan qarash, stereotip"
+        },
+        {
+          "id": "p2",
+          "left": "psikolojik sağlamlık",
+          "right": "inqiroz va qiyinchiliklarga ruhiy barqarorlik, chidamlilik"
+        },
+        {
+          "id": "p3",
+          "left": "kapsayıcı eğitim",
+          "right": "turlicha ehtiyoj va o‘zlashtirish tezligiga ega barcha bolalarni qamrab oluvchi inklyuziv ta’lim"
+        },
+        {
+          "id": "p4",
+          "left": "pekiştirme",
+          "right": "xulq-atvor va o‘rganishni ijobiy rag‘bat bilan mustahkamlash"
+        }
+      ],
+      "explanation": "«kalıp yargı» = stereotip, «psikolojik sağlamlık» = ruhiy barqarorlik/chidamlilik, «kapsayıcı eğitim» = inklyuziv ta’lim, «pekiştirme» = mustahkamlash/rag‘batlantirish.",
+      "explanationRu": "kalıp yargı — стереотип, psikolojik sağlamlık — психологическая устойчивость, kapsayıcı eğitim — инклюзивное образование, pekiştirme — подкрепление."
+    },
+    {
+      "id": "q_tr_b2_24_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "«Rehberlik», «kaygı» va «erteleme» so‘zlari haqiqiy turkcha ma’nosida qaysi gapda 100% TO‘G‘RI qo‘llangan?",
+      "textRu": "В каком предложении слова «rehberlik», «kaygı» и «erteleme» употреблены в своих истинных турецких значениях?",
+      "options": [
+        "Lisedeki rehberlik öğretmeni, sınav öncesi yoğun kaygı duyduğu için erteleme davranışına yönelen öğrenciyle düzenli destek görüşmeleri planladı.",
+        "Okulun rehberlik servisi tüm öğretmenlere maaş zammı yapıp bütçeyi yönetti, öğrenciler ise ödevlerini çok erken bitirdikleri için erteleme ödülü aldı.",
+        "Ailedeki yas yüzünden büyük bir sınav kaygısı yaşayan öğrenciler, derslere sabah çok erken gelerek erteleme alışkanlığı kazandı.",
+        "Üniversite rektörlüğü rehberlik adı altında inşaat ihalelerini imzaladı ve erteleme sayesinde projeleri vaktinden önce tamamladı."
+      ],
+      "correctIndex": 0,
+      "explanation": "«rehberlik öğretmeni» = maktab psixolog-maslahatchisi, «yoğun kaygı» = kuchli xavotir/hayajon, «erteleme davranışı» = ishni keyinga surish odati (prokrastinatsiya).",
+      "explanationRu": "«rehberlik öğretmeni» — школьный психолог-консультант, «yoğun kaygı» — сильная тревога, «erteleme davranışı» — прокрастинация.",
+      "explanations": [
+        "To‘g‘ri! Uchala so‘z ham («rehberlik», «kaygı», «erteleme») haqiqiy turkcha ma’nosida mukammal qo‘llangan.",
+        "«Rehberlik» xizmati maosh va byudjet boshqarmaydi, «erteleme» esa erta tugatish mukofoti emas.",
+        "Motam («yas») «kaygı» emas («üzüntü / keder»), sahar erta kelish esa «erteleme» emas («erken»).",
+        "Qurilish tenderi imzolash «rehberlik» emas, muddatdan oldin tugatish esa «erteleme» emas."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b2_24_reinf",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Amfida faqat passiv tinglab o‘tirib mustahkam o‘zlashtirishga erishilmaydi; aksincha, tizimli qayd olish texnikasi bilan yangi tushunchalar mazmunan anglangan taqdirda uzoq muddatli xotira va ichki motivatsiya kuchayadi» gapining eng aniq B2 turkcha ifodasi qaysi?",
+    "textRu": "Закрепление: выберите наиболее точный турецкий перевод уровня B2 для фразы «Пассивным слушанием в аудитории прочного усвоения не добиться; напротив, при осмыслении новых понятий с помощью структурированной техники конспектирования укрепляются долговременная память и внутренняя мотивация»:",
+    "options": [
+      "Amfide yalnızca pasif biçimde dinlenerek kalıcı öğrenmeye ulaşılmaz; buna karşılık yapılandırılmış not tutma tekniğiyle yeni kavramlar anlamlandırıldığı takdirde uzun süreli bellek ve içsel motivasyon güçlenir.",
+      "Amfide yalnızca ezberci eğitimle dikkat dağınıklığına ulaşılır; ne var ki bilişsel yük artırıldığı takdirde performans kaygısı ve zihinsel yorgunluk yok olur.",
+      "Amfide pasif dinleyerek savunma mekanizmasına ulaşılır; oysaki akran baskısı uygulandığı takdirde kalıp yargılar ve öğrenme güçlüğü tamamen çözülür.",
+      "Seminerde yalnızca telefon bildirimlerine odaklanarak öz saygıya ulaşılır; buna karşılık erteleme davranışı pekiştirildiği takdirde kısa süreli bellek genişler."
+    ],
+    "correctIndex": 0,
+    "explanation": "«amfide yalnızca pasif biçimde dinlenerek kalıcı öğrenmeye ulaşılmaz» (shaxssiz majhul), «buna karşılık», «yapılandırılmış not tutma tekniğiyle», «anlamlandırıldığı takdirde», «uzun süreli bellek» va «içsel motivasyon» berilgan mazmunga 100% mos.",
+    "explanationRu": "Безличный пассив «dinlenerek ... ulaşılmaz», союз «buna karşılık», условная конструкция «anlamlandırıldığı takdirde» и все термины точно передают смысл.",
+    "explanations": [
+      "To‘g‘ri! Shaxssiz majhul, B2 bog‘lovchilari va barcha psixologiya-pedagogika atamalari mukammal tanlangan.",
+      "Kognitiv yuklama oshirilganda imtihon xavotiri va aqliy charchoq yo‘qolmaydi, aksincha kuchayadi.",
+      "Tengdoshlar bosimi stereotip va o‘zlashtirish qiyinligini hal qilmaydi.",
+      "Telefon bildirishnomalari va prokrastinatsiyani kuchaytirish xotirani kengaytirmaydi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "rehberlik",
+      "turkishMeaningUz": "psixologik-pedagogik maslahat, yo‘naltirish va kasbga yo‘llash xizmati",
+      "turkishMeaningRu": "психолого-педагогическое сопровождение и консультирование",
+      "uzbekLookalike": "rahbarlik",
+      "uzbekMeaning": "boshqaruv, liderlik, direktorlik (TR: yöneticilik / liderlik)",
+      "exampleTr": "Lisedeki rehberlik servisi, öğrencilerin sınav kaygısını yönetmelerine ve bölüm seçmelerine destek olur."
+    },
+    {
+      "turkish": "kaygı",
+      "turkishMeaningUz": "xavotir, tashvish, hayajon (anxiety — performans kaygısı, sosyal kaygı)",
+      "turkishMeaningRu": "тревога, беспокойство, волнение",
+      "uzbekLookalike": "qayg‘u",
+      "uzbekMeaning": "chuqur g‘am, motam, hasrat (TR: üzüntü / keder / yas)",
+      "exampleTr": "Sınav öncesi nefes egzersizleri yapmak, yüksek performans kaygısını kontrol altına almaya yardımcı olur."
+    },
+    {
+      "turkish": "erteleme",
+      "turkishMeaningUz": "keyinga surish, kechiktirish, prokrastinatsiya (erteleme davranışı)",
+      "turkishMeaningRu": "откладывание дел на потом, прокрастинация",
+      "uzbekLookalike": "erta (barvaqt)",
+      "uzbekMeaning": "vaqtidan oldin, barvaqt (TR: erken)",
+      "exampleTr": "Büyük ödevleri küçük adımlara bölmek, öğrencilerde sık görülen erteleme davranışını belirgin biçimde azaltır."
+    }
+  ],
+  "coversAuditGaps": [
+    "B2 academic university lecture listening skills (amfi & seminer discourse signposting, data/chart commentary, structured not tutma tekniği, extracting speaker stance and causal chains)",
+    "Cognitive psychology, memory, emotional regulation, and behavioral science lexicon (bilişsel yük, kısa/uzun süreli bellek, dikkat dağınıklığı, bilişsel çelişki, kalıp yargı, güdülenme, içsel motivasyon, öz yeterlilik, psikolojik sağlamlık, performans/sosyal kaygı, erteleme davranışı, savunma mekanizması, akran baskısı, sosyal öğrenme)",
+    "Contemporary pedagogy terminology and Uzbek↔Turkish academic false-friend remediation (etkin/kalıcı öğrenme, ezberci eğitim, ölçme ve değerlendirme, kapsayıcı eğitim, öğrenme güçlüğü, okuryazarlık, yaşam boyu öğrenme, pekiştirme; rehberlik ≠ rahbarlik, kaygı ≠ qayg‘u, erteleme ≠ erta)"
+  ],
+  "culturalNoteUz": "Turkiya universitetlarida «amfi» (ko‘p qavatli katta ma’ruza zali) va kichik guruhli «seminer» darslari ta’limning asosiy shaklidir. Maktab va litseylarda esa har bir muassasada «PDR» (Psikolojik Danışmanlık ve Rehberlik) xizmati faoliyat yuritadi — «rehber öğretmen» ma’muriy rahbar emas, balki talaba va o‘quvchilarning ruhiy salomatligi, imtihon xavotiri hamda kasb tanlash masalalarida ko‘mak beruvchi mutaxassisdir.",
+  "culturalNoteRu": "В университетах Турции основными форматами обучения являются лекции в больших ступенчатых аудиториях («amfi») и дискуссионные семинары («seminer»). В школах и лицеях обязательно действует служба PDR (Psikolojik Danışmanlık ve Rehberlik): «rehber öğretmen» — это не административный руководитель, а специалист по психолого-педагогическому сопровождению, помогающий с экзаменационной тревогой и профориентацией.",
+  "reviewStatus": "published"
+}

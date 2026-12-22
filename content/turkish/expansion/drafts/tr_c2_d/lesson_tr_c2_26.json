@@ -1,0 +1,1619 @@
+{
+  "id": "lesson_tr_c2_26",
+  "skillId": "skill_tr_speaking",
+  "skillDomain": "speaking",
+  "cefrLevel": "C2",
+  "estimatedMinutes": 35,
+  "episodeTitle": "26-qism · Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+  "title": "Madaniyatlararo vositachilik (`kültürel aracılık`), yuz saqlash (`yüz kurtarma`) va nozik muzokara nutqi",
+  "titleRu": "Межкультурная медиация (`kültürel aracılık`), сохранение лица (`yüz kurtarma`) и тонкая переговорная речь",
+  "summary": "Yuqori va past kontekstli madaniyatlar (`yüksek bağlamlı kültür` ↔ `düşük bağlamlı kültür`) o‘rtasida `kültürel aracılık`, `yüz kurtarma`, `olumlu / olumsuz nezaket`, `söz yumuşatma`, `yansıtıcı dinleme`, `duygu yansıtma`, `yeniden çerçeveleme`, `ben dili` ↔ `sen dili`, `ihtiyaç odaklı müzakere`, `müzakere marjı`, `pakete bağlamak`, `asgari müşterek` va `sürdürülebilir uzlaşı` nutq mahorati.",
+  "summaryRu": "Межкультурная медиация (`kültürel aracılık`) между высоко- и низкоконтекстными культурами, стратегии сохранения лица (`yüz kurtarma`), позитивная и негативная вежливость, хеджирование (`söz yumuşatma`), рефлексивное слушание, рефрейминг (`yeniden çerçeveleme`), «я-высказывания» (`ben dili`), переговоры по интересам (`ihtiyaç odaklı müzakere`), `müzakere marjı` и устойчивый консенсус (`sürdürülebilir uzlaşı`).",
+  "canDoUz": "Ziddiyatli va ko‘p madaniyatli muzokara stolida `eşit mesafede durmak` va `taraf tutmamak` tamoyilini saqlab, `yansıtıcı dinleme`, `duygu yansıtma`, `yeniden çerçeveleme` hamda `ben dili` orqali taranglikni bosib bera olaman (`gerilimi yatıştırmak`); `yüz kurtarma`, `söz yumuşatma`, `müzakere marjı` va `pakete bağlamak` vositasida boshi berk ko‘chadan chiqib (`kilitlenmeyi çözmek`) barqaror kelishuvga (`sürdürülebilir uzlaşı`) yetaklay olaman.",
+  "canDoRu": "Могу сохранять беспристрастность (`eşit mesafede durmak`) за сложным межкультурным столом переговоров, разряжать напряжённость через рефлексивное слушание, отражение эмоций, рефрейминг и «я-высказывания», а также выводить стороны из тупика (`kilitlenmeyi çözmek`) к устойчивому консенсусу (`sürdürülebilir uzlaşı`) с сохранением лица партнёров.",
+  "sceneVisualId": "scene_workplace_meeting",
+  "sceneVisualAltUz": "Istanbuldagi xalqaro konsorsium muzokara zalida bosh vositachi hamda Turkiya, O‘zbekiston va Yevropa delegatsiyalari vakillari taranglikni yumshatib umumiy kelishuv paketini muhokama qilmoqda.",
+  "sceneVisualAltRu": "В переговорном зале международного консорциума в Стамбуле главный медиатор и представители делегаций Турции, Узбекистана и Европы снимают напряжённость и согласовывают пакетное решение.",
+  "hookUz": "Xalqaro muzokarada eng katta inqiroz ko‘pincha shartnoma raqamlaridan emas, **madaniy kodlar to‘qnashuvidan** chiqadi! `Düşük bağlamlı kültür` vakilining ochiq va to‘g‘ridan-to‘g‘ri tanqidi `yüksek bağlamlı kültür` sherigi qulog‘iga «sha’nga tajovuz» bo‘lib eshitiladi — bir zumda delegatsiya `masadan kalkmak` yoqasiga keladi. Bugun Istanbuldagi uch tomonlama energetika konsorsiumi muzokarasida bosh vositachi Serdar Bey, Sinem Hanım, Toshkent vakili Dr. Murad va yevropalik maslahatchi Klara Hanım bilan C2 `kültürel aracılık` va `yüz kurtarma` san’atini o‘rganamiz!",
+  "hookRu": "На международных переговорах кризис чаще рождается не из цифр контракта, а из **столкновения культурных кодов**! Прямолинейность партнёра из низкоконтекстной культуры звучит для высококонтекстной стороны как потеря лица (`yüz kurtarma`) — и делегация готова встать из-за стола (`masadan kalkmak`). Сегодня за столом трёхстороннего консорциума в Стамбуле с медиатором Сердар-беем, Синем-ханым, д-ром Мурадом и Кларой-ханым освоим речь межкультурной медиации уровня C2!",
+  "dialogueAudioId": "audio_tr_c2_26",
+  "dialogueLines": [
+    {
+      "speaker": "Serdar Bey",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Değerli konuklar, günün ikinci oturumuna kısa bir nefes alarak başlayalım. Sabahki görüşmede teknik takvim yüzünden belirgin bir gerilim yaşandı; ancak hepimiz buradaysak diyalog kanalı hâlâ açıktır. Arabulucu olarak tüm taraflara eşit mesafede durduğumu ve taraf tutmadan yalnızca ortak payda üretmeye odaklandığımı özellikle vurgulamak isterim.",
+      "uz": "Hurmatli mehmonlar, kunning ikkinchi yig‘ilishini qisqa nafas olish bilan boshlaylik. Ertalabki uchrashuvda texnik jadval tufayli sezilarli taranglik yuz berdi; biroq hammamiz shu yerda ekanmiz, muloqot kanali (`diyalog kanalı`) hamon ochiq. Vositachi sifatida barcha tomonlarga teng masofada turishimni (`eşit mesafede durmak`) va yon bosmasdan (`taraf tutmamak`) faqat umumiy zamin yaratishga (`ortak payda üretmek`) e’tibor qaratishimni alohida ta’kidlamoqchiman.",
+      "ru": "Уважаемые участники, начнём вторую сессию после короткой передышки. Утром вокруг технического графика возникла ощутимая напряжённость, но раз мы все здесь, канал диалога (`diyalog kanalı`) открыт. Как медиатор особо подчеркну: я держусь на равной дистанции от всех сторон (`eşit mesafede durmak`) и, не принимая ничьей стороны, нацелен лишь на выработку общей платформы."
+    },
+    {
+      "speaker": "Klara Hanım",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Açık konuşayım Serdar Bey, beni şaşırtan şey şu: Sabah sadece raporun üç haftadır geciktiğini ve bütçe riskinin büyüdüğünü doğrudan söyledim. Bizde sorunları yuvarlak ifadelerle örtmek yerine açık iletişimle masaya koymak iyi niyet göstergesidir. Neden bu kadar kişisel algılandı, anlamakta zorlanıyorum.",
+      "uz": "Ochiq gapiray, Serdar bey, meni hayron qoldirgan narsa shu: ertalab faqat hisobot uch haftadan beri kechikayotganini va byudjet xavfi oshayotganini to‘g‘ridan-to‘g‘ri aytdim. Bizda muammolarni silliq iboralar (`yuvarlak ifade`) bilan yopish o‘rniga ochiq muloqot bilan stolga qo‘yish ezgu niyat belgisidir (`iyi niyet göstergesi`). Nega bunchalik shaxsiy qabul qilindi, tushunishga qiynalyapman.",
+      "ru": "Скажу прямо, Сердар-бей, меня удивляет вот что: утром я лишь прямо указала на трёхнедельную задержку отчёта и рост бюджетного риска. У нас выносить проблемы на стол открыто, без обтекаемых формулировок (`yuvarlak ifade`), — жест доброй воли. Мне трудно понять, почему это восприняли так лично."
+    },
+    {
+      "speaker": "Sinem Hanım",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Klara Hanım, sorun gecikmenin konuşulması değil; bütün teknik ekip ve yönetim kurulu önündeyken «Siz sözünüzü tutmuyorsunuz, takvimi ciddiye almıyorsunuz» gibi suçlayıcı bir sen dili kullanmanız oldu! Bizim iş kültürümüzde böylesi bir üslup, iyi niyetli uyarı değil, doğrudan itibar zedeleme olarak okunur. Bu tonda devam edilirse ekibim masadan kalkmak zorunda kalacak.",
+      "uz": "Klara xonim, muammo kechikishning muhokama qilinishida emas; butun texnik jamoa va boshqaruv kengashi oldida «Siz so‘zingizda turmayapsiz, jadvalga jiddiy qaramayapsiz» kabi ayblovchi «sen» tilini (`sen dili`) qo‘llaganingiz bo‘ldi! Bizning ish madaniyatimizda bunday ohang ezgu niyatli ogohlantirish emas, balki to‘g‘ridan-to‘g‘ri obro‘ga putur yetkazish deb o‘qiladi. Shu ohangda davom etilsa, jamoam muzokara stolidan turib ketishga (`masadan kalkmak`) majbur bo‘ladi.",
+      "ru": "Клара-ханым, проблема не в обсуждении задержки, а в обвинительном «ты-высказывании» (`sen dili`) при всей технической команде и совете директоров: «Вы не держите слово и несерьёзно относитесь к графику»! В нашей деловой культуре такой тон читается не как доброжелательное предупреждение, а как удар по репутации. Если тон не изменится, моя команда будет вынуждена выйти из переговоров (`masadan kalkmak`)."
+    },
+    {
+      "speaker": "Dr. Murad",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Müsaadenizle Taşkent heyeti adına bir ara gözlem paylaşayım. Biz iki ortağımızın da projeye yürekten bağlı olduğunu biliyoruz; ancak sabahki güven bunalımı biraz daha büyürse taraflar birbirinin sözünü kötü niyetli yorumla okumaya başlayacak. Oysa üç haftalık gecikmenin ardında yerel şebeke izni gibi kimsenin gizli gündemi olmayan nesnel bir engel var.",
+      "uz": "Ruxsatingiz bilan Toshkent delegatsiyasi nomidan bir oraliq kuzatuvni ulashay. Biz har ikki hamkorimiz ham loyihaga chin dildan bog‘langanini bilamiz; biroq ertalabki ishonch inqirozi (`güven bunalımı`) yana biroz kattalashsa, tomonlar bir-birining so‘zini g‘arazli talqin (`kötü niyetli yorum`) bilan o‘qiy boshlaydi. Holbuki uch haftalik kechikish ortida mahalliy tarmoq ruxsatnomasi kabi hech kimning yashirin kun tartibi (`gizli gündem`) bo‘lmagan obyektiv to‘siq turibdi.",
+      "ru": "С вашего позволения поделюсь наблюдением от ташкентской делегации. Мы знаем, что оба партнёра искренне преданы проекту, но если утренний кризис доверия (`güven bunalımı`) углубится, стороны начнут толковать слова друг друга предвзято (`kötü niyetli yorum`). Между тем за задержкой стоит объективное препятствие с разрешением местной сети, без всякой скрытой повестки (`gizli gündem`)."
+    },
+    {
+      "speaker": "Serdar Bey",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Şu an tam bir kültürler arası çatışma örneğinin içindeyiz ve bu aslında çözülebilir bir yanlış anlama. İzninizle duyduğumu yansıtıcı dinleme ile özetleyeyim: Klara Hanım düşük bağlamlı bir kültürün doğrudan iletişim normuyla zaman çizelgesini korumak istiyor; Sinem Hanım ise yüksek bağlamlı kültürün itibar koruma ve yüz kurtarma duyarlılığıyla ekibinin emeğine saygı bekliyor. İki tarafın da temel ihtiyacı aynı: Projenin güvenle yürümesi.",
+      "uz": "Hozir aynan madaniyatlararo ziddiyat (`kültürler arası çatışma`) namunasining ichidamiz va bu aslida yechiladigan anglashilmovchilikdir. Ruxsatingiz bilan eshitganimni aks ettiruvchi tinglash (`yansıtıcı dinleme`) bilan umumlashtiray: Klara xonim past kontekstli madaniyatning (`düşük bağlamlı kültür`) bevosita muloqot me’yori bilan vaqt jadvalini himoya qilmoqchi; Sinem xonim esa yuqori kontekstli madaniyatning obro‘ asrash (`itibar koruma`) va yuz saqlash (`yüz kurtarma`) sezgirligi bilan jamoasi mehnatiga hurmat kutmoqda. Har ikki tomonning tub ehtiyoji bir xil: loyihaning ishonchli yurishi.",
+      "ru": "Сейчас мы наблюдаем классический межкультурный конфликт, который на деле является разрешимым недопониманием. Позвольте применить рефлексивное слушание (`yansıtıcı dinleme`): Клара-ханым, опираясь на прямую норму низкоконтекстной культуры, защищает сроки; Синем-ханым в логике высококонтекстной культуры и сохранения лица (`yüz kurtarma`) ждёт уважения к труду команды. Но базовая потребность обеих сторон едина — надёжный ход проекта."
+    },
+    {
+      "speaker": "Klara Hanım",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Doğrusunu isterseniz, karşı tarafın penceresinden bakınca bunu hiç böyle düşünmemiştim. Ekibin emeğini küçümsemek aklımın ucundan bile geçmedi; aksine, finansörlere karşı ortak takvimimizi savunmak istedim. Yanlış anlamaya mahal vermemek için sorayım: Kritik bir gecikmeyi incitmeden uyarmak gerektiğinde nasıl bir dil kullanmam daha doğru olur?",
+      "uz": "Rostini aytsam, qarshi tomonning derazasidan qaraganda (`karşı tarafın penceresinden bakmak`) buni hech bunday o‘ylamagan ekanman. Jamoaning mehnatini kamsitish xayolimning bir chetidan ham o‘tmadi; aksincha moliyachilar oldida umumiy jadvalimizni himoya qilmoqchi edim. Noto‘g‘ri tushunishga o‘rin qoldirmaslik (`yanlış anlamaya mahal vermemek`) uchun so‘ray: jiddiy kechikish haqida dilini og‘ritmay ogohlantirish (`incitmeden uyarmak`) kerak bo‘lganda qanday til qo‘llashim to‘g‘riroq bo‘ladi?",
+      "ru": "Признаться, если посмотреть глазами другой стороны (`karşı tarafın penceresinden bakmak`), я об этом так не думала. У меня и в мыслях не было принижать труд команды — я лишь хотела защитить наш график перед инвесторами. Чтобы не оставлять места недоразумениям (`yanlış anlamaya mahal vermemek`), подскажите: какой язык уместнее, когда нужно деликатно предупредить (`incitmeden uyarmak`) о серьёзной задержке?"
+    },
+    {
+      "speaker": "Serdar Bey",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Çok değerli bir kültürel empati adımı attınız, Klara Hanım. İşte kültürel aracılık burada devreye giriyor: Suçlayıcı sen dili yerine gözlem ve ihtiyacı öne çıkaran ben dili ile söz yumuşatma kullanabiliriz. «Takvimi ciddiye almıyorsunuz» demek yerine «Rapor üç hafta uzayınca finansör onayı konusunda endişeleniyorum; bu darboğazı birlikte nasıl aşabiliriz?» demek hem netliği korur hem de karşı tarafı çözüm ortağı yapar.",
+      "uz": "Juda qimmatli madaniy empatiya (`kültürel empati`) qadamini tashladingiz, Klara xonim. Madaniy vositachilik (`kültürel aracılık`) aynan shu yerda ishga tushadi: ayblovchi «sen» tili o‘rniga kuzatuv va ehtiyojni oldinga chiqaruvchi «men» tili (`ben dili`) hamda nutqni yumshatish (`söz yumuşatma`) usulini qo‘llashimiz mumkin. «Takvimi ciddiye almıyorsunuz» deyish o‘rniga «Rapor üç hafta uzayınca finansör onayı konusunda endişeleniyorum; bu darboğazı birlikte nasıl aşabiliriz?» deyish ham aniqlikni saqlaydi, ham sherikni yechim hamkoriga (`çözüm ortağı`) aylantiradi.",
+      "ru": "Вы сделали ценнейший шаг культурной эмпатии, Клара-ханым. Здесь и работает культурное посредничество: вместо обвинительного «ты-высказывания» используйте «я-высказывание» (`ben dili`) и смягчение (`söz yumuşatma`). Фраза «Когда отчёт сдвигается на три недели, я тревожусь за одобрение инвесторов; как нам вместе преодолеть это узкое место?» сохраняет ясность и делает партнёра союзником по решению (`çözüm ortağı`)."
+    },
+    {
+      "speaker": "Sinem Hanım",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bu açıklık gerçekten gerilimi yatıştırdı, Klara Hanım; niyetinizin kötü olmadığını duymak bizim için çok kıymetliydi. Biz de kendi payımıza, teknik bir pürüz çıktığında «bakarız, hallederiz» gibi yuvarlak ifadeler yerine zamanında ve ihtiyatlı ifadelerle şeffaf bilgi paylaşmaya özen göstereceğiz.",
+      "uz": "Bu ochiqlik rostdan ham taranglikni bosdi (`gerilimi yatıştırmak`), Klara xonim; niyatingiz yomon emasligini eshitish biz uchun juda qadrli bo‘ldi. Biz ham o‘z navbatimizda texnik to‘siq chiqqanda «bakarız, hallederiz» kabi silliq iboralar (`yuvarlak ifade`) o‘rniga o‘z vaqtida va ehtiyotkor ifodalar (`ihtiyatlı ifade`) bilan shaffof ma’lumot ulashishga harakat qilamiz.",
+      "ru": "Эта откровенность действительно разрядила обстановку (`gerilimi yatıştırmak`), Клара-ханым; нам было очень важно услышать о ваших добрых намерениях. Со своей стороны при технических задержках мы будем давать своевременную и точную информацию вместо обтекаемых формулировок вроде «посмотрим, решим»."
+    },
+    {
+      "speaker": "Dr. Murad",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Madem güven inşası yeniden başladı, şimdi kilitlenmeyi çözmek için somut maddelere geçelim. Sabah herkes konum pazarlığı yapıp «ya ilk takvim ya hiç» diye katı tutum sergileyince çıkmaza girmiştik. Oysa ihtiyaç odaklı müzakereye dönersek hangi noktaların esnemeyen koşul, hangilerinin ise müzakere marjı içinde kaldığını açıkça görebiliriz.",
+      "uz": "Modomiki ishonch barpo etish (`güven inşası`) qayta boshlandi, endi boshi berk ko‘chadan chiqish (`kilitlenmeyi çözmek`) uchun aniq bandlarga o‘taylik. Ertalab hamma pozitsiyaviy savdolashuv (`konum pazarlığı`) qilib «yo dastlabki jadval, yo hech narsa» deya qattiq pozitsiya (`katı tutum`) tutgani uchun boshi berk ko‘chaga kirib qolgan edik. Holbuki ehtiyojga yo‘naltirilgan muzokaraga (`ihtiyaç odaklı müzakere`) qaytsak, qaysi nuqtalar o‘zgarmas shart (`esnemeyen koşul`), qaysilari esa muzokara zaxirasi (`müzakere marjı`) ichida qolishini aniq ko‘ra olamiz.",
+      "ru": "Раз выстраивание доверия (`güven inşası`) возобновилось, перейдём к конкретике, чтобы разблокировать тупик (`kilitlenmeyi çözmek`). Утром все ушли в жёсткий позиционный торг (`konum pazarlığı`) «или старый график, или ничего». А в переговорах по интересам (`ihtiyaç odaklı müzakere`) сразу видно, что является жёстким условием (`esnemeyen koşul`), а что лежит в пространстве для манёвра (`müzakere marjı`)."
+    },
+    {
+      "speaker": "Klara Hanım",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bizim için tek esnemeyen koşul, güvenlik denetiminin yıl sonu mali kapanışından önce tamamlanması. Buna karşılık ara raporlama sıklığında ve saha testlerinin sıralamasında esneklik gösterebiliriz; orada epey müzakere marjımız var.",
+      "uz": "Biz uchun yagona o‘zgarmas shart (`esnemeyen koşul`) — xavfsizlik auditining yil yakunidagi moliyaviy yopilishdan avval tugallanishidir. Bunga qarshi oraliq hisobot davriyligi va dala sinovlari ketma-ketligida moslashuvchanlik ko‘rsata olamiz (`esneklik göstermek`); u yerda ancha muzokara oralig‘imiz (`müzakere marjı`) bor.",
+      "ru": "Наше единственное жёсткое условие (`esnemeyen koşul`) — завершение аудита безопасности до закрытия финансового года. Зато в частоте промежуточных отчётов и порядке полевых испытаний мы готовы проявить гибкость (`esneklik göstermek`) — там у нас широкий переговорный люфт."
+    },
+    {
+      "speaker": "Sinem Hanım",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bu durumda iki maddeyi birbirine pakete bağlayalım: Biz şebeke onayını beklerken paralel laboratuvar testlerini öne çekip yıl sonu güvenlik denetimini garanti altına alalım; siz de ilk ara teslim için iki haftalık esneklik tanıyın. Böylece hem sınır koymuş hem de karşılıklı kazanım üretmiş oluruz.",
+      "uz": "U holda ikki bandni bitta paketga bog‘laylik (`pakete bağlamak`): biz tarmoq ruxsatini kutar ekanmiz, parallel laboratoriya sinovlarini oldinga surib yil oxiridagi xavfsizlik auditini kafolatlaylik; siz esa birinchi oraliq topshirish uchun ikki haftalik moslashuvchanlik bering. Shu tariqa ham aniq chegara qo‘ygan (`sınır koymak`), ham o‘zaro manfaatdorlik (`karşılıklı kazanım`) yaratgan bo‘lamiz.",
+      "ru": "Тогда увяжем оба пункта в единый пакет (`pakete bağlamak`): пока мы ждём сетевое разрешение, выведем вперёд параллельные лабораторные тесты и гарантируем аудит до конца года, а вы дадите двухнедельный люфт по первому промежуточному отчёту. Так мы и границы обозначим, и получим взаимную выгоду (`karşılıklı kazanım`)."
+    },
+    {
+      "speaker": "Serdar Bey",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Harika bir yeniden çerçeveleme oldu! Gördüğünüz gibi, konum pazarlığından çıkıp asgari müşterek üzerinde kademeli güven adımları kurduğumuzda çıkmazdan çıkış yolu kendiliğinden açılıyor. Üstelik bunu basın önünde değil, sessiz diplomasi ortamında çözdüğümüz için hiçbir tarafın itibarı zedelenmedi.",
+      "uz": "Ajoyib qayta ramkalash (`yeniden çerçeveleme`) bo‘ldi! Ko‘rib turganingizdek, pozitsiyaviy savdolashuvdan chiqib, eng kam umumiy kelishuv nuqtasi (`asgari müşterek`) ustida bosqichma-bosqich ishonch qadamlarini (`kademeli güven adımı`) qurganimizda boshi berk ko‘chadan chiqish yo‘li (`çıkmazdan çıkış yolu`) o‘z-o‘zidan ochiladi. Ustiga-ustak buni matbuot oldida emas, sokin diplomatiya (`sessiz diplomasi`) muhitida yechganimiz uchun hech bir tomonning obro‘si ziyon ko‘rmadi.",
+      "ru": "Великолепный рефрейминг (`yeniden çerçeveleme`)! Как видите, стоит выйти из позиционного торга и выстроить пошаговые меры доверия на базе минимального консенсуса (`asgari müşterek`), и выход из тупика открывается сам. А благодаря формату тихой дипломатии (`sessiz diplomasi`) репутация всех сторон осталась безупречной."
+    },
+    {
+      "speaker": "Dr. Murad",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Üç heyet adına önerim şu: Bu paketi iki haftalık ortak izleme takvimiyle birlikte protokole dökelim ve kapsayıcı bir dille ekiplerimize aktaralım. Gerçek uzlaşma kültürü, masaya dönüp el sıkışabildiğimiz anda başlar.",
+      "uz": "Uch delegatsiya nomidan taklifim shuki: ushbu paketni ikki haftalik qo‘shma monitoring jadvali bilan birga bayonnomaga tushiraylik va qamrab oluvchi til (`kapsayıcı dil`) bilan jamoalarimizga yetkazaylik. Haqiqiy murosa madaniyati (`uzlaşma kültürü`) muzokara stoliga qaytib (`masaya dönmek`) qo‘l tashlasha olgan (`el sıkışmak`) lahzamizda boshlanadi.",
+      "ru": "Предложение от трёх делегаций: оформим этот пакет протоколом с двухнедельным графиком совместного мониторинга и донесём его до команд на инклюзивном языке (`kapsayıcı dil`). Подлинная культура компромисса (`uzlaşma kültürü`) начинается в момент, когда мы возвращаемся за стол и пожимаем руки."
+    },
+    {
+      "speaker": "Serdar Bey",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "O hâlde sürdürülebilir uzlaşımız şimdiden hayırlı olsun. Ön yargıyı kırıp ortak dil bulan her üç heyeti de yürekten kutluyorum; gelin protokolün son maddelerini birlikte imzalayalım!",
+      "uz": "Unday bo‘lsa barqaror kelishuvimiz (`sürdürülebilir uzlaşı`) oldindan xayrli bo‘lsin. Xurofotni sindirib (`ön yargıyı kırmak`) umumiy til topgan (`ortak dil bulmak`) har uchala delegatsiyani chin qalbdan tabriklayman; keling, bayonnomaning so‘nggi bandlarini birgalikda imzolaylik!",
+      "ru": "Тогда поздравляю всех с устойчивым консенсусом (`sürdürülebilir uzlaşı`). Искренне благодарю все три делегации за преодоление предубеждений и найденный общий язык; давайте подпишем итоговые пункты протокола!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c2_26_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Istanbuldagi konsorsium muzokarasida Serdar Bey nizo ildizini qanday tashxisladi va tomonlar qanday aniq `pakete bağlamak` kelishuvi bilan `kilitlenmeyi çözmek`ka erishdi?",
+    "textRu": "Как Сердар-бей диагностировал корень конфликта на переговорах в Стамбуле и с помощью какого пакетного решения стороны разблокировали тупик?",
+    "options": [
+      "Serdar Bey nizoni `düşük bağlamlı kültür`ning bevosita uslubi bilan `yüksek bağlamlı kültür`ning `yüz kurtarma / itibar koruma` sezgirligi to‘qnashuvi deb tashxislab `ben dili`ni taklif qildi; paketga ko‘ra Sinem jamoasi parallel laboratoriya sinovlari bilan yil oxiridagi xavfsizlik auditini kafolatlaydi, Klara tomoni esa birinchi oraliq hisobotga ikki haftalik moslashuvchanlik beradi",
+      "Serdar Bey Klara xonimning haqli ekanini aytib Sinem jamoasidan zudlik bilan uzr so‘rashni talab qildi va muzokarani matbuot ishtirokida ochiq davom ettirdi",
+      "Serdar Bey `yuvarlak ifade`lardan foydalanishni mutlaqo taqiqladi, Dr. Murad esa barcha tomonlarning `masadan kalkmak` qarorini qo‘llab-quvvatladi",
+      "Klara xonim yil oxiridagi xavfsizlik auditidan butunlay voz kechdi, Sinem xonim esa barcha mahalliy ruxsatnomalarsiz ishlashga rozi bo‘ldi"
+    ],
+    "correctIndex": 0,
+    "explanation": "5 va 7-replikalarda Serdar Bey yuqori vs past kontekstli madaniyat to‘qnashuvini `yansıtıcı dinleme` bilan ochib `ben dili` + `söz yumuşatma`ni o‘rgatadi; 10–11-replikalarda Klara `esnemeyen koşul` (yil oxiridagi xavfsizlik auditi) va `müzakere marjı`ni (oraliq hisobot/sinov tartibi) ochgach, Sinem ikki bandni o‘zaro manfaatli `pakete bağlamak` yechimiga aylantiradi.",
+    "explanationRu": "В 5-й и 7-й репликах Сердар-бей диагностирует столкновение высоко- и низкоконтекстной культур и предлагает «я-высказывания»; в 10–11-й репликах стороны увязывают в пакет гарантию аудита безопасности к концу года и двухнедельную гибкость по промежуточному отчёту.",
+    "explanations": [
+      "To‘g‘ri! Ham madaniyatlararo tashxis, ham aniq paketli kelishuv dialogga 100% mos.",
+      "Serdar Bey qat’iy `taraf tutmamak` va `sessiz diplomasi` tamoyiliga amal qilgan.",
+      "Dr. Murad `güven bunalımı`ni yumshatib `ihtiyaç odaklı müzakere`ga qaytishni taklif qilgan.",
+      "Yil oxiridagi xavfsizlik auditi Klara tomonining yagona `esnemeyen koşul`i bo‘lib, u saqlab qolingan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Kültürler Arası İletişim · C2",
+      "badgeRu": "Межкультурная коммуникация · C2",
+      "title": "`Yüksek bağlamlı kültür` ↔ `Düşük bağlamlı kültür`: nima uchun bir gap ikki xil eshitiladi?",
+      "titleRu": "Высоко- и низкоконтекстные культуры: почему одна фраза звучит по-разному?",
+      "turkishText": "yüksek bağlamlı kültür (dolaylı iletişim · yüz kurtarma · itibar koruma)  ↔  düşük bağlamlı kültür (doğrudan iletişim · açık iletişim)",
+      "pronunciation": "Bitta ochiq tanqid bir madaniyatda `iyi niyet göstergesi`, ikkinchisida esa `kötü niyetli yorum` va obro‘ga hujum bo‘lib ko‘rinishi mumkin!",
+      "uzExplanation": "Xalqaro muzokaralarda ko‘pchilik `kültürler arası çatışma`lar yomon niyatdan emas, turlicha `kültürel norm`lardan kelib chiqadi:\n• **`Yüksek bağlamlı kültür`** (Turkiya, O‘zbekiston, Sharq): ma’noning katta qismi ohang, munosabat va `dolaylı iletişim`da yashirin; `yüz kurtarma`, `itibar koruma` va `kültürel tabu`larga sezgirlik hal qiluvchi.\n• **`Düşük bağlamlı kültür`** (Shimoliy Yevropa, Germaniya, AQSh): `doğrudan iletişim` va aniq fakt qadrlanadi; `yuvarlak ifade` esa ba’zan `gizli gündem` shubhasini uyg‘otadi.\nC2 `kültürler arası çeviri` faqat so‘zlarni emas, aynan niyat va madaniy kodlarni tarjima qiladi!",
+      "ruExplanation": "Большинство межкультурных конфликтов рождается из разных культурных норм: в высококонтекстных культурах важны косвенность (`dolaylı iletişim`) и сохранение лица (`yüz kurtarma`), а в низкоконтекстных — прямота (`doğrudan iletişim`), где обтекаемая речь может вызвать подозрение в скрытой повестке (`gizli gündem`)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Pragmatik Yumshatish · Ben Dili",
+      "badgeRu": "Прагматическое смягчение · Ben Dili",
+      "title": "`Sen dili` → `Ben dili`, `söz yumuşatma` va `olumlu / olumsuz nezaket` qoliplari",
+      "titleRu": "Переход `sen dili` → `ben dili`, хеджирование (`söz yumuşatma`) и вежливость",
+      "turkishText": "«Siz geciktirdiniz!» (sen dili ❌)  →  «Rapor uzayınca takvim konusunda endişeleniyorum; birlikte nasıl aşabiliriz?» (ben dili + söz yumuşatma ✅)",
+      "pronunciation": "C2 pragmatik qoliplar: `Yanlış anlamaya mahal vermemek adına...` · `İzin verirseniz bir çekincemi paylaşayım...` · `... mümkün olabilir mi acaba?`",
+      "uzExplanation": "Nozik muzokara nutqida to‘rt grammatik-pragmatik mexanizm keskinlikni parchalaydi:\n1. **`Ben dili` (`suçlayıcı dilden kaçınmak`)**: «Siz X qilmayapsiz» o‘rniga «[kuzatuv] bo‘lganda men [ehtiyoj/xavotir] his qilyapman; birgalikda [taklif] qila olamizmi?»\n2. **`Olumlu nezaket`**: hamjihatlik va `çözüm ortağı` ruhini ta’kidlash («Ortak hedefimiz doğrultusunda...»).\n3. **`Olumsuz nezaket`**: suhbatdosh erkinligiga bosim o‘tkazmaslik (`Müsaadenizle...`, `Eğer sizin için de uygunsa...`).\n4. **`Söz yumuşatma` va `ihtiyatlı ifade`**: `-abilir`, `görünüyor`, `bir ölçüde`, `incitmeden uyarmak` va `sınır koymak` muvozanati.",
+      "ruExplanation": "Четыре прагматических инструмента тонкой переговорной речи: 1) «я-высказывание» (`ben dili`) вместо обвинительного `sen dili`; 2) позитивная вежливость (подчёркивание общих целей); 3) негативная вежливость (уважение автономии партнёра: `Müsaadenizle...`); 4) хеджирование (`söz yumuşatma`) и осторожные формулировки (`ihtiyatlı ifade`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Vositachilik Texnikasi · C2",
+      "badgeRu": "Техники медиации · C2",
+      "title": "`Yansıtıcı dinleme`, `duygu yansıtma`, `yeniden çerçeveleme` va betaraflik tili",
+      "titleRu": "Рефлексивное слушание, отражение эмоций, рефрейминг и язык беспристрастности",
+      "turkishText": "etkin dinleme → yansıtıcı dinleme → duygu yansıtma → yeniden çerçeveleme  |  eşit mesafede durmak · taraf tutmamak · arabulucu dil · uzlaştırıcı ton · kapsayıcı dil",
+      "pronunciation": "[yan-sı-tı-CI din-le-me · ye-ni-DEN çer-çe-ve-le-me · uz-laş-tı-rı-CI ton · kap-sa-yı-CI dil]",
+      "uzExplanation": "Professional vositachi (`arabulucu`) muzokara inqirozida to‘rt bosqichda harakat qiladi:\n1. **`Etkin dinleme` + `yansıtıcı dinleme`**: eshitilgan pozitsiyani xolis qayta ifodalash («Doğru anladıysam sizin önceliğiniz...»).\n2. **`Duygu yansıtma`**: ranjish yoki xavotirni tan olish («Ekibinizin emeğinin görülmesini istemeniz çok doğal»).\n3. **`Yeniden çerçeveleme`** (refreyming): shaxsiy ayblovni umumiy texnik muammoga aylantirish («Kim haklı?» → «Bu darboğazı birlikte nasıl aşarız?»).\n4. **Betaraflik va diplomatik ohang**: `eşit mesafede durmak`, `taraf tutmamak`, `arabulucu dil`, `uzlaştırıcı ton`, `kapsayıcı dil`, `yumuşak geçiş`.",
+      "ruExplanation": "Профессиональный медиатор действует в 4 шага: 1) активное и рефлексивное слушание (`yansıtıcı dinleme`); 2) отражение эмоций (`duygu yansıtma`); 3) рефрейминг (`yeniden çerçeveleme`) — перевод личных обвинений в общую задачу; 4) беспристрастный, примирительный и инклюзивный регистр (`eşit mesafede durmak`, `uzlaştırıcı ton`, `kapsayıcı dil`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Boshi Berk Ko‘chadan Chiqish · Öztürkçe ↔ O‘zlashma",
+      "badgeRu": "Выход из тупика · Дублеты",
+      "title": "`İhtiyaç odaklı müzakere`, `müzakere marjı`, `pakete bağlamak` va diplomatik juftliklar",
+      "titleRu": "Переговоры по интересам, `müzakere marjı`, пакетные решения и дублеты",
+      "turkishText": "konum pazarlığı (katı tutum) → ihtiyaç odaklı müzakere (esnemeyen koşul · müzakere marjı · pakete bağlamak · kademeli güven adımı · sürdürülebilir uzlaşı)  ||  uzlaşı ↔ mutabakat · ortak payda ↔ asgari müşterek · saygınlık ↔ itibar",
+      "pronunciation": "[mü-za:-ke-RE mar-jı · as-ga-Rİ: müş-te-rek · me-KİK dip-lo-ma-si-si · sür-dü-rü-le-bi-LİR uz-la-şı]",
+      "uzExplanation": "• **Boshi berk ko‘chani yechish (`kilitlenmeyi çözmek`)**: qattiq `konum pazarlığı`dan voz kechib, har tomonning `esnemeyen koşul`i (qizil chizig‘i) bilan `müzakere marjı`ni (yon berish oralig‘ini) ajratish va turlicha ustuvorliklarni yagona kelishuvga **`pakete bağlamak`**.\n• **Diplomatik kanallar**: `mekik diplomasisi`, `sessiz diplomasi`, `denge politikası`, `çatışma önleme`, `çatışmayı yönetmek`, `masadan kalkmak` → `masaya dönmek` → `el sıkışmak` → `kalıcı barış`.\n• **Öztürkçe ↔ o‘zlashma juftlari**: `uzlaşı / mutabakat`, `görüşme / müzakere`, `ortak payda / asgari müşterek`, `saygınlık / itibar`, `iyi niyet / hüsnüniyet`.",
+      "ruExplanation": "Выход из тупика (`kilitlenmeyi çözmek`) требует перехода от жёсткого `konum pazarlığı` к `ihtiyaç odaklı müzakere`: разграничения `esnemeyen koşul` и `müzakere marjı`, увязки пунктов в пакет (`pakete bağlamak`) и пошаговых мер доверия (`kademeli güven adımı`). Стилистические дублеты: `uzlaşı/mutabakat`, `ortak payda/asgari müşterek`, `saygınlık/itibar`."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Muzokara Pragmatikasi",
+      "badgeRu": "Узбекский ↔ Турецкий · Прагматика переговоров",
+      "title": "Haddan tashqari `yuvarlak ifade` va keskin `sen dili` o‘rtasidagi oltin me’yor",
+      "titleRu": "Золотая середина между расплывчатой `yuvarlak ifade` и резким `sen dili`",
+      "turkishText": "«Bakarız, hallederiz» (belirsiz yuvarlak ifade)  ↔  «Şu aşamada üç haftalık bir gecikme öngörüyoruz; buna karşılık, paralel testlerle takvimi dengeleyebiliriz.» (açık ve ihtiyatlı ifade)",
+      "pronunciation": "«Sınır koymak» qo‘pollik emas! Hurmatli `olumsuz nezaket` + aniq `ben dili` = `yüz kurtarma`ni saqlagan qat’iyat!",
+      "uzExplanation": "O‘zbekiston va Turkiya kabi `yüksek bağlamlı kültür` vakillari xalqaro muzokarada ikki qarama-qarshi xatoga moyil bo‘lishadi:\n1. **Haddan tashqari `yuvarlak ifade`**: «Ko‘rib chiqamiz, bir iloji bo‘lar» («Bakarız, bir çaresine bakarız») deyish yevropalik sherikda `gizli gündem` yoki noaniqlik shubhasini uyg‘otadi.\n2. **Keskin himoya (`sen dili`)**: tanqid eshitganda darhol «Siz bizi anlamıyorsunuz!» deb javob qaytarish `güven bunalımı`ni kuchaytiradi.\n**Oltin C2 me’yor**: faktda shaffoflik (`açık iletişim`) + ohangda `söz yumuşatma`, `incitmeden uyarmak` va `karşılıklı kazanım`!",
+      "ruExplanation": "Представители высококонтекстных культур на международных переговорах рискуют впасть в две крайности: либо чрезмерно обтекаемые формулы («Bakarız, hallederiz»), вызывающие недоверие у низкоконтекстных партнёров, либо резкий переход на защитный `sen dili`. Золотая норма C2 — прозрачность в фактах + мягкость в тоне (`söz yumuşatma`) и чёткое обозначение границ (`sınır koymak`).",
+      "wrongUzbekTransfer": "Sizi yarınki müzakereye teklif ediyorum; bu mahalde yanlış anlamaya yol açmayın ve ekibinizi uyandırın! (❌)",
+      "naturalTurkish": "Sizi yarınki görüşmeye davet ediyorum; yanlış anlamaya mahal vermemek adına bu hassas noktada ekibinizi incitmeden uyarmanızı rica ederim."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Diplomatiya va Muzokara!",
+      "badgeRu": "Ложные друзья · Дипломатия и переговоры!",
+      "title": "mahal ≠ payt/vaqt (vakit) · uyarmak ≠ uyg‘otmoq (uyandırmak) · teklif ≠ uchrashuvga chaqirish (davet)!",
+      "titleRu": "mahal ≠ время (vakit) · uyarmak ≠ будить (uyandırmak) · teklif ≠ приглашение (davet)!",
+      "turkishText": "yanlış anlamaya mahal vermemek (= yer bırakmamak)  |  incitmeden uyarmak (= ikaz etmek) ≠ uyandırmak  |  davet (= çağrı) ≠ teklif (= öneri)",
+      "pronunciation": "[ma-HAL = o‘rin/joy/asos · u-yar-MAK = ogohlantirmoq · da:-VET = uchrashuvga taklif · tek-LİF = rasmiy taklif-loyiha]",
+      "uzExplanation": "Diplomatik va biznes muzokaralarda uchta o‘ta nozik `yalancı eş değer`:\n1) **`Mahal`**: o‘zbekchada «ertalabki mahal, shu mahal» = vaqt/payt (`vakit`). Turk tilida esa **`mahal`** = **joy, o‘rin, asos** (`olay mahalli`, **`yanlış anlamaya mahal vermemek`** = noto‘g‘ri tushunishga o‘rin qoldirmaslik!).\n2) **`Uyarmak`**: turk tilida **ogohlantirmoq, nozik tanbeh bermoq** (`incitmeden uyarmak`). O‘zbekcha «uyg‘otmoq» = `uyandırmak`, «uyalmoq» esa `utanmak`!\n3) **`Teklif`**: turk tilida **shartnoma/bitim taklifi, tashabbus** (`paket teklifi`, `uzlaşı teklifi`). O‘zbekcha «yig‘ilishga / mehmonga taklif qilmoq» esa turkchada **`davet etmek`** bo‘ladi (`toplantıya teklif etmek` XATO!).",
+      "ruExplanation": "Три тонких ложных друга в дипломатии и переговорах:\n1) **`Mahal`** — не «время/пора» (узб. `mahal` = тур. `vakit`), а «место, повод, основание» (`yanlış anlamaya mahal vermemek` — не оставлять места недоразумениям)!\n2) **`Uyarmak`** — «предупреждать, предостерегать» (`incitmeden uyarmak`), а не «будить» (`uyandırmak`)!\n3) **`Teklif`** — деловое или переговорное «предложение» (`paket teklifi`), тогда как приглашение на встречу/ужин — строго **`davet`** (`görüşmeye davet etmek`)!",
+      "wrongUzbekTransfer": "Heyetinizi yarınki yemeğe teklif ediyoruz; bu mahalde kimseyi incitmeden uyandırmak isteriz. (❌)",
+      "naturalTurkish": "Heyetinizi yarınki yemeğe davet ediyoruz; ayrıca yeni paket teklifimizi yanlış anlamaya mahal vermemek adına şeffaf biçimde paylaşarak bu kritik riski incitmeden uyarmak isteriz."
+    }
+  ],
+  "grammarLab": {
+    "title": "Barqaror kelishuv morfologiyasi: sür → sürdür → sürdürül → sürdürülebilir",
+    "titleRu": "Морфология устойчивого консенсуса: sür → sürdür → sürdürül → sürdürülebilir",
+    "root": "sür",
+    "rootMeaningUz": "davom etmoq, surmoq",
+    "rootMeaningRu": "длиться, продолжаться",
+    "harmonyType": "4-way (ince yuvarlak: ü) + ettirgen (-dür) + edilgen (-ül) + yeterlik (-ebil) + geniş zaman ortacı (-ir)",
+    "chain": [
+      {
+        "suffix": "-dür",
+        "surfaceForm": "sürdür",
+        "triggerVowel": "ü (ince, yuvarlak) → -dür (ettirgen çatı)",
+        "ruleNoteUz": "Ingichka lablangan «ü» dan keyin orttirma nisbat `-dür` ulanib «davom ettirmoq» o‘timli fe’lini yasaydi.",
+        "ruleNoteRu": "После мягкой огублённой «ü» понудительный суффикс `-dür` образует глагол «продолжать, поддерживать».",
+        "meaningUz": "davom ettirmoq",
+        "meaningRu": "продолжать, поддерживать"
+      },
+      {
+        "suffix": "-ül",
+        "surfaceForm": "sürdürül",
+        "triggerVowel": "ü (ince, yuvarlak) → -ül (edilgen çatı)",
+        "ruleNoteUz": "Majhul nisbat `-ül` qo‘shilib «davom ettirilmoq, uzoq muddat saqlanmoq» ma’nosini beradi.",
+        "ruleNoteRu": "Страдательный аффикс `-ül` даёт значение «поддерживаться, сохраняться длительно».",
+        "meaningUz": "davom ettirilmoq",
+        "meaningRu": "поддерживаться, продолжаться"
+      },
+      {
+        "suffix": "-ebil",
+        "surfaceForm": "sürdürülebil",
+        "triggerVowel": "ü (ince) → -ebil (yeterlik birleşik fiili)",
+        "ruleNoteUz": "Imkoniyat qo‘shma fe’li `-ebil` qo‘shilib «uzoq muddat davom ettirilishi mumkin bo‘lmoq» ma’nosini yaratadi.",
+        "ruleNoteRu": "Модальный компонент `-ebil` придаёт значение «мочь поддерживаться устойчиво».",
+        "meaningUz": "barqaror davom ettirilishi mumkin bo‘lmoq",
+        "meaningRu": "быть способным устойчиво поддерживаться"
+      },
+      {
+        "suffix": "-ir",
+        "surfaceForm": "sürdürülebilir",
+        "triggerVowel": "i (ince, düz) → -ir (geniş zaman sıfat-fiili)",
+        "ruleNoteUz": "Hozirgi-kelasi zamon sifatdoshi `-ir` qo‘shilib zamonaviy diplomatiya va muzokara sifatini yaratadi: `sürdürülebilir uzlaşı`.",
+        "ruleNoteRu": "Причастный аффикс `-ir` формирует ключевое прилагательное современной дипломатии: `sürdürülebilir uzlaşı`.",
+        "meaningUz": "barqaror, uzoq muddatli",
+        "meaningRu": "устойчивый, долгосрочный"
+      }
+    ],
+    "challengePromptUz": "«Faqat kuch bosimi bilan majburlangan bitim tezda sinadi; haqiqiy barqaror kelishuv (`... uzlaşı`) esa har ikki tomonning manfaatini himoya qiluvchi `ihtiyaç odaklı müzakere`dan tug‘iladi» gapida benuqson shaklni tanlang:",
+    "challengePromptRu": "Выберите безупречную форму для предложения «Навязанная силой сделка быстро рушится, а подлинный устойчивый консенсус (`... uzlaşı`) рождается из переговоров по интересам»:",
+    "challengeStem": "Yalnızca baskıyla dayatılan bir anlaşma hızla dağılır; gerçek ve ___ bir uzlaşı ise her iki tarafın temel ihtiyaçlarını gözeten müzakereden doğar.",
+    "challengeOptions": [
+      "sürdürülebilir",
+      "sürdürülebılır",
+      "sürdürülabilir",
+      "sürdürebilir"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "Majhul nisbat (`-ül`, chunki kelishuv o‘zi davom ettiruvchi emas, davom ettiriluvchi obyekt!) va ingichka unlilar uyg‘unligi (`ü-ü-ü-e-i-i`) faqat `sürdürülebilir` shaklida to‘g‘ri bajarilgan.",
+    "explanationRu": "Пассивный залог (`-ül`, так как консенсус поддерживается сторонами) и гармония мягких гласных верно соблюдены только в `sürdürülebilir`."
+  },
+  "speaking": {
+    "scenario": "Uch tomonlama xalqaro muzokarada madaniy ziddiyat va `sen dili` tufayli kelib chiqqan `güven bunalımı`ni vositachi sifatida yumshatib tomonlarni `pakete bağlamak` yechimiga yetaklash",
+    "scenarioRu": "Деэскалация кризиса доверия (`güven bunalımı`) на трёхсторонних международных переговорах в роли медиатора и перевод сторон к пакетному соглашению",
+    "targetPhrase": "Suçlayıcı sen dilinden çıkıp tarafların temel kaygılarını yeniden çerçevelediğimizde, hem yüz kurtarma duyarlılığını korumuş hem de esnemeyen koşullarla müzakere marjı arasında sürdürülebilir bir uzlaşı zemini kurmuş oluruz.",
+    "pronunciationGuide": "[suç-la-yı-CI sen di-lin-DEN çı-KIP · ta-raf-la-RIN te-mel kay-gı-la-rı-nı ye-ni-DEN çer-çe-ve-le-di-i-miz-DE · hem YÜZ kur-tar-ma du-yar-lı-lı-ı-nı ko-ru-MUŞ · hem de es-NE-me-yen ko-şul-LAR-la mü-za:-ke-RE mar-jı a-ra-sın-da sür-dü-rü-le-bi-LİR bir uz-la-ŞI ze-mi-ni kur-muş o-LU-ruz]",
+    "meaningUz": "Ayblovchi «sen» tilidan chiqib tomonlarning tub xavotirlarini qayta ramkalaganimizda ham yuz saqlash sezgirligini himoya qilgan, ham o‘zgarmas shartlar bilan muzokara oralig‘i o‘rtasida barqaror kelishuv zaminini qurgan bo‘lamiz.",
+    "meaningRu": "Уйдя от обвинительного «ты-языка» и переформулировав базовые тревоги сторон, мы одновременно защищаем их лицо и создаём прочную основу устойчивого консенсуса между жёсткими условиями и пространством для манёвра.",
+    "roleplayPromptTr": "Uluslararası bir ortak girişim toplantısında arabulucusunuz. Avrupalı ortak sert bir sen diliyle «Hiçbir taahhüdünüzü zamanında yerine getirmiyorsunuz» dedi; Türk ve Özbek heyet üyeleri itibarlarının zedelendiğini hissedip masadan kalkmak üzere. Eşit mesafede durarak gerilimi nasıl yatıştırır, sözleri nasıl yeniden çerçeveler ve iki tarafı ihtiyaç odaklı müzakereye nasıl döndürürsünüz?",
+    "roleplayPromptUz": "Xalqaro qo‘shma loyiha yig‘ilishida vositachisiz. Yevropalik hamkor keskin «sen» tili bilan «Hech bir majburiyatingizni vaqtida bajarmayapsiz» dedi; turk va o‘zbek delegatsiyasi a’zolari obro‘siga putur yetganini his qilib `masadan kalkmak` arafasida. `Eşit mesafede durmak`ni saqlab taranglikni qanday bosasiz, so‘zlarni qanday `yeniden çerçeveleme` qilasiz va ikki tomonni `ihtiyaç odaklı müzakere`ga qanday qaytarasiz?",
+    "roleplayPromptRu": "Вы медиатор на встрече международного совместного предприятия. Европейский партнёр резко бросил на «ты-языке»: «Вы не выполняете ни одного обязательства в срок!» Турецкая и узбекская делегации готовы встать из-за стола. Как вы, сохраняя беспристрастность, разрядите накал, выполните рефрейминг и вернёте стороны к переговорам по интересам?",
+    "modelReplies": [
+      "Lütfen birkaç dakikalığına nefes alalım; buradaki herkesin bu projenin başarısı için ciddi emek verdiğini görüyorum. İzninizle duyduğumu yansıtıcı dinleme ile özetleyeyim: Bir yanda teslim takviminin aksamasından doğan haklı bir mali kaygı, diğer yanda ise ekibin itibarının ve emeğinin görülmesine yönelik güçlü bir saygı beklentisi var. Gelin kim haklı tartışmasını bir kenara bırakıp gecikmenin teknik nedenlerini masaya koyalım; hangi koşullar esnemeyen sınırımız, hangi noktalarda müzakere marjımız var, birlikte pakete bağlayalım.",
+      "Arabulucu olarak her iki heyete de eşit mesafede durduğumu hatırlatmak isterim. Az önceki sert ifadenin ardında kişisel bir suçlama değil, yıl sonu denetimine dair yoğun bir zaman baskısı olduğunu hissediyorum; aynı şekilde diğer heyetin bu üslup karşısında kırılması da son derece anlaşılır. Yanlış anlamaya mahal vermemek adına şimdi ben diliyle temel ihtiyaçlarımızı sıralayalım ve asgari müşterek üzerinde ilk kademeli güven adımını belirleyelim."
+    ],
+    "tipsUz": [
+      "Vositachi nutqida ohang pastroq, vazmin va shoshmasdan bo‘lishi kerak; hech bir tomonning shaxsiy xatosini takrorlamay faqat ehtiyojlarni (`mali kaygı` ↔ `emeğe saygı`) teng tarozida tilga oling.",
+      "Keskin bahsni yumshatganda «Biri noto‘g‘ri gapirdi» demasdan, «Bir yanda ..., diğer yanda ...» qolipi bilan `eşit mesafede durmak`ni darhol namoyish eting."
+    ],
+    "tipsRu": [
+      "В речи медиатора снизьте темп и громкость; никогда не повторяйте личные обвинения — назовите в равном балансе базовые потребности обеих сторон («Bir yanda ..., diğer yanda ...»).",
+      "Формулировка `duygu yansıtma` («... kırılması son derece anlaşılır») мгновенно снимает защитную реакцию и возвращает делегации за стол."
+    ]
+  },
+  "reading": {
+    "title": "Masadan Kalkmadan Önce: Kültürler Arası Arabuluculukta Yüz Kurtarma, Yeniden Çerçeveleme ve Sürdürülebilir Uzlaşı",
+    "titleRu": "Прежде чем встать из-за стола: сохранение лица, рефрейминг и устойчивый консенсус в межкультурной медиации",
+    "passageTr": "Uluslararası diplomasi ve çok uluslu iş görüşmelerinde müzakerelerin tıkanması, sanıldığının aksine çoğu zaman yalnızca ekonomik çıkar çatışmasından kaynaklanmaz. Masada en zor çözülen düğümler, tarafların farkında olmadan taşıdığı kültürel normların ve iletişim kodlarının çarpışmasından doğar. Kültürler arası iletişim kuramının temel ayrımlarından biri olan yüksek bağlamlı kültür ile düşük bağlamlı kültür ekseni, bu görünmez gerilimi açıklayan en güçlü mercektir. Düşük bağlamlı kültürlerde anlam, neredeyse tamamen açıkça söylenen sözcüklerde taşınır; doğrudan iletişim, net itiraz ve şeffaf eleştiri güvenilirlik ve iyi niyet göstergesi sayılır. Buna karşılık yüksek bağlamlı kültürlerde sözün tonu, söylenme zamanı, hiyerarşi ve ilişki ağı en az sözcüklerin kendisi kadar anlam taşır; dolaylı iletişim, yüz kurtarma ve itibar koruma ilkeleri gözetilmeden dile getirilen en haklı teknik eleştiri bile ağır bir saygısızlık yahut kötü niyetli yorum olarak algılanabilir. Üstelik aynı masada bu iki alışkanlığın bir arada bulunduğunu fark edemeyen heyetler, çoğu kez niyet ayrılığı bulunmayan bir pürüzü bile kalıcı bir kriz hâline getirir.\n\nBu iki dünyanın karşılaştığı masalarda en sık rastlanan kırılma, kültürel ön yargı ile beslenen bir güven bunalımıdır. Doğrudan iletişim alışkanlığına sahip bir müzakereci, yüksek bağlamlı ortağının pürüzlü bir konuda kullandığı ihtiyatlı ifadeyi yahut yuvarlak ifadeyi bir gizli gündem işareti sanabilir. Öte yandan yüksek bağlamlı heyet, düşük bağlamlı ortağın kalabalık bir toplantıda başvurduğu sert sen dilini kendi kurumsal itibarına yönelik açık bir saldırı olarak okur. Tam bu eşikte kültürel tabu ya da onur hassasiyeti zedelenirse taraflar rasyonel kazanımlarını bile unutup katı tutum sergilemeye, hatta masadan kalkmaya yönelir. Dolayısıyla nitelikli bir kültürler arası çeviri, yalnızca bir dilin kelimelerini ötekine aktarmak değil, sözün ardındaki niyeti ve kültürler arası duyarlılığı karşı tarafa güvenle taşımaktır.\n\nKültürel aracılık ve profesyonel arabuluculuk işte bu kırılma anında devreye girer. Başarılı bir arabulucunun ilk şartı, her koşulda eşit mesafede durmak ve taraf tutmamaktır çünkü taraflardan biri bile hakemin öteki tarafa meylettiğini sezerse diyalog kanalı anında kapanır. Arabulucu, uzlaştırıcı ton ve kapsayıcı dil kullanarak önce etkin dinleme ve yansıtıcı dinleme uygular; tarafların yalnızca taleplerini değil, sözlerinin altındaki kaygıyı da duygu yansıtma yoluyla görünür kılar. Ardından arabuluculuğun en dönüştürücü aracı olan yeniden çerçeveleme başlar: «Siz sözünüzü tutmuyorsunuz» biçimindeki suçlayıcı sen dili, «Takvimin öngörülebilir kalması her iki ortak için de hayati önem taşıyor; gecikmeye yol açan teknik engeli birlikte nasıl çözebiliriz?» şeklinde nötr bir ortak soruna dönüştürülür. Bu hamle, hem suçlayıcı dilden kaçınmayı sağlar hem de her iki tarafa itibarını koruyarak masaya dönme olanağı, yani yüz kurtarma alanı açar.\n\nPragmatik düzeyde bu dengeyi taşıyan iki incelikli nezaket mekanizması vardır: olumlu nezaket ve olumsuz nezaket. Olumlu nezaket, tarafların ortak amaçlarını ve çözüm ortağı kimliğini öne çıkararak duygusal mesafeyi kapatır; olumsuz nezaket ise muhatabın karar özerkliğine baskı kurmadan söz yumuşatma ve yumuşak geçiş araçlarıyla hareket alanı bırakır. İyi bir müzakereci, ben diliyle kendi ihtiyacını yanlış anlamaya mahal vermeyecek açıklıkta dile getirirken karşı tarafı incitmeden uyarmayı ve gerektiğinde saygıyı zedelemeden sınır koymayı bilir. Kimi zaman çok hassas bir kültürel çatışmayı büyük salonda herkesin önünde çözmeye çalışmak yerine, kamuoyu baskısından uzak sessiz diplomasi veya taraflar arasında gidip gelen mekik diplomasisi yürütmek, gerilimi yatıştırmak ve ön yargıyı kırmak açısından çok daha verimli sonuç verir.\n\nGerilim yatışıp taraflar karşı tarafın penceresinden bakmaya başladığında arabuluculuk ikinci ve en somut evresine, yani kilitlenmeyi çözmeye geçer. Müzakerelerin büyük bölümü, tarafların «ya hep ya hiç» mantığıyla sürdürdüğü konum pazarlığı yüzünden çıkmaza girer. Çıkmazdan çıkış yolu, konumların arkasındaki gerçek gerekçeleri ortaya çıkaran ihtiyaç odaklı müzakereye geçmektir. Her heyet, kesinlikle vazgeçemeyeceği esnemeyen koşullarını açıkça ayırıp hangi alanlarda esneklik gösterebileceğini, yani müzakere marjını masaya getirdiğinde farklı öncelikleri birbirine pakete bağlamak mümkün olur. Bir tarafın takvim esnekliği ötekinin kalite güvencesiyle dengelendiğinde asgari müşterek üzerinde kademeli güven adımları atılır ve tarafları yakınlaştıran gerçek bir denge politikası kurulur. Böylece çatışma önleme ve çatışmayı yönetme becerisi, geçici bir ateşkesin ötesine geçerek karşılıklı kazanım, el sıkışma ve uzun vadeli bir uzlaşma kültürü doğurur. Kısacası, kültürler arası arabuluculuk bir zayıflık ya da ödün verme sanatı değil; empatik yaklaşım, açık iletişim ve ince dil ustalığıyla kalıcı barış ve sürdürülebilir uzlaşı inşa etme zanaatıdır.",
+    "question": {
+      "id": "q_tr_c2_26_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 1 va 2-xatboshilariga ko‘ra, `yüksek bağlamlı kültür` va `düşük bağlamlı kültür` vakillari o‘rtasida `güven bunalımı` ko‘pincha qanday ikki tomonlama noto‘g‘ri talqindan kelib chiqadi?",
+      "textRu": "Из какого двустороннего неверного толкования между высоко- и низкоконтекстными культурами чаще всего возникает `güven bunalımı` согласно 1-му и 2-му абзацам?",
+      "options": [
+        "Past kontekstli tomon yuqori kontekstli sherikning `ihtiyatlı / yuvarlak ifade`sini `gizli gündem` deb gumon qiladi; yuqori kontekstli tomon esa past kontekstli sherikning jamoa oldidagi keskin `sen dili`ni `yüz kurtarma / itibar koruma`ga hujum va `kötü niyetli yorum` sifatida o‘qiydi",
+        "Ikkala tomon ham faqat iqtisodiy raqamlar bo‘yicha kelisha olmagani uchun, madaniy me’yorlar muzokaraga deyarli ta’sir ko‘rsatmaydi",
+        "Yuqori kontekstli madaniyat vakillari faqat keskin `doğrudan iletişim`ni, past kontekstli vakillar esa faqat `dolaylı iletişim`ni yoqlaydi",
+        "Madaniyatlararo nizolar faqat tarjimonlarning grammatik xatosi tufayli sodir bo‘ladi va `kültürel norm`lar bilan bog‘liq emas"
+      ],
+      "correctIndex": 0,
+      "explanation": "1–2-xatboshilarda past kontekstli tomon `ihtiyatlı / yuvarlak ifade`ni `gizli gündem` deb o‘ylashi, yuqori kontekstli tomon esa jamoa oldidagi `sen dili`ni obro‘ga hujum deb qabul qilishi oqibatida `güven bunalımı` tug‘ilishi aniq ko‘rsatilgan.",
+      "explanationRu": "В 1–2-м абзацах показано, что низкоконтекстная сторона подозревает скрытую повестку в обтекаемых формулировках, а высококонтекстная воспринимает прямой `sen dili` на публике как удар по репутации.",
+      "explanations": [
+        "To‘g‘ri! Ikkala madaniy qutbdagi o‘zaro noto‘g‘ri talqin mexanizmi matnga 100% mos.",
+        "1-xatboshi aynan muzokaralar ko‘pincha faqat iqtisodiy ziddiyatdan emas, madaniy kodlar to‘qnashuvidan to‘xtab qolishini ta’kidlaydi.",
+        "Bu variant yuqori va past kontekstli madaniyat xususiyatlarini teskari almashtirib qo‘ygan.",
+        "2-xatboshida haqiqiy `kültürler arası çeviri` faqat so‘z emas, niyat va madaniy sezgirlikni yetkazish ekani aytilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c2_26_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 3 va 4-xatboshilariga ko‘ra, vositachi `yeniden çerçeveleme` (refreyming) va `sessiz / mekik diplomasisi`ni nima maqsadda qo‘llaydi?",
+        "textRu": "С какой целью медиатор применяет `yeniden çerçeveleme` (рефрейминг), `sessiz diplomasi` и `mekik diplomasisi` согласно 3-му и 4-му абзацам?",
+        "options": [
+          "`Yeniden çerçeveleme` shaxsiy ayblovchi `sen dili`ni neytral umumiy muammoga aylantirib tomonlarga `yüz kurtarma` imkonini beradi; `sessiz diplomasi` va `mekik diplomasisi` esa jamoatchilik bosimisiz taranglikni bosib xurofotni sindirishga yordam beradi",
+          "`Yeniden çerçeveleme` aybdor tomonni hammaga oshkor qilish uchun, `mekik diplomasisi` esa muzokarani ommaviy axborot vositalarida jonli efirda olib borish uchun ishlatiladi",
+          "`Olumlu nezaket` suhbatdoshga qat’iy bosim o‘tkazish, `olumsuz nezaket` esa muzokaradan chiqib ketish usulidir",
+          "`Yeniden çerçeveleme` faqat iqtisodiy bandlarni o‘zgartirishni anglatadi va tomonlarning hissiyotiga (`duygu yansıtma`) aloqasi yo‘q"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida `yeniden çerçeveleme` ayblovchi `sen dili`ni neytral umumiy muammoga o‘girib `yüz kurtarma` maydoni ochishi, 4-xatboshida esa `sessiz diplomasi` va `mekik diplomasisi` ommaviy bosimsiz `gerilimi yatıştırmak` va `ön yargıyı kırmak`da samarali ekani izohlangan.",
+        "explanationRu": "В 3-м абзаце рефрейминг переводит личное обвинение в общую задачу с сохранением лица, а в 4-м тихая и челночная дипломатия показаны как способы снять напряжённость без давления публики.",
+        "explanations": [
+          "To‘g‘ri! Ham `yeniden çerçeveleme`, ham `sessiz / mekik diplomasisi`ning maqsadlari matnga to‘liq mos.",
+          "Matnda aynan jamoatchilik bosimidan yiroq `sessiz diplomasi` va ayblovsiz neytral til himoya qilingan.",
+          "4-xatboshida `olumlu nezaket` umumiy maqsad bilan yaqinlashtirish, `olumsuz nezaket` esa suhbatdosh erkinligiga bosim o‘tkazmaslik deb ta’riflangan.",
+          "3-xatboshida `yeniden çerçeveleme`dan oldin aynan `yansıtıcı dinleme` va `duygu yansıtma` qo‘llanishi ko‘rsatilgan."
+        ]
+      },
+      {
+        "id": "q_tr_c2_26_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 5-xatboshisiga ko‘ra, muzokarada `konum pazarlığı`dan `ihtiyaç odaklı müzakere`ga o‘tish qanday qilib `kilitlenmeyi çözmek`ka olib keladi?",
+        "textRu": "Как согласно 5-му абзацу переход от `konum pazarlığı` к `ihtiyaç odaklı müzakere` позволяет разблокировать тупик (`kilitlenmeyi çözmek`)?",
+        "options": [
+          "Har bir delegatsiya o‘zining voz kechib bo‘lmaydigan `esnemeyen koşul`larini moslashish mumkin bo‘lgan `müzakere marjı`dan ajratib ko‘rsatganda turlicha ustuvorliklarni bitta `pakete bağlamak`, `asgari müşterek`da `kademeli güven adımı` qo‘yish va `karşılıklı kazanım`ga erishish mumkin bo‘ladi",
+          "Ikkala tomon ham barcha `esnemeyen koşul`laridan butunlay voz kechib, bir tomonlama yon berish orqali vaqtinchalik sulh tuzadi",
+          "Tomonlar «ya hep ya hiç» pozitsiyasini yanada qattiqlashtirib, qarshi tomonni `masadan kalkmak`ka majbur qiladi",
+          "Vositachi tomonlarning ehtiyojlarini so‘ramasdan, o‘zi yakka tartibda majburiy qaror yozib beradi"
+        ],
+        "correctIndex": 0,
+        "explanation": "5-xatboshida `esnemeyen koşul` bilan `müzakere marjı`ni ajratish, turlicha ustuvorliklarni `pakete bağlamak`, `asgari müşterek` ustida `kademeli güven adımı` tashlash va shu orqali `karşılıklı kazanım` hamda `sürdürülebilir uzlaşı` qurish mexanizmi batafsil ochib berilgan.",
+        "explanationRu": "В 5-м абзаце описано разграничение жёстких условий (`esnemeyen koşul`) и пространства для манёвра (`müzakere marjı`), пакетная увязка (`pakete bağlamak`) и пошаговые меры доверия к взаимной выгоде.",
+        "explanations": [
+          "To‘g‘ri! 5-xatboshidagi boshi berk ko‘chadan chiqish formulasi barcha bosqichlari bilan aniq berilgan.",
+          "Matnda vositachilik bir tomonlama yon berish yoki vaqtinchalik sulh emas, `karşılıklı kazanım` va `sürdürülebilir uzlaşı` ekani ta’kidlangan.",
+          "«Ya hep ya hiç» mantiqi aynan boshi berk ko‘chaga olib kiruvchi `konum pazarlığı`ning o‘zi.",
+          "Vositachi hukm chiqaruvchi emas, tomonlarning ehtiyojlarini birlashtiruvchi xolis ko‘prikdir."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c2_26_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "Madaniyatlararo vositachilikning C2 tamoyilini ifodalovchi quyidagi turkcha diplomatik jumlani to‘g‘ri sintaktik tartibda yig‘ing («Ayblovchi tildan tiyilib tomonlarning asosiy xavotirlarini qayta ramkalay oladigan vositachi har ikki delegatsiyaning obro‘sini asragan holda barqaror kelishuvga yo‘l ochadi»):",
+      "textRu": "Соберите дипломатическое предложение уровня C2 о принципе межкультурной медиации в верном синтаксическом порядке:",
+      "orderedTokens": [
+        "Suçlayıcı dilden kaçınarak",
+        "tarafların temel kaygılarını yeniden çerçeveleyebilen arabulucu,",
+        "her iki heyetin itibarını koruyup",
+        "asgari müşterek üzerinde",
+        "sürdürülebilir bir uzlaşıya kapı aralar"
+      ],
+      "acceptedAnswers": [
+        "Suçlayıcı dilden kaçınarak tarafların temel kaygılarını yeniden çerçeveleyebilen arabulucu, her iki heyetin itibarını koruyup asgari müşterek üzerinde sürdürülebilir bir uzlaşıya kapı aralar.",
+        "Suçlayıcı dilden kaçınarak tarafların temel kaygılarını yeniden çerçeveleyebilen arabulucu, her iki heyetin itibarını koruyup asgari müşterek üzerinde sürdürülebilir bir uzlaşıya kapı aralar"
+      ],
+      "explanation": "Sintaktik tartib: usul ravishdoshi (`Suçlayıcı dilden kaçınarak`) → sifatdoshli ega (`tarafların temel kaygılarını yeniden çerçeveleyebilen arabulucu,`) → `-ıp` ravishdoshli to‘ldiruvchi guruhi (`her iki heyetin itibarını koruyup`) → o‘rin-asos holi (`asgari müşterek üzerinde`) → kesim (`sürdürülebilir bir uzlaşıya kapı aralar`).",
+      "explanationRu": "Синтаксический порядок: деепричастие (`Suçlayıcı dilden kaçınarak`) → причастное подлежащее (`... arabulucu,`) → деепричастный оборот на `-ıp` (`... koruyup`) → обстоятельство основы (`asgari müşterek üzerinde`) → сказуемое (`... kapı aralar`).",
+      "wrongFeedback": "Tartib: 1) «Suçlayıcı dilden kaçınarak» → 2) «tarafların temel kaygılarını yeniden çerçeveleyebilen arabulucu,» → 3) «her iki heyetin itibarını koruyup» → 4) «asgari müşterek üzerinde» → 5) «sürdürülebilir bir uzlaşıya kapı aralar».",
+      "wrongFeedbackRu": "Порядок: 1) «Suçlayıcı dilden kaçınarak» → 2) «tarafların temel kaygılarını yeniden çerçeveleyebilen arabulucu,» → 3) «her iki heyetin itibarını koruyup» → 4) «asgari müşterek üzerinde» → 5) «sürdürülebilir bir uzlaşıya kapı aralar»."
+    },
+    "freePrompt": {
+      "id": "q_tr_c2_26_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 250,
+      "text": "Xalqaro madaniy-iqtisodiy loyiha bosh vositachisi (`baş arabulucu`) sifatida yuqori kontekstli va past kontekstli ikki delegatsiya o‘rtasida kelib chiqqan `güven bunalımı`dan so‘ng tomonlarni `masaya dönmek`ka chorlovchi kamida 250 so‘zlik turkcha vositachilik ochilish bayonoti va yechim yo‘l xaritasini yozing:\n1) `Eşit mesafede durmak`, `taraf tutmamak`, `uzlaştırıcı ton` va `kapsayıcı dil` bilan taranglikni bosing (`gerilimi yatıştırmak`);\n2) `Yansıtıcı dinleme` va `duygu yansıtma` orqali ikki madaniyatning (`yüksek bağlamlı` vs `düşük bağlamlı`) ehtiyojlarini teng tan oling va keskin `sen dili` ayblovini `ben dili` hamda `yeniden çerçeveleme` bilan neytrallashtiring;\n3) `Konum pazarlığı`dan `ihtiyaç odaklı müzakere`ga o‘tish uchun `esnemeyen koşul`, `müzakere marjı`, `pakete bağlamak`, `asgari müşterek` va `kademeli güven adımı` asosida `sürdürülebilir uzlaşı` rejasini taklif qiling.",
+      "textRu": "В роли главного медиатора международного проекта напишите на турецком языке вступительное медиативное обращение и дорожную карту урегулирования объёмом не менее 250 слов после кризиса доверия (`güven bunalımı`) между высоко- и низкоконтекстной делегациями: 1) разрядите напряжённость, подчеркнув беспристрастность и инклюзивный тон; 2) примените рефлексивное слушание, отражение эмоций и рефрейминг (`sen dili` → `ben dili`) с сохранением лица; 3) предложите выход из тупика через `ihtiyaç odaklı müzakere`, `esnemeyen koşul`, `müzakere marjı`, `pakete bağlamak` и `kademeli güven adımı`.",
+      "contextSnippet": "Uch bo‘limli vositachilik bayonoti: [1. Eşit Mesafe ve Gerilimi Yatıştırma] → [2. Yansıtıcı Dinleme, Duygu Yansıtma ve Yeniden Çerçeveleme] → [3. İhtiyaç Odaklı Paket ve Kademeli Güven Adımları].",
+      "sampleResponse": "1. Eşit Mesafe ve Gerilimi Yatıştırma:\nDeğerli heyet başkanları ve saygın uzmanlar, bugünkü oturuma yeniden bir araya gelerek katıldığınız için her iki tarafa da içtenlikle teşekkür ederim. Dünkü toplantıda yaşanan görüş ayrılığının yarattığı yorgunluğu hepimiz hissediyoruz; ancak bugün aynı masa etrafında olmamız, diyalog kanalının ve iyi niyetle yaklaşma iradesinin güçlü kaldığını göstermektedir. Arabulucu olarak tüm taraflara eşit mesafede durduğumu, hiçbir aşamada taraf tutmayacağımı ve görüşmeleri kamuoyu baskısından uzak bir sessiz diplomasi ortamında, yalnızca ortak payda üretmek amacıyla yürüteceğimi açıkça ifade etmek isterim.\n\n2. Yansıtıcı Dinleme, Duygu Yansıtma ve Yeniden Çerçeveleme:\nİzninizle dünkü gerilimi yansıtıcı dinleme ile özetleyeyim. Bir yanda teslim takviminin aksaması hâlinde mali güvencelerin zedelenmesinden kaygı duyan ve düşük bağlamlı iletişim alışkanlığıyla bu riski doğrudan dile getiren bir yaklaşım var; diğer yanda ise sahadaki nesnel izin engellerine karşın ekibinin emeğine saygı bekleyen ve yüksek bağlamlı kültürün itibar koruma duyarlılığını taşıyan bir heyet bulunuyor. Her iki kaygı da son derece meşrudur. Yanlış anlamaya mahal vermemek adına, suçlayıcı sen dilini geride bırakarak durumu şöyle yeniden çerçeveleyelim: Karşımızda bir tarafın kusuru değil, birlikte aşmamız gereken ortak bir takvim ve koordinasyon darboğazı durmaktadır. Bu yaklaşımla hem yüz kurtarma duyarlılığını koruyabilir hem de açık iletişim ve söz yumuşatma dengesini kurabiliriz.\n\n3. İhtiyaç Odaklı Paket ve Kademeli Güven Adımları:\nKilitlenmeyi çözmek için katı konum pazarlığından ihtiyaç odaklı müzakereye geçmeyi öneriyorum. İlk aşamada her heyet yalnızca vazgeçemeyeceği esnemeyen koşullarını ve esneklik gösterebileceği müzakere marjını ben diliyle paylaşsın. Ardından yıl sonu denetim güvencesi ile ara raporlama esnekliğini dengeli bir biçimde pakete bağlayalım ve iki haftalık ortak izleme toplantılarıyla kademeli güven adımları oluşturalım. Asgari müşterek üzerinde kurulacak bu karşılıklı kazanım planı, her iki heyetin de çözüm ortağı olarak el sıkışacağı sürdürülebilir bir uzlaşıya giden en sağlam yoldur.",
+      "rubricCriteria": [
+        {
+          "id": "c2_26_w_c1",
+          "labelUz": "Kamida 250 ta tabiiy diplomatik turkcha so‘z hamda uch bosqichli vositachilik bayonoti tuzilmasi saqlangan",
+          "labelRu": "Не менее 250 естественных дипломатических турецких слов и чёткая трёхчастная структура обращения"
+        },
+        {
+          "id": "c2_26_w_c2",
+          "labelUz": "`Eşit mesafede durmak`, `taraf tutmamak`, `uzlaştırıcı ton` va `kapsayıcı dil` bilan haqiqiy betaraflik yaratilgan",
+          "labelRu": "Выдержана подлинная беспристрастность (`eşit mesafede durmak`, `taraf tutmamak`) и примирительный тон"
+        },
+        {
+          "id": "c2_26_w_c3",
+          "labelUz": "`Yansıtıcı dinleme`, `duygu yansıtma`, `yeniden çerçeveleme` (`sen dili` → umumiy muammo) va `yüz kurtarma` mahorat bilan qo‘llangan",
+          "labelRu": "Мастерски применены рефлексивное слушание, отражение эмоций, рефрейминг и сохранение лица"
+        },
+        {
+          "id": "c2_26_w_c4",
+          "labelUz": "`İhtiyaç odaklı müzakere`, `esnemeyen koşul`, `müzakere marjı`, `pakete bağlamak` va `kademeli güven adımı` aniq yechim rejasiga aylantirilgan",
+          "labelRu": "Предложен конкретный план выхода из тупика через `ihtiyaç odaklı müzakere`, `müzakere marjı`, `pakete bağlamak` и `kademeli güven adımı`"
+        }
+      ],
+      "explanation": "Namunaviy vositachilik bayonoti (275+ so‘z) xolis betaraflik, madaniy kodlarni aks ettiruvchi `yansıtıcı dinleme` + `yeniden çerçeveleme` va `pakete bağlamak`ka asoslangan amaliy yechim rejasini C2 darajasida mujassam etadi.",
+      "explanationRu": "Образцовое медиативное обращение (более 275 слов) воплощает беспристрастность, рефлексивное слушание, рефрейминг и пакетный план выхода из тупика уровня C2."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c2_26_trap",
+      "skillDomain": "speaking",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek diplomati turkcha muzokara nutqida uchta `yalancı eş değer` (`teklif` ↔ `davet`, `mahal` ↔ `vakit`, `uyandırmak` ↔ `uyarmak`) va keskin `sen dili` xatosiga yo‘l qo‘ydi. C2 madaniyatlararo vositachilik talablariga benuqson mos tuzatishni tanlang:",
+      "textRu": "В переговорной речи допущены три ложных друга (`teklif` ↔ `davet`, `mahal` ↔ `vakit`, `uyandırmak` ↔ `uyarmak`) и резкий `sen dili`. Выберите безупречное исправление уровня C2:",
+      "sentenceWithError": "Heyetinizi yarınki müzakereye teklif ediyorum; bu mahalde hep geç kalıyorsunuz, o yüzden ekibinizi sertçe uyandırın!",
+      "options": [
+        "Heyetinizi yarınki müzakereye davet ediyorum; yanlış anlamaya mahal vermemek adına, takvimdeki gecikmelerin mali süreci etkileyebileceği konusunda ekibinizi incitmeden uyarmanızı rica ederim.",
+        "Heyetinizi yarınki müzakereye teklif ediyorum; bu mahalde takvim konusunda ekibinizi uyandırmanızı bekliyorum.",
+        "Heyetinizi yarınki müzakereye davet ediyorum ama siz her zaman geç kalıyorsunuz, ekibinizi artık uyandırın.",
+        "Heyetinizi yarınki müzakereye teklif ediyorum; yanlış anlamaya mahal vermeden sizin hatanızı sertçe uyarmak zorundayım."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda barcha to‘rt nuqson mukammal tuzatilgan: yig‘ilishga chaqirish = `davet etmek` (`teklif` emas), `mahal` = `yanlış anlamaya mahal vermemek` iborasida o‘z o‘rnida, «ogohlantirmoq» = `incitmeden uyarmak` (`uyandırmak` = uyg‘otmoq!), hamda ayblovchi `sen dili` yumshoq `ben dili / olumsuz nezaket`ga o‘tkazilgan.",
+      "explanationRu": "В 1-м варианте исправлены все четыре ошибки: `davet ediyorum`, точный оборот `yanlış anlamaya mahal vermemek`, `incitmeden uyarmak` вместо `uyandırmak` и снятие обвинительного `sen dili`.",
+      "explanations": [
+        "To‘g‘ri! Barcha uchta soxta ekvivalent va pragmatik yumshatish (`incitmeden uyarmak`, `söz yumuşatma`) benuqson.",
+        "`Teklif ediyorum`, `bu mahalde` va `uyandırmak` xatolari tuzatilmasdan qolib ketgan.",
+        "`Siz her zaman geç kalıyorsunuz` — keskin `sen dili`, `uyandırın` esa «uyg‘oting» ma’nosida noto‘g‘ri soxta do‘st.",
+        "`Müzakereye teklif ediyorum` noto‘g‘ri (`davet`), `sizin hatanızı sertçe uyarmak` esa `yüz kurtarma` tamoyilini buzadi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c2_26_001",
+      "lemma": "kültürler arası iletişim",
+      "pos": "tamlama",
+      "uz": "madaniyatlararo muloqot",
+      "ru": "межкультурная коммуникация",
+      "exampleTr": "Başarılı bir kültürler arası iletişim, yalnızca karşı tarafın dilini bilmeyi değil, sessizliğin ve dolaylı reddin taşıdığı anlamları okumayı da gerektirir.",
+      "exampleUz": "Muvaffaqiyatli madaniyatlararo muloqot faqat qarshi tomon tilini bilishni emas, balki sukunat va bilvosita rad javobi anglatadigan ma’nolarni o‘qishni ham talab qiladi.",
+      "exampleRu": "Успешная межкультурная коммуникация требует не только знания языка собеседника, но и умения считывать смысл пауз и косвенных отказов.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_002",
+      "lemma": "kültürler arası duyarlılık",
+      "pos": "tamlama",
+      "uz": "madaniyatlararo sezgirlik va hurmat",
+      "ru": "межкультурная чувствительность",
+      "exampleTr": "Çok uluslu ortaklık görüşmelerinde yüksek kültürler arası duyarlılık sergileyen ekipler, yanlış anlamalardan doğan krizleri daha başlamadan önler.",
+      "exampleUz": "Ko‘p millatli hamkorlik muzokaralarida yuksak madaniyatlararo sezgirlik ko‘rsatadigan jamoalar tushunmovchilikdan tug‘iladigan inqirozlarning boshlanmasidanoq oldini oladi.",
+      "exampleRu": "Команды, проявляющие высокую межкультурную чувствительность на международных переговорах, предотвращают кризисы из-за недопонимания в зародыше.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_003",
+      "lemma": "kültürler arası çatışma",
+      "pos": "tamlama",
+      "uz": "madaniyatlararo ziddiyat/nizolar",
+      "ru": "межкультурный конфликт",
+      "exampleTr": "Zaman anlayışı ve hiyerarşi beklentilerindeki gizli farklar açıkça konuşulmadığında teknik bir anlaşmazlık hızla kültürler arası çatışmaya dönüşebilir.",
+      "exampleUz": "Vaqt tushunchasi va iyerarxiya kutishlaridagi yashirin farqlar ochiq muhokama qilinmaganda, texnik kelishmovchilik tezda madaniyatlararo nizoga aylanishi mumkin.",
+      "exampleRu": "Если скрытые расхождения в восприятии времени и иерархии не проговариваются, технический спор легко перерастает в межкультурный конфликт.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_004",
+      "lemma": "kültürler arası çeviri",
+      "pos": "tamlama",
+      "uz": "madaniyatlararo tarjima (so‘zlardan tashqari niyat va madaniy kodlarni yetkazish)",
+      "ru": "межкультурный перевод (передача культурных кодов)",
+      "exampleTr": "Arabulucu, tarafların sözlerini yalnızca başka bir dile değil, karşılıklı değer dizgelerinin anlayabileceği bir kültürler arası çeviri düzlemine taşır.",
+      "exampleUz": "Vositachi tomonlarning so‘zlarini faqat boshqa tilga emas, balki o‘zaro qadriyat tizimlari anglay oladigan madaniyatlararo tarjima maydoniga olib o‘tadi.",
+      "exampleRu": "Медиатор переводит слова сторон не просто на другой язык, а в плоскость межкультурного перевода, понятную ценностным системам обоих участников.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_005",
+      "lemma": "kültürel aracılık",
+      "pos": "tamlama",
+      "uz": "madaniy vositachilik, ikki madaniyat orasida ko‘prik vazifasi",
+      "ru": "культурное посредничество (медиация)",
+      "exampleTr": "İki toplumu da içeriden tanıyan danışmanların üstlendiği kültürel aracılık rolü, kilitlenen bölgesel projeye yeniden güven kazandırdı.",
+      "exampleUz": "Har ikki jamiyatni ichkaridan biladigan maslahatchilar bajargan madaniy vositachilik vazifasi to‘xtab qolgan mintaqaviy loyihaga yana ishonch qaytardi.",
+      "exampleRu": "Культурное посредничество консультантов, изнутри знающих оба общества, вернуло доверие забуксовавшему региональному проекту.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_006",
+      "lemma": "kültürel empati",
+      "pos": "tamlama",
+      "uz": "madaniy empatiya (boshqa madaniyat vakili dunyoqarashini uning ichidan his etish)",
+      "ru": "культурная эмпатия",
+      "exampleTr": "Kültürel empati, kendi değerlerinden vazgeçmek değil, muhatabın tepkilerini onun tarihsel ve toplumsal deneyimi içinden kavrayabilmektir.",
+      "exampleUz": "Madaniy empatiya o‘z qadriyatlaridan voz kechish emas, balki suhbatdoshning munosabatlarini uning tarixiy va ijtimoiy tajribasi ichidan anglay olishdir.",
+      "exampleRu": "Культурная эмпатия означает не отказ от собственных ценностей, а способность понять реакции собеседника сквозь его исторический и социальный опыт.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_007",
+      "lemma": "kültürel norm",
+      "pos": "tamlama",
+      "uz": "madaniy me’yor, jamiyatda qabul qilingan yozilmagan qoida",
+      "ru": "культурная норма",
+      "exampleTr": "Bir toplumda açık sözlülük ve dürüstlük göstergesi olan doğrudan reddetme biçimi, başka bir kültürel norm içinde kırıcı bir nezaketsizlik sayılabilir.",
+      "exampleUz": "Bir jamiyatda ochiqko‘ngillik va halollik belgisi sanalgan to‘g‘ridan-to‘g‘ri rad etish shakli boshqa madaniy me’yorda dilni og‘rituvchi beodoblik deb baholanishi mumkin.",
+      "exampleRu": "Прямой отказ, воспринимаемый в одном обществе как знак честности, в рамках иной культурной нормы может расцениваться как обидная грубость.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_008",
+      "lemma": "kültürel tabu",
+      "pos": "tamlama",
+      "uz": "madaniy tabu, muhokamasi taqiqlangan yoki o‘ta nozik mavzu",
+      "ru": "культурное табу",
+      "exampleTr": "Müzakere öncesi hazırlık dosyasında heyetin karşılaşabileceği olası kültürel tabular ve protokol hassasiyetleri ayrıntılı biçimde listelendi.",
+      "exampleUz": "Muzokara oldi tayyorgarlik hujjatida delegatsiya duch kelishi mumkin bo‘lgan ehtimoliy madaniy tabular va protokol nozikliklari batafsil sanab o‘tildi.",
+      "exampleRu": "В предпереговорном досье подробно перечислили возможные культурные табу и протокольные тонкости, с которыми может столкнуться делегация.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_009",
+      "lemma": "kültürel ön yargı",
+      "pos": "tamlama",
+      "uz": "madaniy xurofot, oldindan shakllangan noxolis tasavvur",
+      "ru": "культурный предрассудок",
+      "exampleTr": "Taraflar masaya yerleşmiş kültürel ön yargılarla oturduğunda en masum öneri bile gizli bir tehdit ya da üstünlük taslama olarak yorumlanabilir.",
+      "exampleUz": "Tomonlar muzokara stoliga qotib qolgan madaniy xurofotlar bilan o‘tirganda eng begunoh taklif ham yashirin tahdid yoki ustunlik da’vosi sifatida talqin qilinishi mumkin.",
+      "exampleRu": "Когда стороны садятся за стол с укоренившимися культурными предрассудками, даже безобидное предложение может трактоваться как скрытая угроза.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_010",
+      "lemma": "yüksek bağlamlı kültür",
+      "pos": "tamlama",
+      "uz": "yuqori kontekstli madaniyat (ma’noning ko‘p qismi ishora, ton va munosabatdan anglanadigan madaniyat)",
+      "ru": "высококонтекстная культура",
+      "exampleTr": "Yüksek bağlamlı kültürlerde 'bunu biraz daha değerlendirelim' cümlesi, çoğu zaman açıkça söylenmeyen nazik bir ret anlamı taşır.",
+      "exampleUz": "Yuqori kontekstli madaniyatlarda 'buni yana biroz o‘ylab ko‘raylik' jumlasi ko‘pincha ochiq aytilmagan muloyim rad javobi ma’nosini bildiradi.",
+      "exampleRu": "В высококонтекстных культурах фраза «давайте ещё немного обдумаем это» нередко несёт смысл вежливого, но непроизнесённого напрямую отказа.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_011",
+      "lemma": "düşük bağlamlı kültür",
+      "pos": "tamlama",
+      "uz": "past kontekstli madaniyat (fikrlar aniq, ochiq va so‘zma-so‘z aytiladigan madaniyat)",
+      "ru": "низкоконтекстная культура",
+      "exampleTr": "Düşük bağlamlı kültürlerden gelen müzakereciler, tüm koşulların sözleşme metninde açık ve kesin maddelerle yazılmasını güvenin ön şartı sayar.",
+      "exampleUz": "Past kontekstli madaniyatlardan kelgan muzokarachilar barcha shartlar shartnoma matnida ochiq va qat’iy bandlarda yozilishini ishonchning birinchi sharti deb biladilar.",
+      "exampleRu": "Переговорщики из низкоконтекстных культур считают условием доверия предельно ясную и прямую фиксацию всех договорённостей в тексте контракта.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_012",
+      "lemma": "dolaylı iletişim",
+      "pos": "tamlama",
+      "uz": "bilvosita muloqot (keskin to‘qnashuvdan qochib, yumshoq ishoralar bilan fikr yetkazish)",
+      "ru": "косвенная коммуникация",
+      "exampleTr": "Dolaylı iletişimin baskın olduğu diplomatik çevrelerde itirazlar doğrudan reddedilerek değil, 'uygulama takvimi zorlayıcı görünüyor' gibi ifadelerle sezdirilir.",
+      "exampleUz": "Bilvosita muloqot ustun bo‘lgan diplomatik doiralarda e’tirozlar to‘g‘ridan-to‘g‘ri rad etilmay, 'ijro jadvali murakkab ko‘rinyapti' kabi iboralar orqali sezdiriladi.",
+      "exampleRu": "В дипломатической среде с преобладанием косвенной коммуникации возражения выражают не прямым «нет», а формулами вроде «график представляется напряжённым».",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_013",
+      "lemma": "doğrudan iletişim",
+      "pos": "tamlama",
+      "uz": "bevosita (ochiq-oydin) muloqot",
+      "ru": "прямая коммуникация",
+      "exampleTr": "Kriz anlarında zaman kaybını önlemek için doğrudan iletişime geçmek gerekir ama bunu kırıcı bir emir tonuna dönüştürmemek esastır.",
+      "exampleUz": "Inqiroz lahzalarida vaqt yo‘qotmaslik uchun bevosita muloqotga o‘tish zarur, ammo uni dilni og‘rituvchi buyruq ohangiga aylantirmaslik muhimdir.",
+      "exampleRu": "В критических ситуациях для экономии времени необходима прямая коммуникация, но важно не превращать её в резкий приказной тон.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_014",
+      "lemma": "yüz kurtarma",
+      "pos": "tamlama",
+      "uz": "yuzini (obro‘sini) saqlab qolish (pragmatikada muzokara tomoniga sha’nini yo‘qotmay chekinish imkoni)",
+      "ru": "сохранение лица (в переговорах и прагматике)",
+      "exampleTr": "Zekice tasarlanan ara formül, taviz vermek zorunda kalan heyetin kendi kamuoyu önünde onurlu bir yüz kurtarma çıkışı bulmasını sağladı.",
+      "exampleUz": "Oqilona ishlab chiqilgan oraliq formula yon berishga majbur bo‘lgan delegatsiyaga o‘z jamoatchiligi oldida obro‘sini saqlab chiqish yo‘lini berdi.",
+      "exampleRu": "Искусно составленная компромиссная формула дала уступившей делегации достойный вариант сохранения лица перед собственной аудиторией.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_015",
+      "lemma": "itibar koruma",
+      "pos": "tamlama",
+      "uz": "obro‘-e’tiborni asrash, sherik sha’nini ehtiyot qilish",
+      "ru": "защита репутации и достоинства партнёра",
+      "exampleTr": "Uzun soluklu ortaklıklarda kazanan tarafın övünmekten kaçınarak karşı tarafın itibar koruma kaygısını gözetmesi, gelecek anlaşmaların teminatıdır.",
+      "exampleUz": "Uzoq muddatli hamkorliklarda yutgan tomonning maqtanishdan tiyilib, sherikning obro‘sini asrash qayg‘usini inobatga olishi kelgusi bitimlarning kafolatidir.",
+      "exampleRu": "В долгих партнёрствах забота выигравшей стороны о защите репутации оппонента без торжества победы служит залогом будущих соглашений.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_016",
+      "lemma": "olumlu nezaket",
+      "pos": "tamlama",
+      "uz": "ijobiy xushmuomalalik (yaqinlik, hamjihatlik va umumiy maqsadni ta’kidlovchi xushmuomalalik)",
+      "ru": "позитивная вежливость",
+      "exampleTr": "Ortak başarıları anmak ve 'birlikte aşabiliriz' dilini kullanmak, muhatabın değer gördüğünü hissettiren güçlü bir olumlu nezaket stratejisidir.",
+      "exampleUz": "Umumiy yutuqlarni eslash va 'birgalikda yengamiz' tilini qo‘llash suhbatdoshga qadrlanayotganini his ettiruvchi kuchli ijobiy xushmuomalalik strategiyasidir.",
+      "exampleRu": "Упоминание общих успехов и риторика «мы преодолеем это вместе» выступают сильной стратегией позитивной вежливости, подчёркивающей ценность партнёра.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_017",
+      "lemma": "olumsuz nezaket",
+      "pos": "tamlama",
+      "uz": "salbiy/ehtiyotkor xushmuomalalik (suhbatdosh erkinligiga bosim o‘tkazmaslik strategiyasi)",
+      "ru": "негативная вежливость (уважение автономии собеседника)",
+      "exampleTr": "'Vaktinizi almazsam bir önerimi arz etmek isterim' gibi ifadeler, muhatabın özerklik alanına saygı duyan olumsuz nezaket kalıplarının tipik örneğidir.",
+      "exampleUz": "'Vaqtingizni olmasam, bir taklifimni bayon qilmoqchi edim' kabi iboralar suhbatdoshning mustaqillik maydonini hurmat qiluvchi ehtiyotkor xushmuomalalik qoliplarining tipik namunasidir.",
+      "exampleRu": "Формулы вроде «если я не отниму у вас время, позвольте предложить...» типичны для негативной вежливости, оберегающей свободу собеседника.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_018",
+      "lemma": "söz yumuşatma",
+      "pos": "tamlama",
+      "uz": "nutqni yumshatish, xedjing (keskin hukm yoki radni muloyimlashtiruvchi lisoniy usul)",
+      "ru": "смягчение высказывания, хеджирование",
+      "exampleTr": "Doğrudan 'bu madde kabul edilemez' demek yerine 'bu düzenleme mevcut hâliyle bazı güçlükler doğurabilir' diyerek söz yumuşatma uygulandı.",
+      "exampleUz": "To‘g‘ridan-to‘g‘ri 'bu bandni qabul qilib bo‘lmaydi' deyish o‘rniga 'ushbu tartib hozirgi holida ayrim qiyinchiliklar tug‘dirishi mumkin' deya nutqni yumshatish qo‘llandi.",
+      "exampleRu": "Вместо резкого «этот пункт неприемлем» применили смягчение высказывания: «в нынешней редакции эта норма может вызвать затруднения».",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_019",
+      "lemma": "ihtiyatlı ifade",
+      "pos": "tamlama",
+      "uz": "ehtiyotkor ifoda (qat’iy va’da yo ayblovdan tiyilgan diplomatik ibora)",
+      "ru": "осторожная формулировка",
+      "exampleTr": "Ön görüşmede heyet başkanı, henüz kesinleşmeyen mali taahhütler hakkında ihtiyatlı ifadeler kullanarak manevra alanını korudu.",
+      "exampleUz": "Dastlabki uchrashuvda delegatsiya rahbari hali uzil-kesil hal bo‘lmagan moliyaviy majburiyatlar haqida ehtiyotkor ifodalar qo‘llab, manevr maydonini saqlab qoldi.",
+      "exampleRu": "На предварительной встрече глава делегации использовал осторожные формулировки насчёт неутверждённых финансовых обязательств, сохранив поле для манёвра.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_020",
+      "lemma": "yuvarlak ifade",
+      "pos": "tamlama",
+      "uz": "silliq/umumiy ifoda (keskin majburiyat yuklamaydigan diplomatik jumla)",
+      "ru": "обтекаемая формулировка",
+      "exampleTr": "Ortak bildirideki yuvarlak ifadeler, her iki tarafın da kendi seçmenine anlaşmayı farklı bir başarı hikâyesi olarak anlatabilmesi için bilinçli seçildi.",
+      "exampleUz": "Qo‘shma bayonotdagi silliq ifodalar har ikki tomon ham o‘z saylovchilariga kelishuvni turlicha muvaffaqiyat hikoyasi sifatida taqdim eta olishi uchun ataylab tanlandi.",
+      "exampleRu": "Обтекаемые формулировки в совместном коммюнике были подобраны сознательно, чтобы каждая сторона могла представить итог своей аудитории как успех.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_021",
+      "lemma": "yeniden çerçeveleme",
+      "pos": "isim",
+      "uz": "qayta ramkalash (nizo va ayblovni umumiy muammo yechimi sifatida qayta ifodalash)",
+      "ru": "рефрейминг, переформулирование рамки спора",
+      "exampleTr": "Arabulucu, 'bize söz hakkı vermiyorlar' şikâyetini 'karar süreçlerinde daha şeffaf bir katılım ihtiyacı' biçiminde yeniden çerçeveleme yaparak gerilimi çözdü.",
+      "exampleUz": "Vositachi 'bizga so‘z haqi berishmayapti' shikoyatini 'qaror qabul qilishda shaffofroq ishtirok ehtiyoji' tarzida qayta ramkalab, taranglikni yechdi.",
+      "exampleRu": "Медиатор снял напряжение с помощью рефрейминга, переведя жалобу «нам не дают слова» в запрос «на более прозрачное участие в принятии решений».",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_022",
+      "lemma": "etkin dinleme",
+      "pos": "tamlama",
+      "uz": "faol tinglash (javob tayyorlash o‘rniga suhbatdosh ma’no va ehtiyojini to‘liq qabul qilish)",
+      "ru": "активное слушание",
+      "exampleTr": "Göz teması, kısa onay ifadeleri ve özetleyici sorularla sürdürülen etkin dinleme, karşı tarafın savunma duvarını indiren ilk adımdır.",
+      "exampleUz": "Ko‘z aloqasi, qisqa tasdiq ishoralari va umumlashtiruvchi savollar bilan olib boriladigan faol tinglash qarshi tomonning himoya devorini tushiruvchi ilk qadamdir.",
+      "exampleRu": "Активное слушание с зрительным контактом, короткими подтверждениями и уточняющими вопросами становится первым шагом к снятию защитного барьера собеседника.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_023",
+      "lemma": "yansıtıcı dinleme",
+      "pos": "tamlama",
+      "uz": "aks ettiruvchi tinglash (eshitilgan fikrni o‘z so‘zi bilan tasdiqlab qaytarish)",
+      "ru": "рефлексивное слушание",
+      "exampleTr": "'Doğru anladıysam asıl kaygınız teslimat süresindeki belirsizlik' diyerek yapılan yansıtıcı dinleme, taraflar arasındaki yanlış anlamayı anında ortadan kaldırdı.",
+      "exampleUz": "'To‘g‘ri tushungan bo‘lsam, asosiy tashvishingiz yetkazib berish muddatidagi noaniqlik' tarzidagi aks ettiruvchi tinglash tomonlar o‘rtasidagi tushunmovchilikni darhol bartaraf etdi.",
+      "exampleRu": "Рефлексивное слушание фразой «если я верно понял, ваша главная тревога — неопределённость сроков поставки» мгновенно сняло недопонимание.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_024",
+      "lemma": "duygu yansıtma",
+      "pos": "tamlama",
+      "uz": "hissiyotni aks ettirish (tomonning xavotir yo ranjishini tan olib ifodalash)",
+      "ru": "отражение эмоций (приём медиации)",
+      "exampleTr": "Yalnızca maddi maddelere odaklanmadan önce 'bu gecikmenin yarattığı hayal kırıklığını görüyoruz' şeklinde yapılan duygu yansıtma, masadaki havayı hızla yumuşattı.",
+      "exampleUz": "Faqat moddiy bandlarga o‘tishdan oldin 'bu kechikish keltirgan hafsalasizlikni ko‘rib turibmiz' tarzida hissiyotni aks ettirish stoldagi muhitni tez yumshatdi.",
+      "exampleRu": "Отражение эмоций словами «мы видим разочарование, вызванное этой задержкой» перед обсуждением цифр быстро разрядило атмосферу за столом.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_025",
+      "lemma": "ihtiyaç odaklı müzakere",
+      "pos": "tamlama",
+      "uz": "ehtiyoj va manfaatlarga yo‘naltirilgan muzokara (qat’iy talab o‘rniga asl maqsadni yechish)",
+      "ru": "переговоры, ориентированные на интересы (потребности)",
+      "exampleTr": "Katı taleplerde diretme yerine altta yatan güvenlik ve prestij gereksinimlerini açığa çıkaran ihtiyaç odaklı müzakere, yaratıcı çözümlere kapı aralar.",
+      "exampleUz": "Qattiq talablarda oyoq tirash o‘rniga tagida yotgan xavfsizlik va obro‘ ehtiyojlarini ochib beruvchi manfaatga yo‘naltirilgan muzokara ijodiy yechimlarga yo‘l ochadi.",
+      "exampleRu": "Переговоры на основе интересов, раскрывающие глубинные потребности в безопасности и статусе вместо упрямого торга, открывают путь к творческим решениям.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_026",
+      "lemma": "konum pazarlığı",
+      "pos": "tamlama",
+      "uz": "pozitsiyaviy savdolashuv (har bir tomon o‘z talabida qattiq turib yon bermasligi)",
+      "ru": "позиционный торг",
+      "exampleTr": "İki heyet de yalnızca kendi başlangıç rakamını savunarak konum pazarlığına saplanınca ortak yarar sağlayacak alternatif seçenekler gözden kaçtı.",
+      "exampleUz": "Har ikki delegatsiya faqat o‘z boshlang‘ich raqamini himoya qilib pozitsiyaviy savdolashuvga botib qolgach, umumiy foyda keltiruvchi muqobil variantlar nazardan chetda qoldi.",
+      "exampleRu": "Когда обе делегации увязли в позиционном торге вокруг стартовых цифр, взаимовыгодные альтернативы выпали из поля зрения.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_027",
+      "lemma": "gizli gündem",
+      "pos": "tamlama",
+      "uz": "yashirin kun tartibi, oshkor qilinmagan asl maqsad",
+      "ru": "скрытая повестка дня",
+      "exampleTr": "Görüşmede gizli gündem kuşkusu doğduğunda en makul teknik teklifler bile taraflarca derin bir güvensizlikle karşılanır.",
+      "exampleUz": "Uchrashuvda yashirin kun tartibi shubhasi paydo bo‘lganda eng ma’qul texnik takliflar ham tomonlar tomonidan chuqur ishonchsizlik bilan qarshilanadi.",
+      "exampleRu": "Стоит на встрече возникнуть подозрению в скрытой повестке, как даже самые разумные технические предложения начинают встречать с глубоким недоверием.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_028",
+      "lemma": "açık iletişim",
+      "pos": "tamlama",
+      "uz": "ochiq va shaffof muloqot",
+      "ru": "открытая (прозрачная) коммуникация",
+      "exampleTr": "Kısıtları ve beklentileri en baştan dürüstçe paylaşan açık iletişim, son dakika sürprizlerinin yarattığı güven sarsıntısını önler.",
+      "exampleUz": "Cheklovlar va kutishlarni boshidanoq halol aytib o‘tadigan ochiq muloqot so‘nggi daqiqadagi kutilmagan holatlar keltirib chiqaradigan ishonch inqirozining oldini oladi.",
+      "exampleRu": "Открытая коммуникация, честно обозначающая ограничения и ожидания с самого старта, предотвращает потерю доверия из-за неожиданных сюрпризов.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_029",
+      "lemma": "güven inşası",
+      "pos": "tamlama",
+      "uz": "ishonch barpo etish jarayoni",
+      "ru": "выстраивание доверия",
+      "exampleTr": "Büyük siyasal dosyalara geçmeden önce ticaret ve eğitim alanında küçük ortak adımlar atmak, sabırlı bir güven inşası stratejisidir.",
+      "exampleUz": "Katta siyosiy masalalarga o‘tishdan oldin savdo va ta’lim sohasida kichik qo‘shma qadamlar qo‘yish sabrli ishonch barpo etish strategiyasidir.",
+      "exampleRu": "Небольшие совместные шаги в торговле и образовании до перехода к крупным политическим досье составляют терпеливую стратегию выстраивания доверия.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_030",
+      "lemma": "güven bunalımı",
+      "pos": "tamlama",
+      "uz": "ishonch inqirozi, o‘zaro ishonchning chuqur darz ketishi",
+      "ru": "кризис доверия",
+      "exampleTr": "Verilen sözlerin üst üste ertelenmesi, ortaklar arasında yalnızca mali değil, kurumsal bir güven bunalımını da tetikledi.",
+      "exampleUz": "Berilgan va’dalarning ketma-ket kechiktirilishi hamkorlar o‘rtasida faqat moliyaviy emas, balki institutsional ishonch inqirozini ham keltirib chiqardi.",
+      "exampleRu": "Постоянные отсрочки выполнения обещаний спровоцировали между партнёрами не только финансовый, но и глубокий институциональный кризис доверия.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_031",
+      "lemma": "ön yargıyı kırmak",
+      "pos": "fiil",
+      "uz": "xurofot va noxolis tasavvurni sindirmoq",
+      "ru": "сломать (преодолеть) предубеждение",
+      "exampleTr": "Resmî oturumlar dışındaki samimi kültür buluşmaları, yıllardır yerleşmiş kalıpları yumuşatarak karşılıklı ön yargıyı kırmada kilit rol oynadı.",
+      "exampleUz": "Rasmiy majlislardan tashqaridagi samimiy madaniy uchrashuvlar yillar davomida qotib qolgan qoliplarni yumshatib, o‘zaro xurofotni sindirishda hal qiluvchi rol o‘ynadi.",
+      "exampleRu": "Неформальные культурные встречи вне официальных заседаний смягчили застарелые стереотипы и сыграли ключевую роль в преодолении взаимных предубеждений.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_032",
+      "lemma": "gerilimi yatıştırmak",
+      "pos": "fiil",
+      "uz": "taranglikni bosmoq, keskin vaziyatni tinchitmoq",
+      "ru": "разрядить напряжённость, утихомирить накал",
+      "exampleTr": "Oturum başkanı, sesler yükselince kısa bir kahve molası önerip taraflarla ayrı ayrı görüşerek salondaki gerilimi ustalıkla yatıştırdı.",
+      "exampleUz": "Majlis raisi ovozlar balandlashgach qisqa qahva tanaffusini taklif qilib, tomonlar bilan alohida gaplashish orqali zaldagi taranglikni mahorat bilan bosdi.",
+      "exampleRu": "Когда голоса повысились, председатель предложил короткий перерыв на кофе и, переговорив со сторонами по отдельности, искусно разрядил обстановку.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_033",
+      "lemma": "yumuşak geçiş",
+      "pos": "tamlama",
+      "uz": "silliq va yumshoq o‘tish (nozik mavzuga keskinliksiz o‘tish usuli)",
+      "ru": "мягкий переход",
+      "exampleTr": "Anlaşılan maddelerden ihtilaflı başlıklara yapılan yumuşak geçiş, heyetlerin savunma psikolojisine kapanmadan çözüme odaklanmasını sağladı.",
+      "exampleUz": "Kelishilgan bandlardan bahsli mavzularga qilingan yumshoq o‘tish delegatsiyalarga himoya holatiga o‘tmasdan yechimga e’tibor qaratish imkonini berdi.",
+      "exampleRu": "Мягкий переход от согласованных пунктов к спорным вопросам позволил делегациям сосредоточиться на поиске решения, не уходя в глухую оборону.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_034",
+      "lemma": "mekik diplomasisi",
+      "pos": "tamlama",
+      "uz": "mokisimon diplomatiya (vositachining tomonlar o‘rtasida qatnab kelishuv tayyorlashi)",
+      "ru": "челночная дипломатия",
+      "exampleTr": "Doğrudan aynı masaya oturamayan iki başkent arasında haftalarca süren mekik diplomasisi, sonunda ateşkes taslağının zeminini hazırladı.",
+      "exampleUz": "Bir stolga bevosita o‘tira olmayotgan ikki poytaxt o‘rtasida haftalab davom etgan mokisimon diplomatiya oxir-oqibat o‘t ochishni to‘xtatish loyihasiga zamin tayyorladi.",
+      "exampleRu": "Недели челночной дипломатии между двумя столицами, не готовыми сесть за один стол, в итоге подготовили почву для проекта перемирия.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_035",
+      "lemma": "sessiz diplomasi",
+      "pos": "tamlama",
+      "uz": "sokin/yopiq diplomatiya (OAV bosimisiz, ovoza qilmay olib boriladigan muzokara)",
+      "ru": "тихая дипломатия",
+      "exampleTr": "Kamuoyu baskısından uzak yürütülen sessiz diplomasi, liderlere iç politikada yıpranmadan esnek formüller üzerinde çalışma imkânı verir.",
+      "exampleUz": "Jamoatchilik bosimidan uzoq olib boriladigan sokin diplomatiya rahbarlarga ichki siyosatda zarar ko‘rmasdan moslashuvchan formulalar ustida ishlash imkonini beradi.",
+      "exampleRu": "Тихая дипломатия вдали от давления прессы даёт лидерам возможность прорабатывать гибкие формулы без репутационных потерь во внутренней политике.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_036",
+      "lemma": "tarafları yakınlaştırmak",
+      "pos": "fiil",
+      "uz": "tomonlarni bir-biriga yaqinlashtirmoq",
+      "ru": "сблизить позиции сторон",
+      "exampleTr": "Tarafsız gözlemcilerin sunduğu teknik geçiş takvimi, iki zıt öneri arasındaki mesafeyi daraltarak tarafları yakınlaştırmayı başardı.",
+      "exampleUz": "Xolis kuzatuvchilar taqdim etgan texnik o‘tish jadvali ikki qarama-qarshi taklif orasidagi masofani qisqartirib, tomonlarni yaqinlashtirishga muvaffaq bo‘ldi.",
+      "exampleRu": "Технический график переходного периода, предложенный независимыми наблюдателями, сократил разрыв между проектами и сумел сблизить стороны.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_037",
+      "lemma": "ortak dil bulmak",
+      "pos": "deyim",
+      "uz": "umumiy til topmoq, o‘zaro tushunish yo‘lini topmoq",
+      "ru": "найти общий язык",
+      "exampleTr": "Farklı hukuk geleneklerinden gelen uzmanlar, teknik kavramları birlikte tanımlayarak kısa sürede ortak dil bulmayı başardılar.",
+      "exampleUz": "Turli huquq an’analaridan kelgan mutaxassislar texnik tushunchalarni birgalikda ta’riflab, qisqa vaqtda umumiy til topishga erishdilar.",
+      "exampleRu": "Специалисты из разных правовых традиций совместно определили базовые термины и быстро сумели найти общий язык.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_038",
+      "lemma": "ortak payda üretmek",
+      "pos": "fiil",
+      "uz": "umumiy maxraj/zamin yaratmoq",
+      "ru": "выработать общий знаменатель (общую платформу)",
+      "exampleTr": "Başarılı bir arabulucunun en zorlu sınavı, görünürde uzlaşmaz çıkarlar arasında her iki kesime de makul gelen bir ortak payda üretmektir.",
+      "exampleUz": "Muvaffaqiyatli vositachining eng qiyin sinovi tashqi ko‘rinishdan kelishmas manfaatlar orasida har ikki tomonga ma’qul keladigan umumiy zamin yaratishdir.",
+      "exampleRu": "Главное испытание для искусного медиатора — выработать среди внешне несовместимых интересов общий знаменатель, приемлемый для обеих сторон.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_039",
+      "lemma": "asgari müşterek",
+      "pos": "tamlama",
+      "uz": "eng kam umumiy kelishuv nuqtasi, minimal umumiy asos",
+      "ru": "минимальный общий знаменатель, базовый консенсус",
+      "exampleTr": "Kapsamlı bir anlaşma hemen mümkün olmasa da tarafların üzerinde uzlaştığı asgari müşterekler yazılı bir yol haritasına bağlandı.",
+      "exampleUz": "Keng qamrovli bitim darhol imkonsiz bo‘lsa-da, tomonlar kelishgan minimal umumiy nuqtalar yozma yo‘l xaritasiga mustahkamlandi.",
+      "exampleRu": "Хотя всеобъемлющее соглашение оказалось невозможным сразу, базовый консенсус сторон закрепили в письменной дорожной карте.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_040",
+      "lemma": "denge politikası",
+      "pos": "tamlama",
+      "uz": "muvozanat siyosati",
+      "ru": "политика баланса (равновесия)",
+      "exampleTr": "Bölgesel anlaşmazlıklarda izlenen titiz denge politikası, ülkenin tüm aktörler nezdinde güvenilir bir arabulucu olarak kabul görmesini sağladı.",
+      "exampleUz": "Mintaqaviy kelishmovchiliklarda yuritilgan sinchkov muvozanat siyosati mamlakatning barcha ishtirokchilar nazarida ishonchli vositachi sifatida tan olinishini ta’minladi.",
+      "exampleRu": "Тщательно выверенная политика баланса в региональных спорах обеспечила стране признание в качестве надёжного посредника у всех сторон.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_041",
+      "lemma": "eşit mesafede durmak",
+      "pos": "ifade",
+      "uz": "teng masofada turmoq, barcha tomonlarga birdek xolis bo‘lmoq",
+      "ru": "держаться на равной дистанции, сохранять беспристрастность",
+      "exampleTr": "Arabulucunun oturum boyunca her iki heyete de eşit mesafede durması, önerdiği uzlaşı metninin meşruiyetini güçlendirdi.",
+      "exampleUz": "Vositachining majlis davomida har ikki delegatsiyaga teng masofada turishi u taklif qilgan kelishuv matnining qonuniyligini mustahkamladi.",
+      "exampleRu": "Равная дистанция, которую медиатор сохранял по отношению к обеим делегациям, укрепила легитимность предложенного им компромиссного текста.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_042",
+      "lemma": "taraf tutmamak",
+      "pos": "fiil",
+      "uz": "yon bosmaslik, betaraf qolmoq",
+      "ru": "не принимать чью-либо сторону, сохранять нейтралитет",
+      "exampleTr": "Moderatör yalnızca sözlerinde değil, beden dilinde ve süre dağılımında da taraf tutmamaya azami özen göstermek zorundadır.",
+      "exampleUz": "Moderator faqat so‘zlarida emas, balki tana tilida va vaqt taqsimotida ham hech kimga yon bosmaslikka alohida e’tibor qaratishi shart.",
+      "exampleRu": "Модератор обязан сохранять нейтралитет не только в словах, но и в языке тела, а также в распределении времени выступлений.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_043",
+      "lemma": "arabulucu dil",
+      "pos": "tamlama",
+      "uz": "vositachilik tili (yumshatuvchi, neytral va yarashtiruvchi nutq registri)",
+      "ru": "язык медиации (примирительный, нейтральный регистр)",
+      "exampleTr": "Suçlayıcı sıfatları ayıklayıp ortak hedefleri öne çıkaran arabulucu dil, en gergin toplumsal krizlerde bile diyaloğu canlı tutar.",
+      "exampleUz": "Ayblovchi sifatlarni chiqarib tashlab, umumiy maqsadlarni oldinga olib chiqadigan vositachilik tili eng tarang ijtimoiy inqirozlarda ham muloqotni tirik saqlaydi.",
+      "exampleRu": "Язык медиации, очищающий речь от обвинительных ярлыков и выделяющий общие цели, поддерживает диалог даже в острейших кризисах.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_044",
+      "lemma": "uzlaştırıcı ton",
+      "pos": "tamlama",
+      "uz": "yarashtiruvchi ohang",
+      "ru": "примирительный тон",
+      "exampleTr": "Sözcünün sert açıklamaların ardından benimsediği uzlaştırıcı ton, piyasaların ve diplomatik çevrelerin beklediği olumlu sinyali verdi.",
+      "exampleUz": "Matbuot kotibining keskin bayonotlardan keyin tanlagan yarashtiruvchi ohangi bozorlar va diplomatik doiralar kutgan ijobiy signalni berdi.",
+      "exampleRu": "Примирительный тон, взятый представителем после резких заявлений, подал рынкам и дипломатическим кругам долгожданный позитивный сигнал.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_045",
+      "lemma": "kapsayıcı dil",
+      "pos": "tamlama",
+      "uz": "qamrab oluvchi (inklyuziv) til (hech bir guruhni kamsitmaydigan va chetlatmaydigan nutq)",
+      "ru": "инклюзивный язык",
+      "exampleTr": "Çok kültürlü kurumların iç yönetmeliklerinde kapsayıcı dil kullanması, her çalışanın kendini eşit bir paydaş olarak görmesini destekler.",
+      "exampleUz": "Ko‘p madaniyatli tashkilotlarning ichki nizomlarida inklyuziv til qo‘llanishi har bir xodim o‘zini teng huquqli ishtirokchi deb his qilishiga ko‘maklashadi.",
+      "exampleRu": "Использование инклюзивного языка во внутренних регламентах многонациональных организаций помогает каждому сотруднику чувствовать себя равноправным участником.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_046",
+      "lemma": "suçlayıcı dilden kaçınmak",
+      "pos": "ifade",
+      "uz": "ayblovchi tildan tiyilmoq",
+      "ru": "избегать обвинительного тона",
+      "exampleTr": "Geçmiş hataları konuşurken dahi suçlayıcı dilden kaçınmak, muhatabın savunmaya geçmek yerine geleceğe dönük çözüm üretmesini kolaylaştırır.",
+      "exampleUz": "Hatto o‘tgan xatolarni muhokama qilar ekan, ayblovchi tildan tiyilish suhbatdoshga himoyaga o‘tish o‘rniga kelajakka qaratilgan yechim topishni osonlashtiradi.",
+      "exampleRu": "Отказ от обвинительного тона даже при разборе прошлых ошибок помогает собеседнику искать решения на будущее, а не уходить в защиту.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_047",
+      "lemma": "ben dili",
+      "pos": "tamlama",
+      "uz": "'men' tili (qarshi tomonni ayblamay, o‘z kuzatuvi va ehtiyojini bildirish usuli)",
+      "ru": "«я-высказывание» (бесконфликтный формат обратной связи)",
+      "exampleTr": "'Süreci sürekli aksatıyorsunuz' demek yerine 'takvim değiştiğinde planlamada zorlanıyorum' şeklinde kurulan ben dili, çatışmayı tırmandırmadan mesajı net iletir.",
+      "exampleUz": "'Jarayonni doim buzyapsiz' deyish o‘rniga 'jadval o‘zgarganda rejalashtirishda qiynalyapman' tarzida qurilgan 'men' tili nizoni kuchaytirmay fikrni aniq yetkazadi.",
+      "exampleRu": "«Я-высказывание» вроде «при изменении графика мне трудно планировать работу» вместо упрёка «вы постоянно срываете сроки» доносит мысль без эскалации.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_048",
+      "lemma": "sen dili",
+      "pos": "tamlama",
+      "uz": "'sen' tili (ayblovchi, qarshi tomon shaxsiga qaratilgan keskin muloqot shakli)",
+      "ru": "«ты-высказывание» (обвинительная речевая стратегия)",
+      "exampleTr": "Karşı tarafı yargılayan ve savunma refleksini anında tetikleyen sen dili, hassas uzlaşma oturumlarında iletişimi hızla kilitleyen başlıca hatadır.",
+      "exampleUz": "Qarshi tomonni hukm qiladigan va himoya refleksini darhol qo‘zg‘atadigan 'sen' tili nozik kelishuv uchrashuvlarida muloqotni tezda boshi berk ko‘chaga tiqadigan asosiy xatodir.",
+      "exampleRu": "Обвинительное «ты-высказывание», мгновенно включающее защитную реакцию партнёра, является главной ошибкой, заводящей деликатные переговоры в тупик.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_049",
+      "lemma": "karşı tarafın penceresinden bakmak",
+      "pos": "deyim",
+      "uz": "qarshi tomonning derazasidan qaramoq (voqeani sherik ko‘zi bilan ko‘rishga urinmoq)",
+      "ru": "посмотреть глазами другой стороны",
+      "exampleTr": "Teklifi sunmadan önce bir an durup karşı tarafın penceresinden bakmak, hangi maddelerin masada doğrudan itiraz göreceğini önceden öngörmeyi sağlar.",
+      "exampleUz": "Taklifni berishdan oldin bir lahza to‘xtab qarshi tomon ko‘zi bilan qarash qaysi bandlar stolda darhol e’tirozga uchrashini oldindan ko‘rish imkonini beradi.",
+      "exampleRu": "Попытка перед подачей предложения посмотреть глазами другой стороны позволяет заранее предвидеть, какие пункты сразу вызовут возражения.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_050",
+      "lemma": "empatik yaklaşım",
+      "pos": "tamlama",
+      "uz": "empatik yondashuv, hamdardlik va tushunishga asoslangan munosabat",
+      "ru": "эмпатический подход",
+      "exampleTr": "İlkelerden ödün vermeden sergilenen empatik yaklaşım, muhatabın kaygılarını ciddiye aldığınızı göstererek iş birliği isteğini güçlendirir.",
+      "exampleUz": "Tamoyillardan voz kechmay namoyon etilgan empatik yondashuv suhbatdosh tashvishlarini jiddiy qabul qilayotganingizni ko‘rsatib, hamkorlik istagini kuchaytiradi.",
+      "exampleRu": "Эмпатический подход без уступки в принципах показывает, что вы всерьёз относитесь к тревогам собеседника, и усиливает готовность к сотрудничеству.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_051",
+      "lemma": "çözüm ortağı",
+      "pos": "tamlama",
+      "uz": "yechim hamkori (muammoni birgalikda hal etuvchi tomon)",
+      "ru": "партнёр по поиску решений",
+      "exampleTr": "Rakipler birbirini düşman yerine aynı sorunun çözüm ortağı olarak tanımladığında müzakere dili de kendiliğinden yapıcı bir eksene kayar.",
+      "exampleUz": "Raqiblar bir-birini dushman emas, balki bitta muammoning yechim hamkori sifatida ko‘rganida muzokara tili ham o‘z-o‘zidan konstruktiv o‘zanga tushadi.",
+      "exampleRu": "Когда оппоненты начинают воспринимать друг друга не врагами, а партнёрами по решению общей задачи, язык переговоров сам становится конструктивным.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_052",
+      "lemma": "kilitlenmeyi çözmek",
+      "pos": "fiil",
+      "uz": "boshi berk ko‘chadan chiqmoq, muzokara to‘xtab qolishini yechmoq",
+      "ru": "разблокировать тупик, вывести переговоры из пата",
+      "exampleTr": "Üç gündür ilerlemeyen görüşmelerde kilitlenmeyi çözmek için yetki devri maddesi geçici olarak ayrı bir teknik komisyona aktarıldı.",
+      "exampleUz": "Uch kundan beri siljimayotgan muzokaralarda boshi berk ko‘chadan chiqish uchun vakolat o‘tkazish bandi vaqtincha alohida texnik komissiyaga topshirildi.",
+      "exampleRu": "Чтобы разблокировать тупик на переговорах, стоявших на месте три дня, пункт о передаче полномочий временно вынесли в отдельную техническую комиссию.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_053",
+      "lemma": "çıkmazdan çıkış yolu",
+      "pos": "tamlama",
+      "uz": "boshi berk ko‘chadan chiqish yo‘li",
+      "ru": "выход из тупика",
+      "exampleTr": "Bütünüyle reddedilen ilk taslağın ardından sunulan aşamalı geçiş modeli, her iki heyet için de kabul edilebilir bir çıkmazdan çıkış yolu sundu.",
+      "exampleUz": "Butunlay rad etilgan birinchi loyihadan so‘ng taqdim etilgan bosqichma-bosqich o‘tish modeli har ikki delegatsiya uchun maqbul chiqish yo‘lini ochdi.",
+      "exampleRu": "Модель поэтапного перехода, представленная после полного отклонения первого проекта, предложила обеим делегациям приемлемый выход из тупика.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_054",
+      "lemma": "kademeli güven adımı",
+      "pos": "tamlama",
+      "uz": "bosqichma-bosqich ishonch qadami",
+      "ru": "пошаговая мера укрепления доверия",
+      "exampleTr": "Sınır kapılarının belirli saatlerde yeniden açılması, büyük antlaşmaya giden yolda taraflarca denetlenen somut bir kademeli güven adımı oldu.",
+      "exampleUz": "Chegara o‘tkazish punktlarining ma’lum soatlarda qayta ochilishi katta bitim yo‘lida tomonlar nazorat qiladigan aniq bosqichma-bosqich ishonch qadami bo‘ldi.",
+      "exampleRu": "Возобновление работы пограничных переходов в определённые часы стало проверяемым пошаговым действием по укреплению доверия на пути к большому договору.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_055",
+      "lemma": "esneklik göstermek",
+      "pos": "fiil",
+      "uz": "moslashuvchanlik ko‘rsatmoq, oqilona yon berishga tayyor bo‘lmoq",
+      "ru": "проявить гибкость",
+      "exampleTr": "Temel güvenlik ilkelerinden sapmadan takvim ve ödeme yöntemlerinde esneklik göstermek, karşı tarafı da benzer bir uzlaşıya teşvik etti.",
+      "exampleUz": "Asosiy xavfsizlik tamoyillaridan chekinmay, muddat va to‘lov usullarida moslashuvchanlik ko‘rsatish qarshi tomonni ham shunday kelishuvga undadi.",
+      "exampleRu": "Проявление гибкости в сроках и способах оплаты при сохранении базовых принципов безопасности побудило партнёров к ответной уступчивости.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_056",
+      "lemma": "katı tutum",
+      "pos": "tamlama",
+      "uz": "qattiq va murosasiz pozitsiya",
+      "ru": "жёсткая (неуступчивая) позиция",
+      "exampleTr": "İlk oturumda sergilenen katı tutum, iç kamuoyuna güçlü görünme mesajı verse de masadaki manevra imkânlarını ciddi biçimde daralttı.",
+      "exampleUz": "Birinchi majlisda namoyish etilgan murosasiz pozitsiya ichki jamoatchilikka kuchli ko‘rinish ishorasini bersa-da, stoldagi manevr imkoniyatlarini jiddiy toraytirdi.",
+      "exampleRu": "Жёсткая позиция на первом раунде послала внутренней аудитории сигнал силы, но серьёзно сузила возможности для манёвра за столом.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_057",
+      "lemma": "esnemeyen koşul",
+      "pos": "tamlama",
+      "uz": "o‘zgarmas shart, savdolashuvga yotmaydigan qat’iy talab",
+      "ru": "неподлежащее пересмотру (жёсткое) условие",
+      "exampleTr": "Heyet, müzakere edilebilir yan maddeler ile kesinlikle ödün verilmeyecek esnemeyen koşullar arasındaki sınırı baştan açıkça çizdi.",
+      "exampleUz": "Delegatsiya muhokama qilinadigan ikkilamchi bandlar bilan mutlaqo yon berilmaydigan o‘zgarmas shartlar o‘rtasidagi chegarani boshidanoq aniq belgiladi.",
+      "exampleRu": "Делегация с самого начала чётко провела границу между обсуждаемыми деталями и жёсткими условиями, не подлежащими пересмотру.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_058",
+      "lemma": "müzakere marjı",
+      "pos": "tamlama",
+      "uz": "muzokara zaxirasi/oralig‘i (yon berish va kelishish uchun mavjud chegaralar)",
+      "ru": "пространство для манёвра на переговорах, переговорный люфт",
+      "exampleTr": "Yetki belgesinde tanımlanan dar müzakere marjı nedeniyle heyet, beklenmedik yeni teklifler karşısında başkentten ek onay beklemek zorunda kaldı.",
+      "exampleUz": "Vakolatnomada belgilangan tor muzokara oralig‘i tufayli delegatsiya kutilmagan yangi takliflar oldida poytaxtdan qo‘shimcha ruxsat kutishga majbur bo‘ldi.",
+      "exampleRu": "Из-за узкого пространства для манёвра, заданного мандатом, делегации пришлось запрашивать дополнительное согласие столицы на новые предложения.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_059",
+      "lemma": "pakete bağlamak",
+      "pos": "fiil",
+      "uz": "paket shaklida bog‘lamoq (bir nechta bandni o‘zaro muvozanatli yagona bitimga birlashtirmoq)",
+      "ru": "увязать в единый пакет (соглашений)",
+      "exampleTr": "Ayrı ayrı tartışıldığında tıkanan gümrük ve vize dosyalarını tek bir dengeli pakete bağlamak, karşılıklı onay sürecini hızlandırdı.",
+      "exampleUz": "Alohida muhokama qilinganda tiqilib qoladigan bojxona va viza masalalarini bitta muvozanatli paketga bog‘lash o‘zaro ma’qullash jarayonini tezlashtirdi.",
+      "exampleRu": "Увязка таможенного и визового вопросов, буксовавших по отдельности, в единый сбалансированный пакет ускорила их взаимное одобрение.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_060",
+      "lemma": "karşılıklı kazanım",
+      "pos": "tamlama",
+      "uz": "o‘zaro manfaatdorlik, har ikki tomonning yutug‘i",
+      "ru": "взаимная выгода, обоюдный выигрыш",
+      "exampleTr": "Sürdürülebilir anlaşmalar bir tarafın diğerine üstünlük kurmasıyla değil, uzun vadede dengeli bir karşılıklı kazanım üretmesiyle ayakta kalır.",
+      "exampleUz": "Barqaror bitimlar bir tomon ikkinchisidan ustun kelishi bilan emas, balki uzoq muddatda muvozanatli o‘zaro manfaat yaratishi bilan yashab qoladi.",
+      "exampleRu": "Долговечные соглашения держатся не на победе одной стороны над другой, а на создании устойчивой взаимной выгоды в долгосрочной перспективе.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_061",
+      "lemma": "sürdürülebilir uzlaşı",
+      "pos": "tamlama",
+      "uz": "barqaror va uzoq muddatli kelishuv",
+      "ru": "устойчивый консенсус",
+      "exampleTr": "Zorla kabul ettirilen geçici ateşkesler çabuk dağılır; oysa yerel toplulukların da onayını alan sürdürülebilir uzlaşı kalıcı istikrar sağlar.",
+      "exampleUz": "Majburan qabul qildirilgan vaqtinchalik sulhlar tez buziladi; mahalliy jamoalarning ham roziligini olgan barqaror kelishuv esa mustahkam barqarorlik beradi.",
+      "exampleRu": "Навязанные временные перемирия быстро распадаются, тогда как устойчивый консенсус, одобренный местными сообществами, приносит прочную стабильность.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_062",
+      "lemma": "iyi niyet göstergesi",
+      "pos": "tamlama",
+      "uz": "xayrixohlik va ezgu niyat belgisi",
+      "ru": "жест доброй воли",
+      "exampleTr": "Görüşmeler başlamadan önce kısıtlı kültürel değişim programının yeniden açılması, taraflarca önemli bir iyi niyet göstergesi olarak selamlandı.",
+      "exampleUz": "Muzokaralar boshlanishidan oldin cheklangan madaniy almashinuv dasturining qayta ochilishi tomonlar tomonidan muhim xayrixohlik belgisi sifatida kutib olindi.",
+      "exampleRu": "Возобновление программы культурного обмена до старта переговоров было воспринято сторонами как важный жест доброй воли.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_063",
+      "lemma": "iyi niyetle yaklaşmak",
+      "pos": "fiil",
+      "uz": "ezgu niyat va samimiylik bilan yondashmoq",
+      "ru": "подходить с добрыми намерениями (добросовестно)",
+      "exampleTr": "Müzakere masasında karşı tarafın ilk çekincelerine iyi niyetle yaklaşmak, olası şüpheleri büyümeden yapıcı sorulara dönüştürür.",
+      "exampleUz": "Muzokara stolida qarshi tomonning dastlabki ehtiyotkorliklariga ezgu niyat bilan yondashish ehtimoliy shubhalarni kattalashmasidan konstruktiv savollarga aylantiradi.",
+      "exampleRu": "Добросовестное отношение к первоначальным оговоркам партнёра за столом переговоров переводит сомнения в конструктивные вопросы, не давая им разрастись.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_064",
+      "lemma": "kötü niyetli yorum",
+      "pos": "tamlama",
+      "uz": "g‘arazli talqin, niyatni ataylab yomon tomonga burib tushuntirish",
+      "ru": "недобросовестное (предвзятое) толкование",
+      "exampleTr": "Metindeki her belirsiz ifade, gergin bir siyasi iklimde kötü niyetli yorumlara kapı aralayabileceğinden terimler titizlikle netleştirildi.",
+      "exampleUz": "Matndagi har bir noaniq ibora tarang siyosiy muhitda g‘arazli talqinlarga yo‘l ochishi mumkinligi sababli atamalar sinchkovlik bilan aniqlashtirildi.",
+      "exampleRu": "Поскольку любая расплывчатая фраза в напряжённой политической атмосфере открывает простор для недобросовестного толкования, термины тщательно выверили.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_065",
+      "lemma": "yanlış anlamaya mahal vermemek",
+      "pos": "ifade",
+      "uz": "noto‘g‘ri tushunishga o‘rin qoldirmaslik",
+      "ru": "не оставлять места для недоразумений",
+      "exampleTr": "Tercüman, iki dil arasında farklı çağrışımlar taşıyan hukuki kavramı dipnotla açarak yanlış anlamaya mahal vermemeye özen gösterdi.",
+      "exampleUz": "Tarjimon ikki til o‘rtasida turlicha ma’no uyg‘otadigan huquqiy tushunchani izoh bilan ochib, noto‘g‘ri tushunishga o‘rin qoldirmaslikka intildi.",
+      "exampleRu": "Переводчик пояснил в примечании юридический термин с разными коннотациями в двух языках, чтобы не оставить места для недоразумений.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_066",
+      "lemma": "incitmeden uyarmak",
+      "pos": "fiil",
+      "uz": "dilini og‘ritmay ogohlantirmoq, noziklik bilan e’tiborini tortmoq",
+      "ru": "деликатно предостеречь, предупредить не задевая",
+      "exampleTr": "Kültürel kodlara hâkim bir danışman, protokol hatası yapmak üzere olan yöneticisini herkesin önünde mahcup etmeden, incitmeden uyarmayı bilir.",
+      "exampleUz": "Madaniy kodlarni puxta biladigan maslahatchi protokol xatosi qilayotgan rahbarini hamma oldida xijolat qilmay, dilini og‘ritmay ogohlantirishni biladi.",
+      "exampleRu": "Консультант, владеющий культурными кодами, умеет деликатно предостеречь руководителя от протокольной ошибки, не ставя его в неловкое положение.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_067",
+      "lemma": "sınır koymak",
+      "pos": "fiil",
+      "uz": "chegara qo‘ymoq, hurmatni saqlagan holda qat’iy me’yor belgilamoq",
+      "ru": "обозначить границы, поставить чёткие рамки",
+      "exampleTr": "Nezaket her talebi onaylamak değildir; olgun bir müzakereci gerektiğinde saygılı ama net bir dille sınır koyabilmelidir.",
+      "exampleUz": "Xushmuomalalik har qanday talabni ma’qullash degani emas; yetuk muzokarachi zarur paytda hurmatli, ammo aniq til bilan chegara qo‘ya olishi kerak.",
+      "exampleRu": "Вежливость не означает согласия на любое требование; зрелый переговорщик при необходимости умеет уважительно, но твёрдо обозначить границы.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_068",
+      "lemma": "çatışmayı yönetmek",
+      "pos": "fiil",
+      "uz": "nizoni boshqarmoq (kelishmovchilikni buzg‘unchi emas, ijodiy yo‘nalishga burmoq)",
+      "ru": "управлять конфликтом",
+      "exampleTr": "Çoğulcu ekiplerde görüş ayrılıklarını bastırmak yerine şeffaf kurallarla çatışmayı yönetmek, çok daha yaratıcı kararlar doğurur.",
+      "exampleUz": "Ko‘p fikrli jamoalarda qarashlar farqini bostirish o‘rniga shaffof qoidalar bilan nizoni boshqarish ancha ijodiy qarorlarni dunyoga keltiradi.",
+      "exampleRu": "В плюралистических командах умение управлять конфликтом по прозрачным правилам вместо подавления разногласий рождает более сильные решения.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_069",
+      "lemma": "çatışma önleme",
+      "pos": "tamlama",
+      "uz": "nizolarning oldini olish, profilaktik vositachilik",
+      "ru": "предотвращение конфликтов",
+      "exampleTr": "Erken uyarı mekanizmaları ve düzenli yerel diyalog forumları, kriz çıktıktan sonra müdahale etmekten çok daha az maliyetli bir çatışma önleme aracıdır.",
+      "exampleUz": "Erta ogohlantirish mexanizmlari va muntazam mahalliy muloqot forumlari inqiroz chiqqach aralashishdan ko‘ra ancha tejamkor nizo oldini olish vositasidir.",
+      "exampleRu": "Механизмы раннего предупреждения и регулярные локальные диалоговые форумы служат куда менее затратным средством предотвращения конфликтов, чем тушение кризиса.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_070",
+      "lemma": "kalıcı barış",
+      "pos": "tamlama",
+      "uz": "barqaror va mustahkam tinchlik",
+      "ru": "прочный (долгосрочный) мир",
+      "exampleTr": "Diplomatik metinler yalnızca silahları susturabilir; gerçek anlamda kalıcı barış ise ekonomik adalet, karşılıklı tanıma ve kültürel diyalogla kök salar.",
+      "exampleUz": "Diplomatik matnlar faqat qurollarni to‘xtatishi mumkin; haqiqiy ma’nodagi barqaror tinchlik esa iqtisodiy adolat, o‘zaro e’tirof va madaniy muloqot bilan ildiz otadi.",
+      "exampleRu": "Дипломатические документы способны лишь остановить огонь, тогда как подлинно прочный мир укореняется через экономическую справедливость и культурный диалог.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_071",
+      "lemma": "diyalog kanalı",
+      "pos": "tamlama",
+      "uz": "muloqot kanali, aloqa yo‘lagi",
+      "ru": "канал диалога",
+      "exampleTr": "En derin görüş ayrılıklarının yaşandığı dönemlerde dahi teknik heyetler arasındaki diyalog kanalını açık tutmak, kazara tırmanmaları önler.",
+      "exampleUz": "Eng chuqur fikr tafovutlari kechayotgan davrlarda ham texnik delegatsiyalar o‘rtasidagi muloqot kanalini ochiq saqlash tasodifiy keskinlashuvlarning oldini oladi.",
+      "exampleRu": "Поддержание открытого канала диалога между техническими делегациями даже в периоды глубочайших разногласий предотвращает случайную эскалацию.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_072",
+      "lemma": "masadan kalkmak",
+      "pos": "deyim",
+      "uz": "muzokara stolidan turib ketmoq, muzokarani to‘xtatmoq",
+      "ru": "выйти из-за стола переговоров, прервать переговоры",
+      "exampleTr": "Temsilci, tek taraflı ön koşul dayatılması hâlinde heyetin masadan kalkmak zorunda kalacağını sakin ama kararlı bir dille iletti.",
+      "exampleUz": "Vakil bir tomonlama dastlabki shart yuklangan taqdirda delegatsiya muzokara stolidan turib ketishga majbur bo‘lishini bosiq, ammo qat’iy ohangda bildirdi.",
+      "exampleRu": "Представитель спокойно, но твёрдо сообщил, что при навязывании односторонних предусловий делегации придётся выйти из-за стола переговоров.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_073",
+      "lemma": "masaya dönmek",
+      "pos": "deyim",
+      "uz": "muzokara stoliga qaytmoq, muloqotni tiklamoq",
+      "ru": "вернуться за стол переговоров",
+      "exampleTr": "Bölgesel arabulucuların sunduğu yeni güvenlik çerçevesinin ardından taraflar altı ay sonra yeniden masaya dönmeyi kabul etti.",
+      "exampleUz": "Mintaqaviy vositachilar taqdim etgan yangi xavfsizlik doirasidan so‘ng tomonlar olti oy o‘tib yana muzokara stoliga qaytishga rozi bo‘ldi.",
+      "exampleRu": "После того как региональные посредники представили новую рамку безопасности, стороны спустя полгода согласились вернуться за стол переговоров.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_074",
+      "lemma": "el sıkışmak",
+      "pos": "fiil",
+      "uz": "qo‘l tashlashmoq, bitim va kelishuvga erishmoq",
+      "ru": "ударить по рукам, заключить соглашение",
+      "exampleTr": "Gece yarısına dek süren çetin maddeler üzerindeki pazarlıktan sonra iki taraf, ortak bir kültür ve ticaret protokolü üzerinde el sıkıştı.",
+      "exampleUz": "Yarim tungacha davom etgan murakkab bandlar bo‘yicha muzokaradan so‘ng ikki tomon qo‘shma madaniyat va savdo protokoli yuzasidan qo‘l tashlashdi.",
+      "exampleRu": "После продолжавшегося до полуночи торга по сложным статьям обе стороны ударили по рукам по совместному торгово-культурному протоколу.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_26_075",
+      "lemma": "uzlaşma kültürü",
+      "pos": "tamlama",
+      "uz": "murosa va kelishuv madaniyati",
+      "ru": "культура компромисса (согласия)",
+      "exampleTr": "Farklılıkları tehdit değil, zenginlik olarak gören köklü bir uzlaşma kültürü, demokratik kurumların krizlere karşı en güçlü sigortasıdır.",
+      "exampleUz": "Farqliliklarni tahdid emas, boylik deb biladigan chuqur murosa madaniyati demokratik institutlarning inqirozlarga qarshi eng kuchli kafolatidir.",
+      "exampleRu": "Укоренившаяся культура компромисса, видящая в различиях богатство, а не угрозу, служит самой надёжной страховкой демократических институтов от кризисов.",
+      "topic": "Madaniyatlararo vositachilik (arabuluculuk) va nozik muzokara nutqi",
+      "cefrLevel": "C2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c2_26_1",
+      "front": "Yüksek bağlamlı kültür",
+      "ipa": "[yük-SEK ba:-lam-lı kül-tür]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Yuqori kontekstli madaniyat — ma’noning katta qismi ohang, ishora va munosabatdan anglanadigan madaniyat",
+      "backRu": "Высококонтекстная культура — культура, где значительная часть смысла передаётся тоном, намёком и контекстом",
+      "example": "Yüksek bağlamlı kültürlerde doğrudan ve sert bir reddediş, karşı tarafın itibarını zedeleyen kaba bir tavır sayılabilir.",
+      "exampleUz": "Yuqori kontekstli madaniyatlarda keskin va to‘g‘ridan-to‘g‘ri rad etish qarshi tomon obro‘siga putur yetkazuvchi qo‘pol munosabat sanalishi mumkin.",
+      "exampleRu": "В высококонтекстных культурах резкий прямой отказ может восприниматься как грубое ущемление репутации партнёра."
+    },
+    {
+      "id": "fc_tr_c2_26_2",
+      "front": "Yüz kurtarma",
+      "ipa": "[YÜZ kur-tar-ma]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Yuzini (obro‘sini) saqlab qolish — muzokarada sherik sha’nini yo‘qotmasdan chekinishi yoki kelishishi uchun imkon",
+      "backRu": "Сохранение лица — прагматическая стратегия, позволяющая партнёру пойти на компромисс без утраты достоинства",
+      "example": "Arabulucu, karşı tarafa yüz kurtarma alanı açtığında en katı heyet bile uzlaşı masasına onurla dönebilir.",
+      "exampleUz": "Vositachi qarshi tomonga yuz saqlash maydonini ochganda eng qattiq delegatsiya ham murosa stoliga sha’ni bilan qayta oladi.",
+      "exampleRu": "Когда медиатор оставляет партнёру пространство для сохранения лица, даже самая жёсткая делегация возвращается к компромиссу с достоинством."
+    },
+    {
+      "id": "fc_tr_c2_26_3",
+      "front": "Yeniden çerçeveleme",
+      "ipa": "[ye-ni-DEN çer-çe-ve-le-me]",
+      "partOfSpeech": "isim",
+      "backUz": "Qayta ramkalash (refreyming) — shaxsiy ayblov va nizoni umumiy yechim talab qiluvchi neytral muammo sifatida qayta ifodalash",
+      "backRu": "Рефрейминг — переформулирование обвинения и спора в нейтральную общую задачу",
+      "example": "Baş arabulucunun yaptığı ustaca yeniden çerçeveleme, kişisel suçlamaları ortak bir teknik çözüm arayışına dönüştürdü.",
+      "exampleUz": "Bosh vositachining mohirona qayta ramkalashi shaxsiy ayblovlarni umumiy texnik yechim izlashga aylantirdi.",
+      "exampleRu": "Мастерский рефрейминг главного медиатора превратил личные обвинения в совместный поиск технического решения."
+    },
+    {
+      "id": "fc_tr_c2_26_4",
+      "front": "Yansıtıcı dinleme",
+      "ipa": "[yan-sı-tı-CI din-le-me]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Aks ettiruvchi tinglash — suhbatdosh fikri va xavotirini o‘z so‘zi bilan xolis tasdiqlab qaytarish usuli",
+      "backRu": "Рефлексивное слушание — беспристрастное перефразирование и подтверждение услышанного от партнёра",
+      "example": "Yansıtıcı dinleme sayesinde her iki heyet de kendi kaygısının gerçekten anlaşıldığını hissedip savunmadan çıktı.",
+      "exampleUz": "Aks ettiruvchi tinglash tufayli har ikki delegatsiya ham o‘z xavotiri chindan tushunilganini his etib himoya holatidan chiqdi.",
+      "exampleRu": "Благодаря рефлексивному слушанию обе делегации почувствовали, что их тревога услышана, и вышли из обороны."
+    },
+    {
+      "id": "fc_tr_c2_26_5",
+      "front": "İhtiyaç odaklı müzakere",
+      "ipa": "[ih-ti-YAÇ o-dak-lı mü-za:-ke-re]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ehtiyoj va manfaatlarga yo‘naltirilgan muzokara — qattiq pozitsiya o‘rniga asl tub maqsadlarni uyg‘unlashtirish",
+      "backRu": "Переговоры, ориентированные на интересы — согласование глубинных потребностей вместо жёсткого торга",
+      "example": "Konum pazarlığından ihtiyaç odaklı müzakereye geçildiğinde taraflar kısa sürede karşılıklı kazanım paketini kurdu.",
+      "exampleUz": "Pozitsiyaviy savdolashuvdan ehtiyojga yo‘naltirilgan muzokaraga o‘tilganda tomonlar qisqa vaqtda o‘zaro manfaatli paketni tuzdi.",
+      "exampleRu": "Перейдя от позиционного торга к переговорам по интересам, стороны быстро собрали взаимовыгодный пакет."
+    },
+    {
+      "id": "fc_tr_c2_26_6",
+      "front": "Asgari müşterek",
+      "ipa": "[as-ga-Rİ: müş-te-rek]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Eng kam umumiy kelishuv nuqtasi, barcha tomonlar qabul qila oladigan tayanch asos",
+      "backRu": "Минимальный общий знаменатель, базовый консенсус сторон",
+      "example": "Görüşmeler tıkandığında önce tüm tarafların üzerinde uzlaştığı asgari müşterekten başlamak güveni yeniden kurar.",
+      "exampleUz": "Muzokaralar to‘xtab qolganda avval barcha tomonlar rozi bo‘lgan eng kam umumiy asosdan boshlash ishonchni qayta tiklaydi.",
+      "exampleRu": "Когда переговоры заходят в тупик, опора на минимальный общий знаменатель помогает заново выстроить доверие."
+    },
+    {
+      "id": "fc_tr_c2_26_7",
+      "front": "Müzakere marjı",
+      "ipa": "[mü-za:-ke-RE mar-jı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Muzokara zaxirasi / oralig‘i — tomon oqilona moslashuvchanlik ko‘rsata oladigan chegaralar",
+      "backRu": "Пространство для манёвра на переговорах, переговорный люфт",
+      "example": "Esnemeyen koşulumuz güvenlik denetimidir; ancak ara teslim tarihlerinde geniş bir müzakere marjımız bulunuyor.",
+      "exampleUz": "O‘zgarmas shartimiz xavfsizlik auditidir; biroq oraliq topshirish sanalarida keng muzokara zaxiramiz mavjud.",
+      "exampleRu": "Наше жёсткое условие — аудит безопасности, однако в сроках промежуточных этапов у нас широкий переговорный люфт."
+    },
+    {
+      "id": "fc_tr_c2_26_8",
+      "front": "Sürdürülebilir uzlaşı",
+      "ipa": "[sür-dü-rü-le-bi-LİR uz-la-şı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Barqaror va uzoq muddatli kelishuv — barcha tomonlar ixtiyoriy bajara oladigan mustahkam konsensus",
+      "backRu": "Устойчивый консенсус — долгосрочное соглашение, опирающееся на баланс интересов",
+      "example": "Kademeli güven adımları ve açık iletişimle örülen sürdürülebilir uzlaşı, geçici bir ateşkesin çok ötesine geçer.",
+      "exampleUz": "Bosqichma-bosqich ishonch qadamlari va ochiq muloqot bilan qurilgan barqaror kelishuv vaqtinchalik sulhdan ancha uzoqqa boradi.",
+      "exampleRu": "Устойчивый консенсус, построенный на пошаговых мерах доверия и открытом диалоге, прочнее любого временного перемирия."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c2_26_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Heyet Temsilcisi (öfkeyle): «Üç haftadır tek bir net yanıt vermediniz; belli ki gizli gündeminiz var ve bizi oyalıyorsunuz! Bu şartlarda masadan kalkıyorum!»",
+        "Baş Arabulucu: ___"
+      ],
+      "difficulty": "hard",
+      "text": "G‘azab bilan `sen dili`da ayblov qo‘yib `masadan kalkmak`chi bo‘lgan delegatsiya vakiliga bosh vositachi sifatida `taraf tutmamak`, `duygu yansıtma`, `yeniden çerçeveleme` va `kademeli güven adımı`ni mukammal birlashtiruvchi C2 javobni tanlang:",
+      "textRu": "Выберите реплику главного медиатора уровня C2, сочетающую беспристрастность, отражение эмоций, рефрейминг и пошаговую меру доверия в момент, когда участник грозит выйти из переговоров:",
+      "options": [
+        "Beklemenin yarattığı gerginliği ve zaman baskısını çok iyi anlıyorum; ancak arabulucu olarak her iki tarafın da iyi niyetle masada olduğunu gözlemliyorum. İzninizle durumu şöyle yeniden çerçeveleyelim: Ortada bir oyalama değil, izin sürecine bağlı ortak bir bilgi akışı boşluğu var. Masadan kalkmadan önce gelin yalnızca önümüzdeki iki haftalık şeffaf raporlama takvimi üzerinde ilk kademeli güven adımını birlikte kuralım.",
+        "Haklısınız, karşı taraf gerçekten sizi oyalıyor; bence de bu katı tutum karşısında masadan kalkmanız en doğal tepkidir.",
+        "Böyle yüksek sesle konuşmaya devam ederseniz oturumu kapatırım; sizin suçlayıcı tavrınız bütün müzakereyi sabote ediyor.",
+        "Önemli değil, bir şekilde bakarız ve ileride hallederiz; şu an takvim konuşmaya gerek yok."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variant avval hissiyotni tan oladi (`duygu yansıtma`), betaraflikni saqlaydi (`taraf tutmamak`), ayblovni umumiy axborot bo‘shlig‘iga aylantiradi (`yeniden çerçeveleme`) va kichik amaliy qadam (`kademeli güven adımı`) bilan tomonni stolda olib qoladi.",
+      "explanationRu": "1-й вариант последовательно отражает эмоцию, сохраняет нейтралитет, переформулирует обвинение в общую задачу и предлагает конкретный первый шаг доверия.",
+      "explanations": [
+        "To‘g‘ri! Barcha to‘rt vositachilik vositasi — `duygu yansıtma`, betaraflik, `yeniden çerçeveleme` va `kademeli güven adımı` benuqson ishlatilgan.",
+        "Vositachi bir tomonga yon bosib (`taraf tutmak`) qarshi tomonni ayblasa betaraflik butunlay barbod bo‘ladi.",
+        "Ayblovchi va tahdidli ohang taranglikni bosish o‘rniga kuchaytiradi.",
+        "Haddan tashqari noaniq `yuvarlak ifade` («bakarız, hallederiz») `gizli gündem` shubhasini yanada oshiradi."
+      ]
+    },
+    {
+      "id": "q_tr_c2_26_m2",
+      "skillDomain": "speaking",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Madaniyatlararo vositachilik va muzokara nutqining to‘rtta C2 atamasini ularning aniq kasbiy ta’rifi bilan juftlang:",
+      "textRu": "Сопоставьте четыре термина межкультурной медиации и переговоров уровня C2 с их точными определениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "yüz kurtarma",
+          "right": "Muzokarada tomonning obro‘ va sha’nini yo‘qotmasdan yon berishi yo kelishuvga qaytishi uchun imkon ochish"
+        },
+        {
+          "id": "p2",
+          "left": "yeniden çerçeveleme",
+          "right": "Keskin shaxsiy ayblovni ikki tomon hamkorlikda yechadigan neytral umumiy muammoga aylantirish"
+        },
+        {
+          "id": "p3",
+          "left": "konum pazarlığı",
+          "right": "Asl ehtiyojlarni chetga surib, har bir tomon o‘z qattiq talabida «ya hep ya hiç» deb turib olishi"
+        },
+        {
+          "id": "p4",
+          "left": "mekik diplomasisi",
+          "right": "Vositachining ziddiyatli tomonlar o‘rtasida alohida-alohida qatnab yopiq tarzda kelishuv zaminini pishitishi"
+        }
+      ],
+      "explanation": "Har to‘rtala madaniyatlararo vositachilik va diplomatiya atamasi o‘zining aniq ta’rifi bilan to‘g‘ri juftlandi.",
+      "explanationRu": "Все четыре термина межкультурной медиации и дипломатии точно соотнесены со своими определениями."
+    },
+    {
+      "id": "q_tr_c2_26_m3",
+      "skillDomain": "speaking",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "«Siz bütçe sınırlarını sürekli aşıyorsunuz ve teknik verileri bizden saklıyorsunuz!» degan tajovuzkor `sen dili` jumlasini `ben dili`, `söz yumuşatma`, `incitmeden uyarmak` va `yanlış anlamaya mahal vermemek` tamoyillari bilan eng yuksak C2 diplomatik shaklga o‘girgan variant qaysi?",
+      "textRu": "Какой вариант наиболее точно переводит агрессивное «ты-высказывание» в дипломатическую речь уровня C2 с `ben dili`, `söz yumuşatma`, `incitmeden uyarmak` и `yanlış anlamaya mahal vermemek`?",
+      "options": [
+        "Yanlış anlamaya mahal vermemek adına bir kaygımı paylaşmak isterim: Mali kalemler öngörülen çerçevenin üzerine çıktığında ve teknik veriler geciktiğinde onay sürecinde zorlanıyorum; bütçe sınırını birlikte koruyacak haftalık bir veri paylaşım düzeni kurabilir miyiz?",
+        "Bütçeyi neden sürekli bozduğunuzu ve verileri hangi gizli gündemle gizlediğinizi derhâl açıklamanızı talep ediyorum.",
+        "Bütçe pek önemli değil, nasıl uygun görürseniz öyle harcayın; sonra bir ara verileri konuşuruz.",
+        "Sizin ekibiniz verileri sakladığı için bizim tarafta ciddi bir güven bunalımı doğdu ve artık sınır koymak zorundayız."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variant `yanlış anlamaya mahal vermemek adına` kirishi, `ben dili` (`zorlanıyorum`, `kaygımı paylaşmak isterim`), `söz yumuşatma` (`kurabilir miyiz?`) va `çözüm ortağı` taklifi bilan ham aniq chegara qo‘yadi, ham sherik sha’nini asraydi.",
+      "explanationRu": "1-й вариант сочетает `yanlış anlamaya mahal vermemek`, «я-высказывание», смягчение (`kurabilir miyiz?`) и конструктивное предложение, одновременно обозначая границы и сохраняя лицо партнёра.",
+      "explanations": [
+        "To‘g‘ri! Aniq chegara (`sınır koymak`) bilan yumshoq `ben dili` va `olumsuz nezaket` mukammal muvozanatda.",
+        "`Gizli gündem` ayblovi va `derhâl açıklamanızı talep ediyorum` — o‘ta keskin `sen dili`.",
+        "Bu variant `sınır koymak`dan butunlay voz kechib xavfli `yuvarlak ifade`ga o‘tib ketgan.",
+        "`Sizin ekibiniz verileri sakladığı için` iborasi g‘arazli niyat yuklovchi `suçlayıcı dil`dir."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c2_26_reinf",
+    "skillDomain": "speaking",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Muzokara boshi berk ko‘chaga kirib qolganda vositachi ketma-ket uchta amal bajaradi: 1) tomonning aytgan fikrini o‘z so‘zi bilan xolis tasdiqlab qaytaradi; 2) shaxsiy ayblovni umumiy yechiladigan muammoga aylantiradi; 3) bir tomonning takvimdagi moslashuvchanligini ikkinchi tomonning xavfsizlik kafolati bilan yagona bitimga birlashtiradi. Bu uch amal turk muzokara tilida ketma-ket qanday nomlanadi?",
+    "textRu": "Закрепление: какими тремя терминами турецкой медиации последовательно обозначаются 1) беспристрастное перефразирование услышанного, 2) перевод обвинения в общую задачу и 3) увязка разнородных уступок в единое соглашение?",
+    "options": [
+      "yansıtıcı dinleme — yeniden çerçeveleme — pakete bağlamak",
+      "konum pazarlığı — katı tutum — masadan kalkmak",
+      "kötü niyetli yorum — gizli gündem — güven bunalımı",
+      "sen dili — yuvarlak ifade — kültürel tabu"
+    ],
+    "correctIndex": 0,
+    "explanation": "1) `yansıtıcı dinleme` (aks ettiruvchi tinglash), 2) `yeniden çerçeveleme` (qayta ramkalash), 3) `pakete bağlamak` (paket shaklida bog‘lash).",
+    "explanationRu": "1) `yansıtıcı dinleme` (рефлексивное слушание), 2) `yeniden çerçeveleme` (рефрейминг), 3) `pakete bağlamak` (увязка в единый пакет).",
+    "explanations": [
+      "To‘g‘ri! Vositachilikning uch bosqichli klassik zanjiri aniq tartibda berilgan.",
+      "Bular muzokarani boshi berk ko‘chaga olib kiruvchi salbiy harakatlar.",
+      "Bular ishonch inqirozini chuqurlashtiruvchi omillar, yechim vositalari emas.",
+      "Bular madaniyatlararo to‘qnashuv manbalari, vositachilik bosqichlari emas."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "mahal",
+      "turkishMeaningUz": "joy, o‘rin, asos (`olay mahalli`, `yanlış anlamaya mahal vermemek` = noto‘g‘ri tushunishga o‘rin qoldirmaslik); payt/vaqt = `vakit / zaman`",
+      "turkishMeaningRu": "место, повод, основание (`yanlış anlamaya mahal vermemek`); время/пора = `vakit / zaman`",
+      "uzbekLookalike": "mahal",
+      "uzbekMeaning": "o‘zbekchada «vaqt, payt, chog‘» (masalan, «ertalabki mahal», «shu mahal» — TR: `sabah vakti`, `bu sırada`)",
+      "exampleTr": "Protokolün her maddesini yanlış anlamaya mahal vermeyecek açıklıkta kaleme aldık."
+    },
+    {
+      "turkish": "uyarmak",
+      "turkishMeaningUz": "ogohlantirmoq, e’tiborini tortmoq (`incitmeden uyarmak`); uyg‘otmoq = `uyandırmak`, uyalmoq = `utanmak`",
+      "turkishMeaningRu": "предупреждать, предостерегать (`incitmeden uyarmak`); будить = `uyandırmak`",
+      "uzbekLookalike": "uyg‘otmoq / uyalmoq",
+      "uzbekMeaning": "o‘zbekchada tovushdoshligi sabab ko‘pincha `uyandırmak` (uyg‘otmoq) bilan adashtiriladi; `uyarmak` esa «ogohlantirmoq»dir",
+      "exampleTr": "Deneyimli bir arabulucu, müzakere marjını aşan bir ifadeyi tarafı incitmeden uyarmayı bilir."
+    },
+    {
+      "turkish": "teklif",
+      "turkishMeaningUz": "bitim/hamkorlik taklifi, loyiha tashabbusi (`paket teklifi`, `uzlaşı teklifi`); uchrashuvga/mehmonga taklif = `davet`",
+      "turkishMeaningRu": "деловое или переговорное предложение (`uzlaşı teklifi`); приглашение на встречу/ужин = `davet`",
+      "uzbekLookalike": "taklif",
+      "uzbekMeaning": "o‘zbekchada ham tashabbus, ham «mehmonga/yig‘ilishga chaqirish» ma’nosida ishlatiladi (TR chaqiruv = `davet etmek`)",
+      "exampleTr": "Üç heyeti İstanbul'daki kapalı oturuma davet ettik ve masada karşılıklı kazanıma dayalı bir paket teklifi sunduk."
+    }
+  ],
+  "coversAuditGaps": [
+    "C2 intercultural pragmatics and mediation speaking (yüksek bağlamlı vs düşük bağlamlı kültür, dolaylı vs doğrudan iletişim, yüz kurtarma, itibar koruma, olumlu/olumsuz nezaket, söz yumuşatma, ben dili vs sen dili, yansıtıcı dinleme, duygu yansıtma, yeniden çerçeveleme)",
+    "Interest-based diplomatic negotiation (ihtiyaç odaklı müzakere vs konum pazarlığı, esnemeyen koşul, müzakere marjı, pakete bağlamak, asgari müşterek, kademeli güven adımı, sessiz/mekik diplomasisi, sürdürülebilir uzlaşı) and negotiation false friends (mahal, uyarmak, teklif vs davet)"
+  ],
+  "culturalNoteUz": "Turk va o‘zbek ishbilarmonlik hamda diplomatiya madaniyatlari yuqori kontekstli muloqot va `itibar koruma` (obro‘ asrash) qadriyatida bir-biriga juda yaqin; shuning uchun Yevropa yoki Shimoliy Amerika delegatsiyalari bilan muzokaralarda `yüz kurtarma`, `ben dili` va `söz yumuşatma` ko‘prigini qura oladigan mutaxassislar xalqaro loyihalarda eng qadrli `kültürel aracılık` yetakchilariga aylanadi.",
+  "culturalNoteRu": "Турецкая и узбекская деловые культуры близки в опоре на высокий контекст и защиту достоинства (`itibar koruma`), поэтому специалист, умеющий строить мост между ними и низкоконтекстными европейскими партнёрами через `yüz kurtarma`, `ben dili` и `söz yumuşatma`, становится незаменимым лидером межкультурной медиации.",
+  "reviewStatus": "published"
+}

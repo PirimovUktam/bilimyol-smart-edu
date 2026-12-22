@@ -2,6 +2,9 @@ import type { Lesson, LessonFlashcard } from '@/domain/entities/Lesson';
 import { ENGLISH_A1_LESSONS_LIST } from './a1';
 import { ENGLISH_A2_LESSONS_LIST } from './a2';
 import { ENGLISH_B1_LESSONS_LIST } from './b1';
+import { ENGLISH_B2_LESSONS_LIST } from './b2';
+import { ENGLISH_C1_LESSONS_LIST } from './c1';
+import { ENGLISH_C2_LESSONS_LIST } from './c2';
 
 export interface EnglishFlashcardEntry {
   card: LessonFlashcard;
@@ -50,10 +53,34 @@ export const ENGLISH_B1_FLASHCARDS: LessonFlashcard[] = ENGLISH_B1_FLASHCARD_ENT
   (entry) => entry.card,
 );
 
+export const ENGLISH_B2_FLASHCARD_ENTRIES: EnglishFlashcardEntry[] =
+  collectFlashcardEntries(ENGLISH_B2_LESSONS_LIST);
+
+export const ENGLISH_B2_FLASHCARDS: LessonFlashcard[] = ENGLISH_B2_FLASHCARD_ENTRIES.map(
+  (entry) => entry.card,
+);
+
+export const ENGLISH_C1_FLASHCARD_ENTRIES: EnglishFlashcardEntry[] =
+  collectFlashcardEntries(ENGLISH_C1_LESSONS_LIST);
+
+export const ENGLISH_C1_FLASHCARDS: LessonFlashcard[] = ENGLISH_C1_FLASHCARD_ENTRIES.map(
+  (entry) => entry.card,
+);
+
+export const ENGLISH_C2_FLASHCARD_ENTRIES: EnglishFlashcardEntry[] =
+  collectFlashcardEntries(ENGLISH_C2_LESSONS_LIST);
+
+export const ENGLISH_C2_FLASHCARDS: LessonFlashcard[] = ENGLISH_C2_FLASHCARD_ENTRIES.map(
+  (entry) => entry.card,
+);
+
 const ENGLISH_ALL_LESSONS_FOR_CARDS: Lesson[] = [
   ...ENGLISH_A1_LESSONS_LIST,
   ...ENGLISH_A2_LESSONS_LIST,
   ...ENGLISH_B1_LESSONS_LIST,
+  ...ENGLISH_B2_LESSONS_LIST,
+  ...ENGLISH_C1_LESSONS_LIST,
+  ...ENGLISH_C2_LESSONS_LIST,
 ];
 
 export const ENGLISH_ALL_FLASHCARD_ENTRIES: EnglishFlashcardEntry[] =

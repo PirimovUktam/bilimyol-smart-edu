@@ -1,0 +1,497 @@
+{
+  "moduleId": "tr_b1_b",
+  "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
+  "auditedAt": "2026-12-19",
+  "humanReviewStatus": "pending",
+  "humanReviewNote": "Independent AI editorial pass complete; native Turkish human linguist sign-off remains pending.",
+  "totalLessonsAudited": 8,
+  "totalFindingsFixed": 73,
+  "lessons": {
+    "lesson_tr_b1_07": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 10,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[3,6].tr/uz/ru",
+          "issue": "Unnatural Turkish collocations «ortak çalışma alanı tutsak» (implies leasing an entire coworking venue) and «zahmetli bir tempo içinde kalmazdık» («zahmetli» modifies tasks/processes, not «tempo»).",
+          "fix": "Revised to idiomatic Turkish «ortak çalışma alanında yer tutsak» and «zahmetli bir sürecin içinde sıkışıp kalmazdık» with aligned UZ and RU translations."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[0,2,3].pronunciation, speaking.pronunciationGuide, flashcards[7].ipa",
+          "issue": "Phonetic guides wrote literal «ğ/Ğ» («-a-ca-ĞI-na», «yeğ-le-MEK», «yeğ-Lİ-yo-rum», contradicting speaking.tipsUz[1] and fc_tr_b1_07_1) and mis-stressed dative «-(y)acağına» on «-ĞI-» instead of final «-NA/-MA/-ZA» as well as «fe-da-KÂR-lık» instead of final «fe-da-kâ:r-LIK».",
+          "fix": "Standardized all phonetic guides with vowel lengthening/glide notation and accurate final stress («-a-ca-ı-NA», «ye:-le-MEK», «ye:-Lİ-yo-rum», «fe-da-kâ:r-LIK»)."
+        },
+        {
+          "severity": "moderate",
+          "field": "masteryQuestions[0].text, masteryQuestions[0].textRu (q_tr_b1_07_m1)",
+          "issue": "Prompt asked for both «-(y)acağına» and «-maktansa», whereas the correct option (options[0]) uses only «kaçıracağına».",
+          "fix": "Aligned Uzbek and Russian prompts specifically to the «-(y)acağına» preference construction."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[5].wrongUzbekTransfer",
+          "issue": "False-friend transfer example «Bu okul belediyenin tasarrufunda, yani elektrik harcamıyor. (❌)» attached an incoherent clause instead of illustrating authentic Uzbek L1 transfer of «tasarrufida».",
+          "fix": "Replaced with realistic learner transfer «Bu okul belediyenin tasarrufunda, bütün bakım işlerini belediye yapıyor. (❌)»."
+        },
+        {
+          "severity": "minor",
+          "field": "writing.question.text, writing.question.blankTemplate (q_tr_b1_07_write)",
+          "issue": "Awkward lexical pairing «evde yemek pişirmek çok daha verimli» («verimli» means productive, mismatching UZ «foydaliroq»).",
+          "fix": "Revised to «evde yemek pişirmek çok daha ekonomik ve sağlıklı» and aligned UZ prompt to «ancha tejamkor va foydaliroq»."
+        },
+        {
+          "severity": "minor",
+          "field": "writing.freePrompt.sampleResponse",
+          "issue": "TDK punctuation violations: comma after single converb clause «riske atmaktansa,», comma splitting genitive clause «isteyen herkesin, işleri», and non-standard semicolon before «ancak».",
+          "fix": "Removed extraneous commas and split «söylüyordu. Ancak» cleanly per TDK Yazım Kılavuzu (125 words preserved)."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[14].exampleTr (vb_tr_b1_07_015)",
+          "issue": "Calqued collocation «paranı akıllıca bölmelisin» («divide your money» from Uzbek «bo‘lishing»).",
+          "fix": "Changed to idiomatic Turkish «paranı akıllıca dağıtmalısın» and synced vocab/tr_b1_b.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[21] (vb_tr_b1_07_022)",
+          "issue": "Ungrammatical Russian infinitive subject («Готовить дома бережёт твой бюджет») and near-verbatim spoiler of writing.question (q_tr_b1_07_write).",
+          "fix": "Rewrote vb_tr_b1_07_022 with an independent idiomatic TR/UZ/RU example for «harcamak» and synced vocab/tr_b1_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "reading.passageTr",
+          "issue": "Semantically conflicting clause «bütün işleri aynı anda yapmaya çalışıp erteleyeceğimize» left unstated which tasks were postponed.",
+          "fix": "Clarified to «bütün işleri aynı anda yapmaya çalışıp asıl görevleri erteleyeceğimize»."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[7].uz",
+          "issue": "Uzbek indicative «ko‘rishamiz» mismatched Turkish optative «buluşalım» and Russian «давайте встречаться».",
+          "fix": "Aligned Uzbek verb to optative «uchrashaylik»."
+        }
+      ]
+    },
+    "lesson_tr_b1_08": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 9,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "reading.passageTr, dialogueLines[2].tr",
+          "issue": "TDK punctuation violations: commas placed before conjunctions «ama» and «fakat» («çalışıyor, ama», «hissediyorduk, fakat»), commas after single converbs («izlerken,», «verdiğinde,») in reading.passageTr, and semicolon before «ama» («döndüm; ama») in dialogueLines[2].tr.",
+          "fix": "Removed all non-TDK commas before «ama»/«fakat» and after single converbs in reading.passageTr, and replaced «; ama» with « ama» in dialogueLines[2].tr."
+        },
+        {
+          "severity": "moderate",
+          "field": "reinforcement.options[0..3] (q_tr_b1_08_reinf)",
+          "issue": "All four options contained a single-converb comma («koşarak,»), Turkish pleonasm (anlatım bozukluğu) combining «sanki» + «-çasına» («sanki hiç yorulmamışçasına»), and redundant «hiç ... hiç».",
+          "fix": "Removed «, sanki» and duplicate «hiç» across all four options while preserving exact target forms and distractor errors."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[0,1,2,3].pronunciation, speaking.pronunciationGuide, flashcards[0,1,7].ipa",
+          "issue": "Multiple Turkish stress errors: pre-stressing negative «-me/-ma» mis-stressed as «is-te-ME-ye», «ol-MA-dan» (contradicting speaking.tipsUz[1]), and «ay-rıl-ma-MIŞ-ça-sı-na»; «-maksızın/-meksizin» mis-stressed on «-SI/-Sİ-» instead of «-MAK/-MEK-»; pre-stressing «-(y)la» mis-stressed as «can-LA baş-LA».",
+          "fix": "Corrected all phonetic stress markers to «is-TE-me-ye», «OL-ma-dan», «ay-RIL-ma-mış-ça-sı-na», «dur-MAK-sı-zın», «-MAK-sı-zın / -MEK-si-zin», and «CAN-la BAŞ-la»."
+        },
+        {
+          "severity": "moderate",
+          "field": "masteryQuestions[0].dialogueContext[1] (q_tr_b1_08_m1)",
+          "issue": "Misspelled Turkish male name «Tarik» without dotless «ı».",
+          "fix": "Corrected speaker name to «Tarık»."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[8].tr/uz/ru",
+          "issue": "Pragmatically awkward «çekinmeden kahve termoslarını da getirin» paired «çekinmeden» with bringing one's own thermos and omitted 2nd-person plural possessive («termoslarınızı»).",
+          "fix": "Revised to «isterseniz çekinmeden başka arkadaşlarınızı da getirin, kahve termoslarınızı da unutmayın» with aligned UZ and RU translations."
+        },
+        {
+          "severity": "minor",
+          "field": "carousel[4].wrongUzbekTransfer",
+          "issue": "Incoherent premise «Sınavdan sonra isteme-isteme çalıştık...» («studied after the exam») mismatched naturalTurkish («Başta istemeye istemeye çalıştık...»).",
+          "fix": "Aligned wrongUzbekTransfer to «Başta isteme-isteme çalıştık, sonra hiç yorulmamışcasına dinlenmaksızın yürüdük. (❌)»."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[9].tr/uz/ru",
+          "issue": "Calqued Turkish discourse marker «Şimdilik yağmur durmaksızın yağmaya devam ediyor» («şimdilik» marks temporary plans, not ongoing rain).",
+          "fix": "Revised to idiomatic «Tamam, anlaştık! Yağmur hâlâ durmaksızın yağıyor; gelin hemen sıcak birer çay içip işe geçelim.» with aligned UZ/RU translations."
+        },
+        {
+          "severity": "minor",
+          "field": "speaking.pronunciationGuide",
+          "issue": "Turkish converb stress error «ça-lı-şa-RAK» (-(y)ArAk stresses its initial vowel, not final -rak).",
+          "fix": "Corrected stress marker to «ça-lı-ŞA-rak»."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[9].exampleUz (vb_tr_b1_08_010)",
+          "issue": "Awkward Uzbek lexical repetition «tanaffus qilmasdan ... qisqa tanaffus».",
+          "fix": "Polished to «to‘xtamasdan ... qisqa tanaffus» and synced vocab/tr_b1_b.json."
+        }
+      ]
+    },
+    "lesson_tr_b1_09": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 7,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "reading.passageTr",
+          "issue": "Missing TDK circumflex in «mekanlar» and TDK comma after single converb «çalışırken,».",
+          "fix": "Corrected to «mekânlar» and removed the comma after «çalışırken»."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[0,1,2,3].pronunciation, speaking.pronunciationGuide, flashcards[0].ipa",
+          "issue": "Literal «Ğ» in phonetic transcriptions («a-ra-dı-ĞIM», «-dı-ĞIM», «o-ku-ya-ca-ĞI-mız», «ö-ner-di-Ğİ», contradicting speaking.tipsUz[0]), wrong stress on 1pl/2pl possessives («-dı-ĞI-mız» instead of «-dı-ı-MIZ»), and wrong stress on negative lexicalized participles «bek-len-me-DİK» / «du-yul-ma-DIK».",
+          "fix": "Replaced literal «Ğ» with glide/lengthening notation, moved possessive stress to «-MIZ/-NIZ», and corrected negative participle stress to «bek-LEN-me-dik» and «du-YUL-ma-dık»."
+        },
+        {
+          "severity": "moderate",
+          "field": "reinforcement (q_tr_b1_09_reinf)",
+          "issue": "Unnatural Turkish syntax and collocation «incelediği kaynaklardan gelecekte de yararlanacağı sarsılmaz bir plan hazırladı» («plan» is not a natural head noun for «kaynaklardan yararlanmak», and «sarsılmaz» does not collocate with «plan»).",
+          "fix": "Refactored all four options and aligned UZ/RU prompts and explanations to idiomatic «incelediği kaynaklara dayanarak gelecekte de paylaşacağı unutulmaz bir sunum hazırladı», preserving all five participle targets."
+        },
+        {
+          "severity": "minor",
+          "field": "carousel[5].wrongUzbekTransfer",
+          "issue": "Stray TDK comma before «çünkü» («izliyorum, çünkü») unrelated to the target false-friend lesson.",
+          "fix": "Removed the comma before «çünkü»."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[34].exampleRu (vb_tr_b1_09_035), flashcards[7].exampleRu",
+          "issue": "Missing Russian closing commas before em-dashes after subordinate and participial clauses («для покупки — долгая», «в этом исследовании — умение»).",
+          "fix": "Added closing commas before the em-dashes in both Russian examples and synced vocab/tr_b1_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "speaking.pronunciationGuide",
+          "issue": "Turkish word-stress error «ya-RIN» («yarın» is lexically initial-stressed).",
+          "fix": "Corrected stress notation to «YA-rın»."
+        },
+        {
+          "severity": "minor",
+          "field": "reading.passageTr",
+          "issue": "Missing TDK introductory comma after sentence-initial «Kısacası».",
+          "fix": "Added comma to «Kısacası, geçmişle gelecek arasında...»."
+        }
+      ]
+    },
+    "lesson_tr_b1_10": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 9,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "writing.freePrompt.sampleResponse",
+          "issue": "TDK compound spelling error «özgüvenimde» (must be separate «öz güvenimde») and tautological collocation «yüksek bir yükseliş» («a high rise»).",
+          "fix": "Corrected to «öz güvenimde» and idiomatic «istikrarlı bir yükseliş» (115 words)."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[7,9].tr/uz/ru",
+          "issue": "Awkward phrasing «açılış haftasındaki kapanış konuşmasında» in line 7, stilted «sakin bir davranış ... ile sunum yapmak» and calqued Uzbek «Ajoyib borish!» in line 9.",
+          "fix": "Revised line 7 to «açılış haftasının kapanış oturumunda» and line 9 to «Bu olgun davranışınız ve kararlı arayışınız sayesinde...» with natural Uzbek («Ishlarning borishi ajoyib!») and Russian parity."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[1].uz, listeningQuestion.explanation",
+          "issue": "Inconsistent Uzbek transliteration «Zahro» for Turkish speaker «Zehra» (while other Turkish names remain unchanged across the module).",
+          "fix": "Standardized to «Zehra» in both fields."
+        },
+        {
+          "severity": "minor",
+          "field": "speaking.tipsUz[0]",
+          "issue": "Vague stress description («oxirgi egalik bo‘g‘iniga yaqin») for verbal-noun «-ma + egalik» forms.",
+          "fix": "Clarified exact final stress («[ka-tıl-ma-SI]», «[bi-tir-me-MİZ]») and contrasted it with pre-stressing negative «-ma»."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[26].exampleTr/Uz/Ru (vb_tr_b1_10_027)",
+          "issue": "Slightly circular Turkish phrasing «Türkçe haber okumak bana çok faydalı bir alışkanlık kazandırdı».",
+          "fix": "Polished to natural «Her sabah düzenli olarak Türkçe haber okuyarak çok faydalı bir alışkanlık kazandım.» with aligned UZ/RU translations and synced vocab/tr_b1_b.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[32,33] (vb_tr_b1_10_033, vb_tr_b1_10_034)",
+          "issue": "Near-verbatim answer spoilers for grammarLab.challengeStem («desteklemesi») and writing.question («okumamızı»).",
+          "fix": "Rewrote both vocabBank examples with independent academic B1 contexts across TR/UZ/RU and synced vocab/tr_b1_b.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[5].pronunciation",
+          "issue": "Turkish syllabification error «gör-üş-ME» (single intervocalic consonant must begin the following syllable).",
+          "fix": "Corrected to «gö-rüş-ME»."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[8].tr",
+          "issue": "TDK punctuation violation: comma placed after conditional suffix «geçerse,».",
+          "fix": "Removed the comma after «geçerse»."
+        },
+        {
+          "severity": "minor",
+          "field": "writing.freePrompt.sampleResponse, writing.freePrompt.explanation",
+          "issue": "Unidiomatic collocation «istikrarlı bir yükseliş getirmesini».",
+          "fix": "Polished to idiomatic «istikrarlı bir yükseliş sağlamasını» (115 words preserved) and synced the cited form in explanation."
+        }
+      ]
+    },
+    "lesson_tr_b1_11": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 9,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "reading.passageTr",
+          "issue": "Ungrammatical Turkish verb government «Yeni bir iş yerine başladığımız ilk günlerde» (Turkish requires «yeni bir işe başlamak» or «yeni bir iş yerinde çalışmaya başlamak»).",
+          "fix": "Revised to idiomatic «Yeni bir iş yerinde çalışmaya başladığımız ilk günlerde»."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.pronunciationGuide, carousel[3].pronunciation",
+          "issue": "Four Turkish stress errors in speaking.pronunciationGuide («baş-la-ma-DAN», «ön-CE», «he-pi-MİZ», «a-dil-CE» instead of «baş-LA-ma-dan», «ÖN-ce», «HE-pi-miz», «a-DİL-ce») plus literal «ğ» in carousel[3] («sı-ğın-MAK»).",
+          "fix": "Corrected all four stress markers in speaking.pronunciationGuide and replaced «sı-ğın-MAK» with «sı-ın-MAK»."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[9].tr, dialogueLines[9].uz",
+          "issue": "Misplaced temporal clause «Çıkmadan önce şu dosya yere düştü» implied the folder fell «before leaving» rather than picking it up before leaving.",
+          "fix": "Reordered to «A, şu dosya yere düştü; çıkmadan önce eğilip alayım da masaya koyayım.» with aligned Uzbek translation."
+        },
+        {
+          "severity": "minor",
+          "field": "writing.freePrompt.sampleResponse",
+          "issue": "Chronological slip: «özenle giyinip yola çıktım. Soğuk rüzgârdan korunmak için kalın bir palto giymeyi de unutmadım.» described putting on a coat after setting out.",
+          "fix": "Smoothed sequence to «özenle giyindim. Soğuk rüzgârdan korunmak için kalın bir palto alıp yola çıktım.» (105 words)."
+        },
+        {
+          "severity": "minor",
+          "field": "masteryQuestions[0].dialogueContext[0] (q_tr_b1_11_m1)",
+          "issue": "Unidiomatic collocation «iş yükü biraz yoğun görünüyor» («iş yükü» collocates with «ağır/fazla», whereas «tempo/hafta» takes «yoğun»).",
+          "fix": "Revised to «Bu haftaki iş yükümüz biraz ağır görünüyor.»."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[30] (vb_tr_b1_11_031)",
+          "issue": "Verbatim answer spoiler for both grammarLab.challengeStem and writing.question (q_tr_b1_11_write).",
+          "fix": "Replaced vb_tr_b1_11_031 with an independent B1 example («Apartman sakinleri bahçenin yenilenme bütçesi konusunda kısa sürede uzlaştı.») across TR/UZ/RU and synced vocab/tr_b1_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[0].uz",
+          "issue": "Mistranslated Turkish wish «geçmiş olsun» as a comma-spliced question «sog‘ayib ketdingmi,».",
+          "fix": "Revised to idiomatic Uzbek wish «o‘tib ketgani rost bo‘lsin,»."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[1].ru",
+          "issue": "Russian aspect clash combining durative «Два дня я отдыхал дома» with punctual «прилёг на диван».",
+          "fix": "Smoothed to «Два дня я отдыхал дома на диване»."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[8] (vb_tr_b1_11_009)",
+          "issue": "Lexical tautology «Büyük başarılara ... kendi başarılarıyla övünmez».",
+          "fix": "Revised to «Önemli projelere imza atmasına rağmen hiçbir zaman kendi başarılarıyla övünmez.» across TR/UZ/RU and synced vocab/tr_b1_b.json."
+        }
+      ]
+    },
+    "lesson_tr_b1_12": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 8,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "speaking.pronunciationGuide, carousel[0,1,2,3].pronunciation, flashcards[1,5].ipa",
+          "issue": "speaking.pronunciationGuide dropped three words («öğrencilerin başvurularını zamanında») from speaking.targetPhrase and used literal «ğ/Ğ» (contradicting speaking.tipsUz[0]); carousel[0,1,3] and flashcards[1,5] also contained literal «ğ», and carousel[2] mis-stressed negative «-ma-ma-MI».",
+          "fix": "Restored all missing words in speaking.pronunciationGuide, replaced literal «ğ» with lengthening/glide notation across all seven fields, and corrected negative verbal-noun stress to «KAL-ma-ma-mı»."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[4,9].tr/uz/ru",
+          "issue": "Unidiomatic collocation «yeni burs demeci onaylandı mı?» in line 4 («demeç» is given/published, not approved), and pragmatically odd «söylentiyi düzelteceğimize söz verelim» between anchors immediately before going live in line 9.",
+          "fix": "Revised line 4 to «yeni burs açıklaması yayımlandı mı?» and line 9 to «Önce yanlış söylentiyi net bir dille düzeltelim... doğrulanmamış hiçbir haberi paylaşmayacağımıza izleyicilerimize söz vermiştik zaten.» with aligned UZ/RU translations."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[32].exampleTr (vb_tr_b1_12_033)",
+          "issue": "TDK spelling error «birebir alıntılar» («birebir» together means «cure-all/effective»; «verbatim/one-to-one» must be separate «bire bir» per TDK).",
+          "fix": "Corrected to «bire bir alıntılar» and synced vocab/tr_b1_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[0,1].uz",
+          "issue": "Inconsistent Uzbek transliteration «Hoqon» / «Dafna» for Turkish speakers «Hakan» / «Defne».",
+          "fix": "Standardized character names to «Hakan» and «Defne»."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[1].exampleUz (vb_tr_b1_12_002), vocabBank[26].exampleRu (vb_tr_b1_12_027)",
+          "issue": "ASCII straight quotes in Uzbek direct speech instead of «...», and missing Russian closing comma before em-dash («не перебивая — самое главное»).",
+          "fix": "Standardized Uzbek guillemets, added the Russian closing comma («не перебивая, — самое главное»), and synced vocab/tr_b1_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "culturalNoteUz",
+          "issue": "Typographical mismatch «söylendiğine göre» inconsistent with culturalNoteRu and vocabBank[33] («söylediğine göre»).",
+          "fix": "Aligned culturalNoteUz to «söylediğine göre»."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[3,15] (vb_tr_b1_12_004, vb_tr_b1_12_016)",
+          "issue": "Verbatim answer spoilers for writing.question (q_tr_b1_12_write «açıklanacağını») and grammarLab.challengeStem («teslim etmemizi»).",
+          "fix": "Rewrote both vocabBank entries with independent journalistic and campus B1 examples across TR/UZ/RU and synced vocab/tr_b1_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "writing.freePrompt.sampleResponse",
+          "issue": "Modifier ambiguity in «öğrenciler arasında dolaşan kontenjanın yarı yarıya azaltılacağı yönündeki söylentiler».",
+          "fix": "Inserted a coordinating comma after «dolaşan» to cleanly separate the stacked participial modifiers (111 words preserved)."
+        }
+      ]
+    },
+    "lesson_tr_b1_13": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 11,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "grammarLab.title, grammarLab.titleRu, grammarLab.chain[0..1]",
+          "issue": "chain[0] listed non-existent Turkish surface form «başvurduğ» (suffix «-duğ»). Consonant softening k → ğ occurs only when the vowel-initial possessive «-um» attaches in step 2.",
+          "fix": "Corrected grammarLab to valid morphological sequence «başvur → başvurduk (-duk) → başvurduğum (-um, k→ğ) → başvurduğumu (-u)» across Uzbek and Russian metadata."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[4].title, carousel[4].titleRu",
+          "issue": "Turkish vowel-harmony typo «-mami istedi» (front «i» after back vowel «a»).",
+          "fix": "Corrected both titles to «-mamı istedi»."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.pronunciationGuide, flashcards[5].ipa",
+          "issue": "Turkish stress and soft-g errors: «ön-CE» (should be «ÖN-ce»), «is-ti-YO-rum» (pre-stressing «-yor» → «is-Tİ-yo-rum»), and literal «ğ/Ğ» in «öğ-re-TİM», «al-dı-ĞIM», and «öğ-ren-Cİ».",
+          "fix": "Corrected stress to «ÖN-ce» and «is-Tİ-yo-rum», and replaced literal «ğ/Ğ» with «ö:-re-TİM», «al-dı-IM», and «ö:-ren-Cİ»."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[3,7].tr/uz/ru",
+          "issue": "Inaccurate Turkish university term «bilgisayar mühendisliği fakültesine» (Computer Engineering is a «bölüm» inside Mühendislik Fakültesi) plus semicolon before «fakat» in line 3; ungrounded evidential «soruyormuş» from an already-enrolled scholarship student in line 7.",
+          "fix": "Changed line 3 to «bilgisayar mühendisliği bölümüne başvurmak istiyordum fakat» and grounded line 7 in master's interviews («yüksek lisans mülakatlarında komisyon ... soruyormuş») with aligned UZ/RU translations."
+        },
+        {
+          "severity": "moderate",
+          "field": "writing.freePrompt.sampleResponse",
+          "issue": "Unidiomatic Turkish case government «Türkçemi akademik düzeye geliştirip» («geliştirmek» does not govern dative «düzeye»).",
+          "fix": "Revised to idiomatic «Türkçemi akademik düzeye çıkarıp» (119 words preserved)."
+        },
+        {
+          "severity": "minor",
+          "field": "carousel[0].uzExplanation, vocabBank[20].uz (vb_tr_b1_13_021), flashcards[4].backUz",
+          "issue": "Transliterated Russianism «VNZ» («ВНЖ») embedded in Uzbek explanations and glosses.",
+          "fix": "Replaced with standard Uzbek «yashash ruxsatnomasi (vaqtinchalik yashash guvohnomasi)» across all three fields and synced vocab/tr_b1_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "reinforcement.explanation (q_tr_b1_13_reinf)",
+          "issue": "Explanation cited only back-vowel «-masaydık» immediately before front-vowel example «yüklemeseydik».",
+          "fix": "Clarified to «-masaydık / -meseydik» and «-mazdık / -mezdik»."
+        },
+        {
+          "severity": "moderate",
+          "field": "reading.title",
+          "issue": "Left in Turkish instead of Uzbek (inconsistent with lessons 07–12 and core m03_b1.json).",
+          "fix": "Localized reading.title to Uzbek «Turkiyada universitetga hujjat topshirish, stipendiya jarayoni va kampus hayotiga tayyorgarlik» matching reading.titleRu."
+        },
+        {
+          "severity": "moderate",
+          "field": "reading.passageTr",
+          "issue": "Non-idiomatic Turkish collocations «yapacağı staj hedeflerini» and «yakından sorduğunu».",
+          "fix": "Revised to idiomatic «mezuniyet sonrası staj hedeflerini de ayrıntılı biçimde sorduğunu» (237 words)."
+        },
+        {
+          "severity": "minor",
+          "field": "carousel[3].pronunciation, flashcards[2].ipa, speaking.pronunciationGuide",
+          "issue": "Inconsistent compound stress «[not dö-kü-MÜ]» (indefinite compounds stress the first noun) and missing stress markers on three words in speaking.pronunciationGuide.",
+          "fix": "Standardized to «[NOT dö-kü-mü]» in carousel[3] and fc_tr_b1_13_3, and added stress caps on «ü-ye-sin-DEN», «mek-tup-la-rı-NI», and «ta-ri-hin-DEN»."
+        },
+        {
+          "severity": "minor",
+          "field": "masteryQuestions[0].options[2] (q_tr_b1_13_m1)",
+          "issue": "Declarative statement comma-spliced into an interrogative clause («istemiyorum, mülakat yarın saat kaçta bitiyor?»).",
+          "fix": "Separated both sentences properly with a period."
+        }
+      ]
+    },
+    "lesson_tr_b1_14": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 10,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "grammarLab.title, grammarLab.titleRu, grammarLab.chain",
+          "issue": "Broken non-cumulative chain «güven → güvenli (-li) → güvenlik (-lik) → güvenliği → güvenliğini»: stacking «-lik» onto «güvenli» yields «güvenlilik», not «güvenlik», breaking cumulative display in TurkishGrammarVisualizer.",
+          "fix": "Refactored to true cumulative 3-step chain «güven → güvenlik (-lik) → güvenliği (-i, k→ğ) → güvenliğini (-ni)» preparing the «gizliliğini» challenge."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.pronunciationGuide, flashcards[4].ipa",
+          "issue": "Turkish word-stress errors («son-RA», «an-CAK», «da-HA», unstressed «o-lur-sa» / «o-lur») and literal «ğ» in «doğ-ru-la-MA» across speaking.pronunciationGuide and fc_tr_b1_14_5.",
+          "fix": "Corrected to «SON-ra», «AN-cak», «DA-ha», «o-LUR-sa», «o-LUR», and «do:-ru-la-MA» in both fields."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[12].exampleTr (vb_tr_b1_14_013)",
+          "issue": "TDK spelling error «önbelleğini» (TDK Yazım Kılavuzu writes «ön bellek» separately).",
+          "fix": "Corrected to «ön belleğini» and synced vocab/tr_b1_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[26].exampleTr/Uz/Ru (vb_tr_b1_14_027)",
+          "issue": "Loose causal reference in «sizden kart şifrenizi istemez çünkü bu açık bir dolandırıcılık yöntemidir».",
+          "fix": "Polished to «Bankalar hiçbir zaman telefonla arayarak sizden kart şifrenizi istemez; böyle bir talep gelirse bunun açık bir dolandırıcılık yöntemi olduğunu bilin.» with aligned UZ/RU translations and synced vocab/tr_b1_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "writing.question.acceptedAnswers (q_tr_b1_14_write)",
+          "issue": "Missing final-period variant in sentence_order acceptedAnswers (inconsistent with lessons 08, 11, and 12).",
+          "fix": "Added «İki adımlı doğrulamayı açarsanız hesabınız çok daha güvenli olur.» to acceptedAnswers."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[2].tr, dialogueLines[2].uz",
+          "issue": "Pronoun mismatch «Bana ekran görüntüsü göndermişler mi?» after line 1 stated messages arrived in the shared support inbox («destek kutusuna»).",
+          "fix": "Revised to «Ekran görüntüsü de göndermişler mi?» and Uzbek «Skrinshot ham yuborishibdimi?»."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[3].tr/uz/ru",
+          "issue": "Internal logical and chronological contradiction with lines 1–2: shifted an offline note-access bug to server uploading («Dosyaları sisteme yüklerken») and referred to an unwritten patch as already available.",
+          "fix": "Aligned line 3 to offline note opening («Çevrim dışı modda not dosyalarını açarken») and the forthcoming patch («hazırlayacağımız yeni yamayı yüklediklerinde») across TR/UZ/RU."
+        },
+        {
+          "severity": "moderate",
+          "field": "masteryQuestions[0].dialogueContext[0] (q_tr_b1_14_m1)",
+          "issue": "Ungrammatical Turkish verb government «bize ek bilgi paylaşabilir misiniz?» («paylaşmak» requires «ile», not dative).",
+          "fix": "Corrected to idiomatic «bizimle ek bilgi paylaşabilir misiniz?»."
+        },
+        {
+          "severity": "moderate",
+          "field": "reading.title",
+          "issue": "Left in Turkish instead of Uzbek (inconsistent with lessons 07–12 and core m03_b1.json).",
+          "fix": "Localized reading.title to Uzbek «Raqamli dunyoda foydalanuvchi tajribasi va shaxsiy ma’lumotlarni himoyalash tamoyillari» matching reading.titleRu."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[0,5].tr, writing.freePrompt.sampleResponse",
+          "issue": "Used broadcast verb «yayınlamak» instead of TDK publishing verb «yayımlamak» for software updates and written notices (inconsistent with lessons 09, 10, and 12).",
+          "fix": "Standardized all three occurrences to TDK-compliant «yayımlamak»."
+        }
+      ]
+    }
+  }
+}

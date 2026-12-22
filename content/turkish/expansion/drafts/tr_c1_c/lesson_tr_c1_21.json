@@ -1,0 +1,1375 @@
+{
+  "id": "lesson_tr_c1_21",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "21-qism · Semantik siljish laboratoriyasi: rasmiy-akademik arab-fors o‘zlashmalari",
+  "title": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+  "titleRu": "Семантический сдвиг арабо-персидских заимствований в турецком и узбекском академико-официальном стилях",
+  "summary": "Turk va o‘zbek tillarining huquqiy, ma’muriy, moliyaviy va akademik uslublarida umumiy arab-fors ildiziga ega bo‘lsa-da, tarixiy-institutsional rivojlanish jarayonida ma’nosi sezilarli siljigan 56 ta yuqori registrli atama (maruzat, talimat, talim, telkin, vesayet vs vasiyet, istismar, teşvik, tahsilat, taksir, amir, nizam, cemaat, müktesebat, mükellef, mütevelli, müdahil) ning qiyosiy tahlili va tarjima xatolarining oldini olish.",
+  "summaryRu": "Сопоставительный анализ 56 терминов высокого регистра общего арабо-персидского происхождения, претерпевших семантический сдвиг в правовом, административном, финансовом и академическом стилях турецкого и узбекского языков (maruzat, talimat, talim, telkin, vesayet и vasiyet, istismar, teşvik, tahsilat, taksir, amir, nizam, cemaat, müktesebat, mükellef, mütevelli, müdahil), и предотвращение переводческих ошибок.",
+  "canDoUz": "Turk va o‘zbek tillarining rasmiy-huquqiy hamda akademik matnlarida shaklan o‘xshash arab-fors o‘zlashmalarining ma’no siljishini (torayish, huquqiy ixtisoslashuv, to‘liq ajralish) xatosiz farqlay olaman; ikki tilli shartnoma, ma’muriy hujjat va ilmiy maqolalarda «yalancı eş değer» xatolariga yo‘l qo‘ymay to‘g‘ri turkcha ekvivalent tanlay olaman.",
+  "canDoRu": "Могу безошибочно различать семантические сдвиги (сужение, правовую специализацию, полное расхождение значений) у внешне сходных арабо-персидских терминов в турецких и узбекских официальных и научных текстах и подбирать точные турецкие эквиваленты без ошибок интерференции.",
+  "sceneVisualId": "scene_library_research",
+  "sceneVisualAltUz": "Universitet tadqiqot kutubxonasining o‘quv zalida qiyosiy turkolog, ma’muriy huquq mutaxassisi, huquqiy tarjimon va arxivchi-leksikograf turk hamda o‘zbek rasmiy hujjatlaridagi arab-fors o‘zlashmalarining ma’no farqlarini qiyoslamoqda.",
+  "sceneVisualAltRu": "В читальном зале университетской исследовательской библиотеки тюрколог-компаративист, специалист по административному праву, юридический переводчик и архивист-лексикограф сопоставляют значения арабо-персидских терминов в турецких и узбекских документах.",
+  "hookUz": "Tasavvur qiling: o‘zbek tadqiqotchisi Istanbuldagi konferensiyada «Ilmiy ma’ruzamda oliy ta’lim tizimidagi energiya iste’moli bo‘yicha yangi talqin va ta’limot taqdim etaman» demoqchi bo‘lib, so‘zlarni o‘xshashligi bo‘yicha turkchaga o‘girdi: «Maruzatımda yüksek talim kurumlarının enerji istismarı üzerine yeni telkin ve talimat sunacağım»! Zaldagi turk professorlari hayratdan qotib qoldi — chunki bu gap turkchada «Boshliqqa rasmiy arzimda harbiy mashq muassasalarining energiyani suiiste’mol qilishi haqida yangi uqtirish va buyruq beraman» degan ma’noga aylanib ketdi! Bugun tadqiqot kutubxonasida Ayşe, Hakan, Zeynep va Orhan bilan 56 ta nozik akademik-rasmiy atamaning semantik siljish xaritasini chizamiz!",
+  "hookRu": "Представьте: исследователь из Узбекистана хочет сказать на конференции в Стамбуле «В научном докладе я представлю новое толкование и учение о потреблении энергии в системе высшего образования», но по созвучию переносит корни: «Maruzatımda yüksek talim kurumlarının enerji istismarı üzerine yeni telkin ve talimat sunacağım»! Турецкие профессора в шоке: по-турецки это прозвучало как «В докладной начальству я представлю внушение и приказ об эксплуатации энергии на военных учениях»! Сегодня в научной библиотеке вместе с Айше, Хаканом, Зейнеп и Орханом разберём карту семантических сдвигов 56 терминов высокого регистра!",
+  "dialogueAudioId": "audio_tr_c1_21",
+  "dialogueLines": [
+    {
+      "speaker": "Ayşe",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Değerli meslektaşlarım, Türkoloji araştırma kütüphanemizdeki çalıştayımıza hoş geldiniz. Bugün Türkiye Türkçesi ile Özbekçenin resmî ve akademik üsluplarında ortak Arapça-Farsça köklerden gelen, ancak zaman içinde keskin anlam kaymasına uğrayan terimleri ele alıyoruz. Zeynep Hanım, iki dilli hukuk ve diplomasi çevirilerinde en sık hangi yanıltıcı benzerliklerle karşılaşıyorsunuz?",
+      "uz": "Hurmatli hamkasblarim, turkologiya tadqiqot kutubxonamizdagi seminarimizga xush kelibsiz. Bugun Turkiya turkchasi va o‘zbek tilining rasmiy hamda akademik uslublarida umumiy arab-fors ildizlaridan kelib chiqqan, ammo vaqt o‘tishi bilan keskin ma’no siljishiga uchragan atamalarni ko‘rib chiqamiz. Zeynep xonim, ikki tilli huquq va diplomatiya tarjimalarida eng ko‘p qaysi chalg‘ituvchi o‘xshashliklarga duch kelasiz?",
+      "ru": "Уважаемые коллеги, добро пожаловать на наш семинар в научно-исследовательской библиотеке тюркологии. Сегодня мы рассматриваем термины общего арабо-персидского происхождения, которые претерпели резкий семантический сдвиг в официальном и академическом стилях турецкого и узбекского языков. Зейнеп-ханым, с какими обманчивыми совпадениями вы чаще всего сталкиваетесь в юридических и дипломатических переводах?"
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Teşekkür ederim, Ayşe Hocam. Açıkçası en çarpıcı kazalar, her iki dilde de çok saygın ve resmî görünen sözcüklerin mekanik biçimde birbirine aktarılmasından doğuyor. Örneğin Özbekçede bilimsel sunum anlamında kullanılan ortak kökenli terim akademik bildiri demektir; oysa Türkçede «maruzat» yalnızca üst makama sunulan resmî arz veya talep anlamına gelir. Benzer biçimde, «talim» Türkçede eğitim değil askerî veya bedensel antrenmandır; «talimat» ise felsefi bir doktrin değil, uyulması zorunlu resmî buyruk ve yönergedir.",
+      "uz": "Rahmat, Ayşe ustoz. Ochig‘ini aytsam, eng keskin xatolar har ikki tilda ham juda nufuzli va rasmiy ko‘rinadigan so‘zlarni mexanik ravishda bir-biriga ko‘chirishdan kelib chiqadi. Masalan, o‘zbek tilida «ilmiy ma’ruza» ilmiy doklad demakdir; vaholanki turkchada «maruzat» faqat yuqori mansabdorga taqdim etiladigan rasmiy arz yoki bildirish ma’nosini beradi. Xuddi shunday, «talim» turkchada ta’lim emas, harbiy yoki jismoniy mashqdir; «talimat» esa falsafiy ta’limot emas, bajarilishi majburiy rasmiy buyruq va ko‘rsatmadir.",
+      "ru": "Благодарю вас, Айше-ходжа. Откровенно говоря, самые громкие казусы возникают из-за механического переноса слов, звучащих солидно и официально в обоих языках. Например, узбекское «ma’ruza» — научный доклад, тогда как турецкое «maruzat» — лишь официальное обращение к старшему по рангу. Точно так же «talim» по-турецки — не образование, а военная или физическая тренировка, а «talimat» — не философская доктрина, а обязательная служебная директива."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İdare ve ceza hukuku alanında bu ayrım hayati önem taşıyor, Zeynep Hanım. Mesela «vesayet» ile «vasiyet» sözcükleri telaffuzca çok yakın olsa da hukuken bambaşka kurumlardır: «Vasiyet» ölüm sonrası mal paylaşımına dair irade beyanıdır; «idari vesayet» ise merkezî idarenin mahallî idareler üzerindeki hukuki denetim yetkisidir. Aynı şekilde «taksir» Türk ceza hukukunda dikkat ve özen yükümlülüğüne aykırılık, yani dikkatsizlik kusurudur; buna karşın «kasıt» suçun bilerek ve istenerek işlenmesidir.",
+      "uz": "Ma’muriy va jinoyat huquqi sohasida bu farq hayotiy ahamiyatga ega, Zeynep xonim. Masalan, «vesayet» bilan «vasiyet» so‘zlari talaffuzan juda yaqin bo‘lsa-da, huquqan mutlaqo boshqa institutlardir: «vasiyet» vafotdan keyingi mulk taqsimotiga oid iroda bayoni; «idari vesayet» esa markaziy hokimiyatning mahalliy boshqaruv organlari ustidagi huquqiy nazorat vakolatidir. Xuddi shunday, «taksir» turk jinoyat huquqida ehtiyotsizlik aybi; «kasıt» esa jinoyatni bilib turib qasddan sodir etishdir.",
+      "ru": "В административном и уголовном праве это разграничение критически важно, Зейнеп-ханым. Например, «vesayet» и «vasiyet» близки по звучанию, но юридически это совершенно разные институты: «vasiyet» — завещание, а «idari vesayet» — административный надзор центра над местными органами. Точно так же «taksir» в турецком праве — вина по неосторожности, тогда как «kasıt» — прямой умысел."
+    },
+    {
+      "speaker": "Orhan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Tarihsel sözlükbilim açısından baktığımızda bu ayrışmanın temelinde iki farklı kurumsallaşma geleneği yatıyor. Osmanlı bürokrasisi ve Cumhuriyet dönemi kanunlaştırma hareketi birçok Arapça terimi dar ama son derece teknik anlamlara sabitledi. Söz gelimi «zabıt» artık fethin değil resmî duruşma tutanağının adıdır; «sicil» devlet kaydını, «tahsil» ise eğitimin yanı sıra vergi ve alacak toplamayı, «tahsilat» da bütünüyle ödeme toplama işlemini ifade eder. Keza «mükellef» vergi yükümlüsü, «müdahil» ise hukuki menfaati gereği bir davaya üçüncü taraf olarak katılan kişidir.",
+      "uz": "Tarixiy leksikografiya nuqtayi nazaridan qaraganimizda ushbu ajralish zamirida ikki xil institutsionallashuv an’anasi yotadi. Usmoniy byurokratiyasi va Respublika davridagi qonunlashtirish harakati ko‘plab arabcha atamalarni tor, ammo nihoyatda aniq texnik ma’nolarga mustahkamladi. Masalan, «zabıt» endi fath etish emas, rasmiy sud bayonnomasining nomidir; «sicil» davlat reyestrini, «tahsil» ta’lim bilan birga soliq va qarz undirishni, «tahsilat» esa to‘laligicha to‘lov yig‘ib olish amaliyotini bildiradi. Shuningdek, «mükellef» soliq to‘lovchi, «müdahil» esa huquqiy manfaati tufayli sud ishiga uchinchi taraf sifatida qo‘shiluvchi shaxsdir.",
+      "ru": "С позиций исторической лексикографии за этим расхождением стоят две разные традиции институционализации. Османская бюрократия и республиканская кодификация закрепили за многими арабскими терминами узкие, но предельно точные технические значения. Так, «zabıt» означает не завоевание, а официальный протокол; «sicil» — государственный реестр; «tahsil» наряду с образованием обозначает взыскание налогов, а «tahsilat» — исключительно сбор платежей. Соответственно, «mükellef» — налогоплательщик, а «müdahil» — третье лицо, вступившее в судебный процесс."
+    },
+    {
+      "speaker": "Ayşe",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok aydınlatıcı bir çerçeve, Orhan Bey. Peki ekonomi, kamu yönetimi ve günlük resmî yazışmalarda anlamı en keskin biçimde tersine dönen yahut kayan sözcükler hangileridir? Özellikle «teşvik», «istismar» ve «telkin» üçlüsü öğrencilerimizi sıkça yanıltıyor.",
+      "uz": "Juda oydinlashtiruvchi yondashuv, Orhan bey. Xo‘sh, iqtisodiyot, davlat boshqaruvi va kundalik rasmiy yozishmalarda ma’nosi eng keskin tarzda o‘zgargan yoki siljigan so‘zlar qaysilar? Ayniqsa «teşvik», «istismar» va «telkin» uchligi talabalarimizni tez-tez chalg‘itadi.",
+      "ru": "Очень ясная концепция, Орхан-бей. А какие слова в экономике, госуправлении и деловой переписке испытали самый резкий сдвиг значения? Особенно часто наших студентов сбивает с толку тройка «teşvik», «istismar» и «telkin»."
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Tam isabet, Hocam! Özbekçedeki eş kökenli sözcük ideolojik propaganda çağrışımı taşırken Türkçede «teşvik» tamamen olumlu ekonomik destek, vergi indirimi ve yatırım desteği demektir. Buna karşılık «istismar» kesinlikle tüketim değil, ağır bir hak ihlali, yani sömürü ve kötüye kullanmadır; tüketimin Türkçe karşılığı «tüketim»dir. «Telkin» ise bir metni yorumlamak değil, karşı tarafı psikolojik olarak yönlendirmek ve aşılamaktır; akademik yorumlama için «yorum» veya «yorumlama» kullanılmalıdır.",
+      "uz": "Xuddi nishonga tegdi, ustoz! O‘zbek tilida «tashviq» mafkuraviy targ‘ibot ma’nosini tashisa, turk tilida «teşvik» butunlay ijobiy iqtisodiy ko‘mak, soliq imtiyozi va sarmoya rag‘batlantirishini anglatadi. Aksincha, «istismar» aslo iste’mol emas, balki og‘ir huquqbuzarlik — ekspluatatsiya va suiiste’mol qilishdir; iste’molning turkcha muqobili «tüketim»dir. «Telkin» esa matnni talqin qilish emas, qarshi tomonni psixologik yo‘naltirish va ongiga singdirishdir; akademik talqin uchun «yorum» yoki «yorumlama» ishlatilishi kerak.",
+      "ru": "Точно в цель, ходжа! Если узбекское «tashviq» несёт оттенок идеологической агитации, то турецкое «teşvik» — сугубо позитивная экономическая льгота, субсидия и стимулирование инвестиций. Напротив, «istismar» — вовсе не потребление («tüketim»), а тяжкое нарушение прав, эксплуатация и злоупотребление. А «telkin» — не толкование текста («yorum»), а психологическое внушение и навязывание."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kurumsal unvan ve yapı adlarında da benzer tuzaklar var, arkadaşlar. Türkçede «meclis» sıradan bir toplantıyı değil, doğrudan yasama organı olan parlamentoyu belirtir; «amir» tarihî bir hükümdar değil, memurun doğrudan bağlı olduğu idari yöneticidir; «memur» ise yönetici değil kamu görevlisidir. Ayrıca «nizam» yazılı bir tüzük belgesi değil, genel düzen ve disiplindir; «mütevelli» ise vakıf üniversitelerinde stratejik kararlar alan mütevelli heyeti üyesidir.",
+      "uz": "Institutsional unvon va tuzilma nomlarida ham shunga o‘xshash tuzoqlar bor, do‘stlar. Turk tilida «meclis» oddiy yig‘ilishni emas, bevosita qonun chiqaruvchi parlamentni bildiradi; «amir» tarixiy hukmdor emas, xodim bevosita bo‘ysunadigan ma’muriy boshliqdir; «memur» esa rahbar emas, davlat xizmatchisidir. Shuningdek, «nizam» yozma ustav hujjati emas, umumiy tartib-intizomdir; «mütevelli» esa vaqf universitetlarida strategik qarorlar qabul qiluvchi vasiylik kengashi a’zosidir.",
+      "ru": "Похожие ловушки кроются и в названиях должностей и структур, коллеги. В турецком «meclis» — не обычное собрание, а законодательный парламент; «amir» — не исторический эмир, а непосредственный начальник служащего; «memur» — не руководитель, а государственный служащий. Кроме того, «nizam» — не письменный устав («tüzük»), а общий порядок и дисциплина, а «mütevelli» — член попечительского совета фондового университета."
+    },
+    {
+      "speaker": "Orhan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bir de topluluk adlarındaki ince ayrımı ekleyelim: «Cemiyet» dernek veya toplumsal çevre anlamında yaşarken «cemaat» Türkçede geniş kamuoyunu değil, dinî ya da kapalı bir topluluğu ifade eder; oysa Özbekçedeki «jamoatchilik» Türkçede «kamuoyu» ile karşılanır. Aynı biçimde, «tedarik» yolculuk hazırlığı değil kurumsal satın alma ve malzeme teminidir; «tayin» belirginlik değil resmî görevlendirme; «tertip» ise düzenden ziyade etkinlik düzenleme, hatta bazen gizli kumpas anlamına gelebilir.",
+      "uz": "Jamoa nomlaridagi nozik farqni ham qo‘shib o‘taylik: «cemiyet» uyushma yoki ijtimoiy doira ma’nosida yashasa, «cemaat» turkchada keng jamoatchilikni emas, diniy yoki yopiq jamoani bildiradi; vaholanki o‘zbekchadagi «jamoatchilik» turkchada «kamuoyu» bilan beriladi. Xuddi shunday, «tedarik» safar tadorigi emas, korporativ xarid va ta’minotdir; «tayin» aniqlik emas, rasmiy lavozimga tayinlash; «tertip» esa tartibdan ko‘ra tadbir uyushtirish, hatto ba’zan yashirin fitna ma’nosini berishi mumkin.",
+      "ru": "Добавим и тонкое различие в названиях общностей: «cemiyet» означает ассоциацию или светские круги, а «cemaat» — не широкую общественность («kamuoyu»), а религиозную или замкнутую общину. Аналогично «tedarik» — не дорожные сборы, а корпоративные закупки и снабжение; «tayin» — официальное назначение на должность; а «tertip» — организация мероприятия или даже тайная интрига."
+    },
+    {
+      "speaker": "Ayşe",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki akademik metinlerde ve hukuk belgelerinde hâlâ yüksek saygınlıkla kullanılan «müktesebat», «tetkik», «tahkikat», «münferit» ve «müspet-menfi» gibi sözcüklerin kullanım alanını nasıl özetlersiniz?",
+      "uz": "Xo‘sh, akademik matnlar va huquqiy hujjatlarda hanuz yuksak nufuz bilan qo‘llanilayotgan «müktesebat», «tetkik», «tahkikat», «münferit» hamda «müspet-menfi» kabi so‘zlarning qo‘llanish doirasini qanday umumlashtirasiz?",
+      "ru": "А как бы вы обобщили сферу употребления таких престижных в научной и правовой речи слов, как «müktesebat», «tetkik», «tahkikat», «münferit» и пары «müspet-menfi»?"
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Öncelikle «müktesebat», uluslararası hukukta ve bilimde kuşaklar boyu birikmiş kural ve bilgi bütününü — özellikle Avrupa Birliği müktesebatını — karşılar. «Tahkikat» resmî idari veya adli soruşturmadır; «tetkik» ise hem filolojik inceleme hem de tıbbi laboratuvar tahlili için kullanılır. «Münferit» bir olayın sistematik değil tekil olduğunu vurgular; «müspet» ve «menfi» ise yalnızca matematikte değil, resmî kararların olumlu ya da olumsuz niteliğini belirtirken sıkça tercih edilir.",
+      "uz": "Avvalo «müktesebat» xalqaro huquq va ilm-fanda avlodlar davomida to‘plangan qoida hamda bilimlar majmuini — ayniqsa Yevropa Ittifoqi qonunchilik majmuini — ifodalaydi. «Tahkikat» rasmiy ma’muriy yoki sud tergovidir; «tetkik» esa ham filologik chuqur tekshiruv, ham tibbiy laboratoriya tahlili uchun qo‘llanadi. «Münferit» bir hodisaning tizimli emas, yakka ekanini ta’kidlaydi; «müspet» va «menfi» esa nafaqat matematikada, balki rasmiy qarorlarning ijobiy yoki salbiy xususiyatini ko‘rsatishda ham tez-tez tanlanadi.",
+      "ru": "Прежде всего «müktesebat» обозначает накопленный свод норм и знаний, особенно правовой корпус Европейского союза. «Tahkikat» — официальное служебное или судебное расследование, а «tetkik» применяется и для научного разбора, и для медицинских анализов. «Münferit» подчёркивает единичный, несистемный характер события, а «müspet» и «menfi» широко используются не только в математике, но и для обозначения положительного или отрицательного решения."
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ayrıca «tasarruf yetkisi», «mahzur», «müsvedde», «vesika» ve «müşavir» gibi sözcüklerin bağlama göre kazandığı tonları da gözden kaçırmamak gerekir. Örneğin günlük dilde «tasarruf» ekonomi yapmak demektir; ancak hukukta «tasarruf yetkisi» bir mülk veya hak üzerinde işlem yapma iktidarıdır. Benzer şekilde, «malum» sözcüğü sıradan bir «bilinen» değil, çoğu kez hafif kinayeli bir «herkesçe bilinen o meşhur durum» vurgusu taşır.",
+      "uz": "Bundan tashqari, «tasarruf yetkisi», «mahzur», «müsvedde», «vesika» va «müşavir» kabi so‘zlarning kontekstga ko‘ra oladigan ohanglarini ham nazardan qochirmaslik kerak. Masalan, kundalik tilda «tasarruf» tejash demakdir; ammo huquqda «tasarruf yetkisi» mulk yoki huquq ustida amaliyot bajarish vakolatidir. Xuddi shunday, «malum» so‘zi oddiy «ma’lum» emas, ko‘pincha yengil kinoyali «hammaga ayon o‘sha mashhur holat» urg‘usini tashiydi.",
+      "ru": "Не стоит упускать и контекстуальные оттенки слов «tasarruf yetkisi», «mahzur», «müsvedde», «vesika» и «müşavir». В быту «tasarruf» — это экономия, но в праве «tasarruf yetkisi» — полномочие распоряжаться имуществом или правом. А слово «malum» часто несёт лёгкий ироничный оттенок — «пресловутый, всем известный»."
+    },
+    {
+      "speaker": "Ayşe",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Özetle, iki kardeş dilin ortak Arapça-Farsça mirası büyük bir zenginliktir; ancak C1 düzeyindeki bir araştırmacı veya çevirmen, kulağa tanıdık gelen her sözcüğü aynı anlamda varsaymak yerine onun kurumsal ve bağlamsal anlamını mutlaka denetlemelidir. Katkılarınız için hepinize teşekkür ediyorum.",
+      "uz": "Xulosa qilib aytganda, ikki qardosh tilning umumiy arab-fors merosi ulkan boylikdir; biroq C1 darajasidagi tadqiqotchi yoki tarjimon quloqqa tanish eshitilgan har bir so‘zni bir xil ma’noda deb taxmin qilish o‘rniga, uning institutsional va kontekstual ma’nosini albatta tekshirishi lozim. Hissalaringiz uchun barchangizga rahmat aytaman.",
+      "ru": "Подводя итог, общее арабо-персидское наследие двух родственных языков — огромное богатство; однако исследователь или переводчик уровня C1 обязан проверять институциональное и контекстное значение каждого знакомо звучащего слова, не полагаясь на созвучие. Благодарю всех за участие."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_21_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Kutubxona seminaridagi suhbatga ko‘ra Zeynep «teşvik», «istismar» va «telkin» uchligining turk tilidagi haqiqiy ma’nolarini qanday izohladi?",
+    "textRu": "Как Зейнеп объяснила подлинные турецкие значения тройки «teşvik», «istismar» и «telkin» в ходе библиотечного семинара?",
+    "options": [
+      "«Teşvik» — mafkuraviy targ‘ibot, «istismar» — mahsulot iste’moli, «telkin» esa badiiy matnning akademik talqini",
+      "«Teşvik» — iqtisodiy ko‘mak va soliq imtiyozi, «istismar» — ekspluatatsiya va suiiste’mol (iste’mol = tüketim), «telkin» esa psixologik uqtirish va ongiga singdirish (talqin = yorum)",
+      "«Teşvik» — harbiy mashq, «istismar» — vasiylik kengashi, «telkin» esa yuqori mansabdorga rasmiy arz",
+      "Uchala so‘z ham zamonaviy turk va o‘zbek tillarida mutlaqo bir xil ma’noda qo‘llanadi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Zeynep 6-replikada «teşvik» ijobiy iqtisodiy ko‘mak/soliq imtiyozi ekanini, «istismar» iste’mol (`tüketim`) emas, balki suiiste’mol/ekspluatatsiya ekanini, «telkin» esa akademik talqin (`yorum`) emas, psixologik uqtirish/yo‘naltirish ekanini aniq tushuntiradi.",
+    "explanationRu": "В шестой реплике Зейнеп разъясняет: «teşvik» — экономический стимул и налоговая льгота, «istismar» — эксплуатация и злоупотребление (а не потребление `tüketim`), «telkin» — психологическое внушение (а не толкование `yorum`).",
+    "explanations": [
+      "Bu o‘zbek tilidagi ma’nolarning turkchaga noto‘g‘ri ko‘chirilishidir.",
+      "To‘g‘ri! Har uchala atamaning turkcha rasmiy-akademik ma’nosi va o‘zbekcha muqobillari aniq ajratilgan.",
+      "Harbiy mashq — `talim`, vasiylik kengashi a’zosi — `mütevelli`, rasmiy arz esa `maruzat`.",
+      "Seminarning asosiy xulosasi aynan bu uch so‘zda keskin semantik siljish mavjudligidir."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Semantik Siljish · C1",
+      "badgeRu": "Семантический сдвиг · C1",
+      "title": "Umumiy ildiz, turlicha ma’no: Anqara va Toshkent rasmiy terminologiyasi",
+      "titleRu": "Общий корень — разные значения: официальная терминология Анкары и Ташкента",
+      "turkishText": "meclis · idare · memur · amir · nizam · zabıt · sicil · tahsilat · müktesebat",
+      "pronunciation": "«Kulağa tanıdık gelen her Arapça-Farsça sözcük aynı hukuki anlamı taşımaz!»",
+      "uzExplanation": "Turk va o‘zbek tillari ming yillik mushtarak arab-fors leksik qatlamiga ega. Biroq Usmoniy devonxona an’anasi, 20-asr Turkiya qonunchilik kodifikatsiyasi va zamonaviy o‘zbek rasmiy tili ayrim umumiy so‘zlarni butunlay boshqa terminologik qoliplarga joylashtirdi. Natijada C1 darajadagi eng xavfli xatolar aynan «eng tanish tuyuladigan» so‘zlarda sodir bo‘ladi.",
+      "ruExplanation": "Турецкий и узбекский языки разделяют тысячелетний пласт арабо-персидской лексики. Однако османская канцелярская традиция, республиканская кодификация права и современная узбекская терминология закрепили за многими общими корнями разные значения, породив самые коварные ловушки уровня C1."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "4 ta Siljish Modeli",
+      "badgeRu": "4 модели сдвига",
+      "title": "Arab-fors o‘zlashmalaridagi ma’no o‘zgarishining 4 mexanizmi",
+      "titleRu": "4 механизма смыслового расхождения заимствований",
+      "turkishText": "1. Daralma: meclis, mükellef, tahsilat, müdahil  |  2. Hukuki uzmanlaşma: taksir, kasıt, vesayet, zabıt, azil  |  3. Değer/ton kayması: teşvik (+), istismar (-), malum (kinaye)  |  4. Tam ayrışma: talim, talimat, telkin, maruzat",
+      "pronunciation": "«Bağlam + Kurum + Hukuki eşdeğer» — C1 tarjima algoritmi",
+      "uzExplanation": "1) **Torayish**: `meclis` = parlament, `mükellef` = soliq to‘lovchi, `tahsilat` = to‘lov yig‘ish, `müdahil` = sudda 3-taraf. 2) **Huquqiy ixtisoslashuv**: `taksir` = ehtiyotsizlik aybi, `kasıt` = qasd, `vesayet` = ma’muriy nazorat, `zabıt` = bayonnoma, `azil` = lavozimdan chetlatish. 3) **Baholash siljishi**: `teşvik` (ijobiy rag‘bat/subsidiya), `istismar` (salbiy ekspluatatsiya), `malum` (kinoyali). 4) **To‘liq ajralish**: `talim`, `talimat`, `telkin`, `maruzat`.",
+      "ruExplanation": "1) **Сужение**: `meclis` (парламент), `mükellef` (налогоплательщик), `tahsilat` (сбор платежей), `müdahil` (третье лицо в деле). 2) **Правовая специализация**: `taksir`, `kasıt`, `vesayet`, `zabıt`, `azil`. 3) **Смена оценки**: `teşvik` (+), `istismar` (-), `malum` (ирон.). 4) **Полное расхождение**: `talim`, `talimat`, `telkin`, `maruzat`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Ma’muriy-Huquqiy Blok",
+      "badgeRu": "Административно-правовой блок",
+      "title": "Boshqaruv, lavozim va moliya hujjatlaridagi nozik atamalar",
+      "titleRu": "Точные термины управления, должностей и финансовых актов",
+      "turkishText": "müsteşar · müfettiş · müşavir · mütevelli · müdürlük · şube · tasarruf yetkisi · tedarik · tayin · azil · mahzur · müsaade",
+      "pronunciation": "[müs-te-ŞAR · mü-fet-TİŞ · mü-ŞA:-vir · mü-te-vel-Lİ · ta-sar-RUF yet-ki-si]",
+      "uzExplanation": "`Müsteşar` — vazirlik/elchixona bosh maslahatchisi; `müfettiş` — davlat inspektori; `müşavir` — sertifikatli moliya/huquq maslahatchisi; `mütevelli` — vasiylik kengashi a’zosi; `şube` — hududiy filial; `tasarruf yetkisi` — mulkni tasarruf etish vakolati (kundalik `tasarruf` = tejash!); `tedarik` — korporativ ta’minot/xarid; `mahzur` — rasmiy monelik/xavfli to‘siq.",
+      "ruExplanation": "`Müsteşar` — статс-секретарь/старший советник; `müfettiş` — госинспектор; `müşavir` — сертифицированный финансовый/юридический консультант; `mütevelli` — член попечительского совета; `tasarruf yetkisi` — право распоряжения (при бытовом `tasarruf` — экономия); `tedarik` — закупка/снабжение; `mahzur` — препятствие."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Akademik & Institutsional Blok",
+      "badgeRu": "Академический и институциональный блок",
+      "title": "Ilm-fan, arxiv va jamiyat tuzilmasiga oid nozik farqlar",
+      "titleRu": "Тонкие различия в научной, архивной и общественной лексике",
+      "turkishText": "müktesebat · tedrisat · tetkik · tahkikat · müsvedde · vesika · müspet / menfi · müstakil · mahsus · münferit · zümre · teşkilat · müessese",
+      "pronunciation": "[mük-te-se-BAT · ted-ri-SAT · tet-KİK · tah-ki-KAT · müs-ved-DE · mün-fe-RİT]",
+      "uzExplanation": "`Müktesebat` — to‘plangan huquqiy-ilmiy meros (`AB müktesebatı`); `tedrisat` — o‘qitish tizimi; `tetkik` — chuqur ilmiy tekshiruv va tibbiy analiz; `tahkikat` — rasmiy xizmat/sud tergovi; `müsvedde` — qoralama; `vesika` — rasmiy guvohnoma/arxiv hujjati; `münferit` — yakka, tizimli bo‘lmagan; `zümre` — fan o‘qituvchilari komissiyasi yoki ijtimoiy tabaqa.",
+      "ruExplanation": "`Müktesebat` — накопленный правовой и научный корпус; `tedrisat` — система преподавания; `tetkik` — глубокий анализ (филологический или медицинский); `tahkikat` — официальное расследование; `müsvedde` — черновик; `vesika` — официальный документ; `münferit` — единичный; `zümre` — предметная комиссия или социальный слой."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · 6 ta Oltin Tenglik",
+      "badgeRu": "Узбекский ↔ Турецкий · 6 золотых соответствий",
+      "title": "O‘zbekcha atamaga to‘g‘ri turkcha rasmiy ekvivalent tanlash jadvali",
+      "titleRu": "Таблица точных турецких эквивалентов для узбекских официальных терминов",
+      "turkishText": "bildiri / sunum ≠ maruzat  |  eğitim ≠ talim  |  öğreti / doktrin ≠ talimat  |  yorum ≠ telkin  |  tüketim ≠ istismar  |  kamuoyu ≠ cemaat",
+      "pronunciation": "TR maruzat = rasmiy arz · talim = mashq · talimat = buyruq · telkin = uqtirish · istismar = suiiste’mol · cemaat = yopiq/diniy jamoa!",
+      "uzExplanation": "O‘zbekcha akademik va rasmiy matnni turkchaga o‘girganda 6 ta so‘zni hech qachon tovushdosh shaklda qoldirmang: «ilmiy ma’ruza» → `bildiri / sunum` (`maruzat` emas!), «ta’lim» → `eğitim` (`talim` emas!), «ta’limot» → `öğreti / doktrin` (`talimat` emas!), «talqin» → `yorum` (`telkin` emas!), «iste’mol» → `tüketim` (`istismar` emas!), «jamoatchilik» → `kamuoyu` (`cemaat` emas!).",
+      "ruExplanation": "При переводе с узбекского на турецкий никогда не переносите по созвучию 6 терминов: «ma’ruza» → `bildiri / sunum` (не `maruzat`), «ta’lim» → `eğitim` (не `talim`), «ta’limot» → `öğreti / doktrin` (не `talimat`), «talqin» → `yorum` (не `telkin`), «iste’mol» → `tüketim` (не `istismar`), «jamoatchilik» → `kamuoyu` (не `cemaat`).",
+      "wrongUzbekTransfer": "Konferanstaki maruzatımda yüksek talim kurumlarının enerji istismarı üzerine yeni bir telkin sundum. (❌)",
+      "naturalTurkish": "Konferanstaki bildirimde yükseköğretim kurumlarının enerji tüketimi üzerine yeni bir yorum sundum."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Huquqiy Egizaklar!",
+      "badgeRu": "Ложные друзья · Правовые двойники!",
+      "title": "vesayet (vasiylik/nazorat) ≠ vasiyet (vasiyatnoma)!  amir ≠ hukmdor!  nizam ≠ ustav!",
+      "titleRu": "vesayet (опека/надзор) ≠ vasiyet (завещание); amir (начальник) ≠ эмир; nizam (порядок) ≠ устав!",
+      "turkishText": "idari vesayet  |  resmî vasiyetname  |  idari amir  |  kamu nizamı  |  tüzük / yönetmelik  |  vergi teşviki  |  tahrik",
+      "pronunciation": "[ve-sa:-YET = vasiylik/nazorat · va-si-YET = vasiyat · A:-mir = boshliq · ni-ZAM = tartib]",
+      "uzExplanation": "1) `Vesayet` — huquqiy vasiylik yoki markaziy hukumatning mahalliy organlar ustidagi nazorati (`idari vesayet`); «vasiyat» esa turkchada `vasiyet` (`vasiyetname`). 2) `Amir` — tarixiy podshoh emas, davlat xizmatchisining bevosita rahbari (`sıralı amir`). 3) `Nizam` — yozma ustav hujjati (TR: `tüzük / yönetmelik`) emas, umumiy tartib-intizom (`nizam ve intizam`). 4) `Tahrik` — oddiy undash emas, huquqda jinoyatga gijgijlash/provokatsiya (`haksız tahrik`)!",
+      "ruExplanation": "1) `Vesayet` — опека или административный надзор (`idari vesayet`), тогда как завещание — `vasiyet`. 2) `Amir` — непосредственный начальник (`sıralı amir`), а не исторический эмир. 3) `Nizam` — общий порядок и дисциплина, а письменный устав — `tüzük / yönetmelik`. 4) `Tahrik` — провокация и подстрекательство (`haksız tahrik`).",
+      "wrongUzbekTransfer": "Şirketimizin yeni nizamını amirimiz değil, mirasçılar vasiyet denetimiyle onayladı. (❌)",
+      "naturalTurkish": "Şirketimizin yeni tüzüğünü ve çalışma nizamını üst amirimiz onayladı; belediye kararları ise idari vesayet denetimine tabidir."
+    }
+  ],
+  "grammarLab": {
+    "title": "Arabcha o‘zlashma + turkcha qo‘shimchalar zanjiri: teşkil → teşkilat → teşkilatlan → teşkilatlanma → teşkilatlanmasının",
+    "titleRu": "Цепочка арабского заимствования и турецкой агглютинации: teşkil → teşkilat → teşkilatlan → teşkilatlanma → teşkilatlanmasının",
+    "root": "teşkil",
+    "rootMeaningUz": "tashkil etish, tuzish (arabcha fe’l oti)",
+    "rootMeaningRu": "образование, учреждение (арабское отглагольное имя)",
+    "harmonyType": "2-way + 4-way + kaynaştırma (s, n) + Arapça çoğul -at",
+    "chain": [
+      {
+        "suffix": "-at",
+        "surfaceForm": "teşkilat",
+        "triggerVowel": "Arapça kökenli çoğul/topluluk eki -at (kalın «a»)",
+        "ruleNoteUz": "Arabcha `-at` ko‘plik-jamlovchi qo‘shimchasi qo‘shilib «tuzilma, davlat apparati, uyushgan tashkilot» atamasini hosil qiladi; oxirgi unli qalin «a» ga o‘tadi.",
+        "ruleNoteRu": "Арабский суффикс собирательности `-at` образует термин «организационная структура, аппарат»; последняя гласная становится твёрдой «a».",
+        "meaningUz": "tuzilma, davlat apparati, tashkilot",
+        "meaningRu": "организационная структура, аппарат"
+      },
+      {
+        "suffix": "-lan",
+        "surfaceForm": "teşkilatlan",
+        "triggerVowel": "a (kalın) → -lan (isimden dönüşlü fiil)",
+        "ruleNoteUz": "Qalin «a» unlisiga uyg‘un ravishda turkcha `-lan` qo‘shilib «tashkil topmoq, uyushmoq» fe’lini yasaydi.",
+        "ruleNoteRu": "По гармонии с твёрдой «a» турецкий суффикс `-lan` образует глагол «организовываться, структурироваться».",
+        "meaningUz": "uyushmoq, tuzilma shakllantirmoq",
+        "meaningRu": "организовываться, формировать структуру"
+      },
+      {
+        "suffix": "-ma",
+        "surfaceForm": "teşkilatlanma",
+        "triggerVowel": "a (kalın) → -ma (isim-fiil)",
+        "ruleNoteUz": "Harakat nomi qo‘shimchasi `-ma` qo‘shilib «tashkiliy uyushish / tuzilma qurilishi» huquqiy-akademik atamasini beradi.",
+        "ruleNoteRu": "Отглагольный аффикс `-ma` образует юридико-академический термин «организационное устройство, структурирование».",
+        "meaningUz": "tashkiliy uyushish, tuzilmaviy shakllanish",
+        "meaningRu": "организационное устройство, структурирование"
+      },
+      {
+        "suffix": "-sı + -nın",
+        "surfaceForm": "teşkilatlanmasının",
+        "triggerVowel": "a (ünlüyle biter) → s + -ı (3. iyelik) + n + -ın (tamlayan)",
+        "ruleNoteUz": "Unli bilan tugagan negizga «s» orqali 3-shaxs egalik (`-sı`) va «n» orqali qaratqich kelishigi (`-nın`) qo‘shiladi: «(muassasaning) tashkiliy tuzilishining».",
+        "ruleNoteRu": "К гласной основе через «s» присоединяется аффикс 3-го лица (`-sı`), а через «n» — родительный падеж (`-nın`): «организационного устройства (чего-либо)».",
+        "meaningUz": "(uning) tashkiliy tuzilishining",
+        "meaningRu": "организационного устройства (род. п.)"
+      }
+    ],
+    "challengePromptUz": "Guvoh ko‘rsatmasi olinayotganda xodimning har qanday yo‘naltiruvchi psixologik ta’sirdan tiyilishi shartligini ifodalovchi gapda qaysi turkcha atama to‘g‘ri qo‘llanadi?",
+    "challengePromptRu": "Какой турецкий термин грамматически и семантически верен в предложении о запрете психологического внушения при опросе свидетеля?",
+    "challengeStem": "Tanık ifadesi alınırken görevlinin her türlü yönlendirici ___ kaçınması hukuken zorunludur.",
+    "challengeOptions": [
+      "telkinden",
+      "talimattan",
+      "maruzattan",
+      "tahsilattan"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "Turk tilida «ongiga singdirish, psixologik uqtirish» ma’nosini aynan `telkin` (`telkinden kaçınmak`) beradi; `talimat` — buyruq/yo‘riqnoma, `maruzat` — rahbarga arz, `tahsilat` esa to‘lov yig‘ishdir.",
+    "explanationRu": "Значение «психологическое внушение, навязывание» передаёт именно `telkin` (`telkinden kaçınmak`); `talimat` — директива, `maruzat` — доклад начальству, `tahsilat` — сбор платежей."
+  },
+  "speaking": {
+    "scenario": "Ikki tilli huquqiy-akademik tarjima muhokamasida arab-fors o‘zlashmalaridagi ma’no siljishini asoslab tushuntirish",
+    "scenarioRu": "Аргументированное разъяснение семантических сдвигов арабо-персидских заимствований на обсуждении двуязычного перевода",
+    "targetPhrase": "Türkçe ile Özbekçede ortak kökenli görünen «maruzat», «talimat» ve «telkin» sözcükleri bire bir eş değer değildir; bilimsel sunum için «bildiri», akademik yorumlama için ise «yorum» terimini seçmeliyiz.",
+    "pronunciationGuide": "[TÜRK-çe i-le öz-BEK-çe-de or-TAK kö-ken-li gö-rü-nen ma:-ru-ZAT · ta:-li-MAT ve tel-KİN söz-cük-le-ri bi-re bir EŞ de-yer de-YİL-dir · bi-lim-sel su-NUM i-çin bil-di-Rİ · a-ka-de-mik yo-rum-la-MA i-çin i-se yo-RUM te-ri-mi-ni seç-me-Lİ-yiz]",
+    "meaningUz": "Turk va o‘zbek tillarida umumiy ildizli ko‘rinadigan «maruzat», «talimat» va «telkin» so‘zlari birga-bir ekvivalent emas; ilmiy ma’ruza uchun «bildiri», akademik talqin uchun esa «yorum» atamasini tanlashimiz lozim.",
+    "meaningRu": "Слова «maruzat», «talimat» и «telkin», кажущиеся общими по происхождению для турецкого и узбекского языков, не являются прямыми эквивалентами: для научного доклада следует выбрать «bildiri», а для академического толкования — «yorum».",
+    "roleplayPromptTr": "İki üniversite arasındaki iş birliği protokolünü gözden geçiriyoruz. Taslakta «teşvik» yerine propaganda sanılarak başka bir ifade yazılmış, «idari vesayet» ise «idari vasiyet» diye çevrilmiş. Çeviri danışmanı olarak bu iki kritik hatayı kurula nazikçe ve hukuki gerekçeleriyle nasıl açıklarsınız?",
+    "roleplayPromptUz": "Ikki universitet o‘rtasidagi hamkorlik protokolini ko‘rib chiqyapmiz. Loyihada «teşvik» so‘zini targ‘ibot deb o‘ylab boshqa ibora bilan almashtirishibdi, «idari vesayet» ni esa «idari vasiyet» deb tarjima qilishibdi. Tarjima maslahatchisi sifatida kengashga bu ikki muhim xatoni muloyimlik va huquqiy asoslar bilan qanday tushuntirasiz?",
+    "roleplayPromptRu": "Мы сверяем протокол о сотрудничестве между двумя университетами. В проекте слово «teşvik» заменили, приняв его за пропаганду, а «idari vesayet» перевели как «idari vasiyet». Как консультант по переводу, вежливо и юридически точно разъясните комиссии обе критические ошибки.",
+    "modelReplies": [
+      "Sayın kurul üyeleri, taslakta iki kritik terim kaymasını düzeltmemizde yarar var. İlk olarak, Türkçede «teşvik» kesinlikle propaganda anlamı taşımaz; aksine akademik projelere ve yatırımlara sağlanan mali destek ile vergi kolaylığını ifade eder. İkinci olarak, «vasiyet» miras hukukuna ilişkin bir terimdir; oysa kamu kurumları üzerindeki hukuki denetim yetkisini anlatan doğru terim «idari vesayet»tir.",
+      "İzninizle iki önemli anlam kaymasına dikkat çekmek isterim: «Teşvik» ifadesinin korunması şarttır. Zira Türkiye mevzuatında Ar-Ge destekleri ve burs teşvikleri bu teknik adla tanımlanır. Benzer biçimde, «vesayet» ile «vasiyet» köken bakımından yakın görünse de hukuken bütünüyle ayrıdır; metinde denetim yetkisi kastedildiği için mutlaka «idari vesayet» terimine dönülmesi gerekir."
+    ],
+    "tipsUz": [
+      "Rasmiy kengashda xatoni tuzatayotganda «İzninizle iki önemli anlam kaymasına dikkat çekmek isterim...», «... düzeltmemizde yarar var» kabi diplomatik yumshatish (`hedging`) qoliplaridan foydalaning.",
+      "«Vesayet» ([ve-sa:-YET]) va «vasiyet» ([va-si-YET]) hamda «maruzat» ([ma:-ru-ZAT]) va «talimat» ([ta:-li-MAT]) so‘zlaridagi unli sifati hamda urg‘uni aniq ajratib talaffuz qiling."
+    ],
+    "tipsRu": [
+      "Указывая на терминологическую ошибку на заседании, используйте дипломатичные формулы смягчения: «İzninizle... dikkat çekmek isterim», «... düzeltmemizde yarar var».",
+      "Чётко различайте в произношении гласные и ударение в парах `vesayet / vasiyet` и `talim / talimat`."
+    ]
+  },
+  "reading": {
+    "title": "Ortak Köken, Ayrışan Anlam: Türkiye Türkçesi ile Özbekçenin Resmî ve Akademik Üslubunda Arapça-Farsça Ödünçlemelerin Anlam Kayması",
+    "titleRu": "Общее происхождение, расходящиеся смыслы: семантический сдвиг арабо-персидских заимствований в официальном и академическом стилях турецкого и узбекского языков",
+    "passageTr": "Türkiye Türkçesi ile Özbekçe, yalnızca ortak Türk dil ailesine mensup olmaları bakımından değil, yüzyıllar boyunca paylaşılan Arapça-Farsça bilim, hukuk ve devlet yönetimi söz varlığı açısından da son derece yakın bir tarihî mirası taşır. İlk bakışta bu ortaklık ileri düzeyde okuma ve çeviri süreçlerini kolaylaştıran büyük bir avantaj gibi görünür; hâlbuki akademik ve resmî metinlere C1 düzeyinde girildiğinde tam tersi bir tablo ortaya çıkar. Osmanlı bürokrasisi ile Cumhuriyet dönemi kanunlaştırma geleneğinin belirli terimleri dar ve teknik hukuki çerçevelere sabitlemesi, öte yandan Özbekçenin Çağatay mirası ve çağdaş kamu dili içinde aynı köklere farklı kurumsal görevler yüklemesi sonucunda onlarca «yalancı eş değer» doğmuştur.\n\nBu semantik ayrışmanın en belirgin ilk katmanı devlet teşkilatı, yargı ve maliye terminolojisinde görülür. Türkiye Türkçesinde «meclis» herhangi bir toplantıyı değil, doğrudan yasama organı olan parlamentoyu belirtir; «idare» yalnızca fiziksel bir bürodan ziyade yürütme ve kamu yönetimi bütününe işaret eder. Benzer biçimde, «memur» bir kurumun yöneticisi değil devlet görevlisidir; onun doğrudan bağlı bulunduğu üst yöneticiye ise tarihî hükümdar anlamından bütünüyle kopmuş olan «amir» denir. Bir bakanlıktaki üst düzey danışman «müsteşar», denetim yetkilisi «müfettiş», sertifikalı mali veya hukuki danışman «müşavir», vakıf yükseköğretim kurumunun karar organı üyesi ise «mütevelli» adını taşır. Bu yapılar içinde «sicil» resmî devlet kaydını, «zabıt» duruşma veya olay tutanağını, «vesika» ise kanıtlayıcı resmî belgeyi karşılar; nitekim Özbekçedeki «zabt» yani fethetme anlamı modern Türk hukukunda artık yaşamaz.\n\nMaliye ve idare hukuku alanında anlam daralması daha da keskindir. Örneğin «tahsil» sözcüğü eğitim anlamını korumakla birlikte kamu maliyesinde vergi ve alacak toplama işlevini üstlenir; «tahsilat» ise münhasıran ödemelerin ve vergilerin toplanması anlamına gelir. Bu sistemde vergi yükümlüsü «mükellef» olarak anılırken bir davaya hukuki menfaati gereği üçüncü taraf sıfatıyla katılan kişi «müdahil» statüsünü kazanır. Aynı derecede kritik bir ayrım «vesayet» ile «vasiyet» çiftinde ortaya çıkar: «Vasiyet» miras hukukuna ait son arzu beyanıdır; oysaki «idari vesayet», merkezî yönetimin mahallî idareler üzerindeki hukuki denetim yetkisini ifade eder. Keza ceza hukukunda «taksir» saygı hitabı değil dikkatsizlik kusurudur; «kasıt» ise fiilin bilerek ve istenerek işlenmesidir. Günlük dilde ekonomik tutumluluk demek olan «tasarruf» sözcüğü de «tasarruf yetkisi» tamlamasında mülkiyet üzerinde hukuki işlem yapma iktidarına dönüşür.\n\nİkinci büyük tuzak alanı, eğitim, akademi ve ekonomi belgelerinde anlamı bütünüyle ayrışan yahut değer yükü tersine dönen sözcüklerdir. Özbekçede bilimsel sunum karşılığı olan terim yerine Türkçede «maruzat» kullanıldığında metin bir anda astın üste resmî arzına dönüşür; akademik bildiri için «bildiri» ya da «sunum» seçilmelidir. Benzer şekilde, «talim» okul eğitimi değil bedensel veya askerî antrenmandır; «talimat» ise felsefi bir doktrin değil, uyulması zorunlu idari buyruktur. Eğitim sisteminin hukuki ve tarihî boyutunu anlatan «tedrisat», derinlemesine inceleme ve tıbbi tahlil anlamındaki «tetkik», resmî soruşturma anlamındaki «tahkikat» ve taslak metin karşılığı olan «müsvedde» de kendi yerleşik bağlamlarından koparılmadan kullanılmalıdır. Yine «telkin» akademik bir metin yorumu değil psikolojik yönlendirmedir; «istismar» tüketim değil ağır sömürü ve kötüye kullanmadır; «teşvik» ise siyasal propaganda değil, yatırımı destekleyen ekonomik imtiyazdır. Toplumsal yaşamda «cemaat» geniş kamuoyunu değil dinî yahut kapalı bir topluluğu bildirirken «nizam» yazılı bir yönetmelik değil genel düzeni anlatır.\n\nSonuç olarak, «müktesebat», «müspet», «menfi», «münferit», «mahzur», «tedarik», «tayin», «azil» ve hafif kinayeli «malum» gibi yüksek kayıtlı sözcükler Türkçenin resmî ve ilmî derinliğini ayakta tutmaya hâlâ devam etmektedir. Ne var ki iki dil arasında sağlam bir köprü kurmak isteyen C1 düzeyindeki bir okur veya çevirmen, kulağa aşina gelen hiçbir Arapça-Farsça kökü denetlemeden aktarmamalı; her terimi mutlaka kurumsal müktesebatı ve güncel hukuki bağlamı içinde değerlendirmelidir.",
+    "question": {
+      "id": "q_tr_c1_21_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Maqolaning birinchi va ikkinchi xatboshilariga ko‘ra turk hamda o‘zbek tillaridagi umumiy arab-fors atamalari o‘rtasida «yalancı eş değer» lar yuzaga kelishining asosiy sababi nima va «amir», «zabıt» so‘zlari turk rasmiy tilida qanday ma’no kasb etgan?",
+      "textRu": "Какова главная причина появления «ложных друзей» среди общих арабо-персидских терминов согласно первому и второму абзацам, и какие значения закрепились за словами «amir» и «zabıt» в официальном турецком языке?",
+      "options": [
+        "Usmoniy byurokratiyasi va Respublika kodifikatsiyasi ayrim atamalarni tor texnik-huquqiy doiraga mustahkamlagan, o‘zbek tili esa o‘z institutsional an’anasida ularga boshqa vazifa yuklagan; natijada turkchada «amir» — bevosita ma’muriy boshliq, «zabıt» esa sud/hodisa bayonnomasi ma’nosini olgan",
+        "Bu farq faqat alifbo islohoti tufayli yuzaga kelgan; turkchada «amir» — tarixiy hukmdor, «zabıt» esa hududlarni fath etish ma’nosini saqlab qolgan",
+        "Turk rasmiy tilida barcha arab-fors o‘zlashmalari butunlay iste’moldan chiqarilgani uchun bu so‘zlar faqat badiiy she’riyatda uchraydi",
+        "O‘zbek va turk huquq tizimlari aynan bir xil terminologiyadan foydalanganligi bois «amir» va «zabıt» hech qanday ma’no siljishiga uchramagan"
+      ],
+      "correctIndex": 0,
+      "explanation": "1-xatboshida Usmoniy-Respublika kodifikatsiyasi hamda o‘zbek tilining o‘z rivojlanish yo‘li ma’no siljishiga sabab bo‘lgani, 2-xatboshida esa «amir» tarixiy hukmdor ma’nosidan uzilib bevosita boshliqqa, «zabıt» esa fath emas, rasmiy bayonnomaga aylangani aniq bayon etilgan.",
+      "explanationRu": "В первом абзаце указана роль османско-республиканской кодификации и иной институциональной эволюции узбекского языка; во втором пояснено, что «amir» означает непосредственного начальника, а «zabıt» — официальный протокол.",
+      "explanations": [
+        "To‘g‘ri! Tarixiy sabab ham, «amir» va «zabıt» atamalarining zamonaviy turkcha ma’nolari ham matnga 100% mos.",
+        "Matnda «amir» ning tarixiy hukmdor va «zabıt» ning fath ma’nosi zamonaviy turk huquqida yashamasligi ochiq yozilgan.",
+        "5-xatboshida bu yuqori registrli so‘zlar turk rasmiy va ilmiy tilida hanuz faol yashayotgani ta’kidlangan.",
+        "Matn aksincha o‘nlab semantik siljishlar va «yalancı eş değer» lar yuzaga kelganini tahlil qiladi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_21_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Maqolaning uchinchi xatboshisiga ko‘ra «tahsilat», «taksir», «idari vesayet» va «tasarruf yetkisi» atamalari qaysi qatorda aniq ta’riflangan?",
+        "textRu": "В каком варианте точно определены термины «tahsilat», «taksir», «idari vesayet» и «tasarruf yetkisi» согласно третьему абзацу текста?",
+        "options": [
+          "«Tahsilat» — oliy ta’lim muassasasi; «taksir» — hurmat murojaati; «idari vesayet» — meros vasiyatnomasi; «tasarruf yetkisi» — pul tejash odati",
+          "«Tahsilat» — soliq va to‘lovlarni yig‘ib olish; «taksir» — ehtiyotsizlik aybi; «idari vesayet» — markaziy hokimiyatning mahalliy organlar ustidagi huquqiy nazorati; «tasarruf yetkisi» — mulk ustida huquqiy harakat bajarish vakolati",
+          "«Tahsilat» — jinoyatga urinish; «taksir» — qasddan qilingan harakat; «idari vesayet» — xususiy korxona; «tasarruf yetkisi» — soliqdan ozod etish",
+          "«Tahsilat» — ilmiy tadqiqot; «taksir» — rasmiy dalolatnoma; «idari vesayet» — fuqarolik pasporti; «tasarruf yetkisi» — ma’muriy jarima"
+        ],
+        "correctIndex": 1,
+        "explanation": "3-xatboshida har to‘rtala huquqiy-moliyaviy atama aynan shu aniq texnik ma’nolari bilan izohlangan.",
+        "explanationRu": "В третьем абзаце именно так раскрыты значения «tahsilat» (сбор платежей), «taksir» (вина по неосторожности), «idari vesayet» (административный надзор) и «tasarruf yetkisi» (полномочие распоряжения).",
+        "explanations": [
+          "Bu yerda barcha to‘rtala atamaning o‘zbekcha yoki kundalik ma’nolari bilan chalg‘itilgan noto‘g‘ri talqini berilgan.",
+          "To‘g‘ri! Barcha to‘rtala atama matndagi huquqiy-moliyaviy ta’rifiga aniq mos.",
+          "Qasddanlik — `kasıt`, xususiy korxona esa `özel teşebbüs`.",
+          "Ilmiy tadqiqot — `araştırma / tetkik`, dalolatnoma esa `tutanak / zabıt`."
+        ]
+      },
+      {
+        "id": "q_tr_c1_21_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Maqolaning to‘rtinchi xatboshisida o‘zbek tilida so‘zlashuvchilar uchun ta’lim, akademiya va jamiyat sohalaridagi qaysi juftliklar eng xavfli ma’no ajralishi sifatida ko‘rsatilgan?",
+        "textRu": "Какие пары слов в сфере образования, науки и общества выделены в четвёртом абзаце как наиболее опасные расхождения значений?",
+        "options": [
+          "«Maruzat» ≠ ilmiy bildiri, «talim» ≠ maktab ta’limi, «talimat» ≠ falsafiy doktrina, «telkin» ≠ akademik talqin, «istismar» ≠ iste’mol, «teşvik» ≠ siyosiy targ‘ibot, «cemaat» ≠ keng jamoatchilik",
+          "«Maruzat» = ilmiy maqola, «talim» = universitet, «istismar» = energiya tejamkorligi, «teşvik» = jazo chorasi",
+          "«Tetkik» faqat harbiy mashqni, «tahkikat» esa faqat tibbiy laboratoriya analizini anglatishi",
+          "«Nizam» so‘zi turk tilida faqat yozma ustav hujjatini bildirib, tartib-intizom ma’nosida ishlatilmasligi"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida aynan `maruzat`, `talim`, `talimat`, `telkin`, `istismar`, `teşvik` va `cemaat` so‘zlari ma’nosi butunlay ajralgan yoki baholash yuki teskarisiga o‘zgargan eng xavfli atamalar qatorida sanab o‘tilgan.",
+        "explanationRu": "В четвёртом абзаце именно ряд `maruzat`, `talim`, `talimat`, `telkin`, `istismar`, `teşvik` и `cemaat` выделен как зона полного смыслового расхождения.",
+        "explanations": [
+          "To‘g‘ri! To‘rtinchi xatboshidagi barcha asosiy semantik juftliklar benuqson umumlashtirilgan.",
+          "Bu variantda har bir atamaning ma’nosi matndagi izohga teskari berilgan.",
+          "Matnga ko‘ra «tetkik» chuqur tekshiruv/tibbiy analiz, «tahkikat» esa rasmiy tergovdir — bu yerda joylari almashgan.",
+          "Matnda aksincha «nizam» yozma nizom hujjati emas, umumiy tartib-intizom ekani ta’kidlangan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_21_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "Markaziy davlat boshqaruvining mahalliy hokimiyat organlari ustidagi huquqiy nazorat vakolatini ifodalovchi va «vasiyet» bilan chalg‘itilmasligi lozim bo‘lgan aniq turkcha huquqiy atamani yozing:",
+      "textRu": "Впишите точный турецкий правовой термин, обозначающий юридический надзор центральной власти над местными органами управления (не путать с «vasiyet»):",
+      "blankTemplate": "Merkezî yönetimin mahallî idareler üzerindeki hukuki denetim yetkisine «vasiyet» değil, idari ___ adı verilir.",
+      "acceptedAnswers": [
+        "vesayet",
+        "Vesayet"
+      ],
+      "explanation": "Turk ma’muriy huquqida markaziy boshqaruvning mahalliy organlar ustidagi huquqiy nazorati «idari vesayet» deb ataladi; «vasiyet» esa meros huquqidagi vasiyatnomadir.",
+      "explanationRu": "В турецком административном праве юридический надзор центра над местными органами называется «idari vesayet», тогда как «vasiyet» — завещание.",
+      "wrongFeedback": "«Vasiyet» (vasiyatnoma) bilan adashtirmang: ma’muriy nazorat va vasiylik atamasi «e» va «a» unlilari bilan yoziladi — vesayet.",
+      "wrongFeedbackRu": "Не путайте с «vasiyet» (завещание): административный надзор и опека пишется как «vesayet»."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_21_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "Siz O‘zbekiston va Turkiya universitetlari o‘rtasidagi qo‘shma tarjima markazining katta mutaxassisisiz. Yosh huquqiy-akademik tarjimonlar uchun «Türkiye Türkçesi ve Özbekçe Resmî Metinlerinde Anlam Kaymasına Uğrayan Arapça-Farsça Terimler Kılavuzu» mavzusida kamida 200 so‘zlik C1 darajadagi turkcha yo‘riqnoma yozing. Matningizda kamida 6 ta semantik siljishga uchragan atamani (masalan, `maruzat`, `talim/talimat`, `telkin`, `vesayet/vasiyet`, `istismar`, `teşvik`, `tahsilat`, `amir`, `nizam`, `mükellef`, `cemaat`) qiyosiy tahlil qiling, ularning to‘g‘ri turkcha ekvivalentlarini (`bildiri`, `eğitim`, `öğreti`, `yorum`, `tüketim`, `tüzük`, `kamuoyu`) ko‘rsating va rasmiy-akademik uslub hamda TDK imlosiga amal qiling.",
+      "textRu": "Вы старший специалист совместного центра переводов между университетами Узбекистана и Турции. Напишите для молодых юридических и академических переводчиков методическое руководство на турецком языке (минимум 200 слов) на тему «Türkiye Türkçesi ve Özbekçe Resmî Metinlerinde Anlam Kaymasına Uğrayan Arapça-Farsça Terimler Kılavuzu». Проанализируйте не менее 6 терминов со смысловым сдвигом (`maruzat`, `talim/talimat`, `telkin`, `vesayet/vasiyet`, `istismar`, `teşvik`, `tahsilat`, `amir`, `nizam`, `mükellef`, `cemaat`), укажите верные турецкие эквиваленты (`bildiri`, `eğitim`, `öğreti`, `yorum`, `tüketim`, `tüzük`, `kamuoyu`) и соблюдайте академический стиль и орфографию TDK.",
+      "contextSnippet": "Yo‘riqnoma tuzilmasi: 1) Umumiy ildizning tarjimadagi xavfi → 2) Huquqiy-ma’muriy atamalar bloki (vesayet/vasiyet, amir, nizam, tahsilat, mükellef) → 3) Akademik-iqtisodiy atamalar bloki (maruzat, talim/talimat, telkin, istismar, teşvik, cemaat) va amaliy xulosa.",
+      "sampleResponse": "Sayın Çevirmen Adayları, Türkiye Türkçesi ile Özbekçe arasındaki resmî ve ilmî metin çevirilerinde en ciddi anlam kazaları, her iki dilde ortak Arapça-Farsça kökten gelen sözcüklerin mekanik biçimde aktarılmasından kaynaklanmaktadır. Kulağa aşina gelen bu terimler, farklı kurumsal tarihler ve kanunlaştırma müktesebatı nedeniyle belirgin anlam kaymalarına uğramıştır; dolayısıyla her sözcüğün güncel hukuki bağlamını denetlemek zorunludur.\n\nÖncelikle kamu yönetimi ve hukuk metinlerinde dört temel ayrım gözetilmelidir. İlk olarak, «vesayet» ile «vasiyet» kesinlikle birbirine karıştırılmamalıdır: «Vasiyet» miras hukukuna ilişkin irade beyanıdır; hâlbuki merkezî yönetimin mahallî idareler üzerindeki denetim yetkisi «idari vesayet» olarak adlandırılır. İkinci olarak, Türkçede «amir» tarihî bir hükümdar değil, kamu görevlisinin doğrudan bağlı olduğu üst yöneticidir; «nizam» ise yazılı bir tüzük belgesi olmayıp genel düzeni belirtir. Üçüncü olarak, kamu maliyesinde «tahsilat» vergi ve alacakların toplanmasını, «mükellef» ise yasal vergi yükümlüsünü ifade eder.\n\nAkademik ve ekonomik metinlerde ise beş kritik yalancı eş değere dikkat etmek gerekir. Özbekçedeki bilimsel sunum karşılığı Türkçede «maruzat» değil «bildiri» veya «sunum»dur. Zira «maruzat» yalnızca üst makama sunulan resmî arzı bildirir. Benzer biçimde, «talim» okul eğitimi değil bedensel ya da askerî antrenmandır; «talimat» ise felsefi bir öğreti değil uyulması zorunlu idari buyruktur. Ayrıca metin yorumlaması için «telkin» yerine «yorum», ekonomik tüketim için «istismar» yerine «tüketim», geniş halk kesimi için «cemaat» yerine «kamuoyu» kullanılmalıdır. Son olarak, «teşvik» sözcüğü propaganda değil, yatırımı ve araştırmayı destekleyen olumlu ekonomik imtiyazdır. Bu kurumsal eş değerlik ilkelerine uyulduğunda iki dilli belgelerde tam hukuki güvenlik sağlanacaktır.",
+      "rubricCriteria": [
+        {
+          "id": "c1_21_w_c1",
+          "labelUz": "Kamida 200 ta turkcha so‘z hamda rasmiy-akademik yo‘riqnoma («kılavuz») uslubi va mantiqiy bo‘limlar",
+          "labelRu": "Минимум 200 турецких слов, выдержанный официально-академический стиль руководства и чёткая структура"
+        },
+        {
+          "id": "c1_21_w_c2",
+          "labelUz": "Kamida 6 ta semantik siljishga uchragan arab-fors atamasi (`vesayet/vasiyet`, `maruzat`, `talim/talimat`, `telkin`, `istismar`, `teşvik`, `tahsilat`, `amir`, `nizam`) aniq tahlil qilingan",
+          "labelRu": "Точно проанализированы не менее 6 терминов со смысловым сдвигом (`vesayet/vasiyet`, `maruzat`, `talim/talimat`, `telkin`, `istismar`, `teşvik`, `tahsilat`, `amir`, `nizam`)"
+        },
+        {
+          "id": "c1_21_w_c3",
+          "labelUz": "Har bir chalg‘ituvchi so‘z uchun zamonaviy turk tilidagi to‘g‘ri ekvivalent (`bildiri`, `eğitim`, `öğreti`, `yorum`, `tüketim`, `tüzük`, `kamuoyu`) ko‘rsatilgan",
+          "labelRu": "Для каждого ложного друга указан корректный современный турецкий эквивалент (`bildiri`, `eğitim`, `öğreti`, `yorum`, `tüketim`, `tüzük`, `kamuoyu`)"
+        },
+        {
+          "id": "c1_21_w_c4",
+          "labelUz": "TDK imlosi (`resmî`, `ilmî`, `hâlbuki`, nuqtali vergul) hamda zich nominalizatsiya tuzilmalari xatosiz qo‘llangan",
+          "labelRu": "Безошибочно соблюдены нормы TDK (`resmî`, `ilmî`, `hâlbuki`, точка с запятой) и академический синтаксис"
+        }
+      ],
+      "explanation": "Namunaviy tarjima yo‘riqnomasi 225 dan ortiq so‘zdan iborat bo‘lib, o‘ndan ziyod xavfli arab-fors atamalarining huquqiy va akademik ma’no chegaralarini aniq misollar hamda to‘g‘ri turkcha muqobillar bilan tushuntirib bergan.",
+      "explanationRu": "Образец методического руководства объёмом свыше 225 слов чётко разграничивает более десяти опасных арабо-персидских терминов и предлагает их точные турецкие эквиваленты."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_21_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek tadqiqotchisi «Konferensiyadagi ilmiy ma’ruzasida oliy ta’lim muassasalarining energiya iste’moli bo‘yicha yangi talqin taqdim etdi» gapini tovushdosh so‘zlar bilan noto‘g‘ri turkchaga o‘girdi. Barcha to‘rtta «yalancı eş değer» xatosi to‘g‘ri tuzatilgan variantni tanlang:",
+      "textRu": "Исследователь ошибочно перевёл по созвучию фразу «В научном докладе на конференции он представил новое толкование энергопотребления вузов». Выберите вариант, в котором исправлены все четыре ложных друга:",
+      "sentenceWithError": "Konferanstaki ilmî maruzatında yüksek talim kurumlarının enerji istismarı üzerine yeni bir telkin sundu.",
+      "options": [
+        "Konferanstaki ilmî bildirisinde yükseköğretim kurumlarının enerji tüketimi üzerine yeni bir yorum sundu.",
+        "Konferanstaki ilmî maruzatında yükseköğretim kurumlarının enerji tüketimi üzerine yeni bir yorum sundu.",
+        "Konferanstaki ilmî bildirisinde yüksek talim kurumlarının enerji istismarı üzerine yeni bir yorum sundu.",
+        "Konferanstaki ilmî bildirisinde yükseköğretim kurumlarının enerji tüketimi üzerine yeni bir telkin sundu."
+      ],
+      "correctIndex": 0,
+      "explanation": "To‘rtta tuzatish: 1) ilmiy ma’ruza = `bildiri` (`maruzat` = boshliqqa rasmiy arz); 2) oliy ta’lim = `yükseköğretim` (`talim` = mashq/tayyorgarlik); 3) iste’mol = `tüketim` (`istismar` = ekspluatatsiya/suiiste’mol); 4) talqin = `yorum` (`telkin` = psixologik uqtirish).",
+      "explanationRu": "Четыре исправления: 1) научный доклад — `bildiri` (не `maruzat`); 2) высшее образование — `yükseköğretim` (не `talim`); 3) потребление — `tüketim` (не `istismar`); 4) толкование — `yorum` (не `telkin`).",
+      "explanations": [
+        "To‘g‘ri! Barcha to‘rtala semantik siljish xatosi zamonaviy turk akademik me’yoriga muvofiq tuzatilgan.",
+        "`maruzatında` xatosi saqlanib qolgan — ilmiy doklad uchun `bildirisinde` zarur.",
+        "`yüksek talim` (mashq!) va `enerji istismarı` (suiiste’mol!) xatolari tuzatilmagan.",
+        "`telkin` (uqtirish) o‘rniga akademik talqin ma’nosidagi `yorum` qo‘yilishi kerak."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_21_001",
+      "lemma": "meclis",
+      "pos": "isim",
+      "uz": "parlament, qonun chiqaruvchi organ (O‘z. «majlis» = har qanday yig‘ilish)",
+      "ru": "парламент, законодательное собрание (в узб. «мажлис» — любое собрание)",
+      "exampleTr": "Bütçe teklifi komisyon görüşmelerinin ardından genel kurulda oylanmak üzere meclis gündemine alındı.",
+      "exampleUz": "Budjet loyihasi qo‘mita muhokamalaridan so‘ng yalpi majlisda ovoz berish uchun parlament kun tartibiga kiritildi.",
+      "exampleRu": "После обсуждения в комитете проект бюджета внесли в повестку парламента для голосования на пленарном заседании.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_002",
+      "lemma": "idare",
+      "pos": "isim",
+      "uz": "davlat boshqaruvi, ma’muriyat (O‘z. «idora» = muassasa/tashkilot)",
+      "ru": "администрация, государственное управление (в узб. «идора» — учреждение)",
+      "exampleTr": "Hukuk devletinde idare tüm işlemlerinde kanunilik ve eşitlik ilkelerine bağlı hareket etmek zorundadır.",
+      "exampleUz": "Huquqiy davlatda ijroiya ma’muriyati barcha harakatlarida qonuniylik va tenglik tamoyillariga rioya qilishi shart.",
+      "exampleRu": "В правовом государстве администрация обязана действовать в рамках принципов законности и равенства во всех своих актах.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_003",
+      "lemma": "vazife",
+      "pos": "isim",
+      "uz": "rasmiy burch, xizmat majburiyati (O‘z. «vazifa» kundalik uy vazifasini ham anglatadi)",
+      "ru": "служебный долг, обязанность (в узб. также «домашнее задание»)",
+      "exampleTr": "Akademisyenlerin toplumu doğru bilgilendirme vazifesi bilimsel özerklikle birlikte taşınan ağır bir sorumluluktur.",
+      "exampleUz": "Olimlarning jamiyatni to‘g‘ri xabardor qilish burchi ilmiy mustaqillik bilan birga keladigan jiddiy mas’uliyatdir.",
+      "exampleRu": "Долг учёных достоверно информировать общество — высокая ответственность, неразрывная с академической автономией.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_004",
+      "lemma": "memur",
+      "pos": "isim",
+      "uz": "davlat xizmatchisi (O‘z. «ma’mur» = xo‘jalik boshlig‘i, administrator)",
+      "ru": "государственный служащий (в узб. «маъмур» — администратор)",
+      "exampleTr": "Kamu personel sınavında yüksek puan alan adaylar mülakatın ardından devlet memuru olarak atanırlar.",
+      "exampleUz": "Davlat xizmati imtihonida yuqori ball to‘plagan nomzodlar suhbatdan so‘ng davlat xizmatchisi etib tayinlanadilar.",
+      "exampleRu": "Кандидаты с высокими баллами на экзамене после собеседования назначаются на должности государственных служащих.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_005",
+      "lemma": "müfettiş",
+      "pos": "isim",
+      "uz": "rasmiy davlat inspektori, taftishchi (O‘z. «mufattish» kam ishlatiladi)",
+      "ru": "государственный инспектор, ревизор",
+      "exampleTr": "Bakanlık müfettişleri yıllık denetim programı kapsamında bölge okullarındaki mali kayıtları inceledi.",
+      "exampleUz": "Vazirlik inspektorlari yillik tekshiruv dasturi doirasida hududiy maktablardagi moliyaviy yozuvlarni tekshirdilar.",
+      "exampleRu": "Инспекторы министерства в рамках ежегодной проверки изучили финансовую документацию региональных школ.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_006",
+      "lemma": "müsteşar",
+      "pos": "isim",
+      "uz": "vazirlik bosh maslahatchisi / diplomatik maslahatchi",
+      "ru": "статс-секретарь, старший советник (министерства, посольства)",
+      "exampleTr": "Büyükelçilik bünyesinde görev yapan ticaret müsteşarı iki ülke arasındaki ihracat engellerini raporladı.",
+      "exampleUz": "Elchixona tarkibida faoliyat yurituvchi savdo maslahatchisi ikki mamlakat o‘rtasidagi eksport to‘siqlari haqida hisobot berdi.",
+      "exampleRu": "Торговый советник при посольстве представил отчёт о барьерах в экспорте между двумя странами.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_007",
+      "lemma": "müdürlük",
+      "pos": "isim",
+      "uz": "boshqarma, ma’muriy departament (O‘z. «mudirlik» ko‘proq lavozim ma’nosida)",
+      "ru": "управление, дирекция (ведомственное подразделение)",
+      "exampleTr": "İl nüfus müdürlüğü yeni kimlik kartı başvurularında bekleme süresini azaltmak için çevrim içi randevu sistemini genişletti.",
+      "exampleUz": "Viloyat aholini ro‘yxatga olish boshqarmasi yangi shaxsiy guvohnoma arizalarida kutish vaqtini qisqartirish uchun onlayn navbatni kengaytirdi.",
+      "exampleRu": "Региональное управление регистрации расширило систему онлайн-записи для сокращения очередей на оформление удостоверений.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_008",
+      "lemma": "şube",
+      "pos": "isim",
+      "uz": "filial, hududiy bo‘lim (O‘z. «sho‘ba» ko‘proq ilmiy/tashkiliy bo‘linma)",
+      "ru": "филиал, отделение (в узб. «шўъба» — чаще научный/структурный отдел)",
+      "exampleTr": "Banka dijital işlemlerin artmasıyla birlikte kırsal ilçelerdeki bazı fiziksel şubelerini birleştirme kararı aldı.",
+      "exampleUz": "Bank raqamli operatsiyalar ortishi bilan chekka tumanlardagi ayrim filiallarini birlashtirishga qaror qildi.",
+      "exampleRu": "На фоне роста цифровых операций банк решил объединить часть физических филиалов в отдалённых районах.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_009",
+      "lemma": "sicil",
+      "pos": "isim",
+      "uz": "rasmiy davlat reyestri, sudlanmaganlik/xizmat qaydi",
+      "ru": "официальный реестр, послужной список, учёт судимости",
+      "exampleTr": "Kamu görevine atanacak adaylardan son altı ay içinde alınmış adli sicil kaydı ibraz etmeleri istenmektedir.",
+      "exampleUz": "Davlat lavozimiga tayinlanadigan nomzodlardan so‘nggi olti oy ichida olingan sudlanmaganlik haqidagi reyestr ma’lumoti so‘raladi.",
+      "exampleRu": "От кандидатов на госслужбу требуется предъявить справку из реестра судимостей, выданную не ранее шести месяцев назад.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_010",
+      "lemma": "zabıt",
+      "pos": "isim",
+      "uz": "rasmiy bayonnoma, stenogramma (O‘z. «zabt» = bosib olish, egallash)",
+      "ru": "официальный протокол, стенограмма (в узб. «забт» — завоевание)",
+      "exampleTr": "Meclis genel kurulundaki tüm konuşmalar kelimesi kelimesine resmî zabıtlara geçirilerek devlet arşivinde saklanır.",
+      "exampleUz": "Parlament yalpi majlisidagi barcha nutqlar so‘zma-so‘z rasmiy bayonnomalarga tushirilib, davlat arxivida saqlanadi.",
+      "exampleRu": "Все выступления на пленарных заседаниях парламента дословно заносятся в официальные стенограммы и хранятся в госархиве.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_011",
+      "lemma": "vesika",
+      "pos": "isim",
+      "uz": "rasmiy hujjat, tasdiqlovchi guvohnoma (O‘z. «vasiqa» ko‘proq tarixiy)",
+      "ru": "официальный документ, удостоверение, архивное свидетельство",
+      "exampleTr": "Tarihçi Osmanlı arşivindeki vergi kayıtlarını birinci elden tarihî vesika olarak değerlendirerek makalesine dâhil etti.",
+      "exampleUz": "Tarixchi Usmonli arxividagi soliq daftarlarini birlamchi tarixiy hujjat sifatida baholab maqolasiga kiritdi.",
+      "exampleRu": "Историк включил в статью налоговые реестры из османского архива как первоисточник и исторический документ.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_012",
+      "lemma": "muamele",
+      "pos": "isim",
+      "uz": "rasmiy idoraviy rasmiylashtirish / munosabat (O‘z. «muomala» asosan nutqiy odob)",
+      "ru": "официальное оформление, процедура; обращение с кем-либо (в узб. чаще «общение»)",
+      "exampleTr": "Konsolosluktaki vize muameleleri randevu sisteminin yenilenmesiyle birlikte ortalama üç iş gününe indi.",
+      "exampleUz": "Konsulxonadagi viza rasmiylashtirish jarayonlari navbat tizimi yangilanishi bilan o‘rtacha uch ish kuniga tushdi.",
+      "exampleRu": "После обновления системы записи оформление визовых процедур в консульстве сократилось в среднем до трёх рабочих дней.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_013",
+      "lemma": "tasarruf yetkisi",
+      "pos": "tamlama",
+      "uz": "mulk/huquqni tasarruf etish vakolati (Tr. «tasarruf» kundalikda «tejash» ham)",
+      "ru": "право распоряжения (при том что в бытовом турецком «tasarruf» — экономия)",
+      "exampleTr": "Ortak mülkiyete konu taşınmaz üzerindeki tasarruf yetkisi ancak tüm paydaşların yazılı onayıyla kullanılabilir.",
+      "exampleUz": "Umumiy mulkdagi ko‘chmas mulkni tasarruf etish vakolati faqat barcha ulushdorlarning yozma roziligi bilan amalga oshiriladi.",
+      "exampleRu": "Право распоряжения недвижимостью в общей собственности реализуется лишь при письменном согласии всех совладельцев.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_014",
+      "lemma": "azil",
+      "pos": "isim",
+      "uz": "lavozim yoki vakillikdan rasman chetlatish",
+      "ru": "отстранение от должности, отзыв полномочий",
+      "exampleTr": "Vekilin yetkisini aşan işlemler yapması üzerine müvekkil noter kanalıyla azil bildirimi gönderdi.",
+      "exampleUz": "Vakil o‘z vakolatidan chetga chiquvchi harakatlar qilgach, ishonch bildiruvchi notarius orqali vakolatni bekor qilish xatini yubordi.",
+      "exampleRu": "После того как представитель превысил полномочия, доверитель направил через нотариуса уведомление об их отзыве.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_015",
+      "lemma": "tayin",
+      "pos": "isim",
+      "uz": "lavozimga/hududga rasman tayinlash (O‘z. «tayin» = aniq, ma’lum)",
+      "ru": "официальное назначение на должность/перевод (в узб. «тайин» — известный, определённый)",
+      "exampleTr": "Bakanlık yaz dönemindeki öğretmen tayin sonuçlarını elektronik başvuru sistemi üzerinden ilan etti.",
+      "exampleUz": "Vazirlik yozgi mavsumdagi o‘qituvchilarni lavozim va hududlarga tayinlash natijalarini elektron tizimda e’lon qildi.",
+      "exampleRu": "Министерство опубликовало в электронной системе результаты летнего распределения и назначения учителей.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_016",
+      "lemma": "tertip",
+      "pos": "isim",
+      "uz": "tadbir uyushtirish, tuzilish; fitna (O‘z. «tartib» = intizom, qoida)",
+      "ru": "организация мероприятия, устройство; интрига (в узб. «тартиб» — порядок)",
+      "exampleTr": "Uluslararası sempozyumun düzenleme ve tertip komitesi bildiri özetlerini kör hakemlik sürecinden geçirdi.",
+      "exampleUz": "Xalqaro simpoziumning tashkiliy qo‘mitasi ma’ruza tezislarini yopiq taqriz bosqichidan o‘tkazdi.",
+      "exampleRu": "Организационный комитет международного симпозиума направил тезисы докладов на слепое рецензирование.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_017",
+      "lemma": "tedarik",
+      "pos": "isim",
+      "uz": "ta’minot, xarid qilish (O‘z. «tadorik» = safar/marosimga oldindan hozirlik)",
+      "ru": "снабжение, закупка, поставка (в узб. «тадорик» — заблаговременная подготовка)",
+      "exampleTr": "Hastane yönetimi kritik tıbbi cihazların kesintisiz tedarik edilmesi için çok yıllık çerçeve ihale başlattı.",
+      "exampleUz": "Shifoxona ma’muriyati muhim tibbiy jihozlar bilan uzluksiz ta’minlash uchun ko‘p yillik hadli tender e’lon qildi.",
+      "exampleRu": "Администрация больницы объявила многолетний рамочный тендер для бесперебойного снабжения критическим медоборудованием.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_018",
+      "lemma": "tahsil",
+      "pos": "isim",
+      "uz": "1) soliq/qarzni undirish; 2) ta’lim (O‘z. «tahsil» faqat o‘qish)",
+      "ru": "1) взыскание, сбор платежей; 2) образование (в узб. только «обучение»)",
+      "exampleTr": "Vadesi geçmiş belediye vergilerinin tahsili için mükelleflere yapılandırma ve taksitlendirme imkânı sunuldu.",
+      "exampleUz": "Muddati o‘tgan mahalliy soliqlarni undirish uchun soliq to‘lovchilarga qayta tuzish va bo‘lib to‘lash imkoniyati berildi.",
+      "exampleRu": "Для взыскания просроченных муниципальных налогов плательщикам предоставили возможность реструктуризации и рассрочки.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_019",
+      "lemma": "tahsilat",
+      "pos": "isim",
+      "uz": "to‘lov va qarzlarni yig‘ib olish, inkassatsiya (O‘z.da bu ma’no yo‘q)",
+      "ru": "сбор платежей, инкассация, собираемость (в узб. отсутствует)",
+      "exampleTr": "Otomatik ödeme sistemine geçilmesiyle birlikte kurumun aylık fatura tahsilat oranı yüzde doksan beşe ulaştı.",
+      "exampleUz": "Avtomatik to‘lov tizimiga o‘tilishi bilan tashkilotning oylik to‘lovlarni yig‘ish darajasi to‘qson besh foizga yetdi.",
+      "exampleRu": "После перехода на автоплатежи собираемость ежемесячных счетов организации достигла девяноста пяти процентов.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_020",
+      "lemma": "taksir",
+      "pos": "isim",
+      "uz": "ehtiyotsizlik aybi (huquqda; O‘z. «taqsir» = hurmat murojaati)",
+      "ru": "неосторожность как форма вины (в узб. «тақсир» — вежливое обращение)",
+      "exampleTr": "Ceza hukukunda dikkat ve özen yükümlülüğüne aykırı davranış sonucu oluşan zarar taksir kapsamında değerlendirilir.",
+      "exampleUz": "Jinoyat huquqida ehtiyotkorlik majburiyatini buzish oqibatida yetkazilgan zarar ehtiyotsizlik aybi doirasida baholanadi.",
+      "exampleRu": "В уголовном праве вред, наступивший из-за нарушения должной осмотрительности, квалифицируется как неосторожность.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_021",
+      "lemma": "kasıt",
+      "pos": "isim",
+      "uz": "qasddanlik, atayin niyat (O‘z. «qasd» ko‘proq o‘ch/suiqasd)",
+      "ru": "умысел, намеренность (в узб. «қасд» чаще «месть, покушение»)",
+      "exampleTr": "Mahkeme sanığın eyleminde açık bir kasıt bulunup bulunmadığını teknik bilirkişi raporu ışığında inceledi.",
+      "exampleUz": "Sud ayblanuvchining harakatida ochiq qasd bor-yo‘qligini texnik ekspert xulosasi asosida o‘rgandi.",
+      "exampleRu": "Суд проверил наличие прямого умысла в действиях обвиняемого с учётом заключения технической экспертизы.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_022",
+      "lemma": "mahzur",
+      "pos": "isim",
+      "uz": "monelik, noqulaylik, xavfli to‘siq (rasmiy matnda faol)",
+      "ru": "препятствие, неудобство, нежелательное обстоятельство",
+      "exampleTr": "Kurul verilerin anonim biçimde akademik araştırmalarda paylaşılmasında hukuki bir mahzur görülmediğini bildirdi.",
+      "exampleUz": "Kengash ma’lumotlarni anonim shaklda ilmiy tadqiqotlarda ulashishda hech qanday huquqiy monelik yo‘qligini ma’lum qildi.",
+      "exampleRu": "Совет сообщил, что не видит правовых препятствий для передачи обезличенных данных в научных целях.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_023",
+      "lemma": "maruzat",
+      "pos": "isim",
+      "uz": "yuqori mansabdorga rasmiy arz/bildirish (O‘z. «ma’ruza» = ilmiy doklad!)",
+      "ru": "официальный доклад/обращение к старшему по рангу (в узб. «маъруза» — лекция, доклад)",
+      "exampleTr": "Bölge müdürü yazılı maruzatında yeni bütçe yılı için acil laboratuvar yenileme ihtiyacını makama iletti.",
+      "exampleUz": "Hududiy rahbar yozma rasmiy bildirishnomasida yangi budjet yili uchun laboratoriyani zudlik bilan yangilash zaruratini yetkazdi.",
+      "exampleRu": "В письменном докладе руководству региональный директор указал на срочную необходимость обновления лаборатории.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_024",
+      "lemma": "müsaade",
+      "pos": "isim",
+      "uz": "ruxsat, ijozat (O‘z. «musoida» = qoralama/sharoit)",
+      "ru": "разрешение, позволение (в узб. «мусоида» — черновик / содействие)",
+      "exampleTr": "Tarihî el yazmalarının dijital kopyasını çıkarmak için kütüphane yönetiminden önceden yazılı müsaade alınması gerekir.",
+      "exampleUz": "Tarixiy qo‘lyozmalarning raqamli nusxasini olish uchun kutubxona ma’muriyatidan oldindan yozma ruxsat olish kerak.",
+      "exampleRu": "Для создания цифровой копии исторических рукописей необходимо заранее получить письменное разрешение руководства библиотеки.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_025",
+      "lemma": "müsvedde",
+      "pos": "isim",
+      "uz": "qoralama matn (O‘z. «musavvada» arxaik)",
+      "ru": "черновик, черновой набросок",
+      "exampleTr": "Sözleşmenin nihai hâlini imzalamadan önce hukuk ekibi ilk müsvedde üzerindeki tüm değişiklikleri tek tek karşılaştırdı.",
+      "exampleUz": "Shartnomaning yakuniy shaklini imzolashdan oldin huquqshunoslar dastlabki qoralamadagi barcha tuzatishlarni birma-bir solishtirdilar.",
+      "exampleRu": "Перед подписанием окончательного договора юристы сверили все правки, внесённые в первоначальный черновик.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_026",
+      "lemma": "müspet",
+      "pos": "sıfat",
+      "uz": "ijobiy, pozitiv (O‘z. «musbat» asosan matematika/fizika)",
+      "ru": "положительный, позитивный (в узб. «мусбат» чаще математич.)",
+      "exampleTr": "Bakanlıktan gelen müspet görüş yazısının ardından ortak üniversite yerleşkesinin inşa süreci resmen başladı.",
+      "exampleUz": "Vazirlikdan kelgan ijobiy xulosa xatidan so‘ng qo‘shma universitet kampusini qurish jarayoni rasman boshlandi.",
+      "exampleRu": "После получения положительного заключения министерства официально стартовало строительство совместного университетского кампуса.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_027",
+      "lemma": "menfi",
+      "pos": "sıfat",
+      "uz": "salbiy, negativ (O‘z. «manfiy» asosan matematika/fizika)",
+      "ru": "отрицательный, негативный (в узб. «манфий» чаще математич.)",
+      "exampleTr": "Çevresel etki raporunda su havzasına yönelik menfi sonuçlar tespit edildiği için tesis ruhsatı onaylanmadı.",
+      "exampleUz": "Ekologik ta’sir hisobotida suv havzasiga salbiy oqibatlar aniqlangani bois korxona litsenziyasi tasdiqlanmadi.",
+      "exampleRu": "Поскольку экологическая экспертиза выявила негативные последствия для водоёма, лицензию предприятию не утвердили.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_028",
+      "lemma": "müstakil",
+      "pos": "sıfat",
+      "uz": "alohida, mustaqil (Tr.da alohida uy/bo‘lim ma’nosi ham juda keng)",
+      "ru": "отдельный, самостоятельный (в тур. часто об отдельном доме или разделе)",
+      "exampleTr": "Yönetmelikte veri güvenliği konusu ayrı bir paragraf yerine tamamen müstakil bir bölüm altında düzenlenmiştir.",
+      "exampleUz": "Nizomda ma’lumotlar xavfsizligi masalasi bitta band emas, balki butunlay alohida bo‘lim sifatida tartibga solingan.",
+      "exampleRu": "В регламенте вопросы безопасности данных выделены не в отдельный абзац, а в полностью самостоятельный раздел.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_029",
+      "lemma": "mahsus",
+      "pos": "sıfat",
+      "uz": "1) xos, faqat ...-ga tegishli; 2) atayin (O‘z. «maxsus» = spetsial)",
+      "ru": "1) свойственный, предназначенный для; 2) нарочно (в узб. только «специальный»)",
+      "exampleTr": "Bu arşiv fonu yalnızca lisansüstü araştırmacılara mahsus çalışma odasında incelemeye açılmaktadır.",
+      "exampleUz": "Ushbu arxiv fondi faqat magistrant va doktorant tadqiqotchilargagina mo‘ljallangan o‘quv zalida ko‘rib chiqishga ochiladi.",
+      "exampleRu": "Этот архивный фонд открыт для работы в читальном зале, предназначенном исключительно для аспирантов и исследователей.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_030",
+      "lemma": "malum",
+      "pos": "sıfat",
+      "uz": "hammaga ayon, o‘sha ma’lum (ko‘pincha kinoyali ohang bilan)",
+      "ru": "общеизвестный, пресловутый (часто с ироническим оттенком)",
+      "exampleTr": "Malum olduğu üzere yeni akademik teşvik ölçütleri dergilerin uluslararası dizinlerdeki sıralamasını esas almaktadır.",
+      "exampleUz": "Ma’lumki, yangi akademik rag‘batlantirish mezonlari jurnallarning xalqaro indekslardagi o‘rniga tayanadi.",
+      "exampleRu": "Как известно, новые критерии академического поощрения опираются на позиции журналов в международных индексах.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_031",
+      "lemma": "malumat",
+      "pos": "isim",
+      "uz": "xabardorlik, umumiy ma’lumot (Tr.da asosiy so‘z «bilgi», O‘z.da «ma’lumot»)",
+      "ru": "сведения, осведомлённость (в совр. тур. основное слово «bilgi»)",
+      "exampleTr": "Dosyanın teknik ayrıntıları hakkında yeterli malumat sahibi olmadan komisyonda kesin bir kanaat belirtmek doğru olmaz.",
+      "exampleUz": "Ishning texnik tafsilotlari haqida yetarli xabardorlikka ega bo‘lmay turib komissiyada qat’iy fikr bildirish to‘g‘ri bo‘lmaydi.",
+      "exampleRu": "Не имея достаточных сведений о технических деталях дела, некорректно высказывать окончательное суждение на комиссии.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_032",
+      "lemma": "tahkikat",
+      "pos": "isim",
+      "uz": "rasmiy tergov, xizmat surishtiruvi (O‘z. «tahqiqot» = ilmiy tadqiqot ham)",
+      "ru": "официальное расследование, дознание (в узб. также «исследование»)",
+      "exampleTr": "İhale dosyasındaki belge tutarsızlığı nedeniyle idari tahkikat başlatıldığı kamuoyuna duyuruldu.",
+      "exampleUz": "Tender hujjatlaridagi nomuvofiqlik sababli ma’muriy surishtiruv boshlangani jamoatchilikka ma’lum qilindi.",
+      "exampleRu": "Общественности сообщили о начале административного расследования из-за несоответствий в тендерной документации.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_033",
+      "lemma": "tetkik",
+      "pos": "isim",
+      "uz": "chuqur tekshiruv, ilmiy-filologik tahlil; tibbiy analiz (O‘z. «tadqiq»)",
+      "ru": "детальное обследование, научный разбор; медицинский анализ",
+      "exampleTr": "Eski yazma nüshalar üzerindeki karşılaştırmalı tetkikler eserin on altıncı yüzyılda istinsah edildiğini doğruladı.",
+      "exampleUz": "Qadimgi qo‘lyozma nusxalar ustidagi qiyosiy tadqiqotlar asar o‘n oltinchi asrda ko‘chirilganini tasdiqladi.",
+      "exampleRu": "Сравнительные исследования древних списков подтвердили, что рукопись была переписана в шестнадцатом веке.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_034",
+      "lemma": "tedrisat",
+      "pos": "isim",
+      "uz": "ta’lim-o‘qitish tizimi (qonunchilik va tarixiy-akademik atama)",
+      "ru": "система обучения, преподавание (в образовательном праве)",
+      "exampleTr": "Cumhuriyet döneminin temel eğitim reformu ülkedeki tüm okulları tek bir tedrisat çatısı altında birleştirmiştir.",
+      "exampleUz": "Respublika davrining asosiy ta’lim islohoti mamlakatdagi barcha maktablarni yagona o‘qitish tizimi ostida birlashtirdi.",
+      "exampleRu": "Ключевая образовательная реформа республиканского периода объединила все школы страны в единую систему обучения.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_035",
+      "lemma": "talimat",
+      "pos": "isim",
+      "uz": "rasmiy ko‘rsatma, buyruq, yo‘riqnoma (O‘z. «ta’limot» = falsafiy/ilmiy doktrina!)",
+      "ru": "директива, инструкция, распоряжение (в узб. «таълимот» — учение, доктрина)",
+      "exampleTr": "Yönetim kurulunun yazılı talimatı doğrultusunda tüm şubelerde güvenlik protokolleri aynı gün güncellendi.",
+      "exampleUz": "Direktorlar kengashining yozma ko‘rsatmasiga muvofiq barcha filiallarda xavfsizlik protokollari o‘sha kuni yangilandi.",
+      "exampleRu": "В соответствии с письменной директивой совета директоров протоколы безопасности во всех филиалах обновили в тот же день.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_036",
+      "lemma": "talim",
+      "pos": "isim",
+      "uz": "mashq, jismoniy/harbiy tayyorgarlik (O‘z. «ta’lim» = maktab/oliy ta’lim!)",
+      "ru": "тренировка, строевое учение (в узб. «таълим» — образование!)",
+      "exampleTr": "Türkçede «eğitim» ile karıştırılmaması gereken talim sözcüğü düzenli uygulamalı alıştırma ve askerî eğitim anlamına gelir.",
+      "exampleUz": "Turk tilida «eğitim» bilan aralashtirmaslik kerak bo‘lgan «talim» so‘zi muntazam amaliy mashq va harbiy tayyorgarlikni anglatadi.",
+      "exampleRu": "Слово «talim», которое не следует путать с «eğitim», в турецком означает регулярные практические упражнения и военную подготовку.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_037",
+      "lemma": "teşkilat",
+      "pos": "isim",
+      "uz": "tuzilma, davlat apparati, uyushgan tashkilot (O‘z. «tashkilot» kengroq)",
+      "ru": "организационная структура, аппарат, объединение",
+      "exampleTr": "Bakanlığın merkez ve taşra teşkilatı arasındaki yetki dağılımı yeni çıkan kararnameyle yeniden belirlendi.",
+      "exampleUz": "Vazirlikning markaziy va hududiy apparati o‘rtasidagi vakolat taqsimoti yangi farmon bilan qayta belgilandi.",
+      "exampleRu": "Распределение полномочий между центральным и региональным аппаратом министерства было пересмотрено новым указом.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_038",
+      "lemma": "müessese",
+      "pos": "isim",
+      "uz": "muassasa; ijtimoiy-huquqiy institut (O‘z. «muassasa» asosan idora)",
+      "ru": "учреждение; социальный или правовой институт",
+      "exampleTr": "Sosyoloji literatüründe aile ve eğitim toplumun sürekliliğini sağlayan en köklü müesseseler arasında sayılır.",
+      "exampleUz": "Sotsiologiya adabiyotida oila va ta’lim jamiyat uzluksizligini ta’minlovchi eng qadimiy ijtimoiy institutlar sirasiga kiradi.",
+      "exampleRu": "В социологической литературе семья и образование относятся к наиболее фундаментальным институтам, обеспечивающим преемственность общества.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_039",
+      "lemma": "cemiyet",
+      "pos": "isim",
+      "uz": "uyushma, jamoat tashkiloti; ijtimoiy doira (Tr. asosiy «jamiyat» = toplum)",
+      "ru": "общество, ассоциация; светские круги (осн. слово «общество» — toplum)",
+      "exampleTr": "Gazeteciler cemiyeti basın meslek ilkelerini güncellemek üzere kıdemli editörlerle ortak bir çalışma grubu kurdu.",
+      "exampleUz": "Jurnalistlar uyushmasi matbuot kasbiy tamoyillarini yangilash uchun tajribali muharrirlar bilan qo‘shma ishchi guruh tuzdi.",
+      "exampleRu": "Общество журналистов создало совместную рабочую группу с ведущими редакторами для обновления этических стандартов прессы.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_040",
+      "lemma": "cemaat",
+      "pos": "isim",
+      "uz": "diniy yoki yopiq jamoa (O‘z. «jamoat» = keng jamoatchilik/public!)",
+      "ru": "религиозная или локальная община (в узб. «жамоат» — широкая общественность)",
+      "exampleTr": "Sosyolojik analizlerde genel kamuoyu anlamına gelen toplum kavramı ile belirli bir inanç çevresini niteleyen cemaat ayrı tutulur.",
+      "exampleUz": "Sotsiologik tahlillarda umumiy jamiyatni anglatuvchi «toplum» bilan ma’lum diniy jamoani bildiruvchi «cemaat» alohida farqlanadi.",
+      "exampleRu": "В социологии чётко различают понятие «toplum» (общество в целом) и «cemaat» (религиозная или замкнутая община).",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_041",
+      "lemma": "zümre",
+      "pos": "isim",
+      "uz": "fan o‘qituvchilari komissiyasi; ijtimoiy tabaqa (O‘z. «zumra» faqat adabiy)",
+      "ru": "предметная комиссия преподавателей; социальная группа/слой",
+      "exampleTr": "Yeni dönem müfredatını uyarlamak için tüm şubelerdeki Türk dili öğretmenleri zümre toplantısında bir araya geldi.",
+      "exampleUz": "Yangi o‘quv dasturini moslashtirish uchun barcha bo‘limlardagi turk tili o‘qituvchilari fan birlashmasi yig‘ilishida uchrashdilar.",
+      "exampleRu": "Для адаптации новой учебной программы преподаватели турецкого языка всех отделений собрались на заседание предметной комиссии.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_042",
+      "lemma": "amir",
+      "pos": "isim",
+      "uz": "bevosita ma’muriy boshliq (O‘z. «amir» = tarixiy hukmdor!)",
+      "ru": "непосредственный начальник, руководитель (в узб. «амир» — исторический правитель)",
+      "exampleTr": "Devlet Memurları Kanunu'na göre memur hukuka açıkça aykırı bulduğu emri yazılı olarak üst amirine bildirmekle yükümlüdür.",
+      "exampleUz": "Davlat xizmatchilari qonuniga ko‘ra xodim qonunga ochiq zid buyruqni yozma ravishda yuqori boshlig‘iga bildirishi shart.",
+      "exampleRu": "По закону о госслужбе служащий обязан письменно уведомить вышестоящего начальника о распоряжении, явно противоречащем закону.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_043",
+      "lemma": "nizam",
+      "pos": "isim",
+      "uz": "tartib-intizom, qonuniy tuzum (O‘z. «nizom» = ustav hujjati!)",
+      "ru": "порядок, строй, дисциплина (в узб. «низом» — устав, положение)",
+      "exampleTr": "Şehir meydanındaki çalışma alanı yayaların güvenliğini koruyacak şekilde belirli bir nizam içinde düzenlenmiştir.",
+      "exampleUz": "Shahar maydonidagi ish hududi piyodalar xavfsizligini ta’minlaydigan tarzda muayyan tartib asosida joylashtirildi.",
+      "exampleRu": "Рабочая зона на городской площади организована в строгом порядке для обеспечения безопасности пешеходов.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_044",
+      "lemma": "vesayet",
+      "pos": "isim",
+      "uz": "vasiylik; siyosiy homiylik/nazorat (O‘z. «vasiyat» bilan chalg‘itmaslik kerak!)",
+      "ru": "опека, попечительство; политический надзор (не путать с vasiyet — завещание)",
+      "exampleTr": "Mahallî idareler üzerinde merkezî yönetimin sahip olduğu hukuki denetim yetkisi idare hukukunda idari vesayet olarak adlandırılır.",
+      "exampleUz": "Markaziy hukumatning mahalliy hokimiyatlar ustidagi huquqiy nazorat vakolati ma’muriy huquqda ma’muriy vasiylik deb ataladi.",
+      "exampleRu": "Правовой контроль центральной власти над местными органами в административном праве называется административной опекой.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_045",
+      "lemma": "vasiyet",
+      "pos": "isim",
+      "uz": "vasiyat, vasiyatnoma (Tr. «vesayet» = vasiylikdan farqli)",
+      "ru": "завещание, последняя воля (в отличие от vesayet — опека)",
+      "exampleTr": "Ünlü dil bilimci kişisel kütüphanesinin üniversite arşivine bağışlanmasını resmî bir vasiyetnameyle vasiyet etmiştir.",
+      "exampleUz": "Mashhur tilshunos shaxsiy kutubxonasini universitet arxiviga hadya qilishni rasmiy vasiyatnoma bilan vasiyat qildi.",
+      "exampleRu": "Известный лингвист оформил официальное завещание о передаче личной библиотеки в архив университета.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_046",
+      "lemma": "istismar",
+      "pos": "isim",
+      "uz": "ekspluatatsiya, suiiste’mol qilish (O‘z. «iste’mol» bilan aralashtirmaslik kerak!)",
+      "ru": "эксплуатация, злоупотребление (не путать с узб. «истеъмол» — потребление)",
+      "exampleTr": "Uluslararası sözleşmeler çocuk emeğinin her türlü ekonomik istismarına karşı bağlayıcı koruma standartları öngörür.",
+      "exampleUz": "Xalqaro konvensiyalar bolalar mehnatining har qanday iqtisodiy ekspluatatsiyasiga qarshi majburiy himoya standartlarini belgilaydi.",
+      "exampleRu": "Международные конвенции устанавливают обязательные стандарты защиты от любых форм экономической эксплуатации детского труда.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_047",
+      "lemma": "telkin",
+      "pos": "isim",
+      "uz": "uqtirish, ongiga singdirish (O‘z. «talqin» = interpretatsiya/izohlash!)",
+      "ru": "внушение, наставление (в узб. «талқин» — толкование, интерпретация!)",
+      "exampleTr": "Tanık ifadeleri alınırken soruları soran görevlinin herhangi bir yönlendirici telkinden kesinlikle kaçınması şarttır.",
+      "exampleUz": "Guvoh ko‘rsatmalarini olishda savol beruvchi xodim har qanday yo‘naltiruvchi uqtirishdan qat’iyan tiyilishi shart.",
+      "exampleRu": "При допросе свидетелей должностное лицо обязано полностью исключить любые наводящие внушения.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_048",
+      "lemma": "teşebbüs",
+      "pos": "isim",
+      "uz": "1) xususiy tadbirkorlik korxonasi; 2) (jinoyatga) urinish/suiqasd (O‘z. «tashabbus»)",
+      "ru": "1) предпринимательство, предприятие; 2) покушение, попытка (в узб. «инициатива»)",
+      "exampleTr": "Anayasa özel teşebbüs özgürlüğünü güvence altına alırken kamu yararını gözeten düzenleyici yetkiyi de devlete tanır.",
+      "exampleUz": "Konstitutsiya xususiy tadbirkorlik erkinligini kafolatlagan holda jamoat manfaatini ko‘zlovchi tartibga solish vakolatini davlatga beradi.",
+      "exampleRu": "Конституция гарантирует свободу частного предпринимательства, сохраняя за государством право регулирования ради общественных интересов.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_049",
+      "lemma": "teşvik",
+      "pos": "isim",
+      "uz": "iqtisodiy imtiyoz, subsidiya, rag‘bat (O‘z. «tashviq» = targ‘ibot, agitatsiya!)",
+      "ru": "экономический стимул, льгота, поощрение (в узб. «ташвиқ» — агитация, пропаганда)",
+      "exampleTr": "Yenilenebilir enerji yatırımlarına sağlanan vergi teşvikleri Anadolu'daki sanayi bölgelerinde yeni istihdam kapıları açtı.",
+      "exampleUz": "Qayta tiklanuvchi energiya investitsiyalariga berilgan soliq imtiyozlari Onado‘li sanoat hududlarida yangi ish o‘rinlarini ochdi.",
+      "exampleRu": "Налоговые стимулы для проектов возобновляемой энергетики создали новые рабочие места в промышленных зонах Анатолии.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_050",
+      "lemma": "tahrik",
+      "pos": "isim",
+      "uz": "gijgijlash, provokatsiya (O‘z. «tahrik» = harakatlantirish/undash)",
+      "ru": "провокация, подстрекательство (в узб. «таҳрик» — побуждение)",
+      "exampleTr": "Halkı kin ve düşmanlığa tahrik eden paylaşımların ifade özgürlüğü sınırları dışında kaldığı karar metninde vurgulandı.",
+      "exampleUz": "Aholini adovat va nafratga gijgijlovchi nashrlar so‘z erkinligi doirasidan tashqarida ekani qaror matnida ta’kidlandi.",
+      "exampleRu": "В тексте решения подчёркнуто, что публикации, подстрекающие к вражде и ненависти, выходят за пределы свободы слова.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_051",
+      "lemma": "mükellef",
+      "pos": "isim",
+      "uz": "soliq to‘lovchi, qonuniy majbur shaxs (O‘z. «mukallaf» faqat diniy/arxaik)",
+      "ru": "налогоплательщик, обязанное по закону лицо",
+      "exampleTr": "Gelir İdaresi elektronik fatura sistemine geçen tüm vergi mükellefleri için çevrim içi rehber kılavuz yayımladı.",
+      "exampleUz": "Soliq boshqarmasi elektron hisob-faktura tizimiga o‘tgan barcha soliq to‘lovchilar uchun onlayn qo‘llanma e’lon qildi.",
+      "exampleRu": "Налоговое управление выпустило онлайн-руководство для всех налогоплательщиков, перешедших на электронные счета-фактуры.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_052",
+      "lemma": "mütevelli",
+      "pos": "isim",
+      "uz": "vasiylik kengashi a’zosi (O‘z. «mutavalli» = tarixiy vaqf boshqaruvchisi)",
+      "ru": "член попечительского совета (в узб. «мутавалли» — историч. управитель вакфа)",
+      "exampleTr": "Vakıf üniversitesinin mütevelli heyeti gelecek öğretim yılındaki tam burslu öğrenci kontenjanını artırma kararı aldı.",
+      "exampleUz": "Jamg‘arma universitetining vasiylik kengashi kelgusi o‘quv yilida to‘liq grantli talabalar kvotasini oshirishga qaror qildi.",
+      "exampleRu": "Попечительский совет фондового университета решил увеличить квоту студентов на полных стипендиях в новом учебном году.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_053",
+      "lemma": "müşavir",
+      "pos": "isim",
+      "uz": "rasmiy maslahatchi, sertifikatli buxgalter/huquq maslahatchisi (O‘z. «mushovir» tarixiy)",
+      "ru": "официальный советник, финансовый/юридический консультант",
+      "exampleTr": "Şirketlerin yıllık vergi beyannameleri yetkili serbest muhasebeci mali müşavir tarafından denetlenip onaylanır.",
+      "exampleUz": "Kompaniyalarning yillik soliq deklaratsiyalari vakolatli moliyaviy maslahatchi-buxgalter tomonidan tekshirilib tasdiqlanadi.",
+      "exampleRu": "Годовые налоговые декларации компаний проверяются и заверяются сертифицированным финансовым консультантом-бухгалтером.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_054",
+      "lemma": "müktesebat",
+      "pos": "isim",
+      "uz": "to‘plangan huquqiy-ilmiy meros; qonunchilik majmui (acquis)",
+      "ru": "накопленный правовой и научный корпус (acquis)",
+      "exampleTr": "Gümrük Birliği kapsamındaki teknik standartlar Avrupa Birliği müktesebatıyla uyumlu biçimde düzenli olarak güncellenir.",
+      "exampleUz": "Bojxona ittifoqi doirasidagi texnik standartlar Yevropa Ittifoqi qonunchilik majmui bilan uyg‘un tarzda muntazam yangilanadi.",
+      "exampleRu": "Технические стандарты в рамках таможенного союза регулярно обновляются в соответствии с правовым корпусом Евросоюза.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_055",
+      "lemma": "münferit",
+      "pos": "sıfat",
+      "uz": "yakka, alohida, tizimli bo‘lmagan (hodisa/ariza)",
+      "ru": "единичный, отдельный, несистемный (случай)",
+      "exampleTr": "Kurum yayımladığı raporda sistemdeki aksaklığın genel bir arıza değil yalnızca münferit bir teknik hatadan kaynaklandığını açıkladı.",
+      "exampleUz": "Idora e’lon qilgan hisobotda tizimdagi uzilish umumiy nosozlik emas, balki faqat yakka texnik xatodan kelib chiqqanini ma’lum qildi.",
+      "exampleRu": "В опубликованном отчёте ведомство пояснило, что сбой вызван не системной поломкой, а единичной технической ошибкой.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_21_056",
+      "lemma": "müdahil",
+      "pos": "sıfat",
+      "uz": "jarayonga qo‘shiluvchi / sudda uchinchi ishtirokchi taraf (O‘z. «mudoxala» = aralashuv)",
+      "ru": "привлечённый к процессу, вступивший в дело третьей стороной",
+      "exampleTr": "Çevre derneği orman tahribatına ilişkin açılan kamu davasına hukuki menfaati gereği müdahil olma talebinde bulundu.",
+      "exampleUz": "Ekologiya uyushmasi o‘rmon zarari yuzasidan ochilgan ommaviy sud ishiga huquqiy manfaati tufayli uchinchi taraf sifatida qo‘shilishni so‘radi.",
+      "exampleRu": "Экологическая ассоциация ходатайствовала о вступлении в публичный судебный процесс о вырубке леса в качестве третьей стороны.",
+      "topic": "Turk va o‘zbek akademik-rasmiy uslublaridagi arab-fors o‘zlashmalarining semantik siljishi",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_21_1",
+      "front": "Maruzat",
+      "ipa": "[ma:-ru-ZAT]",
+      "partOfSpeech": "isim",
+      "backUz": "Yuqori mansabdorga rasmiy arz/bildirish (O‘z. «ilmiy ma’ruza» = TR: bildiri/sunum!)",
+      "backRu": "Официальный доклад/обращение к старшему по рангу (не научный доклад!)",
+      "example": "Daire başkanı toplantı sonunda müsteşara ileteceği yazılı maruzatı kısaca özetledi.",
+      "exampleUz": "Boshqarma boshlig‘i yig‘ilish yakunida vazirlik bosh maslahatchisiga yetkazadigan yozma arzini qisqacha umumlashtirdi.",
+      "exampleRu": "Начальник управления в конце совещания кратко изложил письменное обращение для статс-секретаря."
+    },
+    {
+      "id": "fc_tr_c1_21_2",
+      "front": "Talimat",
+      "ipa": "[ta:-li-MAT]",
+      "partOfSpeech": "isim",
+      "backUz": "Rasmiy ko‘rsatma, buyruq, yo‘riqnoma (O‘z. «ta’limot» = TR: öğreti/doktrin!)",
+      "backRu": "Директива, инструкция, распоряжение (не философское учение!)",
+      "example": "Bakanlığın yayımladığı yeni güvenlik talimatı bütün taşra müdürlüklerinde derhâl yürürlüğe girdi.",
+      "exampleUz": "Vazirlik e’lon qilgan yangi xavfsizlik ko‘rsatmasi barcha hududiy boshqarmalarda darhol kuchga kirdi.",
+      "exampleRu": "Новая инструкция по безопасности, изданная министерством, немедленно вступила в силу во всех региональных управлениях."
+    },
+    {
+      "id": "fc_tr_c1_21_3",
+      "front": "Telkin",
+      "ipa": "[tel-KİN]",
+      "partOfSpeech": "isim",
+      "backUz": "Psixologik uqtirish, ongiga singdirish (O‘z. «talqin» = TR: yorum!)",
+      "backRu": "Внушение, психологическое навязывание (не толкование/интерпретация!)",
+      "example": "Tanık ifadeleri alınırken görevlinin herhangi bir yönlendirici telkinden kesinlikle kaçınması şarttır.",
+      "exampleUz": "Guvoh ko‘rsatmalari olinayotganda xodimning har qanday yo‘naltiruvchi uqtirishdan qat’iy tiyilishi shart.",
+      "exampleRu": "При снятии свидетельских показаний сотрудник обязан строго избегать любого наводящего внушения."
+    },
+    {
+      "id": "fc_tr_c1_21_4",
+      "front": "Vesayet",
+      "ipa": "[ve-sa:-YET]",
+      "partOfSpeech": "isim",
+      "backUz": "Huquqiy vasiylik; markaziy hokimiyatning mahalliy organlar ustidagi nazorati (vasiyet ≠!)",
+      "backRu": "Опека, попечительство; административный надзор (не путать с vasiyet!)",
+      "example": "Merkezî yönetimin mahallî idareler üzerindeki hukuki denetim yetkisi idare hukukunda idari vesayet olarak adlandırılır.",
+      "exampleUz": "Markaziy boshqaruvning mahalliy organlar ustidagi huquqiy nazorat vakolati ma’muriy huquqda «idari vesayet» deb ataladi.",
+      "exampleRu": "Правовой надзор центрального правительства над местными органами в административном праве называется «idari vesayet»."
+    },
+    {
+      "id": "fc_tr_c1_21_5",
+      "front": "Teşvik",
+      "ipa": "[teş-VİK]",
+      "partOfSpeech": "isim",
+      "backUz": "Iqtisodiy imtiyoz, subsidiya, rag‘batlantirish (O‘z. «tashviq» = targ‘ibot emas!)",
+      "backRu": "Экономический стимул, льгота, субсидия (не пропаганда/агитация!)",
+      "example": "Yenilenebilir enerji yatırımlarına sağlanan vergi teşvikleri sanayi bölgelerinde yeni istihdam kapıları açtı.",
+      "exampleUz": "Qayta tiklanuvchi energiya sarmoyalariga berilgan soliq imtiyozlari sanoat hududlarida yangi ish o‘rinlari ochdi.",
+      "exampleRu": "Налоговые льготы для инвестиций в возобновляемую энергетику открыли новые рабочие места в промышленных зонах."
+    },
+    {
+      "id": "fc_tr_c1_21_6",
+      "front": "İstismar",
+      "ipa": "[is-tis-MAR]",
+      "partOfSpeech": "isim",
+      "backUz": "Ekspluatatsiya, suiiste’mol qilish (O‘z. «iste’mol» = TR: tüketim!)",
+      "backRu": "Эксплуатация, злоупотребление (не потребление!)",
+      "example": "Uluslararası sözleşmeler çocuk emeğinin her türlü ekonomik istismarına karşı bağlayıcı koruma standartları öngörür.",
+      "exampleUz": "Xalqaro shartnomalar bolalar mehnatining har qanday iqtisodiy ekspluatatsiyasiga qarshi majburiy himoya me’yorlarini belgilaydi.",
+      "exampleRu": "Международные конвенции предусматривают обязательные стандарты защиты от любых форм экономической эксплуатации детского труда."
+    },
+    {
+      "id": "fc_tr_c1_21_7",
+      "front": "Tahsilat",
+      "ipa": "[tah-si-LAT]",
+      "partOfSpeech": "isim",
+      "backUz": "Soliq, qarz va to‘lovlarni yig‘ib olish, inkassatsiya (o‘qish-ta’lim emas!)",
+      "backRu": "Сбор платежей и налогов, инкассация, собираемость",
+      "example": "Dijital ödeme kanallarının yaygınlaşmasıyla belediyenin yıllık vergi tahsilat oranı belirgin biçimde yükseldi.",
+      "exampleUz": "Raqamli to‘lov kanallari kengayishi bilan shahar hokimligining yillik soliq yig‘imi ko‘rsatkichi sezilarli oshdi.",
+      "exampleRu": "С расширением цифровых каналов оплаты годовая собираемость налогов муниципалитета заметно выросла."
+    },
+    {
+      "id": "fc_tr_c1_21_8",
+      "front": "Müktesebat",
+      "ipa": "[mük-te-se-BAT]",
+      "partOfSpeech": "isim",
+      "backUz": "To‘plangan huquqiy-ilmiy meros, qonunchilik majmui (masalan, Avrupa Birliği müktesebatı)",
+      "backRu": "Накопленный правовой и научный корпус, свод законодательства (acquis)",
+      "example": "Gümrük Birliği kapsamındaki teknik standartlar Avrupa Birliği müktesebatıyla uyumlu biçimde düzenli olarak güncellenir.",
+      "exampleUz": "Bojxona ittifoqi doirasidagi texnik standartlar Yevropa Ittifoqi qonunchilik majmuiga muvofiq muntazam yangilanib boriladi.",
+      "exampleRu": "Технические стандарты в рамках таможенного союза регулярно обновляются в соответствии с правовым корпусом Евросоюза."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_21_m1",
+      "skillDomain": "vocab",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Stajyer Çevirmen: Özbekçe mevzuat metnindeki «ma’muriy nazorat» ve «falsafiy ta’limot» terimlerini Türkçeye «idari vasiyet» ve «felsefi talimat» diye çevirdim; doğru mu?",
+        "Baş Çevirmen: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Bosh tarjimonning ikkala semantik siljish xatosini aniq huquqiy-akademik asos bilan tuzatuvchi javobini tanlang:",
+      "textRu": "Выберите ответ старшего переводчика, точно исправляющий оба семантических сдвига с правовым и академическим обоснованием:",
+      "options": [
+        "İkisinde de kritik anlam kayması var: Merkezî denetim yetkisi «vasiyet» değil «idari vesayet»tir; felsefi doktrin ise «talimat» değil «öğreti» ya da «doktrin» olarak çevrilmelidir çünkü «talimat» Türkçede resmî buyruk demektir.",
+        "«İdari vasiyet» tamamen doğrudur; ancak felsefi öğreti için «telkin» veya «maruzat» sözcüğünü kullanmanız daha uygun olur.",
+        "Her iki terim de Türk hukukunda aynı biçimde kullanılır; yalnızca «felsefi talimat» yerine «felsefi tahsilat» yazmanız yeterlidir.",
+        "«Vasiyet» ile «vesayet» eş anlamlıdır; «talimat» ise hem okul eğitimi hem de felsefi doktrin anlamında serbestçe kullanılabilir."
+      ],
+      "correctIndex": 0,
+      "explanation": "Turk tilida «ma’muriy nazorat» — `idari vesayet` (`vasiyet` = vasiyatnoma), «falsafiy ta’limot» esa `öğreti / doktrin` (`talimat` = rasmiy buyruq/yo‘riqnoma).",
+      "explanationRu": "В турецком административный надзор — `idari vesayet` (`vasiyet` — завещание), а философское учение — `öğreti / doktrin` (`talimat` — служебная директива).",
+      "explanations": [
+        "To‘g‘ri! Har ikki semantik siljish va ularning to‘g‘ri turkcha ekvivalentlari benuqson tushuntirilgan.",
+        "`İdari vasiyet` xato; `telkin` (uqtirish) va `maruzat` (rasmiy arz) ham doktrina ma’nosini bermaydi.",
+        "`Tahsilat` soliq va to‘lov yig‘ishni anglatadi, falsafaga aloqasi yo‘q.",
+        "`Vasiyet` va `vesayet` mutlaqo sinonim emas; `talimat` esa ta’lim yoki doktrina emas."
+      ]
+    },
+    {
+      "id": "q_tr_c1_21_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Quyidagi to‘rtta turkcha rasmiy-huquqiy atamani o‘zbek tilidagi aniq ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте четыре турецких официально-правовых термина с их точным значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "tahsilat",
+          "right": "Soliq, qarz va to‘lovlarni yig‘ib olish, inkassatsiya"
+        },
+        {
+          "id": "p2",
+          "left": "taksir",
+          "right": "Jinoyat huquqida ehtiyotsizlik, diqqatsizlik aybi"
+        },
+        {
+          "id": "p3",
+          "left": "müdahil",
+          "right": "Huquqiy manfaati sababli sud ishiga uchinchi taraf sifatida qo‘shiluvchi shaxs"
+        },
+        {
+          "id": "p4",
+          "left": "teşvik",
+          "right": "Sarmoya va ishlab chiqarishni qo‘llab-quvvatlovchi iqtisodiy imtiyoz yoki subsidiya"
+        }
+      ],
+      "explanation": "Har to‘rtala turkcha rasmiy-huquqiy atama o‘zining zamonaviy ma’nosiga aniq moslashtirildi.",
+      "explanationRu": "Все четыре официальных турецких термина точно соотнесены с их современным значением."
+    },
+    {
+      "id": "q_tr_c1_21_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi rasmiy turkcha jumlaning eng aniq o‘zbekcha ma’nosi qaysi? «Müfettişin tetkik raporuna göre aksaklık genel bir usulsüzlük değil, yalnızca münferit bir muhasebe hatasıdır; dolayısıyla vergi mükellefine ek yaptırım uygulanmasında hukuki mahzur görülmüştür.»",
+      "textRu": "Какой перевод наиболее точно передаёт смысл официального турецкого предложения? «Müfettişin tetkik raporuna göre aksaklık genel bir usulsüzlük değil, yalnızca münferit bir muhasebe hatasıdır; dolayısıyla vergi mükellefine ek yaptırım uygulanmasında hukuki mahzur görülmüştür.»",
+      "options": [
+        "Davlat inspektorining tekshiruv hisobotiga ko‘ra, kamchilik umumiy qonunbuzarlik emas, faqat yakka buxgalteriya xatosidir; binobarin soliq to‘lovchiga qo‘shimcha jazo qo‘llashda huquqiy monelik ko‘rilgan",
+        "Hokimning ilmiy ma’ruzasiga ko‘ra, tizimda jiddiy qasddan qilingan jinoyat aniqlangan va xodimga darhol qo‘shimcha soliq imtiyozi berilgan",
+        "Vasiylik kengashining vasiyatiga ko‘ra, korxonaning barcha qarzlari bekor qilinib, xodimlar lavozimdan chetlatilgan",
+        "Soliq xodimining uqtirishiga ko‘ra, barcha shirkatlar umumiy qonunbuzarlik sodir etgan va ularning mol-mulki musodara qilingan"
+      ],
+      "correctIndex": 0,
+      "explanation": "`Müfettiş` = davlat inspektori, `tetkik raporu` = chuqur tekshiruv hisoboti, `münferit` = yakka/tizimsiz, `vergi mükellefi` = soliq to‘lovchi, `hukuki mahzur` = huquqiy monelik/to‘siq.",
+      "explanationRu": "`Müfettiş` — госинспектор, `tetkik raporu` — отчёт о проверке, `münferit` — единичный, `vergi mükellefi` — налогоплательщик, `hukuki mahzur` — правовое препятствие.",
+      "explanations": [
+        "To‘g‘ri! Barcha beshta yuqori registrli atama aniq va xatosiz tarjima qilingan.",
+        "Matnda qasddan jinoyat (`kasıt`) emas, yakka xato (`münferit hata`) va soliq imtiyozi (`teşvik`) emas, jazo (`yaptırım`) haqida so‘z boradi.",
+        "Vasiylik kengashi (`mütevelli`), vasiyat (`vasiyet`) va chetlatish (`azil`) matnda umuman yo‘q.",
+        "`Telkin` (uqtirish) yoki musodara haqida matnda hech narsa deyilmagan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_21_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Zamonaviy turk rasmiy va akademik matnlarida «jamoatchilik», «bevosita boshliq», «yozma ustav hujjati» va «vasiylik kengashi a’zosi» tushunchalari qaysi qatorda 100% to‘g‘ri berilgan?",
+    "textRu": "Закрепление: в каком ряду на 100% верно приведены турецкие соответствия для «общественность», «непосредственный начальник», «письменный устав» и «член попечительского совета»?",
+    "options": [
+      "kamuoyu · amir · tüzük · mütevelli",
+      "cemaat · memur · nizam · mükellef",
+      "cemiyet · müfettiş · zabıt · müdahil",
+      "zümre · müsteşar · vesika · müşavir"
+    ],
+    "correctIndex": 0,
+    "explanation": "Turk rasmiy tilida: jamoatchilik = `kamuoyu` (`cemaat` emas!), bevosita boshliq = `amir` (`memur` emas!), yozma ustav = `tüzük` (`nizam` = umumiy tartib!), vasiylik kengashi a’zosi = `mütevelli` (`mükellef` = soliq to‘lovchi!).",
+    "explanationRu": "В официальном турецком: общественность — `kamuoyu`, непосредственный начальник — `amir`, письменный устав — `tüzük`, член попечительского совета — `mütevelli`.",
+    "explanations": [
+      "To‘g‘ri! Har to‘rtala tushuncha zamonaviy turk rasmiy terminologiyasiga to‘liq mos.",
+      "Bu qatorda barcha to‘rtala so‘z o‘zbekcha tovushdosh tuzoqlar bilan almashtirib qo‘yilgan.",
+      "`Cemiyet` — uyushma, `müfettiş` — inspektor, `zabıt` — bayonnoma, `müdahil` — uchinchi taraf.",
+      "`Zümre` — fan komissiyasi/tabaqa, `müsteşar` — bosh maslahatchi, `vesika` — guvohnoma, `müşavir` — maslahatchi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "maruzat",
+      "turkishMeaningUz": "yuqori mansabdorga rasmiy arz/bildirish (ilmiy doklad = bildiri / sunum!)",
+      "turkishMeaningRu": "официальное обращение/докладная к старшему по должности (научный доклад — bildiri / sunum)",
+      "uzbekLookalike": "ma’ruza",
+      "uzbekMeaning": "ilmiy doklad, universitet leksiyasi (TR: bildiri, sunum, ders)",
+      "exampleTr": "Sempozyumdaki bilimsel bildirisini tamamladıktan sonra dekanlığa yazılı maruzatını iletti."
+    },
+    {
+      "turkish": "telkin",
+      "turkishMeaningUz": "psixologik uqtirish, ongiga singdirish (matn talqini = yorum / yorumlama!)",
+      "turkishMeaningRu": "психологическое внушение, наставление (интерпретация — yorum / yorumlama)",
+      "uzbekLookalike": "talqin",
+      "uzbekMeaning": "izohlash, interpretatsiya, sharh (TR: yorum, yorumlama)",
+      "exampleTr": "Hukuki metnin akademik yorumu ile tanığa yapılan yönlendirici telkin bütünüyle farklı kavramlardır."
+    },
+    {
+      "turkish": "istismar",
+      "turkishMeaningUz": "ekspluatatsiya, suiiste’mol qilish (mahsulot/energiya iste’moli = tüketim!)",
+      "turkishMeaningRu": "эксплуатация, злоупотребление (потребление — tüketim)",
+      "uzbekLookalike": "iste’mol",
+      "uzbekMeaning": "foydalanish, sarflash, iste’mol qilish (TR: tüketim)",
+      "exampleTr": "Enerji tüketimini azaltmak çevre hedefidir; emeğin istismarı ise ağır bir hak ihlalidir."
+    },
+    {
+      "turkish": "vesayet",
+      "turkishMeaningUz": "huquqiy vasiylik; markaziy hokimiyatning mahalliy organlar ustidagi nazorati (idari vesayet)",
+      "turkishMeaningRu": "опека, попечительство; административный надзор (idari vesayet)",
+      "uzbekLookalike": "vasiyat",
+      "uzbekMeaning": "vafotdan keyingi iroda, vasiyatnoma (TR: vasiyet / vasiyetname)",
+      "exampleTr": "Noterde düzenlenen vasiyet miras hukukuna, belediyeler üzerindeki idari vesayet ise idare hukukuna aittir."
+    }
+  ],
+  "coversAuditGaps": [
+    "Comparative Turkish-Uzbek C1 academic & legal-administrative lexicology: semantic shifts in shared Arabic-Persian loanwords (narrowing, legal specialization, evaluative reversal, and complete divergence)",
+    "High-risk administrative and scholarly false friends prevention in bilingual translation (maruzat/bildiri, talim/eğitim, talimat/öğreti, telkin/yorum, istismar/tüketim, teşvik/propaganda, vesayet/vasiyet, amir, nizam, tahsilat, mükellef, müktesebat)"
+  ],
+  "culturalNoteUz": "Turkiya va O‘zbekiston o‘rtasidagi davlatlararo shartnomalar, universitet hamkorlik protokollari va ilmiy konferensiyalarda eng ko‘p tushunmovchilik aynan mushtarak arab-fors atamalarida uchraydi. Chunki Turkiya 1920–1930-yillardan beri yuritgan huquqiy kodifikatsiya va TDK terminologiya siyosati natijasida ayrim eski so‘zlar faqat qonunchilikka xos tor ma’noda («idari vesayet», «vergi mükellefi», «tahsilat», «taksir») saqlangan, kundalik va ilmiy muqobillar esa turkiylashtirilgan («eğitim», «tüketim», «bildiri», «yorum», «kamuoyu»).",
+  "culturalNoteRu": "В межгосударственных договорах, университетских протоколах и научных конференциях между Турцией и Узбекистаном наибольшее число недоразумений вызывают именно общие арабо-персидские термины. В результате турецкой правовой кодификации и терминологической политики TDK часть таких слов закрепилась в узких юридических значениях («idari vesayet», «vergi mükellefi», «tahsilat», «taksir»), тогда как для бытовых и научных понятий утвердились тюркские соответствия («eğitim», «tüketim», «bildiri», «yorum», «kamuoyu»).",
+  "reviewStatus": "published"
+}

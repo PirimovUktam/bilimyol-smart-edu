@@ -1,0 +1,922 @@
+{
+  "id": "lesson_tr_a1_21",
+  "skillId": "skill_tr_speaking",
+  "skillDomain": "speaking",
+  "cefrLevel": "A1",
+  "estimatedMinutes": 20,
+  "episodeTitle": "21-qism · Bo‘sh vaqt, sevimli mashg‘ulotlar va sport",
+  "title": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va -mak istemek / -mayı seviyorum qoliplari",
+  "titleRu": "Свободное время, хобби, спорт и конструкции -mak istemek / -mayı seviyorum",
+  "summary": "Bo‘sh vaqt mashg‘ulotlari, sport va san’at lug‘ati, -mak/-mek istemek (xohlamoq), -mayı/-meyi sevmek (yaxshi ko‘rmoq) hamda -maktan/-mekten hoşlanmak va nefret etmek qoliplari.",
+  "summaryRu": "Лексика о свободном времени, спорте и искусстве, а также базовые конструкции желания и предпочтений: -mak/-mek istemek, -mayı/-meyi sevmek и -maktan/-mekten hoşlanmak / nefret etmek.",
+  "canDoUz": "Bo‘sh vaqtimda nimalar qilishni yaxshi ko‘rishimni, nimani yoqtirmasligimni va dam olish kunlari nima qilishni xohlashimni turk tilida aniq va tabiiy ayta olaman.",
+  "canDoRu": "Могу естественно рассказывать по-турецки о своих хобби, любимых видах спорта, о том, что мне нравится или не нравится, и о своих желаниях на выходные.",
+  "sceneVisualId": "scene_nature_ecology",
+  "sceneVisualAltUz": "Yashil tabiat qo‘ynida sayr qilayotgan, velosiped va sport bilan shug‘ullanayotgan do‘stlar.",
+  "sceneVisualAltRu": "Друзья на прогулке на природе, занимающиеся спортом и активным отдыхом.",
+  "hookUz": "Dam olish kunlari parkda yugurasizmi, kinoga borasizmi yoki ko‘l bo‘yida chodir tikib dam olasizmi? Turk tilida «...qilmoqchiman» (-mak istiyorum) va «...qilishni yaxshi ko‘raman» (-mayı seviyorum) qoliplarining nozik farqini o‘rganib, sevimli mashg‘ulotlaringiz haqida erkin gapiring!",
+  "hookRu": "Вы любите бегать в парке, ходить в кино или отдыхать с палаткой у озера? Освойте тонкую разницу между -mak istiyorum и -mayı seviyorum, чтобы свободно говорить о своих увлечениях на турецком!",
+  "dialogueAudioId": "audio_tr_a1_21",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Merhaba Ahmet! Hava bugün çok güzel. Hafta sonu boş zamanında neler yapıyorsun?",
+      "uz": "Salom Ahmet! Bugun havo juda go‘zal. Dam olish kunlari bo‘sh vaqtingda nimalar qilasan?",
+      "ru": "Привет, Ахмет! Погода сегодня замечательная. Чем ты занимаешься в свободное время на выходных?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Merhaba Emel! Ben boş zamanlarımda genellikle spor yapıyorum. Sabahları parkta koşmayı ve arkadaşlarımla futbol oynamayı çok seviyorum.",
+      "uz": "Salom Emel! Men bo‘sh vaqtlarimda odatda sport bilan shug‘ullanaman. Ertalablari parkda yugurishni va do‘stlarim bilan futbol o‘ynashni juda yaxshi ko‘raman.",
+      "ru": "Привет, Эмель! В свободное время я обычно занимаюсь спортом. По утрам я очень люблю бегать в парке и играть с друзьями в футбол."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Ne güzel! Ben de doğada yürüyüş yapmaktan ve fotoğraf çekmekten çok hoşlanıyorum. Bazen parkta resim çiziyorum, bazen de kitap okuyorum.",
+      "uz": "Qanday ajoyib! Men ham tabiatda sayr qilishni va suratga olishni juda yoqtiraman. Ba’zan bog‘da rasm chizaman, ba’zan esa kitob o‘qiyman.",
+      "ru": "Как здорово! А мне очень нравится гулять на природе и фотографировать. Иногда я рисую в парке, а иногда читаю книгу."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Harika hobilerin var! Peki sen müzik dinlemeyi ya da gitar çalmayı seviyor musun?",
+      "uz": "Ajoyib xobbilaring bor ekan! Xo‘sh, sen musiqa tinglashni yoki gitara chalishni yaxshi ko‘rasanmi?",
+      "ru": "У тебя замечательные хобби! А ты любишь слушать музыку или играть на гитаре?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Evet, müzik dinlemeyi çok seviyorum ama gitar çalmıyorum. Bu dönem bir kursa gitmek ve gitar çalmak istiyorum.",
+      "uz": "Ha, musiqa tinglashni juda yaxshi ko‘raman, lekin gitara chalmayman. Bu semestrda kursga borishni va gitara chalishni xohlayman.",
+      "ru": "Да, я очень люблю слушать музыку, но на гитаре не играю. В этом семестре я хочу пойти на курсы и научиться играть на гитаре."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Çok iyi fikir! Akşamları evde ne yapıyorsun? Sinemaya ya da tiyatroya gidiyor musun?",
+      "uz": "Juda yaxshi fikr! Kechqurunlari uyda nima qilasan? Kinoteatrga yoki teatrga borasanmi?",
+      "ru": "Отличная идея! А что ты делаешь дома по вечерам? Ходишь в кино или в театр?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Cumartesi akşamları sinemaya gidiyorum, komedi filmleri çok eğlenceli! Ama uzun kuyrukta beklemekten nefret ediyorum. Bu pazar ise bir müze gezmek istiyorum.",
+      "uz": "Shanba oqshomlarida kinoteatrga boraman, komediya filmlari juda qiziqarli! Lekin uzun navbatda kutishni yomon ko‘raman. Bu yakshanba esa muzey aylanishni xohlayman.",
+      "ru": "По субботам вечером я хожу в кино, комедийные фильмы очень весёлые! Но я ненавижу ждать в длинной очереди. А в это воскресенье хочу сходить в музей."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Biz bu hafta sonu göl kenarında kamp yapmak istiyoruz. Sen de bizimle gel, orada birlikte satranç oynuyoruz ve yüzüyoruz!",
+      "uz": "Biz bu dam olish kunlari ko‘l bo‘yida chodir tikib dam olmoqchimiz. Sen ham biz bilan bor, u yerda birga shaxmat o‘ynaymiz va suzamiz!",
+      "ru": "На этих выходных мы хотим пойти в поход с палаткой к озеру. Поехали с нами, там мы вместе играем в шахматы и плаваем!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a1_21_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Bo‘sh vaqt haqidagi dialogga ko‘ra Emel nimani yomon ko‘radi va bu yakshanba qayerga borishni xohlaydi?",
+    "textRu": "Согласно диалогу о свободном времени, что Эмель ненавидит и куда она хочет сходить в это воскресенье?",
+    "options": [
+      "Parkda yugurishni yomon ko‘radi va futbol o‘ynashni xohlaydi",
+      "Uzun navbatda kutishni yomon ko‘radi va muzey aylanishni xohlaydi",
+      "Musiqa tinglashni yomon ko‘radi va teatrga borishni xohlaydi",
+      "Kitob o‘qishni yomon ko‘radi va dengizda suzishni xohlaydi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dialogda Emel «uzun kuyrukta beklemekten nefret ediyorum» va «Bu pazar ise bir müze gezmek istiyorum» deydi.",
+    "explanationRu": "В диалоге Эмель говорит: «uzun kuyrukta beklemekten nefret ediyorum» и «Bu pazar ise bir müze gezmek istiyorum».",
+    "explanations": [
+      "Parkda yugurish va futbol o‘ynash — Ahmetning sevimli mashg‘ulotlari.",
+      "To‘g‘ri! Emel uzun navbatda kutishni yomon ko‘radi, yakshanba kuni esa muzey aylanmoqchi.",
+      "Aksincha, Emel musiqa tinglashni juda yaxshi ko‘radi («müzik dinlemeyi çok seviyorum»).",
+      "Emel ba’zan bog‘da kitob o‘qiydi; yakshanba rejasi esa muzeyga borish."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Istak formulasi · -mak istemek",
+      "badgeRu": "Желание · -mak istemek",
+      "title": "Fe’l + -mak / -mek + istiyorum",
+      "titleRu": "Глагол + -mak / -mek + istiyorum",
+      "turkishText": "Yüzmek istiyorum.  |  Kamp yapmak istiyoruz.  |  Gitar çalmak istemiyorum.",
+      "pronunciation": "[yüz-MEK is-Tİ-yo-rum · kamp yap-MAK is-Tİ-yo-ruz]",
+      "uzExplanation": "Biror ishni qilish istagini aytishda birinchi fe’l harakat nomi (-mak/-mek) shaklida turadi, «istemek» esa shaxsga tuslanadi: qalin unlidan keyin -mak (yapmak, koşmak), ingichka unlidan keyin -mek (gitmek, yüzmek).",
+      "ruExplanation": "Чтобы выразить желание что-то сделать, первый глагол стоит в инфинитиве (-mak после твёрдых гласных, -mek после мягких), а «istemek» спрягается по лицам: yüzmek istiyorum, kamp yapmak istiyoruz."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Yaxshi ko‘rish · -mayı / -meyi sevmek",
+      "badgeRu": "Любить делать · -mayı / -meyi sevmek",
+      "title": "Fe’l + -mayı / -meyi + seviyorum",
+      "titleRu": "Глагол + -mayı / -meyi + seviyorum",
+      "turkishText": "Kitap okumayı seviyorum.  |  Müzik dinlemeyi seviyoruz.  |  Futbol oynamayı seviyor.",
+      "pronunciation": "[o-ku-ma-YI se-Vİ-yo-rum · din-le-me-Yİ se-Vİ-yo-ruz]",
+      "uzExplanation": "«sevmek» fe’li tushum kelishigini talab qiladi. Shuning uchun birinchi fe’lga qisqa harakat nomi (-ma/-me) + «y» + tushum kelishigi (-ı/-i) qo‘shiladi: qalin → -mayı (koşmayı, oynamayı), ingichka → -meyi (yüzmeyi, çizmeyi).",
+      "ruExplanation": "Глагол «sevmek» требует винительного падежа. К основе глагола добавляется -ma/-me + соединительная «y» + -ı/-i: koşmayı seviyorum (твёрдая), yüzmeyi seviyorum (мягкая)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Yoqtirish va nafrat · -maktan / -mekten",
+      "badgeRu": "Нравиться и ненавидеть · -maktan / -mekten",
+      "title": "hoşlanmak va nefret etmek (-dan/-den)",
+      "titleRu": "hoşlanmak и nefret etmek (-dan/-den)",
+      "turkishText": "Yürüyüş yapmaktan hoşlanıyorum.  |  Beklemekten nefret ediyorum.",
+      "pronunciation": "[yap-mak-TAN hoş-la-NI-yo-rum · bek-le-mek-TEN nef-RET e-Dİ-yo-rum]",
+      "uzExplanation": "«hoşlanmak» (yoqtirmoq) va «nefret etmek» (yomon ko‘rmoq) fe’llari chiqish kelishigi (-dan/-den) bilan ishlaydi. «k» jarangsiz undoshidan keyin «d» → «t» bo‘ladi: -maktan (qalin) va -mekten (ingichka).",
+      "ruExplanation": "Глаголы «hoşlanmak» и «nefret etmek» управляют исходным падежом. После глухой «k» происходит оглушение d→t: -maktan (yapmaktan) и -mekten (beklemekten)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Sport va madaniy hordiq",
+      "badgeRu": "Спорт и культурный досуг",
+      "title": "Hobbilar, sport va ijodiy mashg‘ulotlar",
+      "titleRu": "Хобби, спорт и творческие занятия",
+      "turkishText": "futbol · basketbol · yüzmek · koşmak · satranç · sinema · tiyatro · müze · resim çizmek · fotoğraf çekmek",
+      "pronunciation": "[sat-RANÇ · ti-YAT-ro · mü-ZE · fo-too-RAF çek-MEK]",
+      "uzExplanation": "E’tibor bering: o‘zbekchada «suratga olmoq» deymiz, turk tilida esa «fotoğraf çekmek» (tom ma’noda «tortmoq»), «rasm chizmoq» esa «resim çizmek», «gitara chalmoq» — «gitar çalmak», «sport bilan shug‘ullanmoq» — «spor yapmak» deyiladi.",
+      "ruExplanation": "Обратите внимание на устойчивые сочетания: «spor yapmak» (заниматься спортом), «fotoğraf çekmek» (фотографировать), «resim çizmek» (рисовать), «gitar çalmak» (играть на гитаре), «kamp yapmak» (ходить в поход)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "Uchta fe’l — uch xil shakl (-mak / -mayı / -maktan)!",
+      "titleRu": "Три глагола — три разных оформления (-mak / -mayı / -maktan)!",
+      "turkishText": "Koşmak istiyorum.  |  Koşmayı seviyorum.  |  Koşmaktan hoşlanıyorum.",
+      "pronunciation": "istemek → -mak · sevmek → -mayı · hoşlanmak → -maktan",
+      "uzExplanation": "O‘zbek tilida uchala gapda ham «-ishni» ishlatamiz («yugurishni xohlayman / yaxshi ko‘raman / yoqtiraman»). Turk tilida esa har bir fe’lning o‘z boshqaruvi bor: «istemek» ga -mak/-mek, «sevmek» ga -mayı/-meyi, «hoşlanmak / nefret etmek» ga -maktan/-mekten qo‘shiladi!",
+      "ruExplanation": "В отличие от узбекского (где везде используется -ishni) и русского (где везде инфинитив), в турецком каждый глагол требует своей формы: istemek → -mak, sevmek → -mayı, hoşlanmak / nefret etmek → -maktan.",
+      "wrongUzbekTransfer": "Ben kitap okumak seviyorum ve fotoğraf çekmeyi hoşlanıyorum. (❌)",
+      "naturalTurkish": "Ben kitap okumayı seviyorum ve fotoğraf çekmekten hoşlanıyorum."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Harakat tuzog‘i!",
+      "badgeRu": "Ложный друг · Движение!",
+      "title": "koşmak ≠ qo‘shmoq!",
+      "titleRu": "koşmak — бегать, а НЕ добавлять (узб. qo‘shmoq)!",
+      "turkishText": "koşmak  |  eklemek  |  gitar çalmak",
+      "pronunciation": "[koş-MAK = yugurmoq · ek-le-MEK = qo‘shmoq]",
+      "uzExplanation": "O‘zbek tilidagi «qo‘shmoq» (biror narsani qo‘shib qo‘ymoq) turk tilida «eklemek» yoki «katmak» bo‘ladi. Turkcha «koşmak» esa «yugurmoq» demakdir! Shuningdek, «çalmak» nafaqat «gitar çalmak» (chalmoq), balki «o‘g‘irlamoq» va «jiringlamoq» ma’nosini ham beradi.",
+      "ruExplanation": "Турецкий глагол «koşmak» означает «бегать», а не узбекское «qo‘shmoq» (добавлять = eklemek). Также «çalmak» означает играть на инструменте (gitar çalmak), звонить и воровать.",
+      "wrongUzbekTransfer": "Çaya biraz şeker koşuyorum. (❌)",
+      "naturalTurkish": "Her sabah parkta yarım saat koşuyorum."
+    }
+  ],
+  "grammarLab": {
+    "title": "Istak fe’lining inkor zanjiri: iste → isteme → istemiyor → istemiyoruz",
+    "titleRu": "Цепочка отрицания глагола istemek: iste → isteme → istemiyor → istemiyoruz",
+    "root": "iste",
+    "rootMeaningUz": "xohlamoq / istamoq",
+    "rootMeaningRu": "хотеть",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-me",
+        "surfaceForm": "isteme",
+        "triggerVowel": "e (ince)",
+        "ruleNoteUz": "«iste-» o‘zagi ingichka «e» bilan tugagani uchun inkor qo‘shimchasi «-me» bo‘ladi.",
+        "ruleNoteRu": "Основа «iste-» оканчивается на мягкую «e», поэтому отрицательный аффикс — «-me».",
+        "meaningUz": "xohlamaslik (inkor asos)",
+        "meaningRu": "не хотеть (отрицательная основа)"
+      },
+      {
+        "suffix": "-yor",
+        "surfaceForm": "istemiyor",
+        "triggerVowel": "e → i (torayish)",
+        "ruleNoteUz": "«-yor» qo‘shimchasi oldidan «-me» dagi «e» unlisi «i» ga torayadi: iste + me + yor → istemiyor.",
+        "ruleNoteRu": "Перед «-yor» гласная «e» в «-me» сужается в «i»: iste + me + yor → istemiyor.",
+        "meaningUz": "xohlamayapti (u)",
+        "meaningRu": "не хочет (он/она)"
+      },
+      {
+        "suffix": "-uz",
+        "surfaceForm": "istemiyoruz",
+        "triggerVowel": "o (kalın, yuvarlak)",
+        "ruleNoteUz": "«-yor» ning oxirgi unlisi qalin va lablangan «o» bo‘lgani uchun «Biz» shaxsi doim «-uz» oladi.",
+        "ruleNoteRu": "Последняя гласная в «-yor» — твёрдая губная «o», поэтому для «Biz» всегда добавляется «-uz».",
+        "meaningUz": "xohlamayapmiz (biz)",
+        "meaningRu": "мы не хотим"
+      }
+    ],
+    "challengePromptUz": "«Bo‘sh vaqtimda musiqa tinglashni juda yaxshi ko‘raman» gapida «dinle-» fe’liga qaysi qo‘shimcha ulanadi?",
+    "challengePromptRu": "Какой аффикс нужен к основе «dinle-» во фразе «Я очень люблю слушать музыку»?",
+    "challengeStem": "Boş zamanımda müzik dinle___ çok seviyorum.",
+    "challengeOptions": ["-mayı", "-meyi", "-mak", "-mekten"],
+    "correctOptionIndex": 1,
+    "explanationUz": "«sevmek» fe’li -mayı/-meyi shaklini talab qiladi; «dinle-» ingichka «e» unlisi bilan tugagani uchun «-meyi» qo‘shiladi: dinlemeyi.",
+    "explanationRu": "Глагол «sevmek» требует -mayı/-meyi; после мягкой «e» в «dinle-» выбирается «-meyi»: dinlemeyi."
+  },
+  "speaking": {
+    "scenario": "Yangi do‘stingizga bo‘sh vaqtingiz, sevimli sport va dam olish rejangizni aytish",
+    "scenarioRu": "Рассказ новому другу о свободном времени, любимом спорте и планах на выходные",
+    "targetPhrase": "Boş zamanlarımda parkta koşmayı ve kitap okumayı seviyorum; bu hafta sonu kamp yapmak istiyorum.",
+    "pronunciationGuide": "[boş za-man-la-rım-DA park-TA koş-ma-YI ve ki-TAP o-ku-ma-YI se-Vİ-yo-rum · bu haf-TA so-NU kamp yap-MAK is-Tİ-yo-rum]",
+    "meaningUz": "Bo‘sh vaqtlarimda parkda yugurishni va kitob o‘qishni yaxshi ko‘raman; bu dam olish kunlari chodir tikib dam olmoqchiman.",
+    "meaningRu": "В свободное время я люблю бегать в парке и читать книги; на этих выходных я хочу пойти в поход с палаткой.",
+    "roleplayPromptTr": "Merhaba! Boş zamanlarında neler yapıyorsun? Hangi sporları seviyorsun ve bu hafta sonu ne yapmak istiyorsun?",
+    "roleplayPromptUz": "Salom! Bo‘sh vaqtlaringda nimalar qilasan? Qaysi sport turlarini yaxshi ko‘rasan va bu dam olish kunlari nima qilishni xohlaysan?",
+    "roleplayPromptRu": "Привет! Чем ты занимаешься в свободное время? Какие виды спорта ты любишь и что хочешь сделать на этих выходных?",
+    "modelReplies": [
+      "Merhaba! Boş zamanlarımda müzik dinlemeyi ve fotoğraf çekmeyi çok seviyorum. Bu hafta sonu arkadaşlarımla sinemaya gitmek istiyorum.",
+      "Ben hafta sonları yüzmeyi ve satranç oynamayı seviyorum. Yarın sabah parkta yürüyüş yapmak istiyorum."
+    ],
+    "tipsUz": [
+      "«seviyorum» bilan harakatni aytganda -mayı/-meyi oxiridagi unlini aniq talaffuz qiling (koşma-YI, yüzme-Yİ).",
+      "«istemek» oldidan hech qachon -mayı emas, doim oddiy -mak/-mek qo‘ying: «kamp yapmak istiyorum»."
+    ],
+    "tipsRu": [
+      "С глаголом «seviyorum» чётко проговаривайте окончание -mayı/-meyi (koşma-YI, yüzme-Yİ).",
+      "Перед «istemek» всегда ставьте чистый инфинитив -mak/-mek: «kamp yapmak istiyorum»."
+    ]
+  },
+  "reading": {
+    "title": "Bo‘sh vaqt klubi: dam olish kunlari rejalarimiz",
+    "titleRu": "Клуб свободного времени: наши планы на выходные",
+    "passageTr": "Merhaba! Benim adım Emre, üniversitede öğrenciyim ve aktif bir hayatı çok seviyorum. Hafta içi derslerim çok yoğun ama hafta sonu boş zamanım var. Cumartesi sabahı erken uyanıyorum ve arkadaşlarımla ormanda uzun bir yürüyüş yapıyorum. Sonra spor sahasına gidiyoruz ve birlikte basketbol ya da futbol oynuyoruz. Kız kardeşim Zeynep spor yapmaktan pek hoşlanmıyor ama o çok güzel resim çiziyor ve doğada fotoğraf çekiyor. Öğleden sonra bazen bir müzeye ya da sinemaya gidiyoruz çünkü komedi filmleri bizim için çok eğlenceli. Pazar günleri ise dedemle bahçede çay içiyoruz ve satranç oynuyoruz. Ben soğuk havada dışarıda uzun süre beklemekten nefret ediyorum. Bu yaz göl kenarında çadırla kamp yapmak, denizde yüzmek ve gitar çalmak istiyorum. Senin hobilerin neler?",
+    "question": {
+      "id": "q_tr_a1_21_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Emrening bo‘sh vaqti haqidagi matnga ko‘ra uning singlisi Zeynep nimalarni yaxshi bajaradi?",
+      "textRu": "Согласно тексту о свободном времени Эмре, чем хорошо занимается его сестра Зейнеп?",
+      "options": [
+        "Basketbol va futbol o‘ynaydi",
+        "Rasm chizadi va tabiatda suratga oladi",
+        "Gitara chaladi va dengizda suzadi",
+        "Bog‘da bobosi bilan shaxmat o‘ynaydi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «Kız kardeşim Zeynep spor yapmaktan pek hoşlanmıyor ama o çok güzel resim çiziyor ve doğada fotoğraf çekiyor» deyilgan.",
+      "explanationRu": "В тексте написано: «Kız kardeşim Zeynep spor yapmaktan pek hoşlanmıyor ama o çok güzel resim çiziyor ve doğada fotoğraf çekiyor».",
+      "explanations": [
+        "Basketbol va futbolni Emre do‘stlari bilan o‘ynaydi; Zeynep sportni uncha yoqtirmaydi.",
+        "To‘g‘ri! Zeynep chiroyli rasm chizadi va tabiatda suratga oladi.",
+        "Gitara chalish va suzish — Emrening yozgi rejalari.",
+        "Bobosi bilan bog‘da shaxmat o‘ynaydigan kishi — Emrening o‘zi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a1_21_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Emre yakshanba kunlari kim bilan va qaysi o‘yinni o‘ynaydi?",
+        "textRu": "С кем и в какую игру Эмре играет по воскресеньям?",
+        "options": [
+          "Do‘stlari bilan sport maydonida futbol o‘ynaydi",
+          "Singlisi bilan kinoteatrda film tomosha qiladi",
+          "Bobosi bilan bog‘da choy ichib shaxmat o‘ynaydi",
+          "Kursdoshlari bilan o‘rmonda yuguradi"
+        ],
+        "correctIndex": 2,
+        "explanation": "Matnda «Pazar günleri ise dedemle bahçede çay içiyoruz ve satranç oynuyoruz» deb aniq yozilgan.",
+        "explanationRu": "В тексте прямо сказано: «Pazar günleri ise dedemle bahçede çay içiyoruz ve satranç oynuyoruz».",
+        "explanations": [
+          "Do‘stlari bilan sport maydoniga shanba kuni ertalab boradi.",
+          "Muzey va kinoteatrga tushdan keyin ba’zan borishadi.",
+          "To‘g‘ri! Yakshanba kunlari bobosi bilan bog‘da choy ichib shaxmat o‘ynaydi.",
+          "O‘rmonda sayr shanba kuni ertalab amalga oshiriladi."
+        ]
+      },
+      {
+        "id": "q_tr_a1_21_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matnga ko‘ra Emre bu yoz nimalar qilishni xohlaydi va nimani yomon ko‘radi?",
+        "textRu": "Согласно тексту, что Эмре хочет сделать этим летом и что он ненавидит?",
+        "options": [
+          "Teatrga borishni xohlaydi, sport bilan shug‘ullanishni yomon ko‘radi",
+          "Ko‘l bo‘yida kemping qilish, dengizda suzish va gitara chalishni xohlaydi; sovuqda uzoq kutishni yomon ko‘radi",
+          "Rasm chizishni xohlaydi, komediya filmlarini yomon ko‘radi",
+          "Shaharda qolishni xohlaydi, erta uyg‘onishni yomon ko‘radi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Emre «soğuk havada dışarıda uzun süre beklemekten nefret ediyorum» va «kamp yapmak, denizde yüzmek ve gitar çalmak istiyorum» deydi.",
+        "explanationRu": "Эмре говорит: «soğuk havada dışarıda uzun süre beklemekten nefret ediyorum» и «kamp yapmak, denizde yüzmek ve gitar çalmak istiyorum».",
+        "explanations": [
+          "Emre sportni yomon ko‘rmaydi, aksincha shanba kunlari sport o‘ynaydi.",
+          "To‘g‘ri! Ikkala ma’lumot ham matnning oxirgi gaplariga to‘liq mos keladi.",
+          "Komediya filmlarini u «çok eğlenceli» deb maqtagan.",
+          "Erta uyg‘onishni yomon ko‘rishi haqida matnda gap yo‘q."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a1_21_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "«Bo‘sh vaqtimda kitob o‘qishni juda yaxshi ko‘raman» gapida «okumak» fe’lini «sevmek» talab qiladigan shaklda (-mayı/-meyi) yozing:",
+      "textRu": "Впишите форму глагола «okumak» с аффиксом -mayı/-meyi для глагола «sevmek» («В свободное время я очень люблю читать книги»):",
+      "blankTemplate": "Boş zamanımda kitap ___ çok seviyorum. (okumak)",
+      "acceptedAnswers": ["okumayı", "Okumayı"],
+      "explanation": "«oku-» qalin unlili fe’l, «sevmek» bilan birga -ma + y + ı → «okumayı» shaklini oladi.",
+      "explanationRu": "Основа «oku-» с твёрдой гласной перед «sevmek» принимает -ma + y + ı → «okumayı».",
+      "wrongFeedback": "«oku-» o‘zagiga «-mayı» qo‘shimchasini ulang: okumayı.",
+      "wrongFeedbackRu": "Присоедините к основе «oku-» окончание «-mayı»: okumayı."
+    },
+    "freePrompt": {
+      "id": "q_tr_a1_21_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 30,
+      "text": "O‘zingizning bo‘sh vaqtingiz, sevimli mashg‘ulotlaringiz va dam olish kunlari rejangiz haqida kamida 30 so‘zlik turkcha matn yozing: kamida bitta «-mayı/-meyi seviyorum», bitta «-mak/-mek istiyorum» va bitta «-maktan/-mekten hoşlanıyorum / nefret ediyorum» qolipini ishlating.",
+      "textRu": "Напишите текст о своём свободном времени, хобби и планах на выходные не короче 30 слов на турецком: используйте хотя бы по одной конструкции «-mayı/-meyi seviyorum», «-mak/-mek istiyorum» и «-maktan/-mekten hoşlanıyorum / nefret ediyorum».",
+      "contextSnippet": "Yordamchi qoliplar: Boş zamanlarımda ...-mayı seviyorum. | ...-maktan hoşlanıyorum / nefret ediyorum. | Bu hafta sonu ...-mak istiyorum.",
+      "sampleResponse": "Merhaba! Ben boş zamanlarımda spor yapmayı ve kitap okumayı çok seviyorum. Sabahları parkta yarım saat koşuyorum, akşamları ise sakin müzik dinliyorum. Hafta sonları arkadaşlarımla sinemaya gidiyoruz ya da evde satranç oynuyoruz. Ben gürültüden ve uzun süre beklemekten nefret ediyorum. Bu yaz denizde yüzmek ve arkadaşlarımla doğada kamp yapmak istiyorum.",
+      "rubricCriteria": [
+        {
+          "id": "a1_21_w_c1",
+          "labelUz": "Kamida 30 ta turkcha so‘z va darsdagi bo‘sh vaqt/sport lug‘ati (boş zaman, spor, koşmak, sinema, satranç va b.) qo‘llangan",
+          "labelRu": "Минимум 30 турецких слов и лексика урока о досуге и спорте"
+        },
+        {
+          "id": "a1_21_w_c2",
+          "labelUz": "«-mayı/-meyi seviyorum» va «-mak/-mek istiyorum» qoliplari unli uyg‘unligiga mos to‘g‘ri yozilgan",
+          "labelRu": "Конструкции «-mayı/-meyi seviyorum» и «-mak/-mek istiyorum» оформлены с соблюдением гармонии гласных"
+        },
+        {
+          "id": "a1_21_w_c3",
+          "labelUz": "«-maktan/-mekten hoşlanıyorum / nefret ediyorum» qolipi to‘g‘ri chiqish kelishigi bilan ishlatilgan",
+          "labelRu": "Верно использован исходный падеж (-maktan/-mekten) с «hoşlanmak» или «nefret etmek»"
+        }
+      ],
+      "explanation": "Namunaviy matnda barcha uch qolip aniq qo‘llangan: «yapmayı / okumayı seviyorum», «beklemekten nefret ediyorum» va «yüzmek / kamp yapmak istiyorum».",
+      "explanationRu": "В образце точно использованы все три конструкции: «yapmayı / okumayı seviyorum», «beklemekten nefret ediyorum» и «yüzmek / kamp yapmak istiyorum»."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a1_21_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «sevmek» va «hoşlanmak» fe’llari oldidan kelishik qo‘shimchasini tushirib qoldirdi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик пропустил падежные окончания перед глаголами «sevmek» и «hoşlanmak». Выберите правильный турецкий вариант:",
+      "sentenceWithError": "Ben parkta koşmak seviyorum ve müzik dinlemek hoşlanıyorum.",
+      "options": [
+        "Ben parkta koşmayı seviyorum ve müzik dinlemekten hoşlanıyorum.",
+        "Ben parkta koşmaktan seviyorum ve müzik dinlemeyi hoşlanıyorum.",
+        "Ben parkta koşmayı seviyorum ve müzik dinlemeyi hoşlanıyorum.",
+        "Ben parkta koşma seviyorum ve müzik dinleme hoşlanıyorum."
+      ],
+      "correctIndex": 0,
+      "explanation": "«sevmek» fe’li -mayı/-meyi («koşmayı seviyorum»), «hoşlanmak» fe’li esa -maktan/-mekten («dinlemekten hoşlanıyorum») talab qiladi.",
+      "explanationRu": "Глагол «sevmek» требует -mayı/-meyi («koşmayı seviyorum»), а «hoşlanmak» — -maktan/-mekten («dinlemekten hoşlanıyorum»).",
+      "explanations": [
+        "To‘g‘ri! «koşmayı seviyorum» va «dinlemekten hoşlanıyorum» ikkala fe’l boshqaruviga to‘liq mos.",
+        "Kelishiklar almashib qolgan: «sevmek» ga -mayı, «hoşlanmak» ga -mekten kerak.",
+        "«hoşlanmak» tushum kelishigi (-meyi) emas, chiqish kelishigi (-mekten) talab qiladi.",
+        "«koşma» va «dinleme» da tushum va chiqish kelishiklari tushib qolgan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a1_21_001",
+      "lemma": "boş zaman",
+      "pos": "tamlama",
+      "uz": "bo‘sh vaqt",
+      "ru": "свободное время",
+      "exampleTr": "Boş zamanlarımda yeni kitaplar okumayı ve müzik dinlemeyi seviyorum.",
+      "exampleUz": "Bo‘sh vaqtlarimda yangi kitoblar o‘qishni va musiqa tinglashni yaxshi ko‘raman.",
+      "exampleRu": "В свободное время я люблю читать новые книги и слушать музыку.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_002",
+      "lemma": "hobi",
+      "pos": "isim",
+      "uz": "xobbi / sevimli mashg‘ulot",
+      "ru": "хобби, увлечение",
+      "exampleTr": "Senin hobin nedir? Hafta sonları boş zamanında neler yapıyorsun?",
+      "exampleUz": "Sening xobbing nima? Dam olish kunlari bo‘sh vaqtingda nimalar qilasan?",
+      "exampleRu": "Какое у тебя хобби? Чем ты занимаешься в свободное время по выходным?",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_003",
+      "lemma": "istemek",
+      "pos": "fiil",
+      "uz": "xohlamoq / istamoq",
+      "ru": "хотеть",
+      "exampleTr": "Bu yaz yüzme öğrenmek ve yeni şehirler görmek istiyorum.",
+      "exampleUz": "Bu yoz suzishni o‘rganishni va yangi shaharlarni ko‘rishni xohlayman.",
+      "exampleRu": "Этим летом я хочу научиться плавать и увидеть новые города.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_004",
+      "lemma": "sevmek",
+      "pos": "fiil",
+      "uz": "yaxshi ko‘rmoq / sevmoq",
+      "ru": "любить, нравиться",
+      "exampleTr": "Hafta sonu arkadaşlarımla sahilde bisiklet sürmeyi çok seviyorum.",
+      "exampleUz": "Dam olish kunlari do‘stlarim bilan sohilda velosiped uchishni juda yaxshi ko‘raman.",
+      "exampleRu": "На выходных я очень люблю кататься с друзьями на велосипеде по набережной.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_005",
+      "lemma": "hoşlanmak",
+      "pos": "fiil",
+      "uz": "yoqtirmoq",
+      "ru": "нравиться, получать удовольствие",
+      "exampleTr": "Sessiz bir kafede sıcak çayla dergi okumaktan hoşlanıyorum.",
+      "exampleUz": "Sokin kafeda issiq choy bilan jurnal o‘qishni yoqtiraman.",
+      "exampleRu": "Мне нравится читать журнал с горячим чаем в тихом кафе.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_006",
+      "lemma": "nefret etmek",
+      "pos": "fiil",
+      "uz": "yomon ko‘rmoq / nafratlanmoq",
+      "ru": "ненавидеть",
+      "exampleTr": "Uzun kuyruklarda beklemekten ve geç kalmaktan gerçekten nefret ediyorum.",
+      "exampleUz": "Uzun navbatlarda kutishni va kechikishni rostdan ham yomon ko‘raman.",
+      "exampleRu": "Я действительно ненавижу ждать в длинных очередях и опаздывать.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_007",
+      "lemma": "spor",
+      "pos": "isim",
+      "uz": "sport",
+      "ru": "спорт",
+      "exampleTr": "Sağlıklı olmak için haftada üç gün düzenli spor yapıyorum.",
+      "exampleUz": "Sog‘lom bo‘lish uchun haftada uch kun muntazam sport bilan shug‘ullanaman.",
+      "exampleRu": "Чтобы быть здоровым, я регулярно занимаюсь спортом три раза в неделю.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_008",
+      "lemma": "futbol",
+      "pos": "isim",
+      "uz": "futbol",
+      "ru": "футбол",
+      "exampleTr": "Kardeşim cuma akşamları arkadaşlarıyla halı sahada futbol oynuyor.",
+      "exampleUz": "Ukam juma oqshomlarida do‘stlari bilan mini maydonda futbol o‘ynaydi.",
+      "exampleRu": "По пятницам вечером мой брат играет с друзьями в футбол на мини-поле.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_009",
+      "lemma": "basketbol",
+      "pos": "isim",
+      "uz": "basketbol",
+      "ru": "баскетбол",
+      "exampleTr": "Okulun bahçesinde ders aralarında basketbol oynamayı çok seviyoruz.",
+      "exampleUz": "Maktab hovlisida darslar orasida basketbol o‘ynashni juda yaxshi ko‘ramiz.",
+      "exampleRu": "На школьном дворе мы очень любим играть в баскетбол между уроками.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_010",
+      "lemma": "yüzmek",
+      "pos": "fiil",
+      "uz": "suzmoq",
+      "ru": "плавать",
+      "exampleTr": "Yaz tatilinde her sabah serin denizde yarım saat yüzüyorum.",
+      "exampleUz": "Yozgi ta’tilda har tong salqin dengizda yarim soat suzaman.",
+      "exampleRu": "Во время летних каникул каждое утро я полчаса плаваю в прохладном море.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_011",
+      "lemma": "koşmak",
+      "pos": "fiil",
+      "uz": "yugurmoq",
+      "ru": "бегать",
+      "exampleTr": "Güneşli sabahlarda parkta yarım saat koşmak istiyorum.",
+      "exampleUz": "Quyoshli tonglarda parkda yarim soat yugurishni xohlayman.",
+      "exampleRu": "Солнечным утром я хочу полчаса бегать в парке.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_012",
+      "lemma": "oynamak",
+      "pos": "fiil",
+      "uz": "o‘ynamoq",
+      "ru": "играть",
+      "exampleTr": "Akşamları ailece masa oyunları oynamayı çok seviyoruz.",
+      "exampleUz": "Kechqurunlari oila davrasida stol o‘yinlari o‘ynashni juda yaxshi ko‘ramiz.",
+      "exampleRu": "По вечерам мы всей семьёй очень любим играть в настольные игры.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_013",
+      "lemma": "müzik",
+      "pos": "isim",
+      "uz": "musiqa",
+      "ru": "музыка",
+      "exampleTr": "Otobüste kulaklıkla sakin Türk müziği dinliyorum.",
+      "exampleUz": "Avtobusda quloqchin bilan sokin turk musiqasini tinglayman.",
+      "exampleRu": "В автобусе я слушаю спокойную турецкую музыку в наушниках.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_014",
+      "lemma": "şarkı söylemek",
+      "pos": "ifade",
+      "uz": "qo‘shiq aytmoq",
+      "ru": "петь песню",
+      "exampleTr": "Kız kardeşim çok güzel şarkı söylüyor ve okul korosuna katılıyor.",
+      "exampleUz": "Singlim juda chiroyli qo‘shiq aytadi va maktab xoriga qatnashadi.",
+      "exampleRu": "Моя сестра очень красиво поёт и участвует в школьном хоре.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_015",
+      "lemma": "dans etmek",
+      "pos": "fiil",
+      "uz": "raqsga tushmoq",
+      "ru": "танцевать",
+      "exampleTr": "Düğünlerde neşeli halk müzikleriyle dans etmeyi çok seviyorum.",
+      "exampleUz": "To‘ylarda sho‘x xalq kuylariga raqsga tushishni juda yaxshi ko‘raman.",
+      "exampleRu": "На свадьбах я очень люблю танцевать под весёлую народную музыку.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_016",
+      "lemma": "gitar çalmak",
+      "pos": "ifade",
+      "uz": "gitara chalmoq",
+      "ru": "играть на гитаре",
+      "exampleTr": "Bu dönem bir müzik kursuna gitmek ve gitar çalmak istiyorum.",
+      "exampleUz": "Bu semestrda musiqa kursiga borishni va gitara chalishni xohlayman.",
+      "exampleRu": "В этом семестре я хочу пойти на музыкальные курсы и играть на гитаре.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_017",
+      "lemma": "kitap",
+      "pos": "isim",
+      "uz": "kitob",
+      "ru": "книга",
+      "exampleTr": "Her gece uykudan önce en az yirmi sayfa kitap okuyorum.",
+      "exampleUz": "Har kecha uyqudan oldin kamida yigirma bet kitob o‘qiyman.",
+      "exampleRu": "Каждую ночь перед сном я читаю как минимум двадцать страниц книги.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_018",
+      "lemma": "film",
+      "pos": "isim",
+      "uz": "film / kino",
+      "ru": "фильм",
+      "exampleTr": "Cumartesi akşamları Türkçe altyazılı komedi filmleri izlemeyi seviyorum.",
+      "exampleUz": "Shanba oqshomlarida turkcha subtitrli komediya filmlarini ko‘rishni yaxshi ko‘raman.",
+      "exampleRu": "По субботам вечером я люблю смотреть комедийные фильмы с турецкими субтитрами.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_019",
+      "lemma": "sinema",
+      "pos": "isim",
+      "uz": "kinoteatr / kino",
+      "ru": "кино, кинотеатр",
+      "exampleTr": "Bu akşam işten sonra arkadaşlarımla sinemaya gitmek istiyorum.",
+      "exampleUz": "Bugun kechqurun ishdan keyin do‘stlarim bilan kinoteatrga bormoqchiman.",
+      "exampleRu": "Сегодня вечером после работы я хочу пойти с друзьями в кино.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_020",
+      "lemma": "tiyatro",
+      "pos": "isim",
+      "uz": "teatr",
+      "ru": "театр",
+      "exampleTr": "Ayda bir kez şehir tiyatrosunda yeni bir oyun izliyoruz.",
+      "exampleUz": "Oyiga bir marta shahar teatrida yangi spektakl tomosha qilamiz.",
+      "exampleRu": "Раз в месяц мы смотрим новый спектакль в городском театре.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_021",
+      "lemma": "müze",
+      "pos": "isim",
+      "uz": "muzey",
+      "ru": "музей",
+      "exampleTr": "Pazar günü İstanbul'da tarihî bir müze gezmek istiyorum.",
+      "exampleUz": "Yakshanba kuni Istanbulda tarixiy muzeyni aylanishni xohlayman.",
+      "exampleRu": "В воскресенье я хочу посетить исторический музей в Стамбуле.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_022",
+      "lemma": "resim çizmek",
+      "pos": "ifade",
+      "uz": "rasm chizmoq",
+      "ru": "рисовать",
+      "exampleTr": "Küçük kızım boş zamanlarında renkli kalemlerle resim çizmeyi çok seviyor.",
+      "exampleUz": "Kichkina qizim bo‘sh vaqtlarida rangli qalamlar bilan rasm chizishni juda yaxshi ko‘radi.",
+      "exampleRu": "Моя младшая дочь в свободное время очень любит рисовать цветными карандашами.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_023",
+      "lemma": "fotoğraf çekmek",
+      "pos": "ifade",
+      "uz": "suratga olmoq",
+      "ru": "фотографировать",
+      "exampleTr": "Yolculuklarda eski sokaklarda ve doğada fotoğraf çekmeyi seviyorum.",
+      "exampleUz": "Safarlarda qadimiy ko‘chalarda va tabiatda suratga olishni yaxshi ko‘raman.",
+      "exampleRu": "В поездках я люблю фотографировать на старых улочках и на природе.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_024",
+      "lemma": "satranç",
+      "pos": "isim",
+      "uz": "shaxmat",
+      "ru": "шахматы",
+      "exampleTr": "Dedemle hafta sonları bahçede çay içiyoruz ve satranç oynuyoruz.",
+      "exampleUz": "Bobom bilan dam olish kunlari bog‘da choy ichamiz va shaxmat o‘ynaymiz.",
+      "exampleRu": "По выходным мы с дедушкой пьём чай в саду и играем в шахматы.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_025",
+      "lemma": "yürüyüş",
+      "pos": "isim",
+      "uz": "sayr / piyoda yurish",
+      "ru": "прогулка, пешая ходьба",
+      "exampleTr": "Akşam yemeğinden sonra ormanda kısa bir yürüyüş yapıyoruz.",
+      "exampleUz": "Kechki ovqatdan keyin o‘rmonda qisqa sayr qilamiz.",
+      "exampleRu": "После ужина мы совершаем короткую прогулку по лесу.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_026",
+      "lemma": "kamp yapmak",
+      "pos": "ifade",
+      "uz": "chodir tikib dam olmoq (kemping)",
+      "ru": "ходить в поход с палаткой",
+      "exampleTr": "İlkbaharda göl kenarında arkadaşlarımızla çadırla kamp yapmak istiyoruz.",
+      "exampleUz": "Bahorda ko‘l bo‘yida do‘stlarimiz bilan chodir bilan dam olmoqchimiz.",
+      "exampleRu": "Весной мы хотим пойти с друзьями в поход с палаткой к озеру.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_21_027",
+      "lemma": "eğlenceli",
+      "pos": "sıfat",
+      "uz": "qiziqarli / zavqli",
+      "ru": "весёлый, увлекательный",
+      "exampleTr": "Sınıfta arkadaşlarımızla Türkçe oyunlar çok güzel ve çok eğlenceli.",
+      "exampleUz": "Sinfda do‘stlarimiz bilan turkcha o‘yinlar juda yaxshi va juda qiziqarli.",
+      "exampleRu": "Игры на турецком с друзьями в классе очень хорошие и очень весёлые.",
+      "topic": "Bo‘sh vaqt, sevimli mashg‘ulotlar, sport va istak qoliplari",
+      "cefrLevel": "A1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a1_21_1",
+      "front": "Boş zaman",
+      "ipa": "[boş za-MAN]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Bo‘sh vaqt",
+      "backRu": "Свободное время",
+      "example": "Boş zamanlarımda kitap okumayı ve müzik dinlemeyi seviyorum.",
+      "exampleUz": "Bo‘sh vaqtlarimda kitob o‘qishni va musiqa tinglashni yaxshi ko‘raman.",
+      "exampleRu": "В свободное время я люблю читать книги и слушать музыку."
+    },
+    {
+      "id": "fc_tr_a1_21_2",
+      "front": "İstemek",
+      "ipa": "[is-te-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Xohlamoq / istamoq (-mak/-mek ile)",
+      "backRu": "Хотеть (с инфинитивом -mak/-mek)",
+      "example": "Bu hafta sonu arkadaşlarımla sinemaya gitmek istiyorum.",
+      "exampleUz": "Bu dam olish kunlari do‘stlarim bilan kinoteatrga bormoqchiman.",
+      "exampleRu": "На этих выходных я хочу пойти с друзьями в кино."
+    },
+    {
+      "id": "fc_tr_a1_21_3",
+      "front": "Hoşlanmak",
+      "ipa": "[hoş-lan-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Yoqtirmoq (-maktan/-mekten ile)",
+      "backRu": "Нравиться, получать удовольствие (-maktan/-mekten)",
+      "example": "Sabahları ormanda yürüyüş yapmaktan çok hoşlanıyorum.",
+      "exampleUz": "Ertalablari o‘rmonda sayr qilishni juda yoqtiraman.",
+      "exampleRu": "По утрам мне очень нравится гулять по лесу."
+    },
+    {
+      "id": "fc_tr_a1_21_4",
+      "front": "Nefret etmek",
+      "ipa": "[nef-RET et-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Yomon ko‘rmoq / nafratlanmoq (-maktan/-mekten ile)",
+      "backRu": "Ненавидеть (-maktan/-mekten)",
+      "example": "Uzun kuyrukta beklemekten gerçekten nefret ediyorum.",
+      "exampleUz": "Uzun navbatda kutishni rostdan ham yomon ko‘raman.",
+      "exampleRu": "Я действительно ненавижу ждать в длинной очереди."
+    },
+    {
+      "id": "fc_tr_a1_21_5",
+      "front": "Koşmak",
+      "ipa": "[koş-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Yugurmoq («qo‘shmoq» emas!)",
+      "backRu": "Бегать (не путать с узб. qo‘shmoq)",
+      "example": "Her sabah parkta yarım saat koşuyorum.",
+      "exampleUz": "Har tong parkda yarim soat yuguraman.",
+      "exampleRu": "Каждое утро я полчаса бегаю в парке."
+    },
+    {
+      "id": "fc_tr_a1_21_6",
+      "front": "Yüzmek",
+      "ipa": "[yüz-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Suzmoq",
+      "backRu": "Плавать",
+      "example": "Yaz tatilinde her sabah serin denizde yüzüyorum.",
+      "exampleUz": "Yozgi ta’tilda har tong salqin dengizda suzaman.",
+      "exampleRu": "Во время летних каникул каждое утро я плаваю в прохладном море."
+    },
+    {
+      "id": "fc_tr_a1_21_7",
+      "front": "Gitar çalmak",
+      "ipa": "[gi-TAR çal-MAK]",
+      "partOfSpeech": "ifade",
+      "backUz": "Gitara chalmoq",
+      "backRu": "Играть на гитаре",
+      "example": "Bu dönem bir kursa gidiyorum çünkü gitar çalmak istiyorum.",
+      "exampleUz": "Bu semestrda kursga boryapman, chunki gitara chalishni xohlayman.",
+      "exampleRu": "В этом семестре я хожу на курсы, потому что хочу играть на гитаре."
+    },
+    {
+      "id": "fc_tr_a1_21_8",
+      "front": "Kamp yapmak",
+      "ipa": "[kamp yap-MAK]",
+      "partOfSpeech": "ifade",
+      "backUz": "Chodir tikib dam olmoq (kemping)",
+      "backRu": "Ходить в поход с палаткой",
+      "example": "Pazar günü göl kenarında arkadaşlarımızla kamp yapmak istiyoruz.",
+      "exampleUz": "Yakshanba kuni ko‘l bo‘yida do‘stlarimiz bilan chodir tikib dam olmoqchimiz.",
+      "exampleRu": "В воскресенье мы хотим пойти в поход с палаткой у озера с друзьями."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a1_21_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emel: Pazar günü boş zamanın var mı? Ne yapmak istiyorsun?",
+        "Ahmet: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Dam olish kuni rejangiz haqidagi savolga «-mak/-mek istemek» qolipi bilan eng to‘g‘ri javobni tanlang:",
+      "textRu": "Выберите грамматически верный ответ с конструкцией «-mak/-mek istemek» на вопрос о планах на воскресенье:",
+      "options": [
+        "Evet, boş zamanım var! Sabah bir müze gezmek ve öğleden sonra parkta yürüyüş yapmak istiyorum.",
+        "Evet, boş zamanım yok, bu yüzden bütün gün müze gezmek istemiyorum.",
+        "Evet, boş zamanım var! Müze gezmekten istiyorum ve yürüyüş yapmaktan istiyorum.",
+        "Hayır, ben pazar günü hiç boş zaman seviyorum ve yürüyüş yapmak nefret ediyorum."
+      ],
+      "correctIndex": 0,
+      "explanation": "«istemek» oldidan fe’l -mak/-mek shaklida keladi: «bir müze gezmek ve yürüyüş yapmak istiyorum».",
+      "explanationRu": "Перед «istemek» глаголы стоят в инфинитиве (-mak/-mek): «bir müze gezmek ve yürüyüş yapmak istiyorum».",
+      "explanations": [
+        "To‘g‘ri! Bo‘sh vaqt borligi tasdiqlangan va «gezmek / yapmak istiyorum» to‘liq to‘g‘ri tuzilgan.",
+        "«Evet» (ha) va «boş zamanım yok» (bo‘sh vaqtim yo‘q) o‘zaro ziddiyatli.",
+        "«istemek» fe’li -maktan/-mekten bilan ishlatilmaydi.",
+        "«nefret ediyorum» chiqish kelishigi (-maktan) talab qiladi, shuningdek ma’no ham mos emas."
+      ]
+    },
+    {
+      "id": "q_tr_a1_21_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Bo‘sh vaqt va sportga oid turkcha so‘zlarni o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте турецкие слова о спорте и досуге с их переводом:",
+      "matchPairs": [
+        { "id": "p1", "left": "koşmak", "right": "yugurmoq" },
+        { "id": "p2", "left": "yüzmek", "right": "suzmoq" },
+        { "id": "p3", "left": "satranç", "right": "shaxmat" },
+        { "id": "p4", "left": "kamp yapmak", "right": "chodir tikib dam olmoq" }
+      ],
+      "explanation": "koşmak = yugurmoq, yüzmek = suzmoq, satranç = shaxmat, kamp yapmak = chodir tikib dam olmoq (kemping).",
+      "explanationRu": "koşmak — бегать, yüzmek — плавать, satranç — шахматы, kamp yapmak — ходить в поход с палаткой."
+    },
+    {
+      "id": "q_tr_a1_21_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Her sabah parkta yarım saat koşuyorum» gapidagi «koşmak» fe’lining aniq o‘zbekcha ma’nosi qaysi?",
+      "textRu": "Что точно означает глагол «koşmak» в предложении «Her sabah parkta yarım saat koşuyorum»?",
+      "options": [
+        "yugurmoq",
+        "qo‘shmoq / birlashtirmoq",
+        "qo‘shiq aytmoq",
+        "suratga olmoq"
+      ],
+      "correctIndex": 0,
+      "explanation": "Turk tilida «koşmak» — yugurmoq (o‘zbekcha «qo‘shmoq» esa turk tilida «eklemek» bo‘ladi).",
+      "explanationRu": "В турецком «koşmak» означает «бегать», а не узбекское «qo‘shmoq» («eklemek»).",
+      "explanations": [
+        "To‘g‘ri! «parkta yarım saat koşuyorum» = «parkda yarim soat yuguraman».",
+        "Bu yalancı eş değer tuzog‘i: «qo‘shmoq» — «eklemek».",
+        "«qo‘shiq aytmoq» — «şarkı söylemek».",
+        "«suratga olmoq» — «fotoğraf çekmek»."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a1_21_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Dengizda suzishni xohlayman, lekin navbatda kutishni yomon ko‘raman» gapining to‘g‘ri turkcha shakli qaysi?",
+    "textRu": "Закрепление: выберите верный перевод фразы «Я хочу плавать в море, но ненавижу ждать в очереди»:",
+    "options": [
+      "Denizde yüzmeyi istiyorum ama kuyrukta beklemek nefret ediyorum.",
+      "Denizde yüzmekten istiyorum ama kuyrukta beklemeyi nefret ediyorum.",
+      "Denizde yüzmek istiyorum ama kuyrukta beklemekten nefret ediyorum.",
+      "Denizde yüzmek istiyorum ama kuyrukta beklemek nefret ediyorum."
+    ],
+    "correctIndex": 2,
+    "explanation": "«istemek» oldidan -mak/-mek («yüzmek istiyorum»), «nefret etmek» oldidan esa -maktan/-mekten («beklemekten nefret ediyorum») ishlatiladi.",
+    "explanationRu": "С «istemek» используется инфинитив («yüzmek istiyorum»), а с «nefret etmek» — исходный падеж («beklemekten nefret ediyorum»).",
+    "explanations": [
+      "«istemek» oldidan «yüzmek» («yüzmeyi» emas), «nefret ediyorum» oldidan esa «beklemekten» bo‘lishi shart.",
+      "Kelishiklar almashib qolgan: «yüzmekten istiyorum» xato, «beklemeyi nefret ediyorum» ham xato.",
+      "To‘g‘ri! Har ikki fe’lning boshqaruvi va unli uyg‘unligi to‘liq to‘g‘ri.",
+      "«nefret ediyorum» chiqish kelishigi (-mekten) talab qiladi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "koşmak",
+      "turkishMeaningUz": "yugurmoq",
+      "turkishMeaningRu": "бегать",
+      "uzbekLookalike": "qo‘shmoq",
+      "uzbekMeaning": "qo‘shib qo‘ymoq, birlashtirmoq (TR: eklemek / katmak)",
+      "exampleTr": "Her sabah sahilde ve parkta yarım saat koşuyorum."
+    },
+    {
+      "turkish": "çalmak",
+      "turkishMeaningUz": "1) musiqa asbobi chalmoq; 2) jiringlamoq; 3) o‘g‘irlamoq",
+      "turkishMeaningRu": "1) играть на инструменте; 2) звенеть; 3) красть",
+      "uzbekLookalike": "chalmoq",
+      "uzbekMeaning": "faqat musiqa asbobini chalmoq (o‘g‘irlamoq ma’nosi yo‘q)",
+      "exampleTr": "Kardeşim boş zamanlarında evde gitar çalıyor ve şarkı söylüyor."
+    }
+  ],
+  "coversAuditGaps": [
+    "Hobbies, sports, and leisure vocabulary (boş zaman, futbol, basketbol, yüzmek, koşmak, satranç, sinema, tiyatro, müze, kamp yapmak)",
+    "A1 desire and preference verb frames (-mak/-mek istemek, -mayı/-meyi sevmek, -maktan/-mekten hoşlanmak and nefret etmek)",
+    "Uzbek L1 contrastive drills for infinitive vs accusative vs ablative verbal nouns and false friends (koşmak, çalmak)"
+  ],
+  "culturalNoteUz": "Turkiyada hafta oxirlarida do‘stlar va oila bilan dengiz bo‘yida («sahilde») piyoda yurish, bog‘larda choy ichib tavla yoki shaxmat o‘ynash hamda oqshomlari mahalladagi «halı saha» (mini futbol maydoni) da futbol o‘ynash juda keng tarqalgan an’anadir.",
+  "culturalNoteRu": "В Турции на выходных очень популярны прогулки по набережной («sahilde»), игры в нарды или шахматы в парке за чаем с семьёй, а также вечерний мини-футбол с друзьями на площадках «halı saha».",
+  "reviewStatus": "published"
+}

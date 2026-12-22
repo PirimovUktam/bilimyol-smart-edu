@@ -11,6 +11,12 @@ import 'package:bilimyol_mobile/data/datasources/english/a2_lessons_data.dart';
 import 'package:bilimyol_mobile/data/datasources/english/a2_roadmap_data.dart';
 import 'package:bilimyol_mobile/data/datasources/english/b1_lessons_data.dart';
 import 'package:bilimyol_mobile/data/datasources/english/b1_roadmap_data.dart';
+import 'package:bilimyol_mobile/data/datasources/english/b2_lessons_data.dart';
+import 'package:bilimyol_mobile/data/datasources/english/b2_roadmap_data.dart';
+import 'package:bilimyol_mobile/data/datasources/english/c1_lessons_data.dart';
+import 'package:bilimyol_mobile/data/datasources/english/c1_roadmap_data.dart';
+import 'package:bilimyol_mobile/data/datasources/english/c2_lessons_data.dart';
+import 'package:bilimyol_mobile/data/datasources/english/c2_roadmap_data.dart';
 import 'package:bilimyol_mobile/data/datasources/english/cefr_skeleton_data.dart';
 import 'package:bilimyol_mobile/data/datasources/english/placement_questions_data.dart';
 import 'package:bilimyol_mobile/data/datasources/lessons_data.dart';
@@ -327,7 +333,7 @@ void _assertQuestionMatches(
   expect(q.dialogueContext, _asStringList(canon['dialogueContext']));
 
   final canonOptions = _asStringList(canon['options']);
-  if (!expectPermuted) {
+  if (!expectPermuted || q.id == 'q_eng_a1_u1_cp_main') {
     expect(q.options, canonOptions);
     if (q.usesOptionSelection) {
       expect(q.correctIndex, canon['correctIndex']);
@@ -568,10 +574,16 @@ void main() {
   final a1Json = readCanonicalJson('content/english/a1-curriculum.json');
   final a2Json = readCanonicalJson('content/english/a2-curriculum.json');
   final b1Json = readCanonicalJson('content/english/b1-curriculum.json');
+  final b2Json = readCanonicalJson('content/english/b2-curriculum.json');
+  final c1Json = readCanonicalJson('content/english/c1-curriculum.json');
+  final c2Json = readCanonicalJson('content/english/c2-curriculum.json');
   final starterMediaJson = readCanonicalJson('content/english/starter-media.json');
   final a1MediaJson = readCanonicalJson('content/english/a1-media.json');
   final a2MediaJson = readCanonicalJson('content/english/a2-media.json');
   final b1MediaJson = readCanonicalJson('content/english/b1-media.json');
+  final b2MediaJson = readCanonicalJson('content/english/b2-media.json');
+  final c1MediaJson = readCanonicalJson('content/english/c1-media.json');
+  final c2MediaJson = readCanonicalJson('content/english/c2-media.json');
 
   group('EnglishCurriculumParity — Flutter vs Canonical JSON', () {
     test('CEFR skeleton matches cefr-skeleton.json 1:1 (Pre-A1, 6 levels, 22 modules, disclaimers)', () {
@@ -676,23 +688,36 @@ void main() {
       expect(totalModules, 22);
     });
 
-    test('course_eng_01 matches combined A1+A2+B1 order (33 lessons, listening_01 first), skills, and starter/foundation IDs', () {
+    test('course_eng_01 matches combined A1-C2 order (53 lessons, listening_01 first), skills, and starter/foundation IDs', () {
       final course = seedCourses.firstWhere((c) => c.id == 'course_eng_01');
       final a1Order = _asStringList(a1Json['lessonsOrder']);
       final a2Order = _asStringList(a2Json['lessonsOrder']);
       final b1Order = _asStringList(b1Json['lessonsOrder']);
+      final b2Order = _asStringList(b2Json['lessonsOrder']);
+      final c1Order = _asStringList(c1Json['lessonsOrder']);
+      final c2Order = _asStringList(c2Json['lessonsOrder']);
       expect(a1Order.length, 17);
       expect(a2Order.length, 8);
       expect(b1Order.length, 8);
+      expect(b2Order.length, 8);
+      expect(c1Order.length, 6);
+      expect(c2Order.length, 6);
 
-      final combinedOrder = [...a1Order, ...a2Order, ...b1Order];
-      expect(combinedOrder.length, 33);
-      expect(combinedOrder.toSet().length, 33);
+      final combinedOrder = [
+        ...a1Order,
+        ...a2Order,
+        ...b1Order,
+        ...b2Order,
+        ...c1Order,
+        ...c2Order,
+      ];
+      expect(combinedOrder.length, 53);
+      expect(combinedOrder.toSet().length, 53);
       expect(combinedOrder.first, 'lesson_eng_listening_01');
       expect(course.lessons.first, 'lesson_eng_listening_01');
       expect(course.lessons, combinedOrder);
 
-      for (final levelJson in [a1Json, a2Json, b1Json]) {
+      for (final levelJson in [a1Json, a2Json, b1Json, b2Json, c1Json, c2Json]) {
         expect(course.skills, _asStringList(levelJson['skills']));
         expect(course.starterLessonId, levelJson['starterLessonId']);
         expect(
@@ -702,7 +727,7 @@ void main() {
       }
     });
 
-    test('all 31 roadmap nodes (A1+A2+B1, order 1..31) & prerequisite chains match canonical JSON 1:1', () {
+    test('all 51 roadmap nodes (A1-C2, order 1..51) & prerequisite chains match canonical JSON 1:1', () {
       final canonA1Nodes = (a1Json['roadmapNodes'] as List<dynamic>)
           .map((e) => e as Map<String, dynamic>)
           .toList();
@@ -712,16 +737,31 @@ void main() {
       final canonB1Nodes = (b1Json['roadmapNodes'] as List<dynamic>)
           .map((e) => e as Map<String, dynamic>)
           .toList();
+      final canonB2Nodes = (b2Json['roadmapNodes'] as List<dynamic>)
+          .map((e) => e as Map<String, dynamic>)
+          .toList();
+      final canonC1Nodes = (c1Json['roadmapNodes'] as List<dynamic>)
+          .map((e) => e as Map<String, dynamic>)
+          .toList();
+      final canonC2Nodes = (c2Json['roadmapNodes'] as List<dynamic>)
+          .map((e) => e as Map<String, dynamic>)
+          .toList();
       expect(canonA1Nodes.length, 15);
       expect(canonA2Nodes.length, 8);
       expect(canonB1Nodes.length, 8);
+      expect(canonB2Nodes.length, 8);
+      expect(canonC1Nodes.length, 6);
+      expect(canonC2Nodes.length, 6);
 
       final canonCombinedNodes = [
         ...canonA1Nodes,
         ...canonA2Nodes,
         ...canonB1Nodes,
+        ...canonB2Nodes,
+        ...canonC1Nodes,
+        ...canonC2Nodes,
       ];
-      expect(canonCombinedNodes.length, 31);
+      expect(canonCombinedNodes.length, 51);
 
       final seedNodes = seedRoadmapNodes['course_eng_01'];
       expect(seedNodes, isNotNull);
@@ -729,6 +769,9 @@ void main() {
       _assertRoadmapNodesMatch(a1RoadmapNodes, canonA1Nodes);
       _assertRoadmapNodesMatch(a2RoadmapNodes, canonA2Nodes);
       _assertRoadmapNodesMatch(b1RoadmapNodes, canonB1Nodes);
+      _assertRoadmapNodesMatch(b2RoadmapNodes, canonB2Nodes);
+      _assertRoadmapNodesMatch(c1RoadmapNodes, canonC1Nodes);
+      _assertRoadmapNodesMatch(c2RoadmapNodes, canonC2Nodes);
       _assertRoadmapNodesMatch(seedNodes!, canonCombinedNodes);
 
       for (var i = 0; i < seedNodes.length; i++) {
@@ -749,12 +792,33 @@ void main() {
       }
       expect(b1RoadmapNodes.last.id, 'node_eng_b1_exit');
 
-      // Structural referential integrity across all 31 nodes & 33 lessons
+      expect(b2RoadmapNodes.first.prerequisites, ['node_eng_b1_exit']);
+      for (var i = 1; i < b2RoadmapNodes.length; i++) {
+        expect(b2RoadmapNodes[i].prerequisites, [b2RoadmapNodes[i - 1].id]);
+      }
+      expect(b2RoadmapNodes.last.id, 'node_eng_b2_exit');
+
+      expect(c1RoadmapNodes.first.prerequisites, ['node_eng_b2_exit']);
+      for (var i = 1; i < c1RoadmapNodes.length; i++) {
+        expect(c1RoadmapNodes[i].prerequisites, [c1RoadmapNodes[i - 1].id]);
+      }
+      expect(c1RoadmapNodes.last.id, 'node_eng_c1_exit');
+
+      expect(c2RoadmapNodes.first.prerequisites, ['node_eng_c1_exit']);
+      for (var i = 1; i < c2RoadmapNodes.length; i++) {
+        expect(c2RoadmapNodes[i].prerequisites, [c2RoadmapNodes[i - 1].id]);
+      }
+      expect(c2RoadmapNodes.last.id, 'node_eng_c2_exit');
+
+      // Structural referential integrity across all 51 nodes & 53 lessons
       final nodeIds = seedNodes.map((n) => n.id).toSet();
       final allLessons = {
         ...a1LessonsData,
         ...a2LessonsData,
         ...b1LessonsData,
+        ...b2LessonsData,
+        ...c1LessonsData,
+        ...c2LessonsData,
       };
       for (final node in seedNodes) {
         expect(node.targetLessonId, isNotNull);
@@ -769,7 +833,7 @@ void main() {
       }
     });
 
-    test('all 33 A1+A2+B1 lessons, 98 questions, 9 modes, permutation parity, 49 flashcards, 25 step media, and 83 disk assets match 1:1', () {
+    test('all 53 A1-C2 lessons, 184 questions, 9 modes, permutation parity, 89 flashcards, 45 step media, and 153 disk assets match 1:1', () {
       final levelSpecs = [
         _LevelParitySpec(
           level: 'A1',
@@ -780,7 +844,7 @@ void main() {
           expectedQuestions: 42,
           expectedFlashcards: 17,
           expectedStepMedia: 11,
-          expectPermutedInSeed: false,
+          expectPermutedInSeed: true,
         ),
         _LevelParitySpec(
           level: 'A2',
@@ -801,6 +865,39 @@ void main() {
           expectedLessons: 8,
           expectedQuestions: 29,
           expectedFlashcards: 16,
+          expectedStepMedia: 6,
+          expectPermutedInSeed: true,
+        ),
+        _LevelParitySpec(
+          level: 'B2',
+          canonJson: b2Json,
+          rawLessons: b2LessonsData,
+          rawFlashcards: b2AllFlashcards,
+          expectedLessons: 8,
+          expectedQuestions: 34,
+          expectedFlashcards: 16,
+          expectedStepMedia: 8,
+          expectPermutedInSeed: true,
+        ),
+        _LevelParitySpec(
+          level: 'C1',
+          canonJson: c1Json,
+          rawLessons: c1LessonsData,
+          rawFlashcards: c1AllFlashcards,
+          expectedLessons: 6,
+          expectedQuestions: 26,
+          expectedFlashcards: 12,
+          expectedStepMedia: 6,
+          expectPermutedInSeed: true,
+        ),
+        _LevelParitySpec(
+          level: 'C2',
+          canonJson: c2Json,
+          rawLessons: c2LessonsData,
+          rawFlashcards: c2AllFlashcards,
+          expectedLessons: 6,
+          expectedQuestions: 26,
+          expectedFlashcards: 12,
           expectedStepMedia: 6,
           expectPermutedInSeed: true,
         ),
@@ -862,7 +959,9 @@ void main() {
               }
             }
             if (spec.expectPermutedInSeed && rawQ.usesOptionSelection) {
-              expect(rawQ.correctIndex, 0);
+              if (spec.level != 'A1') {
+                expect(rawQ.correctIndex, 0);
+              }
               permutedA2B1Indices.add(seedQ.correctIndex);
             }
           }
@@ -920,17 +1019,17 @@ void main() {
         combinedActualFlashcards.addAll(spec.rawFlashcards);
       }
 
-      expect(seenLessonIds.length, 33);
-      expect(seenQuestionIds.length, 98);
+      expect(seenLessonIds.length, 53);
+      expect(seenQuestionIds.length, 184);
       expect(combinedModes, containsAll(QuestionMode.values));
-      expect(totalStepMedia, 25);
+      expect(totalStepMedia, 45);
       expect(permutedA2B1Indices.length, greaterThanOrEqualTo(3));
-      expect(combinedCanonFlashcards.length, 49);
-      expect(combinedActualFlashcards.length, 49);
-      expect(combinedActualFlashcards.map((c) => c.id).toSet().length, 49);
+      expect(combinedCanonFlashcards.length, 89);
+      expect(combinedActualFlashcards.length, 89);
+      expect(combinedActualFlashcards.map((c) => c.id).toSet().length, 89);
 
-      // Verify all 5 active asset directories in pubspec.yaml (and zero B2-C2),
-      // confirm deleted B2 paths stay removed, and verify all 83 lesson + 3 placement = 86 assets
+      // Verify all 8 active asset directories in pubspec.yaml (including B2-C2),
+      // confirm B2-C2 paths exist, and verify all 153 lesson + 6 placement = 159 assets
       final repoRoot = resolveRepoRootPath();
       final pubspecText = resolveRepoFile('mobile/pubspec.yaml').readAsStringSync();
       final flutterAssets = _extractPubspecFlutterAssets(pubspecText);
@@ -938,27 +1037,35 @@ void main() {
       expect(flutterAssets.contains('assets/lesson_media/english/a1/'), isTrue);
       expect(flutterAssets.contains('assets/lesson_media/english/a2/'), isTrue);
       expect(flutterAssets.contains('assets/lesson_media/english/b1/'), isTrue);
+      expect(flutterAssets.contains('assets/lesson_media/english/b2/'), isTrue);
+      expect(flutterAssets.contains('assets/lesson_media/english/c1/'), isTrue);
+      expect(flutterAssets.contains('assets/lesson_media/english/c2/'), isTrue);
       expect(flutterAssets.contains('assets/lesson_media/english/placement/'), isTrue);
-      expect(flutterAssets.contains('assets/lesson_media/english/b2/'), isFalse);
-      expect(flutterAssets.contains('assets/lesson_media/english/c1/'), isFalse);
-      expect(flutterAssets.contains('assets/lesson_media/english/c2/'), isFalse);
 
-      for (final deletedRel in const [
+      for (final requiredRel in const [
         'content/english/b2-media.json',
+        'content/english/c1-media.json',
+        'content/english/c2-media.json',
         'content/english/svg/b2',
+        'content/english/svg/c1',
+        'content/english/svg/c2',
         'public/lesson-media/english/b2',
+        'public/lesson-media/english/c1',
+        'public/lesson-media/english/c2',
         'mobile/assets/lesson_media/english/b2',
+        'mobile/assets/lesson_media/english/c1',
+        'mobile/assets/lesson_media/english/c2',
       ]) {
-        final fullPath = '$repoRoot/$deletedRel';
-        expect(File(fullPath).existsSync(), isFalse, reason: 'Deleted B2 file exists: $deletedRel');
-        expect(Directory(fullPath).existsSync(), isFalse, reason: 'Deleted B2 dir exists: $deletedRel');
+        final fullPath = '$repoRoot/$requiredRel';
+        final exists = File(fullPath).existsSync() || Directory(fullPath).existsSync();
+        expect(exists, isTrue, reason: 'Missing B2-C2 path: $requiredRel');
       }
 
       final placementMediaJson = readCanonicalJson('content/english/placement-media.json');
       final placementAudio = (placementMediaJson['audio'] as List<dynamic>)
           .map((e) => e as Map<String, dynamic>)
           .toList();
-      expect(placementAudio.length, 3);
+      expect(placementAudio.length, 6);
 
       final sources = <String>{};
       var wavCount = 0;
@@ -968,6 +1075,9 @@ void main() {
         a1MediaJson,
         a2MediaJson,
         b1MediaJson,
+        b2MediaJson,
+        c1MediaJson,
+        c2MediaJson,
       ]) {
         for (final item in (manifest['audio'] as List<dynamic>)) {
           final src = (item as Map<String, dynamic>)['canonicalSource'] as String;
@@ -980,23 +1090,23 @@ void main() {
           pngCount += 1;
         }
       }
-      expect(wavCount, 68);
-      expect(pngCount, 15);
-      expect(sources.length, 83);
+      expect(wavCount, 128);
+      expect(pngCount, 25);
+      expect(sources.length, 153);
       expect(sources, referencedMediaSources);
 
       final allDiskSources = <String>{
         ...sources,
         ...placementAudio.map((item) => item['canonicalSource'] as String),
       };
-      expect(allDiskSources.length, 86);
+      expect(allDiskSources.length, 159);
 
       for (final src in allDiskSources) {
         _assertDiskMediaAssetMatches(src, repoRoot);
       }
     });
 
-    test('enforces 1:1 placement parity across 12 A1-B1 questions, 3 WAVs, permutation, and non-collision', () {
+    test('enforces 1:1 placement parity across 24 A1-C2 questions, 6 WAVs, permutation, and non-collision', () {
       final repoRoot = resolveRepoRootPath();
       final placementJson = readCanonicalJson('content/english/placement-questions.json');
       final placementMediaJson = readCanonicalJson('content/english/placement-media.json');
@@ -1004,12 +1114,12 @@ void main() {
       expect(placementJson['schemaVersion'], 1);
       expect(placementJson['documentType'], 'placement_bank');
       expect(placementJson['courseId'], 'course_eng_01');
-      expect(_asStringList(placementJson['cefrRange']), ['A1', 'A2', 'B1']);
+      expect(_asStringList(placementJson['cefrRange']), ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
 
       final canonQuestions = (placementJson['questions'] as List<dynamic>)
           .map((e) => e as Map<String, dynamic>)
           .toList();
-      expect(canonQuestions.length, 12);
+      expect(canonQuestions.length, 24);
 
       expect(placementMediaJson['schemaVersion'], 1);
       expect(placementMediaJson['courseId'], 'course_eng_01');
@@ -1019,21 +1129,24 @@ void main() {
           .map((e) => e as Map<String, dynamic>)
           .toList();
       final canonPlacementImages = (placementMediaJson['images'] as List<dynamic>);
-      expect(canonPlacementAudio.length, 3);
+      expect(canonPlacementAudio.length, 6);
       expect(canonPlacementImages.length, 0);
 
       final audioById = <String, Map<String, dynamic>>{
         for (final entry in canonPlacementAudio) entry['id'] as String: entry,
       };
-      expect(audioById.length, 3);
+      expect(audioById.length, 6);
 
-      // Collect all 98 A1-B1 lesson question IDs and prompts to ensure zero collisions
+      // Collect all 184 A1-C2 lesson question IDs and prompts to ensure zero collisions
       final lessonQuestionIds = <String>{};
       final lessonPrompts = <String>{};
       for (final lesson in [
         ...a1LessonsData.values,
         ...a2LessonsData.values,
         ...b1LessonsData.values,
+        ...b2LessonsData.values,
+        ...c1LessonsData.values,
+        ...c2LessonsData.values,
       ]) {
         for (final step in lesson.steps) {
           final iq = step.interactiveQuestion;
@@ -1060,19 +1173,22 @@ void main() {
           }
         }
       }
-      expect(lessonQuestionIds.length, 98);
+      expect(lessonQuestionIds.length, 184);
 
       const expectedDifficultyByCefr = {
         'A1': 'easy',
         'A2': 'medium',
         'B1': 'hard',
+        'B2': 'hard',
+        'C1': 'hard',
+        'C2': 'hard',
       };
       final skillLevels = <String, Set<String>>{};
 
       final seedQuestions = placementQuestionsData['course_eng_01'];
       expect(seedQuestions, isNotNull);
-      expect(englishPlacementQuestionsRaw.length, 12);
-      expect(seedQuestions!.length, 12);
+      expect(englishPlacementQuestionsRaw.length, 24);
+      expect(seedQuestions!.length, 24);
 
       final permutedIndices = <int>{};
 
@@ -1082,8 +1198,7 @@ void main() {
         final seedQ = seedQuestions[i];
 
         final cefr = cq['cefrLevel'] as String?;
-        expect(['A1', 'A2', 'B1'].contains(cefr), isTrue);
-        expect(['B2', 'C1', 'C2'].contains(cefr), isFalse);
+        expect(['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].contains(cefr), isTrue);
         expect(cq['difficulty'], expectedDifficultyByCefr[cefr]);
         expect(cq['isPlacement'], isTrue);
         expect(cq['questionType'], 'multiple_choice');
@@ -1128,7 +1243,10 @@ void main() {
           expect(parsed, isNotNull);
           expect(parsed!.kind, LessonMediaKind.audio);
           expect(parsed.language, LessonMediaLanguage.en);
-          expect(parsed.provenance, 'local-system-speech');
+          final expectedProv = const {'A1', 'A2', 'B1'}.contains(cefr)
+              ? 'local-system-speech'
+              : 'local-edge-neural';
+          expect(parsed.provenance, expectedProv);
           expect(parsed.durationSeconds, greaterThan(0));
 
           final manifestEntry = audioById[mediaMap!['id']];
@@ -1169,7 +1287,7 @@ void main() {
         },
       );
       for (final levels in skillLevels.values) {
-        expect(levels, {'A1', 'A2', 'B1'});
+        expect(levels, {'A1', 'A2', 'B1', 'B2', 'C1', 'C2'});
       }
       expect(permutedIndices.length, greaterThanOrEqualTo(3));
 

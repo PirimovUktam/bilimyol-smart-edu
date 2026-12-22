@@ -4,7 +4,9 @@ import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_button.dart';
 import '../../domain/entities/lesson.dart';
-import 'computer_literacy_motion_widget.dart';
+import 'computer_literacy_simulator_resolver.dart';
+
+export 'computer_literacy_visual_widget.dart';
 
 typedef _ScenarioDecision = ({
   String id,
@@ -14,281 +16,9 @@ typedef _ScenarioDecision = ({
   Map<String, String> choices,
 });
 
-class ComputerLiteracyVisualWidget extends StatefulWidget {
-  const ComputerLiteracyVisualWidget({
-    required this.visual,
-    this.lessonId,
-    super.key,
-  });
-
-  final ComputerLessonVisual visual;
-  final String? lessonId;
-
-  @override
-  State<ComputerLiteracyVisualWidget> createState() =>
-      _ComputerLiteracyVisualWidgetState();
-}
-
-class _ComputerLiteracyVisualWidgetState
-    extends State<ComputerLiteracyVisualWidget> {
-  int _selected = 0;
-
-  @override
-  void didUpdateWidget(covariant ComputerLiteracyVisualWidget oldWidget) {
-    super.didUpdateWidget(oldWidget);
-    if (oldWidget.visual.title != widget.visual.title) _selected = 0;
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final c = AppSemanticColors.of(context);
-    final visual = widget.visual;
-    final isInteractive = !const {
-      'flow',
-      'hierarchy',
-      'spreadsheet',
-    }.contains(visual.kind);
-    final visualContent = visual.kind == 'flow'
-        ? _buildFlow(visual.labels, c)
-        : visual.kind == 'hierarchy'
-        ? _buildHierarchy(visual.labels, c)
-        : visual.kind == 'spreadsheet'
-        ? _buildSheet(visual.labels, c)
-        : _buildChoices(visual.labels, c);
-    final altText = visual.altText.trim();
-    final accessibleVisual = altText.isEmpty
-        ? visualContent
-        : Semantics(
-            key: const ValueKey('computer_literacy_visual_semantics'),
-            container: true,
-            label: altText,
-            image: !isInteractive,
-            excludeSemantics: !isInteractive,
-            explicitChildNodes: isInteractive,
-            child: visualContent,
-          );
-    return Card(
-      color: c.paper,
-      elevation: 0,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(16),
-        side: BorderSide(color: c.hairline),
-      ),
-      child: SingleChildScrollView(
-        child: Padding(
-          padding: const EdgeInsets.all(16),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                visual.title,
-                style: AppTypography.ui(
-                  fontSize: 16,
-                  fontWeight: FontWeight.w800,
-                  color: c.ink,
-                ),
-              ),
-              const SizedBox(height: 12),
-              accessibleVisual,
-              const SizedBox(height: 10),
-              Semantics(
-                liveRegion: true,
-                child: Text(
-                  visual.caption,
-                  style: AppTypography.ui(
-                    fontSize: 13,
-                    height: 1.45,
-                    color: c.slatefine,
-                  ),
-                ),
-              ),
-              if (widget.lessonId != null)
-                ComputerLiteracyMotionWidget(lessonId: widget.lessonId!),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-
-  Widget _buildFlow(List<String> labels, AppSemanticColors c) => Column(
-    children: [
-      for (var i = 0; i < labels.length; i++) ...[
-        Container(
-          width: double.infinity,
-          constraints: const BoxConstraints(minHeight: 48),
-          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-          decoration: BoxDecoration(
-            color: c.subtle,
-            borderRadius: BorderRadius.circular(12),
-          ),
-          child: Row(
-            children: [
-              CircleAvatar(
-                radius: 13,
-                backgroundColor: c.brand,
-                child: Text(
-                  '${i + 1}',
-                  style: AppTypography.ui(
-                    fontSize: 12,
-                    fontWeight: FontWeight.w800,
-                    color: c.paper,
-                  ),
-                ),
-              ),
-              const SizedBox(width: 10),
-              Expanded(
-                child: Text(
-                  labels[i],
-                  style: AppTypography.ui(
-                    fontSize: 13,
-                    fontWeight: FontWeight.w700,
-                    color: c.ink,
-                  ),
-                ),
-              ),
-            ],
-          ),
-        ),
-        if (i < labels.length - 1)
-          Icon(Icons.south_rounded, color: c.brand, size: 20),
-      ],
-    ],
-  );
-
-  Widget _buildHierarchy(List<String> labels, AppSemanticColors c) => Column(
-    children: [
-      for (var i = 0; i < labels.length; i++)
-        Padding(
-          padding: EdgeInsetsDirectional.only(
-            start: (i.clamp(0, 3) * 12).toDouble(),
-            bottom: 6,
-          ),
-          child: Container(
-            width: double.infinity,
-            constraints: const BoxConstraints(minHeight: 44),
-            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-            decoration: BoxDecoration(
-              color: c.subtle,
-              borderRadius: BorderRadius.circular(10),
-            ),
-            child: Row(
-              children: [
-                Icon(Icons.folder_outlined, color: c.brand, size: 18),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    labels[i],
-                    style: AppTypography.ui(
-                      fontSize: 13,
-                      fontWeight: FontWeight.w700,
-                      color: c.ink,
-                    ),
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ),
-    ],
-  );
-
-  Widget _buildSheet(List<String> labels, AppSemanticColors c) => Column(
-    children: [
-      for (var i = 0; i < labels.length; i++)
-        Container(
-          width: double.infinity,
-          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
-          decoration: BoxDecoration(
-            border: Border(bottom: BorderSide(color: c.hairline)),
-          ),
-          child: Row(
-            children: [
-              SizedBox(
-                width: 28,
-                child: Text(
-                  String.fromCharCode(65 + i),
-                  style: AppTypography.mono(fontSize: 11, color: c.slatefine),
-                ),
-              ),
-              Expanded(
-                child: Text(
-                  labels[i],
-                  style: AppTypography.ui(fontSize: 13, color: c.ink),
-                ),
-              ),
-              Text(
-                '${i + 1}',
-                style: AppTypography.mono(fontSize: 11, color: c.slatefine),
-              ),
-            ],
-          ),
-        ),
-    ],
-  );
-
-  Widget _buildChoices(List<String> labels, AppSemanticColors c) => Column(
-    children: [
-      for (var i = 0; i < labels.length; i++)
-        Padding(
-          padding: const EdgeInsets.only(bottom: 7),
-          child: OutlinedButton(
-            key: ValueKey('computer_visual_item_$i'),
-            onPressed: () => setState(() => _selected = i),
-            style: OutlinedButton.styleFrom(
-              minimumSize: const Size.fromHeight(48),
-              alignment: AlignmentDirectional.centerStart,
-              backgroundColor: _selected == i ? c.brandSoft : c.subtle,
-              side: BorderSide(color: _selected == i ? c.brand : c.hairline),
-              shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(12),
-              ),
-              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-            ),
-            child: Row(
-              children: [
-                Icon(
-                  widget.visual.kind == 'keyboard'
-                      ? Icons.keyboard_alt_outlined
-                      : Icons.memory_rounded,
-                  color: c.brand,
-                  size: 18,
-                ),
-                const SizedBox(width: 9),
-                Expanded(
-                  child: Text(
-                    labels[i],
-                    style: AppTypography.ui(
-                      fontSize: 13,
-                      fontWeight: FontWeight.w700,
-                      color: c.ink,
-                    ),
-                  ),
-                ),
-                if (_selected == i)
-                  Icon(
-                    Icons.check_circle_rounded,
-                    color: c.successText,
-                    size: 18,
-                  ),
-              ],
-            ),
-          ),
-        ),
-      if (labels.isNotEmpty)
-        Semantics(
-          liveRegion: true,
-          child: Text(
-            'Tanlandi: ${labels[_selected.clamp(0, labels.length - 1)]}',
-            style: AppTypography.ui(fontSize: 12, color: c.slatefine),
-          ),
-        ),
-    ],
-  );
-}
-
 class ComputerLiteracyPracticeWidget extends StatefulWidget {
   const ComputerLiteracyPracticeWidget({
+    this.lessonId,
     required this.activity,
     required this.uiLocale,
     required this.onCompleted,
@@ -296,6 +26,7 @@ class ComputerLiteracyPracticeWidget extends StatefulWidget {
     super.key,
   });
 
+  final String? lessonId;
   final ComputerLessonActivity activity;
   final String uiLocale;
   final VoidCallback onCompleted;
@@ -383,16 +114,21 @@ class _ComputerLiteracyPracticeWidgetState
     _seedKeyboardText();
   }
 
+  ComputerSimulatorVariant get _variant => resolveComputerSimulatorVariant(
+    lessonId: widget.lessonId,
+    activity: widget.activity,
+  );
+
   void _seedKeyboardText() {
-    final task = widget.activity.task.toLowerCase();
-    if (task.contains('bo‘sh joy qo‘shish')) {
-      _firstController.text = 'salomdunyo';
-    } else if (task.contains('matnni saqlang')) {
-      _firstController.text = 'Maktab loyihasi';
-    } else if (task.contains('takrorni tuzating')) {
-      _firstController.text = 'Bugun dars dars boshlandi';
-    } else {
-      _firstController.text = 'Kompyuter';
+    switch (_variant) {
+      case ComputerSimulatorVariant.keyboardBasics:
+        _firstController.text = 'salomdunyo';
+      case ComputerSimulatorVariant.keyboardShortcuts:
+        _firstController.text = 'Maktab loyihasi';
+      case ComputerSimulatorVariant.keyboardEditing:
+        _firstController.text = 'Bugun dars dars boshlandi';
+      default:
+        _firstController.text = 'Kompyuter';
     }
     _secondController.clear();
   }
@@ -400,7 +136,8 @@ class _ComputerLiteracyPracticeWidgetState
   @override
   void didUpdateWidget(covariant ComputerLiteracyPracticeWidget oldWidget) {
     super.didUpdateWidget(oldWidget);
-    if (oldWidget.activity.task != widget.activity.task ||
+    if (oldWidget.lessonId != widget.lessonId ||
+        oldWidget.activity.task != widget.activity.task ||
         oldWidget.activity.kind != widget.activity.kind) {
       _reset();
     }
@@ -960,39 +697,10 @@ class _ComputerLiteracyPracticeWidgetState
   );
 
   Widget _filesUi(AppSemanticColors c) {
-    final task = widget.activity.task.toLowerCase();
-    final create =
-        task.contains('papk') && (task.contains('tuz') || task.contains('yar'));
-    final restore = task.contains('tikla') || task.contains('qaytaring');
-    final delete =
-        task.contains('o‘chir') ||
-        task.contains("o'chir") ||
-        task.contains('savat') ||
-        task.contains('recycle bin');
-    final rename = task.contains('nomini') || task.contains('nomlang');
-    final copy = task.contains('nusxa') || task.contains('zaxira');
-    final zip = task.contains('zip') || task.contains('arxiv');
-    final find = task.contains('topib') || task.contains('qaysi papkada');
-    final operations = <String>[
-      if (create) 'create',
-      if (rename) 'rename',
-      if (copy) 'copy',
-      if (find) 'find',
-      if (delete && restore) ...['delete', 'restore'],
-      if (zip) 'zip',
-      if (!create &&
-          !rename &&
-          !copy &&
-          !find &&
-          !(delete && restore) &&
-          !delete &&
-          !restore &&
-          !zip)
-        'move',
-      if (delete && !restore) 'delete',
-      if (restore && !delete) 'restore',
-    ];
-    if (operations.isEmpty) operations.add('move');
+    final operations = resolveFileOperations(
+      _variant,
+      widget.activity.task.toLowerCase(),
+    );
     final operationIndex = _fileActionsDone.length.clamp(
       0,
       operations.length - 1,
@@ -1193,6 +901,7 @@ class _ComputerLiteracyPracticeWidgetState
 
   Widget _body(AppSemanticColors c) {
     final activity = widget.activity;
+    final variant = _variant;
     switch (activity.kind) {
       case 'mouse':
         return Column(
@@ -1323,14 +1032,13 @@ class _ComputerLiteracyPracticeWidgetState
           ],
         );
       case 'keyboard':
-        final keyboardTask = widget.activity.task.toLowerCase();
-        if (keyboardTask.contains('bo‘sh joy qo‘shish')) {
+        if (variant == ComputerSimulatorVariant.keyboardBasics) {
           return _keyboardBasicsUi(c);
         }
-        if (keyboardTask.contains('matnni saqlang')) {
+        if (variant == ComputerSimulatorVariant.keyboardShortcuts) {
           return _keyboardShortcutsUi(c);
         }
-        if (keyboardTask.contains('takrorni tuzating')) {
+        if (variant == ComputerSimulatorVariant.keyboardEditing) {
           return _keyboardEditingUi(c);
         }
         return Column(
@@ -1471,12 +1179,17 @@ class _ComputerLiteracyPracticeWidgetState
         );
       case 'spreadsheet':
         final task = activity.task.toLowerCase();
-        final chartTask = task.contains('diagram');
+        final chartTask =
+            variant == ComputerSimulatorVariant.spreadsheetSortFilterChart;
         final entryTask =
-            task.contains('xarajatlar ro‘yxati') ||
-            task.contains('xarajatlar ro\'yxati');
-        final rowCount = task.contains('besh') || task.contains('5 ta') ? 5 : 3;
-        if (task.contains('o‘rtacha xarajat')) {
+            variant == ComputerSimulatorVariant.spreadsheetExpenseEntry3;
+        final rowCount =
+            variant == ComputerSimulatorVariant.spreadsheetSumAverage5 ||
+                task.contains('besh') ||
+                task.contains('5 ta')
+            ? 5
+            : 3;
+        if (variant == ComputerSimulatorVariant.spreadsheetSumAverage5) {
           final amounts = _expenseControllers
               .map((controller) => int.tryParse(controller.text.trim()))
               .toList(growable: false);
@@ -1769,8 +1482,7 @@ class _ComputerLiteracyPracticeWidgetState
           ],
         );
       case 'document':
-        final documentTask = activity.task.toLowerCase();
-        if (documentTask.contains('uch qatorli jadval')) {
+        if (variant == ComputerSimulatorVariant.documentSectionsAndTable) {
           final rows = _secondController.text
               .split('\n')
               .where((line) => line.trim().isNotEmpty)
@@ -1836,7 +1548,7 @@ class _ComputerLiteracyPracticeWidgetState
             ],
           );
         }
-        if (documentTask.contains('pdf ga eksport')) {
+        if (variant == ComputerSimulatorVariant.documentPreviewPdfExport) {
           final pageCount = (_secondController.text.length / 500).ceil().clamp(
             1,
             99,
@@ -1956,8 +1668,9 @@ class _ComputerLiteracyPracticeWidgetState
           ],
         );
       case 'email':
-        final emailTask = activity.task.toLowerCase();
-        if (emailTask.contains('inbox')) {
+        final isPdfArchiveReport =
+            variant == ComputerSimulatorVariant.emailComposePdfArchiveReport;
+        if (variant == ComputerSimulatorVariant.emailInboxTriage) {
           return Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -2001,12 +1714,12 @@ class _ComputerLiteracyPracticeWidgetState
               onChanged: (value) =>
                   setState(() => _attachment = value ?? false),
               title: Text(
-                emailTask.contains('1 mb')
+                isPdfArchiveReport
                     ? 'Hajmi 1 MB dan kichik PDF ni biriktirish'
                     : 'Virtual Matn.docx faylini biriktirish',
               ),
             ),
-            if (emailTask.contains('arxivlab')) ...[
+            if (isPdfArchiveReport) ...[
               CheckboxListTile(
                 contentPadding: EdgeInsets.zero,
                 value: _checked.contains('archive'),
@@ -2038,7 +1751,7 @@ class _ComputerLiteracyPracticeWidgetState
                   _firstController.text.trim().isNotEmpty &&
                       _secondController.text.trim().isNotEmpty &&
                       _attachment &&
-                      (!emailTask.contains('arxivlab') ||
+                      (!isPdfArchiveReport ||
                           _checked.containsAll({'archive', 'report'}))
                   ? _finish
                   : null,
@@ -2051,7 +1764,7 @@ class _ComputerLiteracyPracticeWidgetState
           ],
         );
       case 'sharing':
-        if (activity.task.toLowerCase().contains('uch guruhdosh')) {
+        if (variant == ComputerSimulatorVariant.sharingGroupRoles) {
           const recipients = <String, String>{
             'guruhdosh1': 'Tahrir · Editor',
             'guruhdosh2': 'Tahrir · Editor',
@@ -2140,8 +1853,7 @@ class _ComputerLiteracyPracticeWidgetState
           ],
         );
       case 'phishing':
-        final phishingTask = activity.task.toLowerCase();
-        if (phishingTask.contains('stipendiya')) {
+        if (variant == ComputerSimulatorVariant.phishingScholarshipReport) {
           return Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -2228,9 +1940,7 @@ class _ComputerLiteracyPracticeWidgetState
           ],
         );
       case 'security':
-        final securityTask = activity.task.toLowerCase();
-        if (securityTask.contains('kontaktlar') ||
-            securityTask.contains('joylashuv')) {
+        if (variant == ComputerSimulatorVariant.securityAppPermissions) {
           return Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -2257,7 +1967,7 @@ class _ComputerLiteracyPracticeWidgetState
             ],
           );
         }
-        if (securityTask.contains('tashqi disk')) {
+        if (variant == ComputerSimulatorVariant.securityBackupAndWindowsSecurity) {
           const items = [
             'Muhim dars faylini ruxsatli tashqi diskka nusxalash',
             'Windows Security holatini ko‘rish',
@@ -2286,7 +1996,7 @@ class _ComputerLiteracyPracticeWidgetState
             ],
           );
         }
-        if (securityTask.contains('31-dekabrgacha')) {
+        if (variant == ComputerSimulatorVariant.securityAiPrivacyVerify) {
           return Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -2371,8 +2081,7 @@ class _ComputerLiteracyPracticeWidgetState
           ],
         );
       case 'troubleshooting':
-        final task = activity.task.toLowerCase();
-        if (task.contains('router simlarini')) {
+        if (variant == ComputerSimulatorVariant.troubleshootingNetworkOutage) {
           const decisions = <_ScenarioDecision>[
             (
               id: 'network_scope',
@@ -2395,7 +2104,7 @@ class _ComputerLiteracyPracticeWidgetState
             decisions: decisions,
           );
         }
-        if (task.contains('brauzer javob bermayapti')) {
+        if (variant == ComputerSimulatorVariant.troubleshootingBrowserFreeze) {
           const decisions = <_ScenarioDecision>[
             (
               id: 'browser_wait',
@@ -2431,7 +2140,7 @@ class _ComputerLiteracyPracticeWidgetState
             decisions: decisions,
           );
         }
-        if (task.contains('muharriri 30 soniyadan')) {
+        if (variant == ComputerSimulatorVariant.troubleshootingEditorFreeze) {
           const decisions = <_ScenarioDecision>[
             (
               id: 'editor_wait',
@@ -2465,7 +2174,7 @@ class _ComputerLiteracyPracticeWidgetState
             decisions: decisions,
           );
         }
-        if (task.contains('bluetooth')) {
+        if (variant == ComputerSimulatorVariant.troubleshootingBluetoothAudio) {
           const decisions = <_ScenarioDecision>[
             (
               id: 'sound_output',
@@ -2488,7 +2197,7 @@ class _ComputerLiteracyPracticeWidgetState
             decisions: decisions,
           );
         }
-        if (task.contains('diskda joy kam')) {
+        if (variant == ComputerSimulatorVariant.troubleshootingDiskUpdatePrinter) {
           const decisions = <_ScenarioDecision>[
             (
               id: 'update_wait',
@@ -2566,8 +2275,7 @@ class _ComputerLiteracyPracticeWidgetState
           ],
         );
       case 'browser':
-        final browserTask = activity.task.toLowerCase();
-        if (browserTask.contains('bir tabda')) {
+        if (variant == ComputerSimulatorVariant.browserTabsAndSignOut) {
           const choices = {
             'school': 'Maktab sayti',
             'dictionary': 'Lug‘at',
@@ -2616,7 +2324,7 @@ class _ComputerLiteracyPracticeWidgetState
             decisions: decisions,
           );
         }
-        if (browserTask.contains('mybank.uz')) {
+        if (variant == ComputerSimulatorVariant.browserVerifyDomain) {
           const decisions = <_ScenarioDecision>[
             (
               id: 'url_unverified',
@@ -2650,7 +2358,7 @@ class _ComputerLiteracyPracticeWidgetState
             decisions: decisions,
           );
         }
-        if (browserTask.contains('pdf topshiriq')) {
+        if (variant == ComputerSimulatorVariant.browserDownloadUpload) {
           const decisions = <_ScenarioDecision>[
             (
               id: 'file_download',
@@ -2740,8 +2448,7 @@ class _ComputerLiteracyPracticeWidgetState
           ],
         );
       case 'apps':
-        final appTask = activity.task.toLowerCase();
-        if (appTask.contains('ariza tayyorlash')) {
+        if (variant == ComputerSimulatorVariant.appsChooseForTask) {
           const decisions = <_ScenarioDecision>[
             (
               id: 'app_writer',
@@ -2785,7 +2492,7 @@ class _ComputerLiteracyPracticeWidgetState
             decisions: decisions,
           );
         }
-        if (appTask.contains('store ilovasini yangilash')) {
+        if (variant == ComputerSimulatorVariant.appsUpdateAndRemove) {
           const choices = {
             'store': 'Microsoft Store > Library / Kutubxona',
             'windows': 'Settings > Windows Update',
@@ -2822,7 +2529,7 @@ class _ComputerLiteracyPracticeWidgetState
             decisions: decisions,
           );
         }
-        if (appTask.contains('suratga oling')) {
+        if (variant == ComputerSimulatorVariant.appsScreenshotAndPrint) {
           const decisions = <_ScenarioDecision>[
             (
               id: 'screenshot_area',
@@ -2869,7 +2576,7 @@ class _ComputerLiteracyPracticeWidgetState
             decisions: decisions,
           );
         }
-        if (appTask.contains('free-download')) {
+        if (variant == ComputerSimulatorVariant.appsRankSources) {
           const decisions = <_ScenarioDecision>[
             (
               id: 'install_store',
@@ -2974,9 +2681,9 @@ class _ComputerLiteracyPracticeWidgetState
           ],
         );
       case 'orientation':
-        final task = widget.activity.task.toLowerCase();
-        if (task.contains('guruhlang')) {
-          if (task.contains('mikrofon')) {
+        if (variant == ComputerSimulatorVariant.orientationInputOutputGrouping ||
+            variant == ComputerSimulatorVariant.orientationHardwareSoftwareGrouping) {
+          if (variant == ComputerSimulatorVariant.orientationInputOutputGrouping) {
             const decisions = <_ScenarioDecision>[
               (
                 id: 'device_keyboard',
@@ -3114,7 +2821,7 @@ class _ComputerLiteracyPracticeWidgetState
             decisions: decisions,
           );
         }
-        if (task.contains('haftada uch joyda') || task.contains('noutbuk')) {
+        if (variant == ComputerSimulatorVariant.orientationDeviceChoice) {
           return Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -3139,7 +2846,7 @@ class _ComputerLiteracyPracticeWidgetState
             ],
           );
         }
-        if (task.contains('suyuqlik')) {
+        if (variant == ComputerSimulatorVariant.orientationSafety) {
           const correct = 'Suyuqlikni uzoqlashtirish → saqlash → Shut down';
           return Column(
             crossAxisAlignment: CrossAxisAlignment.start,

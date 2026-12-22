@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_button.dart';
+import '../../core/widgets/math_text.dart';
 import '../../domain/entities/lesson.dart';
 
 class PhysicsSliderSpecDart {
@@ -4149,10 +4150,11 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
                     ),
                   ),
                   const SizedBox(height: 4),
-                  Text(
+                  MathText(
                     lab.formulaLatex,
+                    displayOnly: true,
                     style: AppTypography.mono(
-                      fontSize: 13,
+                      fontSize: 14,
                       fontWeight: FontWeight.w700,
                       color: c.ink,
                     ),
@@ -4187,7 +4189,7 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
                   for (final (stepIdx, instruction) in lab.instructions.indexed)
                     Padding(
                       padding: const EdgeInsets.only(bottom: 4),
-                      child: Text(
+                      child: MathText(
                         '${stepIdx + 1}. $instruction',
                         style: AppTypography.ui(
                           fontSize: 12,
@@ -4221,7 +4223,7 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
                   ),
                 ),
                 const SizedBox(height: 6),
-                Text(
+                MathText(
                   lab.predictionPrompt,
                   style: AppTypography.ui(
                     fontSize: 13,
@@ -4255,7 +4257,7 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
                                 : c.hairline,
                           ),
                         ),
-                        child: Text(
+                        child: MathText(
                           opt,
                           style: AppTypography.ui(
                             fontSize: 13,
@@ -4270,7 +4272,7 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
                   ),
                 if (_selectedPrediction != null) ...[
                   const SizedBox(height: 6),
-                  Text(
+                  MathText(
                     _selectedPrediction == lab.correctPredictionIndex
                         ? 'Gipoteza to‘g‘ri! ${lab.predictionExplanation}'
                         : 'Tajribada tekshiramiz: ${lab.predictionExplanation}',
@@ -4564,7 +4566,7 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
               color: const Color(0xFF10B981).withValues(alpha: 0.08),
               borderRadius: BorderRadius.circular(12),
             ),
-            child: Text(
+            child: MathText(
               'Xulosa: ${lab.conclusion}',
               style: AppTypography.ui(
                 fontSize: 13,

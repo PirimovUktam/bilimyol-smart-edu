@@ -14,6 +14,7 @@ import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/friendly_error_state.dart';
+import '../../core/widgets/math_text.dart';
 import '../../data/services/i_ai_tutor_service.dart';
 import '../../domain/assessment/tys_scoring.dart';
 import '../../domain/entities/course.dart';
@@ -517,6 +518,42 @@ class _InteractiveLessonScreenState
                           ),
                           const SizedBox(height: 6),
                         ],
+                        if (isRu && lesson.translationSource == 'ai') ...[
+                          Container(
+                            key: const Key('ai_translation_badge'),
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 10,
+                              vertical: 4,
+                            ),
+                            decoration: BoxDecoration(
+                              color: c.brandSoft,
+                              borderRadius: BorderRadius.circular(999),
+                              border: Border.all(
+                                color: c.brand.withValues(alpha: 0.35),
+                              ),
+                            ),
+                            child: Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Icon(
+                                  Icons.auto_awesome_rounded,
+                                  size: 13,
+                                  color: c.brand,
+                                ),
+                                const SizedBox(width: 5),
+                                Text(
+                                  'AI-перевод',
+                                  style: AppTypography.ui(
+                                    fontSize: 11.5,
+                                    fontWeight: FontWeight.w700,
+                                    color: c.brand,
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                          const SizedBox(height: 8),
+                        ],
                         if (lesson.courseId == 'course_turkish_01') ...[
                           Wrap(
                             spacing: 6,
@@ -566,7 +603,7 @@ class _InteractiveLessonScreenState
                         const SizedBox(height: 14),
 
                         // Content text
-                        Text(
+                        MathText(
                           currentStep.localizedContent(lang),
                           style: AppTypography.ui(
                             fontSize: 15,
@@ -600,7 +637,7 @@ class _InteractiveLessonScreenState
                                           ),
                                           const SizedBox(width: 8),
                                           Expanded(
-                                            child: Text(
+                                            child: MathText(
                                               note,
                                               style: AppTypography.ui(
                                                 fontSize: 13,
@@ -631,7 +668,7 @@ class _InteractiveLessonScreenState
                             child: Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                Text(
+                                MathText(
                                   currentStep.formulaData!.description,
                                   style: AppTypography.ui(
                                     fontSize: 13,
@@ -653,10 +690,10 @@ class _InteractiveLessonScreenState
                                       color: c.brand.withValues(alpha: 0.3),
                                     ),
                                   ),
-                                  child: Text(
+                                  child: MathText(
                                     currentStep.formulaData!.latex,
+                                    displayOnly: true,
                                     textAlign: TextAlign.center,
-                                    softWrap: true,
                                     style: AppTypography.mono(
                                       fontSize: 17,
                                       fontWeight: FontWeight.w800,
@@ -668,7 +705,7 @@ class _InteractiveLessonScreenState
                                 ...currentStep.formulaData!.variables.map((v) {
                                   return Padding(
                                     padding: const EdgeInsets.only(bottom: 4),
-                                    child: Text(
+                                    child: MathText(
                                       '• ${v['symbol']}: ${v['meaning']}',
                                       style: AppTypography.ui(
                                         fontSize: 12.5,
@@ -699,6 +736,7 @@ class _InteractiveLessonScreenState
                             key: ValueKey(
                               'computer_activity_${lesson.id}_${currentStep.id}',
                             ),
+                            lessonId: lesson.id,
                             activity: currentStep.computerActivity!,
                             uiLocale: lang,
                             onCompleted: () => ref
@@ -774,11 +812,23 @@ class _InteractiveLessonScreenState
                           ),
                           const SizedBox(height: 16),
                         ],
+                        if (currentStep.turkishVocabBank != null) ...[
+                          TurkishVocabBankWidget(
+                            key: ValueKey(
+                              'turkish_vocab_${lesson.id}_${currentStep.id}',
+                            ),
+                            bank: currentStep.turkishVocabBank!,
+                            isRu: lang == 'ru',
+                          ),
+                          const SizedBox(height: 16),
+                        ],
 
                         // Visual model: Math function graph
                         if (currentStep.visualModelData?.type ==
                             'function_graph') ...[
-                          const MathFunctionGraphWidget(),
+                          MathFunctionGraphWidget(
+                            visualModelData: currentStep.visualModelData,
+                          ),
                           const SizedBox(height: 16),
                         ],
 
@@ -887,12 +937,12 @@ class _InteractiveLessonScreenState
                           ((q.isSelfAssessed &&
                                   lessonState.answerResult!.isCorrect) ||
                               (!q.isSelfAssessed &&
-                                  lesson.id == 'lesson_tr_tys_99') ||
+                                  isTurkishTysMock(lesson)) ||
                               (lesson.requiresMastery &&
                                   lesson.alternateExercise == null));
                       final wrongRevealNonMastery =
                           !lesson.requiresMastery &&
-                          lesson.id != 'lesson_tr_tys_99' &&
+                          !isTurkishTysMock(lesson) &&
                           lessonState.answerResult != null &&
                           !lessonState.answerResult!.isCorrect;
                       final quizCtaDisabled =
@@ -1193,7 +1243,7 @@ class _InteractiveLessonScreenState
               ),
             ),
           ],
-          Text(
+          MathText(
             question.localizedText(lang),
             style: AppTypography.ui(
               fontSize: 15.5,
@@ -1214,8 +1264,9 @@ class _InteractiveLessonScreenState
                 borderRadius: BorderRadius.circular(10),
                 border: Border.all(color: c.brand.withValues(alpha: 0.25)),
               ),
-              child: Text(
+              child: MathText(
                 question.formulaLatex!,
+                displayOnly: true,
                 style: AppTypography.mono(
                   fontSize: 13,
                   fontWeight: FontWeight.w700,
@@ -1606,7 +1657,7 @@ class _InteractiveLessonScreenState
                                     const SizedBox(width: 12),
                                   if (opt != _optionLabel(idx))
                                     Expanded(
-                                      child: Text(
+                                      child: MathText(
                                         opt,
                                         style: AppTypography.ui(
                                           fontSize: 14.5,
@@ -2074,7 +2125,7 @@ class _InteractiveLessonScreenState
             ],
             if (wrongFeedback != null) ...[
               const SizedBox(height: 6),
-              Text(
+              MathText(
                 wrongFeedback,
                 style: AppTypography.ui(
                   fontSize: 12.5,
@@ -2087,7 +2138,7 @@ class _InteractiveLessonScreenState
             if (explanation.trim().isNotEmpty &&
                 explanation != wrongFeedback) ...[
               const SizedBox(height: 6),
-              Text(
+              MathText(
                 explanation,
                 style: AppTypography.ui(
                   fontSize: 12.5,
@@ -2423,7 +2474,7 @@ class _InteractiveLessonScreenState
         .whereType<Question>()
         .toList(growable: false);
 
-    if (lesson.id == 'lesson_tr_tys_99') {
+    if (isTurkishTysMock(lesson)) {
       final readingQs = questions
           .where((q) => q.skillDomain == 'reading')
           .toList(growable: false);

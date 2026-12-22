@@ -180,6 +180,19 @@ serve(async (req: Request) => {
     const { data: { user } } = await service.auth.getUser(token);
     if (!user) throw new TutorHttpError(401, "Sessiya tugagan. Qayta kiring.");
 
+    const { data: callerProfile, error: callerProfileError } = await service
+      .from("profiles")
+      .select("account_status")
+      .eq("id", user.id)
+      .maybeSingle();
+    if (callerProfileError) throw callerProfileError;
+    if (!callerProfile || callerProfile.account_status !== "active") {
+      throw new TutorHttpError(
+        403,
+        "Hisobingiz vaqtinça töxtatilgan. Ma’muriyat bilan boğlaning. / Ваш аккаунт временно приостановлен. Обратитесь в администрацию.",
+      );
+    }
+
     const payload = await readPayload(req);
     const action = payload.action ?? "diagnose_mistake";
     if (typeof action !== "string" || ![
@@ -192,11 +205,23 @@ serve(async (req: Request) => {
         throw new TutorHttpError(400, "Fan, mavzu yoki savol identifikatori notöğri.");
       }
     }
-    if (action === "askTutor" && !isText(payload.message)) {
-      throw new TutorHttpError(400, "Savol 1 dan 4000 tagaça belgi bölişi kerak.");
+    if (action === "askTutor") {
+      if (!isText(payload.message)) {
+        throw new TutorHttpError(400, "Savol 1 dan 4000 tagaça belgi bölişi kerak.");
+      }
+      const history = payload.history ?? [];
+      if (!Array.isArray(history) || history.length > 6 || history.some((entry) =>
+        !entry || (entry.sender !== "user" && entry.sender !== "ai") || !isText(entry.text) || entry.text.length > 800
+      )) {
+        throw new TutorHttpError(400, "Suhbat tarixi formati notöğri.");
+      }
+      if (!geminiApiKey) throw new TutorHttpError(503, "Yölçi AI xizmati hozirça sozlanmagan.");
     }
     if (action !== "askTutor" && (!isId(payload.courseId) || !isId(payload.skillId))) {
       throw new TutorHttpError(400, "Fan va mavzuni körsating.");
+    }
+    if (action === "diagnose_mistake" && !isId(payload.questionId)) {
+      throw new TutorHttpError(400, "Savol identifikatori kerak.");
     }
     if (isMathDraftGeneration(payload.courseId, action)) {
       throw new TutorHttpError(422, "Matematika maşqlarini ta’lim yölidan oçing. Yölçi AI şu darsdagi tuşunçani tuşuntira oladi.");
@@ -218,7 +243,6 @@ serve(async (req: Request) => {
     if (action === "askTutor") {
       result = await handleAskTutor(payload as unknown as AskTutorRequest, learner, user.id, geminiApiKey);
     } else if (action === "diagnose_mistake") {
-      if (!isId(payload.questionId)) throw new TutorHttpError(400, "Savol identifikatori kerak.");
       const { data: context, error } = await service.rpc("tutor_mistake_context", {
         p_user_id: user.id,
         p_course_id: payload.courseId,
@@ -1164,7 +1188,7 @@ When writing Uzbek, apply O‘/o‘ → Ö/ö, G‘/g‘ → Ğ/ğ, Sh/sh → Ş
   let candidates = buildProviderChain(apiKey);
   const deadline = accept ? Date.now() + 24000 : null;
   if (accept) {
-    // OpenCode's free chat tier is restricted to OpenCode clients.
+    // Prefer low-latency Google chat models when configured, then fall back to all non-Gemini providers (including OpenCode -free models).
     const google = candidates.find(({ kind }) => kind === "gemini");
     const preferred = Deno.env.get("GEMINI_CHAT_MODEL")?.trim() || "gemini-3.5-flash-lite";
     const googleModels = [...new Set([preferred, "gemini-3.1-flash-lite"])];
@@ -1174,7 +1198,7 @@ When writing Uzbek, apply O‘/o‘ → Ö/ö, G‘/g‘ → Ğ/ğ, Sh/sh → Ş
         model,
         url: `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`,
       })) : []),
-      ...candidates.filter(({ kind, model }) => kind !== "gemini" && !model.endsWith("-free")),
+      ...candidates.filter(({ kind }) => kind !== "gemini"),
     ];
   }
   for (const candidate of candidates) {
@@ -1242,6 +1266,9 @@ const FALLBACK_CORRECT_INDEX: Record<string, number> = {
   q_fallback_it_1: 0,
   q_fallback_it_2: 0,
   q_fallback_it_3: 0,
+  q_fallback_cl_1: 0,
+  q_fallback_cl_2: 1,
+  q_fallback_cl_3: 2,
   q_fallback_logic_1: 2,
   q_fallback_logic_2: 0,
   q_fallback_logic_3: 0,
@@ -1530,6 +1557,91 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
     };
   }
 
+  if (courseId === "course_computer_literacy_01") {
+    return {
+      lessonId: `lesson_fallback_${skillId}`,
+      courseId,
+      skillId,
+      topic,
+      level: "intermediate",
+      difficulty,
+      title: `${topic || "Kompyuter savodxonligi"} böyiça amaliy dars`,
+      summary: "Fayllarni tartibli boşqariş, Windows klaviatura yorliqlari va raqamli xavfsizlik asoslari.",
+      objective: "Kundalik kompyuter amallarini tez, xavfsiz va töğri tartibda bajariş.",
+      estimatedMinutes: 12,
+      steps: [
+        {
+          id: "step_1",
+          stepNumber: 1,
+          type: "concept",
+          title: "Fayl, papka va kengaytmalar",
+          content: "Fayl — hujjat, rasm yoki jadval kabi alohida ma’lumot birligi. Papka esa fayllarni guruhlaş uçun işlatiladi. Fayl nomidagi oxirgi kengaytma (.docx, .xlsx, .pdf) uning turini körsatadi.",
+          highlightNotes: ["Fayllarga tuşunarli nom bering", "Muhim hujjatlarning zaxira nusxasini saqlang"],
+        },
+        {
+          id: "step_2",
+          stepNumber: 2,
+          type: "concept",
+          title: "Tezkor klaviatura yorliqlari",
+          content: "Windows tizimida Ctrl+C belgilangan matn yoki fayldan nusxa oladi, Ctrl+V uni yangi joyga qöyadi, Ctrl+Z esa oxirgi amalni bekor qiladi.",
+        },
+        {
+          id: "step_3",
+          stepNumber: 3,
+          type: "concept",
+          title: "Parol va fişingdan himoya",
+          content: "Har bir hisob uçun uzun va noyob parol tanlang, ikki bosqiçli tasdiqlaşni (MFA) yoqing va şubhali havolalarni oçmaşdan avval domenni tekşiring.",
+        },
+        {
+          id: "step_4",
+          stepNumber: 4,
+          type: "interactive_question",
+          title: "Özlaştirişni tekşiriş",
+          content: "Kompyuter savodxonligi böyiça quyidagi amaliy savollarga javob bering.",
+        },
+      ],
+      questions: [
+        {
+          id: "q_fallback_cl_1",
+          courseId,
+          skillId,
+          text: "Qaysi fayl kengaytmasi elektron jadval (Excel) hujjatini bildiradi?",
+          formulaLatex: null,
+          options: [".xlsx", ".mp3", ".jpg", ".exe"],
+          difficulty,
+          isAiGenerated: false,
+        },
+        {
+          id: "q_fallback_cl_2",
+          courseId,
+          skillId,
+          text: "Windows tizimida belgilangan matndan nusxa oliş (Copy) uçun qaysi klaviatura yorliği işlatiladi?",
+          formulaLatex: null,
+          options: ["Ctrl + X", "Ctrl + C", "Ctrl + Z", "Alt + F4"],
+          difficulty,
+          isAiGenerated: false,
+        },
+        {
+          id: "q_fallback_cl_3",
+          courseId,
+          skillId,
+          text: "Şubhali xatda parolingizni söragan havola kelsa, eng xavfsiz harakat qaysi?",
+          formulaLatex: null,
+          options: [
+            "Havolani oçib parolni darhol kiritiş",
+            "Xatni barça döstlarga tarqatiş",
+            "Havolani bosmasdan yuboruvçi va rasmiy domenni mustaqil tekşiriş",
+            "Antivirusni öçirib faylni yuklab oliş",
+          ],
+          difficulty,
+          isAiGenerated: false,
+        },
+      ],
+      isAiGenerated: false,
+      isDeterministicFallback: true,
+    };
+  }
+
   if (courseId === "course_logic") {
     return {
       lessonId: `lesson_fallback_${skillId}`,
@@ -1710,6 +1822,7 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
 
 
 const FALLBACK_QUESTION_CORRECT_INDEX: Record<string, number> = {
+  course_computer_literacy_01: 1,
   course_eng_01: 0,
   course_logic: 2,
   course_math_01: 0,
@@ -1770,6 +1883,13 @@ function getDeterministicQuestionFallback(courseId: string, skillId: string, dif
 
   // Subject-scoped deterministic fallback — must match the requested course.
   switch (courseId) {
+    case "course_computer_literacy_01":
+      return {
+        ...base,
+        text: "Windows operatsion tizimida belgilangan matnni nusxalaş (Copy) uçun qaysi klaviatura yorliği işlatiladi?",
+        formulaLatex: null,
+        options: ["Ctrl + X", "Ctrl + C", "Ctrl + Z", "Alt + F4"],
+      };
     case "course_eng_01":
       return {
         ...base,

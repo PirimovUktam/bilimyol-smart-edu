@@ -39,5 +39,18 @@ export function permuteQuestionOptions<T extends Question>(question: T): T {
   const remaining = question.options.filter((_, index) => index !== current);
   remaining.splice(target, 0, correctOption);
 
-  return { ...question, options: remaining, correctIndex: target };
+  let optionsRu = question.optionsRu;
+  if (Array.isArray(question.optionsRu) && question.optionsRu.length === total) {
+    const correctOptionRu = question.optionsRu[current];
+    const remainingRu = question.optionsRu.filter((_, index) => index !== current);
+    remainingRu.splice(target, 0, correctOptionRu);
+    optionsRu = remainingRu;
+  }
+
+  return {
+    ...question,
+    options: remaining,
+    ...(optionsRu ? { optionsRu } : {}),
+    correctIndex: target,
+  };
 }

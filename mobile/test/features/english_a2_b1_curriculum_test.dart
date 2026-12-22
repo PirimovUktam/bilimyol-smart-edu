@@ -21,6 +21,12 @@ import 'package:bilimyol_mobile/data/datasources/english/a2_lessons_data.dart';
 import 'package:bilimyol_mobile/data/datasources/english/a2_roadmap_data.dart';
 import 'package:bilimyol_mobile/data/datasources/english/b1_lessons_data.dart';
 import 'package:bilimyol_mobile/data/datasources/english/b1_roadmap_data.dart';
+import 'package:bilimyol_mobile/data/datasources/english/b2_lessons_data.dart';
+import 'package:bilimyol_mobile/data/datasources/english/b2_roadmap_data.dart';
+import 'package:bilimyol_mobile/data/datasources/english/c1_lessons_data.dart';
+import 'package:bilimyol_mobile/data/datasources/english/c1_roadmap_data.dart';
+import 'package:bilimyol_mobile/data/datasources/english/c2_lessons_data.dart';
+import 'package:bilimyol_mobile/data/datasources/english/c2_roadmap_data.dart';
 import 'package:bilimyol_mobile/data/datasources/lessons_data.dart';
 import 'package:bilimyol_mobile/data/datasources/roadmaps_data.dart';
 import 'package:bilimyol_mobile/data/repositories/in_memory_learner_repository.dart';
@@ -93,32 +99,44 @@ void main() {
   GoogleFonts.config.allowRuntimeFetching = false;
 
   group('M3.4 English A2 & B1 Curriculum Wiring & Verification', () {
-    test('combined A1+A2+B1 counts, order, entry point, and 9 QuestionModes', () {
+    test('combined A1-C2 counts, order, entry point, and 9 QuestionModes', () {
       expect(a1LessonsData.length, 17);
       expect(a2LessonsData.length, 8);
       expect(b1LessonsData.length, 8);
+      expect(b2LessonsData.length, 8);
+      expect(c1LessonsData.length, 6);
+      expect(c2LessonsData.length, 6);
       expect(a1AllFlashcards.length, 17);
       expect(a2AllFlashcards.length, 16);
       expect(b1AllFlashcards.length, 16);
+      expect(b2AllFlashcards.length, 16);
+      expect(c1AllFlashcards.length, 12);
+      expect(c2AllFlashcards.length, 12);
 
       final engCourse = seedCourses.firstWhere((c) => c.id == 'course_eng_01');
       expect(engCourse.lessons.first, 'lesson_eng_listening_01');
-      expect(engCourse.lessons.length, 33);
-      expect(engCourse.lessons.toSet().length, 33);
+      expect(engCourse.lessons.length, 53);
+      expect(engCourse.lessons.toSet().length, 53);
       for (final id in [
         ...a1LessonsData.keys,
         ...a2LessonsData.keys,
         ...b1LessonsData.keys,
+        ...b2LessonsData.keys,
+        ...c1LessonsData.keys,
+        ...c2LessonsData.keys,
       ]) {
         expect(engCourse.lessons, contains(id));
         expect(seedLessons[id], isNotNull, reason: 'Missing $id in seedLessons');
       }
 
       final engNodes = seedRoadmapNodes['course_eng_01']!;
-      expect(engNodes.length, 31);
+      expect(engNodes.length, 51);
       expect(a1RoadmapNodes.length, 15);
       expect(a2RoadmapNodes.length, 8);
       expect(b1RoadmapNodes.length, 8);
+      expect(b2RoadmapNodes.length, 8);
+      expect(c1RoadmapNodes.length, 6);
+      expect(c2RoadmapNodes.length, 6);
       for (var i = 0; i < engNodes.length; i++) {
         expect(engNodes[i].order, (i + 1).toDouble());
       }
@@ -142,28 +160,69 @@ void main() {
         30.0,
         31.0,
       ]);
+      expect(b2RoadmapNodes.map((n) => n.order).toList(), [
+        32.0,
+        33.0,
+        34.0,
+        35.0,
+        36.0,
+        37.0,
+        38.0,
+        39.0,
+      ]);
+      expect(c1RoadmapNodes.map((n) => n.order).toList(), [
+        40.0,
+        41.0,
+        42.0,
+        43.0,
+        44.0,
+        45.0,
+      ]);
+      expect(c2RoadmapNodes.map((n) => n.order).toList(), [
+        46.0,
+        47.0,
+        48.0,
+        49.0,
+        50.0,
+        51.0,
+      ]);
 
       final a1Qs = _collectQuestions(a1LessonsData.values);
       final a2Qs = _collectQuestions(a2LessonsData.values);
       final b1Qs = _collectQuestions(b1LessonsData.values);
-      final allEngQs = [...a1Qs, ...a2Qs, ...b1Qs];
+      final b2Qs = _collectQuestions(b2LessonsData.values);
+      final c1Qs = _collectQuestions(c1LessonsData.values);
+      final c2Qs = _collectQuestions(c2LessonsData.values);
+      final allEngQs = [...a1Qs, ...a2Qs, ...b1Qs, ...b2Qs, ...c1Qs, ...c2Qs];
       expect(a1Qs.length, 42);
       expect(a2Qs.length, 27);
       expect(b1Qs.length, 29);
-      expect(allEngQs.map((q) => q.id).toSet().length, 98);
+      expect(b2Qs.length, 34);
+      expect(c1Qs.length, 26);
+      expect(c2Qs.length, 26);
+      expect(allEngQs.map((q) => q.id).toSet().length, 184);
 
       final a2Modes = a2Qs.map((q) => q.mode).toSet();
       final b1Modes = b1Qs.map((q) => q.mode).toSet();
+      final b2Modes = b2Qs.map((q) => q.mode).toSet();
+      final c1Modes = c1Qs.map((q) => q.mode).toSet();
+      final c2Modes = c2Qs.map((q) => q.mode).toSet();
       expect(a2Modes, containsAll(QuestionMode.values));
       expect(b1Modes, containsAll(QuestionMode.values));
+      expect(b2Modes, containsAll(QuestionMode.values));
+      expect(c1Modes, containsAll(QuestionMode.values));
+      expect(c2Modes, containsAll(QuestionMode.values));
 
       final allFlashcards = [
         ...a1AllFlashcards,
         ...a2AllFlashcards,
         ...b1AllFlashcards,
+        ...b2AllFlashcards,
+        ...c1AllFlashcards,
+        ...c2AllFlashcards,
       ];
-      expect(allFlashcards.length, 49);
-      expect(allFlashcards.map((f) => f.id).toSet().length, 49);
+      expect(allFlashcards.length, 89);
+      expect(allFlashcards.map((f) => f.id).toSet().length, 89);
     });
 
     test('all A2 and B1 media assets resolve cleanly to non-empty files on disk', () {
@@ -551,14 +610,26 @@ void main() {
       expect(find.byType(SnackBar), findsOneWidget);
 
       await tester.scrollUntilVisible(
+        find.text('B2 — Örtadan yuqori daraja'),
+        300,
+        scrollable: scrollable,
+        maxScrolls: 80,
+      );
+      expect(find.text('Keyingi darajalar (B2–C2)'), findsNothing);
+      expect(find.text('B2 — Örtadan yuqori daraja'), findsOneWidget);
+      await tester.scrollUntilVisible(
+        find.text('C1 — Yuqori professional daraja'),
+        300,
+        scrollable: scrollable,
+        maxScrolls: 80,
+      );
+      expect(find.text('C1 — Yuqori professional daraja'), findsOneWidget);
+      await tester.scrollUntilVisible(
         find.text('C2 — Mukammal egallaş darajasi'),
         300,
         scrollable: scrollable,
         maxScrolls: 80,
       );
-      expect(find.text('Keyingi darajalar (B2–C2)'), findsOneWidget);
-      expect(find.text('B2 — Örtadan yuqori daraja'), findsOneWidget);
-      expect(find.text('C1 — Yuqori professional daraja'), findsOneWidget);
       expect(find.text('C2 — Mukammal egallaş darajasi'), findsOneWidget);
 
       // Complete A1 exit node -> verify A2 unlocks on roadmap
@@ -574,6 +645,7 @@ void main() {
         find.text('A2 — Boşlanğiçdan yuqori daraja'),
         -300,
         scrollable: scrollable,
+        maxScrolls: 160,
       );
       await tester.scrollUntilVisible(a2FirstNode, 300, scrollable: scrollable);
       final a2Card = find.ancestor(
@@ -589,14 +661,15 @@ void main() {
         findsOneWidget,
       );
 
-      // Open SRS Flashcards modal and confirm all 49 cards copy
+      // Open SRS Flashcards modal and confirm all 89 cards copy
       await tester.scrollUntilVisible(
         find.text('SRS Takrorlaş'),
         -500,
         scrollable: scrollable,
+        maxScrolls: 100,
       );
       expect(
-        find.textContaining('49 ta söz va iborani SRS asosida takrorlang'),
+        find.textContaining('89 ta söz va iborani SRS asosida takrorlang'),
         findsOneWidget,
       );
       await tester.tap(find.text('SRS Takrorlaş'));

@@ -1,6 +1,7 @@
 {
   "courseId": "course_math_01",
   "roadmapOrderStart": 98,
+  "moduleTitleRu": "Уравнения, неравенства, системы и линейные функции",
   "skills": [],
   "lessons": [
     {
@@ -19,43 +20,107 @@
       "checks": [
         {
           "text": "2(x + 3) = 16 tenglamani yeching: x nechaga teng?",
-          "options": ["5", "8", "7"],
+          "options": [
+            "5",
+            "8",
+            "7"
+          ],
           "correctIndex": 0,
           "explanation": "Ikkala tomonni 2 ga bo‘lamiz: x + 3 = 8, demak x = 5. Tekshirish: 2(5 + 3) = 16.",
           "checkpoint": "application",
-          "verify": "n(answer) === 16 / 2 - 3"
+          "verify": "n(answer) === 16 / 2 - 3",
+          "textRu": "Решите уравнение 2(x + 3) = 16: чему равно x?",
+          "optionsRu": [
+            "5",
+            "8",
+            "7"
+          ],
+          "explanationRu": "Делим обе части на 2: x + 3 = 8, значит x = 5. Проверка: 2(5 + 3) = 16."
         },
         {
           "text": "3x + 4 = x + 10 tenglamada x nechaga teng?",
-          "options": ["3", "7", "2"],
+          "options": [
+            "3",
+            "7",
+            "2"
+          ],
           "correctIndex": 0,
           "explanation": "x li hadlarni chapga, sonlarni o‘ngga o‘tkazamiz: 3x − x = 10 − 4, ya’ni 2x = 6, x = 3. Tekshirish: 3 × 3 + 4 = 13 va 3 + 10 = 13.",
           "checkpoint": "application",
-          "verify": "n(answer) === (10 - 4) / (3 - 1)"
+          "verify": "n(answer) === (10 - 4) / (3 - 1)",
+          "textRu": "Чему равно x в уравнении 3x + 4 = x + 10?",
+          "optionsRu": [
+            "3",
+            "7",
+            "2"
+          ],
+          "explanationRu": "Переносим члены с x влево, числа вправо: 3x − x = 10 − 4, то есть 2x = 6, x = 3. Проверка: 3 × 3 + 4 = 13 и 3 + 10 = 13."
         },
         {
           "text": "4(x − 1) = 2x + 6 tenglamada x nechaga teng?",
-          "options": ["5", "3", "1"],
+          "options": [
+            "5",
+            "3",
+            "1"
+          ],
           "correctIndex": 0,
           "explanation": "Qavsni ochamiz: 4x − 4 = 2x + 6. Demak 4x − 2x = 6 + 4, 2x = 10, x = 5. Tekshirish: 4(5 − 1) = 16 va 2 × 5 + 6 = 16.",
           "checkpoint": "application",
-          "verify": "n(answer) === (6 + 4) / (4 - 2)"
+          "verify": "n(answer) === (6 + 4) / (4 - 2)",
+          "textRu": "Чему равно x в уравнении 4(x − 1) = 2x + 6?",
+          "optionsRu": [
+            "5",
+            "3",
+            "1"
+          ],
+          "explanationRu": "Раскрываем скобки: 4x − 4 = 2x + 6. Тогда 4x − 2x = 6 + 4, 2x = 10, x = 5. Проверка: 4(5 − 1) = 16 и 2 × 5 + 6 = 16."
         },
         {
           "text": "3(x + 4) = 15 tenglamani yechishda eng qisqa birinchi qadam qaysi?",
-          "options": ["Ikkala tomonni 3 ga bo‘lish", "Avval 4 ni ayirish", "x ni 15 ga qo‘shish"],
+          "options": [
+            "Ikkala tomonni 3 ga bo‘lish",
+            "Avval 4 ni ayirish",
+            "x ni 15 ga qo‘shish"
+          ],
           "correctIndex": 0,
           "explanation": "Ikkala tomonni 3 ga bo‘lsak x + 4 = 5, darhol x = 1 chiqadi. Qavsni ochish ham mumkin, lekin bu yerda yo‘l uzunroq.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Какой самый короткий первый шаг при решении уравнения 3(x + 4) = 15?",
+          "optionsRu": [
+            "Разделить обе части на 3",
+            "Сначала вычесть 4",
+            "Прибавить x к 15"
+          ],
+          "explanationRu": "Если разделить обе части на 3, получим x + 4 = 5, и сразу x = 1. Скобки тоже можно раскрыть, но этот путь длиннее."
         },
         {
           "text": "Qavs oldidagi son qavs ichidagi ifodaga qanday ta’sir qiladi?",
-          "options": ["Har bir hadga ko‘paytiriladi", "Faqat birinchi hadga ko‘paytiriladi", "Hech qanday ta’sir qilmaydi"],
+          "options": [
+            "Har bir hadga ko‘paytiriladi",
+            "Faqat birinchi hadga ko‘paytiriladi",
+            "Hech qanday ta’sir qilmaydi"
+          ],
           "correctIndex": 0,
           "explanation": "Taqsimot qonuni: a(b + c) = ab + ac. Har bir hadga ko‘paytiriladi, shuning uchun qavs ochilganda hech bir had yo‘qolmaydi.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Как число перед скобками влияет на выражение внутри скобок?",
+          "optionsRu": [
+            "Умножается на каждый член",
+            "Умножается только на первый член",
+            "Никак не влияет"
+          ],
+          "explanationRu": "По распределительному закону a(b + c) = ab + ac: число умножается на каждый член, поэтому при раскрытии ни один член не теряется."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Уравнения со скобками",
+      "summaryRu": "Раскрытие скобок, группировка членов и проверка решения.",
+      "hookRu": "3 одинаковые тетради и 1 ручка стоят 25 000 сумов. Если ручка на 5 000 сумов дешевле тетради, сколько стоит одна тетрадь? Эта задача превращается в уравнение со скобками 3x + (x − 5 000) = 25 000, и мы научимся решать его шаг за шагом.",
+      "ruleRu": "Порядок решения уравнения со скобками: 1) раскройте скобки: a(b + c) = ab + ac, то есть число перед скобками умножается на каждый член внутри; 2) приведите подобные слагаемые в обеих частях; 3) перенесите члены с переменной в одну часть, а числа — в другую (знак меняется на противоположный); 4) разделите на коэффициент; 5) проверьте решение подстановкой в исходное уравнение.",
+      "exampleRu": "Простейший случай: 3(x − 2) = x + 8. 1) Раскрываем скобки: 3x − 6 = x + 8. 2) Переносим члены с x влево, числа вправо: 3x − x = 8 + 6. 3) Приводим подобные: 2x = 14. 4) Делим обе части на 2: x = 7. Проверка: 3(7 − 2) = 15 и 7 + 8 = 15, равенство выполняется.",
+      "guidedRu": "Решим вместе: 2(3x + 1) = 5x + 9 → 6x + 2 = 5x + 9 → 6x − 5x = 9 − 2 → x = 7. Проверка: 2(3 × 7 + 1) = 44 и 5 × 7 + 9 = 44. Ошибка: умножить число перед скобками только на первый член; на самом деле 2 относится и к 3x, и к 1, поэтому 2 × 1 = 2 тоже обязательно нужно записать. Совет: после раскрытия скобок проверьте, что появилось столько же новых членов, сколько было внутри скобок.",
+      "recallRu": "Порядок: раскройте скобки → приведите подобные → соберите переменные в одной части → разделите на коэффициент → проверьте.",
+      "finishRu": "Теперь вы умеете самостоятельно решать уравнения со скобками. На следующем уроке перейдём к неравенствам: шаги те же, только при смене знака нужно больше внимания."
     },
     {
       "id": "lesson_math_inequalities_01",
@@ -73,42 +138,106 @@
       "checks": [
         {
           "text": "2x + 1 ≤ 9 bo‘lsa, x ning eng katta butun qiymati nechchi?",
-          "options": ["4", "5", "3"],
+          "options": [
+            "4",
+            "5",
+            "3"
+          ],
           "correctIndex": 0,
           "explanation": "2x ≤ 8 → x ≤ 4, eng katta butun qiymat 4. Tekshirish: 2 × 4 + 1 = 9.",
           "checkpoint": "application",
-          "verify": "n(answer) === (9 - 1) / 2"
+          "verify": "n(answer) === (9 - 1) / 2",
+          "textRu": "Если 2x + 1 ≤ 9, каково наибольшее целое значение x?",
+          "optionsRu": [
+            "4",
+            "5",
+            "3"
+          ],
+          "explanationRu": "2x ≤ 8 → x ≤ 4, наибольшее целое значение равно 4. Проверка: 2 × 4 + 1 = 9."
         },
         {
           "text": "−2x ≥ 6 bo‘lsa, x qanday shartni qanoatlantiradi?",
-          "options": ["x ≤ −3", "x ≥ −3", "x ≤ 3"],
+          "options": [
+            "x ≤ −3",
+            "x ≥ −3",
+            "x ≤ 3"
+          ],
           "correctIndex": 0,
           "explanation": "Ikkala tomonni −2 ga bo‘lamiz, ishora teskari: x ≤ −3. Tekshirish: x = −3 da −2(−3) = 6 ≥ 6.",
-          "checkpoint": "application"
+          "checkpoint": "application",
+          "textRu": "Если −2x ≥ 6, какому условию удовлетворяет x?",
+          "optionsRu": [
+            "x ≤ −3",
+            "x ≥ −3",
+            "x ≤ 3"
+          ],
+          "explanationRu": "Делим обе части на −2, знак меняется на противоположный: x ≤ −3. Проверка: при x = −3 получаем −2(−3) = 6 ≥ 6."
         },
         {
           "text": "5 − x > 2 bo‘lsa, x ning eng katta butun qiymati nechchi?",
-          "options": ["2", "3", "−2"],
+          "options": [
+            "2",
+            "3",
+            "−2"
+          ],
           "correctIndex": 0,
           "explanation": "−x > −3 → x < 3, eng katta butun qiymat 2. Tekshirish: 5 − 2 = 3 > 2.",
           "checkpoint": "application",
-          "verify": "n(answer) < 3 && 5 - n(answer) > 2"
+          "verify": "n(answer) < 3 && 5 - n(answer) > 2",
+          "textRu": "Если 5 − x > 2, каково наибольшее целое значение x?",
+          "optionsRu": [
+            "2",
+            "3",
+            "−2"
+          ],
+          "explanationRu": "−x > −3 → x < 3, наибольшее целое значение равно 2. Проверка: 5 − 2 = 3 > 2."
         },
         {
           "text": "Tengsizlikning ikkala tomonini −5 ga ko‘paytirsak nima bo‘ladi?",
-          "options": ["Ishora teskari o‘zgaradi", "Ishora o‘zgarmaydi", "Tengsizlik yo‘qoladi"],
+          "options": [
+            "Ishora teskari o‘zgaradi",
+            "Ishora o‘zgarmaydi",
+            "Tengsizlik yo‘qoladi"
+          ],
           "correctIndex": 0,
           "explanation": "Manfiy songa ko‘paytirishda tengsizlik ishorasi teskari tomonga o‘zgaradi.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Что произойдёт, если умножить обе части неравенства на −5?",
+          "optionsRu": [
+            "Знак неравенства изменится на противоположный",
+            "Знак не изменится",
+            "Неравенство исчезнет"
+          ],
+          "explanationRu": "При умножении на отрицательное число знак неравенства меняется на противоположный."
         },
         {
           "text": "x ≤ 4 yozuvi nimani bildiradi?",
-          "options": ["x 4 dan katta emas", "x 4 dan kichik", "x faqat 4 ga teng"],
+          "options": [
+            "x 4 dan katta emas",
+            "x 4 dan kichik",
+            "x faqat 4 ga teng"
+          ],
           "correctIndex": 0,
           "explanation": "≤ belgisi «kichik yoki teng», demak x 4 dan katta bo‘lmaydi.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Что означает запись x ≤ 4?",
+          "optionsRu": [
+            "x не больше 4",
+            "x строго меньше 4",
+            "x равно только 4"
+          ],
+          "explanationRu": "Знак ≤ означает «меньше или равно», то есть x не больше 4."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Неравенства",
+      "summaryRu": "Решение линейных неравенств и правило изменения знака неравенства.",
+      "hookRu": "Входной билет стоит 8 000 сумов, а каждый аттракцион — 3 000 сумов. У вас есть 20 000 сумов. На скольких аттракционах максимум вы сможете покататься? Эта задача сводится к неравенству 8 000 + 3 000x ≤ 20 000, и мы научимся решать неравенства.",
+      "ruleRu": "Неравенство решается похоже на уравнение: 1) если прибавить к обеим частям или вычесть одно и то же число, знак сохраняется; 2) если умножить или разделить обе части на положительное число, знак тоже сохраняется; 3) если умножить или разделить обе части на отрицательное число, знак меняется на противоположный: 2 < 5, но −2 > −5. Знак ≤ означает «меньше или равно», поэтому граничное число тоже входит в решение.",
+      "exampleRu": "8 000 + 3 000x ≤ 20 000. 1) Вычитаем 8 000 из обеих частей: 3 000x ≤ 12 000. 2) Делим на положительное число 3 000, знак не меняется: x ≤ 4. Значит, можно покататься максимум на 4 аттракционах. Проверка: при x = 4 получаем 8 000 + 12 000 = 20 000 ≤ 20 000; при x = 5 уже 23 000 > 20 000, то есть 5 не подходит.",
+      "guidedRu": "Решим вместе: −2x + 1 > 7 → −2x > 6 → x < −3. Мы разделили обе части на −2, поэтому знак поменялся на противоположный. Проверка: при x = −4 получаем −2(−4) + 1 = 9 > 7. Ошибка: при делении на отрицательное число забыть перевернуть знак; тогда получится неверный ответ x > −3, поскольку деление на отрицательное число меняет местами большее и меньшее. Совет: проверьте ответ подстановкой одного числа, например x = −4 должно подходить.",
+      "recallRu": "При умножении или делении на отрицательное число знак неравенства меняется на противоположный. Остальные шаги такие же, как в уравнениях.",
+      "finishRu": "Вы научились решать неравенства. На следующем уроке перейдём к системам уравнений с двумя неизвестными."
     },
     {
       "id": "lesson_math_systems_sub_01",
@@ -126,43 +255,107 @@
       "checks": [
         {
           "text": "y = x − 3 va x + y = 9 bo‘lsa, x nechaga teng?",
-          "options": ["6", "3", "4,5"],
+          "options": [
+            "6",
+            "3",
+            "4,5"
+          ],
           "correctIndex": 0,
           "explanation": "x + (x − 3) = 9 → 2x = 12 → x = 6, y = 3. Tekshirish: 6 + 3 = 9.",
           "checkpoint": "application",
-          "verify": "n(answer) === (9 + 3) / 2"
+          "verify": "n(answer) === (9 + 3) / 2",
+          "textRu": "Если y = x − 3 и x + y = 9, чему равно x?",
+          "optionsRu": [
+            "6",
+            "3",
+            "4,5"
+          ],
+          "explanationRu": "x + (x − 3) = 9 → 2x = 12 → x = 6, y = 3. Проверка: 6 + 3 = 9."
         },
         {
           "text": "y = 2x va x + y = 9 bo‘lsa, x nechaga teng?",
-          "options": ["3", "6", "4"],
+          "options": [
+            "3",
+            "6",
+            "4"
+          ],
           "correctIndex": 0,
           "explanation": "x + 2x = 9 → 3x = 9 → x = 3, y = 6. Tekshirish: 3 + 6 = 9.",
           "checkpoint": "application",
-          "verify": "n(answer) === 9 / 3"
+          "verify": "n(answer) === 9 / 3",
+          "textRu": "Если y = 2x и x + y = 9, чему равно x?",
+          "optionsRu": [
+            "3",
+            "6",
+            "4"
+          ],
+          "explanationRu": "x + 2x = 9 → 3x = 9 → x = 3, y = 6. Проверка: 3 + 6 = 9."
         },
         {
           "text": "x + y = 10 va x − y = 4 bo‘lsa, y nechaga teng?",
-          "options": ["3", "4", "6"],
+          "options": [
+            "3",
+            "4",
+            "6"
+          ],
           "correctIndex": 0,
           "explanation": "Tenglamalarni qo‘shsak 2x = 14 → x = 7, keyin y = 10 − 7 = 3. Tekshirish: 7 − 3 = 4.",
           "checkpoint": "application",
-          "verify": "n(answer) === (10 - 4) / 2"
+          "verify": "n(answer) === (10 - 4) / 2",
+          "textRu": "Если x + y = 10 и x − y = 4, чему равно y?",
+          "optionsRu": [
+            "3",
+            "4",
+            "6"
+          ],
+          "explanationRu": "Если сложить уравнения, получим 2x = 14 → x = 7, затем y = 10 − 7 = 3. Проверка: 7 − 3 = 4."
         },
         {
           "text": "Sistema yechimi nimani qanoatlantirishi kerak?",
-          "options": ["Ikkala tenglamani ham", "Faqat birinchisini", "Hech bo‘lmaganda bittasini"],
+          "options": [
+            "Ikkala tenglamani ham",
+            "Faqat birinchisini",
+            "Hech bo‘lmaganda bittasini"
+          ],
           "correctIndex": 0,
           "explanation": "Yechim juftligi sistemadagi har bir tenglamaga qo‘yilganda tenglik bajarilishi shart.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Чему должно удовлетворять решение системы?",
+          "optionsRu": [
+            "Обоим уравнениям",
+            "Только первому",
+            "Хотя бы одному из них"
+          ],
+          "explanationRu": "При подстановке пары чисел в каждое уравнение системы равенство обязательно должно выполняться."
         },
         {
           "text": "O‘rniga qo‘yish usulida birinchi qadam nima?",
-          "options": ["Bir noma’lumni boshqasi orqali ifodalash", "Ikkala tenglamani qo‘shish", "Ikkala tomonni kvadratga ko‘tarish"],
+          "options": [
+            "Bir noma’lumni boshqasi orqali ifodalash",
+            "Ikkala tenglamani qo‘shish",
+            "Ikkala tomonni kvadratga ko‘tarish"
+          ],
           "correctIndex": 0,
           "explanation": "Avval bir noma’lum ikkinchisi orqali yoziladi, keyin u ikkinchi tenglamaga qo‘yiladi.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Каков первый шаг в способе подстановки?",
+          "optionsRu": [
+            "Выразить одно неизвестное через другое",
+            "Сложить оба уравнения",
+            "Возвести обе части в квадрат"
+          ],
+          "explanationRu": "Сначала одна переменная выражается через другую, а затем подставляется во второе уравнение."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Системы уравнений: способ подстановки",
+      "summaryRu": "Решение системы с двумя неизвестными путём выражения одного неизвестного.",
+      "hookRu": "2 тетради и 3 карандаша стоят 2 100 сумов, а 2 тетради и 1 карандаш — 1 300 сумов. Сколько стоят одна тетрадь и один карандаш? Эту задачу с двумя неизвестными мы запишем в виде системы уравнений и решим способом подстановки.",
+      "ruleRu": "Система уравнений — это набор уравнений, которые решаются совместно; её решением является пара чисел, удовлетворяющая обоим уравнениям. Способ подстановки: 1) выразите из одного уравнения одну переменную через другую (например, y = x − 2); 2) подставьте это выражение во второе уравнение вместо этой переменной; 3) решите полученное уравнение с одной переменной; 4) подставьте найденное значение в выражение и найдите вторую переменную; 5) проверьте пару в обоих уравнениях.",
+      "exampleRu": "x + y = 7 и x − y = 1. 1) Из первого уравнения y = 7 − x. 2) Подставляем во второе: x − (7 − x) = 1 → x − 7 + x = 1 → 2x = 8 → x = 4. 3) y = 7 − 4 = 3. Проверка: 4 + 3 = 7 и 4 − 3 = 1, оба уравнения выполняются.",
+      "guidedRu": "y = x − 2 и 2x + y = 7. Подставляем y: 2x + (x − 2) = 7 → 3x = 9 → x = 3, затем y = 3 − 2 = 1. Проверка: 2 × 3 + 1 = 7. Ошибка: найти x и забыть вычислить y; поскольку решение — это пара чисел, одно число не задаёт ответ полностью. Совет: подставьте найденную пару в оба уравнения.",
+      "recallRu": "Решение системы удовлетворяет обоим уравнениям. Способ подстановки: выразите одну переменную и подставьте её во второе уравнение.",
+      "finishRu": "Вы научились решать системы способом подстановки. Следующий урок — способ сложения."
     },
     {
       "id": "lesson_math_systems_add_01",
@@ -180,43 +373,107 @@
       "checks": [
         {
           "text": "x + y = 9 va x − y = 3. Ikkalasini qo‘shsak 2x nechaga teng?",
-          "options": ["12", "6", "9"],
+          "options": [
+            "12",
+            "6",
+            "9"
+          ],
           "correctIndex": 0,
           "explanation": "y va −y yo‘qoladi: 2x = 9 + 3 = 12, demak x = 6.",
           "checkpoint": "application",
-          "verify": "n(answer) === 9 + 3"
+          "verify": "n(answer) === 9 + 3",
+          "textRu": "x + y = 9 и x − y = 3. Чему равно 2x, если сложить оба уравнения?",
+          "optionsRu": [
+            "12",
+            "6",
+            "9"
+          ],
+          "explanationRu": "y и −y взаимно уничтожаются: 2x = 9 + 3 = 12, значит x = 6."
         },
         {
           "text": "2x + y = 11 va 2x − y = 5. y nechaga teng?",
-          "options": ["3", "4", "8"],
+          "options": [
+            "3",
+            "4",
+            "8"
+          ],
           "correctIndex": 0,
           "explanation": "Ayirsak 2y = 6 → y = 3, keyin 2x + 3 = 11 → x = 4.",
           "checkpoint": "application",
-          "verify": "n(answer) === (11 - 5) / 2"
+          "verify": "n(answer) === (11 - 5) / 2",
+          "textRu": "2x + y = 11 и 2x − y = 5. Чему равно y?",
+          "optionsRu": [
+            "3",
+            "4",
+            "8"
+          ],
+          "explanationRu": "При вычитании получаем 2y = 6 → y = 3, затем 2x + 3 = 11 → x = 4."
         },
         {
           "text": "3x + y = 10 va x − y = 2. x nechaga teng?",
-          "options": ["3", "2", "4"],
+          "options": [
+            "3",
+            "2",
+            "4"
+          ],
           "correctIndex": 0,
           "explanation": "Qo‘shsak 4x = 12 → x = 3, keyin 9 + y = 10 → y = 1.",
           "checkpoint": "application",
-          "verify": "n(answer) === (10 + 2) / 4"
+          "verify": "n(answer) === (10 + 2) / 4",
+          "textRu": "3x + y = 10 и x − y = 2. Чему равно x?",
+          "optionsRu": [
+            "3",
+            "2",
+            "4"
+          ],
+          "explanationRu": "При сложении получаем 4x = 12 → x = 3, затем 9 + y = 10 → y = 1."
         },
         {
           "text": "Qo‘shish usulida nimaga erishish kerak?",
-          "options": ["Bir noma’lumning yo‘qolishiga", "Ikkala noma’lumning yo‘qolishiga", "Koeffitsiyentlarning teng bo‘lishiga"],
+          "options": [
+            "Bir noma’lumning yo‘qolishiga",
+            "Ikkala noma’lumning yo‘qolishiga",
+            "Koeffitsiyentlarning teng bo‘lishiga"
+          ],
           "correctIndex": 0,
           "explanation": "Tenglamalar qo‘shilganda bitta noma’lum yo‘qolsa, qolganini yechish osonlashadi.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Чего нужно добиться в способе сложения?",
+          "optionsRu": [
+            "Исключения одного неизвестного",
+            "Исключения обоих неизвестных",
+            "Равенства всех коэффициентов"
+          ],
+          "explanationRu": "Когда при сложении уравнений одна переменная исчезает, оставшееся уравнение решается легко."
         },
         {
           "text": "x + 2y = 8 va 3x − 2y = 8 sistemada nima uchun qo‘shish qulay?",
-          "options": ["2y va −2y yo‘qoladi", "x lar yo‘qoladi", "Sonlar juft bo‘lgani uchun"],
+          "options": [
+            "2y va −2y yo‘qoladi",
+            "x lar yo‘qoladi",
+            "Sonlar juft bo‘lgani uchun"
+          ],
           "correctIndex": 0,
           "explanation": "Qarama-qarshi koeffitsiyentlar qo‘shilganda y noma’lum yo‘qoladi: 4x = 16.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Почему систему x + 2y = 8 и 3x − 2y = 8 удобно решать сложением?",
+          "optionsRu": [
+            "2y и −2y взаимно уничтожаются",
+            "Исчезают члены с x",
+            "Потому что числа чётные"
+          ],
+          "explanationRu": "При сложении противоположных коэффициентов переменная y исчезает: 4x = 16."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Системы уравнений: способ сложения",
+      "summaryRu": "Уравнивание коэффициентов и сложение или вычитание уравнений.",
+      "hookRu": "3 тетради и 2 карандаша стоят 1 800 сумов, а 3 тетради и 1 карандаш — 1 500 сумов. Сколько стоит один карандаш? Если вычесть уравнения, тетради исчезнут и останутся только карандаши. Это способ сложения: складывая или вычитая уравнения, мы исключаем одно неизвестное.",
+      "ruleRu": "Способ сложения: 1) сделайте коэффициенты при одном из неизвестных противоположными числами (при необходимости умножив всё уравнение на число); 2) сложите или вычтите уравнения; 3) одно неизвестное исчезнет; 4) найдите оставшееся неизвестное; 5) подставьте его в одно из уравнений и найдите второе; 6) проверьте найденную пару.",
+      "exampleRu": "2x + 3y = 12 и 2x + y = 8. 1) Коэффициенты при 2x одинаковы, поэтому вычтем второе уравнение из первого: 2y = 4 → y = 2. 2) Подставим y во второе уравнение: 2x + 2 = 8 → x = 3. Проверка: 2 × 3 + 3 × 2 = 12 и 2 × 3 + 2 = 8.",
+      "guidedRu": "x + 2y = 8 и 3x − 2y = 8. Коэффициенты противоположны (+2y и −2y), поэтому складываем: 4x = 16 → x = 4. Затем 4 + 2y = 8 → y = 2. Проверка: 3 × 4 − 2 × 2 = 8. Ошибка: умножить часть уравнения и забыть об остальных членах; множитель относится ко всему уравнению, то есть к каждому члену. Совет: перед сложением назовите, какая переменная исчезнет.",
+      "recallRu": "В способе сложения одна переменная исключается. При необходимости умножьте уравнение на число, затем проверьте решение.",
+      "finishRu": "Вы научились решать системы способом сложения. На следующем уроке перейдём к координатной плоскости."
     },
     {
       "id": "lesson_math_coordinate_plane_01",
@@ -234,40 +491,104 @@
       "checks": [
         {
           "text": "A(4, −2) nuqtasi qaysi chorakda yotadi?",
-          "options": ["IV", "I", "III"],
+          "options": [
+            "IV",
+            "I",
+            "III"
+          ],
           "correctIndex": 0,
           "explanation": "x musbat, y manfiy: IV chorak.",
-          "checkpoint": "application"
+          "checkpoint": "application",
+          "textRu": "В какой четверти лежит точка A(4, −2)?",
+          "optionsRu": [
+            "IV четверть",
+            "I четверть",
+            "III четверть"
+          ],
+          "explanationRu": "x положительно, y отрицательно: IV четверть."
         },
         {
           "text": "B(−1, 4) nuqtasi qaysi chorakda yotadi?",
-          "options": ["II", "IV", "III"],
+          "options": [
+            "II",
+            "IV",
+            "III"
+          ],
           "correctIndex": 0,
           "explanation": "x manfiy, y musbat: II chorak.",
-          "checkpoint": "application"
+          "checkpoint": "application",
+          "textRu": "В какой четверти лежит точка B(−1, 4)?",
+          "optionsRu": [
+            "II четверть",
+            "IV четверть",
+            "III четверть"
+          ],
+          "explanationRu": "x отрицательно, y положительно: II четверть."
         },
         {
           "text": "A(5, 0) nuqtasi qayerda yotadi?",
-          "options": ["x o‘qida", "y o‘qida", "Koordinata boshida"],
+          "options": [
+            "x o‘qida",
+            "y o‘qida",
+            "Koordinata boshida"
+          ],
           "correctIndex": 0,
           "explanation": "y = 0 bo‘lsa nuqta x o‘qida yotadi.",
-          "checkpoint": "application"
+          "checkpoint": "application",
+          "textRu": "Где лежит точка A(5, 0)?",
+          "optionsRu": [
+            "На оси x",
+            "На оси y",
+            "В начале координат"
+          ],
+          "explanationRu": "Если y = 0, точка лежит на оси x."
         },
         {
           "text": "Nuqta (x, y) da birinchi son nimani bildiradi?",
-          "options": ["Gorizontal joylashuvni", "Vertikal joylashuvni", "Koordinata boshigacha masofani"],
+          "options": [
+            "Gorizontal joylashuvni",
+            "Vertikal joylashuvni",
+            "Koordinata boshigacha masofani"
+          ],
           "correctIndex": 0,
           "explanation": "Birinchi son x koordinata: gorizontal o‘q bo‘ylab joylashuv.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Что показывает первое число в координатах точки (x, y)?",
+          "optionsRu": [
+            "Горизонтальное положение",
+            "Вертикальное положение",
+            "Расстояние до начала координат"
+          ],
+          "explanationRu": "Первое число — координата x: положение вдоль горизонтальной оси."
         },
         {
           "text": "III chorakda koordinatalar ishoralari qanday?",
-          "options": ["(−, −)", "(+, −)", "(−, +)"],
+          "options": [
+            "(−, −)",
+            "(+, −)",
+            "(−, +)"
+          ],
           "correctIndex": 0,
           "explanation": "III chorakda ham x, ham y manfiy.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Какие знаки имеют координаты в III четверти?",
+          "optionsRu": [
+            "(−, −)",
+            "(+, −)",
+            "(−, +)"
+          ],
+          "explanationRu": "В III четверти и x, и y отрицательны."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Координатная плоскость",
+      "summaryRu": "Координаты точки, оси и координатные четверти.",
+      "hookRu": "Мы говорим адрес «дом 3, улица 5»: два числа точно задают место. С точкой на плоскости так же — её записывают парой (x, y). Мы научимся читать координаты точек на плоскости и определять четверти.",
+      "ruleRu": "Горизонтальная ось — ось x (ось абсцисс), вертикальная ось — ось y (ось ординат), точка их пересечения O(0, 0) — начало координат. В записи A(x, y) первое число показывает горизонтальное положение (положительное вправо, отрицательное влево), а второе — вертикальное (положительное вверх, отрицательное вниз).",
+      "exampleRu": "Начнём с простых точек: A(3, 2) — на 3 вправо, на 2 вверх. B(−1, 4) — на 1 влево, на 4 вверх. C(2, −3) — на 2 вправо, на 3 вниз. Проверка: в каждой точке первое число задаёт сдвиг по горизонтали, второе — по вертикали; отсчёт всегда ведём от O(0, 0). Оси делят плоскость на 4 четверти.",
+      "guidedRu": "Знаки в четвертях: I (+, +), II (−, +), III (−, −), IV (+, −). Например, (−2, 5) лежит во II четверти, а (4, −1) — в IV четверти. Ошибка: поменять местами x и y; точка (5, −2) находится справа внизу (IV четверть), а (−2, 5) — слева вверху (II четверть), то есть это совершенно разные точки. Совет: сначала отмечайте сдвиг по горизонтали, затем по вертикали.",
+      "recallRu": "Точка (x, y): первое число — по горизонтали, второе — по вертикали. Четверти: I (+, +), II (−, +), III (−, −), IV (+, −).",
+      "finishRu": "Вы научились читать координаты. Следующий урок — линейная функция и её график."
     },
     {
       "id": "lesson_math_linear_function_01",
@@ -285,43 +606,107 @@
       "checks": [
         {
           "text": "y = 3x + 2 funksiyada x = 4 bo‘lsa, y nechaga teng?",
-          "options": ["14", "12", "20"],
+          "options": [
+            "14",
+            "12",
+            "20"
+          ],
           "correctIndex": 0,
           "explanation": "y = 3 × 4 + 2 = 14.",
           "checkpoint": "application",
-          "verify": "n(answer) === 3 * 4 + 2"
+          "verify": "n(answer) === 3 * 4 + 2",
+          "textRu": "Чему равно y в функции y = 3x + 2 при x = 4?",
+          "optionsRu": [
+            "14",
+            "12",
+            "20"
+          ],
+          "explanationRu": "Подставляем x = 4: y = 3 × 4 + 2 = 14."
         },
         {
           "text": "y = 2x − 5 da x = 0 bo‘lsa, y nechaga teng?",
-          "options": ["−5", "5", "−2"],
+          "options": [
+            "−5",
+            "5",
+            "−2"
+          ],
           "correctIndex": 0,
           "explanation": "y = 2 × 0 − 5 = −5: grafik y o‘qini (0, −5) nuqtada kesadi.",
           "checkpoint": "application",
-          "verify": "n(answer) === 2 * 0 - 5"
+          "verify": "n(answer) === 2 * 0 - 5",
+          "textRu": "Чему равно y в функции y = 2x − 5 при x = 0?",
+          "optionsRu": [
+            "−5",
+            "5",
+            "−2"
+          ],
+          "explanationRu": "y = 2 × 0 − 5 = −5: график пересекает ось y в точке (0, −5)."
         },
         {
           "text": "y = −2x + 4 funksiyada x = 3 bo‘lsa, y nechaga teng?",
-          "options": ["−2", "2", "10"],
+          "options": [
+            "−2",
+            "2",
+            "10"
+          ],
           "correctIndex": 0,
           "explanation": "y = −2 × 3 + 4 = −2.",
           "checkpoint": "application",
-          "verify": "n(answer) === -2 * 3 + 4"
+          "verify": "n(answer) === -2 * 3 + 4",
+          "textRu": "Чему равно y в функции y = −2x + 4 при x = 3?",
+          "optionsRu": [
+            "−2",
+            "2",
+            "10"
+          ],
+          "explanationRu": "Подставляем x = 3: y = −2 × 3 + 4 = −2."
         },
         {
           "text": "y = kx + b da k nimani bildiradi?",
-          "options": ["Qiyalikni", "y o‘qidagi kesishishni", "Funksiyaning eng katta qiymatini"],
+          "options": [
+            "Qiyalikni",
+            "y o‘qidagi kesishishni",
+            "Funksiyaning eng katta qiymatini"
+          ],
           "correctIndex": 0,
           "explanation": "k burchak koeffitsiyenti: x bir birlikka oshganda y qancha o‘zgarishini ko‘rsatadi.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Что показывает k в записи y = kx + b?",
+          "optionsRu": [
+            "Угловой коэффициент (наклон)",
+            "Пересечение с осью y",
+            "Наибольшее значение функции"
+          ],
+          "explanationRu": "k — угловой коэффициент: он показывает, на сколько изменяется y при увеличении x на единицу."
         },
         {
           "text": "k < 0 bo‘lsa funksiya qanday bo‘ladi?",
-          "options": ["Kamayadi", "O‘sadi", "O‘zgarmaydi"],
+          "options": [
+            "Kamayadi",
+            "O‘sadi",
+            "O‘zgarmaydi"
+          ],
           "correctIndex": 0,
           "explanation": "Manfiy qiyalik: x oshgan sari y kamayadi.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Как ведёт себя функция, если k < 0?",
+          "optionsRu": [
+            "Убывает",
+            "Возрастает",
+            "Не изменяется"
+          ],
+          "explanationRu": "При отрицательном наклоне с увеличением x значение y уменьшается."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Линейная функция и её график",
+      "summaryRu": "y = kx + b: угловой коэффициент, пересечение с осью y и график.",
+      "hookRu": "Такси: посадка 5 000 сумов, каждый километр 2 000 сумов. Сколько вы заплатите за 5 км? Стоимость записывается формулой y = 2 000x + 5 000. По мере роста x значение y растёт равномерно, поэтому графиком является прямая линия: изучим линейную функцию.",
+      "ruleRu": "Линейная функция имеет вид y = kx + b. k — угловой коэффициент (наклон): при увеличении x на 1 значение y изменяется на k. b — значение при x = 0; график пересекает ось y в точке (0, b). При k > 0 функция возрастает, при k < 0 — убывает.",
+      "exampleRu": "y = 2x + 1: x = 0 → y = 1; x = 1 → y = 3; x = 2 → y = 5. Точки (0, 1), (1, 3), (2, 5) лежат на одной прямой. Проверка: каждый раз, когда x увеличивается на 1, y увеличивается на 2, то есть k = 2; при x = 0 получаем y = 1, то есть b = 1.",
+      "guidedRu": "y = −3x + 6. Здесь b = 6, график пересекает ось y в точке (0, 6). При y = 0 получаем 0 = −3x + 6 → x = 2, то есть точка (2, 0) лежит на оси x. Ошибка: путать k и b; k — это скорость изменения (на сколько меняется y за 1 шаг), а b — начальное значение (y при x = 0). Совет: вычислите две точки и проведите через них прямую.",
+      "recallRu": "y = kx + b: k — наклон, b — точка пересечения с осью y. При k > 0 возрастает, при k < 0 убывает.",
+      "finishRu": "Вы изучили линейную функцию. В следующем модуле перейдём к квадратным уравнениям и квадратичной функции."
     }
   ]
 }

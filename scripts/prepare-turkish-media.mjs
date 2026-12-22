@@ -19,17 +19,59 @@ const verifyOnly = args.has('--verify');
 const forceAll = args.has('--force');
 const pilotOnly = args.has('--pilot');
 
-const MODULE_FILES = pilotOnly
-  ? ['m01_a1.json']
-  : [
-      'm01_a1.json',
-      'm02_a2.json',
-      'm03_b1.json',
-      'm04_b2.json',
-      'm05_c1.json',
-      'm06_c2.json',
-      'm07_tys.json',
-    ];
+const CORE_MODULE_FILES = new Set([
+  'm01_a1.json',
+  'm02_a2.json',
+  'm03_b1.json',
+  'm04_b2.json',
+  'm05_c1.json',
+  'm06_c2.json',
+  'm07_tys.json',
+]);
+
+const CORE_PLACEMENT_AUDIO_IDS = new Set([
+  'audio_tr_place_01',
+  'audio_tr_place_02',
+  'audio_tr_place_03',
+]);
+
+const ALL_MODULE_FILES = [
+  'm01_a1.json',
+  'm01b_a1.json',
+  'm01c_a1.json',
+  'm02_a2.json',
+  'm02b_a2.json',
+  'm02c_a2.json',
+  'm03_b1.json',
+  'm03b_b1.json',
+  'm03c_b1.json',
+  'm03d_b1.json',
+  'm04_b2.json',
+  'm04b_b2.json',
+  'm04c_b2.json',
+  'm04d_b2.json',
+  'm05_c1.json',
+  'm05b_c1.json',
+  'm05c_c1.json',
+  'm05d_c1.json',
+  'm05e_c1.json',
+  'm06_c2.json',
+  'm06b_c2.json',
+  'm06c_c2.json',
+  'm06d_c2.json',
+  'm06e_c2.json',
+  'm07_tys.json',
+  'm07b_tys.json',
+  'm07c_tys.json',
+];
+
+const MODULE_FILES = pilotOnly ? ['m01_a1.json'] : ALL_MODULE_FILES;
+
+const TYS_MOCK_FILES = [
+  { file: 'tys_mock_full.json', bundled: true },
+  { file: 'tys_mock_02.json', bundled: false },
+  { file: 'tys_mock_03.json', bundled: false },
+];
 
 // 14 bespoke, text-free editorial scene illustrations (0 <text>/<tspan> elements)
 const SCENE_SVGS = {
@@ -299,6 +341,149 @@ const SCENE_SVGS = {
       <rect x="715" y="412" width="72" height="12" rx="6" fill="#94A3B8"/>
     `,
   },
+  scene_hospital_clinic: {
+    bg1: '#ECFEFF', bg2: '#F0FDF4', accent: '#0D9488', warm: '#E11D48',
+    shapes: `
+      <rect width="960" height="540" fill="url(#g_bg)"/>
+      <rect x="130" y="95" width="700" height="350" rx="28" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="4"/>
+      <rect x="442" y="135" width="76" height="22" rx="8" fill="#E11D48"/>
+      <rect x="469" y="108" width="22" height="76" rx="8" fill="#E11D48"/>
+      <rect x="180" y="215" width="240" height="175" rx="20" fill="#CCFBF1"/>
+      <circle cx="300" cy="275" r="34" fill="#0D9488"/>
+      <rect x="245" y="325" width="110" height="44" rx="14" fill="#FFFFFF"/>
+      <rect x="460" y="215" width="320" height="175" rx="20" fill="#F8FAFC" stroke="#99F6E4" stroke-width="4"/>
+      <path d="M495 315 L555 315 L575 265 L605 355 L630 285 L655 315 L745 315" fill="none" stroke="#0D9488" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    `,
+  },
+  scene_workplace_meeting: {
+    bg1: '#EEF2FF', bg2: '#F8FAFC', accent: '#4F46E5', warm: '#10B981',
+    shapes: `
+      <rect width="960" height="540" fill="url(#g_bg)"/>
+      <rect x="120" y="75" width="720" height="235" rx="22" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="4"/>
+      <rect x="160" y="115" width="290" height="155" rx="14" fill="#EEF2FF"/>
+      <circle cx="240" cy="192" r="46" fill="#4F46E5"/>
+      <path d="M240 192 L240 146 A46 46 0 0 1 286 192 Z" fill="#10B981"/>
+      <rect x="315" y="155" width="105" height="18" rx="6" fill="#818CF8"/>
+      <rect x="315" y="188" width="85" height="18" rx="6" fill="#34D399"/>
+      <rect x="315" y="221" width="95" height="18" rx="6" fill="#F59E0B"/>
+      <rect x="485" y="115" width="315" height="155" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="3"/>
+      <rect x="515" y="145" width="255" height="20" rx="6" fill="#CBD5E1"/>
+      <rect x="515" y="183" width="210" height="20" rx="6" fill="#CBD5E1"/>
+      <rect x="515" y="221" width="165" height="20" rx="6" fill="#4F46E5" opacity="0.75"/>
+      <ellipse cx="480" cy="405" rx="345" ry="62" fill="#1E293B"/>
+      <circle cx="255" cy="365" r="28" fill="#FDBA74"/>
+      <circle cx="480" cy="355" r="30" fill="#FED7AA"/>
+      <circle cx="705" cy="365" r="28" fill="#FDBA74"/>
+    `,
+  },
+  scene_university_lecture: {
+    bg1: '#F5F3FF', bg2: '#E0F2FE', accent: '#6D28D9', warm: '#0284C7',
+    shapes: `
+      <rect width="960" height="540" fill="url(#g_bg)"/>
+      <rect x="110" y="65" width="740" height="240" rx="22" fill="#0F172A"/>
+      <rect x="145" y="98" width="670" height="174" rx="14" fill="#1E293B"/>
+      <circle cx="265" cy="185" r="46" fill="none" stroke="#38BDF8" stroke-width="8"/>
+      <circle cx="335" cy="185" r="46" fill="none" stroke="#A78BFA" stroke-width="8"/>
+      <rect x="445" y="128" width="320" height="22" rx="8" fill="#FDE047"/>
+      <rect x="445" y="170" width="265" height="18" rx="8" fill="#94A3B8"/>
+      <rect x="445" y="206" width="295" height="18" rx="8" fill="#94A3B8"/>
+      <path d="M90 365 L870 365 L830 475 L130 475 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="4"/>
+      <rect x="180" y="395" width="165" height="44" rx="12" fill="#EDE9FE"/>
+      <rect x="398" y="395" width="165" height="44" rx="12" fill="#E0F2FE"/>
+      <rect x="615" y="395" width="165" height="44" rx="12" fill="#EDE9FE"/>
+    `,
+  },
+  scene_nature_ecology: {
+    bg1: '#ECFDF5', bg2: '#BAE6FD', accent: '#059669', warm: '#F59E0B',
+    shapes: `
+      <rect width="960" height="540" fill="url(#g_bg)"/>
+      <circle cx="775" cy="115" r="50" fill="#FDE047"/>
+      <path d="M0 355 Q240 265 480 335 T960 305 L960 540 L0 540 Z" fill="#10B981" opacity="0.65"/>
+      <path d="M0 405 Q280 350 560 405 T960 385 L960 540 L0 540 Z" fill="#059669"/>
+      <rect x="215" y="250" width="22" height="135" rx="6" fill="#78350F"/>
+      <circle cx="226" cy="225" r="56" fill="#047857"/>
+      <rect x="345" y="280" width="18" height="110" rx="6" fill="#78350F"/>
+      <circle cx="354" cy="255" r="44" fill="#10B981"/>
+      <rect x="645" y="185" width="12" height="180" rx="6" fill="#F8FAFC"/>
+      <line x1="651" y1="185" x2="651" y2="115" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+      <line x1="651" y1="185" x2="710" y2="218" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+      <line x1="651" y1="185" x2="592" y2="218" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="651" cy="185" r="10" fill="#0284C7"/>
+    `,
+  },
+  scene_legal_office: {
+    bg1: '#F8FAFC', bg2: '#EEF2FF', accent: '#312E81', warm: '#D97706',
+    shapes: `
+      <rect width="960" height="540" fill="url(#g_bg)"/>
+      <rect x="135" y="80" width="350" height="380" rx="24" fill="#FFFFFF" stroke="#312E81" stroke-width="5"/>
+      <rect x="180" y="130" width="260" height="24" rx="8" fill="#312E81"/>
+      <rect x="180" y="180" width="240" height="16" rx="6" fill="#CBD5E1"/>
+      <rect x="180" y="212" width="215" height="16" rx="6" fill="#CBD5E1"/>
+      <rect x="180" y="244" width="250" height="16" rx="6" fill="#CBD5E1"/>
+      <rect x="180" y="276" width="190" height="16" rx="6" fill="#CBD5E1"/>
+      <circle cx="395" cy="382" r="36" fill="#D97706"/>
+      <circle cx="395" cy="382" r="22" fill="#FEF3C7"/>
+      <rect x="688" y="140" width="14" height="260" rx="7" fill="#312E81"/>
+      <rect x="570" y="162" width="250" height="12" rx="6" fill="#312E81"/>
+      <path d="M585 174 L555 265 L615 265 Z" fill="#D97706" opacity="0.88"/>
+      <path d="M805 174 L775 265 L835 265 Z" fill="#D97706" opacity="0.88"/>
+      <rect x="625" y="395" width="140" height="24" rx="10" fill="#312E81"/>
+    `,
+  },
+  scene_library_research: {
+    bg1: '#FFFBEB', bg2: '#EEF2FF', accent: '#B45309', warm: '#4F46E5',
+    shapes: `
+      <rect width="960" height="540" fill="url(#g_bg)"/>
+      <rect x="95" y="75" width="770" height="250" rx="22" fill="#78350F" opacity="0.9"/>
+      <rect x="125" y="105" width="710" height="90" rx="10" fill="#FEF3C7"/>
+      <rect x="145" y="120" width="44" height="75" rx="6" fill="#E11D48"/>
+      <rect x="200" y="114" width="52" height="81" rx="6" fill="#4F46E5"/>
+      <rect x="262" y="124" width="40" height="71" rx="6" fill="#059669"/>
+      <rect x="312" y="116" width="48" height="79" rx="6" fill="#D97706"/>
+      <rect x="445" y="120" width="56" height="75" rx="6" fill="#0284C7"/>
+      <rect x="512" y="115" width="44" height="80" rx="6" fill="#7C3AED"/>
+      <rect x="568" y="124" width="50" height="71" rx="6" fill="#E11D48"/>
+      <rect x="630" y="118" width="48" height="77" rx="6" fill="#0D9488"/>
+      <rect x="125" y="212" width="710" height="85" rx="10" fill="#FEF3C7"/>
+      <rect x="180" y="355" width="600" height="125" rx="24" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="4"/>
+      <path d="M295 390 Q385 368 480 398 Q575 368 665 390 L665 452 Q575 432 480 456 Q385 432 295 452 Z" fill="#EEF2FF" stroke="#4F46E5" stroke-width="4"/>
+    `,
+  },
+  scene_finance_economy: {
+    bg1: '#F0FDF4', bg2: '#EFF6FF', accent: '#059669', warm: '#2563EB',
+    shapes: `
+      <rect width="960" height="540" fill="url(#g_bg)"/>
+      <rect x="105" y="75" width="750" height="390" rx="28" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="4"/>
+      <rect x="170" y="305" width="76" height="105" rx="12" fill="#93C5FD"/>
+      <rect x="280" y="265" width="76" height="145" rx="12" fill="#60A5FA"/>
+      <rect x="390" y="220" width="76" height="190" rx="12" fill="#3B82F6"/>
+      <rect x="500" y="185" width="76" height="225" rx="12" fill="#10B981"/>
+      <rect x="610" y="140" width="76" height="270" rx="12" fill="#059669"/>
+      <path d="M195 270 L315 235 L425 190 L535 155 L655 115" fill="none" stroke="#F59E0B" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="655" cy="115" r="14" fill="#F59E0B"/>
+      <circle cx="765" cy="340" r="48" fill="#FEF3C7" stroke="#D97706" stroke-width="6"/>
+      <circle cx="765" cy="340" r="24" fill="#F59E0B"/>
+    `,
+  },
+  scene_cultural_festival: {
+    bg1: '#FFF1F2', bg2: '#FEF3C7', accent: '#E11D48', warm: '#7C3AED',
+    shapes: `
+      <rect width="960" height="540" fill="url(#g_bg)"/>
+      <path d="M0 115 Q240 200 480 120 T960 130" fill="none" stroke="#312E81" stroke-width="5"/>
+      <circle cx="180" cy="162" r="34" fill="#E11D48"/>
+      <circle cx="330" cy="165" r="34" fill="#F59E0B"/>
+      <circle cx="480" cy="145" r="34" fill="#0EA5E9"/>
+      <circle cx="630" cy="160" r="34" fill="#10B981"/>
+      <circle cx="780" cy="152" r="34" fill="#7C3AED"/>
+      <rect x="135" y="285" width="690" height="190" rx="28" fill="#FFFFFF" stroke="#F43F5E" stroke-width="4"/>
+      <circle cx="290" cy="375" r="46" fill="#FFE4E6"/>
+      <circle cx="480" cy="375" r="54" fill="#FEF3C7"/>
+      <circle cx="670" cy="375" r="46" fill="#EDE9FE"/>
+      <path d="M275 375 L305 358 L305 392 Z" fill="#E11D48"/>
+      <circle cx="480" cy="375" r="24" fill="#F59E0B"/>
+      <rect x="652" y="357" width="36" height="36" rx="8" fill="#7C3AED"/>
+    `,
+  },
 };
 
 function buildSvgMarkup(def) {
@@ -314,7 +499,14 @@ function buildSvgMarkup(def) {
 }
 
 function sha256File(filePath) {
-  return crypto.createHash('sha256').update(fs.readFileSync(filePath)).digest('hex');
+  const raw = fs.readFileSync(filePath);
+  if (filePath.endsWith('.vtt')) {
+    return crypto
+      .createHash('sha256')
+      .update(Buffer.from(raw.toString('utf8').replace(/\r\n/g, '\n'), 'utf8'))
+      .digest('hex');
+  }
+  return crypto.createHash('sha256').update(raw).digest('hex');
 }
 
 function sha256String(value) {
@@ -325,17 +517,30 @@ function computeDialogueTextSha256(lines) {
   const payload = (lines ?? []).map((l) => ({
     voice: l.voice || 'tr-TR-EmelNeural',
     rate: l.rate || '+0%',
+    ...(l.pitch && l.pitch !== '+0Hz' ? { pitch: l.pitch } : {}),
     text: normalizeForTts(l.tr),
   }));
   return sha256String(JSON.stringify(payload));
 }
 
-function computeSingleTextSha256(voice, rate, text) {
+function computeSingleTextSha256(voice, rate, text, pitch = '+0Hz') {
   return sha256String(
     JSON.stringify({
       voice: voice || 'tr-TR-EmelNeural',
       rate: rate || '+0%',
+      ...(pitch && pitch !== '+0Hz' ? { pitch } : {}),
       text: normalizeForTts(text),
+    }),
+  );
+}
+
+function computeVocabListTextSha256(lemmas) {
+  return sha256String(
+    JSON.stringify({
+      kind: 'vocab_list_32k_v1',
+      voice: 'tr-TR-EmelNeural',
+      rate: '-5%',
+      lemmas: (lemmas ?? []).map((w) => normalizeForTts(w)),
     }),
   );
 }
@@ -426,26 +631,86 @@ function normalizeForTts(raw) {
   return cleaned || 'Türkçe';
 }
 
-async function synthesizeClip(voice, text, outMp3, rate = '+0%') {
+async function synthesizeClip(voice, text, outMp3, rate = '+0%', pitch = '+0Hz', bitrate = '48k', sampleRate = '24000') {
   const tmpMp3 = `${outMp3}.raw.mp3`;
   const tmpTxt = `${outMp3}.txt`;
   fs.writeFileSync(tmpTxt, normalizeForTts(text), 'utf8');
   try {
-    await execFileAsync('edge-tts', [
+    const ttsArgs = [
       '--voice', voice,
       `--rate=${rate}`,
+      ...(pitch && pitch !== '+0Hz' ? [`--pitch=${pitch}`] : []),
       '--file', tmpTxt,
       '--write-media', tmpMp3,
-    ]);
+    ];
+    const maxAttempts = 5;
+    for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+      try {
+        await execFileAsync('edge-tts', ttsArgs, { timeout: 60_000 });
+        break;
+      } catch (err) {
+        if (attempt === maxAttempts) throw err;
+        const delayMs = Math.min(16_000, 1500 * 2 ** (attempt - 1)) + Math.floor(Math.random() * 500);
+        console.warn(`[turkish-media] edge-tts retry ${attempt}/${maxAttempts} for ${path.basename(outMp3)} after ${delayMs}ms (${err.code || err.message?.split('\n')[0] || 'error'})`);
+        await new Promise((r) => setTimeout(r, delayMs));
+      }
+    }
     await execFileAsync('ffmpeg', [
       '-y', '-v', 'error',
       '-i', tmpMp3,
-      '-ac', '1', '-ar', '24000', '-b:a', '48k',
+      '-ac', '1', '-ar', sampleRate, '-b:a', bitrate,
       outMp3,
     ]);
   } finally {
     fs.rmSync(tmpMp3, { force: true });
     fs.rmSync(tmpTxt, { force: true });
+  }
+}
+
+async function synthesizeVocabList(lemmas, outMp3) {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'bilimyol-tr-voc-'));
+  try {
+    const silencePath = path.join(tmpDir, 'gap.mp3');
+    await execFileAsync('ffmpeg', [
+      '-y', '-v', 'error',
+      '-f', 'lavfi', '-i', 'anullsrc=r=22050:cl=mono',
+      '-t', '0.6', '-c:a', 'libmp3lame', '-b:a', '32k',
+      silencePath,
+    ]);
+
+    // Group into batches of 8 lemmas separated by sentence breaks + 0.6s pauses between batches
+    // for crisp ~0.6s pacing while keeping synthesis fast at scale.
+    const cleanLemmas = (lemmas ?? []).map((w) => normalizeForTts(w)).filter(Boolean);
+    const BATCH_SIZE = 8;
+    const partFiles = [];
+    for (let i = 0; i < cleanLemmas.length; i += BATCH_SIZE) {
+      const slice = cleanLemmas.slice(i, i + BATCH_SIZE);
+      const chunkText = slice.map((w) => `${w}.`).join('\n\n');
+      const partPath = path.join(tmpDir, `chunk_${i}.mp3`);
+      await synthesizeClip('tr-TR-EmelNeural', chunkText, partPath, '-5%', '+0Hz', '32k', '22050');
+      partFiles.push(partPath);
+      if (i + BATCH_SIZE < cleanLemmas.length) partFiles.push(silencePath);
+    }
+
+    if (partFiles.length === 1) {
+      fs.copyFileSync(partFiles[0], outMp3);
+    } else {
+      const listPath = path.join(tmpDir, 'concat.txt');
+      fs.writeFileSync(
+        listPath,
+        partFiles.map((f) => `file '${f.replace(/\\/g, '/').replace(/'/g, "'\\''")}'`).join('\n'),
+        'utf8',
+      );
+      await execFileAsync('ffmpeg', [
+        '-y', '-v', 'error',
+        '-f', 'concat', '-safe', '0', '-i', listPath,
+        '-ac', '1', '-ar', '22050', '-b:a', '32k',
+        outMp3,
+      ]);
+    }
+    return probeDurationSeconds(outMp3);
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
   }
 }
 
@@ -465,7 +730,13 @@ async function synthesizeDialogue(lines, outMp3) {
     for (let i = 0; i < lines.length; i += 1) {
       const line = lines[i];
       const partPath = path.join(tmpDir, `turn_${i}.mp3`);
-      await synthesizeClip(line.voice || 'tr-TR-EmelNeural', line.tr, partPath, line.rate || '+0%');
+      await synthesizeClip(
+        line.voice || 'tr-TR-EmelNeural',
+        line.tr,
+        partPath,
+        line.rate || '+0%',
+        line.pitch || '+0Hz',
+      );
       const dur = await probeDurationSeconds(partPath);
       turnDurations.push(dur);
       partFiles.push(partPath);
@@ -586,11 +857,13 @@ async function rasterizeScenes() {
 function collectMediaTasks() {
   const dialogues = [];
   const singles = [];
+  const vocabLists = [];
   const videos = [];
 
   for (const file of MODULE_FILES) {
     const filePath = path.join(contentDir, file);
     if (!fs.existsSync(filePath)) continue;
+    const isBundled = CORE_MODULE_FILES.has(file);
     const mod = JSON.parse(fs.readFileSync(filePath, 'utf8'));
     mod.lessons.forEach((lesson, idx) => {
       if (lesson.dialogueAudioId && Array.isArray(lesson.dialogueLines) && lesson.dialogueLines.length > 0) {
@@ -598,6 +871,7 @@ function collectMediaTasks() {
           id: lesson.dialogueAudioId,
           filename: `${lesson.dialogueAudioId}.mp3`,
           lines: lesson.dialogueLines,
+          bundled: isBundled,
         });
         if (idx === 0 && mod.videoAssetId) {
           videos.push({
@@ -607,6 +881,7 @@ function collectMediaTasks() {
             posterSceneId: lesson.sceneVisualId,
             dialogueAudioId: lesson.dialogueAudioId,
             lines: lesson.dialogueLines,
+            bundled: isBundled,
           });
         }
       }
@@ -619,6 +894,7 @@ function collectMediaTasks() {
           voice: 'tr-TR-EmelNeural',
           rate: '+0%',
           text: lesson.speaking.targetPhrase,
+          bundled: isBundled,
         });
         singles.push({
           id: slowId,
@@ -626,6 +902,7 @@ function collectMediaTasks() {
           voice: 'tr-TR-EmelNeural',
           rate: '-25%',
           text: lesson.speaking.targetPhrase,
+          bundled: isBundled,
         });
       }
       for (const card of lesson.flashcards ?? []) {
@@ -635,6 +912,16 @@ function collectMediaTasks() {
           voice: 'tr-TR-EmelNeural',
           rate: '-5%',
           text: card.front,
+          bundled: isBundled,
+        });
+      }
+      if (Array.isArray(lesson.vocabBank) && lesson.vocabBank.length > 0) {
+        const vocabId = `${lesson.dialogueAudioId}_vocab`;
+        vocabLists.push({
+          id: vocabId,
+          filename: `${vocabId}.mp3`,
+          lemmas: lesson.vocabBank.map((item) => item.lemma),
+          bundled: false,
         });
       }
     });
@@ -650,22 +937,27 @@ function collectMediaTasks() {
           id: check.listeningAudioId,
           filename: `${check.listeningAudioId}.mp3`,
           lines: check.listeningLines,
+          bundled: true,
         });
       }
     }
   }
 
-  const tysMockPath = path.join(contentDir, 'tys_mock_full.json');
-  if (!pilotOnly && fs.existsSync(tysMockPath)) {
-    const tysMock = JSON.parse(fs.readFileSync(tysMockPath, 'utf8'));
-    for (const clip of tysMock.sections?.listening?.clips ?? []) {
-      const clipId = clip.audioId || clip.id;
-      if (clipId && Array.isArray(clip.lines) && clip.lines.length > 0) {
-        dialogues.push({
-          id: clipId,
-          filename: `${clipId}.mp3`,
-          lines: clip.lines,
-        });
+  if (!pilotOnly) {
+    for (const { file, bundled } of TYS_MOCK_FILES) {
+      const tysMockPath = path.join(contentDir, file);
+      if (!fs.existsSync(tysMockPath)) continue;
+      const tysMock = JSON.parse(fs.readFileSync(tysMockPath, 'utf8'));
+      for (const clip of tysMock.sections?.listening?.clips ?? []) {
+        const clipId = clip.audioId || clip.id;
+        if (clipId && Array.isArray(clip.lines) && clip.lines.length > 0) {
+          dialogues.push({
+            id: clipId,
+            filename: `${clipId}.mp3`,
+            lines: clip.lines,
+            bundled,
+          });
+        }
       }
     }
   }
@@ -679,12 +971,44 @@ function collectMediaTasks() {
           id: item.audioId,
           filename: `${item.audioId}.mp3`,
           lines: item.audioLines,
+          bundled: CORE_PLACEMENT_AUDIO_IDS.has(item.audioId),
         });
       }
     }
   }
 
-  return { dialogues, singles, videos };
+  return { dialogues, singles, vocabLists, videos };
+}
+
+function writeBundledMediaDart(manifest) {
+  const bundled = new Set();
+  for (const img of Object.values(manifest.images ?? {})) {
+    if (img.bundled !== false) bundled.add(img.filename);
+  }
+  for (const aud of Object.values(manifest.audio ?? {})) {
+    if (aud.bundled !== false) bundled.add(aud.filename);
+  }
+  for (const vid of Object.values(manifest.videos ?? {})) {
+    if (vid.bundled !== false) {
+      bundled.add(vid.filename);
+      if (vid.captionsFilename) bundled.add(vid.captionsFilename);
+    }
+  }
+  const sorted = [...bundled].sort();
+  const dartOut = [
+    '// Generated by scripts/prepare-turkish-media.mjs. Do not edit manually.',
+    '// Bundled Turkish media filenames present in mobile/assets/lesson_media/turkish/.',
+    '// Non-bundled expansion audio streams from https://bilimyol.uz/lesson-media/turkish/.',
+    'const Set<String> turkishBundledMediaFilenames = {',
+    ...sorted.map((name) => `  '${name}',`),
+    '};',
+    '',
+  ].join('\n');
+  fs.writeFileSync(
+    path.join(rootDir, 'mobile', 'lib', 'data', 'datasources', 'turkish_bundled_media.g.dart'),
+    dartOut,
+    'utf8',
+  );
 }
 
 async function verifyManifest() {
@@ -692,19 +1016,23 @@ async function verifyManifest() {
     throw new Error(`Missing media manifest: ${manifestPath}`);
   }
   const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
-  const checkAsset = (filename, expectedSha) => {
+  const checkAsset = (filename, expectedSha, isBundled = true) => {
     const w = path.join(webDir, filename);
     const f = path.join(flutterDir, filename);
     if (!fs.existsSync(w)) throw new Error(`Missing Web asset: ${w}`);
-    if (!fs.existsSync(f)) throw new Error(`Missing Flutter asset: ${f}`);
     const sw = sha256File(w);
-    const sf = sha256File(f);
-    if (sw !== sf) throw new Error(`Byte mismatch Web vs Flutter for ${filename}`);
     if (expectedSha && sw !== expectedSha) throw new Error(`Manifest hash mismatch for ${filename}`);
+    if (isBundled) {
+      if (!fs.existsSync(f)) throw new Error(`Missing bundled Flutter asset: ${f}`);
+      const sf = sha256File(f);
+      if (sw !== sf) throw new Error(`Byte mismatch Web vs Flutter for bundled asset ${filename}`);
+    } else if (fs.existsSync(f)) {
+      throw new Error(`Remote-streamed expansion asset should not be duplicated into Flutter assets: ${f}`);
+    }
   };
 
   for (const img of Object.values(manifest.images ?? {})) {
-    checkAsset(img.filename, img.sha256);
+    checkAsset(img.filename, img.sha256, img.bundled !== false);
     const svgPath = path.join(svgDir, img.filename.replace(/\.png$/, '.svg'));
     if (fs.existsSync(svgPath)) {
       const svg = fs.readFileSync(svgPath, 'utf8');
@@ -713,13 +1041,16 @@ async function verifyManifest() {
       }
     }
   }
-  const { dialogues, singles } = collectMediaTasks();
+  const { dialogues, singles, vocabLists } = collectMediaTasks();
   const expectedTextHashById = new Map();
   for (const d of dialogues) {
     expectedTextHashById.set(d.id, computeDialogueTextSha256(d.lines));
   }
   for (const s of singles) {
-    expectedTextHashById.set(s.id, computeSingleTextSha256(s.voice, s.rate, s.text));
+    expectedTextHashById.set(s.id, computeSingleTextSha256(s.voice, s.rate, s.text, s.pitch));
+  }
+  for (const v of vocabLists) {
+    expectedTextHashById.set(v.id, computeVocabListTextSha256(v.lemmas));
   }
 
   for (const [id, expectedTextSha] of expectedTextHashById.entries()) {
@@ -735,21 +1066,26 @@ async function verifyManifest() {
     }
   }
 
+  let bundledAudioCount = 0;
+  let remoteAudioCount = 0;
   for (const aud of Object.values(manifest.audio ?? {})) {
     if (!Number.isFinite(aud.durationSeconds) || aud.durationSeconds <= 0) {
       throw new Error(`Invalid durationSeconds for audio ${aud.filename}`);
     }
-    checkAsset(aud.filename, aud.sha256);
+    const isBundled = aud.bundled !== false;
+    if (isBundled) bundledAudioCount += 1;
+    else remoteAudioCount += 1;
+    checkAsset(aud.filename, aud.sha256, isBundled);
   }
   for (const vid of Object.values(manifest.videos ?? {})) {
     if (!Number.isFinite(vid.durationSeconds) || vid.durationSeconds <= 0) {
       throw new Error(`Invalid durationSeconds for video ${vid.filename}`);
     }
-    checkAsset(vid.filename, vid.sha256);
-    checkAsset(vid.captionsFilename, vid.captionsSha256);
+    checkAsset(vid.filename, vid.sha256, vid.bundled !== false);
+    checkAsset(vid.captionsFilename, vid.captionsSha256, vid.bundled !== false);
   }
   console.log(
-    `Turkish media verified: ${Object.keys(manifest.images).length} PNG scenes, ${Object.keys(manifest.audio).length} neural Turkish MP3 audio clips, ${Object.keys(manifest.videos).length} Reels MP4 micro-videos + WebVTT captions (100% Web/Flutter byte parity).`,
+    `Turkish media verified: ${Object.keys(manifest.images).length} PNG scenes, ${Object.keys(manifest.audio).length} neural Turkish MP3 clips (${bundledAudioCount} bundled + ${remoteAudioCount} remote-streamed), ${Object.keys(manifest.videos).length} Reels MP4 micro-videos + WebVTT captions.`,
   );
 }
 
@@ -766,11 +1102,11 @@ async function main() {
     ? JSON.parse(fs.readFileSync(manifestPath, 'utf8'))
     : { images: {}, audio: {}, videos: {} };
 
-  console.log('[turkish-media] Rasterizing 14 editorial scene SVGs -> PNG...');
+  console.log(`[turkish-media] Rasterizing ${Object.keys(SCENE_SVGS).length} editorial scene SVGs -> PNG...`);
   const images = await rasterizeScenes();
 
-  const { dialogues, singles, videos } = collectMediaTasks();
-  const baselineHashes = await loadBaselineTextHashes('ffe63a9');
+  const { dialogues, singles, vocabLists, videos } = collectMediaTasks();
+  const baselineHashes = await loadBaselineTextHashes('47692bb');
   const prevAudio = existingManifest.audio ?? {};
   const audio = {};
   const dialogueTurnMap = new Map();
@@ -786,13 +1122,14 @@ async function main() {
     const previousTextSha = prevAudio[item.id]?.textSha256 ?? baselineHashes.get(item.id);
     const textChanged = !previousTextSha || previousTextSha !== currentTextSha;
     const needsTurnTimings = videoDialogueIds.has(item.id) && !prevAudio[item.id]?.turnDurations;
+    const missingFlutter = item.bundled && !fs.existsSync(flutterOut);
     let durationSeconds;
-    if (forceAll || !fs.existsSync(webOut) || !fs.existsSync(flutterOut) || needsTurnTimings || textChanged) {
+    if (forceAll || !fs.existsSync(webOut) || missingFlutter || needsTurnTimings || textChanged) {
       if (textChanged && fs.existsSync(webOut)) {
         console.log(`[turkish-media] Text changed -> re-synthesizing dialogue ${item.id}`);
       }
       const res = await synthesizeDialogue(item.lines, webOut);
-      copyBoth(webOut, item.filename);
+      if (item.bundled) copyBoth(webOut, item.filename);
       durationSeconds = res.totalDuration;
       dialogueTurnMap.set(item.id, res.turnDurations);
       resynthesizedDialogueIds.add(item.id);
@@ -804,6 +1141,7 @@ async function main() {
       id: item.id,
       filename: item.filename,
       source: `/lesson-media/turkish/${item.filename}`,
+      bundled: item.bundled,
       durationSeconds,
       turnDurations: dialogueTurnMap.get(item.id),
       bytes: fs.statSync(webOut).size,
@@ -816,27 +1154,55 @@ async function main() {
   await runPool(singles, 6, async (item) => {
     const webOut = path.join(webDir, item.filename);
     const flutterOut = path.join(flutterDir, item.filename);
-    const currentTextSha = computeSingleTextSha256(item.voice, item.rate, item.text);
+    const currentTextSha = computeSingleTextSha256(item.voice, item.rate, item.text, item.pitch);
     const previousTextSha = prevAudio[item.id]?.textSha256 ?? baselineHashes.get(item.id);
     const textChanged = !previousTextSha || previousTextSha !== currentTextSha;
-    if (forceAll || !fs.existsSync(webOut) || !fs.existsSync(flutterOut) || textChanged) {
+    const missingFlutter = item.bundled && !fs.existsSync(flutterOut);
+    if (forceAll || !fs.existsSync(webOut) || missingFlutter || textChanged) {
       if (textChanged && fs.existsSync(webOut)) {
         console.log(`[turkish-media] Text changed -> re-synthesizing clip ${item.id}`);
       }
-      await synthesizeClip(item.voice, item.text, webOut, item.rate);
-      copyBoth(webOut, item.filename);
+      await synthesizeClip(item.voice, item.text, webOut, item.rate, item.pitch || '+0Hz');
+      if (item.bundled) copyBoth(webOut, item.filename);
     }
     const durationSeconds = await probeDurationSeconds(webOut);
     audio[item.id] = {
       id: item.id,
       filename: item.filename,
       source: `/lesson-media/turkish/${item.filename}`,
+      bundled: item.bundled,
       durationSeconds,
       bytes: fs.statSync(webOut).size,
       sha256: sha256File(webOut),
       textSha256: currentTextSha,
     };
   });
+
+  if (vocabLists.length > 0) {
+    console.log(`[turkish-media] Synthesizing ${vocabLists.length} word-only 32kbps vocab-list MP3s (remote-streamed)...`);
+    await runPool(vocabLists, 4, async (item) => {
+      const webOut = path.join(webDir, item.filename);
+      const currentTextSha = computeVocabListTextSha256(item.lemmas);
+      const previousTextSha = prevAudio[item.id]?.textSha256;
+      const textChanged = !previousTextSha || previousTextSha !== currentTextSha;
+      let durationSeconds;
+      if (forceAll || !fs.existsSync(webOut) || textChanged) {
+        durationSeconds = await synthesizeVocabList(item.lemmas, webOut);
+      } else {
+        durationSeconds = await probeDurationSeconds(webOut);
+      }
+      audio[item.id] = {
+        id: item.id,
+        filename: item.filename,
+        source: `/lesson-media/turkish/${item.filename}`,
+        bundled: false,
+        durationSeconds,
+        bytes: fs.statSync(webOut).size,
+        sha256: sha256File(webOut),
+        textSha256: currentTextSha,
+      };
+    });
+  }
 
   const videoEntries = { ...(existingManifest.videos ?? {}) };
   console.log(`[turkish-media] Rendering ${videos.length} Reels-style Turkish MP4 micro-videos + WebVTT...`);
@@ -849,21 +1215,22 @@ async function main() {
     const audioMeta = audio[vid.dialogueAudioId];
     const vttText = buildWebVtt(vid.lines, audioMeta.turnDurations ?? []);
     fs.writeFileSync(webVtt, vttText, 'utf8');
-    copyBoth(webVtt, vid.captionsFilename);
+    if (vid.bundled) copyBoth(webVtt, vid.captionsFilename);
 
     const dialogueChanged = resynthesizedDialogueIds.has(vid.dialogueAudioId);
-    if (forceAll || dialogueChanged || !fs.existsSync(webMp4) || !fs.existsSync(flutterMp4)) {
+    if (forceAll || dialogueChanged || !fs.existsSync(webMp4) || (vid.bundled && !fs.existsSync(flutterMp4))) {
       if (dialogueChanged && fs.existsSync(webMp4)) {
         console.log(`[turkish-media] Dialogue updated -> re-rendering video ${vid.id}`);
       }
       await buildMicroVideo(posterPng, dialogueMp3, webMp4, audioMeta.durationSeconds);
-      copyBoth(webMp4, vid.filename);
+      if (vid.bundled) copyBoth(webMp4, vid.filename);
     }
     const durationSeconds = await probeDurationSeconds(webMp4);
     videoEntries[vid.id] = {
       id: vid.id,
       filename: vid.filename,
       source: `/lesson-media/turkish/${vid.filename}`,
+      bundled: vid.bundled,
       captionsFilename: vid.captionsFilename,
       captions: `/lesson-media/turkish/${vid.captionsFilename}`,
       posterImage: `/lesson-media/turkish/${vid.posterSceneId}.png`,
@@ -877,11 +1244,14 @@ async function main() {
   const finalManifest = {
     generatedAt: new Date().toISOString(),
     voices: ['tr-TR-EmelNeural', 'tr-TR-AhmetNeural'],
+    voiceNote:
+      'Turkish edge-tts provides 2 base neural voices (tr-TR-EmelNeural, tr-TR-AhmetNeural); multi-speaker variation in expansion TYS mocks uses rate/pitch variants of these 2 base voices.',
     images,
     audio,
     videos: videoEntries,
   };
   fs.writeFileSync(manifestPath, `${JSON.stringify(finalManifest, null, 2)}\n`, 'utf8');
+  writeBundledMediaDart(finalManifest);
   console.log(
     `[turkish-media] Done! ${Object.keys(images).length} scenes, ${Object.keys(audio).length} neural audio clips, ${Object.keys(videoEntries).length} MP4 micro-videos.`,
   );

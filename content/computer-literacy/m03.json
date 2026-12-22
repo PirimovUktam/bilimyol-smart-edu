@@ -1,7 +1,9 @@
 {
   "id": "computer_m03",
   "title": "Windows 11 operatsion tizimi",
+  "titleRu": "Операционная система Windows 11",
   "description": "Windows ish stolini boshqarish, sozlamalarni topish va qurilmani o‘zingizga moslashni o‘rganing.",
+  "descriptionRu": "Научитесь управлять рабочим столом Windows, находить нужные параметры и настраивать устройство под себя.",
   "lessons": [
     {
       "title": "Windows nima va operatsion tizim qanday ishlaydi?",
@@ -24,19 +26,22 @@
           "term": "Operatsion tizim",
           "meaning": "Kompyuterning qurilmalari, fayllari va ilovalari bilan ishlashni muvofiqlashtiradigan asosiy dastur.",
           "en": "Operating system",
-          "ru": "Операционная система"
+          "ru": "Операционная система",
+          "meaningRu": "Основная программа, координирующая работу устройств, файлов и приложений компьютера."
         },
         {
           "term": "Sign out",
           "meaning": "Joriy foydalanuvchi akkauntidan chiqadi.",
           "en": "Sign out",
-          "ru": "Выйти"
+          "ru": "Выйти",
+          "meaningRu": "Выход из текущей учётной записи пользователя."
         },
         {
           "term": "Shut down",
           "meaning": "Windows ishini yakunlab kompyuterni o‘chiradi.",
           "en": "Shut down",
-          "ru": "Завершение работы"
+          "ru": "Завершение работы",
+          "meaningRu": "Корректное завершение работы Windows и выключение компьютера."
         }
       ],
       "demonstration": [
@@ -44,19 +49,25 @@
           "action": "Windows ish stoliga kiring",
           "detail": "Yuklanish tugagach hisobga kiring; shaxsiy qurilmada faqat o‘zingizga tegishli paroldan foydalaning.",
           "en": "Sign in",
-          "ru": "Войти"
+          "ru": "Войти",
+          "actionRu": "Войдите на рабочий стол Windows",
+          "detailRu": "После загрузки войдите в учётную запись; на личном устройстве используйте только собственный пароль."
         },
         {
           "action": "Ishdan vaqtincha keting",
           "detail": "Windows+L bilan ekranni qulflang; qaytganda hisobingizni oching.",
           "en": "Lock",
-          "ru": "Заблокировать"
+          "ru": "Заблокировать",
+          "actionRu": "Отойдите от компьютера ненадолго",
+          "detailRu": "Заблокируйте экран сочетанием Windows+L, а по возвращении снова войдите в учётную запись."
         },
         {
           "action": "Ishni yakunlang",
           "detail": "Fayllarni saqlang, Start > Power > Shut downni tanlang. Windows 10 va 11da menyu joylashuvi biroz farq qilishi mumkin.",
           "en": "Start > Power > Shut down",
-          "ru": "Пуск > Питание > Завершение работы"
+          "ru": "Пуск > Питание > Завершение работы",
+          "actionRu": "Завершите работу",
+          "detailRu": "Сохраните файлы и выберите Start > Power > Shut down. В Windows 10 и 11 расположение меню может немного отличаться."
         }
       ],
       "visual": {
@@ -69,7 +80,16 @@
           "Ilovada ishlash",
           "Saqlash va xavfsiz tugatish"
         ],
-        "caption": "Kompyuterni o‘chirishdan avval ochiq ishni saqlang."
+        "caption": "Kompyuterni o‘chirishdan avval ochiq ishni saqlang.",
+        "titleRu": "Рабочий день в Windows",
+        "labelsRu": [
+          "Включение питания",
+          "Загрузка Windows",
+          "Вход в учётную запись",
+          "Работа в приложениях",
+          "Сохранение и безопасное завершение"
+        ],
+        "captionRu": "Перед выключением компьютера обязательно сохраните открытую работу."
       },
       "activity": {
         "kind": "windows",
@@ -80,7 +100,15 @@
           "Natijada nima bo‘lishini ko‘ring.",
           "Xato javob izohini o‘qib, yangi vaziyatni sinang."
         ],
-        "task": "Tanaffusga chiqish, boshqa odamga akkaunt topshirish va kun oxirida ishni yakunlash holatlariga mos amalni tanlang."
+        "task": "Tanaffusga chiqish, boshqa odamga akkaunt topshirish va kun oxirida ishni yakunlash holatlariga mos amalni tanlang.",
+        "goalRu": "Выберите действие Windows и способ завершения работы, подходящие к ситуации.",
+        "instructionsRu": [
+          "Прочитайте карточку с ситуацией.",
+          "Выберите Lock, Sign out, Shut down или Restart.",
+          "Посмотрите, к какому результату приведёт выбор.",
+          "При ошибке изучите пояснение и попробуйте новую ситуацию."
+        ],
+        "taskRu": "Выберите подходящее действие для выхода на перерыв, передачи компьютера другому пользователю и завершения работы в конце дня."
       },
       "examples": [
         "Sinf kompyuteridan bir necha daqiqaga uzoqlashganda Lock ekranni himoyalaydi, ochiq ishni yopmaydi.",
@@ -95,6 +123,15 @@
         "criteria": [
           "To‘rtta amal vaziyatga mos ajratilgan.",
           "O‘chirishdan avval saqlash zarurligi ko‘rsatilgan."
+        ],
+        "instructionsRu": [
+          "Напишите по одной повседневной ситуации для каждого действия: Lock, Sign out, Shut down и Restart.",
+          "Откройте в Windows меню Start, найдите меню Power и посмотрите, где находится Shut down; реально выключайте устройство только по окончании работы.",
+          "Укажите, какое из этих действий не сохраняет файлы автоматически."
+        ],
+        "criteriaRu": [
+          "Все четыре действия сопоставлены с подходящими ситуациями.",
+          "Указана необходимость сохранять файлы перед выключением."
         ]
       },
       "quiz": [
@@ -113,6 +150,19 @@
             "Sign out ochiq sessiyani yopishi mumkin, saqlanmagan ish yo‘qolishi ehtimoli bor.",
             "Lock ekranga kirishni to‘sadi va odatda ilovalarni ochiq qoldiradi.",
             "Shut down ishni yakunlab kompyuterni o‘chiradi."
+          ],
+          "promptRu": "Вы отходите от компьютера в библиотеке на несколько минут, но файлы должны остаться открытыми. Что вы сделаете?",
+          "optionsRu": [
+            "Удалю браузер и включу монитор",
+            "Выйду из учётной записи, не сохранив файл",
+            "Заблокирую экран сочетанием Windows+L",
+            "Выберу Shut down"
+          ],
+          "explanationsRu": [
+            "Действия с браузером и монитором не защищают учётную запись.",
+            "Sign out завершает сеанс, и несохранённая работа может пропасть.",
+            "Lock закрывает доступ к экрану и обычно оставляет приложения открытыми.",
+            "Shut down завершает работу и выключает компьютер."
           ]
         },
         {
@@ -130,6 +180,19 @@
             "Matnni foydalanuvchi klaviaturada kiritadi.",
             "Fayl nomini saqlashda foydalanuvchi belgilashi mumkin.",
             "Operatsion tizim qurilma va ilovalar ishini muvofiqlashtiradi."
+          ],
+          "promptRu": "Текстовый редактор открыт внутри Windows. Какова роль Windows?",
+          "optionsRu": [
+            "Только печатать документ на бумаге",
+            "Только набирать буквы на клавиатуре",
+            "Автоматически задавать имя текстового файла",
+            "Управлять средой взаимодействия приложений с устройствами"
+          ],
+          "explanationsRu": [
+            "Печатью занимается принтер — это не единственная задача Windows.",
+            "Текст на клавиатуре набирает сам пользователь.",
+            "Имя файла при сохранении обычно задаёт пользователь.",
+            "Операционная система координирует работу устройств и приложений."
           ]
         },
         {
@@ -147,6 +210,19 @@
             "O‘chirgandan keyin faylga o‘zgartirish kiritib bo‘lmaydi.",
             "Lock elektrni uzishni xavfsiz qilmaydi.",
             "Monitorni o‘chirish Windowsni yakunlamaydi."
+          ],
+          "promptRu": "В конце дня вы хотите сохранить документ и выключить компьютер. Какой порядок правильный?",
+          "optionsRu": [
+            "Сохранить файл, затем Start > Power > Shut down",
+            "Нажать Shut down, а потом сохранить файл",
+            "Нажать Windows+L и выдернуть шнур питания",
+            "Выключить только монитор"
+          ],
+          "explanationsRu": [
+            "Сначала сохранение, а затем корректное выключение через меню Windows снижает риск потери данных.",
+            "После выключения внести изменения в файл уже невозможно.",
+            "Блокировка экрана не делает отключение от розетки безопасным.",
+            "Выключение монитора не завершает работу Windows."
           ]
         },
         {
@@ -164,6 +240,19 @@
             "Restart Windowsni yopib qayta yuklaydi; yangilanishlar ba’zan shuni talab qiladi.",
             "Sign out akkauntdan chiqadi, tizimni qayta yuklamaydi.",
             "Lock ekranni qulflaydi."
+          ],
+          "promptRu": "После завершения обновления программы система попросила перезапустить компьютер. Какая команда нужна?",
+          "optionsRu": [
+            "Проводник (File Explorer)",
+            "Перезагрузка (Restart)",
+            "Выйти (Sign out)",
+            "Заблокировать (Lock)"
+          ],
+          "explanationsRu": [
+            "File Explorer — это приложение для просмотра файлов.",
+            "Restart закрывает Windows и загружает систему заново — обновления часто требуют именно этого.",
+            "Sign out выходит из учётной записи, не перезагружая систему.",
+            "Lock лишь блокирует экран."
           ]
         },
         {
@@ -181,6 +270,19 @@
             "Matn muharriri software hisoblanadi.",
             "Operatsion tizim ilovalar ishlashi uchun muhit yaratadi; matn muharriri hujjat yaratadi.",
             "Klaviatura jismoniy kiritish qurilmasi."
+          ],
+          "promptRu": "Почему нельзя считать Windows и текстовый редактор одним и тем же?",
+          "optionsRu": [
+            "Windows — это просто принтер",
+            "Текстовый редактор — физическая деталь компьютера",
+            "Windows — операционная система, а текстовый редактор — приложение для создания документов",
+            "Оба они являются клавиатурой"
+          ],
+          "explanationsRu": [
+            "Windows управляет устройствами и приложениями, а не является принтером.",
+            "Текстовый редактор относится к программному обеспечению (software).",
+            "Операционная система создаёт среду для приложений, а текстовый редактор служит для работы с текстом.",
+            "Клавиатура — это физическое устройство ввода."
           ]
         }
       ],
@@ -203,7 +305,34 @@
       "prerequisites": [
         "lesson_computer_02_04"
       ],
-      "nextLessonId": "lesson_computer_03_02"
+      "nextLessonId": "lesson_computer_03_02",
+      "translationSource": "ai",
+      "titleRu": "Что такое Windows и как работает операционная система?",
+      "descriptionRu": "Узнайте о роли Windows на компьютере и об основных этапах работы с системой.",
+      "objectivesRu": [
+        "Различает функции операционной системы и приложений.",
+        "Выбирает подходящее действие — блокировку, выход из учётной записи или выключение Windows — в зависимости от ситуации."
+      ],
+      "introductionRu": "После включения компьютера появляется рабочий стол, открываются приложения и сохраняются файлы. Если понимать, как Windows обеспечивает эту работу, повседневные действия становятся простыми и понятными.",
+      "explanationRu": [
+        "Операционная система — это базовый программный слой компьютера. Windows координирует работу процессора, памяти, экрана и других устройств, обеспечивает доступ к файлам и позволяет запускать приложения. После включения устройству нужно немного времени, чтобы Windows загрузилась.",
+        "Windows — это не то же самое, что обычное приложение. Windows создаёт рабочую среду, а Paint или браузер — это отдельные приложения для конкретных задач. Можно работать сразу с несколькими программами и переключаться между их окнами. Внешний вид интерфейса может немного различаться в зависимости от обновлений и характеристик устройства.",
+        "С Windows 10 всё ещё можно работать, однако её стандартная поддержка завершилась 14 октября 2025 года. Microsoft предлагает расширенные обновления безопасности (ESU) для подходящих устройств и пользователей на отдельных условиях. Если это школьный или рабочий компьютер, планируйте обновление вместе с IT-специалистом и обязательно сделайте резервную копию важных файлов перед заменой системы.",
+        "Если вы отходите от компьютера ненадолго, заблокируйте его сочетанием Windows+L. Чтобы закрыть свою учётную запись, выберите Start > значок профиля > Sign out. По окончании работы сохраните файлы и выберите Start > Power > Shut down. Команда Restart перезагружает систему и отличается от полного выключения."
+      ],
+      "examplesRu": [
+        "Если вы отходите от школьного компьютера на несколько минут, Lock защищает экран и не закрывает открытые программы.",
+        "Перед тем как уступить компьютер в учебном классе другому человеку, может потребоваться выйти из своей учётной записи."
+      ],
+      "summaryRu": [
+        "Windows — операционная система, управляющая работой устройств и приложений.",
+        "Lock, Sign out, Shut down и Restart решают разные задачи; перед выключением всегда сохраняйте работу."
+      ],
+      "commonMistakesRu": [
+        "Принимать выключение монитора за выключение Windows.",
+        "Считать Lock и Sign out одним и тем же действием."
+      ],
+      "reminderRu": "На следующем уроке вы изучите рабочий стол (Desktop), меню Start и панель задач (Taskbar)."
     },
     {
       "title": "Desktop, Start Menu va Taskbar",
@@ -225,19 +354,22 @@
           "term": "Desktop",
           "meaning": "Windowsga kirgandan keyin ko‘rinadigan ish maydoni.",
           "en": "Desktop",
-          "ru": "Рабочий стол"
+          "ru": "Рабочий стол",
+          "meaningRu": "Рабочая область экрана, отображаемая после входа в Windows."
         },
         {
           "term": "Start menu",
           "meaning": "Ilovalar, qidiruv va quvvat amallarini ochadigan menyu.",
           "en": "Start menu",
-          "ru": "Меню «Пуск»"
+          "ru": "Меню «Пуск»",
+          "meaningRu": "Меню для запуска приложений, поиска и управления питанием."
         },
         {
           "term": "Taskbar",
           "meaning": "Ochiq va mahkamlangan ilovalar belgilarini ko‘rsatadigan panel.",
           "en": "Taskbar",
-          "ru": "Панель задач"
+          "ru": "Панель задач",
+          "meaningRu": "Панель со значками открытых и закреплённых приложений."
         }
       ],
       "demonstration": [
@@ -245,19 +377,25 @@
           "action": "Startni oching",
           "detail": "Start tugmasini tanlang yoki Windows tugmasini bosing.",
           "en": "Start",
-          "ru": "Пуск"
+          "ru": "Пуск",
+          "actionRu": "Откройте меню Start",
+          "detailRu": "Нажмите кнопку Start или клавишу Windows на клавиатуре."
         },
         {
           "action": "Ilovani qidiring",
           "detail": "Start ochilgach ilova nomini yozing va natijada to‘g‘ri ilovani tanlang.",
           "en": "Search",
-          "ru": "Поиск"
+          "ru": "Поиск",
+          "actionRu": "Найдите приложение через поиск",
+          "detailRu": "После открытия Start начните вводить название приложения и выберите нужный результат."
         },
         {
           "action": "Ochiq oynaga qayting",
           "detail": "Taskbar belgisi orqali ilova oynasiga qayting; Win+Tab ham ochiq oynalarni ko‘rsatadi.",
           "en": "Taskbar",
-          "ru": "Панель задач"
+          "ru": "Панель задач",
+          "actionRu": "Вернитесь к открытому окну",
+          "detailRu": "Нажмите значок приложения на Taskbar; сочетание Win+Tab также показывает открытые окна."
         }
       ],
       "visual": {
@@ -268,7 +406,14 @@
           "Start: ilova va quvvat menyusi",
           "Taskbar: ochiq va mahkamlangan ilovalar"
         ],
-        "caption": "Windows 10 va 11da tugmalar joyi yoki menyu ko‘rinishi farq qilishi mumkin."
+        "caption": "Windows 10 va 11da tugmalar joyi yoki menyu ko‘rinishi farq qilishi mumkin.",
+        "titleRu": "Три части рабочей среды Windows",
+        "labelsRu": [
+          "Desktop: рабочая область",
+          "Start: меню приложений и питания",
+          "Taskbar: открытые и закреплённые приложения"
+        ],
+        "captionRu": "В Windows 10 и 11 расположение кнопок и вид меню могут немного отличаться."
       },
       "activity": {
         "kind": "windows",
@@ -279,7 +424,15 @@
           "Ilovani ishga tushiring.",
           "Taskbar yoki Alt+Tab orqali unga qayting va mashqni takrorlang."
         ],
-        "task": "Settings ilovasini Start orqali toping, oching va Taskbar qayerda ekanini ko‘rsating."
+        "task": "Settings ilovasini Start orqali toping, oching va Taskbar qayerda ekanini ko‘rsating.",
+        "goalRu": "Найдите приложение через Start и вернитесь к нему через Taskbar.",
+        "instructionsRu": [
+          "Осмотрите ярлыки на Desktop.",
+          "Откройте Start и введите в поиск название нужного приложения.",
+          "Запустите приложение.",
+          "Вернитесь к нему через Taskbar или Alt+Tab и повторите упражнение."
+        ],
+        "taskRu": "Найдите приложение Settings через Start, откройте его и покажите, где находится Taskbar."
       },
       "examples": [
         "Brauzer ko‘p ishlatilsa, uni Taskbarga mahkamlash keyingi kirishni tezlashtiradi.",
@@ -294,6 +447,15 @@
         "criteria": [
           "Uch qism to‘g‘ri topilgan.",
           "Ilova Startdan ochilib, Taskbardan qayta tanlangan."
+        ],
+        "instructionsRu": [
+          "Найдите Desktop, Start и Taskbar на своём устройстве Windows.",
+          "Откройте Settings через меню Start.",
+          "Вернитесь к открытому окну через Taskbar; если закрепление не нужно, не меняйте настройки."
+        ],
+        "criteriaRu": [
+          "Все три элемента интерфейса найдены верно.",
+          "Приложение открыто через Start и повторно выбрано через Taskbar."
         ]
       },
       "quiz": [
@@ -312,6 +474,19 @@
             "Monitor tugmasi ilova izlamaydi.",
             "Taskbarni yashirish topishni qiyinlashtirishi mumkin.",
             "Start orqali qidiruv ilova nomini yozib topishga yordam beradi."
+          ],
+          "promptRu": "Вы хотите быстро найти приложение по его названию. Какой способ удобнее всего?",
+          "optionsRu": [
+            "Сменить фон Desktop",
+            "Нажать кнопку на мониторе",
+            "Скрыть Taskbar",
+            "Открыть Start и ввести название приложения в поиск"
+          ],
+          "explanationsRu": [
+            "Смена обоев не выполняет поиск программ.",
+            "Кнопка монитора не ищет приложения.",
+            "Скрытие панели задач только усложнит навигацию.",
+            "Поиск в меню Start позволяет быстро найти приложение по имени."
           ]
         },
         {
@@ -329,6 +504,19 @@
             "Recycle Bin o‘chirilgan fayllar uchun.",
             "Quvvat kabeli ekran boshqaruvi emas.",
             "Til ko‘rsatkichi kiritish tilini ko‘rsatadi."
+          ],
+          "promptRu": "Где посмотреть, чтобы вернуться к уже открытому окну на экране?",
+          "optionsRu": [
+            "Панель задач (Taskbar)",
+            "Файл внутри Recycle Bin",
+            "Кабель питания",
+            "Индикатор языка ввода"
+          ],
+          "explanationsRu": [
+            "Taskbar отображает значки открытых приложений и позволяет быстро к ним вернуться.",
+            "Recycle Bin предназначен для удалённых файлов.",
+            "Кабель питания не управляет окнами на экране.",
+            "Индикатор языка показывает текущую раскладку клавиатуры."
           ]
         },
         {
@@ -346,6 +534,19 @@
             "Standart holatda Windows 11 Start tugmasi markazda, Windows 10da chap tomonda; foydalanuvchi sozlamani o‘zgartirishi mumkin.",
             "Bu odatiy joylashuvni noto‘g‘ri aytadi.",
             "Start Recycle Bin ichida bo‘lmaydi."
+          ],
+          "promptRu": "Где по умолчанию находится кнопка Start в Windows 11 и где — в Windows 10?",
+          "optionsRu": [
+            "В Windows 10 кнопки Start нет",
+            "В Windows 11 по центру Taskbar, в Windows 10 — слева",
+            "В Windows 11 сверху экрана, в Windows 10 — только на Desktop",
+            "В обеих версиях только внутри Recycle Bin"
+          ],
+          "explanationsRu": [
+            "В Windows 10 меню Start присутствует.",
+            "По умолчанию в Windows 11 кнопка Start находится по центру, а в Windows 10 — слева; пользователь может изменить это в настройках.",
+            "Это неверное описание стандартного расположения.",
+            "Кнопка Start никогда не размещается в Recycle Bin."
           ]
         },
         {
@@ -363,6 +564,19 @@
             "Batareya qurilma qismini almashtirishni talab qiladi.",
             "Taskbar ochish va ochiq oyna orasida o‘tishga xizmat qiladi.",
             "Belgi bosish o‘chirish buyrug‘i emas."
+          ],
+          "promptRu": "Что может произойти при нажатии на значок на Taskbar?",
+          "optionsRu": [
+            "Переустановка Windows",
+            "Замена аккумулятора",
+            "Открытие закреплённого приложения или возврат к его окну",
+            "Автоматическое удаление файла"
+          ],
+          "explanationsRu": [
+            "Переустановка системы — отдельная сложная процедура.",
+            "Замена аккумулятора — физическое обслуживание устройства.",
+            "Taskbar служит для запуска закреплённых программ и переключения на открытые окна.",
+            "Нажатие значка на панели задач не удаляет файлы."
           ]
         },
         {
@@ -380,6 +594,19 @@
             "Taskbar bu vazifani bajarmaydi.",
             "Qulflash fayl yoki yorliqni o‘chirmaydi.",
             "Yorliq asl faylga yo‘l ko‘rsatadi; aynan nimani o‘chirayotganingizni tasdiqlash kerak."
+          ],
+          "promptRu": "Вы хотите удалить ярлык с Desktop, но сохранить сам исходный файл. На что обратить внимание?",
+          "optionsRu": [
+            "Очистить Recycle Bin со всеми файлами",
+            "Щёлкнуть по Taskbar",
+            "Заблокировать Windows",
+            "Отличать ярлык от исходного файла и проверять окно подтверждения Delete"
+          ],
+          "explanationsRu": [
+            "Очистка Recycle Bin затруднит восстановление удалённых файлов.",
+            "Taskbar не решает эту задачу.",
+            "Блокировка экрана не удаляет файлы и ярлыки.",
+            "Ярлык лишь ссылается на файл; важно убедиться, что вы удаляете именно ярлык, а не оригинал."
           ]
         }
       ],
@@ -400,7 +627,33 @@
       "prerequisites": [
         "lesson_computer_03_01"
       ],
-      "nextLessonId": "lesson_computer_03_03"
+      "nextLessonId": "lesson_computer_03_03",
+      "translationSource": "ai",
+      "titleRu": "Рабочий стол (Desktop), меню Start и панель задач (Taskbar)",
+      "descriptionRu": "Научитесь быстро находить приложения и открытые окна на рабочем столе Windows.",
+      "objectivesRu": [
+        "Различает назначение Desktop, Start Menu и Taskbar.",
+        "Находит и открывает нужное приложение через Start или Taskbar."
+      ],
+      "introductionRu": "Нужно быстро открыть учебный документ, но на рабочем столе много значков. Понимание ролей Desktop, Start и Taskbar упрощает поиск программ.",
+      "explanationRu": [
+        "Desktop (рабочий стол) — это основная рабочая область, которая открывается после входа в Windows. На нём могут находиться фон, ярлыки, файлы и папки. Ярлык лишь ведёт к программе или файлу; удаление ярлыка обычно не удаляет сам исходный файл.",
+        "Меню Start даёт доступ к приложениям, поиску и командам питания. В Windows 11 кнопка Start по умолчанию расположена по центру Taskbar, а в Windows 10 — слева; пользователь может изменить это расположение. Клавиша Windows также открывает Start.",
+        "В Windows 10 панель Taskbar можно переместить к любому краю экрана; в Windows 11 она обычно находится внизу, а значки можно выровнять по левому краю или по центру. На ней отображаются открытые окна и закреплённые приложения. Щёлкните значок, чтобы вернуться к окну; через контекстное меню приложение можно закрепить на Taskbar или открепить от неё. Внешний вид меню зависит от версии системы."
+      ],
+      "examplesRu": [
+        "Если вы часто пользуетесь браузером, закрепите его на Taskbar для быстрого запуска.",
+        "Когда открыто несколько документов, можно вернуться к нужному через его значок на Taskbar."
+      ],
+      "summaryRu": [
+        "Desktop — рабочая область, Start — меню приложений и системных команд, Taskbar — панель открытых и закреплённых приложений.",
+        "В зависимости от версии Windows стандартное расположение Start и внешний вид меню могут различаться."
+      ],
+      "commonMistakesRu": [
+        "Считать Taskbar и Desktop одним и тем же элементом.",
+        "Удалить исходный файл, перепутав его с ярлыком."
+      ],
+      "reminderRu": "На следующем уроке вы научитесь удобно размещать и управлять окнами приложений."
     },
     {
       "title": "Oynalarni ochish, yopish va boshqarish",
@@ -422,19 +675,22 @@
           "term": "Minimize",
           "meaning": "Oynani vaqtincha ko‘rinishdan olib, ilovani ishlayotgan holda qoldiradi.",
           "en": "Minimize",
-          "ru": "Свернуть"
+          "ru": "Свернуть",
+          "meaningRu": "Временно скрывает окно с экрана, оставляя приложение запущенным."
         },
         {
           "term": "Maximize / Restore",
           "meaning": "Oynani butun ekranga yoyadi yoki oldingi o‘lchamiga qaytaradi.",
           "en": "Maximize / Restore",
-          "ru": "Развернуть / Восстановить"
+          "ru": "Развернуть / Восстановить",
+          "meaningRu": "Разворачивает окно на весь экран или возвращает ему прежний размер."
         },
         {
           "term": "Snap",
           "meaning": "Oynani ekranning chetiga yoki maketdagi joyga tartiblaydi.",
           "en": "Snap",
-          "ru": "Привязка"
+          "ru": "Привязка",
+          "meaningRu": "Аккуратно закрепляет окно у края экрана или в выбранной области макета."
         }
       ],
       "demonstration": [
@@ -442,19 +698,25 @@
           "action": "Oynani kattalashtiring",
           "detail": "Maximize tugmasini tanlang; yana bosib Restore qilishingiz mumkin.",
           "en": "Maximize / Restore",
-          "ru": "Развернуть / Восстановить"
+          "ru": "Развернуть / Восстановить",
+          "actionRu": "Разверните окно",
+          "detailRu": "Нажмите кнопку Maximize; повторным нажатием можно выполнить Restore."
         },
         {
           "action": "Ikkinchi oynani oching",
           "detail": "Startdan boshqa ilovani toping va ishga tushiring.",
           "en": "Open app",
-          "ru": "Открыть приложение"
+          "ru": "Открыть приложение",
+          "actionRu": "Откройте второе окно",
+          "detailRu": "Найдите через Start другое приложение и запустите его."
         },
         {
           "action": "Oynalarni yonma-yon qo‘ying",
           "detail": "Windows+Left yoki Windows+Right bosing; Windows 11da Maximize ustiga olib borib Snap Layoutsni ham tanlashingiz mumkin.",
           "en": "Snap Layouts",
-          "ru": "Макеты привязки"
+          "ru": "Макеты привязки",
+          "actionRu": "Расположите окна рядом",
+          "detailRu": "Нажмите Windows+Left или Windows+Right; в Windows 11 также можно навести курсор на Maximize и выбрать Snap Layouts."
         }
       ],
       "visual": {
@@ -466,7 +728,15 @@
           "Ekran cheti yoki maketni tanlang",
           "Ikkinchi oynani joylashtiring"
         ],
-        "caption": "Windows 10 va 11da Snap boshqaruvi bor, ammo maket ko‘rinishi farq qiladi."
+        "caption": "Windows 10 va 11da Snap boshqaruvi bor, ammo maket ko‘rinishi farq qiladi.",
+        "titleRu": "Размещение окон",
+        "labelsRu": [
+          "Откройте приложение",
+          "Выберите окно",
+          "Укажите край экрана или макет",
+          "Разместите второе окно"
+        ],
+        "captionRu": "Функция Snap есть и в Windows 10, и в Windows 11, но внешний вид макетов различается."
       },
       "activity": {
         "kind": "windows",
@@ -477,7 +747,15 @@
           "Bir oynani kattalashtirib, so‘ng Restore qiling.",
           "Snap orqali oynalarni yonma-yon joylashtiring; xato bo‘lsa Reset bosing."
         ],
-        "task": "Brauzer oynasi va hujjat oynasini yonma-yon joylashtirib, biridan ikkinchisiga o‘ting."
+        "task": "Brauzer oynasi va hujjat oynasini yonma-yon joylashtirib, biridan ikkinchisiga o‘ting.",
+        "goalRu": "Переключайте активное окно, изменяйте размер и работайте с двумя окнами одновременно.",
+        "instructionsRu": [
+          "Откройте два учебных окна в симуляторе.",
+          "Переключитесь между ними с помощью Alt+Tab.",
+          "Разверните одно окно, затем восстановите его размер (Restore).",
+          "Расположите окна рядом с помощью Snap; при ошибке нажмите Reset."
+        ],
+        "taskRu": "Разместите окно браузера и окно документа рядом друг с другом и переключитесь с одного на другое."
       },
       "examples": [
         "Jadvaldagi raqamlarni dars topshirig‘i bilan solishtirish uchun ikki oynani yonma-yon qo‘ying.",
@@ -493,6 +771,16 @@
         "criteria": [
           "Oynalar to‘g‘ri boshqarilgan.",
           "Minimize va Close farqi izohlangan."
+        ],
+        "instructionsRu": [
+          "Откройте два приложения.",
+          "Хотя бы один раз переключитесь между ними с помощью Alt+Tab.",
+          "Расположите окна рядом, а затем восстановите их размер.",
+          "После работы сохраните нужные данные и закройте окна кнопкой Close."
+        ],
+        "criteriaRu": [
+          "Окна управлялись корректно.",
+          "Разница между Minimize и Close объяснена верно."
         ]
       },
       "quiz": [
@@ -511,6 +799,19 @@
             "Close oynani yopadi.",
             "Shut down butun Windowsni yakunlaydi.",
             "Delete fayl yoki tanlangan narsani o‘chirishi mumkin."
+          ],
+          "promptRu": "Вы хотите временно скрыть окно документа с экрана, но оставить программу открытой. Какая кнопка нужна?",
+          "optionsRu": [
+            "Свернуть (Minimize)",
+            "Закрыть (Close)",
+            "Завершение работы (Shut down)",
+            "Удалить (Delete)"
+          ],
+          "explanationsRu": [
+            "Minimize скрывает окно с экрана, оставляя приложение запущенным.",
+            "Close закрывает окно программы.",
+            "Shut down полностью выключает Windows.",
+            "Delete удаляет файл или выделенный элемент."
           ]
         },
         {
@@ -528,6 +829,19 @@
             "Restore maximized oynani avvalgi o‘lchamiga qaytaradi.",
             "Minimize uni yashiradi.",
             "Sign out akkauntdan chiqadi."
+          ],
+          "promptRu": "Окно открыто на весь экран, а вы хотите вернуть его к прежнему меньшему размеру. Какое действие выбрать?",
+          "optionsRu": [
+            "Обновить (Refresh)",
+            "Восстановить (Restore)",
+            "Свернуть (Minimize)",
+            "Выйти (Sign out)"
+          ],
+          "explanationsRu": [
+            "Refresh обновляет содержимое, а не возвращает прежний размер окна.",
+            "Restore возвращает развёрнутое окно к предыдущему размеру.",
+            "Minimize сворачивает окно на панель задач.",
+            "Sign out выходит из учётной записи."
           ]
         },
         {
@@ -545,6 +859,19 @@
             "Monitorni o‘chirish oynani joylashtirmaydi.",
             "Snap oynani ekranning yarmi tomon joylashtirishga yordam beradi.",
             "Windows+L kompyuterni qulflaydi."
+          ],
+          "promptRu": "В Windows 10 нужно поставить два окна рядом. Какой способ подходит?",
+          "optionsRu": [
+            "Удерживать клавишу Delete",
+            "Просто выключить монитор",
+            "Нажать Windows+Left/Right или перетащить окно к краю экрана",
+            "Нажать Windows+L"
+          ],
+          "explanationsRu": [
+            "Delete удаляет текст или выделенный объект.",
+            "Выключение монитора не упорядочивает окна.",
+            "Snap закрепляет окно на половине экрана, позволяя удобно разместить рядом второе.",
+            "Windows+L блокирует компьютер."
           ]
         },
         {
@@ -562,6 +889,19 @@
             "Soat maket tanlashni ochmaydi.",
             "Ctrl+S saqlash buyrug‘i.",
             "Ko‘p Windows 11 qurilmalarida Maximize tugmasi ustiga olib borish Snap Layoutsni ko‘rsatadi."
+          ],
+          "promptRu": "С чего начать в Windows 11, чтобы увидеть готовые макеты размещения окон рядом?",
+          "optionsRu": [
+            "Открыть Recycle Bin",
+            "Отключить часы на Taskbar",
+            "Просто нажать Ctrl+S",
+            "Навести указатель мыши на кнопку Maximize"
+          ],
+          "explanationsRu": [
+            "Recycle Bin служит для удалённых файлов.",
+            "Часы не открывают макеты окон.",
+            "Ctrl+S выполняет сохранение.",
+            "На большинстве устройств с Windows 11 наведение на Maximize показывает панель Snap Layouts."
           ]
         },
         {
@@ -579,6 +919,19 @@
             "Yopish qayta ochishni talab qiladi va taqqoslashni sekinlashtiradi.",
             "Monitor tasvirni ko‘rsatmay qoladi.",
             "Fon oynalarni tartiblamaydi."
+          ],
+          "promptRu": "Нужно одновременно сверять браузер и документ. Какой вариант организации работы удобнее?",
+          "optionsRu": [
+            "Открыть оба окна и расположить их рядом с помощью Snap",
+            "Закрывать одно окно и каждый раз открывать его заново",
+            "Выключить монитор и слушать звук",
+            "Просто поменять фон рабочего стола"
+          ],
+          "explanationsRu": [
+            "Расположение окон рядом позволяет сразу сравнивать информацию.",
+            "Постоянное закрытие и повторное открытие замедляет работу.",
+            "При выключенном мониторе вы не увидите текст.",
+            "Фон рабочего стола не влияет на расположение окон."
           ]
         }
       ],
@@ -598,7 +951,33 @@
       "prerequisites": [
         "lesson_computer_03_02"
       ],
-      "nextLessonId": "lesson_computer_03_04"
+      "nextLessonId": "lesson_computer_03_04",
+      "translationSource": "ai",
+      "titleRu": "Открытие, закрытие и управление окнами",
+      "descriptionRu": "Переключайтесь между окнами приложений, разворачивайте их и аккуратно размещайте на экране.",
+      "objectivesRu": [
+        "Различает кнопки управления окном: Minimize, Maximize, Restore и Close.",
+        "Размещает окна рядом в Windows 10/11 с помощью сочетаний клавиш или Snap."
+      ],
+      "introductionRu": "Нужно сверить данные в таблице с инструкцией в браузере. Удобное расположение двух окон рядом избавляет от постоянного поиска нужного окна.",
+      "explanationRu": [
+        "В строке заголовка окна указано название приложения. Minimize сворачивает окно на панель задач, оставляя программу работающей. Maximize разворачивает окно на весь экран, Restore возвращает прежний размер, а Close закрывает окно.",
+        "Alt+Tab переключает открытые окна. Windows+Left или Windows+Right закрепляют (Snap) активное окно на левой или правой половине экрана. В Windows 10 после такого закрепления функция Snap Assist может предложить выбрать второе окно для противоположной стороны.",
+        "В Windows 11 наведение указателя на кнопку Maximize может отобразить варианты Snap Layouts; доступные макеты зависят от размера экрана и устройства. В Windows 10 перетащите окно к краю экрана или используйте Windows+стрелки. Если автоматическое закрепление не сработало, измените размер окна вручную."
+      ],
+      "examplesRu": [
+        "Чтобы сравнить числа в таблице с текстом задания, поставьте два окна рядом.",
+        "Если программа не нужна прямо сейчас, используйте Minimize; а перед закрытием файла не забудьте нажать Save."
+      ],
+      "summaryRu": [
+        "Minimize сворачивает окно, Maximize разворачивает, Restore возвращает прежний размер, а Close закрывает.",
+        "Alt+Tab переключает окна, а Snap располагает их рядом; в Windows 10 и 11 оформление немного различается."
+      ],
+      "commonMistakesRu": [
+        "Думать, что кнопка Minimize закрывает приложение.",
+        "Путать закрепление окна (Snap) с сохранением файла."
+      ],
+      "reminderRu": "На следующем уроке вы научитесь находить системные параметры в приложении Settings."
     },
     {
       "title": "Windows Settings: asosiy sozlamalar",
@@ -621,19 +1000,22 @@
           "term": "Settings",
           "meaning": "Windows sozlamalarini ko‘rish va boshqarish ilovasi.",
           "en": "Settings",
-          "ru": "Параметры"
+          "ru": "Параметры",
+          "meaningRu": "Приложение Windows для просмотра и изменения системных параметров."
         },
         {
           "term": "Category",
           "meaning": "O‘xshash tizim sozlamalarini jamlaydigan bo‘lim.",
           "en": "Category",
-          "ru": "Раздел"
+          "ru": "Раздел",
+          "meaningRu": "Раздел, объединяющий схожие системные настройки."
         },
         {
           "term": "Administrator",
           "meaning": "Tizimga ta’sir qiladigan ayrim o‘zgarishlarni tasdiqlash vakolatiga ega foydalanuvchi.",
           "en": "Administrator",
-          "ru": "Администратор"
+          "ru": "Администратор",
+          "meaningRu": "Пользователь с полномочиями подтверждать важные изменения, влияющие на систему."
         }
       ],
       "demonstration": [
@@ -641,19 +1023,25 @@
           "action": "Settingsni klaviaturadan oching",
           "detail": "Windows+I tugmalarini bosing; Windows 10 va 11da bu yorliq Settingsni ochadi.",
           "en": "Settings",
-          "ru": "Параметры"
+          "ru": "Параметры",
+          "actionRu": "Откройте Settings с клавиатуры",
+          "detailRu": "Нажмите Windows+I — это сочетание открывает Settings и в Windows 10, и в Windows 11."
         },
         {
           "action": "Bo‘limni qidiring",
           "detail": "Qidiruvga ‘display’ yoki ‘sound’ yozing va natijaning nomini o‘qing.",
           "en": "Find a setting",
-          "ru": "Найти параметр"
+          "ru": "Найти параметр",
+          "actionRu": "Найдите нужный раздел через поиск",
+          "detailRu": "Введите в поиск «display» или «sound» и внимательно прочитайте название результата."
         },
         {
           "action": "O‘zgarishdan oldin tekshiring",
           "detail": "Sozlama izohini o‘qing; ruxsat yoki ta’siri noaniq bo‘lsa, o‘zgartirmang.",
           "en": "Apply",
-          "ru": "Применить"
+          "ru": "Применить",
+          "actionRu": "Проверьте параметр перед изменением",
+          "detailRu": "Прочитайте пояснение к настройке; если права доступа или последствия неясны, ничего не меняйте."
         }
       ],
       "visual": {
@@ -666,7 +1054,16 @@
           "Aniq sozlama",
           "Natijani tekshirish"
         ],
-        "caption": "Qidiruv sozlamani topadi; qiymatni o‘zgartirishdan oldin tavsifini o‘qing."
+        "caption": "Qidiruv sozlamani topadi; qiymatni o‘zgartirishdan oldin tavsifini o‘qing.",
+        "titleRu": "Навигация в Settings",
+        "labelsRu": [
+          "Параметры (Settings)",
+          "Поиск",
+          "Категория",
+          "Конкретный параметр",
+          "Проверка результата"
+        ],
+        "captionRu": "Поиск находит нужный параметр; перед изменением значения прочитайте его описание."
       },
       "activity": {
         "kind": "windows",
@@ -677,7 +1074,15 @@
           "Natija nomi va izohini o‘qing.",
           "O‘zgarishni qo‘llamasdan, qayerdan topilganini qayd eting."
         ],
-        "task": "‘Sound/Звук’ so‘zini qidirib, tovush sozlamasi qayerdan ochilishini toping. Settings ruscha interfeysda ‘Параметры’ deb ataladi."
+        "task": "‘Sound/Звук’ so‘zini qidirib, tovush sozlamasi qayerdan ochilishini toping. Settings ruscha interfeysda ‘Параметры’ deb ataladi.",
+        "goalRu": "Найдите нужный раздел в Settings и примите безопасное решение.",
+        "instructionsRu": [
+          "Откройте Settings сочетанием Windows+I.",
+          "Введите заданное слово в строку поиска.",
+          "Прочитайте название результата и пояснение.",
+          "Не применяя изменений, запишите, где именно находится настройка."
+        ],
+        "taskRu": "Найдите через поиск «Sound/Звук» и определите, откуда открываются параметры звука. В русскоязычном интерфейсе Settings называется «Параметры»."
       },
       "examples": [
         "Ovoz qurilmasini tekshirish uchun Settings qidiruvida sound yozing, natija nomini tekshiring.",
@@ -693,6 +1098,16 @@
         "criteria": [
           "Settings to‘g‘ri ochilgan.",
           "Bo‘lim nomi va vazifasi mos qayd qilingan."
+        ],
+        "instructionsRu": [
+          "Откройте Settings с помощью Windows+I.",
+          "Найдите через поиск один из разделов: Display, Sound или Bluetooth.",
+          "Запишите название выбранного раздела и чем он управляет.",
+          "Не изменяйте незнакомые системные значения."
+        ],
+        "criteriaRu": [
+          "Приложение Settings открыто правильно.",
+          "Название раздела и его назначение указаны верно."
         ]
       },
       "quiz": [
@@ -711,6 +1126,19 @@
             "Windows+I Windows Settings ilovasini ochadi.",
             "Ctrl+X tanlangan matnni kesadi.",
             "Alt+F4 faol oynani yopadi."
+          ],
+          "promptRu": "Вы хотите открыть Settings с помощью сочетания клавиш. Какая комбинация сработает?",
+          "optionsRu": [
+            "Сочетание Shift+Tab",
+            "Сочетание Windows+I",
+            "Сочетание Ctrl+X",
+            "Сочетание Alt+F4"
+          ],
+          "explanationsRu": [
+            "Shift+Tab во многих формах возвращает фокус к предыдущему полю.",
+            "Windows+I открывает приложение Windows Settings.",
+            "Ctrl+X вырезает выделенный текст.",
+            "Alt+F4 закрывает активное окно."
           ]
         },
         {
@@ -728,6 +1156,19 @@
             "Monitorni uzish audio sozlamasini topmaydi.",
             "Qidiruv sozlama nomini topishga yordam beradi.",
             "Fayllarni o‘chirish sozlama qidirmaydi."
+          ],
+          "promptRu": "Вы не знаете, где найти настройки звука. Какой способ быстрее всего поможет?",
+          "optionsRu": [
+            "Переключить язык клавиатуры",
+            "Отключить питание монитора",
+            "Ввести «sound» в поиске Settings",
+            "Удалить все файлы на рабочем столе"
+          ],
+          "explanationsRu": [
+            "Смена языка не открывает настройки звука.",
+            "Отключение монитора не поможет найти аудиопараметры.",
+            "Поиск внутри Settings быстро находит нужный раздел по слову.",
+            "Удаление файлов не связано с поиском параметров."
           ]
         },
         {
@@ -745,6 +1186,19 @@
             "Xavfsizlikni o‘chirish qo‘shimcha xavf tug‘diradi.",
             "Qayta o‘rnatish bu vazifa uchun keskin va keraksiz.",
             "Tizimga ta’sir qiladigan o‘zgarishni ruxsatsiz yoki tushunmasdan bajarish kerak emas."
+          ],
+          "promptRu": "Система запросила права администратора, но вы не понимаете причину. Что нужно сделать?",
+          "optionsRu": [
+            "Ввести случайный пароль",
+            "Отключить все средства защиты",
+            "Переустановить компьютер",
+            "Проверить последствия изменения и спросить ответственного взрослого или IT-специалиста"
+          ],
+          "explanationsRu": [
+            "Подбор случайного пароля не решит задачу.",
+            "Отключение защиты создаёт дополнительные риски.",
+            "Переустановка системы — чрезмерная и ненужная мера.",
+            "Изменения, затрагивающие систему, нельзя подтверждать без понимания и разрешения."
           ]
         },
         {
@@ -762,6 +1216,19 @@
             "Interfeys versiyaga qarab o‘zgaradi.",
             "Windows 10da ham Settings bor.",
             "Start menyusi va Windows+I kabi yo‘llar mavjud."
+          ],
+          "promptRu": "В Windows 10 и 11 внешний вид разделов Settings может различаться. Какой вывод верен?",
+          "optionsRu": [
+            "Windows+I обычно открывает Settings, но расположение категорий может отличаться",
+            "Названия всех страниц всегда абсолютно одинаковы",
+            "В Windows 10 приложения Settings нет",
+            "Его можно открыть только мышью"
+          ],
+          "explanationsRu": [
+            "Сочетание клавиш работает в обеих версиях, но структура меню и разделов меняется с обновлениями.",
+            "Интерфейс меняется от версии к версии.",
+            "В Windows 10 приложение Settings также есть.",
+            "Открыть Settings можно и через меню Start, и сочетанием Windows+I."
           ]
         },
         {
@@ -779,6 +1246,19 @@
             "Ta’sirini bilish kutilmagan tizim muammosini kamaytiradi.",
             "Rang funksiyani tushuntirmaydi.",
             "Korpus vazni sozlama xavfiga aloqasiz."
+          ],
+          "promptRu": "Что полезно проверить перед применением изменения в параметрах?",
+          "optionsRu": [
+            "Случайный пароль администратора",
+            "На какое устройство или учётную запись влияет параметр и что означает его описание",
+            "Только цвет окна Settings",
+            "Вес корпуса компьютера"
+          ],
+          "explanationsRu": [
+            "Угадывать пароль небезопасно.",
+            "Понимание последствий снижает риск неожиданных системных сбоев.",
+            "Цвет окна не объясняет работу функции.",
+            "Вес корпуса не имеет отношения к рискам системных настроек."
           ]
         }
       ],
@@ -799,7 +1279,34 @@
       "prerequisites": [
         "lesson_computer_03_03"
       ],
-      "nextLessonId": "lesson_computer_03_05"
+      "nextLessonId": "lesson_computer_03_05",
+      "translationSource": "ai",
+      "titleRu": "Windows Settings: основные параметры",
+      "descriptionRu": "Откройте Settings, воспользуйтесь поиском и осторожно проверяйте любые изменения.",
+      "objectivesRu": [
+        "Открывает приложение Settings как минимум двумя способами.",
+        "Использует поиск в параметрах, чтобы найти нужный раздел.",
+        "Оценивает последствия перед изменением незнакомой системной настройки."
+      ],
+      "introductionRu": "На компьютере нужно отрегулировать громкость звука или яркость экрана. Даже если вы не знаете, где именно находится настройка, поиск в Settings поможет быстро найти путь.",
+      "explanationRu": [
+        "Settings (Параметры) — приложение для управления системными настройками Windows. В Windows 11 оно открывается через Start > Settings или сочетанием Windows+I. В Windows 10 сочетание Windows+I тоже работает; названия и расположение разделов могут различаться в зависимости от версии.",
+        "Внутри Settings есть разделы System, Bluetooth & devices, Network & internet, Personalization, Apps, Accounts и другие. Введите в поле поиска слово вроде «sound» или «display» и выберите подходящий результат. В русскоязычной Windows названия разделов отображаются на русском языке.",
+        "Прежде чем менять параметр, прочитайте, на какое устройство или учётную запись он влияет. Некоторые действия требуют прав администратора. Не изменяйте незнакомые значения наугад; запишите исходное состояние и при необходимости посоветуйтесь со взрослыми или IT-специалистом."
+      ],
+      "examplesRu": [
+        "Чтобы проверить устройство вывода звука, введите в поиске Settings слово «sound» и проверьте название пункта.",
+        "Если изменение сети или учётной записи запрашивает права администратора, не угадывайте пароль — обратитесь к ответственному специалисту."
+      ],
+      "summaryRu": [
+        "Сочетание Windows+I открывает Settings, а поиск помогает быстро найти нужный раздел.",
+        "Не меняйте системные параметры, последствия которых вам неясны, и при необходимости просите помощи."
+      ],
+      "commonMistakesRu": [
+        "Ожидать, что в Windows 10 и 11 все пункты меню выглядят абсолютно одинаково.",
+        "Подтверждать запрос прав администратора, не разобравшись в причине."
+      ],
+      "reminderRu": "На следующем уроке вы изучите настройки языка, экрана, звука и специальные возможности (Accessibility)."
     },
     {
       "title": "Til, klaviatura, displey, ovoz va Accessibility",
@@ -822,19 +1329,22 @@
           "term": "Keyboard layout",
           "meaning": "Bosilgan klavish qaysi harf yoki belgini kiritishini belgilaydigan joylashuv.",
           "en": "Keyboard layout",
-          "ru": "Раскладка клавиатуры"
+          "ru": "Раскладка клавиатуры",
+          "meaningRu": "Схема соответствия клавиш клавиатуры вводимым буквам и символам."
         },
         {
           "term": "Display resolution",
           "meaning": "Ekrandagi tasvir necha nuqta bilan chizilishini belgilaydi.",
           "en": "Display resolution",
-          "ru": "Разрешение дисплея"
+          "ru": "Разрешение дисплея",
+          "meaningRu": "Определяет, из скольких точек (пикселей) формируется изображение на экране."
         },
         {
           "term": "Accessibility",
           "meaning": "Turli ehtiyojdagi foydalanuvchilarga kompyuterdan foydalanishni yengillashtiradigan vositalar.",
           "en": "Accessibility",
-          "ru": "Специальные возможности"
+          "ru": "Специальные возможности",
+          "meaningRu": "Инструменты, упрощающие работу за компьютером для пользователей с разными потребностями."
         }
       ],
       "demonstration": [
@@ -842,19 +1352,25 @@
           "action": "Klaviatura tilini almashtiring",
           "detail": "Windows+Space bosib mavjud layoutlar ro‘yxatini ko‘ring; kerakli tilni tanlang.",
           "en": "Windows+Space",
-          "ru": "Windows+Пробел"
+          "ru": "Windows+Пробел",
+          "actionRu": "Переключите язык клавиатуры",
+          "detailRu": "Нажмите Windows+Space, чтобы увидеть список доступных раскладок, и выберите нужный язык."
         },
         {
           "action": "Displey bo‘limini oching",
           "detail": "Settings > System > Display. Scale yoki resolutionni faqat ehtiyoj bo‘lsa va tavsiya qiymatini ko‘rib o‘zgartiring.",
           "en": "System > Display",
-          "ru": "Система > Дисплей"
+          "ru": "Система > Дисплей",
+          "actionRu": "Откройте раздел дисплея",
+          "detailRu": "Перейдите в Settings > System > Display. Изменяйте Scale или resolution только при необходимости, сверяясь с рекомендуемым значением."
         },
         {
           "action": "Ovoz va qulaylikni tekshiring",
           "detail": "System > Sounddan chiqish qurilmasini tanlang; Accessibility (Windows 10: Ease of Access) ichida Magnifier yoki captionsni ko‘ring.",
           "en": "Sound / Accessibility",
-          "ru": "Звук / Специальные возможности"
+          "ru": "Звук / Специальные возможности",
+          "actionRu": "Проверьте звук и специальные возможности",
+          "detailRu": "В System > Sound выберите устройство вывода, а в Accessibility (Windows 10: Ease of Access) посмотрите Magnifier или captions."
         }
       ],
       "visual": {
@@ -866,7 +1382,15 @@
           "System > Sound: tovush",
           "Accessibility: ko‘rish va eshitish qulayligi"
         ],
-        "caption": "Windows 10da til uchun Time & Language, Windows 11da Time & language nomi ishlatiladi."
+        "caption": "Windows 10da til uchun Time & Language, Windows 11da Time & language nomi ishlatiladi.",
+        "titleRu": "Где находится каждая настройка?",
+        "labelsRu": [
+          "Time & language: язык клавиатуры",
+          "System > Display: экран",
+          "System > Sound: звук",
+          "Accessibility: удобство зрения и слуха"
+        ],
+        "captionRu": "В Windows 10 раздел языка называется Time & Language, а в Windows 11 — Time & language."
       },
       "activity": {
         "kind": "windows",
@@ -877,7 +1401,15 @@
           "Qaysi sozlamani tekshirishni tanlang.",
           "O‘zgarishdan keyin natijani ko‘rib, avvalgi holatga qaytarish yo‘lini aniqlang."
         ],
-        "task": "Matn kichik ko‘rinayotgan bo‘lsa Displaydagi Scale yoki Accessibility vositasidan qaysi biri mos kelishini tanlang."
+        "task": "Matn kichik ko‘rinayotgan bo‘lsa Displaydagi Scale yoki Accessibility vositasidan qaysi biri mos kelishini tanlang.",
+        "goalRu": "Найдите путь к нужной настройке и выберите подходящий инструмент.",
+        "instructionsRu": [
+          "Выберите ситуацию: другой язык, размытый экран, отсутствие звука или мелкий текст.",
+          "Перейдите в нужный раздел Settings.",
+          "Выберите параметр, который нужно проверить.",
+          "Посмотрите результат изменения и определите, как вернуть прежнее состояние."
+        ],
+        "taskRu": "Если текст на экране выглядит слишком мелким, определите, что лучше подойдёт: Display Scale или инструмент Accessibility."
       },
       "examples": [
         "Rus tilidagi Windowsda o‘zbekcha yozish uchun kiritish tilini qo‘shish va Windows+Space bilan almashtirish mumkin.",
@@ -892,6 +1424,15 @@
         "criteria": [
           "Bo‘lim yo‘llari to‘g‘ri topilgan.",
           "Tanlangan Accessibility vositasi vazifasi bilan tushuntirilgan."
+        ],
+        "instructionsRu": [
+          "Откройте Settings на своём устройстве.",
+          "Запишите, где находятся разделы Time & language, Display, Sound и Accessibility.",
+          "Откройте один инструмент Accessibility и объясните, что он делает; если он не нужен, не применяйте изменения."
+        ],
+        "criteriaRu": [
+          "Пути к разделам определены правильно.",
+          "Назначение выбранного инструмента Accessibility объяснено ясно."
         ]
       },
       "quiz": [
@@ -910,6 +1451,19 @@
             "Windows+L ekranni qulflaydi.",
             "Windows+Space mavjud kiritish tillari yoki klaviatura joylashuvlari orasida almashadi.",
             "Ctrl+S saqlaydi."
+          ],
+          "promptRu": "Вы хотите переключить раскладку клавиатуры, чтобы печатать на узбекском в русскоязычной Windows. Какое сочетание переключает языки?",
+          "optionsRu": [
+            "Сочетание Alt+F4",
+            "Сочетание Windows+L",
+            "Сочетание Windows+Space",
+            "Сочетание Ctrl+S"
+          ],
+          "explanationsRu": [
+            "Alt+F4 закрывает активное окно.",
+            "Windows+L блокирует экран.",
+            "Windows+Space переключает доступные языки ввода и раскладки клавиатуры.",
+            "Ctrl+S сохраняет документ."
           ]
         },
         {
@@ -927,6 +1481,19 @@
             "Num Lock raqamlar blokiga tegishli.",
             "Recycle Bin o‘chirilgan fayllarni saqlaydi.",
             "Scale butun interfeys elementlarini kattalashtirishi, Magnifier esa vaqtincha kattalashtirishi mumkin."
+          ],
+          "promptRu": "Текст на экране слишком мелкий. Какую настройку стоит рассмотреть в первую очередь?",
+          "optionsRu": [
+            "Чернила принтера",
+            "Клавишу Num Lock",
+            "Корзину (Recycle Bin)",
+            "Display Scale или Magnifier"
+          ],
+          "explanationsRu": [
+            "Чернила влияют только на печать на бумаге.",
+            "Num Lock относится к цифровому блоку клавиатуры.",
+            "Recycle Bin хранит удалённые файлы.",
+            "Scale увеличивает масштаб всего интерфейса, а Magnifier позволяет временно увеличить участок экрана."
           ]
         },
         {
@@ -944,6 +1511,19 @@
             "Bu kompyuterni o‘chiradi.",
             "Downloads fayllar papkasi.",
             "Bu ilovalarni boshqarish joyi."
+          ],
+          "promptRu": "Откуда в Windows 11 открываются настройки дисплея?",
+          "optionsRu": [
+            "Settings > System > Display (Параметры > Система > Дисплей)",
+            "Start > Power > Shut down (Пуск > Питание > Завершение работы)",
+            "File Explorer > Downloads (Проводник > Загрузки)",
+            "Settings > Apps > Uninstall (Параметры > Приложения > Удалить)"
+          ],
+          "explanationsRu": [
+            "В Windows 11 параметры Display расположены в разделе System.",
+            "Эта команда выключает компьютер.",
+            "Downloads — это папка для загруженных файлов.",
+            "Этот раздел предназначен для управления приложениями."
           ]
         },
         {
@@ -961,6 +1541,19 @@
             "Sound bo‘limida audio chiqish qurilmasini tanlash mumkin.",
             "Tasvir o‘lchami ovoz chiqishini tuzatmaydi.",
             "Til audio qurilmani tanlamaydi."
+          ],
+          "promptRu": "В наушниках нет звука. Какой шаг соответствует задаче?",
+          "optionsRu": [
+            "Скрыть значки на Taskbar",
+            "Проверить устройство вывода в Settings > System > Sound",
+            "Уменьшить Display resolution",
+            "Изменить язык интерфейса"
+          ],
+          "explanationsRu": [
+            "Скрытие значков не решит проблему со звуком.",
+            "В разделе Sound можно выбрать нужное устройство вывода аудио.",
+            "Разрешение экрана не исправляет вывод звука.",
+            "Настройка языка не выбирает аудиоустройство."
           ]
         },
         {
@@ -978,6 +1571,19 @@
             "Drayverlarni o‘chirish oddiy sozlash qadami emas.",
             "Recommended qiymat ko‘pincha ekran uchun mos bo‘ladi; natijani tekshirib keyin qaror qiling.",
             "Tasodifiy qiymat tasvirni yomonlashtirishi mumkin."
+          ],
+          "promptRu": "Изображение стало размытым, и вы хотите изменить resolution. С чего безопасно начать?",
+          "optionsRu": [
+            "Выдернуть кабель монитора",
+            "Удалить все драйверы дисплея",
+            "Проверить значение Recommended и оценить экран после изменения",
+            "Случайно выбрать самое низкое значение"
+          ],
+          "explanationsRu": [
+            "Отключение кабеля приведёт к потере изображения.",
+            "Удаление драйверов не является обычным шагом настройки.",
+            "Значение Recommended обычно оптимально для вашего экрана; проверьте результат и затем принимайте решение.",
+            "Случайное низкое разрешение лишь ухудшит картинку."
           ]
         }
       ],
@@ -998,7 +1604,34 @@
       "prerequisites": [
         "lesson_computer_03_04"
       ],
-      "nextLessonId": "lesson_computer_04_01"
+      "nextLessonId": "lesson_computer_04_01",
+      "translationSource": "ai",
+      "titleRu": "Язык, клавиатура, дисплей, звук и Accessibility",
+      "descriptionRu": "Найдите настройки языка и отображения и подберите удобные средства доступности для своего устройства.",
+      "objectivesRu": [
+        "Находит разделы языка клавиатуры, дисплея и звука в Windows 10/11.",
+        "Подбирает инструмент Accessibility в соответствии с потребностью.",
+        "Проверяет изменения дисплея, сверяясь с рекомендуемым значением."
+      ],
+      "introductionRu": "Учебный материал открылся в русскоязычном интерфейсе, а текст нужно набрать на узбекском и вывести звук в наушники. Знание нужных разделов параметров делает работу гораздо удобнее.",
+      "explanationRu": [
+        "В Windows 11 для настройки языка откройте Settings > Time & language > Language & region; в Windows 10 используется путь Settings > Time & Language > Language. При добавлении языка или изменении раскладки Windows может запросить загрузку компонентов и подтверждение. Сочетание Windows+Space переключает доступные языки ввода.",
+        "Параметры экрана в Windows 11 и Windows 10 находятся в Settings > System > Display. Scale влияет на размер текста и значков, а resolution — на чёткость изображения. Сначала используйте значение с пометкой Recommended: неподходящее разрешение может сделать текст размытым или слишком мелким.",
+        "Устройство вывода звука выбирают в Settings > System > Sound, также можно проверить значок динамика на Taskbar. Раздел Accessibility (в Windows 10 — Ease of Access) предлагает Narrator, Magnifier, субтитры (captions) и другие инструменты удобства. Попробуйте нужную функцию и убедитесь, что она действительно облегчает чтение и работу."
+      ],
+      "examplesRu": [
+        "В русскоязычной Windows можно добавить узбекский язык ввода и переключать раскладку сочетанием Windows+Space.",
+        "Для временного увеличения мелкого фрагмента подходит Magnifier, а для постоянного увеличения элементов интерфейса — Display Scale."
+      ],
+      "summaryRu": [
+        "Разделы языка, Display и Sound находятся в Settings, а сочетание Windows+Space переключает язык ввода.",
+        "Выбирайте средства Accessibility под свои задачи и всегда проверяйте изменения экрана."
+      ],
+      "commonMistakesRu": [
+        "Путать язык ввода (раскладку клавиатуры) с языком интерфейса Windows.",
+        "Менять разрешение (resolution), не проверив рекомендуемое значение."
+      ],
+      "reminderRu": "В следующем модуле вы научитесь управлять файлами и папками в Windows File Explorer."
     }
   ]
 }

@@ -1,0 +1,860 @@
+{
+  "id": "lesson_tr_a1_10",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "A1",
+  "estimatedMinutes": 20,
+  "episodeTitle": "10-qism · Oilam va yaqin do‘stlarim",
+  "title": "Asosiy egalik (benim/senin/onun) va oila/do‘stlarni tasvirlash",
+  "titleRu": "Базовая притяжательность (benim/senin/onun) и описание семьи и друзей",
+  "summary": "Benim/senin/onun/bizim/sizin/onların egalik qo‘shimchalari, 3-shaxsda -(s)ı/-si bog‘lovchi «s» qoidasi hamda oila a’zolari va do‘stlarning tashqi ko‘rinishi va fe’l-atvorini tasvirlash.",
+  "summaryRu": "Притяжательные местоимения и аффиксы (benim/senin/onun и др.), соединительная «s» в 3-м лице -(s)ı/-si, а также описание внешности и характера семьи и друзей.",
+  "canDoUz": "Oila a’zolarim va yaqin do‘stlarimni asosiy egalik qo‘shimchalari (benim evim, senin adın, onun arabası) bilan tanishtirib, ularning bo‘yi, yoshi va fe’l-atvorini tasvirlay olaman.",
+  "canDoRu": "Могу представить членов семьи и близких друзей с базовыми притяжательными аффиксами (benim evim, senin adın, onun arabası) и описать их внешность, возраст и характер.",
+  "sceneVisualId": "scene_turkish_home",
+  "sceneVisualAltUz": "Istanbuldagi shinam turk xonadonida choy dasturxoni atrofida oilaviy suratlar albomini tomosha qilayotgan do‘stlar.",
+  "sceneVisualAltRu": "Друзья в уютном турецком доме в Стамбуле за чаем рассматривают семейный фотоальбом.",
+  "hookUz": "Emelning uyida mehmon bo‘lib, oilaviy fotoalbomni tomosha qilyapsiz. «Bu mening onam, uning opasi Izmirda yashaydi, ukam esa juda novcha va hazilkash!» deb xatosiz aytish uchun turkcha egalik (iyelik ekleri) va tasvir sifatlarini o‘rganamiz.",
+  "hookRu": "Вы в гостях у Эмель и вместе смотрите семейный фотоальбом. Научимся безошибочно использовать притяжательные аффиксы (iyelik ekleri) и прилагательные внешности и характера, чтобы рассказать о семье и друзьях.",
+  "dialogueAudioId": "audio_tr_a1_10",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Hoş geldin Sardor! Bak, bu bizim aile albümümüz. İşte benim annem ve babam.",
+      "uz": "Xush kelibsan, Sardor! Qara, bu bizning oilaviy albomimiz. Mana mening onam va otam.",
+      "ru": "Добро пожаловать, Сардор! Смотри, это наш семейный альбом. Вот мои мама и папа."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Ne güzel bir fotoğraf! Senin annen çok güler yüzlü ve samimi görünüyor. Yanındaki uzun boylu genç kim?",
+      "uz": "Qanday chiroyli surat! Sening onang juda ochiq chehrali va samimiy ko‘rinadi. Yonidagi novcha yigit kim?",
+      "ru": "Какая красивая фотография! Твоя мама выглядит очень приветливой и душевной. Кто этот высокий юноша рядом с ней?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "O benim küçük erkek kardeşim Kerem. Yirmi yaşında, çok çalışkan ama evde çok komik.",
+      "uz": "U mening kichik ukam Kerem. Yigirma yoshda, juda tirishqoq, lekin uyda juda hazilkash.",
+      "ru": "Это мой младший брат Керем. Ему двадцать лет, он очень прилежный, но дома очень весёлый."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Maşallah! Peki, şu kısa saçlı genç kadın senin ablan mı?",
+      "uz": "Mashalloh! Xo‘sh, anavi kalta sochli yosh ayol sening opangmi?",
+      "ru": "Замечательно! А вот та молодая женщина с короткими волосами — твоя старшая сестра?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Evet, o benim ablam Zeynep. Onun evi İzmir'de, iki küçük çocuğu ve tatlı bir bebeği var.",
+      "uz": "Ha, u mening opam Zaynab. Uning uyi Izmirda, ikkita kichkina farzandi va shirin chaqalog‘i bor.",
+      "ru": "Да, это моя старшая сестра Зейнеп. Её дом в Измире, у неё двое маленьких детей и милый малыш."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Benim de bir kız kardeşim var. Onun adı Dilnoza. O çok güzel ve sakin biri, üniversitede öğrenci.",
+      "uz": "Mening ham bir singlim bor. Uning ismi Dilnoza. U juda chiroyli va bosiq inson, universitetda talaba.",
+      "ru": "У меня тоже есть младшая сестра. Её зовут Дильноза. Она очень красивая и спокойная, учится в университете."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Harika! Bu fotoğrafta dedem ve ninem de var. Onlar yaşlı ama çok enerjik ve neşeliler.",
+      "uz": "Ajoyib! Bu suratda bobom va buvim ham bor. Ular keksa, lekin juda g‘ayratli va quvnoqlar.",
+      "ru": "Здорово! На этой фотографии есть и мои дедушка с бабушкой. Они пожилые, но очень энергичные и весёлые."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a1_10_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Dialogga ko‘ra Emelning opasi Zaynab haqida qaysi ma’lumot to‘g‘ri?",
+    "textRu": "Какая информация о старшей сестре Эмель (Зейнеп) верна согласно диалогу?",
+    "options": [
+      "U yigirma yoshda va uyda juda hazilkash.",
+      "U Toshkentda yashaydi va juda bosiq talaba.",
+      "Uning uyi Izmirda, ikkita kichik farzandi va bir chaqalog‘i bor.",
+      "U keksa, lekin juda g‘ayratli va quvnoq."
+    ],
+    "correctIndex": 2,
+    "explanation": "Emel «O benim ablam Zeynep. Onun evi İzmir'de, iki küçük çocuğu ve tatlı bir bebeği var» deb aytdi.",
+    "explanationRu": "Эмель сказала: «Onun evi İzmir'de, iki küçük çocuğu ve tatlı bir bebeği var» (Её дом в Измире, у неё двое детей и малыш).",
+    "explanations": [
+      "Yigirma yoshda va hazilkash bo‘lgani — Emelning ukasi Kerem.",
+      "Bosiq talaba — Sardorning singlisi Dilnoza.",
+      "To‘g‘ri! Emel opasi Zaynabning uyi Izmirda ekani, ikki farzandi va bir chaqalog‘i borligini aytdi.",
+      "Keksa, lekin g‘ayratli bo‘lganlari — Emelning bobosi va buvisi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Egalik · Asosiy jadval",
+      "badgeRu": "Притяжательность · Базовая таблица",
+      "title": "Benim / Senin / Onun egalik qo‘shimchalari",
+      "titleRu": "Притяжательные аффиксы benim / senin / onun",
+      "turkishText": "benim evim · senin adın · onun arabası",
+      "pronunciation": "-(I)m (mening) · -(I)n (sening) · -(s)I (uning)",
+      "uzExplanation": "Turk tilida egalik 4-yo‘nalishli unli uyg‘unligiga (ı/i/u/ü) bo‘ysunadi: undoshdan keyin «-ım/-im/-um/-üm» (benim evim), «-ın/-in/-un/-ün» (senin adın), «-ı/-i/-u/-ü» (onun evi). Unlidan keyin 1–2-shaxsda faqat «-m / -n» (annem, baban), 3-shaxsda esa «-sı/-si/-su/-sü» (onun arabası, onun annesi) qo‘shiladi!",
+      "ruExplanation": "Притяжательные аффиксы подчиняются 4-сторонней гармонии гласных: после согласной — -(I)m, -(I)n, -(I) (benim evim, senin adın, onun evi); после гласной — -m, -n, -sI (annem, baban, onun arabası)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Oila daraxti · Lug‘at",
+      "badgeRu": "Семейное дерево · Словарь",
+      "title": "Yaqin qarindoshlar va qo‘shnilar",
+      "titleRu": "Близкие родственники и соседи",
+      "turkishText": "anne · baba · abla · kardeş · dede · nine · amca · teyze · komşu",
+      "pronunciation": "[am-CA = amaki · tey-ZE = xola · kom-ŞU = qo‘shni]",
+      "uzExplanation": "Turk tilida ota va ona tomon qarindoshlari aniq ajratiladi: «amca» = otaning akasi/ukasi (amaki), «teyze» = onaning opasi/singlisi (xola), «dede» = bobo, «nine» = buvi. «Komşu» esa eng yaqin qo‘shni demakdir.",
+      "ruExplanation": "В турецком чётко различаются родственники: «amca» — дядя по отцу, «teyze» — тётя по матери, «dede» — дедушка, «nine» — бабушка, «komşu» — сосед."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "15 soniyalik qoida",
+      "badgeRu": "Правило за 15 секунд",
+      "title": "3-shaxsda «-s-» bog‘lovchisi va p/ç/t/k yumshashi",
+      "titleRu": "Буферная «s» в 3-м лице и озвончение p/ç/t/k",
+      "turkishText": "araba → onun arabası  |  çocuk → benim çocuğum  |  bebek → onun bebeği",
+      "pronunciation": "p → b · ç → c · t → d · k → ğ (unli oldidan!)",
+      "uzExplanation": "Unli bilan tugagan so‘zga 3-shaxs egalik qo‘shilganda «s» bog‘lovchisi kiradi: «onun arabası», «onun annesi», «onun komşusu». «k» bilan tugagan ko‘p bo‘g‘inli so‘zlarga unli qo‘shilsa, «k → ğ» yumshaydi: «çocuk → çocuğum», «bebek → bebeği».",
+      "ruExplanation": "В 3-м лице после гласной добавляется «s»: arabası, annesi, komşusu. Перед гласной аффикса глухая «k» в многосложных словах озвончается в «ğ»: çocuğum, bebeği."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Insonni tasvirlash",
+      "badgeRu": "Описание человека",
+      "title": "Tashqi ko‘rinish va fe’l-atvor sifatlari",
+      "titleRu": "Прилагательные внешности и характера",
+      "turkishText": "uzun · kısa · genç · yaşlı · güzel · yakışıklı · sakin · çalışkan · komik · samimi",
+      "pronunciation": "[ya-kı-şık-LI = kelishgan · ça-lış-KAN = tirishqoq · sa-mi-Mİ = samimiy]",
+      "uzExplanation": "Tashqi ko‘rinish uchun «uzun boylu» (novcha), «kısa saçlı» (kalta sochli), «genç / yaşlı» (yosh / keksa) ishlatiladi. «Güzel» ko‘proq ayollar va narsalar uchun, erkaklar uchun esa «yakışıklı» (kelishgan) deyiladi!",
+      "ruExplanation": "Для внешности используют uzun boylu, kısa saçlı, genç/yaşlı. «Güzel» чаще относится к женщинам и предметам, а про красивого мужчину говорят «yakışıklı»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "«Kardeş» jinsi va 3-shaxs egalikni tushirib qoldirmaslik",
+      "titleRu": "Пол в слове «kardeş» и обязательный аффикс 3-го лица",
+      "turkishText": "erkek kardeş · kız kardeş  |  onun arabası (✅)",
+      "uzExplanation": "O‘zbekchada «uka» va «singil» alohida so‘z, turkchada esa ikkalasi ham «kardeş»; jinsni aniqlash uchun «erkek kardeş» / «kız kardeş» deyiladi. Shuningdek «onun» dan keyin otga albatta egalik qo‘shimchasi qo‘shiladi: «onun araba» emas, «onun arabası»!",
+      "ruExplanation": "Слово «kardeş» означает и младшего брата (erkek kardeş), и младшую сестру (kız kardeş). После «onun» аффикс принадлежности обязателен: «onun arabası».",
+      "wrongUzbekTransfer": "Onun araba yeni, benim kardeş öğrenci. (❌)",
+      "naturalTurkish": "Onun arabası yeni, benim kardeşim öğrenci."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Diqqat!",
+      "badgeRu": "Ложный друг · Внимание!",
+      "title": "zayıf ≠ faqat «zaif / kuchsiz»!",
+      "titleRu": "zayıf — это не только «слабый», но и «худой / стройный»!",
+      "turkishText": "zayıf ve sağlıklı  ≠  hasta / güçsüz",
+      "pronunciation": "[za-YIF]",
+      "uzExplanation": "O‘zbek tilida «zaif» so‘zi asosan «kuchsiz, nimjon» ma’nosida keladi. Turk tilida esa odamning tashqi qomatini tasvirlashda «zayıf» oddiy «ozg‘in / ixcham» deganidir: «Kuzenim çok spor yapıyor, zayıf ve sağlıklı».",
+      "ruExplanation": "В узбекском «zaif» чаще значит «слабый», а в турецком при описании внешности «zayıf» — обычное слово «худой / стройный» (без оттенка болезни).",
+      "wrongUzbekTransfer": "O çok zayıf, kesin hasta olmalı. (❌ Ozg‘inlikni kasallik deb tushunish)",
+      "naturalTurkish": "O düzenli spor yapıyor, zayıf ve çok sağlıklı."
+    }
+  ],
+  "grammarLab": {
+    "title": "Egalik qo‘shimchalari va k → ğ yumshashi: çocuk → çocuğum → çocuğumuz",
+    "titleRu": "Притяжательные аффиксы и озвончение k → ğ: çocuk → çocuğum → çocuğumuz",
+    "root": "çocuk",
+    "rootMeaningUz": "bola / farzand",
+    "rootMeaningRu": "ребёнок",
+    "harmonyType": "consonant_mutation",
+    "chain": [
+      {
+        "suffix": "-um",
+        "surfaceForm": "çocuğum",
+        "triggerVowel": "u (kalın, yuvarlak · k → ğ)",
+        "ruleNoteUz": "Unli bilan boshlanuvchi 1-shaxs birlik egalik (-um) oldidan «k» harfi «ğ» ga yumshaydi (benim çocuğum).",
+        "ruleNoteRu": "Перед гласной аффикса 1-го лица ед. ч. (-um) «k» озвончается в «ğ» (benim çocuğum).",
+        "meaningUz": "mening farzandim",
+        "meaningRu": "мой ребёнок"
+      },
+      {
+        "suffix": "-uz",
+        "surfaceForm": "çocuğumuz",
+        "triggerVowel": "u (kalın, yuvarlak)",
+        "ruleNoteUz": "«-uz» qo‘shilib 1-shaxs ko‘plik (bizim) egalik shaklini hosil qiladi (bizim çocuğumuz).",
+        "ruleNoteRu": "Добавление «-uz» образует форму 1-го лица мн. ч. (bizim çocuğumuz).",
+        "meaningUz": "bizning farzandimiz",
+        "meaningRu": "наш ребёнок"
+      }
+    ],
+    "challengePromptUz": "«Uning mashinasi» (araba = unli bilan tugaydi) iborasining 3-shaxs egalik shaklini tanlang:",
+    "challengePromptRu": "Выберите правильную форму 3-го лица «его/её машина» (araba оканчивается на гласную):",
+    "challengeStem": "Onun ___ yeni ve mavi.",
+    "challengeOptions": ["arabaı", "arabası", "arabam", "araban"],
+    "correctOptionIndex": 1,
+    "explanationUz": "«araba» unli («a») bilan tugagani uchun 3-shaxs egalik qo‘shimchasi oldiga «s» bog‘lovchisi kiradi: onun arabası.",
+    "explanationRu": "Слово «araba» оканчивается на гласную «a», поэтому в 3-м лице вставляется буферная «s»: onun arabası."
+  },
+  "speaking": {
+    "scenario": "Oilaviy albomdagi yaqinlaringizni tanishtirish",
+    "scenarioRu": "Рассказ о близких по семейному фотоальбому",
+    "targetPhrase": "Bu benim kardeşim Kerem. O çok uzun boylu, çalışkan ve samimi.",
+    "pronunciationGuide": "[bu be-NİM kar-de-ŞİM ke-REM · o çok u-ZUN boy-LU, ça-lış-KAN ve sa-mi-Mİ]",
+    "meaningUz": "Bu mening ukam Kerem. U juda novcha, tirishqoq va samimiy.",
+    "meaningRu": "Это мой младший брат Керем. Он очень высокого роста, прилежный и искренний.",
+    "roleplayPromptTr": "Senin ailen büyük mü? En yakın arkadaşın nasıl biri?",
+    "roleplayPromptUz": "Sening oilang kattami? Eng yaqin do‘sting qanday inson?",
+    "roleplayPromptRu": "У тебя большая семья? Какой твой лучший друг?",
+    "modelReplies": [
+      "Evet, benim annem, babam ve iki kardeşim var. En yakın arkadaşım çok sakin ve samimi.",
+      "Benim ailem küçük. Ablam İzmir'de yaşıyor, çok güzel ve çalışkan biri."
+    ],
+    "tipsUz": [
+      "«çocuğum», «bebeği» so‘zlarida «ğ» ni qattiq aytmang — oldingi unlini yumshoq cho‘zing.",
+      "«Benim annem» ni kundalik nutqda qisqacha «Annem» deb ham aytish mumkin, lekin egalik qo‘shimchasi (-m) har doim qoladi!"
+    ],
+    "tipsRu": [
+      "В словах «çocuğum», «bebeği» буква «ğ» не читается твёрдо, а мягко удлиняет гласную.",
+      "В живой речи «benim» часто опускается («Annem»), но притяжательный аффикс (-m) сохраняется всегда."
+    ]
+  },
+  "reading": {
+    "title": "Sardorning oilasi va qo‘shnilari haqida blog posti",
+    "titleRu": "Пост Сардора в блоге о семье и соседях",
+    "passageTr": "Merhaba arkadaşlar! Bugün size ailemden ve yeni komşularımızdan bahsediyorum. Benim annem elli yaşında, çok sakin ve güler yüzlü bir kadın. Babam mühendis, o da uzun boylu ve çok çalışkan. Benim bir ablam ve bir küçük erkek kardeşim var. Ablamın adı Malika; onun evi Semerkant'ta ve tatlı bir bebeği var. Kardeşim Timur on sekiz yaşında, zayıf, enerjik ve gerçekten çok komik. İstanbul'da yan dairemizde yaşlı ama çok samimi komşularımız oturuyor. Ayşe teyze bize her pazar sıcak börek getiriyor. Eşi Hasan amca da çok kibar. Benim en yakın arkadaşım Emre sınıfımızda; o yakışıklı, kısa saçlı ve her zaman yardımsever.",
+    "question": {
+      "id": "q_tr_a1_10_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Blog postiga ko‘ra Sardorning opasi Malika haqida qaysi ma’lumot to‘g‘ri?",
+      "textRu": "Какая информация о старшей сестре Сардора (Малике) верна согласно посту?",
+      "options": [
+        "U Istanbulda yashaydi va muhandis bo‘lib ishlaydi.",
+        "Uning uyi Samarqandda va shirin bir chaqalog‘i bor.",
+        "U o‘n sakkiz yoshda va juda hazilkash.",
+        "U har yakshanba qo‘shnilarga issiq bo‘rek olib keladi."
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «Ablamın adı Malika; onun evi Semerkant'ta ve tatlı bir bebeği var» deb aniq yozilgan.",
+      "explanationRu": "В тексте прямо сказано: «onun evi Semerkant'ta ve tatlı bir bebeği var».",
+      "explanations": [
+        "Muhandis bo‘lgani — Sardorning otasi.",
+        "To‘g‘ri! Malikaning uyi Samarqandda va bir chaqalog‘i bor.",
+        "O‘n sakkiz yoshda va hazilkash bo‘lgani — Sardorning ukasi Timur.",
+        "Har yakshanba issiq bo‘rek olib keladigan — qo‘shni Oysha xola."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a1_10_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Matnga ko‘ra Istanbuldagi yon qo‘shnisi Oysha xola har yakshanba nima qiladi?",
+        "textRu": "Что соседка тётя Айше в Стамбуле делает каждое воскресенье согласно тексту?",
+        "options": [
+          "Samarqandga mehmonga boradi.",
+          "Sardor bilan birga sinfda dars qiladi.",
+          "Bozordan yangi mashina sotib oladi.",
+          "Ularga issiq bo‘rek olib keladi."
+        ],
+        "correctIndex": 3,
+        "explanation": "Matnda «Ayşe teyze bize her pazar sıcak börek getiriyor» deyilgan.",
+        "explanationRu": "В тексте указано: «Ayşe teyze bize her pazar sıcak börek getiriyor» (приносит горячий бёрек).",
+        "explanations": [
+          "Matnda Oysha xolaning Samarqandga borishi haqida gap yo‘q.",
+          "Sardorning sinfdoshi — Emre, Oysha xola emas.",
+          "Mashina xaridi matnda tilga olinmagan.",
+          "To‘g‘ri! «her pazar sıcak börek getiriyor» = har yakshanba issiq bo‘rek olib keladi."
+        ]
+      },
+      {
+        "id": "q_tr_a1_10_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Sardor o‘z ukasi Timurni matnda qanday sifatlar bilan tasvirlagan?",
+        "textRu": "Какими прилагательными Сардор описывает своего младшего брата Тимура?",
+        "options": [
+          "O‘n sakkiz yoshda, ozg‘in, g‘ayratli va juda hazilkash.",
+          "Ellik yoshda, bosiq va ochiq chehrali.",
+          "Keksa, lekin juda xushmuomala.",
+          "Kelishgan, kalta sochli va yordamsevar."
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnda «Kardeşim Timur on sekiz yaşında, zayıf, enerjik ve gerçekten çok komik» deb yozilgan.",
+        "explanationRu": "В тексте про Тимура написано: «on sekiz yaşında, zayıf, enerjik ve gerçekten çok komik».",
+        "explanations": [
+          "To‘g‘ri! «zayıf» (ozg‘in), «enerjik» (g‘ayratli) va «komik» (hazilkash).",
+          "Ellik yoshda va bosiq — Sardorning onasi.",
+          "Keksa va xushmuomala — Hasan amaki va qo‘shnilar.",
+          "Kelishgan va kalta sochli — Sardorning do‘sti Emre."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a1_10_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "«Uning yangi mashinasi juda chiroyli» gapida «araba» so‘zini 3-shaxs egalik shaklida yozing:",
+      "textRu": "Напишите слово «araba» в притяжательной форме 3-го лица («Его/её новая машина очень красивая»):",
+      "blankTemplate": "Onun yeni ___ çok güzel.",
+      "acceptedAnswers": [
+        "arabası",
+        "Arabası",
+        "Onun yeni arabası çok güzel",
+        "Onun yeni arabası çok güzel."
+      ],
+      "explanation": "«araba» unli bilan tugaydi, shuning uchun 3-shaxs egalikda «-sı» qo‘shiladi: onun yeni arabası.",
+      "explanationRu": "Слово «araba» оканчивается на гласную, поэтому в 3-м лице добавляется «-sı»: arabası.",
+      "wrongFeedback": "Unli bilan tugagan so‘zlarga 3-shaxsda «-sı/-si/-su/-sü» qo‘shiladi: arabası.",
+      "wrongFeedbackRu": "К словам на гласную в 3-м лице добавляется «-sı/-si/-su/-sü»: arabası."
+    },
+    "freePrompt": {
+      "id": "q_tr_a1_10_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 30,
+      "text": "Turk tilida kamida 30 so‘zdan iborat qisqa matn yozib, oila a’zolaringiz va bitta yaqin do‘stingizni tanishtiring. «benim / onun» egalik qo‘shimchalari hamda kamida 3 ta tashqi ko‘rinish yoki fe’l-atvor sifatini (uzun, kısa, zayıf, sakin, çalışkan, komik, samimi) ishlating.",
+      "textRu": "Напишите на турецком короткий текст (от 30 слов) о своей семье и одном близком друге. Используйте притяжательные аффиксы (benim / onun) и минимум 3 прилагательных внешности или характера.",
+      "contextSnippet": "Namuna reja: 1) Oilangiz nechta kishi? 2) Ona-otangiz yoki aka-ukangiz qanday? 3) Eng yaqin do‘stingizning ismi va fe’l-atvori.",
+      "sampleResponse": "Benim ailem dört kişilik. Annem çok sakin ve güler yüzlü bir kadın. Babam uzun boylu ve çok çalışkan bir öğretmen. Benim bir küçük kardeşim var; onun adı Ali ve o çok komik. En yakın arkadaşım Kerem ise genç, zayıf ve çok samimi.",
+      "rubricCriteria": [
+        {
+          "id": "a1_10_w_c1",
+          "labelUz": "«benim» va «onun» egalik qo‘shimchalari (-m/-ım, -(s)ı) to‘g‘ri ishlatilgan.",
+          "labelRu": "Притяжательные аффиксы benim и onun (-m/-ım, -(s)ı) употреблены правильно."
+        },
+        {
+          "id": "a1_10_w_c2",
+          "labelUz": "Kamida 3 ta tashqi ko‘rinish yoki fe’l-atvor sifati (uzun, sakin, çalışkan, komik, samimi) qo‘llangan.",
+          "labelRu": "Использовано не менее 3 прилагательных внешности или характера."
+        },
+        {
+          "id": "a1_10_w_c3",
+          "labelUz": "Matn kamida 30 so‘zdan iborat va turk imlosi (ç, ğ, ı, İ, ö, ş, ü) to‘g‘ri.",
+          "labelRu": "Объём текста не менее 30 слов, соблюдена турецкая орфография."
+        }
+      ],
+      "explanation": "A1 darajada egalik qo‘shimchalari va oddiy tasvir sifatlarini birlashtirib, 4–5 ta ravon gap tuzish oilangiz haqida erkin hikoya qilishga yordam beradi.",
+      "explanationRu": "Сочетание притяжательных аффиксов и базовых прилагательных позволяет свободно рассказать о семье на уровне A1."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a1_10_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "Egalik qo‘shimchalari tushib qolgan gapni «-(s)ı» va «k → ğ» qoidasiga ko‘ra to‘g‘rilang:",
+      "textRu": "Исправьте предложение с пропущенными притяжательными аффиксами по правилам -(s)ı и k → ğ:",
+      "sentenceWithError": "Onun araba yeni ve benim çocuk uzun boylu.",
+      "options": [
+        "Onun arabaı yeni ve benim çocukım uzun boylu.",
+        "Onun arabam yeni ve benim çocuğun uzun boylu.",
+        "Onun arabası yeni ve benim çocuğum uzun boylu.",
+        "Onun arabası yeni ve benim çocuküm uzun boylu."
+      ],
+      "correctIndex": 2,
+      "explanation": "«onun» + «araba» → «arabası» (unlidan keyin «-sı»); «benim» + «çocuk» → «çocuğum» (u unlisiga mos «-um» va k → ğ yumshashi).",
+      "explanationRu": "«onun arabası» (буферная «s» после гласной) и «benim çocuğum» (гармония на «u» + озвончение k → ğ).",
+      "explanations": [
+        "«arabaı» da bog‘lovchi «s» yo‘q, «çocukım» da esa ham unli uyg‘unligi, ham k → ğ yumshashi buzilgan.",
+        "«Onun arabam» va «benim çocuğun» olmoshlar bilan shaxs mosligini buzadi.",
+        "To‘g‘ri! Ikkala egalik shakli («arabası» va «çocuğum») to‘liq qoidaga mos.",
+        "«çocuküm» da «ü» ingichka unli noto‘g‘ri va «k» yumshamagan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a1_10_001",
+      "lemma": "anne",
+      "pos": "isim",
+      "uz": "ona",
+      "ru": "мама, мать",
+      "exampleTr": "Benim annem çok iyi kalpli ve harika yemekler yapıyor.",
+      "exampleUz": "Mening onam juda mehribon va ajoyib taomlar pishiradi.",
+      "exampleRu": "Моя мама очень добрая и готовит замечательные блюда.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_002",
+      "lemma": "baba",
+      "pos": "isim",
+      "uz": "ota",
+      "ru": "папа, отец",
+      "exampleTr": "Senin baban nerede çalışıyor, hafta sonları boş mu?",
+      "exampleUz": "Sening otang qayerda ishlaydi, dam olish kunlari bo‘shmi?",
+      "exampleRu": "Где работает твой папа, он свободен по выходным?",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_003",
+      "lemma": "kardeş",
+      "pos": "isim",
+      "uz": "uka / singil (qardosh)",
+      "ru": "младший брат, младшая сестра",
+      "exampleTr": "Benim iki küçük kardeşim var, ikisi de ilkokula gidiyor.",
+      "exampleUz": "Mening ikkita kichik ukam bor, ikkalasi ham boshlang‘ich maktabga boradi.",
+      "exampleRu": "У меня двое младших братьев, оба ходят в начальную школу.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_004",
+      "lemma": "abla",
+      "pos": "isim",
+      "uz": "opa",
+      "ru": "старшая сестра",
+      "exampleTr": "Onun ablası İzmir'de yaşıyor ve İngilizce dersi veriyor.",
+      "exampleUz": "Uning opasi Izmirda yashaydi va ingliz tilidan dars beradi.",
+      "exampleRu": "Его старшая сестра живёт в Измире и преподаёт английский язык.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_005",
+      "lemma": "dede",
+      "pos": "isim",
+      "uz": "bobo",
+      "ru": "дедушка",
+      "exampleTr": "Benim dedem yetmiş yaşında ama hâlâ bahçeyle ilgileniyor.",
+      "exampleUz": "Mening bobom yetmish yoshda, lekin haligacha bog‘ bilan shug‘ullanadi.",
+      "exampleRu": "Моему дедушке семьдесят лет, но он до сих пор ухаживает за садом.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_006",
+      "lemma": "nine",
+      "pos": "isim",
+      "uz": "buvi",
+      "ru": "бабушка",
+      "exampleTr": "Ninem bize her pazar sıcak börek ve çay hazırlıyor.",
+      "exampleUz": "Buvim bizga har yakshanba issiq bo‘rek va choy tayyorlaydi.",
+      "exampleRu": "Моя бабушка каждое воскресенье готовит для нас горячий бёрек и чай.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_007",
+      "lemma": "amca",
+      "pos": "isim",
+      "uz": "amaki",
+      "ru": "дядя (брат отца)",
+      "exampleTr": "Amcam çok komik hikâyeler anlatıyor, herkes çok gülüyor.",
+      "exampleUz": "Amakim juda kulgili hikoyalar aytib beradi, hamma miriqib kuladi.",
+      "exampleRu": "Мой дядя рассказывает очень смешные истории, и все от души смеются.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_008",
+      "lemma": "teyze",
+      "pos": "isim",
+      "uz": "xola",
+      "ru": "тётя (сестра матери)",
+      "exampleTr": "Teyzem Bursa'da oturuyor, her yaz ona misafirliğe gidiyoruz.",
+      "exampleUz": "Xolam Bursada yashaydi, har yoz uning uyiga mehmonga boramiz.",
+      "exampleRu": "Моя тётя живёт в Бурсе, каждое лето мы ездим к ней в гости.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_009",
+      "lemma": "arkadaş",
+      "pos": "isim",
+      "uz": "do‘st / o‘rtoq",
+      "ru": "друг, подруга",
+      "exampleTr": "En yakın arkadaşım Murat çok güvenilir ve samimi biri.",
+      "exampleUz": "Eng yaqin do‘stim Murod juda ishonchli va samimiy inson.",
+      "exampleRu": "Мой лучший друг Мурат очень надёжный и искренний человек.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_010",
+      "lemma": "komşu",
+      "pos": "isim",
+      "uz": "qo‘shni",
+      "ru": "сосед, соседка",
+      "exampleTr": "Yan dairedeki komşumuz Ayşe teyze bize sık sık tatlı getiriyor.",
+      "exampleUz": "Yon kvartiradagi qo‘shnimiz Oysha xola bizga tez-tez shirinlik olib keladi.",
+      "exampleRu": "Наша соседка из соседней квартиры тётя Айше часто приносит нам сладости.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_011",
+      "lemma": "çocuk",
+      "pos": "isim",
+      "uz": "bola / farzand",
+      "ru": "ребёнок",
+      "exampleTr": "Ablamın iki çocuğu var, parkta her akşam oyun oynuyorlar.",
+      "exampleUz": "Opamning ikki farzandi bor, parkda har oqshom o‘yin o‘ynashadi.",
+      "exampleRu": "У моей старшей сестры двое детей, каждый вечер они играют в парке.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_012",
+      "lemma": "bebek",
+      "pos": "isim",
+      "uz": "chaqaloq",
+      "ru": "младенец, малыш",
+      "exampleTr": "Komşumuzun yeni bebeği çok tatlı ve bütün gece sakin uyuyor.",
+      "exampleUz": "Qo‘shnimizning yangi chaqalog‘i juda shirin va tun bo‘yi tinch uxlaydi.",
+      "exampleRu": "Новорождённый малыш наших соседей очень милый и спокойно спит всю ночь.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_013",
+      "lemma": "uzun",
+      "pos": "sıfat",
+      "uz": "uzun / novcha",
+      "ru": "длинный, высокий (о росте)",
+      "exampleTr": "Onun erkek kardeşi çok uzun boylu, okulda basketbol oynuyor.",
+      "exampleUz": "Uning ukasi juda novcha, maktabda basketbol o‘ynaydi.",
+      "exampleRu": "Его младший брат очень высокого роста, он играет в баскетбол в школе.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_014",
+      "lemma": "kısa",
+      "pos": "sıfat",
+      "uz": "qisqa / past bo‘yli",
+      "ru": "короткий, невысокий",
+      "exampleTr": "Zeynep'in saçları kısa ve kıvırcık, ona çok yakışıyor.",
+      "exampleUz": "Zaynabning sochlari kalta va jingalak, unga juda yarashadi.",
+      "exampleRu": "У Зейнеп короткие и кудрявые волосы, ей это очень идёт.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_015",
+      "lemma": "genç",
+      "pos": "sıfat",
+      "uz": "yosh / navqiron",
+      "ru": "молодой",
+      "exampleTr": "Yeni matematik öğretmenimiz çok genç ve çok enerjik.",
+      "exampleUz": "Yangi matematika o‘qituvchimiz juda yosh va juda g‘ayratli.",
+      "exampleRu": "Наш новый учитель математики очень молодой и очень энергичный.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_016",
+      "lemma": "yaşlı",
+      "pos": "sıfat",
+      "uz": "keksa / qari",
+      "ru": "пожилой, старый",
+      "exampleTr": "Otobüste yaşlı insanlara her zaman saygıyla yer veriyoruz.",
+      "exampleUz": "Avtobusda keksa insonlarga har doim hurmat bilan joy beramiz.",
+      "exampleRu": "В автобусе мы всегда с уважением уступаем место пожилым людям.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_017",
+      "lemma": "zayıf",
+      "pos": "sıfat",
+      "uz": "ozg‘in / oriq",
+      "ru": "худой, стройный; слабый",
+      "exampleTr": "Kuzenim çok spor yapıyor, bu yüzden zayıf ve sağlıklı.",
+      "exampleUz": "Amakivachcham ko‘p sport bilan shug‘ullanadi, shuning uchun ozg‘in va sog‘lom.",
+      "exampleRu": "Мой двоюродный брат много занимается спортом, поэтому он стройный и здоровый.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_018",
+      "lemma": "güzel",
+      "pos": "sıfat",
+      "uz": "chiroyli / go‘zal",
+      "ru": "красивый, прекрасный",
+      "exampleTr": "Senin kız kardeşin hem çok güzel hem de çok kibar.",
+      "exampleUz": "Sening singling ham juda chiroyli, ham juda xushmuomala.",
+      "exampleRu": "Твоя младшая сестра и очень красивая, и очень вежливая.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_019",
+      "lemma": "yakışıklı",
+      "pos": "sıfat",
+      "uz": "kelishgan / ko‘rkam (erkaklar uchun)",
+      "ru": "красивый, статный (о мужчине)",
+      "exampleTr": "Bu fotoğraftaki yakışıklı genç senin büyük ağabeyin mi?",
+      "exampleUz": "Bu suratdagi kelishgan yigit sening katta akangmi?",
+      "exampleRu": "Этот статный молодой человек на фотографии — твой старший брат?",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_020",
+      "lemma": "sakin",
+      "pos": "sıfat",
+      "uz": "bosiq / sokin / tinch",
+      "ru": "спокойный, тихий",
+      "exampleTr": "Babam çok sakin bir insan, hiçbir zaman yüksek sesle konuşmuyor.",
+      "exampleUz": "Otam juda bosiq inson, hech qachon baland ovozda gapirmaydi.",
+      "exampleRu": "Мой отец очень спокойный человек, он никогда не говорит на повышенных тонах.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_021",
+      "lemma": "çalışkan",
+      "pos": "sıfat",
+      "uz": "mehnatsevar / tirishqoq",
+      "ru": "трудолюбивый, прилежный",
+      "exampleTr": "Oda arkadaşım Dilnoza çok çalışkan, her gün düzenli pratik yapıyor.",
+      "exampleUz": "Xonadoshim Dilnoza juda tirishqoq, har kuni muntazam mashq qiladi.",
+      "exampleRu": "Моя соседка по комнате Дильноза очень прилежная, она занимается каждый день.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_022",
+      "lemma": "komik",
+      "pos": "sıfat",
+      "uz": "kulgili / hazilkash",
+      "ru": "смешной, весёлый",
+      "exampleTr": "Sınıf arkadaşımız Emre çok komik, onunla sohbet hiç sıkıcı değil.",
+      "exampleUz": "Sinfdoshimiz Emre juda hazilkash, u bilan suhbat hech zerikarli emas.",
+      "exampleRu": "Наш одноклассник Эмре очень весёлый, беседовать с ним совсем не скучно.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_10_023",
+      "lemma": "samimi",
+      "pos": "sıfat",
+      "uz": "samimiy / ochiqko‘ngil",
+      "ru": "искренний, душевный",
+      "exampleTr": "Yeni komşularımız çok samimi insanlar, bizi hemen çaya davet ediyorlar.",
+      "exampleUz": "Yangi qo‘shnilarimiz juda samimiy odamlar, bizni darhol choyga taklif qilishyapti.",
+      "exampleRu": "Наши новые соседи очень душевные люди, они сразу приглашают нас на чай.",
+      "topic": "Asosiy egalik va oila-do‘stlarni tasvirlash",
+      "cefrLevel": "A1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a1_10_1",
+      "front": "Kardeş",
+      "ipa": "[kar-DEŞ]",
+      "partOfSpeech": "isim",
+      "backUz": "Uka / singil (erkek kardeş / kız kardeş)",
+      "backRu": "Младший брат / младшая сестра",
+      "example": "Benim küçük erkek kardeşim yirmi yaşında.",
+      "exampleUz": "Mening kichik ukam yigirma yoshda.",
+      "exampleRu": "Моему младшему брату двадцать лет."
+    },
+    {
+      "id": "fc_tr_a1_10_2",
+      "front": "Amca",
+      "ipa": "[am-CA]",
+      "partOfSpeech": "isim",
+      "backUz": "Amaki (otaning akasi yoki ukasi)",
+      "backRu": "Дядя (брат отца)",
+      "example": "Amcam her hafta sonu bize misafirliğe geliyor.",
+      "exampleUz": "Amakim har dam olish kuni biznikiga mehmonga keladi.",
+      "exampleRu": "Мой дядя каждые выходные приходит к нам в гости."
+    },
+    {
+      "id": "fc_tr_a1_10_3",
+      "front": "Teyze",
+      "ipa": "[tey-ZE]",
+      "partOfSpeech": "isim",
+      "backUz": "Xola (onaning opasi yoki singlisi)",
+      "backRu": "Тётя (сестра матери)",
+      "example": "Benim teyzem Bursa'da güzel bir evde oturuyor.",
+      "exampleUz": "Mening xolam Bursada chiroyli uyda yashaydi.",
+      "exampleRu": "Моя тётя живёт в красивом доме в Бурсе."
+    },
+    {
+      "id": "fc_tr_a1_10_4",
+      "front": "Komşu",
+      "ipa": "[kom-ŞU]",
+      "partOfSpeech": "isim",
+      "backUz": "Qo‘shni",
+      "backRu": "Сосед / соседка",
+      "example": "Bizim yeni komşumuz çok kibar ve yardımsever.",
+      "exampleUz": "Bizning yangi qo‘shnimiz juda xushmuomala va yordamsevar.",
+      "exampleRu": "Наш новый сосед очень вежливый и отзывчивый."
+    },
+    {
+      "id": "fc_tr_a1_10_5",
+      "front": "Zayıf",
+      "ipa": "[za-YIF]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Ozg‘in / ixcham (faqat kuchsiz emas!)",
+      "backRu": "Худой / стройный (не только слабый!)",
+      "example": "Kardeşim düzenli spor yapıyor, çok zayıf ve enerjik.",
+      "exampleUz": "Ukam muntazam sport bilan shug‘ullanadi, juda ozg‘in va g‘ayratli.",
+      "exampleRu": "Мой брат регулярно занимается спортом, он очень стройный и энергичный."
+    },
+    {
+      "id": "fc_tr_a1_10_6",
+      "front": "Yakışıklı",
+      "ipa": "[ya-kı-şık-LI]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Kelishgan / ko‘rkam (erkaklar uchun)",
+      "backRu": "Красивый, статный (о мужчине)",
+      "example": "Fotoğraftaki uzun boylu ve yakışıklı genç senin ağabeyin mi?",
+      "exampleUz": "Suratdagi novcha va kelishgan yigit sening akangmi?",
+      "exampleRu": "Этот высокий и статный юноша на фото — твой старший брат?"
+    },
+    {
+      "id": "fc_tr_a1_10_7",
+      "front": "Çalışkan",
+      "ipa": "[ça-lış-KAN]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Tirishqoq / mehnatsevar",
+      "backRu": "Трудолюбивый, прилежный",
+      "example": "Senin kız kardeşin çok çalışkan bir öğrenci.",
+      "exampleUz": "Sening singling juda tirishqoq talaba.",
+      "exampleRu": "Твоя младшая сестра очень прилежная студентка."
+    },
+    {
+      "id": "fc_tr_a1_10_8",
+      "front": "Samimi",
+      "ipa": "[sa-mi-Mİ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Samimiy / ochiqko‘ngil",
+      "backRu": "Искренний, душевный",
+      "example": "En yakın arkadaşım gerçekten çok samimi bir insan.",
+      "exampleUz": "Eng yaqin do‘stim rostdan ham juda samimiy inson.",
+      "exampleRu": "Мой лучший друг действительно очень искренний человек."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a1_10_m1",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Qaysi qatorda «benim / senin / onun» egalik qo‘shimchalari barcha so‘zlarga to‘g‘ri ulangan?",
+      "textRu": "В какой строке все притяжательные аффиксы для benim / senin / onun присоединены верно?",
+      "options": [
+        "benim evım, senin adin, onun annesi",
+        "benim evim, senin adın, onun annei",
+        "benim evim, senin adı, onun annesi",
+        "benim evim, senin adın, onun annesi"
+      ],
+      "correctIndex": 3,
+      "explanation": "ev (ingichka «e» → evim), ad (qalin «a» → adın), anne (unli «e» + 3-shaxs → annesi).",
+      "explanationRu": "ev → benim evim (мягкая e), ad → senin adın (твёрдая a), anne → onun annesi (буферная s после гласной).",
+      "explanations": [
+        "«evım» va «adin» so‘zlarida 4-yo‘nalishli unli uyg‘unligi buzilgan.",
+        "«anne» unli bilan tugaydi, 3-shaxsda «s» bog‘lovchisi shart: annesi.",
+        "«senin» bilan 2-shaxs «-ın» kelishi kerak: senin adın («adı» 3-shaxs).",
+        "To‘g‘ri! Barcha uchala shakl ham uyg‘unlik va «-s-» qoidasiga to‘liq mos."
+      ]
+    },
+    {
+      "id": "q_tr_a1_10_m2",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Do‘stingiz «Kuzenim her gün spor yapıyor, çok zayıf ve enerjik» dedi. Bu gapda «zayıf» so‘zi nimani anglatadi?",
+      "textRu": "Ваш друг сказал: «Kuzenim her gün spor yapıyor, çok zayıf ve enerjik». Что здесь означает слово «zayıf»?",
+      "options": [
+        "Kasal va kuchsiz",
+        "Ozg‘in, ixcham qomatli",
+        "Keksa va charchagan",
+        "Past bo‘yli va bosiq"
+      ],
+      "correctIndex": 1,
+      "explanation": "Turk tilida odam qomatini tasvirlashda «zayıf» oddiy «ozg‘in / ixcham» ma’nosida keladi.",
+      "explanationRu": "При описании телосложения «zayıf» в турецком означает «худой / стройный».",
+      "explanations": [
+        "O‘zbekcha «zaif» ta’sirida xato talqin; kontekstda sportchi va g‘ayratli inson haqida gap ketmoqda.",
+        "To‘g‘ri! «zayıf» bu yerda sog‘lom va ozg‘in qomatni bildiradi.",
+        "Keksa — «yaşlı», charchagan — «yorgun».",
+        "Past bo‘yli — «kısa boylu», bosiq — «sakin»."
+      ]
+    },
+    {
+      "id": "q_tr_a1_10_m3",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emel: Senin küçük kardeşin nasıl biri?",
+        "Sardor: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Emelning ukangiz fe’l-atvori haqidagi savoliga tabiiy va grammatik to‘g‘ri javobni tanlang:",
+      "textRu": "Выберите естественный и грамматически правильный ответ на вопрос Эмель о характере вашего младшего брата:",
+      "options": [
+        "Kardeşim çok çalışkan, sakin ve samimi bir öğrenci.",
+        "Benim kardeş uzun boylu ama benim evim yok.",
+        "Onun adı saat beş buçuk ve hava soğuk.",
+        "Teyzem çok yakışıklı bir doktor."
+      ],
+      "correctIndex": 0,
+      "explanation": "«Nasıl biri?» savoliga insonning sifatlari va to‘g‘ri egalik («kardeşim») bilan javob beriladi.",
+      "explanationRu": "На вопрос «Nasıl biri?» (Какой он человек?) отвечают описанием с правильным притяжательным аффиксом «kardeşim».",
+      "explanations": [
+        "To‘g‘ri! «Kardeşim» egalik shakli va fe’l-atvor sifatlari savolga to‘liq mos.",
+        "«Benim kardeş» da egalik qo‘shimchasi (-im) tushib qolgan.",
+        "Soat va ob-havo bu savolga aloqasiz.",
+        "«Yakışıklı» erkaklar uchun ishlatiladi, «teyze» (xola) ga mos emas va savol uka haqida."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a1_10_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Mustahkamlash: Turk tilida onaning opasi/singlisi (xola) va otaning akasi/ukasi (amaki) qaysi so‘zlar bilan ataladi?",
+    "textRu": "Закрепление: какими словами в турецком называют тётю по матери и дядю по отцу?",
+    "options": [
+      "abla va ağabey",
+      "nine va dede",
+      "teyze va amca",
+      "komşu va arkadaş"
+    ],
+    "correctIndex": 2,
+    "explanation": "«teyze» = xola (ona tomon), «amca» = amaki (ota tomon).",
+    "explanationRu": "«teyze» — тётя (сестра матери), «amca» — дядя (брат отца).",
+    "explanations": [
+      "«abla» — opa, «ağabey» — aka.",
+      "«nine» — buvi, «dede» — bobo.",
+      "To‘g‘ri! «teyze» (xola) va «amca» (amaki).",
+      "«komşu» — qo‘shni, «arkadaş» — do‘st."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "zayıf",
+      "turkishMeaningUz": "ozg‘in / ixcham qomatli (shuningdek kuchsiz)",
+      "turkishMeaningRu": "худой, стройный (также слабый)",
+      "uzbekLookalike": "zaif",
+      "uzbekMeaning": "asosan kuchsiz, nimjon",
+      "exampleTr": "Kuzenim çok spor yapıyor, bu yüzden zayıf ve sağlıklı."
+    }
+  ],
+  "coversAuditGaps": [
+    "Basic possessive pronouns and suffixes (benim evim, senin adın, onun arabası) — currently delayed until A2",
+    "Describe people's physical appearance, basic clothing, colors, weather, and simple feelings."
+  ],
+  "culturalNoteUz": "Turkiyada qo‘shnichilik madaniyati juda iliq: yoshi kattaroq qo‘shnilarga ismiga «teyze» (Ayşe teyze) va «amca» (Hasan amca) qo‘shib murojaat qilish chuqur hurmat belgisidir (TDK qoidasiga ko‘ra qarindoshlik so‘zlari kichik harf bilan yoziladi).",
+  "culturalNoteRu": "В Турции очень тёплая культура добрососедства: обращаться к старшим соседям по имени с «teyze» (Ayşe teyze) и «amca» (Hasan amca) — знак искреннего уважения (по нормам TDK термины родства пишутся со строчной буквы).",
+  "reviewStatus": "published"
+}

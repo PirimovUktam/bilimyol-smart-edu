@@ -1,0 +1,1147 @@
+{
+  "id": "lesson_tr_b1_19",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "19-qism · Yashil shahar, qayta ishlash va ekologiya maqolalari",
+  "title": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+  "titleRu": "Статьи об окружающей среде, переработке отходов и городской экологии",
+  "summary": "Shahar ekologiyasi, iqlim o‘zgarishi, chiqindilarni saralash (geri dönüşüm, ayrıştırmak, atık, pil, cam, plastik), qayta tiklanuvchi energiya (güneş/rüzgâr enerjisi), isrof va tejamkorlik (israf, tasarruf, karbon ayak izi) hamda B1 ommabop-ilmiy maqolalarni tahlil qilishda sabab-natija va sifatdosh tuzilmalari.",
+  "summaryRu": "Городская экология, изменение климата, сортировка и переработка отходов (geri dönüşüm, ayrıştırmak, atık, pil, cam, plastik), возобновляемая энергия (güneş/rüzgâr enerjisi), экономия ресурсов (israf, tasarruf, karbon ayak izi), а также причинно-следственные и причастные конструкции при чтении статей уровня B1.",
+  "canDoUz": "Atrof-muhit, qayta ishlash va shahar ekologiyasiga bag‘ishlangan B1 darajadagi maqolalarni asosiy g‘oya va dalillari bilan tushuna olaman, «sayesinde / yüzünden» va «-mak yerine» qoliplari bilan ekologik muammo hamda yechimlarni mantiqiy bayon qila olaman.",
+  "canDoRu": "Могу понимать научно-популярные статьи уровня B1 об экологии, переработке отходов и «зелёных» городах, выделяя главную идею и аргументы, а также связно описывать экологические проблемы и решения с помощью «sayesinde / yüzünden» и «-mak yerine».",
+  "sceneVisualId": "scene_nature_ecology",
+  "sceneVisualAltUz": "Yashil shahar bog‘ida ekologiya muhandisi, shaharsoz, ko‘ngilli talaba va velosipedchi fuqaroning chiqindilarni saralash hamda daraxt ekish aksiyasi yuzasidan suhbati.",
+  "sceneVisualAltRu": "Беседа инженера-эколога, градостроителя, студентки-волонтёра и жителя-велосипедиста в городском парке о сортировке отходов и кампании по посадке деревьев.",
+  "hookUz": "Turkiyada ko‘cha burchaklarida ko‘k, yashil, sariq chiqindi qutilarini va do‘kon kirishida «Atık Pil Kutusu» yozuvini ko‘rganmisiz? «çöp» o‘zbekcha «cho‘p» (tayoqcha) emas, balki «axlat», «pil» esa «fil» emas, balki «batareyka» demakdir! Ushbu darsda shahar ekologiyasi va qayta ishlash maqolalarini erkin o‘qish hamda «sayesinde / yüzünden» farqini aniq qo‘llashni o‘rganamiz.",
+  "hookRu": "Обращали внимание на цветные контейнеры для сортировки и ящики «Atık Pil Kutusu» в Турции? «çöp» — это мусор (а не узб. «cho‘p» — палочка), а «pil» — батарейка! В этом уроке мы научимся свободно читать статьи о городской экологии и переработке, точно различая причины с «sayesinde» и «yüzünden».",
+  "dialogueAudioId": "audio_tr_b1_19",
+  "dialogueLines": [
+    {
+      "speaker": "Elif",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hoş geldiniz arkadaşlar! Bugünkü çevre şenliğine katılan mahalle sakinleri şimdiden üç yüz çam fidanı dikti, yeşil alanımız hızla büyüyor.",
+      "uz": "Xush kelibsiz, do‘stlar! Bugungi ekologiya bayramiga qatnashgan mahalla aholisi allaqachon uch yuz tup qarag‘ay ko‘chati ekdi, yashil hududimiz tez kengaymoqda.",
+      "ru": "Добро пожаловать, друзья! Жители района, пришедшие на сегодняшний экологический праздник, уже посадили триста саженцев сосны — наша зелёная зона быстро растёт."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Gerçekten harika bir tablo Elif! Belediye geçen ay parkın yanına güvenli bir bisiklet yolu açtığından beri bölge sakinleri kısa mesafelerde özel araç yerine bisikleti tercih ediyor.",
+      "uz": "Rostdan ham ajoyib manzara, Elif! Hokimiyat o‘tgan oy bog‘ yonida xavfsiz velosiped yo‘lagi ochganidan beri hudud aholisi qisqa masofalarda shaxsiy mashina o‘rniga velosipedni tanlamoqda.",
+      "ru": "Действительно прекрасная картина, Элиф! С тех пор как в прошлом месяце муниципалитет открыл безопасную велодорожку вдоль парка, жители на коротких маршрутах предпочитают велосипед личному авто."
+    },
+    {
+      "speaker": "Melis",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ben de üniversite ekoloji kulübüyle birlikte geri dönüşüm standında görevliyim. Özellikle cam, kâğıt ve plastik atıkları evde nasıl ayrıştırmak gerektiğini anlatıyoruz.",
+      "uz": "Men ham universitet ekologiya klubi bilan birga qayta ishlash stendida mas’ulman. Ayniqsa shisha, qog‘oz va plastik chiqindilarni uyda qanday saralash kerakligini tushuntiryapmiz.",
+      "ru": "А я вместе с университетским экоклубом работаю на стенде по переработке. Мы объясняем, как правильно сортировать дома стеклянные, бумажные и пластиковые отходы."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Çok değerli bir çalışma Melis! Çoğu kişi biten pilleri hâlâ normal çöp kutusuna atıyor; oysa atık piller toprağı ve yer altı sularını hızla kirletiyor.",
+      "uz": "Juda qimmatli ish, Melis! Ko‘pchilik tugagan batareykalarni hali ham oddiy chiqindi qutisiga tashlayapti; holbuki ishlatilgan batareykalar tuproq va yerosti suvlarini tez ifloslantiradi.",
+      "ru": "Очень важное дело, Мелис! Многие всё ещё бросают севшие батарейки в обычную урну, хотя отработанные батарейки быстро загрязняют почву и грунтовые воды."
+    },
+    {
+      "speaker": "Elif",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Doğru söylüyorsunuz Tarık Bey. Kış aylarında yoğun egzoz dumanı ve kalitesiz yakıt yüzünden artan hava kirliliği de hem doğayı hem insan sağlığını olumsuz etkiliyor.",
+      "uz": "To‘g‘ri aytasiz, Tarik bey. Qish oylarida kuchli egzoz tutuni va sifatsiz yoqilg‘i tufayli ortadigan havo ifloslanishi ham tabiatga, ham inson salomatligiga salbiy ta’sir ko‘rsatmoqda.",
+      "ru": "Вы правы, господин Тарык. Загрязнение воздуха, усиливающееся зимой из-за выхлопных газов и некачественного топлива, негативно влияет и на природу, и на здоровье людей."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Neyse ki şehir içi hatlarda elektrikli otobüsler yaygınlaştıkça toplu taşıma hem daha sessiz hem de daha temiz hâle geliyor; bu sayede karbon ayak izimiz belirgin ölçüde küçülüyor.",
+      "uz": "Xayriyatki, shahar ichki yo‘nalishlarida elektrobuslar ko‘paygani sayin jamoat transporti ham sokinroq, ham tozaroq bo‘lib bormoqda; buning sharofati bilan uglerod izimiz sezilarli kamaymoqda.",
+      "ru": "К счастью, по мере распространения электробусов на городских маршрутах общественный транспорт становится и тише, и чище — благодаря этому наш углеродный след заметно сокращается."
+    },
+    {
+      "speaker": "Melis",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Geçen hafta okuduğum bir makalede, binaların çatılarına güneş enerjisi panelleri kurulursa enerji tüketiminde büyük tasarruf sağlanabileceği belirtiliyordu.",
+      "uz": "O‘tgan hafta o‘qigan bir maqolada binolar tomlariga quyosh energiyasi panellari o‘rnatilsa, energiya iste’molida katta tejamkorlikka erishish mumkinligi ta’kidlangan edi.",
+      "ru": "В статье, которую я читала на прошлой неделе, отмечалось, что установка солнечных панелей на крышах зданий позволяет добиться большой экономии энергии."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Ege kıyılarındaki rüzgâr enerjisi türbinleri de yenilenebilir enerji üretimine çok ciddi katkı sunuyor. Ama büyük projelerin yanında evdeki su ve gıda israfını da önlemeliyiz.",
+      "uz": "Egey sohillaridagi shamol energiyasi turbinalari ham qayta tiklanuvchi energiya ishlab chiqarishga jiddiy hissa qo‘shmoqda. Ammo yirik loyihalar yonida uydagi suv va oziq-ovqat isrofining ham oldini olishimiz kerak.",
+      "ru": "Ветряные турбины на Эгейском побережье тоже вносят серьёзный вклад в выработку возобновляемой энергии. Но помимо крупных проектов нам нужно предотвращать трату воды и продуктов дома."
+    },
+    {
+      "speaker": "Elif",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle! Her aile alışverişe bez çantayla çıkıp doğal ve mevsimlik ürünleri tüketirse sürdürülebilir bir şehir yaşamı kurmak hiç de zor olmayacak.",
+      "uz": "Albatta! Har bir oila xaridga matoli sumka bilan chiqib tabiiy va mavsumiy mahsulotlarni iste’mol qilsa, barqaror shahar hayotini qurish aslo qiyin bo‘lmaydi.",
+      "ru": "Безусловно! Если каждая семья будет ходить за покупками с тканевой сумкой и выбирать натуральные сезонные продукты, построить устойчивую городскую жизнь будет совсем несложно."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haydi o zaman, öğleden önce tepeyi ağaçlandırmayı bitirelim ve ardından parkın kıyı şeridini hep birlikte temizleyelim!",
+      "uz": "Qani unda, tushlikkacha tepalikni ko‘kalamzorlashtirishni tugataylik, so‘ngra bog‘ning sohil qismini hammamiz birgalikda tozalaylik!",
+      "ru": "Тогда давайте до обеда завершим озеленение холма, а затем все вместе очистим береговую полосу парка!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_19_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Bog‘dagi suhbatga ko‘ra Melis ekologiya bayramida qanday vazifani bajarmoqda va Tarik qaysi chiqindi turi xavfiga e’tibor qaratadi?",
+    "textRu": "Какую задачу выполняет Мелис на экологическом празднике и на опасность какого вида отходов обращает внимание Тарык?",
+    "options": [
+      "Melis elektrobuslarni tekshirmoqda; Tarik esa faqat qog‘oz isrofi haqida ogohlantiradi",
+      "Melis qayta ishlash stendida shisha, qog‘oz va plastikni uyda saralashni tushuntirmoqda; Tarik esa oddiy qutiga tashlangan batareykalar tuproq va yerosti suvlarini ifloslantirishini aytadi",
+      "Melis qarag‘ay ko‘chatlarini sotmoqda; Tarik esa velosiped yo‘lagi yopilganini aytadi",
+      "Melis quyosh panellarini o‘rnatmoqda; Tarik esa o‘rmon yong‘inlari sababini tushuntiradi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Melis «geri dönüşüm standında ... cam, kâğıt ve plastik atıkları evde nasıl ayrıştırmak gerektiğini anlatıyoruz» deydi; Tarik esa «atık piller toprağı ve yer altı sularını hızla kirletiyor» deb ogohlantiradi.",
+    "explanationRu": "Мелис работает на стенде переработки и объясняет сортировку стекла, бумаги и пластика, а Тарык предупреждает, что севшие батарейки загрязняют почву и грунтовые воды.",
+    "explanations": [
+      "Elektrobuslarni Emre tilga olgan, qog‘oz isrofi esa asosiy xavf sifatida ajratilmagan.",
+      "To‘g‘ri! Melisning qayta ishlash stendidagi vazifasi va Tarikning ishlatilgan batareykalar («atık piller») haqidagi ogohlantirishi aniq mos.",
+      "Ko‘chatlar sotilmayapti — ekilmoqda; velosiped yo‘lagi esa yopilmagan, aksincha yangi ochilgan.",
+      "Melis quyosh panellari haqida o‘qigan maqolasini aytgan, o‘zi o‘rnatmayapti."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Shahar ekologiyasi · B1 Okuma",
+      "badgeRu": "Городская экология · Чтение B1",
+      "title": "Ekologiya maqolalarining 6 tayanch tushunchasi",
+      "titleRu": "6 ключевых понятий статей по городской экологии",
+      "turkishText": "iklim değişikliği · geri dönüşüm · ayrıştırmak · yenilenebilir enerji · sürdürülebilir · karbon ayak izi",
+      "pronunciation": "[ik-LİM de-yi-şik-li-yi · ge-Rİ dö-nü-şüm · ay-rış-tır-MAK · sür-dü-rü-le-bi-LİR · kar-BON a-yak i-zi]",
+      "uzExplanation": "Turkcha gazeta va jurnallarda ekologiya mavzusi muntazam uchraydi. «geri dönüşüm» (qayta ishlash), «ayrıştırmak» (chiqindini saralash), «sürdürülebilir» (barqaror) va «karbon ayak izi» (uglerod izi) atamalarini bilish B1 matnlarini tezkor tushunish kalitidir.",
+      "ruExplanation": "В турецкой прессе регулярно обсуждают «geri dönüşüm» (переработка), «ayrıştırmak» (сортировать отходы), «sürdürülebilir» (устойчивый) и «karbon ayak izi» (углеродный след) — знание этих терминов открывает доступ к статьям уровня B1."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Sabab va yechim bog‘lovchilari",
+      "badgeRu": "Связки причины и решения",
+      "title": "Ekologiya maqolalarida «sayesinde», «yüzünden» va «-mak yerine»",
+      "titleRu": "Конструкции «sayesinde», «yüzünden» и «-mak yerine» в статьях",
+      "turkishText": "Güneş enerjisi sayesinde fatura düştü. | Egzoz dumanı yüzünden hava kirlendi. | Özel araç yerine toplu taşıma kullanın.",
+      "pronunciation": "sayesinde (ijobiy sabab) · yüzünden (salbiy sabab) · yerine (o‘rniga) · -dıkça (...gani sayin)",
+      "uzExplanation": "Ommabop-ilmiy maqolalarda ijobiy natija sababi «sayesinde» (sharofati bilan), salbiy muammo sababi «yüzünden / nedeniyle» (tufayli/sababli), muqobil ekologik yechim esa «-mak yerine / ... yerine» (o‘rniga) hamda «-dıkça» (elektrikli otobüsler yaygınlaştıkça) orqali beriladi.",
+      "ruExplanation": "В статьях причина положительного эффекта вводится через «sayesinde» (благодаря), отрицательного — через «yüzünden / nedeniyle» (из-за), альтернатива — через «yerine» (вместо), а параллельный рост — через «-dıkça» (по мере того как)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Maqola sintaksisi · Sifatdoshlar",
+      "badgeRu": "Синтаксис статей · Причастия",
+      "title": "Axborotga boy ixcham birikmalar: «ayrıştırılan / geri dönüştürülebilir»",
+      "titleRu": "Ёмкие причастные обороты в статьях по экологии",
+      "turkishText": "evde ayrıştırılan atıklar · geri dönüştürülebilir ambalajlar · ağaçlandırılan tepeler · israf edilen su",
+      "pronunciation": "Fe’l + -ıl (majhul) + -an (sifatdosh)  |  Fe’l + -ül + -ebil + -ir (...ilishi mumkin bo‘lgan)",
+      "uzExplanation": "Turkcha maqolalar o‘zbekcha alohida gaplarni bitta ixcham sifatdosh birikmasiga jamlaydi: «evde ayrıştırılan atıklar» (uyda saralanadigan chiqindilar), «geri dönüştürülebilir ambalaj» (qayta ishlanishi mumkin bo‘lgan qadoq). O‘qishda avval otning chap tomonidagi sifatdosh zanjirini yaxlit aniqlang!",
+      "ruExplanation": "Турецкие статьи упаковывают целые придаточные предложения в левые причастные определения: «evde ayrıştırılan atıklar» (отходы, сортируемые дома), «geri dönüştürülebilir ambalaj» (перерабатываемая упаковка)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Chiqindi, energiya va tabiat",
+      "badgeRu": "Отходы, энергия и природа",
+      "title": "Toza shahar uchun kundalik fe’l va otlar",
+      "titleRu": "Ключевые глаголы и существительные для чистого города",
+      "turkishText": "plastik · kâğıt · cam · pil · israf etmek · tasarruf · güneş enerjisi · rüzgâr enerjisi · fidan · ağaçlandırmak · bilinçli",
+      "pronunciation": "[kâ-IT · is-RAF et-mek · ta-sar-RUF · rüz-GÂR · a-aç-lan-dır-MAK · bi-linç-Lİ]",
+      "uzExplanation": "«kâğıt» va «rüzgâr» so‘zlarida yumshatuvchi «â» (düzeltme işareti) saqlanadi. «israf etmek» (behuda sarflamoq) va «tasarruf» (tejash) bir-biriga zid juftlik bo‘lib, suv, elektr va oziq-ovqat mavzularida doim yonma-yon keladi.",
+      "ruExplanation": "В словах «kâğıt» и «rüzgâr» сохраняется знак смягчения «â». Антонимическая пара «israf etmek» (тратить впустую) и «tasarruf» (экономия) постоянно встречается в текстах о воде, энергии и ресурсах."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "O‘zbekcha «tufayli» → turkchada «sayesinde» (+) va «yüzünden» (−)!",
+      "titleRu": "«sayesinde» только для плюса (+), «yüzünden» только для минуса (−)!",
+      "turkishText": "Bisiklet yolu sayesinde trafik azaldı. (+)  |  Egzoz dumanı yüzünden hava kirlendi. (−)",
+      "pronunciation": "sayesinde = ijobiy natija · yüzünden = salbiy oqibat · nedeniyle = neytral sabab",
+      "uzExplanation": "O‘zbek tilida «tufayli» so‘zini ijobiy gapda ham, salbiy gapda ham ishlataveramiz. Turk tilida esa «hava kirliliği sayesinde» deyish qo‘pol uslubiy xato! Salbiy hodisalar uchun faqat «yüzünden» yoki neytral «nedeniyle», ijobiy yutuqlar uchun esa «sayesinde» qo‘llang.",
+      "ruExplanation": "В отличие от универсального «из-за/благодаря» в узбекском «tufayli», в турецком «sayesinde» употребляется строго с положительным результатом, а «yüzünden» — строго с отрицательным. Нейтральный вариант — «nedeniyle».",
+      "wrongUzbekTransfer": "Küresel ısınma sayesinde kuraklık arttı; güneş panelleri yüzünden elektrik tasarrufu sağladık. (❌)",
+      "naturalTurkish": "Küresel ısınma yüzünden kuraklık arttı; güneş panelleri sayesinde elektrik tasarrufu sağladık."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Ekologiya tuzog‘i!",
+      "badgeRu": "Ложный друг · Экология!",
+      "title": "çöp ≠ cho‘p (tayoqcha) · pil ≠ fil · cam ≠ jam!",
+      "titleRu": "çöp — мусор (НЕ ветка), pil — батарейка (НЕ слон), cam — стекло!",
+      "turkishText": "çöp kutusu  |  atık pil  |  cam şişe",
+      "pronunciation": "[çöp = axlat/chiqindi · pil = batareyka · cam = shisha/oyna]",
+      "uzExplanation": "Ekologiya matnlarida uchta qisqa so‘z o‘zbek o‘quvchisini tez chalg‘itadi: 1) «çöp» — quruq tayoqcha («cho‘p» = çubuk/dal) emas, «axlat/chiqindi»; 2) «pil» — hayvon («fil» = fil) emas, «batareyka»; 3) «cam» — yig‘indi («jam» = toplam) emas, «shisha/oyna» (cam kavanoz = shisha banka)!",
+      "ruExplanation": "Три коротких слова часто сбивают с толку: «çöp» — мусор (не палочка), «pil» — батарейка (не слон — «fil»), а «cam» — стекло («cam şişe» — стеклянная бутылка).",
+      "wrongUzbekTransfer": "Kırılan dalları çöp sanıp atık fil kutusuna attım, jam şişeyi ise masada bıraktım. (❌)",
+      "naturalTurkish": "Plastik çöpleri mavi kutuya, biten pilleri atık pil kutusuna, cam şişeleri ise yeşil kutuya bıraktım."
+    }
+  ],
+  "grammarLab": {
+    "title": "Ekologiya sifatdoshi zanjiri: yeni → yenile → yenilen → yenilenebilir",
+    "titleRu": "Цепочка экологического термина: yeni → yenile → yenilen → yenilenebilir",
+    "root": "yeni",
+    "rootMeaningUz": "yangi",
+    "rootMeaningRu": "новый",
+    "harmonyType": "2-way",
+    "chain": [
+      {
+        "suffix": "-le",
+        "surfaceForm": "yenile-",
+        "triggerVowel": "i (ince)",
+        "ruleNoteUz": "Sifatdan fe’l yasovchi «-le» qo‘shimchasi qo‘shilib «yangilamoq» fe’lini hosil qiladi.",
+        "ruleNoteRu": "Аффикс «-le» образует от прилагательного переходный глагол «обновлять».",
+        "meaningUz": "yangilamoq",
+        "meaningRu": "обновлять"
+      },
+      {
+        "suffix": "-n",
+        "surfaceForm": "yenilen-",
+        "triggerVowel": "e (ince, unli bilan tugagan)",
+        "ruleNoteUz": "Unli bilan tugagan fe’lga majhul/o‘zlik nisbati «-n» ulanib «yangilanmoq, qayta tiklanmoq» ma’nosini beradi.",
+        "ruleNoteRu": "После гласной возвратно-страдательный аффикс «-n» даёт значение «обновляться, возобновляться».",
+        "meaningUz": "qayta tiklanmoq",
+        "meaningRu": "возобновляться"
+      },
+      {
+        "suffix": "-ebilir",
+        "surfaceForm": "yenilenebilir",
+        "triggerVowel": "e (ince)",
+        "ruleNoteUz": "Imkoniyat «-ebil» va keng zamon sifatdoshi «-ir» ulanib «qayta tiklanuvchi» (yenilenebilir enerji) atamasini yasaydi.",
+        "ruleNoteRu": "Аффикс возможности «-ebil» + причастие «-ir» образуют термин «возобновляемый» (yenilenebilir enerji).",
+        "meaningUz": "qayta tiklanuvchi",
+        "meaningRu": "возобновляемый"
+      }
+    ],
+    "challengePromptUz": "«Ongli iste’molchilar qadoqning qayta ishlanishi mumkin (qayta ishlanadigan) ekanini tekshiradi» gapida to‘g‘ri sifatdosh shaklini tanlang:",
+    "challengePromptRu": "Выберите верную форму для фразы «Осознанные потребители проверяют, является ли упаковка перерабатываемой»:",
+    "challengeStem": "Bilinçli tüketiciler ambalajın ___ olup olmadığını kontrol eder (geri dönüştür + -ül + -ebil + -ir)",
+    "challengeOptions": [
+      "geri dönüştürülebilir",
+      "geri dönüştürülabilir",
+      "geri dönüştürmebilir",
+      "geri dönüşebilir"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "«dönüştür» (ingichka lablangan «ü») + majhul «-ül» → «dönüştürül-» + ingichka imkoniyat «-ebil» + «-ir» = «geri dönüştürülebilir».",
+    "explanationRu": "От основы «dönüştür» с мягким гласным образуется страдательный залог «-ül» и мягкая форма «-ebilir»: «geri dönüştürülebilir»."
+  },
+  "speaking": {
+    "scenario": "Shahar ekologiyasi uchrashuvida kundalik qayta ishlash va tejamkorlik odatlari haqida fikr bildirish",
+    "scenarioRu": "Выступление на городской экологической встрече о повседневных привычках переработки и экономии ресурсов",
+    "targetPhrase": "Özel araç yerine toplu taşıma kullanarak ve evde atıklarımızı düzenli biçimde ayrıştırarak bireysel karbon ayak izimizi kolayca küçültebiliriz.",
+    "pronunciationGuide": "[ö-ZEL a-raç ye-ri-NE top-LU ta-şı-MA kul-la-NA-rak ve ev-DE a-tık-la-rı-mı-ZI dü-zen-Lİ bi-çim-DE ay-rış-tı-RA-rak bi-rey-SEL kar-BON a-yak i-zi-mi-Zİ ko-LAY-ca kü-çül-te-bi-Lİ-riz]",
+    "meaningUz": "Shaxsiy mashina o‘rniga jamoat transportidan foydalanib va uyda chiqindilarimizni muntazam saralab, shaxsiy uglerod izimizni osongina kamaytira olamiz.",
+    "meaningRu": "Пользуясь общественным транспортом вместо личного авто и регулярно сортируя отходы дома, мы легко сможем сократить свой углеродный след.",
+    "roleplayPromptTr": "Merhaba! Şehir ekolojisi dosyamız için okurlarla görüşüyoruz. Sizce büyük şehirlerde hava kirliliğini ve atık israfını azaltmak için günlük hayatta en etkili adımlar nelerdir?",
+    "roleplayPromptUz": "Salom! Shahar ekologiyasi sonimiz uchun o‘quvchilar bilan suhbatlashyapmiz. Sizningcha, yirik shaharlarda havo ifloslanishi va chiqindi isrofini kamaytirish uchun kundalik hayotda eng samarali qadamlar nimalar?",
+    "roleplayPromptRu": "Здравствуйте! Мы беседуем с читателями для выпуска о городской экологии. Какие повседневные шаги, на ваш взгляд, наиболее эффективны для снижения загрязнения воздуха и отходов в мегаполисах?",
+    "modelReplies": [
+      "Bence en pratik adım evde kâğıt, cam ve plastik atıkları düzenli olarak ayrıştırmak ve biten pilleri mutlaka özel atık pil kutularına bırakmaktır. Ayrıca alışverişe bez çantayla çıkarak tek kullanımlık plastik tüketimini hızla azaltabiliriz.",
+      "Hava kirliliği büyük ölçüde egzoz dumanı yüzünden artıyor; bu nedenle kısa mesafelerde özel araç yerine bisiklet yolunu veya toplu taşımayı tercih etmeliyiz. Evde de gereksiz ışıkları kapatıp su israfını önlersek hem bütçemize hem doğaya büyük katkı sağlarız."
+    ],
+    "tipsUz": [
+      "«karbon ayak izi», «yenilenebilir enerji» va «geri dönüşüm» kabi ko‘p so‘zli birikmalarni bo‘lib-bo‘lib emas, bir nafasda yaxlit ohangda ayting.",
+      "«kâğıt» [kya-ıt] va «rüzgâr» [rüz-gyar] so‘zlarida «k» va «g» yumshoq talaffuz qilinadi."
+    ],
+    "tipsRu": [
+      "Произносите устойчивые термины «karbon ayak izi», «yenilenebilir enerji» и «geri dönüşüm» слитно, как единые ритмические группы.",
+      "В словах «kâğıt» и «rüzgâr» согласные «k» и «g» перед «â» произносятся мягко."
+    ]
+  },
+  "reading": {
+    "title": "Yashil shahar transformatsiyasi: qayta ishlash, toza energiya va ongli iste’mol",
+    "titleRu": "Зелёная трансформация городов: переработка, чистая энергия и осознанное потребление",
+    "passageTr": "Son yirmi yılda iklim değişikliği ve küresel ısınma yalnızca uzak kutup bölgelerini değil, doğrudan yaşadığımız büyük şehirleri de etkilemeye başladı. Artan yaz sıcaklıkları, düzensiz yağışlar ve yoğun egzoz dumanı yüzünden yükselen hava kirliliği, şehir planlamacılarını daha sürdürülebilir çözümler üretmeye yöneltiyor. Uzmanlara göre çevreyi ve doğayı koruma çabası sadece belediyelerin projeleriyle sınırlı kalmamalı; her bireyin günlük tüketim alışkanlıklarını gözden geçirmesi gerekiyor.\n\nŞehir ekolojisinde en hızlı sonuç veren adımlardan biri düzenli geri dönüşüm sistemidir. Evlerde ve iş yerlerinde plastik, kâğıt, cam ve metal atıkların kaynağında ayrıştırılması, çöplerin doğaya zarar vermesini büyük ölçüde önlüyor. Özellikle cam şişeler kalitesini kaybetmeden defalarca geri dönüştürülebildiği için en çevreci ambalaj türü kabul ediliyor. Buna karşın biten pillerin normal çöp kutusuna atılması, içlerindeki ağır metallerin toprağı ve yer altı sularını kirletmesine yol açıyor. Bu nedenle bilinçli tüketiciler atık pilleri marketlerdeki ve okullardaki özel toplama kutularına bırakıyor.\n\nDiğer yandan enerji ve ulaşım politikaları da şehirlerin geleceğini belirliyor. Pek çok belediye artık kamu binalarının çatısına güneş enerjisi panelleri yerleştiriyor ve kıyı bölgelerinde rüzgâr enerjisi gibi yenilenebilir enerji kaynaklarından yararlanıyor. Ulaşımda ise elektrikli toplu taşıma araçları ile güvenli bisiklet yolları sayesinde egzoz gazları azalıyor, bireysel karbon ayak izi küçülüyor. Buna ek olarak şehir çevresindeki çorak alanları ağaçlandırmak, yeni fidanlar dikip geniş yeşil alanlar oluşturmak yaz aylarında kent sıcaklığını düşürüyor. Kısacası, su ve gıda israfını azaltıp tasarrufu günlük bir kültür hâline getirdiğimizde gelecek nesillere nefes alan ve doğal dengesini koruyan şehirler bırakabiliriz.",
+    "question": {
+      "id": "q_tr_b1_19_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Maqolaning ikkinchi xatboshisiga ko‘ra shisha butilkalar («cam şişeler») nima uchun eng ekologik qadoq turi hisoblanadi?",
+      "textRu": "Почему стеклянные бутылки («cam şişeler») считаются самым экологичным видом упаковки согласно второму абзацу?",
+      "options": [
+        "Tuproqda bir necha kun ichida o‘z-o‘zidan erib ketgani uchun",
+        "Sifatini yo‘qotmasdan qayta-qayta qayta ishlanishi mumkin bo‘lgani uchun",
+        "Ishlab chiqarishda umuman energiya sarflanmagani uchun",
+        "Faqat quyosh energiyasi zavodlarida tayyorlangani uchun"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ikkinchi xatboshida «Özellikle cam şişeler kalitesini kaybetmeden defalarca geri dönüştürülebildiği için en çevreci ambalaj türü kabul ediliyor» deyilgan.",
+      "explanationRu": "Во втором абзаце прямо указано: стеклянные бутылки можно перерабатывать многократно без потери качества («kalitesini kaybetmeden defalarca geri dönüştürülebildiği için»).",
+      "explanations": [
+        "Shisha tuproqda bir necha kunda erib ketmaydi va matnda bunday ma’lumot yo‘q.",
+        "To‘g‘ri! «kalitesini kaybetmeden defalarca geri dönüştürülebildiği için» sababi aynan shu.",
+        "Energiya umuman sarflanmasligi haqida matnda aytilmagan.",
+        "Quyosh energiyasi uchinchi xatboshida jamoat binolari tomlari haqida tilga olingan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_19_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matnga ko‘ra ishlatilgan batareykalarni oddiy chiqindi qutisiga tashlash qanday jiddiy ekologik muammoga olib keladi?",
+        "textRu": "К какой серьёзной экологической проблеме приводит выбрасывание использованных батареек в обычную урну согласно тексту?",
+        "options": [
+          "Shahar transportida egzoz gazlarini ko‘paytiradi",
+          "Tarkibidagi og‘ir metallar tuproq va yerosti suvlarini ifloslantirishiga sabab bo‘ladi",
+          "Qog‘oz va plastik qutilarning narxini oshirib yuboradi",
+          "Shamol turbinalarining ishlashini sekinlashtiradi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ikkinchi xatboshida «biten pillerin normal çöp kutusuna atılması, içlerindeki ağır metallerin toprağı ve yer altı sularını kirletmesine yol açıyor» deb aniq yozilgan.",
+        "explanationRu": "В тексте указано, что тяжёлые металлы внутри батареек загрязняют почву и грунтовые воды («toprağı ve yer altı sularını kirletmesine yol açıyor»).",
+        "explanations": [
+          "Egzoz gazlari avtomobillar harakati bilan bog‘liq, batareykalar bilan emas.",
+          "To‘g‘ri! Og‘ir metallar tuproq va yerosti suvlarini ifloslantiradi.",
+          "Qutilar narxi haqida matnda hech narsa deyilmagan.",
+          "Shamol turbinalari uchinchi xatboshida qayta tiklanuvchi energiya misoli sifatida kelgan."
+        ]
+      },
+      {
+        "id": "q_tr_b1_19_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshiga ko‘ra shahar atrofidagi taqir hududlarga daraxt ekish va keng yashil hududlar yaratish yoz oylarida qanday bevosita foyda beradi?",
+        "textRu": "Какую прямую пользу в летние месяцы приносит озеленение засушливых окраин и создание зелёных зон согласно третьему абзацу?",
+        "options": [
+          "Shahar haroratini pasaytirishga yordam beradi",
+          "Barcha shaxsiy avtomobillarni taqiqlash imkonini beradi",
+          "Qishki yog‘ingarchilikni butunlay to‘xtatadi",
+          "Oziq-ovqat do‘konlarida plastik qadoqni bekor qiladi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Uchinchi xatboshida «çorak alanları ağaçlandırmak, yeni fidanlar dikip geniş yeşil alanlar oluşturmak yaz aylarında kent sıcaklığını düşürüyor» deyilgan.",
+        "explanationRu": "В третьем абзаце отмечено, что озеленение и зелёные зоны снижают температуру в городе летом («yaz aylarında kent sıcaklığını düşürüyor»).",
+        "explanations": [
+          "To‘g‘ri! «yaz aylarında kent sıcaklığını düşürüyor» (yoz oylarida shahar haroratini pasaytiradi) aniq javob.",
+          "Shaxsiy mashinalarni taqiqlash haqida matnda gap yo‘q.",
+          "Matnda qishki yog‘ingarchilikni to‘xtatish emas, iqlim o‘zgarishi oqibatida tartibsiz yog‘ingarchilik tilga olingan.",
+          "Plastik qadoqni bekor qilish ko‘chat ekish bilan bog‘lanmagan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_19_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni to‘g‘ri turkcha tartibda joylashtiring («Shaxsiy mashina o‘rniga jamoat transportidan foydalanish shahardagi havo ifloslanishini kamaytiradi»):",
+      "textRu": "Расставьте слова в правильном порядке («Использование общественного транспорта вместо личного автомобиля снижает загрязнение воздуха в городе»):",
+      "orderedTokens": [
+        "Özel",
+        "araç",
+        "yerine",
+        "toplu",
+        "taşıma",
+        "kullanmak",
+        "şehirdeki",
+        "hava",
+        "kirliliğini",
+        "azaltır"
+      ],
+      "acceptedAnswers": [
+        "Özel araç yerine toplu taşıma kullanmak şehirdeki hava kirliliğini azaltır",
+        "Özel araç yerine toplu taşıma kullanmak şehirdeki hava kirliliğini azaltır."
+      ],
+      "explanation": "Ega guruhi («Özel araç yerine toplu taşıma kullanmak») gap boshida, to‘ldiruvchi («şehirdeki hava kirliliğini») o‘rtada va kesim («azaltır») eng oxirida turadi.",
+      "explanationRu": "Группа подлежащего «Özel araç yerine toplu taşıma kullanmak» стоит в начале, дополнение «şehirdeki hava kirliliğini» — в середине, а глагол «azaltır» — в конце.",
+      "wrongFeedback": "«Özel araç yerine toplu taşıma kullanmak» birikmasini boshiga, «azaltır» fe’lini eng oxiriga qo‘ying.",
+      "wrongFeedbackRu": "Поставьте «Özel araç yerine toplu taşıma kullanmak» в начало, а «azaltır» — в самый конец."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_19_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 100,
+      "text": "Shaharingiz yoki mahallangiz ekologiyasini yaxshilash mavzusida ekologiya blogi uchun kamida 100 so‘zlik turkcha qisqa maqola yozing. Unda kamida bitta ekologik muammoni («yüzünden / nedeniyle»), qayta ishlash va tejamkorlik bo‘yicha 2–3 amaliy taklifni («-mak yerine», «sayesinde», «ayrıştırmak», «tasarruf», «karbon ayak izi») bayon qiling.",
+      "textRu": "Напишите для экологического блога короткую статью на турецком (не менее 100 слов) об улучшении экологии вашего города или района. Укажите минимум одну проблему («yüzünden / nedeniyle») и 2–3 практических решения («-mak yerine», «sayesinde», «ayrıştırmak», «tasarruf», «karbon ayak izi»).",
+      "contextSnippet": "Yordamchi tuzilma: 1) Shahardagi asosiy muammo (... yüzünden hava kirliliği / plastik atıklar) · 2) Uyda va transportda amaliy yechimlar (... yerine ..., ayrıştırmak, tasarruf) · 3) Kutilayotgan ijobiy natija (... sayesinde daha sürdürülebilir bir şehir)",
+      "sampleResponse": "Yaşadığımız büyük şehirlerde hızla artan trafik yoğunluğu ve aşırı plastik tüketimi yüzünden hem hava kirliliği yükseliyor hem de doğadaki atık miktarı her yıl büyüyor. Ancak çevreyi korumak için büyük kurumları beklemek yerine kendi günlük alışkanlıklarımızı değiştirerek önemli bir başlangıç yapabiliriz. Öncelikle evde cam, kâğıt ve plastik ambalajları ayrı kutularda ayrıştırmak geri dönüşüm sürecini son derece kolaylaştırıyor; biten pilleri ise kesinlikle normal çöp kutusuna değil, marketlerdeki atık pil noktalarına bırakmalıyız. İkinci olarak, kısa mesafelerde özel araç kullanmak yerine toplu taşımayı veya güvenli bisiklet yollarını tercih etmek egzoz gazlarını ve bireysel karbon ayak izimizi belirgin biçimde azaltır. Son olarak mutfakta haftalık yemek planı yaparak gıda israfını önleyebilir, kullanılmayan cihazları prizden çekerek elektrik tasarrufu sağlayabiliriz. Bu bilinçli adımlar sayesinde daha temiz, yeşil alanları bol ve sürdürülebilir bir şehirde yaşayabiliriz.",
+      "rubricCriteria": [
+        {
+          "id": "b1_19_w_c1",
+          "labelUz": "Kamida 100 ta tabiiy turkcha so‘z hamda muammo → yechimlar → xulosa mantiqiy maqola tuzilishi mavjud",
+          "labelRu": "Минимум 100 естественных турецких слов и чёткая структура «проблема → решения → вывод»"
+        },
+        {
+          "id": "b1_19_w_c2",
+          "labelUz": "«yüzünden / nedeniyle» (salbiy sabab), «sayesinde» (ijobiy natija) va «yerine» qoliplari uslubiy jihatdan to‘g‘ri qo‘llangan",
+          "labelRu": "Стилистически верно употреблены связки «yüzünden / nedeniyle», «sayesinde» и «yerine»"
+        },
+        {
+          "id": "b1_19_w_c3",
+          "labelUz": "Dars ekologiya lug‘atidan kamida 6 ta atama (geri dönüşüm, ayrıştırmak, israf, tasarruf, karbon ayak izi, sürdürülebilir va b.) o‘rinli ishlatilgan",
+          "labelRu": "Уместно использованы минимум 6 экологических терминов урока (geri dönüşüm, ayrıştırmak, israf, tasarruf, karbon ayak izi, sürdürülebilir и др.)"
+        }
+      ],
+      "explanation": "Namunaviy maqola 125+ so‘zdan iborat bo‘lib, «yüzünden», «yerine», «sayesinde» bog‘lovchilari hamda qayta ishlash, batareyka saralash, transport va tejamkorlik leksikasini mukammal birlashtirgan.",
+      "explanationRu": "Образец объёмом более 125 слов точно сочетает связки «yüzünden», «yerine», «sayesinde» и ключевую экологическую лексику урока."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_19_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «sayesinde» (+) va «yüzünden» (−) ko‘makchilarining o‘rnini almashtirib qo‘ydi (ikkalasi ham o‘zbekchada «tufayli» deb tarjima qilinadi). To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик перепутал послелоги «sayesinde» (+) и «yüzünden» (−). Выберите стилистически и грамматически правильное турецкое предложение:",
+      "sentenceWithError": "Yoğun egzoz dumanı sayesinde hava kirliliği artıyor; oysa güvenli bisiklet yolları yüzünden şehir daha yaşanabilir hâle geliyor.",
+      "options": [
+        "Yoğun egzoz dumanı yüzünden hava kirliliği artıyor; oysa güvenli bisiklet yolları sayesinde şehir daha yaşanabilir hâle geliyor.",
+        "Yoğun egzoz dumanı sayesinde hava kirliliği azalıyor; oysa güvenli bisiklet yolları yüzünden şehir daha yaşanabilir hâle geliyor.",
+        "Yoğun egzoz dumanı yerine hava kirliliği artıyor; oysa güvenli bisiklet yolları yüzünden şehir daha yaşanabilir hâle geliyor.",
+        "Yoğun egzoz dumanı için hava kirliliği artıyor; oysa güvenli bisiklet yolları nedeniyle şehir daha kirli hâle geliyor."
+      ],
+      "correctIndex": 0,
+      "explanation": "Salbiy oqibat («hava kirliliği artıyor») uchun «yüzünden», ijobiy natija («şehir daha yaşanabilir hâle geliyor») uchun esa «sayesinde» ishlatilishi shart.",
+      "explanationRu": "Для отрицательной причины («hava kirliliği artıyor») используется «yüzünden», а для положительной («daha yaşanabilir hâle geliyor») — «sayesinde».",
+      "explanations": [
+        "To‘g‘ri! «egzoz dumanı yüzünden» (salbiy sabab) va «bisiklet yolları sayesinde» (ijobiy sabab) aniq joyiga qo‘yilgan.",
+        "Egzoz tutuni havoni tozalashi mantiqsiz va «sayesinde/yüzünden» xatosi saqlangan.",
+        "«yerine» («o‘rniga») bu yerda sabab ma’nosini bermaydi.",
+        "Velosiped yo‘llari shaharni ifloslantirmaydi — bu mantiqqa zid."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_19_001",
+      "lemma": "çevre",
+      "pos": "isim",
+      "uz": "atrof-muhit, tevarak-atrof",
+      "ru": "окружающая среда, окружение",
+      "exampleTr": "Büyük şehirlerde çevreyi korumak yalnızca belediyelerin değil, her bireyin ortak sorumluluğudur.",
+      "exampleUz": "Yirik shaharlarda atrof-muhitni asrash faqat hokimiyatlarning emas, har bir insonning umumiy mas’uliyatidir.",
+      "exampleRu": "Защита окружающей среды в крупных городах — общая ответственность не только муниципалитетов, но и каждого человека.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_002",
+      "lemma": "doğa",
+      "pos": "isim",
+      "uz": "tabiat",
+      "ru": "природа",
+      "exampleTr": "Hafta sonları şehrin gürültüsünden uzaklaşıp doğayla iç içe zaman geçirmek bana çok iyi geliyor.",
+      "exampleUz": "Dam olish kunlari shahar shovqinidan uzoqlashib tabiat qo‘ynida vaqt o‘tkazish menga juda yoqadi.",
+      "exampleRu": "По выходным мне очень помогает уехать от городского шума и провести время наедине с природой.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_003",
+      "lemma": "ekoloji",
+      "pos": "isim",
+      "uz": "ekologiya",
+      "ru": "экология",
+      "exampleTr": "Dergide yayımlanan son makale şehir ekolojisi ile insan sağlığı arasındaki doğrudan ilişkiyi inceliyor.",
+      "exampleUz": "Jurnalda chop etilgan so‘nggi maqola shahar ekologiyasi bilan inson salomatligi o‘rtasidagi bevosita bog‘liqlikni tahlil qiladi.",
+      "exampleRu": "Последняя статья в журнале рассматривает прямую связь между городской экологией и здоровьем человека.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_004",
+      "lemma": "iklim",
+      "pos": "isim",
+      "uz": "iqlim",
+      "ru": "климат",
+      "exampleTr": "Akdeniz ikliminin hâkim olduğu bölgelerde kış ayları genellikle ılık ve yağışlı geçer.",
+      "exampleUz": "O‘rta yer dengizi iqlimi hukmron hududlarda qish oylari odatda iliq va yog‘ingarchilikli o‘tadi.",
+      "exampleRu": "В регионах со средиземноморским климатом зимние месяцы обычно проходят мягко и дождливо.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_005",
+      "lemma": "iklim değişikliği",
+      "pos": "tamlama",
+      "uz": "iqlim o‘zgarishi",
+      "ru": "изменение климата",
+      "exampleTr": "Bilim insanları iklim değişikliğinin tarımsal üretim ve su kaynakları üzerindeki etkilerine dikkat çekiyor.",
+      "exampleUz": "Olimlar iqlim o‘zgarishining qishloq xo‘jaligi mahsulotlari va suv resurslariga ta’siriga e’tibor qaratmoqda.",
+      "exampleRu": "Учёные обращают внимание на влияние изменения климата на сельское хозяйство и водные ресурсы.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_006",
+      "lemma": "küresel ısınma",
+      "pos": "tamlama",
+      "uz": "global isish",
+      "ru": "глобальное потепление",
+      "exampleTr": "Küresel ısınma nedeniyle kutuplardaki buzulların erime hızı son yirmi yılda ciddi ölçüde arttı.",
+      "exampleUz": "Global isish tufayli qutblardagi muzliklarning erish tezligi so‘nggi yigirma yilda sezilarli darajada oshdi.",
+      "exampleRu": "Из-за глобального потепления скорость таяния ледников на полюсах за последние двадцать лет заметно выросла.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_007",
+      "lemma": "geri dönüşüm",
+      "pos": "tamlama",
+      "uz": "qayta ishlash (chiqindilarni)",
+      "ru": "переработка отходов, рециклинг",
+      "exampleTr": "Mahallemizdeki her sokağa mavi ve yeşil geri dönüşüm kutuları yerleştirildiğinden beri çöpler azaldı.",
+      "exampleUz": "Mahallamizdagi har bir ko‘chaga ko‘k va yashil qayta ishlash qutilari o‘rnatilganidan beri axlatlar kamaydi.",
+      "exampleRu": "С тех пор как на каждой улице нашего района поставили синие и зелёные контейнеры для переработки, мусора стало меньше.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_008",
+      "lemma": "geri dönüştürmek",
+      "pos": "fiil",
+      "uz": "qayta ishlamoq (chiqindini)",
+      "ru": "перерабатывать (отходы)",
+      "exampleTr": "Kullanılmış cam şişeleri geri dönüştürmek yeni şişe üretmeye göre çok daha az enerji harcar.",
+      "exampleUz": "Ishlatilgan shisha butilkalarni qayta ishlash yangi butilka ishlab chiqarishga qaraganda ancha kam energiya sarflaydi.",
+      "exampleRu": "Переработка использованных стеклянных бутылок требует гораздо меньше энергии, чем производство новых.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_009",
+      "lemma": "atık",
+      "pos": "isim",
+      "uz": "chiqindi",
+      "ru": "отходы, отбросы",
+      "exampleTr": "Fabrikaların kimyasal atıklarını arıtmadan nehirlere bırakması ciddi çevre sorunlarına yol açıyor.",
+      "exampleUz": "Zavodlarning kimyoviy chiqindilarni tozalamasdan daryolarga oqizishi jiddiy ekologik muammolarni keltirib chiqarmoqda.",
+      "exampleRu": "Сброс заводами неочищенных химических отходов в реки приводит к серьёзным экологическим проблемам.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_010",
+      "lemma": "çöp",
+      "pos": "isim",
+      "uz": "axlat, chiqindi",
+      "ru": "мусор",
+      "exampleTr": "Piknik yaptıktan sonra tüm çöplerimizi poşetlere toplayıp alanın tertemiz kalmasını sağladık.",
+      "exampleUz": "Piknikdan keyin barcha chiqindilarimizni xaltalarga yig‘ib maydonning top-toza qolishini ta’minladik.",
+      "exampleRu": "После пикника мы собрали весь мусор в пакеты и проследили, чтобы площадка осталась идеально чистой.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_011",
+      "lemma": "çöp kutusu",
+      "pos": "tamlama",
+      "uz": "chiqindi qutisi, urna",
+      "ru": "мусорная урна, мусорный бак",
+      "exampleTr": "Okul bahçesindeki her çöp kutusunun üzerinde kâğıt ve plastik için ayrı renkli etiketler bulunuyor.",
+      "exampleUz": "Maktab hovlisidagi har bir chiqindi qutisida qog‘oz va plastik uchun alohida rangli yorliqlar bor.",
+      "exampleRu": "На каждой урне в школьном дворе есть разноцветные наклейки отдельно для бумаги и пластика.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_012",
+      "lemma": "ayrıştırmak",
+      "pos": "fiil",
+      "uz": "saralamoq, ajratmoq (chiqindilarni)",
+      "ru": "сортировать, разделять (отходы)",
+      "exampleTr": "Evde mutfak atıklarını plastik ve metal ambalajlardan ayrıştırmak günlük basit bir alışkanlık hâline geldi.",
+      "exampleUz": "Uyda oshxona chiqindilarini plastik va metall qadoqlardan saralash oddiy kundalik odatga aylandi.",
+      "exampleRu": "Сортировка кухонных отходов отдельно от пластиковой и металлической упаковки стала дома простой повседневной привычкой.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_013",
+      "lemma": "plastik",
+      "pos": "isim",
+      "uz": "plastik, plastmassa",
+      "ru": "пластик, пластмасса",
+      "exampleTr": "Alışverişe çıkarken bez çanta taşıyarak tek kullanımlık plastik poşet tüketimini kolayca azaltabiliriz.",
+      "exampleUz": "Xaridga chiqqanda matoli sumka olib yurib bir martalik plastik paketlar iste’molini osongina kamaytira olamiz.",
+      "exampleRu": "Нося с собой тканевую сумку за покупками, мы легко сократим потребление одноразовых пластиковых пакетов.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_014",
+      "lemma": "kâğıt",
+      "pos": "isim",
+      "uz": "qog‘oz",
+      "ru": "бумага",
+      "exampleTr": "Ofislerde belgeleri çift taraflı yazdırmak her yıl binlerce ton kâğıt tasarrufu sağlıyor.",
+      "exampleUz": "Ofislarda hujjatlarni ikki tomonlama chop etish har yili minglab tonna qog‘oz tejash imkonini beradi.",
+      "exampleRu": "Двусторонняя печать документов в офисах позволяет ежегодно экономить тысячи тонн бумаги.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_015",
+      "lemma": "cam",
+      "pos": "isim",
+      "uz": "shisha, oyna",
+      "ru": "стекло",
+      "exampleTr": "Cam kavanozlar kalitesini kaybetmeden defalarca işlenebildiği için en çevreci ambalaj türüdür.",
+      "exampleUz": "Shisha bankalar sifatini yo‘qotmasdan qayta-qayta ishlanishi mumkinligi uchun eng ekologik qadoq turidir.",
+      "exampleRu": "Стеклянные банки — самый экологичный вид упаковки, поскольку их можно перерабатывать многократно без потери качества.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_016",
+      "lemma": "pil",
+      "pos": "isim",
+      "uz": "batareyka",
+      "ru": "батарейка, элемент питания",
+      "exampleTr": "Biten pilleri kesinlikle normal çöpe atmamalı, marketlerdeki özel atık pil kutularına bırakmalıyız.",
+      "exampleUz": "Tugagan batareykalarni aslo oddiy axlatga tashlamasdan do‘konlardagi maxsus batareyka qutilariga solishimiz kerak.",
+      "exampleRu": "Использованные батарейки ни в коем случае нельзя бросать в обычный мусор, их нужно сдавать в специальные контейнеры в магазинах.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_017",
+      "lemma": "kirlilik",
+      "pos": "isim",
+      "uz": "ifloslanish, kirlik",
+      "ru": "загрязнение, загрязнённость",
+      "exampleTr": "Deniz kıyısındaki kirliliği önlemek için gönüllü gençler her ay sahil temizliği düzenliyor.",
+      "exampleUz": "Dengiz bo‘yidagi ifloslanishning oldini olish uchun ko‘ngilli yoshlar har oyda sohil tozalash aksiyasini o‘tkazadi.",
+      "exampleRu": "Чтобы предотвратить загрязнение побережья, молодые волонтёры каждый месяц организуют уборку берега.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_018",
+      "lemma": "hava kirliliği",
+      "pos": "tamlama",
+      "uz": "havo ifloslanishi",
+      "ru": "загрязнение воздуха",
+      "exampleTr": "Kış aylarında kalitesiz yakıt kullanımı büyük şehirlerdeki hava kirliliğini tehlikeli seviyelere çıkarıyor.",
+      "exampleUz": "Qish oylarida sifatsiz yoqilg‘idan foydalanish yirik shaharlardagi havo ifloslanishini xavfli darajaga olib chiqmoqda.",
+      "exampleRu": "Использование некачественного топлива в зимние месяцы повышает загрязнение воздуха в крупных городах до опасного уровня.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_019",
+      "lemma": "kirletmek",
+      "pos": "fiil",
+      "uz": "ifloslantirmoq, kir qilmoq",
+      "ru": "загрязнять, пачкать",
+      "exampleTr": "Lavaboya dökülen kızartma yağları yer altı sularını hızla kirletir ve arıtma sistemine zarar verir.",
+      "exampleUz": "Rakovinaga to‘kilgan qovurish yog‘lari yerosti suvlarini tez ifloslantiradi va tozalash tizimiga zarar yetkazadi.",
+      "exampleRu": "Вылитое в раковину масло после жарки быстро загрязняет грунтовые воды и вредит очистным системам.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_020",
+      "lemma": "temizlemek",
+      "pos": "fiil",
+      "uz": "tozalamoq, toza qilmoq",
+      "ru": "чистить, убирать, очищать",
+      "exampleTr": "Belediye ekipleri fırtınadan sonra parktaki kırık dalları ve yaprakları sabah erken saatlerde temizledi.",
+      "exampleUz": "Hokimiyat xodimlari bo‘rondan keyin bog‘dagi singan shoxlar va barglarni erta tongda tozaladi.",
+      "exampleRu": "Муниципальные службы рано утром очистили парк от сломанных веток и листьев после шторма.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_021",
+      "lemma": "enerji",
+      "pos": "isim",
+      "uz": "energiya, quvvat",
+      "ru": "энергия",
+      "exampleTr": "Kullanılmayan cihazları prizden çekmek evdeki aylık enerji harcamasını fark edilir biçimde düşürür.",
+      "exampleUz": "Ishlatilmayotgan jihozlarni rozetkadan sug‘urib qo‘yish uydagi oylik energiya sarfini sezilarli kamaytiradi.",
+      "exampleRu": "Отключение неиспользуемых приборов от сети заметно снижает ежемесячное потребление энергии дома.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_022",
+      "lemma": "yenilenebilir enerji",
+      "pos": "tamlama",
+      "uz": "qayta tiklanuvchi energiya",
+      "ru": "возобновляемая энергия",
+      "exampleTr": "Pek çok ülke fosil yakıtlara bağımlılığı azaltmak amacıyla yenilenebilir enerji yatırımlarını artırıyor.",
+      "exampleUz": "Ko‘plab davlatlar qazilma yoqilg‘ilarga bog‘liqlikni kamaytirish uchun qayta tiklanuvchi energiya sarmoyalarini oshirmoqda.",
+      "exampleRu": "Многие страны увеличивают инвестиции в возобновляемую энергию, чтобы снизить зависимость от ископаемого топлива.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_023",
+      "lemma": "güneş enerjisi",
+      "pos": "tamlama",
+      "uz": "quyosh energiyasi",
+      "ru": "солнечная энергия",
+      "exampleTr": "Çatılara kurulan güneş enerjisi panelleri sayesinde kırsal bölgelerdeki pek çok ev sıcak su ihtiyacını karşılıyor.",
+      "exampleUz": "Tomlarga o‘rnatilgan quyosh energiyasi panellari tufayli qishloq joylardagi ko‘plab uylar issiq suv ehtiyojini qoplamoqda.",
+      "exampleRu": "Благодаря солнечным панелям на крышах многие дома в сельских районах обеспечивают себя горячей водой.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_024",
+      "lemma": "rüzgâr enerjisi",
+      "pos": "tamlama",
+      "uz": "shamol energiyasi",
+      "ru": "ветровая энергия",
+      "exampleTr": "Ege kıyılarındaki yüksek tepelerde kurulan türbinler temiz rüzgâr enerjisiyle elektrik üretiyor.",
+      "exampleUz": "Egey sohillaridagi baland tepaliklarda o‘rnatilgan turbinalar toza shamol energiyasi bilan elektr ishlab chiqarmoqda.",
+      "exampleRu": "Турбины, установленные на высоких холмах Эгейского побережья, вырабатывают электричество с помощью чистой ветровой энергии.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_025",
+      "lemma": "tüketmek",
+      "pos": "fiil",
+      "uz": "iste’mol qilmoq, sarflamoq",
+      "ru": "потреблять, расходовать",
+      "exampleTr": "Mevsiminde yetişen yerel sebze ve meyveleri tüketmek hem daha sağlıklı hem de doğaya daha yararlıdır.",
+      "exampleUz": "Mavsumida pishadigan mahalliy sabzavot va mevalarni iste’mol qilish ham sog‘lomroq, ham tabiatga foydaliroqdir.",
+      "exampleRu": "Потребление сезонных местных овощей и фруктов одновременно полезнее для здоровья и экологичнее для природы.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_026",
+      "lemma": "tüketim",
+      "pos": "isim",
+      "uz": "iste’mol, sarf",
+      "ru": "потребление, расход",
+      "exampleTr": "Kuraklık riskine karşı belediye binalarında su tüketimini azaltan sensörlü musluklar kullanılmaya başlandı.",
+      "exampleUz": "Qurg‘oqchilik xavfiga qarshi hokimiyat binolarida suv sarfini kamaytiradigan sensorli jo‘mraklar ishlatila boshlandi.",
+      "exampleRu": "Из-за риска засухи в муниципальных зданиях начали устанавливать сенсорные краны для снижения расхода воды.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_027",
+      "lemma": "israf",
+      "pos": "isim",
+      "uz": "isrof, behuda sarflash",
+      "ru": "расточительство, напрасная трата",
+      "exampleTr": "Gıda israfını önlemek için alışverişe çıkmadan önce haftalık yemek listesi hazırlamak çok işe yarıyor.",
+      "exampleUz": "Oziq-ovqat isrofining oldini olish uchun xaridga chiqishdan oldin haftalik taomnoma tuzish juda foyda beradi.",
+      "exampleRu": "Чтобы избежать пищевых отходов, очень помогает составлять еженедельное меню перед походом в магазин.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_028",
+      "lemma": "israf etmek",
+      "pos": "fiil",
+      "uz": "isrof qilmoq, behuda sarflamoq",
+      "ru": "тратить впустую, расходовать неэкономно",
+      "exampleTr": "Diş fırçalarken musluğu açık bırakmak her gün litrelerce temiz suyu gereksiz yere israf etmek demektir.",
+      "exampleUz": "Tish yuvayotganda jo‘mrakni ochiq qoldirish har kuni litrlab toza suvni behuda isrof qilish demakdir.",
+      "exampleRu": "Оставлять кран открытым во время чистки зубов — значит ежедневно напрасно тратить литры чистой воды.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_029",
+      "lemma": "tasarruf",
+      "pos": "isim",
+      "uz": "tejamkorlik, tejash",
+      "ru": "экономия, сбережение",
+      "exampleTr": "Binalarda iyi bir ısı yalıtımı yapılması kış aylarında doğal gazda büyük tasarruf sağlar.",
+      "exampleUz": "Binolarda yaxshi issiqlik izolyatsiyasi qilinishi qish oylarida tabiiy gazni katta miqdorda tejashga yordam beradi.",
+      "exampleRu": "Качественная теплоизоляция зданий обеспечивает значительную экономию природного газа зимой.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_030",
+      "lemma": "sürdürülebilir",
+      "pos": "sıfat",
+      "uz": "barqaror, ekologik jihatdan davomli",
+      "ru": "устойчивый, экологически сбалансированный",
+      "exampleTr": "Gelecek nesillere yaşanabilir bir dünya bırakmak için sürdürülebilir şehir politikalarına ihtiyacımız var.",
+      "exampleUz": "Kelajak avlodlarga yashash uchun qulay dunyo qoldirish uchun barqaror shahar siyosatiga muhtojmiz.",
+      "exampleRu": "Чтобы оставить будущим поколениям пригодный для жизни мир, нам нужна устойчивая городская политика.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_031",
+      "lemma": "yeşil alan",
+      "pos": "tamlama",
+      "uz": "yashil hudud, ko‘kalamzor",
+      "ru": "зелёная зона, сквер, насаждения",
+      "exampleTr": "Şehir planlamacıları yeni konut projelerinde çocuk parkları ve geniş yeşil alanlar oluşturmayı hedefliyor.",
+      "exampleUz": "Shaharsozlar yangi turar joy loyihalarida bolalar maydonchalari va keng yashil hududlar barpo etishni maqsad qilgan.",
+      "exampleRu": "Градостроители стремятся создавать в новых жилых проектах детские площадки и просторные зелёные зоны.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_032",
+      "lemma": "orman",
+      "pos": "isim",
+      "uz": "o‘rmon",
+      "ru": "лес",
+      "exampleTr": "Yaz aylarında sıcak hava dalgaları artınca orman yangınlarına karşı daha dikkatli olmak gerekiyor.",
+      "exampleUz": "Yoz oylarida issiq havo to‘lqinlari kuchayganda o‘rmon yong‘inlariga qarshi yanada ehtiyotkor bo‘lish kerak.",
+      "exampleRu": "Когда летом усиливаются волны жары, нужно быть особенно осторожными из-за угрозы лесных пожаров.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_033",
+      "lemma": "ağaçlandırmak",
+      "pos": "fiil",
+      "uz": "ko‘kalamzorlashtirmoq, daraxt ekmoq",
+      "ru": "озеленять, засаживать деревьями",
+      "exampleTr": "Üniversite kulübümüz hafta sonu şehir dışındaki çorak tepeleri ağaçlandırmak için kampanya başlattı.",
+      "exampleUz": "Universitet klubimiz dam olish kuni shahar tashqarisidagi taqir tepaliklarga daraxt ekish aksiyasini boshladi.",
+      "exampleRu": "Наш университетский клуб запустил на выходных кампанию по озеленению засушливых холмов за городом.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_034",
+      "lemma": "fidan",
+      "pos": "isim",
+      "uz": "ko‘chat, nihol",
+      "ru": "саженец, молодое деревце",
+      "exampleTr": "Bahar etkinliğinde öğrenciler ve öğretmenler birlikte beş yüz adet çam fidanı dikti.",
+      "exampleUz": "Bahorgi tadbirda o‘quvchilar va o‘qituvchilar birgalikda besh yuz tup qarag‘ay ko‘chati o‘tqazdi.",
+      "exampleRu": "На весенней акции школьники и учителя вместе посадили пятьсот саженцев сосны.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_035",
+      "lemma": "toplu taşıma",
+      "pos": "tamlama",
+      "uz": "jamoat transporti",
+      "ru": "общественный транспорт",
+      "exampleTr": "Sabah saatlerinde toplu taşıma hatları daha sık çalıştığı için işe yetişmek kolaylaştı.",
+      "exampleUz": "Ertalabki soatlarda jamoat transporti yo‘nalishlari tez-tez qatnagani uchun ishga ulgurish osonlashdi.",
+      "exampleRu": "Поскольку по утрам маршруты общественного транспорта ходят чаще, добираться на работу стало проще.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_036",
+      "lemma": "bisiklet yolu",
+      "pos": "tamlama",
+      "uz": "velosiped yo‘lagi",
+      "ru": "велосипедная дорожка",
+      "exampleTr": "Sahil boyunca uzanan güvenli bisiklet yolu sayesinde artık birçok çalışan işe pedallayarak gidiyor.",
+      "exampleUz": "Sohil bo‘ylab cho‘zilgan xavfsiz velosiped yo‘lagi tufayli endi ko‘plab xodimlar ishga velosipedda bormoqda.",
+      "exampleRu": "Благодаря безопасной велосипедной дорожке вдоль набережной многие сотрудники теперь ездят на работу на велосипеде.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_037",
+      "lemma": "egzoz",
+      "pos": "isim",
+      "uz": "chiqindi gaz, egzoz",
+      "ru": "выхлопные газы, выхлоп",
+      "exampleTr": "Elektrikli otobüslerin yaygınlaşması şehir merkezindeki egzoz dumanını belirgin ölçüde düşürdü.",
+      "exampleUz": "Elektrobuslarning ko‘payishi shahar markazidagi egzoz tutunini sezilarli darajada kamaytirdi.",
+      "exampleRu": "Распространение электробусов заметно уменьшило количество выхлопных газов в центре города.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_038",
+      "lemma": "karbon ayak izi",
+      "pos": "tamlama",
+      "uz": "uglerod izi",
+      "ru": "углеродный след",
+      "exampleTr": "Kısa mesafelerde uçak yerine treni seçerek bireysel karbon ayak izimizi önemli ölçüde küçültebiliriz.",
+      "exampleUz": "Qisqa masofalarda samolyot o‘rniga poyezdni tanlab shaxsiy uglerod izimizni ancha kamaytira olamiz.",
+      "exampleRu": "Выбирая поезд вместо самолёта на коротких расстояниях, мы можем существенно сократить личный углеродный след.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_039",
+      "lemma": "doğal",
+      "pos": "sıfat",
+      "uz": "tabiiy, asl",
+      "ru": "природный, натуральный, естественный",
+      "exampleTr": "Kimyasal temizlik ürünleri yerine sirke ve karbonat gibi doğal malzemeler kullanmayı tercih ediyorum.",
+      "exampleUz": "Kimyoviy tozalash vositalari o‘rniga sirka va soda kabi tabiiy mahsulotlardan foydalanishni afzal ko‘raman.",
+      "exampleRu": "Вместо химических чистящих средств я предпочитаю использовать натуральные средства, такие как уксус и сода.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_19_040",
+      "lemma": "bilinçli",
+      "pos": "sıfat",
+      "uz": "ongli, mas’uliyatli",
+      "ru": "осознанный, сознательный",
+      "exampleTr": "Bilinçli vatandaşlar gereksiz elektrik ve su harcamamak için evdeki tüketimini düzenli olarak takip eder.",
+      "exampleUz": "Ongli fuqarolar ortiqcha elektr va suv sarflamaslik uchun uydagi iste’molini muntazam kuzatib boradi.",
+      "exampleRu": "Осознанные граждане регулярно следят за домашним потреблением, чтобы не тратить воду и электричество впустую.",
+      "topic": "Atrof-muhit, qayta ishlash va shahar ekologiyasi maqolalari",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_19_1",
+      "front": "Geri dönüşüm",
+      "ipa": "[ge-Rİ dö-nü-şüm]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Qayta ishlash (chiqindilarni)",
+      "backRu": "Переработка отходов, рециклинг",
+      "example": "Mahallemizdeki her sokağa mavi ve yeşil geri dönüşüm kutuları yerleştirildi.",
+      "exampleUz": "Mahallamizdagi har bir ko‘chaga ko‘k va yashil qayta ishlash qutilari o‘rnatildi.",
+      "exampleRu": "На каждой улице нашего района установили синие и зелёные контейнеры для переработки."
+    },
+    {
+      "id": "fc_tr_b1_19_2",
+      "front": "Ayrıştırmak",
+      "ipa": "[ay-rış-tır-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Saralamoq, ajratmoq (chiqindilarni)",
+      "backRu": "Сортировать, разделять (отходы)",
+      "example": "Evde cam, kâğıt ve plastik atıkları ayrıştırmak artık kolay bir alışkanlık oldu.",
+      "exampleUz": "Uyda shisha, qog‘oz va plastik chiqindilarni saralash endi oson odatga aylandi.",
+      "exampleRu": "Сортировать дома стекло, бумагу и пластик стало простой привычкой."
+    },
+    {
+      "id": "fc_tr_b1_19_3",
+      "front": "Hava kirliliği",
+      "ipa": "[ha-VA kir-li-li-yi]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Havo ifloslanishi",
+      "backRu": "Загрязнение воздуха",
+      "example": "Elektrikli otobüsler yaygınlaştıkça şehir merkezindeki hava kirliliği belirgin biçimde azalıyor.",
+      "exampleUz": "Elektrobuslar ko‘paygani sayin shahar markazidagi havo ifloslanishi sezilarli kamaymoqda.",
+      "exampleRu": "По мере распространения электробусов загрязнение воздуха в центре города заметно снижается."
+    },
+    {
+      "id": "fc_tr_b1_19_4",
+      "front": "Yenilenebilir enerji",
+      "ipa": "[ye-ni-le-ne-bi-LİR e-ner-ji]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Qayta tiklanuvchi energiya",
+      "backRu": "Возобновляемая энергия",
+      "example": "Güneş ve rüzgâr gibi yenilenebilir enerji kaynakları temiz bir gelecek için büyük önem taşıyor.",
+      "exampleUz": "Quyosh va shamol kabi qayta tiklanuvchi energiya manbalari toza kelajak uchun katta ahamiyatga ega.",
+      "exampleRu": "Возобновляемые источники энергии, такие как солнце и ветер, имеют огромное значение для чистого будущего."
+    },
+    {
+      "id": "fc_tr_b1_19_5",
+      "front": "Sürdürülebilir",
+      "ipa": "[sür-dü-rü-le-bi-LİR]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Barqaror, ekologik jihatdan davomli",
+      "backRu": "Устойчивый, экологически сбалансированный",
+      "example": "Gelecek nesiller için daha sürdürülebilir şehir politikaları geliştirmemiz gerekiyor.",
+      "exampleUz": "Kelajak avlodlar uchun yanada barqaror shahar siyosatini rivojlantirishimiz kerak.",
+      "exampleRu": "Ради будущих поколений нам нужно развивать более устойчивую городскую политику."
+    },
+    {
+      "id": "fc_tr_b1_19_6",
+      "front": "İsraf",
+      "ipa": "[is-RAF]",
+      "partOfSpeech": "isim",
+      "backUz": "Isrof, behuda sarflash",
+      "backRu": "Расточительство, напрасная трата",
+      "example": "Alışveriş öncesi liste hazırlamak mutfaktaki gıda israfını önemli ölçüde önler.",
+      "exampleUz": "Xariddan oldin ro‘yxat tuzish oshxonadagi oziq-ovqat isrofining sezilarli oldini oladi.",
+      "exampleRu": "Составление списка перед покупками существенно предотвращает пищевые отходы на кухне."
+    },
+    {
+      "id": "fc_tr_b1_19_7",
+      "front": "Tasarruf",
+      "ipa": "[ta-sar-RUF]",
+      "partOfSpeech": "isim",
+      "backUz": "Tejamkorlik, tejash",
+      "backRu": "Экономия, сбережение",
+      "example": "Belgeleri çift taraflı yazdırmak ofislerde her yıl tonlarca kâğıt tasarrufu sağlıyor.",
+      "exampleUz": "Hujjatlarni ikki tomonlama chop etish ofislarda har yili tonnalab qog‘oz tejash imkonini beradi.",
+      "exampleRu": "Двусторонняя печать документов ежегодно экономит в офисах тонны бумаги."
+    },
+    {
+      "id": "fc_tr_b1_19_8",
+      "front": "Karbon ayak izi",
+      "ipa": "[kar-BON a-yak i-zi]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Uglerod izi",
+      "backRu": "Углеродный след",
+      "example": "Kısa mesafelerde uçak yerine treni seçerek karbon ayak izimizi küçültebiliriz.",
+      "exampleUz": "Qisqa masofalarda samolyot o‘rniga poyezdni tanlab uglerod izimizni kamaytira olamiz.",
+      "exampleRu": "Выбирая поезд вместо самолёта на коротких расстояниях, мы можем уменьшить свой углеродный след."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_19_m1",
+      "skillDomain": "reading",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Gönüllü: Mahallemizde yeni sıfır atık kampanyası başlattık. Evdeki cam şişeleri ve biten pilleri genellikle nasıl değerlendiriyorsunuz?",
+        "Mahalle Sakini: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Mahalla aholisining ekologik jihatdan ongli va tabiiy B1 javobini tanlang:",
+      "textRu": "Выберите экологически осознанный и естественный ответ жителя района уровня B1:",
+      "options": [
+        "Biten pilleri ve cam şişeleri aynı çöp poşetine koyup parktaki yeşil alana bırakıyoruz.",
+        "Cam şişeleri geri dönüşüm için ayrı biriktiriyoruz, biten pilleri ise kesinlikle normal çöpe atmayıp marketteki özel atık pil kutusuna bırakıyoruz.",
+        "Hava kirliliği sayesinde tüm atıkları evde yakarak enerji tasarrufu yapıyoruz.",
+        "Geri dönüşüm kutularını kullanmak yerine her alışverişte daha fazla tek kullanımlık plastik poşet istiyoruz."
+      ],
+      "correctIndex": 1,
+      "explanation": "Shisha butilkalarni qayta ishlashga ajratib («geri dönüşüm için ayrı biriktiriyoruz»), tugagan batareykalarni maxsus «atık pil kutusu» ga topshirish ongli ekologik xatti-harakatdir.",
+      "explanationRu": "Раздельный сбор стеклянных бутылок и сдача батареек в специальный контейнер «atık pil kutusu» — единственно грамотный экологический ответ.",
+      "explanations": [
+        "Batareyka va shishalarni yashil hududga tashlash tabiatni ifloslantiradi.",
+        "To‘g‘ri! Qayta ishlash va batareykalarni alohida topshirish B1 ekologiya me’yoriga to‘liq mos.",
+        "Chiqindilarni yoqish havo ifloslanishini oshiradi va «hava kirliliği sayesinde» usluban xato.",
+        "Bir martalik plastik paketlarni ko‘paytirish nol chiqindi maqsadiga zid."
+      ]
+    },
+    {
+      "id": "q_tr_b1_19_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Shahar ekologiyasi va qayta ishlash atamalarini ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте термины городской экологии и переработки с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "ayrıştırmak",
+          "right": "chiqindilarni saralamoq, ajratmoq"
+        },
+        {
+          "id": "p2",
+          "left": "ağaçlandırmak",
+          "right": "ko‘kalamzorlashtirmoq, daraxt ekmoq"
+        },
+        {
+          "id": "p3",
+          "left": "tasarruf",
+          "right": "tejamkorlik, tejash"
+        },
+        {
+          "id": "p4",
+          "left": "karbon ayak izi",
+          "right": "uglerod izi"
+        }
+      ],
+      "explanation": "ayrıştırmak = saralamoq, ağaçlandırmak = ko‘kalamzorlashtirmoq, tasarruf = tejamkorlik, karbon ayak izi = uglerod izi.",
+      "explanationRu": "ayrıştırmak — сортировать, ağaçlandırmak — озеленять, tasarruf — экономия, karbon ayak izi — углеродный след."
+    },
+    {
+      "id": "q_tr_b1_19_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Biten pilleri normal çöp kutusuna atmamalı, cam kavanozları ise temizleyip geri dönüşüme vermeliyiz» gapining aniq o‘zbekcha tarjimasi qaysi?",
+      "textRu": "Какой перевод предложения «Biten pilleri normal çöp kutusuna atmamalı, cam kavanozları ise temizleyip geri dönüşüme vermeliyiz» является точным?",
+      "options": [
+        "Tugagan batareykalarni oddiy chiqindi qutisiga tashlamasligimiz, shisha bankalarni esa tozalab qayta ishlashga topshirishimiz kerak",
+        "Quruq cho‘plarni o‘rmonga tashlamasligimiz, jami bankalarni esa uyda saqlashimiz kerak",
+        "Kichik fillarni bog‘dan uzoqlashtirishimiz, oyna qutilarini esa axlatga tashlashimiz kerak",
+        "Ishlatilgan batareykalarni yuvib qayta ishlatishimiz, plastik bankalarni esa yoqib yuborishimiz kerak"
+      ],
+      "correctIndex": 0,
+      "explanation": "Turk tilida «pil» = batareyka, «çöp kutusu» = chiqindi qutisi (cho‘p emas!), «cam kavanoz» = shisha banka.",
+      "explanationRu": "В турецком «pil» — батарейка, «çöp kutusu» — мусорный бак, «cam kavanoz» — стеклянная банка.",
+      "explanations": [
+        "To‘g‘ri! Barcha yalancı eş değer tuzoqlari («pil», «çöp», «cam») aniq tarjima qilingan.",
+        "«çöp ≠ cho‘p» va «cam ≠ jam» — bu soxta do‘st tuzog‘i!",
+        "«pil ≠ fil» va matnda oynani axlatga tashlash emas, qayta ishlashga berish aytilgan.",
+        "Batareykalarni yuvish yoki plastikni yoqish haqida gap yo‘q."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_19_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Qayta tiklanuvchi quyosh va shamol energiyasi sharofati bilan shaharlar barqaror va toza kelajakka yaqinlashmoqda» gapining eng tabiiy B1 turkcha shakli qaysi?",
+    "textRu": "Закрепление: выберите наиболее естественный вариант B1 для фразы «Благодаря возобновляемой солнечной и ветровой энергии города приближаются к устойчивому и чистому будущему»:",
+    "options": [
+      "Yenilenebilir güneş ve rüzgâr enerjisi sayesinde şehirler sürdürülebilir ve temiz bir geleceğe yaklaşıyor.",
+      "Yenilenebilir güneş ve rüzgâr enerjisi yüzünden şehirler sürdürülebilir ve temiz bir geleceğe yaklaşıyor.",
+      "Yenilenebilir güneş ve rüzgâr enerjisi yerine şehirler hava kirliliğine yaklaşıyor.",
+      "Yenilenebilir güneş ve rüzgâr enerjisini israf ederek şehirler temiz bir geleceğe yaklaşıyor."
+    ],
+    "correctIndex": 0,
+    "explanation": "Ijobiy natija uchun «sayesinde» («sharofati bilan») hamda «yenilenebilir ... enerjisi» va «sürdürülebilir» atamalari uslubiy jihatdan mukammal mos.",
+    "explanationRu": "Для положительного результата используется «sayesinde» в сочетании с терминами «yenilenebilir enerji» и «sürdürülebilir».",
+    "explanations": [
+      "To‘g‘ri! «sayesinde» (ijobiy sabab), «yenilenebilir» va «sürdürülebilir» to‘liq aniq.",
+      "«yüzünden» faqat salbiy sabablar bilan qo‘llanadi.",
+      "«yerine» va «hava kirliliğine» asl ma’noni butunlay o‘zgartirib yuboradi.",
+      "«israf ederek» (isrof qilib) toza kelajak g‘oyasiga zid."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "çöp",
+      "turkishMeaningUz": "axlat, chiqindi (çöp kutusu = chiqindi qutisi)",
+      "turkishMeaningRu": "мусор, отходы (çöp kutusu = мусорная урна)",
+      "uzbekLookalike": "cho‘p",
+      "uzbekMeaning": "quruq tayoqcha, mayda shoxcha (TR: çubuk / dal)",
+      "exampleTr": "Piknikten sonra bütün çöplerimizi poşetlere toplayıp çöp kutusuna bıraktık."
+    },
+    {
+      "turkish": "pil",
+      "turkishMeaningUz": "batareyka, quvvat manbai (atık pil = ishlatilgan batareyka)",
+      "turkishMeaningRu": "батарейка, элемент питания",
+      "uzbekLookalike": "fil",
+      "uzbekMeaning": "yirik hayvon (TR: fil)",
+      "exampleTr": "Biten pilleri kesinlikle normal çöpe atmayıp atık pil kutusuna bırakmalıyız."
+    }
+  ],
+  "coversAuditGaps": [
+    "Environmental science, recycling & urban ecology B1 reading vocabulary (iklim değişikliği, geri dönüşüm, ayrıştırmak, yenilenebilir enerji, karbon ayak izi, sürdürülebilir)",
+    "Reading comprehension of structured B1 informational ecology articles with participial modifiers and cause/solution discourse",
+    "Uzbek L1 contrastive accuracy: positive vs negative cause postpositions (sayesinde vs yüzünden) and ecology false friends (çöp vs cho‘p, pil vs fil, cam vs jam)"
+  ],
+  "culturalNoteUz": "Turkiyada «Sıfır Atık» (Nol chiqindi) dasturi doirasida ko‘plab shahar mahallalari, maktablar va savdo markazlarida qog‘oz (ko‘k), plastik (sariq), shisha (yashil) hamda ishlatilgan batareykalar («Atık Pil») uchun alohida rangli qutilar o‘rnatilgan. Shuningdek, 11-noyabr kuni «Millî Ağaçlandırma Günü» sifatida mamlakat bo‘ylab ko‘chat ekish tadbirlari o‘tkaziladi.",
+  "culturalNoteRu": "В рамках национальной программы «Sıfır Atık» («Ноль отходов») в турецких районах, школах и торговых центрах стоят цветные контейнеры для бумаги (синий), пластика (жёлтый), стекла (зелёный) и батареек («Atık Pil»). А 11 ноября по всей стране отмечается День озеленения («Millî Ağaçlandırma Günü») с массовой посадкой саженцев.",
+  "reviewStatus": "published"
+}

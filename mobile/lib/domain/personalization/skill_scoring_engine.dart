@@ -158,14 +158,33 @@ class SkillScoringEngine {
     return skillScoreMap;
   }
 
-  /// Computes calibrated CEFR placement tier (`Pre-A1`, `A1`, `A2`, `B1`),
-  /// strictly capped at `B1` (`B2–C2` are DEFERRED).
+  static int englishQuestionCefrRank(Question q) {
+    final normalizedCefr = (q.cefrLevel ?? '').trim().toUpperCase();
+    return switch (normalizedCefr) {
+      'C2' => 6,
+      'C1' => 5,
+      'B2' => 4,
+      'B1' => 3,
+      'A2' => 2,
+      'A1' || 'PRE-A1' => 1,
+      _ => switch (q.difficulty) {
+        QuestionDifficulty.hard => 3,
+        QuestionDifficulty.medium => 2,
+        QuestionDifficulty.easy => 1,
+      },
+    };
+  }
+
+  /// Expert-estimated (not empirically calibrated via IRT/Rasch) English CEFR
+  /// placement tier (`Pre-A1`..`C2`). Never manufactures completed lessons/nodes,
+  /// though previously earned exit nodes act as a floor.
   /// Matches Web `EnglishCefrPlacement.computeEnglishPlacementCefr` parity.
   static String computeEnglishPlacementCefr(
     List<Question> questions,
     List<QuestionAnswerSubmission> submissions, {
     List<String> completedNodeIds = const [],
   }) {
+    const rankToLevel = ['Pre-A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
     final questionsById = {for (final q in questions) q.id: q};
     final deduped = <String, QuestionAnswerSubmission>{};
     for (final sub in submissions) {
@@ -174,89 +193,65 @@ class SkillScoringEngine {
       }
     }
 
-    var total = 0;
-    var correct = 0;
-    var a1Total = 0;
-    var a1Correct = 0;
-    var a2Total = 0;
-    var a2Correct = 0;
-    var b1Total = 0;
-    var b1Correct = 0;
-
+    final skillMaxRank = <String, int>{};
     for (final sub in deduped.values) {
       final q = questionsById[sub.questionId]!;
-      total += 1;
-      if (sub.isCorrect) correct += 1;
-
-      final normalizedCefr = (q.cefrLevel ?? '').trim().toUpperCase();
-      final tier =
-          (normalizedCefr == 'B1' ||
-              normalizedCefr == 'B2' ||
-              normalizedCefr == 'C1' ||
-              normalizedCefr == 'C2')
-          ? 'B1'
-          : normalizedCefr == 'A2'
-          ? 'A2'
-          : (normalizedCefr == 'A1' || normalizedCefr == 'PRE-A1')
-          ? 'A1'
-          : switch (q.difficulty) {
-              QuestionDifficulty.easy => 'A1',
-              QuestionDifficulty.medium => 'A2',
-              QuestionDifficulty.hard => 'B1',
-            };
-      if (tier == 'B1') {
-        b1Total += 1;
-        if (sub.isCorrect) b1Correct += 1;
-      } else if (tier == 'A2') {
-        a2Total += 1;
-        if (sub.isCorrect) a2Correct += 1;
-      } else {
-        a1Total += 1;
-        if (sub.isCorrect) a1Correct += 1;
-      }
+      final prev = skillMaxRank[q.skillId] ?? 0;
+      final rank = sub.isCorrect ? englishQuestionCefrRank(q) : 0;
+      skillMaxRank[q.skillId] = rank > prev ? rank : prev;
     }
 
-    final overall = total > 0 ? correct / total : 0.0;
-    final a1Acc = a1Total > 0 ? a1Correct / a1Total : overall;
-    final higherTotal = a2Total + b1Total;
-    final higherCorrect = a2Correct + b1Correct;
-    final higherAcc = higherTotal > 0 ? higherCorrect / higherTotal : overall;
-    final b1Acc = b1Total > 0 ? b1Correct / b1Total : higherAcc;
-    final a2Acc = a2Total > 0 ? a2Correct / a2Total : higherAcc;
-
-    var placed = 'Pre-A1';
-    if (total > 0) {
-      if (overall >= 0.875 &&
-          a1Acc >= 0.75 &&
-          higherAcc >= 0.75 &&
-          b1Acc >= 0.5) {
-        placed = 'B1';
-      } else if (overall >= 0.625 && a1Acc >= 0.5 && a2Acc >= 0.5) {
-        placed = 'A2';
-      } else if (overall >= 0.375) {
-        placed = 'A1';
-      } else {
-        placed = 'Pre-A1';
-      }
+    var placedRank = 0;
+    if (skillMaxRank.isNotEmpty) {
+      final sorted = skillMaxRank.values.toList()..sort();
+      placedRank = sorted.length >= 4 ? sorted[1] : sorted[0];
     }
 
-    if (completedNodeIds.contains('node_eng_a2_exit')) {
-      return 'B1';
+    var floorRank = 0;
+    if (completedNodeIds.contains('node_eng_c1_exit')) {
+      floorRank = 6;
+    } else if (completedNodeIds.contains('node_eng_b2_exit')) {
+      floorRank = 5;
+    } else if (completedNodeIds.contains('node_eng_b1_exit')) {
+      floorRank = 4;
+    } else if (completedNodeIds.contains('node_eng_a2_exit')) {
+      floorRank = 3;
+    } else if (completedNodeIds.contains('node_eng_a1_exit')) {
+      floorRank = 2;
     }
-    if (completedNodeIds.contains('node_eng_a1_exit') &&
-        (placed == 'Pre-A1' || placed == 'A1')) {
-      return 'A2';
-    }
-    return placed;
+
+    final finalRank = (placedRank > floorRank ? placedRank : floorRank).clamp(
+      0,
+      6,
+    );
+    return rankToLevel[finalRank];
   }
 
   static ({String lessonId, String? nodeId, String cefrLevel})
   englishEntryTargetForCefr(String cefrLevel) {
-    final normalized = cefrLevel.trim();
-    if (normalized == 'B1' ||
-        normalized == 'B2' ||
-        normalized == 'C1' ||
-        normalized == 'C2') {
+    final normalized = cefrLevel.trim().toUpperCase();
+    if (normalized == 'C2') {
+      return (
+        lessonId: 'lesson_eng_c2_m1_negotiation',
+        nodeId: 'node_eng_c2_m1_negotiation',
+        cefrLevel: 'C2',
+      );
+    }
+    if (normalized == 'C1') {
+      return (
+        lessonId: 'lesson_eng_c1_m1_seminar',
+        nodeId: 'node_eng_c1_m1_seminar',
+        cefrLevel: 'C1',
+      );
+    }
+    if (normalized == 'B2') {
+      return (
+        lessonId: 'lesson_eng_b2_m1_interview',
+        nodeId: 'node_eng_b2_m1_interview',
+        cefrLevel: 'B2',
+      );
+    }
+    if (normalized == 'B1') {
       return (
         lessonId: 'lesson_eng_b1_m1_travel',
         nodeId: 'node_eng_b1_m1_travel',
@@ -277,7 +272,7 @@ class SkillScoringEngine {
     );
   }
 
-  /// Computes calibrated Turkish CEFR placement tier (`A1`..`C1`).
+  /// Expert-estimated (not empirically normed via IRT/Rasch) Turkish CEFR placement tier (`A1`..`C2`).
   /// Matches Web `TurkishCefrPlacement.computeTurkishPlacementCefr` parity.
   static String computeTurkishPlacementCefr(
     List<Question> questions,
@@ -294,8 +289,22 @@ class SkillScoringEngine {
 
     var total = 0;
     var correct = 0;
-    final tierTotal = <String, int>{'A1': 0, 'A2': 0, 'B1': 0, 'B2': 0, 'C1': 0};
-    final tierCorrect = <String, int>{'A1': 0, 'A2': 0, 'B1': 0, 'B2': 0, 'C1': 0};
+    final tierTotal = <String, int>{
+      'A1': 0,
+      'A2': 0,
+      'B1': 0,
+      'B2': 0,
+      'C1': 0,
+      'C2': 0,
+    };
+    final tierCorrect = <String, int>{
+      'A1': 0,
+      'A2': 0,
+      'B1': 0,
+      'B2': 0,
+      'C1': 0,
+      'C2': 0,
+    };
 
     for (final sub in deduped.values) {
       final q = questionsById[sub.questionId]!;
@@ -303,7 +312,8 @@ class SkillScoringEngine {
       if (sub.isCorrect) correct += 1;
       final norm = (q.cefrLevel ?? '').trim().toUpperCase();
       final tier = switch (norm) {
-        'C1' || 'C2' => 'C1',
+        'C2' => 'C2',
+        'C1' => 'C1',
         'B2' => 'B2',
         'B1' => 'B1',
         'A2' => 'A2',
@@ -320,27 +330,52 @@ class SkillScoringEngine {
       }
     }
 
+    const order = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
     final overall = total > 0 ? correct / total : 0.0;
     double acc(String t) =>
         (tierTotal[t] ?? 0) > 0 ? (tierCorrect[t] ?? 0) / tierTotal[t]! : overall;
+    double upToAcc(String maxTier) {
+      final maxIdx = order.indexOf(maxTier);
+      var t = 0;
+      var c = 0;
+      for (var i = 0; i <= maxIdx; i++) {
+        t += tierTotal[order[i]] ?? 0;
+        c += tierCorrect[order[i]] ?? 0;
+      }
+      return t > 0 ? c / t : overall;
+    }
 
     var placed = 'A1';
     if (total > 0) {
-      if (overall >= 0.88 && acc('A1') >= 0.75 && acc('B2') >= 0.65 && acc('C1') >= 0.6) {
+      if ((tierTotal['C2'] ?? 0) > 0 &&
+          overall >= 0.90 &&
+          acc('C1') >= 0.70 &&
+          acc('C2') >= 0.67) {
+        placed = 'C2';
+      } else if (upToAcc('C1') >= 0.88 &&
+          acc('A1') >= 0.75 &&
+          acc('B2') >= 0.65 &&
+          acc('C1') >= 0.6) {
         placed = 'C1';
-      } else if (overall >= 0.75 && acc('A1') >= 0.65 && acc('B1') >= 0.6 && acc('B2') >= 0.5) {
+      } else if (upToAcc('B2') >= 0.75 &&
+          acc('A1') >= 0.65 &&
+          acc('B1') >= 0.6 &&
+          acc('B2') >= 0.5) {
         placed = 'B2';
-      } else if (overall >= 0.6 && acc('A1') >= 0.6 && acc('A2') >= 0.5 && acc('B1') >= 0.45) {
+      } else if (upToAcc('B1') >= 0.6 &&
+          acc('A1') >= 0.6 &&
+          acc('A2') >= 0.5 &&
+          acc('B1') >= 0.45) {
         placed = 'B1';
-      } else if (overall >= 0.4 && acc('A1') >= 0.5) {
+      } else if (upToAcc('A2') >= 0.5 && acc('A1') >= 0.5) {
         placed = 'A2';
       }
     }
 
-    const order = ['A1', 'A2', 'B1', 'B2', 'C1'];
     String atLeast(String cur, String floor) =>
         order.indexOf(cur) >= order.indexOf(floor) ? cur : floor;
 
+    if (completedNodeIds.contains('node_tr_c1_99')) return atLeast(placed, 'C2');
     if (completedNodeIds.contains('node_tr_b2_99')) return atLeast(placed, 'C1');
     if (completedNodeIds.contains('node_tr_b1_99')) return atLeast(placed, 'B2');
     if (completedNodeIds.contains('node_tr_a2_99')) return atLeast(placed, 'B1');

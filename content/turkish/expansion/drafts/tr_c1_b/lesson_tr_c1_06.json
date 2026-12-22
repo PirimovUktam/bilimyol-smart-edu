@@ -1,0 +1,1287 @@
+{
+  "id": "lesson_tr_c1_06",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "6-qism · Universitet ma’ruzasida yuqori akademik bog‘lamalar",
+  "title": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+  "titleRu": "Академические союзы и связки высокого регистра (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+  "summary": "C1 akademik ma’ruza va ilmiy maqolalar uchun yuqori darajali sintaktik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde / -dığı oranda, söz konusu olduğunda, -ması bakımından/açısından/bağlamında/itibarıyla, -ması koşuluyla/şartıyla/mukabilinde, -masının akabinde/yanı sıra, -masına binaen/istinaden/mukabil, -masını müteakip, -ması hasebiyle/dolayısıyla/suretiyle, -mak pahasına, -maktan öte/ibaret, -dığı varsayıldığında/göz önüne alındığında), rasmiy ko‘makchilar (doğrultusunda, çerçevesinde, kapsamında, ışığında, ekseninde, nezdinde, hilafına, marifetiyle, nispetinde, ölçeğinde) hamda yuksak bog‘lovchilar (esasen, bilhassa, münhasıran, keza, mamafih, binaenaleyh, velhasıl).",
+  "summaryRu": "Академические синтаксические связки уровня C1 (-maktan ziyade, -masıyla birlikte, -dığı ölçüde / -dığı oranda, söz konusu olduğunda, -ması bakımından/açısından/bağlamında/itibarıyla, -ması koşuluyla/mukabilinde, -masının akabinde/yanı sıra, -masına binaen/istinaden/mukabil, -masını müteakip, -ması hasebiyle/suretiyle, -mak pahasına, -maktan öte, -dığı varsayıldığında/göz önüne alındığında), официальные послелоги (doğrultusunda, çerçevesinde, ışığında, nezdinde, hilafına, marifetiyle, ölçeğinde) и союзы высокого стиля (esasen, bilhassa, münhasıran, keza, mamafih, binaenaleyh, velhasıl).",
+  "canDoUz": "Universitet ma’ruzalari, ilmiy maqolalar va tahliliy hisobotlarda sabab, shart, nisbat, qarama-qarshilik va ustuvorlik munosabatlarini yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda, -masına mukabil, binaenaleyh) orqali aniq va nozik farqlab qo‘llay olaman.",
+  "canDoRu": "Могу точно выражать отношения предпочтения, одновременности, пропорции, условия, основания и уступки в университетских лекциях и научных статьях с помощью связок высокого академического регистра (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda, -masına mukabil, binaenaleyh).",
+  "sceneVisualId": "scene_university_lecture",
+  "sceneVisualAltUz": "Universitet amfiteatrida ikki nafar professor va aspirantlar slaydlar qarshisida akademik bog‘lamalar hamda tadqiqot metodologiyasi bo‘yicha ma’ruza muhokamasini olib bormoqda.",
+  "sceneVisualAltRu": "В университетской аудитории двое преподавателей и аспиранты обсуждают академические связки и методологию исследования перед слайдами лекции.",
+  "hookUz": "B2 darajasida «ama», «çünkü», «ayrıca» kabi bog‘lovchilar bilan fikringizni bemalol ifodalaysiz. Biroq C1 universitet ma’ruzasida yoki ilmiy maqolada «faqat natijani sanashdan ko‘ra», «yangi ma’lumotlar e’lon qilinishi bilan birga», «tadqiqot etikasi haqida gap ketganda», «tezlik evaziga sifatni qurbon qilish» kabi murakkab mantiqiy aloqalar sizdan yuksak akademik bog‘lamalarni talab qiladi. Bugun Prof. Dr. Selin, Doç. Dr. Kerem, Melisa va Tarık bilan C1 akademik diskursining eng kuchli bog‘lovchi vositalarini mukammal egallaymiz!",
+  "hookRu": "На уровне B2 вы свободно строите речь с «ama», «çünkü» и «ayrıca». Однако на университетской лекции C1 или в научной статье сложные логические отношения («не столько..., сколько...», «одновременно с публикацией...», «когда речь заходит об этике...», «ценой качества...») требуют связок высокого академического стиля. Сегодня вместе с проф. Селин, доц. Керемом, Мелисой и Тарыком освоим точный инструментарий связок C1!",
+  "dialogueAudioId": "audio_tr_c1_06",
+  "dialogueLines": [
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın, arkadaşlar; bugünkü lisansüstü seminerimizde yalnızca terim bilgisini genişletmekten ziyade, düşünceler arasındaki ince mantıksal bağları kuran yüksek akademik bağlamaları ele alacağız. Dijital arşivlerin erişime açılmasıyla birlikte beşerî bilimlerde araştırma yöntemleri kökten dönüşüyor.",
+      "uz": "Xayrli tong, do‘stlar; bugungi magistratura-doktorantura seminarimizda faqat terminologiya bilimini kengaytirishdan ko‘ra, fikrlar o‘rtasidagi nozik mantiqiy aloqalarni bog‘lovchi yuqori akademik bog‘lamalarni ko‘rib chiqamiz. Raqamli arxivlar foydalanishga ochilishi bilan birga gumanitar fanlarda tadqiqot usullari tubdan o‘zgarmoqda.",
+      "ru": "Доброе утро, коллеги; на сегодняшнем аспирантском семинаре мы не столько расширим терминологический запас, сколько разберём академические связки высокого регистра, выстраивающие тонкие логические отношения между мыслями. Одновременно с открытием цифровых архивов методы гуманитарных исследований претерпевают коренную трансформацию."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok yerinde bir başlangıç, Selin Hocam. Bilhassa disiplinler arası projeler söz konusu olduğunda, veriyi salt niceliksel bir yığına indirgemekten öte kuramsal bir çerçevede yorumlamak gerekir. Kuramsal zemin sağlamlaştırıldığı ölçüde saha bulguları da bilim dünyası nezdinde güvenilirlik kazanır.",
+      "uz": "Juda o‘rinli boshlanish, Selin ustoz. Ayniqsa fanlararo loyihalar haqida gap ketganda, ma’lumotni shunchaki miqdoriy uyumga tushirib qo‘yishdan ham nariga o‘tib, nazariy doirada talqin qilish lozim. Nazariy asos qay darajada mustahkamlansa, dala tadqiqoti natijalari ham ilm-fan hamjamiyati nazarida shu darajada ishonchlilik qozonadi.",
+      "ru": "Очень точное начало, профессор Селин. Особенно когда речь заходит о междисциплинарных проектах, данные необходимо не просто сводить к количественному массиву, а интерпретировать в теоретической рамке. В той мере, в какой укрепляется теоретическая база, полевые результаты обретают доверие в глазах научного сообщества."
+    },
+    {
+      "speaker": "Melisa",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Hocam, yeni dijital tarama araçlarının hız sağlamasının yanı sıra metin eleştirisinde yüzeysel okuma riskini artırdığı göz önüne alındığında, doktora tezlerimizde nasıl bir denge kurmalıyız? Zira hızlı yayın yapma baskısı, bazen derinlikten ödün vermek pahasına yöntemsel titizliği gölgeleyebiliyor.",
+      "uz": "Ustoz, yangi raqamli qidiruv vositalari tezkorlik berishidan tashqari matn tanqidida yuzaki o‘qish xavfini oshirayotgani hisobga olinganda, doktorlik dissertatsiyalarimizda qanday muvozanat o‘rnatishimiz kerak? Zero tez nashr qilish bosimi ba’zan chuqurlikni qurbon qilish evaziga metodologik puxtalikka soya solib qo‘ymoqda.",
+      "ru": "Профессор, если учесть, что новые цифровые инструменты поиска, помимо ускорения работы, повышают риск поверхностного чтения при текстологическом анализе, какой баланс нам следует соблюдать в диссертациях? Ведь давление быстрой публикации порой затмевает методологическую строгость ценой отказа от глубины."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Melisa'nın sorusuna ilaveten ben de bir noktayı sormak isterim: Geçen dönem dergi kurulunun yeni yönergesine binaen kaynakça düzenimizi değiştirdik; ne var ki kimi araştırmacılar, mevcut verilerin hilafına kesin genellemeler yapmayı hâlâ sürdürüyor. Bu tür hatalar akademik üslup bakımından nasıl düzeltilmeli?",
+      "uz": "Melisaning savoliga qo‘shimcha ravishda men ham bir nuqtani so‘ramoqchiman: o‘tgan semestr jurnal kengashining yangi yo‘riqnomasiga binoan adabiyotlar ro‘yxati tartibimizni o‘zgartirdik; biroq ayrim tadqiqotchilar mavjud ma’lumotlarga zid ravishda qat’iy umumlashtirishlar qilishda hanuz davom etmoqda. Bunday xatolar akademik uslub nuqtayi nazaridan qanday tuzatilishi kerak?",
+      "ru": "В дополнение к вопросу Мелисы я тоже хотел бы уточнить: в прошлом семестре на основании новой инструкции редколлегии мы изменили оформление библиографии; однако некоторые исследователи вопреки имеющимся данным всё ещё делают категоричные обобщения. Как исправлять подобные ошибки с точки зрения академического стиля?"
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İkiniz de meselenin can alıcı boyutuna parmak bastınız. Esasen bilimsel yazımda kılı kırk yarmak, yalnızca süslü sözcükler seçmekten ibaret değildir; tam tersine, her iddiayı kanıtın izin verdiği oranda sınırlamak demektir. Verilerin yetersiz olduğu varsayıldığında, kesin hüküm vermekten ziyade ihtiyatlı bir dil benimsemek gerekir.",
+      "uz": "Ikkalangiz ham masalaning eng muhim jihatiga aniq urg‘u berdingiz. Asli ilmiy yozuvda nihoyatda sinchkov bo‘lish faqat hashamatli so‘zlar tanlashdan iborat emas; aksincha, har bir da’voni dalil ruxsat bergan nisbatda cheklash demakdir. Ma’lumotlar yetarsiz deb faraz qilinganda, qat’iy hukm chiqarishdan ko‘ra ehtiyotkor til tanlash lozim.",
+      "ru": "Вы оба точно указали на суть проблемы. По существу, скрупулёзность в научном письме сводится отнюдь не к подбору вычурных слов; напротив, она означает ограничение каждого тезиса в той степени, в какой это позволяют доказательства. При допущении недостаточности данных следует не столько выносить безапелляционный вердикт, сколько придерживаться осторожной формулировки."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Buna ek olarak yüksek lisans ve doktora jürilerinde değerlendirme ölçütleri kapsam itibarıyla oldukça nettir: Bir çalışmanın yalnızca literatürü tekrarlamasına mukabil, özgün bir soru ekseninde yeni bir sentez sunması beklenir. Mademki uluslararası dizinlerde görünürlük hedefliyoruz, uluslararası etik ilkeler doğrultusunda hareket etmek zorundayız.",
+      "uz": "Bunga qo‘shimcha ravishda magistratura va doktorantura komissiyalarida baholash mezonlari qamrovi e’tibori bilan ancha aniq: tadqiqotning shunchaki ilmiy adabiyotni takrorlashiga qarshi o‘laroq, original savol markazida yangi sintez taqdim etishi kutiladi. Modomiki xalqaro indekslarda ko‘rinishni maqsad qilgan ekanmiz, xalqaro etika tamoyillari yo‘nalishida harakat qilishga majburmiz.",
+      "ru": "Кроме того, в магистерских и докторских комиссиях критерии оценки по своему охвату весьма чёткие: в противовес простому пересказу литературы от работы ожидается новый синтез вокруг оригинального исследовательского вопроса. Раз уж мы нацелены на видимость в международных индексах, нам необходимо действовать в соответствии с международными этическими принципами."
+    },
+    {
+      "speaker": "Melisa",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Peki hocam, anket ve arşiv verilerini birleştirmek suretiyle karma yöntem uyguladığımızda, bulguların önceki çalışmalarla çelişmesi hâlinde nasıl bir anlatım kurmalıyız? Önceki araştırmacıları doğrudan eleştirmek akademik nezaket açısından riskli değil mi?",
+      "uz": "Xo‘sh, ustoz, so‘rovnoma va arxiv ma’lumotlarini birlashtirish yo‘li bilan aralash metod qo‘llaganimizda, natijalar avvalgi tadqiqotlar bilan ziddiyatga kirgan taqdirda qanday bayon usulini tanlashimiz kerak? Avvalgi tadqiqotchilarni to‘g‘ridan-to‘g‘ri tanqid qilish akademik odob jihatidan xatarli emasmi?",
+      "ru": "А как быть, профессор, если при применении смешанного метода путём объединения опросов и архивных данных наши результаты расходятся с прежними работами? Разве прямая критика предшественников не рискованна с позиции академической корректности?"
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika bir soru, Melisa. Önceki literatürü toptan reddetmekten ziyade, yeni belgeler ışığında söz konusu yaklaşımın kapsam sınırlarını göstermek çok daha ikna edicidir. Örneğin, «önceki bulgulara istinaden geliştirilen bu model, güncel arşiv kayıtları dikkate alındığında kısmi bir yeniden değerlendirme gerektirmektedir» diyebilirsin.",
+      "uz": "Ajoyib savol, Melisa. Avvalgi adabiyotni butkul rad etishdan ko‘ra, yangi hujjatlar asosida mazkur yondashuvning qamrov chegaralarini ko‘rsatish ancha ishonarliroqdir. Masalan, «avvalgi natijalarga tayanib ishlab chiqilgan ushbu model zamonaviy arxiv qaydlari e’tiborga olinganda qisman qayta baholashni talab qiladi» deyishing mumkin.",
+      "ru": "Замечательный вопрос, Мелиса. Гораздо убедительнее не столько полностью отвергать прежнюю литературу, сколько в свете новых документов показать границы применимости прежнего подхода. Например, можно сформулировать так: «данная модель, разработанная с опорой на предыдущие результаты, с учётом актуальных архивных записей требует частичного переосмысления»."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bu diplomatik ton gerçekten çok etkileyici; oysaki ben başlangıçta Türkçe akademik metinlerdeki «itibarıyla» ve «suretiyle» gibi kalıpları Özbekçedeki ses benzerliği yüzünden bambaşka anlamlarda sanıyordum. İlk makalemi teslim etmemin akabinde danışmanımın uyarıları sayesinde bu farkları netleştirdim.",
+      "uz": "Bu diplomatik ohang rostdan ham juda ta’sirli; vaholanki men boshida turkcha akademik matnlardagi «itibarıyla» va «suretiyle» kabi qoliplarni o‘zbekchadagi tovush o‘xshashligi tufayli butunlay boshqa ma’nolarda deb o‘ylar edim. Birinchi maqolamni topshirishimdan darhol so‘ng ilmiy rahbarimning eslatmalari tufayli bu farqlarni aniqlashtirdim.",
+      "ru": "Этот дипломатический тон действительно впечатляет; а ведь поначалу из-за звукового сходства с узбекским я совсем иначе понимал турецкие академические обороты вроде «itibarıyla» и «suretiyle». Сразу после сдачи первой статьи благодаря замечаниям научного руководителя я чётко разграничил эти значения."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok haklısın, Tarık; bu iki sözcük münhasıran hukuk ve akademi dilinde değil, resmî raporlarda da sıkça geçer. Keza «mamafih» ve «binaenaleyh» gibi bağlaçlar, yerinde kullanılması koşuluyla metne üst düzey bir akıcılık katar; hâlbuki gereksiz yığıldığında metni ağırlaştırır.",
+      "uz": "Juda haqsan, Tarık; bu ikki so‘z faqat huquq va akademiya tilida emas, rasmiy hisobotlarda ham tez-tez uchraydi. Shuningdek, «mamafih» va «binaenaleyh» kabi bog‘lovchilar o‘z o‘rnida qo‘llanishi sharti bilan matnga yuksak ravonlik bag‘ishlaydi; holbuki ortiqcha to‘plab yuborilganda matnni og‘irlashtiradi.",
+      "ru": "Ты совершенно прав, Тарык; эти два слова часто встречаются не исключительно в юридическом и академическом языке, но и в официальных отчётах. Равным образом союзы «mamafih» и «binaenaleyh» при условии уместного употребления придают тексту высокую плавность; однако при чрезмерном нагромождении они его утяжеляют."
+    },
+    {
+      "speaker": "Melisa",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Yani akademik üslup, her cümlede eski bağlaç kullanmak değil; bağlamın gerektirdiği kesinliği sağlamak demek. Bu seminer vesilesiyle hem makale taslağımı sadeleştirecek hem de nedensellik zincirini sağlamlaştıracağım.",
+      "uz": "Demak, akademik uslub har bir gapda eski bog‘lovchi ishlatish emas, balki kontekst talab qilgan aniqlikni ta’minlash demakdir. Ushbu seminar munosabati bilan ham maqola qoralamamni ravonlashtiraman, ham sabab-oqibat zanjirini mustahkamlayman.",
+      "ru": "То есть академический стиль — это не использование архаичных союзов в каждом предложении, а обеспечение точности, требуемой контекстом. Благодаря этому семинару я и упрощу черновик статьи, и укреплю причинно-следственную цепочку."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Velhasıl, arkadaşlar, yüksek akademik bağlamalar yalnızca biçimsel süs değil, bilimsel düşüncenin omurgasıdır. Önümüzdeki hafta bu yapıları kendi araştırma özetlerinize uygulamanızı bekliyorum; binaenaleyh herkesin en az bir sayfalık taslakla gelmesini rica ediyorum.",
+      "uz": "Xullas, do‘stlar, yuqori akademik bog‘lamalar faqat shakliy bezak emas, balki ilmiy tafakkurning umurtqa pog‘onasidir. Kelasi hafta bu tuzilmalarni o‘z tadqiqot xulosalaringizga tatbiq etishingizni kutaman; binobarin, har biringizdan kamida bir sahifalik qoralama bilan kelishingizni so‘rayman.",
+      "ru": "Словом, друзья, академические связки высокого регистра — не формальное украшение, а костяк научной мысли. На следующей неделе я жду применения этих конструкций в ваших исследовательских аннотациях; следовательно, прошу каждого прийти с черновиком объёмом не менее одной страницы."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_06_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Universitet seminaridagi suhbatga ko‘ra Prof. Dr. Selin avvalgi tadqiqotlarga zid natijalar chiqqanda qanday yondashuvni tavsiya qiladi va Doç. Dr. Kerem «mamafih» hamda «binaenaleyh» kabi bog‘lovchilar borasida qanday shart qo‘yadi?",
+    "textRu": "Какой подход рекомендует проф. Селин при расхождении результатов с прежними исследованиями и какое условие ставит доц. Керем относительно союзов «mamafih» и «binaenaleyh»?",
+    "options": [
+      "Prof. Selin avvalgi adabiyotni to‘liq inkor etishdan ko‘ra yangi hujjatlar asosida uning qamrov chegaralarini vazmin ko‘rsatishni tavsiya qiladi; Doç. Kerem esa bu bog‘lovchilar faqat o‘z o‘rnida qo‘llangandagina ravonlik berishini, ortiqcha to‘plansa matnni og‘irlashtirishini ta’kidlaydi",
+      "Prof. Selin avvalgi barcha modellarni ochiqchasiga va qat’iy rad etishni talab qiladi; Doç. Kerem esa har bir xatboshida kamida uchta eski bog‘lovchi qo‘llashni majburiy qiladi",
+      "Prof. Selin faqat miqdoriy ma’lumotlarga tayanib nazariy tahlildan voz kechishni maslahat beradi; Doç. Kerem esa «mamafih» va «binaenaleyh» ni ilmiy matnlarda mutlaqo taqiqlaydi",
+      "Prof. Selin ziddiyatli natijalarni dissertatsiyadan chiqarib tashlashni aytadi; Doç. Kerem esa bunday bog‘lovchilar faqat huquqshunoslik hujjatlarida uchrashini ta’kidlaydi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Prof. Selin «önceki literatürü toptan reddetmekten ziyade, yeni belgeler ışığında söz konusu yaklaşımın kapsam sınırlarını göstermek» lozimligini aytadi; Doç. Kerem esa «mamafih» va «binaenaleyh» ning «yerinde kullanılması koşuluyla» ravonlik berishi, «gereksiz yığıldığında» esa matnni og‘irlashtirishini tushuntiradi.",
+    "explanationRu": "Проф. Селин советует не отвергать прежнюю литературу целиком, а в свете новых документов показать границы подхода; доц. Керем подчёркивает, что «mamafih» и «binaenaleyh» придают плавность лишь при уместном употреблении, а при избытке утяжеляют текст.",
+    "explanations": [
+      "To‘g‘ri! Ham Prof. Selinning diplomatik ilmiy yondashuvi, ham Doç. Keremning me’yor sharti dialogga aynan mos.",
+      "Ikkala professor ham qat’iy rad etish va eski bog‘lovchilarni sun’iy ko‘paytirishga qarshi fikr bildirgan.",
+      "Doç. Kerem aksincha nazariy asos muhimligini, «mamafih» va «binaenaleyh» esa o‘z o‘rnida foydali ekanini ta’kidlagan.",
+      "Ziddiyatli natijalarni yashirish emas, yangi hujjatlar nurida qayta baholash tavsiya qilingan; «itibarıyla/suretiyle» esa faqat huquqda emas, rasmiy hisobotlarda ham uchrashi aytilgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "C1 Akademik bog‘lamalar · 4 ustun",
+      "badgeRu": "Академические связки C1 · 4 опоры",
+      "title": "Fikrlar orasidagi mantiqiy ko‘priklar: ustuvorlik, birgalik, nisbat va fokus",
+      "titleRu": "Логические мосты C1: предпочтение, одновременность, пропорция и фокус",
+      "turkishText": "-maktan ziyade  |  -masıyla birlikte  |  -dığı ölçüde / -dığı oranda  |  söz konusu olduğunda",
+      "pronunciation": "[…-mak-TAN zi-ya-DE · …-ma-SIY-la bir-lik-TE · …-dı-I öl-çü-DE · SÖZ ko-nu-su ol-du-un-DA]",
+      "uzExplanation": "C1 akademik turk tilida to‘rtta tayanch bog‘lama har bir tahliliy gapning sinchini quradi: 1) «-maktan ziyade» = ...-ishdan ko‘ra ko‘proq (ustuvorlik); 2) «-masıyla birlikte» = ...-ishi bilan birga / ortidanoq (zamonaviy-sababiy uyg‘unlik); 3) «-dığı ölçüde / -dığı oranda» = qay darajada ... bo‘lsa, shu darajada (proporsional bog‘liqlik); 4) «söz konusu olduğunda» = gap ... haqida ketganda (mavzuni chegaralovchi fokus).",
+      "ruExplanation": "Четыре опорные связки уровня C1: 1) «-maktan ziyade» — не столько..., сколько...; 2) «-masıyla birlikte» — одновременно с тем как / по мере того как; 3) «-dığı ölçüde / -dığı oranda» — в той мере, в какой; 4) «söz konusu olduğunda» — когда речь заходит о..."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Fe’l + egalik + ko‘makchi formulalari",
+      "badgeRu": "Конструкции: отглагольное имя + послелог",
+      "title": "Sabab, asos, shart, ziddiyat va qurbonlikni nozik ifodalash",
+      "titleRu": "Тонкое выражение основания, условия, уступки и цены действия",
+      "turkishText": "-masına binaen / istinaden  |  -masını müteakip  |  -ması hasebiyle / dolayısıyla  |  -ması koşuluyla / şartıyla  |  -masına mukabil  |  -mak pahasına  |  -mak suretiyle",
+      "pronunciation": "Diqqat: yönelme (-a): binaen, istinaden, mukabil · belirtme (-ı): müteakip  |  yalın (-ması): bakımından, açısından, hasebiyle, koşuluyla",
+      "uzExplanation": "Akademik bog‘lamalarda kelishik boshqaruvi qat’iy: «binaen, istinaden, mukabil» jo‘nalish kelishigini (-masına), «müteakip» esa tushum kelishigini (-masını) talab qiladi; «akabinde, ardından, yanı sıra» qaratqich (-masının) bilan, «bakımından, açısından, bağlamında, itibarıyla, hasebiyle, koşuluyla, mukabilinde, suretiyle» esa bosh kelishikdagi egalikli shaklda (-ması) keladi! «-mak pahasına» = ... evaziga bo‘lsa ham (salbiy qurbonlik), «-maktan öte» = ...-ishdan ham ortiq.",
+      "ruExplanation": "Управление в академических связках строго фиксировано: «binaen, istinaden, mukabil» требуют дательного падежа (-masına), «müteakip» — винительного (-masını); «akabinde, ardından, yanı sıra» — родительного (-masının); «bakımından, açısından, itibarıyla, hasebiyle, koşuluyla, suretiyle» присоединяются к -ması без падежа."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Rasmiy ko‘makchilar (Edatlar)",
+      "badgeRu": "Официальные послелоги",
+      "title": "Doira, mezon va qarama-qarshilik ko‘makchilari",
+      "titleRu": "Послелоги рамок, ориентиров и противоречия",
+      "turkishText": "doğrultusunda · çerçevesinde · kapsamında · ışığında · ekseninde · nezdinde · hilafına · marifetiyle · nispetinde · ölçeğinde",
+      "pronunciation": "[do:-rul-tu-sun-DA · nez-din-DE · hi-la:-fı-NA · ma-ri-fe-TİY-le · öl-çe-yin-DE]",
+      "uzExplanation": "Bu ko‘makchilar ilmiy va ma’muriy matnda aniq joy/mezon chizadi: «yeni bulgular ışığında» (yangi topilmalar nurida), «yasa çerçevesinde / kapsamında» (qonun doirasida), «kurul nezdinde» (kengash huzurida/nazarida), «gerçeklerin hilafına» (faktlarga zid ravishda), «komisyon marifetiyle» (komissiya vositasida), «ülke ölçeğinde / dünya ölçeğinde» (mamlakat/jahon miqyosida).",
+      "ruExplanation": "Точные ориентиры научного и официального текста: «ışığında» (в свете), «doğrultusunda» (в соответствии с), «çerçevesinde / kapsamında» (в рамках), «ekseninde» (в фокусе/вокруг оси), «nezdinde» (в глазах/при органе), «hilafına» (вопреки), «marifetiyle» (посредством/силами), «ölçeğinde» (в масштабе)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Yuqori registr bog‘lovchilari va ravishlari",
+      "badgeRu": "Союзы и наречия высокого регистра",
+      "title": "Esasen · Bilhassa · Münhasıran · Keza · Mamafih · Binaenaleyh · Velhasıl",
+      "titleRu": "Esasen · Bilhassa · Münhasıran · Keza · Mamafih · Binaenaleyh · Velhasıl",
+      "turkishText": "esasen · bilhassa · hususen · münhasıran · keza · mamafih · binaenaleyh · velhasıl",
+      "pronunciation": "[e-SA-sen · bil-HAS-sa · mün-ha-SI-ran · KE-za · ma-ma-FİH · bi-na-e-na-LEYH · vel-HA:-sıl]",
+      "uzExplanation": "Bu yuqori registr birliklari akademik maqola, dissertatsiya va huquqiy-tahliliy hisobotlarda xulosa chiqarish, ziddiyatni yumshatish va urg‘u berish uchun xizmat qiladi. Unutmang: TDK qoidasiga ko‘ra «oysaki, hâlbuki, mademki, sanki, çünkü» (SOMBAHÇEMİ) qo‘shib yoziladi; «binaenaleyh» va «mamafih» esa ko‘pincha nuqtali vergul (;) dan keyin mantiqiy natija yoki e’tirozni ochadi.",
+      "ruExplanation": "Эти маркеры высокого стиля служат для уточнения, уступки и вывода в научных статьях и аналитических записках. По нормам TDK союзы списка SOMBAHÇEMİ (oysaki, hâlbuki, mademki, sanki, çünkü) пишутся слитно, а «binaenaleyh» и «mamafih» часто вводят вывод или оговорку после точки с запятой (;)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Sintaktik kalka tuzog‘i",
+      "badgeRu": "Узбекский ↔ Турецкий · Ловушка калек",
+      "title": "«-maktan fazla» emas, «-maktan ziyade»; «-mak pahasında» emas, «-mak pahasına»!",
+      "titleRu": "Не «-maktan fazla», а «-maktan ziyade»; не «-mak pahasında», а «-mak pahasına»!",
+      "turkishText": "yüzeysel özetlemekten ziyade çözümlemek  |  hız kazanmak pahasına kaliteyi feda etmek  |  etik ilkeler söz konusu olduğunda",
+      "pronunciation": "Jo‘nalish kelishigi (-a): «pahasına», «hilafına», «-masına binaen», «-masına mukabil»!",
+      "uzExplanation": "O‘zbek tilidagi «...-ishdan ko‘ra» yoki «...-ishdan ortiq» qolipini ayrim talabalar turkchaga «-maktan fazla» deb kalka qiladilar; to‘g‘ri akademik muqobil «-maktan ziyade» dir! Xuddi shuningdek, «...-ish evaziga / hisobiga» iborasi o‘rin-payt kelishigida («pahasında» ❌) emas, doimo jo‘nalish kelishigida («-mak pahasına» ✅) ishlatiladi. «söz konusu olduğunda» esa «gap ... haqida bo‘lganda» o‘rnida tayyor C1 qolipidir.",
+      "ruExplanation": "Узбекскую конструкцию предпочтения нельзя калькировать как «-maktan fazla» — в академическом турецком требуется «-maktan ziyade». Аналогично оборот «ценой чего-либо» всегда стоит в дательном падеже («-mak pahasına»), а не в местном («pahasında» ❌).",
+      "wrongUzbekTransfer": "Hız kazanmak pahasında kaliteyi düşürmekten fazla, denge kurmak gerekir. (❌)",
+      "naturalTurkish": "Hız kazanmak pahasına kaliteyi düşürmekten ziyade, yöntemsel denge kurmak gerekir."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Akademik qo‘shimchalar!",
+      "badgeRu": "Ложные друзья · Академические связки!",
+      "title": "itibar / itibarıyla ≠ e’tibor (diqqat)!  suret / suretiyle ≠ surat (rasm)!",
+      "titleRu": "itibar / itibarıyla — репутация / по состоянию на (НЕ внимание!), suret / suretiyle — копия / посредством (НЕ фотография!)",
+      "turkishText": "akademik itibar · içerik itibarıyla · yarın itibarıyla  |  karşılaştırmak suretiyle · belge sureti",
+      "pronunciation": "[i-ti-ba:-RIY-la = holatiga/mohiyatiga ko‘ra · su-re-TİY-le = yo‘li bilan / orqali]",
+      "uzExplanation": "1) O‘zbek tilida «e’tibor» — diqqat va g‘amxo‘rlik (TR: dikkat / özen); turk tilida esa «itibar» — nufuz, obro‘ («bilimsel itibar»), «-ması itibarıyla / itibarıyla» esa «e’tibori bilan, mohiyatiga ko‘ra, ... sanadan boshlab» demakdir! 2) O‘zbek tilida «surat» — fotosurat yoki rasm (TR: fotoğraf / resim); turk tilida esa «suret» — hujjat nusxasi yoki tarz/usul bo‘lib, «-mak suretiyle / -ması suretiyle» = «... qilish yo‘li bilan, ... orqali» ma’nosini beradi!",
+      "ruExplanation": "1) Узб. «e’tibor» (внимание) в турецком — «dikkat», тогда как тур. «itibar» означает престиж/авторитет, а «itibarıyla» — «по своему характеру / по состоянию на». 2) Узб. «surat» (фотография/картина) — это «fotoğraf / resim», а тур. «suret» — копия или способ, откуда академическая связка «-mak suretiyle» («путём / посредством»).",
+      "wrongUzbekTransfer": "Öğrenciler derse büyük itibar gösterdi ve verileri güzel bir suretle çizdi. (❌)",
+      "naturalTurkish": "Araştırma, yöntemi itibarıyla büyük akademik itibar kazandı ve veriler çapraz doğrulama yapılmak suretiyle sınandı."
+    }
+  ],
+  "grammarLab": {
+    "title": "Akademik bog‘lama zanjiri: yayımla → yayımlan → yayımlanma → yayımlanması → yayımlanmasıyla birlikte",
+    "titleRu": "Цепочка академической связки: yayımla → yayımlan → yayımlanma → yayımlanması → yayımlanmasıyla birlikte",
+    "root": "yayımla",
+    "rootMeaningUz": "nashr etmoq, e’lon qilmoq",
+    "rootMeaningRu": "публиковать, издавать",
+    "harmonyType": "2-way + 4-way + kaynaştırma (s, y)",
+    "chain": [
+      {
+        "suffix": "-n",
+        "surfaceForm": "yayımlan",
+        "triggerVowel": "a (unli bilan tugagan asos → -n majhul nisbat)",
+        "ruleNoteUz": "Unli bilan tugagan o‘timli fe’lga «-n» qo‘shilib majhul nisbat (nashr qilinmoq) hosil qiladi.",
+        "ruleNoteRu": "К переходной основе на гласную присоединяется пассивный аффикс «-n» («публиковаться»).",
+        "meaningUz": "nashr qilinmoq, e’lon qilinmoq",
+        "meaningRu": "публиковаться, обнародоваться"
+      },
+      {
+        "suffix": "-ma",
+        "surfaceForm": "yayımlanma",
+        "triggerVowel": "a (kalın) → -ma (harakat nomi / otlashtirish)",
+        "ruleNoteUz": "Qalin unlidan keyin «-ma» qo‘shilib majhul fe’lni akademik harakat nomiga aylantiradi.",
+        "ruleNoteRu": "Аффикс «-ma» номинализирует пассивный глагол в отглагольное имя.",
+        "meaningUz": "nashr qilinish",
+        "meaningRu": "публикация (процесс)"
+      },
+      {
+        "suffix": "-sı",
+        "surfaceForm": "yayımlanması",
+        "triggerVowel": "a (unli) + s (kaynaştırma) + ı (3-shaxs egalik)",
+        "ruleNoteUz": "«Raporun yayımlanması» kabi qaratqichli izofada unlidan keyin «s» bog‘lovchi undoshi bilan «-sı» keladi.",
+        "ruleNoteRu": "В изафете («raporun yayımlanması») после гласной добавляется «-sı» с соединительной «s».",
+        "meaningUz": "(hisobotning) nashr qilinishi",
+        "meaningRu": "опубликование (отчёта)"
+      },
+      {
+        "suffix": "-yla birlikte",
+        "surfaceForm": "yayımlanmasıyla birlikte",
+        "triggerVowel": "ı (unli) + y (kaynaştırma) + la (kalın) + birlikte",
+        "ruleNoteUz": "Vosita ko‘makchisi «ile» unlidan keyin «-yla» bo‘lib birikadi va «birlikte» bilan birgalik-payt akademik bog‘lamasini hosil qiladi.",
+        "ruleNoteRu": "Послелог «ile» сливается как «-yla» и вместе с «birlikte» образует связку одновременности и немедленного следствия.",
+        "meaningUz": "nashr qilinishi bilan birga / nashr qilinishi bilanoq",
+        "meaningRu": "одновременно с публикацией / сразу вслед за публикацией"
+      }
+    ],
+    "challengePromptUz": "«Yangi standartlarning e’lon qilinishi bilan birga universitetlarda taqriz jarayonlari qayta ko‘rib chiqildi» gapiga mos to‘g‘ri shaklni tanlang:",
+    "challengePromptRu": "Выберите верную форму для предложения «Одновременно с публикацией новых стандартов в вузах были пересмотрены процедуры рецензирования»:",
+    "challengeStem": "Yeni ölçütlerin ___ üniversitelerde hakemlik süreçleri yeniden gözden geçirildi.",
+    "challengeOptions": [
+      "yayımlanmasıyla birlikte",
+      "yayımlanmasından birlikte",
+      "yayımlanmasıyle birlikte",
+      "yayımlanılmakla birlikte"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "«yayımlan-» (majhul) + «-ma» + «-sı» (3-shaxs egalik) + «-yla» (qalin unli uyg‘unligida vosita) + «birlikte» → «yayımlanmasıyla birlikte».",
+    "explanationRu": "«yayımlan-» (пассив) + «-ma» + «-sı» + «-yla» (твёрдая гармония) + «birlikte» → «yayımlanmasıyla birlikte»."
+  },
+  "speaking": {
+    "scenario": "Universitet ilmiy kengashida yoki magistratura seminarida tadqiqot metodologiyasi va sifat mezonlarini yuqori akademik bog‘lamalar bilan asoslash",
+    "scenarioRu": "Обоснование методологии исследования и критериев качества на учёном совете или магистерском семинаре с академическими связками C1",
+    "targetPhrase": "Bilimsel değerlendirme söz konusu olduğunda, yalnızca niceliksel çıktılara odaklanmaktan ziyade yöntemsel tutarlılığın sağlandığı ölçüde nitelikli sonuçlara ulaşılabileceği göz önüne alınmalıdır.",
+    "pronunciationGuide": "[bi-lim-SEL de-yer-len-dir-ME SÖZ ko-nu-su ol-du-un-DA · YAL-nız-ca ni-ce-lik-SEL çık-tı-la-RA o-dak-lan-mak-TAN zi-ya-DE · yön-tem-SEL tu-tar-lı-lı-ı-NIN sa:-lan-dı-I öl-çü-DE ni-te-lik-Lİ so-nuç-la-RA u-la-şı-la-bi-le-ce-Yİ göz ö-nü-NE a-lın-ma-LI-dır]",
+    "meaningUz": "Ilmiy baholash haqida gap ketganda, faqat miqdoriy ko‘rsatkichlarga diqqat qaratishdan ko‘ra metodologik izchillik ta’minlangan darajada sifatli natijalarga erishish mumkinligi hisobga olinishi lozim.",
+    "meaningRu": "Когда речь заходит о научной оценке, следует принимать во внимание, что качественные результаты достижимы не столько за счёт фокуса на количественных показателях, сколько в той мере, в какой обеспечена методологическая последовательность.",
+    "roleplayPromptTr": "Lisansüstü araştırmalarda yapay zekâ destekli tarama araçlarının hız sağlamasının yanı sıra akademik derinlik üzerindeki etkilerini nasıl değerlendiriyorsunuz?",
+    "roleplayPromptUz": "Magistratura-doktorantura tadqiqotlarida sun’iy intellekt asosidagi qidiruv vositalarining tezkorlik berishidan tashqari akademik chuqurlikka ta’sirini qanday baholaysiz?",
+    "roleplayPromptRu": "Как вы оцениваете влияние поисковых инструментов на базе ИИ на глубину аспирантских исследований, помимо выигрыша в скорости?",
+    "modelReplies": [
+      "Bu araçların kullanıma girmesiyle birlikte literatür taraması belirgin biçimde hızlandı; mamafih hız kazanmak pahasına kaynak metinleri yüzeysel okumak ciddi bir risk doğuruyor. Dolayısıyla bu sistemleri eleştirel yargının yerine koymaktan ziyade, araştırmacının inceleme alanını daraltan yardımcı bir araç olarak konumlandırmak gerekir.",
+      "Akademik özgünlük söz konusu olduğunda, teknolojik imkânlardan yalnızca özet çıkarmak suretiyle yararlanmak yeterli değildir. Araştırmacı, kuramsal çerçeveyi kendi süzgecinden geçirdiği ölçüde bu araçlar verimliliği artırır; binaenaleyh üniversiteler nezdinde açık etik ilkeler belirlenmelidir."
+    ],
+    "tipsUz": [
+      "«-masıyla birlikte» va «-dığı ölçüde» birikmalarida urg‘uni bog‘lamaning mantiqiy bo‘g‘inida saqlang va verguldan keyin qisqa akademik pauza qiling.",
+      "«binaenaleyh», «mamafih», «hilafına» kabi yuqori registr so‘zlarini bir nutqda 1–2 marta me’yorida qo‘llang — shunda nutq sun’iy emas, tabiiy va nufuzli eshitiladi."
+    ],
+    "tipsRu": [
+      "В конструкциях «-masıyla birlikte» и «-dığı ölçüde» выдерживайте короткую смысловую паузу после запятой, отделяя придаточный блок от главного сказуемого.",
+      "Употребляйте связки высокого регистра («binaenaleyh», «mamafih», «hilafına») дозированно — 1–2 раза за выступление, чтобы речь звучала авторитетно, а не тяжеловесно."
+    ]
+  },
+  "reading": {
+    "title": "Yükseköğretimde Çok Dilli Veri Tabanları ve Akademik Değerlendirme Ölçütlerinin Dönüşümü",
+    "titleRu": "Многоязычные базы данных в высшем образовании и трансформация критериев академической оценки",
+    "passageTr": "Son yirmi yılda açık erişimli çok dilli veri tabanlarının hızla yaygınlaşmasıyla birlikte, üniversitelerde bilimsel üretim ve akademik değerlendirme süreçleri köklü bir dönüşüm geçirmektedir. Geleneksel basılı kütüphane döneminden farklı olarak araştırmacılar artık saniyeler içinde binlerce makaleye ulaşabilmekte; ne var ki bilgiye erişim hızının artması, bilimsel niteliğin de aynı oranda yükseldiği anlamına gelmemektedir. Akademik liyakat ve kurumsal kalite söz konusu olduğunda, salt yayın sayısını artırmaktan ziyade araştırmanın kuramsal derinliğini, yöntemsel tutarlılığını ve toplumsal katkısını ölçen çok katmanlı ölçütlere ihtiyaç duyulduğu su götürmez bir gerçektir.\n\nUluslararası atıf dizinlerinin üniversite sıralamalarında belirleyici konum kazanmasının yanı sıra, pek çok yükseköğretim kurumu terfi ve teşvik yönergelerini münhasıran niceliksel göstergeler ekseninde şekillendirmeye yönelmiştir. Oysaki yalnızca belirli dergilerde kısa sürede makale yayımlamak pahasına uzun soluklu saha çalışmalarından vazgeçilmesi, bilhassa beşerî bilimler ve tarihî arşiv araştırmaları bakımından ciddi bir daralmaya yol açmaktadır. Uzun yıllar süren belge taraması ve filolojik çözümleme gerektiren bir çalışmanın birkaç ayda tamamlanan yüzeysel derlemelerle aynı kefeye konması, bilimsel üretimin doğası itibarıyla sağlıklı değildir; hâlbuki gerçek ilmî ilerleme, kılı kırk yaran sabırlı bir birikim marifetiyle mümkün olur.\n\nBu eleştirilerin dünya ölçeğinde yaygınlık kazanmasının akabinde, çeşitli bilim akademileri ve araştırma fonları değerlendirme politikalarını yeniden yapılandırma kararı almıştır. Yayımlanan güncel bildirgelere binaen, bir araştırmacının başarısının yalnızca dergi etki faktörüne indirgenmesinden öte, açık veri paylaşımı, disiplinler arası iş birliği, toplumsal erişim ve lisansüstü danışmanlık kalitesi gibi niteliksel unsurların da dikkate alınması benimsenmiştir. Bu yaklaşım çerçevesinde adayların, seçtikleri en önemli beş çalışmanın özgün değerini ve araştırma alanına getirdiği kalıcı yeniliği bizzat gerekçelendirmek suretiyle değerlendirme kurullarına sunmaları istenmektedir; dolayısıyla değerlendirme mekanizması mekanik bir puanlama cetvelinden ibaret olmaktan çıkıp anlamlı, şeffaf ve derinlikli bir uzman muhakemesine dönüşmektedir. Keza uluslararası konsorsiyumların önerdiği yeni ilkeler uyarınca, olumsuz ya da beklenmedik sonuçlar doğuran deneylerin de dürüstçe raporlanması teşvik edilmektedir.\n\nElbette yeni değerlendirme ölçütlerinin kâğıt üzerinde kabul edilmesine mukabil, uygulamada yerleşik alışkanlıkların bir gecede değişmesini beklemek gerçekçi değildir. Hakem kurulları ve atama jürileri nezdinde nesnellik kaygısının hâlâ güçlü olması hasebiyle, ölçülmesi kolay sayısal verilere yaslanma eğilimi bütünüyle ortadan kalkmış sayılmaz. Mamafih şeffaf değerlendirme rubriklerinin oluşturulması ve bağımsız hakem eğitimlerinin düzenli yürütülmesi koşuluyla, niteliksel değerlendirmelerin de yüksek bir güvenilirliğe ulaşabileceği son dönemdeki pilot uygulamalar ışığında kanıtlanmıştır. Ayrıca yeni verilerin eski kabullerin hilafına işaret ettiği durumlarda, bilim insanlarının sonuçları açıkça tartışabilmesi de kurumsal güvenin güçlendiği ölçüde kolaylaşmaktadır.\n\nEsasen yükseköğretim politikalarının temel amacı, akademisyenleri kısa vadeli sıralama yarışına sıkıştırmak değil, kalıcı bilgi üretimine imkân tanıyan özgür bir araştırma iklimi kurmaktır. Bu hedefler doğrultusunda üniversite yönetimlerinin, uluslararası standartlarla uyumlu olmasının yanında yerel dillerdeki nitelikli ilmî yayınları da desteklemesi büyük önem taşımaktadır; keza çok dilli akademik yayıncılık, kültürel mirasın ve bölgesel veri birikiminin küresel literatüre aktarılması açısından vazgeçilmezdir. Tüm bu etkenler göz önüne alındığında, nicelik ile nitelik arasında dengeli bir ölçüm sistemi kurulmadığı sürece sürdürülebilir akademik gelişimden söz etmek güçtür; binaenaleyh kurumsal reformların kademeli, katılımcı ve şeffaf bir takvim kapsamında hayata geçirilmesi gerekir. Velhasıl, akademik değerlendirme sistemleri yalnızca geçmiş performansı denetlemekten ziyade, geleceğin özgün bilimsel araştırmalarına yön veren stratejik bir pusula işlevi görmelidir.",
+    "question": {
+      "id": "q_tr_c1_06_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning asosiy tezisiga ko‘ra zamonaviy universitetlarda akademik baholash tizimlari qanday yo‘nalishda isloh qilinishi zarur?",
+      "textRu": "В каком направлении, согласно главному тезису текста, должны реформироваться системы академической оценки в современных университетах?",
+      "options": [
+        "Faqat nashrlar soni va jurnal impakt-faktoriga tayanishdan ko‘ra nazariy chuqurlik, metodologik izchillik, ochiq ma’lumotlar va mahalliy tillardagi sifatli ilmiy nashrlarni ham qamrab oluvchi muvozanatli baholash tizimiga o‘tilishi zarur",
+        "Xalqaro iqtibos indekslari va miqdoriy ko‘rsatkichlardan butunlay voz kechib, faqat gumanitar fanlar bo‘yicha bosma arxiv tadqiqotlari moliyalashtirilishi lozim",
+        "Raqamli ma’lumotlar bazalari tezlikni oshirgani sababli ilmiy maqolalarni baholashni to‘liq avtomatlashtirilgan ball jadvaliga topshirish eng xolis yechimdir",
+        "Magistratura va doktorantura kengashlarida nomzodlarning barcha nashrlari emas, faqat oxirgi bir yilda yozilgan eng qisqa maqolalari ko‘rib chiqilishi kerak"
+      ],
+      "correctIndex": 0,
+      "explanation": "Matn davomida «salt yayın sayısını artırmaktan ziyade ... çok katmanlı ölçütlere ihtiyaç duyulduğu», «nicelik ile nitelik arasında dengeli bir ölçüm sistemi», «açık veri paylaşımı» va «yerel dillerdeki nitelikli ilmî yayınları da desteklemesi» asosiy tezis sifatida himoya qilingan.",
+      "explanationRu": "В тексте отстаивается переход от чисто количественных показателей к сбалансированной многоуровневой системе оценки, включающей теоретическую глубину, методологическую строгость, открытые данные и поддержку качественных публикаций на национальных языках.",
+      "explanations": [
+        "To‘g‘ri! 1-, 3- va 5-xatboshilardagi barcha asosiy dalillar aynan shu muvozanatli islohot tezisiga xizmat qiladi.",
+        "Muallif miqdoriy ko‘rsatkichlardan butkul voz kechishni emas, miqdor va sifat o‘rtasida muvozanat («nicelik ile nitelik arasında dengeli bir ölçüm sistemi») o‘rnatishni taklif etadi.",
+        "3-xatboshida mexanik ball jadvalidan («mekanik bir puanlama cetvelinden ibaret olmaktan çıkıp») mutaxassis mulohazasiga o‘tish olqishlangan.",
+        "Nomzodlardan oxirgi bir yildagi qisqa maqolalar emas, eng muhim beshta tadqiqotining original qiymatini asoslab berishi so‘ralishi aytilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_06_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "4-xatboshida yangi sifat mezonlarining amaliyotga tatbiq etilishi borasida muallif qanday ziddiyat va shartni ko‘rsatadi?",
+        "textRu": "Какое противоречие и какое условие указывает автор в четвёртом абзаце относительно внедрения новых качественных критериев на практике?",
+        "options": [
+          "Yangi mezonlar qog‘ozda qabul qilinganiga qaramay, komissiyalar nazarida xolislik xavotiri sababli sonli ko‘rsatkichlarga tayanish odati hali yo‘qolmagan; biroq shaffof rubrikalar va muntazam hakam treninglari sharti bilan sifat bahosi ham yuqori ishonchlilikka erisha oladi",
+          "Yangi mezonlar qabul qilinishi bilanoq barcha universitet komissiyalari sonli ko‘rsatkichlarni bekor qilgan va hech qanday treningga ehtiyoj qolmagan",
+          "Pilot sinovlar sifat bahosining ishonchsiz ekanini isbotlagani uchun akademiyalar yana faqat jurnal impakt-faktoriga qaytgan",
+          "Yangi ma’lumotlar eski qarashlarga zid chiqqanda tadqiqotchilar natijalarni yashirishi shartligi ta’kidlangan"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida «kâğıt üzerinde kabul edilmesine mukabil ... sayısal verilere yaslanma eğilimi bütünüyle ortadan kalkmış sayılmaz. Mamafih şeffaf değerlendirme rubriklerinin oluşturulması ve bağımsız hakem eğitimlerinin düzenli yürütülmesi koşuluyla ... yüksek bir güvenilirliğe ulaşabileceği ... kanıtlanmıştır» deyilgan.",
+        "explanationRu": "В четвёртом абзаце противопоставлены принятие новых критериев на бумаге и живучая привычка к цифрам, после чего с союзом «mamafih ... koşuluyla» названо условие: прозрачные рубрики и регулярное обучение рецензентов.",
+        "explanations": [
+          "To‘g‘ri! «-mesine mukabil» (ziddiyat) va «mamafih ... koşuluyla» (shart) bog‘lamalari orqali berilgan mantiq to‘liq aks etgan.",
+          "Matnda odatlarning bir kechada o‘zgarishini kutish real emasligi aniq yozilgan.",
+          "Aksincha, pilot sinovlar sifatli baholash yuqori ishonchlilikka erisha olishini isbotlagan.",
+          "Aksincha, ishonch kuchaygan darajada olimlar ziddiyatli natijalarni ochiq muhokama qila olishi aytilgan."
+        ]
+      },
+      {
+        "id": "q_tr_c1_06_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "2-xatboshidagi «yalnızca belirli dergilerde kısa sürede makale yayımlamak pahasına uzun soluklu saha çalışmalarından vazgeçilmesi» iborasida «-mak pahasına» bog‘lamasi qanday ma’no nozikligini yuklaydi?",
+        "textRu": "Какой смысловой оттенок придаёт связка «-mak pahasına» во фразе из второго абзаца «yalnızca belirli dergilerde kısa sürede makale yayımlamak pahasına uzun soluklu saha çalışmalarından vazgeçilmesi»?",
+        "options": [
+          "Qisqa muddatda maqola chiqarish maqsadi yo‘lida qimmatli va uzoq muddatli dala tadqiqotlarini qurbon qilish (salbiy narx/zarar hisobiga erishish)",
+          "Uzoq muddatli dala tadqiqotlari arzonroq bo‘lgani uchun qisqa maqolalar bilan bir vaqtda olib borilishi",
+          "Muayyan jurnallarda maqola chiqarish uchun moliyaviy to‘lov miqdorining oshib ketishi",
+          "Dala tadqiqotlari tugagandan darhol so‘ng maqola avtomatik ravishda chop etilishi"
+        ],
+        "correctIndex": 0,
+        "explanation": "«-mak pahasına» akademik turk tilida bir maqsadga erishish yo‘lida boshqa qimmatli narsani qurbon qilish yoki og‘ir zarar ko‘rish («... evaziga bo‘lsa ham») ma’nosini beradi.",
+        "explanationRu": "Связка «-mak pahasına» выражает достижение цели высокой, нежелательной ценой — в ущерб чему-то более ценному (долгосрочным полевым исследованиям).",
+        "explanations": [
+          "To‘g‘ri! «-mak pahasına» bu yerda qisqa muddatli nashr uchun chuqur tadqiqotdan voz kechishdek salbiy qurbonlikni bildiradi.",
+          "Bu yerda bir vaqtdalik (-masıyla birlikte) emas, bir narsani boshqasi yo‘lida qurbon qilish ma’nosi bor.",
+          "«pahasına» bu yerda moddiy narx emas, ko‘chma ma’nodagi «qurbonlik/evaziga» bog‘lamasidir.",
+          "Ketma-ketlikni «-masının akabinde» bildiradi, «-mak pahasına» emas."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_06_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "Akademik ustuvorlik bog‘lamasini («... ga tayanishdan ko‘ra») hosil qilish uchun «dayanmak» fe’lini «-maktan ziyade» qolipida bo‘shliqqa yozing:",
+      "textRu": "Поставьте глагол «dayanmak» в академическую конструкцию предпочтения «-maktan ziyade» («не столько опираться на..., сколько...»):",
+      "blankTemplate": "Bilimsel değerlendirmede yalnızca sayısal göstergelere ___, çalışmanın özgün kuramsal katkısını ölçmek gerekir.",
+      "acceptedAnswers": [
+        "dayanmaktan ziyade",
+        "Dayanmaktan ziyade"
+      ],
+      "explanation": "«dayanmak» infinitiviga jarangsiz «k» dan keyin chiqish kelishigi «-tan» va «ziyade» qo‘shiladi: «dayanmaktan ziyade» («tayanishdan ko‘ra»).",
+      "explanationRu": "К инфинитиву «dayanmak» после глухой «k» присоединяется исходный падеж «-tan» + «ziyade»: «dayanmaktan ziyade».",
+      "wrongFeedback": "«dayanmak» fe’liga jarangsiz undosh uyg‘unligida «-tan» va «ziyade» so‘zini qo‘shing: dayanmaktan ziyade.",
+      "wrongFeedbackRu": "Присоедините к «dayanmak» исходный падеж «-tan» и слово «ziyade»: dayanmaktan ziyade."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_06_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "Kamida 200 so‘zlik C1 akademik tahliliy esse («Dijital Çağda Akademik Araştırma Kalitesi ve Disiplinler Arası İş Birliği») yozing. Quyidagi 4 talabni bajaring: 1) Kamida oltita dars bog‘lamasi va ko‘makchisini («-maktan ziyade», «-masıyla birlikte», «-dığı ölçüde», «söz konusu olduğunda», «-ması bakımından/açısından», «-mak pahasına», «-masına mukabil», «doğrultusunda», «ışığında», «nezdinde», «binaenaleyh», «mamafih») tabiiy va to‘g‘ri kelishik boshqaruvida qo‘llang; 2) Raqamli tezkorlik va ilmiy chuqurlik o‘rtasidagi ziddiyatni diplomatik yumshatish bilan tahlil qiling; 3) Kamida bitta SOMBAHÇEMİ bog‘lovchisi («oysaki», «hâlbuki», «mademki») va TDK nuqtali vergul (;) ishoratini to‘g‘ri ishlating; 4) Yakunda amaliy taklif bilan aniq xulosa bering.",
+      "textRu": "Напишите академическое аналитическое эссе уровня C1 объёмом не менее 200 слов («Dijital Çağda Akademik Araştırma Kalitesi ve Disiplinler Arası İş Birliği»). Выполните 4 требования: 1) естественно и с точным падежным управлением употребите минимум шесть связок урока («-maktan ziyade», «-masıyla birlikte», «-dığı ölçüde», «söz konusu olduğunda», «-mak pahasına», «-masına mukabil», «ışığında», «nezdinde», «binaenaleyh», «mamafih»); 2) дипломатично проанализируйте баланс скорости и глубины исследований; 3) верно используйте хотя бы один союз SOMBAHÇEMİ и точку с запятой (;) по правилам TDK; 4) сформулируйте практический вывод.",
+      "contextSnippet": "Qolip: Dijital veri tabanlarının yaygınlaşmasıyla birlikte... | Akademik nitelik söz konusu olduğunda, yalnızca ...-maktan ziyade... | Oysaki hız kazanmak pahasına... | Mamafih ... koşuluyla... | Binaenaleyh ... doğrultusunda...",
+      "sampleResponse": "Dijital arşivlerin ve çok dilli veri tabanlarının hızla yaygınlaşmasıyla birlikte, yükseköğretim kurumlarında bilgiye erişim biçimleri kökten değişmiştir. Bu gelişmenin araştırma sürelerini kısaltmasının yanı sıra farklı coğrafyalardaki akademisyenleri ortak projelerde buluşturması, küresel bilim üretimi bakımından son derece değerlidir. Ne var ki kalıcı bilimsel katkı söz konusu olduğunda, salt veri toplama hızını artırmaktan ziyade kuramsal derinliği ve yöntemsel tutarlılığı koruyabilmek temel ölçüt olarak öne çıkmaktadır.\n\nGünümüzde pek çok genç araştırmacı, yayın sayılarını kısa sürede yükseltmek pahasına uzun soluklu kaynak incelemelerini geri plana itme baskısıyla karşılaşmaktadır. Oysaki bir çalışmanın bilim dünyası nezdinde kalıcı bir itibar kazanması, dergi sıralamalarına hızlıca girmesinden öte özgün bir sorunu titizlikle çözümleyebildiği ölçüde mümkün olur. Niceliksel göstergelerin idari kararları kolaylaştırmasına mukabil, tek boyutlu ölçüm sistemlerinin bilhassa beşerî bilimler ve disiplinler arası projeler açısından ciddi bir daralmaya yol açtığı güncel raporlar ışığında açıkça görülmektedir.\n\nMamafih dijital araçların sunduğu imkânları bütünüyle dışlamak da rasyonel bir tutum değildir; şeffaf etik yönergelerin benimsenmesi ve eleştirel okuma eğitiminin güçlendirilmesi koşuluyla teknoloji, akademik niteliği zayıflatmak yerine destekleyici bir işlev üstlenebilir. Örneğin araştırmacılar, dijital tarama araçları marifetiyle geniş literatürü hızla haritalandırdıktan sonra temel metinleri derinlemesine çözümlemek suretiyle hem zamandan tasarruf edebilir hem de ilmî özeni sürdürebilirler. Binaenaleyh üniversite yönetimleri, uluslararası standartlar doğrultusunda çok katmanlı değerlendirme rubrikleri geliştirmeli ve genç bilim insanlarına aceleci üretim yerine nitelikli sentez yapabilecekleri bir araştırma iklimi sunmalıdır.",
+      "rubricCriteria": [
+        {
+          "id": "c1_06_w_c1",
+          "labelUz": "Kamida 200 ta turkcha so‘z hamda muammo → qarama-qarshilik tahlili → shartli muvozanat → strategik xulosa tuzilmasi",
+          "labelRu": "Не менее 200 турецких слов и чёткая структура: проблема → анализ противоречия → баланс → стратегический вывод"
+        },
+        {
+          "id": "c1_06_w_c2",
+          "labelUz": "Kamida 6 ta C1 akademik bog‘lama va ko‘makchi to‘g‘ri kelishik boshqaruvida qo‘llangan",
+          "labelRu": "Корректно и с верным управлением применены минимум 6 академических связок и послелогов C1"
+        },
+        {
+          "id": "c1_06_w_c3",
+          "labelUz": "TDK imlosi (SOMBAHÇEMİ, sirkumfleks â/î/û, nuqtali vergul ;) va xolis akademik registrga to‘liq rioya qilingan",
+          "labelRu": "Соблюдены орфография TDK (SOMBAHÇEMİ, циркумфлекс, точка с запятой) и объективный академический регистр"
+        },
+        {
+          "id": "c1_06_w_c4",
+          "labelUz": "O‘zbekcha kalkalarsiz (-maktan fazla, -mak pahasında kabi xatolarsiz) tabiiy C1 sintaksis",
+          "labelRu": "Естественный синтаксис C1 без узбекских калек"
+        }
+      ],
+      "explanation": "Namunaviy C1 esseda «-masıyla birlikte», «-masının yanı sıra», «söz konusu olduğunda», «-maktan ziyade», «-mak pahasına», «nezdinde», «-maktan öte», «-dığı ölçüde», «-masına mukabil», «ışığında», «mamafih», «-ması koşuluyla», «marifetiyle», «-mak suretiyle», «binaenaleyh» va «doğrultusunda» bog‘lamalari TDK aniqligida birlashtirilgan.",
+      "explanationRu": "В образцовом эссе C1 органично объединены целевые академические связки, послелоги и нормы орфографии TDK."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_06_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek tadqiqotchi «Tezkor natija olish evaziga chuqurlikni yo‘qotishdan ko‘ra, ilmiy ishonchlilik masalasiga kelganda sinchkov bo‘lish lozim» gapida akademik bog‘lamalarni o‘zbekchadan kalka qilib xato yozdi. To‘g‘ri C1 turkcha gapni tanlang:",
+      "textRu": "Исследователь допустил кальки с узбекского и стилевые ошибки в академических связках. Выберите грамматически безупречный турецкий вариант уровня C1:",
+      "sentenceWithError": "Hızlı sonuç almak pahasında derinliği kaybetmekten fazla, bilimsel güvenilirlik söz konusu olunca titiz davranmak gerekir.",
+      "options": [
+        "Hızlı sonuç almak pahasında derinliği kaybetmekten ziyade, bilimsel güvenilirlik söz konusu olduğunda titiz davranmak gerekir.",
+        "Hızlı sonuç almak pahasına derinliği kaybetmekten ziyade, bilimsel güvenilirlik söz konusu olduğunda titiz davranmak gerekir.",
+        "Hızlı sonuç almak pahasına derinliği kaybetmekten fazla, bilimsel güvenilirlik söz konusu olduğundan titiz davranmak gerekir.",
+        "Hızlı sonuç alması pahasına derinliği kaybetmekten öte, bilimsel güvenilirlik söz konusu olmasından titiz davranmak gerekir."
+      ],
+      "correctIndex": 1,
+      "explanation": "«... evaziga» bog‘lamasi doimo jo‘nalish kelishigida «-mak pahasına» («pahasında» emas!), «...-ishdan ko‘ra» esa «-maktan ziyade» («-maktan fazla» emas!) bo‘ladi; akademik mavzu fokusida esa «söz konusu olduğunda» qo‘llanadi.",
+      "explanationRu": "Оборот «ценой чего-либо» всегда требует дательного падежа («-mak pahasına»), предпочтение выражается через «-maktan ziyade», а академический фокус темы — через «söz konusu olduğunda».",
+      "explanations": [
+        "«pahasında» xato — bu qolip faqat jo‘nalish kelishigida «-mak pahasına» shaklida keladi.",
+        "To‘g‘ri! «-mak pahasına», «-maktan ziyade» va «söz konusu olduğunda» uchalasi ham C1 me’yoriga to‘liq mos.",
+        "«-maktan fazla» o‘zbekcha kalka bo‘lib, «söz konusu olduğundan» esa «gap ketganda» emas, sabab ma’nosini berib qoladi.",
+        "«alması pahasına» va «söz konusu olmasından» sintaktik jihatdan noto‘g‘ri tuzilgan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_06_001",
+      "lemma": "-masıyla birlikte",
+      "pos": "ifade",
+      "uz": "...-ishi bilan birga, ...-ishi ortidanoq bir vaqtda",
+      "ru": "одновременно с тем как, по мере того как, вместе с",
+      "exampleTr": "Yapay zekâ araçlarının akademik yayımcılığa entegre olmasıyla birlikte özgünlük ölçütleri yeniden tanımlanmıştır.",
+      "exampleUz": "Sun’iy intellekt vositalarining akademik nashriyotga integratsiya qilinishi bilan birga o‘ziga xoslik mezonlari qayta belgilandi.",
+      "exampleRu": "Одновременно с интеграцией инструментов искусственного интеллекта в академическое издательство были пересмотрены критерии оригинальности.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_002",
+      "lemma": "söz konusu olduğunda",
+      "pos": "ifade",
+      "uz": "gap ... haqida ketganda, ... masalasiga kelganda",
+      "ru": "когда речь заходит о, в том что касается",
+      "exampleTr": "Kamusal sağlık politikaları söz konusu olduğunda bilimsel verilerin şeffaf biçimde paylaşılması zorunludur.",
+      "exampleUz": "Jamoat salomatligi siyosati masalasiga kelganda ilmiy ma’lumotlarni shaffof tarzda ulashish majburiydir.",
+      "exampleRu": "Когда речь заходит о политике общественного здравоохранения, прозрачный обмен научными данными обязателен.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_003",
+      "lemma": "-dığı oranda",
+      "pos": "ifade",
+      "uz": "... darajada, ... nisbatda",
+      "ru": "в той степени в какой, пропорционально тому как",
+      "exampleTr": "Bir araştırma modeli yerel bağlama uyarlandığı oranda sahada güvenilir sonuçlar üretir.",
+      "exampleUz": "Tadqiqot modeli mahalliy kontekstga moslashtirilgan darajada amaliyotda ishonchli natijalar beradi.",
+      "exampleRu": "Исследовательская модель даёт надёжные полевые результаты в той степени, в какой она адаптирована к местному контексту.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_004",
+      "lemma": "-ması bakımından",
+      "pos": "ifade",
+      "uz": "...-ishi nuqtayi nazaridan, ...-ishi jihatidan",
+      "ru": "с точки зрения того что, в отношении",
+      "exampleTr": "Bu çalışma, farklı disiplinlerin yöntemlerini bir araya getirmesi bakımından alanda öncü bir nitelik taşımaktadır.",
+      "exampleUz": "Ushbu tadqiqot turli fanlarning metodlarini birlashtirishi jihatidan sohada kashshof ahamiyatga ega.",
+      "exampleRu": "Данная работа носит новаторский характер в этой области с точки зрения объединения методов разных дисциплин.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_005",
+      "lemma": "-ması açısından",
+      "pos": "ifade",
+      "uz": "...-ishi jihatidan, ...-ishi nuqtayi nazaridan",
+      "ru": "в плане того что, с позиции",
+      "exampleTr": "Veri setinin on yıllık bir dönemi kapsaması açısından ulaşılan eğilimler istatistiksel olarak güçlüdür.",
+      "exampleUz": "Ma’lumotlar to‘plami o‘n yillik davrni qamrab olishi nuqtayi nazaridan aniqlangan tendensiyalar statistik jihatdan kuchlidir.",
+      "exampleRu": "С точки зрения того, что массив данных охватывает десятилетний период, выявленные тенденции статистически убедительны.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_006",
+      "lemma": "-ması bağlamında",
+      "pos": "ifade",
+      "uz": "...-ishi kontekstida, ...-ishi doirasida",
+      "ru": "в контексте того что",
+      "exampleTr": "Kent merkezlerinin hızla dönüşmesi bağlamında tarihî dokunun korunması acil bir tartışma başlığına dönüşmüştür.",
+      "exampleUz": "Shahar markazlarining tez sur’atda o‘zgarishi kontekstida tarixiy muhitni asrash dolzarb muhokama mavzusiga aylandi.",
+      "exampleRu": "В контексте стремительной трансформации городских центров сохранение исторической среды стало острой темой обсуждения.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_007",
+      "lemma": "-ması itibarıyla",
+      "pos": "ifade",
+      "uz": "...-ishi e’tibori bilan, ...-ishi holatiga ko‘ra",
+      "ru": "поскольку, в силу того что, по своему характеру",
+      "exampleTr": "Tasarlanan deneyin tekrarlanabilir olması itibarıyla diğer laboratuvarlarca sınanması mümkündür.",
+      "exampleUz": "Loyihalangan tajriba takrorlanuvchan bo‘lishi e’tibori bilan boshqa laboratoriyalar tomonidan sinovdan o‘tkazilishi mumkin.",
+      "exampleRu": "В силу воспроизводимости разработанного эксперимента его можно проверить в других лабораториях.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_008",
+      "lemma": "-ması koşuluyla",
+      "pos": "ifade",
+      "uz": "...-ishi sharti bilan",
+      "ru": "при условии что",
+      "exampleTr": "Katılımcıların kimlik bilgilerinin anonimleştirilmesi koşuluyla ham görüşme kayıtları araştırmacılara açılacaktır.",
+      "exampleUz": "Ishtirokchilarning shaxsiy ma’lumotlari anonimlashtirilishi sharti bilan xom suhbat yozuvlari tadqiqotchilarga ochiladi.",
+      "exampleRu": "Исходные записи интервью будут открыты для исследователей при условии анонимизации личных данных участников.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_009",
+      "lemma": "-ması şartıyla",
+      "pos": "ifade",
+      "uz": "...-ishi sharti bilan, ...-gan taqdirdagina",
+      "ru": "при обязательном условии что",
+      "exampleTr": "Etik kurul onayının önceden alınması şartıyla saha gözlemleri gelecek dönem başlatılabilir.",
+      "exampleUz": "Etika qo‘mitasi ruxsati oldindan olinishi sharti bilan dala kuzatuvlari kelasi semestrda boshlanishi mumkin.",
+      "exampleRu": "Полевые наблюдения могут начаться в следующем семестре при условии предварительного одобрения этического комитета.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_010",
+      "lemma": "-ması mukabilinde",
+      "pos": "ifade",
+      "uz": "...-ishi evaziga, ...-ishiga javoban",
+      "ru": "взамен того что, в обмен на то что",
+      "exampleTr": "Kurumların ortak veri havuzuna erişim sağlaması mukabilinde yıllık şeffaflık raporu yayımlaması beklenir.",
+      "exampleUz": "Muassasalarning umumiy ma’lumotlar bazasiga kirish huquqini olishi evaziga yillik shaffoflik hisobotini e’lon qilishi kutiladi.",
+      "exampleRu": "Взамен получения доступа к общему банку данных от учреждений ожидается публикация ежегодного отчёта о прозрачности.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_011",
+      "lemma": "-masının akabinde",
+      "pos": "ifade",
+      "uz": "...-ishidan darhol so‘ng, ketidanoq",
+      "ru": "непосредственно вслед за тем как, сразу после того как",
+      "exampleTr": "Anket sonuçlarının yayımlanmasının akabinde belediye meclisi ulaşım planını yeniden değerlendirmeye aldı.",
+      "exampleUz": "So‘rovnoma natijalari e’lon qilinishidan darhol so‘ng shahar kengashi transport rejasini qayta ko‘rib chiqishga kirishdi.",
+      "exampleRu": "Сразу после публикации результатов опроса муниципальный совет приступил к пересмотру транспортного плана.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_012",
+      "lemma": "-masının ardından",
+      "pos": "ifade",
+      "uz": "...-ishining ortidan, ...-ishidan keyin",
+      "ru": "вслед за тем как, после того как",
+      "exampleTr": "Pilot uygulamanın tamamlanmasının ardından ölçek maddelerindeki anlam belirsizlikleri giderildi.",
+      "exampleUz": "Sinov bosqichi yakunlanganidan so‘ng shkaladagi bandlarning ma’no noaniqliklari bartaraf etildi.",
+      "exampleRu": "После завершения пилотного этапа были устранены смысловые неясности в пунктах шкалы.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_013",
+      "lemma": "-masının yanı sıra",
+      "pos": "ifade",
+      "uz": "...-ishidan tashqari, ...-ishi bilan bir qatorda",
+      "ru": "наряду с тем что, помимо того что",
+      "exampleTr": "Makalenin kavramsal açıdan tutarlı olmasının yanı sıra görsel verilerle desteklenmesi de okunabilirliği artırmaktadır.",
+      "exampleUz": "Maqolaning konseptual jihatdan izchil bo‘lishi bilan bir qatorda vizual ma’lumotlar bilan boyitilishi ham o‘qilishini osonlashtiradi.",
+      "exampleRu": "Наряду с концептуальной последовательностью статьи её подкрепление визуальными данными также повышает читаемость.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_014",
+      "lemma": "-masına binaen",
+      "pos": "ifade",
+      "uz": "...-ishiga binoan, ...-ishiga asoslanib",
+      "ru": "на основании того что, в соответствии с тем что",
+      "exampleTr": "Danışma kurulunun değişiklik önerilerini onaylamasına binaen yeni müfredat taslağı senatoya sunuldu.",
+      "exampleUz": "Maslahat kengashi o‘zgartirish takliflarini ma’qullaganiga binoan yangi o‘quv dasturi loyihasi senatga taqdim etildi.",
+      "exampleRu": "На основании одобрения консультативным советом предложенных изменений проект новой учебной программы был представлен сенату.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_015",
+      "lemma": "-masına istinaden",
+      "pos": "ifade",
+      "uz": "...-ishiga tayanib, ...-ishiga asoslanib",
+      "ru": "опираясь на то что, исходя из того что",
+      "exampleTr": "Önceki araştırmaların benzer örüntüler ortaya koymasına istinaden bu değişken modele dâhil edilmiştir.",
+      "exampleUz": "Avvalgi tadqiqotlar o‘xshash qonuniyatlarni ko‘rsatganiga tayanib ushbu o‘zgaruvchi modelga kiritildi.",
+      "exampleRu": "Опираясь на то, что предыдущие исследования выявили схожие закономерности, эта переменная была включена в модель.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_016",
+      "lemma": "-masına mukabil",
+      "pos": "ifade",
+      "uz": "...-ishiga qarshi o‘laroq, ...-ishiga qaramay",
+      "ru": "в противовес тому что, несмотря на то что",
+      "exampleTr": "Kısa vadede maliyetlerin yükselmesine mukabil uzun vadede enerji verimliliği belirgin biçimde artmaktadır.",
+      "exampleUz": "Qisqa muddatda xarajatlar oshishiga qarshi o‘laroq uzoq muddatda energiya samaradorligi sezilarli darajada ortmoqda.",
+      "exampleRu": "В противовес росту затрат в краткосрочной перспективе энергоэффективность в долгосрочной перспективе заметно возрастает.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_017",
+      "lemma": "-masını müteakip",
+      "pos": "ifade",
+      "uz": "...-ishidan keyin, ...-ishini ta’qib etgan holda",
+      "ru": "вслед за тем как, по завершении",
+      "exampleTr": "Yönetmeliğin Resmî Gazete'de yayımlanmasını müteakip tüm üniversiteler uygulama takvimini duyurdu.",
+      "exampleUz": "Nizom rasmiy gazetada e’lon qilinganidan so‘ng barcha universitetlar tatbiq jadvalini e’lon qildi.",
+      "exampleRu": "Вслед за публикацией регламента в официальном вестнике все университеты объявили график его внедрения.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_018",
+      "lemma": "-ması hasebiyle",
+      "pos": "ifade",
+      "uz": "...-ishi sababli, ...-ishi munosabati bilan",
+      "ru": "ввиду того что, по причине того что",
+      "exampleTr": "Arşiv belgelerinin kısmen tahrip olmuş olması hasebiyle bazı tarihsel boşluklar ikincil kaynaklarla tamamlandı.",
+      "exampleUz": "Arxiv hujjatlarining qisman zararlanganligi sababli ayrim tarixiy bo‘shliqlar ikkilamchi manbalar bilan to‘ldirildi.",
+      "exampleRu": "Ввиду частичной порчи архивных документов некоторые исторические пробелы были восполнены за счёт вторичных источников.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_019",
+      "lemma": "-ması dolayısıyla",
+      "pos": "ifade",
+      "uz": "...-ishi tufayli, ...-ishi munosabati bilan",
+      "ru": "вследствие того что, в связи с тем что",
+      "exampleTr": "Örneklemin yalnızca büyükşehirlerden seçilmesi dolayısıyla kırsal eğilimlere ilişkin kesin yargıya varılamaz.",
+      "exampleUz": "Tanlanmaning faqat yirik shaharlardan olinganligi tufayli qishloq hududlaridagi tendensiyalar haqida qat’iy hukm chiqarib bo‘lmaydi.",
+      "exampleRu": "Вследствие того, что выборка была сформирована только из мегаполисов, нельзя делать категоричных выводов о сельских тенденциях.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_020",
+      "lemma": "-ması vesilesiyle",
+      "pos": "ifade",
+      "uz": "...-ishi munosabati bilan, ...-ishi orqali",
+      "ru": "по случаю того что, благодаря тому что",
+      "exampleTr": "Uluslararası sempozyumun Ankara'da düzenlenmesi vesilesiyle farklı ülkelerden dil bilimciler ortak projeler başlattı.",
+      "exampleUz": "Xalqaro simpoziumning Anqarada o‘tkazilishi munosabati bilan turli mamlakatlardan kelgan tilshunoslar qo‘shma loyihalarni boshladilar.",
+      "exampleRu": "По случаю проведения международного симпозиума в Анкаре лингвисты из разных стран запустили совместные проекты.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_021",
+      "lemma": "-ması suretiyle",
+      "pos": "ifade",
+      "uz": "...-ish yo‘li bilan, ...-ishi orqali",
+      "ru": "посредством того что, путём",
+      "exampleTr": "Farklı yaş gruplarının karşılaştırılması suretiyle dil değişiminin kuşaklar arası hızı ölçülmüştür.",
+      "exampleUz": "Turli yosh guruhlarini taqqoslash yo‘li bilan til o‘zgarishining avlodlararo sur’ati o‘lchandi.",
+      "exampleRu": "Путём сопоставления разных возрастных групп была измерена межпоколенческая скорость языковых изменений.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_022",
+      "lemma": "-mak suretiyle",
+      "pos": "ifade",
+      "uz": "... qilish yo‘li bilan, ... orqali",
+      "ru": "путём (выполнения действия), посредством",
+      "exampleTr": "Araştırmacılar tüm kayıtları çift kodlamaya tabi tutmak suretiyle değerlendirici güvenirliğini yükselttiler.",
+      "exampleUz": "Tadqiqotchilar barcha yozuvlarni ikki karra kodlashdan o‘tkazish yo‘li bilan baholovchi ishonchliligini oshirdilar.",
+      "exampleRu": "Исследователи повысили надёжность оценивания путём двойного кодирования всех записей.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_023",
+      "lemma": "-mak pahasına",
+      "pos": "ifade",
+      "uz": "... evaziga bo‘lsa ham, ...-ishni qurbon qilish hisobiga",
+      "ru": "ценой того чтобы, даже в ущерб",
+      "exampleTr": "Hızlı sonuç alma uğruna yöntemsel titizlikten ödün vermek pahasına örneklem küçültülmemelidir.",
+      "exampleUz": "Tez natija olish yo‘lida metodik puxtalikdan voz kechish evaziga tanlanma hajmi kichraytirilmasligi kerak.",
+      "exampleRu": "Не следует уменьшать выборку ценой отказа от методологической строгости ради быстрого получения результата.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_024",
+      "lemma": "-maktan öte",
+      "pos": "ifade",
+      "uz": "...-ishdan ham ortiq, ...-ishdan narida",
+      "ru": "более чем, выходя за рамки простого",
+      "exampleTr": "Niteliksel değerlendirme yalnızca sayısal puan vermekten öte öğrenme sürecinin derinliğini görünür kılar.",
+      "exampleUz": "Sifat jihatidan baholash shunchaki raqamli ball qo‘yishdan ham ortiq, o‘rganish jarayonining chuqurligini ko‘rsatib beradi.",
+      "exampleRu": "Качественное оценивание выходит за рамки простого выставления баллов и делает видимой глубину учебного процесса.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_025",
+      "lemma": "-maktan ibaret",
+      "pos": "ifade",
+      "uz": "faqat ...-ishdan iborat",
+      "ru": "состоящий исключительно из, сводящийся лишь к",
+      "exampleTr": "Literatür sentezi önceki makaleleri art arda özetlemekten ibaret değildir; kavramsal bir tartışma kurmayı gerektirir.",
+      "exampleUz": "Adabiyotlar sintezi avvalgi maqolalarni ketma-ket qisqartirib bayon qilishdan iborat emas; u konseptual munozara qurishni talab qiladi.",
+      "exampleRu": "Синтез литературы не сводится лишь к последовательному пересказу прежних статей; он требует выстраивания концептуальной дискуссии.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_026",
+      "lemma": "-dığı varsayıldığında",
+      "pos": "ifade",
+      "uz": "... deb faraz qilinganda",
+      "ru": "при допущении что, если предположить что",
+      "exampleTr": "Diğer makroekonomik değişkenlerin sabit kaldığı varsayıldığında faiz artışının talebi yavaşlatması beklenir.",
+      "exampleUz": "Boshqa makroiqtisodiy o‘zgaruvchilar barqaror qoladi deb faraz qilinganda foiz stavkasi oshishi talabni sekinlashtirishi kutiladi.",
+      "exampleRu": "При допущении, что остальные макроэкономические переменные остаются неизменными, повышение процентной ставки должно замедлить спрос.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_027",
+      "lemma": "-dığı göz önüne alındığında",
+      "pos": "ifade",
+      "uz": "... ekanligi hisobga olinganda",
+      "ru": "с учётом того что, принимая во внимание что",
+      "exampleTr": "Kentsel nüfusun önümüzdeki yirmi yılda daha da artacağı göz önüne alındığında sürdürülebilir ulaşım zorunluluktur.",
+      "exampleUz": "Shahar aholisi kelgusi yigirma yilda yanada ko‘payishi hisobga olinganda barqaror transport zaruratdir.",
+      "exampleRu": "С учётом того, что городское население ещё больше вырастет в ближайшие двадцать лет, устойчивый транспорт является необходимостью.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_028",
+      "lemma": "dikkate alındığında",
+      "pos": "ifade",
+      "uz": "e’tiborga olinganda, inobatga olinganda",
+      "ru": "если принять во внимание, с учётом",
+      "exampleTr": "Bölgesel gelir dağılımındaki eşitsizlikler dikkate alındığında tek tip bir eğitim politikası yeterli olmayacaktır.",
+      "exampleUz": "Mintaqaviy daromad taqsimotidagi tengsizliklar e’tiborga olinganda bir xil qolipdagi ta’lim siyosati yetarli bo‘lmaydi.",
+      "exampleRu": "Если принять во внимание неравенство в региональном распределении доходов, единообразная образовательная политика окажется недостаточной.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_029",
+      "lemma": "bağlamında",
+      "pos": "edat",
+      "uz": "kontekstida, doirasida",
+      "ru": "в контексте, в рамках",
+      "exampleTr": "Dijital okuryazarlık kavramı son yıllarda yalnızca teknik beceri değil eleştirel yurttaşlık bağlamında ele alınmaktadır.",
+      "exampleUz": "Raqamli savodxonlik tushunchasi so‘nggi yillarda nafaqat texnik ko‘nikma, balki tanqidiy fuqarolik kontekstida ko‘rib chiqilmoqda.",
+      "exampleRu": "Понятие цифровой грамотности в последние годы рассматривается не только как технический навык, но и в контексте критического гражданства.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_030",
+      "lemma": "doğrultusunda",
+      "pos": "edat",
+      "uz": "yo‘nalishida, ...-ga muvofiq",
+      "ru": "в соответствии с, в русле, согласно",
+      "exampleTr": "Araştırma bulguları doğrultusunda üniversite kütüphanesinin açık erişim politikası güncellenmiştir.",
+      "exampleUz": "Tadqiqot natijalariga muvofiq universitet kutubxonasining ochiq kirish siyosati yangilandi.",
+      "exampleRu": "В соответствии с результатами исследования была обновлена политика открытого доступа университетской библиотеки.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_031",
+      "lemma": "çerçevesinde",
+      "pos": "edat",
+      "uz": "doirasida, chegarasida",
+      "ru": "в рамках, в пределах",
+      "exampleTr": "Akademik özgürlük çerçevesinde her kuramsal yaklaşımın nesnel ölçütlerle tartışılması teşvik edilmelidir.",
+      "exampleUz": "Akademik erkinlik doirasida har bir nazariy yondashuvning xolis mezonlar asosida muhokama qilinishi rag‘batlantirilishi lozim.",
+      "exampleRu": "В рамках академической свободы следует поощрять обсуждение любого теоретического подхода по объективным критериям.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_032",
+      "lemma": "kapsamında",
+      "pos": "edat",
+      "uz": "qamrovida, doirasida",
+      "ru": "в пределах, в рамках (программы, проекта)",
+      "exampleTr": "Ulusal iklim eylem planı kapsamında sanayi tesislerinin karbon salımı aşamalı olarak denetlenmektedir.",
+      "exampleUz": "Milliy iqlim harakat rejasi doirasida sanoat korxonalarining uglerod chiqindilari bosqichma-bosqich nazorat qilinmoqda.",
+      "exampleRu": "В рамках национального плана действий по климату выбросы углерода промышленных предприятий поэтапно контролируются.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_033",
+      "lemma": "ışığında",
+      "pos": "edat",
+      "uz": "... nurida, ... asosida",
+      "ru": "в свете, на основании",
+      "exampleTr": "Yeni arkeolojik kazılardan elde edilen kanıtlar ışığında bölgenin ticaret yolları yeniden haritalandırıldı.",
+      "exampleUz": "Yangi arxeologik qazishmalardan olingan dalillar asosida mintaqaning savdo yo‘llari qaytadan xaritalashtirildi.",
+      "exampleRu": "В свете свидетельств, полученных при новых археологических раскопках, торговые пути региона были заново нанесены на карту.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_034",
+      "lemma": "ekseninde",
+      "pos": "edat",
+      "uz": "... o‘qi atrofida, ... markazida",
+      "ru": "вокруг оси, в фокусе, в плоскости",
+      "exampleTr": "Sempozyumdaki tartışmalar büyük ölçüde veri egemenliği ve algoritmik adalet ekseninde yoğunlaştı.",
+      "exampleUz": "Simpoziumdagi muhokamalar asosan ma’lumotlar suvereniteti va algoritmik adolat o‘qi atrofida jamlandi.",
+      "exampleRu": "Дискуссии на симпозиуме в значительной степени сосредоточились вокруг суверенитета данных и алгоритмической справедливости.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_035",
+      "lemma": "nezdinde",
+      "pos": "edat",
+      "uz": "... huzurida, ... nazarida",
+      "ru": "в глазах, перед лицом, при (органе)",
+      "exampleTr": "Yöntemsel tutarsızlıklar içeren bir rapor uluslararası bilim camiası nezdinde itibar kaybına yol açar.",
+      "exampleUz": "Metodik nomuvofiqliklarni o‘z ichiga olgan hisobot xalqaro ilmiy hamjamiyat nazarida obro‘ yo‘qotilishiga olib keladi.",
+      "exampleRu": "Отчёт, содержащий методологические противоречия, ведёт к потере доверия в глазах международного научного сообщества.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_036",
+      "lemma": "hilafına",
+      "pos": "edat",
+      "uz": "...-ga zid ravishda, ... aksiga",
+      "ru": "вопреки, в нарушение, наперекор",
+      "exampleTr": "Yaygın beklentinin hilafına uzaktan çalışma modeli araştırma ekiplerinin iş birliği sıklığını azaltmamıştır.",
+      "exampleUz": "Keng tarqalgan kutuvlarga zid ravishda masofaviy ish modeli tadqiqot guruhlarining hamkorlik chastotasini kamaytirmadi.",
+      "exampleRu": "Вопреки распространённым ожиданиям модель удалённой работы не снизила частоту взаимодействия исследовательских групп.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_037",
+      "lemma": "marifetiyle",
+      "pos": "edat",
+      "uz": "... vositasida, ... qo‘li/ishlovi bilan",
+      "ru": "посредством, через, силами",
+      "exampleTr": "Geliştirilen açık kaynaklı yazılım marifetiyle on binlerce tarihî metin otomatik olarak taranabilmektedir.",
+      "exampleUz": "Ishlab chiqilgan ochiq kodli dastur vositasida o‘n minglab tarixiy matnlar avtomatik tarzda tahlil qilinmoqda.",
+      "exampleRu": "Посредством разработанного программного обеспечения с открытым исходным кодом десятки тысяч исторических текстов можно сканировать автоматически.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_038",
+      "lemma": "vesilesiyle",
+      "pos": "edat",
+      "uz": "... munosabati bilan, ... bahonasida",
+      "ru": "по случаю, в связи с, благодаря",
+      "exampleTr": "Bu konferans vesilesiyle genç araştırmacılar alanın önde gelen kuramcılarıyla doğrudan fikir alışverişinde bulundu.",
+      "exampleUz": "Ushbu konferensiya munosabati bilan yosh tadqiqotchilar sohaning yetakchi nazariyotchilari bilan bevosita fikr almashdilar.",
+      "exampleRu": "По случаю этой конференции молодые исследователи смогли напрямую обменяться идеями с ведущими теоретиками отрасли.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_039",
+      "lemma": "nispetinde",
+      "pos": "edat",
+      "uz": "... nisbatida, ... miqdorida",
+      "ru": "в пропорции, в соотношении, в меру",
+      "exampleTr": "Eğitime ayrılan kamu yatırımları uzun vadede toplumsal refah artışı nispetinde geri dönüş sağlamaktadır.",
+      "exampleUz": "Ta’limga ajratilgan davlat investitsiyalari uzoq muddatda ijtimoiy farovonlik o‘sishi nisbatida samara beradi.",
+      "exampleRu": "Государственные инвестиции в образование в долгосрочной перспективе окупаются пропорционально росту общественного благосостояния.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_040",
+      "lemma": "ölçeğinde",
+      "pos": "edat",
+      "uz": "... ko‘lamida, ... miqyosida",
+      "ru": "в масштабе, на уровне",
+      "exampleTr": "Ülke ölçeğinde değil yerel yönetim ölçeğinde tasarlanan çözümler mahalle sorunlarına daha hızlı yanıt verir.",
+      "exampleUz": "Mamlakat miqyosida emas, mahalliy boshqaruv ko‘lamida ishlab chiqilgan yechimlar mahalla muammolariga tezroq javob beradi.",
+      "exampleRu": "Решения, разработанные на уровне местного самоуправления, а не в масштабе всей страны, быстрее отвечают на проблемы районов.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_041",
+      "lemma": "esasen",
+      "pos": "zarf",
+      "uz": "asli, mohiyatan",
+      "ru": "по существу, в сущности, в основном",
+      "exampleTr": "Bu tartışma yüzeyde ekonomik görünse de esasen hukuki güvence ve kurumsal güven sorunuyla ilgilidir.",
+      "exampleUz": "Bu bahs sirtdan iqtisodiydek tuyulsa-da, mohiyatan huquqiy kafolat va institutsional ishonch muammosiga bog‘liqdir.",
+      "exampleRu": "Хотя эта дискуссия внешне кажется экономической, по существу она связана с проблемой правовых гарантий и институционального доверия.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_042",
+      "lemma": "ilaveten",
+      "pos": "zarf",
+      "uz": "qo‘shimcha ravishda, ustiga-ustak",
+      "ru": "в дополнение к, дополнительно, сверх того",
+      "exampleTr": "Nicel bulgulara ilaveten yirmi dört katılımcıyla yapılan derinlemesine görüşmeler de analiz kapsamına alınmıştır.",
+      "exampleUz": "Miqdoriy natijalarga qo‘shimcha ravishda yigirma to‘rt nafar ishtirokchi bilan o‘tkazilgan chuqurlashtirilgan suhbatlar ham tahlilga kiritildi.",
+      "exampleRu": "В дополнение к количественным результатам в анализ были включены глубинные интервью с двадцатью четырьмя участниками.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_043",
+      "lemma": "bilhassa",
+      "pos": "zarf",
+      "uz": "ayniqsa, xususan",
+      "ru": "в особенности, особенно",
+      "exampleTr": "Metin çözümlemesinde bilhassa örtük varsayımları taşıyan kip eklerine dikkat edilmelidir.",
+      "exampleUz": "Matn tahlilida ayniqsa yashirin taxminlarni tashuvchi mayl qo‘shimchalariga e’tibor qaratish lozim.",
+      "exampleRu": "При анализе текста в особенности следует обращать внимание на модальные аффиксы, несущие скрытые допущения.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_044",
+      "lemma": "hususen",
+      "pos": "zarf",
+      "uz": "xususan, alohida tarzda",
+      "ru": "специально, особо, в частности",
+      "exampleTr": "Komisyon üyeleri hususen veri toplama aracının kültürel uyarlama sürecini ayrıntılı biçimde inceledi.",
+      "exampleUz": "Komissiya a’zolari xususan ma’lumot yig‘ish vositasining madaniy moslashtirish jarayonini batafsil ko‘rib chiqdilar.",
+      "exampleRu": "Члены комиссии особо подробно изучили процесс культурной адаптации инструмента сбора данных.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_045",
+      "lemma": "münhasıran",
+      "pos": "zarf",
+      "uz": "faqat, xos tarzda, istisnosiz ravishda",
+      "ru": "исключительно, сугубо",
+      "exampleTr": "Bu araştırma fonu münhasıran disiplinler arası iklim değişikliği projelerini desteklemek üzere tahsis edilmiştir.",
+      "exampleUz": "Ushbu tadqiqot jamg‘armasi faqat fanlararo iqlim o‘zgarishi loyihalarini qo‘llab-quvvatlash uchun ajratilgan.",
+      "exampleRu": "Этот исследовательский фонд выделен исключительно для поддержки междисциплинарных проектов по изменению климата.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_046",
+      "lemma": "akabinde",
+      "pos": "zarf",
+      "uz": "darhol ortidan, ketidanoq",
+      "ru": "вслед за тем, сразу же после",
+      "exampleTr": "Açılış oturumunda temel kuramsal çerçeve özetlendi; akabinde yöntemsel sorunlara ilişkin eleştirel değerlendirmeler paylaşıldı.",
+      "exampleUz": "Ochilish sessiyasida asosiy nazariy doira qisqacha bayon etildi; darhol ortidan metodik muammolarga oid tanqidiy baholar ulashildi.",
+      "exampleRu": "На открытии была кратко изложена базовая теоретическая рамка; сразу же вслед за тем были представлены критические оценки методологических проблем.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_047",
+      "lemma": "keza",
+      "pos": "bağlaç",
+      "uz": "shuningdek, xuddi shunday",
+      "ru": "равным образом, точно так же, а также",
+      "exampleTr": "Tarihî kaynaklar ekonomik dalgalanmaların göçü hızlandırdığını göstermektedir; keza demografik kayıtlar da bu eğilimi doğrulamaktadır.",
+      "exampleUz": "Tarixiy manbalar iqtisodiy tebranishlar migratsiyani tezlashtirganini ko‘rsatmoqda; shuningdek demografik qaydlar ham bu tendensiyani tasdiqlamoqda.",
+      "exampleRu": "Исторические источники показывают, что экономические колебания ускоряли миграцию; равным образом демографические записи подтверждают эту тенденцию.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_048",
+      "lemma": "mamafih",
+      "pos": "bağlaç",
+      "uz": "shunga qaramay, biroq",
+      "ru": "тем не менее, однако, вместе с тем",
+      "exampleTr": "Modelin tahmin gücü oldukça yüksektir; mamafih olağan dışı ekonomik şoklarda hata payı belirgin biçimde genişlemektedir.",
+      "exampleUz": "Modelning bashorat kuchi ancha yuqori; shunga qaramay odatdan tashqari iqtisodiy larzalarda xatolik chegarasi sezilarli kengaymoqda.",
+      "exampleRu": "Прогностическая сила модели весьма высока; тем не менее при нетипичных экономических шоках погрешность заметно увеличивается.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_049",
+      "lemma": "binaenaleyh",
+      "pos": "bağlaç",
+      "uz": "binobarin, shu bois, shunday ekan",
+      "ru": "следовательно, в силу этого, посему",
+      "exampleTr": "Söz konusu bulgular yalnızca belirli bir yaş grubuna aittir; binaenaleyh tüm topluma genellenmesi bilimsel açıdan sakıncalıdır.",
+      "exampleUz": "Mazkur natijalar faqat muayyan yosh guruhiga taalluqlidir; binobarin ularni butun jamiyatga tatbiq etish ilmiy jihatdan noo‘rindir.",
+      "exampleRu": "Указанные результаты относятся лишь к определённой возрастной группе; следовательно, их обобщение на всё общество научно некорректно.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_06_050",
+      "lemma": "velhasıl",
+      "pos": "bağlaç",
+      "uz": "xullas, qisqasi, yakunlab aytganda",
+      "ru": "словом, в итоге, короче говоря",
+      "exampleTr": "Gerek kavramsal belirsizlikler gerekse veri eksiklikleri sonuçları sınırlamaktadır; velhasıl daha kapsamlı bir saha çalışmasına ihtiyaç vardır.",
+      "exampleUz": "Ham konseptual noaniqliklar, ham ma’lumot yetishmovchiligi natijalarni cheklamoqda; xullas, kengroq dala tadqiqotiga ehtiyoj bor.",
+      "exampleRu": "Как концептуальные неясности, так и нехватка данных ограничивают выводы; словом, требуется более масштабное полевое исследование.",
+      "topic": "Yuqori akademik bog‘lamalar (-maktan ziyade, -masıyla birlikte, -dığı ölçüde, söz konusu olduğunda)",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_06_1",
+      "front": "-masıyla birlikte",
+      "ipa": "[-ma-SIY-la bir-lik-TE]",
+      "partOfSpeech": "ifade",
+      "backUz": "...-ishi bilan birga, ...-ishi ortidanoq bir vaqtda",
+      "backRu": "Одновременно с тем как, по мере того как, вместе с",
+      "example": "Açık erişimli arşivlerin yaygınlaşmasıyla birlikte karşılaştırmalı çalışmalar hız kazandı.",
+      "exampleUz": "Ochiq arxivlarning keng tarqalishi bilan birga qiyosiy tadqiqotlar tezlashdi.",
+      "exampleRu": "Одновременно с распространением открытых архивов ускорились сравнительные исследования."
+    },
+    {
+      "id": "fc_tr_c1_06_2",
+      "front": "Söz konusu olduğunda",
+      "ipa": "[SÖZ ko-nu-su ol-du-un-DA]",
+      "partOfSpeech": "ifade",
+      "backUz": "Gap ... haqida ketganda, ... masalasiga kelganda",
+      "backRu": "Когда речь заходит о, в том что касается",
+      "example": "Bilimsel etik söz konusu olduğunda, hiçbir istisnaya göz yumulamaz.",
+      "exampleUz": "Gap ilmiy etika haqida ketganda, hech qanday istisnoga ko‘z yumib bo‘lmaydi.",
+      "exampleRu": "Когда речь заходит о научной этике, нельзя закрывать глаза ни на какие исключения."
+    },
+    {
+      "id": "fc_tr_c1_06_3",
+      "front": "-dığı oranda",
+      "ipa": "[-dı-I o-ran-DA]",
+      "partOfSpeech": "ifade",
+      "backUz": "... darajada, ... nisbatda (proporsional bog‘liqlik)",
+      "backRu": "В той степени в какой, пропорционально тому как",
+      "example": "Yöntemsel şeffaflık sağlandığı oranda araştırma bulgularının güvenilirliği de artar.",
+      "exampleUz": "Metodologik shaffoflik ta’minlangan nisbatda tadqiqot natijalarining ishonchliligi ham oshadi.",
+      "exampleRu": "В той степени, в какой обеспечена методологическая прозрачность, растёт и надёжность результатов."
+    },
+    {
+      "id": "fc_tr_c1_06_4",
+      "front": "-ması bakımından",
+      "ipa": "[-ma-SI ba-kı-mın-DAN]",
+      "partOfSpeech": "ifade",
+      "backUz": "...-ishi nuqtayi nazaridan, ...-ishi jihatidan",
+      "backRu": "С точки зрения того что, в отношении",
+      "example": "Bu makale, iki farklı kuramı sentezlemesi bakımından literatürde önemli bir boşluğu dolduruyor.",
+      "exampleUz": "Bu maqola ikki xil nazariyani sintez qilishi nuqtayi nazaridan ilmiy adabiyotdagi muhim bo‘shliqni to‘ldiradi.",
+      "exampleRu": "Эта статья восполняет важный пробел в литературе с точки зрения синтеза двух разных теорий."
+    },
+    {
+      "id": "fc_tr_c1_06_5",
+      "front": "-mak pahasına",
+      "ipa": "[-mak pa-ha-sı-NA]",
+      "partOfSpeech": "ifade",
+      "backUz": "... evaziga bo‘lsa ham, ...-ishni qurbon qilish hisobiga",
+      "backRu": "Ценой того чтобы, даже в ущерб",
+      "example": "Süreyi kısaltmak pahasına örneklem büyüklüğünü daraltmak, istatistiksel geçerliliği zedeler.",
+      "exampleUz": "Muddatni qisqartirish evaziga tanlama hajmini toraytirish statistik haqqoniylikka putur yetkazadi.",
+      "exampleRu": "Сокращение объёма выборки ценой выигрыша во времени подрывает статистическую валидность."
+    },
+    {
+      "id": "fc_tr_c1_06_6",
+      "front": "Nezdinde",
+      "ipa": "[nez-din-DE]",
+      "partOfSpeech": "edat",
+      "backUz": "... huzurida, ... nazarida (tashkilot yoki hamjamiyat oldida)",
+      "backRu": "В глазах, перед лицом, при (органе)",
+      "example": "Bağımsız doğrulama süreçleri, kurumun uluslararası akademi nezdindeki saygınlığını pekiştirdi.",
+      "exampleUz": "Mustaqil tekshiruv jarayonlari muassasaning xalqaro akademiya nazaridagi obro‘sini mustahkamladi.",
+      "exampleRu": "Процедуры независимой верификации укрепили авторитет учреждения в глазах международного академического сообщества."
+    },
+    {
+      "id": "fc_tr_c1_06_7",
+      "front": "Hilafına",
+      "ipa": "[hi-la-fı-NA]",
+      "partOfSpeech": "edat",
+      "backUz": "...-ga zid ravishda, ... aksiga",
+      "backRu": "Вопреки, в нарушение, наперекор",
+      "example": "Arşiv kayıtlarının hilafına ileri sürülen savlar, hakem raporlarında haklı olarak reddedildi.",
+      "exampleUz": "Arxiv qaydlariga zid ravishda ilgari surilgan da’volar taqriz hisobotlarida haqli ravishda rad etildi.",
+      "exampleRu": "Тезисы, выдвинутые вопреки архивным записям, были справедливо отклонены в отзывах рецензентов."
+    },
+    {
+      "id": "fc_tr_c1_06_8",
+      "front": "Binaenaleyh",
+      "ipa": "[bi-na-e-na-LEYH]",
+      "partOfSpeech": "bağlaç",
+      "backUz": "Binobarin, shu bois, shunday ekan (yuqori rasmiy-akademik xulosa)",
+      "backRu": "Следовательно, в силу этого, посему",
+      "example": "Mevcut veriler tek bir nedene indirgenememektedir; binaenaleyh çok etkenli bir model kurulmalıdır.",
+      "exampleUz": "Mavjud ma’lumotlarni bitta sababga bog‘lab bo‘lmaydi; binobarin, ko‘p omilli model tuzilishi lozim.",
+      "exampleRu": "Имеющиеся данные невозможно свести к одной причине; следовательно, необходимо построить многофакторную модель."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_06_m1",
+      "skillDomain": "grammar",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Jüri Başkanı: Adayın saha verilerini hızlıca toplamak adına örneklem çeşitliliğini daralttığını görüyoruz. Bu yöntem eksikliğini tutanağa diplomatik fakat açık bir akademik üslupla nasıl geçirelim?",
+        "Üye Profesör: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Dissertatsiya hay’ati bayonnomasi uchun diplomatik yumshatish va C1 akademik bog‘lamalari eng aniq qo‘llangan javobni tanlang:",
+      "textRu": "Выберите реплику для протокола диссертационного совета, в которой наиболее точно применены дипломатический тон и связки C1:",
+      "options": [
+        "Çalışmanın saha verilerine hızlı ulaşmasına mukabil, örneklem çeşitliliğinin daraltılması güvenilirlik bakımından sınırlılık yaratmaktadır; binaenaleyh verilerin ek görüşmeler yapılmak suretiyle genişletilmesi koşuluyla revizyon önerilmesi uygun olacaktır.",
+        "Aday tamamen tembellik ederek verileri acele toplamıştır; dolayısıyla bu tez hiçbir şekilde kurtarılamaz ve derhâl reddedilmelidir.",
+        "Çalışma çok hızlı yapıldığı için mükemmeldir; örneklem dar olsa bile hız kazanmak pahasında her şeyin onaylanması gerekir.",
+        "Adayın verileri toplamasından fazla, tutanakta hiç eleştiri yazmamak ve her şeyi görmezden gelmek daha kolay olacaktır."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda «-masına mukabil» (e’tirozli muvozanat), «bakımından», «binaenaleyh», «-mak suretiyle» va «-ması koşuluyla» bog‘lamalari diplomatik va aniq akademik tilda mukammal qo‘llangan.",
+      "explanationRu": "В первом варианте образцово объединены связки «-masına mukabil», «bakımından», «binaenaleyh», «-mak suretiyle» и «-ması koşuluyla» в сдержанном академическом регистре.",
+      "explanations": [
+        "To‘g‘ri! Ham muvozanatli diplomatik ohang, ham 5 ta C1 bog‘lamasi benuqson qo‘llangan.",
+        "«tamamen tembellik» va «hiçbir şekilde kurtarılamaz» — akademik va diplomatik uslubga mutlaqo zid.",
+        "«pahasında» grammatik xato (to‘g‘risi «pahasına») va mazmunan ham ilmiy mezonlarga zid.",
+        "«toplamasından fazla» — o‘zbekcha kalka, mazmunan esa komissiya mas’uliyatidan qochishdir."
+      ]
+    },
+    {
+      "id": "q_tr_c1_06_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Yuqori akademik bog‘lama va ko‘makchilarni ularning aniq mantiqiy vazifasi bilan juftlang:",
+      "textRu": "Сопоставьте академические связки и послелоги с их точной логической функцией:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "-masına mukabil",
+          "right": "Bir holatga qarshi o‘laroq / qaramay boshqa holatni qarama-qarshi qo‘yish (ziddiyat)"
+        },
+        {
+          "id": "p2",
+          "left": "-masına istinaden",
+          "right": "Rasmiy hujjat, qaror yoki dalilga tayanib asos ko‘rsatish"
+        },
+        {
+          "id": "p3",
+          "left": "-mak pahasına",
+          "right": "Bir maqsad yo‘lida qimmatli narsani qurbon qilish (og‘ir evaziga)"
+        },
+        {
+          "id": "p4",
+          "left": "binaenaleyh",
+          "right": "Avvalgi dalillardan rasmiy va mantiqiy yakuniy xulosa chiqarish («binobarin»)"
+        }
+      ],
+      "explanation": "«-masına mukabil» ziddiyat, «-masına istinaden» rasmiy asos, «-mak pahasına» salbiy qurbonlik, «binaenaleyh» esa mantiqiy xulosa bog‘lamasidir.",
+      "explanationRu": "«-masına mukabil» выражает противопоставление, «-masına istinaden» — опору на документ/факт, «-mak pahasına» — высокую цену, а «binaenaleyh» — логический вывод."
+    },
+    {
+      "id": "q_tr_c1_06_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi ilmiy jumlada bo‘shliqqa ma’no va kelishik boshqaruvi jihatidan yagona to‘g‘ri keladigan bog‘lamani tanlang: «Yeni yönetmeliğin yürürlüğe ___ akademik teşvik başvurularında nicelikten çok nitelik ölçütleri esas alınmaya başlandı.»",
+      "textRu": "Выберите единственно верную по смыслу и управлению связку для пропуска: «Yeni yönetmeliğin yürürlüğe ___ akademik teşvik başvurularında nicelikten çok nitelik ölçütleri esas alınmaya başlandı.»",
+      "options": [
+        "girmesiyle birlikte",
+        "girmek pahasına",
+        "girmesine mukabil",
+        "girmesi hilafına"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yangi nizomning kuchga kirishi ortidanoq/bilan birga sifat mezonlari asos qilib olingani aytilmoqda; qaratqichli «yönetmeliğin» bilan faqat «girmesiyle birlikte» mos tushadi.",
+      "explanationRu": "Здесь выражается одновременность и непосредственное следствие вступления регламента в силу, что точно передаёт «girmesiyle birlikte».",
+      "explanations": [
+        "To‘g‘ri! «yürürlüğe girmesiyle birlikte» — kuchga kirishi bilan birga / bilanoq.",
+        "«girmek pahasına» qaratqichli «yönetmeliğin» bilan birikmaydi va salbiy qurbonlik bildiradi.",
+        "«girmesine mukabil» ziddiyat (qarshi o‘laroq) bildiradi, bu yerda esa nizomning bevosita natijasi bayon qilingan.",
+        "«hilafına» «... aksiga» degani bo‘lib, «girmesi» bilan emas, qaratqichli ot («yönetmeliğin hilafına») bilan keladi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_06_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: «itibarıyla», «suretiyle» hamda SOMBAHÇEMİ imlo qoidasi to‘g‘ri va tabiiy qo‘llangan C1 akademik jumlani toping:",
+    "textRu": "Закрепление: найдите академическое предложение C1, где «itibarıyla», «suretiyle» и орфография SOMBAHÇEMİ применены безупречно:",
+    "options": [
+      "Proje, kuramsal kapsamı itibarıyla özgün bir çerçeve sunmaktadır; hâlbuki veriler çapraz denetim yapılmak suretiyle doğrulanmadıkça kesin sonuca varılamaz.",
+      "Proje, öğretmenlerin büyük itibarıyla hazırlandı; hâlbu ki veriler fotoğraf suretiyle incelendi.",
+      "Proje, kuramsal kapsamı itibarıyla özgün bir çerçeve sunmaktadır; halbu ki veriler çapraz denetim yapılmak pahasında doğrulanmalıdır.",
+      "Proje, kapsamı suretiyle geniş bir itibar gösterdi; oysa ki sonuçlar belgelerin hilafında açıklandı."
+    ],
+    "correctIndex": 0,
+    "explanation": "1-variantda «kapsamı itibarıyla» (qamrovi e’tibori bilan), «çapraz denetim yapılmak suretiyle» (kesishma tekshiruv o‘tkazish yo‘li bilan), TDK nuqtali vergul (;) va SOMBAHÇEMİ qo‘shib yozilishi («hâlbuki») to‘liq to‘g‘ri!",
+    "explanationRu": "В первом предложении безошибочно употреблены «kapsamı itibarıyla», «yapılmak suretiyle», точка с запятой и слитное написание «hâlbuki» по правилу SOMBAHÇEMİ.",
+    "explanations": [
+      "To‘g‘ri! Barcha semantik nozikliklar va TDK imlo qoidalari mukammal bajarilgan.",
+      "Bu yerda «itibar» (diqqat deb) va «suret» (fotosurat deb) yalancı eş değer xatosi hamda «hâlbu ki» imlo xatosi bor.",
+      "«halbu ki» qo‘shib va sirkumfleks bilan «hâlbuki» yoziladi; «pahasında» esa noto‘g‘ri shakl.",
+      "«oysa ki» qo‘shib «oysaki» yoziladi, «hilafında» emas «hilafına» bo‘ladi, «itibar/suret» esa noto‘g‘ri ma’noda ishlatilgan."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "itibar / itibarıyla",
+      "turkishMeaningUz": "obro‘, nufuz («itibar»); ... holatiga / mohiyatiga ko‘ra, ... sanadan e’tiboran («itibarıyla»)",
+      "turkishMeaningRu": "авторитет, репутация («itibar»); по своему характеру, по состоянию на («itibarıyla»)",
+      "uzbekLookalike": "e’tibor",
+      "uzbekMeaning": "diqqat, g‘amxo‘rlik (TR: dikkat / özen)",
+      "exampleTr": "Çalışma, yöntemi itibarıyla uluslararası bilim camiası nezdinde yüksek bir itibar kazanmıştır."
+    },
+    {
+      "turkish": "suret / suretiyle",
+      "turkishMeaningUz": "hujjat nusxasi yoki usul/tarz («suret»); ... qilish yo‘li bilan, ... orqali («-mak suretiyle»)",
+      "turkishMeaningRu": "копия документа или способ/образ («suret»); путём, посредством («-mak suretiyle»)",
+      "uzbekLookalike": "surat",
+      "uzbekMeaning": "rasm, fotosurat (TR: resim / fotoğraf)",
+      "exampleTr": "Bulgular, iki bağımsız veri seti karşılaştırılmak suretiyle güvenilir biçimde doğrulandı."
+    }
+  ],
+  "coversAuditGaps": [
+    "High-register C1 academic subordinating connectors (-maktan ziyade, -masıyla birlikte, -dığı ölçüde/-dığı oranda, söz konusu olduğunda, -ması bakımından/açısından/itibarıyla, -ması koşuluyla, -masına binaen/istinaden/mukabil, -mak suretiyle, -mak pahasına)",
+    "Formal institutional postpositions and discourse markers (doğrultusunda, çerçevesinde, kapsamında, ışığında, ekseninde, nezdinde, hilafına, marifetiyle, esasen, bilhassa, münhasıran, keza, mamafih, binaenaleyh, velhasıl) with TDK SOMBAHÇEMİ and semicolon precision"
+  ],
+  "culturalNoteUz": "Turkiya universitetlarining rasmiy kengash qarorlari, ilmiy jurnal tahririyat xatlari va dissertatsiya himoyasi bayonnomalarida «binaen», «istinaden», «hasebiyle», «nezdinde» va «binaenaleyh» kabi an’anaviy ma’muriy-akademik birliklar zamonaviy «-masıyla birlikte» va «bağlamında» shakllari bilan uyg‘un holda qo‘llanadi; ularning me’yorini bilish yetuk akademik savodxonlik belgisi hisoblanadi.",
+  "culturalNoteRu": "В протоколах учёных советов, письмах редакций научных журналов и официальных постановлениях вузов Турции традиционные академико-административные маркеры («binaen», «istinaden», «nezdinde», «binaenaleyh») органично сочетаются с современными конструкциями («-masıyla birlikte», «bağlamında»); владение их точным балансом служит признаком зрелой академической грамотности.",
+  "reviewStatus": "published"
+}

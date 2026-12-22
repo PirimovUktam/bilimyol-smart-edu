@@ -1,0 +1,1049 @@
+{
+  "id": "lesson_tr_tys_06",
+  "skillId": "skill_tr_writing",
+  "skillDomain": "writing",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 30,
+  "episodeTitle": "6-qism · TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi",
+  "title": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+  "titleRu": "Мастерская TYS Yazma (Задание 1): анализ графиков, таблиц и диаграмм (≥125 слов, образцы B2 и C1)",
+  "summary": "TYS 2. Oturum Yazma 1-topshirig‘ida (20 daq, ≥125 so‘z, 10/25 ball; Yazma baraji ≥16/25) grafik, qiyosiy jadval (`karşılaştırma tablosu`) va ulush taqsimotini (`oran dağılımı`) quruq raqam sanashdan (B2) tizimli tendensiya sinteziga (C1) olib chiqish: `genel eğilim`, `yatay/dalgalı seyir`, `ivme kazanmak/kaybetmek`, `zirve yapmak`, `dibe vurmak`, `makas kapanmak`, `yüzde puan` va `kırılma yılı`.",
+  "summaryRu": "Мастерская 1-го задания TYS Yazma (20 мин, ≥125 слов, 10/25 баллов; обязательный порог Yazma ≥16/25): переход от механического перечисления цифр (B2) к аналитическому синтезу графиков, сравнительных таблиц (`karşılaştırma tablosu`) и долей (`oran dağılımı`) уровня C1 с точной динамической лексикой и орфографией процентов.",
+  "canDoUz": "TYS Yazma 1-topshirig‘ida berilgan grafik, jadval yoki diagrammani 20 daqiqa ichida kamida 125 so‘zlik 3 bosqichli (umumiy tendensiya → asosiy taqqoslashlar va burilish yili → xulosa) C1 sharhida yozib, B2 darajasidagi quruq sanab o‘tish va foiz imlosi xatolaridan xoli bayon qila olaman.",
+  "canDoRu": "Могу за 20 минут написать аналитический комментарий к графику, таблице или диаграмме объёмом не менее 125 слов в 3-частной структуре уровня C1 (общий тренд → ключевые сопоставления и переломный год → вывод), избегая механического перечисления цифр и ошибок в записи процентов.",
+  "sceneVisualId": "scene_finance_economy",
+  "sceneVisualAltUz": "TYS yozma ustaxonasida ustozlar va nomzodlar ekrandagi qiyosiy jadval, ustunli grafik va B2 hamda C1 namuna sharhlarini solishtirib tahlil qilmoqda.",
+  "sceneVisualAltRu": "На мастерской письменной части TYS преподаватели и кандидаты разбирают на экране сравнительную таблицу, столбчатую диаграмму и сопоставляют образцы уровня B2 и C1.",
+  "hookUz": "TYS 2. Oturumda Yazma baraji juda qat’iy — kamida 16/25 ball olish shart! Ko‘p nomzodlar 1-topshiriqda (≥125 so‘z, 20 daqiqa) grafikdagi har bir ustunni «2019-yilda 20 edi, 2020-yilda 25 bo‘ldi...» deb ketma-ket sanab B2 chegarasida qolib ketadi. Bugun Dr. Deniz, Doç. Dr. Hakan hamda nomzodlar Elif va Timur bilan aynan bir xil jadvalning B2 va C1 sharhlari o‘rtasidagi tub farqni ochib, 1-topshiriqdan maksimal ballga yo‘l ochamiz!",
+  "hookRu": "Во 2-й сессии TYS порог секции Yazma строгий — минимум 16 из 25 баллов! Многие кандидаты в 1-м задании (≥125 слов, 20 минут) просто перечисляют столбцы подряд («в 2019 было 20, в 2020 стало 25...») и застревают на B2. Вместе с д-ром Дениз, доц. Хаканом, Элиф и Тимуром сравним образцы B2 и C1 по одной таблице и освоим технику синтеза данных!",
+  "dialogueAudioId": "audio_tr_tys_06",
+  "dialogueLines": [
+    {
+      "speaker": "Dr. Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hoş geldiniz arkadaşlar. Bugünkü TYS Yazma atölyemizde ikinci oturumun ilk yirmi dakikasını oluşturan ve en az yüz yirmi beş sözcük gerektiren grafik, tablo ve diyagram yorumunu masaya yatırıyoruz. Biliyorsunuz, Yazma bölümünde yirmi beş üzerinden en az on altı puanlık barajı aşmadan genel toplam kaç olursa olsun belge alınamıyor.",
+      "uz": "Xush kelibsiz, do‘stlar. Bugungi TYS Yazma ustaxonamizda ikkinchi sessiyaning dastlabki yigirma daqiqasini tashkil etuvchi va kamida 125 so‘z talab qiluvchi grafik, jadval va diagramma sharhini tahlil qilamiz. Bilasiz, Yazma bo‘limida 25 balldan kamida 16 ballik minimal barajdan o‘tilmasa, umumiy ball qancha bo‘lishidan qat’i nazar sertifikat berilmaydi.",
+      "ru": "Добро пожаловать, друзья. На сегодняшней мастерской TYS Yazma мы разбираем комментарий к графикам, таблицам и диаграммам — первые двадцать минут второй сессии, минимум 125 слов. Как вы знаете, без преодоления порога 16 из 25 по Yazma сертификат не выдаётся независимо от общей суммы."
+    },
+    {
+      "speaker": "Doç. Dr. Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Üstelik bu ilk görev on puan değerinde ve ikinci görevdeki iki yüz sözcüklük kompozisyona zihinsel hız kazandırıyor. Fakat deneme kâğıtlarını okurken çok yaygın bir B2 alışkanlığı görüyoruz: Adaylar, karşılaştırma tablosundaki bütün satırları tek tek okuyup sırayla yazıyor. Oysa C1 metni önce genel eğilimi tek cümlede yakalar.",
+      "uz": "Boz ustiga, bu birinchi topshiriq 10 ball qiymatiga ega va ikkinchi topshiriqdagi 200 so‘zlik kompozitsiya uchun aqliy sur’at beradi. Biroq sinov varaqalarini o‘qir ekanmiz, juda keng tarqalgan B2 odatini ko‘ramiz: nomzodlar qiyosiy jadvaldagi barcha satrlarni birma-bir o‘qib tartib bilan yozib chiqadi; vaholanki C1 matni avvalo umumiy tendensiyani bitta gapda ushlab oladi.",
+      "ru": "К тому же первое задание стоит 10 баллов и задаёт темп перед 200-словным эссе. Но в пробных работах мы постоянно видим привычку уровня B2: кандидаты выписывают все строки сравнительной таблицы подряд, тогда как текст C1 сперва одной фразой фиксирует общую тенденцию."
+    },
+    {
+      "speaker": "Aday Elif",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Hocam, ben de tam bu noktada takılıyorum! Ekrandaki 2019-2024 kent içi ulaşım oran dağılımı tablosunda dört farklı ulaşım türü var. Her yılın yüzdesini yazmazsam eksik bilgi vermiş sayılır mıyım diye endişeleniyorum.",
+      "uz": "Ustoz, men ham aynan shu nuqtada qiynalyapman! Ekrandagi 2019–2024 shahar ichi transporti ulush taqsimoti jadvalida to‘rt xil transport turi bor. Har bir yilning foizini yozmasam, ma’lumotni chala qoldirgan hisoblanamanmi deb xavotirlanaman.",
+      "ru": "Преподаватель, я застреваю именно на этом! В таблице распределения долей городского транспорта за 2019–2024 годы четыре категории. Я боюсь, что если не перепишу процент за каждый год, это сочтут неполным ответом."
+    },
+    {
+      "speaker": "Dr. Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika bir soru, Elif! Değerlendirici, bütün hücreleri kopyalamanı değil, veriyi gruplandırıp anlamlı karşılaştırmalar kurmanı bekler. Örneğin raylı sistem kullanımının beş yılda kesintisiz bir yükseliş eğilimi sergilediğini, özel otomobil payının ise 2022 kırılma yılından sonra kademeli azalma gösterdiğini vurgularsan tüm tabloyu yönetmiş olursun.",
+      "uz": "Ajoyib savol, Elif! Baholovchi barcha katakchalarni ko‘chirib chiqishingni emas, ma’lumotni guruhlab mazmunli qiyoslashlar qurishingni kutadi. Masalan, temir yo‘l tizimidan foydalanish besh yilda uzluksiz o‘sish tendensiyasini ko‘rsatganini, shaxsiy avtomobil ulushi esa 2022-yilgi burilish yilidan so‘ng bosqichma-bosqich kamayganini ta’kidlasang, butun jadvalni nazoratga olgan bo‘lasan.",
+      "ru": "Отличный вопрос, Элиф! Экзаменатор ждёт не переписывания всех ячеек, а группировки данных и осмысленных сопоставлений. Если подчеркнуть непрерывный восходящий тренд рельсового транспорта и постепенное снижение доли личных авто после переломного 2022 года, ты охватишь всю картину."
+    },
+    {
+      "speaker": "Aday Timur",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Peki Hakan Hocam, B2 ile C1 arasındaki sözcük ve dil bilgisi farkını somut bir örnekle görebilir miyiz? Ben çoğu kez sadece arttı, azaldı ve aynı kaldı fiillerini tekrarladığımı fark ettim.",
+      "uz": "Xo‘sh, Hakan ustoz, B2 bilan C1 o‘rtasidagi leksik va grammatik farqni aniq misol bilan ko‘ra olamizmi? Men ko‘pincha faqat «arttı», «azaldı» va «aynı kaldı» fe’llarini takrorlayotganimni payqadim.",
+      "ru": "А можно увидеть лексическую и грамматическую разницу между B2 и C1 на конкретном примере, Хакан-ходжа? Я заметил, что слишком часто повторяю только глаголы «arttı», «azaldı» и «aynı kaldı»."
+    },
+    {
+      "speaker": "Doç. Dr. Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Elbette, Timur. B2 düzeyinde bir aday şöyle yazar: «2019'da metro yüzde 22 idi, 2024'te yüzde 34 oldu, çok arttı. Otobüs ise aynı kaldı.» Oysa C1 düzeyinde aynı veri şöyle ifade edilir: «Grafikten anlaşıldığı üzere, raylı sistemler beş yılda on iki yüzde puanlık bir artışla ivme kazanırken otobüs kullanımı %28 dolaylarında yatay seyir izlemiştir.»",
+      "uz": "Albatta, Timur. B2 darajasidagi nomzod bunday yozadi: «2019-yilda metro 22 foiz edi, 2024-yilda 34 foiz bo‘ldi, juda oshdi. Avtobus esa bir xil qoldi.» C1 darajasida esa xuddi shu ma’lumot bunday ifodalanadi: «Grafikdan anglashilganidek, temir yo‘l tizimlari besh yilda o‘n ikki foiz punktlik o‘sish bilan sur’at olar ekan, avtobusdan foydalanish 28% atrofida gorizontal kechishni saqlagan.»",
+      "ru": "Конечно, Тимур. На уровне B2 напишут: «В 2019 метро было 22 процента, в 2024 стало 34, сильно выросло. А автобус остался таким же». А на C1 те же данные звучат так: «Как следует из графика, рельсовый транспорт набрал темп, прибавив двенадцать процентных пунктов за пять лет, тогда как доля автобусов сохраняла горизонтальную динамику порядка 28%»."
+    },
+    {
+      "speaker": "Aday Elif",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Vay canına, ikisi arasındaki anlatım gücü gece ile gündüz gibi! Bir de «on iki yüzde puan» dediniz; ben hep «yüzde on iki arttı» yazıyordum. Bu ikisi matematiksel olarak farklı mı?",
+      "uz": "Qoyil, ikkalasi o‘rtasidagi ifoda kuchi yer bilan osmondek farq qilar ekan! Yana «o‘n ikki foiz punkti» dedingiz; men doim «o‘n ikki foiz oshdi» deb yozardim. Bu ikkalasi matematik jihatdan farq qiladimi?",
+      "ru": "Ничего себе, разница в выразительности как день и ночь! Вы ещё сказали «двенадцать процентных пунктов», а я всегда писала «выросло на двенадцать процентов». Математически это разные вещи?"
+    },
+    {
+      "speaker": "Doç. Dr. Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle farklı! Bir oran %22'den %34'e çıktığında aradaki fark on iki yüzde puandır; görece artış ise yüzde elli dördün üzerindedir. Sınavda «yüzde puan» kavramını doğru kullanmak, hem sayısal doğruluğunuzu hem de akademik Türkçe hâkimiyetinizi anında öne çıkarır.",
+      "uz": "Albatta farqli! Biror ulush 22% dan 34% ga ko‘tarilganda o‘rtadagi mutlaq farq o‘n ikki foiz punktini tashkil qiladi; nisbiy o‘sish esa ellik to‘rt foizdan ortiqdir. Imtihonda «yüzde puan» tushunchasini to‘g‘ri qo‘llash ham raqamli aniqligingizni, ham akademik turk tili mahoratingizni darhol ko‘rsatadi.",
+      "ru": "Безусловно разные! Когда доля растёт с 22% до 34%, абсолютная разница равна двенадцати процентным пунктам, а относительный прирост превышает 54%. Точное употребление термина «yüzde puan» сразу подчёркивает и точность, и владение академическим турецким."
+    },
+    {
+      "speaker": "Aday Timur",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Ben bir de yazım kurallarında sık hata yapıyorum: Özbekçedeki alışkanlıkla yüzde işaretini sayının sonuna koyuyorum, ayrıca «zirve yapmak» ile «dibe vurmak» deyimlerini resmî grafik yorumunda kullanabilir miyiz, emin olamıyorum.",
+      "uz": "Men yana imlo qoidalarida ko‘p xato qilyapman: o‘zbekchadagi odat bilan foiz belgisini raqamning oxiriga qo‘yib yuboryapman, bundan tashqari «zirve yapmak» va «dibe vurmak» iboralarini rasmiy grafik sharhida ishlatsak bo‘ladimi, ishonchim komil emas.",
+      "ru": "А я ещё часто ошибаюсь в орфографии: по узбекской привычке ставлю знак процента после числа, и не уверен, уместны ли выражения «zirve yapmak» и «dibe vurmak» в официальном описании графика."
+    },
+    {
+      "speaker": "Dr. Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok kritik bir noktaya değindin, Timur! Türkçede yüzde işareti daima sayının soluna ve boşluksuz yazılır: %34'ü, %56'sını şeklinde. «Zirve yapmak» resmî raporlarda gayet doğaldır; «dibe vurmak» ise keskin bir çöküşü anlatırken ölçülü kullanılırsa güçlü etki yaratır. Yanına «teşkil etmek», «önüne geçmek» ve «makas kapanmak» kalıplarını da eklerseniz C1 yelpazeniz tamamlanır.",
+      "uz": "Juda muhim nuqtaga to‘xtalding, Timur! Turk tilida foiz belgisi har doim raqamning chap tomoniga va bo‘shliqsiz yoziladi: %34'ü, %56'sını shaklida. «Zirve yapmak» rasmiy hisobotlarda juda tabiiy; «dibe vurmak» esa keskin qulashni tasvirlashda me’yor bilan qo‘llansa kuchli ta’sir beradi. Yoniga «teşkil etmek», «önüne geçmek» va «makas kapanmak» qoliplarini ham qo‘shsangiz, C1 zaxirangiz mukammal bo‘ladi.",
+      "ru": "Очень важный момент, Тимур! В турецком знак процента всегда пишется слева от числа без пробела: %34'ü, %56'sını. «Zirve yapmak» совершенно естественно в официальных отчётах, а «dibe vurmak» уместно при описании резкого обвала. Добавьте «teşkil etmek», «önüne geçmek» и «makas kapanmak» — и ваш арсенал C1 готов."
+    },
+    {
+      "speaker": "Aday Elif",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Peki grafikte bulunmayan nedenler hakkında tahminde bulunmalı mıyız? Mesela «insanlar benzin pahalı olduğu için metroya bindi» diye eklesek puan kazandırır mı?",
+      "uz": "Xo‘sh, grafikda berilmagan sabablar haqida taxmin bildirishimiz kerakmi? Masalan, «odamlar benzin qimmat bo‘lgani uchun metroga chiqdi» deb qo‘shsak ball beradimi?",
+      "ru": "А стоит ли додумывать причины, которых нет на графике? Например, если добавить «люди пересели на метро из-за дорогого бензина», это прибавит баллов?"
+    },
+    {
+      "speaker": "Dr. Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle hayır! Grafikte verilmeyen dış nedenleri kesin yargı gibi yazmak görev dışına çıkmaktır. Yalnızca verinin gösterdiği yönleri, kırılma noktalarını ve orantısız dağılımları nesnel bir dille sentezleyin; son cümlede ise gelecek dönem için tek bir temkinli değerlendirmeyle metni yüz kırk ile yüz altmış sözcük aralığında kapatın.",
+      "uz": "Aslo yo‘q! Grafikda berilmagan tashqi sabablarni qat’iy hukmdek yozish topshiriq doirasidan chetga chiqishdir. Faqat ma’lumot ko‘rsatayotgan yo‘nalishlar, burilish nuqtalari va nomutanosib taqsimotlarni xolis tilda sintez qiling; oxirgi gapda esa kelgusi davr uchun bitta vazmin baho bilan matnni 140–160 so‘z oralig‘ida yakunlang.",
+      "ru": "Ни в коем случае! Выдавать внешние домыслы за факт — выход за рамки задания. Объективно синтезируйте тренды, переломные точки и диспропорции, а в финальной фразе дайте одно сдержанное обобщение, уложившись в 140–160 слов."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_tys_06_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "TYS Yazma 1-topshiriq ustaxonasidagi suhbatga ko‘ra Dr. Deniz va Doç. Dr. Hakan C1 darajasidagi grafik sharhi uchun qaysi qoidalarni alohida ta’kidladilar?",
+    "textRu": "Какие правила для комментария к графику уровня C1 особо подчеркнули д-р Дениз и доц. Хакан в диалоге мастерской TYS Yazma?",
+    "options": [
+      "Barcha katakchalarni ketma-ket ko‘chirish o‘rniga avval umumiy tendensiyani ajratish, foiz punktini (`yüzde puan`) aniq farqlash, `%` belgisini raqamdan chapda bo‘shliqsiz yozish va grafikda yo‘q tashqi sabablarni to‘qib chiqarmaslik",
+      "Jadvaldagi har bir yil va katakchani hech birini qoldirmay ketma-ket sanab chiqish hamda iqtisodiy sabablarni o‘z taxmini bilan batafsil isbotlash",
+      "Foiz belgisini o‘zbek tilidagi kabi raqamdan keyin qo‘yish va faqat «arttı, azaldı, aynı kaldı» fe’llari bilan 100 so‘zda yakunlash",
+      "1-topshiriq uchun 40 daqiqa sarflab, 2-topshiriq essesiga qolgan 20 daqiqani ajratish"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dr. Deniz barcha katakchalarni ko‘chirmay guruhlashni, `%` ni raqam chapiga bo‘shliqsiz yozishni (`%34'ü`) va tashqi sabablarni to‘qimaslikni; Doç. Dr. Hakan esa avval `genel eğilim` va `yüzde puan` aniqligini aniq ta’kidladi.",
+    "explanationRu": "Д-р Дениз подчеркнула группировку данных, слитное написание `%` слева от числа (`%34'ü`) и запрет на домысливание внешних причин; доц. Хакан выделил общий тренд (`genel eğilim`) и точность термина `yüzde puan`.",
+    "explanations": [
+      "To‘g‘ri! Ustaxonadagi barcha to‘rtta asosiy tamoyil — tendensiya sintezi, `yüzde puan`, `%` imlosi va ma’lumotga sodiqlik — aniq jamlangan.",
+      "Ikkala ustoz ham katakchalarni ketma-ket sanashni B2 odati, tashqi sabab to‘qishni esa topshiriqdan chetga chiqish deb rad etdi.",
+      "Dr. Deniz `%` raqam chapida bo‘shliqsiz yozilishini aytdi; 1-topshiriq kamida 125 so‘z bo‘lishi shart.",
+      "1-topshiriqqa 20 daqiqa, 2-topshiriqqa esa 40 daqiqa ajratiladi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "TYS Yazma 1-topshiriq · 20 daq · ≥125 so‘z",
+      "badgeRu": "TYS Yazma Задание 1 · 20 мин · ≥125 слов",
+      "title": "3 bosqichli C1 grafik sharhi arxitekturasi va 16/25 baraji",
+      "titleRu": "3-частная архитектура анализа графика C1 и порог 16/25",
+      "turkishText": "1) Giriş ve Genel Eğilim (35-45 kelime) → 2) Karşılaştırma ve Kırılma Yılı (75-90 kelime) → 3) Toparlayıcı Özet (25-35 kelime)",
+      "pronunciation": "TYS 180 dk (2026-11-23 formatı): Okuma ≥8 · Dinleme ≥6 · Yazma ≥16 · Konuşma ≥16 | B2: 46-69 · C1: 70-100",
+      "uzExplanation": "Rasmiy 2026-11-23 YEE TYS formatida Yazma sessiyasi 60 daqiqa / 25 ball (majburiy baraj ≥16/25): 1-topshiriq ≥125 so‘z (~20 daq, 10 ball), 2-topshiriq ≥200 so‘z (~40 daq, 15 ball). Istalgan bo‘lim baraji bajarilmasa, umumiy ball B2 (46–69) yoki C1 (70–100) doirasida bo‘lsa ham sertifikat berilmaydi. 1-topshiriqda 140–165 so‘zlik aniq 3 abzatsli tuzilma sizni vaqtdan yutqazmay C1 bandiga olib chiqadi.",
+      "ruExplanation": "В официальном формате YEE TYS (180 мин, 2026-11-23) на Yazma отводится 60 мин и 25 баллов (порог ≥16/25): Задание 1 — ≥125 слов (~20 мин, 10 б.), Задание 2 — ≥200 слов (~40 мин, 15 б.). При недоборе любого из 4 порогов (8/6/16/16) сертификат не выдаётся. Чёткий каркас из 3 абзацев (140–165 слов) выводит Задание 1 на уровень C1."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Dinamika Leksikasi · B2 → C1",
+      "badgeRu": "Лексика динамики · B2 → C1",
+      "title": "«Arttı / Azaldı / Aynı kaldı» o‘rniga C1 trend fe’llari",
+      "titleRu": "Глаголы и словосочетания динамики C1 вместо «arttı / azaldı»",
+      "turkishText": "yükseliş eğilimi · ivme kazanmak · ılımlı artış · zirve yapmak  |  düşüş eğilimi · keskin düşüş · kademeli azalma · dibe vurmak  |  yatay seyir · dalgalı seyir · durağanlaşmak · dengeye oturmak",
+      "pronunciation": "[iv-ME ka-zan-mak · ya-TAY se-yir · du-ra-an-laş-MAK · den-ge-YE o-tur-mak]",
+      "uzExplanation": "B2 darajasida nomzod bir xil fe’lni 5–6 marta takrorlaydi («arttı, yine arttı»). C1 darajasida o‘zgarishning TEZLIGI va SHAKLI farqlanadi: sekin va bir tekis o‘sish = `ılımlı artış`, keskin pasayish = `keskin düşüş`, asta-sekin kamayish = `kademeli azalma`, eng baland nuqta = `zirve yapmak`, eng quyi nuqta = `dibe vurmak`, o‘zgarishsiz chiziq = `yatay seyir / durağanlaşmak`.",
+      "ruExplanation": "На C1 важны не только направление, но и скорость/форма тренда: `ılımlı artış` (умеренный рост), `ivme kazanmak` (набирать темп), `kademeli azalma` (постепенное снижение), `zirve yapmak` (достичь пика), `yatay seyir` / `durağanlaşmak` (плато, стагнация), `dengeye oturmak` (стабилизироваться)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Qiyoslash Sintaksisi · C1",
+      "badgeRu": "Синтаксис сопоставления · C1",
+      "title": "Satr sanash emas, ko‘rsatkichlarni o‘zaro bog‘lash",
+      "titleRu": "Сравнение категорий вместо перечисления строк",
+      "turkishText": "teşkil etmek · önüne geçmek · gerisinde kalmak · ikiye katlamak · makas kapanmak · baş başa gitmek · tersine dönmek",
+      "pronunciation": "«... %56'sını teşkil ederken ... gerisinde kalmıştır.» · «... -ken / buna karşın / aksine»",
+      "uzExplanation": "Ikki qatorni alohida ikki sodda gapda yozish B2 belgisidir. Ularni bitta murakkab C1 gapida qiyoslang: `-ken` ravishdoshi (`... ivme kazanırken ... durağanlaşmıştır`), nisbiy ulush (`toplam harcamaların %42'sini teşkil etmektedir`), yetakchilik (`2021'de ilk kez ... önüne geçmiştir`), tafovut qisqarishi (`iki grup arasındaki makas kapanmıştır`) va rasmiy hisobot kesimi (`-maktadır / -mıştır`).",
+      "ruExplanation": "Объединяйте показатели в сложные сопоставительные фразы через `-ken` (`... ivme kazanırken ... gerisinde kalmıştır`), `teşkil etmek` (составлять долю), `önüne geçmek` (опередить), `makas kapanmak` (разрыв сократился) и академические сказуемые `-maktadır / -mıştır`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "B2 vs C1 · Jonli Qiyos",
+      "badgeRu": "B2 vs C1 · Живое сравнение",
+      "title": "Xuddi shu ma’lumot: B2 bayoni vs C1 tahliliy sintezi",
+      "titleRu": "Одни и те же данные: описание B2 против синтеза C1",
+      "turkishText": "B2: «2020'de çevrim içi kurs %18 idi, 2024'te %38 oldu. Yüz yüze kurs azaldı.»  |  C1: «Grafikten anlaşıldığı üzere, 2020 kırılma yılından sonra çevrim içi kurslar yirmi yüzde puanlık gözle görülür bir sıçramayla payını ikiye katlarken yüz yüze eğitim kademeli azalma eğilimine girmiştir.»",
+      "pronunciation": "[gra-fik-TEN an-la-şıl-dı-ı ü-ze-RE · kı-rıl-MA yı-lı · yüz-DE pu-an]",
+      "uzExplanation": "Farqga qarang: B2 versiyasi shunchaki raqamni ko‘chiradi va taqqoslash vositasidan mahrum. C1 versiyasi esa: 1) kirish qolipi (`Grafikten anlaşıldığı üzere`), 2) burilish nuqtasi (`2020 kırılma yılı`), 3) aniq o‘lchov (`yirmi yüzde puanlık`, `ikiye katlarken`), 4) ziddiyatli qarama-qarshilik (`kademeli azalma eğilimine girmiştir`) ni bitta ixcham gapda jamlaydi.",
+      "ruExplanation": "Сравните: вариант B2 просто пересказывает две цифры, а вариант C1 объединяет вводную формулу (`Grafikten anlaşıldığı üzere`), точку перелома (`kırılma yılı`), точную меру (`yirmi yüzde puanlık`, `ikiye katlarken`) и контрастную динамику в едином связном предложении."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Foiz va Imlo Tuzog‘i",
+      "badgeRu": "Узбекский ↔ Турецкий · Ловушка процентов",
+      "title": "«%56'sını» (chapda!) va «yüzde» ≠ «yüzde puan»",
+      "titleRu": "«%56'sını» (знак слева!) и «yüzde» ≠ «yüzde puan»",
+      "turkishText": "%56'sını teşkil etmektedir  |  %22'den %30'a çıkarak sekiz yüzde puan artmıştır  |  %28 dolaylarında seyretmiştir",
+      "pronunciation": "TDK imlosi: % belgisi raqamdan OLDIN va bo‘shliqsiz! (%30'u, %56'sını, %14'lük)",
+      "uzExplanation": "O‘zbek tilida foiz belgisi raqamdan keyin qo‘yiladi («56% ni»). Turk tilida (TDK qoidasi!) `%` belgisi HAMISHA raqamdan OLDIN va bo‘shliqsiz yoziladi: `%56'sını` (o‘qilishi: *yüzde elli altısını*, oxiri `ı` unlisi bilan tugagani uchun `-sını`), `%30'unu` (*otuzunu*). Ikkinchi xato: `%22` dan `%30` ga chiqqanda «%8 arttı» yozish matematik xatodir — to‘g‘risi **`sekiz yüzde puan artmıştır`**!",
+      "ruExplanation": "По правилам TDK знак `%` ставится СТРОГО слева от числа без пробела, а аффикс согласуется с чтением числа: `%56'sını` (elli altı → -sını), `%30'unu` (otuz → -unu). Рост доли с 22% до 30% — это `sekiz yüzde puan` (8 процентных пунктов), а не «%8 arttı».",
+      "wrongUzbekTransfer": "Hizmet sektörü 56%'sini teşkil yaptı ve 22%'den 30%'a çıkarak %8 arttı. (❌)",
+      "naturalTurkish": "Hizmet sektörü toplam istihdamın %56'sını teşkil etmektedir ve ilgili oran %22'den %30'a yükselerek sekiz yüzde puanlık artış göstermiştir."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Grafik Tahlilida 3 Tuzoq!",
+      "badgeRu": "Ложные друзья · 3 ловушки в анализе графиков!",
+      "title": "seyretmek ≠ sayr etmoq! · katlamak (baravar oshirmoq) ≠ faqat buklamoq! · makas (tafovut) ≠ faqat qaychi!",
+      "titleRu": "seyretmek (держаться на уровне) · katlamak (удваивать) · makas (разрыв показателей)",
+      "turkishText": "%30 bandında seyretmek  |  sayıyı ikiye katlamak  |  iki oran arasında makas kapanmak",
+      "pronunciation": "[sey-ret-MEK · i-ki-YE kat-la-mak · ma-KAS ka-pan-mak]",
+      "uzExplanation": "1) **`seyretmek`**: o‘zbekcha «sayr etmoq» (yurish) emas! Kundalik turkchada «tomosha qilmoq», grafik va iqtisodiy hisobotlarda esa **«ma’lum darajada kechmoq, saqlanib turmoq»** (`yatay seyretmek`, `%28-%31 bandında seyretmiştir`).\n2) **`katlamak`**: o‘zbekcha «qatlamoq» (buklamoq) ma’nosidan tashqari, grafik sharhida **`ikiye/üçe katlamak`** = **ikki/uch baravar oshirmoq**!\n3) **`makas`**: nafaqat «qaychi», balki statistikada ikki ko‘rsatkich o‘rtasidagi **tafovut / oraliq** (`makas kapanmak` = farq qisqarmoq, `makas açılmak` = farq kattalashmoq)!",
+      "ruExplanation": "1) **`seyretmek`** в описании графиков означает «держаться на определённом уровне, протекать» (`yatay seyretmek`), а не «гулять». 2) **`katlamak`** (`ikiye katlamak`) означает «удвоить, кратно увеличить». 3) **`makas`** в статистике — «разрыв между показателями» (`makas kapanmak` — разрыв сократился, `makas açılmak` — увеличился).",
+      "wrongUzbekTransfer": "İşsizlik oranı sokakta seyrediyor ve iki yaş grubu arasındaki qayçı daraldı. (❌)",
+      "naturalTurkish": "İşsizlik oranı dört çeyrektir %9 bandında seyretmekte, iki yaş grubu arasındaki makas ise belirgin biçimde kapanmaktadır."
+    }
+  ],
+  "grammarLab": {
+    "title": "Akademik grafik fe’li zanjiri: dur → durağan → durağanlaş → durağanlaşmıştır",
+    "titleRu": "Цепочка академического глагола для графиков: dur → durağan → durağanlaş → durağanlaşmıştır",
+    "root": "dur",
+    "rootMeaningUz": "to‘xtamoq, bir joyda turmoq",
+    "rootMeaningRu": "останавливаться, стоять на месте",
+    "harmonyType": "2-way/4-way + ünsüz benzeşmesi (-mıştır)",
+    "chain": [
+      {
+        "suffix": "-ağan",
+        "surfaceForm": "durağan",
+        "triggerVowel": "u (kalın) → -ağan",
+        "ruleNoteUz": "Sifat yasovchi `-ağan` qo‘shimchasi (xuddi `olağan` kabi) «turg‘un, o‘sishdan to‘xtagan, barqaror» ma’nosidagi sifatni yasaydi.",
+        "ruleNoteRu": "Аффикс `-ağan` (как в `olağan`) образует прилагательное «стагнирующий, статичный, замерший».",
+        "meaningUz": "turg‘un, o‘zgarishsiz",
+        "meaningRu": "статичный, застойный"
+      },
+      {
+        "suffix": "-laş",
+        "surfaceForm": "durağanlaşmak",
+        "triggerVowel": "a (kalın) → -laş",
+        "ruleNoteUz": "Holatga o‘tish yasovchi `-laş` qo‘shilib grafik ko‘rsatkichining o‘sishdan to‘xtab tekislanishini bildiruvchi fe’lni hosil qiladi.",
+        "ruleNoteRu": "Аффикс `-laş` образует глагол перехода в состояние: «стагнировать, выходить на плато».",
+        "meaningUz": "turg‘unlashmoq, tekislanib qolmoq",
+        "meaningRu": "стагнировать, выравниваться"
+      },
+      {
+        "suffix": "-mış",
+        "surfaceForm": "durağanlaşmış",
+        "triggerVowel": "a (kalın, düz) → -mış",
+        "ruleNoteUz": "Natijaviy o‘tgan zamon `-mış` jadval yoki hisobotda qayd etilgan holatni obyektiv xabar shaklida beradi.",
+        "ruleNoteRu": "Аффикс `-mış` передаёт зафиксированный в таблице или отчёте результат.",
+        "meaningUz": "turg‘unlashgan",
+        "meaningRu": "стагнировавший / стабилизировался"
+      },
+      {
+        "suffix": "-tır",
+        "surfaceForm": "durağanlaşmıştır",
+        "triggerVowel": "ı (kalın) + ş (sert ünsüz) → -tır",
+        "ruleNoteUz": "`-mış` jarangsiz `ş` (Fıstıkçı Şahap) bilan tugagani uchun bildirma `-dır` jarangsizlashib `-tır` bo‘ladi; bu C1 rasmiy hisobot kesimining oltin belgisidir.",
+        "ruleNoteRu": "После глухой `ş` аффикс `-dır` оглушается в `-tır`; форма `-mıştır` — маркер официального академического отчёта уровня C1.",
+        "meaningUz": "turg‘unlashgan / turg‘unlashib qoldi (rasmiy hisobot)",
+        "meaningRu": "стабилизировался / перешёл в стагнацию (официальный стиль)"
+      }
+    ],
+    "challengePromptUz": "TYS Yazma 1-topshiriq hisobotida «Elektron kitob ulushi oxirgi ikki yilda 14% darajasida turg‘unlashdi» gapining TDK imlosiga va undoshlar uyg‘unligiga 100% mos shakli qaysi?",
+    "challengePromptRu": "Какой вариант фразы «Доля электронных книг за последние два года стабилизировалась на уровне 14%» на 100% соответствует нормам TDK?",
+    "challengeStem": "E-kitap payı son iki yılda ___ seviyesinde ___.",
+    "challengeOptions": [
+      "%14 ... durağanlaşmıştır",
+      "14% ... durağanlaşmışdır",
+      "%14 ... durağanlaşmişdir",
+      "14% ... durağanlaşmıştır"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "1) Turkchada `%` belgisi raqam chapida bo‘shliqsiz yoziladi (`%14`); 2) `durağanlaş-` qalin `a` unlisi bilan tugagani uchun `-mış` va jarangsiz `ş` dan keyin `-tır` ulanadi: `durağanlaşmıştır`.",
+    "explanationRu": "1) Знак `%` в турецком пишется слева от числа без пробела (`%14`); 2) после твёрдой `a` и глухой `ş` присоединяются `-mış` + `-tır`: `durağanlaşmıştır`."
+  },
+  "speaking": {
+    "scenario": "TYS Yazma 1-topshirig‘ini yozishdan oldin qiyosiy jadvalning asosiy tendensiyasini 45 soniyada og‘zaki rejalashtirish",
+    "scenarioRu": "Устное планирование главного тренда сравнительной таблицы за 45 секунд перед написанием Задания 1 TYS",
+    "targetPhrase": "Grafikten anlaşıldığı üzere, yenilenebilir enerji payı 2021 kırılma yılından sonra hızla ivme kazanırken kömür kullanımı kademeli azalma göstermiştir.",
+    "pronunciationGuide": "[gra-fik-TEN an-la-şıl-dı-ı ü-ze-RE · kı-rıl-MA yı-lın-dan son-ra iv-ME ka-za-nır-ken · ka-de-me-Lİ a-zal-ma gös-ter-miş-tir]",
+    "meaningUz": "Grafikdan anglashilganidek, qayta tiklanuvchi energiya ulushi 2021-yilgi burilish yilidan so‘ng tez sur’at olar ekan, ko‘mir iste’moli bosqichma-bosqich kamayish ko‘rsatgan.",
+    "meaningRu": "Как следует из графика, доля возобновляемой энергетики быстро набрала темп после переломного 2021 года, тогда как потребление угля показало постепенное снижение.",
+    "roleplayPromptTr": "Karşınızda 2019-2024 yıllarında gençlerin basılı kitap ve çevrim içi sesli kitap kullanım oranlarını gösteren bir karşılaştırma tablosu var. Yazmaya başlamadan önce bu tablonun genel eğilimini ve en dikkat çekici farkını iki üç C1 cümlesiyle sözlü olarak özetler misiniz?",
+    "roleplayPromptUz": "Oldingizda 2019–2024-yillarda yoshlarning bosma kitob va onlayn audiokitobdan foydalanish ulushlarini ko‘rsatuvchi qiyosiy jadval turibdi. Yozishni boshlashdan avval ushbu jadvalning umumiy tendensiyasini va eng yorqin farqini 2–3 ta C1 gapida og‘zaki jamlaysizmi?",
+    "roleplayPromptRu": "Перед вами сравнительная таблица долей чтения печатных книг и прослушивания аудиокниг молодёжью за 2019–2024 гг. Перед написанием текста резюмируйте общий тренд и ключевой контраст в 2–3 предложениях уровня C1.",
+    "modelReplies": [
+      "Tablodan anlaşıldığı üzere, beş yıllık dönemde sesli kitap dinleme oranı kesintisiz bir yükseliş eğilimi sergileyerek payını neredeyse ikiye katlamıştır. Buna karşın basılı kitap kullanımı 2021 kırılma yılından sonra belirgin biçimde ivme kaybetmiş ancak son iki yılda %42 dolaylarında dengeye oturmuştur. Genel olarak iki format arasındaki makasın hızla kapandığı görülmektedir.",
+      "Karşılaştırma tablosundaki oran dağılımı incelendiğinde, dijital sesli yayınların 2022 sonrasında gözle görülür biçimde öne çıktığı dikkati çekmektedir. Basılı kitap hâlâ toplam okuma süresinin yarıya yakınını teşkil etse de yükseliş eğilimi bütünüyle çevrim içi platformlarda yoğunlaşmıştır; dolayısıyla alışkanlıklarda kademeli bir dönüşüm yaşandığı söylenebilir."
+    ],
+    "tipsUz": [
+      "Yozishni boshlashdan oldin 3 daqiqa davomida jadvaldan faqat 3 narsani belgilang: 1) umumiy yo‘nalish (`genel eğilim`), 2) eng katta sakrash yoki `kırılma yılı`, 3) eng yorqin taqqoslash (`makas kapanmak` / `önüne geçmek`).",
+      "Har bir abzatsda `-maktadır / -mıştır` akademik kesimlarini tabiiy navbatlashtiring va har bir foizda `%` ni raqamdan chapga qo‘yganingizni tekshiring."
+    ],
+    "tipsRu": [
+      "Перед письмом потратьте 3 минуты, чтобы выделить в таблице 3 опоры: 1) общий тренд (`genel eğilim`), 2) главный скачок или `kırılma yılı`, 3) ключевое сравнение (`makas kapanmak` / `önüne geçmek`).",
+      "Чередуйте академические сказуемые `-maktadır / -mıştır` и проверяйте постановку знака `%` слева от числа."
+    ]
+  },
+  "reading": {
+    "title": "TYS Yazma 1-topshiriq tahlili: Bitta jadval, ikki daraja (B2 vs C1 namunalari)",
+    "titleRu": "Разбор Задания 1 TYS Yazma: одна таблица, два уровня (образцы B2 и C1)",
+    "passageTr": "Yunus Emre Enstitüsü tarafından uygulanan TYS Yazma oturumunun birinci görevinde adaylardan, sunulan bir grafik, pasta diyagramı ya da karşılaştırma tablosunu yaklaşık yirmi dakika içinde en az yüz yirmi beş sözcükle nesnel biçimde yorumlamaları beklenir. Aşağıdaki değerlendirme atölyesinde aynı veri seti için yazılmış iki farklı yanıt incelenmektedir. Veri seti, 2019-2024 yılları arasında büyük kentlerdeki hanelerin dijital ödeme, nakit harcama ve temassız kart kullanım oran dağılımını göstermektedir: 2019 yılında nakit %52, kart %36, mobil ödeme %12 iken 2021 yılında nakit %38, kart %41, mobil ödeme %21'e ulaşmış; 2024 yılında ise nakit %22'ye gerilerken kart %43 dolaylarında kalmış, mobil ödeme %35 ile dikkat çekici bir sıçrama yapmıştır.\n\nB2 düzeyindeki ilk aday yanıtına şöyle başlamıştır: «Bu tabloda üç ödeme şekli vardır. 2019 yılında nakit yüzde 52 idi, kart yüzde 36 idi, mobil ödeme yüzde 12 idi. Sonra 2021 yılında nakit yüzde 38 oldu ve düştü. Kart yüzde 41 oldu, mobil ödeme yüzde 21 oldu. 2024 yılında nakit yüzde 22 oldu, kart yüzde 43 oldu, mobil ödeme yüzde 35 oldu. Bence insanlar artık telefon kullanmayı daha çok seviyor.» Bu metin dil bilgisi açısından anlaşılır olsa da iki temel nedenle C1 bandına çıkamamaktadır: İlk olarak veriyi çözümlemek yerine her satırı mekanik biçimde sıralamakta ve yalnızca «oldu, düştü» gibi dar bir sözcük dağarcığına yaslanmaktadır. İkinci olarak son cümlede tabloda yer almayan öznel bir gerekçe öne sürerek nesnel raporlama çerçevesinin dışına çıkmaktadır.\n\nBuna karşılık C1 düzeyindeki ikinci örnek, ilk paragrafta genel eğilimi tek bir sentez cümlesiyle kurar: «Karşılaştırma tablosundan anlaşıldığı üzere, 2019-2024 döneminde nakit harcamalar keskin bir düşüş eğilimi sergilerken dijital ve mobil ödeme araçları hızla ivme kazanmıştır.» Gelişme paragrafında aday sayıları anlamlı ilişkilere bağlar: 2021 kırılma yılında temassız kart kullanımının ilk kez nakdin önüne geçtiğini, mobil ödemelerin beş yıl içinde payını neredeyse üçe katlayarak yirmi üç yüzde puanlık bir artış yakaladığını ve 2024'te nakit ile kart arasındaki makasın yirmi bir yüzde puana açıldığını belirtir. Ayrıca kart kullanımının 2021 sonrasında %41-%43 bandında yatay seyir izlediğini vurgulayarak verideki durağanlaşmayı da kaçırmaz. Sonuç cümlesinde dış yorum eklemeden nakit ağırlıklı alışkanlığın yerini çok kanallı dijital ödemelere bıraktığını özetleyerek hem sözcük çeşitliliği hem de yapısal tutarlılık ölçütlerinde üst bandı yakalar.",
+    "question": {
+      "id": "q_tr_tys_06_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Tahlil matniga ko‘ra B2 darajasidagi birinchi namuna grammatik jihatdan tushunarli bo‘lsa-da, qaysi ikki asosiy sababga ko‘ra C1 darajasiga ko‘tarila olmagan?",
+      "textRu": "По каким двум основным причинам первый образец уровня B2 не смог выйти на уровень C1, несмотря на понятную грамматику?",
+      "options": [
+        "Ma’lumotni tahlil qilib guruhlash o‘rniga satrlarni mexanik tarzda birma-bir sanab chiqib tor lug‘atga tayangan hamda jadvalda yo‘q shaxsiy sabab qo‘shib xolis hisobot doirasidan chiqib ketgan",
+        "So‘z soni 125 tadan ancha kam bo‘lgan hamda 2019 va 2024-yillardagi barcha raqamlarni mutlaqo noto‘g‘ri hisoblagan",
+        "Naqd pul va mobil to‘lov haqida umuman yozmagan, faqat kontaktsiz kartalar tarixiga to‘xtalgan",
+        "Jadval o‘rniga rasmiy dilekçe formatida murojaat yozib, imlo qoidalarini butunlay e’tiborsiz qoldirgan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Matnning 2-abzatsida ikki sabab ochiq ko‘rsatilgan: 1) ma’lumotni tahlil qilish o‘rniga satrlarni mexanik sanab, «oldu, düştü» kabi tor lug‘atga tayanish; 2) oxirgi gapda jadvalda yo‘q shaxsiy sabab («Bence insanlar telefon kullanmayı daha çok seviyor») qo‘shib xolislikdan chiqish.",
+      "explanationRu": "Во 2-м абзаце прямо названы две причины: механическое перечисление строк с бедной лексикой («oldu, düştü») и субъективный домысел в последнем предложении, выходящий за рамки объективного отчёта.",
+      "explanations": [
+        "To‘g‘ri! Matndagi «İlk olarak... İkinci olarak...» qismida aynan shu ikki zaif tomon ko‘rsatilgan.",
+        "Matnda raqamlar noto‘g‘ri hisoblangani yoki hajm yetmagani haqida gapirilmagan; raqamlar to‘g‘ri ko‘chirilgan, ammo tahlil qilinmagan.",
+        "B2 nomzodi uchala to‘lov turini ham sanab o‘tgan.",
+        "B2 nomzodi dilekçe emas, jadval tasviri yozgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_tys_06_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matndagi 2019–2024 to‘lov jadvaliga va C1 namuna tahliliga ko‘ra quyidagilardan qaysi biri to‘g‘ri?",
+        "textRu": "Какое утверждение верно согласно таблице платежей за 2019–2024 гг. и разбору образца C1?",
+        "options": [
+          "2021-yilgi burilish yilida kontaktsiz karta ilk bor naqd puldan o‘zib ketgan, undan keyin esa %41–%43 oralig‘ida gorizontal kechishga (`yatay seyir`) o‘tgan",
+          "2024-yilga kelib mobil to‘lov kontaktsiz kartadan o‘zib ketib, barcha to‘lovlarning yarmidan ko‘pini tashkil qilgan",
+          "Naqd pul ulushi besh yil davomida 52% atrofida o‘zgarmasdan barqaror saqlanib qolgan",
+          "Mobil to‘lov 2019-yildan 2024-yilgacha atigi 12 foiz punktga oshgan va 2021-yilda keskin tushib ketgan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnda 2021-yilda karta (%41) ilk bor naqd puldan (%38) o‘zib ketgani (`önüne geçtiğini`), keyin 2024-yilgacha %41–%43 bandida `yatay seyir` ko‘rsatgani aniq bayon qilingan.",
+        "explanationRu": "В тексте указано, что в переломном 2021 году карты (41%) впервые опередили наличные (38%), а затем стабилизировались в диапазоне 41%–43% (`yatay seyir`).",
+        "explanations": [
+          "To‘g‘ri! 2021 `kırılma yılı` (%41 > %38) va 2021–2024 `%41-%43 yatay seyir` matnda so‘zma-so‘z tasdiqlangan.",
+          "2024-yilda mobil to‘lov %35, karta esa %43 bo‘lib qolgan — mobil to‘lov kartadan o‘zib ketmagan.",
+          "Naqd pul %52 dan %22 ga keskin pasaygan.",
+          "Mobil to‘lov %12 dan %35 ga — ya’ni 23 foiz punktga (`yirmi üç yüzde puan`) oshgan."
+        ]
+      },
+      {
+        "id": "q_tr_tys_06_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "C1 namuna muallifi mobil to‘lovning 2019-yildagi %12 dan 2024-yildagi %35 ga ko‘tarilishini qaysi aniq raqamli-leksik birikma bilan ifodalagan?",
+        "textRu": "Каким точным числовым и лексическим выражением автор образца C1 описал рост мобильных платежей с 12% в 2019 г. до 35% в 2024 г.?",
+        "options": [
+          "Ulushini deyarli uch baravar oshirib (`neredeyse üçe katlayarak`) yigirma uch foiz punktlik (`yirmi üç yüzde puanlık`) o‘sishga erishgani orqali",
+          "Ko‘rsatkich besh yilda eng quyi nuqtaga tushib (`dibe vurarak`) keyin barqarorlashgani orqali",
+          "Besh yil ichida yigirma uch foizga kamayib, naqd pul bilan yonma-yon (`baş başa`) borgani orqali",
+          "Faqat «2019-yilda 12 edi, 2024-yilda 35 bo‘ldi, odamlar telefonni yaxshi ko‘radi» tarzidagi shaxsiy izoh orqali"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnning 3-abzatsida: «mobil ödemelerin beş yıl içinde payını neredeyse üçe katlayarak yirmi üç yüzde puanlık bir artış yakaladığını» deyilgan (35 − 12 = 23 foiz punkti / `yüzde puan`; 35 ≈ 3 × 12).",
+        "explanationRu": "В 3-м абзаце использована точная формула: «payını neredeyse üçe katlayarak yirmi üç yüzde puanlık bir artış yakaladığını» (35 − 12 = 23 процентных пункта).",
+        "explanations": [
+          "To‘g‘ri! Ham karraviy qiyos (`neredeyse üçe katlayarak`), ham aniq foiz punkti (`yirmi üç yüzde puanlık`) C1 aniqligini ko‘rsatadi.",
+          "`Dibe vurmak` pasayishni bildiradi, mobil to‘lov esa tez o‘sgan.",
+          "Mobil to‘lov kamaymagan va naqd pul (%22) bilan teng emas (%35).",
+          "Bu B2 namunasining xato uslubi, C1 namunasiniki emas."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_tys_06_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "C1 grafik sharhida «Xizmat ko‘rsatish sohasi umumiy bandlikning 56 foizini tashkil etmoqda» gapidagi rasmiy C1 qo‘shma fe’lining asosiy birinchi so‘zini («tashkil» ma’nosida) yozing:",
+      "textRu": "Впишите ключевое первое слово официального составного глагола уровня C1 («составлять долю») в предложении для описания графика:",
+      "blankTemplate": "Hizmet sektörü, toplam istihdamın %56'sını ___ ederek diğer tüm alanların açık ara önünde yer almaktadır.",
+      "acceptedAnswers": [
+        "teşkil",
+        "Teşkil",
+        "Hizmet sektörü, toplam istihdamın %56'sını teşkil ederek diğer tüm alanların açık ara önünde yer almaktadır.",
+        "Hizmet sektörü, toplam istihdamın %56'sını teşkil ederek diğer tüm alanların açık ara önünde yer almaktadır"
+      ],
+      "explanation": "`teşkil etmek` (tashkil etmoq) — doiraviy diagramma va jadval ulushlarini bayon qilishda oddiy `oluşturmak` / `olmak` o‘rniga ishlatiladigan eng nufuzli C1 akademik fe’lidir.",
+      "explanationRu": "`teşkil etmek` — престижный академический глагол уровня C1 для обозначения доли на диаграммах и в таблицах.",
+      "wrongFeedback": "Rasmiy akademik uslubda «tashkil etmoq» ma’nosini beruvchi «___ etmek» fe’lining birinchi so‘zini yozing (t-e-ş-k-i-l).",
+      "wrongFeedbackRu": "Впишите первую часть официального глагола «составлять долю» перед «ederek» (`teşkil`)."
+    },
+    "freePrompt": {
+      "id": "q_tr_tys_06_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 125,
+      "text": "TYS 2. Oturum · 1-topshiriq (20 daqiqa, ≥125 so‘z): Quyidagi 2019–2024-yillar «Universitet talabalarining tadqiqot manbalaridan foydalanish ulushi» qiyosiy jadvalini C1 akademik uslubida sharhlang. 3 abzatsli tuzilma (1. Umumiy tendensiya; 2. Asosiy taqqoslashlar, burilish yili va foiz punkti farqlari; 3. Xolis yakun) asosida yozing, grafikda yo‘q tashqi sabablarni to‘qimang va `%` belgisini TDK qoidasiga mos qo‘llang.",
+      "textRu": "TYS 2-я сессия · Задание 1 (20 мин, ≥125 слов): напишите объективный аналитический комментарий уровня C1 к таблице долей использования исследовательских источников студентами за 2019–2024 гг. Соблюдайте 3-частную структуру (общий тренд → сопоставления, переломный год и процентные пункты → нейтральный итог), не додумывайте внешних причин и соблюдайте правила TDK для `%`.",
+      "contextSnippet": "Qiyosiy jadval (Universitet talabalarining asosiy tadqiqot manbalari, %):\n• 2019: Bosma kitob/jurnal %54 | Akademik ma’lumotlar bazasi %30 | Ochiq video ma’ruza %16\n• 2021 (burilish yili): Bosma kitob/jurnal %39 | Akademik ma’lumotlar bazasi %38 | Ochiq video ma’ruza %23\n• 2024: Bosma kitob/jurnal %24 | Akademik ma’lumotlar bazasi %44 | Ochiq video ma’ruza %32\nYordamchi C1 vositalar: Grafikten anlaşıldığı üzere · yükseliş/düşüş eğilimi · kırılma yılı · önüne geçmek · yüzde puan · ikiye katlamak · teşkil etmek · makas.",
+      "sampleResponse": "Karşılaştırma tablosundan anlaşıldığı üzere, 2019-2024 yılları arasında üniversite öğrencilerinin araştırma kaynaklarına erişim alışkanlıklarında belirgin bir dijital dönüşüm yaşanmıştır. Genel eğilim incelendiğinde, basılı kitap ve dergi kullanımı beş yıl boyunca kesintisiz bir düşüş eğilimi sergilerken akademik veri tabanları ile açık video dersler istikrarlı biçimde ivme kazanmıştır.\n\nAyrıntılı oran dağılımına bakıldığında, 2019 yılında toplam kullanımın %54'ünü teşkil eden basılı kaynakların 2024'e gelindiğinde otuz yüzde puanlık keskin bir düşüşle %24'e gerilediği görülmektedir. Bu süreçte 2021 yılı önemli bir kırılma yılı olmuş; basılı kaynaklar (%39) ile akademik veri tabanları (%38) neredeyse baş başa gitmiş, ardından veri tabanları basılı yayınların önüne geçerek 2024'te %44 ile zirve yapmıştır. Öte yandan, başlangıçta en düşük paya sahip olan açık video dersler beş yılda payını tam ikiye katlayarak %16'dan %32'ye çıkmış ve basılı kaynakların belirgin biçimde önüne geçmiştir.\n\nSonuç olarak 2019'da basılı yayınların lehine olan orantısız dağılım 2024 itibarıyla tersine dönmüş; dijital akademik veri tabanları ile açık video dersler toplam araştırma kullanımının dörtte üçünden fazlasını (%76) teşkil eden ana mecralar hâline gelmiştir.",
+      "rubricCriteria": [
+        {
+          "id": "tys_06_w_c1",
+          "labelUz": "Hajm va 3 bosqichli tuzilma: kamida 125 so‘z (maqsad 140–175 so‘z); kirishda `genel eğilim`, o‘rtada guruhlangan qiyoslash va `kırılma yılı`, yakunda xolis sintez mavjud",
+          "labelRu": "Объём и 3-частная структура: минимум 125 слов (цель 140–175); во введении `genel eğilim`, в основной части сопоставления и `kırılma yılı`, в конце нейтральный итог"
+        },
+        {
+          "id": "tys_06_w_c2",
+          "labelUz": "C1 dinamika va qiyoslash leksikasi: quruq «arttı/azaldı» takrori o‘rniga `ivme kazanmak`, `keskin düşüş`, `önüne geçmek`, `ikiye katlamak`, `teşkil etmek`, `tersine dönmek` kabi aniq birliklar ishlatilgan",
+          "labelRu": "Лексика динамики и сравнения C1: вместо повторов «arttı/azaldı» применены точные выражения (`ivme kazanmak`, `keskin düşüş`, `önüne geçmek`, `ikiye katlamak`, `teşkil etmek`)"
+        },
+        {
+          "id": "tys_06_w_c3",
+          "labelUz": "Raqamli aniqlik va xolislik: foiz punkti (`otuz yüzde puanlık`) to‘g‘ri hisoblangan, jadvalda berilmagan tashqi sabablar («talabalar dangasa bo‘ldi» kabi) qo‘shilmagan",
+          "labelRu": "Точность данных и объективность: верно указаны процентные пункты (`yüzde puan`), отсутствуют субъективные домыслы вне таблицы"
+        },
+        {
+          "id": "tys_06_w_c4",
+          "labelUz": "TDK imlosi va akademik registr: `%` belgisi raqamdan chapda bo‘shliqsiz (`%54'ünü`, `%24'e`), `-maktadır / -mıştır` kesimlari hamda `de/da`, `ki` qoidalari benuqson bajarilgan",
+          "labelRu": "Орфография TDK и регистр: знак `%` слитно слева от числа (`%54'ünü`, `%24'e`), академические сказуемые `-maktadır / -mıştır`, верные `de/da` и `ki`"
+        }
+      ],
+      "explanation": "Namunaviy matn 163 so‘zdan iborat bo‘lib, mexanik satr sanashsiz 3 abzatsda umumiy tendensiya, 2021 burilish yili, 30 foiz punktlik pasayish, 2 baravar o‘sish va yakuniy %76 ulush sintezini mukammal TDK imlosida jamlaydi.",
+      "explanationRu": "Образец (163 слова) без механического перечисления строк раскрывает в 3 абзацах общий тренд, переломный 2021 год, спад на 30 процентных пунктов, двукратный рост и итоговый синтез доли 76% с безупречной орфографией TDK."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_tys_06_trap",
+      "skillDomain": "writing",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek tilidan interferensiya natijasida nomzod TYS grafik sharhida foiz belgisi, `teşkil etmek` fe’li va `yüzde puan` farqida 3 ta xato qildi. TDK imlosi va C1 uslubiga 100% mos variantni tanlang:",
+      "textRu": "Из-за узбекской интерференции кандидат допустил 3 ошибки в знаке `%`, глаголе `teşkil etmek` и разнице `yüzde / yüzde puan`. Выберите полностью правильный вариант уровня C1:",
+      "sentenceWithError": "2024 yılında yenilenebilir enerji 46%'sını teşkil yaptı ve 2019'daki 30%'dan %16 arttı.",
+      "options": [
+        "2024 yılında yenilenebilir enerji toplam üretimin %46'sını teşkil etmiş ve 2019'daki %30 seviyesinden on altı yüzde puan artmıştır.",
+        "2024 yılında yenilenebilir enerji toplam üretimin 46%'sını teşkil etmiş ve 2019'daki 30% seviyesinden %16 artmıştır.",
+        "2024 yılında yenilenebilir enerji toplam üretimin %46'ını teşkil yapmış ve 2019'daki %30'dan on altı yüzde puan artmışdır.",
+        "2024 yılında yenilenebilir enerji toplam üretimin % 46'sını teşkil etmiş ve 2019'daki % 30 seviyesinden %16 artmıştır."
+      ],
+      "correctIndex": 0,
+      "explanation": "1) `%` belgisi raqamdan chapda va bo‘shliqsiz (`%46'sını`, `%30`), 2) `teşkil yapmak` emas `teşkil etmek` (`teşkil etmiş`), 3) %30 dan %46 ga chiqish `on altı yüzde puan` (16 foiz punkti) va `artmıştır` (`ş` dan keyin `-tır`)!",
+      "explanationRu": "1) Знак `%` слитно слева (`%46'sını`, `%30`), 2) `teşkil etmek` (не `yapmak`), 3) переход с 30% к 46% — это `on altı yüzde puan`, плюс оглушение `artmıştır`.",
+      "explanations": [
+        "To‘g‘ri! `%` imlosi, `teşkil etmiş`, `on altı yüzde puan` va `artmıştır` to‘liq TDK hamda C1 me’yoriga mos.",
+        "`46%` va `30%` da `%` o‘ng tomonga yozilgan, shuningdek `%16 artmıştır` foiz punkti farqini buzadi.",
+        "`%46'ını` (to‘g‘risi `%46'sını`), `teşkil yapmış` (`etmiş`) va `artmışdır` (`artmıştır`) xatodir.",
+        "`% 46` va `% 30` da bo‘shliq qo‘yilgani TDK qoidasiga zid, `%16 artmıştır` esa matematik xatodir."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_tys_06_001",
+      "lemma": "karşılaştırma tablosu",
+      "pos": "tamlama",
+      "uz": "qiyosiy jadval",
+      "ru": "сравнительная таблица",
+      "exampleTr": "Karşılaştırma tablosu incelendiğinde beş yıl içinde toplu taşıma kullanımının özel araçlara kıyasla daha hızlı arttığı görülmektedir.",
+      "exampleUz": "Qiyosiy jadval tahlil qilinganda besh yil ichida jamoat transportidan foydalanish shaxsiy avtomobillarga nisbatan tezroq oshgani ko‘rinadi.",
+      "exampleRu": "При изучении сравнительной таблицы видно, что за пять лет пользование общественным транспортом выросло быстрее, чем личными автомобилями.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_002",
+      "lemma": "oran dağılımı",
+      "pos": "tamlama",
+      "uz": "ulush (foiz) taqsimoti",
+      "ru": "процентное распределение, распределение долей",
+      "exampleTr": "Pasta diyagramındaki oran dağılımı, hane halkı harcamalarının yarıdan fazlasının barınma ve gıdaya ayrıldığını ortaya koyuyor.",
+      "exampleUz": "Doiraviy diagrammadagi ulush taqsimoti uy xo‘jaligi xarajatlarining yarmidan ko‘pi uy-joy va oziq-ovqatga sarflanishini ko‘rsatmoqda.",
+      "exampleRu": "Распределение долей на круговой диаграмме показывает, что более половины расходов домохозяйств приходится на жильё и питание.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_003",
+      "lemma": "genel eğilim",
+      "pos": "tamlama",
+      "uz": "umumiy tendensiya (yo‘nalish)",
+      "ru": "общая тенденция, основной тренд",
+      "exampleTr": "C1 düzeyinde bir grafik yorumu, her sayıyı tek tek sıralamak yerine ilk paragrafta genel eğilimi özetler.",
+      "exampleUz": "C1 darajasidagi grafik sharhi har bir raqamni birma-bir sanash o‘rniga birinchi abzatsda umumiy tendensiyani umumlashtiradi.",
+      "exampleRu": "Комментарий к графику уровня C1 вместо поочерёдного перечисления всех чисел обобщает общую тенденцию в первом абзаце.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_004",
+      "lemma": "yükseliş eğilimi",
+      "pos": "tamlama",
+      "uz": "o‘sish (ko‘tarilish) tendensiyasi",
+      "ru": "тенденция к росту, восходящий тренд",
+      "exampleTr": "Yenilenebilir enerji yatırımları 2018'den bu yana kesintisiz bir yükseliş eğilimi sergilemektedir.",
+      "exampleUz": "Qayta tiklanuvchi energiya sarmoyalari 2018-yildan beri uzluksiz o‘sish tendensiyasini namoyon etmoqda.",
+      "exampleRu": "Инвестиции в возобновляемую энергетику с 2018 года демонстрируют непрерывную тенденцию к росту.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_005",
+      "lemma": "düşüş eğilimi",
+      "pos": "tamlama",
+      "uz": "pasayish tendensiyasi",
+      "ru": "тенденция к снижению, нисходящий тренд",
+      "exampleTr": "Basılı gazete tirajlarında son on yılda belirgin bir düşüş eğilimi gözlemlenmektedir.",
+      "exampleUz": "Bosma gazetalar adadida so‘nggi o‘n yilda yaqqol pasayish tendensiyasi kuzatilmoqda.",
+      "exampleRu": "В тиражах печатных газет за последнее десятилетие наблюдается выраженная тенденция к снижению.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_006",
+      "lemma": "yatay seyir",
+      "pos": "tamlama",
+      "uz": "gorizontal (o‘zgarmas, bir maromdagi) kechish",
+      "ru": "стабильная (горизонтальная) динамика, плато",
+      "exampleTr": "İki yıl boyunca sert değişimler yaşayan işsizlik oranı, 2023 sonrasında yatay seyir izlemiştir.",
+      "exampleUz": "Ikki yil davomida keskin o‘zgarishlarni boshdan kechirgan ishsizlik darajasi 2023-yildan keyin barqaror gorizontal kechishga o‘tgan.",
+      "exampleRu": "Уровень безработицы, переживший резкие колебания в течение двух лет, после 2023 года вышел на стабильную горизонтальную динамику.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_007",
+      "lemma": "dalgalı seyir",
+      "pos": "tamlama",
+      "uz": "tebranuvchan (o‘zgaruvchan) kechish",
+      "ru": "неустойчивая (волнообразная) динамика, колебания",
+      "exampleTr": "Mevsimsel turizm gelirleri yılın farklı çeyreklerinde dalgalı seyir gösterse de yıllık toplam artmıştır.",
+      "exampleUz": "Mavsumiy turizm daromadlari yilning turli choraklarida tebranuvchan kechish ko‘rsatsa-da, yillik jami ko‘rsatkich oshgan.",
+      "exampleRu": "Хотя сезонные доходы от туризма демонстрируют волнообразную динамику по кварталам, годовой итог вырос.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_008",
+      "lemma": "seyretmek",
+      "pos": "fiil",
+      "uz": "(ma’lum darajada) kechmoq, saqlanib turmoq (grafik tahlili fe’li)",
+      "ru": "держаться на уровне, проходить в пределах (о показателях графика)",
+      "exampleTr": "Genç nüfusun yabancı dil kursu katılımı dört yıl boyunca %28 ile %31 bandında seyretmiştir.",
+      "exampleUz": "Yoshlarning chet tili kurslariga qatnashishi to‘rt yil davomida 28% va 31% oralig‘ida kechgan.",
+      "exampleRu": "Участие молодёжи в курсах иностранных языков на протяжении четырёх лет держалось в диапазоне от 28% до 31%.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_009",
+      "lemma": "ivme kazanmak",
+      "pos": "fiil",
+      "uz": "sur’at olmoq, jadallashmoq",
+      "ru": "набирать темп, ускоряться",
+      "exampleTr": "Uzaktan eğitim platformlarına kayıtlar 2020'nin ikinci çeyreğinden itibaren hızla ivme kazanmıştır.",
+      "exampleUz": "Masofaviy ta’lim platformalarida ro‘yxatdan o‘tish 2020-yilning ikkinchi choragidan boshlab tez sur’at olgan.",
+      "exampleRu": "Регистрация на платформах дистанционного обучения начала стремительно набирать темп со второго квартала 2020 года.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_010",
+      "lemma": "ivme kaybetmek",
+      "pos": "fiil",
+      "uz": "sur’atini yo‘qotmoq, sekinlashmoq",
+      "ru": "терять темп, замедляться",
+      "exampleTr": "Başlangıçtaki hızlı genişlemenin ardından elektrikli araç satışları yılın son çeyreğinde ivme kaybetmiştir.",
+      "exampleUz": "Dastlabki tezkor kengayishdan so‘ng elektromobil savdosi yilning so‘nggi choragida sur’atini yo‘qotgan.",
+      "exampleRu": "После первоначального быстрого роста продажи электромобилей в последнем квартале года потеряли темп.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_011",
+      "lemma": "keskin düşüş",
+      "pos": "tamlama",
+      "uz": "keskin pasayish",
+      "ru": "резкое падение, стремительный спад",
+      "exampleTr": "Tablodaki en dikkat çekici veri, tek kullanımlık plastik tüketiminde görülen keskin düşüştür.",
+      "exampleUz": "Jadvaldagi eng diqqatga sazovor ma’lumot — bir martalik plastik iste’molida kuzatilgan keskin pasayishdir.",
+      "exampleRu": "Самым примечательным показателем в таблице является резкое падение потребления одноразового пластика.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_012",
+      "lemma": "ılımlı artış",
+      "pos": "tamlama",
+      "uz": "mo‘tadil (me’yoriy) o‘sish",
+      "ru": "умеренный рост",
+      "exampleTr": "Kütüphane üyeliğinde 2021 ile 2024 arasında sıçrama değil, yıllık %3 civarında ılımlı artış kaydedilmiştir.",
+      "exampleUz": "Kutubxona a’zoligida 2021 va 2024-yillar oralig‘ida keskin sakrash emas, yillik 3% atrofida mo‘tadil o‘sish qayd etilgan.",
+      "exampleRu": "В численности читателей библиотек между 2021 и 2024 годами зафиксирован не скачок, а умеренный рост около 3% в год.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_013",
+      "lemma": "kademeli azalma",
+      "pos": "tamlama",
+      "uz": "bosqichma-bosqich kamayish",
+      "ru": "постепенное снижение, поэтапное сокращение",
+      "exampleTr": "Kömür kullanımındaki kademeli azalma, beş yıllık zaman dilimine düzenli biçimde yayılmıştır.",
+      "exampleUz": "Ko‘mir iste’molidagi bosqichma-bosqich kamayish besh yillik davr mobaynida bir maromda taqsimlangan.",
+      "exampleRu": "Постепенное сокращение использования угля равномерно распределилось на пятилетний период.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_014",
+      "lemma": "zirve yapmak",
+      "pos": "fiil",
+      "uz": "eng yuqori cho‘qqiga chiqmoq",
+      "ru": "достигать пика, выходить на максимум",
+      "exampleTr": "Çevrim içi kurslara başvuru sayısı 2022 yılında 480 bin kişiyle zirve yapmış, ertesi yıl kısmen gerilemiştir.",
+      "exampleUz": "Onlayn kurslarga arizalar soni 2022-yilda 480 ming kishi bilan eng yuqori cho‘qqiga chiqqan, keyingi yili qisman pasaygan.",
+      "exampleRu": "Число заявок на онлайн-курсы достигло пика в 2022 году на отметке 480 тысяч человек, а в следующем году немного снизилось.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_015",
+      "lemma": "dibe vurmak",
+      "pos": "deyim",
+      "uz": "eng quyi nuqtaga tushib ketmoq",
+      "ru": "опуститься до минимума, достичь дна",
+      "exampleTr": "Sinema bileti satışları salgın döneminde dibe vurmuş ancak 2023 itibarıyla yeniden toparlanma sürecine girmiştir.",
+      "exampleUz": "Kino chiptalari savdosi pandemiya davrida eng quyi nuqtaga tushib ketgan, biroq 2023-yildan e’tiboran qayta tiklanish bosqichiga kirgan.",
+      "exampleRu": "Продажи билетов в кино достигли дна в период пандемии, однако с 2023 года вступили в фазу восстановления.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_016",
+      "lemma": "durağanlaşmak",
+      "pos": "fiil",
+      "uz": "turg‘unlashmoq, o‘sishdan to‘xtab tekislanmoq",
+      "ru": "стагнировать, выравниваться, переходить в застой",
+      "exampleTr": "Üç yıl üst üste büyüyen e-kitap pazarı, son iki dönemde %14 seviyesinde durağanlaşmıştır.",
+      "exampleUz": "Uch yil ketma-ket o‘sgan elektron kitob bozori so‘nggi ikki davrda 14% darajasida turg‘unlashgan.",
+      "exampleRu": "Рынок электронных книг, росший три года подряд, в последние два периода стабилизировался на уровне 14%.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_017",
+      "lemma": "dengeye oturmak",
+      "pos": "fiil",
+      "uz": "muvozanatga kelmoq, barqaror holatga o‘tmoq",
+      "ru": "стабилизироваться, прийти в равновесие",
+      "exampleTr": "İlk aylardaki sert dalgalanmaların ardından kira endeksi yıl sonunda yeni bir seviyede dengeye oturmuştur.",
+      "exampleUz": "Dastlabki oylardagi keskin tebranishlardan so‘ng ijara indeksi yil oxirida yangi darajada muvozanatga kelgan.",
+      "exampleRu": "После резких колебаний в первые месяцы индекс аренды к концу года стабилизировался на новом уровне.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_018",
+      "lemma": "tersine dönmek",
+      "pos": "fiil",
+      "uz": "teskarisiga o‘zgarmoq (tendensiya yo‘nalishini burmoq)",
+      "ru": "развернуться в обратную сторону, смениться противоположным трендом",
+      "exampleTr": "Uzun süre aşağı yönlü ilerleyen kırsal nüfus oranı, uzaktan çalışma olanaklarıyla birlikte tersine dönmüştür.",
+      "exampleUz": "Uzoq vaqt pasayish tomon borgan qishloq aholisi ulushi masofaviy ish imkoniyatlari bilan birga teskarisiga o‘zgargan.",
+      "exampleRu": "Доля сельского населения, долгое время снижавшаяся, с развитием удалённой работы развернулась в обратную сторону.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_019",
+      "lemma": "teşkil etmek",
+      "pos": "fiil",
+      "uz": "tashkil etmoq (C1 rasmiy-akademik uslubda)",
+      "ru": "составлять, образовывать (высокий академический стиль)",
+      "exampleTr": "Hizmet sektörü, toplam istihdamın %56'sını teşkil ederek diğer tüm alanların açık ara önünde yer almaktadır.",
+      "exampleUz": "Xizmat ko‘rsatish sohasi umumiy bandlikning 56 foizini tashkil etib, boshqa barcha sohalardan yaqqol oldinda turibdi.",
+      "exampleRu": "Сфера услуг составляет 56% общей занятости, с большим отрывом опережая все остальные отрасли.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_020",
+      "lemma": "önüne geçmek",
+      "pos": "fiil",
+      "uz": "o‘zib ketmoq, yetakchi o‘ringa chiqmoq",
+      "ru": "опередить, обойти, выйти вперёд",
+      "exampleTr": "Mobil bankacılık işlemleri 2021 yılında ilk kez şube içi işlemlerin önüne geçmiştir.",
+      "exampleUz": "Mobil banking amaliyotlari 2021-yilda ilk bor bank bo‘limi ichidagi amaliyotlardan o‘zib ketgan.",
+      "exampleRu": "Операции мобильного банкинга в 2021 году впервые опередили операции в отделениях банков.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_021",
+      "lemma": "gerisinde kalmak",
+      "pos": "fiil",
+      "uz": "ortda qolmoq (boshqa ko‘rsatkichdan past bo‘lmoq)",
+      "ru": "отставать, уступать (по показателям)",
+      "exampleTr": "Demir yolu taşımacılığındaki artış hızı, beklentilerin ve kara yolu hacminin oldukça gerisinde kalmıştır.",
+      "exampleUz": "Temir yo‘l tashuvlaridagi o‘sish sur’ati kutilgan natijalar va avtomobil yo‘llari hajmidan ancha ortda qolgan.",
+      "exampleRu": "Темпы роста железнодорожных перевозок заметно отстали от прогнозов и объёмов автомобильных перевозок.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_022",
+      "lemma": "katlamak",
+      "pos": "fiil",
+      "uz": "ikki/bir necha baravar oshirmoq",
+      "ru": "удвоить, кратно увеличить",
+      "exampleTr": "Üniversite, yurt dışı değişim programına kabul ettiği öğrenci sayısını dört yıl içinde neredeyse ikiye katlamıştır.",
+      "exampleUz": "Universitet xorijiy almashinuv dasturiga qabul qilgan talabalar sonini to‘rt yil ichida deyarli ikki baravar oshirgan.",
+      "exampleRu": "Университет за четыре года почти удвоил число студентов, принятых в программу зарубежного обмена.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_023",
+      "lemma": "makas kapanmak",
+      "pos": "deyim",
+      "uz": "tafovut (oraliq) qisqarmoq",
+      "ru": "сокращаться (о разрыве между показателями)",
+      "exampleTr": "Kadın ve erkek mezunların mühendislik bölümlerindeki temsil oranları arasında yıllar içinde makas kapanmıştır.",
+      "exampleUz": "Muhandislik yo‘nalishlarida ayol va erkak bitiruvchilar ulushi o‘rtasidagi tafovut yillar davomida qisqargan.",
+      "exampleRu": "Разрыв в доле выпускниц и выпускников инженерных факультетов с годами сократился.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_024",
+      "lemma": "baş başa gitmek",
+      "pos": "deyim",
+      "uz": "yonma-yon (deyarli teng ko‘rsatkichda) bormoq",
+      "ru": "идти вровень, на равных (о двух кривых или категориях)",
+      "exampleTr": "Grafikte iki farklı yaş grubunun dijital haber tüketimi 2022'ye kadar baş başa gitmiş, ardından ayrışmıştır.",
+      "exampleUz": "Grafikda ikki xil yosh guruhining raqamli yangiliklar iste’moli 2022-yilgacha deyarli teng borgan, so‘ngra ajralib ketgan.",
+      "exampleRu": "На графике потребление цифровых новостей двумя возрастными группами до 2022 года шло вровень, а затем разошлось.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_025",
+      "lemma": "yüzde puan",
+      "pos": "tamlama",
+      "uz": "foiz punkti (ikki foiz ko‘rsatkich orasidagi mutlaq farq)",
+      "ru": "процентный пункт",
+      "exampleTr": "Okuryazarlık oranı bir önceki döneme göre %88'den %92'ye çıkarak dört yüzde puanlık bir iyileşme göstermiştir.",
+      "exampleUz": "Savodxonlik darajasi oldingi davrga nisbatan 88% dan 92% ga ko‘tarilib, to‘rt foiz punktlik yaxshilanish ko‘rsatgan.",
+      "exampleRu": "Уровень грамотности вырос с 88% до 92% по сравнению с предыдущим периодом, показав улучшение на четыре процентных пункта.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_026",
+      "lemma": "kırılma yılı",
+      "pos": "tamlama",
+      "uz": "burilish yili (grafikda keskin o‘zgarish yuz bergan yil)",
+      "ru": "переломный год (год резкого изменения тренда)",
+      "exampleTr": "Tablodaki veriler açısından 2020 yılı, uzaktan çalışma alışkanlıklarını kalıcı biçimde değiştiren bir kırılma yılı olmuştur.",
+      "exampleUz": "Jadvaldagi ma’lumotlar nuqtayi nazaridan 2020-yil masofaviy ish odatlarini doimiy o‘zgartirgan burilish yili bo‘lgan.",
+      "exampleRu": "С точки зрения данных таблицы 2020 год стал переломным годом, необратимо изменившим практики удалённой работы.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_027",
+      "lemma": "gözle görülür",
+      "pos": "sıfat",
+      "uz": "yaqqol ko‘zga tashlanadigan, sezilarli",
+      "ru": "заметный, ощутимый, наглядный",
+      "exampleTr": "Büyük kentlerde bisiklet yolu uzunluğunun artmasıyla günlük kullanıcı sayısında gözle görülür bir yükseliş yaşanmıştır.",
+      "exampleUz": "Yirik shaharlarda velosiped yo‘laklari uzunligi oshishi bilan kundalik foydalanuvchilar sonida yaqqol o‘sish kuzatilgan.",
+      "exampleRu": "С увеличением протяжённости велодорожек в крупных городах произошёл заметный рост числа ежедневных пользователей.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_028",
+      "lemma": "orantısız",
+      "pos": "sıfat",
+      "uz": "nomutanosib, tengsiz",
+      "ru": "непропорциональный, несоразмерный",
+      "exampleTr": "Bölgeler arasındaki gelir dağılımı incelendiğinde yatırımların birkaç metropolde orantısız biçimde yoğunlaştığı görülür.",
+      "exampleUz": "Hududlar o‘rtasidagi daromad taqsimoti o‘rganilganda sarmoyalar bir nechta yirik shaharda nomutanosib ravishda jamlangani ko‘rinadi.",
+      "exampleRu": "При анализе распределения доходов по регионам видно, что инвестиции непропорционально сосредоточены в нескольких мегаполисах.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_029",
+      "lemma": "dolaylarında",
+      "pos": "zarf",
+      "uz": "atrofida, taxminan (C1 uslubida «yaklaşık» o‘rniga)",
+      "ru": "около, порядка, приблизительно",
+      "exampleTr": "Üniversite mezunu gençlerin tam zamanlı istihdam oranı ilgili yılın sonunda %64 dolaylarında gerçekleşmiştir.",
+      "exampleUz": "Oliy ma’lumotli yoshlarning to‘liq stavkali bandlik darajasi tegishli yil oxirida 64% atrofida qayd etilgan.",
+      "exampleRu": "Уровень полной занятости выпускников вузов к концу рассматриваемого года составил порядка 64%.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_06_030",
+      "lemma": "grafikten anlaşıldığı üzere",
+      "pos": "ifade",
+      "uz": "grafikdan anglashilganidek (C1 sharh kirish qolipi)",
+      "ru": "как следует из графика",
+      "exampleTr": "Grafikten anlaşıldığı üzere, genç yaş gruplarında basılı dergi okuma süresi her yıl düzenli biçimde azalmaktadır.",
+      "exampleUz": "Grafikdan anglashilganidek, yosh guruhlarida bosma jurnal o‘qish vaqti har yili muntazam ravishda kamayib bormoqda.",
+      "exampleRu": "Как следует из графика, в младших возрастных группах время чтения печатных журналов ежегодно и неуклонно сокращается.",
+      "topic": "TYS Yazma 1-topshiriq ustaxonasi: grafik, jadval va diagramma sharhi (≥125 so‘z, B2 vs C1 namunalari)",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_tys_06_1",
+      "front": "Genel eğilim",
+      "ipa": "[ge-NEL e-yi-lim]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Umumiy tendensiya (grafik sharhining kirish abzatsida beriladigan bosh yo‘nalish)",
+      "backRu": "Общая тенденция, основной тренд",
+      "example": "C1 düzeyinde bir grafik yorumu, her sayıyı tek tek sıralamak yerine ilk paragrafta genel eğilimi özetler.",
+      "exampleUz": "C1 darajasidagi grafik sharhi har bir raqamni birma-bir sanash o‘rniga birinchi abzatsda umumiy tendensiyani umumlashtiradi.",
+      "exampleRu": "Комментарий к графику уровня C1 вместо перечисления всех чисел обобщает общую тенденцию в первом абзаце."
+    },
+    {
+      "id": "fc_tr_tys_06_2",
+      "front": "Yatay seyir",
+      "ipa": "[ya-TAY se-yir]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Gorizontal (o‘zgarmas, bir maromdagi) kechish",
+      "backRu": "Стабильная (горизонтальная) динамика, плато",
+      "example": "İki yıl boyunca sert değişimler yaşayan işsizlik oranı, 2023 sonrasında yatay seyir izlemiştir.",
+      "exampleUz": "Ikki yil davomida keskin o‘zgarishlarni boshdan kechirgan ishsizlik darajasi 2023-yildan keyin barqaror gorizontal kechishga o‘tgan.",
+      "exampleRu": "Уровень безработицы, переживший резкие колебания в течение двух лет, после 2023 года вышел на стабильную горизонтальную динамику."
+    },
+    {
+      "id": "fc_tr_tys_06_3",
+      "front": "İvme kazanmak",
+      "ipa": "[iv-ME ka-zan-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Sur’at olmoq, jadallashmoq",
+      "backRu": "Набирать темп, ускоряться",
+      "example": "Uzaktan eğitim platformlarına kayıtlar 2020'nin ikinci çeyreğinden itibaren hızla ivme kazanmıştır.",
+      "exampleUz": "Masofaviy ta’lim platformalarida ro‘yxatdan o‘tish 2020-yilning ikkinchi choragidan boshlab tez sur’at olgan.",
+      "exampleRu": "Регистрация на платформах дистанционного обучения начала стремительно набирать темп со второго квартала 2020 года."
+    },
+    {
+      "id": "fc_tr_tys_06_4",
+      "front": "Zirve yapmak",
+      "ipa": "[zir-VE yap-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Eng yuqori cho‘qqiga chiqmoq",
+      "backRu": "Достигать пика, выходить на максимум",
+      "example": "Çevrim içi kurslara başvuru sayısı 2022 yılında 480 bin kişiyle zirve yapmış, ertesi yıl kısmen gerilemiştir.",
+      "exampleUz": "Onlayn kurslarga arizalar soni 2022-yilda 480 ming kishi bilan eng yuqori cho‘qqiga chiqqan, keyingi yili qisman pasaygan.",
+      "exampleRu": "Число заявок на онлайн-курсы достигло пика в 2022 году на отметке 480 тысяч человек, а затем немного снизилось."
+    },
+    {
+      "id": "fc_tr_tys_06_5",
+      "front": "Teşkil etmek",
+      "ipa": "[teş-KİL et-mek]",
+      "partOfSpeech": "fiil",
+      "backUz": "Tashkil etmoq (C1 rasmiy-akademik grafik va hisobot uslubida)",
+      "backRu": "Составлять, образовывать (высокий академический стиль)",
+      "example": "Hizmet sektörü, toplam istihdamın %56'sını teşkil ederek diğer tüm alanların açık ara önünde yer almaktadır.",
+      "exampleUz": "Xizmat ko‘rsatish sohasi umumiy bandlikning 56 foizini tashkil etib, boshqa barcha sohalardan yaqqol oldinda turibdi.",
+      "exampleRu": "Сфера услуг составляет 56% общей занятости, с большим отрывом опережая все остальные отрасли."
+    },
+    {
+      "id": "fc_tr_tys_06_6",
+      "front": "Makas kapanmak",
+      "ipa": "[ma-KAS ka-pan-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Ikki ko‘rsatkich o‘rtasidagi tafovut (oraliq) qisqarmoq",
+      "backRu": "Сокращаться (о разрыве между двумя показателями)",
+      "example": "Kadın ve erkek mezunların mühendislik bölümlerindeki temsil oranları arasında yıllar içinde makas kapanmıştır.",
+      "exampleUz": "Muhandislik yo‘nalishlarida ayol va erkak bitiruvchilar ulushi o‘rtasidagi tafovut yillar davomida qisqargan.",
+      "exampleRu": "Разрыв в доле выпускниц и выпускников инженерных факультетов с годами сократился."
+    },
+    {
+      "id": "fc_tr_tys_06_7",
+      "front": "Yüzde puan",
+      "ipa": "[yüz-DE pu-an]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Foiz punkti (ikki foiz ko‘rsatkich orasidagi mutlaq farq)",
+      "backRu": "Процентный пункт",
+      "example": "Okuryazarlık oranı bir önceki döneme göre %88'den %92'ye çıkarak dört yüzde puanlık bir iyileşme göstermiştir.",
+      "exampleUz": "Savodxonlik darajasi oldingi davrga nisbatan 88% dan 92% ga ko‘tarilib, to‘rt foiz punktlik yaxshilanish ko‘rsatgan.",
+      "exampleRu": "Уровень грамотности вырос с 88% до 92%, показав улучшение на четыре процентных пункта."
+    },
+    {
+      "id": "fc_tr_tys_06_8",
+      "front": "Kırılma yılı",
+      "ipa": "[kı-rıl-MA yı-lı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Burilish yili (grafikda tendensiya keskin o‘zgargan yil)",
+      "backRu": "Переломный год (год резкого изменения тренда)",
+      "example": "Tablodaki veriler açısından 2020 yılı, uzaktan çalışma alışkanlıklarını kalıcı biçimde değiştiren bir kırılma yılı olmuştur.",
+      "exampleUz": "Jadvaldagi ma’lumotlar nuqtayi nazaridan 2020-yil masofaviy ish odatlarini doimiy o‘zgartirgan burilish yili bo‘lgan.",
+      "exampleRu": "С точки зрения данных таблицы 2020 год стал переломным годом, необратимо изменившим практики удалённой работы."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_tys_06_m1",
+      "skillDomain": "writing",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "2020–2024-yillarda jamoat transporti ulushi %31 dan %45 ga ko‘tarilgan, shaxsiy avtomobil ulushi esa %50 dan %37 ga tushgan jadval uchun qaysi kirish-rivojlantirish jumlasi B2 dan C1 darajasiga chiqqan?",
+      "textRu": "Какой фрагмент для таблицы, где доля общественного транспорта выросла с 31% до 45%, а личных авто упала с 50% до 37%, соответствует уровню C1?",
+      "options": [
+        "Grafikten anlaşıldığı üzere, beş yıllık dönemde toplu taşıma on dört yüzde puanlık gözle görülür bir yükselişle özel araçların önüne geçerken bireysel otomobil kullanımı on üç yüzde puan gerilemiştir.",
+        "2020'de toplu taşıma 31% idi, 2024'te 45% oldu; araba ise 50%'den 37%'ye düştü çünkü bence şehirde park yeri bulunmuyor.",
+        "Tabloda iki tane çizgi var, biri yukarı gidiyor, öbürü aşağı gidiyor ve bu çok güzel bir gelişmedir.",
+        "Toplu taşıma %14 artarak yatay seyir izlemiştir; özel otomobil ise 2024 yılında zirve yapmıştır."
+      ],
+      "correctIndex": 0,
+      "explanation": "To‘g‘ri variant `Grafikten anlaşıldığı üzere`, aniq `on dört yüzde puanlık` / `on üç yüzde puan`, `önüne geçerken` qarama-qarshi qiyosi va xolis C1 uslubini birlashtiradi.",
+      "explanationRu": "Верный вариант сочетает вводную формулу, точные процентные пункты (`on dört / on üç yüzde puan`), сопоставление `önüne geçerken` и объективный стиль C1.",
+      "explanations": [
+        "To‘g‘ri! 45−31 = 14 va 50−37 = 13 foiz punkti, yetakchilik o‘zgarishi (`önüne geçerken`) va tashqi taxminsiz xolis sintez — mukammal C1.",
+        "B2 quruq sanab o‘tish + `31%` imlo xatosi + grafikda yo‘q shaxsiy sabab («bence park yeri bulunmuyor»).",
+        "Haddan tashqari umumiy A2/B1 tasvir («biri yukarı gidiyor») va hissiy baho («çok güzel»).",
+        "Faktik xato: o‘sish `yatay seyir` emas, pasaygan avtomobil esa `zirve` qilmagan."
+      ]
+    },
+    {
+      "id": "q_tr_tys_06_m2",
+      "skillDomain": "writing",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Dr. Deniz: Timur, pasta diyagramında 2019'da %15 olan e-ticaret payı 2024'te %30'a çıkmış, mağaza içi satışlar ise iki yıldır %62-%64 arasında kalmış. Bunu B2 tekrarlarından kurtarıp C1 diliyle nasıl yazarsın?",
+        "Aday Timur: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Dr. Denizning savoliga eng aniq, raqamli jihatdan benuqson C1 grafik sharhi bilan javob beruvchi variantni tanlang:",
+      "textRu": "Выберите математически и стилистически безупречный ответ уровня C1 на вопрос д-ра Дениз:",
+      "options": [
+        "2019-2024 döneminde e-ticaret payı on beş yüzde puanlık bir artışla hacmini tam ikiye katlayarak %30'a ulaşırken mağaza içi satışlar son iki yılda %62-%64 bandında yatay seyir izlemiştir.",
+        "E-ticaret %15 arttı ve çok yükseldi, mağaza satışları ise 2024'te dibe vurarak tamamen durdu.",
+        "2019'da 15% olan e-ticaret 2024'te 30% oldu; bence müşteriler kargo hızını çok beğendiği için böyle oldu.",
+        "Mağaza satışları e-ticaretin gerisinde kalarak orantısız biçimde tersine dönmüştür."
+      ],
+      "correctIndex": 0,
+      "explanation": "15% → 30% = `on beş yüzde puanlık artış` + `tam ikiye katlayarak`; %62–%64 oralig‘ida qolish = `yatay seyir izlemiştir`!",
+      "explanationRu": "Переход 15% → 30% точно передан как `on beş yüzde puan` и `ikiye katlayarak`, а диапазон 62%–64% — как `yatay seyir izlemiştir`.",
+      "explanations": [
+        "To‘g‘ri! Barcha raqamli munosabatlar, `%` imlosi va C1 trend leksikasi 100% aniq.",
+        "`%15 arttı` matematik jihatdan xato (nisbiy o‘sish 100%, mutlaq farq 15 foiz punkti / `yüzde puan`), do‘kon savdosi esa `dibe vurmak` emas.",
+        "O‘ng tomonda `%` imlo xatosi, quruq B2 sanash va diagrammada yo‘q tashqi taxmin («kargo hızını beğendiği için»).",
+        "Faktik xato: %62–%64 ulush %30 dan ortda qolmagan (`gerisinde kalmak` teskari ishlatilgan)."
+      ]
+    },
+    {
+      "id": "q_tr_tys_06_m3",
+      "skillDomain": "writing",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Rasmiy 2026-11-23 YEE TYS formatida Yazma 1-topshirig‘ining vaqt, hajm va umumiy sertifikat baraji qoidalari qaysi variantda to‘g‘ri keltirilgan?",
+      "textRu": "В каком варианте точно указаны лимит времени, объём и пороговые правила для Задания 1 Yazma в формате YEE TYS (2026-11-23)?",
+      "options": [
+        "1-topshiriq Yazma sessiyasining (60 daq, 25 ball) ~20 daqiqalik va 10 ballik qismi bo‘lib kamida 125 so‘z talab qiladi; sertifikat uchun Yazma jami baraji ≥16/25 (hamda Okuma ≥8, Dinleme ≥6, Konuşma ≥16) bajarilishi shart",
+        "1-topshiriq kamida 250 so‘z va 45 daqiqa davom etadi; Yazma baraji atigi 6 ball bo‘lib, umumiy ball 70 bo‘lsa baraj ahamiyatsiz",
+        "1-topshiriqda grafikdagi har bir sonni sanab 80 so‘z yozish C1 olish uchun yetarli, chunki asosiy ball faqat Okuma va Dinleme dan yig‘iladi",
+        "Yazma sessiyasi 1. Oturum bilan tanaffussiz o‘tkaziladi va 1-topshiriq faqat rasmiy tabriknoma yozishdan iborat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rasmiy 2026-11-23 TYS qoidalariga ko‘ra jami 180 daqiqa / 100 ball: Yazma (2. Oturum, 60 daq, 25 ball, baraj ≥16/25) 1-topshiriq (≥125 so‘z, ~20 daq, 10 ball) va 2-topshiriq (≥200 so‘z, ~40 daq, 15 ball) dan iborat; B2 (46–69) va C1 (70–100) uchun barcha 4 baraj (8/6/16/16) majburiy.",
+      "explanationRu": "По официальным правилам TYS 2026-11-23 (180 мин / 100 б.): Yazma (60 мин, 25 б., порог ≥16) включает Задание 1 (≥125 слов, ~20 мин, 10 б.) и Задание 2 (≥200 слов, ~40 мин, 15 б.); для B2 (46–69) и C1 (70–100) обязательны все 4 порога (8/6/16/16).",
+      "explanations": [
+        "To‘g‘ri! Vaqt (~20/60 daq), so‘z chegarasi (≥125), 10/25 ball va barcha 4 bo‘lim baraji (8/6/16/16) aniq keltirilgan.",
+        "1-topshiriq ≥125 so‘z (~20 daq), Yazma baraji 6 emas ≥16 ball va baraj buzilsa umumiy balldan qat’i nazar sertifikat berilmaydi.",
+        "80 so‘z minimal ≥125 so‘z chegarasidan past bo‘lib, Yazma alohida 25 ball va ≥16 barajga ega.",
+        "1. va 2. Oturum o‘rtasida tanaffus bor; 1-topshiriq dilekçe, e-posta yoki grafik/jadval sharhi bo‘lishi mumkin."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_tys_06_reinf",
+    "skillDomain": "writing",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: Grafikda besh yil davomida pasayib kelgan qishloq aholisi ulushi 2023-yilda yo‘nalishini o‘zgartirib o‘sa boshlaganini hamda shahar bilan o‘rtadagi tafovut qisqarganini qaysi C1 jumla eng aniq ifodalaydi?",
+    "textRu": "Закрепление: какая фраза уровня C1 наиболее точно передаёт разворот нисходящего тренда доли сельского населения в 2023 году и сокращение разрыва с городом?",
+    "options": [
+      "Beş yıl boyunca aşağı yönlü ilerleyen kırsal nüfus eğilimi 2023 kırılma yılında tersine dönmüş ve kent ile kır arasındaki makas kademeli olarak kapanmaya başlamıştır.",
+      "Kırsal nüfus 2023 yılında yatay seyir izleyerek dibe vurmuş ve kent ile aradaki fark tamamen durağanlaşmıştır.",
+      "Kırsal nüfus oranı 2023 yılında %50'nin gerisinde kalarak keskin düşüş eğilimini ikiye katlamıştır.",
+      "Kırsal nüfus beş yılda dalgalı seyir göstermiş, bence insanlar köylerde daha mutlu olduğu için geri dönmüştür."
+    ],
+    "correctIndex": 0,
+    "explanation": "Yo‘nalishning teskarisiga burilishi = `tersine dönmek`, keskin o‘zgarish yili = `kırılma yılı`, tafovut qisqarishi = `makas kapanmak` — uchala C1 birikma ham ma’noga 100% mos.",
+    "explanationRu": "Разворот тренда = `tersine dönmek`, год перелома = `kırılma yılı`, сокращение разрыва = `makas kapanmak` — идеальное попадание в смысл.",
+    "explanations": [
+      "To‘g‘ri! Tendensiya burilishi (`tersine dönmüş`) va tafovut qisqarishi (`makas ... kapanmaya başlamıştır`) mukammal ifodalangan.",
+      "`Yatay seyir` (o‘zgarmas) va `dibe vurmak` (eng tubga tushish) o‘sishga burilish ma’nosiga zid.",
+      "`Keskin düşüş` pasayish davom etganini bildiradi, burilishni emas.",
+      "Jadvalda yo‘q shaxsiy sabab («bence daha mutlu olduğu için») xolis grafik sharhi qoidasini buzadi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "seyretmek",
+      "turkishMeaningUz": "grafik va statistikada ma’lum darajada kechmoq, saqlanib turmoq (`yatay seyretmek`, `%30 bandında seyretmek`)",
+      "turkishMeaningRu": "в графиках и статистике: держаться на уровне, проходить в пределах (`yatay seyretmek`)",
+      "uzbekLookalike": "sayr etmoq",
+      "uzbekMeaning": "piyoda aylanib sayr qilmoq (TR: `gezintiye çıkmak / yürüyüş yapmak`)",
+      "exampleTr": "Enflasyon oranı son iki çeyrekte %35 dolaylarında yatay seyretmektedir."
+    },
+    {
+      "turkish": "katlamak",
+      "turkishMeaningUz": "grafik va hisobotlarda ikki/uch baravar oshirmoq (`payını ikiye katlamak`)",
+      "turkishMeaningRu": "в графиках и отчётах: удваивать, кратно увеличивать (`payını ikiye katlamak`)",
+      "uzbekLookalike": "qatlamoq",
+      "uzbekMeaning": "ko‘pincha kiyim yoki qog‘ozni buklamoq (turkchada buklash ma’nosi ham bor, lekin grafikda «baravar oshirish»dir)",
+      "exampleTr": "Dijital abonelikler dört yıl içinde toplam gelirini neredeyse ikiye katlamıştır."
+    },
+    {
+      "turkish": "makas",
+      "turkishMeaningUz": "statistikada ikki ko‘rsatkich o‘rtasidagi tafovut, farq oralig‘i (`makas kapanmak / açılmak`)",
+      "turkishMeaningRu": "в статистике: разрыв между двумя показателями (`makas kapanmak / açılmak`)",
+      "uzbekLookalike": "qaychi (faqat asbob sifatida)",
+      "uzbekMeaning": "o‘zbekchada «qaychi» statistik farq uchun ishlatilmaydi, turkcha iqtisodiy-grafik tilda esa `makas` eng keng tarqalgan C1 atamadir",
+      "exampleTr": "Bölgesel yatırımlar sayesinde iki kent arasındaki gelir dağılımı makası hızla kapanmıştır."
+    }
+  ],
+  "coversAuditGaps": [
+    "TYS Yazma Task 1 (≥125 words, 20 min, 10/25 pts; mandatory ≥16/25 Yazma threshold under 2026-11-23 YEE rules) dedicated chart, table, and pie-diagram commentary workshop with side-by-side B2 vs C1 diagnostic models",
+    "Quantitative Turkish academic precision: distinguishing percentage vs percentage points (yüzde vs yüzde puan), strict TDK left-attached percent orthography (%56'sını), and objective data synthesis without outside speculation",
+    "High-register dynamic trend and comparison lexicon (genel eğilim, kırılma yılı, yatay/dalgalı seyir, ivme kazanmak/kaybetmek, durağanlaşmak, teşkil etmek, makas kapanmak)"
+  ],
+  "culturalNoteUz": "TYS 2. Oturumda 1-topshiriq (grafik/jadval/diagramma) uchun yozuv varag‘ida birinchi navbatda 2–3 daqiqa davomida faqat eng muhim 3 ta nuqtani (umumiy yo‘nalish, burilish yili, eng katta farq) chetga belgilab oling va qolgan 17 daqiqada 140–165 so‘zlik ozoda, 3 abzatsli matn yozing. Muhim eslatma: BilimYo‘l TYS ustaxonalari va mashqlari 2026-11-23 Yunus Emre Enstitüsü imtihon formatiga muvofiq mustaqil tayyorgarlik uchun yaratilgan bo‘lib, rasmiy YEE sertifikati yoki empirik MTT/Rasch o‘lchovi o‘rnini bosmaydi.",
+  "culturalNoteRu": "На 2-й сессии TYS в 1-м задании (график/таблица/диаграмма) сначала потратьте 2–3 минуты на выделение 3 опорных точек (общий тренд, переломный год, главный контраст), а затем за 17 минут напишите аккуратный 3-абзацный текст на 140–165 слов. Важно: мастерские BilimYo‘l созданы для независимой подготовки по формату Yunus Emre Enstitüsü (2026-11-23) и не заменяют официальную сертификацию YEE или эмпирическую шкалу MTT/Rasch.",
+  "reviewStatus": "published"
+}

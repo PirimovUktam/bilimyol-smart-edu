@@ -2,7 +2,14 @@
   "schemaVersion": 1,
   "documentType": "placement_bank",
   "courseId": "course_eng_01",
-  "cefrRange": ["A1", "A2", "B1"],
+  "cefrRange": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
   "questions": [
     {
       "id": "q_eng_place_vocab_a1",
@@ -544,6 +551,549 @@
         "Keep the bike overnight without reporting": {
           "uz": "45 daqiqadan uzoq va xabar bermasdan saqlaş aynan qöşimça haqqa sabab böladi.",
           "ru": "Удержание велосипеда дольше 45 минут без сообщения о поломке как раз ведёт к доплате."
+        }
+      }
+    },
+    {
+      "id": "q_eng_place_vocab_b2",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_vocab",
+      "skillDomain": "vocabulary",
+      "difficulty": "hard",
+      "cefrLevel": "B2",
+      "topic": "Placement B2: Project workflow vocabulary",
+      "questionType": "multiple_choice",
+      "isPlacement": true,
+      "text": "Choose the most precise word: \"Automating invoice verification helped the accounting department ____ its monthly closing process from five days to two.\"",
+      "textRu": "Выберите наиболее точное слово: «Automating invoice verification helped the accounting department ____ its monthly closing process from five days to two.»",
+      "options": [
+        "streamline",
+        "postpone",
+        "hesitate",
+        "interrupt"
+      ],
+      "correctIndex": 0,
+      "explanation": "«Streamline» — iş jarayonini ortiqça bosqiçlardan tozalab tezlaştiriş va soddalaştiriş demakdir.",
+      "explanationRu": "«Streamline» означает оптимизировать и ускорить рабочий процесс, убрав лишние этапы.",
+      "wrongFeedback": "Buxgalteriya jarayonini beş kundan ikki kunga qisqartirişga mos keladigan fe’lni tanlang.",
+      "wrongFeedbackRu": "Выберите глагол, обозначающий ускорение и упрощение рабочего процесса.",
+      "mistakeFeedbackByOption": {
+        "streamline": {
+          "uz": "Töğri! «Streamline a process» — jarayonni soddalaştirib tezlaştiriş.",
+          "ru": "Верно! «Streamline a process» — оптимизировать процесс."
+        },
+        "postpone": {
+          "uz": "«Postpone» — keçiktiriş; jarayonni ikki kunga qisqartirişga zid.",
+          "ru": "«Postpone» — отложить, что противоречит сокращению срока."
+        },
+        "hesitate": {
+          "uz": "«Hesitate» — ikkilanmoq; jarayon bilan töğridan-töğri işlatilmaydi.",
+          "ru": "«Hesitate» — колебаться; не сочетается с «process»."
+        },
+        "interrupt": {
+          "uz": "«Interrupt» — uzib qöymoq; samaradorlikni oşiriş ma’nosini bermaydi.",
+          "ru": "«Interrupt» — прервать; не означает улучшение процесса."
+        }
+      }
+    },
+    {
+      "id": "q_eng_place_vocab_c1",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_vocab",
+      "skillDomain": "vocabulary",
+      "difficulty": "hard",
+      "cefrLevel": "C1",
+      "topic": "Placement C1: Risk mitigation collocation",
+      "questionType": "multiple_choice",
+      "isPlacement": true,
+      "text": "Select the best academic verb: \"Installing regional battery storage is designed to ____ the impact of summer power fluctuations on vaccine clinics.\"",
+      "textRu": "Выберите наиболее точный академический глагол: «Installing regional battery storage is designed to ____ the impact of summer power fluctuations on vaccine clinics.»",
+      "options": [
+        "aggravate",
+        "fabricate",
+        "mitigate",
+        "speculate"
+      ],
+      "correctIndex": 2,
+      "explanation": "«Mitigate the impact» — salbiy ta’sir yoki xavfni kamaytiriş / yumşatiş ma’nosidagi C1 kollokatsiyasi.",
+      "explanationRu": "«Mitigate the impact» — устойчивое сочетание C1 со значением «смягчить негативное воздействие».",
+      "wrongFeedback": "Zaxira batareyalar yozgi elektr uzilişlarining salbiy ta’sirini qanday özgartirişini öylang.",
+      "wrongFeedbackRu": "Подумайте, как резервные батареи влияют на негативные последствия перебоев сети.",
+      "mistakeFeedbackByOption": {
+        "aggravate": {
+          "uz": "«Aggravate» — yanada og‘irlaştirmoq, zaxira batareya maqsadiga teskari.",
+          "ru": "«Aggravate» — усугубить, противоположно цели резервного питания."
+        },
+        "fabricate": {
+          "uz": "«Fabricate» — öylab topmoq / soxtalaştirmoq, ma’noga mos emas.",
+          "ru": "«Fabricate» — сфабриковать, не подходит по контексту."
+        },
+        "mitigate": {
+          "uz": "Töğri! «Mitigate the impact» — salbiy oqibatni yumşatiş.",
+          "ru": "Верно! «Mitigate the impact» — смягчить последствия."
+        },
+        "speculate": {
+          "uz": "«Speculate» — taxmin qilmoq; «impact» bilan töğri birikmaydi.",
+          "ru": "«Speculate» — строить догадки; не сочетается с прямым дополнением «impact»."
+        }
+      }
+    },
+    {
+      "id": "q_eng_place_vocab_c2",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_vocab",
+      "skillDomain": "vocabulary",
+      "difficulty": "hard",
+      "cefrLevel": "C2",
+      "topic": "Placement C2: Precision editorial and diplomatic adjectives",
+      "questionType": "multiple_choice",
+      "isPlacement": true,
+      "text": "Choose the exact C2 word: \"Because the spokesperson's statement was deliberately ____, journalists could not determine whether the ministry supported or opposed the reform.\"",
+      "textRu": "Выберите точное слово уровня C2: «Because the spokesperson's statement was deliberately ____, journalists could not determine whether the ministry supported or opposed the reform.»",
+      "options": [
+        "trenchant",
+        "equivocal",
+        "impartial",
+        "unanimous"
+      ],
+      "correctIndex": 1,
+      "explanation": "«Equivocal» — ataylab ikki xil talqin qilinişi mumkin bölgan noaniq bayonotni bildiradi.",
+      "explanationRu": "«Equivocal» означает двусмысленный, намеренно неясный ответ, не позволяющий понять позицию.",
+      "wrongFeedback": "Jurnalistlar vazirlik tarafdormi yoki qarşimi ekanini aniqlay olmagan holatga mos sifatni tanlang.",
+      "wrongFeedbackRu": "Выберите прилагательное для заявления, из которого невозможно понять, «за» или «против» ведомство.",
+      "mistakeFeedbackByOption": {
+        "trenchant": {
+          "uz": "«Trenchant» — ötkir va keskin aniq; bu yerda esa pozitsiya noaniq qoldirilgan.",
+          "ru": "«Trenchant» — резкий и предельно ясный, противоположно контексту."
+        },
+        "equivocal": {
+          "uz": "Töğri! «Equivocal» — ikki ma’noli, ataylab noaniq.",
+          "ru": "Верно! «Equivocal» — двусмысленный, уклончивый."
+        },
+        "impartial": {
+          "uz": "«Impartial» — adolatli va xolis; hukumatning öz pozitsiyasini yaşirişini anglatmaydi.",
+          "ru": "«Impartial» — беспристрастный; не описывает уклончивое заявление спикера."
+        },
+        "unanimous": {
+          "uz": "«Unanimous» — yakdil; yakka matbuot kotibi bayonotiga nisbatan işlatilmaydi.",
+          "ru": "«Unanimous» — единогласный; не относится к заявлению одного спикера."
+        }
+      }
+    },
+    {
+      "id": "q_eng_place_grammar_b2",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_grammar",
+      "skillDomain": "grammar",
+      "difficulty": "hard",
+      "cefrLevel": "B2",
+      "topic": "Placement B2: Concession preposition vs clause",
+      "questionType": "multiple_choice",
+      "isPlacement": true,
+      "text": "Choose the grammatically accurate option: \"____ the unexpected spike in freight costs, the regional cooperative kept retail prices steady all winter.\"",
+      "textRu": "Выберите грамматически правильный вариант: «____ the unexpected spike in freight costs, the regional cooperative kept retail prices steady all winter.»",
+      "options": [
+        "Although",
+        "Despite of",
+        "Despite",
+        "However"
+      ],
+      "correctIndex": 2,
+      "explanation": "«The unexpected spike in freight costs» — ega-kesimsiz ot birikmasi; u bilan «Despite» (of siz!) işlatiladi.",
+      "explanationRu": "«The unexpected spike...» — именная группа без глагола, поэтому нужен предлог «Despite» (без «of»).",
+      "wrongFeedback": "Böş örindan keyin töliq gap emas, faqat ot birikmasi turganiga e’tibor bering.",
+      "wrongFeedbackRu": "Обратите внимание, что после пропуска стоит именная группа, а не придаточное предложение.",
+      "mistakeFeedbackByOption": {
+        "Although": {
+          "uz": "«Although» dan keyin ega va kesim kelişi şart.",
+          "ru": "После «Although» требуется подлежащее и глагол."
+        },
+        "Despite of": {
+          "uz": "Ingliz tilida «Despite of» qöllanmaydi (yoki «Despite», yoki «In spite of»).",
+          "ru": "Формы «Despite of» не существует (верно «Despite» или «In spite of»)."
+        },
+        "Despite": {
+          "uz": "Töğri! «Despite» bevosita ot birikmasi oldida «of» siz keladi.",
+          "ru": "Верно! «Despite» употребляется напрямую с именной группой."
+        },
+        "However": {
+          "uz": "«However» boğlovçi raviş bölib, ot birikmasini bu tarzda biriktira olmaydi.",
+          "ru": "«However» — вводное наречие, оно не управляет существительным."
+        }
+      }
+    },
+    {
+      "id": "q_eng_place_grammar_c1",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_grammar",
+      "skillDomain": "grammar",
+      "difficulty": "hard",
+      "cefrLevel": "C1",
+      "topic": "Placement C1: Negative adverbial inversion",
+      "questionType": "multiple_choice",
+      "isPlacement": true,
+      "text": "Choose the correct formal C1 structure: \"Not only ____ the municipal audit uncover duplicate contracts, but it also prompted new bidding rules.\"",
+      "textRu": "Выберите правильную формальную конструкцию C1: «Not only ____ the municipal audit uncover duplicate contracts, but it also prompted new bidding rules.»",
+      "options": [
+        "had",
+        "was",
+        "has",
+        "did"
+      ],
+      "correctIndex": 3,
+      "explanation": "«Uncover» asosiy şaklda va ikkinçi qism ötgan zamonda («prompted») bölgani uçun Past Simple inversiyasi «did» talab qiladi.",
+      "explanationRu": "Базовая форма «uncover» и прошедшее время «prompted» во второй части требуют инверсии Past Simple с «did».",
+      "wrongFeedback": "Asosiy fe’lning «uncover» (V1) şakliga va ikkinçi qismdagi «prompted» zamoniga qarang.",
+      "wrongFeedbackRu": "Согласуйте вспомогательный глагол с базовой формой «uncover» и прошедшим временем «prompted».",
+      "mistakeFeedbackByOption": {
+        "had": {
+          "uz": "«had» dan keyin «uncover» emas, V3 («uncovered») kelişi kerak edi.",
+          "ru": "После «had» требовалась бы третья форма («uncovered»)."
+        },
+        "was": {
+          "uz": "«was» faol infinitiv «uncover» bilan birikmaydi.",
+          "ru": "«Was» не сочетается с активным инфинитивом «uncover»."
+        },
+        "has": {
+          "uz": "«has» ham V3 («uncovered») talab qiladi va ötgan zamon bilan mos kelmaydi.",
+          "ru": "«Has» требует причастия «uncovered» и не согласуется с «prompted»."
+        },
+        "did": {
+          "uz": "Töğri! «Not only did the audit uncover...» — töğri C1 inversiyasi.",
+          "ru": "Верно! «Not only did the audit uncover...» — точная инверсия C1."
+        }
+      }
+    },
+    {
+      "id": "q_eng_place_grammar_c2",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_grammar",
+      "skillDomain": "grammar",
+      "difficulty": "hard",
+      "cefrLevel": "C2",
+      "topic": "Placement C2: Formal hypothetical conditional inversion",
+      "questionType": "multiple_choice",
+      "isPlacement": true,
+      "text": "Select the accurate C2 diplomatic inversion: \"____ the consortium to waive independent oversight, several research hospitals would withdraw before ratification.\"",
+      "textRu": "Выберите точную дипломатическую инверсию C2: «____ the consortium to waive independent oversight, several research hospitals would withdraw before ratification.»",
+      "options": [
+        "Were",
+        "Should",
+        "Would",
+        "Was"
+      ],
+      "correctIndex": 0,
+      "explanation": "«to waive» infinitivi bilan rasmiy faraz inversiyasi har doim «Were + S + to V1» şaklida (hatto birlik ega bilan ham) tuziladi.",
+      "explanationRu": "С инфинитивом «to waive» формальная условная инверсия всегда строится через «Were + подлежащее + to + V1».",
+      "wrongFeedback": "Gapda «to waive» turibdi; u bilan qaysi subjunctive inversiya fe’li işlatilişini eslang.",
+      "wrongFeedbackRu": "Обратите внимание на инфинитив «to waive» и выберите единственный глагол инверсии, сочетающийся с «to».",
+      "mistakeFeedbackByOption": {
+        "Were": {
+          "uz": "Töğri! «Were the consortium to waive...» — C2 diplomatik inversiyasi.",
+          "ru": "Верно! «Were the consortium to waive...» — точная инверсия C2."
+        },
+        "Should": {
+          "uz": "«Should» dan keyin «to» siz sof fe’l («Should the consortium waive...») keladi.",
+          "ru": "После «Should» частица «to» не ставится."
+        },
+        "Would": {
+          "uz": "«Would» inversiyali şart bandini boşlay olmaydi.",
+          "ru": "«Would» не используется для открытия условной инверсии."
+        },
+        "Was": {
+          "uz": "Bu inversiyada birlik ega bilan ham «Was» emas, faqat «Were» qöllanadi.",
+          "ru": "В данной инверсии даже с единственным числом употребляется только «Were»."
+        }
+      }
+    },
+    {
+      "id": "q_eng_place_listening_b2",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_listening",
+      "skillDomain": "listening",
+      "difficulty": "hard",
+      "cefrLevel": "B2",
+      "topic": "Placement B2: Listening to workplace policy compromise",
+      "questionType": "multiple_choice",
+      "isPlacement": true,
+      "text": "Listen to the colleagues discussing the office pilot. What compromise does Daniel propose?",
+      "textRu": "Прослушайте разговор коллег о пилотном графике в офисе. Какой компромисс предлагает Дэниел?",
+      "options": [
+        "Cancel the hybrid pilot immediately and require five office days",
+        "Move to two core collaboration days in the office instead of four",
+        "Close the regional offices so staff move closer to headquarters",
+        "Extend the four-day office requirement for another six months"
+      ],
+      "correctIndex": 1,
+      "media": {
+        "id": "media_eng_place_listening_b2",
+        "kind": "audio",
+        "language": "en",
+        "source": "/lesson-media/english/placement/q_eng_place_listening_b2.wav",
+        "title": "Ofisdagi gibrid jadval bahsi",
+        "titleUz": "Ofisdagi gibrid jadval bahsi",
+        "titleRu": "Обсуждение гибридного графика в офисе",
+        "transcript": "Sora: Although the new four-day office pilot improved spontaneous brainstorming, our commuting survey showed staff lost six hours a week in traffic.\nDaniel: Fair point. Rather than cancelling the pilot outright, let's switch to two core collaboration days so regional commuters keep their focus time.",
+        "durationSeconds": 16.914,
+        "reviewStatus": "approved",
+        "provenance": "local-edge-neural"
+      },
+      "explanation": "Daniel pilotni töliq bekor qilmasdan, hududiy qatnovçilar vaqtini asraş uçun ikki asosiy hamkorlik kuniga ötişni taklif qildi.",
+      "explanationRu": "Дэниел предлагает не отменять пилот полностью, а перейти к двум общим дням совместной работы в офисе.",
+      "wrongFeedback": "Daniel pilotni bekor qiliş örniga neçta hamkorlik kunini taklif qilganiga quloq soling.",
+      "wrongFeedbackRu": "Прислушайтесь к альтернативе, которую Дэниел предлагает вместо отмены пилота.",
+      "mistakeFeedbackByOption": {
+        "Cancel the hybrid pilot immediately and require five office days": {
+          "uz": "Daniel pilotni butunlay bekor qilmaslikni («Rather than cancelling») aytdi.",
+          "ru": "Дэниел прямо предлагает не отменять пилот («Rather than cancelling»)."
+        },
+        "Move to two core collaboration days in the office instead of four": {
+          "uz": "Töğri! Ikki asosiy hamkorlik kuni ikkala ehtiyojni muvozanatlaydi.",
+          "ru": "Верно! Переход на два общих дня в офисе."
+        },
+        "Close the regional offices so staff move closer to headquarters": {
+          "uz": "Ofislarni yopiş yoki köçiş haqida audioda gapirilmagan.",
+          "ru": "Закрытие филиалов и переезд в аудио не упоминаются."
+        },
+        "Extend the four-day office requirement for another six months": {
+          "uz": "Olti soat — bu haftalik tirbandlikda yöqotilgan vaqt, olti oylik uzaytiriş emas.",
+          "ru": "Шесть часов — это время в пробках в неделю, а не продление на 6 месяцев."
+        }
+      }
+    },
+    {
+      "id": "q_eng_place_listening_c1",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_listening",
+      "skillDomain": "listening",
+      "difficulty": "hard",
+      "cefrLevel": "C1",
+      "topic": "Placement C1: Listening for implicit skepticism in an academic seminar",
+      "questionType": "multiple_choice",
+      "isPlacement": true,
+      "text": "Listen to the seminar exchange. What is Dr. Patel's implicit evaluation of the startup's 40% claim?",
+      "textRu": "Прослушайте фрагмент семинара. Какова скрытая оценка доктора Патель заявления стартапа о росте на 40%?",
+      "options": [
+        "The result proves the app works equally well for struggling readers",
+        "Three weeks is already long enough to confirm permanent reading gains",
+        "The claim is premature because the trial was short and limited to honors students",
+        "The startup should remove honors students from all future studies"
+      ],
+      "correctIndex": 2,
+      "media": {
+        "id": "media_eng_place_listening_c1",
+        "kind": "audio",
+        "language": "en",
+        "source": "/lesson-media/english/placement/q_eng_place_listening_c1.wav",
+        "title": "Akademik seminar tanqidiy bahosi",
+        "titleUz": "Akademik seminar tanqidiy bahosi",
+        "titleRu": "Критическая реплика на академическом семинаре",
+        "transcript": "Dr. Patel: The startup's literacy app boasts a forty percent jump in reading speed, though one can't help noticing the study lasted barely three weeks and tracked only honors students.\nModerator: So you view the headline gain as premature until a broader control trial is published?",
+        "durationSeconds": 14.883,
+        "reviewStatus": "approved",
+        "provenance": "local-edge-neural"
+      },
+      "explanation": "Dr. Patel sinov atigi uç hafta davom etgani va faqat a’loçi talabalarni qamrab olganini ta’kidlab, 40% da’voni muddatidan oldingi (premature) deb baholaydi.",
+      "explanationRu": "Доктор Патель указывает на короткий срок (3 недели) и узкую выборку (только отличники), считая вывод преждевременным.",
+      "wrongFeedback": "Dr. Patel «though one can't help noticing...» dan keyin qaysi ikki çegirlovni tilga olganiga quloq soling.",
+      "wrongFeedbackRu": "Послушайте два ограничения исследования, на которые намекает доктор Патель.",
+      "mistakeFeedbackByOption": {
+        "The result proves the app works equally well for struggling readers": {
+          "uz": "Sinovda faqat a’loçi talabalar («honors students») qatnaşgan, öqişda qiynaluvçilar emas.",
+          "ru": "В исследовании участвовали только отличники («honors students»)."
+        },
+        "Three weeks is already long enough to confirm permanent reading gains": {
+          "uz": "«Barely three weeks» — muddat haddan taşqari qisqa ekaniga tanqidiy işora.",
+          "ru": "Фраза «barely three weeks» подчёркивает недостаточность срока."
+        },
+        "The claim is premature because the trial was short and limited to honors students": {
+          "uz": "Töğri! Qisqa muddat va tor tanlov sababli natija hali ertaroq baholangan.",
+          "ru": "Верно! Вывод преждевременен из-за короткого срока и смещённой выборки."
+        },
+        "The startup should remove honors students from all future studies": {
+          "uz": "Moderator kengroq nazorat sinovini («broader control trial») nazarda tutdi, a’loçilarni çiqarişni emas.",
+          "ru": "Речь идёт о более широкой контрольной выборке, а не об исключении отличников."
+        }
+      }
+    },
+    {
+      "id": "q_eng_place_listening_c2",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_listening",
+      "skillDomain": "listening",
+      "difficulty": "hard",
+      "cefrLevel": "C2",
+      "topic": "Placement C2: Listening for diplomatic understatement and treaty proviso",
+      "questionType": "multiple_choice",
+      "isPlacement": true,
+      "text": "Listen to the diplomatic briefing. Why does Counsel Grant call the phrase \"slightly ambitious\" an understatement?",
+      "textRu": "Прослушайте дипломатический брифинг. Почему юрист Грант называет выражение «slightly ambitious» преуменьшением?",
+      "options": [
+        "Because smaller clinics strongly welcome perpetual patent exclusivity",
+        "Because five years is too short for any signatory to sign the treaty",
+        "Because the consortium has already ratified the draft without changes",
+        "Because permanent exclusivity would actually drive smaller clinics away unless a five-year limit is added"
+      ],
+      "correctIndex": 3,
+      "media": {
+        "id": "media_eng_place_listening_c2",
+        "kind": "audio",
+        "language": "en",
+        "source": "/lesson-media/english/placement/q_eng_place_listening_c2.wav",
+        "title": "Xalqaro kelişuvdagi nozik şart",
+        "titleUz": "Xalqaro kelişuvdagi nozik şart",
+        "titleRu": "Тонкое условие на международных переговорах",
+        "transcript": "Ambassador Lin: Were the consortium to insist on perpetual patent exclusivity, smaller clinics would quietly withdraw before ratification.\nCounsel Grant: Quite. Describing that clause as 'slightly ambitious' in the draft was diplomatic understatement; we need a five-year sunset proviso to keep every signatory on board.",
+        "durationSeconds": 17.445,
+        "reviewStatus": "approved",
+        "provenance": "local-edge-neural"
+      },
+      "explanation": "«Slightly ambitious» — yumşoq diplomatik kinoya; amalda muddatsiz patent bandi kiçik klinikalarni şartnomadan çiqib ketişiga olib keladi, şuning uçun 5 yillik çegara (sunset proviso) zarur.",
+      "explanationRu": "Выражение «slightly ambitious» мягко скрывает серьёзную угрозу: бессрочная эксклюзивность приведёт к выходу клиник без пятилетнего ограничения.",
+      "wrongFeedback": "Elçi Lin muddatsiz eksklyuzivlik oqibati haqida nima degani va Grant qanday muddatli qayd söraganini qayta tinglang.",
+      "wrongFeedbackRu": "Переслушайте предупреждение посла о выходе клиник и предложение Гранта о пятилетней оговорке.",
+      "mistakeFeedbackByOption": {
+        "Because smaller clinics strongly welcome perpetual patent exclusivity": {
+          "uz": "Aksinça, kiçik klinikalar tasdiqlanmasdan oldin jimgina çiqib ketadi («quietly withdraw»).",
+          "ru": "Наоборот, малые клиники вышли бы из соглашения до ратификации."
+        },
+        "Because five years is too short for any signatory to sign the treaty": {
+          "uz": "Grant aynan beş yillik muddatli qayd barça iştirokçilarni saqlab qolişini aytdi.",
+          "ru": "Грант как раз считает пятилетний срок условием сохранения всех участников."
+        },
+        "Because the consortium has already ratified the draft without changes": {
+          "uz": "Şartnoma hali tasdiqlanmagan («before ratification»).",
+          "ru": "Соглашение ещё не ратифицировано."
+        },
+        "Because permanent exclusivity would actually drive smaller clinics away unless a five-year limit is added": {
+          "uz": "Töğri! «Slightly ambitious» jiddiy tark etiş xavfini diplomatik yumşatib aytişdir.",
+          "ru": "Верно! Фраза мягко приуменьшает риск выхода малых клиник без пятилетнего лимита."
+        }
+      }
+    },
+    {
+      "id": "q_eng_place_reading_b2",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_reading",
+      "skillDomain": "reading",
+      "difficulty": "hard",
+      "cefrLevel": "B2",
+      "topic": "Placement B2: Reading two-source methodology contrast",
+      "questionType": "multiple_choice",
+      "isPlacement": true,
+      "text": "Read the two briefs: \"Report A states that solar streetlights lower municipal power bills by 35%. Report B agrees on daytime energy savings but warns that battery replacements in year four cut net savings to 21%.\" What explains the lower figure in Report B?",
+      "textRu": "Прочитайте две сводки: «Report A states that solar streetlights lower municipal power bills by 35%. Report B agrees on daytime energy savings but warns that battery replacements in year four cut net savings to 21%.» Чем объясняется более низкий показатель в отчёте B?",
+      "options": [
+        "Report B disputes that solar panels generate energy during the day",
+        "Report B includes the fourth-year battery replacement cost in net savings",
+        "Report A measured only winter months with fewer daylight hours",
+        "Report B recommends removing all municipal streetlights"
+      ],
+      "correctIndex": 1,
+      "explanation": "B hisobot kunduzgi tejamkorlikni tasdiqlaydi, lekin 4-yildagi akkumulyator almaştiriş xarajatini sof tejamkorlikdan ayirib hisoblaydi.",
+      "explanationRu": "Отчёт B соглашается с экономией энергии, но вычитает стоимость замены батарей на четвёртом году.",
+      "wrongFeedback": "B hisobotdagi «but warns that...» qismida keltirilgan qöşimça xarajatga qarang.",
+      "wrongFeedbackRu": "Обратите внимание на дополнительную статью расходов после «but warns that...» в отчёте B.",
+      "mistakeFeedbackByOption": {
+        "Report B disputes that solar panels generate energy during the day": {
+          "uz": "B hisobot kunduzgi tejamkorlik borasida A hisobot bilan hamfikr («agrees»).",
+          "ru": "Отчёт B согласен с оценкой дневной экономии энергии."
+        },
+        "Report B includes the fourth-year battery replacement cost in net savings": {
+          "uz": "Töğri! 4-yildagi batareya almaştiriş xarajati sof foydani 21% ga tuşirgan.",
+          "ru": "Верно! Учёт замены батарей на четвёртом году снизил чистую экономию до 21%."
+        },
+        "Report A measured only winter months with fewer daylight hours": {
+          "uz": "Matnda qiş oylari haqida ma’lumot yöq.",
+          "ru": "Зимний период в тексте не упоминается."
+        },
+        "Report B recommends removing all municipal streetlights": {
+          "uz": "B hisobot çiroqlarni olib taşlaşni emas, sof tejamkorlikni aniq hisoblaşni aytadi.",
+          "ru": "Отчёт B лишь уточняет чистую экономию, а не предлагает демонтаж."
+        }
+      }
+    },
+    {
+      "id": "q_eng_place_reading_c1",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_reading",
+      "skillDomain": "reading",
+      "difficulty": "hard",
+      "cefrLevel": "C1",
+      "topic": "Placement C1: Inferring implicit policy critique in an academic abstract",
+      "questionType": "multiple_choice",
+      "isPlacement": true,
+      "text": "Read the abstract excerpt: \"Ambitious though the nationwide digital-textbook rollout appears, scarcely does the evaluation account for rural bandwidth ceilings or teacher preparation time—factors that largely determine whether devices raise achievement.\" What is the author's main concern?",
+      "textRu": "Прочитайте выдержку из аннотации: «Ambitious though the nationwide digital-textbook rollout appears, scarcely does the evaluation account for rural bandwidth ceilings or teacher preparation time—factors that largely determine whether devices raise achievement.» В чём главная озабоченность автора?",
+      "options": [
+        "Digital textbooks are too expensive for urban private academies",
+        "Teachers should stop assigning printed exercises immediately",
+        "Students dislike reading on tablets compared with paper books",
+        "The official evaluation overlooks infrastructure and training limits that decide real learning gains"
+      ],
+      "correctIndex": 3,
+      "explanation": "Muallif baholaş hisoboti haqiqiy natijani belgilovçi ikki omilni — qişloq internet çegarasi va ustoz tayyorgarligini — deyarli hisobga olmaganidan xavotirda.",
+      "explanationRu": "Автор указывает, что оценка почти не учитывает скорость интернета в сёлах и подготовку учителей — решающие факторы успеха.",
+      "wrongFeedback": "«Scarcely does the evaluation account for...» qismida nimalar e’tibordan çetda qolganini öqing.",
+      "wrongFeedbackRu": "Прочитайте, какие два фактора упущены после «scarcely does the evaluation account for».",
+      "mistakeFeedbackByOption": {
+        "Digital textbooks are too expensive for urban private academies": {
+          "uz": "Matnda xususiy şahar maktablari narxi haqida gapirilmagan.",
+          "ru": "Стоимость для городских частных школ в тексте не обсуждается."
+        },
+        "Teachers should stop assigning printed exercises immediately": {
+          "uz": "Bosma maşqlardan voz keçiş haqida heç qanday tavsiya yöq.",
+          "ru": "Рекомендации отказаться от печатных заданий нет."
+        },
+        "Students dislike reading on tablets compared with paper books": {
+          "uz": "Öquvçilarning planşetga munosabati matnda tilga olinmagan.",
+          "ru": "Предпочтения учеников в отрывке не упоминаются."
+        },
+        "The official evaluation overlooks infrastructure and training limits that decide real learning gains": {
+          "uz": "Töğri! Qişloq internet çegarasi va ustoz tayyorgarligi natijani belgilovçi asosiy omillar.",
+          "ru": "Верно! Оценка упускает инфраструктуру и подготовку учителей, от которых зависит эффект."
+        }
+      }
+    },
+    {
+      "id": "q_eng_place_reading_c2",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_reading",
+      "skillDomain": "reading",
+      "difficulty": "hard",
+      "cefrLevel": "C2",
+      "topic": "Placement C2: Recognizing ironic tone and editorial balance",
+      "questionType": "multiple_choice",
+      "isPlacement": true,
+      "text": "Read the review excerpt: \"Calling the transit authority's five-year delay in publishing audit figures 'a modest administrative pause' shows admirable restraint; nevertheless, once released, the data revealed genuine progress on punctual bus arrivals.\" Which statement best captures the reviewer's stance?",
+      "textRu": "Прочитайте фрагмент обзора: «Calling the transit authority's five-year delay in publishing audit figures 'a modest administrative pause' shows admirable restraint; nevertheless, once released, the data revealed genuine progress on punctual bus arrivals.» Какое утверждение точнее всего передаёт позицию рецензента?",
+      "options": [
+        "The reviewer mocks the euphemistic excuse for a five-year delay while still crediting real gains in bus punctuality",
+        "The reviewer praises the agency for wisely waiting five years before sharing audit tables",
+        "The reviewer concludes that the published audit data proved bus punctuality got worse",
+        "The reviewer argues that bus schedules are unrelated to public accountability"
+      ],
+      "correctIndex": 0,
+      "explanation": "«Shows admirable restraint» — beş yillik keçikişni yumşoq atagan evfemizm ustidan kinoya; «nevertheless» dan keyin esa avtobuslar aniqligidagi haqiqiy yutuq xolis tan olingan.",
+      "explanationRu": "«Admirable restraint» иронизирует над эвфемизмом пятилетней задержки, а после «nevertheless» автор объективно признаёт рост пунктуальности автобусов.",
+      "wrongFeedback": "Birinçi qismdagi kinoya («admirable restraint») va «nevertheless» dan keyingi faktik tan olişni birga baholang.",
+      "wrongFeedbackRu": "Соотнесите иронию первой части и признание реального прогресса после «nevertheless».",
+      "mistakeFeedbackByOption": {
+        "The reviewer mocks the euphemistic excuse for a five-year delay while still crediting real gains in bus punctuality": {
+          "uz": "Töğri! Kinoyali tanqid bilan birga haqiqiy natijaning xolis e’tirofi.",
+          "ru": "Верно! Сочетание иронии над задержкой и объективного признания прогресса."
+        },
+        "The reviewer praises the agency for wisely waiting five years before sharing audit tables": {
+          "uz": "«Admirable restraint» — maqtov emas, evfemizmga qarşi kinoya.",
+          "ru": "«Admirable restraint» здесь — ирония, а не искренняя похвала."
+        },
+        "The reviewer concludes that the published audit data proved bus punctuality got worse": {
+          "uz": "Matnda «genuine progress on punctual bus arrivals» (haqiqiy yutuq) deyilgan.",
+          "ru": "В тексте прямо сказано о реальном прогрессе пунктуальности."
+        },
+        "The reviewer argues that bus schedules are unrelated to public accountability": {
+          "uz": "Bunday xulosa matnda yöq; aksinça har ikkala jihat birga tahlil qilingan.",
+          "ru": "Такого утверждения в отрывке нет."
         }
       }
     }

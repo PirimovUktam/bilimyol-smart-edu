@@ -1,0 +1,1682 @@
+{
+  "id": "lesson_tr_c1_35",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "35-qism · C1 yakuniy sintez: to‘rt ko‘nikma integratsiyasi",
+  "title": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+  "titleRu": "Итоговый синтез C1: интеграция академического чтения, аудирования, говорения и письма",
+  "summary": "C1 bosqichining yakuniy integratsion darsi: ko‘p manbali akademik maqola va ma’ruza yozuvlarini qiyoslash (`metin-ses eşleştirmesi`, `çelişen veriyi saptamak`), manbalarni o‘zaro muloqotga kiritib o‘z mualliflik ovozini saqlash (`kaynakları konuşturmak`, `açımlayarak aktarmak`, `akademik ihtiyat`), tuzilmali og‘zaki himoya (`akademik savunma`), yakuniy tahrir (`son okuma`, `sözcük ekonomisi`, `öz düzeltim`) hamda C2 ostonasiga (`ustalık eşiği`) tayyorgarlik.",
+  "summaryRu": "Итоговый интеграционный урок уровня C1: сопоставление академического текста и устной лекции (`metin-ses eşleştirmesi`, `çelişen veriyi saptamak`), ведение диалога источников при сохранении авторского голоса (`kaynakları konuşturmak`, `açımlayarak aktarmak`, `akademik ihtiyat`), структурированная устная защита, финальное редактирование (`son okuma`, `sözcük ekonomisi`, `öz düzeltim`) и подготовка к порогу мастерства (`ustalık eşiği`).",
+  "canDoUz": "Murakkab akademik maqola va ma’ruza audioyozuvini bir vaqtda tahlil qilib, o‘xshash hamda ziddiyatli dalillarni ajrata olaman; manbalarni o‘z so‘zim bilan qayta ifodalab (`açımlayarak aktarmak`) va akademik ehtiyotkorlik (`akademik ihtiyat`) saqlagan holda 200+ so‘zlik sintez maqola hamda mantiqiy og‘zaki himoya yarata olaman.",
+  "canDoRu": "Могу одновременно анализировать сложную научную статью и аудиозапись лекции, выявляя совпадения и противоречия; умею перефразировать источники с академической осторожностью (`akademik ihtiyat`), создавать синтетическое эссе от 200 слов и проводить аргументированную устную защиту.",
+  "sceneVisualId": "scene_university_lecture",
+  "sceneVisualAltUz": "Universitet ma’ruza zalida professorlar va magistratura talabalari ko‘p manbali ilmiy matnlar, tinglash qaydlarining qiyosiy jadvali va sintez esse loyihasini tahlil qilmoqda.",
+  "sceneVisualAltRu": "В университетской лекционной аудитории преподаватели и магистранты разбирают многоисточниковый синтез текстов, конспекты аудирования и проект итогового эссе C1.",
+  "hookUz": "C1 darajasida o‘qish, tinglash, gapirish va yozish endi to‘rtta alohida xona emas — bitta yaxlit akademik tizimdir! Tasavvur qiling: sizga 500 so‘zlik ilmiy hisobot o‘qish, so‘ngra unga qisman e’tiroz bildiruvchi universitet ma’ruzasini tinglash, keyin esa ikkala manbani o‘zaro «gapirtirib» (`kaynakları konuşturmak`) ham 200+ so‘zlik sintez maqola yozish, ham og‘zaki himoya qilish topshirildi. Bugun Prof. Dr. Ayşe, Doç. Dr. Emre, Dr. Defne va magistrant Burak bilan C1 yakuniy sintezi orqali `ustalık eşiği` — C2 ostonasiga dadil qadam qo‘yamiz!",
+  "hookRu": "На уровне C1 чтение, аудирование, говорение и письмо перестают быть четырьмя изолированными комнатами и сливаются в единую академическую систему! Представьте: вы читаете научный отчёт на 500 слов, слушаете университетскую лекцию с критикой части его выводов, а затем сводите оба источника в диалог (`kaynakları konuşturmak`) в эссе-синтезе и устной защите. Вместе с проф. Айше, доц. Эмре, д-ром Дефне и магистрантом Бураком выйдем на порог мастерства (`ustalık eşiği`)!",
+  "dialogueAudioId": "audio_tr_c1_35",
+  "dialogueLines": [
+    {
+      "speaker": "Prof. Dr. Ayşe",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Değerli meslektaşlarım ve yüksek lisans adaylarımız, C1 bitirme seminerimizin son oturumuna hoş geldiniz. Bugün tek tek beceri alıştırmalarını geride bırakıp yazılı ve sözlü girdiyi aynı anda işleyen bütünleşik beceri sentezini ele alıyoruz. Emre Hocam, bir öğrencinin sentez makalesini okurken gerçekten C1 olgunluğuna ulaştığını size ilk gösteren işaret nedir?",
+      "uz": "Hurmatli hamkasblarim va magistratura nomzodlarimiz, C1 yakuniy seminarimizning oxirgi mashg‘ulotiga xush kelibsiz. Bugun yakka-yakka ko‘nikma mashqlarini ortda qoldirib, yozma va og‘zaki kirish axborotini bir vaqtda qayta ishlovchi integratsiyalashgan ko‘nikma sintezini ko‘rib chiqamiz. Emre ustoz, talabaning sintez maqolasini o‘qir ekansiz, uning rostdan ham C1 yetukligiga erishganini sizga ilk bor ko‘rsatadigan belgi nima?",
+      "ru": "Уважаемые коллеги и магистранты, добро пожаловать на заключительное занятие нашего выпускного семинара C1. Сегодня мы оставляем позади изолированные упражнения и разбираем интегрированный синтез, объединяющий письменный и устный ввод. Эмре-ходжа, какой первый признак при чтении синтетической статьи студента говорит вам о его подлинной зрелости C1?"
+    },
+    {
+      "speaker": "Doç. Dr. Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "En belirgin yeterlik göstergesi, adayın kaynakları art arda özetleyip bırakmaması, bilakis kaynakları konuşturarak kendi sesini korumasıdır. Birçok öğrenci ilk paragrafta makaleyi, ikinci paragrafta ise dinlediği dersi ayrı ayrı aktarır; oysaki nitelikli bir sentezde yazar, iki perspektifi tek bir analitik eksende harmanlar, çelişen veriyi saptar ve kanıt hiyerarşisini açıkça kurar.",
+      "uz": "Eng yaqqol kompetensiya ko‘rsatkichi — nomzodning manbalarni ketma-ket hikoya qilib to‘xtab qolmasligi, balki manbalarni o‘zaro muloqotga kiritib o‘z mualliflik ovozini saqlashidir. Ko‘pgina talabalar birinchi xatboshida maqolani, ikkinchi xatboshida esa tinglagan ma’ruzasini alohida bayon qiladi; vaholanki sifatli sintezda muallif ikki nuqtayi nazarni bitta tahliliy o‘qda uyg‘unlashtiradi, ziddiyatli ma’lumotni aniqlaydi va dalillar iyerarxiyasini ochiq quradi.",
+      "ru": "Самый яркий индикатор компетенции — когда автор не пересказывает источники друг за другом, а заставляет их вести диалог, сохраняя собственный голос. Многие в первом абзаце излагают статью, во втором — лекцию; между тем в качественном синтезе автор соединяет обе перспективы вокруг единой аналитической оси, выявляет противоречия и выстраивает иерархию доказательств."
+    },
+    {
+      "speaker": "Dr. Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Emre Hocam'a katılıyorum ve bu sürecin dinleme ayağına özellikle dikkat çekmek istiyorum. Yoğun bir üniversite dersini dinlerken her sözcüğü yakalamaya çalışmak bilişsel dayanıklılığı hızla tüketir. Bunun yerine önce makalede hızlı tarama okuması yapıp ana tezi ayıklamak, ardından seçici ve eleştirel dinleme yoluyla metindeki bilgi boşluğunu kapatan veya metinle çelişen destekleyici ayrıntıları iki sütunlu notlarda eşleştirmek gerekir.",
+      "uz": "Emre ustozga qo‘shilaman va bu jarayonning tinglash bo‘g‘iniga alohida e’tibor qaratmoqchiman. Zich universitet ma’ruzasini tinglar ekan, har bir so‘zni tutib qolishga urinish kognitiv bardoshlilikni tez tugatadi. Buning o‘rniga avval maqolada tezkor ko‘z yugurtirib o‘qish orqali bosh tezisni ajratib olish, so‘ngra tanlab va tanqidiy tinglash yordamida matndagi axborot bo‘shlig‘ini to‘ldiruvchi yoki matnga zid keluvchi quvvatlovchi tafsilotlarni ikki ustunli qaydlarda bog‘lash zarur.",
+      "ru": "Согласна с Эмре-ходжой и хочу особо выделить этап аудирования. Попытка уловить каждое слово плотной лекции быстро истощает когнитивную выносливость. Вместо этого следует сперва бегло просмотреть статью, вычленить главный тезис, а затем через избирательное и критическое аудирование соотнести в двухколоночных заметках детали, восполняющие пробелы или противоречащие тексту."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Hocalarım, izin verirseniz öğrenci cephesinden yaşadığımız en çetin düğümü paylaşayım: Okuma metni ile dinleme kaydı arasında metin-ses eşleştirmesini kurduktan sonra, kaynakların cümlelerini taklit etmeden açımlayarak aktarmakta bazen zorlanıyorum. Özellikle iki kaynak arasında kesinlik derecesini ayarlarken çok mu çekingen kalıyorum, yoksa fazla mı iddialı konuşuyorum, kestiremiyorum.",
+      "uz": "Ustozlarim, ruxsat bersangiz, talaba tomonidan boshdan kechirayotgan eng qiyin tugunni ulashay: o‘qish matni bilan tinglash yozuvi o‘rtasida matn-audio bog‘lanishini qurgach, manbalar jumlalariga taqlid qilmasdan o‘z so‘zim bilan qayta ifodalab yetkazishda ba’zan qiynalaman. Ayniqsa ikki manba o‘rtasida qat’iylik darajasini sozlar ekanman, haddan tashqari jur’atsiz qolyapmanmi yoki o‘ta keskin da’vo qilyapmanmi, chamalay olmay qolaman.",
+      "ru": "Преподаватели, с вашего позволения поделюсь самой сложной проблемой со стороны студента: после соотнесения текста и аудио мне порой трудно передать идеи через перефразирование, не копируя синтаксис источников. Особенно сложно выверить степень категоричности — не пойму, звучу ли я слишком робко или, напротив, излишне безапелляционно."
+    },
+    {
+      "speaker": "Doç. Dr. Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok isabetli bir öz teşhis, Burak! İşte akademik ihtiyat tam bu dengede devreye girer. Bir rapordaki bulguyu «tamamen kanıtlanmıştır» diye mutlaklaştırmak yerine «söz konusu veriler ışığında ... eğiliminin güçlendiği öne sürülmektedir» yahut «bu sav belirli bir geçerlilik taşımakla birlikte ...» biçiminde aktarım çeşitliliği kullanmak, hem bilimsel nesnelliği hem de anlatım duruluğunu yükseltir.",
+      "uz": "Juda aniq o‘zini tashxislash, Burak! Mana, akademik ehtiyotkorlik xuddi shu muvozanatda ishga tushadi. Hisobotdagi natijani «to‘liq isbotlangan» deb mutlaqlashtirish o‘rniga «mazkur ma’lumotlar yorug‘ida ... moyilligi kuchayayotgani ilgari surilmoqda» yoki «bu da’vo muayyan asosga ega bo‘lishi bilan birga ...» tarzida ifoda xilma-xilligidan foydalanish ham ilmiy xolislikni, ham bayon tiniqligini yuksaltiradi.",
+      "ru": "Очень точная самодиагностика, Бурак! Именно здесь работает академическая осторожность. Вместо категоричного «полностью доказано» используйте разнообразные обороты передачи мысли вроде «в свете данных утверждается, что усиливается тенденция...» или «хотя этот тезис имеет определённые основания...» — это повышает и объективность, и ясность изложения."
+    },
+    {
+      "speaker": "Prof. Dr. Ayşe",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Ayrıca unutmayalım ki açımlayarak aktarmak yalnızca birkaç sözcüğü eş anlamlısıyla değiştirmek değildir; cümlenin söz dizimsel mimarisini yeniden kurmak, etkeni edilgene ya da yan tümceyi adlaştırma öbeğine dönüştürmektir. Zira Türkçede «taşıma su ile değirmen dönmez» denir; başkasının cümle kalıplarını ödünç alarak özgün bir biçem tutarlılığı kurulamaz.",
+      "uz": "Shuningdek unutmaylikki, o‘z so‘zi bilan qayta ifodalab yetkazish faqat bir nechta so‘zni sinonimiga almashtirish emas; bu gapning sintaktik me’morchiligini qayta qurish, aniq nisbatni majhulga yoki ergash gapni nominalizatsiya birikmasiga aylantirishdir. Zero turk tilida «taşıma su ile değirmen dönmez» (tashib kelingan suv bilan tegirmon aylanmaydi) deyiladi; birovning gap qoliplarini qarzga olib o‘ziga xos uslubiy izchillik qurib bo‘lmaydi.",
+      "ru": "Кроме того, не будем забывать, что перефразирование — это не замена пары слов синонимами, а перестройка синтаксической архитектуры: переход от актива к пассиву или от придаточного к номинализации. Недаром в турецком говорят «taşıma su ile değirmen dönmez» («на приносной воде мельница не крутится»): заимствуя чужие каркасы предложений, не создать собственного стиля."
+    },
+    {
+      "speaker": "Dr. Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bunun sözlü üretim tarafı da en az yazma kadar kritik, Burak. Akademik savunmada ya da bütünleşik bir konuşma görevinde dinleyici odaklı anlatım kurabilmek için iki dakikalık hazırlıkta küçük bir anahtar kavram haritası çizmeni öneririm. Böylece sözlü özetleme yaparken kâğıda bağımlı kalmadan anımsatıcı geçişlerle — örneğin «metinde vurgulanan kuramsal çerçevenin aksine derste değinilen saha verisi...» diyerek — akıcı ve planlı konuşma sergileyebilirsin.",
+      "uz": "Buning og‘zaki nutq yaratish tomoni ham yozuvdan aslo kam emas, Burak. Akademik himoyada yoki integratsion gapirish topshirig‘ida tinglovchiga yo‘naltirilgan bayon qurish uchun ikki daqiqalik tayyorgarlikda kichik tayanch tushunchalar xaritasini chizishingni tavsiya qilaman. Shunda og‘zaki xulosalash chog‘ida qog‘ozga bog‘lanib qolmay, oldingi fikrga ishora qiluvchi o‘tishlar — masalan, «matnda ta’kidlangan nazariy asosdan farqli ravishda ma’ruzada tilga olingan dala ma’lumoti...» deya — ravon va rejalashtirilgan nutq namoyish eta olasan.",
+      "ru": "Устная сторона не менее важна, Бурак. Чтобы выстроить ориентированную на слушателя речь на академической защите, советую за две минуты подготовки набросать карту ключевых понятий. Тогда при устном резюмировании ты не будешь привязан к бумаге и сможешь естественно вводить связующие переходы вроде «в отличие от теоретической рамки текста, полевые данные из лекции...»."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Peki son okuma aşamasında en çok neye odaklanmalıyım? Bazen yirmi dakika yazdıktan sonra kendi metnimdeki ek veya noktalama kusurlarını âdeta göremez hâle geliyorum.",
+      "uz": "Xo‘sh, yakuniy tahririy o‘qish bosqichida eng ko‘p nimaga diqqat qaratishim kerak? Ba’zan yigirma daqiqa yozganimdan keyin o‘z matnimdagi qo‘shimcha yoki tinish belgilari kamchiliklarini go‘yo ko‘rmaydigan holga kelib qolaman.",
+      "ru": "А на чём лучше сосредоточиться на этапе финальной вычитки? Порой после двадцати минут письма я буквально перестаю замечать ошибки в аффиксах и пунктуации собственного текста."
+    },
+    {
+      "speaker": "Doç. Dr. Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Burada iki aşamalı bir dil içi denetim mucize yaratır: İlk geçişte yalnızca mantıksal tutarlılık, söylemsel geçişler ve sözcük ekonomisi için oku — gereksiz tekrarı ele ve cümle ritmini dengele. İkinci geçişte ise yalnızca yazım ve noktalama denetimi yap: SOMBAHÇEMİ bağlaçları, ayrı yazılan «de/da» ve «ki», düzeltme işaretli «hâlâ, dâhil, kâğıt» gibi sözcükler ve noktalı virgül kullanımı.",
+      "uz": "Bu yerda ikki bosqichli ichki lisoniy nazorat mo‘jiza yaratadi: birinchi o‘qishda faqat mantiqiy izchillik, diskursiv o‘tishlar va so‘z tejamkorligi uchun tekshir — ortiqcha takrorlarni chiqarib tashla va gap ritmini muvozanatla. Ikkinchi o‘qishda esa faqat imlo va tinish belgilari tekshiruvini o‘tkaz: SOMBAHÇEMİ bog‘lovchilari, ajratib yoziladigan «de/da» va «ki», sirkumfleksli «hâlâ, dâhil, kâğıt» kabi so‘zlar hamda nuqtali vergul qo‘llanishi.",
+      "ru": "Здесь творит чудеса двухэтапный внутренний контроль: при первом проходе проверяй только логическую связность, дискурсивные переходы и экономию слов — удаляй лишние повторы и выравнивай ритм фраз. А при втором проходе делай чисто орфографическую и пунктуационную проверку: союзы SOMBAHÇEMİ, раздельные «de/da» и «ki», слова с циркумфлексом (`hâlâ`, `dâhil`, `kâğıt`) и точку с запятой."
+    },
+    {
+      "speaker": "Dr. Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Üstelik dönem boyunca tuttuğun bir hata günlüğü ile dil portfolyosu ve yapılandırılmış akran geri bildirimi birleştiğinde öz düzeltim refleksin kendiliğinden keskinleşir. Kendi metnine üçüncü bir gözle bakabildiğin an, artık yalnızca kuralları ezberleyen değil, anlam hassasiyeti gelişmiş bir özerk öğrenen hâline gelmişsin demektir.",
+      "uz": "Boz ustiga, semestr davomida yuritgan xatolar kundaliging til portfoliosi hamda tizimli tengdoshlar taqrizi bilan birlashganida o‘z xatongni mustaqil tuzatish refleksing o‘z-o‘zidan o‘tkirlashadi. O‘z matningga uchinchi ko‘z bilan qaray olgan lahzangda sen endi shunchaki qoida yodlovchi emas, balki ma’no nozikliklariga sezgir mustaqil o‘rganuvchiga aylangan bo‘lasan.",
+      "ru": "А когда дневник ошибок, который ты ведёшь весь семестр, соединяется с языковым портфолио и структурированной обратной связью от одногруппников, рефлекс самокоррекции оттачивается сам собой. В момент, когда ты способен взглянуть на свой текст со стороны, ты становишься автономным учащимся с тонкой чуткостью к смыслу."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Gerçekten de son aylarda özgün makaleleri okuyup akademik tartışmaları dinledikçe hangi eşdizimin doğal durduğunu kurala bakmadan fark eden bir dil sezgisi kazandığımı hissediyorum. Zaman paylaşımını da dengelediğimde bütünleşik görevlerde çok daha soğukkanlı kalabiliyorum.",
+      "uz": "Rostdan ham so‘nggi oylarda asl maqolalarni o‘qib, akademik bahslarni tinglaganim sari qaysi so‘z birikmasi tabiiy yangrashini qoidaga qaramasdan payqovchi til sezgisi orttirganimni his qilyapman. Vaqt taqsimotini ham muvozanatlaganimda integratsion topshiriqlarda ancha xotirjam qola olyapman.",
+      "ru": "Действительно, в последние месяцы по мере чтения аутентичных статей и прослушивания дискуссий я чувствую, как развилось языковое чутьё на естественную сочетаемость без оглядки на правила. А при грамотном распределении времени я сохраняю хладнокровие на интегрированных заданиях."
+    },
+    {
+      "speaker": "Prof. Dr. Ayşe",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Ne güzel bir gelişim takibi! Mademki hem kültürel yetkinliği hem de üst düzey sentez disiplinini bir araya getirdiniz, hepiniz artık C2 yolculuğunun başlangıcı olan ustalık eşiğine güvenle adım atıyorsunuz. Unutmayın: Kalıcı edinim tek bir sınavla bitmez; her özgün okuma, her dikkatli dinleme ve her titiz son okuma ile ömür boyu derinleşir. Yolunuz açık olsun!",
+      "uz": "Qanday go‘zal o‘sish dinamikasi! Modomiki ham madaniy kompetensiyani, ham oliy darajadagi sintez intizomini birlashtira oldingiz, barchangiz endi C2 sayohatining boshlanishi bo‘lgan mahorat chegarasiga ishonch bilan qadam qo‘yyapsiz. Unutmang: barqaror o‘zlashtirish bitta imtihon bilan tugamaydi; har bir asl mutolaa, har bir sinchkov tinglash va har bir puxta yakuniy tahrir bilan umrbod chuqurlashib boradi. Yo‘lingiz ochiq bo‘lsin!",
+      "ru": "Прекрасная динамика роста! Раз вы соединили культурную компетенцию с дисциплиной синтеза высокого уровня, вы уверенно подходите к порогу мастерства — началу пути к C2. Помните: прочное усвоение не заканчивается одним экзаменом, оно углубляется всю жизнь с каждым чтением, внимательным слушанием и тщательной вычиткой. В добрый путь!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_35_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Universitet C1 yakuniy seminarida Doç. Dr. Emre va Dr. Defne integratsion vazifalarni muvaffaqiyatli bajarish uchun qanday aniq amaliy strategiyalarni tavsiya qildilar?",
+    "textRu": "Какие конкретные практические стратегии рекомендовали доц. Эмре и д-р Дефне на итоговом семинаре C1 для успешного выполнения интегрированных заданий?",
+    "options": [
+      "Avval matnda tezkor ko‘z yugurtirib bosh tezisni ajratish, tanlab/tanqidiy tinglashda ziddiyatli tafsilotlarni ikki ustunli qaydlarda bog‘lash, yozuvda manbalarni o‘zaro gapirtirib akademik ehtiyotkorlik saqlash hamda yakuniy o‘qishni avval mantiq–tejamkorlik, so‘ng imlo–tinish belgilari bo‘yicha ikki bosqichda o‘tkazish",
+      "Audio ma’ruzadagi har bir so‘zni qoldirmasdan so‘zma-so‘z yozib olish, keyin birinchi xatboshida maqolani, ikkinchi xatboshida esa ma’ruzani bir-biriga bog‘lamasdan alohida takrorlash",
+      "Qayta ifodalashda gap tuzilishini o‘zgartirmasdan faqat ikkita so‘zni sinonimi bilan almashtirish va yakuniy tahrir bosqichini vaqt tejash uchun butunlay o‘tkazib yuborish",
+      "Og‘zaki himoya davomida tayyor matnni qog‘ozdan boshidan oxirigacha o‘qib berish va barcha ilmiy xulosalarni «to‘liq isbotlangan» tarzida qat’iy mutlaqlashtirish"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dr. Defne tezkor o‘qish + tanqidiy tinglash + ikki ustunli qaydlarni (3-replika), Doç. Dr. Emre esa `kaynakları konuşturmak` (2-replika), `akademik ihtiyat` (5-replika) hamda 2 bosqichli `dil içi denetim` ni (9-replika) aniq tavsiya qiladi.",
+    "explanationRu": "Д-р Дефне советует просмотровое чтение, критическое аудирование и двухколоночные заметки, а доц. Эмре — диалог источников, академическую осторожность и двухэтапную вычитку (смысл/экономия слов → орфография/пунктуация).",
+    "explanations": [
+      "To‘g‘ri! Barcha uch bosqich — o‘qish–tinglash bog‘lanishi, sintez–hedging va ikki bosqichli yakuniy tahrir — seminardagi tavsiyalarga 100% mos.",
+      "Aksincha, Dr. Defne har bir so‘zni yozish kognitiv bardoshlilikni tugatishini, Doç. Dr. Emre esa manbalarni alohida-alohida xatboshida takrorlash zaif sintez ekanini aytdi.",
+      "Prof. Dr. Ayşe 6-replikada faqat bir nechta so‘zni sinonimga almashtirish `açımlayarak aktarmak` emasligini alohida ta’kidladi.",
+      "7-replikada Dr. Defne qog‘ozga bog‘lanmasdan `anahtar kavram haritası` bilan gapirishni, 5-replikada Doç. Dr. Emre esa «tamamen kanıtlanmıştır» deb mutlaqlashtirmaslikni uqtirdi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "C1 Integratsiya Sikli · 4 Ko‘nikma",
+      "badgeRu": "Цикл интеграции C1 · 4 навыка",
+      "title": "O‘qish → Tinglash → Qiyosiy Tahlil → Yozma/Og‘zaki Sintez",
+      "titleRu": "Чтение → Аудирование → Сопоставление → Письменный/устный синтез",
+      "turkishText": "Hızlı tarama & yorumlayıcı okuma → Seçici & eleştirel dinleme → Metin-ses eşleştirmesi → Sentez makalesi & akademik savunma",
+      "pronunciation": "Yozma va og‘zaki kirish axborotini (`yazılı ve sözlü girdi`) bitta tahliliy o‘qda birlashtirish!",
+      "uzExplanation": "C1 yakuniy bosqichida to‘rt ko‘nikma yagona zanjirda ishlaydi: 1) **O‘qish**: `hızlı tarama okuması` bilan tuzilmani, `yorumlayıcı okuma` bilan asosiy tezisni ajratish; 2) **Tinglash**: `seçici` va `eleştirel dinleme` orqali matnni to‘ldiruvchi yoki unga zid (`çelişen veri`) dalillarni 2 ustunda qayd qilish; 3) **Ishlab chiqarish**: `sentez makalesi` va `akademik savunma` da o‘z ovozini saqlab xulosa chiqarish; 4) **Nazorat**: ikki bosqichli `son okuma` va `öz düzeltim`.",
+      "ruExplanation": "На финальном этапе C1 четыре навыка образуют единый цикл: 1) **Чтение**: просмотровое + интерпретативное вычленение тезиса; 2) **Аудирование**: избирательное и критическое выявление дополнений или противоречий в 2 колонках; 3) **Продукция**: синтетическая статья и устная защита с сохранением авторского голоса; 4) **Редактура**: двухэтапная `son okuma` и `öz düzeltim`."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Manbalarni Gapirtirish Sintaksisi",
+      "badgeRu": "Синтаксис диалога источников",
+      "title": "Zich nominalizatsiya + `açımlayarak aktarmak` + `akademik ihtiyat`",
+      "titleRu": "Плотная номинализация + перефразирование + академическая осторожность",
+      "turkishText": "Metinde ... öne sürülmesine karşın, derste sunulan saha bulguları ... işaret etmektedir · Söz konusu veriler ışığında ... söylenebilir · Oysaki / Hâlbuki / Bilakis",
+      "pronunciation": "Sinonim almashtirish emas → sintaksisni qayta qurish (etken ↔ edilgen, yan tümce ↔ -dığı/-ması)!",
+      "uzExplanation": "Ikki manbani bitta C1 gapda muloqotga kiritish formulasi: **Manba A (`-dığı / -ması` + `karşın / aksine`) + Manba B (nominalizatsiya + `akademik ihtiyat` fe’li: `işaret etmektedir`, `düşündürmektedir`, `söylenebilir`)**. Masalan: «Raporda otomasyonun maliyeti düşürdüğü savunulmasına karşın, seminerde aktarılan boylamsal veriler eleştirel okuma derinliğinin aşınabileceğine işaret etmektedir.»",
+      "ruExplanation": "Формула диалога двух источников в одной фразе C1: **Источник A (`-dığı / -ması` + `karşın / aksine`) + Источник B (номинализация + осторожный глагол `işaret etmektedir`, `düşündürmektedir`, `söylenebilir`)**. Это соединяет перефразирование с научной объективностью."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "O‘qish & Tinglash Triangulyatsiyasi",
+      "badgeRu": "Триангуляция чтения и аудирования",
+      "title": "Ko‘p manbali tahlil va dalillar iyerarxiyasi lug‘ati",
+      "titleRu": "Лексика многоисточникового анализа и иерархии доказательств",
+      "turkishText": "çoklu kaynak · kaynak karşılaştırması · metin-ses eşleştirmesi · bilgi boşluğunu kapatmak · çelişen veriyi saptamak · kanıt hiyerarşisi · konuşmacının niyetini sezmek",
+      "pronunciation": "[çok-LU kay-nak · me-TİN-ses eş-leş-tir-me-si · ka-NIT hi-ye-rar-şi-si]",
+      "uzExplanation": "• `Metin-ses eşleştirmesi`: yozma maqola bandlarini ma’ruzadagi audio dalillar bilan juftlab ko‘rish. • `Bilgi boşluğunu kapatmak`: matndagi nazariy bo‘shliqni audiodagi amaliy misol bilan to‘ldirish. • `Çelişen veriyi saptamak`: ikki manbadagi o‘lchov, vaqt yoki xulosa ziddiyatini aniqlash. • `Kanıt hiyerarşisi`: shaxsiy latifadan ko‘ra keng tanlanmali empirik tadqiqotga ustuvorlik berish.",
+      "ruExplanation": "• `Metin-ses eşleştirmesi`: сопоставление тезисов статьи с фактами аудиолекции. • `Bilgi boşluğunu kapatmak`: восполнение пробела текста устными примерами. • `Çelişen veriyi saptamak`: обнаружение расхождений в данных. • `Kanıt hiyerarşisi`: разграничение веса эмпирических исследований и частных примеров."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Tahrir & Mustaqil Yetkinlik",
+      "badgeRu": "Редактура и автономность",
+      "title": "Ikki bosqichli `son okuma`, `sözcük ekonomisi` va `ustalık eşiği`",
+      "titleRu": "Двухэтапная вычитка `son okuma`, экономия слов и порог мастерства",
+      "turkishText": "anlatım duruluğu · sözcük ekonomisi · gereksiz tekrarı elemek · dil içi denetim · öz düzeltim · hata günlüğü · bilişsel dayanıklılık · dil sezgisi · ustalık eşiği · kalıcı edinim",
+      "pronunciation": "[an-la-TIM du-ru-lu-u · söz-CÜK e-ko-no-mi-si · us-ta-LIK e-şi-yi]",
+      "uzExplanation": "1-bosqich tahrir: `mantıksal tutarlılık`, `söylemsel geçiş`, `sözcük ekonomisi` (keraksiz cho‘ziq iboralarni qisqartirib `anlatım duruluğu` ga erishish). 2-bosqich tahrir: `yazım ve noktalama denetimi` (TDK: SOMBAHÇEMİ, `de/da`, `ki`, `hâlâ/dâhil/kâğıt`, `;`). Muntazam `hata günlüğü` va `dil portfolyosu` talabani `dil sezgisi` yuksak `özerk öğrenen` ga aylantirib, C2 ning boshlanishi — `ustalık eşiği` ga olib chiqadi.",
+      "ruExplanation": "1-й проход редактуры: логика, переходы, экономия слов (`sözcük ekonomisi`) ради ясности (`anlatım duruluğu`). 2-й проход: орфография и пунктуация TDK. Ведение `hata günlüğü` и `dil portfolyosu` формирует языковое чутьё (`dil sezgisi`) и выводит к порогу C2 (`ustalık eşiği`)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Sintez Tuzog‘i",
+      "badgeRu": "Узбекский ↔ Турецкий · Ловушка синтеза",
+      "title": "«Birinchi matn bunday deydi, ikkinchisi unday deydi» qolipidan chiqing!",
+      "titleRu": "Откажитесь от механической схемы «первый текст говорит..., второй говорит...»!",
+      "turkishText": "İki kaynak, sorunun tanımında örtüşmekle birlikte çözümün önceliği hususunda ayrışmaktadır.  |  TDK'nin kuralları (TDK'nın ❌)",
+      "pronunciation": "Sodda `diyor / söylüyor` o‘rniga → `öne sürmektedir / işaret etmektedir / ayrışmaktadır`!",
+      "uzExplanation": "O‘zbek talabalar sintez inshoda ko‘pincha ikki tuzoqqa tushadi: 1) Og‘zaki uslubdagi `yazıyor / diyor / söylüyor` fe’llari bilan manbalarni birin-ketin ko‘chirib chiqish (`patchwriting`); 2) Qisqartma talaffuzida o‘zbekcha «T-D-K-ning» odatini ko‘chirib `TDK'nın` yozish (turkchada «K» harfi `ke` deb o‘qiladi → **`TDK'nin`**, **`TYS'nin`**, **`YEE'nin`**!). Shuningdek `oysaki`, `hâlbuki`, `hiçbir` qo‘shib, `her şey` ajratib yoziladi.",
+      "ruExplanation": "Две частые ловушки при синтезе: 1) поочерёдный пересказ источников разговорными глаголами `diyor / yazıyor` вместо аналитического сопоставления (`örtüşmekle birlikte`, `ayrışmaktadır`, `işaret etmektedir`); 2) ошибочное склонение аббревиатур вроде `TDK'nın` (буква K читается «ke», поэтому правильно **`TDK'nin`**!).",
+      "wrongUzbekTransfer": "Birinci makalede şöyle diyor, ikinci derste ise tam tersini söylüyor; oy saki TDK'nın kuralına göre hiç bir şey değişmeden kopyalanmamalıdır. (❌)",
+      "naturalTurkish": "İlk makalede bu yöntem savunulurken dersteki bulgular tam tersi bir eğilime işaret etmektedir; oysaki TDK'nin yazım ilkeleri ve akademik dürüstlük gereği kaynaklar açımlanarak aktarılmalıdır."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Akademik Tahrir!",
+      "badgeRu": "Ложные друзья · Академическое письмо!",
+      "title": "duruluk ≠ turlilik / turg‘unlik · ihtiyat ≠ faqat zaxira · aktarmak ≠ ag‘darmoq!",
+      "titleRu": "duruluk ≠ разнообразие · ihtiyat ≠ только резерв · aktarmak ≠ опрокидывать!",
+      "turkishText": "anlatım duruluğu  |  akademik ihtiyat  |  açımlayarak aktarmak",
+      "pronunciation": "[du-ru-LUK = tiniqlik, ortiqcha so‘zsizlik · ih-ti-YAT = ehtiyotkorlik/hedging · ak-tar-MAK = yetkazmoq]",
+      "uzExplanation": "1) `Duruluk` — turk stilistikasida «ortiqcha so‘zlardan xoli, suvdek tiniq bayon» (`anlatım duruluğu`); uni o‘zbekcha «turlilik» (`çeşitlilik`) yoki «turg‘unlik» (`durağanlık`) bilan aralashtirmang! 2) `İhtiyat` o‘zbekchada ko‘proq «zaxira, rezerv» (`yedek / stok`) ma’nosida keladi; turk akademik tilida esa `akademik ihtiyat` — **kategorik hukmlardan saqlanib ehtiyotkorona ifodalash (`hedging`)**dir. 3) `Aktarmak` — o‘zbekcha «ag‘darmoq» emas, **fikr, iqtibos yoki ma’lumotni o‘z matniga ko‘chirib yetkazmoq**dir (`açımlayarak aktarmak`).",
+      "ruExplanation": "1) `Duruluk` в турецкой стилистике — чистота и прозрачность слога без словесного мусора, а не «разнообразие» (`çeşitlilik`) или «застой» (`durağanlık`). 2) `Akademik ihtiyat` — академическая осторожность (хеджирование), а не «запас/резерв». 3) `Aktarmak` в научном стиле означает передавать или цитировать мысль, а не «опрокидывать».",
+      "wrongUzbekTransfer": "Metinde farklı fikirlerin duruluğunu artırmak için kaynakları olduğu gibi agdarmak yerine ihtiyat stoku tuttum. (❌)",
+      "naturalTurkish": "Metnin anlatım duruluğunu artırmak için gereksiz tekrarları eledim, kaynakları açımlayarak aktardım ve sonuç bölümünde akademik ihtiyat ilkesini korudum."
+    }
+  ],
+  "grammarLab": {
+    "title": "C1 Integratsiya Morfologiyasi: bütün → bütünleş → bütünleştir → bütünleştiril → bütünleştirilmesi",
+    "titleRu": "Морфология интеграции C1: bütün → bütünleş → bütünleştir → bütünleştiril → bütünleştirilmesi",
+    "root": "bütün",
+    "rootMeaningUz": "butun, yaxlit",
+    "rootMeaningRu": "целый, целостный",
+    "harmonyType": "2-way + ünsüz benzeşmesi (ş+t) + edilgen + isim-fiil + iyelik",
+    "chain": [
+      {
+        "suffix": "-leş",
+        "surfaceForm": "bütünleş",
+        "triggerVowel": "ü (ince) → -leş (isimden fiil: dönüşüm)",
+        "ruleNoteUz": "«bütün» sifatining oxirgi unlisi ingichka «ü» bo‘lgani uchun `-leş` qo‘shimchasi qo‘shiladi: «bir-biriga singib yaxlitlanmoq».",
+        "ruleNoteRu": "К основе «bütün» с мягкой «ü» добавляется суффикс `-leş`: «интегрироваться, сливаться воедино».",
+        "meaningUz": "yaxlitlanmoq, uyg‘unlashmoq",
+        "meaningRu": "интегрироваться, становиться единым целым"
+      },
+      {
+        "suffix": "-tir",
+        "surfaceForm": "bütünleştir",
+        "triggerVowel": "e (ince) + ş (sert ünsüz → d→t benzeşmesi!)",
+        "ruleNoteUz": "`bütünleş-` jarangsiz `ş` (Fıstıkçı Şahap) bilan tugagani uchun orttirma `-dir` jarangsizlashib **`-tir`** bo‘ladi (`*bütünleşdir` xato!).",
+        "ruleNoteRu": "Из-за глухого `ş` на конце основы понудительный аффикс `-dir` оглушается до **`-tir`** (`*bütünleşdir` — ошибка!).",
+        "meaningUz": "yaxlitlashtirmoq, integratsiya qilmoq",
+        "meaningRu": "интегрировать, объединять"
+      },
+      {
+        "suffix": "-il",
+        "surfaceForm": "bütünleştiril",
+        "triggerVowel": "i (ince, düz) → -il (edilgen çatı)",
+        "ruleNoteUz": "Oxirgi unli ingichka «i» bo‘lgani uchun majhul nisbat `-il` shaklida ulanadi: «(ko‘nikmalar) birlashtirilmoq».",
+        "ruleNoteRu": "По мягкой «i» присоединяется пассивный суффикс `-il`: «быть интегрированным».",
+        "meaningUz": "integratsiya qilinmoq, yaxlit birlashtirilmoq",
+        "meaningRu": "быть интегрированным"
+      },
+      {
+        "suffix": "-mesi",
+        "surfaceForm": "bütünleştirilmesi",
+        "triggerVowel": "i (ince) → -me (isim-fiil) + s + i (iyelik)",
+        "ruleNoteUz": "`-me` harakat nomi va `s` bog‘lovchi undoshli 3-shaxs egalik `-si` ulanib, akademik C1 egasini hosil qiladi: «yazılı ve sözlü girdilerin bütünleştirilmesi».",
+        "ruleNoteRu": "Отглагольное имя `-me` и притяжательный аффикс `-si` формируют академическую номинализацию C1: «интеграция письменного и устного ввода».",
+        "meaningUz": "(kirish ma’lumotlarining) yaxlit birlashtirilishi",
+        "meaningRu": "интеграция (данных)"
+      }
+    ],
+    "challengePromptUz": "«Yozma va og‘zaki kirish axborotining yagona tahliliy asosda yaxlit birlashtirilishi C1 yetkinligining asosiy ko‘rsatkichidir» gapida to‘g‘ri shaklni tanlang:",
+    "challengePromptRu": "Выберите верную форму для предложения «Интеграция письменного и устного ввода в единой аналитической рамке является основным показателем зрелости C1»:",
+    "challengeStem": "Yazılı ve sözlü girdilerin tek bir analitik çerçevede ___ ileri düzey akademik olgunluğun temel göstergesidir.",
+    "challengeOptions": [
+      "bütünleştirilmesi",
+      "bütünleşdirilmesi",
+      "bütünleştirilması",
+      "bütünleşilmesi"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "`ş` jarangsiz undoshi tufayli `t` ga o‘zgarish (`bütünleştir-`), ingichka unli uyg‘unligi (`-il-me-si`) va majhul orttirma zanjiri faqat `bütünleştirilmesi` shaklida to‘g‘ri bajarilgan.",
+    "explanationRu": "Оглушение `d→t` после `ş`, мягкая гармония гласных и цепочка «понудительный + пассив + номинализация» верно соблюдены только в `bütünleştirilmesi`."
+  },
+  "speaking": {
+    "scenario": "Magistratura yakuniy himoyasida yozma hisobot va og‘zaki ma’ruza ma’lumotlari o‘rtasidagi ziddiyatni 2 daqiqalik tuzilmali sintez nutqda tahlil qilish",
+    "scenarioRu": "Анализ противоречия между письменным отчётом и устной лекцией в двухминутном структурированном выступлении на академической защите",
+    "targetPhrase": "İlk bakışta yazılı rapordaki istatistiksel veriler ile derste aktarılan saha gözlemleri çelişiyor gibi görünse de iki kaynağı aynı analitik çerçevede harmanladığımızda, aslında birbirinin bilgi boşluğunu kapatan tamamlayıcı bir tablo ortaya çıkmaktadır.",
+    "pronunciationGuide": "[ilk ba-kış-TA ya-zı-LI ra-por-da-ki is-ta-tis-tik-SEL ve-ri-ler i-le ders-TE ak-ta-rı-LAN sa-HA göz-lem-le-ri çe-li-Şİ-yor gi-bi gö-rün-SE de · i-Kİ kay-na-I ay-NI a-na-li-TİK çer-çe-ve-de har-man-la-dı-ı-mız-DA AS-lın-da bir-bi-ri-NİN bil-Gİ boş-lu-u-nu ka-pa-TAN ta-mam-la-yı-CI bir tab-lo or-ta-YA çık-mak-TA-dır]",
+    "meaningUz": "Birinchi qarashda yozma hisobotdagi statistik ma’lumotlar bilan ma’ruzada keltirilgan dala kuzatuvlari ziddiyatlidek tuyulsa-da, ikki manbani yagona tahliliy doirada uyg‘unlashtirganimizda, aslida bir-birining axborot bo‘shlig‘ini to‘ldiruvchi yaxlit manzara yuzaga chiqmoqda.",
+    "meaningRu": "Хотя на первый взгляд статистические данные письменного отчёта и полевые наблюдения из лекции кажутся противоречивыми, при объединении обоих источников в единой аналитической рамке складывается взаимодополняющая картина, восполняющая информационные пробелы.",
+    "roleplayPromptTr": "Akademik savunma jürisi olarak size soruyorum: Okuduğunuz makale yapay zekâ destekli otomatik puanlamanın ölçme hızını artırdığını savunurken dinlediğiniz ders kaydı bu uygulamanın eleştirel yazma derinliğini aşındırdığını vurguladı. Bu iki perspektifi kendi sesinizi koruyarak sözlü olarak nasıl sentezlersiniz?",
+    "roleplayPromptUz": "Akademik himoya hay’ati sifatida sizdan so‘rayman: siz o‘qigan maqola sun’iy intellekt yordamida avtomatik baholash o‘lchov tezligini oshirishini yoqlagan bo‘lsa, tinglagan ma’ruza yozuvi bu amaliyot tanqidiy yozish chuqurligini yemirishini ta’kidladi. Ushbu ikki nuqtayi nazarni o‘z ovozingizni saqlagan holda og‘zaki tarzda qanday sintez qilasiz?",
+    "roleplayPromptRu": "Как член экзаменационной комиссии спрашиваю вас: прочитанная статья утверждает, что автоматическое оценивание с помощью ИИ ускоряет проверку, а прослушанная лекция предупреждает об ослаблении глубины критического письма. Как вы устно синтезируете обе позиции, сохраняя собственный голос?",
+    "modelReplies": [
+      "Öncelikle iki kaynağın farklı önceliklerden hareket ettiğini saptamak gerekir: Yazılı makale idari verimlilik ve hızlı geri bildirim açısından kayda değer bir kazanıma işaret etmekte; buna karşılık derste sunulan nitel gözlemler, mekanik puanlamanın özgün biçemi ve kavramsal derinliği ıskalayabileceğini göstermektedir. Dolayısıyla kanımca bu iki yaklaşım birbirini dışlamak zorunda değildir; otomatik araçlar yalnızca biçimsel dil içi denetimde ön tarama sunarken anlam bütünlüğü ve akademik olgunluk insan uzmanlığıyla değerlendirilmelidir.",
+      "Dinlediğim ders kaydı, aslında makalede eksik bırakılan pedagojik bilgi boşluğunu kapatmaktadır. Makalede zaman tasarrufu güçlü bir sav olarak öne sürülse de saha verileri öğrencilerin algoritmaya göre kalıplaşmış cümleler üretme riskine dikkat çekmektedir. Akademik ihtiyatla değerlendirildiğinde en dengeli çözüm, hızlı teknik denetim ile nitelikli insan değerlendirmesini hibrit bir ölçekte bütünleştirmek olacaktır."
+    ],
+    "tipsUz": [
+      "Og‘zaki sintezda uch bosqichli xarita (`anahtar kavram haritası`) dan foydalaning: 1) Ziddiyat o‘qini aniqlash (`farklı öncelikler`), 2) Ikkala manbani o‘z so‘zingiz bilan qiyoslash (`işaret etmekte; buna karşılık...`), 3) Ehtiyotkor mualliflik yechimi (`kanımca / akademik ihtiyatla`).",
+      "Uzoq jumlalarda `... olmakla birlikte`, `... karşın`, `dolayısıyla` kabi diskursiv o‘tishlardan oldin 1 soniyalik ongli pauza qilib gap ritmini (`cümle ritmi`) saqlang."
+    ],
+    "tipsRu": [
+      "Опирайтесь на трёхчастную карту понятий: 1) обозначьте ось расхождения (`farklı öncelikler`), 2) перефразируйте и сопоставьте оба источника, 3) дайте взвешенный авторский вывод с хеджированием (`kanımca`, `akademik ihtiyatla`).",
+      "Делайте короткую смысловую паузу перед дискурсивными переходами (`buna karşılık`, `dolayısıyla`), чтобы сохранить чёткий ритм речи (`cümle ritmi`)."
+    ]
+  },
+  "reading": {
+    "title": "Akademik Türkçede Bütünleşik Beceri Sentezi: Çoklu Kaynakları Konuşturmaktan Özerk Üretime",
+    "titleRu": "Интегрированный синтез навыков в академическом турецком: от диалога множественных источников к автономному порождению речи",
+    "passageTr": "İleri düzey dil ediniminde — özellikle C1 aşamasının eşiğinde — okuma, dinleme, yazma ve konuşma artık birbirinden yalıtılmış dört ayrı ders başlığı olarak düşünülemez. Gerçek üniversite seminerlerinde, politika brifinglerinde ve akademik yeterlilik oturumlarında bireyden beklenen performans, yazılı ve sözlü girdiyi eş zamanlı işleyerek özgün bir çıktıya dönüştüren bütünleşik beceri ustalığıdır. Zira bir araştırmacı önce kapsamlı bir makaleyi eleştirel gözle okur, ardından aynı konuyu farklı bir açıdan irdeleyen bir konferans sunumunu dinler, nihayetinde ise bu çoklu kaynak verilerini kendi analitik çerçevesinde harmanlayarak ya bir sentez makalesi kaleme alır ya da jüri önünde akademik savunma yapar. Böylesi bir entegrasyon görevi, yüzeysel ezberle değil, ancak bilinçli bir bilişsel mimari ve yüksek bilişsel dayanıklılıkla aşılabilir.\n\nBaşarılı bir sentezin ilk halkası, stratejik kaynak karşılaştırması ve metin-ses eşleştirmesidir. Deneyimsiz öğrenciler uzun bir akademik metni satır satır ezberlemeye çalışırken ya da yoğun bir ders kaydında her sözcüğü yakalamaya çabalarken ana ekseni hızla kaybederler. Oysaki yetkin bir C1 öğreneni, işe hızlı tarama okuması ile metnin iskeletini çözerek başlar; hemen ardından yorumlayıcı okuma yoluyla yazarın ana tezini ayıklar ve hangi kanıtların birincil, hangilerinin tali olduğunu belirleyen bir kanıt hiyerarşisi kurar. Dinleme aşamasında ise seçici ve eleştirel dinleme devreye girer: Dinleyici yalnızca konuşmacının ne söylediğini değil, tonlama ve ihtiyatlı kiplik tercihleri üzerinden konuşmacının niyetini sezerek hangi ayrıntıları dışarıda bıraktığını da fark eder. Bu süreçte notları iki sütun hâlinde yapılandırmak — bir sütuna okunan metnin savlarını, karşısına ise dinlenen kaydın bilgi boşluğunu kapatan yahut çelişen veriyi saptatan destekleyici ayrıntılarını işlemek — bilgi yoğunluğunu yönetmenin en güvenilir yoludur.\n\nİkinci halka olan üretim evresinde asıl sınav, kaynakları peş peşe özetlemekten kurtulup kaynakları konuşturmak ve bu çok seslilik içinde kendi sesini korumaktır. Hâlbuki pek çok taslakta kaynaklar birbirine temas etmeyen adacıklar gibi sıralanır; üstelik yazarın başkasının cümle kalıplarını yalnızca birkaç eş anlamlıyla değiştirmesi, gerçek anlamda açımlayarak aktarmak sayılmaz. Türkçedeki «taşıma su ile değirmen dönmez» atasözü, ödünç tümcelerle özgün bir biçem tutarlılığı kurulamayacağını çarpıcı biçimde hatırlatır. Gerçek bir sentez makalesinde ve planlı konuşmada yazar, cümle yapısını kökten dönüştürerek — örneğin etken bir yargıyı edilgen adlaştırmaya çevirerek — atıf dengesini ve aktarım çeşitliliğini sağlar. Aynı zamanda akademik ihtiyat ilkesini gözetir; sınırlı bir örneklemden elde edilen sonuçları mutlak hakikat gibi sunmak yerine kesinlik derecesini titizlikle ayarlar. Konuşma boyutunda ise hazırlık dakikalarında çizilen yalın bir anahtar kavram haritası, kâğıda mahkûm olmadan anımsatıcı geçişlerle dinleyici odaklı anlatım ve güçlü bir sonuçlandırma kurulmasına imkân tanır.\n\nSon halka, çoğu adayın zaman darlığı gerekçesiyle ihmal ettiği ancak C1 ile alt düzeyler arasındaki farkı belirleyen dil içi denetim ve son okuma disiplinidir. Tek bir hamlede hem kavramsal derinliği hem de yazım kusursuzluğunu yakalamak neredeyse olanaksızdır; bu nedenle profesyonel yazarlar metinlerini iki ayrı mercekle tarar. İlk okumada anlamsal süreklilik, mantıksal tutarlılık, cümle ritmi ve sözcük ekonomisi merkeze alınır; gereksiz tekrarlar elenerek anlatım duruluğu keskinleştirilir. İkinci okumada ise yalnızca yazım ve noktalama denetimi yürütülür: SOMBAHÇEMİ bağlaçlarının bitişikliği, ayrı yazılan «de/da» ve «ki» ögeleri, «hâlâ, dâhil, kâğıt, ilmî» gibi düzeltme işaretli sözcükler, kısaltma ekleri (örneğin TDK'nin) ve noktalı virgül dengesi kontrol edilir. Düzenli bir hata günlüğü, kapsamlı bir dil portfolyosu ve yapıcı akran geri bildirimiyle beslenen bu öz düzeltim alışkanlığı, âdeta iğneyle kuyu kazar gibi sabırla işlenen bir dil sezgisi ve anlam hassasiyeti üretir. Mademki kalıcı edinim tek bir sınavın değil, özerk öğrenmenin meyvesidir, bu dört halkayı disiplinle birleştiren her öğrenci artık C2 ufkunun başlangıcı olan ustalık eşiğine güvenle ulaşmış demektir.",
+    "question": {
+      "id": "q_tr_c1_35_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matn muallifi ko‘p manbali o‘qish va tinglash bosqichida `bilgi yoğunluğu` (axborot zichligi) ni boshqarishning eng ishonchli usuli sifatida nimani ko‘rsatadi?",
+      "textRu": "Что автор текста называет самым надёжным способом управления информационной плотностью (`bilgi yoğunluğu`) на этапе многоисточникового чтения и аудирования?",
+      "options": [
+        "Tezkor va talqiniy o‘qishda asosiy tezis hamda dalillar iyerarxiyasini ajratib, so‘ngra ikki ustunli qaydlarda yozma da’volarni audioyozuvdagi bo‘shliqni to‘ldiruvchi yoki ularga zid tafsilotlar bilan juftlab chiqish",
+        "Uzun ilmiy maqolaning har bir satrini yodlab olish va ma’ruza yozuvidagi barcha so‘zlarni qoldirmasdan bir ustunli matn sifatida ko‘chirib borish",
+        "Audio ma’ruzani tinglamasdan oldin yakuniy xulosani yozib qo‘yish va faqat o‘qilgan matndagi da’volarga mos keladigan gaplarni qayd etish",
+        "Notiqning ohangi va modalligiga e’tibor bermay, faqat raqamli sanalar hamda muallif ismlarini alifbo tartibida ro‘yxat qilish"
+      ],
+      "correctIndex": 0,
+      "explanation": "2-xatboshida `hızlı tarama` va `yorumlayıcı okuma` bilan tezis hamda `kanıt hiyerarşisi` ni qurish, so‘ngra 2 ustunli qaydlarda matn da’volarini audiodagi `bilgi boşluğunu kapatan` yoki `çelişen veri` lar bilan juftlash eng ishonchli yo‘l ekani aniq ko‘rsatilgan.",
+      "explanationRu": "Во 2-м абзаце подчёркнуто, что сочетание просмотрового/интерпретативного чтения с двухколоночными заметками, соотносящими тезисы текста и дополняющие/противоречивые детали аудио, является самым надёжным способом.",
+      "explanations": [
+        "To‘g‘ri! 2-xatboshidagi strategik o‘qish + tanqidiy tinglash + ikki ustunli `metin-ses eşleştirmesi` modeli aniq ifodalangan.",
+        "Matnda satrma-satr yodlash va har so‘zni tutishga urinish tajribasiz talabalarning asosiy xatosi sifatida tanqid qilingan.",
+        "Bunday yondashuv `çelişen veriyi saptamak` va `eleştirel dinleme` tamoyillariga zid.",
+        "Matnda aksincha «tonlama ve ihtiyatlı kiplik tercihleri üzerinden konuşmacının niyetini sezmek» alohida ta’kidlangan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_35_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 3-xatboshisiga ko‘ra nima sababdan muallif ba’zi qoralamalardagi manbalarni «bir-biriga tegmaydigan orolchalar» (`birbirine temas etmeyen adacıklar`) ga o‘xshatadi?",
+        "textRu": "Почему, согласно 3-му абзацу, автор сравнивает источники в некоторых черновиках с «не соприкасающимися островками» (`birbirine temas etmeyen adacıklar`)?",
+        "options": [
+          "Chunki yozuvchi manbalarni o‘zaro muloqotga kiritib qiyoslash o‘rniga ularni ketma-ket alohida hikoya qilib chiqadi va o‘z tahliliy ovozi bilan yagona mantiqiy o‘qqa birlashtirmaydi",
+          "Chunki sintez maqolasida ikkita turli sohaga oid manbadan bir vaqtning o‘zida foydalanish ilmiy qoidalarga zid hisoblanadi",
+          "Chunki har bir xatboshida faqat bitta qisqa jumla yozish va barcha havolalarni matn oxiriga ko‘chirish talab qilinadi",
+          "Chunki muallif manbalarni ko‘paytirib yuborib, matn hajmini qasddan 200 so‘zdan qisqartirib tashlaydi"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida «kaynakları peş peşe özetlemekten kurtulup kaynakları konuşturmak» g‘oyasi «birbirine temas etmeyen adacıklar gibi sıralanır» tanqidi bilan kontrast qilingan.",
+        "explanationRu": "В 3-м абзаце последовательный изолированный пересказ источников («островки, не касающиеся друг друга») противопоставлен настоящему синтезу — диалогу источников с авторским голосом.",
+        "explanations": [
+          "To‘g‘ri! «Orolchalar» metaforasi o‘zaro bog‘lanmagan ketma-ket xulosalarni tanqid qiladi.",
+          "Matn aksincha `çoklu kaynak` va `disiplinler arası bakış` ni C1 sintezining asosi sifatida yoqlaydi.",
+          "Bu talqin 3-xatboshida umuman uchramaydi.",
+          "Muammo matn uzunligida emas, balki manbalar o‘rtasida tahliliy muloqot yo‘qligidadir."
+        ]
+      },
+      {
+        "id": "q_tr_c1_35_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matn muallifi yakuniy tahrir (`son okuma`) jarayonini ikki alohida «linza» (`iki ayrı mercek`) ga ajratishni nima bilan asoslaydi?",
+        "textRu": "Чем автор текста обосновывает разделение финальной вычитки (`son okuma`) на «две отдельные линзы» (`iki ayrı mercek`)?",
+        "options": [
+          "Bir urinishning o‘zida ham konseptual teranlik va bayon tiniqligini, ham imlo–tinish belgilari mukammalligini to‘liq nazorat qilish deyarli imkonsiz bo‘lgani uchun mazmun/uslub tekshiruvi bilan TDK imlo tekshiruvi ajratiladi",
+          "Birinchi o‘qishni muallifning o‘zi, ikkinchi o‘qishni esa albatta avtomatik tarjima dasturi bajarishi shart bo‘lgani uchun",
+          "Faqat imtihon vaqti oshib qolgandagina ikkinchi o‘qishga o‘tilishi, odatda esa bitta tezkor ko‘z yugurtirish yetarli ekani uchun",
+          "Birinchi o‘qishda yangi manbalar qo‘shilishi, ikkinchi o‘qishda esa barcha murakkab nominalizatsiyalar o‘chirib tashlanishi kerakligi uchun"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida «Tek bir hamlede hem kavramsal derinliği hem de yazım kusursuzluğunu yakalamak neredeyse olanaksızdır» deyilib, 1-o‘qishda mantiq/ritm/tejamkorlik, 2-o‘qishda esa faqat TDK imlo va tinish belgilari tekshirilishi asoslangan.",
+        "explanationRu": "В 4-м абзаце объясняется, что уследить за концептуальной глубиной и безупречностью орфографии за один проход почти невозможно, поэтому содержательную и орфографическую вычитки разделяют.",
+        "explanations": [
+          "To‘g‘ri! 4-xatboshidagi ikki bosqichli `dil içi denetim` mantiqi aniq aks ettirilgan.",
+          "Matnda avtomatik tarjima dasturi emas, muallifning `öz düzeltim` i va `akran geri bildirimi` tilga olingan.",
+          "Muallif vaqt tanqisligi bahonasida `son okuma` ni tashlab ketishni aynan asosiy xato sifatida tanqid qiladi.",
+          "Matn murakkab nominalizatsiyalarni o‘chirishni emas, ortiqcha takrorlarni (`gereksiz tekrar`) chiqarib bayon tiniqligini oshirishni tavsiya qiladi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_35_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "«Manba matnining gap tuzilishini to‘liq o‘zgartirib, ma’noni saqlagan holda o‘z so‘zi bilan qayta ifodalab yetkazish» ma’nosini beruvchi `açımlamak` fe’lining ravishdosh shaklini yozing:",
+      "textRu": "Впишите деепричастную форму глагола `açımlamak` со значением «перефразируя, передавая своими словами» в предложении об академической добросовестности:",
+      "blankTemplate": "Kaynak metnin cümle yapısını bütünüyle değiştirip öz anlamını koruyarak ___ aktarmak akademik dürüstlüğün temel koşuludur.",
+      "acceptedAnswers": [
+        "açımlayarak",
+        "Açımlayarak"
+      ],
+      "explanation": "`açımla-` (qayta sharhlab ifodalamoq) unli bilan tugagani uchun `y` bog‘lovchi undoshi va qalin `-arak` ravishdosh qo‘shimchasi qo‘shiladi: `açımlayarak` (`açımlayarak aktarmak`).",
+      "explanationRu": "К основе `açımla-`, оканчивающейся на гласную, через соединительную `y` добавляется твёрдый деепричастный аффикс `-arak`: `açımlayarak`.",
+      "wrongFeedback": "`açımla-` negiziga `y` + `-arak` qo‘shing: `açımlayarak`.",
+      "wrongFeedbackRu": "Присоедините к основе `açımla-` соединительную `y` и аффикс `-arak`: `açımlayarak`."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_35_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "C1 yakuniy integratsion topshirig‘i: Tasavvur qiling, siz o‘qigan tahliliy hisobot oliy ta’limda barcha yozma ishlarni to‘liq avtomatik sun’iy intellekt tizimlari baholashini tezkorlik va birxillik tufayli yoqlaydi; tinglagan universitet ma’ruzasi esa bu yondashuv tanqidiy tafakkur va mualliflik ovozini zaiflashtirishi, qoliplangan matnlarni ko‘paytirishidan ogohlantiradi. Ushbu ikki manbani o‘zaro «gapirtirib» (`kaynakları konuşturmak`), o‘z ovozingiz va `akademik ihtiyat` ni saqlagan holda kamida 200 so‘zlik C1 `sentez makalesi` yozing. Matningizda `metin-ses eşleştirmesi` mantig‘i, zich nominalizatsiya, SOMBAHÇEMİ, `;` va TDK imlosiga qat’iy amal qiling.",
+      "textRu": "Итоговое интеграционное задание C1: Представьте, что прочитанный отчёт поддерживает полную автоматизацию проверки письменных работ ИИ ради скорости и единообразия, а прослушанная университетская лекция предупреждает об ослаблении критического мышления и авторского голоса. Напишите синтетическую статью уровня C1 объёмом не менее 200 слов, вступив в диалог с обоими источниками (`kaynakları konuşturmak`), сохранив свой голос, `akademik ihtiyat` и безупречную орфографию TDK.",
+      "contextSnippet": "Tuzilma: 1) Kirish va ikki manbaning asosiy ziddiyat o‘qi → 2) Manbalarni qiyosiy muloqotga kiritish (`-masına karşın`, `oysaki`, `çelişen veriler`) → 3) O‘z mualliflik sintezi va ehtiyotkor gibrid yechim (`akademik ihtiyat`, `kanıt hiyerarşisi`) → 4) Kuchli yakun va `son okuma` nazorati.",
+      "sampleResponse": "Yükseköğretimde ölçme ve değerlendirme süreçlerinin dijitalleşmesi, özellikle üretken yapay zekâ araçlarının yaygınlaşmasıyla birlikte verimlilik ile akademik derinlik arasında keskin bir tartışma ekseni oluşturmuştur. İncelenen politika raporu, otomatik puanlama sistemlerinin değerlendirme hızını ve biçimsel standartlaşmayı belirgin biçimde artırdığını öne sürerken aynı konuyu irdeleyen üniversite ders kaydı, böylesi bir tek tipleşmenin öğrencilerin eleştirel yazma becerilerini ve özgün anlatım duruluğunu aşındırabileceğine işaret etmektedir. İlk bakışta birbiriyle taban tabana zıt görünen bu yazılı ve sözlü girdiler, kanıt hiyerarşisi gözetilerek aynı analitik çerçevede değerlendirildiğinde aslında birbirinin bilgi boşluğunu kapatan tamamlayıcı boyutlar ortaya koymaktadır.\n\nPolitika raporunun sunduğu nicel bulgular, kalabalık sınıflarda öğrencilere gecikmeden geri bildirim sağlanmasının öğrenme motivasyonunu desteklediğini göstermekle birlikte, söz konusu çalışmanın yalnızca dil bilgisi ve yazım doğruluğu gibi yüzeysel ölçütlere odaklandığı dikkat çekmektedir. Oysaki derste aktarılan nitel saha gözlemleri, algoritmik değerlendirmenin öğrencileri özgün düşünmek yerine puan kazandıran kalıpları tekrarlamaya itebileceğini vurgulamaktadır. Bu çelişen veriler yan yana getirildiğinde, otomatik sistemlerin biçimsel taramada işlevsel olduğu, buna karşın kavramsal tutarlılık ve anlam hassasiyeti konusunda hâlâ yetersiz kaldığı anlaşılmaktadır.\n\nAkademik ihtiyat gereği mutlak bir ret yahut koşulsuz kabul yerine hibrit bir model savunulmalıdır: Otomatik araçlar ilk aşamada yazım, noktalama ve temel dil içi denetim desteği sunabilir; ancak mantıksal bütünlük, aktarım çeşitliliği ve özgün akademik olgunluk mutlaka insan uzmanlığıyla değerlendirilmelidir. Zira yükseköğretimin temel amacı hızla puanlanmış kâğıtlar üretmek değil, kendi sesini koruyabilen özerk öğrenenler yetiştirmektir.",
+      "rubricCriteria": [
+        {
+          "id": "c1_35_w_c1",
+          "labelUz": "Kamida 200 ta tabiiy turkcha so‘z hamda yozma hisobot va ma’ruza dalillari alohida takrorlanmay, o‘zaro muloqotda (`kaynakları konuşturmak`) qiyoslangan",
+          "labelRu": "Минимум 200 естественных турецких слов; письменный отчёт и устная лекция сведены в аналитический диалог, а не пересказаны по очереди"
+        },
+        {
+          "id": "c1_35_w_c2",
+          "labelUz": "Manbalar o‘z so‘zi bilan qayta ifodalangan (`açımlayarak aktarmak`), ziddiyat va axborot bo‘shlig‘i aniq ko‘rsatilgan",
+          "labelRu": "Источники перефразированы, чётко выявлены противоречия и информационные пробелы"
+        },
+        {
+          "id": "c1_35_w_c3",
+          "labelUz": "Kategorik hukmlardan saqlanib `akademik ihtiyat` va asosli mualliflik ovozi (`kendi sesini korumak`) saqlangan",
+          "labelRu": "Соблюдена академическая осторожность (`akademik ihtiyat`) и сохранён аргументированный авторский голос"
+        },
+        {
+          "id": "c1_35_w_c4",
+          "labelUz": "Ikki bosqichli `son okuma` natijasi sifatida `anlatım duruluğu`, `sözcük ekonomisi` va TDK imlosi (`oysaki`, `hâlâ`, `kâğıt`, `;`) benuqson",
+          "labelRu": "Высокая ясность слога (`anlatım duruluğu`), экономия слов и безупречная орфография TDK (`oysaki`, `hâlâ`, `kâğıt`, `;`)"
+        }
+      ],
+      "explanation": "Namunaviy sintez maqolasida yozma hisobot va og‘zaki ma’ruza alohida-alohida hikoya qilinmay, bitta tahliliy o‘qda qiyoslangan; `akademik ihtiyat`, zich nominalizatsiyalar va TDK imlosi (`oysaki`, `hâlâ`, `kâğıt`, `söz konusu`, `;`) to‘liq bajarilgan.",
+      "explanationRu": "В образцовом эссе-синтезе отчёт и лекция сопоставлены на единой аналитической оси; соблюдены академическая осторожность, плотные номинализации и орфография TDK (`oysaki`, `hâlâ`, `kâğıt`, `;`)."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_35_trap",
+      "skillDomain": "reading",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek magistrant sintez maqolasida og‘zaki bayon kalkasi, qisqartma qo‘shimchasi (`TDK'nın`), SOMBAHÇEMİ va `hiçbir` imlosi bo‘yicha bir nechta xatoga yo‘l qo‘ydi. Ham C1 akademik uslubi, ham TDK me’yorlari bo‘yicha yagona benuqson tuzatishni tanlang:",
+      "textRu": "Магистрант допустил в эссе-синтезе разговорную кальку, ошибку в аффиксе аббревиатуры (`TDK'nın`), раздельное написание SOMBAHÇEMİ и `hiçbir`. Выберите единственно безупречное исправление уровня C1:",
+      "sentenceWithError": "İlk makale böyle diyor, ikinci derste ise tersini söylüyor; oy saki TDK'nın kurallarına göre hiç bir kaynak açımlamadan kopyalanamaz.",
+      "options": [
+        "İlk makalede bu yaklaşım savunulurken dersteki bulgular karşıt bir eğilime işaret etmektedir; oysaki TDK'nin yazım ilkeleri ve akademik dürüstlük gereği hiçbir kaynak açımlanmadan aktarılamaz.",
+        "İlk makale böyle söylüyor, ikinci ders ise tam tersini diyor; halbuki TDK'nın kuralına göre hiç bir kaynak kopyalanmaz.",
+        "İlk makalede bu sav öne sürülse de dersteki veriler ayrışmaktadır; oysa ki TDK'nin kuralları gereği herşey birebir aktarılabilir.",
+        "İlk makaledeki veriler kesin kanıtlanmış olmakla birlikte dersteki sözler geçersizdir; çünki TDK'nın yazım kılavuzu böyle emreder."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda og‘zaki `diyor/söylüyor` akademik `savunulurken / işaret etmektedir` ga almashtirilgan; TDK me’yorlari — `oysaki` (qo‘shib), `TDK'nin` («K» = `ke`!), `hiçbir` (qo‘shib) va `açımlanmadan aktarılamaz` — 100% to‘g‘ri bajarilgan.",
+      "explanationRu": "В 1-м варианте разговорное пересказывание заменено академическим синтаксисом, а также исправлены все нормы TDK: слитные `oysaki` и `hiçbir`, верный аффикс `TDK'nin` (буква K читается «ke»).",
+      "explanations": [
+        "To‘g‘ri! Akademik registr, `oysaki`, `TDK'nin` va `hiçbir` imlosi benuqson tuzatilgan.",
+        "Og‘zaki `söylüyor/diyor` saqlanib qolgan; `TDK'nın` (`TDK'nin` bo‘lishi shart) va `hiç bir` (`hiçbir`) xato.",
+        "`oysa ki` (`oysaki` qo‘shib), `herşey` (`her şey` ajratib) xato va manbani so‘zma-so‘z ko‘chirish akademik halollikka zid.",
+        "«kesin kanıtlanmış / geçersizdir» `akademik ihtiyat` ni buzadi; `çünki` (`çünkü`) va `TDK'nın` (`TDK'nin`) imlo xatolaridir."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_35_001",
+      "lemma": "bütünleşik beceri",
+      "pos": "tamlama",
+      "uz": "integratsiyalashgan (uyg‘unlashgan) ko‘nikma",
+      "ru": "интегрированный навык",
+      "exampleTr": "C1 düzeyindeki akademik görevler okuma, dinleme, yazma ve konuşmayı tek süreçte birleştiren bütünleşik beceri performansı gerektirir.",
+      "exampleUz": "C1 darajasidagi akademik topshiriqlar o‘qish, tinglash, yozish va gapirishni bir jarayonda birlashtiruvchi integratsiyalashgan ko‘nikma talab qiladi.",
+      "exampleRu": "Академические задания уровня C1 требуют интегрированных навыков, объединяющих чтение, аудирование, письмо и говорение в одном процессе.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_002",
+      "lemma": "çoklu kaynak",
+      "pos": "tamlama",
+      "uz": "ko‘p manbali (bir nechta manba)",
+      "ru": "множественные источники",
+      "exampleTr": "Bilimsel bir değerlendirmede tek bir makaleye bağlı kalmak yerine çoklu kaynak taraması yaparak verileri doğrulamak esastır.",
+      "exampleUz": "Ilmiy baholashda yagona maqolaga tayanib qolmasdan, ko‘p manbali tahlil orqali ma’lumotlarni tasdiqlash asosiy qoidadir.",
+      "exampleRu": "В научной оценке принципиально важно опираться на множественные источники и перепроверять данные, а не зависеть от одной статьи.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_003",
+      "lemma": "kaynak karşılaştırması",
+      "pos": "tamlama",
+      "uz": "manbalarni qiyoslash",
+      "ru": "сопоставление источников",
+      "exampleTr": "Sentez yazısına başlamadan önce yapılan sistematik kaynak karşılaştırması örtüşen ve ayrışan argümanları netleştirir.",
+      "exampleUz": "Sintez matnini yozishdan avval bajarilgan tizimli manbalarni qiyoslash mos keluvchi va farqlanuvchi dalillarni oydinlashtiradi.",
+      "exampleRu": "Систематическое сопоставление источников перед написанием синтетического текста проясняет совпадающие и расходящиеся аргументы.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_004",
+      "lemma": "metin-ses eşleştirmesi",
+      "pos": "tamlama",
+      "uz": "matn va audio ma’lumotlarini qiyoslab bog‘lash",
+      "ru": "соотнесение текста и аудиозаписи",
+      "exampleTr": "Akademik yeterlilik sınavında okunan makale ile dinlenen ders kaydı arasında doğru metin-ses eşleştirmesi kurmak yüksek puan getirir.",
+      "exampleUz": "Akademik malaka imtihonida o‘qilgan maqola bilan tinglangan ma’ruza yozuvi o‘rtasida to‘g‘ri bog‘lanish qurish yuqori ball keltiradi.",
+      "exampleRu": "На экзамене на академическое владение языком точное соотнесение прочитанной статьи и прослушанной лекции приносит высокие баллы.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_005",
+      "lemma": "yazılı ve sözlü girdi",
+      "pos": "tamlama",
+      "uz": "yozma va og‘zaki kirish axboroti",
+      "ru": "письменный и устный входной материал",
+      "exampleTr": "Adayın hem yazılı ve sözlü girdiyi eksiksiz kavraması hem de bunları özgün bir yanıt içinde birleştirmesi beklenir.",
+      "exampleUz": "Nomzoddan ham yozma va og‘zaki kirish axborotini to‘liq anglashi, ham ularni o‘ziga xos javobda uyg‘unlashtirishi kutiladi.",
+      "exampleRu": "От кандидата ожидается полное понимание письменного и устного входного материала и его объединение в самостоятельном ответе.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_006",
+      "lemma": "ana tezi ayıklamak",
+      "pos": "ifade",
+      "uz": "bosh tezisni ajratib olmoq",
+      "ru": "вычленить главный тезис",
+      "exampleTr": "Yoğun akademik ders kayıtlarını dinlerken yan örneklerin içinden konuşmacının ana tezini ayıklamak temel bir C1 stratejisidir.",
+      "exampleUz": "Zich akademik ma’ruza yozuvlarini tinglashda ikkilamchi misollar orasidan notiqning bosh tezisini ajratib olish asosiy C1 strategiyasidir.",
+      "exampleRu": "Вычленение главного тезиса лектора среди побочных примеров при прослушивании насыщенной лекции является ключевой стратегией уровня C1.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_007",
+      "lemma": "destekleyici ayrıntı",
+      "pos": "tamlama",
+      "uz": "quvvatlovchi tafsilot",
+      "ru": "подтверждающая деталь / подробность",
+      "exampleTr": "Özet çıkarırken ana yargıyı koruyup yalnızca savı gerçekten güçlendiren destekleyici ayrıntılara yer vermek gerekir.",
+      "exampleUz": "Xulosa chiqarishda bosh hukmni saqlab qolib, faqat da’voni chindan ham kuchaytiruvchi tafsilotlarga o‘rin berish kerak.",
+      "exampleRu": "При составлении резюме нужно сохранять главное положение и включать лишь те подтверждающие детали, которые действительно усиливают довод.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_008",
+      "lemma": "bilgi boşluğunu kapatmak",
+      "pos": "ifade",
+      "uz": "axborot bo‘shlig‘ini to‘ldirmoq",
+      "ru": "восполнить информационный пробел",
+      "exampleTr": "Dinleme parçasında verilen saha örnekleri okuma metnindeki kuramsal bilgi boşluğunu kapatarak konuyu bütünselleştirdi.",
+      "exampleUz": "Tinglash matnida berilgan amaliy misollar o‘qish matnidagi nazariy axborot bo‘shlig‘ini to‘ldirib, mavzuni yaxlitlashtirdi.",
+      "exampleRu": "Полевые примеры из аудиофрагмента восполнили информационный пробел в теоретическом тексте и придали теме завершённость.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_009",
+      "lemma": "çelişen veriyi saptamak",
+      "pos": "ifade",
+      "uz": "ziddiyatli ma’lumotni aniqlamoq",
+      "ru": "выявить противоречивые данные",
+      "exampleTr": "Eleştirel okur iki rapor arasında çelişen veriyi saptadığında ölçüm yöntemlerinin farklı olup olmadığını hemen sorgular.",
+      "exampleUz": "Tanqidiy o‘quvchi ikki hisobot o‘rtasida ziddiyatli ma’lumotni aniqlaganida o‘lchash usullari farqli yoki yo‘qligini darhol tekshiradi.",
+      "exampleRu": "Выявив противоречивые данные в двух отчётах, критический читатель сразу проверяет, не различались ли методы измерения.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_010",
+      "lemma": "ortak paydada buluşturmak",
+      "pos": "ifade",
+      "uz": "umumiy maxrajda birlashtirmoq",
+      "ru": "привести к общему знаменателю, объединить",
+      "exampleTr": "Başarılı bir sentez paragrafı farklı kaynaklardan gelen bulguları yazarın ana tezi etrafında ortak paydada buluşturur.",
+      "exampleUz": "Muvaffaqiyatli sintez xatboshisi turli manbalardan olingan dalillarni muallifning bosh tezisi atrofida umumiy maxrajda birlashtiradi.",
+      "exampleRu": "Удачный абзац синтеза приводит данные из разных источников к общему знаменателю вокруг главного тезиса автора.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_011",
+      "lemma": "notları yapılandırmak",
+      "pos": "ifade",
+      "uz": "qaydlarni (konspektni) tizimlashtirmoq",
+      "ru": "структурировать заметки",
+      "exampleTr": "Dinleme sırasında iki sütun hâlinde notları yapılandırmak yazma aşamasında karşılaştırma cümleleri kurmayı büyük ölçüde hızlandırır.",
+      "exampleUz": "Tinglash paytida qaydlarni ikki ustun shaklida tizimlashtirish yozish bosqichida qiyosiy gaplar tuzishni ancha tezlashtiradi.",
+      "exampleRu": "Структурирование заметок в два столбца во время аудирования существенно ускоряет построение сравнительных фраз на этапе письма.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_012",
+      "lemma": "anahtar kavram haritası",
+      "pos": "tamlama",
+      "uz": "tayanch tushunchalar xaritasi",
+      "ru": "карта ключевых понятий",
+      "exampleTr": "Konuşma sınavından önceki iki dakikalık hazırlıkta çizilen bir anahtar kavram haritası monolog sırasında tıkanmayı önler.",
+      "exampleUz": "Gapirish imtihonidan oldingi ikki daqiqalik tayyorgarlikda chizilgan tayanch tushunchalar xaritasi monolog paytida to‘xtab qolishning oldini oladi.",
+      "exampleRu": "Карта ключевых понятий, набросанная за две минуты подготовки перед устным экзаменом, предотвращает запинки во время монолога.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_013",
+      "lemma": "hızlı tarama okuması",
+      "pos": "tamlama",
+      "uz": "tezkor ko‘z yugurtirib o‘qish",
+      "ru": "быстрое просмотровое чтение",
+      "exampleTr": "Uzun bir makalede önce hızlı tarama okuması yaparak metnin yapısını kavramak ardından kritik paragraflara yoğunlaşmak zaman kazandırır.",
+      "exampleUz": "Uzun maqolada avval tezkor ko‘z yugurtirib matn tuzilishini anglash, so‘ngra muhim xatboshilarga diqqat qaratish vaqtni tejaydi.",
+      "exampleRu": "Быстрое просмотровое чтение длинной статьи для понимания её структуры с последующим фокусом на ключевых абзацах экономит время.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_014",
+      "lemma": "seçici dinleme",
+      "pos": "tamlama",
+      "uz": "tanlab (maqsadli) tinglash",
+      "ru": "избирательное аудирование",
+      "exampleTr": "Seçici dinleme becerisi gelişmiş bir öğrenci konuşmadaki tüm sözcüklere takılmadan yalnızca soruyla ilişkili kanıtları yakalar.",
+      "exampleUz": "Maqsadli tinglash ko‘nikmasi rivojlangan talaba nutqdagi barcha so‘zlarga yopishib olmasdan faqat savolga oid dalillarni tutib oladi.",
+      "exampleRu": "Студент с развитым навыком избирательного аудирования не застревает на каждом слове, а выхватывает лишь относящиеся к вопросу доводы.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_015",
+      "lemma": "eleştirel dinleme",
+      "pos": "tamlama",
+      "uz": "tanqidiy tinglash",
+      "ru": "критическое аудирование",
+      "exampleTr": "Eleştirel dinleme konuşmacının yalnızca ne söylediğini değil, hangi kanıtları dışarıda bıraktığını da fark etmeyi içerir.",
+      "exampleUz": "Tanqidiy tinglash notiqning nafaqat nima deganini, balki qaysi dalillarni chetda qoldirganini ham payqashni o‘z ichiga oladi.",
+      "exampleRu": "Критическое аудирование предполагает внимание не только к тому, что говорит спикер, но и к тому, какие факты он умалчивает.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_016",
+      "lemma": "dinlerken özet çıkarmak",
+      "pos": "ifade",
+      "uz": "tinglash davomida qisqa xulosa chiqarmoq",
+      "ru": "конспектировать / резюмировать на слух",
+      "exampleTr": "Konferans sunumlarında dinlerken özet çıkarmak için kelimesi kelimesine yazmak yerine kısaltmalar ve oklar kullanmak çok daha etkilidir.",
+      "exampleUz": "Konferensiya taqdimotlarida tinglayotib xulosa chiqarish uchun so‘zma-so‘z yozish o‘rniga qisqartmalar va strelkalardan foydalanish ancha samaralidir.",
+      "exampleRu": "Чтобы резюмировать доклад на слух, гораздо эффективнее использовать сокращения и стрелки вместо дословной записи.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_017",
+      "lemma": "konuşmacının niyetini sezmek",
+      "pos": "ifade",
+      "uz": "notiqning maqsad va munosabatini ilg‘amoq",
+      "ru": "уловить намерение говорящего",
+      "exampleTr": "Tonlama ve ihtiyatlı kiplik işaretlerine dikkat etmek dinleyicinin konuşmacının niyetini sezmesini kolaylaştırır.",
+      "exampleUz": "Ohang va ehtiyotkor modal belgilarga e’tibor berish tinglovchiga notiqning asl niyatini ilg‘ashni osonlashtiradi.",
+      "exampleRu": "Внимание к интонации и маркерам осторожной модальности помогает слушателю точно уловить намерение говорящего.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_018",
+      "lemma": "örtük argümanı çözmek",
+      "pos": "ifade",
+      "uz": "yashirin argumentni ochib bermoq",
+      "ru": "раскрыть скрытый аргумент",
+      "exampleTr": "İleri düzey metin analizinde açıkça yazılan ifadeleri tekrarlamak yetmez; satır aralarındaki örtük argümanı çözmek de gerekir.",
+      "exampleUz": "Ilg‘or darajadagi matn tahlilida ochiq yozilgan fikrlarni takrorlash yetarli emas, satrlar orasidagi yashirin argumentni ham ochish lozim.",
+      "exampleRu": "В продвинутом анализе текста недостаточно пересказать явные тезисы — необходимо раскрыть скрытый аргумент между строк.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_019",
+      "lemma": "kaynak güvenilirliği",
+      "pos": "tamlama",
+      "uz": "manbaning ishonchliligi",
+      "ru": "надёжность источника",
+      "exampleTr": "İki metin arasında çelişki doğduğunda yazarın uzmanlığına ve verinin güncelliğine bakarak kaynak güvenilirliği sınanır.",
+      "exampleUz": "Ikki matn o‘rtasida ziddiyat chiqqanda muallifning mutaxassisligi va ma’lumotning yangiligiga qarab manba ishonchliligi tekshiriladi.",
+      "exampleRu": "При расхождении между двумя текстами надёжность источника проверяется по квалификации автора и актуальности данных.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_020",
+      "lemma": "kanıt hiyerarşisi",
+      "pos": "tamlama",
+      "uz": "dalillar iyerarxiyasi (darajalanishi)",
+      "ru": "иерархия доказательств",
+      "exampleTr": "Bilimsel yazında kişisel gözlemler ile geniş ölçekli deneysel veriler arasındaki kanıt hiyerarşisi mutlaka gözetilir.",
+      "exampleUz": "Ilmiy matnlarda shaxsiy kuzatuvlar bilan keng ko‘lamli tajriba ma’lumotlari o‘rtasidagi dalillar iyerarxiyasiga albatta rioya qilinadi.",
+      "exampleRu": "В научном письме обязательно учитывается иерархия доказательств между личными наблюдениями и масштабными экспериментальными данными.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_021",
+      "lemma": "iki perspektifi harmanlamak",
+      "pos": "ifade",
+      "uz": "ikki nuqtayi nazarni uyg‘unlashtirmoq",
+      "ru": "органично соединить две перспективы",
+      "exampleTr": "Kapsamlı bir bitirme makalesi ekonomik verimlilik ile ekolojik sürdürülebilirlik gibi iki perspektifi harmanlayabilmelidir.",
+      "exampleUz": "Keng qamrovli yakuniy maqola iqtisodiy samaradorlik hamda ekologik barqarorlik kabi ikki nuqtayi nazarni uyg‘unlashtira olishi kerak.",
+      "exampleRu": "Содержательная итоговая работа должна уметь соединять две перспективы — например, экономическую эффективность и экологическую устойчивость.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_022",
+      "lemma": "bilgi transferi",
+      "pos": "tamlama",
+      "uz": "axborot transferi (bir modaldan boshqasiga o‘tkazish)",
+      "ru": "перенос информации (между видами речевой деятельности)",
+      "exampleTr": "Bir grafikten okunan eğilimleri akıcı bir akademik paragrafa dönüştürmek üst düzey bir bilgi transferi becerisidir.",
+      "exampleUz": "Grafikdan o‘qilgan tendensiyalarni ravon akademik xatboshiga aylantirish yuqori darajadagi axborot transferi ko‘nikmasidir.",
+      "exampleRu": "Преобразование тенденций с графика в связный академический абзац представляет собой навык переноса информации высокого уровня.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_023",
+      "lemma": "yorumlayıcı okuma",
+      "pos": "tamlama",
+      "uz": "talqiniy (interpretativ) o‘qish",
+      "ru": "интерпретационное чтение",
+      "exampleTr": "Yorumlayıcı okuma metnin yüzeydeki bilgisini anlamakla kalmaz; onu daha geniş tarihsel ve toplumsal bağlama yerleştirir.",
+      "exampleUz": "Talqiniy o‘qish matnning yuzaki axborotini tushunish bilan cheklanmay, uni kengroq tarixiy va ijtimoiy kontekstga joylashtiradi.",
+      "exampleRu": "Интерпретационное чтение не ограничивается буквальным смыслом, а помещает текст в более широкий исторический и социальный контекст.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_024",
+      "lemma": "derinlemesine çözümleme",
+      "pos": "tamlama",
+      "uz": "chuqur tahlil",
+      "ru": "глубокий анализ",
+      "exampleTr": "Yüzeysel bir özet yerine neden-sonuç bağlarını açığa çıkaran derinlemesine çözümleme metnin akademik ağırlığını belirler.",
+      "exampleUz": "Yuzaki xulosa o‘rniga sabab-oqibat rishtalarini ochib beruvchi chuqur tahlil matnning akademik salmog‘ini belgilaydi.",
+      "exampleRu": "Именно глубокий анализ причинно-следственных связей, а не поверхностный пересказ, определяет академическую весомость текста.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_025",
+      "lemma": "tematik örüntü",
+      "pos": "tamlama",
+      "uz": "mavzuviy qonuniyat (takrorlanuvchi motiv tizimi)",
+      "ru": "тематический паттерн, сквозная закономерность",
+      "exampleTr": "Üç farklı uzman görüşünü yan yana inceleyen öğrenci tüm metinlerde tekrarlanan ortak bir tematik örüntü saptadı.",
+      "exampleUz": "Uchta turlicha ekspert fikrini yonma-yon tahlil qilgan talaba barcha matnlarda takrorlanuvchi umumiy mavzuviy qonuniyatni aniqladi.",
+      "exampleRu": "Сопоставив три разных экспертных мнения, студент выявил общий тематический паттерн, повторяющийся во всех текстах.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_026",
+      "lemma": "disiplinler arası bakış",
+      "pos": "tamlama",
+      "uz": "fanlararo yondashuv",
+      "ru": "междисциплинарный взгляд",
+      "exampleTr": "Halk sağlığı ile kent mimarisini birlikte ele alan disiplinler arası bakış öğrencinin final sunumunu benzersiz kıldı.",
+      "exampleUz": "Jamoat salomatligi bilan shahar me’morchiligini birgalikda ko‘rib chiqqan fanlararo yondashuv talabaning yakuniy taqdimotini betakror qildi.",
+      "exampleRu": "Междисциплинарный взгляд, объединивший общественное здравоохранение и городскую архитектуру, сделал финальную презентацию уникальной.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_027",
+      "lemma": "bilgi yoğunluğu",
+      "pos": "tamlama",
+      "uz": "axborot zichligi",
+      "ru": "информационная плотность",
+      "exampleTr": "Akademik metinlerin yüksek bilgi yoğunluğuyla baş edebilmek için karmaşık ad öbeklerini hızla çözümleyebilmek gerekir.",
+      "exampleUz": "Akademik matnlarning yuqori axborot zichligini yengish uchun murakkab otli birikmalarni tezda tahlil qila olish zarur.",
+      "exampleRu": "Чтобы справляться с высокой информационной плотностью научных текстов, необходимо быстро разбирать сложные именные группы.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_028",
+      "lemma": "kavramsal bütünlük",
+      "pos": "tamlama",
+      "uz": "konseptual yaxlitlik",
+      "ru": "концептуальная целостность",
+      "exampleTr": "Girişten sonuca kadar aynı terim sistemini tutarlı biçimde kullanmak çalışmanın kavramsal bütünlüğünü güvence altına alır.",
+      "exampleUz": "Kirishdan xulosagacha bir xil atamalar tizimini izchil qo‘llash ishning konseptual yaxlitligini kafolatlaydi.",
+      "exampleRu": "Последовательное использование единой терминологии от введения до заключения обеспечивает концептуальную целостность работы.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_029",
+      "lemma": "entegrasyon görevi",
+      "pos": "tamlama",
+      "uz": "integratsion topshiriq (ko‘p ko‘nikmali vazifa)",
+      "ru": "интегрированное задание",
+      "exampleTr": "Final değerlendirmesindeki entegrasyon görevi bir makale okuyup kısa bir brifing dinledikten sonra sentez yazısı yazmayı içeriyor.",
+      "exampleUz": "Yakuniy baholashdagi integratsion topshiriq maqola o‘qib, qisqa brifing tinglagandan so‘ng sintez insho yozishni o‘z ichiga oladi.",
+      "exampleRu": "Интегрированное задание на итоговом экзамене включает чтение статьи, прослушивание брифинга и написание синтетического эссе.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_030",
+      "lemma": "sentez makalesi",
+      "pos": "tamlama",
+      "uz": "sintez maqola / tahliliy esse",
+      "ru": "синтетическая статья / эссе-синтез",
+      "exampleTr": "Nitelikli bir sentez makalesi kaynakları art arda özetlemek yerine yeni bir analitik çerçeve etrafında yeniden örgütler.",
+      "exampleUz": "Sifatli sintez maqola manbalarni ketma-ket hikoya qilish o‘rniga ularni yangi tahliliy asos atrofida qayta tashkil etadi.",
+      "exampleRu": "Качественная синтетическая статья не пересказывает источники по очереди, а переосмысляет их вокруг новой аналитической рамки.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_031",
+      "lemma": "akademik savunma",
+      "pos": "tamlama",
+      "uz": "akademik himoya (og‘zaki asoslash)",
+      "ru": "академическая защита",
+      "exampleTr": "Yazılı ödevin ardından gerçekleştirilen beş dakikalık akademik savunma öğrencinin kendi argümanına ne ölçüde hâkim olduğunu gösterdi.",
+      "exampleUz": "Yozma ishdan keyin o‘tkazilgan besh daqiqalik akademik himoya talaba o‘z dalillarini qanchalik puxta egallaganini ko‘rsatdi.",
+      "exampleRu": "Пятиминутная академическая защита после письменной работы показала, насколько глубоко студент владеет собственной аргументацией.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_032",
+      "lemma": "dengeli argümantasyon",
+      "pos": "tamlama",
+      "uz": "muvozanatli argumentatsiya",
+      "ru": "сбалансированная аргументация",
+      "exampleTr": "Karşıt görüşün güçlü yönlerini de teslim eden dengeli argümantasyon tek yanlı savunmalardan çok daha ikna edicidir.",
+      "exampleUz": "Qarama-qarshi fikrning kuchli jihatlarini ham tan oluvchi muvozanatli argumentatsiya bir tomonlama himoyadan ancha ishontiruvchidir.",
+      "exampleRu": "Сбалансированная аргументация, признающая сильные стороны оппонента, убеждает гораздо лучше односторонней защиты.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_033",
+      "lemma": "gerekçeli sav",
+      "pos": "tamlama",
+      "uz": "asoslangan da’vo / tezis",
+      "ru": "обоснованный тезис / довод",
+      "exampleTr": "Tartışma bölümünde ileri sürülen her gerekçeli sav ilgili veri tablosuna veya dinlenen uzman görüşüne bağlanmalıdır.",
+      "exampleUz": "Munozara bo‘limida ilgari surilgan har bir asoslangan da’vo tegishli ma’lumotlar jadvali yoki tinglangan ekspert fikriga bog‘lanishi kerak.",
+      "exampleRu": "Каждый обоснованный тезис в разделе обсуждения должен опираться на таблицу данных или прослушанное экспертное мнение.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_034",
+      "lemma": "karşı görüşü çürütmek",
+      "pos": "ifade",
+      "uz": "qarama-qarshi fikrni dalil bilan inkor etmoq",
+      "ru": "опровергнуть контраргумент",
+      "exampleTr": "Yazar alaycı ifadelere başvurmadan yalnızca güncel saha istatistiklerini sunarak karşı görüşü zarifçe çürüttü.",
+      "exampleUz": "Muallif kinoyali iboralarga murojaat qilmasdan, faqat yangi dala statistikasini keltirib qarama-qarshi fikrni nafis tarzda raddiya qildi.",
+      "exampleRu": "Не прибегая к иронии, автор изящно опроверг контраргумент, приведя свежую полевую статистику.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_035",
+      "lemma": "kendi sesini korumak",
+      "pos": "ifade",
+      "uz": "manbalar orasida o‘z mualliflik ovozini saqlamoq",
+      "ru": "сохранить собственный авторский голос",
+      "exampleTr": "Çok sayıda alıntı içeren bir yazıda kendi sesini korumak için her aktarımın ardından özgün bir yorum cümlesi eklenmelidir.",
+      "exampleUz": "Ko‘plab iqtiboslarni o‘z ichiga olgan matnda o‘z mualliflik ovozini saqlash uchun har bir havoladan so‘ng shaxsiy tahliliy jumla qo‘shish kerak.",
+      "exampleRu": "Чтобы сохранить собственный авторский голос в тексте с обилием цитат, каждую ссылку нужно сопровождать личным аналитическим комментарием.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_036",
+      "lemma": "kaynakları konuşturmak",
+      "pos": "ifade",
+      "uz": "manbalarni o‘zaro muloqotga kiritmoq",
+      "ru": "выстроить диалог между источниками",
+      "exampleTr": "Usta bir akademik yazar alıntıları yan yana dizmekle yetinmez; kaynakları birbirine yanıt verir biçimde konuşturur.",
+      "exampleUz": "Mohir akademik muallif iqtiboslarni shunchaki yonma-yon terib qo‘ymaydi, balki manbalarni bir-biriga javob beradigan muloqotga kiritadi.",
+      "exampleRu": "Опытный академический автор не просто ставит цитаты рядом, а выстраивает живой диалог между источниками.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_037",
+      "lemma": "atıf dengesi",
+      "pos": "tamlama",
+      "uz": "havolalar (iqtiboslar) muvozanati",
+      "ru": "баланс цитирования",
+      "exampleTr": "Çalışmada yalnızca destekleyici makalelere yer verilmesi atıf dengesini bozarak eleştirel nesnelliği zedeler.",
+      "exampleUz": "Tadqiqotda faqat o‘z fikrini quvvatlovchi maqolalarga o‘rin berish havolalar muvozanatini buzib, tanqidiy xolislikka putur yetkazadi.",
+      "exampleRu": "Включение в работу только подтверждающих статей нарушает баланс цитирования и подрывает критическую объективность.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_038",
+      "lemma": "aktarım çeşitliliği",
+      "pos": "tamlama",
+      "uz": "birovning fikrini yetkazish usullari xilma-xilligi",
+      "ru": "разнообразие способов передачи чужой речи",
+      "exampleTr": "Sürekli «belirtmiştir» fiilini tekrarlamak yerine «savunmaktadır», «dikkat çekmektedir» gibi yapılarla aktarım çeşitliliği sağlanmalıdır.",
+      "exampleUz": "Doim bir xil «ta’kidlagan» fe’lini takrorlash o‘rniga «himoya qilmoqda», «e’tibor qaratmoqda» kabi fe’llar bilan ifoda xilma-xilligini ta’minlash kerak.",
+      "exampleRu": "Вместо постоянного повторения одного глагола «указал» следует обеспечивать разнообразие передачи речи с помощью глаголов «отстаивает», «подчёркивает».",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_039",
+      "lemma": "açımlayarak aktarmak",
+      "pos": "ifade",
+      "uz": "o‘z so‘zi bilan qayta ifodalab yetkazmoq (parafraz)",
+      "ru": "передавать через перефразирование",
+      "exampleTr": "Kaynak metnin cümle yapısını bütünüyle değiştirip anlamı koruyarak açımlayarak aktarmak intihal riskini ortadan kaldırır.",
+      "exampleUz": "Manba matnining gap tuzilishini to‘liq o‘zgartirib, ma’noni saqlagan holda qayta ifodalab yetkazish plagiat xavfini bartaraf etadi.",
+      "exampleRu": "Передача смысла через перефразирование с полной перестройкой синтаксиса исходного текста исключает риск плагиата.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_040",
+      "lemma": "yoğunlaştırılmış özet",
+      "pos": "tamlama",
+      "uz": "ixchamlashtirilgan (zich) xulosa",
+      "ru": "сжатое / концентрированное резюме",
+      "exampleTr": "Dört sayfalık raporun tüm kilit bulgularını yüz elli sözcükte toplayan yoğunlaştırılmış özet jüriden tam not aldı.",
+      "exampleUz": "To‘rt sahifalik hisobotning barcha asosiy topilmalarini bir yuz ellik so‘zda jamlagan ixcham xulosa hay’atdan to‘liq ball oldi.",
+      "exampleRu": "Сжатое резюме на сто пятьдесят слов, вместившее все ключевые выводы четырёхстраничного отчёта, получило высшую оценку жюри.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_041",
+      "lemma": "anlamsal süreklilik",
+      "pos": "tamlama",
+      "uz": "ma’noviy izchillik",
+      "ru": "смысловая преемственность / связность",
+      "exampleTr": "Her paragrafın ilk cümlesi bir önceki bölümle bağ kurduğunda metnin anlamsal sürekliliği okura kesintisiz hissedilir.",
+      "exampleUz": "Har bir xatboshining birinchi gapi avvalgi bo‘lim bilan bog‘langanda matnning ma’noviy izchilligi o‘quvchiga uzluksiz seziladi.",
+      "exampleRu": "Когда первое предложение каждого абзаца перекликается с предыдущим разделом, читатель непрерывно ощущает смысловую связность текста.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_042",
+      "lemma": "söylemsel geçiş",
+      "pos": "tamlama",
+      "uz": "diskursiv o‘tish (fikrlar orasidagi ravon bog‘lovchi)",
+      "ru": "дискурсивный переход",
+      "exampleTr": "Doğru seçilmiş bir söylemsel geçiş dinleyicinin tezden karşı teze geçildiğini daha cümle bitmeden kavramasını sağlar.",
+      "exampleUz": "To‘g‘ri tanlangan diskursiv o‘tish tinglovchiga tezisdan qarshi tezisga o‘tilganini gap tugamasidanoq anglash imkonini beradi.",
+      "exampleRu": "Удачно выбранный дискурсивный переход позволяет слушателю ещё до конца фразы понять, что речь переходит от тезиса к антитезису.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_043",
+      "lemma": "mantıksal tutarlılık",
+      "pos": "tamlama",
+      "uz": "mantiqiy izchillik",
+      "ru": "логическая последовательность / непротиворечивость",
+      "exampleTr": "Zengin sözcük dağarcığı tek başına yetmez; savların çelişmeden ilerlemesini sağlayan mantıksal tutarlılık da zorunludur.",
+      "exampleUz": "Boy so‘z zaxirasi o‘z holicha yetarli emas, da’volarning ziddiyatsiz rivojlanishini ta’minlovchi mantiqiy izchillik ham shartdir.",
+      "exampleRu": "Богатого словарного запаса самого по себе недостаточно — обязательна логическая непротиворечивость в развитии доводов.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_044",
+      "lemma": "dil bilgisel esneklik",
+      "pos": "tamlama",
+      "uz": "grammatik moslashuvchanlik (erkinlik)",
+      "ru": "грамматическая гибкость",
+      "exampleTr": "Aynı düşünceyi bağlama göre etken, edilgen veya adlaştırılmış yapılarla kurabilmek ileri düzey dil bilgisel esneklik göstergesidir.",
+      "exampleUz": "Bir xil fikrni kontekstga qarab aniq, majhul yoki otlashgan tuzilmalarda qura olish ilg‘or grammatik moslashuvchanlik belgisidir.",
+      "exampleRu": "Умение выражать одну и ту же мысль через активные, пассивные или номинализованные конструкции свидетельствует о грамматической гибкости.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_045",
+      "lemma": "söz varlığı zenginliği",
+      "pos": "tamlama",
+      "uz": "lug‘at boyligi",
+      "ru": "богатство словарного запаса",
+      "exampleTr": "Söz varlığı zenginliği ender kelimeler sıralamak değil, her nüans için tam karşılığı olan en isabetli sözcüğü seçebilmektir.",
+      "exampleUz": "Lug‘at boyligi kamyob so‘zlarni qalashtirish emas, balki har bir nozik ma’no uchun aynan mos keluvchi eng aniq so‘zni tanlay bilishdir.",
+      "exampleRu": "Богатство словарного запаса состоит не в нагромождении редких слов, а в точном подборе лексики для каждого смыслового оттенка.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_046",
+      "lemma": "kesinlik derecesi",
+      "pos": "tamlama",
+      "uz": "qat’iylik darajasi (modal kuch)",
+      "ru": "степень категоричности / уверенности",
+      "exampleTr": "Akademik metinlerde eldeki kanıtın gücüne göre cümledeki kesinlik derecesi «işaret etmektedir» veya «kanıtlamaktadır» fiilleriyle ayarlanır.",
+      "exampleUz": "Akademik matnlarda mavjud dalil kuchiga qarab gapdagi qat’iylik darajasi «ishora qilmoqda» yoki «isbotlamoqda» fe’llari bilan me’yorlanadi.",
+      "exampleRu": "В научных текстах степень категоричности регулируется в зависимости от силы доказательств глаголами вроде «указывает» или «доказывает».",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_047",
+      "lemma": "akademik ihtiyat",
+      "pos": "tamlama",
+      "uz": "akademik ehtiyotkorlik (kategorik hukmlardan saqlanish)",
+      "ru": "академическая осторожность (хеджирование)",
+      "exampleTr": "Sınırlı bir örneklemden elde edilen sonuçları yorumlarken akademik ihtiyat gereği mutlak genellemelerden kaçınılmalıdır.",
+      "exampleUz": "Cheklangan tanlanmadan olingan natijalarni talqin qilishda akademik ehtiyotkorlik taqozosiga ko‘ra mutlaq umumlashtirishlardan tiyilish kerak.",
+      "exampleRu": "При интерпретации данных ограниченной выборки академическая осторожность требует избегать абсолютных обобщений.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_048",
+      "lemma": "düzey uyumu",
+      "pos": "tamlama",
+      "uz": "registr va til darajasi uyg‘unligi",
+      "ru": "соответствие регистру / стилистическому уровню",
+      "exampleTr": "Resmî bir itiraz mektubunda gündelik konuşma deyimlerinden kaçınmak metnin düzey uyumunu korumak açısından şarttır.",
+      "exampleUz": "Rasmiy e’tiroz xatida kundalik og‘zaki iboralardan saqlanish matnning uslubiy daraja uyg‘unligini saqlash uchun shartdir.",
+      "exampleRu": "Избегание разговорных выражений в официальном письме необходимо для соблюдения соответствия стилистическому регистру.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_049",
+      "lemma": "akıcı üretim",
+      "pos": "tamlama",
+      "uz": "ravon nutq va matn yaratish",
+      "ru": "беглая речевая продукция",
+      "exampleTr": "Düzenli okuma ve dinleme birikimi zamanla hem sözlü hem de yazılı anlatımda doğal bir akıcı üretim kapasitesine dönüşür.",
+      "exampleUz": "Muntazam o‘qish va tinglash tajribasi vaqt o‘tishi bilan ham og‘zaki, ham yozma bayonda tabiiy ravon yaratish qobiliyatiga aylanadi.",
+      "exampleRu": "Систематический опыт чтения и аудирования со временем перерастает в естественную беглую речевую продукцию в устной и письменной форме.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_050",
+      "lemma": "planlı konuşma",
+      "pos": "tamlama",
+      "uz": "rejalashtirilgan (tuzilmali) nutq",
+      "ru": "структурированная / спланированная речь",
+      "exampleTr": "Giriş, iki destekleyici gerekçe ve toparlayıcı sonuç şemasına oturan planlı konuşma dinleyiciye güven verir.",
+      "exampleUz": "Kirish, ikkita tasdiqlovchi asos va umumlashtiruvchi xulosa sxemasiga tayangan rejalashtirilgan nutq tinglovchida ishonch uyg‘otadi.",
+      "exampleRu": "Спланированная речь со вступлением, двумя обоснованиями и обобщающим выводом вызывает доверие аудитории.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_051",
+      "lemma": "sözlü özetleme",
+      "pos": "tamlama",
+      "uz": "og‘zaki xulosalash",
+      "ru": "устное резюмирование",
+      "exampleTr": "Okuduğu beş yüz sözcüklük makaleyi doksan saniyede aktaran öğrenci sözlü özetleme görevinde yüksek bir olgunluk sergiledi.",
+      "exampleUz": "O‘qigan besh yuz so‘zlik maqolani to‘qson soniyada bayon qilgan talaba og‘zaki xulosalash vazifasida yuksak yetuklik ko‘rsatdi.",
+      "exampleRu": "Передав суть статьи в пятьсот слов за девяносто секунд, студент продемонстрировал высокую зрелость в устном резюмировании.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_052",
+      "lemma": "anımsatıcı geçiş",
+      "pos": "tamlama",
+      "uz": "oldingi fikrga ishora qiluvchi o‘tish",
+      "ru": "отсылочный переход (напоминающий о сказанном ранее)",
+      "exampleTr": "Uzun sunumlarda «ilk bölümde değindiğimiz bütçe sınırına dönersek» gibi bir anımsatıcı geçiş bölümler arası bağı güçlendirir.",
+      "exampleUz": "Uzun taqdimotlarda «birinchi bo‘limda to‘xtalgan budjet chegarasiga qaytsak» kabi eslatuvchi o‘tish qismlararo bog‘liqlikni kuchaytiradi.",
+      "exampleRu": "В длинных выступлениях отсылочный переход вроде «возвращаясь к упомянутому в первой части ограничению бюджета» укрепляет связность.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_053",
+      "lemma": "güçlü sonuçlandırma",
+      "pos": "tamlama",
+      "uz": "ta’sirchan yakun yasash",
+      "ru": "сильное / убедительное завершение",
+      "exampleTr": "Giriş sorusunu yeni bir ufukla yanıtlayan güçlü sonuçlandırma metnin okur zihninde uzun süre kalmasını sağlar.",
+      "exampleUz": "Kirish savoliga yangi qarash bilan javob beruvchi ta’sirchan yakun matnning o‘quvchi xotirasida uzoq saqlanishini ta’minlaydi.",
+      "exampleRu": "Убедительное завершение, отвечающее на исходный вопрос с новой перспективой, надолго остаётся в памяти читателя.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_054",
+      "lemma": "ikna edici yapı",
+      "pos": "tamlama",
+      "uz": "ishontiruvchi tuzilma (kompozitsiya)",
+      "ru": "убедительная структура",
+      "exampleTr": "Önce sorunun önemini ortaya koyup ardından kanıtlı çözüm önerisi sunan ikna edici yapı politika yazılarında sıkça tercih edilir.",
+      "exampleUz": "Avval muammoning muhimligini ko‘rsatib, so‘ngra dalilli yechim taklif etuvchi ishontiruvchi tuzilma tahliliy matnlarda ko‘p tanlanadi.",
+      "exampleRu": "Убедительная структура, сначала раскрывающая значимость проблемы, а затем предлагающая доказательное решение, часто используется в аналитике.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_055",
+      "lemma": "okur beklentisi",
+      "pos": "tamlama",
+      "uz": "o‘quvchi kutuvi (auditoriya talabi)",
+      "ru": "ожидания читателя",
+      "exampleTr": "Akademik jüri ile genel dergi kitlesinin okur beklentisi farklı olduğundan metnin terim yoğunluğu hedef kitleye göre ayarlanmalıdır.",
+      "exampleUz": "Akademik hay’at bilan ommabop jurnal o‘quvchisining kutuvi turlicha bo‘lgani bois matnning atama zichligi auditoriyaga moslanishi lozim.",
+      "exampleRu": "Поскольку ожидания академического жюри и читателей популярного журнала различаются, насыщенность терминами нужно адаптировать под аудиторию.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_056",
+      "lemma": "dinleyici odaklı anlatım",
+      "pos": "tamlama",
+      "uz": "tinglovchiga yo‘naltirilgan bayon",
+      "ru": "изложение, ориентированное на слушателя",
+      "exampleTr": "Karmaşık tabloları sadeleştirip kısa ara özetlerle ilerleyen dinleyici odaklı anlatım sözlü iletişimin etkisini ikiye katlar.",
+      "exampleUz": "Murakkab jadvallarni soddalashtirib, qisqa oraliq xulosalar bilan boruvchi tinglovchiga yo‘naltirilgan bayon og‘zaki muloqot ta’sirini ikki barobar oshiradi.",
+      "exampleRu": "Изложение, ориентированное на слушателя, с упрощением сложных таблиц и промежуточными итогами удваивает эффект устной речи.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_057",
+      "lemma": "son okuma",
+      "pos": "tamlama",
+      "uz": "yakuniy tahririy o‘qish (korrektura)",
+      "ru": "финальная вычитка, корректура",
+      "exampleTr": "Sınavda metni teslim etmeden önceki son beş dakikayı mutlaka dil bilgisi ve noktalama için son okumaya ayırmak gerekir.",
+      "exampleUz": "Imtihonda matnni topshirishdan oldingi oxirgi besh daqiqani albatta grammatika va tinish belgilarini yakuniy tekshirishga ajratish zarur.",
+      "exampleRu": "Последние пять минут перед сдачей экзаменационной работы обязательно следует отвести на финальную вычитку грамматики и пунктуации.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_058",
+      "lemma": "dil içi denetim",
+      "pos": "tamlama",
+      "uz": "ichki lisoniy nazorat (o‘z matnini tekshirish)",
+      "ru": "внутренний языковой самоконтроль",
+      "exampleTr": "Güçlü bir dil içi denetim mekanizması geliştiren öğrenci çatı uyuşmazlığı ve gereksiz ek tekrarı gibi hataları anında yakalar.",
+      "exampleUz": "Kuchli ichki lisoniy nazorat mexanizmini shakllantirgan talaba nisbat nomutanosibligi va ortiqcha qo‘shimcha takrori kabi xatolarni darhol ilg‘aydi.",
+      "exampleRu": "Студент с развитым языковым самоконтролем сразу замечает такие ошибки, как рассогласование залогов или избыточный повтор аффиксов.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_059",
+      "lemma": "öz düzeltim",
+      "pos": "isim",
+      "uz": "o‘z xatosini mustaqil tuzatish",
+      "ru": "самокоррекция",
+      "exampleTr": "Konuşma esnasında akışı bozmadan yapılan doğal bir öz düzeltim adayın dil bilincinin yüksek olduğunu kanıtlar.",
+      "exampleUz": "Gapirish chog‘ida nutq oqimini buzmasdan qilingan tabiiy o‘z-o‘zini tuzatish nomzodning til ongi yuqori ekanini isbotlaydi.",
+      "exampleRu": "Естественная самокоррекция во время речи без нарушения беглости свидетельствует о высоком уровне языкового контроля кандидата.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_060",
+      "lemma": "anlatım duruluğu",
+      "pos": "tamlama",
+      "uz": "bayonning tiniqligi va ravshanligi",
+      "ru": "ясность и чистота изложения",
+      "exampleTr": "İç içe geçmiş aşırı uzun tümceleri sadeleştirmek akademik metinlerdeki anlatım duruluğunu belirgin biçimde yükseltir.",
+      "exampleUz": "Bir-biriga chirmashib ketgan o‘ta uzun gaplarni soddalashtirish akademik matnlardagi bayon tiniqligini sezilarli oshiradi.",
+      "exampleRu": "Упрощение чрезмерно громоздких сложных предложений заметно повышает ясность и чистоту изложения в академических текстах.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_061",
+      "lemma": "sözcük ekonomisi",
+      "pos": "tamlama",
+      "uz": "so‘z tejamkorligi (ixcham va aniq ifoda)",
+      "ru": "экономия языковых средств, лаконичность",
+      "exampleTr": "Sözcük ekonomisi ilkesine uyan bir yazar aynı düşünceyi dolambaçlı ifadeler yerine tek ve isabetli bir yüklemle aktarır.",
+      "exampleUz": "So‘z tejamkorligi tamoyiliga amal qiluvchi muallif bir fikrni chigal iboralar o‘rniga yagona va aniq kesim bilan ifodalaydi.",
+      "exampleRu": "Автор, соблюдающий принцип экономии языковых средств, передаёт мысль одним точным сказуемым вместо громоздких оборотов.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_062",
+      "lemma": "gereksiz tekrarı elemek",
+      "pos": "ifade",
+      "uz": "ortiqcha takrorlarni chiqarib tashlamoq",
+      "ru": "устранить лишние повторы",
+      "exampleTr": "Taslak gözden geçirilirken art arda kullanılan eş anlamlı kalıpları silip gereksiz tekrarı elemek metne dinamizm katar.",
+      "exampleUz": "Qoralamani qayta ko‘rishda ketma-ket kelgan ma’nodosh qoliplarni o‘chirib, ortiqcha takrorlarni chiqarib tashlash matnga jonlilik beradi.",
+      "exampleRu": "Удаление идущих подряд синонимичных штампов и устранение лишних повторов при правке черновика придают тексту динамизм.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_063",
+      "lemma": "cümle ritmi",
+      "pos": "tamlama",
+      "uz": "gap ritmi va ohangdorligi",
+      "ru": "ритм предложения / фразы",
+      "exampleTr": "Uzun çözümleyici cümlelerin ardından gelen kısa bir vurgu cümlesi metnin cümle ritmini canlı ve akıcı kılar.",
+      "exampleUz": "Uzun tahliliy gaplardan keyin keladigan qisqa urg‘uli gap matnning ritmini jonli va ravon qiladi.",
+      "exampleRu": "Короткая акцентная фраза после длинного аналитического предложения делает ритм текста живым и выразительным.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_064",
+      "lemma": "biçem tutarlılığı",
+      "pos": "tamlama",
+      "uz": "uslubiy birxillik (izchillik)",
+      "ru": "стилистическая выдержанность / единство",
+      "exampleTr": "Çok yazarlı raporlarda son editörün temel görevi farklı bölümler arasında ortak bir biçem tutarlılığı sağlamaktır.",
+      "exampleUz": "Ko‘p muallifli hisobotlarda yakuniy muharrirning asosiy vazifasi turli bo‘limlar o‘rtasida yagona uslubiy birxillikni ta’minlashdir.",
+      "exampleRu": "В коллективных отчётах главная задача финального редактора — обеспечить стилистическое единство между разными разделами.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_065",
+      "lemma": "yazım ve noktalama denetimi",
+      "pos": "tamlama",
+      "uz": "imlo va tinish belgilari tekshiruvi",
+      "ru": "проверка орфографии и пунктуации",
+      "exampleTr": "Özellikle birleşik sözcükler, düzeltme işareti ve bağlaçlar yönünden titiz bir yazım ve noktalama denetimi metnin profesyonelliğini tamamlar.",
+      "exampleUz": "Ayniqsa qo‘shma so‘zlar, cho‘ziqlik belgisi va bog‘lovchilar bo‘yicha sinchkov imlo hamda tinish belgilari tekshiruvi matnning mukammalligini ta’minlaydi.",
+      "exampleRu": "Тщательная проверка орфографии и пунктуации — особенно слитных написаний, знака циркумфлекса и союзов — завершает профессиональный облик текста.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_066",
+      "lemma": "değerlendirme ölçeği",
+      "pos": "tamlama",
+      "uz": "baholash shkalasi (rubrikasi)",
+      "ru": "шкала оценивания, рубрика",
+      "exampleTr": "Sınava hazırlanırken resmî değerlendirme ölçeğini incelemek hangi ölçütlerin daha yüksek ağırlık taşıdığını görmeyi sağlar.",
+      "exampleUz": "Imtihonga tayyorlanishda rasmiy baholash shkalasini o‘rganish qaysi mezonlar yuqoriroq vaznga ega ekanini ko‘rish imkonini beradi.",
+      "exampleRu": "Изучение официальной шкалы оценивания при подготовке к экзамену позволяет понять, какие критерии имеют наибольший вес.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_067",
+      "lemma": "yeterlik göstergesi",
+      "pos": "tamlama",
+      "uz": "kompetensiya (malaka) ko‘rsatkichi",
+      "ru": "индикатор компетенции / владения языком",
+      "exampleTr": "Hazırlıksız bir akademik soruya kanıtlı ve yapılandırılmış biçimde yanıt verebilmek en belirgin C1 yeterlik göstergesidir.",
+      "exampleUz": "Kutilmagan akademik savolga dalilli va tuzilmali javob bera olish eng yaqqol C1 malaka ko‘rsatkichidir.",
+      "exampleRu": "Способность дать аргументированный и структурированный ответ на неожиданный академический вопрос — важнейший индикатор уровня C1.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_068",
+      "lemma": "ileri düzey yetkinlik",
+      "pos": "tamlama",
+      "uz": "ilg‘or darajadagi til yetkinligi",
+      "ru": "продвинутая языковая компетенция",
+      "exampleTr": "Uzmanlık gerektiren metinlerdeki ince ironiyi ve örtük eleştiriyi kavrayabilmek ileri düzey yetkinlik kazanıldığını gösterir.",
+      "exampleUz": "Ixtisoslashgan matnlardagi nozik kinoya va yashirin tanqidni anglay olish ilg‘or darajadagi yetkinlikka erishilganini ko‘rsatadi.",
+      "exampleRu": "Способность улавливать тонкую иронию и скрытую критику в специализированных текстах говорит о достижении продвинутой компетенции.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_069",
+      "lemma": "özerk öğrenen",
+      "pos": "tamlama",
+      "uz": "mustaqil o‘rganuvchi (avtonom talaba)",
+      "ru": "автономный учащийся",
+      "exampleTr": "C1 aşamasını tamamlayan özerk öğrenen kendi zayıf noktalarını teşhis edip özgün kaynaklarla dilini sürekli geliştirebilir.",
+      "exampleUz": "C1 bosqichini tamomlagan mustaqil o‘rganuvchi o‘z zaif nuqtalarini aniqlab, asl manbalar orqali tilini doimiy rivojlantira oladi.",
+      "exampleRu": "Завершивший ступень C1 автономный учащийся способен самостоятельно выявлять слабые места и совершенствовать язык по аутентичным материалам.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_070",
+      "lemma": "dil portfolyosu",
+      "pos": "tamlama",
+      "uz": "til portfoliosi",
+      "ru": "языковое портфолио",
+      "exampleTr": "Dönem boyunca biriktirilen denemeler, ses kayıtları ve öz değerlendirme formları kapsamlı bir dil portfolyosu oluşturdu.",
+      "exampleUz": "Semestr davomida to‘plangan esselar, ovoz yozuvlari va o‘z-o‘zini baholash varaqalari keng qamrovli til portfoliosini tashkil etdi.",
+      "exampleRu": "Собранные за семестр эссе, аудиозаписи и листы самооценки сложились в содержательное языковое портфолио.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_071",
+      "lemma": "akran geri bildirimi",
+      "pos": "tamlama",
+      "uz": "tengdoshlar (kursdoshlar) taqrizi",
+      "ru": "взаимная обратная связь (от коллег / одногруппников)",
+      "exampleTr": "Atölye çalışmasında uygulanan yapılandırılmış akran geri bildirimi öğrencilerin metinlerine dış gözle bakmasını kolaylaştırdı.",
+      "exampleUz": "Amaliy mashg‘ulotda qo‘llangan tizimli kursdoshlar taqrizi talabalarga o‘z matnlariga tashqi ko‘z bilan qarashni osonlashtirdi.",
+      "exampleRu": "Структурированная взаимная обратная связь на практикуме помогла студентам взглянуть на собственные тексты со стороны.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_072",
+      "lemma": "gelişim takibi",
+      "pos": "tamlama",
+      "uz": "o‘sish dinamikasini kuzatish",
+      "ru": "отслеживание прогресса",
+      "exampleTr": "İlk hafta ile son haftadaki konuşma kayıtlarını karşılaştırmak somut bir gelişim takibi yapmayı mümkün kılar.",
+      "exampleUz": "Birinchi hafta va oxirgi haftadagi nutq yozuvlarini qiyoslash aniq o‘sish dinamikasini kuzatish imkonini beradi.",
+      "exampleRu": "Сравнение аудиозаписей речи первой и последней недель позволяет наглядно отслеживать прогресс.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_073",
+      "lemma": "hata günlüğü",
+      "pos": "tamlama",
+      "uz": "xatolar kundaligi",
+      "ru": "дневник ошибок",
+      "exampleTr": "Tekrarlanan ek ve bağlaç yanlışlarını düzenli olarak bir hata günlüğü içinde toplamak kalıcı düzelme sağlar.",
+      "exampleUz": "Takrorlanuvchi qo‘shimcha va bog‘lovchi xatolarini muntazam ravishda xatolar kundaligiga yig‘ib borish barqaror tuzalishni ta’minlaydi.",
+      "exampleRu": "Регулярная фиксация повторяющихся ошибок в аффиксах и союзах в дневнике ошибок приводит к их устойчивому устранению.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_074",
+      "lemma": "zaman paylaşımı",
+      "pos": "tamlama",
+      "uz": "vaqtni bosqichlarga taqsimlash",
+      "ru": "распределение времени по этапам",
+      "exampleTr": "Bütünleşik sınavlarda okuma, taslak çıkarma, yazma ve son okuma arasındaki dengeli zaman paylaşımı başarıyı doğrudan etkiler.",
+      "exampleUz": "Integratsiyalashgan imtihonlarda o‘qish, reja tuzish, yozish va yakuniy tekshirish o‘rtasidagi muvozanatli vaqt taqsimoti natijaga bevosita ta’sir qiladi.",
+      "exampleRu": "На интегрированных экзаменах сбалансированное распределение времени между чтением, планом, письмом и вычиткой напрямую влияет на результат.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_075",
+      "lemma": "sınav stratejisi",
+      "pos": "tamlama",
+      "uz": "imtihon strategiyasi",
+      "ru": "экзаменационная стратегия",
+      "exampleTr": "Yalnızca yüksek dil bilgisi değil, soğukkanlı biçimde uygulanan bilinçli bir sınav stratejisi de TYS başarısını pekiştirir.",
+      "exampleUz": "Faqat yuqori til bilimi emas, balki sovuqqonlik bilan qo‘llanadigan ongli imtihon strategiyasi ham TYS muvaffaqiyatini mustahkamlaydi.",
+      "exampleRu": "Успех на экзамене TYS подкрепляется не только высоким уровнем языка, но и хладнокровно применяемой экзаменационной стратегией.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_076",
+      "lemma": "bilişsel dayanıklılık",
+      "pos": "tamlama",
+      "uz": "kognitiv bardoshlilik (uzoq diqqatni ushlash kuchi)",
+      "ru": "когнитивная выносливость",
+      "exampleTr": "Üç saatlik yoğun bir yeterlilik oturumunda son soruya kadar odaklanabilmek yüksek bir bilişsel dayanıklılık gerektirir.",
+      "exampleUz": "Uch soatlik tig‘iz malaka imtihoni sessiyasida oxirgi savolgacha diqqatni jamlab turish yuqori kognitiv bardoshlilikni talab qiladi.",
+      "exampleRu": "Способность сохранять концентрацию до последнего вопроса на трёхчасовом интенсивном экзамене требует высокой когнитивной выносливости.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_077",
+      "lemma": "dil sezgisi",
+      "pos": "tamlama",
+      "uz": "til sezgisi (intuitsiyasi)",
+      "ru": "языковое чутьё, интуиция языка",
+      "exampleTr": "Yüzlerce özgün metinle temas eden öğrencide zamanla hangi eşdizimin doğal durduğunu anında fark eden güçlü bir dil sezgisi gelişir.",
+      "exampleUz": "Yuzlab asl matnlar bilan ishlagan talabada vaqt o‘tishi bilan qaysi so‘z birikmasi tabiiy yangrashini darhol payqovchi kuchli til sezgisi rivojlanadi.",
+      "exampleRu": "У студента, работающего с сотнями аутентичных текстов, со временем формируется тонкое языковое чутьё на естественную сочетаемость.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_078",
+      "lemma": "anlam hassasiyeti",
+      "pos": "tamlama",
+      "uz": "ma’no nozikliklariga sezgirlik",
+      "ru": "чуткость к смысловым нюансам",
+      "exampleTr": "Benzer görünen iki sözcük arasındaki ton farkını gözetebilen anlam hassasiyeti ileri düzey Türkçenin en seçkin niteliğidir.",
+      "exampleUz": "O‘xshash ko‘ringan ikki so‘z o‘rtasidagi ohang farqini ilg‘ay oluvchi ma’no sezgirligi ilg‘or turk tilining eng oliy fazilatidir.",
+      "exampleRu": "Чуткость к смысловым нюансам, различающая оттенки тона между похожими словами, является высшим признаком продвинутого турецкого.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_079",
+      "lemma": "kültürel yetkinlik",
+      "pos": "tamlama",
+      "uz": "madaniy kompetensiya",
+      "ru": "культурная компетенция",
+      "exampleTr": "Dil kurallarına hâkim olmanın yanı sıra toplumsal nezaket kodlarını ve tarihî göndermeleri kavramak da gerçek kültürel yetkinlik parçasıdır.",
+      "exampleUz": "Til qoidalarini puxta bilish bilan birga ijtimoiy odob me’yorlari va tarixiy ishoralarni anglash ham chinakam madaniy kompetensiyaning bir qismidir.",
+      "exampleRu": "Наряду с владением грамматикой понимание общественных норм вежливости и исторических отсылок составляет подлинную культурную компетенцию.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_080",
+      "lemma": "üst düzey sentez",
+      "pos": "tamlama",
+      "uz": "oliy darajadagi sintez",
+      "ru": "синтез высокого уровня",
+      "exampleTr": "Farklı alanlardan gelen metin, veri ve tartışmaları yeni bir çözüm önerisinde birleştirmek üst düzey sentez başarısının kanıtıdır.",
+      "exampleUz": "Turli sohalardagi matn, ma’lumot va bahslarni yangi yechim taklifida birlashtirish oliy darajadagi sintez muvaffaqiyatining isbotidir.",
+      "exampleRu": "Объединение текстов, данных и дискуссий из разных областей в новое решение служит доказательством синтеза высокого уровня.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_081",
+      "lemma": "akademik olgunluk",
+      "pos": "tamlama",
+      "uz": "akademik yetuklik",
+      "ru": "академическая зрелость",
+      "exampleTr": "Kendi tezinin sınırlarını dürüstçe kabul edebilmek ve eleştiriyi yapıcı biçimde yanıtlamak gerçek akademik olgunluk göstergesidir.",
+      "exampleUz": "O‘z tezisining chegaralarini halol tan ola bilish va tanqidga konstruktiv javob qaytarish chinakam akademik yetuklik belgisidir.",
+      "exampleRu": "Честное признание границ собственного тезиса и конструктивный ответ на критику являются признаком подлинной академической зрелости.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_082",
+      "lemma": "ustalık eşiği",
+      "pos": "tamlama",
+      "uz": "mahorat chegarasi (C2 darajasi ostonasi)",
+      "ru": "порог мастерства (рубеж уровня C2)",
+      "exampleTr": "Tüm bütünleşik görevleri özgün bir biçemle tamamlayan öğrenci artık C2 düzeyinin başlangıcı sayılan ustalık eşiğine ulaşmıştır.",
+      "exampleUz": "Barcha integratsion topshiriqlarni o‘ziga xos uslubda bajargan talaba endi C2 darajasining boshi sanaluvchi mahorat chegarasiga yetdi.",
+      "exampleRu": "Студент, выполняющий все интегрированные задания в самобытном стиле, достиг порога мастерства, открывающего ступень C2.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_35_083",
+      "lemma": "kalıcı edinim",
+      "pos": "tamlama",
+      "uz": "mustahkam va barqaror o‘zlashtirish",
+      "ru": "устойчивое / прочное усвоение",
+      "exampleTr": "Sözcükleri bağlam içinde okuyup dinleyerek aktif üretimle pekiştirmek kısa süreli ezber yerine kalıcı edinim sağlar.",
+      "exampleUz": "So‘zlarni kontekst ichida o‘qib-tinglab, faol nutq va yozuv bilan mustahkamlash qisqa muddatli yodlash o‘rniga barqaror o‘zlashtirishni ta’minlaydi.",
+      "exampleRu": "Чтение и прослушивание лексики в контексте с закреплением в активной речи обеспечивает прочное усвоение вместо кратковременной зубрёжки.",
+      "topic": "C1 yakuniy sintez: akademik o‘qish, tinglash, gapirish va yozish integratsiyasi",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_35_1",
+      "front": "Bütünleşik beceri",
+      "ipa": "[bü-tün-le-ŞİK be-ce-ri]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Integratsiyalashgan ko‘nikma (o‘qish, tinglash, yozish va gapirishni bir jarayonda uyg‘unlashtirish)",
+      "backRu": "Интегрированный навык (объединение чтения, аудирования, письма и говорения в единой задаче)",
+      "example": "C1 düzeyindeki akademik görevler okuma, dinleme, yazma ve konuşmayı tek süreçte birleştiren bütünleşik beceri performansı gerektirir.",
+      "exampleUz": "C1 darajasidagi akademik topshiriqlar o‘qish, tinglash, yozish va gapirishni bitta jarayonda birlashtiruvchi integratsiyalashgan ko‘nikma namoyishini talab qiladi.",
+      "exampleRu": "Академические задания уровня C1 требуют интегрированного навыка, объединяющего чтение, аудирование, письмо и говорение."
+    },
+    {
+      "id": "fc_tr_c1_35_2",
+      "front": "Kaynak karşılaştırması",
+      "ipa": "[kay-NAK kar-şı-laş-tır-ma-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Manbalarni qiyoslash (o‘xshash va ziddiyatli dalillarni tizimli taqqoslash)",
+      "backRu": "Сопоставление источников (систематическое сравнение совпадающих и расходящихся аргументов)",
+      "example": "Sentez yazısına başlamadan önce yapılan sistematik kaynak karşılaştırması örtüşen ve ayrışan argümanları netleştirir.",
+      "exampleUz": "Sintez yozishni boshlashdan oldin o‘tkazilgan tizimli manbalarni qiyoslash mos keluvchi va farqlanuvchi dalillarni aniqlashtiradi.",
+      "exampleRu": "Систематическое сопоставление источников перед написанием синтеза проясняет совпадающие и расходящиеся аргументы."
+    },
+    {
+      "id": "fc_tr_c1_35_3",
+      "front": "Eleştirel dinleme",
+      "ipa": "[e-leş-ti-REL din-le-me]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Tanqidiy tinglash (notiq nima degani bilan birga nima chetda qoldirganini ham payqash)",
+      "backRu": "Критическое аудирование (внимание не только к сказанному, но и к опущенным аргументам)",
+      "example": "Eleştirel dinleme konuşmacının yalnızca ne söylediğini değil, hangi kanıtları dışarıda bıraktığını da fark etmeyi içerir.",
+      "exampleUz": "Tanqidiy tinglash notiqning nafaqat nima deganini, balki qaysi dalillarni chetda qoldirganini ham payqashni o‘z ichiga oladi.",
+      "exampleRu": "Критическое аудирование предполагает внимание не только к словам спикера, но и к тому, какие доказательства он умалчивает."
+    },
+    {
+      "id": "fc_tr_c1_35_4",
+      "front": "Sentez makalesi",
+      "ipa": "[sen-TEZ ma-ka:-le-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Sintez maqola / tahliliy esse (ko‘p manbani yangi tahliliy o‘q atrofida birlashtiruvchi matn)",
+      "backRu": "Синтетическая статья / эссе-синтез (объединение нескольких источников вокруг новой аналитической рамки)",
+      "example": "Nitelikli bir sentez makalesi kaynakları art arda özetlemek yerine yeni bir analitik çerçeve etrafında yeniden örgütler.",
+      "exampleUz": "Sifatli sintez maqola manbalarni ketma-ket hikoya qilish o‘rniga ularni yangi tahliliy asos atrofida qayta tashkil etadi.",
+      "exampleRu": "Качественная синтетическая статья не пересказывает источники подряд, а перестраивает их вокруг новой аналитической рамки."
+    },
+    {
+      "id": "fc_tr_c1_35_5",
+      "front": "Açımlayarak aktarmak",
+      "ipa": "[a-çım-la-YA-rak ak-tar-mak]",
+      "partOfSpeech": "ifade",
+      "backUz": "O‘z so‘zi bilan sintaksisni qayta qurib ifodalab yetkazmoq (parafraz)",
+      "backRu": "Передавать смысл через перефразирование с перестройкой синтаксиса",
+      "example": "Kaynak metnin cümle yapısını bütünüyle değiştirip anlamı koruyarak açımlayarak aktarmak intihal riskini ortadan kaldırır.",
+      "exampleUz": "Manba matnining gap tuzilishini to‘liq o‘zgartirib, ma’noni saqlagan holda qayta ifodalab yetkazish plagiat xavfini bartaraf etadi.",
+      "exampleRu": "Передача смысла через перефразирование с полной перестройкой синтаксиса исходного текста исключает риск плагиата."
+    },
+    {
+      "id": "fc_tr_c1_35_6",
+      "front": "Akademik ihtiyat",
+      "ipa": "[a-ka-de-MİK ih-ti-ya:t]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Akademik ehtiyotkorlik (kategorik hukmlardan saqlanib, qat’iylik darajasini o‘lchab ifodalash / hedging)",
+      "backRu": "Академическая осторожность (хеджирование, отказ от абсолютных обобщений)",
+      "example": "Sınırlı bir örneklemden elde edilen sonuçları yorumlarken akademik ihtiyat gereği mutlak genellemelerden kaçınılmalıdır.",
+      "exampleUz": "Cheklangan tanlanmadan olingan natijalarni talqin qilishda akademik ehtiyotkorlik taqozosiga ko‘ra mutlaq umumlashtirishlardan tiyilish kerak.",
+      "exampleRu": "При интерпретации данных ограниченной выборки академическая осторожность требует избегать абсолютных обобщений."
+    },
+    {
+      "id": "fc_tr_c1_35_7",
+      "front": "Anlatım duruluğu",
+      "ipa": "[an-la-TIM du-ru-lu-u]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Bayonning tiniqligi va ravshanligi (ortiqcha so‘z hamda chigal takrorlardan xolilik)",
+      "backRu": "Ясность и чистота изложения (отсутствие словесного мусора и лишних повторов)",
+      "example": "İç içe geçmiş aşırı uzun tümceleri sadeleştirmek akademik metinlerdeki anlatım duruluğunu belirgin biçimde yükseltir.",
+      "exampleUz": "Bir-biriga chirmashib ketgan o‘ta uzun gaplarni soddalashtirish akademik matnlardagi bayon tiniqligini sezilarli oshiradi.",
+      "exampleRu": "Упрощение чрезмерно громоздких сложных предложений заметно повышает ясность и чистоту изложения в научных текстах."
+    },
+    {
+      "id": "fc_tr_c1_35_8",
+      "front": "Dil sezgisi",
+      "ipa": "[DİL sez-gi-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Til sezgisi (ko‘p asl matn va muloqot orqali shakllangan tabiiy so‘z birikmasi intuitsiyasi)",
+      "backRu": "Языковое чутьё, интуиция естественной сочетаемости",
+      "example": "Yüzlerce özgün metinle temas eden öğrencide zamanla hangi eşdizimin doğal durduğunu anında fark eden güçlü bir dil sezgisi gelişir.",
+      "exampleUz": "Yuzlab asl matnlar bilan ishlagan talabada vaqt o‘tishi bilan qaysi so‘z birikmasi tabiiy yangrashini darhol payqovchi kuchli til sezgisi rivojlanadi.",
+      "exampleRu": "У студента, работающего с сотнями аутентичных текстов, со временем формируется тонкое языковое чутьё на естественную сочетаемость."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_35_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Jüri Başkanı: Okuduğunuz makalede yeni kent içi tarifenin trafiği yüzde yirmi azalttığı yazıyor; oysa dinlediğiniz belediye brifinginde akşam saatlerinde sıkışıklığın sürdüğü belirtildi. Bu çelişkiyi nasıl yorumluyorsunuz?",
+        "Aday: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Akademik himoyada yozma maqola bilan og‘zaki brifing o‘rtasidagi tafovutni `akademik ihtiyat` va o‘z ovozi bilan eng yetuk tarzda izohlovchi C1 javobni tanlang:",
+      "textRu": "Выберите наиболее зрелый ответ кандидата уровня C1 на академической защите, который с академической осторожностью и собственным голосом объясняет расхождение между статьёй и устным брифингом:",
+      "options": [
+        "İki kaynak arasındaki fark doğrudan bir çelişkiden ziyade ölçüm kapsamının ayrışmasına işaret etmektedir: Makale gün boyu ortalamasını esas alırken brifing yoğun akşam dilimine odaklanmaktadır; dolayısıyla tarifenin kısmen etkili olmakla birlikte zirve saatlerde toplu taşıma takviyesiyle desteklenmesi gerektiği söylenebilir.",
+        "Makale tamamen yalan söylüyor çünkü belediye brifinginde akşamları trafik olduğu açıkça söylendi; o yüzden makaledeki bütün veriler çöpe atılmalıdır.",
+        "Birinci metinde yüzde yirmi yazıyor, ikinci seste ise sıkışıklık sürüyor dendi; ikisi de doğru olabilir, benim bu konuda şahsi bir yorumum yok.",
+        "Bu iki kaynak birbirinden bağımsız olduğu için aralarında herhangi bir karşılaştırma yapmak gereksizdir; sadece makaleyi özetlemek yeterlidir."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda nomzod ikki manba o‘lchov ko‘lamini farqlaydi (`gün boyu ortalaması` vs `yoğun akşam dilimi`), `akademik ihtiyat` (`işaret etmektedir`, `kısmen etkili olmakla birlikte`, `söylenebilir`) va konstruktiv sintez xulosasini beradi.",
+      "explanationRu": "В 1-м варианте кандидат разграничивает масштаб измерения двух источников, использует академическую осторожность (`işaret etmektedir`, `söylenebilir`) и формулирует взвешенный вывод.",
+      "explanations": [
+        "To‘g‘ri! Manbalarni muloqotga kiritish, o‘lchov tafovutini ochish va ehtiyotkor sintez C1 `akademik savunma` talabiga 100% mos.",
+        "Keskin inkor («tamamen yalan / çöpe atılmalıdır») ilmiy xolislik va `akademik ihtiyat` tamoyilini qo‘pol buzadi.",
+        "Shunchaki ikki faktni yonma-yon takrorlab «shaxsiy sharhim yo‘q» deyish `kendi sesini korumak` talabini bajarmaydi.",
+        "Manbalarni qiyoslashdan bosh tortish `bütünleşik beceri` topshirig‘ining mohiyatiga zid."
+      ]
+    },
+    {
+      "id": "q_tr_c1_35_m2",
+      "skillDomain": "reading",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "Zich nominalizatsiya, `açımlayarak` va `akademik ihtiyat` ni o‘zida jamlagan C1 sintez gapini to‘g‘ri sintaktik tartibda yig‘ing («Ko‘p manbali ma’lumotlarning o‘z so‘zi bilan qayta ifodalanib yaxlit birlashtirilishi, akademik ehtiyotkorlik saqlangan taqdirda, tadqiqotning ishontiruvchi kuchini sezilarli darajada oshiradi»):",
+      "textRu": "Соберите синтетическое предложение уровня C1 с плотной номинализацией, `açımlayarak` и `akademik ihtiyat` в правильном синтаксическом порядке:",
+      "orderedTokens": [
+        "Çoklu kaynaklardan süzülen verilerin",
+        "özgün bir biçemle açımlanarak bütünleştirilmesi,",
+        "akademik ihtiyat ilkesi gözetildiği takdirde,",
+        "araştırmanın ikna edici yapısını",
+        "belirgin biçimde güçlendirmektedir"
+      ],
+      "acceptedAnswers": [
+        "Çoklu kaynaklardan süzülen verilerin özgün bir biçemle açımlanarak bütünleştirilmesi, akademik ihtiyat ilkesi gözetildiği takdirde, araştırmanın ikna edici yapısını belirgin biçimde güçlendirmektedir.",
+        "Çoklu kaynaklardan süzülen verilerin özgün bir biçemle açımlanarak bütünleştirilmesi, akademik ihtiyat ilkesi gözetildiği takdirde, araştırmanın ikna edici yapısını belirgin biçimde güçlendirmektedir"
+      ],
+      "explanation": "Avval qaratqichli otlashgan ega (`Çoklu kaynaklardan süzülen verilerin` + `özgün bir biçemle açımlanarak bütünleştirilmesi,`), so‘ng kirish shart bo‘lagi (`akademik ihtiyat ilkesi gözetildiği takdirde,`), tushum kelishigidagi to‘ldiruvchi (`araştırmanın ikna edici yapısını`) va yakuniy rasmiy kesim (`belirgin biçimde güçlendirmektedir`) keladi.",
+      "explanationRu": "Сначала идёт номинализованное подлежащее с определением, затем вводное условие (`...takdirde,`), прямое дополнение в винительном падеже и академическое сказуемое `güçlendirmektedir`.",
+      "wrongFeedback": "Gapni «Çoklu kaynaklardan süzülen verilerin» bilan boshlang, keyin «özgün bir biçemle açımlanarak bütünleştirilmesi,», «akademik ihtiyat ilkesi gözetildiği takdirde,», «araştırmanın ikna edici yapısını» va oxirida «belirgin biçimde güçlendirmektedir» ni qo‘ying.",
+      "wrongFeedbackRu": "Начните с «Çoklu kaynaklardan süzülen verilerin», далее поставьте «özgün bir biçemle açımlanarak bütünleştirilmesi,», «akademik ihtiyat ilkesi gözetildiği takdirde,», «araştırmanın ikna edici yapısını» и завершите «belirgin biçimde güçlendirmektedir»."
+    },
+    {
+      "id": "q_tr_c1_35_m3",
+      "skillDomain": "writing",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Ikki bosqichli `son okuma` chog‘ida quyidagi to‘rtta akademik jumladan qaysi biri ham `anlatım duruluğu / sözcük ekonomisi` (ortiqcha takrorsiz tiniq bayon), ham TDK imlo qoidalariga 100% mos keladi?",
+      "textRu": "Какое из четырёх академических предложений при двухэтапной вычитке (`son okuma`) на 100% соответствует как ясности и экономии слов (`anlatım duruluğu / sözcük ekonomisi`), так и орфографии TDK?",
+      "options": [
+        "Söz konusu saha verileri ilk rapordaki kuramsal boşluğu kapatmaktadır; ancak yöntemin bölgesel ölçekte de sınanması gerekmektedir.",
+        "Sözkonusu bu mevcut saha verileri ilk rapordaki boşluğu doldurup kapatmaktadır. Fakat bununla birlikte ayrıca sınanması da gereklidir.",
+        "Madem ki bütün kaynaklar dâhil edildi, oy saki son okuma yapılmadan da herşey mükemmel görünür.",
+        "TDK'nın yazım kuralları gereğince pekçok araştırmacı hâlâ hiç bir ön çalışma yapmadan sentez yazmaktadır."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda pleonazm (ortiqcha takror) yo‘q, `söz konusu` ajratib yozilgan, `de` bog‘lovchisi ajratilgan, nuqtali vergul (`;`) va `-mektedir` uslubi benuqson.",
+      "explanationRu": "В 1-м варианте нет плеоназмов, `söz konusu` и союз `de` написаны раздельно, точка с запятой и академический стиль безупречны.",
+      "explanations": [
+        "To‘g‘ri! Ham ixcham `anlatım duruluğu`, ham TDK imlosi to‘liq bajarilgan.",
+        "«bu mevcut», «doldurup kapatmaktadır», «fakat bununla birlikte ayrıca» — og‘ir pleonazmlar; `sözkonusu` ham ajratib (`söz konusu`) yozilishi shart.",
+        "`Madem ki` (`mademki`), `oy saki` (`oysaki`) va `herşey` (`her şey`) imlo xatolaridir.",
+        "`TDK'nın` (`TDK'nin`), `pekçok` (`pek çok`) va `hiç bir` (`hiçbir`) TDK qoidalariga zid."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_35_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Yozma maqola va og‘zaki seminar ma’ruzasini birlashtiruvchi C1 `sentez makalesi` kirish xatboshisi uchun eng kuchli va yetuk boshlanish qaysi?",
+    "textRu": "Закрепление: выберите наиболее зрелое вступление для синтетической статьи C1, объединяющей письменный текст и устный семинар:",
+    "options": [
+      "Yazılı raporda dijital arşivlemenin erişim hızını artırdığı vurgulanırken seminerde paylaşılan alan gözlemleri metadata standartları kurulmadıkça kalıcı erişilebilirliğin güvence altına alınamayacağına işaret etmektedir; bu çalışma söz konusu iki perspektifi ortak bir yönetişim modelinde buluşturmayı amaçlamaktadır.",
+      "Önce raporu okudum ve çok beğendim; sonra hocamızın dersini dinledim, orada da ilginç şeyler anlatıldı, şimdi bunları sırayla yazacağım.",
+      "Rapordaki bütün cümleler doğrudur, dolayısıyla seminerdeki eleştirileri incelemeye gerek yoktur; bu yazıda yalnızca rapor özetlenecektir.",
+      "Dijital arşivleme çok önemli bir konudur ve herkesin bildiği gibi teknoloji çağımızda hızla gelişmektedir; bu yüzden bilgisayar kullanmak faydalıdır."
+    ],
+    "correctIndex": 0,
+    "explanation": "1-variant darhol ikki manbani bitta tahliliy o‘qda muloqotga kiritadi (`vurgulanırken ... işaret etmektedir`), akademik ehtiyotkorlikni saqlaydi va muallifning o‘z tezis-maqsadini (`ortak bir yönetişim modelinde buluşturmayı`) aniq e’lon qiladi.",
+    "explanationRu": "1-й вариант сразу вводит оба источника в аналитический диалог, соблюдает академический стиль и чётко формулирует собственную цель синтеза.",
+    "explanations": [
+      "To‘g‘ri! Ko‘p manbali kontrast + akademik registr + muallifning aniq sintez maqsadi bir xatboshida mukammal jamlangan.",
+      "Haddan tashqari norasmiy, shaxsiy kundalik ohangi va ketma-ket hikoya qilish (`sırayla yazacağım`) C1 sinteziga mos emas.",
+      "Ikkinchi manbani inkor etish `kaynak karşılaştırması` va `bütünleşik beceri` vazifasini barbod qiladi.",
+      "Umumiy qolipdagi klishe («herkesin bildiği gibi teknoloji gelişmektedir») aniq manba bog‘lanishidan mahrum."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "duruluk",
+      "turkishMeaningUz": "bayonning tiniqligi va ravshanligi, ortiqcha so‘z hamda chigal takrorsiz uslub (`anlatım duruluğu`)",
+      "turkishMeaningRu": "ясность, прозрачность и чистота изложения без словесного мусора (`anlatım duruluğu`)",
+      "uzbekLookalike": "turlilik / turg‘unlik",
+      "uzbekMeaning": "xilma-xillik (TR: `çeşitlilik`) yoki harakatsiz qotib qolish (TR: `durağanlık`)",
+      "exampleTr": "Gereksiz eş anlamlı yığılmalarını temizlemek akademik makalenin anlatım duruluğunu belirgin biçimde güçlendirir."
+    },
+    {
+      "turkish": "ihtiyat",
+      "turkishMeaningUz": "ehtiyotkorlik, vazminlik; akademik uslubda kategorik hukmlardan saqlanish (`akademik ihtiyat` / hedging)",
+      "turkishMeaningRu": "осторожность, осмотрительность; в академическом стиле — хеджирование (`akademik ihtiyat`)",
+      "uzbekLookalike": "ehtiyot (zaxira / rezerv)",
+      "uzbekMeaning": "ko‘pincha moddiy zaxira yoki qora kun uchun olib qo‘yilgan narsa (TR: `yedek / stok`)",
+      "exampleTr": "Sınırlı veri setine dayanarak kesin hüküm vermemek, akademik ihtiyat ilkesinin temel gereğidir."
+    },
+    {
+      "turkish": "aktarmak",
+      "turkishMeaningUz": "boshqa manba fikrini o‘z matniga yetkazmoq, qayta ifodalab bayon qilmoq (`açımlayarak aktarmak`)",
+      "turkishMeaningRu": "передавать, излагать чужую мысль или данные в своём тексте (`açımlayarak aktarmak`)",
+      "uzbekLookalike": "ag‘darmoq",
+      "uzbekMeaning": "biror narsani to‘ntarmoq, yiqitib tushirmoq (TR: `devirmek / ters çevirmek`)",
+      "exampleTr": "Araştırmacı üç farklı rapordaki bulguları kendi cümleleriyle açımlayarak aktarmayı başardı."
+    }
+  ],
+  "coversAuditGaps": [
+    "C1 capstone four-skill academic integration: strategic reading (hızlı tarama, yorumlayıcı okuma), selective/critical listening, two-column text-audio triangulation (metin-ses eşleştirmesi), and conflict/gap detection",
+    "Multi-source academic synthesis writing and oral defense: putting sources in dialogue (kaynakları konuşturmak), structural paraphrasing (açımlayarak aktarmak), academic hedging (akademik ihtiyat), two-pass self-editing (son okuma, sözcük ekonomisi), and TDK abbreviation/orthography mastery (TDK'nin, SOMBAHÇEMİ)"
+  ],
+  "culturalNoteUz": "Turkiya universitetlarining magistratura va doktorantura seminarlarida hamda TYS kabi akademik baholash tizimlarida yuqori ball olishning siri «qanchalik ko‘p so‘z yodlaganlik»da emas, balki `anlatım duruluğu` (tiniq bayon), `akademik ihtiyat` (vazmin dalillash) va manbalarni o‘zaro «gapirtirish» (`kaynakları konuşturmak`) madaniyatidadir. Turk tilida ko‘pincha «taşıma su ile değirmen dönmez» va «iğneyle kuyu kazmak» maqollari eslatiladi: haqiqiy til yetkinligi birovning qoliplarini ko‘chirish bilan emas, sabrli mutolaa, tinglash, `hata günlüğü` va mustaqil tahrir orqali shakllangan `dil sezgisi` bilan keladi.",
+  "culturalNoteRu": "На магистерских и докторских семинарах турецких университетов и в академических экзаменах вроде TYS высшая оценка определяется не количеством зазубренных слов, а культурой ясного слога (`anlatım duruluğu`), научной осторожности (`akademik ihtiyat`) и умением вести диалог источников (`kaynakları konuşturmak`). Турецкие пословицы «taşıma su ile değirmen dönmez» и «iğneyle kuyu kazmak» напоминают: подлинная зрелость рождается не из копирования чужих шаблонов, а из терпеливого чтения, слушания, ведения дневника ошибок и самостоятельной редактуры.",
+  "reviewStatus": "published"
+}

@@ -1,0 +1,1001 @@
+{
+  "id": "lesson_tr_a2_18",
+  "skillId": "skill_tr_listening",
+  "skillDomain": "listening",
+  "cefrLevel": "A2",
+  "estimatedMinutes": 22,
+  "episodeTitle": "18-qism · Aeroport, avtovokzal va temiryo‘l e’lonlari",
+  "title": "Aeroport, avtovokzal va temiryo‘l e’lonlarini tinglab tushunish",
+  "titleRu": "Аудирование объявлений в аэропорту, на автовокзале и железнодорожном вокзале",
+  "summary": "Aeroport, vokzal va avtovokzaldagi ovozli e’lonlarni (-ınız/-iniz rasmiy buyruqlari, -acaktır kelasi zamoni, kechikish va darvoza o‘zgarishi) tez ilg‘ab olish hamda safar davomida xodimlar bilan aniq muloqot qilish.",
+  "summaryRu": "Понимание голосовых объявлений в аэропорту, на автовокзале и ж/д вокзале (вежливый императив -ınız/-iniz, будущее -acaktır, задержки, смена выхода) и уверенное общение с персоналом в дороге.",
+  "canDoUz": "Aeroport, temiryo‘l vokzali va avtovokzaldagi e’lonlardan uchish-qo‘nish vaqti, darvoza, perron, vagon raqami, kechikish va oxirgi chaqiriq ma’lumotlarini aniq tushuna olaman hamda xodimlardan kerakli ma’lumotni so‘ray olaman.",
+  "canDoRu": "Могу на слух выделять из объявлений в аэропорту и на вокзалах время отправления и прибытия, номер выхода, платформы и вагона, сообщения о задержке и последней посадке, а также уточнять детали у сотрудников.",
+  "sceneVisualId": "scene_istanbul_ferry",
+  "sceneVisualAltUz": "Istanbuldagi gavjum transport tuguni va dengiz-aeroport safariga otlangan yo‘lovchilar tasviri.",
+  "sceneVisualAltRu": "Иллюстрация оживлённого транспортного узла в Стамбуле и путешественников перед отправлением.",
+  "hookUz": "Tasavvur qiling: Istanbul aeroportida kutish zalidasiz va karnaydan birdan «Sayın yolcular...» degan e’lon yangradi! Darvoza o‘zgardimi, reys kechikdimi yoki sizning samolyotingizga «son çağrı» berildimi? Bugun barcha transport e’lonlarini xotirjam va aniq tushunishni o‘rganamiz!",
+  "hookRu": "Представьте: вы в зале ожидания аэропорта Стамбула, и по громкой связи звучит «Sayın yolcular...»! Сменился ли выход, задержан ли рейс или уже объявили «son çağrı»? Сегодня научимся спокойно и точно понимать любые транспортные объявления!",
+  "dialogueAudioId": "audio_tr_a2_18",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Ahmet, duydun mu? Az önce terminalde bizim uçuş numaramızla ilgili bir anons yapıldı!",
+      "uz": "Ahmet, eshitdingmi? Hozirgina terminalda bizning reys raqamimiz haqida e’lon berildi!",
+      "ru": "Ахмет, ты слышал? Только что в терминале сделали объявление по поводу нашего номера рейса!"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Evet, dikkatle dinledim. Yoğun sis yüzünden Ankara uçağımızın kalkış saati otuz dakika ertelenmiş.",
+      "uz": "Ha, diqqat bilan tingladim. Qalin tuman tufayli Anqara samolyotimizning uchish vaqti o‘ttiz daqiqaga kechiktirilibdi.",
+      "ru": "Да, я внимательно слушал. Из-за густого тумана время вылета нашего рейса в Анкару перенесли на тридцать минут."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Peki biniş kapımız da değişti mi? Ekranda hâlâ iç hatlar 14 numaralı kapı yazıyor.",
+      "uz": "Xo‘sh, minish darvozamiz ham o‘zgardimi? Ekranda hali ham ichki reyslar 14-raqamli darvoza deb yozilgan.",
+      "ru": "А наш выход на посадку тоже изменился? На табло всё ещё указан выход номер 14 внутренних линий."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Değişmiş! Görevli anons sırasında yolcuların 19 numaralı kapıya yönelmelerini söyledi. Hemen oraya geçelim.",
+      "uz": "O‘zgaribdi! Xodim e’lon paytida yo‘lovchilar 19-raqamli darvozaga yo‘nalishlarini aytdi. Darhol o‘sha yerga o‘taylik.",
+      "ru": "Изменился! Во время объявления сотрудник сказал пассажирам направиться к выходу номер 19. Давай сразу пойдём туда."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Tamam, el bagajımı ve ceketimi alayım. Bir dakika, bagaj tesliminden sonra Ankara'da hızlı trene yetişebilecek miyiz?",
+      "uz": "Xo‘p, qo‘l yukim va kurtkamni olay. Bir daqiqa, bagajni olgandan keyin Anqarada tezyurar poyezdga ulgura olamizmi?",
+      "ru": "Хорошо, возьму ручную кладь и куртку. Подожди, а после выдачи багажа мы успеем в Анкаре на скоростной поезд?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Merak etme, aktarmasız uçuyoruz ve yeni varış saatimiz 13.15 olacak. Trenimiz ise Ankara Garı'ndan 15.30'da hareket edecek.",
+      "uz": "Xavotir olma, to‘g‘ridan-to‘g‘ri uchyapmiz va yangi yetib borish vaqtimiz 13.15 bo‘ladi. Poyezdimiz esa Anqara vokzalidan 15.30 da jo‘naydi.",
+      "ru": "Не переживай, мы летим прямым рейсом, и новое время прибытия — 13:15. А наш поезд отправляется с вокзала Анкары в 15:30."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Harika, o zaman garda bavullarımızı emanet dolabına bırakıp hızlıca yemek yiyebiliriz. Koltuklarımız kaçıncı vagondaydı?",
+      "uz": "Ajoyib, unda vokzalda jomadonlarimizni saqlash kamerasiga qoldirib, tezda ovqatlanib olishimiz mumkin. O‘rindiqlarimiz nechanchi vagonda edi?",
+      "ru": "Отлично, тогда на вокзале мы сможем оставить чемоданы в камере хранения и быстро пообедать. В каком вагоне наши места?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "İkimizin de bileti üçüncü vagonda, pencere kenarında. Bak, 19 numaralı kapıdan İzmir uçağı için son çağrı yapıyorlar, bizimkine daha yirmi dakika var.",
+      "uz": "Ikkalamizning chiptamiz ham uchinchi vagonda, deraza yonida. Qara, 19-darvozadan Izmir samolyoti uchun oxirgi chaqiriq berishyapti, biznikiga hali yigirma daqiqa bor.",
+      "ru": "Наши билеты в третьем вагоне, у окна. Смотри, у выхода 19 объявляют последнюю посадку на рейс в Измир, а до нашего ещё двадцать минут."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Çok rahatladım! Şu bekleme salonunda biraz oturalım ve ekrandan güncel duyuruları takip edelim.",
+      "uz": "Yengil tortdim! Ana u kutish zalida biroz o‘tiraylik va ekrandan yangi e’lonlarni kuzatib boraylik.",
+      "ru": "Какое облегчение! Давай немного посидим вон в том зале ожидания и будем следить за обновлениями на табло."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a2_18_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Dialogdagi e’longa ko‘ra Emel va Ahmetning Anqara reysida qanday ikki o‘zgarish yuz berdi?",
+    "textRu": "Какие два изменения произошли с рейсом Эмель и Ахмета в Анкару согласно объявлению в диалоге?",
+    "options": [
+      "Reys butunlay bekor qilindi va ular avtobusga o‘tishga majbur bo‘ldi",
+      "Uchish vaqti 30 daqiqaga kechiktirildi va minish darvozasi 14 dan 19 ga o‘zgardi",
+      "Reys 20 daqiqa ertaroq uchadigan bo‘ldi va ularning bagaji yo‘qolib qoldi",
+      "Parvoz ichki reyslardan xalqaro terminalga ko‘chirildi va poyezd bekor qilindi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ahmet e’londa qalin tuman tufayli parvoz 30 daqiqaga kechiktirilganini («otuz dakika ertelenmiş») va darvoza 14 dan 19 ga o‘zgarganini («19 numaralı kapıya yönelmelerini söyledi») aytadi.",
+    "explanationRu": "Ахмет сообщает, что вылет задержали на 30 минут из-за тумана («otuz dakika ertelenmiş»), а выход сменили с 14 на 19.",
+    "explanations": [
+      "Reys bekor qilinmagan, faqat yarim soatga kechiktirilgan va ular avtobusga emas, samolyot va tezyurar poyezdga chiqishadi.",
+      "To‘g‘ri! Uchish 30 daqiqaga kechiktirildi, minish darvozasi esa 19-raqamga ko‘chirildi.",
+      "20 daqiqa — ularning parvoziga qolgan vaqt; bagaj yo‘qolishi haqida so‘z yo‘q.",
+      "Ular ichki reyslar terminalida qolishadi, Anqaradagi tezyurar poyezd ham 15.30 da o‘z vaqtida jo‘naydi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "E’lonlarni ilg‘ash · 4 kalit",
+      "badgeRu": "4 ключа к объявлениям",
+      "title": "«Sayın yolcular...» — e’londa nimaga birinchi quloq solish kerak?",
+      "titleRu": "«Sayın yolcular...» — что ловить в объявлении в первую очередь?",
+      "turkishText": "uçuş numarası  |  biniş kapısı / peron  |  kalkış saati  |  ertelendi / son çağrı",
+      "pronunciation": "[sa-YIN yol-cu-LAR · bi-NİŞ ka-pı-SI · kal-KIŞ sa-a-Tİ · son çaa-RI]",
+      "uzExplanation": "Aeroport va vokzallardagi shovqin ichida har bir so‘zni emas, avvalo 4 asosiy ma’lumotni tutib oling: 1) shahar yoki reys raqami, 2) darvoza/perron/vagon raqami, 3) yangi vaqt (kalkış/varış saati), 4) harakat holati (son çağrı, ertelendi, hareket edecektir).",
+      "ruExplanation": "В шумном терминале важно сразу выхватывать 4 ориентира: город или номер рейса, номер выхода/платформы/вагона, время отправления/прибытия и статус (последняя посадка, задержка, отправление)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Rasmiy e’lon grammatikasi",
+      "badgeRu": "Грамматика объявлений",
+      "title": "Rasmiy buyruq (-ınız/-iniz) va aniq kelasi zamon (-acaktır/-ecektir)",
+      "titleRu": "Вежливый императив (-ınız/-iniz) и официальное будущее (-acaktır/-ecektir)",
+      "turkishText": "14 numaralı kapıya yöneliniz.  |  Emniyet kemerinizi bağlı tutunuz.  |  Tren beş dakika sonra hareket edecektir.",
+      "pronunciation": "4-yo‘nalishli uyg‘unlik: -ınız / -iniz / -unuz / -ünüz · kelasi zamon rasmiy: -acaktır / -ecektir",
+      "uzExplanation": "E’lonlarda sizga hurmat bilan rasmiy buyruq berish uchun fe’l o‘zagiga «-(y)ınız/-(y)iniz/-(y)unuz/-(y)ünüz» qo‘shiladi («yöneliniz» — yo‘nalingiz, «tutunuz» — tutingiz). Rasmiy xabar berishda esa kelasi zamon «-acak/-ecek» oxiriga «-tır/-tir» qo‘shiladi: «hareket edecektir» (jo‘naydi).",
+      "ruExplanation": "В объявлениях используется вежливый императив «-(y)ınız/-iniz/-unuz/-ünüz» («yöneliniz», «tutunuz»), а для официального сообщения о расписании к будущему времени добавляется «-tır/-tir» («hareket edecektir»)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "3 transport tuguni",
+      "badgeRu": "3 транспортных узла",
+      "title": "Aeroport, temiryo‘l vokzali (gar) va avtovokzal (otogar) lug‘ati",
+      "titleRu": "Лексика аэропорта, ж/д вокзала (gar) и автовокзала (otogar)",
+      "turkishText": "iç hatlar · dış hatlar · pasaport kontrolü  |  gar · hızlı tren · vagon  |  muavin · güzergâh · emanet",
+      "pronunciation": "[iç hat-LAR · dış hat-LAR · hız-LI tren · mu-a-VİN · gü-zer-GÂH · e-ma-NET]",
+      "uzExplanation": "Aeroportda «iç hatlar» (ichki reyslar) va «dış hatlar» (xalqaro reyslar) terminallari ajratiladi. Temiryo‘l vokzali «gar» deyiladi, poyezd esa «vagon» va «koltuk numarası» bilan belgilanadi. Shaharlararo avtobusda choy-suv tarqatuvchi va yuklarga qarovchi xodim — «muavin», yo‘nalish esa «güzergâh».",
+      "ruExplanation": "В аэропорту различают «iç hatlar» (внутренние) и «dış hatlar» (международные). Ж/д вокзал называется «gar», поезд делится на «vagon». В междугороднем автобусе стюард — «muavin», а маршрут — «güzergâh»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Bagaj va xavfsizlik",
+      "badgeRu": "Багаж и безопасность",
+      "title": "Kechikish, bagaj va yo‘qolgan buyumlar bo‘yicha muhim iboralar",
+      "titleRu": "Полезные выражения о багаже, безопасности и задержках",
+      "turkishText": "el bagajı · bagaj teslimi · güvenlik kontrolü · kayıp eşya · aktarmasız · ertelenmek",
+      "pronunciation": "[el ba-ga-JI · ba-GAJ tes-li-Mİ · gü-ven-LİK kon-tro-LÜ · ka-YIP eş-YA · ak-tar-ma-SIZ]",
+      "uzExplanation": "Qo‘nishdan («iniş») so‘ng yukingizni «bagaj teslimi» lentasidan olasiz. Agar buyumingizni unutib qoldirsangiz, «kayıp eşya» bo‘limiga murojaat qilasiz. Charchamaslik uchun almashuvsiz, ya’ni «aktarmasız» reys qulay; jomadonni vaqtincha qoldirish uchun esa «emanet» bor.",
+      "ruExplanation": "После посадки («iniş») багаж получают в зоне «bagaj teslimi». При утере вещей обращаются в «kayıp eşya» (бюро находок). Прямой рейс — «aktarmasız», камера хранения — «emanet»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "«yönelmek» (-a) va «hareket etmek» (-dan) kelishik boshqaruvi!",
+      "titleRu": "Падежное управление «yönelmek» (-a) и «hareket etmek» (-dan)!",
+      "turkishText": "14 numaralı kapıya yöneliniz.  |  Tren ikinci perondan hareket edecek.  |  Güvenlik kontrolünden geçtik.",
+      "pronunciation": "kapıya yönelmek (-a) · perondan hareket etmek (-dan) · kontrolden geçmek (-dan)",
+      "uzExplanation": "O‘zbek tilida «14-darvoza tomon yuring» yoki «darvozada boring» deb adashish mumkin, lekin turk tilida «yönelmek» qat’iy jo‘nalish kelishigini (-a/-e) talab qiladi: «kapıya yöneliniz», «çıkışa yöneliniz». «hareket etmek» (jo‘namoq) va «geçmek» (nazoratdan o‘tmoq) esa chiqish kelishigi (-dan/-den) bilan keladi.",
+      "ruExplanation": "Глагол «yönelmek» (направляться) требует дательного падежа (-a/-e): «kapıya yöneliniz». Глаголы «hareket etmek» (отправляться откуда) и «geçmek» (проходить контроль) требуют исходного падежа (-dan/-den).",
+      "wrongUzbekTransfer": "Lütfen 19 numaralı kapıda yöneliniz ve bekleme salonuna hareket ediniz. (❌)",
+      "naturalTurkish": "Lütfen 19 numaralı kapıya yöneliniz; tren iki numaralı perondan hareket edecektir."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Safar tuzog‘i!",
+      "badgeRu": "Ложный друг · В дороге!",
+      "title": "muavin ≠ direktor muovini · emanet = vokzalda yuk saqlash xonasi!",
+      "titleRu": "muavin — стюард автобуса (НЕ замдиректора), emanet — камера хранения!",
+      "turkishText": "otobüs muavini  |  müdür yardımcısı  |  emanet dolabı",
+      "pronunciation": "[mu-a-VİN = avtobus kuzatuvchisi · e-ma-NET do-la-BI = yuk saqlash shkafi]",
+      "uzExplanation": "O‘zbek tilida «muovin» deganda rahbar o‘rinbosari («direktor muovini», «vazir muovini») tushuniladi. Turkiyada esa sayohat paytida «muavin» so‘zi shaharlararo avtobusda choy, suv, keks tarqatadigan va yuklarni joylashtiradigan haydovchi yordamchisini bildiradi! Rahbar o‘rinbosari uchun «yardımcı» («müdür yardımcısı») ishlatiladi. «Emanet» esa vokzal va avtovokzalda odatda jomadonlarni vaqtincha qoldiradigan saqlash xonasidir.",
+      "ruExplanation": "В узбекском «muovin» — заместитель руководителя, а в турецких поездках «muavin» — это стюард междугороднего автобуса (помощник водителя). Замдиректора по-турецки — «müdür yardımcısı». «Emanet» на вокзале означает камеру хранения багажа.",
+      "wrongUzbekTransfer": "Otobüsteki muavin bu büyük şirketin müdür yardımcısıymış. (❌)",
+      "naturalTurkish": "Otobüsteki muavin yolculuk boyunca herkese çay ve su ikram etti."
+    }
+  ],
+  "grammarLab": {
+    "title": "E’lon buyrug‘i zanjiri: yön → yönel → yönelin → yöneliniz",
+    "titleRu": "Цепочка вежливого императива в объявлениях: yön → yönel → yönelin → yöneliniz",
+    "root": "yön",
+    "rootMeaningUz": "tomon, yo‘nalish",
+    "rootMeaningRu": "направление, сторона",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-el",
+        "surfaceForm": "yönel",
+        "triggerVowel": "ö (ince)",
+        "ruleNoteUz": "Otdan fe’l yasovchi «-el» qo‘shimchasi ingichka «ö» unlisidan keyin qo‘shilib «yo‘nalmoq» o‘zagini beradi.",
+        "ruleNoteRu": "Глаголообразующий аффикс «-el» после мягкой «ö» даёт основу «направляться».",
+        "meaningUz": "yo‘nal (fe’l o‘zagi)",
+        "meaningRu": "направляйся (основа)"
+      },
+      {
+        "suffix": "-in",
+        "surfaceForm": "yönelin",
+        "triggerVowel": "e (ince, düz)",
+        "ruleNoteUz": "2-shaxs ko‘plik/hurmat buyruq qo‘shimchasi «e» dan keyin 4-yo‘nalishli uyg‘unlikda «-in» bo‘lib ulanadi.",
+        "ruleNoteRu": "Аффикс вежливого повелительного наклонения после «e» по 4-сторонней гармонии принимает форму «-in».",
+        "meaningUz": "yo‘naling (siz)",
+        "meaningRu": "направьтесь (вы)"
+      },
+      {
+        "suffix": "-iz",
+        "surfaceForm": "yöneliniz",
+        "triggerVowel": "i (ince, düz)",
+        "ruleNoteUz": "«-iz» qo‘shilib aeroport, poyezd va vokzal e’lonlariga xos o‘ta rasmiy va hurmatli buyruq shaklini hosil qiladi.",
+        "ruleNoteRu": "Добавление «-iz» создаёт официальную форму обращения, принятую в объявлениях аэропортов и вокзалов.",
+        "meaningUz": "yo‘nalingiz (rasmiy e’lon)",
+        "meaningRu": "пройдите / направляйтесь (офиц.)"
+      }
+    ],
+    "challengePromptUz": "Samolyotdagi «Sayın yolcular, kalkış sırasında emniyet kemerinizi bağlı ___» e’lonida «tutmak» fe’lining to‘g‘ri rasmiy buyruq shaklini tanlang:",
+    "challengePromptRu": "Выберите правильную официальную форму императива от «tutmak» в объявлении на борту самолёта:",
+    "challengeStem": "Kalkış sırasında emniyet kemerinizi bağlı ___ (tut + rasmiy buyruq)",
+    "challengeOptions": ["tutunuz", "tutiniz", "tutınız", "tutünüz"],
+    "correctOptionIndex": 0,
+    "explanationUz": "«tut» o‘zagining unlisi qalin va lablangan «u» bo‘lgani uchun 4-yo‘nalishli uyg‘unlikda «-unuz» qo‘shiladi: bağlı tutunuz.",
+    "explanationRu": "В корне «tut» гласная твёрдая губная «u», поэтому по 4-сторонней гармонии требуется «-unuz»: bağlı tutunuz."
+  },
+  "speaking": {
+    "scenario": "Aeroport yoki temiryo‘l vokzalida mas’ul xodimdan (görevli) darvoza, kechikish va yuk haqida aniqlik kiritish",
+    "scenarioRu": "Уточнение у сотрудника аэропорта или вокзала информации о задержке, выходе и багаже",
+    "targetPhrase": "Affedersiniz, Ankara uçağı ertelendi mi? Yeni biniş kapımız kaç numara ve bekleme salonu nerede?",
+    "pronunciationGuide": "[af-fe-DER-si-niz · AN-ka-ra u-ça-I er-te-len-Dİ mi · ye-Nİ bi-NİŞ ka-pı-MIZ kaç nu-MA-ra ve bek-le-ME sa-lo-NU NE-re-de]",
+    "meaningUz": "Kechirasiz, Anqara samolyoti kechiktirildimi? Yangi minish darvozamiz nechanchi raqam va kutish zali qayerda?",
+    "meaningRu": "Простите, рейс в Анкару задержали? Какой наш новый номер выхода на посадку и где зал ожидания?",
+    "roleplayPromptTr": "Hoş geldiniz, size nasıl yardımcı olabilirim? Uçuş numaranız veya tren biletiniz yanınızda mı?",
+    "roleplayPromptUz": "Xush kelibsiz, sizga qanday yordam bera olaman? Reys raqamingiz yoki poyezd chiptangiz yoningizdami?",
+    "roleplayPromptRu": "Добро пожаловать, чем я могу вам помочь? Номер вашего рейса или билет на поезд при вас?",
+    "modelReplies": [
+      "Merhaba, uçuş numaram TK 214. Az önceki anonsu tam duyamadım, biniş kapımız değişti mi ve kalkış saati ertelendi mi?",
+      "İyi günler, hızlı tren biletim dördüncü vagonda görünüyor ama peronu bulamadım. Tren saat kaçta hareket edecek ve emanet dolabı nerede?"
+    ],
+    "tipsUz": [
+      "E’lonni yaxshi eshitmay qolsangiz, xodimga «Anonsu tam duyamadım, tekrar söyleyebilir misiniz?» deb xotirjam murojaat qiling.",
+      "«biniş kapısı» va «kalkış saati» kabi izofalarda urg‘uni birinchi so‘zning oxirgi bo‘g‘inida ([bi-NİŞ ka-pı-sı], [kal-KIŞ sa-a-ti]) saqlang."
+    ],
+    "tipsRu": [
+      "Если вы не расслышали объявление, спокойно спросите сотрудника: «Anonsu tam duyamadım, tekrar söyleyebilir misiniz?».",
+      "В изафетах вроде «biniş kapısı» и «kalkış saati» делайте основное логическое ударение на конце первого слова."
+    ]
+  },
+  "reading": {
+    "title": "Bir kunda uch bekat: aeroport, tezyurar poyezd va avtovokzal e’lonlari",
+    "titleRu": "Три вокзала за один день: объявления в аэропорту, на ж/д вокзале и автовокзале",
+    "passageTr": "Geçen cuma Taşkent'ten Konya'ya uzun ama çok keyifli bir yolculuk yaptım. Yorulmamak için İstanbul'a aktarmasız bir hava yolu uçuşu seçtim. Sabah İstanbul Havalimanı'na iniş yaptıktan sonra önce pasaport kontrolünden geçtim, ardından bagaj teslim alanındaki üç numaralı banttan bavulumu aldım. İç hatlar terminaline geçerken hoparlörden net bir anons duyuldu: Ankara uçağının biniş kapısı değişmişti ve kalkış saati sis nedeniyle yirmi dakika ertelenmişti. Bekleme salonunda sakin bir şekilde bekledim, son çağrı anonsundan önce sıraya girdim ve uçakta emniyet kemerimi hemen bağladım. Öğleden sonra Ankara Garı'na ulaşınca büyük bavulumu kısa süreliğine emanet dolabına bıraktım çünkü Eskişehir'e giden hızlı trenin hareket etmesine bir saat vardı. Görevli bana üçüncü vagondaki koltuk numaramı gösterdi. Eskişehir'den sonra Konya'ya giden son şehirler arası otobüse bindim. Otobüsün güzergâhı çok güzeldi, yolculuk rahat geçti ve güler yüzlü muavin bütün yolculara sıcak çay ikram etti. Konya Otogarı'nda inerken el bagajımın yanındaki şemsiyemi unuttum ama otogardaki kayıp eşya bürosundan on dakika içinde geri aldım.",
+    "question": {
+      "id": "q_tr_a2_18_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Matnga ko‘ra muallif Istanbul aeroportining ichki reyslar terminaliga o‘tayotganda e’londan nimani bilib oldi?",
+      "textRu": "Что автор узнал из объявления, переходя в терминал внутренних линий аэропорта Стамбула?",
+      "options": [
+        "Toshkent reysi bekor qilinganini va yuklari boshqa lentaga tushganini",
+        "Anqara samolyotining minish darvozasi o‘zgarganini va uchish vaqti 20 daqiqaga kechiktirilganini",
+        "Anqara vokzalidagi tezyurar poyezdning uchinchi vagoni yopilganini",
+        "Ko‘nya avtobusining yo‘nalishi tuman sababli o‘zgartirilganini"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «Ankara uçağının biniş kapısı değişmişti ve kalkış saati sis nedeniyle yirmi dakika ertelenmişti» deb aniq yozilgan.",
+      "explanationRu": "В тексте прямо указано: у рейса в Анкару сменился выход на посадку, а вылет задержали на 20 минут из-за тумана.",
+      "explanations": [
+        "Toshkentdan Istanbulga parvoz muvaffaqiyatli qo‘ngan va yuk 3-lentadan olingan.",
+        "To‘g‘ri! Aynan darvoza o‘zgarishi va 20 daqiqalik kechikish e’lon qilingan.",
+        "Uchinchi vagon yopilmagan, aksincha xodim muallifga o‘sha vagondagi joyini ko‘rsatgan.",
+        "Avtobus yo‘nalishi o‘zgargani haqida gap yo‘q, safar qisqa davom etgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a2_18_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Muallif Anqara vokzalida katta jomadonini qayerga va nima uchun qoldirdi?",
+        "textRu": "Куда и почему автор оставил большой чемодан на вокзале Анкары?",
+        "options": [
+          "Avtobus kuzatuvchisiga berib ketdi, chunki poyezdga kechikib qolgan edi",
+          "Yo‘qolgan buyumlar bo‘limiga topshirdi, chunki jomadon og‘ir edi",
+          "Saqlash kamerasiga (emanet dolabı) qoldirdi, chunki tezyurar poyezd jo‘nashiga bir soat vaqt bor edi",
+          "Uchinchi vagonga tashlab chiqdi, chunki xavfsizlik nazorati yopiq edi"
+        ],
+        "correctIndex": 2,
+        "explanation": "Matnda «büyük bavulumu kısa süreliğine emanet dolabına bıraktım çünkü hızlı trenin hareket etmesine bir saat vardı» deyilgan.",
+        "explanationRu": "Автор оставил чемодан в камере хранения («emanet dolabı»), так как до отправления скоростного поезда оставался час.",
+        "explanations": [
+          "Avtobus va kuzatuvchi («muavin») Ko‘nyaga yetib borgandan keyingi bosqichda tilga olingan.",
+          "Yo‘qolgan buyumlar bo‘limiga («kayıp eşya») Ko‘nyada unutib qoldirilgan soyabon uchun murojaat qilingan.",
+          "To‘g‘ri! Bir soat bo‘sh vaqt bo‘lgani uchun jomadonni «emanet dolabı» ga qoldirgan.",
+          "Vokzalda bunday holat bo‘lmagan; xodim unga joyini poyezd oldida ko‘rsatgan."
+        ]
+      },
+      {
+        "id": "q_tr_a2_18_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Matn oxiriga ko‘ra muallif Ko‘nya avtobusida nima unutib qoldirdi va uni qayerdan topdi?",
+        "textRu": "Что автор забыл в автобусе в Конье и где нашёл эту вещь?",
+        "options": [
+          "Qo‘l yukini unutdi va uni avtobus haydovchisidan oldi",
+          "Soyabonini unutdi va uni avtovokzaldagi yo‘qolgan buyumlar bo‘limidan (kayıp eşya) 10 daqiqada qaytarib oldi",
+          "Pasportini unutdi va uni aeroport xodimiga topshirdi",
+          "Poyezd chiptasini unutdi va uni kutish zalidan topdi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Oxirgi gapda «el bagajımın yanındaki şemsiyemi unuttum ama otogardaki kayıp eşya bürosundan on dakika içinde geri aldım» deyilgan.",
+        "explanationRu": "В последнем предложении сказано: автор забыл зонт («şemsiye») и забрал его в бюро находок автовокзала («kayıp eşya bürosu») за десять минут.",
+        "explanations": [
+          "Qo‘l yuki o‘zi bilan edi, yonidagi soyaboni («şemsiye») qolib ketgan.",
+          "To‘g‘ri! Soyabonni avtovokzaldagi «kayıp eşya» bo‘limidan tezda qaytarib olgan.",
+          "Pasport yo‘qolishi haqida matnda umuman gap yo‘q.",
+          "Chipta emas, soyabon unutilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a2_18_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "E’lon mazmunini yakunlash uchun «ertelenmek» (kechiktirilmoq) fe’lini aniq o‘tgan zamon (-di) shaklida yozing:",
+      "textRu": "Допишите глагол «ertelenmek» (быть отложенным) в прошедшем времени (-di) в сообщении об объявлении:",
+      "blankTemplate": "— Sabahki İzmir treni zamanında kalkıyor mu?\n— Hayır, yoğun sis yüzünden kalkış saati yarım saat ___.",
+      "acceptedAnswers": ["ertelendi", "Ertelendi"],
+      "explanation": "«ertelenmek» fe’lining o‘zagi «ertelen» (oxirgi unli ingichka «e»), aniq o‘tgan zamonda «-di» qo‘shiladi: ertelendi.",
+      "explanationRu": "К основе «ertelen» с мягкой гласной «e» добавляется аффикс прошедшего времени «-di»: ertelendi.",
+      "wrongFeedback": "«ertelen» o‘zagiga ingichka «-di» qo‘shimchasini ulab yozing: ertelendi.",
+      "wrongFeedbackRu": "Присоедините к основе «ertelen» мягкий аффикс «-di»: ertelendi."
+    },
+    "freePrompt": {
+      "id": "q_tr_a2_18_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 50,
+      "text": "Do‘stingizga aeroport, temiryo‘l vokzali yoki avtovokzaldan qisqa xabar (kamida 50 ta turkcha so‘z) yozing: qaysi shaharga ketayotganingizni, karnaydan qanday e’lon (anons) eshitganingizni, darvoza/vagon yoki kalkış/varış vaqti o‘zgarganini hamda hozir qayerda kutayotganingizni bayon qiling.",
+      "textRu": "Напишите другу сообщение из аэропорта, с ж/д вокзала или автовокзала (не короче 50 турецких слов): куда вы едете, какое объявление (anons) услышали, изменились ли выход/вагон или время отправления/прибытия, и где вы сейчас ждёте.",
+      "contextSnippet": "Yordamchi qoliplar: Şu an ... terminalindeyim / garındayım. | Az önce bir anons yapıldı: ... ertelendi. | Yeni biniş kapımız / vagonumuz ... | Tahmini varış saatim ... | Bekleme salonunda ...",
+      "sampleResponse": "Merhaba Kerem! Şu an İstanbul Havalimanı iç hatlar terminalindeyim ve aktarmasız uçuşla Ankara'ya gitmek için bekliyorum. Güvenlik kontrolünden rahatça geçtim ama az önce önemli bir anons yapıldı. Yoğun rüzgâr yüzünden bizim uçuşumuz yirmi beş dakika ertelendi ve biniş kapımız 12'den 18'e değişti. Bu yüzden yeni varış saatim 16.40 olacak. Şimdilik bekleme salonunda oturuyorum ve el bagajımı kontrol ediyorum. Ankara Garı'ndan hızlı trene bineceğim zaman sana tekrar haber vereceğim. Kendine iyi bak!",
+      "rubricCriteria": [
+        {
+          "id": "a2_18_w_c1",
+          "labelUz": "Kamida 50 ta turkcha so‘z yozilgan va safar holati izchil bayon etilgan",
+          "labelRu": "Написано не менее 50 турецких слов с последовательным описанием ситуации в пути"
+        },
+        {
+          "id": "a2_18_w_c2",
+          "labelUz": "E’lon mazmuni (anons, biniş kapısı/vagon, kalkış/varış saati, ertelenmek) aniq detallar bilan berilgan",
+          "labelRu": "Переданы конкретные детали объявления (anons, выход/вагон, время, задержка)"
+        },
+        {
+          "id": "a2_18_w_c3",
+          "labelUz": "A2 zamonlari (-dı/-acak) va kelishik boshqaruvi (kontrolden geçmek, kapıya yönelmek) to‘g‘ri ishlatilgan",
+          "labelRu": "Правильно использованы времена A2 (-dı/-acak) и падежное управление глаголов движения"
+        }
+      ],
+      "explanation": "Namunaviy xabarda terminal, xavfsizlik nazorati, kechikish e’loni, darvoza o‘zgarishi, yangi yetib borish vaqti va kutish zali A2 darajasida ravon ifodalangan.",
+      "explanationRu": "В образце на уровне A2 логично описаны терминал, досмотр, объявление о задержке и смене выхода, новое время прибытия и зал ожидания."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a2_18_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "Quyidagi gapda «yönelmek» va «hareket etmek» fe’llarining kelishiklari o‘zbekcha ta’sirda noto‘g‘ri tanlangan. To‘g‘ri turkcha gapni toping:",
+      "textRu": "В этом предложении неверно выбраны падежи при глаголах «yönelmek» и «hareket etmek». Найдите правильный турецкий вариант:",
+      "sentenceWithError": "Anonsu duyunca 14 numaralı kapıda yöneldik çünkü tren ikinci peronda hareket edecekti.",
+      "options": [
+        "Anonsu duyunca 14 numaralı kapıya yöneldik çünkü tren ikinci perondan hareket edecekti.",
+        "Anonsu duyunca 14 numaralı kapıdan yöneldik çünkü tren ikinci perona hareket edecekti.",
+        "Anonsu duyunca 14 numaralı kapıyı yöneldik çünkü tren ikinci peronda hareket edecekti.",
+        "Anonsu duyunca 14 numaralı kapıda yöneldik çünkü tren ikinci peronla hareket edecekti."
+      ],
+      "correctIndex": 0,
+      "explanation": "«yönelmek» jo‘nalish kelishigini (-a: kapıya yönelmek), «hareket etmek» esa jo‘nash nuqtasida chiqish kelishigini (-dan: perondan hareket etmek) talab qiladi.",
+      "explanationRu": "«yönelmek» управляет дательным падежом («kapıya yönelmek»), а «hareket etmek» при указании точки отправления — исходным («perondan hareket etmek»).",
+      "explanations": [
+        "To‘g‘ri! «14 numaralı kapıya yöneldik» va «ikinci perondan hareket edecekti» to‘liq to‘g‘ri boshqaruv.",
+        "Kelishiklar teskari qo‘yilgan: darvozaga (-ya) yo‘nalinadi, perrondan (-dan) harakatlaniladi.",
+        "«yönelmek» tushum kelishigi (-yı) bilan, «hareket etmek» esa o‘rin kelishigi (-da) bilan bunday qo‘llanmaydi.",
+        "«kapıda yönelmek» va «peronla hareket etmek» grammatik jihatdan xato."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a2_18_001",
+      "lemma": "anons",
+      "pos": "isim",
+      "uz": "ovozli e’lon, anons",
+      "ru": "объявление по громкой связи, анонс",
+      "exampleTr": "Terminaldeki anonsu dikkatle dinledim çünkü kapımız değişti.",
+      "exampleUz": "Terminaldagi ovozli e’lonni diqqat bilan tingladim, chunki darvozamiz o‘zgardi.",
+      "exampleRu": "Я внимательно прослушал объявление в терминале, потому что наш выход сменился.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_002",
+      "lemma": "terminal",
+      "pos": "isim",
+      "uz": "terminal",
+      "ru": "терминал",
+      "exampleTr": "Ankara'ya gidecek otobüs ikinci terminalden kalkacak.",
+      "exampleUz": "Anqaraga ketadigan avtobus ikkinchi terminaldan jo‘naydi.",
+      "exampleRu": "Автобус в Анкару отправится от второго терминала.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_003",
+      "lemma": "kapı",
+      "pos": "isim",
+      "uz": "eshik; aeroport uchish darvozasi",
+      "ru": "дверь; выход на посадку (гейт)",
+      "exampleTr": "Taşkent uçağının yolcuları lütfen 14 numaralı kapıya gelsinler.",
+      "exampleUz": "Toshkent samolyoti yo‘lovchilari, iltimos, 14-raqamli darvozaga kelsinlar.",
+      "exampleRu": "Пассажиры рейса в Ташкент, пожалуйста, пройдите к выходу номер 14.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_004",
+      "lemma": "biniş kapısı",
+      "pos": "tamlama",
+      "uz": "chiqish / minish darvozasi (boarding gate)",
+      "ru": "выход на посадку",
+      "exampleTr": "Biniş kapısı kalkıştan yirmi dakika önce kapanıyor.",
+      "exampleUz": "Minish darvozasi uchishdan yigirma daqiqa oldin yopiladi.",
+      "exampleRu": "Выход на посадку закрывается за двадцать минут до вылета.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_005",
+      "lemma": "bagaj",
+      "pos": "isim",
+      "uz": "bagaj, yuk",
+      "ru": "багаж",
+      "exampleTr": "Bagajım yirmi beş kilo geldi ama sınır içinde kaldı.",
+      "exampleUz": "Yukim yigirma besh kilo chiqdi, lekin me’yor ichida qoldi.",
+      "exampleRu": "Мой багаж весил двадцать пять килограммов, но уложился в норму.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_006",
+      "lemma": "el bagajı",
+      "pos": "tamlama",
+      "uz": "qo‘l yuki",
+      "ru": "ручная кладь",
+      "exampleTr": "Bilgisayarımı ve önemli belgelerimi her zaman el bagajımda taşıyorum.",
+      "exampleUz": "Kompyuterim va muhim hujjatlarimni doim qo‘l yukimda olib yuraman.",
+      "exampleRu": "Ноутбук и важные документы я всегда везу в ручной клади.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_007",
+      "lemma": "bagaj teslimi",
+      "pos": "tamlama",
+      "uz": "bagaj topshirish / qabul qilish bo‘limi",
+      "ru": "сдача багажа; выдача багажа",
+      "exampleTr": "Uçaktan indikten sonra bagaj teslim alanında üç numaralı bantta bavulumuzu bekledik.",
+      "exampleUz": "Samolyotdan tushgach, bagaj olish bo‘limida uchinchi lentada jomadonimizni kutdik.",
+      "exampleRu": "Выйдя из самолёта, мы ждали наш чемодан у третьей ленты в зоне выдачи багажа.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_008",
+      "lemma": "güvenlik kontrolü",
+      "pos": "tamlama",
+      "uz": "xavfsizlik nazorati / tekshiruvi",
+      "ru": "контроль безопасности, досмотр",
+      "exampleTr": "Güvenlik kontrolünden geçerken metal eşyalarınızı ve kemerinizi çıkarın.",
+      "exampleUz": "Xavfsizlik tekshiruvidan o‘tayotganda metall buyumlaringiz va kamaringizni yeching.",
+      "exampleRu": "При прохождении досмотра снимите металлические предметы и ремень.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_009",
+      "lemma": "pasaport kontrolü",
+      "pos": "tamlama",
+      "uz": "pasport nazorati",
+      "ru": "паспортный контроль",
+      "exampleTr": "Sabah saatlerinde pasaport kontrolünde uzun bir sıra vardı.",
+      "exampleUz": "Ertalabki soatlarda pasport nazoratida uzun navbat bor edi.",
+      "exampleRu": "В утренние часы на паспортном контроле была длинная очередь.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_010",
+      "lemma": "iç hatlar",
+      "pos": "tamlama",
+      "uz": "ichki reyslar (mamlakat ichidagi parvozlar)",
+      "ru": "внутренние авиалинии",
+      "exampleTr": "İstanbul'dan İzmir'e uçacağımız için iç hatlar terminaline girdik.",
+      "exampleUz": "Istanbuldan Izmirga uchadiganimiz uchun ichki reyslar terminaliga kirdik.",
+      "exampleRu": "Так как мы летим из Стамбула в Измир, мы зашли в терминал внутренних линий.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_011",
+      "lemma": "dış hatlar",
+      "pos": "tamlama",
+      "uz": "xalqaro reyslar (tashqi parvozlar)",
+      "ru": "международные авиалинии",
+      "exampleTr": "Dış hatlar uçuşları için havalimanına en az üç saat önce gelmelisiniz.",
+      "exampleUz": "Xalqaro parvozlar uchun aeroportga kamida uch soat oldin kelishingiz kerak.",
+      "exampleRu": "На международные рейсы нужно приезжать в аэропорт минимум за три часа.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_012",
+      "lemma": "uçuş",
+      "pos": "isim",
+      "uz": "parvoz, uchish, reys",
+      "ru": "полёт, авиарейс",
+      "exampleTr": "Hava şartları yüzünden akşamki uçuş bir saat ertelendi.",
+      "exampleUz": "Ob-havo sharoiti tufayli kechki parvoz bir soatga kechiktirildi.",
+      "exampleRu": "Из-за погодных условий вечерний рейс перенесли на час.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_013",
+      "lemma": "uçuş numarası",
+      "pos": "tamlama",
+      "uz": "reys raqami",
+      "ru": "номер рейса",
+      "exampleTr": "Ekranda kendi uçuş numaramı bulup kapı bilgisini kontrol ettim.",
+      "exampleUz": "Ekrandan o‘z reys raqamimni topib, darvoza ma’lumotini tekshirdim.",
+      "exampleRu": "Я нашёл на табло свой номер рейса и проверил информацию о выходе.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_014",
+      "lemma": "hava yolu",
+      "pos": "tamlama",
+      "uz": "aviakompaniya; havo yo‘li",
+      "ru": "авиакомпания; воздушный путь",
+      "exampleTr": "Bu hava yolu şirketi öğrencilere ekstra bagaj hakkı veriyor.",
+      "exampleUz": "Bu aviakompaniya talabalarga qo‘shimcha yuk huquqini beradi.",
+      "exampleRu": "Эта авиакомпания предоставляет студентам дополнительную норму багажа.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_015",
+      "lemma": "iniş",
+      "pos": "isim",
+      "uz": "qo‘nish (samolyot qo‘nishi)",
+      "ru": "посадка (самолёта)",
+      "exampleTr": "Kaptan uçağın on beş dakika içinde iniş yapacağını duyurdu.",
+      "exampleUz": "Kapitan samolyot o‘n besh daqiqa ichida qo‘nishini e’lon qildi.",
+      "exampleRu": "Капитан объявил, что самолёт совершит посадку через пятнадцать минут.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_016",
+      "lemma": "kalkış saati",
+      "pos": "tamlama",
+      "uz": "jo‘nash / uchish vaqti",
+      "ru": "время отправления, время вылета",
+      "exampleTr": "Trenin kalkış saati yaklaştığı için hızlıca perona indik.",
+      "exampleUz": "Poyezdning jo‘nash vaqti yaqinlashgani uchun tezda perronga tushdik.",
+      "exampleRu": "Поскольку время отправления поезда приближалось, мы быстро спустились на платформу.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_017",
+      "lemma": "varış saati",
+      "pos": "tamlama",
+      "uz": "yetib borish vaqti",
+      "ru": "время прибытия",
+      "exampleTr": "Biletin üzerinde tahmini varış saati 18.45 olarak yazıyor.",
+      "exampleUz": "Chiptaning ustida taxminiy yetib borish vaqti 18.45 deb yozilgan.",
+      "exampleRu": "На билете указано ориентировочное время прибытия — 18:45.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_018",
+      "lemma": "son çağrı",
+      "pos": "tamlama",
+      "uz": "oxirgi chaqiriq (last call)",
+      "ru": "последнее объявление на посадку",
+      "exampleTr": "İzmir uçağı için son çağrı anonsu yapılınca koşarak kapıya gittik.",
+      "exampleUz": "Izmir samolyoti uchun oxirgi chaqiriq e’loni berilgach, yugurib darvozaga bordik.",
+      "exampleRu": "Когда объявили последнюю посадку на рейс в Измир, мы побежали к выходу.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_019",
+      "lemma": "bekleme salonu",
+      "pos": "tamlama",
+      "uz": "kutish zali",
+      "ru": "зал ожидания",
+      "exampleTr": "Trenimizi beklerken bekleme salonunda sıcak bir çay içtik.",
+      "exampleUz": "Poyezdimizni kutayotib, kutish zalida issiq choy ichdik.",
+      "exampleRu": "В ожидании нашего поезда мы выпили горячего чаю в зале ожидания.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_020",
+      "lemma": "koltuk numarası",
+      "pos": "tamlama",
+      "uz": "o‘rindiq raqami",
+      "ru": "номер места",
+      "exampleTr": "Pardon, biniş kartımdaki koltuk numarası pencere kenarı mı?",
+      "exampleUz": "Kechirasiz, minish talonimdagi o‘rindiq raqami deraza yonidami?",
+      "exampleRu": "Простите, номер места в моём посадочном талоне у окна?",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_021",
+      "lemma": "vagon",
+      "pos": "isim",
+      "uz": "vagon",
+      "ru": "вагон",
+      "exampleTr": "Bizim yerlerimiz dördüncü vagonda ve sessiz bölümde bulunuyor.",
+      "exampleUz": "Bizning joylarimiz to‘rtinchi vagonda va tinch bo‘limda joylashgan.",
+      "exampleRu": "Наши места находятся в четвёртом вагоне в тихой зоне.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_022",
+      "lemma": "gar",
+      "pos": "isim",
+      "uz": "temiryo‘l vokzali",
+      "ru": "железнодорожный вокзал",
+      "exampleTr": "Ankara Garı şehir merkezine çok yakın olduğu için ulaşım kolay.",
+      "exampleUz": "Anqara vokzali shahar markaziga juda yaqin bo‘lgani uchun qatnov oson.",
+      "exampleRu": "Вокзал Анкары находится очень близко к центру города, поэтому добираться легко.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_023",
+      "lemma": "hızlı tren",
+      "pos": "tamlama",
+      "uz": "tezyurar poyezd",
+      "ru": "скоростной поезд",
+      "exampleTr": "İstanbul ile Eskişehir arası hızlı trenle yaklaşık üç saat sürüyor.",
+      "exampleUz": "Istanbul va Eskishehir orasi tezyurar poyezd bilan taxminan uch soat davom etadi.",
+      "exampleRu": "Поездка на скоростном поезде между Стамбулом и Эскишехиром занимает около трёх часов.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_024",
+      "lemma": "hareket etmek",
+      "pos": "fiil",
+      "uz": "harakatlanmoq, jo‘nab ketmoq",
+      "ru": "отправляться, трогаться с места",
+      "exampleTr": "Konya treni iki numaralı perondan beş dakika sonra hareket edecektir.",
+      "exampleUz": "Ko‘nya poyezdi ikkinchi perrondan besh daqiqadan so‘ng jo‘naydi.",
+      "exampleRu": "Поезд до Коньи отправится со второй платформы через пять минут.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_025",
+      "lemma": "ertelenmek",
+      "pos": "fiil",
+      "uz": "kechiktirilmoq, boshqa vaqtga qoldirilmoq",
+      "ru": "откладываться, переноситься",
+      "exampleTr": "Yoğun sis nedeniyle sabahki bütün vapur seferleri ertelendi.",
+      "exampleUz": "Qalin tuman sababli ertalabki barcha parom reyslari kechiktirildi.",
+      "exampleRu": "Из-за густого тумана все утренние рейсы паромов были отложены.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_026",
+      "lemma": "emniyet kemeri",
+      "pos": "tamlama",
+      "uz": "xavfsizlik kamari",
+      "ru": "ремень безопасности",
+      "exampleTr": "Kalkış ve iniş sırasında emniyet kemerinizi bağlı tutunuz.",
+      "exampleUz": "Uchish va qo‘nish paytida xavfsizlik kamaringizni taqib o‘tiring.",
+      "exampleRu": "Во время взлёта и посадки держите ремень безопасности пристёгнутым.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_027",
+      "lemma": "kayıp eşya",
+      "pos": "tamlama",
+      "uz": "yo‘qolgan buyumlar (bo‘limi)",
+      "ru": "бюро находок, потерянные вещи",
+      "exampleTr": "Otobüste şemsiyemi unuttuğum için kayıp eşya bürosuna başvurdum.",
+      "exampleUz": "Avtobusda soyabonimni unutib qoldirganim uchun yo‘qolgan buyumlar bo‘limiga murojaat qildim.",
+      "exampleRu": "Так как я забыл зонт в автобусе, я обратился в бюро находок.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_028",
+      "lemma": "aktarmasız",
+      "pos": "sıfat",
+      "uz": "to‘g‘ridan-to‘g‘ri, almashuvsiz (reys)",
+      "ru": "прямой, без пересадок",
+      "exampleTr": "Yorulmamak için Taşkent'ten İstanbul'a aktarmasız bir uçuş seçtim.",
+      "exampleUz": "Charchamaslik uchun Toshkentdan Istanbulga to‘g‘ridan-to‘g‘ri reysni tanladim.",
+      "exampleRu": "Чтобы не устать, я выбрал прямой рейс из Ташкента в Стамбул.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_029",
+      "lemma": "yönelmek",
+      "pos": "fiil",
+      "uz": "yo‘nalmoq, tomon yurmoq",
+      "ru": "направляться, следовать (к чему-л.)",
+      "exampleTr": "Sayın yolcular, lütfen çıkış tabelalarını izleyerek bagaj bölümüne yöneliniz.",
+      "exampleUz": "Hurmatli yo‘lovchilar, iltimos, chiqish belgilariga qarab bagaj bo‘limiga yo‘nalingiz.",
+      "exampleRu": "Уважаемые пассажиры, пожалуйста, следуйте указателям выхода к зоне выдачи багажа.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_030",
+      "lemma": "görevli",
+      "pos": "isim",
+      "uz": "xodim, mas’ul xodim",
+      "ru": "сотрудник, дежурный, служитель",
+      "exampleTr": "Peronu bulamayınca istasyondaki görevliden yardım istedim.",
+      "exampleUz": "Perronni topa olmagach, bekatdagi xodimdan yordam so‘radim.",
+      "exampleRu": "Не найдя платформу, я попросил помощи у сотрудника станции.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_031",
+      "lemma": "muavin",
+      "pos": "isim",
+      "uz": "avtobus kuzatuvchisi (haydovchi yordamchisi)",
+      "ru": "помощник водителя, стюард в междугороднем автобусе",
+      "exampleTr": "Muavin yolculuk boyunca herkese çay, kahve ve kek ikram etti.",
+      "exampleUz": "Avtobus kuzatuvchisi safar davomida hammaga choy, qahva va keks tarqatdi.",
+      "exampleRu": "Стюард автобуса во время поездки угостил всех чаем, кофе и кексом.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_032",
+      "lemma": "emanet",
+      "pos": "isim",
+      "uz": "omonat, saqlash xonasi (bagaj saqlash)",
+      "ru": "камера хранения; вещь на сохранении",
+      "exampleTr": "Şehri rahat gezmek için büyük bavullarımızı gardaki emanet dolabına bıraktık.",
+      "exampleUz": "Shaharni bemalol aylanish uchun katta jomadonlarimizni vokzaldagi saqlash xonasiga qoldirdik.",
+      "exampleRu": "Чтобы спокойно погулять по городу, мы оставили большие чемоданы в камере хранения на вокзале.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_18_033",
+      "lemma": "güzergâh",
+      "pos": "isim",
+      "uz": "yo‘nalish, marshrut",
+      "ru": "маршрут, путь следования",
+      "exampleTr": "Bu otobüsün güzergâhı Bursa üzerinden İzmir'e kadar uzanıyor.",
+      "exampleUz": "Bu avtobusning yo‘nalishi Bursa orqali Izmirgacha cho‘ziladi.",
+      "exampleRu": "Маршрут этого автобуса проходит через Бурсу до самого Измира.",
+      "topic": "Aeroport, avtovokzal va temiryo‘l e’lonlari",
+      "cefrLevel": "A2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a2_18_1",
+      "front": "Anons",
+      "ipa": "[a-NONS]",
+      "partOfSpeech": "isim",
+      "backUz": "Ovozli e’lon / anons",
+      "backRu": "Объявление по громкой связи",
+      "example": "Terminaldeki anonsu dikkatle dinledim çünkü biniş kapımız değişti.",
+      "exampleUz": "Terminaldagi ovozli e’lonni diqqat bilan tingladim, chunki darvozamiz o‘zgardi.",
+      "exampleRu": "Я внимательно прослушал объявление в терминале, потому что наш выход сменился."
+    },
+    {
+      "id": "fc_tr_a2_18_2",
+      "front": "Biniş kapısı",
+      "ipa": "[bi-NİŞ ka-pı-SI]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Minish / uchish darvozasi",
+      "backRu": "Выход на посадку (гейт)",
+      "example": "Biniş kapısı kalkış saatinden yirmi dakika önce kapanır.",
+      "exampleUz": "Minish darvozasi uchish vaqtidan yigirma daqiqa oldin yopiladi.",
+      "exampleRu": "Выход на посадку закрывается за двадцать минут до времени вылета."
+    },
+    {
+      "id": "fc_tr_a2_18_3",
+      "front": "Son çağrı",
+      "ipa": "[son çaa-RI]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Oxirgi chaqiriq (last call)",
+      "backRu": "Последнее объявление на посадку",
+      "example": "Ankara uçağı için son çağrı yapılınca hemen kapıya koştuk.",
+      "exampleUz": "Anqara samolyoti uchun oxirgi chaqiriq berilgach, darhol darvozaga yugurdik.",
+      "exampleRu": "Когда объявили последнюю посадку на рейс в Анкару, мы сразу побежали к выходу."
+    },
+    {
+      "id": "fc_tr_a2_18_4",
+      "front": "Ertelenmek",
+      "ipa": "[er-te-len-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Kechiktirilmoq / keyinga qoldirilmoq",
+      "backRu": "Откладываться, переноситься",
+      "example": "Yoğun sis yüzünden sabahki uçuş kırk dakika ertelendi.",
+      "exampleUz": "Qalin tuman tufayli ertalabki parvoz qirq daqiqaga kechiktirildi.",
+      "exampleRu": "Из-за густого тумана утренний рейс задержали на сорок минут."
+    },
+    {
+      "id": "fc_tr_a2_18_5",
+      "front": "Aktarmasız",
+      "ipa": "[ak-tar-ma-SIZ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "To‘g‘ridan-to‘g‘ri / almashuvsiz",
+      "backRu": "Прямой, без пересадок",
+      "example": "Taşkent'ten İstanbul'a aktarmasız bir uçuş bulduğum için sevindim.",
+      "exampleUz": "Toshkentdan Istanbulga to‘g‘ridan-to‘g‘ri reys topganim uchun xursand bo‘ldim.",
+      "exampleRu": "Я обрадовался, что нашёл прямой рейс из Ташкента в Стамбул."
+    },
+    {
+      "id": "fc_tr_a2_18_6",
+      "front": "Muavin",
+      "ipa": "[mu-a-VİN]",
+      "partOfSpeech": "isim",
+      "backUz": "Avtobus kuzatuvchisi (haydovchi yordamchisi)",
+      "backRu": "Стюард в междугороднем автобусе",
+      "example": "Güler yüzlü muavin yolculuk boyunca herkese çay ve su dağıttı.",
+      "exampleUz": "Ochiq chehrali avtobus kuzatuvchisi safar davomida hammaga choy va suv tarqatdi.",
+      "exampleRu": "Приветливый стюард автобуса во время поездки раздал всем чай и воду."
+    },
+    {
+      "id": "fc_tr_a2_18_7",
+      "front": "Emanet",
+      "ipa": "[e-ma-NET]",
+      "partOfSpeech": "isim",
+      "backUz": "Yuk saqlash xonasi / omonat",
+      "backRu": "Камера хранения; вещь на сохранении",
+      "example": "Bavullarımızı Ankara Garı'ndaki emanet dolabına güvenle bıraktık.",
+      "exampleUz": "Jomadonlarimizni Anqara vokzalidagi saqlash shkafiga bemalol qoldirdik.",
+      "exampleRu": "Мы спокойно оставили чемоданы в камере хранения на вокзале Анкары."
+    },
+    {
+      "id": "fc_tr_a2_18_8",
+      "front": "Güzergâh",
+      "ipa": "[gü-zer-GÂH]",
+      "partOfSpeech": "isim",
+      "backUz": "Yo‘nalish / marshrut",
+      "backRu": "Маршрут, путь следования",
+      "example": "Bu otobüsün güzergâhı Eskişehir üzerinden Bursa'ya kadar gidiyor.",
+      "exampleUz": "Bu avtobusning yo‘nalishi Eskishehir orqali Bursagacha boradi.",
+      "exampleRu": "Маршрут этого автобуса проходит через Эскишехир до Бурсы."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a2_18_m1",
+      "skillDomain": "listening",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Görevli: Buyurun, size nasıl yardımcı olabilirim? İç hatlar uçuşunuzla ilgili bir sorunuz mu var?",
+        "Yolcu: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Aeroport xodimiga darvoza o‘zgarishi va kechikish haqida aniqlik kirituvchi eng tabiiy javobni tanlang:",
+      "textRu": "Выберите наиболее естественный ответ сотруднику аэропорта для уточнения выхода и задержки:",
+      "options": [
+        "Evet, az önceki anonsu tam duyamadım. İzmir uçağının biniş kapısı değişti mi ve kalkış saati ertelendi mi?",
+        "Hayır, vagonumu kayıp eşya bürosuna bağladım ve şimdi emniyet kemeri satın alıyorum.",
+        "Evet, pasaport kontrolünü emanet dolabında unuttum, muavin uçağı sürecek mi?",
+        "Hayır, aktarmasız koltuk numarası bekleme salonundan hareket etti, iniş yapabilir miyim?"
+      ],
+      "correctIndex": 0,
+      "explanation": "E’lonni to‘liq eshitmaganini aytib, minish darvozasi va uchish vaqti kechikkan-kechikmaganini so‘rash ham kontekstga, ham grammatikaga to‘liq mos.",
+      "explanationRu": "Сказать, что не расслышал объявление, и уточнить смену выхода («biniş kapısı») и задержку («ertelendi mi») — единственно верный и логичный ответ.",
+      "explanations": [
+        "To‘g‘ri! Barcha aeroport atamalari («anons», «biniş kapısı», «kalkış saati», «ertelenmek») tabiiy qo‘llangan.",
+        "Aeroportda vagon bo‘lmaydi, xavfsizlik kamari esa sotib olinmaydi.",
+        "Pasport nazoratini shkafda unutib bo‘lmaydi, «muavin» esa avtobus xodimidir (uchuvchi emas).",
+        "«aktarmasız koltuk numarası» va «iniş yapabilir miyim» (yo‘lovchi sifatida) mantiqsiz birikmalar."
+      ]
+    },
+    {
+      "id": "q_tr_a2_18_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Transport e’lonlarida ko‘p uchraydigan atamalarni aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте частые термины из транспортных объявлений с их переводом:",
+      "matchPairs": [
+        { "id": "p1", "left": "biniş kapısı", "right": "minish / uchish darvozasi" },
+        { "id": "p2", "left": "son çağrı", "right": "oxirgi chaqiriq" },
+        { "id": "p3", "left": "kayıp eşya", "right": "yo‘qolgan buyumlar bo‘limi" },
+        { "id": "p4", "left": "aktarmasız", "right": "to‘g‘ridan-to‘g‘ri (almashuvsiz)" }
+      ],
+      "explanation": "biniş kapısı = minish darvozasi, son çağrı = oxirgi chaqiriq, kayıp eşya = yo‘qolgan buyumlar bo‘limi, aktarmasız = almashuvsiz.",
+      "explanationRu": "biniş kapısı — выход на посадку, son çağrı — последняя посадка, kayıp eşya — бюро находок, aktarmasız — прямой."
+    },
+    {
+      "id": "q_tr_a2_18_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Bavullarımızı gardaki emanet dolabına bıraktık, sonra bindiğimiz otobüste güler yüzlü muavin bize çay ikram etti» gapining aniq o‘zbekcha ma’nosi qaysi?",
+      "textRu": "Какой перевод предложения «Bavullarımızı gardaki emanet dolabına bıraktık, sonra bindiğimiz otobüste güler yüzlü muavin bize çay ikram etti» верный?",
+      "options": [
+        "Jomadonlarimizni vokzal direktori muoviniga omonat qoldirdik, keyin avtobusda choy sotib oldik",
+        "Jomadonlarimizni vokzaldagi saqlash kamerasiga qoldirdik, so‘ng mingan avtobusimizda ochiq chehrali avtobus kuzatuvchisi bizga choy tortiq qildi",
+        "Jomadonlarimizni aeroportdagi xavfsizlik nazoratiga topshirdik, keyin poyezd haydovchisi bizga suv berdi",
+        "Jomadonlarimizni avtovokzal kutish zalida unutib qoldirdik, so‘ng rahbar o‘rinbosari choy ichdi"
+      ],
+      "correctIndex": 1,
+      "explanation": "«gar» = temiryo‘l vokzali, «emanet dolabı» = yuk saqlash shkafi/kamerasi, «muavin» = avtobus kuzatuvchisi (direktor o‘rinbosari emas!).",
+      "explanationRu": "«gar» — ж/д вокзал, «emanet dolabı» — камера хранения, «muavin» — стюард автобуса (а не замдиректора).",
+      "explanations": [
+        "Bu yalancı eş değer tuzog‘i: «muavin» direktor o‘rinbosari emas, «emanet dolabı» esa yuk saqlash shkafidir.",
+        "To‘g‘ri! «gar», «emanet dolabı» va «muavin» kontekstga mos aniq tarjima qilingan.",
+        "Gapda aeroport va xavfsizlik nazorati emas, temiryo‘l vokzali va avtobus haqida so‘z bormoqda.",
+        "Jomadonlar unutilmagan, ataylab saqlash kamerasiga qo‘yilgan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a2_18_reinf",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Sayın yolcular, 14.20 Konya hızlı treni on beş dakika gecikmeyle iki numaralı perondan hareket edecektir; lütfen el bagajlarınızı yanınızda tutunuz» e’lonidan qaysi xulosa aniq to‘g‘ri?",
+    "textRu": "Закрепление: какой вывод точно следует из объявления о скоростном поезде в Конью?",
+    "options": [
+      "Ko‘nya poyezdi 14.05 da birinchi perrondan jo‘naydi va qo‘l yuklarini saqlash xonasiga topshirish kerak",
+      "Ko‘nya tezyurar poyezdi 15 daqiqa kechikib, 2-perrondan 14.35 da jo‘naydi; yo‘lovchilar qo‘l yuklarini yonlarida saqlashlari lozim",
+      "Ko‘nya poyezdi butunlay bekor qilindi va yo‘lovchilar avtobus terminaliga yo‘nalishlari kerak",
+      "Ko‘nya poyezdi 14.20 da yetib keladi va yo‘lovchilar 2-lentadan bagaj olishlari kerak"
+    ],
+    "correctIndex": 1,
+    "explanation": "14.20 + 15 daqiqa kechikish = 14.35; «iki numaralı perondan hareket edecektir» = 2-perrondan jo‘naydi; «el bagajlarınızı yanınızda tutunuz» = qo‘l yuklaringizni yoningizda tutingiz.",
+    "explanationRu": "14:20 + 15 минут задержки = 14:35, отправление со 2-й платформы, ручную кладь просят держать при себе.",
+    "explanations": [
+      "«on beş dakika gecikmeyle» erta emas, kechroq (14.35) jo‘nashni bildiradi va perron raqami 2.",
+      "To‘g‘ri! Vaqt (14.35), perron (2) va rasmiy buyruq («yanınızda tutunuz») aniq tushunilgan.",
+      "E’londa bekor qilinish («iptal») yoki avtobusga o‘tish haqida hech narsa deyilmagan.",
+      "«hareket edecektir» yetib kelishni emas, jo‘nashni bildiradi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "muavin",
+      "turkishMeaningUz": "shaharlararo avtobus kuzatuvchisi (haydovchi yordamchisi)",
+      "turkishMeaningRu": "помощник водителя, стюард в междугороднем автобусе",
+      "uzbekLookalike": "muovin",
+      "uzbekMeaning": "rahbar o‘rinbosari, direktor muovini (TR: müdür yardımcısı)",
+      "exampleTr": "Otobüsteki muavin yolculuk boyunca herkese sıcak çay ve kek ikram etti."
+    },
+    {
+      "turkish": "emanet",
+      "turkishMeaningUz": "vokzal va avtovokzaldagi yuk saqlash xonasi / shkafi (omonat)",
+      "turkishMeaningRu": "камера хранения багажа на вокзале; вещь на сохранении",
+      "uzbekLookalike": "omonat",
+      "uzbekMeaning": "odatda ma’naviy omonat yoki bank omonati (vokzalda: yuk saqlash kamerasi)",
+      "exampleTr": "Şehri rahat dolaşmak için bavullarımızı gardaki emanet dolabına bıraktık."
+    }
+  ],
+  "coversAuditGaps": [
+    "Listening comprehension of real-world Turkish airport, high-speed railway (YHT/gar), and intercity bus terminal announcements",
+    "Official announcement grammar: polite imperative -(y)ınız/-(y)iniz and formal scheduled future -acaktır/-ecektir",
+    "Travel false friends and case government (kapıya yönelmek, perondan hareket etmek, muavin, emanet)"
+  ],
+  "culturalNoteUz": "Turkiyada shaharlararo avtobus safarlari juda rivojlangan: deyarli har bir avtobusda «muavin» deb ataladigan xodim bo‘ladi va safar davomida yo‘lovchilarga bepul choy, qahva, suv hamda keks tarqatadi. Tezyurar poyezdlar esa qisqacha YHT (Yüksek Hızlı Tren) deb yuritiladi va stansiyalarda bagajni vaqtincha qoldirish uchun «emanet dolabı» mavjud.",
+  "culturalNoteRu": "В Турции прекрасно развиты междугородние автобусные перевозки: почти на каждом рейсе работает «muavin» (стюард), который бесплатно угощает пассажиров чаем, водой и закусками. Скоростные поезда называют YHT (Yüksek Hızlı Tren), а на вокзалах удобно пользоваться камерами хранения «emanet dolabı».",
+  "reviewStatus": "published"
+}

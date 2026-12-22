@@ -1,0 +1,287 @@
+{
+  "moduleId": "tr_a1_c",
+  "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
+  "auditedAt": "2026-12-19",
+  "humanReviewStatus": "pending",
+  "humanReviewNote": "Independent AI editorial pass complete; native Turkish human linguist sign-off remains pending.",
+  "totalLessonsAudited": 8,
+  "totalFindingsFixed": 38,
+  "lessons": {
+    "lesson_tr_a1_15": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 6,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "vocabBank[5,15,16].exampleTr/Uz/Ru",
+          "issue": "CEFR A1 grammar purity leaks in vocabBank examples: B1 impotential «uyuyamıyorum», A2/B1 past participle «Uyandıktan sonra», and A2/B1 adverbial «yatmadan önce».",
+          "fix": "Rewrote all three examples to pure A1 present continuous, «-mak istemek», and «-dan önce» («erken yatmak istiyorum», «kahvaltıdan önce», «gece uykudan önce») with aligned UZ/RU translations and synced vocab/tr_a1_c.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[21,25].exampleTr/Uz/Ru",
+          "issue": "Unnatural Turkish collocation «sıcak bir çorba için yemek yapıyorum» and bare plural object «yeni Türkçe kelimeler tekrar ediyorum».",
+          "fix": "Revised to idiomatic «ailem için sıcak bir yemek yapıyorum» and «yeni Türkçe kelimeleri tekrar ediyorum» with aligned UZ/RU translations and synced vocab/tr_a1_c.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.pronunciationGuide, carousel[0,4].pronunciation, flashcards[2,4].ipa",
+          "issue": "Turkish word-stress errors: «son-RA» (initial-stressed «SON-ra»), «ön-CE» (initial-stressed «ÖN-ce»), «iç-Mİ-yo-rum» (pre-stressed negative «İÇ-mi-yo-rum»), «na-Dİ-ren» («NA-di-ren»), and misleading caps «hiç iç-Mİ-yorum».",
+          "fix": "Corrected all phonetic stress markers to «SON-ra», «ÖN-ce», «İÇ-mi-yo-rum», and «NA-di-ren», and formatted carousel[4].pronunciation cleanly as «kahvaltı-dan sonra  ·  hiç iç-mi-yorum (inkor: -mi-)»."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[4].tr, dialogueLines[4].uz, dialogueLines[4].ru",
+          "issue": "Interrogative comma splice joining two separate questions («nerede yiyorsun, dışarıda sık sık yemek yiyor musun?»).",
+          "fix": "Split into two properly punctuated questions with «?» across TR, UZ, and RU."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[5].tr, dialogueLines[5].uz, listeningQuestion.explanations[3]",
+          "issue": "Slightly calqued Turkish «ofis arkadaşlarımla» instead of standard «iş arkadaşlarımla».",
+          "fix": "Changed to «iş arkadaşlarımla» and aligned Uzbek phrasing («hamkasblarim», «ishxona oshxonasida»)."
+        },
+        {
+          "severity": "minor",
+          "field": "carousel[5].wrongUzbekTransfer",
+          "issue": "Meta-commentary («yani dünkü gün gece») was mixed inside the learner error sentence.",
+          "fix": "Refined to a clear, self-evident A1 false-friend error «Gece hava çok güneşli, bugün ise yağmurlu! (❌ «Kecha» uchun «gece» emas, «dün» kerak!)»."
+        }
+      ]
+    },
+    "lesson_tr_a1_16": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 3,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "vocabBank[2,6,9,14,15,18,19,21,24,25].exampleTr/Uz/Ru",
+          "issue": "Ten CEFR A2/B1 grammar leaks in A1 vocabBank examples: optatives («deneyeyim», «deneyelim»), past «-dı» («oldu», «seçti»), participle («geldiği için»), «-ken» («giderken»), «-madan» («almadan önce»), aorist («istersiniz»), ability modal («yapabilirsiniz»), and passive/reflexive stems («bulunuyor», «görünüyor»).",
+          "fix": "Rewrote all ten examples using strict A1 present continuous, «-mak istemek», and nominal predicates with aligned UZ/RU translations and synced vocab/tr_a1_c.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.pronunciationGuide, carousel[0].pronunciation",
+          "issue": "Turkish stress notation errors on pre-stressing «-yor» («is-ti-YO-rum», «gi-yi-YOR-su-nuz») and initial-stressed «nerede» («ne-re-DE»).",
+          "fix": "Corrected to «is-Tİ-yo-rum», «gi-Yİ-yor-su-nuz», and «NE-re-de»."
+        },
+        {
+          "severity": "minor",
+          "field": "carousel[4].wrongUzbekTransfer, carousel[4].naturalTurkish",
+          "issue": "Labeled colloquial Turkish «Bu kazak kaç para?» as an Uzbek transfer error instead of isolating the Uzbek locative «-da» transfer on payment methods.",
+          "fix": "Refocused the contrast cleanly on «Ben bu kazağı kredi kartında ödüyorum, kardeşim ise nakitte ödüyor. (❌)» vs. «kredi kartıyla ... nakit ödüyor.»."
+        }
+      ]
+    },
+    "lesson_tr_a1_17": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 4,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "vocabBank[6,7,10,12,15,19,20].exampleTr/Uz/Ru",
+          "issue": "Seven CEFR A2/B1 grammar leaks in vocabBank: «-ıp» converbs («oturup» ×2), «-ın-» stem («bulunuyor»), past «-dı» («gördük»), «-dığı» participle («olduğum için»), passive-stative adjective («serili»), and 3rd-person optative purpose clause («aydınlatsın diye»).",
+          "fix": "Rewrote all seven examples to pure A1 present continuous and «var»/nominal predicates with aligned UZ/RU translations and synced vocab/tr_a1_c.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "masteryQuestions[0] (q_tr_a1_17_m1)",
+          "issue": "TDK punctuation error (comma before «çünkü» in options 0–1) and slightly calqued prompt «Çalışma masasını nerede görmek istiyorsunuz?».",
+          "fix": "Removed commas before «çünkü» per TDK Yazım Kılavuzu and revised the landlord prompt to natural A1 «Çalışma masası sizce nerede güzel duruyor?»."
+        },
+        {
+          "severity": "moderate",
+          "field": "reading.passageTr",
+          "issue": "Unnatural Turkish verb «duruyor» used for a supermarket building («büyük bir market duruyor») and table-less kitchen listing («buzdolabı ve dört sandalye duruyor»).",
+          "fix": "Revised to idiomatic «apartmanın tam karşısında ise büyük bir market var» and «Mutfakta yeni bir buzdolabı, yemek masası ve dört sandalye var.»."
+        },
+        {
+          "severity": "minor",
+          "field": "carousel[2,3].pronunciation",
+          "issue": "Incorrect Turkish stress notation on non-final-stressed loanwords: «ban-YO», «san-dal-YE», and «pen-ce-RE».",
+          "fix": "Corrected to «BAN-yo», «san-DAL-ye», and «PEN-ce-re»."
+        }
+      ]
+    },
+    "lesson_tr_a1_18": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "vocabBank[3,13,14,19,20,21,22,27].exampleTr/Uz/Ru",
+          "issue": "Eight CEFR A2/B1 leaks in vocabBank: «-ınca» adverbials («çıkınca», «inince», «gelince»), optatives («yürüyelim», «haberleşelim»), passive participle («yapılan»), «-dığı» participles («olduğu için» ×2), «-ken» («Yürürken»), «-arak» («konuşarak»), and «-madan» («buluşmadan»).",
+          "fix": "Rewrote all eight examples to strict A1 present continuous, imperative, and «bu yüzden» clauses with aligned UZ/RU translations and synced vocab/tr_a1_c.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.pronunciationGuide",
+          "issue": "Incorrect Turkish «-yor» stress notation («gi-di-YO-rum», «ya-pı-YO-rum» instead of pre-stressed «gi-Dİ-yo-rum», «ya-PI-yo-rum»).",
+          "fix": "Corrected stress notation to «gi-Dİ-yo-rum» and «ya-PI-yo-rum»."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[7].tr, vocabBank[11].exampleTr, flashcards[3].example",
+          "issue": "TDK proper-noun capitalization and apostrophe omission on named pier («Beşiktaş iskelesinden»).",
+          "fix": "Standardized to «Beşiktaş İskelesi'nden» across dialogue, flashcard, and vocabBank and synced vocab/tr_a1_c.json."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[2].tr/uz/ru, vocabBank[0].exampleTr/Uz/Ru",
+          "issue": "Interrogative comma splices («kiminle gidiyorsun, yalnız mısın?», «neyle gidiyorsun, metroyla mı otobüsle mi?»).",
+          "fix": "Separated each independent question with «?» across TR/UZ/RU and synced vocab/tr_a1_c.json."
+        },
+        {
+          "severity": "minor",
+          "field": "writing.freePrompt.explanation, writing.freePrompt.explanationRu",
+          "issue": "Inaccurate word-count statement: claimed 48 words while sampleResponse actually has 45 words.",
+          "fix": "Updated both Uzbek and Russian explanations to 45 words."
+        }
+      ]
+    },
+    "lesson_tr_a1_19": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 6,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "vocabBank[1,3,5,8,10,12,13,14,15,17,22,24].exampleTr/Uz/Ru",
+          "issue": "Twelve CEFR A2/B1 leaks in vocabBank: past «-dı» («geldi», «baktık»), passive («açılıyor», «yapılıyor»), «-arak/-erek» («ederek», «olarak» ×4), «-(y)abil-» modals («görebilir miyim», «seçebilirsiniz», «alabilir miyiz»), aorists («alırsınız», «getirir misiniz»), and participles («yazdığına», «gelecek»).",
+          "fix": "Rewrote all twelve examples to strict A1 present continuous, «-mak istemek», imperative, and nominal predicates with aligned UZ/RU translations and synced vocab/tr_a1_c.json."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[2].exampleTr/Uz/Ru",
+          "issue": "Awkward double «kadar» and implausible museum closing hour («pazar gününe kadar saat dokuza kadar açık»).",
+          "fix": "Revised to «Müze salıdan pazara her gün saat 09.00–17.00 arasında açık.» with aligned UZ/RU translations and synced vocab/tr_a1_c.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.pronunciationGuide, carousel[1].pronunciation",
+          "issue": "Turkish stress notation errors: «mer-ha-BA» (initial-stressed «MER-ha-ba»), «sa-la-TA» (penultimate-stressed «sa-LA-ta»), and «is-ti-YO-rum» (pre-stressed «is-Tİ-yo-rum»).",
+          "fix": "Corrected to «MER-ha-ba», «sa-LA-ta», and «is-Tİ-yo-rum»."
+        },
+        {
+          "severity": "moderate",
+          "field": "uzbekTrap.question (q_tr_a1_19_trap)",
+          "issue": "Artificial made-up error «ücretli değil ücretsizsiz» in sentenceWithError did not reflect realistic Uzbek L1 learner transfer.",
+          "fix": "Replaced with authentic vowel-harmony learner mistake «ücretsız» alongside «çorbası yiyorum» and updated UZ/RU explanations."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[5,7].tr/uz/ru",
+          "issue": "Embedded notice quotes lacked framing punctuation («duyuruda ... var yazıyor», «tabloda ... yazıyor»).",
+          "fix": "Smoothed to natural Turkish «duyuruda şöyle yazıyor: ...» and «panodaki tabloda şöyle yazıyor: ...» with aligned UZ/RU."
+        },
+        {
+          "severity": "minor",
+          "field": "culturalNoteUz",
+          "issue": "Untranslated Turkish hybrid word «Yemekdan» leaked into Uzbek prose.",
+          "fix": "Corrected to standard Uzbek «Ovqatdan keyin»."
+        }
+      ]
+    },
+    "lesson_tr_a1_20": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 4,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "vocabBank[1,2,4,7,8,10,13,16,18,21,22,23].exampleTr/Uz/Ru",
+          "issue": "Twelve CEFR A2/B1 leaks in vocabBank: past «-dı» («dağıttık», «aldım», «sipariş ettik», «donattık», «aldın»), participles («gelecek», «geçen», «evlenen», «sevdiklerinizle»), reflexive «toplanıyor», and nominalized «-me» clauses («getirmesini», «geçirmeniz dileğiyle»).",
+          "fix": "Rewrote all twelve examples to pure A1 present continuous and fixed A1 greeting formulas with aligned UZ/RU translations and synced vocab/tr_a1_c.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.pronunciationGuide, carousel[0,1,5].pronunciation, flashcards[1].ipa",
+          "issue": "Turkish stress and silent-ğ inconsistencies: «di-li-YO-rum», «e-di-YO-rum», «ca-NIM», «pas-TA», and «do-DUN / sa-LIK» (conflicting with speaking.tipsUz[0] «[saa-LIK], [doo-DUN]»).",
+          "fix": "Corrected to «di-Lİ-yo-rum», «e-Dİ-yo-rum», «CA-nım», «PAS-ta», «doo-DUN», and «saa-LIK»."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.roleplayPromptTr/Uz/Ru, masteryQuestions[0] (q_tr_a1_20_m1)",
+          "issue": "Unnatural collocation «tebrik mesajı söylüyorsun» and unparallel noun+adjective phrasing «sağlık ve mutlu nice yıllara!».",
+          "fix": "Revised roleplayPrompt to idiomatic «Beni nasıl tebrik ediyorsun ve bana neler diliyorsun?» (syncing UZ/RU) and corrected q_tr_a1_20_m1 option 0 to «sağlıklı ve mutlu nice yıllara!»."
+        },
+        {
+          "severity": "minor",
+          "field": "writing.freePrompt.explanation, writing.freePrompt.explanationRu",
+          "issue": "Inaccurate word-count statement: claimed 54 words while sampleResponse actually has 52 words.",
+          "fix": "Updated both Uzbek and Russian explanations to 52 words."
+        }
+      ]
+    },
+    "lesson_tr_a1_21": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "grammarLab.harmonyType",
+          "issue": "Invalid schema enum value «2-way + 4-way» outside Lesson.ts union ('2-way' | '4-way' | 'consonant_mutation' | 'syntax'), breaking Web/TypeScript typing and UI badge matching.",
+          "fix": "Standardized harmonyType to «4-way» (matching lesson_tr_a1_15's identical -ma/-me + -yor chain)."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[1,4,10,12,15,16,22,23,25,26].exampleTr/Uz/Ru",
+          "issue": "Ten CEFR A2/B1 leaks in vocabBank: «-dığı» participle («sevdiğin» + question comma splice), «-ken» («içerken», «giderken», «ederken»), «-ınca» («olunca»), «-ıp» («yazılıp», «kurup»), «-madan» («uyumadan»), «-erek» («içerek»), and passive participle («yapılan»).",
+          "fix": "Rewrote all ten examples to strict A1 present continuous, «-mak istemek», «-mayı sevmek», and «-maktan hoşlanmak» with aligned UZ/RU translations and synced vocab/tr_a1_c.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "reading.passageTr, reading.question.explanation, reading.question.explanationRu",
+          "issue": "TDK punctuation error: comma placed before conjunction «ama» («pek hoşlanmıyor, ama»).",
+          "fix": "Removed comma before «ama» in reading.passageTr and aligned verbatim citations in both UZ and RU explanations."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.pronunciationGuide, carousel[0,1,2,3].pronunciation",
+          "issue": "Incorrect Turkish «-yor» stress markers («se-vi-YO-rum/ruz», «is-ti-YO-rum/ruz», «hoş-la-nı-YO-rum», «e-di-YO-rum») and literal «ğ» in «fo-toğ-RAF».",
+          "fix": "Corrected all pre-stressed «-yor» markers («se-Vİ-yo-rum/ruz», «is-Tİ-yo-rum/ruz», «hoş-la-NI-yo-rum», «e-Dİ-yo-rum») and soft «ğ» («fo-too-RAF»)."
+        },
+        {
+          "severity": "minor",
+          "field": "reinforcement.explanations[0] (q_tr_a1_21_reinf)",
+          "issue": "Distractor 0 explanation mentioned only the missing «-ten» on «beklemek», overlooking the first error («yüzmeyi istiyorum» instead of «yüzmek istiyorum»).",
+          "fix": "Expanded explanations[0] to address both «istemek → yüzmek» and «nefret ediyorum → beklemekten»."
+        }
+      ]
+    },
+    "lesson_tr_a1_22": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "grammarLab.harmonyType",
+          "issue": "Invalid schema enum value «2-way + 4-way» outside Lesson.ts union ('2-way' | '4-way' | 'consonant_mutation' | 'syntax'), breaking Web/TypeScript typing and UI badge matching.",
+          "fix": "Standardized harmonyType to «4-way» (consistent with lesson_tr_a1_16 and lesson_tr_a1_19)."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[1,5,7,8,9,10,13,19,20,21,22,23,24,26].exampleTr/Uz/Ru",
+          "issue": "Fourteen CEFR A2/B1 leaks in vocabBank: «-(y)abil-» modals (×7), impotential «açamıyorum», conditionals («olursa», «varsa»), past «kayboldum», passive/reflexive («temizleniyor», «görünüyor»), «-ip» («gelip»), «-arak» («olarak»), and «-dığı» («olduğu için»).",
+          "fix": "Rewrote all fourteen examples to pure A1 imperatives, «-mak istemek», «var/yok», and present continuous with aligned UZ/RU translations and synced vocab/tr_a1_c.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.targetPhrase",
+          "issue": "TDK punctuation error: semicolon placed before conjunction «ama» («rezervasyon var; ama»).",
+          "fix": "Removed semicolon before «ama» per TDK Yazım Kılavuzu."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[6].tr, dialogueLines[6].uz, dialogueLines[6].ru",
+          "issue": "Unidiomatic Turkish intensifier «Çok kusura bakmayın!».",
+          "fix": "Revised to authentic polite A1 Turkish «Kusura bakmayın lütfen!» with aligned UZ and RU translations."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.pronunciationGuide, carousel[2,3].pronunciation, flashcards[7].ipa",
+          "issue": "Turkish stress and soft-ğ notation errors: «mer-ha-BA», «a-MA», «kli-MA», «lüt-FEN», «şif-RE», unshifted imperative stress «e-DİN» and «de-ğiş-ti-RİN», and literal «ğ» in «de-ğiş-tir-MEK».",
+          "fix": "Corrected to «MER-ha-ba», «A-ma», «KLİ-ma», «LÜT-fen», «ŞİF-re», pre-stressed imperatives «E-din» and «de-yiş-Tİ-rin», and «de-yiş-tir-MEK»."
+        }
+      ]
+    }
+  }
+}

@@ -23,6 +23,24 @@ import {
   ENGLISH_B1_ROADMAP_NODES,
 } from '@/data/datasources/english/b1';
 import {
+  ENGLISH_B2_CURRICULUM,
+  ENGLISH_B2_LESSONS,
+  ENGLISH_B2_QUESTIONS,
+  ENGLISH_B2_ROADMAP_NODES,
+} from '@/data/datasources/english/b2';
+import {
+  ENGLISH_C1_CURRICULUM,
+  ENGLISH_C1_LESSONS,
+  ENGLISH_C1_QUESTIONS,
+  ENGLISH_C1_ROADMAP_NODES,
+} from '@/data/datasources/english/c1';
+import {
+  ENGLISH_C2_CURRICULUM,
+  ENGLISH_C2_LESSONS,
+  ENGLISH_C2_QUESTIONS,
+  ENGLISH_C2_ROADMAP_NODES,
+} from '@/data/datasources/english/c2';
+import {
   ENGLISH_CEFR_DISCLAIMERS,
   ENGLISH_CEFR_LEVELS,
   ENGLISH_CEFR_LEVEL_ORDER,
@@ -34,6 +52,9 @@ import {
   ENGLISH_A2_FLASHCARDS,
   ENGLISH_ALL_FLASHCARDS,
   ENGLISH_B1_FLASHCARDS,
+  ENGLISH_B2_FLASHCARDS,
+  ENGLISH_C1_FLASHCARDS,
+  ENGLISH_C2_FLASHCARDS,
 } from '@/data/datasources/english/flashcards';
 import {
   ENGLISH_ALL_LESSONS,
@@ -2157,11 +2178,17 @@ const canonicalSkeleton = readJson<CanonicalCefrSkeleton>('content/english/cefr-
 const canonicalA1 = readJson<CanonicalLevelCurriculum>('content/english/a1-curriculum.json');
 const canonicalA2 = readJson<CanonicalLevelCurriculum>('content/english/a2-curriculum.json');
 const canonicalB1 = readJson<CanonicalLevelCurriculum>('content/english/b1-curriculum.json');
+const canonicalB2 = readJson<CanonicalLevelCurriculum>('content/english/b2-curriculum.json');
+const canonicalC1 = readJson<CanonicalLevelCurriculum>('content/english/c1-curriculum.json');
+const canonicalC2 = readJson<CanonicalLevelCurriculum>('content/english/c2-curriculum.json');
 const canonicalPlacement = readJson<CanonicalPlacementDocument>('content/english/placement-questions.json');
 const canonicalStarterMedia = readJson<CanonicalMediaManifest>('content/english/starter-media.json');
 const canonicalA1Media = readJson<CanonicalMediaManifest>('content/english/a1-media.json');
 const canonicalA2Media = readJson<CanonicalMediaManifest>('content/english/a2-media.json');
 const canonicalB1Media = readJson<CanonicalMediaManifest>('content/english/b1-media.json');
+const canonicalB2Media = readJson<CanonicalMediaManifest>('content/english/b2-media.json');
+const canonicalC1Media = readJson<CanonicalMediaManifest>('content/english/c1-media.json');
+const canonicalC2Media = readJson<CanonicalMediaManifest>('content/english/c2-media.json');
 const canonicalPlacementMedia = readJson<CanonicalMediaManifest>('content/english/placement-media.json');
 
 const dartParser = new DartDatasourceParser();
@@ -2172,6 +2199,12 @@ dartParser.parseFile('mobile/lib/data/datasources/english/a2_lessons_data.dart')
 dartParser.parseFile('mobile/lib/data/datasources/english/a2_roadmap_data.dart');
 dartParser.parseFile('mobile/lib/data/datasources/english/b1_lessons_data.dart');
 dartParser.parseFile('mobile/lib/data/datasources/english/b1_roadmap_data.dart');
+dartParser.parseFile('mobile/lib/data/datasources/english/b2_lessons_data.dart');
+dartParser.parseFile('mobile/lib/data/datasources/english/b2_roadmap_data.dart');
+dartParser.parseFile('mobile/lib/data/datasources/english/c1_lessons_data.dart');
+dartParser.parseFile('mobile/lib/data/datasources/english/c1_roadmap_data.dart');
+dartParser.parseFile('mobile/lib/data/datasources/english/c2_lessons_data.dart');
+dartParser.parseFile('mobile/lib/data/datasources/english/c2_roadmap_data.dart');
 dartParser.parseFile('mobile/lib/data/datasources/english/placement_questions_data.dart');
 dartParser.parseFile('mobile/lib/data/datasources/questions_data.dart');
 dartParser.parseFile('mobile/lib/data/datasources/starter_lessons_data.dart');
@@ -2284,7 +2317,7 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
     expect(totalModules).toBe(22);
     expect(totalUnits).toBe(22);
 
-    // Cross-check A1, A2, and B1 skeletons against a1/a2/b1-curriculum.json
+    // Cross-check all 6 CEFR skeletons against {a1..c2}-curriculum.json
     const levelSkeletonPairs: Array<{
       skel: CanonicalCefrSkeleton['levels'][number];
       canon: CanonicalLevelCurriculum;
@@ -2293,6 +2326,9 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
       { skel: canonicalSkeleton.levels[0], canon: canonicalA1, exactOrder: false },
       { skel: canonicalSkeleton.levels[1], canon: canonicalA2, exactOrder: true },
       { skel: canonicalSkeleton.levels[2], canon: canonicalB1, exactOrder: true },
+      { skel: canonicalSkeleton.levels[3], canon: canonicalB2, exactOrder: true },
+      { skel: canonicalSkeleton.levels[4], canon: canonicalC1, exactOrder: true },
+      { skel: canonicalSkeleton.levels[5], canon: canonicalC2, exactOrder: true },
     ];
 
     for (const { skel, canon, exactOrder } of levelSkeletonPairs) {
@@ -2329,10 +2365,13 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
     }
   });
 
-  it('enforces course_eng_01 combined A1+A2+B1 lesson IDs (length 33, listening_01 first), skills, and starter/foundation IDs', () => {
+  it('enforces course_eng_01 combined A1-C2 lesson IDs (length 53, listening_01 first), skills, and starter/foundation IDs', () => {
     expect(ENGLISH_A1_CURRICULUM).toEqual(canonicalA1);
     expect(ENGLISH_A2_CURRICULUM).toEqual(canonicalA2);
     expect(ENGLISH_B1_CURRICULUM).toEqual(canonicalB1);
+    expect(ENGLISH_B2_CURRICULUM).toEqual(canonicalB2);
+    expect(ENGLISH_C1_CURRICULUM).toEqual(canonicalC1);
+    expect(ENGLISH_C2_CURRICULUM).toEqual(canonicalC2);
 
     const webCourse = SEED_COURSES.find((c) => c.id === 'course_eng_01');
     expect(webCourse).toBeDefined();
@@ -2350,21 +2389,34 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
     expect(canonicalA1.lessonsOrder).toHaveLength(17);
     expect(canonicalA2.lessonsOrder).toHaveLength(8);
     expect(canonicalB1.lessonsOrder).toHaveLength(8);
+    expect(canonicalB2.lessonsOrder).toHaveLength(8);
+    expect(canonicalC1.lessonsOrder).toHaveLength(6);
+    expect(canonicalC2.lessonsOrder).toHaveLength(6);
 
     const expectedAllLessonsOrder = [
       ...canonicalA1.lessonsOrder,
       ...canonicalA2.lessonsOrder,
       ...canonicalB1.lessonsOrder,
+      ...canonicalB2.lessonsOrder,
+      ...canonicalC1.lessonsOrder,
+      ...canonicalC2.lessonsOrder,
     ];
-    expect(expectedAllLessonsOrder).toHaveLength(33);
-    expect(new Set(expectedAllLessonsOrder).size).toBe(33);
+    expect(expectedAllLessonsOrder).toHaveLength(53);
+    expect(new Set(expectedAllLessonsOrder).size).toBe(53);
     expect(expectedAllLessonsOrder[0]).toBe('lesson_eng_listening_01');
 
     expect(ENGLISH_ALL_LESSONS_ORDER).toEqual(expectedAllLessonsOrder);
     expect(webCourse.lessons).toEqual(expectedAllLessonsOrder);
     expect(asStrList(dartCourse.lessons)).toEqual(expectedAllLessonsOrder);
 
-    for (const canonLevel of [canonicalA1, canonicalA2, canonicalB1]) {
+    for (const canonLevel of [
+      canonicalA1,
+      canonicalA2,
+      canonicalB1,
+      canonicalB2,
+      canonicalC1,
+      canonicalC2,
+    ]) {
       expect(webCourse.skills).toEqual(canonLevel.skills);
       expect(asStrList(dartCourse.skills)).toEqual(canonLevel.skills);
 
@@ -2376,30 +2428,59 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
     }
   });
 
-  it('enforces 1:1 parity across all 31 A1+A2+B1 roadmap nodes (order 1..31) & chains on Canonical JSON, Web, and Flutter', () => {
+  it('enforces 1:1 parity across all 51 A1-C2 roadmap nodes (order 1..51) & chains on Canonical JSON, Web, and Flutter', () => {
     const canonA1Nodes = canonicalA1.roadmapNodes.map(normalizeJsonOrWebNode);
     const canonA2Nodes = canonicalA2.roadmapNodes.map(normalizeJsonOrWebNode);
     const canonB1Nodes = canonicalB1.roadmapNodes.map(normalizeJsonOrWebNode);
-    const canonAllNodes = [...canonA1Nodes, ...canonA2Nodes, ...canonB1Nodes];
+    const canonB2Nodes = canonicalB2.roadmapNodes.map(normalizeJsonOrWebNode);
+    const canonC1Nodes = canonicalC1.roadmapNodes.map(normalizeJsonOrWebNode);
+    const canonC2Nodes = canonicalC2.roadmapNodes.map(normalizeJsonOrWebNode);
+    const canonAllNodes = [
+      ...canonA1Nodes,
+      ...canonA2Nodes,
+      ...canonB1Nodes,
+      ...canonB2Nodes,
+      ...canonC1Nodes,
+      ...canonC2Nodes,
+    ];
 
     const webA1Nodes = ENGLISH_A1_ROADMAP_NODES.map(normalizeJsonOrWebNode);
     const webA2Nodes = ENGLISH_A2_ROADMAP_NODES.map(normalizeJsonOrWebNode);
     const webB1Nodes = ENGLISH_B1_ROADMAP_NODES.map(normalizeJsonOrWebNode);
+    const webB2Nodes = ENGLISH_B2_ROADMAP_NODES.map(normalizeJsonOrWebNode);
+    const webC1Nodes = ENGLISH_C1_ROADMAP_NODES.map(normalizeJsonOrWebNode);
+    const webC2Nodes = ENGLISH_C2_ROADMAP_NODES.map(normalizeJsonOrWebNode);
     const webAllNodes = ENGLISH_ALL_ROADMAP_NODES.map(normalizeJsonOrWebNode);
     const webSeedNodes = (SEED_ROADMAP_NODES.course_eng_01 ?? []).map(normalizeJsonOrWebNode);
 
     const dartA1Raw = dartParser.get('a1RoadmapNodes');
     const dartA2Raw = dartParser.get('a2RoadmapNodes');
     const dartB1Raw = dartParser.get('b1RoadmapNodes');
+    const dartB2Raw = dartParser.get('b2RoadmapNodes');
+    const dartC1Raw = dartParser.get('c1RoadmapNodes');
+    const dartC2Raw = dartParser.get('c2RoadmapNodes');
     expect(Array.isArray(dartA1Raw)).toBe(true);
     expect(Array.isArray(dartA2Raw)).toBe(true);
     expect(Array.isArray(dartB1Raw)).toBe(true);
-    if (!Array.isArray(dartA1Raw) || !Array.isArray(dartA2Raw) || !Array.isArray(dartB1Raw)) {
+    expect(Array.isArray(dartB2Raw)).toBe(true);
+    expect(Array.isArray(dartC1Raw)).toBe(true);
+    expect(Array.isArray(dartC2Raw)).toBe(true);
+    if (
+      !Array.isArray(dartA1Raw) ||
+      !Array.isArray(dartA2Raw) ||
+      !Array.isArray(dartB1Raw) ||
+      !Array.isArray(dartB2Raw) ||
+      !Array.isArray(dartC1Raw) ||
+      !Array.isArray(dartC2Raw)
+    ) {
       return;
     }
     const dartA1Nodes = dartA1Raw.map(normalizeDartNode);
     const dartA2Nodes = dartA2Raw.map(normalizeDartNode);
     const dartB1Nodes = dartB1Raw.map(normalizeDartNode);
+    const dartB2Nodes = dartB2Raw.map(normalizeDartNode);
+    const dartC1Nodes = dartC1Raw.map(normalizeDartNode);
+    const dartC2Nodes = dartC2Raw.map(normalizeDartNode);
 
     const dartSeedMap = asObj(dartParser.get('seedRoadmapNodes'), 'seedRoadmapNodes');
     const dartSeedEngRaw = dartSeedMap.course_eng_01;
@@ -2410,20 +2491,29 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
     expect(canonA1Nodes).toHaveLength(15);
     expect(canonA2Nodes).toHaveLength(8);
     expect(canonB1Nodes).toHaveLength(8);
-    expect(canonAllNodes).toHaveLength(31);
+    expect(canonB2Nodes).toHaveLength(8);
+    expect(canonC1Nodes).toHaveLength(6);
+    expect(canonC2Nodes).toHaveLength(6);
+    expect(canonAllNodes).toHaveLength(51);
     expect(canonAllNodes.map((n) => n.order)).toEqual(
-      Array.from({ length: 31 }, (_, i) => i + 1),
+      Array.from({ length: 51 }, (_, i) => i + 1),
     );
 
     expect(webA1Nodes).toEqual(canonA1Nodes);
     expect(webA2Nodes).toEqual(canonA2Nodes);
     expect(webB1Nodes).toEqual(canonB1Nodes);
+    expect(webB2Nodes).toEqual(canonB2Nodes);
+    expect(webC1Nodes).toEqual(canonC1Nodes);
+    expect(webC2Nodes).toEqual(canonC2Nodes);
     expect(webAllNodes).toEqual(canonAllNodes);
     expect(webSeedNodes).toEqual(canonAllNodes);
 
     expect(dartA1Nodes).toEqual(canonA1Nodes);
     expect(dartA2Nodes).toEqual(canonA2Nodes);
     expect(dartB1Nodes).toEqual(canonB1Nodes);
+    expect(dartB2Nodes).toEqual(canonB2Nodes);
+    expect(dartC1Nodes).toEqual(canonC1Nodes);
+    expect(dartC2Nodes).toEqual(canonC2Nodes);
     expect(dartSeedNodes).toEqual(canonAllNodes);
 
     // Cross-level chains & exit node IDs match cefr-skeleton.json
@@ -2438,10 +2528,29 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
     expect(canonB1Nodes[canonB1Nodes.length - 1].id).toBe(
       canonicalSkeleton.levels[2].exitAssessmentNodeId,
     );
+    expect(canonB2Nodes[0].prerequisites).toEqual(['node_eng_b1_exit']);
+    expect(canonB2Nodes[canonB2Nodes.length - 1].id).toBe(
+      canonicalSkeleton.levels[3].exitAssessmentNodeId,
+    );
+    expect(canonC1Nodes[0].prerequisites).toEqual(['node_eng_b2_exit']);
+    expect(canonC1Nodes[canonC1Nodes.length - 1].id).toBe(
+      canonicalSkeleton.levels[4].exitAssessmentNodeId,
+    );
+    expect(canonC2Nodes[0].prerequisites).toEqual(['node_eng_c1_exit']);
+    expect(canonC2Nodes[canonC2Nodes.length - 1].id).toBe(
+      canonicalSkeleton.levels[5].exitAssessmentNodeId,
+    );
 
-    // Structural referential integrity across all 31 nodes & 33 lessons
+    // Structural referential integrity across all 51 nodes & 53 lessons
     const nodeIds = new Set(canonAllNodes.map((n) => n.id));
-    const allCanonLessons = [...canonicalA1.lessons, ...canonicalA2.lessons, ...canonicalB1.lessons];
+    const allCanonLessons = [
+      ...canonicalA1.lessons,
+      ...canonicalA2.lessons,
+      ...canonicalB1.lessons,
+      ...canonicalB2.lessons,
+      ...canonicalC1.lessons,
+      ...canonicalC2.lessons,
+    ];
     const lessonById = new Map(allCanonLessons.map((l) => [l.id, l]));
     for (const node of canonAllNodes) {
       expect(node.targetLessonId).toBeDefined();
@@ -2456,22 +2565,34 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
     }
   });
 
-  it('enforces 1:1 parity across all 33 A1+A2+B1 lessons, 25 step media, 83 disk assets, pubspec.yaml, and 49 flashcards', () => {
+  it('enforces 1:1 parity across all 53 A1-C2 lessons, 45 step media, 153 lesson disk assets, pubspec.yaml, and 89 flashcards', () => {
     const dartA1LessonsMap = asObj(dartParser.get('a1LessonsData'), 'a1LessonsData');
     const dartA2LessonsMap = asObj(dartParser.get('a2LessonsData'), 'a2LessonsData');
     const dartB1LessonsMap = asObj(dartParser.get('b1LessonsData'), 'b1LessonsData');
+    const dartB2LessonsMap = asObj(dartParser.get('b2LessonsData'), 'b2LessonsData');
+    const dartC1LessonsMap = asObj(dartParser.get('c1LessonsData'), 'c1LessonsData');
+    const dartC2LessonsMap = asObj(dartParser.get('c2LessonsData'), 'c2LessonsData');
     const dartSeedLessonsMap = asObj(dartParser.get('seedLessons'), 'seedLessons');
     const dartStarterLessonsMap = asObj(dartParser.get('starterLessons'), 'starterLessons');
     const dartA1FlashcardsRaw = dartParser.get('a1AllFlashcards');
     const dartA2FlashcardsRaw = dartParser.get('a2AllFlashcards');
     const dartB1FlashcardsRaw = dartParser.get('b1AllFlashcards');
+    const dartB2FlashcardsRaw = dartParser.get('b2AllFlashcards');
+    const dartC1FlashcardsRaw = dartParser.get('c1AllFlashcards');
+    const dartC2FlashcardsRaw = dartParser.get('c2AllFlashcards');
     expect(Array.isArray(dartA1FlashcardsRaw)).toBe(true);
     expect(Array.isArray(dartA2FlashcardsRaw)).toBe(true);
     expect(Array.isArray(dartB1FlashcardsRaw)).toBe(true);
+    expect(Array.isArray(dartB2FlashcardsRaw)).toBe(true);
+    expect(Array.isArray(dartC1FlashcardsRaw)).toBe(true);
+    expect(Array.isArray(dartC2FlashcardsRaw)).toBe(true);
     if (
       !Array.isArray(dartA1FlashcardsRaw) ||
       !Array.isArray(dartA2FlashcardsRaw) ||
-      !Array.isArray(dartB1FlashcardsRaw)
+      !Array.isArray(dartB1FlashcardsRaw) ||
+      !Array.isArray(dartB2FlashcardsRaw) ||
+      !Array.isArray(dartC1FlashcardsRaw) ||
+      !Array.isArray(dartC2FlashcardsRaw)
     ) {
       return;
     }
@@ -2485,21 +2606,29 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
     expect(flutterAssets.has('assets/lesson_media/english/a1/')).toBe(true);
     expect(flutterAssets.has('assets/lesson_media/english/a2/')).toBe(true);
     expect(flutterAssets.has('assets/lesson_media/english/b1/')).toBe(true);
+    expect(flutterAssets.has('assets/lesson_media/english/b2/')).toBe(true);
+    expect(flutterAssets.has('assets/lesson_media/english/c1/')).toBe(true);
+    expect(flutterAssets.has('assets/lesson_media/english/c2/')).toBe(true);
     expect(flutterAssets.has('assets/lesson_media/english/placement/')).toBe(true);
-    expect(flutterAssets.has('assets/lesson_media/english/b2/')).toBe(false);
-    expect(flutterAssets.has('assets/lesson_media/english/c1/')).toBe(false);
-    expect(flutterAssets.has('assets/lesson_media/english/c2/')).toBe(false);
 
-    for (const deletedPath of [
+    for (const requiredPath of [
       'content/english/b2-media.json',
+      'content/english/c1-media.json',
+      'content/english/c2-media.json',
       'content/english/svg/b2',
+      'content/english/svg/c1',
+      'content/english/svg/c2',
       'public/lesson-media/english/b2',
+      'public/lesson-media/english/c1',
+      'public/lesson-media/english/c2',
       'mobile/assets/lesson_media/english/b2',
+      'mobile/assets/lesson_media/english/c1',
+      'mobile/assets/lesson_media/english/c2',
     ]) {
       expect(
-        existsSync(path.resolve(process.cwd(), deletedPath)),
-        `Deleted B2 path should not exist: ${deletedPath}`,
-      ).toBe(false);
+        existsSync(path.resolve(process.cwd(), requiredPath)),
+        `Required B2-C2 path missing: ${requiredPath}`,
+      ).toBe(true);
     }
 
     const manifestAudioBySource = new Map(
@@ -2508,6 +2637,9 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         ...canonicalA1Media.audio,
         ...canonicalA2Media.audio,
         ...canonicalB1Media.audio,
+        ...canonicalB2Media.audio,
+        ...canonicalC1Media.audio,
+        ...canonicalC2Media.audio,
       ].map((a) => [a.canonicalSource, a]),
     );
     const manifestImageBySource = new Map(
@@ -2516,23 +2648,35 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         ...canonicalA1Media.images,
         ...canonicalA2Media.images,
         ...canonicalB1Media.images,
+        ...canonicalB2Media.images,
+        ...canonicalC1Media.images,
+        ...canonicalC2Media.images,
       ].map((i) => [i.canonicalSource, i]),
     );
-    expect(manifestAudioBySource.size).toBe(68);
-    expect(manifestImageBySource.size).toBe(15);
+    expect(manifestAudioBySource.size).toBe(128);
+    expect(manifestImageBySource.size).toBe(25);
     expect(manifestAudioBySource.size).toBe(ENGLISH_ALL_AUDIO_ASSETS.length);
     expect(manifestImageBySource.size).toBe(ENGLISH_ALL_IMAGE_ASSETS.length);
 
     expect(canonicalA1.lessons).toHaveLength(17);
     expect(canonicalA2.lessons).toHaveLength(8);
     expect(canonicalB1.lessons).toHaveLength(8);
+    expect(canonicalB2.lessons).toHaveLength(8);
+    expect(canonicalC1.lessons).toHaveLength(6);
+    expect(canonicalC2.lessons).toHaveLength(6);
     expect(Object.keys(ENGLISH_A1_LESSONS)).toHaveLength(17);
     expect(Object.keys(ENGLISH_A2_LESSONS)).toHaveLength(8);
     expect(Object.keys(ENGLISH_B1_LESSONS)).toHaveLength(8);
-    expect(Object.keys(ENGLISH_ALL_LESSONS)).toHaveLength(33);
+    expect(Object.keys(ENGLISH_B2_LESSONS)).toHaveLength(8);
+    expect(Object.keys(ENGLISH_C1_LESSONS)).toHaveLength(6);
+    expect(Object.keys(ENGLISH_C2_LESSONS)).toHaveLength(6);
+    expect(Object.keys(ENGLISH_ALL_LESSONS)).toHaveLength(53);
     expect(Object.keys(dartA1LessonsMap)).toHaveLength(17);
     expect(Object.keys(dartA2LessonsMap)).toHaveLength(8);
     expect(Object.keys(dartB1LessonsMap)).toHaveLength(8);
+    expect(Object.keys(dartB2LessonsMap)).toHaveLength(8);
+    expect(Object.keys(dartC1LessonsMap)).toHaveLength(6);
+    expect(Object.keys(dartC2LessonsMap)).toHaveLength(6);
 
     const levelBuckets = [
       {
@@ -2540,7 +2684,7 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         canonLessons: canonicalA1.lessons,
         webRawMap: ENGLISH_A1_LESSONS,
         dartRawMap: dartA1LessonsMap,
-        seedPermutedInDart: false,
+        seedPermutedInDart: true,
       },
       {
         level: 'A2',
@@ -2556,6 +2700,27 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         dartRawMap: dartB1LessonsMap,
         seedPermutedInDart: true,
       },
+      {
+        level: 'B2',
+        canonLessons: canonicalB2.lessons,
+        webRawMap: ENGLISH_B2_LESSONS,
+        dartRawMap: dartB2LessonsMap,
+        seedPermutedInDart: true,
+      },
+      {
+        level: 'C1',
+        canonLessons: canonicalC1.lessons,
+        webRawMap: ENGLISH_C1_LESSONS,
+        dartRawMap: dartC1LessonsMap,
+        seedPermutedInDart: true,
+      },
+      {
+        level: 'C2',
+        canonLessons: canonicalC2.lessons,
+        webRawMap: ENGLISH_C2_LESSONS,
+        dartRawMap: dartC2LessonsMap,
+        seedPermutedInDart: true,
+      },
     ];
 
     let totalLessonsChecked = 0;
@@ -2564,6 +2729,9 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
       A1: [],
       A2: [],
       B1: [],
+      B2: [],
+      C1: [],
+      C2: [],
     };
     const canonFlashcards: NormalizedFlashcard[] = [];
 
@@ -2585,7 +2753,7 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         expect(webLesson).toEqual(canonLesson);
         expect(dartRawLesson).toEqual(canonLesson);
 
-        // Runtime seedLessons parity: A1 unpermuted on Dart; A2/B1 identically permuted on Web & Dart
+        // Runtime seedLessons parity: A1, A2, and B1 identically permuted on Web & Dart
         if (bucket.seedPermutedInDart) {
           expect(dartSeedLesson).toEqual(normWebSeed);
         } else {
@@ -2665,49 +2833,67 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
       }
     }
 
-    expect(totalLessonsChecked).toBe(33);
-    expect(stepMediaCount).toBe(25);
+    expect(totalLessonsChecked).toBe(53);
+    expect(stepMediaCount).toBe(45);
     expect(canonFlashcardsByLevel.A1).toHaveLength(17);
     expect(canonFlashcardsByLevel.A2).toHaveLength(16);
     expect(canonFlashcardsByLevel.B1).toHaveLength(16);
-    expect(canonFlashcards).toHaveLength(49);
+    expect(canonFlashcardsByLevel.B2).toHaveLength(16);
+    expect(canonFlashcardsByLevel.C1).toHaveLength(12);
+    expect(canonFlashcardsByLevel.C2).toHaveLength(12);
+    expect(canonFlashcards).toHaveLength(89);
 
     const webA1Flashcards = ENGLISH_A1_FLASHCARDS.map(normalizeJsonOrWebFlashcard);
     const webA2Flashcards = ENGLISH_A2_FLASHCARDS.map(normalizeJsonOrWebFlashcard);
     const webB1Flashcards = ENGLISH_B1_FLASHCARDS.map(normalizeJsonOrWebFlashcard);
+    const webB2Flashcards = ENGLISH_B2_FLASHCARDS.map(normalizeJsonOrWebFlashcard);
+    const webC1Flashcards = ENGLISH_C1_FLASHCARDS.map(normalizeJsonOrWebFlashcard);
+    const webC2Flashcards = ENGLISH_C2_FLASHCARDS.map(normalizeJsonOrWebFlashcard);
     const webAllFlashcards = ENGLISH_ALL_FLASHCARDS.map(normalizeJsonOrWebFlashcard);
 
     const dartA1Flashcards = dartA1FlashcardsRaw.map(normalizeDartFlashcard);
     const dartA2Flashcards = dartA2FlashcardsRaw.map(normalizeDartFlashcard);
     const dartB1Flashcards = dartB1FlashcardsRaw.map(normalizeDartFlashcard);
+    const dartB2Flashcards = dartB2FlashcardsRaw.map(normalizeDartFlashcard);
+    const dartC1Flashcards = dartC1FlashcardsRaw.map(normalizeDartFlashcard);
+    const dartC2Flashcards = dartC2FlashcardsRaw.map(normalizeDartFlashcard);
     const dartAllFlashcards = [
       ...dartA1Flashcards,
       ...dartA2Flashcards,
       ...dartB1Flashcards,
+      ...dartB2Flashcards,
+      ...dartC1Flashcards,
+      ...dartC2Flashcards,
     ];
 
     expect(webA1Flashcards).toEqual(canonFlashcardsByLevel.A1);
     expect(webA2Flashcards).toEqual(canonFlashcardsByLevel.A2);
     expect(webB1Flashcards).toEqual(canonFlashcardsByLevel.B1);
+    expect(webB2Flashcards).toEqual(canonFlashcardsByLevel.B2);
+    expect(webC1Flashcards).toEqual(canonFlashcardsByLevel.C1);
+    expect(webC2Flashcards).toEqual(canonFlashcardsByLevel.C2);
     expect(webAllFlashcards).toEqual(canonFlashcards);
 
     expect(dartA1Flashcards).toEqual(canonFlashcardsByLevel.A1);
     expect(dartA2Flashcards).toEqual(canonFlashcardsByLevel.A2);
     expect(dartB1Flashcards).toEqual(canonFlashcardsByLevel.B1);
+    expect(dartB2Flashcards).toEqual(canonFlashcardsByLevel.B2);
+    expect(dartC1Flashcards).toEqual(canonFlashcardsByLevel.C1);
+    expect(dartC2Flashcards).toEqual(canonFlashcardsByLevel.C2);
     expect(dartAllFlashcards).toEqual(canonFlashcards);
 
-    // Every approved manifest asset (83 lesson + 3 placement = 86 total) exists on disk
+    // Every approved manifest asset (153 lesson + 6 placement = 159 total) exists on disk
     // in BOTH Web public/ and Flutter mobile/assets/ with identical SHA-256 bytes and headers
     const allCanonicalSources = new Set<string>([
       ...manifestAudioBySource.keys(),
       ...manifestImageBySource.keys(),
     ]);
-    expect(allCanonicalSources.size).toBe(83);
+    expect(allCanonicalSources.size).toBe(153);
 
     const placementAudioSources = canonicalPlacementMedia.audio.map((a) => a.canonicalSource);
-    expect(placementAudioSources).toHaveLength(3);
+    expect(placementAudioSources).toHaveLength(6);
     const allDiskSources = new Set<string>([...allCanonicalSources, ...placementAudioSources]);
-    expect(allDiskSources.size).toBe(86);
+    expect(allDiskSources.size).toBe(159);
 
     const pngMagic = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
     let verifiedWavs = 0;
@@ -2740,14 +2926,17 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
       }
     }
 
-    expect(verifiedWavs).toBe(71);
-    expect(verifiedPngs).toBe(15);
+    expect(verifiedWavs).toBe(134);
+    expect(verifiedPngs).toBe(25);
   });
 
-  it('enforces 1:1 parity across all 98 questions (52 step + 33 reinforcement + 13 alternate), 9 modes, and permutation parity', () => {
+  it('enforces 1:1 parity across all 184 questions (115 step + 53 reinforcement + 16 alternate), 9 modes, and permutation parity', () => {
     const dartA1LessonsMap = asObj(dartParser.get('a1LessonsData'), 'a1LessonsData');
     const dartA2LessonsMap = asObj(dartParser.get('a2LessonsData'), 'a2LessonsData');
     const dartB1LessonsMap = asObj(dartParser.get('b1LessonsData'), 'b1LessonsData');
+    const dartB2LessonsMap = asObj(dartParser.get('b2LessonsData'), 'b2LessonsData');
+    const dartC1LessonsMap = asObj(dartParser.get('c1LessonsData'), 'c1LessonsData');
+    const dartC2LessonsMap = asObj(dartParser.get('c2LessonsData'), 'c2LessonsData');
     const dartSeedLessonsMap = asObj(dartParser.get('seedLessons'), 'seedLessons');
 
     const expectedModes = new Set([
@@ -2769,7 +2958,8 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         webRawQuestions: ENGLISH_A1_QUESTIONS,
         dartRawMap: dartA1LessonsMap,
         expectedCount: 42,
-        seedPermutedInDart: false,
+        seedPermutedInDart: true,
+        rawCorrectIndexAlwaysZero: false,
       },
       {
         level: 'A2',
@@ -2778,6 +2968,7 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         dartRawMap: dartA2LessonsMap,
         expectedCount: 27,
         seedPermutedInDart: true,
+        rawCorrectIndexAlwaysZero: true,
       },
       {
         level: 'B1',
@@ -2786,6 +2977,34 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         dartRawMap: dartB1LessonsMap,
         expectedCount: 29,
         seedPermutedInDart: true,
+        rawCorrectIndexAlwaysZero: true,
+      },
+      {
+        level: 'B2',
+        canonLessons: canonicalB2.lessons,
+        webRawQuestions: ENGLISH_B2_QUESTIONS,
+        dartRawMap: dartB2LessonsMap,
+        expectedCount: 34,
+        seedPermutedInDart: true,
+        rawCorrectIndexAlwaysZero: true,
+      },
+      {
+        level: 'C1',
+        canonLessons: canonicalC1.lessons,
+        webRawQuestions: ENGLISH_C1_QUESTIONS,
+        dartRawMap: dartC1LessonsMap,
+        expectedCount: 26,
+        seedPermutedInDart: true,
+        rawCorrectIndexAlwaysZero: true,
+      },
+      {
+        level: 'C2',
+        canonLessons: canonicalC2.lessons,
+        webRawQuestions: ENGLISH_C2_QUESTIONS,
+        dartRawMap: dartC2LessonsMap,
+        expectedCount: 26,
+        seedPermutedInDart: true,
+        rawCorrectIndexAlwaysZero: true,
       },
     ];
 
@@ -2858,7 +3077,7 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
           }
         });
       } else {
-        // A2 & B1: raw correctIndex === 0, Web SEED_LESSONS === Dart seedLessons 1:1
+        // A1, A2 & B1: Web SEED_LESSONS === Dart seedLessons 1:1 (A1 keeps q_eng_a1_u1_cp_main unpermuted)
         const distinctPermutedIndices = new Set<number>();
         expect(webSeedQuestions).toEqual(dartSeedQuestions);
         expect(webSeedQuestions).toHaveLength(spec.expectedCount);
@@ -2866,8 +3085,18 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         canonQuestions.forEach((canonQ, idx) => {
           const webSeedQ = webSeedQuestions[idx];
           const dartSeedQ = dartSeedQuestions[idx];
+          if (canonQ.id === 'q_eng_a1_u1_cp_main') {
+            expect(webSeedQ).toEqual(canonQ);
+            expect(dartSeedQ).toEqual(canonQ);
+            expect(webSeedQ.correctIndex).toBe(0);
+            return;
+          }
           if (OPTION_MODES.has(canonQ.questionType)) {
-            expect(canonQ.correctIndex).toBe(0);
+            if (spec.rawCorrectIndexAlwaysZero) {
+              expect(canonQ.correctIndex).toBe(0);
+            } else {
+              expect(canonQ.correctIndex).toBeDefined();
+            }
             expect(webSeedQ.correctIndex).toBeDefined();
             expect(dartSeedQ.correctIndex).toBe(webSeedQ.correctIndex);
             distinctPermutedIndices.add(webSeedQ.correctIndex!);
@@ -2893,11 +3122,11 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
       allDartRawQuestions.push(...dartRawQuestions);
     }
 
-    expect(stepQuestionCount).toBe(52);
-    expect(reinforcementCount).toBe(33);
-    expect(alternateCount).toBe(13);
-    expect(allCanonQuestions).toHaveLength(98);
-    expect(new Set(allCanonQuestions.map((q) => q.id)).size).toBe(98);
+    expect(stepQuestionCount).toBe(115);
+    expect(reinforcementCount).toBe(53);
+    expect(alternateCount).toBe(16);
+    expect(allCanonQuestions).toHaveLength(184);
+    expect(new Set(allCanonQuestions.map((q) => q.id)).size).toBe(184);
     expect(new Set(allCanonQuestions.map((q) => q.questionType))).toEqual(expectedModes);
     expect(ENGLISH_ALL_QUESTIONS.map(normalizeJsonOrWebQuestion)).toEqual(allCanonQuestions);
     expect(allWebRawQuestions).toEqual(allCanonQuestions);
@@ -2934,34 +3163,37 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
     }
   });
 
-  it('enforces 3-way parity across 12 A1-B1 placement questions, 3 placement WAVs, permutation parity, and non-collision', () => {
+  it('enforces 3-way parity across 24 A1-C2 placement questions, 6 placement WAVs, permutation parity, and non-collision', () => {
     expect(canonicalPlacement.schemaVersion).toBe(1);
     expect(canonicalPlacement.documentType).toBe('placement_bank');
     expect(canonicalPlacement.courseId).toBe('course_eng_01');
-    expect(canonicalPlacement.cefrRange).toEqual(['A1', 'A2', 'B1']);
-    expect(canonicalPlacement.questions).toHaveLength(12);
+    expect(canonicalPlacement.cefrRange).toEqual(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
+    expect(canonicalPlacement.questions).toHaveLength(24);
 
     expect(canonicalPlacementMedia.courseId).toBe('course_eng_01');
     expect(canonicalPlacementMedia.language).toBe('en');
     expect(canonicalPlacementMedia.reviewStatus).toBe('approved');
-    expect(canonicalPlacementMedia.audio).toHaveLength(3);
+    expect(canonicalPlacementMedia.audio).toHaveLength(6);
     expect(canonicalPlacementMedia.images).toHaveLength(0);
 
     const placementMediaById = new Map(
       canonicalPlacementMedia.audio.map((entry) => [entry.id, entry]),
     );
-    expect(placementMediaById.size).toBe(3);
+    expect(placementMediaById.size).toBe(6);
 
     const lessonQuestionIds = new Set(ENGLISH_ALL_QUESTIONS.map((q) => q.id));
     const lessonPrompts = new Set(
       ENGLISH_ALL_QUESTIONS.flatMap((q) => [q.text.trim(), (q.textRu ?? '').trim()].filter(Boolean)),
     );
-    expect(lessonQuestionIds.size).toBe(98);
+    expect(lessonQuestionIds.size).toBe(184);
 
     const cefrDifficultyMap: Record<string, string> = {
       A1: 'easy',
       A2: 'medium',
       B1: 'hard',
+      B2: 'hard',
+      C1: 'hard',
+      C2: 'hard',
     };
     const skillsMap = new Map<string, Set<string>>();
 
@@ -2969,8 +3201,7 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
       expect(q.courseId).toBe('course_eng_01');
       expect(q.isPlacement).toBe(true);
       expect(q.questionType).toBe('multiple_choice');
-      expect(['A1', 'A2', 'B1']).toContain(q.cefrLevel);
-      expect(['B2', 'C1', 'C2']).not.toContain(q.cefrLevel);
+      expect(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']).toContain(q.cefrLevel);
       expect(q.difficulty).toBe(cefrDifficultyMap[q.cefrLevel!]);
       expect(q.options).toHaveLength(4);
       expect(q.correctIndex).toBeGreaterThanOrEqual(0);
@@ -3001,7 +3232,10 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         expect(q.media?.kind).toBe('audio');
         expect(q.media?.language).toBe('en');
         expect(q.media?.reviewStatus).toBe('approved');
-        expect(q.media?.provenance).toBe('local-system-speech');
+        const expectedProv = ['A1', 'A2', 'B1'].includes(q.cefrLevel ?? '')
+          ? 'local-system-speech'
+          : 'local-edge-neural';
+        expect(q.media?.provenance).toBe(expectedProv);
         expect(q.media?.durationSeconds).toBeGreaterThan(0);
         expect(readApprovedLessonMedia(q.media)).toBeDefined();
 
@@ -3034,7 +3268,7 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
       'skill_eng_vocab',
     ]);
     for (const levels of skillsMap.values()) {
-      expect(Array.from(levels).sort()).toEqual(['A1', 'A2', 'B1']);
+      expect(Array.from(levels).sort()).toEqual(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
     }
 
     const canonRawNormalized = canonicalPlacement.questions.map(normalizeJsonOrWebQuestion);
@@ -3042,7 +3276,7 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
     const canonPermutedNormalized = canonPermuted.map(normalizeJsonOrWebQuestion);
 
     const webPermuted = PLACEMENT_QUESTIONS.course_eng_01 ?? [];
-    expect(webPermuted).toHaveLength(12);
+    expect(webPermuted).toHaveLength(24);
     const webPermutedNormalized = webPermuted.map(normalizeJsonOrWebQuestion);
 
     const dartRawVal = dartParser.get('englishPlacementQuestionsRaw');

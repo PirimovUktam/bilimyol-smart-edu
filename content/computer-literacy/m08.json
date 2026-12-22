@@ -1,10 +1,15 @@
 {
   "id": "computer_m08",
   "title": "Ofis dasturlari bilan ishlash",
+  "titleRu": "Работа с офисными программами",
+  "descriptionRu": "Создание текстовых документов, электронных таблиц, простых формул и презентаций.",
   "lessons": [
     {
       "title": "Word yoki muqobil muharrirda hujjat yaratish",
+      "titleRu": "Создание документа в Word или альтернативном редакторе",
       "description": "Maktab topshirig‘ini yangi hujjatga yozib, tushunarli nom bilan saqlang va ishlatayotgan vositaning litsenziyasini tekshiring.",
+      "descriptionRu": "Наберите школьное задание в новом документе, сохраните его под понятным именем и проверьте лицензию выбранного редактора.",
+      "translationSource": "ai",
       "estimatedMinutes": 10,
       "difficulty": "easy",
       "objectives": [
@@ -12,34 +17,49 @@
         "Matnni kiritib, faylni nom va joy bilan saqlaydi.",
         "Microsoft 365, Google Docs va LibreOffice imkoniyatlari hamda litsenziya farqini tushuntiradi."
       ],
+      "objectivesRu": [
+        "Выбирает текстовый редактор под задачу и создаёт пустой документ.",
+        "Вводит текст и сохраняет файл с понятным именем в нужной папке.",
+        "Объясняет отличия возможностей и лицензирования Microsoft 365, Google Docs и LibreOffice."
+      ],
       "introduction": "Siz ona tili fanidan insho yozishingiz kerak, ammo kompyuterda Word belgisi ko‘rinmayapti. Hujjat tayyorlashning bir nechta qonuniy yo‘li bor; avval qaysi dastur mavjudligini va saqlash joyini aniqlaymiz.",
+      "introductionRu": "Вам нужно написать сочинение по родному языку, но на компьютере нет значка Word. Есть несколько законных способов подготовить документ — сначала определим, какие программы доступны и куда сохранить файл.",
       "explanation": [
         "Word: matnli hujjat yaratish dasturi; Google Docs brauzer orqali ishlaydigan muqobil, LibreOffice Writer esa kompyuterga o‘rnatiladigan bepul, ochiq manbali muqobildir. Word desktop versiyasi odatda tegishli litsenziya yoki Microsoft 365 obunasini talab qiladi. Microsoft Word for the web ayrim asosiy vazifalarni bepul Microsoft account bilan beradi; ayrim imkoniyatlar reja va hisob turiga bog‘liq.",
         "Google Docs shaxsiy Google account bilan ishlatilishi mumkin; maktab yoki ish tashkiloti alohida Google Workspace rejasini boshqarishi mumkin. Foydalanuvchi shartlari, saqlash hajmi va tashkilot siyosati farq qiladi. Dastur “aktivator”ini yoki buzilgan nusxasini yuklamang; o‘qituvchi yoki administrator bergan qonuniy litsenziyadan foydalaning.",
         "Bo‘sh hujjat ochgach, sarlavha va matnni kiriting. Save/Сохранить yoki Ctrl+S bilan faylga nom va joy tanlang, masalan Documents/Maktab/Insho.docx. DOCX ko‘p muharrirlar orasida almashishga yordam beradi, PDF esa ko‘rinishni saqlab tarqatish uchun qulay; format almashganda maketni qayta tekshiring."
       ],
+      "explanationRu": [
+        "Word — программа для создания текстовых документов; Google Docs — веб-альтернатива, работающая в браузере; LibreOffice Writer — бесплатная программа с открытым исходным кодом, устанавливаемая на компьютер. Настольная версия Word обычно требует лицензию или подписку Microsoft 365. Microsoft Word for the web предоставляет ряд базовых функций бесплатно с учётной записью Microsoft, однако часть возможностей зависит от тарифа и типа аккаунта.",
+        "Google Docs можно использовать с личной учётной записью Google, а школа или компания может управлять отдельным тарифом Google Workspace. Условия использования, объём хранилища и правила организации различаются. Никогда не скачивайте «активаторы» и взломанные копии — пользуйтесь законной лицензией, предоставленной учителем или администратором.",
+        "Открыв пустой документ, введите заголовок и текст. С помощью Save / Сохранить или Ctrl+S выберите имя и папку, например Documents/Maktab/Insho.docx. Формат DOCX удобен для обмена и редактирования в разных редакторах, а PDF сохраняет внешний вид при рассылке; при смене формата всегда проверяйте макет заново."
+      ],
       "terms": [
         {
           "term": "Matn muharriri",
           "meaning": "Matnli hujjat yaratish va tahrirlash uchun dastur.",
+          "meaningRu": "Программа для создания и редактирования текстовых документов.",
           "en": "Word processor",
           "ru": "Текстовый редактор"
         },
         {
           "term": "DOCX",
           "meaning": "Word hujjatlarida keng ishlatiladigan tahrirlanadigan fayl formati.",
+          "meaningRu": "Распространённый редактируемый формат документов Word.",
           "en": "DOCX document",
           "ru": "Документ DOCX"
         },
         {
           "term": "Litsenziya",
           "meaning": "Dasturdan foydalanish shartlarini belgilaydigan ruxsat.",
+          "meaningRu": "Разрешение, определяющее законные условия использования программы.",
           "en": "License",
           "ru": "Лицензия"
         },
         {
           "term": "Cloud document",
           "meaning": "Internet xizmatida saqlanib, brauzer orqali tahrirlanishi mumkin bo‘lgan hujjat.",
+          "meaningRu": "Документ, хранящийся в интернет-сервисе и редактируемый через браузер.",
           "en": "Cloud document",
           "ru": "Облачный документ"
         }
@@ -47,19 +67,25 @@
       "demonstration": [
         {
           "action": "Mavjud qonuniy vositani tanlang",
+          "actionRu": "Выберите доступный законный редактор",
           "detail": "Word desktop litsenziyasi bo‘lmasa, Microsoft Word web, shaxsiy Google Docs yoki LibreOffice Writer imkoniyatini tekshiring; maktab hisobi boshqacha bo‘lishi mumkin.",
+          "detailRu": "Если нет лицензии на настольный Word, проверьте Microsoft Word for the web, личный Google Docs или LibreOffice Writer; условия школьного аккаунта могут отличаться.",
           "en": "Word for the web / Google Docs / LibreOffice Writer",
           "ru": "Word для Интернета / Google Документы / LibreOffice Writer"
         },
         {
           "action": "Bo‘sh hujjat yarating",
+          "actionRu": "Создайте пустой документ",
           "detail": "New/Blank document ni tanlab sarlavha va birinchi abzatsni kiriting. Kerak bo‘lsa, til va imlo tekshiruvini ko‘rib chiqing.",
+          "detailRu": "Выберите New / Blank document и введите заголовок и первый абзац. При необходимости проверьте язык и проверку орфографии.",
           "en": "New blank document",
           "ru": "Новый пустой документ"
         },
         {
           "action": "Nom va joy bilan saqlang",
+          "actionRu": "Сохраните с именем и папкой",
           "detail": "Ctrl+S ni bosing, fayl nomini “Biologiya_uy_vazifasi” kabi tushunarli yozing va kerakli papkani tekshiring.",
+          "detailRu": "Нажмите Ctrl+S, задайте понятное имя вроде «Biologiya_uy_vazifasi» и проверьте выбранную папку.",
           "en": "Save / Save As",
           "ru": "Сохранить / Сохранить как"
         }
@@ -67,6 +93,7 @@
       "visual": {
         "kind": "flow",
         "title": "Hujjat yaratishdan qayta ochishgacha",
+        "titleRu": "От создания документа до повторного открытия",
         "labels": [
           "Vazifaga mos vosita",
           "Yangi hujjat",
@@ -74,21 +101,40 @@
           "Tushunarli nom + papka",
           "Saqlanganini qayta tekshirish"
         ],
-        "caption": "Dasturdan foydalanish huquqi, fayl formati va saqlash joyini oldindan biling."
+        "labelsRu": [
+          "Инструмент под задачу",
+          "Новый документ",
+          "Текст и заголовок",
+          "Понятное имя + папка",
+          "Повторная проверка сохранения"
+        ],
+        "caption": "Dasturdan foydalanish huquqi, fayl formati va saqlash joyini oldindan biling.",
+        "captionRu": "Заранее уточните право использования программы, нужный формат файла и папку сохранения."
       },
       "activity": {
         "kind": "document",
         "goal": "Hujjatni qonuniy mavjud vositada yaratib, kerakli formatda saqlashni mashq qiling.",
+        "goalRu": "Потренируйтесь создавать документ в доступном законном редакторе и сохранять его в нужном формате.",
         "instructions": [
           "Vaziyatdagi qurilmada qaysi matn muharriri borligini aniqlang.",
           "Maktab hujjati nomini tanlab, bir sarlavha va abzats yozing.",
           "DOCX yoki PDF formatining maqsadini tanlang, keyin faylni qayta oching."
         ],
-        "task": "“Bahorgi sayohatga tayyorgarlik” nomli bir sahifalik hujjatning qoralamasini yarating; o‘qituvchi keyin tahrir qilishi kerak bo‘lsa DOCX ni tanlang."
+        "instructionsRu": [
+          "Определите, какой текстовый редактор доступен на устройстве в данной ситуации.",
+          "Выберите понятное имя для школьного документа, добавьте заголовок и абзац.",
+          "Выберите DOCX или PDF в зависимости от цели и снова откройте сохранённый файл."
+        ],
+        "task": "“Bahorgi sayohatga tayyorgarlik” nomli bir sahifalik hujjatning qoralamasini yarating; o‘qituvchi keyin tahrir qilishi kerak bo‘lsa DOCX ni tanlang.",
+        "taskRu": "Создайте черновик одностраничного документа «Подготовка к весенней поездке»; если учитель должен редактировать файл позже, выберите DOCX."
       },
       "examples": [
         "Universitet hujjat yuborish formatini DOCX deb belgilasa, PDF emas aynan so‘ralgan formatni yuboring.",
         "Maktab kompyuterida Word desktop aktivatsiyasi bo‘lmasa, o‘qituvchi bilan qonuniy web yoki LibreOffice variantini tanlang."
+      ],
+      "examplesRu": [
+        "Если университет требует прислать документ в формате DOCX, отправляйте именно DOCX, а не PDF.",
+        "Если на школьном компьютере не активирован настольный Word, согласуйте с учителем законный веб-вариант или LibreOffice."
       ],
       "assignment": {
         "instructions": [
@@ -96,21 +142,38 @@
           "“Mahalla kutubxonasi uchun kitob tavsiyasi” nomli qisqa hujjat yarating.",
           "Uni Maktab papkasiga tushunarli nom bilan saqlab, yopib qayta oching."
         ],
+        "instructionsRu": [
+          "Определите доступный законный текстовый редактор.",
+          "Создайте короткий документ «Рекомендация книги для библиотеки махалли».",
+          "Сохраните его в папке Maktab под понятным именем, закройте и откройте снова."
+        ],
         "criteria": [
           "Dasturdan foydalanish huquqini tekshiradi.",
           "Vazifaga mos tahrirlanadigan formatni tanlaydi.",
           "Saqlangan faylni qayta ochib mavjudligini tekshiradi."
+        ],
+        "criteriaRu": [
+          "Проверяет законность использования программы.",
+          "Выбирает редактируемый формат, соответствующий задаче.",
+          "Повторно открывает сохранённый файл, чтобы убедиться в его наличии."
         ]
       },
       "quiz": [
         {
           "id": "q_lesson_computer_08_01_01",
           "prompt": "Kompyuterda Word desktop o‘rnatilmagan va litsenziya yo‘q. Qonuniy keyingi qadam qaysi?",
+          "promptRu": "На компьютере не установлен настольный Word и нет лицензии. Какой следующий шаг законен?",
           "options": [
             "Maktab siyosatini tekshirib, Word web, Google Docs yoki LibreOffice variantini tanlash",
             "Buzilgan “aktivator” qidirish",
             "Litsenziyani boshqa odamdan yashirin ko‘chirish",
             "Hujjatni saqlamasdan brauzerni yopish"
+          ],
+          "optionsRu": [
+            "Проверить правила школы и выбрать Word for the web, Google Docs или LibreOffice",
+            "Найти в интернете взломанный «активатор»",
+            "Тайно скопировать лицензию у другого человека",
+            "Закрыть браузер, не сохраняя документ"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -118,16 +181,29 @@
             "Noma’lum aktivator zararli dastur bo‘lishi va litsenziyani buzishi mumkin.",
             "Litsenziya shartlari egaga va hisob turiga bog‘liq.",
             "Saqlanmagan matn yo‘qolishi mumkin."
+          ],
+          "explanationsRu": [
+            "Верно: используйте доступные законные инструменты и учитывайте условия аккаунта.",
+            "Неизвестные активаторы часто содержат вредоносное ПО и нарушают лицензию.",
+            "Лицензия привязана к владельцу и типу учётной записи.",
+            "Несохранённый текст может быть потерян."
           ]
         },
         {
           "id": "q_lesson_computer_08_01_02",
           "prompt": "O‘qituvchi hujjatni keyin tahrir qilmoqchi. Qaysi format qulayroq?",
+          "promptRu": "Учитель планирует потом редактировать ваш документ. Какой формат удобнее?",
           "options": [
             "Har doim PDF, hatto tahrir so‘ralsa ham",
             "PNG skrinshot",
             "DOCX yoki o‘qituvchi so‘ragan tahrirlanadigan format",
             "ZIP ichidagi noma’lum fayl"
+          ],
+          "optionsRu": [
+            "Всегда PDF, даже если просят возможность редактирования",
+            "Скриншот в формате PNG",
+            "DOCX или другой редактируемый формат, запрошенный учителем",
+            "Неизвестный файл внутри ZIP-архива"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -135,16 +211,29 @@
             "Skrinshot matn hujjati kabi tahrirlanmaydi.",
             "To‘g‘ri: DOCX ko‘p muharrirlarda keyin tahrir qilinadi.",
             "Noma’lum ZIP so‘ralgan formatni kafolatlamaydi."
+          ],
+          "explanationsRu": [
+            "PDF сохраняет внешний вид, но менее удобен для обычного редактирования текста.",
+            "Скриншот нельзя редактировать как текстовый документ.",
+            "Верно: формат DOCX удобно открывать и править в разных редакторах.",
+            "Случайный ZIP не гарантирует нужный формат документа."
           ]
         },
         {
           "id": "q_lesson_computer_08_01_03",
           "prompt": "Hujjatni yopdingiz, lekin keyin davom etmoqchisiz. Ish saqlanganini qanday tekshirasiz?",
+          "promptRu": "Вы закрыли документ и хотите продолжить работу позже. Как убедиться, что он сохранился?",
           "options": [
             "Faqat oynani kichraytirish",
             "Tanlangan papkada faylni qayta ochish",
             "Dastur logotipini ko‘rsatish",
             "Kompyuterni o‘chirib, saqlash bo‘ldi deb taxmin qilish"
+          ],
+          "optionsRu": [
+            "Просто свернуть окно программы",
+            "Заново открыть файл в выбранной папке",
+            "Посмотреть на логотип программы",
+            "Выключить компьютер, надеясь, что всё сохранилось"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -152,16 +241,29 @@
             "To‘g‘ri: qayta ochish fayl mavjudligi va mazmunini tekshiradi.",
             "Logotip faylni ko‘rsatmaydi.",
             "O‘chirish saqlanmagan ishni yo‘qotishi mumkin."
+          ],
+          "explanationsRu": [
+            "Сворачивание окна не подтверждает сохранение файла.",
+            "Верно: повторное открытие подтверждает наличие файла и сохранность текста.",
+            "Логотип не показывает содержимое файла.",
+            "Выключение может привести к потере несохранённой работы."
           ]
         },
         {
           "id": "q_lesson_computer_08_01_04",
           "prompt": "Shaxsiy Google Docs account va maktab Google Workspace hisobi bor. Qaysi jumla to‘g‘ri?",
+          "promptRu": "У вас есть личный аккаунт Google Docs и школьный аккаунт Google Workspace. Какое утверждение верно?",
           "options": [
             "Har ikkisi doim bir xil cheksiz saqlash beradi",
             "Shaxsiy account maktab siyosatini bekor qiladi",
             "Hisob turi fayl egasiga ta’sir qilmaydi",
             "Hisoblar, ruxsatlar va tashkilot siyosati farq qilishi mumkin; maktab hisobidan so‘rab foydalaning"
+          ],
+          "optionsRu": [
+            "Оба всегда дают одинаковое безлимитное хранилище",
+            "Личный аккаунт отменяет правила школы",
+            "Тип аккаунта не влияет на владение файлом",
+            "Условия, права доступа и правила организации могут отличаться — уточните, как пользоваться школьным аккаунтом"
           ],
           "correctIndex": 3,
           "explanations": [
@@ -169,16 +271,29 @@
             "Maktab siyosati va ruxsati hisobga olinadi.",
             "Account turi fayl ulashish va egalikka ta’sir qilishi mumkin.",
             "To‘g‘ri: tashkilot hisobini administrator va reja boshqarishi mumkin."
+          ],
+          "explanationsRu": [
+            "Объём и ограничения зависят от тарифа и условий сервиса.",
+            "Правила и разрешения школы необходимо учитывать.",
+            "Тип учётной записи влияет на владение и общий доступ к файлам.",
+            "Верно: аккаунтом организации и его правилами управляет администратор."
           ]
         },
         {
           "id": "q_lesson_computer_08_01_05",
           "prompt": "Faylni saqlash oynasida “Documents” tanlangan, nomi “Yangi hujjat” bo‘lib turibdi. Qaysi yaxshilash foydali?",
+          "promptRu": "В окне сохранения выбрана папка «Documents», а имя по умолчанию — «Yangi hujjat». Как лучше улучшить сохранение?",
           "options": [
             "Maqsadni bildiradigan nom, masalan “Geografiya_loyiha”, berish",
             "Faylni “123” deb nomlash va papkani eslab qolmaslik",
             "Har bir versiyani bir xil nom bilan turli joylarga saqlash",
             "Kengaytmani yashirish uchun fayl turini almashtirish"
+          ],
+          "optionsRu": [
+            "Задать понятное имя по теме, например «Geografiya_loyiha»",
+            "Назвать файл «123» и не запоминать папку",
+            "Сохранять каждую версию под одинаковым именем в разных папках",
+            "Сменить тип файла, чтобы скрыть расширение"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -186,6 +301,12 @@
             "Umumiy nom maqsadni ko‘rsatmaydi.",
             "Takroriy nom va joylar chalkashlik tug‘diradi.",
             "Fayl turini o‘zgartirish ma’lumotni formatga mos qilmaydi."
+          ],
+          "explanationsRu": [
+            "Верно: осмысленное имя поможет быстро найти документ позже.",
+            "Случайное имя не говорит о содержимом файла.",
+            "Одинаковые имена в разных местах создают путаницу версий.",
+            "Смена типа файла не делает данные корректными."
           ]
         }
       ],
@@ -193,12 +314,22 @@
         "Hujjat uchun qonuniy va mavjud vositani tanlang; pulli va bepul imkoniyatlar hisob/rejaga qarab farq qiladi.",
         "Tushunarli nom va joy tanlab saqlang, qayta ochib tekshiring."
       ],
+      "summaryRu": [
+        "Выбирайте законный и доступный редактор; платные и бесплатные функции зависят от аккаунта и тарифа.",
+        "Сохраняйте файл под понятным именем в нужной папке и проверяйте повторным открытием."
+      ],
       "commonMistakes": [
         "Barcha Office desktop imkoniyatlari bepul deb taxmin qilish.",
         "DOCX va PDF bir xil tahrirlash vazifasini bajaradi deb o‘ylash.",
         "Hujjatni saqlamasdan oynani yopish."
       ],
+      "commonMistakesRu": [
+        "Считать все настольные функции Office бесплатными по умолчанию.",
+        "Полагать, что DOCX и PDF одинаково подходят для дальнейшего редактирования.",
+        "Закрывать окно документа без сохранения."
+      ],
       "reminder": "Keyingi darsda sarlavha, matn uslubi, jadval va rasm qo‘shishni mashq qilasiz.",
+      "reminderRu": "На следующем уроке вы отработаете стили заголовков, таблицы и вставку изображений.",
       "sources": [
         "https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web",
         "https://workspace.google.com/products/docs/",
@@ -213,7 +344,10 @@
     },
     {
       "title": "Matn formatlash, jadvallar va rasmlar qo‘shish",
+      "titleRu": "Форматирование текста, добавление таблиц и изображений",
       "description": "Hujjatni o‘qilishi oson qilib, sarlavha uslublari va tartibli jadvaldan foydalaning.",
+      "descriptionRu": "Делайте документы удобными для чтения с помощью стилей заголовков, аккуратных таблиц и уместных изображений.",
+      "translationSource": "ai",
       "estimatedMinutes": 10,
       "difficulty": "easy",
       "objectives": [
@@ -221,34 +355,49 @@
         "Ma’lumotni jadvalga joylab, ustun sarlavhalarini aniq yozadi.",
         "Rasmni matnga halaqit bermaydigan qilib joylashtiradi va manbasini ko‘rsatadi."
       ],
+      "objectivesRu": [
+        "Применяет стили заголовков и базовое форматирование текста по смыслу.",
+        "Размещает сравнимые данные в таблице с понятными заголовками столбцов.",
+        "Добавляет изображение так, чтобы оно не мешало тексту, и указывает источник."
+      ],
       "introduction": "Mahalla tadbiri uchun e’lon tayyorladingiz, lekin hamma matn bir xil ko‘rinadi. O‘quvchi kerakli vaqt, joy va vazifani tez topishi uchun formatdan foydalanamiz.",
+      "introductionRu": "Вы подготовили объявление о мероприятии в махалле, но весь текст выглядит одинаково. Чтобы читатель сразу увидел дату, место и задачи, применим грамотное форматирование.",
       "explanation": [
         "Formatlash mazmunni o‘zgartirmaydi, uni o‘qishni osonlashtiradi. Asosiy sarlavhaga Heading 1, bo‘limlarga Heading 2 kabi tayyor uslub qo‘llash hujjat bo‘ylab bir xil ko‘rinish va navigatsiya beradi. Hamma gapni qalin yoki rangli qilish muhimlik farqini yo‘qotadi.",
         "Jadval qator va ustunlarda taqqoslanadigan ma’lumotni tartiblaydi. Masalan, tadbir jadvalida Vaqt, Faoliyat, Mas’ul ustunlari bo‘lishi mumkin. Jadvalni sahifani bezash uchun emas, bir-biriga bog‘liq ma’lumotni solishtirish uchun ishlating.",
         "Rasm matnga tegishli bo‘lsin va huquqi ruxsat etilgan manbadan oling. Rasmni matn bilan bir qatorda joylashtirish uning sahifa bo‘ylab tarqalishini boshqarishga yordam beradi; caption yoki alternativ matn qo‘shish mazmunni tushunishga yordam beradi. Katta rasmni siqish yoki o‘lchamini tutqichlardan o‘zgartirish mumkin; burchakdan tortish nisbatni saqlaydi."
       ],
+      "explanationRu": [
+        "Форматирование не меняет смысл текста, но облегчает чтение. Готовые стили вроде Heading 1 для главного заголовка и Heading 2 для разделов обеспечивают единый вид и удобную навигацию по документу. Если выделить жирным или цветом каждое предложение, акценты пропадут.",
+        "Таблица организует сравнимые данные по строкам и столбцам. Например, в расписании мероприятия могут быть столбцы «Время», «Деятельность», «Ответственный». Используйте таблицы для связанных сведений, а не просто для украшения страницы.",
+        "Изображение должно относиться к теме и браться из разрешённого источника. Размещение в строке с текстом помогает контролировать расположение на странице; подпись (caption) или альтернативный текст (Alt text) помогают понять содержание. При изменении размера тяните за уголок, чтобы сохранить пропорции."
+      ],
       "terms": [
         {
           "term": "Heading uslubi",
           "meaning": "Sarlavhani belgilab, hujjat bo‘ylab izchil ko‘rsatadigan format.",
+          "meaningRu": "Формат, который выделяет заголовок и обеспечивает единое оформление по всему документу.",
           "en": "Heading style",
           "ru": "Стиль заголовка"
         },
         {
           "term": "Abzats",
           "meaning": "Bir fikr atrofida tashkil etilgan matn bo‘lagi.",
+          "meaningRu": "Фрагмент текста, объединённый вокруг одной мысли.",
           "en": "Paragraph",
           "ru": "Абзац"
         },
         {
           "term": "Jadval",
           "meaning": "Qator va ustunlardan tuzilgan ma’lumot shakli.",
+          "meaningRu": "Структура данных, состоящая из строк и столбцов.",
           "en": "Table",
           "ru": "Таблица"
         },
         {
           "term": "Alternativ matn",
           "meaning": "Rasm mazmunini ekran o‘quvchiga yoki rasm ko‘rinmaganda tushuntiruvchi matn.",
+          "meaningRu": "Текстовое описание изображения для программ чтения с экрана или при его незагрузке.",
           "en": "Alt text",
           "ru": "Альтернативный текст"
         }
@@ -256,19 +405,25 @@
       "demonstration": [
         {
           "action": "Sarlavha uslubini tanlang",
+          "actionRu": "Примените стиль заголовка",
           "detail": "Matnni belgilang va Home/Главная dagi Styles/Стили ichidan Heading 1 ni qo‘llang; oddiy abzatsga Body/Normal uslubi mos.",
+          "detailRu": "Выделите текст и в разделе Home / Главная → Styles / Стили выберите Heading 1; для обычных абзацев подходит стиль Body / Normal.",
           "en": "Styles / Heading 1",
           "ru": "Стили / Заголовок 1"
         },
         {
           "action": "Jadval qo‘shing",
+          "actionRu": "Добавьте таблицу",
           "detail": "Insert/Вставка → Table/Таблица ni tanlab, ustunlarni “Vaqt”, “Faoliyat”, “Mas’ul” deb nomlang.",
+          "detailRu": "Выберите Insert / Вставка → Table / Таблица и подпишите столбцы: «Время», «Деятельность», «Ответственный».",
           "en": "Insert Table",
           "ru": "Вставить таблицу"
         },
         {
           "action": "Rasmni joylashtiring",
+          "actionRu": "Вставьте изображение",
           "detail": "Rasmni qo‘shib, o‘qilishi uchun o‘lchamini moslang; rasm manbasini qayd eting va kerak bo‘lsa Alt Text ni yozing.",
+          "detailRu": "Добавьте картинку, настройте удобный для чтения размер, укажите источник и при необходимости заполните Alt Text.",
           "en": "Insert Picture / Alt Text",
           "ru": "Вставить изображение / Замещающий текст"
         }
@@ -276,6 +431,7 @@
       "visual": {
         "kind": "comparison",
         "title": "Format mazmunni topishga yordam beradi",
+        "titleRu": "Форматирование помогает быстрее находить суть",
         "labels": [
           "Bitta sarlavha uslubi",
           "Qisqa abzatslar",
@@ -283,21 +439,40 @@
           "Rasm: tegishli va manbali",
           "Oq joy: o‘qishga qulaylik"
         ],
-        "caption": "Ko‘rinish mazmun ierarxiyasini ko‘rsatadi; ortiqcha rang va bezak asosiy xabarni yashiradi."
+        "labelsRu": [
+          "Единый стиль заголовков",
+          "Короткие абзацы",
+          "Таблица: сравнимые данные",
+          "Изображение: по теме и с источником",
+          "Свободное пространство: удобство чтения"
+        ],
+        "caption": "Ko‘rinish mazmun ierarxiyasini ko‘rsatadi; ortiqcha rang va bezak asosiy xabarni yashiradi.",
+        "captionRu": "Оформление показывает иерархию смысла; лишние цвета и украшения лишь прячут главное сообщение."
       },
       "activity": {
         "kind": "document",
         "goal": "Tadbir e’lonining bo‘limlarini formatlab, ma’lumotni topish oson bo‘lsin.",
+        "goalRu": "Отформатируйте разделы объявления о мероприятии так, чтобы сведения легко считывались.",
         "instructions": [
           "Tadbir nomiga Heading 1 qo‘llang.",
           "Vaqt, faoliyat va mas’ulni jadvalga joylashtiring.",
           "Rasm kerak bo‘lsa manbasini ko‘rsating va o‘qilishini tekshiring."
         ],
-        "task": "“Mahalla kitobxonlik kuni” uchun sarlavha, ikki qisqa bo‘lim va uch qatorli jadval tayyorlang."
+        "instructionsRu": [
+          "Примените Heading 1 к названию мероприятия.",
+          "Разместите время, активность и ответственного в таблице.",
+          "Если добавляете изображение, укажите его источник и проверьте читаемость."
+        ],
+        "task": "“Mahalla kitobxonlik kuni” uchun sarlavha, ikki qisqa bo‘lim va uch qatorli jadval tayyorlang.",
+        "taskRu": "Подготовьте для «Дня чтения в махалле» заголовок, два коротких раздела и таблицу из трёх строк."
       },
       "examples": [
         "Ish rejasida topshiriq, muddat va mas’ul ustunlarini jadval bilan ko‘rsating.",
         "Katta rasm sarlavha va muhim matnni siqib chiqarsa, kichraytiring yoki olib tashlang."
+      ],
+      "examplesRu": [
+        "В рабочем плане удобно оформить задачи, сроки и ответственных в виде таблицы.",
+        "Если крупная картинка вытесняет заголовок и важный текст, уменьшите её или уберите."
       ],
       "assignment": {
         "instructions": [
@@ -305,21 +480,38 @@
           "Heading uslubida sarlavha va bo‘limlar yarating.",
           "Jadvalda sana/vaqt va mas’ulni ko‘rsating; rasm qo‘ysangiz manbasini kiriting."
         ],
+        "instructionsRu": [
+          "Напишите одностраничное объявление о школьном мероприятии.",
+          "Оформите главный заголовок и разделы с помощью стилей Heading.",
+          "Укажите дату/время и ответственных в таблице; при добавлении изображения укажите его источник."
+        ],
         "criteria": [
           "Sarlavha uslublari ma’noli ierarxiyada.",
           "Jadval o‘zaro bog‘liq ma’lumotni tartiblaydi.",
           "Rasm manbasi va matn o‘qilishi saqlangan."
+        ],
+        "criteriaRu": [
+          "Стили заголовков выстроены в логичной иерархии.",
+          "Таблица упорядочивает взаимосвязанные сведения.",
+          "Указан источник изображения и сохранена хорошая читаемость текста."
         ]
       },
       "quiz": [
         {
           "id": "q_lesson_computer_08_02_01",
           "prompt": "Uzun hisobotda bir xil turdagi bo‘limlarni tez topish va izchil ko‘rsatish uchun nima ishlatasiz?",
+          "promptRu": "Что использовать в длинном отчёте, чтобы однотипные разделы выглядели одинаково и по ним было легко ориентироваться?",
           "options": [
             "Har bir sarlavhani qo‘lda turli rangga bo‘yash",
             "Barcha matnni katta harfda yozish",
             "Heading uslublari",
             "Matnni ekran tasviriga aylantirish"
+          ],
+          "optionsRu": [
+            "Вручную красить каждый заголовок в разные цвета",
+            "Написать весь текст заглавными буквами",
+            "Стили Heading (Заголовков)",
+            "Превратить текст в картинку-скриншот"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -327,16 +519,29 @@
             "Katta harf o‘qishni qiyinlashtiradi.",
             "To‘g‘ri: Heading uslublari sarlavhalarni izchil va navigatsiya uchun foydali qiladi.",
             "Tasvirga aylantirish matnni tahrirlash va qidirishni qiyinlashtiradi."
+          ],
+          "explanationsRu": [
+            "Ручное разрозненное оформление нарушает единообразие.",
+            "Текст заглавными буквами трудно читать.",
+            "Верно: стили Heading задают единый вид и удобную структуру навигации.",
+            "Картинку нельзя нормально редактировать и искать по тексту."
           ]
         },
         {
           "id": "q_lesson_computer_08_02_02",
           "prompt": "Tadbirda vaqt, faoliyat va mas’ulni taqqoslab ko‘rsatish kerak. Qaysi tuzilma mos?",
+          "promptRu": "Нужно наглядно сопоставить время, вид занятия и ответственного на мероприятии. Какая структура подходит лучше всего?",
           "options": [
             "Bitta uzun abzats ichida vergullar",
             "Har bir so‘zni alohida sahifada yozish",
             "Ekran fonining rangi",
             "Ustunlari aniq jadval"
+          ],
+          "optionsRu": [
+            "Один длинный абзац через запятую",
+            "Каждое слово на отдельной странице",
+            "Цвет фона экрана",
+            "Таблица с понятными столбцами"
           ],
           "correctIndex": 3,
           "explanations": [
@@ -344,16 +549,29 @@
             "Har bir so‘zga sahifa ajratish o‘qishni buzadi.",
             "Fon rangi ma’lumotni tartiblamaydi.",
             "To‘g‘ri: qator va ustunlar bog‘liq ma’lumotni solishtirishga yordam beradi."
+          ],
+          "explanationsRu": [
+            "В длинном абзаце трудно быстро находить соответствия.",
+            "Разбивка по слову на страницу нарушает чтение.",
+            "Цвет фона не структурирует информацию.",
+            "Верно: строки и столбцы позволяют легко сравнивать связанные сведения."
           ]
         },
         {
           "id": "q_lesson_computer_08_02_03",
           "prompt": "Rasmni qo‘shdingiz va u matnni siqib chiqardi. Qaysi yechim o‘qilishni yaxshilaydi?",
+          "promptRu": "Вы вставили картинку, и она сдвинула и сжала важный текст. Какое решение улучшит читаемость?",
           "options": [
             "Rasmni kattalashtirish",
             "Rasm o‘lchamini moslash yoki kerak bo‘lmasa olib tashlash",
             "Matnni juda kichik qilish",
             "Rasm manbasini yashirish"
+          ],
+          "optionsRu": [
+            "Увеличить изображение ещё сильнее",
+            "Настроить размер картинки или убрать её, если она мешает",
+            "Сделать шрифт текста очень мелким",
+            "Скрыть источник изображения"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -361,16 +579,29 @@
             "To‘g‘ri: rasm mazmunni qo‘llashi va matnni o‘qishga xalaqit bermasligi kerak.",
             "Mayda matn o‘qilishni yomonlashtiradi.",
             "Manbani yashirish mualliflikni to‘g‘ri ko‘rsatmaydi."
+          ],
+          "explanationsRu": [
+            "Увеличение только усугубит проблему.",
+            "Верно: иллюстрация должна помогать пониманию, а не мешать чтению текста.",
+            "Слишком мелкий шрифт ухудшает восприятие.",
+            "Скрывать источник некорректно с точки зрения авторства."
           ]
         },
         {
           "id": "q_lesson_computer_08_02_04",
           "prompt": "Bir o‘quvchi ekran o‘quvchidan foydalanadi. Hujjatdagi muhim rasmga nima qo‘shish foydali?",
+          "promptRu": "Один из учеников пользуется программой чтения с экрана. Что полезно добавить к важному изображению в документе?",
           "options": [
             "Rasmni tasvirlaydigan qisqa alternativ matn",
             "Faqat “image1” nomi",
             "Yana bir bezak ramkasi",
             "Yashirin parol"
+          ],
+          "optionsRu": [
+            "Краткий альтернативный текст (Alt text), описывающий содержание картинки",
+            "Только имя «image1»",
+            "Ещё одну декоративную рамку",
+            "Скрытый пароль"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -378,16 +609,29 @@
             "Umumiy nom mazmunni tushuntirmaydi.",
             "Ramka foydalanish imkonini yaxshilamaydi.",
             "Parol rasm tavsifi emas."
+          ],
+          "explanationsRu": [
+            "Верно: Alt text передаёт смысл изображения в текстовой форме.",
+            "Общее имя не объясняет содержание картинки.",
+            "Рамка не повышает доступность документа.",
+            "Пароль не является описанием изображения."
           ]
         },
         {
           "id": "q_lesson_computer_08_02_05",
           "prompt": "Jadval o‘rniga ko‘p rang, qalin shrift va yulduz ishlatdingiz. Nima uchun bu yechim sust?",
+          "promptRu": "Вместо таблицы вы использовали много цветов, жирный шрифт и звёздочки. Почему это слабое решение?",
           "options": [
             "Rang har doim taqiqlangan",
             "Jadval hech qachon ma’lumot ko‘rsatmaydi",
             "Ko‘rinish ma’lumotlar orasidagi qator-ustun munosabatini ko‘rsatmaydi",
             "Qalin shrift faylni yo‘q qiladi"
+          ],
+          "optionsRu": [
+            "Цвет в документах всегда запрещён",
+            "Таблицы никогда не отображают данные",
+            "Такое оформление не передаёт чёткую связь между строками и столбцами",
+            "Жирный шрифт уничтожает файл"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -395,6 +639,12 @@
             "Jadval aynan jadval ma’lumoti uchun mos.",
             "To‘g‘ri: taqqoslanadigan ma’lumot uchun jadval munosabatni ravshan qiladi.",
             "Qalin shrift faylni yo‘q qilmaydi, ammo bu mazmunni tartiblamaydi."
+          ],
+          "explanationsRu": [
+            "Цвет допустим в меру, но не как единственный способ организации данных.",
+            "Таблицы созданы именно для табличных данных.",
+            "Верно: для сопоставимых сведений таблица наглядно показывает структуру связей.",
+            "Жирный шрифт не портит файл, но не заменяет табличную структуру."
           ]
         }
       ],
@@ -402,11 +652,20 @@
         "Sarlavha uslublari tuzilma beradi; jadval taqqoslanadigan ma’lumotni ko‘rsatadi.",
         "Rasm mazmunni qo‘llasin, manbasi qayd etilsin va matn o‘qiladigan bo‘lsin."
       ],
+      "summaryRu": [
+        "Стили заголовков задают структуру, а таблицы упорядочивают сравнимые сведения.",
+        "Изображения должны дополнять смысл, иметь указанный источник и не мешать чтению."
+      ],
       "commonMistakes": [
         "Barcha matnni bezatib, sarlavha va asosiy matn farqini yo‘qotish.",
         "Rasmga alt text yoki manba bermaslik."
       ],
+      "commonMistakesRu": [
+        "Украшать весь текст подряд, стирая разницу между заголовками и основным текстом.",
+        "Не добавлять Alt text или источник к изображениям."
+      ],
       "reminder": "Keyingi darsda sahifa chetlari, chop etish va PDF eksportini tekshirasiz.",
+      "reminderRu": "На следующем уроке вы изучите параметры страницы, печать и экспорт в PDF.",
       "sources": [
         "https://support.microsoft.com/en-us/word",
         "https://support.microsoft.com/en-us/office/add-alternative-text-to-a-shape-picture-chart-smartart-graphic-or-other-object-44989b2a-903c-4d9a-b742-6a75b451c669"
@@ -419,7 +678,10 @@
     },
     {
       "title": "Sahifa sozlamalari, chop etish va PDF yaratish",
+      "titleRu": "Параметры страницы, печать и создание PDF",
       "description": "Sahifa o‘lchami, chetlar va oldindan ko‘rishni tekshirib, hujjatni qog‘oz yoki PDF ga to‘g‘ri chiqaring.",
+      "descriptionRu": "Проверяйте размер страницы, поля и предварительный просмотр, чтобы корректно вывести документ на бумагу или в PDF.",
+      "translationSource": "ai",
       "estimatedMinutes": 10,
       "difficulty": "easy",
       "objectives": [
@@ -427,34 +689,49 @@
         "Print Preview da sahifa uzilishi va mazmunni tekshiradi.",
         "Print to PDF yoki Export PDF orqali ko‘rinishni saqlab yuboradi."
       ],
+      "objectivesRu": [
+        "Выбирает размер бумаги, ориентацию и поля в соответствии с задачей.",
+        "Проверяет разрывы страниц и содержимое в Print Preview (предварительном просмотре).",
+        "Сохраняет внешний вид документа через Print to PDF или Export PDF."
+      ],
       "introduction": "Arizangiz ekranda bir sahifa, chop etish oldindan ko‘rishda esa imzo qatori ikkinchi betga tushib qolgan. Chop etishdan oldingi tekshiruvlar qog‘oz, siyoh va vaqtni tejaydi.",
+      "introductionRu": "На экране заявление умещается на одной странице, а в предпросмотре печати строка для подписи переехала на второй лист. Проверка перед печатью экономит бумагу, чернила и время.",
       "explanation": [
         "Sahifa maketi qog‘oz hajmi (masalan, A4), yo‘nalish (Portrait/Книжная yoki Landscape/Альбомная) va chetlardan tuziladi. Oddiy maktubda portret yo‘nalish odatda mos; keng jadval uchun albom yo‘nalishini ko‘rib chiqing. Tashkilot talab qilgan sozlamani ustun qo‘ying.",
         "Print Preview hujjat printerda yoki faylda qanday ko‘rinishini taxminan ko‘rsatadi. Bet raqami, kesilib qolgan matn, bo‘sh sahifa va jadval kengligini tekshiring. Chop etishdan oldin to‘g‘ri printer va nusxa sonini ko‘ring; har bir printer modeli turlicha.",
         "PDF hujjatning ko‘rinishini tarqatish uchun qulay, lekin u noto‘g‘ri mazmunni to‘g‘rilamaydi va oddiy matn hujjatidek oson tahrirlanmaydi. Word yoki boshqa muharrirda Export/Save as PDF, ayrim tizimlarda Print to PDF ni tanlang. Faylni saqlagach PDF ni ochib, sahifalar va matnni qayta ko‘ring."
       ],
+      "explanationRu": [
+        "Макет страницы включает размер бумаги (например, A4), ориентацию (Portrait / Книжная или Landscape / Альбомная) и поля (Margins). Для обычного письма подходит книжная ориентация, а для широкой таблицы стоит рассмотреть альбомную. Всегда соблюдайте требования принимающей организации.",
+        "Print Preview показывает, как примерно документ будет выглядеть на бумаге или в файле. Проверяйте номера страниц, обрезанный текст, лишние пустые листы и ширину таблиц. Перед печатью убедитесь, что выбран нужный принтер и правильное число копий; интерфейсы разных принтеров могут различаться.",
+        "PDF удобен для рассылки с сохранением макета, но он не исправляет ошибки в содержании и не так прост для редактирования, как обычный текстовый документ. В Word и других редакторах выберите Export / Save as PDF, а в некоторых системах — Print to PDF. После сохранения откройте готовый PDF и проверьте страницы и текст."
+      ],
       "terms": [
         {
           "term": "Page orientation",
           "meaning": "Sahifaning tik yoki yotiq yo‘nalishi.",
+          "meaningRu": "Вертикальное (книжное) или горизонтальное (альбомное) расположение страницы.",
           "en": "Page orientation",
           "ru": "Ориентация страницы"
         },
         {
           "term": "Margins",
           "meaning": "Sahifa chetidagi bo‘sh joylar.",
+          "meaningRu": "Свободные отступы по краям страницы.",
           "en": "Margins",
           "ru": "Поля"
         },
         {
           "term": "Print Preview",
           "meaning": "Chop etishdan oldingi sahifa ko‘rinishi.",
+          "meaningRu": "Просмотр будущего вида страниц до отправки на печать.",
           "en": "Print Preview",
           "ru": "Предварительный просмотр"
         },
         {
           "term": "PDF",
           "meaning": "Ko‘rinishi qurilmalar orasida izchil saqlanishi uchun ishlatiladigan hujjat formati.",
+          "meaningRu": "Формат документа, предназначенный для единообразного отображения на разных устройствах.",
           "en": "PDF",
           "ru": "PDF"
         }
@@ -462,19 +739,25 @@
       "demonstration": [
         {
           "action": "Sahifa o‘lchami va chetlarni tanlang",
+          "actionRu": "Настройте размер страницы и поля",
           "detail": "Layout/Page Layout/Макет yoki Разметка da A4, Orientation va Margins ni talabga mos tekshiring.",
+          "detailRu": "В разделе Layout / Page Layout / Макет или Разметка проверьте формат A4, Orientation и Margins в соответствии с требованиями.",
           "en": "Layout / Margins",
           "ru": "Макет / Поля"
         },
         {
           "action": "Oldindan ko‘ring",
+          "actionRu": "Откройте предпросмотр",
           "detail": "File → Print ni oching, to‘g‘ri printer, sahifalar soni, yo‘nalish va matn uzilishlarini ko‘ring.",
+          "detailRu": "Перейдите в File → Print и проверьте выбранный принтер, количество страниц, ориентацию и переносы текста.",
           "en": "Print Preview",
           "ru": "Предварительный просмотр"
         },
         {
           "action": "PDF qilib saqlang",
+          "actionRu": "Сохраните как PDF",
           "detail": "Export/Save as PDF ni tanlang; keyin hosil bo‘lgan PDF ni ochib mazmun va sahifa sonini qayta tekshiring.",
+          "detailRu": "Выберите Export / Save as PDF, затем откройте полученный PDF и ещё раз проверьте содержимое и число страниц.",
           "en": "Export to PDF",
           "ru": "Экспорт в PDF"
         }
@@ -482,6 +765,7 @@
       "visual": {
         "kind": "flow",
         "title": "Chop etish yoki PDF dan oldingi nazorat",
+        "titleRu": "Контроль перед печатью или экспортом в PDF",
         "labels": [
           "Sahifa hajmi va yo‘nalish",
           "Chetlar va jadval",
@@ -489,21 +773,40 @@
           "Printer yoki PDF",
           "Natijani qayta ochib tekshirish"
         ],
-        "caption": "PDF eksporti va chop etishda ham sahifa uzilishi, bo‘sh bet va noto‘g‘ri printer tanlovini tekshiring."
+        "labelsRu": [
+          "Размер страницы и ориентация",
+          "Поля и таблицы",
+          "Print Preview (Предварительный просмотр)",
+          "Принтер или PDF",
+          "Повторное открытие и проверка результата"
+        ],
+        "caption": "PDF eksporti va chop etishda ham sahifa uzilishi, bo‘sh bet va noto‘g‘ri printer tanlovini tekshiring.",
+        "captionRu": "И перед печатью, и после экспорта в PDF проверяйте разрывы страниц, пустые листы и выбор принтера."
       },
       "activity": {
         "kind": "document",
         "goal": "Bir sahifalik arizani oldindan ko‘rib, kerakli formatga chiqaring.",
+        "goalRu": "Проверьте одностраничное заявление в предпросмотре и выведите его в нужный формат.",
         "instructions": [
           "A4 va portret yo‘nalishni tanlang.",
           "Print Preview da matn, imzo joyi va bet sonini tekshiring.",
           "PDF variantini saqlang va qayta oching."
         ],
-        "task": "“Kutubxonaga a’zo bo‘lish arizasi”ni bitta o‘qiladigan sahifaga moslab PDF ga eksport qiling."
+        "instructionsRu": [
+          "Выберите формат A4 и книжную ориентацию (Portrait).",
+          "Проверьте в Print Preview текст, место для подписи и число страниц.",
+          "Сохраните вариант в PDF и откройте его повторно."
+        ],
+        "task": "“Kutubxonaga a’zo bo‘lish arizasi”ni bitta o‘qiladigan sahifaga moslab PDF ga eksport qiling.",
+        "taskRu": "Разместите «Заявление на запись в библиотеку» на одной читаемой странице и экспортируйте в PDF."
       },
       "examples": [
         "Ariza elektron yuborilganda tashkilot PDF so‘rashi ko‘rinishni saqlash uchun bo‘lishi mumkin.",
         "Hisobot printerda yotiq chiqsa, orientation va printer tanlovini qayta tekshiring."
+      ],
+      "examplesRu": [
+        "При электронной подаче заявления организация часто просит PDF, чтобы оформление не «поехало».",
+        "Если отчёт напечатался поперёк листа, перепроверьте ориентацию и выбранный принтер."
       ],
       "assignment": {
         "instructions": [
@@ -511,21 +814,38 @@
           "Chop etishdan oldingi ko‘rinishda bo‘sh bet, kesilgan jadval va o‘qilishni tekshiring.",
           "PDF ni alohida nom bilan saqlab, qayta oching."
         ],
+        "instructionsRu": [
+          "Подгоните ранее созданное объявление под лист A4.",
+          "В предварительном просмотре проверьте отсутствие пустых листов, обрезанных таблиц и проблем с чтением.",
+          "Сохраните PDF под отдельным именем и откройте его для проверки."
+        ],
         "criteria": [
           "Sahifa sozlamasi vazifaga mos.",
           "Oldindan ko‘rishda maket xatosi topilsa tuzatilgan.",
           "PDF hosil bo‘lib, qayta ochilganda tekshirilgan."
+        ],
+        "criteriaRu": [
+          "Параметры страницы соответствуют задаче.",
+          "Обнаруженные в предпросмотре ошибки вёрстки исправлены.",
+          "PDF успешно создан и проверен повторным открытием."
         ]
       },
       "quiz": [
         {
           "id": "q_lesson_computer_08_03_01",
           "prompt": "Jadvalning 4-ustuni chop etish oldindan ko‘rishda kesilib qolgan. Birinchi mos tekshiruv qaysi?",
+          "promptRu": "В предпросмотре печати 4-й столбец таблицы оказался обрезан. Что проверить в первую очередь?",
           "options": [
             "Hamma matnni kattalashtirish",
             "Sahifa yo‘nalishi va jadval kengligini ko‘rish",
             "PDF ni tekshirmasdan yuborish",
             "Boshqa mavzu yozish"
+          ],
+          "optionsRu": [
+            "Увеличить размер всего текста",
+            "Проверить ориентацию страницы и ширину таблицы",
+            "Отправить PDF без проверки",
+            "Придумать другую тему документа"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -533,16 +853,29 @@
             "To‘g‘ri: keng jadval uchun albom yo‘nalishi yoki ustun kengligini ko‘ring.",
             "Natijani ochib tekshirish zarur.",
             "Mavzu maketni tuzatmaydi."
+          ],
+          "explanationsRu": [
+            "Увеличение текста может сделать таблицу ещё шире.",
+            "Верно: для широкой таблицы подойдёт альбомная ориентация или уменьшение ширины столбцов.",
+            "Итоговый файл нужно обязательно проверить.",
+            "Смена темы не исправит вёрстку."
           ]
         },
         {
           "id": "q_lesson_computer_08_03_02",
           "prompt": "Tashkilot A4 va portret yo‘nalishini so‘radi. Qaysi tanlov mos?",
+          "promptRu": "Организация требует формат A4 и книжную ориентацию. Что выбрать?",
           "options": [
             "Letter va Landscape",
             "Tabloid va Portrait",
             "A3 va Landscape",
             "Paper size A4 va Portrait"
+          ],
+          "optionsRu": [
+            "Letter и Landscape",
+            "Tabloid и Portrait",
+            "A3 и Landscape",
+            "Paper size A4 и Portrait"
           ],
           "correctIndex": 3,
           "explanations": [
@@ -550,16 +883,29 @@
             "A3 bu talab qilingan A4 emas.",
             "Albome yo‘nalish talabga mos kelmaydi.",
             "To‘g‘ri: bu so‘ralgan hajm va tik yo‘nalish."
+          ],
+          "explanationsRu": [
+            "Оба параметра не соответствуют требованиям.",
+            "Tabloid — это не A4.",
+            "A3 и альбомная ориентация не подходят.",
+            "Верно: указаны именно запрошенный формат A4 и вертикальная ориентация Portrait."
           ]
         },
         {
           "id": "q_lesson_computer_08_03_03",
           "prompt": "PDF eksport qildingiz. Ishni tugatishdan oldin nima qilasiz?",
+          "promptRu": "Вы экспортировали документ в PDF. Что нужно сделать перед завершением работы?",
           "options": [
             "PDF ni ochib sahifalar va mazmunni tekshiraman",
             "Manba hujjatni darhol o‘chiraman",
             "PDF nomiga qarab to‘g‘ri deb taxmin qilaman",
             "Printer simini uzaman"
+          ],
+          "optionsRu": [
+            "Открыть PDF и проверить страницы и содержание",
+            "Сразу удалить исходный документ",
+            "Поверить, что всё в порядке, судя по имени файла",
+            "Отключить кабель принтера"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -567,16 +913,29 @@
             "Manba fayl keyin tuzatish uchun kerak bo‘lishi mumkin.",
             "Nom ichidagi so‘z mazmunni tasdiqlamaydi.",
             "Sim eksportga aloqador emas."
+          ],
+          "explanationsRu": [
+            "Верно: нужно лично проверить макет и разбиение на страницы после экспорта.",
+            "Исходный файл может понадобиться для будущих правок.",
+            "Имя файла не подтверждает корректность его содержания.",
+            "Кабель принтера не влияет на экспорт в PDF."
           ]
         },
         {
           "id": "q_lesson_computer_08_03_04",
           "prompt": "Boshqa o‘quvchiga tahrirlanadigan hujjat kerak, lekin siz PDF yubormoqchisiz. Nima qilasiz?",
+          "promptRu": "Однокласснику нужен редактируемый документ, а вы собираетесь отправить PDF. Как лучше поступить?",
           "options": [
             "PDF ni tahrirlanadigan format deb aytish",
             "Fayl kengaytmasini qo‘lda .docx ga almashtirish",
             "Qabul qiluvchi yoki topshiriq talab qilgan formatni, kerak bo‘lsa DOCX ni yuborish",
             "Hujjatni rasmlarga bo‘lish"
+          ],
+          "optionsRu": [
+            "Сказать, что PDF — обычный редактируемый формат",
+            "Вручную переименовать расширение в .docx",
+            "Отправить запрошенный формат, например DOCX, уточнив требования",
+            "Разбить документ на отдельные картинки"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -584,16 +943,29 @@
             "Kengaytmani qo‘lda almashtirish fayl formatini o‘zgartirmaydi.",
             "To‘g‘ri: formatni maqsadga mos tanlang, qabul qiluvchi bilan aniqlashtiring.",
             "Rasm tahrirlashni qiyinlashtiradi."
+          ],
+          "explanationsRu": [
+            "PDF не заменяет полноценный редактируемый документ текстового редактора.",
+            "Ручная смена расширения не преобразует формат файла.",
+            "Верно: подбирайте формат под задачу и ожидания получателя.",
+            "Картинки затруднят редактирование."
           ]
         },
         {
           "id": "q_lesson_computer_08_03_05",
           "prompt": "Print oynasida 5 nusxa va qo‘shni ofis printeri tanlangan. Hujjat maxfiy. Nima qilasiz?",
+          "promptRu": "В окне печати указано 5 копий и выбран принтер соседнего кабинета, а документ конфиденциальный. Ваши действия?",
           "options": [
             "Ko‘rinib turgan variantni tekshirmasdan bosish",
             "To‘g‘ri printer va nusxa sonini tanlab, maxfiylikni hisobga olish",
             "Yana 5 nusxa qo‘shish",
             "PDF ni hammaga yuborish"
+          ],
+          "optionsRu": [
+            "Нажать «Печать» без проверки настроек",
+            "Выбрать правильный принтер и нужное число копий с учётом конфиденциальности",
+            "Добавить ещё 5 копий",
+            "Разослать PDF всем подряд"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -601,6 +973,12 @@
             "To‘g‘ri: manzil/printer va nusxa soni chop etishdan oldin tekshiriladi.",
             "Ortiqcha nusxa maxfiylik xavfini oshiradi.",
             "Hammaga yuborish maxfiylikni buzadi."
+          ],
+          "explanationsRu": [
+            "Чужой принтер раскроет конфиденциальный документ посторонним.",
+            "Верно: перед печатью всегда проверяйте принтер и количество копий.",
+            "Лишние копии усиливают риск утечки.",
+            "Массовая рассылка нарушает конфиденциальность."
           ]
         }
       ],
@@ -608,11 +986,20 @@
         "Sahifa sozlamalari va Print Preview chop etish xatolarini oldindan ko‘rsatadi.",
         "PDF ni saqlab bo‘lgach, ochib sahifa va mazmunni tekshiring."
       ],
+      "summaryRu": [
+        "Параметры страницы и Print Preview помогают заметить ошибки до печати.",
+        "После создания PDF обязательно откройте файл и проверьте страницы и текст."
+      ],
       "commonMistakes": [
         "Printer va nusxa sonini tekshirmay bosish.",
         "PDF ni ko‘rinishini tekshirmasdan yuborish."
       ],
+      "commonMistakesRu": [
+        "Нажимать «Печать», не проверив выбранный принтер и количество копий.",
+        "Отправлять PDF без предварительного просмотра результата."
+      ],
       "reminder": "Keyingi darsda elektron jadvalning katak, qator va ustunlarini o‘rganasiz.",
+      "reminderRu": "На следующем уроке вы изучите ячейки, строки и столбцы электронных таблиц.",
       "sources": [
         "https://support.microsoft.com/en-us/office/save-or-convert-to-pdf-or-xps-in-office-desktop-apps-d85416c5-7d77-4fd6-a216-6f4bf7c7c110",
         "https://support.microsoft.com/en-us/word"
@@ -625,7 +1012,10 @@
     },
     {
       "title": "Excel: kataklar, ustunlar, qatorlar va jadvallar",
+      "titleRu": "Excel: ячейки, столбцы, строки и таблицы",
       "description": "Oylik xarajatlarni qator va ustunlarga yozib, sarlavha va qiymatlarni tartibli joylashtiring.",
+      "descriptionRu": "Записывайте ежемесячные расходы в строки и столбцы, аккуратно оформляя заголовки и числовые значения.",
+      "translationSource": "ai",
       "estimatedMinutes": 10,
       "difficulty": "easy",
       "objectives": [
@@ -633,34 +1023,49 @@
         "Matn, sana va raqam qiymatlarini mos kataklarga kiritadi.",
         "Xarajatlar jadvalini tushunarli sarlavha va izchil tuzilma bilan quradi."
       ],
+      "objectivesRu": [
+        "Читает адрес ячейки по букве столбца и номеру строки.",
+        "Вводит текст, даты и числа в соответствующие ячейки.",
+        "Строит таблицу расходов с понятными заголовками и последовательной структурой."
+      ],
       "introduction": "Oilaviy xarajatlar qog‘ozda yozilgani uchun oy oxirida jami topish qiyin. Elektron jadval ma’lumotni kataklarga tartiblaydi va keyin hisoblashga tayyorlaydi.",
+      "introductionRu": "Если записывать семейные расходы на бумаге, в конце месяца трудно подвести итог. Электронная таблица раскладывает данные по ячейкам и готовит их к дальнейшим расчётам.",
       "explanation": [
         "Elektron jadval qator va ustunlardan iborat. Ustunlar harf bilan (A, B, C), qatorlar raqam bilan (1, 2, 3) belgilanadi. A1 birinchi ustun va birinchi qator kesishgan katakdir. Katak: bitta qiymat yoki formula kiritiladigan joy.",
         "Jadvalni avval sarlavhalardan boshlang: Sana, Kategoriya, Izoh, Summa (so‘m). Har bir qator bitta yozuvni ifodalasin. Masalan, “08.12.2026 | Yo‘l kira | Avtobus | 5 000”. Bir ustunda sanalarni sana, summalarni son sifatida izchil kiriting.",
         "Katakka raqam o‘rniga “besh ming so‘m” kabi matn kiritilsa, summa yig‘indisiga qo‘shilmasligi mumkin. Ko‘rinish uchun katak formatini Currency/Валюта qilib o‘zgartiring, qiymatning o‘zini matnga aylantirmang. Ishni .xlsx yoki xizmatning o‘z formatida saqlang; CSV oddiy qiymatlarni saqlaydi, ammo ba’zi format va bir nechta varaqlarni saqlamasligi mumkin."
       ],
+      "explanationRu": [
+        "Электронная таблица состоит из строк и столбцов. Столбцы обозначаются буквами (A, B, C), а строки — числами (1, 2, 3). A1 — ячейка на пересечении первого столбца и первой строки. Ячейка — это место, куда вводится одно значение или формула.",
+        "Начинайте таблицу с заголовков: «Дата», «Категория», «Описание», «Сумма (сум)». Каждая строка должна представлять одну запись, например: «08.12.2026 | Транспорт | Автобус | 5 000». В одном столбце придерживайтесь единого типа данных: даты как даты, суммы как числа.",
+        "Если вместо числа ввести в ячейку текст «пять тысяч сум», таблица может не учесть его при сложении. Для красивого отображения задайте формат ячейки Currency / Валюта, не превращая число в текст. Сохраняйте работу в формате .xlsx или родном формате сервиса; формат CSV хранит только простые значения и может не сохранять оформление и несколько листов."
+      ],
       "terms": [
         {
           "term": "Katak",
           "meaning": "Qator va ustun kesishgan, qiymat kiritiladigan joy.",
+          "meaningRu": "Место на пересечении строки и столбца, куда вводится значение или формула.",
           "en": "Cell",
           "ru": "Ячейка"
         },
         {
           "term": "Qator",
           "meaning": "Jadval bo‘ylab gorizontal ketgan kataklar qatori.",
+          "meaningRu": "Горизонтальный ряд ячеек в таблице.",
           "en": "Row",
           "ru": "Строка"
         },
         {
           "term": "Ustun",
           "meaning": "Jadval bo‘ylab vertikal ketgan kataklar ustuni.",
+          "meaningRu": "Вертикальный ряд ячеек в таблице.",
           "en": "Column",
           "ru": "Столбец"
         },
         {
           "term": "Katak manzili",
           "meaning": "Ustun harfi va qator raqamidan tuzilgan joylashuv, masalan B3.",
+          "meaningRu": "Координата ячейки из буквы столбца и номера строки, например B3.",
           "en": "Cell reference",
           "ru": "Адрес ячейки"
         }
@@ -668,19 +1073,25 @@
       "demonstration": [
         {
           "action": "Sarlavha qatorini yarating",
+          "actionRu": "Создайте строку заголовков",
           "detail": "A1:Sana, B1:Kategoriya, C1:Izoh, D1:Summa deb kiriting.",
+          "detailRu": "Введите в A1: Дата, B1: Категория, C1: Описание, D1: Сумма.",
           "en": "Headers",
           "ru": "Заголовки"
         },
         {
           "action": "Yozuvlarni kiriting",
+          "actionRu": "Заполните записи",
           "detail": "Har bir xarajatni alohida qatorga kiriting; summa ustuniga son yozib, valyuta ko‘rinishini formatlang.",
+          "detailRu": "Вносите каждый расход в отдельную строку; в столбец суммы вводите числа и примените денежный формат.",
           "en": "Rows and columns",
           "ru": "Строки и столбцы"
         },
         {
           "action": "Katak manzilini toping",
+          "actionRu": "Найдите адрес ячейки",
           "detail": "D3 ni tanlang: D ustuni va 3-qator kesishgan joy. Jadvalga nom berib .xlsx sifatida saqlang.",
+          "detailRu": "Выберите ячейку D3 — пересечение столбца D и 3-й строки. Сохраните таблицу под понятным именем в формате .xlsx.",
           "en": "Cell reference",
           "ru": "Адрес ячейки"
         }
@@ -688,6 +1099,7 @@
       "visual": {
         "kind": "spreadsheet",
         "title": "Xarajatlar jadvalining kataklari",
+        "titleRu": "Ячейки таблицы расходов",
         "labels": [
           "A ustuni: Sana",
           "B ustuni: Kategoriya",
@@ -695,21 +1107,40 @@
           "D ustuni: Summa (so‘m)",
           "D3: ustun D, qator 3"
         ],
-        "caption": "Har bir qator bitta xarajat. Birinchi qator sarlavhalari keyin saralash va filtrlashni tushunarli qiladi."
+        "labelsRu": [
+          "Столбец A: Дата",
+          "Столбец B: Категория",
+          "Столбец C: Описание",
+          "Столбец D: Сумма (сум)",
+          "D3 — столбец D, строка 3"
+        ],
+        "caption": "Har bir qator bitta xarajat. Birinchi qator sarlavhalari keyin saralash va filtrlashni tushunarli qiladi.",
+        "captionRu": "Каждая строка — один расход. Заголовки в первой строке упрощают дальнейшую сортировку и фильтрацию."
       },
       "activity": {
         "kind": "spreadsheet",
         "goal": "Xayoliy oylik xarajatlarni elektron jadvalda to‘g‘ri joylashtiring.",
+        "goalRu": "Правильно разместите учебные ежемесячные расходы в электронной таблице.",
         "instructions": [
           "Sana, Kategoriya, Izoh va Summa sarlavhalarini kiriting.",
           "Uchta xarajatni bitta qatorga bittadan yozing.",
           "D3 manzilidagi katakni tanlab, u nimani anglatishini ayting."
         ],
-        "task": "Oila uchun xayoliy xarajatlar ro‘yxatini tuzing: bozor, yo‘l kira va kitob; har birini alohida qatorda yozing."
+        "instructionsRu": [
+          "Введите заголовки: Дата, Категория, Описание и Сумма.",
+          "Запишите три расхода по одному на строку.",
+          "Выберите ячейку D3 и объясните, что означает её адрес."
+        ],
+        "task": "Oila uchun xayoliy xarajatlar ro‘yxatini tuzing: bozor, yo‘l kira va kitob; har birini alohida qatorda yozing.",
+        "taskRu": "Составьте учебный список семейных расходов: рынок, проезд и книга — каждый на отдельной строке."
       },
       "examples": [
         "Repetitor darslari jadvalida sana, fan, davomiylik va to‘lov ustunlari bo‘lishi mumkin.",
         "Inventar jadvalida mahsulot nomi, soni va birlik narxi alohida ustunlarda turadi."
+      ],
+      "examplesRu": [
+        "В таблице занятий с репетитором могут быть столбцы: дата, предмет, длительность и оплата.",
+        "В таблице учёта товаров название, количество и цена за единицу размещаются в отдельных столбцах."
       ],
       "assignment": {
         "instructions": [
@@ -717,21 +1148,38 @@
           "Kamida besh xayoliy oylik xarajatni qatorlar bo‘yicha kiriting.",
           "Sarlavhalar, sana va so‘m qiymatlarining formatini tekshirib, faylni saqlang."
         ],
+        "instructionsRu": [
+          "Откройте новую книгу в Excel, Google Sheets или Calc.",
+          "Введите построчно не менее пяти условных ежемесячных расходов.",
+          "Проверьте заголовки, формат дат и сумм и сохраните файл."
+        ],
         "criteria": [
           "Har qator bitta xarajatni ifodalaydi.",
           "Sarlavhalar ma’lumotni aniq tushuntiradi.",
           "Summalar son sifatida kiritilib, valyuta ko‘rinishida ko‘rsatilgan."
+        ],
+        "criteriaRu": [
+          "Каждая строка описывает ровно один расход.",
+          "Заголовки ясно поясняют смысл столбцов.",
+          "Суммы введены как числа и оформлены в денежном формате."
         ]
       },
       "quiz": [
         {
           "id": "q_lesson_computer_08_04_01",
           "prompt": "Katak manzili C4 nimani bildiradi?",
+          "promptRu": "Что обозначает адрес ячейки C4?",
           "options": [
             "C-qator va 4-ustun",
             "Uchinchi ish varag‘i, to‘rtinchi fayl",
             "C ustun va 4-qator kesishgan katak",
             "Formula natijasi 4"
+          ],
+          "optionsRu": [
+            "Строку C и 4-й столбец",
+            "Третий лист, четвёртый файл",
+            "Ячейку на пересечении столбца C и 4-й строки",
+            "Результат формулы, равный 4"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -739,16 +1187,29 @@
             "Katak manzili varaq yoki fayl sonini bildirmaydi.",
             "To‘g‘ri: avval ustun harfi, keyin qator raqami keladi.",
             "Bu formula natijasi emas, joylashuv."
+          ],
+          "explanationsRu": [
+            "Строки обозначаются числами, а столбцы — буквами.",
+            "Адрес ячейки не обозначает количество листов или файлов.",
+            "Верно: сначала указывается буква столбца, затем номер строки.",
+            "Это координата ячейки, а не результат вычисления."
           ]
         },
         {
           "id": "q_lesson_computer_08_04_02",
           "prompt": "Xarajatlarni keyinchalik kategoriya bo‘yicha saralaysiz. Qaysi tuzilma ma’qul?",
+          "promptRu": "Позже вы планируете сортировать расходы по категориям. Какая структура таблицы подойдёт лучше?",
           "options": [
             "Birinchi qator sarlavha, har bir qator bitta xarajat, kategoriya alohida ustun",
             "Hamma ma’lumotni A1 katakka yozish",
             "Har bir xarajatni yangi faylga yozish",
             "Sarlavhalarni 10-qatorga yashirish"
+          ],
+          "optionsRu": [
+            "Первая строка — заголовки, каждая строка — один расход, категория в отдельном столбце",
+            "Записать все сведения в одну ячейку A1",
+            "Создавать отдельный файл под каждый расход",
+            "Спрятать заголовки в 10-й строке"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -756,16 +1217,29 @@
             "Bitta katakdan ma’lumotni tartiblab bo‘lmaydi.",
             "Bitta ish kitobida qatorlar bilan taqqoslash qulay.",
             "Sarlavha qatorda bo‘lishi kerak va ko‘rinib turishi foydali."
+          ],
+          "explanationsRu": [
+            "Верно: однотипные данные в отдельных столбцах делают сортировку простой и точной.",
+            "Из одной ячейки данные невозможно нормально сортировать.",
+            "В одной таблице сравнивать записи гораздо удобнее.",
+            "Заголовки должны находиться в верхней строке таблицы."
           ]
         },
         {
           "id": "q_lesson_computer_08_04_03",
           "prompt": "Summa ustuniga 5000 o‘rniga “besh ming so‘m” matnini yozdingiz. Nima muammo bo‘lishi mumkin?",
+          "promptRu": "В столбец суммы вместо 5000 вы ввели текст «пять тысяч сум». Какая проблема может возникнуть?",
           "options": [
             "Kompyuter sonni avtomatik oshiradi",
             "Wi-Fi uziladi",
             "Sarlavha o‘chadi",
             "Jadval qiymatni matn deb talqin qilib, hisoblashda qo‘shmasligi mumkin"
+          ],
+          "optionsRu": [
+            "Компьютер автоматически увеличит сумму",
+            "Отключится Wi-Fi",
+            "Удалятся заголовки",
+            "Таблица воспримет запись как текст и может не учесть её при расчётах"
           ],
           "correctIndex": 3,
           "explanations": [
@@ -773,16 +1247,29 @@
             "Katak qiymati internet ulanishini o‘zgartirmaydi.",
             "Bu sarlavha amali emas.",
             "To‘g‘ri: son qiymati son bo‘lib, valyuta ko‘rinishi format bilan beriladi."
+          ],
+          "explanationsRu": [
+            "Текст не увеличивает число автоматически.",
+            "Содержимое ячейки не влияет на интернет.",
+            "Это никак не удаляет заголовки.",
+            "Верно: числа нужно вводить цифрами, а знак валюты задавать форматом."
           ]
         },
         {
           "id": "q_lesson_computer_08_04_04",
           "prompt": "Excelda D3 katakni tanladingiz. Qaysi joy tanlangan?",
+          "promptRu": "В Excel вы выделили ячейку D3. Какое место в таблице выбрано?",
           "options": [
             "Ustun 3 va qator D",
             "D ustuni bilan 3-qator kesishmasi",
             "D nomli faylning 3-beti",
             "3-formula natijasi"
+          ],
+          "optionsRu": [
+            "Столбец 3 и строка D",
+            "Пересечение столбца D и 3-й строки",
+            "3-я страница файла под названием D",
+            "Результат 3-й формулы"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -790,16 +1277,29 @@
             "To‘g‘ri: D harfli ustun, 3 raqamli qator.",
             "Katak manzili fayl beti emas.",
             "Manzil formula natijasini anglatmaydi."
+          ],
+          "explanationsRu": [
+            "Порядок чтения столбца и строки перепутан.",
+            "Верно: столбец с буквой D и строка с номером 3.",
+            "Адрес ячейки не обозначает страницу файла.",
+            "Адрес указывает положение, а не результат формулы."
           ]
         },
         {
           "id": "q_lesson_computer_08_04_05",
           "prompt": "Jadvalni CSV ga saqlashni tanladingiz. Qaysi narsani bilish kerak?",
+          "promptRu": "Вы решили сохранить таблицу в формате CSV. Что важно учитывать?",
           "options": [
             "CSV barcha rasmlar, formulalar va formatni aynan saqlaydi",
             "CSV parollarni himoya qiladi",
             "CSV oddiy jadval qiymatlarini saqlaydi, lekin bir nechta varaq yoki format yo‘qolishi mumkin",
             "CSV faqat taqdimot uchun"
+          ],
+          "optionsRu": [
+            "CSV точно сохраняет все картинки, формулы и оформление",
+            "CSV защищает пароли шифрованием",
+            "CSV сохраняет простые табличные значения, но несколько листов и оформление могут потеряться",
+            "CSV предназначен только для презентаций"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -807,6 +1307,12 @@
             "CSV faylga maxfiylik himoyasini bermaydi.",
             "To‘g‘ri: CSV oddiy, vergul/ajratgichli qiymat matnidir; imkoniyatlari cheklangan.",
             "CSV elektron jadval ma’lumotlari uchun ishlatiladi."
+          ],
+          "explanationsRu": [
+            "CSV не хранит сложное оформление и возможности многолистовой книги.",
+            "CSV не добавляет защиту паролей.",
+            "Верно: CSV — простой текстовый формат значений с разделителями и ограниченными возможностями.",
+            "CSV используется для табличных данных, а не для презентаций."
           ]
         }
       ],
@@ -814,11 +1320,20 @@
         "Katak manzili ustun harfi va qator raqamidan tuziladi.",
         "Bir xil turdagi qiymatlarni alohida ustunga yozing, sonlarni matn qilib yubormang."
       ],
+      "summaryRu": [
+        "Адрес ячейки складывается из буквы столбца и номера строки.",
+        "Храните однотипные значения в отдельных столбцах и не записывайте числа словами."
+      ],
       "commonMistakes": [
         "Har bir yozuv uchun ustun sarlavhasi va bitta qator qoidasini buzish.",
         "Summalarni matn shaklida kiritib, hisoblashni kutish."
       ],
+      "commonMistakesRu": [
+        "Нарушать правило «заголовки сверху, одна строка — одна запись».",
+        "Вводить суммы текстом и ждать, что формула их посчитает."
+      ],
       "reminder": "Keyingi darsda SUM va AVERAGE formulalari bilan jadvalni hisoblashni o‘rganasiz.",
+      "reminderRu": "На следующем уроке вы научитесь считать итоги и средние значения формулами SUM и AVERAGE.",
       "sources": [
         "https://support.microsoft.com/en-us/excel",
         "https://support.google.com/docs/topic/9054603?hl=en"
@@ -831,7 +1346,10 @@
     },
     {
       "title": "Excel formulalari: SUM, AVERAGE va oddiy hisob-kitoblar",
+      "titleRu": "Формулы Excel: SUM, AVERAGE и простые вычисления",
       "description": "Xarajatlar jadvalida formulalar orqali jami va o‘rtacha qiymatni hisoblab, natijani tekshiring.",
+      "descriptionRu": "Вычисляйте сумму и среднее значение в таблице расходов с помощью формул и проверяйте результат.",
+      "translationSource": "ai",
       "estimatedMinutes": 10,
       "difficulty": "easy",
       "objectives": [
@@ -839,34 +1357,49 @@
         "SUM yoki tegishli mahalliy funksiya bilan oraliqni yig‘adi.",
         "AVERAGE yoki mahalliy muqobili bilan o‘rtacha qiymatni hisoblab, xatoni topadi."
       ],
+      "objectivesRu": [
+        "Начинает формулу в ячейке со знака равенства (=).",
+        "Суммирует диапазон с помощью функции SUM или её локализованного аналога.",
+        "Вычисляет среднее с помощью AVERAGE (или аналога) и проверяет возможные ошибки."
+      ],
       "introduction": "Beshta xarajatni kalkulyatorda alohida qo‘shish o‘rniga jadvalning o‘zi jami va o‘rtachani hisoblay oladi. Formula qiymatlarga bog‘langan bo‘lsa, raqam o‘zgarganda natija ham yangilanadi.",
+      "introductionRu": "Вместо того чтобы каждый раз складывать пять расходов на калькуляторе, таблица сама посчитает сумму и среднее. Если формула ссылается на ячейки, результат автоматически обновится при изменении чисел.",
       "explanation": [
         "Formula tenglik belgisi (=) bilan boshlanadi. Masalan, =B2+B3 ikkita katakni qo‘shadi. SUM funksiyasi =SUM(B2:B6) ko‘rinishida B2 dan B6 gacha bo‘lgan kataklar diapazonini yig‘adi. Ikki nuqta diapazon boshlanishi va oxirini bildiradi.",
         "AVERAGE diapazondagi raqamlarning o‘rtachasini hisoblaydi: =AVERAGE(B2:B6). AVERAGE bo‘sh va matnli kataklarni hisobga olmaydi, faqat raqamlarning o‘rtachasini oladi; nol kiritilgan katak esa hisobga kiradi. Formula natijasini kutilgan son bilan taqqoslab ko‘ring. Bu oddiy o‘rtacha qiymat, og‘irliklangan o‘rtacha emas.",
         "Funksiya nomi dastur tili va hudud sozlamasiga qarab mahalliy nomda ko‘rinishi mumkin: ingliz Excel da SUM, AVERAGE; rus lokalizatsiyasida ko‘pincha СУММ, СРЗНАЧ. Argument ajratgichi ham sozlamaga qarab vergul yoki nuqta-vergul bo‘lishi mumkin. Xatolik chiqsa, formula tili, qavs, diapazon va katak turi to‘g‘riligini tekshiring."
       ],
+      "explanationRu": [
+        "Формула всегда начинается со знака равенства (=). Например, =B2+B3 складывает две ячейки. Функция SUM в виде =SUM(B2:B6) складывает весь диапазон ячеек от B2 до B6; двоеточие задаёт начало и конец диапазона.",
+        "Функция AVERAGE вычисляет среднее арифметическое чисел в диапазоне: =AVERAGE(B2:B6). Пустые и текстовые ячейки по-разному влияют на расчёт, поэтому сверяйте результат с примерной оценкой. Это простое среднее, а не средневзвешенное.",
+        "Названия функций зависят от языка интерфейса: в английском Excel это SUM и AVERAGE, а в русской локализации чаще всего СУММ и СРЗНАЧ. Разделителем аргументов в зависимости от региональных настроек может быть запятая или точка с запятой. При ошибке проверьте язык функции, скобки, диапазон и тип данных в ячейках."
+      ],
       "terms": [
         {
           "term": "Formula",
           "meaning": "Katak qiymatlaridan hisob-kitob bajaradigan ifoda.",
+          "meaningRu": "Выражение, выполняющее вычисления на основе значений ячеек.",
           "en": "Formula",
           "ru": "Формула"
         },
         {
           "term": "Funksiya",
           "meaning": "Ma’lum hisobni bajaradigan tayyor formula buyrug‘i.",
+          "meaningRu": "Готовая команда внутри формулы для выполнения типового расчёта.",
           "en": "Function",
           "ru": "Функция"
         },
         {
           "term": "Diapazon",
           "meaning": "Bir nechta katakdan iborat tanlangan oraliq.",
+          "meaningRu": "Выделенная группа нескольких смежных ячеек.",
           "en": "Range",
           "ru": "Диапазон"
         },
         {
           "term": "AVERAGE",
           "meaning": "Berilgan raqamlarning oddiy arifmetik o‘rtachasini hisoblaydigan funksiya.",
+          "meaningRu": "Функция, вычисляющая простое среднее арифметическое указанных чисел.",
           "en": "AVERAGE",
           "ru": "СРЗНАЧ"
         }
@@ -874,19 +1407,25 @@
       "demonstration": [
         {
           "action": "Jami katagini tanlang",
+          "actionRu": "Выберите ячейку для итога",
           "detail": "Xarajatlar jadvalida summalar B2:B6 da bo‘lsa, jami katagiga =SUM(B2:B6) yozing. Rus lokalizatsiyasida =СУММ(B2:B6) bo‘lishi mumkin.",
+          "detailRu": "Если суммы расходов находятся в B2:B6, введите в итоговую ячейку =SUM(B2:B6). В русской локализации это может быть =СУММ(B2:B6).",
           "en": "SUM",
           "ru": "СУММ"
         },
         {
           "action": "O‘rtachani hisoblang",
+          "actionRu": "Вычислите среднее",
           "detail": "Boshqa katakka =AVERAGE(B2:B6) kiriting; funksiya nomi va ajratgich ilova tiliga qarab farqlanishi mumkin.",
+          "detailRu": "В другую ячейку введите =AVERAGE(B2:B6); название функции и разделитель могут зависеть от языка программы.",
           "en": "AVERAGE",
           "ru": "СРЗНАЧ"
         },
         {
           "action": "Natijani tekshiring",
+          "actionRu": "Проверьте расчёт",
           "detail": "Kichik misol bilan qo‘lda taxminiy natijani tekshiring; katakdagi raqamni o‘zgartirganda formula natijasi qayta hisoblanganini ko‘ring.",
+          "detailRu": "Прикиньте ответ вручную на простом примере; измените одно число в столбце и убедитесь, что формула пересчитала итог.",
           "en": "Formula bar",
           "ru": "Строка формул"
         }
@@ -894,6 +1433,7 @@
       "visual": {
         "kind": "spreadsheet",
         "title": "Formula katakdan diapazonga qaraydi",
+        "titleRu": "Формула обращается к диапазону ячеек",
         "labels": [
           "B2: 5 000",
           "B3: 12 000",
@@ -901,21 +1441,40 @@
           "Jami: =SUM(B2:B4)",
           "O‘rtacha: =AVERAGE(B2:B4)"
         ],
-        "caption": "Formula katak qiymatlarini ishlatadi; raqam o‘zgarsa natija ham yangilanadi. Mahalliy til sozlamasida funksiya nomi o‘zgarishi mumkin."
+        "labelsRu": [
+          "Ячейка B2: 5 000",
+          "Ячейка B3: 12 000",
+          "Ячейка B4: 8 000",
+          "Итого: =SUM(B2:B4)",
+          "Среднее: =AVERAGE(B2:B4)"
+        ],
+        "caption": "Formula katak qiymatlarini ishlatadi; raqam o‘zgarsa natija ham yangilanadi. Mahalliy til sozlamasida funksiya nomi o‘zgarishi mumkin.",
+        "captionRu": "Формула использует значения из ячеек: при изменении числа итог обновится сам. В локализованных версиях названия функций могут отличаться."
       },
       "activity": {
         "kind": "spreadsheet",
         "goal": "Xayoliy xarajatlar uchun jami va o‘rtachani hisoblang.",
+        "goalRu": "Вычислите итоговую и среднюю суммы для учебных расходов.",
         "instructions": [
           "Beshta raqamni jadvalga kiriting.",
           "SUM formulasi bilan diapazonni hisoblang.",
           "AVERAGE formulasi natijasini taxminiy qo‘lda tekshiring."
         ],
-        "task": "So‘mda besh xayoliy xarajat kiriting, jami va o‘rtacha xarajatni ko‘rsating; formula nomi rus tilida bo‘lsa mahalliy nomidan foydalaning."
+        "instructionsRu": [
+          "Введите в таблицу пять чисел.",
+          "Посчитайте сумму диапазона с помощью формулы SUM.",
+          "Сравните результат AVERAGE с ручной оценкой."
+        ],
+        "task": "So‘mda besh xayoliy xarajat kiriting, jami va o‘rtacha xarajatni ko‘rsating; formula nomi rus tilida bo‘lsa mahalliy nomidan foydalaning.",
+        "taskRu": "Введите пять условных расходов в сумах, найдите общую и среднюю суммы; если интерфейс на русском языке, используйте локализованные имена функций."
       },
       "examples": [
         "Do‘kon savatchasidagi narxlar jami xarajatni hisoblash uchun SUM ga mos.",
         "Bir haftadagi kunlik kitob o‘qish daqiqalarining odatiy darajasini AVERAGE bilan topish mumkin."
+      ],
+      "examplesRu": [
+        "Для подсчёта общей стоимости покупок в корзине подходит функция SUM.",
+        "Среднее количество минут чтения в день за неделю удобно найти с помощью AVERAGE."
       ],
       "assignment": {
         "instructions": [
@@ -923,17 +1482,34 @@
           "Jami va o‘rtacha qiymatni alohida formulalar bilan hisoblang.",
           "Bitta qiymatni o‘zgartirib, natija avtomatik yangilanganini tekshiring."
         ],
+        "instructionsRu": [
+          "Введите 5–8 условных сумм в таблицу ежемесячных расходов.",
+          "Посчитайте итог и среднее значение отдельными формулами.",
+          "Измените одно значение и убедитесь, что итог обновился автоматически."
+        ],
         "criteria": [
           "Formula tenglik belgisi bilan boshlanadi.",
           "Diapazon barcha tegishli kataklarni qamrab oladi.",
           "Jami va o‘rtacha tushunchalarini farqlab, natijani tekshiradi."
+        ],
+        "criteriaRu": [
+          "Формула начинается со знака равенства (=).",
+          "Диапазон охватывает все нужные ячейки.",
+          "Различает сумму и среднее значение и проверяет полученный результат."
         ]
       },
       "quiz": [
         {
           "id": "q_lesson_computer_08_05_01",
           "prompt": "B2 dan B6 gacha bo‘lgan xarajatlarni qo‘shish uchun qaysi formula mos?",
+          "promptRu": "Какая формула правильно сложит расходы в ячейках от B2 до B6?",
           "options": [
+            "SUM(B2-B6)",
+            "=AVERAGE(B2:B6)",
+            "B2:B6=SUM",
+            "=SUM(B2:B6)"
+          ],
+          "optionsRu": [
             "SUM(B2-B6)",
             "=AVERAGE(B2:B6)",
             "B2:B6=SUM",
@@ -945,16 +1521,29 @@
             "AVERAGE o‘rtacha hisoblaydi, jami emas.",
             "Bu yozuv formulani boshlamaydi.",
             "To‘g‘ri: SUM diapazonni yig‘adi, formula tenglik bilan boshlanadi."
+          ],
+          "explanationsRu": [
+            "Отсутствует знак равенства, а минус не обозначает диапазон.",
+            "AVERAGE вычисляет среднее, а не сумму.",
+            "Такая запись не является корректной формулой.",
+            "Верно: формула начинается со знака «=», а SUM складывает диапазон B2:B6."
           ]
         },
         {
           "id": "q_lesson_computer_08_05_02",
           "prompt": "Jami xarajat 100 000 so‘m, 5 ta xarajat bor. Oddiy o‘rtacha nima?",
+          "promptRu": "Общая сумма 5 расходов составила 100 000 сум. Чему равно простое среднее?",
           "options": [
             "100 000 so‘m",
             "20 000 so‘m",
             "500 000 so‘m",
             "5 so‘m"
+          ],
+          "optionsRu": [
+            "100 000 сум",
+            "20 000 сум",
+            "500 000 сум",
+            "5 сум"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -962,16 +1551,29 @@
             "To‘g‘ri: 100 000 ni 5 ga bo‘lganda 20 000.",
             "Bu jami qiymatni beshga ko‘paytirgan bo‘lardi.",
             "Bu sonlarni noto‘g‘ri teskari qo‘llash."
+          ],
+          "explanationsRu": [
+            "Это общая сумма, а не среднее значение.",
+            "Верно: 100 000 разделить на 5 равно 20 000.",
+            "Это результат умножения, а не деления на количество.",
+            "Числа использованы в неверном порядке."
           ]
         },
         {
           "id": "q_lesson_computer_08_05_03",
           "prompt": "Rus tilidagi Excel da =SUM(...) yozganda funksiya topilmayapti. Nimani tekshirasiz?",
+          "promptRu": "В русскоязычном Excel при вводе =SUM(...) программа не распознаёт функцию. Что проверить?",
           "options": [
             "Monitor yorqinligi",
             "Fayl nomidagi harflar",
             "Ilova tiliga mos mahalliy funksiya nomi, masalan СУММ",
             "Wi-Fi tarmog‘i"
+          ],
+          "optionsRu": [
+            "Яркость монитора",
+            "Буквы в имени файла",
+            "Локализованное название функции для языка программы, например СУММ",
+            "Сеть Wi-Fi"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -979,16 +1581,29 @@
             "Fayl nomi katak funksiyasi nomini belgilamaydi.",
             "To‘g‘ri: lokalizatsiyada funksiya nomi СУММ bo‘lishi mumkin.",
             "Wi-Fi hisoblashda qatnashmaydi."
+          ],
+          "explanationsRu": [
+            "Яркость экрана не влияет на формулы.",
+            "Имя файла не определяет названия встроенных функций.",
+            "Верно: в русской локализации Excel функция может называться СУММ.",
+            "Wi-Fi не участвует в вычислениях формулы."
           ]
         },
         {
           "id": "q_lesson_computer_08_05_04",
           "prompt": "Bitta xarajat summasini o‘zgartirdingiz, ammo formula natijasi yangilanmadi. Qaysi tekshiruv foydali?",
+          "promptRu": "Вы изменили одну сумму расхода, но результат формулы не обновился. Что полезно проверить?",
           "options": [
             "Katak son sifatida kiritilgani, diapazonga kirgani va formula to‘g‘ri yozilganini ko‘rish",
             "Jadval rangini almashtirish",
             "Xarajat matnini o‘chirish",
             "Boshqa faylni ochish"
+          ],
+          "optionsRu": [
+            "Введено ли значение как число, входит ли ячейка в диапазон и верно ли записана формула",
+            "Сменить цвет заливки таблицы",
+            "Удалить описание расхода",
+            "Открыть другой файл"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -996,16 +1611,29 @@
             "Rang hisoblashni boshqarmaydi.",
             "Matnni o‘chirish sababni aniqlamaydi va ma’lumotni yo‘qotishi mumkin.",
             "Boshqa fayl natijani tuzatmaydi."
+          ],
+          "explanationsRu": [
+            "Верно: проверьте тип данных, границы диапазона и правильность записи формулы.",
+            "Цвет оформления не влияет на вычисления.",
+            "Удаление текста не решит проблему и сотрёт нужные данные.",
+            "Другой файл не исправит текущую формулу."
           ]
         },
         {
           "id": "q_lesson_computer_08_05_05",
           "prompt": "AVERAGE va SUM nimasi bilan farq qiladi?",
+          "promptRu": "Чем функция AVERAGE отличается от SUM?",
           "options": [
             "Ikkalasi ham faqat faylni saqlaydi",
             "AVERAGE hamisha eng katta sonni beradi",
             "SUM kataklarni alifbo bo‘yicha tartiblaydi",
             "SUM qiymatlarni qo‘shadi, AVERAGE oddiy o‘rtachani hisoblaydi"
+          ],
+          "optionsRu": [
+            "Обе просто сохраняют файл",
+            "AVERAGE всегда возвращает самое большое число",
+            "SUM сортирует ячейки по алфавиту",
+            "SUM складывает значения, а AVERAGE вычисляет простое среднее"
           ],
           "correctIndex": 3,
           "explanations": [
@@ -1013,6 +1641,12 @@
             "O‘rtacha eng katta qiymat bo‘lishi shart emas.",
             "Saralash alohida jadval amalidir.",
             "To‘g‘ri: funksiyalar turli hisob bajaradi."
+          ],
+          "explanationsRu": [
+            "Формулы не выполняют сохранение файла.",
+            "Среднее вовсе не обязано совпадать с максимумом.",
+            "Сортировка — отдельная операция с таблицей.",
+            "Верно: эти функции выполняют разные вычисления."
           ]
         }
       ],
@@ -1020,11 +1654,20 @@
         "Formula = belgisi bilan boshlanadi; SUM jami, AVERAGE oddiy o‘rtacha qiymatni topadi.",
         "Funksiya nomi va ajratgich ilova tiliga qarab farq qilishi mumkin; natijani tekshiring."
       ],
+      "summaryRu": [
+        "Формула начинается со знака «=»; SUM находит сумму, а AVERAGE — простое среднее.",
+        "Названия функций и разделители зависят от языка программы; всегда проверяйте результат."
+      ],
       "commonMistakes": [
         "Formula oldiga = qo‘ymaslik yoki noto‘g‘ri diapazon tanlash.",
         "AVERAGE ni jami, SUM ni o‘rtacha deb adashtirish."
       ],
+      "commonMistakesRu": [
+        "Забывать знак «=» перед формулой или указывать неверный диапазон.",
+        "Путать AVERAGE (среднее) и SUM (сумму)."
+      ],
       "reminder": "Keyingi darsda jadvalni formatlab, filtrlab va diagramma tuzasiz.",
+      "reminderRu": "На следующем уроке вы научитесь форматировать, фильтровать таблицы и строить диаграммы.",
       "sources": [
         "https://support.microsoft.com/en-us/office/overview-of-formulas-in-excel-ecfdc708-9162-49e8-b993-c311f47ca173",
         "https://support.microsoft.com/en-us/office/sum-function-043e1c7d-7726-4e80-8f32-07b23e057f89",
@@ -1038,7 +1681,10 @@
     },
     {
       "title": "Jadvalni formatlash, saralash, filtrlash va diagramma yaratish",
+      "titleRu": "Форматирование таблиц, сортировка, фильтрация и создание диаграмм",
       "description": "Xarajatlar ro‘yxatini o‘qilishi oson qilib, butun qatorlarni saqlagan holda saralab va diagrammada ko‘rsating.",
+      "descriptionRu": "Оформляйте список расходов для лёгкого чтения, сортируйте строки целиком без путаницы и визуализируйте данные на диаграмме.",
+      "translationSource": "ai",
       "estimatedMinutes": 10,
       "difficulty": "easy",
       "objectives": [
@@ -1046,34 +1692,49 @@
         "Butun jadvalni bitta ustun bo‘yicha saralaydi yoki filtrlaydi.",
         "Savolga mos diagramma tanlab, sarlavha va o‘qlarni belgilaydi."
       ],
+      "objectivesRu": [
+        "Применяет подходящее оформление заголовков и числовых форматов.",
+        "Сортирует и фильтрует таблицу целиком по выбранному столбцу.",
+        "Подбирает диаграмму под вопрос и подписывает заголовок и оси."
+      ],
       "introduction": "Xarajatlar jadvalida qaysi kategoriya ko‘p pul olganini tez topish kerak. Format, filter va chart javobni ko‘rsatadi, lekin noto‘g‘ri diapazon tanlansa qatorlardagi ma’lumotlar aralashadi.",
+      "introductionRu": "Нужно быстро понять, на какую категорию ушло больше всего денег. Форматирование, фильтр и диаграмма дадут наглядный ответ, но при неверном выделении диапазона данные в строках перепутаются.",
       "explanation": [
         "Sarlavha qatorini qalin qilish, summani so‘m valyutasida ko‘rsatish va ustun kengligini moslash jadvalni o‘qishga yordam beradi. Format qiymatni o‘zgartirmaydi, faqat ko‘rinishini belgilaydi. Rangdan tashqari sarlavha va matn ham ma’noni ko‘rsatsin.",
         "Sort butun jadvaldagi qatorlarni bir ustun bo‘yicha tartiblaydi. Saralashdan oldin sarlavha qatori borligini va barcha ustunli jadval tanlanganini tekshiring; faqat summa ustunini yolg‘iz tartiblash sanani noto‘g‘ri yozuv bilan bog‘lab qo‘yishi mumkin. Filter ayrim qatorlarni vaqtincha yashiradi, ma’lumotni o‘chirmaydi.",
         "Diagramma savolga mos bo‘lishi kerak: vaqt bo‘yicha o‘zgarish uchun chiziqli, kategoriya taqqoslash uchun ustunli diagramma mos bo‘lishi mumkin. Diagrammaga mazmunli sarlavha, kerak bo‘lsa o‘q nomi va birlik qo‘shing. Diagramma manba jadvalidagi xatoni tuzatmaydi, avval raqamlar va tanlangan ma’lumotni tekshiring."
       ],
+      "explanationRu": [
+        "Выделение строки заголовков жирным, денежный формат для сумм и удобная ширина столбцов делают таблицу читаемой. Форматирование меняет только внешний вид, не сами числа. Помимо цвета используйте ясные подписи и заголовки.",
+        "Сортировка (Sort) упорядочивает все строки таблицы по выбранному столбцу. Перед сортировкой убедитесь, что строка заголовков распознана и выделены все столбцы таблицы: сортировка одного столбца с суммами оторвёт суммы от их дат и описаний. Фильтр (Filter) временно скрывает неподходящие строки, не удаляя данные.",
+        "Диаграмма должна отвечать на поставленный вопрос: для изменений во времени подходит линейный график, а для сравнения категорий — столбчатая диаграмма. Добавьте понятный заголовок, а при необходимости — подписи осей и единицы измерения. Диаграмма не исправляет ошибки в исходной таблице, поэтому сначала проверьте цифры и выбранный диапазон."
+      ],
       "terms": [
         {
           "term": "Saralash",
           "meaning": "Qatorlarni tanlangan qiymat bo‘yicha tartibga keltirish.",
+          "meaningRu": "Упорядочивание строк таблицы по значениям выбранного столбца.",
           "en": "Sort",
           "ru": "Сортировка"
         },
         {
           "term": "Filter",
           "meaning": "Shartga mos qatorlarni ko‘rsatib, boshqalarini vaqtincha yashirish.",
+          "meaningRu": "Отображение только строк, подходящих под условие, с временным скрытием остальных.",
           "en": "Filter",
           "ru": "Фильтр"
         },
         {
           "term": "Diagramma",
           "meaning": "Qiymat yoki o‘zgarishlarni vizual taqqoslash usuli.",
+          "meaningRu": "Наглядный визуальный способ сравнения значений или динамики изменений.",
           "en": "Chart",
           "ru": "Диаграмма"
         },
         {
           "term": "Sarlavha qatori",
           "meaning": "Har ustundagi ma’lumot turini nomlaydigan qator.",
+          "meaningRu": "Верхняя строка таблицы с названиями данных в каждом столбце.",
           "en": "Header row",
           "ru": "Строка заголовков"
         }
@@ -1081,19 +1742,25 @@
       "demonstration": [
         {
           "action": "Jadvalni formatlang",
+          "actionRu": "Отформатируйте таблицу",
           "detail": "Sarlavhani ajrating, summa ustunini so‘m valyutasida ko‘rsating va kenglikni o‘qiladigan qiling.",
+          "detailRu": "Выделите заголовки, задайте денежный формат для столбца сумм и подберите читаемую ширину столбцов.",
           "en": "Format as Table",
           "ru": "Форматировать как таблицу"
         },
         {
           "action": "Butun jadvalni saralang",
+          "actionRu": "Отсортируйте таблицу целиком",
           "detail": "Jadvalning ichidagi katakni tanlang, sort buyrug‘ida sarlavhani ko‘rsatishni belgilang va barcha qatorlar birga ketayotganini tekshiring.",
+          "detailRu": "Поставьте курсор внутри таблицы, включите учёт строки заголовков при сортировке и убедитесь, что строки переместились целиком.",
           "en": "Sort A to Z / Smallest to Largest",
           "ru": "Сортировка от А до Я / По возрастанию"
         },
         {
           "action": "Filter va diagramma",
+          "actionRu": "Примените фильтр и постройте диаграмму",
           "detail": "Kategoriya bo‘yicha filter qo‘llang, so‘ng kategoriya jami uchun mos ustunli diagramma va aniq sarlavha yarating.",
+          "detailRu": "Отфильтруйте нужную категорию, а затем создайте столбчатую диаграмму по суммам категорий с понятным заголовком.",
           "en": "Filter / Insert Chart",
           "ru": "Фильтр / Вставить диаграмму"
         }
@@ -1101,6 +1768,7 @@
       "visual": {
         "kind": "spreadsheet",
         "title": "Saralashda qatorlar birga harakat qiladi",
+        "titleRu": "При сортировке строки перемещаются целиком",
         "labels": [
           "Sarlavha qatori",
           "Sana",
@@ -1109,21 +1777,41 @@
           "Summa (so‘m)",
           "Filter: faqat tanlangan kategoriya"
         ],
-        "caption": "Barcha ustunli jadvalni tanlang. Filter qolgan qatorlarni vaqtincha yashiradi; diagramma esa tanlangan ma’lumotni ko‘rsatadi."
+        "labelsRu": [
+          "Строка заголовков",
+          "Дата",
+          "Категория",
+          "Описание",
+          "Сумма (сум)",
+          "Фильтр: только выбранная категория"
+        ],
+        "caption": "Barcha ustunli jadvalni tanlang. Filter qolgan qatorlarni vaqtincha yashiradi; diagramma esa tanlangan ma’lumotni ko‘rsatadi.",
+        "captionRu": "Выделяйте таблицу со всеми столбцами. Фильтр временно скрывает лишние строки, а диаграмма визуализирует выбранные данные."
       },
       "activity": {
         "kind": "spreadsheet",
         "goal": "Jadvalni buzmasdan saralab, kategoriya bo‘yicha natijani ko‘rsating.",
+        "goalRu": "Отсортируйте таблицу без нарушения строк и отобразите итоги по категориям.",
         "instructions": [
           "Sarlavha qatori va butun jadval diapazonini tanlang.",
           "Summani kamayish tartibida saralang va qatorlar mos qolganini tekshiring.",
           "Bitta kategoriya filtri va taqqoslovchi diagramma yarating."
         ],
-        "task": "Xayoliy oy xarajatlarida eng katta xarajatni toping, bozor kategoriyasini filtrlang va kategoriya jami diagrammasini sarlavhalang."
+        "instructionsRu": [
+          "Выберите строку заголовков и весь диапазон таблицы.",
+          "Отсортируйте суммы по убыванию и убедитесь, что строки сохранили соответствие.",
+          "Примените фильтр по одной категории и создайте сравнительную диаграмму."
+        ],
+        "task": "Xayoliy oy xarajatlarida eng katta xarajatni toping, bozor kategoriyasini filtrlang va kategoriya jami diagrammasini sarlavhalang.",
+        "taskRu": "Найдите самый крупный расход среди учебных данных за месяц, отфильтруйте категорию «Рынок» и подпишите диаграмму сумм по категориям."
       },
       "examples": [
         "Haftalik o‘qish daqiqalarini kun bo‘yicha saralab, chiziqli diagrammada o‘zgarishni ko‘rsatish.",
         "Mahsulotlar ro‘yxatida omborda qolganlarini filter bilan ko‘rish."
+      ],
+      "examplesRu": [
+        "Отсортировать минуты чтения за неделю по дням и показать динамику линейным графиком.",
+        "С помощью фильтра быстро увидеть в списке товаров только позиции в наличии на складе."
       ],
       "assignment": {
         "instructions": [
@@ -1131,21 +1819,38 @@
           "Butun jadvalni summa bo‘yicha saralab, eng katta 3 yozuvni aniqlang.",
           "Kategoriya bo‘yicha filter va tegishli diagramma yarating."
         ],
+        "instructionsRu": [
+          "Оформите таблицу расходов минимум из 6 строк.",
+          "Отсортируйте всю таблицу по сумме и определите 3 самых крупных расхода.",
+          "Настройте фильтр по категории и постройте подходящую диаграмму."
+        ],
         "criteria": [
           "Saralashda qatorlar orasidagi yozuvlar saqlangan.",
           "Filter kerakli qatorlarni ko‘rsatib, boshqalarini o‘chirmagan.",
           "Diagrammada mazmunli sarlavha va mos qiymatlar bor."
+        ],
+        "criteriaRu": [
+          "При сортировке соответствие данных внутри строк сохранено.",
+          "Фильтр показывает нужные строки, не удаляя остальные.",
+          "Диаграмма имеет осмысленный заголовок и корректные значения."
         ]
       },
       "quiz": [
         {
           "id": "q_lesson_computer_08_06_01",
           "prompt": "Faqat summa ustunini alohida saraladingiz, endi izoh boshqa xarajat qatoriga mos tushmay qoldi. Qanday oldini olasiz?",
+          "promptRu": "Вы отсортировали только столбец сумм отдельно, и теперь описания не совпадают со своими расходами. Как этого избежать?",
           "options": [
             "Barcha ustunli jadvalni va sarlavha qatorini birga tanlash",
             "Faqat summalarni ranglash",
             "Avval barcha izohlarni o‘chirish",
             "Diagramma turini o‘zgartirish"
+          ],
+          "optionsRu": [
+            "Выделять все столбцы таблицы вместе со строкой заголовков",
+            "Просто раскрасить столбец сумм",
+            "Сначала удалить все описания",
+            "Сменить тип диаграммы"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -1153,16 +1858,29 @@
             "Rang qatorlarni bog‘lab turmaydi.",
             "Izohni o‘chirish ma’lumotni yo‘qotadi.",
             "Diagramma sort tanlovini tuzatmaydi."
+          ],
+          "explanationsRu": [
+            "Верно: все значения одной строки должны перемещаться вместе.",
+            "Заливка цветом не связывает столбцы при сортировке.",
+            "Удаление описаний приведёт к потере информации.",
+            "Диаграмма не исправляет ошибку сортировки."
           ]
         },
         {
           "id": "q_lesson_computer_08_06_02",
           "prompt": "Filter qo‘llangandan keyin ayrim qatorlar ko‘rinmayapti. Odatda nima sodir bo‘lgan?",
+          "promptRu": "После включения фильтра часть строк пропала с экрана. Что обычно произошло?",
           "options": [
             "Barcha ma’lumot doimiy o‘chirildi",
             "Fayl PDF ga aylandi",
             "Mos bo‘lmagan qatorlar vaqtincha yashirilgan, o‘chirilmagan",
             "Ustun nomlari yo‘qoldi"
+          ],
+          "optionsRu": [
+            "Все данные навсегда удалились",
+            "Файл превратился в PDF",
+            "Неподходящие строки временно скрыты, но не удалены",
+            "Исчезли названия столбцов"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -1170,16 +1888,29 @@
             "Filter eksport formatini o‘zgartirmaydi.",
             "To‘g‘ri: filter ko‘rinadigan qatorlarni cheklaydi va filterni olib tashlash mumkin.",
             "Ustun nomi tanlovga qarab ko‘rinishi kerak."
+          ],
+          "explanationsRu": [
+            "Фильтр не удаляет данные.",
+            "Фильтр не меняет формат файла.",
+            "Верно: фильтр лишь ограничивает показ строк, и его можно снять.",
+            "Заголовки столбцов остаются на месте."
           ]
         },
         {
           "id": "q_lesson_computer_08_06_03",
           "prompt": "Olti kategoriya xarajatlarini bir-biri bilan taqqoslamoqchisiz. Qaysi diagramma boshlang‘ich tanlov?",
+          "promptRu": "Вы хотите сравнить расходы по шести категориям. Какая диаграмма лучше для начала?",
           "options": [
             "Tasodifiy rasm",
             "Kategoriya nomlari bo‘yicha ustunli diagramma",
             "Faqat bezakli 3D diagramma",
             "Bo‘sh sahifa"
+          ],
+          "optionsRu": [
+            "Случайная картинка",
+            "Столбчатая диаграмма по названиям категорий",
+            "Только декоративная 3D-диаграмма",
+            "Пустая страница"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -1187,16 +1918,29 @@
             "To‘g‘ri: ustunli diagramma kategoriyalarni taqqoslashga mos.",
             "3D effekt o‘qishni yomonlashtirishi mumkin, taqqoslashga zarur emas.",
             "Bo‘sh sahifa ma’lumot taqqoslamaydi."
+          ],
+          "explanationsRu": [
+            "Случайная картинка не отражает данные.",
+            "Верно: столбчатая диаграмма отлично подходит для сравнения категорий.",
+            "3D-эффекты часто мешают точному чтению значений.",
+            "Пустой лист ничего не сравнивает."
           ]
         },
         {
           "id": "q_lesson_computer_08_06_04",
           "prompt": "Filterda “Bozor” tanladingiz. Bu nima qiladi?",
+          "promptRu": "В фильтре вы выбрали категорию «Рынок». Что сделает программа?",
           "options": [
             "Boshqa kategoriyalarni doimiy o‘chiradi",
             "Summani avtomatik hisoblaydi",
             "Jadvalni emailga yuboradi",
             "Boshqa kategoriyalarni vaqtincha yashirib, bozor qatorlarini ko‘rsatadi"
+          ],
+          "optionsRu": [
+            "Навсегда удалит остальные категории",
+            "Автоматически посчитает общую сумму",
+            "Отправит таблицу по электронной почте",
+            "Временно скроет остальные категории и покажет только строки «Рынок»"
           ],
           "correctIndex": 3,
           "explanations": [
@@ -1204,16 +1948,29 @@
             "Hisob uchun formula kerak.",
             "Filter faylni yubormaydi.",
             "To‘g‘ri: filter shartga mos qatorlarni ko‘rsatadi."
+          ],
+          "explanationsRu": [
+            "Фильтр не является командой удаления.",
+            "Для подсчёта суммы нужна формула.",
+            "Фильтр не отправляет файлы.",
+            "Верно: фильтр оставляет на экране только подходящие под условие строки."
           ]
         },
         {
           "id": "q_lesson_computer_08_06_05",
           "prompt": "Diagrammada “Series 1” deb turibdi va so‘m birligi ko‘rinmaydi. Qanday yaxshilaysiz?",
+          "promptRu": "На диаграмме написано «Series 1» и не указаны единицы измерения (сумы). Как улучшить диаграмму?",
           "options": [
             "Mazmunli diagramma sarlavhasi va kerakli o‘q/birlik nomini qo‘shish",
             "Sarlavhani yashirish",
             "Barcha sonlarni kamaytirish",
             "Jadval ma’lumotini o‘chirish"
+          ],
+          "optionsRu": [
+            "Добавить понятный заголовок диаграммы и подписи осей/единиц измерения",
+            "Вообще скрыть заголовок",
+            "Уменьшить все числа",
+            "Удалить исходные данные таблицы"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -1221,6 +1978,12 @@
             "Sarlavhasiz maqsad noma’lum qoladi.",
             "Qiymatni o‘zgartirish dalilni buzadi.",
             "Manba ma’lumotni o‘chirish diagrammani ham buzadi."
+          ],
+          "explanationsRu": [
+            "Верно: заголовок и единицы измерения помогают читателю правильно понять диаграмму.",
+            "Без заголовка смысл диаграммы останется неясным.",
+            "Искажать исходные значения недопустимо.",
+            "Удаление исходных данных сломает саму диаграмму."
           ]
         }
       ],
@@ -1228,12 +1991,22 @@
         "Format ko‘rinishni yaxshilaydi; sort butun qatorlarni birga ko‘chirishi shart.",
         "Filter qatorni yashiradi; mos diagramma ma’lumotni tushuntiradi."
       ],
+      "summaryRu": [
+        "Форматирование улучшает читаемость, а сортировка должна перемещать строки целиком.",
+        "Фильтр временно скрывает строки; удачная диаграмма ясно объясняет данные."
+      ],
       "commonMistakes": [
         "Bitta ustunni yolg‘iz saralash.",
         "Filter qatorlarni o‘chiradi deb o‘ylash.",
         "Diagrammada sarlavha va o‘lchov birligini qoldirmaslik."
       ],
+      "commonMistakesRu": [
+        "Сортировать один столбец отдельно от остальной таблицы.",
+        "Думать, что фильтр удаляет скрытые строки.",
+        "Оставлять диаграмму без понятного заголовка и единиц измерения."
+      ],
       "reminder": "Keyingi darsda jadval va hujjatdagi ma’lumotdan taqdimot tayyorlaysiz.",
+      "reminderRu": "На следующем уроке вы научитесь создавать презентации на основе данных из документов и таблиц.",
       "sources": [
         "https://support.google.com/docs/topic/9054603?hl=en",
         "https://support.microsoft.com/en-us/office/filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e",
@@ -1247,7 +2020,10 @@
     },
     {
       "title": "PowerPoint: taqdimot yaratish va namoyish qilish",
+      "titleRu": "PowerPoint: создание и показ презентаций",
       "description": "Maktab mavzusini aniq sarlavhalar, qisqa matn va tegishli tasvirlar bilan taqdim eting.",
+      "descriptionRu": "Представляйте учебную тему с ясными заголовками, коротким текстом и уместными изображениями.",
+      "translationSource": "ai",
       "estimatedMinutes": 10,
       "difficulty": "easy",
       "objectives": [
@@ -1255,34 +2031,49 @@
         "Slaydda bitta asosiy fikrni qisqa matn va tegishli vizual bilan ko‘rsatadi.",
         "Slayd-shouni boshlaydi va faylni mos formatda saqlaydi."
       ],
+      "objectivesRu": [
+        "Выстраивает заголовки и порядок слайдов с учётом цели и аудитории.",
+        "Показывает на каждом слайде одну главную мысль с коротким текстом и подходящим визуалом.",
+        "Запускает показ слайдов и сохраняет презентацию в нужном формате."
+      ],
       "introduction": "Siz Navro‘z an’analari haqida sinfga 3 daqiqalik taqdimot qilasiz. Slaydlar gapirishingizga yordam berishi kerak; ular uzun inshoni ekranga ko‘chirish uchun emas.",
+      "introductionRu": "Вам предстоит сделать 3-минутное выступление перед классом о традициях Навруза. Слайды должны помогать вашей речи, а не переносить длинное сочинение целиком на экран.",
       "explanation": [
         "Yaxshi taqdimot avval auditoriya va maqsadni aniqlaydi: tinglovchi nimani eslab qolishi kerak? Uch daqiqalik mavzuga kirish, 2-3 asosiy fikr va yakun yetishi mumkin. Har bir slaydda bitta asosiy xabar bo‘lsin; umumiy slayd soni vazifa va nutq vaqtiga bog‘liq.",
         "Matnni qisqa qiling: sarlavha va bir nechta tayanch ibora, qolganini og‘zaki izohlang. Matn bilan fon kontrasti yetarli bo‘lsin, mayda yozuv va bezakli animatsiya diqqatni chalg‘itadi. Rasm yoki diagramma fikrni tushuntirsin, manbasi ko‘rsatilishi kerak.",
         "Slayd-shouni boshidan yoki joriy slayddan boshlash mumkin; prezentatsiya paytida o‘qituvchi boshqaruvi va qurilma sozlamasi farqlanishi mumkin. Taqdimotni .pptx sifatida tahrir uchun saqlang; agar ko‘rish kifoya bo‘lsa, topshiriq ruxsat etsa PDF eksport qiling. Boshqa kompyuterda shrift va video kabi elementlar boshqacha ko‘rinishi mumkin, shuning uchun oldindan ko‘ring."
       ],
+      "explanationRu": [
+        "Хорошая презентация начинается с понимания аудитории и цели: что слушатели должны запомнить? Для трёхминутного выступления достаточно вступления, 2–3 основных мыслей и вывода. На одном слайде держите одну главную идею; общее число слайдов зависит от задачи и времени выступления.",
+        "Делайте текст кратким: заголовок и несколько опорных фраз, а подробности рассказывайте устно. Следите за хорошим контрастом текста и фона; мелкий шрифт и лишние декоративные анимации отвлекают внимание. Изображения и диаграммы должны пояснять мысль, а их источник нужно указывать.",
+        "Показ слайдов (Slide Show) можно запустить с начала или с текущего слайда; элементы управления и настройки экрана могут отличаться на разных устройствах. Для дальнейшего редактирования сохраняйте файл как .pptx, а если нужен только просмотр и это разрешено заданием — экспортируйте в PDF. На другом компьютере шрифты и видео могут отображаться иначе, поэтому проверьте показ заранее."
+      ],
       "terms": [
         {
           "term": "Slayd",
           "meaning": "Taqdimotdagi bitta ekran yoki sahifa.",
+          "meaningRu": "Один экран или страница в презентации.",
           "en": "Slide",
           "ru": "Слайд"
         },
         {
           "term": "Slayd-shou",
           "meaning": "Slaydlarni auditoriyaga ketma-ket to‘liq ekranda ko‘rsatish rejimi.",
+          "meaningRu": "Режим последовательного полноэкранного показа слайдов аудитории.",
           "en": "Slide show",
           "ru": "Показ слайдов"
         },
         {
           "term": "Speaker notes",
           "meaning": "Taqdimotchi uchun yozilgan, odatda slaydning o‘zida ko‘rinmaydigan eslatma.",
+          "meaningRu": "Заметки для докладчика, которые обычно не видны зрителям на самом слайде.",
           "en": "Speaker notes",
           "ru": "Заметки докладчика"
         },
         {
           "term": "Theme",
           "meaning": "Taqdimot bo‘ylab rang va shriftni izchil ishlatadigan tayyor dizayn.",
+          "meaningRu": "Готовое оформление, задающее единые цвета и шрифты для всей презентации.",
           "en": "Theme",
           "ru": "Тема"
         }
@@ -1290,19 +2081,25 @@
       "demonstration": [
         {
           "action": "Taqdimot mavzusini tanlang",
+          "actionRu": "Выберите тему оформления",
           "detail": "New presentation oching, sodda va o‘qilishi aniq theme tanlang, birinchi slaydga mavzu va muallifni yozing.",
+          "detailRu": "Создайте New presentation, выберите простую и хорошо читаемую тему (Theme), а на первом слайде укажите название и автора.",
           "en": "New presentation / Theme",
           "ru": "Новая презентация / Тема"
         },
         {
           "action": "Asosiy slaydlarni tuzing",
+          "actionRu": "Соберите основные слайды",
           "detail": "Har bir slaydga bitta sarlavha, qisqa fikr va faqat foydali vizual qo‘shing. Rasm manbasini qayd eting.",
+          "detailRu": "На каждый слайд добавьте один заголовок, короткую мысль и только полезный визуальный элемент. Укажите источник картинки.",
           "en": "New Slide / Insert Picture",
           "ru": "Создать слайд / Вставить рисунок"
         },
         {
           "action": "Taqdimot va faylni tekshiring",
+          "actionRu": "Проверьте показ и сохраните файл",
           "detail": "Slide Show ni boshlang, vaqt va o‘qilishni tekshiring, .pptx ni saqlang; topshiriq ruxsat etsa PDF nusxa yarating.",
+          "detailRu": "Запустите Slide Show, проверьте время и читаемость, сохраните .pptx; при необходимости и разрешении сделайте копию в PDF.",
           "en": "Slide Show / Save As",
           "ru": "Показ слайдов / Сохранить как"
         }
@@ -1310,6 +2107,7 @@
       "visual": {
         "kind": "hierarchy",
         "title": "Uch daqiqalik taqdimot oqimi",
+        "titleRu": "Структура трёхминутной презентации",
         "labels": [
           "Kirish: nima haqida?",
           "Fikr 1: asosiy dalil",
@@ -1317,21 +2115,40 @@
           "Fikr 3: ahamiyati",
           "Yakun: nima esda qolsin?"
         ],
-        "caption": "Slaydlar nutqni qo‘llaydi; ekranda juda ko‘p matn bo‘lsa, auditoriya tinglash o‘rniga o‘qishga majbur bo‘ladi."
+        "labelsRu": [
+          "Вступление: о чём речь?",
+          "Мысль 1: главный факт",
+          "Мысль 2: пример или иллюстрация",
+          "Мысль 3: значение",
+          "Вывод: что важно запомнить?"
+        ],
+        "caption": "Slaydlar nutqni qo‘llaydi; ekranda juda ko‘p matn bo‘lsa, auditoriya tinglash o‘rniga o‘qishga majbur bo‘ladi.",
+        "captionRu": "Слайды поддерживают выступление: если на экране слишком много текста, аудитория начнёт читать вместо того, чтобы слушать вас."
       },
       "activity": {
         "kind": "slides",
         "goal": "Navro‘z mavzusida qisqa slaydlar ketma-ketligini rejalang.",
+        "goalRu": "Спланируйте короткую последовательность слайдов по теме Навруза.",
         "instructions": [
           "Kirish, 2 asosiy fikr va yakunni belgilang.",
           "Har slayd uchun qisqa sarlavha va bitta tayanch fikr yozing.",
           "Tasvir kerakmi va manbasini qanday ko‘rsatishni aniqlang."
         ],
-        "task": "Uch daqiqalik “Navro‘z bayramining mahallamizdagi an’analari” taqdimoti uchun 5 slaydli reja tuzing."
+        "instructionsRu": [
+          "Определите вступление, две главные мысли и вывод.",
+          "Запишите для каждого слайда короткий заголовок и одну опорную мысль.",
+          "Решите, нужна ли иллюстрация и как указать её источник."
+        ],
+        "task": "Uch daqiqalik “Navro‘z bayramining mahallamizdagi an’analari” taqdimoti uchun 5 slaydli reja tuzing.",
+        "taskRu": "Составьте план из 5 слайдов для трёхминутной презентации «Традиции праздника Навруз в нашей махалле»."
       },
       "examples": [
         "Maktab loyihasidagi raqamli jadvalni bitta sodda ustunli diagramma bilan ko‘rsatish.",
         "Ish taqdimotida har slaydga bitta qaror yoki natija qo‘yib, tafsilotni og‘zaki aytish."
+      ],
+      "examplesRu": [
+        "Показать данные из школьной таблицы одной понятной столбчатой диаграммой.",
+        "В рабочей презентации вынести на слайд одно решение или результат, а детали прокомментировать устно."
       ],
       "assignment": {
         "instructions": [
@@ -1339,21 +2156,38 @@
           "Sarlavha, 3 asosiy fikr, dalil yoki mos rasm va yakun kiriting.",
           "Slayd-shouni sinab, faylni .pptx sifatida saqlang."
         ],
+        "instructionsRu": [
+          "Создайте презентацию из 5–7 слайдов о Наврузе или учёбе.",
+          "Включите титульный слайд, 3 основные мысли с фактом или иллюстрацией и итоговый вывод.",
+          "Проверьте показ слайдов и сохраните файл в формате .pptx."
+        ],
         "criteria": [
           "Slayd oqimi auditoriya uchun tushunarli.",
           "Matn o‘qiladi va har slayd bitta fikrni ko‘rsatadi.",
           "Vizual foydali va manbasi ko‘rsatilgan; taqdimot qayta ko‘rilgan."
+        ],
+        "criteriaRu": [
+          "Последовательность слайдов понятна аудитории.",
+          "Текст легко читается, на каждом слайде одна основная мысль.",
+          "Иллюстрации полезны и подписаны источником; показ проверен заранее."
         ]
       },
       "quiz": [
         {
           "id": "q_lesson_computer_08_07_01",
           "prompt": "Uch daqiqalik taqdimotga nimalar mos keladi?",
+          "promptRu": "Что лучше всего подходит для трёхминутной презентации?",
           "options": [
             "Bitta slaydda inshoning hamma paragrafi",
             "Tasodifiy animatsiyalar va manbasiz rasmlar",
             "Maqsad aniq, bir necha asosiy fikr va qisqa yakun",
             "Sarlavhasiz rangli fonlar"
+          ],
+          "optionsRu": [
+            "Все абзацы сочинения на одном слайде",
+            "Случайные анимации и картинки без указания источника",
+            "Ясная цель, несколько главных мыслей и короткий вывод",
+            "Разноцветные фоны без заголовков"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -1361,16 +2195,29 @@
             "Dekoratsiya mazmunni tushuntirmaydi; manbasiz rasm ham muammo.",
             "To‘g‘ri: qisqa vaqtga aniq oqim va asosiy fikrlar mos.",
             "Sarlavhasiz slaydning maqsadi bilinmaydi."
+          ],
+          "explanationsRu": [
+            "Длинный сплошной текст аудитория не успеет прочитать.",
+            "Лишние украшения не раскрывают тему, а отсутствие источника — ошибка.",
+            "Верно: для короткого выступления важны чёткая структура и ключевые мысли.",
+            "Без заголовков непонятно назначение слайдов."
           ]
         },
         {
           "id": "q_lesson_computer_08_07_02",
           "prompt": "Slaydda 120 so‘zli abzats turibdi. O‘qituvchi 3 daqiqada tinglaydi. Qanday yaxshilaysiz?",
+          "promptRu": "На слайде абзац из 120 слов, а на выступление даётся всего 3 минуты. Как улучшить слайд?",
           "options": [
             "Shriftni yanada kichik qilish",
             "Matnni yanada qalin qilib to‘ldirish",
             "Slaydni yashirin qilish",
             "Bitta asosiy fikr va qisqa tayanch iboraga qisqartirib, tafsilotni og‘zaki aytish"
+          ],
+          "optionsRu": [
+            "Сделать шрифт ещё мельче",
+            "Выделить весь текст жирным",
+            "Скрыть слайд",
+            "Сократить до одной главной мысли и коротких опорных фраз, а детали рассказать устно"
           ],
           "correctIndex": 3,
           "explanations": [
@@ -1378,16 +2225,29 @@
             "Qalin matn uzunlik muammosini hal qilmaydi.",
             "Yashirish mazmunni taqdimotdan olib tashlaydi.",
             "To‘g‘ri: slayd tinglovchiga asosiy fikrni ko‘rsatishi kerak."
+          ],
+          "explanationsRu": [
+            "Мелкий шрифт ухудшает читаемость.",
+            "Жирное начертание не решает проблему перегруженности текстом.",
+            "Скрытие уберёт нужный материал из выступления.",
+            "Верно: слайд должен выделять главное, а не дублировать всю речь."
           ]
         },
         {
           "id": "q_lesson_computer_08_07_03",
           "prompt": "Navro‘z haqida rasm qo‘shmoqchisiz. Qaysi tanlov yaxshiroq?",
+          "promptRu": "Вы хотите добавить фотографию о Наврузе. Какой выбор лучше?",
           "options": [
             "Faqat rangli bo‘lgani uchun tasodifiy rasm",
             "Mavzuni tushuntiradigan va ruxsatli manbadan olingan rasm, manbasi qayd etilgan",
             "Matnni qoplaydigan rasm",
             "Boshqa mavzudagi rasmni asl deb ko‘rsatish"
+          ],
+          "optionsRu": [
+            "Случайная яркая картинка просто для красоты",
+            "Фотография по теме из разрешённого источника с указанием источника",
+            "Картинка, перекрывающая текст",
+            "Фото по другой теме, выданное за настоящее"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -1395,16 +2255,29 @@
             "To‘g‘ri: vizual mazmunni qo‘llasin va manbasi qayd etilsin.",
             "Rasm o‘qishni to‘smasligi kerak.",
             "Boshqa mavzudagi rasm chalg‘itadi va noto‘g‘ri tasvirlaydi."
+          ],
+          "explanationsRu": [
+            "Яркость сама по себе не гарантирует уместность.",
+            "Верно: иллюстрация должна пояснять тему и иметь корректную ссылку на источник.",
+            "Изображение не должно мешать чтению текста.",
+            "Чужая несоответствующая картинка вводит зрителей в заблуждение."
           ]
         },
         {
           "id": "q_lesson_computer_08_07_04",
           "prompt": "Slaydlar ketma-ketligini sinab ko‘rmoqchisiz. Qaysi amal mos?",
+          "promptRu": "Вы хотите заранее проверить, как будут выглядеть слайды во время выступления. Что сделать?",
           "options": [
             "Slide Show ni boshlash va vaqt/o‘qilishni tekshirish",
             "Faqat fayl nomini o‘zgartirish",
             "Yangi jadval yaratish",
             "Taqdimotni o‘chirish"
+          ],
+          "optionsRu": [
+            "Запустить Slide Show и проверить хронометраж и читаемость",
+            "Только поменять имя файла",
+            "Создать новую электронную таблицу",
+            "Удалить презентацию"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -1412,16 +2285,29 @@
             "Nom o‘zgartirish slayd ko‘rinishini sinamaydi.",
             "Jadval bu vazifaning o‘rniga o‘tmaydi.",
             "O‘chirish tekshiruv emas."
+          ],
+          "explanationsRu": [
+            "Верно: режим показа слайдов позволяет увидеть презентацию глазами аудитории.",
+            "Смена имени не проверяет оформление слайдов.",
+            "Таблица не решает задачу репетиции показа.",
+            "Удаление не является проверкой."
           ]
         },
         {
           "id": "q_lesson_computer_08_07_05",
           "prompt": "O‘qituvchi faylni keyin tahrir qilmoqchi. Qaysi formatni saqlash odatda mos?",
+          "promptRu": "Учитель хочет позже внести правки в вашу презентацию. В каком формате её лучше сохранить?",
           "options": [
             "Faqat rasmli screenshot",
             "MP3 audio",
             ".pptx",
             ".txt matn fayli"
+          ],
+          "optionsRu": [
+            "Только скриншот в виде изображения",
+            "Аудиофайл MP3",
+            ".pptx",
+            "Текстовый файл .txt"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -1429,6 +2315,12 @@
             "MP3 audio taqdimot tuzilmasi emas.",
             "To‘g‘ri: .pptx PowerPoint taqdimotini tahrirlanadigan shaklda saqlaydi.",
             "TXT slayd joylashuvini saqlamaydi."
+          ],
+          "explanationsRu": [
+            "На скриншоте нельзя отдельно редактировать элементы слайда.",
+            "MP3 — это аудио, а не структура презентации.",
+            "Верно: формат .pptx сохраняет презентацию PowerPoint в редактируемом виде.",
+            "Формат .txt не сохраняет макет и оформление слайдов."
           ]
         }
       ],
@@ -1436,11 +2328,20 @@
         "Taqdimot maqsad va auditoriyaga xizmat qiladi; bir slaydda bir asosiy fikr bo‘lsin.",
         "Slayd-shouni tekshiring, .pptx ni tahrir uchun saqlang, topshiriq talabiga mos PDF chiqaring."
       ],
+      "summaryRu": [
+        "Презентация служит цели и аудитории: одна главная мысль на один слайд.",
+        "Проверьте Slide Show, сохраните .pptx для правок и при необходимости экспортируйте PDF."
+      ],
       "commonMistakes": [
         "Slaydlarni uzun matn bilan to‘ldirish.",
         "Rasm manbasini unutish va taqdimotni sinamaslik."
       ],
+      "commonMistakesRu": [
+        "Перегружать слайды длинными абзацами текста.",
+        "Забывать указывать источники изображений и не проверять показ заранее."
+      ],
       "reminder": "Keyingi modulda akkauntlar, shubhali xabarlar va shaxsiy ma’lumotni himoya qilishni o‘rganasiz.",
+      "reminderRu": "В следующем модуле вы изучите защиту аккаунтов, распознавание подозрительных сообщений и сохранность личных данных.",
       "sources": [
         "https://support.microsoft.com/en-us/powerpoint",
         "https://support.microsoft.com/en-us/office/create-a-presentation-in-powerpoint-422250f8-5721-4cea-92cc-202fa7b89617"

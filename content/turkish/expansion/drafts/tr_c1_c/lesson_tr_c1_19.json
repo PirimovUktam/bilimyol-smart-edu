@@ -1,0 +1,1359 @@
+{
+  "id": "lesson_tr_c1_19",
+  "skillId": "skill_tr_speaking",
+  "skillDomain": "speaking",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "19-qism · Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+  "title": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+  "titleRu": "Переговоры высокого уровня, хеджирование (смягчение формулировок) и дипломатический язык",
+  "summary": "Xalqaro va korporativ darajadagi ikki tomonlama hamda ko‘p tomonlama muzokaralarda keskin inkor va ziddiyat o‘rniga «ihtiyatlı dil», «yumuşatma», «yapıcı belirsizlik», «karşılıklılık», «güven artırıcı önlem», «kademeli geçiş», «ara formül» va «diplomatik nezaket» vositalari bilan boshi berk holatni yengish («tıkanıklığı aşmak»), rasmiy bayonnomaga izoh kiritish («kayda geçirmek», «not düşmek») hamda yumshoq e’tiroz bildirish mahorati.",
+  "summaryRu": "Мастерство ведения двусторонних и многосторонних переговоров высокого уровня на турецком: замена резких отказов на «ihtiyatlı dil», «yumuşatma», «yapıcı belirsizlik», «karşılıklılık», «kademeli geçiş», «ara formül» и «diplomatik nezaket», преодоление тупика («tıkanıklığı aşmak»), занесение оговорок в протокол («kayda geçirmek», «not düşmek») и мягкое возражение.",
+  "canDoUz": "Yuqori darajadagi muzokaralar stolida keskin rad etish o‘rniga ehtiyotkor va vazmin til («bütünüyle katılmak güç», «bu aşamada erken olabilir», «farklı bir perspektiften bakarsak», «belli koşullar altında») yordamida o‘z qizil chiziqlarimni himoya qila olaman, murosa formulalarini taklif etib muzokara boshi berk ko‘chadan chiqishiga hissa qo‘sha olaman.",
+  "canDoRu": "Могу за столом переговоров высокого уровня защищать свои позиции и «красные линии» без резкой конфронтации с помощью сдержанных дипломатических формул («bütünüyle katılmak güç», «bu aşamada erken olabilir», «belli koşullar altında») и выводить дискуссию из тупика через компромиссные решения.",
+  "sceneVisualId": "scene_workplace_meeting",
+  "sceneVisualAltUz": "Xalqaro muzokaralar zalida ikki delegatsiya rahbarlari, xalqaro huquq maslahatchisi va diplomatik protokol mutaxassisi hadli kelishuv loyihasini muhokama qilmoqda.",
+  "sceneVisualAltRu": "В зале международных переговоров главы делегаций, советник по международному праву и эксперт по дипломатическому протоколу обсуждают проект рамочного соглашения.",
+  "hookUz": "Yuqori darajadagi muzokarada «Bu taklifingiz mutlaqo noto‘g‘ri, rad etamiz!» deyish muzokarani bir soniyada boshi berk ko‘chaga (`kilitlenmek`) olib kiradi. Tajribali diplomat esa xuddi shu qat’iy pozitsiyani «Bu değerlendirmenize bütünüyle katılmak güç; farklı bir perspektiften bakarsak belli koşullar altında daha dengeli bir formül geliştirebiliriz» deb ifodalaydi! Bugun xalqaro logistika kelishuvi muzokarasida Leyla, Sinan, Gülşah va Turgay bilan diplomatik yumshatish (`yumuşatma`) va murosa san’atini amalda o‘rganamiz!",
+  "hookRu": "На переговорах высокого уровня фраза «Ваше предложение абсолютно неверно, мы отказываемся!» мгновенно заводит диалог в тупик (`kilitlenmek`). Опытный дипломат выражает ту же твёрдую позицию иначе: «Bu değerlendirmenize bütünüyle katılmak güç; belli koşullar altında daha dengeli bir formül geliştirebiliriz». Сегодня на переговорах по логистическому соглашению вместе с Лейлой, Синаном, Гюльшах и Тургаем овладеем искусством дипломатического смягчения и компромисса!",
+  "dialogueAudioId": "audio_tr_c1_19",
+  "dialogueLines": [
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Sayın heyet üyeleri, çok taraflı bölgesel lojistik koridoru çerçeve anlaşması için bugünkü oturumumuza hoş geldiniz. Ön görüşme ve ikili görüşme aşamalarında verimli bir zemin oluşturduk; müzakere masası çevresindeki tüm tarafların hassasiyetini gözeterek bugünkü gündemi belirlemek ve somut bir ortak bildiriye ulaşmak arzusundayız.",
+      "uz": "Hurmatli delegatsiya a’zolari, ko‘p tomonlama mintaqaviy logistika yo‘lagi bo‘yicha hadli kelishuvning bugungi sessiyasiga xush kelibsiz. Dastlabki va ikki tomonlama uchrashuvlar bosqichida samarali zemin yaratdik; muzokaralar stoli atrofidagi barcha tomonlarning nozik manfaatlarini hisobga olgan holda bugungi kun tartibini belgilash va aniq qo‘shma bayonotga erishish istagidamiz.",
+      "ru": "Уважаемые члены делегаций, добро пожаловать на сегодняшнее заседание по рамочному соглашению о многостороннем региональном логистическом коридоре. На этапах предварительных и двусторонних встреч мы заложили продуктивную основу; учитывая чувствительные интересы всех сторон, мы стремимся сформировать повестку и выйти на конкретное совместное коммюнике."
+    },
+    {
+      "speaker": "Turgay",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Teşekkür ederim, Leyla Hanım. Heyet başkanı olarak yapıcı açılışınızı saygıyla karşılıyoruz. Ancak gümrük tarifelerinin ilk yılda doğrudan sıfırlanması maddesinde heyetimizin esneklik alanı son derece dardır; yanılmıyorsam geçen ayki niyet beyanı metninde vergi uyumuna ilişkin bir geçiş takvimi öngörülmüştü. Kesin bir tarih ilan etmek bu aşamada erken olabilir.",
+      "uz": "Rahmat, Leyla xonim. Delegatsiya rahbari sifatida konstruktiv ochilish nutqingizni hurmat bilan qabul qilamiz. Biroq bojxona tariflarini birinchi yildayoq to‘g‘ridan-to‘g‘ri nolga tushirish bandida delegatsiyamizning manevr maydoni nihoyatda tor; adashmasam, o‘tgan oydagi niyat bayonoti matnida soliq uyg‘unlashtiruvi bo‘yicha o‘tish jadvali ko‘zda tutilgan edi. Aniq sana e’lon qilish hozirgi bosqichda erta bo‘lishi mumkin.",
+      "ru": "Благодарю, Лейла-ханым. Как глава делегации, с уважением принимаем ваше конструктивное вступление. Однако по пункту о немедленном обнулении таможенных тарифов в первый год наше пространство для манёвра крайне узко; если не ошибаюсь, в декларации о намерениях прошлого месяца предусматривался переходный график. Объявлять окончательную дату на данном этапе может быть преждевременно."
+    },
+    {
+      "speaker": "Sinan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Turgay Bey, yerel üreticilerin korunmasına yönelik kaygılarınızı anlayışla karşılıyoruz; bununla birlikte tarifelerin belirsiz bir tarihe ertelenmesi önerisine bütünüyle katılmak güç. Bir noktaya dikkatinizi çekmek isterim: Diplomaside karşılıklılık ilkesi gereği bizim liman geçiş ücretlerinde sunduğumuz indirime denk bir taahhüt görmemiz, iç kamuoyumuza karşı müzakere gücümüzü korumak açısından elzemdir.",
+      "uz": "Turgay bey, mahalliy ishlab chiqaruvchilarni himoya qilishga doir xavotirlaringizni tushunish bilan qabul qilamiz; shu bilan birga, tariflarni noaniq muddatga kechiktirish taklifiga to‘liq qo‘shilish qiyin. Bir jihatga e’tiboringizni qaratmoqchiman: diplomatiyada o‘zaro tenglik tamoyiliga ko‘ra bizning port o‘tish to‘lovlarida taqdim etgan chegirmamizga teng majburiyat ko‘rishimiz ichki jamoatchiligimiz oldida muzokara pozitsiyamizni himoya qilish uchun o‘ta zarur.",
+      "ru": "Тургай-бей, мы с пониманием относимся к вашей озабоченности защитой местных производителей; вместе с тем трудно полностью согласиться с предложением отложить снижение тарифов на неопределённый срок. Хотел бы обратить ваше внимание на один момент: в силу принципа взаимности соразмерное обязательство в ответ на наши скидки по портовым сборам необходимо для сохранения наших переговорных позиций."
+    },
+    {
+      "speaker": "Gülşah",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Değerli meslektaşlarım, görüşmelerin tek bir madde yüzünden kilitlenmesini hiçbirimiz arzulamıyoruz. Farklı bir perspektiften bakarsak hem sizin alt sınır ve sektör hassasiyetinizi hem de bizim üst sınır ve takvim beklentimizi uzlaştıran daha dengeli bir formül geliştirebiliriz. Öncelikle gümrük veri paylaşımı gibi bir güven artırıcı önlem ile başlayıp üç yıllık kademeli geçiş modelini masaya koymamız tıkanıklığı aşmak adına yapıcı bir öneri olmaz mı?",
+      "uz": "Hurmatli hamkasblar, muzokaralar bitta modda sababli boshi berk ko‘chaga kirib qolishini hech birimiz istamaymiz. Boshqa nuqtayi nazardan qarasak, ham sizning quyi chegara va tarmoq sezgirligingizni, ham bizning yuqori chegara va jadval kutuvimizni murosaga keltiruvchi muvozanatliroq formula ishlab chiqa olamiz. Avvalo bojxona ma’lumotlari almashinuvi kabi ishonchni mustahkamlovchi choradan boshlab, uch yillik bosqichma-bosqich o‘tish modelini stolga qo‘yishimiz boshi berk vaziyatni yengib o‘tish uchun konstruktiv taklif bo‘lmaydimi?",
+      "ru": "Уважаемые коллеги, никто из нас не желает, чтобы переговоры зашли в тупик из-за одного пункта. Если посмотреть с иной точки зрения, мы можем разработать более сбалансированную формулу, совмещающую ваш нижний порог с нашими ожиданиями по срокам. Не станет ли конструктивным предложением начать с меры укрепления доверия — обмена таможенными данными — и заложить трёхлетний поэтапный переход?"
+    },
+    {
+      "speaker": "Turgay",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Gülşah Hanım, doğrusu bu ara formül yaklaşımını oldukça sağduyulu buluyorum. Ancak belli koşullar altında ilerleyebiliriz: Üç yıllık kademeli geçiş takvimi, ikinci yılın sonunda ortak bir teknik etki incelemesine bağlanmalı ve belirli tarım kalemlerinde sınırlı bir pazarlık payı korunmalıdır. Bu konuda itidal ve sağduyu içinde hareket edersek her iki başkentte de olumlu karşılık bulacağımıza inanıyorum.",
+      "uz": "Gülşah xonim, ochig‘i ushbu oraliq murosali yechim yondashuvini juda sog‘lom fikrli deb hisoblayman. Biroq muayyan shartlar ostida olg‘a siljiy olamiz: uch yillik bosqichma-bosqich o‘tish jadvali ikkinchi yil yakunida qo‘shma texnik ta’sir ko‘rigiga bog‘lanishi va ayrim qishloq xo‘jaligi mahsulotlarida cheklangan savdolashish zaxirasi saqlanishi kerak. Bu masalada vazminlik va sog‘lom aql bilan harakat qilsak, har ikki poytaxtda ham ijobiy kutib olinishiga ishonaman.",
+      "ru": "Гюльшах-ханым, признаюсь, я нахожу эту компромиссную промежуточную формулу весьма благоразумной. Однако мы можем продвинуться при определённых условиях: трёхлетний поэтапный график должен быть увязан с совместным техническим обзором в конце второго года, а по отдельным сельхозпозициям должен сохраняться ограниченный запас для торга."
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Turgay Bey'in dile getirdiği gözden geçirme mekanizması son derece ölçülü ve temkinli bir güvencedir. Biz de hassas konu niteliğindeki tarım kotaları hususunda gerekli hassasiyet göstermek arzusundayız; buna karşılık dijital transit geçişlerinde karşılıklı taviz dengesinin korunması koşuluyla iki taraf arasında kalıcı bir köprü kurmak mümkündür.",
+      "uz": "Turgay bey tilga olgan qayta ko‘rib chiqish mexanizmi nihoyatda me’yorli va ehtiyotkor kafolatdir. Biz ham nozik masala hisoblangan qishloq xo‘jaligi kvotalari borasida zarur ehtiyotkorlik ko‘rsatish niyatidamiz; buning evaziga raqamli tranzit o‘tishlarida o‘zaro yon berish muvozanati saqlanishi sharti bilan ikki tomon o‘rtasida barqaror muloqot ko‘prigi qurish mumkin.",
+      "ru": "Упомянутый Тургай-беем механизм обзора — исключительно взвешенная и осмотрительная гарантия. Мы также готовы проявить деликатность в таком чувствительном вопросе, как сельскохозяйственные квоты; в свою очередь, при сохранении баланса взаимных уступок в цифровом транзите можно навести прочный мост между сторонами."
+    },
+    {
+      "speaker": "Sinan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hukuki metin kaleme alınırken sözcük seçimi hayati önem taşıyor, arkadaşlar. Dokuzuncu maddedeki tahkim usulü konusunda başkentlerimizden henüz nihai talimat gelmediği için bu paragrafta kontrollü bir yapıcı belirsizlik bırakalım. Fakat mevcut metnin kırmızı çizgiyi aşmak anlamına gelmediğini vurgulamak adına uygulama kapsamına dair çekincemizi tutanağa kayda geçirmek isteriz.",
+      "uz": "Huquqiy matn yozilayotganda so‘z tanlovi hal qiluvchi ahamiyatga ega, hamkasblar. To‘qqizinchi moddadagi hakamlik tartibi bo‘yicha poytaxtlarimizdan hanuz yakuniy ko‘rsatma kelmagani uchun ushbu xatboshida nazorat ostidagi konstruktiv noaniqlik qoldiraylik; biroq amaldagi matn qizil chiziqdan o‘tishni anglatmasligini ta’kidlash uchun qo‘llanish doirasiga doir izohimizni bayonnomaga qayd ettirmoqchimiz.",
+      "ru": "При формулировании правового текста подбор слов критически важен, коллеги. Поскольку по арбитражной процедуре в девятой статье ещё нет окончательных инструкций из столиц, оставим в этом абзаце дозированную конструктивную двусмысленность; однако, чтобы зафиксировать соблюдение наших красных линий, мы хотели бы занести оговорку о сфере применения в протокол."
+    },
+    {
+      "speaker": "Gülşah",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Çok yerinde bir diplomatik hamle, Sinan Bey. Aynı zamanda basın bildirisinde tonu yumuşatmak ve mümkün mertebe ihtiyatlı dil kullanmak büyük yarar sağlayacaktır. Zira geçen hafta gayriresmî temaslarda nabız yoklamak ve zemin yoklamak suretiyle gördük ki kamuoyunda sert bir örtülü uyarı dahi gereksiz spekülasyonlara yol açabiliyor.",
+      "uz": "Juda o‘rinli diplomatik qadam, Sinan bey. Shu bilan birga, matbuot bayonotida ohangni yumshatish va imkon qadar ehtiyotkor vazmin til qo‘llash katta foyda keltiradi. Zero o‘tgan haftagi norasmiy uchrashuvlarda fikr va sharoitni sinab ko‘rish orqali guvoh bo‘ldikki, jamoatchilikda hatto keskin pardalangan ogohlantirish ham ortiqcha mish-mishlarga sabab bo‘lishi mumkin.",
+      "ru": "Очень точный дипломатический шаг, Синан-бей. Одновременно будет крайне полезно смягчить тон в пресс-релизе и по возможности использовать осторожный язык. На прошлой неделе, прощупывая почву на неформальных контактах, мы убедились, что даже резкое завуалированное предупреждение вызывает в прессе ненужные спекуляции."
+    },
+    {
+      "speaker": "Turgay",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Gülşah Hanım'ın uyarısı çok değerli. Tatlı dil yılanı deliğinden çıkarır sözü boşuna söylenmemiştir; diplomatik nezaket ve ölçülü bir yumuşatma dili, tarafların geri adım atmadan onurlu bir geçici uzlaşı sağlamasına imkân tanır. Teknik komitenin ikinci yıl değerlendirmesine dair biz de tutanağa ayrı bir not düşmek arzusundayız.",
+      "uz": "Gülşah xonimning ogohlantirishi juda qimmatli. «Shirin til ilonni inidan chiqarar» degan maqol bejiz aytilmagan; diplomatik odob va me’yorli yumshatish tili tomonlarga ortga chekinmasdan munosib vaqtinchalik kelishuvga erishish imkonini beradi. Texnik qo‘mitaning ikkinchi yil baholashi bo‘yicha biz ham bayonnomaga alohida izoh qoldirish istagidamiz.",
+      "ru": "Предупреждение Гюльшах-ханым очень ценно. Недаром говорят: «Ласковое слово и змею из норы выманит»; дипломатическая вежливость и взвешенное смягчение формулировок позволяют сторонам достичь достойного временного компромисса, не теряя лица. Мы тоже хотели бы сделать отдельную пометку в протоколе по обзору технического комитета."
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Elbette, Turgay Bey; her iki heyetin şerhi de eşit biçimde tutanağa işlenecektir. Böylece nihai onay süreçleri tamamlanana dek liman geçişlerini aksatmayacak altı aylık bir geçici uzlaşı belgesini bugün paraflayabilir, sonbahardaki bakanlar zirvesine güçlü bir çerçeve anlaşma taslağı sunabiliriz.",
+      "uz": "Albatta, Turgay bey; har ikki delegatsiyaning izohi ham teng ravishda bayonnomaga kiritiladi. Shu tariqa yakuniy tasdiqlash jarayonlari nihoyasiga yetguniga qadar port o‘tishlarini to‘xtatmaydigan olti oylik vaqtinchalik kelishuv hujjatini bugun paraflab, kuzdagi vazirlar sammitiga kuchli hadli kelishuv loyihasini taqdim eta olamiz.",
+      "ru": "Разумеется, Тургай-бей; оговорки обеих делегаций будут равноправно внесены в протокол. Таким образом, сегодня мы можем парафировать шестимесячный временный компромисс, чтобы не останавливать портовый транзит до финальной ратификации, и вынести сильный проект рамочного соглашения на осенний саммит министров."
+    },
+    {
+      "speaker": "Sinan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Sekreterya şu an revize edilmiş ara formül metnini ve ortak bildiri taslağını her iki dilde son kontrole açıyor. İki delegasyonun hukuk uzmanları otuz dakika içinde maddeler üzerinde eş zamanlı mutabakat sağlayacaktır.",
+      "uz": "Kotibiyat hozir qayta ishlangan oraliq murosali yechim matnini hamda qo‘shma bayonot loyihasini ikki tilda yakuniy tekshiruvga ochmoqda. Ikki delegatsiyaning huquq ekspertlari o‘ttiz daqiqa ichida moddalar bo‘yicha bir vaqtda kelishuvga erishadilar.",
+      "ru": "Секретариат уже открывает обновлённый текст промежуточной формулы и проект совместного коммюнике на финальную сверку на обоих языках. Юристы обеих делегаций согласуют формулировки в течение тридцати минут."
+    },
+    {
+      "speaker": "Gülşah",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Katkılarınız ve sergilediğiniz yüksek diplomatik nezaket için her iki heyete de teşekkür ediyoruz. Kısa bir kahve arasının ardından ortak bildiriyi kamuoyuyla paylaşmak üzere salona yeniden davet edeceğiz.",
+      "uz": "Hissangiz va namoyon etgan yuksak diplomatik odobingiz uchun har ikki delegatsiyaga ham minnatdorlik bildiramiz. Qisqa qahva tanaffusidan so‘ng qo‘shma bayonotni jamoatchilik bilan baham ko‘rish uchun zalga qayta taklif etamiz.",
+      "ru": "Благодарим обе делегации за вклад и проявленную высокую дипломатическую вежливость. После короткого кофе-брейка мы вновь пригласим вас в зал для оглашения совместного коммюнике."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_19_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Xalqaro muzokaralar dialogiga ko‘ra Gülşah hamda Sinan muzokaraning boshi berk ko‘chaga kirishini («kilitlenmesini») qanday diplomatik usullar bilan yengib o‘tishni taklif qildilar?",
+    "textRu": "Какими дипломатическими инструментами Гюльшах и Синан предложили преодолеть угрозу тупика («kilitlenme») в диалоге переговоров?",
+    "options": [
+      "Gülşah bojxona tariflarini birinchi kuni nolga tushirishni talab qildi; Sinan esa barcha kelishmovchiliklarni matbuotga keskin ogohlantirish sifatida chiqarishni taklif etdi",
+      "Gülşah ma’lumot almashish kabi ishonchni mustahkamlovchi chora va uch yillik bosqichma-bosqich o‘tish («ara formül») taklif qildi; Sinan esa hakamlik bandida konstruktiv noaniqlik qoldirib, qo‘llanish doirasiga doir izohni bayonnomaga qayd ettirishni («kayda geçirmek») ilgari surdi",
+      "Gülşah muzokaralarni bir yilga to‘xtatishni so‘radi; Sinan esa o‘zaro tenglik tamoyilidan voz kechib bir tomonlama yon berishni ma’qulladi",
+      "Har ikkisi ham bayonnomaga hech qanday izoh yoki eslatma kiritmasdan og‘zaki va’da bilan cheklanishni taklif qildi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dialogda Gülşah bojxona ma’lumotlari almashinuvi (`güven artırıcı önlem`) va uch yillik `kademeli geçiş` oraliq formulasini (`ara formül`) taklif etadi; Sinan esa 9-moddadagi hakamlik tartibida nazoratli `yapıcı belirsizlik` qoldirib, delegatsiya izohini tutanaqqa `kayda geçirmek` zarurligini aytadi.",
+    "explanationRu": "Гюльшах предлагает компромиссную формулу с обменом таможенными данными (`güven artırıcı önlem`) и трёхлетним поэтапным переходом (`kademeli geçiş`), а Синан — дозированную конструктивную двусмысленность в статье об арбитраже и занесение оговорки в протокол (`kayda geçirmek`).",
+    "explanations": [
+      "Aksincha, Gülşah ohangni yumshatishni va pardalangan keskin ogohlantirishdan qochishni ta’kidlagan.",
+      "To‘g‘ri! Har ikki mutaxassisning diplomatik vositalari dialogga 100% mos.",
+      "Sinan aynan `karşılıklılık` (o‘zaro tenglik) tamoyili zarurligini alohida uqtirgan.",
+      "Sinan ham, Turgay ham tutanaqqa alohida `kayda geçirmek` va `not düşmek` niyatini bildirgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Diplomatik Hedjing · C1 Nutq",
+      "badgeRu": "Дипломатическое смягчение · Речь C1",
+      "title": "Keskin Inkor o‘rniga «İhtiyatlı Dil» va «Yumuşatma» Formulasi",
+      "titleRu": "«İhtiyatlı Dil» и «Yumuşatma» вместо резкого отказа",
+      "turkishText": "Keskin: Bu öneri yanlıştır, kabul etmiyoruz. (❌)  →  Diplomatik: Bu değerlendirmenize bütünüyle katılmak güç; farklı bir perspektiften bakarsak belli koşullar altında daha dengeli bir formül geliştirebiliriz. (✅)",
+      "pronunciation": "«İtidali elden bırakmadan, yüzü koruyarak (face-saving) ve kapıyı açık bırakarak itiraz etmek!»",
+      "uzExplanation": "Yuqori darajadagi muzokaralarda to‘g‘ridan-to‘g‘ri «yanlış», «imkânsız», «reddediyoruz» deyish muzokarani `kilitlenmek` (boshi berk ko‘cha) holatiga olib keladi. C1 diplomatik turk tilida e’tiroz 3 bosqichda yumshatiladi: 1) hurmat/tushunish (`saygıyla/anlayışla karşılıyoruz`); 2) yumshoq chegara (`bütünüyle katılmak güç`, `bu aşamada erken olabilir`); 3) muqobil ko‘prik (`farklı bir perspektiften bakarsak`, `daha dengeli bir formül`).",
+      "ruExplanation": "Прямые отказы («yanlış», «reddediyoruz») заводят переговоры в тупик (`kilitlenmek`). В дипломатическом турецком уровня C1 возражение строится в 3 шага: 1) признание позиции (`saygıyla/anlayışla karşılıyoruz`); 2) мягкая граница (`bütünüyle katılmak güç`, `bu aşamada erken olabilir`); 3) конструктивный мост (`daha dengeli bir formül`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Muzokara Arxitekturasi · C1",
+      "badgeRu": "Архитектура переговоров · C1",
+      "title": "Hujjatlar, Chegaralar va Murosa Mexanizmlari",
+      "titleRu": "Документы, границы и механизмы компромисса",
+      "turkishText": "çerçeve anlaşma · niyet beyanı · ortak bildiri · karşılıklılık · güven artırıcı önlem · kademeli geçiş · esneklik alanı · pazarlık payı · alt sınır · üst sınır · ara formül · geçici uzlaşı · karşılıklı taviz",
+      "pronunciation": "[kar-şı-lık-lı-LIK · gü-VEN ar-tı-rı-cı ön-LEM · ka-de-me-Lİ ge-çiş · a-RA for-mül]",
+      "uzExplanation": "Muzokaralar jarayonida hujjatlar iyerarxiyasi aniq farqlanadi: dastlabki `niyet beyanı` (niyat deklaratsiyasi), asosiy tamoyillarni belgilovchi `çerçeve anlaşma` (hadli kelishuv), vaqtincha yechim beruvchi `geçici uzlaşı` va jamoatchilik uchun `ortak bildiri` (qo‘shma kommyunike). Tomonlar `alt sınır` va `üst sınır` oralig‘ida `esneklik alanı` hamda `pazarlık payı` dan foydalanib `karşılıklı taviz` ga keladilar.",
+      "ruExplanation": "В переговорах чётко различается иерархия документов: `niyet beyanı`, `çerçeve anlaşma`, `geçici uzlaşı` и `ortak bildiri`. В пределах `alt sınır` и `üst sınır` стороны используют `esneklik alanı` и `pazarlık payı` для достижения `karşılıklı taviz`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Diplomatik Iboralar va Protokol Fe’llari",
+      "badgeRu": "Дипломатические идиомы и протокольные глаголы",
+      "title": "Nabız Yoklamak, Köprü Kurmak, Yapıcı Belirsizlik va Kayda Geçirmek",
+      "titleRu": "Зондирование почвы, наведение мостов, конструктивная двусмысленность и протокол",
+      "turkishText": "nabız yoklamak · zemin yoklamak · köprü kurmak · tıkanıklığı aşmak · kırmızı çizgiyi aşmak · yapıcı belirsizlik · örtülü uyarı · kayda geçirmek · not düşmek · itidal · sağduyu · temkinli · ölçülü",
+      "pronunciation": "[na-BIZ yok-la-mak · ze-MİN yok-la-mak · tı-ka-nık-lı-I aş-mak · kay-DA ge-çir-mek]",
+      "uzExplanation": "Rasmiy sessiyadan oldin delegatsiyalar norasmiy uchrashuvlarda `nabız yoklamak` (kayfiyatni sinash) va `zemin yoklamak` (sharoitni tekshirish) orqali tomonlarning qizil chiziqlarini aniqlaydi. Kelishuvga yaqinlashilganda, ammo nozik bandda yakdil matn qiyin bo‘lganda `yapıcı belirsizlik` (konstruktiv noaniqlik) qo‘llanadi va o‘z izohini rasmiy bayonnomaga kiritish uchun `kayda geçirmek` / `not düşmek` fe’llari ishlatiladi.",
+      "ruExplanation": "До официальной сессии стороны зондируют почву (`nabız yoklamak`, `zemin yoklamak`). В деликатных пунктах прибегают к `yapıcı belirsizlik` (конструктивной двусмысленности), а свои оговорки официально фиксируют в протоколе глаголами `kayda geçirmek` и `not düşmek`."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Yumshatish Grammatikasi · C1 Modallik",
+      "badgeRu": "Грамматика смягчения · Модальность C1",
+      "title": "Geniş Zaman (-ir), -(y)abil-, Shart (-sa/-se) va Shaxssiz İfodalar bilan Hedjing",
+      "titleRu": "Хеджирование через geniş zaman (-ir), -(y)abil-, условие (-sa/-se) и безличные обороты",
+      "turkishText": "Bu aşamada erken olabilir.  |  Bir noktaya dikkatinizi çekmek isterim.  |  Yanılmıyorsam ...  |  Farklı bir perspektiften bakarsak ...  |  ... değerlendirmenize bütünüyle katılmak güç görünmektedir.",
+      "pronunciation": "«istiyorum → isterim (geniş zaman yumuşatması!) | erken → erken olabilir (epistemik -(y)abil-) | katılmıyorum → katılmak güç (shaxssiz yumshatish!)»",
+      "uzExplanation": "Turk diplomatik tilida 4 ta asosiy grammatik yumshatish mexanizmi ishlaydi: 1) `-yor` o‘rniga `geniş zaman` (`istiyorum` → `isterim`, `öneriyorum` → `önermek isterim`); 2) `-(y)abil-` epistemik imkoniyat (`erken olabilir`, `değerlendirilebilir`); 3) shart mayli bilan yumshoq ramkalash (`yanılmıyorsam`, `farklı bir perspektiften bakarsak`, `mümkün mertebe`); 4) «men/biz» egasini olib tashlovchi shaxssiz konstruksiyalar (`katılmak güç`, `uygun görülmektedir`).",
+      "ruExplanation": "В турецкой дипломатии работают 4 механизма грамматического смягчения: 1) `geniş zaman` вместо `-yor` (`isterim`); 2) эпистемическая модальность `-(y)abil-` (`erken olabilir`); 3) условное обрамление (`yanılmıyorsam`, `bakarsak`); 4) безличные формулы без резкого «я/мы» (`bütünüyle katılmak güç`)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Pragmatik Tuzoq",
+      "badgeRu": "Узбекский ↔ Турецкий · Прагматическая ловушка",
+      "title": "To‘g‘ridan-to‘g‘ri tarjimadagi keskinlikni turk diplomatik ohangiga moslash",
+      "titleRu": "Адаптация прямолинейных формулировок к турецкому дипломатическому регистру",
+      "turkishText": "Katılmıyorum (keskin!) → Bütünüyle katılmak güç (diplomatik!)  |  Hata yapıyorsunuz (❌) → Bir noktaya dikkatinizi çekmek isterim (✅)  |  İmkânsız (❌) → Belli koşullar altında değerlendirilebilir (✅)",
+      "pronunciation": "«-makla birlikte» + «bütünüyle katılmak güç» = qarshi tomonning yuzini saqlab qoluvchi eng nafis e’tiroz!",
+      "uzExplanation": "O‘zbek tilidan to‘g‘ridan-to‘g‘ri «Sizga qo‘shilmayman» (`Size katılmıyorum`), «Bu mumkin emas» (`Bu imkânsız`) yoki «Bunga hali erta» (`Buna hâlâ erken`) deb tarjima qilish xalqaro muzokarada haddan tashqari keskin va qo‘pol eshitiladi. Turk diplomatik nutqida hatto qat’iy rad javobi ham `anlayışla karşılamakla birlikte ...`, `bu aşamada erken olabilir`, `belli koşullar altında` kabi yumshatuvchi qoliplar ichiga o‘raladi.",
+      "ruExplanation": "Прямой перевод вроде «Size katılmıyorum» или «Bu imkânsız» звучит за столом переговоров чрезмерно резко. В турецком дипломатическом регистре даже твёрдый отказ оформляют через `anlayışla karşılamakla birlikte`, `bu aşamada erken olabilir` и `belli koşullar altında`.",
+      "wrongUzbekTransfer": "Öneriniz tamamen yanlış, biz bunu kesinlikle kabul etmiyoruz ve hemen değiştirin! (❌)",
+      "naturalTurkish": "Önerinizin arkasındaki kaygıyı anlayışla karşılamakla birlikte mevcut hâline bütünüyle katılmak güç; izin verirseniz daha dengeli bir ara formül önermek isterim."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Diplomatik Tuzoq!",
+      "badgeRu": "Ложные друзья · Дипломатическая ловушка!",
+      "title": "taviz (yon berish!) ≠ ta’viz (tumor)!  nezaket (xushmuomalalik!) ≠ faqat nazokat!",
+      "titleRu": "taviz (уступка) ≠ узб. ta’viz (талисман); nezaket (вежливость/протокол) ≠ узб. nazokat (женственность)",
+      "turkishText": "karşılıklı taviz (karşılıklı ödün verme) · taviz vermek (ödün vermek)  |  diplomatik nezaket (resmî incelik ve protokol görgüsü)  |  muska (nazarlık veya yazılı tılsım)",
+      "pronunciation": "[ta:-VİZ = yon berish/murosa · ne-za:-KET = xushmuomalalik/protokol odobi]",
+      "uzExplanation": "1) O‘zbek tilida «ta’viz» deganda ko‘pincha an’anaviy tumor/duo qog‘ozi (TR: `muska`) tushuniladi; turk diplomatik va siyosiy tilida esa `taviz` («karşılıklı taviz», «ilkelerimizden taviz vermeden») mutlaqo boshqa ma’noda — muzokarada murosa yo‘lida yon berish, o‘z talabidan qisman chekinish deganidir! 2) O‘zbekcha «nazokat» ko‘pincha noziklik/latofatga ishora qilsa, turkcha `nezaket` barcha diplomatlar (erkak va ayol) uchun rasmiy xushmuomalalik va protokol odobini (`diplomatik nezaket`, `nezaket ziyareti`) bildiradi.",
+      "ruExplanation": "1) В узбекском «ta’viz» часто ассоциируется с оберегом/талисманом (по-турецки `muska`), тогда как турецкое `taviz` в дипломатии означает «уступка» (`karşılıklı taviz`, `taviz vermek`). 2) Турецкое `nezaket` означает официальную вежливость и дипломатический этикет (`diplomatik nezaket`, `nezaket ziyareti`), безотносительно к гендеру.",
+      "wrongUzbekTransfer": "Bu müzakerede hiçbir hediye vermedik ama karşılıklı muska konusunda anlaştık. (❌)",
+      "naturalTurkish": "Diplomatik nezaket çerçevesinde yürütülen görüşmelerde, temel ilkelerimizden ödün vermeden karşılıklı taviz yoluyla geçici uzlaşı sağladık."
+    }
+  ],
+  "grammarLab": {
+    "title": "Diplomatiya morfologiyasi: karşı → karşılık → karşılıklı → karşılıklılık → karşılıklılığının",
+    "titleRu": "Дипломатическая морфология: karşı → karşılık → karşılıklı → karşılıklılık → karşılıklılığının",
+    "root": "karşı",
+    "rootMeaningUz": "qarshi, ro‘para (asos o‘zak)",
+    "rootMeaningRu": "напротив, встречный (основа)",
+    "harmonyType": "4-way (kalın düz ı uyumu) + yapım ekleri (-lık, -lı, -lık) + yumuşama (k→ğ)",
+    "chain": [
+      {
+        "suffix": "-lık",
+        "surfaceForm": "karşılık",
+        "triggerVowel": "ı (kalın, düz) → -lık (isim yapım)",
+        "ruleNoteUz": "Qalin «ı» unlisidan keyin «-lık» qo‘shilib «javob, evaz, ekvivalent» otini yasaydi.",
+        "ruleNoteRu": "После твёрдой «ı» суффикс «-lık» образует существительное «ответ, эквивалент, возмещение».",
+        "meaningUz": "javob, evaz, muqobil",
+        "meaningRu": "ответ, эквивалент"
+      },
+      {
+        "suffix": "-lı",
+        "surfaceForm": "karşılıklı",
+        "triggerVowel": "ı (kalın, düz) → -lı (sıfat yapım)",
+        "ruleNoteUz": "«-lı» qo‘shilib «o‘zaro, ikki tomonlama» (`karşılıklı taviz`, `karşılıklı saygı`) sifatini hosil qiladi.",
+        "ruleNoteRu": "Суффикс «-lı» образует прилагательное «взаимный, обоюдный» (`karşılıklı taviz`).",
+        "meaningUz": "o‘zaro, ikki tomonlama",
+        "meaningRu": "взаимный, обоюдный"
+      },
+      {
+        "suffix": "-lık",
+        "surfaceForm": "karşılıklılık",
+        "triggerVowel": "ı (kalın, düz) → -lık (soyut kavram)",
+        "ruleNoteUz": "Ikkinchi «-lık» qo‘shilib xalqaro huquq va diplomatiyaning poydevor tamoyili — «o‘zaro tenglik tamoyili (retsiproklik)» atamasini yasaydi.",
+        "ruleNoteRu": "Второй суффикс «-lık» образует фундаментальный термин международного права — «принцип взаимности».",
+        "meaningUz": "o‘zaro tenglik tamoyili (retsiproklik)",
+        "meaningRu": "принцип взаимности (реципрокность)"
+      },
+      {
+        "suffix": "-ının (k→ğ)",
+        "surfaceForm": "karşılıklılığının",
+        "triggerVowel": "k + ı → ğ (yumuşama) + iyelik (-ı) + kaynaştırma (n) + tamlayan (-ın)",
+        "ruleNoteUz": "Unli bilan boshlanuvchi egalik qo‘shimchasi oldida «k→ğ» yumshashi yuz beradi va qaratqich zanjirida «taahhütlerin karşılıklılığının gözetilmesi» shaklida keladi.",
+        "ruleNoteRu": "Перед гласным «k» озвончается в «ğ», образуя родительную цепочку «соблюдения взаимности обязательств».",
+        "meaningUz": "o‘zaro tengligining",
+        "meaningRu": "его/их взаимности"
+      }
+    ],
+    "challengePromptUz": "Diplomatik bayonotda «majburiyatlarning o‘zaro tengligi ta’minlanishi» ma’nosini beruvchi grammatik va fonetik jihatdan yagona to‘g‘ri shaklni tanlang:",
+    "challengePromptRu": "Выберите единственную грамматически и фонетически верную форму со значением «обеспечение взаимности обязательств» в дипломатическом заявлении:",
+    "challengeStem": "Çerçeve anlaşmada tarafların taahhütlerinin ___ korunması temel ilkedir.",
+    "challengeOptions": [
+      "karşılıklılıkının",
+      "karşılıklılığının",
+      "karşılıklığının",
+      "karşılıklılığını"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«karşılıklılık» otidan 3-shaxs egalik + `k→ğ` yumshashi (`karşılıklılığı`) va «korunması» ga qaratqich bog‘lanishi (`-nın`) orqali `karşılıklılığının` hosil bo‘ladi.",
+    "explanationRu": "От существительного `karşılıklılık` с озвончением `k→ğ` (`karşılıklılığı`) и родительным падежом `-nın` перед `korunması` образуется `karşılıklılığının`."
+  },
+  "speaking": {
+    "scenario": "Ko‘p tomonlama muzokara sessiyasida keskin talabni diplomatik yumshatish bilan rad etib, oraliq murosa formulasi taklif qilish",
+    "scenarioRu": "Дипломатическое отклонение жёсткого требования на многосторонних переговорах с выдвижением компромиссной промежуточной формулы",
+    "targetPhrase": "Önerinizin arkasındaki öncelikleri saygıyla karşılıyoruz; bununla birlikte bu aşamada kesin bir tarih ilan etmek erken olabilir. Farklı bir perspektiften bakarsak karşılıklılık ilkesi temelinde kademeli geçiş öngören daha dengeli bir ara formül üzerinde çalışabiliriz.",
+    "pronunciationGuide": "[ö-ne-ri-ni-zin ar-ka-sın-da-ki ön-ce-lik-le-ri say-GIY-la kar-şı-LI-yo-ruz · bu-NUN-la bir-lik-te bu a-şa-ma-da ke-SİN bir ta:-rih i-la:n et-mek er-KEN o-la-bi-lir · fark-lı bir pers-pek-tif-ten ba-KAR-sak · kar-şı-lık-lı-LIK il-ke-si te-me-lin-de ka-de-me-Lİ ge-çiş ön-gö-ren DA-ha den-ge-li bir a-RA for-mül ü-ze-rin-de ça-lı-şa-bi-Lİ-riz]",
+    "meaningUz": "Taklifingiz ortidagi ustuvorliklarni hurmat bilan qabul qilamiz; shu bilan birga, hozirgi bosqichda qat’iy sana e’lon qilish erta bo‘lishi mumkin. Boshqa nuqtayi nazardan qarasak, o‘zaro tenglik tamoyili asosida bosqichma-bosqich o‘tishni ko‘zda tutuvchi muvozanatliroq oraliq formula ustida ishlay olamiz.",
+    "meaningRu": "Мы с уважением относимся к приоритетам, стоящим за вашим предложением; вместе с тем объявлять твёрдую дату на данном этапе может быть преждевременно. Если посмотреть с иной точки зрения, мы могли бы проработать более сбалансированную промежуточную формулу поэтапного перехода на основе принципа взаимности.",
+    "roleplayPromptTr": "Karşı heyetin başkanı masada şöyle diyor: «Tarifelerin altı ay içinde tamamen kaldırılmasını istiyoruz; aksi hâlde niyet beyanını imzalamamız mümkün değil.» Heyet başkanı olarak tonu yumuşatıp kırmızı çizginizi koruyarak tıkanıklığı aşacak diplomatik bir yanıt verin.",
+    "roleplayPromptUz": "Hamkor delegatsiya rahbari muzokarada shunday deydi: «Tariflar olti oy ichida butunlay bekor qilinishini istaymiz; aks holda niyat bayonotini imzolashimiz mumkin emas.» Delegatsiya rahbari sifatida ohangni yumshatib, qizil chizig‘ingizni himoya qilgan holda boshi berk vaziyatni yenguvchi diplomatik javob bering.",
+    "roleplayPromptRu": "Глава противоположной делегации заявляет: «Мы требуем полной отмены тарифов через шесть месяцев, иначе подписание декларации невозможно». Как глава делегации, смягчите тон, защитите красные линии и предложите выход из тупика.",
+    "modelReplies": [
+      "Sayın Başkan, ticaret hacmini hızla artırma arzunuzu anlayışla karşılıyoruz; ancak mevcut sektör koşullarımızda altı aylık bir takvime bütünüyle katılmak güç. Bir noktaya dikkatinizi çekmek isterim: İlk aşamada gümrük veri paylaşımı gibi bir güven artırıcı önlemle başlayıp ikinci yıl sonunda gözden geçirmeye tabi iki yıllık bir kademeli geçiş modelini benimsememiz her iki tarafın hassasiyetini de gözeten daha dengeli bir formül olacaktır.",
+      "Heyetinizin bu konudaki kararlılığını saygıyla karşılıyoruz; bununla birlikte böylesi hassas bir konuda acele adım atmak bu aşamada erken olabilir. Belli koşullar altında ilerlemeye hazırız: Tarım kalemlerinde sınırlı bir esneklik alanı korunmak kaydıyla sanayi ürünlerinde karşılıklı taviz esasına dayanan altı aylık bir geçici uzlaşı metni imzalayarak bugünkü tıkanıklığı aşabiliriz."
+    ],
+    "tipsUz": [
+      "Diplomatik e’tirozda hech qachon gapni «Hayır!» yoki «Katılmıyorum!» bilan boshlamang; avval «Saygıyla/anlayışla karşılıyoruz» bilan eshikni ochib, keyin «bununla birlikte / ancak» orqali chegarangizni ayting.",
+      "«istiyorum» o‘rniga «isterim», «erken» o‘rniga «erken olabilir», «kabul etmiyoruz» o‘rniga «bütünüyle katılmak güç» yumshatish qoliplarini ravon intonatsiya bilan talaffuz qiling."
+    ],
+    "tipsRu": [
+      "В дипломатическом возражении не начинайте с резкого «Hayır!» или «Katılmıyorum!» — сначала признайте позицию партнёра («Saygıyla/anlayışla karşılıyoruz»), а затем через «bununla birlikte» обозначьте рамки.",
+      "Используйте смягчающие формы «isterim», «erken olabilir» и безличное «bütünüyle katılmak güç» со спокойной, ровной интонацией."
+    ]
+  },
+  "reading": {
+    "title": "Çok Taraflı Müzakerelerde İhtiyatlı Dil, Yumuşatma Stratejileri ve Yapıcı Belirsizlik Sanatı",
+    "titleRu": "Осторожный язык, стратегии смягчения и искусство конструктивной двусмысленности в многосторонних переговорах",
+    "passageTr": "Yüksek düzeyli uluslararası diplomasi ile büyük ölçekli ticari görüşmelerde sonuç yalnızca tarafların ekonomik veya siyasi ağırlığıyla belirlenmez; müzakere masası çevresinde kurulan dilin inceliği, en az somut müzakere gücü kadar belirleyicidir. Bir heyet başkanı ile hukuk ve ticaret alanlarında uzmanlaşmış müzakerecilerden oluşan heyet, daha resmî oturuma geçmeden önce gayriresmî ön görüşme ve ikili görüşme kanallarında nabız yoklamak ve zemin yoklamak suretiyle karşı tarafın alt sınır ile üst sınır beklentilerini kavramaya çalışır. Bu titiz hazırlık evresi, masada kimin hangi başlıkta gündem belirlemek istediğini, hangi kalemlerde esneklik alanı ve pazarlık payı bulunduğunu, hangi temel çıkarların ise hiçbir koşulda kırmızı çizgiyi aşmak pahasına ihlal edilemeyeceğini önceden açığa çıkarır.\n\nÇok taraflı oturumlar başladığında dilin temel işlevi, çatışmayı körüklemek değil taraflar arasında sürdürülebilir bir köprü kurmak olmalıdır. Türk diplomatik geleneğinde ve çağdaş kurumsal müzakere pratiğinde «Tatlı dil yılanı deliğinden çıkarır» atasözünün işaret ettiği incelik, çağdaş diplomasi literatüründe yumuşatma ve ihtiyatlı dil kavramlarıyla sistemleştirilir. Deneyimli müzakereciler, karşı tarafın önerisine katılmadıklarında sert ve kişisel reddiye cümleleri kurmak yerine önce muhatabın kaygısını saygıyla veya anlayışla karşılama tutumunu sergiler; ardından «bu değerlendirmenize bütünüyle katılmak güç», «bu aşamada erken olabilir» ya da «bir noktaya dikkatinizi çekmek isterim» gibi ölçülü ifadelerle itirazlarını temkinli biçimde çerçevelerler. Benzer biçimde, önceki oturumlara ilişkin bir çelişki hatırlatılırken suçlayıcı bir üslup yerine «yanılmıyorsam» girişini kullanmak ya da alternatif teklifleri «farklı bir perspektiften bakarsak» ve «belli koşullar altında» ifadeleriyle sunmak, muhatabı savunmaya itmeden tonu yumuşatmak ve diyalog kapısını açık tutmak bakımından son derece etkilidir.\n\nMüzakerelerin en zorlu evresi, tarafların temel çıkarlarının çatışması sonucu sürecin kilitlenme tehlikesiyle karşı karşıya kaldığı anlardır. Böylesi bir aşamada tıkanıklığı aşmak için sert bir örtülü uyarı savurmak veya basına keskin beyanatlar vermek yerine itidal ve sağduyu içinde kademeli geçiş ile güven artırıcı önlem paketleri geliştirilmesi gerekir. Tarafların hassasiyeti göz önünde bulundurularak kurgulanan sağduyulu bir ara formül, daha dengeli bir formül arayışı ya da belirli bir gözden geçirme süresine bağlı geçici uzlaşı, nihai çerçeve anlaşma henüz olgunlaşmamış olsa dahi iş birliğinin kesintiye uğramasını engeller. Ancak kalıcı bir uzlaşı, tek taraflı fedakârlıkla değil, karşılıklılık ilkesine dayanan dengeli bir karşılıklı taviz ve somut takvim içeren yapıcı öneri kültürüyle inşa edilir.\n\nNihayet yazılı metinlerin — ister bir niyet beyanı ister kapsamlı bir ortak bildiri olsun — kaleme alınma aşamasında her sözcük seçimi uzun vadeli hukuki ve siyasi sonuçlar doğurur. Tarafların ilkeli tutumlarını korurken masadan kalkmadan anlaşabilmesi için hassas konu başlıklarında zaman zaman kontrollü bir yapıcı belirsizlik tekniğine başvurulur; buna paralel olarak belirli bir maddenin yorumuna dair çekincesi bulunan heyetler, söz konusu hususu resmî tutanağa kayda geçirmek veya anlaşma ekine ayrı bir not düşmek yoluyla hukuki pozisyonlarını açık biçimde güvence altına alırlar. Hâlbuki bu hassas denge, yalnızca mümkün mertebe özenli bir diplomatik nezaket ve tüm tarafların hassasiyetine eşit ölçüde hassasiyet gösterme iradesiyle korunabilir; aksi hâlde tek bir özensiz cümle, aylarca sabırla örülen güven zeminini bir anda sarsabilir.",
+    "question": {
+      "id": "q_tr_c1_19_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning birinchi va ikkinchi xatboshilariga ko‘ra tajribali muzokarachilar rasmiy sessiyadan oldin va sessiya davomida qaysi ikki strategiyani uyg‘unlashtiradilar?",
+      "textRu": "Какие две стратегии, согласно первому и второму абзацам, сочетают опытные переговорщики до официальной сессии и во время неё?",
+      "options": [
+        "Oldindan hech qanday uchrashuv o‘tkazmasdan rasmiy sessiyada keskin ultimatum qo‘yishni",
+        "Rasmiy sessiyadan oldin norasmiy uchrashuvlarda kayfiyat va sharoitni sinab («nabız yoklamak», «zemin yoklamak») chegaralarni aniqlashni hamda sessiyada keskin inkor o‘rniga hurmat va yumshatish iboralari («bütünüyle katılmak güç», «yanılmıyorsam») bilan muloqot eshigini ochiq saqlashni",
+        "Faqat o‘z qizil chiziqlarini sir tutib, qarshi tomon takliflarini so‘zsiz qabul qilishni",
+        "Muzokarada har qanday ziddiyat chiqqanda darhol yig‘ilishni tark etib, matbuot orqali ayblov e’lon qilishni"
+      ],
+      "correctIndex": 1,
+      "explanation": "Birinchi xatboshida norasmiy `ön görüşme` va `ikili görüşme` larda `nabız yoklamak / zemin yoklamak` orqali quyi-yuqori chegaralarni aniqlash, ikkinchi xatboshida esa keskin rad etish o‘rniga `saygıyla karşılamak`, `bütünüyle katılmak güç`, `yanılmıyorsam` kabi `yumuşatma` vositalari bilan muloqot eshigini ochiq saqlash bayon etilgan.",
+      "explanationRu": "В первом абзаце описано предварительное зондирование границ (`nabız yoklamak`, `zemin yoklamak`), а во втором — замена резких отказов на смягчающие дипломатические формулы для сохранения открытого диалога.",
+      "explanations": [
+        "Matn keskin ultimatum va shaxsiy rad etishlarni mutlaqo nomaqbul deb baholaydi.",
+        "To‘g‘ri! Tayyorgarlik bosqichi ham, sessiyadagi yumshatish strategiyasi ham matnga 100% mos.",
+        "Delegatsiyalar takliflarni so‘zsiz qabul qilmaydi, balki ehtiyotkor til bilan chegaralarini himoya qiladi.",
+        "Matnda stoldan turib ketmasdan (`masadan kalkmadan`) murosaga erishish asosiy maqsad sifatida ko‘rsatilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_19_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshida muzokaralar boshi berk ko‘chaga kirish («kilitlenmek») xavfi tug‘ilganda qaysi yechimlar tavsiya etilgan?",
+        "textRu": "Какие решения рекомендованы в третьем абзаце при угрозе захода переговоров в тупик («kilitlenmek»)?",
+        "options": [
+          "Keskin pardalangan ogohlantirish («örtülü uyarı») bilan qarshi tomonni bosim ostida qoldirish",
+          "Bir tomonlama fidoyilik ko‘rsatib, o‘zaro tenglik tamoyilidan butunlay voz kechish",
+          "Vazminlik va sog‘lom aql bilan bosqichma-bosqich o‘tish («kademeli geçiş»), ishonchni mustahkamlovchi choralar («güven artırıcı önlem»), oraliq formula («ara formül») yoki vaqtinchalik kelishuv («geçici uzlaşı») ishlab chiqish",
+          "Barcha muzokaralarni bir yilga bekor qilib, hadli kelishuv g‘oyasidan voz kechish"
+        ],
+        "correctIndex": 2,
+        "explanation": "Uchinchi xatboshida keskin `örtülü uyarı` o‘rniga `itidal` va `sağduyu` ichida `kademeli geçiş`, `güven artırıcı önlem`, `ara formül` yoki `geçici uzlaşı` hamda `karşılıklılık` asosidagi `karşılıklı taviz` tavsiya qilingan.",
+        "explanationRu": "В третьем абзаце вместо резкого предупреждения рекомендуются сдержанность, поэтапный переход, меры укрепления доверия, промежуточная формула или временный компромисс на базе взаимности.",
+        "explanations": [
+          "Matnda aynan keskin `örtülü uyarı` savurish o‘rniga vazmin chora ko‘rish zarurligi uqtirilgan.",
+          "Matnda barqaror kelishuv «tek taraflı fedakârlıkla değil, karşılıklılık ilkesine dayanan karşılıklı taviz» bilan qurilishi aytilgan.",
+          "To‘g‘ri! Barcha boshi berk vaziyatni yenguvchi diplomatik vositalar aniq keltirilgan.",
+          "Matn hamkorlik uzilib qolmasligi uchun vaqtinchalik kelishuv (`geçici uzlaşı`) ni yoqlaydi."
+        ]
+      },
+      {
+        "id": "q_tr_c1_19_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "To‘rtinchi xatboshiga ko‘ra «yapıcı belirsizlik» hamda «tutanağa kayda geçirmek / not düşmek» usullari qanday maqsadga xizmat qiladi?",
+        "textRu": "Какой цели, согласно четвёртому абзацу, служат «yapıcı belirsizlik» и «tutanağa kayda geçirmek / not düşmek»?",
+        "options": [
+          "Matnni ataylab tushunarsiz qilib, kelishuvni bekor qilishga zamin yaratishga",
+          "Delegatsiyalarning prinsipial pozitsiyasini saqlagan holda stoldan turmasdan kelishuvga erishishiga hamda muayyan modda talqini bo‘yicha o‘z huquqiy pozitsiyasini rasmiy bayonnomada kafolatlashiga",
+          "Faqat norasmiy qahva tanaffuslarida hazil-mutoyiba qilishga",
+          "Qo‘shma bayonot matnini barcha tillardan tarjima qilmasdan qoldirishga"
+        ],
+        "correctIndex": 1,
+        "explanation": "To‘rtinchi xatboshida `yapıcı belirsizlik` tomonlarning prinsipial pozitsiyasini saqlagan holda stoldan turmay kelishuvga erishishi uchun, `kayda geçirmek` va `not düşmek` esa muayyan modda talqini yuzasidan huquqiy pozitsiyani kafolatlash uchun xizmat qilishi aniq tushuntirilgan.",
+        "explanationRu": "В четвёртом абзаце разъясняется, что `yapıcı belirsizlik` позволяет достичь согласия, не покидая стол, а `kayda geçirmek` и `not düşmek` юридически фиксируют позицию делегации по толкованию спорной статьи.",
+        "explanations": [
+          "Konstruktiv noaniqlik kelishuvni buzish uchun emas, aksincha uni saqlab qolish uchun nazoratli qo‘llanadi.",
+          "To‘g‘ri! Ikkala diplomatik matn texnikasining aniq funksiyasi to‘g‘ri ifodalangan.",
+          "Bu ikki usul rasmiy huquqiy matn (`niyet beyanı`, `ortak bildiri`, `tutanak`) bosqichiga taalluqlidir.",
+          "Tarjima qilmaslik haqida matnda hech qanday gap yo‘q."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_19_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "Diplomatik sessiyada muayyan modda bo‘yicha delegatsiya izohini «rasmiy bayonnomaga qayd ettirmoq» ma’nosini beruvchi C1 fe’l birikmasini infinitiv shaklida yozing:",
+      "textRu": "Впишите в инфинитиве дипломатическую глагольную коллокацию уровня C1 со значением «занести в официальный протокол»:",
+      "blankTemplate": "Heyetimiz mevcut çerçeve anlaşmasını prensipte desteklemekle birlikte dokuzuncu maddenin uygulama kapsamına ilişkin çekincesini resmî tutanağa ___ istemektedir.",
+      "acceptedAnswers": [
+        "kayda geçirmek",
+        "Kayda geçirmek"
+      ],
+      "explanation": "Diplomatik va rasmiy protokol tilida muayyan pozitsiya yoki e’tirozni bayonnomaga rasman tushirtirish `tutanağa kayda geçirmek` fe’l birikmasi bilan ifodalanadi.",
+      "explanationRu": "Официальная дипломатическая коллокация для внесения оговорки в протокол — `tutanağa kayda geçirmek`.",
+      "wrongFeedback": "«Bayonnomaga qayd ettirmoq» ma’nosidagi ikki so‘zli turkcha fe’l birikmasini (infinitivda) yozing: kayda geçirmek.",
+      "wrongFeedbackRu": "Введите двухсловную турецкую глагольную коллокацию в инфинитиве: kayda geçirmek."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_19_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "Siz xalqaro savdo-logistika muzokarasida delegatsiya rahbarisiz (`heyet başkanı`). Hamkor tomon barcha bojxona tariflarini bir yilda nolga tushirishni va yagona majburiy hakamlik tartibini talab qilmoqda. Hamkor delegatsiya rahbariga qaratilgan kamida 200 so‘zlik C1 darajadagi «Diplomatik javob va oraliq murosa taklifi» nutqi/xatini turk tilida yozing: 1) `saygıyla/anlayışla karşılamak` bilan boshlang; 2) kamida 4 ta yumshatish qolipini (`bütünüyle katılmak güç`, `bu aşamada erken olabilir`, `farklı bir perspektiften bakarsak`, `belli koşullar altında`, `yanılmıyorsam`, `bir noktaya dikkatinizi çekmek isterim`) qo‘llang; 3) `karşılıklılık`, `güven artırıcı önlem`, `kademeli geçiş`, `ara formül`, `geçici uzlaşı` va `kayda geçirmek` yordamida boshi berk holatdan chiqish yo‘lini asoslang.",
+      "textRu": "Вы глава делегации (`heyet başkanı`) на международных торговых переговорах. Партнёр требует обнулить тарифы за год и ввести жёсткий арбитраж. Напишите дипломатический ответ и компромиссное предложение (не менее 200 слов на турецком, уровень C1), используя: 1) уважительное открытие (`saygıyla/anlayışla karşılamak`); 2) не менее 4 формул хеджирования (`bütünüyle katılmak güç`, `bu aşamada erken olabilir`, `farklı bir perspektiften bakarsak`, `belli koşullar altında`); 3) выход из тупика через `karşılıklılık`, `güven artırıcı önlem`, `kademeli geçiş`, `ara formül`, `geçici uzlaşı` и `kayda geçirmek`.",
+      "contextSnippet": "Diplomatik 4 bosqichli tuzilma: 1. Diplomatik Nezaket va E’tirof | 2. Yumshatilgan E’tiroz va Qizil Chiziqlar | 3. Oraliq Formula va Bosqichma-Bosqich O‘tish Taklifi | 4. Protokol Izohi va Yakuniy Murosa Chaqirig‘i",
+      "sampleResponse": "Sayın Heyet Başkanı, Değerli Meslektaşlarım,\n\nÇok taraflı bölgesel ticaret koridorunun hayata geçirilmesi yönündeki kararlılığınızı ve ön görüşmelerden bu yana sergilediğiniz yapıcı yaklaşımı saygıyla karşılıyoruz. Gümrük süreçlerini hızlandırma ve ticaret hacmini büyütme konusundaki önceliklerinizi de anlayışla karşılıyoruz; bununla birlikte tüm tarifelerin tek bir yıl içinde tamamen sıfırlanması önerisine mevcut sektör koşullarımız ışığında bütünüyle katılmak güç görünmektedir.\n\nİzin verirseniz bir noktaya dikkatinizi çekmek isterim: Yanılmıyorsam önceki ikili görüşme tutanaklarında tarafların hassasiyeti gözetilerek belirli sektörler için makul bir uyum süresi tanınacağı belirtilmişti. Özellikle tarım ve küçük ölçekli üretim kalemleri açısından kesin bir sıfırlama tarihi ilan etmek bu aşamada erken olabilir. Zira iç piyasamızda ani bir dengesizlik doğuracak adımlar heyetimizin esneklik alanı sınırlarını aşmaktadır.\n\nFarklı bir perspektiften bakarsak görüşmelerin tek bir başlık nedeniyle kilitlenmesini önlemek ve tıkanıklığı aşmak için karşılıklılık ilkesine dayanan daha dengeli bir formül geliştirebiliriz. Belli koşullar altında ilerlemeye hazırız: İlk altı ayda elektronik gümrük veri paylaşımını bir güven artırıcı önlem olarak devreye alalım ve paralel biçimde sanayi kalemlerinde üç yıllık kademeli geçiş öngören bir ara formül üzerinde mutabık kalalım. Tahkim usulü konusunda ise başkentlerimizden nihai onay gelinceye dek metinde ölçülü bir yapıcı belirsizlik korunmasını, ancak uygulama kapsamına ilişkin çekincemizin tutanağa kayda geçirilmesini önermek isteriz.\n\nİtidal, sağduyu ve karşılıklı taviz temelinde bugün altı aylık bir geçici uzlaşı metni paraflayarak iki taraf arasında kalıcı bir köprü kurabileceğimize inanıyor; gösterdiğiniz diplomatik nezaket için teşekkür ediyorum.",
+      "rubricCriteria": [
+        {
+          "id": "c1_19_w_c1",
+          "labelUz": "Kamida 200 so‘z hajm va keskin inkor/ultimatumsiz, yuksak «diplomatik nezaket» hamda «ihtiyatlı dil» ohangi saqlangan",
+          "labelRu": "Объём не менее 200 слов, выдержан сдержанный дипломатический тон без резких отказов и ультиматумов"
+        },
+        {
+          "id": "c1_19_w_c2",
+          "labelUz": "Kamida 4 ta diplomatik yumshatish qolipi («bütünüyle katılmak güç», «bu aşamada erken olabilir», «farklı bir perspektiften bakarsak», «belli koşullar altında» va b.) tabiiy qo‘llangan",
+          "labelRu": "Естественно употреблены не менее 4 формул дипломатического хеджирования"
+        },
+        {
+          "id": "c1_19_w_c3",
+          "labelUz": "Muzokarani boshi berk ko‘chadan olib chiqish uchun aniq murosa mexanizmi (karşılıklılık, güven artırıcı önlem, kademeli geçiş, ara formül, kayda geçirmek) taklif etilgan",
+          "labelRu": "Предложен конкретный механизм выхода из тупика (karşılıklılık, güven artırıcı önlem, kademeli geçiş, ara formül, kayda geçirmek)"
+        },
+        {
+          "id": "c1_19_w_c4",
+          "labelUz": "Grammatik yumshatish (isterim, olabilir, görünmektedir), zich nominalizatsiya va TDK imlo/tinish belgilari (;) xatosiz",
+          "labelRu": "Корректное грамматическое смягчение (isterim, olabilir, görünmektedir), плотная номинализация и орфография TDK"
+        }
+      ],
+      "explanation": "Namunaviy diplomatik matn 220+ so‘zdan iborat bo‘lib, keskin e’tirozsiz qizil chiziqlarni himoya qiladi, barcha asosiy yumshatish formulalarini (`saygıyla karşılıyoruz`, `bütünüyle katılmak güç`, `yanılmıyorsam`, `bu aşamada erken olabilir`, `farklı bir perspektiften bakarsak`, `belli koşullar altında`) hamda aniq `ara formül` va `geçici uzlaşı` yechimini yuksak C1 diplomatik tilida taqdim etadi.",
+      "explanationRu": "Образец дипломатического выступления превышает 220 слов, мягко и твёрдо защищает позиции делегации с помощью ключевых формул хеджирования и предлагает реализуемую компромиссную формулу на уровне C1."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_19_trap",
+      "skillDomain": "speaking",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek delegat xalqaro muzokarada «O‘zaro yon berish orqali muzokara boshi berk ko‘chadan chiqdi, taklifingizga to‘liq qo‘shilish qiyin» gapini aytishda pragmatik keskinlik hamda «taviz / muska» yalancı eş değer tuzog‘iga tushdi. Eng to‘g‘ri C1 diplomatik turkcha gapni tanlang:",
+      "textRu": "Делегат допустил прагматическую резкость и ошибку с ложным другом «taviz / muska» на переговорах. Выберите наиболее точное дипломатическое предложение уровня C1:",
+      "sentenceWithError": "Karşılıklı muska vererek bu sorunu çözelim ama teklifiniz tamamen yanlış, size hiç katılmıyorum.",
+      "options": [
+        "Karşılıklı taviz vererek tıkanıklığı aşabiliriz; ancak mevcut önerinize bütünüyle katılmak güç. İzin verirseniz daha dengeli bir ara formül sunmak isterim.",
+        "Karşılıklı taviz yaparak bu meseleyi bitirelim ama teklifiniz çok kötü, kesinlikle kabul etmiyorum.",
+        "Karşılıklı muska vererek tıkanıklığı aşalım; ancak bu aşamada teklifinizi reddediyorum.",
+        "Diplomatik nazokat gereği öneriniz yanlıştır ve kırmızı çizgiyi hemen aşmalıyız."
+      ],
+      "correctIndex": 0,
+      "explanation": "Muzokarada «o‘zaro yon berish» — `karşılıklı taviz vermek` (`muska` = tumor!), «boshi berk vaziyatni yengish» — `tıkanıklığı aşmak`, yumshoq e’tiroz esa `bütünüyle katılmak güç` + `sunmak isterim` dir.",
+      "explanationRu": "«Взаимные уступки» — `karşılıklı taviz vermek` (`muska` — талисман), «преодолеть тупик» — `tıkanıklığı aşmak`, а дипломатическое возражение — `bütünüyle katılmak güç` + `sunmak isterim`.",
+      "explanations": [
+        "To‘g‘ri! `karşılıklı taviz`, `tıkanıklığı aşabiliriz`, `bütünüyle katılmak güç` va `sunmak isterim` 100% C1 diplomatik standartga mos.",
+        "`taviz yapmak` xato kollokatsiya (to‘g‘risi `taviz vermek`), «çok kötü, kesinlikle kabul etmiyorum» esa diplomatik odobni buzadi.",
+        "`muska` — tumor (yalancı eş değer xatosi!), «reddediyorum» esa keskin rad etish.",
+        "Turkchada `nazokat` emas `nezaket`, shuningdek «kırmızı çizgiyi aşmak» maqsad emas, yo‘l qo‘yilmas holatdir."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_19_001",
+      "lemma": "diplomasi",
+      "pos": "isim",
+      "uz": "diplomatiya",
+      "ru": "дипломатия",
+      "exampleTr": "Yüksek gerilimli krizlerde dahi kanalları açık tutan sabırlı diplomasi kalıcı çözümlerin tek gerçekçi yoludur.",
+      "exampleUz": "Yuqori keskinlikdagi inqirozlarda ham aloqa kanallarini ochiq saqlaydigan sabrli diplomatiya barqaror yechimlarning yagona real yo‘lidir.",
+      "exampleRu": "Даже в острых кризисах терпеливая дипломатия, сохраняющая каналы связи открытыми, остаётся единственным реалистичным путём к устойчивому решению.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_002",
+      "lemma": "müzakere masası",
+      "pos": "tamlama",
+      "uz": "muzokaralar stoli",
+      "ru": "стол переговоров",
+      "exampleTr": "Taraflar ön koşulsuz biçimde yeniden müzakere masasına dönmeyi kabul edince bölgesel piyasalarda iyimserlik arttı.",
+      "exampleUz": "Taraflar oldindan shart qo‘ymasdan yana muzokaralar stoliga qaytishga rozi bo‘lgach, mintaqaviy bozorlarda nekbinlik kuchaydi.",
+      "exampleRu": "После согласия сторон вернуться за стол переговоров без предварительных условий на региональных рынках усилился оптимизм.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_003",
+      "lemma": "müzakere gücü",
+      "pos": "tamlama",
+      "uz": "muzokaradagi ta’sir kuchi (pozitsiya qudrati)",
+      "ru": "переговорная сила, переговорные позиции",
+      "exampleTr": "Alternatif tedarikçilerle önceden ön görüşme yapmış olmak satın alma ekibinin müzakere gücünü belirgin biçimde yükseltti.",
+      "exampleUz": "Muqobil yetkazib beruvchilar bilan oldindan dastlabki suhbat o‘tkazish xarid jamoasining muzokaradagi ta’sir kuchini ancha oshirdi.",
+      "exampleRu": "Предварительные контакты с альтернативными поставщиками заметно усилили переговорные позиции отдела закупок.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_004",
+      "lemma": "ön görüşme",
+      "pos": "tamlama",
+      "uz": "dastlabki uchrashuv / muzokara",
+      "ru": "предварительные переговоры",
+      "exampleTr": "Resmî zirve öncesinde teknik uzmanların yürüttüğü ön görüşmeler temel uzlaşı başlıklarının netleşmesini sağladı.",
+      "exampleUz": "Rasmiy sammitdan avval texnik ekspertlar olib borgan dastlabki muzokaralar asosiy kelishuv bandlari aniqlashishini ta’minladi.",
+      "exampleRu": "Предварительные переговоры технических экспертов накануне саммита позволили очертить ключевые пункты согласия.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_005",
+      "lemma": "ikili görüşme",
+      "pos": "tamlama",
+      "uz": "ikki tomonlama uchrashuv",
+      "ru": "двусторонняя встреча",
+      "exampleTr": "Genel oturum arasında gerçekleştirilen ikili görüşmede gümrük kolaylıkları ve ortak transit belgeleri ele alındı.",
+      "exampleUz": "Umumiy majlis tanaffusida bo‘lib o‘tgan ikki tomonlama uchrashuvda bojxona yengilliklari va qo‘shma tranzit hujjatlari muhokama qilindi.",
+      "exampleRu": "На двусторонней встрече в перерыве пленарного заседания обсуждались таможенные упрощения и единые транзитные документы.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_006",
+      "lemma": "çok taraflı",
+      "pos": "sıfat",
+      "uz": "ko‘p tomonlama",
+      "ru": "многосторонний",
+      "exampleTr": "Sınır aşan su kaynaklarının adil paylaşımı ancak tüm kıyıdaş ülkelerin katıldığı çok taraflı antlaşmalarla güvenceye alınabilir.",
+      "exampleUz": "Transchegaraviy suv resurslarining adolatli taqsimoti faqat barcha tutash davlatlar ishtirokidagi ko‘p tomonlama bitimlar bilan kafolatlanadi.",
+      "exampleRu": "Справедливое распределение трансграничных водных ресурсов может быть гарантировано лишь многосторонними соглашениями всех прибрежных стран.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_007",
+      "lemma": "heyet",
+      "pos": "isim",
+      "uz": "delegatsiya, hay’at",
+      "ru": "делегация, комиссия",
+      "exampleTr": "Ticaret bakanlığı yetkililerinden oluşan heyet yeni serbest ticaret başlıklarını görüşmek üzere Taşkent'e hareket etti.",
+      "exampleUz": "Savdo vazirligi vakillaridan iborat delegatsiya yangi erkin savdo bandlarini muhokama qilish uchun Toshkentga yo‘l oldi.",
+      "exampleRu": "Делегация представителей министерства торговли отправилась в Ташкент для обсуждения новых разделов свободной торговли.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_008",
+      "lemma": "heyet başkanı",
+      "pos": "tamlama",
+      "uz": "delegatsiya rahbari",
+      "ru": "глава делегации",
+      "exampleTr": "Heyet başkanı açılış konuşmasında iki ülkenin ortak tarihî bağlarına vurgu yaparak yapıcı bir müzakere iklimi oluşturdu.",
+      "exampleUz": "Delegatsiya rahbari ochilish nutqida ikki mamlakatning mushtarak tarixiy rishtalariga urg‘u berib, konstruktiv muzokara muhitini yaratdi.",
+      "exampleRu": "В приветственной речи глава делегации подчеркнул общие исторические связи двух стран, задав конструктивный тон переговорам.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_009",
+      "lemma": "gündem belirlemek",
+      "pos": "fiil",
+      "uz": "kun tartibini belgilamoq",
+      "ru": "формировать повестку дня",
+      "exampleTr": "Toplantı öncesinde hangi başlıkların öncelikli tartışılacağı konusunda gündem belirlemek görüşmenin verimli geçmesini sağlar.",
+      "exampleUz": "Yig‘ilishdan oldin qaysi mavzular birinchi bo‘lib muhokama qilinishi bo‘yicha kun tartibini belgilash uchrashuv samaradorligini oshiradi.",
+      "exampleRu": "Предварительное формирование повестки дня с приоритетными вопросами обеспечивает продуктивность переговоров.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_010",
+      "lemma": "çerçeve anlaşma",
+      "pos": "tamlama",
+      "uz": "hadli (asosiy tamoyillar) kelishuv",
+      "ru": "рамочное соглашение",
+      "exampleTr": "Ayrıntılı teknik ekler sonraya bırakılsa da taraflar iş birliğinin ana ilkelerini güvenceleyen bir çerçeve anlaşma imzaladı.",
+      "exampleUz": "Batafsil texnik ilovalar keyinga qoldirilsa-da, taraflar hamkorlikning asosiy tamoyillarini mustahkamlovchi hadli kelishuv imzoladilar.",
+      "exampleRu": "Хотя технические приложения отложили на потом, стороны подписали рамочное соглашение, закрепляющее главные принципы партнёрства.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_011",
+      "lemma": "niyet beyanı",
+      "pos": "tamlama",
+      "uz": "niyat bayonoti / deklaratsiyasi",
+      "ru": "декларация о намерениях",
+      "exampleTr": "İki üniversite ortak dijital arşiv kurma yönündeki siyasi iradelerini resmî bir niyet beyanıyla kamuoyuna duyurdu.",
+      "exampleUz": "Ikki universitet qo‘shma raqamli arxiv yaratish yo‘lidagi qat’iy istagini rasmiy niyat bayonoti orqali jamoatchilikka e’lon qildi.",
+      "exampleRu": "Два университета объявили о готовности создать совместный цифровой архив в официальной декларации о намерениях.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_012",
+      "lemma": "ortak bildiri",
+      "pos": "tamlama",
+      "uz": "qo‘shma bayonot (kommyunike)",
+      "ru": "совместное коммюнике",
+      "exampleTr": "İki gün süren zorlu oturumların ardından yayımlanan ortak bildiri tarafların diyalog mekanizmasını sürdürme kararlılığını teyit etti.",
+      "exampleUz": "Ikki kun davom etgan murakkab majlislardan so‘ng e’lon qilingan qo‘shma bayonot tomonlarning muloqotni davom ettirish qat’iyatini tasdiqladi.",
+      "exampleRu": "Опубликованное после двухдневных непростых заседаний совместное коммюнике подтвердило приверженность сторон продолжению диалога.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_013",
+      "lemma": "karşılıklılık",
+      "pos": "isim",
+      "uz": "o‘zaro tenglik tamoyili (retsiproklik)",
+      "ru": "принцип взаимности",
+      "exampleTr": "Vize muafiyeti ve gümrük kolaylıklarına dair diplomatik adımlar uluslararası hukukta karşılıklılık esasına göre yürütülür.",
+      "exampleUz": "Viza yengilligi va bojxona imtiyozlariga oid diplomatik qadamlar xalqaro huquqda o‘zaro tenglik tamoyili asosida amalga oshiriladi.",
+      "exampleRu": "Дипломатические шаги по визовым и таможенным послаблениям осуществляются в международном праве на принципе взаимности.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_014",
+      "lemma": "güven artırıcı önlem",
+      "pos": "tamlama",
+      "uz": "ishonchni mustahkamlovchi chora",
+      "ru": "мера укрепления доверия",
+      "exampleTr": "Sınır kapılarında ortak bilgi paylaşımı kurulması gerilimi azaltmaya yönelik ilk somut güven artırıcı önlem olarak değerlendirildi.",
+      "exampleUz": "Chegara o‘tkazish punktlarida qo‘shma axborot almashinuvini yo‘lga qo‘yish keskinlikni pasaytirishdagi ilk amaliy ishonch chorasi deb baholandi.",
+      "exampleRu": "Налаживание обмена информацией на погранпереходах расценили как первую конкретную меру укрепления доверия.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_015",
+      "lemma": "kademeli geçiş",
+      "pos": "tamlama",
+      "uz": "bosqichma-bosqich o‘tish",
+      "ru": "поэтапный переход",
+      "exampleTr": "Yeni gümrük tarifelerinin yerli üreticiyi sarsmaması için üç yıllık bir kademeli geçiş takvimi üzerinde uzlaşıldı.",
+      "exampleUz": "Yangi bojxona tariflari mahalliy ishlab chiqaruvchiga zarba bermasligi uchun uch yillik bosqichma-bosqich o‘tish jadvali kelishildi.",
+      "exampleRu": "Чтобы новые пошлины не потрясли местных производителей, стороны согласовали трёхлетний график поэтапного перехода.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_016",
+      "lemma": "esneklik alanı",
+      "pos": "tamlama",
+      "uz": "manevr / moslashuvchanlik chegarasi",
+      "ru": "пространство для манёвра",
+      "exampleTr": "Teklifte ödeme vadeleri sabit tutulsa da teslimat aşamalarında taraflara makul bir esneklik alanı bırakılmıştır.",
+      "exampleUz": "Taklifda to‘lov muddatlari qat’iy qoldirilgan bo‘lsa-da, yetkazib berish bosqichlarida taraflarga oqilona moslashuvchanlik chegarasi berilgan.",
+      "exampleRu": "Хотя сроки оплаты остались фиксированными, в этапах поставки сторонам оставлено разумное пространство для манёвра.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_017",
+      "lemma": "pazarlık payı",
+      "pos": "tamlama",
+      "uz": "savdolashish zaxirasi / o‘rni",
+      "ru": "запас для торга",
+      "exampleTr": "Deneyimli müzakereciler ilk oturumda tüm kartlarını açmak yerine sonraki turlar için belli bir pazarlık payı saklarlar.",
+      "exampleUz": "Tajribali muzokarachilar ilk majlisda barcha imkoniyatlarini ochib qo‘ymay, keyingi bosqichlar uchun ma’lum savdolashish zaxirasini saqlab qoladilar.",
+      "exampleRu": "Опытные переговорщики не раскрывают все карты в первом раунде, оставляя определённый запас для торга на последующие этапы.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_018",
+      "lemma": "alt sınır",
+      "pos": "tamlama",
+      "uz": "quyi chegara (eng kam qabul qilinadigan daraja)",
+      "ru": "нижний предел, минимальный порог",
+      "exampleTr": "Görüşmelere girmeden önce finans birimiyle birlikte kabul edebileceğimiz fiyatın alt sınırını kesin olarak belirledik.",
+      "exampleUz": "Muzokaraga kirishdan oldin moliya bo‘limi bilan birga biz qabul qila oladigan narxning quyi chegarasini aniq belgilab oldik.",
+      "exampleRu": "Перед началом переговоров мы вместе с финансовым отделом чётко определили нижний предел приемлемой цены.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_019",
+      "lemma": "üst sınır",
+      "pos": "tamlama",
+      "uz": "yuqori chegara (maksimal ruxsat etilgan daraja)",
+      "ru": "верхний предел, максимальный порог",
+      "exampleTr": "Bütçe yetkimizin üst sınırını aşan önerileri doğrudan reddetmek yerine aşamalı ödeme modeliyle yeniden çerçeveledik.",
+      "exampleUz": "Budjet vakolatimizning yuqori chegarasidan oshgan takliflarni keskin rad etish o‘rniga bosqichma-bosqich to‘lov modeli bilan qayta shakllantirdik.",
+      "exampleRu": "Вместо прямого отклонения предложений выше верхнего предела бюджета мы переформулировали их в поэтапную модель оплаты.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_020",
+      "lemma": "kilitlenmek",
+      "pos": "fiil",
+      "uz": "(muzokara) boshi berk ko‘chaga kirib to‘xtab qolmoq",
+      "ru": "зайти в тупик, застопориться (о переговорах)",
+      "exampleTr": "Fikrî mülkiyet haklarının paylaşımı maddesinde iki taraf da geri adım atmayınca görüşmeler geçici olarak kilitlendi.",
+      "exampleUz": "Intellektual mulk huquqlari taqsimoti bandida ikkala taraf ham yon bermagach, muzokaralar vaqtincha boshi berk ko‘chaga kirib qoldi.",
+      "exampleRu": "Когда ни одна сторона не уступила по пункту об интеллектуальной собственности, переговоры временно зашли в тупик.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_021",
+      "lemma": "tıkanıklığı aşmak",
+      "pos": "fiil",
+      "uz": "boshi berk vaziyatni yengib o‘tmoq",
+      "ru": "преодолеть тупик, вывести из застоя",
+      "exampleTr": "Arabulucu heyetin sunduğu üç aşamalı takvim vergi başlığındaki tıkanıklığı aşmak için yeni bir fırsat yarattı.",
+      "exampleUz": "Vositachi hay’at taklif etgan uch bosqichli jadval soliq bandidagi boshi berk holatni yengish uchun yangi imkoniyat yaratdi.",
+      "exampleRu": "Трёхэтапный график, предложенный посредниками, открыл новую возможность преодолеть тупик по налоговому вопросу.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_022",
+      "lemma": "yumuşatma",
+      "pos": "isim",
+      "uz": "ifodani yumshatish (hedjing); keskinlikni pasaytirish",
+      "ru": "смягчение формулировок (хеджирование); разрядка",
+      "exampleTr": "Akademik ve diplomatik metinlerde kesin yargılar yerine ihtimal kipleriyle yapılan yumuşatma karşı tarafın savunmaya geçmesini önler.",
+      "exampleUz": "Akademik va diplomatik matnlarda qat’iy hukmlar o‘rniga ehtimol shakllari bilan ifodani yumshatish suhbatdoshning mudofaaga o‘tishini oldini oladi.",
+      "exampleRu": "В академических и дипломатических текстах смягчение формулировок вместо категоричных суждений предотвращает защитную реакцию оппонента.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_023",
+      "lemma": "ihtiyatlı dil",
+      "pos": "tamlama",
+      "uz": "ehtiyotkor va vazmin til",
+      "ru": "осторожный, взвешенный язык",
+      "exampleTr": "Resmî açıklamada kullanılan ihtiyatlı dil kurumun hem süreci ciddiyetle izlediğini hem de acele yargıdan kaçındığını gösterdi.",
+      "exampleUz": "Rasmiy bayonotda qo‘llangan ehtiyotkor til muassasa jarayonni jiddiy kuzatayotganini va shoshilinch hukmdan tiyilayotganini ko‘rsatdi.",
+      "exampleRu": "Осторожный язык официального заявления показал, что ведомство внимательно следит за ситуацией и избегает поспешных выводов.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_024",
+      "lemma": "örtülü uyarı",
+      "pos": "tamlama",
+      "uz": "pardalangan (nozik) ogohlantirish",
+      "ru": "завуалированное предупреждение",
+      "exampleTr": "Bakanlığın mevcut ticaret hacminin sürdürülebilirliğine dair vurgusu uzmanlarca nazik bir örtülü uyarı olarak okundu.",
+      "exampleUz": "Vazirlikning amaldagi savdo hajmi barqarorligi haqidagi ta’kidi ekspertlar tomonidan nazokatli pardalangan ogohlantirish sifatida baholandi.",
+      "exampleRu": "Упоминание министерства об устойчивости текущего товарооборота эксперты восприняли как вежливое завуалированное предупреждение.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_025",
+      "lemma": "hassas konu",
+      "pos": "tamlama",
+      "uz": "nozik masala",
+      "ru": "деликатный, чувствительный вопрос",
+      "exampleTr": "Kamuya açık oturumlarda ele alınması zor olan hassas konular genellikle dar kapsamlı kapalı görüşmelere bırakılır.",
+      "exampleUz": "Ochiq majlislarda muhokama qilish qiyin bo‘lgan nozik masalalar odatda tor doiradagi yopiq uchrashuvlarga qoldiriladi.",
+      "exampleRu": "Чувствительные вопросы, которые трудно обсуждать публично, обычно выносятся на закрытые встречи в узком формате.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_026",
+      "lemma": "kırmızı çizgiyi aşmak",
+      "pos": "fiil",
+      "uz": "qizil chiziqdan o‘tmoq (yo‘l qo‘yilmas chegarani buzmoq)",
+      "ru": "переступить красную черту",
+      "exampleTr": "Sözleşmenin tek taraflı yorumlanması güven ilişkisini zedeleyerek karşı tarafın kırmızı çizgisini aşmak anlamına gelebilir.",
+      "exampleUz": "Shartnomani bir tomonlama talqin qilish ishonch munosabatiga putur yetkazib, qarshi tomonning qizil chizig‘idan o‘tishni anglatishi mumkin.",
+      "exampleRu": "Односторонняя трактовка договора подрывает доверие и может означать переход через красную черту партнёра.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_027",
+      "lemma": "nabız yoklamak",
+      "pos": "deyim",
+      "uz": "fikr va kayfiyatni sinab ko‘rmoq",
+      "ru": "прощупывать почву, зондировать настроения",
+      "exampleTr": "Resmî teklif masaya getirilmeden önce gayriresmî temaslarla muhatapların olası tepkisi konusunda nabız yoklandı.",
+      "exampleUz": "Rasmiy taklif stolga qo‘yilishidan avval norasmiy aloqalar orqali hamkorlarning ehtimoliy munosabati sinab ko‘rildi.",
+      "exampleRu": "До внесения официального предложения через неформальные контакты прощупали почву относительно возможной реакции партнёров.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_028",
+      "lemma": "zemin yoklamak",
+      "pos": "deyim",
+      "uz": "sharoit va imkoniyatni oldindan tekshirmoq",
+      "ru": "зондировать почву (для договорённости)",
+      "exampleTr": "Özel temsilci ortak enerji koridoru projesine bölgesel destek bulmak amacıyla üç başkentte zemin yokladı.",
+      "exampleUz": "Maxsus vakil qo‘shma energiya koridori loyihasiga mintaqaviy qo‘llab-quvvatlov topish uchun uch poytaxtda sharoitni o‘rgandi.",
+      "exampleRu": "Спецпредставитель прозондировал почву в трёх столицах ради региональной поддержки проекта общего энергокоридора.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_029",
+      "lemma": "köprü kurmak",
+      "pos": "deyim",
+      "uz": "muloqot ko‘prigi qurmoq, tomonlarni yaqinlashtirmoq",
+      "ru": "наводить мосты, сближать позиции",
+      "exampleTr": "Ortak kültürel projeler siyasi görüş ayrılıklarının yoğun olduğu dönemlerde dahi toplumlar arasında köprü kurmaya yardımcı olur.",
+      "exampleUz": "Qo‘shma madaniy loyihalar siyosiy fikr tafovutlari kuchaygan davrlarda ham jamiyatlar o‘rtasida ko‘prik qurishga yordam beradi.",
+      "exampleRu": "Совместные культурные проекты помогают наводить мосты между обществами даже в периоды острых политических разногласий.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_030",
+      "lemma": "itidal",
+      "pos": "isim",
+      "uz": "vazminlik, bosiqlik, me’yor",
+      "ru": "сдержанность, хладнокровие, умеренность",
+      "exampleTr": "Sert açıklamaların ardından her iki başkente de itidal çağrısı yapan bölge ülkeleri diyalog kapısının açık kalmasını istedi.",
+      "exampleUz": "Keskin bayonotlardan so‘ng ikkala poytaxtni ham vazminlikka chaqirgan mintaqa davlatlari muloqot eshigi ochiq qolishini istadilar.",
+      "exampleRu": "После резких заявлений страны региона призвали обе столицы к сдержанности и сохранению открытого диалога.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_031",
+      "lemma": "sağduyu",
+      "pos": "isim",
+      "uz": "sog‘lom aql, bosiq mulohaza",
+      "ru": "здравый смысл, благоразумие",
+      "exampleTr": "Kısa vadeli polemikler yerine sağduyunun egemen olması iki tarafın da uzun vadeli ekonomik çıkarlarını korudu.",
+      "exampleUz": "Qisqa muddatli bahs-tortishuvlar o‘rniga sog‘lom aql ustun kelishi ikkala tarafning uzoq muddatli iqtisodiy manfaatlarini saqlab qoldi.",
+      "exampleRu": "Торжество здравого смысла над краткосрочной полемикой позволило защитить долгосрочные экономические интересы обеих сторон.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_032",
+      "lemma": "sağduyulu",
+      "pos": "sıfat",
+      "uz": "sog‘lom fikrli, vazmin",
+      "ru": "благоразумный, рассудительный",
+      "exampleTr": "Görüşmenin en gergin anında bile sağduyulu tavrını bozmayan başkan ortak çözüme giden yolu açık tuttu.",
+      "exampleUz": "Uchrashuvning eng keskin lahzasida ham vazmin tutumini yo‘qotmagan rais umumiy yechimga olib boruvchi yo‘lni ochiq saqladi.",
+      "exampleRu": "Сохраняя благоразумную позицию даже в самый напряжённый момент встречи, председатель удержал путь к общему решению открытым.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_033",
+      "lemma": "temkinli",
+      "pos": "sıfat",
+      "uz": "ehtiyotkor, o‘ylab qadam tashlaydigan",
+      "ru": "осмотрительный, сдержанный",
+      "exampleTr": "İlk turun ardından taraflar anlaşmaya yaklaşıldığını belirtse de nihai metin imzalanmadan temkinli bir iyimserlik sergiledi.",
+      "exampleUz": "Birinchi bosqichdan so‘ng tomonlar kelishuvga yaqinlashilganini bildirsalar-da, yakuniy matn imzolanmay turib ehtiyotkor nekbinlik ko‘rsatdilar.",
+      "exampleRu": "После первого раунда стороны отметили сближение, но проявили осмотрительный оптимизм до подписания итогового текста.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_034",
+      "lemma": "ölçülü",
+      "pos": "sıfat",
+      "uz": "me’yorli, bosiq, mutanosib",
+      "ru": "сдержанный, взвешенный, соразмерный",
+      "exampleTr": "Eleştirilere verilen ölçülü ve veri odaklı yanıt tartışmanın kişiselleşmesini engelleyerek kurumsal saygınlığı korudu.",
+      "exampleUz": "Tanqidlarga berilgan bosiq va faktga tayangan javob bahsning shaxsiylashuviga yo‘l qo‘ymay, institutsional nufuzni saqlab qoldi.",
+      "exampleRu": "Взвешенный и фактологический ответ на критику предотвратил переход на личности и сохранил авторитет учреждения.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_035",
+      "lemma": "yapıcı belirsizlik",
+      "pos": "tamlama",
+      "uz": "konstruktiv noaniqlik (diplomatik murosaga keltiruvchi ifoda)",
+      "ru": "конструктивная двусмысленность",
+      "exampleTr": "Bazı anlaşmalarda hassas maddeler tarafların iç kamuoyuna kendi yorumunu sunabilmesi için bilinçli bir yapıcı belirsizlikle kaleme alınır.",
+      "exampleUz": "Ayrim kelishuvlarda nozik bandlar tomonlar o‘z ichki jamoatchiligiga o‘z talqinini bera olishi uchun ongli konstruktiv noaniqlik bilan yoziladi.",
+      "exampleRu": "В ряде соглашений деликатные пункты намеренно формулируются с конструктивной двусмысленностью для гибкой трактовки сторонами.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_036",
+      "lemma": "sözcük seçimi",
+      "pos": "tamlama",
+      "uz": "so‘z tanlovi",
+      "ru": "подбор слов, выбор формулировок",
+      "exampleTr": "Diplomatik notalarda tek bir sıfatın değişmesi bile anlamı dönüştürebileceğinden sözcük seçimi büyük özenle yapılır.",
+      "exampleUz": "Diplomatik notalarda bitta sifatning o‘zgarishi ham ma’noni tubdan burishi mumkinligi sababli so‘z tanlovi katta diqqat bilan qilinadi.",
+      "exampleRu": "В дипломатических нотах подбор слов ведётся с особой тщательностью, так как даже одно прилагательное способно изменить смысл.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_037",
+      "lemma": "tonu yumuşatmak",
+      "pos": "fiil",
+      "uz": "ohangni yumshatmoq",
+      "ru": "смягчить тон",
+      "exampleTr": "İtirazımızı dile getirirken tonu yumuşatmak amacıyla önce karşı tarafın önerisindeki olumlu unsurları vurguladık.",
+      "exampleUz": "E’tirozimizni bildirishda ohangni yumshatish maqsadida avval qarshi taraf taklifidagi ijobiy jihatlarni ta’kidladik.",
+      "exampleRu": "Чтобы смягчить тон возражения, мы сперва отметили позитивные элементы в предложении противоположной стороны.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_038",
+      "lemma": "hassasiyet göstermek",
+      "pos": "fiil",
+      "uz": "noziklik bilan yondashmoq, ehtiyotkorlik ko‘rsatmoq",
+      "ru": "проявлять деликатность, учитывать чувствительность",
+      "exampleTr": "Ortak metin hazırlanırken ev sahibi ülkenin kültürel protokollerine hassasiyet göstermek karşılıklı saygıyı pekiştirdi.",
+      "exampleUz": "Qo‘shma matn tayyorlashda mezbon davlatning madaniy protokollariga nozik munosabat ko‘rsatish o‘zaro hurmatni mustahkamladi.",
+      "exampleRu": "Деликатное отношение к культурному протоколу принимающей страны при подготовке текста укрепило взаимное уважение.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_039",
+      "lemma": "saygıyla karşılamak",
+      "pos": "fiil",
+      "uz": "hurmat bilan qabul qilmoq",
+      "ru": "отнестись с уважением",
+      "exampleTr": "Önerilen takvime ilişkin kaygılarınızı saygıyla karşılıyoruz; bununla birlikte projenin gecikmemesi için ara bir tarih öneriyoruz.",
+      "exampleUz": "Taklif etilgan jadval bo‘yicha xavotirlaringizni hurmat bilan qabul qilamiz, shu bilan birga loyiha kechikmasligi uchun oraliq sana taklif etamiz.",
+      "exampleRu": "Мы с уважением относимся к вашим опасениям по графику, однако во избежание задержки проекта предлагаем промежуточную дату.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_040",
+      "lemma": "anlayışla karşılamak",
+      "pos": "fiil",
+      "uz": "tushunish bilan qabul qilmoq",
+      "ru": "отнестись с пониманием",
+      "exampleTr": "Sözleşmenin son revizyonu için yönetim kurulundan ek onay beklemenizi anlayışla karşılıyoruz.",
+      "exampleUz": "Shartnomaning yakuniy tahriri uchun direktorlar kengashidan qo‘shimcha tasdiq kutayotganingizni tushunish bilan qabul qilamiz.",
+      "exampleRu": "Мы с пониманием относимся к тому, что вам требуется дополнительное одобрение совета директоров для финальной редакции.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_041",
+      "lemma": "kayda geçirmek",
+      "pos": "fiil",
+      "uz": "rasmiy bayonnomaga qayd ettirmoq",
+      "ru": "занести в протокол",
+      "exampleTr": "Heyetimiz mevcut metni onaylamakla birlikte dokuzuncu maddenin uygulama kapsamına dair çekincesini tutanağa kayda geçirdi.",
+      "exampleUz": "Delegatsiyamiz mazkur matnni ma’qullagan holda to‘qqizinchi bandning qo‘llanish doirasiga oid izohini bayonnomaga qayd ettirdi.",
+      "exampleRu": "Одобряя текст в целом, наша делегация занесла в протокол оговорку относительно сферы применения девятой статьи.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_042",
+      "lemma": "not düşmek",
+      "pos": "fiil",
+      "uz": "alohida eslatma / izoh qoldirmoq",
+      "ru": "сделать пометку, зафиксировать замечание",
+      "exampleTr": "Komisyon raporu imzalanırken teknik standartların iki yıl sonra yeniden gözden geçirileceğine dair ayrı bir not düşüldü.",
+      "exampleUz": "Komissiya hisoboti imzolanayotganda texnik standartlar ikki yildan so‘ng qayta ko‘rib chiqilishi haqida alohida eslatma qoldirildi.",
+      "exampleRu": "При подписании отчёта комиссии была сделана отдельная пометка о пересмотре технических стандартов через два года.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_043",
+      "lemma": "yanılmıyorsam",
+      "pos": "ifade",
+      "uz": "adashmasam, yanglishmasam",
+      "ru": "если я не ошибаюсь",
+      "exampleTr": "Yanılmıyorsam geçen yılki protokolde lojistik maliyetlerinin iki kurum arasında eşit paylaşılması kararlaştırılmıştı.",
+      "exampleUz": "Adashmasam, o‘tgan yilgi protokolda logistika xarajatlari ikki muassasa o‘rtasida teng taqsimlanishi kelishilgan edi.",
+      "exampleRu": "Если я не ошибаюсь, в прошлогоднем протоколе предусматривалось равное распределение логистических расходов между сторонами.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_044",
+      "lemma": "mümkün mertebe",
+      "pos": "zarf",
+      "uz": "imkon qadar, qo‘ldan kelganicha",
+      "ru": "по возможности, насколько возможно",
+      "exampleTr": "Müzakere sürecinin sağlıklı ilerlemesi için taraflar teknik ayrıntıları mümkün mertebe basına kapalı biçimde yürütmeyi yeğledi.",
+      "exampleUz": "Muzokara jarayoni sog‘lom kechishi uchun tomonlar texnik tafsilotlarni imkon qadar matbuotga yopiq holda olib borishni ma’qul ko‘rdilar.",
+      "exampleRu": "Для конструктивного хода переговоров стороны предпочли обсуждать технические детали по возможности без огласки в прессе.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_045",
+      "lemma": "bir noktaya dikkatinizi çekmek isterim",
+      "pos": "ifade",
+      "uz": "bir jihatga e’tiboringizni qaratmoqchiman",
+      "ru": "хотел бы обратить ваше внимание на один момент",
+      "exampleTr": "Öneriyi oylamadan önce bütçe takvimini yakından ilgilendiren bir noktaya dikkatinizi çekmek isterim.",
+      "exampleUz": "Taklifni ovozga qo‘yishdan oldin budjet jadvaliga bevosita daxldor bir jihatga e’tiboringizni qaratmoqchiman.",
+      "exampleRu": "Перед голосованием по предложению я хотел бы обратить ваше внимание на один момент, напрямую касающийся бюджетного графика.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_046",
+      "lemma": "farklı bir perspektiften bakarsak",
+      "pos": "ifade",
+      "uz": "boshqa nuqtayi nazardan qarasak",
+      "ru": "если посмотреть с иной точки зрения",
+      "exampleTr": "Farklı bir perspektiften bakarsak teslimat süresinin iki hafta uzatılması kalite güvencesi açısından her iki tarafa da avantaj sağlayabilir.",
+      "exampleUz": "Boshqa nuqtayi nazardan qarasak, yetkazib berish muddatini ikki haftaga uzaytirish sifat kafolati bo‘yicha ikkala tarafga ham foyda keltirishi mumkin.",
+      "exampleRu": "Если посмотреть с иной точки зрения, продление срока поставки на две недели может дать обеим сторонам преимущество в качестве.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_047",
+      "lemma": "bu aşamada erken olabilir",
+      "pos": "ifade",
+      "uz": "hozirgi bosqichda bunga erta bo‘lishi mumkin",
+      "ru": "на данном этапе это может быть преждевременно",
+      "exampleTr": "Teknik etki raporu tamamlanmadan kesin bir fiyat tavanı ilan etmek bu aşamada erken olabilir.",
+      "exampleUz": "Texnik ta’sir hisoboti yakunlanmay turib qat’iy narx chegarasini e’lon qilish hozirgi bosqichda erta bo‘lishi mumkin.",
+      "exampleRu": "Объявление жёсткого ценового потолка до завершения технического анализа на данном этапе может быть преждевременным.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_048",
+      "lemma": "bütünüyle katılmak güç",
+      "pos": "ifade",
+      "uz": "to‘liq qo‘shilish qiyin (yumshoq e’tiroz)",
+      "ru": "трудно полностью согласиться (мягкое возражение)",
+      "exampleTr": "Genel çerçeveyi faydalı bulmakla birlikte risk paylaşımı konusundaki değerlendirmenize bütünüyle katılmak güç.",
+      "exampleUz": "Umumiy doirani foydali deb hisoblasak-da, risklarni taqsimlash borasidagi bahoingizga to‘liq qo‘shilish qiyin.",
+      "exampleRu": "Считая общую концепцию полезной, трудно полностью согласиться с вашей оценкой распределения рисков.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_049",
+      "lemma": "belli koşullar altında",
+      "pos": "ifade",
+      "uz": "muayyan shartlar ostida",
+      "ru": "при определённых условиях",
+      "exampleTr": "Ortak lisans kullanımını doğrudan dışlamıyoruz ancak veri güvenliği denetimi sağlanması gibi belli koşullar altında değerlendirebiliriz.",
+      "exampleUz": "Qo‘shma litsenziyadan foydalanishni mutlaqo rad etmaymiz, biroq ma’lumot xavfsizligi auditi kabi muayyan shartlar ostida ko‘rib chiqishimiz mumkin.",
+      "exampleRu": "Мы не исключаем совместное лицензирование, но готовы рассматривать его при определённых условиях, включая аудит защиты данных.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_050",
+      "lemma": "daha dengeli bir formül",
+      "pos": "tamlama",
+      "uz": "muvozanatliroq yechim formulasi",
+      "ru": "более сбалансированная формула",
+      "exampleTr": "Maliyet artışını yalnızca tek bir tarafa yüklemek yerine riski endekse bağlayan daha dengeli bir formül üzerinde çalışabiliriz.",
+      "exampleUz": "Xarajat oshishini faqat bir taraf zimmasiga yuklash o‘rniga riskni indeksga bog‘lovchi muvozanatliroq formula ustida ishlashimiz mumkin.",
+      "exampleRu": "Вместо перекладывания роста издержек на одну сторону мы можем разработать более сбалансированную формулу с привязкой к индексу.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_051",
+      "lemma": "karşılıklı taviz",
+      "pos": "tamlama",
+      "uz": "o‘zaro yon berish",
+      "ru": "взаимные уступки",
+      "exampleTr": "Kalıcı bir ticaret anlaşmasına ancak her iki tarafın da öncelikli olmayan kalemlerde karşılıklı taviz vermesiyle ulaşıldı.",
+      "exampleUz": "Barqaror savdo bitimiga faqat ikkala taraf ham ikkinchi darajali bandlarda o‘zaro yon berishi orqali erishildi.",
+      "exampleRu": "Устойчивое торговое соглашение было достигнуто лишь благодаря взаимным уступкам обеих сторон по второстепенным пунктам.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_052",
+      "lemma": "ara formül",
+      "pos": "tamlama",
+      "uz": "oraliq murosali yechim",
+      "ru": "компромиссная промежуточная формула",
+      "exampleTr": "İki uç teklif arasında sıkışan komisyon bir yıllık gözden geçirme maddesini içeren bir ara formül geliştirerek uzlaşıyı sağladı.",
+      "exampleUz": "Ikki keskin taklif o‘rtasida qolgan komissiya bir yillik qayta ko‘rish bandini o‘z ichiga olgan oraliq yechim ishlab chiqib, kelishuvga erishdi.",
+      "exampleRu": "Зажатая между двумя крайними предложениями комиссия достигла согласия, разработав компромиссную формулу с пересмотром через год.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_053",
+      "lemma": "geçici uzlaşı",
+      "pos": "tamlama",
+      "uz": "vaqtinchalik kelishuv / murosa",
+      "ru": "временный компромисс",
+      "exampleTr": "Nihai anlaşma sonbahara kalsa da liman geçişlerinin aksamaması için taraflar altı aylık bir geçici uzlaşı metni imzaladı.",
+      "exampleUz": "Yakuniy bitim kuzga qoldirilgan bo‘lsa-da, port tranziti uzilmasligi uchun tomonlar olti oylik vaqtinchalik kelishuv imzoladilar.",
+      "exampleRu": "Хотя итоговый договор отложили до осени, стороны подписали шестимесячный временный компромисс для бесперебойного транзита.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_054",
+      "lemma": "yapıcı öneri",
+      "pos": "tamlama",
+      "uz": "konstruktiv taklif",
+      "ru": "конструктивное предложение",
+      "exampleTr": "Eleştiriyle yetinmeyip somut bir takvim sunan bu yapıcı öneri toplantının havasını olumlu yönde değiştirdi.",
+      "exampleUz": "Tanqid bilan cheklanmay aniq jadval taqdim etgan ushbu konstruktiv taklif yig‘ilish muhitini ijobiy tomonga burdi.",
+      "exampleRu": "Это конструктивное предложение, не ограничивающееся критикой, а задающее конкретный график, изменило атмосферу встречи к лучшему.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_055",
+      "lemma": "tarafların hassasiyeti",
+      "pos": "tamlama",
+      "uz": "tomonlarning nozik manfaatlari / sezgirligi",
+      "ru": "чувствительные интересы сторон",
+      "exampleTr": "Başarılı bir arabulucu yalnızca hukuki metne değil tüm tarafların hassasiyetine de eşit dikkat gösterir.",
+      "exampleUz": "Muvaffaqiyatli vositachi faqat huquqiy matngagina emas, balki barcha tomonlarning nozik manfaatlariga ham teng e’tibor beradi.",
+      "exampleRu": "Успешный посредник уделяет равное внимание не только юридическому тексту, но и чувствительным интересам всех сторон.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_19_056",
+      "lemma": "diplomatik nezaket",
+      "pos": "tamlama",
+      "uz": "diplomatik odob va nazokat",
+      "ru": "дипломатическая вежливость",
+      "exampleTr": "Görüş ayrılıkları derin olsa da diplomatik nezaket gereği açıklamalar karşılıklı saygı sınırları içinde kalmıştır.",
+      "exampleUz": "Fikr tafovutlari chuqur bo‘lsa-da, diplomatik nazokat taqozosiga ko‘ra bayonotlar o‘zaro hurmat doirasida saqlandi.",
+      "exampleRu": "Несмотря на глубокие разногласия, в духе дипломатической вежливости заявления оставались в рамках взаимного уважения.",
+      "topic": "Yuqori darajadagi muzokara, yumshatish (hedging) va diplomatik til",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_19_1",
+      "front": "Karşılıklılık",
+      "ipa": "[kar-şı-lık-lı-LIK]",
+      "partOfSpeech": "isim",
+      "backUz": "O‘zaro tenglik tamoyili (diplomatiyadagi retsiproklik prinsipi)",
+      "backRu": "Принцип взаимности (реципрокность)",
+      "example": "Vize muafiyeti ve gümrük kolaylıkları gibi uluslararası düzenlemeler daima karşılıklılık ilkesi temelinde yürürlüğe konur.",
+      "exampleUz": "Viza bekor qilinishi va bojxona yengilliklari kabi xalqaro tartiblar doimo o‘zaro tenglik tamoyili asosida kuchga kiritiladi.",
+      "exampleRu": "Международные меры вроде безвизового режима и таможенных льгот всегда вводятся на основе принципа взаимности."
+    },
+    {
+      "id": "fc_tr_c1_19_2",
+      "front": "Tıkanıklığı aşmak",
+      "ipa": "[tı-ka-nık-lı-I aş-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Boshi berk vaziyatni yengib o‘tmoq, muzokarani turg‘unlikdan chiqarmoq",
+      "backRu": "Преодолеть тупик, вывести переговоры из застоя",
+      "example": "İki haftadır süren tıkanıklığı aşmak amacıyla arabulucu heyet üç aşamalı bir geçiş takvimi önerdi.",
+      "exampleUz": "Ikki haftadan beri davom etayotgan boshi berk vaziyatni yengib o‘tish uchun vositachi delegatsiya uch bosqichli o‘tish jadvalini taklif qildi.",
+      "exampleRu": "Чтобы преодолеть двухнедельный тупик, делегация посредников предложила трёхэтапный переходный график."
+    },
+    {
+      "id": "fc_tr_c1_19_3",
+      "front": "İhtiyatlı dil",
+      "ipa": "[ih-ti-yat-LI dil]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ehtiyotkor, vazmin va diplomatik til",
+      "backRu": "Осторожный, взвешенный язык",
+      "example": "Hassas ticaret görüşmeleri sürerken bakanlık sözcüsü olası spekülasyonları önlemek için son derece ihtiyatlı dil kullandı.",
+      "exampleUz": "Nozik savdo muzokaralari davom etar ekan, vazirlik matbuot kotibi ehtimoliy mish-mishlarning oldini olish uchun nihoyatda ehtiyotkor til ishlatdi.",
+      "exampleRu": "Пока шли деликатные торговые переговоры, представитель министерства использовал предельно осторожный язык во избежание спекуляций."
+    },
+    {
+      "id": "fc_tr_c1_19_4",
+      "front": "Nabız yoklamak",
+      "ipa": "[na-BIZ yok-la-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Fikr va kayfiyatni oldindan sinab ko‘rmoq (norasmiy tekshiruv)",
+      "backRu": "Прощупывать почву, зондировать настроения",
+      "example": "Resmî teklifi masaya koymadan önce ikili temaslarda nabız yoklamak, karşı tarafın tepkisini öngörmeyi kolaylaştırır.",
+      "exampleUz": "Rasmiy taklifni stolga qo‘yishdan oldin ikki tomonlama uchrashuvlarda kayfiyatni sinab ko‘rish qarshi tomon munosabatini oldindan bilishni osonlashtiradi.",
+      "exampleRu": "Прощупывание настроений на двусторонних контактах до внесения официального предложения помогает предсказать реакцию партнёров."
+    },
+    {
+      "id": "fc_tr_c1_19_5",
+      "front": "Yapıcı belirsizlik",
+      "ipa": "[ya-pı-CI be-lir-siz-lik]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Konstruktiv noaniqlik (tomonlarni kelishuvga keltiruvchi nazoratli diplomatik ifoda)",
+      "backRu": "Конструктивная двусмысленность",
+      "example": "Anlaşmanın tamamen çökmesini engellemek isteyen diplomatlar, tartışmalı ek maddede sınırlı bir yapıcı belirsizlik bıraktı.",
+      "exampleUz": "Kelishuv butunlay barbod bo‘lishining oldini olmoqchi bo‘lgan diplomatlar bahsli qo‘shimcha moddada cheklangan konstruktiv noaniqlik qoldirdilar.",
+      "exampleRu": "Чтобы избежать полного срыва соглашения, дипломаты оставили ограниченную конструктивную двусмысленность в спорной статье."
+    },
+    {
+      "id": "fc_tr_c1_19_6",
+      "front": "Kayda geçirmek",
+      "ipa": "[kay-DA ge-çir-mek]",
+      "partOfSpeech": "fiil",
+      "backUz": "Rasmiy bayonnomaga qayd ettirmoq (o‘z izoh yoki e’tirozini hujjatlashtirmoq)",
+      "backRu": "Занести в протокол",
+      "example": "Heyetimiz taslağı onaylamakla birlikte dokuzuncu maddenin yorum kapsamına dair çekincesini tutanağa kayda geçirdi.",
+      "exampleUz": "Delegatsiyamiz loyihani tasdiqlash bilan birga to‘qqizinchi moddaning talqin doirasiga oid izohini bayonnomaga qayd ettirdi.",
+      "exampleRu": "Утверждая проект, наша делегация занесла в протокол оговорку относительно толкования девятой статьи."
+    },
+    {
+      "id": "fc_tr_c1_19_7",
+      "front": "Ara formül",
+      "ipa": "[a-RA for-mül]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Oraliq murosali yechim (ikki keskin pozitsiya o‘rtasidagi muvozanatli yechim)",
+      "backRu": "Компромиссная промежуточная формула",
+      "example": "İki uç talep arasında kilitlenen komisyon, ikinci yıl gözden geçirme maddesini içeren bir ara formül geliştirerek uzlaşı sağladı.",
+      "exampleUz": "Ikki chekka talab o‘rtasida boshi berk ko‘chaga kirgan komissiya ikkinchi yilda qayta ko‘rish bandini o‘z ichiga olgan oraliq formula ishlab chiqib kelishuvga erishdi.",
+      "exampleRu": "Зашедшая в тупик между двумя крайними требованиями комиссия достигла согласия, разработав промежуточную формулу с пересмотром на второй год."
+    },
+    {
+      "id": "fc_tr_c1_19_8",
+      "front": "Bütünüyle katılmak güç",
+      "ipa": "[bü-tü-NÜY-le ka-tıl-mak güç]",
+      "partOfSpeech": "ifade",
+      "backUz": "To‘liq qo‘shilish qiyin (yuksak registrli yumshoq diplomatik e’tiroz)",
+      "backRu": "Трудно полностью согласиться (мягкое дипломатическое возражение)",
+      "example": "Genel çerçeveyi yapıcı bulmakla birlikte maliyet paylaşımı konusundaki değerlendirmenize bütünüyle katılmak güç.",
+      "exampleUz": "Umumiy doirani konstruktiv deb hisoblash bilan birga xarajatlar taqsimoti borasidagi bahoyingizga to‘liq qo‘shilish qiyin.",
+      "exampleRu": "Находя общую рамку конструктивной, трудно полностью согласиться с вашей оценкой распределения затрат."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_19_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Yabancı Heyet Temsilcisi: Geçen toplantıda bütün gümrük harçlarını hemen kaldıracağınızı söylemiştiniz, şimdi sözünüzden dönüyorsunuz!",
+        "Heyet Başkanı: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Hissiy ayblovga qarshi yuksak «itidal», «diplomatik nezaket» va yumshatish vositalari bilan eng munosib javobni tanlang:",
+      "textRu": "Выберите наиболее достойный ответ на эмоциональное обвинение с соблюдением выдержки («itidal») и дипломатического смягчения:",
+      "options": [
+        "Yanlış hatırlıyorsunuz, asıl siz kendi sözünüzü tutmuyorsunuz ve bu üslupla görüşmeyi bitiriyoruz.",
+        "Tepkinizi anlayışla karşılıyoruz; ancak bir noktaya dikkatinizi çekmek isterim: Yanılmıyorsam önceki oturum tutanağında tam kaldırma değil, teknik hazırlıkların ardından kademeli geçiş öngörülmüştü. Gelin tıkanıklığı aşmak için karşılıklılık esasına dayanan daha dengeli bir formül üzerinde birlikte çalışalım.",
+        "Haklısınız, tüm kırmızı çizgilerimizi hemen geri çekiyoruz ve ne isterseniz imzalıyoruz.",
+        "Bu konuyu kapatın, bundan sonra yalnızca sert bir örtülü uyarı yayımlayacağız."
+      ],
+      "correctIndex": 1,
+      "explanation": "Hissiy ayblovga qarshi xotirjamlik (`anlayışla karşılıyoruz`), faktlarga yumshoq ishora (`bir noktaya dikkatinizi çekmek isterim`, `yanılmıyorsam`) va konstruktiv murosa taklifi (`tıkanıklığı aşmak`, `karşılıklılık`, `daha dengeli bir formül`) C1 diplomatik mahoratning oliy namunasidir.",
+      "explanationRu": "Спокойное признание эмоций, мягкая ссылка на протокол (`yanılmıyorsam`) и конструктивное предложение сбалансированной формулы — эталон дипломатической речи C1.",
+      "explanations": [
+        "Qarshi ayblov va muzokarani uzish `itidal` va `diplomatik nezaket` tamoyillariga zid.",
+        "To‘g‘ri! Barcha yumshatish qoliplari va konstruktiv yo‘nalish mukammal uyg‘unlashgan.",
+        "Barcha qizil chiziqlardan bir tomonlama voz kechish `karşılıklılık` va muzokara manfaatlariga zid.",
+        "Keskin ogohlantirish muzokarani yanada chuqurroq boshi berk ko‘chaga olib kiradi."
+      ]
+    },
+    {
+      "id": "q_tr_c1_19_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Diplomatik muzokara atamalari va iboralarini ularning aniq ma’nolari bilan juftlang:",
+      "textRu": "Соотнесите дипломатические термины и идиомы с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "zemin yoklamak",
+          "right": "Rasmiy taklif kiritishdan oldin kelishuv uchun sharoit va imkoniyatlarni norasmiy tekshirib ko‘rmoq"
+        },
+        {
+          "id": "p2",
+          "left": "güven artırıcı önlem",
+          "right": "Tomonlar o‘rtasidagi ishonchsizlikni kamaytirishga qaratilgan dastlabki amaliy qadam"
+        },
+        {
+          "id": "p3",
+          "left": "esneklik alanı",
+          "right": "Delegatsiyaning qizil chiziqdan o‘tmasdan murosa qila oladigan ruxsat etilgan manevr chegarasi"
+        },
+        {
+          "id": "p4",
+          "left": "not düşmek",
+          "right": "Kelishuv yoki hisobot imzolanayotganda muayyan band bo‘yicha alohida eslatma qoldirmoq"
+        }
+      ],
+      "explanation": "Har to‘rtala diplomatik muzokara birligi o‘zining aniq funksional ma’nosiga moslashtirildi.",
+      "explanationRu": "Все четыре единицы дипломатического дискурса точно сопоставлены с их функциональными значениями."
+    },
+    {
+      "id": "q_tr_c1_19_m3",
+      "skillDomain": "speaking",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "«Kısa vadede bu maddeyi onaylayamayız ama belirli denetim şartları sağlanırsa ilerleyebiliriz» fikrini C1 diplomatik hedjing (yumshatish) bilan eng tabiiy ifodalaydigan gap qaysi?",
+      "textRu": "Какое предложение наиболее естественно выражает мысль «Сейчас мы не можем одобрить этот пункт, но при соблюдении условий контроля готовы двигаться дальше» средствами дипломатического хеджирования C1?",
+      "options": [
+        "Bu maddeyi kesinlikle reddediyoruz; şartlarımızı kabul etmezseniz masadan kalkarız.",
+        "Kesin bir onay verilmesi bu aşamada erken olabilir; ancak bağımsız denetim mekanizmasının kurulması gibi belli koşullar altında daha dengeli bir ara formül değerlendirilebilir.",
+        "Bu maddeyi çok beğendik ama hiçbir zaman uygulamayacağız.",
+        "Şimdilik bu maddeyi görmezden gelip kırmızı çizgiyi aşalım."
+      ],
+      "correctIndex": 1,
+      "explanation": "2-gapda epistemik yumshatish (`bu aşamada erken olabilir`), shartli ochiqlik (`belli koşullar altında`) va shaxssiz majhul imkoniyat (`ara formül değerlendirilebilir`) mukammal C1 diplomatik muvozanatni yaratadi.",
+      "explanationRu": "Во втором предложении эпистемическое смягчение (`bu aşamada erken olabilir`), условная открытость (`belli koşullar altında`) и безличный пассив (`değerlendirilebilir`) создают безупречный баланс C1.",
+      "explanations": [
+        "Bu ochiq ultimatum bo‘lib, yumshatish (`yumuşatma`) strategiyasiga mutlaqo zid.",
+        "To‘g‘ri! Barcha yumshatish mexanizmlari aniq, vazmin va konstruktiv qo‘llangan.",
+        "Bu ikkiyuzlamachi va ishonchga putur yetkazuvchi bayonot bo‘lib, jiddiy diplomatiyada ishlatilmaydi.",
+        "«Kırmızı çizgiyi aşmak» — yo‘l qo‘yilmas chegarani buzish degani, taklif qilinadigan maqsad emas."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_19_reinf",
+    "skillDomain": "speaking",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Turk diplomatik nutqida «yumuşatma» (hedging) ni hosil qiluvchi 4 asosiy grammatik-pragmatik vosita qaysi qatorda to‘g‘ri jamlangan?",
+    "textRu": "Закрепление: в каком варианте верно обобщены 4 ключевых грамматико-прагматических механизма «yumuşatma» (хеджирования) в турецкой дипломатической речи?",
+    "options": [
+      "-yor o‘rniga geniş zaman («isterim»), epistemik imkoniyat («erken olabilir»), shartli ramkalash («yanılmıyorsam», «farklı bir perspektiften bakarsak») hamda shaxssiz e’tiroz («bütünüyle katılmak güç», «değerlendirilebilir»)",
+      "Faqat buyruq mayli («yapın!», «kabul edin!»), qat’iy inkor («asla!»), baland ovoz va shaxsiy ayblovlar",
+      "Muzokarada barcha fe’llarni faqat o‘tgan zamon -mış shaklida ishlatib, hech qanday shart qo‘ymaslik",
+      "Barcha rasmiy atamalarni og‘zaki ko‘cha iboralari bilan almashtirish"
+    ],
+    "correctIndex": 0,
+    "explanation": "1-bandda turk diplomatik tilidagi barcha to‘rt asosiy hedjing mexanizmi (`geniş zaman`, epistemik `-(y)abil-`, shartli ramkalash va shaxssiz e’tiroz) aniq umumlashtirilgan.",
+    "explanationRu": "В первом варианте точно обобщены все четыре базовых механизма дипломатического хеджирования в турецком языке.",
+    "explanations": [
+      "To‘g‘ri! Har to‘rt yumshatish mexanizmi misollari bilan aniq ko‘rsatilgan.",
+      "Buyruq mayli va qat’iy inkor keskinlikni oshirib muzokarani boshi berk ko‘chaga olib kiradi.",
+      "Faqat `-mış` zamonidan foydalanish muzokara uslubiga mos emas.",
+      "Ko‘cha iboralari C1 diplomatik registr va protokol odobiga zid."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "taviz",
+      "turkishMeaningUz": "muzokarada murosa yo‘lida qisman yon berish («karşılıklı taviz», «taviz vermek»)",
+      "turkishMeaningRu": "уступка в переговорах («karşılıklı taviz», «taviz vermek»)",
+      "uzbekLookalike": "ta’viz",
+      "uzbekMeaning": "an’anaviy tumor, duo qog‘ozi (TR: muska)",
+      "exampleTr": "Kalıcı bir ticaret anlaşmasına ancak her iki tarafın da karşılıklı taviz vermesiyle ulaşıldı."
+    },
+    {
+      "turkish": "nezaket",
+      "turkishMeaningUz": "xushmuomalalik, diplomatik odob va protokol madaniyati («diplomatik nezaket», «nezaket ziyareti»)",
+      "turkishMeaningRu": "вежливость, дипломатический этикет и протокол («diplomatik nezaket»)",
+      "uzbekLookalike": "nazokat",
+      "uzbekMeaning": "noziklik, nafislik, ko‘pincha ayollarga xos latofat (TR: zarafet / incelik)",
+      "exampleTr": "Görüş ayrılıkları derin olsa da diplomatik nezaket gereği tüm açıklamalar ölçülü bir dilde yapıldı."
+    }
+  ],
+  "coversAuditGaps": [
+    "C1 high-level diplomatic & multilateral negotiation lexicon (çerçeve anlaşma, niyet beyanı, ortak bildiri, karşılıklılık, güven artırıcı önlem, kademeli geçiş, ara formül, geçici uzlaşı, yapıcı belirsizlik)",
+    "C1 Turkish hedging (yumuşatma / ihtiyatlı dil) grammar and pragmatic formulas (geniş zaman softening, epistemic -(y)abil-, conditional framing, impersonal disagreement, and protocol verbs kayda geçirmek / not düşmek)"
+  ],
+  "culturalNoteUz": "Turk diplomatiyasi va biznes muzokara madaniyatida «yuzni saqlab qolish» va uzoq muddatli shaxsiy ishonch markaziy o‘rin tutadi. Rasmiy sessiyalardan oldin choy yoki turk qahvasi ustidagi norasmiy «ön görüşme» va «nabız yoklamak» uchrashuvlari ko‘pincha asosiy murosaga zamin tayyorlaydi; muzokarada baland ohang emas, balki «itidal», «sağduyu» va «diplomatik nezaket» eng kuchli obro‘ belgisi hisoblanadi.",
+  "culturalNoteRu": "В турецкой дипломатической и деловой культуре переговоров центральную роль играют сохранение лица и долгосрочное личное доверие. Неформальные «ön görüşme» за чаем или турецким кофе, позволяющие прощупать почву («nabız yoklamak»), нередко готовят главный компромисс, а сдержанность («itidal») и вежливость («diplomatik nezaket») ценятся выше жёсткого давления.",
+  "reviewStatus": "published"
+}

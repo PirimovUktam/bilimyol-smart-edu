@@ -284,9 +284,9 @@
               "text": "«Anlık Bildirimler Çağında Doğrulama Gazeteciliği» parçasına göre dijital habercilikte kalıcı okur güveni nasıl kazanılır?",
               "textRu": "Как, согласно тексту «Журналистика проверки фактов в эпоху мгновенных уведомлений», завоёвывается устойчивое доверие читателей?",
               "options": [
-                "Gelişmeleri rakiplerden önce yayımlayıp olası hataları sonradan hızlıca düzelterek",
-                "Okurlara gün boyu mümkün olan en fazla sayıda son dakika bildirimi göndererek",
-                "Haberlerin doğrulama sürecini gizli tutup yalnızca kesinleşmiş kısa başlıklar paylaşarak",
+                "Gelişmeleri tüm rakiplerden önce saniyeler içinde yayımlayıp olası bilgi hatalarını sonradan hızlıca düzelterek",
+                "Okurlara gün boyu kesintisiz biçimde mümkün olan en fazla sayıda çarpıcı son dakika bildirimi göndererek",
+                "Haberlerin kaynak doğrulama sürecini okurdan gizli tutup yalnızca kesinleşmiş kısa başlıkları paylaşarak",
                 "Hız baskısı yerine titiz kaynak doğrulaması ve belirsizlikleri de gizlemeyen şeffaf bir yayın çizgisi benimseyerek"
               ],
               "correctIndex": 3,
@@ -412,9 +412,9 @@
               "textRu": "Какова главная мысль текста «От липовых штампов к современному дизайну: токатская набойка язма»?",
               "options": [
                 "Geleneksel el sanatları, yalnızca müzelerde saklanarak değil; el emeği ve doğal malzeme ilkelerini koruyup çağdaş kullanıma uyarlanarak yaşatılabilir.",
-                "Tokat yazmacılığı, endüstriyel fabrika baskılarını taklit etmediği sürece ekonomik olarak ayakta kalamaz.",
-                "El sanatlarının özgünlüğünü korumanın tek yolu, yüzlerce yıllık desenleri hiçbir değişiklik yapmadan tekrarlamaktır.",
-                "Genç tasarımcıların geleneksel atölyelere katılması, usta-çırak ilişkisinin tamamen ortadan kalkmasına yol açmıştır."
+                "Tokat yazmacılığı, ucuz endüstriyel fabrika baskılarının üretim yöntemlerini taklit etmediği sürece ekonomik olarak kesinlikle ayakta kalamaz.",
+                "Anadolu el sanatlarının kültürel özgünlüğünü korumanın tek geçerli yolu, yüzlerce yıllık desenleri hiçbir değişiklik yapmadan tekrarlamaktır.",
+                "Genç tekstil tasarımcılarının geleneksel atölyelere katılması, köklü usta-çırak ilişkisinin ve el işçiliğinin tamamen ortadan kalkmasına yol açmıştır."
               ],
               "correctIndex": 0,
               "explanation": "Matnda an’anaviy hunarmandchilik faqat muzey vitrinasida emas, balki qo‘l mehnati va tabiiy xomashyoga sodiq qolgan holda zamonaviy kundalik buyumlarga moslashib yashab qolishi ta’kidlanadi.",
@@ -634,9 +634,9 @@
               "text": "Yazarın üçüncü paragrafta ileti yanıtlama ve bildirim açma gibi günlük örnekleri vermesinin temel işlevi nedir?",
               "textRu": "Какова основная функция примеров с ответами на сообщения и открытием уведомлений в третьем абзаце?",
               "options": [
-                "Akıllı telefon uygulamalarının yalnızca iş saatlerinde kullanılması gerektiğini savunmak",
-                "Alışveriş davranışının zihinsel yorgunluk üzerindeki etkisinin aslında abartıldığını kanıtlamak",
-                "İletişim alışkanlıklarının yaş gruplarına göre nasıl farklılaştığını istatistiklerle göstermek",
+                "Akıllı telefon uygulamalarının ve dijital bildirimlerin yalnızca belirli iş saatlerinde kontrollü biçimde kullanılması gerektiğini savunmak",
+                "Alışveriş raflarındaki tüketici davranışlarının zihinsel yorgunluk üzerindeki etkisinin aslında araştırmalarda abartıldığını kanıtlamak",
+                "Günlük iletişim ve mesajlaşma alışkanlıklarının farklı yaş gruplarına göre nasıl biçimlendiğini karşılaştırmalı istatistiklerle göstermek",
                 "Karar yorgunluğunun yalnızca tüketim anlarıyla sınırlı olmayıp gündelik mikro tercihlerle birikerek önemli yargıları etkilediğini somutlaştırmak"
               ],
               "correctIndex": 3,
@@ -665,10 +665,10 @@
               "text": "«Uzaktan Çalışma Ekonomisinde Küçük Kentlerin İkinci Baharı» parçasında vurgulanan temel değerlendirme aşağıdakilerden hangisidir?",
               "textRu": "Какова главная оценка, подчёркиваемая в тексте «Вторая весна малых городов в экономике удалённой работы»?",
               "options": [
-                "Uzaktan çalışma küçük kentlerin tüm sosyal ve altyapı sorunlarını kendiliğinden gidermiştir.",
-                "Metropollerden küçük kentlere taşınmak yalnızca yaz aylarında ekonomik canlılık yaratmaktadır.",
+                "Uzaktan çalışma modellerinin yaygınlaşması, Anadolu'daki küçük ve orta ölçekli kentlerin tüm sosyal, ekonomik ve altyapı sorunlarını kendiliğinden gidermiştir.",
+                "Büyük metropollerden kıyı kasabalarına ve küçük kentlere taşınan çalışanlar yalnızca yaz aylarında geçici bir ekonomik canlılık yaratmaktadır.",
                 "Uzaktan çalışma küçük kent ticaretini canlandırsa da kalıcı bölgesel kalkınma için konut, altyapı ve kariyer mentorluğu sorunlarına birlikte çözüm üretilmelidir.",
-                "Genç çalışanların mesleki gelişimi açısından uzaktan çalışma modellerinden tamamen vazgeçilmelidir."
+                "Mesleğe yeni başlayan genç çalışanların sağlıklı kariyer gelişimi açısından tüm uzaktan ve karma çalışma modellerinden tamamen vazgeçilmelidir."
               ],
               "correctIndex": 2,
               "explanation": "Matnda masofaviy ish kichik shaharlar savdosini jonlantirsa-da, muvozanatli hududiy rivojlanish uchun uy-joy, infratuzilma va mentorlik muammolarini birga hal etish shartligi ta’kidlangan.",
@@ -793,9 +793,9 @@
               "textRu": "Какова основная тема эссе «Следы простого карандаша на полках букинистов»?",
               "options": [
                 "İkinci el kitaplardaki ölçülü kenar notlarının, okumayı yalnız bir etkinlik olmaktan çıkarıp geçmiş okurlarla sessiz ve zenginleştirici bir diyaloğa dönüştürmesi",
-                "Dijital kitapların yaygınlaşmasıyla birlikte basılı edebiyatın sanatsal niteliğinin hızla gerilemesi",
-                "Kitapların maddi değerini korumak için sayfaların üzerine hiçbir koşulda yazı yazılmaması gerektiği",
-                "Sahaflardan alınan eski baskıların her zaman yeni baskılardan daha güvenilir metinler sunması"
+                "Dijital ekranların ve elektronik dosyaların hızla yaygınlaşmasıyla birlikte basılı edebiyatın sanatsal niteliğinin ve kültürel değerinin gerilemesi",
+                "Eski ve değerli kitapların maddi kıymetini uzun yıllar korumak için sayfaların üzerine kurşun kalemle dahi hiçbir koşulda yazı yazılmaması gerektiği",
+                "Sahaflardan satın alınan yıpranmış eski baskıların her zaman yayınevlerinin yeni ve güncel baskılarından daha güvenilir edebî metinler sunması"
               ],
               "correctIndex": 0,
               "explanation": "Esseda eski kitoblardagi me’yorli qalam qaydlarining yakka o‘qishni vaqtni yenguvchi suhbatga aylantirishi va kitobning o‘quvchilar izi bilan boyishi asosiy mavzudir.",
@@ -919,9 +919,9 @@
               "text": "«Açık Bilim, Tekrarlanabilirlik ve Veri Etiği» başlıklı parçanın ana fikri aşağıdakilerden hangisidir?",
               "textRu": "Какова главная идея текста «Открытая наука, воспроизводимость и этика данных»?",
               "options": [
-                "Üniversitelerde üretilen tüm ham veriler hiçbir istisna tanınmadan anında herkesin erişimine açılmalıdır.",
-                "Olumsuz sonuç veren deneylerin yayımlanması, bilimsel dergilerin akademik itibarını zedelemektedir.",
-                "Etik kurulların gizlilik kaygıları nedeniyle açık bilim hareketi yalnızca doğa bilimlerinde uygulanabilir.",
+                "Üniversitelerde ve araştırma merkezlerinde üretilen tüm ham veriler, kişisel gizlilik ya da doğal koruma istisnası tanınmadan anında herkesin erişimine açılmalıdır.",
+                "Varsayımı doğrulanmayan ve olumsuz sonuç veren deneylerin akademik dergilerde yayımlanması, bilimsel yayıncılığın uzun vadeli güvenilirliğini ve itibarını zedelemektedir.",
+                "Etik kurulların katı gizlilik ve kimlik koruma kaygıları nedeniyle açık bilim hareketi sosyal bilimler dışında yalnızca doğa bilimlerinde eksiksiz biçimde uygulanabilir.",
                 "Açık bilim uygulamaları yayın yanlılığına karşı araştırma güvenilirliğini güçlendirse de akademik etik, şeffaflık ile mahremiyet ve güvenlik arasında ölçülü bir denge kurmayı gerektirir."
               ],
               "correctIndex": 3,
@@ -1221,10 +1221,10 @@
               "text": "Dinleme · Klip 2 (2/3): Payshanba kuni soat 19:00 dagi restavratsiya suhbatida qatnashish uchun nima qilish shart?",
               "textRu": "Dinleme · Клип 2 (2/3): что необходимо сделать, чтобы попасть на встречу с реставратором в четверг в 19:00?",
               "options": [
-                "Etkinlikten bir saat önce bilet gişesinden ek ücret ödeyerek davetiye almak",
+                "Etkinlik başlamadan bir saat önce bilet gişesinden ek ücret ödeyerek özel davetiye almak",
                 "Kontenjan 35 kişiyle sınırlı olduğu için müzenin resmî internet sayfasından ön kayıt yaptırmak",
-                "Danışma masasına kimlik bırakarak sesli rehber cihazı kiralamak",
-                "Dokuma bölümünde çekilen bir fotoğrafı müze hesabıyla paylaşmak"
+                "Girişteki danışma masasına kimlik belgesi bırakarak ücretsiz sesli rehber cihazı kiralamak",
+                "Kalıcı dokuma bölümünde çekilen bir sergi fotoğrafını müzenin sosyal medya hesabıyla paylaşmak"
               ],
               "correctIndex": 1,
               "explanation": "Emel: «Kontenjan otuz beş kişiyle sınırlı olduğundan, bilet gişesinden değil yalnızca müzenin resmî internet sayfasından ön kayıt yaptırılması şarttır» dedi.",
@@ -1343,9 +1343,9 @@
               "text": "Dinleme · Klip 3 (2/3): Ahmet «oysa» burilish bog‘lovchisidan keyin tarixiy hujjatlarning asardagi o‘rni haqida nimani ta’kidladi?",
               "textRu": "Dinleme · Клип 3 (2/3): что подчеркнул Ахмет после противительного союза «oysa» о роли исторических документов в романе?",
               "options": [
-                "Arşiv kayıtlarının güvenilir olmadığını anlayınca hepsini romandan çıkardığını",
-                "Okurların ilgisini çekmek için kronolojik bir tarih anlatımı kurmayı hedeflediğini",
-                "Gerçek kişilerin biyografilerini hiç değiştirmeden romana aktardığını",
+                "Yerel arşiv kayıtlarının yeterince güvenilir olmadığını anlayınca tüm belgeleri romanın taslağından çıkardığını",
+                "Okurların tarihsel merakını canlı tutmak için kronolojik ve belgesel bir tarih anlatımı kurmayı hedeflediğini",
+                "Eski denizci mektuplarındaki gerçek kişilerin yaşam öykülerini hiçbir değişiklik yapmadan romana aktardığını",
                 "Belgeleri tarih dersi vermek için değil, karakterlerin sesini yakalamaya yarayan bir çıkış noktası olarak kullandığını"
               ],
               "correctIndex": 3,
@@ -1367,10 +1367,10 @@
               "text": "Dinleme · Klip 3 (3/3): Ahmet romanning oxirgi bobini qayta yozishga aynan nima sabab bo‘lganini tushuntirdi?",
               "textRu": "Dinleme · Клип 3 (3/3): чем Ахмет объяснил своё решение переписать финальную главу романа?",
               "options": [
-                "Yayınevi editörünün kitabı daha kısa tutmak istemesi",
+                "Yayınevi editörünün baskı maliyetini düşürmek için kitabı çok daha kısa tutmak istemesi",
                 "İlk taslaktaki abartılı fırtına sahnesinin romanın dingin ve gerçekçi tonuyla bağdaşmaması",
-                "Tarihsel kayıtlarda o yıl Trabzon'da büyük bir fırtına yaşanmadığının ortaya çıkması",
-                "Okurların önceki kitabındaki hüzünlü sonu sert biçimde eleştirmesi"
+                "Tarihsel kayıtlarda o yıl Trabzon limanında büyük bir fırtına yaşanmadığının ortaya çıkması",
+                "Okurların yazarın önceki kitabındaki hüzünlü finali mektuplarda sert biçimde eleştirmesi"
               ],
               "correctIndex": 1,
               "explanation": "Ahmet birinchi qoralamadagi keskin bo‘ron sahnasi «romanın sakin, gerçekçi tonunu bozduğunu» ko‘rgani uchun finalni o‘zgartirganini aytdi.",
@@ -1466,9 +1466,9 @@
               "textRu": "Dinleme · Клип 4 (2/3): почему Эмель возразила против предложения пересесть на рейс в 21:40?",
               "options": [
                 "Havaalanı ulaşımı, güvenlik kontrolü ve şehir merkezine geçişin zaman alması ile fırtınanın uçuşları da aksatabilmesi",
-                "Akşam uçağında yalnızca çok pahalı iş sınıfı biletlerinin kalmış olması",
-                "Büyük valizlerinin uçak kabinine alınmasına izin verilmeyeceği endişesi",
-                "Sabahki panelin çevrim içi ortama alındığını görevliden öğrenmiş olması"
+                "Akşamki İstanbul uçağında bütçelerini aşan yalnızca çok pahalı iş sınıfı biletlerinin kalmış olması",
+                "Yanlarındaki büyük valizlerin ek ücret ödenmeden uçak kabinine alınmasına izin verilmeyeceği endişesi",
+                "Yarın sabahki akademik panelin hava koşulları yüzünden çevrim içi ortama alındığını görevliden öğrenmesi"
               ],
               "correctIndex": 0,
               "explanation": "Emel aeroportga borish, xavfsizlik navbati va Sabiha Go‘kchendan markazga o‘tish kamida 2,5 soat olishini hamda bo‘ron parvozlarni ham kechiktirishi mumkinligini asosladi.",
@@ -1489,9 +1489,9 @@
               "text": "Dinleme · Klip 4 (3/3): Suhbat davomida Ahmetning munosabati qanday o‘zgardi va yakunda ular nimaga kelishdi?",
               "textRu": "Dinleme · Клип 4 (3/3): как изменилась позиция Ахмета в ходе разговора и к какому решению они пришли?",
               "options": [
-                "Uçakla gitme fikrinde diretince Emel tek başına treni beklemeye karar verdi",
-                "Sabahki panele yetişemeyeceklerini düşünerek otel rezervasyonunu iptal ettiler",
-                "Bilet ücretini geri alıp gece otobüsüyle yola çıkmakta uzlaştılar",
+                "Ahmet uçakla gitme fikrinde ısrar edince Emel tek başına gar salonunda treni beklemeye karar verdi",
+                "Sabahki panele zamanında yetişemeyeceklerini düşünerek İstanbul'daki otel rezervasyonunu iptal ettiler",
+                "Hızlı tren biletlerinin ücretini gişeden geri alıp gece otobüsüyle İstanbul'a yola çıkmakta uzlaştılar",
                 "Aktarma süresini gözden kaçırdığını kabullenip trenle devam ederek yolculukta sunumu gözden geçirmeye karar verdiler"
               ],
               "correctIndex": 3,
@@ -1580,10 +1580,10 @@
               "text": "Dinleme · Klip 5 (2/3): Nima uchun kofein ichmaslikning o‘zi kechki og‘ir ovqatning uyquga salbiy ta’sirini to‘xtata olmaydi?",
               "textRu": "Dinleme · Клип 5 (2/3): почему отказ от кофеина сам по себе не устраняет вредного влияния позднего плотного ужина на сон?",
               "options": [
-                "Ağır yemeklerin içeriğinde fark edilmeyen yüksek miktarda kafein bulunması nedeniyle",
-                "Sindirim organlarının yalnızca sabah saatlerinde çalışabilmesi nedeniyle",
+                "Gece tüketilen ağır yemeklerin içeriğinde fark edilmeyen yüksek miktarda gizli kafein bulunması nedeniyle",
+                "İnsan vücudundaki sindirim organlarının biyolojik olarak yalnızca sabah saatlerinde çalışabilmesi nedeniyle",
                 "Yatmadan iki saat önce yenilen ağır yemeklerin vücut ısısını artırarak derin uyku evresini parçalaması nedeniyle",
-                "Geç saatte yemek yemenin kişiyi gece yarısı susuzlukla uyandırması nedeniyle"
+                "Geç saatte tuzlu ve ağır yemek yemenin kişiyi gece yarısı şiddetli susuzlukla uyandırması nedeniyle"
               ],
               "correctIndex": 2,
               "explanation": "Emel aniq mexanizmni aytdi: «yatmadan önceki iki saat içinde tüketilen ağır yemekler sindirim sürecinde vücut ısısını yükselterek derin uyku evresini parçalar».",
@@ -1695,10 +1695,10 @@
               "text": "Dinleme · Klip 6 (2/3): Ahmet ochiq avtoturargoh olib tashlanishidan xavotirlangan savdogarlarga qanday dalil bilan javob qaytardi?",
               "textRu": "Dinleme · Клип 6 (2/3): каким аргументом Ахмет ответил на опасения торговцев по поводу закрытия открытой парковки?",
               "options": [
-                "Esnafın kira giderlerinin belediye tarafından iki yıl boyunca karşılanacağını belirterek",
+                "Mahalle esnafının tüm dükkân kira giderlerinin belediye bütçesinden iki yıl boyunca karşılanacağını belirterek",
                 "Araç trafiğine kapatılan benzer yaya bölgelerinde günlük yaya alışverişinin yüzde 22 arttığını gösteren verilere dayanarak",
-                "Otoparkın kaldırılmayacağını, yalnızca ücretli hâle getirileceğini açıklayarak",
-                "Alışveriş merkezlerinin kent merkezindeki küçük dükkânlara zarar vermediğini savunarak"
+                "Mevcut açık otoparkın tamamen kaldırılmayacağını, yalnızca belediye tarafından ücretli hâle getirileceğini açıklayarak",
+                "Yeni kurulan büyük alışveriş merkezlerinin kent merkezindeki küçük dükkânlara hiç zarar vermediğini savunarak"
               ],
               "correctIndex": 1,
               "explanation": "Ahmet o‘xshash piyodalar hududlaridagi ikki yillik statistika bo‘yicha kunlik piyoda xaridlari 22 foizga oshganini keltirdi.",
@@ -1719,10 +1719,10 @@
               "text": "Dinleme · Klip 6 (3/3): Suhbat yakunida Emelning loyihaga munosabati qanday shakllandi?",
               "textRu": "Dinleme · Клип 6 (3/3): какой стала позиция Эмель по отношению к проекту в конце беседы?",
               "options": [
-                "Taşkın önleme planını yetersiz bularak projenin ertelenmesini istedi",
-                "Mahalle meclisinin hiçbir koşulda projeye onay vermeyeceğini vurguladı",
+                "Yer altı yağmur suyu havuzlarını ve taşkın önleme planını yetersiz bularak projenin süresiz ertelenmesini istedi",
+                "Mahalle meclisinin açık otopark korunmadığı sürece hiçbir koşulda sünger park projesine onay vermeyeceğini vurguladı",
                 "Taşkın faydasını takdir etmekle birlikte, elektrikli ücretsiz ring aracı sözünün tutulması şartıyla destek vereceklerini belirtti",
-                "Zanaat atölyelerinin tamamen iptal edilip yerine otopark yapılmasını önerdi"
+                "Planlanan geleneksel zanaat atölyelerinin tamamen iptal edilip yerine çok katlı bir otopark yapılmasını önerdi"
               ],
               "correctIndex": 2,
               "explanation": "Emel toshqin xavfi kamayishini aniq yutuq deb tan oldi va «Ring hattı sözü tutulursa mahalle meclisi de projeye güçlü destek verecektir» deya shart qo‘ydi.",
@@ -1794,9 +1794,9 @@
               "textRu": "Dinleme · Клип 7 (1/3): почему Ахмет выступил против одновременного запуска всех четырёх модулей 1 октября?",
               "options": [
                 "Tahmin paneli yük testinden geçmediği için ay başındaki yoğunlukta ciddi sistem kesintisi yaşanabileceğinden",
-                "Yazılım ekibinin yarısı ekim ayının ilk haftasında yıllık izinde olacağından",
-                "Müşterinin eski veri tabanının henüz yeni sunuculara aktarılmamış olmasından",
-                "Sözleşmedeki erken teslim priminin bütçe açısından yetersiz bulunmasından"
+                "Yazılım geliştirme ekibinin yarısı ekim ayının ilk haftasında planlı yıllık izinde olacağından",
+                "Müşterinin geçmiş yıllara ait eski veri tabanının henüz yeni bulut sunucularına aktarılmamış olmasından",
+                "Sözleşmede yer alan erken teslim priminin proje bütçesi ve ekip emeği açısından yetersiz bulunmasından"
               ],
               "correctIndex": 0,
               "explanation": "Ahmet «dördüncü modül olan tahmin paneli henüz yoğun yük testinden geçmedi... ciddi bir kesinti yaşarız» deya texnik xavfni tushuntirdi.",
@@ -1817,10 +1817,10 @@
               "text": "Dinleme · Klip 7 (2/3): Ahmet ilgari surgan bosqichma-bosqich topshirish («aşamalı teslim») rejasi nimani ko‘zda tutadi?",
               "textRu": "Dinleme · Клип 7 (2/3): что предусматривает предложенный Ахметом план поэтапной сдачи («aşamalı teslim»)?",
               "options": [
-                "Tüm projenin teslim tarihini üç hafta ileri atıp tek seferde açmak",
-                "Yalnızca tahmin panelini 1 Ekim'de açıp raporlamayı gelecek çeyreğe bırakmak",
+                "Dört modülden oluşan tüm yazılım projesinin teslim tarihini üç hafta ileri atıp tek seferde açmak",
+                "Yalnızca dördüncü tahmin panelini 1 Ekim'de canlıya alıp raporlama modülünü gelecek çeyreğe bırakmak",
                 "Temel faturalama ve raporlama modüllerini 1 Ekim'de, tahmin panelini ise üç hafta sonra teslim etmek",
-                "Dördüncü modülü sözleşmeden çıkarıp yerine ücretsiz teknik destek vermek"
+                "Yük testinden geçmeyen dördüncü modülü sözleşmeden çıkarıp yerine ücretsiz teknik destek sağlamak"
               ],
               "correctIndex": 2,
               "explanation": "Ahmet: «temel faturalama ve raporlama modüllerini bir Ekim'de sorunsuz teslim edelim, tahmin panelini ise üç hafta sonra eksiksiz açalım» dedi.",
@@ -1841,10 +1841,10 @@
               "text": "Dinleme · Klip 7 (3/3): Muzokara davomida Emelning yondashuvi qanday o‘zgardi?",
               "textRu": "Dinleme · Клип 7 (3/3): как изменилась позиция Эмель в ходе переговоров?",
               "options": [
-                "Teknik riskleri önemsiz görerek Ahmet'i tüm modülleri test etmeden açmaya zorladı",
+                "Ay başındaki teknik kesinti risklerini önemsiz görerek Ahmet'i tüm modülleri yük testi yapmadan açmaya zorladı",
                 "Önce erken teslim primini korumaya odaklanırken ardından güvenilirliği ve yazılı taahhüdü öne çıkaran uzlaşmacı bir çözüme yöneldi",
-                "Müşteriyle toplantıyı iptal edip sözleşmeyi yenileme kararı aldı",
-                "Test raporunu hazırlama görevini tamamen müşteri ekibine devretti"
+                "Müşteri ekibiyle yapılacak değerlendirme toplantısını iptal edip proje sözleşmesini tamamen yenileme kararı aldı",
+                "Performans ve yük testi raporunu hazırlama sorumluluğunu tümüyle müşterinin kendi teknik ekibine devretti"
               ],
               "correctIndex": 1,
               "explanation": "Emel boshida mukofotni yo‘qotishdan xavotirlandi, ammo xavfni anglagach «Mantıklı bir denge» deb yozma kafolatli bosqichli rejani qo‘llab-quvvatladi.",
@@ -1908,9 +1908,9 @@
               "text": "Dinleme · Klip 8 (1/3): Nima uchun Ahmet 1958-yilgi ilk nashrni ikki haftaga uyiga olib keta olmaydi?",
               "textRu": "Dinleme · Клип 8 (1/3): почему Ахмет не может взять домой первое издание 1958 года на две недели?",
               "options": [
-                "Kitabın şu anda başka bir araştırmacı tarafından ödünç alınmış olması",
-                "Ahmet'in kütüphane üyelik kartının süresinin dolmuş olması",
-                "İlk baskının cilt onarımı için arşive kaldırılmış olması",
+                "İstenen ilk baskı kitabın şu anda başka bir üniversite araştırmacısı tarafından ödünç alınmış olması",
+                "Ahmet'in kütüphane üyelik kartının kullanım süresinin geçen ayın sonunda dolmuş olması",
+                "Bin dokuz yüz elli sekiz basımı kitabın cilt onarımı için kapalı arşive kaldırılmış olması",
                 "Yönetmelik gereği 1965 yılı öncesindeki nadir baskıların okuma salonu dışına çıkarılamaması"
               ],
               "correctIndex": 3,
@@ -2016,10 +2016,10 @@
               "text": "Dinleme · Klip 9 (1/3): Hujjatli parcha bo‘yicha qurg‘oqchilikdan tashqari Gediz deltasiga boradigan chuchuk suvni keskin kamaytirgan muhim omil nima?",
               "textRu": "Dinleme · Клип 9 (1/3): какой важный фактор помимо засухи резко сокращает приток пресной воды в дельту Гедиз согласно отрывку?",
               "options": [
-                "Delta çevresindeki sanayi tesislerinin suyu doğrudan kullanması",
+                "Gediz Deltası çevresindeki büyük sanayi tesislerinin nehir suyunu doğrudan üretimde kullanması",
                 "Açık beton kanallarla yapılan geleneksel sulamada suyun neredeyse üçte birinin buharlaşması",
-                "Kıyı şeridinde tuzlu deniz suyunun tarım arazilerine sızması",
-                "Bölgedeki pamuk ekim alanlarının son on yılda iki katına çıkması"
+                "Ege kıyı şeridinde yükselen tuzlu deniz suyunun çevredeki tarım arazilerine sızıp karışması",
+                "Bölgedeki pamuk ekim alanlarının son on yıl içinde plansız biçimde iki katına çıkmış olması"
               ],
               "correctIndex": 1,
               "explanation": "Ahmet «oysa açık beton kanallarla yapılan geleneksel sulamada nehir suyunun neredeyse üçte biri tarlalara ulaşmadan buharlaşıp kayboluyor» dedi.",
@@ -2040,9 +2040,9 @@
               "text": "Dinleme · Klip 9 (2/3): So‘nggi uch mavsumda yopiq quvurli tomchilatib sug‘orishga o‘tish qanday ikki tomonlama natija berdi?",
               "textRu": "Dinleme · Клип 9 (2/3): какой двойной результат дал переход на капельное орошение по закрытым трубам за последние три сезона?",
               "options": [
-                "Su tüketimi yarı yarıya azalırken pamuk üretimi tamamen durduruldu",
-                "Çiftçilerin gübre masrafı sıfırlandı ancak kuş kolonileri bölgeyi terk etti",
-                "Ürün verimi iki katına çıktı ama deltaya ulaşan su miktarı değişmedi",
+                "Tarımsal su tüketimi yarı yarıya azalırken bölgedeki geleneksel pamuk üretimi tamamen durduruldu",
+                "Pamuk çiftçilerinin yıllık gübre masrafı sıfırlandı ancak göçmen kuş kolonileri bölgeyi terk etti",
+                "Tarımsal ürün verimi kısa sürede iki katına çıktı ama Gediz Deltası'na ulaşan su miktarı değişmedi",
                 "Yüzde 40'a yakın su tasarrufu sağlanırken ürün verimi korundu ve kuşların yuvalama alanları toparlanmaya başladı"
               ],
               "correctIndex": 3,
@@ -2065,9 +2065,9 @@
               "textRu": "Dinleme · Клип 9 (3/3): какой ГЛАВНЫЙ вывод можно сделать из этого отрывка экологического документального фильма?",
               "options": [
                 "Verimli sulama yöntemleri sayesinde tarımsal üretimi aksatmadan sulak alan ekosistemlerini canlandırmak mümkündür",
-                "Sulak alanları korumak için delta çevresindeki tüm tarımsal faaliyetler yasaklanmalıdır",
-                "Gediz Deltası'ndaki su kaybının tek nedeni küresel sıcaklık artışıdır",
-                "Flamingolar yalnızca yapay göletlerde üreyebildikleri için doğal sazlıklar önemini yitirmiştir"
+                "Sulak alan ekosistemlerini koruyabilmek için delta çevresindeki tüm tarımsal faaliyetler yasaklanmalıdır",
+                "Gediz Deltası'nda son on yılda yaşanan tatlı su kaybının tek nedeni küresel sıcaklık artışıdır",
+                "Flamingolar yalnızca yapay göletlerde üreyebildikleri için doğal sazlık alanlar eski önemini yitirmiştir"
               ],
               "correctIndex": 0,
               "explanation": "Parcha zamonaviy tomchilatib sug‘orish orqali ham fermerlar hosilini saqlash, ham tabiiy suv-botqoq ekotizimini tiklash mumkinligini isbotlaydi.",
@@ -2131,10 +2131,10 @@
               "text": "Dinleme · Klip 10 (1/3): Konferensiyaning savol-javob qismida Ahmet sun’iy intellekt tarjimasining qaysi chekloviga shubha bildirdi?",
               "textRu": "Dinleme · Клип 10 (1/3): какое ограничение ИИ-перевода поставил под сомнение Ахмет в сессии вопросов и ответов?",
               "options": [
-                "Teknik kullanım kılavuzlarında yüzde doksan tutarlılığa bile ulaşılamaması",
-                "Çeviri yazılımlarının Türkçe dil bilgisi eklerini hiç tanıyamaması",
+                "Yapay zekâ modellerinin teknik kullanım kılavuzlarında yüzde doksan tutarlılığa bile ulaşamaması",
+                "Otomatik çeviri yazılımlarının Türkçenin sondan eklemeli dil bilgisi yapısını hiç tanıyamaması",
                 "İstatistiksel sistemlerin Türkçe romanlardaki kültürel kinayeleri ve ince mizahı yakalayamayacağı",
-                "Akademik sunumlarda yapay zekâ verilerinin kaynak gösterilmeden kullanılması"
+                "Üniversite konferanslarında ve sunumlarda yapay zekâ verilerinin kaynak gösterilmeden kullanılması"
               ],
               "correctIndex": 2,
               "explanation": "Ahmet texnik qo‘llanmalardagi 90% dan yuqori natijani tan olib, «Türkçe romanlardaki kültürel kinayeleri ve ince mizahı» tizim tuta olishiga shubha bildirdi.",
@@ -2155,10 +2155,10 @@
               "text": "Dinleme · Klip 10 (2/3): Professor Emel Ahmetning «badiiy tarjimada bu vositalardan butunlay voz kechish kerakmi?» degan taxminiga qanday javob berdi?",
               "textRu": "Dinleme · Клип 10 (2/3): как профессор Эмель ответила на предположение Ахмета о полном исключении ИИ из художественного перевода?",
               "options": [
-                "Edebî çevirmenlerin yapay zekâ kullanmasının etik kurallara aykırı olduğunu onayladı",
+                "Edebî metin çevirmenlerinin yapay zekâ araçlarından yararlanmasının mesleki etik kurallarına aykırı olduğunu onayladı",
                 "Bunu reddederek yapay zekânın terim denetimi ve taslak karşılaştırmada zaman kazandırıp üsluba odaklanmayı kolaylaştırdığını vurguladı",
-                "Gelecek beş yılda algoritmaların tüm kültürel deyimleri eksiksiz çözeceğini öngördü",
-                "Yalnızca deneyimsiz öğrencilerin sözlük yerine yapay zekâdan yararlanabileceğini söyledi"
+                "Gelecek beş yıl içinde çeviri algoritmalarının tüm tarihsel deyimleri ve kültürel göndermeleri eksiksiz çözeceğini öngördü",
+                "Yalnızca mesleğe yeni başlayan deneyimsiz öğrencilerin sözlük yerine yapay zekâ araçlarından yararlanabileceğini söyledi"
               ],
               "correctIndex": 1,
               "explanation": "Emel «Tam tersine» deya rad etib, sun’iy intellekt atamalar birligi va muqobil qoralamalarni tekshirishda vaqt tejab, tarjimonga uslubga ko‘proq e’tibor berish imkonini yaratishini ta’kidladi.",

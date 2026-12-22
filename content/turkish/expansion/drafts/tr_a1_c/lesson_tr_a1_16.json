@@ -1,0 +1,942 @@
+{
+  "id": "lesson_tr_a1_16",
+  "skillId": "skill_tr_listening",
+  "skillDomain": "listening",
+  "cefrLevel": "A1",
+  "estimatedMinutes": 20,
+  "episodeTitle": "16-qism · Do‘konda xarid, o‘lcham, rang va kassa muloqoti",
+  "title": "Xarid, o‘lcham, rang, narx so‘rash (kaç beden, ne kadar) va kassa muloqoti",
+  "titleRu": "Покупки, размеры, цвета, вопросы о цене (kaç beden, ne kadar) и диалог на кассе",
+  "summary": "Kiyim do‘konida o‘lcham (kaç beden, büyük/orta/küçük, dar/bol), ranglar (lacivert, gri, pembe, kahverengi), narx so‘rash (ne kadar, pahalı/ucuz), kiyinib ko‘rish xonasi va kassada to‘lov muloqoti.",
+  "summaryRu": "Диалог в магазине одежды: размеры (kaç beden, büyük/orta/küçük, dar/bol), цвета (lacivert, gri, pembe, kahverengi), вопросы о цене (ne kadar, pahalı/ucuz), примерочная и оплата на кассе.",
+  "canDoUz": "Do‘kon va bozorda kiyim rangi, o‘lchami hamda narxini so‘ray olaman, kiyinib ko‘rish xonasini topa olaman va kassada karta yoki naqd pul bilan to‘lab, chek hamda qaytimni tushuna olaman.",
+  "canDoRu": "Могу спрашивать цвет, размер и цену одежды в магазине, находить примерочную, оплачивать покупки картой или наличными на кассе и понимать фразы о чеке и сдаче.",
+  "sceneVisualId": "scene_bazaar_market",
+  "sceneVisualAltUz": "Kiyim do‘konida sotuvchi va xaridorning sviter rangi, o‘lchami hamda narxi haqidagi suhbati.",
+  "sceneVisualAltRu": "Продавец и покупатель в магазине одежды обсуждают цвет, размер и цену свитера.",
+  "hookUz": "Istanbuldagi kiyim do‘konida sotuvchi «Kaç beden giyiyorsunuz?» deb so‘raganda hayron bo‘lmang — bu tana emas, kiyim o‘lchami! Bu darsda rang tanlash, «dar / bol» mosligini aytish, narx so‘rash va kassada ishonchli to‘lov qilishni o‘rganamiz.",
+  "hookRu": "Не удивляйтесь, если в турецком магазине продавец спросит «Kaç beden giyiyorsunuz?» — здесь «beden» означает размер одежды! Освоим подбор цветов, размеров, вопросы о цене и уверенное общение на кассе.",
+  "dialogueAudioId": "audio_tr_a1_16",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Hoş geldiniz efendim! Bir şey mi arıyorsunuz? Bugün yeni kazaklarda güzel indirim var.",
+      "uz": "Xush kelibsiz, afandim! Biror narsa qidiryapsizmi? Bugun yangi sviterlarda yaxshi chegirma bor.",
+      "ru": "Добро пожаловать! Вы что-то ищете? Сегодня на новые свитера хорошая скидка."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Hoş bulduk, teşekkür ederim! Kış için sıcak bir kazak ve beyaz bir tişört arıyorum. Şu lacivert kazak ne kadar?",
+      "uz": "Xush ko‘rdik, rahmat! Qish uchun issiq sviter va oq futbolka qidiryapman. Ana u to‘q ko‘k sviter qancha turadi?",
+      "ru": "Здравствуйте, спасибо! Я ищу тёплый свитер на зиму и белую футболку. Сколько стоит вон тот тёмно-синий свитер?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "O lacivert kazak altı yüz elli lira, yanındaki gri kazak ise beş yüz lira. Kaç beden giyiyorsunuz?",
+      "uz": "U to‘q ko‘k sviter olti yuz ellik lira, yonidagi kulrang sviter esa besh yuz lira. Nechanchi o‘lcham kiyasiz?",
+      "ru": "Тот тёмно-синий свитер стоит шестьсот пятьдесят лир, а серый рядом — пятьсот лир. Какой размер вы носите?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Genellikle orta beden giyiyorum. Bu gri kazak biraz dar, büyük bedeni var mı? Deneme kabini nerede?",
+      "uz": "Odatda o‘rta o‘lcham kiyaman. Bu kulrang sviter biroz tor, katta o‘lchami bormi? Kiyinib ko‘rish xonasi qayerda?",
+      "ru": "Обычно я ношу средний размер. Этот серый свитер немного тесный, есть ли большой размер? Где примерочная?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Evet, büyük bedeni burada! Deneme kabini hemen sağ tarafta, lütfen rahatça deneyin.",
+      "uz": "Ha, katta o‘lchami mana bu yerda! Kiyinib ko‘rish xonasi shundoq o‘ng tomonda, iltimos, bemalol kiyib ko‘ring.",
+      "ru": "Да, большой размер здесь! Примерочная прямо справа, пожалуйста, спокойно примерьте."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Tamam, deniyorum. Evet, büyük beden çok rahat, hiç dar değil ve çok bol da değil. Bunu satın almak istiyorum!",
+      "uz": "Xo‘p, kiyib ko‘ryapman. Ha, katta o‘lcham juda qulay, hech tor emas va juda keng ham emas. Shuni sotib olmoqchiman!",
+      "ru": "Хорошо, примеряю. Да, большой размер очень удобный, совсем не тесный и не слишком свободный. Я хочу купить его!"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Harika bir seçim! Kasa sol tarafta. Kredi kartıyla mı yoksa nakit mi ödüyorsunuz?",
+      "uz": "Ajoyib tanlov! Kassa chap tomonda. Kredit kartasi bilan to‘laysizmi yoki naqd pul bilanmi?",
+      "ru": "Отличный выбор! Касса слева. Вы оплачиваете кредитной картой или наличными?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Nakit ödüyorum, buyurun altı yüz lira.",
+      "uz": "Naqd pul bilan to‘layman, marhamat, olti yuz lira.",
+      "ru": "Я плачу наличными, пожалуйста, шестьсот лир."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Teşekkür ederim efendim! Buyurun, yüz lira para üstünüz ve alışveriş fişiniz burada. İyi günler!",
+      "uz": "Rahmat, afandim! Marhamat, yuz lira qaytimingiz va xarid chekingiz mana bu yerda. Xayrli kun!",
+      "ru": "Спасибо! Пожалуйста, вот ваши сто лир сдачи и чек. Хорошего дня!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a1_16_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Do‘kondagi dialogga ko‘ra Ahmet qaysi sviterni sotib oladi va qanday to‘laydi?",
+    "textRu": "Согласно диалогу в магазине, какой свитер покупает Ахмет и как он платит?",
+    "options": [
+      "650 liralik to‘q ko‘k sviterni sotib oladi va kredit kartasi bilan to‘laydi",
+      "500 liralik katta o‘lchamli kulrang sviterni sotib oladi va naqd pul bilan to‘laydi",
+      "500 liralik o‘rta o‘lchamli kulrang sviterni sotib oladi va karta bilan to‘laydi",
+      "600 liralik pushti futbolkani sotib oladi va qaytim olmaydi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kulrang sviter 500 lira, Ahmet uning katta o‘lchamini («büyük beden») tanlaydi, 600 lira naqd («nakit») beradi va 100 lira qaytim («para üstü») oladi.",
+    "explanationRu": "Серый свитер стоит 500 лир, Ахмет выбирает большой размер («büyük beden»), платит 600 лир наличными и получает 100 лир сдачи.",
+    "explanations": [
+      "To‘q ko‘k sviter 650 lira edi, lekin Ahmet kulrang sviterni tanladi va naqd pul berdi.",
+      "To‘g‘ri! 500 liralik katta o‘lchamli kulrang sviter, naqd to‘lov (600 lira berib 100 lira qaytim oldi).",
+      "O‘rta o‘lcham Ahmetga biroz tor keldi («biraz dar»), shuning uchun u katta o‘lchamni oldi.",
+      "Dialogda pushti futbolka haqida gap yo‘q; 600 lira Ahmet kassirga bergan naqd pul miqdori edi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Do‘konda 4 oltin savol",
+      "badgeRu": "4 главных вопроса в магазине",
+      "title": "Narx, o‘lcham, kiyinib ko‘rish va kassa",
+      "titleRu": "Цена, размер, примерочная и касса",
+      "turkishText": "Ne kadar? · Kaç beden giyiyorsunuz? · Deneme kabini nerede? · Kartla mı nakit mi?",
+      "pronunciation": "[ne ka-DAR · kaç be-DEN gi-Yİ-yor-su-nuz · de-ne-ME ka-bi-Nİ NE-re-de]",
+      "uzExplanation": "Har qanday turk do‘konida shu to‘rt qolip barcha xaridingizni oson hal qiladi: narx so‘rash («ne kadar?»), o‘lcham («kaç beden?»), kiyinib ko‘rish xonasi («deneme kabini») va to‘lov usuli («kartla mı nakit mi?»).",
+      "ruExplanation": "Эти четыре фразы покрывают весь путь покупки в турецком магазине: цена («ne kadar?»), размер («kaç beden?»), примерочная («deneme kabini») и способ оплаты."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "O‘lcham va narx juftliklari",
+      "badgeRu": "Антонимы размера и цены",
+      "title": "büyük / orta / küçük · dar / bol · pahalı / ucuz",
+      "titleRu": "büyük / orta / küçük · dar / bol · pahalı / ucuz",
+      "turkishText": "Bu kazak biraz dar.  |  Şu gömlek çok bol.  |  Fiyatı pahalı değil, çok ucuz!",
+      "pronunciation": "[bü-YÜK · or-TA · kü-ÇÜK · dar · bol · pa-ha-LI · u-CUZ]",
+      "uzExplanation": "Kiyim mosligini aytishda sifatlar ot kesim vazifasida keladi: «dar» (tor) ↔ «bol» (keng), «büyük» (katta) ↔ «küçük» (kichik), «pahalı» (qimmat) ↔ «ucuz» (arzon). Inkor uchun «değil» ishlatiladi: «hiç pahalı değil».",
+      "ruExplanation": "Антонимы для примерки и цены: «dar» (тесный) ↔ «bol» (свободный), «büyük» (большой) ↔ «küçük» (маленький), «pahalı» (дорогой) ↔ «ucuz» (дешёвый)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "-mak istemek qolipi",
+      "badgeRu": "Конструкция -mak istemek",
+      "title": "Do‘konda xohish bildirish: «denemek / satın almak istiyorum»",
+      "titleRu": "Выражение желания в магазине: «denemek / satın almak istiyorum»",
+      "turkishText": "Bu gri kazağı denemek istiyorum.  |  Bunu satın almak istiyorum.  |  Nakit ödemek istiyorum.",
+      "pronunciation": "Fe’l + -mak/-mek + istiyorum / istiyorsunuz",
+      "uzExplanation": "A1 darajada muloyim va aniq xohish bildirish uchun asosiy fe’lga «-mak/-mek» qo‘shib «istiyorum» bilan bog‘lang: «denemek istiyorum» (kiyib ko‘rmoqchiman), «satın almak istiyorum» (sotib olmoqchiman), «ödemek istiyorum» (to‘lamoqchiman).",
+      "ruExplanation": "Чтобы вежливо и ясно сказать о намерении на уровне A1, используйте инфинитив на -mak/-mek + «istiyorum»: denemek istiyorum, satın almak istiyorum."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Ranglar va kassa so‘zlari",
+      "badgeRu": "Цвета и слова у кассы",
+      "title": "Ranglar, kiyimlar va kassa lug‘ati",
+      "titleRu": "Цвета, одежда и словарь кассы",
+      "turkishText": "lacivert · gri · pembe · kahverengi · tişört · kazak · çanta · kasa · fiş · para üstü",
+      "pronunciation": "[la-ci-VERT · gri · pem-BE · kah-ve-ren-Gİ · ti-ŞÖRT · ka-ZAK · fiş · pa-RA üs-TÜ]",
+      "uzExplanation": "Kiyim ranglari doim otdan oldin keladi: «lacivert kazak» (to‘q ko‘k sviter), «kahverengi çanta» (jigarrang sumka), «pembe tişört» (pushti futbolka). Kassada esa «fiş» (chek) va «para üstü» (qaytim) eng kerakli so‘zlardir.",
+      "ruExplanation": "Цвета всегда ставятся перед существительным: «lacivert kazak», «kahverengi çanta». На кассе ключевые слова — «kasa» (касса), «fiş» (чек) и «para üstü» (сдача)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "«Karta bilan» = «kredi kartıyla», «naqd» = «nakit»!",
+      "titleRu": "«Картой» = «kredi kartıyla», «наличными» = «nakit»!",
+      "turkishText": "Bu kazak ne kadar?  |  Kredi kartıyla ödüyorum.  |  Nakit ödüyorum.",
+      "pronunciation": "kredi kartı + -(y)la → kredi kartıyla",
+      "uzExplanation": "O‘zbek tilida «kartada to‘layman» deyish uchrab tursa-da, turkchada «kartta» emas, «kredi kartıyla» (vosita kelishigi «-(y)la») deyiladi. «Naqd pul» uchun esa «nakit ödüyorum» qisqa va eng tabiiy shakldir.",
+      "ruExplanation": "Оплата картой по-турецки передаётся через «ile/-(y)la»: «kredi kartıyla ödüyorum» (а не «kartta»), а наличными — просто «nakit ödüyorum».",
+      "wrongUzbekTransfer": "Ben bu kazağı kredi kartında ödüyorum, kardeşim ise nakitte ödüyor. (❌)",
+      "naturalTurkish": "Ben bu kazağı kredi kartıyla ödüyorum, kardeşim ise nakit ödüyor."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Xarid tuzog‘i!",
+      "badgeRu": "Ложный друг · Магазин!",
+      "title": "beden ≠ badan (tana) va bol ≠ bol (asal)!",
+      "titleRu": "beden — размер одежды, а bol — свободный (НЕ мёд)!",
+      "turkishText": "kaç beden?  |  bol gömlek  |  vücut  |  bal",
+      "pronunciation": "[be-DEN = kiyim o‘lchami · bol = keng (kiyim) · bal = asal]",
+      "uzExplanation": "Do‘konda «beden» so‘zi inson tanasini emas, aynan «kiyim o‘lchami (razmer)»ni bildiradi! Shuningdek «bol» o‘zbekcha «bol (asal)» emas — turkchada asal «bal», «bol» esa «keng / mo‘l» (masalan, «bol gömlek» = keng ko‘ylak) demakdir.",
+      "ruExplanation": "В магазине «beden» — это размер одежды (а тело — «vücut»), а «bol» означает свободный, просторный (мёд по-турецки — «bal»).",
+      "wrongUzbekTransfer": "Bu kazak bana biraz bal, daha küçük vücut var mı? (❌)",
+      "naturalTurkish": "Bu kazak bana biraz bol, daha küçük bedeni var mı?"
+    }
+  ],
+  "grammarLab": {
+    "title": "Xaridda egalik va tushum zanjiri: fiyat → fiyatlar → fiyatları → fiyatlarını",
+    "titleRu": "Цепочка притяжательности и винительного падежа: fiyat → fiyatlar → fiyatları → fiyatlarını",
+    "root": "fiyat",
+    "rootMeaningUz": "narx",
+    "rootMeaningRu": "цена",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-lar",
+        "surfaceForm": "fiyatlar",
+        "triggerVowel": "a (kalın)",
+        "ruleNoteUz": "Oxirgi unli qalin «a» bo‘lgani uchun ko‘plik qo‘shimchasi «-lar» bo‘ladi.",
+        "ruleNoteRu": "После твёрдой гласной «a» аффикс множественного числа имеет форму «-lar».",
+        "meaningUz": "narxlar",
+        "meaningRu": "цены"
+      },
+      {
+        "suffix": "-ı",
+        "surfaceForm": "fiyatları",
+        "triggerVowel": "a (kalın, düz)",
+        "ruleNoteUz": "3-shaxs egalik qo‘shimchasi «-ı» qo‘shiladi: (do‘konning) narxlari.",
+        "ruleNoteRu": "Аффикс принадлежности 3-го лица «-ı»: (его/магазина) цены.",
+        "meaningUz": "narxlari",
+        "meaningRu": "их/его цены"
+      },
+      {
+        "suffix": "-nı",
+        "surfaceForm": "fiyatlarını",
+        "triggerVowel": "ı (kalın, düz)",
+        "ruleNoteUz": "3-shaxs egalikdan keyin aniq tushum kelishigi «n» bog‘lovchisi bilan «-nı» bo‘lib ulanadi.",
+        "ruleNoteRu": "После принадлежности 3-го лица винительный падеж присоединяется через «n»: «-nı».",
+        "meaningUz": "narxlarini",
+        "meaningRu": "их/его цены (вин. п.)"
+      }
+    ],
+    "challengePromptUz": "«Bu sviterning narxi qancha?» gapida «fiyat» so‘ziga qaysi 3-shaxs egalik qo‘shimchasi ulanadi?",
+    "challengePromptRu": "Какая форма принадлежности 3-го лица слова «fiyat» верна во фразе «Сколько стоит этот свитер?»?",
+    "challengeStem": "Bu kazağın ___ ne kadar? (fiyat + -ı)",
+    "challengeOptions": ["fiyati", "fiyatı", "fiyatu", "fiyatü"],
+    "correctOptionIndex": 1,
+    "explanationUz": "«fiyat» so‘zining oxirgi unlisi qalin va lablanmagan «a» bo‘lgani uchun 4-yo‘nalishli uyg‘unlikka ko‘ra «-ı» ulanadi: fiyatı.",
+    "explanationRu": "Последняя гласная в слове «fiyat» — твёрдая негубная «a», поэтому по 4-сторонней гармонии добавляется «-ı»: fiyatı."
+  },
+  "speaking": {
+    "scenario": "Kiyim do‘konida o‘lcham, rang va kiyinib ko‘rish xonasini so‘rash",
+    "scenarioRu": "Запрос размера, цвета и примерочной в магазине одежды",
+    "targetPhrase": "Affedersiniz, bu lacivert kazağın orta bedeni var mı? Deneme kabininde denemek istiyorum.",
+    "pronunciationGuide": "[af-fe-DER-si-niz · bu la-ci-VERT ka-za-IN or-TA be-de-Nİ var mı · de-ne-ME ka-bi-nin-DE de-ne-MEK is-Tİ-yo-rum]",
+    "meaningUz": "Kechirasiz, bu to‘q ko‘k sviterning o‘rta o‘lchami bormi? Kiyinib ko‘rish xonasida kiyib ko‘rmoqchiman.",
+    "meaningRu": "Извините, есть ли средний размер этого тёмно-синего свитера? Я хочу примерить его в примерочной.",
+    "roleplayPromptTr": "Hoş geldiniz! Hangi renk kazak arıyorsunuz ve kaç beden giyiyorsunuz? Kredi kartıyla mı yoksa nakit mi ödüyorsunuz?",
+    "roleplayPromptUz": "Xush kelibsiz! Qaysi rangdagi sviter qidiryapsiz va nechanchi o‘lcham kiyasiz? Kredit kartasi bilan to‘laysizmi yoki naqd pul bilanmi?",
+    "roleplayPromptRu": "Добро пожаловать! Свитер какого цвета вы ищете и какой размер носите? Вы оплачиваете картой или наличными?",
+    "modelReplies": [
+      "Hoş bulduk! Gri bir kazak arıyorum ve orta beden giyiyorum. Kasada kredi kartıyla ödüyorum.",
+      "Merhaba! Lacivert bir kazak arıyorum, büyük beden giyiyorum. Fiyatı çok uygun, bu yüzden nakit ödüyorum."
+    ],
+    "tipsUz": [
+      "«kazağın» so‘zida «k» harfi unli oldida «ğ» ga aylanadi va [ka-za-ın] kabi yumshoq talaffuz qilinadi.",
+      "Sotuvchiga murojaatni doim «Affedersiniz» yoki «Pardon» bilan boshlang — bu turk muloqot madaniyatida juda muhim."
+    ],
+    "tipsRu": [
+      "В слове «kazağın» буква «k» озвончается в «ğ» перед гласной и читается мягко как [каза-ын].",
+      "Всегда начинайте обращение к продавцу с «Affedersiniz» — это норма вежливого общения в Турции."
+    ]
+  },
+  "reading": {
+    "title": "Shanba kungi xarid: Kadiko‘ydagi yangi do‘kon",
+    "titleRu": "Субботний шопинг: новый магазин в Кадыкёе",
+    "passageTr": "Bugün cumartesi ve hava biraz serin. Merve ve kardeşi Kerem öğleden sonra Kadıköy'de büyük bir mağazada alışveriş yapıyor. Bu mağaza her gün sabah ondan akşam ona kadar açık. Merve kış için yumuşak bir gri kazak ve kahverengi bir çanta arıyor. Kerem ise okul için beyaz bir tişört ve lacivert bir ceket istiyor. Önce gri kazağın fiyatına bakıyorlar: dört yüz elli lira, gerçekten çok ucuz! Ama lacivert ceket biraz pahalı, dokuz yüz lira. Merve orta beden gri kazağı deneme kabininde deniyor. Kazak ona hiç dar değil ve bol da değil, tam uygun. Kerem küçük beden pembe tişörtü beğenmiyor, orta beden beyaz tişörtü seçiyor. Sonunda kasaya gidiyorlar. Merve gri kazağı ve beyaz tişörtü satın almak istiyor. Kasada kredi kartıyla değil, nakit ödüyorlar. Kasiyer onlara alışveriş fişini ve para üstünü veriyor. İkisi de çok mutlu!",
+    "question": {
+      "id": "q_tr_a1_16_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Matnga ko‘ra Merve va Kerem oxirida kassada nimalarni sotib olishadi?",
+      "textRu": "Согласно тексту, что Мерве и Керем в итоге покупают на кассе?",
+      "options": [
+        "To‘q ko‘k pidjak va jigarrang sumka",
+        "Kulrang sviter va oq futbolka",
+        "Pushti futbolka va to‘q ko‘k pidjak",
+        "Jigarrang sumka va pushti futbolka"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «Merve gri kazağı ve beyaz tişörtü satın almak istiyor» deb aniq yozilgan.",
+      "explanationRu": "В тексте прямо сказано: «Merve gri kazağı ve beyaz tişörtü satın almak istiyor».",
+      "explanations": [
+        "To‘q ko‘k pidjak biroz qimmat (900 lira) chiqdi, sumka esa kassada sotib olinganlar ichida yo‘q.",
+        "To‘g‘ri! Merve kulrang sviterni, Kerem esa oq futbolkani tanlaydi va ikkalasini sotib olishadi.",
+        "Kerem pushti futbolkani yoqtirmaydi («beğenmiyor»).",
+        "Ular kassada kulrang sviter va oq futbolka uchun to‘lashadi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a1_16_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Matnda kulrang sviter va to‘q ko‘k pidjakning narxlari qanday taqqoslangan?",
+        "textRu": "Как в тексте сравниваются цены на серый свитер и тёмно-синий пиджак?",
+        "options": [
+          "Kulrang sviter 900 lira va qimmat, to‘q ko‘k pidjak esa 450 lira va arzon",
+          "Ikkalasi ham bir xil narxda — 450 lira",
+          "Kulrang sviter 450 lira va juda arzon, to‘q ko‘k pidjak esa 900 lira va biroz qimmat",
+          "Ikkalasining ham narxi yorliqda yozilmagan"
+        ],
+        "correctIndex": 2,
+        "explanation": "Matnda: «gri kazağın fiyatına bakıyorlar: dört yüz elli lira, gerçekten çok ucuz! Ama lacivert ceket biraz pahalı, dokuz yüz lira.»",
+        "explanationRu": "В тексте: серый свитер — 450 лир («çok ucuz»), а тёмно-синий пиджак — 900 лир («biraz pahalı»).",
+        "explanations": [
+          "Narxlar va sifatlar o‘rni almashib qolgan.",
+          "Sviter 450 lira, pidjak esa 900 lira — narxlari teng emas.",
+          "To‘g‘ri! Kulrang sviter 450 lira (arzon), to‘q ko‘k pidjak 900 lira (biroz qimmat).",
+          "Matnda ikkala mahsulotning aniq narxi keltirilgan."
+        ]
+      },
+      {
+        "id": "q_tr_a1_16_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Ular kassada qanday to‘lov qilishadi va kassir ularga nima beradi?",
+        "textRu": "Как они расплачиваются на кассе и что кассир им выдаёт?",
+        "options": [
+          "Kredit kartasi bilan to‘lashadi va faqat chek olishadi",
+          "Naqd pul bilan to‘lashadi, kassir ularga xarid cheki va qaytimni beradi",
+          "Karta bilan to‘lashadi va qaytim olishadi",
+          "Ular hech narsa sotib olmay do‘kondan chiqishadi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «Kasada kredi kartıyla değil, nakit ödüyorlar. Kasiyer onlara alışveriş fişini ve para üstünü veriyor» deyilgan.",
+        "explanationRu": "В тексте указано: «Kasada kredi kartıyla değil, nakit ödüyorlar. Kasiyer onlara alışveriş fişini ve para üstünü veriyor».",
+        "explanations": [
+          "Matnda «kredi kartıyla değil, nakit ödüyorlar» deb aytilgan.",
+          "To‘g‘ri! Naqd to‘lov qilishadi, kassir esa xarid cheki («fiş») va qaytim («para üstü») beradi.",
+          "Kredit kartasi emas, naqd pul ishlatilgan.",
+          "Ular kulrang sviter va oq futbolkani sotib olishadi va juda xursand bo‘lishadi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a1_16_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "Do‘konda sotuvchidan jigarrang sumkaning narxini so‘rash uchun bo‘sh joyni to‘ldiring:",
+      "textRu": "Заполните пропуск в вопросе к продавцу о цене коричневой сумки:",
+      "blankTemplate": "— Affedersiniz, bu kahverengi çanta ___?\n— İki yüz elli lira efendim.",
+      "acceptedAnswers": ["ne kadar", "Ne kadar", "kaç lira", "Kaç lira"],
+      "explanation": "Narx so‘rash uchun eng keng tarqalgan turkcha qoliplar — «ne kadar?» va «kaç lira?».",
+      "explanationRu": "Самые естественные турецкие вопросы о цене — «ne kadar?» и «kaç lira?».",
+      "wrongFeedback": "Narx so‘rash uchun «ne kadar» yoki «kaç lira» iborasini yozing.",
+      "wrongFeedbackRu": "Для вопроса о цене напишите «ne kadar» или «kaç lira»."
+    },
+    "freePrompt": {
+      "id": "q_tr_a1_16_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 30,
+      "text": "Kiyim do‘konidagi xaridingiz haqida kamida 30 so‘zlik turkcha matn yozing: kamida ikkita rang (lacivert, gri, pembe, kahverengi), o‘lcham (büyük, orta, küçük, dar, bol), narx bahosi (pahalı/ucuz) hamda kassada to‘lov usulini (kredi kartı / nakit, fiş) ishlating.",
+      "textRu": "Напишите на турецком рассказ о покупке в магазине одежды не короче 30 слов: укажите минимум два цвета (lacivert, gri, pembe, kahverengi), размер (büyük, orta, küçük, dar, bol), оценку цены (pahalı/ucuz) и способ оплаты на кассе.",
+      "contextSnippet": "Yordamchi qoliplar: Mağazada ... arıyorum | ... beden giyiyorum ve deneme kabininde deniyorum | Fiyatı ... | Kasada ... ödüyorum",
+      "sampleResponse": "Bugün mağazada kışlık alışveriş yapıyorum. Sıcak bir lacivert kazak ve kahverengi bir çanta arıyorum. Bu lacivert kazak ne kadar? Fiyatı beş yüz lira, hiç pahalı değil. Genellikle orta beden giyiyorum, bu yüzden orta bedeni deneme kabininde deniyorum. Kazak çok rahat, hiç dar değil. Kasada kredi kartıyla ödüyorum ve fişimi alıyorum.",
+      "rubricCriteria": [
+        {
+          "id": "a1_16_w_c1",
+          "labelUz": "Kamida 30 ta turkcha so‘z hamda kamida 2 ta rang va kiyim nomi to‘g‘ri ishlatilgan",
+          "labelRu": "Минимум 30 турецких слов, минимум 2 цвета и названия одежды"
+        },
+        {
+          "id": "a1_16_w_c2",
+          "labelUz": "O‘lcham va moslik so‘zlari (beden, orta/büyük/küçük, dar/bol) hamda narx (ne kadar / pahalı / ucuz) qo‘llangan",
+          "labelRu": "Использованы слова о размере и посадке (beden, orta/büyük/küçük, dar/bol) и о цене"
+        },
+        {
+          "id": "a1_16_w_c3",
+          "labelUz": "Kassa to‘lov jarayoni (kasa, kredi kartıyla / nakit, fiş yoki para üstü) to‘g‘ri tasvirlangan",
+          "labelRu": "Корректно описана оплата на кассе (kasa, kredi kartıyla / nakit, fiş или para üstü)"
+        }
+      ],
+      "explanation": "Namunaviy matnda ranglar (lacivert, kahverengi), o‘lcham (orta beden, dar değil), narx (ne kadar, pahalı değil), deneme kabini va kassa to‘lovi (kredi kartıyla, fiş) to‘liq qamrab olingan.",
+      "explanationRu": "В образце использованы цвета, размер, цена, примерочная и оплата на кассе с чеком."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a1_16_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "Xaridor «Bu sviter menga biroz keng, kichikroq o‘lchami bormi?» demoqchi bo‘lib yalancı eş değer tuzog‘iga tushdi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Покупатель попал в ловушку ложных друзей в фразе «Этот свитер мне немного широк, есть ли меньший размер?». Выберите правильный вариант:",
+      "sentenceWithError": "Bu kazak bana biraz bal, daha küçük vücut var mı?",
+      "options": [
+        "Bu kazak bana biraz bol, daha küçük vücut var mı?",
+        "Bu kazak bana biraz bal, daha küçük bedeni var mı?",
+        "Bu kazak bana biraz bol, daha küçük bedeni var mı?",
+        "Bu kazak bana biraz dar, daha büyük bal var mı?"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kiyim uchun «keng» = «bol» («bal» = asal!), «kiyim o‘lchami» esa «beden» («vücut» = tana).",
+      "explanationRu": "Для одежды «свободный/широкий» — «bol» («bal» — мёд), а «размер» — «beden» («vücut» — тело).",
+      "explanations": [
+        "«vücut» inson tanasi degani, kiyim o‘lchami uchun «bedeni» kerak.",
+        "«bal» asal degani, keng kiyim uchun «bol» ishlatiladi.",
+        "To‘g‘ri! «biraz bol» (biroz keng) va «daha küçük bedeni» (kichikroq o‘lchami) 100% tabiiy.",
+        "«dar» tor degani va «bal» asal ma’nosini beradi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a1_16_001",
+      "lemma": "alışveriş",
+      "pos": "isim",
+      "uz": "xarid / bozorlik",
+      "ru": "покупки, шопинг",
+      "exampleTr": "Cumartesi günü kardeşimle kışlık giysiler için alışveriş yapıyoruz.",
+      "exampleUz": "Shanba kuni ukam bilan qishki kiyimlar uchun xarid qilamiz.",
+      "exampleRu": "В субботу мы с братом идём за покупками зимней одежды.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_002",
+      "lemma": "mağaza",
+      "pos": "isim",
+      "uz": "do‘kon",
+      "ru": "магазин",
+      "exampleTr": "Bu mağaza her gün sabah ondan akşam ona kadar açık.",
+      "exampleUz": "Bu do‘kon har kuni ertalab o‘ndan kechqurun o‘ngacha ochiq.",
+      "exampleRu": "Этот магазин открыт каждый день с десяти утра до десяти вечера.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_003",
+      "lemma": "kasa",
+      "pos": "isim",
+      "uz": "kassa",
+      "ru": "касса",
+      "exampleTr": "Kasa sağ tarafta, lütfen orada ödeme yapın.",
+      "exampleUz": "Kassa o‘ng tomonda, iltimos, to‘lovni o‘sha yerda qiling.",
+      "exampleRu": "Касса справа, пожалуйста, оплатите там.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_004",
+      "lemma": "fiyat",
+      "pos": "isim",
+      "uz": "narx",
+      "ru": "цена",
+      "exampleTr": "Affedersiniz, bu lacivert kazağın fiyatı etikette yazmıyor.",
+      "exampleUz": "Kechirasiz, bu to‘q ko‘k sviterning narxi yorliqda yozilmagan.",
+      "exampleRu": "Извините, цена этого тёмно-синего свитера не указана на этикетке.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_005",
+      "lemma": "beden",
+      "pos": "isim",
+      "uz": "kiyim o‘lchami (razmer)",
+      "ru": "размер (одежды)",
+      "exampleTr": "Bu gömleğin daha büyük bir bedeni elinizde var mı?",
+      "exampleUz": "Bu ko‘ylakning kattaroq o‘lchami sizda bormi?",
+      "exampleRu": "Есть ли у вас эта рубашка большего размера?",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_006",
+      "lemma": "kaç beden?",
+      "pos": "ifade",
+      "uz": "nechanchi o‘lcham?",
+      "ru": "какой размер?",
+      "exampleTr": "Hoş geldiniz efendim, kaç beden giyiyorsunuz?",
+      "exampleUz": "Xush kelibsiz, afandim, nechanchi o‘lcham kiyasiz?",
+      "exampleRu": "Добро пожаловать, какой размер вы носите?",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_007",
+      "lemma": "büyük",
+      "pos": "sıfat",
+      "uz": "katta",
+      "ru": "большой",
+      "exampleTr": "Bu ceket bana biraz büyük geliyor, daha küçük bedeni denemek istiyorum.",
+      "exampleUz": "Bu pidjak menga biroz katta kelyapti, kichikroq o‘lchamini kiyib ko‘rmoqchiman.",
+      "exampleRu": "Этот пиджак мне немного велик, я хочу примерить размер поменьше.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_008",
+      "lemma": "küçük",
+      "pos": "sıfat",
+      "uz": "kichik",
+      "ru": "маленький",
+      "exampleTr": "Bu çanta günlük eşyalarım için biraz küçük kalıyor.",
+      "exampleUz": "Bu sumka kundalik buyumlarim uchun biroz kichiklik qilyapti.",
+      "exampleRu": "Эта сумка немного мала для моих повседневных вещей.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_009",
+      "lemma": "orta",
+      "pos": "sıfat",
+      "uz": "o‘rta / o‘rtacha",
+      "ru": "средний",
+      "exampleTr": "Ben genellikle orta beden tişört giyiyorum.",
+      "exampleUz": "Men odatda o‘rta o‘lchamdagi futbolka kiyaman.",
+      "exampleRu": "Я обычно ношу футболки среднего размера.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_010",
+      "lemma": "dar",
+      "pos": "sıfat",
+      "uz": "tor",
+      "ru": "узкий, тесный",
+      "exampleTr": "Bu pantolon bel kısmından biraz dar, bir büyük bedeni denemek istiyorum.",
+      "exampleUz": "Bu shim bel qismidan biroz tor, bir kattaroq o‘lchamini kiyib ko‘rmoqchiman.",
+      "exampleRu": "Эти брюки немного тесны в талии, я хочу примерить на размер больше.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_011",
+      "lemma": "bol",
+      "pos": "sıfat",
+      "uz": "keng (kiyim)",
+      "ru": "свободный, просторный (об одежде)",
+      "exampleTr": "Yazın sıcak havalarda rahat ve bol gömlekler tercih ediyorum.",
+      "exampleUz": "Yozda issiq havolarda qulay va keng ko‘ylaklarni ma’qul ko‘raman.",
+      "exampleRu": "Летом в жаркую погоду я предпочитаю удобные и свободные рубашки.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_012",
+      "lemma": "pahalı",
+      "pos": "sıfat",
+      "uz": "qimmat",
+      "ru": "дорогой",
+      "exampleTr": "Bu ayakkabı çok güzel ama bütçem için biraz pahalı.",
+      "exampleUz": "Bu oyoq kiyim juda chiroyli, ammo budjetim uchun biroz qimmat.",
+      "exampleRu": "Эта обувь очень красивая, но для моего бюджета немного дорогая.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_013",
+      "lemma": "ucuz",
+      "pos": "sıfat",
+      "uz": "arzon",
+      "ru": "дешёвый",
+      "exampleTr": "Pazarda taze meyve ve sebzeler marketten daha ucuz oluyor.",
+      "exampleUz": "Bozorda yangi meva va sabzavotlar marketdagidan arzonroq bo‘ladi.",
+      "exampleRu": "На рынке свежие фрукты и овощи бывают дешевле, чем в супермаркете.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_014",
+      "lemma": "kahverengi",
+      "pos": "sıfat",
+      "uz": "jigarrang",
+      "ru": "коричневый",
+      "exampleTr": "Sonbahar için rahat bir kahverengi deri çanta arıyorum.",
+      "exampleUz": "Kuz uchun qulay jigarrang charm sumka qidiryapman.",
+      "exampleRu": "На осень я ищу удобную коричневую кожаную сумку.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_015",
+      "lemma": "gri",
+      "pos": "sıfat",
+      "uz": "kulrang",
+      "ru": "серый",
+      "exampleTr": "Gri kazak siyah pantolonla çok uyumlu ve güzel duruyor.",
+      "exampleUz": "Kulrang sviter qora shim bilan juda mos va chiroyli turibdi.",
+      "exampleRu": "Серый свитер очень гармонично и красиво смотрится с чёрными брюками.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_016",
+      "lemma": "pembe",
+      "pos": "sıfat",
+      "uz": "pushti",
+      "ru": "розовый",
+      "exampleTr": "Kız kardeşim doğum günü için açık pembe bir elbise seçiyor.",
+      "exampleUz": "Singlim tug‘ilgan kuni uchun och pushti ko‘ylak tanlayapti.",
+      "exampleRu": "Моя младшая сестра выбирает на день рождения светло-розовое платье.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_017",
+      "lemma": "lacivert",
+      "pos": "sıfat",
+      "uz": "to‘q ko‘k",
+      "ru": "тёмно-синий",
+      "exampleTr": "İş görüşmesi için klasik bir lacivert ceket alıyorum.",
+      "exampleUz": "Ish suhbati uchun klassik to‘q ko‘k pidjak olyapman.",
+      "exampleRu": "Для собеседования я покупаю классический тёмно-синий пиджак.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_018",
+      "lemma": "tişört",
+      "pos": "isim",
+      "uz": "futbolka",
+      "ru": "футболка",
+      "exampleTr": "Bu pamuklu beyaz tişörtün fiyatı tam iki yüz lira.",
+      "exampleUz": "Bu paxtali oq futbolkaning narxi roppa-rosa ikki yuz lira.",
+      "exampleRu": "Цена этой хлопковой белой футболки ровно двести лир.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_019",
+      "lemma": "kazak",
+      "pos": "isim",
+      "uz": "sviter / jemfer",
+      "ru": "свитер",
+      "exampleTr": "Hava artık soğuk, bu yüzden kalın ve yumuşak bir yün kazak alıyorum.",
+      "exampleUz": "Havo endi sovuq, shu sababli qalin va yumshoq jun sviter olyapman.",
+      "exampleRu": "Погода уже холодная, поэтому я покупаю тёплый и мягкий шерстяной свитер.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_020",
+      "lemma": "çanta",
+      "pos": "isim",
+      "uz": "sumka",
+      "ru": "сумка",
+      "exampleTr": "Kitaplarım için her gün sağlam bir sırt çantası kullanıyorum.",
+      "exampleUz": "Kitoblarim uchun har kuni mustahkam ryukzak ishlataman.",
+      "exampleRu": "Каждый день я использую прочный рюкзак для своих книг.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_021",
+      "lemma": "deneme kabini",
+      "pos": "tamlama",
+      "uz": "kiyinib ko‘rish xonasi",
+      "ru": "примерочная",
+      "exampleTr": "Affedersiniz, deneme kabini mağazanın hangi tarafında?",
+      "exampleUz": "Kechirasiz, kiyinib ko‘rish xonasi do‘konning qaysi tomonida?",
+      "exampleRu": "Извините, в какой стороне магазина находится примерочная?",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_022",
+      "lemma": "denemek",
+      "pos": "fiil",
+      "uz": "kiyib ko‘rmoq / sinab ko‘rmoq",
+      "ru": "примерять, пробовать",
+      "exampleTr": "Bu gri ceketi deneme kabininde aynanın önünde denemek istiyorum.",
+      "exampleUz": "Bu kulrang pidjakni kiyinib ko‘rish xonasida oyna oldida kiyib ko‘rmoqchiman.",
+      "exampleRu": "Я хочу примерить этот серый пиджак перед зеркалом в примерочной.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_023",
+      "lemma": "satın almak",
+      "pos": "fiil",
+      "uz": "sotib olmoq",
+      "ru": "покупать, приобретать",
+      "exampleTr": "Anneme doğum günü için güzel bir eşarp satın alıyorum.",
+      "exampleUz": "Onamga tug‘ilgan kuni uchun chiroyli ro‘mol sotib olyapman.",
+      "exampleRu": "Я покупаю маме красивый платок на день рождения.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_024",
+      "lemma": "ödemek",
+      "pos": "fiil",
+      "uz": "to‘lamoq",
+      "ru": "платить, оплачивать",
+      "exampleTr": "Kasada toplam tutarı kredi kartıyla hızlıca ödüyorum.",
+      "exampleUz": "Kassada umumiy summani kredit kartasi bilan tezda to‘layman.",
+      "exampleRu": "На кассе я быстро оплачиваю общую сумму кредитной картой.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_025",
+      "lemma": "nakit",
+      "pos": "isim",
+      "uz": "naqd pul",
+      "ru": "наличные",
+      "exampleTr": "Kartla mı yoksa nakit mi ödemek istiyorsunuz?",
+      "exampleUz": "Karta bilan to‘lamoqchimisiz yoki naqd pul bilanmi?",
+      "exampleRu": "Вы хотите оплатить картой или наличными?",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_026",
+      "lemma": "kredi kartı",
+      "pos": "tamlama",
+      "uz": "kredit kartasi",
+      "ru": "кредитная карта",
+      "exampleTr": "Bu mağazada kredi kartı geçiyor, kasada temassız ödeme yapıyoruz.",
+      "exampleUz": "Bu do‘konda kredit kartasi o‘tadi, kassada kontaktsiz to‘lov qilamiz.",
+      "exampleRu": "В этом магазине принимают кредитные карты, на кассе мы оплачиваем бесконтактно.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_027",
+      "lemma": "fiş",
+      "pos": "isim",
+      "uz": "chek",
+      "ru": "чек",
+      "exampleTr": "Değişim yapmak için lütfen alışveriş fişinizi saklayın.",
+      "exampleUz": "Almashtirish uchun iltimos xarid chekingizni saqlab qo‘ying.",
+      "exampleRu": "Пожалуйста, сохраните чек для возможного обмена.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_16_028",
+      "lemma": "para üstü",
+      "pos": "tamlama",
+      "uz": "qaytim",
+      "ru": "сдача",
+      "exampleTr": "Buyurun, fişiniz ve elli lira para üstünüz burada.",
+      "exampleUz": "Marhamat, chekingiz va ellik lira qaytimingiz mana bu yerda.",
+      "exampleRu": "Пожалуйста, вот ваш чек и пятьдесят лир сдачи.",
+      "topic": "Xarid, o‘lcham, rang, narx so‘rash va kassa muloqoti",
+      "cefrLevel": "A1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a1_16_1",
+      "front": "Alışveriş",
+      "ipa": "[a-lış-ve-RİŞ]",
+      "partOfSpeech": "isim",
+      "backUz": "Xarid / bozorlik",
+      "backRu": "Покупки, шопинг",
+      "example": "Cumartesi günü kardeşimle mağazada alışveriş yapıyoruz.",
+      "exampleUz": "Shanba kuni ukam bilan do‘konda xarid qilyapmiz.",
+      "exampleRu": "В субботу мы с братом делаем покупки в магазине."
+    },
+    {
+      "id": "fc_tr_a1_16_2",
+      "front": "Kaç beden?",
+      "ipa": "[kaç be-DEN]",
+      "partOfSpeech": "ifade",
+      "backUz": "Nechanchi o‘lcham? (kiyim)",
+      "backRu": "Какой размер (одежды)?",
+      "example": "Hoş geldiniz efendim, kaç beden giyiyorsunuz?",
+      "exampleUz": "Xush kelibsiz afandim, nechanchi o‘lcham kiyasiz?",
+      "exampleRu": "Добро пожаловать, какой размер вы носите?"
+    },
+    {
+      "id": "fc_tr_a1_16_3",
+      "front": "Dar",
+      "ipa": "[dar]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Tor",
+      "backRu": "Узкий, тесный",
+      "example": "Bu gri kazak bana biraz dar, büyük bedeni var mı?",
+      "exampleUz": "Bu kulrang sviter menga biroz tor, katta o‘lchami bormi?",
+      "exampleRu": "Этот серый свитер мне немного тесный, есть большой размер?"
+    },
+    {
+      "id": "fc_tr_a1_16_4",
+      "front": "Bol",
+      "ipa": "[bol]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Keng (kiyim)",
+      "backRu": "Свободный, просторный (об одежде)",
+      "example": "Yazın sıcak havalarda rahat ve bol tişörtler giyiyorum.",
+      "exampleUz": "Yozda issiq havolarda qulay va keng futbolkalar kiyaman.",
+      "exampleRu": "Летом в жаркую погоду я ношу удобные и свободные футболки."
+    },
+    {
+      "id": "fc_tr_a1_16_5",
+      "front": "Lacivert",
+      "ipa": "[la-ci-VERT]",
+      "partOfSpeech": "sıfat",
+      "backUz": "To‘q ko‘k",
+      "backRu": "Тёмно-синий",
+      "example": "Bu lacivert kazağın fiyatı beş yüz lira.",
+      "exampleUz": "Bu to‘q ko‘k sviterning narxi besh yuz lira.",
+      "exampleRu": "Цена этого тёмно-синего свитера — пятьсот лир."
+    },
+    {
+      "id": "fc_tr_a1_16_6",
+      "front": "Deneme kabini",
+      "ipa": "[de-ne-ME ka-bi-Nİ]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Kiyinib ko‘rish xonasi",
+      "backRu": "Примерочная",
+      "example": "Affedersiniz, deneme kabini mağazanın hangi tarafında?",
+      "exampleUz": "Kechirasiz, kiyinib ko‘rish xonasi do‘konning qaysi tomonida?",
+      "exampleRu": "Извините, в какой стороне магазина находится примерочная?"
+    },
+    {
+      "id": "fc_tr_a1_16_7",
+      "front": "Fiş",
+      "ipa": "[fiş]",
+      "partOfSpeech": "isim",
+      "backUz": "Chek (xarid cheki)",
+      "backRu": "Чек",
+      "example": "Lütfen alışveriş fişinizi saklayın.",
+      "exampleUz": "Iltimos, xarid chekingizni saqlab qo‘ying.",
+      "exampleRu": "Пожалуйста, сохраните ваш чек."
+    },
+    {
+      "id": "fc_tr_a1_16_8",
+      "front": "Para üstü",
+      "ipa": "[pa-RA üs-TÜ]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Qaytim",
+      "backRu": "Сдача",
+      "example": "Buyurun, fişiniz ve elli lira para üstünüz burada.",
+      "exampleUz": "Marhamat, chekingiz va ellik lira qaytimingiz mana bu yerda.",
+      "exampleRu": "Пожалуйста, вот ваш чек и пятьдесят лир сдачи."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a1_16_m1",
+      "skillDomain": "listening",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Kasiyer: Toplam dört yüz lira efendim. Kredi kartıyla mı yoksa nakit mi ödüyorsunuz?",
+        "Müşteri: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Kassirning to‘lov usuli haqidagi savoliga eng to‘g‘ri va tabiiy javobni tanlang:",
+      "textRu": "Выберите наиболее естественный и грамматически верный ответ кассиру о способе оплаты:",
+      "options": [
+        "Kredi kartıyla ödüyorum, buyurun kartım burada.",
+        "Kredi kartında ödüyorum, deneme kabini nerede?",
+        "Evet, orta beden giyiyorum ve çok ucuz.",
+        "Nakit değil, para üstüm hiç yok."
+      ],
+      "correctIndex": 0,
+      "explanation": "To‘lov usuli savoliga «Kredi kartıyla ödüyorum» (kredit kartasi bilan to‘layman) yoki «Nakit ödüyorum» deb javob beriladi.",
+      "explanationRu": "На вопрос о способе оплаты естественно ответить «Kredi kartıyla ödüyorum» или «Nakit ödüyorum».",
+      "explanations": [
+        "To‘g‘ri! «Kredi kartıyla ödüyorum» vosita qo‘shimchasi bilan to‘liq tabiiy javob.",
+        "«kartında» emas, «kartıyla» ishlatiladi va kassa bosqichida kiyinib ko‘rish xonasi so‘ralmaydi.",
+        "Kassir o‘lcham haqida emas, to‘lov usuli haqida so‘ragan.",
+        "Qaytimni xaridor emas, kassir qaytaradi."
+      ]
+    },
+    {
+      "id": "q_tr_a1_16_m2",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "easy",
+      "text": "So‘zlarni to‘g‘ri turkcha tartibda joylashtiring («Bu kulrang sviterni kiyib ko‘rmoqchiman»):",
+      "textRu": "Расставьте слова в правильном порядке («Я хочу примерить этот серый свитер»):",
+      "orderedTokens": ["Bu", "gri", "kazağı", "denemek", "istiyorum"],
+      "acceptedAnswers": [
+        "Bu gri kazağı denemek istiyorum",
+        "Bu gri kazağı denemek istiyorum."
+      ],
+      "explanation": "Ko‘rsatish olmoshi (Bu) + rang (gri) + aniq to‘ldiruvchi (kazağı) + -mek (denemek) + asosiy fe’l (istiyorum).",
+      "explanationRu": "Указательное местоимение (Bu) + цвет (gri) + объект (kazağı) + инфинитив (denemek) + глагол (istiyorum).",
+      "wrongFeedback": "Rang («gri») otdan («kazağı») oldin, «denemek istiyorum» esa gap oxirida kelishi kerak.",
+      "wrongFeedbackRu": "Цвет («gri») ставится перед «kazağı», а «denemek istiyorum» — в конце предложения."
+    },
+    {
+      "id": "q_tr_a1_16_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Bu mağazada lacivert kazak ucuz ama kahverengi çanta çok pahalı» gapining to‘g‘ri tarjimasi qaysi?",
+      "textRu": "Каков точный перевод предложения «Bu mağazada lacivert kazak ucuz ama kahverengi çanta çok pahalı»?",
+      "options": [
+        "Bu do‘konda kulrang futbolka qimmat, ammo pushti sumka juda arzon",
+        "Bu do‘konda to‘q ko‘k sviter arzon, ammo jigarrang sumka juda qimmat",
+        "Bu do‘konda to‘q ko‘k sviter tor, ammo jigarrang sumka juda katta",
+        "Bu do‘konda pushti sviter arzon, ammo to‘q ko‘k sumka juda qimmat"
+      ],
+      "correctIndex": 1,
+      "explanation": "lacivert = to‘q ko‘k, kazak = sviter, ucuz = arzon, kahverengi = jigarrang, çanta = sumka, pahalı = qimmat.",
+      "explanationRu": "lacivert — тёмно-синий, kazak — свитер, ucuz — дешёвый, kahverengi — коричневый, çanta — сумка, pahalı — дорогой.",
+      "explanations": [
+        "Ranglar va narx sifatlari noto‘g‘ri tarjima qilingan.",
+        "To‘g‘ri! Barcha ranglar, kiyimlar va narx sifatlari aniq mos keladi.",
+        "«ucuz» (arzon) va «pahalı» (qimmat) o‘lcham emas, narx sifatlaridir.",
+        "«lacivert» to‘q ko‘k (pushti = pembe), «kahverengi» esa jigarrang."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a1_16_reinf",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Kassir «Buyurun, alışveriş fişiniz ve yirmi lira para üstünüz burada» desa, siz nimani olasiz?",
+    "textRu": "Закрепление: если кассир говорит «Buyurun, alışveriş fişiniz ve yirmi lira para üstünüz burada», что вы получаете?",
+    "options": [
+      "Yigirma lira chegirma va yangi sumka",
+      "Kredit kartangiz va kiyinib ko‘rish xonasi kaliti",
+      "Xarid chekingiz va yigirma lira qaytimingiz",
+      "Katta o‘lchamli sviter va uning yorlig‘i"
+    ],
+    "correctIndex": 2,
+    "explanation": "«alışveriş fişiniz» = xarid chekingiz, «yirmi lira para üstünüz» = yigirma lira qaytimingiz.",
+    "explanationRu": "«alışveriş fişiniz» — ваш чек, «yirmi lira para üstünüz» — ваша сдача двадцать лир.",
+    "explanations": [
+      "Chegirma — «indirim», bu yerda esa chek va qaytim haqida aytilgan.",
+      "Karta («kredi kartı») va kiyinib ko‘rish xonasi («deneme kabini») tilga olinmagan.",
+      "To‘g‘ri! «fiş» (chek) va «para üstü» (qaytim) kassadagi asosiy so‘zlardir.",
+      "O‘lcham («beden») kassada qaytim sifatida berilmaydi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "beden",
+      "turkishMeaningUz": "kiyim o‘lchami (razmer)",
+      "turkishMeaningRu": "размер одежды",
+      "uzbekLookalike": "badan",
+      "uzbekMeaning": "inson tanasi (TR: vücut)",
+      "exampleTr": "Affedersiniz, bu gri kazağın büyük bedeni var mı?"
+    },
+    {
+      "turkish": "bol",
+      "turkishMeaningUz": "keng (kiyim) / mo‘l",
+      "turkishMeaningRu": "свободный, просторный (об одежде)",
+      "uzbekLookalike": "bol",
+      "uzbekMeaning": "asal (TR: bal)",
+      "exampleTr": "Bu gömlek bana biraz bol, orta bedenini denemek istiyorum."
+    }
+  ],
+  "coversAuditGaps": [
+    "Shopping interaction flow: asking prices (ne kadar / kaç lira), clothing sizes (kaç beden, büyük/orta/küçük) and fit (dar/bol)",
+    "Extended clothing & color vocabulary (lacivert, gri, pembe, kahverengi, tişört, kazak, çanta)",
+    "Checkout & payment communication (kasa, nakit, kredi kartıyla, fiş, para üstü)"
+  ],
+  "culturalNoteUz": "Turkiyada ko‘plab kiyim do‘konlarida mahsulotni almashtirish («değişim») uchun xarid cheki («fiş») talab qilinadi, shuning uchun kassirlar ko‘pincha «Fişinizi saklayın» deb eslatishadi. Yirik do‘konlarda narxlar qat’iy, ammo mahalliy bozorlarda muloyim savdolashish odatiy hol.",
+  "culturalNoteRu": "В турецких магазинах одежды для обмена («değişim») требуется чек («fiş»), поэтому кассиры часто напоминают сохранить его. В сетевых магазинах цены фиксированы, а на рынках принято вежливо торговаться.",
+  "reviewStatus": "published"
+}

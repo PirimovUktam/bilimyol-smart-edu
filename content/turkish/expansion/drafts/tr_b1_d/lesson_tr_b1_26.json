@@ -1,0 +1,1375 @@
+{
+  "id": "lesson_tr_b1_26",
+  "skillId": "skill_tr_speaking",
+  "skillDomain": "speaking",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "26-qism · Mijozlar xizmati: kafolat, qaytarish va rasmiy murojaat suhbatlari",
+  "title": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+  "titleRu": "Служба поддержки клиентов, гарантия и официальные обращения",
+  "summary": "Qo‘ng‘iroq markazi (çağrı merkezi) bilan telefon muloqoti, kafolat taloni va qamrovi (garanti belgesi/kapsamı), nuqsonli tovarni almashtirish yoki pulni qaytarish (ayıplı mal, değişim, ücret iadesi, cayma hakkı), majhul nisbatli servis tili hamda vazmin rasmiy iltimos qoliplari.",
+  "summaryRu": "Телефонные переговоры со службой поддержки (çağrı merkezi), гарантийный талон и условия гарантии (garanti belgesi/kapsamı), обмен и возврат дефектного товара (ayıplı mal, değişim, ücret iadesi, cayma hakkı), страдательный залог в официальном сервисе и вежливые формулы обращения.",
+  "canDoUz": "Turkiyada mijozlarga xizmat ko‘rsatish markaziga qo‘ng‘iroq qilib, buyurtma va seriya raqamini ayta olaman, kafolat shartlari hamda nuqsonli mahsulotni qaytarish yoki almashtirishni vazmin va rasmiy turk tilida hal qila olaman.",
+  "canDoRu": "Могу позвонить в турецкую службу поддержки клиентов, продиктовать номер заказа и серийный номер, уточнить условия гарантии и вежливо, в официальном регистре урегулировать возврат, ремонт или обмен дефектного товара.",
+  "sceneVisualId": "scene_phone_service",
+  "sceneVisualAltUz": "Mijozlar xizmati operatori quloqchin taqqan holda kompyuter qarshisida kafolat va buyurtma murojaatini hal qilayotgan holat.",
+  "sceneVisualAltRu": "Оператор службы поддержки в гарнитуре перед компьютером обрабатывает обращение клиента по гарантии и заказу.",
+  "hookUz": "Tasavvur qiling: Turkiyada onlayn do‘kondan yangi noutbuk yoki quloqchin oldingiz, lekin u ishlab chiqarish nuqsoni bilan keldi! Asabiylashmasdan qo‘ng‘iroq markaziga bog‘lanish, «sipariş numarası» va «garanti belgesi» ni to‘g‘ri aytish, «üretim hatası» bilan «kullanıcı hatası» farqini tushuntirish hamda huquqingizni rasmiy, muloyim turk tilida himoya qilishni ushbu darsda mukammal mashq qilamiz!",
+  "hookRu": "Представьте: вы заказали в турецком интернет-магазине новый ноутбук или наушники, а товар пришёл с заводским браком! Научимся спокойно связываться с колл-центром, правильно называть «sipariş numarası» и «garanti belgesi», различать «üretim hatası» и «kullanıcı hatası» и уверенно отстаивать свои права в вежливом официальном регистре!",
+  "dialogueAudioId": "audio_tr_b1_26",
+  "dialogueLines": [
+    {
+      "speaker": "Merve",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Anadolu Teknoloji müşteri hizmetlerine hoş geldiniz, ben Merve. Görüşmelerimiz hizmet kalitesi gereği kayıt altına alınmaktadır. Size nasıl yardımcı olabilirim?",
+      "uz": "Anadolu Teknoloji mijozlarga xizmat ko‘rsatish markaziga xush kelibsiz, men Merveman. Suhbatlarimiz xizmat sifati talabiga ko‘ra yozib olinmoqda. Sizga qanday yordam bera olaman?",
+      "ru": "Добро пожаловать в службу поддержки Anadolu Teknoloji, меня зовут Мерве. В целях контроля качества наши разговоры записываются. Чем я могу вам помочь?"
+    },
+    {
+      "speaker": "Oğuz",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Merhaba, Merve Hanım. Sabah iki kez aramıştım ama hat sürekli meşgul çalıyordu. Geçen hafta internet mağazanızdan satın aldığım kablosuz kulaklığın sol tarafı hiç çalışmıyor; kusurlu ürün için değişim ya da ücret iadesi talep etmek istiyorum.",
+      "uz": "Salom, Merve xonim. Ertalab ikki marta qo‘ng‘iroq qilgan edim, lekin liniya tinmay band chiqayotgan edi. O‘tgan hafta internet do‘koningizdan sotib olgan simsiz quloqchinimning chap tomoni umuman ishlamayapti; nuqsonli mahsulot uchun almashtirish yoki pulni qaytarishni so‘ramoqchiman.",
+      "ru": "Здравствуйте, Мерве-ханым. Утром я звонил дважды, но линия всё время была занята. У беспроводных наушников, которые я купил на прошлой неделе в вашем интернет-магазине, совсем не работает левый наушник; я хочу запросить обмен дефектного товара или возврат денег."
+    },
+    {
+      "speaker": "Merve",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Yaşadığınız mağduriyetten dolayı özür dileriz, Oğuz Bey. İşleminizi hemen başlatabilmem için sipariş numaranızı ve cihazın kutusunda yazan seri numarasını paylaşabilir misiniz?",
+      "uz": "Yuzaga kelgan noqulaylik uchun uzr so‘raymiz, O‘g‘uz bey. Murojaatingizni darhol boshlay olishim uchun buyurtma raqamingizni va qurilma qutisida yozilgan seriya raqamini ayta olasizmi?",
+      "ru": "Приносим извинения за причинённые неудобства, Огуз-бей. Чтобы я могла сразу оформить обращение, не могли бы вы назвать номер заказа и серийный номер, указанный на коробке устройства?"
+    },
+    {
+      "speaker": "Oğuz",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Tabii, sipariş numaram 482915, seri numarası ise TR-7740. Faturam ve kaşeli garanti belgem elimde, üstelik orijinal ambalajı ve tüm aksesuarları da eksiksiz duruyor.",
+      "uz": "Albatta, buyurtma raqamim 482915, seriya raqami esa TR-7740. Hisob-fakturam va muhrlangan kafolat talonim qo‘limda, buning ustiga asl qadog‘i va barcha jihozlari ham to‘liq turibdi.",
+      "ru": "Конечно, мой номер заказа 482915, а серийный номер TR-7740. Чек и гарантийный талон с печатью у меня на руках, к тому же оригинальная упаковка и все аксессуары полностью сохранены."
+    },
+    {
+      "speaker": "Merve",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bilgilerinizi doğruladım; iki yıllık garanti süreniz yeni başlamış ve teslimatın üzerinden henüz sekiz gün geçmiş. Üründe dış hasar yoksa teknik onay için rica etsem sizi bir saniye yetkili servis birimimize bağlayabilir miyim?",
+      "uz": "Ma’lumotlaringizni tasdiqladim; ikki yillik kafolat muddatingiz endigina boshlangan va yetkazib berilganiga hali sakkiz kun bo‘lgan ekan. Mahsulotda tashqi shikast bo‘lmasa, texnik tasdiq uchun iltimos, sizni bir soniyaga rasmiy servis bo‘limimizga ulab bersam maylimi?",
+      "ru": "Я проверила ваши данные: ваш двухлетний гарантийный срок только начался, и с момента доставки прошло всего восемь дней. Если на товаре нет внешних повреждений, позвольте на секунду переключить вас на наш отдел авторизованного сервиса для технического подтверждения?"
+    },
+    {
+      "speaker": "Oğuz",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Elbette, memnun olurum. Bu arada kullanım kılavuzundaki kurulum adımlarını tek tek denedim ama cihaz yine de bağlanmadı; yani kullanıcı hatası olması mümkün değil.",
+      "uz": "Albatta, mamnun bo‘laman. Aytgancha, foydalanish qo‘llanmasidagi ulash bosqichlarini birma-bir sinab ko‘rdim, ammo qurilma baribir ulanmadi; ya’ni foydalanuvchi xatosi bo‘lishi mumkin emas.",
+      "ru": "Конечно, буду рад. Кстати, я по шагам проверил всю настройку из руководства пользователя, но устройство всё равно не подключилось; то есть ошибка пользователя исключена."
+    },
+    {
+      "speaker": "Cem Bey",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Merhaba, Oğuz Bey, ben teknik destek yetkilisi Cem. Merve Hanım kaydınızı bana aktardı. Anlattığınız arıza büyük olasılıkla üretim hatasıdır; bu durumda ürün ayıplı mal kapsamında değerlendirilir ve kargo ücreti tamamen şirketimiz tarafından karşılanır.",
+      "uz": "Salom, O‘g‘uz bey, men texnik yordam mas’ul xodimi Jemman. Merve xonim arizangizni menga o‘tkazdi. Siz aytgan nosozlik katta ehtimol bilan ishlab chiqarish nuqsonidir; bu holatda mahsulot nuqsonli tovar doirasida baholanadi va kargo to‘lovi to‘liq kompaniyamiz tomonidan qoplanadi.",
+      "ru": "Здравствуйте, Огуз-бей, я специалист техподдержки Джем. Мерве-ханым передала мне вашу заявку. Описанная неисправность, вероятнее всего, является заводским браком; в этом случае товар рассматривается как бракованный, а стоимость доставки полностью оплачивает наша компания."
+    },
+    {
+      "speaker": "Oğuz",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bunu duyduğuma çok sevindim, Cem Bey. Peki inceleme ve değişim sürecinin işlem süresi ne kadar olur? Herhangi bir ek ücret ödemem gerekecek mi?",
+      "uz": "Buni eshitganimdan juda xursandman, Jem bey. Xo‘sh, tekshirish va almashtirish jarayonining ko‘rib chiqish muddati qancha bo‘ladi? Biror qo‘shimcha to‘lov qilishim kerak bo‘ladimi?",
+      "ru": "Очень рад это слышать, Джем-бей. А сколько составит срок обработки при проверке и обмене? Потребуется ли от меня какая-либо дополнительная плата?"
+    },
+    {
+      "speaker": "Cem Bey",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Kesinlikle hiçbir ek ücret alınmayacaktır. Şimdi sistemde resmî bir kayıt oluşturdum; başvuru numaranız 90342. Cihaz yetkili servise ulaştıktan sonra üç iş günü içinde incelenecek, üretim hatası tespit edilirse hemen yenisi gönderilecek ya da isterseniz ücret iadesi yapılacaktır.",
+      "uz": "Mutlaqo hech qanday qo‘shimcha to‘lov olinmaydi. Hozir tizimda rasmiy ariza ochdim; murojaat raqamingiz 90342. Qurilma rasmiy servisga yetib borgach, uch ish kuni ichida tekshiriladi, ishlab chiqarish nuqsoni aniqlansa darhol yangisi yuboriladi yoki xohlasangiz pulingiz qaytariladi.",
+      "ru": "Никакой дополнительной платы взиматься не будет. Я уже создал официальную заявку в системе; ваш номер обращения 90342. После поступления устройства в авторизованный сервис его проверят за три рабочих дня: если подтвердится производственный брак, сразу отправят новый экземпляр или, по вашему желанию, оформят возврат средств."
+    },
+    {
+      "speaker": "Oğuz",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Başvuru numarasını not aldım, süreç boyunca kısa mesajla bilgilendirme yaparsanız çok sevinirim. Sorunumu hızlıca çözüme kavuşturduğunuz ve ilginiz için teşekkür ederim, iyi çalışmalar!",
+      "uz": "Murojaat raqamini yozib oldim, jarayon davomida qisqa xabar bilan xabardor qilib tursangiz juda xursand bo‘laman. Muammomni tez yechimga olib kelganingiz va e’tiboringiz uchun rahmat, ishingizga omad!",
+      "ru": "Я записал номер обращения, буду очень признателен, если вы будете уведомлять меня по СМС о ходе процесса. Спасибо, что быстро урегулировали мою проблему, благодарю за внимание и удачной работы!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_26_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Telefon suhbatiga ko‘ra Jem bey O‘g‘uzga yetkazib berish haqi va tekshiruv muddati haqida qanday ma’lumot berdi?",
+    "textRu": "Что специалист Джем сообщил Огузу о стоимости доставки и сроке проверки согласно телефонному разговору?",
+    "options": [
+      "Kargo to‘lovini O‘g‘uz o‘zi to‘lashi, tekshiruv esa ikki hafta davom etishi aytildi",
+      "Qurilma kafolat qamroviga kirmasligi va foydalanuvchi xatosi uchun qo‘shimcha to‘lov olinishi aytildi",
+      "Kargo to‘lovi to‘liq kompaniya hisobidan qoplanishi, qo‘shimcha to‘lov olinmasligi va qurilma servisga yetib borgach uch ish kuni ichida tekshirilishi aytildi",
+      "Faqat ta’mirlash mumkinligi, almashtirish yoki pulni qaytarish imkoni yo‘qligi aytildi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Jem bey «kargo ücreti tamamen şirketimiz tarafından karşılanır», «hiçbir ek ücret alınmayacaktır» va «üç iş günü içinde incelenecek, üretim hatası tespit edilirse hemen yenisi gönderilecek ya da isterseniz ücret iadesi yapılacaktır» deydi.",
+    "explanationRu": "Джем пояснил, что доставку полностью оплачивает компания, дополнительных сборов нет, проверка займёт три рабочих дня, после чего возможны замена или возврат денег.",
+    "explanations": [
+      "Kargo haqini mijoz emas, kompaniya to‘laydi; muddat ikki hafta emas, uch ish kuni.",
+      "Aksincha, nosozlik «üretim hatası» sifatida kafolat doirasida bepul ko‘rib chiqilishi aytildi.",
+      "To‘g‘ri! Kargo kompaniya hisobidan, qo‘shimcha to‘lov yo‘q va tekshiruv muddati — uch ish kuni.",
+      "Jem bey ham yangisiga almashtirish, ham pulni qaytarish («ücret iadesi») mumkinligini aniq aytdi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Qo‘ng‘iroq markazi xaritasi · B1",
+      "badgeRu": "Сценарий звонка в поддержку · B1",
+      "title": "Mijozlar xizmatida samarali muloqotning 4 qadami",
+      "titleRu": "4 шага эффективного обращения в службу поддержки",
+      "turkishText": "sipariş numarası · seri numarası · kayıt oluşturmak · başvuru numarası · geri dönüş",
+      "pronunciation": "[si-pa-RİŞ nu-ma-ra-sı · se-Rİ: nu-ma-ra-sı · ka-YIT o-luş-tur-mak · baş-vu-RU nu-ma-ra-sı]",
+      "uzExplanation": "Qo‘ng‘iroq markaziga murojaat qilganda buyurtma va seriya raqamini tayyorlab oling, muammoni vazmin bayon qiling, tizimda «kayıt oluşturmak» (ariza ochdirish) ni so‘rang va albatta «başvuru numarası» ni yozib oling!",
+      "ruExplanation": "Перед звонком подготовьте «sipariş numarası» и «seri numarası», спокойно опишите проблему, попросите создать заявку («kayıt oluşturmak») и обязательно запишите «başvuru numarası»."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Rasmiy muloyimlik · -(y)abilir misiniz?",
+      "badgeRu": "Вежливый регистр · -(y)abilir misiniz?",
+      "title": "Buyruq o‘rniga rasmiy iltimos va shartli qoliplar",
+      "titleRu": "Официальные просьбы и условная вежливость вместо приказов",
+      "turkishText": "Rica etsem beni yetkiliye bağlayabilir misiniz?  |  Süreç hakkında bilgilendirirseniz sevinirim.",
+      "pronunciation": "Rica etsem + -(y)abilir misiniz?  |  -(I/A)rsanız çok sevinirim / memnun olurum",
+      "uzExplanation": "Turkiyada mijozlar xizmatida «Verin / Yapın» kabi quruq buyruq o‘rniga «Rica etsem ... bağlayabilir misiniz?», «... paylaşabilir misiniz?» va shart maylidagi «bilgilendirirseniz sevinirim» qoliplari muammoni ancha tez va ijobiy hal qiladi.",
+      "ruExplanation": "Вместо резкого повелительного наклонения используйте «Rica etsem ... bağlayabilir misiniz?» и условную вежливость «bilgilendirirseniz sevinirim» — это стандарт делового турецкого."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Servis tilida majhul nisbat (Edilgen Çatı)",
+      "badgeRu": "Страдательный залог в языке сервиса",
+      "title": "Jarayonlarni rasmiy ifodalash: -ıl- / -il- / -n- + tarafından",
+      "titleRu": "Официальное описание процедур: -ıl- / -il- / -n- + tarafından",
+      "turkishText": "incelenmek · tespit edilmek · karşılanmak · bilgilendirilmek · çözüme kavuşturulmak",
+      "pronunciation": "Kargo ücreti şirket tarafından karşılanır. · Başvurunuz üç iş günü içinde incelenecektir.",
+      "uzExplanation": "Kafolat va rasmiy murojaatlarda ish-harakatni bajaruvchi emas, natija va tartib muhim bo‘lgani uchun majhul nisbat keng qo‘llanadi: «incelemek → incelenmek», «tespit etmek → tespit edilmek», «karşılamak → karşılanmak».",
+      "ruExplanation": "В гарантийных и официальных диалогах акцент делается на процедуре, поэтому преобладает страдательный залог: «incelenmek», «tespit edilmek», «karşılanmak», «bilgilendirilmek»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Kafolat va iste’molchi huquqlari",
+      "badgeRu": "Гарантия и права потребителя",
+      "title": "Xaridordan talab etiladigan asosiy tushunchalar",
+      "titleRu": "Ключевые понятия гарантийного обслуживания",
+      "turkishText": "garanti kapsamı · ayıplı mal · üretim hatası ↔ kullanıcı hatası · cayma hakkı · değişim · ücret iadesi",
+      "pronunciation": "[ga-ran-Tİ kap-sa-mı · a-yıp-LI mal · ü-re-TİM ha-ta-sı · cay-MA hak-kı · üc-RET i-a-de-si]",
+      "uzExplanation": "Zavod braki («üretim hatası») bo‘lsa, mahsulot «ayıplı mal» hisoblanib kafolat qamrovida («garanti kapsamı») bepul «onarım», «değişim» yoki «ücret iadesi» qilinadi; yiqitish yoki suv tegishi esa «kullanıcı hatası» deb topilishi mumkin.",
+      "ruExplanation": "Заводской дефект («üretim hatası») относится к категории «ayıplı mal» и даёт право на бесплатный ремонт («onarım»), обмен («değişim») или возврат средств («ücret iadesi»), в отличие от «kullanıcı hatası»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Telefon va xizmat tili",
+      "badgeRu": "Узбекский ↔ Турецкий · Телефонный этикет",
+      "title": "Telefonda «bering» emas, «bağlamak» (ulamoq) va «talep etmek»!",
+      "titleRu": "По телефону говорят «bağlamak» (соединить), а не «vermek»!",
+      "turkishText": "Beni teknik servise bağlayabilir misiniz?  |  Hat meşgul çalıyor.  |  Ücret iadesi talep ediyorum.",
+      "pronunciation": "yetkiliye bağlamak (bermoq emas!) · meşgul çalmak = band chiqmoq · geri dönüş = qayta bog‘lanish",
+      "uzExplanation": "O‘zbek tilida telefonda «Menga mas’ul xodimni bering» deyish odatiy, ammo turk tilida «Bana yetkiliyi verin» qo‘pol va g‘ayritabiiy eshitiladi. To‘g‘ri turkcha qolip — «Rica etsem beni yetkiliye bağlayabilir misiniz?» va pulni qaytarish uchun «ücret iadesi talep ediyorum»!",
+      "ruExplanation": "Буквальный перевод «yetkiliyi verin» звучит грубо и неестественно. В турецком используют «beni yetkiliye bağlayabilir misiniz?», а для запроса возврата денег — «ücret iadesi talep ediyorum».",
+      "wrongUzbekTransfer": "Bana hemen müdürü verin ve paramı geri atın! (❌)",
+      "naturalTurkish": "Rica etsem beni yetkiliye bağlayabilir misiniz? Kusurlu ürün için ücret iadesi talep ediyorum."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Hujjat va xizmat tuzog‘i!",
+      "badgeRu": "Ложный друг · Документы и сервис!",
+      "title": "garanti belgesi ≠ belgi · temsilci ≠ tamsil · ayıplı mal ≠ aybli kishi!",
+      "titleRu": "belge — документ (НЕ знак), temsilci — оператор/представитель, ayıplı mal — брак!",
+      "turkishText": "garanti belgesi · belge  |  işaret · simge  |  müşteri temsilcisi  |  ayıplı mal",
+      "pronunciation": "[bel-GE = hujjat · tem-sil-Cİ = vakil/operator · a-yıp-LI mal = brakka chiqqan tovar]",
+      "uzExplanation": "O‘zbek tilida «belgi» — nishon/alomat, turk tilida esa «belge» — rasmiy hujjat («garanti belgesi» = kafolat taloni/hujjati). Shuningdek, «temsilci» masal-tamsil emas, mijozlar xizmati vakili; «ayıplı mal» esa qonuniy atama bo‘lib, «nuqsonli tovar» degani!",
+      "ruExplanation": "Турецкое «belge» — это документ («garanti belgesi» — гарантийный талон), а «знак» по-турецки — «işaret». «Temsilci» — представитель/оператор, а юридический термин «ayıplı mal» означает бракованный товар.",
+      "wrongUzbekTransfer": "Garanti işaretini getirdim, bu günahkâr malı değiştirin. (❌)",
+      "naturalTurkish": "Garanti belgesini getirdim, bu ayıplı malın değişimini talep ediyorum."
+    }
+  ],
+  "grammarLab": {
+    "title": "Rasmiy xizmat tilida fe’l yasash va majhul nisbat zanjiri: bilgi → bilgilendir → bilgilendiril → bilgilendirileceksiniz",
+    "titleRu": "Цепочка словообразования и страдательного залога: bilgi → bilgilendir → bilgilendiril → bilgilendirileceksiniz",
+    "root": "bilgi",
+    "rootMeaningUz": "ma’lumot, axborot",
+    "rootMeaningRu": "информация, сведения",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-lendir",
+        "surfaceForm": "bilgilendir",
+        "triggerVowel": "i (ince, düz)",
+        "ruleNoteUz": "«bilgi» otiga ingichka «-len-» va orttirma «-dir-» qo‘shilib «xabardor qilmoq, ma’lumot bermoq» fe’l o‘zagini yasaydi.",
+        "ruleNoteRu": "К существительному «bilgi» присоединяются «-len-» и понудительный «-dir-», образуя глагол «информировать».",
+        "meaningUz": "xabardor qilmoq",
+        "meaningRu": "информировать, уведомлять"
+      },
+      {
+        "suffix": "-il",
+        "surfaceForm": "bilgilendiril",
+        "triggerVowel": "i (ince, düz)",
+        "ruleNoteUz": "«r» undoshi bilan tugagan ingichka o‘zakka majhul nisbat qo‘shimchasi «-il» ulanadi: «xabardor qilinmoq».",
+        "ruleNoteRu": "К основе с мягкой «i» на согласную «r» добавляется аффикс страдательного залога «-il».",
+        "meaningUz": "xabardor qilinmoq",
+        "meaningRu": "быть проинформированным"
+      },
+      {
+        "suffix": "-eceksiniz",
+        "surfaceForm": "bilgilendirileceksiniz",
+        "triggerVowel": "i (ince) → -ecek + -siniz",
+        "ruleNoteUz": "Ingichka unli uyg‘unligida kelasi zamon «-ecek» va rasmiy 2-shaxs «-siniz» qo‘shilib xizmat va’dasini bildiradi.",
+        "ruleNoteRu": "По гармонии гласных добавляются будущее время «-ecek» и вежливое 2-е лицо «-siniz».",
+        "meaningUz": "siz xabardor qilinasiz",
+        "meaningRu": "вы будете уведомлены"
+      }
+    ],
+    "challengePromptUz": "«Arizangiz tekshirilgach, qisqa xabar orqali xabardor qilinasiz» rasmiy gapida qaysi majhul kelasi zamon shakli to‘g‘ri?",
+    "challengePromptRu": "Какая форма страдательного залога в будущем времени верна для фразы «После проверки заявки вы будете уведомлены по СМС»?",
+    "challengeStem": "Başvurunuz yetkili ekip tarafından incelendikten sonra kısa mesajla ___.",
+    "challengeOptions": [
+      "bilgilendireceksiniz",
+      "bilgilendirileceksiniz",
+      "bilgilendirilacaksınız",
+      "bilgilendirilmiştiniz"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "Mijoz xabar beruvchi emas, xabardor qilinuvchi shaxs bo‘lgani uchun majhul «-il-» kerak; ingichka «i» unlisidan keyin kelasi zamon «-ecek» bo‘ladi: «bilgilendirileceksiniz».",
+    "explanationRu": "Клиент выступает объектом уведомления (нужен страдательный «-il-»), а мягкая гласная «i» требует «-ecek»: «bilgilendirileceksiniz»."
+  },
+  "speaking": {
+    "scenario": "Qo‘ng‘iroq markaziga telefon qilib, nuqsonli mahsulot bo‘yicha kafolat tekshiruvi va almashtirishni rasmiy tilda so‘rash",
+    "scenarioRu": "Звонок в колл-центр с официальным запросом гарантийной проверки и обмена дефектного товара",
+    "targetPhrase": "Merhaba, geçen hafta sipariş ettiğim ürün kusurlu geldi; garanti belgem ve faturam mevcut, rica etsem değişim süreci için kayıt oluşturabilir misiniz?",
+    "pronunciationGuide": "[MER-ha-ba · ge-ÇEN haf-ta si-pa-RİŞ et-ti-im ü-RÜN ku-sur-LU gel-Dİ · ga-ran-Tİ bel-gem ve fa-TU-ram mev-CUT · ri-CA: et-sem de-i-ŞİM sü-re-ci İ-çin ka-YIT o-luş-tu-ra-bi-LİR mi-si-niz]",
+    "meaningUz": "Salom, o‘tgan hafta buyurtma qilgan mahsulotim nuqsonli keldi; kafolat talonim va hisob-fakturam bor, iltimos almashtirish jarayoni uchun ariza ochib bera olasizmi?",
+    "meaningRu": "Здравствуйте, заказанный на прошлой неделе товар пришёл с дефектом; гарантийный талон и чек у меня есть, не могли бы вы создать заявку на обмен?",
+    "roleplayPromptTr": "İyi günler, müşteri hizmetlerine hoş geldiniz. Sipariş numaranızı öğrenebilir miyim? Ürünle ilgili yaşadığınız sorunu ve talebinizi kısaca anlatabilir misiniz?",
+    "roleplayPromptUz": "Xayrli kun, mijozlar xizmatiga xush kelibsiz. Buyurtma raqamingizni bilsam bo‘ladimi? Mahsulot bilan bog‘liq muammoyingiz va talabingizni qisqacha aytib bera olasizmi?",
+    "roleplayPromptRu": "Добрый день, добро пожаловать в службу поддержки. Могу я узнать ваш номер заказа? Расскажите, пожалуйста, кратко о проблеме с товаром и вашем запросе.",
+    "modelReplies": [
+      "İyi günler. Sipariş numaram 615204. Üç gün önce teslim aldığım kahve makinesi hiç ısınmıyor ve kutuda herhangi bir hasar yoktu. Garanti kapsamında yetkili servis incelemesi ve mümkünse yeni ürünle değişim talep ediyorum.",
+      "Merhaba, sipariş numaram 309841. İnternetten aldığım kulaklığın sağ tarafı ilk günden beri çalışmıyor; faturam ve garanti belgem hazır. Yasal cayma hakkımı ya da ayıplı mal kapsamında ücretsiz ücret iadesini kullanmak istiyorum, başvuru numarasını paylaşabilir misiniz?"
+    ],
+    "tipsUz": [
+      "Telefon suhbatida raqamlarni shoshilmasdan, ikki-uchta raqamdan guruhlab ayting va yakunda albatta «başvuru numarası» hamda «işlem süresi» ni aniqlashtiring.",
+      "«ilginiz için teşekkür ederim» va «iyi çalışmalar» iboralari bilan suhbatni yakunlash Turkiyada rasmiy muloqotning eng go‘zal odobidir."
+    ],
+    "tipsRu": [
+      "Диктуйте номера заказа и заявки не спеша, группами по 2–3 цифры, и в конце обязательно уточните «başvuru numarası» и «işlem süresi».",
+      "Завершение разговора фразами «ilginiz için teşekkür ederim» и «iyi çalışmalar» — золотой стандарт деловой вежливости в Турции."
+    ]
+  },
+  "reading": {
+    "title": "Xabardor iste’molchi qo‘llanmasi: kafolat huquqlari, xariddan voz kechish va samarali murojaat",
+    "titleRu": "Памятка осознанного потребителя: права по гарантии, отказ от покупки и эффективное обращение",
+    "passageTr": "Günlük hayatta internetten ya da mağazadan satın alınan bir ürün kusurlu çıktığında pek çok müşteri nereden başlayacağını bilemez. Oysa tüketici haklarını ve temel garanti kurallarını bilmek, yaşanabilecek mağduriyetleri en kısa sürede çözüme kavuşturmayı sağlar. Türkiye'de mesafeli satış sözleşmelerinde alıcıya, ürünü teslim aldığı günden itibaren on dört gün içinde herhangi bir gerekçe göstermeden cayma hakkı tanınmaktadır. Bu hakkı kullanabilmek için ürünün orijinal ambalajının zarar görmemiş olması ve kişisel bakım gibi hijyen kategorisindeki ürünlerde koruma bandının açılmamış bulunması gerekir.\n\nEğer cihaz kullanım sırasında arızalanırsa devreye garanti süresi ve garanti kapsamı girer. Yetkili satıcıdan alınan elektronik eşyalar genellikle en az iki yıl garantilidir. Arıza üretim hatasından kaynaklanıyorsa ürün yasal olarak ayıplı mal sayılır; bu durumda müşteri ücretsiz onarım, yenisiyle değişim ya da ücret iadesi seçeneklerinden birini talep edebilir. Üstelik kusurlu ürün gönderimlerinde kargo ücreti satıcı tarafından karşılanır ve tüketiciden hiçbir ek ücret istenmez. Buna karşın cihazın yere düşmesi, sıvı teması ya da kullanım kılavuzuna aykırı çalıştırılması sonucu oluşan hasarlar yetkili servis raporunda kullanıcı hatası olarak tespit edilebilir ve garanti kapsamı dışında kalabilir.\n\nSorunun hızla giderilmesi için müşteri hizmetleri veya çağrı merkezi ile kurulan iletişim de büyük önem taşır. Görüşme öncesinde fatura, kaşeli garanti belgesi, sipariş numarası ve cihazın seri numarası mutlaka hazır bulundurulmalıdır. Yetkili temsilciyle sakin ve saygılı bir üslupla konuşup sistemde resmî kayıt oluşturulduğundan emin olmak, ardından verilen başvuru numarasını saklamak gerekir. Böylece işlemin hangi aşamada olduğu düzenli bilgilendirme mesajlarıyla kolayca izlenebilir ve olası bir anlaşmazlıkta yapılan her adım belgelerle kanıtlanabilir.",
+    "question": {
+      "id": "q_tr_b1_26_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Qo‘llanmaga ko‘ra internetdan sotib olingan mahsulotda «cayma hakkı» (xariddan voz kechish huquqi) qanday shartlar bilan amal qiladi?",
+      "textRu": "При каких условиях, согласно памятке, действует право на отказ от интернет-покупки («cayma hakkı»)?",
+      "options": [
+        "Mahsulot olingan kundan boshlab o‘n to‘rt kun ichida sabab ko‘rsatmasdan qaytarish mumkin, ammo asl qadog‘i zararlanmagan va gigiyena tovarlarida himoya tasmasi ochilmagan bo‘lishi kerak",
+        "Faqat o‘ttiz kundan keyin va kargo to‘lovini xaridor ikki baravar to‘lagan taqdirdagina qaytarish mumkin",
+        "Xaridor albatta texnik servisdan foydalanuvchi xatosi haqida hisobot olib kelishi shart",
+        "Faqat do‘konning o‘zidan naqd pulga olingan oziq-ovqat mahsulotlariga nisbatan amal qiladi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Birinchi xatboshida 14 kun ichida sabab ko‘rsatmasdan «cayma hakkı» borligi, buning uchun «orijinal ambalajının zarar görmemiş olması» va gigiyena mahsulotlarida «koruma bandının açılmamış bulunması» kerakligi yozilgan.",
+      "explanationRu": "В первом абзаце указан срок 14 дней без объяснения причин, при условии сохранности оригинальной упаковки и нераспечатанной пломбы для гигиенических товаров.",
+      "explanations": [
+        "To‘g‘ri! 14 kun muddat, asl qadoq butunligi va gigiyena tovarlarida tasmaning ochilmaganligi matnda aniq ko‘rsatilgan.",
+        "Matnda muddat 30 kun emas, 14 kun deb yozilgan.",
+        "«cayma hakkı» uchun texnik servis hisoboti talab qilinmaydi.",
+        "Matnda aynan masofaviy savdo («mesafeli satış») haqida so‘z boradi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_26_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Ikkinchi xatboshiga ko‘ra qaysi holatda nosozlik «kullanıcı hatası» deb topilib, kafolat qamrovidan tashqarida qolishi mumkin?",
+        "textRu": "В каком случае, согласно второму абзацу, поломка может быть признана ошибкой пользователя («kullanıcı hatası») и остаться вне гарантии?",
+        "options": [
+          "Ishlab chiqarish nuqsoni bilan kelgan va qutisida zarari bo‘lmagan qurilmada",
+          "Qurilma yerga tushib ketganda, suyuqlik tekkanda yoki foydalanish qo‘llanmasiga zid ishlatilganda",
+          "Ikki yillik kafolat muddati ichida ehtiyot qism zavod braki tufayli ishdan chiqqanda",
+          "Kargo tashish paytida omborda qadoq shikastlanganda"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ikkinchi xatboshida «yere düşmesi, sıvı teması ya da kullanım kılavuzuna aykırı çalıştırılması sonucu oluşan hasarlar» foydalanuvchi xatosi deb baholanishi mumkinligi aytilgan.",
+        "explanationRu": "Во втором абзаце перечислены падение, попадание жидкости и нарушение инструкции эксплуатации как причины «kullanıcı hatası».",
+        "explanations": [
+          "Bu «üretim hatası» (zavod braki) bo‘lib, kafolat qamroviga kiradi.",
+          "To‘g‘ri! Yerga tushish, suyuqlik tegishi va qo‘llanmaga zid foydalanish matnda aniq sanalgan.",
+          "Zavod braki «ayıplı mal» hisoblanadi va bepul hal qilinadi.",
+          "Matnda bunday holat «kullanıcı hatası» sifatida ko‘rsatilmagan."
+        ]
+      },
+      {
+        "id": "q_tr_b1_26_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshiga ko‘ra mijozlar xizmati bilan muloqotda «başvuru numarası» ni saqlab qo‘yishning ikki asosiy foydasi nima?",
+        "textRu": "Каковы две главные причины сохранить номер обращения («başvuru numarası») согласно третьему абзацу?",
+        "options": [
+          "Keyingi xaridlarda chegirma olish va qo‘ng‘iroq markazida navbatsiz ulanish",
+          "Jarayon qaysi bosqichda ekanini xabarnomalar orqali kuzatish hamda nizo chiqqan taqdirda qilingan qadamlarni hujjat bilan isbotlash",
+          "Foydalanuvchi xatosini avtomatik ravishda zavod brakiga o‘zgartirish va kargo to‘lovini ikki hissa qaytarib olish",
+          "Kafolat muddatini ikki yildan besh yilga uzaytirish va shartnomani bekor qilish"
+        ],
+        "correctIndex": 1,
+        "explanation": "Uchinchi xatboshi yakunida «işlemin hangi aşamada olduğu düzenli bilgilendirme mesajlarıyla kolayca izlenebilir ve olası bir anlaşmazlıkta yapılan her adım belgelerle kanıtlanabilir» deyilgan.",
+        "explanationRu": "В конце третьего абзаца указано: это позволяет отслеживать этап обработки по уведомлениям и документально подтвердить все шаги в случае спора.",
+        "explanations": [
+          "Chegirma yoki navbatsiz ulanish haqida matnda gapirilmagan.",
+          "To‘g‘ri! Jarayonni kuzatish va ehtimoliy nizoda hujjatli isbotga ega bo‘lish aynan oxirgi gapda berilgan.",
+          "Murojaat raqami foydalanuvchi xatosini bekor qilmaydi.",
+          "Kafolat muddatini uzaytirish haqida matnda ma’lumot yo‘q."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_26_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni to‘g‘ri rasmiy turkcha tartibda joylashtiring («Iltimos, meni texnik yordam bo‘limiga ulab bera olasizmi?»):",
+      "textRu": "Расставьте слова в правильном официальном порядке («Не могли бы вы соединить меня с отделом технической поддержки?»):",
+      "orderedTokens": [
+        "Rica",
+        "etsem",
+        "beni",
+        "teknik",
+        "destek",
+        "birimine",
+        "bağlayabilir",
+        "misiniz"
+      ],
+      "acceptedAnswers": [
+        "Rica etsem beni teknik destek birimine bağlayabilir misiniz",
+        "Rica etsem beni teknik destek birimine bağlayabilir misiniz?"
+      ],
+      "explanation": "«Rica etsem» (muloyim kirish) + «beni» (tushum to‘ldiruvchisi) + «teknik destek birimine» (jo‘nalish kelishigi) + «bağlayabilir misiniz» (rasmiy iltimos kesimi).",
+      "explanationRu": "Вежливый зачин («Rica etsem»), дополнение («beni»), направление («teknik destek birimine») и вежливое сказуемое («bağlayabilir misiniz»).",
+      "wrongFeedback": "Gapni «Rica etsem beni...» deb boshlang va «...birimine bağlayabilir misiniz» bilan tugating.",
+      "wrongFeedbackRu": "Начните фразу с «Rica etsem beni...» и завершите её словами «...birimine bağlayabilir misiniz»."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_26_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 100,
+      "text": "Onlayn do‘kondan sotib olgan elektron qurilmangiz (noutbuk, qahva mashinasi yoki quloqchin) ishlab chiqarish nuqsoni bilan chiqqani sababli mijozlar xizmatiga kamida 100 so‘zlik rasmiy murojaat xati (e-posta) yozing. Xatda buyurtma va seriya raqamini, kafolat hujjati hamda asl qadoq saqlanganini, nuqson foydalanuvchi xatosi emasligini, almashtirish yoki pulni qaytarish talabingizni hamda murojaat raqami va qayta bog‘lanish so‘rovingizni rasmiy va muloyim B1 uslubida bayon qiling.",
+      "textRu": "Напишите официальное обращение (e-mail) в службу поддержки не короче 100 слов на турецком по поводу электронного устройства, пришедшего с производственным браком. Укажите номер заказа и серийный номер, наличие гарантийного талона и оригинальной упаковки, объясните, почему это не ошибка пользователя, сформулируйте требование обмена или возврата средств, запросите номер обращения и обратную связь в вежливом стиле B1.",
+      "contextSnippet": "Yordamchi qoliplar: Sayın Yetkili, ... sipariş numaralı ürünüm ... | Fatura ve garanti belgesi ekte ... | Ayıplı mal kapsamında ... talep ediyorum. | Başvuru numarasını ve işlem süresini ... | İlginiz için teşekkür ederim.",
+      "sampleResponse": "Sayın Yetkili, 12 Mayıs tarihinde çevrim içi mağazanızdan satın aldığım 734190 sipariş numaralı kahve makinesi dün tarafıma teslim edilmiştir. Ürünü kullanım kılavuzundaki talimatlara uygun biçimde ilk kez çalıştırdığımda ısıtma bölümünün hiç devreye girmediğini tespit ettim. Kargoyu teslim alırken pakette herhangi bir dış hasar bulunmadığını kontrol etmiştim; dolayısıyla yaşanan arızanın kullanıcı hatası değil, açık bir üretim hatası olduğunu düşünüyorum. Cihazın orijinal ambalajı, tüm parçaları, faturası ve kaşeli garanti belgesi eksiksiz olarak elimde mevcuttur ve seri numarası KM-5582 şeklindedir. İki yıllık garanti kapsamı ve tüketici haklarım doğrultusunda kusurlu ürünün yetkili servis tarafından incelenmesini, kargo ücreti ve ek ücret yansıtılmadan yenisiyle değişimini, stokta yoksa ücret iadesini talep ediyorum. Sistemde kayıt oluşturulduktan sonra başvuru numarasını ve işlem süresini e-posta ile bildirerek en kısa sürede geri dönüş yaparsanız çok memnun olurum. İlginiz için teşekkür ederim, iyi çalışmalar dilerim.",
+      "rubricCriteria": [
+        {
+          "id": "b1_26_w_c1",
+          "labelUz": "Murojaat xati kamida 100 ta tabiiy turkcha so‘zdan iborat bo‘lib, rasmiy murojaat («Sayın Yetkili») va yakun («İlginiz için teşekkür ederim») bilan to‘liq tuzilgan",
+          "labelRu": "Письмо содержит минимум 100 турецких слов и оформлено с официальным обращением («Sayın Yetkili») и прощанием («İlginiz için teşekkür ederim»)"
+        },
+        {
+          "id": "b1_26_w_c2",
+          "labelUz": "Buyurtma raqami, seriya raqami, kafolat taloni («garanti belgesi») va asl qadoq («orijinal ambalaj») aniq hujjatlashtirilgan",
+          "labelRu": "Чётко указаны номер заказа, серийный номер, наличие «garanti belgesi» и оригинальной упаковки"
+        },
+        {
+          "id": "b1_26_w_c3",
+          "labelUz": "«üretim hatası» vs «kullanıcı hatası», «garanti kapsamı», «değişim / ücret iadesi», «ek ücret / kargo ücreti» kabi B1 xizmat atamalari o‘rinli qo‘llangan",
+          "labelRu": "Грамотно использованы термины сервиса («üretim hatası», «kullanıcı hatası», «garanti kapsamı», «değişim / ücret iadesi», «kargo ücreti»)"
+        },
+        {
+          "id": "b1_26_w_c4",
+          "labelUz": "Qo‘pol buyruqlarsiz, majhul nisbat (-ilmiştir/-ulması) va rasmiy iltimos qoliplari («talep ediyorum», «yaparsanız memnun olurum») to‘g‘ri ishlatilgan",
+          "labelRu": "Соблюдён вежливый деловой стиль без грубых императивов, верно употреблены страдательный залог и формулы запроса"
+        }
+      ],
+      "explanation": "Namunaviy xatda barcha identifikatsiya ma’lumotlari, kafolat dalillari, majhul nisbatli rasmiy tuzilmalar hamda muloyim murojaat odobi mukammal jamlangan.",
+      "explanationRu": "В образце письма указаны все идентификационные данные, аргументы по гарантии, корректный страдательный залог и деловой этикет."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_26_trap",
+      "skillDomain": "speaking",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek xaridor mijozlar xizmatiga qo‘ng‘iroq qilganda «kafolat belgisi» so‘zini to‘g‘ridan-to‘g‘ri tarjima qildi va telefonda «bering» deya qo‘pol buyruq ishlatdi. Eng to‘g‘ri va rasmiy turkcha gapni tanlang:",
+      "textRu": "Покупатель при звонке в поддержку буквально перевёл «garanti işareti» и использовал грубую кальку «yetkiliye verin». Выберите самый грамотный и вежливый турецкий вариант:",
+      "sentenceWithError": "Sipariş ettiğim cihaz bozuk geldi, garanti işaretini gönderdim; beni hemen yetkiliye verin.",
+      "options": [
+        "Sipariş ettiğim cihaz kusurlu geldi, garanti belgesini ilettim; rica etsem beni yetkiliye bağlayabilir misiniz?",
+        "Sipariş ettiğim cihaz kusurlu geldi, garanti işaretini ilettim; beni hemen yetkiliye bağlayın.",
+        "Sipariş ettiğim cihaz ayıplı geldi, garanti belgesini yolladım; bana hemen yetkiliyi verin.",
+        "Sipariş ettiğim cihaz hasarlı geldi, garanti simgesini gönderdim; yetkiliye verebilir misiniz?"
+      ],
+      "correctIndex": 0,
+      "explanation": "«kafolat hujjati» — «garanti belgesi» («işaret/simge» emas!), telefonda boshqa bo‘limga ulash esa «bağlamak» fe’li bilan rasmiy iltimosda aytiladi: «rica etsem beni yetkiliye bağlayabilir misiniz?».",
+      "explanationRu": "Гарантийный талон — «garanti belgesi» (не «işaret/simge»), а переключение по телефону — глагол «bağlamak» в вежливой форме «bağlayabilir misiniz?».",
+      "explanations": [
+        "To‘g‘ri! «garanti belgesi», «bağlamak» va muloyim «rica etsem ... bağlayabilir misiniz?» to‘liq rasmiy me’yorga mos.",
+        "«garanti işareti» soxta do‘st xatosi saqlanib qolgan va «bağlayın» buyrug‘i qo‘pol.",
+        "«yetkiliyi verin» o‘zbekcha «xodimni bering» kalkasi bo‘lib, turk tilida noto‘g‘ri.",
+        "«garanti simgesi» ham, «yetkiliye verebilir misiniz» ham turk tilida tabiiy emas."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_26_001",
+      "lemma": "müşteri",
+      "pos": "isim",
+      "uz": "mijoz, xaridor",
+      "ru": "клиент, покупатель",
+      "exampleTr": "Mağaza çalışanları her müşterinin sorununu sabırla dinleyip en kısa sürede çözüm sunmaya özen gösteriyor.",
+      "exampleUz": "Do‘kon xodimlari har bir mijozning muammosini sabr bilan tinglab eng qisqa muddatda yechim taklif qilishga harakat qiladi.",
+      "exampleRu": "Сотрудники магазина стараются терпеливо выслушать проблему каждого клиента и предложить решение в кратчайшие сроки.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_002",
+      "lemma": "müşteri hizmetleri",
+      "pos": "tamlama",
+      "uz": "mijozlarga xizmat ko‘rsatish markazi",
+      "ru": "служба поддержки клиентов",
+      "exampleTr": "Sipariş ettiğim bilgisayar hatalı gelince hemen müşteri hizmetlerini arayıp değişim talebinde bulundum.",
+      "exampleUz": "Buyurtma qilgan kompyuterim nuqsonli kelgach, darhol mijozlarga xizmat ko‘rsatish markaziga qo‘ng‘iroq qilib almashtirishni so‘radim.",
+      "exampleRu": "Когда заказанный мной компьютер пришёл с браком, я сразу позвонил в службу поддержки клиентов и запросил обмен.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_003",
+      "lemma": "çağrı merkezi",
+      "pos": "tamlama",
+      "uz": "qo‘ng‘iroq markazi, koll-markaz",
+      "ru": "колл-центр",
+      "exampleTr": "Bankanın çağrı merkezi hafta içi ve hafta sonu yirmi dört saat boyunca aralıksız destek sağlıyor.",
+      "exampleUz": "Bankning qo‘ng‘iroq markazi ish kunlari ham, dam olish kunlari ham yigirma to‘rt soat uzluksiz yordam ko‘rsatadi.",
+      "exampleRu": "Колл-центр банка круглосуточно оказывает поддержку как в будние дни, так и по выходным.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_004",
+      "lemma": "temsilci",
+      "pos": "isim",
+      "uz": "vakil, xizmat operatori",
+      "ru": "представитель, оператор поддержки",
+      "exampleTr": "Telefondaki temsilci önce kimlik bilgilerimi doğruladı, ardından iade sürecini adım adım anlattı.",
+      "exampleUz": "Telefondagi vakil avval shaxsiy ma’lumotlarimni tasdiqladi, so‘ngra qaytarish jarayonini bosqichma-bosqich tushuntirdi.",
+      "exampleRu": "Оператор на линии сначала подтвердил мои личные данные, а затем пошагово объяснил процедуру возврата.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_005",
+      "lemma": "yetkili",
+      "pos": "isim",
+      "uz": "mas’ul xodim, vakolatli shaxs",
+      "ru": "уполномоченное лицо, ответственный сотрудник",
+      "exampleTr": "Şikâyetim standart prosedürle çözülemeyince görüşme teknik ekipten bir yetkiliye aktarıldı.",
+      "exampleUz": "Shikoyatim odatiy tartibda hal bo‘lmagach, suhbat texnik guruhdagi mas’ul xodimga o‘tkazildi.",
+      "exampleRu": "Когда мою жалобу не удалось решить по стандартной процедуре, разговор перевели на ответственного сотрудника технической службы.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_006",
+      "lemma": "garanti",
+      "pos": "isim",
+      "uz": "kafolat",
+      "ru": "гарантия",
+      "exampleTr": "Bu kahve makinesini yetkili mağazadan aldığım için iki yıl boyunca ücretsiz servis garantisi bulunuyor.",
+      "exampleUz": "Ushbu qahva mashinasini rasmiy do‘kondan sotib olganim uchun ikki yil davomida bepul servis kafolati mavjud.",
+      "exampleRu": "Поскольку я купил эту кофемашину в официальном магазине, на неё действует двухлетняя гарантия бесплатного обслуживания.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_007",
+      "lemma": "garanti belgesi",
+      "pos": "tamlama",
+      "uz": "kafolat taloni, kafolat hujjati",
+      "ru": "гарантийный талон",
+      "exampleTr": "Cihazı teknik servise teslim ederken fatura ile birlikte kaşeli garanti belgesini de yanınızda getirmelisiniz.",
+      "exampleUz": "Qurilmani texnik servisga topshirayotganda hisob-faktura bilan birga muhrlangan kafolat talonini ham olib kelishingiz kerak.",
+      "exampleRu": "Сдавая устройство в технический сервис, необходимо принести вместе с чеком и гарантийный талон с печатью.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_008",
+      "lemma": "garanti süresi",
+      "pos": "tamlama",
+      "uz": "kafolat muddati",
+      "ru": "гарантийный срок",
+      "exampleTr": "Telefonun ekranındaki arıza garanti süresi dolmadan ortaya çıktığı için onarım ücretsiz yapıldı.",
+      "exampleUz": "Telefon ekranidagi nosozlik kafolat muddati tugamasidan oldin yuzaga kelgani uchun ta’mirlash bepul bajarildi.",
+      "exampleRu": "Поскольку неисправность экрана телефона возникла до истечения гарантийного срока, ремонт выполнили бесплатно.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_009",
+      "lemma": "garanti kapsamı",
+      "pos": "tamlama",
+      "uz": "kafolat qamrovi, kafolat shartlari doirasi",
+      "ru": "гарантийное покрытие, условия гарантии",
+      "exampleTr": "Sıvı teması sonucu oluşan arızaların garanti kapsamı dışında kaldığı kullanım kılavuzunda açıkça belirtiliyor.",
+      "exampleUz": "Suyuqlik tegishi natijasida yuzaga kelgan nosozliklar kafolat qamroviga kirmasligi qo‘llanmada aniq ko‘rsatilgan.",
+      "exampleRu": "В руководстве пользователя чётко указано, что поломки из-за попадания жидкости не входят в гарантийное покрытие.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_010",
+      "lemma": "iade",
+      "pos": "isim",
+      "uz": "qaytarish (tovar yoki pulni)",
+      "ru": "возврат (товара или денег)",
+      "exampleTr": "İnternetten alınan ürünlerde on dört gün içinde herhangi bir gerekçe göstermeden iade hakkı tanınır.",
+      "exampleUz": "Internetdan olingan mahsulotlarda o‘n to‘rt kun ichida sabab ko‘rsatmasdan qaytarish huquqi beriladi.",
+      "exampleRu": "На товары, купленные в интернете, предоставляется право возврата в течение четырнадцати дней без объяснения причин.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_011",
+      "lemma": "iade etmek",
+      "pos": "fiil",
+      "uz": "qaytarmoq (do‘konga yoki egasiga)",
+      "ru": "возвращать (товар, деньги)",
+      "exampleTr": "Gömleğin bedeni küçük geldiği için etiketini koparmadan ertesi gün mağazaya iade ettim.",
+      "exampleUz": "Ko‘ylakning o‘lchami kichik kelgani uchun yorlig‘ini uzmasdan ertasi kuni do‘konga qaytardim.",
+      "exampleRu": "Поскольку рубашка оказалась мала, на следующий день я вернул её в магазин, не срезая бирку.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_012",
+      "lemma": "ücret iadesi",
+      "pos": "tamlama",
+      "uz": "pulni qaytarib berish",
+      "ru": "возврат денежных средств",
+      "exampleTr": "İptal edilen konser biletinin ücret iadesi üç iş günü içinde kredi kartıma eksiksiz yatırıldı.",
+      "exampleUz": "Bekor qilingan konsert chiptasining puli uch ish kuni ichida kredit kartamga to‘liq qaytarildi.",
+      "exampleRu": "Возврат средств за отменённый билет на концерт поступил на мою кредитную карту в полном объёме за три рабочих дня.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_013",
+      "lemma": "değişim",
+      "pos": "isim",
+      "uz": "almashtirish (boshqa tovarga)",
+      "ru": "обмен (товара)",
+      "exampleTr": "Aynı modelin sağlam bir örneği stokta bulunduğu için para iadesi yerine değişim talep ettim.",
+      "exampleUz": "Xuddi shu modelning nuqsonsiz nusxasi omborda borligi uchun pulni qaytarish o‘rniga almashtirishni so‘radim.",
+      "exampleRu": "Поскольку исправный экземпляр этой же модели был на складе, вместо возврата денег я попросил об обмене.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_014",
+      "lemma": "ürün",
+      "pos": "isim",
+      "uz": "mahsulot, tovar",
+      "ru": "товар, продукт, изделие",
+      "exampleTr": "Kargoyu teslim alırken paketi görevlinin yanında açıp ürünün sağlam olduğunu kontrol etmek gerekir.",
+      "exampleUz": "Jo‘natmani qabul qilayotganda qutini xodim yonida ochib mahsulot butun ekanini tekshirish kerak.",
+      "exampleRu": "Получая посылку, нужно вскрыть упаковку в присутствии курьера и проверить целостность товара.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_015",
+      "lemma": "ayıplı mal",
+      "pos": "tamlama",
+      "uz": "nuqsonli tovar, brakka chiqqan mol",
+      "ru": "товар ненадлежащего качества, бракованный товар",
+      "exampleTr": "Tüketici kanununa göre ayıplı mal satın alan kişi ücretsiz onarım veya yenisiyle değişim isteyebilir.",
+      "exampleUz": "Iste’molchilar qonuniga ko‘ra nuqsonli tovar sotib olgan shaxs bepul ta’mirlash yoki yangisiga almashtirishni talab qilishi mumkin.",
+      "exampleRu": "По закону о защите прав потребителей покупатель бракованного товара может потребовать бесплатный ремонт или замену на новый.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_016",
+      "lemma": "kusurlu",
+      "pos": "sıfat",
+      "uz": "nuqsonli, aybli, brak",
+      "ru": "дефектный, с изъяном, бракованный",
+      "exampleTr": "Kutusunu açtığımda kulaklığın sağ tarafının çalışmadığını fark ettim ve kusurlu ürünü hemen bildirdim.",
+      "exampleUz": "Qutisini ochganimda quloqchinning o‘ng tomoni ishlamayotganini sezdim va nuqsonli mahsulot haqida darhol xabar berdim.",
+      "exampleRu": "Открыв коробку, я заметил, что правый наушник не работает, и сразу сообщил о дефектном товаре.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_017",
+      "lemma": "hasarlı",
+      "pos": "sıfat",
+      "uz": "shikastlangan, lat yegan",
+      "ru": "повреждённый",
+      "exampleTr": "Taşıma sırasında köşesi kırılan hasarlı paketi teslim almadan kargo görevlisine tutanak tutturdum.",
+      "exampleUz": "Tashish paytida burchagi singan shikastlangan qutini qabul qilmasdan kuryerga dalolatnoma tuzdirdim.",
+      "exampleRu": "Не принимая повреждённую посылку со сломанным при перевозке углом, я попросил курьера составить акт.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_018",
+      "lemma": "hasar",
+      "pos": "isim",
+      "uz": "shikast, zarar, nuqson",
+      "ru": "повреждение, ущерб",
+      "exampleTr": "Cihazın dış yüzeyinde herhangi bir çizik veya fiziksel hasar bulunmadığı servis formuna işlendi.",
+      "exampleUz": "Qurilmaning tashqi yuzasida hech qanday tirnalish yoki jismoniy shikast yo‘qligi servis blankiga yozib qo‘yildi.",
+      "exampleRu": "В бланке сервиса зафиксировали, что на внешней поверхности устройства нет царапин и физических повреждений.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_019",
+      "lemma": "onarım",
+      "pos": "isim",
+      "uz": "ta’mirlash, tuzatish",
+      "ru": "ремонт, починка",
+      "exampleTr": "Yetkili servis cihazın onarım sürecinin en fazla on iş günü süreceğini mesajla bildirdi.",
+      "exampleUz": "Rasmiy servis qurilmani ta’mirlash jarayoni ko‘pi bilan o‘n ish kuni davom etishini xabar orqali ma’lum qildi.",
+      "exampleRu": "Авторизованный сервис сообщил в сообщении, что ремонт устройства займёт не более десяти рабочих дней.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_020",
+      "lemma": "onarmak",
+      "pos": "fiil",
+      "uz": "ta’mirlamoq, tuzatmoq",
+      "ru": "чинить, ремонтировать",
+      "exampleTr": "Teknisyen arızalı güç kartını aynı gün içinde onarıp cihazı test ettikten sonra bana teslim etti.",
+      "exampleUz": "Texnik nosoz quvvat platasini o‘sha kunning o‘zida ta’mirlab qurilmani sinovdan o‘tkazgach menga topshirdi.",
+      "exampleRu": "Мастер в тот же день починил неисправную плату питания, проверил устройство и выдал его мне.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_021",
+      "lemma": "yetkili servis",
+      "pos": "tamlama",
+      "uz": "rasmiy servis markazi",
+      "ru": "авторизованный сервисный центр",
+      "exampleTr": "Garantinin bozulmaması için cihazı sıradan bir tamirciye değil, mutlaka markanın yetkili servisine götürmelisin.",
+      "exampleUz": "Kafolat bekor bo‘lmasligi uchun qurilmani oddiy ustaga emas, albatta brendning rasmiy servis markaziga olib borishing kerak.",
+      "exampleRu": "Чтобы не потерять гарантию, нужно отнести устройство не в обычную мастерскую, а в авторизованный сервисный центр марки.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_022",
+      "lemma": "yedek parça",
+      "pos": "tamlama",
+      "uz": "ehtiyot qism",
+      "ru": "запасная часть, запчасть",
+      "exampleTr": "Gerekli yedek parça merkez depodan sipariş edildiği için teslimat süresi iki gün uzadı.",
+      "exampleUz": "Kerakli ehtiyot qism markaziy ombordan buyurtma qilingani uchun topshirish muddati ikki kunga cho‘zildi.",
+      "exampleRu": "Поскольку нужную запчасть заказали с центрального склада, срок выдачи продлился на два дня.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_023",
+      "lemma": "kullanım kılavuzu",
+      "pos": "tamlama",
+      "uz": "foydalanish qo‘llanmasi",
+      "ru": "руководство пользователя, инструкция",
+      "exampleTr": "Yeni çamaşır makinesini ilk kez çalıştırmadan önce kullanım kılavuzundaki güvenlik uyarılarını dikkatle okudum.",
+      "exampleUz": "Yangi kir yuvish mashinasini ilk bor yoqishdan oldin foydalanish qo‘llanmasidagi xavfsizlik ogohlantirishlarini diqqat bilan o‘qidim.",
+      "exampleRu": "Перед первым запуском новой стиральной машины я внимательно прочитал меры безопасности в руководстве пользователя.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_024",
+      "lemma": "seri numarası",
+      "pos": "tamlama",
+      "uz": "seriya raqami",
+      "ru": "серийный номер",
+      "exampleTr": "Temsilci garanti kaydını sistemden sorgulayabilmek için bilgisayarın altındaki seri numarasını okumamı istedi.",
+      "exampleUz": "Vakil kafolat yozuvini tizimdan tekshira olish uchun kompyuter ostidagi seriya raqamini o‘qib berishimni so‘radi.",
+      "exampleRu": "Оператор попросил меня продиктовать серийный номер на нижней панели компьютера, чтобы проверить гарантию в системе.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_025",
+      "lemma": "sipariş numarası",
+      "pos": "tamlama",
+      "uz": "buyurtma raqami",
+      "ru": "номер заказа",
+      "exampleTr": "E-posta ile başvuru yaparken sipariş numarasını konu satırına yazarsanız yanıt çok daha hızlı gelir.",
+      "exampleUz": "Elektron pochta orqali murojaat qilayotganda buyurtma raqamini mavzu qatoriga yozsangiz, javob ancha tez keladi.",
+      "exampleRu": "Если при обращении по электронной почте указать номер заказа в теме письма, ответ придёт гораздо быстрее.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_026",
+      "lemma": "kayıt oluşturmak",
+      "pos": "fiil",
+      "uz": "murojaatni ro‘yxatga olmoq, ariza ochmoq",
+      "ru": "создавать заявку, регистрировать обращение",
+      "exampleTr": "İnternet kesintisi bir saatten fazla sürünce çağrı merkezini arayıp arıza için destek kaydı oluşturdum.",
+      "exampleUz": "Internet uzilishi bir soatdan ortiq davom etgach, qo‘ng‘iroq markaziga telefon qilib nosozlik bo‘yicha murojaat ro‘yxatga oldirdim.",
+      "exampleRu": "Когда сбой интернета продлился больше часа, я позвонил в колл-центр и создал заявку на устранение неполадки.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_027",
+      "lemma": "talep",
+      "pos": "isim",
+      "uz": "talab, so‘rov, murojaat",
+      "ru": "запрос, требование, заявка",
+      "exampleTr": "Adres değişikliği talebiniz sistemimize kaydedildi ve yeni teslimat bilgisi kargo firmasına iletildi.",
+      "exampleUz": "Manzilni o‘zgartirish so‘rovingiz tizimimizga kiritildi va yangi yetkazib berish ma’lumoti kargo kompaniyasiga yuborildi.",
+      "exampleRu": "Ваш запрос на изменение адреса зарегистрирован в системе, а новые данные доставки переданы курьерской службе.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_028",
+      "lemma": "başvuru numarası",
+      "pos": "tamlama",
+      "uz": "murojaat raqami, ariza raqami",
+      "ru": "номер обращения, номер заявки",
+      "exampleTr": "Görüşmenin sonunda verilen başvuru numarasını saklarsanız dosyanızın durumunu internetten kolayca izleyebilirsiniz.",
+      "exampleUz": "Suhbat oxirida berilgan murojaat raqamini saqlab qo‘ysangiz, arizangiz holatini internetdan oson kuzatishingiz mumkin.",
+      "exampleRu": "Если сохранить номер обращения, выданный в конце разговора, вы сможете легко отслеживать статус заявки онлайн.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_029",
+      "lemma": "tüketici",
+      "pos": "isim",
+      "uz": "iste’molchi",
+      "ru": "потребитель",
+      "exampleTr": "Bilinçli bir tüketici alışveriş yapmadan önce garanti koşullarını ve iade politikasını mutlaka kontrol eder.",
+      "exampleUz": "Xabardor iste’molchi xarid qilishdan oldin kafolat shartlari va qaytarish tartibini albatta tekshiradi.",
+      "exampleRu": "Осознанный потребитель перед покупкой обязательно проверяет условия гарантии и правила возврата.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_030",
+      "lemma": "tüketici hakkı",
+      "pos": "tamlama",
+      "uz": "iste’molchi huquqi",
+      "ru": "право потребителя",
+      "exampleTr": "Mağaza haklı iade isteğimi reddedince tüketici hakkımı aramak için resmî kurula çevrim içi başvuru yaptım.",
+      "exampleUz": "Do‘kon qonuniy qaytarish talabimni rad etgach, iste’molchi huquqimni himoya qilish uchun rasmiy hay’atga onlayn murojaat qildim.",
+      "exampleRu": "Когда магазин отклонил мой законный запрос на возврат, я подал онлайн-жалобу в официальную комиссию для защиты прав потребителей.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_031",
+      "lemma": "sözleşme",
+      "pos": "isim",
+      "uz": "shartnoma, kelishuv",
+      "ru": "договор, контракт",
+      "exampleTr": "İnternet abonelik sözleşmesini yenilemeden önce aylık tarife ve iptal koşullarını ayrıntılı sordum.",
+      "exampleUz": "Internet obuna shartnomasini yangilashdan oldin oylik tarif va bekor qilish shartlarini batafsil so‘radim.",
+      "exampleRu": "Перед продлением договора на интернет-подписку я подробно уточнил ежемесячный тариф и условия расторжения.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_032",
+      "lemma": "cayma hakkı",
+      "pos": "tamlama",
+      "uz": "xariddan voz kechish huquqi",
+      "ru": "право на отказ от покупки (договора)",
+      "exampleTr": "Mesafeli satışlarda alıcı yasal cayma hakkını kullanarak ürünü iki hafta içinde koşulsuz geri gönderebilir.",
+      "exampleUz": "Masofaviy savdoda xaridor qonuniy voz kechish huquqidan foydalanib tovarni ikki hafta ichida shartsiz qaytarib yuborishi mumkin.",
+      "exampleRu": "При дистанционной покупке покупатель может воспользоваться законным правом на отказ и вернуть товар в течение двух недель без условий.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_033",
+      "lemma": "taahhüt",
+      "pos": "isim",
+      "uz": "majburiyat, uzoq muddatli shartnoma sharti",
+      "ru": "обязательство (по контракту)",
+      "exampleTr": "On iki aylık taahhüt süresi dolduğu için ek bir ücret ödemeden başka bir operatöre geçebildim.",
+      "exampleUz": "O‘n ikki oylik shartnoma majburiyati muddati tugagani uchun qo‘shimcha to‘lovsiz boshqa operatorga o‘ta oldim.",
+      "exampleRu": "Поскольку двенадцатимесячный срок обязательства по контракту истёк, я смог перейти к другому оператору без дополнительной платы.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_034",
+      "lemma": "süreç",
+      "pos": "isim",
+      "uz": "jarayon",
+      "ru": "процесс, процедура",
+      "exampleTr": "Belgeleri eksiksiz yüklediğimiz için sigorta inceleme süreci beklediğimizden çok daha kısa sürdü.",
+      "exampleUz": "Hujjatlarni to‘liq yuklaganimiz uchun sug‘urta tekshiruvi jarayoni kutganimizdan ancha qisqa davom etdi.",
+      "exampleRu": "Поскольку мы загрузили полный комплект документов, процесс проверки по страховке занял гораздо меньше времени, чем ожидалось.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_035",
+      "lemma": "işlem",
+      "pos": "isim",
+      "uz": "operatsiya, amal, rasmiylashtirish",
+      "ru": "операция, транзакция, оформление",
+      "exampleTr": "Sistemdeki kısa bakım nedeniyle çevrim içi fatura ödeme işlemi on dakika sonra yeniden açıldı.",
+      "exampleUz": "Tizimdagi qisqa texnik ishlar sababli onlayn to‘lov operatsiyasi o‘n daqiqadan so‘ng qayta ochildi.",
+      "exampleRu": "Из-за краткого технического обслуживания операция онлайн-оплаты счёта вновь стала доступна через десять минут.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_036",
+      "lemma": "işlem süresi",
+      "pos": "tamlama",
+      "uz": "ko‘rib chiqish / bajarish muddati",
+      "ru": "срок обработки",
+      "exampleTr": "Resmî dilekçelerin ortalama işlem süresi yedi iş günü olarak internet sayfasında ilan edilmiştir.",
+      "exampleUz": "Rasmiy arizalarni ko‘rib chiqishning o‘rtacha muddati yetti ish kuni deb veb-sahifada e’lon qilingan.",
+      "exampleRu": "На сайте указано, что средний срок обработки официальных заявлений составляет семь рабочих дней.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_037",
+      "lemma": "bağlamak",
+      "pos": "fiil",
+      "uz": "(telefonda) bog‘lamoq, boshqa bo‘limga ulamoq",
+      "ru": "соединять, переключать (по телефону)",
+      "exampleTr": "Fatura itirazımı anlattıktan sonra santral görevlisi görüşmemizi hemen muhasebe bölümüne bağladı.",
+      "exampleUz": "Hisob-faktura bo‘yicha e’tirozimni aytganimdan so‘ng operator suhbatimizni darhol buxgalteriya bo‘limiga uladi.",
+      "exampleRu": "После того как я объяснил претензию по счёту, оператор сразу переключил наш разговор на бухгалтерию.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_038",
+      "lemma": "hat",
+      "pos": "isim",
+      "uz": "aloqa liniyasi, telefon raqami/tarmog‘i",
+      "ru": "линия связи, телефонный номер",
+      "exampleTr": "Öğle saatlerinde bütün hatlar yoğun olduğu için destek hattına bağlanmak beş dakika sürdü.",
+      "exampleUz": "Tushlik soatlarida barcha liniyalar band bo‘lgani uchun yordam xizmatiga ulanish besh daqiqa vaqt oldi.",
+      "exampleRu": "В обеденное время все линии были заняты, поэтому соединение со службой поддержки заняло пять минут.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_039",
+      "lemma": "meşgul çalmak",
+      "pos": "fiil",
+      "uz": "band chiqmoq (telefon liniyasi)",
+      "ru": "давать короткие гудки, быть занятым (о линии)",
+      "exampleTr": "Sabah iki kez servisi aradım ama hat sürekli meşgul çaldığı için mesaj bırakmayı tercih ettim.",
+      "exampleUz": "Ertalab servisga ikki marta qo‘ng‘iroq qildim, ammo liniya tinmay band chiqqani uchun xabar qoldirishni ma’qul ko‘rdim.",
+      "exampleRu": "Утром я дважды звонил в сервис, но линия постоянно была занята, поэтому я предпочёл оставить сообщение.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_040",
+      "lemma": "geri dönüş",
+      "pos": "tamlama",
+      "uz": "qayta bog‘lanish, javob xabari",
+      "ru": "обратная связь, ответный звонок",
+      "exampleTr": "Müşteri temsilcisi başvurumu kaydettikten sonra en geç yarın öğlene kadar geri dönüş yapılacağını söyledi.",
+      "exampleUz": "Mijozlar vakili arizamni ro‘yxatga olgach, eng kechi ertaga tushgacha qayta bog‘lanishlarini aytdi.",
+      "exampleRu": "Зарегистрировав мою заявку, оператор сказал, что обратная связь поступит не позднее завтрашнего полудня.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_041",
+      "lemma": "bilgilendirmek",
+      "pos": "fiil",
+      "uz": "xabardor qilmoq, ma’lumot bermoq",
+      "ru": "информировать, уведомлять",
+      "exampleTr": "Teslimat saatinde bir değişiklik olursa bizi önceden kısa mesajla bilgilendirmenizi rica ediyoruz.",
+      "exampleUz": "Yetkazib berish vaqtida biror o‘zgarish bo‘lsa, bizni oldindan qisqa xabar orqali xabardor qilishingizni so‘raymiz.",
+      "exampleRu": "Просим заранее уведомить нас по СМС, если во времени доставки произойдут какие-либо изменения.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_042",
+      "lemma": "bilgilendirme",
+      "pos": "isim",
+      "uz": "xabarnoma, ma’lumot berish",
+      "ru": "информирование, уведомление",
+      "exampleTr": "Şirketin düzenli bilgilendirme mesajları sayesinde kargomun hangi şubede olduğunu anlık takip edebildim.",
+      "exampleUz": "Kompaniyaning muntazam xabarnomalari tufayli jo‘natmam qaysi filialda ekanini darhol kuzatib bordim.",
+      "exampleRu": "Благодаря регулярным уведомлениям компании я смог в реальном времени отслеживать, в каком отделении находится посылка.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_043",
+      "lemma": "memnuniyet",
+      "pos": "isim",
+      "uz": "mamnuniyat, qoniqish",
+      "ru": "удовлетворённость, довольство",
+      "exampleTr": "Görüşme bittikten sonra sunulan hizmetten duyduğum memnuniyeti beş puan vererek ankette belirttim.",
+      "exampleUz": "Suhbat tugaganidan keyin ko‘rsatilgan xizmatdan mamnunligimni besh ball qo‘yib so‘rovnomada bildirdim.",
+      "exampleRu": "После завершения разговора я отметил свою удовлетворённость обслуживанием в опросе, поставив пять баллов.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_044",
+      "lemma": "memnuniyetsizlik",
+      "pos": "isim",
+      "uz": "norozilik, qoniqmaslik",
+      "ru": "недовольство, неудовлетворённость",
+      "exampleTr": "Geciken teslimatlar yüzünden artan müşteri memnuniyetsizliğini gidermek için firma yeni bir lojistik planı hazırladı.",
+      "exampleUz": "Kechikkan yetkazib berishlar sababli ortgan mijozlar noroziligini bartaraf etish uchun firma yangi logistika rejasi tuzdi.",
+      "exampleRu": "Чтобы устранить растущее недовольство клиентов из-за задержек доставки, фирма разработала новый логистический план.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_045",
+      "lemma": "mağduriyet",
+      "pos": "isim",
+      "uz": "jabrlanish, noqulay ahvolga tushish",
+      "ru": "ущемление прав, причинённое неудобство или ущерб",
+      "exampleTr": "Yaşadığınız mağduriyetten dolayı özür dileriz ve en kısa sürede yeni bir ürün göndereceğimizi bildiririz.",
+      "exampleUz": "Yuzaga kelgan noqulaylik uchun uzr so‘raymiz va eng qisqa fursatda yangi mahsulot yuborishimizni ma’lum qilamiz.",
+      "exampleRu": "Приносим извинения за причинённые неудобства и сообщаем, что в кратчайшие сроки отправим вам новый товар.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_046",
+      "lemma": "gidermek",
+      "pos": "fiil",
+      "uz": "bartaraf etmoq, yo‘q qilmoq (nuqsonni)",
+      "ru": "устранять (неисправность, проблему)",
+      "exampleTr": "Teknik ekip güncelleme yayınlayarak mobil uygulamadaki ödeme hatasını birkaç saat içinde giderdi.",
+      "exampleUz": "Texnik guruh yangilanish chiqarib mobil ilovadagi to‘lov xatosini bir necha soat ichida bartaraf etdi.",
+      "exampleRu": "Техническая команда выпустила обновление и за несколько часов устранила ошибку оплаты в мобильном приложении.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_047",
+      "lemma": "çözüme kavuşturmak",
+      "pos": "fiil",
+      "uz": "yechimga olib kelmoq, uzil-kesil hal qilmoq",
+      "ru": "урегулировать, довести до решения",
+      "exampleTr": "Müşteri temsilcisinin nazik ve ilgili yaklaşımı sayesinde faturadaki yanlışlığı aynı gün çözüme kavuşturduk.",
+      "exampleUz": "Mijozlar vakilining muloyim va e’tiborli yondashuvi tufayli hisob-fakturadagi xatolikni o‘sha kunning o‘zida hal qildik.",
+      "exampleRu": "Благодаря вежливому и внимательному подходу оператора мы в тот же день урегулировали ошибку в счёте.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_048",
+      "lemma": "incelemek",
+      "pos": "fiil",
+      "uz": "ko‘rib chiqmoq, sinchiklab tekshirmoq",
+      "ru": "рассматривать, проверять, изучать",
+      "exampleTr": "Kalite kontrol ekibi gönderdiğiniz fotoğrafları inceledikten sonra değişim onayını e-posta ile iletecektir.",
+      "exampleUz": "Sifat nazorati bo‘limi siz yuborgan suratlarni ko‘rib chiqqach, almashtirish tasdig‘ini elektron pochta orqali yuboradi.",
+      "exampleRu": "После того как отдел контроля качества рассмотрит присланные вами фотографии, подтверждение обмена придёт по электронной почте.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_049",
+      "lemma": "tespit etmek",
+      "pos": "fiil",
+      "uz": "aniqlamoq, fosh etmoq (sabab yoki nosozlikni)",
+      "ru": "выявлять, обнаруживать, устанавливать",
+      "exampleTr": "Servis uzmanları bataryadaki arızanın üretim kaynaklı olduğunu kısa sürede tespit etti.",
+      "exampleUz": "Servis mutaxassislari batareyadagi nosozlik ishlab chiqarish bilan bog‘liqligini qisqa vaqtda aniqladi.",
+      "exampleRu": "Специалисты сервиса быстро установили, что неисправность аккумулятора имеет заводское происхождение.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_050",
+      "lemma": "belgelendirmek",
+      "pos": "fiil",
+      "uz": "hujjatlashtirmoq, hujjat bilan tasdiqlamoq",
+      "ru": "документировать, подтверждать документально",
+      "exampleTr": "Resmî başvurularda yapılan ödemeyi dekontla belgelendirmek işlemin reddedilmesini önler.",
+      "exampleUz": "Rasmiy murojaatlarda amalga oshirilgan to‘lovni kvitansiya bilan tasdiqlash arizaning rad etilishining oldini oladi.",
+      "exampleRu": "При официальных обращениях документальное подтверждение оплаты квитанцией предотвращает отказ в заявке.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_051",
+      "lemma": "ek ücret",
+      "pos": "tamlama",
+      "uz": "qo‘shimcha to‘lov",
+      "ru": "дополнительная плата",
+      "exampleTr": "Garanti kapsamındaki parça değişimi için müşteriden hiçbir şekilde ek ücret talep edilmez.",
+      "exampleUz": "Kafolat doirasidagi qismni almashtirish uchun mijozdan hech qanday qo‘shimcha to‘lov talab qilinmaydi.",
+      "exampleRu": "За замену детали в рамках гарантии с клиента ни в коем случае не взимается дополнительная плата.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_052",
+      "lemma": "kargo ücreti",
+      "pos": "tamlama",
+      "uz": "yetkazib berish haqi, kargo to‘lovi",
+      "ru": "стоимость доставки",
+      "exampleTr": "Kusurlu ürün iadelerinde tüm kargo ücreti satıcı firma tarafından karşılanmaktadır.",
+      "exampleUz": "Nuqsonli mahsulotlarni qaytarishda barcha yetkazib berish haqi sotuvchi firma tomonidan qoplanadi.",
+      "exampleRu": "При возврате бракованного товара вся стоимость доставки оплачивается фирмой-продавцом.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_053",
+      "lemma": "teslimat",
+      "pos": "isim",
+      "uz": "yetkazib berish",
+      "ru": "доставка",
+      "exampleTr": "Hava koşulları nedeniyle teslimat bir gün ertelendiği için firma müşterilere özür mesajı gönderdi.",
+      "exampleUz": "Ob-havo sharoiti tufayli yetkazib berish bir kunga kechikkani uchun firma mijozlarga uzr xabari yubordi.",
+      "exampleRu": "Из-за переноса доставки на один день по погодным условиям компания направила клиентам сообщение с извинениями.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_054",
+      "lemma": "ambalaj",
+      "pos": "isim",
+      "uz": "qadoq, o‘ram",
+      "ru": "упаковка",
+      "exampleTr": "Ürünü iade etmek istiyorsanız orijinal ambalajını ve kutu içindeki aksesuarlarını eksiksiz korumanız gerekir.",
+      "exampleUz": "Mahsulotni qaytarmoqchi bo‘lsangiz, uning asl qadog‘i va quti ichidagi jihozlarini to‘liq saqlashingiz kerak.",
+      "exampleRu": "Если вы хотите вернуть товар, необходимо полностью сохранить оригинальную упаковку и все аксессуары из коробки.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_055",
+      "lemma": "açılmamış",
+      "pos": "sıfat",
+      "uz": "ochilmagan, buzilmagan (qadoq)",
+      "ru": "нераспечатанный, нераскрытый",
+      "exampleTr": "Hijyen kuralları gereği yalnızca güvenlik bandı açılmamış kozmetik ürünleri iade olarak kabul ediliyor.",
+      "exampleUz": "Gigiyena qoidalariga ko‘ra faqat himoya tasmasi ochilmagan kosmetika mahsulotlari qaytarishga qabul qilinadi.",
+      "exampleRu": "По правилам гигиены к возврату принимаются только косметические товары с нераспечатанной защитной пломбой.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_056",
+      "lemma": "kullanıcı hatası",
+      "pos": "tamlama",
+      "uz": "foydalanuvchi xatosi (noto‘g‘ri ishlatish)",
+      "ru": "ошибка пользователя, нарушение эксплуатации",
+      "exampleTr": "Telefon yere düştüğü için kırılan ekran teknik raporda kullanıcı hatası olarak değerlendirildi.",
+      "exampleUz": "Telefon yerga tushgani sababli singan ekran texnik hisobotda foydalanuvchi xatosi deb baholandi.",
+      "exampleRu": "Разбитый при падении экран телефона в техническом заключении признали ошибкой пользователя.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_057",
+      "lemma": "üretim hatası",
+      "pos": "tamlama",
+      "uz": "ishlab chiqarish nuqsoni, zavod braki",
+      "ru": "производственный брак, заводской дефект",
+      "exampleTr": "Ayakkabının dikişleri iki hafta içinde açılınca inceleme sonunda bunun bir üretim hatası olduğu onaylandı.",
+      "exampleUz": "Poyabzalning choklari ikki hafta ichida so‘kilib ketgach, tekshiruv yakunida bu ishlab chiqarish nuqsoni ekani tasdiqlandi.",
+      "exampleRu": "Когда швы на обуви разошлись через две недели, экспертиза подтвердила, что это производственный брак.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_26_058",
+      "lemma": "ilginiz için teşekkür ederim",
+      "pos": "ifade",
+      "uz": "e’tiboringiz uchun rahmat",
+      "ru": "благодарю за внимание и содействие",
+      "exampleTr": "Başvurumu hızlıca işleme aldığınız ve tüm sorularımı sabırla yanıtladığınız için çok memnun oldum; ilginiz için teşekkür ederim.",
+      "exampleUz": "Murojaatimni tez ko‘rib chiqqaningiz va barcha savollarimga sabr bilan javob berganingizdan juda mamnunman; e’tiboringiz uchun rahmat.",
+      "exampleRu": "Я очень доволен тем, что вы быстро обработали моё обращение и терпеливо ответили на все вопросы; благодарю за внимание.",
+      "topic": "Mijozlar xizmati, kafolat va rasmiy murojaat suhbatlari",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_26_1",
+      "front": "Müşteri hizmetleri",
+      "ipa": "[müş-te-Rİ hiz-met-le-ri]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Mijozlarga xizmat ko‘rsatish markazi",
+      "backRu": "Служба поддержки клиентов",
+      "example": "Kargom gecikince müşteri hizmetlerini arayıp teslimat durumunu sordum.",
+      "exampleUz": "Jo‘natmam kechikkach, mijozlarga xizmat ko‘rsatish markaziga qo‘ng‘iroq qilib yetkazish holatini so‘radim.",
+      "exampleRu": "Когда посылка задержалась, я позвонил в службу поддержки и уточнил статус доставки."
+    },
+    {
+      "id": "fc_tr_b1_26_2",
+      "front": "Garanti belgesi",
+      "ipa": "[ga-ran-Tİ bel-ge-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Kafolat taloni, kafolat hujjati («belgi» emas!)",
+      "backRu": "Гарантийный талон",
+      "example": "Ücretsiz onarım için fatura ile birlikte kaşeli garanti belgesini de saklamalısınız.",
+      "exampleUz": "Bepul ta’mirlash uchun hisob-faktura bilan birga muhrlangan kafolat talonini ham saqlashingiz kerak.",
+      "exampleRu": "Для бесплатного ремонта нужно хранить вместе с чеком и гарантийный талон с печатью."
+    },
+    {
+      "id": "fc_tr_b1_26_3",
+      "front": "Ayıplı mal",
+      "ipa": "[a-yıp-LI mal]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Nuqsonli tovar, brakka chiqqan mahsulot",
+      "backRu": "Товар ненадлежащего качества, бракованный товар",
+      "example": "Tüketici kanununa göre ayıplı mal için değişim veya ücret iadesi istenebilir.",
+      "exampleUz": "Iste’molchilar qonuniga ko‘ra nuqsonli tovar uchun almashtirish yoki pulni qaytarish talab qilinishi mumkin.",
+      "exampleRu": "По закону о защите прав потребителей за бракованный товар можно потребовать обмен или возврат денег."
+    },
+    {
+      "id": "fc_tr_b1_26_4",
+      "front": "Ücret iadesi",
+      "ipa": "[üc-RET i-a-de-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Pulni qaytarib berish",
+      "backRu": "Возврат денежных средств",
+      "example": "İptal ettiğim siparişin ücret iadesi üç iş günü içinde hesabıma yattı.",
+      "exampleUz": "Bekor qilgan buyurtmamning puli uch ish kuni ichida hisobimga qaytarildi.",
+      "exampleRu": "Возврат средств за отменённый заказ поступил на мой счёт за три рабочих дня."
+    },
+    {
+      "id": "fc_tr_b1_26_5",
+      "front": "Cayma hakkı",
+      "ipa": "[cay-MA hak-kı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Xariddan voz kechish huquqi (14 kun ichida)",
+      "backRu": "Право на отказ от покупки (в течение 14 дней)",
+      "example": "İnternetten alınan ürünlerde on dört gün içinde yasal cayma hakkı vardır.",
+      "exampleUz": "Internetdan olingan mahsulotlarda o‘n to‘rt kun ichida qonuniy voz kechish huquqi mavjud.",
+      "exampleRu": "На товары из интернет-магазинов действует законное право отказа в течение четырнадцати дней."
+    },
+    {
+      "id": "fc_tr_b1_26_6",
+      "front": "Kayıt oluşturmak",
+      "ipa": "[ka-YIT o-luş-tur-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Murojaatni tizimda ro‘yxatga olmoq, ariza ochmoq",
+      "backRu": "Создавать заявку, регистрировать обращение",
+      "example": "Temsilci arıza bildirimim için hemen kayıt oluşturdu ve başvuru numarasını iletti.",
+      "exampleUz": "Vakil nosozlik haqidagi xabarim bo‘yicha darhol ariza ochdi va murojaat raqamini yubordi.",
+      "exampleRu": "Оператор сразу создал заявку по моему обращению о неисправности и сообщил её номер."
+    },
+    {
+      "id": "fc_tr_b1_26_7",
+      "front": "Çözüme kavuşturmak",
+      "ipa": "[çö-zü-ME ka-vuş-tur-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Yechimga olib kelmoq, uzil-kesil hal qilmoq",
+      "backRu": "Урегулировать, довести до решения",
+      "example": "Yetkili servisin hızlı desteği sayesinde garanti sorunumuzu aynı hafta çözüme kavuşturduk.",
+      "exampleUz": "Rasmiy servisning tezkor yordami tufayli kafolat muammomizni o‘sha haftaning o‘zida hal qildik.",
+      "exampleRu": "Благодаря быстрой поддержке авторизованного сервиса мы урегулировали вопрос с гарантией на той же неделе."
+    },
+    {
+      "id": "fc_tr_b1_26_8",
+      "front": "Mağduriyet",
+      "ipa": "[ma:-du-ri-YET]",
+      "partOfSpeech": "isim",
+      "backUz": "Jabrlanish, noqulay ahvolga tushish",
+      "backRu": "Причинённое неудобство, ущемление прав",
+      "example": "Teslimat gecikmesi nedeniyle yaşanan mağduriyeti gidermek için yeni kargo ücretsiz gönderildi.",
+      "exampleUz": "Yetkazib berish kechikishi sababli yuzaga kelgan noqulaylikni bartaraf etish uchun yangi jo‘natma bepul yuborildi.",
+      "exampleRu": "Чтобы компенсировать неудобства из-за задержки доставки, новую посылку отправили бесплатно."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_26_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Temsilci: Sipariş numaranızı doğruladım, efendim. Üründeki arızayı ve talebinizi sistemimize kaydedebilmem için nasıl yardımcı olmamı istersiniz?",
+        "Müşteri: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Mijozlar xizmati vakilining savoliga aniq, vazmin va rasmiy B1 turk tilida javob beruvchi eng to‘g‘ri variantni tanlang:",
+      "textRu": "Выберите наиболее точный, спокойный и официальный ответ уровня B1 на вопрос оператора службы поддержки:",
+      "options": [
+        "Bana hemen para atın, hiçbir belge göstermeyeceğim.",
+        "Cihaz garanti süresi içinde kendi kendine kapandı ve kutusunda dış hasar yok; yetkili servis incelemesi için kayıt oluşturup mümkünse değişim sağlamanızı talep ediyorum.",
+        "Bu mağazadan çok memnuniyetsizim, artık kullanım kılavuzunu hiç okumuyorum.",
+        "Hat sürekli meşgul çalıyor, o yüzden yarın tekrar aramadan kapatıyorum."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ikkinchi variant muammoni fakt bilan tushuntiradi («garanti süresi içinde», «dış hasar yok») va aniq rasmiy talab qo‘yadi («kayıt oluşturup ... değişim sağlamanızı talep ediyorum»).",
+      "explanationRu": "Второй вариант спокойно излагает факты и формулирует чёткий официальный запрос («kayıt oluşturup ... değişim sağlamanızı talep ediyorum»).",
+      "explanations": [
+        "Qo‘pol ohang va hujjatsiz talab muammoni hal qilishga yordam bermaydi.",
+        "To‘g‘ri! Rasmiy ohang, kafolat dalili va aniq so‘rov to‘liq uyg‘unlashgan.",
+        "Muammo sababi ham, aniq talab ham aytilmagan.",
+        "Allaqachon vakil bilan bog‘langan mijoz liniya band deb go‘shakni qo‘yishi mantiqqa zid."
+      ]
+    },
+    {
+      "id": "q_tr_b1_26_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Mijozlar xizmati va kafolat suhbatlaridagi turkcha iboralarni ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте турецкие выражения из клиентского сервиса с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "meşgul çalmak",
+          "right": "telefon liniyasi band chiqmoq"
+        },
+        {
+          "id": "p2",
+          "left": "cayma hakkı",
+          "right": "xariddan voz kechish huquqi"
+        },
+        {
+          "id": "p3",
+          "left": "geri dönüş",
+          "right": "qayta bog‘lanish, javob xabari"
+        },
+        {
+          "id": "p4",
+          "left": "yedek parça",
+          "right": "ehtiyot qism"
+        }
+      ],
+      "explanation": "meşgul çalmak = band chiqmoq, cayma hakkı = xariddan voz kechish huquqi, geri dönüş = qayta bog‘lanish, yedek parça = ehtiyot qism.",
+      "explanationRu": "meşgul çalmak — быть занятым (о линии), cayma hakkı — право отказа, geri dönüş — обратная связь, yedek parça — запчасть."
+    },
+    {
+      "id": "q_tr_b1_26_m3",
+      "skillDomain": "speaking",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Quyidagi vaziyatlardan qaysi birida xaridor «garanti kapsamı» doirasida qo‘shimcha to‘lovsiz («ek ücret» siz) xizmat talab qilishga haqli bo‘ladi?",
+      "textRu": "В какой из перечисленных ситуаций покупатель вправе требовать обслуживания по гарантии без дополнительной платы («ek ücret»)?",
+      "options": [
+        "Telefon kafolat muddati tugaganidan olti oy o‘tgach buzilib qolganda",
+        "Noutbuk ustiga qahva to‘kilib, ichki platasi kuyib ketganda",
+        "Kafolat muddati ichidagi yangi qurilmada rasmiy servis tomonidan «üretim hatası» (ishlab chiqarish nuqsoni) aniqlanganda",
+        "Gigiyena mahsulotining himoya tasmasi ochilib, yarmi ishlatib bo‘linganda"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kafolat muddati ichida rasmiy servis tomonidan aniqlangan «üretim hatası» (zavod braki) «ayıplı mal» hisoblanib, mijozdan hech qanday «ek ücret» olinmasdan hal qilinadi.",
+      "explanationRu": "Выявленный сервисом заводской брак («üretim hatası») в период гарантии устраняется или компенсируется бесплатно.",
+      "explanations": [
+        "Kafolat muddati tugagandan keyin bepul kafolat xizmati amal qilmaydi.",
+        "Suyuqlik to‘kilishi («sıvı teması») odatda «kullanıcı hatası» hisoblanadi.",
+        "To‘g‘ri! Zavod braki («üretim hatası») to‘liq «garanti kapsamı» ga kiradi.",
+        "Himoya tasmasi ochilgan va ishlatilgan gigiyena tovari qaytarish shartlariga tushmaydi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_26_reinf",
+    "skillDomain": "speaking",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Qo‘ng‘iroq markazi bilan suhbatni rasmiy va samarali yakunlash uchun qaysi turkcha gap eng mos keladi?",
+    "textRu": "Закрепление: какая турецкая фраза лучше всего подходит для вежливого и результативного завершения разговора с колл-центром?",
+    "options": [
+      "Başvuru numarasını kaydettim; inceleme tamamlandığında kısa mesajla bilgilendirirseniz çok sevinirim. İlginiz için teşekkür ederim, iyi çalışmalar!",
+      "Başvuru numarası bana lazım değil, yarın yine aynı soruyu soracağım, hayır!",
+      "Garanti işaretini hemen geri verin, ben hiçbir süreç beklemeyeceğim!",
+      "Ücret iadesi benim hatam olsa da bana hemen ek ücret ödeyin!"
+    ],
+    "correctIndex": 0,
+    "explanation": "Birinchi variantda murojaat raqamini qayd etish, xabarnoma so‘rash («bilgilendirirseniz çok sevinirim») hamda rasmiy xayrlashuv («İlginiz için teşekkür ederim, iyi çalışmalar») birlashgan.",
+    "explanationRu": "Первый вариант фиксирует номер заявки, вежливо просит об уведомлении и корректно завершает официальный разговор.",
+    "explanations": [
+      "To‘g‘ri! Ham amaliy nazorat («başvuru numarası»), ham rasmiy turkcha odob 100% saqlangan.",
+      "«hayır!» xayrlashuv emas (yo‘q!), murojaat raqamini rad etish esa amaliy jihatdan xato.",
+      "«garanti işareti» soxta do‘st xatosi va qo‘pol buyruq ishlatilgan.",
+      "Foydalanuvchi xatosida mijozga qo‘shimcha to‘lov berilmaydi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "belge",
+      "turkishMeaningUz": "rasmiy hujjat, talon, guvohnoma («garanti belgesi» = kafolat taloni)",
+      "turkishMeaningRu": "документ, справка, талон («garanti belgesi» — гарантийный талон)",
+      "uzbekLookalike": "belgi",
+      "uzbekMeaning": "nishon, alomat, ishora (TR: işaret / simge)",
+      "exampleTr": "Cihazı yetkili servise götürürken faturayı ve kaşeli garanti belgesini mutlaka yanınıza alın."
+    },
+    {
+      "turkish": "temsilci",
+      "turkishMeaningUz": "vakil, mijozlar xizmati operatori («müşteri temsilcisi»)",
+      "turkishMeaningRu": "представитель, оператор службы поддержки",
+      "uzbekLookalike": "tamsil",
+      "uzbekMeaning": "masal, ramziy hikoya, majoz (TR: mesel / alegori)",
+      "exampleTr": "Telefondaki müşteri temsilcisi sipariş numaramı doğrulayıp hemen destek kaydı oluşturdu."
+    },
+    {
+      "turkish": "ayıplı mal",
+      "turkishMeaningUz": "nuqsonli tovar, brakka chiqqan mahsulot (qonuniy atama)",
+      "turkishMeaningRu": "товар ненадлежащего качества, бракованный товар",
+      "uzbekLookalike": "aybli (kishi)",
+      "uzbekMeaning": "gunohkor, aybdor shaxs (TR: suçlu / kabahatli)",
+      "exampleTr": "Tüketici kanununa göre üretim hatası taşıyan cihaz ayıplı mal sayılır ve ücretsiz değiştirilir."
+    }
+  ],
+  "coversAuditGaps": [
+    "Formal Turkish customer service, call-center escalation, and warranty-claim dialogues (3 speakers with varied prosody)",
+    "Passive voice in service procedures (-ıl-/-il-/-n- + tarafından) and polite modal/conditional requests (rica etsem ... -(y)abilir misiniz, -rsanız sevinirim)",
+    "Consumer rights vocabulary (garanti kapsamı, ayıplı mal, üretim hatası vs kullanıcı hatası, cayma hakkı, ücret iadesi, kayıt oluşturmak, başvuru numarası)",
+    "Uzbek-Turkish lexical and pragmatic interference remediation (belge ≠ belgi, temsilci ≠ tamsil, ayıplı mal ≠ aybli kishi, telefonda bağlamak ≠ vermek)"
+  ],
+  "culturalNoteUz": "Turkiyada qo‘ng‘iroq markazi operatorlari suhbatni odatda «Görüşmelerimiz hizmet kalitesi gereği kayıt altına alınmaktadır» (Suhbatlarimiz xizmat sifati uchun yozib olinmoqda) deya boshlaydi va «Bey / Hanım / Efendim» murojaatidan foydalanadi. Muammoni hal qilishda ovozni ko‘tarmasdan «başvuru numarası» so‘rash va yakunda «İyi çalışmalar» deyish rasmiy madaniyatning muhim qismidir.",
+  "culturalNoteRu": "Операторы колл-центров в Турции обычно начинают разговор фразой о записи звонка («Görüşmelerimiz hizmet kalitesi gereği kayıt altına alınmaktadır») и обращаются на «Bey / Hanım / Efendim». Спокойный тон, фиксация «başvuru numarası» и прощание «İyi çalışmalar» — важная часть турецкой деловой культуры.",
+  "reviewStatus": "published"
+}

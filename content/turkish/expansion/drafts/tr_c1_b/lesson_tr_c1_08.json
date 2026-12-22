@@ -1,0 +1,1287 @@
+{
+  "id": "lesson_tr_c1_08",
+  "skillId": "skill_tr_listening",
+  "skillDomain": "listening",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "8-qism · Universitet simpoziumida yashirin taxminlar va diskurs tahlili",
+  "title": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+  "titleRu": "Аудирование университетских симпозиумов и научных докладов: выявление скрытых допущений",
+  "summary": "Universitet simpoziumlari va ilmiy anjumanlarni (genel oturum, eş zamanlı oturum, çalıştay, kolokyum, çağrılı konuşmacı, bilim kurulu, düzenleme kurulu, sözlü bildiri, poster sunumu) tanqidiy tinglash: yashirin taxmin va implikatura turlari (ön kabul, örtük varsayım, örtük anlam, sezdirim, ima, alt anlam, gizli öncül, saklı niyet, telmih, anıştırma), nutq prosodiyasi va ma’ruzachi pozitsiyasi (bürün, vurgu kayması, ironik ton, mesafeli duruş, ihtiyatlı, çekinceli, dayatmacı, yönlendirici, söz arası, değini) hamda kognitiv tarafkashlikdan himoya (sorgusuz sualsiz, peşin hüküm, bilişsel ön yargı, doğrulama yanlılığı, söylem analizi, süzgeçten geçirmek, satır arasını yakalamak).",
+  "summaryRu": "Критическое аудирование университетских симпозиумов и научных докладов (genel oturum, eş zamanlı oturum, çalıştay, kolokyum, çağrılı konuşmacı, bilim kurulu, sözlü bildiri, poster sunumu): выявление пресуппозиций и импликатур (ön kabul, örtük varsayım, örtük anlam, sezdirim, ima, gizli öncül, telmih, anıştırma), анализ просодии и позиции докладчика (bürün, vurgu kayması, ironik ton, mesafeli duruş, ihtiyatlı, çekinceli, dayatmacı, yönlendirici) и защита от когнитивных искажений (peşin hüküm, bilişsel ön yargı, doğrulama yanlılığı, söylem analizi, süzgeçten geçirmek, satır arasını yakalamak).",
+  "canDoUz": "Universitet simpoziumlari, yalpi majlislar va kollokvium ma’ruzalarini tinglab, ma’ruzachining ochiq da’volari ortidagi yashirin taxminlarni (ön kabul, örtük varsayım, gizli öncül), kinoyali ohang va urg‘u siljishini (bürün, vurgu kayması, ironik ton) hamda yo‘naltiruvchi yoki tasdiqlash tarafkashligini (doğrulama yanlılığı) aniq ajrata olaman.",
+  "canDoRu": "Могу при аудировании университетских симпозиумов и коллоквиумов отделять явные тезисы докладчика от скрытых допущений (ön kabul, örtük varsayım, gizli öncül), считывать просодию, сдвиг ударения и иронический тон (bürün, vurgu kayması, ironik ton) и распознавать предвзятость подтверждения (doğrulama yanlılığı).",
+  "sceneVisualId": "scene_academic_seminar",
+  "sceneVisualAltUz": "Universitet simpoziumining yalpi majlis zalida ilmiy kengash raisi, taklif etilgan bosh ma’ruzachi va ikki nafar diskurs tadqiqotchisi ma’ruzadan keyingi savol-javob muhokamasini olib bormoqda.",
+  "sceneVisualAltRu": "В зале пленарного заседания университетского симпозиума председатель научного комитета, приглашённый ключевой докладчик и двое исследователей дискурса ведут обсуждение после доклада.",
+  "hookUz": "Ilmiy simpoziumda mashhur ma’ruzachi («çağrılı konuşmacı») minbarga chiqib silliq va ta’sirli nutq so‘zlaydi. Biroq C1 darajasidagi yetuk tinglovchi ma’ruzani «sorgusuz sualsiz» (so‘roqsiz-savolsiz) qabul qilmaydi: u ma’ruzachining «bürün» (ohang va urg‘u) o‘zgarishi, «söz arası» qistirmalari va chiroyli iboralari ortiga yashirilgan «ön kabul» (dastlabki e’tirof), «gizli öncül» va «doğrulama yanlılığı» ni ilg‘aydi! Bugun Prof. Dr. Nazlı, Prof. Dr. Haluk, Dr. Aylin va Ozan bilan simpozium zalida tagma’noni («satır arasını yakalamak») o‘qish mahoratini charxlaymiz!",
+  "hookRu": "На научном симпозиуме приглашённый ключевой докладчик («çağrılı konuşmacı») произносит с трибуны блестящую речь. Но слушатель уровня C1 не принимает её беспрекословно («sorgusuz sualsiz»): по просодии («bürün»), попутным ремаркам («söz arası») и скрытым посылкам («gizli öncül») он улавливает подтекст («satır arasını yakalamak») и предвзятость подтверждения («doğrulama yanlılığı»). Сегодня вместе с проф. Назлы, проф. Халуком, д-ром Айлин и Озаном освоим критическое академическое аудирование!",
+  "dialogueAudioId": "audio_tr_c1_08",
+  "dialogueLines": [
+    {
+      "speaker": "Nazlı",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Değerli katılımcılar, Uluslararası Eğitim ve Dil Sempozyumumuzun genel oturumuna hoş geldiniz. Bilim kurulu adına çağrılı konuşmacımız Prof. Dr. Haluk Bey'i kürsüye davet ediyorum; ardından eş zamanlı oturumlara geçmeden kısa bir kolokyum tartışması yürüteceğiz.",
+      "uz": "Hurmatli ishtirokchilar, Xalqaro ta’lim va til simpoziumimizning yalpi majlisiga xush kelibsiz. Ilmiy kengash nomidan taklif etilgan bosh ma’ruzachimiz Prof. Dr. Haluk beyni minbarga taklif qilaman; so‘ng parallel sessiyalarga o‘tishdan oldin qisqa kollokvium muhokamasi o‘tkazamiz.",
+      "ru": "Уважаемые участники, добро пожаловать на пленарное заседание нашего Международного симпозиума по образованию и языку. От имени научного комитета приглашаю на трибуну нашего ключевого докладчика проф. д-ра Халука; затем перед переходом к параллельным секциям мы проведём краткую дискуссию-коллоквиум."
+    },
+    {
+      "speaker": "Haluk",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Teşekkür ederim, Nazlı Hocam. Kısa söylevimde, dijital ölçme araçlarının sınıf içi verimliliği neden kaçınılmaz olarak yükselttiğini aktaracağım. Elbette kimi geleneksel yaklaşımlar hâlâ eski yöntemlerde diretiyor — söz arası belirteyim, o raporların kâğıt üzerinde ne kadar zarif göründüğünü hepimiz biliyoruz — ancak hız çağında bu dönüşümü geciktirmek akılcı değildir.",
+      "uz": "Rahmat, Nazlı ustoz. Qisqa ma’ruzamda raqamli baholash vositalari sinf ichidagi samaradorlikni nima uchun muqarrar ravishda oshirayotganini bayon qilaman. Albatta, ayrim an’anaviy yondashuvlar hanuz eski usullarda turib olmoqda — o‘rni kelganda aytib o‘tay, o‘sha hisobotlar qog‘ozda qanchalik chiroyli ko‘rinishini hammamiz bilamiz — ammo tezkorlik asrida bu o‘zgarishni kechiktirish oqilona emas.",
+      "ru": "Благодарю, профессор Назлы. В своём кратком выступлении я покажу, почему цифровые инструменты оценивания неизбежно повышают эффективность работы в классе. Конечно, некоторые традиционные подходы всё ещё упорствуют в старых методах — замечу вскользь, все мы знаем, как изящно те отчёты выглядят на бумаге, — но в век скоростей задерживать эту трансформацию неразумно."
+    },
+    {
+      "speaker": "Haluk",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Pilot okullarımızdan seçtiğimiz üç başarılı örnek, yazılım destekli geri bildirimin öğrencileri hızla ilerlettiğini gösteriyor. Demek ki gerekli altyapıyı kuran her üniversite, aynı ölçülebilir başarıyı zahmetsizce yakalayacaktır. Dinlediğiniz için teşekkürler.",
+      "uz": "Pilot maktablarimizdan tanlab olgan uchta muvaffaqiyatli namuna dasturiy qayta aloqa o‘quvchilarni tez ilgari surishini ko‘rsatmoqda. Demak, zarur infratuzilmani qurgan har bir universitet xuddi shu o‘lchanadigan muvaffaqiyatga qiyinchiliksiz erishadi. Tinglaganingiz uchun rahmat.",
+      "ru": "Три успешных примера, отобранных нами в пилотных школах, показывают, что программная обратная связь быстро продвигает учащихся. Значит, любой университет, создавший необходимую инфраструктуру, без труда достигнет такого же измеримого успеха. Спасибо за внимание."
+    },
+    {
+      "speaker": "Nazlı",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haluk Hocamıza bu düşündürücü sözlü bildirisi için teşekkür ederiz. Şimdi salonumuzdan eleştirel soruları alalım; ilk sözü söylem analizi alanında çalışan Dr. Aylin Hanım'a veriyorum.",
+      "uz": "Haluk ustozimizga ushbu o‘ylantiruvchi og‘zaki ilmiy ma’ruzasi uchun tashakkur bildiramiz. Endi zalimizdan tanqidiy savollarni qabul qilaylik; birinchi so‘zni diskurs tahlili sohasida faoliyat yurituvchi Dr. Aylin xonimga beraman.",
+      "ru": "Благодарим профессора Халука за этот стимулирующий устный доклад. Теперь перейдём к критическим вопросам из зала; первое слово предоставляю д-ру Айлин, специалисту по дискурс-анализу."
+    },
+    {
+      "speaker": "Aylin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Teşekkürler, hocam. Konuşmanıza ihtiyatla yaklaşmak ve iki örtük varsayımı açığa çıkarmak isterim. İlk olarak «neden kaçınılmaz olarak yükselttiğini» derken, dijital araçların verimliliği mutlaka artırdığını kanıtlamadan bir ön kabul olarak yerleştiriyorsunuz; oysaki asıl tartışmamız gereken nokta tam da bu öncül değil mi?",
+      "uz": "Rahmat, ustoz. Ma’ruzangizga ehtiyotkorlik bilan yondashib, ikkita yashirin farazni ochib bermoqchiman. Avvalo, «nima uchun muqarrar ravishda oshirayotganini» deganingizda raqamli vositalar samaradorlikni albatta oshirishini isbotlamasdan dastlabki e’tirof («ön kabul») sifatida joylashtirib qo‘yyapsiz; vaholanki biz muhokama qilishimiz kerak bo‘lgan asosiy nuqta aynan shu mantiqiy asos emasmi?",
+      "ru": "Спасибо, профессор. Хотелось бы отнестись к вашему докладу с осторожностью и выявить два скрытых допущения. Во-первых, говоря «почему неизбежно повышают», вы без доказательства закладываете как пресуппозицию («ön kabul»), что цифровые инструменты безусловно повышают эффективность; но разве не эта исходная посылка и должна быть предметом дискуссии?"
+    },
+    {
+      "speaker": "Aylin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "İkinci çekincem ise örneklem seçiminize dair: Yalnızca üç başarılı pilot okula dayanıp tüm üniversiteler için genelleme yapmanızda bir doğrulama yanlılığı riski görmüyor musunuz? Başarısız ya da karma sonuç veren sınıfları dışarıda bırakmak, iddiayı yönlendirici hâle getiriyor.",
+      "uz": "Ikkinchi e’tirozim tanlanma tanloviga oid: faqat uchta muvaffaqiyatli pilot maktabga tayanib barcha universitetlar uchun umumlashtirish chiqarishingizda tasdiqlash tarafkashligi («doğrulama yanlılığı») xavfini ko‘rmayapsizmi? Muvaffaqiyatsiz yoki aralash natija bergan sinflarni chetda qoldirish da’voni ma’lum xulosaga og‘diruvchi qilib qo‘yadi.",
+      "ru": "Вторая моя оговорка касается выборки: опираясь лишь на три успешные пилотные школы и обобщая вывод на все вузы, не видите ли вы здесь риск предвзятости подтверждения («doğrulama yanlılığı»)? Исключение классов с неудачными или смешанными результатами делает тезис наводящим."
+    },
+    {
+      "speaker": "Ozan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Düzenleme kurulu temsilcisi ve dinleyici olarak Aylin Hanım'ın saptamasına bir bürün gözlemi ekleyebilir miyim? Haluk Hocam, «kâğıt üzerinde ne kadar zarif göründüğünü hepimiz biliyoruz» derken belirgin bir vurgu kayması ve ironik tonla geleneksel yöntemlerin uygulamada işlevsiz olduğunu sezdiriyordu; bu söz arası değini, dinleyicide açıkça bir alt anlam ve peşin hüküm yaratıyor.",
+      "uz": "Tashkiliy qo‘mita vakili va tinglovchi sifatida Aylin xonimning kuzatuviga bitta prosodiya («bürün») izohini qo‘shsam maylimi? Haluk ustoz «qog‘ozda qanchalik chiroyli ko‘rinishini hammamiz bilamiz» deganida yaqqol urg‘u siljishi va kinoyali ohang bilan an’anaviy usullar amaliyotda samarasiz ekanini sezdirib o‘tdi; bu qistirma eslatma tinglovchida ochiqdan-ochiq tagma’no va oldindan biryoqlama hukm uyg‘otadi.",
+      "ru": "Как представитель оргкомитета и слушатель, могу я добавить наблюдение о просодии («bürün») к замечанию д-ра Айлин? Произнося «все мы знаем, как изящно они выглядят на бумаге», проф. Халук явным сдвигом ударения и ироническим тоном дал понять («sezdiriyordu»), что традиционные методы не работают на практике; эта попутная ремарка формирует у аудитории подтекст и предвзятое суждение."
+    },
+    {
+      "speaker": "Haluk",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Eleştirileriniz son derece isabetli ve bilimsel süzgeçten geçmiş; açıkçası satır arasını bu denli keskin yakalamanız beni sevindirdi. Haklısınız, konuşma metnimdeki gizli öncül, teknolojik altyapı sağlandığında pedagojik sorunların kendiliğinden çözüleceği varsayımıydı; hâlbuki öğretmen eğitimi olmadan hiçbir yazılım tek başına kâfi değildir.",
+      "uz": "Tanqidlaringiz nihoyatda aniq va ilmiy g‘alvirdan o‘tgan; ochig‘i, tagma’noni bu qadar o‘tkir ilg‘ab olganingiz meni quvontirdi. Haqsiz, nutq matnimdagi yashirin mantiqiy asos — texnologik infratuzilma yaratilganda pedagogik muammolar o‘z-o‘zidan hal bo‘ladi degan faraz edi; holbuki o‘qituvchi tayyorgarligisiz hech bir dastur yakka o‘zi kifoya emas.",
+      "ru": "Ваши замечания чрезвычайно точны и пропущены через критический фильтр; признаюсь, меня радует, насколько тонко вы уловили смысл между строк. Вы правы: скрытой посылкой моего доклада было допущение, будто наличие инфраструктуры само решает педагогические задачи; однако без подготовки преподавателей никакая программа сама по себе недостаточна."
+    },
+    {
+      "speaker": "Nazlı",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haluk Hocamızın bu açık sözlü ve mesafeli duruşu, akademik kolokyum kültürünün en güzel örneğidir. Gördüğünüz gibi bir sempozyum bildirisi, ne kadar yetkin bir kürsüden gelirse gelsin, sorgusuz sualsiz benimsenmemeli; tam tersine arka plan bilgisi ve eleştirel dinleme becerisiyle süzgeçten geçirilmelidir.",
+      "uz": "Haluk ustozimizning bu ochiqko‘ngil va vazmin pozitsiyasi akademik kollokvium madaniyatining eng go‘zal namunasidir. Ko‘rib turganingizdek, ilmiy ma’ruza har qancha nufuzli minbardan yangramasin, so‘roqsiz-savolsiz qabul qilinmasligi; aksincha, fon bilimi va tanqidiy tinglash mahorati bilan g‘alvirdan o‘tkazilishi lozim.",
+      "ru": "Эта открытая и взвешенная позиция профессора Халука — прекрасный образец культуры научного коллоквиума. Как видите, каким бы авторитетным ни был доклад с трибуны, его нельзя принимать некритично; напротив, его необходимо проверять через критический фильтр с опорой на фоновые знания."
+    },
+    {
+      "speaker": "Aylin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Üstelik bu yalnızca konuşmacının saklı niyetini aramak değil, kendi bilişsel ön yargılarımızı da ayrımsamak demektir. Bazen dinleyici olarak kendi görüşümüze uyan bir telmih ya da anıştırma duyduğumuzda, dayatmacı bir söylemi bile peşinen haklı bulma eğilimine girebiliyoruz.",
+      "uz": "Ustiga-ustak, bu faqat ma’ruzachining yashirin maqsadini izlash emas, balki o‘z kognitiv og‘ishlarimizni ham ilg‘ab olish demakdir. Ba’zan tinglovchi sifatida o‘z qarashimizga mos keluvchi biror talmeh yoki bilvosita ishorani eshitganimizda, hatto o‘z fikrini majburlab o‘tkazuvchi diskursni ham oldindan haq deb topishga moyil bo‘lib qolamiz.",
+      "ru": "Более того, речь идёт не только о поиске скрытого намерения спикера, но и об осознании собственных когнитивных искажений. Порой, услышав аллюзию, созвучную нашим взглядам, мы склонны априори согласиться даже с безапелляционным дискурсом."
+    },
+    {
+      "speaker": "Ozan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Çok doğru, Aylin Hanım. Öğleden sonraki çalıştay ve poster sunumu oturumlarında da katılımcıların hem konuşmacı tutumunu hem de veri ile yorum arasındaki sınırı ayırt etmek üzerine uygulamalı alıştırmalar yapacağız.",
+      "uz": "Juda to‘g‘ri, Aylin xonim. Tushdan keyingi amaliy seminar («çalıştay») va poster taqdimoti sessiyalarida ham ishtirokchilar ham ma’ruzachi pozitsiyasini, ham dalil bilan talqin o‘rtasidagi chegarani farqlash bo‘yicha amaliy mashqlar bajaradilar.",
+      "ru": "Совершенно верно, Айлин. На дневном воркшопе («çalıştay») и стендовой сессии («poster sunumu») участники также выполнят практикумы по различению позиции говорящего и границы между данными и интерпретацией."
+    },
+    {
+      "speaker": "Nazlı",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika bir kapanış oldu; bilimsel merakı canlı tutan şey peşin hüküm değil, ihtiyatlı ve çekinceli sorgulamadır. Kısa kahve arasının ardından ikinci salondaki çalıştayda yeniden buluşmak üzere oturumu kapatıyorum.",
+      "uz": "Ajoyib yakun bo‘ldi; ilmiy qiziquvchanlikni tirik tutadigan narsa biryoqlama oldindan hukm emas, balki ehtiyotkor va izohli savol-tahlildir. Qisqa qahva tanaffusidan so‘ng ikkinchi zaldagi amaliy seminarda qayta ko‘rishguncha majlisni yopiq deb e’lon qilaman.",
+      "ru": "Замечательное завершение: научную пытливость питает не предвзятость, а осторожное и взвешенное вопрошание. После короткого кофе-брейка встретимся на воркшопе во втором зале; заседание объявляю закрытым."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_08_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Simpozium yalpi majlisi muhokamasiga ko‘ra Dr. Aylin va Ozan bosh ma’ruzachi Prof. Dr. Halukning nutqida qaysi uchta yashirin diskurs muammosini aniqladilar?",
+    "textRu": "Какие три скрытые дискурсивные проблемы выявили д-р Айлин и Озан в выступлении ключевого докладчика проф. Халука на пленарном заседании?",
+    "options": [
+      "«Neden kaçınılmaz olarak yükselttiğini» iborasidagi isbotlanmagan «ön kabul», faqat 3 ta muvaffaqiyatli maktabga tayanishdagi «doğrulama yanlılığı» hamda «kâğıt üzerinde ne kadar zarif» qistirmasidagi «vurgu kayması» va «ironik ton»",
+      "Ma’ruzachining nutq matnini o‘qimasdan gapirishi, yalpi majlisga kechikib kelishi hamda poster taqdimotini bekor qilishi",
+      "An’anaviy pedagogika hisobotlarining ortiqcha maqtalishi, raqamli vositalarning butkul rad etilishi va o‘qituvchi tayyorgarligiga haddan tashqari urg‘u berilishi",
+      "Ilmiy kengash a’zolarining nutqni bo‘lib qo‘yishi, savol-javob qismiga vaqt qolmasligi va parallel sessiyalarning ko‘chirilishi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dr. Aylin «neden kaçınılmaz olarak yükselttiğini» dagi «ön kabul» ni va faqat 3 ta muvaffaqiyatli pilot maktabga tayanishdagi «doğrulama yanlılığı» ni fosh etadi; Ozan esa «kâğıt üzerinde ne kadar zarif» qistirmasidagi «vurgu kayması» va «ironik ton» ni ko‘rsatib beradi.",
+    "explanationRu": "Д-р Айлин указала на пресуппозицию («ön kabul») во фразе «neden kaçınılmaz olarak yükselttiğini» и предвзятость подтверждения («doğrulama yanlılığı») при отборе лишь 3 успешных школ, а Озан — на сдвиг ударения и иронический тон в попутной ремарке.",
+    "explanations": [
+      "To‘g‘ri! Uchala pragmatik tahlil nuqtasi («ön kabul», «doğrulama yanlılığı», «vurgu kayması + ironik ton») dialogga 100% mos.",
+      "Dialogda kechikish yoki poster taqdimoti bekor qilinishi haqida hech qanday gap yo‘q.",
+      "Prof. Haluk an’anaviy usullarni maqtamagan, aksincha kinoya bilan kamsitgan va o‘qituvchi tayyorgarligini avvaliga unutganini o‘zi tan olgan.",
+      "Savol-javob kolokviumi tartibli o‘tgan va barcha ishtirokchilar ochiq fikr almashgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Tagma’no xaritasi · Satır arasını yakalamak",
+      "badgeRu": "Карта подтекста · Уловить смысл между строк",
+      "title": "Ochiq da’vo ortidagi 4 yashirin qatlam: Ön kabul · Örtük varsayım · Gizli öncül · Sezdirim",
+      "titleRu": "4 скрытых слоя речи: пресуппозиция, имплицитное допущение, скрытая посылка и импликатура",
+      "turkishText": "ön kabul  |  örtük varsayım · gizli öncül  |  sezdirim · ima · alt anlam  |  telmih · anıştırma",
+      "pronunciation": "[ÖN ka-bul · ör-TÜK var-sa-yım · giz-Lİ ön-cül · sez-di-RİM · tel-MİH]",
+      "uzExplanation": "Ilmiy ma’ruzani tinglayotganda to‘rt qatlamni farqlang: 1) «ön kabul» — savol yoki jumla ichiga isbotlanmasdan haqiqat deb kiritilgan asos («Bu model neden her zaman başarılı oluyor?»); 2) «örtük varsayım / gizli öncül» — xulosaga sakrashda aytilmay qolgan mantiqiy bo‘g‘in; 3) «sezdirim / ima / alt anlam» — so‘zma-so‘z aytilmay, kontekst va ohang orqali anglatilgan ma’no; 4) «telmih / anıştırma» — tinglovchining «arka plan bilgisi» ga tayanib tarixiy/adabiy hodisaga qilingan ishora.",
+      "ruExplanation": "Четыре слоя академического подтекста: 1) «ön kabul» (пресуппозиция) — недоказанный тезис, встроенный в формулировку как данность; 2) «örtük varsayım / gizli öncül» — пропущенная логическая посылка; 3) «sezdirim / ima / alt anlam» — косвенный намёк и подтекст; 4) «telmih / anıştırma» — аллюзия, опирающаяся на фоновые знания."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Bürün · Prosodiya va nutq ohangi signallari",
+      "badgeRu": "Просодия (Bürün) и интонационные сигналы",
+      "title": "Vurgu kayması, ironik ton va söz arası orqali ma’ruzachi tutumini o‘qish",
+      "titleRu": "Чтение позиции спикера по сдвигу ударения, ироническому тону и попутным ремаркам",
+      "turkishText": "bürün · vurgu kayması · ironik ton · söz arası · değini  |  ihtiyatlı / çekinceli / mesafeli duruş  vs  dayatmacı / yönlendirici",
+      "pronunciation": "[bü-RÜN = prosodiya · vur-GU kay-ma-sı · i-ro-NİK ton · ih-ti-yat-LI · çe-kin-ce-Lİ]",
+      "uzExplanation": "Og‘zaki ilmiy nutqda ma’no faqat so‘zda emas, «bürün» (ritm, pauza, ohang, urg‘u) da yashirinadi! Masalan, «Bu rapor kâğıt üzerinde ÇOK zarif görünüyor» jumlasida «kâğıt üzerinde» ga qilingan «vurgu kayması» va cho‘zilgan «ironik ton» muallifning «çekinceli» (e’tirozli) munosabatini ochadi. Shuningdek, «konuşmacı tutumu» ni ikki qutbda baholang: ilmiy «mesafeli duruş / ihtiyatlı / çekinceli» pozitsiya hamda manipulyativ «dayatmacı / yönlendirici» uslub.",
+      "ruExplanation": "В устном докладе смысл кодируется не только словами, но и просодией («bürün»): сдвиг ударения («vurgu kayması»), ироническая интонация («ironik ton») и попутные ремарки («söz arası») мгновенно выдают отношение спикера («konuşmacı tutumu») — от сдержанной осторожности («ihtiyatlı», «çekinceli», «mesafeli duruş») до навязывания («dayatmacı», «yönlendirici»)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Universitet simpoziumi lug‘ati",
+      "badgeRu": "Лексика университетского симпозиума",
+      "title": "Genel oturumdan çalıştaygacha: ilmiy anjuman tuzilmasi",
+      "titleRu": "От пленарного заседания до воркшопа: структура научной конференции",
+      "turkishText": "genel oturum · eş zamanlı oturum · çağrılı konuşmacı · bilim kurulu · düzenleme kurulu · çalıştay · kolokyum · sözlü bildiri · poster sunumu · kürsüye çıkmak",
+      "pronunciation": "[ça:-rı-LI ko-nuş-ma-cı · ça-lış-TAY · ko-lok-YUM · kür-sü-YE çık-mak]",
+      "uzExplanation": "Turkiya universitetlaridagi xalqaro simpozium dasturini tushunish uchun asosiy atamalar: «bilim kurulu» (ilmiy kengash — ma’ruzalarni saralaydi), «düzenleme kurulu» (tashkiliy qo‘mita), «genel oturum» (yalpi/plenar majlis), «çağrılı konuşmacı» (taklif etilgan asosiy ma’ruzachi), «eş zamanlı oturum» (bir vaqtda o‘tadigan sho‘balar), «sözlü bildiri / poster sunumu» (og‘zaki ma’ruza / poster), «çalıştay» (amaliy seminar-trening) va «kolokyum» (tor doiradagi ilmiy bahs).",
+      "ruExplanation": "Ключевые термины академических конференций в Турции: «bilim kurulu» (научный комитет), «düzenleme kurulu» (оргкомитет), «genel oturum» (пленарное заседание), «çağrılı konuşmacı» (приглашённый keynote-спикер), «eş zamanlı oturum» (параллельная секция), «sözlü bildiri / poster sunumu», «çalıştay» (воркшоп) и «kolokyum»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Tanqidiy tinglash va kognitiv filtr",
+      "badgeRu": "Критическое слушание и когнитивный фильтр",
+      "title": "Süzgeçten geçirmek · Bilişsel ön yargı · Doğrulama yanlılığı",
+      "titleRu": "Критическая проверка и защита от когнитивных искажений",
+      "turkishText": "sorgusuz sualsiz · peşin hüküm · peşinen · bilişsel ön yargı · doğrulama yanlılığı · söylem analizi · ayrımsamak · ayırt etmek · süzgeçten geçirmek",
+      "pronunciation": "[sor-gu-SUZ su-al-SİZ · pe-ŞİN hü-küm · do:-ru-la-MA yan-lı-lı-ı · süz-geç-TEN ge-çir-mek]",
+      "uzExplanation": "Tanqidiy tinglovchi ma’ruzani «sorgusuz sualsiz» (tekshirmasdan) yoki «peşin hüküm» (oldindan chiqarilgan hukm) bilan emas, «söylem analizi» (diskurs tahlili) orqali «süzgeçten geçirmek» (elakdan o‘tkazish) tamoyilida tinglaydi. Ayniqsa «doğrulama yanlılığı» (confirmation bias — faqat o‘z gipotezasini tasdiqlovchi misollarni terib, ziddiyatli dalillarni chetda qoldirish) va «bilişsel ön yargı» ni o‘z vaqtida «ayrımsamak» (nozik ilg‘ash) muhim!",
+      "ruExplanation": "Критическое слушание противостоит некритичному принятию («sorgusuz sualsiz») и предубеждению («peşin hüküm»): аргументы нужно пропускать через фильтр («süzgeçten geçirmek»), замечая «doğrulama yanlılığı» (отбор лишь подтверждающих примеров) и собственные когнитивные искажения («bilişsel ön yargı»)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Kelishik va leksik moslik",
+      "badgeRu": "Узбекский ↔ Турецкий · Управление и сочетаемость",
+      "title": "«İddiaları ihtiyatla yaklaşmak» emas, «iddialara ihtiyatla yaklaşmak» (-a)!",
+      "titleRu": "Не винительный (-ı), а дательный падеж (-a): «iddialara ihtiyatla yaklaşmak»!",
+      "turkishText": "bir iddiaya ihtiyatla yaklaşmak (-a)  |  veriyi yorumdan ayırt etmek (-ı ... -dan)  |  peşinen kabul etmek / sorgusuz sualsiz benimsemek",
+      "pronunciation": "«yaklaşmak» + jo‘nalish (-a)!  «ayırt etmek» + tushum (-ı) + chiqish (-dan)!",
+      "uzExplanation": "O‘zbek tilidagi fe’l boshqaruvi ta’sirida ba’zan «bu iddiaları ihtiyatla yaklaşmalıyız» (tushum -ı ❌) deb xato yoziladi; turk tilida «yaklaşmak» faqat jo‘nalish (-a) boshqaradi: «bu iddialara ihtiyatla yaklaşmalıyız» ✅! Shuningdek, «oldindan qabul qilmoq» deganda «peşin kabul etmek» emas, ravish shakli «peşinen kabul etmek» yoki «sorgusuz sualsiz benimsemek» ishlatiladi; «dalilni talqindan ajratmoq» esa «veriyi yorumdan ayırt etmek» dir.",
+      "ruExplanation": "Глагол «yaklaşmak» всегда требует дательного падежа: «bu iddialara ihtiyatla yaklaşmak» (а не «iddiaları» ❌). Для значения «принимать априори / заранее» используется наречие «peşinen» («peşinen kabul etmek»), а «отличать X от Y» строится как «X'i Y'den ayırt etmek».",
+      "wrongUzbekTransfer": "Konuşmacının her iddiasını peşin kabul etmek yerine bu tezi ihtiyatla yaklaşmalıyız. (❌)",
+      "naturalTurkish": "Konuşmacının her iddiasını peşinen kabul etmek yerine bu teze ihtiyatla yaklaşmalıyız."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Simpozium va tanqid atamalari!",
+      "badgeRu": "Ложные друзья · Термины симпозиума и анализа!",
+      "title": "peşin (peşin hüküm) ≠ peshin (tushlik vaqti)!  oturum (genel oturum) ≠ o‘tirish (ziyofat)!",
+      "titleRu": "peşin — заранее / предвзятый (НЕ полдень!), oturum — официальное заседание (НЕ дружеская вечеринка!)",
+      "turkishText": "peşin hüküm · peşinen reddetmek  |  genel oturum · eş zamanlı oturum · oturum başkanı",
+      "pronunciation": "[pe-ŞİN hü-küm = oldindan chiqarilgan biryoqlama hukm · o-tu-RUM = rasmiy sessiya/majlis]",
+      "uzExplanation": "1) O‘zbek tilida «peshin» — tush payti yoki peshin namozi (TR: öğle / öğle vakti); turk tilida esa «peşin» — oldindan, avvaldan to‘langan yoki chiqarilgan ma’nosida keladi: «peşin hüküm» = oldindan chiqarilgan biryoqlama hukm (predubejdeniye), «peşinen» = avvaldan/apriori! 2) O‘zbek tilida «o‘tirish» ko‘pincha do‘stlar davrasidagi norasmiy ziyofatni anglatadi; turk tilida esa «oturum» — simpozium, konferensiya yoki parlamentning rasmiy majlisi/sessiyasidir («genel oturum», «eş zamanlı oturum»)!",
+      "ruExplanation": "1) Узб. «peshin» (полдень) — в турецком «öğle», тогда как тур. «peşin» означает «заранее / вперёд», откуда «peşin hüküm» (предубеждение) и «peşinen» (априори). 2) Узб. «o‘tirish» — дружеское застолье, а тур. «oturum» — официальное научное или парламентское заседание («genel oturum», «eş zamanlı oturum»).",
+      "wrongUzbekTransfer": "Peshin vaktinde arkadaşlarla güzel bir oturum yaptık. (❌)",
+      "naturalTurkish": "Öğle arasından sonra başlayan genel oturumda, konuşmacının iddialarına peşin hükümle değil eleştirel bir süzgeçle yaklaştık."
+    }
+  ],
+  "grammarLab": {
+    "title": "Implikatura va pragmatik tahlil zanjiri: sez → sezdir → sezdirim → sezdirimler → sezdirimlerini",
+    "titleRu": "Морфологическая цепочка импликатуры: sez → sezdir → sezdirim → sezdirimler → sezdirimlerini",
+    "root": "sez",
+    "rootMeaningUz": "sezmoq, ilg‘amoq, his qilmoq",
+    "rootMeaningRu": "чуять, ощущать, улавливать",
+    "harmonyType": "2-way + 4-way + kaynaştırma (n)",
+    "chain": [
+      {
+        "suffix": "-dir",
+        "surfaceForm": "sezdir",
+        "triggerVowel": "e (ince, düz) + z (jarangli) → -dir (orttirma)",
+        "ruleNoteUz": "Ingichka «e» va jarangli «z» dan keyin orttirma «-dir» qo‘shilib «bilintirmay ishora qilmoq, sezdirmoq» fe’lini yasaydi.",
+        "ruleNoteRu": "После мягкой «e» и звонкой «z» каузатив «-dir» образует глагол «косвенно давать понять, намекать».",
+        "meaningUz": "bilvosita anglatmoq, sezdirmoq",
+        "meaningRu": "намекать, давать понять косвенно"
+      },
+      {
+        "suffix": "-im",
+        "surfaceForm": "sezdirim",
+        "triggerVowel": "i (ince, düz) → -im (fe’ldan akademik ot yasash)",
+        "ruleNoteUz": "«-im» so‘z yasovchisi pragmatikada rasmiy «implikatura» (bilvosita ishora orqali yuklangan ma’no) atamasini hosil qiladi.",
+        "ruleNoteRu": "Словообразовательный суффикс «-im» формирует лингвистический термин «импликатура» (косвенный смысл).",
+        "meaningUz": "implikatura, bilvosita ishora",
+        "meaningRu": "импликатура, косвенный намёк"
+      },
+      {
+        "suffix": "-ler",
+        "surfaceForm": "sezdirimler",
+        "triggerVowel": "i (ince) → -ler (ko‘plik)",
+        "ruleNoteUz": "Ingichka unli uyg‘unligida ko‘plik «-ler» qo‘shilib bir nechta yashirin ishoralarni ifodalaydi.",
+        "ruleNoteRu": "По гармонии передних гласных добавляется аффикс множественного числа «-ler».",
+        "meaningUz": "implikaturalar, ishoralar",
+        "meaningRu": "импликатуры, намёки"
+      },
+      {
+        "suffix": "-i + n + i",
+        "surfaceForm": "sezdirimlerini",
+        "triggerVowel": "e (ince) → -i (3-shaxs egalik) + n (kaynaştırma) + i (tushum kelishigi)",
+        "ruleNoteUz": "«konuşmacının sezdirimleri» birikmasiga «ayrımsamak» o‘timli fe’li uchun «n» bog‘lovchi undoshi bilan «-i» tushum kelishigi ulanadi.",
+        "ruleNoteRu": "К изафетной форме «konuşmacının sezdirimleri» для переходного глагола «ayrımsamak» добавляется винительный падеж через «n»: «sezdirimlerini».",
+        "meaningUz": "(ma’ruzachining) implikaturalarini",
+        "meaningRu": "импликатуры (докладчика, вин. п.)"
+      }
+    ],
+    "challengePromptUz": "«Tanqidiy tinglovchilar ma’ruzachining satr orasidagi implikaturalarini tezda ilg‘ay oladi» gapiga mos aniq shaklni tanlang:",
+    "challengePromptRu": "Выберите грамматически точную форму для предложения «Критические слушатели могут быстро уловить импликатуры докладчика между строк»:",
+    "challengeStem": "Eleştirel dinleyiciler, konuşmacının satır arasındaki ___ hızla ayrımsayabilir.",
+    "challengeOptions": [
+      "sezdirimlerını",
+      "sezdirimlerin",
+      "sezdirimlerini",
+      "sezdirimlere"
+    ],
+    "correctOptionIndex": 2,
+    "explanationUz": "«konuşmacının» qaratqichiga mos 3-shaxs egalik («sezdirimleri») + «ayrımsamak» fe’li boshqaradigan tushum kelishigi («-ni», ingichka «i» bilan) → «sezdirimlerini».",
+    "explanationRu": "Притяжательный аффикс 3-го лица («sezdirimleri») + винительный падеж для «ayrımsamak» по мягкой гармонии («-ni») → «sezdirimlerini»."
+  },
+  "speaking": {
+    "scenario": "Universitet simpoziumining savol-javob (kolokyum) qismida ma’ruzachining yashirin taxmini va tanlama tarafkashligiga diplomatik e’tiroz bildirish",
+    "scenarioRu": "Дипломатичное возражение в сессии вопросов и ответов симпозиума по поводу скрытого допущения и смещённой выборки докладчика",
+    "targetPhrase": "Değerli sunumunuz için teşekkür ederim; ancak kurduğunuz sonuç cümlesindeki örtük varsayıma ihtiyatla yaklaşmak ve örneklem seçimindeki olası doğrulama yanlılığını sormak isterim.",
+    "pronunciationGuide": "[de-yer-Lİ su-nu-mu-nuz i-çin te-şek-KÜR e-de-rim · AN-cak kur-du-u-nuz so-NUÇ cüm-le-sin-de-ki ör-TÜK var-sa-yı-MA ih-ti-YAT-la yak-laş-MAK ve ör-nek-LEM se-çi-min-de-ki o-la-SI do:-ru-la-MA yan-lı-lı-ı-nı sor-MAK is-te-rim]",
+    "meaningUz": "Qimmatli taqdimotingiz uchun rahmat; biroq xulosa jumlangizdagi yashirin farazga ehtiyotkorlik bilan yondashib, tanlanma tanlovidagi ehtimoliy tasdiqlash tarafkashligi haqida so‘ramoqchiman.",
+    "meaningRu": "Благодарю за ценную презентацию; однако хотел бы с осторожностью отнестись к скрытому допущению в вашем итоговом выводе и уточнить вопрос о возможной предвзятости подтверждения при отборе выборки.",
+    "roleplayPromptTr": "Bir sempozyumda çağrılı konuşmacı yalnızca kendi hipotezini doğrulayan iki örneği anlatıp «bu modelin her kurumda kesin başarı sağlayacağı açıktır» dese kürsüye yönelik nasıl diplomatik ama eleştirel bir soru yöneltirsiniz?",
+    "roleplayPromptUz": "Simpoziumda bosh ma’ruzachi faqat o‘z gipotezasini tasdiqlovchi ikki misolni keltirib, «bu model har bir muassasada mutlaq muvaffaqiyat berishi aniq» desa, minbarga qanday diplomatik, ammo tanqidiy savol berasiz?",
+    "roleplayPromptRu": "Если на симпозиуме ключевой докладчик приведёт лишь два подтверждающих его гипотезу примера и заявит об «очевидном успехе модели в любом учреждении», какой дипломатичный, но критический вопрос вы зададите?",
+    "modelReplies": [
+      "Ufkumuzu açan bu bildiri için çok teşekkürler. İki pilot örneğin çarpıcı sonuçlar vermesine karşın, olumsuz veya nötr çıktılar üreten kurumların neden örneklem dışında bırakıldığını merak ediyorum. Zira bu noktada doğrulama yanlılığını bertaraf etmek adına karşılaştırmalı bir kontrol grubuna ihtiyaç duyulmaz mı?",
+      "Değerli katkınız için teşekkür ederim, hocam. Modelin her kurumda aynı başarıyı vereceği yargısı, kurumsal kapasitelerin eş değer olduğu yönünde örtük bir öncüle dayanıyor gibi görünüyor; bu ön kabul sınandığında sonuçların farklılaşma olasılığını nasıl değerlendiriyorsunuz?"
+    ],
+    "tipsUz": [
+      "Simpozium savol-javobida e’tirozdan oldin qisqa akademik minnatdorchilik («Değerli sunumunuz için teşekkür ederim») va diplomatik yumshatish («ihtiyatla yaklaşmak isterim», «gibi görünüyor») ishlating — shunda savolingiz «dayatmacı» emas, nufuzli va xolis eshitiladi.",
+      "«ön kabul», «örtük varsayım», «doğrulama yanlılığı» atamalarini talaffuz qilganda ohangni keskin ko‘tarmang; vazmin va «mesafeli duruş» bilan savol berish C1 ilmiy madaniyatining asosiy belgisidir."
+    ],
+    "tipsRu": [
+      "На дискуссиях симпозиума предваряйте возражение краткой благодарностью и формулами смягчения («ihtiyatla yaklaşmak isterim», «gibi görünüyor»), чтобы звучать объективно, а не «dayatmacı».",
+      "Произносите термины «ön kabul», «örtük varsayım», «doğrulama yanlılığı» ровным, сдержанным тоном («mesafeli duruş») — спокойная точность в турецкой академической среде убедительнее эмоционального напора."
+    ]
+  },
+  "reading": {
+    "title": "Akademik Sempozyumlarda Eleştirel Dinleme: Örtük Varsayımları, Bürün İpuçlarını ve Bilişsel Yanlılıkları Çözümleme",
+    "titleRu": "Критическое аудирование на научных симпозиумах: анализ скрытых допущений, просодических сигналов и когнитивных искажений",
+    "passageTr": "Üniversite sempozyumları, çalıştaylar ve uluslararası kolokyumlar, bilimsel bilginin yalnızca aktarıldığı mekânlar değil, aynı zamanda kuramsal iddiaların, yöntem tercihlerinin ve kanıt zincirlerinin canlı biçimde sınandığı eleştirel ortamlardır. Bir genel oturumda bilim kurulu tarafından titizlikle seçilmiş çağrılı konuşmacı kürsüye çıkıp özenle hazırlanmış konuşma metnini sunduğunda, dinleyicilerin önünde iki temel yol bulunur: söylenenleri akademik unvanın ağırlığına kapılarak sorgusuz sualsiz benimsemek ya da her önermeyi disiplinli bir söylem analizi süzgecinden geçirmek. C1 düzeyinde yetkin bir akademik dinleyici, yalnızca açıkça telaffuz edilen istatistiksel verilere ve somut örneklere odaklanmaz; aynı zamanda satır arasını yakalamak suretiyle konuşmacının dillendirmeden dayandığı ön kabul, örtük varsayım ve gizli öncül ağını da sistematik biçimde çözümler.\n\nBilimsel konuşmalarda en sık karşılaşılan ikna araçlarından biri, kanıtlanmamış bir yargının cümlenin mantıksal zemini gibi sunulmasıdır. Söz gelimi bir sözlü bildiri sırasında «geleneksel ölçme yöntemlerinin yetersizliği karşısında yeni yazılımın neden tek çözüm olduğu» sorusu yöneltildiğinde, geleneksel yöntemlerin gerçekten yetersiz olduğu ve yazılımın tek çözüm sunduğu iddiaları tartışmaya kapalı birer ön kabul olarak dinleyicinin zihnine yerleştirilir. Benzer biçimde, bir argümanın öncül basamaklarından biri bilerek ya da farkında olmadan atlandığında gizli öncül ortaya çıkar. Dinleyici, arka plan bilgisi ve alan hâkimiyeti sayesinde bu görünmez halkayı ayrımsayabilir; örneğin yalnızca ekonomik tasarruf verilerine bakarak eğitim kalitesinin arttığını savunan bir söylevde «düşük maliyet eşittir yüksek verimlilik» biçimindeki örtük varsayımı hemen ayırt etmek mümkündür.\n\nNe var ki akademik dinlemede anlam, yalnızca sözcüklerin sözlük karşılıklarında değil, konuşmacının ses özelliklerinde, yani bürün katmanında da gizlidir. Aynı cümle, beklenmedik bir vurgu kayması, kısa bir duraksama ya da hafif bir ironik ton eşliğinde söylendiğinde kelimelerin yüzeydeki övgüsü tersine dönebilir ve keskin bir ima doğurabilir. Özellikle konuşma metninin dışına çıkılarak yapılan söz arası açıklamalar ve başka bir araştırmaya yönelik üstü kapalı bir değini, konuşmacı tutumu hakkında en dürüst ipuçlarını verir. Keza dinleyicinin kültürel veya tarihî hafızasına yaslanan bir telmih ya da ince bir anıştırma, açık bir suçlama yapmadan rakip kuramı itibarsızlaştırmaya yarayabilir. Bu noktada eleştirel dinleyici, konuşmacının gerçekten mesafeli duruş sergileyen ihtiyatlı ve çekinceli bir bilim insanı mı, yoksa dinleyiciyi belirli bir sonuca sürükleyen dayatmacı ve yönlendirici bir hatip mi olduğunu ses ve söz dizimi sinyallerinden okumalıdır.\n\nÖte yandan söylem analizi tek yönlü bir denetim değildir; çünkü yalnızca kürsüdeki konuşmacı değil, salondaki dinleyici de çeşitli bilişsel ön yargı tuzaklarına açıktır. İnsan zihni, peşin hüküm taşıdığı bir konuda kendi inancını destekleyen kanıtları hemen hatırlayıp çelişen verileri göz ardı etme eğilimindedir; psikolojide doğrulama yanlılığı olarak adlandırılan bu mekanizma, eş zamanlı oturumlarda ve poster sunumu tartışmalarında dahi bilimsel tarafsızlığı sessizce zedeler. Bir konuşmacının saklı niyetini veya sezdirim stratejisini araştırırken, karşıt bir görüşü peşinen reddetmek de aynı ölçüde sakıncalıdır. Hâlbuki düzenleme kurulu tarafından planlanan soru-cevap bölümleri, tam da bu iki uç arasındaki sağlıklı dengeyi kurmak için vardır: ne körü körüne kabullenme ne de ön yargılı yadsıma. Velhasıl, bir üniversite sempozyumundan gerçek ilmî kazançla ayrılmak, dinlenen her cümleyi önce açık veri ile örtük anlam ekseninde ayrıştırmaya, ardından hem konuşmacının hem de kendi zihnimizin yanlılıklarını dürüst bir bilimsel süzgeçten geçirmeye bağlıdır.",
+    "question": {
+      "id": "q_tr_c1_08_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 2-xatboshisiga ko‘ra «ön kabul» (presuppozitsiya) va «gizli öncül» (yashirin mantiqiy asos) akademik nutqda tinglovchiga qanday ta’sir o‘tkazadi?",
+      "textRu": "Как, согласно второму абзацу текста, «ön kabul» (пресуппозиция) и «gizli öncül» (скрытая посылка) воздействуют на слушателя в научном докладе?",
+      "options": [
+        "Isbotlanmagan da’voni bahsga yopiq tayyor haqiqat sifatida jumla poydevoriga joylashtiradi («ön kabul») yoki mantiqiy zanjirdagi bahsli bo‘g‘inni oshkor qilmay xulosaga sakraydi («gizli öncül»)",
+        "Ma’ruzaning barcha bosqichlarini ochiq statistik jadvallar bilan isbotlab tinglovchiga to‘liq tanlov erkinligi beradi",
+        "Faqat tarixiy voqealarga adabiy ishora qilib ma’ruzaning badiiy go‘zalligini oshiradi",
+        "Tinglovchining savol berish huquqini rasman bekor qilib yalpi majlis vaqtini qisqartiradi"
+      ],
+      "correctIndex": 0,
+      "explanation": "2-xatboshida «ön kabul» isbotlanmagan hukmni bahsga yopiq asos sifatida joylashtirishi («tartışmaya kapalı birer ön kabul olarak dinleyicinin zihnine yerleştirilir»), «gizli öncül» esa mantiqiy bo‘g‘inni tushirib xulosaga o‘tishi aniq tushuntirilgan.",
+      "explanationRu": "Во втором абзаце объяснено, что «ön kabul» встраивает недоказанный тезис как закрытую для спора данность, а «gizli öncül» скрывает промежуточное звено логической цепочки.",
+      "explanations": [
+        "To‘g‘ri! Har ikki tushunchaning («ön kabul» va «gizli öncül») mexanizmi 2-xatboshiga aynan mos.",
+        "Aksincha, bu mexanizmlar isbotni chetlab o‘tib bahsli g‘oyani yashirincha o‘tkazadi.",
+        "Tarixiy/madaniy ishora «telmih» va «anıştırma» ga tegishli (3-xatboshi), «ön kabul» ga emas.",
+        "Matnda savol-javob vaqtini qisqartirish haqida so‘z yuritilmagan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_08_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "3-xatboshida muallif ma’ruzachining haqiqiy pozitsiyasini («konuşmacı tutumu») aniqlashda «söz arası» qistirmalar va «bürün» qatlamini nima uchun alohida ta’kidlaydi?",
+        "textRu": "Почему в третьем абзаце автор особо выделяет попутные ремарки («söz arası») и просодию («bürün») для распознавания позиции спикера?",
+        "options": [
+          "Chunki urg‘u siljishi, pauza, kinoyali ohang va yozma matndan chetga chiqib aytilgan qistirma izohlar yuzaki maqtovni teskarisiga burib, ma’ruzachining ehtiyotkor yoki yo‘naltiruvchi munosabatini eng ochiq ko‘rsatadi",
+          "Chunki yozma ma’ruza matnida hech qanday foydali axborot bo‘lmaydi va faqat ovoz balandligini tinglash yetarli",
+          "Chunki barcha ma’ruzachilar ataylab kinoyali ohang bilan gapirishi ilmiy kengash qoidasida belgilangan",
+          "Chunki «bürün» faqat poster taqdimotlaridagi grafik ranglarini anglatadi"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida «beklenmedik bir vurgu kayması, kısa bir duraksama ya da hafif bir ironik ton eşliğinde ... yüzeydeki övgüsü tersine dönebilir» va «konuşma metninin dışına çıkılarak yapılan söz arası açıklamalar ... konuşmacı tutumu hakkında en dürüst ipuçlarını verir» deyilgan.",
+        "explanationRu": "В третьем абзаце указано, что сдвиг ударения, пауза и иронический тон способны перевернуть буквальную похвалу, а попутные ремарки вне скрипта дают самые честные сигналы о позиции говорящего.",
+        "explanations": [
+          "To‘g‘ri! 3-xatboshidagi «bürün», «vurgu kayması», «ironik ton» va «söz arası» tahlili aniq ifodalangan.",
+          "Matnda ochiq ma’lumotlarga ham, yashirin qatlamga ham birgalikda e’tibor berish aytilgan.",
+          "Kinoyali ohang majburiy qoida emas, ma’ruzachi tutumini ochib beruvchi pragmatik signaldir.",
+          "«bürün» rang emas, nutqning ohang, urg‘u va ritm tizimi (prosodiya) dir."
+        ]
+      },
+      {
+        "id": "q_tr_c1_08_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "4-xatboshida muallif nima uchun diskurs tahlilini «bir tomonlama nazorat emas» («tek yönlü bir denetim değildir») deb ta’kidlaydi?",
+        "textRu": "Почему в четвёртом абзаце автор подчёркивает, что дискурс-анализ не является «односторонним контролем» («tek yönlü bir denetim değildir»)?",
+        "options": [
+          "Chunki faqat minbardagi ma’ruzachi emas, zaldagi tinglovchi ham o‘z kognitiv og‘ishlari («bilişsel ön yargı»), «peşin hüküm» va «doğrulama yanlılığı» ta’sirida bo‘lib, o‘z ongini ham tanqidiy g‘alvirdan o‘tkazishi zarur",
+          "Chunki simpoziumda tinglovchilar ham, ma’ruzachilar ham bir-birini mutlaqo tanqid qilmasligi kerak",
+          "Chunki diskurs tahlili faqat tashkiliy qo‘mita («düzenleme kurulu») a’zolari tomonidan olib boriladi",
+          "Chunki qarama-qarshi fikrni oldindan rad etish («peşinen reddetmek») ilmiy xolislikning eng qisqa yo‘lidir"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida «yalnızca kürsüdeki konuşmacı değil, salondaki dinleyici de çeşitli bilişsel ön yargı tuzaklarına açıktır» va «hem konuşmacının hem de kendi zihnimizin yanlılıklarını dürüst bir bilimsel süzgeçten geçirmeye bağlıdır» deb ta’kidlangan.",
+        "explanationRu": "В четвёртом абзаце поясняется, что когнитивным искажениям и предвзятости подтверждения подвержен не только спикер, но и сам слушатель, поэтому проверке подлежат обе стороны.",
+        "explanations": [
+          "To‘g‘ri! Muallif ikki tomonlama tanqidiy xolislikni (ham ma’ruzachini, ham o‘z tafakkurini tekshirishni) ilgari suradi.",
+          "Aksincha, savol-javob bo‘limlari sog‘lom ilmiy tanqid va muvozanat uchun tashkil etilgani aytilgan.",
+          "Diskurs tahlili barcha yetuk ilmiy tinglovchilarning vazifasidir.",
+          "4-xatboshida qarshi fikrni «peşinen reddetmek» xavfli va zararli («sakıncalıdır») deb baholangan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_08_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "«Tanqidiy g‘alvirdan / elakdan o‘tkazmoq» («süzgeçten geçirmek») iborasini to‘ldirish uchun bo‘shliqqa «süzgeç» so‘zini to‘g‘ri kelishik va undosh uyg‘unligida yozing:",
+      "textRu": "Допишите слово «süzgeç» в нужном падеже с учётом оглушения для идиомы «süzgeçten geçirmek» («пропускать через критический фильтр»):",
+      "blankTemplate": "Eleştirel dinleyiciler, çağrılı konuşmacının iddialarını sorgusuz sualsiz benimsemek yerine bilimsel bir ___ geçirmelidir.",
+      "acceptedAnswers": [
+        "süzgeçten",
+        "Süzgeçten"
+      ],
+      "explanation": "«süzgeç» jarangsiz «ç» undoshi va ingichka «e» unlisi bilan tugagani uchun chiqish kelishigi jarangsizlashib «-ten» shaklida qo‘shiladi: «süzgeçten geçirmek».",
+      "explanationRu": "Слово «süzgeç» оканчивается на глухую «ç» и мягкую гласную «e», поэтому исходный падеж оглушается в «-ten»: «süzgeçten geçirmek».",
+      "wrongFeedback": "«süzgeç» so‘ziga jarangsiz «ç» dan keyin «-ten» qo‘shing (ünsüz benzeşmesi): süzgeçten.",
+      "wrongFeedbackRu": "Присоедините к «süzgeç» исходный падеж с оглушением «-ten»: süzgeçten."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_08_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "Kamida 200 so‘zlik C1 tanqidiy simpozium hisoboti («Sempozyum Genel Oturumu Söylem ve Örtük Varsayım Değerlendirme Raporu») yozing. Quyidagi 4 qismni qamrab oling: 1) Qatnashgan shartli universitet simpoziumi («genel oturum», «çağrılı konuşmacı», «sözlü bildiri») ning asosiy mavzusi va ochiq tezisini qisqacha bayon qiling; 2) Ma’ruzada aniqlangan kamida bitta «ön kabul», bitta «gizli öncül / örtük varsayım» va «doğrulama yanlılığı» ni aniq misol bilan ochib bering; 3) Ma’ruzachining «bürün», «vurgu kayması», «ironik ton» yoki «söz arası» qistirmalari uning «konuşmacı tutumu» ni («ihtiyatlı / mesafeli duruş» vs «dayatmacı / yönlendirici») qanday ko‘rsatganini tahlil qiling; 4) Tinglovchi o‘z «bilişsel ön yargı» va «peşin hüküm» idan xoli ravishda qanday «süzgeçten geçirmek» tavsiyasini berishini xulosalang.",
+      "textRu": "Напишите критический аналитический отчёт о симпозиуме уровня C1 объёмом не менее 200 слов («Sempozyum Genel Oturumu Söylem ve Örtük Varsayım Değerlendirme Raporu»). Включите 4 части: 1) кратко опишите пленарный доклад («genel oturum», «çağrılı konuşmacı», «sözlü bildiri»); 2) разберите выявленные «ön kabul», «gizli öncül / örtük varsayım» и «doğrulama yanlılığı»; 3) проанализируйте, как «bürün», «vurgu kayması», «ironik ton» и «söz arası» раскрыли позицию говорящего («konuşmacı tutumu»); 4) подведите итог о защите слушателя от «bilişsel ön yargı» и «peşin hüküm».",
+      "contextSnippet": "Qolip: Bilim kurulu tarafından düzenlenen genel oturumda çağrılı konuşmacı... | İlk bakışta ikna edici görünen bu sözlü bildiri, söylem analizi süzgecinden geçirildiğinde iki temel ön kabul... | Bürün katmanında ise vurgu kayması ve söz arası bir değini... | Dolayısıyla ne peşin hükümle reddetmek ne de sorgusuz sualsiz benimsemek...",
+      "sampleResponse": "Üniversitemizin bilim kurulu ve düzenleme kurulu iş birliğiyle gerçekleştirilen Yükseköğretimde Dijital Dönüşüm Sempozyumunun genel oturumunda, çağrılı konuşmacı yapay zekâ tabanlı ölçme sistemlerinin akademik başarıyı hızla artırdığını savunan kapsamlı bir sözlü bildiri sundu. İlk bakışta tutarlı verilerle desteklenmiş izlenimi veren bu konuşma metni, söylem analizi açısından ayrıntılı biçimde süzgeçten geçirildiğinde üç önemli örtük katman göze çarpmaktadır.\n\nÖncelikle konuşmacı, «otomatik geri bildirimin öğrenmeyi neden geleneksel danışmanlıktan daha verimli kıldığını» tartışırken bu üstünlüğü kanıtlanmış bir gerçek gibi sunarak tartışmalı bir ön kabul üretmiştir. İkinci olarak, yalnızca teknik altyapısı güçlü iki seçkin kurumdan alınan olumlu istatistiklerin tüm üniversitelere genellenmesi, açık bir doğrulama yanlılığı örneği oluşturmakta ve «yüksek hız eşittir derin kavrayış» şeklindeki gizli öncül üzerine oturmaktadır. Üçüncü olarak bürün katmanında, konuşmacının yüz yüze değerlendirme yöntemlerine yönelik söz arası bir değinide yaptığı belirgin vurgu kayması ve ironik ton, mesafeli duruş yerine hafifçe yönlendirici bir konuşmacı tutumu sergilediğini sezdirmektedir.\n\nBununla birlikte kolokyum bölümünde salondaki katılımcıların da kendi bilişsel ön yargı mekanizmalarını denetlemesi büyük önem taşır; hâlbuki teknolojik yeniliklere karşı peşin hüküm besleyerek sunulan tüm bulguları peşinen reddetmek de bilimsel tarafsızlıkla bağdaşmaz. Sonuç olarak, bir sempozyum bildirisi ne kürsünün saygınlığına kapılarak sorgusuz sualsiz benimsenmeli ne de ideolojik bir refleksle dışlanmalıdır; tam tersine, satır arasını yakalamak ve açık veri ile örtük varsayım arasındaki sınırı ihtiyatlı, çekinceli bir yöntemle ayırt etmek akademik dinlemenin temel ilkesi olmalıdır.",
+      "rubricCriteria": [
+        {
+          "id": "c1_08_w_c1",
+          "labelUz": "Kamida 200 ta turkcha so‘z va 4 bosqichli tuzilma (ma’ruza mazmuni → yashirin taxmin va tarafkashlik → prosodiya/ohang tahlili → ikki tomonlama xolis xulosa)",
+          "labelRu": "Не менее 200 турецких слов и 4-частная структура отчёта"
+        },
+        {
+          "id": "c1_08_w_c2",
+          "labelUz": "Simpozium va diskurs tahlili terminlari («genel oturum», «ön kabul», «gizli öncül», «doğrulama yanlılığı», «bürün», «vurgu kayması», «süzgeçten geçirmek») aniq qo‘llangan",
+          "labelRu": "Точно использованы термины симпозиума и дискурс-анализа"
+        },
+        {
+          "id": "c1_08_w_c3",
+          "labelUz": "Tinglovchining o‘z kognitiv og‘ishlari («bilişsel ön yargı», «peşin hüküm») ham muvozanatli baholangan",
+          "labelRu": "Сбалансированно учтены и когнитивные искажения самого слушателя"
+        },
+        {
+          "id": "c1_08_w_c4",
+          "labelUz": "TDK imlosi («hâlbuki», sirkumfleks, nuqtali vergul) va vazmin C1 akademik registr saqlangan",
+          "labelRu": "Соблюдены орфография TDK и сдержанный академический регистр C1"
+        }
+      ],
+      "explanation": "Namunaviy hisobotda simpozium tuzilmasi, «ön kabul», «doğrulama yanlılığı», «gizli öncül», «bürün / vurgu kayması / ironik ton» hamda tinglovchining o‘z «bilişsel ön yargı» sini nazorat qilish zarurati C1 akademik darajada ochib berilgan.",
+      "explanationRu": "В образцовом отчёте уровня C1 последовательно разобраны пресуппозиции, предвзятость подтверждения, скрытая посылка, просодические сигналы и самокритика слушателя."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_08_trap",
+      "skillDomain": "listening",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba simpozium hisobotida «peşinen» ravishini va «yaklaşmak» fe’lining kelishik boshqaruvini noto‘g‘ri yozdi. Grammatik va uslubiy jihatdan to‘liq to‘g‘ri C1 turkcha gapni tanlang:",
+      "textRu": "Студент ошибся в форме наречия «peşinen» и в падежном управлении глагола «yaklaşmak». Выберите грамматически и стилистически безупречный вариант C1:",
+      "sentenceWithError": "Konuşmacının örtük varsayımlarını peşin kabul etmek yerine bu iddiaları ihtiyatla yaklaşmalı ve verileri süzgeçten geçirmeliyiz.",
+      "options": [
+        "Konuşmacının örtük varsayımlarını peşin kabul etmek yerine bu iddialara ihtiyatla yaklaşmalı ve verileri süzgeçten geçirmeliyiz.",
+        "Konuşmacının örtük varsayımlarını sorgusuz sualsiz kabul etmek yerine bu iddiaları ihtiyatla yaklaşmalı ve verileri süzgeçden geçirmeliyiz.",
+        "Konuşmacının örtük varsayımlarını peşinen kabul etmek yerine bu iddialara ihtiyatla yaklaşmalı ve verileri süzgeçten geçirmeliyiz.",
+        "Konuşmacının örtük varsayımlarını peshin kabul etmek yerine bu iddialardan ihtiyatla yaklaşmalı ve verileri süzgeçten geçirmeliyiz."
+      ],
+      "correctIndex": 2,
+      "explanation": "1) «oldindan/apriori qabul qilmoq» — «peşinen kabul etmek» (sifat «peşin» emas!); 2) «yaklaşmak» jo‘nalish kelishigini (-a) boshqaradi («bu iddialara ihtiyatla yaklaşmalı»); 3) «süzgeçten» jarangsiz «ç» dan keyin «-ten» bilan yoziladi.",
+      "explanationRu": "1) Наречие «априори / заранее» имеет форму «peşinen»; 2) глагол «yaklaşmak» управляет дательным падежом («bu iddialara»); 3) после глухой «ç» требуется «süzgeçten».",
+      "explanations": [
+        "«peşin kabul etmek» noto‘g‘ri; ravish shakli «peşinen kabul etmek» kerak.",
+        "«bu iddiaları yaklaşmalı» (tushum kelishigi) va «süzgeçden» (undosh moslashuvi buzilgan) ikkalasi ham xato.",
+        "To‘g‘ri! «peşinen kabul etmek», «bu iddialara ihtiyatla yaklaşmalı» va «süzgeçten geçirmeliyiz» 100% benuqson.",
+        "«peshin» o‘zbekcha imlo xatosi, «iddialardan yaklaşmalı» esa noto‘g‘ri kelishik."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_08_001",
+      "lemma": "ön kabul",
+      "pos": "tamlama",
+      "uz": "dastlabki e’tirof, yashirin taxmin (presuppozitsiya)",
+      "ru": "пресуппозиция, исходное допущение",
+      "exampleTr": "Konuşmacının tüm argümanı, teknolojik ilerlemenin her zaman refah üreteceği yönündeki tartışmalı bir ön kabule dayanıyor.",
+      "exampleUz": "Ma’ruzachining butun argumenti texnologik taraqqiyot doim farovonlik yaratadi degan bahsli dastlabki taxminga tayanadi.",
+      "exampleRu": "Весь аргумент докладчика опирается на спорную пресуппозицию о том, что технологический прогресс всегда создаёт благосостояние.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_002",
+      "lemma": "örtük varsayım",
+      "pos": "tamlama",
+      "uz": "yashirin faraz, oshkor aytilmagan taxmin",
+      "ru": "скрытое допущение, имплицитная предпосылка",
+      "exampleTr": "Sempozyum sunumunu dinlerken açıkça dile getirilmeyen örtük varsayımları not almak eleştirel değerlendirme için temeldir.",
+      "exampleUz": "Simpozium taqdimotini tinglayotganda ochiq aytilmagan yashirin farazlarni qayd etib borish tanqidiy baholashning asosidir.",
+      "exampleRu": "При прослушивании доклада на симпозиуме фиксация невысказанных скрытых допущений является основой критической оценки.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_003",
+      "lemma": "örtük anlam",
+      "pos": "tamlama",
+      "uz": "yashirin ma’no, tagma’no",
+      "ru": "имплицитный (скрытый) смысл",
+      "exampleTr": "Akademisyenlerin diplomatik ifadelerinin ardındaki örtük anlamı çözebilmek ileri düzey dinleme becerisi gerektirir.",
+      "exampleUz": "Olimlarning diplomatik iboralari ortidagi yashirin ma’noni anglay olish yuqori darajadagi tinglash ko‘nikmasini talab qiladi.",
+      "exampleRu": "Способность распознать скрытый смысл за дипломатичными формулировками учёных требует продвинутого навыка аудирования.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_004",
+      "lemma": "sezdirim",
+      "pos": "isim",
+      "uz": "implikatura, ishora orqali anglatish",
+      "ru": "импликатура, косвенный намёк",
+      "exampleTr": "Dinleyiciler konuşmacının yalnızca veri sunmadığını, kurumsal ihmali eleştiren güçlü bir sezdirim kurduğunu fark etti.",
+      "exampleUz": "Tinglovchilar ma’ruzachi shunchaki ma’lumot bermayotganini, balki muassasaviy beparvolikni tanqid qiluvchi kuchli implikatura qurayotganini payqadilar.",
+      "exampleRu": "Слушатели заметили, что докладчик не просто представляет данные, а выстраивает сильную импликатуру с критикой институциональной халатности.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_005",
+      "lemma": "sezdirmek",
+      "pos": "fiil",
+      "uz": "bilintirmay ishora qilmoq, sezdirmoq",
+      "ru": "давать понять косвенно, намекать",
+      "exampleTr": "Konuşmacı önceki çalışmayı doğrudan reddetmeden yöntemsel zayıflıklarını seçtiği sıfatlarla ustaca sezdirdi.",
+      "exampleUz": "Ma’ruzachi avvalgi tadqiqotni to‘g‘ridan-to‘g‘ri rad etmasdan, uning metodik zaifliklarini tanlagan sifatlari orqali mohirona sezdirdi.",
+      "exampleRu": "Не отвергая предыдущее исследование напрямую, докладчик тонко дал понять о его методологических слабостях через выбор определений.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_006",
+      "lemma": "ima",
+      "pos": "isim",
+      "uz": "ishora, kinoyali anglatish",
+      "ru": "намёк, подтекст",
+      "exampleTr": "Tartışma bölümündeki her soru masum bir merak taşımaz; bazıları ince bir eleştirel ima barındırır.",
+      "exampleUz": "Muhokama qismidagi har bir savol oddiy qiziqishdan iborat emas; ayrimlari nozik tanqidiy ishorani o‘z ichiga oladi.",
+      "exampleRu": "Не каждый вопрос в секции дискуссии выражает простое любопытство; некоторые содержат тонкий критический намёк.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_007",
+      "lemma": "alt anlam",
+      "pos": "tamlama",
+      "uz": "tagma’no, ikkilamchi yashirin mazmun",
+      "ru": "подтекст, глубинное значение",
+      "exampleTr": "Sözlü bildiriyi ikinci kez dinlediğimizde ilk seferde kaçırdığımız pek çok alt anlam netlik kazandı.",
+      "exampleUz": "Og‘zaki ma’ruzani ikkinchi marta tinglaganimizda birinchi safar e’tibordan chetda qolgan ko‘plab tagma’nolar oydinlashdi.",
+      "exampleRu": "Когда мы прослушали устный доклад во второй раз, прояснились многие подтексты, упущенные при первом прослушивании.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_008",
+      "lemma": "arka plan bilgisi",
+      "pos": "tamlama",
+      "uz": "fon bilimi, oldindan ma’lum kontekst",
+      "ru": "фоновые знания",
+      "exampleTr": "Alandaki temel tartışmalara dair arka plan bilgisi olmadan sempozyumdaki kısa göndermeleri yakalamak güçtür.",
+      "exampleUz": "Sohadagi asosiy munozaralar haqida fon bilimisiz simpoziumdagi qisqa ishoralarni ilg‘ab olish qiyin.",
+      "exampleRu": "Без фоновых знаний о ключевых дискуссиях в области трудно уловить краткие отсылки на симпозиуме.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_009",
+      "lemma": "öncül",
+      "pos": "isim",
+      "uz": "mantiqiy asos, boshlang‘ich shart (premisa)",
+      "ru": "посылка, предпосылка (логическая)",
+      "exampleTr": "Sonuç önermesi mantıksal olarak geçerli görünse de dayandığı ilk öncül ampirik verilerle çelişmektedir.",
+      "exampleUz": "Xulosa hukmi mantiqan to‘g‘ri ko‘rinsa-da, u tayangan birinchi mantiqiy asos empirik ma’lumotlarga zid kelmoqda.",
+      "exampleRu": "Хотя итоговый вывод кажется логически верным, исходная посылка, на которую он опирается, противоречит эмпирическим данным.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_010",
+      "lemma": "gizli öncül",
+      "pos": "tamlama",
+      "uz": "yashirin mantiqiy asos (entimema asosi)",
+      "ru": "скрытая посылка",
+      "exampleTr": "Akademik dinleme alıştırmalarında konuşmacının dile getirmeden kabul ettiği gizli öncül mutlaka açığa çıkarılmalıdır.",
+      "exampleUz": "Akademik tinglash mashqlarida ma’ruzachi tilga olmasdan qabul qilgan yashirin mantiqiy asos albatta ochib berilishi kerak.",
+      "exampleRu": "В упражнениях по академическому аудированию необходимо выявить скрытую посылку, принимаемую докладчиком по умолчанию.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_011",
+      "lemma": "saklı niyet",
+      "pos": "tamlama",
+      "uz": "yashirin maqsad/niyat",
+      "ru": "скрытое намерение, скрытый умысел",
+      "exampleTr": "Dinleyici, istatistiklerin hangi saklı niyetle belirli bir zaman aralığına daraltıldığını sorgulamalıdır.",
+      "exampleUz": "Tinglovchi statistik ma’lumotlar qanday yashirin niyat bilan muayyan vaqt oralig‘iga toraytirilganini surishtirishi kerak.",
+      "exampleRu": "Слушатель должен задаться вопросом, с каким скрытым намерением статистика была сужена до определённого временного отрезка.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_012",
+      "lemma": "konferans bildirisi",
+      "pos": "tamlama",
+      "uz": "konferensiya ma’ruzasi",
+      "ru": "доклад на конференции",
+      "exampleTr": "Yirmi dakikalık konferans bildirisi sırasında araştırmacı yalnızca en çarpıcı üç bulguya odaklandı.",
+      "exampleUz": "Yigirma daqiqalik konferensiya ma’ruzasi davomida tadqiqotchi faqat eng muhim uchta natijaga e’tibor qaratdi.",
+      "exampleRu": "Во время двадцатиминутного доклада на конференции исследователь сосредоточился лишь на трёх наиболее ярких результатах.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_013",
+      "lemma": "çağrılı konuşmacı",
+      "pos": "tamlama",
+      "uz": "taklif etilgan bosh ma’ruzachi (keynote speaker)",
+      "ru": "приглашённый (ключевой) докладчик",
+      "exampleTr": "Sempozyumun çağrılı konuşmacısı, açılış dersinde dil politikalarının toplumsal bellek üzerindeki etkisini irdeledi.",
+      "exampleUz": "Simpoziumning taklif etilgan bosh ma’ruzachisi ochilish ma’ruzasida til siyosatining ijtimoiy xotiraga ta’sirini tahlil qildi.",
+      "exampleRu": "Приглашённый докладчик симпозиума в вступительной лекции рассмотрел влияние языковой политики на общественную память.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_014",
+      "lemma": "bilim kurulu",
+      "pos": "tamlama",
+      "uz": "ilmiy kengash, ilmiy qo‘mita",
+      "ru": "научный комитет, учёный совет",
+      "exampleTr": "Gönderilen bildiri özetleri farklı üniversitelerden akademisyenlerin yer aldığı bilim kurulu tarafından değerlendirildi.",
+      "exampleUz": "Yuborilgan ma’ruza tezislari turli universitet olimlaridan iborat ilmiy qo‘mita tomonidan baholandi.",
+      "exampleRu": "Поданные тезисы докладов были оценены научным комитетом, состоящим из учёных разных университетов.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_015",
+      "lemma": "düzenleme kurulu",
+      "pos": "tamlama",
+      "uz": "tashkiliy qo‘mita",
+      "ru": "организационный комитет",
+      "exampleTr": "Düzenleme kurulu, yoğun katılım sebebiyle tartışma oturumlarının süresini on beşer dakika uzatma kararı aldı.",
+      "exampleUz": "Tashkiliy qo‘mita ishtirokchilar ko‘pligi sababli munozara sessiyalarining davomiyligini o‘n besh daqiqadan uzaytirishga qaror qildi.",
+      "exampleRu": "Организационный комитет решил продлить дискуссионные секции на пятнадцать минут из-за высокого числа участников.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_016",
+      "lemma": "çalıştay",
+      "pos": "isim",
+      "uz": "seminar-trening, amaliy ilmiy yig‘in (vorkshop)",
+      "ru": "воркшоп, научно-практический семинар",
+      "exampleTr": "Sempozyumun ikinci gününde genç araştırmacılar için nitel veri kodlama tekniklerine odaklanan bir çalıştay düzenlendi.",
+      "exampleUz": "Simpoziumning ikkinchi kunida yosh tadqiqotchilar uchun sifatli ma’lumotlarni kodlash usullariga bag‘ishlangan amaliy seminar o‘tkazildi.",
+      "exampleRu": "Во второй день симпозиума для молодых исследователей провели воркшоп, посвящённый техникам кодирования качественных данных.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_017",
+      "lemma": "kolokyum",
+      "pos": "isim",
+      "uz": "kollokvium, tor doiradagi ilmiy muhokama",
+      "ru": "коллоквиум",
+      "exampleTr": "Bölüm içi kolokyumlarda doktora adayları tezlerinin kuramsal çerçevesini öğretim üyelerinin eleştirisine sunar.",
+      "exampleUz": "Kafedra ichidagi kollokviumlarda doktorantlar dissertatsiyalarining nazariy doirasini professor-o‘qituvchilar muhokamasiga taqdim etadilar.",
+      "exampleRu": "На кафедральных коллоквиумах докторанты представляют теоретическую рамку своих диссертаций на суд преподавателей.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_018",
+      "lemma": "söylev",
+      "pos": "isim",
+      "uz": "nutq, tantanali akademik chiqish",
+      "ru": "речь, торжественное выступление",
+      "exampleTr": "Rektörün açılış söylevi, bilimsel özerklik ile toplumsal sorumluluk arasındaki hassas dengeye odaklandı.",
+      "exampleUz": "Rektorning ochilish nutqi ilmiy muxtoriyat va ijtimoiy mas’uliyat o‘rtasidagi nozik muvozanatga qaratildi.",
+      "exampleRu": "Вступительная речь ректора была посвящена тонкому балансу между научной автономией и общественной ответственностью.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_019",
+      "lemma": "bildiri sunmak",
+      "pos": "fiil",
+      "uz": "ilmiy ma’ruza taqdim etmoq",
+      "ru": "выступать с научным докладом",
+      "exampleTr": "Uluslararası bir kongrede ilk kez bildiri sunmak akademik öz güveni geliştiren en önemli adımlardan biridir.",
+      "exampleUz": "Xalqaro kongressda ilk bor ilmiy ma’ruza taqdim etish akademik ishonchni rivojlantiradigan eng muhim qadamlardan biridir.",
+      "exampleRu": "Первое выступление с докладом на международном конгрессе — один из важнейших шагов к академической уверенности.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_020",
+      "lemma": "kürsüye çıkmak",
+      "pos": "fiil",
+      "uz": "minbarga chiqmoq, nutq so‘zlash uchun sahnaga ko‘tarilmoq",
+      "ru": "выходить на трибуну",
+      "exampleTr": "Oturum başkanının kısa tanıtımının ardından konuk profesör alkışlarla kürsüye çıktı ve sunumuna başladı.",
+      "exampleUz": "Majlis raisining qisqa tanishtiruvidan so‘ng mehmon professor qarsaklar ostida minbarga chiqdi va taqdimotini boshladi.",
+      "exampleRu": "После краткого представления председателя приглашённый профессор под аплодисменты вышел на трибуну и начал презентацию.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_021",
+      "lemma": "sözlü bildiri",
+      "pos": "tamlama",
+      "uz": "og‘zaki ilmiy ma’ruza",
+      "ru": "устный доклад",
+      "exampleTr": "Sözlü bildiri oturumlarında her araştırmacıya sunum için on beş, sorular için ise beş dakika ayrılmaktadır.",
+      "exampleUz": "Og‘zaki ma’ruza sessiyalarida har bir tadqiqotchiga taqdimot uchun o‘n besh, savollar uchun esa besh daqiqa ajratiladi.",
+      "exampleRu": "На секциях устных докладов каждому исследователю отводится пятнадцать минут на выступление и пять минут на вопросы.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_022",
+      "lemma": "poster sunumu",
+      "pos": "tamlama",
+      "uz": "poster taqdimoti",
+      "ru": "стендовый (постерный) доклад",
+      "exampleTr": "Poster sunumu alanı, katılımcıların grafikler ve ön bulgular üzerine bire bir sohbet etmesine imkân tanıdı.",
+      "exampleUz": "Poster taqdimoti maydoni ishtirokchilarga grafiklar va dastlabki natijalar yuzasidan yuzma-yuz suhbatlashish imkonini berdi.",
+      "exampleRu": "Зона стендовых докладов позволила участникам лично обсудить графики и предварительные результаты.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_023",
+      "lemma": "eş zamanlı oturum",
+      "pos": "tamlama",
+      "uz": "parallel sessiya, bir vaqtda o‘tadigan sho‘ba yig‘ilishi",
+      "ru": "параллельная секция",
+      "exampleTr": "Üç farklı salonda yürütülen eş zamanlı oturum programı nedeniyle dinleyiciler önceden tercih yapmak zorunda kaldı.",
+      "exampleUz": "Uchta alohida zalda o‘tkazilgan parallel sessiya dasturi sababli tinglovchilar oldindan tanlov qilishga majbur bo‘ldilar.",
+      "exampleRu": "Из-за программы параллельных секций в трёх разных залах слушателям пришлось заранее выбрать интересующие доклады.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_024",
+      "lemma": "genel oturum",
+      "pos": "tamlama",
+      "uz": "yalpi majlis (plenar sessiya)",
+      "ru": "пленарное заседание",
+      "exampleTr": "Tüm katılımcıların bir araya geldiği genel oturumda sempozyumun ortak sonuç bildirgesi taslağı okundu.",
+      "exampleUz": "Barcha ishtirokchilar jamlangan yalpi majlisda simpoziumning umumiy yakuniy bayonoti loyihasi o‘qib eshittirildi.",
+      "exampleRu": "На пленарном заседании, собравшем всех участников, был зачитан проект итоговой декларации симпозиума.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_025",
+      "lemma": "konuşma metni",
+      "pos": "tamlama",
+      "uz": "nutq matni, ma’ruza skripti",
+      "ru": "текст выступления, скрипт доклада",
+      "exampleTr": "Konuşmacı elindeki konuşma metnine bire bir bağlı kalmak yerine dinleyicilerin tepkisine göre örneklerini çeşitlendirdi.",
+      "exampleUz": "Ma’ruzachi qo‘lidagi nutq matniga so‘zma-so‘z bog‘lanib qolmasdan, tinglovchilarning munosabatiga qarab misollarini boyitdi.",
+      "exampleRu": "Вместо того чтобы дословно держаться текста выступления, докладчик варьировал примеры в зависимости от реакции аудитории.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_026",
+      "lemma": "vurgu kayması",
+      "pos": "tamlama",
+      "uz": "urg‘u siljishi",
+      "ru": "сдвиг ударения, смещение смыслового акцента",
+      "exampleTr": "Cümle içindeki küçük bir vurgu kayması konuşmacının hangi unsura mesafe koyduğunu dinleyiciye anında belli eder.",
+      "exampleUz": "Gap ichidagi kichik bir urg‘u siljishi ma’ruzachi qaysi jihatga shubha bilan qarayotganini tinglovchiga darhol bildiradi.",
+      "exampleRu": "Небольшое смещение смыслового акцента в предложении сразу выдаёт слушателю, от какого элемента дистанцируется говорящий.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_027",
+      "lemma": "bürün",
+      "pos": "isim",
+      "uz": "prosodiya (nutq ohangi, urg‘u va ritmi)",
+      "ru": "просодия (интонация, ритм и ударение речи)",
+      "exampleTr": "Yalnızca sözcük seçimi değil bürün özellikleri de konuşmacının ironi ya da kesinlik taşıdığını gösterir.",
+      "exampleUz": "Nafaqat so‘z tanlovi, balki prosodiya xususiyatlari ham ma’ruzachi kinoya yoki qat’iyat ifodalayotganini ko‘rsatadi.",
+      "exampleRu": "Не только выбор слов, но и просодические особенности показывают, выражает ли говорящий иронию или уверенность.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_028",
+      "lemma": "ironik ton",
+      "pos": "tamlama",
+      "uz": "kinoyali ohang",
+      "ru": "иронический тон",
+      "exampleTr": "Panelist, rakip kuramın kusursuz işlediğini söylerken kullandığı ironik ton ile aslında ciddi bir çelişkiye işaret etti.",
+      "exampleUz": "Panel ishtirokchisi raqib nazariya benuqson ishlashini aytayotganda qo‘llagan kinoyali ohangi bilan aslida jiddiy ziddiyatga ishora qildi.",
+      "exampleRu": "Говоря о безупречной работе конкурирующей теории, участник панели ироническим тоном указал на серьёзное противоречие.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_029",
+      "lemma": "mesafeli duruş",
+      "pos": "tamlama",
+      "uz": "masofali va xolis pozitsiya",
+      "ru": "отстранённая (дистанцированная) позиция",
+      "exampleTr": "Akademik konuşmacının kendi verilerine dahi mesafeli duruş sergilemesi bilimsel nesnelliğin güçlü bir göstergesidir.",
+      "exampleUz": "Akademik ma’ruzachining hatto o‘z ma’lumotlariga ham masofali pozitsiyadan qarashi ilmiy xolislikning kuchli belgisidir.",
+      "exampleRu": "Дистанцированная позиция докладчика даже по отношению к собственным данным служит убедительным признаком научной объективности.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_030",
+      "lemma": "ihtiyatlı",
+      "pos": "sıfat",
+      "uz": "ehtiyotkor, vazmin (bayonotda)",
+      "ru": "осторожный, сдержанный (в суждениях)",
+      "exampleTr": "Veriler henüz ön aşamada olduğu için araştırmacı sunum boyunca son derece ihtiyatlı bir dil tercih etti.",
+      "exampleUz": "Ma’lumotlar hali dastlabki bosqichda bo‘lgani uchun tadqiqotchi taqdimot davomida nihoyatda ehtiyotkor tilni tanladi.",
+      "exampleRu": "Поскольку данные ещё находятся на предварительной стадии, исследователь на протяжении всего доклада придерживался крайне осторожных формулировок.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_031",
+      "lemma": "ihtiyatla yaklaşmak",
+      "pos": "fiil",
+      "uz": "ehtiyotkorlik bilan yondashmoq",
+      "ru": "подходить с осторожностью, относиться настороженно",
+      "exampleTr": "Tek bir bölgeden toplanan anketlere dayalı büyük iddialara her zaman ihtiyatla yaklaşmak gerekir.",
+      "exampleUz": "Faqat bitta hududdan yig‘ilgan so‘rovnomalarga asoslangan katta da’volarga doim ehtiyotkorlik bilan yondashish lozim.",
+      "exampleRu": "К громким утверждениям, основанным на опросах из одного региона, всегда следует подходить с осторожностью.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_032",
+      "lemma": "çekinceli",
+      "pos": "sıfat",
+      "uz": "e’tirozli, shubha va izoh bilan qaraydigan",
+      "ru": "насторожённый, с оговорками",
+      "exampleTr": "Salonun önemli bir bölümü konuşmacının ekonomik öngörülerine karşı çekinceli bir tavır sergiledi.",
+      "exampleUz": "Zaldagilarning salmoqli qismi ma’ruzachining iqtisodiy bashoratlariga nisbatan ehtiyotkor va shubhali munosabat bildirdi.",
+      "exampleRu": "Значительная часть аудитории отнеслась к экономическим прогнозам докладчика с оговорками.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_033",
+      "lemma": "sorgusuz sualsiz",
+      "pos": "zarf",
+      "uz": "so‘roqsiz-savolsiz, tanqidiy tekshirmasdan",
+      "ru": "беспрекословно, некритично, без вопросов",
+      "exampleTr": "Üniversite eğitiminde otorite figürlerinin görüşlerini sorgusuz sualsiz benimsemek yerine kanıt aramak esastır.",
+      "exampleUz": "Universitet ta’limida nufuzli shaxslarning fikrlarini tekshirmasdan qabul qilish o‘rniga dalil izlash asosiy qoidadir.",
+      "exampleRu": "В университетском образовании главным является поиск доказательств, а не некритичное принятие мнений авторитетов.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_034",
+      "lemma": "peşin hüküm",
+      "pos": "tamlama",
+      "uz": "oldindan chiqarilgan biryoqlama hukm",
+      "ru": "предвзятое суждение, предубеждение",
+      "exampleTr": "Eleştirel dinleyici, konuşmacının kimliğine bakarak peşin hüküm geliştirmekten bilinçli olarak kaçınır.",
+      "exampleUz": "Tanqidiy tinglovchi ma’ruzachining shaxsiga qarab oldindan biryoqlama hukm chiqarishdan ongli ravishda tiyiladi.",
+      "exampleRu": "Критически настроенный слушатель сознательно избегает вынесения предвзятых суждений по личности выступающего.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_035",
+      "lemma": "peşinen",
+      "pos": "zarf",
+      "uz": "oldindan, avvaldan",
+      "ru": "заранее, априори",
+      "exampleTr": "Alternatif açıklamaları peşinen reddetmek bilimsel merakın ve verimli tartışmanın önünü kapatır.",
+      "exampleUz": "Muqobil tushuntirishlarni oldindan rad etish ilmiy qiziqish va samarali munozara yo‘lini to‘sadi.",
+      "exampleRu": "Априорное отвержение альтернативных объяснений закрывает путь для научного поиска и плодотворной дискуссии.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_036",
+      "lemma": "söz arası",
+      "pos": "tamlama",
+      "uz": "nutq orasida qistirib o‘tilgan izoh/gap",
+      "ru": "попутная ремарка, замечание вскользь",
+      "exampleTr": "Konuşmacının söz arası aktardığı o kısa anekdot, aslında kuramsal duruşunun temelini açıkça ele verdi.",
+      "exampleUz": "Ma’ruzachi nutq orasida qistirib o‘tgan o‘sha qisqa voqea aslida uning nazariy pozitsiyasining asosini ochiq ko‘rsatib qo‘ydi.",
+      "exampleRu": "Короткий случай, упомянутый докладчиком вскользь, на деле отчётливо раскрыл основу его теоретической позиции.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_037",
+      "lemma": "değini",
+      "pos": "isim",
+      "uz": "qisqa to‘xtalib o‘tish, tilga olish",
+      "ru": "краткое упоминание, отсылка",
+      "exampleTr": "Sunumda yirminci yüzyıl felsefesine yapılan kısa değiniler dinleyicinin dikkatini tarihsel sürekliliğe çekti.",
+      "exampleUz": "Taqdimotda yigirmanchi asr falsafasiga qilingan qisqa to‘xtalib o‘tishlar tinglovchi diqqatini tarixiy izchillikka tortdi.",
+      "exampleRu": "Краткие упоминания философии двадцатого века в докладе привлекли внимание аудитории к исторической преемственности.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_038",
+      "lemma": "telmih",
+      "pos": "isim",
+      "uz": "talmeh, mashhur tarixiy yoki adabiy hodisaga ishora",
+      "ru": "аллюзия на историческое или культурное событие",
+      "exampleTr": "Konuşmacının klasik bir metne yaptığı telmih, salonun kültürel birikimine yaslanan zarif bir retorik hamleydi.",
+      "exampleUz": "Ma’ruzachining mumtoz matnga qilgan talmehi zalning madaniy salohiyatiga tayangan nafis ritorik harakat edi.",
+      "exampleRu": "Аллюзия докладчика на классический текст была тонким риторическим ходом, рассчитанным на культурный кругозор аудитории.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_039",
+      "lemma": "anıştırma",
+      "pos": "isim",
+      "uz": "allyuziya, bilvosita eslatish",
+      "ru": "аллюзия, косвенное напоминание",
+      "exampleTr": "Metindeki ince anıştırma, geçen yıl tartışma yaratan bir kamu raporuna doğrudan ad vermeden gönderme yapmaktadır.",
+      "exampleUz": "Matndagi nozik allyuziya o‘tgan yili bahsga sabab bo‘lgan davlat hisobotiga nomini aytmasdan ishora qilmoqda.",
+      "exampleRu": "Тонкая аллюзия в тексте, не называя его прямо, отсылает к прошлогоднему резонансному государственному докладу.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_040",
+      "lemma": "anıştırmak",
+      "pos": "fiil",
+      "uz": "bilvosita eslatmoq, ishora qilmoq",
+      "ru": "намекать на, косвенно напоминать",
+      "exampleTr": "Profesör, kuramsal krizi anlatırken yakın dönemdeki bir akademik skandalı dolaylı sözlerle anıştırdı.",
+      "exampleUz": "Professor nazariy inqirozni tushuntirar ekan, yaqinda yuz bergan akademik mojaroni bilvosita so‘zlar bilan eslatib o‘tdi.",
+      "exampleRu": "Описывая теоретический кризис, профессор косвенными формулировками намекнул на недавний академический скандал.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_041",
+      "lemma": "ayrımsamak",
+      "pos": "fiil",
+      "uz": "nozik farqini ilg‘amoq, sezib qolmoq",
+      "ru": "различать тонкие нюансы, улавливать разницу",
+      "exampleTr": "Deneyimli bir dinleyici, kanıtlanmış bir olgu ile kişisel yorum arasındaki sınırı anında ayrımsayabilir.",
+      "exampleUz": "Tajribali tinglovchi isbotlangan fakt bilan shaxsiy talqin o‘rtasidagi chegarani darhol ilg‘ab oladi.",
+      "exampleRu": "Опытный слушатель способен мгновенно уловить границу между доказанным фактом и личной интерпретацией.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_042",
+      "lemma": "ayırt etmek",
+      "pos": "fiil",
+      "uz": "farqlamoq, ajratib olmoq",
+      "ru": "отличать, разграничивать",
+      "exampleTr": "Konferans notları alırken ana tezi destekleyen kanıtlarla yan örnekleri birbirinden ayırt etmek büyük kolaylık sağlar.",
+      "exampleUz": "Konferensiya konspektini olishda asosiy tezisni qo‘llovchi dalillar bilan yordamchi misollarni bir-biridan ajratish katta qulaylik beradi.",
+      "exampleRu": "При конспектировании лекции умение отличать доказательства основного тезиса от побочных примеров сильно помогает.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_043",
+      "lemma": "süzgeçten geçirmek",
+      "pos": "deyim",
+      "uz": "tanqidiy g‘alvirdan o‘tkazmoq, elakdan o‘tkazmoq",
+      "ru": "пропускать через критический фильтр, тщательно проверять",
+      "exampleTr": "Her akademik iddiayı yöntem ve kaynak güvenilirliği açısından eleştirel bir süzgeçten geçirmek şarttır.",
+      "exampleUz": "Har bir akademik da’voni metod va manba ishonchliligi jihatidan tanqidiy g‘alvirdan o‘tkazish zarurdir.",
+      "exampleRu": "Каждое академическое утверждение необходимо пропускать через критический фильтр с точки зрения метода и надёжности источников.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_044",
+      "lemma": "satır arasını yakalamak",
+      "pos": "deyim",
+      "uz": "tagma’noni ilg‘ab olmoq",
+      "ru": "уловить скрытый смысл между строк",
+      "exampleTr": "Resmî bir panelde tarafların gerçek anlaşmazlığını anlamak için yalnızca sözlere değil satır arasını yakalamaya odaklanılır.",
+      "exampleUz": "Rasmiy panelda tomonlarning haqiqiy kelishmovchiligini tushunish uchun faqat so‘zlarga emas, tagma’noni ilg‘ashga diqqat qilinadi.",
+      "exampleRu": "На официальной панели, чтобы понять реальные разногласия сторон, нужно не просто слушать слова, а улавливать смысл между строк.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_045",
+      "lemma": "söylem analizi",
+      "pos": "tamlama",
+      "uz": "diskurs tahlili",
+      "ru": "дискурс-анализ",
+      "exampleTr": "Söylem analizi, bir konuşmada hangi kavramların doğal kabul edilip hangilerinin dışlandığını sistemli biçimde gösterir.",
+      "exampleUz": "Diskurs tahlili nutqda qaysi tushunchalar tabiiy deb qabul qilinib, qaysilari chetda qoldirilganini tizimli ko‘rsatadi.",
+      "exampleRu": "Дискурс-анализ системно показывает, какие понятия в речи принимаются как естественные, а какие исключаются.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_046",
+      "lemma": "konuşmacı tutumu",
+      "pos": "tamlama",
+      "uz": "ma’ruzachi pozitsiyasi/munosabati",
+      "ru": "позиция (установка) говорящего",
+      "exampleTr": "Kullanılan zarflar ve olasılık kipleri, konuşmacı tutumu hakkında dinleyiciye en güvenilir ipuçlarını verir.",
+      "exampleUz": "Qo‘llangan ravishlar va ehtimollik mayllari ma’ruzachining pozitsiyasi haqida tinglovchiga eng ishonchli ishoralarni beradi.",
+      "exampleRu": "Используемые наречия и модальные формы дают слушателю самые надёжные подсказки о позиции говорящего.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_047",
+      "lemma": "dayatmacı",
+      "pos": "sıfat",
+      "uz": "o‘z fikrini majburlab o‘tkazuvchi",
+      "ru": "навязывающий, безапелляционный",
+      "exampleTr": "Karşıt verileri yok sayan dayatmacı bir üslup, akademik bir sempozyumda ikna gücünü hızla yitirir.",
+      "exampleUz": "Qarshi dalillarni inkor etuvchi majburlovchi uslub akademik simpoziumda ishontirish kuchini tez yo‘qotadi.",
+      "exampleRu": "Безапелляционный стиль, игнорирующий встречные данные, быстро теряет убедительность на научном симпозиуме.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_048",
+      "lemma": "yönlendirici",
+      "pos": "sıfat",
+      "uz": "yo‘naltiruvchi, ma’lum xulosaga og‘diruvchi",
+      "ru": "наводящий, направляющий",
+      "exampleTr": "Dinleyiciler, sunumda seçilen çarpıcı sıfatların tarafsız değil yönlendirici bir etki yarattığını kısa sürede sezdi.",
+      "exampleUz": "Tinglovchilar taqdimotda tanlangan ta’sirchan sifatlar xolis emas, balki ma’lum tomonga yo‘naltiruvchi ta’sir yaratayotganini tezda sezdilar.",
+      "exampleRu": "Слушатели быстро почувствовали, что яркие эпитеты в докладе производят не нейтральный, а направляющий эффект.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_049",
+      "lemma": "bilişsel ön yargı",
+      "pos": "tamlama",
+      "uz": "kognitiv og‘ish, tafakkuriy biryoqlamalik",
+      "ru": "когнитивное искажение",
+      "exampleTr": "Bilişsel ön yargı farkındalığı, araştırmacıların kendi hipotezleriyle çelişen bulguları ciddiye almasını sağlar.",
+      "exampleUz": "Kognitiv og‘ishlarni anglash tadqiqotchilarning o‘z gipotezalariga zid natijalarni ham jiddiy qabul qilishini ta’minlaydi.",
+      "exampleRu": "Осознание когнитивных искажений помогает исследователям серьёзно относиться к результатам, противоречащим их гипотезам.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_08_050",
+      "lemma": "doğrulama yanlılığı",
+      "pos": "tamlama",
+      "uz": "tasdiqlash tarafkashligi (confirmation bias)",
+      "ru": "предвзятость подтверждения",
+      "exampleTr": "Yalnızca kendi tezini destekleyen makaleleri seçmek akademik dinleme ve okumada doğrulama yanlılığı yaratır.",
+      "exampleUz": "Faqat o‘z tezisini tasdiqlovchi maqolalarni tanlash akademik tinglash va o‘qishda tasdiqlash tarafkashligini keltirib chiqaradi.",
+      "exampleRu": "Отбор только тех статей, которые подтверждают собственный тезис, порождает предвзятость подтверждения в академической работе.",
+      "topic": "Universitet simpoziumi va ilmiy ma’ruzalarni tinglab yashirin taxminlarni ajratish",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_08_1",
+      "front": "Ön kabul",
+      "ipa": "[ÖN ka-bul]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Dastlabki e’tirof, isbotlanmasdan asos qilib olingan yashirin taxmin (presuppozitsiya)",
+      "backRu": "Пресуппозиция, исходное допущение",
+      "example": "Eleştirel dinleyici, konuşmacının sorusuna gizlediği tartışmalı ön kabulü hemen fark eder.",
+      "exampleUz": "Tanqidiy tinglovchi ma’ruzachi savol ichiga yashirgan bahsli dastlabki e’tirofni darhol payqaydi.",
+      "exampleRu": "Критический слушатель сразу замечает спорную пресуппозицию, скрытую в вопросе докладчика."
+    },
+    {
+      "id": "fc_tr_c1_08_2",
+      "front": "Örtük varsayım",
+      "ipa": "[ör-TÜK var-sa-yım]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Yashirin faraz, oshkor aytilmagan taxmin",
+      "backRu": "Скрытое допущение, имплицитная предпосылка",
+      "example": "Raporun sonuç bölümü, tüm bölgelerin aynı imkânlara sahip olduğu yönünde örtük varsayım taşıyor.",
+      "exampleUz": "Hisobotning xulosa qismi barcha hududlar bir xil imkoniyatga ega degan yashirin farazga tayanadi.",
+      "exampleRu": "Выводы отчёта опираются на скрытое допущение о равных возможностях всех регионов."
+    },
+    {
+      "id": "fc_tr_c1_08_3",
+      "front": "Sezdirim",
+      "ipa": "[sez-di-RİM]",
+      "partOfSpeech": "isim",
+      "backUz": "Implikatura, so‘zma-so‘z aytmay bilvosita ishora orqali anglatish",
+      "backRu": "Импликатура, косвенный намёк",
+      "example": "Akademik söylem analizinde açık ifadeler kadar ince sezdirimler de çözümlenir.",
+      "exampleUz": "Akademik diskurs tahlilida ochiq iboralar qatori nozik implikaturalar ham tahlil qilinadi.",
+      "exampleRu": "В академическом дискурс-анализе разбираются не только прямые высказывания, но и тонкие импликатуры."
+    },
+    {
+      "id": "fc_tr_c1_08_4",
+      "front": "Çağrılı konuşmacı",
+      "ipa": "[ça:-rı-LI ko-nuş-ma-cı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Taklif etilgan bosh ma’ruzachi (simpoziumning asosiy spikeri, keynote speaker)",
+      "backRu": "Приглашённый (ключевой) докладчик",
+      "example": "Sempozyumun açılış genel oturumunda çağrılı konuşmacı güncel dil politikalarını değerlendirdi.",
+      "exampleUz": "Simpoziumning ochilish yalpi majlisida taklif etilgan bosh ma’ruzachi zamonaviy til siyosatini baholadi.",
+      "exampleRu": "На открывающем пленарном заседании симпозиума приглашённый докладчик оценил современную языковую политику."
+    },
+    {
+      "id": "fc_tr_c1_08_5",
+      "front": "Bürün",
+      "ipa": "[bü-RÜN]",
+      "partOfSpeech": "isim",
+      "backUz": "Prosodiya (nutq ohangi, urg‘u, pauza va ritm tizimi)",
+      "backRu": "Просодия (интонация, ритм и ударение речи)",
+      "example": "Konuşmacının ses tonu ve duraklamaları, yani bürün özellikleri, metindeki ince ironiyi ele verdi.",
+      "exampleUz": "Ma’ruzachining ovoz ohangi va pauzalari, ya’ni prosodiya xususiyatlari matndagi nozik kinoyani fosh qildi.",
+      "exampleRu": "Интонация и паузы докладчика — просодические признаки — выдали тонкую иронию текста."
+    },
+    {
+      "id": "fc_tr_c1_08_6",
+      "front": "İhtiyatlı",
+      "ipa": "[ih-ti-yat-LI]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Ehtiyotkor, vazmin, shoshma-shosharlik qilmaydigan (bayonot va bahoda)",
+      "backRu": "Осторожный, сдержанный (в суждениях)",
+      "example": "Örneklem sınırlı olduğu için araştırmacı sonuçları yorumlarken son derece ihtiyatlı bir dil seçti.",
+      "exampleUz": "Tanlama cheklangan bo‘lgani sababli tadqiqotchi natijalarni sharhlashda nihoyatda ehtiyotkor til tanladi.",
+      "exampleRu": "Из-за ограниченной выборки исследователь выбрал предельно осторожный язык при интерпретации результатов."
+    },
+    {
+      "id": "fc_tr_c1_08_7",
+      "front": "Süzgeçten geçirmek",
+      "ipa": "[süz-geç-TEN ge-çir-mek]",
+      "partOfSpeech": "deyim",
+      "backUz": "Tanqidiy g‘alvirdan / elakdan o‘tkazmoq, sinchiklab tekshirmoq",
+      "backRu": "Пропускать через критический фильтр, тщательно проверять",
+      "example": "Kürsüden duyulan her iddiayı kanıt ve yöntem ölçütleriyle süzgeçten geçirmek gerekir.",
+      "exampleUz": "Minbardan eshitilgan har bir da’voni dalil va metod mezonlari bilan tanqidiy g‘alvirdan o‘tkazish lozim.",
+      "exampleRu": "Каждый тезис, прозвучавший с трибуны, следует проверять через критический фильтр доказательств и методологии."
+    },
+    {
+      "id": "fc_tr_c1_08_8",
+      "front": "Doğrulama yanlılığı",
+      "ipa": "[do:-ru-la-MA yan-lı-lı-ı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Tasdiqlash tarafkashligi (faqat o‘z fikrini tasdiqlovchi dalillarni terish og‘ishi)",
+      "backRu": "Предвзятость подтверждения",
+      "example": "Yalnızca hipotezi destekleyen verileri seçip karşıt bulguları dışlamak doğrulama yanlılığına yol açar.",
+      "exampleUz": "Faqat gipotezani qo‘llovchi ma’lumotlarni tanlab, zid topilmalarni chetlatish tasdiqlash tarafkashligiga olib keladi.",
+      "exampleRu": "Отбор лишь подтверждающих гипотезу данных при игнорировании противоречащих ведёт к предвзятости подтверждения."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_08_m1",
+      "skillDomain": "listening",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Çağrılı Konuşmacı: Kısacası, yeni çevrim içi ölçme platformunun geleneksel sınavları neden tamamen gereksiz kıldığını gösteren iki pilot fakülte örneğimiz ortada.",
+        "Eleştirel Dinleyici: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Kollokvium savol-javobida ma’ruzachining yashirin «ön kabul» va «doğrulama yanlılığı» ga vazmin, xolis va diplomatik ilmiy e’tiroz bildiruvchi javobni tanlang:",
+      "textRu": "Выберите сдержанную и дипломатичную реплику слушателя на коллоквиуме, раскрывающую пресуппозицию («ön kabul») и предвзятость подтверждения («doğrulama yanlılığı»):",
+      "options": [
+        "Değerli bildiriniz için teşekkürler; ancak geleneksel sınavların gereksizleştiği yargısını ön kabul olarak almadan önce, pilot uygulama dışındaki fakültelerde ne gibi sınırlılıklarla karşılaşıldığını da paylaşıp doğrulama yanlılığı riskini nasıl azalttığınızı açıklayabilir misiniz?",
+        "Söylediklerinizin hepsi tamamen yanlış ve peşinen reddedilmesi gereken dayatmacı bir propagandadan ibaret; oturumu derhâl kapatmalıyız.",
+        "İki fakültenin başarılı olması bütün ülkedeki üniversiteler için kesin kanıttır; bu yüzden hiçbir çekince koymadan önerinizi sorgusuz sualsiz onaylıyoruz.",
+        "Peshin vaktinde yaptığınız bu oturumda kâğıt sınavlardan söz etmeniz büyük bir telmih hatasıdır."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda akademik odob («Değerli bildiriniz için teşekkürler»), bahsli «ön kabul» ni ko‘rsatish va «doğrulama yanlılığı» xavfini diplomatik savol shaklida o‘rtaga qo‘yish mukammal uyg‘unlashgan.",
+      "explanationRu": "В первом варианте академическая вежливость гармонично соединена с точным указанием на пресуппозицию («ön kabul») и корректным вопросом о контроле предвзятости подтверждения («doğrulama yanlılığı»).",
+      "explanations": [
+        "To‘g‘ri! Ham vazmin «ihtiyatlı» ohang, ham «ön kabul» va «doğrulama yanlılığı» ning aniq tahlili mavjud.",
+        "Hissiy va tajovuzkor ayblov («tamamen yanlış», «propaganda») akademik kolokvium odobiga zid.",
+        "«sorgusuz sualsiz onaylıyoruz» tanqidiy tinglash tamoyiliga mutlaqo qarama-qarshi.",
+        "«peshin» o‘zbekcha xato kalka va «telmih» atamasi noto‘g‘ri qo‘llangan."
+      ]
+    },
+    {
+      "id": "q_tr_c1_08_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Tanqidiy tinglash va akademik diskurs tahlili atamalarini ularning aniq mazmuni bilan juftlang:",
+      "textRu": "Сопоставьте термины критического аудирования и дискурс-анализа с их точным значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "ön kabul",
+          "right": "Isbotlanmagan hukmni jumla yoki savol poydevoriga bahssiz haqiqat sifatida kiritish"
+        },
+        {
+          "id": "p2",
+          "left": "sezdirim",
+          "right": "To‘g‘ridan-to‘g‘ri aytmasdan kontekst va ohang orqali yashirin ma’no anglatish (implikatura)"
+        },
+        {
+          "id": "p3",
+          "left": "bürün",
+          "right": "Nutqning urg‘u, pauza, ritm va ohang xususiyatlari majmui (prosodiya)"
+        },
+        {
+          "id": "p4",
+          "left": "doğrulama yanlılığı",
+          "right": "Faqat o‘z gipotezasini tasdiqlovchi misollarni terib, ziddiyatli dalillarni e’tiborsiz qoldirish"
+        }
+      ],
+      "explanation": "«ön kabul» = presuppozitsiya, «sezdirim» = implikatura, «bürün» = prosodiya, «doğrulama yanlılığı» = tasdiqlash tarafkashligi.",
+      "explanationRu": "«ön kabul» = пресуппозиция, «sezdirim» = импликатура, «bürün» = просодия, «doğrulama yanlılığı» = предвзятость подтверждения."
+    },
+    {
+      "id": "q_tr_c1_08_m3",
+      "skillDomain": "listening",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Simpoziumda bir sharhlovchi «kâğıt üzerinde» qismiga kuchli «vurgu kayması» va qisqa pauza bilan «Bu oldukça iddialı model — henüz tek bir saha çalışmasıyla sınanmamış olsa da — kâğıt üzerinde gerçekten kusursuz görünüyor» desa, uning haqiqiy pragmatik pozitsiyasi («konuşmacı tutumu») qanday?",
+      "textRu": "Какова реальная прагматическая позиция («konuşmacı tutumu») комментатора, произносящего с паузой и сдвигом ударения на «kâğıt üzerinde»: «Bu oldukça iddialı model — henüz tek bir saha çalışmasıyla sınanmamış olsa da — kâğıt üzerinde gerçekten kusursuz görünüyor»?",
+      "options": [
+        "Yuzaki maqtov ortida «ironik ton» va «çekinceli» (e’tirozli) munosabat bor: u model amaliy dala sinovidan o‘tmagani sababli faqat nazariyada chiroyli ekanini sezdirmoqda",
+        "U modelni so‘roqsiz-savolsiz qo‘llab-quvvatlab, barcha universitetlarda darhol joriy etishga chaqirmoqda",
+        "U tarixiy adabiy asarga «telmih» qilib, hech qanday ilmiy baho bermayapti",
+        "U o‘zining «doğrulama yanlılığı» ni tan olib ma’ruzadan uzr so‘ramoqda"
+      ],
+      "correctIndex": 0,
+      "explanation": "«henüz tek bir saha çalışmasıyla sınanmamış olsa da» kiritmasi + «kâğıt üzerinde» ga qilingan «vurgu kayması» va «kusursuz görünüyor» birgalikda kinoyali va e’tirozli («ironik ton / çekinceli») sezdirim hosil qiladi.",
+      "explanationRu": "Вставка «henüz tek bir saha çalışmasıyla sınanmamış olsa da» вместе со сдвигом ударения на «kâğıt üzerinde» создаёт иронический подтекст и осторожный скепсис («çekinceli»).",
+      "explanations": [
+        "To‘g‘ri! Bu jumla «ironik ton», «vurgu kayması» va «çekinceli» sezdirimning klassik akademik namunasidir.",
+        "«kusursuz görünüyor» so‘zma-so‘z ijobiy ko‘rinsa-da, «kâğıt üzerinde» urg‘usi ma’noni teskarisiga buradi.",
+        "Bu yerda tarixiy/adabiy «telmih» yo‘q, bevosita metodologik e’tiroz bor.",
+        "Gapda uzr so‘rash yoki o‘z tarafkashligini tan olish mavjud emas."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_08_reinf",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: Simpozium ma’ruzachisi «Eski kuramın savunucuları, tıpkı Güneş'in Dünya etrafında döndüğünde diretenler gibi, yeni verileri görmezden geliyor» deganda qaysi ikki ritorik-pragmatik vositani birlashtirgan?",
+    "textRu": "Закрепление: какие два риторико-прагматических приёма объединил докладчик во фразе «Eski kuramın savunucuları, tıpkı Güneş'in Dünya etrafında döndüğünde diretenler gibi, yeni verileri görmezden geliyor»?",
+    "options": [
+      "Tarixiy ilmiy hodisaga «telmih / anıştırma» (geotsentrik qarashga ishora) va raqib tarafni oldindan obro‘sizlantiruvchi «yönlendirici / dayatmacı» ohang",
+      "Xolis va masofali «mesafeli duruş» hamda o‘z nazariyasiga nisbatan «ihtiyatlı» ehtiyotkorlik",
+      "Morfologik «eksilti» (ellipsis) va neytral statistik taqdimot",
+      "Tashkiliy qo‘mita nomidan rasmiy «genel oturum» ochilish nutqi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Quyosh Yer atrofida aylanadi deb turib olganlarga qiyoslash tarixiy «telmih / anıştırma» bo‘lib, u dalil keltirish o‘rniga raqib olimlarni ilmiy qoloqlikda ayblash orqali tinglovchini chalg‘ituvchi «yönlendirici / dayatmacı» strategiya hisoblanadi.",
+    "explanationRu": "Сравнение оппонентов с защитниками геоцентризма — это историческая аллюзия («telmih / anıştırma»), использованная как наводящий и безапелляционный приём («yönlendirici / dayatmacı») для дискредитации оппонента без аргументов.",
+    "explanations": [
+      "To‘g‘ri! Geotsentrik qarashga tarixiy «telmih / anıştırma» raqibni kamsituvchi «yönlendirici / dayatmacı» ohang bilan birlashtirilgan.",
+      "Bu jumlada xolislik («mesafeli duruş») va ehtiyotkorlik («ihtiyatlı») mutlaqo yo‘q.",
+      "Bu yerda ellipsis yoki neytral statistika emas, keskin ritorik qiyoslash ishlatilgan.",
+      "Bu ochilish marosimi emas, polemik va yo‘naltiruvchi bahs jumlasidir."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "peşin (peşin hüküm / peşinen)",
+      "turkishMeaningUz": "oldindan, avvaldan; «peşin hüküm» = oldindan chiqarilgan biryoqlama hukm (predubejdeniye)",
+      "turkishMeaningRu": "заранее, априори; «peşin hüküm» = предвзятое суждение, предубеждение",
+      "uzbekLookalike": "peshin",
+      "uzbekMeaning": "tushlik payti, kunning o‘rtasi (TR: öğle / öğle vakti)",
+      "exampleTr": "Bilimsel bir tartışmada karşıt tezi peşin hükümle ve peşinen reddetmek nesnelliğe aykırıdır."
+    },
+    {
+      "turkish": "oturum (genel oturum / eş zamanlı oturum)",
+      "turkishMeaningUz": "ilmiy simpozium, konferensiya yoki kengashning rasmiy sessiyasi / majlisi",
+      "turkishMeaningRu": "официальное заседание или секция конференции, симпозиума, парламента",
+      "uzbekLookalike": "o‘tirish",
+      "uzbekMeaning": "do‘stlar davrasidagi norasmiy ziyofat yoki yig‘in (TR: buluşma / davet / sohbet)",
+      "exampleTr": "Sempozyumun genel oturumu tamamlandıktan sonra katılımcılar eş zamanlı oturumlara dağıldı."
+    }
+  ],
+  "coversAuditGaps": [
+    "C1 critical academic listening in multi-speaker university symposiums, plenaries (genel oturum), workshops (çalıştay), and colloquiums (kolokyum)",
+    "Pragmatic discourse analysis: distinguishing presuppositions (ön kabul), hidden premises (örtük varsayım / gizli öncül), implicatures (sezdirim / ima), prosodic irony (bürün / vurgu kayması / ironik ton), allusions (telmih / anıştırma), and confirmation bias (doğrulama yanlılığı)"
+  ],
+  "culturalNoteUz": "Turkiya universitetlaridagi xalqaro simpozium va kollokviumlarda savol-javob («soru-cevap») qismida keskin ayblov o‘rniga avval ma’ruzachiga «Değerli sunumunuz için teşekkür ederim» deb hurmat bildirish, so‘ng «bir çekincemi paylaşmak isterim» yoki «bu noktaya ihtiyatla yaklaşıyorum» kabi diplomatik iboralar bilan chuqur tanqidiy savol berish yuksak akademik madaniyat mezoni sanaladi.",
+  "culturalNoteRu": "На университетских симпозиумах и коллоквиумах в Турции стандартом высокой академической культуры считается формула «вежливая благодарность + сдержанная критика»: сначала «Değerli sunumunuz için teşekkür ederim», а затем дипломатичное «bir çekincemi paylaşmak isterim» или «bu noktaya ihtiyatla yaklaşıyorum».",
+  "reviewStatus": "published"
+}

@@ -1,0 +1,341 @@
+{
+  "moduleId": "assessments_upgrade",
+  "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
+  "auditedAt": "2026-12-21",
+  "humanReviewStatus": "pending",
+  "humanReviewNote": "Independent AI linguistic and psychometric audit of Batch 4B (placement 19-36, 12 checkpoint productive tasks, and 6 core writing prompt minWords updates) complete; native Turkish human linguist and psychometrician sign-off remains pending.",
+  "placementFindingsFixed": 22,
+  "coreWritingPromptFindingsFixed": 6,
+  "totalLessonsAudited": 6,
+  "totalFindingsFixed": 48,
+  "lessons": {
+    "lesson_tr_a1_99": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 3,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "questions[6] (q_tr_a1_99_write_prod: contextSnippet, text, textRu)",
+          "issue": "Unnatural Turkish phrase «Yeni bir Türkçe arkadaşınıza» in contextSnippet (literally 'Turkish-language friend').",
+          "fix": "Replaced with natural A1 Turkish «Türkiye'den yeni bir arkadaşınıza» and aligned Uzbek/Russian prompts («Turkiyalik yangi do‘stingizga» / «новому другу из Турции»)."
+        },
+        {
+          "severity": "moderate",
+          "field": "questions[6] (q_tr_a1_99_write_prod: sampleResponse)",
+          "issue": "Unnatural L1 temporal transfer «Şimdi küçük ama çok sakin bir mahallede oturuyorum.» and no -ta/-te consonant-assimilation example despite prompt and rubric citing «(-da/-ta)».",
+          "fix": "Revised opening residence sentence to «Semerkant'ta küçük ama çok sakin bir mahallede oturuyorum.» (natural Turkish + explicit -ta locative assimilation)."
+        },
+        {
+          "severity": "moderate",
+          "field": "questions[7] (q_tr_a1_99_speak_prod: sampleResponse, rubricCriteria[1])",
+          "issue": "Calqued café phrasing «Arkadaşım ve ben için ... alabilir miyim?» and wordy «ödemeyi kartla yapabilir miyim?».",
+          "fix": "Replaced with authentic everyday A1 Turkish «İki kişiyiz; ... alabilir miyiz?» and «kartla ödeyebilir miyim?», updating rubricCriteria[1] labels accordingly."
+        }
+      ]
+    },
+    "lesson_tr_a2_99": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 3,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "questions[6] (q_tr_a2_99_write_prod: sampleResponse)",
+          "issue": "Missing TDK circumflex on adjectival nispet suffix in «tarihi Odunpazarı evlerini» despite rubricCriteria[2] explicitly checking TDK orthography.",
+          "fix": "Corrected to «tarihî Odunpazarı evlerini» per TDK Yazım Kılavuzu."
+        },
+        {
+          "severity": "moderate",
+          "field": "questions[7] (q_tr_a2_99_speak_prod: sampleResponse, rubricCriteria[1])",
+          "issue": "Non-idiomatic calque «adımı yeniden kaydedebilir misiniz?» for rescheduling a dental appointment.",
+          "fix": "Replaced with natural Turkish clinic phrasing «beni o saate yazabilir misiniz?» and synced rubricCriteria[1] in Uzbek and Russian."
+        },
+        {
+          "severity": "minor",
+          "field": "questions[7] (q_tr_a2_99_speak_prod: textRu)",
+          "issue": "Russian prompt omitted the past-tense requirement present in Uzbek text («sababini o‘tgan zamonda tushuntiring»).",
+          "fix": "Added «в прошедшем времени» to textRu for strict UZ/RU prompt parity."
+        }
+      ]
+    },
+    "lesson_tr_b1_99": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 3,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "questions[6] (q_tr_b1_99_write_prod: sampleResponse)",
+          "issue": "Two comma splices («duydum, onların...», «karışabiliyor, ayrıca...») and redundant phrase «yeni başlayan çalışanlar».",
+          "fix": "Replaced comma splices with semicolons («duydum;», «karışabiliyor; ayrıca») and tightened to idiomatic «işe yeni başlayanlar»."
+        },
+        {
+          "severity": "moderate",
+          "field": "questions[7] (q_tr_b1_99_speak_prod: sampleResponse)",
+          "issue": "Unidiomatic collocation «duygulandırıcı bir akşam geçireceksin» and comma splice after «harikaymış, iki saat...».",
+          "fix": "Revised to natural Turkish «bence sen de izlerken hem çok gülecek hem de çok duygulanacaksın» and separated clauses with «harikaymış; iki saat...»."
+        },
+        {
+          "severity": "minor",
+          "field": "questions[7] (q_tr_b1_99_speak_prod: rubricCriteria[2].labelUz)",
+          "issue": "English-Uzbek hybrid loanword «False-frienddan xoli» in Uzbek rubric text.",
+          "fix": "Replaced with clean Uzbek ««Soxta do‘st» xatolaridan xoli»."
+        }
+      ]
+    },
+    "lesson_tr_b2_99": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 4,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "questions[6] (q_tr_b2_99_write_prod: sampleResponse)",
+          "issue": "Two TDK punctuation violations: comma after single converb «Sonuç olarak,» and comma separating genitive-possessive components «bu kurumların, çağdaş... dönüştürülmesi».",
+          "fix": "Removed both disallowed commas per TDK Yazım Kılavuzu."
+        },
+        {
+          "severity": "moderate",
+          "field": "questions[6] (q_tr_b2_99_write_prod: sampleResponse)",
+          "issue": "Unnatural forced causative «belediyelerin mevcut binaları kapattırmak yerine» (municipalities close their own libraries rather than commissioning closure).",
+          "fix": "Corrected to «mevcut binaları kapatmak yerine» while retaining authentic causative «yeniletmesi» cited in rubricCriteria[1]."
+        },
+        {
+          "severity": "moderate",
+          "field": "questions[7] (q_tr_b2_99_speak_prod: sampleResponse, rubricCriteria[2])",
+          "issue": "TDK compound error «eşgüdüm» (must be separate «eş güdüm») and two TDK single-converb commas («İlk olarak,», «İkinci olarak,»).",
+          "fix": "Corrected «eşgüdüm» to «eş güdüm» across sampleResponse and rubricCriteria[2] (UZ/RU) and removed both converb commas."
+        },
+        {
+          "severity": "minor",
+          "field": "questions[7] (q_tr_b2_99_speak_prod: sampleResponse)",
+          "issue": "Awkward lexical repetition «Bu iki düzenleme düzenli biçimde».",
+          "fix": "Tightened to «Bu iki adım düzenli biçimde»."
+        }
+      ]
+    },
+    "lesson_tr_c1_99": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 3,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "questions[6] (q_tr_c1_99_write_prod: sampleResponse)",
+          "issue": "Four TDK punctuation violations: single converb commas («İlk olarak,», «hapsolduğunda,»), conditional comma («yadsınamasa da,»), and genitive-possessive comma («mezunların, kariyerlerinin...»).",
+          "fix": "Removed all four disallowed commas while keeping exact 244-word count (>= 200 minWords)."
+        },
+        {
+          "severity": "moderate",
+          "field": "questions[7] (q_tr_c1_99_speak_prod: contextSnippet, sampleResponse)",
+          "issue": "Tangled subject dependency across the «-masına rağmen» clause («... sevdirmesine rağmen, uzun soluklu metinlere odaklanma sabrını zayıflattığı») and calqued «kısa biçimli».",
+          "fix": "Clarified subject with «bu akışın uzun soluklu metinlere odaklanma sabrını zayıflattığı» and modernized «kısa biçimli» to natural Turkish «kısa formatlı»."
+        },
+        {
+          "severity": "minor",
+          "field": "questions[7] (q_tr_c1_99_speak_prod: explanation)",
+          "issue": "Uzbek orthography error «biryoqlama» written joined.",
+          "fix": "Corrected to standard Uzbek «bir yoqlama»."
+        }
+      ]
+    },
+    "lesson_tr_c2_99": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 4,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "questions[6] (q_tr_c2_99_write_prod: sampleResponse)",
+          "issue": "TDK punctuation violations («Sonuç olarak,», «; ancak», «; ne var ki») and stylistic double «ancak ... ancak» repetition in the closing sentence.",
+          "fix": "Removed converb comma after «Sonuç olarak», replaced «; ne var ki» and «; ancak» with sentence boundaries («. Ne var ki», «. Ancak»), and changed the second «ancak» to «yalnızca»."
+        },
+        {
+          "severity": "critical",
+          "field": "questions[6] (q_tr_c2_99_write_prod: sampleResponse)",
+          "issue": "Ungrammatical dative case governance «başka bir kültürün duyarlılığına incitmeden yeniden yaratma» ('yeniden yaratmak' governs locative -da, not dative -a).",
+          "fix": "Corrected to «başka bir kültürün duyarlılığında incitmeden yeniden yaratma»."
+        },
+        {
+          "severity": "moderate",
+          "field": "questions[6] (q_tr_c2_99_write_prod: sampleResponse)",
+          "issue": "Back-to-back verbatim repetition of «bağlama göre bambaşka» in consecutive sentences of paragraph 2 and echo of q_tr_c2_99_02's «en yüksek sesle» opening.",
+          "fix": "Varied the second occurrence to «sezdirim yükü bağlamdan bağlama değişen» and adjusted the inverted opening to «Yalnızca açıkça dile getirilen hükümlerde değil...»."
+        },
+        {
+          "severity": "moderate",
+          "field": "questions[7] (q_tr_c2_99_speak_prod: sampleResponse, explanation)",
+          "issue": "Broken «hem ... hem» syntactic parallelism in rhetorical question («hem yaşatıp hem nasıl geleceğe taşıyacağız?») and abridged quote in explanation without ellipsis.",
+          "fix": "Reordered to idiomatic «Tarihî kentlerimizi hem bugün yaşatıp hem de geleceğe nasıl taşıyacağız?» and added ellipsis to explanation quote."
+        }
+      ]
+    }
+  },
+  "placementFindings": [
+    {
+      "severity": "moderate",
+      "field": "placement.json[18] (q_tr_place_19: options, explanation, explanationRu)",
+      "issue": "Severe psychometric length bias (2.07x: correct option 107 chars vs 44-57 char distractors) and slightly less idiomatic «bir büyük bedenle».",
+      "fix": "Upgraded to idiomatic «bir beden büyüğüyle» and balanced all four strictly A2 shop options (95-103 chars, ratio 1.07x), aligning UZ/RU explanations."
+    },
+    {
+      "severity": "moderate",
+      "field": "placement.json[19] (q_tr_place_20: options)",
+      "issue": "Psychometric length bias (1.96x) and implausible off-topic distractor referencing a broken office printer.",
+      "fix": "Balanced all four options in authentic B2 project-management register (~124-141 chars, ratio 1.11x)."
+    },
+    {
+      "severity": "moderate",
+      "field": "placement.json[20] (q_tr_place_21: contextSnippet, text)",
+      "issue": "TDK punctuation issue: comma before adversative «ne var ki» separating independent clauses.",
+      "fix": "Split cleanly into «örtüşüyor. Ne var ki» and aligned quoted snippet in text."
+    },
+    {
+      "severity": "moderate",
+      "field": "placement.json[20] (q_tr_place_21: options)",
+      "issue": "Psychometric length bias (1.87x) with shorter informal distractors that C1/B2 learners could eliminate on register/length alone.",
+      "fix": "Upgraded all three distractors to balanced C2 boardroom register (~160-162 chars vs 186-char key, ratio 1.16x)."
+    },
+    {
+      "severity": "moderate",
+      "field": "placement.json[21] (q_tr_place_22: audioLines[0,2].uz, explanations[3])",
+      "issue": "Unnatural Uzbek «juda yangi» for freshly cooked soup/chicken, tautology «sho‘rvamiz ... sabzavot sho‘rvasida», and Uzbek misspelling «bulonida».",
+      "fix": "Corrected to «yangi pishgan» and standard Uzbek «sabzavot bulyonida» across audioLines and explanations[3]."
+    },
+    {
+      "severity": "minor",
+      "field": "placement.json[22] (q_tr_place_23: options[2])",
+      "issue": "Non-standard Uzbek Latin spelling «byudjet».",
+      "fix": "Standardized to official Uzbek orthography «budjet»."
+    },
+    {
+      "severity": "moderate",
+      "field": "placement.json[22] (q_tr_place_23: options)",
+      "issue": "Psychometric length bias (1.91x: 148-char key vs 75-81 char distractors).",
+      "fix": "Rebalanced all four options into parallel multi-part municipal policy actions (~111-127 chars, ratio 1.01x)."
+    },
+    {
+      "severity": "critical",
+      "field": "placement.json[23] (q_tr_place_24: audioLines[2,4].tr)",
+      "issue": "Three Turkish grammar/TDK violations in audio_tr_place_06: locative «yapılarda müdahalesiz bırakmak» instead of accusative «yapıları» for transitive «bırakmak», missing TDK apostrophe in «Hakan Hocanın», and lowercase full sentences after colons («: taşıyıcı», «: gerçek»).",
+      "fix": "Corrected to «Hakan Hoca'nın», «yapıları müdahalesiz bırakmak», «: Taşıyıcı», and «: Gerçek»."
+    },
+    {
+      "severity": "critical",
+      "field": "placement.json[23] (q_tr_place_24: text, textRu, options)",
+      "issue": "Prompt irony spoiler («kinoyali mulohazasi» / «ироническую реплику») explicitly revealed irony before the learner interpreted the audio, invalidating distractor [0] («samimiy maqtadi») and pointing to key [3] («kinoya qildi»); plus 1.49x length skew.",
+      "fix": "Removed «kinoyali» / «ироническую» from UZ/RU stems and balanced option lengths (ratio 1.13x)."
+    },
+    {
+      "severity": "minor",
+      "field": "placement.json[24] (q_tr_place_25: explanation)",
+      "issue": "Uzbek gloss «yangi/toza (non uchun) = «taze»» risked reinforcing the Uzbek-Turkish false friend («toza» = clean in Uzbek, not fresh).",
+      "fix": "Clarified to «yangi (qotmagan non uchun) = «taze»»."
+    },
+    {
+      "severity": "moderate",
+      "field": "placement.json[26] (q_tr_place_27: contextSnippet, text)",
+      "issue": "TDK single-converb comma violation after blank («daralmayı ___, aynı») producing «yadsımaksızın, aynı» when completed.",
+      "fix": "Removed disallowed comma after the blank."
+    },
+    {
+      "severity": "critical",
+      "field": "placement.json[26] (q_tr_place_27: contextSnippet, text, textRu)",
+      "issue": "Russian prompt referenced «в данном контексте» without displaying the Turkish sentence (missing contextSnippet; Turkish sentence only appeared inside Uzbek text).",
+      "fix": "Moved the Turkish sentence into shared contextSnippet and aligned both Uzbek and Russian prompts to reference it cleanly."
+    },
+    {
+      "severity": "critical",
+      "field": "placement.json[27] (q_tr_place_28: textRu)",
+      "issue": "Russian prompt leaked target suffix «(-mış)» which appeared exclusively in correct option [1] («yağmış ... bembeyazmış»).",
+      "fix": "Removed «(-mış)» from textRu to match non-spoiling Uzbek text."
+    },
+    {
+      "severity": "critical",
+      "field": "placement.json[28] (q_tr_place_29: text, textRu)",
+      "issue": "Both prompts leaked exact target morphemes «-(y)ıp -madığı», allowing learners to eliminate distractors [2] («inceleyerek») and [3] («incelemeyecek») by surface pattern matching.",
+      "fix": "Rephrased stems to test the indirect question clause and case governance without exposing the exact suffixes."
+    },
+    {
+      "severity": "minor",
+      "field": "placement.json[28] (q_tr_place_29: explanation, explanations[3])",
+      "issue": "English leak «(whether)» inside Uzbek explanation and tense inaccuracy citing future «(-ceğini)» instead of past «(-mediğini)» in explanations[3].",
+      "fix": "Replaced «(whether)» with Uzbek gloss and corrected explanations[3] to note both tense mismatch and missing nominalized «(-mediğini)»."
+    },
+    {
+      "severity": "critical",
+      "field": "placement.json[29] (q_tr_place_30: text)",
+      "issue": "Uzbek prompt leaked the entire ordering and polarity rule («değil [yuqori chegara], [quyi chegara] bile + bo‘lishsiz kesim»), spoiling options [0] and [1].",
+      "fix": "Aligned Uzbek prompt with non-spoiling Russian prompt («değil ..., ... bile»)."
+    },
+    {
+      "severity": "moderate",
+      "field": "placement.json[29] (q_tr_place_30: options[0..3], explanation)",
+      "issue": "Turkish pleonasm «ilk ön eleme» («ön eleme» already denotes the preliminary round).",
+      "fix": "Tightened to idiomatic C2 Turkish «ön elemeyi» across all four options and explanation."
+    },
+    {
+      "severity": "moderate",
+      "field": "placement.json[31] (q_tr_place_32: options, explanations[0..1])",
+      "issue": "Psychometric length and structure bias (1.77x; only correct option [2] had two clauses separated by a semicolon).",
+      "fix": "Restructured all four options into parallel two-clause rules (119-131 chars, ratio 1.08x) and synced explanations."
+    },
+    {
+      "severity": "moderate",
+      "field": "placement.json[32] (q_tr_place_33: contextSnippet, explanation, options)",
+      "issue": "TDK spelling/punctuation violations in C2 reading passage («sözdizimsel» -> «söz dizimsel», «eşdeğerlik» -> «eş değerlik», «; aksine her» -> «; aksine, her», «: kaynak» -> «: Kaynak»), undelimited Turkish leak «aktarım» in Uzbek explanation, and 1.56x option length bias.",
+      "fix": "Fixed all four TDK errors, glossed «mexanik ko‘chirish («mekanik aktarım»)» in Uzbek explanation, and balanced option lengths (ratio 1.10x)."
+    },
+    {
+      "severity": "critical",
+      "field": "placement.json[33] (q_tr_place_34: text, textRu)",
+      "issue": "Prompts explicitly stated the exact spelling rule under test ('always written separately and attaches the personal suffix'), spoiling options [0] and [1].",
+      "fix": "Rephrased stems to ask which A1 sentence correctly renders the target question per TDK orthography and vowel harmony without leaking the rule."
+    },
+    {
+      "severity": "critical",
+      "field": "placement.json[34] (q_tr_place_35: text, textRu)",
+      "issue": "Verbatim answer spoiler: prompts printed the exact winning spellings «her şey», «hiçbir», and «birçok» in the stem, allowing direct string matching to option [0].",
+      "fix": "Replaced stem with the Uzbek/Russian target sentence meaning and asked which option obeys TDK compound/separate orthography."
+    },
+    {
+      "severity": "critical",
+      "field": "placement.json[35] (q_tr_place_36: text, textRu)",
+      "issue": "Five-way verbatim answer spoiler: prompts printed «yanı sıra», «art arda», «TDK'nin», semicolon (;), and no comma after single «-(y)ıp» directly in the stem.",
+      "fix": "Rephrased stems as a blind C2 editorial proofreading prompt without revealing any target spellings or punctuation rules."
+    }
+  ],
+  "coreWritingPromptFindings": [
+    {
+      "severity": "critical",
+      "field": "m03_b1.json -> lesson_tr_b1_06 -> q_tr_b1_06_write (text, textRu, sampleResponse)",
+      "issue": "Prompt instructed «4–5 gapdan iborat» / «из 4–5 предложений» (~45-60 words) while minWords=80 blocks submissions under 80 words; sampleResponse also had a comma splice before «ayrıca».",
+      "fix": "Updated text and textRu to state «kamida 80 so‘z» / «не менее 80 слов» matching minWords=80 (sampleResponse=97 words), and replaced comma splice with «başlattım; ayrıca»."
+    },
+    {
+      "severity": "critical",
+      "field": "m04_b2.json -> lesson_tr_b2_05 -> q_tr_b2_05_write (text, textRu)",
+      "issue": "Prompt instructed «90–120 so‘zlik» / «(90–120 слов)» while minWords=120 rejects submissions of 90-119 words (sampleResponse=129 words).",
+      "fix": "Aligned text and textRu to «kamida 120 so‘zlik» / «не менее 120 слов» matching minWords=120."
+    },
+    {
+      "severity": "critical",
+      "field": "m04_b2.json -> lesson_tr_b2_06 -> q_tr_b2_06_write (text, textRu)",
+      "issue": "Prompt instructed «(70–110 so‘z)» / «(70–110 слов)» while minWords=140 blocks every submission in the instructed range (sampleResponse=149 words).",
+      "fix": "Aligned text and textRu to «(kamida 140 so‘z)» / «(не менее 140 слов)» matching minWords=140."
+    },
+    {
+      "severity": "critical",
+      "field": "m05_c1.json -> lesson_tr_c1_05 -> q_tr_c1_05_write (minWords, sampleResponse)",
+      "issue": "minWords=180 contradicted the prompt, rubricCriteria[0], wrongFeedback, and TYS Task 2 requirement of 200+ words (sampleResponse=221 words); sampleResponse also contained 5 TDK punctuation violations («bulunsa da,», «İlk olarak,», «yadsınamasa da,», «istendiğinde,», «Sonuç olarak,»).",
+      "fix": "Raised minWords from 180 to 200 and removed all 5 disallowed TDK commas in sampleResponse."
+    },
+    {
+      "severity": "critical",
+      "field": "m06_c2.json -> lesson_tr_c2_03 -> q_tr_c2_03_write (text, textRu, sampleResponse)",
+      "issue": "Prompt instructed «130–160 so‘zlik» / «(130–160 слов)» while minWords=220 blocks every submission in the instructed range (sampleResponse=241 words); sampleResponse opening repeated «ve ... ve».",
+      "fix": "Aligned text and textRu to «kamida 220 so‘zlik» / «не менее 220 слов» matching minWords=220 and smoothed opening to «değerlendirmemiz ile dengeli çözüm önerimizi»."
+    },
+    {
+      "severity": "critical",
+      "field": "m07_tys.json -> lesson_tr_tys_02 -> q_tr_tys_02_write (minWords, sampleResponse)",
+      "issue": "minWords=125 contradicted TYS 2. Oturum · 2-vazifa (Kompozitsiya, >=200 words) stated across text, textRu, contextSnippet, rubricCriteria[0], and selfAssessmentNotice (sampleResponse=218 words); sampleResponse also had 2 TDK punctuation violations («açsa da,», «Sonuç olarak,»).",
+      "fix": "Raised minWords from 125 to 200 and removed both disallowed TDK commas in sampleResponse."
+    }
+  ]
+}

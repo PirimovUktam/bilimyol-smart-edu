@@ -1,7 +1,9 @@
 {
   "id": "computer_m02",
   "title": "Sichqoncha va klaviaturadan foydalanish",
+  "titleRu": "Использование мыши и клавиатуры",
   "description": "Sichqoncha va klaviatura bilan boshqarish, matn terish va tahrirlashni amaliy mashqlarda o‘rganing.",
+  "descriptionRu": "Освойте управление мышью и клавиатурой, набор и редактирование текста на практических упражнениях.",
   "lessons": [
     {
       "title": "Sichqoncha bilan ishlash: click, double-click, right-click",
@@ -23,19 +25,22 @@
           "term": "Click",
           "meaning": "Tugmani bosib qo‘yib yuborish; odatda tanlash yoki amalni ishga tushiradi.",
           "en": "Click",
-          "ru": "Щелчок"
+          "ru": "Щелчок",
+          "meaningRu": "Нажатие и отпускание кнопки; обычно выбирает объект или запускает действие."
         },
         {
           "term": "Double-click",
           "meaning": "Chap tugmani qisqa oraliqda ikki marta bosish; ko‘pincha fayl yoki papkani ochadi.",
           "en": "Double-click",
-          "ru": "Двойной щелчок"
+          "ru": "Двойной щелчок",
+          "meaningRu": "Два быстрых нажатия левой кнопкой подряд; чаще всего открывает файл или папку."
         },
         {
           "term": "Context menu",
           "meaning": "Tanlangan obyektga tegishli buyruqlar ro‘yxati.",
           "en": "Context menu",
-          "ru": "Контекстное меню"
+          "ru": "Контекстное меню",
+          "meaningRu": "Список команд, относящихся к выбранному объекту."
         }
       ],
       "demonstration": [
@@ -43,19 +48,25 @@
           "action": "Belgini tanlang",
           "detail": "Chap tugmani bir marta bosing; belgi ajralib ko‘rinadi.",
           "en": "Click",
-          "ru": "Щелчок"
+          "ru": "Щелчок",
+          "actionRu": "Выберите значок",
+          "detailRu": "Нажмите левую кнопку мыши один раз — значок выделится."
         },
         {
           "action": "Papkani oching",
           "detail": "Ko‘rsatkichni papkaga olib borib, chap tugmani ikki marta bosing.",
           "en": "Open",
-          "ru": "Открыть"
+          "ru": "Открыть",
+          "actionRu": "Откройте папку",
+          "detailRu": "Наведите указатель на папку и сделайте двойной щелчок левой кнопкой."
         },
         {
           "action": "Qo‘shimcha buyruqni ko‘ring",
           "detail": "O‘ng tugmani bosing. Windows 11da eski buyruqlar uchun Show more optionsni tanlang.",
           "en": "Show more options",
-          "ru": "Показать дополнительные параметры"
+          "ru": "Показать дополнительные параметры",
+          "actionRu": "Откройте дополнительные команды",
+          "detailRu": "Нажмите правую кнопку мыши. В Windows 11 для классических команд выберите Show more options."
         }
       ],
       "visual": {
@@ -67,7 +78,15 @@
           "O‘ng tugma: amallar menyusi",
           "Ushlab sudrash: joyini o‘zgartirish"
         ],
-        "caption": "Harakatni avval bitta belgida mashq qiling, keyin haqiqiy faylda qo‘llang."
+        "caption": "Harakatni avval bitta belgida mashq qiling, keyin haqiqiy faylda qo‘llang.",
+        "titleRu": "Что меняют действия мышью?",
+        "labelsRu": [
+          "Один щелчок: выделение",
+          "Двойной щелчок: открытие",
+          "Правая кнопка: меню действий",
+          "Перетаскивание с удержанием: перемещение"
+        ],
+        "captionRu": "Сначала потренируйте действие на одном учебном значке, а затем применяйте к реальным файлам."
       },
       "activity": {
         "kind": "mouse",
@@ -78,7 +97,15 @@
           "Kartani bosib ushlab belgilangan qutiga sudrang.",
           "O‘ng tugma menyusidan ko‘rsatilgan buyruqni tanlang; xato bo‘lsa qayta boshlang."
         ],
-        "task": "Belgini tanlang, papkani oching, faylni dars papkasiga sudrang va kontekst menyusidan Rename amali qayerda ekanini toping."
+        "task": "Belgini tanlang, papkani oching, faylni dars papkasiga sudrang va kontekst menyusidan Rename amali qayerda ekanini toping.",
+        "goalRu": "Научитесь точно управлять указателем и правильно выполнять четыре действия мышью.",
+        "instructionsRu": [
+          "Наведите указатель на цветную цель.",
+          "Выберите один значок одинарным щелчком, затем откройте двойным.",
+          "Зажмите карточку и перетащите её в указанную область.",
+          "Выберите нужную команду из меню правой кнопки; при ошибке начните заново."
+        ],
+        "taskRu": "Выделите значок, откройте папку, перетащите файл в папку урока и найдите в контекстном меню пункт Rename."
       },
       "examples": [
         "Ish stolida papka ochish uchun ikki marta bosish mumkin; faylni tasodifan sudrab yubormaslik uchun avval tanlanganini tekshiring.",
@@ -93,6 +120,15 @@
         "criteria": [
           "Harakatlar vazifaga mos tanlangan.",
           "Sudrashda tugma ushlab turilib, nishonga to‘g‘ri qo‘yilgan."
+        ],
+        "instructionsRu": [
+          "В симуляторе наведите указатель на цель и выполните одинарный щелчок.",
+          "Откройте значок папки двойным щелчком.",
+          "Перетащите одну карточку с удержанием и откройте контекстное меню правой кнопкой."
+        ],
+        "criteriaRu": [
+          "Действия выбраны в соответствии с задачей.",
+          "При перетаскивании кнопка удерживалась до точного попадания в цель."
         ]
       },
       "quiz": [
@@ -111,6 +147,19 @@
             "Bir marta bosish odatda belgini tanlaydi, ochmaydi.",
             "Ikki marta bosish ko‘pincha ochish uchun ishlatiladi.",
             "O‘ng tugma kontekst menyusini ko‘rsatadi."
+          ],
+          "promptRu": "Нужно выделить значок документа, но пока не открывать его. Какое действие подходит?",
+          "optionsRu": [
+            "Прокрутить колёсико",
+            "Один раз нажать левую кнопку мыши",
+            "Сделать двойной щелчок",
+            "Долго удерживать правую кнопку"
+          ],
+          "explanationsRu": [
+            "Колёсико прокручивает содержимое страницы.",
+            "Одинарный щелчок обычно выделяет значок, не открывая его.",
+            "Двойной щелчок чаще всего открывает объект.",
+            "Правая кнопка открывает контекстное меню."
           ]
         },
         {
@@ -128,6 +177,19 @@
             "F2 nomni o‘zgartirish uchun, papkani ochish uchun emas.",
             "Ikki marta bosish ko‘pincha fayl yoki papkani ochadi.",
             "Rename papka nomini o‘zgartiradi; uni ochmaydi."
+          ],
+          "promptRu": "Значок папки выделен, но сама папка не открылась. Что нужно сделать при стандартных настройках Windows?",
+          "optionsRu": [
+            "Нажать левую кнопку один раз и ждать открытия",
+            "Нажать F2, чтобы переименовать папку",
+            "Сделать двойной щелчок левой кнопкой",
+            "Нажать правую кнопку и выбрать Rename в контекстном меню"
+          ],
+          "explanationsRu": [
+            "Одинарный щелчок обычно лишь выделяет папку; для открытия нужно другое действие.",
+            "Клавиша F2 переименовывает папку, а не открывает её.",
+            "Двойной щелчок обычно открывает файл или папку.",
+            "Команда Rename меняет имя папки, но не открывает её."
           ]
         },
         {
@@ -145,6 +207,19 @@
             "G‘ildirak sahifani aylantiradi.",
             "O‘ng tugma menyuni ochadi, chap tugma bilan sudrashdan farq qiladi.",
             "Bosib ushlab turish obyektni ko‘rsatkich bilan olib yuradi; nishonni qo‘yib yuborgandan keyin tekshiring."
+          ],
+          "promptRu": "Нужно переместить файл в другую папку. Какой способ перетаскивания правильный?",
+          "optionsRu": [
+            "Щёлкнуть по файлу один раз и убрать руку",
+            "Быстро покрутить колёсико",
+            "Нажать правую кнопку и сдвинуть указатель",
+            "Зажать левую кнопку, перенести файл к нужной папке и отпустить"
+          ],
+          "explanationsRu": [
+            "Одинарный щелчок выделяет объект, но не перетаскивает его.",
+            "Колёсико прокручивает окно.",
+            "Правая кнопка открывает меню и отличается от обычного перетаскивания левой кнопкой.",
+            "Удерживание левой кнопки переносит объект вслед за указателем; после отпускания проверьте место назначения."
           ]
         },
         {
@@ -162,6 +237,19 @@
             "Start menyusi ilova va tizim amallarini ochadi.",
             "Taskbar ochiq ilovalar va belgilarni ko‘rsatadi.",
             "Qidiruv maydoni so‘z yoki ilovani izlaydi."
+          ],
+          "promptRu": "После нажатия правой кнопки появились команды Copy и Rename. Как это называется?",
+          "optionsRu": [
+            "Контекстное меню",
+            "Меню Start",
+            "Панель задач (Taskbar)",
+            "Поле поиска"
+          ],
+          "explanationsRu": [
+            "Контекстное меню показывает команды для выбранного файла или области.",
+            "Меню Start служит для запуска приложений и системных команд.",
+            "Taskbar отображает открытые и закреплённые приложения.",
+            "Поле поиска ищет слова, файлы или приложения."
           ]
         },
         {
@@ -179,6 +267,19 @@
             "Windows 11ning qisqa menyusida ayrim klassik buyruqlar Show more options ichida bo‘ladi.",
             "Ikki marta bosish faylni ochadi, eski buyruqlarni ko‘rsatmaydi.",
             "Savatchaga ko‘chirish faylni o‘chirishi mumkin, menyu buyruqlarini ochmaydi."
+          ],
+          "promptRu": "В Windows 11 вы не видите нужную классическую команду для файла в меню правой кнопки. Что может помочь?",
+          "optionsRu": [
+            "Выделить файл и выбрать Rename в контекстном меню",
+            "Выбрать пункт Show more options",
+            "Открыть файл двойным щелчком",
+            "Переместить файл в корзину"
+          ],
+          "explanationsRu": [
+            "Rename переименовывает файл, но не раскрывает список классических команд.",
+            "В компактном меню Windows 11 часть классических команд скрыта в пункте Show more options.",
+            "Двойной щелчок открывает файл, а не показывает дополнительные пункты меню.",
+            "Перемещение в корзину удаляет файл и не открывает нужные команды меню."
           ]
         }
       ],
@@ -199,7 +300,33 @@
       "prerequisites": [
         "lesson_computer_01_04"
       ],
-      "nextLessonId": "lesson_computer_02_02"
+      "nextLessonId": "lesson_computer_02_02",
+      "translationSource": "ai",
+      "titleRu": "Работа с мышью: click, double-click, right-click",
+      "descriptionRu": "Отработайте управление указателем, выделение, открытие и перетаскивание объектов.",
+      "objectivesRu": [
+        "Различает функции одинарного щелчка, двойного щелчка и правой кнопки мыши.",
+        "Наводит указатель на цель и перетаскивает объект в нужное место."
+      ],
+      "introductionRu": "На рабочем столе находится значок нужного документа. Чтобы выбрать его, открыть или переместить в другое место, понадобятся разные действия мышью.",
+      "explanationRu": [
+        "Мышь перемещает указатель по экрану. Одинарный щелчок левой кнопкой обычно выбирает объект или запускает команду. Для открытия файла или папки чаще всего делают быстрый двойной щелчок; при некоторых настройках достаточно одного щелчка.",
+        "Правая кнопка открывает контекстное меню. Из него можно выбрать действия, относящиеся к объекту, например Rename или Copy. Состав меню зависит от того, где сделан щелчок. В Windows 11 для просмотра некоторых классических команд может понадобиться пункт Show more options.",
+        "Чтобы перетащить объект, нажмите и удерживайте левую кнопку, переместите указатель в нужное место и отпустите кнопку. Перед перемещением значка проверьте, в какую папку вы его переносите. Колёсико прокручивает страницу вверх и вниз, а его нажатие в некоторых программах выполняет дополнительное действие."
+      ],
+      "examplesRu": [
+        "Папку на рабочем столе можно открыть двойным щелчком; чтобы случайно не перетащить файл, сначала проверьте, что именно выделено.",
+        "На сенсорной панели действие правой кнопки, в зависимости от модели, часто выполняется касанием двумя пальцами."
+      ],
+      "summaryRu": [
+        "Одинарный щелчок обычно выделяет, двойной открывает, а правая кнопка вызывает контекстное меню.",
+        "При перетаскивании удерживайте левую кнопку, доведите объект до нужного места и только потом отпустите."
+      ],
+      "commonMistakesRu": [
+        "Путать одинарный и двойной щелчок.",
+        "Отпускать кнопку слишком рано при перетаскивании или бросать файл не в ту папку."
+      ],
+      "reminderRu": "На следующем уроке вы познакомитесь с группами клавиш на клавиатуре."
     },
     {
       "title": "Klaviatura tuzilishi va tugmalarning vazifalari",
@@ -221,19 +348,22 @@
           "term": "Modifier key",
           "meaning": "Boshqa tugma bilan birga bosilganda uning amalini o‘zgartiradigan tugma.",
           "en": "Modifier key",
-          "ru": "Клавиша-модификатор"
+          "ru": "Клавиша-модификатор",
+          "meaningRu": "Клавиша, которая при совместном нажатии с другой клавишей меняет её действие."
         },
         {
           "term": "Shift",
           "meaning": "Tugma bosilgan paytda katta harf yoki yuqoridagi belgini kiritadi.",
           "en": "Shift",
-          "ru": "Shift"
+          "ru": "Shift",
+          "meaningRu": "При удержании вводит заглавную букву или верхний символ на клавише."
         },
         {
           "term": "Num Lock",
           "meaning": "Raqamlar blokining raqam kiritish yoki boshqa vazifada ishlash holatini o‘zgartiradi.",
           "en": "Num Lock",
-          "ru": "Num Lock"
+          "ru": "Num Lock",
+          "meaningRu": "Переключает режим цифрового блока между вводом цифр и навигацией."
         }
       ],
       "demonstration": [
@@ -241,19 +371,25 @@
           "action": "Matn va bo‘sh joy kiriting",
           "detail": "Harf tugmasini, so‘ng Space tugmasini bosing.",
           "en": "Space",
-          "ru": "Пробел"
+          "ru": "Пробел",
+          "actionRu": "Введите текст и пробел",
+          "detailRu": "Нажмите буквенную клавишу, затем нажмите Space."
         },
         {
           "action": "Katta harf yozing",
           "detail": "Shiftni ushlab, harf tugmasini bosing; tugmani qo‘yib yuboring.",
           "en": "Shift",
-          "ru": "Shift"
+          "ru": "Shift",
+          "actionRu": "Напечатайте заглавную букву",
+          "detailRu": "Удерживайте Shift, нажмите нужную букву, затем отпустите обе клавиши."
         },
         {
           "action": "Keyingi maydonga o‘ting",
           "detail": "Tab tugmasi shakl yoki dialogdagi keyingi boshqaruvga o‘tishi mumkin.",
           "en": "Tab",
-          "ru": "Tab"
+          "ru": "Tab",
+          "actionRu": "Перейдите к следующему полю",
+          "detailRu": "Клавиша Tab во многих формах и диалоговых окнах переводит фокус на следующий элемент."
         }
       ],
       "visual": {
@@ -266,7 +402,16 @@
           "Yo‘nalish va navigatsiya",
           "Modifier tugmalar"
         ],
-        "caption": "Joylashuv modelga qarab farq qiladi; bir xil vazifadagi tugmaning nomini toping."
+        "caption": "Joylashuv modelga qarab farq qiladi; bir xil vazifadagi tugmaning nomini toping.",
+        "titleRu": "Группы клавиш клавиатуры",
+        "labelsRu": [
+          "Буквы и символы",
+          "Цифровой блок",
+          "Управляющие клавиши",
+          "Стрелки и навигация",
+          "Клавиши-модификаторы (Modifier)"
+        ],
+        "captionRu": "Расположение зависит от модели; ориентируйтесь на название клавиши с нужной функцией."
       },
       "activity": {
         "kind": "keyboard",
@@ -277,7 +422,15 @@
           "Simulyatsiya klaviaturasida tugmani bosing.",
           "Izohni tekshirib, keyingi vazifaga o‘ting."
         ],
-        "task": "Bo‘sh joy qo‘shish, katta harf yozish, keyingi maydonga o‘tish va kursorni siljitish amallarini bajaring."
+        "task": "Bo‘sh joy qo‘shish, katta harf yozish, keyingi maydonga o‘tish va kursorni siljitish amallarini bajaring.",
+        "goalRu": "Определите группу клавиш, выполняющую указанную задачу.",
+        "instructionsRu": [
+          "Прочитайте карточку с ситуацией.",
+          "Выберите подходящую клавишу или группу.",
+          "Нажмите клавишу на виртуальной клавиатуре.",
+          "Проверьте пояснение и перейдите к следующему заданию."
+        ],
+        "taskRu": "Выполните добавление пробела, ввод заглавной буквы, переход к следующему полю и перемещение курсора."
       },
       "examples": [
         "Ro‘yxatdan keyingi maydonga o‘tish uchun Tab bosing; kerakli joyni tekshirib Enter bilan tasdiqlang.",
@@ -292,6 +445,15 @@
         "criteria": [
           "Har bir tugma vazifasi to‘g‘ri ko‘rsatilgan.",
           "Katta harf Shift orqali kiritilgan."
+        ],
+        "instructionsRu": [
+          "Найдите на клавиатуре буквы, цифры, Shift, Enter, Tab и клавиши со стрелками.",
+          "Начните тестовое предложение с заглавной буквы и перейдите в следующее поле.",
+          "Если есть клавиша Num Lock, проверьте, как меняется работа цифрового блока при её переключении."
+        ],
+        "criteriaRu": [
+          "Назначение каждой клавиши указано верно.",
+          "Заглавная буква введена с помощью Shift."
         ]
       },
       "quiz": [
@@ -310,6 +472,19 @@
             "Num Lock raqamlar blokining holatini o‘zgartiradi.",
             "Space kursor joyiga bo‘sh joy qo‘shadi.",
             "Tab ko‘pincha keyingi maydonga o‘tadi."
+          ],
+          "promptRu": "Какая клавиша используется, чтобы вставить пробел между двумя словами?",
+          "optionsRu": [
+            "Клавиша Esc",
+            "Клавиша Num Lock",
+            "Клавиша Space (Пробел)",
+            "Клавиша Tab"
+          ],
+          "explanationsRu": [
+            "Esc обычно отменяет действие или закрывает меню.",
+            "Num Lock переключает режим цифрового блока.",
+            "Space вставляет пробел в позиции курсора.",
+            "Tab чаще всего переводит курсор к следующему полю или добавляет отступ."
           ]
         },
         {
@@ -327,6 +502,19 @@
             "Tab matnga katta harf kiritmaydi.",
             "Caps Lock keyingi harflarni ham katta kiritishi mumkin.",
             "Shiftni harf bilan birga bosib turish bir martalik katta harf beradi."
+          ],
+          "promptRu": "Нужно напечатать только одну заглавную букву, не включая Caps Lock. Какое действие подходит?",
+          "optionsRu": [
+            "Нажать Num Lock",
+            "Нажать только Tab",
+            "Включить Caps Lock",
+            "Удерживая Shift, нажать нужную букву"
+          ],
+          "explanationsRu": [
+            "Num Lock влияет только на цифровой блок.",
+            "Tab не вводит заглавных букв.",
+            "Caps Lock переведёт в верхний регистр и последующие буквы.",
+            "Удержание Shift одновременно с буквой даёт одну заглавную букву."
           ]
         },
         {
@@ -344,6 +532,19 @@
             "Caps Lock harflar holatini o‘zgartiradi.",
             "Print Screen tasvir olish uchun ishlatiladi.",
             "Backspace kursor oldidagi belgini o‘chiradi."
+          ],
+          "promptRu": "Вы хотите перейти к следующему полю в форме. Какую клавишу стоит попробовать первой?",
+          "optionsRu": [
+            "Клавиша Tab",
+            "Клавиша Caps Lock",
+            "Клавиша Print Screen",
+            "Клавиша Backspace"
+          ],
+          "explanationsRu": [
+            "Tab во многих формах перемещает фокус к следующему полю.",
+            "Caps Lock переключает регистр букв.",
+            "Print Screen используется для создания снимка экрана.",
+            "Backspace удаляет символ перед курсором."
           ]
         },
         {
@@ -361,6 +562,19 @@
             "Num Lock ayrim klaviaturalarda raqamlar blokining vazifasini almashtiradi.",
             "Caps Lock katta harf rejimini o‘zgartiradi.",
             "Tab maydonlar orasida o‘tadi."
+          ],
+          "promptRu": "На цифровом блоке справа не вводятся цифры. Какой режим можно проверить?",
+          "optionsRu": [
+            "Клавиша Esc",
+            "Режим Num Lock",
+            "Режим Caps Lock",
+            "Клавиша Tab"
+          ],
+          "explanationsRu": [
+            "Esc обычно отменяет текущее действие или закрывает окно.",
+            "Num Lock на многих клавиатурах переключает назначение цифрового блока.",
+            "Caps Lock отвечает за режим заглавных букв.",
+            "Tab служит для перехода между полями."
           ]
         },
         {
@@ -378,6 +592,19 @@
             "Num Lock raqamlar blokining vazifasiga ta’sir qiladi, til joylashuviga emas.",
             "Kiritish tili bilan klaviatura joylashuvi bosilgan tugmaga mos belgini belgilashi mumkin.",
             "Shrift o‘lchami ekrandagi matnni o‘zgartiradi; klaviatura kiritishini emas."
+          ],
+          "promptRu": "Вы выбрали другой язык клавиатуры, и символы поменялись местами. С чем это связано?",
+          "optionsRu": [
+            "Состояние Caps Lock",
+            "Состояние Num Lock",
+            "Язык ввода и раскладка клавиатуры",
+            "Размер шрифта в текстовом редакторе"
+          ],
+          "explanationsRu": [
+            "Caps Lock меняет регистр букв, а не язык ввода.",
+            "Num Lock влияет на цифровой блок, а не на языковую раскладку.",
+            "Язык ввода и раскладка клавиатуры определяют, какой символ вводится при нажатии клавиши.",
+            "Размер шрифта меняет отображение текста на экране, но не раскладку клавиатуры."
           ]
         }
       ],
@@ -397,7 +624,33 @@
       "prerequisites": [
         "lesson_computer_02_01"
       ],
-      "nextLessonId": "lesson_computer_02_03"
+      "nextLessonId": "lesson_computer_02_03",
+      "translationSource": "ai",
+      "titleRu": "Устройство клавиатуры и назначение клавиш",
+      "descriptionRu": "Найдите группы букв, цифр, управляющих и навигационных клавиш.",
+      "objectivesRu": [
+        "Определяет на клавиатуре группы буквенных, цифровых, управляющих и навигационных клавиш.",
+        "Подбирает подходящую клавишу или сочетание клавиш для задачи."
+      ],
+      "introductionRu": "При наборе текста приходится вводить цифры, писать заглавные буквы и переходить на новую строку. Знание групп клавиш ускоряет набор и защищает от случайных команд.",
+      "explanationRu": [
+        "Буквенные и цифровые клавиши вводят текст. Верхний ряд цифр на большинстве клавиатур также служит для ввода символов. Отдельный цифровой блок справа есть не на всех клавиатурах; на ввод цифр в нём может влиять состояние клавиши Num Lock.",
+        "Enter завершает строку или подтверждает действие, Space добавляет пробел, а Tab может переходить к следующему полю. Если удерживать Shift и нажать букву, получится заглавная буква. Caps Lock включает режим постоянного ввода заглавных букв; сориентироваться помогает индикатор на клавиатуре или значок на экране.",
+        "Ctrl, Alt и клавиша Windows обычно используются вместе с другими клавишами для подачи команд. Клавиши со стрелками перемещают курсор или выделение. Расположение клавиш и символов зависит от выбранного языка клавиатуры; переключение языка может менять местами знаки."
+      ],
+      "examplesRu": [
+        "Чтобы перейти к следующему полю в форме, нажмите Tab; проверьте выбранный пункт и подтвердите клавишей Enter.",
+        "Для одной заглавной буквы в начале предложения удобнее на мгновение зажать Shift, чем включать Caps Lock."
+      ],
+      "summaryRu": [
+        "На клавиатуре есть клавиши ввода текста, управления, навигации и модификаторы.",
+        "Shift, Tab, Enter, Space и Num Lock выполняют разные задачи, а язык ввода может менять расположение символов."
+      ],
+      "commonMistakesRu": [
+        "Нажимать и отпускать Shift заранее, ожидая заглавную букву при следующем нажатии.",
+        "Путать назначение Num Lock и Caps Lock."
+      ],
+      "reminderRu": "На следующем уроке вы отработаете быстрые команды с клавишами Ctrl, Alt и Windows."
     },
     {
       "title": "Muhim klaviatura tugmalari va keyboard shortcuts",
@@ -419,19 +672,22 @@
           "term": "Keyboard shortcut",
           "meaning": "Bir amalni bajaradigan tugmalar birikmasi.",
           "en": "Keyboard shortcut",
-          "ru": "Сочетание клавиш"
+          "ru": "Сочетание клавиш",
+          "meaningRu": "Комбинация клавиш, выполняющая определённую команду."
         },
         {
           "term": "Copy / Paste",
           "meaning": "Tanlangan ma’lumot nusxasini olib, boshqa joyga qo‘yish.",
           "en": "Copy / Paste",
-          "ru": "Копировать / Вставить"
+          "ru": "Копировать / Вставить",
+          "meaningRu": "Создание копии выделенных данных и их вставка в другое место."
         },
         {
           "term": "Lock",
           "meaning": "Foydalanuvchi qaytguncha ekranga kirishni qulflash.",
           "en": "Lock",
-          "ru": "Заблокировать"
+          "ru": "Заблокировать",
+          "meaningRu": "Блокировка доступа к экрану до возвращения пользователя."
         }
       ],
       "demonstration": [
@@ -439,19 +695,25 @@
           "action": "Hujjatni saqlang",
           "detail": "Ctrl+S bosing; birinchi saqlashda nom va joy so‘ralishi mumkin.",
           "en": "Save",
-          "ru": "Сохранить"
+          "ru": "Сохранить",
+          "actionRu": "Сохраните документ",
+          "detailRu": "Нажмите Ctrl+S; при первом сохранении может появиться запрос имени и места сохранения."
         },
         {
           "action": "Oynalar orasida o‘ting",
           "detail": "Altni ushlab Tabni bosing, kerakli oyna ajralganda qo‘yib yuboring.",
           "en": "Switch apps",
-          "ru": "Переключение между приложениями"
+          "ru": "Переключение между приложениями",
+          "actionRu": "Переключитесь между окнами",
+          "detailRu": "Удерживайте Alt и нажимайте Tab; когда выделится нужное окно, отпустите клавиши."
         },
         {
           "action": "Kompyuterni qulflang",
           "detail": "Windows+L bosing; ish qayta ochilganda hisobga kirish talab qilinishi mumkin.",
           "en": "Lock",
-          "ru": "Заблокировать"
+          "ru": "Заблокировать",
+          "actionRu": "Заблокируйте компьютер",
+          "detailRu": "Нажмите Windows+L; для возвращения к работе может потребоваться вход в учётную запись."
         }
       ],
       "visual": {
@@ -463,7 +725,15 @@
           "Alt+Tab: oynani almashtirish",
           "Windows+L: qulflash"
         ],
-        "caption": "Bir xil yorliq ko‘p ilovalarda ishlaydi, lekin dasturdagi ko‘rsatmani tekshirish foydali."
+        "caption": "Bir xil yorliq ko‘p ilovalarda ishlaydi, lekin dasturdagi ko‘rsatmani tekshirish foydali.",
+        "titleRu": "Сочетания клавиш: комбинация → действие",
+        "labelsRu": [
+          "Ctrl+S: сохранение",
+          "Ctrl+C / Ctrl+V: копирование и вставка",
+          "Alt+Tab: переключение окон",
+          "Windows+L: блокировка"
+        ],
+        "captionRu": "Многие сочетания одинаковы в разных приложениях, но полезно сверяться с подсказками конкретной программы."
       },
       "activity": {
         "kind": "keyboard",
@@ -474,7 +744,15 @@
           "Modifier tugmani ushlab, ikkinchi tugmani bosing.",
           "Natijani ko‘ring va istalgan payt mashqni qayta boshlang."
         ],
-        "task": "Matnni saqlang, nusxalang, oynani almashtiring va qurilmani qulflang."
+        "task": "Matnni saqlang, nusxalang, oynani almashtiring va qurilmani qulflang.",
+        "goalRu": "Выберите сочетание для задачи и нажмите клавиши в правильном порядке.",
+        "instructionsRu": [
+          "Прочитайте карточку с задачей.",
+          "Выберите нужное сочетание клавиш.",
+          "Удерживайте клавишу-модификатор и нажмите вторую клавишу.",
+          "Посмотрите результат и при желании начните упражнение заново."
+        ],
+        "taskRu": "Сохраните текст, скопируйте фрагмент, переключите окно и заблокируйте устройство."
       },
       "examples": [
         "Kutubxonadagi kompyuterdan turishdan oldin Windows+L bilan ekranni qulflang.",
@@ -489,6 +767,15 @@
         "criteria": [
           "Kamida to‘rtta yorliq to‘g‘ri vazifaga moslangan.",
           "Modifier tugma avval bosilib, ikkinchi tugma bilan birga ishlatilgan."
+        ],
+        "instructionsRu": [
+          "Выполните в безопасном симуляторе сочетания Ctrl+S, Ctrl+C, Ctrl+V, Ctrl+Z и Alt+Tab.",
+          "Запишите ожидаемый результат для каждого сочетания.",
+          "Не копируйте личный пароль или конфиденциальный текст в буфер обмена (clipboard)."
+        ],
+        "criteriaRu": [
+          "Не менее четырёх сочетаний сопоставлены с правильной задачей.",
+          "Клавиша-модификатор зажималась первой и использовалась вместе со второй клавишей."
         ]
       },
       "quiz": [
@@ -507,6 +794,19 @@
             "Alt+Tab oynani almashtiradi.",
             "Windows+L qurilmani qulflaydi.",
             "Ctrl+S ko‘p ilovalarda saqlash buyrug‘ini beradi."
+          ],
+          "promptRu": "Вы хотите сохранить изменения в редактируемом документе. Какое сочетание выберете?",
+          "optionsRu": [
+            "Сочетание Ctrl+X",
+            "Сочетание Alt+Tab",
+            "Сочетание Windows+L",
+            "Сочетание Ctrl+S"
+          ],
+          "explanationsRu": [
+            "Ctrl+X вырезает выделенный элемент.",
+            "Alt+Tab переключает окна.",
+            "Windows+L блокирует компьютер.",
+            "Ctrl+S во многих приложениях запускает команду сохранения."
           ]
         },
         {
@@ -524,6 +824,19 @@
             "Cut tanlangan matnni olib tashlashi mumkin, qulflash esa joylash emas.",
             "Oyna almashtirish va undo nusxa-joylash ishini bajarmaydi.",
             "Qulflash va saqlash bu vazifani bajarmaydi."
+          ],
+          "promptRu": "Нужно скопировать выделенный текст, не удаляя его с исходного места. Какой порядок правильный?",
+          "optionsRu": [
+            "Ctrl+C, затем Ctrl+V в нужном месте",
+            "Ctrl+X, затем блокировка устройства",
+            "Alt+Tab, затем Ctrl+Z",
+            "Windows+L, затем Ctrl+S"
+          ],
+          "explanationsRu": [
+            "Copy (Ctrl+C) создаёт копию, а Paste (Ctrl+V) вставляет её в выбранное место.",
+            "Cut удаляет исходный текст, а блокировка не выполняет вставку.",
+            "Переключение окон и отмена действия не копируют и не вставляют текст.",
+            "Блокировка и сохранение не решают эту задачу."
           ]
         },
         {
@@ -541,6 +854,19 @@
             "Ctrl+Z ko‘p ilovalarda oxirgi amalni bekor qiladi.",
             "Ctrl+V clipboarddagi nusxani joylaydi.",
             "Windows+L qulflaydi."
+          ],
+          "promptRu": "Последнее действие форматирования в программе дало неожиданный результат. Какое сочетание вы попробуете?",
+          "optionsRu": [
+            "Сочетание Alt+Tab",
+            "Сочетание Ctrl+Z",
+            "Сочетание Ctrl+V",
+            "Сочетание Windows+L"
+          ],
+          "explanationsRu": [
+            "Alt+Tab переключает между окнами.",
+            "Ctrl+Z во многих приложениях отменяет последнее действие.",
+            "Ctrl+V вставляет содержимое буфера обмена.",
+            "Windows+L блокирует экран."
           ]
         },
         {
@@ -558,6 +884,19 @@
             "Caps Lock harflar holatini o‘zgartiradi, xavfsizlik qulfi emas.",
             "Windows+L ekranni qulflab, qaytishda hisobga kirishni talab qilishi mumkin.",
             "Nusxa olish ekranga kirishni cheklamaydi."
+          ],
+          "promptRu": "Вы ненадолго отходите от общего компьютера, не выходя из учётной записи. Как закрыть посторонним доступ к экрану?",
+          "optionsRu": [
+            "Перейти в другое поле клавишей Tab",
+            "Включить Caps Lock",
+            "Заблокировать экран сочетанием Windows+L",
+            "Скопировать текст с помощью Ctrl+C"
+          ],
+          "explanationsRu": [
+            "Tab лишь перемещает фокус по полям.",
+            "Caps Lock меняет регистр букв и не защищает экран.",
+            "Windows+L блокирует экран и при возвращении может потребовать вход в учётную запись.",
+            "Копирование не ограничивает доступ к экрану."
           ]
         },
         {
@@ -575,6 +914,19 @@
             "Ctrl+X tanlangan narsani kesadi.",
             "Windows+L qurilmani qulflaydi.",
             "Alt+Tab ochiq oynalar orasida almashadi."
+          ],
+          "promptRu": "Какое сочетание удобно, чтобы быстро переключиться из открытого браузера в документ?",
+          "optionsRu": [
+            "Сочетание Ctrl+S",
+            "Сочетание Ctrl+X",
+            "Сочетание Windows+L",
+            "Сочетание Alt+Tab"
+          ],
+          "explanationsRu": [
+            "Ctrl+S сохраняет файл.",
+            "Ctrl+X вырезает выделенный фрагмент.",
+            "Windows+L блокирует компьютер.",
+            "Alt+Tab позволяет быстро переключаться между открытыми окнами."
           ]
         }
       ],
@@ -594,7 +946,33 @@
       "prerequisites": [
         "lesson_computer_02_02"
       ],
-      "nextLessonId": "lesson_computer_02_04"
+      "nextLessonId": "lesson_computer_02_04",
+      "translationSource": "ai",
+      "titleRu": "Важные клавиши и сочетания клавиш (keyboard shortcuts)",
+      "descriptionRu": "Выполняйте безопасные и полезные действия с помощью Ctrl, Shift, Alt и клавиши Windows.",
+      "objectivesRu": [
+        "Применяет не менее четырёх сочетаний клавиш Windows по назначению.",
+        "Выполняет комбинацию с клавишей-модификатором в правильном порядке."
+      ],
+      "introductionRu": "Нужно сохранить текст урока, переключиться между окнами и заблокировать компьютер. Сочетания клавиш экономят время на поиск пунктов меню, но важно понимать, зачем вы их применяете.",
+      "explanationRu": [
+        "Сочетание клавиш (keyboard shortcut) — это комбинация двух или более клавиш. Например, Ctrl+S во многих приложениях сохраняет работу. Зажмите первую клавишу, коротко нажмите вторую, затем отпустите обе. В некоторых программах команды могут отличаться.",
+        "Ctrl+C копирует, Ctrl+V вставляет, Ctrl+X вырезает выделенный фрагмент, а Ctrl+Z отменяет последнее действие. Windows+Tab открывает обзор открытых окон, а Alt+Tab переключает окна между собой. Ctrl+S запускает сохранение, но при первом сохранении программа может запросить имя файла и папку.",
+        "Windows+L блокирует устройство. Это полезно, если вы ненадолго отходите от общего или оставленного без присмотра компьютера. Клавиша Windows открывает Start, а Windows+Shift+S помогает сделать снимок выбранной области экрана. Перед нажатием сочетания проверяйте активное окно и цель действия."
+      ],
+      "examplesRu": [
+        "Прежде чем отойти от компьютера в библиотеке, заблокируйте экран сочетанием Windows+L.",
+        "Исправив ошибку в документе, нажмите Ctrl+S и проверьте индикатор сохранения рядом с именем файла."
+      ],
+      "summaryRu": [
+        "Ctrl+S сохраняет, Ctrl+C/Ctrl+V копируют и вставляют, а Alt+Tab переключает окна.",
+        "Windows+L блокирует устройство; используйте сочетания с учётом цели и активного окна."
+      ],
+      "commonMistakesRu": [
+        "Путать Ctrl+X с копированием.",
+        "Путать блокировку Windows+L с открытием меню Start."
+      ],
+      "reminderRu": "На следующем уроке вы объедините набор, выделение и редактирование текста."
     },
     {
       "title": "Matn yozish va amaliy mashqlar",
@@ -617,19 +995,22 @@
           "term": "Kursor",
           "meaning": "Matn ichida keyingi kiritish yoki tahrir joyini ko‘rsatadigan belgi.",
           "en": "Text cursor",
-          "ru": "Текстовый курсор"
+          "ru": "Текстовый курсор",
+          "meaningRu": "Метка в тексте, указывающая место следующего ввода или редактирования."
         },
         {
           "term": "Backspace",
           "meaning": "Odatda kursorning chap tomonidagi belgini o‘chiradi.",
           "en": "Backspace",
-          "ru": "Backspace"
+          "ru": "Backspace",
+          "meaningRu": "Обычно удаляет символ слева от курсора."
         },
         {
           "term": "Delete",
           "meaning": "Odatda kursorning o‘ng tomonidagi yoki belgilangan matnni o‘chiradi.",
           "en": "Delete",
-          "ru": "Delete"
+          "ru": "Delete",
+          "meaningRu": "Обычно удаляет символ справа от курсора или выделенный фрагмент текста."
         }
       ],
       "demonstration": [
@@ -637,19 +1018,25 @@
           "action": "Kursorni joylashtiring",
           "detail": "Matnning kerakli joyini bosing; tik chiziq kursor joyini ko‘rsatadi.",
           "en": "Cursor",
-          "ru": "Курсор"
+          "ru": "Курсор",
+          "actionRu": "Установите курсор",
+          "detailRu": "Щёлкните в нужном месте текста; вертикальная черта покажет позицию курсора."
         },
         {
           "action": "Bir belgini o‘chiring",
           "detail": "Kursor oldidagi xatoni Backspace, undan keyingi belgini Delete bilan o‘chiring.",
           "en": "Backspace / Delete",
-          "ru": "Backspace / Delete"
+          "ru": "Backspace / Delete",
+          "actionRu": "Удалите один символ",
+          "detailRu": "Ошибку перед курсором удалите клавишей Backspace, а символ после курсора — клавишей Delete."
         },
         {
           "action": "Matnni ko‘chiring",
           "detail": "Jumla qismini belgilang, Ctrl+C bosing, yangi joyni tanlang va Ctrl+V bosing.",
           "en": "Copy / Paste",
-          "ru": "Копировать / Вставить"
+          "ru": "Копировать / Вставить",
+          "actionRu": "Скопируйте текст",
+          "detailRu": "Выделите часть предложения, нажмите Ctrl+C, выберите новое место и нажмите Ctrl+V."
         }
       ],
       "visual": {
@@ -661,7 +1048,15 @@
           "Shift+Arrow: belgilash",
           "Ctrl+C → Ctrl+V: nusxa"
         ],
-        "caption": "O‘chirishdan oldin kursor va tanlangan matnni ko‘z bilan tekshiring."
+        "caption": "O‘chirishdan oldin kursor va tanlangan matnni ko‘z bilan tekshiring.",
+        "titleRu": "Редактирование вокруг курсора",
+        "labelsRu": [
+          "Backspace ← курсор",
+          "Курсор → Delete",
+          "Shift+Arrow: выделение",
+          "Ctrl+C → Ctrl+V: копирование"
+        ],
+        "captionRu": "Перед удалением внимательно проверьте положение курсора и выделенный фрагмент."
       },
       "activity": {
         "kind": "keyboard",
@@ -672,7 +1067,15 @@
           "Bir jumlani belgilang, nusxalab ikkinchi maydonga qo‘ying.",
           "Natijani o‘qib, kerak bo‘lsa Reset bosing."
         ],
-        "task": "‘Bugun dars dars boshlandi’ jumlasidagi takrorni tuzating va to‘g‘ri jumlani pastga nusxalang."
+        "task": "‘Bugun dars dars boshlandi’ jumlasidagi takrorni tuzating va to‘g‘ri jumlani pastga nusxalang.",
+        "goalRu": "Исправьте ошибку в учебном тексте и скопируйте часть предложения.",
+        "instructionsRu": [
+          "Найдите указанную ошибку в текстовом поле.",
+          "Поставьте курсор рядом с ошибкой и выберите Backspace или Delete.",
+          "Выделите одно предложение, скопируйте его и вставьте во второе поле.",
+          "Прочитайте результат и при необходимости нажмите Reset."
+        ],
+        "taskRu": "Уберите повтор в предложении «Сегодня урок урок начался» и скопируйте исправленное предложение ниже."
       },
       "examples": [
         "‘kitob’ so‘zida turgan kursor ‘kito|b’ joyida bo‘lsa, Backspace ‘o’ni, Delete esa ‘b’ni o‘chiradi.",
@@ -687,6 +1090,15 @@
         "criteria": [
           "O‘chirish tugmasi kursor holatiga mos tanlangan.",
           "Tuzatilgan matn o‘qiladi va nusxalangan qism to‘g‘ri."
+        ],
+        "instructionsRu": [
+          "Напишите в симуляторе сообщение из двух предложений.",
+          "Исправьте одну орфографическую ошибку с помощью Backspace или Delete.",
+          "Создайте копию предложения и перечитайте текст от начала до конца."
+        ],
+        "criteriaRu": [
+          "Клавиша удаления выбрана в соответствии с положением курсора.",
+          "Исправленный текст читается без ошибок, а скопированный фрагмент точен."
         ]
       },
       "quiz": [
@@ -705,6 +1117,19 @@
             "Delete odatda kursorning o‘ngidagi yoki tanlangan belgini o‘chiradi.",
             "Tab maydonlar orasida o‘tadi.",
             "Caps Lock harflar holatini o‘zgartiradi."
+          ],
+          "promptRu": "Нужно удалить ошибочную букву слева от курсора. Какая клавиша подходит?",
+          "optionsRu": [
+            "Клавиша Backspace",
+            "Клавиша Delete",
+            "Клавиша Tab",
+            "Клавиша Caps Lock"
+          ],
+          "explanationsRu": [
+            "Backspace обычно удаляет символ слева от курсора.",
+            "Delete обычно удаляет символ справа от курсора или выделенный текст.",
+            "Tab перемещает фокус между полями.",
+            "Caps Lock переключает регистр букв."
           ]
         },
         {
@@ -722,6 +1147,19 @@
             "Delete odatda kursorning o‘ng tomonidagi belgini olib tashlaydi.",
             "Backspace kursor chapidagi belgini o‘chiradi.",
             "Shift tanlash yoki katta harf uchun ishlatiladi."
+          ],
+          "promptRu": "Вы хотите удалить символ справа от курсора. Какую клавишу нажать?",
+          "optionsRu": [
+            "Клавиша Enter",
+            "Клавиша Delete",
+            "Клавиша Backspace",
+            "Клавиша Shift"
+          ],
+          "explanationsRu": [
+            "Enter завершает строку или подтверждает команду.",
+            "Delete обычно удаляет символ справа от курсора.",
+            "Backspace удаляет символ слева от курсора.",
+            "Shift используется для выделения или ввода заглавных букв."
           ]
         },
         {
@@ -739,6 +1177,19 @@
             "Enter qator yoki paragraf qo‘shadi, nusxa olmaydi.",
             "Copy va Paste asl matnni saqlagan holda nusxa yaratadi.",
             "Ctrl+X kesish uchun, ko‘chirishda asl nusxa joyidan olinadi."
+          ],
+          "promptRu": "Нужно скопировать абзац, оставив его и на прежнем месте. Какие действия подходят?",
+          "optionsRu": [
+            "Удерживать Backspace",
+            "Просто нажать Enter",
+            "Выделить, нажать Ctrl+C, затем Ctrl+V в новом месте",
+            "Выделить, нажать Ctrl+X, затем удалить текст"
+          ],
+          "explanationsRu": [
+            "Backspace удаляет текст.",
+            "Enter добавляет новую строку или абзац, но не копирует.",
+            "Copy (Ctrl+C) и Paste (Ctrl+V) создают копию, сохраняя исходный текст.",
+            "Ctrl+X вырезает текст, убирая его с исходного места."
           ]
         },
         {
@@ -756,6 +1207,19 @@
             "Rang mavzusi matnning tanlangan qismini aniqlamaydi.",
             "Manbani oldin o‘chirish ma’lumot yo‘qotishi mumkin; Copy asl nusxani saqlaydi.",
             "Tanlov va kursor joyi noto‘g‘ri bo‘lsa, boshqa matn ko‘chishi yoki noto‘g‘ri joyga qo‘yilishi mumkin."
+          ],
+          "promptRu": "Что полезно проверить перед копированием текста?",
+          "optionsRu": [
+            "Только наличие заголовка документа",
+            "Цветовую тему документа",
+            "Удалить исходный текст до копирования",
+            "Правильно ли выделен нужный текст и стоит ли курсор в месте вставки"
+          ],
+          "explanationsRu": [
+            "Заголовок не показывает выделенный фрагмент и положение курсора.",
+            "Цветовая тема не определяет выделенный участок текста.",
+            "Удаление исходника заранее может привести к потере данных; Copy сохраняет оригинал.",
+            "При неверном выделении или позиции курсора скопируется не тот текст или вставится не туда."
           ]
         },
         {
@@ -773,6 +1237,19 @@
             "Umumiy hujjatni boshqa foydalanuvchi ko‘rishi mumkin.",
             "Manzil satriga yozilgan parol noto‘g‘ri saytga ketishi yoki tarixda qolishi mumkin.",
             "Ochiq qog‘oz ham maxfiy ma’lumotni boshqalarga ko‘rsatadi."
+          ],
+          "promptRu": "На общем компьютере позже понадобится ввести пароль. Какая привычка безопаснее?",
+          "optionsRu": [
+            "Вводить пароль вручную и не копировать его в clipboard",
+            "Временно сохранить пароль в общем документе",
+            "Ввести пароль в адресную строку браузера",
+            "Скопировать пароль и записать на листке рядом"
+          ],
+          "explanationsRu": [
+            "Верно: на общем компьютере не оставляйте секретный пароль во временном буфере обмена.",
+            "Общий документ может открыть другой пользователь.",
+            "Пароль в адресной строке может попасть на другой сайт или сохраниться в истории.",
+            "Открытая записка рядом с компьютером также раскрывает пароль посторонним."
           ]
         }
       ],
@@ -794,7 +1271,34 @@
       "prerequisites": [
         "lesson_computer_02_03"
       ],
-      "nextLessonId": "lesson_computer_03_01"
+      "nextLessonId": "lesson_computer_03_01",
+      "translationSource": "ai",
+      "titleRu": "Набор текста и практические упражнения",
+      "descriptionRu": "Вводите текст, исправляйте ошибки, выделяйте фрагменты и безопасно копируйте данные.",
+      "objectivesRu": [
+        "Выделяет текст, копирует и вставляет его в другое место.",
+        "Применяет разницу между Backspace и Delete в практической ситуации.",
+        "Проверяет текст перед сохранением."
+      ],
+      "introductionRu": "Вы написали короткое заявление, но одно слово набрано с ошибкой, а часть предложения повторилась дважды. Знание курсора и клавиш редактирования поможет исправить текст, не переписывая его заново.",
+      "explanationRu": [
+        "Курсор показывает, где появится следующий введённый символ. Перед набором или удалением проверьте положение курсора. Клавиши Home и End часто переносят курсор в начало или конец строки, а Ctrl+стрелки во многих редакторах перемещают его по словам.",
+        "Backspace удаляет символ слева от курсора. Delete удаляет символ справа от курсора или весь выделенный текст. Перед удалением важного фрагмента проверьте выделение; если ошиблись, отмените действие с помощью Ctrl+Z.",
+        "Выделите текст, протянув по нему мышью, или используйте Shift со стрелками. Ctrl+C копирует, Ctrl+X вырезает, Ctrl+V вставляет. Не помещайте конфиденциальные данные в буфер обмена (clipboard): если позже компьютером воспользуется другой человек, он может их увидеть."
+      ],
+      "examplesRu": [
+        "Если в слове «книг|а» курсор стоит перед «а», то Backspace удалит «г», а Delete — «а».",
+        "Не копируйте секретный пароль в адресную строку или буфер обмена: он может сохраниться там позже."
+      ],
+      "summaryRu": [
+        "Backspace удаляет символ слева от курсора, а Delete — справа или весь выделенный фрагмент.",
+        "Для копирования текста выделите его, нажмите Ctrl+C и вставьте в нужное место с помощью Ctrl+V."
+      ],
+      "commonMistakesRu": [
+        "Удалять символы, не проверив положение курсора.",
+        "Нажимать Cut вместо Copy, удаляя исходный текст, или оставлять секретные данные в clipboard."
+      ],
+      "reminderRu": "В следующем модуле эти навыки пригодятся для работы с рабочим столом и окнами Windows."
     }
   ]
 }

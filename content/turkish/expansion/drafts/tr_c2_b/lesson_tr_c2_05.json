@@ -1,0 +1,1470 @@
+{
+  "id": "lesson_tr_c2_05",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "C2",
+  "estimatedMinutes": 35,
+  "episodeTitle": "5-qism · Tadqiqot kutubxonasida zamonaviy turk nasri, ichki monolog va uslubiy tovlanishlar",
+  "title": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+  "titleRu": "Стиль, внутренний монолог и тонкие смысловые оттенки в современной турецкой художественной прозе (600+ слов)",
+  "summary": "Zamonaviy turk badiiy nasrida `iç monolog`, `bilinç akışı`, `serbest dolaylı anlatım` va `iç çözümleme` texnikalari, roviy tiplari (`tanrısal`, `gözlemci`, `kahraman`, `güvenilmez anlatıcı`), `üst kurmaca`, badiiy zamon sinishlari (`geriye dönüş`, `ileriye sıçrama`, `leytmotif`), öztürkçe vs arab-fors uslubiy dubletlari (`betimleme / tasvir`, `dinginlik / sükûnet`, `imge / hayal`) hamda 650+ so‘zlik original adabiy matn tahlili.",
+  "summaryRu": "Техники `iç monolog`, `bilinç akışı`, `serbest dolaylı anlatım` и `iç çözümleme` в современной турецкой прозе, типы повествователей (`tanrısal`, `gözlemci`, `kahraman`, `güvenilmez anlatıcı`), метапроза (`üst kurmaca`), темпоральные сдвиги (`geriye dönüş`, `ileriye sıçrama`, `leytmotif`), стилистические дублеты и анализ оригинального художественного текста объёмом более 650 слов.",
+  "canDoUz": "600+ so‘zlik moslashtirilmagan zamonaviy turk badiiy nasrini chuqur tahlil qila olaman; `iç monolog`, `bilinç akışı`, `serbest dolaylı anlatım` va `iç çözümleme` o‘rtasidagi chegaralarni, `güvenilmez anlatıcı` ishoralarini, `öztürkçe` va klassik leksik qatlamlarning hissiy tovlanishlarini aniqlab, bu uslubiy nozikliklarni 250+ so‘zlik adabiy-tahliliy matnda ifodalay olaman.",
+  "canDoRu": "Могу глубоко анализировать неадаптированную современную турецкую художественную прозу объёмом более 600 слов, различать `iç monolog`, `bilinç akışı`, `serbest dolaylı anlatım` и `iç çözümleme`, выявлять сигналы `güvenilmez anlatıcı` и стилистические оттенки дублетов в аналитическом тексте от 250 слов.",
+  "sceneVisualId": "scene_library_research",
+  "sceneVisualAltUz": "Istanbuldagi tarixiy tadqiqot kutubxonasining o‘quv zalida to‘rt nafar adabiyotshunos va yozuvchi zamonaviy turk nasri qo‘lyozmalari hamda roman sahifalari ustida ilmiy-uslubiy munozara olib bormoqda.",
+  "sceneVisualAltRu": "В читальном зале исторической исследовательской библиотеки в Стамбуле четыре литературоведа и писателя ведут стилистическую дискуссию над страницами современной турецкой прозы.",
+  "hookUz": "Zamonaviy turk romanida qahramon ko‘pincha «Men shunday deb o‘yladim» demaydi: roviy ovozi bilan qahramon botini bir lahza ichida erib qo‘shilib ketadi, shom g‘ira-shirasidagi tuman (`alacakaranlık`, `buğu`) xotiraga singib (`sinmek`), o‘quvchini `güvenilmez anlatıcı` tuzog‘iga tortadi. Bugun Beyazıt kutubxonasidagi adabiy davra suhbatida Defne, Tarık, Nihal va Orhan bilan 650+ so‘zlik zamonaviy turk badiiy nasrining nozik ma’no qatlamlarini kashf etamiz.",
+  "hookRu": "В современной турецкой прозе герой редко говорит прямо «я подумал»: голос рассказчика незаметно сливается с внутренним миром персонажа, а сумеречная дымка (`alacakaranlık`, `buğu`) впитывается в память (`sinmek`), заманивая читателя в ловушку `güvenilmez anlatıcı`. Вместе с Дефне, Тарыком, Нихаль и Орханом разберём тонкие смысловые пласты современной турецкой прозы!",
+  "dialogueAudioId": "audio_tr_c2_05",
+  "dialogueLines": [
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Beyazıt Araştırma Kütüphanesindeki çağdaş Türk anlatısı seminerimize hoş geldiniz. Bugün masamızda yalnızca olay örgüsü değil, okuru satır aralarında yakalayan ses katmanları var. Tarık Bey, Yusuf Atılgan'dan Oğuz Atay'a uzanan çizgide iç monolog ile bilinç akışı hâlâ sıklıkla birbirine karıştırılıyor; bu iki tekniği metnin ritminden nasıl ayırıyorsunuz?",
+      "uz": "Boyazid tadqiqot kutubxonasidagi zamonaviy turk narrativi seminarimizga xush kelibsiz. Bugun stolimizda faqat syujet emas, o‘quvchini satrlar orasida tutib oluvchi ovoz qatlamlari muhokamada. Tarık bey, Yusuf Atılgandan Oğuz Ataygacha cho‘zilgan yo‘nalishda `iç monolog` bilan `bilinç akışı` hanuz tez-tez adashtiriladi; ushbu ikki texnikani matn maromidan qanday ajratasiz?",
+      "ru": "Добро пожаловать на наш семинар по современному турецкому нарративу в исследовательской библиотеке Беязыт. Сегодня у нас в центре внимания не просто сюжет, а голосовые слои между строк. Тарык-бей, в традиции от Юсуфа Атылгана до Огуза Атая до сих пор часто путают внутренний монолог и поток сознания; как вы различаете их по ритму текста?"
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok yerinde bir ayrım, Defne Hanım. İç monologda karakter kendi kendisiyle sessizce konuşur ama söz dizimi hâlâ mantıksal bir omurga taşır; cümleler az çok düzgündür, düşünce çizgisi dağılmaz. Oysa bilinç akışında zihnin denetimi gevşer: çağrışımsal sıçramalar, yarım kalmış sorular, bir kokunun tetiklediği ani geriye dönüşler ve noktalama kırılmaları metni çalkantılı bir iç akıntıya dönüştürür.",
+      "uz": "Juda o‘rinli farqlash, Defne xonim. Ichki monologda qahramon o‘z-o‘zi bilan unsiz so‘zlashadi, biroq sintaksis hali ham mantiqiy ustunga ega bo‘ladi; gaplar birmuncha tartibli, fikr chizig‘i tarqalib ketmaydi. Holbuki ong oqimida tafakkur nazorati bo‘shashadi: assotsiativ sakrashlar, chala qolgan savollar, bir hid qo‘zg‘atgan kutilmagan retrospeksiyalar va tinish belgilari sinishi matnni notinch ichki oqimga aylantiradi.",
+      "ru": "Очень точное разграничение, Дефне-ханым. Во внутреннем монологе персонаж беззвучно беседует сам с собой, но синтаксис ещё сохраняет логический каркас, фразы выстроены. В потоке сознания контроль ослабевает: ассоциативные скачки, оборванные вопросы, внезапные ретроспекции и слом пунктуации превращают текст в бурное внутреннее течение."
+    },
+    {
+      "speaker": "Nihal",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Üstelik bu iki ucun tam ortasında Türkçeye olağanüstü yakışan üçüncü bir geçit duruyor: serbest dolaylı anlatım. Ne tırnak işareti vardır ne de «diye düşündü» gibi mekanik bir eklem. Anlatıcı üçüncü tekil kişide kalır ama cümlenin tonu, devrikliği ve gizli sitemi bütünüyle kahramanın ruh hâline bürünür; meğer okur deminden beri anlatıcının değil, kahramanın iç sesini dinliyormuş!",
+      "uz": "Boz ustiga, ushbu ikki qutbning qoq o‘rtasida turk tiliga favqulodda yarashadigan uchinchi ko‘prik bor: erkin o‘zlashtirma bayon (`serbest dolaylı anlatım`). Na qo‘shtirnoq bo‘ladi, na «deb o‘yladi» kabi mexanik ulama. Roviy uchinchi shaxsda qoladi, biroq gapning ohangi, inversiyasi va yashirin ginasi butunlay qahramon ruhiyatiga burkanadi; qarasangiz, o‘quvchi boyadan beri roviyning emas, qahramonning ichki ovozini tinglayotgan ekan!",
+      "ru": "Более того, ровно между этими полюсами лежит третий приём, удивительно органичный для турецкого языка: несобственно-прямая речь. Нет ни кавычек, ни механического «подумал он». Повествователь остаётся в третьем лице, но интонация, инверсия и скрытый упрёк полностью окрашены состоянием героя — и читатель вдруг осознаёт, что всё это время слышал внутренний голос персонажа!"
+    },
+    {
+      "speaker": "Orhan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bir dergi editörü olarak itiraf edeyim: genç yazarların elinden çıkan metinlerde en sık tökezledikleri yer tam da burası. Sanki her duyguyu açıklamak zorundalarmış gibi uzun bir iç çözümleme paragrafıyla okurun önüne hazır bir tanı koyuyorlar. Hâlbuki bir karakterin bunalımını «çok üzüldü» diyerek değil, loş odanın duvarlarına sinen soğuk kahve kokusuyla ve dalgın bir suskunlukla sezdirmek gerekir.",
+      "uz": "Jurnal muharriri sifatida tan olay: yosh yozuvchilar qo‘lidan chiqqan matnlarda eng ko‘p qoqiladigan joy aynan shu. Go‘yo har bir tuyg‘uni tushuntirib berishga majburdek uzun ichki tahlil xatboshisi bilan o‘quvchi oldiga tayyor tashxis qo‘yib qo‘yishadi. Vaholanki qahramon tushkunligini «juda xafa bo‘ldi» deb emas, nimqorong‘i xona devorlariga singib qolgan sovuq qahva hidi va xayolchan sukut bilan his qildirish kerak.",
+      "ru": "Признаюсь как редактор журнала: именно здесь чаще всего спотыкаются молодые авторы. Словно обязанные разъяснить каждую эмоцию, они выкладывают готовый психологический диагноз в длинном аналитическом абзаце. Между тем подавленность героя нужно передавать не фразой «он очень огорчился», а запахом остывшего кофе, въевшимся в стены полутёмной комнаты, и рассеянным молчанием."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Orhan Bey'in sözünü ettiği sezdirme gücü, bizi anlatıcı seçimine getiriyor. Klasik romandaki her şeyi bilen tanrısal anlatıcı güven vericiydi elbette; peki çağdaş Türk anlatısında güvenilmez anlatıcı niçin bu kadar baskın hâle geldi?",
+      "uz": "Orhan bey tilga olgan sezdirish qudrati bizni roviy tanloviga olib keladi. Klassik romandagi hamma narsadan xabardor ilohiy roviy ishonch uyg‘otardi, albatta; xo‘sh, zamonaviy turk narrativida ishonchsiz roviy (`güvenilmez anlatıcı`) nima uchun bunchalik ustuvor bo‘lib qoldi?",
+      "ru": "Сила подтекста, о которой говорит Орхан-бей, подводит нас к выбору повествователя. Всеведущий рассказчик классического романа давал чувство опоры; но почему в современной турецкой прозе столь заметной стала фигура ненадёжного рассказчика?"
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çünkü modern özne artık tek parçalı büyük anlatılara kuşkuyla yaklaşıyor. Kahraman anlatıcı kendi geçmişini anlatırken belleğin boşluklarını ister istemez kurmacayla yamıyor; bir sahneyi abartıyor, utandığı bir ayrıntıyı usulca gölgede bırakıyor. Nitekim okur metnin ortasında iki küçük tarih çelişkisi yakaladığında bütün anlatı zamanı bir anda yerinden oynuyor.",
+      "uz": "Chunki zamonaviy subyekt endi yaxlit katta narrativlarga shubha bilan qaraydi. Qahramon-roviy o‘z o‘tmishini hikoya qilar ekan, xotira bo‘shliqlarini ixtiyorsiz ravishda badiiy to‘qima bilan yamaydi: bir sahnani bo‘rttiradi, uyalgan tafsilotini sekingina soyada qoldiradi. Chindan ham, o‘quvchi matn o‘rtasida ikki kichik sana ziddiyatini ilg‘ab qolganida butun bayon vaqti bir lahzada joyidan siljib ketadi.",
+      "ru": "Потому что современный субъект скептически относится к монолитным большим нарративам. Рассказчик-герой, пересказывая прошлое, неизбежно латает провалы памяти вымыслом: одну сцену преувеличивает, а неудобную деталь тихо оставляет в тени. И стоит читателю заметить в середине текста пару мелких расхождений в датах, как всё повествовательное время сдвигается."
+    },
+    {
+      "speaker": "Nihal",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ve o sarsıntıyı bir adım ileri taşıyan teknik de üst kurmaca. Yazar, kurmacanın dikiş yerlerini gizlemek şöyle dursun, bilakis elindeki defteri, çizdiği cümleleri, hatta yarattığı karakterle girdiği tartışmayı anlatının göbeğine yerleştiriyor. O noktada düş ile gerçek arasındaki sınır iyice puslu bir hâl alıyor; metin kendi varoluş sancısını konuşmaya başlıyor.",
+      "uz": "Ana shu silkinishni bir qadam ilgarilatadigan texnika esa metaproza (`üst kurmaca`). Yozuvchi badiiy to‘qimaning choklarini yashirish u yoqda tursin, aksincha qo‘lidagi daftarni, ustidan chizgan gaplarini, hatto o‘zi yaratgan qahramon bilan bahsini hikoyaning markaziga olib chiqadi. Shu nuqtada tush bilan voqelik o‘rtasidagi chegara yanada tumanlashadi; matn o‘z mavjudlik iztirobini so‘zlay boshlaydi.",
+      "ru": "А следующий шаг за этим сдвигом — метапроза (`üst kurmaca`). Автор не только не скрывает швов вымысла, напротив, выносит в центр повествования саму тетрадь, вычеркнутые фразы и спор с собственным героем. Граница между сном и явью становится зыбкой, и текст начинает говорить о собственной экзистенциальной муке."
+    },
+    {
+      "speaker": "Orhan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bir de sözcük katmanlarının yarattığı renk farkını unutmayalım. Aynı sahneyi «betimleme», «dinginlik», «imge» gibi öztürkçe sözcüklerle kurduğunuzda metin berrak, yalın ve çağdaş bir serinlik kazanır. Buna karşılık aynı pasajda «tasvir», «sükûnet», «hayal», «hüzün» gibi eski katmanlı sözcüklere yaslandığınızda satırlara hemen geçmiş zamanın ağırbaşlı, buruk bir tınısı siner.",
+      "uz": "Yana so‘z qatlamlari yaratadigan rang farqini ham unutmaylik. Xuddi o‘sha sahnani `betimleme`, `dinginlik`, `imge` kabi sof turkiy so‘zlar bilan qursangiz, matn tiniq, sodda va zamonaviy salqinlik kasb etadi. Aksincha, o‘sha parchada `tasvir`, `sükûnet`, `hayal`, `hüzün` kabi qadimiy qatlamli so‘zlarga tayansangiz, satrlarga darhol o‘tmishning salobatli, mayin g‘amgin (`buruk`) ohangi singib ketadi.",
+      "ru": "Не забудем и о цветовых оттенках разных лексических пластов. Если выстроить сцену на исконно тюркских словах вроде `betimleme`, `dinginlik`, `imge`, текст обретает ясную, современную прохладу. Если же опереться на классический пласт — `tasvir`, `sükûnet`, `hayal`, `hüzün`, — в строках сразу оседает торжественный, щемящий отзвук прошлого."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Ne güzel bir gözlem! Peki bu iki leksik damarı aynı romanda yan yana getirip çok sesli bir atmosfer kuran yazarlar nasıl bir etki elde ediyor? Mesela dedenin mektubunda eski tamlamalar yankılanırken torunun iç monoloğunda kesik, yalın öztürkçe sözcükler öne çıkabiliyor.",
+      "uz": "Qanday go‘zal kuzatish! Xo‘sh, ushbu ikki leksik tomirni bitta romanda yonma-yon keltirib, ko‘p ovozli (`çok sesli`) badiiy muhit yaratadigan yozuvchilar qanday samaraga erishadilar? Masalan, boboning maktubida qadimiy izofalar aks-sado bersa, nabiraning ichki monologida qisqa, sodda sof turkiy so‘zlar oldinga chiqishi mumkin.",
+      "ru": "Прекрасное наблюдение! А какого эффекта добиваются авторы, соединяющие оба пласта в одном романе для создания полифоничной атмосферы? Например, в письме деда звучат старые изафеты, а во внутреннем монологе внука — лаконичная современная лексика."
+    },
+    {
+      "speaker": "Nihal",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Doğrusu çeviri kuramında bizi en çok terleten nokta da bu çok seslilik. Çünkü sıradan bir eş anlamlı sözlüğü «tasvir» ile «betimleme»yi ya da «tenhalık» ile «ıssızlık»ı aynı kefeye koyar. Oysa «tenhalık»ta yalnızca insan eksikliği ve bazen aranan bir dinginlik vardır; «ıssızlık» ise insanın içine işleyen, neredeyse ürpertici bir boşluğu çağrıştırır.",
+      "uz": "Rosti, tarjima nazariyasida bizni eng ko‘p ter to‘ktiradigan nuqta ham shu ko‘p ovozlilikdir. Chunki oddiy sinonimlar lug‘ati `tasvir` bilan `betimleme` ni yoki `tenhalık` bilan `ıssızlık` ni bir taroziga qo‘yadi. Holbuki `tenhalık` da shunchaki odamlar kamligi va ba’zan izlangan sokinlik bor; `ıssızlık` esa insonning etini junjiktiradigan darajadagi huvillagan bo‘shliqni uyg‘otadi.",
+      "ru": "Признаться, в теории перевода больше всего пота проливается именно из-за этой полифонии. Обычный словарь синонимов ставит на одну доску `tasvir` и `betimleme` или `tenhalık` и `ıssızlık`. А между тем `tenhalık` означает малолюдность и порой желанный покой, тогда как `ıssızlık` несёт пронизывающую, почти жуткую пустоту."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Aynı incelik leytmotif kullanımında da görülür. Bir romanda penceredeki buğu ya da durmuş bir duvar saati ilk bölümde masum bir ayrıntı gibi belirir ama her geriye dönüşte ve her zaman kırılmasında farklı bir anlam katmanı yüklenerek geri döner. Sonunda tek bir nesne, sayfalarca ruhsal çözümlemenin yapamayacağını iki satırda başarır.",
+      "uz": "Xuddi shu noziklik leytmotiv qo‘llashda ham ko‘rinadi. Romanda derazadagi tuman pardasi (`buğu`) yoki to‘xtab qolgan devor soati birinchi bobda oddiy tafsilotdek ko‘rinadi; biroq har bir retrospeksiya va har bir zamon sinishida yangi ma’no qatlami yuklanib qaytadi. Oxirida birgina buyum sahifalab psixologik tahlil qila olmaydigan ishni ikki satrda uddalaydi.",
+      "ru": "Та же тонкость проявляется и в работе с лейтмотивом. Запотевшее окно (`buğu`) или остановившиеся настенные часы в первой главе кажутся безобидной деталью, но при каждой ретроспекции и каждом временном изломе возвращаются с новым смысловым слоем. В итоге один предмет за две строки делает то, с чем не справятся страницы психологического разбора."
+    },
+    {
+      "speaker": "Orhan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Ve o leytmotifi destekleyen unsur, bilinçli satır başı ve nefes ritmidir. Uzun, karmaşık ve melankoliyle örülü bir betimlemenin ardından gelen iki kelimelik, silik bir cümle, okuru bir anda alacakaranlıktan sert bir uyanışa çeker. Kimi zaman bir karakterin içine kapanması, uzun bir tirattan çok yarım bırakılmış bir mırıldanmayla daha dokunaklı hâle gelir.",
+      "uz": "Va o‘sha leytmotivni quvvatlovchi unsur — ongli ravishda tanlangan xatboshi (`satır başı`) va nafas ritmidir. Uzun, murakkab va melanxoliya bilan yo‘g‘rilgan tasvirdan keyin keladigan ikki so‘zlik xira jumla o‘quvchini bir lahzada shom g‘ira-shirasidan keskin uyg‘onishga tortib chiqaradi. Ba’zan qahramonning o‘z qobig‘iga o‘ralishi (`içine kapanması`) uzun tiradadan ko‘ra chala qolgan pichirlash (`mırıldanma`) bilan ancha ta’sirchan chiqadi.",
+      "ru": "А поддерживает этот лейтмотив осознанная разбивка на абзацы и ритм дыхания. Короткая, приглушённая фраза из двух слов после пространного, пропитанного меланхолией описания мгновенно выдёргивает читателя из полумрака. Порой замкнутость героя (`içine kapanması`) передаётся оборванным бормотанием куда пронзительнее, чем длинной тирадой."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Öyleyse C2 düzeyinde bir okurdan beklediğimiz yalnızca «metinde ne oldu?» sorusunu yanıtlamak değil; «bu cümleyi kim, hangi mesafeden, hangi sözcük rengiyle ve neyi gizleyerek söylüyor?» sorusunu sormaktır.",
+      "uz": "Demak, C2 darajasidagi o‘quvchidan kutadiganimiz faqat «matnda nima bo‘ldi?» savoliga javob berish emas, balki «bu gapni kim, qanday masofadan, qaysi so‘z rangi bilan va nimani yashirib aytmoqda?» degan savolni bera olishdir.",
+      "ru": "Следовательно, от читателя уровня C2 требуется не просто ответить на вопрос «что случилось в тексте?», а спросить: «кто, с какой дистанции, какой лексической окраской и что именно утаивая произносит эту фразу?»"
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle. Çünkü iyi bir anlatıda asıl hikâye, çoğu kez söylenenlerde değil, susturulan boşluklarda ve kelimelerin bıraktığı o ince yankıda saklıdır.",
+      "uz": "Albatta; zero yaxshi badiiy asarda asl hikoya ko‘pincha aytilgan so‘zlarda emas, sukutga cho‘mgan bo‘shliqlarda va so‘zlar qoldirgan o‘sha nozik aks-sadoda yashirin bo‘ladi.",
+      "ru": "Безусловно; ведь в сильном повествовании подлинная история чаще таится не в сказанном, а в умолчаниях и в тонком отзвуке слов."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c2_05_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Boyazid kutubxonasidagi seminarda Tarık, Nihal va Orhan `serbest dolaylı anlatım`, `tenhalık / ıssızlık` farqi hamda leksik qatlamlar haqida qanday aniq xulosalarga keldilar?",
+    "textRu": "К каким точным выводам пришли Тарык, Нихаль и Орхан на семинаре в библиотеке Беязыт относительно `serbest dolaylı anlatım`, различия `tenhalık / ıssızlık` и лексических пластов?",
+    "options": [
+      "`Serbest dolaylı anlatım` doimo qo‘shtirnoq va «diye düşündü» ulamasi bilan beriladi; `tenhalık` va `ıssızlık` esa badiiy tarjimada mutlaqo bir xil hissiy qiymatga ega",
+      "`Serbest dolaylı anlatım` da roviy 3-shaxsda qolsa-da, ohang va yashirin hissiyot qahramonga tegishli bo‘ladi; `tenhalık` odamlar kamligi va izlangan sokinlikni, `ıssızlık` esa etni junjiktiruvchi bo‘shliqni bildiradi; `betimleme / dinginlik` zamonaviy tiniqlik, `tasvir / sükûnet` esa o‘tmishning salobatli-buruk ohangini yaratadi",
+      "`Bilinç akışı` qat’iy mantiqiy sintaksisga tayanadi, `iç monolog` esa tinish belgilarisiz uzuq-yuluq parchalardan iborat bo‘lib, `güvenilmez anlatıcı` faqat klassik romanlarda uchraydi",
+      "Orhanning fikricha, yosh yozuvchilar qahramon ruhiyatini anglatish uchun kamida bir sahifalik bevosita `iç çözümleme` yozishlari shart, chunki tafsilot va sukut yetarli bo‘lmaydi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nihal 3- va 10-replikalarda `serbest dolaylı anlatım` ning qo‘shtirnoqsiz 3-shaxs + qahramon ohangi ekanini va `tenhalık` vs `ıssızlık` nozik farqini, Orhan esa 8-replikada öztürkçe (`betimleme`, `dinginlik`) va qadimiy qatlam (`tasvir`, `sükûnet`) rang farqini aniq ta’riflagan.",
+    "explanationRu": "Нихаль точно разграничила `serbest dolaylı anlatım` (3-е лицо без кавычек с интонацией героя) и пару `tenhalık / ıssızlık`, а Орхан показал контраст современного пласта (`betimleme / dinginlik`) и классического (`tasvir / sükûnet`).",
+    "explanations": [
+      "Aksincha: Nihal `serbest dolaylı anlatım` da qo‘shtirnoq va «diye düşündü» bo‘lmasligini, `tenhalık` bilan `ıssızlık` esa tubdan boshqa hissiy yuk tashishini ta’kidlagan.",
+      "To‘g‘ri! Seminardagi uchala asosiy uslubiy kuzatish — erkin o‘zlashtirma bayon, sinonimik noziklik va leksik qatlamlar rangi — aniq va to‘liq aks etgan.",
+      "Tarık buning aksini aytdi: `iç monolog` mantiqiy sintaksisni saqlaydi, `bilinç akışı` esa nazoratsiz assotsiativ oqimdir; `güvenilmez anlatıcı` zamonaviy nasrga xos.",
+      "Orhan aksincha, yosh yozuvchilarning tayyor `iç çözümleme` bilan ortiqcha izoh berishini tanqid qilib, tafsilot va sukut orqali sezdirishni yoqlagan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Ichki Ovoz · 4 Badiiy Texnika",
+      "badgeRu": "Внутренний голос · 4 техники",
+      "title": "İç monolog · Bilinç akışı · Serbest dolaylı anlatım · İç çözümleme",
+      "titleRu": "İç monolog · Bilinç akışı · Serbest dolaylı anlatım · İç çözümleme",
+      "turkishText": "iç monolog | bilinç akışı | serbest dolaylı anlatım | iç çözümleme",
+      "pronunciation": "[İÇ mo-no-log · bi-LİNÇ a-kı-şı · ser-BEST do-lay-lı an-la-tım · İÇ çö-züm-le-me]",
+      "uzExplanation": "Zamonaviy turk nasrida qahramon ongiga kirishning 4 darajasi qat’iy farqlanadi: 1) **İç çözümleme** — roviy 3-shaxsda tahlil qilib tushuntiradi («Huzursuzdu, geçmişten kaçıyordu»); 2) **İç monolog** — qahramon 1-shaxsda, mantiqiy sintaksis bilan o‘ziga gapiradi; 3) **Bilinç akışı** — mantiq va tinish belgilari buzilgan assotsiativ oqim; 4) **Serbest dolaylı anlatım** — 3-shaxs shakli ichida qahramonning jonli ovozi va savollari yangraydi.",
+      "ruExplanation": "В современной турецкой прозе чётко различают 4 способа передачи сознания: 1) **İç çözümleme** — аналитический пересказ рассказчика; 2) **İç monolog** — связная внутренняя речь от 1-го лица; 3) **Bilinç akışı** — ассоциативный поток с ломкой синтаксиса; 4) **Serbest dolaylı anlatım** — грамматика 3-го лица при живой интонации персонажа."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Uslubiy Sintaksis · Erkin Bayon",
+      "badgeRu": "Стилистический синтаксис · НПР",
+      "title": "«Serbest dolaylı anlatım» ni qanday grammatik signallar fosh etadi?",
+      "titleRu": "Грамматические маркеры несобственно-прямой речи (`serbest dolaylı anlatım`)",
+      "turkishText": "Onca yıl bekledikten sonra şimdi mi vazgeçecekti? Hayır, kapıyı kapatıp çıkamazdı işte.",
+      "pronunciation": "3-shaxs fe’li (`vazgeçecekti`, `çıkamazdı`) + 1-shaxs hissiy yuklamalari (`şimdi mi`, `hayır`, `işte`)",
+      "uzExplanation": "Oddiy o‘zlashtirma gapda «vazgeçip vazgeçmeyeceğini düşündü» deyiladi. **Serbest dolaylı anlatım** da esa fe’l 3-shaxs o‘tgan hikoya zamonida (`-acaktı`, `-ıyordu`, `-malıydı`) qoladi, lekin «şimdi» (hozir — deiktik siljish!), retorik so‘roq (`mı/mi`), nido (`hayır`, `ne tuhaf`, `işte`) va `devrik cümle` bevosita qahramonning o‘z nutqidan ko‘chib kiradi.",
+      "ruExplanation": "В `serbest dolaylı anlatım` глагол остаётся в 3-м лице прошедшего времени (`-acaktı`, `-ıyordu`, `-malıydı`), но дейктические слова (`şimdi`, `yarın`), риторические вопросы, междометия (`hayır`, `işte`, `sanki`) и инверсия принадлежат живому голосу героя."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Narratologiya · Roviy & Zamon",
+      "badgeRu": "Нарратология · Повествователь и время",
+      "title": "Roviy tiplari, `üst kurmaca` va badiiy zamon sinishlari",
+      "titleRu": "Типы рассказчиков, метапроза и временные изломы",
+      "turkishText": "tanrısal anlatıcı · gözlemci anlatıcı · kahraman anlatıcı · güvenilmez anlatıcı · üst kurmaca · geriye dönüş · ileriye sıçrama · zaman kırılması · leytmotif",
+      "pronunciation": "[gü-ve-nil-MEZ an-la-tı-cı · ÜST kur-ma-ca · leyt-mo-TİF]",
+      "uzExplanation": "• `güvenilmez anlatıcı`: xotira nuqsoni, o‘zini oqlash yoki yashirin g‘araz sabab voqeani buzib ko‘rsatuvchi roviy (o‘quvchi matn ichidagi ziddiyatlardan haqiqatni o‘zi tiklaydi). • `üst kurmaca`: yozish jarayoni va matnning to‘qimaligini ochiq muhokama qiluvchi metaproza. • `geriye dönüş` (retrospeksiya) va `ileriye sıçrama` (prolepsis) xronologik tartibni buzib `zaman kırılması` hosil qiladi.",
+      "ruExplanation": "• `güvenilmez anlatıcı` искажает факты намеренно или бессознательно, заставляя читателя сверять улики. • `üst kurmaca` обнажает сам процесс сочинения текста. • `geriye dönüş` (ретроспекция) и `ileriye sıçrama` (пролепсис) создают `zaman kırılması`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Uslubiy Dubletlar · Öztürkçe ↔ Klassik",
+      "badgeRu": "Стилистические дублеты · Öztürkçe ↔ Классика",
+      "title": "Öztürkçe va arab-fors qatlamlari: nozik ohang va atmosfera tanlovi",
+      "titleRu": "Выбор регистра: исконно тюркский vs классический арабо-персидский пласт",
+      "turkishText": "betimleme / tasvir · dinginlik / sükûnet · imge / hayal · kurmaca / muhayyel · tenhalık / ıssızlık · buruk / mahzun",
+      "pronunciation": "[be-tim-le-ME / tas-VİR · din-gin-LİK / sü-ku:-NET · bu-RUK / mah-ZUN]",
+      "uzExplanation": "C2 darajasida bu juftliklar «bir xil sinonim» emas: `betimleme`, `dinginlik`, `imge`, `anlatı`, `dışa vurum` zamonaviy, tiniq va analitik badiiy muhit yaratadi; `tasvir`, `sükûnet`, `hayal`, `rivayet`, `mahzun` esa tarixiy xotira, mumtoz ohang va og‘ir-vazmin nostalgiya bag‘ishlaydi. Xuddi shunday, `tenhalık` (xilvat sokinlik) ≠ `ıssızlık` (huvillagan kimsasiz bo‘shliq)!",
+      "ruExplanation": "На уровне C2 эти пары различаются по тону: `betimleme`, `dinginlik`, `imge`, `anlatı` задают современную, ясную интонацию; `tasvir`, `sükûnet`, `hayal`, `mahzun` привносят классическую тяжеловесность и ностальгию. Также `tenhalık` (уединённость) ≠ `ıssızlık` (гнетущая пустынность)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Nasr Uslubi",
+      "badgeRu": "Узбекский ↔ Турецкий · Стилистика прозы",
+      "title": "«Deb o‘yladi» qolipini haddan ortiq takrorlamang!",
+      "titleRu": "Избегайте механического повтора «diye düşündü» в художественной прозе",
+      "turkishText": "Bunca yıl sonra geri dönmenin anlamı neydi ki? Kapıyı usulca çekti.",
+      "pronunciation": "Erkin o‘zlashtirma bayon matnga tabiiy nafas va psixologik yaqinlik beradi",
+      "uzExplanation": "O‘zbek tilidan tarjima qilganda o‘rganuvchilar qahramonning har bir ichki fikrini `«...» diye düşündü` yoki `«...» diyerek kendi kendine sordu` bilan yopishadi. Zamonaviy turk nasrida esa fikrni `serbest dolaylı anlatım` orqali to‘g‘ridan-to‘g‘ri matnga eritib yuborish, o‘tgan zamondagi taxminiy ohang (`-acaktı`, `-malıydı`, `kim bilir`, `ne de olsa`) bilan tabiiy ichki ovoz yaratish yuksak uslub belgisi sanaladi.",
+      "ruExplanation": "Вместо навязчивого повторения `«...» diye düşündü` современная турецкая проза вплетает мысли героя через `serbest dolaylı anlatım` с формами `-acaktı`, `-malıydı`, частицами `ki`, `işte`, `ne de olsa`.",
+      "wrongUzbekTransfer": "«Bunca yıl sonra geri dönmenin ne anlamı var?» diye düşündü ve «Acaba kapıyı kapatsam mı?» diye kendi kendine sordu. (❌)",
+      "naturalTurkish": "Bunca yıl sonra geri dönmenin ne anlamı vardı ki? Kapıyı çekip çıkıverse her şey eskisi gibi dingin kalacaktı sanki."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Adabiy Tuzoqlar!",
+      "badgeRu": "Ложные друзья · Литературные ловушки!",
+      "title": "sinmek ≠ sinmoq! · buruk ≠ burishgan! · kurmaca ≠ qurilma!",
+      "titleRu": "sinmek ≠ ломаться! · buruk ≠ мятый! · kurmaca ≠ конструкция!",
+      "turkishText": "duvarlara sinen koku | buruk bir gülümseme | üst kurmaca",
+      "pronunciation": "[sin-MEK = singib o‘rnashmoq · bu-RUK = achchiq-shirin/o‘ksik · kur-ma-CA = badiiy to‘qima]",
+      "uzExplanation": "1) O‘zbekcha «sinmoq» (qarsillab bo‘linmoq) turkchada `kırılmak` dir! Turkcha `sinmek` esa badiiy nasrda hid, sukunat yoki g‘amning «chuqur singib, o‘rnashib qolishi» (shuningdek qo‘rquvdan qisinib biqinishi) ni anglatadi: `Eski kitapların kokusu odaya sinmişti`. 2) `buruk` — «burishgan» (`kırışık`) emas, balki «achchiq-shirin, mayin o‘ksik» tuyg‘udir (`buruk bir sevinç`). 3) `kurmaca` — texnik «qurilma» (`düzenek`) emas, adabiy «badiiy to‘qima» (`fikshn`)!",
+      "ruExplanation": "1) Турецкое `sinmek` означает «въесться, пропитать, осесть» (о запахе, тишине, тоске), а не «сломаться» (`kırılmak`). 2) `buruk` — «горьковатый, с примесью грусти, щемящий» (`buruk bir gülümseme`). 3) `kurmaca` — «художественный вымысел, фикция», а не техническая конструкция.",
+      "wrongUzbekTransfer": "Sonbahar yağmurunun kokusu eski ahşap eve kırılmıştı; yüzünde kırışık bir melankoli vardı. (❌)",
+      "naturalTurkish": "Sonbahar yağmurunun kokusu eski ahşap eve sinmişti; yüzünde buruk bir melankoli vardı."
+    }
+  ],
+  "grammarLab": {
+    "title": "Adabiy-uslubiy so‘z yasash zanjiri: çağır → çağrış → çağrışım → çağrışımsal → çağrışımsallığı",
+    "titleRu": "Словообразовательная цепочка литературного термина: çağır → çağrış → çağrışım → çağrışımsal → çağrışımsallığı",
+    "root": "çağır",
+    "rootMeaningUz": "chaqirmoq, chorlamoq",
+    "rootMeaningRu": "звать, призывать",
+    "harmonyType": "Ünlü düşmesi + 4-way + 2-way + ünsüz yumuşaması",
+    "chain": [
+      {
+        "suffix": "-ış",
+        "surfaceForm": "çağrış",
+        "triggerVowel": "ı (kalın, düz) + ikkinchi bo‘g‘inda ünlü düşmesi",
+        "ruleNoteUz": "Birgalik nisbat qo‘shimchasi `-ış` ulanishi bilan `çağır` o‘zagidagi tor `ı` tushib qoladi (`ünlü düşmesi`): `çağrışmak` — bir-birini chaqirmoq, ongda bir tasvir boshqasini uyg‘otmoq.",
+        "ruleNoteRu": "При присоединении суффикса взаимности `-ış` узкая гласная `ı` выпадает (`ünlü düşmesi`): `çağrışmak` («перекликаться, вызывать ассоциации»).",
+        "meaningUz": "o‘zaro chaqirishmoq / bog‘lanmoq",
+        "meaningRu": "перекликаться, ассоциироваться"
+      },
+      {
+        "suffix": "-ım",
+        "surfaceForm": "çağrışım",
+        "triggerVowel": "ı (kalın, düz) → -ım (fiilden isim yapım eki)",
+        "ruleNoteUz": "Fe’ldan ot yasovchi `-ım` qo‘shimchasi bilan badiiy adabiyot va psixologiyadagi asosiy atama — «assotsiatsiya» (`çağrışım`) yasaladi.",
+        "ruleNoteRu": "Отглагольный суффикс `-ım` образует существительное `çağrışım` («ассоциация»).",
+        "meaningUz": "assotsiatsiya, xayoliy uyg‘onish",
+        "meaningRu": "ассоциация"
+      },
+      {
+        "suffix": "-sal",
+        "surfaceForm": "çağrışımsal",
+        "triggerVowel": "ı (kalın) → -sal (öztürkçe sifat yasovchi)",
+        "ruleNoteUz": "Qalin unli bilan tugagan otga `-sal` qo‘shilib, «assotsiativ, xayoliy bog‘lanishlarga tayangan» (`çağrışımsal anlatı`) sifatini yasaydi.",
+        "ruleNoteRu": "Суффикс `-sal` после твёрдой гласной образует прилагательное `çağrışımsal` («ассоциативный»).",
+        "meaningUz": "assotsiativ",
+        "meaningRu": "ассоциативный"
+      },
+      {
+        "suffix": "-lık + -ı",
+        "surfaceForm": "çağrışımsallığı",
+        "triggerVowel": "a (kalın) → -lık; so‘ng unli oldidan k → ğ yumshashi",
+        "ruleNoteUz": "Mavhum ot yasovchi `-lık` dan keyin 3-shaxs egalik `-ı` kelganda oxirgi `k` tovushi `ğ` ga aylanadi: `bilinç akışının çağrışımsallığı`.",
+        "ruleNoteRu": "После суффикса `-lık` перед притяжательным `-ı` происходит озвончение `k → ğ`: `çağrışımsallığı` («его ассоциативность»).",
+        "meaningUz": "uning assotsiativligi",
+        "meaningRu": "его ассоциативность"
+      }
+    ],
+    "challengePromptUz": "«Ong oqimining assotsiativ boyligi va eski xotiralarning devorlarga singishi roman muhitini boyitadi» gapida fonetik qoidalar va leksik aniqlikka to‘liq mos juftlikni tanlang:",
+    "challengePromptRu": "Выберите пару, полностью верную фонетически и лексически для фразы «Ассоциативное богатство потока сознания и то, как старые воспоминания впитываются в стены, обогащают атмосферу романа»:",
+    "challengeStem": "Bilinç akışının ___ zenginliği ve eski anıların duvarlara ___ romanın atmosferini derinleştirir.",
+    "challengeOptions": [
+      "çağırışımsal · kırılması",
+      "çağrışımsal · sinmesi",
+      "çağrışımsel · sinmesi",
+      "çağrışımsal · kırılması"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "`çağır` o‘zagida `ünlü düşmesi` yuz berib `çağrışımsal` (qalin unli bilan `-sal`) yasaladi; xotira yoki hidning devorlarga singishi esa `sinmesi` dir (`kırılması` — sinib bo‘linish!).",
+    "explanationRu": "В `çağrışımsal` обязательно выпадение гласной (`çağır → çağrış`) и твёрдый вариант `-sal`, а «впитываться в стены» передаётся глаголом `sinmek` (`sinmesi`)."
+  },
+  "speaking": {
+    "scenario": "Adabiyot klubi yoki universitet seminarida zamonaviy turk romani uslubi, roviy ishonchliligi va leksik qatlamlar haqida C2 darajasida chuqur sharh berish",
+    "scenarioRu": "Глубокий критический комментарий о стиле современного турецкого романа, ненадёжном рассказчике и лексических пластах на литературном семинаре уровня C2",
+    "targetPhrase": "Bu romanda yazar, okuru doğrudan iç çözümlemeyle yönlendirmek yerine serbest dolaylı anlatım ve tekrarlanan leytmotifler aracılığıyla güvenilmez anlatıcının gölgeli iç dünyasını sezdirmeyi yeğliyor.",
+    "pronunciationGuide": "[bu ro-man-DA ya-ZAR · o-ku-RU do:-ru-DAN İÇ çö-züm-le-MEY-le yön-len-dir-MEK ye-ri-NE · ser-BEST do-lay-lı an-la-tım ve tek-rar-la-NAN leyt-mo-tif-LER a-ra-cı-LI:-yla gü-ve-nil-MEZ an-la-tı-cı-NIN göl-ge-Lİ İÇ dün-ya:-sı-nı sez-dir-me-Yİ ye:-Lİ-yor]",
+    "meaningUz": "Bu romanda yozuvchi o‘quvchini bevosita ichki tahlil bilan boshqarish o‘rniga erkin o‘zlashtirma bayon va takrorlanuvchi leytmotivlar orqali ishonchsiz roviyning yarim pinhon ichki dunyosini sezdirishni afzal ko‘radi.",
+    "meaningRu": "В этом романе автор, вместо того чтобы напрямую направлять читателя внутренним анализом, предпочитает через несобственно-прямую речь и повторяющиеся лейтмотивы дать почувствовать сумеречный внутренний мир ненадёжного рассказчика.",
+    "roleplayPromptTr": "Okuduğunuz son çağdaş Türk romanında anlatıcının sesi ile karakterin iç dünyası arasındaki sınır size nasıl göründü? Yazarın sözcük seçimleri metnin atmosferini nasıl şekillendiriyordu?",
+    "roleplayPromptUz": "Oxirgi o‘qigan zamonaviy turk romaningizda roviy ovozi bilan qahramon ichki dunyosi o‘rtasidagi chegara sizga qanday tuyuldi? Yozuvchining so‘z tanlovlari matn atmosferasini qanday shakllantirayotgan edi?",
+    "roleplayPromptRu": "Как в последнем прочитанном вами современном турецком романе выстраивалась граница между голосом рассказчика и внутренним миром героя? Как выбор лексики формировал атмосферу текста?",
+    "modelReplies": [
+      "Doğrusu beni en çok etkileyen, yazarın tanrısal bir mesafeden hüküm vermek yerine serbest dolaylı anlatıma yaslanarak okuru karakterin kararsızlığına ortak etmesiydi. Özellikle geriye dönüş bölümlerinde öztürkçe yalın betimlemelerin arasına sızan eski katmanlı tamlamalar, metnin ruh hâline buruk bir derinlik kazandırıyordu; böylece anlatı zamanı kronolojik bir çizgi olmaktan çıkıp çağrışımsal bir belleğe dönüşüyordu.",
+      "İlk sayfalarda gözlemci bir anlatıcıyla karşı karşıya olduğumu sanmıştım; meğer anlatıcı kendi suskunluklarını örten son derece güvenilmez bir sesmiş. Pencere camındaki buğu ve loş koridor gibi tekrarlanan imgeler birer leytmotife dönüşerek kahramanın varoluş sancısını uzun açıklamalar olmadan son derece dokunaklı biçimde hissettiriyordu."
+    ],
+    "tipsUz": [
+      "Adabiy sharhda «juda yaxshi yozilgan» kabi umumiy baholardan qoching; `sezdirmeyi yeğliyor`, `buruk bir derinlik kazandırıyor`, `anlatı zamanı çağrışımsal bir belleğe dönüşüyor` kabi aniq C2 iboralarini qo‘llang.",
+      "Mantiqiy burilishlarda `meğer`, `nitekim`, `bilakis`, `doğrusu` kabi pragmatik vositalarni nutqingizga tabiiy pauza va ohang o‘zgarishi bilan singdiring."
+    ],
+    "tipsRu": [
+      "Избегайте общих оценок вроде «хорошо написано»; используйте точные критические формулы уровня C2: `sezdirmeyi yeğliyor`, `buruk bir derinlik kazandırıyor`, `çağrışımsal bir belleğe dönüşüyor`.",
+      "Вводите прагматические маркеры `meğer`, `nitekim`, `bilakis`, `doğrusu` с естественной паузой и сменой интонации."
+    ]
+  },
+  "reading": {
+    "title": "Boğaz'ın Buğusunda Yarım Kalan Defter (Çağdaş Edebî Nesir Parçası)",
+    "titleRu": "Недописанная тетрадь в дымке Босфора (фрагмент современной художественной прозы)",
+    "passageTr": "Karaköy İskelesi'nden kalkan son vapurun üst güvertesinde, kasım ayının ağır alacakaranlığı sulara doğru alçalıyordu. Kemerlerinden soğuk rüzgâr sızan loş salonda neredeyse kimse kalmamıştı; bu tenhalık ilk bakışta aranan bir dinginlik gibi görünse de camlara vuran ince yağmurun ardında insanın omuzlarına çöken tuhaf bir ıssızlık gizliydi. Arşiv çevirmeni Kerim, dizinin üzerindeki bez çantadan köşeleri aşınmış, lacivert ciltli defteri çıkardı. Defteri sabahleyin Sahaflar Çarşısı'ndaki bir sahaftan değil, yıllardır kapısını çalmadığı dayısının boşaltılan çalışma odasından almıştı; ne var ki kime sorsa hâlâ «tesadüfen bir tezgâhta rastladım» demeye hazırlanıyordu. Kendini dinlemekten kaçtığı son üç yılda bu küçük yalanlar, zihninde neredeyse olağan bir savunma refleksine dönüşmüştü.\n\nVapurun motoru boğuk bir uğultuyla tekledi; tuzlu suyun ve bayat çayın kokusu ahşap sıraların dokusuna çoktan sinmişti. Kerim pencere camındaki buğuyu elinin tersiyle sildi. Karşı kıyının silik ışıkları suya vurdukça belleğinde ani bir zaman kırılması yaşandı: on iki yıl önceki o ekim akşamı, yine böyle durgun görünen ama içinde fırtına saklayan bir Boğaz geçişi, dayısının masasının üzerinde yarım bırakılmış dolma kalem ve hiç gönderilmemiş bir mektup. Bir anlığına şimdi nerede olduğunu unuttu; kulaklarında martı çığlıkları değil, eski kütüphanedeki ceviz masaya bırakılan fincanın ince çıngırtısı yankılanıyordu. Mektubu neden saklamıştı ki? Hayır, saklamamıştı; yalnızca yanlış çekmeceye koymuş, sonra da unutmuştu işte. Oysa insan gerçekten unutmak istemediği bir zarfı tam on iki yıl boyunca hiç açılmayan bir gözde bırakır mıydı? Kendi kendine mırıldandığı bu soruyu duyan yoktu; zaten yan sıradaki yaşlı yolcu başını cama yaslamış, uzak bir dalgınlık içinde gözlerini yummuştu.\n\nDefterin ilk sayfaları özenli, neredeyse klasik bir sükûnetle örülü eski bir yazıyla doluydu. Dayısı, kentin değişen mahallelerini ağırbaşlı bir tasvir geleneğiyle, geçmişin mahzun hayallerine yaslanarak kayda geçirmişti. Fakat kırkıncı sayfadan sonra el yazısı birden savrulmaya, cümleler kısalıp parçalı bir hâl almaya başlıyordu. O dingin betimlemelerin yerini çalkantılı bir bilinç akışı almıştı: noktasız satırlar, ortasında kesilen isimler, kenar boşluklarına kurşun kalemle düşülmüş öfkeli itirazlar. Bir satır başında şöyle yazıyordu: «Anlattığım her sokak biraz da hiç yürümediğim bir sokağın gölgesi; bellek dürüst bir gözlemci değildir, eksiklerini usulca kurmacayla örter.» Kerim bu satırı okurken boğazında buruk bir düğüm hissetti; sanki defterdeki ses kırk yıl öncesinden değil, tam karşısındaki koltuktan kendisine bakarak konuşuyordu.\n\nSayfaları çevirdikçe defterin aslında tek sesli bir anı kitabı olmadığını fark etti. Kenar notlarında başka bir elin, daha genç ve daha hırçın bir kalemin itirazları vardı: «Burası doğru değil, o kış kar yağmamıştı; sen yalnızca suskunluğunu temize çekiyorsun.» Demek ki defter bir aile sırrının değil, iki ayrı hafızanın çarpıştığı çok sesli bir metnin tanığıydı. Kerim'in parmakları istemsizce titredi; bir an o genç itirazların hangi elden çıktığını düşündü. Puslu camın gerisinde Kız Kulesi'nin feneri ağır ağır dönüyor, suya düşen her ışık halkası bir leytmotif gibi belleğinin karanlık kıvrımlarına çarpıp geri çekiliyordu. İnsanın kendi kurduğu anlatıda bile bütünüyle masum kalamayacağı düşüncesi, varoluşsal bir ürperti hâlinde içine çöktü.\n\nDefterin orta yapraklarına sıkıştırılmış bir başka not ise onu büsbütün sarstı; orada anlatı zamanı geleceğe doğru keskin bir ileriye sıçramayla kırılıyor, yıllar sonra bu defteri eline alacak okura doğrudan sesleniyordu: «Bir gün bu satırları buğulu bir vapur camının önünde okuyacak olursan imge dünyamızın gölgeli köşelerini yalnızca eski bir hatıra diye geçiştirme.» Bu üst kurmaca sesleniş karşısında Kerim derin bir içe bakışa sürüklendi. Okuduğu her satırda içli ama mesafeli bir dokunaklılık vardı; sanki metnin kendisi, okurun unutmayı seçtiği bütün anlam katmanlarını tek tek yüzüne tutan bir aynaya dönüşmüştü. Salondaki solgun ışıkların altında, kelimelerle örülü bu kırılgan sığınak artık dışarıdaki soğuk rüzgârdan bile daha sarsıcıydı.\n\nVapur Kadıköy rıhtımına yanaşırken halatların gıcırtısı salondaki melankoliyi bıçak gibi kesti. Kerim defterin en arka kapağına yapıştırılmış dar bir kâğıt şeridi ancak o an gördü. Şeridin üzerindeki tarih, dayısının vefatından tam iki yıl sonrasına aitti; altındaki el yazısı ise ne dayısının ağırbaşlı hattına ne de meçhul bir yabancıya benziyordu. Harflerin eğimi, satır sonlarındaki o sabırsız kıvrım, hatta «alacakaranlık» sözcüğünü yazarken uzattığı son çizgi bütünüyle kendisinindi. Meğer yıllar önce yaşadığı ağır bunalım döneminde bu kenar itirazlarını bizzat kendi yazmış, sonra da yüzleşmekten çekindiği için belleğinin gölgeli bir köşesine gömüp bambaşka bir hikâyeye sürüklenmişti. Düş ile gerçek arasındaki son perde o rıhtım sesleriyle birlikte sessizce indi; defteri çantasına geri koyarken Kerim artık kendisinin bile güvenilmez bir anlatıcı olduğunu biliyor ama ilk kez bu kırılgan hakikatten kaçmak yerine onu bütün çıplaklığıyla okumaya hazırlanıyordu.",
+    "question": {
+      "id": "q_tr_c2_05_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 2-xatboshisidagi «Mektubu neden saklamıştı ki? Hayır, saklamamıştı; yalnızca yanlış çekmeceye koymuş, sonra da unutmuştu işte. Oysa insan gerçekten unutmak istemediği bir zarfı tam on iki yıl boyunca hiç açılmayan bir gözde bırakır mıydı?» parchasida qaysi bayon texnikasi va qanday psixologik samara qo‘llangan?",
+      "textRu": "Какая повествовательная техника и какой психологический эффект использованы в отрывке 2-го абзаца «Mektubu neden saklamıştı ki? Hayır, saklamamıştı...»?",
+      "options": [
+        "Qo‘shtirnoqli bevosita dialog orqali Kerimning yonidagi keksa yo‘lovchi bilan munozarasi tasvirlangan",
+        "Xolis `gözlemci anlatıcı` yordamida faqat paromdagi tashqi harakatlar hech qanday ruhiy izohsiz qayd etilgan",
+        "`Serbest dolaylı anlatım` orqali 3-shaxs grammatik shakli ichida Kerimning o‘zini oqlash urinishi va darhol o‘z yolg‘oniga qarshi chiqqan ichki shubhasi jonli ohangda ochib berilgan",
+        "Hammadan xabardor `tanrısal anlatıcı` ning kelajakdagi voqealarni oldindan aytib beruvchi `ileriye sıçrama` (prolepsis) bayoni berilgan"
+      ],
+      "correctIndex": 2,
+      "explanation": "Parchada fe’llar 3-shaxs o‘tgan zamonda (`saklamıştı`, `bırakır mıydı`) qolgani holda, qo‘shtirnoqsiz retorik savollar, «Hayır» va «işte» yuklamalari bevosita Kerimning o‘z-o‘zini oqlash va o‘zini fosh etish jarayonini `serbest dolaylı anlatım` orqali ko‘rsatadi.",
+      "explanationRu": "При сохранении грамматического 3-го лица (`saklamıştı`, `bırakır mıydı`) риторические вопросы и частицы «Hayır», «işte» без кавычек передают живой внутренний спор Керима — это классический образец `serbest dolaylı anlatım`.",
+      "explanations": [
+        "Yonidagi keksa yo‘lovchi ko‘zlarini yumib o‘tiribdi va dialogda qatnashmaydi.",
+        "Bu parchada tashqi kuzatuv emas, qahramonning chuqur botiniy o‘z-o‘zini so‘roqqa tutishi markazda turadi.",
+        "To‘g‘ri! 3-shaxs grammatikasi + 1-shaxsga xos hissiy ohang va inkor/shubha (`serbest dolaylı anlatım`) Kerimning o‘zini aldash mexanizmini ko‘rsatadi.",
+        "Bu yerda kelajakka sakrash (`ileriye sıçrama`) emas, 12 yil avvalgi xotira yuzasidan o‘zini taftish qilish mavjud."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c2_05_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 3-xatboshisida daftar uslubining 40-sahifadan keyingi keskin o‘zgarishi qaysi ikki leksik-uslubiy qatlam ziddiyati orqali ko‘rsatilgan?",
+        "textRu": "Через контраст каких двух стилистико-лексических пластов в 3-м абзаце показано резкое изменение стиля тетради после сороковой страницы?",
+        "options": [
+          "Dastlabki sahifalardagi klassik-salobatli qatlam (`sükûnet`, `tasvir`, `mahzun hayaller`) o‘rnini 40-sahifadan keyin parchalangan, tinish belgilari buzilgan va notinch `bilinç akışı` egallaydi",
+          "Dastlabki sahifalarda rasmiy huquqiy hujjatlar tili, 40-sahifadan keyin esa faqat dengizchilik atamalari qo‘llanadi",
+          "Dastlabki sahifalar qisqa va g‘azabli xitoblardan iborat bo‘lib, 40-sahifadan keyin sokin klassik she’riyatga aylanadi",
+          "Butun daftar davomida uslub mutlaqo o‘zgarmaydi; faqat siyoh rangi ko‘kdan qoraga almashadi"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida dastlabki sahifalar «klasik bir sükûnet», «ağırbaşlı bir tasvir», «mahzun hayaller» bilan berilgani, 40-sahifadan so‘ng esa el yozuvi «savrulmaya» boshlab, «parçalı» va «çalkantılı bir bilinç akışı» ga aylangani aniq tasvirlangan.",
+        "explanationRu": "В 3-м абзаце прямо противопоставлены классический спокойный пласт начала тетради (`sükûnet`, `tasvir`, `mahzun hayaller`) и фрагментарный, мятежный `bilinç akışı` после 40-й страницы.",
+        "explanations": [
+          "To‘g‘ri! Aynan klassik-vazmin tasvir qatlami bilan parchalangan notinch ong oqimi o‘rtasidagi uslubiy sinish aks ettirilgan.",
+          "Matnda huquqiy hujjatlar yoki dengizchilik terminologiyasi haqida gap yo‘q.",
+          "Tartib teskari ko‘rsatilgan: avval sokin klassik uslub, so‘ng parchalangan ong oqimi keladi.",
+          "Matnda 40-sahifadan keyin ham husnixat, ham gap tuzilishi tubdan o‘zgargani qayd etilgan."
+        ]
+      },
+      {
+        "id": "q_tr_c2_05_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Asar yakunidagi eng muhim narratologik burilish (`güvenilmez anlatıcı` va `üst kurmaca` qatlami) nimadan iborat?",
+        "textRu": "В чём заключается главный нарратологический поворот в финале текста (пласт `güvenilmez anlatıcı` и `üst kurmaca`)?",
+        "options": [
+          "Kerim daftar aslida boshqa bir yo‘lovchining sumkasidan adashib tushib qolganini va tog‘asiga umuman aloqasi yo‘qligini anglaydi",
+          "Daftarning hoshiyasidagi yosh va keskin e’tirozlarni boshqa odam emas, yillar avval og‘ir ruhiy bo‘hron paytida Kerimning o‘zi yozib, so‘ng o‘z xotirasidan siqib chiqargani fosh bo‘ladi; shu tariqa u o‘zining ham `güvenilmez anlatıcı` ekanini tan oladi",
+          "Kerim Kadiko‘y bandargohida daftarni suvga tashlab yuboradi va o‘tmishini butunlay unutishga qaror qiladi",
+          "Daftarning orqa muqovasidagi sana tog‘asining tirik ekanini va Istanbulga qaytganini tasdiqlaydi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Yakuniy xatboshida hoshiyadagi e’tirozlarning sanasi tog‘asining vafotidan 2 yil keyinga oid ekani, husnixat esa (jumladan `alacakaranlık` so‘zidagi qalam chizig‘i) Kerimning o‘ziniki ekani ochiladi; Kerim o‘zining ham `güvenilmez anlatıcı` ekanini anglab, bu haqiqatdan qochmaslikka qaror qiladi.",
+        "explanationRu": "В финальном абзаце раскрывается, что гневные заметки на полях написаны самим Керимом два года спустя после смерти дяди во время тяжёлого кризиса, после чего он вытеснил это из памяти и теперь осознаёт себя ненадёжным рассказчиком.",
+        "explanations": [
+          "Daftar haqiqatan tog‘asining xonasidan olingan, biroq hoshiyadagi e’tirozlar Kerimning o‘ziga tegishli.",
+          "To‘g‘ri! Boshidan o‘zini yolg‘on bahonalar bilan himoya qilib kelgan Kerim o‘z xotirasining ham badiiy to‘qima yaratishini va o‘zining `güvenilmez anlatıcı` ekanini fosh etadi.",
+          "Kerim daftarni tashlab yubormaydi; aksincha, sumkasiga solib, haqiqatni butun ochiqligi bilan o‘qishga hozirlanadi.",
+          "Matnda tog‘asining tirikligi haqida hech qanday ishora yo‘q; vafotidan ikki yil keyingi sana muallifning Kerim o‘zi ekaniga dalildir."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c2_05_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "Zamonaviy turk badiiy tasvirida hid va og‘ir sukunatning xona muhitiga «singib o‘rnashib qolishi» ni ifodalovchi aniq fe’lni o‘tgan hikoya zamonida bo‘sh joyga yozing:",
+      "textRu": "Впишите в пропуск точный художественный глагол (в форме давнопрошедшего времени), передающий, что запах и тишина «въелись, пропитали» пространство комнаты:",
+      "blankTemplate": "Eski ciltlerin tozlu kokusu ve yılların biriktirdiği ağır suskunluk, loş kütüphanenin ceviz raflarına çoktan ___.",
+      "acceptedAnswers": [
+        "sinmişti",
+        "Sinmişti"
+      ],
+      "explanation": "Turk badiiy nasrida hid, sukunat yoki g‘amning makonga chuqur o‘rnashib qolishi `sinmek` fe’li bilan beriladi; o‘tgan hikoya zamonida: `sinmişti`.",
+      "explanationRu": "В турецкой художественной прозе для значения «въесться, пропитать собой пространство» употребляется глагол `sinmek` — в давнопрошедшем времени `sinmişti`.",
+      "wrongFeedback": "«Singib o‘rnashib qolmoq» ma’nosidagi `sinmek` fe’lini `-mişti` shaklida yozing: `sinmişti`.",
+      "wrongFeedbackRu": "Поставьте глагол `sinmek` («въесться, пропитать») в форму `-mişti`: `sinmişti`."
+    },
+    "freePrompt": {
+      "id": "q_tr_c2_05_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 250,
+      "text": "Zamonaviy turk badiiy nasrida `iç monolog`, `bilinç akışı` va `serbest dolaylı anlatım` texnikalari qahramon ruhiyatini ochishda qanday farqli vazifalar bajarishi haqida kamida 250 so‘zlik adabiy-tahliliy esse yozing. Esseda: 1) ushbu uch texnikani aniq qiyoslang; 2) `güvenilmez anlatıcı` va `zaman kırılması` / `leytmotif` qanday ma’no qatlami yaratishini tushuntiring; 3) `öztürkçe` (`betimleme`, `dinginlik`, `imge`) va klassik qatlam (`tasvir`, `sükûnet`, `hayal`) o‘rtasidagi uslubiy rang farqini ko‘rsating; 4) qisqa 3–4 jumlalik original `serbest dolaylı anlatım` namunasi keltiring.",
+      "textRu": "Напишите литературно-аналитическое эссе на турецком языке (минимум 250 слов) о том, как `iç monolog`, `bilinç akışı` и `serbest dolaylı anlatım` по-разному раскрывают внутренний мир героя в современной турецкой прозе. Включите: 1) точное сравнение трёх техник; 2) роль `güvenilmez anlatıcı`, `zaman kırılması` и `leytmotif`; 3) стилистический контраст `öztürkçe` и классического лексического пласта; 4) короткий оригинальный пример `serbest dolaylı anlatım` (3–4 предложения).",
+      "contextSnippet": "Tavsiya etiladigan C2 tayanch iboralar: iç monolog, bilinç akışı, serbest dolaylı anlatım, güvenilmez anlatıcı, zaman kırılması, leytmotif, anlam katmanı, betimleme / tasvir, dinginlik / sükûnet, buruk, sinmek.",
+      "sampleResponse": "Çağdaş Türk edebiyatında olay örgüsünün ağırlık merkezini dış eylemden insanın iç dünyasına taşıyan asıl dönüşüm, anlatıcının mesafesini ve ses katmanlarını yeniden kurmasıyla gerçekleşmiştir. Geleneksel romandaki her şeyi bilen tanrısal anlatıcı, karakterin duygularını okura hazır bir iç çözümleme içinde sunarken modern anlatı bu konforlu mesafeyi bilinçli olarak sarsar. İç monologda kahraman kendi kendisiyle sessiz bir muhasebeye girer; düşünceler birinci tekil şahısta akar ama söz dizimi hâlâ belirli bir mantık düzlemini korur. Buna karşılık bilinç akışı, zihnin denetim mekanizmasını bütünüyle askıya alarak çağrışımsal sıçramaları, yarım kalmış soruları ve ani geriye dönüşleri ham hâliyle sayfaya döker. Bu iki kutup arasında köprü kuran serbest dolaylı anlatım ise üçüncü kişi kipini bozmadan karakterin gizli sitemini, devrik ritmini ve tereddüdünü doğrudan cümlenin içine sızdırır.\n\nBu tekniklerin en etkili biçimde parladığı alan, güvenilmez anlatıcının kurduğu parçalı anlatı zamanıdır. Okur, bir pencere camındaki buğu ya da durmuş bir saat gibi tekrarlanan bir leytmotifi izlerken kronolojik zaman kırılmaları arasında gerçeğin tekil olmadığını fark eder. Üstelik sözcük katmanlarının seçimi de bu çok sesli atmosferi doğrudan biçimlendirir: «betimleme», «dinginlik» ve «imge» gibi öztürkçe sözcükler metne yalın, berrak ve çağdaş bir serinlik verirken «tasvir», «sükûnet» ve «hayal» gibi klasik damarlı kelimeler satırlara geçmiş zamanın ağırbaşlı, buruk bir yankısını sindirir. Böylece leksik tercih yalnızca estetik bir süs değil, karakterin dünyayı algılama biçimini ele veren belirleyici bir anlam katmanına dönüşür.\n\nSöz gelimi loş bir istasyon bekleme salonunda oturan bir karakteri şu serbest dolaylı anlatımla düşünebiliriz: Tren bir kez daha gecikmişti; zaten bu şehirde vaktinde gelen tek şey akşamın puslu serinliğiydi. Çantasındaki zarfı şimdi açsa ne değişecekti ki? Hayır, on yılın sessizliğini tek bir kâğıt parçasıyla bozmak beyhudeydi işte; üstelik beklediği o cevap belki de hiç yazılmamıştı. Görüldüğü üzere tek bir tırnak işareti kullanmadan, yalnızca ses tonu, deiktik kayma ve ince bir iç kırılmayla okur kahramanın varoluş sancısının tam ortasına yerleşir.",
+      "rubricCriteria": [
+        {
+          "id": "c2_05_w_c1",
+          "labelUz": "Kamida 250 so‘z hajm va tabiiy C2 adabiy-tahliliy uslub (o‘zbekcha kalkalarsiz va TDK imlosida)",
+          "labelRu": "Объём не менее 250 слов и естественный литературно-аналитический стиль C2 без калек"
+        },
+        {
+          "id": "c2_05_w_c2",
+          "labelUz": "`İç monolog`, `bilinç akışı` va `serbest dolaylı anlatım` farqlari hamda `güvenilmez anlatıcı` / `leytmotif` funksiyasi aniq ochilgan",
+          "labelRu": "Чётко разграничены `iç monolog`, `bilinç akışı` и `serbest dolaylı anlatım`, раскрыта роль `güvenilmez anlatıcı` и `leytmotif`"
+        },
+        {
+          "id": "c2_05_w_c3",
+          "labelUz": "Öztürkçe (`betimleme`, `dinginlik`, `imge`) va klassik (`tasvir`, `sükûnet`, `hayal`) leksik qatlamlarining uslubiy farqi ko‘rsatilgan",
+          "labelRu": "Показан стилистический контраст между `öztürkçe` и классическим пластом лексики"
+        },
+        {
+          "id": "c2_05_w_c4",
+          "labelUz": "Qo‘shtirnoqsiz va «diye düşündü» siz yozilgan original `serbest dolaylı anlatım` namunasi (3–4 gap) kiritilgan",
+          "labelRu": "Включён оригинальный образец `serbest dolaylı anlatım` (3–4 предложения) без кавычек и без «diye düşündü»"
+        }
+      ],
+      "explanation": "Namunaviy esse (290+ so‘z) nazariy aniqlik, leksik dubletlar tahlili va jonli `serbest dolaylı anlatım` illyustratsiyasini C2 darajasida birlashtirgan.",
+      "explanationRu": "Образцовое эссе (более 290 слов) сочетает точную нарратологическую теорию, анализ лексических дублетов и живую иллюстрацию несобственно-прямой речи."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c2_05_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek tilidan so‘zma-so‘z o‘girish oqibatida ushbu badiiy nasr jumlasida uchta C2 uslubiy-leksik xato (`sinmek` yalancı eş değeri, `buruk` o‘rniga noto‘g‘ri sifat va mexanik «diye düşündü» kalkasi) yuzaga kelgan. Eng tabiiy turkcha badiiy tahrirni tanlang:",
+      "textRu": "Из-за буквального переноса из узбекского в этой художественной фразе допущены три ошибки (ложный друг `sinmek/kırılmak`, неверный эпитет вместо `buruk` и механическая калька). Выберите безупречную турецкую литературную редакцию:",
+      "sentenceWithError": "Eski evin duvarlarına kırılan yağmur kokusu içinde «Yıllar ne çabuk geçti?» diye düşündü ve kırışık bir melankoliyle içine kapandı.",
+      "options": [
+        "Eski evin duvarlarına kırılan yağmur kokusu içinde yıllar ne çabuk geçmişti; kırışık bir melankoliyle içine kapandı.",
+        "Eski evin duvarlarına yağmur kokusu sinmişti; yıllar ne çabuk geçmişti ki? Buruk bir melankoliyle usulca içine kapandı.",
+        "Eski evin duvarlarına sinmiş yağmur kokusuyla «Yıllar ne çabuk geçti?» diyerek kendi kendine sordu ve buruşuk bir melankoliyle içine kapandı.",
+        "Eski evin duvarlarına kırılan yağmur kokusuyla buruk bir melankoli içinde «Yıllar ne çabuk geçti?» diye düşündü."
+      ],
+      "correctIndex": 1,
+      "explanation": "Hidning devorlarga singishi `sinmişti` (`kırılan` emas!), achchiq-shirin g‘amginlik `buruk` (`kırışık/buruşuk` emas!), va `serbest dolaylı anlatım` (`yıllar ne çabuk geçmişti ki?`) «diye düşündü» kalkasini badiiy tabiiylik bilan almashtiradi.",
+      "explanationRu": "Запах «въедается» в стены (`sinmişti`, а не `kırılan`), щемящая меланхолия — `buruk` (а не `kırışık`), а несобственно-прямая речь (`yıllar ne çabuk geçmişti ki?`) заменяет тяжеловесную кальку «diye düşündü».",
+      "explanations": [
+        "Hali ham `kırılan yağmur kokusu` (xato!) va `kırışık bir melankoli` (g‘ijimlangan!) saqlanib qolgan.",
+        "To‘g‘ri! `yağmur kokusu sinmişti`, `yıllar ne çabuk geçmişti ki?` va `buruk bir melankoli` zamonaviy turk nasriga 100% mos.",
+        "`buruşuk bir melankoli` (g‘ijimlangan) noto‘g‘ri va «diyerek kendi kendine sordu» uslubni og‘irlashtiradi.",
+        "`duvarlarına kırılan yağmur kokusu` qo‘pol o‘zbekcha interferensiya (sinmoq ≠ sinmek) qoldig‘idir."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c2_05_001",
+      "lemma": "iç monolog",
+      "pos": "tamlama",
+      "uz": "ichki monolog (qahramonning o‘z-o‘zi bilan so‘zlashuvi)",
+      "ru": "внутренний монолог",
+      "exampleTr": "Oğuz Atay'ın romanlarında uzun iç monolog bölümleri, kahramanın toplumla yaşadığı derin çatışmayı görünür kılar.",
+      "exampleUz": "Oğuz Atay romanlaridagi uzun ichki monolog bo‘limlari qahramonning jamiyat bilan kechirayotgan chuqur ziddiyatini ochib beradi.",
+      "exampleRu": "Пространные внутренние монологи в романах Огуза Атая делают зримым глубокий конфликт героя с обществом.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_002",
+      "lemma": "bilinç akışı",
+      "pos": "tamlama",
+      "uz": "ong oqimi (uzluksiz assotsiativ fikrlar tasviri)",
+      "ru": "поток сознания",
+      "exampleTr": "Yazar, noktalama işaretlerini azaltarak kurduğu bilinç akışı sayesinde zihnin dağınık çağrışımlarını doğrudan metne taşır.",
+      "exampleUz": "Yozuvchi tinish belgilarini kamaytirib qurgan ong oqimi orqali tafakkurning tarqoq assotsiatsiyalarini bevosita matnga ko‘chiradi.",
+      "exampleRu": "Благодаря потоку сознания, выстроенному с минимумом знаков препинания, писатель напрямую переносит в текст прерывистые ассоциации разума.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_003",
+      "lemma": "serbest dolaylı anlatım",
+      "pos": "tamlama",
+      "uz": "erkin o‘zlashtirma bayon (roviy va qahramon ovozining qorishuvi)",
+      "ru": "несобственно-прямая речь",
+      "exampleTr": "Serbest dolaylı anlatım kullanıldığında anlatıcının sesi ile karakterin iç düşüncesi arasındaki sınır ustalıkla bulanıklaşır.",
+      "exampleUz": "Erkin o‘zlashtirma bayon qo‘llanganda roviy ovozi bilan qahramonning ichki o‘ylari o‘rtasidagi chegara mahorat bilan xiralashadi.",
+      "exampleRu": "При использовании несобственно-прямой речи граница между голосом рассказчика и внутренними мыслями персонажа искусно стирается.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_004",
+      "lemma": "iç çözümleme",
+      "pos": "tamlama",
+      "uz": "ichki tahlil (roviy tilidan qahramon ruhiyatini yoritish)",
+      "ru": "внутренний психологический анализ",
+      "exampleTr": "Peyami Safa'nın eserlerindeki incelikli iç çözümleme pasajları, karakterin tereddütlerini neredeyse klinik bir berraklıkla sergiler.",
+      "exampleUz": "Peyami Safa asarlaridagi nozik ichki tahlil parchalari qahramonning ikkilanishlarini deyarli klinik aniqlik bilan namoyon etadi.",
+      "exampleRu": "Тонкие фрагменты внутреннего анализа в произведениях Пеями Сафы с почти клинической ясностью раскрывают колебания героя.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_005",
+      "lemma": "anlatı",
+      "pos": "isim",
+      "uz": "badiiy hikoya, narrativ, qissa",
+      "ru": "повествование, нарратив",
+      "exampleTr": "Çağdaş Türk edebiyatında geleneksel olay merkezli romanın yerini giderek daha parçalı ve çok katmanlı bir anlatı almıştır.",
+      "exampleUz": "Zamonaviy turk adabiyotida an’anaviy voqea markazli roman o‘rnini tobora parchalangan va ko‘p qatlamli narrativ egallamoqda.",
+      "exampleRu": "В современной турецкой литературе место традиционного сюжетного романа всё чаще занимает фрагментарное и многослойное повествование.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_006",
+      "lemma": "anlatısal",
+      "pos": "sıfat",
+      "uz": "narrativ, hikoyaviy, bayonga oid",
+      "ru": "повествовательный, нарративный",
+      "exampleTr": "Metindeki sessiz boşluklar rastlantısal değildir; bilakis bilinçli bir anlatısal gerilim üretmek üzere tasarlanmıştır.",
+      "exampleUz": "Matndagi sokin bo‘shliqlar tasodifiy emas, aksincha ongli ravishda narrativ taranglik hosil qilish uchun rejalashtirilgan.",
+      "exampleRu": "Тихие паузы в тексте не случайны, напротив, они задуманы для создания осознанного повествовательного напряжения.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_007",
+      "lemma": "tanrısal anlatıcı",
+      "pos": "tamlama",
+      "uz": "hammadan xabardor roviy (ilohiy nuqtayi nazar)",
+      "ru": "всеведущий рассказчик",
+      "exampleTr": "Klasik roman geleneğinde tanrısal anlatıcı yalnızca yaşananları aktarmaz; aynı zamanda karakterlerin gizli niyetlerini de bilir.",
+      "exampleUz": "Klassik roman an’anasida hammadan xabardor roviy nafaqat voqealarni bayon qiladi, balki qahramonlarning pinhona niyatlarini ham biladi.",
+      "exampleRu": "В классической романной традиции всеведущий рассказчик не только излагает события, но и ведает тайные намерения персонажей.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_008",
+      "lemma": "gözlemci anlatıcı",
+      "pos": "tamlama",
+      "uz": "kuzatuvchi roviy (xolis tashqi kuzatuv)",
+      "ru": "рассказчик-наблюдатель",
+      "exampleTr": "Yazar, tarafsız bir kamera gibi davranan gözlemci anlatıcı aracılığıyla okuru kendi yargısını kurmaya davet eder.",
+      "exampleUz": "Yozuvchi xolis kamera kabi ish tutuvchi kuzatuvchi roviy orqali o‘quvchini o‘z xulosasini chiqarishga chorlaydi.",
+      "exampleRu": "Посредством рассказчика-наблюдателя, действующего подобно беспристрастной камере, автор приглашает читателя вынести собственное суждение.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_009",
+      "lemma": "kahraman anlatıcı",
+      "pos": "tamlama",
+      "uz": "qahramon-roviy (birinchi shaxs nomidan hikoya qiluvchi)",
+      "ru": "рассказчик-герой (повествование от первого лица)",
+      "exampleTr": "Kahraman anlatıcı kendi anılarını aktarırken ister istemez öznel süzgecinden geçen kırılgan bir gerçeklik kurar.",
+      "exampleUz": "Qahramon-roviy o‘z xotiralarini hikoya qilar ekan, xohlasa-xohlamasa subyektiv elakdan o‘tgan nozik bir reallik yaratadi.",
+      "exampleRu": "Передавая собственные воспоминания, рассказчик-герой волей-неволей выстраивает хрупкую реальность, пропущенную через субъективный фильтр.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_010",
+      "lemma": "güvenilmez anlatıcı",
+      "pos": "tamlama",
+      "uz": "ishonchsiz roviy (voqealarni ataylab yoki beixtiyor buzib ko‘rsatuvchi)",
+      "ru": "ненадёжный рассказчик",
+      "exampleTr": "Romanın sonunda okur, en başından beri çelişkili ipuçları bırakan güvenilmez anlatıcı tarafından yönlendirildiğini fark eder.",
+      "exampleUz": "Roman oxirida o‘quvchi boshidanoq ziddiyatli ishoralar qoldirib kelgan ishonchsiz roviy tomonidan yetaklanganini anglab yetadi.",
+      "exampleRu": "В финале романа читатель осознаёт, что с самого начала его направлял ненадёжный рассказчик, оставлявший противоречивые намёки.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_011",
+      "lemma": "üst kurmaca",
+      "pos": "tamlama",
+      "uz": "metaproza, o‘zining to‘qima ekanini fosh etuvchi badiiy matn",
+      "ru": "метапроза, метафикшн",
+      "exampleTr": "Postmodern romanlarda yazarın yazma sürecini bizzat konuya dönüştürmesi, üst kurmaca tekniğinin en belirgin göstergesidir.",
+      "exampleUz": "Postmodern romanlarda yozuvchining yozish jarayonini bevosita mavzuga aylantirishi metaproza usulining eng yaqqol belgisidir.",
+      "exampleRu": "Превращение самого процесса письма в предмет изображения в постмодернистских романах является самым ярким признаком метапрозы.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_012",
+      "lemma": "kurmaca",
+      "pos": "isim",
+      "uz": "badiiy to‘qima, xayoliy olam",
+      "ru": "художественный вымысел, фикция",
+      "exampleTr": "İyi bir romanda tarihsel belge ile kurmaca öyle ince bir dikişle birleşir ki okur hangisinin gerçek olduğunu ayırt edemez.",
+      "exampleUz": "Yaxshi romanda tarixiy hujjat bilan badiiy to‘qima shunday nozik chok bilan birlashadiki, o‘quvchi qaysi biri haqiqat ekanini ajrata olmay qoladi.",
+      "exampleRu": "В сильном романе исторический документ и художественный вымысел соединяются столь тонким швом, что читатель не различает, где проходит грань реальности.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_013",
+      "lemma": "büyük anlatı",
+      "pos": "tamlama",
+      "uz": "katta narrativ, ulkan g‘oyaviy hikoya",
+      "ru": "метанарратив, большое повествование",
+      "exampleTr": "Modern sonrası edebiyat, her şeyi tek bir eksende açıklayan büyük anlatı iddialarına mesafeli durmayı tercih eder.",
+      "exampleUz": "Postmodern adabiyot hamma narsani yagona o‘q atrofida izohlovchi katta narrativ da’volaridan masofa saqlashni ma’qul ko‘radi.",
+      "exampleRu": "Постмодернистская литература предпочитает дистанцироваться от притязаний больших повествований, объясняющих всё в единой системе координат.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_014",
+      "lemma": "anlatı zamanı",
+      "pos": "tamlama",
+      "uz": "bayon vaqti (matndagi badiiy zamon o‘lchovi)",
+      "ru": "повествовательное время",
+      "exampleTr": "Yusuf Atılgan'ın tek bir güne sığdırdığı romanında anlatı zamanı, zihinsel çağrışımlarla yıllar öncesine uzanır.",
+      "exampleUz": "Yusuf Atılganning birgina kunga sig‘dirgan romanida bayon vaqti ruhiy assotsiatsiyalar orqali yillar avvalga cho‘ziladi.",
+      "exampleRu": "В романе Юсуфа Атылгана, вместившемся в один день, повествовательное время благодаря мысленным ассоциациям простирается на многие годы назад.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_015",
+      "lemma": "geriye dönüş",
+      "pos": "tamlama",
+      "uz": "retrospeksiya, o‘tmishga qaytish (fleshbek)",
+      "ru": "ретроспекция, флешбэк",
+      "exampleTr": "Usta bir geriye dönüş sahnesi, kahramanın bugünkü suskunluğunun çocukluk yıllarındaki bir kırılmadan doğduğunu sezdirir.",
+      "exampleUz": "Mohirona ishlangan retrospeksiya sahnasi qahramonning bugungi sukuti bolalik yillaridagi bir sinishdan kelib chiqqanini his qildiradi.",
+      "exampleRu": "Мастерски выстроенная ретроспекция даёт почувствовать, что нынешняя замкнутость героя порождена надломом в детские годы.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_016",
+      "lemma": "ileriye sıçrama",
+      "pos": "tamlama",
+      "uz": "prolepsis, kelajakka sakrash (badiiy zamon usuli)",
+      "ru": "пролепсис, забегание вперёд во времени",
+      "exampleTr": "Bölüm ortasındaki ani ileriye sıçrama, okura trajik sonu önceden fısıldayarak merak duygusunu «nasıl?» sorusuna yöneltir.",
+      "exampleUz": "Bob o‘rtasidagi kutilmagan kelajakka sakrash o‘quvchiga fojiali yakunni oldindan shivirlab, qiziqishni «qanday qilib?» degan savolga yo‘naltiradi.",
+      "exampleRu": "Внезапный пролепсис в середине главы заранее намекает читателю на трагический финал, смещая интригу к вопросу «как это произошло».",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_017",
+      "lemma": "zaman kırılması",
+      "pos": "tamlama",
+      "uz": "zamon sinishi, xronologik uzilish",
+      "ru": "временной излом, нарушение хронологии",
+      "exampleTr": "Ahmet Hamdi Tanpınar'ın metinlerindeki zaman kırılması, geçmiş ile şimdiyi aynı bilinç yüzeyinde yan yana getirir.",
+      "exampleUz": "Ahmet Hamdi Tanpınar matnlaridagi zamon sinishi o‘tmish bilan hozirni bitta ong sathida yonma-yon keltiradi.",
+      "exampleRu": "Временной излом в текстах Ахмеда Хамди Танпынара сводит прошлое и настоящее на одной плоскости сознания.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_018",
+      "lemma": "leytmotif",
+      "pos": "isim",
+      "uz": "leytmotiv (asar bo‘ylab takrorlanuvchi yetakchi obraz yoki ohang)",
+      "ru": "лейтмотив",
+      "exampleTr": "Romanda her kriz anında duyulan eski duvar saatinin tıkırtısı, geçip giden ömrü simgeleyen bir leytmotif işlevi görür.",
+      "exampleUz": "Romanda har bir inqiroz paytida eshitiladigan eski devor soatining chiqillashi o‘tib borayotgan umrni anglatuvchi leytmotiv vazifasini bajaradi.",
+      "exampleRu": "Тиканье старых настенных часов, звучащее в романе в каждый кризисный момент, служит лейтмотивом уходящей жизни.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_019",
+      "lemma": "dışa vurum",
+      "pos": "tamlama",
+      "uz": "tashqariga chiqish, ichki holatning yuzaga qalqishi",
+      "ru": "внешнее выражение, экспрессия внутреннего состояния",
+      "exampleTr": "Karakterin elindeki fincanı hafifçe titretmesi, yıllarca bastırılmış öfkesinin ilk sessiz dışa vurumu olarak okunur.",
+      "exampleUz": "Qahramon qo‘lidagi finjonning sezilar-sezilmas titrashi yillar davomida bosib kelingan g‘azabining ilk sokin yuzaga chiqishi sifatida talqin qilinadi.",
+      "exampleRu": "Лёгкая дрожь чашки в руках героя читается как первое безмолвное внешнее выражение много лет подавляемого гнева.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_020",
+      "lemma": "içe bakış",
+      "pos": "tamlama",
+      "uz": "introspeksiya, o‘z botiniga nazar tashlash",
+      "ru": "интроспекция, самонаблюдение",
+      "exampleTr": "Anlatıdaki derin içe bakış anları, dış dünyanın gürültüsünü geri plana iterek okuru karakterin vicdanıyla baş başa bırakır.",
+      "exampleUz": "Asardagi chuqur botiniy nazar lahzalari tashqi dunyo shovqinini ortga surib, o‘quvchini qahramonning vijdoni bilan yuzma-yuz qoldiradi.",
+      "exampleRu": "Моменты глубокой интроспекции в повествовании отодвигают шум внешнего мира на второй план и оставляют читателя наедине с совестью героя.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_021",
+      "lemma": "ruh hâli",
+      "pos": "tamlama",
+      "uz": "ruhiy holat, kayfiyat tovlanishi",
+      "ru": "душевное состояние, умонастроение",
+      "exampleTr": "Sait Faik'in kısa öykülerinde birkaç cümlelik deniz betimlemesi bile anlatıcının değişen ruh hâlini tüm inceliğiyle yansıtır.",
+      "exampleUz": "Sait Faikning qisqa hikoyalarida bir necha jumlalik dengiz tasviri ham roviyning o‘zgaruvchan ruhiy holatini bor nozikligi bilan aks ettiradi.",
+      "exampleRu": "В рассказах Саита Фаика даже короткое описание моря в несколько фраз со всей тонкостью отражает переменчивое душевное состояние рассказчика.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_022",
+      "lemma": "iç dünya",
+      "pos": "tamlama",
+      "uz": "ichki olam, botiniy dunyo",
+      "ru": "внутренний мир",
+      "exampleTr": "Dışarıdan sıradan bir memur gibi görünen kahramanın iç dünyası, söylenmemiş sözler ve bastırılmış özlemlerle doludur.",
+      "exampleUz": "Tashqaridan oddiy xizmatchidek ko‘ringan qahramonning ichki olami aytilmagan so‘zlar va ichga yutilgan sog‘inchlarga to‘la.",
+      "exampleRu": "Внутренний мир героя, внешне кажущегося заурядным служащим, полон невысказанных слов и затаённой тоски.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_023",
+      "lemma": "varoluşsal",
+      "pos": "sıfat",
+      "uz": "ekzistensial, borliq va mavjudlikka oid",
+      "ru": "экзистенциальный",
+      "exampleTr": "Roman, küçük bir taşra kasabasındaki sıradan bir günü derin bir varoluşsal sorgulamaya dönüştürmeyi başarıyor.",
+      "exampleUz": "Roman chekka bir shaharchadagi oddiy bir kunni chuqur ekzistensial mushohadaga aylantira olgan.",
+      "exampleRu": "Роману удаётся превратить заурядный день в маленьком провинциальном городке в глубокое экзистенциальное вопрошание.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_024",
+      "lemma": "varoluş sancısı",
+      "pos": "tamlama",
+      "uz": "mavjudlik iztirobi, borliq dardi",
+      "ru": "экзистенциальная тоска, мука бытия",
+      "exampleTr": "Modern kent bireyinin yaşadığı varoluş sancısı, metnin ritmindeki kesintili cümlelerle somut bir biçime bürünür.",
+      "exampleUz": "Zamonaviy shahar insoni boshdan kechirayotgan mavjudlik iztirobi matn ritmidagi uzuq-yuluq jumlalar orqali yaqqol shakl kasb etadi.",
+      "exampleRu": "Экзистенциальная мука современного городского человека обретает зримую форму через прерывистые фразы в ритме текста.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_025",
+      "lemma": "bunalım",
+      "pos": "isim",
+      "uz": "ruhiy tushkunlik, chuqur bo‘hron, siqilish",
+      "ru": "душевный кризис, глубокая подавленность",
+      "exampleTr": "Ellili yıllar Türk öykücülüğünde bireyin kimlik arayışı ve ruhsal bunalım teması belirgin biçimde öne çıkar.",
+      "exampleUz": "Elliginchi yillar turk hikoyachiligida shaxsning o‘zlik izlanishi va ruhiy bo‘hron mavzusi yaqqol ko‘zga tashlanadi.",
+      "exampleRu": "В турецкой новеллистике пятидесятых годов тема поиска идентичности и душевного кризиса личности выходит на первый план.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_026",
+      "lemma": "melankoli",
+      "pos": "isim",
+      "uz": "melanxoliya, mayin mung, g‘amgin xayolchanlik",
+      "ru": "меланхолия",
+      "exampleTr": "Boğaz kıyısında geçen sonbahar sahnelerine sinen melankoli, romanda estetik bir dinginliğe dönüşür.",
+      "exampleUz": "Bo‘g‘oz bo‘yida kechadigan kuzgi sahnalarga singgan melanxoliya romanda estetik sokinlikka aylanadi.",
+      "exampleRu": "Меланхолия, пропитывающая осенние сцены на берегу Босфора, преображается в романе в эстетическое умиротворение.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_027",
+      "lemma": "buğu",
+      "pos": "isim",
+      "uz": "tuman pardasi, bug‘, xira g‘ubor (majoziy ma’noda ham)",
+      "ru": "дымка, испарина, лёгкая пелена",
+      "exampleTr": "Vapur camındaki ince buğu, anlatıcının geçmişe baktıkça silikleşen anıları için zarif bir görsel karşılık oluşturur.",
+      "exampleUz": "Paroxod oynasidagi yupqa bug‘ pardasi roviyning o‘tmishga boqqani sayin xiralashayotgan xotiralari uchun nafis vizual timsol yaratadi.",
+      "exampleRu": "Тонкая дымка на стекле парома создаёт изящный зрительный образ воспоминаний рассказчика, тускнеющих при взгляде в прошлое.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_028",
+      "lemma": "alacakaranlık",
+      "pos": "isim",
+      "uz": "shom g‘ira-shirasi, tong oldi xira yorug‘lik",
+      "ru": "сумерки, полумрак",
+      "exampleTr": "Alacakaranlık çökerken eski konağın avlusunda beliren gölgeler, kahramanın çocukluk korkularını yeniden uyandırır.",
+      "exampleUz": "Shom g‘ira-shirasi cho‘karkan eski qo‘rg‘on hovlisida paydo bo‘lgan soyalar qahramonning bolalik qo‘rquvlarini qayta uyg‘otadi.",
+      "exampleRu": "С наступлением сумерек тени, возникающие во дворе старого особняка, вновь пробуждают детские страхи героя.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_029",
+      "lemma": "loş",
+      "pos": "sıfat",
+      "uz": "xira yoritilgan, nimqorong‘i",
+      "ru": "тусклый, полутёмный",
+      "exampleTr": "Loş bir sahaf dükkânında geçen karşılaşma, romanın tüm gizemli atmosferini tek bir mekânda yoğunlaştırır.",
+      "exampleUz": "Xira yoritilgan qadimiy kitoblar do‘konida kechgan uchrashuv romanning butun sirli muhitini birgina makonda jamlaydi.",
+      "exampleRu": "Встреча в полутёмной букинистической лавке концентрирует всю таинственную атмосферу романа в одном пространстве.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_030",
+      "lemma": "tenhalık",
+      "pos": "isim",
+      "uz": "kimsasizlik, xilvatlik, yolg‘izlik sukuti",
+      "ru": "безлюдье, уединённость",
+      "exampleTr": "Kış mevsiminde adaya egemen olan tenhalık, anlatıcının kendi iç sesini ilk kez bu denli berrak duymasına olanak tanır.",
+      "exampleUz": "Qish faslida orolga hukmron bo‘lgan kimsasizlik roviyga o‘z ichki ovozini ilk bor bu qadar tiniq eshitish imkonini beradi.",
+      "exampleRu": "Безлюдье, воцарившееся на острове зимой, позволяет рассказчику впервые столь отчётливо услышать собственный внутренний голос.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_031",
+      "lemma": "ıssızlık",
+      "pos": "isim",
+      "uz": "huvillagan bo‘shliq, kimsasiz sukunat",
+      "ru": "пустынность, глухое безмолвие",
+      "exampleTr": "İstasyon binasındaki derin ıssızlık, bekleyişin artık umuttan çok alışkanlığa dönüştüğünü sessizce ele verir.",
+      "exampleUz": "Vokzal binosidagi chuqur kimsasizlik kutishning endi umiddan ko‘ra odatga aylanganini indamay fosh etadi.",
+      "exampleRu": "Глухая пустынность вокзального здания безмолвно выдаёт, что ожидание превратилось скорее в привычку, чем в надежду.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_032",
+      "lemma": "dinginlik",
+      "pos": "isim",
+      "uz": "xotirjam sokinlik, teran orom",
+      "ru": "безмятежность, глубокий покой",
+      "exampleTr": "Yazarın olgunluk dönemi üslubu, ilk kitaplarındaki öfkeli tonun aksine ölçülü ve bilgece bir dinginlik taşır.",
+      "exampleUz": "Yozuvchining yetuklik davri uslubi ilk kitoblaridagi keskin ohangdan farqli o‘laroq vazmin va donishmandona sokinlik kasb etadi.",
+      "exampleRu": "Зрелый стиль писателя, в отличие от резкого тона ранних книг, несёт в себе сдержанную и мудрую безмятежность.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_033",
+      "lemma": "durgun",
+      "pos": "sıfat",
+      "uz": "turg‘un, sokin, harakatsiz (suv, kayfiyat yoki marom)",
+      "ru": "неподвижный, застывший, тихий",
+      "exampleTr": "İlk bakışta durgun görünen bu taşra anlatısının altında beklenmedik bir duygusal fırtına birikmektedir.",
+      "exampleUz": "Bir qarashda sokin va turg‘un ko‘ringan bu chekka hudud qissasi ostida kutilmagan hissiy bo‘ron to‘planib bormoqda.",
+      "exampleRu": "Под поверхностью этого на первый взгляд застывшего провинциального повествования копится неожиданная эмоциональная буря.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_034",
+      "lemma": "çalkantılı",
+      "pos": "sıfat",
+      "uz": "notinch, notekis, to‘lqinli va ziddiyatli",
+      "ru": "бурный, мятежный, неспокойный",
+      "exampleTr": "Karakterin çalkantılı gençlik yılları, romanda doğrudan anlatılmak yerine mektup parçaları üzerinden sezdirilir.",
+      "exampleUz": "Qahramonning notinch va ziddiyatli yoshlik yillari romanda to‘g‘ridan-to‘g‘ri bayon etilmay, maktub parchalari orqali anglatiladi.",
+      "exampleRu": "Бурные молодые годы персонажа не описываются в романе напрямую, а проступают сквозь обрывки писем.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_035",
+      "lemma": "savrulmak",
+      "pos": "fiil",
+      "uz": "har tomonga uloqtirilmoq, ruhiy beqarorlikda sarson bo‘lmoq",
+      "ru": "метаться, быть брошенным из стороны в сторону",
+      "exampleTr": "Gelenek ile modernlik arasında savrulan roman kahramanı, hiçbir aidiyet biçiminde kalıcı bir huzur bulamaz.",
+      "exampleUz": "An’ana bilan zamonaviylik o‘rtasida sarson bo‘lgan roman qahramoni hech bir mansublik shaklida doimiy xotirjamlik topa olmaydi.",
+      "exampleRu": "Герой романа, мечущийся между традицией и современностью, не находит прочного покоя ни в одной форме принадлежности.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_036",
+      "lemma": "sürüklenmek",
+      "pos": "fiil",
+      "uz": "oqimga tushib ketmoq, ixtiyorsiz ravishda yetaklanib bormoq",
+      "ru": "плыть по течению, невольно увлекаться",
+      "exampleTr": "Kendi kararlarını vermekten kaçınan anlatıcı, olayların akışı içinde edilgen bir biçimde sürüklenip durur.",
+      "exampleUz": "O‘z qarorlarini qabul qilishdan qochadigan roviy voqealar oqimi ichida sustkashlik bilan oqib boraveradi.",
+      "exampleRu": "Избегающий самостоятельных решений рассказчик пассивно плывёт по течению происходящего.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_037",
+      "lemma": "suskunluk",
+      "pos": "isim",
+      "uz": "sukut, kamgaplik, til tishlab jim qolish",
+      "ru": "молчаливость, затянувшееся молчание",
+      "exampleTr": "Öyküdeki uzun suskunluk anları, söylenen sözlerden çok daha ağır bir anlam yükünü omuzlar.",
+      "exampleUz": "Hikoyadagi uzoq sukut lahzalari aytilgan so‘zlardan ko‘ra ancha og‘irroq ma’no yukini ko‘tarib turadi.",
+      "exampleRu": "Долгие паузы молчания в рассказе несут на себе куда более весомую смысловую нагрузку, чем произнесённые слова.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_038",
+      "lemma": "dalgınlık",
+      "pos": "isim",
+      "uz": "xayolchanlik, o‘yga cho‘mish, parishonxotirlik",
+      "ru": "задумчивость, рассеянность, погружённость в грёзы",
+      "exampleTr": "Pencere önünde oturan karakterin dalgınlığı, çevresindeki dünyadan çok kendi anı katmanlarında yaşadığını gösterir.",
+      "exampleUz": "Deraza oldida o‘tirgan qahramonning xayolchanligi uning atrofdagi olamdan ko‘ra o‘z xotira qatlamlarida yashayotganini ko‘rsatadi.",
+      "exampleRu": "Погружённость в грёзы персонажа у окна показывает, что он живёт скорее в пластах собственной памяти, чем в окружающем мире.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_039",
+      "lemma": "sayıklamak",
+      "pos": "fiil",
+      "uz": "alahsiramoq; badiiy matnda uzuq-yuluq takrorlab g‘uldiramoq",
+      "ru": "бредить, бессвязно твердить",
+      "exampleTr": "Uykusuz geçen gecenin sonunda kahraman, eski bir dizeyi bir türlü susmayan bir zihinle sayıklamaya başlar.",
+      "exampleUz": "Uyqusiz o‘tgan tun oxirida qahramon tinchimayotgan ong bilan qadimiy bir satrni alahsiragandek takrorlay boshlaydi.",
+      "exampleRu": "К концу бессонной ночи герой в полубреду начинает твердить старую стихотворную строку, не умолкающую в его сознании.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_040",
+      "lemma": "mırıldanmak",
+      "pos": "fiil",
+      "uz": "pichirlamoq, o‘zicha ming‘irlamoq, past ovozda xirgoyi qilmoq",
+      "ru": "бормотать, тихо напевать себе под нос",
+      "exampleTr": "Mektubu katlarken kendi kendine birkaç yarım cümle mırıldanması, iç çatışmasının hâlâ dinmediğini belli eder.",
+      "exampleUz": "Maktubni buklayotib o‘zicha bir-ikki yarimta gapni pichirlashi ichki ziddiyati hanuz bosilmaganini bildirib qo‘yadi.",
+      "exampleRu": "То, что он, складывая письмо, бормочет себе под нос обрывки фраз, выдаёт неутихший внутренний разлад.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_041",
+      "lemma": "yankılanmak",
+      "pos": "fiil",
+      "uz": "aks-sado bermoq, ongda qayta-qayta jaranglamoq",
+      "ru": "отзываться эхом, резонировать",
+      "exampleTr": "Babasının yıllar önce söylediği o serinkanlı cümle, romanın her dönüm noktasında kahramanın zihninde yeniden yankılanır.",
+      "exampleUz": "Otasining yillar avval aytgan o‘sha sovuqqon gapi romanning har bir burilish nuqtasida qahramon ongida qayta aks-sado beradi.",
+      "exampleRu": "Та сдержанная фраза, сказанная отцом много лет назад, вновь отзывается эхом в сознании героя на каждом переломе романа.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_042",
+      "lemma": "sinmek",
+      "pos": "fiil",
+      "uz": "singib ketmoq, o‘rnashib qolmoq (hid, g‘am yoki xotira)",
+      "ru": "пропитывать, глубоко оседать (о запахе, печали, памяти)",
+      "exampleTr": "Eski evin ahşap merdivenlerine sinen rutubet kokusu, anlatıda unutulmayan bir ayrılığın kalıcı izine dönüşür.",
+      "exampleUz": "Eski uyning yog‘och zinalariga singib ketgan zax hidi hikoyada unutilmas ayriliqning o‘chmas iziga aylanadi.",
+      "exampleRu": "Запах сырости, впитавшийся в деревянные ступени старого дома, становится в повествовании неизгладимым следом давней разлуки.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_043",
+      "lemma": "örülü",
+      "pos": "sıfat",
+      "uz": "to‘qilgan, yo‘g‘rilgan (obrazlar, ramzlar bilan bezalgan)",
+      "ru": "сплетённый, сотканный (из образов, мотивов)",
+      "exampleTr": "Bilge Karasu'nun ince sembollerle örülü metinleri, her yeniden okumada farklı bir anlam kapısı aralar.",
+      "exampleUz": "Bilge Karasuning nozik ramzlar bilan to‘qilgan matnlari har bir qayta o‘qishda yangi bir ma’no eshigini ochadi.",
+      "exampleRu": "Тексты Бильге Карасу, сотканные из тонких символов, при каждом новом прочтении приоткрывают иную смысловую дверь.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_044",
+      "lemma": "bezenmiş",
+      "pos": "sıfat",
+      "uz": "bezatilgan, ziynatlangan, yo‘g‘rilgan",
+      "ru": "украшенный, уснащённый, обрамлённый",
+      "exampleTr": "Müzikal çağrışımlarla bezenmiş bu nesir dili, düz yazıyı neredeyse şiirin sınırına yaklaştırır.",
+      "exampleUz": "Musiqiy assotsiatsiyalar bilan ziynatlangan bu nasr tili oddiy nasrni deyarli she’riyat chegarasiga yaqinlashtiradi.",
+      "exampleRu": "Этот прозаический язык, уснащённый музыкальными ассоциациями, почти приближает прозу к границе поэзии.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_045",
+      "lemma": "dokunaklı",
+      "pos": "sıfat",
+      "uz": "ta’sirchan, yurakka tegadigan, o‘yga toldiruvchi",
+      "ru": "трогательный, пронзительный",
+      "exampleTr": "Öykü, abartılı bir acındırmaya başvurmadan yalnızca birkaç sade ayrıntıyla son derece dokunaklı bir kapanış yakalar.",
+      "exampleUz": "Hikoya mubolag‘ali achinish uyg‘otishga urinmay, atigi bir necha sodda detal bilan nihoyatda ta’sirchan yakunga erishadi.",
+      "exampleRu": "Не прибегая к навязчивой жалостливости, рассказ достигает удивительно пронзительного финала всего несколькими простыми деталями.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_046",
+      "lemma": "içli",
+      "pos": "sıfat",
+      "uz": "yurakdan chiqqan, hazin va ta’sirli",
+      "ru": "проникновенный, задушевный, щемящий",
+      "exampleTr": "Anlatıcının çocukluk sokağını anımsadığı satırlarda kuru gözlemin yerini birdenbire içli bir duyarlılık alır.",
+      "exampleUz": "Roviy bolalik ko‘chasini eslagan satrlarda quruq kuzatuv o‘rnini birdaniga yurakdan chiqqan hazin ta’sirchanlik egallaydi.",
+      "exampleRu": "В строках, где рассказчик вспоминает улицу своего детства, сухое наблюдение внезапно сменяется проникновенной чувствительностью.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_047",
+      "lemma": "buruk",
+      "pos": "sıfat",
+      "uz": "achchiq-shirin, mayin g‘am aralash, o‘ksik",
+      "ru": "горьковатый, с оттенком щемящей грусти",
+      "exampleTr": "Eski dostların yıllar sonraki buluşması, ne tam bir sevince ne de açık bir kırgınlığa dönüşen buruk bir tonda biter.",
+      "exampleUz": "Eski do‘stlarning yillar o‘tib ko‘rishishi na to‘liq quvonchga, na ochiq ranjishga aylanadigan o‘ksik bir ohangda yakunlanadi.",
+      "exampleRu": "Встреча старых друзей спустя годы завершается в горьковатой тональности, не переходя ни в полную радость, ни в открытую обиду.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_048",
+      "lemma": "silik",
+      "pos": "sıfat",
+      "uz": "xira, o‘chayozgan, noaniq, ko‘zga tashlanmaydigan",
+      "ru": "блёклый, стертый, неясный",
+      "exampleTr": "Yazar, toplumsal hayatta silik kalan sıradan insanların iç dünyasındaki görkemli karmaşayı açığa çıkarır.",
+      "exampleUz": "Yozuvchi ijtimoiy hayotda ko‘zga tashlanmay qolgan oddiy insonlarning ichki olamidagi murakkab boylikni yuzaga chiqaradi.",
+      "exampleRu": "Писатель раскрывает величественную сложность внутреннего мира заурядных людей, остающихся незаметными в общественной жизни.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_049",
+      "lemma": "puslu",
+      "pos": "sıfat",
+      "uz": "tumanli, xira, noaniq (atmosfera va xotira)",
+      "ru": "туманный, подёрнутый дымкой, смутный",
+      "exampleTr": "Puslu bir İstanbul sabahında açılan ilk bölüm, roman boyunca sürecek belirsizliğin erken bir habercisidir.",
+      "exampleUz": "Tumanli Istanbul tongida boshlanadigan birinchi bob roman bo‘ylab davom etadigan noaniqlikning ilk darakchisidir.",
+      "exampleRu": "Первая глава, открывающаяся туманным стамбульским утром, служит ранним предвестием неопределённости, пронизывающей весь роман.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_050",
+      "lemma": "gölgeli",
+      "pos": "sıfat",
+      "uz": "soyali, yarim pinhon, qorong‘u qirralari bor",
+      "ru": "тенистый, с тёмными оттенками, неоднозначный",
+      "exampleTr": "Kahramanın gölgeli geçmişi tek seferde açıklanmaz; aksine, anlatı boyunca küçük çatlaklardan sızarak belirginleşir.",
+      "exampleUz": "Qahramonning sirli-soyali o‘tmishi birdaniga ochib berilmaydi, aksincha hikoya davomida mayda yoriqlardan sizib chiqib ravshanlashadi.",
+      "exampleRu": "Теневое прошлое героя не раскрывается разом, напротив, оно проступает постепенно сквозь мелкие трещины повествования.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_051",
+      "lemma": "parçalı",
+      "pos": "sıfat",
+      "uz": "parchalangan, fragmentar, bo‘lak-bo‘lak",
+      "ru": "фрагментарный, разорванный",
+      "exampleTr": "Parçalı bir kurgu seçilmesi, modern belleğin olayları çizgisel değil, kesintili hatırladığını güçlü biçimde vurgular.",
+      "exampleUz": "Fragmentar kompozitsiyaning tanlanishi zamonaviy xotira voqealarni chiziqli emas, uzuq-yuluq eslashini kuchli ta’kidlaydi.",
+      "exampleRu": "Выбор фрагментарной композиции убедительно подчёркивает, что современная память удерживает события не линейно, а обрывками.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_052",
+      "lemma": "çok sesli",
+      "pos": "sıfat",
+      "uz": "ko‘p ovozli, polifonik (turli nuqtayi nazarlar uyg‘unligi)",
+      "ru": "полифонический, многоголосый",
+      "exampleTr": "Çok sesli roman yapısında hiçbir karakterin bakış açısı mutlak doğru olarak sunulmaz ve tüm sesler eşit ağırlık taşır.",
+      "exampleUz": "Ko‘p ovozli roman tuzilishida hech bir qahramonning nuqtayi nazari mutlaq haqiqat sifatida berilmaydi va barcha ovozlar teng salmoqqa ega bo‘ladi.",
+      "exampleRu": "В полифонической структуре романа точка зрения ни одного персонажа не подаётся как абсолютная истина, и все голоса равновесны.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_053",
+      "lemma": "atmosfer",
+      "pos": "isim",
+      "uz": "badiiy muhit, ruhiy iqlim, atmosfera",
+      "ru": "атмосфера (художественного произведения)",
+      "exampleTr": "Olay örgüsü son derece yalın olsa da metnin kurduğu yoğun atmosfer okuru ilk sayfadan itibaren içine çeker.",
+      "exampleUz": "Syujet nihoyatda sodda bo‘lsa-da, matn yaratgan quyuq badiiy muhit o‘quvchini ilk sahifadanoq o‘z domiga tortadi.",
+      "exampleRu": "Хотя сюжет предельно прост, насыщенная атмосфера текста затягивает читателя с самой первой страницы.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_054",
+      "lemma": "betimleme",
+      "pos": "isim",
+      "uz": "badiiy tasvir, tafsilotli chizgi",
+      "ru": "художественное описание",
+      "exampleTr": "İşlevsel bir betimleme yalnızca mekânı resmetmekle kalmaz, karakterin bastırdığı kaygıları da görünür kılar.",
+      "exampleUz": "Funksional badiiy tasvir nafaqat makonni chizib beradi, balki qahramon yashirayotgan xavotirlarni ham yaqqol ko‘rsatadi.",
+      "exampleRu": "Функциональное описание не ограничивается зарисовкой пространства, но и проявляет скрытые тревоги персонажа.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_055",
+      "lemma": "tasvir",
+      "pos": "isim",
+      "uz": "tasvir, jonli lavha (klassik-adabiy uslubda)",
+      "ru": "изображение, живописное описание",
+      "exampleTr": "Klasik dönem anlatılarındaki ayrıntılı doğa tasvirleri, modern romanda yerini daha yoğun ve çağrışımsal fırça darbelerine bırakır.",
+      "exampleUz": "Klassik davr asarlaridagi batafsil tabiat tasvirlari zamonaviy romanda o‘rnini yanada quyuq va assotsiativ chizgilarga bo‘shatib beradi.",
+      "exampleRu": "Подробные описания природы в классических повествованиях в современном романе уступают место более плотным и ассоциативным штрихам.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_056",
+      "lemma": "ruhsal çözümleme",
+      "pos": "tamlama",
+      "uz": "psixologik tahlil, ruhiy portret chizish",
+      "ru": "психологический анализ",
+      "exampleTr": "Derinlikli bir ruhsal çözümleme, karakteri iyi ya da kötü kalıplarına sıkıştırmadan onun çelişkilerini anlamayı gerektirir.",
+      "exampleUz": "Teran psixologik tahlil qahramonni yaxshi yoki yomon qoliplariga solmay, uning ziddiyatlarini tushunishni talab qiladi.",
+      "exampleRu": "Глубокий психологический анализ требует понимания противоречий героя без втискивания его в шаблоны добра и зла.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_057",
+      "lemma": "çağrışımsal",
+      "pos": "sıfat",
+      "uz": "assotsiativ, xayoliy bog‘lanishlar uyg‘otuvchi",
+      "ru": "ассоциативный, пробуждающий отклик",
+      "exampleTr": "Şiirsel nesrin gücü, doğrudan bilgi vermesinden değil, okurun belleğinde açtığı geniş çağrışımsal alandan gelir.",
+      "exampleUz": "She’riy nasrning kuchi to‘g‘ridan-to‘g‘ri axborot berishida emas, balki o‘quvchi xotirasida ochadigan keng assotsiativ maydonida namoyon bo‘ladi.",
+      "exampleRu": "Сила поэтической прозы кроется не в прямой передаче сведений, а в широком ассоциативном поле, которое она открывает в памяти читателя.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_058",
+      "lemma": "imge dünyası",
+      "pos": "tamlama",
+      "uz": "obrazlar olami, badiiy tasavvur dunyosi",
+      "ru": "мир образов, образная система",
+      "exampleTr": "Ayna, saat ve rüya etrafında şekillenen bu zengin imge dünyası, yazarın bütün yapıtları arasında gizli köprüler kurar.",
+      "exampleUz": "Oyna, soat va tush atrofida shakllangan bu boy obrazlar olami yozuvchining barcha asarlari o‘rtasida yashirin ko‘priklar quradi.",
+      "exampleRu": "Этот богатый мир образов, сложившийся вокруг зеркала, часов и сна, прокладывает тайные мосты между всеми произведениями автора.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_059",
+      "lemma": "anlam katmanı",
+      "pos": "tamlama",
+      "uz": "ma’no qatlami, matn osti mazmun darajasi",
+      "ru": "смысловой пласт",
+      "exampleTr": "İlk okumada sade bir aile öyküsü gibi duran metin, dikkatli bakıldığında derin bir toplumsal anlam katmanı barındırır.",
+      "exampleUz": "Ilk o‘qishda oddiy oilaviy hikoyadek tuyulgan matn sinchiklab qaralganda chuqur ijtimoiy ma’no qatlamini o‘z ichiga oladi.",
+      "exampleRu": "Текст, при первом чтении кажущийся простой семейной историей, при внимательном взгляде открывает глубокий социальный смысловой пласт.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_060",
+      "lemma": "satır başı",
+      "pos": "tamlama",
+      "uz": "xatboshi, yangi xatboshi (badiiy ritm vositasi sifatida)",
+      "ru": "красная строка, абзацный отступ",
+      "exampleTr": "Yazarın tek cümlelik ani satır başları yapması, anlatının temposunu bilinçli olarak yavaşlatıp okuru duraksatır.",
+      "exampleUz": "Yozuvchining bir jumlalik kutilmagan xatboshilar qo‘yishi hikoya maromini atayin sekinlatib, o‘quvchini to‘xtalib o‘ylashga undaydi.",
+      "exampleRu": "Внезапные красные строки из одной фразы намеренно замедляют темп повествования и заставляют читателя остановиться.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_061",
+      "lemma": "düş ile gerçek",
+      "pos": "ifade",
+      "uz": "tush bilan o‘ng, xayol bilan voqelik",
+      "ru": "сон и явь, грёза и реальность",
+      "exampleTr": "Roman boyunca düş ile gerçek arasındaki sınır öyle ustaca silinir ki okur sonunda kendi algısından kuşku duyar.",
+      "exampleUz": "Roman bo‘ylab tush bilan o‘ng o‘rtasidagi chegara shu qadar mohirona yo‘qotiladiki, o‘quvchi oxirida o‘z idrokidan shubhalanib qoladi.",
+      "exampleRu": "На протяжении романа грань между сном и явью стирается так искусно, что в итоге читатель начинает сомневаться в собственном восприятии.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_062",
+      "lemma": "kendini dinlemek",
+      "pos": "deyim",
+      "uz": "o‘z ichki ovoziga quloq solmoq, o‘z-o‘zini tinglamoq",
+      "ru": "прислушиваться к себе, уходить в саморефлексию",
+      "exampleTr": "Kalabalıktan çekilip uzun süre kendini dinleyen kahraman, yıllardır ertelediği yüzleşmeden artık kaçamayacağını anlar.",
+      "exampleUz": "Olomondan chekinib uzoq vaqt o‘z ichki ovoziga quloq solgan qahramon yillar davomida ortga surgan yuzlashuvdan endi qocha olmasligini tushunadi.",
+      "exampleRu": "Уединившись от толпы и подолгу прислушиваясь к себе, герой понимает, что больше не сможет уйти от годами откладываемого объяснения с самим собой.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_05_063",
+      "lemma": "içine kapanmak",
+      "pos": "deyim",
+      "uz": "ichiga yutib indamay qolmoq, o‘z qobig‘iga o‘ralmoq",
+      "ru": "замкнуться в себе",
+      "exampleTr": "Anlaşılmadığı hissine kapılan genç yazar giderek içine kapanır ve tüm konuşmalarını zihninde sürdürür.",
+      "exampleUz": "Tushunilmayotganini his qilgan yosh yozuvchi borgan sari o‘z qobig‘iga o‘ralib, barcha suhbatlarini ongida davom ettiradi.",
+      "exampleRu": "Охваченный чувством непонятости, молодой писатель всё глубже замыкается в себе и ведёт все разговоры лишь в собственном уме.",
+      "topic": "Zamonaviy turk badiiy nasrida uslub, ichki monolog va nozik ma’no tovlanishlari (600+ so‘z)",
+      "cefrLevel": "C2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c2_05_1",
+      "front": "İç monolog",
+      "ipa": "[İÇ mo-no-log]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ichki monolog (qahramonning mantiqiy sintaksisni saqlagan holda o‘z-o‘zi bilan unsiz so‘zlashuvi)",
+      "backRu": "Внутренний монолог",
+      "example": "Romanın ikinci bölümündeki uzun iç monolog, kahramanın görünürdeki sakinliği ardındaki çatışmayı açığa çıkarır.",
+      "exampleUz": "Romanning ikkinchi bobidagi uzun ichki monolog qahramonning tashqi xotirjamligi ortidagi ziddiyatni fosh qiladi.",
+      "exampleRu": "Пространный внутренний монолог во второй главе романа обнажает конфликт за внешним спокойствием героя."
+    },
+    {
+      "id": "fc_tr_c2_05_2",
+      "front": "Bilinç akışı",
+      "ipa": "[bi-LİNÇ a-kı-şı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ong oqimi (nazoratsiz, assotsiativ va ko‘pincha tinish belgilarisiz uzluksiz fikr oqimi)",
+      "backRu": "Поток сознания",
+      "example": "Yazar, noktalama sınırlarını gevşeten bilinç akışı tekniğiyle belleğin dağınık çağrışımlarını ham hâliyle aktarır.",
+      "exampleUz": "Yozuvchi tinish belgilari chegarasini bo‘shatuvchi ong oqimi texnikasi orqali xotiraning tarqoq assotsiatsiyalarini xom holicha yetkazadi.",
+      "exampleRu": "Ослабляя границы пунктуации, автор с помощью потока сознания передаёт россыпь ассоциаций памяти в первозданном виде."
+    },
+    {
+      "id": "fc_tr_c2_05_3",
+      "front": "Serbest dolaylı anlatım",
+      "ipa": "[ser-BEST do-lay-lı an-la-tım]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Erkin o‘zlashtirma bayon (3-shaxs grammatikasi ichida qahramon ovozi va hissiyotining qo‘shtirnoqsiz qorishuvi)",
+      "backRu": "Несобственно-прямая речь",
+      "example": "Serbest dolaylı anlatım sayesinde «diye düşündü» kalıbına başvurulmadan karakterin gizli sitemi metne siner.",
+      "exampleUz": "Erkin o‘zlashtirma bayon tufayli «diye düşündü» qolipiga murojaat qilmasdanoq qahramonning yashirin ginasi matnga singadi.",
+      "exampleRu": "Благодаря несобственно-прямой речи скрытый упрёк персонажа впитывается в текст без громоздкой формулы «diye düşündü»."
+    },
+    {
+      "id": "fc_tr_c2_05_4",
+      "front": "Güvenilmez anlatıcı",
+      "ipa": "[gü-ve-nil-MEZ an-la-tı-cı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ishonchsiz roviy (xotira nuqsoni yoki yashirin g‘araz tufayli voqealarni buzib ko‘rsatuvchi hikoyachi)",
+      "backRu": "Ненадёжный рассказчик",
+      "example": "Kenar notlarındaki tarih çelişkileri, başından beri güvenilmez anlatıcı tarafından yönlendirildiğimizi kanıtlıyor.",
+      "exampleUz": "Hoshiyadagi qaydlarning sana ziddiyatlari boshidanoq ishonchsiz roviy tomonidan yetaklanganimizni isbotlaydi.",
+      "exampleRu": "Расхождения в датах на полях доказывают, что с самого начала нас вёл ненадёжный рассказчик."
+    },
+    {
+      "id": "fc_tr_c2_05_5",
+      "front": "Üst kurmaca",
+      "ipa": "[ÜST kur-ma-ca]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Metaproza (o‘zining badiiy to‘qima ekanini va yozilish jarayonini ongli ravishda ochib beruvchi asar)",
+      "backRu": "Метапроза, метафикшн",
+      "example": "Yazarın kendi yarattığı karakterle tartışmaya girmesi, çağdaş Türk romanında üst kurmaca tekniğinin çarpıcı bir örneğidir.",
+      "exampleUz": "Yozuvchining o‘zi yaratgan qahramon bilan bahsga kirishishi zamonaviy turk romanida metaproza usulining yorqin namunasidir.",
+      "exampleRu": "Спор автора с собственным персонажем — яркий пример метапрозы в современном турецком романе."
+    },
+    {
+      "id": "fc_tr_c2_05_6",
+      "front": "Geriye dönüş",
+      "ipa": "[ge-ri-YE dö-nüş]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Retrospeksiya, fleshbek (badiiy zamonni ongli ravishda o‘tmishdagi hal qiluvchi lahzaga qaytarish)",
+      "backRu": "Ретроспекция, флешбэк",
+      "example": "Vapur penceresindeki buğuyla tetiklenen geriye dönüş, kahramanın on iki yıllık suskunluğunun nedenini aydınlatır.",
+      "exampleUz": "Parom derazasidagi tuman pardasi qo‘zg‘atgan retrospeksiya qahramonning o‘n ikki yillik sukuti sababini yoritadi.",
+      "exampleRu": "Ретроспекция, вызванная дымкой на стекле парома, проливает свет на причину двенадцатилетнего молчания героя."
+    },
+    {
+      "id": "fc_tr_c2_05_7",
+      "front": "Buruk",
+      "ipa": "[bu-RUK]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Achchiq-shirin, mayin g‘am aralash, o‘ksik («burishgan» emas!)",
+      "backRu": "Щемящий, с примесью грусти, горьковатый",
+      "example": "Eski defterin satırlarını okurken yüzünde hem özlem hem pişmanlık taşıyan buruk bir gülümseme belirdi.",
+      "exampleUz": "Eski daftar satrlarini o‘qir ekan, yuzida ham sog‘inch, ham afsus mujassam bo‘lgan mayin o‘ksik tabassum paydo bo‘ldi.",
+      "exampleRu": "Пока он читал строки старой тетради, на его лице появилась щемящая улыбка, полная и тоски, и сожаления."
+    },
+    {
+      "id": "fc_tr_c2_05_8",
+      "front": "Sinmek",
+      "ipa": "[sin-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Singib o‘rnashib qolmoq (hid, g‘am, xotira yoki sukunat); shuningdek qisinib biqinmoq («sinmoq» = kırılmak!)",
+      "backRu": "Въедаться, пропитывать, оседать (о запахе, тишине, памяти)",
+      "example": "Kasım akşamının ıslak odun kokusu, ahşap iskelenin her köşesine ağır ağır sinmişti.",
+      "exampleUz": "Noyabr oqshomining nam yog‘och hidi yog‘och bandargohning har bir burchagiga sekin-asta singib qolgan edi.",
+      "exampleRu": "Запах мокрого дерева ноябрьского вечера медленно пропитал каждый уголок деревянной пристани."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c2_05_m1",
+      "skillDomain": "reading",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Seminer Katılımcısı: Hocam, romandaki «Kentin eski sokakları puslu bir sessizliğe bürünmüştü; oysa dün akşam her şey ne kadar açıktı!» cümlesi neden doğrudan iç çözümleme değil de serbest dolaylı anlatım sayılıyor?",
+        "Edebiyat Profesörü: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Adabiyot professorining `serbest dolaylı anlatım` bilan `iç çözümleme` farqini eng aniq ilmiy asoslab beruvchi javobini tanlang:",
+      "textRu": "Выберите ответ профессора литературы, наиболее точно объясняющий отличие `serbest dolaylı anlatım` от `iç çözümleme`:",
+      "options": [
+        "Çünkü cümle birinci tekil şahısla kurulmuştur ve yazar burada olay örgüsünü bütünüyle durdurup okura doğrudan seslenmektedir.",
+        "Çünkü ilk kısımdaki gözlem üçüncü kişide kalsa da ikinci kısımdaki «oysa dün akşam» zaman kayması ve «ne kadar açıktı!» ünlemi, tırnak işareti olmadan karakterin kendi canlı tepkisini ve iç tonunu metne taşıyor.",
+        "Çünkü bu cümlede hiçbir noktalama işareti kullanılmadığı için metin doğrudan kontrolsüz bir bilinç akışı örneğine dönüşmektedir.",
+        "Çünkü «puslu» ve «sessizlik» sözcükleri eski katmanlı Arapça tamlamalar olduğu için yalnızca klasik tanrısal anlatıcı tarafından kullanılabilir."
+      ],
+      "correctIndex": 1,
+      "explanation": "«oysa dün akşam» (qahramonning hozirgi vaqtiga bog‘liq deiktik siljish) va «ne kadar açıktı!» (qo‘shtirnoqsiz hissiy nido) 3-shaxs hikoya ichiga qahramon ovozini olib kiradi — bu `serbest dolaylı anlatım` ning klassik belgisidir.",
+      "explanationRu": "Дейктический сдвиг «oysa dün akşam» и эмоциональное восклицание «ne kadar açıktı!» без кавычек внутри повествования в 3-м лице — точные признаки `serbest dolaylı anlatım`.",
+      "explanations": [
+        "Gapda 1-shaxs (ben) yo‘q va muallif o‘quvchiga bevosita murojaat qilmayapti.",
+        "To‘g‘ri! 3-shaxs grammatikasi + qahramonga tegishli deiktik zamon va hissiy ohang `serbest dolaylı anlatım` ni tashkil qiladi.",
+        "Gapda nuqtali vergul va undov belgisi bor; bu nazoratsiz `bilinç akışı` emas.",
+        "`puslu` va `sessizlik` arabcha izofa emas, sof turkiy so‘zlardir."
+      ]
+    },
+    {
+      "id": "q_tr_c2_05_m2",
+      "skillDomain": "reading",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Zamonaviy turk narratologiyasining to‘rtta C2 atamasini ularning aniq badiiy funksiyasi bilan juftlang:",
+      "textRu": "Сопоставьте четыре нарратологических термина уровня C2 с их точными художественными функциями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "üst kurmaca",
+          "right": "Asarning yozilish jarayoni va badiiy to‘qima ekanini matn ichida ongli ravishda ochib ko‘rsatish"
+        },
+        {
+          "id": "p2",
+          "left": "leytmotif",
+          "right": "Asar bo‘ylab qayta-qayta uchrab, har safar yangi ramziy ma’no qatlami yuklanuvchi yetakchi obraz"
+        },
+        {
+          "id": "p3",
+          "left": "ileriye sıçrama",
+          "right": "Xronologik tartibni buzib, kelajakda yuz beradigan voqeaga oldindan ishora qiluvchi prolepsis usuli"
+        },
+        {
+          "id": "p4",
+          "left": "güvenilmez anlatıcı",
+          "right": "Xotira nuqsoni yoki yashirin o‘zini oqlash tufayli voqeani biryoqlama taqdim etuvchi hikoyachi"
+        }
+      ],
+      "explanation": "Har to‘rtala C2 narratologiya atamasi o‘zining aniq badiiy vazifasi bilan to‘g‘ri juftlandi.",
+      "explanationRu": "Все четыре термина нарратологии уровня C2 точно соотнесены со своими функциями."
+    },
+    {
+      "id": "q_tr_c2_05_m3",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Qaysi turkcha badiiy tahlil jumlasida ham `tenhalık / ıssızlık` nozik farqi, ham öztürkçe va klassik leksik dubletlarning uslubiy roli benuqson izohlangan?",
+      "textRu": "В каком предложении безупречно раскрыты и тонкое различие `tenhalık / ıssızlık`, и стилистическая роль лексических дублетов?",
+      "options": [
+        "«Tenhalık» daima korkutucu bir boşluğu anlatırken «ıssızlık» kalabalık bir kentin gürültülü neşesini yansıtır.",
+        "Romandaki dinginlik yalnızca aranan bir tenhalıktan doğarken pencere ardındaki ıssızlık varoluşsal bir boşluğu çağrıştırır; üstelik yazarın yer yer «betimleme» yerine «tasvir», «dinginlik» yerine «sükûnet» seçmesi metne eski zamanlara özgü ağırbaşlı bir yankı kazandırır.",
+        "«Betimleme» ile «tasvir» arasında hiçbir üslup farkı bulunmadığı için yazarın hangi katmanı seçtiği anlatının ruh hâlini etkilemez.",
+        "«İç çözümleme» yalnızca birinci şahıs anlatımında kullanılan bir bilinç akışı türüdür ve leytmotiflerle birlikte kullanılamaz."
+      ],
+      "correctIndex": 1,
+      "explanation": "2-variantda `tenhalık` (izlangan xilvat sokinlik) vs `ıssızlık` (ekzistensial huvillagan bo‘shliq) farqi hamda `betimleme / tasvir`, `dinginlik / sükûnet` dubletlarining uslubiy aks-sadosi C2 aniqligida ochilgan.",
+      "explanationRu": "Во 2-м варианте безупречно разграничены `tenhalık` и `ıssızlık`, а также показан стилистический резонанс пар `betimleme / tasvir` и `dinginlik / sükûnet`.",
+      "explanations": [
+        "Ma’nolar butunlay buzilgan: `ıssızlık` gavjum shovqin emas, kimsasiz huvillagan bo‘shliqdir.",
+        "To‘g‘ri! Ham nozik sinonimik chegara, ham öztürkçe/klassik uslubiy qatlamlarning hissiy vazifasi mukammal ifodalangan.",
+        "C2 darajasida `betimleme / tasvir` juftligi turlicha tarixiy-hissiy ohang beradi.",
+        "`İç çözümleme` roviy tahlilidir, 1-shaxs ong oqimi bilan cheklanmaydi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c2_05_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: «Shom g‘ira-shirasida xira yoritilgan kutubxona sukunatiga singib qolgan eski xotiralar kutilmagan retrospeksiya orqali qahramonning achchiq-shirin ruhiy holatini yuzaga chiqaradi» ma’nosini eng nafis va benuqson C2 badiiy turkchasida ifodalovchi gapni tanlang:",
+    "textRu": "Закрепление: выберите наиболее точную и изысканную турецкую фразу уровня C2 для передачи смысла «Старые воспоминания, пропитавшие тишину полутёмной библиотеки в сумерках, через внезапную ретроспекцию выводят наружу щемящее душевное состояние героя»:",
+    "options": [
+      "Alacakaranlıkta loş kütüphanenin suskunluğuna sinmiş eski anılar, ani bir geriye dönüş aracılığıyla kahramanın buruk ruh hâlini dışa vurur.",
+      "Alacakaranlıkta parlak kütüphanenin kalabalığına kırılmış eski anılar, ani bir ileriye sıçramayla kahramanın kırışık ruh hâlini anlatır.",
+      "Gündüz vakti ıssız kütüphanenin gürültüsüne bulaşmış yeni anılar, tanrısal bir üst kurmacayla kahramanın neşeli bunalımını gizler.",
+      "Alacakaranlıkta loş kütüphanenin suskunluğuna kırılan eski anılar, düzenli bir gözlemci anlatıcıyla kahramanın kurmaca cihazını sergiler."
+    ],
+    "correctIndex": 0,
+    "explanation": "«Shom g‘ira-shirasi» = `alacakaranlık`, «xira yoritilgan» = `loş`, «singib qolgan» = `sinmiş`, «retrospeksiya» = `geriye dönüş`, «achchiq-shirin ruhiy holat» = `buruk ruh hâli`, «yuzaga chiqarmoq» = `dışa vurmak`.",
+    "explanationRu": "Точные соответствия: `alacakaranlık` (сумерки), `loş` (полутёмный), `sinmiş` (пропитавшие), `geriye dönüş` (ретроспекция), `buruk ruh hâli` (щемящее душевное состояние), `dışa vurur` (выводят наружу).",
+    "explanations": [
+      "To‘g‘ri! Barcha 6 ta badiiy-uslubiy birlik ham leksik, ham semantik jihatdan benuqson tanlangan.",
+      "`parlak`, `kalabalık`, `kırılmış`, `ileriye sıçrama` va `kırışık` asl mazmunga zid va yalancı eş değer xatolarini o‘z ichiga oladi.",
+      "`gündüz vakti`, `gürültü`, `neşeli bunalım` mantiqan va usluban xato.",
+      "`kırılan` (sinmoq kalkasi) va `kurmaca cihazı` (`kurmaca` ≠ qurilma!) qo‘pol interferensiya xatolaridir."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "sinmek",
+      "turkishMeaningUz": "singib o‘rnashib qolmoq (hid, g‘am, sukunat); shuningdek qo‘rquvdan qisinib biqinmoq",
+      "turkishMeaningRu": "въедаться, пропитывать, оседать (о запахе, тишине, памяти); также сжиматься от страха",
+      "uzbekLookalike": "sinmoq",
+      "uzbekMeaning": "bo‘linib sinmoq, darz ketmoq (TR: kırılmak)",
+      "exampleTr": "Eski kitapların ve yağmurun kokusu, ahşap çalışma odasının her köşesine sinmişti."
+    },
+    {
+      "turkish": "buruk",
+      "turkishMeaningUz": "achchiq-shirin, mayin g‘am aralash, o‘ksik (hissiyot va ta’m)",
+      "turkishMeaningRu": "щемящий, с оттенком грусти, горьковатый; терпкий",
+      "uzbekLookalike": "burishgan / buriq",
+      "uzbekMeaning": "g‘ijimlangan, ajin tushgan (TR: kırışık / buruşuk)",
+      "exampleTr": "Yıllar sonra eski mahallesine dönünce içinde hem özlem hem hüzün barındıran buruk bir sevinç duydu."
+    },
+    {
+      "turkish": "kurmaca",
+      "turkishMeaningUz": "badiiy to‘qima, xayoliy adabiy olam (fikshn)",
+      "turkishMeaningRu": "художественный вымысел, фикция",
+      "uzbekLookalike": "qurilma / qurma",
+      "uzbekMeaning": "texnik mexanizm, bino yoki inshoot (TR: düzenek / yapı)",
+      "exampleTr": "Çağdaş romanda tarihsel belge ile kurmaca arasındaki ince sınır bilinçli olarak bulanıklaştırılır."
+    }
+  ],
+  "coversAuditGaps": [
+    "Unadapted 650+ word contemporary Turkish literary prose analysis with narrative voice transitions (iç monolog, bilinç akışı, serbest dolaylı anlatım, iç çözümleme)",
+    "Narratological mastery (tanrısal/gözlemci/kahraman/güvenilmez anlatıcı, üst kurmaca, geriye dönüş, ileriye sıçrama, zaman kırılması, leytmotif) and stylistic doublets (öztürkçe vs Arabic/Persian lexical nuance)",
+    "Elimination of Uzbek-Turkish literary L1 interference (sinmek/kırılmak, buruk/kırışık, kurmaca/düzenek, avoiding mechanical 'diye düşündü' calques)"
+  ],
+  "culturalNoteUz": "Zamonaviy turk nasrida ichki monolog va ong oqimi an’anasi Ahmet Hamdi Tanpınar («Saatleri Ayarlama Enstitüsü», «Huzur»), Yusuf Atılgan («Aylak Adam», «Anayurt Oteli»), Oğuz Atay («Tutunamayanlar»), Bilge Karasu va Leylâ Erbil ijodi orqali yuksak cho‘qqiga chiqqan. Turk adabiyotshunosligida matnni o‘qishda nafaqat syujet, balki yozuvchining «öztürkçe» (sof turkiy) va «eski dil» (usmonli-arab-fors) qatlamlarini qanday muvozanatlagani asarning badiiy vaqtini va ijtimoiy xotirasini ochuvchi asosiy kalit sanaladi.",
+  "culturalNoteRu": "Традиция внутреннего монолога и потока сознания в современной турецкой прозе достигла вершин в творчестве Ахмета Хамди Танпынара, Юсуфа Атылгана, Огуза Атая, Бильге Карасу и Лейлы Эрбиль. В турецком литературоведении баланс между исконно тюркским (`öztürkçe`) и классическим арабо-персидским лексическим пластом считается важнейшим ключом к эпохе и психологическому звучанию текста.",
+  "reviewStatus": "published"
+}

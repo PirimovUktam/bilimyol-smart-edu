@@ -3,6 +3,8 @@ import 'dart:async';
 import 'package:flutter/services.dart';
 import 'package:just_audio/just_audio.dart';
 
+import '../media/turkish_media_source.dart';
+
 enum LessonAudioStatus {
   idle,
   loading,
@@ -15,6 +17,7 @@ enum LessonAudioStatus {
 
 enum LessonAudioErrorCode {
   loadFailed,
+  remoteLoadFailed,
   interrupted,
   missingPlugin,
   openFailed,
@@ -51,6 +54,8 @@ class LessonAudioState {
       switch (errorCode!) {
         case LessonAudioErrorCode.loadFailed:
           return 'Не удалось загрузить аудиофайл.';
+        case LessonAudioErrorCode.remoteLoadFailed:
+          return 'Это аудио загружается через интернет. Проверьте подключение.';
         case LessonAudioErrorCode.interrupted:
           return 'Воспроизведение аудио прервано.';
         case LessonAudioErrorCode.missingPlugin:
@@ -72,6 +77,8 @@ class LessonAudioState {
       switch (errorCode!) {
         case LessonAudioErrorCode.loadFailed:
           return 'Audio faylni yuklab bölmadi.';
+        case LessonAudioErrorCode.remoteLoadFailed:
+          return 'Bu audio internet orqali yuklanadi.';
         case LessonAudioErrorCode.interrupted:
           return 'Audio ijrosi töxtatildi.';
         case LessonAudioErrorCode.missingPlugin:
@@ -218,8 +225,14 @@ class JustAudioLessonController implements LessonAudioController {
         clearError: true,
       ),
     );
+    final resolved = resolveTurkishMediaSource(assetPath);
+    final isRemote = resolved?.isRemote ?? false;
     try {
-      final loadedDuration = await _player.setAsset(assetPath);
+      final loadedDuration = resolved != null
+          ? (resolved.isRemote
+                ? await _player.setUrl(resolved.remoteUrl!)
+                : await _player.setAsset(resolved.assetPath!))
+          : await _player.setAsset(assetPath);
       if (_disposed || generation != _loadGeneration) return;
       _assetLoaded = true;
       _emit(
@@ -236,8 +249,12 @@ class JustAudioLessonController implements LessonAudioController {
       _emit(
         _state.copyWith(
           status: LessonAudioStatus.error,
-          errorMessage: e.message ?? 'Audio faylni yuklab bölmadi.',
-          errorCode: LessonAudioErrorCode.loadFailed,
+          errorMessage: isRemote
+              ? 'Bu audio internet orqali yuklanadi.'
+              : (e.message ?? 'Audio faylni yuklab bölmadi.'),
+          errorCode: isRemote
+              ? LessonAudioErrorCode.remoteLoadFailed
+              : LessonAudioErrorCode.loadFailed,
         ),
       );
     } on PlayerInterruptedException {
@@ -263,8 +280,12 @@ class JustAudioLessonController implements LessonAudioController {
       _emit(
         _state.copyWith(
           status: LessonAudioStatus.error,
-          errorMessage: e.message ?? 'Audio faylni oçib bölmadi.',
-          errorCode: LessonAudioErrorCode.openFailed,
+          errorMessage: isRemote
+              ? 'Bu audio internet orqali yuklanadi.'
+              : (e.message ?? 'Audio faylni oçib bölmadi.'),
+          errorCode: isRemote
+              ? LessonAudioErrorCode.remoteLoadFailed
+              : LessonAudioErrorCode.openFailed,
         ),
       );
     } catch (_) {
@@ -272,8 +293,12 @@ class JustAudioLessonController implements LessonAudioController {
       _emit(
         _state.copyWith(
           status: LessonAudioStatus.error,
-          errorMessage: 'Audio faylni ijro etib bölmadi.',
-          errorCode: LessonAudioErrorCode.loadFailed,
+          errorMessage: isRemote
+              ? 'Bu audio internet orqali yuklanadi.'
+              : 'Audio faylni ijro etib bölmadi.',
+          errorCode: isRemote
+              ? LessonAudioErrorCode.remoteLoadFailed
+              : LessonAudioErrorCode.loadFailed,
         ),
       );
     }

@@ -1,0 +1,848 @@
+{
+  "id": "lesson_tr_a1_11",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "A1",
+  "estimatedMinutes": 22,
+  "episodeTitle": "11-qism · Istanbul metrosi, vapuri va avtobusi",
+  "title": "Harakat kelishiklari (-a/-e, -dan/-den) va vosita (ile / -(y)la) bilan jamoat transporti",
+  "titleRu": "Падежи направления (-a/-e, -dan/-den) и послелог ile / -(y)la в городском транспорте",
+  "summary": "Jo‘nalish (-a/-e), chiqish (-dan/-den/-tan/-ten), vosita-birgalik (ile / -(y)la / -(y)le) hamda jamoat transporti, shahar joylari va makon ko‘makchilari (altında, üstünde, yanında, önünde, arkasında).",
+  "summaryRu": "Направительный (-a/-e) и исходный (-dan/-den/-tan/-ten) падежи, инструментально-совместный ile / -(y)la / -(y)le, городской транспорт, места в городе и пространственные послелоги.",
+  "canDoUz": "Qayerdan qayerga qaysi transportda borishimni (-dan/-den, -a/-e, ile/-(y)la) xatosiz ayta olaman hamda shahardagi bekat, bank va bog‘larning joylashuvini tushuntira olaman.",
+  "canDoRu": "Могу безошибочно объяснить, откуда, куда и на каком транспорте я еду (-dan/-den, -a/-e, ile/-(y)la), а также описать расположение остановок и городских объектов.",
+  "sceneVisualId": "scene_city_metro",
+  "sceneVisualAltUz": "Istanbul metrosi va qizil tramvay bekati, shahar xaritasi oldida yo‘nalish so‘rayotgan yo‘lovchilar.",
+  "sceneVisualAltRu": "Станция стамбульского метро и красного трамвая, пассажиры изучают схему маршрутов.",
+  "hookUz": "Kadıköy'dan Beşiktaş'ga paromda o‘tmoqchisiz, keyin esa Taksim maydoniga metroda borasiz. Nega o‘zbekcha «avtobusga chiqdim» degan gap turkchada «otobüse çıktım» EMAS, «otobüse bindim» bo‘lishini va uchta eng muhim harakat qo‘shimchasini amalda egallaymiz!",
+  "hookRu": "Вы едете из Кадыкёя в Бешикташ на пароме, а затем на метро до площади Таксим. Освоим три главных падежа движения и узнаем, почему «сесть в автобус» по-турецки — «otobüse binmek», а не «çıkmak»!",
+  "dialogueAudioId": "audio_tr_a1_11",
+  "dialogueLines": [
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Affedersiniz Emel Hanım, buradan Beşiktaş Meydanı'na nasıl gidiyoruz?",
+      "uz": "Kechirasiz, Emel xonim, bu yerdan Beshiktosh maydoniga qanday boramiz?",
+      "ru": "Извините, Эмель-ханым, как нам добраться отсюда до площади Бешикташ?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Çok kolay Sardor! Önce şu caddenin sonundaki metro istasyonuna yürü.",
+      "uz": "Juda oson, Sardor! Avval ana u shohko‘chaning oxiridagi metro bekatiga piyoda yur.",
+      "ru": "Очень просто, Сардор! Сначала пройди пешком до станции метро в конце вон того проспекта."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Peki, metro istasyonu tam olarak nerede? Bankanın yanında mı?",
+      "uz": "Xo‘sh, metro bekati aniq qayerda? Bankning yonidami?",
+      "ru": "Хорошо, а где именно находится станция метро? Рядом с банком?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Evet, bankanın hemen yanında, büyük parkın önünde. Oradan Kadıköy'e metroyla gidiyorsun.",
+      "uz": "Ha, bankning shundoq yonida, katta bog‘ning oldida. U yerdan Kadiko‘yga metroda (metro bilan) borasan.",
+      "ru": "Да, прямо рядом с банком, перед большим парком. Оттуда ты едешь до Кадыкёя на метро."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Anladım! Sonra Kadıköy'den Beşiktaş'a otobüsle mi geçiyorum?",
+      "uz": "Tushundim! Keyin Kadiko‘ydan Beshiktoshga avtobusda o‘tamanmi?",
+      "ru": "Понял! А потом из Кадыкёя в Бешикташ я еду на автобусе?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Hayır, trafik çok yoğun. Vapurla geç! Vapur iskelesi postanenin arkasında ve ulaşım kartıyla kolayca biniyorsun.",
+      "uz": "Yo‘q, tirbandlik juda kuchli. Paromda o‘t! Parom iskala-bekati pochtaning orqasida va transport kartasi bilan osongina minasan.",
+      "ru": "Нет, на дорогах сильные пробки. Плыви на пароме! Причал за почтой, и ты легко садишься по транспортной карте."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Harika fikir! Bugün kardeşimle birlikte vapura biniyoruz, çok teşekkür ederim!",
+      "uz": "Ajoyib fikr! Bugun ukam bilan birga paromga minamiz, katta rahmat!",
+      "ru": "Отличная идея! Сегодня мы с братом вместе садимся на паром, большое спасибо!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a1_11_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Emel nima uchun Sardorga Kadıköy'dan Beşiktaş'ga avtobusda emas, paromda (vapur) o‘tishni maslahat berdi?",
+    "textRu": "Почему Эмель посоветовала Сардору добираться из Кадыкёя в Бешикташ на пароме, а не на автобусе?",
+    "options": [
+      "Avtobus chiptasi parom chiptasidan qimmat bo‘lgani uchun.",
+      "Avtobus bekati pochta binosining ustida joylashgani uchun.",
+      "Sardor transport kartasini uyda unutib qoldirgani uchun.",
+      "Yo‘lda tirbandlik juda kuchli bo‘lgani uchun."
+    ],
+    "correctIndex": 3,
+    "explanation": "Emel «Hayır, trafik çok yoğun. Vapurla geç!» (Yo‘q, tirbandlik juda kuchli. Paromda o‘t!) dedi.",
+    "explanationRu": "Эмель сказала: «Hayır, trafik çok yoğun. Vapurla geç!» (На дорогах сильные пробки, плыви на пароме).",
+    "explanations": [
+      "Dialogda chipta narxlari taqqoslanmagan.",
+      "Pochtaning orqasida parom iskala-bekati bor, avtobus bekati emas.",
+      "Aksincha, transport kartasi bilan osongina minishi aytilgan.",
+      "To‘g‘ri! «trafik çok yoğun» = tirbandlik juda kuchli."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "3 ta oltin qo‘shimcha",
+      "badgeRu": "3 золотых аффикса движения",
+      "title": "Qayerdan → Qayerga → Nima bilan?",
+      "titleRu": "Откуда → Куда → На чём?",
+      "turkishText": "Evden okula otobüsle gidiyorum.",
+      "pronunciation": "-dan/-den (qayerdan) · -a/-e (qayerga) · -(y)la/-(y)le (vosita)",
+      "uzExplanation": "Birgina A1 gapda butun yo‘nalishni aniq ifodalash mumkin: «Evden» (uydan) + «okula» (maktabga) + «otobüsle» (avtobus bilan) + «gidiyorum» (boryapman).",
+      "ruExplanation": "Всего три аффикса описывают любой маршрут: -dan/-den (откуда), -a/-e (куда) и -(y)la/-(y)le (на чём / с кем)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Jo‘nalish va Chiqish",
+      "badgeRu": "Направительный и исходный падежи",
+      "title": "-(y)a / -(y)e va -dan / -den / -tan / -ten",
+      "titleRu": "-(y)a / -(y)e и -dan / -den / -tan / -ten",
+      "turkishText": "eve · bankaya · durağa  |  evden · parktan · Beşiktaş'tan",
+      "pronunciation": "Unlidan keyin «y» (bankaya) · k → ğ (durağa) · FıSTıKÇı ŞaHaP → -tan/-ten!",
+      "uzExplanation": "Jo‘nalish kelishigi 2-yo‘nalishli uyg‘unlikka amal qiladi: qalin unlidan keyin «-a», ingichkadan keyin «-e»; unlidan keyin «y» qo‘shiladi (banka-y-a), «k» esa yumshaydi (durak → durağa). Chiqish kelishigi jarangsiz harflardan keyin «-tan/-ten» bo‘ladi (parktan, otobüsten).",
+      "ruExplanation": "Направительный падеж: -(y)a/-(y)e (bankaya, durağa с озвончением k → ğ). Исходный падеж: -dan/-den, а после глухих FıSTıKÇı ŞaHaP — -tan/-ten (parktan, otobüsten)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Vosita va birgalik",
+      "badgeRu": "Инструментальный и совместный падеж",
+      "title": "ile / -(y)la / -(y)le (transport va hamrohlik)",
+      "titleRu": "ile / -(y)la / -(y)le (транспорт и с кем)",
+      "turkishText": "otobüsle · kartla · arkadaşımla  |  metroyla · taksiyle · kartıyla",
+      "pronunciation": "Undoshdan keyin -la/-le · Unlidan keyin -yla/-yle",
+      "uzExplanation": "«ile» (bilan) alohida ham yoziladi (kardeşim ile), lekin jonli nutqda so‘zga ulanadi: qalin unlidan keyin «-la», ingichkadan keyin «-le» (otobüsle, vapurla, kartla, arkadaşımla). Unlidan keyin «y» kiradi: «metroyla», «taksiyle», «kartıyla»!",
+      "ruExplanation": "Послелог «ile» чаще всего сливается со словом как -la/-le (otobüsle, kartla, arkadaşımla), а после гласной получает «y»: metroyla, taksiyle, kartıyla."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Shahar va makon",
+      "badgeRu": "Город и пространство",
+      "title": "Makon ko‘makchilari (qayerda?)",
+      "titleRu": "Пространственные послелоги",
+      "turkishText": "altında · üstünde · yanında · önünde · arkasında · karşısında",
+      "pronunciation": "bankanın yanında · parkın arkasında · köprünün altında",
+      "uzExplanation": "Joy ko‘rsatishda otga «-(n)ın/-(n)in/-(n)un/-(n)ün» qo‘shiladi: «bankanın yanında» (yonida), «parkın önünde» (oldida), «postanenin arkasında» (orqasida), «köprünün altında» (tagida), «köprünün üstünde» (ustida), «caddenin karşısında» (ro‘parasida).",
+      "ruExplanation": "Для точной навигации по городу используют послелоги: yanında (рядом), önünde (перед), arkasında (за), altında (под), üstünde (над/на), karşısında (напротив)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "«Avtobusda boraman» → «otobüste» EMAS, «otobüsle»!",
+      "titleRu": "«Еду на автобусе» → НЕ «otobüste», а «otobüsle»!",
+      "turkishText": "otobüsle gidiyorum (✅)  ≠  otobüste gidiyorum (❌)",
+      "uzExplanation": "O‘zbek tilida transport vositasi bilan yurishni «avtobusda / metroda boryapman» deymiz. Turk tilida «otobüste» faqat «avtobus ichida» (joy) degani! Harakat vositasi uchun har doim «-(y)la/-(y)le» ishlating: «otobüsle / metroyla gidiyorum».",
+      "ruExplanation": "Для обозначения транспорта при движении в турецком нельзя ставить -da/-de: «otobüste» значит «внутри автобуса». Используйте «otobüsle / metroyla gidiyorum».",
+      "wrongUzbekTransfer": "Üniversiteye otobüste gidiyorum. (❌)",
+      "naturalTurkish": "Üniversiteye otobüsle gidiyorum."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Xavfli tuzoq!",
+      "badgeRu": "Ложный друг · Опасная ловушка!",
+      "title": "Avtobusga «çıkmak» EMAS, «binmek»!",
+      "titleRu": "Сесть в автобус — НЕ «çıkmak», а «binmek»!",
+      "turkishText": "otobüse binmek (✅)  ≠  otobüse çıkmak (❌)",
+      "pronunciation": "[o-to-bü-SE bin-MEK · o-to-büs-TEN in-MEK]",
+      "uzExplanation": "O‘zbek tilida «avtobusga/metroga chiqmoq» deymiz. Turk tilida esa «çıkmak» — binodan tashqariga chiqmoq yoki tepaga ko‘tarilmoq degani («evden çıkıyorum»). Barcha transportga chiqish uchun jo‘nalish kelishigi + «binmek» («otobüse binmek», «vapura binmek»), tushish uchun «-dan inmek» («otobüsten inmek») ishlatiladi!",
+      "ruExplanation": "Турецкое «çıkmak» значит «выходить наружу / подниматься наверх», а «садиться в любой транспорт» — строго «-a/-e binmek» (otobüse binmek), выходить из транспорта — «-dan/-den inmek».",
+      "wrongUzbekTransfer": "Sabah saat sekizde otobüse çıkıyorum. (❌ Avtobus tomiga chiqyapman!)",
+      "naturalTurkish": "Sabah saat sekizde otobüse biniyorum."
+    }
+  ],
+  "grammarLab": {
+    "title": "Vosita (ile / -(y)la) zanjiri: kart → kartı → kartıyla",
+    "titleRu": "Цепочка с послелогом ile / -(y)la: kart → kartı → kartıyla",
+    "root": "kart",
+    "rootMeaningUz": "karta (transport kartasi)",
+    "rootMeaningRu": "карта (транспортная карта)",
+    "harmonyType": "2-way",
+    "chain": [
+      {
+        "suffix": "-ı",
+        "surfaceForm": "kartı",
+        "triggerVowel": "a (kalın, düz)",
+        "ruleNoteUz": "«ulaşım kartı» birikmasida 3-shaxs egalik «-ı» qo‘shiladi va so‘z unli bilan tugaydi.",
+        "ruleNoteRu": "В сочетании «ulaşım kartı» добавляется аффикс 3-го лица «-ı» — основа теперь оканчивается на гласную.",
+        "meaningUz": "(transport) kartasi",
+        "meaningRu": "(транспортная) карта"
+      },
+      {
+        "suffix": "-yla",
+        "surfaceForm": "kartıyla",
+        "triggerVowel": "ı (kalın · ile → -yla)",
+        "ruleNoteUz": "Unli bilan tugagan so‘zga «ile» bog‘lovchi «y» bilan 2-yo‘nalishli uyg‘unlikda ulanadi: qalin unlidan keyin «-yla», ingichkadan keyin «-yle» (taksiyle).",
+        "ruleNoteRu": "После гласной послелог «ile» присоединяется через «y» по 2-сторонней гармонии: после твёрдой «-yla», после мягкой «-yle» (taksiyle).",
+        "meaningUz": "kartasi bilan (ulaşım kartıyla)",
+        "meaningRu": "по карте (ulaşım kartıyla)"
+      }
+    ],
+    "challengePromptUz": "«Mehmonxonaga taksida (taksi bilan) boryapman» gapida «taksi» so‘ziga «ile» qanday ulanadi?",
+    "challengePromptRu": "Как присоединить «ile» к слову «taksi» в предложении «Я еду в отель на такси»?",
+    "challengeStem": "Otele ___ gidiyorum.",
+    "challengeOptions": ["taksila", "taksiden", "taksiyle", "taksiya"],
+    "correctOptionIndex": 2,
+    "explanationUz": "«taksi» ingichka «i» unlisi bilan tugaydi, shuning uchun «ile» → «-yle» shaklida ulanadi: taksiyle.",
+    "explanationRu": "Слово «taksi» оканчивается на мягкую гласную «i», поэтому «ile» переходит в «-yle»: taksiyle."
+  },
+  "speaking": {
+    "scenario": "Istanbulda yo‘l va jamoat transporti so‘rash",
+    "scenarioRu": "Уточнение маршрута и городского транспорта в Стамбуле",
+    "targetPhrase": "Kadıköy'den Beşiktaş'a vapurla gidiyorum, sonra otobüse biniyorum.",
+    "pronunciationGuide": "[ka-DI-köy-den be-ŞİK-ta-şa va-PUR-la gi-Dİ-yo-rum · SON-ra o-to-bü-SE bi-Nİ-yo-rum]",
+    "meaningUz": "Kadiko‘ydan Beshiktoshga paromda boraman, keyin avtobusga minaman.",
+    "meaningRu": "Из Кадыкёя в Бешикташ я плыву на пароме, а потом сажусь на автобус.",
+    "roleplayPromptTr": "Affedersiniz, Taksim Meydanı'na otobüsle mi yoksa metroyla mı gidiyoruz?",
+    "roleplayPromptUz": "Kechirasiz, Taqsim maydoniga avtobusda boramizmi yoki metroda?",
+    "roleplayPromptRu": "Извините, до площади Таксим мы едем на автобусе или на метро?",
+    "modelReplies": [
+      "Trafik yoğun, bu yüzden Taksim'e metroyla gidiyorsunuz. Metro istasyonu bankanın yanında.",
+      "Önce şu duraktan otobüse biniyorsunuz, sonra Taksim Meydanı'nda iniyorsunuz."
+    ],
+    "tipsUz": [
+      "«otobüse biniyorum» va «otobüsle gidiyorum» juftligini birga mashq qiling: chiqishda «-a/-e», yurish vositasida «-(y)la/-(y)le»!",
+      "Atoqli joy nomlaridan keyin qo‘shimchani aniq eshittiring: Kadıköy'den, Beşiktaş'a, Taksim'e."
+    ],
+    "tipsRu": [
+      "Тренируйте связку: «otobüse biniyorum» (-a/-e при посадке) и «otobüsle gidiyorum» (-(y)la для способа передвижения).",
+      "Чётко произносите падежные окончания у названий районов: Kadıköy'den, Beşiktaş'a."
+    ]
+  },
+  "reading": {
+    "title": "Sardorning Istanbuldagi ertalabki yo‘li",
+    "titleRu": "Утренний маршрут Сардора по Стамбулу",
+    "passageTr": "Her sabah saat yedide evden çıkıyorum ve üniversiteye gidiyorum. Bizim evimiz büyük parkın arkasındaki sessiz sokakta. Önce caddenin sonundaki otobüs durağına beş dakika yürüyorum. Durak, bankanın hemen önünde ve postanenin yanında. Ulaşım kartıyla otobüse biniyorum ve on dakikada büyük metro istasyonuna geliyorum. Sabah trafik çok yoğun, bu yüzden şehir merkezine metroyla gidiyorum. Hafta sonları kardeşimle birlikte Kadıköy'den Beşiktaş'a vapurla geçiyoruz. Vapurda sıcak çay içiyoruz ve Galata Köprüsü'ne bakıyoruz. Köprünün altında küçük kafeler, üstünde ise çok sayıda yolcu var. Pazar günleri bazen sahilde bisikletle geziyorum, akşam ise kırmızı tramvayla eve rahatça dönüyorum.",
+    "question": {
+      "id": "q_tr_a1_11_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Matnga ko‘ra Sardorning uyi yaqinidagi avtobus bekati qayerda joylashgan?",
+      "textRu": "Где расположена автобусная остановка рядом с домом Сардора согласно тексту?",
+      "options": [
+        "Bankning shundoq oldida va pochtaning yonida.",
+        "Katta bog‘ning orqasidagi sokin ko‘chada.",
+        "Galata ko‘prigining shundoq tagida.",
+        "Metro bekatining ichida."
+      ],
+      "correctIndex": 0,
+      "explanation": "Matnda «Durak, bankanın hemen önünde ve postanenin yanında» deb aniq ko‘rsatilgan.",
+      "explanationRu": "В тексте прямо написано: «Durak, bankanın hemen önünde ve postanenin yanında».",
+      "explanations": [
+        "To‘g‘ri! «bankanın hemen önünde» (bankning shundoq oldida) va «postanenin yanında» (pochtaning yonida).",
+        "Bog‘ning orqasidagi sokin ko‘chada Sardorning uyi joylashgan, bekat emas.",
+        "Galata ko‘prigining tagida kichik kafelar bor.",
+        "Metro bekati boshqa joyda — u yerga avtobusda boradi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a1_11_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Sardor dam olish kunlari ukasi bilan Kadıköy'dan Beşiktaş'ga qaysi transportda o‘tadi?",
+        "textRu": "На каком транспорте Сардор с братом переправляются из Кадыкёя в Бешикташ по выходным?",
+        "options": [
+          "Tezyurar poyezdda (trenle).",
+          "Taksida (taksiyle).",
+          "Paromda (vapurla).",
+          "Velosipedda (bisikletle)."
+        ],
+        "correctIndex": 2,
+        "explanation": "Matnda «Hafta sonları kardeşimle birlikte Kadıköy'den Beşiktaş'a vapurla geçiyoruz» deyilgan.",
+        "explanationRu": "В тексте сказано: «Kadıköy'den Beşiktaş'a vapurla geçiyoruz» (переправляемся на пароме).",
+        "explanations": [
+          "Matnda poyezd tilga olinmagan.",
+          "Taksi haqida gap ketmagan.",
+          "To‘g‘ri! «vapurla» = paromda / yo‘lovchi kemasida.",
+          "Velosipedda yakshanba kuni sohilda sayr qiladi."
+        ]
+      },
+      {
+        "id": "q_tr_a1_11_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matnga ko‘ra Galata ko‘prigining tagida (altında) nimalar bor?",
+        "textRu": "Что находится под Галатским мостом (köprünün altında) согласно тексту?",
+        "options": [
+          "Katta pochta bo‘limi va bank.",
+          "Kichik kafelar.",
+          "Ko‘plab avtobus bekatlari.",
+          "Sardorning universiteti."
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «Köprünün altında küçük kafeler, üstünde ise çok sayıda yolcu var» deb yozilgan.",
+        "explanationRu": "В тексте указано: «Köprünün altında küçük kafeler» (под мостом маленькие кафе).",
+        "explanations": [
+          "Pochta va bank avtobus bekati atrofida joylashgan.",
+          "To‘g‘ri! «Köprünün altında küçük kafeler» = ko‘prik tagida kichik kafelar.",
+          "Ko‘prik ustida ko‘plab yo‘lovchilar bor, tagida esa kafelar.",
+          "Universitet ko‘prik tagida emas."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a1_11_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "easy",
+      "text": "So‘zlarni to‘g‘ri tartibda joylashtirib «Men uydan maktabga metroda (metro bilan) boryapman» gapini tuzing:",
+      "textRu": "Расставьте слова в верном порядке («Я еду из дома в школу на метро»):",
+      "orderedTokens": ["Ben", "evden", "okula", "metroyla", "gidiyorum"],
+      "acceptedAnswers": [
+        "Ben evden okula metroyla gidiyorum",
+        "Ben evden okula metroyla gidiyorum."
+      ],
+      "explanation": "Turk tilida odatiy tartib: ega (Ben) + qayerdan (evden) + qayerga (okula) + nima bilan (metroyla) + fe’l (gidiyorum).",
+      "explanationRu": "Естественный порядок слов: Ben (я) + evden (из дома) + okula (в школу) + metroyla (на метро) + gidiyorum (еду).",
+      "wrongFeedback": "Avval ega («Ben»), so‘ng chiqish («evden»), jo‘nalish («okula»), vosita («metroyla») va oxirida fe’l («gidiyorum») keladi.",
+      "wrongFeedbackRu": "Сначала подлежащее (Ben), затем откуда (evden), куда (okula), на чём (metroyla) и в конце глагол (gidiyorum)."
+    },
+    "freePrompt": {
+      "id": "q_tr_a1_11_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 30,
+      "text": "Turk tilida kamida 30 so‘z yozib, uyingizdan maktab, ish yoki shahar markaziga qanday borishingizni tasvirlang. «-dan/-den», «-a/-e», «-(y)la/-(y)le» qo‘shimchalari hamda kamida bitta makon so‘zini (yanında, önünde, arkasında, altında, üstünde) ishlating.",
+      "textRu": "Напишите на турецком не менее 30 слов о том, как вы добираетесь из дома на учёбу, работу или в центр города. Используйте -dan/-den, -a/-e, -(y)la/-(y)le и минимум один пространственный послелог.",
+      "contextSnippet": "Namuna reja: 1) Soat nechada uydan chiqasiz? 2) Qaysi bekatga borasiz va u nima yonida? 3) Qaysi transportga minasiz va kim bilan qaytasiz?",
+      "sampleResponse": "Her sabah saat sekizde evden çıkıyorum. Önce bankanın yanındaki otobüs durağına yürüyorum. Kartımla otobüse biniyorum ve şehir merkezine gidiyorum. Akşam arkadaşımla birlikte parktan geçiyoruz ve eve metroyla dönüyoruz. Bizim durağımız büyük caddenin önünde, köprünün yanında.",
+      "rubricCriteria": [
+        {
+          "id": "a1_11_w_c1",
+          "labelUz": "Chiqish (-dan/-den) va jo‘nalish (-a/-e) kelishiklari harakat fe’llari bilan to‘g‘ri qo‘llangan.",
+          "labelRu": "Исходный (-dan/-den) и направительный (-a/-e) падежи правильно употреблены с глаголами движения."
+        },
+        {
+          "id": "a1_11_w_c2",
+          "labelUz": "Transport yoki hamrohlik uchun «ile / -(y)la / -(y)le» hamda «binmek» fe’li xatosiz ishlatilgan.",
+          "labelRu": "Для транспорта или спутника верно использованы «ile / -(y)la / -(y)le» и глагол «binmek»."
+        },
+        {
+          "id": "a1_11_w_c3",
+          "labelUz": "Kamida 1 ta makon so‘zi (yanında, önünde, arkasında, altında, üstünde) va kamida 30 so‘z mavjud.",
+          "labelRu": "Присутствует минимум 1 пространственный послелог, объём текста не менее 30 слов."
+        }
+      ],
+      "explanation": "Kundalik marshrutingizni «evden → durağa → otobüsle» zanjiri bilan yozish real shahar muloqotini tez o‘zlashtirishga yordam beradi.",
+      "explanationRu": "Описание своего маршрута по схеме «evden → durağa → otobüsle» закрепляет реальную городскую навигацию."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a1_11_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek tilidan to‘g‘ridan-to‘g‘ri ko‘chgan «otobüse çıkıyorum» va «otobüste gidiyorum» xatolarini tuzating:",
+      "textRu": "Исправьте ошибки узбекского переноса «otobüse çıkıyorum» и «otobüste gidiyorum»:",
+      "sentenceWithError": "Her sabah saat sekizde otobüse çıkıyorum ve üniversiteye otobüste gidiyorum.",
+      "options": [
+        "Her sabah saat sekizde otobüsten çıkıyorum ve üniversiteye otobüste gidiyorum.",
+        "Her sabah saat sekizde otobüse biniyorum ve üniversiteye otobüsle gidiyorum.",
+        "Her sabah saat sekizde otobüsü biniyorum ve üniversiteye otobüsla gidiyorum.",
+        "Her sabah saat sekizde otobüse çıkıyorum ve üniversiteye otobüsle gidiyorum."
+      ],
+      "correctIndex": 1,
+      "explanation": "Transportga chiqish = «otobüse binmek» (çıkmak emas!), transport vositasida borish = «otobüsle gitmek» (otobüste emas!).",
+      "explanationRu": "Садиться в автобус — «otobüse binmek», ехать на автобусе — «otobüsle gitmek».",
+      "explanations": [
+        "«otobüsten çıkmak» tushish emas («inmek»), «otobüste gitmek» ham xato.",
+        "To‘g‘ri! «otobüse biniyorum» (avtobusga minaman) va «otobüsle gidiyorum» (avtobusda boraman).",
+        "«binmek» jo‘nalish kelishigini (-e) talab qiladi, «otobüs» esa ingichka «ü» tufayli «-le» oladi.",
+        "«otobüse çıkıyorum» birinchi xatoni tuzatmagan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a1_11_001",
+      "lemma": "otobüs",
+      "pos": "isim",
+      "uz": "avtobus",
+      "ru": "автобус",
+      "exampleTr": "Her sabah evden üniversiteye otobüsle yirmi dakikada gidiyorum.",
+      "exampleUz": "Har tong uydan universitetga avtobusda yigirma daqiqada boraman.",
+      "exampleRu": "Каждое утро я добираюсь из дома до университета на автобусе за двадцать минут.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_002",
+      "lemma": "metro",
+      "pos": "isim",
+      "uz": "metro",
+      "ru": "метро",
+      "exampleTr": "Trafik çok yoğun, bu yüzden Taksim'e metroyla gidiyoruz.",
+      "exampleUz": "Tirbandlik juda kuchli, shuning uchun Taqsimga metroda boryapmiz.",
+      "exampleRu": "На дорогах сильные пробки, поэтому мы едем на Таксим на метро.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_003",
+      "lemma": "tramvay",
+      "pos": "isim",
+      "uz": "tramvay",
+      "ru": "трамвай",
+      "exampleTr": "Sultanahmet'e gitmek için Kabataş'tan kırmızı tramvaya biniyoruz.",
+      "exampleUz": "Sultonahmadga borish uchun Qabatoshdan qizil tramvayga minamiz.",
+      "exampleRu": "Чтобы доехать до Султанахмета, мы садимся на красный трамвай в Кабаташе.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_004",
+      "lemma": "vapur",
+      "pos": "isim",
+      "uz": "parom / yo‘lovchi kemasi",
+      "ru": "паром, теплоход",
+      "exampleTr": "Kadıköy'den Beşiktaş'a vapurla geçmek gerçekten çok keyifli.",
+      "exampleUz": "Kadiko‘ydan Beshiktoshga paromda o‘tish rostdan ham juda maroqli.",
+      "exampleRu": "Переправляться из Кадыкёя в Бешикташ на пароме действительно очень приятно.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_005",
+      "lemma": "taksi",
+      "pos": "isim",
+      "uz": "taksi",
+      "ru": "такси",
+      "exampleTr": "Bavullarımız ağır, bu yüzden havaalanından otele taksiyle dönüyoruz.",
+      "exampleUz": "Chamadonlarimiz og‘ir, shuning uchun aeroportdan mehmonxonaga taksida qaytyapmiz.",
+      "exampleRu": "Наши чемоданы тяжёлые, поэтому из аэропорта в отель мы едем на такси.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_006",
+      "lemma": "tren",
+      "pos": "isim",
+      "uz": "poyezd",
+      "ru": "поезд",
+      "exampleTr": "İstanbul'dan Ankara'ya hızlı trenle yaklaşık dört saatte gidiyoruz.",
+      "exampleUz": "Istanbuldan Anqaraga tezyurar poyezd bilan taxminan to‘rt soatda boramiz.",
+      "exampleRu": "Из Стамбула в Анкару мы добираемся на скоростном поезде примерно за четыре часа.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_007",
+      "lemma": "bisiklet",
+      "pos": "isim",
+      "uz": "velosiped",
+      "ru": "велосипед",
+      "exampleTr": "Hafta sonları sahilde bisikletle gezmek bana çok iyi geliyor.",
+      "exampleUz": "Dam olish kunlari sohilda velosipedda sayr qilish menga juda yoqadi.",
+      "exampleRu": "По выходным кататься на велосипеде по набережной мне очень нравится.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_008",
+      "lemma": "durak",
+      "pos": "isim",
+      "uz": "bekat",
+      "ru": "остановка",
+      "exampleTr": "En yakın otobüs durağı caddenin sonunda, bankanın önünde.",
+      "exampleUz": "Eng yaqin avtobus bekati shohko‘chaning oxirida, bankning oldida.",
+      "exampleRu": "Ближайшая автобусная остановка находится в конце проспекта, перед банком.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_009",
+      "lemma": "istasyon",
+      "pos": "isim",
+      "uz": "stansiya / vokzal",
+      "ru": "станция, вокзал",
+      "exampleTr": "Metro istasyonundan çıkın ve hemen sağdaki caddeye yürüyün.",
+      "exampleUz": "Metro bekatidan chiqing va shundoq o‘ngdagi shohko‘chaga qarab yuring.",
+      "exampleRu": "Выйдите со станции метро и идите сразу к проспекту справа.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_010",
+      "lemma": "bilet",
+      "pos": "isim",
+      "uz": "chipta / bilet",
+      "ru": "билет",
+      "exampleTr": "Gişeden tek yön bir tren bileti alıyorum.",
+      "exampleUz": "Kassadan bir tomonlama poyezd chiptasi olyapman.",
+      "exampleRu": "Я покупаю в кассе билет на поезд в один конец.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_011",
+      "lemma": "kart",
+      "pos": "isim",
+      "uz": "karta (transport / bank kartasi)",
+      "ru": "карта (транспортная, банковская)",
+      "exampleTr": "İstanbul'da otobüse ve vapura ulaşım kartıyla kolayca biniyoruz.",
+      "exampleUz": "Istanbulda avtobus va paromga transport kartasi bilan osongina minamiz.",
+      "exampleRu": "В Стамбуле мы легко садимся на автобус и паром по транспортной карте.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_012",
+      "lemma": "yolcu",
+      "pos": "isim",
+      "uz": "yo‘lovchi",
+      "ru": "пассажир",
+      "exampleTr": "Sabah saat sekizde metroda çok fazla yolcu oluyor.",
+      "exampleUz": "Ertalab soat sakkizda metroda juda ko‘p yo‘lovchi bo‘ladi.",
+      "exampleRu": "В восемь часов утра в метро бывает очень много пассажиров.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_013",
+      "lemma": "cadde",
+      "pos": "isim",
+      "uz": "shohko‘cha / katta ko‘cha",
+      "ru": "проспект, большая улица",
+      "exampleTr": "İstiklal Caddesi her akşam yerli ve yabancı turistlerle dolu.",
+      "exampleUz": "Istiqlol shohko‘chasi har oqshom mahalliy va xorijiy sayyohlar bilan gavjum.",
+      "exampleRu": "Улица Истикляль каждый вечер полна местных жителей и иностранных туристов.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_014",
+      "lemma": "sokak",
+      "pos": "isim",
+      "uz": "ko‘cha",
+      "ru": "улица, переулок",
+      "exampleTr": "Bizim evimiz parkın arkasındaki sessiz ve yeşil sokakta.",
+      "exampleUz": "Bizning uyimiz bog‘ning orqasidagi sokin va yashil ko‘chada.",
+      "exampleRu": "Наш дом находится на тихой и зелёной улице за парком.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_015",
+      "lemma": "meydan",
+      "pos": "isim",
+      "uz": "maydon",
+      "ru": "площадь",
+      "exampleTr": "Arkadaşlarımla saat beşte Beşiktaş Meydanı'nda buluşuyoruz.",
+      "exampleUz": "Do‘stlarim bilan soat beshda Beshiktosh maydonida uchrashamiz.",
+      "exampleRu": "Мы встречаемся с друзьями в пять часов на площади Бешикташ.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_016",
+      "lemma": "köprü",
+      "pos": "isim",
+      "uz": "ko‘prik",
+      "ru": "мост",
+      "exampleTr": "Galata Köprüsü'nden gün batımında manzara gerçekten harika görünüyor.",
+      "exampleUz": "Galata ko‘prigidan quyosh botishidagi manzara rostdan ham ajoyib ko‘rinadi.",
+      "exampleRu": "Вид с Галатского моста на закате действительно выглядит потрясающе.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_017",
+      "lemma": "park",
+      "pos": "isim",
+      "uz": "istirohat bog‘i / park",
+      "ru": "парк",
+      "exampleTr": "Dersten sonra bu güzel parkta biraz yürüyüş yapıyoruz.",
+      "exampleUz": "Darsdan keyin bu chiroyli bog‘da biroz sayr qilamiz.",
+      "exampleRu": "После занятий мы немного прогуливаемся в этом красивом парке.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_018",
+      "lemma": "banka",
+      "pos": "isim",
+      "uz": "bank",
+      "ru": "банк",
+      "exampleTr": "Öğle yemeğinden önce bankaya gidiyorum, biraz nakit çekiyorum.",
+      "exampleUz": "Tushlikdan oldin bankka boryapman, biroz naqd pul yechib olyapman.",
+      "exampleRu": "Перед обедом я иду в банк, чтобы снять немного наличных.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_019",
+      "lemma": "postane",
+      "pos": "isim",
+      "uz": "pochta bo‘limi",
+      "ru": "почта, почтовое отделение",
+      "exampleTr": "Postane caddenin karşısında, oradan aileme paket gönderiyorum.",
+      "exampleUz": "Pochta bo‘limi shohko‘chaning narigi tomonida, u yerdan oilamga posilka yuboraman.",
+      "exampleRu": "Почта напротив через проспект, оттуда я отправляю посылку семье.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_020",
+      "lemma": "binmek",
+      "pos": "fiil",
+      "uz": "minmoq (transportga, -a/-e bilan)",
+      "ru": "садиться (в транспорт)",
+      "exampleTr": "Üsküdar'a gitmek için kaç numaralı otobüse biniyorsunuz?",
+      "exampleUz": "Uskudarga borish uchun necha raqamli avtobusga minasiz?",
+      "exampleRu": "На автобус какого номера вы садитесь, чтобы доехать до Ускюдара?",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_021",
+      "lemma": "yürümek",
+      "pos": "fiil",
+      "uz": "piyoda yurmoq",
+      "ru": "идти пешком, гулять",
+      "exampleTr": "Evim kursa çok yakın, bu yüzden her gün yürüyorum.",
+      "exampleUz": "Uyim kursga juda yaqin, shuning uchun har kuni piyoda yuraman.",
+      "exampleRu": "Мой дом очень близко к курсам, поэтому я каждый день хожу пешком.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_11_022",
+      "lemma": "ile",
+      "pos": "edat",
+      "uz": "bilan (vosita va birgalik ko‘makchisi)",
+      "ru": "с, при помощи (предлог / послелог)",
+      "exampleTr": "Kardeşim ile birlikte tramvaya biniyoruz ve müzeye gidiyoruz.",
+      "exampleUz": "Ukam bilan birga tramvayga minamiz va muzeyga boramiz.",
+      "exampleRu": "Вместе с младшим братом мы садимся на трамвай и едем в музей.",
+      "topic": "Harakat kelishiklari va jamoat transporti",
+      "cefrLevel": "A1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a1_11_1",
+      "front": "Vapur",
+      "ipa": "[va-PUR]",
+      "partOfSpeech": "isim",
+      "backUz": "Parom / yo‘lovchi kemasi",
+      "backRu": "Паром, теплоход",
+      "example": "Kadıköy'den Beşiktaş'a vapurla geçiyoruz.",
+      "exampleUz": "Kadiko‘ydan Beshiktoshga paromda o‘tamiz.",
+      "exampleRu": "Мы переправляемся из Кадыкёя в Бешикташ на пароме."
+    },
+    {
+      "id": "fc_tr_a1_11_2",
+      "front": "Durak",
+      "ipa": "[du-RAK]",
+      "partOfSpeech": "isim",
+      "backUz": "Bekat (avtobus/tramvay; durağa)",
+      "backRu": "Остановка (durağa)",
+      "example": "Otobüs durağı bankanın hemen önünde.",
+      "exampleUz": "Avtobus bekati bankning shundoq oldida.",
+      "exampleRu": "Автобусная остановка прямо перед банком."
+    },
+    {
+      "id": "fc_tr_a1_11_3",
+      "front": "İstasyon",
+      "ipa": "[is-tas-YON]",
+      "partOfSpeech": "isim",
+      "backUz": "Stansiya / vokzal",
+      "backRu": "Станция, вокзал",
+      "example": "Metro istasyonundan çıkıp sağa yürüyoruz.",
+      "exampleUz": "Metro bekatidan chiqib o‘ngga yuramiz.",
+      "exampleRu": "Мы выходим со станции метро и идём направо."
+    },
+    {
+      "id": "fc_tr_a1_11_4",
+      "front": "Cadde",
+      "ipa": "[cad-DE]",
+      "partOfSpeech": "isim",
+      "backUz": "Shohko‘cha / katta ko‘cha",
+      "backRu": "Проспект, большая улица",
+      "example": "Postane bu büyük caddenin karşısında.",
+      "exampleUz": "Pochta bu katta shohko‘chaning ro‘parasida.",
+      "exampleRu": "Почта находится напротив этого большого проспекта."
+    },
+    {
+      "id": "fc_tr_a1_11_5",
+      "front": "Meydan",
+      "ipa": "[mey-DAN]",
+      "partOfSpeech": "isim",
+      "backUz": "Maydon",
+      "backRu": "Площадь",
+      "example": "Akşam saat altıda Beşiktaş Meydanı'nda buluşuyoruz.",
+      "exampleUz": "Kechqurun soat oltida Beshiktosh maydonida uchrashamiz.",
+      "exampleRu": "Вечером в шесть часов мы встречаемся на площади Бешикташ."
+    },
+    {
+      "id": "fc_tr_a1_11_6",
+      "front": "Köprü",
+      "ipa": "[köp-RÜ]",
+      "partOfSpeech": "isim",
+      "backUz": "Ko‘prik",
+      "backRu": "Мост",
+      "example": "Köprünün altında küçük ve sakin kafeler var.",
+      "exampleUz": "Ko‘prikning tagida kichik va sokin kafelar bor.",
+      "exampleRu": "Под мостом есть маленькие и тихие кафе."
+    },
+    {
+      "id": "fc_tr_a1_11_7",
+      "front": "Binmek",
+      "ipa": "[bin-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Transportga chiqmoq/minmoq (-a/-e bilan)",
+      "backRu": "Садиться в транспорт (с -a/-e)",
+      "example": "Her sabah sekizde kartla otobüse biniyorum.",
+      "exampleUz": "Har tong sakkizda karta bilan avtobusga minaman.",
+      "exampleRu": "Каждое утро в восемь я сажусь в автобус по карте."
+    },
+    {
+      "id": "fc_tr_a1_11_8",
+      "front": "İle",
+      "ipa": "[i-LE / -(y)la]",
+      "partOfSpeech": "edat",
+      "backUz": "Bilan (vosita va birgalik: -(y)la/-(y)le)",
+      "backRu": "С, при помощи (-(y)la/-(y)le)",
+      "example": "Arkadaşım ile birlikte metroyla okula gidiyoruz.",
+      "exampleUz": "Do‘stim bilan birga metroda maktabga boryapmiz.",
+      "exampleRu": "Мы вместе с другом едем в школу на метро."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a1_11_m1",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Qaysi gapda chiqish (-tan), jo‘nalish (-ya) va vosita (-yle) qo‘shimchalari barchasi to‘g‘ri qo‘llangan?",
+      "textRu": "В каком предложении все три аффикса (-tan, -ya, -yle) употреблены правильно?",
+      "options": [
+        "Parkdan bankaa taksila gidiyorum.",
+        "Parktan bankaya taksila gidiyorum.",
+        "Parkdan bankaya taksiyle gidiyorum.",
+        "Parktan bankaya taksiyle gidiyorum."
+      ],
+      "correctIndex": 3,
+      "explanation": "park (k → FıSTıKÇı ŞaHaP → parktan), banka (unli + y → bankaya), taksi (ingichka «i» + y → taksiyle).",
+      "explanationRu": "park → parktan (оглушение k), banka → bankaya (буферная y), taksi → taksiyle (мягкая i + y).",
+      "explanations": [
+        "Uchala qo‘shimchada ham (parkdan, bankaa, taksila) xato bor.",
+        "«taksi» ingichka «i» unlisi bilan tugaydi → «taksiyle» («taksila» emas).",
+        "«park» jarangsiz «k» bilan tugaydi → «parktan» («parkdan» emas).",
+        "To‘g‘ri! «Parktan bankaya taksiyle gidiyorum.» barcha qoidalarga mos."
+      ]
+    },
+    {
+      "id": "q_tr_a1_11_m2",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "«Pochta bo‘limi bog‘ning orqasida, bank esa shundoq ko‘prikning tagida» gapining to‘g‘ri turkcha tarjimasi qaysi?",
+      "textRu": "Какой турецкий перевод точно соответствует «Почта за парком, а банк прямо под мостом»?",
+      "options": [
+        "Postane parkın arkasında, banka ise tam köprünün altında.",
+        "Postane parkın üstünde, banka ise tam köprünün yanında.",
+        "Postane parkın önünde, banka ise tam köprünün arkasında.",
+        "Postane parkın altında, banka ise tam köprünün üstünde."
+      ],
+      "correctIndex": 0,
+      "explanation": "«arkasında» = orqasida, «altında» = tagida/ostida.",
+      "explanationRu": "«arkasında» — за/позади, «altında» — под.",
+      "explanations": [
+        "To‘g‘ri! «parkın arkasında» (bog‘ning orqasida) va «köprünün altında» (ko‘prikning tagida).",
+        "«üstünde» (ustida) va «yanında» (yonida) boshqa joylashuvni bildiradi.",
+        "«önünde» (oldida) va «arkasında» (orqasida) teskari ma’no beradi.",
+        "«altında» va «üstünde» o‘rin almashib qolgan."
+      ]
+    },
+    {
+      "id": "q_tr_a1_11_m3",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Yolcu: Affedersiniz, Sultanahmet'e buradan neyle gidiyoruz?",
+        "Emel: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Yo‘lovchining transport vositasi haqidagi savoliga eng tabiiy turkcha javobni tanlang:",
+      "textRu": "Выберите наиболее естественный ответ на вопрос пассажира о транспорте:",
+      "options": [
+        "Kırmızı tramvayda çıkıyorsunuz ve üç durak sonra giriyorsunuz.",
+        "Sultanahmet'ten buraya dün geldik, hava çok güzel.",
+        "Kabataş'tan kırmızı tramvaya biniyorsunuz, tramvayla on dakikada oradasınız.",
+        "Tramvay bileti çok sakin ve çalışkan bir yolcu."
+      ],
+      "correctIndex": 2,
+      "explanation": "«Neyle?» (nima bilan?) savoliga «tramvaya biniyorsunuz» va «tramvayla» bilan aniq javob beriladi.",
+      "explanationRu": "На вопрос «Neyle?» (На чём?) естественно ответить с «tramvaya biniyorsunuz» и «tramvayla».",
+      "explanations": [
+        "«tramvayda çıkmak» va «girmek» jamoat transporti uchun noto‘g‘ri fe’llar.",
+        "Bu javob qanday borishni tushuntirmaydi.",
+        "To‘g‘ri! «Kabataş'tan» (-tan), «tramvaya binmek» (-a) va «tramvayla» (-la) mukammal qo‘llangan.",
+        "Mantiqan ma’nosiz jumla."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a1_11_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Durak» (bekat) so‘ziga jo‘nalish kelishigi (-a) qo‘shilganda qanday o‘zgarish yuz beradi?",
+    "textRu": "Закрепление: что происходит со словом «durak» (остановка) при добавлении направительного падежа (-a)?",
+    "options": [
+      "duraka (hech narsa o‘zgarmaydi)",
+      "durağa (unli oldidan k → ğ yumshaydi)",
+      "durakta (d → t jarangsizlashadi)",
+      "durakya (y bog‘lovchisi qo‘shiladi)"
+    ],
+    "correctIndex": 1,
+    "explanation": "«durak» ko‘p bo‘g‘inli so‘z bo‘lib, unli («-a») oldidan «k → ğ» yumshaydi: durağa yürüyorum.",
+    "explanationRu": "В многосложном слове «durak» перед гласной «-a» происходит озвончение k → ğ: durağa.",
+    "explanations": [
+      "«duraka» noto‘g‘ri — ko‘p bo‘g‘inli so‘z oxiridagi «k» unli oldidan yumshaydi.",
+      "To‘g‘ri! «durak + a → durağa» (bekatga).",
+      "«durakta» — bu o‘rin-payt kelishigi (bekatda), jo‘nalish emas.",
+      "«y» faqat unli bilan tugagan so‘zlardan keyin qo‘shiladi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "çıkmak",
+      "turkishMeaningUz": "tashqariga chiqmoq / tepaga ko‘tarilmoq (transportga chiqish = «binmek»!)",
+      "turkishMeaningRu": "выходить / подниматься (садиться в транспорт = «binmek»!)",
+      "uzbekLookalike": "chiqmoq (avtobusga)",
+      "uzbekMeaning": "transportga chiqmoq (TR: otobüse binmek)",
+      "exampleTr": "Evden çıkıyorum ve duraktan otobüse biniyorum."
+    }
+  ],
+  "coversAuditGaps": [
+    "Basic directional (-a/-e) and ablative (-dan/-den) cases for everyday movement — currently delayed until A2",
+    "Instrumental/comitative ile / -(y)la / -(y)le (otobüsle, arkadaşımla, kartla — appears incidentally in dialogue, never taught)",
+    "Navigate basic public transport and express movement to/from places (-a/-e, -dan/-den, ile/-(y)la) within A1.",
+    "Public transport vehicles, city places & spatial prepositions (altında, üstünde, yanında, arkasında)"
+  ],
+  "culturalNoteUz": "Istanbulda metro, avtobus, tramvay va Bosfor paromlarining barchasi uchun yagona «İstanbulkart» transport kartasi ishlaydi. Paromda choy va simit bilan dengiz ustidan o‘tish Istanbul hayotining eng yoqimli odatidir.",
+  "culturalNoteRu": "В Стамбуле единая транспортная карта «İstanbulkart» действует на метро, автобусах, трамваях и паромах. Переправа по Босфору на пароме с горячим чаем — любимая повседневная традиция жителей.",
+  "reviewStatus": "published"
+}

@@ -1,0 +1,1394 @@
+{
+  "id": "lesson_tr_b1_28",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "28-qism · Kapadokyada kutilmagan sarguzasht: B1 integrativ grammatika sintezi",
+  "title": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+  "titleRu": "Интегративный синтез B1: повествование о событии, объяснение причин и выдвижение предложений",
+  "summary": "B1 bosqichining barcha asosiy grammatik vositalarini (Hikâye/Rivayet qo‘shma zamonlari, sifatdosh va ravishdoshlar, o‘zlik/birgalik nisbatlari, dolaylı anlatım, real va noreal shart -sa/-saydı, zarurat va taxmin modallari) bitta jonli Kapadokya sayohati kontekstida birlashtirib, hodisani izchil hikoya qilish, sababini asoslash va amaliy taklif bildirish.",
+  "summaryRu": "Объединение всех ключевых грамматических инструментов уровня B1 (сложные времена Hikâye/Rivayet, причастия и деепричастия, возвратный и взаимный залоги, косвенная речь, условие -sa/-saydı, модальность долженствования и предположения) в живом сюжете поездки в Каппадокию для связного рассказа, аргументации причин и конструктивных предложений.",
+  "canDoUz": "Boshdan kechirgan kutilmagan hodisani xronologik izchillikda hikoya qila olaman, uning sababini qo‘shma zamonlar, ravishdoshlar va o‘zlashtirma gap yordamida asoslab bera olaman hamda kelajak uchun bosiq va amaliy takliflar bildira olaman.",
+  "canDoRu": "Могу последовательно рассказать о неожиданном событии, обосновать его причины с помощью сложных времён, деепричастий и косвенной речи, а также выдвинуть взвешенные и практичные предложения на будущее.",
+  "sceneVisualId": "scene_cappadocia_travel",
+  "sceneVisualAltUz": "Kapadokya vodiylari va rang-barang havo sharlari manzarasi fonida terassada choy ichib, kutilmagan sayohat sarguzashtini muhokama qilayotgan uch hamroh.",
+  "sceneVisualAltRu": "Трое спутников пьют чай на террасе с видом на долины Каппадокии и воздушные шары, обсуждая неожиданное дорожное приключение.",
+  "hookUz": "Tasavvur qiling: tong saharda Kapadokyada havo sharlarini tomosha qilishga chiqdingiz, ammo to‘satdan shamol kuchayib, servis avtobusingiz ham yo‘lda buzilib qoldi! Bunday vaziyatni turk tilida haqiqiy B1 darajasida qanday so‘zlab berasiz: nima sodir bo‘ldi, asl sababi nima edi va keyingi safar nima qilish kerak? B1 bosqichining yakuniy sintez darsida barcha grammatik qurollaringizni bitta jonli hikoyada ishga solamiz!",
+  "hookRu": "Представьте: на рассвете в Каппадокии вы едете смотреть воздушные шары, но внезапно поднимается ветер, а ваш автобус ломается по дороге! Как рассказать об этом на уверенном турецком B1: что случилось, какова истинная причина и что предложить на следующий раз? В итоговом уроке синтеза B1 мы объединим всю грамматику уровня в одном живом рассказе!",
+  "dialogueAudioId": "audio_tr_b1_28",
+  "dialogueLines": [
+    {
+      "speaker": "Burcu",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Tarık, sabahki olay örgüsünü hâlâ gülümseyerek düşünüyorum! Başlangıçta Göreme'de hava tamamen sakin görünüyordu, biz de heyecanla sıcak hava balonlarının kalkışını bekliyorduk.",
+      "uz": "Tarik, tonggi voqealar rivojini hali ham jilmayib eslayapman! Dastlab Go‘remeda ob-havo butunlay tinch ko‘rinayotgan edi, biz esa hayajon bilan havo sharlarining ko‘tarilishini kutayotgan edik.",
+      "ru": "Тарык, я до сих пор с улыбкой вспоминаю ход утренних событий! Поначалу погода в Гёреме казалась совершенно спокойной, и мы с волнением ждали взлёта воздушных шаров."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Aynen, Burcu! Tam vadiye doğru ilerliyorduk derken beklenmedik biçimde sert bir rüzgâr çıktı; hemen ardından da bindiğimiz servis aracının motoru arızalanıp yolun kenarında durdu.",
+      "uz": "Xuddi shunday, Burju! Endigina vodiy tomon yurayotgan edik, birdan kutilmagan tarzda kuchli shamol turdi; darhol shundan keyin mingan servis mashinamizning motori buzilib, yo‘l chetida to‘xtab qoldi.",
+      "ru": "Точно, Бурджу! Мы как раз ехали в сторону долины, и тут неожиданно поднялся сильный ветер; сразу после этого у нашего микроавтобуса сломался двигатель, и он встал на обочине."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Açıkçası birkaç yolcunun ilk tepkisi paniklemek oldu ama siz ikiniz çok soğukkanlı davrandınız. Bu esnada şoförümüz şirket merkezini arayıp yedek aracın yirmi dakika içinde geleceğini bildirdi.",
+      "uz": "Ochig‘ini aytganda, bir necha yo‘lovchining ilk munosabati vahimaga tushish bo‘ldi, ammo ikkalangiz juda bosiq harakat qildingiz. Ayni shu paytda haydovchimiz kompaniya markaziga qo‘ng‘iroq qilib, zaxira mashina yigirma daqiqa ichida kelishini ma’lum qildi.",
+      "ru": "Честно говоря, первой реакцией нескольких пассажиров была паника, но вы двое повели себя очень хладнокровно. В это время наш водитель позвонил в центр компании и сообщил, что запасная машина приедет через двадцать минут."
+    },
+    {
+      "speaker": "Burcu",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Sonra hep birlikte yürürken tesadüfen bu küçük taş terası keşfettik ve sıcak çaylarımızı içince gerçekten ferahladık. Peki Hakan, işin aslı neymiş? Balon uçuşları neden son dakikada iptal edilmiş?",
+      "uz": "Keyin hammamiz birga piyoda yurayotganimizda tasodifan mana bu kichik tosh terassani topib oldik va issiq choylarimizni ichgach ko‘nglimiz chindan ham yorishdi. Xo‘sh, Hakan, gapning po‘stkallasi nima ekan? Havo sharlari parvozi nega oxirgi daqiqada bekor qilingan ekan?",
+      "ru": "Потом, прогуливаясь все вместе, мы случайно обнаружили эту маленькую каменную террасу, а выпив горячего чая, по-настоящему посвежели душой. Кстати, Хакан, в чём же оказалось дело на самом деле? Почему полёты шаров отменили в последнюю минуту?"
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Az önce uçuş koordinatörüyle görüştüm ve duruma açıklık getirdi. Yüksek irtifadaki ani rüzgâr yüzünden güvenlik kararı alınmış; şirket gece yarısı mesaj göndermeliydi ama sistem hatası yüzünden bildirim geç ulaşmış olmalı.",
+      "uz": "Hozirgina parvoz koordinatori bilan gaplashdim va u vaziyatga aniqlik kiritdi. Balandlikdagi to‘satdan chiqqan shamol tufayli xavfsizlik qarori qabul qilingan ekan; kompaniya yarim tunda xabar yuborishi kerak edi, ammo tizim xatosi sababli bildirishnoma kech yetib borgan bo‘lsa kerak.",
+      "ru": "Я только что переговорил с координатором полётов, и он внёс ясность. Из-за внезапного ветра на высоте приняли решение о безопасности; компания должна была отправить сообщение в полночь, но, видимо, из-за сбоя системы уведомление пришло с опозданием."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Demek ki gecikme doğrudan hava koşullarıyla ilişkiliymiş. Eğer akşamdan hava raporunu kendimiz de gözlemleseydik bu kadar şaşkınlık yaşamazdık; yine de kimsenin zarar görmemesi bizi çok rahatlattı.",
+      "uz": "Demak, kechikish bevosita ob-havo sharoitlari bilan bog‘liq ekan. Agar kechqurundan ob-havo ma’lumotini o‘zimiz ham kuzatganimizda bunchalik hayratga tushmagan bo‘lardik; shunga qaramay, hech kim zarar ko‘rmagani bizni juda xotirjam qildi.",
+      "ru": "Значит, задержка напрямую связана с погодными условиями. Если бы мы сами с вечера посмотрели прогноз погоды, мы бы так не удивились; и всё же то, что никто не пострадал, нас очень успокоило."
+    },
+    {
+      "speaker": "Burcu",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haklısın, Tarık! Ben bu yaşantıdan önemli bir ders çıkardım. Bana kalırsa tur şirketine kibar bir e-posta yazıp hem yedek araç bakımı hem de acil bildirim sistemi hakkında yapıcı bir öneride bulunmalıyız.",
+      "uz": "Haqsan, Tarik! Men bu hayotiy hodisadan muhim saboq oldim. Menga qolsa, sayyohlik kompaniyasiga muloyim elektron xat yozib, ham zaxira mashina texnik ko‘rigi, ham favqulodda xabarnoma tizimi haqida amaliy taklif bildirishimiz kerak.",
+      "ru": "Ты прав, Тарык! Я извлекла из этого опыта важный урок. На мой взгляд, нам стоит написать вежливое письмо в турфирму и внести конструктивное предложение по техосмотру запасных машин и системе экстренных уведомлений."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Kanımca çok yararlı bir teklif bu! Ayrıca grup liderlerinin tüm katılımcıların iletişim bilgilerini göz önünde bulundurup alternatif bir gezi rotası hazırlaması da kriz anlarında çözüm üretmeyi kolaylaştırır.",
+      "uz": "Nazarimda, bu juda foydali taklif! Bundan tashqari, guruh rahbarlari barcha ishtirokchilarning aloqa ma’lumotlarini inobatga olib, muqobil sayohat marshruti tayyorlashi ham inqiroz paytida yechim topishni osonlashtiradi.",
+      "ru": "По моему убеждению, это очень полезное предложение! Кроме того, если руководители групп будут учитывать контакты всех участников и готовить запасной маршрут, в кризисных ситуациях будет гораздо легче находить выход."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Ben akşam değerlendirme formunu hazırlamak için sorumluluk üstlenebilirim; yarın kahvaltıda herkes görüş bildirir, el ele vererek güzel bir uzlaşmaya ve ortak karara varırız.",
+      "uz": "Men kechqurun baholash anketini tayyorlash mas’uliyatini zimmamga olishim mumkin; ertaga nonushtada hamma fikr bildiradi, qo‘lni qo‘lga berib chiroyli murosa va umumiy qarorga kelamiz.",
+      "ru": "Я могу взять на себя ответственность подготовить вечером форму отзыва; завтра за завтраком все выскажут мнение, и мы, объединив усилия, придём к компромиссу и общему решению."
+    },
+    {
+      "speaker": "Burcu",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Anlaştık! Bu arada rüzgâr nihayet dinmeye başlamış ve gökyüzü açılmış. Son tahlilde aksilikle başlayan sabahımız unutulmaz bir maceraya dönüştü; bir dahaki sefere ne yapıp edip gün doğumunda balonlara da bineceğiz!",
+      "uz": "Kelishdik! Aytgancha, shamol nihoyat tina boshlabdi va osmon ochilibdi. Yakuniy tahlilda noqulaylik bilan boshlangan tongimiz unutilmas sarguzashtga aylandi; keyingi safar nima qilib bo‘lsa ham quyosh chiqishida havo sharlariga ham chiqamiz!",
+      "ru": "Договорились! Кстати, ветер наконец начал стихать, и небо прояснилось. В конечном счёте утро, начавшееся с неприятности, превратилось в незабываемое приключение; в следующий раз мы во что бы то ни стало поднимемся на шарах на рассвете!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_28_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Kapadokyadagi suhbatga ko‘ra havo sharlari parvozining bekor qilinishiga va xabarning kechikishiga aslida nima sabab bo‘lgan hamda do‘stlar qanday amaliy taklifda kelishib olishdi?",
+    "textRu": "Согласно диалогу в Каппадокии, что на самом деле вызвало отмену полётов и задержку уведомления, и о каком практичном предложении договорились друзья?",
+    "options": [
+      "Yo‘lovchilar kechikib kelgani uchun parvoz bekor qilingan; do‘stlar safarni to‘xtatib uyga qaytishga qaror qildi",
+      "Balandlikdagi to‘satdan chiqqan shamol xavfsizlik qaroriga, tizim xatosi esa xabar kechikishiga sabab bo‘lgan; do‘stlar sayyohlik kompaniyasiga xabarnoma va zaxira mashina bo‘yicha amaliy taklif xati yozishga kelishdi",
+      "Hakan ob-havo ma’lumotini yashirgan; do‘stlar kompaniyani sudga berishga qaror qildi",
+      "Barcha havo sharlari ta’mirda bo‘lgan; do‘stlar keyingi safar umuman sayohatga chiqmaslikka kelishdi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hakan balandlikdagi shamol tufayli xavfsizlik qarori olinganini, tizim xatosi sababli esa xabar kech yetib borgan bo‘lishi mumkinligini tushuntiradi; Burju, Hakan va Tarik kompaniyaga zaxira mashina va xabarnoma tizimi haqida amaliy taklif yuborishga kelishadi.",
+    "explanationRu": "Хакан объясняет, что решение приняли ради безопасности из-за ветра на высоте, а уведомление запоздало из-за сбоя системы; друзья решают направить в турфирму конструктивное письмо с предложениями.",
+    "explanations": [
+      "Yo‘lovchilar kechikmagan, aksincha ob-havo va mashina nosozligi kutilmaganda yuz bergan.",
+      "To‘g‘ri! Ham parvoz bekor qilinishining asl sababi, ham do‘stlarning konstruktiv taklif qarori aniq ifodalangan.",
+      "Hakan ma’lumot yashirmagan, aksincha koordinator bilan gaplashib vaziyatga aniqlik kiritgan.",
+      "Sharlar ta’mirda emas edi va do‘stlar keyingi safar albatta sharlarga chiqishni rejalashtirmoqda."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "B1 yakuniy sintez · 3 qadam",
+      "badgeRu": "Итоговый синтез B1 · 3 шага",
+      "title": "Hikoya qilish → Sababni asoslash → Taklif bildirish",
+      "titleRu": "Повествование → Обоснование причин → Предложения",
+      "turkishText": "1) Başlangıçta ... derken ... bu esnada ... nihayet  →  2) İşin aslı ... -dığı için / -mış olmalı  →  3) Bana kalırsa ... -malıyız",
+      "pronunciation": "B1 da yetuk muloqot = voqea + tahlil + amaliy yechim!",
+      "uzExplanation": "B1 darajasini yakunlayotgan o‘rganuvchi uch bosqichni bitta ravon nutqda birlashtira oladi: 1) «olay örgüsü» (voqealar rivoji)ni vaqt bog‘lovchilari bilan jonli hikoya qilish; 2) «gerekçelendirmek» (sababni o‘zlashtirma gap, ravishdosh va taxmin modali bilan asoslash); 3) «öneride bulunmak» (amaliy taklif va murosa bildirish).",
+      "ruExplanation": "Уверенный уровень B1 объединяет три этапа в одном связном высказывании: 1) живой рассказ с маркерами времени («başlangıçta, derken, bu esnada, nihayet»); 2) обоснование причин через косвенную речь и модальность; 3) конструктивные предложения и компромисс."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Hikoya zamonlari · Sintez",
+      "badgeRu": "Времена повествования · Синтез",
+      "title": "Hikâye (-yordu/-mıştı), Rivayet (-mış) va ravishdoshlar uyg‘unligi",
+      "titleRu": "Сочетание Hikâye, Rivayet и деепричастий в рассказе",
+      "turkishText": "Vadiye ilerliyorduk derken rüzgâr çıktı.  |  Yürürken tesadüfen keşfettik.  |  Çay içince ferahladık.  |  Paniklemeden çözüm ürettik.",
+      "pronunciation": "-yordu (fon jarayon) + -dı (to‘satdan hodisa) + -rken / -ınca / -madan (ravishdoshlar)",
+      "uzExplanation": "Jonli hikoyada davom etayotgan fon harakati «-yordu» («ilerliyorduk»), undan oldingi holat «-mıştı» («planlamıştık»), to‘satdan yuz bergan voqea «-dı» («çıktı»), birovdan eshitilgan tafsilot esa «-mış / -yormuş» («iptal edilmiş») bilan beriladi. «-rken, -ınca, -madan, -arak» ravishdoshlari gaplarni o‘zaro zanjirdek bog‘laydi.",
+      "ruExplanation": "В живом рассказе фон передаётся через «-yordu», предшествующее действие — через «-mıştı», внезапное событие — через «-dı», а услышанные факты — через «-mış». Деепричастия «-rken, -ınca, -madan, -arak» связывают эпизоды без разрывов."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Sabab, o‘zlashtirma gap va shart",
+      "badgeRu": "Причины, косвенная речь и условие",
+      "title": "Dolaylı anlatım + noreal shart (-saydı) + modallar (-malıydı / -mış olmalı)",
+      "titleRu": "Косвенная речь + нереальное условие + модальность",
+      "turkishText": "Aracın geleceğini bildirdi.  |  Raporu gözlemleseydik şaşırmazdık.  |  Mesaj göndermeliydi; sistem arızalanmış olmalı.",
+      "pronunciation": "-dığını / -acağını söyledi (dolaylı) · -saydı ... -mazdı (pushaymonlik) · -mış olmalı (taxmin)",
+      "uzExplanation": "Hodisa sababini asoslashda B1 grammatikasi yorqin ochiladi: birovning gapini yetkazish («geleceğini bildirdi»), o‘tgan xatodan saboq chiqarish («gözlemleseydik şaşırmazdık»), bajarilmagan majburiyat («göndermeliydi») va mantiqiy taxmin («geç ulaşmış olmalı»).",
+      "ruExplanation": "При анализе причин соединяются косвенная речь («geleceğini bildirdi»), нереальное условие («gözlemleseydik şaşırmazdık»), невыполненное долженствование («göndermeliydi») и логическое предположение («geç ulaşmış olmalı»)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Fikr va taklif lug‘ati · B1",
+      "badgeRu": "Лексика позиции и предложений · B1",
+      "title": "Munosabat bildirish, saboq olish va umumiy qaror iboralari",
+      "titleRu": "Выражение мнения, уроки и совместные решения",
+      "turkishText": "bana kalırsa · açıkçası · kanımca  |  ders çıkarmak · göz önünde bulundurmak · dikkate almak  |  el ele vermek · uzlaşma · ortak karar",
+      "pronunciation": "[ba-NA ka-LIR-sa · a-ÇIK-ça-sı · ka-NIM-ca · GÖZ ö-nün-de bu-lun-dur-mak · uz-laş-MA]",
+      "uzExplanation": "Shaxsiy nuqtayi nazarni yumshoq va ishonchli aytish uchun «bana kalırsa» (menga qolsa), «açıkçası» (ochig‘ini aytganda), «kanımca» (nazarimda) ishlating. Amaliy hamkorlik uchun esa «göz önünde bulundurmak» (inobatga olmoq), «dikkate almak» (e’tiborga olmoq), «el ele vermek» (birlashmoq), «uzlaşma» (murosa) va «son tahlilde» (yakuniy tahlilda) nutqingizni B2 ostonasiga olib chiqadi.",
+      "ruExplanation": "Для взвешенной позиции используйте «bana kalırsa», «açıkçası», «kanımca». Выражения «göz önünde bulundurmak» (принимать во внимание), «dikkate almak» (учитывать), «el ele vermek» (объединить усилия) и «uzlaşma» (компромисс) выводят речь на порог B2."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Ma’no siljishi",
+      "badgeRu": "Узбекский ↔ Турецкий · Сдвиг значения",
+      "title": "«soğukkanlı» (ijobiy!) va «teklif etmek» vs «davet etmek»",
+      "titleRu": "«soğukkanlı» (позитив!) и «teklif etmek» против «davet etmek»",
+      "turkishText": "soğukkanlı davranmak  |  çözüm teklif etmek  |  yemeğe davet etmek",
+      "pronunciation": "«sovuqqon = befarq» (TR: ilgisiz/umursamaz) · «mehmonga taklif» (TR: davet!)",
+      "uzExplanation": "O‘zbek tilida «sovuqqon» ko‘pincha loqayd, befarq degan salbiy ma’noda ishlatiladi. Turk tilida esa «soğukkanlı» — inqirozda vahimaga tushmaydigan bosiq va oqil inson (ijobiy sifat!). Shuningdek, g‘oya/yechim uchun «teklif etmek», ammo mehmonga yoki tadbirga chaqirish uchun «davet etmek» ishlatiladi!",
+      "ruExplanation": "В турецком «soğukkanlı» — положительное качество («выдержанный, сохраняющий самообладание в кризис»), а не «равнодушный» («ilgisiz»). Идеи и решения выражают через «teklif etmek», а приглашение в гости — строго через «davet etmek».",
+      "wrongUzbekTransfer": "Krizde çok soğukkanlı davrandı, yani kimseyle ilgilenmedi; sonra bizi çaya teklif etti. (❌)",
+      "naturalTurkish": "Krizde çok soğukkanlı davrandı ve panik yapmadı; sonra bizi çay içmeye davet etti."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Bir harf xavfi!",
+      "badgeRu": "Ложный друг · Опасность одной буквы!",
+      "title": "yararlı (foydali) ≠ yaralı (yarador)  |  kavramak ≠ qovurmoq!",
+      "titleRu": "yararlı (полезный) ≠ yaralı (раненый)  |  kavramak (постигать) ≠ kavurmak (жарить)!",
+      "turkishText": "yarar · yararlı ≠ yara · yaralı  |  kavramak ≠ kavurmak",
+      "pronunciation": "[ya-rar-LI = foydali · ya-ra-LI = yarador · kav-ra-MAK = anglamoq · ka-vur-MAK = qovurmoq]",
+      "uzExplanation": "Atigi bitta «r» harfini tushirib qoldirsangiz, «Bu tavsiye çok yararlı» (Bu maslahat juda foydali) o‘rniga «Bu tavsiye çok yaralı» (Bu maslahat juda yarador!) chiqib qoladi! Xuddi shunday, «olayı kavramak» — voqeani chuqur anglamoq («qovurmoq» esa «kavurmak»).",
+      "ruExplanation": "Пропустив всего одну букву «r», вы превратите «yararlı» («полезный») в «yaralı» («раненый»)! А глагол «kavramak» означает «глубоко понять/постичь» (в отличие от «kavurmak» — «жарить»).",
+      "wrongUzbekTransfer": "Bu yaralı tavsiye sayesinde durumu iyice kavurduk. (❌)",
+      "naturalTurkish": "Bu yararlı tavsiye sayesinde durumu iyice kavradık."
+    }
+  ],
+  "grammarLab": {
+    "title": "Integrativ fe’l zanjiri: etki → etkile → etkilen → etkilenmişti → etkilenmiştik",
+    "titleRu": "Интегративная глагольная цепочка: etki → etkile → etkilen → etkilenmişti → etkilenmiştik",
+    "root": "etki",
+    "rootMeaningUz": "ta’sir",
+    "rootMeaningRu": "влияние, воздействие",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-le",
+        "surfaceForm": "etkile",
+        "triggerVowel": "i (ince) → -le",
+        "ruleNoteUz": "Otdan fe’l yasovchi «-le» qo‘shilib «ta’sir qilmoq» fe’lini hosil qiladi.",
+        "ruleNoteRu": "Глаголообразующий аффикс «-le» после мягкой «i» образует глагол «влиять».",
+        "meaningUz": "ta’sir qilmoq",
+        "meaningRu": "влиять, впечатлять"
+      },
+      {
+        "suffix": "-n",
+        "surfaceForm": "etkilen",
+        "triggerVowel": "e (ünlü sonrası edilgen/dönüşlü)",
+        "ruleNoteUz": "Unlidan keyin «-n» qo‘shilib «ta’sirlanmoq, ta’sirga uchramoq» (o‘zlik/majhul) ma’nosini beradi.",
+        "ruleNoteRu": "Аффикс «-n» после гласной придаёт возвратно-пассивное значение «подвергаться влиянию, впечатляться».",
+        "meaningUz": "ta’sirlanmoq, ta’sirga uchramoq",
+        "meaningRu": "впечатляться, подвергаться влиянию"
+      },
+      {
+        "suffix": "-mişti",
+        "surfaceForm": "etkilenmişti",
+        "triggerVowel": "e (ince) → -miş + sertleşme (-ti)",
+        "ruleNoteUz": "«-miş» + «-ti» (ş dan keyin ünsüz sertleşmesi!) qo‘shilib uzoq o‘tgan hikoya zamonini (Hikâye) hosil qiladi.",
+        "ruleNoteRu": "Сочетание «-miş» + «-ti» (оглушение после «ş») образует сложное прошедшее время Hikâye.",
+        "meaningUz": "ta’sirlangan edi",
+        "meaningRu": "был впечатлён / подвергся влиянию"
+      },
+      {
+        "suffix": "-k",
+        "surfaceForm": "etkilenmiştik",
+        "triggerVowel": "1. çoğul kişi (-k)",
+        "ruleNoteUz": "1-shaxs ko‘plik «-k» qo‘shilib hikoya zamonida «biz ta’sirlangan edik» shaklini to‘ldiradi.",
+        "ruleNoteRu": "Личный аффикс 1-го лица мн. ч. «-k» завершает форму «мы были впечатлены».",
+        "meaningUz": "biz ta’sirlangan edik",
+        "meaningRu": "мы были впечатлены"
+      }
+    ],
+    "challengePromptUz": "«Ob-havoni kecha tekshirganimizda, bu kutilmagan noqulaylikdan bunchalik ta’sirlanmagan bo‘lardik» gapidagi noreal shart natija fe’lini toping:",
+    "challengePromptRu": "Выберите верную форму глагола в следствии нереального условия («Если бы мы проверили погоду вчера, мы бы не так сильно пострадали от этой неприятности»):",
+    "challengeStem": "Hava durumunu dün kontrol etseydik bu aksilikten bu kadar ___ (etkilen- + inkor + -r + -dik)",
+    "challengeOptions": [
+      "etkilenmezdik",
+      "etkilenmedik",
+      "etkilenmiyoruz",
+      "etkilenmeliydik"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "Noreal shart («-seydik») natijasida keng zamon hikoyasining inkori «-mez + -dik» qo‘llanadi: «etkilenmezdik» (ta’sirlanmagan bo‘lardik).",
+    "explanationRu": "В следствии нереального условия («-seydik») используется отрицательная форма аориста в прошедшем времени «-mezdik»: «etkilenmezdik»."
+  },
+  "speaking": {
+    "scenario": "Sayohat yoki kundalik hayotdagi kutilmagan hodisani 3 bosqichda (voqea → sabab → taklif) turk tilida jonli hikoya qilish",
+    "scenarioRu": "Живой рассказ на турецком о неожиданном событии в поездке или учёбе в 3 этапа (событие → причина → предложение)",
+    "targetPhrase": "Başlangıçta beklenmedik aksilik yüzünden biraz şaşkınlık yaşadık ama soğukkanlı davranıp el ele vererek çözüm ürettik; bana kalırsa bir dahaki sefere yedek planı mutlaka göz önünde bulundurmalıyız.",
+    "pronunciationGuide": "[baş-lan-gıç-TA bek-len-me-DİK ak-si-LİK yü-zün-DEN Bİ-raz şaş-kın-LIK ya-şa-DIK A-ma so-uk-kan-LI dav-ra-NIP EL e-le ve-RE-rek çö-ZÜM ü-ret-TİK · ba-NA ka-LIR-sa bir da-ha-Kİ se-fe-RE ye-DEK pla-nı MUT-la-ka: GÖZ ö-nün-de bu-lun-dur-ma-LI-yız]",
+    "meaningUz": "Dastlab kutilmagan noqulaylik tufayli biroz hayratga tushdik, ammo bosiq harakat qilib va qo‘lni qo‘lga berib yechim topdik; menga qolsa, keyingi safar zaxira rejasini albatta inobatga olishimiz kerak.",
+    "meaningRu": "Поначалу из-за неожиданной неприятности мы немного растерялись, но, сохранив хладнокровие и объединив усилия, нашли решение; на мой взгляд, в следующий раз нам обязательно нужно учитывать запасной план.",
+    "roleplayPromptTr": "Son zamanlarda yolculukta ya da günlük hayatında beklenmedik bir olay yaşadın mı? Olay nasıl gelişti, sebebi neydi ve bir dahaki sefere ne önerirsin?",
+    "roleplayPromptUz": "Yaqin orada sayohatda yoki kundalik hayotingda kutilmagan bir hodisani boshdan kechirdingmi? Voqea qanday rivojlandi, sababi nima edi va keyingi safar nima taklif qilasan?",
+    "roleplayPromptRu": "Случалось ли с тобой недавно неожиданное событие в поездке или повседневной жизни? Как всё развивалось, какова была причина и что ты предложишь на следующий раз?",
+    "modelReplies": [
+      "Geçen ay şehir dışına giderken trenimiz teknik bir arıza yüzünden bir saat gecikti. Başlangıçta herkes biraz gerildi ama görevli durumun kısa sürede çözüleceğini söyleyince rahatladık; bu arada yan koltuktaki yolcularla harika sohbet ettik. Kanımca bir dahaki sefere aktarmalı bilet alırken arada daha geniş bir bekleme süresi bırakmalıyız.",
+      "Geçen hafta açık hava konserine gitmiştik derken beklenmedik biçimde yağmur bastırdı. İşin aslı hava durumuna bakmadan evden çıkmıştık; eğer yanımıza şemsiye alsaydık hiç ıslanmazdık. Neyse ki etkinlik yakındaki salona taşındı; bana kalırsa organizatörler hava koşullarını dikkate alıp yedek mekânı önceden duyurmalı."
+    ],
+    "tipsUz": [
+      "Voqeani hikoya qilayotganda «başlangıçta → derken → bu esnada → sonunda / nihayet» kalit so‘zlarini ohang urg‘usi bilan ajratsangiz, tinglovchi hikoyangizni oson kuzatadi.",
+      "«soğukkanlı» [so-uk-kan-LI] so‘zida «ğ» tovushi o‘qilmaydi va «o-u» yumshoq tutashadi; «yararlı» [ya-rar-LI] so‘zidagi ikkala «r» ni aniq talaffuz qiling."
+    ],
+    "tipsRu": [
+      "Выделяйте интонацией маркеры сюжета «başlangıçta → derken → bu esnada → sonunda / nihayet» — так слушатель легко проследит ход событий.",
+      "В слове «soğukkanlı» буква «ğ» не произносится ([со-ук-кан-лы]), а в слове «yararlı» чётко выговаривайте обе «r», чтобы не получилось «yaralı»."
+    ]
+  },
+  "reading": {
+    "title": "Kapadokyada shamolli tong: kutilmagan noqulaylikdan unutilmas sarguzashtga",
+    "titleRu": "Ветреное утро в Каппадокии: от неприятности к незабываемому приключению",
+    "passageTr": "Geçen sonbaharda üniversite arkadaşlarımla birlikte uzun zamandır hayalini kurduğumuz Kapadokya gezisine çıkmıştık. Başlangıçta her şey planladığımız gibi gidiyordu; akşam Göreme'ye ulaşmış, erkenden uyuyup gün doğumundaki sıcak hava balonu turu için hazırlanmıştık. Sabah saat beş buçukta vadiye doğru ilerliyorduk derken beklenmedik biçimde sert bir rüzgâr bastırdı. Hemen ardından da içinde bulunduğumuz servis aracı yokuşun ortasında arızalanıp durdu. İlk birkaç dakikada bazı yolcular panikleyip yüksek sesle tepki verdi ancak rehberimiz Selim Bey olağanüstü bir soğukkanlılık göstererek herkesi sakinleştirdi. Bu esnada şoförümüz şirket merkeziyle iletişime geçip yedek aracın yirmi dakika içinde geleceğini bildirdi.\n\nYol kenarında beklerken işin aslı kısa sürede anlaşıldı: Uçuş koordinatörü yüksek irtifadaki ani rüzgâr nedeniyle o sabahki tüm balon kalkışlarının güvenlik gerekçesiyle ertelendiğini duyurmuştu. Tur şirketi gece yarısı mesaj göndermeliydi; sistemdeki bir aksaklık yüzünden bildirim telefonlarımıza geç ulaşmış olmalı. Eğer akşamdan yerel hava raporunu kendimiz de gözlemleseydik bu kadar büyük bir şaşkınlık yaşamazdık. Yine de beklerken yan patikadan yürüyüp tesadüfen keşfettiğimiz küçük bir taş teras kahvesi moralimizi tamamen değiştirdi. Sıcak ada çayı içip güneşin peri bacaları üzerinden doğuşunu izlerken hem içimiz ferahladı hem de yerel işletmecinin samimiyetinden derinden etkilendik. O andan itibaren aksilikle başlayan sabahımız unutulmaz bir yaşantıya ve keyifli bir maceraya dönüştü.\n\nAkşam otelde toplandığımızda bu olaydan önemli bir ders çıkardığımızı kavradık. Herkes özgürce görüş bildirdi ve yapıcı önerilerde bulundu. Bana kalırsa tur şirketleri olumsuz hava ihtimalini göz önünde bulundurup alternatif bir sabah rotası hazırlamalı ve yolcuların geri bildirimlerini dikkate almalıdır. Biz de grubumuz adına kısa bir değerlendirme mektubu yazmak için sorumluluk üstlendik ve ortak karar alarak el ele verip kibar bir teklif metni hazırladık. Son tahlilde kimsenin zarar görmediği bu küçük aksilik, bize kriz anlarında soğukkanlı kalmanın ve planlı hareket etmenin değerini öğreten son derece yararlı bir tecrübe oldu.",
+    "question": {
+      "id": "q_tr_b1_28_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Matnning birinchi va ikkinchi xatboshilariga ko‘ra Kapadokyadagi tonggi uzilishlarning asl sababi («işin aslı») nima bo‘lgan?",
+      "textRu": "Согласно первому и второму абзацам текста, в чём заключалась истинная причина утренних сбоев в Каппадокии?",
+      "options": [
+        "Guruh a’zolari uxlab qolib servis avtobusiga kechikib chiqqan",
+        "Balandlikdagi to‘satdan chiqqan shamol xavfsizlik sababli parvozlarni kechiktirgan, servis mashinasi tepalikda buzilgan, tizim nosozligi esa xabarnomani kechiktirgan",
+        "Gid Selim Bey manzilni adashtirib boshqa shaharga borib qolgan",
+        "Mehmonxona ma’muriyati balon chiptalarini bekor qilib yuborgan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda balandlikdagi shamol sababli xavfsizlik qarori bilan parvozlar kechiktirilgani, servis mashinasi qiyalikda buzilgani va tizim nosozligi tufayli yarim tungi xabar kech yetib borgani aniq bayon qilingan.",
+      "explanationRu": "В тексте ясно указано: внезапный ветер на высоте привёл к переносу полётов ради безопасности, автобус сломался на подъёме, а сбой системы задержал ночное уведомление.",
+      "explanations": [
+        "Guruh barvaqt uxlab, soat besh yarimda yo‘lga chiqqan edi.",
+        "To‘g‘ri! Uchala omil ham birinchi va ikkinchi xatboshilarda ketma-ket izohlangan.",
+        "Selim Bey adashmagan, aksincha yuksak bosiqlik («soğukkanlılık») bilan hammani tinchlantirgan.",
+        "Mehmonxona chiptalarni bekor qilmagan; qarorni parvoz koordinatori ob-havo tufayli olgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_28_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Muallif va uning do‘stlari kayfiyatini butunlay o‘zgartirib, tongni unutilmas sarguzashtga aylantirgan kutilmagan voqea nima edi?",
+        "textRu": "Какое неожиданное событие полностью изменило настроение друзей и превратило утро в незабываемое приключение?",
+        "options": [
+          "Zaxira mashina kelgach darhol orqaga qaytib mehmonxonada uxlashgani",
+          "Yon so‘qmoqdan yurib tasodifan kichik tosh terassa qahvaxonasini topib, issiq choy bilan quyosh chiqishini tomosha qilgani",
+          "O‘sha kuni tushdan keyin boshqa shaharga poyezd bilan ketgani",
+          "Shamol to‘xtab, darhol beshta havo shariga chiqib uchgani"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ikkinchi xatboshida «yan patikadan yürüyüp tesadüfen keşfettiğimiz küçük bir taş teras kahvesi moralimizi tamamen değiştirdi» va issiq ada choyi bilan quyosh chiqishini tomosha qilib ko‘ngillari yorishgani («içimiz ferahladı») yozilgan.",
+        "explanationRu": "Во втором абзаце рассказано, как они случайно нашли маленькую каменную террасу с чаем, полюбовались рассветом над «волшебными трубами» и прониклись радушием хозяина.",
+        "explanations": [
+          "Ular mehmonxonaga qaytib uxlashmagan, aksincha terassada quyosh chiqishini kuzatishgan.",
+          "To‘g‘ri! Tasodifiy topilgan tosh terassa qahvaxonasi va issiq choy tongni unutilmas sarguzashtga aylantirgan.",
+          "Boshqa shaharga poyezdda ketish matnda tilga olinmagan.",
+          "O‘sha tong barcha balon parvozlari kechiktirilgan edi."
+        ]
+      },
+      {
+        "id": "q_tr_b1_28_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshiga ko‘ra guruh a’zolari bu tajribadan qanday saboq chiqarib, qanday umumiy qarorga («ortak karar») kelishdi?",
+        "textRu": "Какой урок извлекли участники группы и к какому совместному решению («ortak karar») они пришли в третьем абзаце?",
+        "options": [
+          "Shikoyat qilmasdan jim turish va hech kimga fikr bildirmaslikka kelishdi",
+          "Sayyohlik kompaniyalari noqulay ob-havo ehtimolini inobatga olib muqobil marshrut tayyorlashi kerakligini aytib, guruh nomidan muloyim taklif xati yozish mas’uliyatini olishdi",
+          "Faqat gid Selim Beyni ishdan bo‘shatishni talab qiluvchi ariza yozishdi",
+          "Kelasi safar faqat yopiq muzeylarga borib, tabiat qo‘yniga chiqmaslikka qaror qilishdi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Uchinchi xatboshida muallif tur kompaniyalari muqobil tonggi marshrut tayyorlashi va yo‘lovchilar fikrini e’tiborga olishi kerakligini ta’kidlab, guruh nomidan birlashib muloyim taklif xati yozishga («ortak karar alarak el ele verip kibar bir teklif metni hazırladık») kelishganini aytadi.",
+        "explanationRu": "В третьем абзаце группа приходит к совместному решению подготовить вежливое письмо с предложением заранее планировать запасной маршрут на случай непогоды и учитывать отзывы туристов.",
+        "explanations": [
+          "Ular jim turishmadi, aksincha erkin fikr bildirib («özgürce görüş bildirdi») amaliy taklif yozishdi.",
+          "To‘g‘ri! Muqobil marshrut taklifi, mas’uliyatni zimmasiga olish va muloyim taklif xati matnda aniq yozilgan.",
+          "Selim Bey matnda ijobiy qahramon sifatida bosiqligi uchun maqtalgan.",
+          "Tabiatga chiqmaslik haqida hech qanday qaror olinmagan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_28_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni to‘g‘ri turkcha tartibda joylashtiring («Menga qolsa, keyingi safar ob-havo sharoitlarini albatta inobatga olishimiz kerak»):",
+      "textRu": "Расставьте слова в верном турецком порядке («На мой взгляд, в следующий раз мы обязательно должны принять во внимание погодные условия»):",
+      "orderedTokens": [
+        "Bana",
+        "kalırsa",
+        "bir",
+        "dahaki",
+        "sefere",
+        "hava",
+        "koşullarını",
+        "mutlaka",
+        "göz",
+        "önünde",
+        "bulundurmalıyız"
+      ],
+      "acceptedAnswers": [
+        "Bana kalırsa bir dahaki sefere hava koşullarını mutlaka göz önünde bulundurmalıyız",
+        "Bana kalırsa bir dahaki sefere hava koşullarını mutlaka göz önünde bulundurmalıyız."
+      ],
+      "explanation": "Kirish iborasi («Bana kalırsa») + payt holi («bir dahaki sefere») + tushum kelishigidagi to‘ldiruvchi («hava koşullarını») + kuchaytiruvchi ravish («mutlaka») + qo‘shma kesim («göz önünde bulundurmalıyız»).",
+      "explanationRu": "Вводное выражение («Bana kalırsa») + обстоятельство времени («bir dahaki sefere») + прямое дополнение («hava koşullarını») + наречие («mutlaka») + составное сказуемое («göz önünde bulundurmalıyız»).",
+      "wrongFeedback": "Gapni «Bana kalırsa bir dahaki sefere» bilan boshlab, «göz önünde bulundurmalıyız» qo‘shma fe’lini oxiriga qo‘ying.",
+      "wrongFeedbackRu": "Начните с «Bana kalırsa bir dahaki sefere» и завершите составным глаголом «göz önünde bulundurmalıyız»."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_28_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 100,
+      "text": "Sayohatda, imtihonda yoki kundalik hayotda boshdan kechirgan kutilmagan bir hodisa haqida kamida 100 so‘zlik B1 integrativ hikoya-tahlil matni yozing. Matn 3 qismdan iborat bo‘lsin: 1) voqea rivoji (başlangıçta, derken, bu esnada, sonunda/nihayet + Hikâye zamoni -yordu/-mıştı va ravishdoshlar); 2) asl sabab va xulosa (işin aslı, dolaylı anlatım -dığını/-acağını söyledi, noreal shart -saydı yoki taxmin -mış olmalı); 3) kelajak uchun saboq va taklif (ders çıkarmak, bana kalırsa / kanımca, göz önünde bulundurmak, bir dahaki sefere, -malıyız).",
+      "textRu": "Напишите интегративный рассказ-размышление уровня B1 объёмом не менее 100 слов о неожиданном событии в поездке, учёбе или повседневной жизни в 3 частях: 1) ход событий (başlangıçta, derken, bu esnada, sonunda/nihayet + времена Hikâye и деепричастия); 2) объяснение причины (işin aslı, косвенная речь, условие -saydı или предположение -mış olmalı); 3) извлечённый урок и конструктивное предложение на будущее.",
+      "contextSnippet": "Sintez qolipi: Geçen ay ... çıkmıştık. Başlangıçta ... ilerliyorduk derken ... | İşin aslı ... söyledi; eğer ... -saydık ... | Bu yaşantıdan ders çıkardım; bana kalırsa bir dahaki sefere ... göz önünde bulundurmalıyız.",
+      "sampleResponse": "Geçen yaz arkadaşlarımla birlikte Bursa'ya günübirlik bir kültür gezisine çıkmıştık. Başlangıçta her şey son derece düzenli ilerliyordu; sabah feribota binmiş, gezeceğimiz tarihî yerlerin listesini önceden hazırlamıştık. Tam şehir merkezine doğru yürüyorduk derken beklenmedik biçimde yoğun bir sağanak yağmur başladı. İlk anda hepimiz şaşkınlık yaşadık ama kimse paniklemeden hemen yakınlardaki kapalı çarşıya sığındık. Bu esnada rehberimiz telefonla müze görevlisini arayıp öğleden sonra havanın açılacağını bildirdi.\n\nÇarşıda sıcak çay içerken işin aslı ortaya çıktı: Akşamdan hava durumunu kontrol etmeyi unutmuş olmalıyız, üstelik yanımıza ne şemsiye ne de yağmurluk almıştık. Eğer yola çıkmadan önce raporu dikkatlice gözlemleseydik hiç ıslanmazdık. Yine de beklerken çarşıdaki eski bir ipek ustasıyla tesadüfen tanışıp sohbet edince içimiz ferahladı ve küçük aksilik keyifli bir maceraya dönüştü.\n\nSon tahlilde bu yaşantıdan çok yararlı bir ders çıkardım. Bana kalırsa bir dahaki sefere uzun bir gezi planlarken hava koşullarını mutlaka göz önünde bulundurmalı, el ele vererek yedek bir kapalı mekân rotası hazırlamalıyız.",
+      "rubricCriteria": [
+        {
+          "id": "b1_28_w_c1",
+          "labelUz": "Matn kamida 100 ta tabiiy turkcha so‘zdan iborat va hodisa – sabab – taklif uchligini izchil birlashtirgan",
+          "labelRu": "Объём не менее 100 турецких слов, связно объединены повествование, причины и предложения"
+        },
+        {
+          "id": "b1_28_w_c2",
+          "labelUz": "Voqea rivojida Hikâye zamonlari (-yordu/-mıştı), ravishdoshlar (-rken, -ınca, -madan) va vaqt bog‘lovchilari (başlangıçta, derken, bu esnada) to‘g‘ri qo‘llangan",
+          "labelRu": "В рассказе верно применены времена Hikâye (-yordu/-mıştı), деепричастия и временные маркеры"
+        },
+        {
+          "id": "b1_28_w_c3",
+          "labelUz": "Sabab tahlilida o‘zlashtirma gap (-dığını/-acağını bildirdi/söyledi), noreal shart (-saydı) yoki taxmin (-mış olmalı) muvaffaqiyatli ishlatilgan",
+          "labelRu": "При объяснении причин использованы косвенная речь, нереальное условие (-saydı) или предположение (-mış olmalı)"
+        },
+        {
+          "id": "b1_28_w_c4",
+          "labelUz": "Yakuniy qismda saboq (ders çıkarmak) va amaliy taklif (bana kalırsa / kanımca, göz önünde bulundurmak, bir dahaki sefere, -malıyız) aniq ifodalangan",
+          "labelRu": "В заключении чётко выражены извлечённый урок и практичное предложение на будущее"
+        }
+      ],
+      "explanation": "Namunaviy 150 so‘zlik matn B1 darajasining barcha ustunlarini (Hikâye, zarf-fiil, dolaylı anlatım, -mış olmalı, -saydı, -malıyız va darsning asosiy iboralarini) bitta tabiiy hikoyada birlashtirgan.",
+      "explanationRu": "Образец текста (150 слов) органично синтезирует все ключевые конструкции B1 в едином связном рассказе."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_28_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba «Gidning bu foydali maslahati hammamizni xotirjam qildi; kechki ovqatga uni ham taklif qildik va vaziyatni yaxshilab angladik» gapini yozishda uchta soxta ekvivalent tuzog‘iga («yaralı/yararlı», «teklif/davet», «kavurduk/kavradık») tushib qoldi. Barcha xatolari tuzatilgan to‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик попал сразу в три ловушки ложных друзей («yaralı/yararlı», «teklif/davet», «kavurduk/kavradık») в предложении «Этот полезный совет гида всех нас успокоил; мы пригласили его на ужин и хорошо поняли ситуацию». Выберите полностью верный вариант:",
+      "sentenceWithError": "Rehberin bu yaralı tavsiyesi hepimizi rahatlattı; akşamki yemeğe onu da teklif ettik ve durumu iyice kavurduk.",
+      "options": [
+        "Rehberin bu yararlı tavsiyesi hepimizi rahatlattı; akşamki yemeğe onu da teklif ettik ve durumu iyice kavradık.",
+        "Rehberin bu yaralı tavsiyesi hepimizi rahatlattı; akşamki yemeğe onu da davet ettik ve durumu iyice kavradık.",
+        "Rehberin bu yararlı tavsiyesi hepimizi rahatlattı; akşamki yemeğe onu da davet ettik ve durumu iyice kavradık.",
+        "Rehberin bu yararlı tavsiyesi hepimizi rahatlattı; akşamki yemeğe onu da davet ettik ve durumu iyice kavurduk."
+      ],
+      "correctIndex": 2,
+      "explanation": "«foydali» = «yararlı» (yaralı — yarador!), «mehmonga chaqirmoq» = «davet etmek» (teklif etmek — g‘oya taklif qilmoq), «chuqur anglamoq» = «kavramak» (kavurmak — qovurmoq!).",
+      "explanationRu": "«полезный» = «yararlı» (не «yaralı» — раненый), «пригласить на ужин» = «davet etmek» (не «teklif etmek»), «глубоко понять» = «kavramak» (не «kavurmak» — жарить).",
+      "explanations": [
+        "Bu variantda «yemeğe teklif ettik» (mehmonga chaqirishda «davet etmek» kerak) xatosi qolib ketgan.",
+        "«yaralı tavsiyesi» («yarador tavsiyasi») xatosi tuzatilmagan.",
+        "To‘g‘ri! «yararlı», «davet ettik» va «kavradık» uchala tuzoqni ham mukammal tuzatadi.",
+        "«kavurduk» («qovurdik») xatosi saqlanib qolgan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_28_001",
+      "lemma": "anlatım",
+      "pos": "isim",
+      "uz": "hikoya qilish uslubi, bayon",
+      "ru": "повествование, изложение",
+      "exampleTr": "Olayı kronolojik sırayla ve canlı ayrıntılarla aktardığın için anlatımın dinleyicilerin çok hoşuna gitti.",
+      "exampleUz": "Voqeani xronologik tartibda va jonli tafsilotlar bilan bayon qilganing uchun hikoyang tinglovchilarga juda yoqdi.",
+      "exampleRu": "Поскольку ты изложил событие в хронологическом порядке и с живыми деталями, твоё повествование очень понравилось слушателям.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_002",
+      "lemma": "olay örgüsü",
+      "pos": "tamlama",
+      "uz": "voqealar rivoji, syujet tizmasi",
+      "ru": "ход событий, сюжетная линия",
+      "exampleTr": "Yaşadığın ilginç yolculuğu anlatırken olay örgüsünü açık kurman dinleyicinin seni kolayca izlemesini sağlar.",
+      "exampleUz": "Boshdan kechirgan qiziqarli sayohatingni so‘zlayotganda voqealar rivojini aniq qurishing tinglovchiga seni oson kuzatish imkonini beradi.",
+      "exampleRu": "Когда ты рассказываешь о своём интересном путешествии, чёткое выстраивание хода событий помогает слушателю легко следить за рассказом.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_003",
+      "lemma": "başlangıç",
+      "pos": "isim",
+      "uz": "boshlanish, ibtido",
+      "ru": "начало",
+      "exampleTr": "Yolculuğumuzun başlangıcında hava tamamen güneşliydi ama dağ yoluna girince aniden sis bastırdı.",
+      "exampleUz": "Sayohatimiz boshlanishida havo butunlay quyoshli edi, ammo tog‘ yo‘liga kirgach to‘satdan tuman tushdi.",
+      "exampleRu": "В начале нашего путешествия погода была совершенно солнечной, но когда мы выехали на горную дорогу, внезапно опустился туман.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_004",
+      "lemma": "başlangıçta",
+      "pos": "zarf",
+      "uz": "dastlab, boshida",
+      "ru": "вначале, поначалу",
+      "exampleTr": "Başlangıçta trenin gecikmesine biraz canımız sıkıldı ama beklerken çok samimi yolcularla tanıştık.",
+      "exampleUz": "Dastlab poyezd kechikishidan biroz xafa bo‘ldik, ammo kutib turganimizda juda samimiy yo‘lovchilar bilan tanishdik.",
+      "exampleRu": "Поначалу мы немного расстроились из-за задержки поезда, но во время ожидания познакомились с очень душевными попутчиками.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_005",
+      "lemma": "hemen ardından",
+      "pos": "zarf",
+      "uz": "darhol shundan keyin",
+      "ru": "сразу после этого, вслед за тем",
+      "exampleTr": "Salonda elektrikler bir anda kesildi; hemen ardından görevliler acil çıkış ışıklarını devreye soktu.",
+      "exampleUz": "Zalda chiroq birdan o‘chib qoldi; darhol shundan keyin xodimlar favqulodda chiqish chiroqlarini yoqishdi.",
+      "exampleRu": "В зале внезапно погас свет; сразу после этого сотрудники включили аварийное освещение выходов.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_006",
+      "lemma": "derken",
+      "pos": "bağlaç",
+      "uz": "shunday qilib turganda, birdan",
+      "ru": "и тут, между тем, вдруг (в рассказе)",
+      "exampleTr": "Bavulları arabaya yerleştiriyorduk derken komşumuz koşarak yanımıza gelip unuttuğumuz pasaport dosyasını uzattı.",
+      "exampleUz": "Chamadonlarni mashinaga joylashtirayotgan edik, birdan qo‘shnimiz yugurib kelib unutib qoldirgan pasport papkamizni uzatdi.",
+      "exampleRu": "Мы как раз грузили чемоданы в машину, и тут подбежал сосед и протянул папку с паспортами, которую мы забыли.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_007",
+      "lemma": "sonunda",
+      "pos": "zarf",
+      "uz": "nihoyat, oxirida, oxir-oqibat",
+      "ru": "наконец, в конце концов",
+      "exampleTr": "Haritayı birkaç kez kontrol ettikten sonra doğru patikayı bulduk ve sonunda kamp alanına ulaştık.",
+      "exampleUz": "Xaritani bir necha bor tekshirgach to‘g‘ri so‘qmoqni topdik va nihoyat lager maydoniga yetib bordik.",
+      "exampleRu": "Несколько раз сверившись с картой, мы нашли нужную тропу и наконец добрались до лагеря.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_008",
+      "lemma": "nihayet",
+      "pos": "zarf",
+      "uz": "nihoyat, oxiri",
+      "ru": "наконец, наконец-то",
+      "exampleTr": "İki saatlik yoğun tamirat çalışmasının ardından ısınma sistemi nihayet yeniden düzenli çalışmaya başladı.",
+      "exampleUz": "Ikki soatlik jiddiy ta’mirlash ishlaridan keyin isitish tizimi nihoyat yana me’yorida ishlay boshladi.",
+      "exampleRu": "После двух часов напряжённого ремонта система отопления наконец-то снова заработала исправно.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_009",
+      "lemma": "bu esnada",
+      "pos": "zarf",
+      "uz": "ayni shu paytda, shu orada",
+      "ru": "в это время, тем временем",
+      "exampleTr": "Ben istasyon görevlisiyle yeni bilet ayarlıyordum; bu esnada arkadaşım valizlerimize göz kulak oldu.",
+      "exampleUz": "Men vokzal xodimi bilan yangi chipta rasmiylashtirayotgan edim; ayni shu paytda do‘stim chamadonlarimizga qarab turdi.",
+      "exampleRu": "Я оформлял новый билет с сотрудником вокзала; в это время мой друг присматривал за чемоданами.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_010",
+      "lemma": "bu arada",
+      "pos": "zarf",
+      "uz": "aytgancha, shu orada",
+      "ru": "кстати, между тем",
+      "exampleTr": "Toplantıyı ertelemek zorunda kaldık; bu arada yeni sunum dosyası da tüm ekip üyeleriyle paylaşıldı.",
+      "exampleUz": "Yig‘ilishni kechiktirishga majbur bo‘ldik; aytgancha, yangi taqdimot fayli ham barcha jamoa a’zolariga yuborildi.",
+      "exampleRu": "Нам пришлось перенести совещание; кстати, новым файлом презентации уже поделились со всеми участниками команды.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_011",
+      "lemma": "o andan itibaren",
+      "pos": "ifade",
+      "uz": "o‘sha lahzadan boshlab",
+      "ru": "с того самого момента",
+      "exampleTr": "Uçağı son dakikada yakalayınca rahat bir nefes aldık ve o andan itibaren tatilimizin tadını çıkardık.",
+      "exampleUz": "Samolyotga oxirgi daqiqada ulgurgach yengil nafas oldik va o‘sha lahzadan boshlab ta’tilimizdan zavq oldik.",
+      "exampleRu": "Успев на самолёт в последнюю минуту, мы вздохнули с облегчением и с того момента наслаждались отпуском.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_012",
+      "lemma": "beklenmedik biçimde",
+      "pos": "ifade",
+      "uz": "kutilmagan tarzda, to‘satdan",
+      "ru": "неожиданным образом, внезапно",
+      "exampleTr": "Açık hava konseri beklenmedik biçimde bastıran sağanak yüzünden yakındaki kültür merkezine alındı.",
+      "exampleUz": "Ochiq osmon ostidagi konsert kutilmagan tarzda boshlangan jala tufayli yaqin atrofdagi madaniyat markaziga ko‘chirildi.",
+      "exampleRu": "Концерт под открытым небом из-за неожиданно хлынувшего ливня перенесли в ближайший культурный центр.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_013",
+      "lemma": "tesadüf",
+      "pos": "isim",
+      "uz": "tasodif",
+      "ru": "случайность, совпадение",
+      "exampleTr": "Yıllar sonra İstanbul'daki bir kitapçıda liseden en yakın arkadaşımla karşılaşmamız inanılmaz bir tesadüftü.",
+      "exampleUz": "Yillar o‘tib Istanbuldagi kitob do‘konida litseydagi eng yaqin do‘stim bilan uchrashib qolishimiz aql bovar qilmas tasodif edi.",
+      "exampleRu": "Наша встреча спустя годы с лучшим школьным другом в книжном магазине в Стамбуле была невероятным совпадением.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_014",
+      "lemma": "tesadüfen",
+      "pos": "zarf",
+      "uz": "tasodifan",
+      "ru": "случайно",
+      "exampleTr": "Yanlış durakta indiğim için tesadüfen keşfettiğim bu küçük müze gezimizin en güzel sürprizi oldu.",
+      "exampleUz": "Noto‘g‘ri bekatda tushib qolganim sababli tasodifan topib olgan ushbu kichik muzey sayohatimizning eng go‘zal sovg‘asi bo‘ldi.",
+      "exampleRu": "Этот маленький музей, который я случайно обнаружил, выйдя не на той остановке, стал лучшим сюрпризом нашей поездки.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_015",
+      "lemma": "macera",
+      "pos": "isim",
+      "uz": "sarguzasht",
+      "ru": "приключение",
+      "exampleTr": "O günkü vapuru kaçırınca sıradan bir hafta sonu gezimiz unutulmaz bir şehir macerasına dönüştü.",
+      "exampleUz": "O‘sha kungi paroxodga kechikib qolganimizda oddiy dam olish kuni sayohatimiz unutilmas shahar sarguzashtiga aylandi.",
+      "exampleRu": "Когда мы опоздали на тот паром, обычная поездка на выходные превратилась в незабываемое городское приключение.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_016",
+      "lemma": "yaşantı",
+      "pos": "isim",
+      "uz": "boshdan kechirgan tajriba, hayotiy hodisa",
+      "ru": "жизненный опыт, пережитое событие",
+      "exampleTr": "Yurt dışında tek başına öğrenci olmak insana hem dil becerisi hem de paha biçilmez bir yaşantı kazandırır.",
+      "exampleUz": "Xorijda yolg‘iz talaba bo‘lish insonga ham til ko‘nikmasi, ham bebaho hayotiy tajriba beradi.",
+      "exampleRu": "Учёба за границей в одиночку даёт человеку как языковые навыки, так и бесценный жизненный опыт.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_017",
+      "lemma": "tepki",
+      "pos": "isim",
+      "uz": "munosabat, reaksiya, javob harakati",
+      "ru": "реакция, отклик",
+      "exampleTr": "Uçuşun ertelendiği anons edilince yolcuların ilk tepkisi şaşkınlık ve haklı bir merak oldu.",
+      "exampleUz": "Parvoz kechiktirilgani e’lon qilingach, yo‘lovchilarning ilk munosabati hayrat va o‘rinli qiziqish bo‘ldi.",
+      "exampleRu": "Когда объявили о задержке рейса, первой реакцией пассажиров стали удивление и вполне понятное беспокойство.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_018",
+      "lemma": "tepki vermek",
+      "pos": "fiil",
+      "uz": "munosabat bildirmoq, reaksiya ko‘rsatmoq",
+      "ru": "реагировать, откликаться",
+      "exampleTr": "Beklenmedik aksilikler karşısında öfkeyle tepki vermek yerine çözüm yollarına odaklanmak her zaman daha yararlıdır.",
+      "exampleUz": "Kutilmagan noqulayliklarga g‘azab bilan reaksiya bildirish o‘rniga yechim yo‘llariga e’tibor qaratish doim foydaliroqdir.",
+      "exampleRu": "Вместо того чтобы гневно реагировать на неожиданные неприятности, всегда полезнее сосредоточиться на поиске решения.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_019",
+      "lemma": "panik",
+      "pos": "isim",
+      "uz": "vahima, sarosima",
+      "ru": "паника",
+      "exampleTr": "Asansör iki kat arasında durduğunda kimse panik yapmadan acil çağrı düğmesine basıp görevliyi bekledi.",
+      "exampleUz": "Lift ikki qavat orasida to‘xtab qolganida hech kim vahima qilmasdan favqulodda chaqiruv tugmasini bosib xodimni kutdi.",
+      "exampleRu": "Когда лифт остановился между этажами, никто не поддался панике — все нажали кнопку экстренного вызова и дождались мастера.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_020",
+      "lemma": "paniklemek",
+      "pos": "fiil",
+      "uz": "vahimaga tushmoq, dovdiramoq",
+      "ru": "паниковать",
+      "exampleTr": "Çantamı otobüste unuttuğumu fark edince ilk birkaç saniye panikledim ama hemen şoförle iletişime geçtim.",
+      "exampleUz": "Sumkamni avtobusda unutganimni sezgach ilk bir necha soniya vahimaga tushdim, ammo darhol haydovchi bilan bog‘landim.",
+      "exampleRu": "Заметив, что забыл сумку в автобусе, я на несколько секунд запаниковал, но тут же связался с водителем.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_021",
+      "lemma": "soğukkanlı",
+      "pos": "sıfat",
+      "uz": "bosiq, vazmin, o‘zini yo‘qotmaydigan («loqayd» emas)",
+      "ru": "хладнокровный, выдержанный",
+      "exampleTr": "Kriz anında soğukkanlı davranan ekip liderimiz herkesin güvenle yönlendirilmesini sağladı.",
+      "exampleUz": "Inqiroz paytida bosiq harakat qilgan jamoa rahbarimiz barchaning xavfsiz yo‘naltirilishini ta’minladi.",
+      "exampleRu": "Наш руководитель команды, сохранивший хладнокровие в кризисный момент, обеспечил безопасную координацию всех участников.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_022",
+      "lemma": "soğukkanlılık",
+      "pos": "isim",
+      "uz": "bosiqlik, vazminlik, o‘zini tuta bilish",
+      "ru": "хладнокровие, самообладание",
+      "exampleTr": "Sunum sırasında bilgisayar kapandığında gösterdiği soğukkanlılık tüm dinleyicilerin takdirini kazandı.",
+      "exampleUz": "Taqdimot paytida kompyuter o‘chib qolganida ko‘rsatgan bosiqligi barcha tinglovchilarning olqishiga sazovor bo‘ldi.",
+      "exampleRu": "Самообладание, которое он проявил, когда во время презентации выключился компьютер, вызвало восхищение всех слушателей.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_023",
+      "lemma": "şaşkınlık",
+      "pos": "isim",
+      "uz": "hayrat, taajjub",
+      "ru": "удивление, изумление",
+      "exampleTr": "Kayıp cüzdanımın içindeki hiçbir şey eksilmeden karakola teslim edildiğini duyunca büyük bir şaşkınlık yaşadım.",
+      "exampleUz": "Yo‘qolgan hamyonim ichidan hech narsa kamaymasdan politsiya bo‘limiga topshirilganini eshitib katta hayratga tushdim.",
+      "exampleRu": "Узнав, что мой потерянный кошелёк сдали в полицию со всем содержимым в целости, я испытал огромное удивление.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_024",
+      "lemma": "rahatlamak",
+      "pos": "fiil",
+      "uz": "yengil tortmoq, xotirjam bo‘lmoq",
+      "ru": "успокаиваться, чувствовать облегчение",
+      "exampleTr": "Doktor tahlil sonuçlarının tamamen temiz çıktığını söyleyince bütün ailemiz derin bir nefes alıp rahatladı.",
+      "exampleUz": "Shifokor tahlil natijalari butunlay yaxshi chiqqanini aytgach, butun oilamiz chuqur nafas olib xotirjam bo‘ldi.",
+      "exampleRu": "Когда врач сказал, что результаты анализов абсолютно в норме, вся наша семья вздохнула с облегчением и успокоилась.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_025",
+      "lemma": "ferahlamak",
+      "pos": "fiil",
+      "uz": "ko‘ngli yorishmoq, bahri dili ochilmoq",
+      "ru": "почувствовать облегчение на душе, посвежеть",
+      "exampleTr": "Zorlu sınav dönemini bitirip deniz kenarında yürüyünce hem zihnim hem de içim gerçekten ferahladı.",
+      "exampleUz": "Og‘ir imtihon davrini tugatib dengiz bo‘yida sayr qilganimda ham fikrim, ham ko‘nglim chindan ham yorishdi.",
+      "exampleRu": "После сложной экзаменационной сессии прогулка у моря принесла настоящую свежесть и облегчение душе и мыслям.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_026",
+      "lemma": "ders çıkarmak",
+      "pos": "fiil",
+      "uz": "saboq olmoq, xulosa chiqarmoq",
+      "ru": "извлекать урок",
+      "exampleTr": "Bu tatsız gecikmeden önemli bir ders çıkardım ve artık havalimanına her zamankinden yarım saat erken gidiyorum.",
+      "exampleUz": "Bu noxush kechikishdan muhim saboq oldim va endi aeroportga odatdagidan yarim soat ertaroq boraman.",
+      "exampleRu": "Я извлёк важный урок из этой неприятной задержки и теперь всегда приезжаю в аэропорт на полчаса раньше обычного.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_027",
+      "lemma": "ibret",
+      "pos": "isim",
+      "uz": "ibrat, saboq",
+      "ru": "поучительный пример, назидание",
+      "exampleTr": "Başkalarının yaşadığı hatalardan ibret almak aynı sorunla tekrar karşılaşmamamızı sağlar.",
+      "exampleUz": "Boshqalar boshdan kechirgan xatolardan ibrat olish xuddi o‘sha muammoga qayta duch kelmasligimizga yordam beradi.",
+      "exampleRu": "Умение извлекать урок из чужих ошибок помогает нам не сталкиваться с той же проблемой снова.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_028",
+      "lemma": "gözlem",
+      "pos": "isim",
+      "uz": "kuzatish, kuzatuv",
+      "ru": "наблюдение",
+      "exampleTr": "Bir haftalık saha gözlemimiz sırasında bisiklet yollarının özellikle sabah saatlerinde yoğun kullanıldığını gördük.",
+      "exampleUz": "Bir haftalik joylardagi kuzatuvimiz davomida velosiped yo‘laklaridan ayniqsa ertalab ko‘p foydalanilishini ko‘rdik.",
+      "exampleRu": "Во время нашего недельного полевого наблюдения мы увидели, что велодорожками особенно активно пользуются по утрам.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_029",
+      "lemma": "gözlemlemek",
+      "pos": "fiil",
+      "uz": "kuzatmoq, kuzatib bormoq",
+      "ru": "наблюдать",
+      "exampleTr": "Kütüphanedeki çalışma alışkanlıklarını yakından gözlemleyerek öğrencilerin sessiz grup odalarına ihtiyaç duyduğunu anladık.",
+      "exampleUz": "Kutubxonadagi o‘qish odatlarini yaqindan kuzatib talabalarga sokin guruh xonalari kerakligini tushundik.",
+      "exampleRu": "Внимательно наблюдая за привычками работы в библиотеке, мы поняли, что студентам нужны тихие комнаты для групповых занятий.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_030",
+      "lemma": "kavramak",
+      "pos": "fiil",
+      "uz": "chuqur anglamoq, tushunib yetmoq",
+      "ru": "постигать, глубоко понимать, улавливать",
+      "exampleTr": "Yaşlı komşumun hikâyesini dinleyince mahalledeki dayanışma kültürünün değerini çok daha iyi kavradım.",
+      "exampleUz": "Keksa qo‘shnimning hikoyasini tinglagach, mahalladagi hamjihatlik madaniyatining qadrini ancha chuqurroq angladim.",
+      "exampleRu": "Выслушав рассказ пожилого соседа, я гораздо глубже понял ценность культуры соседской взаимопомощи.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_031",
+      "lemma": "açıklık getirmek",
+      "pos": "fiil",
+      "uz": "aniqlik kiritmoq",
+      "ru": "вносить ясность",
+      "exampleTr": "Konuşmacı dinleyicilerden gelen soruların ardından yanlış anlaşılan iki noktaya net bir şekilde açıklık getirdi.",
+      "exampleUz": "Notiq tinglovchilardan tushgan savollardan so‘ng noto‘g‘ri tushunilgan ikki nuqtaga ravshan aniqlik kiritdi.",
+      "exampleRu": "После вопросов из зала выступающий чётко внёс ясность в два момента, которые были поняты неверно.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_032",
+      "lemma": "gerekçelendirmek",
+      "pos": "fiil",
+      "uz": "asoslab bermoq, dalillamoq",
+      "ru": "обосновывать, аргументировать",
+      "exampleTr": "B1 sözlü sınavında yalnızca tercihini söylemek yetmez; seçimini en az iki mantıklı sebeple gerekçelendirmelisin.",
+      "exampleUz": "B1 og‘zaki imtihonida faqat tanlovingni aytish yetarli emas; qaroringni kamida ikkita mantiqiy sabab bilan asoslab berishing kerak.",
+      "exampleRu": "На устном экзамене уровня B1 недостаточно просто назвать выбор — нужно обосновать его как минимум двумя логичными причинами.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_033",
+      "lemma": "ilişkilendirmek",
+      "pos": "fiil",
+      "uz": "bog‘lamoq, aloqador qilib ko‘rsatmoq",
+      "ru": "связывать, соотносить",
+      "exampleTr": "Anlatımında yaşanan gecikmeyi olumsuz hava koşullarıyla ilişkilendirmen olayın sebebini dinleyiciye açıkça gösterdi.",
+      "exampleUz": "Hikoyangda yuz bergan kechikishni noqulay ob-havo bilan bog‘lashing voqea sababini tinglovchiga aniq ko‘rsatdi.",
+      "exampleRu": "То, что в рассказе ты связал задержку с непогодой, ясно показало слушателю причину произошедшего.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_034",
+      "lemma": "etkilenmek",
+      "pos": "fiil",
+      "uz": "ta’sirlanmoq, ta’sirga uchramoq",
+      "ru": "подвергаться влиянию, впечатляться",
+      "exampleTr": "Gönüllü gençlerin parkı birkaç saatte pırıl pırıl yapmasından tüm mahalle sakinleri derinden etkilendi.",
+      "exampleUz": "Ko‘ngilli yoshlarning bog‘ni bir necha soatda top-toza qilib qo‘yishidan butun mahalla ahli chuqur ta’sirlandi.",
+      "exampleRu": "Все жители района были глубоко впечатлены тем, как молодые волонтёры за несколько часов идеально убрали парк.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_035",
+      "lemma": "şekillenmek",
+      "pos": "fiil",
+      "uz": "shakllanmoq, tus olmoq",
+      "ru": "формироваться, складываться",
+      "exampleTr": "Gelecek planlarımız yalnızca kitaplardan değil, bizzat yaşadığımız günlük deneyimlerden de beslenerek şekilleniyor.",
+      "exampleUz": "Kelajak rejalarimiz nafaqat kitoblardan, balki o‘zimiz boshdan kechirgan kundalik tajribalardan ham oziqlanib shakllanadi.",
+      "exampleRu": "Наши планы на будущее формируются не только под влиянием книг, но и благодаря личному повседневному опыту.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_036",
+      "lemma": "dönüşmek",
+      "pos": "fiil",
+      "uz": "aylanmoq, boshqa holatga o‘tmoq",
+      "ru": "превращаться, преобразовываться",
+      "exampleTr": "Eski fabrika binası yapılan akıllı restorasyon çalışmasıyla gençlerin buluştuğu canlı bir kültür merkezine dönüştü.",
+      "exampleUz": "Eski zavod binosi mohirona ta’mirlash ishlari natijasida yoshlar uchrashadigan jonli madaniyat markaziga aylandi.",
+      "exampleRu": "Благодаря грамотной реставрации старое здание фабрики превратилось в оживлённый культурный центр для молодёжи.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_037",
+      "lemma": "teklif",
+      "pos": "isim",
+      "uz": "taklif",
+      "ru": "предложение",
+      "exampleTr": "Hafta sonu temizlik etkinliği düzenleme teklifim sınıf arkadaşlarımdan büyük destek gördü.",
+      "exampleUz": "Dam olish kuni tozalik tadbirini o‘tkazish taklifim sinfdoshlarim tomonidan katta qo‘llab-quvvatlandi.",
+      "exampleRu": "Моё предложение организовать субботник на выходных получило большую поддержку от одноклассников.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_038",
+      "lemma": "teklif etmek",
+      "pos": "fiil",
+      "uz": "taklif qilmoq",
+      "ru": "предлагать",
+      "exampleTr": "Kütüphanenin sınav haftasında gece ona kadar açık kalmasını öğrenci temsilciliğine birlikte teklif ettik.",
+      "exampleUz": "Kutubxona imtihon haftasida kech soat o‘ngacha ochiq qolishini talabalar kengashiga birgalikda taklif qildik.",
+      "exampleRu": "Мы вместе предложили студенческому совету оставлять библиотеку открытой до десяти вечера в экзаменационную неделю.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_039",
+      "lemma": "tavsiye",
+      "pos": "isim",
+      "uz": "tavsiya, maslahat",
+      "ru": "совет, рекомендация",
+      "exampleTr": "Öğretmenimizin her gün on dakika yüksek sesle okuma tavsiyesi telaffuzumu bir ayda belirgin biçimde düzeltti.",
+      "exampleUz": "O‘qituvchimizning har kuni o‘n daqiqa ovoz chiqarib o‘qish tavsiyasi talaffuzimni bir oyda sezilarli yaxshiladi.",
+      "exampleRu": "Совет нашего преподавателя читать вслух по десять минут каждый день заметно улучшил моё произношение за месяц.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_040",
+      "lemma": "öneride bulunmak",
+      "pos": "fiil",
+      "uz": "taklif bildirmoq, taklif kiritmoq",
+      "ru": "вносить предложение",
+      "exampleTr": "Sorunu sadece eleştirmek yerine mahalle meclisinde yapıcı bir öneride bulunmak çok daha değerli bir davranıştır.",
+      "exampleUz": "Muammoni faqat tanqid qilish o‘rniga mahalla yig‘ilishida amaliy taklif bildirish ancha qadrli ishdir.",
+      "exampleRu": "Гораздо ценнее внести конструктивное предложение на собрании района, чем просто критиковать проблему.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_041",
+      "lemma": "çözüm üretmek",
+      "pos": "fiil",
+      "uz": "yechim ishlab chiqmoq, yo‘l topmoq",
+      "ru": "вырабатывать решение, находить выход",
+      "exampleTr": "Farklı bölümlerden gelen öğrenciler bir masa etrafında toplanıp kampüs ulaşımı için pratik çözümler üretti.",
+      "exampleUz": "Turli fakultetlardan kelgan talabalar bir stol atrofida yig‘ilib kampus transporti uchun amaliy yechimlar ishlab chiqdi.",
+      "exampleRu": "Студенты с разных факультетов собрались за одним столом и выработали практичные решения для транспорта в кампусе.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_042",
+      "lemma": "ortak karar",
+      "pos": "tamlama",
+      "uz": "umumiy qaror, kelishilgan qaror",
+      "ru": "совместное решение",
+      "exampleTr": "Herkesin görüşü dinlendikten sonra geziyi bir hafta sonraya ertelemek konusunda ortak karar alındı.",
+      "exampleUz": "Hamma fikri tinglangandan so‘ng sayohatni bir hafta keyinga qoldirish bo‘yicha umumiy qaror qabul qilindi.",
+      "exampleRu": "После того как выслушали мнение каждого, было принято совместное решение перенести поездку на неделю позже.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_043",
+      "lemma": "uzlaşma",
+      "pos": "isim",
+      "uz": "kelishuv, murosa",
+      "ru": "компромисс, согласие, примирение",
+      "exampleTr": "İki taraf da karşılıklı anlayış gösterince uzun süren anlaşmazlık kısa sürede adil bir uzlaşmayla sonuçlandı.",
+      "exampleUz": "Har ikki tomon o‘zaro tushunish ko‘rsatgach, uzoq davom etgan kelishmovchilik qisqa vaqtda odilona murosa bilan yakunlandi.",
+      "exampleRu": "Когда обе стороны проявили взаимопонимание, затянувшееся разногласие быстро завершилось справедливым компромиссом.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_044",
+      "lemma": "görüş bildirmek",
+      "pos": "fiil",
+      "uz": "fikr bildirmoq, munosabat aytmoq",
+      "ru": "высказывать мнение",
+      "exampleTr": "Anket formu sayesinde bütün öğrenciler yemekhane menüsü hakkında özgürce görüş bildirebiliyor.",
+      "exampleUz": "So‘rovnoma shakli orqali barcha talabalar oshxona menyusi haqida erkin fikr bildira oladi.",
+      "exampleRu": "Благодаря анкете все студенты могут свободно высказывать мнение о меню столовой.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_045",
+      "lemma": "sorumluluk üstlenmek",
+      "pos": "fiil",
+      "uz": "mas’uliyatni zimmasiga olmoq",
+      "ru": "брать на себя ответственность",
+      "exampleTr": "Grup projesinde zaman çizelgesini takip etmek için gönüllü olarak sorumluluk üstlendim.",
+      "exampleUz": "Guruh loyihasida vaqt jadvalini kuzatib borish uchun ko‘ngilli ravishda mas’uliyatni zimmamga oldim.",
+      "exampleRu": "В групповом проекте я добровольно взял на себя ответственность за соблюдение графика.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_046",
+      "lemma": "göz önünde bulundurmak",
+      "pos": "ifade",
+      "uz": "inobatga olmoq, nazarda tutmoq",
+      "ru": "принимать во внимание, учитывать",
+      "exampleTr": "Yeni bir etkinlik planlarken hem bütçeyi hem de katılımcıların ulaşım koşullarını göz önünde bulundurmalıyız.",
+      "exampleUz": "Yangi tadbir rejalashtirayotganda ham budjetni, ham ishtirokchilarning transport sharoitlarini inobatga olishimiz kerak.",
+      "exampleRu": "Планируя новое мероприятие, мы должны принимать во внимание как бюджет, так и транспортные условия участников.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_047",
+      "lemma": "dikkate almak",
+      "pos": "fiil",
+      "uz": "e’tiborga olmoq, hisobga olmoq",
+      "ru": "учитывать, принимать в расчёт",
+      "exampleTr": "Belediye gelen dilekçeleri dikkate alarak okul önündeki yaya geçidine yeni bir trafik lambası yerleştirdi.",
+      "exampleUz": "Shahar hokimiyati kelib tushgan arizalarni e’tiborga olib maktab oldidagi piyodalar o‘tish joyiga yangi svetofor o‘rnatdi.",
+      "exampleRu": "Учитывая поступившие обращения, муниципалитет установил новый светофор на пешеходном переходе перед школой.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_048",
+      "lemma": "bana kalırsa",
+      "pos": "ifade",
+      "uz": "menga qolsa, mening fikrimcha",
+      "ru": "по-моему, на мой взгляд",
+      "exampleTr": "Bana kalırsa bu sorunu çözmenin en pratik yolu mahalle sakinleriyle düzenli buluşmalar yapmaktır.",
+      "exampleUz": "Menga qolsa, bu muammoni hal etishning eng amaliy yo‘li mahalla ahli bilan muntazam uchrashuvlar o‘tkazishdir.",
+      "exampleRu": "На мой взгляд, самый практичный способ решить эту проблему — проводить регулярные встречи с жителями района.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_049",
+      "lemma": "açıkçası",
+      "pos": "zarf",
+      "uz": "ochig‘ini aytganda, rosti",
+      "ru": "честно говоря, откровенно говоря",
+      "exampleTr": "Açıkçası konuşmaya başlarken biraz heyecanlıydım ama ilk dakikadan sonra kendimi çok rahat hissettim.",
+      "exampleUz": "Ochig‘ini aytganda, nutqni boshlayotganimda biroz hayajonlandim, ammo ilk daqiqadan keyin o‘zimni juda erkin his qildim.",
+      "exampleRu": "Честно говоря, в начале выступления я немного волновался, но уже через минуту почувствовал себя очень свободно.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_050",
+      "lemma": "kanımca",
+      "pos": "zarf",
+      "uz": "nazarimda, ishonchimcha",
+      "ru": "по моему убеждению, по-моему",
+      "exampleTr": "Kanımca yabancı dilde öz güven kazanmanın en etkili yolu hata yapmaktan korkmadan her gün konuşmaktır.",
+      "exampleUz": "Nazarimda, xorijiy tilda o‘ziga ishonch orttirishning eng samarali yo‘li xato qilishdan qo‘rqmay har kuni gapirishdir.",
+      "exampleRu": "По моему убеждению, самый действенный способ обрести уверенность в иностранном языке — говорить каждый день, не боясь ошибок.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_051",
+      "lemma": "el ele vermek",
+      "pos": "deyim",
+      "uz": "qo‘lni qo‘lga bermoq, birlashib harakat qilmoq",
+      "ru": "взяться за руки, объединить усилия",
+      "exampleTr": "Veliler ve öğretmenler el ele vererek okul bahçesini rengârenk çiçeklerle dolu bir alana çevirdi.",
+      "exampleUz": "Ota-onalar va o‘qituvchilar birlashib maktab hovlisini rang-barang gullarga to‘la maskanga aylantirdi.",
+      "exampleRu": "Родители и учителя, объединив усилия, превратили школьный двор в пространство, полное ярких цветов.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_052",
+      "lemma": "işin aslı",
+      "pos": "ifade",
+      "uz": "gapning po‘stkallasi, aslida",
+      "ru": "по правде говоря, суть дела",
+      "exampleTr": "Herkes gecikmenin trafikten kaynaklandığını sandı ama işin aslı buluşma saatinin yanlış yazılmasıydı.",
+      "exampleUz": "Hamma kechikish tirbandlikdan deb o‘yladi, ammo gapning po‘stkallasi uchrashuv vaqti noto‘g‘ri yozilganida edi.",
+      "exampleRu": "Все подумали, что опоздание случилось из-за пробок, но на самом деле время встречи было записано неверно.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_053",
+      "lemma": "ne yapıp edip",
+      "pos": "ifade",
+      "uz": "nima qilib bo‘lsa ham, albatta",
+      "ru": "во что бы то ни стало, любыми способами",
+      "exampleTr": "Trene son anda yetişebilmek için ne yapıp edip bavulları hızlıca toparlayıp evden çıktık.",
+      "exampleUz": "Poyezdga oxirgi daqiqada ulgurish uchun nima qilib bo‘lsa ham chamadonlarni tezda yig‘ib uydan chiqdik.",
+      "exampleRu": "Чтобы успеть на поезд в последний момент, мы во что бы то ни стало быстро собрали чемоданы и вышли из дома.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_054",
+      "lemma": "bir dahaki sefere",
+      "pos": "ifade",
+      "uz": "keyingi safar",
+      "ru": "в следующий раз",
+      "exampleTr": "Bugün müze biletleri gişede tükendiği için içeri giremedik; bir dahaki sefere biletlerimizi birkaç gün önceden çevrim içi alacağız.",
+      "exampleUz": "Bugun muzey chiptalari kassada tugab qolgani uchun ichkariga kirolmadik; keyingi safar chiptalarimizni bir necha kun oldin onlayn sotib olamiz.",
+      "exampleRu": "Сегодня билеты в музей закончились в кассе, и мы не смогли попасть внутрь; в следующий раз купим билеты онлайн за несколько дней.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_055",
+      "lemma": "son tahlilde",
+      "pos": "ifade",
+      "uz": "yakuniy tahlilda, pirovardida",
+      "ru": "в конечном счёте, в итоге",
+      "exampleTr": "Son tahlilde yaşadığımız her küçük aksilik bize planlı hareket etmenin önemini bir kez daha hatırlattı.",
+      "exampleUz": "Yakuniy tahlilda boshdan kechirgan har bir kichik noqulaylik bizga rejali harakat qilish muhimligini yana bir bor eslatdi.",
+      "exampleRu": "В конечном счёте каждая мелкая неприятность ещё раз напомнила нам о важности действовать по плану.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_056",
+      "lemma": "yarar",
+      "pos": "isim",
+      "uz": "foyda, naf",
+      "ru": "польза, выгода",
+      "exampleTr": "B1 düzeyinin sonunda günlük tutmaya başlamamın konuşma akıcılığıma çok büyük yararı oldu.",
+      "exampleUz": "B1 bosqichi oxirida kundalik yozishni boshlaganim nutq ravonligimga juda katta foyda berdi.",
+      "exampleRu": "То, что в конце уровня B1 я начал вести дневник, принесло огромную пользу беглости моей речи.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_057",
+      "lemma": "yararlı",
+      "pos": "sıfat",
+      "uz": "foydali, nafli",
+      "ru": "полезный",
+      "exampleTr": "Her dersin ardından yeni kelimelerle kendi hikâyemi kurmak dil bilgisi kurallarını pekiştirmek için çok yararlı oluyor.",
+      "exampleUz": "Har darsdan keyin yangi so‘zlar bilan o‘z hikoyamni tuzish grammatika qoidalarini mustahkamlash uchun juda foydali bo‘ladi.",
+      "exampleRu": "Составлять собственный рассказ с новыми словами после каждого урока очень полезно для закрепления грамматики.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_28_058",
+      "lemma": "zarar",
+      "pos": "isim",
+      "uz": "zarar, ziyon",
+      "ru": "вред, ущерб, убыток",
+      "exampleTr": "Fırtına sırasında zamanında alınan önlemler sayesinde limandaki tekneler hiçbir zarar görmeden geceyi atlattı.",
+      "exampleUz": "Bo‘ron paytida o‘z vaqtida ko‘rilgan choralar tufayli bandargohdagi qayiqlar hech qanday zarar ko‘rmay tunni o‘tkazdi.",
+      "exampleRu": "Благодаря своевременным мерам во время шторма лодки в гавани пережили ночь без какого-либо ущерба.",
+      "topic": "B1 integrativ sintez: hodisani hikoya qilish, sabab va taklif bildirish",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_28_1",
+      "front": "Olay örgüsü",
+      "ipa": "[o-LAY ör-gü-sü]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Voqealar rivoji, syujet tizmasi",
+      "backRu": "Ход событий, сюжетная линия",
+      "example": "Kapadokya gezisindeki olay örgüsünü kronolojik sırayla anlatınca herkes ilgiyle dinledi.",
+      "exampleUz": "Kapadokya sayohatidagi voqealar rivojini xronologik tartibda so‘zlaganimda hamma qiziqib tingladi.",
+      "exampleRu": "Когда я рассказал ход событий поездки в Каппадокию в хронологическом порядке, все слушали с интересом."
+    },
+    {
+      "id": "fc_tr_b1_28_2",
+      "front": "Bu esnada",
+      "ipa": "[bu es-na-DA]",
+      "partOfSpeech": "zarf",
+      "backUz": "Ayni shu paytda, shu orada",
+      "backRu": "В это время, тем временем",
+      "example": "Rehber yolcuları sakinleştiriyordu; bu esnada şoför merkezden yedek araç istedi.",
+      "exampleUz": "Gid yo‘lovchilarni tinchlantirayotgan edi; ayni shu paytda haydovchi markazdan zaxira mashina so‘radi.",
+      "exampleRu": "Гид успокаивал пассажиров; в это время водитель запросил запасной автобус из центра."
+    },
+    {
+      "id": "fc_tr_b1_28_3",
+      "front": "Soğukkanlı",
+      "ipa": "[so-uk-kan-LI]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Bosiq, vazmin, o‘zini yo‘qotmaydigan (ijobiy!)",
+      "backRu": "Хладнокровный, выдержанный (положительно!)",
+      "example": "Beklenmedik aksilik karşısında soğukkanlı kalan rehberimiz herkesin güvenini kazandı.",
+      "exampleUz": "Kutilmagan noqulaylik qarshisida bosiq qolgan gidimiz barchaning ishonchini qozondi.",
+      "exampleRu": "Наш гид, сохранивший выдержку перед лицом неожиданной неприятности, завоевал доверие всех."
+    },
+    {
+      "id": "fc_tr_b1_28_4",
+      "front": "Ders çıkarmak",
+      "ipa": "[DERS çı-kar-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Saboq olmoq, xulosa chiqarmoq",
+      "backRu": "Извлекать урок",
+      "example": "Yaşadığımız gecikmeden ders çıkardık ve artık hava raporunu bir gün önceden kontrol ediyoruz.",
+      "exampleUz": "Boshdan kechirgan kechikishimizdan saboq oldik va endi ob-havo ma’lumotini bir kun oldin tekshiramiz.",
+      "exampleRu": "Мы извлекли урок из этой задержки и теперь проверяем прогноз погоды за день до выезда."
+    },
+    {
+      "id": "fc_tr_b1_28_5",
+      "front": "Gerekçelendirmek",
+      "ipa": "[ge-rek-çe-len-dir-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Asoslab bermoq, dalillamoq",
+      "backRu": "Обосновывать, аргументировать",
+      "example": "Sözlü sınavda yalnızca fikrini söyleme, önerini iki mantıklı sebeple gerekçelendir.",
+      "exampleUz": "Og‘zaki imtihonda faqat fikringni aytma, taklifingni ikkita mantiqiy sabab bilan asoslab ber.",
+      "exampleRu": "На устном экзамене не ограничивайся мнением — обоснуй своё предложение двумя логичными причинами."
+    },
+    {
+      "id": "fc_tr_b1_28_6",
+      "front": "Uzlaşma",
+      "ipa": "[uz-laş-MA]",
+      "partOfSpeech": "isim",
+      "backUz": "Kelishuv, murosa",
+      "backRu": "Компромисс, согласие",
+      "example": "Herkesin önerisi dinlendikten sonra grup içinde adil bir uzlaşma sağlandı.",
+      "exampleUz": "Hammaning taklifi tinglangandan so‘ng guruh ichida odilona murosa o‘rnatildi.",
+      "exampleRu": "После того как выслушали предложения каждого, внутри группы удалось достичь справедливого компромисса."
+    },
+    {
+      "id": "fc_tr_b1_28_7",
+      "front": "Göz önünde bulundurmak",
+      "ipa": "[GÖZ ö-nün-de bu-lun-dur-mak]",
+      "partOfSpeech": "ifade",
+      "backUz": "Inobatga olmoq, nazarda tutmoq",
+      "backRu": "Принимать во внимание, учитывать",
+      "example": "Gezi planı yaparken mevsim koşullarını ve bütçeyi mutlaka göz önünde bulundurmalıyız.",
+      "exampleUz": "Sayohat rejasini tuzayotganda mavsum sharoitlari va budjetni albatta inobatga olishimiz kerak.",
+      "exampleRu": "Составляя план поездки, нужно обязательно принимать во внимание сезонные условия и бюджет."
+    },
+    {
+      "id": "fc_tr_b1_28_8",
+      "front": "Yararlı",
+      "ipa": "[ya-rar-LI]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Foydali, nafli («yaralı» = yarador emas!)",
+      "backRu": "Полезный (не путать с «yaralı» — раненый!)",
+      "example": "Grup toplantısında paylaşılan her yapıcı öneri gelecek gezilerimiz için çok yararlı oldu.",
+      "exampleUz": "Guruh yig‘ilishida bildirilgan har bir amaliy taklif kelgusi sayohatlarimiz uchun juda foydali bo‘ldi.",
+      "exampleRu": "Каждое конструктивное предложение на собрании группы оказалось очень полезным для будущих поездок."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_28_m1",
+      "skillDomain": "grammar",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Merve: Sabahki tur ertelenince biraz moralim bozuldu; sence şirketle ne konuşmalıyız ve bir dahaki sefere ne yapmalıyız?",
+        "Kaan: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Sababni o‘zlashtirma gap va noreal shart bilan tahlil qilib, amaliy taklif beruvchi eng to‘g‘ri B1 sintez javobini tanlang:",
+      "textRu": "Выберите лучший интегративный ответ B1, объединяющий косвенную речь, условие и конструктивное предложение:",
+      "options": [
+        "Hiç görüş bildirmeyelim, panikleyip herkese öfkeyle tepki verelim.",
+        "Rehber rüzgâr yüzünden uçuşun ertelendiğini söyledi; akşamdan rapora baksaydık şaşırmazdık. Bana kalırsa şirkete kibar bir öneride bulunup ortak karar alalım.",
+        "Rehber rüzgâr yüzünden uçuşun ertelendiği söyledim; baksak şaşırdık ama hiçbir ders çıkarmadım.",
+        "İşin aslı kimse bizi yemeğe teklif etmediği için hava durumunu kavurduk."
+      ],
+      "correctIndex": 1,
+      "explanation": "Bu javobda o‘zlashtirma gap («ertelendiğini söyledi»), noreal shart («baksaydık şaşırmazdık») va yumshoq taklif («Bana kalırsa ... öneride bulunup ortak karar alalım») grammatik va pragmatik jihatdan mukammal uyg‘unlashgan.",
+      "explanationRu": "В этом ответе безупречно соединены косвенная речь («ertelendiğini söyledi»), нереальное условие («baksaydık şaşırmazdık») и конструктивное предложение («öneride bulunup ortak karar alalım»).",
+      "explanations": [
+        "Vahima qilish va g‘azab bilan reaksiya bildirish konstruktiv B1 yechim uslubiga zid.",
+        "To‘g‘ri! Barcha uchta B1 grammatik bo‘g‘ini (sabab, shart, taklif) benuqson qo‘llangan.",
+        "«ertelendiği söyledim» (-ni tushgan va shaxs xato) hamda «baksak şaşırdık» zamon muvofiqligini buzadi.",
+        "Bu variantda «teklif» va «kavurduk» soxta ekvivalent xatolari bor."
+      ]
+    },
+    {
+      "id": "q_tr_b1_28_m2",
+      "skillDomain": "grammar",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Hikoya qilish, sabab izohlash va hamkorlik iboralarini ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте выражения повествования, объяснения причин и сотрудничества с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "derken",
+          "right": "shunday qilib turganda, birdan"
+        },
+        {
+          "id": "p2",
+          "left": "işin aslı",
+          "right": "gapning po‘stkallasi, aslida"
+        },
+        {
+          "id": "p3",
+          "left": "el ele vermek",
+          "right": "qo‘lni qo‘lga bermoq, birlashib harakat qilmoq"
+        },
+        {
+          "id": "p4",
+          "left": "son tahlilde",
+          "right": "yakuniy tahlilda, pirovardida"
+        }
+      ],
+      "explanation": "derken = shunday qilib turganda / birdan, işin aslı = aslida / gapning po‘stkallasi, el ele vermek = birlashib harakat qilmoq, son tahlilde = yakuniy tahlilda.",
+      "explanationRu": "derken — и тут вдруг, işin aslı — по правде говоря / суть дела, el ele vermek — объединить усилия, son tahlilde — в конечном счёте."
+    },
+    {
+      "id": "q_tr_b1_28_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Hikâye zamoni (-yorduk), ravishdosh (-ınca), o‘zlashtirma gap (-acağını bildirdi) va zarurat (-malıyız) bitta murakkab B1 gapida QAYSI variantda xatosiz birlashtirilgan?",
+      "textRu": "В каком варианте безошибочно соединены время Hikâye (-yorduk), деепричастие (-ınca), косвенная речь (-acağını bildirdi) и долженствование (-malıyız)?",
+      "options": [
+        "İstasyonda bekliyorduk derken görevli trenin yirmi dakika gecikeceğini bildirdi; bunu duyunca rahatladık ve bir dahaki sefere bekleme süresini dikkate almalıyız diye düşündük.",
+        "İstasyonda bekliyorduk derken görevli trenin yirmi dakika gecikecek bildirdi; bunu duyarak rahatlayacağız ve bekleme süresi dikkate almalıydım.",
+        "İstasyonda bekledik derken görevli treni yirmi dakika gecikmeyeceği bildirdim; bunu duysaydık rahatlamıştık.",
+        "İstasyonda bekliyoruz derken görevli trenin geciktiğine bildirdi; bunu duyunca paniklemek zorunda kalacağız."
+      ],
+      "correctIndex": 0,
+      "explanation": "Birinchi variantda fon harakati («bekliyorduk»), o‘zlashtirma gap («gecikeceğini bildirdi»), payt ravishdoshi («duyunca») va kelajak taklifi («dikkate almalıyız») grammatik hamda uslubiy jihatdan 100% to‘g‘ri.",
+      "explanationRu": "В первом варианте идеально согласованы фон («bekliyorduk»), косвенная речь («gecikeceğini bildirdi»), деепричастие («duyunca») и предложение («dikkate almalıyız»).",
+      "explanations": [
+        "To‘g‘ri! Barcha to‘rtta B1 grammatik elementi bitta tabiiy va ravon gapda uyg‘unlashgan.",
+        "«gecikecek bildirdi» (egalik + tushum qo‘shimchasi yo‘q) va «bekleme süresi dikkate almalıydım» shaxs hamda kelishik xatosiga ega.",
+        "«gecikmeyeceği bildirdim» da tushum kelishigi tushgan va egasi (görevli vs bildirdim) mos emas.",
+        "«geciktiğine bildirdi» da jo‘nalish emas, tushum kelishigi («geciktiğini») kerak va zamonlar nomuvofiq."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_28_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Yakuniy tahlilda bu kichik noqulaylikdan saboq oldik; nazarimda, jamoa rahbarlari xavfsizlik qoidalarini e’tiborga olib, har bir taklifni asoslab berishi kerak» gapining eng aniq turkcha tarjimasi qaysi?",
+    "textRu": "Закрепление: выберите наиболее точный турецкий перевод фразы «В конечном счёте мы извлекли урок из этой небольшой неприятности; по-моему, руководители команд должны учитывать правила безопасности и обосновывать каждое предложение»:",
+    "options": [
+      "Son tahlilde bu küçük aksilikten ders çıkardık; kanımca ekip liderleri güvenlik kurallarını dikkate alıp her öneriyi gerekçelendirmelidir.",
+      "Başlangıçta bu küçük aksilikten panikledik; açıkçası ekip liderleri güvenlik kurallarını unutup her öneriyi reddetmelidir.",
+      "Son tahlilde bu küçük aksilikten zarar çıkardık; kanımca ekip liderleri güvenlik kurallarını kavurup her öneriyi iptal etmelidir.",
+      "Bu arada bu küçük aksilikten ibret almadık; bana kalırsa kimse sorumluluk üstlenmemelidir."
+    ],
+    "correctIndex": 0,
+    "explanation": "«Yakuniy tahlilda» = «Son tahlilde», «saboq oldik» = «ders çıkardık», «nazarimda» = «kanımca», «e’tiborga olib» = «dikkate alıp», «asoslab berishi kerak» = «gerekçelendirmelidir».",
+    "explanationRu": "«Son tahlilde» (в конечном счёте), «ders çıkardık» (извлекли урок), «kanımca» (по моему убеждению), «dikkate alıp» (учитывая), «gerekçelendirmelidir» (должны обосновывать).",
+    "explanations": [
+      "To‘g‘ri! Barcha B1 integrativ kalit iboralari va grammatik shakllari aniq mos kelgan.",
+      "«panikledik», «unutup», «reddetmelidir» matn ma’nosiga butunlay zid.",
+      "«zarar çıkardık» va «kavurup» (qovurib!) noto‘g‘ri so‘z tanlovlaridir.",
+      "«ibret almadık» va «üstlenmemelidir» teskari inkor ma’nosini beradi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "soğukkanlı",
+      "turkishMeaningUz": "bosiq, vazmin, inqirozda o‘zini yo‘qotmaydigan (ijobiy sifat)",
+      "turkishMeaningRu": "хладнокровный, выдержанный (положительное качество)",
+      "uzbekLookalike": "sovuqqon",
+      "uzbekMeaning": "loqayd, befarq, rahmsiz (TR: ilgisiz / kayıtsız / umursamaz)",
+      "exampleTr": "Rehberimiz kriz anında soğukkanlı davranarak tüm yolcuları sakinleştirdi."
+    },
+    {
+      "turkish": "yararlı",
+      "turkishMeaningUz": "foydali, nafli",
+      "turkishMeaningRu": "полезный",
+      "uzbekLookalike": "yara / yarador (TR: yaralı)",
+      "uzbekMeaning": "jarohat, yarador (TR: yara / yaralı)",
+      "exampleTr": "Bu geziden çıkardığımız dersler bir dahaki sefere bizim için çok yararlı olacak."
+    },
+    {
+      "turkish": "teklif",
+      "turkishMeaningUz": "g‘oya, loyiha yoki yechim taklifi",
+      "turkishMeaningRu": "предложение (идея, инициатива)",
+      "uzbekLookalike": "taklif (mehmonga)",
+      "uzbekMeaning": "mehmonga yoki bayramga chaqirish (TR: davet)",
+      "exampleTr": "Toplantıda yeni bir rota teklif ettik, akşam da rehberimizi çaya davet ettik."
+    },
+    {
+      "turkish": "kavramak",
+      "turkishMeaningUz": "chuqur anglamoq, tushunib yetmoq",
+      "turkishMeaningRu": "глубоко понимать, постигать",
+      "uzbekLookalike": "qovurmoq",
+      "uzbekMeaning": "yog‘da pishirmoq (TR: kavurmak)",
+      "exampleTr": "Olayı baştan sona dinleyince planlı hareket etmenin değerini iyice kavradık."
+    }
+  ],
+  "coversAuditGaps": [
+    "B1 integrative grammar synthesis combining Hikâye/Rivayet compound tenses, verbals (sıfat-fiil, zarf-fiil, isim-fiil), reflexive/reciprocal voices, dolaylı anlatım, conditionals (-sa/-saydı), and modals (-malı/-malıydı/-mış olmalı)",
+    "Three-stage intermediate communicative task execution: chronological event narration (olay örgüsü), causal justification (gerekçelendirme), and constructive proposal-making (öneride bulunmak & uzlaşma)",
+    "Uzbek-Turkish semantic-shift and minimal-pair contrastive mastery (soğukkanlı, yararlı/yaralı, teklif/davet, kavramak/kavurmak)"
+  ],
+  "culturalNoteUz": "Kapadokyadagi havo sharlari parvozlari har tong Fuqaro aviatsiyasi xavfsizlik xizmati tomonidan shamol tezligiga qarab tasdiqlanadi. Ob-havo sababli parvoz bekor qilinsa, mahalliy aholi va gidlar sayyohlarga issiq choy va vodiy manzarasini taklif qilib iliq mehmondo‘stlik ko‘rsatishadi. Turk madaniyatida kutilmagan noqulaylikda bosiqlik («soğukkanlılık») va umumiy murosa («uzlaşma») katta hurmatga sazovor fazilat hisoblanadi.",
+  "culturalNoteRu": "Полёты воздушных шаров в Каппадокии каждое утро утверждаются службой гражданской авиации по показателям ветра. Если взлёт отменяют из-за погоды, местные жители и гиды стараются компенсировать ожидание тёплым гостеприимством и чаем на видовых террасах. В турецкой культуре выдержка («soğukkanlılık») и стремление к компромиссу («uzlaşma») в сложных ситуациях вызывают большое уважение.",
+  "reviewStatus": "published"
+}

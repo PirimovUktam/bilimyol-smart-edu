@@ -25,7 +25,11 @@ import { resolveNextLearningLesson, resolveRoadmapNodeLessonId } from '@/app/rou
 import { ENGLISH_ALL_FLASHCARD_ENTRIES } from '@/data/datasources/english/flashcards';
 import { ENGLISH_CEFR_LEVELS } from '@/data/datasources/english/curriculum';
 import { PHYSICS_ALL_FLASHCARD_ENTRIES } from '@/data/datasources/physicsFlashcards';
-import { TURKISH_ALL_FLASHCARD_ENTRIES } from '@/data/datasources/turkishFlashcards';
+import type { TurkishFlashcardEntry } from '@/data/datasources/turkishFlashcards';
+import {
+  inferTurkishCefrLevelFromLessonId,
+  loadTurkishFlashcardsForLevels,
+} from '@/data/datasources/turkishLazy';
 import { supabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepository';
 import type { LessonFlashcard } from '@/domain/entities/Lesson';
 import type { LearningPathNode } from '@/domain/entities/LearningPathNode';
@@ -35,6 +39,7 @@ import { foundationLessons, hasStartedCourse, pendingFoundationLesson } from '@/
 import { AdaptiveCycleEngine } from '@/domain/personalization/AdaptiveCycleEngine';
 import { RecommendationEngine } from '@/domain/personalization/RecommendationEngine';
 import { AdaptiveCyclePanel } from '@/features/adaptive/AdaptiveCyclePanel';
+import { StudentGroupAssignments } from '@/features/assignments/StudentGroupAssignments';
 import { FlashcardDeck } from '@/features/lesson/FlashcardDeck';
 import { StudyPlanPreview } from '@/features/onboarding/StudyPlanPreview';
 import { useStudyPlan } from '@/features/onboarding/useStudyPlan';
@@ -71,6 +76,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
   const practiceRequest = useRef(0);
   const [lockedNoticeNodeId, setLockedNoticeNodeId] = useState<string | null>(null);
   const [showSrsHub, setShowSrsHub] = useState(false);
+  const [turkishFlashcardEntries, setTurkishFlashcardEntries] = useState<TurkishFlashcardEntry[]>([]);
   const [srsHubSession, setSrsHubSession] = useState<{
     cards: LessonFlashcard[];
     startEmpty: boolean;
@@ -122,12 +128,43 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     [supportsSrsHub, courseId, profile?.flashcardSrsByCourse],
   );
 
+  const unlockedTurkishLevelKey = useMemo(() => {
+    if (!isTurkishCourse) return '';
+    const levels = new Set<CefrLevelId>(['A1']);
+    for (const n of nodes) {
+      if (n.status !== 'locked') {
+        levels.add((n.cefrLevel as CefrLevelId | undefined) ?? inferTurkishCefrLevelFromLessonId(n.targetLessonId));
+      }
+    }
+    for (const id of profile?.completedLessonIds ?? []) {
+      if (id.startsWith('lesson_tr_')) {
+        levels.add(inferTurkishCefrLevelFromLessonId(id));
+      }
+    }
+    return Array.from(levels).sort().join(',');
+  }, [isTurkishCourse, nodes, profile?.completedLessonIds]);
+
+  useEffect(() => {
+    if (!isTurkishCourse || !unlockedTurkishLevelKey) {
+      setTurkishFlashcardEntries([]);
+      return;
+    }
+    let cancelled = false;
+    const levels = unlockedTurkishLevelKey.split(',') as CefrLevelId[];
+    void loadTurkishFlashcardsForLevels(levels).then((loaded) => {
+      if (!cancelled) setTurkishFlashcardEntries(loaded);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [isTurkishCourse, unlockedTurkishLevelKey]);
+
   const unlockedCourseFlashcards = useMemo(() => {
     if (!supportsSrsHub) return [];
     const entries = isPhysicsCourse
       ? PHYSICS_ALL_FLASHCARD_ENTRIES
       : isTurkishCourse
-      ? TURKISH_ALL_FLASHCARD_ENTRIES
+      ? turkishFlashcardEntries
       : ENGLISH_ALL_FLASHCARD_ENTRIES;
     const starterDefaults = isPhysicsCourse
       ? (course?.foundationLessonIds ?? ['lesson_phys_01_01', 'lesson_phys_01_02', 'lesson_phys_01_03'])
@@ -145,7 +182,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
       .filter((entry) => unlockedLessonIds.has(entry.lessonId))
       .map((entry) => entry.card);
     return pool.length > 0 ? pool : entries.map((entry) => entry.card);
-  }, [course?.foundationLessonIds, supportsSrsHub, isPhysicsCourse, isTurkishCourse, nodes, profile?.completedLessonIds]);
+  }, [course?.foundationLessonIds, supportsSrsHub, isPhysicsCourse, isTurkishCourse, turkishFlashcardEntries, nodes, profile?.completedLessonIds]);
 
   const dueCourseFlashcards = useMemo(() => {
     const due = unlockedCourseFlashcards.filter((card) => isFlashcardDue(activeSrsMap[card.id]));
@@ -326,14 +363,14 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
 
           {/* (b) Middle: Title, Can-Do, Description & Progress */}
           <div className="min-w-0 space-y-2">
-            <h3 className="heading break-words text-lg font-extrabold">{localizedNodeTitle}</h3>
+            <h3 className="heading break-words [overflow-wrap:anywhere] text-lg font-extrabold">{localizedNodeTitle}</h3>
             {localizedCanDo && (
-              <p className="text-xs font-semibold text-brand-dark">
+              <p className="break-words [overflow-wrap:anywhere] text-xs font-semibold text-brand-dark">
                 {t('path.canDoLabel')}: {localizedCanDo}
               </p>
             )}
             {localizedNodeDesc && (
-              <p className="text-sm leading-relaxed text-slatefine">{localizedNodeDesc}</p>
+              <p className="break-words [overflow-wrap:anywhere] text-sm leading-relaxed text-slatefine">{localizedNodeDesc}</p>
             )}
             {!node.mastery && (isActive || node.isReinforcement || node.routeStrategy === 'targeted_practice') && (
               <div className="rounded-xl border border-brand/25 bg-sand/70 px-3 py-2 text-xs leading-relaxed text-graphite">
@@ -770,8 +807,8 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
               {isTurkishCourse && (
                 <p className="text-xs font-semibold text-rose-600 dark:text-rose-400">
                   {language === 'ru'
-                    ? 'A1–B2 базовый курс + вводные модули C1–C2 и подготовка к TYS B2–C1 · 7 модулей · Живые диалоги, карусель и студия речи'
-                    : 'A1–B2 asosiy kurs + C1–C2 kirish modullari va TYS B2–C1 tayyorgarlik · 7 modul · Jonli audio, karusel va gapirish studiyasi'}
+                    ? 'CEFR A1–C2 полный курс и подготовка к TYS B2–C1 · 27 модулей · 189 уроков · 3 полных TYS Mock · Живые диалоги, карусель и студия речи'
+                    : 'CEFR A1–C2 to‘liq kurs va TYS B2–C1 tayyorgarlik · 27 modul · 189 dars · 3 ta to‘liq TYS Mock · Jonli audio, karusel va gapirish studiyasi'}
                 </p>
               )}
               <h2 className="heading text-lg font-extrabold">
@@ -846,6 +883,14 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
               {t('path.masteryPolicy', { items: policy.mastery.requiredItems, score: policy.requiredScore })}
             </p>
           )}
+
+          <StudentGroupAssignments
+            courseId={courseId}
+            completedLessonIds={profile?.completedLessonIds ?? []}
+            onOpenAssignment={(assignment) => {
+              if (assignment.lessonId) onStartLesson(assignment.lessonId);
+            }}
+          />
 
           {adaptiveCycle && adaptiveRec && (
             <AdaptiveCyclePanel

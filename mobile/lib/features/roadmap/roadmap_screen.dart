@@ -16,6 +16,9 @@ import '../../core/widgets/friendly_error_state.dart';
 import '../../data/datasources/english/a1_lessons_data.dart';
 import '../../data/datasources/english/a2_lessons_data.dart';
 import '../../data/datasources/english/b1_lessons_data.dart';
+import '../../data/datasources/english/b2_lessons_data.dart';
+import '../../data/datasources/english/c1_lessons_data.dart';
+import '../../data/datasources/english/c2_lessons_data.dart';
 import '../../data/datasources/english/cefr_skeleton_data.dart';
 import '../../data/datasources/physics_curriculum.dart';
 import '../../data/datasources/turkish_curriculum.dart';
@@ -29,6 +32,9 @@ const List<LessonFlashcard> _englishAllFlashcards = [
   ...a1AllFlashcards,
   ...a2AllFlashcards,
   ...b1AllFlashcards,
+  ...b2AllFlashcards,
+  ...c1AllFlashcards,
+  ...c2AllFlashcards,
 ];
 
 final Map<String, String> _englishCardLessonIdMap = _buildCardLessonIdMap();
@@ -67,6 +73,9 @@ Map<String, String> _buildCardLessonIdMap() {
     ...a1LessonsData.values,
     ...a2LessonsData.values,
     ...b1LessonsData.values,
+    ...b2LessonsData.values,
+    ...c1LessonsData.values,
+    ...c2LessonsData.values,
   ]) {
     for (final step in lesson.steps) {
       for (final card in step.flashcards ?? const <LessonFlashcard>[]) {
@@ -272,8 +281,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
     final String msg;
     if (isUpcoming) {
       msg = isRu
-          ? 'Уровень ${level.cefrLevel} появится на следующем этапе (DEFERRED). Пока завершите модули A1–B1.'
-          : '${level.cefrLevel} bosqiçi keyingi bosqiçda (DEFERRED) qöşiladi. Hozirça A1–B1 darslarini yakunlang.';
+          ? 'Уровень ${level.cefrLevel} появится в следующем обновлении.'
+          : '${level.cefrLevel} bosqiçi keyingi yangilanişda qöşiladi.';
     } else {
       final prereqTitles = level.prerequisites
           .map((id) => nodeById[id]?.localizedTitle(lang))
@@ -315,6 +324,13 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
           overflow: isLargeText ? TextOverflow.visible : TextOverflow.ellipsis,
         ),
         actions: [
+          IconButton(
+            key: const Key('open_group_assignments_action'),
+            icon: const Icon(Icons.assignment_outlined),
+            tooltip: s.groupAssignmentsTitle,
+            constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+            onPressed: () => context.push('/assignments'),
+          ),
           IconButton(
             icon: const Icon(Icons.hub_rounded),
             tooltip: s.knowledgeMapTitle,
@@ -986,6 +1002,21 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
             ? 'Поездки и опыт: Present Perfect и Past Simple'
             : 'Sayohat logistikasi: Present Perfect vs Past Simple';
       }
+      if (cefr == 'B2') {
+        return isRu
+            ? 'Собеседование и доказательства опыта'
+            : 'Intervyu dalillari: Third Conditional va Passive';
+      }
+      if (cefr == 'C1') {
+        return isRu
+            ? 'Академический семинар: подтекст и инверсия'
+            : 'Akademik seminar: Yaşirin munosabat va inversiya';
+      }
+      if (cefr == 'C2') {
+        return isRu
+            ? 'Дипломатические переговоры и нюансы смысла'
+            : 'Diplomatik muzokara: Were/Should inversiyasi';
+      }
       return isRu ? 'Первые английские слова' : 'Birinçi inglizça sözlar';
     }
 
@@ -1048,8 +1079,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                   const SizedBox(height: 4),
                   Text(
                     isRu
-                        ? 'Результат диагностики открыл стартовый урок. Уровни B2–C2 ожидаются на следующем этапе (DEFERRED).'
-                        : 'Diagnostika natijasi boşlanğiç darsni tavsiya qildi. B2–C2 bosqiçlari keyingi bosqiçda (DEFERRED) qöşiladi.',
+                        ? 'Результат диагностики рекомендовал стартовый урок. Маршрут CEFR A1–C2 полностью активен.'
+                        : 'Diagnostika natijasi boşlanğiç darsni tavsiya qildi. A1–C2 CEFR yöli töliq faol.',
                     style: AppTypography.ui(fontSize: 11.5, color: c.graphite),
                   ),
                   const SizedBox(height: 10),
@@ -1458,8 +1489,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                           ),
                           AppBadge(
                             text: isRu
-                                ? 'Скоро (DEFERRED)'
-                                : 'Keyingi bosqiç (DEFERRED)',
+                                ? 'В разработке'
+                                : 'Tayyorlanmoqda',
                             variant: AppBadgeVariant.slate,
                           ),
                         ],

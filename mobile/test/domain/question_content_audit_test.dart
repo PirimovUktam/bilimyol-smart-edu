@@ -41,12 +41,16 @@ void main() {
 
     test('verifies all English questions have clean options without spoiler text', () {
       final engQuestions = placementQuestionsData['course_eng_01'] ?? [];
-      expect(engQuestions.length, equals(12));
+      expect(engQuestions.length, equals(24));
 
       var listeningCount = 0;
       for (final q in engQuestions) {
         expect(q.isPlacement, isTrue, reason: '${q.id} must have isPlacement=true');
-        expect({'A1', 'A2', 'B1'}, contains(q.cefrLevel), reason: '${q.id} cefrLevel must be A1..B1');
+        expect(
+          {'A1', 'A2', 'B1', 'B2', 'C1', 'C2'},
+          contains(q.cefrLevel),
+          reason: '${q.id} cefrLevel must be A1..C2',
+        );
         expect(q.text.contains('Audio context:'), isFalse, reason: '${q.id} must not leak inline audio script');
         expect((q.textRu ?? '').trim().isNotEmpty, isTrue, reason: '${q.id} missing textRu');
         expect((q.explanationRu ?? '').trim().isNotEmpty, isTrue, reason: '${q.id} missing explanationRu');
@@ -71,7 +75,7 @@ void main() {
           }
         }
       }
-      expect(listeningCount, equals(3));
+      expect(listeningCount, equals(6));
     });
 
     test('verifies all interactive questions in seed lessons have clean options', () {

@@ -1,7 +1,9 @@
 {
   "id": "computer_m04",
   "title": "Fayllar va papkalar bilan ishlash",
+  "titleRu": "Работа с файлами и папками",
   "description": "File Explorerda fayllarni yaratish, izlash, tartiblash, tiklash va zaxiralashni o‘rganing.",
+  "descriptionRu": "Научитесь создавать, искать, упорядочивать, восстанавливать и резервировать файлы в File Explorer.",
   "lessons": [
     {
       "title": "Fayl va papka nima?",
@@ -24,19 +26,22 @@
           "term": "Fayl",
           "meaning": "Nom bilan saqlangan hujjat, rasm yoki boshqa ma’lumot.",
           "en": "File",
-          "ru": "Файл"
+          "ru": "Файл",
+          "meaningRu": "Документ, изображение или другие данные, сохранённые под определённым именем."
         },
         {
           "term": "Papka",
           "meaning": "Fayl va ichki papkalarni tartib bilan saqlash joyi.",
           "en": "Folder",
-          "ru": "Папка"
+          "ru": "Папка",
+          "meaningRu": "Контейнер для упорядоченного хранения файлов и вложенных папок."
         },
         {
           "term": "Yo‘l",
           "meaning": "Fayl yoki papkagacha boradigan papkalar ketma-ketligi.",
           "en": "Path",
-          "ru": "Путь"
+          "ru": "Путь",
+          "meaningRu": "Последовательность папок, ведущая к конкретному файлу или папке."
         }
       ],
       "demonstration": [
@@ -44,19 +49,25 @@
           "action": "Saqlangan hujjatni toping",
           "detail": "File Explorerda Documents papkasini oching; kerakli nomni qidiring.",
           "en": "Documents",
-          "ru": "Документы"
+          "ru": "Документы",
+          "actionRu": "Найдите сохранённый документ",
+          "detailRu": "Откройте папку Documents в File Explorer и найдите нужное имя файла."
         },
         {
           "action": "Joylashuvni o‘qing",
           "detail": "Manzil satrida joriy papkalar yo‘lini ko‘ring.",
           "en": "Address bar",
-          "ru": "Адресная строка"
+          "ru": "Адресная строка",
+          "actionRu": "Прочитайте путь расположения",
+          "detailRu": "Посмотрите в адресной строке текущий путь папок."
         },
         {
           "action": "Tuzilma yarating",
           "detail": "Masalan, Documents > Maktab > Fan nomi. Faylga mazmunini bildiradigan nom bering.",
           "en": "New folder",
-          "ru": "Создать папку"
+          "ru": "Создать папку",
+          "actionRu": "Создайте структуру папок",
+          "detailRu": "Например: Documents > Maktab > Название предмета. Давайте файлу имя, отражающее его содержание."
         }
       ],
       "visual": {
@@ -68,7 +79,15 @@
           "Tarix",
           "topshiriq.docx"
         ],
-        "caption": "Joylashuv yo‘li faylni qayerdan topishni ko‘rsatadi."
+        "caption": "Joylashuv yo‘li faylni qayerdan topishni ko‘rsatadi.",
+        "titleRu": "Папка внутри папки, а внутри — файл",
+        "labelsRu": [
+          "Документы (Documents)",
+          "Папка Maktab",
+          "Папка Tarix",
+          "Файл topshiriq.docx"
+        ],
+        "captionRu": "Путь расположения показывает, где именно искать файл."
       },
       "activity": {
         "kind": "files",
@@ -79,7 +98,15 @@
           "Faylni mos mavzu papkasiga joylashtiring.",
           "Yo‘lni qayta ochib fayl topilganini tasdiqlang."
         ],
-        "task": "‘Tarix loyihasi’ uchun Maktab > Tarix papkasini tuzing va topshiriq.docx faylini shu yerga joylang."
+        "task": "‘Tarix loyihasi’ uchun Maktab > Tarix papkasini tuzing va topshiriq.docx faylini shu yerga joylang.",
+        "goalRu": "Поместите файл в осмысленное место и прочитайте путь к папке.",
+        "instructionsRu": [
+          "Рассмотрите учебные файлы и папки.",
+          "Отделите файлы от папок.",
+          "Поместите файл в подходящую тематическую папку.",
+          "Снова откройте путь и убедитесь, что файл находится."
+        ],
+        "taskRu": "Для проекта «Tarix loyihasi» создайте путь Maktab > Tarix и поместите туда файл topshiriq.docx."
       },
       "examples": [
         "Maktab fanlari bo‘yicha ‘Maktab > Matematika’ va ‘Maktab > Tarix’ papkalari ajratiladi.",
@@ -95,6 +122,16 @@
         "criteria": [
           "Papka va fayl farqi aniq.",
           "Yo‘l mantiqiy va nomlar mazmunli."
+        ],
+        "instructionsRu": [
+          "Выберите одну учебную или домашнюю задачу.",
+          "Спланируйте путь папок глубиной не более трёх уровней.",
+          "Придумайте точное имя для файла, который будет храниться внутри.",
+          "Если работаете с реальным файлом, убедитесь, что у него есть копия."
+        ],
+        "criteriaRu": [
+          "Разница между папкой и файлом показана чётко.",
+          "Путь логичен, а названия осмысленны."
         ]
       },
       "quiz": [
@@ -113,6 +150,19 @@
             "Bu jismoniy qurilma emas.",
             "Internet manzili URL orqali yoziladi.",
             ".docx kengaytmali nom hujjat fayliga ishora qiladi."
+          ],
+          "promptRu": "Что обозначает запись «Tarix_topshiriq.docx»?",
+          "optionsRu": [
+            "Все файлы внутри папки",
+            "Внутреннюю деталь компьютера",
+            "Интернет-адрес",
+            "Файл документа с именем"
+          ],
+          "explanationsRu": [
+            "Папка может содержать много файлов, но здесь указано имя одного файла.",
+            "Это не физическое устройство.",
+            "Интернет-адрес записывается в виде URL.",
+            "Имя с расширением .docx указывает на файл документа."
           ]
         },
         {
@@ -130,6 +180,19 @@
             "Recycle Bin saqlash uchun doimiy ish joyi emas.",
             "Tarqoq joylashuv fayllarni topishni qiyinlashtiradi.",
             "Nomni o‘chirish joyni anglashga yordam bermaydi."
+          ],
+          "promptRu": "Нужно упорядочить документы по нескольким предметам. Какая структура последовательна?",
+          "optionsRu": [
+            "Maktab > Название предмета > файл задания",
+            "Хранить все файлы в Recycle Bin",
+            "Разбросать каждый файл под разными именами на Desktop",
+            "Стереть названия папок"
+          ],
+          "explanationsRu": [
+            "Общая папка и тематические подпапки облегчают повторный поиск документа.",
+            "Recycle Bin не предназначен для постоянного хранения рабочих файлов.",
+            "Беспорядочное хранение на рабочем столе затрудняет поиск.",
+            "Без понятных названий невозможно сориентироваться."
           ]
         },
         {
@@ -147,6 +210,19 @@
             "Fayl nomi va uning papka yo‘li qayerdan izlashni ko‘rsatadi.",
             "Monitor hajmi fayl joyini belgilamaydi.",
             "Klaviatura rangi joyni bildirmaydi."
+          ],
+          "promptRu": "Вы забыли, в какой папке сохранили файл. Какие сведения помогут его найти?",
+          "optionsRu": [
+            "Кнопки мыши",
+            "Имя файла и путь расположения",
+            "Размер монитора",
+            "Цвет клавиатуры"
+          ],
+          "explanationsRu": [
+            "Кнопки мыши не определяют место сохранения.",
+            "Имя файла и путь к папке подсказывают, где искать документ.",
+            "Размер монитора не связан с расположением файла.",
+            "Цвет клавиатуры не указывает, где сохранён файл."
           ]
         },
         {
@@ -164,6 +240,19 @@
             "Papka fayl nomini o‘chirmaydi.",
             "Nomning to‘liq joylashuvi faylni ajratadi; turli papkalarda bir xil nom ishlatilishi mumkin.",
             "Fayl nomi papka ichida noyob bo‘lishi kerak, butun qurilmada emas."
+          ],
+          "promptRu": "В одной папке есть файл «mavzu.docx», и в другой папке есть файл с таким же именем. Почему это возможно?",
+          "optionsRu": [
+            "Эти два файла обязательно являются одним документом",
+            "Папка автоматически стирает имя файла",
+            "Имена файлов могут повторяться в разных папках",
+            "Windows всегда запрещает одинаковые имена на всём компьютере"
+          ],
+          "explanationsRu": [
+            "Одинаковое имя не означает одинаковое содержимое.",
+            "Папка не удаляет имя файла.",
+            "Файлы различаются полным путём, поэтому в разных папках могут быть одинаковые имена.",
+            "Имя файла должно быть уникальным внутри одной папки, а не на всём устройстве."
           ]
         },
         {
@@ -181,6 +270,19 @@
             "Chop etish printerdan foydalanadi.",
             "Papka va fayl boshqa vazifaga ega.",
             "Yo‘l yuqoridan pastga qarab ichma-ich papkalarni bildiradi."
+          ],
+          "promptRu": "Учитель попросил сохранить файл topshiriq.docx по пути Maktab > Tarix. Что означает этот путь?",
+          "optionsRu": [
+            "Скачать файл из интернета",
+            "Распечатать документ на бумаге",
+            "Превратить название папки в файл",
+            "Сначала открыть папку Maktab, а внутри неё — папку Tarix"
+          ],
+          "explanationsRu": [
+            "Скачивание означает загрузку файла из сети.",
+            "Для печати на бумаге используется принтер.",
+            "Папка и файл выполняют разные функции.",
+            "Путь показывает последовательность вложенных папок сверху вниз."
           ]
         }
       ],
@@ -201,7 +303,34 @@
       "prerequisites": [
         "lesson_computer_03_05"
       ],
-      "nextLessonId": "lesson_computer_04_02"
+      "nextLessonId": "lesson_computer_04_02",
+      "translationSource": "ai",
+      "titleRu": "Что такое файл и папка?",
+      "descriptionRu": "Делайте сохранённую работу легко находимой с помощью понятных имён и структуры папок.",
+      "objectivesRu": [
+        "Различает файл и папку на примерах.",
+        "Определяет имя, тип и расположение файла.",
+        "Планирует простую структуру папок под задачу."
+      ],
+      "introductionRu": "Вы хотите найти задание с прошлой недели, но в папке Downloads скопилось слишком много файлов. Понимание разницы между файлом и папкой помогает не терять важные документы.",
+      "explanationRu": [
+        "Файл — это сохранённые данные, имеющие имя. Файлом может быть документ, фотография, музыка или таблица. Файл узнают по имени и значку, а его тип часто указан в расширении в конце имени.",
+        "Папка — это место для упорядоченного хранения файлов и других папок. Её можно сравнить с разделом на книжной полке. Внутри одной папки можно создавать вложенные папки, но простые и осмысленные названия облегчают поиск.",
+        "Расположение файла показывает, на каком диске и в какой папке он находится, например Documents\\Maktab\\Tarix. Файлы с одинаковыми именами могут храниться в разных папках. Сохранение файла в другом месте меняет его расположение, а не текст внутри."
+      ],
+      "examplesRu": [
+        "Школьные предметы удобно разделить по папкам «Maktab > Matematika» и «Maktab > Tarix».",
+        "Фотографии с телефона лучше сохранять в папку «Rasmlar > Sayohat», а не оставлять в Downloads."
+      ],
+      "summaryRu": [
+        "Файл — это сохранённые данные, а папка служит для группировки файлов.",
+        "Осмысленное имя и понятный путь помогают быстро находить сохранённую работу."
+      ],
+      "commonMistakesRu": [
+        "Называть файл и папку одним и тем же понятием.",
+        "Сохранять все работы вперемешку на Desktop или в Downloads."
+      ],
+      "reminderRu": "На следующем уроке вы научитесь ориентироваться по дискам и папкам в File Explorer."
     },
     {
       "title": "File Explorer bilan tanishish",
@@ -224,19 +353,22 @@
           "term": "File Explorer",
           "meaning": "Windowsda fayl, papka va disklarni ko‘rish hamda boshqarish ilovasi.",
           "en": "File Explorer",
-          "ru": "Проводник"
+          "ru": "Проводник",
+          "meaningRu": "Приложение Windows для просмотра и управления файлами, папками и дисками."
         },
         {
           "term": "Address bar",
           "meaning": "Joriy papka joylashuvi ko‘rsatiladigan satr.",
           "en": "Address bar",
-          "ru": "Адресная строка"
+          "ru": "Адресная строка",
+          "meaningRu": "Строка, отображающая путь к текущей открытой папке."
         },
         {
           "term": "Sort by",
           "meaning": "Ro‘yxatni nom, sana yoki boshqa belgiga qarab tartiblash amali.",
           "en": "Sort by",
-          "ru": "Сортировать"
+          "ru": "Сортировать",
+          "meaningRu": "Команда сортировки списка по имени, дате или другому признаку."
         }
       ],
       "demonstration": [
@@ -244,19 +376,25 @@
           "action": "File Explorerni oching",
           "detail": "Windows+E tugmalarini bosing yoki Taskbardagi papka belgisini tanlang.",
           "en": "File Explorer",
-          "ru": "Проводник"
+          "ru": "Проводник",
+          "actionRu": "Откройте File Explorer",
+          "detailRu": "Нажмите Windows+E или выберите значок папки на Taskbar."
         },
         {
           "action": "Papka yo‘lini tekshiring",
           "detail": "Manzil satrida Desktop, Documents yoki Downloads kabi joyni ko‘ring.",
           "en": "Address bar",
-          "ru": "Адресная строка"
+          "ru": "Адресная строка",
+          "actionRu": "Проверьте путь к папке",
+          "detailRu": "Посмотрите в адресной строке текущий раздел — например, Desktop, Documents или Downloads."
         },
         {
           "action": "Faylni qidiring",
           "detail": "Search maydoniga nomning bir qismini kiriting; natija joylashuvini tekshirib oching.",
           "en": "Search",
-          "ru": "Поиск"
+          "ru": "Поиск",
+          "actionRu": "Найдите файл через поиск",
+          "detailRu": "Введите часть имени в поле Search; перед открытием проверьте расположение найденного файла."
         }
       ],
       "visual": {
@@ -269,7 +407,16 @@
           "Fayllar ro‘yxati",
           "View / Sort"
         ],
-        "caption": "Manzil satri joyni, ro‘yxat esa shu joydagi fayllarni ko‘rsatadi."
+        "caption": "Manzil satri joyni, ro‘yxat esa shu joydagi fayllarni ko‘rsatadi.",
+        "titleRu": "Окно File Explorer",
+        "labelsRu": [
+          "Панель навигации",
+          "Адресная строка",
+          "Поиск",
+          "Список файлов",
+          "Вид / Сортировка (View / Sort)"
+        ],
+        "captionRu": "Адресная строка показывает текущее место, а список — файлы внутри него."
       },
       "activity": {
         "kind": "files",
@@ -280,7 +427,15 @@
           "Qidiruvda berilgan nomni yozing.",
           "Natija nomi va joylashuvini tekshiring; Reset bilan yana mashq qiling."
         ],
-        "task": "‘Jadval_may.xlsx’ nomli faylni topib, qaysi papkada ekanini qayd eting."
+        "task": "‘Jadval_may.xlsx’ nomli faylni topib, qaysi papkada ekanini qayd eting.",
+        "goalRu": "Найдите учебный файл через поиск и определите путь к нему.",
+        "instructionsRu": [
+          "Откройте симулятор File Explorer.",
+          "Перейдите в папку Documents или Downloads.",
+          "Введите заданное имя в поле поиска.",
+          "Проверьте имя и расположение результата; используйте Reset для повторной тренировки."
+        ],
+        "taskRu": "Найдите файл с именем «Jadval_may.xlsx» и отметьте, в какой папке он расположен."
       },
       "examples": [
         "Downloads ichida o‘rnatish fayllari, hujjatlar va rasmlar aralashib ketgan bo‘lsa, qidiruv va Details ko‘rinishidan foydalaning.",
@@ -296,6 +451,16 @@
         "criteria": [
           "File Explorer to‘g‘ri ochilgan.",
           "Fayl nomi va yo‘li aniqlangan."
+        ],
+        "instructionsRu": [
+          "Откройте File Explorer сочетанием Windows+E.",
+          "Найдите разделы Documents, Downloads и Desktop.",
+          "Выполните поиск одного файла по полному или частичному имени.",
+          "Запишите путь к папке из результатов поиска."
+        ],
+        "criteriaRu": [
+          "File Explorer открыт корректно.",
+          "Имя файла и путь к нему определены верно."
         ]
       },
       "quiz": [
@@ -314,6 +479,19 @@
             "Ctrl+S saqlaydi.",
             "Alt+Tab oynalarni almashtiradi.",
             "Windows+L qurilmani qulflaydi."
+          ],
+          "promptRu": "Какое сочетание клавиш открывает File Explorer?",
+          "optionsRu": [
+            "Сочетание Windows+E",
+            "Сочетание Ctrl+S",
+            "Сочетание Alt+Tab",
+            "Сочетание Windows+L"
+          ],
+          "explanationsRu": [
+            "Windows+E открывает File Explorer.",
+            "Ctrl+S сохраняет текущий документ.",
+            "Alt+Tab переключает открытые окна.",
+            "Windows+L блокирует компьютер."
           ]
         },
         {
@@ -331,6 +509,19 @@
             "Bir xil nomli fayllar bo‘lishi mumkin, shuning uchun joy va nomni tasdiqlang.",
             "Oyna rangi joylashuvni ko‘rsatmaydi.",
             "Klaviatura tili faylni tanlamaydi."
+          ],
+          "promptRu": "Поиск в поле Search выдал несколько подходящих файлов. Что нужно проверить дальше?",
+          "optionsRu": [
+            "Звук монитора",
+            "Имя файла и его расположение",
+            "Только цвет окна",
+            "Язык клавиатуры"
+          ],
+          "explanationsRu": [
+            "Монитор не влияет на выбор нужного файла.",
+            "Файлов с одинаковым именем может быть несколько, поэтому важно проверить папку и имя.",
+            "Цвет окна не показывает место хранения файла.",
+            "Язык клавиатуры не определяет нужный файл."
           ]
         },
         {
@@ -348,6 +539,19 @@
             "Recycle Bin o‘chirilgan fayllar joyi.",
             "Details ko‘rinishi ro‘yxat ustunlarida fayl haqidagi ma’lumotni ko‘rsatadi.",
             "Katta ikonlar faylni ko‘rsatadi, ammo ustun ma’lumotlari kamroq."
+          ],
+          "promptRu": "Какой режим отображения помогает сравнить имя, тип и дату изменения файлов?",
+          "optionsRu": [
+            "Фоновое изображение Desktop",
+            "Корзина (Recycle Bin)",
+            "Таблица (Details)",
+            "Только крупные значки"
+          ],
+          "explanationsRu": [
+            "Обои рабочего стола не отображают список файлов.",
+            "Recycle Bin — это место для удалённых файлов.",
+            "Режим Details показывает свойства файлов в удобных столбцах таблицы.",
+            "Крупные значки показывают миниатюры, но дают меньше табличных сведений."
           ]
         },
         {
@@ -365,6 +569,19 @@
             "Qidiruv yoki yuklash holati emas.",
             "Printer navbatiga aloqasi yo‘q.",
             "Manzil satri joriy papka yo‘lini ko‘rsatadi."
+          ],
+          "promptRu": "В адресной строке отображается Documents > Maktab. Что это означает?",
+          "optionsRu": [
+            "Windows выключает компьютер",
+            "Файл загружается из интернета",
+            "Открыта очередь печати принтера",
+            "Сейчас открыта папка Maktab внутри папки Documents"
+          ],
+          "explanationsRu": [
+            "Это не связано с выключением компьютера.",
+            "Адресная строка не показывает процесс загрузки из сети.",
+            "К очереди печати это не относится.",
+            "Адресная строка показывает путь к текущей открытой папке."
           ]
         },
         {
@@ -382,6 +599,19 @@
             "Nom o‘zgartirish topishni qiyinlashtiradi.",
             "Desktopni yopish aloqasiz.",
             "Natijalarni o‘chirish kerakli faylni yo‘qotishi mumkin."
+          ],
+          "promptRu": "Нужно найти задание, которое вы изменяли вчера. Какое действие поможет?",
+          "optionsRu": [
+            "Сортировка по Date modified (дате изменения)",
+            "Случайное переименование файла",
+            "Закрытие Desktop",
+            "Удаление всех результатов поиска"
+          ],
+          "explanationsRu": [
+            "Сортировка по дате изменения сразу покажет недавно обновлённые файлы.",
+            "Случайное переименование только затруднит поиск.",
+            "Рабочий стол не закрывается подобным образом и не помогает поиску.",
+            "Удаление результатов может привести к потере нужного файла."
           ]
         }
       ],
@@ -401,7 +631,34 @@
       "prerequisites": [
         "lesson_computer_04_01"
       ],
-      "nextLessonId": "lesson_computer_04_03"
+      "nextLessonId": "lesson_computer_04_03",
+      "translationSource": "ai",
+      "titleRu": "Знакомство с File Explorer",
+      "descriptionRu": "Отработайте работу с адресной строкой, поиском, видами отображения и переходами по папкам в File Explorer.",
+      "objectivesRu": [
+        "Открывает File Explorer и находит путь к папке и поле поиска.",
+        "Ищет файлы по имени или типу.",
+        "Выбирает нужный файл в представлении списка."
+      ],
+      "introductionRu": "Нужно повторно открыть сохранённую таблицу, но вы точно не помните, в какой папке она лежит. File Explorer — главный инструмент для просмотра файлов и папок на компьютере.",
+      "explanationRu": [
+        "File Explorer (Проводник) — файловый менеджер Windows. Он открывается сочетанием Windows+E. Слева обычно расположен быстрый доступ к Home, Desktop, Documents, Downloads и другим разделам; оформление в Windows 10 и 11 немного различается.",
+        "Адресная строка сверху показывает, какая папка открыта сейчас. В поле Search введите имя файла или его часть. В результатах поиска обязательно проверяйте расположение, поскольку на компьютере может быть несколько файлов с одинаковым именем.",
+        "Через меню View можно выбрать отображение Details или Icons. Режим Details позволяет сравнить имя, тип и дату изменения файлов. Через Sort by можно отсортировать список по имени или дате; не трогайте системные файлы — управляйте только своими документами."
+      ],
+      "examplesRu": [
+        "Если в Downloads смешались установщики, документы и картинки, используйте поиск и режим Details.",
+        "Файл, который вы редактировали вчера, легко найти с помощью сортировки по Date modified."
+      ],
+      "summaryRu": [
+        "File Explorer показывает файлы и папки, хранящиеся на дисках компьютера.",
+        "Windows+E открывает Проводник; адресная строка показывает путь, поиск находит по имени, а Details отображает подробности о файлах."
+      ],
+      "commonMistakesRu": [
+        "Открывать первый же файл из результатов Search, не проверив его расположение.",
+        "Путать открытие окна File Explorer с открытием самого файла."
+      ],
+      "reminderRu": "На следующем уроке вы научитесь создавать, переименовывать, перемещать и копировать файлы."
     },
     {
       "title": "Fayl yaratish, nomini o‘zgartirish, ko‘chirish va nusxalash",
@@ -424,19 +681,22 @@
           "term": "Rename",
           "meaning": "Fayl yoki papkaning nomini o‘zgartirish.",
           "en": "Rename",
-          "ru": "Переименовать"
+          "ru": "Переименовать",
+          "meaningRu": "Изменение имени файла или папки."
         },
         {
           "term": "Copy",
           "meaning": "Asl nusxani saqlagan holda yana bir nusxa yaratish.",
           "en": "Copy",
-          "ru": "Копировать"
+          "ru": "Копировать",
+          "meaningRu": "Создание второй копии с сохранением оригинала на прежнем месте."
         },
         {
           "term": "Move",
           "meaning": "Faylni boshqa joyga ko‘chirib, eski joyidan olib tashlash.",
           "en": "Move",
-          "ru": "Переместить"
+          "ru": "Переместить",
+          "meaningRu": "Перенос файла в другую папку с удалением из прежнего места."
         }
       ],
       "demonstration": [
@@ -444,19 +704,25 @@
           "action": "Yangi papka yarating",
           "detail": "File Explorerda joy tanlang, Ctrl+Shift+N bosing va nom bering.",
           "en": "New folder",
-          "ru": "Создать папку"
+          "ru": "Создать папку",
+          "actionRu": "Создайте новую папку",
+          "detailRu": "Выберите место в File Explorer, нажмите Ctrl+Shift+N и введите название."
         },
         {
           "action": "Fayl nomini o‘zgartiring",
           "detail": "Faylni tanlang, F2 bosing, mazmunli nom yozib Enter bosing.",
           "en": "Rename",
-          "ru": "Переименовать"
+          "ru": "Переименовать",
+          "actionRu": "Переименуйте файл",
+          "detailRu": "Выделите файл, нажмите F2, введите понятное имя и нажмите Enter."
         },
         {
           "action": "Nusxa yoki ko‘chirishni tanlang",
           "detail": "Ctrl+C/Ctrl+V nusxa qiladi; Ctrl+X/Ctrl+V faylni boshqa joyga ko‘chiradi.",
           "en": "Copy / Cut",
-          "ru": "Копировать / Вырезать"
+          "ru": "Копировать / Вырезать",
+          "actionRu": "Выберите копирование или перемещение",
+          "detailRu": "Ctrl+C/Ctrl+V создаёт копию; Ctrl+X/Ctrl+V перемещает файл в другое место."
         }
       ],
       "visual": {
@@ -469,7 +735,16 @@
           "Paste",
           "Natija va nomni tekshiring"
         ],
-        "caption": "Copy aslni qoldiradi; Cut va Paste faylni yangi joyga olib o‘tadi."
+        "caption": "Copy aslni qoldiradi; Cut va Paste faylni yangi joyga olib o‘tadi.",
+        "titleRu": "Последовательность работы с файлом",
+        "labelsRu": [
+          "Выберите файл",
+          "Копировать (Copy) или Вырезать (Cut)",
+          "Выберите новую папку",
+          "Вставить (Paste)",
+          "Проверьте результат и имя"
+        ],
+        "captionRu": "Copy оставляет оригинал на месте, а Cut и Paste переносят файл в новую папку."
       },
       "activity": {
         "kind": "files",
@@ -480,7 +755,15 @@
           "Ctrl+C/Ctrl+V bilan nusxa yarating.",
           "Boshqa namuna faylni Ctrl+X/Ctrl+V orqali ko‘chiring; natijani tekshiring."
         ],
-        "task": "‘Maktab > Informatika’ papkasini yarating, dars.txt faylini mavzu.txt deb nomlang va nusxasini Zaxira papkasiga qo‘ying."
+        "task": "‘Maktab > Informatika’ papkasini yarating, dars.txt faylini mavzu.txt deb nomlang va nusxasini Zaxira papkasiga qo‘ying.",
+        "goalRu": "Создайте папку, переименуйте файл, скопируйте и переместите его.",
+        "instructionsRu": [
+          "Создайте новую папку для предмета.",
+          "Дайте учебному файлу осмысленное имя.",
+          "Создайте копию с помощью Ctrl+C/Ctrl+V.",
+          "Переместите другой учебный файл через Ctrl+X/Ctrl+V и проверьте результат."
+        ],
+        "taskRu": "Создайте папку «Maktab > Informatika», переименуйте файл dars.txt в mavzu.txt и поместите его копию в папку Zaxira."
       },
       "examples": [
         "Ustozga yuboriladigan fayl nusxasini yaratib, asl ish nusxasini saqlab qolish mumkin.",
@@ -496,6 +779,16 @@
         "criteria": [
           "Papka va fayl nomi mazmunli.",
           "Copy asl faylni qoldirgan, Move esa joyni o‘zgartirgan."
+        ],
+        "instructionsRu": [
+          "Создайте одну учебную папку.",
+          "Дайте учебному файлу осмысленное имя.",
+          "Скопируйте файл в отдельную папку Zaxira.",
+          "Сравните расположение копии и перемещённого файла."
+        ],
+        "criteriaRu": [
+          "Имена папки и файла осмысленны.",
+          "Copy оставил исходный файл на месте, а Move изменил его расположение."
         ]
       },
       "quiz": [
@@ -514,6 +807,19 @@
             "Copy va Paste ikkinchi nusxani yaratadi, asl fayl joyida qoladi.",
             "Ctrl+X ko‘chirish uchun asl faylni olib ketadi.",
             "F2 nomlaydi, o‘chirish esa nusxa yaratmaydi."
+          ],
+          "promptRu": "Нужно создать резервную копию файла, сохранив оригинал на прежнем месте. Какие действия подходят?",
+          "optionsRu": [
+            "Alt+Tab, затем Windows+L",
+            "Ctrl+C, затем Ctrl+V в новом месте",
+            "Ctrl+X, затем Recycle Bin",
+            "F2, затем удаление"
+          ],
+          "explanationsRu": [
+            "Переключение окон и блокировка не копируют файлы.",
+            "Copy (Ctrl+C) и Paste (Ctrl+V) создают вторую копию, оставляя оригинал на месте.",
+            "Ctrl+X вырезает исходный файл для переноса.",
+            "F2 переименовывает, а удаление не создаёт копию."
           ]
         },
         {
@@ -531,6 +837,19 @@
             "Windows+E Explorer ochadi, Caps Lock esa harf holati.",
             "Cut va Paste tanlangan faylni yangi joyga olib o‘tadi.",
             "Copy aslni ham qoldiradi."
+          ],
+          "promptRu": "Нужно перенести файл в другую папку, убрав его из прежней. Какая комбинация правильная?",
+          "optionsRu": [
+            "Ctrl+S, затем Shift",
+            "Windows+E, затем Caps Lock",
+            "Ctrl+X, затем Ctrl+V в новой папке",
+            "Ctrl+C, затем не открывать документ"
+          ],
+          "explanationsRu": [
+            "Ctrl+S сохраняет документ, а не переносит файл.",
+            "Windows+E открывает Проводник, а Caps Lock переключает регистр.",
+            "Cut (Ctrl+X) и Paste (Ctrl+V) переносят выбранный файл в новую папку.",
+            "Copy оставляет оригинал в старой папке."
           ]
         },
         {
@@ -548,6 +867,19 @@
             "Oynalar orasida almashadi.",
             "Qurilmani qulflaydi.",
             "File Explorerda Ctrl+Shift+N yangi papka yaratadi."
+          ],
+          "promptRu": "Какое сочетание клавиш создаёт новую папку?",
+          "optionsRu": [
+            "Сочетание Ctrl+Alt+Delete",
+            "Сочетание Alt+Tab",
+            "Сочетание Windows+L",
+            "Сочетание Ctrl+Shift+N"
+          ],
+          "explanationsRu": [
+            "Эта комбинация открывает экран параметров безопасности.",
+            "Переключает открытые окна.",
+            "Блокирует устройство.",
+            "В File Explorer сочетание Ctrl+Shift+N создаёт новую папку."
           ]
         },
         {
@@ -565,6 +897,19 @@
             "Ctrl+V clipboarddagi nusxani qo‘yadi.",
             "Delete faylni o‘chirishi mumkin.",
             "Monitor nom tahririni boshqarmaydi."
+          ],
+          "promptRu": "Нужно дать файлу более понятное имя. Какие действия подходят?",
+          "optionsRu": [
+            "Выделить файл, нажать F2, ввести новое имя и Enter",
+            "Выделить файл и нажать Ctrl+V",
+            "Нажать Delete и ввести имя",
+            "Перезагрузить монитор"
+          ],
+          "explanationsRu": [
+            "Клавиша F2 переводит имя выделенного файла в режим редактирования.",
+            "Ctrl+V вставляет содержимое буфера обмена.",
+            "Delete удаляет файл.",
+            "Монитор не отвечает за переименование файлов."
           ]
         },
         {
@@ -582,6 +927,19 @@
             "Replace mavjud faylni almashtirishi mumkin, Keep both nusxaga boshqa nom beradi.",
             "Har doim almashtirish oldingi ishni yo‘qotishi mumkin.",
             "Elektrni uzish xavfsiz emas."
+          ],
+          "promptRu": "При вставке (Paste) появилось сообщение, что файл с таким именем уже существует. Что делать?",
+          "optionsRu": [
+            "Случайно изменить расширение",
+            "Прочитать варианты и разобраться, что делают Keep both и Replace",
+            "Всегда нажимать Replace",
+            "Закрыть окно и отключить питание"
+          ],
+          "explanationsRu": [
+            "Случайное изменение расширения может сделать файл нечитаемым.",
+            "Replace заменяет существующий файл, а Keep both сохраняет копию под другим именем.",
+            "Бездумная замена может уничтожить прежнюю работу.",
+            "Отключать питание небезопасно."
           ]
         }
       ],
@@ -602,7 +960,34 @@
       "prerequisites": [
         "lesson_computer_04_02"
       ],
-      "nextLessonId": "lesson_computer_04_04"
+      "nextLessonId": "lesson_computer_04_04",
+      "translationSource": "ai",
+      "titleRu": "Создание, переименование, перемещение и копирование файлов",
+      "descriptionRu": "Храните файлы в порядке, переносите их в нужные папки и создавайте копии.",
+      "objectivesRu": [
+        "Создаёт новую папку и учебный текстовый файл.",
+        "Переименовывает файл в соответствии с задачей.",
+        "Различает операции перемещения и копирования файла."
+      ],
+      "introductionRu": "Вы начали новый проект, но файл без понятного имени потом будет трудно найти. Осмысленное название и подходящая папка сразу наводят порядок в работе.",
+      "explanationRu": [
+        "Выберите нужное место в File Explorer. Создать папку можно в Windows 11 через New > Folder (Создать > Папку), в Windows 10 через Home > New folder (Главная > Создать папку) либо правым щелчком на свободном месте: New > Folder. Сочетание Ctrl+Shift+N также создаёт новую папку. Названия кнопок в окне зависят от версии и вида интерфейса.",
+        "Выделите файл или папку, нажмите F2, введите новое имя и нажмите Enter. Добавляйте в название полезные ориентиры — например, предмет, тему и дату. Если расширения файлов отображаются, не изменяйте случайно окончание вроде .docx.",
+        "Для копирования нажмите Ctrl+C, затем в новой папке Ctrl+V — исходный файл останется на месте. Для перемещения используйте Ctrl+X, затем Ctrl+V — исходный файл перенесётся в новое место. Если в папке уже есть файл с таким же именем, внимательно прочитайте варианты Replace или Keep both."
+      ],
+      "examplesRu": [
+        "Можно создать копию файла для отправки учителю, а исходный рабочий вариант оставить у себя.",
+        "В конце года удобно перенести документы в папку «2026 > 1-chorak»."
+      ],
+      "summaryRu": [
+        "Клавиша F2 переименовывает выделенный файл, а Ctrl+Shift+N создаёт новую папку.",
+        "Ctrl+C/Ctrl+V используется для копирования, а Ctrl+X/Ctrl+V — для перемещения."
+      ],
+      "commonMistakesRu": [
+        "Путать Copy и Cut.",
+        "Нажимать Replace, не прочитав предупреждение, и случайно перезаписывать прежний файл."
+      ],
+      "reminderRu": "На следующем уроке вы научитесь восстанавливать удалённые файлы и работать с Recycle Bin."
     },
     {
       "title": "Fayllarni o‘chirish va qayta tiklash",
@@ -625,19 +1010,22 @@
           "term": "Recycle Bin",
           "meaning": "Ko‘p o‘chirilgan mahalliy fayllarni vaqtincha saqlab, qayta tiklashga yordam beradigan joy.",
           "en": "Recycle Bin",
-          "ru": "Корзина"
+          "ru": "Корзина",
+          "meaningRu": "Хранилище, куда временно попадают многие удалённые локальные файлы для возможного восстановления."
         },
         {
           "term": "Restore",
           "meaning": "Tanlangan o‘chirilgan faylni oldingi joyiga qaytarish.",
           "en": "Restore",
-          "ru": "Восстановить"
+          "ru": "Восстановить",
+          "meaningRu": "Возврат выбранного удалённого файла в его прежнюю папку."
         },
         {
           "term": "Permanent delete",
           "meaning": "Oddiy Recycle Bin orqali qaytarib bo‘lmaydigan o‘chirish usuli.",
           "en": "Permanent delete",
-          "ru": "Окончательное удаление"
+          "ru": "Окончательное удаление",
+          "meaningRu": "Способ удаления, при котором файл нельзя вернуть обычным способом через Recycle Bin."
         }
       ],
       "demonstration": [
@@ -645,19 +1033,25 @@
           "action": "O‘chirishdan oldin tanlovni tekshiring",
           "detail": "Fayl nomi va joylashuvini ko‘rib, Delete buyrug‘ini tanlang.",
           "en": "Delete",
-          "ru": "Удалить"
+          "ru": "Удалить",
+          "actionRu": "Проверьте выбор перед удалением",
+          "detailRu": "Убедитесь в имени и расположении файла, затем выберите Delete."
         },
         {
           "action": "Recycle Binni oching",
           "detail": "Ish stolida Recycle Bin belgisini toping; kerak bo‘lsa Start orqali qidiring.",
           "en": "Recycle Bin",
-          "ru": "Корзина"
+          "ru": "Корзина",
+          "actionRu": "Откройте Recycle Bin",
+          "detailRu": "Найдите значок Recycle Bin на рабочем столе или найдите его через Start."
         },
         {
           "action": "Faylni tiklang",
           "detail": "Faylni tanlab Restore bosing, keyin asl papkada borligini tekshiring.",
           "en": "Restore",
-          "ru": "Восстановить"
+          "ru": "Восстановить",
+          "actionRu": "Восстановите файл",
+          "detailRu": "Выделите файл, нажмите Restore, затем убедитесь, что он появился в исходной папке."
         }
       ],
       "visual": {
@@ -670,7 +1064,16 @@
           "Restore",
           "Asl papkada tasdiqlash"
         ],
-        "caption": "Recycle Bin vaqtinchalik yordam beradi; alohida zaxira nusxaning o‘rnini bosmaydi."
+        "caption": "Recycle Bin vaqtinchalik yordam beradi; alohida zaxira nusxaning o‘rnini bosmaydi.",
+        "titleRu": "От удаления к восстановлению",
+        "labelsRu": [
+          "Проверка файла",
+          "Удалить (Delete)",
+          "Корзина (Recycle Bin)",
+          "Восстановить (Restore)",
+          "Подтверждение в исходной папке"
+        ],
+        "captionRu": "Recycle Bin помогает лишь временно и не заменяет отдельную резервную копию."
       },
       "activity": {
         "kind": "files",
@@ -681,7 +1084,15 @@
           "Restore tanlang.",
           "Asl papkani qayta ochib fayl qaytganini tasdiqlang; xato bo‘lsa Reset bosing."
         ],
-        "task": "hisobot.docx faylini Recycle Bin ichiga o‘tkazing va Maktab papkasiga qaytaring."
+        "task": "hisobot.docx faylini Recycle Bin ichiga o‘tkazing va Maktab papkasiga qaytaring.",
+        "goalRu": "Удалите учебный файл в безопасном симуляторе и восстановите его.",
+        "instructionsRu": [
+          "Выберите учебный файл в виртуальной папке.",
+          "Нажмите Delete и перейдите в Recycle Bin.",
+          "Выберите Restore.",
+          "Снова откройте исходную папку и убедитесь, что файл вернулся; при ошибке нажмите Reset."
+        ],
+        "taskRu": "Переместите файл hisobot.docx в Recycle Bin, а затем восстановите его обратно в папку Maktab."
       },
       "examples": [
         "Downloads ichidagi keraksiz o‘rnatish faylini o‘chirganda avval nomini tekshiring.",
@@ -696,6 +1107,15 @@
         "criteria": [
           "To‘g‘ri fayl o‘chirilgan va Restore qilingan.",
           "Recycle Bin doimiy zaxira emasligi tushuntirilgan."
+        ],
+        "instructionsRu": [
+          "В симуляторе удалите один учебный файл командой Delete.",
+          "Выполните Restore через Recycle Bin.",
+          "Запишите по памятке, в каких случаях файл может не попасть в Recycle Bin."
+        ],
+        "criteriaRu": [
+          "Удалён и восстановлен правильный файл.",
+          "Объяснено, почему Recycle Bin не является постоянным резервным хранилищем."
         ]
       },
       "quiz": [
@@ -714,6 +1134,19 @@
             "Sound sozlamasi audio qurilmalar uchun.",
             "Ko‘p mahalliy fayllar Recycle Bin ichida vaqtincha turadi.",
             "Windows Update tizimni yangilaydi."
+          ],
+          "promptRu": "Вы случайно удалили файл командой Delete. Куда заглянете в первую очередь?",
+          "optionsRu": [
+            "Диспетчер задач (Task Manager)",
+            "Настройки звука (Sound)",
+            "Корзина (Recycle Bin)",
+            "Центр обновления Windows (Windows Update)"
+          ],
+          "explanationsRu": [
+            "Task Manager показывает запущенные процессы и программы.",
+            "Раздел Sound предназначен для аудиоустройств.",
+            "Большинство удалённых локальных файлов временно хранится в Recycle Bin.",
+            "Windows Update устанавливает обновления системы."
           ]
         },
         {
@@ -731,6 +1164,19 @@
             "Yana Delete qilish tiklamaydi.",
             "Kengaytma fayl turini o‘zgartirib yuborishi mumkin.",
             "Restore faylni odatda oldingi papkasiga qaytaradi."
+          ],
+          "promptRu": "Вы нашли нужный файл внутри Recycle Bin. Как его вернуть?",
+          "optionsRu": [
+            "Очистить Recycle Bin",
+            "Снова нажать Delete на файле",
+            "Изменить расширение файла",
+            "Выделить файл и выбрать Restore"
+          ],
+          "explanationsRu": [
+            "Очистка окончательно удалит файлы из корзины.",
+            "Повторное удаление не вернёт файл.",
+            "Изменение расширения может испортить тип файла.",
+            "Команда Restore обычно возвращает файл в исходную папку."
           ]
         },
         {
@@ -748,6 +1194,19 @@
             "Fayl yo‘qolishi mavjud bo‘lmaganini isbotlamaydi.",
             "Qayta o‘rnatish keskin va ma’lumotni xavfga qo‘yadi.",
             "Boshqa papkalarni o‘chirish muammoni kuchaytiradi."
+          ],
+          "promptRu": "Файла нет в Recycle Bin. Какой вывод осторожный и правильный?",
+          "optionsRu": [
+            "Из-за места хранения или способа удаления файл мог миновать корзину; проверьте другие резервные копии",
+            "Файла никогда не существовало",
+            "Нужно немедленно переустановить Windows",
+            "Попробовать удалить остальные папки"
+          ],
+          "explanationsRu": [
+            "Удаление с внешних или сетевых дисков либо окончательное удаление обходят корзину.",
+            "Отсутствие файла в корзине не означает, что его не было.",
+            "Переустановка системы — резкий шаг, угрожающий оставшимся данным.",
+            "Удаление других папок лишь усугубит проблему."
           ]
         },
         {
@@ -765,6 +1224,19 @@
             "Bo‘shatish tiklash imkonini kamaytiradi, avval kerakli fayllarni qaytaring yoki saqlang.",
             "Monitor amali Bin tarkibiga ta’sir qilmaydi.",
             "Bir xil nomlar chalkashlik tug‘diradi."
+          ],
+          "promptRu": "Что важно сделать перед очисткой Recycle Bin?",
+          "optionsRu": [
+            "Сменить язык клавиатуры",
+            "Проверить, нет ли там файлов, которые нужно восстановить",
+            "Выключить монитор",
+            "Дать всем файлам одинаковые имена"
+          ],
+          "explanationsRu": [
+            "Смена языка не восстанавливает файлы.",
+            "После очистки вернуть файлы сложно, поэтому сначала восстановите или сохраните нужные.",
+            "Выключение монитора не влияет на содержимое корзины.",
+            "Одинаковые имена только внесут путаницу."
           ]
         },
         {
@@ -782,6 +1254,19 @@
             "Nomni eslash faylni qaytarmaydi.",
             "Alohida zaxira nusxasi Recycle Bin bo‘shatilgan yoki qurilma shikastlangan holatda yordam beradi.",
             "Desktopda saqlash alohida zaxira nusxasi bo‘lmaydi."
+          ],
+          "promptRu": "Какая привычка самая надёжная для важного проекта?",
+          "optionsRu": [
+            "Регулярно очищать Recycle Bin и не делать копий",
+            "Просто запомнить имя файла",
+            "Помимо Recycle Bin хранить отдельную резервную копию",
+            "Держать файл только на Desktop"
+          ],
+          "explanationsRu": [
+            "Очистка без резервных копий лишает возможности восстановить работу.",
+            "Память об имени не вернёт потерянный файл.",
+            "Отдельная резервная копия спасёт данные, даже если корзина очищена или устройство сломалось.",
+            "Хранение на Desktop — это не отдельная резервная копия."
           ]
         }
       ],
@@ -803,7 +1288,34 @@
       "prerequisites": [
         "lesson_computer_04_03"
       ],
-      "nextLessonId": "lesson_computer_04_05"
+      "nextLessonId": "lesson_computer_04_05",
+      "translationSource": "ai",
+      "titleRu": "Удаление и восстановление файлов",
+      "descriptionRu": "Проверяйте ненужные файлы перед удалением и тренируйтесь восстанавливать их через Recycle Bin.",
+      "objectivesRu": [
+        "Проверяет имя и расположение файла перед удалением.",
+        "Восстанавливает файл из Recycle Bin на прежнее место.",
+        "Объясняет, как окончательное удаление влияет на возможность восстановления."
+      ],
+      "introductionRu": "Вы случайно удалили важный файл проекта. Важно знать, когда Recycle Bin сможет выручить, а когда на него нельзя полагаться.",
+      "explanationRu": [
+        "Большинство локальных файлов, удалённых обычной командой Delete, попадают в Recycle Bin (Корзину) в Windows 11 и Windows 10. Перед удалением проверьте имя файла и папку, в которой он находится. Если файл слишком большой, лежит на внешнем носителе или в сетевой папке, удаление может работать иначе.",
+        "Для восстановления откройте Recycle Bin, выберите нужный файл и нажмите Restore. Обычно файл возвращается в прежнюю папку; если исходная папка удалена или недоступна, восстановление может не сработать. После восстановления проверьте файл в File Explorer.",
+        "После очистки Recycle Bin вернуть файл обычной командой Restore нельзя. Новичкам стоит избегать способов окончательного удаления вроде Shift+Delete. Для важной работы Recycle Bin не заменяет резервную копию — нужна отдельная копия."
+      ],
+      "examplesRu": [
+        "Перед удалением ненужного установщика из Downloads обязательно проверьте его имя.",
+        "Перед очисткой Recycle Bin скопируйте важные документы в отдельное надёжное место."
+      ],
+      "summaryRu": [
+        "Многие удалённые файлы можно восстановить через Recycle Bin, но не все диски и способы удаления работают одинаково.",
+        "Перед очисткой корзины восстановите нужные файлы, а важные работы храните в отдельной резервной копии."
+      ],
+      "commonMistakesRu": [
+        "Думать, что файл из Recycle Bin вернётся в любых обстоятельствах.",
+        "Не проверять после Restore, действительно ли файл появился в исходной папке."
+      ],
+      "reminderRu": "На следующем уроке вы изучите расширения файлов, ZIP-архивы, USB-флешки и резервные копии."
     },
     {
       "title": "File extensions, ZIP, USB flash drive va zaxira nusxalar",
@@ -826,19 +1338,22 @@
           "term": "File extension",
           "meaning": "Fayl nomi oxiridagi, uning turini ko‘rsatadigan qo‘shimcha.",
           "en": "File extension",
-          "ru": "Расширение файла"
+          "ru": "Расширение файла",
+          "meaningRu": "Окончание в имени файла, указывающее на его формат и тип."
         },
         {
           "term": "ZIP archive",
           "meaning": "Fayl va papkalarni bitta siqilgan arxivga jamlaydigan format.",
           "en": "ZIP archive",
-          "ru": "ZIP-архив"
+          "ru": "ZIP-архив",
+          "meaningRu": "Формат, объединяющий файлы и папки в один сжатый архив."
         },
         {
           "term": "Backup",
           "meaning": "Asl nusxa yo‘qolsa tiklash uchun alohida saqlangan nusxa.",
           "en": "Backup",
-          "ru": "Резервная копия"
+          "ru": "Резервная копия",
+          "meaningRu": "Отдельно сохранённая копия для восстановления данных при потере оригинала."
         }
       ],
       "demonstration": [
@@ -846,19 +1361,25 @@
           "action": "Kengaytmani ko‘rsating",
           "detail": "Windows 11: View > Show > File name extensions. Windows 10: View tab > File name extensions.",
           "en": "File name extensions",
-          "ru": "Расширения имён файлов"
+          "ru": "Расширения имён файлов",
+          "actionRu": "Включите отображение расширений",
+          "detailRu": "Windows 11: View > Show > File name extensions. Windows 10: вкладка View > File name extensions."
         },
         {
           "action": "ZIP arxiv yarating",
           "detail": "Fayl/papkani right-click qiling. Windows 10da Send to > Compressed (zipped) folder; Windows 11 buildiga qarab Compress to ZIP file yoki Show more options ichidagi shu buyruq.",
           "en": "Compress to ZIP file",
-          "ru": "Сжать в ZIP-файл"
+          "ru": "Сжать в ZIP-файл",
+          "actionRu": "Создайте ZIP-архив",
+          "detailRu": "Нажмите правой кнопкой по файлу или папке. В Windows 10 выберите Send to > Compressed (zipped) folder; в Windows 11, в зависимости от сборки, Compress to ZIP file или тот же пункт через Show more options."
         },
         {
           "action": "Fleshkani chiqarishdan oldin tekshiring",
           "detail": "Ko‘chirish tugasin, fayl ochilishini tekshiring, so‘ng taskbardagi Safely Remove Hardware and Eject Media yoki Ejectni tanlang.",
           "en": "Eject",
-          "ru": "Извлечь"
+          "ru": "Извлечь",
+          "actionRu": "Проверьте флешку перед извлечением",
+          "detailRu": "Дождитесь окончания копирования, проверьте открытие файла, затем выберите на Taskbar команду Safely Remove Hardware and Eject Media или Eject."
         }
       ],
       "visual": {
@@ -871,7 +1392,16 @@
           "Nusxani tekshiring",
           "Eject qiling"
         ],
-        "caption": "ZIP siqadi, USB ko‘chma saqlaydi, backup esa alohida tiklash nusxasini beradi."
+        "caption": "ZIP siqadi, USB ko‘chma saqlaydi, backup esa alohida tiklash nusxasini beradi.",
+        "titleRu": "Передача и резервное копирование файлов",
+        "labelsRu": [
+          "Проверьте расширение",
+          "Соберите в ZIP",
+          "Скопируйте на USB",
+          "Проверьте копию",
+          "Выполните Eject"
+        ],
+        "captionRu": "ZIP сжимает и объединяет, USB хранит переносно, а backup даёт независимую копию для восстановления."
       },
       "activity": {
         "kind": "files",
@@ -882,7 +1412,15 @@
           "Virtual USBga nusxa oling va nusxa ochilishini tekshiring.",
           "Ejectni tanlab, mashqni qayta boshlang."
         ],
-        "task": "Hisobot.docx va rasm.png fayllarini topshiriq.zip arxiviga jamlang, zaxirasini USB nusxada tekshiring."
+        "task": "Hisobot.docx va rasm.png fayllarini topshiriq.zip arxiviga jamlang, zaxirasini USB nusxada tekshiring.",
+        "goalRu": "Определите типы учебных файлов, упакуйте их в ZIP и проверьте резервную копию.",
+        "instructionsRu": [
+          "Посмотрите расширения файлов.",
+          "Объедините несколько учебных файлов в ZIP-архив.",
+          "Скопируйте их на виртуальную USB-флешку и проверьте, что копия открывается.",
+          "Выберите Eject и при желании повторите упражнение."
+        ],
+        "taskRu": "Объедините файлы Hisobot.docx и rasm.png в архив topshiriq.zip и проверьте резервную копию на USB."
       },
       "examples": [
         "Elektron pochtaga bir nechta rasm yuborishda ularni ZIP qilish biriktirishni tartibli qilishi mumkin.",
@@ -899,6 +1437,17 @@
           "Kengaytma va fayl turi to‘g‘ri moslangan.",
           "Arxiv yaratilgan va ochilgan.",
           "Nusxa tekshirilgan, USB Eject bilan chiqarilgan."
+        ],
+        "instructionsRu": [
+          "Найдите три разных расширения файлов и запишите их типы.",
+          "Упакуйте два учебных файла в ZIP-архив и распакуйте их командой Extract.",
+          "Проверьте резервную копию важной работы на USB или другом отдельном носителе.",
+          "Найдите команду Eject перед извлечением флешки."
+        ],
+        "criteriaRu": [
+          "Расширения и типы файлов сопоставлены верно.",
+          "Архив создан и успешно распакован.",
+          "Копия проверена, а USB-накопитель извлечён через Eject."
         ]
       },
       "quiz": [
@@ -917,6 +1466,19 @@
             "Monitor kengaytma bilan bog‘liq emas.",
             "Kengaytma maxfiy parol emas.",
             "Kengaytma Windowsga fayl turini aniqlashda yordam beradi."
+          ],
+          "promptRu": "Что обозначает часть .docx в имени файла «hisobot.docx»?",
+          "optionsRu": [
+            "Путь к папке",
+            "На каком мониторе открыт файл",
+            "Пароль компьютера",
+            "Расширение файла и тип документа"
+          ],
+          "explanationsRu": [
+            "Путь к папке показывает место хранения, а не расширение.",
+            "Монитор не связан с расширением файла.",
+            "Расширение не является секретным паролем.",
+            "Расширение помогает Windows определить тип файла и подходящую программу."
           ]
         },
         {
@@ -934,6 +1496,19 @@
             "Arxivlash faylni o‘chirish degani emas.",
             "ZIP arxiv antivirus emas.",
             "Arxiv ichidagi tarkib va oddiy papka boshqaruvi farq qiladi."
+          ],
+          "promptRu": "Вы упаковали несколько файлов в ZIP. Какое утверждение верно?",
+          "optionsRu": [
+            "Файлы объединяются в один архив; это не означает автоматической защиты паролем",
+            "Все исходные файлы удаляются",
+            "ZIP всегда проверяет файлы на вирусы",
+            "ZIP-архив работает точно так же, как обычная папка"
+          ],
+          "explanationsRu": [
+            "ZIP объединяет и сжимает файлы, но сам по себе не добавляет пароль и антивирусную защиту.",
+            "Архивирование не удаляет исходные файлы.",
+            "ZIP-архив не является антивирусом.",
+            "Работа с содержимым архива и обычной папкой различается."
           ]
         },
         {
@@ -951,6 +1526,19 @@
             "Nusxani tasdiqlash ma’lumot ko‘chganini, Eject esa qurilmani uzishga tayyorligini tekshiradi.",
             "Yozish tugamagan bo‘lsa fayl buzilishi mumkin.",
             "Asl nusxani o‘chirish zaxirasiz qoldiradi."
+          ],
+          "promptRu": "Документ скопирован на флешку. Что нужно сделать перед её извлечением?",
+          "optionsRu": [
+            "Выключить компьютер, не проверяя файл",
+            "Убедиться, что копия на месте и открывается, затем выбрать Eject",
+            "Сразу выдернуть флешку из разъёма",
+            "Удалить исходный файл с компьютера"
+          ],
+          "explanationsRu": [
+            "Выключение без проверки может скрыть ошибку копирования.",
+            "Проверка подтверждает целостность данных, а Eject безопасно завершает работу с носителем.",
+            "Если запись ещё не завершена, файл может повредиться.",
+            "Удаление оригинала оставит вас без резервной копии."
           ]
         },
         {
@@ -968,6 +1556,19 @@
             "Restore o‘chirilgan faylni qaytaradi.",
             "Windows 11 File Explorerning View > Show ichida file name extensions sozlamasi bo‘lishi mumkin.",
             "Bu Windowsni o‘chiradi."
+          ],
+          "promptRu": "Какой путь в Windows 11 позволяет включить отображение расширений файлов?",
+          "optionsRu": [
+            "Settings > Sound > Output (Параметры > Звук > Вывод)",
+            "Recycle Bin > Restore (Корзина > Восстановить)",
+            "File Explorer > View > Show > File name extensions (Проводник > Вид > Показать > Расширения имён файлов)",
+            "Start > Power > Shut down (Пуск > Питание > Завершение работы)"
+          ],
+          "explanationsRu": [
+            "Настройки звука не влияют на отображение имён файлов.",
+            "Restore восстанавливает удалённые файлы.",
+            "В File Explorer Windows 11 параметр File name extensions находится в меню View > Show.",
+            "Эта команда выключает компьютер."
           ]
         },
         {
@@ -985,6 +1586,19 @@
             "Backup nusxa saqlashga xizmat qiladi.",
             "Cloud papkada ham fayl ko‘rish mumkin.",
             "Sinxronlash ko‘pincha holatni yangilaydi; mustaqil backup tarixiy nusxani saqlashi mumkin."
+          ],
+          "promptRu": "Если включена облачная синхронизация (cloud sync), зачем важному документу всё равно может понадобиться backup?",
+          "optionsRu": [
+            "Sync никогда не использует интернет",
+            "Backup лишь переименовывает файл",
+            "В облачной папке нельзя просматривать файлы",
+            "Удаление или ошибочное изменение может синхронизироваться и распространиться на другие копии"
+          ],
+          "explanationsRu": [
+            "Синхронизация обычно работает именно через интернет или сеть.",
+            "Backup предназначен для сохранения копий данных.",
+            "Файлы в облачной папке можно просматривать.",
+            "Синхронизация обновляет состояние везде, а независимый backup сохраняет отдельную копию для восстановления."
           ]
         }
       ],
@@ -1006,7 +1620,34 @@
       "prerequisites": [
         "lesson_computer_04_04"
       ],
-      "nextLessonId": "lesson_computer_05_01"
+      "nextLessonId": "lesson_computer_05_01",
+      "translationSource": "ai",
+      "titleRu": "Расширения файлов, ZIP, USB-флешка и резервные копии",
+      "descriptionRu": "Научитесь распознавать тип файла, создавать архивы, безопасно извлекать флешку и делать резервные копии.",
+      "objectivesRu": [
+        "Соотносит распространённые расширения файлов с их типами.",
+        "Объясняет последовательность упаковки файлов в ZIP-архив и их распаковки.",
+        "Выбирает безопасное извлечение USB-накопителя после копирования и хранение отдельной резервной копии."
+      ],
+      "introductionRu": "Учитель попросил отправить несколько фотографий одним архивом, а важные документы вы хотите скопировать на флешку. Проверка типа файла и сохранности копии помогает не потерять данные.",
+      "explanationRu": [
+        "Расширение — это обозначение типа в конце имени файла: .docx — документ, .xlsx — таблица, .pdf — документ для удобного обмена, .jpg или .png — изображение, .zip — архив. Показать расширения в Windows 11 можно в File Explorer через View > Show > File name extensions, а в Windows 10 — на вкладке View > File name extensions.",
+        "ZIP объединяет несколько файлов или папок в один архив и часто уменьшает их размер. При этом ZIP сам по себе не означает защиту паролем. В Windows 11 (в зависимости от сборки) нажмите правой кнопкой > Compress to ZIP file либо Show more options > Send to > Compressed (zipped) folder; в Windows 10 обычно выбирают Send to > Compressed (zipped) folder. Для распаковки используйте Extract all или Extract.",
+        "USB-флешка — внешний носитель, а резервная копия (backup) — отдельный экземпляр данных. Убедитесь, что копирование завершилось, нужные файлы скопированы и открываются. Безопаснее извлекать флешку через значок Safely Remove Hardware and Eject Media на Taskbar или команду Eject. Облачная синхронизация (cloud sync) может распространять ошибки и удаления на все устройства, поэтому sync не всегда равноценен независимому backup."
+      ],
+      "examplesRu": [
+        "При отправке нескольких фотографий по электронной почте упаковка в ZIP помогает прикрепить их аккуратно одним файлом.",
+        "Если берёте флешку с документами в дорогу, обязательно храните оригинал ещё в одном месте."
+      ],
+      "summaryRu": [
+        "Расширение показывает тип файла; ZIP объединяет файлы, но не ставит пароль автоматически.",
+        "После копирования на USB проверьте файлы, выполните Eject и храните отдельную резервную копию важных работ."
+      ],
+      "commonMistakesRu": [
+        "Скрывать или случайно менять расширение и путать тип файла.",
+        "Считать ZIP средством защиты безопасности или вынимать флешку до окончания записи."
+      ],
+      "reminderRu": "В следующем модуле вы научитесь безопасно устанавливать, обновлять и удалять программы."
     }
   ]
 }

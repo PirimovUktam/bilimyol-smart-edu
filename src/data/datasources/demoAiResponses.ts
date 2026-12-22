@@ -410,7 +410,7 @@ export function buildEnglishTutorReply(request: AskTutorRequest): AskTutorRespon
     lang,
     request.topic || (lang === 'ru' ? 'Английский язык' : 'Ingliz tili'),
   );
-  const cefrTag = lesson?.cefrLevel ?? question?.cefrLevel ?? 'A1–B1';
+  const cefrTag = lesson?.cefrLevel ?? question?.cefrLevel ?? 'A1–C2';
   const canDo = selectSafeCanDo(lesson, question, lang) || undefined;
   const ruleCue = selectSafeRuleCue(lesson, question, resolvedSkillId, lang) || undefined;
 

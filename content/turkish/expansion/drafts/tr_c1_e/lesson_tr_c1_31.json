@@ -1,0 +1,1694 @@
+{
+  "id": "lesson_tr_c1_31",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "31-qism · Me’morchilik va san’at tarixi kengashi: madaniy meros matnlari tahlili",
+  "title": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+  "titleRu": "Тексты по архитектуре, культурному наследию и истории искусства",
+  "summary": "Klassik va fuqaro me’morchiligi (`külliye`, `kubbe`, `kemer`, `tonoz`, `revak`, `taç kapı`, `payanda`, `kesme taş`, `kâgir`, `mekân kurgusu`, `sivil mimari`), madaniy merosni muhofaza qilish va restavratsiya etikasi (`sit alanı`, `koruma kurulu`, `aslına uygun`, `özgünlük değeri`, `yeniden işlevlendirme`, `iade süreci`) hamda san’at tarixi (`ikonografi`, `çini`, `hat sanatı`, `tezhip`, `minyatür`, `ebru`, `fresk`, `bireşim`) bo‘yicha C1 ilmiy-badiiy o‘qish tahlili.",
+  "summaryRu": "Академическое чтение уровня C1 по классической и гражданской архитектуре (`külliye`, `kubbe`, `kemer`, `tonoz`, `revak`, `taç kapı`, `payanda`, `kesme taş`, `kâgir`, `mekân kurgusu`, `sivil mimari`), охране наследия и этике реставрации (`sit alanı`, `koruma kurulu`, `aslına uygun`, `özgünlük değeri`, `yeniden işlevlendirme`, `iade süreci`), а также истории искусства (`ikonografi`, `çini`, `hat sanatı`, `tezhip`, `minyatür`, `ebru`, `fresk`, `bireşim`).",
+  "canDoUz": "Arxitektura, arxeologiya, restavratsiya va san’at tarixiga oid 450+ so‘zlik C1 akademik hamda badiiy-tahliliy matnlarni chuqur o‘qib, me’moriy makon tuzilishi, ikonografik ramzlar va merosni asrash bahslaridagi yashirin dalillarni ajrata olaman; `kâgir`, `tarihî doku`, `mekân kurgusu`, `yeniden işlevlendirme` va `bireşim` atamalarini TDK imlosida benuqson qo‘llay olaman.",
+  "canDoRu": "Могу на уровне C1 аналитически читать научные и культурологические тексты объёмом 450+ слов по архитектуре, археологии, реставрации и истории искусства, выявлять скрытую аргументацию в дискуссиях о сохранении наследия и безошибочно употреблять термины `kâgir`, `tarihî doku`, `mekân kurgusu`, `yeniden işlevlendirme` и `bireşim` по нормам TDK.",
+  "sceneVisualId": "scene_cultural_festival",
+  "sceneVisualAltUz": "Madaniy meros festivali doirasidagi me’morchilik va san’at tarixi simpoziumida kurator, restavratsiya me’mori, arxeolog va san’atshunos tarixiy binolar loyihalari hamda ko‘rgazma katalogini muhokama qilmoqda.",
+  "sceneVisualAltRu": "На симпозиуме по архитектуре и истории искусства в рамках культурного фестиваля куратор, архитектор-реставратор, археолог и искусствовед обсуждают чертежи исторических сооружений и каталог выставки.",
+  "hookUz": "Tasavvur qiling: tarixiy madrasa hovlisida o‘tayotgan madaniy meros simpoziumida me’morlar, arxeologlar va kuratorlar bahs yuritmoqda. Ular `taç kapı` dan tortib `payanda` va `kâgir` konstruksiyagacha, `sit alanı` himoyasidan tortib `yeniden işlevlendirme` chegaralarigacha so‘z yuritishadi; san’at tarixi matnlarida esa `cephe`, `kemer` va `çini` so‘zlari o‘zbekcha qulog‘imizga tanish eshitilib, nozik ma’no siljishlarini yashiradi! Bugun Defne, Tarık, İpek va Orhan bilan me’morchilik va san’at tarixi matnlarini C1 darajasida tahlil qilamiz.",
+  "hookRu": "Представьте, что вы на симпозиуме по культурному наследию во дворе исторического медресе, где архитекторы, археологи и кураторы спорят о `kâgir`, `payanda`, `sit alanı`, `yeniden işlevlendirme` и `ikonografi`, а знакомые на слух слова `cephe`, `kemer` и `çini` скрывают тонкие терминологические сдвиги. Разберём тексты об архитектуре и искусстве вместе с Дефне, Тарыком, Ипек и Орханом!",
+  "dialogueAudioId": "audio_tr_c1_31",
+  "dialogueLines": [
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kültürel Miras ve Görsel Kültür Sempozyumu'nun bu özel oturumuna hoş geldiniz. Bugün mimari miras metinlerini nasıl eleştirel biçimde okuyacağımızı ve tarihî yapıların çağdaş kentle nasıl diyalog kurduğunu konuşacağız. Tarık Bey, bir restorasyon mimarı olarak klasik Anadolu yapılarının mekân kurgusunda sizi en çok etkileyen ilkeler nelerdir?",
+      "uz": "Madaniy meros va vizual madaniyat simpoziumining ushbu maxsus majlisiga xush kelibsiz. Bugun me’moriy meros matnlarini qanday qilib tanqidiy o‘qishimizni va tarixiy inshootlar zamonaviy shahar bilan qanday muloqot qurishini muhokama qilamiz. Tarık bey, restavratsiya me’mori sifatida klassik Onado‘li inshootlarining makon kompozitsiyasida sizga eng kuchli ta’sir qiladigan tamoyillar qaysilar?",
+      "ru": "Добро пожаловать на специальную сессию Симпозиума по культурному наследию и визуальной культуре. Сегодня мы обсудим критическое чтение текстов об архитектурном наследии и диалог исторических зданий с современным городом. Тарык-бей, какие принципы пространственной композиции классической архитектуры Анатолии впечатляют вас как реставратора больше всего?"
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Teşekkür ederim, Defne Hanım. Klasik bir külliyeyi ya da Selçuklu medresesini incelerken salt süslü bir taç kapıya ya da zarif bir kubbeye bakmak kâfi değildir; asıl ustalık, taşıyıcı sistem ile ölçek ve oran arasındaki kusursuz dengede gizlidir. Kesme taşla örülen kâgir duvarlar, kemerler, tonozlar ve dıştan destek sağlayan payandalar yalnızca yükü dağıtmakla kalmaz; avlu, revak ve şadırvan ekseninde doğal aydınlatmayı ve akustiği de incelikle biçimlendirir.",
+      "uz": "Rahmat, Defne xonim. Klassik kulliya yoki Saljuqiy madrasasini o‘rganar ekanmiz, faqat bezakdor peshtoq yoki nafis gumbazga qarash kifoya emas; asl mahorat ko‘taruvchi konstruksiya tizimi bilan masshtab va mutanosiblik o‘rtasidagi benuqson muvozanatda yashirin. Yo‘nilgan toshdan tiklangan tosh-g‘ishtli devorlar, ravoqlar, qubbalar va tashqaridan tirgak bo‘luvchi kontrforslar nafaqat yukni taqsimlaydi, balki hovli, ayvon va shadirvon o‘qida tabiiy yoritish hamda akustikani ham noziklik bilan shakllantiradi.",
+      "ru": "Благодарю, Дефне-ханым. Изучая классический комплекс кюллие или сельджукское медресе, недостаточно любоваться лишь порталом или куполом; подлинное мастерство скрыто в безупречном балансе несущей системы, масштаба и пропорций. Каменные стены из тёсаного камня, арки, своды и контрфорсы не просто распределяют нагрузку, но и тонко формируют естественное освещение и акустику вдоль оси двора, портиков и шадырвана."
+    },
+    {
+      "speaker": "İpek",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Tarık Bey'in dikkat çektiği bu bütünlük, maalesef günümüzde pek çok sit alanında ciddi bir tahribat baskısıyla yüz yüze. Arkeolojik kazılar bir höyükte yahut antik kentte binlerce yıllık kalıntıyı, yazıtı ve buluntuyu gün ışığına çıkarıyor; ancak kapsamlı bir belgeleme ve envanter çıkarma süreci işletilmezse tarihî doku hızla aşınıyor. Üstelik yalnızca anıtsal yapılar değil, geleneksel mahalleleri biçimlendiren sivil mimari de acilen koruma altına alınmalıdır.",
+      "uz": "Tarık bey e’tibor qaratgan bu yaxlitlik, afsuski, bugungi kunda ko‘plab muhofaza qilinadigan tarixiy hududlarda jiddiy buzilish bosimiga duch kelmoqda. Arxeologik qazishmalar tepalikda yoki antik shaharda ming yillik xaroba, bitik va topilmalarni yuzaga chiqarmoqda; biroq keng qamrovli hujjatlashtirish va inventarizatsiya jarayoni yo‘lga qo‘yilmasa, tarixiy muhit tezda yemirilib boradi. Boz ustiga, nafaqat muhtasham obidalar, balki an’anaviy mahallalarni shakllantiruvchi fuqaro me’morchiligi ham zudlik bilan muhofazaga olinishi kerak.",
+      "ru": "Эта целостность, отмеченная Тарык-беем, к сожалению, сегодня сталкивается с сильным давлением разрушения во многих охранных зонах. Археологические раскопки на курганах и в античных городах открывают тысячелетние руины, надписи и находки; однако без системного документирования и инвентаризации историческая ткань быстро утрачивается. Причём срочной охраны требуют не только монументы, но и гражданская архитектура."
+    },
+    {
+      "speaker": "Orhan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Ben de tartışmaya sanat tarihi ve ikonografi katmanını eklemek isterim. Zira bir yapının cephesindeki taş kabartma, mihrap çevresindeki çini bezeme ya da bir kilise duvarındaki fresk ile mozaik, yalnızca dekoratif bir süsleme sanatı örneği değildir; dönemin dünya görüşünü yansıtan çok katmanlı bir görsel kültür metnidir. Nakkaşların ve zanaatkârların hat sanatı, tezhip, minyatür, ebru ve ahşap oymacılığıyla kurduğu bu bireşim, aslında somut olmayan mirasımızın da canlı belgesidir.",
+      "uz": "Men ham bahsga san’at tarixi va ikonografiya qatlamini qo‘shmoqchiman. Zero bino fasadidagi tosh relyef, mehrob atrofidagi koshin naqsh yoki cherkov devoridagi freska va mozaika shunchaki bezak san’ati namunasi emas; u davr dunyoqarashini aks ettiruvchi ko‘p qatlamli vizual madaniyat matnidir. Naqqoshlar va hunarmand ustalarning xattotlik, tazhib, miniatyura, ebru va yog‘och o‘ymakorligi orqali yaratgan ushbu badiiy sintezi aslida nomoddiy merosimizning ham jonli hujjatidir.",
+      "ru": "Хотел бы добавить к дискуссии измерение истории искусства и иконографии. Каменный рельеф на фасаде, изразцовый декор вокруг михраба или фреска с мозаикой — не просто орнамент; это многослойный текст визуальной культуры, отражающий мировоззрение эпохи. Синтез каллиграфии, тезхиба, миниатюры, эбру и резьбы, созданный мастерами-наккашами, служит живым документом нашего нематериального наследия."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok çarpıcı bir tespit, Orhan Bey. Peki tartışmalı bir konuya geçelim: Son yıllarda tarihî kervansarayların, bedestenlerin ve medreselerin yeniden işlevlendirilmesi sıkça gündeme geliyor. Tarık Bey, sizce bir kültür varlığını çağdaş yaşama katarken aslına uygunluk ilkesi ile özgünlük değeri nerede sınır çizmelidir?",
+      "uz": "Juda ta’sirli kuzatuv, Orhan bey. Xo‘sh, bahsli bir mavzuga o‘taylik: so‘nggi yillarda tarixiy karvonsaroylar, timlar va madrasalarni qayta funksiyalash tez-tez kun tartibiga chiqmoqda. Tarık bey, sizningcha, madaniy yodgorlikni zamonaviy hayotga qo‘shishda asliga moslik tamoyili bilan autentiklik qiymati chegarani qayerda chizishi kerak?",
+      "ru": "Очень точное наблюдение, Орхан-бей. Перейдём к дискуссионной теме: в последние годы часто обсуждается адаптивное повторное использование караван-сараев, бедестенов и медресе. Тарык-бей, где, на ваш взгляд, принцип соответствия оригиналу и ценность подлинности должны проводить границу при включении памятника в современную жизнь?"
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kanımca bu meselede iki aşırı uçtan da kaçınmak gerekir. Bir yapıyı bütünüyle dondurup kamusal hayattan koparmak onu bakımsızlığa terk edebilir; hâlbuki ticari kaygılarla özgün taşıyıcı sisteme betonarme eklemeler yapmak ya da asıl yapı malzemesini uyumsuz kaplamalarla örtmek, restorasyon değil, açık bir tahribattır. Sağlıklı bir yeniden işlevlendirme, geri döndürülebilir müdahalelerle sınırlı kalmalı ve koruma kurulunun bilimsel onayına dayanmalıdır.",
+      "uz": "Fikrimcha, bu masalada ikkala keskin qutbdan ham qochish lozim. Inshootni butunlay muzlatib, jamoat hayotidan uzib qo‘yish uni qarovsizlikka mahkum etishi mumkin; holbuki tijoriy manfaatlar yo‘lida asl ko‘taruvchi tizimga temir-beton qo‘shimchalar kiritish yoki asl qurilish ashyosini nomunosib qoplamalar bilan yopish restavratsiya emas, balki ochiq vayronagarchilikdir. Sog‘lom qayta funksiyalash qaytarib olinadigan aralashuvlar bilan cheklanishi va muhofaza kengashining ilmiy tasdig‘iga tayanishi kerak.",
+      "ru": "Полагаю, здесь нужно избегать обеих крайностей. Полная консервация в отрыве от общественной жизни грозит запустением; однако вмешательство в несущую систему с железобетонными пристройками ради коммерции или сокрытие подлинных материалов — это не реставрация, а прямое разрушение. Грамотное повторное использование должно ограничиваться обратимыми вмешательствами с научного одобрения совета по охране наследия."
+    },
+    {
+      "speaker": "İpek",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ayrıca uluslararası boyutta giderek önem kazanan bir başka cepheyi, yani tarihî eser kaçakçılığıyla mücadeleyi ve iade süreçlerini de göz ardı edemeyiz. Yasa dışı kazılarla yurt dışına çıkarılan bir yazıtın ya da kabartmanın kendi arkeolojik bağlamından koparılması, o eserin bilimsel anlamının yarısını siler. Bu yüzden hem dijital kent arşivleri kurmak hem de dünya mirası sözleşmeleri çerçevesinde hukuki diplomasi yürütmek elzemdir.",
+      "uz": "Bundan tashqari, xalqaro miqyosda tobora muhim ahamiyat kasb etayotgan yana bir yo‘nalishni — tarixiy ashyolar kontrabandasiga qarshi kurash va qaytarish jarayonlarini ham e’tibordan chetda qoldirolmaymiz. Noqonuniy qazishmalar orqali chet elga olib chiqilgan bitik yoki relyefning o‘z arxeologik kontekstidan uzilishi o‘sha asarning ilmiy ma’nosining yarmini o‘chirib tashlaydi. Shu bois ham raqamli shahar arxivlarini yaratish, ham jahon merosi konvensiyalari doirasida huquqiy diplomatiya yuritish nihoyatda zarur.",
+      "ru": "Кроме того, нельзя упускать из виду международное измерение — борьбу с контрабандой древностей и процессы репатриации. Вырванная из археологического контекста надпись или барельеф теряет половину своего научного смысла. Поэтому создание цифровых городских архивов и правовая дипломатия в рамках конвенций Всемирного наследия крайне необходимы."
+    },
+    {
+      "speaker": "Orhan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bu noktada müzelerin ve küratörlerin sorumluluğu da büyük. İyi kurgulanmış bir sergi kataloğu, ziyaretçiye yalnızca eserin yapım yılını ve mimari üslubunu aktarmaz; kompozisyon, perspektif çizimi, ışık-gölge dengesi ve dönemler arası sanat akımları üzerinden bir okuma kılavuzu sunar. Örneğin Osmanlı minyatüründe Batılı anlamda tek kaçışlı perspektif aranmaması gerektiğini bilmeden o sayfayı hakkıyla çözümlemek mümkün değildir.",
+      "uz": "Shu nuqtada muzeylar va kuratorlarning mas’uliyati ham ulkan. Puxta tuzilgan ko‘rgazma katalogi tashrif buyuruvchiga faqat asarning yaratilgan yili va me’moriy uslubini aytib bermaydi; u kompozitsiya, perspektiva chizmasi, yorug‘lik-soya muvozanati va davrlararo san’at oqimlari orqali o‘qish qo‘llanmasini taqdim etadi. Masalan, Usmonli miniatyurasidan G‘arbcha bitta nuqtali perspektiva izlamaslik kerakligini bilmasdan turib, o‘sha sahifani munosib talqin qilib bo‘lmaydi.",
+      "ru": "Здесь велика и ответственность музеев и кураторов. Продуманный каталог выставки сообщает зрителю не только дату и стиль, но и ключ к прочтению композиции, перспективы, светотени и художественных течений. Например, не зная, что в османской миниатюре не следует искать западную линейную перспективу с одной точкой схода, невозможно адекватно прочитать этот лист."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki çağdaş sanat pratikleri ile geleneksel zanaat mirası arasında nasıl bir köprü görüyorsunuz? Kimi eleştirmenler çağdaş müdahalelerin tarihî mekânın ruhunu zedelediğini savunuyor; siz bu eleştiriye katılıyor musunuz?",
+      "uz": "Xo‘sh, zamonaviy san’at amaliyotlari bilan an’anaviy hunarmandchilik merosi o‘rtasida qanday ko‘prik ko‘rasiz? Ayrim tanqidchilar zamonaviy aralashuvlar tarixiy makon ruhiga putur yetkazishini da’vo qiladilar; siz ushbu tanqidga qo‘shilasizmi?",
+      "ru": "А какой мост вы видите между современным искусством и традиционным ремеслом? Некоторые критики утверждают, что современные интервенции нарушают дух исторического пространства; вы согласны с этим?"
+    },
+    {
+      "speaker": "Orhan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bu eleştiriye ihtiyatla yaklaşmak gerekir; her ne kadar hoyratça kurgulanmış yerleştirmeler mekânın dinginliğini bozsa da tarihî bir türbenin ya da eski bir bedestenin akustiğine ve ışık-gölge ritmine saygı duyan nitelikli çağdaş sanat sergileri, geçmiş ile bugün arasında canlı bir diyalog başlatabilir. Oysaki geleneksel vitray, çini ya da taş oymacılığı ustalarının bilgi birikimi genç kuşaklara aktarılmazsa o köprü tek ayaklı kalmaya mahkûmdur.",
+      "uz": "Ushbu tanqidga ehtiyotkorlik bilan yondashish lozim; garchi beparvolik bilan joylashtirilgan installyatsiyalar makon sokinligini buzsa-da, tarixiy maqbara yoki eski timning akustikasi va yorug‘lik-soya ritmini hurmat qiladigan sifatli zamonaviy san’at ko‘rgazmalari o‘tmish bilan bugun o‘rtasida jonli muloqot boshlab berishi mumkin. Vaholanki an’anaviy vitraj, koshin yoki tosh o‘ymakorligi ustalarining bilim xazinasi yosh avlodlarga o‘tkazilmasa, u ko‘prik bir oyoqli bo‘lib qolishga mahkumdir.",
+      "ru": "К такой критике стоит подходить взвешенно: хотя небрежные инсталляции нарушают покой пространства, качественные выставки современного искусства, уважающие акустику и светотень исторического бедестена, запускают живой диалог времён. Однако без передачи мастерства традиционных витражистов, керамистов и резчиков молодому поколению этот мост обречён на неустойчивость."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle, Orhan Bey! Mademki mimari miras yalnızca taş ve harçtan ibaret değil, onu ayakta tutan zanaatkâr emeği ve toplumsal koruma bilinciyle birlikte bir bütündür, o hâlde kent arşivlerini kamuya açmak, koruma eğitimini erken yaşta başlatmak ve aslına uygun onarım ilkelerinden ödün vermemek zorundayız.",
+      "uz": "Albatta, Orhan bey! Modomiki me’moriy meros faqat tosh va qorishmadan iborat emas, balki uni tik tutib turgan hunarmand mehnati va ijtimoiy asrab-avaylash ongi bilan yaxlit butunlik ekan, demak, shahar arxivlarini jamoatchilikka ochish, muhofaza ta’limini erta yoshdan boshlash va asliga mos ta’mirlash tamoyillaridan chekinmaslikka majburmiz.",
+      "ru": "Безусловно, Орхан-бей! Раз архитектурное наследие — это не просто камень и раствор, а единство с трудом ремесленников и общественным сознанием охраны, мы обязаны открывать городские архивы, развивать просвещение с ранних лет и не отступать от принципов аутентичной реставрации."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Taşın mühendisliğinden ikonografik okumaya ve uluslararası koruma hukukuna uzanan bu zengin çerçeve için değerli konuşmacılarımıza teşekkür ediyoruz. Dinleyicilerimizi de sempozyumun sergi kataloğunu incelemeye davet ediyorum.",
+      "uz": "Tosh muhandisligidan tortib ikonografik talqin va xalqaro muhofaza huquqigacha cho‘zilgan ushbu boy tahlil uchun hurmatli ma’ruzachilarimizga minnatdorlik bildiramiz. Tinglovchilarimizni ham simpozium ko‘rgazma katalogi bilan tanishishga taklif etaman.",
+      "ru": "Благодарим уважаемых спикеров за эту богатую панораму — от инженерии камня до иконографического анализа и международного права охраны наследия. Приглашаем слушателей также ознакомиться с каталогом выставки."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_31_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Simpozium davomida Tarık `yeniden işlevlendirme` chegaralari, İpek esa `tarihî eser kaçakçılığı` oqibatlari haqida qaysi aniq xulosalarni bildirdilar?",
+    "textRu": "Какие точные выводы сделали Тарык о границах `yeniden işlevlendirme` и Ипек о последствиях `tarihî eser kaçakçılığı`?",
+    "options": [
+      "Tarık tarixiy inshootlarni jamoat hayotidan butunlay ajratib muzlatib qo‘yishni, İpek esa arxeologik topilmalarni xususiy kolleksiyalarda saqlashni qo‘llab-quvvatladi",
+      "Tarık qayta funksiyalash faqat qaytarib olinadigan aralashuvlar va muhofaza kengashi tasdig‘i bilan cheklanishi shartligini, asl ko‘taruvchi tizimga temir-beton qo‘shish esa vayronagarchilik ekanini ta’kidladi; İpek esa ashyoni o‘z arxeologik kontekstidan uzib chet elga olib chiqish uning ilmiy ma’nosining yarmini o‘chirib tashlashini aytdi",
+      "Tarık tarixiy devorlarni zamonaviy qoplamalar bilan to‘liq yopishni tavsiya qildi; İpek esa faqat muhtasham obidalarni himoya qilib, fuqaro me’morchiligini ro‘yxatdan chiqarishni taklif etdi",
+      "Har ikki mutaxassis ham ko‘rgazma kataloglari va raqamli shahar arxivlari madaniy merosni asrashda ahamiyatini yo‘qotganini qayd etdi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tarık 6-replikada sog‘lom `yeniden işlevlendirme` qaytarib olinadigan aralashuvlar va `koruma kurulu` tasdig‘iga tayanishi kerakligini, betonarme qo‘shimchalar esa `tahribat` ekanini aytadi; İpek esa 7-replikada noqonuniy olib chiqilgan asarning o‘z arxeologik kontekstidan uzilishi uning ilmiy ma’nosining yarmini yo‘qotishini ta’kidlaydi.",
+    "explanationRu": "Тарык настаивает на обратимых вмешательствах с одобрения совета по охране и называет железобетонные пристройки разрушением, а Ипек отмечает, что отрыв артефакта от археологического контекста стирает половину его научного значения.",
+    "explanations": [
+      "Tarık binoni butunlay muzlatishni ham keskin qutb sifatida rad etdi; İpek esa noqonuniy kontrabandaga qarshi kurashni talab qildi.",
+      "To‘g‘ri! Ham Tarıkning restavratsiya etikasi, ham İpekning arxeologik kontekst haqidagi dalili dialogga 100% mos.",
+      "Tarık asl ashyoni nomunosib qoplama bilan yopishni vayronagarchilik deb tanqid qildi; İpek esa `sivil mimari` ham zudlik bilan himoyalanishi shartligini aytdi.",
+      "Aksincha, İpek va Tarık raqamli `kent arşivleri` ni hayotiy zarurat sifatida ta’kidladilar."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Arxitektura & San’at Tarixi · C1",
+      "badgeRu": "Архитектура и история искусства · C1",
+      "title": "Madaniy meros matnlarini o‘qishning uch tahliliy ko‘zoynagi",
+      "titleRu": "Три аналитических уровня чтения текстов о культурном наследии",
+      "turkishText": "taşıyıcı sistem ve mekân kurgusu · koruma kurulu ve özgünlük değeri · ikonografi ve görsel kültür bireşimi",
+      "pronunciation": "[me-KÂN kur-gu-su · öz-gün-LÜK de-ye-ri · i-ko-nog-ra-Fİ · bi-re-ŞİM]",
+      "uzExplanation": "C1 darajadagi me’morchilik va san’at tarixi matnlari uch qatlamni birlashtiradi: 1) **Muhandislik va makon tahlili** (`kubbe`, `kemer`, `tonoz`, `payanda`, `kesme taş`, `kâgir`, `akustik`); 2) **Muhofaza siyosati va restavratsiya etikasi** (`sit alanı`, `tarihî doku`, `belgeleme`, `aslına uygun`, `yeniden işlevlendirme`, `iade süreci`); 3) **San’atshunoslik talqini** (`sanat akımı`, `ikonografi`, `ışık-gölge`, `çini`, `tezhip`, `fresk`, `bireşim`).",
+      "ruExplanation": "Тексты уровня C1 об архитектуре и искусстве объединяют три пласта: 1) **инженерию и пространство** (`kubbe`, `kemer`, `tonoz`, `payanda`, `kesme taş`, `kâgir`); 2) **политику охраны и этику реставрации** (`sit alanı`, `tarihî doku`, `aslına uygun`, `yeniden işlevlendirme`, `iade süreci`); 3) **искусствоведческую интерпретацию** (`ikonografi`, `ışık-gölge`, `çini`, `tezhip`, `fresk`, `bireşim`)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "TDK Uzaytirish Belgisi (`â/î`) & Tavsif Sintaksisi",
+      "badgeRu": "Циркумфлекс TDK (`â/î`) и синтаксис описаний",
+      "title": "San’at tarixi matnlarida `â/î` imlosi va zich sifatdosh zanjirlari",
+      "titleRu": "Правописание `â/î` и плотные причастные цепочки в искусствоведческих текстах",
+      "turkishText": "kâgir yapı · tarihî doku · mekân kurgusu · zanaatkâr · kesme taşla örülmüş revaklı avlu",
+      "pronunciation": "[kâ:-GİR · ta:-ri:-Hİ: · me-KÂ:N · za-na-at-KÂ:R]",
+      "uzExplanation": "Me’morchilik va madaniyat matnlarida TDK ning uzaytirish belgisi (`düzeltme işareti`) ma’no va talaffuzni aniq belgilaydi: `kâgir` (tosh/g‘ishtli bino), `mekân` (makon), `zanaatkâr` (hunarmand usta), `tarihî doku / tarihî eser` (nisbiy sifat — «tarixiy»; *e’tibor bering:* `mimari` atamasi esa TDK lug‘atida belgisiz yoziladi!). Bundan tashqari, turk akademik o‘qish matnlarida bir nechta sifatdosh (`kesme taşla örülüp payandalarla desteklenen kâgir duvarlar`) bitta ot oldida zanjirlanadi.",
+      "ruExplanation": "В искусствоведческих текстах циркумфлекс TDK критически важен: `kâgir`, `mekân`, `zanaatkâr`, `tarihî doku` (относительное прилагательное с `î`; при этом слово `mimari` пишется без циркумфлекса). Для синтаксиса характерны многоступенчатые причастные цепочки перед определяемым именем."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Klassik & Fuqaro Me’morchiligi",
+      "badgeRu": "Классическая и гражданская архитектура",
+      "title": "Kulliya, konstruksiya elementlari va makon mutanosibligi",
+      "titleRu": "Комплекс кюллие, конструктивные элементы и гармония пространства",
+      "turkishText": "külliye · kervansaray · bedesten · medrese · türbe · şadırvan · taç kapı · mihrap · revak · tonoz · payanda · sivil mimari",
+      "pronunciation": "[kül-li-YE · be-des-TEN · şa:-dır-VAN · TAÇ ka-pı · re-VAK · to-NOZ · pa-yan-DA]",
+      "uzExplanation": "• `külliye`: markazda masjid va atrofida `medrese`, kutubxona, shifoxona, hammom, `türbe` ni birlashtiruvchi ijtimoiy majmua. • `bedesten`: qimmatbaho mato va zargarlik buyumlari sotiladigan gumbazli yopiq bozor (tim). • `taç kapı`: ayniqsa Saljuqiy me’morchiligida tosh o‘ymakorligi bilan bezatilgan muhtasham peshtoq. • `revak`: ustun va ravoqlar bilan o‘ralgan usti yopiq hovli ayvoni. • `payanda`: gumbaz va devorning tashqi itarish kuchini tutib turuvchi tirgak (kontrfors).",
+      "ruExplanation": "• `külliye` — социально-архитектурный комплекс вокруг мечети (`medrese`, `türbe`, баня, больница). • `bedesten` — крытый сводчатый рынок ценных товаров. • `taç kapı` — монументальный резной портал. • `revak` — арочная галерея вокруг двора. • `payanda` — контрфорс, удерживающий распор стен и купола."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Arxeologiya, Muhofaza & Bezak San’ati",
+      "badgeRu": "Археология, охрана и декоративное искусство",
+      "title": "Qazishmalardan tortib muzey kuratorligi va bezak san’atigacha",
+      "titleRu": "От археологических раскопок до кураторства и декоративного искусства",
+      "turkishText": "höyük · yazıt · buluntu · envanter · sit alanı · yeniden işlevlendirme · çini · hat sanatı · tezhip · minyatür · ebru · fresk · kabartma · nakkaş",
+      "pronunciation": "[hö-YÜK · ya-ZIT · en-van-TER · tez-HİP · nak-KAŞ · kü-ra-TÖR]",
+      "uzExplanation": "• `höyük`: turli davrlar ustma-ust qatlamlangan qadimiy manzilgoh tepaligi. • `sit alanı`: qonun bilan himoyalangan tarixiy/arxeologik hudud. • `tezhip`: qo‘lyozmalarni tilla suvi va nozik o‘simlik naqshlari bilan bezash; `ebru`: maxsus suv yuzasida bo‘yoqlardan naqsh hosil qilib qog‘ozga o‘tkazish; `fresk`: nam suvoq ustiga ishlangan devoriy surat; `nakkaş`: miniatyura va bezak ustasi; `bireşim`: turli madaniy an’analarning yangi badiiy sintezi.",
+      "ruExplanation": "• `höyük` — многослойный археологический холм (тепе). • `sit alanı` — охраняемая историко-археологическая зона. • `tezhip` — искусство золочения и орнаментации рукописей; `ebru` — рисование на воде; `fresk` — роспись по сырой штукатурке; `nakkaş` — мастер орнамента и миниатюры; `bireşim` — художественный синтез."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Me’moriy Qardoshlik",
+      "badgeRu": "Узбекский ↔ Турецкий · Архитектурные параллели",
+      "title": "Samarqand–Buxoro va Onado‘li me’morchiligi atamalarining qiyosi",
+      "titleRu": "Сопоставление архитектурных терминов Самарканда–Бухары и Анатолии",
+      "turkishText": "taç kapı · revak · kubbe · kemer · bedesten · çini · hat sanatı · payanda · sit alanı · somut olmayan miras",
+      "pronunciation": "Umumiy islomiy-turkiy me’moriy an’ana bor, ammo atamalar qatlamida muhim farqlarga diqqat qiling!",
+      "uzExplanation": "O‘zbek va turk me’moriy lug‘atida ko‘plab umumiy ildizlar (`medrese`, `türbe`, `mihrap`, `minare`, `kervansaray`, `nakkaş`) bor. Biroq C1 matnlarda quyidagi juftliklarni aniq biling: «peshtoq» → `taç kapı`, «ayvon / galereya» → `revak`, «yopiq tim» → `bedesten`, «kontrfors / tirgak» → `payanda`, «yo‘nilgan tosh» → `kesme taş`, «relyef / bo‘rtma» → `kabartma`, «qo‘riqlanadigan tarixiy zona» → `sit alanı`, «nomoddiy meros» → `somut olmayan miras`.",
+      "ruExplanation": "При общности историко-архитектурного фонда (`medrese`, `türbe`, `mihrap`, `kervansaray`) важно помнить точные пары: пештак → `taç kapı`, айван/галерея → `revak`, крытый тим → `bedesten`, контрфорс → `payanda`, барельеф → `kabartma`, охранная зона → `sit alanı`, нематериальное наследие → `somut olmayan miras`.",
+      "wrongUzbekTransfer": "Usta, tarihi medresenin büyük kapısını ve avlu duvarındaki porselen süslemeleri tamir etti. (❌)",
+      "naturalTurkish": "Usta, tarihî medresenin taç kapısını ve avlu revaklarındaki özgün çini bezemeleri aslına uygun biçimde restore etti."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · San’at & Me’morchilik Tuzoqlari!",
+      "badgeRu": "Ложные друзья · Архитектура и искусство!",
+      "title": "çini ≠ chinni piyola (`porselen`)! · cephe = fasad! · kemer = ravoq!",
+      "titleRu": "çini ≠ фарфор (`porselen`)! · cephe = фасад! · kemer = арка!",
+      "turkishText": "İznik çinisi ≠ porselen  |  yapının ana cephesi  |  sivri kemer ve revak",
+      "pronunciation": "[çi-Nİ = koshin plitasi · cep-HE = bino fasadi · ke-MER = ravoq/arka]",
+      "uzExplanation": "1) O‘zbek tilida «chinni» deyilganda odatda choy ichiladigan farfor idish (`porselen`) tushuniladi. Turk san’at tarixida esa `çini` — masjid, saroy va maqbara devorlarini bezaydigan **sirlangan me’moriy koshin** (masalan, `İznik çinisi`, `Kütahya çinisi`)! 2) `cephe` faqat «urush jabhasi» emas, me’morchilik matnlarida doimo **binoning old ko‘rinishi (fasad)** ni bildiradi (`güney cephesi`, `ana cephe`). 3) `kemer` kundalikda «belbog‘», me’morchilikda esa **ravoq / arka** (`sivri kemer`, `yuvarlak kemer`) dir!",
+      "ruExplanation": "1) Узб. «chinni» обычно означает фарфоровую посуду (тур. `porselen`), тогда как турецкое `çini` — это глазурованный архитектурный **изразец** (`İznik çinisi`). 2) `cephe` в архитектуре означает **фасад здания**, а не линию фронта. 3) `kemer` в архитектурных текстах означает **арку** (`sivri kemer`), а не только ремень.",
+      "wrongUzbekTransfer": "Savaş cephesindeki porselen plakalar ve bel kemeri, müzenin envanterine kaydedildi. (❌)",
+      "naturalTurkish": "Yapının ana cephesindeki özgün çini panolar ile giriş kemeri, koruma kurulunun envanterine kaydedildi."
+    }
+  ],
+  "grammarLab": {
+    "title": "Restavratsiya termini derivatsiya zanjiri: iş → işlev → işlevlen → işlevlendir → işlevlendirme",
+    "titleRu": "Словообразовательная цепочка реставрационного термина: iş → işlev → işlevlen → işlevlendir → işlevlendirme",
+    "root": "iş",
+    "rootMeaningUz": "ish, amal, vazifa",
+    "rootMeaningRu": "дело, действие, работа",
+    "harmonyType": "2-way + 4-way + ettirgen çatı (orttirma nisbat)",
+    "chain": [
+      {
+        "suffix": "-lev",
+        "surfaceForm": "işlev",
+        "triggerVowel": "i (ince) → -lev (türetme eki)",
+        "ruleNoteUz": "«İş» o‘zagidan zamonaviy turk ilmiy tilida «funksiya, vazifa» ma’nosini beruvchi `işlev` oti yasaladi.",
+        "ruleNoteRu": "От корня `iş` образуется научный термин `işlev` — «функция».",
+        "meaningUz": "funksiya, vazifa",
+        "meaningRu": "функция"
+      },
+      {
+        "suffix": "-len",
+        "surfaceForm": "işlevlen",
+        "triggerVowel": "e (ince) → -len (isimden fiil yapım eki)",
+        "ruleNoteUz": "Ingichka «e» unlisidan keyin `-len` qo‘shilib «funksiyaga ega bo‘lmoq, vazifa kasb etmoq» fe’lini yasaydi.",
+        "ruleNoteRu": "По мягкой «e» присоединяется `-len`, образуя глагол «обретать функцию».",
+        "meaningUz": "vazifa kasb etmoq",
+        "meaningRu": "приобретать функцию"
+      },
+      {
+        "suffix": "-dir",
+        "surfaceForm": "işlevlendir",
+        "triggerVowel": "e (ince, düz) → -dir (ettirgen / oldurgan çatı)",
+        "ruleNoteUz": "Orttirma nisbat `-dir` fe’lni o‘timli qiladi: «binoga yangi funksiya bermoq, funksiyalashtirmoq».",
+        "ruleNoteRu": "Понудительный залог `-dir` даёт переходное значение «наделять новой функцией».",
+        "meaningUz": "funksiyalashtirmoq",
+        "meaningRu": "наделять функцией"
+      },
+      {
+        "suffix": "-me",
+        "surfaceForm": "işlevlendirme",
+        "triggerVowel": "i (ince) → -me (eylemlik / isim-fiil eki)",
+        "ruleNoteUz": "Harakat nomi `-me` orqali me’morchilikdagi asosiy C1 atama hosil bo‘ladi: `yeniden işlevlendirme` («tarixiy binoni qayta funksiyalash / adaptive reuse»).",
+        "ruleNoteRu": "Аффикс `-me` образует ключевой архитектурный термин `yeniden işlevlendirme` (адаптивное повторное использование).",
+        "meaningUz": "(qayta) funksiyalash",
+        "meaningRu": "(повторное) функциональное приспособление"
+      }
+    ],
+    "challengePromptUz": "«Usmonli davridan qolgan tosh-g‘ishtli inshootning tarixiy muhitga zarar yetkazmasdan asliga mos tarzda ta’mirlanishiga qaror qilindi» gapida TDK imlosi va kolokatsiyaga to‘liq mos uchlikni tanlang:",
+    "challengePromptRu": "Выберите тройку с безупречной орфографией TDK и коллокацией для фразы «Было решено отреставрировать каменное здание османской эпохи в соответствии с оригиналом, не нанося ущерба исторической ткани»:",
+    "challengeStem": "Osmanlı döneminden kalma ___ yapının ___ dokuya zarar verilmeden ___ uygun biçimde onarılması kararlaştırıldı.",
+    "challengeOptions": [
+      "kâgir · tarihî · aslına",
+      "kagir · tarihi · aslına",
+      "kâgir · tarihsel · aslından",
+      "kâğir · tarihî · aslıyla"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "TDK me’yorida «tosh-g‘ishtdan qurilgan» = `kâgir` (yumshoq `g` emas, cho‘ziq `â` bilan!), «tarixiy muhit» = `tarihî doku` (nispet `î`), «asliga mos» iborasi esa jo‘nalish kelishigida `aslına uygun` shaklida qo‘llanadi.",
+    "explanationRu": "По нормам TDK: `kâgir` (с `â` и твёрдым `g`), `tarihî doku` (с `î`) и устойчивое управление дательного падежа `aslına uygun`."
+  },
+  "speaking": {
+    "scenario": "Madaniy meros festivali davra suhbatida tarixiy shahar qiyofasini asrash, qayta funksiyalash va hunarmandchilik an’analari haqida C1 akademik fikr bildirish",
+    "scenarioRu": "Выступление на круглом столе культурного фестиваля о сохранении исторического облика города, адаптивном использовании и ремесленных традициях на уровне C1",
+    "targetPhrase": "Tarihî dokunun özgünlük değerini koruyabilmek için yeniden işlevlendirme projelerinin ticari kaygılardan ziyade belgeleme, koruma bilinci ve aslına uygun onarım ilkeleriyle yürütülmesi şarttır.",
+    "pronunciationGuide": "[ta:-ri:-Hİ: do-ku-nun öz-gün-LÜK de-ye-ri-ni ko-ru-ya-bil-MEK i-çin YE-ni-den iş-lev-len-dir-ME pro-je-le-ri-nin ti-ca:-Rİ: kay-gı-lar-DAN zi-ya:-DE bel-ge-le-ME · ko-ru-MA bi-lin-ci ve as-lı-NA uy-gun o-na-rım il-ke-le-RİY-le yü-rü-tül-me-Sİ ŞART-tır]",
+    "meaningUz": "Tarixiy muhitning autentiklik qiymatini asrab qolish uchun qayta funksiyalash loyihalari tijoriy manfaatlardan ko‘ra hujjatlashtirish, muhofaza ongi va asliga mos ta’mirlash tamoyillari asosida olib borilishi shart.",
+    "meaningRu": "Чтобы сохранить ценность подлинности исторической застройки, проекты повторного использования должны руководствоваться не коммерческими интересами, а документированием, культурой охраны и аутентичной реставрацией.",
+    "roleplayPromptTr": "Şehrinizdeki eski bir kervansarayın veya tarihî bir medresenin çağdaş bir kültür merkezine dönüştürülmesi tartışılıyor. Sizce bu süreçte mimari özgünlük ile kamusal erişim arasındaki denge nasıl kurulmalıdır?",
+    "roleplayPromptUz": "Shahringizdagi qadimiy karvonsaroy yoki tarixiy madrasani zamonaviy madaniyat markaziga aylantirish muhokama qilinmoqda. Sizningcha, bu jarayonda me’moriy autentiklik bilan jamoat uchun ochiqlik o‘rtasidagi muvozanat qanday o‘rnatilishi kerak?",
+    "roleplayPromptRu": "Обсуждается преобразование старинного караван-сарая или медресе в современный культурный центр. Как, по вашему мнению, следует выстроить баланс между архитектурной подлинностью и общественной доступностью?",
+    "modelReplies": [
+      "Kanımca bir kültür varlığını bütünüyle kapalı tutmak yerine kamusal yaşama kazandırmak değerlidir; ancak bunun ön koşulu, yapının kâgir taşıyıcı sistemine ve özgün mekân kurgusuna geri döndürülemez müdahalelerde bulunmamaktır. Avlu ve revaklar sergi, kütüphane ya da geleneksel zanaat atölyeleri için kullanıldığında hem tarihî doku yaşar hem de somut olmayan miras gelecek kuşaklara aktarılır.",
+      "Bu dönüşümde ilk adım, koruma kurulunun denetiminde kapsamlı bir belgeleme ve kent arşivi taraması yapmak olmalıdır. Özellikle kesme taş cephelerdeki kabartmaların, çini bezemelerin ve doğal aydınlatma dengesinin bozulmaması adına yeni işlevin mekânın ölçek ve oranına uyum sağlaması gerekir; aksi hâlde yapılan çalışma restorasyon değil, kalıcı bir tahribata dönüşür."
+    ],
+    "tipsUz": [
+      "`kâgir` [kâ:-GİR], `mekân` [me-KÂN], `zanaatkâr` [za-na-at-KÂR] so‘zlarida `k` tovushini yumshoq va `â` unlisini cho‘zibroq talaffuz qiling; `tarihî` [ta:-ri:-Hİ:] so‘zida esa oxirgi `î` ga urg‘u va cho‘ziqlik bering.",
+      "Arxitektura bahsida qarama-qarshi fikrlarni `her ne kadar ... görünse de`, `kanımca ... bundan ziyade`, `aksi hâlde` kabi bog‘lamalar bilan muvozanatli ifodalang."
+    ],
+    "tipsRu": [
+      "В словах `kâgir` [кя:-ГИР], `mekân` [ме-КЯН], `zanaatkâr` [за-на-ат-КЯР] смягчайте `k` перед долгим `â`, а в `tarihî` выделяйте конечное долгое `î`.",
+      "В академическом споре об архитектуре уравновешивайте позиции конструкциями `her ne kadar ... görünse de`, `kanımca ... bundan ziyade`, `aksi hâlde`."
+    ]
+  },
+  "reading": {
+    "title": "Taşın Belleği: Anadolu Mimarisi, Kültürel Miras Korumacılığı ve Görsel Kültür Bireşimi",
+    "titleRu": "Память камня: архитектура Анатолии, охрана культурного наследия и синтез визуальной культуры",
+    "passageTr": "Anadolu coğrafyası, tarih öncesi dönemlerden antik kentlere, Selçuklu kervansaraylarından klasik Osmanlı külliyelerine uzanan kesintisiz bir mimari bireşimin tanığıdır. Bu çok katmanlı mirası hakkıyla çözümleyebilmek, tek bir yapıyı yalnızca dış cephesinin görkemine ya da bir dönem mimari üslubunun yüzeysel çizgilerine indirgeyerek değerlendirmekten çok daha fazlasını gerektirir. Söz gelimi klasik bir külliye; merkezdeki ibadet mekânının etrafında medrese, kütüphane, darüşşifa, aşevi, türbe, minare ve bedesten gibi kamusal yapıları bir araya getirerek kentin toplumsal ve iktisadi damarlarını şekillendirir. Kesme taşla örülen kâgir duvarlar, kubbenin yanal itkisini dengeleyen kemerler, tonozlar ve dıştan destek sağlayan payandalar, mühendislik aklının estetik sezgiyle nasıl bütünleştiğini gösterir. Üstelik bu taşıyıcı sistem, avlu, revak ve şadırvan dizilimiyle birleştiğinde yalnızca dayanıklı bir örtü değil; doğal aydınlatmanın, ölçek-oran dengesinin ve olağanüstü bir akustiğin yönetildiği canlı bir mekân kurgusu üretir.\n\nNe var ki mimari miras yalnızca anıtsal yapılardan ibaret değildir; bir kentin ruhu çoğu kez geleneksel sokak örüntüsünü oluşturan sivil mimari örneklerinde, ahşap cumbalı konaklarda ve küçük mahalle çeşmelerinde nefes alır. Arkeolojik kazıların bir höyükte ya da antik kentte ortaya çıkardığı her kalıntı, yazıt ve buluntu, geçmiş uygarlıkların gündelik yaşamına ışık tutan eşsiz birer belgedir. Hâlbuki hızlı kentleşme baskısı, spekülatif yapılaşma ve denetimsiz turizm, bugün pek çok sit alanındaki tarihî dokuyu geri dönülmez bir tahribat eşiğine sürüklemektedir. Buna ek olarak yasa dışı kazılarla beslenen tarihî eser kaçakçılığı, kültür varlıklarını kendi coğrafi ve tarihsel bağlamından kopararak bilimsel bellekte onarılması güç boşluklar açmakta; bu nedenle uluslararası iade süreçleri, titiz bir envanter çıkarma çalışması ve halka açık dijital kent arşivleriyle desteklenmek zorundadır.\n\nKoruma kuramında son yılların en hararetli tartışmalarından biri de tarihî yapıların yeniden işlevlendirilmesi çevresinde dönmektedir. Bir bedestenin, kervansarayın veya eski bir sanayi yapısının çağdaş yaşamın ihtiyaçlarına uyarlanması, yapıyı kaderine terk etmekten kurtarabilir; oysaki aslına uygun onarım ilkelerini gözetmeden yapılan keyfî eklemeler, yapının özgünlük değerini ve yapı malzemesinin tarihsel katmanlarını sessizce silip atar. Uluslararası koruma ilkeleri uyarınca her restorasyon girişimi, kapsamlı bir belgeleme aşamasıyla başlamalı, koruma kurulunun çok disiplinli denetiminden geçmeli ve mümkün olduğunca geri döndürülebilir tekniklere dayanmalıdır. Aksi takdirde «yenileme» adı altında yürütülen bilinçsiz müdahaleler, dünya mirası niteliğindeki eşsiz anıtları tarihsel derinliğinden koparılmış kimliksiz dekorlara dönüştürme riski taşır.\n\nÖte yandan taş ve harcın ötesinde, bu yapıların iç ve dış yüzeylerini bezeyen süsleme sanatı da sanat tarihinin en zengin okuma alanlarından birini sunar. Taç kapılardaki taş oymacılığı, mihrap nişlerini saran İznik çinileri, kemer alınlıklarındaki hat sanatı ve vitraylar; bir el yazmasının sayfalarındaki tezhip, minyatür ve ebru ile aynı estetik ve felsefi evreni paylaşır. Benzer biçimde Anadolu'nun farklı dönemlerinden kalan fresk, mozaik ve kabartma örnekleri, ikonografi, sanat akımları ve üslup özellikleri bakımından incelendiğinde, toplumların kompozisyon, perspektif çizimi ve ışık-gölge anlayışlarının yüzyıllar içinde nasıl evrildiğini gözler önüne serer. Mademki nakkaşların ve zanaatkârların kuşaklar boyu aktardığı bu somut olmayan miras, bugün küratörlerin hazırladığı eleştirel sergi katalogları, müze koleksiyonları ve çağdaş sanat yorumlarıyla yeni bir görsel kültür katmanına kavuşmaktadır, o hâlde toplumsal koruma bilincini güçlendirmek, yalnızca geçmişe duyulan bir nostalji değil, geleceğin estetik ve kültürel hafızasını kurma sorumluluğudur.",
+    "question": {
+      "id": "q_tr_c1_31_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Maqolaning 1-xatboshisiga ko‘ra, klassik `külliye` va uning muhandislik tuzilmasi (`taşıyıcı sistem`) qanday qo‘sh vazifani bajaradi?",
+      "textRu": "Какую двойную роль, согласно 1-му абзацу, выполняют классический комплекс `külliye` и его несущая конструкция (`taşıyıcı sistem`)?",
+      "options": [
+        "U faqat binoning tashqi fasadini bezashga xizmat qiladi va shahar iqtisodiyotiga ta’sir ko‘rsatmaydi",
+        "U faqat dastlabki qazishma davrida qo‘llanilgan bo‘lib, akustika va tabiiy yoritishni hisobga olmaydi",
+        "Kulliya madrasa, shifoxona, kutubxona va tim kabi inshootlar orqali shaharning ijtimoiy-iqtisodiy hayotini shakllantiradi; `kesme taş`, `kemer`, `tonoz` va `payanda` lardan iborat ko‘taruvchi tizim esa nafaqat mustahkamlikni ta’minlaydi, balki hovli va ayvon o‘qida tabiiy yoritish, mutanosiblik va akustikani ham boshqaradi",
+        "Kulliya barcha jamoat binolarini shahar markazidan uzoqlashtirib, faqat maqbara va minoralardan tashkil topadi"
+      ],
+      "correctIndex": 2,
+      "explanation": "1-xatboshida `külliye` shaharning ijtimoiy-iqtisodiy tomirlarini shakllantirishi, `kesme taş`, `kemer`, `tonoz` va `payanda` lardan iborat ko‘taruvchi tizim esa nafaqat mustahkam yopma, balki `doğal aydınlatma`, `ölçek ve oran` hamda `akustik` ni boshqaruvchi tirik `mekân kurgusu` yaratishi bayon etilgan.",
+      "explanationRu": "В 1-м абзаце показано, что кюллие формирует социально-экономическую жизнь города, а несущая система из тёсаного камня, арок, сводов и контрфорсов одновременно задаёт прочность, естественное освещение, пропорции и акустику.",
+      "explanations": [
+        "Matn boshidayoq binoni faqat tashqi fasad ko‘rkiga qisqartirish xato ekanini va kulliya shahar iqtisodiyotini shakllantirishini aytadi.",
+        "Aksincha, tabiiy yoritish va ajoyib akustika ushbu tizimning asosiy yutug‘i sifatida ta’kidlangan.",
+        "To‘g‘ri! Kulliyaning ijtimoiy-iqtisodiy roli va ko‘taruvchi tizimning muhandislik + estetik-akustik vazifasi to‘liq aks etgan.",
+        "Matnda kulliya tarkibida madrasa, kutubxona, dorushshifo, oshxona, maqbara va tim borligi aniq sanab o‘tilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_31_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "2 va 3-xatboshilarga asoslanib, tarixiy binolarni `yeniden işlevlendirme` jarayoni va `tarihî eser kaçakçılığı` ga qarshi kurash bo‘yicha qaysi hukm matnga 100% mos?",
+        "textRu": "Какое утверждение относительно `yeniden işlevlendirme` и борьбы с `tarihî eser kaçakçılığı` на 100% соответствует 2-му и 3-му абзацам?",
+        "options": [
+          "Qayta funksiyalash binoni qarovsizlikdan qutqarishi mumkin, biroq har qanday restavratsiya hujjatlashtirish, muhofaza kengashi nazorati va qaytarib olinadigan usullarga tayanishi shart; kontrabandaga qarshi xalqaro qaytarish jarayonlari esa inventarizatsiya va raqamli shahar arxivlari bilan mustahkamlanishi kerak",
+          "Tarixiy binolarga zamonaviy vazifa berishda asliga moslik tamoyilidan voz kechib, barcha tarixiy qatlamlarni yangilash xalqaro muhofaza qoidalariga mos keladi",
+          "Noqonuniy olib chiqilgan yodgorliklar chet elda ko‘rgazmaga qo‘yilsa, ularning ilmiy va tarixiy qiymati yanada boyiydi",
+          "Muhofaza faqat jahon merosi ro‘yxatidagi yirik obidalarga qaratilishi kerak, fuqaro me’morchiligi esa shahar kengayishiga to‘sqinlik qilmasligi lozim"
+        ],
+        "correctIndex": 0,
+        "explanation": "2-xatboshida kontrabandaga qarshi xalqaro `iade süreçleri` ni `envanter çıkarma` va raqamli `kent arşivleri` bilan qo‘llab-quvvatlash; 3-xatboshida esa `yeniden işlevlendirme` binoni qutqarishi mumkinligi, ammo `belgeleme`, `koruma kurulu` nazorati va qaytarib olinadigan texnikalar shartligi qayd etilgan.",
+        "explanationRu": "Во 2-м абзаце подчёркнута необходимость инвентаризации и цифровых архивов для репатриации, а в 3-м — обязательность документирования, контроля совета и обратимых методов при повторном использовании.",
+        "explanations": [
+          "To‘g‘ri! 2 va 3-xatboshilardagi restavratsiya etikasi hamda kontrabandaga qarshi mexanizmlar aniq sintez qilingan.",
+          "3-xatboshida asliga moslikdan chekinish noyob obidalarni «kimliksiz dekorlarga» aylantirishi keskin tanqid qilingan.",
+          "2-xatboshida ashyoni o‘z hududiy-tarixiy kontekstidan uzish ilmiy xotirada to‘ldirib bo‘lmas bo‘shliqlar ochishi yozilgan.",
+          "2-xatboshi boshidayoq shahar ruhi aynan `sivil mimari` da nafas olishi ta’kidlangan."
+        ]
+      },
+      {
+        "id": "q_tr_c1_31_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "4-xatboshida muallif me’moriy bezaklar, kitobat san’ati (`tezhip`, `minyatür`, `ebru`) va zamonaviy kuratorlik o‘rtasida qanday g‘oyaviy bog‘liqlik o‘rnatadi?",
+        "textRu": "Какую идейную связь устанавливает автор в 4-м абзаце между архитектурным декором, книжным искусством (`tezhip`, `minyatür`, `ebru`) и современным кураторством?",
+        "options": [
+          "Kitobat san’ati me’moriy bezaklardan butunlay mustaqil bo‘lib, u bilan umumiy estetik ildizga ega emas",
+          "Fresk, mozaika va relyeflar faqat texnik qurilish xatolarini yopish uchun qo‘llangan",
+          "Muhofaza ongini kuchaytirish faqat o‘tmishga nostalgiya bildirish bilan cheklanadi va zamonaviy san’atga aloqador emas",
+          "Peshtoq o‘ymakorligi, Iznik koshinlari, xattotlik, vitraj hamda tazhib, miniatyura va ebru yagona estetik-falsafiy olamni baham ko‘radi; bu nomoddiy meros tanqidiy ko‘rgazma kataloglari va zamonaviy san’at talqinlari orqali yangi vizual madaniyat qatlamiga aylanib, kelajak xotirasini bunyod etadi"
+        ],
+        "correctIndex": 3,
+        "explanation": "4-xatboshida me’moriy bezaklar (`taş oymacılığı`, `İznik çinileri`, `hat sanatı`, `vitraylar`) bilan qo‘lyozma san’atlari (`tezhip`, `minyatür`, `ebru`) yagona estetik-falsafiy olamga mansubligi, ular `sergi katalogları` va `çağdaş sanat` talqinlari bilan yangi `görsel kültür` qatlamini yaratib, nostalgiyadan yuqori turuvchi kelajak mas’uliyatiga aylanishi xulosa qilinadi.",
+        "explanationRu": "В 4-м абзаце показано единство архитектурного декора и книжных искусств, а также их продолжение в современной визуальной культуре через критические каталоги и современное искусство — не как ностальгия, а как ответственность перед будущим.",
+        "explanations": [
+          "Matnda ular aynan bir xil estetik va falsafiy olamni baham ko‘rishi (`aynı estetik ve felsefi evreni paylaşır`) yozilgan.",
+          "Fresk, mozaika va relyeflar jamiyatlarning kompozitsiya, perspektiva va yorug‘lik-soya tushunchasi evolyutsiyasini ochib beradi.",
+          "Yakuniy jumla muhofaza ongi «yalnızca geçmişe duyulan bir nostalji değil», balki kelajak madaniy xotirasini qurish mas’uliyati ekanini ta’kidlaydi.",
+          "To‘g‘ri! 4-xatboshining asosiy estetik va madaniy xulosasi to‘liq aks ettirilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_31_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "San’at tarixida badiiy asardagi ramzlar, allegoriyalar va mavzu qatlamlarini tarixiy-madaniy kontekstda tahlil qiluvchi sohaning aniq turkcha nomini yozing:",
+      "textRu": "Впишите точный турецкий искусствоведческий термин для дисциплины, изучающей символику, аллегории и тематические слои произведения искусства:",
+      "blankTemplate": "Sanat tarihinde bir eserde yer alan simgelerin, alegorilerin ve tematik katmanların tarihsel bağlam içinde çözümlenmesini inceleyen disipline ___ denir.",
+      "acceptedAnswers": [
+        "ikonografi",
+        "İkonografi"
+      ],
+      "explanation": "San’at asaridagi ramz va mavzular talqinini o‘rganadigan fan sohasi turk tilida `ikonografi` deyiladi.",
+      "explanationRu": "Раздел искусствоведения, изучающий символику и сюжетные мотивы, по-турецки называется `ikonografi`.",
+      "wrongFeedback": "«Ikonografiya» atamasini turkcha imloda yozing: `ikonografi`.",
+      "wrongFeedbackRu": "Напишите термин «иконография» по-турецки: `ikonografi`."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_31_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "«Tarihî Dokunun Korunması ile Çağdaş Yeniden İşlevlendirme Arasındaki Denge» mavzusida kamida 200 so‘zlik C1 darajadagi san’atshunoslik-tahliliy esse yozing. Matningizda kamida 10 ta ushbu darsdagi me’morchilik, muhofaza va san’at tarixi atamasidan (`kâgir`, `tarihî doku`, `mekân kurgusu`, `taşıyıcı sistem`, `sit alanı`, `koruma kurulu`, `aslına uygun`, `özgünlük değeri`, `yeniden işlevlendirme`, `belgeleme`, `somut olmayan miras`, `bireşim`, `sivil mimari`, `çini`, `zanaatkâr`) tabiiy kontekstda foydalaning; TDK ning uzaytirish belgisi (`â/î`), SOMBAHÇEMİ va nuqtali vergul qoidalariga qat’iy rioya qiling.",
+      "textRu": "Напишите аналитическое эссе уровня C1 объёмом не менее 200 слов на тему «Tarihî Dokunun Korunması ile Çağdaş Yeniden İşlevlendirme Arasındaki Denge». Естественно включите не менее 10 терминов урока (`kâgir`, `tarihî doku`, `mekân kurgusu`, `taşıyıcı sistem`, `sit alanı`, `koruma kurulu`, `aslına uygun`, `özgünlük değeri`, `yeniden işlevlendirme`, `belgeleme`, `somut olmayan miras`, `bireşim`, `sivil mimari`, `çini`, `zanaatkâr`), строго соблюдая циркумфлекс TDK (`â/î`), SOMBAHÇEMİ и точку с запятой.",
+      "contextSnippet": "Tavsiya etilgan reja: 1) Tarixiy muhit (`tarihî doku`, `sivil mimari`, `sit alanı`) duch kelayotgan ziddiyat → 2) Ilmiy restavratsiya (`belgeleme`, `koruma kurulu`, `aslına uygun`, `özgünlük değeri`) vs tijoriy `tahribat` → 3) Hunarmandchilik (`zanaatkâr`, `somut olmayan miras`) va zamonaviy madaniyat sintezi (`bireşim`).",
+      "sampleResponse": "Çağdaş kentlerin karşılaştığı en çetin kültürel sınamalardan biri, geçmişten devralınan tarihî dokuyu çağın gereksinimlerine ezdirmeden yaşatabilmektir. Bir sit alanında yer alan eski bir kervansaray, bedesten ya da geleneksel sivil mimari örneği tamamen kaderine terk edildiğinde bakımsızlık yüzünden hızla çürümeye yüz tutar; oysaki ticari kazanç uğruna denetimsiz biçimde dönüştürüldüğünde de özgünlük değerini ve tarihsel belleğini geri dönülmez biçimde yitirir. Kanımca bu ikilemi aşmanın yolu, yeniden işlevlendirme kavramını salt ekonomik bir canlandırma aracı değil, bilimsel bir koruma etiği ve kamusal sorumluluk olarak tanımlamaktan geçmektedir.\n\nSağlıklı bir restorasyon süreci, daha ilk çivi çakılmadan kapsamlı bir belgeleme, kent arşivi taraması, envanter çıkarımı ve malzeme analiziyle başlamalıdır. Kesme taşla örülmüş kâgir bir yapının taşıyıcı sistemine, kemer, payanda ve tonoz geometrisine ya da avlu etrafındaki mekân kurgusuna geri döndürülemez betonarme eklemeler yapmak, koruma kurulunun bilimsel ölçütleriyle bağdaşmadığı gibi açık bir tahribat doğurur. Hâlbuki yapının ölçek ve oranına, doğal aydınlatmasına, akustiğine ve cephesindeki özgün çini ya da taş kabartma bezemelere saygı gösteren aslına uygun onarımlar, eski bir medreseyi nitelikli bir araştırma kütüphanesine veya çağdaş bir sergi salonuna dönüştürebilir.\n\nBununla birlikte mimari miras yalnızca taş duvarlardan ve anıtsal kubbelerden oluşmaz; onu anlamlandıran zanaatkâr geleneği, hat sanatı, tezhip, oymacılık ve sözlü hafıza, yani somut olmayan miras da aynı özenle korunmalıdır. Mademki gerçek bir kültürel bireşim geçmişi yüzeysel biçimde taklit ederek değil, onu derinlemesine kavrayarak kurulur, o hâlde koruma bilincini güçlendiren şeffaf politikalar, tarihî kentlerin geleceğe onurla taşınmasının tek güvencesidir.",
+      "rubricCriteria": [
+        {
+          "id": "c1_31_w_c1",
+          "labelUz": "Kamida 200 ta turkcha so‘z hamda mantiqiy bog‘langan tahliliy esse kompozitsiyasi",
+          "labelRu": "Минимум 200 турецких слов и логически выстроенная композиция аналитического эссе"
+        },
+        {
+          "id": "c1_31_w_c2",
+          "labelUz": "Kamida 10 ta arxitektura, muhofaza va san’at tarixi atamasi aniq akademik kontekstda qo‘llangan",
+          "labelRu": "В точном академическом контексте использованы не менее 10 терминов архитектуры, охраны наследия и искусства"
+        },
+        {
+          "id": "c1_31_w_c3",
+          "labelUz": "Qarama-qarshi dalillarni muvozanatlash (`oysaki`, `hâlbuki`, `kanımca`, `bununla birlikte`) va zich nominalizatsiyalar mavjud",
+          "labelRu": "Сбалансированы контраргументы (`oysaki`, `hâlbuki`, `kanımca`) и использованы сложные номинализации C1"
+        },
+        {
+          "id": "c1_31_w_c4",
+          "labelUz": "TDK imlosi (`tarihî`, `kâgir`, `mekân`, `zanaatkâr`, `mademki`, `oysaki`, `hâlbuki`, nuqtali vergul) xatosiz qo‘llangan",
+          "labelRu": "Безошибочно соблюдены нормы TDK (`tarihî`, `kâgir`, `mekân`, `zanaatkâr`, `mademki`, `oysaki`, `hâlbuki`, точка с запятой)"
+        }
+      ],
+      "explanation": "Namunaviy esse 230 so‘zdan iborat bo‘lib, 25 dan ziyod me’morchilik va san’at tarixi atamasini (`tarihî doku`, `sit alanı`, `kervansaray`, `bedesten`, `sivil mimari`, `özgünlük değeri`, `yeniden işlevlendirme`, `restorasyon`, `belgeleme`, `kent arşivi`, `kesme taş`, `kâgir`, `taşıyıcı sistem`, `kemer`, `tonoz`, `avlu`, `mekân kurgusu`, `koruma kurulu`, `tahribat`, `ölçek ve oran`, `doğal aydınlatma`, `cephe`, `çini`, `kabartma`, `bezeme`, `aslına uygun`, `medrese`, `mimari miras`, `zanaatkâr`, `hat sanatı`, `oymacılık`, `somut olmayan miras`, `bireşim`, `koruma bilinci`) va TDK imlo me’yorlarini mukammal jamlagan.",
+      "explanationRu": "Образец эссе объёмом 230 слов органично объединяет более 25 терминов архитектуры, охраны наследия и искусствоведения с безупречной орфографией TDK."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_31_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba «Me’morlar tarixiy karvonsaroyning tosh-g‘ishtli fasadida joylashgan ko‘k koshin qoplamalarini tadqiq etib, inshootning makon kompozitsiyasini hujjatlashtirdilar» gapida TDK uzaytirish belgisi (`tarihî`, `kâgir`, `mekân`) va o‘zbekcha `chinni` (`porselen` ↔ `çini`) yalancı eş değer xatolariga yo‘l qo‘ydi. Barcha xatolar to‘g‘ri tuzatilgan variantni tanlang:",
+      "textRu": "Студент допустил ошибки на циркумфлекс TDK (`tarihî`, `kâgir`, `mekân`) и ложного друга `porselen` вместо архитектурного `çini`. Выберите полностью правильный турецкий вариант:",
+      "sentenceWithError": "Mimarlar, tarihi kervansarayın kagir cephesinde yer alan mavi porselen kaplamaları inceleyerek yapının mekan kurgusunu belgeledi.",
+      "options": [
+        "Mimarlar, tarihi kervansarayın kâgir cephesinde yer alan mavi çini kaplamaları inceleyerek yapının mekan kurgusunu belgeledi.",
+        "Mimarlar, tarihî kervansarayın kâgir cephesinde yer alan mavi çini kaplamaları inceleyerek yapının mekân kurgusunu belgeledi.",
+        "Mimarlar, tarihî kervansarayın kagir cephesinde yer alan mavi porselen kaplamaları inceleyerek yapının mekân kurgusunu belgeledi.",
+        "Mimarlar, tarihî kervansarayın kâgir savaş cephesinde yer alan mavi çini kaplamaları inceleyerek yapının mekân kurgusunu belgeledi."
+      ],
+      "correctIndex": 1,
+      "explanation": "Barcha xatolar 2-variantda tuzatilgan: 1) `tarihî` (nispet `î`), `kâgir` va `mekân` (TDK uzaytirish belgisi `â`); 2) me’moriy devor koshini `porselen` (chinni idish) emas, `çini` dir; 3) bino fasadi shunchaki `cephe` deyiladi (`savaş cephesi` emas!).",
+      "explanationRu": "Во 2-м варианте исправлены все ошибки: соблюдён циркумфлекс TDK (`tarihî`, `kâgir`, `mekân`), `porselen` заменён на архитектурные изразцы `çini`, а фасад передан точно словом `cephe`.",
+      "explanations": [
+        "`tarihi` va `mekan` so‘zlarida TDK uzaytirish belgilari (`tarihî`, `mekân`) hanuz tushirib qoldirilgan.",
+        "To‘g‘ri! Ham TDK uzaytirish belgilari (`tarihî`, `kâgir`, `mekân`), ham me’moriy `çini` va `cephe` 100% benuqson.",
+        "`kagir` da uzaytirish belgisi yo‘q, me’moriy koshin o‘rniga esa hanuz `porselen` qolgan.",
+        "`savaş cephesi` — harbiy front; bino fasadi uchun `cephesinde` ishlatiladi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_31_001",
+      "lemma": "mimar",
+      "pos": "isim",
+      "uz": "me’mor, arxitektor",
+      "ru": "архитектор, зодчий",
+      "exampleTr": "Usta mimar yapıyı tasarlarken kentin tarihî siluetiyle uyumlu kalmaya özellikle özen gösterdi.",
+      "exampleUz": "Mohir me’mor binoni loyihalashda shaharning tarixiy qiyofasiga uyg‘un qolishga alohida e’tibor qaratdi.",
+      "exampleRu": "Опытный архитектор при проектировании здания уделил особое внимание гармонии с историческим силуэтом города.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_002",
+      "lemma": "mimari",
+      "pos": "isim",
+      "uz": "me’morchilik, arxitektura",
+      "ru": "архитектура, зодчество",
+      "exampleTr": "Anadolu'daki klasik dönem mimari birikimi taş işçiliği ile mekânsal ferahlığı benzersiz biçimde birleştirir.",
+      "exampleUz": "Onado‘lidagi mumtoz davr me’morchilik merosi tosh o‘ymakorligi bilan makon kengligini betakror tarzda uyg‘unlashtiradi.",
+      "exampleRu": "Архитектурное наследие классического периода в Анатолии неповторимым образом сочетает каменную резьбу и пространственную лёгкость.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_003",
+      "lemma": "mimari üslup",
+      "pos": "tamlama",
+      "uz": "me’moriy uslub",
+      "ru": "архитектурный стиль",
+      "exampleTr": "On dokuzuncu yüzyılda İstanbul'da inşa edilen pek çok yapı Avrupa etkilerini yansıtan seçmeci bir mimari üslup taşır.",
+      "exampleUz": "O‘n to‘qqizinchi asrda Istanbulda qurilgan ko‘plab binolar Yevropa ta’sirini aks ettiruvchi eklektik me’moriy uslubga ega.",
+      "exampleRu": "Многие здания, возведённые в Стамбуле в девятнадцатом веке, несут черты эклектичного архитектурного стиля с европейским влиянием.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_004",
+      "lemma": "kubbe",
+      "pos": "isim",
+      "uz": "gumbaz",
+      "ru": "купол",
+      "exampleTr": "Merkezî planlı camilerde geniş kubbe ağırlığının yarım kubbelerle dengelenmesi mühendislik açısından çığır açıcıdır.",
+      "exampleUz": "Markaziy rejali masjidlarda keng gumbaz og‘irligining yarim gumbazlar bilan muvozanatlanishi muhandislik jihatidan kashfiyotdir.",
+      "exampleRu": "В мечетях с центрально-купольной планировкой уравновешивание веса большого купола полукуполами является новаторским инженерным решением.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_005",
+      "lemma": "kemer",
+      "pos": "isim",
+      "uz": "ravoq, arka",
+      "ru": "арка, свод",
+      "exampleTr": "Sivri taş kemer dizileri geniş açıklıkların zarif bir ritimle geçilmesini mümkün kılmıştır.",
+      "exampleUz": "Uchli tosh ravoq qatorlari keng oraliqlarni nafis ritm bilan yopish imkonini yaratgan.",
+      "exampleRu": "Ряды стрельчатых каменных арок позволили перекрывать широкие пролёты с изящным ритмом.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_006",
+      "lemma": "tonoz",
+      "pos": "isim",
+      "uz": "qubba, ravoqli shift",
+      "ru": "свод (архитектурный)",
+      "exampleTr": "Tarihî hanın alt katındaki kalın tuğla tonoz örtüsü yüzyıllar boyunca depremlere başarıyla dayanmıştır.",
+      "exampleUz": "Tarixiy karvonsaroyning pastki qavatidagi qalin g‘ishtli ravoqli shift asrlar davomida zilzilalarga muvaffaqiyatli bardosh bergan.",
+      "exampleRu": "Массивный кирпичный свод на нижнем этаже исторического постоялого двора веками успешно выдерживал землетрясения.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_007",
+      "lemma": "cephe",
+      "pos": "isim",
+      "uz": "fasad, binoning old qismi",
+      "ru": "фасад",
+      "exampleTr": "Yapının sokağa bakan güney cephesi simetrik pencere düzeni ve ince taş kabartmalarıyla dikkat çeker.",
+      "exampleUz": "Binoning ko‘chaga qaragan janubiy fasadi simmetrik deraza tartibi va nafis tosh bo‘rtmalari bilan e’tiborni tortadi.",
+      "exampleRu": "Южный фасад здания, выходящий на улицу, привлекает внимание симметричным расположением окон и тонкой каменной резьбой.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_008",
+      "lemma": "avlu",
+      "pos": "isim",
+      "uz": "hovli (me’moriy ichki hovli)",
+      "ru": "внутренний двор",
+      "exampleTr": "Geleneksel Anadolu konaklarında iç avlu hem mahremiyeti koruyan hem de yaz sıcağını kıran serin bir yaşam alanıdır.",
+      "exampleUz": "An’anaviy Onado‘li qo‘rg‘onlarida ichki hovli ham daxlsizlikni saqlaydigan, ham yoz issig‘ini yumshatadigan salqin maskandir.",
+      "exampleRu": "В традиционных анатолийских особняках внутренний двор служит прохладным пространством, защищающим приватность и смягчающим летний зной.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_009",
+      "lemma": "revak",
+      "pos": "isim",
+      "uz": "ravoqli ayvon, usti yopiq galereya",
+      "ru": "портик, арочная галерея",
+      "exampleTr": "Medresenin dört yanını çevreleyen revak dizisi öğrencilere yağmurlu günlerde de gölgeli bir geçiş yolu sunar.",
+      "exampleUz": "Madrasaning to‘rt tomonini o‘rab turgan ravoqli ayvon talabalarga yomg‘irli kunlarda ham soyali o‘tish yo‘lini taqdim etadi.",
+      "exampleRu": "Арочная галерея, окружающая медресе с четырёх сторон, обеспечивает ученикам укрытый переход даже в дождливые дни.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_010",
+      "lemma": "külliye",
+      "pos": "isim",
+      "uz": "kulliya (masjid atrofidagi ijtimoiy-me’moriy majmua)",
+      "ru": "кюллие (архитектурный комплекс при мечети)",
+      "exampleTr": "Osmanlı şehirleşmesinde külliye yalnızca ibadet değil, eğitim, sağlık ve sosyal dayanışma işlevlerini de tek merkezde toplardı.",
+      "exampleUz": "Usmonli shaharsozligida kulliya nafaqat ibodat, balki ta’lim, tibbiyot va ijtimoiy hamjihatlik vazifalarini ham bir markazda jamlardi.",
+      "exampleRu": "В османском градостроительстве кюллие объединяло в одном центре не только богослужение, но и образование, медицину и социальную поддержку.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_011",
+      "lemma": "kervansaray",
+      "pos": "isim",
+      "uz": "karvonsaroy",
+      "ru": "караван-сарай",
+      "exampleTr": "İpek Yolu güzergâhında bir günlük yürüyüş aralıklarıyla kurulan kervansaraylar ticaretin güvenliğini güvence altına almıştır.",
+      "exampleUz": "Ipak yo‘li bo‘ylab bir kunlik yurish masofasida qurilgan karvonsaroylar savdo xavfsizligini kafolatlagan.",
+      "exampleRu": "Караван-сараи, построенные вдоль Шёлкового пути на расстоянии дневного перехода друг от друга, гарантировали безопасность торговли.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_012",
+      "lemma": "bedesten",
+      "pos": "isim",
+      "uz": "tim, qimmatbaho mollar sotiladigan yopiq bozor",
+      "ru": "бедестен (крытый рынок ценных товаров)",
+      "exampleTr": "Kalın duvarları ve demir kapılarıyla korunan tarihî bedesten dönemin ekonomik kalbi olarak işlev görmüştür.",
+      "exampleUz": "Qalin devorlari va temir darvozalari bilan himoyalangan tarixiy tim o‘z davrining iqtisodiy yuragi vazifasini bajargan.",
+      "exampleRu": "Исторический бедестен, защищённый толстыми стенами и железными воротами, служил экономическим сердцем своей эпохи.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_013",
+      "lemma": "medrese",
+      "pos": "isim",
+      "uz": "madrasa",
+      "ru": "медресе",
+      "exampleTr": "Selçuklu döneminden günümüze ulaşan taş medrese özellikle geometrik motifli giriş kapısıyla hayranlık uyandırıyor.",
+      "exampleUz": "Saljuqiylar davridan bugungacha yetib kelgan tosh madrasa ayniqsa geometrik naqshli kirish darvozasi bilan hayrat uyg‘otadi.",
+      "exampleRu": "Каменное медресе, дошедшее до наших дней со времён Сельджуков, вызывает восхищение прежде всего входным порталом с геометрическим орнаментом.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_014",
+      "lemma": "türbe",
+      "pos": "isim",
+      "uz": "maqbara",
+      "ru": "мавзолей, усыпальница",
+      "exampleTr": "Sekizgen gövdeli tarihî türbe içindeki çini süslemeler on altıncı yüzyıl bezeme anlayışının zirvesini sergiler.",
+      "exampleUz": "Sakkiz qirrali tarixiy maqbara ichidagi koshin bezaklar o‘n oltinchi asr naqqoshlik san’atining cho‘qqisini namoyish etadi.",
+      "exampleRu": "Изразцовые украшения внутри восьмигранного исторического мавзолея демонстрируют вершину декоративного искусства шестнадцатого века.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_015",
+      "lemma": "şadırvan",
+      "pos": "isim",
+      "uz": "shadirvon (hovlidagi favvorali tahoratxona)",
+      "ru": "шадырван (фонтан для омовения во дворе мечети)",
+      "exampleTr": "Cami avlusunun tam ortasında yer alan mermer şadırvan su sesiyle mekâna dingin bir atmosfer katar.",
+      "exampleUz": "Masjid hovlisining qoq markazida joylashgan marmar shadirvon suv sadosi bilan makonga osoyishta ruh bag‘ishlaydi.",
+      "exampleRu": "Мраморный шадырван в самом центре двора мечети наполняет пространство умиротворённой атмосферой благодаря журчанию воды.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_016",
+      "lemma": "minare",
+      "pos": "isim",
+      "uz": "minora",
+      "ru": "минарет",
+      "exampleTr": "Yivli tuğla gövdesiyle kentin simgesine dönüşen ince minare kilometrelerce uzaktan seçilebilmektedir.",
+      "exampleUz": "Qirrali g‘isht tanasi bilan shahar timsoliga aylangan nafis minora bir necha kilometr uzoqdan ko‘zga tashlanadi.",
+      "exampleRu": "Стройный минарет с рифлёным кирпичным стволом, ставший символом города, виден за многие километры.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_017",
+      "lemma": "taç kapı",
+      "pos": "tamlama",
+      "uz": "peshtoq, muhtasham bosh darvoza",
+      "ru": "монументальный портал (входная арка)",
+      "exampleTr": "Divriği Ulu Camisi'nin taş oymalı taç kapısı güneş ışığının açısına göre gün boyu değişen gölge oyunları oluşturur.",
+      "exampleUz": "Divrig‘i Ulug‘ masjidining tosh o‘ymali peshtoqi quyosh nuri burchagiga qarab kun davomida o‘zgaruvchi soya o‘yinlarini hosil qiladi.",
+      "exampleRu": "Резной каменный портал Большой мечети в Дивриги в зависимости от угла солнечных лучей в течение дня создаёт меняющуюся игру теней.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_018",
+      "lemma": "mihrap",
+      "pos": "isim",
+      "uz": "mehrob",
+      "ru": "михраб (молитвенная ниша)",
+      "exampleTr": "Alçı mukarnaslarla bezenmiş derin mihrap nişi iç mekânın görsel odak noktasını belirler.",
+      "exampleUz": "Ganch muqarnaslar bilan bezatilgan chuqur mehrob tokchasi ichki makonning vizual diqqat markazini belgilaydi.",
+      "exampleRu": "Глубокая ниша михраба, украшенная гипсовыми мукарнами, задаёт визуальный фокус всего интерьера.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_019",
+      "lemma": "payanda",
+      "pos": "isim",
+      "uz": "tirgak, kontrfors",
+      "ru": "контрфорс, подпорка",
+      "exampleTr": "Dış duvarlara eklenen masif taş payanda dizisi büyük kubbenin yanlara uyguladığı itme kuvvetini dengeler.",
+      "exampleUz": "Tashqi devorlarga qo‘shilgan ulkan tosh tirgaklar qatori katta gumbazning yonlarga beradigan bosim kuchini muvozanatlaydi.",
+      "exampleRu": "Ряд массивных каменных контрфорсов на внешних стенах уравновешивает боковой распор большого купола.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_020",
+      "lemma": "taşıyıcı sistem",
+      "pos": "tamlama",
+      "uz": "ko‘taruvchi konstruksiya tizimi",
+      "ru": "несущая конструкция, несущая система",
+      "exampleTr": "Tarihî yapıların güçlendirilmesinde özgün taşıyıcı sistem ilkelerine aykırı betonarme eklerden kaçınılmalıdır.",
+      "exampleUz": "Tarixiy binolarni mustahkamlashda asl ko‘taruvchi konstruksiya tizimi tamoyillariga zid temir-beton qo‘shimchalardan saqlanish lozim.",
+      "exampleRu": "При усилении исторических зданий следует избегать железобетонных вставок, противоречащих принципам исходной несущей системы.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_021",
+      "lemma": "ölçek ve oran",
+      "pos": "ifade",
+      "uz": "masshtab va mutanosiblik",
+      "ru": "масштаб и пропорции",
+      "exampleTr": "Klasik yapılarda insan gözünü yormayan dengeli ölçek ve oran anlayışı zamansız bir güzellik duygusu yaratır.",
+      "exampleUz": "Mumtoz binolarda inson ko‘zini toliqtirmaydigan muvozanatli masshtab va mutanosiblik tushunchasi abadiy go‘zallik hissini uyg‘otadi.",
+      "exampleRu": "Уравновешенное чувство масштаба и пропорций в классических постройках, не утомляющее глаз, рождает ощущение вневременной красоты.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_022",
+      "lemma": "akustik",
+      "pos": "isim",
+      "uz": "akustika (tovush tarqalish xususiyati)",
+      "ru": "акустика",
+      "exampleTr": "Antik tiyatro basamaklarının eğimi ve taş seçimi en arka sırada bile fısıltının duyulmasını sağlayan kusursuz bir akustik sunar.",
+      "exampleUz": "Qadimiy teatr zinalarining qiyaligi va tosh tanlovi eng orqa qatorda ham shivirni eshitish imkonini beruvchi mukammal akustika yaratadi.",
+      "exampleRu": "Уклон ступеней античного театра и выбор камня создают безупречную акустику, позволяющую слышать шёпот даже в последнем ряду.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_023",
+      "lemma": "doğal aydınlatma",
+      "pos": "tamlama",
+      "uz": "tabiiy yoritish",
+      "ru": "естественное освещение",
+      "exampleTr": "Kubbe kasnağı boyunca sıralanan pencereler iç mekâna gün boyunca dengeli bir doğal aydınlatma kazandırır.",
+      "exampleUz": "Gumbaz gardishi bo‘ylab terilgan derazalar ichki makonga kun davomida muvozanatli tabiiy yoritish bag‘ishlaydi.",
+      "exampleRu": "Окна, расположенные вдоль барабана купола, обеспечивают интерьеру равномерное естественное освещение в течение всего дня.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_024",
+      "lemma": "mekân kurgusu",
+      "pos": "tamlama",
+      "uz": "makon kompozitsiyasi (rejalashtirilishi)",
+      "ru": "пространственная композиция, организация пространства",
+      "exampleTr": "Müzenin yeni kanadındaki akışkan mekân kurgusu ziyaretçiyi dönemler arasında sezgisel bir yolculuğa çıkarıyor.",
+      "exampleUz": "Muzeyning yangi qanotidagi ravon makon kompozitsiyasi tashrif buyuruvchini davrlar osha sezgilar sayohatiga chorlaydi.",
+      "exampleRu": "Плавная пространственная композиция нового крыла музея ведёт посетителя в интуитивное путешествие сквозь эпохи.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_025",
+      "lemma": "yapı malzemesi",
+      "pos": "tamlama",
+      "uz": "qurilish ashyosi (materiali)",
+      "ru": "строительный материал",
+      "exampleTr": "Bölgenin iklimine uyumlu yerel yapı malzemesi kullanımı geleneksel mimariyi hem dayanıklı hem de çevre dostu kılar.",
+      "exampleUz": "Hudud iqlimiga mos mahalliy qurilish ashyolaridan foydalanish an’anaviy me’morchilikni ham mustahkam, ham ekologik toza qiladi.",
+      "exampleRu": "Использование местных строительных материалов, соответствующих климату региона, делает традиционную архитектуру долговечной и экологичной.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_026",
+      "lemma": "kesme taş",
+      "pos": "tamlama",
+      "uz": "yo‘nilgan tosh",
+      "ru": "тёсаный камень",
+      "exampleTr": "Güneydoğu Anadolu'nun sarı kalkerinden işlenen kesme taş yapılar gün batımında sıcak bir altın rengine bürünür.",
+      "exampleUz": "Janubi-sharqiy Onado‘lining sariq ohaktoshidan ishlangan yo‘nilgan tosh binolar quyosh botishida iliq oltin tusga kiradi.",
+      "exampleRu": "Здания из тёсаного жёлтого известняка Юго-Восточной Анатолии на закате приобретают тёплый золотистый оттенок.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_027",
+      "lemma": "kâgir",
+      "pos": "sıfat",
+      "uz": "tosh yoki g‘ishtdan qurilgan",
+      "ru": "каменный, кирпичный (о постройке)",
+      "exampleTr": "Büyük yangınların ardından kent merkezinde ahşap konaklar yerine dayanıklı kâgir binaların yapımı teşvik edildi.",
+      "exampleUz": "Katta yong‘inlardan so‘ng shahar markazida yog‘och uylar o‘rniga mustahkam tosh-g‘ishtli binolar qurilishi rag‘batlantirildi.",
+      "exampleRu": "После крупных пожаров в центре города вместо деревянных особняков стали поощрять строительство прочных каменных зданий.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_028",
+      "lemma": "sivil mimari",
+      "pos": "tamlama",
+      "uz": "fuqaro me’morchiligi (turar joy va kundalik binolar)",
+      "ru": "гражданская архитектура",
+      "exampleTr": "Safranbolu'daki cumbalı konaklar Osmanlı dönemi sivil mimari geleneğinin günümüze ulaşan en seçkin örnekleridir.",
+      "exampleUz": "Safranbo‘ludagi peshayvonli uylar Usmonli davri fuqaro me’morchiligi an’anasining bugungacha yetib kelgan eng sara namunalaridir.",
+      "exampleRu": "Особняки с эркерами в Сафранболу представляют собой лучшие сохранившиеся образцы османской гражданской архитектуры.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_029",
+      "lemma": "kültürel miras",
+      "pos": "tamlama",
+      "uz": "madaniy meros",
+      "ru": "культурное наследие",
+      "exampleTr": "Kültürel miras bilincinin gelecek kuşaklara aktarılması yalnızca müzelerin değil, tüm toplumun ortak sorumluluğudur.",
+      "exampleUz": "Madaniy meros ongini kelajak avlodlarga yetkazish nafaqat muzeylarning, balki butun jamiyatning umumiy mas’uliyatidir.",
+      "exampleRu": "Передача бережного отношения к культурному наследию будущим поколениям является общей ответственностью не только музеев, но и всего общества.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_030",
+      "lemma": "somut olmayan miras",
+      "pos": "tamlama",
+      "uz": "nomoddiy madaniy meros",
+      "ru": "нематериальное культурное наследие",
+      "exampleTr": "Âşıklık geleneği ve geleneksel el sanatları somut olmayan miras kapsamında uluslararası koruma listelerine dâhil edilmiştir.",
+      "exampleUz": "Baxshichilik an’anasi va an’anaviy hunarmandchilik nomoddiy madaniy meros doirasida xalqaro muhofaza ro‘yxatlariga kiritilgan.",
+      "exampleRu": "Традиция ашыков и народные ремёсла включены в международные списки охраны в рамках нематериального культурного наследия.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_031",
+      "lemma": "dünya mirası",
+      "pos": "tamlama",
+      "uz": "jahon merosi",
+      "ru": "всемирное наследие",
+      "exampleTr": "Göbeklitepe'nin dünya mirası listesine alınması bölgedeki arkeolojik koruma standartlarını önemli ölçüde yükseltti.",
+      "exampleUz": "Go‘beklitepaning jahon merosi ro‘yxatiga kiritilishi hududdagi arxeologik muhofaza standartlarini sezilarli darajada oshirdi.",
+      "exampleRu": "Включение Гёбекли-Тепе в список всемирного наследия существенно повысило стандарты археологической охраны в регионе.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_032",
+      "lemma": "arkeolojik kazı",
+      "pos": "tamlama",
+      "uz": "arxeologik qazishma",
+      "ru": "археологические раскопки",
+      "exampleTr": "On yıldır süren sistematik arkeolojik kazı çalışmaları kentin Helenistik dönemdeki ticari bağlantılarının izlerini gün yüzüne çıkardı.",
+      "exampleUz": "O‘n yildan beri davom etayotgan tizimli arxeologik qazishma ishlari shaharning ellinizm davridagi savdo aloqalari izlarini yuzaga chiqardi.",
+      "exampleRu": "Систематические археологические раскопки, продолжающиеся десять лет, выявили следы торговых связей города в эллинистический период.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_033",
+      "lemma": "höyük",
+      "pos": "isim",
+      "uz": "tepalik, ko‘p qatlamli qadimiy manzilgoh",
+      "ru": "курган, тепе (многослойное древнее поселение)",
+      "exampleTr": "Orta Anadolu'daki bu höyük Neolitik Çağ'dan Tunç Çağı'na dek kesintisiz yerleşim katmanlarını barındırıyor.",
+      "exampleUz": "Markaziy Onado‘lidagi ushbu tepalik Neolit davridan Bronza davrigacha uzluksiz manzilgoh qatlamlarini o‘z ichiga oladi.",
+      "exampleRu": "Этот холм-поселение в Центральной Анатолии содержит непрерывные культурные слои от неолита до бронзового века.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_034",
+      "lemma": "antik kent",
+      "pos": "tamlama",
+      "uz": "qadimiy (antik) shahar",
+      "ru": "античный город",
+      "exampleTr": "Efes antik kentinde sürdürülen koruma projeleri ziyaretçi yoğunluğunu hassas mermer zeminlere zarar vermeden yönetmeyi amaçlıyor.",
+      "exampleUz": "Efes antik shahrida olib borilayotgan muhofaza loyihalari tashrif buyuruvchilar oqimini nozik marmar pollarga zarar yetkazmasdan boshqarishni maqsad qiladi.",
+      "exampleRu": "Проекты по охране в античном городе Эфес направлены на регулирование потока посетителей без ущерба для хрупких мраморных мостовых.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_035",
+      "lemma": "kalıntı",
+      "pos": "isim",
+      "uz": "xaroba, qadimiy qoldiq",
+      "ru": "руины, остатки древнего сооружения",
+      "exampleTr": "Metro hattı inşaatı sırasında ortaya çıkan Bizans dönemine ait duvar kalıntıları güzergâh planının revize edilmesini gerektirdi.",
+      "exampleUz": "Metro yo‘nalishi qurilishi chog‘ida topilgan Vizantiya davriga oid devor qoldiqlari yo‘nalish rejasini qayta ko‘rib chiqishni talab qildi.",
+      "exampleRu": "Остатки стен византийской эпохи, обнаруженные при строительстве линии метро, потребовали пересмотра маршрута.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_036",
+      "lemma": "yazıt",
+      "pos": "isim",
+      "uz": "bitik, toshga o‘yilgan yozuv",
+      "ru": "надпись (эпиграфическая), памятник письменности",
+      "exampleTr": "Orhun Vadisi'ndeki taş yazıt Türk dilinin ve devlet geleneğinin bilinen en eski yazılı belgeleri arasındadır.",
+      "exampleUz": "O‘rxun vodiysidagi tosh bitik turkiy til va davlatchilik an’anasining ma’lum eng qadimiy yozma hujjatlari sirasiga kiradi.",
+      "exampleRu": "Каменные надписи в Орхонской долине относятся к древнейшим известным письменным памятникам тюркского языка и государственности.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_037",
+      "lemma": "buluntu",
+      "pos": "isim",
+      "uz": "arxeologik topilma",
+      "ru": "археологическая находка",
+      "exampleTr": "Kazı alanında ele geçen her küçük seramik buluntu dönemin gündelik beslenme alışkanlıklarına dair ipuçları taşır.",
+      "exampleUz": "Qazishma maydonida topilgan har bir kichik sopol topilma o‘sha davrning kundalik ovqatlanish odatlari haqida ma’lumot beradi.",
+      "exampleRu": "Каждая небольшая керамическая находка на раскопках несёт сведения о повседневных пищевых привычках той эпохи.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_038",
+      "lemma": "envanter",
+      "pos": "isim",
+      "uz": "inventar, ro‘yxatga olingan meros fondi",
+      "ru": "инвентарь, опись, реестр ценностей",
+      "exampleTr": "Müze deposundaki tüm el yazmaları dijital fotoğraf ve kondisyon raporlarıyla birlikte güncel envantere kaydedildi.",
+      "exampleUz": "Muzey omboridagi barcha qo‘lyozmalar raqamli fotosuratlar va holat hisobotlari bilan birga zamonaviy inventarga qayd etildi.",
+      "exampleRu": "Все рукописи в фондохранилище музея были внесены в актуальный реестр вместе с цифровыми фотографиями и отчётами о сохранности.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_039",
+      "lemma": "envanter çıkarmak",
+      "pos": "ifade",
+      "uz": "inventarizatsiya qilmoq, to‘liq ro‘yxat tuzmoq",
+      "ru": "проводить инвентаризацию, составлять опись",
+      "exampleTr": "Deprem riski yüksek ilçelerdeki tescilli yapıların korunması için kapsamlı biçimde envanter çıkarmak ilk adımdır.",
+      "exampleUz": "Zilzila xavfi yuqori tumanlardagi ro‘yxatga olingan binolarni saqlab qolish uchun keng qamrovli inventarizatsiya qilish birinchi qadamdir.",
+      "exampleRu": "Для охраны памятников архитектуры в сейсмоопасных районах первым шагом является проведение полной инвентаризации.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_040",
+      "lemma": "restorasyon",
+      "pos": "isim",
+      "uz": "restavratsiya, ilmiy qayta tiklash",
+      "ru": "реставрация",
+      "exampleTr": "Bilimsel ilkelere dayanmayan aceleci bir restorasyon tarihî bir yapının özgün kimliğine onarılmaz zarar verebilir.",
+      "exampleUz": "Ilmiy tamoyillarga asoslanmagan shoshma-shosharlik bilan qilingan restavratsiya tarixiy binoning asl qiyofasiga tuzatib bo‘lmas zarar yetkazishi mumkin.",
+      "exampleRu": "Поспешная реставрация, не опирающаяся на научные принципы, способна нанести непоправимый ущерб подлинному облику исторического здания.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_041",
+      "lemma": "restore etmek",
+      "pos": "fiil",
+      "uz": "restavratsiya qilmoq, asl holiga keltirmoq",
+      "ru": "реставрировать",
+      "exampleTr": "Uzman ekip on sekizinci yüzyıldan kalma ahşap köşkü geleneksel harç ve el işçiliğiyle titizlikle restore etti.",
+      "exampleUz": "Mutaxassislar jamoasi o‘n sakkizinchi asrdan qolgan yog‘och ko‘shkni an’anaviy qorishma va qo‘l mehnati bilan sinchkovlik bilan restavratsiya qildi.",
+      "exampleRu": "Команда специалистов бережно отреставрировала деревянный павильон восемнадцатого века с применением традиционного раствора и ручной работы.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_042",
+      "lemma": "koruma kurulu",
+      "pos": "tamlama",
+      "uz": "madaniy merosni muhofaza qilish kengashi",
+      "ru": "совет по охране культурного наследия",
+      "exampleTr": "Tescilli bir yapının cephesinde yapılacak en küçük değişiklik için bile yetkili koruma kurulu onayı şarttır.",
+      "exampleUz": "Ro‘yxatga olingan binoning fasadida amalga oshiriladigan eng kichik o‘zgartirish uchun ham vakolatli muhofaza kengashining roziligi shart.",
+      "exampleRu": "Даже для малейшего изменения фасада охраняемого здания обязательно одобрение уполномоченного совета по охране наследия.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_043",
+      "lemma": "sit alanı",
+      "pos": "tamlama",
+      "uz": "muhofaza qilinadigan tarixiy yoki tabiiy hudud",
+      "ru": "охранная зона (историческая или природная)",
+      "exampleTr": "Birinci derece arkeolojik sit alanı ilan edilen bölgede yeni yapılaşmaya kesin olarak izin verilmez.",
+      "exampleUz": "Birinchi darajali arxeologik muhofaza hududi deb e’lon qilingan mintaqada yangi qurilishlarga qat’iyan ruxsat berilmaydi.",
+      "exampleRu": "На территории, объявленной археологической охранной зоной первой категории, новое строительство категорически запрещено.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_044",
+      "lemma": "tarihî doku",
+      "pos": "tamlama",
+      "uz": "tarixiy muhit, tarixiy shahar qiyofasi",
+      "ru": "историческая застройка, историческая ткань города",
+      "exampleTr": "Yüksek katlı ticari yapılar kontrolsüz biçimde çoğaldığında eski mahallelerin tarihî dokusu hızla aşınır.",
+      "exampleUz": "Ko‘p qavatli tijorat binolari nazoratsiz ko‘payganda eski mahallalarning tarixiy muhiti tezda yemirilib boradi.",
+      "exampleRu": "При бесконтрольном росте высотной коммерческой застройки историческая ткань старых кварталов стремительно разрушается.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_045",
+      "lemma": "aslına uygun",
+      "pos": "sıfat",
+      "uz": "asliga mos, autentik",
+      "ru": "соответствующий оригиналу, аутентичный",
+      "exampleTr": "Arşiv çizimlerinden yararlanılarak yıkılan saat kulesinin aslına uygun biçimde yeniden ayağa kaldırılması planlanıyor.",
+      "exampleUz": "Arxiv chizmalaridan foydalangan holda vayron bo‘lgan soat minorasini asliga mos tarzda qayta tiklash rejalashtirilmoqda.",
+      "exampleRu": "С опорой на архивные чертежи планируется восстановить разрушенную часовую башню в полном соответствии с оригиналом.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_046",
+      "lemma": "özgünlük değeri",
+      "pos": "tamlama",
+      "uz": "haqiqiylik / autentiklik qiymati",
+      "ru": "ценность подлинности (аутентичности)",
+      "exampleTr": "Uluslararası koruma tüzükleri bir anıtın yalnızca estetik görünümünü değil, malzeme ve işçilikteki özgünlük değerini de esas alır.",
+      "exampleUz": "Xalqaro muhofaza nizomlari yodgorlikning nafaqat estetik ko‘rinishini, balki ashyo va ishlovdagi autentiklik qiymatini ham asos qilib oladi.",
+      "exampleRu": "Международные хартии охраны памятников учитывают не только эстетический облик, но и ценность подлинности материалов и исполнения.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_047",
+      "lemma": "tahribat",
+      "pos": "isim",
+      "uz": "vayronagarchilik, buzilish, talafot",
+      "ru": "разрушение, ущерб",
+      "exampleTr": "Bilinçsiz define arayışları Anadolu'daki pek çok korumasız höyükte telafisi güç bir tahribat yaratmıştır.",
+      "exampleUz": "O‘zboshimchalik bilan xazina izlashlar Onado‘lidagi ko‘plab himoyasiz tepaliklarda qoplab bo‘lmas vayronagarchilik keltirib chiqargan.",
+      "exampleRu": "Незаконные поиски кладов нанесли трудновосполнимый ущерб многим неохраняемым курганам Анатолии.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_048",
+      "lemma": "tahrip etmek",
+      "pos": "fiil",
+      "uz": "vayron qilmoq, buzib tashlamoq",
+      "ru": "разрушать, повреждать",
+      "exampleTr": "Hava kirliliği ve asit yağmurları yüzyıllardır ayakta duran mermer kabartmaların yüzeyini yavaş yavaş tahrip etmektedir.",
+      "exampleUz": "Havo ifloslanishi va kislotali yomg‘irlar asrlar davomida saqlanib turgan marmar bo‘rtmalar yuzasini asta-sekin yemirib bormoqda.",
+      "exampleRu": "Загрязнение воздуха и кислотные дожди постепенно разрушают поверхность мраморных барельефов, простоявших столетия.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_049",
+      "lemma": "tarihî eser kaçakçılığı",
+      "pos": "tamlama",
+      "uz": "tarixiy ashyolar kontrabandasi",
+      "ru": "контрабанда исторических ценностей",
+      "exampleTr": "Tarihî eser kaçakçılığı ile mücadelede gümrük denetimi kadar kaynak ülkeler arası hukuki iş birliği de belirleyicidir.",
+      "exampleUz": "Tarixiy ashyolar kontrabandasiga qarshi kurashda bojxona nazorati qatori mamlakatlararo huquqiy hamkorlik ham hal qiluvchi ahamiyatga ega.",
+      "exampleRu": "В борьбе с контрабандой исторических ценностей международное правовое сотрудничество столь же важно, как и таможенный контроль.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_050",
+      "lemma": "iade süreci",
+      "pos": "tamlama",
+      "uz": "qaytarish jarayoni (repatriatsiya)",
+      "ru": "процесс возврата (репатриации ценностей)",
+      "exampleTr": "Yurt dışındaki müzelere yasa dışı yollarla götürülen heykellerin iade süreci kapsamlı diplomatik girişimler sonucunda tamamlandı.",
+      "exampleUz": "Xorijiy muzeylarga noqonuniy yo‘llar bilan olib chiqilgan haykallarni qaytarish jarayoni keng qamrovli diplomatik sa’y-harakatlar natijasida yakunlandi.",
+      "exampleRu": "Процесс возврата скульптур, незаконно вывезенных в зарубежные музеи, завершился благодаря масштабным дипломатическим усилиям.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_051",
+      "lemma": "yeniden işlevlendirme",
+      "pos": "isim",
+      "uz": "qayta funksiyalash (tarixiy binoga yangi vazifa berish)",
+      "ru": "адаптивное повторное использование (исторических зданий)",
+      "exampleTr": "Terk edilmiş elektrik santralinin kültür merkezine dönüştürülmesi başarılı bir yeniden işlevlendirme örneği olarak gösteriliyor.",
+      "exampleUz": "Tashlandiq elektr stansiyasining madaniyat markaziga aylantirilishi muvaffaqiyatli qayta funksiyalash namunasi sifatida ko‘rsatilmoqda.",
+      "exampleRu": "Превращение заброшенной электростанции в культурный центр приводится как удачный пример адаптивного повторного использования.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_052",
+      "lemma": "kültür varlığı",
+      "pos": "tamlama",
+      "uz": "madaniy boylik, yodgorlik",
+      "ru": "объект культурного наследия, культурная ценность",
+      "exampleTr": "Taşınmaz kültür varlığı statüsündeki her yapı kentin ortak hafızasını taşıyan canlı bir belge niteliğindedir.",
+      "exampleUz": "Ko‘chmas madaniy boylik maqomidagi har bir bino shaharning umumiy xotirasini tashuvchi jonli hujjat maqomidadir.",
+      "exampleRu": "Каждое сооружение со статусом недвижимого объекта культурного наследия является живым документом коллективной памяти города.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_053",
+      "lemma": "belgeleme",
+      "pos": "isim",
+      "uz": "hujjatlashtirish, o‘lchab qayd etish",
+      "ru": "документирование, фиксация (памятников)",
+      "exampleTr": "Üç boyutlu lazer tarama teknolojisi risk altındaki anıtları milimetrik hassasiyetle belgeleme işlemlerini hızlandırdı.",
+      "exampleUz": "Uch o‘lchamli lazer skanerlash texnologiyasi xavf ostidagi yodgorliklarni millimetr aniqlikda hujjatlashtirish ishlarini tezlashtirdi.",
+      "exampleRu": "Технология трёхмерного лазерного сканирования ускорила документирование памятников, находящихся под угрозой, с миллиметровой точностью.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_054",
+      "lemma": "koruma bilinci",
+      "pos": "tamlama",
+      "uz": "asrab-avaylash ongi (madaniyati)",
+      "ru": "культура сохранения, осознанное отношение к охране наследия",
+      "exampleTr": "Yerel halkın sürece aktif katılımı sağlanmadan kalıcı bir koruma bilinci yerleştirmek neredeyse imkânsızdır.",
+      "exampleUz": "Mahalliy aholining jarayonda faol ishtirokini ta’minlamasdan turib barqaror asrab-avaylash ongini shakllantirish deyarli imkonsizdir.",
+      "exampleRu": "Без активного вовлечения местных жителей практически невозможно сформировать устойчивую культуру сохранения наследия.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_055",
+      "lemma": "mimari miras",
+      "pos": "tamlama",
+      "uz": "me’moriy meros",
+      "ru": "архитектурное наследие",
+      "exampleTr": "Cumhuriyetin erken dönem kamu binaları modernleşme tarihimizin vazgeçilmez bir mimari miras parçasıdır.",
+      "exampleUz": "Respublikaning ilk davridagi jamoat binolari modernizatsiya tariximizning ajralmas me’moriy meros qismidir.",
+      "exampleRu": "Общественные здания раннего республиканского периода являются неотъемлемой частью архитектурного наследия истории модернизации.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_056",
+      "lemma": "kent arşivi",
+      "pos": "tamlama",
+      "uz": "shahar arxivi",
+      "ru": "городской архив",
+      "exampleTr": "Araştırmacılar eski sokak adlarını ve kaybolan çeşmeleri saptamak için belediyenin dijital kent arşivini taradı.",
+      "exampleUz": "Tadqiqotchilar eski ko‘cha nomlari va yo‘qolib ketgan buloqlarni aniqlash uchun hokimiyatning raqamli shahar arxivini ko‘zdan kechirdilar.",
+      "exampleRu": "Исследователи изучили цифровой городской архив муниципалитета, чтобы установить старые названия улиц и утраченные фонтаны.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_057",
+      "lemma": "sanat tarihi",
+      "pos": "tamlama",
+      "uz": "san’at tarixi",
+      "ru": "история искусства",
+      "exampleTr": "Sanat tarihi yalnızca eserleri kronolojik olarak sıralamaz; aynı zamanda dönemlerin düşünsel dönüşümünü de çözümler.",
+      "exampleUz": "San’at tarixi asarlarni shunchaki xronologik tartibda sanab o‘tmaydi, shu bilan birga davrlarning fikriy o‘zgarishlarini ham tahlil qiladi.",
+      "exampleRu": "История искусства не просто выстраивает произведения в хронологическом порядке, но и анализирует интеллектуальные перемены эпох.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_058",
+      "lemma": "sanat akımı",
+      "pos": "tamlama",
+      "uz": "san’at oqimi",
+      "ru": "художественное течение, направление в искусстве",
+      "exampleTr": "Yirminci yüzyılın başında ortaya çıkan her yeni sanat akımı geleneksel temsil kalıplarını radikal biçimde sorguladı.",
+      "exampleUz": "Yigirmanchi asr boshida paydo bo‘lgan har bir yangi san’at oqimi an’anaviy tasvir qoliplarini keskin savol ostiga oldi.",
+      "exampleRu": "Каждое новое художественное течение, возникшее в начале двадцатого века, радикально ставило под сомнение традиционные каноны изображения.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_059",
+      "lemma": "üslup özelliği",
+      "pos": "tamlama",
+      "uz": "uslubiy xususiyat",
+      "ru": "стилистическая особенность",
+      "exampleTr": "Uzmanlar fırça vuruşu ve renk geçişi gibi ince üslup özelliklerinden yola çıkarak imzasız tablonun dönemini belirledi.",
+      "exampleUz": "Mutaxassislar mo‘yqalam zarbasi va rang o‘tishi kabi nozik uslubiy xususiyatlardan kelib chiqib, imzosiz kartinaning davrini aniqladilar.",
+      "exampleRu": "Опираясь на тонкие стилистические особенности вроде мазка кисти и цветовых переходов, эксперты определили эпоху неподписанной картины.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_060",
+      "lemma": "kompozisyon",
+      "pos": "isim",
+      "uz": "kompozitsiya",
+      "ru": "композиция",
+      "exampleTr": "Rönesans ustaları üçgen kurgulu dengeli bir kompozisyon kullanarak izleyicinin bakışını doğrudan ana figüre yönlendirmiştir.",
+      "exampleUz": "Uyg‘onish davri ustalari uchburchak shaklidagi muvozanatli kompozitsiyadan foydalanib, tomoshabin nigohini bevosita bosh obrazga yo‘naltirganlar.",
+      "exampleRu": "Мастера Возрождения использовали уравновешенную треугольную композицию, направляя взгляд зрителя прямо к главной фигуре.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_061",
+      "lemma": "perspektif çizimi",
+      "pos": "tamlama",
+      "uz": "perspektiva chizmasi",
+      "ru": "перспективное построение, чертёж в перспективе",
+      "exampleTr": "Tek kaçış noktalı perspektif çizimi iki boyutlu tuval üzerinde gerçekçi bir derinlik yanılsaması kurmayı mümkün kıldı.",
+      "exampleUz": "Bitta tutashuv nuqtali perspektiva chizmasi ikki o‘lchamli polotnoda haqiqiy chuqurlik tasavvurini yaratish imkonini berdi.",
+      "exampleRu": "Перспективное построение с одной точкой схода позволило создавать на двумерном холсте реалистичную иллюзию глубины.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_062",
+      "lemma": "ışık-gölge",
+      "pos": "isim",
+      "uz": "yorug‘lik va soya (kyaroskuro)",
+      "ru": "светотень (кьяроскуро)",
+      "exampleTr": "Barok resim sanatında keskin ışık-gölge karşıtlığı sahneye güçlü bir dramatik gerilim kazandırır.",
+      "exampleUz": "Barokko tasviriy san’atida keskin yorug‘lik va soya qarama-qarshiligi sahnaga kuchli dramatik taranglik baxsh etadi.",
+      "exampleRu": "В живописи барокко резкий контраст светотени придаёт сцене мощное драматическое напряжение.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_063",
+      "lemma": "ikonografi",
+      "pos": "isim",
+      "uz": "ikonografiya (ramz va mavzular talqini)",
+      "ru": "иконография",
+      "exampleTr": "Orta Çağ duvar resimlerinin anlam dünyasını çözebilmek için dönemin dinsel ikonografi dağarcığına hâkim olmak gerekir.",
+      "exampleUz": "O‘rta asr devoriy suratlarining ma’no olamini ochish uchun o‘sha davr diniy ikonografiya lug‘atini puxta bilish zarur.",
+      "exampleRu": "Чтобы расшифровать смысловой мир средневековых росписей, необходимо владеть религиозной иконографией той эпохи.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_064",
+      "lemma": "bezeme",
+      "pos": "isim",
+      "uz": "naqsh, badiiy bezak",
+      "ru": "орнамент, декоративная отделка",
+      "exampleTr": "Bitkisel ve geometrik motiflerin iç içe geçtiği zengin taş bezeme Selçuklu estetiğinin en ayırt edici unsurudur.",
+      "exampleUz": "O‘simliksimon va geometrik naqshlar uyg‘unlashgan boy tosh bezak saljuqiy estetikasining eng ajralib turuvchi unsuridir.",
+      "exampleRu": "Богатый каменный орнамент, в котором переплетаются растительные и геометрические мотивы, является отличительной чертой сельджукской эстетики.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_065",
+      "lemma": "süsleme sanatı",
+      "pos": "tamlama",
+      "uz": "bezak san’ati",
+      "ru": "декоративно-прикладное искусство, искусство орнамента",
+      "exampleTr": "Geleneksel süsleme sanatı gündelik kullanım nesnelerini bile incelikli bir estetik anlatıma dönüştürür.",
+      "exampleUz": "An’anaviy bezak san’ati hatto kundalik ro‘zg‘or buyumlarini ham nozik estetik ifodaga aylantiradi.",
+      "exampleRu": "Традиционное декоративное искусство превращает даже предметы повседневного обихода в тонкое эстетическое высказывание.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_066",
+      "lemma": "çini",
+      "pos": "isim",
+      "uz": "koshin (sirlangan sopol bezak plitasi)",
+      "ru": "изразец, глазурованная керамическая плитка",
+      "exampleTr": "İznik atölyelerinde üretilen mercan kırmızısı ve firuze renkli çini panolar bugün dünyanın en seçkin koleksiyonlarında sergilenmektedir.",
+      "exampleUz": "Iznik ustaxonalarida ishlangan marjon qizil va firuza rangli koshin pannolar bugun dunyoning eng sara kolleksiyalarida namoyish etilmoqda.",
+      "exampleRu": "Изразцовые панно кораллово-красного и бирюзового цветов, созданные в мастерских Изника, сегодня представлены в лучших собраниях мира.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_067",
+      "lemma": "hat sanatı",
+      "pos": "tamlama",
+      "uz": "xattotlik san’ati",
+      "ru": "искусство каллиграфии",
+      "exampleTr": "Klasik hat sanatı harflerin ritmik dengesini soyut bir görsel müzik anlayışıyla buluşturur.",
+      "exampleUz": "Mumtoz xattotlik san’ati harflarning ritmik muvozanatini mavhum vizual musiqa tushunchasi bilan uyg‘unlashtiradi.",
+      "exampleRu": "Классическое искусство каллиграфии соединяет ритмическую гармонию букв с принципом абстрактной визуальной музыки.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_068",
+      "lemma": "tezhip",
+      "pos": "isim",
+      "uz": "tazhib (qo‘lyozmalarni zarhal naqsh bilan bezash)",
+      "ru": "тезхиб (искусство золочения и орнаментации рукописей)",
+      "exampleTr": "El yazması divanların başlık sayfalarında uygulanan ince tezhip işçiliği büyük bir sabır ve ustalık gerektirir.",
+      "exampleUz": "Qo‘lyozma devonlarning sarlavha sahifalarida ishlangan nozik tazhib san’ati katta sabr va mahorat talab etadi.",
+      "exampleRu": "Тонкая работа в технике тезхиб на заглавных страницах рукописных диванов требует огромного терпения и мастерства.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_069",
+      "lemma": "minyatür",
+      "pos": "isim",
+      "uz": "miniatyura",
+      "ru": "миниатюра (книжная живопись)",
+      "exampleTr": "Saray şenliklerini ve tarihî seferleri anlatan minyatür levhaları dönemin giyim kuşamı hakkında paha biçilmez görsel kaynaklardır.",
+      "exampleUz": "Saroy tantanalari va tarixiy yurishlarni tasvirlovchi miniatyura sahifalari o‘sha davr kiyim-kechaklari haqida bebaho vizual manbalardir.",
+      "exampleRu": "Листы миниатюр, изображающие придворные торжества и исторические походы, служат бесценными визуальными источниками о костюме эпохи.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_070",
+      "lemma": "ebru",
+      "pos": "isim",
+      "uz": "ebru (suv yuzasida rasm chizish san’ati)",
+      "ru": "эбру (искусство рисования на воде)",
+      "exampleTr": "Kıvamlı su yüzeyindeki boyaların kâğıda aktarılmasıyla oluşan her ebru deseni tekrarlanamayacak ölçüde eşsizdir.",
+      "exampleUz": "Quyuqlashtirilgan suv yuzasidagi bo‘yoqlarni qog‘ozga tushirish orqali hosil bo‘ladigan har bir ebru naqshi takrorlanmas darajada betakrordir.",
+      "exampleRu": "Каждый узор эбру, получаемый переносом красок с поверхности загущённой воды на бумагу, уникален и неповторим.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_071",
+      "lemma": "kabartma",
+      "pos": "isim",
+      "uz": "bo‘rtma tasvir, relyef",
+      "ru": "рельеф, барельеф",
+      "exampleTr": "Hitit döneminden kalma kaya kabartması törensel sahnelerin taş yüzeyine ne denli ustalıklı aktarıldığını kanıtlıyor.",
+      "exampleUz": "Xettlar davridan qolgan qoya bo‘rtma tasviri marosim sahnalari tosh yuzasiga naqadar mohirona tushirilganini isbotlaydi.",
+      "exampleRu": "Наскальный рельеф хеттской эпохи доказывает, с каким мастерством обрядовые сцены переносились на поверхность камня.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_072",
+      "lemma": "fresk",
+      "pos": "isim",
+      "uz": "freska (nam suvoqqa ishlangan devoriy surat)",
+      "ru": "фреска",
+      "exampleTr": "Kapadokya'daki kaya kiliselerinde korunan erken dönem fresk örnekleri parlak pigmentleriyle hâlâ canlılığını sürdürmektedir.",
+      "exampleUz": "Kapadokyadagi qoya cherkovlarida saqlanib qolgan ilk davr freska namunalari yorqin pigmentlari bilan hanuz o‘z jilosini saqlab kelmoqda.",
+      "exampleRu": "Ранние образцы фресок, сохранившиеся в скальных церквях Каппадокии, до сих пор поражают яркостью своих пигментов.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_073",
+      "lemma": "mozaik",
+      "pos": "isim",
+      "uz": "mozaika",
+      "ru": "мозаика",
+      "exampleTr": "Zeugma'da gün ışığına çıkarılan Roma dönemi taban mozaikleri binlerce minik renkli taş parçasının kusursuz birleşimidir.",
+      "exampleUz": "Zevgmada topilgan Rim davri pol mozaikalari minglab mayda rangli tosh parchalarining mukammal uyg‘unligidir.",
+      "exampleRu": "Напольные мозаики римского периода, найденные в Зеугме, представляют собой безупречное сочетание тысяч крошечных цветных каменных кусочков.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_074",
+      "lemma": "vitray",
+      "pos": "isim",
+      "uz": "vitraj (rangli shisha bezak)",
+      "ru": "витраж",
+      "exampleTr": "Güneş ışığı renkli vitray pencerelerden süzülerek salonun taş zeminine büyülü desenler yansıtıyordu.",
+      "exampleUz": "Quyosh nuri rangli vitraj derazalardan sizib o‘tib, zalning tosh poliga sehrli naqshlar tushirar edi.",
+      "exampleRu": "Солнечный свет, проходя сквозь цветные витражные окна, отбрасывал на каменный пол зала завораживающие узоры.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_075",
+      "lemma": "oymacılık",
+      "pos": "isim",
+      "uz": "o‘ymakorlik",
+      "ru": "резьба (по дереву, камню)",
+      "exampleTr": "Ceviz ağacı üzerine çivi kullanmadan işlenen geleneksel ahşap oymacılık örnekleri yüzyıllara meydan okumaktadır.",
+      "exampleUz": "Yong‘oq yog‘ochiga mix ishlatmasdan ishlangan an’anaviy yog‘och o‘ymakorligi namunalari asrlarga bardosh berib kelmoqda.",
+      "exampleRu": "Образцы традиционной резьбы по ореховому дереву, выполненные без единого гвоздя, не подвластны векам.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_076",
+      "lemma": "nakkaş",
+      "pos": "isim",
+      "uz": "naqqosh, miniatyurachi rassom",
+      "ru": "художник-миниатюрист, мастер орнамента",
+      "exampleTr": "Saray atölyesinde yetişen usta nakkaş yapının kubbe içi kalem işlerini bizzat tasarlayıp yönetti.",
+      "exampleUz": "Saroy ustaxonasida yetishgan mohir naqqosh binoning gumbaz ichidagi naqsh ishlarini shaxsan loyihalab boshqardi.",
+      "exampleRu": "Искусный мастер-орнаменталист, воспитанный в придворной мастерской, лично спроектировал и возглавил роспись внутреннего свода купола.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_077",
+      "lemma": "zanaat",
+      "pos": "isim",
+      "uz": "hunarmandchilik",
+      "ru": "ремесло",
+      "exampleTr": "Endüstriyel seri üretim karşısında yok olma tehlikesi yaşayan kadim zanaat dalları çıraklık destekleriyle canlandırılmaya çalışılıyor.",
+      "exampleUz": "Sanoat seriyali ishlab chiqarishi qarshisida yo‘qolish xavfi ostida qolgan qadimiy hunarmandchilik turlari shogirdlik ko‘magi bilan jonlantirilmoqda.",
+      "exampleRu": "Древние ремёсла, оказавшиеся под угрозой исчезновения из-за промышленного серийного производства, пытаются возродить с помощью поддержки ученичества.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_078",
+      "lemma": "zanaatkâr",
+      "pos": "isim",
+      "uz": "hunarmand usta",
+      "ru": "ремесленник, мастер",
+      "exampleTr": "Her bir bakır kabı el çekiciyle şekillendiren yaşlı zanaatkâr mesleğinin inceliklerini genç çıraklara aktarıyor.",
+      "exampleUz": "Har bir mis idishni qo‘l bolg‘asi bilan shakllantiruvchi keksa hunarmand kasbining sir-asrorlarini yosh shogirdlarga o‘rgatmoqda.",
+      "exampleRu": "Пожилой ремесленник, вручную выковывающий каждый медный сосуд, передаёт тонкости своего мастерства молодым ученикам.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_079",
+      "lemma": "küratör",
+      "pos": "isim",
+      "uz": "kurator (ko‘rgazma tashkilotchisi)",
+      "ru": "куратор (выставки)",
+      "exampleTr": "Serginin küratörü farklı coğrafyalardan seçilen eserleri ortak bir bellek teması etrafında ustalıkla bir araya getirdi.",
+      "exampleUz": "Ko‘rgazma kuratori turli mintaqalardan tanlangan asarlarni yagona xotira mavzusi atrofida mahorat bilan jamladi.",
+      "exampleRu": "Куратор выставки мастерски объединил произведения из разных регионов вокруг общей темы памяти.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_080",
+      "lemma": "koleksiyon",
+      "pos": "isim",
+      "uz": "kolleksiya, badiiy to‘plam",
+      "ru": "коллекция, собрание",
+      "exampleTr": "Vakıf müzesinin daimî koleksiyonu erken modern dönem Anadolu tekstil sanatının nadir örneklerini içerir.",
+      "exampleUz": "Vaqf muzeyining doimiy kolleksiyasi ilk zamonaviy davr Onado‘li to‘qimachilik san’atining noyob namunalarini o‘z ichiga oladi.",
+      "exampleRu": "Постоянная коллекция музейного фонда включает редкие образцы анатолийского текстильного искусства раннего Нового времени.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_081",
+      "lemma": "sergi kataloğu",
+      "pos": "tamlama",
+      "uz": "ko‘rgazma katalogi",
+      "ru": "каталог выставки",
+      "exampleTr": "Kapsamlı makalelerle zenginleştirilen sergi kataloğu sergi kapandıktan sonra da araştırmacılar için kalıcı bir başvuru kaynağı olur.",
+      "exampleUz": "Keng qamrovli maqolalar bilan boyitilgan ko‘rgazma katalogi ko‘rgazma yopilgandan keyin ham tadqiqotchilar uchun doimiy manba bo‘lib xizmat qiladi.",
+      "exampleRu": "Каталог выставки, дополненный обстоятельными статьями, остаётся ценным справочным источником для исследователей и после её закрытия.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_082",
+      "lemma": "görsel kültür",
+      "pos": "tamlama",
+      "uz": "vizual madaniyat",
+      "ru": "визуальная культура",
+      "exampleTr": "Çağdaş görsel kültür yalnızca sanat galerilerinde değil, kamusal alanlardaki mimari ve grafik işaretlerde de kendini gösterir.",
+      "exampleUz": "Zamonaviy vizual madaniyat nafaqat san’at galereyalarida, balki jamoat joylaridagi me’moriy va grafik belgilarda ham namoyon bo‘ladi.",
+      "exampleRu": "Современная визуальная культура проявляется не только в художественных галереях, но и в архитектурных и графических знаках общественных пространств.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_083",
+      "lemma": "çağdaş sanat",
+      "pos": "tamlama",
+      "uz": "zamonaviy san’at",
+      "ru": "современное искусство",
+      "exampleTr": "Uluslararası bienalde sergilenen çağdaş sanat yerleştirmeleri ekolojik kriz ve kentsel bellek üzerine güçlü sorular yöneltti.",
+      "exampleUz": "Xalqaro biennaleda namoyish etilgan zamonaviy san’at installyatsiyalari ekologik inqiroz va shahar xotirasi yuzasidan kuchli savollarni o‘rtaga tashladi.",
+      "exampleRu": "Инсталляции современного искусства на международной биеннале поставили острые вопросы об экологическом кризисе и городской памяти.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_31_084",
+      "lemma": "bireşim",
+      "pos": "isim",
+      "uz": "badiiy sintez, uyg‘unlashuv",
+      "ru": "синтез (художественный, культурный)",
+      "exampleTr": "Doğu ve Batı estetik geleneklerinin özgün bir bireşim içinde buluşması bölgenin sanat mirasına benzersiz bir derinlik katmıştır.",
+      "exampleUz": "Sharq va G‘arb estetik an’analarining o‘ziga xos badiiy sintezda uchrashuvi mintaqa san’at merosiga betakror teranlik baxsh etgan.",
+      "exampleRu": "Соединение восточных и западных эстетических традиций в самобытном синтезе придало художественному наследию региона уникальную глубину.",
+      "topic": "Arxitektura, madaniy meros va san’at tarixi matnlari",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_31_1",
+      "front": "Külliye",
+      "ipa": "[kül-li-YE]",
+      "partOfSpeech": "isim",
+      "backUz": "Kulliya (markazda masjid va atrofida madrasa, kutubxona, shifoxona, maqbara kabilarni jamlagan me’moriy majmua)",
+      "backRu": "Кюллие (архитектурно-общественный комплекс вокруг мечети)",
+      "example": "Süleymaniye Külliyesi, caminin etrafındaki medreseleri ve şifahanesiyle klasik Osmanlı şehirciliğinin zirvesidir.",
+      "exampleUz": "Sulaymoniya kulliyasi masjid atrofidagi madrasalari va shifoxonasi bilan klassik Usmonli shaharsozligining cho‘qqisidir.",
+      "exampleRu": "Комплекс Сулеймание с окружающими мечеть медресе и больницей является вершиной классического османского градостроительства."
+    },
+    {
+      "id": "fc_tr_c1_31_2",
+      "front": "Taç kapı",
+      "ipa": "[TAÇ ka-pı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Peshtoq, muhtasham bezakli bosh darvoza (ayniqsa Saljuqiy va klassik sharq me’morchiligida)",
+      "backRu": "Монументальный портал (парадный входной портал)",
+      "example": "Divriği Ulu Camii'nin taş oymacılığıyla bezeli taç kapısı, UNESCO dünya mirasının en özgün örneklerindendir.",
+      "exampleUz": "Divrig‘i Ulug‘ masjidining tosh o‘ymakorligi bilan bezalgan peshtoqi UNESCO jahon merosining eng noyob namunalaridandir.",
+      "exampleRu": "Резной каменный портал Большой мечети в Дивриги — один из уникальнейших памятников Всемирного наследия ЮНЕСКО."
+    },
+    {
+      "id": "fc_tr_c1_31_3",
+      "front": "Kâgir",
+      "ipa": "[kâ:-GİR]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Tosh yoki g‘ishtdan qurilgan (mustahkam devorli inshoot; TDK da `â` bilan yoziladi)",
+      "backRu": "Каменный, кирпичный (о капитальной постройке; пишется с `â`)",
+      "example": "On dokuzuncu yüzyıldan kalma kâgir konak, taşıyıcı sistemi güçlendirilerek kent arşivine dönüştürüldü.",
+      "exampleUz": "O‘n to‘qqizinchi asrdan qolgan tosh-g‘ishtli qo‘rg‘on uy ko‘taruvchi tizimi mustahkamlanib, shahar arxiviga aylantirildi.",
+      "exampleRu": "Каменный особняк XIX века после укрепления несущей системы был преобразован в городской архив."
+    },
+    {
+      "id": "fc_tr_c1_31_4",
+      "front": "Mekân kurgusu",
+      "ipa": "[me-KÂN kur-gu-su]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Makon kompozitsiyasi (binodagi ichki va tashqi bo‘shliqlar, yorug‘lik hamda harakat o‘qlarining rejalashtirilishi)",
+      "backRu": "Пространственная композиция, организация архитектурного пространства",
+      "example": "Mimar Sinan'ın eserlerindeki mekân kurgusu, doğal aydınlatmayı ve akustiği tek bir bütünde birleştirir.",
+      "exampleUz": "Me’mor Sinon asarlaridagi makon kompozitsiyasi tabiiy yoritish va akustikani yagona butunlikda birlashtiradi.",
+      "exampleRu": "Пространственная композиция в творениях Мимара Синана объединяет естественное освещение и акустику в единое целое."
+    },
+    {
+      "id": "fc_tr_c1_31_5",
+      "front": "Sit alanı",
+      "ipa": "[SİT a-la-nı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Muhofaza qilinadigan tarixiy, arxeologik yoki tabiiy hudud (maxsus qurilish cheklovi amal qiladigan zona)",
+      "backRu": "Охранная зона (историческая, археологическая или природная)",
+      "example": "Arkeolojik sit alanı ilan edilen bölgede koruma kurulunun izni olmadan hiçbir kazı veya inşaat yapılamaz.",
+      "exampleUz": "Arxeologik muhofaza hududi deb e’lon qilingan mintaqada muhofaza kengashi ruxsatisiz hech qanday qazishma yoki qurilish olib borilmaydi.",
+      "exampleRu": "В зоне, объявленной археологической охранной территорией, без разрешения совета по охране запрещены любые строительные работы."
+    },
+    {
+      "id": "fc_tr_c1_31_6",
+      "front": "Yeniden işlevlendirme",
+      "ipa": "[YE-ni-den iş-lev-len-dir-me]",
+      "partOfSpeech": "isim",
+      "backUz": "Qayta funksiyalash (tarixiy binoni asl qiyofasini saqlagan holda yangi madaniy yoki jamoat vazifasiga moslashtirish)",
+      "backRu": "Адаптивное повторное использование (исторических сооружений)",
+      "example": "Tarihî bedestenin kültür merkezine dönüştürülmesi, aslına uygun yeniden işlevlendirmenin başarılı bir örneği oldu.",
+      "exampleUz": "Tarixiy timning madaniyat markaziga aylantirilishi asliga mos qayta funksiyalashning muvaffaqiyatli namunasi bo‘ldi.",
+      "exampleRu": "Превращение исторического бедестена в культурный центр стало удачным примером бережного адаптивного использования."
+    },
+    {
+      "id": "fc_tr_c1_31_7",
+      "front": "İkonografi",
+      "ipa": "[i-ko-nog-ra-Fİ]",
+      "partOfSpeech": "isim",
+      "backUz": "Ikonografiya (san’at asaridagi ramzlar, timsollar va tarixiy-mavzuviy qatlamlarni talqin qiluvchi fan)",
+      "backRu": "Иконография (изучение и толкование символов и сюжетов в искусстве)",
+      "example": "Küratör, sergi kataloğunda Bizans mozaikleri ile Selçuklu kabartmalarının ikonografi bakımından karşılaştırmasını yaptı.",
+      "exampleUz": "Kurator ko‘rgazma katalogida Vizantiya mozaikalari bilan Saljuqiy relyeflarining ikonografik qiyosini amalga oshirdi.",
+      "exampleRu": "В каталоге выставки куратор сопоставил византийские мозаики и сельджукские рельефы с точки зрения иконографии."
+    },
+    {
+      "id": "fc_tr_c1_31_8",
+      "front": "Bireşim",
+      "ipa": "[bi-re-ŞİM]",
+      "partOfSpeech": "isim",
+      "backUz": "Badiiy-madaniy sintez (turli an’ana, uslub va texnikalarning uyg‘unlashib yangi yaxlitlik hosil qilishi)",
+      "backRu": "Синтез (художественный, культурный, стилевой)",
+      "example": "Anadolu mimarisi, Orta Asya, İslam ve Akdeniz yapı geleneklerinin özgün bir bireşimini yansıtır.",
+      "exampleUz": "Onado‘li me’morchiligi Markaziy Osiyo, Islom va O‘rta yer dengizi qurilish an’analarining o‘ziga xos sintezini aks ettiradi.",
+      "exampleRu": "Архитектура Анатолии отражает самобытный синтез строительных традиций Центральной Азии, исламского мира и Средиземноморья."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_31_m1",
+      "skillDomain": "reading",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Müze Küratörü: Tarihî bir kervansarayın sergi salonuna dönüştürülmesi projesinde, hem özgünlük değerini hem de somut olmayan mirası korumak için ilk koşulumuz ne olmalıdır?",
+        "Restorasyon Mimarı: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Restavratsiya me’morining xalqaro muhofaza tamoyillariga eng aniq mos keluvchi javobini tanlang:",
+      "textRu": "Выберите ответ архитектора-реставратора, наиболее точно соответствующий международным принципам охраны наследия:",
+      "options": [
+        "Özgün taş duvarları modern panellerle bütünüyle kapatmalı, zanaatkâr tekniklerini ise maliyeti düşürmek için projeden çıkarmalıyız.",
+        "Binayı halka tamamen kapatarak hiçbir belgeleme yapmadan yalnızca dış cepheyi yeniden boyamak yeterlidir.",
+        "Önce kapsamlı belgeleme ve kent arşivi taraması yapmalı, taşıyıcı sisteme geri döndürülebilir aslına uygun müdahalelerle yaklaşmalı ve geleneksel zanaat atölyelerine mekânda yer açmalıyız.",
+        "Koruma kurulunun onayını beklemeden avluyu betonarme çatı ile kapatıp ticari mağazalar eklemeliyiz."
+      ],
+      "correctIndex": 2,
+      "explanation": "Ilmiy restavratsiya avvalo `belgeleme` va `kent arşivi` tekshiruvidan boshlanadi, `taşıyıcı sistem` ga qaytarib olinadigan `aslına uygun` aralashuv qo‘llaydi va an’anaviy hunarmandchilik (`somut olmayan miras`) ni jonlantiradi.",
+      "explanationRu": "Научная реставрация начинается с документирования и архивного поиска, ограничивается обратимыми аутентичными вмешательствами и сохраняет живые ремесленные традиции.",
+      "explanations": [
+        "Asl devorlarni yopish va hunarmandchilikni chetlatish autentiklik qiymatini yo‘q qiladi.",
+        "Hujjatlashtirishsiz yuzaki bo‘yash va binoni butunlay yopish ilmiy muhofaza emas.",
+        "To‘g‘ri! `belgeleme`, qaytarib olinadigan `aslına uygun` ta’mir va `somut olmayan miras` uyg‘unligi to‘liq ta’minlangan.",
+        "Muhofaza kengashi ruxsatisiz temir-beton qo‘shish ochiq `tahribat` hisoblanadi."
+      ]
+    },
+    {
+      "id": "q_tr_c1_31_m2",
+      "skillDomain": "reading",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "Me’morchilik va madaniy meros atamalarini (`kâgir`, `taşıyıcı sistem`, `tarihî doku`, `koruma bilinci`, `bireşim`) birlashtiruvchi C1 darajadagi turkcha gapni to‘g‘ri sintaktik tartibda yig‘ing («Yo‘nilgan tosh bilan tiklangan tosh-g‘ishtli ko‘taruvchi tizimni asrab qoladigan muhofaza ongi tarixiy muhitni zamonaviy shahar bilan uyg‘un sintezda tutadi»):",
+      "textRu": "Соберите предложение уровня C1 с терминами архитектуры и охраны наследия (`kâgir`, `taşıyıcı sistem`, `tarihî doku`, `koruma bilinci`, `bireşim`) в верном синтаксическом порядке:",
+      "orderedTokens": [
+        "Kesme taşla örülen kâgir taşıyıcı sistemi",
+        "aslına uygun biçimde yaşatan",
+        "toplumsal koruma bilinci",
+        "tarihî dokuyu çağdaş kentle",
+        "uyumlu bir bireşimde buluşturur"
+      ],
+      "acceptedAnswers": [
+        "Kesme taşla örülen kâgir taşıyıcı sistemi aslına uygun biçimde yaşatan toplumsal koruma bilinci tarihî dokuyu çağdaş kentle uyumlu bir bireşimde buluşturur.",
+        "Kesme taşla örülen kâgir taşıyıcı sistemi aslına uygun biçimde yaşatan toplumsal koruma bilinci tarihî dokuyu çağdaş kentle uyumlu bir bireşimde buluşturur"
+      ],
+      "explanation": "Avval tushum kelishigidagi to‘ldiruvchi (`Kesme taşla örülen kâgir taşıyıcı sistemi`), so‘ng sifatdosh (`aslına uygun biçimde yaşatan`), bosh gap egasi (`toplumsal koruma bilinci`), ob’yekt va vosita guruhi (`tarihî dokuyu çağdaş kentle`) hamda yakuniy kesim (`uyumlu bir bireşimde buluşturur`) joylashadi.",
+      "explanationRu": "Сначала идёт дополнение причастного оборота (`Kesme taşla örülen kâgir taşıyıcı sistemi`), затем причастие (`aslına uygun biçimde yaşatan`), подлежащее (`toplumsal koruma bilinci`), дополнения (`tarihî dokuyu çağdaş kentle`) и сказуемое (`uyumlu bir bireşimde buluşturur`).",
+      "wrongFeedback": "Tartib: 1) «Kesme taşla örülen kâgir taşıyıcı sistemi» → 2) «aslına uygun biçimde yaşatan» → 3) «toplumsal koruma bilinci» → 4) «tarihî dokuyu çağdaş kentle» → 5) «uyumlu bir bireşimde buluşturur».",
+      "wrongFeedbackRu": "Порядок: 1) «Kesme taşla örülen kâgir taşıyıcı sistemi» → 2) «aslına uygun biçimde yaşatan» → 3) «toplumsal koruma bilinci» → 4) «tarihî dokuyu çağdaş kentle» → 5) «uyumlu bir bireşimde buluşturur»."
+    },
+    {
+      "id": "q_tr_c1_31_m3",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "San’at tarixi va me’morchilik atamalarining ta’riflari qaysi qatorda 100% aniq va chalg‘itmasdan berilgan?",
+      "textRu": "В каком варианте определения терминов истории искусства и архитектуры даны на 100% точно и без подмены понятий?",
+      "options": [
+        "`Fresk` — nam suvoq ustiga ishlangan devoriy surat; `tezhip` — qo‘lyozmalarni zarhal naqsh bilan bezash; `revak` — ustun va ravoqli usti yopiq hovli ayvoni; `payanda` — devor va gumbaz yukini tutib turuvchi tirgak (kontrfors)",
+        "`Fresk` — suv yuzasida chiziladigan rasm; `tezhip` — toshga o‘yilgan qadimiy yozuv; `revak` — yopiq qimmatbaho bozor; `payanda` — tahorat favvorasi",
+        "`Bedesten` — ko‘p qatlamli arxeologik tepalik; `höyük` — masjid mehrobi; `ebru` — rangli shisha deraza; `kabartma` — ko‘rgazma katalogi",
+        "`Şadırvan` — muhtasham bosh darvoza peshtoqi; `taç kapı` — miniatyura rassomi; `nakkaş` — muzey kuratori; `vitray` — sirlangan devor koshini"
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda barcha to‘rtta atama aniq ta’riflangan: `fresk` (nam suvoqqa devoriy surat), `tezhip` (qo‘lyozma zarhal bezagi), `revak` (ravoqli ayvon), `payanda` (kontrfors/tirgak).",
+      "explanationRu": "В 1-м варианте все четыре определения точны: `fresk` (роспись по сырой штукатурке), `tezhip` (золочение рукописей), `revak` (арочная галерея), `payanda` (контрфорс).",
+      "explanations": [
+        "To‘g‘ri! Har to‘rtala san’at tarixi va me’morchilik atamasi benuqson ta’riflangan.",
+        "Suv yuzasidagi rasm — `ebru`, tosh yozuv — `yazıt`, yopiq bozor — `bedesten`, favvora — `şadırvan`.",
+        "Arxeologik tepalik — `höyük`, yopiq bozor — `bedesten`, rangli shisha — `vitray`, relyef — `kabartma`.",
+        "Peshtoq — `taç kapı`, favvora — `şadırvan`, miniatyurachi — `nakkaş`, sirlangan koshin — `çini`."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_31_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Noqonuniy qazishmalar natijasida chet elga olib chiqilgan madaniy boyliklarning qaytarish jarayonini tezlashtirish uchun muhofaza kengashi barcha arxeologik topilmalarning to‘liq inventarini tuzdi» ma’nosini eng aniq beruvchi turkcha jumlani tanlang:",
+    "textRu": "Закрепление: выберите турецкое предложение, наиболее точно передающее смысл «Чтобы ускорить процесс возврата культурных ценностей, вывезенных за границу в результате незаконных раскопок, совет по охране наследия составил полный инвентарь всех археологических находок»:",
+    "options": [
+      "Yasal kazılarla sergilenen çağdaş sanat eserlerinin perspektif çizimini geliştirmek için küratör yeni bir vitray kataloğu hazırladı.",
+      "Yasa dışı kazılar sonucunda yurt dışına çıkarılan kültür varlıklarının iade sürecini hızlandırmak amacıyla koruma kurulu, tüm arkeolojik buluntuların eksiksiz envanterini çıkardı.",
+      "Sivil mimari kapsamında yenilenen kervansarayın doğal aydınlatmasını artırmak için zanaatkârlar kesme taş payandaları kaldırdı.",
+      "Dünya mirası listesindeki antik kentin akustiğini ölçmek amacıyla mimarlar minyatür ve ebru tekniklerini inceledi."
+    ],
+    "correctIndex": 1,
+    "explanation": "«Madaniy boyliklar» = `kültür varlıkları`, «qaytarish jarayoni» = `iade süreci`, «muhofaza kengashi» = `koruma kurulu`, «arxeologik topilmalar» = `arkeolojik buluntular`, «inventar tuzmoq» = `envanterini çıkarmak`.",
+    "explanationRu": "«Культурные ценности» = `kültür varlıkları`, «процесс возврата» = `iade süreci`, «совет по охране» = `koruma kurulu`, «археологические находки» = `arkeolojik buluntular`, «составить опись» = `envanterini çıkarmak`.",
+    "explanations": [
+      "Bu gap zamonaviy san’at ko‘rgazmasi va vitraj katalogi haqida.",
+      "To‘g‘ri! Barcha beshta asosiy madaniy meros atamasi (`kültür varlıkları`, `iade süreci`, `koruma kurulu`, `arkeolojik buluntular`, `envanterini çıkarmak`) benuqson qo‘llangan.",
+      "Bu gap karvonsaroy tirgaklarini olib tashlash haqida — asl mazmunga zid.",
+      "Bu gap antik shahar akustikasi va ebru haqida."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "çini",
+      "turkishMeaningUz": "me’moriy devor va bezak uchun ishlatiladigan sirlangan sopol koshin plitasi (masalan, İznik çinisi)",
+      "turkishMeaningRu": "глазурованный архитектурный изразец, расписная керамическая плитка",
+      "uzbekLookalike": "chinni",
+      "uzbekMeaning": "farfor idish-tovoq, choy piyola va choynak (TR: porselen)",
+      "exampleTr": "Tarihî caminin mihrabını çevreleyen on altıncı yüzyıl İznik çinileri, eşsiz renk canlılığını hâlâ koruyor."
+    },
+    {
+      "turkish": "cephe",
+      "turkishMeaningUz": "me’morchilikda binoning old yoki yon ko‘rinishi — fasad (harbiy frontdan tashqari)",
+      "turkishMeaningRu": "фасад здания в архитектуре (помимо военного значения «фронт»)",
+      "uzbekLookalike": "jabha",
+      "uzbekMeaning": "asosan urush jabhasi yoki kurash maydoni (bino fasadi uchun o‘zbekchada «fasad / old tomon» ishlatiladi)",
+      "exampleTr": "Restorasyon ekibi, kâgir yapının güney cephesindeki taş kabartmaları kimyasal kullanmadan temizledi."
+    },
+    {
+      "turkish": "kemer",
+      "turkishMeaningUz": "me’morchilikda ikki ustunni birlashtiruvchi yoy shaklidagi ravoq / arka (kundalikda belbog‘)",
+      "turkishMeaningRu": "арка в архитектуре (помимо бытового значения «ремень»)",
+      "uzbekLookalike": "kamar",
+      "uzbekMeaning": "asosan belga taqiladigan belbog‘ (me’morchilikda o‘zbekchada «ravoq / arka» deyiladi)",
+      "exampleTr": "Avluyu çevreleyen sivri kemerler ve zarif revaklar, yapının taşıyıcı sistemine hem direnç hem de ritim kazandırıyor."
+    }
+  ],
+  "coversAuditGaps": [
+    "C1 architectural, cultural heritage conservation, and art-history reading comprehension (450+ word analytical essay integrating 84 domain lemmas: külliye, taç kapı, kâgir, mekân kurgusu, sit alanı, yeniden işlevlendirme, ikonografi, bireşim)",
+    "TDK circumflex precision in cultural texts (kâgir, tarihî, mekân, zanaatkâr) and Uzbek-Turkish architectural false friends (çini/porselen, cephe/fasad, kemer/ravoq)"
+  ],
+  "culturalNoteUz": "Turkiya me’morchiligi va san’at tarixi O‘zbekistonning Samarqand, Buxoro va Xiva me’moriy maktablari bilan teran tarixiy ildizlarga ega: Saljuqiy `taç kapı`, `medrese`, `kervansaray` va `çini` an’analari Markaziy Osiyo hunarmandchiligi bilan uzviy bog‘lanib, Onado‘lida Mimar Sinan boshchiligidagi klassik `külliye` cho‘qqisiga ko‘tarilgan. Bugungi kunda Turkiyada madaniy yodgorliklarni himoya qilish «Kültür Varlıklarını Koruma Bölge Kurulu» qarorlari va «sit alanı» maqomi orqali tartibga solinadi; `ebru`, `hat sanatı`, `tezhip` va `çini` san’atlari esa UNESCO ning nomoddiy madaniy merosi (`somut olmayan miras`) sifatida alohida qadrlanadi.",
+  "culturalNoteRu": "Архитектура и искусство Турции имеют глубокие общие корни с архитектурными школами Самарканда, Бухары и Хивы: сельджукские `taç kapı`, `medrese`, `kervansaray` и `çini` перекликаются с традициями Центральной Азии и достигают вершины в классических комплексах `külliye` Мимара Синана. Сегодня охрана памятников в Турции регулируется региональными советами по охране (`Koruma Kurulu`) и режимом охранных зон (`sit alanı`), а `ebru`, `hat sanatı`, `tezhip` и `çini` особо оберегаются как нематериальное культурное наследие ЮНЕСКО.",
+  "reviewStatus": "published"
+}

@@ -56,4 +56,41 @@ void main() {
       'Boğ içida `push()` va Isʼhoq',
     );
   });
+
+  test(
+    'converts Uzbek across physics, CL, and Turkish while protecting LaTeX, Windows labels, and Turkish words',
+    () {
+      expect(
+        updatedCourseText(
+          r'O‘lchash va kuch: $E_k = \frac{1}{2}mv^2$, \cosh x va Kirchhoff qonuni.',
+          'course_physics_01',
+        ),
+        r'Ölçaş va kuç: $E_k = \frac{1}{2}mv^2$, \cosh x va Kirchhoff qonuni.',
+      );
+
+      expect(
+        updatedCourseText(
+          'Shift, Control Panel, Share, Sheet, Shortcut, Chrome va Windows oynasini oching.',
+          'course_computer_literacy_01',
+        ),
+        'Shift, Control Panel, Share, Sheet, Shortcut, Chrome va Windows oynasini oçing.',
+      );
+
+      expect(
+        updatedCourseText(
+          "İstanbul'da, Oslo'da çalışıyorum, teşekkürler!",
+          'course_turkish_01',
+        ),
+        "İstanbul'da, Oslo'da çalışıyorum, teşekkürler!",
+      );
+
+      expect(
+        updatedCourseText(
+          "O‘zbek tilida «Oslo'da çalışıyorum» va «İstanbul'da teşekkürler» boshqacha qo‘llanadi.",
+          'course_turkish_01',
+        ),
+        "Özbek tilida «Oslo'da çalışıyorum» va «İstanbul'da teşekkürler» boşqaça qöllanadi.",
+      );
+    },
+  );
 }

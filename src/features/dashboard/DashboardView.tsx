@@ -5,11 +5,11 @@ import {
   Atom,
   Bell,
   BookOpen,
+  Brain,
   Calculator,
   ChartNoAxesColumn,
   ChevronDown,
   Clock,
-  Code2,
   Compass,
   Crown,
   Flame,
@@ -17,6 +17,7 @@ import {
   Gamepad2,
   Languages,
   MessagesSquare,
+  Monitor,
   Orbit,
   Play,
   Search,
@@ -41,6 +42,7 @@ import {
 import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
 import { AdaptiveCycleEngine, type AdaptiveStepKey } from '@/domain/personalization/AdaptiveCycleEngine';
 import { AdaptiveCyclePanel } from '@/features/adaptive/AdaptiveCyclePanel';
+import { StudentGroupAssignments } from '@/features/assignments/StudentGroupAssignments';
 import type { DailyActivitySummary } from '@/domain/repositories/ILearnerRepository';
 import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { Avatar } from '@/presentation/components/Avatar';
@@ -363,7 +365,7 @@ export function DashboardView({
       {/* =====================================================================
           TOP NAVBAR ROW: Search (Ctrl+K), Notifications, Streak, User Profile
          ===================================================================== */}
-      <div className="fade-up relative flex flex-wrap items-center justify-between gap-3">
+      <div className="fade-up relative z-40 flex flex-wrap items-center justify-between gap-3">
         {/* Search Bar */}
         <div className="relative min-w-0 flex-1 sm:max-w-md lg:max-w-lg">
           <div className="flex h-11 items-center gap-2.5 rounded-lg border border-[var(--control-border)] bg-paper px-3.5 focus-within:border-brand">
@@ -383,7 +385,7 @@ export function DashboardView({
           </div>
 
           {searchQuery.trim().length > 0 && (
-            <div className="absolute top-13 right-0 left-0 z-30 rounded-2xl border border-hairline bg-paper p-2 shadow-2xl backdrop-blur-xl">
+            <div className="absolute top-13 right-0 left-0 z-[85] rounded-2xl border border-hairline bg-paper p-2 shadow-2xl backdrop-blur-xl">
               {searchResults.length > 0 ? (
                 <ul className="space-y-1">
                   {searchResults.map((item) => (
@@ -434,7 +436,10 @@ export function DashboardView({
             </button>
 
             {showNotifications && (
-              <div className="absolute inset-x-0 top-full z-30 mt-2 rounded-2xl border border-hairline bg-paper p-4 shadow-2xl sm:left-auto sm:w-72">
+              <div
+                data-testid="dashboard-reminders-popover"
+                className="absolute inset-x-0 top-full z-[90] mt-2 rounded-2xl border border-hairline bg-paper p-4 shadow-2xl sm:left-auto sm:w-72"
+              >
                 <p className="text-xs font-extrabold text-ink">{t('dashboard.reminders')}</p>
                 <p className="mt-1.5 text-xs leading-relaxed text-slatefine">{t('dashboard.dailyGoal')}{' '}<strong>{profile?.dailyMinutes ?? 15}{t('courses.minutes')}</strong>.{' '}
                   {started
@@ -788,7 +793,9 @@ export function DashboardView({
                   : isEng
                   ? Languages
                   : isIt
-                  ? Code2
+                  ? Monitor
+                  : c.subject === 'logic'
+                  ? Brain
                   : Atom;
 
                 return (
@@ -879,11 +886,11 @@ export function DashboardView({
                   },
                 },
                 {
-                  id: 'sub_it',
-                  label: 'IT',
-                  symbol: '</>',
+                  id: 'sub_physics',
+                  label: courses.find((c) => c.id === 'course_physics_01')?.title ?? 'Fizika',
+                  icon: Atom,
                   onClick: () => {
-                    const target = courses.find((c) => c.subject === 'it');
+                    const target = courses.find((c) => c.subject === 'physics' || c.id === 'course_physics_01');
                     if (target) void handleCourseAction(target.id);
                     else onOpenCourses();
                   },
@@ -891,7 +898,7 @@ export function DashboardView({
                 {
                   id: 'sub_logic',
                   label: t('admin.logic'),
-                  icon: Atom,
+                  icon: Brain,
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'logic');
                     if (target) void handleCourseAction(target.id);
@@ -1083,6 +1090,24 @@ export function DashboardView({
           </section>
         </div>
       </div>
+
+      {/* =====================================================================
+          B2B GROUP ASSIGNMENTS (gracefully hidden in demo or when empty)
+         ===================================================================== */}
+      <StudentGroupAssignments
+        completedLessonIds={profile?.completedLessonIds ?? []}
+        onOpenAssignment={(assignment) => {
+          void (async () => {
+            if (assignment.courseId && assignment.courseId !== course?.id) {
+              try {
+                await selectCourse(assignment.courseId);
+              } catch { /* stay on current course if switch fails */ }
+            }
+            if (assignment.lessonId) onContinueLesson(assignment.lessonId);
+            else onOpenRoadmap();
+          })();
+        }}
+      />
 
       {/* =====================================================================
           5-STEP ADAPTIVE LEARNING LOOP & EXPLAINABLE AI (6 PERSONALIZATION INPUTS)

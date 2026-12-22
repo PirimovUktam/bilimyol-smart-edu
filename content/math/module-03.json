@@ -1,6 +1,7 @@
 {
   "courseId": "course_math_01",
   "roadmapOrderStart": 92,
+  "moduleTitleRu": "Степени, квадратные корни и многочлены",
   "skills": [
     {
       "id": "skill_math_powers",
@@ -8,7 +9,9 @@
       "code": "MATH_POW",
       "description": "Darajaning ma’nosi va daraja xossalari.",
       "order": 3,
-      "icon": "calculator"
+      "icon": "calculator",
+      "nameRu": "Степень",
+      "descriptionRu": "Смысл степени и свойства степеней."
     },
     {
       "id": "skill_math_roots",
@@ -16,7 +19,9 @@
       "code": "MATH_SQRT",
       "description": "Kvadrat ildizning ma’nosi va oddiy hisoblashlar.",
       "order": 4,
-      "icon": "calculator"
+      "icon": "calculator",
+      "nameRu": "Квадратный корень",
+      "descriptionRu": "Смысл квадратного корня и простые вычисления."
     }
   ],
   "lessons": [
@@ -36,43 +41,107 @@
       "checks": [
         {
           "text": "5 + 3 × 4 = ?",
-          "options": ["17", "32", "20"],
+          "options": [
+            "17",
+            "32",
+            "20"
+          ],
           "correctIndex": 0,
           "explanation": "Avval ko‘paytirish: 3 × 4 = 12. Keyin 5 + 12 = 17.",
           "checkpoint": "application",
-          "verify": "n(answer) === 5 + 3 * 4"
+          "verify": "n(answer) === 5 + 3 * 4",
+          "textRu": "Вычислите: 5 + 3 × 4 = ?",
+          "optionsRu": [
+            "17",
+            "32",
+            "20"
+          ],
+          "explanationRu": "Сначала умножение: 3 × 4 = 12. Затем 5 + 12 = 17."
         },
         {
           "text": "(5 + 3) × 4 = ?",
-          "options": ["32", "17", "23"],
+          "options": [
+            "32",
+            "17",
+            "23"
+          ],
           "correctIndex": 0,
           "explanation": "Qavs birinchi bajariladi: 5 + 3 = 8. Keyin 8 × 4 = 32.",
           "checkpoint": "application",
-          "verify": "n(answer) === (5 + 3) * 4"
+          "verify": "n(answer) === (5 + 3) * 4",
+          "textRu": "Вычислите: (5 + 3) × 4 = ?",
+          "optionsRu": [
+            "32",
+            "17",
+            "23"
+          ],
+          "explanationRu": "Скобки выполняются первыми: 5 + 3 = 8. Затем 8 × 4 = 32."
         },
         {
           "text": "20 − 12 ÷ 4 = ?",
-          "options": ["17", "2", "8"],
+          "options": [
+            "17",
+            "2",
+            "8"
+          ],
           "correctIndex": 0,
           "explanation": "Avval bo‘lish: 12 ÷ 4 = 3. Keyin 20 − 3 = 17.",
           "checkpoint": "application",
-          "verify": "n(answer) === 20 - 12 / 4"
+          "verify": "n(answer) === 20 - 12 / 4",
+          "textRu": "Вычислите: 20 − 12 ÷ 4 = ?",
+          "optionsRu": [
+            "17",
+            "2",
+            "8"
+          ],
+          "explanationRu": "Сначала деление: 12 ÷ 4 = 3. Затем 20 − 3 = 17."
         },
         {
           "text": "Qaysi amal qo‘shishdan oldin bajariladi?",
-          "options": ["Ko‘paytirish", "Qo‘shish", "Ikkalasi bir vaqtda"],
+          "options": [
+            "Ko‘paytirish",
+            "Qo‘shish",
+            "Ikkalasi bir vaqtda"
+          ],
           "correctIndex": 0,
           "explanation": "Ko‘paytirish va bo‘lish qo‘shish-ayirishdan oldin bajariladi, masalan 2 + 3 × 4 da avval 3 × 4 = 12.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Какое действие выполняется раньше сложения?",
+          "optionsRu": [
+            "Умножение",
+            "Сложение",
+            "Оба одновременно"
+          ],
+          "explanationRu": "Умножение и деление выполняются раньше сложения и вычитания, например в 2 + 3 × 4 сначала вычисляется 3 × 4 = 12."
         },
         {
           "text": "Qavs ichidagi amallar qachon bajariladi?",
-          "options": ["Eng birinchi", "Eng oxirgi", "Tartib muhim emas"],
+          "options": [
+            "Eng birinchi",
+            "Eng oxirgi",
+            "Tartib muhim emas"
+          ],
           "correctIndex": 0,
           "explanation": "Qavs birinchi bajariladi, ichma-ich bo‘lsa eng ichkaridan boshlanadi: (3 + (4 − 1)) da avval 4 − 1.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Когда выполняются действия внутри скобок?",
+          "optionsRu": [
+            "В самую первую очередь",
+            "В самую последнюю очередь",
+            "Порядок не важен"
+          ],
+          "explanationRu": "Скобки выполняются первыми; если они вложены друг в друга, начинают с самых внутренних: в (3 + (4 − 1)) сначала 4 − 1."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Порядок действий и скобки",
+      "summaryRu": "Соблюдение порядка скобок, степеней, умножения и сложения.",
+      "hookRu": "Чему равно 3 + 4 × 2: 11 или 14? Чтобы все одинаково читали одну и ту же запись, приняты правила скобок и порядка действий. На этом уроке мы изучим этот порядок.",
+      "ruleRu": "Порядок действий: 1) скобки; 2) возведение в степень и извлечение корня; 3) умножение и деление (слева направо); 4) сложение и вычитание (слева направо). Действия одной ступени выполняются в порядке записи, слева направо.",
+      "exampleRu": "Простейший случай: 2 + 3 × 4. Сначала умножение: 3 × 4 = 12, затем 2 + 12 = 14. Со скобками: (2 + 3) × 4 = 5 × 4 = 20. Проверка: поскольку скобки выполняются первыми, результаты получаются разными.",
+      "guidedRu": "В выражении 2 × (3 + (4 − 1)) начинаем с внутренних скобок: 4 − 1 = 3, затем 3 + 3 = 6, в конце 2 × 6 = 12. Ошибка: просто читать запись слева направо и сначала складывать, а потом умножать; на самом деле скобки и умножение имеют приоритет. Дополнительный совет: полностью вычислите выражение внутри скобок, и только потом переходите к действиям снаружи.",
+      "recallRu": "Сначала скобки, затем степени, затем умножение и деление, в конце сложение и вычитание.",
+      "finishRu": "Вы освоили порядок действий; на следующем уроке изучим степени."
     },
     {
       "id": "lesson_math_powers_01",
@@ -90,43 +159,107 @@
       "checks": [
         {
           "text": "2⁴ = ?",
-          "options": ["16", "8", "24"],
+          "options": [
+            "16",
+            "8",
+            "24"
+          ],
           "correctIndex": 0,
           "explanation": "2 × 2 = 4, 4 × 2 = 8, 8 × 2 = 16. Ya’ni 2 to‘rt marta takrorlanadi.",
           "checkpoint": "application",
-          "verify": "n(answer) === 2 ** 4"
+          "verify": "n(answer) === 2 ** 4",
+          "textRu": "Вычислите: 2⁴ = ?",
+          "optionsRu": [
+            "16",
+            "8",
+            "24"
+          ],
+          "explanationRu": "2 × 2 = 4, 4 × 2 = 8, 8 × 2 = 16. То есть число 2 повторяется множителем четыре раза."
         },
         {
           "text": "5³ = ?",
-          "options": ["125", "15", "25"],
+          "options": [
+            "125",
+            "15",
+            "25"
+          ],
           "correctIndex": 0,
           "explanation": "5 × 5 = 25, 25 × 5 = 125.",
           "checkpoint": "application",
-          "verify": "n(answer) === 5 ** 3"
+          "verify": "n(answer) === 5 ** 3",
+          "textRu": "Вычислите: 5³ = ?",
+          "optionsRu": [
+            "125",
+            "15",
+            "25"
+          ],
+          "explanationRu": "Вычисляем произведение: 5 × 5 = 25, 25 × 5 = 125."
         },
         {
           "text": "10² + 10¹ = ?",
-          "options": ["110", "100", "20"],
+          "options": [
+            "110",
+            "100",
+            "20"
+          ],
           "correctIndex": 0,
           "explanation": "10² = 100, 10¹ = 10. Jami 100 + 10 = 110.",
           "checkpoint": "application",
-          "verify": "n(answer) === 10 ** 2 + 10"
+          "verify": "n(answer) === 10 ** 2 + 10",
+          "textRu": "Вычислите: 10² + 10¹ = ?",
+          "optionsRu": [
+            "110",
+            "100",
+            "20"
+          ],
+          "explanationRu": "10² = 100, 10¹ = 10. Всего 100 + 10 = 110."
         },
         {
           "text": "a⁰ (a ≠ 0) nimaga teng?",
-          "options": ["1", "0", "a"],
+          "options": [
+            "1",
+            "0",
+            "a"
+          ],
           "correctIndex": 0,
           "explanation": "Har qanday noldan farqli sonning nolinchi darajasi 1 ga teng: a⁰ = 1, masalan 5⁰ = 1.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Чему равно a⁰ (при a ≠ 0)?",
+          "optionsRu": [
+            "1",
+            "0",
+            "a"
+          ],
+          "explanationRu": "Нулевая степень любого отличного от нуля числа равна 1: a⁰ = 1, например 5⁰ = 1."
         },
         {
           "text": "3⁴ yozuvida 4 nimani bildiradi?",
-          "options": ["3 ni 4 marta ko‘paytirish", "3 ni 4 ga qo‘shish", "4 ni 3 marta ko‘paytirish"],
+          "options": [
+            "3 ni 4 marta ko‘paytirish",
+            "3 ni 4 ga qo‘shish",
+            "4 ni 3 marta ko‘paytirish"
+          ],
           "correctIndex": 0,
           "explanation": "4 ko‘rsatkich: 3 asosini necha marta takroriy ko‘paytirishni bildiradi, 3⁴ = 3 × 3 × 3 × 3.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Что означает цифра 4 в записи 3⁴?",
+          "optionsRu": [
+            "Умножить 3 само на себя 4 раза",
+            "Прибавить 4 к 3",
+            "Умножить 4 само на себя 3 раза"
+          ],
+          "explanationRu": "4 — показатель степени: он показывает, сколько раз основание 3 берётся множителем: 3⁴ = 3 × 3 × 3 × 3."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Степень и её смысл",
+      "summaryRu": "Запись и вычисление повторного умножения в виде степени.",
+      "hookRu": "Сколько слоёв получится, если сложить лист бумаги пополам 10 раз? Каждое складывание умножает число слоёв на 2, то есть мы повторяем множитель 2 десять раз: 2¹⁰. Степень кратко записывает повторное умножение, и на этом уроке мы её изучим.",
+      "ruleRu": "aⁿ = a × a × ... × a (n раз), a⁰ = 1 (a ≠ 0), a¹ = a. Здесь a — основание степени, n — показатель степени: например, в 2⁵ основание равно 2, а показатель равен 5.",
+      "exampleRu": "Простейший пример: 2³ = 2 × 2 × 2 = 8. Далее 2⁵ = 2 × 2 × 2 × 2 × 2 = 32. Точно так же 3² = 9, 3³ = 27, 10⁴ = 10 000. Проверка: на каждом шаге умножайте результат ещё раз на основание.",
+      "guidedRu": "Вычислим 2⁴: последовательно умножаем основание — 2 × 2 = 4, 4 × 2 = 8, 8 × 2 = 16. Ошибка: считать 2⁴ как 2 × 4 = 8; на самом деле показатель говорит, сколько раз повторяется основание, а не умножается на него. Дополнительный совет: значение 2⁴ должно быть больше 2 × 4 = 8 — это сразу помогает заметить ошибку.",
+      "recallRu": "Степень — это повторное умножение. a⁰ = 1 (a ≠ 0), a¹ = a.",
+      "finishRu": "Вы научились вычислять степени; следующий урок посвящён их свойствам."
     },
     {
       "id": "lesson_math_power_rules_01",
@@ -144,42 +277,106 @@
       "checks": [
         {
           "text": "2³ × 2² = ?",
-          "options": ["32", "64", "12"],
+          "options": [
+            "32",
+            "64",
+            "12"
+          ],
           "correctIndex": 0,
           "explanation": "Asos bir xil, ko‘rsatkichlarni qo‘shamiz: 2³⁺² = 2⁵ = 32.",
           "checkpoint": "application",
-          "verify": "n(answer) === 2 ** 3 * 2 ** 2"
+          "verify": "n(answer) === 2 ** 3 * 2 ** 2",
+          "textRu": "Вычислите: 2³ × 2² = ?",
+          "optionsRu": [
+            "32",
+            "64",
+            "12"
+          ],
+          "explanationRu": "Основания одинаковые, складываем показатели: 2³⁺² = 2⁵ = 32."
         },
         {
           "text": "5⁴ ÷ 5² = ?",
-          "options": ["25", "5", "10"],
+          "options": [
+            "25",
+            "5",
+            "10"
+          ],
           "correctIndex": 0,
           "explanation": "Bo‘lishda ko‘rsatkichlar ayiriladi: 5⁴⁻² = 5² = 25.",
           "checkpoint": "application",
-          "verify": "n(answer) === 5 ** 4 / 5 ** 2"
+          "verify": "n(answer) === 5 ** 4 / 5 ** 2",
+          "textRu": "Вычислите: 5⁴ ÷ 5² = ?",
+          "optionsRu": [
+            "25",
+            "5",
+            "10"
+          ],
+          "explanationRu": "При делении показатели вычитаются: 5⁴⁻² = 5² = 25."
         },
         {
           "text": "(3²)³ = ?",
-          "options": ["3⁶", "3⁵", "9⁶"],
+          "options": [
+            "3⁶",
+            "3⁵",
+            "9⁶"
+          ],
           "correctIndex": 0,
           "explanation": "Daraja ustida daraja: ko‘rsatkichlar ko‘paytiriladi, 2 × 3 = 6, demak 3⁶.",
-          "checkpoint": "application"
+          "checkpoint": "application",
+          "textRu": "Упростите: (3²)³ = ?",
+          "optionsRu": [
+            "3⁶",
+            "3⁵",
+            "9⁶"
+          ],
+          "explanationRu": "Степень в степени: показатели перемножаются, 2 × 3 = 6, значит 3⁶."
         },
         {
           "text": "aᵐ × aⁿ da ko‘rsatkichlar bilan nima qilinadi?",
-          "options": ["Qo‘shiladi", "Ko‘paytiriladi", "Ayiriladi"],
+          "options": [
+            "Qo‘shiladi",
+            "Ko‘paytiriladi",
+            "Ayiriladi"
+          ],
           "correctIndex": 0,
           "explanation": "Bir xil asosli darajalar ko‘paytirilganda ko‘rsatkichlar qo‘shiladi: aᵐ × aⁿ = aᵐ⁺ⁿ.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Что делают с показателями в выражении aᵐ × aⁿ?",
+          "optionsRu": [
+            "Складывают",
+            "Перемножают",
+            "Вычитают"
+          ],
+          "explanationRu": "При умножении степеней с одинаковым основанием показатели складываются: aᵐ × aⁿ = aᵐ⁺ⁿ."
         },
         {
           "text": "aᵐ ÷ aⁿ (a ≠ 0) qanday yoziladi?",
-          "options": ["aᵐ⁻ⁿ", "aᵐⁿ", "aⁿ⁻ᵐ"],
+          "options": [
+            "aᵐ⁻ⁿ",
+            "aᵐⁿ",
+            "aⁿ⁻ᵐ"
+          ],
           "correctIndex": 0,
           "explanation": "Bo‘lishda ko‘rsatkichlar ayiriladi: aᵐ ÷ aⁿ = aᵐ⁻ⁿ, masalan 2⁵ ÷ 2² = 2³.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Как записывается aᵐ ÷ aⁿ (при a ≠ 0)?",
+          "optionsRu": [
+            "aᵐ⁻ⁿ",
+            "aᵐⁿ",
+            "aⁿ⁻ᵐ"
+          ],
+          "explanationRu": "При делении показатели вычитаются: aᵐ ÷ aⁿ = aᵐ⁻ⁿ, например 2⁵ ÷ 2² = 2³."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Свойства степеней",
+      "summaryRu": "Правила умножения, деления степеней и возведения степени в степень.",
+      "hookRu": "2³ × 2² = 8 × 4 = 32, а это 2⁵. При умножении степеней с одинаковым основанием показатели складываются. Это не случайность, а правило; на этом уроке мы изучим все его виды.",
+      "ruleRu": "aᵐ × aⁿ = aᵐ⁺ⁿ (при умножении показатели складываются), aᵐ ÷ aⁿ = aᵐ⁻ⁿ (a ≠ 0, при делении вычитаются), (aᵐ)ⁿ = aᵐⁿ (степень в степени), (ab)ⁿ = aⁿbⁿ (степень произведения). Правила действуют при одинаковых основаниях или одинаковых показателях.",
+      "exampleRu": "Простейший пример: 2² × 2³ = 2²⁺³ = 2⁵ = 32. Проверка: 4 × 8 = 32. (3²)³ = 3⁶ = 729, так как 9³ = 729. 5⁴ ÷ 5² = 5² = 25, так как 625 ÷ 25 = 25.",
+      "guidedRu": "3⁵ × 3 ÷ 3² = 3⁵⁺¹⁻² = 3⁴ = 81: при умножении показатель прибавляется, при делении вычитается. Ошибка: применять правило, когда основания разные; выражение 2³ × 5² нельзя упростить этим правилом, так как основания (2 и 5) не равны. Дополнительный совет: сначала сравните основания, а затем выбирайте правило.",
+      "recallRu": "При умножении показатели складываются, при делении вычитаются, при возведении степени в степень перемножаются.",
+      "finishRu": "Вы применили свойства степеней; следующий урок посвящён квадратному корню."
     },
     {
       "id": "lesson_math_square_root_01",
@@ -197,43 +394,107 @@
       "checks": [
         {
           "text": "√81 = ?",
-          "options": ["9", "8", "81"],
+          "options": [
+            "9",
+            "8",
+            "81"
+          ],
           "correctIndex": 0,
           "explanation": "Qaysi sonning kvadrati 81? 9² = 81, demak √81 = 9.",
           "checkpoint": "application",
-          "verify": "n(answer) === Math.sqrt(81)"
+          "verify": "n(answer) === Math.sqrt(81)",
+          "textRu": "Вычислите: √81 = ?",
+          "optionsRu": [
+            "9",
+            "8",
+            "81"
+          ],
+          "explanationRu": "Квадрат какого числа равен 81? 9² = 81, значит √81 = 9."
         },
         {
           "text": "√144 = ?",
-          "options": ["12", "14", "72"],
+          "options": [
+            "12",
+            "14",
+            "72"
+          ],
           "correctIndex": 0,
           "explanation": "Qaysi sonning kvadrati 144? 12² = 144, demak √144 = 12.",
           "checkpoint": "application",
-          "verify": "n(answer) === Math.sqrt(144)"
+          "verify": "n(answer) === Math.sqrt(144)",
+          "textRu": "Вычислите: √144 = ?",
+          "optionsRu": [
+            "12",
+            "14",
+            "72"
+          ],
+          "explanationRu": "Квадрат какого числа равен 144? 12² = 144, значит √144 = 12."
         },
         {
           "text": "√(36 × 4) = ?",
-          "options": ["12", "72", "6"],
+          "options": [
+            "12",
+            "72",
+            "6"
+          ],
           "correctIndex": 0,
           "explanation": "36 × 4 = 144, keyin √144 = 12, chunki 12² = 144.",
           "checkpoint": "application",
-          "verify": "n(answer) === Math.sqrt(36 * 4)"
+          "verify": "n(answer) === Math.sqrt(36 * 4)",
+          "textRu": "Вычислите: √(36 × 4) = ?",
+          "optionsRu": [
+            "12",
+            "72",
+            "6"
+          ],
+          "explanationRu": "36 × 4 = 144, затем √144 = 12, так как 12² = 144."
         },
         {
           "text": "Kvadrat ildiz qaysi amalning teskarisi?",
-          "options": ["Daraja", "Ko‘paytirish", "Qo‘shish"],
+          "options": [
+            "Daraja",
+            "Ko‘paytirish",
+            "Qo‘shish"
+          ],
           "correctIndex": 0,
           "explanation": "Kvadratga ko‘tarish va kvadrat ildiz o‘zaro teskari: 7² = 49, √49 = 7.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Какому действию обратен квадратный корень?",
+          "optionsRu": [
+            "Возведению в степень",
+            "Умножению",
+            "Сложению"
+          ],
+          "explanationRu": "Возведение в квадрат и извлечение квадратного корня взаимно обратны: 7² = 49, √49 = 7."
         },
         {
           "text": "√0 nimaga teng?",
-          "options": ["0", "1", "Aniqlanmagan"],
+          "options": [
+            "0",
+            "1",
+            "Aniqlanmagan"
+          ],
           "correctIndex": 0,
           "explanation": "0² = 0, demak √0 = 0. Nol nomanfiy, shuning uchun ildiz ostida bo‘lishi mumkin.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Чему равен √0?",
+          "optionsRu": [
+            "0",
+            "1",
+            "Не определён"
+          ],
+          "explanationRu": "0² = 0, значит √0 = 0. Ноль неотрицателен, поэтому он может стоять под знаком корня."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Квадратный корень",
+      "summaryRu": "Смысл квадратного корня и извлечение корня из простых чисел.",
+      "hookRu": "Площадь квадратного сада равна 49 м². Сколько метров составляет его сторона? 7 × 7 = 49, значит сторона равна 7 м. Квадратный корень — действие, обратное возведению в квадрат; на этом уроке научимся его вычислять.",
+      "ruleRu": "√a = b, если b ≥ 0 и b² = a: a — подкоренное число, а результат b — неотрицательное число, квадрат которого равен a. Под корнем может стоять только a ≥ 0, так как квадрат никакого действительного числа не бывает отрицательным. Для произведения: √(ab) = √a × √b.",
+      "exampleRu": "Простейший случай: √9 = 3, так как 3² = 9. √64 = 8, так как 8² = 64. √144 = 12, так как 12² = 144. √2 ≈ 1,41, так как 1,41² ≈ 2; это число не является целым.",
+      "guidedRu": "Находя √81, спрашиваем: «Квадрат какого числа равен 81?» Получаем 9² = 81, значит 9. Ошибка: записывать √(a + b) как √a + √b; √(9 + 16) = √25 = 5, но √9 + √16 = 3 + 4 = 7 — они не равны. Дополнительный совет: проверяйте ответ возведением в квадрат: 5² = 25.",
+      "recallRu": "Квадратный корень обратен возведению в степень. Если b² = a и b ≥ 0, то √a = b.",
+      "finishRu": "Вы освоили квадратный корень; на следующем уроке перейдём к многочленам."
     },
     {
       "id": "lesson_math_polynomial_add_01",
@@ -251,40 +512,104 @@
       "checks": [
         {
           "text": "(2x + 4) + (3x + 1) = ?",
-          "options": ["5x + 5", "5x + 3", "6x + 4"],
+          "options": [
+            "5x + 5",
+            "5x + 3",
+            "6x + 4"
+          ],
           "correctIndex": 0,
           "explanation": "O‘xshash hadlarni guruhlaymiz: 2x + 3x = 5x va 4 + 1 = 5, natija 5x + 5.",
-          "checkpoint": "application"
+          "checkpoint": "application",
+          "textRu": "Упростите: (2x + 4) + (3x + 1) = ?",
+          "optionsRu": [
+            "5x + 5",
+            "5x + 3",
+            "6x + 4"
+          ],
+          "explanationRu": "Группируем подобные слагаемые: 2x + 3x = 5x и 4 + 1 = 5, результат 5x + 5."
         },
         {
           "text": "(5x − 2) − (2x + 3) = ?",
-          "options": ["3x − 5", "3x + 1", "7x + 1"],
+          "options": [
+            "3x − 5",
+            "3x + 1",
+            "7x + 1"
+          ],
           "correctIndex": 0,
           "explanation": "Qavs oldida minus, shuning uchun: 5x − 2 − 2x − 3. Keyin 5x − 2x = 3x va −2 − 3 = −5, natija 3x − 5.",
-          "checkpoint": "application"
+          "checkpoint": "application",
+          "textRu": "Упростите: (5x − 2) − (2x + 3) = ?",
+          "optionsRu": [
+            "3x − 5",
+            "3x + 1",
+            "7x + 1"
+          ],
+          "explanationRu": "Перед скобками стоит минус, поэтому получаем: 5x − 2 − 2x − 3. Далее 5x − 2x = 3x и −2 − 3 = −5, результат 3x − 5."
         },
         {
           "text": "4a + 3b − 2a + b = ?",
-          "options": ["2a + 4b", "2a + 2b", "6a + 4b"],
+          "options": [
+            "2a + 4b",
+            "2a + 2b",
+            "6a + 4b"
+          ],
           "correctIndex": 0,
           "explanation": "4a − 2a = 2a, 3b + b = 4b, natija 2a + 4b.",
-          "checkpoint": "application"
+          "checkpoint": "application",
+          "textRu": "Упростите: 4a + 3b − 2a + b = ?",
+          "optionsRu": [
+            "2a + 4b",
+            "2a + 2b",
+            "6a + 4b"
+          ],
+          "explanationRu": "Приводим подобные слагаемые: 4a − 2a = 2a, 3b + b = 4b, результат 2a + 4b."
         },
         {
           "text": "Qavs oldida minus bo‘lsa nima bo‘ladi?",
-          "options": ["Ichidagi hadlar ishorasi o‘zgaradi", "Hech narsa", "Faqat birinchi had o‘zgaradi"],
+          "options": [
+            "Ichidagi hadlar ishorasi o‘zgaradi",
+            "Hech narsa",
+            "Faqat birinchi had o‘zgaradi"
+          ],
           "correctIndex": 0,
           "explanation": "Minus qavs ichidagi har bir had ishorasini qarama-qarshisiga o‘zgartiradi.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Что происходит, если перед скобками стоит знак минус?",
+          "optionsRu": [
+            "Знаки всех членов внутри меняются на противоположные",
+            "Ничего",
+            "Меняется только первый член"
+          ],
+          "explanationRu": "Минус меняет знак каждого члена внутри скобок на противоположный."
         },
         {
           "text": "Qaysi hadlar o‘xshash hisoblanadi?",
-          "options": ["Bir xil harf qismiga ega hadlar", "Bir xil ishoraga ega hadlar", "Barcha hadlar"],
+          "options": [
+            "Bir xil harf qismiga ega hadlar",
+            "Bir xil ishoraga ega hadlar",
+            "Barcha hadlar"
+          ],
           "correctIndex": 0,
           "explanation": "O‘xshash hadlar faqat koeffitsiyenti bilan farq qiladi, harf qismi bir xil bo‘ladi.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Какие слагаемые считаются подобными?",
+          "optionsRu": [
+            "Слагаемые с одинаковой буквенной частью",
+            "Слагаемые с одинаковым знаком",
+            "Все слагаемые"
+          ],
+          "explanationRu": "Подобные слагаемые отличаются только коэффициентом, а буквенная часть у них одинаковая."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Многочлены: сложение и вычитание",
+      "summaryRu": "Приведение подобных слагаемых и раскрытие скобок с учётом знаков.",
+      "hookRu": "Вы купили в магазине 3 тетради и 2 карандаша, а потом ещё 2 тетради и 1 карандаш. Сколько всего тетрадей и сколько карандашей? Тетради складываются только с тетрадями, а карандаши — только с карандашами. На этом уроке мы научимся складывать и вычитать многочлены.",
+      "ruleRu": "Многочлен — это сумма одночленов (членов). 1) Раскройте скобки: если перед скобками стоит минус, знаки всех членов внутри меняются на противоположные: a − (b + c) = a − b − c. 2) Объединяйте только подобные слагаемые (с одинаковой буквенной частью): 3x и 2x подобны, а 3x и 2y — нет.",
+      "exampleRu": "Простейший случай: 2x + 3x = 5x. (3x + 5) + (2x − 3) = 5x + 2, так как 3x + 2x = 5x и 5 − 3 = 2. При вычитании: (3x + 5) − (2x − 3) = 3x + 5 − 2x + 3 = x + 8. Проверка: при x = 1 левая часть 8 − (−1) = 9, правая часть 1 + 8 = 9.",
+      "guidedRu": "Сначала раскройте скобки, затем сгруппируйте подобные слагаемые: (5x − 2) − (2x + 3) = 5x − 2 − 2x − 3 = 3x − 5. Ошибка: относить минус только к первому члену и писать 5x − 2 − 2x + 3; на самом деле на член +3 минус тоже действует, и он становится −3. Дополнительный совет: раскрывая скобки, сразу прописывайте знак каждого члена, чтобы ошибка не осталась незамеченной.",
+      "recallRu": "Подобные слагаемые имеют одинаковую буквенную часть. Минус перед скобками меняет все знаки внутри скобок.",
+      "finishRu": "Вы научились складывать и вычитать многочлены; на следующем уроке изучим умножение скобок."
     },
     {
       "id": "lesson_math_polynomial_mul_01",
@@ -302,40 +627,104 @@
       "checks": [
         {
           "text": "4(x + 2) = ?",
-          "options": ["4x + 8", "4x + 2", "4x + 6"],
+          "options": [
+            "4x + 8",
+            "4x + 2",
+            "4x + 6"
+          ],
           "correctIndex": 0,
           "explanation": "4 ni har bir hadga ko‘paytiramiz: 4 · x = 4x, 4 · 2 = 8, natija 4x + 8.",
-          "checkpoint": "application"
+          "checkpoint": "application",
+          "textRu": "Раскройте скобки: 4(x + 2) = ?",
+          "optionsRu": [
+            "4x + 8",
+            "4x + 2",
+            "4x + 6"
+          ],
+          "explanationRu": "Умножаем 4 на каждый член: 4 · x = 4x, 4 · 2 = 8, результат 4x + 8."
         },
         {
           "text": "−2(x − 3) = ?",
-          "options": ["−2x + 6", "−2x − 6", "−2x − 3"],
+          "options": [
+            "−2x + 6",
+            "−2x − 6",
+            "−2x − 3"
+          ],
           "correctIndex": 0,
           "explanation": "−2 × x = −2x, −2 × (−3) = +6, natija −2x + 6.",
-          "checkpoint": "application"
+          "checkpoint": "application",
+          "textRu": "Раскройте скобки: −2(x − 3) = ?",
+          "optionsRu": [
+            "−2x + 6",
+            "−2x − 6",
+            "−2x − 3"
+          ],
+          "explanationRu": "Раскрываем скобки: −2 × x = −2x, −2 × (−3) = +6, результат −2x + 6."
         },
         {
           "text": "(x + 2)(x + 3) = ?",
-          "options": ["x² + 5x + 6", "x² + 6", "x² + 5x + 5"],
+          "options": [
+            "x² + 5x + 6",
+            "x² + 6",
+            "x² + 5x + 5"
+          ],
           "correctIndex": 0,
           "explanation": "To‘rt ko‘paytma: x · x = x², x · 3 = 3x, 2 · x = 2x, 2 · 3 = 6. O‘xshashlarni birlashtirsak: x² + 5x + 6.",
-          "checkpoint": "application"
+          "checkpoint": "application",
+          "textRu": "Раскройте скобки: (x + 2)(x + 3) = ?",
+          "optionsRu": [
+            "x² + 5x + 6",
+            "x² + 6",
+            "x² + 5x + 5"
+          ],
+          "explanationRu": "Четыре произведения: x · x = x², x · 3 = 3x, 2 · x = 2x, 2 · 3 = 6. Объединяя подобные, получаем x² + 5x + 6."
         },
         {
           "text": "a(b + c) qanday ochiladi?",
-          "options": ["ab + ac", "ab + c", "a + bc"],
+          "options": [
+            "ab + ac",
+            "ab + c",
+            "a + bc"
+          ],
           "correctIndex": 0,
           "explanation": "Taqsimot qonuni: a har bir hadga ko‘paytiriladi.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Как раскрывается выражение a(b + c)?",
+          "optionsRu": [
+            "ab + ac",
+            "ab + c",
+            "a + bc"
+          ],
+          "explanationRu": "По распределительному закону a умножается на каждый член в скобках."
         },
         {
           "text": "−3(2x − 1) = ?",
-          "options": ["−6x + 3", "−6x − 3", "6x − 3"],
+          "options": [
+            "−6x + 3",
+            "−6x − 3",
+            "6x − 3"
+          ],
           "correctIndex": 0,
           "explanation": "−3 × 2x = −6x, −3 × (−1) = +3, natija −6x + 3.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Раскройте скобки: −3(2x − 1) = ?",
+          "optionsRu": [
+            "−6x + 3",
+            "−6x − 3",
+            "6x − 3"
+          ],
+          "explanationRu": "Умножаем на −3 каждый член: −3 × 2x = −6x, −3 × (−1) = +3, результат −6x + 3."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Раскрытие скобок",
+      "summaryRu": "Распределительный закон и умножение двух скобок.",
+      "hookRu": "Ширина вашей комнаты (x + 2) метра, а длина — (x + 3) метра. Какова её площадь? Каждая часть стороны умножается отдельно, и получаются четыре части. Как раскрывать скобки, мы изучим на этом уроке.",
+      "ruleRu": "a(b + c) = ab + ac: число перед скобками умножается на каждый член внутри скобок. Для двух скобок (a + b)(c + d) = ac + ad + bc + bd: каждый член первых скобок умножается на каждый член вторых скобок. Не забывайте о минусе: −2(x − 3) = −2x + 6.",
+      "exampleRu": "Простейший случай: 3(x + 1) = 3x + 3. (x + 2)(x + 3) = x² + 3x + 2x + 6 = x² + 5x + 6. Проверка: при x = 1 получаем (1 + 2)(1 + 3) = 12, и 1² + 5 + 6 = 12.",
+      "guidedRu": "Умножьте каждый член на каждый: (x + 4)(x − 2) = x² − 2x + 4x − 8 = x² + 2x − 8. Ошибка: умножить только первые члены (x · x = x²) и пропустить остальные три произведения; на самом деле должно получиться четыре произведения. Дополнительный совет: сначала убедитесь, что вы получили четыре члена, а затем приводите подобные.",
+      "recallRu": "При раскрытии скобок внешний множитель умножается на каждый член. При умножении двух скобок каждый член умножается на каждый.",
+      "finishRu": "Вы научились раскрывать скобки; в следующем модуле перейдём к системам уравнений и функциям."
     }
   ]
 }

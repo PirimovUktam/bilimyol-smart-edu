@@ -1,0 +1,1377 @@
+{
+  "id": "lesson_tr_b1_23",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "23-qism · Zamonaviy ofisda suhbat: mehnat bozori va masofaviy ish",
+  "title": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+  "titleRu": "Рынок труда, удалённая работа и профессиональные навыки",
+  "summary": "Zamonaviy mehnat bozori leksikasi (iş piyasası, uzaktan/hibrit/esnek çalışma, tam/yarı zamanlı, serbest çalışan), mehnat shartnomasi va kompensatsiya atamalari (iş sözleşmesi, deneme süresi, asgari ücret, prim, zam, yıllık izin, istifa etmek) hamda jamoaviy ish va kasbiy ko‘nikmalar (öz disiplin, tükenmişlik, iş-yaşam dengesi, koordinasyon, analitik düşünme, uyum sağlamak).",
+  "summaryRu": "Лексика современного рынка труда (iş piyasası, uzaktan/hibrit/esnek çalışma, tam/yarı zamanlı, serbest çalışan), терминология трудовых отношений и оплаты (iş sözleşmesi, deneme süresi, asgari ücret, prim, zam, yıllık izin, istifa etmek), а также командные процессы и гибкие навыки (öz disiplin, tükenmişlik, iş-yaşam dengesi, koordinasyon, analitik düşünme, uyum sağlamak).",
+  "canDoUz": "Mehnat bozoridagi ish shakllari (masofaviy, gibrid, frilans, to‘liq/yarim stavka), shartnoma shartlari, maosh va kasbiy rivojlanish haqida B1 darajasida erkin fikr yurita olaman, sifatdosh, ravishdosh va o‘zlashtirma gaplardan foydalanib ish muhitini tahlil qila olaman.",
+  "canDoRu": "Могу свободно обсуждать на уровне B1 форматы занятости (удалённая, гибридная, фриланс, полная и частичная ставка), условия трудового договора, оплату труда и развитие навыков, используя причастия, деепричастия и косвенную речь.",
+  "sceneVisualId": "scene_modern_office",
+  "sceneVisualAltUz": "Zamonaviy ofisdagi keng yig‘ilish xonasida noutbuklar bilan gibrid ish tartibi va karyera ko‘nikmalarini muhokama qilayotgan uch hamkasb.",
+  "sceneVisualAltRu": "Трое коллег с ноутбуками в светлой переговорной современного офиса обсуждают гибридный формат работы и карьерные навыки.",
+  "hookUz": "Bugungi mehnat bozorida «ofisda to‘qqizdan oltigacha o‘tirish» yagona yo‘l emas: gibrid tartib, masofaviy loyihalar, frilans va moslashuvchan grafik oddiy holga aylandi. Lekin turkcha ish shartnomasida «zam», «yıllık izin», «deneme süresi» yoki «istifa etmek» kabi so‘zlarga duch kelganda ma’nosini aniq tushunish va «tükenmişlik» (kasbiy toliqish)dan qochib, «iş-yaşam dengesi»ni qurishni turk tilida ifodalash muhim!",
+  "hookRu": "На современном рынке труда работа в офисе с девяти до шести уже не единственный вариант: гибридный формат, удалённые проекты, фриланс и гибкий график стали нормой. В этом уроке вы освоите лексику трудовых отношений и научитесь точно говорить по-турецки об условиях контракта, продуктивности и балансе работы и жизни.",
+  "dialogueAudioId": "audio_tr_b1_23",
+  "dialogueLines": [
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın arkadaşlar! Bugünkü kısa toplantımızın gündemini önceden paylaşmıştım; bilişim sektöründeki yeni hibrit çalışma düzenimizin ilk ayını birlikte değerlendireceğiz.",
+      "uz": "Xayrli tong, do‘stlar! Bugungi qisqa yig‘ilishimiz kun tartibini oldindan ulashgan edim; axborot texnologiyalari sohasidagi yangi gibrid ish tartibimizning birinchi oyini birgalikda baholaymiz.",
+      "ru": "Доброе утро, коллеги! Повестку сегодняшнего короткого совещания я отправила заранее: вместе оценим первый месяц нашего нового гибридного формата работы в IT-секторе."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bence haftada üç gün evden çalışmak iş akışımızı epey hızlandırdı, Zeynep. Eskiden her sabah trafikte iki saat kaybediyordum; şimdi o vakti mesleki gelişim kurslarına ayırabiliyorum.",
+      "uz": "Menimcha, haftada uch kun uydan ishlash ish jarayonimizni ancha tezlashtirdi, Zeynep. Ilgari har tong tirbandlikda ikki soat yo‘qotardim; endi u vaqtni kasbiy rivojlanish kurslariga ajrata olyapman.",
+      "ru": "По-моему, работа из дома три дня в неделю заметно ускорила наш рабочий процесс, Зейнеп. Раньше я каждое утро терял по два часа в пробках, а теперь могу посвящать это время курсам профессионального развития."
+    },
+    {
+      "speaker": "Melis",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Gerçekten harika bir değişim! Ben iki yıldır serbest çalışan bir tasarımcı olarak farklı şirketlerle proje bazlı çalışıyorum ama son dönemde tam zamanlı bir ekibe katılmayı da düşünmeye başladım.",
+      "uz": "Rostdan ham ajoyib o‘zgarish! Men ikki yildan beri frilanser dizayner sifatida turli kompaniyalar bilan loyiha asosida ishlayapman, ammo so‘nggi paytlarda to‘liq stavkali jamoaga qo‘shilish haqida ham o‘ylay boshladim.",
+      "ru": "Действительно отличная перемена! Я уже два года как дизайнер-фрилансер работаю по проектам с разными компаниями, но в последнее время начала задумываться о переходе в команду на полную ставку."
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Senin gibi analitik düşünme ve problem çözme becerisi yüksek adaylar iş piyasasında hemen fark ediliyor, Melis. İnsan kaynakları müdürümüz, tasarım departmanına yeni bir uzman alınacağını dün bildirdi.",
+      "uz": "Seningdek tahliliy fikrlash va muammoni hal qilish ko‘nikmasi yuqori nomzodlar mehnat bozorida darhol ko‘zga tashlanadi, Melis. Kadrlar bo‘limi direktorimiz dizayn bo‘limiga yangi mutaxassis olinishini kecha ma’lum qildi.",
+      "ru": "Таких кандидатов с высоким уровнем аналитического мышления и решения проблем, как ты, на рынке труда замечают сразу, Мелис. Вчера наш директор по персоналу сообщил, что в отдел дизайна будут принимать нового специалиста."
+    },
+    {
+      "speaker": "Melis",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bunu duyduğuma çok sevindim! Peki iş sözleşmesinde çalışma koşulları, deneme süresi ve yıllık izin hakları nasıl düzenleniyor? Başvurmadan önce görev tanımını ayrıntılı incelemeliyim.",
+      "uz": "Buni eshitganimdan juda xursandman! Xo‘sh, mehnat shartnomasida mehnat sharoitlari, sinov muddati va yillik ta’til huquqlari qanday tartibga solinadi? Ariza topshirishdan oldin lavozim vazifalari tavsifini batafsil o‘rganishim kerak.",
+      "ru": "Очень рада это слышать! А как в трудовом договоре прописаны условия труда, испытательный срок и право на ежегодный отпуск? Перед подачей заявки мне стоит подробно изучить должностную инструкцию."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İki aylık deneme süresini tamamlayan her çalışan kalıcı kadroya geçiyor. Ayrıca mesai saati bittikten sonra kimseye mesaj atılmadığı için sağlıklı bir iş-yaşam dengesi kurulabiliyor.",
+      "uz": "Ikki oylik sinov muddatini yakunlagan har bir xodim doimiy shtatga o‘tadi. Bundan tashqari, ish soati tugaganidan keyin hech kimga xabar yuborilmagani uchun sog‘lom ish va shaxsiy hayot muvozanatini saqlash mumkin.",
+      "ru": "Каждый сотрудник, прошедший двухмесячный испытательный срок, переводится в постоянный штат. Кроме того, после окончания рабочих часов никому не пишут сообщения, поэтому удаётся поддерживать здоровый баланс работы и личной жизни."
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Katılıyorum; eski iş yerimde iş yükü arttıkça neredeyse tükenmişlik yaşıyordum, bu yüzden oradan istifa etmiştim. Burada ise adil bir iş bölümü yapıldığından ekipteki verimlilik belirgin biçimde yükselmiş olmalı.",
+      "uz": "Qo‘shilaman; avvalgi ish joyimda ish yuklamasi ortgani sayin deyarli kasbiy toliqishga uchrayotgan edim, shuning uchun u yerdan ishdan bo‘shagan edim. Bu yerda esa adolatli vazifa taqsimoti qilingani bois jamoadagi samaradorlik sezilarli darajada oshgan bo‘lsa kerak.",
+      "ru": "Согласна: на прежней работе с ростом нагрузки у меня уже почти наступило выгорание, поэтому я оттуда уволилась. А здесь благодаря справедливому распределению обязанностей продуктивность команды, должно быть, ощутимо выросла."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle! Yine de evden çalışırken güçlü bir öz disiplin geliştirmeseydik teslim tarihlerini yakalamakta zorlanırdık. Her cuma haftalık ilerlememizi düzenli olarak raporlamak koordinasyonumuzu çok güçlendirdi.",
+      "uz": "Albatta! Shunday bo‘lsa-da, uydan ishlayotganda kuchli o‘z-o‘zini intizomga solishni shakllantirmaganimizda edi, topshirish muddatlariga ulgurishda qiynalardik. Har juma haftalik siljishimizni muntazam hisobot qilish muvofiqlashtirishimizni juda mustahkamladi.",
+      "ru": "Безусловно! И всё же, если бы при работе из дома мы не выработали крепкую самодисциплину, нам было бы трудно укладываться в сроки сдачи. Регулярные пятничные отчёты о прогрессе очень укрепили нашу координацию."
+    },
+    {
+      "speaker": "Melis",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Uzaktan çalışmada iletişim becerisi de en az teknik bilgi kadar önemliymiş, bunu serbest projelerde yaşayarak öğrendim. Ücret, yıllık zam ve prim politikasını da insan kaynaklarıyla görüşürken soracağım.",
+      "uz": "Masofaviy ishda muloqot ko‘nikmasi ham kamida texnik bilimchalik muhim ekan, buni frilans loyihalarda boshdan kechirib o‘rgandim. Ish haqi, yillik maosh oshishi va mukofot siyosatini ham kadrlar bo‘limi bilan suhbatlashganda so‘rayman.",
+      "ru": "Оказывается, на удалёнке коммуникативные навыки важны не меньше технических знаний — я убедилась в этом на собственном опыте во фриланс-проектах. О политике оплаты, ежегодного повышения и премий я тоже спрошу на беседе с отделом кадров."
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika! Görev tanımını öğleden sonra sana göndereceğim; yeni ortama kısa sürede uyum sağlayacağına ve ekibimize taze bir enerji katacağına hiç şüphem yok.",
+      "uz": "Ajoyib! Lavozim vazifalari tavsifini tushdan keyin senga yuboraman; yangi muhitga qisqa muddatda moslashishingga va jamoamizga yangicha kuch bag‘ishlashingga hech shubham yo‘q.",
+      "ru": "Отлично! После обеда я отправлю тебе должностную инструкцию; нисколько не сомневаюсь, что ты быстро адаптируешься к новой среде и привнесёшь свежую энергию в нашу команду."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_23_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Ofisdagi suhbatga ko‘ra Zeynep nima sababdan avvalgi ish joyidan bo‘shagan va Burak masofaviy ishda muddatlarga ulgurish uchun nimani hal qiluvchi deb hisoblaydi?",
+    "textRu": "Согласно беседе в офисе, почему Зейнеп уволилась с прежней работы и что Бурак считает решающим для соблюдения сроков при удалённой работе?",
+    "options": [
+      "Zeynep maosh oshmagani uchun bo‘shagan; Burak ofisga har kuni borishni hal qiluvchi deb biladi",
+      "Zeynep ish yuklamasi ortib kasbiy toliqishga yaqinlashgani uchun bo‘shagan; Burak kuchli o‘z-o‘zini intizomga solish va har juma hisobot berishni hal qiluvchi deb biladi",
+      "Zeynep sinov muddatidan o‘ta olmagani uchun bo‘shagan; Burak faqat tahliliy fikrlashni hal qiluvchi deb biladi",
+      "Zeynep frilansga o‘tish uchun bo‘shagan; Burak kundalik tanaffussiz ishlashni hal qiluvchi deb biladi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Zeynep «iş yükü arttıkça neredeyse tükenmişlik yaşıyordum, bu yüzden oradan istifa etmiştim», Burak esa «güçlü bir öz disiplin geliştirmeseydik teslim tarihlerini yakalamakta zorlanırdık» va «her cuma haftalık ilerlememizi düzenli olarak raporlamak» deb aytadi.",
+    "explanationRu": "Зейнеп уволилась из-за роста нагрузки и приближающегося выгорания («tükenmişlik»), а Бурак подчёркивает роль самодисциплины («öz disiplin») и регулярной пятничной отчётности («raporlamak»).",
+    "explanations": [
+      "Zeynep maosh masalasi haqida gapirmagan, Burak esa haftada uch kun uydan ishlashni ma’qullaydi.",
+      "To‘g‘ri! Zeynepning kasbiy toliqish sababli iste’fosi va Burakning «öz disiplin» hamda haftalik hisobot haqidagi fikri dialogda aniq keltirilgan.",
+      "Zeynep o‘z xohishi bilan «istifa etmiştim» deydi, sinov muddatidan yiqilmagan.",
+      "Frilanser bo‘lib ishlayotgan qahramon Zeynep emas, Melisdir."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Ish shakllari · Mehnat bozori",
+      "badgeRu": "Форматы занятости · Рынок труда",
+      "title": "Zamonaviy mehnat bozorining asosiy ish modellari",
+      "titleRu": "Основные модели занятости на современном рынке труда",
+      "turkishText": "iş piyasası · uzaktan çalışma · hibrit çalışma · esnek çalışma · tam zamanlı · yarı zamanlı · serbest çalışan",
+      "pronunciation": "[İŞ pi-ya-sa-sı · u-zak-TAN ça-lış-ma · hib-RİT · es-NEK · ser-BEST ça-lı-şan]",
+      "uzExplanation": "«uzaktan çalışma» — butunlay masofaviy ish, «hibrit çalışma» — ofis va uy uyg‘unligi, «esnek çalışma» — moslashuvchan soatlar, «tam/yarı zamanlı» — to‘liq/yarim stavka, «serbest çalışan» esa frilanser demakdir.",
+      "ruExplanation": "«uzaktan çalışma» — полностью удалённая работа, «hibrit çalışma» — гибридный формат, «esnek çalışma» — гибкий график, «tam/yarı zamanlı» — полная/частичная занятость, «serbest çalışan» — фрилансер."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Shart va ravishdoshlar · B1",
+      "badgeRu": "Условие и деепричастия · B1",
+      "title": "Ish jarayonini «-dıkça», «-madan önce» va «-saydı» bilan bog‘lash",
+      "titleRu": "Связь рабочих процессов через «-dıkça», «-madan önce» и «-saydı»",
+      "turkishText": "İş yükü arttıkça tükenmişlik başlar.  |  İmzalamadan önce incelemelisin.  |  Raporlamasaydık zorlanırdık.",
+      "pronunciation": "-dıkça (ortgani sayin) · -madan önce (oldin) · -saydı ... -rdı (noreal shart)",
+      "uzExplanation": "B1 ish suhbatida sabab-oqibatni aniq ko‘rsatish uchun «-dıkça» (jarayon kuchaygani sayin), «-madan önce» (harakatdan avval) va noreal shart «-sa/-saydı + -rdı» qoliplari ko‘p qo‘llanadi: «Öz disiplin kurmasaydık teslim tarihini kaçırırdık».",
+      "ruExplanation": "В деловой речи уровня B1 активно используются «-dıkça» (по мере того как), «-madan önce» (прежде чем) и нереальное условие «-saydı ... -rdı»: «Öz disiplin kurmasaydık teslim tarihini kaçırırdık»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Shartnoma, maosh va kadrlar",
+      "badgeRu": "Договор, оплата и кадры",
+      "title": "Ishga kirish, shartnoma va kompensatsiya lug‘ati",
+      "titleRu": "Лексика трудового договора и компенсаций",
+      "turkishText": "iş sözleşmesi · deneme süresi · görev tanımı · asgari ücret · prim · zam · yıllık izin · çalışma izni",
+      "pronunciation": "[İŞ söz-leş-me-si · de-ne-ME sü-re-si · as-ga-Rİ: üc-ret · yıl-LIK i-zin]",
+      "uzExplanation": "«deneme süresi» — sinov muddati, «görev tanımı» — lavozim vazifalari, «asgari ücret» — eng kam ish haqi, «prim» — mukofot puli, «zam» — maosh oshishi, «yıllık izin» — yillik ta’til, «çalışma izni» esa xorijliklar uchun ishlash ruxsatnomasi.",
+      "ruExplanation": "«deneme süresi» — испытательный срок, «görev tanımı» — должностная инструкция, «asgari ücret» — МРОТ, «prim» — премия, «zam» — прибавка к зарплате, «yıllık izin» — ежегодный отпуск, «çalışma izni» — разрешение на работу."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Kasbiy ko‘nikmalar va balans",
+      "badgeRu": "Гибкие навыки и баланс",
+      "title": "Ish beruvchilar eng ko‘p izlayotgan ko‘nikmalar",
+      "titleRu": "Навыки, которые работодатели ценят больше всего",
+      "turkishText": "öz disiplin · öz güven · verimlilik · üretkenlik · tükenmişlik · iş-yaşam dengesi · iletişim becerisi · analitik düşünme · problem çözme · uyum sağlamak",
+      "pronunciation": "[öz di-sip-LİN · ve-rim-li-LİK · tü-ken-miş-LİK · i-le-ti-ŞİM be-ce-ri-si]",
+      "uzExplanation": "«öz disiplin» (o‘z-o‘zini nazorat qilish) va «koordinasyon» masofaviy ishda «verimlilik»ni oshiradi; «tükenmişlik» (kasbiy toliqish)dan saqlanish uchun esa «iş-yaşam dengesi» va «uyum sağlamak» (moslashish) hal qiluvchidir.",
+      "ruExplanation": "«öz disiplin» (самодисциплина) и «koordinasyon» повышают «verimlilik» (продуктивность), а для защиты от «tükenmişlik» (выгорания) важны «iş-yaşam dengesi» и способность «uyum sağlamak» (адаптироваться)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Muhim farq",
+      "badgeRu": "Узбекский ↔ Турецкий · Важное различие",
+      "title": "«istifa etmek» ≠ «işten çıkarmak» · «yıllık izin» = ta’til!",
+      "titleRu": "«istifa etmek» ≠ «işten çıkarmak» · «yıllık izin» = отпуск!",
+      "turkishText": "Kendi isteğiyle istifa etti.  |  Şirket kimseyi işten çıkarmadı.  |  Yıllık izne çıktım.",
+      "pronunciation": "istifa etmek (o‘zi bo‘shamoq) · işten çıkarmak (ish beruvchi bo‘shatmoq) · izne çıkmak (ta’tilga chiqmoq)",
+      "uzExplanation": "O‘zbek tilida «ishdan bo‘shamoq» va «ishdan bo‘shatmoq» bir o‘zakdan yasaladi, turk tilida esa ikki boshqa ibora ishlatiladi: xodim o‘zi ketsa «istifa etmek», ish beruvchi bo‘shatsa «işten çıkarmak». Shuningdek «izn» o‘zbekchada faqat «ruxsat» bo‘lsa, turk tilida «yıllık izin / izne çıkmak» — mehnat ta’tilidir.",
+      "ruExplanation": "В турецком увольнение по собственному желанию — «istifa etmek», а увольнение работодателем — «işten çıkarmak». А слово «izin» в трудовом контексте означает «отпуск» («yıllık izne çıkmak» — уйти в ежегодный отпуск).",
+      "wrongUzbekTransfer": "Eski işimden kendi isteğimle işten çıkardım; yeni işimde de ağustosta tatil izni isteyeceğim. (❌)",
+      "naturalTurkish": "Eski işimden kendi isteğimle istifa ettim; yeni işimde ise yıllık iznimi ağustosta kullanacağım."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Ofis tuzog‘i!",
+      "badgeRu": "Ложный друг · Офисная ловушка!",
+      "title": "«zam» ≠ o‘rinbosar! «istifa» ≠ istifoda (foydalanish)!",
+      "titleRu": "«zam» — прибавка к зарплате, а НЕ «заместитель»!",
+      "turkishText": "maaş zammı  |  müdür yardımcısı  |  istifa etmek  |  yararlanmak",
+      "pronunciation": "[ZAM = maosh/narx oshishi · is-ti-FA: = iste’fo/bo‘shash]",
+      "uzExplanation": "O‘zbek jonli nutqida «zam» deganda «direktor o‘rinbosari» tushuniladi, lekin turk tilida «zam» — faqat maosh yoki narxning oshishi («Maaşıma yüzde yirmi zam yapıldı»). O‘rinbosar uchun «müdür yardımcısı» deng! Yana bir tuzoq: «istifa» o‘zbekcha «istifoda» (foydalanish) emas, balki ishdan bo‘shashdir («foydalanmoq» = «faydalanmak / yararlanmak»).",
+      "ruExplanation": "В разговорном узбекском и русском «зам» означает заместителя, но в турецком «zam» — это исключительно повышение зарплаты или цены (а заместитель — «müdür yardımcısı»). Также «istifa» — это отставка/увольнение, а не «использование» (узб. istifoda → тур. «yararlanmak»).",
+      "wrongUzbekTransfer": "Şirketimizde yeni bir zam atandı; bu fırsattan istifa etmeliyiz. (❌)",
+      "naturalTurkish": "Şirketimizde yeni bir müdür yardımcısı atandı; bu eğitim fırsatından yararlanmalıyız."
+    }
+  ],
+  "grammarLab": {
+    "title": "Kasbiy atama yasalishi va yumshash zanjiri: üret → üretken → üretkenlik → üretkenliğini",
+    "titleRu": "Цепочка словообразования и озвончения: üret → üretken → üretkenlik → üretkenliğini",
+    "root": "üret",
+    "rootMeaningUz": "ishlab chiqarmoq, yaratmoq",
+    "rootMeaningRu": "производить, создавать",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-ken",
+        "surfaceForm": "üretken",
+        "triggerVowel": "e (ince, düz) · t jarangsiz → -ken",
+        "ruleNoteUz": "«t» jarangsiz undoshidan keyin «-gen» qo‘shimchasi qattiqlashib «-ken» shaklida ulanadi va sifat yasaydi.",
+        "ruleNoteRu": "После глухой «t» аффикс «-gen» оглушается в «-ken», образуя прилагательное «продуктивный».",
+        "meaningUz": "sermahsul, samarali",
+        "meaningRu": "продуктивный"
+      },
+      {
+        "suffix": "-lik",
+        "surfaceForm": "üretkenlik",
+        "triggerVowel": "e (ince, düz)",
+        "ruleNoteUz": "Oxirgi unli ingichka va lablanmagan «e» bo‘lgani uchun mavhum ot yasovchi «-lik» qo‘shiladi.",
+        "ruleNoteRu": "После мягкой негубной «e» добавляется аффикс отвлечённого существительного «-lik».",
+        "meaningUz": "unumdorlik, sermahsullik",
+        "meaningRu": "производительность, продуктивность"
+      },
+      {
+        "suffix": "-i + -ni (k→ğ)",
+        "surfaceForm": "üretkenliğini",
+        "triggerVowel": "i (ince) + ünsüz yumuşaması",
+        "ruleNoteUz": "3-shaxs egalik «-i» qo‘shilganda oxirgi «k» harfi «ğ» ga yumshaydi, tushum kelishigi «-i» oldidan «n» birlashtiruvchisi keladi.",
+        "ruleNoteRu": "При присоединении притяжательного «-i» конечная «k» переходит в «ğ», затем через буферную «n» крепится винительный падеж «-i».",
+        "meaningUz": "uning unumdorligini",
+        "meaningRu": "его/её продуктивность (вин. п.)"
+      }
+    ],
+    "challengePromptUz": "«Jamoaning samaradorligini oshirdik» gapida «verimli» so‘zidan yasalgan «verimlilik» otiga 3-shaxs egalik + tushum kelishigini to‘g‘ri ulang:",
+    "challengePromptRu": "Присоедините к слову «verimlilik» притяжательный аффикс 3-го лица и винительный падеж в предложении «Мы повысили продуктивность команды»:",
+    "challengeStem": "Ekibin ___ belirgin biçimde artırdık (verimlilik + -i + -ni)",
+    "challengeOptions": [
+      "verimlilikini",
+      "verimliliğini",
+      "verimliliyi",
+      "verimliliği"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«verimlilik» + 3-shaxs egalik «-i» → k→ğ yumshab «verimliliği» bo‘ladi; «artırmak» tushum kelishigini talab qilgani uchun «n» + «-i» qo‘shiladi: «verimliliğini».",
+    "explanationRu": "В слове «verimlilik» при добавлении «-i» происходит озвончение k→ğ («verimliliği»), а глагол «artırmak» требует винительного падежа с буферной «n»: «verimliliğini»."
+  },
+  "speaking": {
+    "scenario": "HR mutaxassisi yoki hamkasbingiz bilan masofaviy/gibrid ish modeli va kasbiy ko‘nikmalaringiz haqida suhbatlashish",
+    "scenarioRu": "Обсуждение с HR-специалистом или коллегой формата удалённой/гибридной работы и ваших профессиональных навыков",
+    "targetPhrase": "Hibrit çalışma düzenine kısa sürede uyum sağladım; güçlü bir öz disiplin kurarak hem teslim tarihlerine yetişiyor hem de sağlıklı bir iş-yaşam dengesi koruyorum.",
+    "pronunciationGuide": "[hib-RİT ça-lış-ma dü-ze-ni-ne kı-SA sü-re-de u-YUM sa:-la-dım · güç-LÜ bir öz di-sip-LİN ku-RA-rak hem tes-LİM ta-rih-le-ri-ne ye-ti-Şİ-yor hem de sa:-lık-LI bir iş ya-ŞAM den-ge-si ko-RU-yo-rum]",
+    "meaningUz": "Gibrid ish tartibiga qisqa muddatda moslashdim; kuchli o‘z-o‘zini intizomga solishni yo‘lga qo‘yib, ham topshirish muddatlariga ulguryapman, ham sog‘lom ish va shaxsiy hayot muvozanatini saqlayapman.",
+    "meaningRu": "Я быстро адаптировался к гибридному графику работы; выстроив крепкую самодисциплину, я и успеваю к срокам сдачи, и сохраняю здоровый баланс работы и личной жизни.",
+    "roleplayPromptTr": "Sizce uzaktan çalışma mı yoksa hibrit çalışma modeli mi daha verimli? Bir ekipte çalışırken hangi becerilerinizi ön plana çıkarırsınız?",
+    "roleplayPromptUz": "Sizningcha masofaviy ishmi yoki gibrid ish modeli samaraliroqmi? Jamoada ishlaganda qaysi ko‘nikmalaringizni oldinga chiqarasiz?",
+    "roleplayPromptRu": "Как вы считаете, какой формат эффективнее — полностью удалённый или гибридный? Какие свои навыки вы выделяете при работе в команде?",
+    "modelReplies": [
+      "Bence hibrit çalışma modeli daha dengeli çünkü evden çalışırken odaklanmak kolaylaşıyor, ofis günlerinde ise meslektaşlarla yüz yüze koordinasyon güçleniyor. Özellikle analitik düşünme ve zamanında raporlama becerilerime güveniyorum.",
+      "Ben tam uzaktan çalışmayı tercih ediyorum çünkü yolda geçen süreyi mesleki gelişimime ayırabiliyorum. Ancak tükenmişlik yaşamamak için mesai saati sonunda bilgisayarı kapatıp net sınırlar koymaya dikkat ederim."
+    ],
+    "tipsUz": [
+      "«iş piyasası», «deneme süresi», «görev tanımı» kabi aniqlovchisiz ot birikmalarida urg‘u birinchi so‘zning oxirgi bo‘g‘iniga tushadi: [İŞ pi-ya-sa-sı], [de-ne-ME sü-re-si], [gö-REV ta-nı-mı] tarzida ravon ulab ayting.",
+      "Fikringizni asoslashda «çünkü», «ayrıca», «ancak» bog‘lovchilari va «-arak», «-dığı için» ravishdoshlaridan foydalaning."
+    ],
+    "tipsRu": [
+      "В неопределённых изафетах («iş piyasası», «deneme süresi», «görev tanımı») главное ударение падает на последний слог первого слова: [İŞ pi-ya-sa-sı], [de-ne-ME sü-re-si], [gö-REV ta-nı-mı] — произносите их слитно.",
+      "Аргументируйте позицию связками уровня B1: «çünkü», «ayrıca», «ancak» и деепричастиями на «-arak», «-dığı için»."
+    ]
+  },
+  "reading": {
+    "title": "O‘zgarayotgan mehnat bozori: masofaviy ish, kasbiy ko‘nikmalar va ish-hayot muvozanati",
+    "titleRu": "Меняющийся рынок труда: удалённая работа, профессиональные навыки и баланс жизни",
+    "passageTr": "Son on yılda küresel iş piyasası ve iş gücü yapısı hiç olmadığı kadar hızlı bir dönüşüm geçirdi. Eskiden şirketlerin büyük bölümü çalışanlarından her gün ofiste, sabit mesai saatleri içinde bulunmalarını beklerken bugün uzaktan çalışma, hibrit çalışma ve esnek çalışma modelleri kalıcı hâle geldi. Özellikle bilişim, tasarım ve dijital pazarlama sektörlerinde tam zamanlı kadroların yanında yarı zamanlı görevler ve serbest çalışan uzmanlarla kurulan proje ortaklıkları da giderek yaygınlaşıyor. Bu yeni düzen hem büyük şehirlerdeki istihdam olanaklarını çeşitlendiriyor hem de genç iş arayanların farklı ülkelerdeki kurumlarla aynı masada çalışmasına kapı aralıyor.\n\nAncak evden veya kafeden çalışmanın sunduğu özgürlük, beraberinde yeni sorumluluklar da getiriyor. Bir çalışma ortamında yönetici yanınızda olmasa bile görev tanımınızı net bilmek, teslim tarihlerini kaçırmamak ve haftalık ilerlemeyi düzenli raporlamak için güçlü bir öz disiplin şarttır. Araştırmalar, sağlıklı bir iş bölümü ve açık koordinasyon kurulmadığında çalışanların iş yükünün görünmez biçimde arttığını gösteriyor. Mesai saati bittikten sonra da sürekli bildirimlere yanıt veren kişiler, kısa sürede üretkenlik kaybı ve ciddi bir tükenmişlik hissi yaşayabiliyor. Bu nedenle modern şirketler artık yalnızca yüksek ücret, yıllık zam veya ek prim sunmakla yetinmiyor; çalışanların yıllık izinlerini rahatça kullanabilmesine ve sürdürülebilir bir iş-yaşam dengesi kurmasına da önem veriyor.\n\nPeki bu rekabetçi ortamda kariyer planı yapan bir aday hangi özelliklerini geliştirmeli? İnsan kaynakları uzmanları, iş sözleşmesini imzalayıp deneme süresine başlayan yeni mezunlarda ve stajyerlerde teknik bilginin tek başına yeterli olmadığını vurguluyor. Hızla değişen araçlara uyum sağlamak, karmaşık verileri değerlendiren analitik düşünme yaklaşımı geliştirmek, kriz anlarında sakin kalıp problem çözme becerisi sergilemek ve farklı departmanlardaki meslektaşlarla etkili iletişim becerisi kurmak başarının temel direkleri olarak görülüyor. Sürekli mesleki gelişime açık olan ve gerektiğinde girişimcilik ruhuyla yeni fikirler üretebilen bireyler, işsizlik dalgalarından en az etkilenen profesyoneller arasında yer alıyor.",
+    "question": {
+      "id": "q_tr_b1_23_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Maqolaning ikkinchi xatboshisiga ko‘ra zamonaviy kompaniyalar xodimlarni saqlab qolish uchun maosh va mukofotdan tashqari yana nimaga alohida e’tibor bermoqda?",
+      "textRu": "Согласно второму абзацу статьи, чему современные компании уделяют особое внимание помимо зарплаты и премий?",
+      "options": [
+        "Barcha xodimlarni faqat yarim stavkali shartnomaga o‘tkazishga",
+        "Xodimlarning yillik ta’tillaridan bemalol foydalanishi va barqaror ish-hayot muvozanatini saqlashiga",
+        "Ish soati tugagandan keyin ham barcha xabarlarga darhol javob berilishini talab qilishga",
+        "Haftalik hisobotlarni butunlay bekor qilib sinov muddatini uzaytirishga"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ikkinchi xatboshi oxirida «çalışanların yıllık izinlerini rahatça kullanabilmesine ve sürdürülebilir bir iş-yaşam dengesi kurmasına da önem veriyor» deyilgan.",
+      "explanationRu": "В конце второго абзаца сказано, что компании заботятся о спокойном использовании ежегодного отпуска и устойчивом балансе работы и жизни.",
+      "explanations": [
+        "Yarim stavkali shartnoma barcha xodimlar uchun majburiy deb aytilmagan.",
+        "To‘g‘ri! Yillik ta’tildan bemalol foydalanish va barqaror «iş-yaşam dengesi» aynan matnda ta’kidlangan.",
+        "Aksincha, ish soatidan keyin bildirishnomalarga tinmay javob berish kasbiy toliqishga («tükenmişlik») olib kelishi ogohlantirilgan.",
+        "Haftalik hisobot berish («raporlamak») zaruriy intizom qismi sifatida ko‘rsatilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_23_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Tadqiqotlarga ko‘ra masofaviy ishda qanday holat xodimlarda unumdorlik pasayishi va kasbiy toliqish («tükenmişlik»)ga olib kelishi mumkin?",
+        "textRu": "Какая ситуация, согласно исследованиям в тексте, может привести к потере продуктивности и выгоранию («tükenmişlik»)?",
+        "options": [
+          "Gibrid ish tartibida haftada ikki kun ofisga borish",
+          "Ish soati tugaganidan keyin ham tinmay bildirishnomalarga javob berish va aniq vazifa taqsimoti yo‘qligi",
+          "Loyihalar uchun frilanser dizaynerlarni jalb qilish",
+          "Yangi xodimlar bilan mehnat shartnomasi imzolash"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda aniq vazifa taqsimoti va koordinatsiya bo‘lmaganda ish yuklamasi ortishi, ish soatidan keyin ham xabarlarga javob berish esa «üretkenlik kaybı ve ciddi bir tükenmişlik hissi» keltirib chiqarishi aytilgan.",
+        "explanationRu": "В тексте указано, что отсутствие чёткого распределения обязанностей и постоянные ответы на уведомления после окончания рабочего дня ведут к потере продуктивности и выгоранию.",
+        "explanations": [
+          "Gibrid model muammo manbai emas, aksincha zamonaviy bandlik shakli sifatida keltirilgan.",
+          "To‘g‘ri! Chegarasiz ish soatlari va noaniq «iş bölümü» toliqishning asosiy sababi sifatida ko‘rsatilgan.",
+          "Frilanserlar bilan hamkorlik bandlik imkoniyatlarini kengaytiruvchi omil sifatida tilga olingan.",
+          "Mehnat shartnomasi imzolash normal huquqiy jarayondir."
+        ]
+      },
+      {
+        "id": "q_tr_b1_23_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshiga ko‘ra kadrlar bo‘limi mutaxassislari ishsizlik to‘lqinlaridan eng kam ta’sirlanadigan mutaxassislarni qanday ta’riflaydi?",
+        "textRu": "Как HR-эксперты в третьем абзаце описывают специалистов, наименее подверженных волнам безработицы?",
+        "options": [
+          "Faqat bitta tor texnik dasturni yodlab olib, boshqa bo‘limlar bilan muloqot qilmaydigan xodimlar",
+          "Doimiy kasbiy rivojlanishga ochiq, yangi vositalarga tez moslashadigan, tahliliy fikrlovchi va tadbirkorlik ruhi bilan g‘oya yaratuvchi mutaxassislar",
+          "Sinov muddatidan qochib faqat yuqori eng kam ish haqi taklif qiladigan idoralarni tanlovchilar",
+          "Hech qachon jamoaviy yig‘ilishlarda qatnashmaydigan yakka ishlovchilar"
+        ],
+        "correctIndex": 1,
+        "explanation": "Uchinchi xatboshida «uyum sağlamak», «analitik düşünme», «problem çözme», «iletişim becerisi», «sürekli mesleki gelişime açık olmak» va «girişimcilik ruhuyla yeni fikirler üretmek» xususiyatlari asosiy himoya sifatida ko‘rsatilgan.",
+        "explanationRu": "В третьем абзаце перечислены адаптивность, аналитическое мышление, решение проблем, коммуникабельность, открытость к развитию и предпринимательская инициатива.",
+        "explanations": [
+          "Matnda texnik bilimning o‘zi yetarli emasligi («teknik bilginin tek başına yeterli olmadığını») alohida ta’kidlangan.",
+          "To‘g‘ri! Barcha yumshoq ko‘nikmalar va doimiy rivojlanish matn xulosasiga to‘liq mos.",
+          "Matnda sinov muddatidan qochish haqida gapirilmagan.",
+          "Aksincha, turli bo‘limdagi hamkasblar bilan samarali muloqot muhimligi uqtirilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_23_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "Masofaviy ish jarayoni haqidagi suhbatda «Har juma tushdan keyin haftalik siljishimizni loyiha rahbariga hisobot qilishimiz kerak» ma’nosini berish uchun «raporlamak» fe’lini zarurat mayli 1-shaxs ko‘plik («-malıyız») shaklida yozing:",
+      "textRu": "Допишите глагол «raporlamak» в форме долженствовательного наклонения 1-го лица мн. ч. («-malıyız») в диалоге об удалённой работе:",
+      "blankTemplate": "— Uzaktan çalışmada ekip içi koordinasyonu nasıl sağlıyorsunuz?\n— Her cuma öğleden sonra haftalık ilerlememizi proje yöneticisine ___.",
+      "acceptedAnswers": [
+        "raporlamalıyız",
+        "Raporlamalıyız"
+      ],
+      "explanation": "«raporla-» o‘zagi qalin «a» unlisi bilan tugagani uchun zarurat mayli «-malı», 1-shaxs ko‘plik esa birlashtiruvchi «y» bilan «-yız» bo‘lib qo‘shiladi: «raporlamalıyız».",
+      "explanationRu": "Основа «raporla-» оканчивается на твёрдую «a», поэтому добавляется «-malı» и личный аффикс 1-го лица мн. ч. с буферной «y»: «raporlamalıyız».",
+      "wrongFeedback": "«raporla» + «malı» + «yız» ketma-ketligini qalin unli uyg‘unligida birlashtiring: raporlamalıyız.",
+      "wrongFeedbackRu": "Соедините основу «raporla» с «-malı» и «-yız» по гармонии гласных: raporlamalıyız."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_23_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 100,
+      "text": "O‘zingiz orzu qilgan zamonaviy ish tartibi (uzaktan çalışma, hibrit çalışma yoki ofisda tam zamanlı ish) va besh yillik karyera rejangiz haqida kamida 100 so‘zlik turkcha mulohaza matni yozing. Matnda darsdagi kamida 6 ta kasbiy atamani (masalan, «iş piyasası», «öz disiplin», «iş-yaşam dengesi», «tükenmişlik», «mesleki gelişim», «deneme süresi», «görev tanımı», «uyum sağlamak», «iletişim becerisi», «verimlilik») hamda B1 bog‘lovchi vositalarini (-arak, -dıkça, -madan önce, -sa/-saydı yoki -dığını bildirdi) ishlating.",
+      "textRu": "Напишите размышление не короче 100 слов на турецком языке о предпочитаемом вами формате работы (удалённом, гибридном или офисном) и вашем карьерном плане на пять лет. Используйте минимум 6 терминов урока («iş piyasası», «öz disiplin», «iş-yaşam dengesi», «tükenmişlik», «mesleki gelişim», «deneme süresi», «görev tanımı», «uyum sağlamak», «iletişim becerisi», «verimlilik») и грамматические связки уровня B1.",
+      "contextSnippet": "Yordamchi qoliplar: Günümüz iş piyasasında bana en uygun model ... | Yeni bir iş sözleşmesini imzalamadan önce ... | Eğer güçlü bir öz disiplin kurarsam ... | Beş yıllık kariyer planımda ...",
+      "sampleResponse": "Günümüz iş piyasasında bana en uygun modelin hibrit çalışma düzeni olduğunu düşünüyorum. Haftada üç gün evden çalışarak yolda harcanan zamanı mesleki gelişimime ayırabilir, kalan iki günde ise ofiste meslektaşlarımla yüz yüze toplantı yaparak koordinasyonu güçlendirebilirim. Yeni bir iş sözleşmesini imzalamadan önce yalnızca ücret veya yıllık zam oranına değil, görev tanımının netliğine, deneme süresi koşullarına ve yıllık izin haklarına da dikkat ederim. Çünkü mesai saati sınırları belirsizleştikçe iş yükü kontrolsüz biçimde artar ve çalışan kısa sürede tükenmişlik hissedebilir. Eğer güçlü bir öz disiplin kurar, haftalık hedeflerimi düzenli raporlar ve iş-yaşam dengesini korursam hem verimliliğimi yüksek tutarım hem de sağlıklı kalırım. Beş yıllık kariyer planımda analitik düşünme, problem çözme ve iletişim becerisi gibi yetkinliklerimi geliştirerek uluslararası bir teknoloji şirketinde ekip lideri olmayı, hatta ileride girişimcilik alanında kendi projemi başlatmayı hedefliyorum.",
+      "rubricCriteria": [
+        {
+          "id": "b1_23_w_c1",
+          "labelUz": "Matn kamida 100 ta tabiiy turkcha so‘zdan iborat bo‘lib, ish tartibi tanlovi va karyera rejasi mantiqan izchil asoslangan",
+          "labelRu": "Текст содержит не менее 100 естественных турецких слов с логично аргументированным выбором формата работы и карьерным планом"
+        },
+        {
+          "id": "b1_23_w_c2",
+          "labelUz": "Darsdagi kamida 6 ta mehnat bozori va kasbiy ko‘nikma atamasi to‘g‘ri kontekstda qo‘llangan",
+          "labelRu": "Минимум 6 терминов урока по рынку труда и профессиональным навыкам употреблены в точном контексте"
+        },
+        {
+          "id": "b1_23_w_c3",
+          "labelUz": "B1 grammatik vositalari (-arak, -madan önce, -dıkça, shart mayli -sa yoki o‘zlashtirma gap -dığını) xatosiz ishlatilgan",
+          "labelRu": "Грамматические конструкции B1 (-arak, -madan önce, -dıkça, условное наклонение или косвенная речь) применены без ошибок"
+        },
+        {
+          "id": "b1_23_w_c4",
+          "labelUz": "«zam», «istifa», «yıllık izin» kabi soxta ekvivalentlarda ma’no adashuvi yo‘q va turkcha imlo saqlangan",
+          "labelRu": "Отсутствуют ошибки с ложными друзьями («zam», «istifa», «yıllık izin») и соблюдена турецкая орфография"
+        }
+      ],
+      "explanation": "Namunaviy matn 125+ so‘zdan iborat bo‘lib, gibrid ish tartibini asoslaydi, 15 dan ortiq dars atamasini tabiiy birlashtiradi va B1 ravishdoshlari hamda shart maylini aniq qo‘llaydi.",
+      "explanationRu": "Образец объёмом более 125 слов логично обосновывает гибридный формат работы, органично включает свыше 15 терминов урока и точно использует грамматику B1."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_23_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba «Direktor o‘rinbosarimiz kelasi oyda yillik ta’tilga chiqadi, menga esa maoshim oshishini aytishdi» gapida uchta atama va soxta ekvivalent xatosiga yo‘l qo‘ydi. Barcha xatolari to‘g‘ri tuzatilgan tabiiy turkcha gapni tanlang:",
+      "textRu": "Ученик допустил три ошибки в терминах и ложных друзьях во фразе «Наш заместитель директора в следующем месяце уходит в ежегодный отпуск, а мне сообщили о повышении зарплаты». Выберите верный турецкий вариант:",
+      "sentenceWithError": "Müdür zammımız gelecek ay yıllık tatil iznine çıkıyor, bana ise maaşıma istifa yapılacağını bildirdiler.",
+      "options": [
+        "Müdür yardımcımız gelecek ay yıllık izne çıkıyor, bana ise maaşıma zam yapılacağını bildirdiler.",
+        "Müdür zammımız gelecek ay yıllık izne çıkıyor, bana ise maaşıma prim yapılacağını bildirdiler.",
+        "Müdür yardımcımız gelecek ay istifa ediyor, bana ise maaşıma yıllık izin yapılacağını bildirdiler.",
+        "Müdür yardımcımız gelecek ay yıllık izne çıkıyor, bana ise maaşımdan istifa yapılacağını bildirdiler."
+      ],
+      "correctIndex": 0,
+      "explanation": "Direktor o‘rinbosari = «müdür yardımcısı» (zam emas!), yillik ta’tilga chiqmoq = «yıllık izne çıkmak», maosh oshishi = «maaşa zam yapılmak» (istifa emas!).",
+      "explanationRu": "Заместитель директора — «müdür yardımcısı», уйти в ежегодный отпуск — «yıllık izne çıkmak», повышение зарплаты — «maaşa zam yapılmak».",
+      "explanations": [
+        "To‘g‘ri! «müdür yardımcısı», «yıllık izne çıkıyor» va «maaşıma zam yapılacağını» uchala xatoni ham aniq tuzatadi.",
+        "«Müdür zammımız» (direktor maosh oshishimiz) ma’nosiz xato; «prim» esa bir martalik mukofot, oylik oshishi emas.",
+        "«istifa ediyor» — ishdan bo‘shayapti degani, ta’tilga chiqyapti emas.",
+        "«maaşımdan istifa yapılacağını» iborasi turk tilida mavjud emas, «istifa» — ishdan bo‘shash."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_23_001",
+      "lemma": "iş piyasası",
+      "pos": "tamlama",
+      "uz": "mehnat bozori",
+      "ru": "рынок труда",
+      "exampleTr": "Son yıllarda dijital becerilere sahip adaylar iş piyasasında çok daha hızlı fırsat buluyor.",
+      "exampleUz": "So‘nggi yillarda raqamli ko‘nikmalarga ega nomzodlar mehnat bozorida ancha tez imkoniyat topmoqda.",
+      "exampleRu": "В последние годы кандидаты с цифровыми навыками гораздо быстрее находят возможности на рынке труда.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_002",
+      "lemma": "iş gücü",
+      "pos": "tamlama",
+      "uz": "ishchi kuchi, mehnat resursi",
+      "ru": "рабочая сила, трудовые ресурсы",
+      "exampleTr": "Genç ve eğitimli iş gücü teknoloji şirketlerinin ülkeye yatırım yapmasını kolaylaştırıyor.",
+      "exampleUz": "Yosh va bilimli ishchi kuchi texnologiya kompaniyalarining mamlakatga sarmoya kiritishini osonlashtirmoqda.",
+      "exampleRu": "Молодая и образованная рабочая сила облегчает приход инвестиций технологических компаний в страну.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_003",
+      "lemma": "uzaktan çalışma",
+      "pos": "tamlama",
+      "uz": "masofaviy ish",
+      "ru": "удалённая работа",
+      "exampleTr": "Uzaktan çalışma modeli sayesinde yolda harcadığım iki saati artık yabancı dil öğrenmeye ayırabiliyorum.",
+      "exampleUz": "Masofaviy ish modeli tufayli yo‘lda sarflagan ikki soatimni endi xorijiy til o‘rganishga ajrata olyapman.",
+      "exampleRu": "Благодаря модели удалённой работы два часа, которые я тратил на дорогу, теперь могу уделять изучению иностранного языка.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_004",
+      "lemma": "hibrit çalışma",
+      "pos": "tamlama",
+      "uz": "gibrid (ofis va masofaviy aralash) ish tartibi",
+      "ru": "гибридный формат работы",
+      "exampleTr": "Şirketimiz haftada iki gün ofisten, üç gün evden olmak üzere hibrit çalışma düzenine geçti.",
+      "exampleUz": "Kompaniyamiz haftada ikki kun ofisdan va uch kun uydan ishlash tarzida gibrid ish tartibiga o‘tdi.",
+      "exampleRu": "Наша компания перешла на гибридный формат работы: два дня в офисе и три дня из дома.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_005",
+      "lemma": "esnek çalışma",
+      "pos": "tamlama",
+      "uz": "moslashuvchan ish grafigi",
+      "ru": "гибкий график работы",
+      "exampleTr": "Esnek çalışma saatleri çocuklu çalışanların hem ailelerine hem de görevlerine yetişmesini sağlıyor.",
+      "exampleUz": "Moslashuvchan ish soatlari farzandli xodimlarning ham oilasiga, ham vazifalariga ulgurishini ta’minlaydi.",
+      "exampleRu": "Гибкий график работы позволяет сотрудникам с детьми успевать уделять время и семье, и своим обязанностям.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_006",
+      "lemma": "tam zamanlı",
+      "pos": "sıfat",
+      "uz": "to‘liq stavkali, to‘liq kunlik",
+      "ru": "на полную ставку, с полной занятостью",
+      "exampleTr": "Üniversiteden mezun olduktan hemen sonra büyük bir yazılım firmasında tam zamanlı bir işe girdim.",
+      "exampleUz": "Universitetni bitirgandan so‘ng darhol yirik dasturiy ta’minot firmasida to‘liq stavkali ishga kirdim.",
+      "exampleRu": "Сразу после окончания университета я устроился на работу на полную ставку в крупную IT-компанию.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_007",
+      "lemma": "yarı zamanlı",
+      "pos": "sıfat",
+      "uz": "yarim stavkali, qisman band",
+      "ru": "на неполную ставку, с частичной занятостью",
+      "exampleTr": "Yüksek lisans derslerim devam ettiği için şimdilik haftada yirmi saatlik yarı zamanlı bir pozisyon arıyorum.",
+      "exampleUz": "Magistratura darslarim davom etayotgani sababli hozircha haftasiga yigirma soatlik yarim stavkali lavozim qidiryapman.",
+      "exampleRu": "Поскольку занятия в магистратуре ещё продолжаются, пока я ищу должность с частичной занятостью на двадцать часов в неделю.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_008",
+      "lemma": "serbest çalışan",
+      "pos": "tamlama",
+      "uz": "frilanser, mustaqil ishlovchi mutaxassis",
+      "ru": "фрилансер, самозанятый специалист",
+      "exampleTr": "Serbest çalışan grafik tasarımcılar dünyanın farklı şehirlerindeki müşteriler için aynı anda proje üretebiliyor.",
+      "exampleUz": "Frilanser grafik dizaynerlar dunyoning turli shaharlaridagi mijozlar uchun bir vaqtda loyiha yarata oladi.",
+      "exampleRu": "Графические дизайнеры-фрилансеры могут одновременно выполнять проекты для клиентов из разных городов мира.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_009",
+      "lemma": "istihdam",
+      "pos": "isim",
+      "uz": "bandlik, ish bilan ta’minlash",
+      "ru": "занятость, трудоустройство",
+      "exampleTr": "Yeni açılan üretim tesisi bölgedeki gençler için önemli bir istihdam kapısı oluşturdu.",
+      "exampleUz": "Yangi ochilgan ishlab chiqarish korxonasi hududdagi yoshlar uchun muhim bandlik manbai yaratdi.",
+      "exampleRu": "Недавно открывшийся производственный завод создал важный источник трудоустройства для местной молодёжи.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_010",
+      "lemma": "işsizlik",
+      "pos": "isim",
+      "uz": "ishsizlik",
+      "ru": "безработица",
+      "exampleTr": "Mesleki eğitim kurslarının yaygınlaşması gençler arasındaki işsizlik oranını azaltmaya yardımcı oluyor.",
+      "exampleUz": "Kasbiy ta’lim kurslarining kengayishi yoshlar o‘rtasidagi ishsizlik darajasini kamaytirishga yordam bermoqda.",
+      "exampleRu": "Расширение курсов профессионального обучения помогает снизить уровень безработицы среди молодёжи.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_011",
+      "lemma": "işsiz",
+      "pos": "sıfat",
+      "uz": "ishsiz",
+      "ru": "безработный",
+      "exampleTr": "Üç ay boyunca işsiz kaldığı dönemde çevrim içi sertifika programlarına katılıp kendini geliştirdi.",
+      "exampleUz": "Uch oy davomida ishsiz qolgan paytida onlayn sertifikat dasturlariga qatnashib o‘zini rivojlantirdi.",
+      "exampleRu": "В течение трёх месяцев, пока он оставался безработным, он прошёл онлайн-курсы с сертификатом и развил свои навыки.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_012",
+      "lemma": "iş arayan",
+      "pos": "tamlama",
+      "uz": "ish izlovchi, da’vogar",
+      "ru": "соискатель, ищущий работу",
+      "exampleTr": "Kariyer fuarında yüzlerce iş arayan şirket temsilcileriyle doğrudan tanışma fırsatı yakaladı.",
+      "exampleUz": "Karyera yarmarkasida yuzlab ish izlovchilar kompaniya vakillari bilan bevosita tanishish imkoniga ega bo‘ldi.",
+      "exampleRu": "На ярмарке вакансий сотни соискателей получили возможность напрямую познакомиться с представителями компаний.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_013",
+      "lemma": "mesai saati",
+      "pos": "tamlama",
+      "uz": "ish soati, ish vaqti",
+      "ru": "рабочие часы, рабочее время",
+      "exampleTr": "Mesai saati bittikten sonra iş e-postalarına bakmamak zihinsel dinlenme açısından oldukça önemlidir.",
+      "exampleUz": "Ish soati tugaganidan keyin ish elektron xatlariga qaramaslik aqliy dam olish uchun juda muhimdir.",
+      "exampleRu": "Не проверять рабочую почту после окончания рабочих часов очень важно для умственного отдыха.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_014",
+      "lemma": "çalışma ortamı",
+      "pos": "tamlama",
+      "uz": "ish muhiti",
+      "ru": "рабочая среда, обстановка на работе",
+      "exampleTr": "Saygılı ve destekleyici bir çalışma ortamı çalışanların kuruma bağlılığını belirgin biçimde artırır.",
+      "exampleUz": "Hurmatga asoslangan va qo‘llab-quvvatlovchi ish muhiti xodimlarning tashkilotga sadoqatini sezilarli oshiradi.",
+      "exampleRu": "Уважительная и поддерживающая рабочая среда заметно повышает лояльность сотрудников к организации.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_015",
+      "lemma": "çalışma koşulları",
+      "pos": "tamlama",
+      "uz": "mehnat sharoitlari",
+      "ru": "условия труда",
+      "exampleTr": "Yeni iş teklifini kabul etmeden önce maaş kadar çalışma koşullarını da ayrıntılı incelemelisin.",
+      "exampleUz": "Yangi ish taklifini qabul qilishdan oldin maosh qatori mehnat sharoitlarini ham batafsil o‘rganishing kerak.",
+      "exampleRu": "Прежде чем принять новое предложение о работе, нужно подробно изучить условия труда так же внимательно, как и зарплату.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_016",
+      "lemma": "iş sözleşmesi",
+      "pos": "tamlama",
+      "uz": "mehnat shartnomasi",
+      "ru": "трудовой договор",
+      "exampleTr": "İş sözleşmesini imzalamadan önce yıllık izin ve fazla mesai maddelerini dikkatlice okudum.",
+      "exampleUz": "Mehnat shartnomasini imzolashdan oldin yillik ta’til va qo‘shimcha ish soatlari bandlarini diqqat bilan o‘qidim.",
+      "exampleRu": "Перед подписанием трудового договора я внимательно прочитал пункты о ежегодном отпуске и сверхурочной работе.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_017",
+      "lemma": "deneme süresi",
+      "pos": "tamlama",
+      "uz": "sinov muddati",
+      "ru": "испытательный срок",
+      "exampleTr": "İki aylık deneme süresini başarıyla tamamlayan yeni çalışanlarımız kalıcı kadroya alındı.",
+      "exampleUz": "Ikki oylik sinov muddatini muvaffaqiyatli yakunlagan yangi xodimlarimiz doimiy shtatga olindi.",
+      "exampleRu": "Наши новые сотрудники, успешно прошедшие двухмесячный испытательный срок, были переведены в постоянный штат.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_018",
+      "lemma": "ücret",
+      "pos": "isim",
+      "uz": "haq, ish haqi, to‘lov",
+      "ru": "оплата, заработная плата, тариф",
+      "exampleTr": "Proje bazlı çalışan çevirmenler genellikle çevirdikleri kelime sayısına göre ücret alırlar.",
+      "exampleUz": "Loyiha asosida ishlaydigan tarjimonlar odatda tarjima qilgan so‘zlari soniga qarab haq oladilar.",
+      "exampleRu": "Переводчики, работающие по проектам, обычно получают оплату в зависимости от количества переведённых слов.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_019",
+      "lemma": "asgari ücret",
+      "pos": "tamlama",
+      "uz": "eng kam ish haqi",
+      "ru": "минимальная заработная плата",
+      "exampleTr": "Her yıl ocak ayında yeni asgari ücretin ne kadar olacağı iş dünyasında yakından takip edilir.",
+      "exampleUz": "Har yili yanvar oyida yangi eng kam ish haqi qancha bo‘lishi biznes olamida diqqat bilan kuzatiladi.",
+      "exampleRu": "Каждый год в январе в деловой среде внимательно следят за тем, каким будет новый размер минимальной заработной платы.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_020",
+      "lemma": "prim",
+      "pos": "isim",
+      "uz": "mukofot puli, bonus",
+      "ru": "премия, бонус",
+      "exampleTr": "Satış hedeflerini zamanından önce aşan ekip üyelerine yıl sonunda ek prim verildi.",
+      "exampleUz": "Savdo rejalarini muddatidan oldin bajargan jamoa a’zolariga yil oxirida qo‘shimcha mukofot puli berildi.",
+      "exampleRu": "Членам команды, досрочно перевыполнившим план продаж, в конце года выплатили дополнительную премию.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_021",
+      "lemma": "zam",
+      "pos": "isim",
+      "uz": "maosh yoki narx oshishi",
+      "ru": "повышение (зарплаты или цены), прибавка",
+      "exampleTr": "Enflasyon oranları açıklandıktan sonra toplu sözleşme görüşmelerinde ücretlere yüzde yirmi zam yapılması kararlaştırıldı.",
+      "exampleUz": "Inflyatsiya ko‘rsatkichlari e’lon qilingandan so‘ng jamoa shartnomasi muzokaralarida ish haqini yigirma foizga oshirishga qaror qilindi.",
+      "exampleRu": "После публикации данных по инфляции на переговорах по коллективному договору решили повысить зарплаты на двадцать процентов.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_022",
+      "lemma": "emeklilik",
+      "pos": "isim",
+      "uz": "pensiya, nafaqaga chiqish",
+      "ru": "пенсия, выход на пенсию",
+      "exampleTr": "Babam otuz beş yıl mühendislik yaptıktan sonra emeklilik günlerinde küçük bir bahçeyle ilgilenmeye başladı.",
+      "exampleUz": "Otam o‘ttiz besh yil muhandislik qilganidan keyin pensiya kunlarida kichik bog‘ bilan shug‘ullana boshladi.",
+      "exampleRu": "После тридцати пяти лет работы инженером отец на пенсии начал заниматься небольшим садом.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_023",
+      "lemma": "emekli",
+      "pos": "sıfat",
+      "uz": "nafaqaxo‘r, pensioner",
+      "ru": "пенсионер, вышедший на пенсию",
+      "exampleTr": "Emekli öğretmenimiz hâlâ mahalledeki çocuklara gönüllü olarak matematik dersleri veriyor.",
+      "exampleUz": "Nafaqadagi o‘qituvchimiz hanuzgacha mahalladagi bolalarga ko‘ngilli ravishda matematika darslari beradi.",
+      "exampleRu": "Наш учитель на пенсии до сих пор добровольно проводит занятия по математике для детей из района.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_024",
+      "lemma": "istifa",
+      "pos": "isim",
+      "uz": "iste’fo, ishdan bo‘shash",
+      "ru": "отставка, увольнение по собственному желанию",
+      "exampleTr": "Kendi işini kurmaya karar veren müdürümüzün istifa mektubu ekipte büyük şaşkınlık yarattı.",
+      "exampleUz": "O‘z biznesini ochishga qaror qilgan direktorimizning iste’fo arizasi jamoada katta hayrat uyg‘otdi.",
+      "exampleRu": "Заявление об уходе нашего директора, решившего открыть собственное дело, вызвало сильное удивление в команде.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_025",
+      "lemma": "istifa etmek",
+      "pos": "fiil",
+      "uz": "ishdan bo‘shamoq, iste’fo bermoq",
+      "ru": "увольняться, подавать в отставку",
+      "exampleTr": "Başka bir şehirde yeni bir görev bulduğu için gelecek ayın başında mevcut işinden istifa edecek.",
+      "exampleUz": "Boshqa shaharda yangi lavozim topgani sababli kelasi oy boshida hozirgi ishidan bo‘shaydi.",
+      "exampleRu": "Поскольку он нашёл новую должность в другом городе, в начале следующего месяца он уволится с нынешней работы.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_026",
+      "lemma": "işten çıkarmak",
+      "pos": "fiil",
+      "uz": "ishdan bo‘shatmoq",
+      "ru": "увольнять с работы",
+      "exampleTr": "Şirket ekonomik daralma döneminde kimseyi işten çıkarmamak için masraflarını azaltma yoluna gitti.",
+      "exampleUz": "Kompaniya iqtisodiy qisqarish davrida hech kimni ishdan bo‘shatmaslik uchun xarajatlarini kamaytirish yo‘lini tanladi.",
+      "exampleRu": "Чтобы никого не увольнять в период экономического спада, компания пошла по пути сокращения расходов.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_027",
+      "lemma": "işe başlamak",
+      "pos": "fiil",
+      "uz": "ish boshlamoq, ishga kirishmoq",
+      "ru": "приступать к работе, выходить на работу",
+      "exampleTr": "Gerekli belgeleri insan kaynaklarına teslim ettim ve pazartesi sabahı resmen işe başlıyorum.",
+      "exampleUz": "Kerakli hujjatlarni kadrlar bo‘limiga topshirdim va dushanba tongida rasman ish boshlayapman.",
+      "exampleRu": "Я сдал необходимые документы в отдел кадров и в понедельник утром официально выхожу на работу.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_028",
+      "lemma": "kariyer planı",
+      "pos": "tamlama",
+      "uz": "karyera rejasi",
+      "ru": "карьерный план",
+      "exampleTr": "Beş yıllık kariyer planı hazırlamak hangi becerilere yatırım yapmamız gerektiğini netleştirir.",
+      "exampleUz": "Besh yillik karyera rejasini tuzish qaysi ko‘nikmalarga sarmoya kiritishimiz kerakligini aniqlashtiradi.",
+      "exampleRu": "Составление пятилетнего карьерного плана помогает чётко понять, в какие навыки стоит вкладываться.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_029",
+      "lemma": "mesleki gelişim",
+      "pos": "tamlama",
+      "uz": "kasbiy rivojlanish",
+      "ru": "профессиональное развитие",
+      "exampleTr": "Kurumumuz çalışanların mesleki gelişimini desteklemek amacıyla her dönem eğitim bütçesi ayırıyor.",
+      "exampleUz": "Tashkilotimiz xodimlarning kasbiy rivojlanishini qo‘llab-quvvatlash maqsadida har mavsumda ta’lim budjeti ajratadi.",
+      "exampleRu": "Наша организация каждый семестр выделяет учебный бюджет для поддержки профессионального развития сотрудников.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_030",
+      "lemma": "öz disiplin",
+      "pos": "tamlama",
+      "uz": "o‘z-o‘zini intizomga solish",
+      "ru": "самодисциплина",
+      "exampleTr": "Evden çalışırken dikkat dağıtıcı unsurlardan uzak durmak için güçlü bir öz disiplin gerekir.",
+      "exampleUz": "Uydan ishlayotganda chalg‘ituvchi omillardan uzoq turish uchun kuchli o‘z-o‘zini intizomga solish kerak.",
+      "exampleRu": "Чтобы не отвлекаться при работе из дома, необходима крепкая самодисциплина.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_031",
+      "lemma": "öz güven",
+      "pos": "tamlama",
+      "uz": "o‘ziga ishonch",
+      "ru": "уверенность в себе",
+      "exampleTr": "Sunum öncesinde yeterince prova yapınca sahneye çok daha yüksek bir öz güvenle çıktım.",
+      "exampleUz": "Taqdimot oldidan yetarlicha mashq qilganimdan keyin sahnaga ancha baland o‘ziga ishonch bilan chiqdim.",
+      "exampleRu": "После достаточной репетиции перед презентацией я вышел на сцену с гораздо большей уверенностью в себе.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_032",
+      "lemma": "verimlilik",
+      "pos": "isim",
+      "uz": "samaradorlik, unumdorlik",
+      "ru": "продуктивность, эффективность",
+      "exampleTr": "Gereksiz toplantıları kısaltmak ekip içi verimliliği kısa sürede hissedilir ölçüde yükseltti.",
+      "exampleUz": "Keraksiz yig‘ilishlarni qisqartirish jamoa ichidagi samaradorlikni qisqa vaqtda sezilarli darajada oshirdi.",
+      "exampleRu": "Сокращение лишних совещаний за короткое время ощутимо повысило продуктивность внутри команды.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_033",
+      "lemma": "üretken",
+      "pos": "sıfat",
+      "uz": "sermahsul, samarali ishlaydigan",
+      "ru": "продуктивный, результативный",
+      "exampleTr": "Sabah saatlerinde zihnim daha açık olduğu için en zor görevleri o zaman diliminde üretken biçimde bitiriyorum.",
+      "exampleUz": "Tonggi soatlarda fikrim tiniqroq bo‘lgani uchun eng qiyin vazifalarni o‘sha vaqt oralig‘ida sermahsul yakunlayman.",
+      "exampleRu": "Поскольку утром голова яснее, самые сложные задачи я продуктивно завершаю именно в это время.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_034",
+      "lemma": "üretkenlik",
+      "pos": "isim",
+      "uz": "unumdorlik, sermahsullik",
+      "ru": "производительность, продуктивность",
+      "exampleTr": "Düzenli kısa molalar vermek gün boyu süren iş temposunda üretkenliği korumanın en etkili yoludur.",
+      "exampleUz": "Muntazam qisqa tanaffuslar qilish kun bo‘yi davom etadigan ish sur’atida unumdorlikni saqlashning eng samarali yo‘lidir.",
+      "exampleRu": "Регулярные короткие перерывы — самый эффективный способ сохранить производительность при напряжённом рабочем ритме.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_035",
+      "lemma": "iş yükü",
+      "pos": "tamlama",
+      "uz": "ish yuklamasi",
+      "ru": "рабочая нагрузка",
+      "exampleTr": "Yıl sonu raporları yaklaştığında muhasebe bölümündeki iş yükü normal haftalara göre iki katına çıkıyor.",
+      "exampleUz": "Yil yakuni hisobotlari yaqinlashganda buxgalteriya bo‘limidagi ish yuklamasi odatiy haftalarga nisbatan ikki baravar ortadi.",
+      "exampleRu": "С приближением годовых отчётов рабочая нагрузка в бухгалтерии возрастает вдвое по сравнению с обычными неделями.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_036",
+      "lemma": "tükenmişlik",
+      "pos": "isim",
+      "uz": "kasbiy toliqish, hissiy charchash",
+      "ru": "профессиональное выгорание, истощение",
+      "exampleTr": "Dinlenmeden uzun saatler çalışmak zamanla ciddi bir tükenmişlik hissine yol açabilir.",
+      "exampleUz": "Dam olmasdan uzoq soatlab ishlash vaqt o‘tishi bilan jiddiy kasbiy toliqish hissiga olib kelishi mumkin.",
+      "exampleRu": "Многочасовая работа без отдыха со временем может привести к серьёзному ощущению выгорания.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_037",
+      "lemma": "iş-yaşam dengesi",
+      "pos": "tamlama",
+      "uz": "ish va shaxsiy hayot muvozanati",
+      "ru": "баланс работы и личной жизни",
+      "exampleTr": "Sağlıklı bir iş-yaşam dengesi kurabilen kişiler hem işlerinde daha başarılı hem de daha mutlu oluyor.",
+      "exampleUz": "Sog‘lom ish va shaxsiy hayot muvozanatini o‘rnata olgan kishilar ham ishida muvaffaqiyatliroq, ham baxtliroq bo‘ladi.",
+      "exampleRu": "Люди, умеющие выстраивать здоровый баланс работы и личной жизни, становятся успешнее в карьере и счастливее.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_038",
+      "lemma": "toplantı",
+      "pos": "isim",
+      "uz": "yig‘ilish, majlis, uchrashuv",
+      "ru": "совещание, собрание, встреча",
+      "exampleTr": "Pazartesi sabahki çevrim içi toplantıda haftalık önceliklerimizi ve teslim tarihlerimizi birlikte belirledik.",
+      "exampleUz": "Dushanba tongidagi onlayn yig‘ilishda haftalik ustuvor vazifalarimiz va topshirish muddatlarimizni birgalikda belgiladik.",
+      "exampleRu": "На онлайн-совещании в понедельник утром мы вместе определили приоритеты на неделю и сроки сдачи.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_039",
+      "lemma": "gündem",
+      "pos": "isim",
+      "uz": "kun tartibi",
+      "ru": "повестка дня",
+      "exampleTr": "Toplantı başlamadan önce gündem maddelerini tüm katılımcılarla paylaşmak zaman kaybını önler.",
+      "exampleUz": "Yig‘ilish boshlanishidan oldin kun tartibi bandlarini barcha ishtirokchilar bilan ulashish vaqt yo‘qotishining oldini oladi.",
+      "exampleRu": "Рассылка пунктов повестки дня всем участникам до начала совещания предотвращает потерю времени.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_040",
+      "lemma": "teslim tarihi",
+      "pos": "tamlama",
+      "uz": "topshirish muddati, dedlayn",
+      "ru": "срок сдачи, дедлайн",
+      "exampleTr": "Tasarım ekibi tüm düzeltmeleri tamamlayarak projeyi teslim tarihinden iki gün önce müşteriye sundu.",
+      "exampleUz": "Dizayn jamoasi barcha tuzatishlarni yakunlab loyihani topshirish muddatidan ikki kun oldin mijozga taqdim etdi.",
+      "exampleRu": "Команда дизайнеров внесла все правки и сдала проект клиенту за два дня до крайнего срока.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_041",
+      "lemma": "iş akışı",
+      "pos": "tamlama",
+      "uz": "ish jarayoni, ish oqimi",
+      "ru": "рабочий процесс",
+      "exampleTr": "Ortak proje yönetim araçlarını kullanmaya başlayınca departmanlar arasındaki iş akışı oldukça hızlandı.",
+      "exampleUz": "Umumiy loyiha boshqaruvi vositalaridan foydalana boshlagach, bo‘limlar o‘rtasidagi ish jarayoni ancha tezlashdi.",
+      "exampleRu": "После внедрения общих инструментов управления проектами рабочий процесс между отделами заметно ускорился.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_042",
+      "lemma": "iş bölümü",
+      "pos": "tamlama",
+      "uz": "mehnat taqsimoti, vazifa taqsimoti",
+      "ru": "распределение обязанностей, разделение труда",
+      "exampleTr": "Adil bir iş bölümü yapıldığı için hiçbir ekip üyesi gereğinden fazla sorumluluk altında kalmadı.",
+      "exampleUz": "Adolatli vazifa taqsimoti qilingani bois hech bir jamoa a’zosi me’yoridan ortiq mas’uliyat ostida qolmadi.",
+      "exampleRu": "Благодаря справедливому распределению обязанностей ни один участник команды не оказался перегружен.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_043",
+      "lemma": "koordinasyon",
+      "pos": "isim",
+      "uz": "muvofiqlashtirish, kelishib ishlash",
+      "ru": "координация, согласованность",
+      "exampleTr": "Farklı saat dilimlerinde çalışan ekipler arasında güçlü bir koordinasyon kurmak başarının anahtarıdır.",
+      "exampleUz": "Turli vaqt mintaqalarida ishlaydigan jamoalar o‘rtasida kuchli muvofiqlashtirishni yo‘lga qo‘yish muvaffaqiyat kalitidir.",
+      "exampleRu": "Налаживание чёткой координации между командами в разных часовых поясах является ключом к успеху.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_044",
+      "lemma": "iletişim becerisi",
+      "pos": "tamlama",
+      "uz": "muloqot ko‘nikmasi",
+      "ru": "коммуникативный навык",
+      "exampleTr": "Uzaktan çalışmada mesajları açık ve nazik yazabilmek güçlü bir iletişim becerisi gerektirir.",
+      "exampleUz": "Masofaviy ishda xabarlarni aniq va muloyim yoza bilish kuchli muloqot ko‘nikmasini talab qiladi.",
+      "exampleRu": "При удалённой работе умение писать сообщения чётко и вежливо требует развитого коммуникативного навыка.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_045",
+      "lemma": "analitik düşünme",
+      "pos": "tamlama",
+      "uz": "tahliliy fikrlash",
+      "ru": "аналитическое мышление",
+      "exampleTr": "Karmaşık satış verilerinden anlamlı sonuçlar çıkarabilmek için analitik düşünme yeteneğini geliştirmelisin.",
+      "exampleUz": "Murakkab savdo ma’lumotlaridan mazmunli xulosalar chiqara olish uchun tahliliy fikrlash qobiliyatini rivojlantirishing kerak.",
+      "exampleRu": "Чтобы делать осмысленные выводы из сложных данных о продажах, нужно развивать аналитическое мышление.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_046",
+      "lemma": "problem çözme",
+      "pos": "tamlama",
+      "uz": "muammoni hal qilish",
+      "ru": "решение проблем",
+      "exampleTr": "İşverenler teknik bilginin yanında kriz anlarında sakin kalıp problem çözme becerisi gösteren adayları tercih ediyor.",
+      "exampleUz": "Ish beruvchilar texnik bilim bilan birga inqiroz paytida bosiq qolib muammoni hal qilish ko‘nikmasini ko‘rsatadigan nomzodlarni afzal ko‘radi.",
+      "exampleRu": "Помимо технических знаний работодатели предпочитают кандидатов, способных сохранять спокойствие в кризис и решать проблемы.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_047",
+      "lemma": "uyum sağlamak",
+      "pos": "fiil",
+      "uz": "moslashmoq, ko‘nikmoq",
+      "ru": "адаптироваться, приспосабливаться",
+      "exampleTr": "Hızla değişen teknolojilere kısa sürede uyum sağlamak günümüz iş dünyasında büyük bir avantaj sunar.",
+      "exampleUz": "Tez o‘zgarayotgan texnologiyalarga qisqa muddatda moslashish bugungi ish dunyosida katta ustunlik beradi.",
+      "exampleRu": "Способность быстро адаптироваться к стремительно меняющимся технологиям даёт большое преимущество в современном мире труда.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_048",
+      "lemma": "girişimci",
+      "pos": "isim",
+      "uz": "tadbirkor, startapchi",
+      "ru": "предприниматель",
+      "exampleTr": "Genç girişimci yerel üreticileri tüketicilerle buluşturan yenilikçi bir mobil platform kurdu.",
+      "exampleUz": "Yosh tadbirkor mahalliy ishlab chiqaruvchilarni iste’molchilar bilan bog‘laydigan innovatsion mobil platforma yaratdi.",
+      "exampleRu": "Молодой предприниматель создал инновационную мобильную платформу, связывающую местных производителей с потребителями.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_049",
+      "lemma": "girişimcilik",
+      "pos": "isim",
+      "uz": "tadbirkorlik",
+      "ru": "предпринимательство",
+      "exampleTr": "Üniversitedeki girişimcilik kulübü öğrencilere iş fikri geliştirme ve bütçe planlama eğitimleri veriyor.",
+      "exampleUz": "Universitetdagi tadbirkorlik klubi talabalarga biznes g‘oyasi ishlab chiqish va budjet rejalashtirish bo‘yicha treninglar o‘tadi.",
+      "exampleRu": "Университетский клуб предпринимательства проводит для студентов тренинги по разработке бизнес-идей и планированию бюджета.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_050",
+      "lemma": "sektör",
+      "pos": "isim",
+      "uz": "soha, tarmoq, sektor",
+      "ru": "сектор, отрасль",
+      "exampleTr": "Yenilenebilir enerji ve bilişim son on yılda en hızlı büyüyen iki sektör olarak öne çıkıyor.",
+      "exampleUz": "Qayta tiklanadigan energiya va axborot texnologiyalari so‘nggi o‘n yilda eng tez o‘sayotgan ikki soha sifatida ajralib turibdi.",
+      "exampleRu": "Возобновляемая энергетика и информационные технологии выделяются как две самые быстрорастущие отрасли последнего десятилетия.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_051",
+      "lemma": "şirket",
+      "pos": "isim",
+      "uz": "kompaniya, shirkat",
+      "ru": "компания, фирма",
+      "exampleTr": "Uluslararası bir şirkette çalışmak hem yabancı dilimi hem de proje yönetimi tecrübemi geliştirdi.",
+      "exampleUz": "Xalqaro kompaniyada ishlash ham xorijiy tilimni, ham loyiha boshqaruvi tajribamni rivojlantirdi.",
+      "exampleRu": "Работа в международной компании улучшила как мой иностранный язык, так и опыт управления проектами.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_052",
+      "lemma": "kurum",
+      "pos": "isim",
+      "uz": "muassasa, tashkilot",
+      "ru": "учреждение, организация",
+      "exampleTr": "Yeni mezunlar sadece özel şirketlerde değil, kamu kurumlarında da çeşitli kariyer fırsatları bulabilir.",
+      "exampleUz": "Yangi bitiruvchilar nafaqat xususiy kompaniyalarda, balki davlat muassasalarida ham turli karyera imkoniyatlarini topishlari mumkin.",
+      "exampleRu": "Недавние выпускники могут найти разнообразные карьерные возможности не только в частных компаниях, но и в государственных учреждениях.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_053",
+      "lemma": "departman",
+      "pos": "isim",
+      "uz": "bo‘lim, departament",
+      "ru": "отдел, департамент",
+      "exampleTr": "Pazarlama ve yazılım departmanları yeni ürünün tanıtım kampanyası için haftalık ortak toplantılar yapıyor.",
+      "exampleUz": "Marketing va dasturiy ta’minot bo‘limlari yangi mahsulotning targ‘ibot kampaniyasi uchun haftalik qo‘shma yig‘ilishlar o‘tkazadi.",
+      "exampleRu": "Отделы маркетинга и разработки проводят еженедельные совместные совещания по рекламной кампании нового продукта.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_054",
+      "lemma": "meslektaş",
+      "pos": "isim",
+      "uz": "hamkasb",
+      "ru": "коллега",
+      "exampleTr": "Farklı şehirlerde yaşayan meslektaşlarımla çevrim içi sohbet odalarında günlük fikir alışverişi yapıyoruz.",
+      "exampleUz": "Turli shaharlarda yashovchi hamkasblarim bilan onlayn chat xonalarida har kuni fikr almashamiz.",
+      "exampleRu": "С коллегами, живущими в разных городах, мы ежедневно обмениваемся идеями в онлайн-чатах.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_055",
+      "lemma": "stajyer",
+      "pos": "isim",
+      "uz": "amaliyotchi, stajyor",
+      "ru": "стажёр, практикант",
+      "exampleTr": "Yaz döneminde ekibimize katılan iki stajyer gösterdiği özen sayesinde mezuniyet sonrası iş teklifi aldı.",
+      "exampleUz": "Yoz mavsumida jamoamizga qo‘shilgan ikki amaliyotchi ko‘rsatgan tirishqoqligi tufayli bitiruvdan keyin ish taklifi oldi.",
+      "exampleRu": "Двое стажёров, присоединившихся к нашей команде летом, благодаря своему усердию получили предложение о работе после выпуска.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_056",
+      "lemma": "çalışma izni",
+      "pos": "tamlama",
+      "uz": "ishlash ruxsatnomasi",
+      "ru": "разрешение на работу",
+      "exampleTr": "Şirketimizin insan kaynakları birimi, yurt dışından gelen yazılım mimarının çalışma izni başvurusunu iki haftada tamamladı.",
+      "exampleUz": "Kompaniyamizning kadrlar bo‘limi xorijdan kelgan dastur arxitektorining ishlash ruxsatnomasi uchun arizasini ikki haftada yakunladi.",
+      "exampleRu": "Отдел кадров нашей компании за две недели оформил заявку на разрешение на работу для приглашённого из-за рубежа архитектора ПО.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_057",
+      "lemma": "yıllık izin",
+      "pos": "tamlama",
+      "uz": "yillik mehnat ta’tili",
+      "ru": "ежегодный оплачиваемый отпуск",
+      "exampleTr": "Yıllık iznimi ağustos ayının ilk iki haftasında kullanmak için yöneticimden onay talep ettim.",
+      "exampleUz": "Yillik ta’tilimni avgust oyining birinchi ikki haftasida olish uchun rahbarimdan rozilik so‘radim.",
+      "exampleRu": "Я запросил у руководителя одобрение, чтобы взять ежегодный отпуск в первые две недели августа.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_058",
+      "lemma": "raporlamak",
+      "pos": "fiil",
+      "uz": "hisobot bermoq, xabar qilmoq",
+      "ru": "отчитываться, докладывать",
+      "exampleTr": "Saha ekibi tamamlanan kurulumları her akşam mobil uygulama üzerinden merkeze raporluyor.",
+      "exampleUz": "Joylardagi guruh yakunlangan o‘rnatish ishlari haqida har oqshom mobil ilova orqali markazga hisobot beradi.",
+      "exampleRu": "Выездная команда каждый вечер отчитывается в центр о завершённых установках через мобильное приложение.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_23_059",
+      "lemma": "görev tanımı",
+      "pos": "tamlama",
+      "uz": "lavozim vazifalari tavsifi",
+      "ru": "должностная инструкция, круг обязанностей",
+      "exampleTr": "İş ilanındaki görev tanımı çok net yazıldığı için beklentilerin neler olduğunu hemen anladım.",
+      "exampleUz": "Ish e’lonidagi lavozim vazifalari juda aniq yozilgani uchun talablar nimadan iboratligini darhol tushundim.",
+      "exampleRu": "Поскольку круг обязанностей в вакансии был описан очень чётко, я сразу понял, чего ожидает работодатель.",
+      "topic": "Mehnat bozori, masofaviy ish va kasbiy ko‘nikmalar",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_23_1",
+      "front": "İş piyasası",
+      "ipa": "[İŞ pi-ya-sa-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Mehnat bozori",
+      "backRu": "Рынок труда",
+      "example": "Dijital becerilere sahip adaylar günümüz iş piyasasında hızla öne çıkıyor.",
+      "exampleUz": "Raqamli ko‘nikmalarga ega nomzodlar bugungi mehnat bozorida tezda ajralib turadi.",
+      "exampleRu": "Кандидаты с цифровыми навыками быстро выделяются на современном рынке труда."
+    },
+    {
+      "id": "fc_tr_b1_23_2",
+      "front": "Uzaktan çalışma",
+      "ipa": "[u-zak-TAN ça-lış-ma]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Masofaviy ish",
+      "backRu": "Удалённая работа",
+      "example": "Uzaktan çalışma sayesinde yolda geçen süreyi yeni bir dil öğrenmeye ayırabiliyorum.",
+      "exampleUz": "Masofaviy ish tufayli yo‘lda ketadigan vaqtni yangi til o‘rganishga ajrata olyapman.",
+      "exampleRu": "Благодаря удалённой работе я могу посвящать время, тратившееся на дорогу, изучению нового языка."
+    },
+    {
+      "id": "fc_tr_b1_23_3",
+      "front": "Deneme süresi",
+      "ipa": "[de-ne-ME sü-re-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Sinov muddati",
+      "backRu": "Испытательный срок",
+      "example": "İki aylık deneme süresini başarıyla tamamlayan uzman kalıcı kadroya alındı.",
+      "exampleUz": "Ikki oylik sinov muddatini muvaffaqiyatli yakunlagan mutaxassis doimiy shtatga olindi.",
+      "exampleRu": "Специалист, успешно прошедший двухмесячный испытательный срок, был зачислен в постоянный штат."
+    },
+    {
+      "id": "fc_tr_b1_23_4",
+      "front": "İstifa etmek",
+      "ipa": "[is-ti-FA: et-mek]",
+      "partOfSpeech": "fiil",
+      "backUz": "O‘z xohishi bilan ishdan bo‘shamoq, iste’fo bermoq",
+      "backRu": "Увольняться по собственному желанию, подавать в отставку",
+      "example": "Kendi girişimini kurmak isteyen yönetici gelecek ay görevinden istifa edecek.",
+      "exampleUz": "O‘z startapini ochmoqchi bo‘lgan rahbar kelasi oy lavozimidan bo‘shaydi.",
+      "exampleRu": "Руководитель, желающий основать собственный стартап, в следующем месяце уволится со своей должности."
+    },
+    {
+      "id": "fc_tr_b1_23_5",
+      "front": "Öz disiplin",
+      "ipa": "[öz di-sip-LİN]",
+      "partOfSpeech": "tamlama",
+      "backUz": "O‘z-o‘zini intizomga solish",
+      "backRu": "Самодисциплина",
+      "example": "Evden çalışırken teslim tarihlerine yetişmek için güçlü bir öz disiplin gerekir.",
+      "exampleUz": "Uydan ishlayotganda topshirish muddatlariga ulgurish uchun kuchli o‘z-o‘zini intizomga solish kerak.",
+      "exampleRu": "При работе из дома нужна крепкая самодисциплина, чтобы укладываться в сроки сдачи."
+    },
+    {
+      "id": "fc_tr_b1_23_6",
+      "front": "Tükenmişlik",
+      "ipa": "[tü-ken-miş-LİK]",
+      "partOfSpeech": "isim",
+      "backUz": "Kasbiy toliqish, hissiy charchash",
+      "backRu": "Профессиональное выгорание",
+      "example": "Mola vermeden uzun mesai saatleri boyunca çalışmak ciddi bir tükenmişlik yaratabilir.",
+      "exampleUz": "Tanaffussiz uzoq ish soatlari davomida ishlash jiddiy kasbiy toliqish keltirib chiqarishi mumkin.",
+      "exampleRu": "Долгие рабочие часы без перерывов могут привести к серьёзному выгоранию."
+    },
+    {
+      "id": "fc_tr_b1_23_7",
+      "front": "İş-yaşam dengesi",
+      "ipa": "[iş ya-ŞAM den-ge-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ish va shaxsiy hayot muvozanati",
+      "backRu": "Баланс работы и личной жизни",
+      "example": "Esnek çalışma saatleri çalışanların sağlıklı bir iş-yaşam dengesi kurmasını kolaylaştırıyor.",
+      "exampleUz": "Moslashuvchan ish soatlari xodimlarning sog‘lom ish va shaxsiy hayot muvozanatini o‘rnatishini osonlashtirmoqda.",
+      "exampleRu": "Гибкий график работы помогает сотрудникам выстраивать здоровый баланс работы и личной жизни."
+    },
+    {
+      "id": "fc_tr_b1_23_8",
+      "front": "Uyum sağlamak",
+      "ipa": "[u-YUM sa:-la-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Moslashmoq, ko‘nikmoq",
+      "backRu": "Адаптироваться, приспосабливаться",
+      "example": "Yeni yazılım araçlarına hızla uyum sağlamak kariyer gelişimini büyük ölçüde hızlandırır.",
+      "exampleUz": "Yangi dasturiy vositalarga tez moslashish karyera rivojlanishini sezilarli tezlashtiradi.",
+      "exampleRu": "Быстрая адаптация к новым программным инструментам значительно ускоряет карьерный рост."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_23_m1",
+      "skillDomain": "vocab",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "İnsan Kaynakları Uzmanı: Yeni açılan pozisyonumuz haftada iki gün ofisten, üç gün evden çalışma düzenine sahip. İş sözleşmesini imzalamadan önce merak ettiğiniz bir konu var mı?",
+        "Aday: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Gibrid ish taklifi yuzasidan HR mutaxassisiga eng kasbiy, muloyim va o‘rinli B1 javobni tanlang:",
+      "textRu": "Выберите наиболее профессиональный и уместный на уровне B1 ответ HR-специалисту по поводу предложения гибридной работы:",
+      "options": [
+        "Hiçbir şey sormuyorum, yarın hemen istifa edip işten çıkacağım.",
+        "Bu hibrit düzen bana çok uygun; görev tanımını, iki aylık deneme süresi koşullarını ve yıllık izin politikasını kısaca öğrenebilir miyim?",
+        "Asgari ücret ve emeklilik yaşında toplantı gündemi yapmak istemiyorum.",
+        "Müdür zammı kim olacak ve meslektaşları kim işten çıkarıyor?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ish taklifini muhokama qilayotganda «görev tanımı», «deneme süresi» va «yıllık izin politikası» haqida «öğrenebilir miyim?» shaklida muloyim so‘rash eng kasbiy yondashuvdir.",
+      "explanationRu": "Уточнить должностную инструкцию («görev tanımı»), условия испытательного срока («deneme süresi») и политику отпусков («yıllık izin») в вежливой форме — самый профессиональный ответ.",
+      "explanations": [
+        "Hali ishga kirmasdan «istifa edip» (bo‘shab) deyish mantiqqa zid.",
+        "To‘g‘ri! Muloyim so‘rov va shartnoma uchun eng muhim uchta atama aniq ishlatilgan.",
+        "Bu gapdagi atamalar bir-biriga mantiqan bog‘lanmagan va vaziyatga noo‘rin.",
+        "«Müdür zammı» soxta ekvivalent xatosi, qolaversa suhbat ohangi ham noo‘rin."
+      ]
+    },
+    {
+      "id": "q_tr_b1_23_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Mehnat bozori va zamonaviy ofis atamalarini ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте термины рынка труда и современного офиса с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "serbest çalışan",
+          "right": "frilanser, mustaqil ishlovchi mutaxassis"
+        },
+        {
+          "id": "p2",
+          "left": "teslim tarihi",
+          "right": "topshirish muddati, dedlayn"
+        },
+        {
+          "id": "p3",
+          "left": "iş bölümü",
+          "right": "vazifa taqsimoti, mehnat taqsimoti"
+        },
+        {
+          "id": "p4",
+          "left": "asgari ücret",
+          "right": "eng kam ish haqi"
+        }
+      ],
+      "explanation": "serbest çalışan = frilanser, teslim tarihi = topshirish muddati, iş bölümü = vazifa taqsimoti, asgari ücret = eng kam ish haqi.",
+      "explanationRu": "serbest çalışan — фрилансер, teslim tarihi — срок сдачи, iş bölümü — распределение обязанностей, asgari ücret — минимальная зарплата."
+    },
+    {
+      "id": "q_tr_b1_23_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Yabancı uzmanların Türkiye'de yasal olarak işe başlayabilmesi için önce çalışma izni alması, ardından iş sözleşmesini imzalaması gerekir» gapining aniq o‘zbekcha tarjimasi qaysi?",
+      "textRu": "Какой перевод предложения «Yabancı uzmanların Türkiye'de yasal olarak işe başlayabilmesi için önce çalışma izni alması, ardından iş sözleşmesini imzalaması gerekir» является точным?",
+      "options": [
+        "Xorijlik mutaxassislar Turkiyada qonuniy ish boshlay olishlari uchun avval yillik ta’til olishlari, so‘ng iste’fo yozishlari kerak",
+        "Xorijlik mutaxassislar Turkiyada qonuniy ish boshlay olishlari uchun avval ishlash ruxsatnomasini olishlari, so‘ngra mehnat shartnomasini imzolashlari kerak",
+        "Xorijlik talabalar Turkiyada yarim stavkali ishlash uchun avval mukofot puli olishlari, so‘ng kun tartibini tuzishlari kerak",
+        "Xorijlik mutaxassislar Turkiyada frilanser bo‘lish uchun avval nafaqaga chiqishlari, so‘ng hisobot berishlari kerak"
+      ],
+      "correctIndex": 1,
+      "explanation": "«işe başlayabilmek» = ish boshlay olmoq, «çalışma izni» = ishlash ruxsatnomasi, «iş sözleşmesini imzalamak» = mehnat shartnomasini imzolamoq.",
+      "explanationRu": "«işe başlayabilmek» — смочь приступить к работе, «çalışma izni» — разрешение на работу, «iş sözleşmesini imzalamak» — подписать трудовой договор.",
+      "explanations": [
+        "«çalışma izni» yillik ta’til («yıllık izin») emas, «iş sözleşmesi» ham iste’fo («istifa») emas.",
+        "To‘g‘ri! Barcha huquqiy-kasbiy birikmalar aniq va ravon tarjima qilingan.",
+        "Matnda talabalar, mukofot puli («prim») yoki kun tartibi («gündem») tilga olinmagan.",
+        "Matnda nafaqaga chiqish («emeklilik») va hisobot («raporlamak») yo‘q."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_23_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Kompaniyamiz iqtisodiy qiyinchilikka qaramay hech kimni ishdan bo‘shatmadi; aksincha, yil yakunida rejani bajargan jamoalarga qo‘shimcha mukofot puli berdi» gapiga mos aniq turkcha ifodalar juftligi qaysi?",
+    "textRu": "Закрепление: какая пара турецких выражений точно соответствует ситуации «Несмотря на экономические трудности, компания никого не уволила, а в конце года выплатила командам дополнительную премию»?",
+    "options": [
+      "istifa etmek · asgari ücret",
+      "işten çıkarmamak · ek prim vermek",
+      "emekli olmak · gündem belirlemek",
+      "yıllık izne çıkmak · görev tanımı yazmak"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ish beruvchi tomonidan ishdan bo‘shatmaslik — «işten çıkarmamak», qo‘shimcha mukofot puli bermoq esa — «ek prim vermek»dir.",
+    "explanationRu": "Не увольнять сотрудников — «işten çıkarmamak», выплатить дополнительную премию — «ek prim vermek».",
+    "explanations": [
+      "«istifa etmek» xodimning o‘zi bo‘shashi, «asgari ücret» esa eng kam ish haqidir.",
+      "To‘g‘ri! «işten çıkarmamak» va «ek prim vermek» vaziyatni 100% aniq ifodalaydi.",
+      "«emekli olmak» nafaqaga chiqish, «gündem belirlemek» kun tartibi tuzishdir.",
+      "«yıllık izne çıkmak» ta’tilga chiqish, «görev tanımı» lavozim vazifalari tavsifidir."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "zam",
+      "turkishMeaningUz": "maosh yoki narx oshishi",
+      "turkishMeaningRu": "повышение зарплаты или цены, прибавка",
+      "uzbekLookalike": "zam (norasmiy)",
+      "uzbekMeaning": "o‘rinbosar, muovin (TR: yardımcı / müdür yardımcısı)",
+      "exampleTr": "Yıllık performans değerlendirmesinden sonra maaşıma beklediğim zam yapıldı."
+    },
+    {
+      "turkish": "istifa",
+      "turkishMeaningUz": "o‘z xohishi bilan ishdan bo‘shash, iste’fo",
+      "turkishMeaningRu": "отставка, увольнение по собственному желанию",
+      "uzbekLookalike": "istifoda",
+      "uzbekMeaning": "foydalanish, manfaat ko‘rish (TR: yararlanma / faydalanma)",
+      "exampleTr": "Kendi yazılım şirketini kurmak isteyen kıdemli mühendis geçen hafta istifa etti."
+    },
+    {
+      "turkish": "yıllık izin",
+      "turkishMeaningUz": "yillik haq to‘lanadigan mehnat ta’tili",
+      "turkishMeaningRu": "ежегодный оплачиваемый отпуск",
+      "uzbekLookalike": "izn",
+      "uzbekMeaning": "faqat «ruxsat» (mehnat ta’tili ma’nosida ishlatilmaydi)",
+      "exampleTr": "Bir yılını dolduran çalışanlar yasal olarak yıllık izne çıkma hakkı kazanır."
+    }
+  ],
+  "coversAuditGaps": [
+    "Modern labor market and remote/hybrid/freelance work vocabulary (59 B1 lemmas covering employment types, contracts, compensation, workflows, and soft skills)",
+    "Workplace Uzbek-Turkish false-friend and verb distinctions (zam vs müdür yardımcısı, istifa etmek vs işten çıkarmak, yıllık izin vs izn)",
+    "B1 professional discourse synthesis combining verbals (-dıkça, -madan önce, -arak), conditionals (-saydı), and reported speech (-acağını bildirdi)"
+  ],
+  "culturalNoteUz": "Turkiya mehnat qonunchiligida (İş Kanunu) «deneme süresi» (sinov muddati) odatda eng ko‘pi bilan ikki oy etib belgilanadi va «yıllık izin» (yillik ta’til) huquqi bir yillik stajdan keyin yuzaga keladi. Rasmiy ofis madaniyatida hamkasblarga ismi bilan birga «Bey / Hanım» qo‘shib murojaat qilish keng tarqalgan; startap va texnologiya jamoalarida esa ko‘pincha bevosita ism bilan, ammo hurmat saqlab gaplashiladi.",
+  "culturalNoteRu": "По турецкому трудовому кодексу (İş Kanunu) испытательный срок («deneme süresi») обычно не превышает двух месяцев, а право на ежегодный отпуск («yıllık izin») возникает после года работы. В традиционных офисах к коллегам часто обращаются по имени с «Bey / Hanım», тогда как в стартапах и IT-командах обычно переходят на обращение по имени при сохранении деловой вежливости.",
+  "reviewStatus": "published"
+}

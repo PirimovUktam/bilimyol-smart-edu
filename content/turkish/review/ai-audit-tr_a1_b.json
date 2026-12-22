@@ -1,0 +1,341 @@
+{
+  "moduleId": "tr_a1_b",
+  "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
+  "auditedAt": "2026-12-20",
+  "humanReviewStatus": "pending",
+  "humanReviewNote": "Independent AI editorial pass complete; native Turkish human linguist sign-off remains pending.",
+  "totalLessonsAudited": 8,
+  "totalFindingsFixed": 47,
+  "lessons": {
+    "lesson_tr_a1_07": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 8,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[6].tr, dialogueLines[6].uz, dialogueLines[6].ru",
+          "issue": "Unnatural Turkish phrasing «akşam şuradaki lokantaya hazır mısınız?» omits a verbal or event noun (UZ/RU translations had to supply «borishga» / «пойти»).",
+          "fix": "Revised to idiomatic A1 Turkish «Harika! Siz de akşamki yemeğe hazır mısınız? Şuradaki lokantanın aşçısı çok usta biri!» with matching UZ and RU translations."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[2].tr, dialogueLines[2].uz, dialogueLines[2].ru",
+          "issue": "Awkward phrasing «Siz de bu üniversitede mühendis misiniz?» left «Siz de» unmotivated and paired university location awkwardly with engineer.",
+          "fix": "Changed to «Hoş geldiniz Kemal Bey! Siz de Sardor gibi mühendis misiniz?» with matching UZ and RU translations."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.targetPhrase, speaking.pronunciationGuide, speaking.meaningUz",
+          "issue": "Awkward stacking of locative adverb and nominal predicate in «arkadaşlarım da şurada doktor ve hemşire».",
+          "fix": "Revised to natural Turkish «Ben mühendis değilim, avukatım; şuradaki arkadaşlarım ise doktor ve hemşire.» and updated pronunciationGuide and meaningUz."
+        },
+        {
+          "severity": "minor",
+          "field": "reading.followUpQuestions[1] (q_tr_a1_07_read3)",
+          "issue": "Explanations slightly misquoted reading.passageTr («Bugün bahçedeyiz» instead of «Bugün kampüs bahçesindeyiz», and omitted ellipsis/words in the main quote).",
+          "fix": "Aligned all Turkish citations in explanation, explanationRu, and explanations[2..3] verbatim with reading.passageTr."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[5,8,21].exampleTr/Uz/Ru",
+          "issue": "Interrogative sentences were comma-spliced into following exclamations or declarative clauses («misiniz, hoş geldiniz!», «kimin, ... duruyor?», «hazır mı, çantam...»).",
+          "fix": "Separated each question properly with «?» across TR/UZ/RU examples and synced vocab/tr_a1_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[13,19].exampleTr",
+          "issue": "TDK punctuation error: commas placed before conjunctions «ama» and «çünkü» («değil, ama»; «mutluyum, çünkü»).",
+          "fix": "Removed commas before «ama» and «çünkü» per TDK Yazım Kılavuzu and synced vocab/tr_a1_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[14].exampleUz",
+          "issue": "Calqued Uzbek translation «dasturiy muhandisman» for «yazılım mühendisiyim».",
+          "fix": "Polished to natural Uzbek «dasturiy ta’minot muhandisiman» and synced vocab/tr_a1_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[7].tr, flashcards[0..7]",
+          "issue": "A2 aorist «gideriz» in A1 dialogue and lowercase flashcard fronts/glosses inconsistent with m01_a1 and lessons 10–14.",
+          "fix": "Changed «gideriz» to pure A1 «gidiyoruz» and standardized Title Case on flashcards[0..7] front/backUz/backRu."
+        }
+      ]
+    },
+    "lesson_tr_a1_08": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 10,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "grammarLab.title, grammarLab.titleRu, grammarLab.chain",
+          "issue": "Morphologically incorrect analysis of «yaşındasın» as «yaş + -ın (2nd-person possessive: sening yoshing) + -da + -sın». In Turkish age expressions, «yaş-ı-n-da» uses the 3rd-person possessive «-ı» plus pronominal buffer «-n-» uniformly across all persons (Ben yaşındayım, Siz yaşındasınız), contradicting the lesson's own challenge.",
+          "fix": "Corrected grammarLab to «yaş → yaşı (-ı) → yaşında (-nda) → yaşındasın (-sın)» with accurate UZ and RU morphological explanations."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[2], speaking.roleplayPrompt*, speaking.modelReplies[0], reading.passageTr, writing.freePrompt.sampleResponse",
+          "issue": "Unnatural calques «Adresiniz nerede?» / «Onun ev adresi Beşiktaş'ta» / «adresim Kadıköy'de» and Russian «где ваш адрес?».",
+          "fix": "Replaced with natural Turkish «Eviniz nerede?» / «Onun evi Beşiktaş'ta» / «Evi/evim Kadıköy'de» and idiomatic UZ/RU equivalents."
+        },
+        {
+          "severity": "moderate",
+          "field": "writing.question (q_tr_a1_08_write)",
+          "issue": "Sentence-order placement spoiler: «orderedTokens» attached «?» to «zaman?», revealing the final token (unlike m01_a1.json).",
+          "fix": "Removed «?» from orderedTokens ([\"Doğum\", \"günün\", \"ne\", \"zaman\"]) while retaining both unpunctuated and punctuated forms in acceptedAnswers."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[5].wrongUzbekTransfer",
+          "issue": "Misleading false-friend example «Yaş ağaç = yosh daraxt emas, nam/ho‘l yog‘och!» — in Turkish «yaş ağaç» can refer to green/young living wood (cf. «Ağaç yaş iken eğilir»).",
+          "fix": "Replaced with an unambiguous wet-object example: «Bu gömlek hâlâ yaş = Bu ko‘ylak hali yosh emas, hali ho‘l! (❌)»."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[6..7]",
+          "issue": "Ahmet asked «Pardon, şu yeşil defter kimin?» in the final line and immediately departed without receiving an answer.",
+          "fix": "Moved the «kimin» question into Emel's turn (Line 6) and added Ahmet's natural reply «O yeşil defter Timur'un!» in Line 7."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[6].exampleTr/Uz/Ru",
+          "issue": "Unnatural Turkish phrasing «haftada ne zaman başlıyor?» for lemma «ne zaman».",
+          "fix": "Revised to «Yeni Türkçe konuşma kulübü ne zaman başlıyor?» with aligned UZ/RU examples and synced vocab/tr_a1_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "speaking.tipsUz[0], speaking.tipsRu[0]",
+          "issue": "Described Turkish phone format «0532 120 45 60» as «3–3–2–2» grouping although «0532» has 4 digits (0 + 3–3–2–2).",
+          "fix": "Updated both tips to «4–3–2–2 (0 + 3–3–2–2)»."
+        },
+        {
+          "severity": "minor",
+          "field": "speaking.pronunciationGuide",
+          "issue": "Wrote «do-ğum gü-NÜ», contradicting speaking.tipsUz[1] («[doo-um gü-nü]») and fc_tr_a1_08_7 («[do-um gü-NÜ]»).",
+          "fix": "Unified to «do-um gü-NÜ»."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[2].uz, speaking.roleplayPromptUz, vocabBank[15,19,22]",
+          "issue": "Substandard colloquial Uzbek spelling «nechchi» instead of standard «necha», plus interrogative comma splices in vocabBank examples.",
+          "fix": "Corrected Uzbek spelling to «necha», replaced interrogative comma splices with «?», and synced vocab/tr_a1_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "flashcards[0..7]",
+          "issue": "Lowercase flashcard fronts/glosses inconsistent with m01_a1 and lessons 10–14.",
+          "fix": "Standardized Turkish Title Case on flashcards[0..7] front/backUz/backRu."
+        }
+      ]
+    },
+    "lesson_tr_a1_09": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[6], hookUz, hookRu, writing.freePrompt.sampleResponse",
+          "issue": "Jumbled spatial sequence (warning not to run in the indoor corridor after exiting the building and reaching a traffic light) and unsafe phrasing «Kırmızı ışıkta mutlaka durun, hızlı geçmeyin» (at a red light one must not cross at all).",
+          "fix": "Reordered indoor-to-outdoor directions and changed the red-light instruction to «sakın karşıya geçmeyin!» (and «kırmızı ışıkta geçmeyin!» in hooks)."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.tipsUz[0], speaking.tipsRu[0]",
+          "issue": "Incorrect Turkish imperative stress notation: «[O-tu-run]» (should be «[o-TU-run]») and «[BEK-le-me-yin]» in tipsUz (negative -mA throws stress onto preceding «LE»: «[bek-LE-me-yin]»).",
+          "fix": "Corrected stress markers to «[o-TU-run]» and «[bek-LE-me-yin]» in tipsUz and «[о-ТУ-рун]», «[бек-ЛЕ-ме-йин]» in tipsRu."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[18].exampleRu",
+          "issue": "Substandard/ungrammatical Russian imperative form «едь» («пожалуйста, едь на велосипеде помедленнее»).",
+          "fix": "Replaced with standard literary Russian imperative «поезжай» and synced vocab/tr_a1_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[14].exampleTr/Uz/Ru",
+          "issue": "Semantically odd imperative «ve kaymayın» («don't slip!») in wet-floor warning.",
+          "fix": "Revised to idiomatic «Dikkat, yerler ıslak! Lütfen koridorda koşmayın, yavaş yürüyün.» across TR/UZ/RU and synced vocab/tr_a1_b.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[1,3,7], reading.passageTr, q_tr_a1_09_read2, q_tr_a1_09_m1, flashcards[0..7]",
+          "issue": "CEFR A1 grammar purity leaks: B1 optatives (kapatayım/okuyalım/dinleyelim/bakalım/geçelim), B1 converb (-dığında), A2 past/aorist (Açtık/giderim), plus lowercase flashcard fronts.",
+          "fix": "Replaced all non-A1 forms with pure A1 şimdiki zaman / Emir kipi / «Dersten sonra» and standardized Title Case on flashcards[0..7]."
+        }
+      ]
+    },
+    "lesson_tr_a1_10": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 3,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "grammarLab.title, grammarLab.titleRu, grammarLab.chain",
+          "issue": "Chain listed mutually exclusive parallel possessive suffixes («-um (benim)», «-un (senin)», «-u (onun)»), which TurkishGrammarVisualizer highlights cumulatively as an erroneous stacked chain «çocuk → -um → -un → -u».",
+          "fix": "Refactored to a true cumulative agglutinative chain «çocuk → -um (çocuğum) → -uz (çocuğumuz)» preserving k → ğ consonant mutation and the existing challenge."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[5].tr, dialogueLines[5].uz, dialogueLines[5].ru",
+          "issue": "Unnatural Turkish collocation «O çok sakin ve güzel bir öğrenci.» («beautiful student»).",
+          "fix": "Revised to idiomatic «O çok güzel ve sakin biri, üniversitede öğrenci.» with aligned UZ and RU translations."
+        },
+        {
+          "severity": "minor",
+          "field": "reading.passageTr, reading.followUpQuestions[0], vocabBank[9].exampleTr, culturalNoteUz/Ru",
+          "issue": "TDK Yazım Kılavuzu requires lowercase for non-sobriquet kinship address terms («Ayşe teyze», «Hasan amca»); also «size benim ailemden» was redundant.",
+          "fix": "Lowercased «Ayşe teyze» and «Hasan amca» consistently, explained the TDK capitalization rule in culturalNoteUz/Ru, trimmed «size ailemden», and synced vocab/tr_a1_b.json."
+        }
+      ]
+    },
+    "lesson_tr_a1_11": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "grammarLab.title, grammarLab.titleRu, grammarLab.root, grammarLab.chain",
+          "issue": "Chain listed mutually exclusive case/postposition suffixes («metro → -ya → -dan → -yla»), which TurkishGrammarVisualizer displays cumulatively as an invalid stacked chain.",
+          "fix": "Refactored to a true cumulative 2-way chain «kart → -ı (kartı) → -yla (kartıyla)», matching dialogueLines[5] («ulaşım kartıyla») and directly preparing the «taksiyle» challenge."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.pronunciationGuide",
+          "issue": "Multiple Turkish word-stress errors: «va-pur-LA», «gi-di-YO-rum», «son-RA», «bi-ni-YO-rum» (both «-(y)la» and «-yor» are pre-stressing; «sonra» is initial-stressed).",
+          "fix": "Corrected to «[ka-DI-köy-den be-ŞİK-ta-şa va-PUR-la gi-Dİ-yo-rum · SON-ra o-to-bü-SE bi-Nİ-yo-rum]»."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[9].exampleTr, vocabBank[19].exampleTr/Uz",
+          "issue": "Non-idiomatic «tek yönlü bir tren bileti» («tek yönlü» describes streets; tickets take «tek yön») and calqued «hangi numaralı otobüse» (idiomatic Turkish uses «kaç numaralı»).",
+          "fix": "Corrected to «tek yön bir tren bileti» and «kaç numaralı otobüse» (UZ: «necha raqamli») and synced vocab/tr_a1_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[0].tr, dialogueLines[0].uz, dialogueLines[0].ru",
+          "issue": "Slightly unnatural 1st-person singular «nasıl gidiyorum?» when asking directions for a trip with his brother («kardeşimle birlikte» in Line 6).",
+          "fix": "Revised to natural A1 «nasıl gidiyoruz?» with matching UZ and RU translations."
+        },
+        {
+          "severity": "minor",
+          "field": "carousel[3].uzExplanation, carousel[5].uzExplanation",
+          "issue": "Genitive rule «-(n)ın/-(n)in» omitted rounded variants «-(n)un/-(n)ün» despite «köprünün» appearing in the same sentence; stray capital in «vapurA binmek».",
+          "fix": "Added «-(n)un/-(n)ün» and normalized «vapura binmek»."
+        }
+      ]
+    },
+    "lesson_tr_a1_12": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 6,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "reading.passageTr, reading.followUpQuestions[1] (q_tr_a1_12_read3)",
+          "issue": "Unnatural calque «sıcak ayakkabı» (literally «hot shoes») and misplaced causal connector «laleler açıyor; bu yüzden ... şemsiye taşıyoruz» (implying umbrellas are carried because tulips bloom).",
+          "fix": "Changed «sıcak ayakkabı» to idiomatic A1 «kışlık ayakkabı» (syncing q_tr_a1_12_read3 option 0) and moved «bu yüzden ... şemsiye taşıyoruz» directly after «bazen yağmurlu»."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[5].uzExplanation",
+          "issue": "Mixed-script Cyrillic homoglyph «е» (U+0435) embedded inside Latin word «platyе».",
+          "fix": "Removed the mixed-script Russianism so the Uzbek explanation cleanly reads «AYOL KO‘YLAGI demakdir!»."
+        },
+        {
+          "severity": "moderate",
+          "field": "speaking.pronunciationGuide",
+          "issue": "Incorrect Turkish stress notation «a-MA» (initial-stressed «A-ma») and «a-lı-YO-rum» («-yor» is pre-stressing: «a-LI-yo-rum»).",
+          "fix": "Corrected stress notation to «A-ma» and «a-LI-yo-rum»."
+        },
+        {
+          "severity": "minor",
+          "field": "carousel[3], carousel[4].wrongUzbekTransfer",
+          "issue": "Standalone month capitalized as «Nisan ayında» without a day number (inconsistent with TDK and reading.passageTr) and «yazta» conflicted with voiced-stem «yazda» in carousel[4].uzExplanation.",
+          "fix": "Lowercased «nisan ayında», added an explicit TDK capitalization note in UZ/RU, and standardized «yazda»."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[4].tr, speaking.targetPhrase, speaking.modelReplies[1], vocabBank[12].exampleTr",
+          "issue": "TDK comma violations before conjunctions «çünkü» and «ama».",
+          "fix": "Removed commas before «çünkü» and «ama» across all four sentences and synced vocab/tr_a1_b.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "grammarLab.chain[2].triggerVowel",
+          "issue": "Morphologically false phonological arrow «e (ince, r → d)» implied consonant mutation instead of voiced stem selection.",
+          "fix": "Corrected to «e (ince · r jarangli → -de)»."
+        }
+      ]
+    },
+    "lesson_tr_a1_13": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 6,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "reading.passageTr, reading.question, reading.followUpQuestions[1], dialogueLines[7]",
+          "issue": "Cultural and internal factual contradiction: carousel[5] accurately teaches that Turkish «nöbetçi eczane» operates 24 hours, yet reading.passageTr wrote «akşam yirmi dörde kadar açıktır» (wrongly calling midnight «akşam» and implying closure at 24:00), and daytime clinic dialogueLines[7] («iyi günler!») sent Sardor to a night-duty pharmacy.",
+          "fix": "Updated reading.passageTr to «yirmi dört saat açıktır», aligned q_tr_a1_13_read and q_tr_a1_13_read3 options/explanations, and changed daytime dialogueLines[7] to «yandaki eczaneye»."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[1,5,7].tr, writing.question.blankTemplate, speaking.roleplayPromptTr",
+          "issue": "TDK orthography inconsistencies: lowercase «doktor hanım» (contradicting TDK title rules and reading.passageTr «Doktor Hanım») and missing circumflex in «Şikayetiniz».",
+          "fix": "Standardized to «Doktor Hanım» across dialogue and writing prompt, and corrected «Şikâyetiniz» with circumflex."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[0].pronunciation, speaking.pronunciationGuide",
+          "issue": "Incorrect Turkish «-yor» stress marks («aa-rı-YOR», «is-ti-YO-rum» instead of pre-stressed «aa-RI-yor», «is-Tİ-yo-rum»).",
+          "fix": "Corrected stress notation to «aa-RI-yor» and «is-Tİ-yo-rum»."
+        },
+        {
+          "severity": "minor",
+          "field": "writing.freePrompt.sampleResponse",
+          "issue": "Temporal sequence awkwardness («Şimdi aile kliniğine muayene için gidiyorum. Doktor reçete yazıyor...» described getting a prescription before arriving at the clinic).",
+          "fix": "Smoothed into coherent A1 present tense («Doktor hafif grip için reçete veriyor, ben de şimdi eczaneden ilacımı alıyorum.»), preserving 43 words (>= 30) and all rubric criteria."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[6].tr, writing.question.acceptedAnswers",
+          "issue": "Adjacent verb repetition «tok karnına için, bol su için» and missing capitalized variant «Benim başım ağrıyor» in acceptedAnswers.",
+          "fix": "Varied the first imperative to «tok karnına alın» and added «Benim başım ağrıyor» to acceptedAnswers."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[4], uzbekTrap (q_tr_a1_13_trap), vocabBank[13]",
+          "issue": "Backwards Uzbek L1 false-friend transfer (eczaneden çare alıyorum) instead of authentic Uzbek iloj -> TR ilaç transfer, plus B1 impotential «katılamıyor» in vocabBank[13].",
+          "fix": "Corrected carousel[4] and q_tr_a1_13_trap to authentic «başka ilacım yok -> başka çarem yok», replaced «katılamıyor» with pure A1 «gelmiyor», and synced vocab/tr_a1_b.json."
+        }
+      ]
+    },
+    "lesson_tr_a1_14": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 4,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "vocabBank[12].exampleTr/Uz/Ru",
+          "issue": "Unnatural Turkish collocation «sıcak selamlar yazıyorum» (idiomatic Turkish sends greetings: «selam göndermek», not «selam yazmak»).",
+          "fix": "Revised to «Sevgili arkadaşım Kerem, İstanbul'dan sana sıcak selamlar gönderiyorum.» with aligned UZ/RU translations and synced vocab/tr_a1_b.json."
+        },
+        {
+          "severity": "minor",
+          "field": "carousel[0].pronunciation, carousel[1].pronunciation",
+          "issue": "Incorrect Turkish stress notation: «e-pos-TA» (loanword «posta» stresses «POS»: «e-POS-ta») and «öz-lü-YO-rum» («-yor» is pre-stressing: «öz-LÜ-yo-rum»).",
+          "fix": "Corrected pronunciation guides to «e-POS-ta» and «öz-LÜ-yo-rum»."
+        },
+        {
+          "severity": "minor",
+          "field": "writing.question.acceptedAnswers (q_tr_a1_14_write)",
+          "issue": "Missing final-period variant in acceptedAnswers for sentence_order (inconsistent with lesson_tr_a1_11).",
+          "fix": "Added «İstanbul'dan size sıcak selamlar gönderiyorum.» to acceptedAnswers."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[6], carousel[4]",
+          "issue": "B1 modal «gönderebilirsiniz» in A1 dialogue and B2 passive «yazılır» in carousel[4].wrongUzbekTransfer.",
+          "fix": "Replaced with pure A1 imperative «kartpostalı buradan ailenize hemen gönderin» and pure A1 learner error in carousel[4]."
+        }
+      ]
+    }
+  }
+}

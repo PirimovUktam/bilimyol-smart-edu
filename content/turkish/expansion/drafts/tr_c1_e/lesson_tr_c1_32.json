@@ -1,0 +1,1691 @@
+{
+  "id": "lesson_tr_c1_32",
+  "skillId": "skill_tr_listening",
+  "skillDomain": "listening",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "32-qism · Diplomatik brifing studiyasi: xalqaro munosabatlar va pardali rasmiy til",
+  "title": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+  "titleRu": "Аудирование брифинга по международным отношениям и дипломатии",
+  "summary": "Tashqi ishlar vazirligi matbuot brifingi va studiya tahlilini tinglash orqali pardali diplomatik til (`diplomatik dil`), hedging qoliplari, keskinlik darajalari (`memnuniyetle karşılamak` → `not etmek` → `endişeyle karşılamak` → `kınamak`), protokol atamalari (`maslahatgüzar`, `diplomatik nota`, `mutabakat zaptı`, `antlaşma`) hamda ko‘p qutbli xalqaro xavfsizlik leksikasini C1 darajasida o‘zlashtirish.",
+  "summaryRu": "Аудирование пресс-брифинга МИД и студийного разбора: освоение скрытых смыслов дипломатического языка (`diplomatik dil`), формул хеджирования, градаций дипломатической реакции (`memnuniyetle karşılamak` → `not etmek` → `endişeyle karşılamak` → `kınamak`), протокольной терминологии (`maslahatgüzar`, `diplomatik nota`, `mutabakat zaptı`, `antlaşma`) и лексики международной безопасности уровня C1.",
+  "canDoUz": "Jonli diplomatik brifing, matbuot kotibi bayonoti va xalqaro munosabatlar tahlilini tinglab, pardali ishoralar (`not etmek`, `endişeyle karşılamak`, `itidal çağrısı`, `kayıt dışı`), protokol maqomlari (`büyükelçi` vs `maslahatgüzar`, `antlaşma` vs `mutabakat zaptı`) hamda zich nominalizatsiyali rasmiy jumlalar ortidagi asl strategik xabarni C1 aniqligida ilg‘ay olaman.",
+  "canDoRu": "Могу воспринимать на слух дипломатические брифинги, заявления пресс-секретарей и экспертные комментарии, точно декодируя дипломатические эвфемизмы (`not etmek`, `endişeyle karşılamak`, `itidal çağrısı`, `kayıt dışı`), протокольные различия (`büyükelçi` vs `maslahatgüzar`, `antlaşma` vs `mutabakat zaptı`) и сложные номинализованные конструкции уровня C1.",
+  "sceneVisualId": "scene_news_studio",
+  "sceneVisualAltUz": "Televizion yangiliklar va diplomatik tahlil studiyasida matbuot kotibi, ikki nafar xalqaro muxbir hamda iste’fodagi elchi jonli efirda tashqi siyosat brifingini muhokama qilmoqda.",
+  "sceneVisualAltRu": "В студии новостного канала пресс-секретарь, два международных корреспондента и посол в отставке в прямом эфире обсуждают и расшифровывают дипломатический брифинг.",
+  "hookUz": "Tasavvur qiling: xalqaro sammitdan so‘ng Tashqi ishlar vazirligi matbuot kotibi mikrofonga chiqib «Gelişmeleri yakından takip ediyor, yapılan açıklamayı not ediyoruz» deydi. Oddiy tinglovchi buni shunchaki «kuzatib boryapmiz va yozib oldik» deb tushunishi mumkin; vaholanki diplomatik tilda `not etmek` — «e’tirozingizni eshitdik, lekin ma’qullamaymiz va buni javobsiz qoldirmaymiz» degan sovuq ogohlantirishdir! Bugun Derya, Kerem, Selma va iste’fodagi elchi Orhan bey bilan diplomatik brifingning satr oralarini tinglab o‘qishni o‘rganamiz.",
+  "hookRu": "Представьте: после международного саммита пресс-секретарь МИД произносит: «Gelişmeleri yakından takip ediyor, yapılan açıklamayı not ediyoruz». Неискушённый слушатель услышит лишь нейтральное «следим и записали», однако в дипломатическом протоколе `not etmek` означает сдержанное несогласие и фиксацию претензии! Вместе с Дерьёй, Керемом, Сельмой и послом в отставке Орхан-беем научимся читать между строк живого дипломатического брифинга.",
+  "dialogueAudioId": "audio_tr_c1_32",
+  "dialogueLines": [
+    {
+      "speaker": "Derya",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Sayın basın mensupları, haftalık dış politika brifingimize hoş geldiniz. Öncelikle ev sahibi ülke sıfatıyla düzenlediğimiz bölgesel liderler zirvesinin sonuç bildirgesinde, imzacı devletlerin egemenlik ve toprak bütünlüğü ilkelerine bağlılığının bir kez daha kayda geçirildiğini memnuniyetle karşıladığımızı ifade etmek isterim. Enerji güvenliği ve yeni ticaret koridoru başlıklarında hazırlanan mutabakat zaptının ise önümüzdeki çalışma ziyareti kapsamında teknik heyetlerce sonuçlandırılması öngörülmektedir. Sorularınızı alabilirim.",
+      "uz": "Hurmatli matbuot vakillari, haftalik tashqi siyosat brifingimizga xush kelibsiz. Avvalo mezbon mamlakat sifatida o‘tkazgan mintaqaviy yetakchilar sammitining yakuniy kommyunikesida shartnomani imzolagan davlatlarning suverenitet va hududiy yaxlitlik tamoyillariga sodiqligi yana bir bor qayd etilganini mamnuniyat bilan qarshi olganimizni bildirmoqchiman. Energetika xavfsizligi va yangi savdo yo‘lagi yo‘nalishlarida tayyorlangan anglashuv memorandumi esa bo‘lajak amaliy tashrif doirasida texnik delegatsiyalar tomonidan yakunlanishi rejalashtirilmoqda. Savollaringizni eshitishga tayyorman.",
+      "ru": "Уважаемые представители прессы, добро пожаловать на наш еженедельный внешнеполитический брифинг. Прежде всего хочу отметить, что мы с удовлетворением приветствуем повторное закрепление в итоговом коммюнике проведённого нами регионального саммита лидеров приверженности государств-подписантов принципам суверенитета и территориальной целостности. Меморандум о взаимопонимании по энергетической безопасности и новому торговому коридору планируется доработать техническими делегациями в ходе предстоящего рабочего визита. Я готова ответить на ваши вопросы."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Sayın Sözcü, komşu başkentten dün akşam yapılan ve sınır güvenliği ile gümrük birliği düzenlemelerini hedef alan açıklamalar üzerine bakanlığınız o ülkenin maslahatgüzarını çağırdı mı? Ayrıca büyükelçimizin istişare amacıyla geri çağrılması veya mütekabiliyet çerçevesinde yeni bir diplomatik nota verilmesi gündemde mi?",
+      "uz": "Hurmatli matbuot kotibi, kecha kechqurun qo‘shni poytaxtdan chegara xavfsizligi va bojxona ittifoqi tartiblarini nishonga olgan bayonotlardan so‘ng vazirligingiz o‘sha mamlakatning muvaqqat ishlar vakilini chaqirtirdimi? Shuningdek, elchimizning maslahatlashuv maqsadida chaqirib olinishi yoki o‘zaro teng munosabat doirasida yangi diplomatik nota topshirilishi kun tartibidami?",
+      "ru": "Госпожа пресс-секретарь, вызвало ли ваше министерство поверенного в делах соседней страны после вчерашних заявлений из её столицы по вопросам пограничной безопасности и таможенного союза? И стоит ли на повестке дня отзыв нашего посла для консультаций или вручение новой дипломатической ноты на основе взаимности?"
+    },
+    {
+      "speaker": "Derya",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kerem Bey, söz konusu beyanatları endişeyle karşıladığımızı ve iç işlerine karışmama ilkesiyle bağdaşmayan ifadeleri dikkatle not ettiğimizi belirtmekle yetineyim. Büyükelçilik nezdindeki diplomatik kanallarımız hâlen açıktır; ancak egemen haklarımıza yönelen tek taraflı adımlar karşısında mütekabiliyet esasına dayalı tedbirlerin saklı tutulduğunun altını çiziyoruz. Bu aşamada büyükelçimizin geri çağrılmasına yahut istenmeyen kişi ilanına ilişkin bir değerlendirmeyi teyit ya da tekzip etmemiz söz konusu değildir.",
+      "uz": "Kerem bey, mazkur bayonotlarni xavotir bilan qarshi olganimizni hamda ichki ishlarga aralashmaslik tamoyiliga zid iboralarni diqqat bilan qayd etib qo‘yganimizni aytish bilan kifoyalanaman. Elchixona huzuridagi diplomatik kanallarimiz hamon ochiq; biroq suveren huquqlarimizga qaratilgan bir tomonlama qadamlarga javoban o‘zaro teng munosabat tamoyiliga asoslangan choralar o‘z kuchida saqlanib turishini ta’kidlaymiz. Ushbu bosqichda elchimizni chaqirib olish yoki istalmagan shaxs e’lon qilish masalasidagi taxminlarni tasdiqlashimiz ham, rad etishimiz ham mumkin emas.",
+      "ru": "Керем-бей, ограничусь тем, что мы встретили упомянутые заявления с обеспокоенностью и внимательно приняли к сведению формулировки, несовместимые с принципом невмешательства во внутренние дела. Дипломатические каналы на уровне посольства по-прежнему открыты; однако мы подчёркиваем, что оставляем за собой ответные меры на основе взаимности в случае односторонних шагов против наших суверенных прав. На данном этапе мы не можем ни подтвердить, ни опровергнуть предположения об отзыве посла или объявлении персоной нон грата."
+    },
+    {
+      "speaker": "Selma",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Sayın Sözcü, kapalı oturumda görüşülen insani yardım koridoru ve ateşkes tasarısı konusunda Güvenlik Konseyindeki oylamada bazı üyelerin çekimser kalması bekleniyor, bir daimî üyenin ise veto etme ihtimali konuşuluyor. Kulislerde arka kapı diplomasisi ve tarafsız bir devletin ara buluculuk girişimi yürütüldüğü iddialarına yanıtınız nedir?",
+      "uz": "Hurmatli matbuot kotibi, yopiq majlisda muhokama qilingan insonparvarlik yordami yo‘lagi va vaqtincha sulh loyihasi yuzasidan Xavfsizlik Kengashidagi ovoz berishda ayrim a’zolar betaraf qolishi kutilmoqda, doimiy a’zolardan biri esa veto qo‘yishi ehtimoli tilga olinmoqda. Kuluarlarda parda orti diplomatiyasi va betaraf davlatning vositachilik tashabbusi olib borilayotgani haqidagi da’volarga javobingiz qanday?",
+      "ru": "Госпожа пресс-секретарь, на голосовании в Совете Безопасности по обсуждавшемуся на закрытом заседании проекту гуманитарного коридора и прекращения огня ожидается, что часть членов воздержится, а один постоянный член может наложить вето. Как вы прокомментируете сведения о закулисной дипломатии и посреднической инициативе нейтрального государства?"
+    },
+    {
+      "speaker": "Derya",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Selma Hanım, gerilimi tırmandırmaktan kaçınılması ve taraflara yöneltilen itidal çağrısının karşılık bulması önceliğimizdir. Uluslararası hukuk zemininde sivillere ulaşacak bir insani yardım koridorunun açılması için ön koşulsuz diyaloğa ve yapıcı ara buluculuk çabalarına desteğimiz tamdır. Kapalı oturumların içeriği doğası gereği gizlidir; dolayısıyla kayıt dışı değerlendirmeler üzerinden yorum yapmak doğru olmaz. Bütün tarafları bölgesel istikrar adına eylem birliği içinde hareket etmeye davet ediyoruz. Teşekkür ederim.",
+      "uz": "Selma xonim, keskinlikni kuchaytirishdan tiyilish va tomonlarga qaratilgan vazminlik da’vatining javob topishi bizning ustuvor vazifamizdir. Xalqaro huquq asosida tinch aholiga yetib boradigan insonparvarlik yordami yo‘lagini ochish uchun dastlabki shartlarsiz muloqot va konstruktiv vositachilik sa’y-harakatlarini to‘liq qo‘llab-quvvatlaymiz. Yopiq majlislar mazmuni o‘z tabiati bilan maxfiydir; shu bois norasmiy mulohazalar asosida sharh berish to‘g‘ri bo‘lmaydi. Barcha tomonlarni mintaqaviy barqarorlik yo‘lida hamjihat harakat qilishga chaqiramiz. Rahmat.",
+      "ru": "Сельма-ханым, наш приоритет — не допустить эскалации напряжённости и добиться отклика на призыв к сдержанности. Мы полностью поддерживаем диалог без предварительных условий и конструктивное посредничество ради открытия гуманитарного коридора в рамках международного права. Содержание закрытых заседаний конфиденциально по своей природе, поэтому комментировать сведения не под запись было бы неверно. Мы призываем все стороны к единству действий во имя региональной стабильности. Благодарю."
+    },
+    {
+      "speaker": "Orhan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Stüdyomuza geri dönelim, sevgili izleyiciler. Az önce dinlediğimiz resmî demeç, diplomatik dilin sözcükleri kılı kırk yararak nasıl seçtiğine kusursuz bir örnektir. Kerem, Derya Hanım'ın «memnuniyetle karşıladık», «endişeyle karşıladık» ve «dikkatle not ettik» ifadelerini aynı brifing içinde art arda kullanması sana ne anlatıyor?",
+      "uz": "Studiyamizga qaytaylik, aziz tomoshabinlar. Hozirgina tinglaganimiz rasmiy bayonot diplomatik til so‘zlarni qanchalik ipidan ignasigacha tanlashining mukammal namunasidir. Kerem, Derya xonimning bitta brifing ichida «memnuniyetle karşıladık», «endişeyle karşıladık» va «dikkatle not ettik» iboralarini ketma-ket ishlatishi senga nimani anglatmoqda?",
+      "ru": "Возвращаемся в нашу студию, дорогие зрители. Только что прозвучавшее официальное заявление — образцовый пример того, как скрупулёзно подбирается каждое слово в дипломатическом языке. Керем, о чём тебе говорит соседство выражений «memnuniyetle karşıladık», «endişeyle karşıladık» и «dikkatle not ettik» в одном брифинге?"
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Sayın Büyükelçim, bence sözcü çok bilinçli bir tırmanma ve yumuşama dengesi kurdu. Zirvedeki ortak açıklamayı «memnuniyetle karşılamak» en olumlu onay basamağı; oysaki komşu ülkeye yönelik «endişeyle karşıladık» ve «not ettik» kalıpları sert bir kınamaya geçmeden hemen önceki sarı kart niteliğinde. Üstelik büyükelçi değil de maslahatgüzar düzeyi üzerinden mesaj verilmesi, köprüleri atmadan kararlılık göstermek demek.",
+      "uz": "Hurmatli elchi janoblari, menimcha, matbuot kotibi keskinlashuv va yumshatish o‘rtasida juda ongli muvozanat o‘rnatdi. Sammitdagi qo‘shma bayonotni «memnuniyetle karşılamak» — eng ijobiy ma’qullash pog‘onasi; vaholanki qo‘shni davlatga qaratilgan «endişeyle karşıladık» va «not ettik» qoliplari keskin qoralashga o‘tishdan bir qadam oldingi sariq kartochka vazifasini o‘taydi. Boz ustiga, elchi emas, muvaqqat ishlar vakili darajasida signal berilishi ko‘priklarni yoqib yubormasdan qat’iyat ko‘rsatish demakdir.",
+      "ru": "Господин посол, полагаю, пресс-секретарь выстроила тонкий баланс между жёсткостью и деэскалацией. «Memnuniyetle karşılamak» в адрес коммюнике саммита — высшая ступень одобрения; тогда как «endişeyle karşıladık» и «not ettik» в адрес соседа — своего рода жёлтая карточка за шаг до резкого осуждения. Причём сигнал на уровне поверенного в делах, а не посла, показывает твёрдость без сжигания мостов."
+    },
+    {
+      "speaker": "Orhan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Çok doğru bir okuma! Bir de «teyit ya da tekzip etmemiz söz konusu değildir» cümlesine dikkat edelim: Diplomaside bir haber kesinlikle asılsızsa «kesin bir dille yalanlıyoruz» denir. Teyit veya tekzip edilmeyen bir iddia ise genellikle diplomatik kanalda sessiz müzakerelerin ya da arka kapı diplomasisinin hâlen sürdüğüne işaret eder. Hâlbuki izleyici satır aralarını okumazsa bu ince farkı kolayca gözden kaçırabilir.",
+      "uz": "Juda to‘g‘ri talqin! Yana «teyit ya da tekzip etmemiz söz konusu değildir» jumlasiga ham e’tibor beraylik: diplomatiyada biror xabar mutlaqo asossiz bo‘lsa, «kesin bir dille yalanlıyoruz» deyiladi. Na tasdiqlanib, na rad etilayotgan da’vo esa odatda diplomatik kanallarda sokin muzokaralar yoki parda orti diplomatiyasi hamon davom etayotganiga ishora qiladi. Holbuki tinglovchi satr oralarini o‘qimasa, bu nozik farqni osongina ko‘zdan qochirishi mumkin.",
+      "ru": "Очень верное прочтение! Обратим внимание и на фразу «teyit ya da tekzip etmemiz söz konusu değildir»: когда сообщение абсолютно ложно, в дипломатии говорят «решительно опровергаем». А формула «ни подтвердить, ни опровергнуть» обычно сигнализирует, что тихие переговоры по дипломатическим каналам или закулисная дипломатия всё ещё идут. Без умения читать между строк слушатель легко упустит этот нюанс."
+    },
+    {
+      "speaker": "Selma",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Orhan Bey, bir de metin türleri arasındaki hukuki farkı izleyicilerimiz için netleştirebilir misiniz? Sözcü zirvedeki belgeden «mutabakat zaptı» diye söz etti, «antlaşma» demedi. Neden özellikle bu ayrım yapıldı?",
+      "uz": "Orhan bey, yana hujjat turlari o‘rtasidagi huquqiy farqni tomoshabinlarimiz uchun aniqlashtirib bera olasizmi? Matbuot kotibi sammitdagi hujjatni «mutabakat zaptı» deb atadi, «antlaşma» demadi. Nima uchun aynan shu farqlash qilindi?",
+      "ru": "Орхан-бей, не уточните ли для зрителей юридическую разницу между типами документов? Пресс-секретарь назвала документ саммита «mutabakat zaptı», а не «antlaşma». Почему сделано именно такое разграничение?"
+    },
+    {
+      "speaker": "Orhan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Mükemmel bir soru, Selma. «Mutabakat zaptı» tarafların siyasi iradesini ve iş birliği çerçevesini ortaya koyar; ancak her zaman parlamentonun onay belgesini gerektiren bağlayıcı bir uluslararası «antlaşma» hükmünde değildir. Zaten sözcü de teknik heyetlerin metni olgunlaştıracağını söyleyerek sürecin henüz ön hazırlık aşamasında olduğunu nazikçe sezdirmiş oldu.",
+      "uz": "Ajoyib savol, Selma. «Mutabakat zaptı» (anglashuv memorandumi) tomonlarning siyosiy irodasi va hamkorlik doirasini belgilaydi; biroq har doim ham parlamentning ratifikatsiya (tasdiqlash) hujjatini talab etuvchi majburiy xalqaro «antlaşma» (shartnoma) kuchiga ega bo‘lavermaydi. Zotan matbuot kotibi ham texnik delegatsiyalar matnni pishitib yetkazishini aytish orqali jarayon hali dastlabki tayyorgarlik bosqichida ekanini nazokat bilan sezdirib o‘tdi.",
+      "ru": "Прекрасный вопрос, Сельма. «Mutabakat zaptı» (меморандум о взаимопонимании) фиксирует политическую волю и рамки сотрудничества, но не всегда имеет обязывающую силу международного договора («antlaşma»), требующего ратификационной грамоты парламента. Пресс-секретарь тонко дала понять это, упомянув доработку текста техническими делегациями."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Yani çok kutupluluk çağında dış politika yalnızca caydırıcılık veya ekonomik yaptırım değil; aynı zamanda kamu diplomasisi, yumuşak güç ve ölçülü retorikle yürütülen bir denge sanatı. Güvenlik Konseyinde çekimser kalmak bile başlı başına stratejik bir mesaj taşıyor.",
+      "uz": "Demak, ko‘p qutblilik davrida tashqi siyosat faqat tiyib turish kuchi yoki iqtisodiy sanksiya emas; ayni paytda ommaviy diplomatiya, yumshoq kuch va o‘lchovli ritorika bilan olib boriladigan muvozanat san’atidir. Xavfsizlik Kengashida betaraf qolishning o‘zi ham mustaqil strategik xabar tashiydi.",
+      "ru": "То есть в эпоху многополярности внешняя политика — это не только сдерживание или экономические санкции, но и искусство баланса через публичную дипломатию, мягкую силу и выверенную риторику. Даже воздержание при голосовании в Совете Безопасности само по себе несёт стратегический сигнал."
+    },
+    {
+      "speaker": "Orhan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Kesinlikle öyle, Kerem. Mademki diplomaside suskunluk dahi bir beyan sayılır, o hâlde bir brifingi dinlerken yalnız söylenen kelimelere değil, bilinçli olarak söylenmeyen ifadelere, seçilen temsil düzeyine ve hukuki terimlere de kulak kesilmek gerekir. Değerli katkılarınız için teşekkür ediyor, bültenimizi burada noktalıyoruz.",
+      "uz": "Mutlaqo shunday, Kerem. Modomiki diplomatiyada hatto sukut ham bayonot sanaladi; u holda brifingni tinglayotganda faqat aytilgan so‘zlarga emas, ongli ravishda aytilmagan iboralarga, tanlangan vakillik darajasiga va huquqiy atamalarga ham sergak quloq tutish zarur. Qimmatli fikrlaringiz uchun tashakkur aytib, tahliliy sonimizni shu yerda yakunlaymiz.",
+      "ru": "Абсолютно верно, Керем. Раз в дипломатии даже молчание считается заявлением, при прослушивании брифинга нужно чутко улавливать не только сказанное, но и намеренно опущенное, уровень представительства и юридические термины. Благодарю за ценный анализ и завершаем наш выпуск."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_32_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Brifing va studiya tahliliga ko‘ra, iste’fodagi elchi Orhan bey matbuot kotibining «teyit ya da tekzip etmemiz söz konusu değildir» hamda «mutabakat zaptı» iboralarini qanday talqin qildi?",
+    "textRu": "Как посол в отставке Орхан-бей интерпретировал выражения пресс-секретаря «teyit ya da tekzip etmemiz söz konusu değildir» и «mutabakat zaptı»?",
+    "options": [
+      "Tasdiqlamaslik va rad etmaslik odatda parda orti diplomatiyasi yoki sokin muzokaralar hali davom etayotganini bildiradi; «mutabakat zaptı» esa parlament tasdiqlash hujjatini talab qiluvchi majburiy «antlaşma» dan farqli o‘laroq siyosiy iroda doirasini belgilaydi",
+      "«Teyit ya da tekzip etmemek» xabarning 100 foiz yolg‘on ekanini anglatadi; «mutabakat zaptı» esa parlament ratifikatsiyasidan o‘tib bo‘lgan oliy darajadagi harbiy ittifoq shartnomasidir",
+      "Har ikki ibora barcha diplomatik kanallar yopilganini va qo‘shni mamlakat elchisi darhol «istenmeyen kişi» deb e’lon qilinganini bildiradi",
+      "Matbuot kotibi «mutabakat zaptı» so‘zini tasodifan ishlatgan bo‘lib, aslida Xavfsizlik Kengashida veto qo‘yilishi haqidagi norasmiy xabarni rasman tasdiqlagan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Orhan bey 8-replikada mutlaqo asossiz xabar «kesin bir dille yalanlıyoruz» deb rad etilishini, «teyit ya da tekzip etmemek» esa odatda parda orti muzokaralari davom etayotganidan darak berishini aytadi; 10-replikada esa «mutabakat zaptı» majburiy «antlaşma» emas, siyosiy hamkorlik doirasi ekanini tushuntiradi.",
+    "explanationRu": "Орхан-бей поясняет, что отказ подтверждать или опровергать обычно указывает на продолжающуюся закулисную дипломатию, а «mutabakat zaptı» отражает политическую волю сторон, в отличие от юридически обязывающего договора («antlaşma»), требующего ратификации.",
+    "explanations": [
+      "To‘g‘ri! Har ikki diplomatik ishora Orhan beyning 8- va 10-replikadagi tahliliga to‘liq mos keladi.",
+      "Yolg‘on xabar «kesin bir dille yalanlıyoruz» bilan inkor qilinadi; «mutabakat zaptı» esa ratifikatsiya qilingan «antlaşma» emas.",
+      "Derya 3-replikada diplomatik kanallar hamon ochiq ekanini («hâlen açıktır») alohida ta’kidladi.",
+      "Matbuot kotibi «kayıt dışı» mulohazalar bo‘yicha izoh bermasligini aytdi va «mutabakat zaptı» ni ataylab tanladi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Diplomatik Shkala · C1",
+      "badgeRu": "Дипломатическая шкала · C1",
+      "title": "Pardali diplomatik munosabatning 5 pog‘onali shkalasi",
+      "titleRu": "5-ступенчатая шкала дипломатической реакции",
+      "turkishText": "memnuniyetle karşılamak → yakından takip etmek → not etmek → endişeyle karşılamak → kınamak / geri çağırmak",
+      "pronunciation": "Diplomaside her fiil ölçülü bir sinyaldir: yumuşama ↔ tırmanma!",
+      "uzExplanation": "Tashqi siyosat brifingida oddiy ko‘ringan fe’llar qat’iy darajalanishga ega: 1) `memnuniyetle karşılamak` — to‘liq ijobiy qo‘llab-quvvatlash; 2) `yakından takip etmek` — hushyor, kutish pozitsiyasi; 3) `not etmek` — sovuq e’tirozni qayd etib qo‘yish (ma’qullamaslik); 4) `endişeyle karşılamak` — keskinlikdan ogohlantiruvchi sariq kartochka; 5) `kınamak` / `diplomatik nota vermek` / `büyükelçiyi geri çağırmak` / `istenmeyen kişi ilan etmek` — ochiq inqiroz pog‘onalari.",
+      "ruExplanation": "На внешнеполитических брифингах внешне нейтральные глаголы образуют строгую градацию: 1) `memnuniyetle karşılamak` — одобрение; 2) `yakından takip etmek` — насторожённое ожидание; 3) `not etmek` — холодная фиксация несогласия; 4) `endişeyle karşılamak` — серьёзное предупреждение; 5) `kınamak` / `diplomatik nota` / `geri çağırmak` / `istenmeyen kişi` — ступени эскалации."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Hedging & Nominalizatsiya · C1",
+      "badgeRu": "Хеджирование и номинализация · C1",
+      "title": "Diplomatik bayonotda zich nominalizatsiya va ehtiyotkor modallik",
+      "titleRu": "Плотная номинализация и сдержанная модальность в дипломатических заявлениях",
+      "turkishText": "...yürütülmesine yönelik çabalarımızın sürdürülmekte olduğunu kayda geçirmek isterim  |  ...teyit yahut tekzip etmemiz söz konusu değildir",
+      "pronunciation": "Majhul nisbat (-il/-in) + harakat nomi (-ma/-dık) + rasmiy kesim (-mektedir / söz konusu değildir)",
+      "uzExplanation": "Diplomatik nutq shaxsiy hissiyotni yashirib, institutsional mas’uliyatni saqlash uchun **majhul nisbat + egalikli harakat nomi** zanjiriga tayanadi: `sonuçlandırılması öngörülmektedir` (yakunlanishi ko‘zda tutilmoqda), `saklı tutulduğunun altını çiziyoruz` (o‘z kuchida saqlanib turishini ta’kidlaymiz), `bağdaşmayan ifadeleri not etmek` (mos kelmaydigan iboralarni qayd etmoq). `...belirtmekle yetineyim` («...aytish bilan kifoyalanaman») esa savoldan nazokat bilan chetlashish qolipidir.",
+      "ruExplanation": "Дипломатический стиль скрывает личные эмоции за счёт цепочек **пассива и отглагольных имён**: `sonuçlandırılması öngörülmektedir`, `saklı tutulduğunun altını çiziyoruz`, `bağdaşmayan ifadeleri not etmek`. Формула `...belirtmekle yetineyim` («ограничусь тем, что...») позволяет вежливо уйти от острого вопроса."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Protokol & Xalqaro Huquq",
+      "badgeRu": "Протокол и международное право",
+      "title": "Elchixona iyerarxiyasi va shartnoma turlari",
+      "titleRu": "Дипломатическая иерархия и виды международных актов",
+      "turkishText": "büyükelçi · maslahatgüzar · ataşe · güven mektubu · akreditasyon · diplomatik dokunulmazlık  |  mutabakat zaptı · antlaşma · onay belgesi",
+      "pronunciation": "[mas-la-hat-gü-ZA:R · mü-te-ka:-bi-li-YET · mu-ta:-ba-KAT zap-tı]",
+      "uzExplanation": "`Büyükelçi` — davlat rahbariga `güven mektubu` (ishonch yorlig‘i) topshirib akkreditatsiyadan o‘tgan oliy vakil; `maslahatgüzar` — elchi yo‘qligida vakolatxonani boshqaruvchi muvaqqat ishlar vakili; `ataşe` — ixtisoslashgan soha vakili (savdo, madaniyat, harbiy). Hujjat darajasi: `mutabakat zaptı` (anglashuv memorandumi — siyosiy niyat) vs `antlaşma` (parlamentning `onay belgesi` bilan kuchga kiruvchi majburiy davlatlararo shartnoma).",
+      "ruExplanation": "`Büyükelçi` (посол) вручает верительную грамоту (`güven mektubu`); `maslahatgüzar` — поверенный в делах; `ataşe` — профильный атташе. Различайте `mutabakat zaptı` (меморандум о взаимопонимании) и `antlaşma` (обязывающий международный договор, требующий ратификационной грамоты — `onay belgesi`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Geosiyosat & Inqiroz Boshqaruvi",
+      "badgeRu": "Геополитика и урегулирование кризисов",
+      "title": "Brifinglarda eng faol xavfsizlik va ko‘p tomonlama diplomatiya leksikasi",
+      "titleRu": "Ключевая лексика безопасности и многосторонней дипломатии",
+      "turkishText": "egemenlik · toprak bütünlüğü · iç işlerine karışmama · mütekabiliyet · ara buluculuk · itidal çağrısı · çekimser kalmak · veto etmek · arka kapı diplomasisi · kayıt dışı",
+      "pronunciation": "TDK imlosi: ara buluculuk (ayrı!) · iç işleri (ayrı!) · ön koşulsuz (ayrı!) · kayıt dışı (ayrı!)",
+      "uzExplanation": "Xalqaro xavfsizlik brifinglarida asosiy tamoyillar: `egemenlik` (suverenitet), `toprak bütünlüğü` (hududiy yaxlitlik), `iç işlerine karışmama` (ichki ishlarga aralashmaslik), `mütekabiliyet` (o‘zaro tenglik). Ovoz berishda uch yo‘l bor: qo‘llab-quvvatlash, `çekimser kalmak` (betaraf qolish) yoki `veto etmek` (taqiq qo‘yish). Matbuotga chiqmaydigan yashirin muzokaralar — `arka kapı diplomasisi`, iqtibos qilinmaydigan suhbat esa `kayıt dışı` deyiladi.",
+      "ruExplanation": "Базовые принципы международного права: `egemenlik`, `toprak bütünlüğü`, `iç işlerine karışmama`, `mütekabiliyet`. При голосовании различают `çekimser kalmak` (воздержаться) и `veto etmek` (наложить вето). Непубличные переговоры — `arka kapı diplomasisi`, беседа не под запись — `kayıt dışı`."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Imlo va Atama Aniqligi",
+      "badgeRu": "Узбекский ↔ Турецкий · Орфография и терминология",
+      "title": "`Antlaşma` vs `anlaşma`, `sığınmacı` vs `mülteci` hamda TDK ajratib yozish qoidalari",
+      "titleRu": "`Antlaşma` vs `anlaşma`, `sığınmacı` vs `mülteci` и раздельное написание по TDK",
+      "turkishText": "antlaşma (devletler arası resmî akit) ≠ anlaşma (genel uzlaşı)  |  ara buluculuk · iç işleri · ön koşulsuz  |  resmî · hâlbuki · oysaki",
+      "pronunciation": "TDK qoidasi: «ara buluculuk» va «iç işleri» ajratib yoziladi; «resmî» va «hâlbuki» da uzaytirish belgisi!",
+      "uzExplanation": "1) O‘zbekchada «shartnoma» va «kelishuv» ba’zan almashinadi; turk xalqaro huquqida esa davlatlararo tarixiy-rasmiy bitim `antlaşma` (`Lozan Antlaşması`), keng ma’nodagi kelishuv esa `anlaşma` dir. 2) `Sığınmacı` — hali huquqiy maqomi ko‘rib chiqilayotgan boshpana izlovchi, `mülteci` esa xalqaro konvensiya bo‘yicha rasmiy qochqin maqomiga ega shaxs. 3) O‘zbek tilida «betaraf qolmoq» fe’lini turkchada `*çekimser etmek` emas, doim `çekimser kalmak` deb ishlating!",
+      "ruExplanation": "1) В международном праве межгосударственный договор — `antlaşma`, а общее соглашение — `anlaşma`. 2) `Sığınmacı` — проситель убежища, тогда как `mülteci` — лицо с признанным международным статусом беженца. 3) «Воздержаться» по-турецки — строго `çekimser kalmak` (не `*çekimser etmek`), а `ara buluculuk`, `iç işleri`, `ön koşulsuz` по правилам TDK пишутся раздельно.",
+      "wrongUzbekTransfer": "Konseyde gözlemci devlet çekimser etti, halbuki arabuluculuk çabaları içişlerine karışmama ilkesiyle resmi olarak yürütülüyordu. (❌)",
+      "naturalTurkish": "Konseyde iki üye devlet çekimser kaldı; hâlbuki ara buluculuk çabaları iç işlerine karışmama ilkesi gözetilerek resmî kanallardan yürütülüyordu."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Diplomatiya Tuzog‘i!",
+      "badgeRu": "Ложные друзья · Дипломатические ловушки!",
+      "title": "maslahatgüzar ≠ maslahatchi! · itidal ≠ adolat! · diplomatik nota ≠ oddiy qayd!",
+      "titleRu": "maslahatgüzar ≠ советник! · itidal ≠ справедливость! · diplomatik nota ≠ заметка!",
+      "turkishText": "maslahatgüzar (geçici elçilik vekili)  |  danışman (uzman görüşü veren)  |  itidal (ölçülülük ve sükûnet)  |  diplomatik nota (resmî devlet uyarısı)",
+      "pronunciation": "[mas-la-hat-gü-ZA:R ≠ da-nış-MAN · i:-ti-DA:L = bosiqlik]",
+      "uzExplanation": "1) O‘zbek talaba `maslahatgüzar` so‘zini ko‘rib «maslahatchi» (`danışman`) deb tarjima qilib qo‘yadi; aslida `maslahatgüzar` — elchi bo‘lmaganda elchixonaga rahbarlik qiluvchi diplomatik unvon («muvaqqat ishlar vakili»)! 2) `İtidal` so‘zi «adolat» (`adalet`) emas, aynan «vazminlik, bosiqlik, keskinlikka berilmaslik» demakdir (`itidal çağrısı`). 3) `Nota vermek` esa «qayd qilmoq» (`not etmek`) emas, bir davlatning boshqa davlatga rasmiy yozma diplomatik hujjat (ko‘pincha e’tiroz) topshirishidir!",
+      "ruExplanation": "1) `Maslahatgüzar` — не «советник» (`danışman`), а поверенный в делах (временный глава дипмиссии в отсутствие посла). 2) `İtidal` означает не «справедливость» (`adalet`), а сдержанность, умеренность (`itidal çağrısı` — призыв к сдержанности). 3) `Diplomatik nota vermek` — вручить официальную ноту (часто протеста), в отличие от `not etmek` (принять к сведению).",
+      "wrongUzbekTransfer": "Dışişleri Bakanlığı ekonomik maslahatgüzarından tavsiye aldı ve komşu ülkeye dostça bir nota etti. (❌)",
+      "naturalTurkish": "Dışişleri Bakanlığı komşu ülkenin maslahatgüzarını çağırarak resmî bir diplomatik nota verdi ve taraflara itidal çağrısında bulundu."
+    }
+  ],
+  "grammarLab": {
+    "title": "Diplomatik nominalizatsiya zanjiri: yürüt → yürütül → yürütülme → yürütülmesi → yürütülmesine",
+    "titleRu": "Цепочка дипломатической номинализации: yürüt → yürütül → yürütülme → yürütülmesi → yürütülmesine",
+    "root": "yürüt",
+    "rootMeaningUz": "olib bormoq, yuritmoq (muzokara, siyosat)",
+    "rootMeaningRu": "вести, осуществлять (переговоры, политику)",
+    "harmonyType": "4-way + 2-way + kaynaştırma (s, n)",
+    "chain": [
+      {
+        "suffix": "-ül",
+        "surfaceForm": "yürütül",
+        "triggerVowel": "ü (ince, yuvarlak) → -ül (edilgen çatı)",
+        "ruleNoteUz": "Lablangan ingichka «ü» unlisidan keyin majhul nisbat qo‘shimchasi `-ül` bo‘lib qo‘shiladi: «olib borilmoq» (diplomatik betaraf uslub).",
+        "ruleNoteRu": "После мягкой огублённой «ü» пассивный аффикс принимает форму `-ül`: «осуществляться, вестись».",
+        "meaningUz": "olib borilmoq, yuritilmoq",
+        "meaningRu": "вестись, осуществляться"
+      },
+      {
+        "suffix": "-me",
+        "surfaceForm": "yürütülme",
+        "triggerVowel": "ü (ince) → -me (isim-fiil / eylemlik)",
+        "ruleNoteUz": "2-yo‘nalishli uyg‘unlik bo‘yicha ingichka unlidan keyin `-me` harakat nomi qo‘shilib, fe’lni otga aylantiradi.",
+        "ruleNoteRu": "По 2-сторонней гармонии после мягкой гласной добавляется суффикс отглагольного имени `-me`.",
+        "meaningUz": "olib borilish",
+        "meaningRu": "ведение, осуществление"
+      },
+      {
+        "suffix": "-si",
+        "surfaceForm": "yürütülmesi",
+        "triggerVowel": "e (ince, düz) + kaynaştırma «s» → -si (3. tekil iyelik)",
+        "ruleNoteUz": "Unli bilan tugagan `yürütülme` negiziga «s» orttirma undoshi bilan 3-shaxs egalik qo‘shimchasi ulanadi (`müzakerelerin yürütülmesi`).",
+        "ruleNoteRu": "После гласной через соединительную «s» добавляется притяжательный аффикс 3-го лица (`müzakerelerin yürütülmesi`).",
+        "meaningUz": "(muzokaralarning) olib borilishi",
+        "meaningRu": "ведение (переговоров)"
+      },
+      {
+        "suffix": "-ne",
+        "surfaceForm": "yürütülmesine",
+        "triggerVowel": "i (ince) + kaynaştırma «n» → -ne (yönelme durumu)",
+        "ruleNoteUz": "3-shaxs egalikdan so‘ng kelishik oldidan majburiy «n» orttirma undoshi kiradi (`yürütülmesine yönelik temaslar` — olib borilishiga qaratilgan aloqalar).",
+        "ruleNoteRu": "После притяжательного аффикса 3-го лица перед падежом обязательно вставляется «n» (`yürütülmesine yönelik temaslar`).",
+        "meaningUz": "olib borilishiga (qaratilgan)",
+        "meaningRu": "к ведению / направленный на осуществление"
+      }
+    ],
+    "challengePromptUz": "«Mintaqaviy barqarorlikni ta’minlashga qaratilgan muzokaralarning dastlabki shartlarsiz olib borilishini qo‘llab-quvvatlaymiz» diplomatik gapida to‘g‘ri nominalizatsiya va kelishik juftligini tanlang:",
+    "challengePromptRu": "Выберите верную пару номинализаций и падежей для дипломатического предложения «Мы поддерживаем ведение переговоров без предварительных условий, направленных на обеспечение региональной стабильности»:",
+    "challengeStem": "Bölgesel istikrarın ___ yönelik müzakerelerin ön koşulsuz ___ destekliyoruz.",
+    "challengeOptions": [
+      "sağlanmasına · yürütülmesini",
+      "sağlamasını · yürütmesini",
+      "sağlanmasında · yürütülmesine",
+      "sağlandığına · yürütülmek"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "`Yönelik` ko‘makchisi jo‘nalish kelishigini (`sağlanmasına yönelik`), `desteklemek` fe’li esa tushum kelishigini (`yürütülmesini destekliyoruz`) boshqaradi; har ikkisi majhul nisbatda keladi.",
+    "explanationRu": "Послелог `yönelik` требует дательного падежа (`sağlanmasına yönelik`), а глагол `desteklemek` — винительного (`yürütülmesini destekliyoruz`), оба в пассивном залоге."
+  },
+  "speaking": {
+    "scenario": "Xalqaro sammit yakunidagi matbuot brifingida jurnalistning keskin savoliga diplomatik hedging va protokol aniqligi bilan javob qaytarish",
+    "scenarioRu": "Ответ с дипломатическим хеджированием и протокольной точностью на острый вопрос журналиста на пресс-брифинге после саммита",
+    "targetPhrase": "Söz konusu tek taraflı açıklamaları endişeyle karşıladığımızı ve dikkatle not ettiğimizi belirtmek isterim; bununla birlikte bölgesel istikrar adına diplomatik kanalların açık tutulmasına ve ön koşulsuz diyaloğun sürdürülmesine yönelik kararlılığımız tamdır.",
+    "pronunciationGuide": "[söz ko-nu-su tek ta-raf-LI a-çık-la-ma-la-RI en-di-ŞEY-le kar-şı-la-dı-ı-mı-ZI ve dik-KAT-le NOT et-ti-i-mi-ZI be-lirt-MEK is-te-rim · bu-NUN-la bir-lik-te böl-ge-SEL is-tik-ra:-RIN a-dı-na dip-lo-ma-TİK ka-nal-la-RIN a-çık tu-tul-ma-sı-NA ve ön ko-şul-SUZ di-ya-lo-UN sür-dü-rül-me-si-NE yö-ne-LİK ka-rar-lı-lı-ı-mız TAM-dır]",
+    "meaningUz": "Mazkur bir tomonlama bayonotlarni xavotir bilan qarshi olganimizni va diqqat bilan qayd etib qo‘yganimizni ta’kidlamoqchiman; shu bilan birga mintaqaviy barqarorlik yo‘lida diplomatik kanallarni ochiq saqlash va dastlabki shartlarsiz muloqotni davom ettirishga bo‘lgan qat’iyatimiz to‘liqdir.",
+    "meaningRu": "Хочу подчеркнуть, что мы с обеспокоенностью встретили и внимательно приняли к сведению упомянутые односторонние заявления; вместе с тем наша решимость сохранять дипломатические каналы открытыми и продолжать диалог без предварительных условий во имя региональной стабильности остаётся полной.",
+    "roleplayPromptTr": "Sayın Sözcü, kulislerde komşu ülkeye karşı ekonomik yaptırım uygulanacağı ve büyükelçinin geri çağrılacağı konuşuluyor; bu iddiaları doğruluyor musunuz ve bir sonraki adımınız ne olacak?",
+    "roleplayPromptUz": "Hurmatli matbuot kotibi, kuluarlarda qo‘shni davlatga qarshi iqtisodiy sanksiya qo‘llanilishi va elchining chaqirib olinishi haqida gap-so‘zlar yuribdi; bu da’volarni tasdiqlaysizmi va keyingi qadamingiz nima bo‘ladi?",
+    "roleplayPromptRu": "Госпожа/господин пресс-секретарь, в кулуарах обсуждают введение экономических санкций против соседней страны и отзыв посла; вы подтверждаете эти сведения и каким будет ваш следующий шаг?",
+    "modelReplies": [
+      "Kayıt dışı kulis iddialarını bu aşamada teyit yahut tekzip etmemiz doğru olmaz; ancak şunu kayda geçirmek isterim ki mütekabiliyet esasına dayalı tüm diplomatik seçeneklerimiz masadadır. Önceliğimiz gerilimi tırmandırmak değil, uluslararası hukuk çerçevesinde itidal çağrısının karşılık bulmasını sağlamaktır.",
+      "Söz konusu gelişmeleri yakından takip ediyor, egemenlik ve toprak bütünlüğü ilkeleriyle bağdaşmayan adımları dikkatle not ediyoruz. Diplomatik kanallarımız büyükelçilik düzeyinde hâlen işler durumdadır; yapıcı bir ara buluculuk girişimine ve ön koşulsuz üst düzey temaslara kapımız açıktır."
+    ],
+    "tipsUz": [
+      "Diplomatik nutqda ovoz ohangini sokin, ravon va his-hayajonsiz saqlang: `endişeyle karşılamak` va `altını çiziyoruz` birikmalarida urg‘uni vazmin bering.",
+      "Keskin «Evet/Hayır» o‘rniga `bu aşamada teyit yahut tekzip etmemiz söz konusu değildir` yoki `...belirtmekle yetineyim` kabi hedging qoliplaridan foydalaning."
+    ],
+    "tipsRu": [
+      "В дипломатической речи поддерживайте ровную, сдержанную интонацию без эмоциональных всплесков, аккуратно выделяя `endişeyle karşılamak` и `altını çiziyoruz`.",
+      "Вместо резких «Да/Нет» используйте формулы хеджирования: `teyit yahut tekzip etmemiz söz konusu değildir` и `...belirtmekle yetineyim`."
+    ]
+  },
+  "reading": {
+    "title": "Diplomatik Dilin Mimarisi: Resmî Brifinglerde Satır Aralarını Okumak ve Çok Kutuplu Dünyada Stratejik İletişim",
+    "titleRu": "Архитектура дипломатического языка: чтение между строк на официальных брифингах и стратегическая коммуникация в многополярном мире",
+    "passageTr": "Uluslararası ilişkilerde dil, yalnızca olup bitenleri aktaran tarafsız bir araç değil; bizzat dış politika kararlarını şekillendiren, güç dengesini gözeten ve kriz önleme işlevi gören stratejik bir mekanizmadır. Bir dışişleri bakanlığı basın sözcüsünün kürsüden okuduğu beş dakikalık resmî demeç, çoğu zaman haftalar süren kapalı oturumların, arka kapı diplomasisinin ve hukuki incelemelerin damıtılmış özeti niteliğindedir. Dolayısıyla deneyimli bir gözlemci ya da C1 düzeyinde bir dinleyici, diplomatik brifingi izlerken yalnızca sözcüklerin sözlük anlamıyla yetinmez; seçilen fiilin gerilim ölçeğindeki yerini, başvurulan temsil düzeyini ve bilinçli olarak dışarıda bırakılan kavramları birlikte çözümler.\n\nDiplomatik dilin en ayırt edici özelliği, duygusal aşırılıklardan arındırılmış dereceli tepki skalasıdır. Ev sahibi ülkenin öncülüğünde düzenlenen bir liderler zirvesi sonunda yayımlanan ortak açıklama veya sonuç bildirgesi «memnuniyetle karşılandığında», taraflar arasında en üst düzeyde siyasi uyum ve eylem birliği sergilenmiş olur. Buna karşılık bir gelişmenin «yakından takip edildiğinin» söylenmesi, temkinli bir bekleyişi ve gizli bir uyarıyı barındırır. Bir adım ötede yer alan «not etmek» ifadesi ise gündelik Türkçedeki masum «deftere yazmak» anlamından bütünüyle farklıdır; diplomaside bir açıklamayı not etmek, karşı tarafın tutumunun benimsenmediğini ve bu kaydın ileride mütekabiliyet çerçevesinde gündeme getirilebileceğini soğukkanlılıkla kayda geçirmektir. «Endişeyle karşılamak» ve «itidal çağrısı yapmak» kalıpları gerilimin tırmanma eşiğine yaklaştığını haber verirken açıkça «kınamak», bakanlığa maslahatgüzar ya da büyükelçi çağırıp diplomatik nota vermek, büyükelçiyi istişare için geri çağırmak ve son çare olarak bir görevliyi istenmeyen kişi ilan etmek, ikili ilişkilerdeki krizin somut tırmanma basamaklarıdır.\n\nProtokol ve hukuk terimlerinin seçimi de en az fiiller kadar stratejik mesaj taşır. Söz gelimi, bir çalışma ziyareti ile tam protokol törenli resmî ziyaret arasında yahut güven mektubu sunarak akreditasyon sürecini tamamlamış bir büyükelçi ile elçiliğe geçici olarak vekâlet eden maslahatgüzar arasında bilinçli bir siyasi ağırlık farkı vardır. Benzer biçimde, enerji güvenliği, gümrük birliği veya ticaret koridoru alanında imzalanan bir mutabakat zaptı tarafların iyi niyetini ve stratejik ortaklık yönelimini ortaya koyar; oysaki parlamentoların onay belgesiyle yürürlüğe giren bağlayıcı bir uluslararası antlaşma bambaşka bir hukuki yükümlülük doğurur. Hâlbuki bu ayrımı gözetmeyen bir dinleyici, henüz teknik heyetlerce olgunlaştırılan bir anlaşma metnini kesinleşmiş bir ittifak sanma yanılgısına kolaylıkla düşebilir. Aynı dikkat, hukuki statüsü henüz değerlendirilen sığınmacı ile uluslararası sözleşmeyle korunan mülteci kavramları arasındaki fark için de geçerlidir.\n\nÇok kutupluluk çağında kriz yönetimi yalnız caydırıcılık, sınır güvenliği, ambargo veya ekonomik yaptırım gibi sert araçlarla yürütülemez. Uluslararası hukukun temel direkleri olan egemenlik, toprak bütünlüğü, bağımsızlık, meşru müdafaa ve iç işlerine karışmama ilkeleri korunurken aynı zamanda kamu diplomasisi, yumuşak güç, tarafsız devletlerin ara buluculuk girişimleri ve siviller için açılan insani yardım koridorları çatışma çözümünde belirleyici rol oynar. Güvenlik Konseyindeki bir oylamada dahi bir devletin tasarıyı veto etmek yerine çekimser kalması, müttefikleriyle köprüleri tamamen atmadan mesafesini koruduğunu gösteren incelikli bir hamledir. Kulislerde dolaşan kayıt dışı sızıntılar karşısında bir sözcünün «bu aşamada teyit ya da tekzip etmemiz mümkün değildir» diyerek sözü bağlaması ise çoğu kez diplomasi masasının henüz devrilmediğine, aksine ön koşulsuz yumuşama arayışlarının sessizce sürdürüldüğüne işaret eder. Mademki diplomasi kelimelerle kurulan hassas bir denge sanatıdır, satır aralarını doğru okumak, çağdaş dünyayı anlamanın vazgeçilmez anahtarıdır.",
+    "question": {
+      "id": "q_tr_c1_32_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 2-xatboshisiga ko‘ra, diplomatik tilda «not etmek» iborasi kundalik turk tilidagi «daftarga yozib qo‘ymoq» ma’nosidan nimasi bilan tubdan farq qiladi?",
+      "textRu": "Чем, согласно 2-му абзацу текста, дипломатическое выражение «not etmek» принципиально отличается от бытового «записать в тетрадь»?",
+      "options": [
+        "U qarshi tomon pozitsiyasi ma’qullanmaganini hamda ushbu holat kelajakda «mütekabiliyet» (o‘zaro teng javob) doirasida kun tartibiga chiqarilishi mumkinligini sovuqqonlik bilan qayd etishni bildiradi",
+        "U tomonlar o‘rtasida eng yuqori darajadagi siyosiy hamjihatlik va «eylem birliği» ga erishilganini tantanali e’lon qiladi",
+        "U diplomatik daxlsizlik bekor qilinib, barcha elchixonalar darhol yopilganini rasman tasdiqlaydi",
+        "U faqat sammit yakunidagi «sonuç bildirgesi» matnini imloviy tahrir qilish jarayonini anglatadi"
+      ],
+      "correctIndex": 0,
+      "explanation": "2-xatboshida «diplomaside bir açıklamayı not etmek, karşı tarafın tutumunun benimsenmediğini ve bu kaydın ileride mütekabiliyet çerçevesinde gündeme getirilebileceğini soğukkanlılıkla kayda geçirmektir» deb aniq ta’riflangan.",
+      "explanationRu": "Во 2-м абзаце дано точное определение: «not etmek» в дипломатии означает хладнокровную фиксацию несогласия с позицией оппонента с оговоркой о возможном применении принципа взаимности (`mütekabiliyet`).",
+      "explanations": [
+        "To‘g‘ri! 2-xatboshidagi «not etmek» ta’rifi aynan shu ma’noni ifodalaydi.",
+        "Eng yuqori hamjihatlik «memnuniyetle karşılamak» orqali ifodalanadi.",
+        "Inqirozning keskin pog‘onalari «kınamak», «diplomatik nota», «geri çağırmak» va «istenmeyen kişi» dir.",
+        "Matnda imlo tahriri haqida emas, davlatlararo siyosiy signal haqida so‘z boradi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_32_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "3-xatboshida keltirilgan protokol va huquqiy tafovutlar haqidagi quyidagi hukmlardan qaysi biri to‘g‘ri?",
+        "textRu": "Какое из утверждений о протокольных и юридических различиях верно согласно 3-му абзацу?",
+        "options": [
+          "Ishonch yorlig‘ini topshirib akkreditatsiyadan o‘tgan «büyükelçi» bilan muvaqqat vakil «maslahatgüzar» o‘rtasida ham, siyosiy niyatni ko‘rsatuvchi «mutabakat zaptı» bilan parlament «onay belgesi» orqali kuchga kiruvchi majburiy «antlaşma» o‘rtasida ham ongli huquqiy-siyosiy daraja farqi mavjud",
+          "«Çalışma ziyareti» har doim «resmî ziyaret» dan yuqori protokol maqomiga ega bo‘lib, faqat mudofaa shartnomalarini imzolashda qo‘llanadi",
+          "«Mutabakat zaptı» parlament tasdig‘isiz ham darhol majburiy harbiy «ittifak» kuchiga ega bo‘ladi va «antlaşma» dan hech qanday farq qilmaydi",
+          "«Maslahatgüzar» atamasi faqat elchixona matbuot kotibi uchun ishlatiladi va xalqaro huquqiy maqomga ega emas"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida aynan shu protokol va huquqiy juftliklar — `çalışma ziyareti` vs `resmî ziyaret`, `büyükelçi` vs `maslahatgüzar` hamda `mutabakat zaptı` vs parlament `onay belgesi` bilan kuchga kiruvchi `antlaşma` farqlari ko‘rsatilgan.",
+        "explanationRu": "В 3-м абзаце противопоставлены `büyükelçi` и `maslahatgüzar`, `resmî ziyaret` и `çalışma ziyareti`, а также `mutabakat zaptı` и юридически обязывающий `antlaşma` с парламентской ратификацией (`onay belgesi`).",
+        "explanations": [
+          "To‘g‘ri! 3-xatboshidagi protokol va shartnoma huquqi tafovutlari benuqson umumlashtirilgan.",
+          "To‘liq protokol tantanasi «resmî ziyaret» da bo‘ladi, «çalışma ziyareti» da emas.",
+          "Matnda aynan «mutabakat zaptı» ni kesinlashgan «antlaşma» yoki «ittifak» bilan adashtirish xato ekani ogohlantirilgan.",
+          "«Maslahatgüzar» matbuot kotibi emas, elchixonaga vaqtincha rahbarlik qiluvchi vakildir."
+        ]
+      },
+      {
+        "id": "q_tr_c1_32_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "4-xatboshiga ko‘ra, Xavfsizlik Kengashida veto qo‘yish o‘rniga «çekimser kalmak» hamda matbuot kotibining «teyit ya da tekzip etmemek» javobi qanday umumiy strategik mohiyatga ega?",
+        "textRu": "Какой общий стратегический смысл, согласно 4-му абзацу, объединяют воздержание при голосовании (`çekimser kalmak`) и формула «ни подтвердить, ни опровергнуть»?",
+        "options": [
+          "Har ikkisi muloqot ko‘priklarini butunlay uzmasdan masofani saqlash va sokin yumshatish imkoniyatini ochiq qoldirishga xizmat qiluvchi nozik diplomatik harakatlardir",
+          "Har ikkisi iqtisodiy sanksiyalar va embargo darhol kuchga kirganini hamda diplomatik muzokaralar butunlay to‘xtaganini anglatadi",
+          "Har ikkisi xalqaro huquqning «egemenlik» va «toprak bütünlüğü» tamoyillaridan voz kechilganini ko‘rsatadi",
+          "Har ikkisi faqat ichki siyosatdagi saylov kampaniyalarida ishlatilib, tashqi siyosatga ta’sir qilmaydi"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida `çekimser kalmak` «müttefikleriyle köprüleri tamamen atmadan mesafesini koruduğunu gösteren incelikli bir hamle», `teyit ya da tekzip etmemek` esa «diplomasi masasının henüz devrilmediğine, ön koşulsuz yumuşama arayışlarının sessizce sürdürüldüğüne» ishora qilishi yozilgan.",
+        "explanationRu": "В 4-м абзаце показано, что оба шага сохраняют дипломатическую дистанцию и пространство для диалога и разрядки без окончательного разрыва отношений.",
+        "explanations": [
+          "To‘g‘ri! Ikkala diplomatik usulning strategik ehtiyotkorlik vazifasi aniq aks ettirilgan.",
+          "Aksincha, matnda diplomatiya stoli ag‘darilmagani va yumshatish izlanishlari davom etayotgani ta’kidlangan.",
+          "Matnda suverenitet va hududiy yaxlitlik xalqaro huquqning asosiy ustunlari sifatida saqlanishi qayd etilgan.",
+          "Bu harakatlar bevosita ko‘p tomonlama tashqi siyosat va inqiroz boshqaruvining qismidir."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_32_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "Xalqaro huquq va diplomatiyada «o‘zaro teng munosabat (retsiproklik)» ma’nosini beruvchi hamda brifingda «... esasına dayalı tedbirler» birikmasida ishlatilgan turkcha rasmiy atamani yozing:",
+      "textRu": "Впишите официальный турецкий дипломатический термин со значением «взаимность» (принцип взаимных мер), прозвучавший в брифинге в сочетании «... esasına dayalı tedbirler»:",
+      "blankTemplate": "Dışişleri Bakanlığı, egemen haklara yönelik tek taraflı kısıtlamalara karşı uluslararası hukuktan doğan ___ ilkesi çerçevesinde yanıt verileceğini bildirdi.",
+      "acceptedAnswers": [
+        "mütekabiliyet",
+        "Mütekabiliyet"
+      ],
+      "explanation": "Diplomatiyada davlatlarning bir-biriga teng huquqli va mutanosib javob choralari ko‘rish tamoyili `mütekabiliyet` (ilkesi / esası) deb ataladi.",
+      "explanationRu": "Принцип взаимности и соразмерных ответных шагов в дипломатии обозначается термином `mütekabiliyet`.",
+      "wrongFeedback": "Diplomatik «o‘zaro tenglik / retsiproklik» atamasini to‘g‘ri imlo bilan yozing: `mütekabiliyet`.",
+      "wrongFeedbackRu": "Впишите дипломатический термин «взаимность» без орфографических ошибок: `mütekabiliyet`."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_32_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "Mintaqaviy yetakchilar sammiti va undan keyingi Tashqi ishlar vazirligi matbuot brifingi yakunlari bo‘yicha kamida 200 so‘zlik C1 darajadagi tahliliy diplomatik sharh (brifing tahlili) yozing. Matningizda `sonuç bildirgesi`, `mutabakat zaptı` vs `antlaşma`, `mütekabiliyet`, `ara buluculuk`, `itidal çağrısı`, `endişeyle karşılamak / not etmek`, `arka kapı diplomasisi` kabi kamida 7 ta sohaviy atamani qo‘llang, zich nominalizatsiya va TDK imlosiga (`resmî`, `hâlbuki`, `oysaki`, `mademki`, `ara buluculuk`, `iç işleri`, nuqtali vergul) qat’iy amal qiling.",
+      "textRu": "Напишите аналитический дипломатический комментарий уровня C1 объёмом не менее 200 слов по итогам регионального саммита и последовавшего пресс-брифинга МИД. Включите не менее 7 профильных терминов (`sonuç bildirgesi`, `mutabakat zaptı` vs `antlaşma`, `mütekabiliyet`, `ara buluculuk`, `itidal çağrısı`, `endişeyle karşılamak / not etmek`, `arka kapı diplomasisi`), сложную номинализацию и безупречную орфографию TDK.",
+      "contextSnippet": "Tahlil tuzilmasi: 1) Sammitning rasmiy natijalari (`sonuç bildirgesi`, `mutabakat zaptı` vs `antlaşma`) → 2) Brifingdagi pardali signallar (`endişeyle karşılamak`, `not etmek`, `maslahatgüzar`, `mütekabiliyet`) → 3) Mintaqaviy barqarorlik va yumshatish istiqbollari (`ara buluculuk`, `arka kapı diplomasisi`, `itidal çağrısı`).",
+      "sampleResponse": "Dün ev sahibi ülkenin başkentinde tamamlanan bölgesel liderler zirvesi ve ardından Dışişleri Bakanlığı basın sözcüsünün gerçekleştirdiği resmî brifing, çok kutupluluk dönemindeki diplomatik iletişim stratejilerinin tüm inceliklerini gözler önüne serdi. İlk bakışta zirvenin sonuç bildirgesi, imzacı devletlerin egemenlik, toprak bütünlüğü ve iç işlerine karışmama ilkelerine bağlılığını teyit etmesi bakımından olumlu bir tablo çizdi; enerji güvenliği ile yeni ticaret koridoruna dair bir mutabakat zaptı üzerinde uzlaşılması da taraflarca memnuniyetle karşılandı. Oysaki diplomatik metinlerin satır aralarına yakından bakıldığında, bu belgenin henüz parlamentoların onay belgesiyle bağlayıcılık kazanan bir uluslararası antlaşma düzeyine ulaşmadığı, aksine teknik heyetlerin yürüteceği hassas müzakerelere bağlı olduğu açıkça görülmektedir.\n\nBrifingin ikinci bölümünde ise ikili ilişkilerdeki gerilimin temkinli bir dille yönetildiği dikkat çekti. Basın sözcüsünün komşu başkentten gelen tek taraflı beyanatları «endişeyle karşıladıklarını» ve «dikkatle not ettiklerini» vurgulaması, doğrudan kınama aşamasına geçilmeden önce verilen ölçülü bir uyarı niteliği taşıyordu. Hâlbuki bu ifadelerin hemen ardından diplomatik kanalların hâlen açık tutulduğunun belirtilmesi ve büyükelçinin geri çağrılması yerine maslahatgüzar düzeyinde temas yürütülmesi, tarafların köprüleri atmadan mütekabiliyet dengesini koruma arayışında olduğunu göstermektedir. Benzer biçimde, Güvenlik Konseyindeki oylamada çekimser kalma olasılığı ile kayıt dışı kulis haberlerine ilişkin teyit ya da tekzip yapılmaması, arka kapı diplomasisinin ve tarafsız ara buluculuk girişimlerinin sessizce sürdüğüne işaret etmektedir.\n\nSonuç olarak mevcut konjonktürde bölgesel istikrarın korunması, yalnızca caydırıcılık yahut ekonomik yaptırım mekanizmalarına değil; ön koşulsuz diyaloğun sürdürülmesine, insani yardım koridorunun açık tutulmasına ve taraflara yöneltilen itidal çağrısının eylem birliğine dönüşmesine bağlıdır. Mademki diplomasi kelimelerle örülen bir denge sanatıdır, resmî demeçlerin ardındaki bu katmanlı mesajları doğru okumak, kriz önleme çabalarının seyrini öngörebilmek açısından belirleyici önem taşımaktadır.",
+      "rubricCriteria": [
+        {
+          "id": "c1_32_w_c1",
+          "labelUz": "Kamida 200 ta turkcha so‘z va xalqaro munosabatlar tahliliga xos izchil uch qismli kompozitsiya",
+          "labelRu": "Минимум 200 турецких слов и выверенная трёхчастная структура внешнеполитического анализа"
+        },
+        {
+          "id": "c1_32_w_c2",
+          "labelUz": "Kamida 7 ta diplomatik atama (`sonuç bildirgesi`, `mutabakat zaptı`, `antlaşma`, `mütekabiliyet`, `ara buluculuk`, `itidal çağrısı`, `arka kapı diplomasisi` va b.) aniq farqlanib qo‘llangan",
+          "labelRu": "Точно и дифференцированно употреблены не менее 7 дипломатических терминов"
+        },
+        {
+          "id": "c1_32_w_c3",
+          "labelUz": "Zich nominalizatsiya va diplomatik hedging (`...olduğu görülmektedir`, `...işaret etmektedir`, `teyit ya da tekzip yapılmaması`) tabiiy qo‘llangan",
+          "labelRu": "Естественно использованы сложная номинализация и дипломатическое хеджирование"
+        },
+        {
+          "id": "c1_32_w_c4",
+          "labelUz": "TDK imlosi (`resmî`, `hâlbuki`, `oysaki`, `mademki`, `ara buluculuk`, `iç işleri`, nuqtali vergul) xatosiz bajarilgan",
+          "labelRu": "Безошибочно соблюдена орфография TDK (`resmî`, `hâlbuki`, `oysaki`, `mademki`, `ara buluculuk`, `iç işleri`, точка с запятой)"
+        }
+      ],
+      "explanation": "Namunaviy diplomatik sharh 250 dan ortiq so‘zdan iborat bo‘lib, `mutabakat zaptı` vs `antlaşma`, `maslahatgüzar` vs `büyükelçi`, `not etmek`, `endişeyle karşılamak`, `mütekabiliyet`, `ara buluculuk`, `arka kapı diplomasisi`, `itidal çağrısı` tushunchalarini TDK imlosi va zich nominalizatsiya bilan uyg‘unlashtirgan.",
+      "explanationRu": "Образец аналитического комментария объёмом свыше 250 слов органично объединяет ключевую дипломатическую терминологию, сложные номинализации и точную орфографию TDK."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_32_trap",
+      "skillDomain": "listening",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba xalqaro brifing xulosasida uchta jiddiy xatoga yo‘l qo‘ydi (fe’l birikmasi `çekimser etmek`, TDK ajratib yozish qoidasi `arabuluculuk / içişleri` hamda `maslahatgüzar` so‘zini «maslahatchi» ma’nosida noto‘g‘ri qo‘llash). Barcha xatolar to‘g‘ri tuzatilgan variantni tanlang:",
+      "textRu": "Учащийся допустил три ошибки в резюме брифинга (неверный глагол `çekimser etmek`, слитное написание `arabuluculuk / içişleri` вопреки TDK и путаница со словом `maslahatgüzar`). Выберите полностью правильный вариант:",
+      "sentenceWithError": "Oylamada iki ülke çekimser etti; bakanlık ekonomi maslahatgüzarından görüş aldı ve arabuluculuk çabalarının içişlerine karışmama ilkesine uygun sürdüğünü açıkladı.",
+      "options": [
+        "Oylamada iki ülke çekimser kaldı; bakanlık ekonomi danışmanından görüş aldı ve ara buluculuk çabalarının iç işlerine karışmama ilkesine uygun biçimde sürdüğünü açıkladı.",
+        "Oylamada iki ülke çekimser kaldı; bakanlık ekonomi maslahatgüzarından görüş aldı ve arabuluculuk çabalarının içişlerine karışmama ilkesine uygun sürdüğünü açıkladı.",
+        "Oylamada iki ülke çekimser etti; bakanlık ekonomi danışmanından görüş aldı ve ara buluculuk çabalarının iç işlerine karışmama ilkesine uygun sürdüğünü açıkladı.",
+        "Oylamada iki ülke çekimser kaldı; bakanlık ekonomi danışmanından diplomatik nota aldı ve arabuluculuk çabalarının iç işlerine karışmama ilkesine uygun sürdüğünü açıkladı."
+      ],
+      "correctIndex": 0,
+      "explanation": "Uchta tuzatish: 1) «betaraf qolmoq» = `çekimser kalmak` (`çekimser kaldı`, `*çekimser etti` emas); 2) iqtisodiy maslahatchi = `ekonomi danışmanı` (`maslahatgüzar` — elchixonadagi muvaqqat ishlar vakili!); 3) TDK imlosiga ko‘ra `ara buluculuk` va `iç işleri` ajratib yoziladi.",
+      "explanationRu": "Три исправления: 1) «воздержаться» = `çekimser kaldı`; 2) экономический советник = `ekonomi danışmanı` (а не `maslahatgüzar`); 3) по нормам TDK `ara buluculuk` и `iç işleri` пишутся раздельно.",
+      "explanations": [
+        "To‘g‘ri! `Çekimser kaldı`, `ekonomi danışmanı`, `ara buluculuk` va `iç işlerine karışmama` 100% to‘g‘ri.",
+        "`Maslahatgüzar` noto‘g‘ri ma’noda qolgan, `arabuluculuk` va `içişleri` esa TDK bo‘yicha ajratib yozilmagan.",
+        "`Çekimser etti` qo‘pol grammatik kalka; to‘g‘risi — `çekimser kaldı`.",
+        "Iqtisodiy maslahatchidan `diplomatik nota` olinmaydi (nota davlatlar o‘rtasida beriladi), shuningdek `arabuluculuk` qo‘shib yozilgan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_32_001",
+      "lemma": "dış politika",
+      "pos": "tamlama",
+      "uz": "tashqi siyosat",
+      "ru": "внешняя политика",
+      "exampleTr": "Bakanlık sözcüsü brifingde çok boyutlu dış politika vizyonunun temel önceliklerini ayrıntılı biçimde aktardı.",
+      "exampleUz": "Vazirlik matbuot kotibi brifingda ko‘p qirrali tashqi siyosat konsepsiyasining asosiy ustuvor yo‘nalishlarini batafsil bayon qildi.",
+      "exampleRu": "Представитель министерства на брифинге подробно изложил ключевые приоритеты многовекторной внешней политики.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_002",
+      "lemma": "büyükelçi",
+      "pos": "isim",
+      "uz": "elchi, favqulodda va muxtor elchi",
+      "ru": "посол",
+      "exampleTr": "Yeni atanan büyükelçi iki başkent arasındaki ticari ve kültürel iş birliğini derinleştirmek için yoğun temaslara başladı.",
+      "exampleUz": "Yangi tayinlangan elchi ikki poytaxt o‘rtasidagi savdo va madaniy hamkorlikni chuqurlashtirish uchun faol uchrashuvlarni boshladi.",
+      "exampleRu": "Вновь назначенный посол начал интенсивные контакты для углубления торгового и культурного сотрудничества между двумя столицами.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_003",
+      "lemma": "büyükelçilik",
+      "pos": "isim",
+      "uz": "elchixona",
+      "ru": "посольство",
+      "exampleTr": "Kriz anında büyükelçilik bölgede bulunan vatandaşların güvenli tahliyesi için yirmi dört saat açık koordinasyon masası kurdu.",
+      "exampleUz": "Inqiroz chog‘ida elchixona hududda bo‘lgan fuqarolarni xavfsiz evakuatsiya qilish uchun kunu tun ishlaydigan muvofiqlashtirish shtabini tuzdi.",
+      "exampleRu": "В момент кризиса посольство открыло круглосуточный координационный центр для безопасной эвакуации граждан из региона.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_004",
+      "lemma": "ataşe",
+      "pos": "isim",
+      "uz": "attashe (elchixonadagi soha vakili)",
+      "ru": "атташе",
+      "exampleTr": "Ticaret ataşesi fuar öncesinde iki ülkenin sanayicilerini bir araya getiren teknik bir bilgilendirme toplantısı düzenledi.",
+      "exampleUz": "Savdo attashesi ko‘rgazma oldidan ikki mamlakat sanoatchilarini birlashtiruvchi texnik axborot uchrashuvini tashkil etdi.",
+      "exampleRu": "Торговый атташе провёл перед выставкой техническую информационную встречу, объединившую промышленников двух стран.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_005",
+      "lemma": "maslahatgüzar",
+      "pos": "isim",
+      "uz": "muvaqqat ishlar vakili",
+      "ru": "поверенный в делах",
+      "exampleTr": "Büyükelçi merkeze danışma amacıyla çağrılınca misyonun günlük diplomatik yazışmalarını geçici olarak maslahatgüzar yürüttü.",
+      "exampleUz": "Elchi markazga maslahatlashuv uchun chaqirilgach, vakolatxonaning kundalik diplomatik yozishmalarini vaqtincha muvaqqat ishlar vakili yuritdi.",
+      "exampleRu": "После отзыва посла в столицу для консультаций текущую дипломатическую переписку миссии временно вёл поверенный в делах.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_006",
+      "lemma": "diplomat",
+      "pos": "isim",
+      "uz": "diplomat",
+      "ru": "дипломат",
+      "exampleTr": "Deneyimli bir diplomat en gergin müzakere anlarında bile ses tonunu koruyarak iletişim kanallarını açık tutmayı başarır.",
+      "exampleUz": "Tajribali diplomat eng keskin muzokara lahzalarida ham ovoz ohangini saqlab, muloqot kanallarini ochiq tutishga erishadi.",
+      "exampleRu": "Опытный дипломат даже в самые напряжённые моменты переговоров сохраняет ровный тон и удерживает каналы связи открытыми.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_007",
+      "lemma": "diplomatik dokunulmazlık",
+      "pos": "tamlama",
+      "uz": "diplomatik immunitet (daxlsizlik)",
+      "ru": "дипломатический иммунитет",
+      "exampleTr": "Viyana Sözleşmesi temsilcilerin görevlerini baskı altında kalmadan yerine getirebilmesi için diplomatik dokunulmazlık güvencesi tanır.",
+      "exampleUz": "Vena konvensiyasi vakillarga o‘z vazifalarini bosimsiz ado etishlari uchun diplomatik daxlsizlik kafolatini beradi.",
+      "exampleRu": "Венская конвенция предоставляет дипломатический иммунитет, чтобы представители могли исполнять обязанности без давления.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_008",
+      "lemma": "diplomatik kanal",
+      "pos": "tamlama",
+      "uz": "diplomatik kanal",
+      "ru": "дипломатический канал",
+      "exampleTr": "Sözcü kamuoyu önünde sert tartışmalara girmek yerine sorunların yerleşik diplomatik kanallar üzerinden ele alındığını vurguladı.",
+      "exampleUz": "Matbuot kotibi jamoatchilik oldida keskin bahslarga kirishish o‘rniga muammolar rasmiy diplomatik kanallar orqali hal qilinayotganini ta’kidladi.",
+      "exampleRu": "Представитель подчеркнул, что вместо резких публичных споров вопросы решаются по установленным дипломатическим каналам.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_009",
+      "lemma": "diplomatik nota",
+      "pos": "tamlama",
+      "uz": "diplomatik nota",
+      "ru": "дипломатическая нота",
+      "exampleTr": "Hava sahası ihlalinin tespit edilmesinin ardından Dışişleri Bakanlığı komşu ülkeye resmî bir diplomatik nota iletti.",
+      "exampleUz": "Havo hududi buzilgani aniqlangach, Tashqi ishlar vazirligi qo‘shni mamlakatga rasmiy diplomatik nota yubordi.",
+      "exampleRu": "После фиксации нарушения воздушного пространства Министерство иностранных дел направило соседнему государству официальную дипломатическую ноту.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_010",
+      "lemma": "akreditasyon",
+      "pos": "isim",
+      "uz": "akkreditatsiya (rasmiy vakolat berish)",
+      "ru": "аккредитация",
+      "exampleTr": "Zirve kapsamındaki basın brifinglerini yerinde izlemek isteyen yabancı muhabirlerin akreditasyon başvurularını önceden tamamlaması gerekiyor.",
+      "exampleUz": "Sammit doirasidagi matbuot brifinglarini bevosita kuzatmoqchi bo‘lgan xorijiy muxbirlar akkreditatsiya arizalarini oldindan yakunlashlari kerak.",
+      "exampleRu": "Иностранным корреспондентам, желающим лично освещать пресс-брифинги саммита, необходимо заранее пройти аккредитацию.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_011",
+      "lemma": "güven mektubu",
+      "pos": "tamlama",
+      "uz": "ishonch yorlig‘i",
+      "ru": "верительная грамота",
+      "exampleTr": "Büyükelçi cumhurbaşkanına güven mektubunu takdim etmesinin ardından ev sahibi ülkedeki görevine resmen başladı.",
+      "exampleUz": "Elchi prezidentga ishonch yorlig‘ini topshirganidan so‘ng mezbon mamlakatdagi faoliyatiga rasman kirishdi.",
+      "exampleRu": "После вручения верительных грамот президенту посол официально приступил к исполнению обязанностей в стране пребывания.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_012",
+      "lemma": "antlaşma",
+      "pos": "isim",
+      "uz": "xalqaro shartnoma, bitim",
+      "ru": "международный договор",
+      "exampleTr": "İki devlet arasında imzalanan ikili vergilendirmeyi önleme antlaşması parlamentoların onayından geçtikten sonra yürürlüğe girdi.",
+      "exampleUz": "Ikki davlat o‘rtasida imzolangan ikkiyoqlama soliqqa tortishning oldini olish shartnomasi parlamentlar tasdig‘idan so‘ng kuchga kirdi.",
+      "exampleRu": "Двусторонний договор об избежании двойного налогообложения вступил в силу после ратификации парламентами.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_013",
+      "lemma": "anlaşma metni",
+      "pos": "tamlama",
+      "uz": "kelishuv matni",
+      "ru": "текст соглашения",
+      "exampleTr": "Hukuk danışmanları farklı yorumlara kapı aralamaması için anlaşma metnindeki her ifadeyi satır satır gözden geçirdi.",
+      "exampleUz": "Huquqiy maslahatchilar turlicha talqinlarga yo‘l qo‘ymaslik uchun kelishuv matnidagi har bir iborani satrma-satr ko‘zdan kechirdilar.",
+      "exampleRu": "Юрисконсульты построчно проверили каждую формулировку в тексте соглашения, чтобы исключить разночтения.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_014",
+      "lemma": "onay belgesi",
+      "pos": "tamlama",
+      "uz": "ratifikatsiya (tasdiqlash) hujjati",
+      "ru": "ратификационная грамота, документ об утверждении",
+      "exampleTr": "Çok taraflı çevre sözleşmesi gerekli sayıda ülkenin onay belgesini sekreterliğe sunmasıyla bağlayıcılık kazandı.",
+      "exampleUz": "Ko‘p tomonlama ekologiya konvensiyasi zarur miqdordagi davlatlar tasdiqlash hujjatini kotibiyatga topshirgach, majburiy kuchga ega bo‘ldi.",
+      "exampleRu": "Многосторонняя экологическая конвенция обрела обязательную силу после передачи ратификационных грамот необходимым числом государств.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_015",
+      "lemma": "imzacı devlet",
+      "pos": "tamlama",
+      "uz": "shartnomani imzolagan davlat",
+      "ru": "государство-подписант",
+      "exampleTr": "Sözleşmenin sekizinci maddesi gereğince her imzacı devlet ulusal mevzuatını ortak standartlarla uyumlu hâle getirmekle yükümlüdür.",
+      "exampleUz": "Konvensiyaning sakkizinchi moddasiga binoan har bir imzolagan davlat milliy qonunchiligini umumiy standartlarga moslashtirishga majburdir.",
+      "exampleRu": "Согласно восьмой статье конвенции каждое государство-подписант обязано привести национальное законодательство в соответствие с общими стандартами.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_016",
+      "lemma": "ev sahibi ülke",
+      "pos": "tamlama",
+      "uz": "mezbon mamlakat",
+      "ru": "принимающая страна",
+      "exampleTr": "İklim zirvesinde ev sahibi ülke taraflar arasında köprü kuran uzlaştırıcı bir gündem taslağı hazırladı.",
+      "exampleUz": "Iqlim sammitida mezbon mamlakat tomonlar o‘rtasida ko‘prik vazifasini o‘tovchi murosali kun tartibi loyihasini tayyorladi.",
+      "exampleRu": "На климатическом саммите принимающая страна подготовила компромиссный проект повестки, сближающий позиции сторон.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_017",
+      "lemma": "gözlemci devlet",
+      "pos": "tamlama",
+      "uz": "kuzatuvchi davlat",
+      "ru": "государство-наблюдатель",
+      "exampleTr": "Bölgesel iş birliği örgütüne gözlemci devlet statüsüyle katılan heyet genel kurul tartışmalarını yakından izledi.",
+      "exampleUz": "Mintaqaviy hamkorlik tashkilotiga kuzatuvchi davlat maqomida qo‘shilgan delegatsiya bosh assambleya munozaralarini diqqat bilan kuzatdi.",
+      "exampleRu": "Делегация, участвовавшая в региональной организации в статусе государства-наблюдателя, внимательно следила за дебатами генеральной ассамблеи.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_018",
+      "lemma": "uluslararası hukuk",
+      "pos": "tamlama",
+      "uz": "xalqaro huquq",
+      "ru": "международное право",
+      "exampleTr": "Bakanlık açıklamasında deniz yetki alanlarına ilişkin uyuşmazlıkların uluslararası hukuk temelinde barışçıl yollarla çözülmesi gerektiği belirtildi.",
+      "exampleUz": "Vazirlik bayonotida dengiz vakolat hududlariga oid nizolar xalqaro huquq asosida tinch yo‘l bilan hal qilinishi lozimligi ta’kidlandi.",
+      "exampleRu": "В заявлении министерства указано, что споры о морских юрисдикциях должны решаться мирным путём на основе международного права.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_019",
+      "lemma": "egemenlik",
+      "pos": "isim",
+      "uz": "suverenitet, oliy mustaqil hokimiyat",
+      "ru": "суверенитет",
+      "exampleTr": "Bölgesel barışın kalıcı olabilmesi tüm komşu ülkelerin karşılıklı olarak egemenlik haklarına saygı göstermesine bağlıdır.",
+      "exampleUz": "Mintaqaviy tinchlikning barqaror bo‘lishi barcha qo‘shni mamlakatlarning o‘zaro suverenitet huquqlariga hurmat bilan qarashiga bog‘liq.",
+      "exampleRu": "Устойчивость регионального мира зависит от взаимного уважения суверенных прав всех соседних государств.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_020",
+      "lemma": "toprak bütünlüğü",
+      "pos": "tamlama",
+      "uz": "hududiy yaxlitlik",
+      "ru": "территориальная целостность",
+      "exampleTr": "Ortak bildiride tarafların siyasi bağımsızlığı ve toprak bütünlüğü ilkelerine bağlılığı bir kez daha teyit edildi.",
+      "exampleUz": "Qo‘shma bayonotda tomonlarning siyosiy mustaqillik va hududiy yaxlitlik tamoyillariga sodiqligi yana bir bor tasdiqlandi.",
+      "exampleRu": "В совместном коммюнике была вновь подтверждена приверженность принципам политической независимости и территориальной целостности сторон.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_021",
+      "lemma": "iç işlerine karışmama",
+      "pos": "tamlama",
+      "uz": "ichki ishlarga aralashmaslik tamoyili",
+      "ru": "невмешательство во внутренние дела",
+      "exampleTr": "Diplomatik brifingde devletler arası sağlıklı ilişkilerin temel taşının iç işlerine karışmama ilkesi olduğu hatırlatıldı.",
+      "exampleUz": "Diplomatik brifingda davlatlararo sog‘lom munosabatlarning tamal toshi ichki ishlarga aralashmaslik tamoyili ekani eslatildi.",
+      "exampleRu": "На дипломатическом брифинге напомнили, что краеугольным камнем здоровых межгосударственных отношений является принцип невмешательства во внутренние дела.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_022",
+      "lemma": "bağımsızlık",
+      "pos": "isim",
+      "uz": "mustaqillik, istiqlol",
+      "ru": "независимость",
+      "exampleTr": "Ekonomik çeşitliliği artıran ülkeler küresel dalgalanmalar karşısında stratejik bağımsızlık alanlarını daha rahat koruyabiliyor.",
+      "exampleUz": "Iqtisodiy xilma-xillikni oshirgan mamlakatlar global tebranishlar qarshisida strategik mustaqillik maydonini osonroq saqlab qolmoqda.",
+      "exampleRu": "Страны, расширяющие экономическую диверсификацию, увереннее сохраняют пространство стратегической независимости в условиях глобальной нестабильности.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_023",
+      "lemma": "mütekabiliyet",
+      "pos": "isim",
+      "uz": "o‘zaro teng munosabat (retsiproklik)",
+      "ru": "взаимность (в дипломатии)",
+      "exampleTr": "Vize muafiyeti görüşmelerinde alınan tüm kararların mütekabiliyet esasına göre eş zamanlı uygulanacağı açıklandı.",
+      "exampleUz": "Vizasiz rejim muzokaralarida qabul qilingan barcha qarorlar o‘zaro tenglik asosida bir vaqtda tatbiq etilishi ma’lum qilindi.",
+      "exampleRu": "Было объявлено, что все решения переговоров о безвизовом режиме будут применяться одновременно на основе принципа взаимности.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_024",
+      "lemma": "tarafsızlık",
+      "pos": "isim",
+      "uz": "betaraflik (neytralitet)",
+      "ru": "нейтралитет, беспристрастность",
+      "exampleTr": "Tarihî tarafsızlık geleneğine sahip ülke çatışan iki heyetin görüşmesine güvenilir bir ev sahipliği yaptı.",
+      "exampleUz": "Tarixiy betaraflik an’anasiga ega mamlakat nizolashayotgan ikki delegatsiya uchrashuviga ishonchli mezbonlik qildi.",
+      "exampleRu": "Страна с исторической традицией нейтралитета выступила надёжной площадкой для встречи двух конфликтующих делегаций.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_025",
+      "lemma": "ittifak",
+      "pos": "isim",
+      "uz": "ittifoq, alyans",
+      "ru": "союз, альянс",
+      "exampleTr": "Değişen güvenlik mimarisi karşısında ittifak üyeleri ortak savunma kapasitesini modernize etme kararı aldı.",
+      "exampleUz": "O‘zgarayotgan xavfsizlik me’morchiligi qarshisida ittifoq a’zolari umumiy mudofaa salohiyatini modernizatsiya qilishga qaror qildilar.",
+      "exampleRu": "В условиях меняющейся архитектуры безопасности члены альянса приняли решение модернизировать совместный оборонный потенциал.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_026",
+      "lemma": "müttefik",
+      "pos": "isim",
+      "uz": "ittifoqdosh",
+      "ru": "союзник",
+      "exampleTr": "Brifingde müttefik başkentlerle yürütülen teknik istişarelerin bölgesel belirsizliği azaltmayı hedeflediği ifade edildi.",
+      "exampleUz": "Brifingda ittifoqdosh poytaxtlar bilan olib borilayotgan texnik maslahatlashuvlar mintaqaviy mavhumlikni kamaytirishga qaratilgani aytildi.",
+      "exampleRu": "На брифинге заявили, что технические консультации со столицами союзников направлены на снижение региональной неопределённости.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_027",
+      "lemma": "stratejik ortaklık",
+      "pos": "tamlama",
+      "uz": "strategik sheriklik",
+      "ru": "стратегическое партнёрство",
+      "exampleTr": "Enerji, ulaştırma ve yüksek teknoloji alanlarını kapsayan stratejik ortaklık anlaşması on yıllık bir yol haritası çiziyor.",
+      "exampleUz": "Energetika, transport va yuqori texnologiyalar sohalarini qamrab oluvchi strategik sheriklik bitimi o‘n yillik yo‘l xaritasini belgilaydi.",
+      "exampleRu": "Соглашение о стратегическом партнёрстве, охватывающее энергетику, транспорт и высокие технологии, задаёт десятилетнюю дорожную карту.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_028",
+      "lemma": "kamu diplomasisi",
+      "pos": "tamlama",
+      "uz": "ommaviy (xalq) diplomatiyasi",
+      "ru": "публичная дипломатия",
+      "exampleTr": "Üniversite değişim programları ve kültür merkezleri uzun vadeli kamu diplomasisi stratejilerinin en etkili araçları arasındadır.",
+      "exampleUz": "Universitet almashinuv dasturlari va madaniyat markazlari uzoq muddatli ommaviy diplomatiya strategiyalarining eng samarali vositalaridandir.",
+      "exampleRu": "Программы университетских обменов и культурные центры входят в число наиболее эффективных инструментов долгосрочной публичной дипломатии.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_029",
+      "lemma": "jeopolitik",
+      "pos": "sıfat",
+      "uz": "geosiyosiy",
+      "ru": "геополитический",
+      "exampleTr": "Boğazların ve ticaret geçitlerinin kesişiminde yer almak ülkeye tarihsel olarak benzersiz bir jeopolitik ağırlık kazandırmıştır.",
+      "exampleUz": "Bo‘g‘ozlar va savdo yo‘llari chorrahasida joylashish mamlakatga tarixan betakror geosiyosiy salmoq bag‘ishlagan.",
+      "exampleRu": "Расположение на пересечении проливов и торговых путей исторически придало стране уникальный геополитический вес.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_030",
+      "lemma": "jeostratejik",
+      "pos": "sıfat",
+      "uz": "geostrategik",
+      "ru": "геостратегический",
+      "exampleTr": "Yeni demir yolu koridorunun açılması bölgenin lojistik kapasitesini ve jeostratejik önemini belirgin biçimde artırdı.",
+      "exampleUz": "Yangi temir yo‘l yo‘lagining ochilishi mintaqaning logistika salohiyati va geostrategik ahamiyatini sezilarli darajada oshirdi.",
+      "exampleRu": "Открытие нового железнодорожного коридора заметно усилило логистический потенциал и геостратегическое значение региона.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_031",
+      "lemma": "güç dengesi",
+      "pos": "tamlama",
+      "uz": "kuchlar muvozanati",
+      "ru": "баланс сил",
+      "exampleTr": "Analist konuşmasında Asya-Pasifik havzasında değişen güç dengesinin küresel tedarik ağlarını yeniden biçimlendirdiğine dikkat çekti.",
+      "exampleUz": "Tahlilchi o‘z nutqida Osiyo-Tinch okeani havzasida o‘zgarayotgan kuchlar muvozanati global ta’minot tarmoqlarini qayta shakllantirayotganiga e’tibor qaratdi.",
+      "exampleRu": "В своём выступлении аналитик обратил внимание на то, что меняющийся баланс сил в Азиатско-Тихоокеанском регионе перестраивает глобальные цепочки поставок.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_032",
+      "lemma": "çok kutupluluk",
+      "pos": "isim",
+      "uz": "ko‘p qutblilik",
+      "ru": "многополярность",
+      "exampleTr": "Yirmi birinci yüzyılda hızlanan çok kutupluluk eğilimi orta ölçekli bölgesel aktörlere daha esnek diplomasi imkânı tanıyor.",
+      "exampleUz": "Yigirma birinchi asrda tezlashgan ko‘p qutblilik tamoyili o‘rta miqyosdagi mintaqaviy ishtirokchilarga yanada moslashuvchan diplomatiya imkonini bermoqda.",
+      "exampleRu": "Усиливающаяся в двадцать первом веке тенденция к многополярности даёт региональным игрокам среднего масштаба более гибкие дипломатические возможности.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_033",
+      "lemma": "bölgesel istikrar",
+      "pos": "tamlama",
+      "uz": "mintaqaviy barqarorlik",
+      "ru": "региональная стабильность",
+      "exampleTr": "Dışişleri bakanları sınır ötesi altyapı yatırımlarının uzun vadeli bölgesel istikrar için güçlü bir güvence oluşturduğunda hemfikir kaldı.",
+      "exampleUz": "Tashqi ishlar vazirlari transchegaraviy infratuzilma sarmoyalari uzoq muddatli mintaqaviy barqarorlik uchun mustahkam kafolat bo‘lishida yakdil bo‘ldilar.",
+      "exampleRu": "Министры иностранных дел сошлись во мнении, что трансграничные инфраструктурные инвестиции создают прочную гарантию долгосрочной региональной стабильности.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_034",
+      "lemma": "sınır güvenliği",
+      "pos": "tamlama",
+      "uz": "chegara xavfsizligi",
+      "ru": "пограничная безопасность",
+      "exampleTr": "Ortak çalışma grubu yasa dışı geçişleri önlemek amacıyla sınır güvenliği alanındaki veri paylaşımını artırma kararı aldı.",
+      "exampleUz": "Qo‘shma ishchi guruh noqonuniy kesib o‘tishlarning oldini olish maqsadida chegara xavfsizligi sohasidagi ma’lumot almashinuvini kengaytirishga qaror qildi.",
+      "exampleRu": "Совместная рабочая группа решила расширить обмен данными в сфере пограничной безопасности для пресечения незаконных пересечений.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_035",
+      "lemma": "gerilimi tırmandırmak",
+      "pos": "ifade",
+      "uz": "keskinlikni kuchaytirmoq (eskalatsiya qilmoq)",
+      "ru": "обострять напряжённость, идти на эскалацию",
+      "exampleTr": "Sözcü tek taraflı adımların sahadaki kırılgan dengeyi bozarak gerilimi tırmandırma riski taşıdığı uyarısında bulundu.",
+      "exampleUz": "Matbuot kotibi bir tomonlama qadamlar maydondagi mo‘rt muvozanatni buzib, keskinlikni kuchaytirish xavfini tug‘dirishidan ogohlantirdi.",
+      "exampleRu": "Представитель предупредил, что односторонние шаги несут риск нарушения хрупкого равновесия на местах и обострения напряжённости.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_036",
+      "lemma": "tırmanma",
+      "pos": "isim",
+      "uz": "keskinlashuv, eskalatsiya",
+      "ru": "эскалация",
+      "exampleTr": "Kontrolsüz bir tırmanma sarmalını önlemek adına iki tarafın genelkurmay yetkilileri arasında doğrudan acil hat oluşturuldu.",
+      "exampleUz": "Nazoratsiz eskalatsiya girdobining oldini olish maqsadida ikki tomon bosh shtab vakillari o‘rtasida to‘g‘ridan-to‘g‘ri tezkor aloqa liniyasi o‘rnatildi.",
+      "exampleRu": "Чтобы предотвратить неконтролируемую спираль эскалации, между представителями генштабов двух сторон была установлена прямая экстренная линия.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_037",
+      "lemma": "yumuşama",
+      "pos": "isim",
+      "uz": "keskinlikning yumshashi, iliqlashuv (detant)",
+      "ru": "разрядка напряжённости",
+      "exampleTr": "Uzun süren diplomatik durgunluğun ardından yapılan karşılıklı üst düzey ziyaretler ikili ilişkilerde belirgin bir yumuşama başlattı.",
+      "exampleUz": "Uzoq davom etgan diplomatik turg‘unlikdan keyingi o‘zaro oliy darajadagi tashriflar ikki tomonlama munosabatlarda sezilarli iliqlashuvni boshlab berdi.",
+      "exampleRu": "Взаимные визиты высокого уровня после затяжного дипломатического застоя положили начало заметной разрядке в двусторонних отношениях.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_038",
+      "lemma": "ateşkes",
+      "pos": "isim",
+      "uz": "o‘t ochishni to‘xtatish, vaqtincha sulh",
+      "ru": "прекращение огня, перемирие",
+      "exampleTr": "Uluslararası toplum sivillerin korunması için geçici bir duraksama yerine denetlenebilir ve kalıcı bir ateşkes çağrısı yaptı.",
+      "exampleUz": "Xalqaro hamjamiyat tinch aholini himoya qilish uchun vaqtinchalik tanaffus o‘rniga nazorat qilinadigan va barqaror o‘t ochishni to‘xtatishga chaqirdi.",
+      "exampleRu": "Международное сообщество призвало к проверяемому и устойчивому прекращению огня ради защиты гражданского населения вместо временной паузы.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_039",
+      "lemma": "barış gücü",
+      "pos": "tamlama",
+      "uz": "tinchlikparvar kuchlar",
+      "ru": "миротворческие силы",
+      "exampleTr": "Birleşmiş Milletler şemsiyesi altında görev yapan barış gücü birlikleri tampon bölgedeki ateşkes koşullarını denetliyor.",
+      "exampleUz": "Birlashgan Millatlar Tashkiloti shafeligida xizmat qilayotgan tinchlikparvar kuchlar bufer hududdagi sulh shartlarini nazorat qilmoqda.",
+      "exampleRu": "Миротворческие подразделения под эгидой ООН контролируют соблюдение условий перемирия в буферной зоне.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_040",
+      "lemma": "ara buluculuk",
+      "pos": "isim",
+      "uz": "vositachilik, mediatsiya",
+      "ru": "посредничество, медиация",
+      "exampleTr": "Her iki tarafla da güven ilişkisi kurabilen başkent zorlu esir takası görüşmelerinde başarılı bir ara buluculuk rolü üstlendi.",
+      "exampleUz": "Har ikki tomon bilan ishonchli aloqa o‘rnata olgan poytaxt murakkab asir almashish muzokaralarida muvaffaqiyatli vositachilik rolini bajardi.",
+      "exampleRu": "Столица, сумевшая выстроить доверительные отношения с обеими сторонами, успешно выступила с посредничеством на сложных переговорах об обмене пленными.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_041",
+      "lemma": "çatışma çözümü",
+      "pos": "tamlama",
+      "uz": "nizolarni hal etish",
+      "ru": "урегулирование конфликтов",
+      "exampleTr": "Modern çatışma çözümü yaklaşımları yalnızca askerî anlaşmalara değil, yerel toplulukların ekonomik entegrasyonuna da odaklanır.",
+      "exampleUz": "Zamonaviy nizolarni hal etish yondashuvlari nafaqat harbiy kelishuvlarga, balki mahalliy jamoalarning iqtisodiy integratsiyasiga ham e’tibor qaratadi.",
+      "exampleRu": "Современные подходы к урегулированию конфликтов опираются не только на военные договорённости, но и на экономическую интеграцию местных сообществ.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_042",
+      "lemma": "kriz önleme",
+      "pos": "tamlama",
+      "uz": "inqirozning oldini olish",
+      "ru": "предотвращение кризисов",
+      "exampleTr": "Erken uyarı mekanizmaları diplomatik kriz önleme kapasitesinin en az maliyetli ve en etkili bileşenini oluşturur.",
+      "exampleUz": "Erta ogohlantirish mexanizmlari diplomatik inqirozlarning oldini olish salohiyatining eng kam xarajatli va eng samarali tarkibiy qismidir.",
+      "exampleRu": "Механизмы раннего предупреждения составляют наиболее экономичный и эффективный элемент потенциала предотвращения кризисов.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_043",
+      "lemma": "ekonomik yaptırım",
+      "pos": "tamlama",
+      "uz": "iqtisadi sanksiya",
+      "ru": "экономическая санкция",
+      "exampleTr": "Uzmanlar kapsamlı bir ekonomik yaptırım paketinin hedef ülke kadar üçüncü taraf ticaret ortaklarını da etkileyebileceğini belirtiyor.",
+      "exampleUz": "Mutaxassislar keng qamrovli iqtisadi sanksiyalar to‘plami nishondagi mamlakat qatori uchinchi tomon savdo hamkorlariga ham ta’sir qilishi mumkinligini ta’kidlamoqda.",
+      "exampleRu": "Эксперты отмечают, что масштабный пакет экономических санкций способен затронуть торговых партнёров из третьих стран не меньше, чем целевое государство.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_044",
+      "lemma": "ambargo",
+      "pos": "isim",
+      "uz": "embargo (savdo va yetkazib berish taqiqi)",
+      "ru": "эмбарго",
+      "exampleTr": "Güvenlik Konseyi çatışma bölgesine yönelik uluslararası silah ambargosunun bir yıl daha uzatılmasını oy birliğiyle kabul etti.",
+      "exampleUz": "Xavfsizlik Kengashi nizo hududiga nisbatan xalqaro qurol embargosini yana bir yilga uzaytirishni bir ovozdan ma’qulladi.",
+      "exampleRu": "Совет Безопасности единогласно продлил международное эмбарго на поставки оружия в зону конфликта ещё на один год.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_045",
+      "lemma": "caydırıcılık",
+      "pos": "isim",
+      "uz": "tiyib turish qobiliyati (tajovuzdan qaytarish kuchi)",
+      "ru": "сдерживание (политика сдерживания)",
+      "exampleTr": "Savunma stratejisi yalnızca kriz anında müdahale etmeyi değil, olası bir saldırıyı baştan önleyen güvenilir bir caydırıcılık sağlamayı amaçlar.",
+      "exampleUz": "Mudofaa strategiyasi nafaqat inqiroz paytida aralashishni, balki ehtimoliy hujumni boshidan to‘xtatuvchi ishonchli tiyib turishni ta’minlashni maqsad qiladi.",
+      "exampleRu": "Оборонная стратегия нацелена не только на реагирование в кризисе, но и на обеспечение надёжного сдерживания, предотвращающего саму возможность нападения.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_046",
+      "lemma": "silahsızlanma",
+      "pos": "isim",
+      "uz": "qurolsizlanish",
+      "ru": "разоружение",
+      "exampleTr": "Cenevre'de toplanan heyetler nükleer yayılmanın önlenmesi ve aşamalı silahsızlanma takvimi üzerine yeni öneriler sundu.",
+      "exampleUz": "Jenevada to‘plangan delegatsiyalar yadro quroli tarqalishining oldini olish va bosqichma-bosqich qurolsizlanish jadvali bo‘yicha yangi takliflar kiritdi.",
+      "exampleRu": "Делегации, собравшиеся в Женеве, представили новые предложения по нераспространению ядерного оружия и графику поэтапного разоружения.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_047",
+      "lemma": "insani yardım koridoru",
+      "pos": "tamlama",
+      "uz": "insonparvarlik yordami yo‘lagi",
+      "ru": "гуманитарный коридор",
+      "exampleTr": "Diplomatik girişimler sonucunda gıda ve ilaç tırlarının bölgeye kesintisiz ulaşması için güvenli bir insani yardım koridoru açıldı.",
+      "exampleUz": "Diplomatik sa’y-harakatlar natijasida oziq-ovqat va dori-darmon yuk mashinalarining hududga uzluksiz yetib borishi uchun xavfsiz insonparvarlik yo‘lagi ochildi.",
+      "exampleRu": "В результате дипломатических усилий был открыт безопасный гуманитарный коридор для бесперебойной доставки продовольствия и медикаментов.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_048",
+      "lemma": "sığınmacı",
+      "pos": "isim",
+      "uz": "boshpana izlovchi",
+      "ru": "проситель убежища",
+      "exampleTr": "Göç yönetimi raporunda her sığınmacının uluslararası koruma başvurusunun bireysel ve adil biçimde değerlendirilmesi gerektiği vurgulandı.",
+      "exampleUz": "Migratsiyani boshqarish hisobotida har bir boshpana izlovchining xalqaro himoya arizasi yakka tartibda va adolatli ko‘rib chiqilishi lozimligi ta’kidlandi.",
+      "exampleRu": "В докладе по управлению миграцией подчёркивается необходимость индивидуального и справедливого рассмотрения ходатайства каждого просителя убежища.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_049",
+      "lemma": "mülteci",
+      "pos": "isim",
+      "uz": "qochqin (xalqaro maqomga ega)",
+      "ru": "беженец",
+      "exampleTr": "Zirvede ev sahibi ülkelerin sırtındaki mülteci yükünün adil mali paylaşım mekanizmalarıyla hafifletilmesi gerektiği dile getirildi.",
+      "exampleUz": "Sammitda mezbon mamlakatlar zimmasidagi qochqinlar yukini adolatli moliyaviy taqsimot mexanizmlari orqali yengillashtirish zarurligi aytildi.",
+      "exampleRu": "На саммите заявили о необходимости снизить нагрузку на принимающие беженцев страны за счёт справедливых механизмов финансового распределения.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_050",
+      "lemma": "enerji güvenliği",
+      "pos": "tamlama",
+      "uz": "energetika xavfsizligi",
+      "ru": "энергетическая безопасность",
+      "exampleTr": "Kaynak ülkeleri ve boru hattı güzergâhlarını çeşitlendirmek kıtanın uzun vadeli enerji güvenliği stratejisinin merkezinde yer alıyor.",
+      "exampleUz": "Manba mamlakatlar va quvur yo‘nalishlarini diversifikatsiya qilish qit’aning uzoq muddatli energetika xavfsizligi strategiyasi markazida turadi.",
+      "exampleRu": "Диверсификация стран-поставщиков и маршрутов трубопроводов занимает центральное место в долгосрочной стратегии энергетической безопасности континента.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_051",
+      "lemma": "ticaret koridoru",
+      "pos": "tamlama",
+      "uz": "savdo yo‘lagi",
+      "ru": "торговый коридор",
+      "exampleTr": "Hazar geçişli orta ticaret koridoru Orta Asya ile Avrupa arasındaki yük taşımacılığı süresini yarı yarıya düşürme potansiyeli taşıyor.",
+      "exampleUz": "Kaspiy orqali o‘tuvchi O‘rta savdo yo‘lagi Markaziy Osiyo va Yevropa o‘rtasidagi yuk tashish muddatini ikki barobar qisqartirish salohiyatiga ega.",
+      "exampleRu": "Транскаспийский Средний торговый коридор способен вдвое сократить сроки грузоперевозок между Центральной Азией и Европой.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_052",
+      "lemma": "gümrük birliği",
+      "pos": "tamlama",
+      "uz": "bojxona ittifoqi",
+      "ru": "таможенный союз",
+      "exampleTr": "Brifingde mevcut gümrük birliği anlaşmasının hizmet ticareti ve dijital ekonomiyi kapsayacak şekilde güncellenmesi gündeme getirildi.",
+      "exampleUz": "Brifingda amaldagi bojxona ittifoqi kelishuvini xizmatlar savdosi va raqamli iqtisodiyotni qamrab oladigan tarzda yangilash masalasi ko‘tarildi.",
+      "exampleRu": "На брифинге был поднят вопрос об обновлении действующего соглашения о таможенном союзе с включением торговли услугами и цифровой экономики.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_053",
+      "lemma": "serbest ticaret",
+      "pos": "tamlama",
+      "uz": "erkin savdo",
+      "ru": "свободная торговля",
+      "exampleTr": "Tarife dışı engellerin kaldırılmasıyla iki ülke arasındaki serbest ticaret hacminin beş yılda iki katına çıkması öngörülüyor.",
+      "exampleUz": "Notarif to‘siqlarning bartaraf etilishi bilan ikki davlat o‘rtasidagi erkin savdo hajmi besh yilda ikki barobar oshishi kutilmoqda.",
+      "exampleRu": "Ожидается, что после снятия нетарифных барьеров объём свободной торговли между двумя странами удвоится за пять лет.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_054",
+      "lemma": "yumuşak güç",
+      "pos": "tamlama",
+      "uz": "yumshoq kuch (madaniy-gumanitar ta’sir)",
+      "ru": "мягкая сила",
+      "exampleTr": "Sinema, edebiyat, mutfak ve eğitim bursları bir ülkenin dünyadaki algısını biçimlendiren kalıcı yumuşak güç unsurlarıdır.",
+      "exampleUz": "Kino, adabiyot, oshxona va ta’lim grantlari mamlakatning dunyodagi qiyofasini shakllantiruvchi barqaror yumshoq kuch unsurlaridir.",
+      "exampleRu": "Кино, литература, национальная кухня и образовательные стипендии являются устойчивыми элементами мягкой силы, формирующими образ страны в мире.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_055",
+      "lemma": "meşru müdafaa",
+      "pos": "tamlama",
+      "uz": "qonuniy o‘zini himoya qilish",
+      "ru": "законная самооборона",
+      "exampleTr": "Temsilci alınan sınır ötesi güvenlik önlemlerinin Birleşmiş Milletler Şartı kapsamındaki meşru müdafaa hakkına dayandığını açıkladı.",
+      "exampleUz": "Vakil ko‘rilgan chegaraorti xavfsizlik choralari BMT Nizomi doirasidagi qonuniy o‘zini himoya qilish huquqiga asoslanishini ma’lum qildi.",
+      "exampleRu": "Представитель заявил, что принятые трансграничные меры безопасности опираются на право на законную самооборону согласно Уставу ООН.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_056",
+      "lemma": "çifte vatandaşlık",
+      "pos": "tamlama",
+      "uz": "ikki fuqarolik",
+      "ru": "двойное гражданство",
+      "exampleTr": "Konsolosluk görüşmelerinde yurt dışında yaşayan diasporanın çifte vatandaşlık ve sosyal güvenlik hakları ayrıntılı biçimde ele alındı.",
+      "exampleUz": "Konsullik muzokaralarida xorijda yashayotgan diasporaning ikki fuqarolik va ijtimoiy ta’minot huquqlari batafsil muhokama qilindi.",
+      "exampleRu": "На консульских переговорах подробно обсуждались вопросы двойного гражданства и прав социального обеспечения диаспоры за рубежом.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_057",
+      "lemma": "brifing",
+      "pos": "isim",
+      "uz": "brifing, qisqa rasmiy axborot anjumani",
+      "ru": "брифинг",
+      "exampleTr": "Haftalık basın brifinginde sözcü bölgesel gelişmelere ilişkin yirmi dakikalık bir değerlendirmenin ardından soruları yanıtladı.",
+      "exampleUz": "Haftalik matbuot brifingida kotib mintaqaviy o‘zgarishlar bo‘yicha yigirma daqiqalik sharhdan so‘ng savollarga javob berdi.",
+      "exampleRu": "На еженедельном пресс-брифинге представитель после двадцатиминутного обзора региональных событий ответил на вопросы журналистов.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_058",
+      "lemma": "basın sözcüsü",
+      "pos": "tamlama",
+      "uz": "matbuot kotibi",
+      "ru": "пресс-секретарь, официальный представитель",
+      "exampleTr": "Basın sözcüsü henüz taslak aşamasındaki anlaşma maddeleri hakkında spekülasyon yapmaktan kaçınacağını belirtti.",
+      "exampleUz": "Matbuot kotibi hali loyiha bosqichida turgan kelishuv bandlari yuzasidan taxminlar bildirishdan tiyilishini ma’lum qildi.",
+      "exampleRu": "Пресс-секретарь заявил, что воздержится от спекуляций относительно положений соглашения, находящихся на стадии проекта.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_059",
+      "lemma": "resmî demeç",
+      "pos": "tamlama",
+      "uz": "rasmiy bayonot",
+      "ru": "официальное заявление",
+      "exampleTr": "Diplomatik analistler bir bakanın verdiği resmî demeçte seçtiği tek bir sıfatın bile politika değişikliğine işaret edebileceğini söyler.",
+      "exampleUz": "Diplomatik tahlilchilar vazirning rasmiy bayonotida tanlangan bitta sifat ham siyosatdagi o‘zgarishga ishora qilishi mumkinligini aytishadi.",
+      "exampleRu": "Дипломатические аналитики отмечают, что даже одно прилагательное в официальном заявлении министра может указывать на смену курса.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_060",
+      "lemma": "ortak açıklama",
+      "pos": "tamlama",
+      "uz": "qo‘shma bayonot",
+      "ru": "совместное заявление",
+      "exampleTr": "Üç saat süren baş başa görüşmenin ardından liderler basının karşısına geçerek kısa bir ortak açıklama yaptı.",
+      "exampleUz": "Uch soat davom etgan yakkama-yakka uchrashuvdan so‘ng yetakchilar matbuot oldiga chiqib qisqa qo‘shma bayonot berdilar.",
+      "exampleRu": "После трёхчасовой встречи с глазу на глаз лидеры вышли к прессе и выступили с кратким совместным заявлением.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_061",
+      "lemma": "sonuç bildirgesi",
+      "pos": "tamlama",
+      "uz": "yakuniy kommyunike / deklaratsiya",
+      "ru": "итоговое коммюнике, заключительная декларация",
+      "exampleTr": "Zirve sonunda yayımlanan sonuç bildirgesi iklim finansmanı ve dijital ticaret alanlarında somut takvim taahhütleri içeriyor.",
+      "exampleUz": "Sammit yakunida e’lon qilingan yakuniy deklaratsiya iqlim moliyalashtirishi va raqamli savdo sohalarida aniq muddatli majburiyatlarni o‘z ichiga oladi.",
+      "exampleRu": "Итоговое коммюнике, опубликованное по завершении саммита, содержит конкретные календарные обязательства по климатическому финансированию и цифровой торговле.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_062",
+      "lemma": "kapalı oturum",
+      "pos": "tamlama",
+      "uz": "yopiq majlis",
+      "ru": "закрытое заседание",
+      "exampleTr": "Hassas güvenlik değerlendirmelerinin yapıldığı kapalı oturum sonrasında basına yalnızca genel çerçeve hakkında bilgi verildi.",
+      "exampleUz": "Nozik xavfsizlik baholashlari o‘tkazilgan yopiq majlisdan so‘ng matbuotga faqat umumiy doira haqida ma’lumot berildi.",
+      "exampleRu": "После закрытого заседания, на котором обсуждались чувствительные вопросы безопасности, прессе сообщили лишь общие рамки переговоров.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_063",
+      "lemma": "liderler zirvesi",
+      "pos": "tamlama",
+      "uz": "yetakchilar sammiti",
+      "ru": "саммит лидеров",
+      "exampleTr": "Gelecek ay düzenlenecek liderler zirvesi öncesinde dışişleri bakanları son pürüzleri gidermek üzere hazırlık toplantısı gerçekleştirdi.",
+      "exampleUz": "Kelasi oy o‘tkaziladigan yetakchilar sammiti oldidan tashqi ishlar vazirlari so‘nggi to‘siqlarni bartaraf etish uchun tayyorgarlik yig‘ilishini o‘tkazdilar.",
+      "exampleRu": "В преддверии саммита лидеров в следующем месяце министры иностранных дел провели подготовительную встречу для снятия последних разногласий.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_064",
+      "lemma": "üst düzey temas",
+      "pos": "tamlama",
+      "uz": "oliy darajadagi uchrashuv / aloqa",
+      "ru": "контакты на высоком уровне",
+      "exampleTr": "Son aylarda sıklaşan üst düzey temas trafiği iki başkent arasında yeni bir diyalog dönemine girildiğini gösteriyor.",
+      "exampleUz": "So‘nggi oylarda tezlashgan oliy darajadagi aloqalar ikki poytaxt o‘rtasida yangi muloqot davri boshlanganini ko‘rsatmoqda.",
+      "exampleRu": "Участившиеся в последние месяцы контакты на высоком уровне свидетельствуют о начале нового этапа диалога между двумя столицами.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_065",
+      "lemma": "resmî ziyaret",
+      "pos": "tamlama",
+      "uz": "rasmiy tashrif",
+      "ru": "официальный визит",
+      "exampleTr": "Cumhurbaşkanının iki günlük resmî ziyareti kapsamında eğitim ve enerji alanlarında altı yeni iş birliği protokolü imzalandı.",
+      "exampleUz": "Prezidentning ikki kunlik rasmiy tashrifi doirasida ta’lim va energetika sohalarida oltita yangi hamkorlik protokoli imzolandi.",
+      "exampleRu": "В рамках двухдневного официального визита президента было подписано шесть новых протоколов о сотрудничестве в сферах образования и энергетики.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_066",
+      "lemma": "çalışma ziyareti",
+      "pos": "tamlama",
+      "uz": "amaliy tashrif",
+      "ru": "рабочий визит",
+      "exampleTr": "Protokol törenlerinden arındırılmış kısa bir çalışma ziyareti teknik heyetlerin somut dosyalara hızla odaklanmasını sağladı.",
+      "exampleUz": "Rasmiy marosimlardan xoli qisqa amaliy tashrif texnik delegatsiyalarga aniq hujjatlarga tezda diqqat qaratish imkonini berdi.",
+      "exampleRu": "Короткий рабочий визит без протокольных церемоний позволил техническим делегациям оперативно сосредоточиться на конкретных досье.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_067",
+      "lemma": "ikili ilişkiler",
+      "pos": "tamlama",
+      "uz": "ikki tomonlama munosabatlar",
+      "ru": "двусторонние отношения",
+      "exampleTr": "Sözcü kültürel yakınlık ve artan ticaret hacminin ikili ilişkilere güçlü bir ivme kazandırdığını kaydetti.",
+      "exampleUz": "Matbuot kotibi madaniy yaqinlik va o‘sib borayotgan savdo hajmi ikki tomonlama munosabatlarga kuchli sur’at berayotganini ta’kidladi.",
+      "exampleRu": "Представитель отметил, что культурная близость и растущий товарооборот придают мощный импульс двусторонним отношениям.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_068",
+      "lemma": "diplomatik dil",
+      "pos": "tamlama",
+      "uz": "diplomatik til (pardali, ehtiyotkor rasmiy uslub)",
+      "ru": "дипломатический язык",
+      "exampleTr": "Diplomatik dilde «görüş alışverişi samimi ve açık bir ortamda geçti» ifadesi çoğu zaman derin görüş ayrılıklarına işaret eder.",
+      "exampleUz": "Diplomatik tilda «fikr almashinuvi samimiy va ochiq muhitda o‘tdi» iborasi ko‘pincha chuqur fikr tafovutlariga ishora qiladi.",
+      "exampleRu": "На дипломатическом языке формула «обмен мнениями прошёл в откровенной обстановке» нередко указывает на глубокие разногласия.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_069",
+      "lemma": "kayıt dışı",
+      "pos": "sıfat",
+      "uz": "norasmiy, matbuotda iqtibos keltirilmaydigan",
+      "ru": "не под запись, неофициальный (в прессе)",
+      "exampleTr": "Üst düzey yetkili brifing sonrasında gazetecilerle arka planı aydınlatan kısa ve kayıt dışı bir değerlendirme paylaştı.",
+      "exampleUz": "Yuqori lavozimli rasmiy brifingdan so‘ng jurnalistlarga vaziyat zamirini oydinlashtiruvchi qisqa va norasmiy baho berdi.",
+      "exampleRu": "После брифинга высокопоставленный чиновник поделился с журналистами кратким комментарием не под запись для прояснения контекста.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_070",
+      "lemma": "arka kapı diplomasisi",
+      "pos": "tamlama",
+      "uz": "parda orti diplomatiyasi",
+      "ru": "закулисная дипломатия",
+      "exampleTr": "Resmî görüşmelerin tıkandığı dönemlerde gizli yürütülen arka kapı diplomasisi masaya yeniden dönüşün zeminini hazırlayabilir.",
+      "exampleUz": "Rasmiy muzokaralar boshi berk ko‘chaga kirgan paytlarda maxfiy olib boriladigan parda orti diplomatiyasi muzokara stoliga qaytish uchun zamin tayyorlashi mumkin.",
+      "exampleRu": "В периоды, когда официальные переговоры заходят в тупик, негласная закулисная дипломатия способна подготовить почву для возвращения за стол.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_071",
+      "lemma": "ön koşulsuz",
+      "pos": "zarf",
+      "uz": "dastlabki shartlarsiz",
+      "ru": "без предварительных условий",
+      "exampleTr": "Bakanlık her iki heyetin de diyalog sürecini ön koşulsuz olarak yeniden başlatmaya hazır olmasını olumlu bir işaret saydı.",
+      "exampleUz": "Vazirlik har ikki delegatsiyaning muloqot jarayonini dastlabki shartlarsiz qayta boshlashga tayyorligini ijobiy belgi deb baholadi.",
+      "exampleRu": "Министерство расценило готовность обеих делегаций возобновить диалог без предварительных условий как позитивный сигнал.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_072",
+      "lemma": "itidal çağrısı",
+      "pos": "tamlama",
+      "uz": "bosiqlik va vazminlikka da’vat",
+      "ru": "призыв к сдержанности",
+      "exampleTr": "Sınır hattındaki son gelişmelerin ardından bölgesel kuruluş tüm taraflara acil itidal çağrısında bulundu.",
+      "exampleUz": "Chegara chizig‘idagi so‘nggi voqealardan so‘ng mintaqaviy tashkilot barcha tomonlarga shoshilinch bosiqlikka da’vat qildi.",
+      "exampleRu": "После недавних событий на линии границы региональная организация выступила со срочным призывом к сдержанности ко всем сторонам.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_073",
+      "lemma": "kınamak",
+      "pos": "fiil",
+      "uz": "qoralamoq, keskin mahkum etmoq",
+      "ru": "осуждать",
+      "exampleTr": "Diplomatik temsilcilik sivil altyapıyı hedef alan saldırıyı en güçlü ifadelerle kınadığını duyurdu.",
+      "exampleUz": "Diplomatik vakolatxona fuqarolik infratuzilmasini nishonga olgan hujumni eng keskin so‘zlar bilan qoralashini e’lon qildi.",
+      "exampleRu": "Дипломатическое представительство заявило о решительном осуждении удара по гражданской инфраструктуре.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_074",
+      "lemma": "endişeyle karşılamak",
+      "pos": "ifade",
+      "uz": "xavotir bilan qarshi olmoq",
+      "ru": "встретить с обеспокоенностью",
+      "exampleTr": "Hükûmet ticaret yollarındaki serbest seyrüseferi kısıtlayan yeni düzenlemeyi derin bir endişeyle karşıladığını bildirdi.",
+      "exampleUz": "Hukumat savdo yo‘llaridagi erkin qatnovni cheklovchi yangi tartibni chuqur xavotir bilan qarshi olganini ma’lum qildi.",
+      "exampleRu": "Правительство сообщило, что с глубокой обеспокоенностью встретило новое правило, ограничивающее свободу судоходства на торговых путях.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_075",
+      "lemma": "memnuniyetle karşılamak",
+      "pos": "ifade",
+      "uz": "mamnuniyat bilan qarshi olmoq",
+      "ru": "приветствовать, встретить с удовлетворением",
+      "exampleTr": "Bakanlık tarafların geçici ateşkesin uzatılması yönünde uzlaşmaya varmasını memnuniyetle karşıladığını açıkladı.",
+      "exampleUz": "Vazirlik tomonlarning vaqtinchalik sulhni uzaytirish borasida kelishuvga erishganini mamnuniyat bilan qarshi olganini ma’lum qildi.",
+      "exampleRu": "Министерство заявило, что приветствует достижение сторонами договорённости о продлении временного перемирия.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_076",
+      "lemma": "yakından takip etmek",
+      "pos": "ifade",
+      "uz": "diqqat bilan kuzatib bormoq",
+      "ru": "внимательно следить",
+      "exampleTr": "Sözcü komşu ülkedeki seçim sürecini ve bölgesel yansımalarını ilk günden bu yana yakından takip ettiklerini söyledi.",
+      "exampleUz": "Matbuot kotibi qo‘shni mamlakatdagi saylov jarayoni va uning mintaqaviy aks-sadolarini ilk kundan beri diqqat bilan kuzatib borayotganliklarini aytdi.",
+      "exampleRu": "Представитель заявил, что с первого дня внимательно следит за избирательным процессом в соседней стране и его региональными последствиями.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_077",
+      "lemma": "not etmek",
+      "pos": "fiil",
+      "uz": "qayd etib qo‘ymoq, e’tiborga olmoq",
+      "ru": "принять к сведению, зафиксировать",
+      "exampleTr": "Konuşmacı muhatabının son açıklamasındaki ton değişikliğini dikkatle not ettiklerini belirterek diplomatik bir mesaj verdi.",
+      "exampleUz": "Notiq hamkasbining so‘nggi bayonotidagi ohang o‘zgarishini diqqat bilan qayd etganliklarini aytib, diplomatik ishora berdi.",
+      "exampleRu": "Спикер подал дипломатический сигнал, отметив, что они внимательно приняли к сведению изменение тона в последнем заявлении партнёра.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_078",
+      "lemma": "geri çağırmak",
+      "pos": "fiil",
+      "uz": "(elchini maslahatlashuvga) chaqirib olmoq",
+      "ru": "отозвать (посла для консультаций)",
+      "exampleTr": "Diplomatik gerilimin artması üzerine başkent büyükelçisini istişarelerde bulunmak üzere geçici olarak geri çağırdı.",
+      "exampleUz": "Diplomatik keskinlik ortgach, poytaxt o‘z elchisini maslahatlashuvlar o‘tkazish uchun vaqtincha chaqirib oldi.",
+      "exampleRu": "На фоне роста дипломатической напряжённости столица временно отозвала своего посла для консультаций.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_079",
+      "lemma": "istenmeyen kişi",
+      "pos": "tamlama",
+      "uz": "istalmagan shaxs (persona non grata)",
+      "ru": "персона нон грата, нежелательное лицо",
+      "exampleTr": "Diplomatik statüye aykırı faaliyetlerde bulunduğu belirlenen görevli ev sahibi ülke tarafından istenmeyen kişi ilan edildi.",
+      "exampleUz": "Diplomatik maqomga zid faoliyat olib borgani aniqlangan xodim mezbon mamlakat tomonidan istalmagan shaxs deb e’lon qilindi.",
+      "exampleRu": "Сотрудник, уличённый в деятельности, несовместимой с дипломатическим статусом, был объявлен принимающей страной персоной нон грата.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_080",
+      "lemma": "veto etmek",
+      "pos": "fiil",
+      "uz": "veto qo‘ymoq, taqiq huquqidan foydalanmoq",
+      "ru": "наложить вето",
+      "exampleTr": "Daimî üyelerden birinin karar tasarısını veto etmesi üzerine konsey yeniden uzlaşma arayışına girdi.",
+      "exampleUz": "Doimiy a’zolardan biri qaror loyihasiga veto qo‘ygach, kengash yana murosa izlashga kirishdi.",
+      "exampleRu": "После того как один из постоянных членов наложил вето на проект резолюции, совет вновь приступил к поиску компромисса.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_081",
+      "lemma": "çekimser kalmak",
+      "pos": "ifade",
+      "uz": "ovoz berishda betaraf qolmoq",
+      "ru": "воздержаться (при голосовании)",
+      "exampleTr": "Tasarı metnindeki bazı ifadeleri dengesiz bulan beş heyet genel kurul oylamasında çekimser kaldı.",
+      "exampleUz": "Loyiha matnidagi ayrim iboralarni nomutanosib deb topgan beshta delegatsiya bosh assambleya ovoz berishida betaraf qoldi.",
+      "exampleRu": "Пять делегаций, посчитавших ряд формулировок проекта несбалансированными, воздержались при голосовании в Генеральной Ассамблее.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_082",
+      "lemma": "mutabakat zaptı",
+      "pos": "tamlama",
+      "uz": "anglashuv memorandumi",
+      "ru": "меморандум о взаимопонимании",
+      "exampleTr": "İki bakanlık arasında yükseköğretim diplomalarının karşılıklı tanınmasına yönelik kapsamlı bir mutabakat zaptı imzalandı.",
+      "exampleUz": "Ikki vazirlik o‘rtasida oliy ta’lim diplomlarini o‘zaro tan olishga qaratilgan keng qamrovli anglashuv memorandumi imzolandi.",
+      "exampleRu": "Между двумя министерствами был подписан всеобъемлющий меморандум о взаимопонимании по взаимному признанию дипломов о высшем образовании.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_32_083",
+      "lemma": "eylem birliği",
+      "pos": "tamlama",
+      "uz": "hamjihat harakat, yagona pozitsiya",
+      "ru": "единство действий, скоординированная позиция",
+      "exampleTr": "Zirve konuşmacıları iklim kaynaklı afetlerle mücadelede bölgesel devletlerin eylem birliği içinde hareket etmesinin şart olduğunu vurguladı.",
+      "exampleUz": "Sammit ma’ruzachilari iqlim ofatlariga qarshi kurashda mintaqa davlatlari hamjihat harakat qilishi shartligini ta’kidladilar.",
+      "exampleRu": "Участники саммита подчеркнули, что в борьбе с климатическими бедствиями государствам региона необходимо действовать в единстве.",
+      "topic": "Xalqaro munosabatlar va diplomatiya brifingini tinglash",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_32_1",
+      "front": "Maslahatgüzar",
+      "ipa": "[mas-la-hat-gü-ZA:R]",
+      "partOfSpeech": "isim",
+      "backUz": "Muvaqqat ishlar vakili (elchi bo‘lmaganda elchixonaga rahbarlik qiluvchi diplomat; «maslahatchi» emas!)",
+      "backRu": "Поверенный в делах (временный глава посольства; не путать с «советником»!)",
+      "example": "Dışişleri Bakanlığı, tek taraflı açıklamaların ardından komşu ülkenin maslahatgüzarını bakanlığa çağırdı.",
+      "exampleUz": "Tashqi ishlar vazirligi bir tomonlama bayonotlardan so‘ng qo‘shni mamlakatning muvaqqat ishlar vakilini vazirlikka chaqirtirdi.",
+      "exampleRu": "МИД вызвал поверенного в делах соседней страны после односторонних заявлений."
+    },
+    {
+      "id": "fc_tr_c1_32_2",
+      "front": "Mütekabiliyet",
+      "ipa": "[mü-te-ka:-bi-li-YET]",
+      "partOfSpeech": "isim",
+      "backUz": "O‘zaro teng munosabat (retsiproklik — diplomatiyada mutanosib javob choralari tamoyili)",
+      "backRu": "Взаимность (дипломатический принцип соразмерных ответных мер)",
+      "example": "Bakanlık, vize kısıtlamalarına karşı uluslararası hukukta yerleşik mütekabiliyet esasına göre adım atılacağını duyurdu.",
+      "exampleUz": "Vazirlik viza cheklovlariga javoban xalqaro huquqda qaror topgan o‘zaro teng munosabat tamoyili asosida chora ko‘rilishini e’lon qildi.",
+      "exampleRu": "Министерство объявило, что в ответ на визовые ограничения примет меры по принципу взаимности."
+    },
+    {
+      "id": "fc_tr_c1_32_3",
+      "front": "Diplomatik nota",
+      "ipa": "[dip-lo-ma-TİK no-ta]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Diplomatik nota (davlatlar o‘rtasidagi rasmiy yozma murojaat yoki e’tiroz hujjati)",
+      "backRu": "Дипломатическая нота (официальное письменное обращение или протест между государствами)",
+      "example": "Sınır ihlalinin tespit edilmesi üzerine ilgili büyükelçiliğe resmî bir diplomatik nota iletildi.",
+      "exampleUz": "Chegara buzilishi aniqlangach, tegishli elchixonaga rasmiy diplomatik nota topshirildi.",
+      "exampleRu": "После фиксации нарушения границы соответствующему посольству была вручена официальная дипломатическая нота."
+    },
+    {
+      "id": "fc_tr_c1_32_4",
+      "front": "Mutabakat zaptı",
+      "ipa": "[mu-ta:-ba-KAT zap-tı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Anglashuv memorandumi (siyosiy niyat va hamkorlik doirasi; majburiy `antlaşma` dan farq qiladi)",
+      "backRu": "Меморандум о взаимопонимании (рамки сотрудничества, в отличие от обязывающего договора)",
+      "example": "Zirve sonunda enerji güvenliği ve ticaret koridoru alanında kapsamlı bir mutabakat zaptı imzalandı.",
+      "exampleUz": "Sammit yakunida energetika xavfsizligi va savdo yo‘lagi sohasida keng qamrovli anglashuv memorandumi imzolandi.",
+      "exampleRu": "По итогам саммита был подписан всеобъемлющий меморандум о взаимопонимании в сфере энергетики и торговых коридоров."
+    },
+    {
+      "id": "fc_tr_c1_32_5",
+      "front": "Ara buluculuk",
+      "ipa": "[a-RA bu-lu-cu-luk]",
+      "partOfSpeech": "isim",
+      "backUz": "Vositachilik, mediatsiya (TDK imlosiga ko‘ra ajratib yoziladi!)",
+      "backRu": "Посредничество, медиация (по орфографии TDK пишется раздельно)",
+      "example": "Tarafsız bir ev sahibi ülkenin yürüttüğü ara buluculuk girişimi sayesinde ateşkes görüşmeleri yeniden başladı.",
+      "exampleUz": "Betaraf mezbon mamlakat olib borgan vositachilik tashabbusi tufayli sulh muzokaralari qayta boshlandi.",
+      "exampleRu": "Благодаря посреднической инициативе нейтральной принимающей страны возобновились переговоры о прекращении огня."
+    },
+    {
+      "id": "fc_tr_c1_32_6",
+      "front": "İtidal çağrısı",
+      "ipa": "[i:-ti-DA:L ça:-rı-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Bosiqlik va vazminlikka da’vat (`itidal` — adolat emas, vazminlik!)",
+      "backRu": "Призыв к сдержанности (не путать `itidal` со справедливостью)",
+      "example": "Bölgesel gerilimin kontrolden çıkmaması için uluslararası toplum tüm taraflara acil itidal çağrısı yaptı.",
+      "exampleUz": "Mintaqaviy keskinlik nazoratdan chiqib ketmasligi uchun xalqaro hamjamiyat barcha tomonlarni zudlik bilan vazminlikka chaqirdi.",
+      "exampleRu": "Чтобы региональная напряжённость не вышла из-под контроля, международное сообщество выступило с призывом к сдержанности."
+    },
+    {
+      "id": "fc_tr_c1_32_7",
+      "front": "Çekimser kalmak",
+      "ipa": "[çe-kim-SER kal-mak]",
+      "partOfSpeech": "ifade",
+      "backUz": "Ovoz berishda betaraf qolmoq (`*çekimser etmek` emas, doim `kalmak` bilan!)",
+      "backRu": "Воздержаться при голосовании (строго с глаголом `kalmak`)",
+      "example": "Güvenlik Konseyindeki oylamada üç geçici üye tasarıya doğrudan karşı çıkmak yerine çekimser kaldı.",
+      "exampleUz": "Xavfsizlik Kengashidagi ovoz berishda uchta muvaqqat a’zo loyihaga ochiq qarshi chiqish o‘rniga betaraf qoldi.",
+      "exampleRu": "На голосовании в Совете Безопасности три непостоянных члена воздержались вместо прямого голосования против."
+    },
+    {
+      "id": "fc_tr_c1_32_8",
+      "front": "Arka kapı diplomasisi",
+      "ipa": "[ar-KA ka-pı dip-lo-ma-si-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Parda orti diplomatiyasi (matbuotga oshkor qilinmaydigan maxfiy muzokaralar)",
+      "backRu": "Закулисная дипломатия (непубличные переговоры для снятия кризиса)",
+      "example": "Kameralar önünde sert demeçler verilse de arka kapı diplomasisi sayesinde insani yardım koridoru açılabildi.",
+      "exampleUz": "Kameralar oldida keskin bayonotlar berilsa-da, parda orti diplomatiyasi tufayli insonparvarlik yordami yo‘lagi ochila oldi.",
+      "exampleRu": "Несмотря на жёсткие заявления перед камерами, благодаря закулисной дипломатии удалось открыть гуманитарный коридор."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_32_m1",
+      "skillDomain": "listening",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Diplomatik Muhabir: Sayın Sözcü, kapalı oturumda bazı müttefiklerinizle derin görüş ayrılığı yaşandığı ve kayıt dışı kulislerde büyükelçinizin geri çağrılacağı konuşuluyor; bunu doğruluyor musunuz?",
+        "Basın Sözcüsü: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Matbuot kotibining diplomatik hedging, protokol aniqligi va vazmin ohangga 100% mos keluvchi eng to‘g‘ri rasmiy javobini tanlang:",
+      "textRu": "Выберите официальный ответ пресс-секретаря, на 100% соответствующий дипломатическому хеджированию и протокольной точности:",
+      "options": [
+        "Kapalı oturumların içeriği hakkında kayıt dışı iddiaları bu aşamada teyit yahut tekzip etmemiz doğru olmaz; ancak yapıcı diyaloğun sürdürülmesine ve bölgesel istikrar adına eylem birliğinin korunmasına yönelik kararlılığımızın tam olduğunu kayda geçirmek isterim.",
+        "Evet, içeride gerçekten çok sert kavga çıktı; büyükelçimizi yarın sabah geri çağırıyoruz ve bütün müttefiklerimizle ilişkileri derhâl kesiyoruz.",
+        "Ben sadece basın sözcüsüyüm, arka kapı diplomasisinden hiç haberim yok; isterseniz dışişleri maslahatgüzarımızla özel olarak dedikodu yapabilirsiniz.",
+        "Böyle saçma sorular sormamanızı rica ediyorum; mademki mutabakat zaptı bir askerî antlaşmadır, kimse çekimser edemez."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda yopiq majlis maxfiyligi saqlanadi, `teyit yahut tekzip etmemiz doğru olmaz` hedging qolipi ishlatiladi va `...sürdürülmesine ... korunmasına yönelik kararlılığımız` bilan vazmin ijobiy ramka chiziladi.",
+      "explanationRu": "В 1-м варианте соблюдена конфиденциальность закрытого заседания, использована классическая формула хеджирования и сдержанный номинализованный акцент на продолжении диалога.",
+      "explanations": [
+        "To‘g‘ri! Haqiqiy C1 rasmiy brifing uslubi, hedging va nominalizatsiya benuqson bajarilgan.",
+        "Hissiy, keskin va protokolsiz bayonot diplomatik til me’yorlariga mutlaqo zid.",
+        "«Dedikodu yapabilirsiniz» va `maslahatgüzar` ning noto‘g‘ri qo‘llanishi rasmiy registrni buzadi.",
+        "Qo‘pol ohang, `mutabakat zaptı` ni harbiy `antlaşma` bilan tenglashtirish va `*çekimser edemez` xatosi bor."
+      ]
+    },
+    {
+      "id": "q_tr_c1_32_m2",
+      "skillDomain": "listening",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Diplomatik brifingda ishlatiladigan to‘rtta atamani ularning aniq pragmatik va protokol ma’nosi bilan juftlang:",
+      "textRu": "Соотнесите четыре термина из дипломатических брифингов с их точным прагматическим и протокольным значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "endişeyle karşılamak",
+          "right": "Ochiq qoralashdan bir pog‘ona oldingi jiddiy ogohlantirish va xavotir signali"
+        },
+        {
+          "id": "p2",
+          "left": "kayıt dışı",
+          "right": "Matbuotda rasman iqtibos keltirilmaslik sharti bilan berilgan norasmiy ma’lumot"
+        },
+        {
+          "id": "p3",
+          "left": "istenmeyen kişi",
+          "right": "Mezbon davlat tomonidan mamlakatni tark etishi talab qilinadigan diplomatik maqom (persona non grata)"
+        },
+        {
+          "id": "p4",
+          "left": "onay belgesi",
+          "right": "Xalqaro shartnomaning parlament yoki vakolatli organ tomonidan ratifikatsiya qilinganini tasdiqlovchi hujjat"
+        }
+      ],
+      "explanation": "Har to‘rtala diplomatik atama brifing va xalqaro huquqdagi aniq funksiyasiga moslashtirildi.",
+      "explanationRu": "Все четыре дипломатических термина точно соотнесены с их ролью в брифингах и международном праве."
+    },
+    {
+      "id": "q_tr_c1_32_m3",
+      "skillDomain": "listening",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi diplomatik bayonotlardan qaysi biri ham terminologik aniqlik, ham TDK imlosi (SOMBAHÇEMİ, uzaytirish belgisi va ajratib yozish) jihatidan 100% benuqson tuzilgan?",
+      "textRu": "Какое из следующих дипломатических заявлений на 100% безупречно по терминологической точности и орфографии TDK?",
+      "options": [
+        "İmzacı devletler sonuç bildirgesinde egemenlik ve iç işlerine karışmama ilkelerini teyit etti; hâlbuki mutabakat zaptının resmî bir antlaşmaya dönüşmesi için ara buluculuk temaslarının sürmesi gerekiyor.",
+        "İmzacı devletler sonuç bildirgesinde egemenlik ve içişlerine karışmama ilkelerini teyit etti; halbuki mutabakat zaptının resmi bir anlaşmaya dönüşmesi için arabuluculuk temaslarının sürmesi gerekiyor.",
+        "Gözlemci devletler oylamada çekimser etti; oysa ki dış politika maslahatgüzarı güven mektubunu televizyon stüdyosunda sundu.",
+        "Ev sahibi ülke itidal çağrısı yerine ambargo not etti; madem ki büyükelçilik dokunulmazlığı kayıt içi bir yumuşama aracıdır."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda barcha TDK qoidalari (`iç işlerine karışmama`, `hâlbuki`, `resmî`, `ara buluculuk`) va xalqaro huquq tafovutlari (`mutabakat zaptı` → `antlaşma`) benuqson saqlangan.",
+      "explanationRu": "В 1-м варианте безупречно соблюдены нормы TDK (`iç işlerine karışmama`, `hâlbuki`, `resmî`, `ara buluculuk`) и юридическая точность (`mutabakat zaptı` → `antlaşma`).",
+      "explanations": [
+        "To‘g‘ri! Imlo ham, protokol-huquqiy mazmun ham C1 standartlariga to‘liq javob beradi.",
+        "`İçişlerine`, `halbuki`, `resmi` va `arabuluculuk` yozilishida TDK imlo talablari buzilgan.",
+        "`Çekimser etti` (`kaldı` bo‘lishi kerak), `oysa ki` (`oysaki` qo‘shib yoziladi) va `güven mektubu` studiyada emas, davlat rahbariga topshiriladi.",
+        "`Madem ki` (`mademki` qo‘shib yoziladi), shuningdek diplomatik atamalar mazmunan butunlay chalg‘itilgan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_32_reinf",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Tashqi ishlar vazirligi matbuot kotibi «Keskinlikni oshirmaslik uchun barcha tomonlarni vazminlikka chaqiramiz; dastlabki shartlarsiz vositachilik muloqotiga tayyormiz» fikrini C1 rasmiy turk tilida qanday ifodalaydi?",
+    "textRu": "Закрепление: как пресс-секретарь МИД сформулирует на официальном турецком уровня C1 мысль «Чтобы не обострять напряжённость, мы призываем все стороны к сдержанности; мы готовы к посредническому диалогу без предварительных условий»?",
+    "options": [
+      "Gerilimi tırmandırmaktan kaçınılması adına tüm taraflara itidal çağrısında bulunuyoruz; ön koşulsuz ara buluculuk diyaloğuna hazır olduğumuzu vurguluyoruz.",
+      "Gerilimi yumuşatmaktan kaçınılması adına tüm taraflara adalet çağrısında bulunuyoruz; ön koşullu arabuluculuk çekimserliğine hazırız.",
+      "Gerilimi kınamaktan kaçınılması adına tüm taraflara diplomatik nota çağrısında bulunuyoruz; kayıt dışı veto etmeye hazırız.",
+      "Gerilimi not etmekten kaçınılması adına tüm taraflara ambargo çağrısında bulunuyoruz; maslahatgüzar düzeyinde çekimser ediyoruz."
+    ],
+    "correctIndex": 0,
+    "explanation": "«Keskinlikni oshirmaslik» = `gerilimi tırmandırmaktan kaçınılması`, «vazminlikka chaqiriq» = `itidal çağrısında bulunmak`, «dastlabki shartlarsiz vositachilik» = `ön koşulsuz ara buluculuk`.",
+    "explanationRu": "«Не обострять напряжённость» = `gerilimi tırmandırmaktan kaçınılması`, «призыв к сдержанности» = `itidal çağrısında bulunmak`, «посредничество без предварительных условий» = `ön koşulsuz ara buluculuk`.",
+    "explanations": [
+      "To‘g‘ri! Barcha sohaviy atamalar, TDK imlosi va diplomatik uslub 100% aniq.",
+      "`Yumuşatmaktan kaçınmak` ma’noni teskarisiga buradi, `itidal` o‘rniga `adalet` yozilgan va `arabuluculuk` qo‘shib yozilgan.",
+      "`Diplomatik nota çağrısı` va `kayıt dışı veto` ma’no jihatidan mutlaqo mos emas.",
+      "`Ambargo çağrısı` vazminlikka zid, `*çekimser ediyoruz` esa grammatik xatodir."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "maslahatgüzar",
+      "turkishMeaningUz": "elchi bo‘lmaganda elchixonani vaqtincha boshqaruvchi diplomatik vakil (muvaqqat ishlar vakili)",
+      "turkishMeaningRu": "поверенный в делах (временный глава дипломатической миссии)",
+      "uzbekLookalike": "maslahatchi",
+      "uzbekMeaning": "konsultant, kengashchi (TR: danışman / müşavir)",
+      "exampleTr": "Büyükelçinin merkeze çağrılmasının ardından elçilik temaslarını maslahatgüzar yürüttü."
+    },
+    {
+      "turkish": "itidal",
+      "turkishMeaningUz": "vazminlik, bosiqlik, keskinlikka berilmaslik (mo‘tadillik)",
+      "turkishMeaningRu": "сдержанность, умеренность, хладнокровие",
+      "uzbekLookalike": "adolat",
+      "uzbekMeaning": "haqqoniylik, odillik (TR: adalet / hakkaniyet)",
+      "exampleTr": "Sınır hattındaki tırmanmanın ardından bölge ülkeleri taraflara itidal çağrısında bulundu."
+    },
+    {
+      "turkish": "diplomatik nota",
+      "turkishMeaningUz": "bir davlatning boshqa davlatga yo‘llaydigan rasmiy yozma diplomatik hujjati (ko‘pincha e’tiroz)",
+      "turkishMeaningRu": "официальная дипломатическая нота (межгосударственное письменное обращение или протест)",
+      "uzbekLookalike": "nota / qayd (not)",
+      "uzbekMeaning": "musiqa notasi yoki kundalik qayd (TR: not etmek = e’tiborga olish; nota vermek = diplomatik nota topshirish)",
+      "exampleTr": "Hava sahası ihlali nedeniyle ilgili ülkenin büyükelçiliğine resmî bir diplomatik nota verildi."
+    }
+  ],
+  "coversAuditGaps": [
+    "C1 international relations and diplomatic briefing listening comprehension: decoding veiled hedging formulas (memnuniyetle karşılamak, yakından takip etmek, not etmek, endişeyle karşılamak, teyit yahut tekzip etmemek), dense passive nominalizations, and multi-speaker news studio analysis",
+    "Diplomatic protocol, treaty law, and multilateral security terminology (maslahatgüzar vs büyükelçi, mutabakat zaptı vs antlaşma, mütekabiliyet, ara buluculuk, çekimser kalmak, arka kapı diplomasisi) with TDK orthography and Uzbek false-friend contrast"
+  ],
+  "culturalNoteUz": "Turkiya diplomatiya an’anasi («Hariciye geleneği») usmonli va jumhuriyat davridan meros qolgan nihoyatda nozik til madaniyatiga tayanadi. Matbuot brifinglarida keskin so‘zlar o‘rniga `itidal`, `mütekabiliyet`, `not etmek`, `endişeyle karşılamak` kabi vazmin iboralar orqali davlat pozitsiyasi aniq bildiriladi. Bundan tashqari, TDK imlo lug‘atida `ara buluculuk`, `iç işleri`, `ön koşul`, `kayıt dışı` kabi rasmiy birikmalarning ajratib yozilishini hamda `resmî`, `hâlbuki`, `hâlen` so‘zlaridagi uzaytirish belgisini saqlash yuqori darajadagi savodxonlik belgisi hisoblanadi.",
+  "culturalNoteRu": "Турецкая дипломатическая традиция («Hariciye geleneği») опирается на тонкую культуру сдержанного официального слова. На пресс-брифингах позиция государства выражается не резкими выпадами, а выверенными формулами вроде `itidal`, `mütekabiliyet`, `not etmek` и `endişeyle karşılamak`. Точное разграничение раздельного написания по TDK (`ara buluculuk`, `iç işleri`, `ön koşul`, `kayıt dışı`) и сохранение циркумфлекса (`resmî`, `hâlbuki`, `hâlen`) служат визитной карточкой грамотности уровня C1.",
+  "reviewStatus": "published"
+}

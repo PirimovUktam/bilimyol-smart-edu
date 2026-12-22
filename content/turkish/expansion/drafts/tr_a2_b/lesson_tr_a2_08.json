@@ -1,0 +1,1004 @@
+{
+  "id": "lesson_tr_a2_08",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "A2",
+  "estimatedMinutes": 22,
+  "episodeTitle": "8-qism · Turk xonadonida xotiralar va eshitilgan hikoyalar",
+  "title": "Ot kesimning o‘tgan zamoni (idi / -(y)dı) va eshitilgan shakli (imiş / -(y)mış)",
+  "titleRu": "Прошедшее время именного сказуемого (idi / -(y)dı) и пересказывательная форма (imiş / -(y)mış)",
+  "summary": "Ot va sifat kesimlarda o‘zingiz ko‘rgan o‘tgan holat (idi / -(y)dı), eshitilgan yoki kutilmaganda anglangan holat (imiş / -(y)mış), değil inkori, so‘roq shakli hamda zor/yaramaz kabi yalancı eş değerlar.",
+  "summaryRu": "Прошедшее очевидное время именного сказуемого (idi / -(y)dı), пересказывательная и неожиданная форма (imiş / -(y)mış), отрицание с değil, вопросы и ложные друзья zor/yaramaz.",
+  "canDoUz": "O‘tgan voqea, bolalik xotiralari va boshqalardan eshitgan holatlarni -(y)dı («edi») hamda -(y)mış («ekan / emish») qo‘shimchalari bilan aniq ajratib tasvirlay olaman.",
+  "canDoRu": "Могу описывать прошлые состояния из личного опыта с помощью -(y)dı и передавать услышанные сведения или неожиданные открытия с помощью -(y)mış.",
+  "sceneVisualId": "scene_turkish_home",
+  "sceneVisualAltUz": "Shinam turk xonadonida choy ustida eski oilaviy fotoalbomni tomosha qilayotgan do‘stlar.",
+  "sceneVisualAltRu": "Друзья в уютной турецкой гостиной пьют чай и рассматривают старые семейные фотоальбомы.",
+  "hookUz": "Tasavvur qiling: turk do‘stingizning uyida issiq choy ichib, eski oilaviy albomni varaqlayapsiz. O‘zingiz ko‘rgan kechagi kun («Dün hava serindi») bilan buvingizdan eshitgan yoshlik hikoyasi («Dedem gençken çok cesurmuş») turk tilida ikki xil qo‘shimcha bilan aytiladi!",
+  "hookRu": "Представьте: вы пьёте чай в турецком доме и листаете семейный альбом. То, что вы видели сами («Dün hava serindi»), и то, что слышали от родных («Dedem gençken çok cesurmuş»), в турецком оформляется двумя разными аффиксами!",
+  "dialogueAudioId": "audio_tr_a2_08",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Ahmet, dün akşam seni iki kez aradım ama telefonun hep meşguldü. Evde miydin?",
+      "uz": "Ahmet, kecha kechqurun senga ikki marta qo‘ng‘iroq qildim, lekin telefoning doim band edi. Uydamiding?",
+      "ru": "Ахмет, я вчера вечером звонила тебе дважды, но твой телефон всё время был занят. Ты был дома?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Kusura bakma Emel! Dün akşam evdeydim ama amcamla telefonda uzun uzun konuşuyorduk; sonra da ailemle eski fotoğraf albümlerine baktık, çok heyecanlıydım!",
+      "uz": "Aybga buyurma Emel! Kecha kechqurun uyda edim, lekin amakim bilan telefonda uzoq gaplashayotgan edik; keyin esa oilam bilan eski fotoalbomlarni ko‘rdik, juda hayajonli edim!",
+      "ru": "Извини, Эмель! Вчера вечером я был дома, но мы долго разговаривали по телефону с дядей; а потом с семьёй смотрели старые фотоальбомы, я был очень взволнован!"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Ne güzel! Fotoğraflarda senin çocukluğun da var mıydı? Çocukken nasıl bir çocuktun?",
+      "uz": "Qanday yaxshi! Suratlarda sening bolaliging ham bormidi? Bolaligingda qanday bola eding?",
+      "ru": "Как здорово! На фотографиях было и твоё детство? Каким ты был ребёнком?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Ben ilkokulda biraz utangaçtım ama annemin anlattığına göre kardeşim çok yaramazmış!",
+      "uz": "Men boshlang‘ich maktabda biroz uyatchan edim, lekin onamning aytishicha, ukam juda sho‘x bo‘lgan ekan!",
+      "ru": "В начальной школе я был немного застенчивым, а вот по рассказам мамы мой брат был очень озорным!"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Gerçekten mi? Peki şu siyah beyaz fotoğraftaki beyefendi kim? Deden mi?",
+      "uz": "Rostdanmi? Xo‘sh, anavi oq-qora suratdagi janob kim? Bobongmi?",
+      "ru": "Правда? А кто этот господин на чёрно-белой фотографии? Твой дедушка?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Evet, dedem! Gençken çok cesurmuş ve mahallede çok usta bir marangozmuş. Bu evin masaları ondan kalma.",
+      "uz": "Ha, bobom! Yoshligida juda jasur va mahallada juda mohir duradgor bo‘lgan ekan. Bu uyning stollari undan qolgan.",
+      "ru": "Да, мой дедушка! Говорят, в молодости он был очень смелым и искусным столяром в районе. Столы в этом доме остались от него."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Harikaymış! Eskiden bu mahalle de bugünkü kadar kalabalık mıydı?",
+      "uz": "Ajoyib ekan! Ilgari bu mahalla ham bugungidek gavjummidi?",
+      "ru": "Оказывается, чудесно! А раньше этот район тоже был таким же многолюдным, как сейчас?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Hayır, eskiden buralar hiç kalabalık değildi, oldukça sakin ve tenhaydı. Geçen yıl sahil bile daha rahattı.",
+      "uz": "Yo‘q, ilgari bu yerlar hech gavjum emas edi, ancha sokin va kimsasiz edi. O‘tgan yili sohil ham qulayroq edi.",
+      "ru": "Нет, раньше здесь совсем не было людно, было довольно тихо и безлюдно. В прошлом году даже набережная была спокойнее."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Duyduğuma göre üst kattaki yeni komşularınız da apartmandan çok memnunmuş, doğru mu?",
+      "uz": "Eshitishimcha, yuqori qavatdagi yangi qo‘shnilaringiz ham uydan juda mamnun ekan, to‘g‘rimi?",
+      "ru": "Как я слышала, ваши новые соседи сверху тоже очень довольны домом, это правда?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Evet, çok memnunlarmış! Geçen gün getirdikleri börek o kadar lezzetliymiş ki babam iki tabak yemiş.",
+      "uz": "Ha, juda mamnun emishlar! O‘tgan kuni olib chiqqan bo‘reklari shunchalik mazali bo‘libdiki, dadam ikki likopcha yebdi.",
+      "ru": "Да, они, говорят, очень довольны! Пирог, который они принесли на днях, оказался таким вкусным, что папа съел две тарелки."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a2_08_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Uydagi suhbatga ko‘ra Ahmet va uning ukasi bolaligida qanday bo‘lishgan, mahalla esa ilgari qanday edi?",
+    "textRu": "Какими в детстве были Ахмет и его брат и каким был их район раньше согласно диалогу?",
+    "options": [
+      "Ahmet juda sho‘x edi, ukasi esa uyatchan bo‘lgan ekan; mahalla doim gavjum edi",
+      "Ahmet boshlang‘ich maktabda biroz uyatchan edi, ukasi juda sho‘x bo‘lgan ekan; mahalla esa ilgari sokin va kimsasiz edi",
+      "Ikkalasi ham qo‘rqoq bola edi va ular boshqa shaharda yashashgan",
+      "Ahmet kecha uyda emas edi va bobosi o‘qituvchi bo‘lgan ekan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ahmet «Ben ilkokulda biraz utangaçtım ama annemin anlattığına göre kardeşim çok yaramazmış» va mahalla haqida «eskiden buralar hiç kalabalık değildi, oldukça sakin ve tenhaydı» deydi.",
+    "explanationRu": "Ахмет говорит, что сам был застенчивым («utangaçtım»), брат был озорным («yaramazmış»), а район раньше был тихим и безлюдным («sakin ve tenhaydı»).",
+    "explanations": [
+      "Bu yerda Ahmet va ukasining sifatlari almashtirib qo‘yilgan, mahalla esa gavjum emas edi.",
+      "To‘g‘ri! Ahmet uyatchan edi (utangaçtım), ukasi sho‘x bo‘lgan ekan (yaramazmış), mahalla esa kimsasiz va sokin edi (tenhaydı).",
+      "Dialogda qo‘rqoqlik yoki boshqa shaharda yashash haqida aytilmagan.",
+      "Ahmet kecha uyda edi («evdeydim») va bobosi mohir duradgor («marangozmuş») bo‘lgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Aniq o‘tgan holat · idi / -(y)dı",
+      "badgeRu": "Очевидное прошедшее · idi / -(y)dı",
+      "title": "O‘zingiz ko‘rgan holat: Ot/Sifat + -(y)dı / -(y)tı",
+      "titleRu": "Лично увиденное состояние: Имя + -(y)dı / -(y)tı",
+      "turkishText": "meşguldü · evdeydim · rahattı · kalabalıktı · utangaçtım",
+      "pronunciation": "[meş-GUL-dü · ev-DEY-dim · ra-HAT-tı · u-tan-GAÇ-tım]",
+      "uzExplanation": "O‘zingiz bilgan yoki guvohi bo‘lgan o‘tgan holat uchun «-(y)dı/-di/-du/-dü» qo‘shiladi. Unlidan keyin «y» keladi (evdeydim, harikaydı), «f, s, t, k, ç, ş, h, p» jarangsiz undoshlaridan keyin esa «d → t» bo‘ladi (boştu, rahattı, utangaçtım). Alohida «idi» (evde idim) shakli ham rasmiy uslubda uchraydi.",
+      "ruExplanation": "Для известных из личного опыта прошлых состояний добавляется «-(y)dı/-di/-du/-dü». После гласной вставляется «y» (evdeydim), после глухих «f, s, t, k, ç, ş, h, p» «d» переходит в «t» (boştu, rahattı)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Eshitilgan / kutilmagan · imiş / -(y)mış",
+      "badgeRu": "Пересказ и удивление · imiş / -(y)mış",
+      "title": "Eshitilgan yoki hozirgina anglangan holat: -(y)mış",
+      "titleRu": "Услышанное или только что замеченное: -(y)mış",
+      "turkishText": "cesurmuş · yaramazmış · doluymuş · lezzetliymiş · tuzluymuş",
+      "pronunciation": "[ce-SUR-muş · do-LUY-muş · lez-zet-LİY-miş · tuz-LUY-muş]",
+      "uzExplanation": "«-(y)mış/-miş/-muş/-müş» ikki asosiy vazifani bajaradi: 1) boshqalardan eshitgan ma’lumot («Duyduğuma göre dedem çok cesurmuş» — eshitishimcha bobom jasur bo‘lgan ekan); 2) hozirgina o‘zingiz kashf qilgan holat («Çorba biraz tuzluymuş!» — sho‘rva biroz sho‘r ekan!). Unlidan keyin albatta «y» qo‘yiladi.",
+      "ruExplanation": "«-(y)mış/-miş/-muş/-müş» передаёт: 1) сведения со слов других («dedem çok cesurmuş»); 2) только что сделанное открытие («Çorba biraz tuzluymuş!» — оказывается, суп солёный!). После гласной обязательна «y»."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Inkor va so‘roq · değil / mı",
+      "badgeRu": "Отрицание и вопрос · değil / mı",
+      "title": "değildi / değilmiş va mıydı? / mıymış?",
+      "titleRu": "değildi / değilmiş и mıydı? / mıymış?",
+      "turkishText": "Zor değildi · Evde değilmiş · Boş muydu? · Memnun muymuş?",
+      "pronunciation": "[zor de-YİL-di · ev-DE de-YİL-miş · BOŞ muy-du · mem-NUN muy-muş]",
+      "uzExplanation": "Inkorda «-(y)dı» va «-(y)mış» faqat «değil» so‘ziga ulanadi: değildim, değildi, değilmiş. So‘roqda esa «mı/mi/mu/mü» yuklamasiga «y» orqali birikadi: Evde miydin? (Uydamiding?), Otel dolu muydu? (Mehmonxona to‘lamidi?), Hava güzel miymiş? (Havo yaxshi ekanmi?).",
+      "ruExplanation": "В отрицании аффиксы крепятся к «değil» (değildi, değilmiş), а в вопросе — к частице «mı/mi/mu/mü» через «y»: Evde miydin?, Boş muydu?, Memnun muymuş?"
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Xotira va eshitish ishoralari",
+      "badgeRu": "Маркеры памяти и пересказа",
+      "title": "Qaysi so‘zlar -(y)dı va -(y)mış bilan keladi?",
+      "titleRu": "Слова-спутники -(y)dı и -(y)mış",
+      "turkishText": "eskiden · çocukken · gençken · duyduğuma göre · galiba · demek ki",
+      "pronunciation": "[es-ki-DEN · ço-CUK-ken · duy-du-ğu-MA gö-RE · GA-li-ba]",
+      "uzExplanation": "«dün, geçen yıl, eskiden, çocukken» bilan ko‘pincha shaxsiy xotira «-(y)dı» keladi («Çocukken köydeydik»). «duyduğuma göre» (eshitishimcha), «galiba» (shekilli) va «demek ki» (demak) iboralari esa odatda «-(y)mış» bilan qo‘llanadi («Demek ki kimse yokmuş»).",
+      "ruExplanation": "«dün, geçen yıl, eskiden, çocukken» часто сопровождают «-(y)dı», а «duyduğuma göre» (как я слышал), «galiba» (кажется) и «demek ki» (значит) естественно сочетаются с «-(y)mış»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "Unlidan keyin «y» harfini unutmang: harikaydı, doluymuş!",
+      "titleRu": "Не теряйте соединительную «y» после гласной: harikaydı, doluymuş!",
+      "turkishText": "Konser harikaydı.  |  Oteller doluymuş.  |  O saatte evde değilmiş.",
+      "pronunciation": "Unli + y + dı/mış  |  değil + di/miş",
+      "uzExplanation": "O‘zbek tilida «ajoyib edi», «to‘la ekan» deb alohida yozamiz. Turk tilida «idi/imiş» so‘zga qo‘shilib yozilganda, unli bilan tugagan ot va sifatlardan keyin «i» tovushi «y» ga aylanadi: harika + idi → harikaydı, dolu + imiş → doluymuş! «harikadı ❌» yoki «dolumuş ❌» deb yozish xato hisoblanadi.",
+      "ruExplanation": "При слитном написании «idi/imiş» после гласной начальная «i» превращается в «y»: harika + idi → harikaydı, dolu + imiş → doluymuş. Формы «harikadı» и «dolumuş» ошибочны.",
+      "wrongUzbekTransfer": "Dün konser çok harikadı, bütün oteller de dolumuş. (❌)",
+      "naturalTurkish": "Dün konser çok harikaydı, bütün oteller de doluymuş."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Mashhur tuzoq!",
+      "badgeRu": "Ложный друг · Самая частая ошибка!",
+      "title": "zor ≠ zo‘r (ajoyib) va yaramaz ≠ yaramas!",
+      "titleRu": "zor — трудный (НЕ «отличный»), yaramaz — озорной (НЕ «негодный»)",
+      "turkishText": "zor  |  kolay  |  harika  |  yaramaz",
+      "pronunciation": "[zor = qiyin · HA-ri-ka = ajoyib · ya-ra-MAZ = sho‘x]",
+      "uzExplanation": "O‘zbek talabalarning eng mashhur xatosi: turkcha «Sınav çok zordu!» gapi «Imtihon juda zo‘r edi!» emas, balki «Imtihon juda QIYIN edi!» degani. «Zo‘r / ajoyib» uchun «harika» yoki «süper» ishlating! Shuningdek, turkchada bolalarga nisbatan «yaramaz» haqorat emas, balki mehr bilan «sho‘x, to‘polonchi» ma’nosida aytiladi.",
+      "ruExplanation": "Классическая ловушка: турецкое «zor» означает «трудный», а не узбекское «zo‘r» (отличный = «harika»). А слово «yaramaz» про детей означает «озорной, шаловливый», а не оскорбительное «негодный».",
+      "wrongUzbekTransfer": "Dün akşamki yemek çok zordu, aşçıya teşekkür ettim! (❌)",
+      "naturalTurkish": "Dün akşamki yemek çok harikaydı; Türkçe sınavı ise hiç zor değildi."
+    }
+  ],
+  "grammarLab": {
+    "title": "Ot kesim o‘tgan zamon zanjiri: heyecan → heyecanlı → heyecanlıydı → heyecanlıydım",
+    "titleRu": "Цепочка прошедшего именного сказуемого: heyecan → heyecanlı → heyecanlıydı → heyecanlıydım",
+    "root": "heyecan",
+    "rootMeaningUz": "hayajon",
+    "rootMeaningRu": "волнение",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-lı",
+        "surfaceForm": "heyecanlı",
+        "triggerVowel": "a (kalın, düz)",
+        "ruleNoteUz": "Oxirgi unli qalin «a» bo‘lgani uchun sifat yasovchi «-lı» shaklida qo‘shiladi.",
+        "ruleNoteRu": "После твёрдой негубной «a» аффикс прилагательного принимает форму «-lı».",
+        "meaningUz": "hayajonli",
+        "meaningRu": "взволнованный"
+      },
+      {
+        "suffix": "-ydı",
+        "surfaceForm": "heyecanlıydı",
+        "triggerVowel": "ı (kalın, düz)",
+        "ruleNoteUz": "Unli «ı» dan keyin «y» bog‘lovchi undoshi va 4-yo‘nalishli uyg‘unlikda «-dı» ulanadi.",
+        "ruleNoteRu": "После гласной «ı» добавляется соединительная «y» и «-dı» по 4-сторонней гармонии.",
+        "meaningUz": "hayajonli edi",
+        "meaningRu": "был взволнован"
+      },
+      {
+        "suffix": "-m",
+        "surfaceForm": "heyecanlıydım",
+        "triggerVowel": "ı (kalın, düz)",
+        "ruleNoteUz": "O‘tgan zamon «-(y)dı» dan keyin 1-shaxs birlik uchun faqat «-m» qo‘shiladi.",
+        "ruleNoteRu": "После прошедшего «-(y)dı» для 1-го лица ед. ч. добавляется аффикс «-m».",
+        "meaningUz": "hayajonli edim",
+        "meaningRu": "я был взволнован"
+      }
+    ],
+    "challengePromptUz": "«Sho‘rvaning ta’mini tatib ko‘rdim, biroz sho‘r ekan!» gapida «tuzlu + imiş» qanday yoziladi?",
+    "challengePromptRu": "Как правильно соединить «tuzlu + imiş» во фразе «Я попробовал суп, оказывается, он немного солёный!»?",
+    "challengeStem": "Çorbanın tadına baktım, biraz ___! (tuzlu + imiş)",
+    "challengeOptions": [
+      "tuzlumuş",
+      "tuzluymuş",
+      "tuzluymış",
+      "tuzluydu"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«tuzlu» unli «u» (qalin, lablangan) bilan tugagani uchun «y» bog‘lovchisi va «-muş» qo‘shiladi: tuzluymuş.",
+    "explanationRu": "Слово «tuzlu» оканчивается на гласную «u» (твёрдая, губная), поэтому добавляется «y» + «-muş»: tuzluymuş."
+  },
+  "speaking": {
+    "scenario": "O‘tgan ta’til va bolalik xotiralarini -(y)dı va -(y)mış bilan hikoya qilish",
+    "scenarioRu": "Рассказ о прошлом отпуске и детских воспоминаниях с -(y)dı и -(y)mış",
+    "targetPhrase": "Çocukken biraz utangaçtım ama annemin anlattığına göre kardeşim çok yaramazmış.",
+    "pronunciationGuide": "[ço-CUK-ken Bİ-raz u-tan-GAÇ-tım · A-ma an-ne-MİN an-lat-tı-ğı-NA gö-RE kar-de-ŞİM çok ya-ra-MAZ-mış]",
+    "meaningUz": "Bolaligimda biroz uyatchan edim, lekin onamning aytishicha, ukam juda sho‘x bo‘lgan ekan.",
+    "meaningRu": "В детстве я был немного застенчивым, но, по рассказам мамы, мой брат был очень озорным.",
+    "roleplayPromptTr": "Geçen yılki tatilin nasıldı? Kaldığınız pansiyon rahat mıydı, yoksa sahil çok mu kalabalıktı?",
+    "roleplayPromptUz": "O‘tgan yilgi ta’tiling qanday o‘tdi? Qolgan pansionatingiz qulaymidi yoki sohil juda gavjummidi?",
+    "roleplayPromptRu": "Как прошёл твой отпуск в прошлом году? Пансион был удобным или побережье было слишком людным?",
+    "modelReplies": [
+      "Tatilim harikaydı! Kaldığımız pansiyon küçüktü ama odalar çok temiz ve rahattı, sahil de hiç kalabalık değildi.",
+      "Bizim tatilimiz güzeldi ama duyduğuma göre sonraki hafta Antalya'da hava berbatmış, bütün oteller de doluymuş."
+    ],
+    "tipsUz": [
+      "«-(y)dı» va «-(y)mış» ek-fiil qo‘shimchalari urg‘usizdir; urg‘u ulardan oldingi bo‘g‘inda qoladi: [ev-DEY-dim], [ce-SUR-muş].",
+      "Jarangsiz undoshdan keyin «t» ni aniq talaffuz qiling: [boş-tu], [ra-hat-tı], [ka-la-ba-lık-tı]."
+    ],
+    "tipsRu": [
+      "Аффиксы «-(y)dı» и «-(y)mış» безударны; ударение остаётся на слоге перед ними: [эв-ДЕЙ-дим], [дже-СУР-муш].",
+      "После глухих согласных чётко произносите «t»: [бош-ту], [ра-хат-ты], [ка-ла-ба-лык-ты]."
+    ]
+  },
+  "reading": {
+    "title": "Buvimning eski mahallasi va oilaviy xotiralar",
+    "titleRu": "Старый район бабушки и семейные воспоминания",
+    "passageTr": "Geçen pazar büyükannemi ziyaret ettim ve akşam yemeğinden sonra birlikte eski aile albümüne baktık. Ben çocukken yaz tatillerinde hep onun ahşap evindeydim. O yıllarda bu mahalle bugünkü kadar kalabalık değildi, sokaklar oldukça sakin ve tenhaydı. Ev küçüktü ama bahçesi çok geniş ve rahattı. Ben ilkokulda biraz korkak ve utangaçtım, karanlık odalara tek başıma giremezdim. Büyükannem gülerek kendi gençliğinden söz etti. Onun anlattığına göre büyükbabam gençken çok cesurmuş ve kasabada dürüst bir marangozmuş. İlk yıllarda maddi durumları iyi değilmiş, oldukça fakirmişler ama komşuluk ilişkileri harikaymış ve herkes hayatından memnunmuş. Albümün son sayfasındaki fotoğrafa bakınca çok şaşkındım: büyükannemin çocukluğunda evin karşısındaki büyük bina eskiden zengin bir tüccara aitmiş. Demek ki o eski konağın yüz yıllık bir hikâyesi varmış! Çaylarımızı içerken hem eski günleri andık hem de onun yaptığı böreklerin ne kadar lezzetli olduğunu bir kez daha fark ettim.",
+    "question": {
+      "id": "q_tr_a2_08_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Matnga ko‘ra hikoyachi bolaligida yozgi ta’tillarni qayerda o‘tkazar edi va o‘sha payt mahalla qanday edi?",
+      "textRu": "Где рассказчик проводил летние каникулы в детстве и каким тогда был район согласно тексту?",
+      "options": [
+        "Katta mehmonxonada o‘tkazar edi va mahalla juda gavjum edi",
+        "Buvisining yog‘och uyida bo‘lar edi, mahalla esa o‘sha yillarda gavjum emas, sokin va kimsasiz edi",
+        "Boshqa mamlakatda o‘tkazar edi, chunki havo juda yomon edi",
+        "Dengiz bo‘yidagi yangi kvartirada yashar edi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «Ben çocukken yaz tatillerinde hep onun ahşap evindeydim. O yıllarda bu mahalle bugünkü kadar kalabalık değildi, sokaklar oldukça sakin ve tenhaydı» deyilgan.",
+      "explanationRu": "В тексте написано, что летом он жил в деревянном доме бабушки, а район был тихим и безлюдным («sakin ve tenhaydı»).",
+      "explanations": [
+        "Matnda «bugünkü kadar kalabalık değildi» (bugungidek gavjum emas edi) deb aniq aytilgan.",
+        "To‘g‘ri! U buvisining yog‘och uyida bo‘lgan, ko‘chalar esa sokin va kimsasiz edi.",
+        "Matnda boshqa mamlakat yoki yomon ob-havo haqida gap yo‘q.",
+        "Gap yangi kvartira emas, keng bog‘li eski yog‘och uy haqida ketyapti."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a2_08_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Buvisining hikoyasiga ko‘ra bobosi yoshligida qanday inson bo‘lgan va dastlabki yillarda turmushi qanday kechgan?",
+        "textRu": "Каким был дедушка в молодости и как они жили в первые годы согласно рассказу бабушки?",
+        "options": [
+          "Juda boy savdogar bo‘lgan, lekin hayotidan norozi ekan",
+          "Juda jasur va halol duradgor bo‘lgan; avvaliga kambag‘al bo‘lishsa-da, qo‘shnichilik ajoyib bo‘lib hamma mamnun ekan",
+          "Juda uyatchan va qo‘rqoq o‘qituvchi bo‘lgan",
+          "Katta shaharga ko‘chib ketgan va qishloqqa qaytmagan"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «büyükbabam gençken çok cesurmuş ve dürüst bir marangozmuş... oldukça fakirmişler ama komşuluk ilişkileri harikaymış ve herkes hayatından memnunmuş» deyilgan.",
+        "explanationRu": "Дедушка был смелым и честным столяром; сначала они были небогаты, но соседские отношения были прекрасными, и все были довольны жизнью.",
+        "explanations": [
+          "Boy savdogar — bu uyning ro‘parasidagi eski qo‘rg‘onning sobiq egasi («zengin bir tüccara aitmiş»).",
+          "To‘g‘ri! Bobosi jasur duradgor bo‘lgan, dastlab kamtarona yashashgan bo‘lsa-da, qo‘shnichilik ajoyib bo‘lgan.",
+          "Uyatchan va qo‘rqoq bo‘lgan kishi — hikoyachining o‘zi bolaligida («Ben ilkokulda biraz korkak ve utangaçtım»).",
+          "Matnda katta shaharga ko‘chish haqida ma’lumot yo‘q."
+        ]
+      },
+      {
+        "id": "q_tr_a2_08_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matnda nega bobosi va ro‘paradagi eski qo‘rg‘on haqida «cesurmuş, aitmiş, varmış» shakllari ishlatilgan?",
+        "textRu": "Почему в тексте о дедушке и старинном особняке использованы формы «cesurmuş, aitmiş, varmış»?",
+        "options": [
+          "Chunki bu voqealar kelajakda sodir bo‘ladi",
+          "Chunki hikoyachi ularni o‘z ko‘zi bilan ko‘rmagan, buvisidan eshitib yangi bilib olgan",
+          "Chunki bu gaplar inkor ma’nosida aytilgan",
+          "Chunki turk tilida sifatlar bilan -(y)dı umuman ishlatilmaydi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hikoyachi o‘zi guvohi bo‘lgan bolaligini «-(y)dı» (evindeydim, utangaçtım) bilan, buvisidan eshitgan va endi bilgan o‘tmishni esa «-(y)mış» (cesurmuş, aitmiş, varmış) bilan ifodalaydi.",
+        "explanationRu": "Личные воспоминания переданы через «-(y)dı», а услышанные от бабушки и только что узнанные факты — через «-(y)mış».",
+        "explanations": [
+          "«-(y)mış» kelasi zamon emas, eshitilgan yoki yangi anglangan holat shaklidir.",
+          "To‘g‘ri! Boshqa kishidan eshitilgan va endi ma’lum bo‘lgan faktlar uchun ek-fiil «-(y)mış» tanlanadi.",
+          "«cesurmuş, aitmiş, varmış» — bular tasdiq shakllaridir.",
+          "Matnda sifatlar bilan «-(y)dı» ham ko‘p ishlatilgan (rahattı, utangaçtım, şaşkındım)."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a2_08_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni to‘g‘ri tartibda joylashtiring («Eshitishimcha, yangi qo‘shnilarimiz uydan juda mamnun ekan»):",
+      "textRu": "Расставьте слова в правильном порядке («Как я слышал, наши новые соседи очень довольны домом»):",
+      "orderedTokens": [
+        "Duyduğuma",
+        "göre",
+        "yeni",
+        "komşularımız",
+        "apartmandan",
+        "çok",
+        "memnunmuş"
+      ],
+      "acceptedAnswers": [
+        "Duyduğuma göre yeni komşularımız apartmandan çok memnunmuş",
+        "Duyduğuma göre yeni komşularımız apartmandan çok memnunmuş."
+      ],
+      "explanation": "Eshitish ishorasi (Duyduğuma göre) + ega (yeni komşularımız) + to‘ldiruvchi (apartmandan) + ravish (çok) + ot kesim (memnunmuş).",
+      "explanationRu": "Вводный оборот (Duyduğuma göre) + подлежащее (yeni komşularımız) + дополнение (apartmandan) + наречие (çok) + именное сказуемое (memnunmuş).",
+      "wrongFeedback": "«Duyduğuma göre» gap boshida, «çok memnunmuş» kesimi esa eng oxirida kelishi kerak.",
+      "wrongFeedbackRu": "«Duyduğuma göre» ставится в начале, а сказуемое «çok memnunmuş» — в самом конце."
+    },
+    "freePrompt": {
+      "id": "q_tr_a2_08_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 50,
+      "text": "Bolaligingiz yoki o‘tgan biror safaringiz haqida kamida 50 so‘zlik turkcha xotira yozing: kamida uchta o‘zingiz ko‘rgan o‘tgan holat (-(y)dı / değildi), kamida ikkita eshitilgan yoki kutilmaganda anglangan holat (-(y)mış / değilmiş) hamda «eskiden, çocukken, duyduğuma göre, galiba, demek ki» so‘zlaridan foydalaning.",
+      "textRu": "Напишите рассказ-воспоминание о детстве или прошлой поездке не короче 50 слов на турецком: используйте минимум 3 формы -(y)dı / değildi, минимум 2 формы -(y)mış / değilmiş и слова-маркеры (eskiden, çocukken, duyduğuma göre, galiba, demek ki).",
+      "contextSnippet": "Yordamchi qoliplar: Çocukken ... -dım/-tım. | Eskiden bu yer ... değildi, çok ... -ydı. | Duyduğuma göre ... -(y)mış. | Demek ki ...",
+      "sampleResponse": "Çocukken yaz tatillerinde hep dedemin köyündeydik. Eskiden o köy hiç kalabalık değildi, sokaklar çok sakin ve tenhaydı. İlkokulda biraz utangaçtım ama köyde arkadaşlarımla her zaman çok mutluydum. Geçen yıl tekrar oraya gittik ve kaldığımız küçük ev çok rahattı. Duyduğuma göre dedem gençken çok cesurmuş ve köyün en iyi marangozuymuş. Komşuların anlattığına göre büyükannemin yaptığı çorbalar da çok lezzetliymiş. Demek ki ailemizin o köyde ne kadar güzel anıları varmış!",
+      "rubricCriteria": [
+        {
+          "id": "a2_08_w_c1",
+          "labelUz": "Kamida 50 ta turkcha so‘z va izchil hikoya tuzilmasi mavjud",
+          "labelRu": "Минимум 50 турецких слов и связное повествование"
+        },
+        {
+          "id": "a2_08_w_c2",
+          "labelUz": "Kamida 3 ta aniq o‘tgan ot kesim (-(y)dı / -(y)tı / değildi) to‘g‘ri uyg‘unlikda ishlatilgan",
+          "labelRu": "Верно употреблены минимум 3 формы -(y)dı / -(y)tı / değildi с соблюдением гармонии"
+        },
+        {
+          "id": "a2_08_w_c3",
+          "labelUz": "Kamida 2 ta eshitilgan/kashfiyot ot kesimi (-(y)mış / değilmiş) va marker so‘zlar (duyduğuma göre, demek ki va b.) qo‘llangan",
+          "labelRu": "Верно употреблены минимум 2 формы -(y)mış и маркеры пересказа (duyduğuma göre, demek ki и др.)"
+        }
+      ],
+      "explanation": "Namuna matnda «köyündeydik, değildi, tenhaydı, utangaçtım, mutluydum, rahattı» (shaxsiy tajriba) va «cesurmuş, marangozuymuş, lezzetliymiş, varmış» (eshitilgan/anglangan) shakllari tabiiy ajratib qo‘llangan.",
+      "explanationRu": "В образце чётко разграничены личный опыт (-(y)dı) и пересказ/открытие (-(y)mış) с верной гармонией и соединительной «y»."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a2_08_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Kecha konsert juda ajoyib edi, lekin zal hech bo‘sh emas edi» gapida ikkita ek-fiil xatosi qildi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик допустил две ошибки в формах ek-fiil во фразе «Вчера концерт был прекрасным, но зал совсем не был пустым». Выберите правильный вариант:",
+      "sentenceWithError": "Dün konser çok harikadı ama salon hiç boşdu değil.",
+      "options": [
+        "Dün konser çok harikaydı ama salon hiç boş değildi.",
+        "Dün konser çok harikadı ama salon hiç boş değildi.",
+        "Dün konser çok harikaydı ama salon hiç boştu değil.",
+        "Dün konser çok harikaydi ama salon hiç boş değıldi."
+      ],
+      "correctIndex": 0,
+      "explanation": "«harika» unli bilan tugagani uchun «y» bog‘lovchisi shart («harikaydı»), inkorda esa «-di» faqat «değil» ga ulanadi («boş değildi»).",
+      "explanationRu": "После гласной в «harika» обязательна «y» («harikaydı»), а при отрицании «-di» крепится к «değil» («boş değildi»).",
+      "explanations": [
+        "To‘g‘ri! «harikaydı» (unli + y + dı) va «boş değildi» (değil + di) mukammal to‘g‘ri.",
+        "«harika» unli bilan tugaydi: «harikadı» emas, «harikaydı» bo‘lishi kerak.",
+        "Inkor gapda «-tu» asosiy sifatga qo‘shilmaydi: «boş değildi» to‘g‘ri.",
+        "«harika» qalin «a» bilan tugaydi (-ydı), «değil» esa nuqtali «i» bilan yoziladi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a2_08_001",
+      "lemma": "eskiden",
+      "pos": "zarf",
+      "uz": "ilgari / avvallari",
+      "ru": "раньше, в прежние времена",
+      "exampleTr": "Eskiden bu mahalle çok sakindi, şimdi ise her yerde yeni kafeler var.",
+      "exampleUz": "Ilgari bu mahalla juda sokin edi, hozir esa hamma joyda yangi kafelar bor.",
+      "exampleRu": "Раньше этот район был очень тихим, а теперь повсюду новые кафе.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_002",
+      "lemma": "dün",
+      "pos": "zarf",
+      "uz": "kecha",
+      "ru": "вчера",
+      "exampleTr": "Dün akşam hava oldukça serindi, bu yüzden bahçede fazla oturmadık.",
+      "exampleUz": "Kecha kechqurun havo ancha salqin edi, shuning uchun bog‘da ko‘p o‘tirmadik.",
+      "exampleRu": "Вчера вечером было довольно прохладно, поэтому мы недолго сидели в саду.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_003",
+      "lemma": "geçen yıl",
+      "pos": "zarf",
+      "uz": "o‘tgan yili",
+      "ru": "в прошлом году",
+      "exampleTr": "Geçen yıl İzmir'de küçük bir şirkette stajyerdim.",
+      "exampleUz": "O‘tgan yili Izmirdagi kichik bir kompaniyada amaliyotchi edim.",
+      "exampleRu": "В прошлом году я был стажёром в небольшой компании в Измире.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_004",
+      "lemma": "çocukken",
+      "pos": "zarf",
+      "uz": "bolalikda / bolaligimda",
+      "ru": "в детстве",
+      "exampleTr": "Çocukken yaz tatillerinde hep dedemin köyündeydik.",
+      "exampleUz": "Bolaligimizda yozgi ta’tillarda doim bobomning qishlog‘ida bo‘lardik.",
+      "exampleRu": "В детстве на летних каникулах мы всегда были в деревне у дедушки.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_005",
+      "lemma": "gençken",
+      "pos": "zarf",
+      "uz": "yoshligida",
+      "ru": "в молодости",
+      "exampleTr": "Dedem gençken çok iyi bir marangozmuş, hâlâ yaptığı masalar duruyor.",
+      "exampleUz": "Bobom yoshligida juda zo‘r duradgor bo‘lgan ekan, u yasagan stollar hanuzgacha turibdi.",
+      "exampleRu": "Говорят, дедушка в молодости был отличным столяром, сделанные им столы до сих пор целы.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_006",
+      "lemma": "meşgul",
+      "pos": "sıfat",
+      "uz": "band",
+      "ru": "занятой, занят",
+      "exampleTr": "Sabah seni aradım ama telefonun hep meşguldü.",
+      "exampleUz": "Ertalab senga qo‘ng‘iroq qildim, lekin telefoning doim band edi.",
+      "exampleRu": "Утром я тебе звонил, но твой телефон всё время был занят.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_007",
+      "lemma": "boş",
+      "pos": "sıfat",
+      "uz": "bo‘sh",
+      "ru": "пустой, свободный",
+      "exampleTr": "Salona girdiğimizde ön sıralar tamamen boştu.",
+      "exampleUz": "Zalga kirganimizda oldingi qatorlar butunlay bo‘sh edi.",
+      "exampleRu": "Когда мы вошли в зал, передние ряды были совершенно пустыми.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_008",
+      "lemma": "dolu",
+      "pos": "sıfat",
+      "uz": "to‘la / band",
+      "ru": "полный, занятый",
+      "exampleTr": "Duyduğuma göre geçen hafta sahildeki bütün oteller doluymuş.",
+      "exampleUz": "Eshitishimcha, o‘tgan hafta sohildagi barcha mehmonxonalar to‘la bo‘lgan ekan.",
+      "exampleRu": "Как я слышал, на прошлой неделе все отели на побережье были заполнены.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_009",
+      "lemma": "kalabalık",
+      "pos": "sıfat",
+      "uz": "gavjum / odam ko‘p",
+      "ru": "многолюдный, людный",
+      "exampleTr": "Pazar günü Kapalıçarşı çok kalabalıktı, yürümekte zorlandık.",
+      "exampleUz": "Yakshanba kuni Kapalicharshi juda gavjum edi, yurishga qiynaldik.",
+      "exampleRu": "В воскресенье на Гранд-базаре было очень людно, нам было трудно идти.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_010",
+      "lemma": "tenha",
+      "pos": "sıfat",
+      "uz": "kimsasiz / tinch (odam siyrak)",
+      "ru": "безлюдный, пустынный",
+      "exampleTr": "Kış mevsiminde bu küçük sahil kasabası oldukça tenhaymış.",
+      "exampleUz": "Qish faslida bu kichik sohil shaharchasi ancha kimsasiz bo‘lar ekan.",
+      "exampleRu": "Зимой этот небольшой прибрежный городок, оказывается, довольно безлюден.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_011",
+      "lemma": "kolay",
+      "pos": "sıfat",
+      "uz": "oson",
+      "ru": "лёгкий, простой",
+      "exampleTr": "Türkçe sınavı beklediğim kadar zor değildi, sorular gayet kolaydı.",
+      "exampleUz": "Turk tili imtihoni men kutganchalik qiyin emas edi, savollar ancha oson edi.",
+      "exampleRu": "Экзамен по турецкому был не таким трудным, как я ожидал, вопросы были довольно лёгкими.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_012",
+      "lemma": "zor",
+      "pos": "sıfat",
+      "uz": "qiyin / og‘ir",
+      "ru": "трудный, сложный",
+      "exampleTr": "İlk başta yeni bir şehre alışmak onun için biraz zormuş.",
+      "exampleUz": "Dastlab yangi shaharga ko‘nikish uning uchun biroz qiyin bo‘lgan ekan.",
+      "exampleRu": "Поначалу привыкнуть к новому городу ему, как говорят, было немного трудно.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_013",
+      "lemma": "harika",
+      "pos": "sıfat",
+      "uz": "ajoyib / zo‘r",
+      "ru": "прекрасный, замечательный",
+      "exampleTr": "Dün akşamki konser gerçekten harikaydı, herkes ayakta alkışladı.",
+      "exampleUz": "Kecha kechqurungi konsert haqiqatan ham ajoyib edi, hamma tik turib qarsak chaldi.",
+      "exampleRu": "Вчерашний вечерний концерт был действительно прекрасным, все аплодировали стоя.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_014",
+      "lemma": "berbat",
+      "pos": "sıfat",
+      "uz": "juda yomon / rasvo",
+      "ru": "ужасный, отвратительный",
+      "exampleTr": "Geçen hafta Antalya'da hava berbatmış, üç gün boyunca fırtına varmış.",
+      "exampleUz": "O‘tgan hafta Antaliyada ob-havo juda yomon bo‘lgan ekan, uch kun davomida bo‘ron bo‘libdi.",
+      "exampleRu": "Говорят, на прошлой неделе в Анталье погода была ужасной, три дня бушевал шторм.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_015",
+      "lemma": "lezzetli",
+      "pos": "sıfat",
+      "uz": "mazali / lazzatli",
+      "ru": "вкусный",
+      "exampleTr": "Annemin yaptığı mantı o kadar lezzetliymiş ki misafirler ikinci tabağı istemiş.",
+      "exampleUz": "Onam pishirgan manti shunchalik mazali bo‘libdiki, mehmonlar ikkinchi likopchani so‘rashibdi.",
+      "exampleRu": "Манты, которые приготовила мама, оказались такими вкусными, что гости попросили добавки.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_016",
+      "lemma": "tuzlu",
+      "pos": "sıfat",
+      "uz": "sho‘r",
+      "ru": "солёный",
+      "exampleTr": "Çorbanın tadına baktım, biraz tuzluymuş; hemen azıcık sıcak su ekledim.",
+      "exampleUz": "Sho‘rvaning ta’mini tatib ko‘rdim, biroz sho‘r ekan, darhol ozgina issiq suv qo‘shdim.",
+      "exampleRu": "Я попробовал суп, он оказался немного солёным, и я сразу добавил чуть-чуть горячей воды.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_017",
+      "lemma": "rahat",
+      "pos": "sıfat",
+      "uz": "qulay / xotirjam",
+      "ru": "удобный, комфортный, спокойный",
+      "exampleTr": "Kaldığımız pansiyon küçüktü ama odalar çok temiz ve rahattı.",
+      "exampleUz": "Biz qolgan pansionat kichkina edi, lekin xonalar juda toza va qulay edi.",
+      "exampleRu": "Пансион, в котором мы остановились, был маленьким, но комнаты были очень чистыми и удобными.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_018",
+      "lemma": "memnun",
+      "pos": "sıfat",
+      "uz": "mamnun / rozi",
+      "ru": "довольный",
+      "exampleTr": "Yeni komşularımız apartmandan çok memnunmuş, hiç şikâyetleri yokmuş.",
+      "exampleUz": "Yangi qo‘shnilarimiz uydan juda mamnun ekan, hech qanday shikoyatlari yo‘q emish.",
+      "exampleRu": "Новые соседи, говорят, очень довольны домом, никаких жалоб у них нет.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_019",
+      "lemma": "şaşkın",
+      "pos": "sıfat",
+      "uz": "hayron / taajjublangan",
+      "ru": "удивлённый, растерянный",
+      "exampleTr": "Sürpriz partiyi görünce Kerem çok şaşkındı, birkaç saniye konuşamadı.",
+      "exampleUz": "Syurpriz ziyofatni ko‘rgach, Kerem juda hayron edi, bir necha soniya gapira olmadi.",
+      "exampleRu": "Увидев вечеринку-сюрприз, Керем был очень удивлён и несколько секунд не мог говорить.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_020",
+      "lemma": "kızgın",
+      "pos": "sıfat",
+      "uz": "jahldor / xafa / ranjigan",
+      "ru": "сердитый, злой",
+      "exampleTr": "Bana kızgın değildi ama geç kaldığım için biraz üzgündü.",
+      "exampleUz": "U mendan g‘azablangan emas edi, lekin kechikkanim uchun biroz xafa edi.",
+      "exampleRu": "Он не злился на меня, но был немного огорчён из-за моего опоздания.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_021",
+      "lemma": "heyecanlı",
+      "pos": "sıfat",
+      "uz": "hayajonli",
+      "ru": "взволнованный, волнительный",
+      "exampleTr": "İlk iş görüşmemden önce çok heyecanlıydım ama görüşme güzel geçti.",
+      "exampleUz": "Birinchi ish suhbatimdan oldin juda hayajonli edim, lekin suhbat yaxshi o‘tdi.",
+      "exampleRu": "Перед первым собеседованием я был очень взволнован, но встреча прошла хорошо.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_022",
+      "lemma": "korkak",
+      "pos": "sıfat",
+      "uz": "qo‘rqoq",
+      "ru": "трусливый, пугливый",
+      "exampleTr": "Küçükken karanlıktan korkan biraz korkak bir çocuktum.",
+      "exampleUz": "Kichkinaligimda qorong‘ilikdan qo‘rqadigan biroz qo‘rqoq bola edim.",
+      "exampleRu": "В детстве я был немного пугливым ребёнком, который боялся темноты.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_023",
+      "lemma": "cesur",
+      "pos": "sıfat",
+      "uz": "jasur / qo‘rqmas",
+      "ru": "смелый, храбрый",
+      "exampleTr": "Büyükannem gençliğinde çok cesurmuş, tek başına uzak şehirlere seyahat edermiş.",
+      "exampleUz": "Buvim yoshligida juda jasur bo‘lgan ekan, yolg‘iz o‘zi uzoq shaharlarga sayohat qilar emish.",
+      "exampleRu": "Бабушка в молодости, говорят, была очень смелой и одна путешествовала в далёкие города.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_024",
+      "lemma": "yaramaz",
+      "pos": "sıfat",
+      "uz": "sho‘x / to‘polonchi",
+      "ru": "шаловливый, озорной",
+      "exampleTr": "Annemin anlattığına göre kardeşim ilkokulda çok yaramazmış.",
+      "exampleUz": "Onamning aytishicha, ukam boshlang‘ich maktabda juda sho‘x bo‘lgan ekan.",
+      "exampleRu": "По рассказам мамы, мой брат в начальной школе был очень озорным.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_025",
+      "lemma": "utangaç",
+      "pos": "sıfat",
+      "uz": "uyatchan / tortinchoq",
+      "ru": "застенчивый, стеснительный",
+      "exampleTr": "Lisede oldukça utangaçtım, sınıfın önünde konuşmakta zorlanırdım.",
+      "exampleUz": "Litseyda ancha uyatchan edim, sinf oldida gapirishga qiynalardim.",
+      "exampleRu": "В лицее я был довольно застенчивым и с трудом выступал перед классом.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_026",
+      "lemma": "zengin",
+      "pos": "sıfat",
+      "uz": "boy / badavlat",
+      "ru": "богатый",
+      "exampleTr": "Bu eski konak eskiden çok zengin bir tüccara aitmiş.",
+      "exampleUz": "Bu qadimiy qo‘rg‘on ilgari juda boy bir savdogarga tegishli bo‘lgan ekan.",
+      "exampleRu": "Этот старинный особняк раньше, говорят, принадлежал очень богатому купцу.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_027",
+      "lemma": "fakir",
+      "pos": "sıfat",
+      "uz": "kambag‘al / nochor",
+      "ru": "бедный",
+      "exampleTr": "Masaldaki delikanlı fakirmiş ama herkes ona dürüstlüğü için güveniyormuş.",
+      "exampleUz": "Ertakdagi yosh yigit kambag‘al ekan, lekin hamma unga halolligi uchun ishonar emish.",
+      "exampleRu": "Юноша из сказки был бедным, но все доверяли ему за его честность.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_028",
+      "lemma": "duyduğuma göre",
+      "pos": "ifade",
+      "uz": "eshitishimcha / eshitishimga qaraganda",
+      "ru": "как я слышал, по слухам",
+      "exampleTr": "Duyduğuma göre yeni Türkçe öğretmenimiz çok sabırlı ve neşeliymiş.",
+      "exampleUz": "Eshitishimcha, yangi turk tili o‘qituvchimiz juda sabrli va quvnoq ekan.",
+      "exampleRu": "Как я слышал, наш новый преподаватель турецкого очень терпеливый и весёлый.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_029",
+      "lemma": "galiba",
+      "pos": "zarf",
+      "uz": "chamasi / shekilli / menimcha",
+      "ru": "кажется, по-видимому",
+      "exampleTr": "Kapıyı kimse açmadı, galiba onlar o saatte evde değilmiş.",
+      "exampleUz": "Eshikni hech kim ochmadi, chamasi ular o‘sha paytda uyda bo‘lmagan ekan.",
+      "exampleRu": "Дверь никто не открыл, кажется, их в тот час не было дома.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_08_030",
+      "lemma": "demek ki",
+      "pos": "bağlaç",
+      "uz": "demak / shunday ekan",
+      "ru": "значит, следовательно",
+      "exampleTr": "Ofisin ışıkları tamamen kapalıydı, demek ki o saatte içeride kimse yokmuş.",
+      "exampleUz": "Ofisning chiroqlari butunlay o‘chiq edi, demak o‘sha paytda ichkarida hech kim bo‘lmagan ekan.",
+      "exampleRu": "Свет в офисе был полностью выключен, значит, в тот час внутри никого не было.",
+      "topic": "Ot kesimning o‘tgan va eshitilgan zamoni",
+      "cefrLevel": "A2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a2_08_1",
+      "front": "Eskiden",
+      "ipa": "[es-ki-DEN]",
+      "partOfSpeech": "zarf",
+      "backUz": "Ilgari / avvallari",
+      "backRu": "Раньше, в прежние времена",
+      "example": "Eskiden bu mahalle çok sakin ve tenhaydı.",
+      "exampleUz": "Ilgari bu mahalla juda sokin va kimsasiz edi.",
+      "exampleRu": "Раньше этот район был очень тихим и безлюдным."
+    },
+    {
+      "id": "fc_tr_a2_08_2",
+      "front": "Çocukken",
+      "ipa": "[ço-CUK-ken]",
+      "partOfSpeech": "zarf",
+      "backUz": "Bolalikda / bolaligimda",
+      "backRu": "В детстве",
+      "example": "Çocukken yaz tatillerinde hep dedemin köyündeydik.",
+      "exampleUz": "Bolaligimizda yozgi ta’tillarda doim bobomning qishlog‘ida bo‘lardik.",
+      "exampleRu": "В детстве на летних каникулах мы всегда были в деревне у дедушки."
+    },
+    {
+      "id": "fc_tr_a2_08_3",
+      "front": "Meşgul",
+      "ipa": "[meş-GUL]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Band",
+      "backRu": "Занятой, занят",
+      "example": "Dün akşam telefonun hep meşguldü.",
+      "exampleUz": "Kecha kechqurun telefoning doim band edi.",
+      "exampleRu": "Вчера вечером твой телефон всё время был занят."
+    },
+    {
+      "id": "fc_tr_a2_08_4",
+      "front": "Kalabalık",
+      "ipa": "[ka-la-ba-LIK]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Gavjum / odam ko‘p",
+      "backRu": "Многолюдный, людный",
+      "example": "Pazar günü Kapalıçarşı çok kalabalıktı.",
+      "exampleUz": "Yakshanba kuni Kapalicharshi juda gavjum edi.",
+      "exampleRu": "В воскресенье на Гранд-базаре было очень людно."
+    },
+    {
+      "id": "fc_tr_a2_08_5",
+      "front": "Tenha",
+      "ipa": "[ten-HA]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Kimsasiz / odam siyrak",
+      "backRu": "Безлюдный, тихий",
+      "example": "Kış mevsiminde bu sahil kasabası oldukça tenhaymış.",
+      "exampleUz": "Qish faslida bu sohil shaharchasi ancha kimsasiz bo‘lar ekan.",
+      "exampleRu": "Зимой этот прибрежный городок, оказывается, довольно безлюден."
+    },
+    {
+      "id": "fc_tr_a2_08_6",
+      "front": "Zor",
+      "ipa": "[zor]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Qiyin / og‘ir («zo‘r/ajoyib» emas!)",
+      "backRu": "Трудный, сложный (не путать с узб. zo‘r)",
+      "example": "Türkçe sınavı beklediğim kadar zor değildi.",
+      "exampleUz": "Turk tili imtihoni men kutganchalik qiyin emas edi.",
+      "exampleRu": "Экзамен по турецкому был не таким сложным, как я ожидал."
+    },
+    {
+      "id": "fc_tr_a2_08_7",
+      "front": "Yaramaz",
+      "ipa": "[ya-ra-MAZ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Sho‘x / to‘polonchi (bolalar uchun)",
+      "backRu": "Шаловливый, озорной (о детях)",
+      "example": "Annemin anlattığına göre kardeşim küçükken çok yaramazmış.",
+      "exampleUz": "Onamning aytishicha, ukam kichkinaligida juda sho‘x bo‘lgan ekan.",
+      "exampleRu": "По словам мамы, мой брат в детстве был очень озорным."
+    },
+    {
+      "id": "fc_tr_a2_08_8",
+      "front": "Duyduğuma göre",
+      "ipa": "[duy-du-ğu-MA gö-RE]",
+      "partOfSpeech": "ifade",
+      "backUz": "Eshitishimcha / eshitishimga qaraganda",
+      "backRu": "Как я слышал, по слухам",
+      "example": "Duyduğuma göre yeni öğretmenimiz çok sabırlı ve neşeliymiş.",
+      "exampleUz": "Eshitishimcha, yangi o‘qituvchimiz juda sabrli va quvnoq ekan.",
+      "exampleRu": "Как я слышал, наш новый учитель очень терпеливый и весёлый."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a2_08_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emel: Geçen hafta Antalya'da hava nasıldı? Sen orada mıydın?",
+        "Ahmet: ___"
+      ],
+      "difficulty": "medium",
+      "text": "O‘zingiz ko‘rmagan, faqat eshitgan ob-havo haqida -(y)dı va -(y)mış ni to‘g‘ri ajratib javob beruvchi jumlani tanlang:",
+      "textRu": "Выберите реплику, верно разграничивающую личный факт (-(y)dı) и услышанные сведения о погоде (-(y)mış):",
+      "options": [
+        "Hayır, orada değilmişim ama hava çok berbattı.",
+        "Hayır, orada değildim; duyduğuma göre geçen hafta hava berbatmış, üç gün fırtına varmış.",
+        "Hayır, orada değilim; duyduğuma göre geçen hafta hava berbatdı.",
+        "Evet, orada değilmiş; galiba ben çok şaşkınmışım."
+      ],
+      "correctIndex": 1,
+      "explanation": "O‘zingiz u yerda bo‘lmaganingiz aniq fakt («orada değildim»), eshitgan ob-havo esa «duyduğuma göre... berbatmış, varmış» bilan aytiladi.",
+      "explanationRu": "Собственное отсутствие — известный факт («orada değildim»), а услышанное о погоде передаётся через «-(y)mış» («berbatmış, varmış»).",
+      "explanations": [
+        "O‘zingiz qayerda bo‘lganingizni bilasiz («değildim»), eshitgan ob-havo esa «berbatmış» bo‘lishi kerak.",
+        "To‘g‘ri! «orada değildim» (aniq o‘tgan) + «duyduğuma göre... berbatmış, varmış» (eshitilgan).",
+        "O‘tgan hafta uchun «değildim» kerak, «berbat» bilan esa «duyduğuma göre» dan keyin «berbatmış» ishlatiladi (va «berbatdı» jarangsizlashishni ham buzadi).",
+        "«Evet» va «değilmiş» bir-biriga zid hamda shaxs moslashmagan."
+      ]
+    },
+    {
+      "id": "q_tr_a2_08_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Darsdagi sifat va bog‘lovchilarni aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте прилагательные и вводные слова урока с их точным значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "kalabalık",
+          "right": "gavjum / odam ko‘p"
+        },
+        {
+          "id": "p2",
+          "left": "tenha",
+          "right": "kimsasiz / tinch"
+        },
+        {
+          "id": "p3",
+          "left": "şaşkın",
+          "right": "hayron / taajjublangan"
+        },
+        {
+          "id": "p4",
+          "left": "demek ki",
+          "right": "demak / shunday ekan"
+        }
+      ],
+      "explanation": "kalabalık = gavjum, tenha = kimsasiz/odam siyrak, şaşkın = hayron, demek ki = demak/shunday ekan.",
+      "explanationRu": "kalabalık — многолюдный, tenha — безлюдный, şaşkın — удивлённый, demek ki — значит."
+    },
+    {
+      "id": "q_tr_a2_08_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Yalancı eş değer tekshiruvi: «Türkçe sınavı beklediğim kadar zor değildi, sorular gayet kolaydı» gapining aniq ma’nosi qaysi?",
+      "textRu": "Проверка ложного друга: что точно означает предложение «Türkçe sınavı beklediğim kadar zor değildi, sorular gayet kolaydı»?",
+      "options": [
+        "Turk tili imtihoni men kutganchalik ajoyib emas edi, savollar zerikarli edi",
+        "Turk tili imtihoni men kutganchalik qiyin emas edi, savollar ancha oson edi",
+        "Turk tili imtihoni juda qiyin bo‘lgan ekan, savollar qiyinlashibdi",
+        "Turk tili imtihoni bo‘sh edi, hech kim qatnashmadi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Turk tilida «zor» = «qiyin» (o‘zbekcha «zo‘r/ajoyib» emas!), «kolay» = «oson». Demak «zor değildi, kolaydı» = «qiyin emas edi, oson edi».",
+      "explanationRu": "В турецком «zor» означает «трудный» (не «отличный»), а «kolay» — «лёгкий».",
+      "explanations": [
+        "Bu yalancı eş değer tuzog‘i: «zor» — ajoyib emas, «qiyin» degani.",
+        "To‘g‘ri! «zor değildi» = qiyin emas edi, «gayet kolaydı» = ancha oson edi.",
+        "Gapda «değildi» inkor shakli turibdi va «kolaydı» (oson edi) deyilgan.",
+        "«boş» (bo‘sh) so‘zi bu gapda qatnashmagan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a2_08_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Kecha zal butunlay bo‘sh edi, lekin eshitishimcha o‘tgan hafta barcha mehmonxonalar to‘la bo‘lgan ekan» gapining fonetik jihatdan to‘g‘ri shakli qaysi?",
+    "textRu": "Закрепление: выберите фонетически правильный вариант для «Вчера зал был совсем пуст, а по слухам на прошлой неделе все отели были заполнены»:",
+    "options": [
+      "Dün salon tamamen boşdu ama duyduğuma göre geçen hafta bütün oteller dolumuş.",
+      "Dün salon tamamen boştu ama duyduğuma göre geçen hafta bütün oteller doluymuş.",
+      "Dün salon tamamen boştu ama duyduğuma göre geçen hafta bütün oteller doluymış.",
+      "Dün salon tamamen boştı ama duyduğuma göre geçen hafta bütün oteller doluydu."
+    ],
+    "correctIndex": 1,
+    "explanation": "«boş» jarangsiz «ş» va lablangan «o» bilan tugagani uchun «-tu» oladi («boştu»); «dolu» esa unli «u» bilan tugagani uchun «y» + «-muş» oladi («doluymuş»).",
+    "explanationRu": "После глухой «ş» и губной «o» пишется «boştu», а после гласной «u» — «doluymuş» (с соединительной «y» и гармонией «-muş»).",
+    "explanations": [
+      "«ş» jarangsiz undoshidan keyin «d → t» («boştu»), «dolu» dan keyin esa «y» («doluymuş») shart.",
+      "To‘g‘ri! Ham jarangsizlashish («boştu»), ham unli uyg‘unligi va «y» («doluymuş») mukammal.",
+      "«dolu» lablangan «u» bilan tugaydi, shuning uchun «-ymış» emas, «-ymuş» bo‘lishi kerak.",
+      "«boştı» lab uyg‘unligini buzadi va «duyduğuma göre» bilan «doluymuş» kerak."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "zor",
+      "turkishMeaningUz": "qiyin, og‘ir, mashaqqatli",
+      "turkishMeaningRu": "трудный, сложный",
+      "uzbekLookalike": "zo‘r",
+      "uzbekMeaning": "ajoyib, juda yaxshi (TR: harika / süper)",
+      "exampleTr": "Türkçe sınavı beklediğim kadar zor değildi, sorular gayet kolaydı."
+    },
+    {
+      "turkish": "yaramaz",
+      "turkishMeaningUz": "sho‘x, to‘polonchi (bolalarga nisbatan iliq ma’noda)",
+      "turkishMeaningRu": "шаловливый, озорной (о детях)",
+      "uzbekLookalike": "yaramas",
+      "uzbekMeaning": "yomon, qabih, hech narsaga yaramaydigan (TR: kötü / işe yaramaz)",
+      "exampleTr": "Annemin anlattığına göre kardeşim ilkokulda çok yaramazmış."
+    }
+  ],
+  "coversAuditGaps": [
+    "Past nominal copula (ek-fiil hikâye: idi / -(y)dı/-tı across all 6 persons with consonant assimilation and vowel buffer y)",
+    "Evidential / hearsay and mirative nominal copula (ek-fiil rivayet: imiş / -(y)mış with duyduğuma göre, galiba, demek ki)",
+    "Negation (değildi / değilmiş) and interrogative (mıydı? / mıymış?) nominal past forms plus zor/yaramaz false friends"
+  ],
+  "culturalNoteUz": "Turk tilida biror taomni tatib ko‘rib «Çok lezzetliymiş!» yoki yangi joyni ko‘rib «Burası çok güzelmiş!» deyish juda tabiiy. Bu yerda «-miş» birovdan eshitish emas, balki «voy, rostdan ham juda zo‘r ekan!» degan hayrat va kashfiyot ohangini beradi.",
+  "culturalNoteRu": "В турецком очень естественно, попробовав блюдо, сказать «Çok lezzetliymiş!» или, увидев место, воскликнуть «Burası çok güzelmiş!». Здесь «-miş» выражает не пересказ, а приятное удивление («оказывается, это так вкусно / красиво!»).",
+  "reviewStatus": "published"
+}

@@ -1,0 +1,873 @@
+{
+  "id": "lesson_tr_a1_08",
+  "skillId": "skill_tr_listening",
+  "skillDomain": "listening",
+  "cefrLevel": "A1",
+  "estimatedMinutes": 20,
+  "episodeTitle": "8-qism · Kutubxona ro‘yxati va so‘roq so‘zlari",
+  "title": "Barcha so‘roq so‘zlari (kim, ne, nerede, nereye, nereden, ne zaman, hangi, niçin)",
+  "titleRu": "Все вопросительные слова (kim, ne, nerede, nereye, nereden, ne zaman, hangi, niçin)",
+  "summary": "Turk tilidagi to‘liq so‘roq so‘zlari (kim, ne, nerede/nereye/nereden, nasıl, ne zaman, kaç, hangi, niçin/neden, ne kadar, kimin), boshqa kishini tanishtirish, telefon raqami, manzil, tug‘ilgan kun, oylar va o‘quv jihozlari.",
+  "summaryRu": "Полный набор вопросительных слов (kim, ne, nerede/nereye/nereden, nasıl, ne zaman, kaç, hangi, niçin/neden, ne kadar, kimin), представление других людей, номер телефона, адрес, день рождения, месяцы и учебные принадлежности.",
+  "canDoUz": "Barcha asosiy so‘roq so‘zlari bilan aniq savollar bera olaman, do‘stimni tanishtira olaman hamda telefon raqami, manzil, tug‘ilgan kun, oylar va o‘quv jihozlari haqida bemalol suhbatlasha olaman.",
+  "canDoRu": "Могу задавать точные вопросы с любыми вопросительными словами, представлять других людей, а также спрашивать и сообщать номер телефона, адрес, дату рождения, месяцы и названия учебных предметов.",
+  "sceneVisualId": "scene_library_research",
+  "sceneVisualAltUz": "Universitet kutubxonasida ro‘yxatga olish stoli oldida talabalar va kutubxonachining suhbati; stolda daftar, ruchka va noutbuk.",
+  "sceneVisualAltRu": "Студенты и библиотекарь у стойки регистрации в университетской библиотеке; на столе тетрадь, ручка и ноутбук.",
+  "hookUz": "Universitet kutubxonasiga a’zo bo‘lish uchun ro‘yxatga olish stoliga keldingiz. Kutubxonachi do‘stingiz kimligini, manzilingiz, telefon raqamingiz, tug‘ilgan kuningiz va qaysi qavatga borishingizni so‘rayapti — barcha so‘roq so‘zlarini jonli dialogda o‘rganamiz!",
+  "hookRu": "Вы подошли к стойке регистрации в университетской библиотеке. Библиотекарь спрашивает, кто ваш друг, ваш адрес, номер телефона, дату рождения и на какой этаж вы идёте — освоим все вопросительные слова в живом диалоге!",
+  "dialogueAudioId": "audio_tr_a1_08",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Hoş geldiniz! Kütüphane kaydı için birkaç sorum var. Yanınızdaki arkadaşınız kim?",
+      "uz": "Xush kelibsiz! Kutubxona ro‘yxati uchun bir nechta savolim bor. Yoningizdagi do‘stingiz kim?",
+      "ru": "Добро пожаловать! У меня несколько вопросов для записи в библиотеку. Кто ваш друг рядом с вами?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Merhaba! Bu arkadaşım Timur. O da yeni kayıt oluyor, defterini ve mavi kalemini hazırladı.",
+      "uz": "Salom! Bu do‘stim Timur. U ham yangi a’zo bo‘lyapti, daftari va ko‘k ruchkasini tayyorlab qo‘ydi.",
+      "ru": "Здравствуйте! Это мой друг Тимур. Он тоже записывается, уже приготовил тетрадь и синюю ручку."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Memnun oldum Timur Bey! Eviniz nerede ve cep telefonu numaranız kaç?",
+      "uz": "Tanishganimdan xursandman, Timur bey! Uyingiz qayerda va qo‘l telefoningiz raqami necha?",
+      "ru": "Приятно познакомиться, Тимур-бей! Где вы живёте и какой у вас номер мобильного телефона?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Adresimiz Kadıköy, Moda Caddesi, numara on dört. Telefon numaram sıfır beş yüz otuz iki, yüz yirmi, kırk beş, altmış.",
+      "uz": "Manzilimiz Kadiko‘y, Moda ko‘chasi, o‘n to‘rtinchi uy. Telefon raqamim 0532 120 45 60.",
+      "ru": "Наш адрес: Кадыкёй, улица Мода, дом 14. Мой номер телефона: 0532 120 45 60."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Teşekkürler. Doğum gününüz ne zaman ve kaç yaşındasınız?",
+      "uz": "Rahmat. Tug‘ilgan kuningiz qachon va necha yoshdasiz?",
+      "ru": "Спасибо. Когда у вас день рождения и сколько вам лет?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Doğum günüm on beş Ekim, yirmi iki yaşındayım. Peki Türkçe sözlükler hangi katta ve kart ücreti ne kadar?",
+      "uz": "Tug‘ilgan kunim o‘n beshinchi oktabr, yigirma ikki yoshdaman. Xo‘sh, turkcha lug‘atlar qaysi qavatda va karta to‘lovi qancha?",
+      "ru": "Мой день рождения 15 октября, мне 22 года. А на каком этаже турецкие словари и сколько стоит читательский билет?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Sözlükler üçüncü katta, öğrenciler için kart tamamen ücretsiz! Pardon, şu yeşil defter kimin ve niçin bugün bu kadar erken geldiniz?",
+      "uz": "Lug‘atlar uchinchi qavatda, talabalar uchun karta mutlaqo bepul! Kechirasiz, ana u yashil daftar kimniki va nega bugun bunchalik erta keldingiz?",
+      "ru": "Словари на третьем этаже, для студентов билет совершенно бесплатный! Извините, чья вон та зелёная тетрадь и почему вы сегодня пришли так рано?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "O yeşil defter Timur'un! Erken geldik çünkü saat onda sınavımız var. Biz şimdi üçüncü kata gidiyoruz, teşekkürler!",
+      "uz": "U yashil daftar Timurniki! Erta keldik, chunki soat o‘nda imtihonimiz bor. Biz endi uchinchi qavatga boryapmiz, rahmat!",
+      "ru": "Та зелёная тетрадь Тимура! Мы пришли рано, потому что в десять часов у нас экзамен. Мы сейчас идём на третий этаж, спасибо!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a1_08_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Kutubxonadagi ro‘yxatga olish suhbatiga ko‘ra talabaning tug‘ilgan kuni qachon va turkcha lug‘atlar qaysi qavatda?",
+    "textRu": "Когда у студента день рождения и на каком этаже находятся турецкие словари согласно диалогу в библиотеке?",
+    "options": [
+      "14-noyabrda, ikkinchi qavatda",
+      "15-oktabrda, uchinchi qavatda",
+      "22-oktabrda, birinchi qavatda",
+      "10-martda, to‘rtinchi qavatda"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dialogda «Doğum günüm on beş Ekim» (15-oktabr) va «Sözlükler üçüncü katta» (uchinchi qavatda) deyilgan.",
+    "explanationRu": "В диалоге прозвучало: «Doğum günüm on beş Ekim» (15 октября) и «Sözlükler üçüncü katta» (на третьем этаже).",
+    "explanations": [
+      "14 — uy raqami («numara on dört»), tug‘ilgan kun emas.",
+      "To‘g‘ri! Tug‘ilgan kuni 15-oktabr («on beş Ekim»), lug‘atlar esa uchinchi qavatda («üçüncü katta»).",
+      "22 — uning yoshi («yirmi iki yaşındayım»), tug‘ilgan sanasi emas.",
+      "10 — imtihon soati («saat onda sınavımız var»)."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "12 ta oltin savol",
+      "badgeRu": "12 главных вопросов",
+      "title": "To‘liq so‘roq so‘zlari xaritasi",
+      "titleRu": "Полная карта вопросительных слов",
+      "turkishText": "kim · ne · nasıl · ne zaman · kaç · hangi · niçin · neden · ne kadar · kimin",
+      "pronunciation": "kim (kim) · ne (nima) · hangi (qaysi) · niçin/neden (nega) · kimin (kimning)",
+      "uzExplanation": "Turk tilida «niçin» va «neden» ikkalasi ham «nega / nima uchun» ma’nosini beradi. «kimin» esa egalik so‘raydi: «Bu kalem kimin?» — «Benim!».",
+      "ruExplanation": "«Niçin» и «neden» оба означают «почему / зачем». «Kimin» спрашивает о принадлежности: «Bu kalem kimin?» (Чья это ручка?)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "nere- uchligi",
+      "badgeRu": "Тройка nere-",
+      "title": "nerede (qayerda) · nereye (qayerga) · nereden (qayerdan)",
+      "titleRu": "nerede (где) · nereye (куда) · nereden (откуда)",
+      "turkishText": "Okul nerede?  |  Nereye gidiyorsun?  |  Nereden geliyorsun?",
+      "pronunciation": "nere + -de (o‘rin) · nere + -ye (yo‘nalish) · nere + -den (chiqish)",
+      "uzExplanation": "«nere-» o‘zagiga uch kelishik ulanib uch xil savol yasaladi: joyni bilish uchun «nerede», yo‘nalish uchun «nereye», boshlanish nuqtasi uchun «nereden» ishlatiladi.",
+      "ruExplanation": "К основе «nere-» добавляются три падежа: «nerede» (где — место), «nereye» (куда — направление), «nereden» (откуда — исходная точка)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Sana, oylar va jihozlar",
+      "badgeRu": "Даты, месяцы и предметы",
+      "title": "Shaxsiy ma’lumot, 12 oy va sinf jihozlari",
+      "titleRu": "Личные данные, 12 месяцев и учебные принадлежности",
+      "turkishText": "Ocak · Şubat · Mart · Nisan · Mayıs · Haziran · Temmuz · Ağustos · Eylül · Ekim · Kasım · Aralık",
+      "pronunciation": "defter · kalem · silgi · çanta · bilgisayar · kulaklık · telefon · adres · doğum günü",
+      "uzExplanation": "Tug‘ilgan kunni aytganda: «Doğum günüm 15 Ekim» (kun + oy). O‘quv va ofis buyumlari: defter (daftar), kalem (ruchka ham, qalam ham!), silgi (o‘chirg‘ich), bilgisayar (kompyuter), kulaklık (quloqchin).",
+      "ruExplanation": "Дату рождения называют так: «Doğum günüm 15 Ekim». Учебные и электронные предметы: defter (тетрадь), kalem (ручка/карандаш), bilgisayar (компьютер), kulaklık (наушники)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "kaç vs ne kadar",
+      "badgeRu": "kaç vs ne kadar",
+      "title": "«kaç» va «ne kadar» ni qachon tanlaymiz?",
+      "titleRu": "Когда выбрать «kaç», а когда «ne kadar»?",
+      "turkishText": "Kaç yaşında? · Telefon numaran kaç?  |  Bu defter ne kadar?",
+      "pronunciation": "kaç = aniq son/raqam/yosh · ne kadar = narx/miqdor/muddat",
+      "uzExplanation": "Sanaladigan son, yosh, soat va telefon raqami uchun «kaç» («Sınıfta kaç kişi var?», «Numaranız kaç?»), narx va umumiy miqdor uchun esa «ne kadar» («Kart ücreti ne kadar?») ishlatiladi.",
+      "ruExplanation": "Для исчисляемых предметов, возраста, времени и номера телефона используется «kaç», а для цены и количества — «ne kadar»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "So‘roq so‘zi bor gapga «mı / mi» qo‘shilmaydi!",
+      "titleRu": "С вопросительным словом частица «mı / mi» НЕ ставится!",
+      "turkishText": "Nereye gidiyorsun?  |  Hangi sınıftasın?  |  Soru ne?",
+      "pronunciation": "Bitta savolda faqat BITTA so‘roq vositasi bo‘ladi!",
+      "uzExplanation": "Turk tilida «kim, ne, nerede, nereye, hangi, niçin» kabi so‘roq so‘zi bo‘lsa, gap oxiriga HECH QACHON «mı/mi/mu/mü» qo‘shilmaydi! Shuningdek, «ruchka» so‘zi turk tilida ishlatilmaydi — ham ruchka, ham qalam «kalem» deyiladi (tükenmez kalem / kurşun kalem).",
+      "ruExplanation": "Если в вопросе уже есть вопросительное слово (kim, nereye, hangi и др.), вопросительная частица «mı/mi» НЕ добавляется. Также «kalem» обозначает и ручку, и карандаш.",
+      "wrongUzbekTransfer": "Dersten sonra nereye gidiyorsun mu? (❌)",
+      "naturalTurkish": "Dersten sonra nereye gidiyorsun?"
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Ikki ma’no!",
+      "badgeRu": "Ложный друг · Двойной смысл!",
+      "title": "yaş: ham «yosh (umr)», ham «ho‘l / nam»!",
+      "titleRu": "yaş — это и «возраст», и «мокрый / влажный»!",
+      "turkishText": "yirmi yaşındayım  |  yaş elbise  |  yerler yaş",
+      "pronunciation": "[yaş = yosh (umr) VA ho‘l/nam]",
+      "uzExplanation": "O‘zbek tilida «yosh» faqat umr yoshini (yoki ko‘z yoshini) bildiradi. Turk tilida esa «yaş» sifat bo‘lib kelganda «ho‘l / nam» degani! Masalan: «Yaş elbiseni çıkar» (Ho‘l kiyimingni yech), «Kaç yaşındasın?» (Necha yoshdasan?).",
+      "ruExplanation": "В узбекском «yosh» — возраст или слеза, а в турецком «yaş» в роли прилагательного значит «мокрый, сырой» (yaş elbise = мокрая одежда, kaç yaşındasın = сколько тебе лет).",
+      "wrongUzbekTransfer": "Bu gömlek hâlâ yaş = Bu ko‘ylak hali yosh emas, hali ho‘l! (❌)",
+      "naturalTurkish": "Kardeşim yirmi yaşında, yağmurdan sonra paltosu biraz yaş oldu."
+    }
+  ],
+  "grammarLab": {
+    "title": "Yosh so‘rash zanjiri: yaş → yaşı → yaşında → yaşındasın",
+    "titleRu": "Цепочка вопроса о возрасте: yaş → yaşı → yaşında → yaşındasın",
+    "root": "yaş",
+    "rootMeaningUz": "yosh (umr)",
+    "rootMeaningRu": "возраст",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-ı",
+        "surfaceForm": "yaşı",
+        "triggerVowel": "a (kalın, düz)",
+        "ruleNoteUz": "Son bilan birikmada «yaş» so‘zi 3-shaxs egalik «-ı» oladi (yirmi iki yaşı, kaç yaşı).",
+        "ruleNoteRu": "В сочетании с числом слово «yaş» принимает аффикс 3-го лица «-ı» (yirmi iki yaşı).",
+        "meaningUz": "... yoshi",
+        "meaningRu": "возраст ..."
+      },
+      {
+        "suffix": "-nda",
+        "surfaceForm": "yaşında",
+        "triggerVowel": "ı (kalın · «n» bog‘lovchisi)",
+        "ruleNoteUz": "3-shaxs egalikdan keyin «-da» oldidan «n» bog‘lovchisi qo‘shiladi: yaşında (barcha shaxslar uchun bir xil o‘zak!).",
+        "ruleNoteRu": "После 3-го лица перед местным падежом «-da» вставляется «n»: yaşında (единая основа для всех лиц!).",
+        "meaningUz": "yoshda (Ben/Sen/O/Siz...)",
+        "meaningRu": "в возрасте (для всех лиц)"
+      },
+      {
+        "suffix": "-sın",
+        "surfaceForm": "yaşındasın",
+        "triggerVowel": "a (kalın, düz)",
+        "ruleNoteUz": "2-shaxs kesim qo‘shimchasi «-sın» ulanadi (Ben: yaşındayım, Siz: yaşındasınız).",
+        "ruleNoteRu": "Личный аффикс «-sın» завершает вопрос (Ben: yaşındayım, Siz: yaşındasınız).",
+        "meaningUz": "yoshdasan (Kaç yaşındasın?)",
+        "meaningRu": "тебе лет (Сколько тебе лет?)"
+      }
+    ],
+    "challengePromptUz": "Yoshi katta suhbatdoshdan «Siz necha yoshdasiz?» deb hurmat bilan so‘rash uchun bo‘sh joyga qaysi qo‘shimcha keladi?",
+    "challengePromptRu": "Какой аффикс завершает вежливый вопрос «Сколько вам лет?» (Siz)?",
+    "challengeStem": "Siz kaç yaşında + ???",
+    "challengeOptions": ["siniz", "sunuz", "sınız", "sünüz"],
+    "correctOptionIndex": 2,
+    "explanationUz": "«yaşında» so‘zining oxirgi unlisi qalin va lablanmagan «a» bo‘lgani uchun «Siz» shakli «-sınız» bo‘ladi: Kaç yaşındasınız?",
+    "explanationRu": "Последняя гласная «a» — твёрдая негубная, поэтому вежливый аффикс — «-sınız»: Kaç yaşındasınız?"
+  },
+  "speaking": {
+    "scenario": "Kutubxonada yangi do‘stni tanishtirish va shaxsiy ma’lumotlarni aytish",
+    "scenarioRu": "Представление друга и обмен личными данными в библиотеке",
+    "targetPhrase": "Bu arkadaşım Timur; doğum günü on beş Ekim, sınıfımız ise üçüncü katta.",
+    "pronunciationGuide": "[bu ar-ka-da-ŞIM ti-MUR · do-um gü-NÜ on beş e-KİM · sı-nı-fı-MIZ i-se ü-çün-CÜ kat-TA]",
+    "meaningUz": "Bu do‘stim Timur; tug‘ilgan kuni o‘n beshinchi oktabr, sinfimiz esa uchinchi qavatda.",
+    "meaningRu": "Это мой друг Тимур; его день рождения 15 октября, а наша аудитория на третьем этаже.",
+    "roleplayPromptTr": "Hoş geldiniz! Doğum gününüz ne zaman, eviniz nerede ve telefon numaranız kaç?",
+    "roleplayPromptUz": "Xush kelibsiz! Tug‘ilgan kuningiz qachon, uyingiz qayerda va telefon raqamingiz necha?",
+    "roleplayPromptRu": "Добро пожаловать! Когда у вас день рождения, где вы живёте и какой у вас номер телефона?",
+    "modelReplies": [
+      "Hoş bulduk! Doğum günüm on iki Nisan, evim Kadıköy'de, telefon numaram sıfır beş yüz otuz iki, yüz on, yirmi beş, kırk.",
+      "Merhaba! Doğum günüm beş Mayıs, Beşiktaş'ta oturuyorum ve yeni sınıfım ikinci katta."
+    ],
+    "tipsUz": [
+      "Telefon raqamlarini turk tilida 4–3–2–2 (0 + 3–3–2–2) guruhlab aytish juda tabiiy (masalan: 0532 120 45 60).",
+      "«doğum günü» iborasida «ğ» harfi «o» ni yumshoq cho‘zadi: [doo-um gü-nü]."
+    ],
+    "tipsRu": [
+      "Турецкие номера телефонов удобно произносить группами 4–3–2–2 (0 + 3–3–2–2, например: 0532 120 45 60).",
+      "В «doğum günü» буква «ğ» мягко удлиняет гласную «o»: [доо-ум гю-ню]."
+    ]
+  },
+  "reading": {
+    "title": "Xorijiy tillar fakulteti ro‘yxatga olish xabari",
+    "titleRu": "Объявление о регистрации факультета иностранных языков",
+    "passageTr": "Sevgili yeni öğrenciler, Yabancı Diller Fakültesi Türkçe kursuna hoş geldiniz! Yeni dönem derslerimiz iki Eylül Pazartesi günü saat dokuzda başlıyor. Bizim sınıfımız ikinci katta, iki yüz dört numaralı aydınlık odada. Yeni sınıf arkadaşımız Zeynep yirmi yaşında ve doğum günü on iki Nisan. Onun evi Beşiktaş'ta, telefon numarası ise kurs listesinde kayıtlı. Derse gelirken lütfen yanınızda bir defter, iki mavi kalem, silgi ve kulaklık getirin. Kütüphanedeki ortak bilgisayarlar ve yazıcılar akşam saat sekize kadar açık. Tüm sorularınız için kayıt masası birinci katta. Peki yeni ders kitaplarını nereden alıyorsunuz? Giriş katındaki büyük kitapçıdan! Herkese yeni dönemde başarılar diliyoruz.",
+    "question": {
+      "id": "q_tr_a1_08_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Fakultet e’loniga ko‘ra yangi semestr qachon boshlanadi va sinf qaysi xonada joylashgan?",
+      "textRu": "Когда начинается новый семестр и в какой аудитории проходят занятия согласно объявлению?",
+      "options": [
+        "12-aprelda, 1-qavatdagi kutubxonada",
+        "15-oktabrda, 3-qavatdagi 304-xonada",
+        "2-sentabrda, 1-qavatdagi kitob do‘konida",
+        "2-sentabr dushanba kuni soat 9:00 da, 2-qavat 204-xonada"
+      ],
+      "correctIndex": 3,
+      "explanation": "Matnda «iki Eylül Pazartesi günü saat dokuzda başlıyor» va «ikinci katta, iki yüz dört numaralı odada» deb aniq yozilgan.",
+      "explanationRu": "В тексте указано: «iki Eylül Pazartesi günü saat dokuzda» и «ikinci katta, iki yüz dört numaralı odada».",
+      "explanations": [
+        "12-aprel — Zaynabning tug‘ilgan kuni («doğum günü on iki Nisan»).",
+        "15-oktabr va 3-qavat bu matnda uchramaydi.",
+        "Kitob do‘konidan faqat darsliklar olinadi, dars u yerda o‘tilmaydi.",
+        "To‘g‘ri! 2-sentabr soat 9:00 da, 2-qavat 204-xonada."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a1_08_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Matnga ko‘ra talabalar darsga o‘zlari bilan qaysi o‘quv va elektron jihozlarni olib kelishi kerak?",
+        "textRu": "Какие учебные и электронные принадлежности студентам нужно принести на урок согласно тексту?",
+        "options": [
+          "Daftar, ikkita ko‘k ruchka, o‘chirg‘ich va quloqchin",
+          "Faqat telefon va shaxsiy kompyuter",
+          "Qizil qalam, lug‘at va pasport",
+          "Daftar, ikkita kitob va televizor"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnda «bir defter, iki mavi kalem, silgi ve kulaklık getirin» deyilgan; kompyuterlar kutubxonaning o‘zida bor.",
+        "explanationRu": "В тексте сказано: «bir defter, iki mavi kalem, silgi ve kulaklık getirin».",
+        "explanations": [
+          "To‘g‘ri! Aynan shu to‘rtta buyum ro‘yxatga kiritilgan.",
+          "Kompyuterlar kutubxonada mavjud, olib kelish so‘ralmagan.",
+          "Matnda qizil qalam yoki pasport tilga olinmagan.",
+          "Televizor haqida matnda umuman gap yo‘q."
+        ]
+      },
+      {
+        "id": "q_tr_a1_08_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "E’longa ko‘ra talabalar darsliklarni qayerdan olishadi va ro‘yxatga olish stoli qaysi qavatda?",
+        "textRu": "Где студенты получают учебники и на каком этаже находится стол регистрации по тексту?",
+        "options": [
+          "Darsliklar Beshiktoshdan olinadi, ro‘yxat stoli uchinchi qavatda",
+          "Darsliklar 204-xonadan olinadi, ro‘yxat stoli ikkinchi qavatda",
+          "Darsliklar kirish qavatidagi kitob do‘konidan olinadi, ro‘yxat stoli birinchi qavatda",
+          "Darsliklar kutubxonadan bepul olinadi, ro‘yxat stoli to‘rtinchi qavatda"
+        ],
+        "correctIndex": 2,
+        "explanation": "Matnda «kayıt masası birinci katta» va «Giriş katındaki kitapçıdan!» deb javob berilgan.",
+        "explanationRu": "В тексте указано: «kayıt masası birinci katta» и «Giriş katındaki kitapçıdan!».",
+        "explanations": [
+          "Beshiktosh — Zaynabning yashash manzili.",
+          "204-xona — 2-qavatdagi o‘quv sinfi.",
+          "To‘g‘ri! Darsliklar kirish qavatidagi kitob do‘konidan olinadi, ro‘yxat stoli esa 1-qavatda.",
+          "Kutubxonada umumiy kompyuterlar soat 8 gacha ochiq ekani aytilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a1_08_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "easy",
+      "text": "«Tug‘ilgan kuning qachon?» savolini hosil qilish uchun so‘zlarni to‘g‘ri tartibda joylashtiring:",
+      "textRu": "Расставьте слова в правильном порядке, чтобы задать вопрос «Когда твой день рождения?»:",
+      "orderedTokens": ["Doğum", "günün", "ne", "zaman"],
+      "acceptedAnswers": ["Doğum günün ne zaman", "Doğum günün ne zaman?"],
+      "explanation": "«Doğum günü» birikmasi boshida, «ne zaman» so‘roq iborasi esa gap oxirida keladi: Doğum günün ne zaman?",
+      "explanationRu": "Словосочетание «Doğum günün» ставится в начале, вопросительное выражение «ne zaman» — в конце: Doğum günün ne zaman?",
+      "wrongFeedback": "Avval «Doğum günün», keyin «ne zaman?» birikmasini qo‘ying.",
+      "wrongFeedbackRu": "Сначала поставьте «Doğum günün», затем «ne zaman?»."
+    },
+    "freePrompt": {
+      "id": "q_tr_a1_08_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 30,
+      "text": "Bir do‘stingizni tanishtiruvchi kamida 30 so‘zlik turkcha matn yozing: uning ismi, yoshi, tug‘ilgan kuni (oyi bilan), yashash manzili, sumkasidagi o‘quv buyumlarini yozing va oxirida boshqa talabaga 2 ta so‘roq so‘zli savol (nerede, nereye, ne zaman, hangi yoki niçin) bering.",
+      "textRu": "Напишите текст о вашем друге не короче 30 слов на турецком: укажите имя, возраст, день рождения (с месяцем), адрес, учебные предметы в сумке и в конце задайте 2 вопроса с вопросительными словами (nerede, nereye, ne zaman, hangi или niçin).",
+      "contextSnippet": "Yordamchi qoliplar: Bu benim arkadaşım ... | O ... yaşında ve doğum günü ... | Çantasında ... var. | Peki sizin sınıfınız hangi ...? Ders ne zaman ...?",
+      "sampleResponse": "Merhaba! Bu benim sınıf arkadaşım Timur. O yirmi iki yaşında ve doğum günü on beş Ekim. Evi Kadıköy'de, okula çok yakın oturuyor. Çantasında her zaman bir defter, iki mavi kalem, kulaklık ve küçük bir sözlük var. Peki sizin Türkçe dersiniz hangi katta ve ne zaman başlıyor?",
+      "rubricCriteria": [
+        {
+          "id": "a1_08_w_c1",
+          "labelUz": "Kamida 30 ta turkcha so‘zda do‘stning yoshi, tug‘ilgan kuni (oyi bilan) va manzili to‘g‘ri berilgan",
+          "labelRu": "Минимум 30 слов на турецком; верно указаны возраст, день рождения (с месяцем) и адрес друга"
+        },
+        {
+          "id": "a1_08_w_c2",
+          "labelUz": "Kamida 2 ta o‘quv/elektron buyum (defter, kalem, telefon, bilgisayar va b.) kiritilgan",
+          "labelRu": "Упомянуты минимум 2 учебных или электронных предмета (defter, kalem, telefon и др.)"
+        },
+        {
+          "id": "a1_08_w_c3",
+          "labelUz": "Kamida 2 ta so‘roq so‘zi («mı/mi» qo‘shmasdan!) to‘g‘ri ishlatilgan",
+          "labelRu": "Верно заданы минимум 2 вопроса с вопросительными словами (без частицы «mı/mi»)"
+        }
+      ],
+      "explanation": "Namuna matnda barcha talablar bor: Timur tanishtirilgan, yoshi (22), sanasi (15 Ekim), manzili (Kadıköy), buyumlari (defter, kalem, kulaklık, sözlük) va 2 ta so‘roq so‘zi (hangi, ne zaman).",
+      "explanationRu": "В образце выполнены все критерии: представление друга, возраст, дата рождения с месяцем, адрес, учебные предметы и 2 вопроса с вопросительными словами."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a1_08_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "easy",
+      "text": "So‘roq so‘zi bor gapda «mu» yuklamasi noto‘g‘ri qo‘shilgan. Grammatik jihatdan to‘g‘ri savolni tanlang:",
+      "textRu": "В предложении с вопросительным словом ошибочно добавлена частица «mu». Выберите верный вопрос:",
+      "sentenceWithError": "Dersten sonra bütün arkadaşlarla nereye gidiyorsun mu?",
+      "options": [
+        "Dersten sonra bütün arkadaşlarla nerede gidiyorsun?",
+        "Dersten sonra bütün arkadaşlarla nereye gidiyorsun?",
+        "Dersten sonra bütün arkadaşlarla nereden gidiyorsun mu?",
+        "Dersten sonra bütün arkadaşlarla nereye gidiyor musun?"
+      ],
+      "correctIndex": 1,
+      "explanation": "«nereye» so‘roq so‘zi bo‘lgani uchun «mu» qo‘shilmaydi; «gitmek» fe’li esa yo‘nalish («nereye») talab qiladi.",
+      "explanationRu": "При вопросительном слове «nereye» частица «mu» не используется; глагол «gitmek» требует направления («nereye»).",
+      "explanations": [
+        "«gitmek» (bormoq) fe’li bilan «nerede» (qayerda) emas, «nereye» (qayerga) ishlatiladi.",
+        "To‘g‘ri! «nereye» + «gidiyorsun» hech qanday «mu» qo‘shimchasisiz ishlatilgan.",
+        "Ham «nereden» ma’noga zid, ham «mu» yuklamasi ortiqcha.",
+        "«nereye» va «musun» bitta savolda birga qo‘llanmaydi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a1_08_001",
+      "lemma": "kim",
+      "pos": "zamir",
+      "uz": "kim",
+      "ru": "кто",
+      "exampleTr": "Kapıdaki o uzun boylu beyefendi kim, tanıyor musunuz?",
+      "exampleUz": "Eshik oldidagi u novcha janob kim, taniysizmi?",
+      "exampleRu": "Кто тот высокий мужчина у двери, вы его знаете?",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_002",
+      "lemma": "ne",
+      "pos": "zamir",
+      "uz": "nima",
+      "ru": "что",
+      "exampleTr": "Bu masanın üstündeki küçük mavi kutunun içinde ne var?",
+      "exampleUz": "Bu stol ustidagi kichkina ko‘k qutining ichida nima bor?",
+      "exampleRu": "Что лежит внутри этой маленькой синей коробки на столе?",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_003",
+      "lemma": "nerede",
+      "pos": "zarf",
+      "uz": "qayerda",
+      "ru": "где",
+      "exampleTr": "Affedersiniz, yabancı diller fakültesi tam olarak nerede?",
+      "exampleUz": "Kechirasiz, xorijiy tillar fakulteti aniq qayerda?",
+      "exampleRu": "Извините, где именно находится факультет иностранных языков?",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_004",
+      "lemma": "nereye",
+      "pos": "zarf",
+      "uz": "qayerga",
+      "ru": "куда",
+      "exampleTr": "Ders bitti, şimdi bütün arkadaşlarla birlikte nereye gidiyoruz?",
+      "exampleUz": "Dars tugadi, endi barcha do‘stlar bilan birga qayerga boramiz?",
+      "exampleRu": "Урок закончился, куда мы теперь идём все вместе с друзьями?",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_005",
+      "lemma": "nereden",
+      "pos": "zarf",
+      "uz": "qayerdan",
+      "ru": "откуда",
+      "exampleTr": "Bu güzel Türkçe ders kitabını nereden alıyorsunuz?",
+      "exampleUz": "Bu chiroyli turk tili darsligini qayerdan olyapsiz?",
+      "exampleRu": "Откуда вы берёте этот хороший учебник турецкого языка?",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_006",
+      "lemma": "nasıl",
+      "pos": "zarf",
+      "uz": "qanday / qalay",
+      "ru": "как, какой",
+      "exampleTr": "Yeni kursunuz nasıl, dersler sizin için kolay mı?",
+      "exampleUz": "Yangi kursingiz qanday, darslar siz uchun osonmi?",
+      "exampleRu": "Как ваш новый курс, уроки для вас лёгкие?",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_007",
+      "lemma": "ne zaman",
+      "pos": "zarf",
+      "uz": "qachon",
+      "ru": "когда",
+      "exampleTr": "Yeni Türkçe konuşma kulübü ne zaman başlıyor?",
+      "exampleUz": "Yangi turkcha suhbat klubi qachon boshlanadi?",
+      "exampleRu": "Когда начинается новый турецкий разговорный клуб?",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_008",
+      "lemma": "kaç",
+      "pos": "sıfat",
+      "uz": "nechta / necha",
+      "ru": "сколько (исчисляемое)",
+      "exampleTr": "Sizin sınıfınızda toplam kaç kişi Türkçe öğreniyor?",
+      "exampleUz": "Sizning sinfingizda jami necha kishi turk tilini o‘rganyapti?",
+      "exampleRu": "Сколько всего человек изучает турецкий язык в вашем классе?",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_009",
+      "lemma": "hangi",
+      "pos": "sıfat",
+      "uz": "qaysi",
+      "ru": "какой, который",
+      "exampleTr": "Türkçe dersimiz bugün hangi katta ve hangi odada?",
+      "exampleUz": "Turk tili darsimiz bugun qaysi qavatda va qaysi xonada?",
+      "exampleRu": "На каком этаже и в какой аудитории сегодня наш урок турецкого?",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_010",
+      "lemma": "niçin",
+      "pos": "zarf",
+      "uz": "nima uchun / nega",
+      "ru": "зачем, почему",
+      "exampleTr": "Sen niçin bu kadar hızlı not alıyorsun?",
+      "exampleUz": "Sen nima uchun bunchalik tez qayd yozib olyapsan?",
+      "exampleRu": "Почему ты так быстро делаешь заметки?",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_011",
+      "lemma": "neden",
+      "pos": "zarf",
+      "uz": "nega / nima sababdan",
+      "ru": "почему, отчего",
+      "exampleTr": "Kerem bugün derse neden gelmiyor, biliyor musun?",
+      "exampleUz": "Kerem bugun darsga nega kelmayapti, bilasanmi?",
+      "exampleRu": "Ты знаешь, почему Керем сегодня не приходит на занятие?",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_012",
+      "lemma": "ne kadar",
+      "pos": "zarf",
+      "uz": "qancha (miqdor, narx, vaqt)",
+      "ru": "сколько (цена, количество, время)",
+      "exampleTr": "Bu defter ile iki mavi kalem toplam ne kadar?",
+      "exampleUz": "Bu daftar bilan ikkita ko‘k ruchka jami qancha turadi?",
+      "exampleRu": "Сколько всего стоят эта тетрадь и две синие ручки?",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_013",
+      "lemma": "kimin",
+      "pos": "zamir",
+      "uz": "kimning",
+      "ru": "чей, чья, чьё",
+      "exampleTr": "Pardon, bu kırmızı kalem ve silgi kimin?",
+      "exampleUz": "Kechirasiz, bu qizil ruchka va o‘chirg‘ich kimniki?",
+      "exampleRu": "Извините, чьи это красная ручка и ластик?",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_014",
+      "lemma": "soru",
+      "pos": "isim",
+      "uz": "savol",
+      "ru": "вопрос",
+      "exampleTr": "Öğretmenim, beşinci sayfadaki bu soru benim için biraz zor.",
+      "exampleUz": "Ustoz, beshinchi sahifadagi bu savol men uchun biroz qiyin.",
+      "exampleRu": "Учитель, этот вопрос на пятой странице для меня немного сложный.",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_015",
+      "lemma": "cevap",
+      "pos": "isim",
+      "uz": "javob",
+      "ru": "ответ",
+      "exampleTr": "Bu sorunun doğru cevabı kitabın son sayfasında yazıyor.",
+      "exampleUz": "Bu savolning to‘g‘ri javobi kitobning oxirgi sahifasida yozilgan.",
+      "exampleRu": "Правильный ответ на этот вопрос написан на последней странице книги.",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_016",
+      "lemma": "adres",
+      "pos": "isim",
+      "uz": "manzil",
+      "ru": "адрес",
+      "exampleTr": "Yeni evinizin açık adresi nedir? Lütfen yazar mısınız?",
+      "exampleUz": "Yangi uyingizning to‘liq manzili nima? Iltimos, yozib berasizmi?",
+      "exampleRu": "Какой полный адрес вашего нового дома? Напишите, пожалуйста.",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_017",
+      "lemma": "telefon",
+      "pos": "isim",
+      "uz": "telefon",
+      "ru": "телефон",
+      "exampleTr": "Cep telefonum çantamda, derste sesi her zaman kapalı.",
+      "exampleUz": "Qo‘l telefonim sumkamda, darsda ovozi har doim o‘chiq.",
+      "exampleRu": "Мой мобильный телефон в сумке, на уроке звук всегда выключен.",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_018",
+      "lemma": "doğum günü",
+      "pos": "isim",
+      "uz": "tug‘ilgan kun",
+      "ru": "день рождения",
+      "exampleTr": "Senin doğum günün ne zaman, hangi ayda kutluyorsun?",
+      "exampleUz": "Sening tug‘ilgan kuning qachon, qaysi oyda nishonlaysan?",
+      "exampleRu": "Когда у тебя день рождения, в каком месяце ты его отмечаешь?",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_019",
+      "lemma": "yaş",
+      "pos": "isim",
+      "uz": "yosh (umr)",
+      "ru": "возраст, год жизни",
+      "exampleTr": "Kardeşiniz kaç yaşında, o da burada mı okuyor?",
+      "exampleUz": "Ukangiz necha yoshda, u ham shu yerda o‘qiydimi?",
+      "exampleRu": "Сколько лет вашему брату, он тоже здесь учится?",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_020",
+      "lemma": "numara",
+      "pos": "isim",
+      "uz": "raqam",
+      "ru": "номер",
+      "exampleTr": "Telefon numaranız kaç? Kayıt listesine ekliyorum.",
+      "exampleUz": "Telefon raqamingiz necha? Ro‘yxatga qo‘shib qo‘yyapman.",
+      "exampleRu": "Какой у вас номер телефона? Я добавляю его в список регистрации.",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_021",
+      "lemma": "sınıf",
+      "pos": "isim",
+      "uz": "sinf / auditoriya",
+      "ru": "класс, аудитория",
+      "exampleTr": "Bizim sınıfımız ikinci katta, çok aydınlık ve geniş.",
+      "exampleUz": "Bizning sinfimiz ikkinchi qavatda, juda yorug‘ va keng.",
+      "exampleRu": "Наша аудитория на втором этаже, очень светлая и просторная.",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_022",
+      "lemma": "defter",
+      "pos": "isim",
+      "uz": "daftar",
+      "ru": "тетрадь",
+      "exampleTr": "Yeni Türkçe kelimeleri her gün küçük defterime yazıyorum.",
+      "exampleUz": "Yangi turkcha so‘zlarni har kuni kichkina daftarimga yozaman.",
+      "exampleRu": "Новые турецкие слова я каждый день записываю в свою маленькую тетрадь.",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_08_023",
+      "lemma": "kalem",
+      "pos": "isim",
+      "uz": "ruchka / qalam",
+      "ru": "ручка, карандаш",
+      "exampleTr": "Çantanda fazla kalem var mı? Benimki yazmıyor.",
+      "exampleUz": "Sumkangda ortiqcha ruchka bormi? Meniki yozmayapti.",
+      "exampleRu": "У тебя в сумке есть лишняя ручка? Моя не пишет.",
+      "topic": "So‘roq so‘zlari va shaxsiy ma’lumotlar",
+      "cefrLevel": "A1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a1_08_1",
+      "front": "Nerede",
+      "ipa": "[NE-re-de]",
+      "partOfSpeech": "zarf",
+      "backUz": "Qayerda",
+      "backRu": "Где",
+      "example": "Yabancı diller fakültesi tam olarak nerede?",
+      "exampleUz": "Xorijiy tillar fakulteti aniq qayerda?",
+      "exampleRu": "Где именно находится факультет иностранных языков?"
+    },
+    {
+      "id": "fc_tr_a1_08_2",
+      "front": "Nereye",
+      "ipa": "[NE-re-ye]",
+      "partOfSpeech": "zarf",
+      "backUz": "Qayerga",
+      "backRu": "Куда",
+      "example": "Dersten sonra arkadaşlarla nereye gidiyoruz?",
+      "exampleUz": "Darsdan keyin do‘stlar bilan qayerga boryapmiz?",
+      "exampleRu": "Куда мы идём с друзьями после урока?"
+    },
+    {
+      "id": "fc_tr_a1_08_3",
+      "front": "Nereden",
+      "ipa": "[NE-re-den]",
+      "partOfSpeech": "zarf",
+      "backUz": "Qayerdan",
+      "backRu": "Откуда",
+      "example": "Bu yeni ders kitabını nereden alıyorsunuz?",
+      "exampleUz": "Bu yangi darslikni qayerdan olyapsiz?",
+      "exampleRu": "Откуда вы берёте этот новый учебник?"
+    },
+    {
+      "id": "fc_tr_a1_08_4",
+      "front": "Hangi",
+      "ipa": "[HAN-gi]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Qaysi",
+      "backRu": "Какой, который",
+      "example": "Türkçe dersimiz bugün hangi katta?",
+      "exampleUz": "Turk tili darsimiz bugun qaysi qavatda?",
+      "exampleRu": "На каком этаже сегодня наш урок турецкого?"
+    },
+    {
+      "id": "fc_tr_a1_08_5",
+      "front": "Niçin",
+      "ipa": "[Nİ-çin]",
+      "partOfSpeech": "zarf",
+      "backUz": "Nima uchun / nega",
+      "backRu": "Зачем, почему",
+      "example": "Bugün kütüphaneye niçin bu kadar erken geldin?",
+      "exampleUz": "Bugun kutubxonaga nega bunchalik erta kelding?",
+      "exampleRu": "Почему ты сегодня так рано пришёл в библиотеку?"
+    },
+    {
+      "id": "fc_tr_a1_08_6",
+      "front": "Kimin",
+      "ipa": "[ki-MİN]",
+      "partOfSpeech": "zamir",
+      "backUz": "Kimning / kimniki",
+      "backRu": "Чей, чья, чьё",
+      "example": "Masadaki şu yeşil defter kimin?",
+      "exampleUz": "Stoldagi ana u yashil daftar kimniki?",
+      "exampleRu": "Чья вон та зелёная тетрадь на столе?"
+    },
+    {
+      "id": "fc_tr_a1_08_7",
+      "front": "Doğum günü",
+      "ipa": "[do-um gü-NÜ]",
+      "partOfSpeech": "isim",
+      "backUz": "Tug‘ilgan kun",
+      "backRu": "День рождения",
+      "example": "Arkadaşımın doğum günü on beş Ekim.",
+      "exampleUz": "Do‘stimning tug‘ilgan kuni o‘n beshinchi oktabr.",
+      "exampleRu": "День рождения моего друга 15 октября."
+    },
+    {
+      "id": "fc_tr_a1_08_8",
+      "front": "Kalem",
+      "ipa": "[ka-LEM]",
+      "partOfSpeech": "isim",
+      "backUz": "Ruchka / qalam",
+      "backRu": "Ручка, карандаш",
+      "example": "Çantamda iki mavi kalem ve bir defter var.",
+      "exampleUz": "Sumkamda ikkita ko‘k ruchka va bitta daftar bor.",
+      "exampleRu": "В моей сумке две синие ручки и одна тетрадь."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a1_08_m1",
+      "skillDomain": "listening",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emel: Kayıt kartını nereden alıyorsun ve şimdi nereye gidiyorsun?",
+        "Timur: ___"
+      ],
+      "difficulty": "easy",
+      "text": "«nereden» (qayerdan) va «nereye» (qayerga) savollariga aniq kelishiklar bilan javob beruvchi qatorni tanlang:",
+      "textRu": "Выберите реплику с верными падежами в ответ на вопросы «nereden» (откуда) и «nereye» (куда):",
+      "options": [
+        "Kartı giriş masasından alıyorum ve şimdi üçüncü kata gidiyorum.",
+        "Kartı giriş masasında alıyorum ve şimdi üçüncü kattan gidiyorum.",
+        "Kartı giriş masasına alıyorum ve şimdi üçüncü katta gidiyorum.",
+        "Kartı giriş masası alıyorum ve şimdi üçüncü kat gidiyorum."
+      ],
+      "correctIndex": 0,
+      "explanation": "«nereden?» savoliga «-dan/-den» («masasından»), «nereye?» savoliga esa «-a/-e» («kata») kelishigi bilan javob beriladi.",
+      "explanationRu": "На вопрос «nereden?» отвечает исходный падеж (-dan: masasından), на «nereye?» — направительный (-a: kata).",
+      "explanations": [
+        "To‘g‘ri! «masasından» (stoldan) va «kata» (qavatga) har ikki savolga aniq javob beradi.",
+        "Bu variantda kelishiklar almashib ketgan («masasında» = stolda, «kattan» = qavatdan).",
+        "«masasına» (stolga) va «katta» (qavatda) kelishiklari fe’llarga mos emas.",
+        "Kelishik qo‘shimchalari tushib qolgan."
+      ]
+    },
+    {
+      "id": "q_tr_a1_08_m2",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Bu daftar bilan ikkita ko‘k ruchka jami ___ turadi va u sumka ___?» gapidagi bo‘sh joylarga qaysi so‘roq so‘zlari mos keladi?",
+      "textRu": "Какие вопросительные слова подходят в пропуски: «Bu defter ile iki mavi kalem toplam ___ ve şu çanta ___?»?",
+      "options": [
+        "hangi / nerede",
+        "kaç / niçin",
+        "ne kadar / kimin",
+        "ne zaman / nasıl"
+      ],
+      "correctIndex": 2,
+      "explanation": "Narx so‘rashda «ne kadar» («toplam ne kadar?»), egasini so‘rashda esa «kimin» («şu çanta kimin?») ishlatiladi.",
+      "explanationRu": "Для цены используется «ne kadar», для принадлежности — «kimin».",
+      "explanations": [
+        "«hangi» (qaysi) narx so‘ramaydi, «nerede» (qayerda) esa egalik bildirmaydi.",
+        "Narx uchun «ne kadar», egasi uchun «kimin» ishlatiladi.",
+        "To‘g‘ri! «toplam ne kadar?» (jami qancha?) va «şu çanta kimin?» (ana u sumka kimniki?).",
+        "«ne zaman» (qachon) va «nasıl» (qanday) bu kontekstga tushmaydi."
+      ]
+    },
+    {
+      "id": "q_tr_a1_08_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Yağmurdan sonra paltom yaş oldu» gapidagi «yaş» so‘zi qanday ma’noni anglatadi?",
+      "textRu": "Какое значение имеет слово «yaş» в предложении «Yağmurdan sonra paltom yaş oldu»?",
+      "options": [
+        "Yangi va zamonaviy",
+        "Kichik yoshli",
+        "Juda uzun va og‘ir",
+        "Ho‘l / nam"
+      ],
+      "correctIndex": 3,
+      "explanation": "Turk tilida «yaş» nafaqat inson yoshini, balki sifat sifatida «ho‘l / nam» ma’nosini ham bildiradi.",
+      "explanationRu": "В турецком прилагательное «yaş» означает «мокрый, влажный».",
+      "explanations": [
+        "«yangi» — «yeni», «yaş» emas.",
+        "Palto haqida gapirganda «yaş» umr yoshini bildirmaydi.",
+        "Uzun — «uzun», og‘ir — «ağır».",
+        "To‘g‘ri! Yomg‘irdan keyin palto ho‘l (yaş) bo‘lgan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a1_08_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Mustahkamlash: «Kerem bugun darsga nega kelmayapti?» savolini turk tilida to‘g‘ri ifodalagan gapni tanlang:",
+    "textRu": "Закрепление: выберите правильный перевод вопроса «Почему Керем сегодня не приходит на урок?»:",
+    "options": [
+      "Kerem bugün derse neden gelmiyor mu?",
+      "Kerem bugün derse neden gelmiyor?",
+      "Kerem bugün derse ne kadar gelmiyor?",
+      "Kerem bugün derse kimin gelmiyor?"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sabab so‘rashda «neden» (yoki «niçin») ishlatiladi va so‘roq so‘zi borligi uchun «mu» qo‘shilmaydi.",
+    "explanationRu": "Для причины используется «neden» (или «niçin») без вопросительной частицы «mu».",
+    "explanations": [
+      "So‘roq so‘zi («neden») bilan «mu» birga ishlatilmaydi.",
+      "To‘g‘ri! «neden» (nega) va «gelmiyor» — to‘liq grammatik to‘g‘ri savol.",
+      "«ne kadar» (qancha) sababni bildirmaydi.",
+      "«kimin» (kimning) bu gapga ma’no jihatdan mos emas."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "yaş",
+      "turkishMeaningUz": "1) yosh (umr); 2) ho‘l, nam (kiyim, yer)",
+      "turkishMeaningRu": "1) возраст; 2) мокрый, влажный",
+      "uzbekLookalike": "yosh",
+      "uzbekMeaning": "faqat umr yoshi yoki ko‘z yoshi (namlik uchun «ho‘l» ishlatiladi)",
+      "exampleTr": "Kardeşim yirmi yaşında; yağmurdan sonra paltosu biraz yaş oldu."
+    }
+  ],
+  "coversAuditGaps": [
+    "Full WH-question inventory (kim, ne, nerede, nereye, nereden, nasıl, ne zaman, kaç, hangi, niçin/neden)",
+    "Introduce other people, ask/give phone numbers, addresses, birthdays, months, and dates.",
+    "School/office objects & everyday electronics"
+  ],
+  "culturalNoteUz": "Turkiyada oylar nomi kundalik hayotda juda faol ishlatiladi va sanani yozganda oy nomining bosh harfi katta yoziladi («15 Ekim», «12 Nisan»). Rasmiy joylarda sizdan telefon raqamingizni so‘rashganda «Telefon numaranız kaç?» deb murojaat qilishadi.",
+  "culturalNoteRu": "В Турции в конкретных датах названия месяцев пишутся с заглавной буквы («15 Ekim», «12 Nisan»). При записи в библиотеку или на курсы номер телефона спрашивают фразой «Telefon numaranız kaç?».",
+  "reviewStatus": "published"
+}

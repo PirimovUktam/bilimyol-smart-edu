@@ -1,0 +1,2675 @@
+{
+  "schemaVersion": 1,
+  "documentType": "level_curriculum",
+  "courseId": "course_eng_01",
+  "cefrLevel": "C2",
+  "starterLessonId": "lesson_eng_starter",
+  "foundationLessonIds": [
+    "lesson_eng_starter",
+    "lesson_eng_foundation_02"
+  ],
+  "skills": [
+    "skill_eng_vocab",
+    "skill_eng_grammar",
+    "skill_eng_listening",
+    "skill_eng_reading"
+  ],
+  "lessonsOrder": [
+    "lesson_eng_c2_m1_negotiation",
+    "lesson_eng_c2_u1_checkpoint",
+    "lesson_eng_c2_m2_irony_editing",
+    "lesson_eng_c2_u2_checkpoint",
+    "lesson_eng_c2_m3_rephrasing",
+    "lesson_eng_c2_exit"
+  ],
+  "officialCefrDisclaimerUz": "Içki modul sinovlari va C2 çiqiş testi öquv dasturi doirasidagi tayyorgarlikni tekşiradi; ular rasmiy xalqaro CEFR sertifikatini bermaydi.",
+  "officialCefrDisclaimerRu": "Внутренние модульные проверки и итоговый тест C2 оценивают учебный прогресс и не выдают официальный международный сертификат CEFR.",
+  "modules": [
+    {
+      "id": "mod_eng_c2_m1",
+      "cefrLevel": "C2",
+      "order": 1,
+      "titleUz": "Muzokara va nozik ma’no farqlari",
+      "titleRu": "Переговоры и тонкие оттенки смысла",
+      "canDoObjectiveUz": "Kelişuv matnlaridagi nozik huquqiy va diplomatik ifodalarni farqlaydi.",
+      "canDoObjectiveRu": "Различает тонкие дипломатические и договорные формулировки.",
+      "prerequisites": [
+        "node_eng_c1_exit"
+      ],
+      "units": [
+        {
+          "id": "unit_eng_c2_u1",
+          "moduleId": "mod_eng_c2_m1",
+          "order": 1,
+          "titleUz": "1-bölim: Diplomatik muzokara va aniq tanlov",
+          "titleRu": "Раздел 1: Дипломатические переговоры и точность речи",
+          "canDoObjectiveUz": "Sinonimlar orasidagi konnotatsiya farqini vaziyatga moslab tanlaydi.",
+          "canDoObjectiveRu": "Подбирает точные коннотации синонимов для сложных переговоров.",
+          "prerequisites": [
+            "node_eng_c1_exit"
+          ],
+          "plannedLessonIds": [
+            "lesson_eng_c2_m1_negotiation",
+            "lesson_eng_c2_u1_checkpoint"
+          ],
+          "checkpointNodeId": "node_eng_c2_u1_checkpoint"
+        }
+      ],
+      "grammarScope": [
+        "Subtle modal nuances (should/were to/had it not been)",
+        "Diplomatic concessions"
+      ],
+      "vocabularyThemes": [
+        "Negotiation precision",
+        "Connotation and register shifts"
+      ],
+      "plannedLessonIds": [
+        "lesson_eng_c2_m1_negotiation",
+        "lesson_eng_c2_u1_checkpoint"
+      ],
+      "checkpointNodeId": "node_eng_c2_u1_checkpoint"
+    },
+    {
+      "id": "mod_eng_c2_m2",
+      "cefrLevel": "C2",
+      "order": 2,
+      "titleUz": "Kinoya, uslub va professional tahrir",
+      "titleRu": "Ирония, стиль и профессиональная редактура",
+      "canDoObjectiveUz": "Matndagi kinoya va uslubiy nomutanosiblikni aniqlab, yuqori saviyada tahrirlaydi.",
+      "canDoObjectiveRu": "Распознаёт иронию и стилистические сбои, выполняя глубокую редактуру.",
+      "prerequisites": [
+        "node_eng_c2_u1_checkpoint"
+      ],
+      "units": [
+        {
+          "id": "unit_eng_c2_u2",
+          "moduleId": "mod_eng_c2_m2",
+          "order": 1,
+          "titleUz": "2-bölim: Tahririy aniqlik va kinoya tahlili",
+          "titleRu": "Раздел 2: Редакционная точность и анализ иронии",
+          "canDoObjectiveUz": "Ortiqça söz va noaniqliklarni olib taşlab, matnni silliqlaydi.",
+          "canDoObjectiveRu": "Устраняет многословие и двусмысленность в сложных публикациях.",
+          "prerequisites": [
+            "node_eng_c2_u1_checkpoint"
+          ],
+          "plannedLessonIds": [
+            "lesson_eng_c2_m2_irony_editing",
+            "lesson_eng_c2_u2_checkpoint"
+          ],
+          "checkpointNodeId": "node_eng_c2_u2_checkpoint"
+        }
+      ],
+      "grammarScope": [
+        "Reduced non-finite clauses",
+        "Idiomatic and rhetorical devices"
+      ],
+      "vocabularyThemes": [
+        "Irony and understatement",
+        "Editorial conciseness"
+      ],
+      "plannedLessonIds": [
+        "lesson_eng_c2_m2_irony_editing",
+        "lesson_eng_c2_u2_checkpoint"
+      ],
+      "checkpointNodeId": "node_eng_c2_u2_checkpoint"
+    },
+    {
+      "id": "mod_eng_c2_m3",
+      "cefrLevel": "C2",
+      "order": 3,
+      "titleUz": "Zid nuqtayi nazarlarni qayta ifodalaş",
+      "titleRu": "Точное перефразирование противоположных позиций",
+      "canDoObjectiveUz": "Qarama-qarşi qaraşlarni xolis, aniq va uslubiy jihatdan mukammal qayta bayon qiladi.",
+      "canDoObjectiveRu": "Объективно и стилистически точно перефразирует полярные аргументы.",
+      "prerequisites": [
+        "node_eng_c2_u2_checkpoint"
+      ],
+      "units": [
+        {
+          "id": "unit_eng_c2_u3",
+          "moduleId": "mod_eng_c2_m3",
+          "order": 1,
+          "titleUz": "3-bölim: Parafraz va C2 yakuniy sinovi",
+          "titleRu": "Раздел 3: Перифраз и итоговый тест C2",
+          "canDoObjectiveUz": "Murakkab bahslarni xolis jamlaydi va C2 yakuniy sinovini topşiradi.",
+          "canDoObjectiveRu": "Составляет беспристрастное резюме дебатов и проходит тест C2.",
+          "prerequisites": [
+            "node_eng_c2_u2_checkpoint"
+          ],
+          "plannedLessonIds": [
+            "lesson_eng_c2_m3_rephrasing",
+            "lesson_eng_c2_exit"
+          ],
+          "checkpointNodeId": "node_eng_c2_u3_checkpoint"
+        }
+      ],
+      "grammarScope": [
+        "Complex nominal structures",
+        "Nuanced attribution and framing"
+      ],
+      "vocabularyThemes": [
+        "Neutral framing",
+        "High-precision paraphrasing"
+      ],
+      "plannedLessonIds": [
+        "lesson_eng_c2_m3_rephrasing",
+        "lesson_eng_c2_exit"
+      ],
+      "checkpointNodeId": "node_eng_c2_u3_checkpoint"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson_eng_c2_m1_negotiation",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_listening",
+      "skillDomain": "listening",
+      "communicativeFocus": "speaking",
+      "cefrLevel": "C2",
+      "moduleId": "mod_eng_c2_m1",
+      "unitId": "unit_eng_c2_u1",
+      "canDoObjective": "Diplomatik va huquqiy muzokaralarda «Were we to / Should ...» inversiyalari hamda sinonim konnotatsiyalarini yuqori aniqlikda qöllaydi.",
+      "canDoObjectiveRu": "Применяет тонкие условные инверсии (Were we to / Should...) и точно различает коннотации в переговорах.",
+      "prerequisites": [
+        "node_eng_c1_exit"
+      ],
+      "title": "High-Stakes Negotiation: Hypothetical Inversion & Connotation",
+      "titleRu": "Дипломатические переговоры: инверсия и нюансы смысла",
+      "estimatedMinutes": 14,
+      "summary": "Master diplomatic conditional inversions (Were we to..., Should your ministry...) and legal-policy lexis (stipulate, proviso, indemnity) without burning bridges.",
+      "summaryRu": "Освойте дипломатические инверсии (Were we to..., Should...) и точную договорную лексику (stipulate, proviso, indemnity).",
+      "requiresMastery": false,
+      "officialCefrDisclaimerUz": "Uşbu C2 darsidagi baholaş öquv jarayonidagi tayyorgarlikni tekşiradi; rasmiy xalqaro CEFR sertifikatini bermaydi.",
+      "officialCefrDisclaimerRu": "Оценка в этом уроке C2 проверяет учебный прогресс и не выдаёт официальный международный сертификат CEFR.",
+      "pedagogy17": {
+        "intro": {
+          "uz": "C2 muzokaralarida bitta sözning nozik konnotatsiyasi yoki şartli inversiya (Were we to sign...) kelişuv taqdirini belgilaydi.",
+          "ru": "В переговорах уровня C2 один оттенок слова или дипломатическая инверсия («Were we to sign...») определяют исход соглашения."
+        },
+        "learningObjective": {
+          "uz": "Use formal conditional inversions (Were...to / Should...) and distinguish diplomatic concessions from binding stipulations.",
+          "ru": "Использовать формальные условные инверсии и различать дипломатические уступки и обязательные оговорки."
+        },
+        "warmUp": {
+          "uz": "«If we signed» bilan «Were we to sign» orasidagi rasmiy masofa va diplomatik ohangni soliştiring.",
+          "ru": "Сравним прямое «If we signed» и дистанцированное «Were we to sign»."
+        },
+        "vocabularyItems": [
+          {
+            "word": "stipulate",
+            "uz": "şart qilib belgilamoq",
+            "ru": "оговорить в договоре",
+            "ipa": "/ˈstɪpjuleɪt/"
+          },
+          {
+            "word": "concede",
+            "uz": "haqli ekanini tan olmoq",
+            "ru": "признать правоту",
+            "ipa": "/kənˈsiːd/"
+          },
+          {
+            "word": "proviso",
+            "uz": "alohida qayd (band)",
+            "ru": "специальное условие",
+            "ipa": "/prəˈvaɪzəʊ/"
+          },
+          {
+            "word": "indemnity",
+            "uz": "zararni qoplaş kafolati",
+            "ru": "компенсация ущерба",
+            "ipa": "/ɪnˈdemnəti/"
+          }
+        ],
+        "grammarNote": {
+          "rule": "Hypothetical Inversion: Were + S + to V | Should + S + V1 | Had it not been for + N",
+          "simpleExplanationUz": "«Were we to sign...» kam ehtimolli yoki nozik farazni rasmiy tarzda bildiradi; «Should your ministry guarantee...» esa muloyim kelajak şartini («Agar kafolatlasa») ifodalaydi.",
+          "simpleExplanationRu": "«Were we to + V1» дистанцированно обсуждает гипотетический риск; «Should + S + V1» вежливо вводит возможное будущее условие.",
+          "structure": "Were + S + to V1, S + would V1 | Should + S + V1, S + would/will V1",
+          "positiveExamples": [
+            "Were we to sign the clause as drafted, partners would forfeit grant access.",
+            "Should your ministry guarantee a 30-day review window, we would accept."
+          ],
+          "negativeExamples": [
+            "Were the consortium not to include a proviso, smaller labs would withdraw."
+          ],
+          "questions": [
+            "Might we reframe exclusivity as a right of first refusal?"
+          ],
+          "commonMistakes": [
+            "Using \"Would we sign...\" instead of \"Were we to sign...\" or \"Should we sign...\" in inverted conditionals."
+          ]
+        },
+        "pronunciationFocus": {
+          "uz": "«Proviso» /prəˈvaɪzəʊ/ ikkinçi böğinda /aɪ/ bilan, «indemnity» /ɪnˈdemnəti/ ikkinçi böğinda urğulanadi.",
+          "ru": "В «proviso» ударение на /vaɪ/, в «indemnity» — на /dem/."
+        },
+        "examples": [
+          "Might we reframe it as a right of first refusal?"
+        ],
+        "guidedPractice": {
+          "uz": "Ikki elçining kelişuv bandi suhbatini tinglang va 4 ta C2 kartoçkasini takrorlang.",
+          "ru": "Прослушайте переговоры двух представителей и повторите 4 карточки C2."
+        },
+        "independentPractice": {
+          "uz": "Diplomatik tahlil, inversiya böşliği va muzokara qarşi taklifini bajaring.",
+          "ru": "Выполните анализ диалога, инверсию и устное встречное предложение."
+        },
+        "listeningRef": "media_eng_c2_m1_negotiation_dialogue",
+        "readingRef": "lesson_eng_c2_m1_concept",
+        "speakingTask": {
+          "uz": "Şartnoma bandini muloyim qayta ifodalovçi 4–5 gapli diplomatik qarşi taklif ayting.",
+          "ru": "Устно сформулируйте дипломатичное встречное предложение по пункту договора (4–5 предложений)."
+        },
+        "writingTask": {
+          "uz": "«Were ... to» inversiyasini xatosiz töldiring.",
+          "ru": "Заполните пропуск в инверсии «Were ... to»."
+        },
+        "knowledgeCheck": "q_eng_c2_m1_listen_mcq",
+        "finalQuiz": "q_eng_c2_m1_speaking",
+        "feedbackRules": {
+          "uz": "Izohlar «right of first refusal» va mutlaq eksklyuzivlik farqini tushuntiradi.",
+          "ru": "Комментарии поясняют разницу между преимущественным правом и полной эксклюзивностью."
+        },
+        "summaryAndRevision": {
+          "uz": "4 ta diplomatik muzokara kartoçkasi SRS navbatiga saqlandi.",
+          "ru": "Четыре карточки переговоров добавлены в SRS."
+        }
+      },
+      "steps": [
+        {
+          "id": "lesson_eng_c2_m1_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "Diplomatic Inversion & Precision Lexis",
+          "titleRu": "Дипломатическая инверсия и точность терминов",
+          "content": "In C2 negotiations, distancing structures prevent confrontation: \"Were we to sign...\" explores an unwanted consequence hypothetically, while \"Should your ministry guarantee...\" proposes a constructive condition politely. Pair these with precise contractual terms: stipulate (specify formally), concede (acknowledge a point), proviso (narrow qualifying condition), and indemnity (financial protection against loss).",
+          "contentRu": "На уровне C2 дистанцирующие конструкции снимают конфликтность: «Were we to sign...» мягко обсуждает риск, а «Should your ministry guarantee...» вежливо задаёт условие. Точные термины: stipulate, concede, proviso, indemnity.",
+          "highlightNotes": [
+            "Hypothetical risk: Were we to sign as drafted, partners would forfeit grants.",
+            "Constructive condition: Should you guarantee a 30-day window, we would accept.",
+            "Tactful reframing: Might we reframe it as a right of first refusal?"
+          ]
+        },
+        {
+          "id": "lesson_eng_c2_m1_audio",
+          "stepNumber": 2,
+          "type": "audio_simulation",
+          "title": "Listening: Exclusivity Clause Reframing",
+          "titleRu": "Аудирование: Переговоры по пункту эксклюзивности",
+          "content": "Listen to Envoy A and Envoy B negotiating an exclusivity clause without derailing the consortium agreement.",
+          "contentRu": "Прослушайте диалог двух представителей о переформулировке пункта об эксклюзивности.",
+          "media": {
+            "id": "media_eng_c2_m1_negotiation_dialogue",
+            "kind": "audio",
+            "language": "en",
+            "source": "/lesson-media/english/c2/c2-m1-negotiation-dialogue.wav",
+            "title": "C2 Muzokara: Nozik huquqiy va diplomatik ifodalar",
+            "titleUz": "C2 Muzokara: Nozik huquqiy va diplomatik ifodalar",
+            "titleRu": "Переговоры C2: дипломатические нюансы",
+            "transcript": "Envoy A: Were we to sign the exclusivity clause as drafted, regional partners would forfeit access to open research grants. Might we reframe it as a right of first refusal?\nEnvoy B: Should your ministry guarantee a thirty-day review window, our consortium would be inclined to accept that wording without further indemnity.",
+            "posterImage": "/lesson-media/english/c2/c2-m1-negotiation-table.png",
+            "posterAlt": "Diplomatik davra stoli va kelişuv hujjati tasviri",
+            "posterAltUz": "Diplomatik davra stoli va kelişuv hujjati tasviri",
+            "posterAltRu": "Дипломатический круглый стол и документ соглашения",
+            "durationSeconds": 19.185,
+            "reviewStatus": "approved"
+          },
+          "visualModelData": {
+            "type": "audio_wave",
+            "audioTranscript": "Envoy A: Were we to sign the exclusivity clause as drafted, regional partners would forfeit access to open research grants. Might we reframe it as a right of first refusal?\nEnvoy B: Should your ministry guarantee a thirty-day review window, our consortium would be inclined to accept that wording without further indemnity.",
+            "speakerName": "Envoy A & Envoy B"
+          }
+        },
+        {
+          "id": "lesson_eng_c2_m1_flashcards",
+          "stepNumber": 3,
+          "type": "flashcard",
+          "title": "Negotiation Precision Flashcards",
+          "titleRu": "Карточки: Точность переговоров",
+          "content": "Master these four C2 negotiation and treaty terms.",
+          "contentRu": "Отработайте четыре договорных термина уровня C2.",
+          "flashcards": [
+            {
+              "id": "fc_eng_c2_m1_1",
+              "front": "stipulate",
+              "backUz": "şart qilib belgilamoq",
+              "backRu": "оговорить в договоре",
+              "partOfSpeech": "verb",
+              "ipa": "/ˈstɪpjuleɪt/",
+              "ipaAmE": "/ˈstɪpjuleɪt/",
+              "cefrLevel": "C2",
+              "example": "The grant guidelines stipulate open publication within twelve months.",
+              "exampleUz": "Grant qoidalari ön ikki oy içida oçiq naşr etişni şart qilib belgilaydi.",
+              "exampleRu": "Правила гранта оговаривают открытую публикацию в течение года.",
+              "audioSrc": "/lesson-media/english/c2/c2-m1-stipulate.wav",
+              "imageSrc": "/lesson-media/english/c2/c2-m1-negotiation-table.png",
+              "alt": "Hujjat bandi yoniga qöyilgan qat’iy muhr",
+              "altRu": "Чёткая печать напротив пронумерованного пункта",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            },
+            {
+              "id": "fc_eng_c2_m1_2",
+              "front": "concede",
+              "backUz": "haqli ekanini tan olmoq",
+              "backRu": "признать правоту",
+              "partOfSpeech": "verb",
+              "ipa": "/kənˈsiːd/",
+              "ipaAmE": "/kənˈsiːd/",
+              "cefrLevel": "C2",
+              "example": "Both delegations conceded that a rigid cap could hinder joint research.",
+              "exampleUz": "Har ikki delegatsiya qattiq çegara qöşma tadqiqotga xalaqit berişini tan oldi.",
+              "exampleRu": "Обе делегации признали, что жёсткий лимит может замедлить исследования.",
+              "audioSrc": "/lesson-media/english/c2/c2-m1-concede.wav",
+              "imageSrc": "/lesson-media/english/c2/c2-m1-negotiation-table.png",
+              "alt": "Ikki tarafdan biri yengil baş eggan siluet",
+              "altRu": "Спокойный жест согласия за столом беседы",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            },
+            {
+              "id": "fc_eng_c2_m1_3",
+              "front": "proviso",
+              "backUz": "alohida qayd (band)",
+              "backRu": "специальное условие",
+              "partOfSpeech": "noun",
+              "ipa": "/prəˈvaɪzəʊ/",
+              "ipaAmE": "/prəˈvaɪzoʊ/",
+              "cefrLevel": "C2",
+              "example": "They ratified the treaty with a sunset proviso expiring after five years.",
+              "exampleUz": "Ular şartnomani beş yildan söng tugaydigan alohida qayd bilan tasdiqladi.",
+              "exampleRu": "Договор утвердили со специальным условием прекращения через пять лет.",
+              "audioSrc": "/lesson-media/english/c2/c2-m1-proviso.wav",
+              "imageSrc": "/lesson-media/english/c2/c2-m1-negotiation-table.png",
+              "alt": "Matn pastidagi yulduzça va hoshiya yozuvi",
+              "altRu": "Звёздочка со сноской на полях документа",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            },
+            {
+              "id": "fc_eng_c2_m1_4",
+              "front": "indemnity",
+              "backUz": "zararni qoplaş kafolati",
+              "backRu": "компенсация ущерба",
+              "partOfSpeech": "noun",
+              "ipa": "/ɪnˈdemnəti/",
+              "ipaAmE": "/ɪnˈdemnəti/",
+              "cefrLevel": "C2",
+              "example": "The consortium waived further indemnity once the review period was added.",
+              "exampleUz": "Körib çiqiş muddati qöşilgaç, konsorsium qöşimça zararni qoplaş kafolatidan voz keçdi.",
+              "exampleRu": "После добавления срока проверки консорциум снял требование о допкомпенсации.",
+              "audioSrc": "/lesson-media/english/c2/c2-m1-indemnity.wav",
+              "imageSrc": "/lesson-media/english/c2/c2-m1-negotiation-table.png",
+              "alt": "Himoya soyaboni ostidagi moliyaviy quti",
+              "altRu": "Финансовый портфель под защитным куполом",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson_eng_c2_m1_listen_q",
+          "stepNumber": 4,
+          "type": "interactive_question",
+          "title": "Listening: Diplomatic Trade-Off",
+          "titleRu": "Аудирование: Дипломатический компромисс",
+          "content": "Identify the exact compromise conditions exchanged by Envoy A and Envoy B.",
+          "contentRu": "Определите точные встречные условия, согласованные в диалоге.",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_m1_listen_mcq",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_listening",
+            "skillDomain": "listening",
+            "cefrLevel": "C2",
+            "topic": "Listening: Treaty clause compromise",
+            "difficulty": "hard",
+            "questionType": "multiple_choice",
+            "evaluationMode": "deterministic",
+            "text": "B elçi qaysi şart bajarilsa «birinçi rad etiş huquqi» (right of first refusal) tahririni qöşimça kafolatsiz qabul qilişga tayyor?",
+            "textRu": "При каком условии представитель B готов принять новую формулировку без дополнительной компенсации?",
+            "options": [
+              "Vazirlik 30 kunlik körib çiqiş muddatini kafolatlasa",
+              "Hududiy hamkorlar oçiq grantlardan butunlay voz keçsa",
+              "Mutlaq eksklyuzivlik bandi beş yilga uzaytirilsa",
+              "Qöşimça moliyaviy jarima bandi hujjatga qöşilsa"
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "Hududiy hamkorlar oçiq grantlardan butunlay voz keçsa": {
+                "uz": "A elçi aynan hududiy hamkorlar grantlardan mahrum bölmasligi uçun bandni özgarişini söradi.",
+                "ru": "Представитель A как раз стремится сохранить доступ партнёров к открытым грантам."
+              },
+              "Mutlaq eksklyuzivlik bandi beş yilga uzaytirilsa": {
+                "uz": "Beş yillik muddat emas, 30 kunlik körib çiqiş oynasi şart qilib qöyildi.",
+                "ru": "Речь шла о 30-дневном окне рассмотрения, а не о пятилетнем сроке."
+              },
+              "Qöşimça moliyaviy jarima bandi hujjatga qöşilsa": {
+                "uz": "Aksinça, B elçi qöşimça kafolatsiz («without further indemnity») qabul qilişini aytdi.",
+                "ru": "Наоборот, он готов отказаться от дополнительной компенсации."
+              }
+            },
+            "explanation": "Envoy B agreed to accept the right-of-first-refusal wording without extra indemnity if the ministry guarantees a 30-day review window.",
+            "explanationRu": "Представитель B согласен на новую формулировку без допкомпенсации при гарантии 30-дневного окна проверки.",
+            "wrongFeedback": "B elçining «Should your ministry...» bilan boşlangan şart qismini qayta tinglang.",
+            "wrongFeedbackRu": "Переслушайте условие, с которого начинается реплика представителя B."
+          }
+        },
+        {
+          "id": "lesson_eng_c2_m1_fill_q",
+          "stepNumber": 5,
+          "type": "interactive_question",
+          "title": "Grammar Practice: Hypothetical Inversion",
+          "titleRu": "Грамматика: Дипломатическая инверсия",
+          "content": "Complete the formal inverted hypothetical opener with one verb.",
+          "contentRu": "Впишите один глагол в начале дипломатической условной инверсии.",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_m1_fill",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_grammar",
+            "skillDomain": "grammar",
+            "cefrLevel": "C2",
+            "topic": "Were + S + to V inversion",
+            "difficulty": "hard",
+            "questionType": "fill_blank",
+            "evaluationMode": "deterministic",
+            "text": "Rasmiy faraz inversiyasini bitta söz bilan boşlang: «___ the ministry to withdraw its guarantee, three regional labs would lose accreditation.»",
+            "textRu": "Впишите одно слово в начало условной инверсии: «___ the ministry to withdraw its guarantee, three regional labs would lose accreditation.»",
+            "blankTemplate": "___ the ministry to withdraw its guarantee, three regional labs would lose accreditation.",
+            "options": [],
+            "acceptedAnswers": [
+              "Were"
+            ],
+            "explanation": "Even with a singular subject (\"the ministry\"), formal hypothetical inversion strictly uses subjunctive \"Were + subject + to + V1\".",
+            "explanationRu": "Даже с единственным числом («the ministry») в этой инверсии используется только «Were + подлежащее + to + V1».",
+            "wrongFeedback": "Birlikdagi ega bölsa ham «... + S + to V1» inversiyasida qaysi «to be» subjunctive şakli işlatilişini eslang.",
+            "wrongFeedbackRu": "Вспомните единственно верную форму глагола «to be» для конструкции «... + подлежащее + to + инфинитив»."
+          }
+        },
+        {
+          "id": "lesson_eng_c2_m1_speak_q",
+          "stepNumber": 6,
+          "type": "interactive_question",
+          "title": "Speaking: Diplomatic Counterproposal",
+          "titleRu": "Speaking: Дипломатическое встречное предложение",
+          "content": "Speak for 45–60 seconds proposing a sunset proviso to a joint university agreement, using \"Were we to...\" and \"Should your team...\".",
+          "contentRu": "Сформулируйте устное встречное предложение по университетскому соглашению (45–60 секунд), включив «Were we to...» и «Should your team...».",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_m1_speaking",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_listening",
+            "skillDomain": "speaking",
+            "cefrLevel": "C2",
+            "topic": "Speaking: Diplomatic negotiation counterproposal",
+            "difficulty": "hard",
+            "questionType": "speaking_prompt",
+            "evaluationMode": "self_assessed",
+            "text": "Universitetlararo kelişuvda çeksiz majburiyat örniga muddatli band (sunset proviso) taklif qiluvçi 4–5 gapli diplomatik nutq ayting («Were we to...» va «Should...» bilan).",
+            "textRu": "Подготовьте дипломатичное выступление (4–5 предложений), предлагая ограниченный по сроку пункт вместо бессрочного, с «Were we to...» и «Should...».",
+            "options": [],
+            "sampleResponse": "We readily concede that joint licensing protects early laboratory investment. However, were we to adopt an open-ended exclusivity clause, smaller faculties would forfeit vital public grants. Might we stipulate a three-year sunset proviso instead? Should your board accept a structured renewal review, our faculty would be glad to proceed without further indemnity.",
+            "rubricCriteria": [
+              {
+                "id": "crit_c2_m1_inv",
+                "labelUz": "Har ikki inversiya («Were ... to» va «Should ...») xatosiz işlatildi",
+                "labelRu": "Безошибочно применены обе инверсии («Were ... to» и «Should ...»)"
+              },
+              {
+                "id": "crit_c2_m1_tone",
+                "labelUz": "Diplomatik yon beriş va yumşoq qayta ifodalaş saqlandi",
+                "labelRu": "Выдержан дипломатичный, неконфликтный тон"
+              },
+              {
+                "id": "crit_c2_m1_lex",
+                "labelUz": "Kamida 2 ta C2 atama qöllandi (stipulate, concede, proviso, indemnity)",
+                "labelRu": "Применены минимум 2 термина C2 (stipulate, concede, proviso, indemnity)"
+              }
+            ],
+            "selfAssessmentNoticeUz": "Özini baholaş (mustaqil amaliyot): javobingizni mezonlar böyiça tekşiring; u avtomatik CEFR sertifikati bermaydi.",
+            "selfAssessmentNoticeRu": "Самооценка (самостоятельная практика): проверьте ответ по критериям; задание не выдаёт официальный сертификат CEFR.",
+            "explanation": "Pairing diplomatic concessions with subjunctive inversions allows firm negotiation without alienating partners.",
+            "explanationRu": "Сочетание уступки и дистанцирующих инверсий позволяет твёрдо отстаивать интересы без обострения.",
+            "wrongFeedback": "Nutqingizda ikkala inversiya, diplomatik ohang va C2 muzokara atamalari borligini tekşiring.",
+            "wrongFeedbackRu": "Проверьте наличие обеих инверсий, дипломатичного тона и лексики модуля."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_eng_c2_m1_reinf_conv",
+        "courseId": "course_eng_01",
+        "skillId": "skill_eng_vocab",
+        "skillDomain": "speaking",
+        "cefrLevel": "C2",
+        "topic": "Conversation: Tactful connotation choice",
+        "difficulty": "hard",
+        "questionType": "conversation_completion",
+        "evaluationMode": "deterministic",
+        "dialogueContext": [
+          "Partner: Your auditors spent three extra weeks checking our licensing appendix—frankly, it felt excessive.",
+          "Lead Negotiator (reframing constructively): ___"
+        ],
+        "text": "Hamkorning noroziligini keskinlaştirmasdan, auditni ijobiy konnotatsiya bilan tushuntiruvçi javobni tanlang.",
+        "textRu": "Выберите дипломатичный ответ, переводящий упрёк в позитивную коннотацию.",
+        "options": [
+          "I appreciate the frustration; their thorough scrutiny was meant to safeguard both sides from regulatory surprises.",
+          "Our auditors are simply obstinate, so you just have to live with their nitpicking.",
+          "Would you have signed faster if you had nothing to hide?",
+          "Three weeks is barely anything, so stop complaining about due diligence."
+        ],
+        "correctIndex": 0,
+        "mistakeFeedbackByOption": {
+          "Our auditors are simply obstinate, so you just have to live with their nitpicking.": {
+            "uz": "«obstinate» va «nitpicking» salbiy konnotatsiyaga ega bölib, jamoangiz obro‘sini tuşiradi.",
+            "ru": "Слова «obstinate» и «nitpicking» несут негативную коннотацию и подрывают доверие."
+          },
+          "Would you have signed faster if you had nothing to hide?": {
+            "uz": "Yashirin ayblov muzokarani uzib qöyiş xavfini tuğdiradi.",
+            "ru": "Скрытое обвинение способно сорвать переговоры."
+          },
+          "Three weeks is barely anything, so stop complaining about due diligence.": {
+            "uz": "Hamkor noroziligini mensimaslik diplomatik C2 ohangiga zid.",
+            "ru": "Пренебрежительный тон противоречит деловой дипломатии C2."
+          }
+        },
+        "explanation": "Replacing negative framing (\"excessive\") with positive framing (\"thorough scrutiny ... safeguard both sides\") defuses tension.",
+        "explanationRu": "Замена негативной оценки на «thorough scrutiny» в интересах обеих сторон снимает напряжение.",
+        "wrongFeedback": "Hamkor tuyğusini tan olib, auditni özaro manfaat sifatida ijobiy ifodalagan javobni tanlang.",
+        "wrongFeedbackRu": "Выберите реплику с признанием эмоций партнёра и позитивной коннотацией."
+      }
+    },
+    {
+      "id": "lesson_eng_c2_u1_checkpoint",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_grammar",
+      "skillDomain": "listening",
+      "communicativeFocus": "checkpoint",
+      "cefrLevel": "C2",
+      "moduleId": "mod_eng_c2_m1",
+      "unitId": "unit_eng_c2_u1",
+      "canDoObjective": "«Had it not been for» inversiyasini xatosiz qöllaydi va sinonimlar orasidagi ijobiy-salbiy konnotatsiya farqini aniq ajratadi.",
+      "canDoObjectiveRu": "Безошибочно применяет конструкцию «Had it not been for» и точно различает коннотации синонимов.",
+      "prerequisites": [
+        "node_eng_c2_m1_negotiation"
+      ],
+      "title": "Unit 1 Checkpoint: Sunset Proviso & Connotation",
+      "titleRu": "Проверка раздела 1: Оговорка и коннотации",
+      "estimatedMinutes": 8,
+      "summary": "Confirm Module 1 C2 mastery on treaty closing dialogue, \"Had it not been for\" repair, and connotation calibration.",
+      "summaryRu": "Проверьте освоение модуля 1 C2 на материале закрытия переговоров и нюансов коннотации.",
+      "requiresMastery": true,
+      "officialCefrDisclaimerUz": "Uşbu C2 darsidagi baholaş öquv jarayonidagi tayyorgarlikni tekşiradi; rasmiy xalqaro CEFR sertifikatini bermaydi.",
+      "officialCefrDisclaimerRu": "Оценка в этом уроке C2 проверяет учебный прогресс и не выдаёт официальный международный сертификат CEFR.",
+      "pedagogy17": {
+        "intro": {
+          "uz": "1-bölim sinovi kelişuv matnidagi «Had it not been for» va söz konnotatsiyasini tekşiradi.",
+          "ru": "Проверка раздела 1 оценивает «Had it not been for» и точность коннотаций."
+        },
+        "learningObjective": {
+          "uz": "Distinguish positive vs negative synonym connotations and repair inverted past conditionals.",
+          "ru": "Различать коннотации синонимов и исправлять инверсию условных предложений."
+        },
+        "warmUp": {
+          "uz": "«Prudent» va «obstinate» sözlari muzokara muhitiga qanday ta’sir qilganini tinglang.",
+          "ru": "Послушайте, как выбор между «prudent» и «obstinate» повлиял на переговоры."
+        },
+        "vocabularyItems": [
+          {
+            "word": "prudent",
+            "uz": "ehtiyotkor va uzoqni körar",
+            "ru": "предусмотрительный",
+            "ipa": "/ˈpruːdnt/"
+          }
+        ],
+        "grammarNote": {
+          "rule": "Had it not been for + Noun Phrase, S + would have + V3",
+          "simpleExplanationUz": "«Had it not been for the proviso» = «Agar öşa band bölganida emas / öşa band bölmaganida edi».",
+          "simpleExplanationRu": "«Had it not been for + сущ.» означает «Если бы не ...» в официальном стиле.",
+          "structure": "Had it not been for + N, S + would have + V3",
+          "positiveExamples": [
+            "Had it not been for the sunset proviso, the obligation would have bound both sides indefinitely."
+          ],
+          "negativeExamples": [
+            "Never write \"Had not it been for\"."
+          ],
+          "questions": [
+            "Why did calling the clause \"prudent\" help the closing session?"
+          ],
+          "commonMistakes": [
+            "Placing \"not\" before \"it\" (\"Had not it been for\" is ungrammatical)."
+          ]
+        },
+        "pronunciationFocus": {
+          "uz": "«Indefinitely» /ɪnˈdefɪnətli/ ikkinçi böğinda urğulanadi.",
+          "ru": "В слове «indefinitely» ударение падает на второй слог."
+        },
+        "examples": [
+          "Calling the clause prudent rather than obstinate preserved goodwill."
+        ],
+        "guidedPractice": {
+          "uz": "Yurist va mediator suhbatini tinglang.",
+          "ru": "Прослушайте диалог юриста и медиатора."
+        },
+        "independentPractice": {
+          "uz": "Tinglaş, xato tuzatiş va konnotatsiya juftlaştirişni bajaring.",
+          "ru": "Выполните аудирование, исправление ошибки и сопоставление коннотаций."
+        },
+        "listeningRef": "media_eng_c2_u1_cp_dialogue",
+        "readingRef": "lesson_eng_c2_u1_cp_concept",
+        "speakingTask": {
+          "uz": "Nima uçun muddatli band va töğri sifat tanlovi muhim bölganini 2 gapda ayting.",
+          "ru": "Объясните в 2 предложениях роль оговорки и выбора эпитета."
+        },
+        "writingTask": {
+          "uz": "«Had it not been for» iborasining tuşib qolgan sözini yozing.",
+          "ru": "Заполните пропуск в конструкции «Had it not been for»."
+        },
+        "knowledgeCheck": "q_eng_c2_u1_cp_listen",
+        "finalQuiz": "q_eng_c2_u1_cp_match",
+        "feedbackRules": {
+          "uz": "Izohlar «Had it not been for» söz tartibi va konnotatsiya nozikligini körsatadi.",
+          "ru": "Подсказки разбирают порядок слов в инверсии и смысловые оттенки."
+        },
+        "summaryAndRevision": {
+          "uz": "Sinovdan söng 2-modul (Kinoya va professional tahrir) oçiladi.",
+          "ru": "После проверки открывается модуль 2 (Ирония и редактура)."
+        }
+      },
+      "steps": [
+        {
+          "id": "lesson_eng_c2_u1_cp_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "Checkpoint Focus: \"Had it not been for\" & Connotation",
+          "titleRu": "Фокус проверки: «Had it not been for» и коннотация",
+          "content": "Keep strict word order in \"Had it not been for + noun phrase\" (never \"Had not it been\"). Equally crucial at C2 is connotation: \"prudent\" praises foresight, whereas \"obstinate\" attacks inflexibility.",
+          "contentRu": "Соблюдайте строгий порядок слов «Had it not been for + сущ.» (не «Had not it been»). На C2 критична коннотация: «prudent» одобряет предусмотрительность, а «obstinate» упрекает в упрямстве."
+        },
+        {
+          "id": "lesson_eng_c2_u1_cp_audio",
+          "stepNumber": 2,
+          "type": "audio_simulation",
+          "title": "Listening: Closing Session Reflections",
+          "titleRu": "Аудирование: Итоги заключительной сессии",
+          "content": "Listen to the legal counsel and mediator reviewing what saved the university agreement.",
+          "contentRu": "Прослушайте диалог юриста и медиатора о том, что помогло закрыть соглашение.",
+          "media": {
+            "id": "media_eng_c2_u1_cp_dialogue",
+            "kind": "audio",
+            "language": "en",
+            "source": "/lesson-media/english/c2/c2-u1-cp-dialogue.wav",
+            "title": "C2 1-bölim sinovi: Şartnoma bandi aniqligi",
+            "titleUz": "C2 1-bölim sinovi: Şartnoma bandi aniqligi",
+            "titleRu": "Проверка раздела 1 C2: точность формулировок",
+            "transcript": "Counsel: Had it not been for the sunset proviso, the licensing obligation would have bound both universities indefinitely.\nMediator: Indeed. Calling the clause \"prudent\" rather than \"obstinate\" also helped preserve goodwill at the closing session.",
+            "posterImage": "/lesson-media/english/c2/c2-m1-negotiation-table.png",
+            "posterAlt": "Muzokara stoli va kelişuv bandi",
+            "posterAltUz": "Muzokara stoli va kelişuv bandi",
+            "posterAltRu": "Стол переговоров и пункты договора",
+            "durationSeconds": 13.506,
+            "reviewStatus": "approved"
+          },
+          "visualModelData": {
+            "type": "audio_wave",
+            "audioTranscript": "Counsel: Had it not been for the sunset proviso, the licensing obligation would have bound both universities indefinitely.\nMediator: Indeed. Calling the clause \"prudent\" rather than \"obstinate\" also helped preserve goodwill at the closing session.",
+            "speakerName": "Counsel & Mediator"
+          }
+        },
+        {
+          "id": "lesson_eng_c2_u1_cp_q1",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "Listening: Legal & Diplomatic Impact",
+          "titleRu": "Аудирование: Юридический и дипломатический эффект",
+          "content": "Identify both the legal role of the sunset proviso and the effect of choosing \"prudent\".",
+          "contentRu": "Определите юридический эффект оговорки и роль слова «prudent».",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_u1_cp_listen",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_listening",
+            "skillDomain": "listening",
+            "cefrLevel": "C2",
+            "topic": "C2 Unit 1 Checkpoint listening",
+            "difficulty": "hard",
+            "questionType": "multiple_choice",
+            "evaluationMode": "deterministic",
+            "text": "Suhbatga köra, muddatli band (sunset proviso) va ijobiy sifatning tanlanişi qanday ikki natija berdi?",
+            "textRu": "Какие два эффекта дали ограниченная по сроку оговорка и выбор дипломатичного эпитета?",
+            "options": [
+              "Band universitetlarni muddatsiz majburiyatdan saqladi, «prudent» esa yakuniy yiğilişda xayrixohlikni saqlab qoldi",
+              "Band litsenziyani darhol bekor qildi, «obstinate» esa bahsni tezlaștirdi",
+              "Har ikkala universitet şartnomadan çiqib ketdi",
+              "Mediator bandni hujjatdan olib taşlaşga majbur böldi"
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "Band litsenziyani darhol bekor qildi, «obstinate» esa bahsni tezlaștirdi": {
+                "uz": "Band litsenziyani bekor qilmadi, balki çeksiz muddatga boğlanib qolişning oldini oldi; «obstinate» esa rad etildi.",
+                "ru": "Оговорка предотвратила бессрочность, а слово «obstinate» как раз избежали."
+              },
+              "Har ikkala universitet şartnomadan çiqib ketdi": {
+                "uz": "Yakuniy sessiyada xayrixohlik («goodwill») saqlanib qolgan.",
+                "ru": "На закрытии сохранилась доброжелательная атмосфера."
+              },
+              "Mediator bandni hujjatdan olib taşlaşga majbur böldi": {
+                "uz": "Band olib taşlanmagan, aksinça u muammoning oldini olgan.",
+                "ru": "Оговорку сохранили — именно она защитила стороны."
+              }
+            },
+            "explanation": "The sunset proviso prevented indefinite obligations, while framing the clause as \"prudent\" preserved goodwill.",
+            "explanationRu": "Оговорка сняла риск бессрочного обязательства, а выбор слова «prudent» сохранил доброжелательность.",
+            "wrongFeedback": "Yurist aytgan çeksiz majburiyat xavfi va mediatorning «goodwill» haqidagi izohini qayta tinglang.",
+            "wrongFeedbackRu": "Переслушайте слова юриста о бессрочности и комментарий медиатора о тоне."
+          }
+        },
+        {
+          "id": "lesson_eng_c2_u1_cp_q2",
+          "stepNumber": 4,
+          "type": "interactive_question",
+          "title": "Error Correction: \"Had it not been for\"",
+          "titleRu": "Исправление ошибки: «Had it not been for»",
+          "content": "Select the sentence with exact C2 negative past-conditional inversion.",
+          "contentRu": "Выберите предложение с правильным порядком слов в инверсии.",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_u1_cp_err",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_grammar",
+            "skillDomain": "grammar",
+            "cefrLevel": "C2",
+            "topic": "Had it not been for word order",
+            "difficulty": "hard",
+            "questionType": "error_correction",
+            "evaluationMode": "deterministic",
+            "sentenceWithError": "Had not it been for the mediator's rephrasing, talks would have collapsed.",
+            "text": "Inkor inversiyasi söz tartibi buzilgan gapning töğri şaklini tanlang.",
+            "textRu": "Исправьте порядок слов в отрицательной инверсии.",
+            "options": [
+              "Had it not been for the mediator's rephrasing, talks would have collapsed.",
+              "Hadn't it been for the mediator's rephrasing, talks would collapse.",
+              "If had it not been for the mediator's rephrasing, talks would have collapsed.",
+              "Had it been not for the mediator's rephrasing, talks would have collapsed."
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "Hadn't it been for the mediator's rephrasing, talks would collapse.": {
+                "uz": "Rasmiy inversiyada qisqartma «Hadn't» işlatilmaydi, hamda yakuniy natija ötmişga tegişli («would have collapsed»).",
+                "ru": "В формальной инверсии сокращение «Hadn't» не используется, а результат относится к прошлому."
+              },
+              "If had it not been for the mediator's rephrasing, talks would have collapsed.": {
+                "uz": "Inversiya «If» ni almaştiradi; ikkalasini birga yozib bölmaydi.",
+                "ru": "Инверсия заменяет «If», вместе они не ставятся."
+              },
+              "Had it been not for the mediator's rephrasing, talks would have collapsed.": {
+                "uz": "«not» sözı «been» dan keyin emas, «it» va «been» örtasida turişi şart.",
+                "ru": "Частица «not» должна стоять перед «been», а не после него."
+              }
+            },
+            "explanation": "Formal negative inversion places \"not\" strictly between the pronoun and participle: \"Had it not been for...\".",
+            "explanationRu": "В формальной инверсии «not» стоит строго между «it» и «been»: «Had it not been for...».",
+            "wrongFeedback": "Qisqartmasiz va «If» siz aniq «Had + ega + not + been for» tartibini tanlang.",
+            "wrongFeedbackRu": "Найдите полную форму без «If» и с «not» перед «been»."
+          }
+        },
+        {
+          "id": "lesson_eng_c2_u1_cp_q3",
+          "stepNumber": 5,
+          "type": "interactive_question",
+          "title": "Matching: Diplomatic vs Critical Connotations",
+          "titleRu": "Сопоставление: Дипломатичная и резкая коннотация",
+          "content": "Pair each diplomatic positive descriptor with its blunt negative counterpart.",
+          "contentRu": "Сопоставьте дипломатичное слово с его резким негативным аналогом.",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_u1_cp_match",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_vocab",
+            "skillDomain": "vocabulary",
+            "cefrLevel": "C2",
+            "topic": "Connotation polarity pairs",
+            "difficulty": "hard",
+            "questionType": "word_match",
+            "evaluationMode": "deterministic",
+            "text": "Bir xil xususiyatni diplomatik (ijobiy) va keskin (salbiy) ifodalovçi söz juftlarini moslaştiring.",
+            "textRu": "Сопоставьте положительно и отрицательно окрашенные синонимы.",
+            "options": [],
+            "matchPairs": [
+              {
+                "id": "mp_c2_u1_1",
+                "left": "prudent (careful)",
+                "right": "timid (fearful)"
+              },
+              {
+                "id": "mp_c2_u1_2",
+                "left": "resolute (firm)",
+                "right": "obstinate (rigid)"
+              },
+              {
+                "id": "mp_c2_u1_3",
+                "left": "frugal (economical)",
+                "right": "stingy (miserly)"
+              },
+              {
+                "id": "mp_c2_u1_4",
+                "left": "candid (open)",
+                "right": "blunt (tactless)"
+              }
+            ],
+            "explanation": "Knowing connotation pairs lets C2 speakers praise firmness (\"resolute\") without accusing partners (\"obstinate\").",
+            "explanationRu": "Владение парами коннотаций позволяет сохранять такт и точность на переговорах.",
+            "wrongFeedback": "Har bir ijobiy xislatning salbiy bo‘yoqli juftini ma’no böyiça soliştiring.",
+            "wrongFeedbackRu": "Соотнесите каждое одобрительное слово с его критическим аналогом."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_eng_c2_u1_cp_reinf_text",
+        "courseId": "course_eng_01",
+        "skillId": "skill_eng_vocab",
+        "skillDomain": "vocabulary",
+        "cefrLevel": "C2",
+        "topic": "Sunset proviso terminology",
+        "difficulty": "hard",
+        "questionType": "text_input",
+        "evaluationMode": "deterministic",
+        "text": "Şartnomadagi «alohida qayd / cheklovçi band» ma’nosini beruvçi C2 atamasini yozing (7 harfli, p harfi bilan boşlanadi).",
+        "textRu": "Напишите семибуквенный термин C2 на букву «p», означающий специальное условие или оговорку в договоре.",
+        "options": [],
+        "acceptedAnswers": [
+          "proviso"
+        ],
+        "explanation": "A \"proviso\" is a formal qualifying clause or condition attached to an agreement.",
+        "explanationRu": "«Proviso» — специальное условие или оговорка в официальном соглашении.",
+        "wrongFeedback": "«Sunset ___» birikmasida işlatilgan, «p» harfi bilan boşlanadigan 7 harfli atamani eslang.",
+        "wrongFeedbackRu": "Вспомните договорный термин из сочетания «sunset ___»."
+      }
+    },
+    {
+      "id": "lesson_eng_c2_m2_irony_editing",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_reading",
+      "skillDomain": "reading",
+      "communicativeFocus": "writing",
+      "cefrLevel": "C2",
+      "moduleId": "mod_eng_c2_m2",
+      "unitId": "unit_eng_c2_u2",
+      "canDoObjective": "Badiiy va publitsistik matnlardagi kinoya (understatement) va noaniqlikni aniqlaydi, qisqartirilgan sifatdosh oborotlari bilan matnni yuqori saviyada tahrirlaydi.",
+      "canDoObjectiveRu": "Распознаёт иронию и преуменьшение в публицистике и выполняет глубокую редактуру с краткими причастными оборотами.",
+      "prerequisites": [
+        "node_eng_c2_u1_checkpoint"
+      ],
+      "title": "Irony, Understatement & Editorial Conciseness",
+      "titleRu": "Ирония, преуменьшение и профессиональная редактура",
+      "estimatedMinutes": 14,
+      "summary": "Decode British/editorial understatement and irony, strip verbose filler (\"due to the fact that\"), and condense clauses with reduced non-finite openings.",
+      "summaryRu": "Распознавайте иронию и преуменьшение, избавляйтесь от многословия и уплотняйте текст причастными оборотами.",
+      "requiresMastery": false,
+      "officialCefrDisclaimerUz": "Uşbu C2 darsidagi baholaş öquv jarayonidagi tayyorgarlikni tekşiradi; rasmiy xalqaro CEFR sertifikatini bermaydi.",
+      "officialCefrDisclaimerRu": "Оценка в этом уроке C2 проверяет учебный прогресс и не выдаёт официальный международный сертификат CEFR.",
+      "pedagogy17": {
+        "intro": {
+          "uz": "C2 darajada muallif «six-hour delay was hardly an inconvenience» deganda u maqtamayapti — bu ötkir kinoya (understatement). Tahrirçi esa ortiqça sözlarni kesib matn zarbasini kuçaytiradi.",
+          "ru": "На уровне C2 фраза о шестичасовой задержке как «едва ли неудобстве» — это острая ирония, а редактура усиливает текст за счёт лаконичности."
+        },
+        "learningObjective": {
+          "uz": "Interpret ironic understatement accurately and tighten verbose prose with reduced non-finite clauses.",
+          "ru": "Точно считывать иронию и сжимать многословный текст через краткие неличные обороты."
+        },
+        "warmUp": {
+          "uz": "«Due to the fact that» (5 söz) örniga «because» (1 söz) qanday aniqlik berişini tahlil qilamiz.",
+          "ru": "Посмотрим, как замена «due to the fact that» на «because» усиливает редакционный стиль."
+        },
+        "vocabularyItems": [
+          {
+            "word": "understatement",
+            "uz": "ataylab pasaytirib aytiş",
+            "ru": "намеренное преуменьшение",
+            "ipa": "/ˌʌndəˈsteɪtmənt/"
+          },
+          {
+            "word": "verbose",
+            "uz": "haddan taşqari çözilgan",
+            "ru": "многословный",
+            "ipa": "/vɜːˈbəʊs/"
+          },
+          {
+            "word": "trenchant",
+            "uz": "ötkir va aniq",
+            "ru": "меткий и острый",
+            "ipa": "/ˈtrentʃənt/"
+          },
+          {
+            "word": "equivocal",
+            "uz": "ikki ma’noli (noaniq)",
+            "ru": "двусмысленный",
+            "ipa": "/ɪˈkwɪvəkl/"
+          }
+        ],
+        "grammarNote": {
+          "rule": "Reduced Non-Finite Clauses (Stripped of..., Written in...) & Editorial Trimming",
+          "simpleExplanationUz": "«Stripped of padded phrases, the critique lands twice as sharply» — «When it is stripped...» ning qisqartirilgan şakli bölib, ortiqça yordamçi sözlarni olib taşlaydi. «Due to the fact that» -> «because», «at this point in time» -> «now».",
+          "simpleExplanationRu": "Краткий причастный оборот («Stripped of padded phrases, the critique...») убирает лишние связки. Устраняйте канцеляризмы: «due to the fact that» -> «because», «in order to» -> «to».",
+          "structure": "Past Participle (V3) + phrase, S + V",
+          "positiveExamples": [
+            "Stripped of padded phrases, the critique lands twice as sharply.",
+            "Written in haste, the column buried its central thesis."
+          ],
+          "negativeExamples": [
+            "Avoid equivocal filler like \"it could potentially maybe seem\"."
+          ],
+          "questions": [
+            "Why did the columnist call a six-hour delay \"hardly an inconvenience\"?"
+          ],
+          "commonMistakes": [
+            "Reading ironic understatement literally as praise or approval."
+          ]
+        },
+        "pronunciationFocus": {
+          "uz": "«Equivocal» /ɪˈkwɪvəkl/ ikkinçi böğinda, «verbose» /vɜːˈbəʊs/ ikkinçi böğinda urğulanadi.",
+          "ru": "В «equivocal» ударение на /kwɪ/, в «verbose» — на втором слоге."
+        },
+        "examples": [
+          "Stripped of padded phrases, the critique lands twice as sharply."
+        ],
+        "guidedPractice": {
+          "uz": "Boş muharrir va tahrirçi suhbatini tinglang hamda 4 ta tahrir kartoçkasini örganing.",
+          "ru": "Прослушайте диалог редакторов и изучите 4 карточки редактуры."
+        },
+        "independentPractice": {
+          "uz": "Kinoya tahlili, ortiqça sözlarni kesiş va paragraf tahririni bajaring.",
+          "ru": "Выполните анализ иронии, правку многословия и редактуру абзаца."
+        },
+        "listeningRef": "media_eng_c2_m2_irony_dialogue",
+        "readingRef": "lesson_eng_c2_m2_concept",
+        "speakingTask": {
+          "uz": "Kundalik hayotda uşraydigan kinoyali understatement misolini 2 gapda izohlang.",
+          "ru": "Приведите и поясните пример ироничного преуменьшения (2 предложения)."
+        },
+        "writingTask": {
+          "uz": "Çözilgan publitsistik xatboşini yarmigaça qisqartirib, ötkir va aniq tahrirlang.",
+          "ru": "Сократите многословный абзац вдвое, сохранив точность и остроту."
+        },
+        "knowledgeCheck": "q_eng_c2_m2_listen_mcq",
+        "finalQuiz": "q_eng_c2_m2_writing",
+        "feedbackRules": {
+          "uz": "Izohlar sözma-söz tarjima va kinoyaviy ma’no farqini ochadi.",
+          "ru": "Комментарии различают буквальный смысл и иронию."
+        },
+        "summaryAndRevision": {
+          "uz": "4 ta tahrir va uslub kartoçkasi SRS navbatiga qöşildi.",
+          "ru": "Четыре карточки редактуры добавлены в SRS."
+        }
+      },
+      "steps": [
+        {
+          "id": "lesson_eng_c2_m2_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "Irony, Understatement & Reduced Clauses",
+          "titleRu": "Ирония, преуменьшение и краткие обороты",
+          "content": "Ironic understatement deliberately downplays a glaring failure (\"a six-hour rail delay was hardly an inconvenience\") to sharpen criticism—never read it literally. In C2 editing, tighten verbose prose by replacing multi-word padding (\"due to the fact that\" -> \"because\", \"at this point in time\" -> \"now\") and opening with crisp reduced passive clauses (\"Stripped of jargon, the report...\").",
+          "contentRu": "Ироничное преуменьшение намеренно приуменьшает очевидный провал, усиливая критику — не воспринимайте его буквально. При редактуре C2 заменяйте канцеляризмы короткими словами и применяйте сжатые пассивные обороты («Stripped of jargon...»).",
+          "highlightNotes": [
+            "Understatement: Calling a 6-hour delay \"hardly an inconvenience\" = sharp irony.",
+            "Trimming: \"due to the fact that\" -> \"because\"; \"at this point in time\" -> \"now\".",
+            "Reduced clause: Stripped of padding, the critique lands twice as sharply."
+          ]
+        },
+        {
+          "id": "lesson_eng_c2_m2_audio",
+          "stepNumber": 2,
+          "type": "audio_simulation",
+          "title": "Listening: Newsroom Copy-Editing Session",
+          "titleRu": "Аудирование: Редактура колонки в редакции",
+          "content": "Listen to the chief editor and copy editor examining an ironic rail column and cutting wordiness.",
+          "contentRu": "Прослушайте диалог главного и выпускающего редакторов об иронии и сокращении колонки.",
+          "media": {
+            "id": "media_eng_c2_m2_irony_dialogue",
+            "kind": "audio",
+            "language": "en",
+            "source": "/lesson-media/english/c2/c2-m2-irony-dialogue.wav",
+            "title": "C2 Kinoya va tahrir: Yaşirin ma’no va ixçamlik",
+            "titleUz": "C2 Kinoya va tahrir: Yaşirin ma’no va ixçamlik",
+            "titleRu": "Ирония и редактура C2",
+            "transcript": "Chief Editor: When the columnist writes that a six-hour rail delay was \"hardly an inconvenience worth mentioning,\" that is textbook understatement, not praise.\nCopy Editor: Right. Stripped of padded phrases like \"due to the fact that,\" the critique lands twice as sharply in half the word count.",
+            "posterImage": "/lesson-media/english/c2/c2-m2-editorial-desk.png",
+            "posterAlt": "Tahrir varagi, qizil tuzatiş çiziqlari va lupa tasviri",
+            "posterAltUz": "Tahrir varagi, qizil tuzatiş çiziqlari va lupa tasviri",
+            "posterAltRu": "Редакционный лист, красные правки и лупа",
+            "durationSeconds": 15.28,
+            "reviewStatus": "approved"
+          },
+          "visualModelData": {
+            "type": "audio_wave",
+            "audioTranscript": "Chief Editor: When the columnist writes that a six-hour rail delay was \"hardly an inconvenience worth mentioning,\" that is textbook understatement, not praise.\nCopy Editor: Right. Stripped of padded phrases like \"due to the fact that,\" the critique lands twice as sharply in half the word count.",
+            "speakerName": "Chief Editor & Copy Editor"
+          }
+        },
+        {
+          "id": "lesson_eng_c2_m2_flashcards",
+          "stepNumber": 3,
+          "type": "flashcard",
+          "title": "Editorial & Rhetoric Flashcards",
+          "titleRu": "Карточки: Редактура и риторика",
+          "content": "Learn these four C2 editorial precision terms.",
+          "contentRu": "Изучите четыре редакторских термина уровня C2.",
+          "flashcards": [
+            {
+              "id": "fc_eng_c2_m2_1",
+              "front": "understatement",
+              "backUz": "ataylab pasaytirib aytiş",
+              "backRu": "намеренное преуменьшение",
+              "partOfSpeech": "noun",
+              "ipa": "/ˌʌndəˈsteɪtmənt/",
+              "ipaAmE": "/ˌʌndərˈsteɪtmənt/",
+              "cefrLevel": "C2",
+              "example": "Calling the nationwide blackout a \"minor flicker\" was dry understatement.",
+              "exampleUz": "Butun mamlakatdagi elektr uzilişini «kiçik miltillaş» deyiş quruq ataylab pasaytirib aytiş edi.",
+              "exampleRu": "Назвать масштабный сбой «лёгким мерцанием» было сухим намеренным преуменьшением.",
+              "audioSrc": "/lesson-media/english/c2/c2-m2-understatement.wav",
+              "imageSrc": "/lesson-media/english/c2/c2-m2-editorial-desk.png",
+              "alt": "Ulkan toğ oldiga qöyilgan kiçik ölçov belgisi",
+              "altRu": "Крошечная метка рядом с огромной горной вершиной",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            },
+            {
+              "id": "fc_eng_c2_m2_2",
+              "front": "verbose",
+              "backUz": "haddan taşqari çözilgan",
+              "backRu": "многословный",
+              "partOfSpeech": "adjective",
+              "ipa": "/vɜːˈbəʊs/",
+              "ipaAmE": "/vɜːrˈboʊs/",
+              "cefrLevel": "C2",
+              "example": "Trimming verbose transitions turned the essay into a memorable op-ed.",
+              "exampleUz": "Haddan taşqari çözilgan ötişlarni qisqartiriş esseni yodda qolarli maqolaga aylantirdi.",
+              "exampleRu": "Удаление многословных связок превратило эссе в яркую колонку.",
+              "audioSrc": "/lesson-media/english/c2/c2-m2-verbose.wav",
+              "imageSrc": "/lesson-media/english/c2/c2-m2-editorial-desk.png",
+              "alt": "Uzun çigal lentalar bilan tölgan varaq",
+              "altRu": "Лист, перегруженный длинными запутанными строками",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            },
+            {
+              "id": "fc_eng_c2_m2_3",
+              "front": "trenchant",
+              "backUz": "ötkir va aniq",
+              "backRu": "меткий и острый",
+              "partOfSpeech": "adjective",
+              "ipa": "/ˈtrentʃənt/",
+              "ipaAmE": "/ˈtrentʃənt/",
+              "cefrLevel": "C2",
+              "example": "Her trenchant commentary exposed the hidden subsidy in two paragraphs.",
+              "exampleUz": "Uning ötkir va aniq şarhi ikki xatboşida yaşirin subsidiyani fosh etdi.",
+              "exampleRu": "Её меткий и острый комментарий вскрыл скрытую субсидию за два абзаца.",
+              "audioSrc": "/lesson-media/english/c2/c2-m2-trenchant.wav",
+              "imageSrc": "/lesson-media/english/c2/c2-m2-editorial-desk.png",
+              "alt": "Nişon örtasiga qadalgan kumuş qalam uçi",
+              "altRu": "Тонкий серебряный наконечник точно в центре цели",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            },
+            {
+              "id": "fc_eng_c2_m2_4",
+              "front": "equivocal",
+              "backUz": "ikki ma’noli (noaniq)",
+              "backRu": "двусмысленный",
+              "partOfSpeech": "adjective",
+              "ipa": "/ɪˈkwɪvəkl/",
+              "ipaAmE": "/ɪˈkwɪvəkl/",
+              "cefrLevel": "C2",
+              "example": "Readers rejected the agency's equivocal apology that blamed \"unforeseen conditions\".",
+              "exampleUz": "Öquvçilar «kutilmagan holatlar»ni ayblagan agentlikning ikki ma’noli uzrini rad etdi.",
+              "exampleRu": "Читатели отвергли двусмысленное извинение ведомства со ссылкой на обстоятельства.",
+              "audioSrc": "/lesson-media/english/c2/c2-m2-equivocal.wav",
+              "imageSrc": "/lesson-media/english/c2/c2-m2-editorial-desk.png",
+              "alt": "Qarama-qarşi tomonga körsatuvçi ikki strelka",
+              "altRu": "Две стрелки, указывающие в противоположные стороны",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson_eng_c2_m2_q1",
+          "stepNumber": 4,
+          "type": "interactive_question",
+          "title": "Listening: Reading Irony Accurately",
+          "titleRu": "Аудирование: Точное понимание иронии",
+          "content": "Determine how the editors interpret the columnist’s phrase about the rail delay.",
+          "contentRu": "Определите, как редакторы трактуют фразу колумниста о шестичасовой задержке.",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_m2_listen_mcq",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_listening",
+            "skillDomain": "listening",
+            "cefrLevel": "C2",
+            "topic": "Listening: Irony vs literal reading",
+            "difficulty": "hard",
+            "questionType": "multiple_choice",
+            "evaluationMode": "deterministic",
+            "text": "Boş muharrir va tahrirçi 6 soatlik poyezd keçikişi haqidagi «hardly an inconvenience» jumlasini qanday baholadi?",
+            "textRu": "Как редакторы оценили выражение «hardly an inconvenience» о шестичасовой задержке поезда?",
+            "options": [
+              "Maqtov emas, balki namuna darajasidagi kinoya (understatement); ortiqça sözlar olib taşlangaç tanqid ikki baravar ötkirlaşadi",
+              "Muallif temir yöl xizmatidan mamnun ekanining dalili sifatida",
+              "Matndan butunlay öçiriş kerak bölgan grammatik nuqson sifatida",
+              "6 soatlik keçikiş haqiqatan ham arzimas muammo ekanining tasdiği sifatida"
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "Muallif temir yöl xizmatidan mamnun ekanining dalili sifatida": {
+                "uz": "Boş muharrir buning maqtov emasligini («not praise») aniq ta’kidladi.",
+                "ru": "Главный редактор прямо подчеркнул, что это не похвала («not praise»)."
+              },
+              "Matndan butunlay öçiriş kerak bölgan grammatik nuqson sifatida": {
+                "uz": "Kinoya saqlanadi; faqat «due to the fact that» kabi ortiqça çözilgan iboralar olib taşlanadi.",
+                "ru": "Ирония сохраняется; сокращают именно многословные штампы."
+              },
+              "6 soatlik keçikiş haqiqatan ham arzimas muammo ekanining tasdiği sifatida": {
+                "uz": "Bu sözma-söz xato talqin; ataylab pasaytirib aytiş tanqidni kuçaytiradi.",
+                "ru": "Буквальное прочтение здесь ошибочно — это ироничное преуменьшение."
+              }
+            },
+            "explanation": "The chief editor classifies the line as textbook understatement (ironic criticism), strengthened when padded phrases are cut.",
+            "explanationRu": "Редакторы определяют фразу как классическое преуменьшение (иронию), которое звучит острее после сокращения лишних слов.",
+            "wrongFeedback": "Boş muharrirning «textbook understatement» va tahrirçining qisqartiriş haqidagi fikrini qayta tinglang.",
+            "wrongFeedbackRu": "Переслушайте оценку главного редактора и комментарий об усилении критики."
+          }
+        },
+        {
+          "id": "lesson_eng_c2_m2_err_q",
+          "stepNumber": 5,
+          "type": "interactive_question",
+          "title": "Editorial Repair: Cutting Verbose Padding",
+          "titleRu": "Редактура: Устранение многословия",
+          "content": "Choose the trenchant C2 edit that preserves every fact while eliminating deadwood.",
+          "contentRu": "Выберите точный редакторский вариант C2 без многословия и искажения фактов.",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_m2_err",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_reading",
+            "skillDomain": "writing",
+            "cefrLevel": "C2",
+            "topic": "Editorial conciseness transformation",
+            "difficulty": "hard",
+            "questionType": "error_correction",
+            "evaluationMode": "deterministic",
+            "sentenceWithError": "Due to the fact that the municipality failed to maintain the signaling equipment at this point in time, commuters are currently experiencing prolonged delays.",
+            "text": "Haddan taşqari çözilgan jumlani ma’no yöqotmasdan eng ötkir va ixçam tahrir qilingan variantini tanlang.",
+            "textRu": "Выберите наиболее лаконичную редакцию предложения без потери смысла.",
+            "options": [
+              "Because the city neglected signaling upkeep, commuters now face prolonged delays.",
+              "Due to the fact of city signaling neglect at this current point in time, delays are happening.",
+              "Commuters are late because city trains are always terrible.",
+              "Because signaling equipment was maintained poorly, commuters face no issues."
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "Due to the fact of city signaling neglect at this current point in time, delays are happening.": {
+                "uz": "«Due to the fact of» va «at this current point in time» hali ham ortiqça çözilgan va ğayritabiiy.",
+                "ru": "Канцеляризмы и тавтология всё ещё сохранены."
+              },
+              "Commuters are late because city trains are always terrible.": {
+                "uz": "Bu asl faktni (signalizatsiya ta’miri) tüşirib qoldirib, haddan taşqari umumlaştiriş qöygan.",
+                "ru": "Утерян конкретный факт о сигнализации и добавлено необоснованное обобщение."
+              },
+              "Because signaling equipment was maintained poorly, commuters face no issues.": {
+                "uz": "Asl ma’no («prolonged delays») teskarisiga özgarib qolgan.",
+                "ru": "Смысл искажён на противоположный («no issues»)."
+              }
+            },
+            "explanation": "Replacing \"Due to the fact that\" with \"Because\", \"failed to maintain\" with \"neglected\", and \"at this point in time\" with \"now\" cuts word count in half with sharper clarity.",
+            "explanationRu": "Замена громоздких оборотов точными глаголами и «now» сокращает объём вдвое, усиливая ясность.",
+            "wrongFeedback": "Barcha asl faktlarni (signalizatsiya + uzoq keçikiş) saqlab, ortiqça iboralarni olib taşlagan variantni tanlang.",
+            "wrongFeedbackRu": "Выберите лаконичный вариант, сохраняющий все исходные факты."
+          }
+        },
+        {
+          "id": "lesson_eng_c2_m2_write_q",
+          "stepNumber": 6,
+          "type": "interactive_question",
+          "title": "Writing: Tighten a Verbose Editorial",
+          "titleRu": "Writing: Редактура многословной колонки",
+          "content": "Edit this bloated 65-word draft down to 25–35 crisp words using one reduced passive clause and one touch of dry understatement: \"In light of the fact that the new ticketing portal crashed three times in the course of the opening morning, it is perhaps reasonable to suggest that the launch did not go as smoothly as officials had originally promised in their press releases, and users were understandably frustrated when they could not purchase passes.\"",
+          "contentRu": "Сократите громоздкий черновик (65 слов) до 25–35 чётких слов, используя краткий причастный оборот и тонкое преуменьшение.",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_m2_writing",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_reading",
+            "skillDomain": "writing",
+            "cefrLevel": "C2",
+            "topic": "Writing: High-precision editorial tightening",
+            "difficulty": "hard",
+            "questionType": "writing_prompt",
+            "evaluationMode": "self_assessed",
+            "text": "Tepada berilgan 65 sözli çözilgan qoralamani 25–35 sözli ötkir va ixçam maqola xatboşisiga aylantiring (bitta qisqartirilgan passiv oborot va yengil understatement bilan).",
+            "textRu": "Отредактируйте громоздкий 65-словный черновик выше до 25–35 точных слов, применив краткий пассивный оборот и лёгкую иронию.",
+            "options": [],
+            "sampleResponse": "Plagued by three crashes on its opening morning, the new ticketing portal fell rather short of official promises. Locked out of buying passes, commuters had every reason to question the rushed rollout.",
+            "rubricCriteria": [
+              {
+                "id": "crit_c2_m2_trim",
+                "labelUz": "Matn 25–35 sözgaça ixçamlaştirilib, «in light of the fact that» kabi ortiqça qatlamlar kesildi",
+                "labelRu": "Объём сокращён до 25–35 слов без канцелярских штампов"
+              },
+              {
+                "id": "crit_c2_m2_red",
+                "labelUz": "Kamida bitta qisqartirilgan sifatdosh oboroti (Plagued by / Locked out...) işlatildi",
+                "labelRu": "Использован краткий причастный оборот в начале предложения"
+              },
+              {
+                "id": "crit_c2_m2_irony",
+                "labelUz": "Yengil kinoya (understatement: «fell rather short») va barcha asosiy faktlar saqlandi",
+                "labelRu": "Сохранены исходные факты и тонкое ироничное преуменьшение"
+              }
+            ],
+            "selfAssessmentNoticeUz": "Özini baholaş (mustaqil amaliyot): javobingizni mezonlar böyiça tekşiring; u avtomatik CEFR sertifikati bermaydi.",
+            "selfAssessmentNoticeRu": "Самооценка (самостоятельная практика): проверьте ответ по критериям; задание не выдаёт официальный сертификат CEFR.",
+            "explanation": "Cutting deadwood by half while introducing reduced clauses and dry understatement reflects C2 editorial craft.",
+            "explanationRu": "Сокращение объёма вдвое с краткими оборотами и тонкой иронией — признак редакторского мастерства C2.",
+            "wrongFeedback": "Matningiz ixçamligi, qisqartirilgan oborot va barcha faktlar saqlanganini tekşiring.",
+            "wrongFeedbackRu": "Проверьте лаконичность, наличие краткого оборота и сохранность всех фактов."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_eng_c2_m2_reinf_order",
+        "courseId": "course_eng_01",
+        "skillId": "skill_eng_grammar",
+        "skillDomain": "grammar",
+        "cefrLevel": "C2",
+        "topic": "Reduced passive clause order",
+        "difficulty": "hard",
+        "questionType": "sentence_order",
+        "evaluationMode": "deterministic",
+        "text": "Qisqartirilgan passiv oborot bilan boşlanuvçi tahririy gapni töğri tartibda joylaştiring.",
+        "textRu": "Соберите предложение, начинающееся с краткого пассивного причастного оборота.",
+        "options": [],
+        "orderedTokens": [
+          "Stripped",
+          "of",
+          "jargon,",
+          "the",
+          "editorial",
+          "gained",
+          "clarity."
+        ],
+        "explanation": "Reduced passive participle \"Stripped of jargon\" modifies the matching subject \"the editorial\" directly after the comma.",
+        "explanationRu": "Краткий пассивный оборот «Stripped of jargon» относится напрямую к подлежащему «the editorial».",
+        "wrongFeedback": "Avval qisqartirilgan passiv sifatdosh oborotini, verguldan keyin tahririy maqola va natijani joylaștiring.",
+        "wrongFeedbackRu": "Начните с краткого пассивного оборота, а после запятой поставьте подлежащее и глагол."
+      }
+    },
+    {
+      "id": "lesson_eng_c2_u2_checkpoint",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_reading",
+      "skillDomain": "reading",
+      "communicativeFocus": "checkpoint",
+      "cefrLevel": "C2",
+      "moduleId": "mod_eng_c2_m2",
+      "unitId": "unit_eng_c2_u2",
+      "canDoObjective": "Tahririy suhbatdan asosiy tuzatişni aniqlaydi, çözilgan iboralarni bir sözga almashtiradi va ritorik vositalarni ajratadi.",
+      "canDoObjectiveRu": "Выявляет суть редакторской правки, заменяет многословные штампы и классифицирует риторические приёмы.",
+      "prerequisites": [
+        "node_eng_c2_m2_irony_editing"
+      ],
+      "title": "Unit 2 Checkpoint: Op-Ed Tightening & Rhetoric",
+      "titleRu": "Проверка раздела 2: Редактура и риторические приёмы",
+      "estimatedMinutes": 8,
+      "summary": "Validate Module 2 C2 editing skills on an op-ed revision call, one-word conciseness replacements, and rhetorical device classification.",
+      "summaryRu": "Проверьте навыки редактуры C2: диалог об очерке, однословные замены и риторические приёмы.",
+      "requiresMastery": true,
+      "officialCefrDisclaimerUz": "Uşbu C2 darsidagi baholaş öquv jarayonidagi tayyorgarlikni tekşiradi; rasmiy xalqaro CEFR sertifikatini bermaydi.",
+      "officialCefrDisclaimerRu": "Оценка в этом уроке C2 проверяет учебный прогресс и не выдаёт официальный международный сертификат CEFR.",
+      "pedagogy17": {
+        "intro": {
+          "uz": "2-bölim sinovi tahririy aniqlik va ritorik vositalar farqini tekşiradi.",
+          "ru": "Проверка раздела 2 оценивает точность редактуры и знание риторических приёмов."
+        },
+        "learningObjective": {
+          "uz": "Verify concise editing and identification of irony, litotes, antithesis, and euphemism.",
+          "ru": "Проверить лаконичную правку и различение иронии, литоты, антитезы и эвфемизма."
+        },
+        "warmUp": {
+          "uz": "Yozuvçi açiliş gapini qisqartiriş orqali nimani saqlab qolmoqçi ekanini tinglang.",
+          "ru": "Обратите внимание, что сохранит автор при сокращении первого предложения."
+        },
+        "vocabularyItems": [
+          {
+            "word": "litotes",
+            "uz": "inkor orqali yumşoq tasdiq",
+            "ru": "литота (двойное отрицание)",
+            "ipa": "/laɪˈtəʊtiːz/"
+          }
+        ],
+        "grammarNote": {
+          "rule": "Concise Replacements & Rhetorical Devices (Irony, Litotes, Antithesis, Euphemism)",
+          "simpleExplanationUz": "«Not insignificant» — litotes (inkor orqali tasdiq); «at this point in time» -> «now»; «in the event that» -> «if».",
+          "simpleExplanationRu": "«Not insignificant» — пример литоты; «in the event that» заменяется на «if».",
+          "structure": "Written in haste, the op-ed buried its thesis.",
+          "positiveExamples": [
+            "Tightening the opening removes ambiguity without dulling the ironic edge."
+          ],
+          "negativeExamples": [
+            "Avoid redundant double modifiers like \"completely unique\" or \"past history\"."
+          ],
+          "questions": [
+            "What buried the op-ed's central thesis?"
+          ],
+          "commonMistakes": [
+            "Over-editing until the writer's ironic voice disappears completely."
+          ]
+        },
+        "pronunciationFocus": {
+          "uz": "«Ambiguity» /ˌæmbɪˈɡjuːəti/ sözida urğu /ˈɡjuː/ böğinida tuşadi.",
+          "ru": "В слове «ambiguity» ударение падает на слог «gu»."
+        },
+        "examples": [
+          "Tightening the opening removes ambiguity without dulling the ironic edge."
+        ],
+        "guidedPractice": {
+          "uz": "Muharrir va muallif suhbatini tinglang.",
+          "ru": "Прослушайте диалог редактора и автора."
+        },
+        "independentPractice": {
+          "uz": "Tinglaş, bitta sözga qisqartiriş va ritorika juftlaştirişini bajaring.",
+          "ru": "Выполните аудирование, замену штампа и сопоставление риторики."
+        },
+        "listeningRef": "media_eng_c2_u2_cp_dialogue",
+        "readingRef": "lesson_eng_c2_u2_cp_concept",
+        "speakingTask": {
+          "uz": "Yaxşi tahrir nega muallif ovozini öçirmasligi kerakligini 2 gapda ayting.",
+          "ru": "Объясните в 2 предложениях, почему редактура не должна стирать авторский тон."
+        },
+        "writingTask": {
+          "uz": "«In the event that» iborasining bitta sözli muqobilini yozing.",
+          "ru": "Замените «in the event that» одним словом."
+        },
+        "knowledgeCheck": "q_eng_c2_u2_cp_listen",
+        "finalQuiz": "q_eng_c2_u2_cp_match",
+        "feedbackRules": {
+          "uz": "Izohlar tahririy ixçamlik va ritorik vositalar farqini körsatadi.",
+          "ru": "Комментарии поясняют различие риторических приёмов."
+        },
+        "summaryAndRevision": {
+          "uz": "Sinov yakunlangaç 3-modul (Zid qaraşlarni qayta ifodalaş) oçiladi.",
+          "ru": "После проверки открывается модуль 3 (Перифраз полярных позиций)."
+        }
+      },
+      "steps": [
+        {
+          "id": "lesson_eng_c2_u2_cp_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "Checkpoint Tip: Precision Without Losing Voice",
+          "titleRu": "Подсказка: Точность без потери интонации",
+          "content": "Great C2 editing deletes redundant clauses and vague ambiguity while keeping rhetorical bite (irony, antithesis, litotes). Cut four-word conjunctions like \"in the event that\" down to one clear word (\"if\").",
+          "contentRu": "Хорошая редактура C2 убирает лишние придаточные и двусмысленность, сохраняя остроту стиля (иронию, антитезу, литоту). Громоздкие связки вроде «in the event that» заменяйте одним словом («if»)."
+        },
+        {
+          "id": "lesson_eng_c2_u2_cp_audio",
+          "stepNumber": 2,
+          "type": "audio_simulation",
+          "title": "Listening: Tightening an Op-Ed Lead",
+          "titleRu": "Аудирование: Правка вступления колонки",
+          "content": "Listen to the editor and writer revising a hurried op-ed draft.",
+          "contentRu": "Прослушайте беседу редактора и автора о доработке вступления статьи.",
+          "media": {
+            "id": "media_eng_c2_u2_cp_dialogue",
+            "kind": "audio",
+            "language": "en",
+            "source": "/lesson-media/english/c2/c2-u2-cp-dialogue.wav",
+            "title": "C2 2-bölim sinovi: Tahririy ixçamlaştiriş",
+            "titleUz": "C2 2-bölim sinovi: Tahririy ixçamlaştiriş",
+            "titleRu": "Проверка раздела 2 C2: редакционная точность",
+            "transcript": "Editor: Written in haste, the op-ed buried its central thesis under three redundant clauses.\nWriter: Fair point. Tightening the opening sentence removes the ambiguity without dulling the ironic edge.",
+            "posterImage": "/lesson-media/english/c2/c2-m2-editorial-desk.png",
+            "posterAlt": "Tahrir stoli va lupa tasviri",
+            "posterAltUz": "Tahrir stoli va lupa tasviri",
+            "posterAltRu": "Редакционный стол и лупа",
+            "durationSeconds": 11.872,
+            "reviewStatus": "approved"
+          },
+          "visualModelData": {
+            "type": "audio_wave",
+            "audioTranscript": "Editor: Written in haste, the op-ed buried its central thesis under three redundant clauses.\nWriter: Fair point. Tightening the opening sentence removes the ambiguity without dulling the ironic edge.",
+            "speakerName": "Editor & Writer"
+          }
+        },
+        {
+          "id": "lesson_eng_c2_u2_cp_q1",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "Listening: Diagnosis & Fix",
+          "titleRu": "Аудирование: Диагноз и решение",
+          "content": "Identify the problem in the draft and what the revision preserves.",
+          "contentRu": "Определите недостаток черновика и что сохранится после правки.",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_u2_cp_listen",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_listening",
+            "skillDomain": "listening",
+            "cefrLevel": "C2",
+            "topic": "C2 Unit 2 Checkpoint listening",
+            "difficulty": "hard",
+            "questionType": "multiple_choice",
+            "evaluationMode": "deterministic",
+            "text": "Muharrir maqola qoralamasida qanday muammoni topdi va yozuvçi qanday natija kutmoqda?",
+            "textRu": "Какую проблему указал редактор и какой результат ожидает автор от правки?",
+            "options": [
+              "Asosiy tezis uçta ortiqça band ostida kömilib qolgan; açiliş gapini ixçamlaştiriş kinoya qirrasini öçirmasdan noaniqlikni olib taşlaydi",
+              "Maqolada faktlar notöğri bölgan; butun matnni noldan qayta yoziş kerak",
+              "Kinoya haddan taşqari keskin çiqqan; uni töliq olib taşlaşga kelişildi",
+              "Maqola juda qisqa bölib qolgan; yana uçta xatboşi qöşiş kerak"
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "Maqolada faktlar notöğri bölgan; butun matnni noldan qayta yoziş kerak": {
+                "uz": "Faktik xato emas, ortiqça bandlar («three redundant clauses») muammosi aytildi.",
+                "ru": "Речь шла о лишних придаточных, а не о фактических ошибках."
+              },
+              "Kinoya haddan taşqari keskin çiqqan; uni töliq olib taşlaşga kelişildi": {
+                "uz": "Aksinça, yozuvçi kinoyaviy ötkirlikni saqlab qolişni («without dulling the ironic edge») ta’kidladi.",
+                "ru": "Наоборот, автор сохраняет ироническую остроту."
+              },
+              "Maqola juda qisqa bölib qolgan; yana uçta xatboşi qöşiş kerak": {
+                "uz": "Maqola qisqa emas, aksinça ortiqça sözlardan tozalanishi kerak.",
+                "ru": "Статью нужно сжать, а не расширять."
+              }
+            },
+            "explanation": "Three redundant clauses buried the thesis; tightening the lead removes ambiguity while keeping the ironic edge.",
+            "explanationRu": "Три лишних оборота скрыли тезис; сжатие вступления убирает двусмысленность, сохраняя иронию.",
+            "wrongFeedback": "Muharrir aytgan «redundant clauses» va yozuvçining «ironic edge» iborasini qayta tinglang.",
+            "wrongFeedbackRu": "Переслушайте диагноз редактора и ответ автора о сохранении иронии."
+          }
+        },
+        {
+          "id": "lesson_eng_c2_u2_cp_q2",
+          "stepNumber": 4,
+          "type": "interactive_question",
+          "title": "Production: Single-Word Replacement",
+          "titleRu": "Практика: Замена штампа одним словом",
+          "content": "Replace the wordy phrase \"in the event that\" with one plain English word.",
+          "contentRu": "Замените громоздкое «in the event that» одним простым английским словом.",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_u2_cp_text",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_vocab",
+            "skillDomain": "writing",
+            "cefrLevel": "C2",
+            "topic": "Editorial conciseness single-word edit",
+            "difficulty": "medium",
+            "questionType": "text_input",
+            "evaluationMode": "deterministic",
+            "text": "«In the event that the server fails, switch to backup» gapidagi «In the event that» iborasini bitta aniq inglizça söz bilan almashtiring.",
+            "textRu": "Замените «In the event that» в предложении «In the event that the server fails...» одним точным английским словом.",
+            "options": [],
+            "acceptedAnswers": [
+              "If",
+              "if"
+            ],
+            "explanation": "\"In the event that\" is classic bureaucratic padding for the two-letter conjunction \"if\".",
+            "explanationRu": "Громоздкий канцеляризм «in the event that» заменяется коротким союзом «if».",
+            "wrongFeedback": "Şart ma’nosini beradigan eng qisqa, ikki harfli inglizça boğlovçini yozing.",
+            "wrongFeedbackRu": "Напишите самый короткий условный союз из двух букв."
+          }
+        },
+        {
+          "id": "lesson_eng_c2_u2_cp_q3",
+          "stepNumber": 5,
+          "type": "interactive_question",
+          "title": "Matching: Rhetorical Devices",
+          "titleRu": "Сопоставление: Риторические приёмы",
+          "content": "Match each C2 rhetorical term to its concrete journalistic example.",
+          "contentRu": "Сопоставьте каждый риторический приём C2 с его примером.",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_u2_cp_match",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_reading",
+            "skillDomain": "reading",
+            "cefrLevel": "C2",
+            "topic": "Rhetorical devices classification",
+            "difficulty": "hard",
+            "questionType": "word_match",
+            "evaluationMode": "deterministic",
+            "text": "Har bir ritorik vositani uning matndagi aniq namunasi bilan juftlaștiring.",
+            "textRu": "Сопоставьте название риторического приёма с его примером.",
+            "options": [],
+            "matchPairs": [
+              {
+                "id": "mp_c2_u2_1",
+                "left": "litotes",
+                "right": "\"The budget shortfall is not insignificant.\""
+              },
+              {
+                "id": "mp_c2_u2_2",
+                "left": "understatement",
+                "right": "\"A six-hour blackout was mildly inconvenient.\""
+              },
+              {
+                "id": "mp_c2_u2_3",
+                "left": "antithesis",
+                "right": "\"Bold promises in March; quiet cuts in October.\""
+              },
+              {
+                "id": "mp_c2_u2_4",
+                "left": "euphemism",
+                "right": "\"Workforce right-sizing\" instead of layoffs"
+              }
+            ],
+            "explanation": "Recognizing litotes, understatement, antithesis, and euphemism unlocks subtext in C2 journalism and essays.",
+            "explanationRu": "Различение литоты, преуменьшения, антитезы и эвфемизма раскрывает подтекст публицистики C2.",
+            "wrongFeedback": "Ikkilanma inkor, pasaytirib aytiş, qarama-qarşi kontrast va yumşatib atash farqini tekşiring.",
+            "wrongFeedbackRu": "Сравните двойное отрицание, преуменьшение, контраст и смягчающую замену."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_eng_c2_u2_cp_reinf_fill",
+        "courseId": "course_eng_01",
+        "skillId": "skill_eng_vocab",
+        "skillDomain": "writing",
+        "cefrLevel": "C2",
+        "topic": "Replacing verbose prepositional phrases",
+        "difficulty": "medium",
+        "questionType": "fill_blank",
+        "evaluationMode": "deterministic",
+        "text": "«Due to the fact that» iborasini bitta sözga qisqartirib böş örinni töldiring: «___ the bridge closed overnight, freight detoured north.»",
+        "textRu": "Замените «Due to the fact that» одним словом: «___ the bridge closed overnight, freight detoured north.»",
+        "blankTemplate": "___ the bridge closed overnight, freight detoured north.",
+        "options": [],
+        "acceptedAnswers": [
+          "Because",
+          "Since"
+        ],
+        "explanation": "Single-word subordinators (\"Because\", \"Since\") cleanly replace the five-word filler \"Due to the fact that\".",
+        "explanationRu": "Однословные союзы («Because», «Since») полностью заменяют громоздкое «Due to the fact that».",
+        "wrongFeedback": "Sabab bildiruvçi bitta aniq boğlovçi sözini yozing.",
+        "wrongFeedbackRu": "Впишите однословный союз причины."
+      }
+    },
+    {
+      "id": "lesson_eng_c2_m3_rephrasing",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_vocab",
+      "skillDomain": "writing",
+      "communicativeFocus": "writing",
+      "cefrLevel": "C2",
+      "moduleId": "mod_eng_c2_m3",
+      "unitId": "unit_eng_c2_u3",
+      "canDoObjective": "Qarama-qarşi nuqtayi nazarlarni xolis atributsiya (contend / maintain) va murakkab nominal qoliplar bilan ma’no yöqotmasdan qayta ifodalaydi.",
+      "canDoObjectiveRu": "Беспристрастно перефразирует полярные позиции с помощью нейтральных глаголов атрибуции и сложных именных структур.",
+      "prerequisites": [
+        "node_eng_c2_u2_checkpoint"
+      ],
+      "title": "Impartial Synthesis: Neutral Attribution & Framing",
+      "titleRu": "Беспристрастный перифраз: нейтральная атрибуция",
+      "estimatedMinutes": 14,
+      "summary": "Paraphrase polarized arguments faithfully using neutral attribution verbs (contend, maintain, posit) instead of loaded verbs (boast, admit, whine).",
+      "summaryRu": "Передавайте противоположные позиции объективно, выбирая нейтральные глаголы атрибуции вместо оценочных.",
+      "requiresMastery": false,
+      "officialCefrDisclaimerUz": "Uşbu C2 darsidagi baholaş öquv jarayonidagi tayyorgarlikni tekşiradi; rasmiy xalqaro CEFR sertifikatini bermaydi.",
+      "officialCefrDisclaimerRu": "Оценка в этом уроке C2 проверяет учебный прогресс и не выдаёт официальный международный сертификат CEFR.",
+      "pedagogy17": {
+        "intro": {
+          "uz": "Xolis tahlilçi «critics admit» yoki «sponsors boast» demaydi — çunki bu fe’llar yashirin tarafkashlik qöşadi. C2 sintezida «contend» va «maintain» muvozanatni saqlaydi.",
+          "ru": "Беспристрастный аналитик избегает оценочных глаголов вроде «boast» или «admit», используя нейтральные «contend» и «maintain»."
+        },
+        "learningObjective": {
+          "uz": "Separate neutral attribution from loaded framing and synthesize opposing positions without distortion.",
+          "ru": "Отделять нейтральную атрибуцию от предвзятой и синтезировать противоположные мнения без искажений."
+        },
+        "warmUp": {
+          "uz": "«Proponents boast» bilan «Proponents contend» orasidagi xolislik farqini soliştiring.",
+          "ru": "Сравните эмоциональную окраску «proponents boast» и нейтрального «proponents contend»."
+        },
+        "vocabularyItems": [
+          {
+            "word": "impartial",
+            "uz": "xolis (betaraf)",
+            "ru": "беспристрастный",
+            "ipa": "/ɪmˈpɑːʃl/"
+          },
+          {
+            "word": "contention",
+            "uz": "bahsli da’vo",
+            "ru": "спорное утверждение",
+            "ipa": "/kənˈtenʃn/"
+          },
+          {
+            "word": "reconcile",
+            "uz": "murosa qildirmoq",
+            "ru": "примирить позиции",
+            "ipa": "/ˈrekənsaɪl/"
+          },
+          {
+            "word": "nuance",
+            "uz": "nozik ma’no qirrasi",
+            "ru": "тонкий смысловой оттенок",
+            "ipa": "/ˈnjuːɑːns/"
+          }
+        ],
+        "grammarNote": {
+          "rule": "Neutral Attribution Verbs (contend / maintain / posit) & Complex Nominal Framing",
+          "simpleExplanationUz": "Xolis atributsiya fe’llari (contend, maintain, argue, observe) har ikki tomon fikrini teng vaznda beradi. «Admit», «concede», «boast», «dismiss» esa muallifning öz bahosini singdiradi.",
+          "simpleExplanationRu": "Нейтральные глаголы (contend, maintain, argue) сохраняют объективность; оценочные (boast, admit, dismiss) навязывают позицию автора.",
+          "structure": "Proponents contend that ..., whereas critics maintain that ...",
+          "positiveExamples": [
+            "Proponents contend that congestion pricing funds cleaner transit, whereas retailers maintain that surcharges erode margins."
+          ],
+          "negativeExamples": [
+            "Avoid loaded verbs like \"boast\", \"whine\", or \"admit\" in neutral summaries."
+          ],
+          "questions": [
+            "Why does \"maintain\" keep a briefing more impartial than \"admit\"?"
+          ],
+          "commonMistakes": [
+            "Giving one side a neutral verb (\"explain\") and the opposing side a biased verb (\"allege\" or \"complain\")."
+          ]
+        },
+        "pronunciationFocus": {
+          "uz": "«Nuance» /ˈnjuːɑːns/ va «reconcile» /ˈrekənsaɪl/ talaffuziga e’tibor bering.",
+          "ru": "Обратите внимание на произношение «nuance» /ˈnjuːɑːns/ и «reconcile» /ˈrekənsaɪl/."
+        },
+        "examples": [
+          "Neutral attribution keeps our briefing impartial."
+        ],
+        "guidedPractice": {
+          "uz": "Ma’ruzachi va rais suhbatini tinglang hamda 4 ta C2 kartoçkasini takrorlang.",
+          "ru": "Прослушайте диалог докладчика и председателя и изучите 4 карточки."
+        },
+        "independentPractice": {
+          "uz": "Xolis atributsiya tanlovi, mediator dialogi va qarama-qarşi qaraşlar sintezini bajaring.",
+          "ru": "Выполните выбор атрибуции, диалог медиатора и письменный перифраз."
+        },
+        "listeningRef": "media_eng_c2_m3_rephrasing_dialogue",
+        "readingRef": "lesson_eng_c2_m3_concept",
+        "speakingTask": {
+          "uz": "Ikkita zid fikrni xolis «whereas» va neytral fe’llar bilan 3 gapda oğzaki jamlang.",
+          "ru": "Устно обобщите две противоположные позиции беспристрастно (3 предложения)."
+        },
+        "writingTask": {
+          "uz": "Sun’iy intellekt baholovi haqidagi ikki zid maqolani 4–5 gapda xolis qayta ifodalang.",
+          "ru": "Напишите беспристрастный синтез двух полярных мнений об ИИ в образовании (4–5 предложений)."
+        },
+        "knowledgeCheck": "q_eng_c2_m3_neutral_mcq",
+        "finalQuiz": "q_eng_c2_m3_writing",
+        "feedbackRules": {
+          "uz": "Izohlar yashirin tarafkashlik kirituvçi fe’llarni (boast, complain, admit) fosh etadi.",
+          "ru": "Комментарии показывают, какие глаголы вносят скрытую предвзятость."
+        },
+        "summaryAndRevision": {
+          "uz": "4 ta xolis parafraz kartoçkasi SRS navbatiga saqlandi.",
+          "ru": "Четыре карточки перифраза добавлены в SRS."
+        }
+      },
+      "steps": [
+        {
+          "id": "lesson_eng_c2_m3_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "Neutral Attribution & Symmetric Framing",
+          "titleRu": "Нейтральная атрибуция и симметрия позиций",
+          "content": "At C2, impartiality lives in verb choice. Pairing \"proponents explain\" with \"critics complain\" quietly tilts the reader toward proponents. Keep attribution symmetric using neutral reporting verbs—contend, maintain, argue, posit, note—and complex nominal contrasts (\"at the heart of the contention lies a trade-off between...\").",
+          "contentRu": "На уровне C2 беспристрастность зависит от выбора глаголов. Связка «proponents explain ... critics complain» скрыто навязывает оценку. Сохраняйте симметрию через нейтральные глаголы (contend, maintain, argue, note) и точные именные рамки.",
+          "highlightNotes": [
+            "Symmetric neutral: Proponents contend that..., whereas retailers maintain that...",
+            "Loaded (avoid in briefings): Proponents boast... / Critics whine or admit...",
+            "Nominal framing: At the heart of the contention lies a trade-off between X and Y."
+          ]
+        },
+        {
+          "id": "lesson_eng_c2_m3_audio",
+          "stepNumber": 2,
+          "type": "audio_simulation",
+          "title": "Listening: Congestion Pricing Briefing",
+          "titleRu": "Аудирование: Нейтральная сводка о платном въезде",
+          "content": "Listen to the rapporteur and chair contrasting impartial attribution with loaded reporting verbs.",
+          "contentRu": "Прослушайте беседу докладчика и председателя о нейтральной передаче противоположных аргументов.",
+          "media": {
+            "id": "media_eng_c2_m3_rephrasing_dialogue",
+            "kind": "audio",
+            "language": "en",
+            "source": "/lesson-media/english/c2/c2-m3-rephrasing-dialogue.wav",
+            "title": "C2 Qayta ifodalaş: Zid pozitsiyalarni xolis jamlash",
+            "titleUz": "C2 Qayta ifodalaş: Zid pozitsiyalarni xolis jamlash",
+            "titleRu": "Перифраз C2: нейтральное изложение позиций",
+            "transcript": "Rapporteur: Proponents contend that congestion pricing funds cleaner transit, whereas retailers maintain that delivery surcharges erode thin margins.\nChair: Notice how neutral attribution (\"contend\", \"maintain\") keeps our briefing impartial, unlike loaded verbs such as \"boast\" or \"admit.\"",
+            "posterImage": "/lesson-media/english/c2/c2-m3-synthesis-bridge.png",
+            "posterAlt": "Ikki qarama-qarşi ravoqni markaziy toşda birlaştiruvçi köprik",
+            "posterAltUz": "Ikki qarama-qarşi ravoqni markaziy toşda birlaştiruvçi köprik",
+            "posterAltRu": "Мост, соединяющий две противоположные арки в центре",
+            "durationSeconds": 18.267,
+            "reviewStatus": "approved"
+          },
+          "visualModelData": {
+            "type": "audio_wave",
+            "audioTranscript": "Rapporteur: Proponents contend that congestion pricing funds cleaner transit, whereas retailers maintain that delivery surcharges erode thin margins.\nChair: Notice how neutral attribution (\"contend\", \"maintain\") keeps our briefing impartial, unlike loaded verbs such as \"boast\" or \"admit.\"",
+            "speakerName": "Rapporteur & Chair"
+          }
+        },
+        {
+          "id": "lesson_eng_c2_m3_flashcards",
+          "stepNumber": 3,
+          "type": "flashcard",
+          "title": "Synthesis & Framing Flashcards",
+          "titleRu": "Карточки: Синтез и беспристрастность",
+          "content": "Master these four C2 mediation and paraphrasing terms.",
+          "contentRu": "Изучите четыре термина C2 для нейтрального перифраза.",
+          "flashcards": [
+            {
+              "id": "fc_eng_c2_m3_1",
+              "front": "impartial",
+              "backUz": "xolis (betaraf)",
+              "backRu": "беспристрастный",
+              "partOfSpeech": "adjective",
+              "ipa": "/ɪmˈpɑːʃl/",
+              "ipaAmE": "/ɪmˈpɑːrʃl/",
+              "cefrLevel": "C2",
+              "example": "An impartial summary gives both camps equally accurate attribution.",
+              "exampleUz": "Xolis xulosa har ikki taraf fikrini teng aniqlikda yetkazadi.",
+              "exampleRu": "Беспристрастное резюме с равной точностью передаёт обе стороны.",
+              "audioSrc": "/lesson-media/english/c2/c2-m3-impartial.wav",
+              "imageSrc": "/lesson-media/english/c2/c2-m3-synthesis-bridge.png",
+              "alt": "Teng muvozanatda turgan oltin tarozi",
+              "altRu": "Идеально уравновешенные золотые чаши весов",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            },
+            {
+              "id": "fc_eng_c2_m3_2",
+              "front": "contention",
+              "backUz": "bahsli da’vo",
+              "backRu": "спорное утверждение",
+              "partOfSpeech": "noun",
+              "ipa": "/kənˈtenʃn/",
+              "ipaAmE": "/kənˈtenʃn/",
+              "cefrLevel": "C2",
+              "example": "The central point of contention is how surcharges affect small couriers.",
+              "exampleUz": "Asosiy bahsli da’vo qöşimça tölovlar kiçik kuryerlarga qanday ta’sir qilişidir.",
+              "exampleRu": "Центральный пункт спора — влияние сборов на малых перевозчиков.",
+              "audioSrc": "/lesson-media/english/c2/c2-m3-contention.wav",
+              "imageSrc": "/lesson-media/english/c2/c2-m3-synthesis-bridge.png",
+              "alt": "Markaziy çiziq ikki tarafidagi qarama-qarşi bloklar",
+              "altRu": "Два блока напротив друг друга по обе стороны черты",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            },
+            {
+              "id": "fc_eng_c2_m3_3",
+              "front": "reconcile",
+              "backUz": "murosa qildirmoq",
+              "backRu": "примирить позиции",
+              "partOfSpeech": "verb",
+              "ipa": "/ˈrekənsaɪl/",
+              "ipaAmE": "/ˈrekənsaɪl/",
+              "cefrLevel": "C2",
+              "example": "Off-peak exemptions helped reconcile environmental goals with retail margins.",
+              "exampleUz": "Tungi imtiyozlar ekologiya maqsadlari bilan savdo foydasini murosa qildirişga yordam berdi.",
+              "exampleRu": "Льготы вне пиковых часов помогли примирить экологию и интересы бизнеса.",
+              "audioSrc": "/lesson-media/english/c2/c2-m3-reconcile.wav",
+              "imageSrc": "/lesson-media/english/c2/c2-m3-synthesis-bridge.png",
+              "alt": "Bir-biriga tutaşgan ikki yarim ravoq",
+              "altRu": "Две полуарки, сомкнувшиеся в едином своде",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            },
+            {
+              "id": "fc_eng_c2_m3_4",
+              "front": "nuance",
+              "backUz": "nozik ma’no qirrasi",
+              "backRu": "тонкий смысловой оттенок",
+              "partOfSpeech": "noun",
+              "ipa": "/ˈnjuːɑːns/",
+              "ipaAmE": "/ˈnuːɑːns/",
+              "cefrLevel": "C2",
+              "example": "Lazy paraphrasing strips away the legal nuance that distinguishes the two proposals.",
+              "exampleUz": "Yuzaki qayta ifodalaş ikki taklifni ajratib turuvçi huquqiy nozik ma’no qirrasini yöqotadi.",
+              "exampleRu": "Небрежный перифраз стирает юридическую тонкость, разделяющую два проекта.",
+              "audioSrc": "/lesson-media/english/c2/c2-m3-nuance.wav",
+              "imageSrc": "/lesson-media/english/c2/c2-m3-synthesis-bridge.png",
+              "alt": "Bir rangning beş xil oçiq-töq tusi",
+              "altRu": "Плавный переход пяти близких тонов одного цвета",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson_eng_c2_m3_q1",
+          "stepNumber": 4,
+          "type": "interactive_question",
+          "title": "Framing Audit: Spot the Truly Impartial Summary",
+          "titleRu": "Аудит стиля: Выберите беспристрастное резюме",
+          "content": "Select the sentence that summarizes both sides of a school-phone debate without subtle bias.",
+          "contentRu": "Выберите предложение, передающее обе стороны спора о телефонах в школе без скрытой предвзятости.",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_m3_neutral_mcq",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_vocab",
+            "skillDomain": "writing",
+            "cefrLevel": "C2",
+            "topic": "Impartial vs loaded attribution",
+            "difficulty": "hard",
+            "questionType": "multiple_choice",
+            "evaluationMode": "deterministic",
+            "text": "Maktabda telefon çegirlovi bahsini yashirin tarafkashliksiz, eng xolis ifodalagan jumlani tanlang.",
+            "textRu": "Выберите наиболее беспристрастную формулировку спора об ограничении телефонов в школе.",
+            "options": [
+              "Educators contend that phone-free classrooms deepen focus, whereas some parents maintain that direct contact remains vital during emergencies.",
+              "Wise educators prove that phone bans help learning, while anxious parents complain about losing constant control.",
+              "Teachers boast that banning phones fixes everything, though parents finally admit screens are distracting.",
+              "Parents obviously make a stronger safety case than rigid school administrators."
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "Wise educators prove that phone bans help learning, while anxious parents complain about losing constant control.": {
+                "uz": "«Wise / prove» va «anxious / complain» açiq tarafkashlik kiritgan.",
+                "ru": "Эпитеты «wise/anxious» и глаголы «prove/complain» нарушают нейтральность."
+              },
+              "Teachers boast that banning phones fixes everything, though parents finally admit screens are distracting.": {
+                "uz": "«boast» va «finally admit» yuklamali (loaded) fe’llar bölib, har ikki tarafni buzib körsatadi.",
+                "ru": "Глаголы «boast» и «finally admit» несут оценочный подтекст."
+              },
+              "Parents obviously make a stronger safety case than rigid school administrators.": {
+                "uz": "«obviously» va «rigid» muallifning bir tomonlama hukmini bildiradi.",
+                "ru": "«Obviously» и «rigid» выдают предвзятость автора."
+              }
+            },
+            "explanation": "Symmetric neutral verbs (\"contend ... whereas ... maintain\") represent both camps fairly without loaded adjectives.",
+            "explanationRu": "Симметричные нейтральные глаголы («contend ... whereas ... maintain») передают обе стороны объективно.",
+            "wrongFeedback": "Baho beruvçi sifatlar va tarafkash fe’llardan (boast, complain, prove, rigid) xoli jumlani tanlang.",
+            "wrongFeedbackRu": "Выберите вариант без оценочных эпитетов и предвзятых глаголов."
+          }
+        },
+        {
+          "id": "lesson_eng_c2_m3_conv_q",
+          "stepNumber": 5,
+          "type": "interactive_question",
+          "title": "Dialogue: Balanced Mediation",
+          "titleRu": "Диалог: Нейтральная медиация",
+          "content": "Choose the mediator summary that accurately bridges both viewpoints without taking sides.",
+          "contentRu": "Выберите резюме медиатора, точно отражающее обе позиции без принятия стороны.",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_m3_conv",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_vocab",
+            "skillDomain": "speaking",
+            "cefrLevel": "C2",
+            "topic": "Conversation: Impartial mediation summary",
+            "difficulty": "hard",
+            "questionType": "conversation_completion",
+            "evaluationMode": "deterministic",
+            "dialogueContext": [
+              "Retailer: Overnight delivery fees will squeeze small bakeries out of the city center.",
+              "Transit Planner: Without congestion revenue, we cannot double electric bus frequency.",
+              "Mediator: ___"
+            ],
+            "text": "Mediator har ikki tarafning asosiy xavotirini buzmasdan murosa nuqtasiga yöl oçuvçi qaysi jumlani aytişi kerak?",
+            "textRu": "Какая реплика медиатора беспристрастно объединит обе позиции для поиска компромисса?",
+            "options": [
+              "Both priorities are clear: funding cleaner transit while protecting small-merchant viability—could off-peak exemptions reconcile the two?",
+              "The planner clearly has better math, so small bakeries should just raise bread prices.",
+              "The retailer is right that city transit fees are unfair; let us scrap the whole plan.",
+              "Since neither side agrees, there is no point discussing exemptions today."
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "The planner clearly has better math, so small bakeries should just raise bread prices.": {
+                "uz": "Mediator bir tarafni yoqlab hukm çiqarmasligi kerak.",
+                "ru": "Медиатор не должен принимать одну из сторон."
+              },
+              "The retailer is right that city transit fees are unfair; let us scrap the whole plan.": {
+                "uz": "Bu rejalovçining transport maqsadini butunlay inkor qiladi.",
+                "ru": "Эта реплика игнорирует цель развития экологичного транспорта."
+              },
+              "Since neither side agrees, there is no point discussing exemptions today.": {
+                "uz": "Muhokamani yopib qöyiş murosa izlaş vazifasiga zid.",
+                "ru": "Прекращение диалога противоречит задаче медиации."
+              }
+            },
+            "explanation": "Naming both legitimate priorities impartially and proposing a concrete bridge (\"off-peak exemptions\") reflects C2 mediation.",
+            "explanationRu": "Точное обозначение обеих целей и предложение моста («off-peak exemptions») соответствует медиации C2.",
+            "wrongFeedback": "Ikkala tomon manfaatini xolis tan olib, murosa mexanizmini taklif qilgan javobni tanlang.",
+            "wrongFeedbackRu": "Выберите реплику, признающую оба интереса и предлагающую путь к компромиссу."
+          }
+        },
+        {
+          "id": "lesson_eng_c2_m3_write_q",
+          "stepNumber": 6,
+          "type": "interactive_question",
+          "title": "Writing: Impartial Synthesis of Polarized Views",
+          "titleRu": "Writing: Беспристрастный синтез полярных мнений",
+          "content": "Write a 4–5 sentence impartial briefing summarizing two opposing viewpoints on AI essay feedback in universities—Supporters say instant formative comments aid ESL writers; Critics say over-reliance weakens original voice—using symmetric neutral attribution and a reconciliation angle.",
+          "contentRu": "Напишите беспристрастную сводку (4–5 предложений) двух позиций об ИИ-проверке эссе в вузах с симметричной атрибуцией и компромиссным подходом.",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_m3_writing",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_vocab",
+            "skillDomain": "writing",
+            "cefrLevel": "C2",
+            "topic": "Writing: Impartial opposing-view synthesis",
+            "difficulty": "hard",
+            "questionType": "writing_prompt",
+            "evaluationMode": "self_assessed",
+            "text": "Universitetlarda AI esse tekşiruvi böyiça ikki qarama-qarşi qaraşni (tarafdorlar: tezkor fikr-mulohaza yordam beradi; tanqidçilar: mustaqil uslubni zaiflaştiradi) 4–5 gapda xolis va muvozanatli sintez qilib yozing.",
+            "textRu": "Напишите беспристрастный синтез (4–5 предложений) двух мнений об ИИ-оценке эссе в университетах, сохранив симметрию атрибуции и идею баланса.",
+            "options": [],
+            "sampleResponse": "At the heart of the university debate over AI writing tools lies a tension between accessibility and authorship. Proponents contend that rapid formative feedback helps multilingual students catch structural gaps early, whereas critics maintain that habitual automated rewriting erodes an independent rhetorical voice. Rather than framing the issue as an all-or-nothing choice, several faculties seek to reconcile both concerns by permitting diagnostic comments while prohibiting generated prose. Such calibrated guidelines preserve pedagogical nuance without sacrificing academic integrity.",
+            "rubricCriteria": [
+              {
+                "id": "crit_c2_m3_sym",
+                "labelUz": "Simmetrik xolis atributsiya (contend / maintain) tarafkash sözlarsiz qöllandi",
+                "labelRu": "Использована симметричная нейтральная атрибуция без оценочных глаголов"
+              },
+              {
+                "id": "crit_c2_m3_nom",
+                "labelUz": "Murakkab nominal ramka («At the heart of... lies...») va aniq parafraz işlatildi",
+                "labelRu": "Применены сложная именная структура и точный перифраз"
+              },
+              {
+                "id": "crit_c2_m3_rec",
+                "labelUz": "Ikkala nuqtayi nazarni murosa qildiruvçi muvozanatli xulosa berildi",
+                "labelRu": "Предложен взвешенный путь примирения позиций"
+              }
+            ],
+            "selfAssessmentNoticeUz": "Özini baholaş (mustaqil amaliyot): javobingizni mezonlar böyiça tekşiring; u avtomatik CEFR sertifikati bermaydi.",
+            "selfAssessmentNoticeRu": "Самооценка (самостоятельная практика): проверьте ответ по критериям; задание не выдаёт официальный сертификат CEFR.",
+            "explanation": "Balancing opposing claims with neutral verbs, nominal framing, and a nuanced reconciliation path represents peak C2 writing.",
+            "explanationRu": "Баланс аргументов через нейтральную атрибуцию, именную рамку и поиск синтеза — эталон письма C2.",
+            "wrongFeedback": "Matningizda simmetrik neytral fe’llar, tarafkashlik yöqligi va murosa qismi borligini tekşiring.",
+            "wrongFeedbackRu": "Проверьте нейтральность глаголов, симметрию позиций и вывод о компромиссе."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_eng_c2_m3_reinf_order",
+        "courseId": "course_eng_01",
+        "skillId": "skill_eng_grammar",
+        "skillDomain": "grammar",
+        "cefrLevel": "C2",
+        "topic": "Complex nominal framing inversion",
+        "difficulty": "hard",
+        "questionType": "sentence_order",
+        "evaluationMode": "deterministic",
+        "text": "Murakkab nominal ramkali C2 inversiya gapini töğri tartibda joylaştiring.",
+        "textRu": "Соберите предложение C2 со сложной именной рамкой и инверсией.",
+        "options": [],
+        "orderedTokens": [
+          "At",
+          "the",
+          "core",
+          "of",
+          "policy",
+          "debates",
+          "lies",
+          "trust."
+        ],
+        "explanation": "Locative/abstract fronting (\"At the core of policy debates\") inverts subject and verb (\"lies trust\") for rhetorical weight.",
+        "explanationRu": "Вынос абстрактного обстоятельства («At the core of policy debates») требует инверсии «lies trust».",
+        "wrongFeedback": "Avval bahs markazini bildiruvçi öriş ramkasini, söng fe’l va yakuniy asosiy otni joylaștiring.",
+        "wrongFeedbackRu": "Начните с обстоятельственной рамки, а в конце поставьте глагол и ключевое существительное."
+      }
+    },
+    {
+      "id": "lesson_eng_c2_exit",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_reading",
+      "skillDomain": "integrated",
+      "communicativeFocus": "exit_assessment",
+      "cefrLevel": "C2",
+      "moduleId": "mod_eng_c2_m3",
+      "unitId": "unit_eng_c2_u3",
+      "canDoObjective": "C2 yakuniy imtihonida diplomatik inversiya, kinoya tahlili, tahririy ixçamlik va xolis parafrazni integratsiyalaşgan tarzda tasdiqlaydi.",
+      "canDoObjectiveRu": "Подтверждает владение C2 в итоговом экзамене (дипломатическая инверсия, ирония, редактура и нейтральный синтез).",
+      "prerequisites": [
+        "node_eng_c2_m3_rephrasing"
+      ],
+      "title": "C2 Level Exit Assessment",
+      "titleRu": "Итоговый экзамен уровня C2",
+      "estimatedMinutes": 16,
+      "summary": "Capstone C2 assessment integrating treaty listening with irony/proviso nuance, opposing editorial synthesis, subjunctive inversion repair, and neutral attribution.",
+      "summaryRu": "Финальный экзамен C2: аудирование комиссии, синтез полярных статей, правка инверсии и нейтральная атрибуция.",
+      "requiresMastery": true,
+      "officialCefrDisclaimerUz": "Uşbu C2 darsidagi baholaş öquv jarayonidagi tayyorgarlikni tekşiradi; rasmiy xalqaro CEFR sertifikatini bermaydi.",
+      "officialCefrDisclaimerRu": "Оценка в этом уроке C2 проверяет учебный прогресс и не выдаёт официальный международный сертификат CEFR.",
+      "pedagogy17": {
+        "intro": {
+          "uz": "C2 çiqiş sinovi ingliz tili dasturining eng yuqori yakuniy bahosi bölib, nozik uslub, kinoya va diplomatik aniqlikni tekşiradi.",
+          "ru": "Финальный тест C2 завершает программу английского языка, проверяя тонкость стиля, иронии и синтеза."
+        },
+        "learningObjective": {
+          "uz": "Confirm C2 mastery across nuanced listening, editorial critique, hypothetical inversion, and impartial framing.",
+          "ru": "Подтвердить комплексное владение уровнем C2 по всем модулям."
+        },
+        "warmUp": {
+          "uz": "Xalqaro komissiya brifingidagi «Were the treaty to omit...» va «mere window dressing» iboralariga e’tibor bering.",
+          "ru": "Обратите внимание на «Were the treaty to omit...» и критическую идиому «window dressing»."
+        },
+        "vocabularyItems": [
+          {
+            "word": "communique",
+            "uz": "rasmiy bayonot",
+            "ru": "официальное коммюнике",
+            "ipa": "/kəˈmjuːnɪkeɪ/"
+          }
+        ],
+        "grammarNote": {
+          "rule": "Capstone C2: Hypothetical Inversion + Idiomatic Critique + Impartial Attribution",
+          "simpleExplanationUz": "«Mere window dressing» — haqiqiy özgarishsiz yuzaki bezak degan kinoyaviy ibora; rasmiy bayonot esa har ikki tarafni xolis aks ettirişi kerak.",
+          "simpleExplanationRu": "Идиома «window dressing» означает показную видимость; официальное коммюнике должно нейтрально передать обе позиции.",
+          "structure": "Were + S + to V1, S + would V1 | Neutral communiqué framing",
+          "positiveExamples": [
+            "Were the treaty to omit independent verification, signatories would face an equivocal standard."
+          ],
+          "negativeExamples": [
+            "Never adopt one side's loaded idiom as neutral editorial fact."
+          ],
+          "questions": [
+            "How must the communiqué represent both critics and supporters?"
+          ],
+          "commonMistakes": [
+            "Quoting partisan idioms (\"mere window dressing\") as objective fact instead of attributing them neutrally."
+          ]
+        },
+        "pronunciationFocus": {
+          "uz": "«Signatories» /ˈsɪɡnətəriz/ birinçi böğinda urğulanadi.",
+          "ru": "В слове «signatories» ударение падает на первый слог."
+        },
+        "examples": [
+          "Our communiqué must reflect both positions neutrally."
+        ],
+        "guidedPractice": {
+          "uz": "Delegat va rais muhokamasini tinglang.",
+          "ru": "Прослушайте финальный брифинг делегата и председателя."
+        },
+        "independentPractice": {
+          "uz": "Barça 4 ta yakuniy sinov bosqiçini va mustahkamlaş maşqini bajaring.",
+          "ru": "Выполните все 4 финальных задания и закрепление."
+        },
+        "listeningRef": "media_eng_c2_exit_dialogue",
+        "readingRef": "lesson_eng_c2_exit_concept",
+        "speakingTask": {
+          "uz": "Xalqaro kelişuvda mustaqil tekşiruv nima uçun muhimligini 2 gapda xolis bayon qiling.",
+          "ru": "Нейтрально сформулируйте аргументы за и против промежуточного соглашения (2 предложения)."
+        },
+        "writingTask": {
+          "uz": "Tarafkash fe’lni neytral atributsiya fe’liga almashtirib yozing.",
+          "ru": "Замените оценочный глагол нейтральным глаголом атрибуции."
+        },
+        "knowledgeCheck": "q_eng_c2_exit_listen",
+        "finalQuiz": "q_eng_c2_exit_err",
+        "feedbackRules": {
+          "uz": "Har bir izoh C2 aniqligi va xolislik mezonini mustahkamlaydi.",
+          "ru": "Комментарии закрепляют стандарты точности и нейтральности C2."
+        },
+        "summaryAndRevision": {
+          "uz": "Tabriklaymiz! C2 yakuniy sinovi BilimYöl ingliz tili A1–C2 yölining cho‘qqisidir.",
+          "ru": "Поздравляем! Итоговый тест C2 завершает полный маршрут английского языка A1–C2."
+        }
+      },
+      "steps": [
+        {
+          "id": "lesson_eng_c2_exit_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "C2 Capstone Briefing: Nuance, Irony & Impartiality",
+          "titleRu": "Инструкция финального экзамена C2",
+          "content": "This final capstone evaluates treaty-level listening, nuanced synthesis of opposing editorials, diplomatic conditional inversion, and impartial attribution. Remember that internal completion measures curriculum readiness and does not replace official external CEFR exams.",
+          "contentRu": "Финальный экзамен проверяет понимание нюансов речи, синтез полярных статей, дипломатическую инверсию и нейтральную атрибуцию. Внутренний тест оценивает учебную готовность и не заменяет официальный экзамен CEFR."
+        },
+        {
+          "id": "lesson_eng_c2_exit_audio",
+          "stepNumber": 2,
+          "type": "audio_simulation",
+          "title": "Listening: Treaty Verification Communiqué",
+          "titleRu": "Аудирование: Коммюнике о проверке договора",
+          "content": "Listen to the delegate and chair debating verification standards and how to frame critics fairly.",
+          "contentRu": "Прослушайте диалог делегата и председателя о независимой проверке и тоне итогового коммюнике.",
+          "media": {
+            "id": "media_eng_c2_exit_dialogue",
+            "kind": "audio",
+            "language": "en",
+            "source": "/lesson-media/english/c2/c2-exit-dialogue.wav",
+            "title": "C2 Çiqiş sinovi: Xalqaro komissiya yakuni",
+            "titleUz": "C2 Çiqiş sinovi: Xalqaro komissiya yakuni",
+            "titleRu": "Итоговый тест C2: брифинг комиссии",
+            "transcript": "Delegate: Were the treaty to omit independent verification, signatories would face an equivocal compliance standard.\nChair: Yet critics who dismiss the interim framework as \"mere window dressing\" overlook its binding reporting milestones. Our communiqué must reflect both positions neutrally.",
+            "posterImage": "/lesson-media/english/c2/c2-m3-synthesis-bridge.png",
+            "posterAlt": "C2 yakuniy sinov köprigi tasviri",
+            "posterAltUz": "C2 yakuniy sinov köprigi tasviri",
+            "posterAltRu": "Мост итогового экзамена C2",
+            "durationSeconds": 15.765,
+            "reviewStatus": "approved"
+          },
+          "visualModelData": {
+            "type": "audio_wave",
+            "audioTranscript": "Delegate: Were the treaty to omit independent verification, signatories would face an equivocal compliance standard.\nChair: Yet critics who dismiss the interim framework as \"mere window dressing\" overlook its binding reporting milestones. Our communiqué must reflect both positions neutrally.",
+            "speakerName": "Delegate & Chair"
+          }
+        },
+        {
+          "id": "lesson_eng_c2_exit_q1",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "Listening: Idiom & Communiqué Standard",
+          "titleRu": "Аудирование: Идиома и стандарт коммюнике",
+          "content": "Identify what critics mean by \"mere window dressing\" and what balance the chair requires.",
+          "contentRu": "Определите значение «mere window dressing» и требование председателя к коммюнике.",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_exit_listen",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_listening",
+            "skillDomain": "listening",
+            "cefrLevel": "C2",
+            "topic": "C2 Exit listening",
+            "difficulty": "hard",
+            "questionType": "multiple_choice",
+            "evaluationMode": "deterministic",
+            "text": "Tanqidçilar oraliq kelişuvni «mere window dressing» deb ataganda nimani nazarda tutadi va rais qanday bayonot talab qildi?",
+            "textRu": "Что имеют в виду критики под «mere window dressing» и каким должно быть коммюнике по мнению председателя?",
+            "options": [
+              "Kelişuvni haqiqiy ta’sirsiz yuzaki bezak deb hisoblaşadi, ammo rais majburiy hisobot marralarini ham qamrab olgan xolis bayonot talab qildi",
+              "Ular kelişuvni juda qattiq va ortiqça qonuniy çegirlov deb baholaydi",
+              "Rais tanqidçilar fikrini bayonotdan butunlay olib taşlaşni buyurdi",
+              "Delegat mustaqil tekşiruvni şartnomadan çiqarib taşlaşni taklif qildi"
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "Ular kelişuvni juda qattiq va ortiqça qonuniy çegirlov deb baholaydi": {
+                "uz": "«Window dressing» qattiqlikni emas, aksinça yuzaki va kuchsiz körinişni anglatadi.",
+                "ru": "«Window dressing» означает показную видимость без реального содержания, а не строгость."
+              },
+              "Rais tanqidçilar fikrini bayonotdan butunlay olib taşlaşni buyurdi": {
+                "uz": "Rais har ikki pozitsiyani xolis aks ettirişni («reflect both positions neutrally») aytdi.",
+                "ru": "Председатель потребовал нейтрально отразить обе позиции."
+              },
+              "Delegat mustaqil tekşiruvni şartnomadan çiqarib taşlaşni taklif qildi": {
+                "uz": "Delegat aksinça, mustaqil tekşiruv bölmasa noaniq standart yuzaga kelişidan ogohlantirdi.",
+                "ru": "Делегат, напротив, предупредил о риске двусмысленности без проверки."
+              }
+            },
+            "explanation": "\"Mere window dressing\" dismisses something as superficial show; the chair notes binding milestones while insisting the communiqué reflect both views neutrally.",
+            "explanationRu": "«Window dressing» означает показную видимость; председатель напоминает об обязательных вехах и требует нейтрального отражения обеих сторон.",
+            "wrongFeedback": "«Window dressing» iborasining kinoyaviy ma’nosi va raisning yakuniy talabini qayta tinglang.",
+            "wrongFeedbackRu": "Переслушайте контекст идиомы и требование председателя о нейтральности."
+          }
+        },
+        {
+          "id": "lesson_eng_c2_exit_q2",
+          "stepNumber": 4,
+          "type": "interactive_question",
+          "title": "Reading: Polarized Editorial Synthesis",
+          "titleRu": "Чтение: Синтез полярных колонок",
+          "content": "Read both opposing excerpts and choose the single accurate, unbiased synthesis.",
+          "contentRu": "Прочитайте две полярные выдержки и выберите единственный точный и беспристрастный синтез.",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_exit_read",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_reading",
+            "skillDomain": "reading",
+            "cefrLevel": "C2",
+            "topic": "C2 Exit polarized synthesis",
+            "difficulty": "hard",
+            "questionType": "multiple_choice",
+            "evaluationMode": "deterministic",
+            "contextSnippet": "Editorial A: Open-access mandates have democratized medical findings, yet shifting publication fees onto authors risks sidelining underfunded regional universities. Editorial B: Subscription paywalls remain the greater barrier to global equity; modest institutional waivers can offset author-side fees without reverting to closed journals.",
+            "text": "Ikkala maqolaning umumiy nuqtasi va asosiy bahs qirrasini eng xolis ifodalagan xulosani tanlang.",
+            "textRu": "Выберите наиболее точный и беспристрастный синтез совпадений и расхождений двух колонок.",
+            "options": [
+              "Har ikkala maqola ilmiy bilimga oçiq kiriş qiymatini tan oladi, ammo mualliflik tölovlarini imtiyozlar orqali qoplaş yetarlimi-yöqmi degan masalada farqlanadi",
+              "A maqola oçiq naşrlarni töliq taqiqlaş va pullik obunaga qaytişni yoqlaydi",
+              "B maqola mualliflik tölovlari heç qanday muammo yaratmasligini va imtiyozlar keraksizligini aytadi",
+              "Ikkala maqola ham hududiy universitetlar tadqiqot çop etmasligi kerak degan fikrda"
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "A maqola oçiq naşrlarni töliq taqiqlaş va pullik obunaga qaytişni yoqlaydi": {
+                "uz": "A maqola oçiq kiriş tibbiy bilimlarni ommalaştirganini tan oladi; u faqat tölov yuki xavfini körsatadi.",
+                "ru": "Колонка A признаёт демократизацию науки, предупреждая лишь о финансовом барьере для авторов."
+              },
+              "B maqola mualliflik tölovlari heç qanday muammo yaratmasligini va imtiyozlar keraksizligini aytadi": {
+                "uz": "Aksinça, B maqola aynan muassasaviy imtiyozlar («institutional waivers») orqali yukni yumşatişni taklif qiladi.",
+                "ru": "Наоборот, колонка B предлагает институциональные льготы для компенсации сборов."
+              },
+              "Ikkala maqola ham hududiy universitetlar tadqiqot çop etmasligi kerak degan fikrda": {
+                "uz": "Har ikkala muallif global tenglik va hududiy universitetlar iştirokini muhim deb biladi.",
+                "ru": "Оба автора заботятся о равном доступе для региональных вузов."
+              }
+            },
+            "explanation": "Both editorials value open access to research, diverging specifically on how effectively fee waivers protect underfunded universities.",
+            "explanationRu": "Обе колонки ценят открытый доступ и расходятся в оценке того, достаточно ли льгот для защиты авторов из небогатых вузов.",
+            "wrongFeedback": "Har ikkala maqolaning umumiy qadriyati va mualliflik tölovi borasidagi nozik farqini soliştiring.",
+            "wrongFeedbackRu": "Сравните общую ценность обеих статей и их расхождение по вопросу авторских сборов."
+          }
+        },
+        {
+          "id": "lesson_eng_c2_exit_q3",
+          "stepNumber": 5,
+          "type": "interactive_question",
+          "title": "Error Correction: Subjunctive Inversion & Verb Choice",
+          "titleRu": "Исправление ошибки: Инверсия и точность глагола",
+          "content": "Choose the sentence that fixes the faulty conditional inversion without introducing bias.",
+          "contentRu": "Выберите предложение, исправляющее ошибку в дипломатической инверсии.",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_exit_err",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_grammar",
+            "skillDomain": "grammar",
+            "cefrLevel": "C2",
+            "topic": "C2 Exit subjunctive inversion repair",
+            "difficulty": "hard",
+            "questionType": "error_correction",
+            "evaluationMode": "deterministic",
+            "sentenceWithError": "Would the consortium to reject the sunset proviso, two delegations would reconsider ratification.",
+            "text": "Diplomatik şart inversiyasi xato boşlangan gapning töğri şaklini tanlang.",
+            "textRu": "Исправьте ошибку в начале дипломатического условного предложения.",
+            "options": [
+              "Were the consortium to reject the sunset proviso, two delegations would reconsider ratification.",
+              "Was the consortium rejecting the sunset proviso, two delegations would reconsider ratification.",
+              "Should the consortium to reject the sunset proviso, two delegations would reconsider ratification.",
+              "Had the consortium to reject the sunset proviso, two delegations would reconsider ratification."
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "Was the consortium rejecting the sunset proviso, two delegations would reconsider ratification.": {
+                "uz": "«Was ... rejecting» inversiyali şart qolipi emas — «Were ... to + V1» işlatiladi.",
+                "ru": "«Was ... rejecting» не образует формальную условную инверсию — требуется «Were ... to + V1»."
+              },
+              "Should the consortium to reject the sunset proviso, two delegations would reconsider ratification.": {
+                "uz": "«Should» dan keyin «to» qöyilmaydi («Should the consortium reject...»).",
+                "ru": "После «Should» ставится чистый инфинитив без «to»."
+              },
+              "Had the consortium to reject the sunset proviso, two delegations would reconsider ratification.": {
+                "uz": "«Had» inversiyasi «V3» bilan keladi («Had the consortium rejected...»), «to + V1» bilan emas.",
+                "ru": "После «Had» требуется V3, а не инфинитив с «to»."
+              }
+            },
+            "explanation": "Only \"Were + subject + to + V1\" pairs grammatically with \"to reject\" in inverted hypothetical conditionals.",
+            "explanationRu": "Только «Were + подлежащее + to + V1» грамматически сочетается с «to reject».",
+            "wrongFeedback": "«to reject» bilan qaysi rasmiy inversiya yordamçi fe’li («Were / Should / Had») mos kelişini tekşiring.",
+            "wrongFeedbackRu": "Определите, какой глагол инверсии сочетается с инфинитивом «to reject»."
+          }
+        },
+        {
+          "id": "lesson_eng_c2_exit_q4",
+          "stepNumber": 6,
+          "type": "interactive_question",
+          "title": "Production: Neutral Attribution Upgrade",
+          "titleRu": "Практика: Нейтральная атрибуция",
+          "content": "Type one neutral C2 reporting verb (contend, maintain, or argue) to replace the loaded verb \"boast\".",
+          "contentRu": "Впишите один нейтральный глагол атрибуции C2 (например, contend или maintain) вместо оценочного «boast».",
+          "interactiveQuestion": {
+            "id": "q_eng_c2_exit_text",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_vocab",
+            "skillDomain": "writing",
+            "cefrLevel": "C2",
+            "topic": "C2 Exit neutral attribution verb",
+            "difficulty": "hard",
+            "questionType": "text_input",
+            "evaluationMode": "deterministic",
+            "text": "«Proponents boast that the interim charter lowers risk» gapidagi tarafkash «boast» örniga C2 xolis atributsiya fe’lini yozing (bitta söz, hozirgi zamon köplik şaklida).",
+            "textRu": "Замените оценочный глагол «boast» в фразе «Proponents boast that the interim charter lowers risk» одним нейтральным глаголом атрибуции (в настоящем времени, мн. ч.).",
+            "options": [],
+            "acceptedAnswers": [
+              "contend",
+              "maintain",
+              "argue",
+              "posit",
+              "assert"
+            ],
+            "explanation": "Verbs such as \"contend\", \"maintain\", \"argue\", \"posit\", or \"assert\" preserve impartiality where \"boast\" injects bias.",
+            "explanationRu": "Глаголы «contend», «maintain», «argue», «posit» сохраняют беспристрастность, в отличие от «boast».",
+            "wrongFeedback": "3-modulda örganilgan «Proponents ___ that...» xolis fe’llaridan birini yozing.",
+            "wrongFeedbackRu": "Вспомните нейтральные глаголы атрибуции из модуля 3 для «Proponents ___ that...»."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_eng_c2_exit_reinf_order",
+        "courseId": "course_eng_01",
+        "skillId": "skill_eng_grammar",
+        "skillDomain": "grammar",
+        "cefrLevel": "C2",
+        "topic": "C2 Exit rhetorical symmetry order",
+        "difficulty": "hard",
+        "questionType": "sentence_order",
+        "evaluationMode": "deterministic",
+        "text": "Diplomatik «Should» inversiyali gapni töğri tartibda joylaştiring.",
+        "textRu": "Соберите дипломатическое условное предложение с инверсией «Should».",
+        "options": [],
+        "orderedTokens": [
+          "Should",
+          "verification",
+          "lapse,",
+          "signatories",
+          "may",
+          "suspend",
+          "terms."
+        ],
+        "explanation": "Inverted polite future condition follows: Should + subject + bare verb, main clause.",
+        "explanationRu": "Дипломатическая инверсия: Should + подлежащее + чистый инфинитив, главная часть.",
+        "wrongFeedback": "Avval «Should» inversiyali şart bandini, verguldan söng asosiy huquqiy oqibatni joylaştiring.",
+        "wrongFeedbackRu": "Начните с условной инверсии, а после запятой разместите правовое следствие."
+      },
+      "alternateExercise": {
+        "id": "q_eng_c2_exit_alt",
+        "courseId": "course_eng_01",
+        "skillId": "skill_eng_reading",
+        "skillDomain": "reading",
+        "cefrLevel": "C2",
+        "topic": "C2 Exit alternate editorial reading",
+        "difficulty": "hard",
+        "questionType": "multiple_choice",
+        "evaluationMode": "deterministic",
+        "contextSnippet": "Book Review Excerpt: \"To describe the minister's 900-page memoir as brisk reading would be an exercise in heroic charity; yet buried beneath the self-congratulation lie three indispensable chapters on monetary reform.\"",
+        "text": "Qayta sinov: Taqrizçining 900 sahifali memuar haqidagi yakuniy bahosi qaysi javobda töğri berilgan?",
+        "textRu": "Повторная проверка: какова итоговая оценка рецензента для 900-страничных мемуаров?",
+        "options": [
+          "Kitob haddan taşqari çözilgan va özini maqtaşga töla, ammo pul islohoti haqidagi uç bobi muhim qiymatga ega",
+          "Kitob juda yengil va tez öqiladi hamda başidan oxirigaça qimmatli",
+          "Memuarning birorta ham bobi diqqatga sazovor emas",
+          "Vazir öz kamçiliklarini haddan taşqari kamtarlik bilan tan olgan"
+        ],
+        "correctIndex": 0,
+        "mistakeFeedbackByOption": {
+          "Kitob juda yengil va tez öqiladi hamda başidan oxirigaça qimmatli": {
+            "uz": "«Heroic charity» — kinoya: kitob aslo «brisk reading» (yengil öqiluvçi) emas.",
+            "ru": "«Heroic charity» — тонкая ирония: книгу никак нельзя назвать лёгким чтением."
+          },
+          "Memuarning birorta ham bobi diqqatga sazovor emas": {
+            "uz": "«Yet ... lie three indispensable chapters» qismi uçta bob muhim ekanini tan oladi.",
+            "ru": "После «yet» рецензент отмечает три незаменимые главы о реформе."
+          },
+          "Vazir öz kamçiliklarini haddan taşqari kamtarlik bilan tan olgan": {
+            "uz": "Taqrizçi kamtarlik emas, «self-congratulation» (özini maqtaş) haqida yozgan.",
+            "ru": "Рецензент говорит о самовосхвалении («self-congratulation»), а не о скромности."
+          }
+        },
+        "explanation": "The reviewer uses sharp irony (\"heroic charity\") to mock the memoir's length and vanity while crediting three valuable reform chapters.",
+        "explanationRu": "Рецензент иронизирует над объёмом и самовосхвалением, но признаёт ценность трёх глав о денежной реформе.",
+        "wrongFeedback": "Birinçi qismdagi kinoya va «yet» dan keyingi ijobiy istisnoni birga baholang.",
+        "wrongFeedbackRu": "Соотнесите иронию первой части с оговоркой после «yet»."
+      }
+    }
+  ],
+  "roadmapNodes": [
+    {
+      "id": "node_eng_c2_m1_negotiation",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_listening",
+      "skillDomain": "listening",
+      "cefrLevel": "C2",
+      "moduleId": "mod_eng_c2_m1",
+      "moduleTitle": "1-modul: Muzokara va nozik ma’no farqlari",
+      "moduleTitleRu": "Модуль 1: Переговоры и тонкие оттенки смысла",
+      "unitId": "unit_eng_c2_u1",
+      "canDoObjective": "Diplomatik muzokaralarda Were/Should inversiyalari va konnotatsiya farqlarini aniq qöllaydi",
+      "canDoObjectiveRu": "Применяет дипломатические инверсии Were/Should и точные коннотации в переговорах",
+      "nodeKind": "lesson",
+      "isCheckpoint": false,
+      "hasRichExercise": true,
+      "taskKind": "speaking_prompt",
+      "title": "Diplomatik muzokara: Were/Should inversiyasi",
+      "titleRu": "Переговоры: Инверсия Were/Should и нюансы",
+      "description": "Kelişuv bandlari suhbati, stipulate/proviso kartoçkalari va diplomatik qarşi taklif.",
+      "descriptionRu": "Диалог о пунктах договора, карточки и устное дипломатическое предложение.",
+      "prerequisites": [
+        "node_eng_c1_exit"
+      ],
+      "requiredScore": 50,
+      "status": "locked",
+      "isReinforcement": false,
+      "targetLessonId": "lesson_eng_c2_m1_negotiation",
+      "estimatedMinutes": 14,
+      "order": 46
+    },
+    {
+      "id": "node_eng_c2_u1_checkpoint",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_grammar",
+      "skillDomain": "listening",
+      "cefrLevel": "C2",
+      "moduleId": "mod_eng_c2_m1",
+      "moduleTitle": "1-modul: Muzokara va nozik ma’no farqlari",
+      "moduleTitleRu": "Модуль 1: Переговоры и тонкие оттенки смысла",
+      "unitId": "unit_eng_c2_u1",
+      "canDoObjective": "1-bölim sinovidan ötib kinoya va professional tahrir modulini oçadi",
+      "canDoObjectiveRu": "Проходит проверку раздела 1 и открывает модуль иронии и редактуры",
+      "nodeKind": "unit_checkpoint",
+      "isCheckpoint": true,
+      "hasRichExercise": true,
+      "taskKind": "standard",
+      "title": "C2 1-bölim sinovi: Muddatli band va konnotatsiya",
+      "titleRu": "Итог раздела 1 C2: Оговорка и коннотации",
+      "description": "Had it not been for tartibi, prudent vs obstinate juftliklari va tinglaş.",
+      "descriptionRu": "Инверсия Had it not been for, пары коннотаций и аудирование.",
+      "prerequisites": [
+        "node_eng_c2_m1_negotiation"
+      ],
+      "requiredScore": 70,
+      "status": "locked",
+      "isReinforcement": false,
+      "targetLessonId": "lesson_eng_c2_u1_checkpoint",
+      "estimatedMinutes": 8,
+      "order": 47
+    },
+    {
+      "id": "node_eng_c2_m2_irony_editing",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_reading",
+      "skillDomain": "reading",
+      "cefrLevel": "C2",
+      "moduleId": "mod_eng_c2_m2",
+      "moduleTitle": "2-modul: Kinoya, uslub va professional tahrir",
+      "moduleTitleRu": "Модуль 2: Ирония, стиль и профессиональная редактура",
+      "unitId": "unit_eng_c2_u2",
+      "canDoObjective": "Matndagi kinoya va understatement ni ajratadi hamda çözilgan matnni ixçam tahrirlaydi",
+      "canDoObjectiveRu": "Распознаёт иронию и выполняет сжатую редактуру с краткими оборотами",
+      "nodeKind": "lesson",
+      "isCheckpoint": false,
+      "hasRichExercise": true,
+      "taskKind": "writing_prompt",
+      "title": "Writing: Kinoya, understatement va tahrir",
+      "titleRu": "Writing: Ирония и профессиональная редактура",
+      "description": "Tahririyat suhbati, verbose/trenchant kartoçkalari va maqola qisqartiriş.",
+      "descriptionRu": "Диалог редакторов, карточки стиля и сокращение колонки.",
+      "prerequisites": [
+        "node_eng_c2_u1_checkpoint"
+      ],
+      "requiredScore": 50,
+      "status": "locked",
+      "isReinforcement": false,
+      "targetLessonId": "lesson_eng_c2_m2_irony_editing",
+      "estimatedMinutes": 14,
+      "order": 48
+    },
+    {
+      "id": "node_eng_c2_u2_checkpoint",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_reading",
+      "skillDomain": "reading",
+      "cefrLevel": "C2",
+      "moduleId": "mod_eng_c2_m2",
+      "moduleTitle": "2-modul: Kinoya, uslub va professional tahrir",
+      "moduleTitleRu": "Модуль 2: Ирония, стиль и профессиональная редактура",
+      "unitId": "unit_eng_c2_u2",
+      "canDoObjective": "2-bölim sinovidan ötib zid qaraşlarni qayta ifodalaş modulini oçadi",
+      "canDoObjectiveRu": "Проходит проверку раздела 2 и открывает модуль нейтрального перифраза",
+      "nodeKind": "unit_checkpoint",
+      "isCheckpoint": true,
+      "hasRichExercise": true,
+      "taskKind": "standard",
+      "title": "C2 2-bölim sinovi: Tahririy aniqlik va ritorika",
+      "titleRu": "Итог раздела 2 C2: Точность и риторика",
+      "description": "Maqola açilişini qisqartiriş, bitta sözli tahrir va litotes/antithesis.",
+      "descriptionRu": "Правка колонки, однословные замены и риторические приёмы.",
+      "prerequisites": [
+        "node_eng_c2_m2_irony_editing"
+      ],
+      "requiredScore": 70,
+      "status": "locked",
+      "isReinforcement": false,
+      "targetLessonId": "lesson_eng_c2_u2_checkpoint",
+      "estimatedMinutes": 8,
+      "order": 49
+    },
+    {
+      "id": "node_eng_c2_m3_rephrasing",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_vocab",
+      "skillDomain": "writing",
+      "cefrLevel": "C2",
+      "moduleId": "mod_eng_c2_m3",
+      "moduleTitle": "3-modul: Zid nuqtayi nazarlarni qayta ifodalaş",
+      "moduleTitleRu": "Модуль 3: Точное перефразирование противоположных позиций",
+      "unitId": "unit_eng_c2_u3",
+      "canDoObjective": "Qarama-qarşi qaraşlarni neytral atributsiya va nominal ramka bilan xolis qayta bayon qiladi",
+      "canDoObjectiveRu": "Беспристрастно перефразирует противоположные позиции через нейтральную атрибуцию",
+      "nodeKind": "lesson",
+      "isCheckpoint": false,
+      "hasRichExercise": true,
+      "taskKind": "writing_prompt",
+      "title": "Writing: Xolis sintez va neytral atributsiya",
+      "titleRu": "Writing: Беспристрастный синтез и атрибуция",
+      "description": "Contend/maintain xolisligi, impartial/nuance kartoçkalari va murosa sintezi.",
+      "descriptionRu": "Симметричная атрибуция, карточки медиации и нейтральное резюме.",
+      "prerequisites": [
+        "node_eng_c2_u2_checkpoint"
+      ],
+      "requiredScore": 50,
+      "status": "locked",
+      "isReinforcement": false,
+      "targetLessonId": "lesson_eng_c2_m3_rephrasing",
+      "estimatedMinutes": 14,
+      "order": 50
+    },
+    {
+      "id": "node_eng_c2_exit",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_reading",
+      "skillDomain": "integrated",
+      "cefrLevel": "C2",
+      "moduleId": "mod_eng_c2_m3",
+      "moduleTitle": "3-modul: Zid nuqtayi nazarlarni qayta ifodalaş",
+      "moduleTitleRu": "Модуль 3: Точное перефразирование противоположных позиций",
+      "unitId": "unit_eng_c2_u3",
+      "canDoObjective": "C2 darajasining yakuniy imtihonini topşirib ingliz tili A1–C2 dasturini töliq yakunlaydi",
+      "canDoObjectiveRu": "Завершает итоговый экзамен C2 и всю программу английского языка A1–C2",
+      "nodeKind": "level_assessment",
+      "isCheckpoint": true,
+      "hasRichExercise": true,
+      "taskKind": "standard",
+      "title": "C2 Bosqiç sinovi: Yakuniy imtihon",
+      "titleRu": "Итоговый экзамен уровня C2",
+      "description": "Xalqaro bayonot tinglaşi, qutbli maqolalar sintezi, diplomatik inversiya va xolislik.",
+      "descriptionRu": "Финальный экзамен C2: аудирование, синтез полярных статей, инверсия и атрибуция.",
+      "prerequisites": [
+        "node_eng_c2_m3_rephrasing"
+      ],
+      "requiredScore": 70,
+      "status": "locked",
+      "isReinforcement": false,
+      "targetLessonId": "lesson_eng_c2_exit",
+      "estimatedMinutes": 16,
+      "order": 51
+    }
+  ]
+}

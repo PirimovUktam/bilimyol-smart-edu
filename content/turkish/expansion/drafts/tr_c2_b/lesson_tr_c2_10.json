@@ -1,0 +1,1449 @@
+{
+  "id": "lesson_tr_c2_10",
+  "skillId": "skill_tr_speaking",
+  "skillDomain": "speaking",
+  "cefrLevel": "C2",
+  "estimatedMinutes": 35,
+  "episodeTitle": "10-qism · Yuqori ritorika: metafora, antiteza va ritmik nutq",
+  "title": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+  "titleRu": "Высокая риторика: метафора, антитеза и построение ритмичной речи",
+  "summary": "Turk tilining oliy notiqlik va balog‘at san’ati (`belagat`, `fesahat`, `ikna sanatı`, `güvenilirlik inşası`, `duygudaşlık`, `mantıksal inandırıcılık`), klassik va zamonaviy öztürkçe tasviriy vositalar juftliklari (`benzetme/teşbih`, `açık/kapalı istiare`, `düzdeğişmece/mecazımürsel`, `sinekdok`, `kişileştirme/teşhis`, `konuşturma/intak`, `antitez/karşıtlam`, `çaprazlama`, `alegori`), ritmik nutq va tovush musiqasi (`aliterasyon`, `asonans`, `ön/art yineleme`, `seci/secili anlatım`, `ses uyumu/kakofoni`, `ritmik akış`, `vurgulu söyleyiş`) hamda klassik balog‘at figuralari (`nida`, `istifham`, `tedriç`, `tekrir`, `tenasüp`, `leffüneşir`, `hüsnütalil`, `tecahülüarif`, `icaz/itnap`).",
+  "summaryRu": "Высшее искусство красноречия и риторики в турецком языке (`belagat`, `fesahat`, `ikna sanatı`, этос/пафос/логос), дублеты классических и современных тропов (`benzetme/teşbih`, `açık/kapalı istiare`, `düzdeğişmece/mecazımürsel`, `kişileştirme/teşhis`, `konuşturma/intak`, `antitez/karşıtlam`, `çaprazlama`), музыка и ритм речи (`aliterasyon`, `asonans`, `ön/art yineleme`, `seci`, `ses uyumu/kakofoni`) и фигуры классической поэтики (`istifham`, `tedriç`, `tekrir`, `tenasüp`, `hüsnütalil`, `tecahülüarif`, `icaz/itnap`).",
+  "canDoUz": "Ommaviy nutq, akademik ma’ruza va tantanavor chiqishlarda metafora, antiteza, xiazm, anafora, ritorik savol va gradatsiyani tabiiy ritm (`ritmik akış`) bilan uyg‘unlashtirib qo‘llay olaman; etos, pafos va logos muvozanatida tinglovchini ishontiruvchi, yodda qolarli nutq (`çarpıcı kapanış`) qura olaman.",
+  "canDoRu": "Умею гармонично сочетать метафору, антитезу, хиазм, анафору, риторический вопрос и градацию с естественным ритмом речи (`ritmik akış`); способен строить убедительное публичное выступление в балансе этоса, пафоса и логоса с запоминающимся финалом (`çarpıcı kapanış`).",
+  "sceneVisualId": "scene_academic_seminar",
+  "sceneVisualAltUz": "Universitetning akademik ritorika va notiqlik seminari zalida ustozlar va doktorantlar yuksak turkcha nutqlardagi istiora, tazo‘d, xiazm va ritmik kadensiyalarni jonli ijroda tahlil qilmoqda.",
+  "sceneVisualAltRu": "В зале университетского семинара по риторике и ораторскому мастерству преподаватели и докторанты разбирают метафоры, антитезы, хиазмы и ритмические каденции турецких речей.",
+  "hookUz": "Nima uchun ayrim ma’ruzalar zaldan chiqishingiz bilanoq unutiladi, ayrim nutqlar esa yillar o‘tsa ham qulog‘ingizda jaranglab turadi? Sir baland ovozda baqirishda emas, balki `dilin müziği` — so‘zning ritmik muvozanati, o‘tkir `karşıtlam` (antiteza), ko‘zguli `çaprazlama` (xiazm), nozik `kapalı istiare` va `az sözle çok şey anlatmak` (`icaz`) san’atidadir! Bugun akademik ritorika seminarida Prof. Dr. Belkıs, Doç. Dr. Sinan, doktorant İrem va yosh notiq Kaan bilan turk tilining oliy balog‘at (`belagat`) va notiqlik ustaxonasiga kiramiz!",
+  "hookRu": "Почему одни доклады забываются сразу за порогом зала, а другие звучат в памяти годами? Секрет не в громкости, а в музыке языка (`dilin müziği`), точной антитезе (`karşıtlam`), зеркальном хиазме (`çaprazlama`), скрытой метафоре (`kapalı istiare`) и ёмкости `icaz`! На академическом семинаре по риторике вместе с проф. Белькыс, доц. Синаном, докторантом Ирем и молодым оратором Кааном освоим высокое искусство турецкого красноречия (`belagat`)!",
+  "dialogueAudioId": "audio_tr_c2_10",
+  "dialogueLines": [
+    {
+      "speaker": "Prof. Dr. Belkıs",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Yüksek retorik ve belagat seminerimizin uygulama oturumuna hoş geldiniz. Haftaya yapılacak uluslararası açılış konuşması için Kaan'ın hazırladığı taslağı birlikte dinleyip işleyeceğiz. Sinan Hocam, başlamadan önce şu klasik ayrımı bir kez daha netleştirelim: Fesahat ile belagat arasındaki o ince sınır tam olarak nereden geçer?",
+      "uz": "Yuqori ritorika va balog‘at seminarimizning amaliy mashg‘ulotiga xush kelibsiz. Kelasi hafta bo‘ladigan xalqaro ochilish nutqi uchun Kaan tayyorlagan qoralamani birga tinglab sayqallaymiz. Sinan ustoz, boshlashdan oldin o‘sha klassik chegarani yana bir bor aniqlashtirib olaylik: fasohat (`fesahat`) bilan balog‘at (`belagat`) o‘rtasidagi nozik chiziq aynan qayerdan o‘tadi?",
+      "ru": "Добро пожаловать на практическое занятие семинара по высокой риторике и красноречию. Сегодня мы разберём и отшлифуем черновик вступительной речи Каана для международной конференции. Синан-ходжа, прежде чем начать, уточним ещё раз классическую границу: где именно проходит рубеж между `fesahat` и `belagat`?"
+    },
+    {
+      "speaker": "Doç. Dr. Sinan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok temel bir ölçüt, Belkıs Hocam: Fesahat, sözün dil bilgisi, telaffuz ve ses uyumu bakımından kusursuz, kakofoniden arınmış ve pürüzsüz olmasıdır ama tek başına yetmez. Belagat ise o kusursuz sözün, dinleyicinin ruhuna, zamanına ve makamına tam isabet ederek etki alanı yaratmasıdır. Yani fesahat temiz bir enstrümansa belagat o enstrümanla salonu titreten canlı müziktir.",
+      "uz": "Juda tayanch mezon, Belkıs ustoz: `fesahat` — so‘zning grammatika, talaffuz va tovush uyg‘unligi jihatidan benuqson, kakofoniyadan xoli va silliq bo‘lishidir; ammo uning o‘zi yetarli emas. `Belagat` esa o‘sha benuqson so‘zning tinglovchi qalbiga, zamoniga va mavridiga aniq tegib ta’sir doirasi yaratishidir. Ya’ni fasohat sozlangan cholg‘u bo‘lsa, balog‘at o‘sha cholg‘u bilan zalni titratuvchi jonli musiqadir.",
+      "ru": "Это фундаментальный критерий, Белькыс-ходжа: `fesahat` — грамматическая, произносительная и фонетическая чистота речи без какофонии, но её одной мало. `Belagat` же — умение попасть этим безупречным словом точно в душу аудитории, в нужный момент и контекст. Если `fesahat` — чисто настроенный инструмент, то `belagat` — живая музыка, заставляющая зал замереть."
+    },
+    {
+      "speaker": "İrem",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Üstelik o müzik yalnızca süslü laflarla kurulmaz; ikna sanatının üç sütunu dengede olmalıdır. Bir hatip ya da çağdaş adıyla söylevci, önce ağırbaşlı duruşuyla güvenilirlik inşasını — yani etosu — kurmalı; ardından sağlam kanıtlarla mantıksal inandırıcılığı, yani logosu örmeli; ancak o sağlam zemin üzerinde dinleyiciyle duygudaşlık, yani pafos köprüsünü yakmalıdır. Yoksa coşkun görünen ama içi boş bir nida dinleyiciyi hemen uzaklaştırır.",
+      "uz": "Boz ustiga, u musiqa faqat jimjimador gaplar bilan qurilmaydi; ishontirish san’atining uch ustuni muvozanatda bo‘lishi kerak. Notiq (`hatip` yoki zamonaviy nomi bilan `söylevci`) avval vazmin salobati bilan etosni (`güvenilirlik inşası`) barpo etishi; so‘ng mustahkam dalillar bilan logosni (`mantıksal inandırıcılık`) to‘qishi; faqat o‘sha poydevor ustidagina tinglovchi bilan pafos (`duygudaşlık`) ko‘prigini yondirishi lozim. Aks holda jo‘shqin ko‘ringan, lekin ichi bo‘sh xitob (`nida`) tinglovchini darhol uzoqlashtiradi.",
+      "ru": "Причём эта музыка строится не пустыми украшениями, а равновесием трёх столпов искусства убеждения (`ikna sanatı`). Оратор (`hatip / söylevci`) сперва степенностью выстраивает этос (`güvenilirlik inşası`), затем строгими аргументами — логос (`mantıksal inandırıcılık`), и лишь на этом фундаменте зажигает пафос (`duygudaşlık`). Иначе пламенное, но пустое восклицание (`nida`) лишь оттолкнёт зал."
+    },
+    {
+      "speaker": "Kaan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Hocalarım, doğrusu taslağımı okurken tam da bu korkuya kapıldım: Fazla mı itnap yapıp sözü uzatıyorum, yoksa gereğinden fazla kısaltıp kuru mu kalıyorum? Mesela girişte «Gençler geleceğimizdir, onlara iyi eğitim verelim» diye düz bir cümle yazmıştım; şimdi bakınca ne ritmik akış var ne de hitap gücü!",
+      "uz": "Ustozlarim, to‘g‘risi qoralamamni o‘qir ekanman, aynan shu xavotirga tushdim: haddan ziyod itnob (`itnap`) qilib so‘zni cho‘zib yuboryapmanmi yoki keragidan ortiq qisqartirib quruq qolyapmanmi? Masalan, kirishda «Yoshlar kelajagimizdir, ularga yaxshi ta’lim beraylik» deb oddiy tekis gap yozgandim; endi qarasam, na ritmik oqim bor, na murojaat qudrati!",
+      "ru": "Преподаватели, читая свой черновик, я как раз этого и испугался: не слишком ли я растягиваю речь (`itnap`) или, напротив, не звучу ли сухо? Например, во вступлении я написал плоскую фразу «Молодёжь — наше будущее, давайте дадим ей хорошее образование»: смотрю сейчас — ни ритмического потока, ни силы обращения!"
+    },
+    {
+      "speaker": "Prof. Dr. Belkıs",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İşte harika bir laboratuvar cümlesi! Haydi o düz tümceye önce karşıtlam — yani antitez — ve çaprazlama, yani kiazmus uygulayalım: «Biz gençleri yalnızca geleceğe hazırlamıyoruz; geleceği gençlerin eliyle bugünden kuruyoruz.» Bakın, «gençler – gelecek / gelecek – gençler» simetrisi bir anda sözü vurucu ve akılda kalıcı kıldı, değil mi?",
+      "uz": "Mana, ajoyib laboratoriya jumlasi! Qani, o‘sha tekis gapga avval tazo‘d (`karşıtlam`, ya’ni antiteza) va xiazm (`çaprazlama`) qo‘llaylik: «Biz yoshlarni faqat kelajakka tayyorlayotganimiz yo‘q; kelajakni yoshlar qo‘li bilan bugundan quryapmiz.» Qarang, «yoshlar – kelajak / kelajak – yoshlar» simmetriyasi bir lahzada so‘zni keskir (`vurucu`) va xotirada qoladigan qilib qo‘ydi, shunday emasmi?",
+      "ru": "Прекрасная лабораторная фраза! Применим к ней антитезу (`karşıtlam`) и хиазм (`çaprazlama`): «Мы не просто готовим молодёжь к будущему — мы руками молодёжи строим будущее уже сегодня». Видите, как зеркальная симметрия «молодёжь — будущее / будущее — молодёжь» мгновенно сделала фразу ударной и запоминающейся?"
+    },
+    {
+      "speaker": "Doç. Dr. Sinan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Şimdi ona imgelerin gücünü ekleyelim. Açık benzetme — yani teşbih — yerine kapalı istiare, kişileştirme — klasik adıyla teşhis — yahut düzdeğişmece kullanalım: «Kütüphanelerin sessizliği bugün yeni bir çağın kapısını çalıyor» dediğinizde hem «sessizlik» kişileştiriliyor hem de «kapı çalmak» üzerinden kapalı istiare doğuyor. «Ankara bu anlaşmayı imzaladı» ya da «bir kalem bütün bir çağı uyandırdı» dediğinizde ise mecazımürsel ve sinekdok devreye giriyor.",
+      "uz": "Endi unga obrazlar qudratini qo‘shaylik. Ochiq o‘xshatish (`benzetme`, ya’ni `teşbih`) o‘rniga yopiq istiora (`kapalı istiare`), jonlantirish (`kişileştirme`, klassik nomi bilan `teşhis`) yoki metonimiya (`düzdeğişmece`) ishlataylik: «Kutubxonalarning sukuti bugun yangi davr eshigini qoqmoqda» deganingizda ham «sukut» jonlantiriladi, ham «eshik qoqmoq» orqali yopiq istiora tug‘iladi. «Anqara bu shartnomani imzoladi» yoki «bir qalam butun bir asrni uyg‘otdi» deganingizda esa majozimursal (`mecazımürsel`) va sinekdoxa ishga tushadi.",
+      "ru": "А теперь добавим силу образа. Вместо прямого сравнения (`benzetme / teşbih`) используем скрытую метафору (`kapalı istiare`), олицетворение (`kişileştirme / teşhis`) или метонимию (`düzdeğişmece`): в фразе «Тишина библиотек стучится в дверь новой эпохи» тишина олицетворяется и рождает скрытую метафору. А «Анкара подписала договор» и «одно перо разбудило целый век» — это классические `mecazımürsel` и `sinekdok`."
+    },
+    {
+      "speaker": "İrem",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Klasik edebî sanatlarımızı da yalnızca divan şiirine hapsetmeyelim! Bir konferans konuşmasında dinleyiciyi uyanık tutmanın en zarif yollarından biri istifham, yani cevabı zaten bilinen retorik sorudur; bir diğeri de bilip de bilmezlikten gelme inceliği olan tecahülüarif ya da doğal bir olguya şiirsel sebep yakıştıran hüsnütalildir. Üstelik aynı anlam alanından sözcükleri — mesela «kök, gövde, dal, meyve» gibi — bir araya getirdiğinizde tenasüp kendiliğinden bir görkemli bütünlük kurar.",
+      "uz": "Klassik badiiy san’atlarimizni ham faqat devon she’riyatiga qamab qo‘ymaylik! Konferensiya nutqida tinglovchini hushyor tutishning eng nafis yo‘llaridan biri istifhom (`istifham`), ya’ni javobi shundoq ham ma’lum ritorik savoldir; yana biri esa bilib turib bilmaslikka olish nozikligi — tajohuli orif (`tecahülüarif`) yoki tabiiy hodisaga shoirona sabab to‘quvchi husni ta’lil (`hüsnütalil`)dir. Boz ustiga, bir ma’no maydonidagi so‘zlarni — masalan «ildiz, tana, shox, meva» kabilarni — jamlasangiz, tanosub (`tenasüp`) o‘z-o‘zidan ulug‘vor yaxlitlik yaratadi.",
+      "ru": "Не будем запирать классические фигуры в одном лишь диванном стихе! В речи на конференции тончайший способ удержать зал — риторический вопрос (`istifham`), а также притворное неведение (`tecahülüarif`) или поэтическая мотивировка (`hüsnütalil`). А если свести слова одного смыслового поля («корень, ствол, ветвь, плод»), фигура `tenasüp` сама создаст величественную цельность."
+    },
+    {
+      "speaker": "Kaan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Peki ritim duygusu ve dilin müziği kısmında neye dikkat etmeliyim? Geçen provada ses yinelemesi yapayım derken art arda sert ünsüzleri yığdım; dinleyince kendi kulağımı bile tırmalayan bir kakofoni çıkmış!",
+      "uz": "Xo‘sh, ritm hissi va til musiqasi qismida nimaga e’tibor berishim kerak? O‘tgan repetitsiyada tovush takrori (`ses yinelemesi`) qilaman deb ketma-ket qattiq undoshlarni uyib tashlabman; tinglab ko‘rsam, o‘z qulog‘imni ham tirnaydigan kakofoniya chiqib qolibdi!",
+      "ru": "А на что обратить внимание в чувстве ритма и музыке языка? На прошлой репетиции я попытался сделать звуковой повтор (`ses yinelemesi`), но нагромоздил подряд глухие согласные — переслушал и услышал настоящую какофонию!"
+    },
+    {
+      "speaker": "Prof. Dr. Belkıs",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Ölçü kaçınca aliterasyon da asonans da secili anlatım da yapaylaşır, Kaan. Doğal seci ve tekrir, zorlama bir kafiye gösterisi değil, nefesin doğal durağıdır. Özellikle ön yineleme — yani anafora — ile tedriç birleştiğinde olağanüstü bir ritmik akış doğar: «Bu çatı altında yalnızca bilgiyi korumuyoruz; bilgiyi sorguluyoruz; bilgiyi yeniden yaratıyoruz!» Dikkat ettin mi: korumak → sorgulamak → yaratmak yükselişi hem tedriç hem ön yineleme hem de ses uyumu üretiyor.",
+      "uz": "Me’yor buzilganda alliteratsiya ham, assonans ham, saj’li bayon (`secili anlatım`) ham sun’iylashib ketadi, Kaan. Tabiiy saj’ va takrir majburiy qofiyabozlik emas, nafasning tabiiy pauzasidir. Ayniqsa anafora (`ön yineleme`) bilan tadrij (`tedriç` — gradatsiya) birlashganda hayratlanarli ritmik oqim tug‘iladi: «Bu tom ostida bilimni shunchaki asrayotganimiz yo‘q; bilimni so‘roqlayapmiz; bilimni qayta yaratyapmiz!» E’tibor berdingmi: asramoq → so‘roqlamoq → yaratmoq yuksalishi ham tadrij, ham anafora, ham tovush uyg‘unligi hosil qilyapti.",
+      "ru": "Стоит потерять меру — и аллитерация, ассонанс и рифмованная проза (`secili anlatım`) звучат фальшиво. Естественные `seci` и `tekrir` — это ритм дыхания. А союз анафоры (`ön yineleme`) с градацией (`tedriç`) творит чудеса: «Под этим сводом мы не просто храним знание; мы испытываем знание; мы заново творим знание!» Восхождение «хранить → испытывать → творить» даёт и градацию, и повтор, и благозвучие."
+    },
+    {
+      "speaker": "Doç. Dr. Sinan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bir de sesli icra boyutunu ekleyelim: Kâğıtta kusursuz duran bir ikizleme ya da art yineleme, monoton okunursa bütün sözün büyüsünü yitirir. Vurgulu söyleyişte tınıyı değiştirmek, uzun dönemli bir tümceden hemen sonra üç sözcüklük keskin bir cümleyle duraklamak dinleyicinin dikkatini bıçak gibi toplar. Klasik deyişle az sözle çok şey anlatmak — yani icaz — tam da o son durakta parlar.",
+      "uz": "Yana ovozli ijro o‘lchamini ham qo‘shaylik: qog‘ozda benuqson turgan juftlash (`ikizleme`) yoki epifora (`art yineleme`) bir xil ohangda o‘qilsa, butun so‘z sehrini yo‘qotadi. Urg‘uli talaffuzda (`vurgulu söyleyiş`) tembrni (`tını`) o‘zgartirish, uzun davriy jumladan darhol keyin uch so‘zlik keskir gap bilan to‘xtam qilish tinglovchi diqqatini tig‘dek jamlaydi. Klassik ibora bilan aytganda, oz so‘z bilan ko‘p ma’no ifodalamoq — ya’ni `icaz` — aynan o‘sha so‘nggi pauzada porlaydi.",
+      "ru": "Добавим и голосовое исполнение: безупречная на бумаге эпифора (`art yineleme`) или парный оборот (`ikizleme`) при монотонном чтении теряют всю магию слова. Смена тембра (`tını`) и резкая короткая фраза из трёх слов сразу после длинного периода собирают внимание зала как лезвие. Истинный `icaz` — сказать многое малым числом слов — вспыхивает именно в этой паузе."
+    },
+    {
+      "speaker": "İrem",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kaan, açılış konuşmanda kısa bir alegorik çerçeve de kurabilirsin: Söz gelimi bilim geleneğini nesilden nesile aktarılan bir deniz fenerine benzetip feneri konuşturma — yani intak — yoluyla olmasa bile kapalı istiareyle kapanışa bağlarsan hem leffüneşir gibi simetrik bir akış yakalarsın hem de salona unutulmaz bir çarpıcı kapanış armağan edersin.",
+      "uz": "Kaan, ochilish nutqingda qisqa allegorik doira ham qurishing mumkin: masalan, ilm an’anasini avloddan-avlodga uzatiluvchi mayoqqa qiyoslab, mayoqni to‘g‘ridan-to‘g‘ri tilga kiritish (`konuşturma / intak`) orqali bo‘lmasa-da yopiq istiora bilan xotimaga bog‘lasang, ham `leffüneşir` kabi simmetrik oqim topasan, ham zalga unutilmas ta’sirchan xotima (`çarpıcı kapanış`) tuhfa etasan.",
+      "ru": "Каан, ты можешь задать и краткую аллегорическую рамку: скажем, образ маяка научной традиции, проходящий через скрытую метафору от начала до самого финала — тогда и симметрия в духе `leffüneşir` сложится, и зал запомнит твою ударную концовку (`çarpıcı kapanış`)."
+    },
+    {
+      "speaker": "Kaan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Zihnimde bir anda bütün taşlar yerine oturdu! İzninizle seslenme, karşıtlam, tedriç ve icaz ilkesini birleştiren yeni kapanışımı deneyeyim: «Değerli dostlar, karanlıktan şikâyet etmek kolaydır; zor olan, rüzgârda sönmeyecek bir ışık yakmaktır. Biz bugün yalnızca geçmişin mirasını anmıyoruz; geleceğin ufkunu sorguluyoruz, çiziyoruz ve kuruyoruz. Söz biter; sorumluluk başlar!»",
+      "uz": "Ongimda bir lahzada barcha toshlar o‘z o‘rniga tushdi! Ruxsatingiz bilan murojaat (`seslenme`), tazo‘d (`karşıtlam`), tadrij (`tedriç`) va iyjoz (`icaz`) tamoyilini birlashtiruvchi yangi xotimamni sinab ko‘ray: «Qadrli do‘stlar, zulmatdan nolish oson; qiyini — shamolda o‘chmaydigan chiroq yoqishdir. Biz bugun faqat o‘tmish merosini yod etayotganimiz yo‘q; kelajak ufqini so‘roqlayapmiz, chizyapmiz va quryapmiz. So‘z tugaydi; mas’uliyat boshlanadi!»",
+      "ru": "У меня в голове всё мгновенно сложилось! Позвольте опробовать новую концовку с обращением (`seslenme`), антитезой, градацией и `icaz`: «Дорогие друзья, жаловаться на тьму легко; трудно зажечь огонь, не гаснущий на ветру. Сегодня мы не просто чтим наследие прошлого — мы испытываем, чертим и созидаем горизонт будущего. Слово кончается; начинается ответственность!»"
+    },
+    {
+      "speaker": "Prof. Dr. Belkıs",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "«Söz biter; sorumluluk başlar!» — İşte bu, Kaan! İki kısa sözcük çiftiyle hem karşıtlam hem icaz hem de kusursuz bir çarpıcı kapanış! Şimdi tüm konuşmanın prozodisini, duraklarını ve nefes ritmini birlikte işaretleyelim.",
+      "uz": "«So‘z tugaydi; mas’uliyat boshlanadi!» — Mana shu, Kaan! Ikki qisqa so‘z juftligi bilan ham tazo‘d, ham iyjoz, ham benuqson ta’sirchan xotima! Endi butun nutqning prozodiyasi, pauzalari va nafas ritmini birgalikda belgilab chiqaylik.",
+      "ru": "«Слово кончается; начинается ответственность!» — Вот оно, Каан! В двух кратких парах слов сошлись антитеза, `icaz` и безупречная ударная концовка! Теперь разметим просодию, паузы и дыхательный ритм всей речи."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c2_10_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Ritorika seminarida Doç. Dr. Sinan va Prof. Dr. Belkıs `fesahat` bilan `belagat` farqini hamda Kaanning yakuniy «Söz biter; sorumluluk başlar!» xotimasini qanday baholadilar?",
+    "textRu": "Как на семинаре по риторике доц. Синан и проф. Белькыс разграничили `fesahat` и `belagat` и как оценили финальную фразу Каана «Söz biter; sorumluluk başlar!»?",
+    "options": [
+      "Sinan `fesahat` ni grammatik va tovush uyg‘unligi jihatidan benuqsonlik, `belagat` ni esa shu so‘zning tinglovchi qalbi hamda vaziyatga aniq tegib ta’sir doirasi yaratishi deb izohladi; Belkıs Kaanning so‘nggi juftligida ham `karşıtlam`, ham `icaz`, ham `çarpıcı kapanış` jamlanganini maqtadi",
+      "Sinan `fesahat` faqat klassik she’riyatga, `belagat` esa faqat quruq ilmiy jadvallarga tegishli ekanini aytdi; Belkıs Kaanning yakuniy jumlasini haddan tashqari qisqa va `itnap` dan mahrum deya rad etdi",
+      "Sinan `kakofoni` tinglovchi diqqatini jamlashning eng yaxshi vositasi ekanini ta’kidladi; Belkıs esa xotimada faqat uzoq `secili anlatım` ishlatish shartligini aytdi",
+      "Ikkala ustoz ham nutqda pafos (`duygudaşlık`) logosdan oldin turishi kerakligini hamda Kaanning yakunida hech qanday ritorik figura yo‘qligini qayd etdi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sinan 2-replikada `fesahat` (benuqson cholg‘u) va `belagat` (zalni titratuvchi jonli musiqa) farqini beradi; Belkıs 13-replikada «Söz biter; sorumluluk başlar!» ni `karşıtlam`, `icaz` va `çarpıcı kapanış` namunasi sifatida olqishlaydi.",
+    "explanationRu": "Во 2-й реплике Синан разводит `fesahat` (чистоту речи) и `belagat` (живое воздействие на зал), а в 13-й Белькыс отмечает в финале Каана синтез `karşıtlam`, `icaz` и `çarpıcı kapanış`.",
+    "explanations": [
+      "To‘g‘ri! Ham `fesahat/belagat` chegarasi, ham Kaan yakunining uch tomonlama bahosi dialogga 100% mos.",
+      "Aksincha, `belagat` jonli tinglovchiga ta’sir etish qudrati sifatida, Kaanning qisqa yakuni esa yuksak `icaz` sifatida maqtaldi.",
+      "Sinan `fesahat` aynan kakofoniyadan xoli bo‘lishini, Belkıs esa majburiy `secili anlatım` sun’iylashishini aytdi.",
+      "3-replikada İrem avval etos va logos, faqat shundan keyin pafos qurilishini ta’kidladi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Belagat · Fesahat · 3 Ustun",
+      "badgeRu": "Красноречие · Чистота речи · 3 столпа",
+      "title": "`Fesahat` + `Belagat` va Ishontirish San’atining Uchligi (Etos · Logos · Pafos)",
+      "titleRu": "`Fesahat` + `Belagat` и триада убеждения (Этос · Логос · Пафос)",
+      "turkishText": "güvenilirlik inşası (etos) + mantıksal inandırıcılık (logos) + duygudaşlık (pafos) = ikna sanatı",
+      "pronunciation": "`Fesahat` = xatosiz va ohangdor til · `Belagat` = o‘rnida, vaqtida va qalbga yetib boruvchi ta’sir!",
+      "uzExplanation": "Oliy notiqlikda (`belagat`) uch poydevor uyg‘unlashadi: 1) **`Güvenilirlik inşası`** (etos — `ağırbaşlı` salobat, halollik va kompetensiya); 2) **`Mantıksal inandırıcılık`** (logos — uzviy dalil va xulosa zanjiri); 3) **`Duygudaşlık`** (pafos — tinglovchi bilan samimiy hissiy aks-sado). Etos va logossiz `coşkun` xitob (`nida`) quruq pafosga aylanadi; pafos va `ritim duygusu` siz logos esa zalni uyg‘otolmaydi.",
+      "ruExplanation": "Высокое красноречие (`belagat`) соединяет три столпа: `güvenilirlik inşası` (этос), `mantıksal inandırıcılık` (логос) и `duygudaşlık` (пафос). Без этоса и логоса пылкое воззвание (`nida`) звучит пусто, а без ритма и сопереживания аргументы не захватывают зал."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Öztürkçe ↔ Klassik Balog‘at Juftliklari",
+      "badgeRu": "Тюркские ↔ классические дублеты фигур",
+      "title": "Metafora, Antiteza, Xiazm va Jonlantirishning Ikki Leksik Qatlami",
+      "titleRu": "Два лексических пласта тропов: метафора, антитеза, хиазм, олицетворение",
+      "turkishText": "benzetme ↔ teşbih · açık/kapalı istiare · düzdeğişmece ↔ mecazımürsel · sinekdok · kişileştirme ↔ teşhis · konuşturma ↔ intak · karşıtlam ↔ antitez · çaprazlama",
+      "pronunciation": "[kar-şıt-LAM = antiteza · çap-raz-la-MA = xiazm (A-B / B-A) · düz-de-yiş-me-CE = metonimiya]",
+      "uzExplanation": "C2 darajasida har bir tasviriy vositaning ham zamonaviy öztürkçe, ham klassik balog‘at nomini bilish shart: • **`Benzetme / teşbih`** (ochiq o‘xshatish: «aslan gibi yürek») vs **`açık istiare`** (faqat o‘xshatilgan: «kükreyen aslanlar») va **`kapalı istiare`** (faqat belgi qoldirilgan: «sessizlik kapıyı çalıyor» — ko‘pincha **`kişileştirme / teşhis`** bilan uyg‘un). • **`Düzdeğişmece / mecazımürsel`** («Ankara kararı imzaladı») va **`sinekdok`** (qism↔butun: «bir kalem çağı uyandırdı»). • **`Karşıtlam / antitez`** va ko‘zguli **`çaprazlama`** (A-B / B-A: «gençleri geleceğe değil, geleceği gençlerle kuruyoruz»).",
+      "ruExplanation": "На уровне C2 важно свободно владеть обеими терминосистемами: `benzetme / teşbih` (сравнение), `açık / kapalı istiare` (открытая и скрытая метафора), `düzdeğişmece / mecazımürsel` (метонимия), `sinekdok`, `kişileştirme / teşhis` (олицетворение), `konuşturma / intak` (прозопопея), `karşıtlam / antitez` и зеркальный хиазм `çaprazlama` (A–B / B–A)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Tovush Musiqasi & Ritmik Kadensiya",
+      "badgeRu": "Звуковая музыка и ритмическая каденция",
+      "title": "`Dilin müziği`: Anafora, Epifora, Saj’, Tadrij va Pauza Arxitekturasi",
+      "titleRu": "`Dilin müziği`: анафора, эпифора, садж, градация и архитектура пауз",
+      "turkishText": "ön yineleme (anafora) · art yineleme (epifora) · tekrir · tedriç · aliterasyon · asonans · seci (secili anlatım) · ses uyumu ↔ kakofoni · vurgulu söyleyiş",
+      "pronunciation": "[ÖN yi-ne-le-me · ART yi-ne-le-me · ted-RİÇ (gradatsiya) · se-Cİ (ichki nasr qofiyasi)]",
+      "uzExplanation": "Nutqni yodda muhrlaydigan besh ritmik mexanizm: 1) **`Ön yineleme`** (anafora — gap boshidagi takror: «Biz korumuyoruz; biz sorguluyoruz; biz yaratıyoruz») va **`art yineleme`** (epifora — gap oxiridagi takror); 2) **`Tedriç`** (pog‘onama-pog‘ona yuksaltish: `korumak → sorgulamak → yaratmak`); 3) **`Ses yinelemesi`** (`aliterasyon` + `asonans`) va **`seci`** (nasr ichidagi ohangdor pauza-qofiya), ammo me’yordan oshsa **`kakofoni`** tug‘iladi! 4) **Uzun-qisqa kontrasti**: keng davriy jumladan keyin 3–4 so‘zlik `vurucu` xulosa + ongli pauza (`tını` o‘zgarishi).",
+      "ruExplanation": "Пять механизмов ритма речи: 1) `ön yineleme` (анафора) и `art yineleme` (эпифора); 2) `tedriç` (восходящая градация); 3) `aliterasyon`, `asonans` и `seci` при защите от `kakofoni`; 4) контраст длинного периода и короткой ударной фразы с паузой и сменой тембра (`tını`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Klassik Balog‘atning Oltin Figuralari",
+      "badgeRu": "Золотые фигуры классической риторики",
+      "title": "`İstifham`, `tenasüp`, `leffüneşir`, `hüsnütalil`, `tecahülüarif` va `icaz ↔ itnap`",
+      "titleRu": "`İstifham`, `tenasüp`, `leffüneşir`, `hüsnütalil`, `tecahülüarif` и `icaz ↔ itnap`",
+      "turkishText": "istifham · nida / seslenme · tenasüp · leffüneşir · hüsnütalil · tecahülüarif · icaz (az sözle çok şey anlatmak) ↔ itnap",
+      "pronunciation": "[is-tif-HAM · te-na:-SÜP · lef-fü-ne-ŞİR · hüs-nü-ta:-LİL · te-ca:-hü-lü-a:-RİF · i:-CAZ · it-NAP]",
+      "uzExplanation": "• **`İstifham`**: javob kutmay tinglovchi vijdonini uyg‘otuvchi ritorik savol. • **`Tenasüp`**: bir ma’no maydonidagi so‘zlarni uyg‘un jamlash (`kök, gövde, dal, meyve`). • **`Leffüneşir`**: avval ikki-uch tushunchani sanab, so‘ng ularga mos xususiyatlarni tartib bilan keltirish. • **`Hüsnütalil`**: tabiiy hodisaga go‘zal badiiy sabab to‘qish («Sen geldin diye bahar açtı»). • **`Tecahülüarif`**: bilib turib bilmaslikka olish («Şakaklarıma kar mı yağdı ne var?»). • **`İcaz` vs `itnap`**: **`icaz`** — `az sözle çok şey anlatmak` («Söz biter; sorumluluk başlar!»); **`itnap`** — ta’sirni kuchaytirish uchun ongli kengaytirib bayon qilish.",
+      "ruExplanation": "• `İstifham` — риторический вопрос. • `Tenasüp` — созвучие слов одного смыслового поля. • `Leffüneşir` — симметричное перечисление и соотнесение. • `Hüsnütalil` — поэтическая мотивировка. • `Tecahülüarif` — притворное неведение. • `İcaz` (предельная ёмкость) ↔ `itnap` (осознанное распространение)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Notiqlik Prozodiyasi",
+      "badgeRu": "Узбекский ↔ Турецкий · Просодия ораторской речи",
+      "title": "Monoton cho‘ziqlikdan (`*uzun cümle yığma`) turkcha `ritmik akış` va `çarpıcı kapanış` ga!",
+      "titleRu": "От монотонных периодов к турецкому ритмическому потоку и ударному финалу!",
+      "turkishText": "Yalnızca geçmişi anmıyoruz; geleceği sorguluyor, çiziyor ve kuruyoruz.  |  Söz biter; sorumluluk başlar!",
+      "pronunciation": "Turk notiqligida urg‘u ko‘pincha kesimdan oldingi fokus bo‘lagida + keskin 3 so‘zlik final pauzasida!",
+      "uzExplanation": "O‘zbek notiqligida ba’zan tantanavorlik uchun uzundan-uzoq, bir xil tusdagi sifatdoshlar va jimjimador kirishlar zanjiri tuziladi. Zamonaviy yuksak turk ritorikasida esa (xususan *Nutuk* va yetakchi akademik ma’ruzalarda): 1) **Uchlik ritmi** (`sorguluyor, çiziyor ve kuruyoruz` — `tedriç`) va **inversiya / fokus** (`devrik cümle` emas, zarur o‘rinda qisqa keskin muvozanat) kuchli ishlaydi; 2) Ko‘p takrorlanuvchi quruq xitoblar o‘rniga **`ağırbaşlı`** (vazmin) boshlanish + **`vurucu`** antiteza + **`icaz`** yakuni afzal ko‘riladi; 3) O‘zbekcha `ko‘p gapirish = chiroyli` emas, aksincha **`az sözle çok şey anlatmak`** oliy mezon sanaladi!",
+      "ruExplanation": "В современной высокой турецкой риторике ценится не нагромождение однообразных эпитетов, а ритмическая троичность (`tedriç`), степенное начало (`ağırbaşlı`), контраст длинного периода с короткой ударной фразой и принцип предельной ёмкости (`icaz`: `az sözle çok şey anlatmak`).",
+      "wrongUzbekTransfer": "Sayın misafirler, bugün burada çok büyük ve çok önemli ve çok güzel bir konuyu konuşmak için toplandık, yani kısacası çalışalım ve başarılı olalım. (❌)",
+      "naturalTurkish": "Değerli konuklar, bugün burada yalnızca bir geleneği anmak için değil, yarının ufkunu ortak akılla kurmak için buluştuk. Zira büyük çağlar, yalnızca bekleyenlerin değil, sorumluluk alanların omuzlarında yükselir."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Ritorika Tuzoqlari!",
+      "badgeRu": "Ложные друзья · Ловушки риторики!",
+      "title": "`icaz` ≠ ijozat (ruxsat) · `teşhis` (jonlantirish + diagnoz) · `ağırbaşlı` ≠ og‘ir boshli!",
+      "titleRu": "`icaz` ≠ разрешение · `teşhis` (олицетворение + диагноз) · `ağırbaşlı` ≠ тугодум!",
+      "turkishText": "icaz (az sözle çok şey anlatmak) ≠ icazet (izin)  |  teşhis sanatı  |  ağırbaşlı bir hatip",
+      "pronunciation": "[i:-CAZ = lo‘nda balog‘at · teş-HİS = jonlantirish / diagnoz · a-ır-baş-LI = vazmin, viqorli]",
+      "uzExplanation": "1) **`icaz` ≠ ijozat**: o‘zbekcha «ijozat» (ruxsat) turkchada **`icazet`** yoki **`izin`**dir! Turk balog‘atida **`icaz`** — **oz so‘z bilan ulkan ma’no ifodalash (`az sözle çok şey anlatmak`)** san’atidir (`icaz ↔ itnap`). 2) **`teşhis`**: o‘zbek tilida *tashxis* deyarli faqat tibbiy diagnoz ma’nosida keladi; turkchada esa tibbiy ma’nodan tashqari klassik ritorikada **jonlantirish (`kişileştirme`)** san’atining rasmiy atamasidir (`teşhis ve intak`)! 3) **`ağırbaşlı`**: so‘zma-so‘z «og‘ir boshli» deb salbiy tushunmang — turkchada bu yuksak ijobiy sifat: **vazmin, salobatli, viqorli**!",
+      "ruExplanation": "1) **`icaz`** в риторике — лаконичная ёмкость (`az sözle çok şey anlatmak`), а разрешение («ижозат») по-турецки — **`icazet / izin`**! 2) **`teşhis`** в турецком — не только медицинский диагноз, но и классический термин олицетворения (`kişileştirme`). 3) **`ağırbaşlı`** — высокая похвала «степенный, сдержанный, исполненный достоинства», а не «тяжёлый на подъём».",
+      "wrongUzbekTransfer": "Konuşmaya başlamadan önce başkandan icaz aldım; doktor gibi teşhis yapıp ağırbaşlı olmayan canlı bir hatip oldum. (❌)",
+      "naturalTurkish": "Söz almadan önce oturum başkanından izin istedim; konuşmamda ise teşhis sanatına ve icaz ilkesine yaslanan ağırbaşlı ama vurucu bir üslup kurdum."
+    }
+  ],
+  "grammarLab": {
+    "title": "Ritorik Atama va Jarayon Zanjiri: kişi → kişileş → kişileştir → kişileştirilmesi",
+    "titleRu": "Словообразовательная цепочка риторического термина: kişi → kişileş → kişileştir → kişileştirilmesi",
+    "root": "kişi",
+    "rootMeaningUz": "kishi, shaxs",
+    "rootMeaningRu": "человек, личность",
+    "harmonyType": "2-way + ünsüz benzeşmesi (ş+t) + edilgen + isim-fiil + iyelik",
+    "chain": [
+      {
+        "suffix": "-leş",
+        "surfaceForm": "kişileş",
+        "triggerVowel": "i (ince) → -leş (isimden oluş fiili)",
+        "ruleNoteUz": "`kişi` ingichka «i» bilan tugagani uchun `-leş` qo‘shiladi: «shaxsiyat kasb etmoq, insoniy qiyofa olmoq».",
+        "ruleNoteRu": "К основе `kişi` с мягкой «i» добавляется `-leş`: «приобретать личностные черты».",
+        "meaningUz": "shaxslanmoq, insoniy tus olmoq",
+        "meaningRu": "олицетворяться, обретать черты личности"
+      },
+      {
+        "suffix": "-tir",
+        "surfaceForm": "kişileştir",
+        "triggerVowel": "e (ince) + ş (sert ünsüz → d→t benzeşmesi!)",
+        "ruleNoteUz": "`kişileş-` jarangsiz `ş` bilan tugagani uchun orttirma `-dir` jarangsizlashib **`-tir`** bo‘ladi (`*kişileşdir` xato!).",
+        "ruleNoteRu": "После глухого `ş` понудительный аффикс оглушается до **`-tir`** (`*kişileşdir` — ошибка!).",
+        "meaningUz": "jonlantirmoq (jonsiz narsaga insoniy xususiyat bermoq)",
+        "meaningRu": "олицетворять (наделять неодушевлённое человеческими чертами)"
+      },
+      {
+        "suffix": "-il",
+        "surfaceForm": "kişileştiril",
+        "triggerVowel": "i (ince, düz) → -il (edilgen çatı)",
+        "ruleNoteUz": "Ingichka `i` dan keyin majhul nisbat `-il` qo‘shiladi: «(mavhum tushuncha) jonlantirilmoq».",
+        "ruleNoteRu": "После мягкой `i` пассивный суффикс `-il` даёт значение «быть олицетворённым».",
+        "meaningUz": "jonlantirilmoq",
+        "meaningRu": "быть олицетворённым"
+      },
+      {
+        "suffix": "-mesi",
+        "surfaceForm": "kişileştirilmesi",
+        "triggerVowel": "i (ince) → -me (isim-fiil) + s + i (iyelik)",
+        "ruleNoteUz": "`-me` harakat nomi va 3-shaxs egalik `-si` ulanib, yuksak ritorik tahlil egasini yaratadi: «sessizliğin kişileştirilmesi».",
+        "ruleNoteRu": "Отглагольное имя `-me` и аффикс `-si` строят книжную номинализацию: «олицетворение тишины».",
+        "meaningUz": "(jonsiz narsa yoki tushunchaning) jonlantirilishi",
+        "meaningRu": "олицетворение (неодушевлённого понятия)"
+      }
+    ],
+    "challengePromptUz": "«Mavhum vaqt tushunchasining yopiq istiora orqali jonlantirilishi nutqning murojaat qudratini sezilarli oshiradi» gapida to‘g‘ri morfologik shaklni tanlang:",
+    "challengePromptRu": "Выберите верную морфологическую форму в предложении «Олицетворение абстрактного понятия времени через скрытую метафору заметно усиливает силу обращения речи»:",
+    "challengeStem": "Soyut zaman kavramının kapalı istiare yoluyla ___ söylevin hitap gücünü belirgin biçimde artırır.",
+    "challengeOptions": [
+      "kişileşdirilmesi",
+      "kişileştirilmesi",
+      "kişileştirilması",
+      "kişileşilmesi"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "`ş` dan keyin `d→t` jarangsizlashishi (`kişileştir-`), ingichka unli uyg‘unligi (`-il-me-si`) va orttirma+majhul zanjiri faqat `kişileştirilmesi` shaklida to‘g‘ri bajarilgan.",
+    "explanationRu": "Оглушение `d→t` после `ş`, мягкая гармония гласных и цепочка «понудительный + пассив» верны только в `kişileştirilmesi`."
+  },
+  "speaking": {
+    "scenario": "Xalqaro madaniyat yoki ilm-fan simpoziumida antiteza, xiazm, gradatsiya (`tedriç`) va `icaz` bilan 2–3 daqiqalik tantanavor ochilish nutqi (`açılış söylevi`) so‘zlash",
+    "scenarioRu": "Выступление с торжественной речью (`açılış söylevi`) на международном симпозиуме с использованием антитезы, хиазма, градации (`tedriç`) и принципа `icaz`",
+    "targetPhrase": "Değerli dostlar, biz bugün yalnızca geçmişin görkemli mirasını anmak için değil, geleceğin ufkunu ortak akılla kurmak için buluştuk. Zira büyük çağlar, bekleyenlerin sessizliğinde değil, sorumluluk alanların cesaretinde yükselir.",
+    "pronunciationGuide": "[de-er-Lİ dost-lar · biz BU-gün YAL-nız-ca geç-mi-ŞİN gör-kem-Lİ mi:-ra:-sı-nı an-MAK i-çin de-YİL · ge-le-ce-İN uf-ku-nu or-TAK a-kıl-la kur-MAK i-çin bu-luş-TUK · Zİ:-ra bü-YÜK ça:-LAR bek-le-yen-le-RİN ses-siz-li-in-de de-YİL · so-rum-lu-luk a-lan-la-RIN ce-sa:-re-tin-de yük-se-LİR]",
+    "meaningUz": "Qadrli do‘stlar, biz bugun nafaqat o‘tmishning ulug‘vor merosini yod etish uchun, balki kelajak ufqini umumiy tafakkur bilan barpo etish uchun uchrashdik; zero buyuk davrlar kutib o‘tiruvchilarning sukutida emas, mas’uliyatni zimmasiga oluvchilarning jasoratida yuksaladi.",
+    "meaningRu": "Дорогие друзья, сегодня мы собрались не только чтобы почтить величественное наследие прошлого, но чтобы общим разумом возвести горизонт будущего; ибо великие эпохи восходят не в молчании ожидающих, а в мужестве тех, кто берёт ответственность.",
+    "roleplayPromptTr": "Uluslararası Genç Bilim İnsanları Forumu'nun açılış kürsüsündesiniz. Katılımcılara yalnızca kuru bilgi vermek yerine güvenilirlik inşası (etos), mantıksal inandırıcılık (logos) ve duygudaşlığı (pafos) dengeleyerek, içinde en az bir karşıtlam, bir istifham, bir tedriç ve vurucu bir icaz kapanışı barındıran kısa bir kürsü konuşması yapın.",
+    "roleplayPromptUz": "Xalqaro Yosh Olimlar Forumining ochilish minbaridasiz. Ishtirokchilarga quruq axborot berish o‘rniga etos (`güvenilirlik inşası`), logos (`mantıksal inandırıcılık`) va pafosni (`duygudaşlık`) muvozanatlab, ichida kamida bitta tazo‘d (`karşıtlam`), bitta ritorik savol (`istifham`), bitta tadrij (`tedriç`) va keskir `icaz` xotimasi bor qisqa minbar nutqi so‘zlang.",
+    "roleplayPromptRu": "Вы на трибуне открытия Международного форума молодых учёных. Вместо сухой справки произнесите краткую речь, сбалансировав этос, логос и пафос, включив минимум одну антитезу (`karşıtlam`), риторический вопрос (`istifham`), градацию (`tedriç`) и ударный финал в духе `icaz`.",
+    "modelReplies": [
+      "Saygıdeğer bilim insanları ve genç araştırmacılar, insanlık tarihi bir sorunun etrafında döner: Bilgiyi yalnızca arşivlerde saklayan bir bekçi mi olacağız, yoksa çağın karanlığına ışık tutan bir deniz feneri mi? Veriler açıkça gösteriyor ki disiplinler arası iş birliği kuramayan toplumlar yalnızca hızı değil, yön duygusunu da yitiriyor. İşte bu salonda biz bilimi sadece okumuyoruz; bilimi sorguluyor, sınayarak geliştiriyor ve insanlığın ortak vicdanına dönüştürüyoruz. Unutmayalım: Tereddüt gürültü üretir; cesur akıl tarih yazar!",
+      "Değerli konuklar, yıllardır kütüphanelerin sessizliği bize aynı hakikati fısıldıyor: Gerçek ilerleme, yüksek sesle konuşanların değil, derin düşünenlerin eseridir. Bugün burada kırk ülkeden gelen araştırmacıların ortak çalışmaları, tek bir laboratuvarın çözemeyeceği iklim ve sağlık düğümlerini birlikte aşabileceğimizi kanıtlıyor. Öyleyse soralım kendimize: Yarının dünyasını başkalarının yazmasını mı bekleyeceğiz, yoksa kalemi bugün kendi elimize mi alacağız? Söz dağılır; eser kalır!"
+    ],
+    "tipsUz": [
+      "Antiteza (`... değil, ...`) dan oldin qisqa nafas pauzasi qiling va ikkinchi qanotdagi kalit so‘zni (`sorumluluk alanların`, `cesur akıl`) pastroq, salobatliroq tembr (`tını`) bilan urg‘ulab ayting (`vurgulu söyleyiş`).",
+      "`İcaz` xotimasidan («Söz dağılır; eser kalır!») oldin yarim soniya sukut saqlash uning zalga ta’sirini ikki barobar oshiradi."
+    ],
+    "tipsRu": [
+      "Делайте короткую дыхательную паузу перед второй частью антитезы (`... değil, ...`) и выделяйте ключевое слово более низким, весомым тембром (`tını`).",
+      "Полусекундная пауза прямо перед финалом `icaz` («Söz dağılır; eser kalır!») удваивает его резонанс в зале."
+    ]
+  },
+  "reading": {
+    "title": "Sözün Büyüsü ve Dilin Müziği: Türkçede Belagat, İmgeler Mimarisi ve Ritmik Söylev Sanatı",
+    "titleRu": "Магия слова и музыка языка: красноречие, архитектура образов и искусство ритмичной речи в турецком языке",
+    "passageTr": "Aynı düşünceyi iki farklı konuşmacıdan dinlediğimizde, birinin sözleri salonun duvarlarına çarpıp dağılırken ötekinin cümleleri neden yıllar sonra bile belleğimizde diri kalır? Bu sorunun yanıtı, klasik edebiyat teorimizin asırlardır ayırdığı iki temel kavramın — fesahat ile belagatin — arasındaki eşikte saklıdır. Fesahat, konuşmanın dil bilgisi, telaffuz ve ses uyumu bakımından pürüzsüz, açık ve kakofoniden uzak olmasıdır; ancak kusursuz bir gramer tek başına bir dinleyici kitlesini harekete geçirmeye yetmez. Belagat ise pürüzsüz sözü zamanın, mekânın ve dinleyicinin ruh hâline öylesine ustalıkla yerleştirmektir ki düşünce salt zihne değil, vicdana ve hafızaya da mühürlenir. Gerçek bir hatip — çağdaş Türkçedeki karşılığıyla yetkin bir söylevci — bu ikna sanatını rastgele coşkuya değil, üçlü bir dengeye yaslar: Önce ağırbaşlı duruşu ve dürüst üslubuyla güvenilirlik inşasını, yani etosu kurar; ardından tutarlı kanıtlarla mantıksal inandırıcılığı, yani logosu örer; nihayet bu sağlam omurga üzerinde dinleyiciyle sahici bir duygudaşlık, yani pafos köprüsü kurar.\n\nYüksek söylevin en derin çekim gücü, soyut fikirleri somut birer manzaraya dönüştüren söz sanatları ve edebî sanatlar mimarisinden doğar. Yalın bir benzetme yahut klasik adıyla teşbih, iki varlık arasındaki ortaklığı açıkça göstererek dinleyicinin zihnini ısıtır fakat asıl estetik sıçrama istiarede gerçekleşir. Yalnızca benzetilenin anıldığı açık istiare ile benzetilenin gizlenip yalnızca bir niteliğinin bırakıldığı kapalı istiare, dinleyiciyi anlamın aktif ortağı kılar. Söz gelimi «zaman sessizce omuzlarımıza yaslanıyor» dediğimizde hem kapalı istiare hem de insan dışı varlığa insan özelliği yükleyen kişileştirme — klasik adıyla teşhis — devreye girer; o varlık doğrudan dile getirildiğinde ise konuşturma, yani intak doğar. Benzer biçimde bir bütünü parçasıyla ya da mekânı içindeki insanlarla karşılayan düzdeğişmece — diğer adıyla mecazımürsel — ve sinekdok, cümleye olağanüstü bir yoğunluk kazandırır: «Bir kalem bütün bir çağı uyandırdı» demek, sayfalara sığmayacak bir tarih tezini tek kıvılcımda toplar. Bu imgeler bütün bir konuşmaya yayıldığında ise alegori ve alegorik anlatım ortaya çıkar; dinleyici artık dağınık veriler değil, başı sonu tutarlı görkemli bir simgesel hikâye izler.\n\nİmgelerin yanına düşüncenin keskin geometrisi eklendiğinde sözün hitap gücü katlanır. İki zıt kavramı yan yana çarpıştıran antitez — öztürkçe karşılığıyla karşıtlam — zihinde anında berrak bir aydınlanma yaratır. Bu karşıtlık ayna simetrisiyle tersine çevrildiğinde çaprazlama, yani kiazmus doğar: «Biz dili yalnızca korumuyoruz; dil bizi koruyor» cümlesindeki A-B / B-A dengesi, dinleyicinin belleğinde kendi kendini yankılayan bir mühür gibidir. Klasik retorik repertuvarımız bu geometriyi daha da zenginleştirir: Cevabı zaten sezilen istifham soruları dinleyiciyi pasif uykudan uyandırır; coşkun ama ölçülü bir nida yahut seslenme salonda ortak bir aidiyet duygusu doğurur; tedriç kavramları küçükten büyüğe basamak basamak yükselterek gerilimi doruğa taşır. Aynı anlam ailesinin sözcüklerini incelikle ören tenasüp, önce sayıp sonra sırayla karşılayan leffüneşir, bilip de bilmezlikten gelen zarif tecahülüarif ve doğal bir olguya şiirsel neden yakıştıran hüsnütalil, modern bir konferans konuşmasında yahut edebî bir denemede ölçülü kullanıldığında metne benzersiz bir kültürel derinlik katar.\n\nNe var ki en parlak imge bile ritim duygusu ve dilin müziği olmadan cansız bir iskelet gibi kalır. Ses yinelemesi — ünsüzlerde aliterasyon, ünlülerde asonans —, cümle başlarını aynı ezgiyle açan ön yineleme, sonları aynı vurguyla mühürleyen art yineleme, vurguyu pekiştiren tekrir ve ikizleme, ayrıca nesir içinde doğal iç kafiyeler kuran seci ve secili anlatım, konuşmaya akıcı bir ritmik akış kazandırır. Ancak burada ince bir uçurum vardır: Ölçüsüz ses oyunları ve zorlama süslemeler ses uyumunu bozup kulak tırmalayan bir kakofoniye ve yapaylığa savrulabilir. Bu yüzden Türk hitabet geleneğinin Yunus Emre'den Fuzuli'ye, Namık Kemal'den Mehmet Akif Ersoy'a ve Atatürk'ün Nutuk'taki keskin dönemlerine uzanan ortak sırrı, sesli icradaki vurgulu söyleyiş, tını değişimi ve nefes durakları kadar icaz ile itnap arasındaki hassas dengedir. Gerektiğinde düşünceyi aydınlatmak için bilinçli itnapla genişleyen bir söylev, asıl etki alanını az sözle çok şey anlatmak ilkesinde — yani icazda — yakalar. Zira iyi bir hatip, dinleyicinin zihninde yalnızca güzel bir ses hatırası bırakmakla yetinmez; seçtiği imgeler, kurduğu karşıtlamlar ve yerinde sustuğu duraklarla salondaki her bireyi pasif bir seyirciden etkin bir düşünce ortağına dönüştürür. Dinleyicinin kalbine dokunan pafos, mantıksal inandırıcılıkla beslenmediğinde saman alevi gibi söner; buna karşılık ritim duygusundan ve dilin müziğinden yoksun kuru bir mantık da salonda kalıcı bir yankı uyandıramaz. Bu ince dengenin ustası olan söylevci, ağırbaşlı bir başlangıçla güvenilirlik inşasını kurar, tedriç ve ön yinelemeyle fikri doruğa taşır, ardından uzun ve soluklu bir dönemden hemen sonra gelen üç dört sözcüklük vurucu bir cümleyle sözün büyüsünü doruğa çıkararak salonda uzun süre çınlayan çarpıcı bir kapanış bırakır.",
+    "question": {
+      "id": "q_tr_c2_10_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 1- va 2-xatboshilariga ko‘ra oddiy `teşbih` (o‘xshatish) bilan `kapalı istiare` / `mecazımürsel` o‘rtasidagi asosiy estetik farq nimada?",
+      "textRu": "В чём главное эстетическое различие между прямым сравнением (`teşbih`) и `kapalı istiare` / `mecazımürsel` согласно 1-му и 2-му абзацам текста?",
+      "options": [
+        "`Teşbih` o‘xshashlikni ochiq ko‘rsatib tinglovchi zehnini isitsa, `kapalı istiare` o‘xshatilgan narsani yashirib tinglovchini ma’noning faol sherigiga aylantiradi; `mecazımürsel` va `sinekdok` esa keng tarixiy tezisni bir uchqunda jamlovchi zichlik beradi",
+        "`Teşbih` faqat og‘zaki suhbatlarda ishlatiladi, `kapalı istiare` va `mecazımürsel` esa zamonaviy turk nutqida eskirib chiqib ketgan",
+        "`Teşbih` tinglovchini chalg‘itadi, `kapalı istiare` esa har doim `teşhis` va `intak` ni rad etish orqali quriladi",
+        "`Mecazımürsel` va `alegori` bir xil ma’nodagi atamalar bo‘lib, nutqning hajmini ataylab cho‘zish uchun qo‘llanadi"
+      ],
+      "correctIndex": 0,
+      "explanation": "2-xatboshida `teşbih` tinglovchi zehnini isitishi, `kapalı istiare` uni ma’noning faol hamkoriga aylantirishi («dinleyiciyi anlamın aktif ortağı kılar»), `mecazımürsel / sinekdok` esa sahifalarga sig‘maydigan tezisni bir uchqunda jamlovchi zichlik berishi aniq yozilgan.",
+      "explanationRu": "Во 2-м абзаце показано, что `teşbih` разогревает восприятие, `kapalı istiare` делает слушателя активным соавтором смысла, а `mecazımürsel / sinekdok` сжимают целые исторические тезисы в одну искру.",
+      "explanations": [
+        "To‘g‘ri! 2-xatboshidagi obrazlar me’morchiligi va estetik ta’sir mexanizmi benuqson aks ettirilgan.",
+        "Matnda klassik va zamonaviy barcha badiiy san’atlar bugungi notiqlikda jonli qo‘llanishi ta’kidlangan.",
+        "2-xatboshida aksincha `kapalı istiare` ning ko‘pincha `kişileştirme (teşhis)` bilan uyg‘unlashishi («zaman sessizce omuzlarımıza yaslanıyor») ko‘rsatilgan.",
+        "`Alegori` butun nutqqa yoyilgan ramziy hikoya, `mecazımürsel` esa bir so‘z o‘rnida aloqador boshqa so‘zni qo‘llab zichlik berishdir."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c2_10_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 3-xatboshisida keltirilgan «Biz dili yalnızca korumuyoruz; dil bizi koruyor» jumlasi qaysi ritorik figuraning namunasi va qanday psixologik ta’sir yaratadi?",
+        "textRu": "Примером какой риторической фигуры служит фраза «Biz dili yalnızca korumuyoruz; dil bizi koruyor» в 3-м абзаце и какой эффект она производит?",
+        "options": [
+          "`Çaprazlama` (xiazm — A-B / B-A ko‘zgu simmetriyasi) namunasi bo‘lib, u tazo‘dni teskari tartibda aks ettirib tinglovchi xotirasida o‘z-o‘zidan aks-sado beruvchi muhrdek saqlanib qoladi",
+          "`Tecahülüarif` namunasi bo‘lib, notiq tilning ahamiyatini bilib turib bilmaslikka oladi",
+          "`Hüsnütalil` namunasi bo‘lib, tabiiy hodisaga badiiy-xayoliy sabab to‘qiydi",
+          "`Kakofoni` namunasi bo‘lib, qattiq tovushlar to‘qnashuvi orqali tinglovchini cho‘chitadi"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida bu jumla to‘g‘ridan-to‘g‘ri `çaprazlama` (kiazmus, A-B / B-A dengesi) misoli sifatida berilib, «dinleyicinin belleğinde kendi kendini yankılayan bir mühür gibi» ta’riflangan.",
+        "explanationRu": "В 3-м абзаце эта фраза приведена как образец хиазма (`çaprazlama`, симметрия A–B / B–A), отпечатывающегося в памяти слушателя подобно эху.",
+        "explanations": [
+          "To‘g‘ri! «biz – til / til – biz» teskari simmetriyasi klassik xiazm (`çaprazlama`)dir.",
+          "`Tecahülüarif` bilib turib bilmaslikka olish san’atidir (masalan, so‘roq orqali).",
+          "`Hüsnütalil` tabiiy hodisaga shoirona sabab to‘qish san’atidir.",
+          "`Kakofoni` noxush tovushlar to‘qnashuvi bo‘lib, u 4-xatboshida me’yorsizlik xatosi sifatida tanqid qilingan."
+        ]
+      },
+      {
+        "id": "q_tr_c2_10_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 4-xatboshisiga ko‘ra turk notiqlik an’anasida (Yunus Emredan *Nutuk* gacha) tovush o‘yinlari, `itnap` va `icaz` o‘rtasidagi ideal muvozanat qanday ta’riflangan?",
+        "textRu": "Как в 4-м абзаце определено идеальное равновесие между звукописью, `itnap` и `icaz` в турецкой ораторской традиции?",
+        "options": [
+          "Me’yorsiz tovush o‘yinlari kakofoniyaga olib keladi; mukammal nutq kerak o‘rinda fikrni yoritish uchun ongli `itnap` bilan kengayadi, ammo asosiy ta’sirini uzun davriy jumladan keyin keluvchi 3–4 so‘zlik `icaz` va urg‘uli ijro (`vurgulu söyleyiş`, `tını`, pauza) orqali yaratadi",
+          "Yuksak nutq boshidan oxirigacha faqat majburiy qofiyali `secili anlatım` va uzluksiz `itnap` dan iborat bo‘lishi, qisqa gaplar esa umuman ishlatilmasligi kerak",
+          "Faqat `icaz` to‘g‘ri uslub bo‘lib, nutqda fikrni tushuntirish uchun `itnap` dan foydalanish hamisha uslubiy nuqson hisoblanadi",
+          "Tovush musiqasi faqat qog‘ozdagi yozuvga bog‘liq bo‘lib, ovozli ijrodagi `tını` va nafas pauzalari nutqning ta’sir doirasiga ta’sir qilmaydi"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida me’yorsiz tovush o‘yinlari kakofoniyaga eltishi, ideal nutq esa `vurgulu söyleyiş`, `tını`, pauzalar hamda ongli `itnap` + yakuniy 3–4 so‘zlik `icaz` muvozanatida tug‘ilishi ko‘rsatilgan.",
+        "explanationRu": "В 4-м абзаце подчёркнуто, что чрезмерная звукопись порождает какофонию, а мастерство речи строится на живой просодии (`tını`, паузы) и балансе осознанного `itnap` с короткой ударной концовкой `icaz`.",
+        "explanations": [
+          "To‘g‘ri! 4-xatboshining asosiy ritmik va prozodik tamoyillari to‘liq va aniq ifodalangan.",
+          "Matn aksincha majburiy bezakdorlikni kakofoniya xavfi deb ogohlantiradi va qisqa `vurucu` xulosani olqishlaydi.",
+          "Muallif «gerektiğinde düşünceyi aydınlatmak için bilinçli itnapla genişleyen» deya ongli itnobning ham o‘z o‘rni borligini ko‘rsatadi.",
+          "4-xatboshi aksincha ovozli ijrodagi `vurgulu söyleyiş`, `tını değişimi` va `nefes durakları` ni hal qiluvchi omil sifatida ta’kidlaydi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c2_10_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "Klassik balog‘atda «oz so‘z bilan ko‘p ma’no ifodalamoq» (`az sözle çok şey anlatmak`) tamoyilini anglatuvchi va `itnap` ning jufti bo‘lgan 4 harfli atamani (ruxsat/diplom ma’nosidagi paronim bilan adashtirmasdan!) yozing:",
+      "textRu": "Впишите четырёхбуквенный термин классической риторики со значением «лаконичная ёмкость, выражение многого малым числом слов», парный к `itnap` (не путая его с созвучным словом со значением «разрешение»):",
+      "blankTemplate": "Uzun ve soluklu bir dönemden sonra üç sözcüklük vurucu bir yargıyla salonda derin yankı uyandırmak, klasik belagatte ___ sanatının zirvesidir.",
+      "acceptedAnswers": [
+        "icaz",
+        "İcaz"
+      ],
+      "explanation": "Turk balog‘atida oz so‘z bilan ulkan ma’no berish san’ati **`icaz`** (iyjoz) deyiladi; uning jufti esa `itnap`dir (`icazet` esa ruxsat/diplom demakdir).",
+      "explanationRu": "Лаконичное красноречие называется **`icaz`** (в паре с `itnap`), тогда как `icazet` означает «разрешение».",
+      "wrongFeedback": "«Oz so‘z bilan ko‘p ma’no» = `icaz` (`icazet` emas!).",
+      "wrongFeedbackRu": "«Лаконичная ёмкость» = `icaz` (а не `icazet`)."
+    },
+    "freePrompt": {
+      "id": "q_tr_c2_10_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 250,
+      "text": "C2 tantanavor minbar nutqi (`açılış söylevi`, kamida 250 so‘z): «Raqamli asrda inson so‘zining mas’uliyati va til xotirasi» mavzusida xalqaro madaniyat-ilm-fan anjumani uchun yuqori ritorik nutq matni yozing. Nutqingizda: 1) Etos (`güvenilirlik inşası`), logos (`mantıksal inandırıcılık`) va pafos (`duygudaşlık`) uchligini muvozanatlang; 2) Kamida bitta `karşıtlam` (antiteza), bitta `çaprazlama` (xiazm), bitta `kapalı istiare / kişileştirme`, bitta `istifham` (ritorik savol) va `ön yineleme + tedriç` (anafora va gradatsiya) qo‘llang; 3) Uzun davriy jumlalar bilan qisqa `vurucu` jumlalar ritmini (`ritmik akış`) uyg‘unlashtirib, esda qolarli `icaz` uslubidagi `çarpıcı kapanış` bilan yakunlang.",
+      "textRu": "Торжественная речь уровня C2 (`açılış söylevi`, не менее 250 слов) для международного гуманитарно-научного форума на тему «Ответственность человеческого слова и память языка в цифровую эпоху». В речи: 1) сбалансируйте этос, логос и пафос; 2) включите антитезу (`karşıtlam`), хиазм (`çaprazlama`), скрытую метафору / олицетворение (`kapalı istiare / kişileştirme`), риторический вопрос (`istifham`) и анафору с градацией (`ön yineleme + tedriç`); 3) выстройте контрастный ритм длинных периодов и коротких фраз с запоминающимся финалом `icaz`.",
+      "contextSnippet": "Tuzilma: 1) `Ağırbaşlı` murojaat (`seslenme`) + etos va allegorik kirish → 2) Logos: raqamli shovqin vs til xotirasi dalillari (`karşıtlam`, `istifham`) → 3) Pafos va ritmik cho‘qqi (`ön yineleme + tedriç`, `çaprazlama`, `kapalı istiare`) → 4) 3–5 so‘zlik `icaz` xotimasi (`çarpıcı kapanış`).",
+      "sampleResponse": "Saygıdeğer bilim insanları, kıymetli yazarlar ve geleceğin ufkunu bu salonda birlikte arayan değerli dostlar,\n\nBugün burada yalnızca hızla akan ekranların çağında dilin uğradığı dönüşümü gözlemlemek için değil, insan sözünün ağırlığını ve haysiyetini yeniden hatırlamak için bir araya geldik. Yirmi yılı aşkın süredir farklı kıtalardaki kütüphanelerde ve üniversite kürsülerinde şahit olduğum hakikat hep aynıdır: Teknolojinin imkânları büyüdükçe kelimelerin hızı artıyor; ne var ki hız arttıkça derinlik çoğu kez sessizce eriyor. Bir zamanlar tek bir kalem bütün bir çağı uyandırabilirken bugün saniyede milyonlarca ileti akıyor ama kaç tanesi belleğimizde gerçekten bir iz bırakıyor?\n\nGelin, bu soruyu soğukkanlı bir akılla tartalım. Son on yılın dil araştırmaları, sığ ve aceleci tüketimin yalnızca söz varlığımızı daraltmadığını, aynı zamanda karmaşık sorunları kavrama ve başkalarıyla sahici duygudaşlık kurma yetimizi de aşındırdığını açıkça göstermektedir. Zira biz dili yalnızca araç olarak kullanmıyoruz; dil bizim dünyamızı, vicdanımızı ve hafızamızı şekillendiriyor. Bir toplum sözcüklerinin inceliğini kaybettiğinde, yalnızca güzel konuşma becerisini değil, adil düşünme pusulasını da yitirir.\n\nOysa umutsuzluğa teslim olmak için hiçbir nedenimiz yok. Kütüphanelerin kadim sessizliği bugün hâlâ genç kuşakların kapısını çalıyor; bizi gürültünün değil anlamın, ezberin değil hakikatin, aceleci öfkenin değil ağırbaşlı bilginin yanında durmaya çağırıyor. Bir zamanlar deniz fenerleri karanlık sularda yönünü arayan gemilere nasıl sessizce kılavuzluk ettiyse bugün de nitelikli söz, berrak düşünce ve incelikli belagat, bilgi fırtınasında savrulan insanlığa aynı güvenli rotayı göstermeye devam ediyor. Bu çatı altında biz sözü yalnızca korumuyoruz; sözü sorguluyor, sözü incelikle işliyor ve sözü yarının dünyasına emanet ediyoruz. Büyük çağlar, ekran başında bekleyenlerin yankısında değil, sorumluluk alanların berrak sesinde yükselir.\n\nDeğerli dostlar, önümüzde iki yol uzanıyor: Ya hızın gürültüsüne kapılıp kelimelerimizin ruhunu yitireceğiz ya da dilin müziğini, düşüncenin berraklığını ve insan sözünün onurunu birlikte yaşatacağız. Unutmayalım: Gürültü geçer; anlam kalır!",
+      "rubricCriteria": [
+        {
+          "id": "c2_10_w_c1",
+          "labelUz": "Kamida 250 ta tabiiy va ohangdor turkcha so‘z; etos (`güvenilirlik inşası`), logos va pafos (`duygudaşlık`) izchil muvozanatlangan",
+          "labelRu": "Минимум 250 звучных турецких слов; этос, логос и пафос выстроены в убедительном балансе"
+        },
+        {
+          "id": "c2_10_w_c2",
+          "labelUz": "`Karşıtlam` (antiteza), `çaprazlama` (xiazm), `kapalı istiare / kişileştirme`, `sinekdok` va `istifham` tabiiy va sun’iyliksiz ishlatilgan",
+          "labelRu": "Естественно и без вычурности применены антитеза, хиазм, скрытая метафора/олицетворение и риторический вопрос"
+        },
+        {
+          "id": "c2_10_w_c3",
+          "labelUz": "`Ön yineleme` (anafora), `tedriç` (gradatsiya) va uzun–qisqa jumla kontrasti orqali kuchli `ritmik akış` yaratilgan",
+          "labelRu": "Создан яркий ритмический поток через анафору, градацию и контраст длинных и коротких фраз"
+        },
+        {
+          "id": "c2_10_w_c4",
+          "labelUz": "Kakofoniyasiz `ses uyumu`, benuqson TDK imlosi va `icaz` tamoyiliga mos unutilmas `çarpıcı kapanış` mavjud",
+          "labelRu": "Благозвучие без какофонии, безупречная орфография TDK и запоминающаяся концовка в духе `icaz`"
+        }
+      ],
+      "explanation": "Namunaviy nutq 270+ so‘zdan iborat bo‘lib, `seslenme`, etos/logos/pafos, `sinekdok` («tek bir kalem bütün bir çağı uyandırabilirken»), `istifham`, `çaprazlama` («biz dili... / dil bizi...»), `kapalı istiare / teşhis` («kütüphanelerin kadim sessizliği kapısını çalıyor»), `ön yineleme + tedriç` («sözü sorguluyor, işliyor, emanet ediyoruz») va `icaz` yakunini («Gürültü geçer; anlam kalır!») birlashtiradi.",
+      "explanationRu": "Образцовая речь (270+ слов) объединяет обращение, триаду этос/логос/пафос, синекдоху, риторический вопрос, хиазм, скрытую метафору с олицетворением, анафору с градацией и ударный финал `icaz` («Gürültü geçer; anlam kalır!»)."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c2_10_trap",
+      "skillDomain": "speaking",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek doktorant ritorika seminarida uchta nozik yalancı eş değer tuzog‘iga tushdi: `icaz` ni «ruxsat» ma’nosida, `teşhis` ni faqat tibbiy diagnoz ma’nosida va `ağırbaşlı` ni salbiy «og‘ir boshli / lanj» ma’nosida ishlatib qo‘ydi. C2 balog‘at va til me’yorlariga mos yagona to‘g‘ri tuzatishni tanlang:",
+      "textRu": "Докторант на семинаре по риторике попал сразу в три ловушки ложных друзей: употребил `icaz` как «разрешение», `teşhis` лишь как медицинский диагноз, а `ağırbaşlı` как негативное «тяжеловесный/неповоротливый». Выберите единственно верное исправление уровня C2:",
+      "sentenceWithError": "Başkandan icaz alıp kürsüye çıktım; şiirde doktor gibi teşhis yapıldığını ve konuşmacının ağırbaşlı olduğu için çok sıkıcı konuştuğunu söyledim.",
+      "options": [
+        "Oturum başkanından izin alıp kürsüye çıktım; şiirde ustaca teşhis sanatı kullanıldığını, söylevcinin ise ağırbaşlı ve icaz ilkesine bağlı üslubuyla salonda güçlü bir etki alanı kurduğunu vurguladım.",
+        "Başkandan icazet alıp kürsüye çıktım; şiirde tıbbi teşhis yapıldığını ve hatibin ağırbaşlı olduğu için kakofoniye düştüğünü söyledim.",
+        "Başkandan icaz alıp kürsüye çıktım; metinde itnap yerine çok fazla izin kullanıldığını ve ağırbaşlılığın ciddi bir kurgu kusuru olduğunu anlattım.",
+        "Oturum başkanından izin alıp kürsüye çıktım; teşhis sanatının yalnızca tıp metinlerinde geçerli olduğunu ve icazın sözü uzatmak anlamına geldiğini savundum."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda barcha uch soxta do‘st benuqson ajratilgan: ruxsat = `izin` (`icaz` emas!), badiiy jonlantirish = `teşhis sanatı`, vazmin-salobatli = `ağırbaşlı` (ijobiy!) va lo‘nda balog‘at = `icaz`.",
+      "explanationRu": "В 1-м варианте безупречно разведены все три ложных друга: разрешение = `izin`, олицетворение = `teşhis sanatı`, степенный/достойный = `ağırbaşlı` (положительное!), лаконичная ёмкость = `icaz`.",
+      "explanations": [
+        "To‘g‘ri! Barcha uch yalancı eş değer (`izin` vs `icaz`, `teşhis sanatı`, ijobiy `ağırbaşlı`) C2 me’yoriga 100% mos.",
+        "She’rda tibbiy diagnoz (`tıbbi teşhis`) va `ağırbaşlı` ni salbiy kakofoniya sababi qilish ma’noni buzadi.",
+        "`icaz` hanuz «ruxsat» o‘rnida xato qo‘llangan, `ağırbaşlılık` esa nuqson emas, etos fazilatidir.",
+        "`teşhis` ritorikada jonlantirish san’ati, `icaz` esa so‘zni cho‘zish (`itnap`) emas, aksincha oz so‘z bilan ko‘p ma’no berishdir."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c2_10_001",
+      "lemma": "belagat",
+      "pos": "isim",
+      "uz": "balog‘at, so‘zni o‘rnida va ta’sirchan qo‘llash san’ati (klassik ritorika)",
+      "ru": "красноречие, классическая риторика (балагат)",
+      "exampleTr": "Klasik kültürümüzde belagat yalnızca süslü konuşmak değil, sözü muhatabın hâline ve bağlamına tam uygun biçimde söylemektir.",
+      "exampleUz": "Klassik madaniyatimizda balog‘at faqat bezakdor gapirish emas, balki so‘zni tinglovchining holati va vaziyatiga aynan mos aytishdir.",
+      "exampleRu": "В классической традиции красноречие (балагат) — это не украшательство, а умение произнести слово в точном соответствии с ситуацией и слушателем.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_002",
+      "lemma": "fesahat",
+      "pos": "isim",
+      "uz": "fasohat, tilning ravonligi, beg‘ubor aniqligi va talaffuz tiniqligi",
+      "ru": "чистота, ясность и благозвучие речи (фасахат)",
+      "exampleTr": "Bir konuşmanın etkileyici olması için önce dil hatalarından ve ses pürüzlerinden arınmış sağlam bir fesahat temeline oturması gerekir.",
+      "exampleUz": "Nutq ta’sirchan bo‘lishi uchun avvalo til xatolari va tovush g‘adir-budurliklaridan xoli pishiq fasohat poydevoriga tayanishi lozim.",
+      "exampleRu": "Чтобы речь впечатляла, она прежде всего должна опираться на ясность и благозвучие, свободные от языковых погрешностей.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_003",
+      "lemma": "söz sanatı",
+      "pos": "tamlama",
+      "uz": "so‘z san’ati, badiiy tasviriy vosita",
+      "ru": "риторическая фигура, словесный приём",
+      "exampleTr": "Yerinde kullanılan bir söz sanatı, soyut bir kavramı bir anda dinleyicinin gözünde somut ve unutulmaz bir sahneye dönüştürür.",
+      "exampleUz": "O‘rnida qo‘llangan so‘z san’ati mavhum tushunchani bir lahzada tinglovchi ko‘z o‘ngida jonli va unutilmas sahnaga aylantiradi.",
+      "exampleRu": "Уместно применённая риторическая фигура мгновенно превращает отвлечённое понятие в живую и незабываемую картину.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_004",
+      "lemma": "edebî sanat",
+      "pos": "tamlama",
+      "uz": "badiiy san’at (she’r va yuksak nasrdagi uslubiy-tasviriy vosita)",
+      "ru": "литературный троп, художественный приём",
+      "exampleTr": "Usta bir hatip, edebî sanatlara yapay süs olarak değil, düşüncenin ritmini ve çarpıcılığını artıran organik araçlar olarak başvurur.",
+      "exampleUz": "Mohir notiq badiiy san’atlarga sun’iy bezak sifatida emas, fikrning ritmi va ta’sirchanligini oshiruvchi uzviy vosita sifatida murojaat qiladi.",
+      "exampleRu": "Искусный оратор прибегает к литературным тропам не как к внешнему украшению, а как к органичному средству усилить ритм и силу мысли.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_005",
+      "lemma": "antitez",
+      "pos": "isim",
+      "uz": "antiteza (fikrni keskinlashtirish uchun ikki zid tushunchani yonma-yon qo‘yish)",
+      "ru": "антитеза",
+      "exampleTr": "«Karanlık büyüdükçe ışığın değeri artar.» biçimindeki yalın bir antitez, uzun açıklamalardan çok daha hızlı bir zihinsel etki bırakır.",
+      "exampleUz": "«Zulmat quyuqlashgani sayin nur qadri ortadi» shaklidagi sodda antiteza uzun izohlardan ko‘ra ancha tez aqliy ta’sir ko‘rsatadi.",
+      "exampleRu": "Лаконичная антитеза «чем гуще тьма, тем ценнее свет» производит куда более быстрый интеллектуальный эффект, чем долгие пояснения.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_006",
+      "lemma": "karşıtlam",
+      "pos": "isim",
+      "uz": "tazo‘d, antiteza (öztürkçe adabiyotshunoslik atamasi)",
+      "ru": "антитеза, противопоставление (тур. термин)",
+      "exampleTr": "Söylevin doruk bölümünde kurulan güçlü karşıtlam, dinleyiciyi iki ahlaki seçenek arasında net bir karar almaya çağırır.",
+      "exampleUz": "Nutqning cho‘qqi qismida qurilgan kuchli tazod tinglovchini ikki axloqiy tanlov orasida aniq qarorga kelishga chorlaydi.",
+      "exampleRu": "Мощное противопоставление в кульминации речи призывает аудиторию сделать ясный нравственный выбор между двумя путями.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_007",
+      "lemma": "çaprazlama",
+      "pos": "isim",
+      "uz": "xiazm (so‘z yoki tushunchalar tartibini teskari ko‘zgu shaklida takrorlash: A-B / B-A)",
+      "ru": "хиазм (перекрёстный параллелизм)",
+      "exampleTr": "«Yemek için yaşamamalı, yaşamak için yemeliyiz.» cümlesindeki çaprazlama yapısı, sözü anında akılda kalıcı bir özdeyişe çevirir.",
+      "exampleUz": "«Yeyish uchun yashamaslik, yashash uchun yeyish kerak» gapidagi xiazm tuzilmasi so‘zni darhol yodda qoluvchi hikmatga aylantiradi.",
+      "exampleRu": "Хиазм во фразе «следует не жить для еды, а есть для жизни» мгновенно превращает мысль в запоминающийся афоризм.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_008",
+      "lemma": "düzdeğişmece",
+      "pos": "isim",
+      "uz": "metonimiya (o‘xshatishsiz, yaqin aloqadorlik asosida bir so‘z o‘rnida boshqasini qo‘llash)",
+      "ru": "метонимия",
+      "exampleTr": "Yazar yerine «onun kalemi», başkent yerine «Ankara» demek, hem basında hem de yüksek hitabette yaygın bir düzdeğişmece örneğidir.",
+      "exampleUz": "Yozuvchi o‘rniga «uning qalami», hukumat o‘rniga «Anqara» deyish ham matbuotda, ham yuksak notiqlikda keng tarqalgan metonimiya namunasidir.",
+      "exampleRu": "Сказать «его перо» вместо писателя или «Анкара» вместо правительства — распространённый пример метонимии в прессе и ораторской речи.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_009",
+      "lemma": "mecazımürsel",
+      "pos": "isim",
+      "uz": "majozimursal (klassik balog‘atdagi metonimiya atamasi)",
+      "ru": "метонимия (классич. риторический термин)",
+      "exampleTr": "«Bütün salon konuşmacıyı ayakta alkışladı.» cümlesinde mekân söylenerek içindeki insanlar kastedildiği için açık bir mecazımürsel vardır.",
+      "exampleUz": "«Butun zal notiqni tik turib olqishladi» gapida makon aytilib, uning ichidagi insonlar nazarda tutilgani uchun yaqqol majozimursal mavjud.",
+      "exampleRu": "В предложении «Весь зал аплодировал оратору стоя» место обозначает находящихся в нём людей, что представляет собой классическую метонимию.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_010",
+      "lemma": "sinekdok",
+      "pos": "isim",
+      "uz": "sinekdoxa (qism orqali butunni yoki butun orqali qismni ifodalash)",
+      "ru": "синекдоха",
+      "exampleTr": "«Denizde üç yelken göründü.» cümlesinde gemi yerine yalnızca yelkenin anılması, görsel etkiyi artıran zarif bir sinekdok örneğidir.",
+      "exampleUz": "«Dengizda uchta yelkan ko‘rindi» gapida kema o‘rniga faqat yelkanning tilga olinishi tasvir ta’sirini oshiruvchi nafis sinekdoxa namunasidir.",
+      "exampleRu": "Упоминание одних лишь парусов вместо кораблей во фразе «На море показались три паруса» — изящный пример синекдохи.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_011",
+      "lemma": "kişileştirme",
+      "pos": "isim",
+      "uz": "jonlantirish (jonsiz narsalarga insoniy fazilat va tuyg‘u ko‘chirish)",
+      "ru": "олицетворение, персонификация",
+      "exampleTr": "«Tarih bu sessizliği asla affetmeyecektir.» sözündeki kişileştirme, soyut zaman kavramına ahlaki bir yargıç ağırlığı kazandırır.",
+      "exampleUz": "«Tarix bu sukutni aslo kechirmaydi» so‘zidagi jonlantirish mavhum zamon tushunchasiga axloqiy hakam salmog‘ini beradi.",
+      "exampleRu": "Олицетворение во фразе «История никогда не простит этого молчания» наделяет отвлечённое время весом нравственного судьи.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_012",
+      "lemma": "teşhis",
+      "pos": "isim",
+      "uz": "tashxis (klassik ritorikada jonlantirish san’ati; tibbiyotda diagnoz bilan farqlanadi)",
+      "ru": "олицетворение в классической риторике (также: диагноз)",
+      "exampleTr": "Klasik edebiyat çözümlemelerinde teşhis, doğa unsurlarına insan duyguları yükleyerek metni canlandıran temel sanat olarak ele alınır.",
+      "exampleUz": "Klassik adabiyot tahlillarida tashxis tabiat unsurlariga inson tuyg‘ularini yuklab matnni jonlantiruvchi asosiy san’at sifatida o‘rganiladi.",
+      "exampleRu": "В разборе классической литературы ташхис рассматривается как базовый приём оживления текста через наделение явлений природы человеческими чувствами.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_013",
+      "lemma": "konuşturma",
+      "pos": "isim",
+      "uz": "intoq, tilga kiritish (jonsiz narsa yoki hayvon nomidan so‘zlatish san’ati)",
+      "ru": "прозопопея, наделение даром речи",
+      "exampleTr": "Masallarda ve alegorik denemelerde sıkça başvurulan konuşturma tekniği, keskin toplumsal eleştirileri yumuşak bir biçimde iletir.",
+      "exampleUz": "Ertaklar va majoziy esselarda ko‘p qo‘llanadigan tilga kiritish usuli keskin ijtimoiy tanqidlarni yumshoq shaklda yetkazadi.",
+      "exampleRu": "Приём наделения даром речи, частый в баснях и аллегорических эссе, мягко передаёт острую социальную критику.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_014",
+      "lemma": "intak",
+      "pos": "isim",
+      "uz": "intoq (klassik balog‘atda jonsiz yoki g‘ayriinsoniy mavjudotni gapirtirish san’ati)",
+      "ru": "интак (классич. прозопопея)",
+      "exampleTr": "Fuzuli'nin Su Kasidesi'nde suyun dile gelip yakarması, Türk edebiyatındaki intak sanatının en yüce örnekleri arasında gösterilir.",
+      "exampleUz": "Fuzuliyning «Suv qasidasi»da suvning tilga kirib iltijo qilishi turkiy adabiyotdagi intoq san’atining eng yuksak namunalaridan sanaladi.",
+      "exampleRu": "Мольба обретшей речь воды в «Касыде о воде» Физули считается одним из вершинных примеров интака в тюркской поэзии.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_015",
+      "lemma": "benzetme",
+      "pos": "isim",
+      "uz": "o‘xshatish (ikki narsa orasidagi umumiy sifatni ochiq qiyoslash)",
+      "ru": "сравнение (художественное)",
+      "exampleTr": "Hafızayı zamanla aşınan eski bir haritaya eş tutan bu özgün benzetme, anlatının temel tezini tek bir imgede özetliyor.",
+      "exampleUz": "Xotirani vaqt o‘tishi bilan yedirilib boruvchi eski xaritaga qiyoslagan bu o‘ziga xos o‘xshatish asar tezisini birgina obrazda jamlaydi.",
+      "exampleRu": "Это оригинальное сравнение памяти со старой, стирающейся со временем картой сжимает главный тезис текста в один образ.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_016",
+      "lemma": "teşbih",
+      "pos": "isim",
+      "uz": "tashbeh (klassik balog‘atdagi o‘xshatish san’ati)",
+      "ru": "сравнение, уподобление (ташбих)",
+      "exampleTr": "Benzetme edatını düşürerek kurulan yalın bir teşbih, sıradan kıyaslamadan çok daha yoğun ve çarpıcı bir şiirsellik taşır.",
+      "exampleUz": "O‘xshatish ko‘makchisini tushirib tuzilgan lo‘nda tashbeh oddiy qiyosdan ko‘ra ancha quyuq va ta’sirchan she’riylikka ega bo‘ladi.",
+      "exampleRu": "Сжатое уподобление без сравнительного союза обладает куда большей поэтической плотностью, чем обычное сравнение.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_017",
+      "lemma": "istiare",
+      "pos": "isim",
+      "uz": "istiora (o‘xshatishning faqat bir qanotini qoldirib quriladigan klassik metafora)",
+      "ru": "метафора (классическая истиара)",
+      "exampleTr": "İstiare, benzetmenin yalnızca bir unsurunu metinde bırakarak okurun zihninde aktif bir çağrışım köprüsü kurmasını ister.",
+      "exampleUz": "Istiora o‘xshatishning faqat bitta unsurini matnda qoldirib, o‘quvchi ongida faol assotsiativ ko‘prik qurishni talab qiladi.",
+      "exampleRu": "Истиара оставляет в тексте лишь один член сравнения, побуждая читателя самому выстроить ассоциативный мост.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_018",
+      "lemma": "açık istiare",
+      "pos": "tamlama",
+      "uz": "ochiq istiora (o‘xshatilgan narsa — mushabbahun bih keltirilgan metafora)",
+      "ru": "открытая метафора (назван лишь образ сравнения)",
+      "exampleTr": "Kürsüden ülkenin geleceğini «karanlık fırtınalardan koruyacak fener» diye söz etmek, güçlü bir açık istiare örneğidir.",
+      "exampleUz": "Minbardan mamlakat kelajagini «zulmat bo‘ronlaridan asrovchi mayoq» deb atash kuchli ochiq istiora namunasidir.",
+      "exampleRu": "Назвать с трибуны идею «маяком, хранящим будущее страны среди тёмных бурь» — выразительный пример открытой метафоры.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_019",
+      "lemma": "kapalı istiare",
+      "pos": "tamlama",
+      "uz": "yopiq istiora (faqat o‘xshatiluvchi va ko‘chirilgan belgi orqali ishora qilingan metafora)",
+      "ru": "скрытая метафора (образ угадывается по признаку)",
+      "exampleTr": "«Umutlarımız bu ağır kışta yavaşça soluyor.» dizesinde umut çiçeğe benzetilip yalnızca solma özelliği anıldığı için kapalı istiare vardır.",
+      "exampleUz": "«Umidlarimiz bu og‘ir qishda asta so‘lib boryapti» satrida umid gulga o‘xshatilib, faqat so‘lish belgisi berilgani uchun yopiq istiora mavjud.",
+      "exampleRu": "В строке «Наши надежды тихо увядают в эту суровую зиму» надежда уподоблена цветку лишь через признак увядания — это скрытая метафора.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_020",
+      "lemma": "alegori",
+      "pos": "isim",
+      "uz": "allegoriya, kengaytirilgan majoziy hikoya yoki ramziy timsol tizimi",
+      "ru": "аллегория",
+      "exampleTr": "Bütün bir roman boyunca süren ve adalet arayışını bir gemi yolculuğu üzerinden anlatan bu yapı, incelikli bir alegoridir.",
+      "exampleUz": "Butun roman bo‘ylab davom etib adolat izlanishini kema sayohati orqali tasvirlovchi bu qurilma nozik allegoriyadir.",
+      "exampleRu": "Проходящая через весь роман история морского путешествия, воплощающая поиск справедливости, представляет собой тонкую аллегорию.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_021",
+      "lemma": "alegorik",
+      "pos": "sıfat",
+      "uz": "allegorik, keng majoziy ma’no tashuvchi",
+      "ru": "аллегорический",
+      "exampleTr": "Baskı dönemlerinde yazılan birçok metin, doğrudan eleştiri yerine çok katmanlı alegorik bir dile sığınarak varlığını sürdürmüştür.",
+      "exampleUz": "Tazyiq davrlarida yozilgan ko‘plab matnlar ochiq tanqid o‘rniga ko‘p qatlamli allegorik tilga tayanib o‘z ma’nosini saqlab qolgan.",
+      "exampleRu": "Многие тексты, созданные в эпохи давления, выжили благодаря многослойному аллегорическому языку вместо прямой критики.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_022",
+      "lemma": "ses yinelemesi",
+      "pos": "tamlama",
+      "uz": "tovush takrori (alliteratsiya va assonans orqali ohangdorlik yaratish)",
+      "ru": "звуковой повтор, звукопись",
+      "exampleTr": "Kürsü konuşmasında ölçülü bir ses yinelemesi kullanmak, temel ilkenin dinleyicinin kulağında ezgi gibi kalmasını sağlar.",
+      "exampleUz": "Minbar nutqida me’yorli tovush takrorini qo‘llash asosiy tamoyilning tinglovchi qulog‘ida ohangdek o‘rnashib qolishini ta’minlaydi.",
+      "exampleRu": "Умеренный звуковой повтор в публичной речи помогает ключевому принципу остаться в памяти слушателей подобно мелодии.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_023",
+      "lemma": "aliterasyon",
+      "pos": "isim",
+      "uz": "alliteratsiya (undosh tovushlarning ritmik va badiiy takrori)",
+      "ru": "аллитерация",
+      "exampleTr": "«Sessiz sokaklarda süzülen serin esinti» dizesindeki yumuşak aliterasyon, rüzgârın fısıltısını neredeyse işitilir kılar.",
+      "exampleUz": "«Sessiz sokaklarda süzülen serin esinti» satridagi mayin alliteratsiya shamol shivirini deyarli eshitiladigan darajaga olib chiqadi.",
+      "exampleRu": "Мягкая аллитерация на «с» в строке о прохладном ветре на тихих улицах делает шёпот ветра почти слышимым.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_024",
+      "lemma": "asonans",
+      "pos": "isim",
+      "uz": "assonans (unli tovushlarning ohangdor uyg‘un takrori)",
+      "ru": "ассонанс",
+      "exampleTr": "Geniş ünlülerin bilinçli tekrarına dayanan asonans, yüksek sesle okunan nesre derin ve yankılı bir ağırbaşlılık kazandırır.",
+      "exampleUz": "Keng unlilarning ongli takroriga asoslangan assonans ovoz chiqarib o‘qiladigan nasrga teran va jarangdor vazminlik baxsh etadi.",
+      "exampleRu": "Ассонанс, построенный на повторении широких гласных, придаёт звучащей вслух прозе глубокую и гулкую торжественность.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_025",
+      "lemma": "ön yineleme",
+      "pos": "tamlama",
+      "uz": "anafora (ketma-ket gap yoki misra boshida bir xil so‘zni takrorlash)",
+      "ru": "риторическая анафора (единоначатие)",
+      "exampleTr": "Her paragrafı «biz burada toplanırken» sözüyle açan güçlü ön yineleme, toplulukta ortak bir hedef bilinci uyandırdı.",
+      "exampleUz": "Har bir xatboshini «biz bu yerda yig‘ilar ekanmiz...» so‘zi bilan boshlagan kuchli anafora tinglovchilarda umumiy maqsad hissini uyg‘otdi.",
+      "exampleRu": "Выразительная анафора, открывающая каждый абзац словами «собираясь сегодня здесь», пробудила в зале чувство общей цели.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_026",
+      "lemma": "art yineleme",
+      "pos": "tamlama",
+      "uz": "epifora (ketma-ket gaplar oxirida bir xil so‘z yoki iborani ta’kidlab takrorlash)",
+      "ru": "эпифора (повтор в конце фраз)",
+      "exampleTr": "Üç ayrı cümlenin aynı kararlı fiille bittiği art yineleme tekniği, konuşmanın finaline unutulmaz bir vurgu mührü basar.",
+      "exampleUz": "Uchta alohida gapning bir xil qat’iy fe’l bilan yakunlanishi (epifora) nutq xotimasiga unutilmas urg‘u muhrini bosadi.",
+      "exampleRu": "Эпифора, завершающая три подряд предложения одним решительным глаголом, ставит на финале речи незабываемую смысловую печать.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_027",
+      "lemma": "ikizleme",
+      "pos": "isim",
+      "uz": "juftlash, gendiadis (ritm va ma’noni kuchaytirish uchun so‘zlarni juftlab qo‘llash)",
+      "ru": "гендиадис, ритмическое сдваивание слов",
+      "exampleTr": "Türkçenin zengin ikizleme geleneği, ses ve anlam uyumuyla hem halk anlatılarına hem de modern denemelere eşsiz bir ritim katar.",
+      "exampleUz": "Turk tilining boy juft so‘zlar an’anasi tovush va ma’no uyg‘unligi bilan ham xalq hikoyalariga, ham zamonaviy esselarga betakror ritm beradi.",
+      "exampleRu": "Богатая традиция парных сдваиваний в турецком придаёт и народным сказаниям, и современной эссеистике неповторимый ритм.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_028",
+      "lemma": "secili anlatım",
+      "pos": "tamlama",
+      "uz": "saj’li bayon (ichki qofiyali ritmik nasr uslubi)",
+      "ru": "рифмованная проза (садж)",
+      "exampleTr": "Klasik Osmanlı nesrinde doruğa ulaşan secili anlatım, günümüz tören konuşmalarında bile ölçülü kullanıldığında güçlü bir ahenk yaratır.",
+      "exampleUz": "Klassik Usmonli nasrida cho‘qqiga chiqqan saj’li bayon bugungi tantanali nutqlarda ham me’yorida qo‘llansa, kuchli ohangdorlik yaratadi.",
+      "exampleRu": "Рифмованная проза, достигшая расцвета в классической османской словесности, при умеренном использовании украшает и современные торжественные речи.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_029",
+      "lemma": "seci",
+      "pos": "isim",
+      "uz": "saj’ (nasriy matn ichidagi qofiya va ohangdosh turoq)",
+      "ru": "садж, внутренняя рифма в прозе",
+      "exampleTr": "Doğal akışı zorlamayan zarif bir seci, düz yazıda kulağa müzik gibi gelen dengeli bir duraklama ve yankı hissi uyandırır.",
+      "exampleUz": "Tabiiy oqimni zo‘riqtirmaydigan nafis saj’ nasrda quloqqa musiqadek eshitiluvchi muvozanatli to‘xtam va aks-sado tuyg‘usini uyg‘otadi.",
+      "exampleRu": "Изящный садж, не нарушающий естественного течения фразы, рождает в прозе музыкальное ощущение паузы и созвучия.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_030",
+      "lemma": "ritmik akış",
+      "pos": "tamlama",
+      "uz": "ritmik oqim (uzun va qisqa gaplar almashinuvidan tug‘iladigan nutq musiqasi)",
+      "ru": "ритмическое течение речи",
+      "exampleTr": "Uzun çözümleme cümlelerini kısa vurgulu yargılarla dengeleyen ritmik akış, dinleyicinin dikkatini konuşmanın sonuna dek diri tutar.",
+      "exampleUz": "Uzun tahliliy gaplarni qisqa urg‘uli hukmlar bilan muvozanatlovchi ritmik oqim tinglovchi diqqatini nutq oxirigacha uyg‘oq saqlaydi.",
+      "exampleRu": "Ритмическое течение, уравновешивающее длинные аналитические фразы короткими акцентами, удерживает внимание зала до самого конца.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_031",
+      "lemma": "ses uyumu",
+      "pos": "tamlama",
+      "uz": "tovush uyg‘unligi, evfoniya (nutqda tovushlarning yoqimli moslashuvi)",
+      "ru": "благозвучие, эвфония",
+      "exampleTr": "Metni son kez gözden geçirirken sert ünsüz çarpışmalarını ayıklamak, cümleler arasında pürüzsüz bir ses uyumu kurar.",
+      "exampleUz": "Matnni so‘nggi bor ko‘zdan kechirishda keskin undosh to‘qnashuvlarini tozalash jumlalar orasida silliq tovush uyg‘unligini yaratadi.",
+      "exampleRu": "Устранение резких стыков согласных при финальной правке создаёт плавное благозвучие между фразами.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_032",
+      "lemma": "kakofoni",
+      "pos": "isim",
+      "uz": "kakofoniya, quloqqa qo‘pol botadigan noxush tovushlar to‘qnashuvi",
+      "ru": "какофония, неблагозвучие",
+      "exampleTr": "Aynı ekle biten beş sözcüğü art arda dizmek, metinde okuru rahatsız eden belirgin bir kakofoni yaratır.",
+      "exampleUz": "Bir xil qo‘shimcha bilan tugaydigan beshta so‘zni ketma-ket tizish matnda o‘quvchini bezovta qiluvchi yaqqol kakofoniyani keltirib chiqaradi.",
+      "exampleRu": "Пять слов подряд с одним и тем же окончанием создают в тексте отчётливую какофонию, режущую слух.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_033",
+      "lemma": "tını",
+      "pos": "isim",
+      "uz": "tembr, tovush va so‘z ohangining nozik jarangdorligi",
+      "ru": "тембр, звуковой оттенок, резонанс",
+      "exampleTr": "Sözlükte eş anlamlı görünen iki kelimenin şiirsel tınısı bambaşkadır; biri fısıltı gibi akar, diğeri keskin bir yankı bırakır.",
+      "exampleUz": "Lug‘atda ma’nodosh ko‘ringan ikki so‘zning she’riy jarangi tamoman boshqacha bo‘ladi: biri shivirdek oqsa, ikkinchisi keskin aks-sado qoldiradi.",
+      "exampleRu": "Поэтический тембр двух словарных синонимов совершенно различен: одно слово течёт как шёпот, другое оставляет резкий отзвук.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_034",
+      "lemma": "vurgulu söyleyiş",
+      "pos": "tamlama",
+      "uz": "urg‘uli talaffuz va ifodali ijro (notiqlikda asosiy so‘zni ajratib aytish)",
+      "ru": "эмфатическая (выразительная) подача речи",
+      "exampleTr": "Yüksek sesle bağırmak yerine kritik bir duraklamanın ardından gelen vurgulu söyleyiş, salonda çok daha kalıcı bir etki doğurur.",
+      "exampleUz": "Baland baqirish o‘rniga hal qiluvchi pauzadan keyin keladigan urg‘uli ijro zalda ancha kuchli va unutilmas ta’sir qoldiradi.",
+      "exampleRu": "Выразительная подача после выверенной паузы производит на зал гораздо более стойкий эффект, чем крик.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_035",
+      "lemma": "hitap gücü",
+      "pos": "tamlama",
+      "uz": "murojaat qudrati (tinglovchi qalbiga va ongiga bevosita yetib borish salohiyati)",
+      "ru": "сила обращения, ораторское воздействие",
+      "exampleTr": "Doğrudan dinleyicinin deneyimine dokunan bir konuşma, kuru istatistiklerle dolu sunumlardan kıyaslanamayacak kadar yüksek bir hitap gücüne sahiptir.",
+      "exampleUz": "Bevosita tinglovchi tajribasiga tegadigan nutq quruq statistikaga to‘la taqdimotlardan beqiyos darajada yuksak murojaat qudratiga ega.",
+      "exampleRu": "Речь, напрямую затрагивающая опыт слушателя, обладает несоизмеримо большей силой обращения, чем сухие статистические доклады.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_036",
+      "lemma": "hatip",
+      "pos": "isim",
+      "uz": "notiq, so‘z ustasi (minbardan ta’sirchan nutq so‘zlovchi)",
+      "ru": "оратор, вития",
+      "exampleTr": "Usta bir hatip, salondaki sessizliğin bile tonunu okuyarak konuşmasının hızını ve duygusal yoğunluğunu anında ayarlar.",
+      "exampleUz": "Mohir notiq zaldagi sukunatning ohangini ham ilg‘ab, nutqining sur’ati va hissiy shiddatini shu zahoti moslashtiradi.",
+      "exampleRu": "Мастер-оратор считывает даже оттенок тишины в зале и мгновенно настраивает темп и эмоциональный накал своей речи.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_037",
+      "lemma": "söylevci",
+      "pos": "isim",
+      "uz": "notiq, ommaviy nutq so‘zlovchi («hatip»ning zamonaviy turkcha muqobili)",
+      "ru": "оратор, публичный докладчик",
+      "exampleTr": "İkna edici bir söylevci, yalnızca güzel cümleler kurmakla yetinmez; savını somut kanıtlarla ve tutarlı bir duruşla destekler.",
+      "exampleUz": "Ishonarli notiq faqat chiroyli jumlalar tuzish bilan kifoyalanmaydi; tezisini aniq dalillar va izchil pozitsiya bilan quvvatlaydi.",
+      "exampleRu": "Убедительный оратор не ограничивается красивыми фразами; он подкрепляет свой тезис фактами и последовательной позицией.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_038",
+      "lemma": "nida",
+      "pos": "isim",
+      "uz": "nido, tantanavor xitob (ritorik undov va murojaat san’ati)",
+      "ru": "риторическое восклицание, воззвание (нида)",
+      "exampleTr": "Konuşmanın dönüm noktasında yükselen tek bir güçlü nida, uzun bir çözümlemenin duygusal enerjisini anında doruğa taşır.",
+      "exampleUz": "Nutqning burilish nuqtasida yangragan yagona kuchli nido uzun tahlilning hissiy quvvatini darhol cho‘qqiga olib chiqadi.",
+      "exampleRu": "Единственное мощное восклицание на переломе речи мгновенно выносит эмоциональную энергию долгого рассуждения на вершину.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_039",
+      "lemma": "seslenme",
+      "pos": "isim",
+      "uz": "murojaat, apostrofa (tinglovchi, g‘oyib shaxs yoki mavhum tushunchaga xitob)",
+      "ru": "обращение, апострофа (риторическая фигура)",
+      "exampleTr": "Gelecek kuşaklara yöneltilen o vakur seslenme, tarihî söyleve zamanı aşan bir sorumluluk bilinci kazandırdı.",
+      "exampleUz": "Kelajak avlodlarga qaratilgan o‘sha viqorli murojaat tarixiy nutqqa zamon chegarasidan oshuvchi mas’uliyat ruhini baxsh etdi.",
+      "exampleRu": "Это величавое обращение к будущим поколениям придало исторической речи вневременное чувство ответственности.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_040",
+      "lemma": "istifham",
+      "pos": "isim",
+      "uz": "istifhom (javob kutmay, his va fikrni kuchaytiruvchi klassik ritorik savol)",
+      "ru": "риторический вопрос (классич. истифхам)",
+      "exampleTr": "Şiirde ve hitabette ustaca kullanılan istifham, bilinen bir hakikati doğrudan söylemek yerine dinleyicinin vicdanına soru olarak bırakır.",
+      "exampleUz": "She’riyat va notiqlikda mohirona qo‘llangan istifhom ma’lum haqiqatni to‘g‘ridan-to‘g‘ri aytish o‘rniga tinglovchi vijdoniga savol qilib tashlaydi.",
+      "exampleRu": "Искусный истифхам не проговаривает очевидную истину в лоб, а оставляет её вопросом к совести слушателя.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_041",
+      "lemma": "tedriç",
+      "pos": "isim",
+      "uz": "tadrij (tushuncha va hissiyotni kichikdan kattaga pog‘onama-pog‘ona yuksaltish)",
+      "ru": "градация, климакс (классич. тедридж)",
+      "exampleTr": "Bireyden aileye, aileden topluma ve nihayet insanlığa doğru genişleyen bu tedriç, söylevin kapsamını adım adım büyütür.",
+      "exampleUz": "Shaxsdan oilaga, oiladan jamiyatga va nihoyat insoniyatga tomon kengayuvchi ushbu tadrij nutq ko‘lamini bosqichma-bosqich yuksaltiradi.",
+      "exampleRu": "Эта градация, восходящая от личности к семье, от семьи к обществу и далее к человечеству, шаг за шагом расширяет масштаб речи.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_042",
+      "lemma": "tekrir",
+      "pos": "isim",
+      "uz": "takrir (ta’sir va ritmni kuchaytirish uchun muayyan so‘zni ongli takrorlash san’ati)",
+      "ru": "риторический повтор, анадиплосис/реприза (текрир)",
+      "exampleTr": "«Akşam, yine akşam, yine akşam» dizesindeki unutulmaz tekrir, zamanın ağır ve kaçınılmaz çöküşünü sese dönüştürür.",
+      "exampleUz": "«Oqshom, yana oqshom, yana oqshom» misrasidagi unutilmas takrir vaqtning og‘ir va muqarrar cho‘kishini tovushga aylantiradi.",
+      "exampleRu": "Незабываемый повтор в строке «Вечер, снова вечер, снова вечер» превращает тяжкое сгущение времени в звук.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_043",
+      "lemma": "tenasüp",
+      "pos": "isim",
+      "uz": "tanosub (bir ma’no maydoniga mansub so‘zlarni uyg‘un jamlab qo‘llash san’ati)",
+      "ru": "смысловое созвучие родственных слов (тенасюп)",
+      "exampleTr": "Deniz, pusula, rüzgâr ve liman sözcüklerinin aynı paragrafta ördüğü tenasüp, konuşmaya bütüncül bir imge mimarisi kazandırır.",
+      "exampleUz": "Dengiz, kompas, shamol va bandargoh so‘zlari bitta xatboshida yaratgan tanosub nutqqa yaxlit obraz me’morchiligini baxsh etadi.",
+      "exampleRu": "Сочетание слов «море», «компас», «ветер» и «гавань» в одном абзаце создаёт тенасюп и выстраивает цельную образную архитектуру.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_044",
+      "lemma": "leffüneşir",
+      "pos": "isim",
+      "uz": "laff va nashr (avval bir necha narsani sanab, so‘ng ularga mos xususiyatlarni tartib bilan keltirish)",
+      "ru": "лефф-ю-нешр (симметричное перечисление и соотнесение)",
+      "exampleTr": "İlk cümlede akıl, vicdan ve cesareti anıp ikinci cümlede sırasıyla ışık, pusula ve kalkan benzetmesini yapmak düzenli bir leffüneşirdir.",
+      "exampleUz": "Birinchi gapda aql, vijdon va jasoratni sanab, ikkinchisida tartib bilan nur, kompas va qalqonga qiyoslash muntazam laff va nashr san’atidir.",
+      "exampleRu": "Назвать в первой фразе разум, совесть и мужество, а во второй соответственно свет, компас и щит — стройный пример лефф-ю-нешра.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_045",
+      "lemma": "hüsnütalil",
+      "pos": "isim",
+      "uz": "husni ta’lil (tabiiy hodisaga go‘zal badiiy-xayoliy sabab to‘qish san’ati)",
+      "ru": "хуснюталиль (поэтическая мотивировка природного явления)",
+      "exampleTr": "Güneşin senin gelişini kutlamak için doğduğunu söylemek, klasik şiir geleneğimizden gelen zarif bir hüsnütalil örneğidir.",
+      "exampleUz": "Quyosh sening kelishingni qutlash uchun chiqqanini aytish klassik she’riyatimizdan keluvchi nafis husni ta’lil namunasidir.",
+      "exampleRu": "Сказать, что солнце взошло, чтобы приветствовать твой приход, — изящный пример классического приёма хуснюталиль.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_046",
+      "lemma": "tecahülüarif",
+      "pos": "isim",
+      "uz": "tajohuli orif (bilib turib bilmaslikka olish orqali nozik ta’sir yaratish san’ati)",
+      "ru": "теджахюлю ариф (притворное неведение как поэтический приём)",
+      "exampleTr": "«Şakaklarıma kar mı yağdı ne var?» dizesinde şairin beyazlaşan saçlarını bilmezden gelmesi, tecahülüarif sanatının en meşhur örneğidir.",
+      "exampleUz": "«Chakkalarimga qor yog‘dimi, bu ne hol?» misrasida shoir oqargan sochlarini bilmaganga olishi tajohuli orif san’atining eng mashhur namunasidir.",
+      "exampleRu": "Строка «Снег ли выпал на мои виски, что это?», где поэт притворно не узнаёт собственной седины, — знаменитый пример теджахюлю ариф.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_047",
+      "lemma": "etki alanı",
+      "pos": "tamlama",
+      "uz": "ta’sir doirasi, ritorik rezonans ko‘lami",
+      "ru": "сфера воздействия, охват влияния",
+      "exampleTr": "Tarihsel bir metaforun etki alanı, yalnızca salondaki dinleyicilerle sınırlı kalmaz; yıllar sonra bile toplumsal hafızada yankılanır.",
+      "exampleUz": "Tarixiy metaforaning ta’sir doirasi faqat zaldagi tinglovchilar bilan cheklanmaydi; yillar o‘tib ham ijtimoiy xotirada aks-sado beradi.",
+      "exampleRu": "Сфера воздействия сильной исторической метафоры не ограничивается залом; спустя годы она продолжает звучать в общественной памяти.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_048",
+      "lemma": "duygudaşlık",
+      "pos": "isim",
+      "uz": "hamdardlik, pafos (notiq bilan tinglovchi o‘rtasidagi hissiy yakdillik)",
+      "ru": "сопереживание, эмоциональное созвучие (пафос в риторике)",
+      "exampleTr": "İstatistikler aklı ikna eder; ancak dinleyiciyi eyleme geçiren asıl kıvılcım, konuşmacının samimiyetle kurduğu duygudaşlıktır.",
+      "exampleUz": "Statistika aqlni ishontiradi; biroq tinglovchini harakatga keltiradigan asosiy uchqun notiq samimiyat bilan o‘rnatgan hamdardlikdir.",
+      "exampleRu": "Статистика убеждает разум, но подлинная искра, побуждающая слушателя к действию, — искреннее сопереживание, установленное оратором.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_049",
+      "lemma": "güvenilirlik inşası",
+      "pos": "tamlama",
+      "uz": "etos barpo etish (notiqning halollik, tajriba va vazminlik orqali ishonch qozonishi)",
+      "ru": "выстраивание доверия (этос в риторике)",
+      "exampleTr": "Kendi sınırlarını açıkça kabul etmek ve karşı görüşü adilce özetlemek, retorikte güvenilirlik inşasının en sağlam yoludur.",
+      "exampleUz": "O‘z cheklovlarini ochiq tan olish va qarshi fikrni adolatli umumlashtirish ritorikada ishonch qozonishning eng mustahkam yo‘lidir.",
+      "exampleRu": "Открытое признание собственных ограничений и честный пересказ позиции оппонента — самый надёжный путь выстраивания доверия в риторике.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_050",
+      "lemma": "mantıksal inandırıcılık",
+      "pos": "tamlama",
+      "uz": "logos, mantiqiy ishonarlilik (dalil va xulosa o‘rtasidagi uzviy bog‘liqlik)",
+      "ru": "логическая убедительность (логос в риторике)",
+      "exampleTr": "Duygusal coşku yüksek olsa bile mantıksal inandırıcılık eksik kaldığında konuşma alkış alır ama kalıcı kanaat oluşturamaz.",
+      "exampleUz": "Hissiy jo‘shqinlik yuqori bo‘lsa-da, mantiqiy ishonarlilik yetishmasa, nutq olqish oladi, ammo barqaror ishonch uyg‘ota olmaydi.",
+      "exampleRu": "Даже при высоком эмоциональном подъёме речь без логической убедительности собирает аплодисменты, но не формирует прочного убеждения.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_051",
+      "lemma": "ikna sanatı",
+      "pos": "tamlama",
+      "uz": "ishontirish san’ati (etos, pafos va logos uyg‘unligi)",
+      "ru": "искусство убеждения",
+      "exampleTr": "Aristoteles'ten bugüne ikna sanatı, karakter güveni ile akılcı kanıt ve ölçülü duygu arasında kurulan ince bir dengeye dayanır.",
+      "exampleUz": "Arastudan bugungacha ishontirish san’ati shaxsiy ishonch, oqilona dalil va me’yorli tuyg‘u o‘rtasidagi nozik muvozanatga tayanadi.",
+      "exampleRu": "Со времён Аристотеля искусство убеждения опирается на тонкое равновесие доверия к говорящему, разумных доводов и выверенного чувства.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_052",
+      "lemma": "coşkun",
+      "pos": "sıfat",
+      "uz": "jo‘shqin, qizg‘in va ehtirosli (yuqori ritorik ko‘tarinkilik)",
+      "ru": "пламенный, вдохновенный, бурный",
+      "exampleTr": "Konuşmacının dingin bir çözümlemeyle başlayıp finalde coşkun bir üsluba yükselmesi, salondaki enerjiyi bütünüyle dönüştürdü.",
+      "exampleUz": "Notiqning sokin tahlil bilan boshlab, yakunda jo‘shqin uslubga ko‘tarilishi zaldagi ruhiyatni butunlay o‘zgartirib yubordi.",
+      "exampleRu": "Переход оратора от спокойного анализа к пламенному финалу полностью преобразил атмосферу в зале.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_053",
+      "lemma": "ağırbaşlı",
+      "pos": "sıfat",
+      "uz": "vazmin, salobatli, viqorli",
+      "ru": "сдержанный, степенный, исполненный достоинства",
+      "exampleTr": "Anma töreninde gösterişli sloganlardan uzak duran ağırbaşlı bir hitabet, yitirilen değerlerin ciddiyetine çok daha fazla yakıştı.",
+      "exampleUz": "Xotira marosimida dabdabali shiorlardan xoli vazmin notiqlik yo‘qotilgan qadriyatlarning jiddiyligiga ancha munosib bo‘ldi.",
+      "exampleRu": "Сдержанное, лишённое громких лозунгов красноречие на памятной церемонии куда точнее отвечало серьёзности момента.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_054",
+      "lemma": "görkemli",
+      "pos": "sıfat",
+      "uz": "ulug‘vor, mahobatli, yuksak tantanali",
+      "ru": "величественный, грандиозный, возвышенный",
+      "exampleTr": "Tarihsel dönemleri kucaklayan görkemli bir kapanış periyodu, konuşmaya anıtsal bir ağırlık ve kalıcılık kazandırdı.",
+      "exampleUz": "Tarixiy davrlarni qamrab olgan ulug‘vor yakuniy davriy gap nutqqa monumental salmoq va boqiylik bag‘ishladi.",
+      "exampleRu": "Величественный заключительный период, охватывающий целые исторические эпохи, придал речи монументальную значимость.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_055",
+      "lemma": "vurucu",
+      "pos": "sıfat",
+      "uz": "keskir, nishonga aniq teguvchi, ta’sir kuchi baland",
+      "ru": "меткий, бьющий точно в цель, ударный",
+      "exampleTr": "Beş sayfalık uzun bir bildiriyi dinleyicinin zihninde özetleyen tek bir vurucu cümle, bütün sunumun kaderini belirleyebilir.",
+      "exampleUz": "Besh sahifalik uzun ma’ruzani tinglovchi ongida jamlab beruvchi yagona keskir jumla butun taqdimot taqdirini hal qilishi mumkin.",
+      "exampleRu": "Одна меткая фраза, сжимающая пятистраничный доклад в памяти аудитории, способна определить успех всего выступления.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_056",
+      "lemma": "çarpıcı kapanış",
+      "pos": "tamlama",
+      "uz": "ta’sirchan xotima, nutqning yodda muhrlanib qoluvchi yakuni",
+      "ru": "эффектная концовка, сильное заключение речи",
+      "exampleTr": "Başlangıçtaki imgeye geri dönerek kurulan çarpıcı kapanış, konuşmayı kusursuz bir çember biçiminde tamamladı.",
+      "exampleUz": "Boshlang‘ich obrazga qaytib qurilgan ta’sirchan xotima nutqni benuqson halqa shaklida yakunladi.",
+      "exampleRu": "Эффектная концовка, возвращающаяся к начальному образу, замкнула речь в безупречное композиционное кольцо.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_057",
+      "lemma": "sözün büyüsü",
+      "pos": "tamlama",
+      "uz": "so‘z sehri, badiiy nutqning maftunkor kuchi",
+      "ru": "магия слова, очарование речи",
+      "exampleTr": "Bilgi tek başına kuru kalabilir; ancak sözün büyüsüyle buluştuğunda kitlelerin hayal gücünü harekete geçirir.",
+      "exampleUz": "Bilim yolg‘iz o‘zi quruq qolishi mumkin; biroq so‘z sehri bilan uchrashganda keng omma tasavvurini harakatga keltiradi.",
+      "exampleRu": "Знание само по себе может оставаться сухим, но, соединяясь с магией слова, оно пробуждает воображение множества людей.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_058",
+      "lemma": "dilin müziği",
+      "pos": "tamlama",
+      "uz": "til musiqasi (bo‘g‘in, urg‘u va pauzalarning ohangdor uyg‘unligi)",
+      "ru": "музыка языка, мелодика слога",
+      "exampleTr": "Yahya Kemal'in hem şiirlerinde hem nesrinde duyulan dilin müziği, her hecenin titizlikle tartılmasından doğar.",
+      "exampleUz": "Yahyo Kamolning ham she’rlari, ham nasrida seziladigan til musiqasi har bir bo‘g‘inning sinchiklab tortilishidan tug‘iladi.",
+      "exampleRu": "Музыка языка, звучащая и в стихах, и в прозе Яхьи Кемаля, рождается из ювелирного взвешивания каждого слога.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_059",
+      "lemma": "ritim duygusu",
+      "pos": "tamlama",
+      "uz": "ritm hissi (nutq maromi va jumla muvozanatini ichdan sezish qobiliyati)",
+      "ru": "чувство ритма (в речи и слоге)",
+      "exampleTr": "Gelişmiş bir ritim duygusu, yazarın hangi sözcüğün fazlalık olduğunu kural kitaplarına bakmadan sezmesini sağlar.",
+      "exampleUz": "Rivojlangan ritm hissi yozuvchiga qaysi so‘z ortiqcha ekanini qoida kitoblariga qaramasdan ichki sezgi bilan bilish imkonini beradi.",
+      "exampleRu": "Развитое чувство ритма позволяет автору безо всяких учебников уловить, какое слово в фразе лишнее.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_060",
+      "lemma": "az sözle çok şey anlatmak",
+      "pos": "ifade",
+      "uz": "oz so‘z bilan ko‘p ma’no ifodalamoq (lo‘nda balog‘at tamoyili)",
+      "ru": "выразить многое малым числом слов, быть предельно ёмким",
+      "exampleTr": "Yüksek hitabetin en zor merhalesi uzun konuşmak değil, az sözle çok şey anlatmak ve gereksiz her ayrıntıyı ayıklamaktır.",
+      "exampleUz": "Yuksak notiqlikning eng mushkul bosqichi uzun gapirish emas, oz so‘z bilan ko‘p ma’no ifodalash va barcha ortiqcha tafsilotlarni elab tashlashdir.",
+      "exampleRu": "Высшая ступень красноречия — не пространность, а умение сказать многое малым числом слов, отсекая всё лишнее.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_061",
+      "lemma": "icaz",
+      "pos": "isim",
+      "uz": "iyjoz (klassik balog‘atda mazmunni eng qisqa va serma’no shaklda ifodalash)",
+      "ru": "лаконичная ёмкость, сжатое красноречие (иджаз)",
+      "exampleTr": "Klasik belagat ustaları, derin bir hakikati tek bir veciz cümleye sığdıran icaz sanatını üslubun zirvesi saymışlardır.",
+      "exampleUz": "Klassik balog‘at ustalari teran haqiqatni birgina hikmatli jumlaga sig‘diruvchi iyjoz san’atini uslubning cho‘qqisi deb bilishgan.",
+      "exampleRu": "Мастера классической риторики считали иджаз — искусство вместить глубокую истину в одну краткую фразу — вершиной стиля.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_10_062",
+      "lemma": "itnap",
+      "pos": "isim",
+      "uz": "itnob (ma’noni yanada ta’sirli qilish uchun ongli kengaytirib bayon qilish; «icaz»ning jufti)",
+      "ru": "риторическое распространение, амплификация (итнаб)",
+      "exampleTr": "Dinleyicinin konuyu derinlemesine kavraması gerektiğinde gereksiz uzatma değil, amaçlı bir itnap üslubu tercih edilir.",
+      "exampleUz": "Tinglovchi mavzuni chuqur anglashi lozim bo‘lganda, behuda cho‘zish emas, balki maqsadli itnob — kengaytirib tushuntirish uslubi tanlanadi.",
+      "exampleRu": "Когда аудитории необходимо глубоко осмыслить тему, выбирают не пустое многословие, а осмысленную амплификацию — итнаб.",
+      "topic": "Yuqori ritorika: metafora, antiteza va ritmik nutq qurish",
+      "cefrLevel": "C2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c2_10_1",
+      "front": "Belagat",
+      "ipa": "[be-la:-GAT]",
+      "partOfSpeech": "isim",
+      "backUz": "Balog‘at (so‘zni o‘rnida, vaqtida va tinglovchi qalbiga chuqur ta’sir etuvchi shaklda qo‘llash san’ati)",
+      "backRu": "Красноречие, высокое искусство уместного и воздействующего слова (классич. белагат)",
+      "example": "Gerçek belagat, süslü cümle yığmak değil, doğru sözü doğru anda dinleyicinin vicdanına ulaştırmaktır.",
+      "exampleUz": "Haqiqiy balog‘at jimjimador jumlalar uyish emas, to‘g‘ri so‘zni to‘g‘ri lahzada tinglovchi vijdoniga yetkazishdir.",
+      "exampleRu": "Истинное красноречие — не нагромождение украшений, а умение донести точное слово в нужный миг до совести слушателя."
+    },
+    {
+      "id": "fc_tr_c2_10_2",
+      "front": "Karşıtlam",
+      "ipa": "[kar-şıt-LAM]",
+      "partOfSpeech": "isim",
+      "backUz": "Tazo‘d, antiteza (fikrni keskinlashtirish uchun ikki zid tushunchani yonma-yon qo‘yish)",
+      "backRu": "Антитеза, противопоставление (тюркский эквивалент `antitez`)",
+      "example": "«Gürültü geçer; anlam kalır» cümlesindeki keskin karşıtlam, konuşmanın ana mesajını tek hamlede özetliyor.",
+      "exampleUz": "«Shovqin o‘tadi; ma’no qoladi» gapidagi keskir tazo‘d nutqning bosh g‘oyasini bir zarbada jamlaydi.",
+      "exampleRu": "Резкая антитеза во фразе «Шум проходит; смысл остаётся» одним ударом суммирует главную мысль речи."
+    },
+    {
+      "id": "fc_tr_c2_10_3",
+      "front": "Çaprazlama",
+      "ipa": "[çap-raz-la-MA]",
+      "partOfSpeech": "isim",
+      "backUz": "Xiazm (so‘z yoki tushunchalar tartibini teskari ko‘zgu shaklida takrorlash: A-B / B-A)",
+      "backRu": "Хиазм (зеркальная перестановка параллельных элементов: A–B / B–A)",
+      "example": "«Biz dili değil, dil bizi biçimlendirir» tümcesi, güçlü bir çaprazlama simetrisiyle bellekte yer eder.",
+      "exampleUz": "«Biz tilni emas, til bizni shakllantiradi» jumlasi kuchli xiazm simmetriyasi bilan xotirada muhrlanadi.",
+      "exampleRu": "Фраза «Не мы формируем язык, а язык формирует нас» врезается в память благодаря зеркальной симметрии хиазма."
+    },
+    {
+      "id": "fc_tr_c2_10_4",
+      "front": "Düzdeğişmece",
+      "ipa": "[düz-de-yiş-me-CE]",
+      "partOfSpeech": "isim",
+      "backUz": "Metonimiya (o‘xshatishsiz, yaqin aloqadorlik asosida bir so‘z o‘rnida boshqasini qo‘llash; «mecazımürsel»)",
+      "backRu": "Метонимия (перенос по смежности без сравнения; классич. `mecazımürsel`)",
+      "example": "«Bütün salon ayakta alkışladı» cümlesinde mekân adı insanları karşıladığı için düzdeğişmece vardır.",
+      "exampleUz": "«Butun zal tik turib olqishladi» gapida makon nomi insonlarni bildirgani uchun metonimiya mavjud.",
+      "exampleRu": "В фразе «Весь зал аплодировал стоя» название помещения обозначает людей — это метонимия."
+    },
+    {
+      "id": "fc_tr_c2_10_5",
+      "front": "Kapalı istiare",
+      "ipa": "[ka-pa-LI is-ti-a:-re]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Yopiq istiora (o‘xshatilgan narsa aytilmay, uning bir belgisi orqali qurilgan nozik metafora)",
+      "backRu": "Скрытая метафора (упоминается предмет сравнения и лишь признак образа, с которым он соотнесён)",
+      "example": "«Zaman sessizce kapımızı çalıyor» dizesinde zamana insan eylemi yüklenerek ince bir kapalı istiare kurulmuştur.",
+      "exampleUz": "«Vaqt sokinlik bilan eshigimizni qoqmoqda» satrida vaqtga insoniy harakat yuklanib nozik yopiq istiora qurilgan.",
+      "exampleRu": "В строке «Время тихо стучится в нашу дверь» времени приписано действие человека — это тонкая скрытая метафора."
+    },
+    {
+      "id": "fc_tr_c2_10_6",
+      "front": "Secili anlatım",
+      "ipa": "[se-ci-Lİ an-la-tım]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Saj’li bayon (nasriy nutq ichida tabiiy ichki qofiya va ohangdosh turoqlar yaratish uslubi)",
+      "backRu": "Рифмованная ритмичная проза (прозаическая речь с внутренними созвучиями — садж)",
+      "example": "Ölçülü bir secili anlatım konuşmaya müzikal bir akış verir; ancak aşırıya kaçıldığında yapaylaşır.",
+      "exampleUz": "Me’yorli saj’li bayon nutqqa musiqiy oqim beradi, ammo haddan oshganda sun’iylashib qoladi.",
+      "exampleRu": "Умеренная ритмованная проза (`secili anlatım`) придаёт речи музыкальность, но при избытке звучит искусственно."
+    },
+    {
+      "id": "fc_tr_c2_10_7",
+      "front": "Tecahülüarif",
+      "ipa": "[te-ca:-hü-lü-a:-RİF]",
+      "partOfSpeech": "isim",
+      "backUz": "Tajohuli orif (bilib turib bilmaslikka olish orqali nozik badiiy yoki kinoyali ta’sir yaratish san’ati)",
+      "backRu": "Притворное неведение (классический приём, когда говорящий намеренно делает вид, что не знает очевидного)",
+      "example": "Şairin «Şakaklarıma kar mı yağdı ne var?» sorusu, yaşlanmayı bilip bilmezlikten gelen ünlü bir tecahülüarif örneğidir.",
+      "exampleUz": "Shoirning «Chakkalarimga qor yog‘dimi, nima gap?» savoli keksayishni bilib turib bilmaslikka oluvchi mashhur tajohuli orif misolidir.",
+      "exampleRu": "Вопрос поэта «Не снег ли выпал на мои виски?» — хрестоматийный пример `tecahülüarif`."
+    },
+    {
+      "id": "fc_tr_c2_10_8",
+      "front": "İcaz",
+      "ipa": "[i:-CAZ]",
+      "partOfSpeech": "isim",
+      "backUz": "Iyjoz (oz so‘z bilan ulkan ma’no ifodalash — «az sözle çok şey anlatmak»; «icazet» — ruxsat emas!)",
+      "backRu": "Лаконичная ёмкость, сжатое красноречие (`az sözle çok şey anlatmak`; не путать с `icazet` — разрешение)",
+      "example": "Atatürk'ün «Yurtta sulh, cihanda sulh» özdeyişi, Türkçede icaz sanatının en çarpıcı doruklarından biridir.",
+      "exampleUz": "Otaturkning «Yurtta sulh, cihanda sulh» hikmati turk tilida iyjoz san’atining eng yorqin cho‘qqilaridan biridir.",
+      "exampleRu": "Афоризм Ататюрка «Yurtta sulh, cihanda sulh» — одна из ярчайших вершин искусства `icaz` в турецком языке."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c2_10_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Rektör Yardımcısı: Açılış konuşmanızın taslağı bilgi bakımından sağlam ama salonu sarsacak o ritmik zirve ve akılda kalıcı final henüz eksik. «Üniversiteler yalnızca bilgi aktarmaz, aynı zamanda yeni fikirler üretir» cümlesini yüksek retorikle nasıl dönüştürürsünüz?",
+        "Konuşmacı: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Oddiy informativ jumlani anafora (`ön yineleme`), tadrij (`tedriç`), tazo‘d (`karşıtlam`) va `icaz` xotimasi bilan yuksak minbar nutqiga aylantiruvchi eng kuchli C2 javobni tanlang:",
+      "textRu": "Выберите наиболее сильный ответ уровня C2, превращающий сухую фразу в высокую ораторскую речь с анафорой, градацией, антитезой и финалом `icaz`:",
+      "options": [
+        "Şöyle bir ritmik yükseliş ve çarpıcı kapanış öneriyorum: «Üniversiteler yalnızca geçmişin bilgisini saklayan depolar değildir; onlar hakikati sorgular, bilgiyi sınar ve yarının ufkunu kurar. Zira ezber tekrar eder; özgün akıl çağ açar!»",
+        "O hâlde cümleyi uzatıp «üniversiteler gerçekten çok ama çok faydalı kurumlardır ve hem bilgi verirler hem de yeni fikirler üretirler» diye ekleyelim.",
+        "Bence cümleyi hiç değiştirmeyelim, yalnızca mikrofonun sesini yükselterek çok hızlı ve yüksek perdeden okuyalım.",
+        "Salonun dikkatini çekmek için art arda sert ünsüzlerle dolu kakofonik bir tekerleme ekleyelim ki herkes şaşırsın."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda antiteza (`depolar değildir; ...`), uch pog‘onali `tedriç` (`sorgular → sınar → kurar`), `karşıtlam` va `icaz` yakuni («Ezber tekrar eder; özgün akıl çağ açar!») benuqson uyg‘unlashgan.",
+      "explanationRu": "В 1-м варианте органично соединены антитеза, трёхступенчатая градация (`sorgular → sınar → kurar`) и ёмкий финал `icaz` («Зубрёжка повторяет; самобытный разум открывает эпохи!»).",
+      "explanations": [
+        "To‘g‘ri! Barcha yuqori ritorik unsurlar tabiiy `ritmik akış` va `icaz` bilan mukammal jamlangan.",
+        "Ortiqcha cho‘zish va «çok ama çok faydalı» kabi zaif sifatlar nutq qudratini pasaytiradi.",
+        "Baland va tez o‘qish `belagat` emas; ritm, pauza va obraz kerak.",
+        "`Kakofoni` quloqqa noxush botuvchi nuqson bo‘lib, `fesahat` va `ses uyumu` ni buzadi."
+      ]
+    },
+    {
+      "id": "q_tr_c2_10_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Zamonaviy öztürkçe ritorika atamalarini ularning aniq klassik balog‘at jufti bilan bog‘lang:",
+      "textRu": "Сопоставьте современные тюркские риторические термины с их точными классическими дублетами:",
+      "options": [],
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "düzdeğişmece",
+          "right": "mecazımürsel (metonimiya)"
+        },
+        {
+          "id": "p2",
+          "left": "kişileştirme",
+          "right": "teşhis (jonlantirish san’ati)"
+        },
+        {
+          "id": "p3",
+          "left": "konuşturma",
+          "right": "intak (jonsiz narsani tilga kiritish)"
+        },
+        {
+          "id": "p4",
+          "left": "benzetme",
+          "right": "teşbih (ochiq o‘xshatish)"
+        }
+      ],
+      "explanation": "`düzdeğişmece` = `mecazımürsel`, `kişileştirme` = `teşhis`, `konuşturma` = `intak`, `benzetme` = `teşbih`.",
+      "explanationRu": "`düzdeğişmece` = `mecazımürsel`, `kişileştirme` = `teşhis`, `konuşturma` = `intak`, `benzetme` = `teşbih`."
+    },
+    {
+      "id": "q_tr_c2_10_m3",
+      "skillDomain": "speaking",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "«Kütüphanelerin kadim sessizliği bugün yeni bir çağın kapısını çalıyor; biz geçmişi yalnızca anmıyoruz, geleceği geçmişin omuzlarında yükseltiyoruz» jumlasida qaysi badiiy-ritorik san’atlar birgalikda ishlatilgan?",
+      "textRu": "Какие художественно-риторические фигуры объединены в фразе «Kütüphanelerin kadim sessizliği bugün yeni bir çağın kapısını çalıyor; biz geçmişi yalnızca anmıyoruz, geleceği geçmişin omuzlarında yükseltiyoruz»?",
+      "options": [
+        "`Kişileştirme (teşhis)` va `kapalı istiare` («sessizlik kapıyı çalıyor», «geçmişin omuzları») hamda `karşıtlam (antitez)` («yalnızca anmıyoruz / yükseltiyoruz», «geçmiş / gelecek»)",
+        "`Tecahülüarif` (bilib bilmaslikka olish) va `istifham` (ritorik savol)",
+        "`Kakofoni` (noxush tovushlar to‘qnashuvi) va `hüsnütalil` (tabiiy hodisaga badiiy sabab to‘qish)",
+        "`İntak` (jonsiz narsani bevosita tilga kiritib gapirtirish) va `leffüneşir`"
+      ],
+      "correctIndex": 0,
+      "explanation": "«sessizliğin kapı çalması» va «geçmişin omuzları» — insoniy xususiyat ko‘chirilgan `kişileştirme (teşhis)` hamda `kapalı istiare`; «geçmişi yalnızca anmıyoruz / geleceği yükseltiyoruz» esa aniq `karşıtlam (antitez)`dir.",
+      "explanationRu": "«Тишина стучится в дверь» и «плечи прошлого» — олицетворение (`teşhis`) и скрытая метафора (`kapalı istiare`), а «не просто чтим прошлое / воздвигаем будущее» — антитеза (`karşıtlam`).",
+      "explanations": [
+        "To‘g‘ri! Barcha obrazli va strukturaviy figuralar aniq ajratilgan.",
+        "Jumlada so‘roq shakli (`istifham`) ham, bilmaslikka olish (`tecahülüarif`) ham yo‘q.",
+        "Jumlada na kakofoniya, na tabiiy hodisaga xayoliy sabab to‘qish (`hüsnütalil`) mavjud.",
+        "Sukut bevosita so‘zga chiqib gapirmayapti (`intak` emas, `teşhis`!)."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c2_10_reinf",
+    "skillDomain": "speaking",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Quyidagi to‘rtta nutq parchasidan qaysi biri `ön yineleme` (anafora) bilan `tedriç` (kichikdan kattaga gradatsiya) ni eng aniq va ohangdor birlashtirgan?",
+    "textRu": "Закрепление: в каком из четырёх ораторских фрагментов наиболее точно и благозвучно соединены анафора (`ön yineleme`) и восходящая градация (`tedriç`)?",
+    "options": [
+      "Bu kürsüde biz yalnızca dinlemeyeceğiz; bu kürsüde soracağız, bu kürsüde tartışacağız ve bu kürsüde çağın yönünü birlikte çizeceğiz!",
+      "Bugün hava bulutlu çünkü şehirde sonbahar başladı ve insanlar şemsiyelerini yanlarına alarak salona girdi.",
+      "Sözün büyüsü çok güzeldir; zaten bütün hatipler güzel konuşur, ayrıca güzel konuşmak daima güzeldir.",
+      "İcazet alarak başladığım bu uzun raporda otuz tablonun yüzdelik verilerini sırasıyla okuyorum."
+    ],
+    "correctIndex": 0,
+    "explanation": "1-variantda «bu kürsüde ...» qolipining uch karra takrori (`ön yineleme` — anafora) hamda harakatning pog‘onama-pog‘ona yuksalishi (`dinlemek → sormak → tartışmak → çağın yönünü çizmek` — `tedriç`) benuqson uyg‘unlashgan.",
+    "explanationRu": "В 1-м варианте троекратный зачин «bu kürsüde...» образует анафору, а восхождение действий (`dinlemek → sormak → tartışmak → çağın yönünü çizmek`) — классическую градацию `tedriç`.",
+    "explanations": [
+      "To‘g‘ri! Ham anafora (`bu kürsüde`), ham to‘rt bosqichli yuksaluvchi `tedriç` aniq namoyon.",
+      "Bu shunchaki ob-havo va zalga kirish haqidagi oddiy axborot gapi.",
+      "«güzel» so‘zining maqsadsiz takrori `tekrir` emas, uslubiy qashshoqlikdir.",
+      "Jadval foizlarini quruq sanab o‘qishda na anafora, na gradatsiya mavjud."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "icaz",
+      "turkishMeaningUz": "iyjoz, oz so‘z bilan ulkan ma’no ifodalash san’ati (`az sözle çok şey anlatmak`; jufti: `itnap`)",
+      "turkishMeaningRu": "лаконичная ёмкость, сжатое красноречие (`az sözle çok şey anlatmak`; пара: `itnap`)",
+      "uzbekLookalike": "ijozat",
+      "uzbekMeaning": "ruxsat, izn (TR: `icazet / izin`)",
+      "exampleTr": "Klasik Türk hitabetinde icaz ilkesi, tek bir özlü cümleyle uzun sayfaların anlamını yüklenmektir."
+    },
+    {
+      "turkish": "teşhis",
+      "turkishMeaningUz": "klassik balog‘atda jonlantirish san’ati (`kişileştirme`); shuningdek tibbiyotda diagnoz qo‘yish",
+      "turkishMeaningRu": "в классической риторике — олицетворение (`kişileştirme`); также медицинский диагноз",
+      "uzbekLookalike": "tashxis (faqat tibbiy)",
+      "uzbekMeaning": "o‘zbek tilida asosan kasallikni aniqlash, diagnoz ma’nosida qo‘llanadi",
+      "exampleTr": "Şiirde rüzgârın hüzünle iç çekmesi, teşhis sanatının en zarif örneklerinden biridir."
+    },
+    {
+      "turkish": "ağırbaşlı",
+      "turkishMeaningUz": "vazmin, salobatli, viqorli, o‘zini bosiq tutuvchi (yuksak ijobiy etos sifati)",
+      "turkishMeaningRu": "степенный, сдержанный, исполненный достоинства (положительная черта этоса)",
+      "uzbekLookalike": "og‘ir boshli (so‘zma-so‘z)",
+      "uzbekMeaning": "boshi og‘ir, lanj yoki sustkash (salbiy ma’no; TR: `ağırkanlı / uyuşuk`)",
+      "exampleTr": "Söylevcinin ağırbaşlı duruşu ve sakin tınısı, daha ilk dakikadan salonda derin bir güvenilirlik inşası sağladı."
+    }
+  ],
+  "coversAuditGaps": [
+    "C2 high rhetoric and oral persuasion mastery: fesahat vs belagat, Aristotle triad in Turkish (güvenilirlik inşası / mantıksal inandırıcılık / duygudaşlık), classical vs öztürkçe trope doublets (teşbih/benzetme, açık-kapalı istiare, mecazımürsel/düzdeğişmece, teşhis/kişileştirme, intak/konuşturma, antitez/karşıtlam, çaprazlama)",
+    "Rhythmic speech composition and prosody (aliterasyon, asonans, ön/art yineleme, seci, tedriç, tekrir, tenasüp, leffüneşir, hüsnütalil, tecahülüarif, icaz vs itnap) plus Uzbek-Turkish rhetorical false-friend disambiguation (icaz vs icazet, teşhis, ağırbaşlı)"
+  ],
+  "culturalNoteUz": "Turk notiqlik va balog‘at madaniyati ikki chuqur ildizdan oziqlanadi: biri — Yunus Emre, Fuzuliy, Baki va Namık Kemaldan kelayotgan klassik `belagat`, `seci` va `icaz` an’anasi, ikkinchisi esa Mustafo Kamol Otaturkning *Nutuk* asari va XX–XXI asr akademiyasida shakllangan aniq, keskir, vazmin (`ağırbaşlı`) zamonaviy `söylev` uslubidir. Turkiyada minbarda eng katta hurmat qozonadigan notiq — shovqin-suron soluvchi emas, balki `ses uyumu`, `karşıtlam`, ongli pauza va uch-to‘rt so‘zlik `icaz` yakuni bilan zal qalbida uzoq aks-sado qoldiruvchi ustadir.",
+  "culturalNoteRu": "Турецкая культура красноречия питается из двух источников: классической традиции `belagat`, `seci` и `icaz` от Юнуса Эмре и Физули до Намыка Кемаля и современной ораторской школы, вершиной которой стал *Nutuk* Ататюрка. Наибольшее уважение в турецкой аудитории вызывает не громкий пафос, а степенный (`ağırbaşlı`) оратор, владеющий гармонией звука, антитезой, смысловой паузой и ёмкой концовкой `icaz`.",
+  "reviewStatus": "published"
+}

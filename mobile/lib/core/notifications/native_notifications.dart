@@ -22,6 +22,27 @@ class NativeNotifications extends ChangeNotifier {
   NativeNotifications._(this._client, this._storage, this._messaging);
 
   static const _enrollmentKey = 'bilimyol.push.enrollment';
+  @visibleForTesting
+  static const int iosApnsMaxAttempts = 20;
+  @visibleForTesting
+  static const Duration iosApnsPollInterval = Duration(milliseconds: 250);
+
+  @visibleForTesting
+  static Future<String> waitForApnsToken(
+    Future<String?> Function() fetchApnsToken, {
+    int maxAttempts = iosApnsMaxAttempts,
+    Duration pollInterval = iosApnsPollInterval,
+    Future<void> Function(Duration) delay = Future<void>.delayed,
+  }) async {
+    for (var attempt = 0; attempt < maxAttempts; attempt++) {
+      final apns = await fetchApnsToken();
+      if (apns != null && apns.isNotEmpty) return apns;
+      if (attempt + 1 < maxAttempts) {
+        await delay(pollInterval);
+      }
+    }
+    throw StateError('The Apple push token is not ready.');
+  }
   static const _channel = AndroidNotificationChannel(
     'learning_notifications',
     'BilimYöl',
@@ -294,16 +315,7 @@ class NativeNotifications extends ChangeNotifier {
 
   Future<String> _register(Session session) async {
     if (defaultTargetPlatform == TargetPlatform.iOS) {
-      for (
-        var attempt = 0;
-        await _messaging.getAPNSToken() == null;
-        attempt++
-      ) {
-        if (attempt == 8) {
-          throw StateError('The Apple push token is not ready.');
-        }
-        await Future<void>.delayed(const Duration(milliseconds: 250));
-      }
+      await waitForApnsToken(_messaging.getAPNSToken);
     }
     // This must match the registration-token target used by the dispatcher.
     // ignore: deprecated_member_use

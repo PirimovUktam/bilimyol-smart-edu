@@ -1,0 +1,979 @@
+{
+  "id": "lesson_tr_a2_13",
+  "skillId": "skill_tr_speaking",
+  "skillDomain": "speaking",
+  "cefrLevel": "A2",
+  "estimatedMinutes": 22,
+  "episodeTitle": "13-qism · Bank, pochta, kargo va kommunal xizmatlar",
+  "title": "Bank, pochta, kargo va kommunal xizmatlar dialoglari",
+  "titleRu": "Диалоги в банке, на почте, в службе доставки и по коммунальным услугам",
+  "summary": "Bank va PTT darchasida hisobraqam ochish, pul yechish/qo‘yish/maydalash, kargo va konvert jo‘natish, kuzatuv raqami olish hamda elektr va tabiiy gaz to‘lovlarini amalga oshirish dialoglari.",
+  "summaryRu": "Диалоги в банке и на почте (PTT): открытие счёта, снятие/внесение и обмен денег, отправка посылок и писем, трек-номер и оплата счетов за электричество и природный газ.",
+  "canDoUz": "Bank, pochta va kargo bo‘limlarida navbat olib, muloyim so‘rovlar (-(y)abilir miyim? / -r mısınız?) orqali hisobraqam ochish, valyuta almashtirish, kargo jo‘natish va kommunal to‘lovlarni mustaqil bajara olaman.",
+  "canDoRu": "Могу взять талон в банке или на почте и с помощью вежливых просьб (-(y)abilir miyim? / -r mısınız?) открыть счёт, обменять валюту, отправить посылку и оплатить коммунальные счета.",
+  "sceneVisualId": "scene_finance_economy",
+  "sceneVisualAltUz": "Zamonaviy bank va pochta xizmatlari darchasida mijoz va xodim o‘rtasidagi muloqot sahnasi.",
+  "sceneVisualAltRu": "Сцена общения клиента и сотрудника у окошка современного банка и почтового отделения.",
+  "hookUz": "Tasavvur qiling: Istanbulda yangi hisob ochish, yuz dollar maydalash, Anqaraga kitob posilkasi yuborish va elektr to‘lovini to‘lash kerak. Lekin pochtaxonada «pul» so‘rasangiz, sizga naqd pul emas, pochta markasi berishadi! Bu darsda barcha bank, kargo va kommunal dialoglarni ishonchli gapirishni o‘rganamiz.",
+  "hookRu": "Представьте: в Стамбуле вам нужно открыть счёт, разменять валюту, отправить коробку с книгами в Анкару и оплатить свет. Но если на почте попросить «pul», вам дадут почтовую марку, а не деньги! В этом уроке освоим все ключевые диалоги в банке, на почте и по коммунальным счетам.",
+  "dialogueAudioId": "audio_tr_a2_13",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Hoş geldiniz! Sıra numaranız yirmi dört, üç numaralı gişeye buyurun. Size nasıl yardımcı olabilirim?",
+      "uz": "Xush kelibsiz! Navbat raqamingiz yigirma to‘rt, uchinchi darchaga marhamat. Sizga qanday yordam bera olaman?",
+      "ru": "Добро пожаловать! Ваш номер очереди двадцать четыре, проходите к третьему окошку. Чем я могу вам помочь?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Merhaba, kolay gelsin! Önce şu küçük koliyi Ankara'ya kargoyla göndermek istiyorum. Ayrıca bu zarf için iki adet pul alabilir miyim?",
+      "uz": "Salom, hormang! Avval mana bu kichik qutini Anqaraga kargo bilan jo‘natmoqchiman. Shuningdek, bu konvert uchun ikki dona marka olsam bo‘ladimi?",
+      "ru": "Здравствуйте, успешной работы! Сначала я хочу отправить эту небольшую коробку в Анкару доставкой. А ещё можно купить две марки для этого конверта?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Tabii ki! Kargo formuna gönderici ve alıcı bilgilerini açıkça yazar mısınız? Alıcının telefon numarası çok önemli.",
+      "uz": "Albatta! Kargo blankiga jo‘natuvchi va qabul qiluvchi ma’lumotlarini aniq yozib berasizmi? Qabul qiluvchining telefon raqami juda muhim.",
+      "ru": "Конечно! Напишите, пожалуйста, разборчиво данные отправителя и получателя в бланке доставки. Номер телефона получателя очень важен."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Hemen yazdım, buyurun. Peki, kurye bu koliyi ne zaman teslim edecek?",
+      "uz": "Darhol yozdim, marhamat. Xo‘sh, kuryer bu qutini qachon topshiradi?",
+      "ru": "Уже написал, вот, пожалуйста. А когда курьер доставит эту коробку?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "İki iş günü içinde teslim eder. İşte takip numaranız, kargonun nerede olduğunu internetten kontrol edebilirsiniz.",
+      "uz": "Ikki ish kuni ichida topshiradi. Mana kuzatuv raqamingiz, kargo qayerda ekanini internetdan tekshirishingiz mumkin.",
+      "ru": "Доставит в течение двух рабочих дней. Вот ваш трек-номер, вы можете отслеживать посылку в интернете."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Harika! Bir de köşedeki bankamatik arızalıydı, bu yüzden elektrik ve doğal gaz faturalarımı buradan ödeyebilir miyim?",
+      "uz": "Ajoyib! Yana bir narsa: burchakdagi bankomat nosoz edi, shuning uchun elektr va tabiiy gaz to‘lovlarimni shu yerdan to‘lay olamanmi?",
+      "ru": "Отлично! И ещё: банкомат на углу не работал, поэтому могу ли я оплатить счета за электричество и газ прямо здесь?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Elbette, faturalarınızı veya abonelik numaranızı verin lütfen. Ödemeden sonra imzalı makbuzunuzu hemen vereceğim.",
+      "uz": "Albatta, iltimos to‘lov qog‘ozlaringizni yoki abonent raqamingizni bering. To‘lovdan keyin imzolangan kvitansiyangizni darhol beraman.",
+      "ru": "Конечно, дайте, пожалуйста, ваши квитанции или абонентский номер. После оплаты я сразу выдам вам подписанную квитанцию."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Buyurun, ikisi de burada. Bu işlem için komisyon alıyor musunuz ve şu iki yüz lirayı bozdurabilir misiniz?",
+      "uz": "Marhamat, ikkalasi ham shu yerda. Bu amal uchun komissiya olasizmi va mana bu ikki yuz lirani maydalab bera olasizmi?",
+      "ru": "Вот, пожалуйста, оба счёта здесь. Вы берёте комиссию за эту операцию и не могли бы разменять эти двести лир?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Fatura ödemesinde komisyon yok. İki yüz liranızı da hemen bozdurdum. İşte makbuzlarınız ve para üstünüz.",
+      "uz": "Kommunal to‘lovda komissiya yo‘q. Ikki yuz lirangizni ham darhol maydalab berdim. Mana kvitansiyalaringiz va qaytimingiz.",
+      "ru": "За оплату счетов комиссии нет. Ваши двести лир я тоже сразу разменяла. Вот ваши квитанции и сдача."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Çok teşekkür ederim, makbuzlarımı çantama koydum. İyi çalışmalar!",
+      "uz": "Katta rahmat, kvitansiyalarimni sumkamga soldim. Ishlaringizga omad!",
+      "ru": "Большое спасибо, я убрал квитанции в сумку. Хорошей работы!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a2_13_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Darchadagi dialogga ko‘ra Ahmet nega elektr va gaz to‘lovlarini kassadan to‘ladi va xodim unga qanday xushxabar aytdi?",
+    "textRu": "Почему, согласно диалогу в окошке, Ахмет оплатил счета за свет и газ в кассе, и что приятного сообщила сотрудница?",
+    "options": [
+      "Bank kartasini uyda unutgani uchun to‘ladi; kuryer kolini bir soatda yetkazishini aytdi",
+      "Burchakdagi bankomat nosoz bo‘lgani uchun to‘ladi; kommunal to‘lovda komissiya yo‘qligini aytdi",
+      "Mobil ilovada balansi yetmagani uchun to‘ladi; pochta markalari bepul ekanini aytdi",
+      "Abonentlikni bekor qilmoqchi bo‘lgani uchun keldi; hisob ochish uchun pasport shart emasligini aytdi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ahmet «köşedeki bankamatik arızalıydı, bu yüzden elektrik ve doğal gaz faturalarımı buradan ödeyebilir miyim?» deydi, Emel esa «Fatura ödemesinde komisyon yok» deb javob beradi.",
+    "explanationRu": "Ахмет говорит, что банкомат на углу был неисправен («köşedeki bankamatik arızalıydı»), а Эмель отвечает, что комиссии за оплату счетов нет («Fatura ödemesinde komisyon yok»).",
+    "explanations": [
+      "Dialogda karta unutilgani haqida gap yo‘q, kargo esa ikki ish kunida yetkaziladi.",
+      "To‘g‘ri! Bankomat nosoz edi va kommunal to‘lov uchun komissiya olinmadi.",
+      "Balans yetishmovchiligi va bepul markalar haqida dialogda aytilmagan.",
+      "Ahmet abonentlikni bekor qilmadi, u elektr va tabiiy gaz to‘lovlarini to‘ladi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Xizmat darchasi · Muloyim so‘rov",
+      "badgeRu": "Окошко сервиса · Вежливые просьбы",
+      "title": "Bank va PTT darchasida eng kerakli 4 qolip",
+      "titleRu": "4 главных вежливых шаблона в банке и на почте",
+      "turkishText": "Hesap açabilir miyim? · Şu parayı bozdurabilir misiniz? · Dekont alabilir miyim? · Formu doldurur musunuz?",
+      "pronunciation": "[he-SAP a-ça-bi-LİR mi-yim · boz-du-ra-bi-LİR mi-si-niz · de-KONT a-la-bi-LİR mi-yim]",
+      "uzExplanation": "Xizmat joylarida buyruq mayli o‘rniga «-(y)abilir miyim?» (qila olamanmi / qilsam bo‘ladimi?) va «-(y)abilir misiniz? / -r mısınız?» (qilib bera olasizmi?) qoliplari ishlatiladi. Murojaat boshida «Kolay gelsin!» (Hormang!) deyish juda samimiy eshitiladi.",
+      "ruExplanation": "В банке и на почте вместо повелительного наклонения используют вежливые формы «-(y)abilir miyim?» (можно ли мне...) и «-(y)abilir misiniz? / -r mısınız?» (не могли бы вы...). Приветствие «Kolay gelsin!» (Бог в помощь / хорошей работы!) всегда располагает собеседника."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "A2 bog‘lamalar · Vaqt va maqsad",
+      "badgeRu": "Связки A2 · Время и цель",
+      "title": "Xizmat bosqichlarini -dan önce / -dan sonra va için bilan bog‘lash",
+      "titleRu": "Связывание этапов обслуживания через -dan önce / -dan sonra и için",
+      "turkishText": "Ödemeden önce bakiyemi kontrol ettim. · İşlemden sonra makbuz aldım. · Kargo için sıra numarası aldım.",
+      "pronunciation": "[ö-de-me-DEN ÖN-ce · iş-lem-DEN SON-ra · kar-GO i-çin]",
+      "uzExplanation": "Xizmat ketma-ketligini aytishda «-dan önce» (oldin), «-dan sonra» (keyin) va «için» (uchun) ko‘makchilari asosiy tayanchdir: «Pazara gitmeden önce para çektim», «İki iş günü içinde teslim eder».",
+      "ruExplanation": "Чтобы описать порядок действий в банке или на почте, используйте «-dan önce» (до), «-dan sonra» (после) и «için» (для): «İşlemden sonra makbuz aldım», «Kargo için sıra numarası aldım»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "3 soha · Asosiy lug‘at",
+      "badgeRu": "3 сферы · Ключевая лексика",
+      "title": "Bank, pochta/kargo va kommunal xizmat so‘zlari",
+      "titleRu": "Словарь банка, почты/доставки и коммунальных услуг",
+      "turkishText": "gişe · sıra numarası · bakiye · dekont · koli · takip numarası · fatura · sayaç",
+      "pronunciation": "[gi-ŞE · ba-ki-YE · de-KONT · KO-li · fa-TU-ra · sa-YAÇ]",
+      "uzExplanation": "Bankda: «sıra numarası» (navbat taloni), «gişe» (kassa oynasi), «bakiye» (qoldiq/balans), «dekont» (bank cheki). Kargoda: «koli» (quti), «gönderici / alıcı» (jo‘natuvchi / qabul qiluvchi), «takip numarası» (trek-kod). Kommunalda: «fatura» (hisob), «abonelik» (abonentlik), «sayaç» (hisoblagich).",
+      "ruExplanation": "В банке: gişe (окошко), sıra numarası (талончик), bakiye (баланс), dekont (выписка/чек). В доставке: koli (коробка), gönderici/alıcı (отправитель/получатель), takip numarası (трек-номер). Коммунальные услуги: fatura (счёт), abonelik (договор), sayaç (счётчик)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Fe’l birikmalari",
+      "badgeRu": "Узбекский ↔ Турецкий · Глагольные сочетания",
+      "title": "«Pul yechish / tashlash» so‘zma-so‘z tarjima qilinmaydi!",
+      "titleRu": "Устойчивые глаголы: para çekmek, para yatırmak, teslim almak",
+      "turkishText": "para çekmek · para yatırmak · hesap açmak · teslim almak · teslim etmek",
+      "pronunciation": "[pa-RA çek-MEK · pa-RA ya-tır-MAK · tes-LİM al-MAK]",
+      "uzExplanation": "O‘zbek tilidagi «pul yechmoq» turkchada «para çekmek» (so‘zma-so‘z: tortmoq), «hisobga pul tashlamoq» esa «para yatırmak» (so‘zma-so‘z: yotqizmoq) deyiladi! «para atmak» yoki «para çıkarmak» deyish rasmiy bank muloqotida tabiiy emas.",
+      "ruExplanation": "«Снимать деньги» по-турецки строго «para çekmek», а «вносить на счёт» — «para yatırmak». Буквальные переводы вроде «para çıkarmak» или «para koymak» в банковском контексте неестественны.",
+      "wrongUzbekTransfer": "Bankamatikten para çıkardım ve hesaba para attım. (❌)",
+      "naturalTurkish": "Bankamatikten para çektim ve hesaba para yatırdım."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Mashhur tuzoq!",
+      "badgeRu": "Ложный друг · Самая частая ловушка!",
+      "title": "pul ≠ o‘zbekcha «pul»! (pul = pochta markasi)",
+      "titleRu": "pul — это почтовая марка, а НЕ деньги (para)!",
+      "turkishText": "pul  |  zarf  |  para  |  nakit para",
+      "pronunciation": "[pul = marka · pa-RA = pul]",
+      "uzExplanation": "Turk tilida «pul» so‘zi HECH QACHON zamonaviy «pul / mablag‘» ma’nosini bermaydi! Pochtada «pul» — konvert yoki otkritkaga yopishtiriladigan pochta markasi. Pul uchun doim «para» («nakit para», «bozuk para», «para çekmek») ishlating!",
+      "ruExplanation": "В турецком языке слово «pul» означает «почтовая марка» (а также чешуя или пуговка), но НИКОГДА не «деньги»! Для слова «деньги» всегда используйте «para».",
+      "wrongUzbekTransfer": "Bankamatikten biraz pul çekmek istiyorum. (❌ Bankomatdan marka yechmoqchiman?!)",
+      "naturalTurkish": "Bankamatikten biraz para çekmek istiyorum, postaneden de iki pul alacağım."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Pul maydalash",
+      "badgeRu": "Ложный друг · Размен и обмен денег",
+      "title": "para bozdurmak ≠ pulni buzdirmoq!",
+      "titleRu": "para bozdurmak — разменять/обменять деньги, а НЕ испортить!",
+      "turkishText": "döviz bozdurmak  |  iki yüz lira bozdurmak  |  bozuk para",
+      "pronunciation": "[dö-VİZ boz-dur-MAK · bo-ZUK pa-RA = mayda pul]",
+      "uzExplanation": "O‘zbek tilida «buzmoq / buzuq» faqat salbiy ma’no beradi. Turk tilida esa «bozuk para» — mayda pul (tanga va kichik kupyura), «para/döviz bozdurmak» esa yirik pulni maydalash yoki xorijiy valyutani liraga almashtirish demakdir!",
+      "ruExplanation": "Хотя «bozuk» может означать «сломанный», в денежном контексте «bozuk para» — это мелочь (разменные деньги), а «para/döviz bozdurmak» — разменять крупную купюру или обменять валюту.",
+      "wrongUzbekTransfer": "Dolarımı değiştirmek için küçük para yapmak istiyorum. (❌)",
+      "naturalTurkish": "Döviz bürosunda biraz döviz bozdurmak istiyorum."
+    }
+  ],
+  "grammarLab": {
+    "title": "Muloyim xizmat so‘rovi zanjiri: bozdur → bozdurabil → bozdurabilir → bozdurabilir miyim",
+    "titleRu": "Цепочка вежливой просьбы: bozdur → bozdurabil → bozdurabilir → bozdurabilir miyim",
+    "root": "bozdur",
+    "rootMeaningUz": "maydalamoq / valyuta almashtirmoq",
+    "rootMeaningRu": "разменять / обменять деньги",
+    "harmonyType": "2-way",
+    "chain": [
+      {
+        "suffix": "-abil",
+        "surfaceForm": "bozdurabil",
+        "triggerVowel": "u (kalın)",
+        "ruleNoteUz": "O‘zakning oxirgi unlisi qalin «u» bo‘lgani uchun imkoniyat qo‘shimchasi «-abil» shaklida ulanadi.",
+        "ruleNoteRu": "Последняя гласная основы «u» твёрдая, поэтому аффикс возможности принимает форму «-abil».",
+        "meaningUz": "maydalay olmoq",
+        "meaningRu": "мочь разменять"
+      },
+      {
+        "suffix": "-ir",
+        "surfaceForm": "bozdurabilir",
+        "triggerVowel": "i (ince, düz)",
+        "ruleNoteUz": "«-abil» har doim ingichka «i» bilan tugaydi, shuning uchun geniş zaman «-ir» bo‘lib qo‘shiladi.",
+        "ruleNoteRu": "Аффикс «-abil» всегда оканчивается на мягкую «i», поэтому аорист всегда «-ir».",
+        "meaningUz": "maydalay oladi (muloyim asos)",
+        "meaningRu": "может разменять (вежливая основа)"
+      },
+      {
+        "suffix": "miyim",
+        "surfaceForm": "bozdurabilir miyim",
+        "triggerVowel": "i (ince, düz)",
+        "ruleNoteUz": "So‘roq yuklamasi «mi» alohida yoziladi va «y» biriktiruvchisi bilan 1-shaxs «-im» ni oladi.",
+        "ruleNoteRu": "Вопросительная частица «mi» пишется отдельно и принимает личный аффикс «-yim».",
+        "meaningUz": "maydalay olamanmi / maydalasam bo‘ladimi?",
+        "meaningRu": "могу ли я разменять?"
+      }
+    ],
+    "challengePromptUz": "Bank darchasida «Bu kichik paketni bugun jo‘nata olamanmi?» deyish uchun to‘g‘ri shaklni tanlang:",
+    "challengePromptRu": "Выберите верную вежливую форму для вопроса «Могу ли я отправить этот пакет сегодня?»:",
+    "challengeStem": "Bu küçük paketi bugün ___? (gönder + -(y)ebil + -ir + miyim)",
+    "challengeOptions": [
+      "gönderabilir miyim",
+      "gönderebilir miyim",
+      "gönderebilır mıyım",
+      "gönderebiliyor muyum"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«gönder» o‘zagi ingichka «e» bilan tugagani uchun «-ebil» qo‘shiladi, so‘ngra «-ir miyim»: «gönderebilir miyim?».",
+    "explanationRu": "Основа «gönder» содержит мягкую «e», поэтому добавляется «-ebil» + «-ir miyim»: «gönderebilir miyim?»."
+  },
+  "speaking": {
+    "scenario": "Bank va PTT darchasida kargo yuborish, valyuta almashtirish va kommunal to‘lov qilish",
+    "scenarioRu": "Отправка посылки, обмен валюты и оплата счетов у окошка банка или почты",
+    "targetPhrase": "Kolay gelsin! Bu koliyi Ankara'ya gönderebilir miyim? Bir de elektrik faturamı ödeyip makbuz alabilir miyim?",
+    "pronunciationGuide": "[ko-LAY gel-SİN · bu KO-li-yi AN-ka-ra-ya gön-de-re-bi-LİR mi-yim · bir de e-lek-TRİK fa-TU-ra-mı ö-de-YİP mak-BUZ a-la-bi-LİR mi-yim]",
+    "meaningUz": "Hormang! Bu qutini Anqaraga jo‘nata olamanmi? Yana elektr to‘lovimni to‘lab kvitansiya olsam bo‘ladimi?",
+    "meaningRu": "Хорошей работы! Могу ли я отправить эту коробку в Анкару? И ещё могу ли я оплатить счёт за свет и получить квитанцию?",
+    "roleplayPromptTr": "Hoş geldiniz! Sıra numaranız yandı, buyurun. Bugün bankada veya postanede hangi işlemi yapmak istiyorsunuz?",
+    "roleplayPromptUz": "Xush kelibsiz! Navbat raqamingiz yondi, marhamat. Bugun bankda yoki pochtada qaysi amalni bajarmoqchisiz?",
+    "roleplayPromptRu": "Добро пожаловать! Загорелся ваш номер очереди, проходите. Какую операцию вы хотите выполнить сегодня в банке или на почте?",
+    "modelReplies": [
+      "Merhaba, kolay gelsin! Önce biraz döviz bozdurmak istiyorum, sonra da doğal gaz faturamı ödeyip dekont alabilir miyim?",
+      "İyi günler! Bu paketi İzmir'e kargoyla göndermek istiyorum. Takip numarasını ve makbuzu işlem sonunda alabilir miyim?"
+    ],
+    "tipsUz": [
+      "«Kolay gelsin!» iborasini bank va pochta xodimlariga salomdan keyin aytsangiz, suhbat darhol samimiy boshlanadi.",
+      "«gönderebilir miyim» va «alabilir miyim» qoliplarida urg‘u «mi» dan oldingi bo‘g‘inga (LİR) tushadi."
+    ],
+    "tipsRu": [
+      "Фраза «Kolay gelsin!» после приветствия сотруднику банка или почты сразу задаёт доброжелательный тон.",
+      "В конструкциях «gönderebilir miyim» и «alabilir miyim» ударение падает на слог перед частицей «mi» (на -LİR)."
+    ]
+  },
+  "reading": {
+    "title": "Davronning juma kungi bank va pochta ishlari",
+    "titleRu": "Пятничные дела Даврона в банке и на почте",
+    "passageTr": "Cuma sabahı benim için oldukça yoğundu çünkü yeni evime taşındım ve birkaç resmi işim vardı. Önce evin köşesindeki bankamatiğe gittim ama makine arızalıydı, bu yüzden nakit para çekemedim. Bunun üzerine şubeye girdim ve makineden sıra numarası aldım. On dakika kadar bekledim, sonra iki numaralı gişeye geçtim. Görevliye pasaportumu verdim ve bursum için yeni bir hesap açtım. Yeni banka kartım gelecek hafta adresime gelecek. Ayrıca yanımda biraz döviz vardı; onu Türk lirasına bozdurdum. Bu şube öğrenci hesaplarından hiç komisyon almıyor, buna çok sevindim. İşlemden sonra PTT şubesine doğru yürüdüm. Ankara'daki arkadaşıma orta boy bir koli göndermek istedim. Kargo formuna gönderici ve alıcı bilgilerini dikkatlice yazdım. Görevli bana bir takip numarası verdi ve \"Kurye paketi pazartesi günü teslim edecek.\" dedi. Resmi bir zarf için de iki adet pul aldım. Son olarak elektrik ve doğal gaz faturalarımı ödedim, makbuzları ve dekontları çantama koydum. Eve döndüğüm zaman mobil uygulamadan güncel bakiyemi kontrol ettim ve her şey tamamdı.",
+    "question": {
+      "id": "q_tr_a2_13_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Davron nega bank filialiga kirib navbat raqami olishga majbur bo‘ldi va u yerda qanday qulaylikdan xursand bo‘ldi?",
+      "textRu": "Почему Даврону пришлось зайти в отделение банка и взять талончик, и чему он там обрадовался?",
+      "options": [
+        "Bank kartasi yo‘qolgani uchun kirdi; yangi kartani o‘sha zahoti qo‘liga berishganidan xursand bo‘ldi",
+        "Ko‘cha burchagidagi bankomat nosoz bo‘lgani uchun kirdi; talaba hisoblaridan komissiya olinmasligidan xursand bo‘ldi",
+        "Elektr hisoblagichi buzilgani uchun kirdi; tabiiy gaz to‘lovi bepul bo‘lganidan xursand bo‘ldi",
+        "Valyuta kursi past bo‘lgani uchun kirdi; navbatda umuman kutmaganidan xursand bo‘ldi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «makine arızalıydı, bu yüzden nakit para çekemedim» va «Bu şube öğrenci hesaplarından hiç komisyon almıyor, buna çok sevindim» deyilgan.",
+      "explanationRu": "В тексте указано, что банкомат был неисправен («makine arızalıydı»), а отделение не берёт комиссию со студенческих счетов («hiç komisyon almıyor»).",
+      "explanations": [
+        "Yangi bank kartasi o‘sha zahoti emas, kelasi hafta manzilga keladi.",
+        "To‘g‘ri! Bankomat nosoz edi va talaba hisoblaridan komissiya olinmadi.",
+        "Hisoblagich buzilgani yoki gaz bepul ekani haqida matnda aytilmagan.",
+        "Davron taxminan o‘n daqiqa kutdi («On dakika kadar bekledim»)."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a2_13_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Matnga ko‘ra Davron PTT shoxobchasida qaysi amallarni bajardi?",
+        "textRu": "Какие операции Даврон выполнил в отделении PTT согласно тексту?",
+        "options": [
+          "Faqat elektr va suv abonentligini bekor qildi",
+          "Yangi bank kartasini qabul qilib oldi va valyuta ayirboshladi",
+          "Anqaraga koli jo‘natdi, rasmiy konvert uchun ikki dona marka oldi hamda elektr va gaz to‘lovlarini to‘ladi",
+          "Anqaradan kelgan posilkani qabul qilib oldi va uy egasiga ijara puli o‘tkazdi"
+        ],
+        "correctIndex": 2,
+        "explanation": "PTTda Davron Anqaraga koli yubordi, zarf uchun ikki dona pul (marka) oldi va elektrik/doğal gaz faturalarini to‘ladi.",
+        "explanationRu": "В PTT он отправил коробку в Анкару, купил две марки для конверта и оплатил счета за электричество и природный газ.",
+        "explanations": [
+          "Abonentlik bekor qilinmagan.",
+          "Valyuta almashtirish va hisob ochish bank filialida bajarildi, kartasi esa kelasi hafta keladi.",
+          "To‘g‘ri! Uchala amal ham PTT bo‘limida ketma-ket bajarilgan.",
+          "Davron posilka qabul qilmadi, aksincha o‘zi jo‘natdi."
+        ]
+      },
+      {
+        "id": "q_tr_a2_13_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Davron uyga qaytgach oxirgi ish sifatida nima qildi?",
+        "textRu": "Что Даврон сделал в самом конце, когда вернулся домой?",
+        "options": [
+          "Kuryerga qo‘ng‘iroq qilib manzilni o‘zgartirdi",
+          "Mobil ilovadan joriy balansini (bakiyesini) tekshirdi",
+          "Yana bankomatga borib naqd pul yechib oldi",
+          "Anqaradagi do‘stiga yangi konvert yozdi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Oxirgi gapda «Eve döndüğüm zaman mobil uygulamadan güncel bakiyemi kontrol ettim ve her şey tamamdı» deyilgan.",
+        "explanationRu": "В последнем предложении сказано: «Eve döndüğüm zaman mobil uygulamadan güncel bakiyemi kontrol ettim».",
+        "explanations": [
+          "Kuryer paketi dushanba kuni yetkazishi aytilgan, Davron unga qo‘ng‘iroq qilmagan.",
+          "To‘g‘ri! Uyga qaytgach mobil ilovada joriy balansini tekshirdi.",
+          "Bankomat nosoz edi va Davron qaytib bormadi.",
+          "U konvert uchun markalarni allaqachon PTTda sotib olgan edi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a2_13_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "Bankomatdan naqd pul yechish haqidagi gapda to‘g‘ri turkcha fe’lni o‘tgan zamonda («Men») yozing (para çekmek):",
+      "textRu": "Впишите правильную форму глагола в прошедшем времени (1-е лицо ед. ч.) для «снял наличные деньги» (para çekmek):",
+      "blankTemplate": "Pazara gitmeden önce bankamatikten biraz nakit para ___.",
+      "acceptedAnswers": ["çektim", "Çektim"],
+      "explanation": "«çekmek» fe’li jarangsiz «k» bilan tugaydi (Fıstıkçı Şahap), shuning uchun o‘tgan zamon «-ti» + «-m» bo‘ladi: «çektim».",
+      "explanationRu": "Основа «çek-» оканчивается на глухую «k», поэтому прошедшее время принимает глухой вариант «-ti» + «-m»: «çektim».",
+      "wrongFeedback": "«para çekmek» fe’lidan 1-shaxs o‘tgan zamon yasang: k + -di → -ti (çektim).",
+      "wrongFeedbackRu": "Образуйте прошедшее время 1-го лица от «çekmek» с оглушением d → t: çektim."
+    },
+    "freePrompt": {
+      "id": "q_tr_a2_13_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 50,
+      "text": "Bank, pochta yoki kargo bo‘limiga qilgan tashrifingiz haqida kamida 50 so‘zlik turkcha matn yozing. Kamida 6 ta dars so‘zini (hesap, bankamatik, gişe, sıra numarası, bakiye, döviz, bozdurmak, koli, takip numarası, fatura, makbuz, dekont) hamda kamida bitta muloyim so‘rov (-(y)abilir miyim?) va payt bog‘lamasini (-dan önce / -dan sonra / -dığı zaman) ishlating.",
+      "textRu": "Напишите связный текст на турецком не короче 50 слов о визите в банк, на почту или в службу доставки. Используйте минимум 6 слов урока, хотя бы одну вежливую просьбу (-(y)abilir miyim?) и временную связку (-dan önce / -dan sonra / -dığı zaman).",
+      "contextSnippet": "Yordamchi qoliplar: Şubeye girince sıra numarası aldım | Gişedeki görevliye \"... bozdurabilir miyim?\" dedim | Ödemeden sonra makbuz ve dekont aldım | Eve döndüğüm zaman bakiyemi kontrol ettim.",
+      "sampleResponse": "Dün öğleden sonra önce bankaya, sonra da PTT şubesine gittim. Bankaya girmeden önce köşedeki bankamatikten biraz nakit para çektim. İçeride sıra numarası aldım ve beş dakika sonra iki numaralı gişeye geçtim. Görevliye \"Biraz döviz bozdurabilir miyim?\" diye sordum ve hiç komisyon ödemedim. İşlemden sonra PTT'ye yürüdüm, Bursa'daki ablama bir koli gönderdim ve takip numarası aldım. Son olarak elektrik faturamı ödedim, makbuzu çantama koydum. Eve döndüğüm zaman mobil uygulamadan güncel bakiyemi kontrol ettim.",
+      "rubricCriteria": [
+        {
+          "id": "a2_13_w_c1",
+          "labelUz": "Kamida 50 ta turkcha so‘z hamda bank/pochta/kommunal lug‘atidan kamida 6 ta atama to‘g‘ri qo‘llangan",
+          "labelRu": "Минимум 50 турецких слов и не менее 6 терминов из лексики банка, почты и коммунальных услуг"
+        },
+        {
+          "id": "a2_13_w_c2",
+          "labelUz": "Kamida bitta A2 muloyim so‘rov (-(y)abilir miyim? / -r mısınız?) va payt bog‘lamasi (-dan önce / -dan sonra / -dığı zaman) ishlatilgan",
+          "labelRu": "Использована вежливая форма -(y)abilir miyim? и временная связка (-dan önce / -dan sonra / -dığı zaman)"
+        },
+        {
+          "id": "a2_13_w_c3",
+          "labelUz": "«para çekmek / yatırmak / bozdurmak» va «pul ≠ para» farqiga rioya qilingan, imlo toza",
+          "labelRu": "Соблюдены устойчивые глаголы (para çekmek/yatırmak/bozdurmak) и различие pul/para"
+        }
+      ],
+      "explanation": "Namunaviy matn 72 so‘zdan iborat bo‘lib, barcha talablarni bajaradi: bankamatik, para çekmek, sıra numarası, gişe, döviz bozdurmak, komisyon, koli, takip numarası, fatura, makbuz, bakiye, «bozdurabilir miyim?» va «-dan önce / -dan sonra / -düğüm zaman».",
+      "explanationRu": "Образец содержит более 70 слов и включает всю целевую лексику, вежливую просьбу и временные связки уровня A2."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a2_13_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Bankomatdan biroz pul yechib oldim va konvert uchun ikki dona marka sotib oldim» gapida «pul» va «para» so‘zlarini aralashtirib yubordi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Студент перепутал «pul» и «para» в предложении «Я снял немного денег в банкомате и купил две марки для конверта». Выберите верный турецкий вариант:",
+      "sentenceWithError": "Bankamatikten biraz pul çektim ve zarf için iki adet para aldım.",
+      "options": [
+        "Bankamatikten biraz pul çıkardım ve zarf için iki adet para aldım.",
+        "Bankamatikten biraz para çektim ve zarf için iki adet pul aldım.",
+        "Bankamatikten biraz para attım ve zarf için iki adet bakiye aldım.",
+        "Bankamatikten biraz döviz koydum ve zarf için iki adet makbuz aldım."
+      ],
+      "correctIndex": 1,
+      "explanation": "Turk tilida «para» = pul («para çekmek» = pul yechmoq), «pul» esa pochta markasi («zarf için iki adet pul»).",
+      "explanationRu": "В турецком «para» — деньги («para çekmek»), а «pul» — почтовая марка («zarf için iki adet pul»).",
+      "explanations": [
+        "Bu yerda ham «pul» va «para» o‘rni almashgan, ham «çıkardım» noto‘g‘ri fe’l.",
+        "To‘g‘ri! «para çektim» (pul yechdim) va «iki adet pul aldım» (ikki dona marka oldim) to‘liq to‘g‘ri.",
+        "«para atmak» bankomatdan yechish emas, «bakiye» esa balans degani.",
+        "«döviz koydum» va «makbuz» asl gap ma’nosiga mos kelmaydi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a2_13_001",
+      "lemma": "hesap",
+      "pos": "isim",
+      "uz": "hisob / bank hisobraqami",
+      "ru": "счёт, банковский счёт",
+      "exampleTr": "Bursumun yatması için geçen hafta bu bankada yeni bir hesap açtırdım.",
+      "exampleUz": "Stipendiyam tushishi uchun o‘tgan hafta shu bankda yangi hisobraqam ochtirdim.",
+      "exampleRu": "На прошлой неделе я открыл новый счёт в этом банке для зачисления стипендии.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_002",
+      "lemma": "hesap açmak",
+      "pos": "fiil",
+      "uz": "hisobraqam ochmoq",
+      "ru": "открыть счёт",
+      "exampleTr": "Şubede hesap açmak için pasaportunuzu ve adres belgenizi getirmeniz gerekiyor.",
+      "exampleUz": "Filialda hisobraqam ochish uchun pasportingiz va manzil hujjatingizni olib kelishingiz kerak.",
+      "exampleRu": "Чтобы открыть счёт в отделении, вам нужно принести паспорт и справку о месте жительства.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_003",
+      "lemma": "banka kartı",
+      "pos": "tamlama",
+      "uz": "bank kartasi / debet karta",
+      "ru": "банковская (дебетовая) карта",
+      "exampleTr": "Yeni banka kartım beş iş günü içinde kayıtlı adresime teslim edildi.",
+      "exampleUz": "Yangi bank kartam besh ish kuni ichida ro‘yxatdagi manzilimga yetkazib berildi.",
+      "exampleRu": "Мою новую банковскую карту доставили по указанному адресу за пять рабочих дней.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_004",
+      "lemma": "bankamatik",
+      "pos": "isim",
+      "uz": "bankomat",
+      "ru": "банкомат",
+      "exampleTr": "Caddede köşedeki bankamatik arızalı olduğu için karşı şubeye yürüdüm.",
+      "exampleUz": "Ko‘cha burchagidagi bankomat nosoz bo‘lgani uchun ro‘paradagi filialga piyoda bordim.",
+      "exampleRu": "Поскольку банкомат на углу улицы не работал, я дошёл до отделения напротив.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_005",
+      "lemma": "gişe",
+      "pos": "isim",
+      "uz": "kassa darchasi / oyna",
+      "ru": "окошко кассы, стойка обслуживания",
+      "exampleTr": "Ekranda numaram yanınca hemen üç numaralı gişeye geçtim.",
+      "exampleUz": "Ekranda raqamim yonishi bilan darhol uchinchi darchaga o‘tdim.",
+      "exampleRu": "Как только на экране загорелся мой номер, я сразу подошёл к третьему окошку.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_006",
+      "lemma": "sıra numarası",
+      "pos": "tamlama",
+      "uz": "navbat raqami / talon",
+      "ru": "талончик с номером очереди",
+      "exampleTr": "Postaneye girer girmez makineden kargo işlemleri için sıra numarası aldım.",
+      "exampleUz": "Pochtaxona eshigidan kirishim bilan apparatdan kargo xizmatlari uchun navbat raqami oldim.",
+      "exampleRu": "Как только я вошёл на почту, сразу взял в терминале талончик на посылки.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_007",
+      "lemma": "para çekmek",
+      "pos": "fiil",
+      "uz": "pul yechib olmoq",
+      "ru": "снимать деньги",
+      "exampleTr": "Pazara gitmeden önce kartımla bankamatikten biraz nakit para çektim.",
+      "exampleUz": "Bozorga borishdan oldin kartam bilan bankomatdan biroz naqd pul yechib oldim.",
+      "exampleRu": "Перед походом на рынок я снял с карты немного наличных в банкомате.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_008",
+      "lemma": "para yatırmak",
+      "pos": "fiil",
+      "uz": "hisobga pul qo‘ymoq / to‘lamoq",
+      "ru": "вносить деньги на счёт",
+      "exampleTr": "Kira ödemesi için öğle arasında ev sahibinin hesabına para yatırdım.",
+      "exampleUz": "Ijara to‘lovi uchun tushlik tanaffusida uy egasining hisobiga pul o‘tkazdim.",
+      "exampleRu": "В обеденный перерыв я внёс деньги на счёт хозяина квартиры за аренду.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_009",
+      "lemma": "bakiye",
+      "pos": "isim",
+      "uz": "balans / hisobdagi qoldiq",
+      "ru": "баланс, остаток на счёте",
+      "exampleTr": "Faturaları ödedikten sonra mobil uygulamadan güncel bakiyemi kontrol ettim.",
+      "exampleUz": "To‘lovlarni amalga oshirgandan keyin mobil ilovadan joriy balansimni tekshirdim.",
+      "exampleRu": "После оплаты счетов я проверил текущий баланс в мобильном приложении.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_010",
+      "lemma": "döviz",
+      "pos": "isim",
+      "uz": "xorijiy valyuta",
+      "ru": "иностранная валюта",
+      "exampleTr": "Havalimanındaki döviz büroları şehir merkezine göre daha düşük kur veriyor.",
+      "exampleUz": "Aeroportdagi valyuta ayirboshlash shoxobchalari shahar markaziga qaraganda pastroq kurs beradi.",
+      "exampleRu": "Обменные пункты в аэропорту предлагают менее выгодный курс, чем в центре города.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_011",
+      "lemma": "bozdurmak",
+      "pos": "fiil",
+      "uz": "pul maydalamoq / valyuta almashtirmoq",
+      "ru": "разменивать, обменивать деньги",
+      "exampleTr": "Affedersiniz, elinizde bozuk varsa şu iki yüz lirayı bozdurabilir miyim?",
+      "exampleUz": "Kechirasiz, mayda pulingiz bo‘lsa, mana bu ikki yuz lirani maydalab bera olasizmi?",
+      "exampleRu": "Простите, если у вас есть мелочь, можно разменять эти двести лир?",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_012",
+      "lemma": "komisyon",
+      "pos": "isim",
+      "uz": "komissiya / xizmat haqi",
+      "ru": "комиссия (банковский сбор)",
+      "exampleTr": "Bu banka yurt içi para transferleri için hiç komisyon almıyor.",
+      "exampleUz": "Bu bank mamlakat ichidagi pul o‘tkazmalari uchun hech qanday komissiya olmaydi.",
+      "exampleRu": "Этот банк совсем не берёт комиссию за денежные переводы внутри страны.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_013",
+      "lemma": "dekont",
+      "pos": "isim",
+      "uz": "to‘lov kvitansiyasi / bank cheki",
+      "ru": "банковская квитанция, выписка об оплате",
+      "exampleTr": "Kira ödemesinin dekontunu PDF olarak indirip ev sahibime gönderdim.",
+      "exampleUz": "Ijara to‘lovining bank chekini PDF shaklida yuklab olib, uy egasiga yubordim.",
+      "exampleRu": "Я скачал квитанцию об оплате аренды в формате PDF и отправил её хозяину.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_014",
+      "lemma": "makbuz",
+      "pos": "isim",
+      "uz": "kvitansiya / tilxat",
+      "ru": "квитанция, расписка",
+      "exampleTr": "Gişedeki görevli ödeme işlemini tamamladı ve bana imzalı makbuzu verdi.",
+      "exampleUz": "Kassadagi xodim to‘lov jarayonini yakunladi va menga imzolangan kvitansiyani berdi.",
+      "exampleRu": "Сотрудник в окошке завершил оплату и выдал мне подписанную квитанцию.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_015",
+      "lemma": "kargo",
+      "pos": "isim",
+      "uz": "kargo / pochta jo‘natmasi",
+      "ru": "посылка, служба доставки",
+      "exampleTr": "İnternetten sipariş ettiğim kitaplar iki gün içinde kargoyla geldi.",
+      "exampleUz": "Internetdan buyurtma qilgan kitoblarim ikki kun ichida kargo orqali yetib keldi.",
+      "exampleRu": "Книги, которые я заказал в интернете, пришли службой доставки за два дня.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_016",
+      "lemma": "koli",
+      "pos": "isim",
+      "uz": "katta quti / posilka",
+      "ru": "коробка, крупная посылка",
+      "exampleTr": "Kışlık kıyafetlerimi büyük bir koliye koyup PTT'den memlekete yolladım.",
+      "exampleUz": "Qishki kiyimlarimni katta qutiga solib, PTT orqali yurtga jo‘natdim.",
+      "exampleRu": "Я сложил зимнюю одежду в большую коробку и отправил её домой через почту PTT.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_017",
+      "lemma": "paket",
+      "pos": "isim",
+      "uz": "o‘ram / paket / jo‘natma",
+      "ru": "пакет, упаковка, свёрток",
+      "exampleTr": "Bu küçük paketi Ankara'ya göndermek istiyorum, ücreti ne kadar tutar?",
+      "exampleUz": "Bu kichik paketni Anqaraga yubormoqchiman, xizmat haqi qancha bo‘ladi?",
+      "exampleRu": "Я хочу отправить этот небольшой пакет в Анкару, сколько это будет стоить?",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_018",
+      "lemma": "zarf",
+      "pos": "isim",
+      "uz": "konvert",
+      "ru": "конверт",
+      "exampleTr": "Resmi belgeleri sağlam bir zarfın içine koyup ağzını sıkıca kapattım.",
+      "exampleUz": "Rasmiy hujjatlarni mustahkam konvert ichiga solib, og‘zini mahkam yopdim.",
+      "exampleRu": "Я положил официальные документы в плотный конверт и крепко заклеил его.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_019",
+      "lemma": "pul",
+      "pos": "isim",
+      "uz": "pochta markasi",
+      "ru": "почтовая марка",
+      "exampleTr": "Kartpostalı yurt dışına yollamak için postaneden iki adet pul aldım.",
+      "exampleUz": "Otkritkani xorijga jo‘natish uchun pochtaxonadan ikki dona marka sotib oldim.",
+      "exampleRu": "Чтобы отправить открытку за границу, я купил на почте две марки.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_020",
+      "lemma": "kurye",
+      "pos": "isim",
+      "uz": "kuryer / yetkazib beruvchi",
+      "ru": "курьер",
+      "exampleTr": "Kurye binanın önüne gelmeden beş dakika önce beni telefonla aradı.",
+      "exampleUz": "Kuryer bino oldiga kelishidan besh daqiqa oldin menga telefon qildi.",
+      "exampleRu": "Курьер позвонил мне за пять минут до того, как подъехал к дому.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_021",
+      "lemma": "teslim etmek",
+      "pos": "fiil",
+      "uz": "topshirmoq / yetkazib bermoq",
+      "ru": "вручать, передавать, доставлять",
+      "exampleTr": "Kargo görevlisi kimliğime baktıktan sonra paketi bana bizzat teslim etti.",
+      "exampleUz": "Kargo xodimi shaxsiy guvohnomamni tekshirgach, paketni shaxsan o‘zimga topshirdi.",
+      "exampleRu": "Сотрудник доставки проверил моё удостоверение и лично вручил мне посылку.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_022",
+      "lemma": "teslim almak",
+      "pos": "fiil",
+      "uz": "qabul qilib olmoq",
+      "ru": "получать (посылку, груз)",
+      "exampleTr": "Evde olmadığım için paketimi akşam işten sonra şubeden teslim aldım.",
+      "exampleUz": "Uyda bo‘lmaganim uchun paketimni kechqurun ishdan keyin filialdan borib oldim.",
+      "exampleRu": "Так как меня не было дома, я забрал посылку из отделения вечером после работы.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_023",
+      "lemma": "takip numarası",
+      "pos": "tamlama",
+      "uz": "kuzatuv raqami (trek-kod)",
+      "ru": "трек-номер, номер отслеживания",
+      "exampleTr": "Bu takip numarasıyla kargonun hangi şehirde olduğunu internetten görebilirsiniz.",
+      "exampleUz": "Ushbu kuzatuv raqami orqali kargo qaysi shaharda ekanini internetdan ko‘rishingiz mumkin.",
+      "exampleRu": "По этому трек-номеру вы можете посмотреть в интернете, в каком городе сейчас посылка.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_024",
+      "lemma": "gönderici",
+      "pos": "isim",
+      "uz": "jo‘natuvchi",
+      "ru": "отправитель",
+      "exampleTr": "Zarfın sol üst köşesine gönderici adını ve adresini açıkça yazın.",
+      "exampleUz": "Konvertning yuqori chap burchagiga jo‘natuvchining ismi va manzilini aniq yozing.",
+      "exampleRu": "В верхнем левом углу конверта разборчиво напишите имя и адрес отправителя.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_025",
+      "lemma": "alıcı",
+      "pos": "isim",
+      "uz": "qabul qiluvchi",
+      "ru": "получатель",
+      "exampleTr": "Kargo formunda alıcı telefon numarasının doğru yazılması çok önemlidir.",
+      "exampleUz": "Kargo blankida qabul qiluvchining telefon raqami to‘g‘ri yozilishi juda muhim.",
+      "exampleRu": "В бланке доставки очень важно правильно указать номер телефона получателя.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_026",
+      "lemma": "fatura",
+      "pos": "isim",
+      "uz": "to‘lov hisobi / faktura",
+      "ru": "счёт (за коммунальные услуги), квитанция",
+      "exampleTr": "Her ayın on beşinde elektrik ve su faturalarını banka uygulamasından ödüyorum.",
+      "exampleUz": "Har oyning o‘n beshinchi sanasida elektr va suv to‘lovlarini bank ilovasidan to‘layman.",
+      "exampleRu": "Пятнадцатого числа каждого месяца я оплачиваю счета за свет и воду через банковское приложение.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_027",
+      "lemma": "elektrik",
+      "pos": "isim",
+      "uz": "elektr energiyasi / tok",
+      "ru": "электричество",
+      "exampleTr": "Bu ay evde daha fazla klima çalıştırdığımız için elektrik faturası yüksek geldi.",
+      "exampleUz": "Bu oy uyda konditsionerni ko‘proq ishlatganimiz uchun elektr to‘lovi baland chiqdi.",
+      "exampleRu": "В этом месяце мы чаще включали кондиционер, поэтому счёт за электричество пришёл большой.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_028",
+      "lemma": "doğal gaz",
+      "pos": "tamlama",
+      "uz": "tabiiy gaz",
+      "ru": "природный газ",
+      "exampleTr": "Yeni daireye taşınınca ilk iş olarak doğal gaz aboneliğini üzerime aldım.",
+      "exampleUz": "Yangi kvartiraga ko‘chib o‘tgach, birinchi ish sifatida tabiiy gaz abonentligini o‘z nomimga o‘tkazdim.",
+      "exampleRu": "Переехав в новую квартиру, я первым делом переоформил договор на газ на своё имя.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_029",
+      "lemma": "abonelik",
+      "pos": "isim",
+      "uz": "abonentlik / obuna",
+      "ru": "абонентский договор, подписка",
+      "exampleTr": "Evden ayrılmadan önce internet aboneliğini iptal etmek için dilekçe verdim.",
+      "exampleUz": "Uydan chiqib ketishdan oldin internet abonentligini bekor qilish uchun ariza topshirdim.",
+      "exampleRu": "Перед выездом из квартиры я подал заявление на расторжение интернет-договора.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_13_030",
+      "lemma": "sayaç",
+      "pos": "isim",
+      "uz": "hisoblagich (schyotchik)",
+      "ru": "счётчик (воды, света, газа)",
+      "exampleTr": "Görevli her ayın başında kapının yanındaki su sayacını okuyup fiş bırakıyor.",
+      "exampleUz": "Xodim har oy boshida eshik yonidagi suv hisoblagichini ko‘rib, kvitansiya qoldirib ketadi.",
+      "exampleRu": "В начале каждого месяца контролёр снимает показания счётчика воды у двери и оставляет квитанцию.",
+      "topic": "Bank, pochta, kargo va kommunal xizmatlar",
+      "cefrLevel": "A2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a2_13_1",
+      "front": "Gişe",
+      "ipa": "[gi-ŞE]",
+      "partOfSpeech": "isim",
+      "backUz": "Kassa darchasi / xizmat oynasi",
+      "backRu": "Окошко кассы, стойка обслуживания",
+      "example": "Sıra numaram yanınca hemen iki numaralı gişeye geçtim.",
+      "exampleUz": "Navbat raqamim yonishi bilan darhol ikkinchi darchaga o‘tdim.",
+      "exampleRu": "Как только загорелся мой номер, я сразу подошёл ко второму окошку."
+    },
+    {
+      "id": "fc_tr_a2_13_2",
+      "front": "Bakiye",
+      "ipa": "[ba-ki-YE]",
+      "partOfSpeech": "isim",
+      "backUz": "Balans / hisobdagi qoldiq",
+      "backRu": "Баланс, остаток на счёте",
+      "example": "Ödemeden sonra uygulamadan güncel bakiyemi kontrol ettim.",
+      "exampleUz": "To‘lovdan keyin ilovadan joriy balansimni tekshirdim.",
+      "exampleRu": "После оплаты я проверил текущий баланс в приложении."
+    },
+    {
+      "id": "fc_tr_a2_13_3",
+      "front": "Bozdurmak",
+      "ipa": "[boz-dur-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Pul maydalamoq / valyuta almashtirmoq",
+      "backRu": "Разменивать купюру, обменивать валюту",
+      "example": "Affedersiniz, şu iki yüz lirayı bozdurabilir miyim?",
+      "exampleUz": "Kechirasiz, mana bu ikki yuz lirani maydalab bera olasizmi?",
+      "exampleRu": "Простите, могу я разменять эти двести лир?"
+    },
+    {
+      "id": "fc_tr_a2_13_4",
+      "front": "Dekont",
+      "ipa": "[de-KONT]",
+      "partOfSpeech": "isim",
+      "backUz": "Bank cheki / to‘lov kvitansiyasi",
+      "backRu": "Банковская выписка, квитанция об оплате",
+      "example": "Kira ödemesinin dekontunu ev sahibime hemen gönderdim.",
+      "exampleUz": "Ijara to‘lovining bank chekini uy egasiga darhol yubordim.",
+      "exampleRu": "Я сразу отправил хозяину квитанцию об оплате аренды."
+    },
+    {
+      "id": "fc_tr_a2_13_5",
+      "front": "Pul",
+      "ipa": "[pul]",
+      "partOfSpeech": "isim",
+      "backUz": "Pochta markasi («pul» emas!)",
+      "backRu": "Почтовая марка (не деньги!)",
+      "example": "Bu resmi zarf için postaneden iki adet pul aldım.",
+      "exampleUz": "Bu rasmiy konvert uchun pochtaxonadan ikki dona marka sotib oldim.",
+      "exampleRu": "Для этого официального конверта я купил на почте две марки."
+    },
+    {
+      "id": "fc_tr_a2_13_6",
+      "front": "Teslim almak",
+      "ipa": "[tes-LİM al-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Qabul qilib olmoq (posilkani)",
+      "backRu": "Получать, забирать (посылку)",
+      "example": "Kargomu işten sonra şubeden kimliğimle teslim aldım.",
+      "exampleUz": "Kargomni ishdan keyin filialdan guvohnomam bilan qabul qilib oldim.",
+      "exampleRu": "После работы я забрал посылку в отделении по удостоверению."
+    },
+    {
+      "id": "fc_tr_a2_13_7",
+      "front": "Takip numarası",
+      "ipa": "[ta-KİP nu-ma-ra-SI]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Kuzatuv raqami (trek-kod)",
+      "backRu": "Трек-номер, номер отслеживания",
+      "example": "Takip numarası sayesinde kolinin yerini kolayca öğrendim.",
+      "exampleUz": "Kuzatuv raqami tufayli posilkaning qayerdaligini osongina bildim.",
+      "exampleRu": "Благодаря трек-номеру я легко узнал, где находится посылка."
+    },
+    {
+      "id": "fc_tr_a2_13_8",
+      "front": "Sayaç",
+      "ipa": "[sa-YAÇ]",
+      "partOfSpeech": "isim",
+      "backUz": "Hisoblagich (suv, elektr, gaz)",
+      "backRu": "Счётчик (воды, света, газа)",
+      "example": "Görevli her ay kapının yanındaki doğal gaz sayacını okuyor.",
+      "exampleUz": "Xodim har oy eshik yonidagi tabiiy gaz hisoblagichini ko‘rib ketadi.",
+      "exampleRu": "Каждый месяц контролёр снимает показания газового счётчика у двери."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a2_13_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Gişe görevlisi: Hoş geldiniz! Kargo formunu doldurdunuz mu? Başka bir işleminiz var mı?",
+        "Müşteri: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Pochta xodimining savoliga kargo va kommunal to‘lov bo‘yicha eng tabiiy va muloyim javobni tanlang:",
+      "textRu": "Выберите наиболее естественный и вежливый ответ сотруднику почты по поводу посылки и оплаты счёта:",
+      "options": [
+        "Evet, gönderici ve alıcı bilgilerini yazdım. Ayrıca elektrik faturamı da ödeyip makbuz alabilir miyim?",
+        "Hayır, kargo formuna bakiye yazdım ve elektrik sayacını bozdurmak istiyorum.",
+        "Evet, bankamatikten iki pul çektim ve şimdi komisyon teslim edeceğim.",
+        "Hayır, kurye sıra numarası açmadı, ben de zarfın içine elektrik yatırdım."
+      ],
+      "correctIndex": 0,
+      "explanation": "Jo‘natuvchi/qabul qiluvchi ma’lumotlarini yozish, elektr to‘lovini to‘lash va kvitansiya so‘rash ham grammatik, ham mazmunan to‘liq mos.",
+      "explanationRu": "Указать данные отправителя/получателя и вежливо попросить оплатить счёт за свет с квитанцией — единственно логичный и грамматически верный ответ.",
+      "explanations": [
+        "To‘g‘ri! Ham kargo blanki tasdiqlangan, ham muloyim «alabilir miyim?» qolipi tabiiy ishlatilgan.",
+        "«sayacı bozdurmak» (hisoblagichni maydalash) va «forma bakiye yazmak» ma’nosiz.",
+        "Bankomatdan «pul» (marka) yechilmaydi, komissiya ham «teslim etmek» bilan ishlatilmaydi.",
+        "«zarfın içine elektrik yatırdım» mutlaqo mantiqsiz birikma."
+      ]
+    },
+    {
+      "id": "q_tr_a2_13_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Bank, pochta va kommunal xizmat atamalarini aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте термины банка, почты и коммунальных услуг с их переводом:",
+      "matchPairs": [
+        { "id": "p1", "left": "sıra numarası", "right": "navbat taloni / raqami" },
+        { "id": "p2", "left": "bakiye", "right": "hisobdagi qoldiq (balans)" },
+        { "id": "p3", "left": "gönderici", "right": "jo‘natuvchi" },
+        { "id": "p4", "left": "sayaç", "right": "hisoblagich (schyotchik)" }
+      ],
+      "explanation": "sıra numarası = navbat raqami, bakiye = balans, gönderici = jo‘natuvchi, sayaç = hisoblagich.",
+      "explanationRu": "sıra numarası — талончик очереди, bakiye — баланс, gönderici — отправитель, sayaç — счётчик."
+    },
+    {
+      "id": "q_tr_a2_13_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Kira ödemesinin dekontunu ev sahibine gönderdim ama önce yüz dolar bozdurdum» gapining aniq o‘zbekcha ma’nosi qaysi?",
+      "textRu": "Каков точный перевод фразы «Kira ödemesinin dekontunu ev sahibine gönderdim ama önce yüz dolar bozdurdum»?",
+      "options": [
+        "Uy egasiga pochta markasi yubordim, lekin oldin yuz dollar qarz oldim",
+        "Ijara to‘lovining bank chekini uy egasiga yubordim, lekin oldin yuz dollarni almashtirdim",
+        "Ijara qutisini kuryerga topshirdim, lekin oldin yuz dollar komissiya to‘ladim",
+        "Hisobraqamni yopish arizasini uy egasiga berdim, lekin oldin yuz dollar yechib oldim"
+      ],
+      "correctIndex": 1,
+      "explanation": "«dekont» = bank cheki/kvitansiyasi, «ev sahibine gönderdim» = uy egasiga yubordim, «yüz dolar bozdurdum» = yuz dollarni almashtirdim/maydaladim.",
+      "explanationRu": "«dekont» — банковская квитанция, «yüz dolar bozdurdum» — разменял/обменял сто долларов.",
+      "explanations": [
+        "Pochta markasi «pul», qarz olish esa «ödünç almak» bo‘ladi.",
+        "To‘g‘ri! Barcha moliyaviy atamalar («dekont», «bozdurmak») aniq tarjima qilingan.",
+        "Quti — «koli», komissiya — «komisyon»; asl gapda ular yo‘q.",
+        "Pul yechish «para çekmek» bo‘ladi, «bozdurmak» emas."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a2_13_reinf",
+    "skillDomain": "speaking",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Hisobga pul qo‘yishdan oldin navbat raqami oldim, to‘lovdan keyin esa kvitansiya so‘radim» gapining eng to‘g‘ri turkcha shakli qaysi?",
+    "textRu": "Закрепление: выберите верный турецкий перевод для «Перед тем как внести деньги на счёт, я взял талончик, а после оплаты попросил квитанцию»:",
+    "options": [
+      "Hesaba pul koymadan önce sıra numarası çektim, ödemeden sonra dekont bozdurdum.",
+      "Hesaba para yatırmadan önce sıra numarası aldım, ödemeden sonra makbuz istedim.",
+      "Hesaba para çekmeden önce gişe aldım, faturadan sonra sayaç istedim.",
+      "Hesaba para attıktan sonra takip numarası aldım, kargodan önce pul istedim."
+    ],
+    "correctIndex": 1,
+    "explanation": "«para yatırmak» (hisobga pul qo‘ymoq), «-madan önce» (oldin), «sıra numarası almak» (navbat raqami olmoq), «ödemeden sonra» (to‘lovdan keyin), «makbuz istemek» (kvitansiya so‘ramoq).",
+    "explanationRu": "«Hesaba para yatırmadan önce sıra numarası aldım, ödemeden sonra makbuz istedim» точно передаёт все термины и временные связки.",
+    "explanations": [
+      "«pul koymak», «sıra numarası çekmek» va «dekont bozdurmak» noto‘g‘ri birikmalar.",
+      "To‘g‘ri! Barcha bank fe’llari va payt bog‘lamalari to‘liq va tabiiy qo‘llangan.",
+      "«para çekmek» pul yechish degani (qo‘yish emas), «gişe almak» va «sayaç istemek» ham xato.",
+      "«para atmak» rasmiy emas, ma’no ham butunlay boshqa."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "pul",
+      "turkishMeaningUz": "pochta markasi (konvert va otkritka uchun)",
+      "turkishMeaningRu": "почтовая марка",
+      "uzbekLookalike": "pul",
+      "uzbekMeaning": "mablag‘, naqd pul (TR: para)",
+      "exampleTr": "Yurt dışına mektup yollamak için postaneden iki adet pul aldım."
+    },
+    {
+      "turkish": "bozdurmak",
+      "turkishMeaningUz": "yirik pulni maydalamoq / valyuta almashtirmoq",
+      "turkishMeaningRu": "разменять крупную купюру, обменять валюту",
+      "uzbekLookalike": "buzdirmoq",
+      "uzbekMeaning": "sindirmoq, ishdan chiqartirmoq (TR: bozmak / kırdırmak)",
+      "exampleTr": "Şu iki yüz lirayı gişede bozdurabilir miyim?"
+    }
+  ],
+  "coversAuditGaps": [
+    "Practical A2 service dialogues across banking, postal/cargo delivery (PTT), and utility bill payments",
+    "High-frequency Uzbek L1 false friends in finance and post (pul ≠ para; bozdurmak/bozuk para ≠ buzuq)",
+    "Polite service requests (-(y)abilir miyim?, -r mısınız?) combined with temporal connectors (-dan önce / -dan sonra / -dığı zaman)"
+  ],
+  "culturalNoteUz": "Turkiyada PTT (Posta ve Telgraf Teşkilatı) nafaqat xat va kargo, balki elektr, suv, tabiiy gaz to‘lovlari va pul o‘tkazmalarini ham qabul qiladi. Ijara yoki rasmiy to‘lovlardan so‘ng «dekont» (bank cheki) yoki «makbuz»ni saqlab qo‘yish juda muhim odatdir.",
+  "culturalNoteRu": "В Турции почта PTT обслуживает не только письма и посылки, но и коммунальные счета (свет, вода, газ) и денежные переводы. После оплаты аренды или счетов принято обязательно сохранять банковский «dekont» или кассовый «makbuz».",
+  "reviewStatus": "published"
+}

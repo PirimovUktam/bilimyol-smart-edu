@@ -1,0 +1,1605 @@
+{
+  "id": "lesson_tr_c2_16",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "C2",
+  "estimatedMinutes": 35,
+  "episodeTitle": "16-qism · Universitet ma’ruza zalida fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+  "title": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+  "titleRu": "Междисциплинарная научная терминология и система абстрактных понятий",
+  "summary": "Zamonaviy kompleks tizimlar va fanlararo tadqiqotlarning asosiy tushuncha apparati (`disiplinler arası etkileşim`, `çok disiplinli`, `disiplinler üstü`, `kavramsal eşleme`, `terminolojik tutarlılık/uyuşmazlık`, `belirme`, `öz örgütlenme`, `geri besleme döngüsü`, `doğrusal olmayan`, `eşik etkisi`, `faz geçişi`, `dinamik/kararsız denge`, `entropi`, `homeostaz`, `sinerji`), metodologik paradigmalar (`indirgemecilik` vs `bütüncülük` vs `işlevselcilik`, `analoji` vs `izomorfizm` vs `homoloji`, `determinizm` vs `olasılıkçılık`) hamda ekologiya va iqtisodiyot ko‘priklari (`dışsallık`, `bilgi asimetrisi`, `sistemik risk`, `döngüsel ekonomi`, `kavramsal göç`).",
+  "summaryRu": "Ключевой понятийный аппарат современных системных и междисциплинарных исследований (`disiplinler arası etkileşim`, `disiplinler üstü`, `kavramsal eşleme`, `belirme`, `öz örgütlenme`, `geri besleme döngüsü`, `doğrusal olmayan`, `eşik etkisi`, `faz geçişi`, `entropi`, `homeostaz`), методологические парадигмы (`indirgemecilik` vs `bütüncülük`, `analoji` vs `izomorfizm` vs `homoloji`, `determinizm` vs `olasılıkçılık`) и межотраслевые мосты (`dışsallık`, `bilgi asimetrisi`, `sistemik risk`, `kavramsal göç`).",
+  "canDoUz": "Tabiiy, ijtimoiy va aniq fanlar kesishmasidagi yuksak abstraksiyali turkcha ilmiy atamalarni (`belirme`, `indirgemecilik`, `izomorfizm`, `dışsallık`, `kavramsal göç`) kontekstda benuqson farqlay olaman; fanlararo seminar va maqolalarda öztürkçe hamda baynalmilal terminlarni izchil uslubda qo‘llay olaman.",
+  "canDoRu": "Способен безошибочно различать высокоабстрактные междисциплинарные термины турецкого научного языка (`belirme`, `indirgemecilik`, `izomorfizm`, `dışsallık`, `kavramsal göç`) и последовательно сочетать исконно турецкие и интернациональные термины в семинарах и статьях.",
+  "sceneVisualId": "scene_university_lecture",
+  "sceneVisualAltUz": "Universitet ma’ruza zalida kompleks tizimlar professori, fizik, xulq-atvor iqtisodchisi va fan faylasufi fanlararo ilmiy atamalar tizimini muhokama qilmoqda.",
+  "sceneVisualAltRu": "В университетской лекционной аудитории профессор теории сложных систем, физик, поведенческий экономист и философ науки обсуждают междисциплинарную терминологию.",
+  "hookUz": "Tasavvur qiling: bir stolda fizik, biolog, iqtisodchi va faylasuf o‘tirib «muvozanat», «entropiya», «tizim» va «tashqi ta’sir» haqida bahslashmoqda — hamma bir xil so‘zni aytayotgandek, lekin har biri boshqa `soyutlama düzeyi` va boshqa ma’noni nazarda tutmoqda! Fanlararo muloqotda `terminolojik uyuşmazlık` tuzog‘iga tushmasdan, `belirme` (emerjentlik), `öz örgütlenme`, `indirgemecilik`, `izomorfizm` va `dışsallık` kabi C2 mavhum tushunchalarini zargarona qo‘llashni universitet ma’ruza zalidagi jonli bahs orqali egallaymiz.",
+  "hookRu": "Представьте за одним столом физика, биолога, экономиста и философа, обсуждающих равновесие, энтропию и внешние эффекты: слова звучат одинаково, но за ними стоят разные уровни абстракции (`soyutlama düzeyi`) и смыслы! В живой университетской дискуссии разберём междисциплинарный терминологический аппарат уровня C2 — от `belirme` и `öz örgütlenme` до `indirgemecilik`, `izomorfizm` и `dışsallık`.",
+  "dialogueAudioId": "audio_tr_c2_16",
+  "dialogueLines": [
+    {
+      "speaker": "Prof. Dr. İlknur",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Değerli meslektaşlarım, karmaşık sistemler ortak seminerimize hoş geldiniz. Bu dönem masamızda çok disiplinli bir yan yana gelişten öte, gerçek bir disiplinler arası etkileşim ve hatta mümkünse disiplinler üstü bir ortak dil kurma hedefi var. Ne var ki geçen haftaki çalıştayda daha ilk on dakikada ciddi bir terminolojik uyuşmazlık yaşadık.",
+      "uz": "Hurmatli hamkasblarim, murakkab tizimlar qo‘shma seminarimizga xush kelibsiz. Bu semestrda oldimizda shunchaki ko‘p fanli yonma-yon turishdan ko‘ra, haqiqiy fanlararo o‘zaro ta’sir va hatto imkon bo‘lsa fanlarusti umumiy til yaratish maqsadi turibdi. Biroq o‘tgan haftadagi ustaxonada dastlabki o‘n daqiqadayoq jiddiy terminologik nomuvofiqlikka duch keldik.",
+      "ru": "Уважаемые коллеги, добро пожаловать на наш совместный семинар по сложным системам. В этом семестре наша цель — не просто мультидисциплинарное соседство, а подлинное междисциплинарное взаимодействие и, по возможности, трансдисциплинарный общий язык. Однако на прошлой неделе мы уже на десятой минуте столкнулись с серьёзным терминологическим расхождением."
+    },
+    {
+      "speaker": "Doç. Dr. Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haklısınız İlknur Hocam; işin doğrusu, iktisatçı arkadaşlarımız «entropi» ve «faz geçişi» dediğinde fizikçi refleksiyle bir an termometreme sarılacak gibi oldum! Şaka bir yana, fizikteki sıkı matematiksel model ve sınır koşulu kavramları sosyal bilimlere aktarılırken soyutlama düzeyi değişiyor; açık bir kavramsal eşleme yapılmazsa terminolojik tutarlılık bütünüyle dağılıyor.",
+      "uz": "Haqsiz, İlknur ustoz; rosti, iqtisodchi do‘stlarimiz `entropi` va `faz geçişi` deganlarida fizik refleksi bilan bir lahza termometrimga yopishib olgudek bo‘ldim! Hazil bir chetda, fizikadagi qat’iy matematik model va chegaraviy shart tushunchalari ijtimoiy fanlarga ko‘chirilganda abstraksiya darajasi o‘zgaradi; aniq konseptual moslashtirish qilinmasa, terminologik izchillik butunlay tarqalib ketadi.",
+      "ru": "Вы правы, Илькнур-ходжа; признаться, когда коллеги-экономисты заговорили об энтропии и фазовом переходе, я рефлекторно чуть не потянулся за термометром! Шутки в сторону, при переносе строгих физических математических моделей и граничных условий в социальные науки меняется уровень абстракции, и без чёткого концептуального сопоставления терминологическая согласованность рушится."
+    },
+    {
+      "speaker": "Dr. Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Hakan Bey'in termometresini şimdilik cebinde tutmasını rica ederek itiraz edeyim: Kavramsal göç her zaman gevşek bir metafor değildir. Finans piyasalarındaki panik satışlarında bir eşik etkisi aşıldığında ortaya çıkan çöküş, olumlu geri besleme döngüsünün tetiklediği doğrusal olmayan bir sistemik risktir; üstelik, bu süreçte klasik dengeden kararsız dengeye ve ani bir faz geçişine tanık oluyoruz.",
+      "uz": "Hakan beydan termometrini hozircha cho‘ntagida saqlashini iltimos qilgan holda e’tiroz bildiray: tushunchalar ko‘chishi har doim ham bo‘sh metafora emas. Moliya bozorlaridagi vahimali sotuvlarda ostona effekti oshib ketganda yuz beradigan qulash — musbat qayta aloqa halqasi qo‘zg‘atadigan nochiziqli tizimli xatardir; boz ustiga, bu jarayonda klassik muvozanatdan beqaror muvozanatga va keskin faza o‘tishiga guvoh bo‘lamiz.",
+      "ru": "Попрошу Хакан-бея пока придержать термометр и возражу: миграция понятий — далеко не всегда расплывчатая метафора. Обвал при панических продажах на финансовых рынках после преодоления порогового эффекта — это нелинейный системный риск, запускаемый петлёй положительной обратной связи, где налицо переход к неустойчивому равновесию и резкий фазовый переход."
+    },
+    {
+      "speaker": "Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "İşte bilim felsefesinin tam da burada devreye girmesi gerekiyor. Çünkü yüzeysel analoji ile yapısal izomorfizm arasındaki çizgi hayati. İki farklı alandaki alt sistemler aynı matematiksel ilişki biçimini paylaşıyorsa ortada güçlü bir izomorfizm vardır; buna karşılık biyolojideki homoloji ortak evrimsel kökene dayanır. Bu ayrımı kurmadan yapılan her aktarım, kuramsal modeli süslü bir benzetmeye indirger.",
+      "uz": "Aynan shu yerda fan falsafasi ishga tushishi zarur, chunki yuzaki analogiya bilan tuzilmaviy izomorfizm o‘rtasidagi chegara hayotiy ahamiyatga ega. Ikki turli sohadagi quyi tizimlar bir xil matematik munosabat shaklini baham ko‘rsa, bu kuchli izomorfizmdir; bunga qarshi biologiyadagi gomologiya umumiy evolyutsion kelib chiqishga tayanadi. Bu chegarani qo‘ymasdan qilingan har bir ko‘chirish nazariy modelni bezakdor o‘xshatishga tushirib qo‘yadi.",
+      "ru": "Именно здесь и должна включаться философия науки, ведь граница между поверхностной аналогией и структурным изоморфизмом принципиальна. Если подсистемы из разных областей разделяют одну и ту же математическую структуру отношений, перед нами строгий изоморфизм; в биологии же гомология опирается на общее эволюционное происхождение. Без этого различения любой перенос сводит теоретическую модель к красивому сравнению."
+    },
+    {
+      "speaker": "Prof. Dr. İlknur",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Mert çok yerinde bir ayrım yaptı. Özellikle karmaşıklık kuramı ve sistem kuramı söz konusu olduğunda iki temel kavramı Türkçe karşılıklarıyla iyice yerleştirmemiz lazım: «belirme» ve «öz örgütlenme». Tekil bir karıncada bulunmayan koloni zekâsının bütünleşik sistem düzeyinde ansızın doğması tam bir belirme örneğidir; üstelik, bu düzen tepeden inme hiyerarşik bir yapı olmadan, yerel etkileşimlerle kendiliğinden oluşur.",
+      "uz": "Mert juda o‘rinli farqni ko‘rsatdi. Ayniqsa murakkablik nazariyasi va tizimlar nazariyasi haqida gap ketganda ikki tayanch tushunchani turkcha muqobillari bilan puxta o‘rnashtirishimiz kerak: `belirme` (emerjentlik) va `öz örgütlenme` (o‘z-o‘zini tashkil etish). Yakka chumolida bo‘lmagan koloniya zakovatining integratsiyalashgan tizim darajasida to‘satdan yuzaga chiqishi ayni emerjentlik namunasidir; boz ustiga bu tartib yuqoridan tushirilgan iyerarxik tuzilmasiz, mahalliy o‘zaro ta’sirlar orqali o‘z-o‘zidan shakllanadi.",
+      "ru": "Мерт провёл очень точное разграничение. Особенно в теории сложности и теории систем важно закрепить два базовых понятия в их турецкой форме: `belirme` (эмерджентность) и `öz örgütlenme` (самоорганизация). Возникновение коллективного интеллекта колонии на уровне интегрированной системы, отсутствующего у отдельного муравья, — классический пример эмерджентности без иерархического управления сверху."
+    },
+    {
+      "speaker": "Doç. Dr. Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Aynı durum kaos kuramındaki başlangıç koşulu duyarlılığı için de geçerli. Klasik determinizm, başlangıç durumunu bilirsek geleceği kesin öngörebileceğimizi varsayıyordu; ne var ki karmaşık ağ topolojisi içinde çoklu nedensellik ve stokastik süreçler devreye girdiğinde determinizmin yerini olasılıkçılık alıyor. Üstelik pek çok gerçek ağ ölçek bağımsız ve fraktal yapı sergilediği için geleneksel parametrik varsayımlar çöküyor.",
+      "uz": "Xuddi shu holat xaos nazariyasidagi boshlang‘ich shart sezgirligiga ham taalluqli. Klassik determinizm boshlang‘ich holatni bilsak, kelajakni aniq bashorat qila olamiz deb faraz qilardi; biroq murakkab tarmoq topologiyasi ichida ko‘p omilli sababiylik va stoxastik jarayonlar ishga tushganda determinizm o‘rnini ehtimoliy yondashuv (`olasılıkçılık`) egallaydi. Boz ustiga, ko‘plab real tarmoqlar masshtabdan mustaqil va fraktal tuzilma namoyon qilgani uchun an’anaviy parametrik farazlar ishlamay qoladi.",
+      "ru": "То же касается чувствительности к начальным условиям в теории хаоса. Классический детерминизм полагал, что знание исходного состояния гарантирует точный прогноз; однако в сложной сетевой топологии, где действуют множественная причинность и стохастические процессы, детерминизм уступает место вероятностному подходу. Тем более что многие реальные сети безмасштабны и имеют фрактальную структуру, что разрушает классические параметрические допущения."
+    },
+    {
+      "speaker": "Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Tam da bu yüzden yirminci yüzyılın katı indirgemecilik tutumu ciddi biçimde sarsıldı. Her olguyu en alt parçasına bölerek açıklayacağını sanan indirgemecilik, bütünün parçaların basit toplamını aştığı sinerji ve belirme anlarında körleşiyor. Öte yandan bütüncülük de somut mekanizmaları ihmal edip muğlak genellemelere saparsa açıklayıcılığını yitirir; bu ikisi arasında işlevselcilik ve çok katmanlı modelleme dengeli bir orta yol açıyor.",
+      "uz": "Aynan shuning uchun XX asrning qat’iy reduksionizm mavqeyi jiddiy larzaga keldi. Har bir hodisani eng quyi qismiga bo‘lib tushuntiraman deb o‘ylaydigan reduksionizm, yaxlitlik qismlarning oddiy yig‘indisidan ustun keladigan sinerjiya va emerjentlik nuqtalarida ko‘r bo‘lib qoladi. Boshqa tomondan, xolizm ham aniq mexanizmlarni chetga surib noaniq umumlashtirishlarga berilsa, tushuntirish kuchini yo‘qotadi; bu ikkisi orasida funksionalizm va ko‘p qatlamli modellashtirish muvozanatli o‘rta yo‘l ochadi.",
+      "ru": "Именно поэтому жёсткий редукционизм двадцатого века оказался серьёзно поколеблен. Пытаясь объяснить любое явление разложением на мельчайшие части, он слепнет в точках синергии и эмерджентности. С другой стороны, и холизм теряет объяснительную силу, если игнорирует конкретные механизмы; сбалансированный путь между ними открывают функционализм и многоуровневое моделирование."
+    },
+    {
+      "speaker": "Dr. Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bunun en çarpıcı sahası ekoloji ile iktisadın kesişimi, bence. Geleneksel piyasa kuramı, üretim sırasında doğaya yüklenen kirliliği bir dışsallık olarak hesabın dışında tutuyordu. Oysa ekosistem hizmeti ve taşıma kapasitesi kavramlarını modele dâhil ettiğinizde, kaynak tüketiminin olumsuz geri besleme sınırlarını zorladığı ve döngüsel ekonomi yaklaşımının bir tercih değil, dayanıklılık kapasitesi için zorunluluk olduğu apaçık görülüyor.",
+      "uz": "Buning eng yorqin maydoni, menimcha, ekologiya bilan iqtisodiyot tutashgan nuqtadir. An’anaviy bozor nazariyasi ishlab chiqarish jarayonida tabiatga yuklanadigan ifloslanishni `dışsallık` (eksternaliya) sifatida hisobdan tashqarida qoldirardi. Holbuki ekotizim xizmati va sig‘im chegarasi tushunchalarini modelga kiritganingizda, resurs iste’moli manfiy qayta aloqa chegaralarini zo‘riqtirayotgani va aylanma iqtisodiyot yondashuvi shunchaki tanlov emas, barqarorlik salohiyati uchun zarurat ekani ravshan ko‘rinadi.",
+      "ru": "Самое яркое поле для этого, на мой взгляд, — стык экологии и экономики. Традиционная рыночная теория выносила загрязнение природы за скобки как экстерналию (`dışsallık`). Но стоит включить в модель экосистемные услуги и экологическую ёмкость среды, как становится ясно: циркулярная экономика — не прихоть, а условие устойчивости системы."
+    },
+    {
+      "speaker": "Prof. Dr. İlknur",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Üstelik bu kesişim yalnızca ekolojiyle sınırlı değil; davranışsal iktisat, nöroekonomi ve oyun kuramı da insan kararlarını rasyonel bir makine gibi gören klasik soyutlamayı dönüştürdü. Örneğin taraflar arasında bilgi asimetrisi yüksekse ve kurumlar süreci sıfır toplamlı oyun gibi kurguluyorsa yüksek bağlantısallık bile sinerji üretmiyor, tersine sistemik kırılganlığı büyütüyor.",
+      "uz": "Boz ustiga, bu kesishuv faqat ekologiya bilan cheklanmaydi; xulq-atvor iqtisodiyoti, neyroiqtisodiyot va o‘yinlar nazariyasi ham inson qarorlarini ratsional mashina deb ko‘radigan klassik mavhumlashtirishni o‘zgartirdi. Masalan, taraflar o‘rtasida axborot asimmetriyasi yuqori bo‘lsa va muassasalar jarayonni nol yig‘indili o‘yin sifatida qursa, yuqori o‘zaro bog‘langanlik ham sinerjiya bermaydi, aksincha tizimli mo‘rtlikni kuchaytiradi.",
+      "ru": "Причём это пересечение не ограничивается экологией: поведенческая экономика, нейроэкономика и теория игр пересмотрели классическую абстракцию абсолютно рационального человека. Например, при высокой асимметрии информации и построении процесса как игры с нулевой суммой даже высокая сетевая связность порождает не синергию, а системную хрупкость."
+    },
+    {
+      "speaker": "Doç. Dr. Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Biyoloji cephesinden bakınca da büyüleyici bir simetri var: Canlı organizmalar iç istikrarlarını homeostaz ve dinamik denge yoluyla korurken uzun vadede evrimsel dinamik ve seçilim baskısı altında uyarlanma gösteriyor. Hatta epigenetik bulguları, sabit görünen genotip ile gözlemlenen fenotip arasındaki ilişkinin tek yönlü bir nedensel zincir olmadığını, çevreyle etkileşimli çok katmanlı bir süreç olduğunu kanıtladı.",
+      "uz": "Biologiya jabhasidan qaralganda ham hayratlanarli simmetriya bor: tirik organizmlar ichki barqarorligini gomeostaz va dinamik muvozanat orqali saqlagani holda, uzoq muddatda evolyutsion dinamika va tanlanish bosimi ostida moslashish namoyon qiladi. Hatto epigenetika kashfiyotlari o‘zgarmasdek ko‘ringan genotip bilan kuzatiladigan fenotip o‘rtasidagi aloqa bir tomonlama sabab-oqibat zanjiri emas, balki muhit bilan o‘zaro ta’sirlashuvchi ko‘p qatlamli jarayon ekanini isbotladi.",
+      "ru": "Со стороны биологии видна не менее впечатляющая симметрия: организмы поддерживают внутреннюю стабильность через гомеостаз и динамическое равновесие, адаптируясь под давлением отбора. А открытия эпигенетики доказали, что связь между генотипом и фенотипом — не линейная причинная цепочка, а многослойное взаимодействие со средой."
+    },
+    {
+      "speaker": "Dr. Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Mühendislerin doğadaki bu uyarlanma çözümlerini tasarıma taşıyan biyomimikri yaklaşımı da harika bir köprü kuruyor. Öte yandan antropoloji bize insan toplumlarının salt biyolojik değil, aynı zamanda yoğun bir sembolik sistem olduğunu hatırlatıyor; bu yüzden parametrik olmayan yöntemlerle nitel tipoloji ve taksonomi araçlarını birleştirmek şart.",
+      "uz": "Muhandislarning tabiatdagi ushbu moslashish yechimlarini dizaynga ko‘chiruvchi biomimikriya yondashuvi ham ajoyib ko‘prik qurmoqda. Boshqa tomondan, antropologiya bizga inson jamiyatlari shunchaki biologik emas, ayni paytda zich ramziy tizim ekanini eslatadi; shu bois noparametrik usullar bilan sifat tipologiyasi va taksonomiya vositalarini birlashtirish shart.",
+      "ru": "Прекрасный мост строит и биомимикрия, переносящая природные адаптивные решения в инженерию. В то же время антропология напоминает, что человеческие общества — это ещё и плотная символическая система, поэтому необходимо сочетать непараметрические методы с качественной типологией и таксономией."
+    },
+    {
+      "speaker": "Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "O hâlde şu kuralı ortak sözlüğümüzün ilk maddesi yapalım: Bir terimi başka bir disipline taşırken onun bilimsel soyutlama düzeyini, hangi kavramsal modelde iş gördüğünü ve öztürkçe ile uluslararası karşılıkları arasındaki nüansı açıkça tanımlayacağız. Böylece ne fizikçi termometresine sarılacak ne de sosyal bilimci katı indirgemeciliğe teslim olacak!",
+      "uz": "Unday bo‘lsa ushbu qoidani umumiy lug‘atimizning birinchi moddasi qilib olaylik: bir atamani boshqa fanga ko‘chirar ekanmiz, uning ilmiy mavhumlashtirish darajasini, qaysi konseptual modelda ishlashini hamda öztürkçe va xalqaro muqobillari o‘rtasidagi nozik farqni ochiq belgilab beramiz. Shunda na fizik termometriga yopishadi, na ijtimoiy fan tadqiqotchisi qat’iy reduksionizmga taslim bo‘ladi!",
+      "ru": "Тогда закрепим это первым пунктом нашего общего глоссария: перенося термин в другую дисциплину, мы чётко фиксируем его уровень научной абстракции, концептуальную модель и нюансы между исконно турецким и интернациональным эквивалентами. Тогда ни физик не схватится за термометр, ни социолог не капитулирует перед жёстким редукционизмом!"
+    },
+    {
+      "speaker": "Prof. Dr. İlknur",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Mükemmel bir uzlaşı! Şimdi seminerin ikinci yarısında bu kavramsal haritamızı iklim, finans ve dijital ağ etkisi üzerinden ortak bir araştırma tasarımına dönüştürelim.",
+      "uz": "Ajoyib kelishuv! Endi seminarning ikkinchi yarmida ushbu konseptual xaritamizni iqlim, moliya va raqamli tarmoq effekti misolida qo‘shma tadqiqot dizayniga aylantiraylik.",
+      "ru": "Прекрасный консенсус! Во второй половине семинара превратим эту концептуальную карту в совместный исследовательский дизайн на материале климата, финансов и цифрового сетевого эффекта."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c2_16_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Universitet seminaridagi bahsda Doç. Dr. Hakanning e’tirozi, Dr. Defnening javobi va Mertning fan falsafasi nuqtayi nazaridan kiritgan chegarasi qaysi bandda eng aniq ifodalangan?",
+    "textRu": "В каком варианте наиболее точно переданы возражение доц. Хакана, ответ д-ра Дефне и философско-научное разграничение Мерта на университетском семинаре?",
+    "options": [
+      "Hakan fizik atamalar (`entropi`, `faz geçişi`) ijtimoiy fanlarga `kavramsal eşleme`siz ko‘chirilsa `terminolojik tutarlılık` buzilishidan xavotirlandi; Defne moliya inqirozida `eşik etkisi` va `olumlu geri besleme` chindan ham `doğrusal olmayan` dinamika ekanini isbotladi; Mert esa yuzaki `analoji` bilan qat’iy tuzilmaviy `izomorfizm` hamda biologik `homoloji`ni farqlash shartligini ta’kidladi",
+      "Hakan iqtisodchilarning fizik atamalardan foydalanishini mutlaqo taqiqlashni taklif qildi; Defne esa `kavramsal göç` faqat adabiy metafora ekanini tan oldi; Mert barcha fanlarni bitta `indirgemecilik` modeliga bo‘ysundirish zarurligini aytdi",
+      "Hakan `kaos kuramı` klassik `determinizm`ni yanada mustahkamlaganini ta’kidladi; Defne `dışsallık` tushunchasini bozor modelidan chiqarib tashlash tarafdori bo‘ldi; Mert esa `bütüncülük` har qanday mexanizm tahlilisiz yetarli ekanini himoya qildi",
+      "Hakan `belirme` va `öz örgütlenme` atamalarini faqat iyerarxik tizimlarga xos deb baholadi; Defne `döngüsel ekonomi`ning ekologiyaga aloqasi yo‘qligini aytdi; Mert esa `izomorfizm` va `homoloji`ni bir xil sinonim deb ta’rifladi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dialogning 2–4-replikalarida Hakan `kavramsal eşleme`siz ko‘chirish `terminolojik tutarlılık`ni buzishini aytadi; Defne moliya vahimasida `eşik etkisi`, `olumlu geri besleme` va `faz geçişi` real nochiziqli dinamika ekanini dalillaydi; Mert esa `analoji`, `izomorfizm` va `homoloji` chegarasini chizib beradi.",
+    "explanationRu": "В репликах 2–4 Хакан предупреждает о потере терминологической согласованности без сопоставления понятий; Дефне защищает реальную нелинейную природу финансовых обвалов (`eşik etkisi`, `olumlu geri besleme`); Мерт разводит `analoji`, `izomorfizm` и `homoloji`.",
+    "explanations": [
+      "To‘g‘ri! Uchala ma’ruzachining bahsdagi aniq ilmiy pozitsiyasi benuqson umumlashtirilgan.",
+      "Hakan hazil bilan ehtiyotkorlikka chaqirdi, mutlaq taqiq qo‘ymadi; Defne `kavramsal göç` shunchaki metafora emasligini himoya qildi; Mert esa qat’iy `indirgemecilik`ni tanqid qildi.",
+      "Hakan 6-replikada determinizm o‘rnini `olasılıkçılık` olayotganini aytdi; Defne `dışsallık`ni hisobga kiritish tarafdori bo‘ldi; Mert esa mexanizmsiz `bütüncülük` zaifligini uqtirdi.",
+      "`belirme` va `öz örgütlenme` haqida Prof. İlknur ularning iyerarxiyasiz yuzaga kelishini aytdi; Mert esa `izomorfizm` bilan `homoloji`ni keskin ajratdi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Fanlararo Integratsiya · 3 Pog‘ona",
+      "badgeRu": "Междисциплинарная интеграция · 3 уровня",
+      "title": "`çok disiplinli` → `disiplinler arası` → `disiplinler üstü`",
+      "titleRu": "`çok disiplinli` → `disiplinler arası` → `disiplinler üstü`",
+      "turkishText": "çok disiplinli (yan yana)  |  disiplinler arası etkileşim (yöntem ve kavram alışverişi)  |  disiplinler üstü (ortak üst çerçeve)",
+      "pronunciation": "[çok di-sip-lin-Lİ · di-sip-lin-LER a-ra-SI · di-sip-lin-LER üs-TÜ · kav-ram-SAL eş-le-me]",
+      "uzExplanation": "C2 ilmiy turkchada bu uch atama sinonim emas: 1) **`çok disiplinli`** (multidissiplinar) — turli fan vakillari bitta muammoga o‘z qobig‘idan turib yonma-yon qaraydi; 2) **`disiplinler arası etkileşim`** (interdissiplinar) — fanlar o‘zaro metod va tushuncha almashadi (`kavramsal eşleme`); 3) **`disiplinler üstü`** (transdissiplinar) — an’anaviy fan devorlarini yorib, yagona umumiy `kuramsal model` yaratadi. Bunda nazoratsiz `kavramsal göç` tufayli `terminolojik uyuşmazlık` chiqmasligi uchun `soyutlama düzeyi` aniq ko‘rsatilishi shart.",
+      "ruExplanation": "В научном турецком C2 эти три термина строго различаются: 1) **`çok disiplinli`** — параллельный взгляд из разных областей; 2) **`disiplinler arası etkileşim`** — обмен методами и понятиями (`kavramsal eşleme`); 3) **`disiplinler üstü`** — выход за границы дисциплин в единую метамодель. Чтобы `kavramsal göç` не вызвал `terminolojik uyuşmazlık`, фиксируют `soyutlama düzeyi`."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Mavhum Atama Yasalishi · -sel / -cilik / olmayan",
+      "badgeRu": "Словообразование научных терминов · -sel / -cilik / olmayan",
+      "title": "Turkcha ilmiy atama modullari va inkorli sifat tarkiblari",
+      "titleRu": "Модели научных терминов и отрицательные определительные конструкции",
+      "turkishText": "doğrusal olmayan · parametrik olmayan · ölçek bağımsız  |  indirgemecilik · bütüncülük · işlevselcilik · olasılıkçılık",
+      "pronunciation": "Inglizcha «non- / -free / -ism» → turkcha `... olmayan` · `... bağımsız` · `-cilik / -çılık`!",
+      "uzExplanation": "Zamonaviy turk fan tili yevropacha prefikslarni (`non-linear`, `non-parametric`, `scale-free`) ikki sof sintaktik qolip bilan yuksak aniqlikda beradi: • **`... olmayan`** sifatdoshli inkor tarkibi (`doğrusal olmayan` = nochiziqli, `parametrik olmayan` = noparametrik); • **`... bağımsız`** birikmasi (`ölçek bağımsız` = masshtabdan mustaqil). «-izm» falsafiy-metodologik oqimlari esa **`-cilik / -çılık / -culuk / -cülük`** (`indirgemecilik`, `bütüncülük`, `işlevselcilik`, `olasılıkçılık`) orqali sof öztürkçe shaklga keltiriladi (`determinizm` kabi xalqaro juftlar bilan yonma-yon).",
+      "ruExplanation": "Турецкая научная терминология передаёт западные префиксы `non-` и `-free` аналитически через **`... olmayan`** (`doğrusal olmayan`, `parametrik olmayan`) и **`... bağımsız`** (`ölçek bağımsız`), а научные «-измы» — через аффикс **`-cilik/-çılık`** (`indirgemecilik`, `bütüncülük`, `işlevselcilik`, `olasılıkçılık`), органично сосуществующий с интернациональными дублетами (`determinizm`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Kompleks Tizimlar Yadrosi",
+      "badgeRu": "Ядро теории сложных систем",
+      "title": "`belirme` · `öz örgütlenme` · `geri besleme döngüsü` · `eşik etkisi` · `faz geçişi`",
+      "titleRu": "`belirme` · `öz örgütlenme` · `geri besleme döngüsü` · `eşik etkisi` · `faz geçişi`",
+      "turkishText": "belirme (emerjans) · öz örgütlenme · olumlu/olumsuz geri besleme · dinamik/kararsız denge · entropi · homeostaz · sinerji",
+      "pronunciation": "[be-lir-ME · ÖZ ör-güt-len-me · ge-Rİ bes-le-me · e-ŞİK et-ki-si · ho-me-os-TAZ]",
+      "uzExplanation": "• **`belirme`** (emerjentlik): quyi elementlarning birortasida yo‘q xossaning `bütünleşik sistem` darajasida yuzaga chiqishi (`öz örgütlenme` orqali, markaziy `hiyerarşik yapı`siz). • **`geri besleme döngüsü`**: `olumlu geri besleme` (o‘zgarishni tezlashtirib `eşik etkisi` va `faz geçişi`ga olib boradi) vs `olumsuz geri besleme` (og‘ishni bostirib `homeostaz` va `dinamik denge`ni saqlaydi). • **`entropi`**: tizimdagi tartibsizlik yoki axborot noaniqligi o‘lchovi; **`sinerji`**: birgalikdagi natijaning alohida qismlar yig‘indisidan ortiqligi.",
+      "ruExplanation": "• **`belirme`** (эмерджентность) и **`öz örgütlenme`** (самоорганизация без иерархического центра). • **`geri besleme döngüsü`**: положительная (`olumlu`) усиливает отклонение до `eşik etkisi` и `faz geçişi`, отрицательная (`olumsuz`) поддерживает `homeostaz` и `dinamik denge`. • **`entropi`** — мера беспорядка/неопределённости; **`sinerji`** — сверхаддитивный эффект."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Strukturaviy Qiyos va Ijtimoiy-Ekologik Ko‘priklar",
+      "badgeRu": "Структурные сопоставления и социоэкологические мосты",
+      "title": "`analoji` vs `izomorfizm` vs `homoloji` · `dışsallık` · `bilgi asimetrisi` · `sistemik risk`",
+      "titleRu": "`analoji` vs `izomorfizm` vs `homoloji` · `dışsallık` · `bilgi asimetrisi` · `sistemik risk`",
+      "turkishText": "analoji ↔ izomorfizm ↔ homoloji  |  taksonomi ↔ tipoloji  |  dışsallık · bilgi asimetrisi · sıfır toplamlı oyun · sistemik risk · dayanıklılık kapasitesi",
+      "pronunciation": "[i-zo-mor-FİZM · ho-mo-lo-Jİ · tak-so-no-Mİ · dış-sal-LIK · sis-te-MİK risk]",
+      "uzExplanation": "• **O‘xshashlikning 3 ilmiy darajasi**: `analoji` (tashqi/funksional o‘xshashlik), `izomorfizm` (turli sohalardagi ikki tizimning aynan bir xil matematik tuzilma saqlashi), `homoloji` (umumiy evolyutsion kelib chiqishga asoslangan tuzilmaviy o‘xshashlik). • **Tasnif**: `taksonomi` (iyerarxik sinflash) vs `tipoloji` (umumiy tahliliy belgilarga ko‘ra tiplarga ajratish). • **Iqtisodiy-ekologik atamalar**: `dışsallık` (narxda aks etmagan tashqi ta’sir), `bilgi asimetrisi` (taraflarda axborot tengsizligi), `sıfır toplamlı oyun` (birning yutug‘i boshqaning zarari), `sistemik risk` (zanjirli qulash xavfi), `dayanıklılık kapasitesi` (rezilyentlik).",
+      "ruExplanation": "• **Три уровня сходства**: `analoji` (внешнее/функциональное сходство), `izomorfizm` (точное сохранение математической структуры), `homoloji` (общность происхождения). • **Классификация**: `taksonomi` (иерархическая) vs `tipoloji` (по аналитическим признакам). • **Эколого-экономические мосты**: `dışsallık` (экстерналия), `bilgi asimetrisi`, `sıfır toplamlı oyun`, `sistemik risk`, `dayanıklılık kapasitesi` (резильентность)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Öztürkçe Juftliklar va Boshqaruv",
+      "badgeRu": "Узбекский ↔ Турецкий · Дублеты и управление",
+      "title": "Öztürkçe–arabcha/baynalmilal juftliklar va kelishik intizomi",
+      "titleRu": "Исконно турецкие vs интернациональные дублеты и падежное управление",
+      "turkishText": "kuramsal / teorik · nedensellik / illiyet · uyarlanma / adaptasyon · bütüncülük / holizm  |  -e indirgemek · -e uyarlanmak · -le eşlemek",
+      "pronunciation": "Ilmiy maqolada bitta registr chizig‘ini tanlab `terminolojik tutarlılık` saqlang!",
+      "uzExplanation": "1) **Uslubiy juftliklar**: Zamonaviy turk fan tilida `kuram` (teori/nazariye), `nedensellik` (illiyet), `uyarlanma` (adaptasyon), `belirme` (emerjans), `indirgemecilik` (redüksiyonizm), `bütüncülük` (holizm) öztürkçe shakllari universitet maqolalarida ustuvordir; o‘zbek tilida esa xalqaro/arabcha shakllar (nazariya, adaptatsiya, reduksionizm) ko‘proq uchraydi. 2) **Fe’l boshqaruvi**: `indirgemek` va `uyarlanmak` jo‘nalish kelishigini (`-e`) oladi (`Karmaşık olguyu tek nedene indirgemek`, `Yeni çevreye uyarlanmak`), `eşlemek` esa `ile` bilan (`iki kavramı birbirine / birbiriyle eşlemek`).",
+      "ruExplanation": "1) В современном турецком академическом стиле предпочтительны исконные термины (`kuram`, `nedensellik`, `uyarlanma`, `belirme`, `indirgemecilik`, `bütüncülük`), тогда как в русском и узбекском чаще используются интернационализмы. 2) Глаголы `indirgemek` и `uyarlanmak` требуют дательного падежа (`-e`: `tek nedene indirgemek`, `yeni koşullara uyarlanmak`).",
+      "wrongUzbekTransfer": "Bu kurumsal modeli tek bir neden ile indirgemek sistemik riskten uyarlanmayı zorlaştırır. (❌)",
+      "naturalTurkish": "Bu kuramsal modeli tek bir nedene indirgemek, karmaşık sistemlerin değişen sınır koşullarına uyarlanmasını anlamayı güçleştirir."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Ilmiy Atama Tuzoqlari!",
+      "badgeRu": "Ложные друзья · Терминологические ловушки!",
+      "title": "`kuram` (nazariya) ≠ `kurum` (muassasa) · `belirme` (emerjentlik) · `dışsallık` (eksternaliya)!",
+      "titleRu": "`kuram` (теория) ≠ `kurum` (институт) · `belirme` (эмерджентность) · `dışsallık` (экстерналия)!",
+      "turkishText": "Sistem kuramı ve kuramsal model  |  Alt sistem düzeyinde belirme  |  Üretimde olumsuz dışsallık",
+      "pronunciation": "[ku-RAM = nazariya · ku-RUM = muassasa · be-lir-ME = emerjentlik · dış-sal-LIK = eksternaliya]",
+      "uzExplanation": "1) **`kuram` vs `kurum`**: Bitta harf farqi butun gap ma’nosini o‘zgartiradi! `kuram` / `kuramsal` = ilmiy nazariya / nazariy (`sistem kuramı`, `oyun kuramı`, `kuramsal model`), `kurum` / `kurumsal` esa = tashkilot, muassasa (`kamu kurumu`, `kurumsal yapı`). O‘zbek talabalar «nazariy model» o‘rniga tez-tez `*kurumsal model` deb xato qilib qo‘yadilar! 2) **`belirme`**: oddiy «ko‘rinish/belgi» emas, tizimlar nazariyasida aynan **emerjentlik** (`emergence`) atamasi. 3) **`dışsallık`**: «tashqi ko‘rinish» (`dış görünüş`) emas, iqtisodiyotda narxga kirmagan **tashqi ta’sir / eksternaliya**dir.",
+      "ruExplanation": "1) **`kuram / kuramsal`** — теория / теоретический, тогда как **`kurum / kurumsal`** — учреждение / институциональный (частая ошибка при переводе «теоретическая модель»!). 2) **`belirme`** в теории систем — не просто «появление», а строгий термин «эмерджентность». 3) **`dışsallık`** — экономический термин «экстерналия», а не «внешность» (`dış görünüş`).",
+      "wrongUzbekTransfer": "Kurumsal modelimiz dış görünüşünü inceleyerek entropiyi belirledi. (❌)",
+      "naturalTurkish": "Kuramsal modelimiz, üretim sürecindeki olumsuz dışsallıkları ve alt sistem düzeyindeki belirme dinamiklerini açıklıyor."
+    }
+  ],
+  "grammarLab": {
+    "title": "Ilmiy Abstraksiya So‘z Yasalishi Zanjiri: kur → kuram → kuramsal → kuramsallaş → kuramsallaştırma",
+    "titleRu": "Словообразовательная цепочка научной абстракции: kur → kuram → kuramsal → kuramsallaş → kuramsallaştırma",
+    "root": "kur",
+    "rootMeaningUz": "qurmoq, tuzmoq, asos solmoq",
+    "rootMeaningRu": "строить, учреждать, возводить",
+    "harmonyType": "2-way + ünsüz benzeşmesi (ş+t) + isim-fiil",
+    "chain": [
+      {
+        "suffix": "-am",
+        "surfaceForm": "kuram",
+        "triggerVowel": "u (kalın) → -am (öztürkçe ilmiy ot yasovchi)",
+        "ruleNoteUz": "`kur-` fe’lidan öztürkçe `-am` bilan «ilmiy nazariya» (`teori`) yasaladi (`-um` li `kurum` = «muassasa» bilan adashtirmang!).",
+        "ruleNoteRu": "От глагола `kur-` аффикс `-am` образует исконный термин «теория» (не путать с `kurum` — «институт»!).",
+        "meaningUz": "nazariya, ilmiy ta’limot",
+        "meaningRu": "теория"
+      },
+      {
+        "suffix": "-sal",
+        "surfaceForm": "kuramsal",
+        "triggerVowel": "a (kalın) → -sal (nisbiy sifat yasovchi)",
+        "ruleNoteUz": "Qalin `a` unlisidan keyin akademik sifat yasovchi **`-sal`** ulanadi: `kuramsal model` («nazariy model»).",
+        "ruleNoteRu": "После твёрдой `a` присоединяется научный суффикс прилагательного **`-sal`**: `kuramsal model` («теоретическая модель»).",
+        "meaningUz": "nazariy (teoretik)",
+        "meaningRu": "теоретический"
+      },
+      {
+        "suffix": "-laş",
+        "surfaceForm": "kuramsallaş",
+        "triggerVowel": "a (kalın) → -laş (jarayon fe’li)",
+        "ruleNoteUz": "`-laş` qo‘shimchasi sifatdan jarayon fe’lini yasaydi: «nazariy tizimga aylanmoq».",
+        "ruleNoteRu": "Аффикс `-laş` образует глагол становления: «приобретать теоретическую форму».",
+        "meaningUz": "nazariylashmoq",
+        "meaningRu": "теоретизироваться"
+      },
+      {
+        "suffix": "-tırma",
+        "surfaceForm": "kuramsallaştırma",
+        "triggerVowel": "a (kalın) + ş (sert ünsüz → d→t) + -ma",
+        "ruleNoteUz": "Jarangsiz `ş` dan keyin orttirma `-dır` → **`-tır`** ga aylanadi (`*kuramsallaşdırma` xato!) va `-ma` harakat nomi qo‘shiladi.",
+        "ruleNoteRu": "После глухого `ş` понудительный `-dır` оглушается в **`-tır`**, затем добавляется отглагольное имя `-ma`.",
+        "meaningUz": "nazariylashtirish, nazariy tizimga solish",
+        "meaningRu": "теоретизация, построение теории"
+      }
+    ],
+    "challengePromptUz": "«Fanlararo kuzatuvlarni yagona nazariy tizimga solish jarayoni» birikmasida imlo va unli-undosh uyg‘unligi benuqson shaklni tanlang:",
+    "challengePromptRu": "Выберите морфологически и орфографически безупречную форму для фразы «процесс теоретизации междисциплинарных наблюдений»:",
+    "challengeStem": "Disiplinler arası gözlemlerin bütüncül biçimde ___ süreci terminolojik tutarlılık gerektirir.",
+    "challengeOptions": [
+      "kuramsallaşdırılması",
+      "kuramsallaştırılması",
+      "kurumsallaştırılması",
+      "kuramsallaştırılmesi"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«Nazariylashtirilishi» uchun `kuram` (nazariya, `kurum` emas!), `ş` dan keyin jarangsiz `-tır-` va qalin unli uyg‘unligida `-ıl-ma-sı` kerak: `kuramsallaştırılması`.",
+    "explanationRu": "Для значения «теоретизация» нужны основа `kuram` (не `kurum`!), оглушение `d→t` после `ş` и твёрдая гармония гласных: `kuramsallaştırılması`."
+  },
+  "speaking": {
+    "scenario": "Universitetning fanlararo ilmiy kengashida ikki soha o‘rtasidagi terminologik kelishmovchilikni hal qilib umumiy tizimli model taklif etish",
+    "scenarioRu": "Урегулирование терминологического расхождения на междисциплинарном учёном совете и предложение единой системной модели",
+    "targetPhrase": "Bir kavramı başka bir disipline taşırken yüzeysel analojiyle yetinmeyip soyutlama düzeyini ve sınır koşullarını netleştirmeliyiz; aksi hâlde terminolojik uyuşmazlık tüm kuramsal modeli zedeler.",
+    "pronunciationGuide": "[bir kav-ra-MI baş-KA bir di-sip-li-NE ta-ŞIR-ken · yü-zey-SEL a-na-lo-JİY-le ye-TİN-me-yip · so-yut-la-MA dü-ze-yi-ni ve sı-NIR ko-şul-la-rı-nı net-leş-tir-me-Lİ-yiz · ak-Sİ ha:l-de ter-mi-no-lo-JİK u-yuş-maz-LIK tüm ku-ram-SAL mo-de-Lİ ze-de-LER]",
+    "meaningUz": "Bir tushunchani boshqa fanga ko‘chirar ekanmiz, yuzaki analogiya bilan cheklanmay, abstraksiya darajasi va chegaraviy shartlarni aniqlashtirishimiz zarur; aks holda terminologik nomuvofiqlik butun nazariy modelga putur yetkazadi.",
+    "meaningRu": "Перенося понятие в другую дисциплину, нельзя ограничиваться поверхностной аналогией — нужно уточнить уровень абстракции и граничные условия, иначе терминологическое расхождение подорвёт всю теоретическую модель.",
+    "roleplayPromptTr": "Fakülteler arası proje toplantısında fizik bölümünden bir meslektaşınız, iktisat ve ekoloji ekibinin «entropi», «faz geçişi» ve «dinamik denge» terimlerini gevşek metafor gibi kullandığını söyleyerek ortak yayına itiraz ediyor. Disiplinler üstü bir bilim dili savunusuyla bu eleştiriye nasıl yanıt verirsiniz?",
+    "roleplayPromptUz": "Fakultetlararo loyiha majlisida fizika kafedrasidan hamkasbingiz iqtisodiyot va ekologiya guruhi `entropi`, `faz geçişi` hamda `dinamik denge` atamalarini bo‘sh metafora kabi ishlatayotganini aytib qo‘shma nashrga e’tiroz bildirmoqda. Fanlarusti ilmiy til himoyasi bilan bu tanqidga qanday javob berasiz?",
+    "roleplayPromptRu": "На межфакультетском совещании коллега-физик возражает против совместной публикации, утверждая, что экономисты и экологи используют `entropi`, `faz geçişi` и `dinamik denge` как расплывчатые метафоры. Как вы ответите, защищая строгий трансдисциплинарный язык науки?",
+    "modelReplies": [
+      "Eleştirinizdeki metodolojik hassasiyeti tamamen paylaşıyorum; gerçekten de kavramsal eşleme yapılmadan ödünç alınan terimler terminolojik uyuşmazlık doğurur. Ancak finansal çöküşlerde ya da ekosistem hizmetlerinin taşıma kapasitesi aşıldığında gözlediğimiz eşik etkisi ve olumlu geri besleme döngüsü, yüzeysel bir analoji değil, doğrusal olmayan sistem davranışına dayalı yapısal bir izomorfizmdir. Ortak makalemizde her terimin soyutlama düzeyini ve sınır koşullarını başlangıçta açıkça tanımlarsak hem fiziksel kesinliği hem de disiplinler arası açıklayıcılığı birlikte koruyabiliriz.",
+      "Haklı bir uyarı; bilimsel soyutlama sınırı çizilmezse kavram göçü kolayca gevşek bir benzetmeye savrulur. Çözüm, bu terimleri dışlamak değil, makalenin kuramsal çerçevesinde hangi göstergelerin parametre olarak alındığını ve hangi alt sistemlerde dinamik dengenin bozulduğunu operasyonel biçimde eşlemektir. Böylece ne katı indirgemeciliğe düşeriz ne de terminolojik tutarlılıktan ödün veririz."
+    ],
+    "tipsUz": [
+      "Akademik e’tirozga avval tanqidning mantiqiy asosini tan olib (`Eleştirinizdeki metodolojik hassasiyeti paylaşıyorum`), so‘ng `analoji` vs `izomorfizm` farqi bilan konstruktiv yechim (`kavramsal eşleme`) taklif eting.",
+      "`kuram/kuramsal` (nazariya) bilan `kurum/kurumsal` (muassasa) talaffuz va qo‘llanishini aniq ajrating."
+    ],
+    "tipsRu": [
+      "Начните ответ с признания методологической строгости критики, а затем снимите противоречие через противопоставление `analoji` и `izomorfizm` и предложение `kavramsal eşleme`.",
+      "Чётко различайте в речи `kuram / kuramsal` (теория) и `kurum / kurumsal` (учреждение)."
+    ]
+  },
+  "reading": {
+    "title": "Kavramların Göçü ve Karmaşıklık Çağı: Disiplinler Arası Bilim Dilinin Mimarisini Yeniden Düşünmek",
+    "titleRu": "Миграция понятий и эпоха сложности: переосмысление архитектуры междисциплинарного языка науки",
+    "passageTr": "Yirminci yüzyılın büyük bölümünde bilimsel ilerleme, olguları giderek daha dar uzmanlık bölmelerine ayırma stratejisiyle özdeşleştirildi. Fizikçiler madde ve enerjinin temel yasalarını, biyologlar canlı organizmaların işleyişini, iktisatçılar kaynak dağılımını, antropologlar ise insan topluluklarının kültürel örüntülerini kendi kapalı sözlükleri içinde inceledi. Ne var ki iklim krizi, küresel salgınlar, finansal bulaşma ve yapay zekâ temelli dijital ağlar gibi çağdaş sorunlar, hiçbir tekil disiplinin sınırlarına sığmayan bir yoğunlukla karşımıza çıktı. Bu yeni tablo karşısında farklı uzmanların raporlarını yalnızca aynı dosya kapağı altında yan yana getiren çok disiplinli çalışmalar yetersiz kalmakta; kavramsal çerçevelerin birbirini dönüştürdüğü hakiki bir disiplinler arası etkileşim ve hatta ortak bir üst kuram arayan disiplinler üstü bir bilim dili zorunlu hâle gelmektedir. Ancak bu geçişin önündeki en çetin engel, kavramlar bir alandan diğerine taşındığında patlak veren terminolojik uyuşmazlık ve kontrolsüz kavramsal göç tehlikesidir.\n\nBu tehlikeyi aşmanın ilk adımı, modern sistem kuramı, karmaşıklık kuramı ve kaos kuramı etrafında şekillenen çekirdek kavram ağının soyutlama düzeyini titizlikle belirlemektir. Klasik bilim, bir sistemin başlangıç koşulu ve sınır koşulu bilindiğinde geleceğin mutlak kesinlikle hesaplanabileceği varsayımına, yani katı determinizm idealine yaslanıyordu. Oysa gerçek dünyadaki bütünleşik sistemler, birbirine bağlı çok sayıda alt sistem arasında işleyen doğrusal olmayan etkileşimlerle devinir. Bu yapılarda küçük bir parametre değişikliği uzun süre fark edilmeden birikebilir; ancak belirli bir eşik etkisi aşıldığında sistem ani bir faz geçişi yaşayarak bambaşka bir düzene sıçrar. Bu dinamiği yöneten motor ise geri besleme döngüsüdür: Olumsuz geri besleme sapmaları bastırarak organizmalarda homeostaz, ekolojik ve ekonomik sistemlerde ise dinamik denge üretir; olumlu geri besleme ise başlangıçtaki küçük bir sarsıntıyı katlayarak sistemi kararsız dengeye, hatta yüksek entropi içeren bir çözülme noktasına sürükler. Dahası, yerel birimlerin merkezî bir hiyerarşik yapı olmaksızın kendi aralarında kurduğu öz örgütlenme süreçleri, tekil parçalarda asla bulunmayan yeni sistem özelliklerinin doğmasına, yani Türkçe bilim dilinde «belirme» olarak adlandırılan fenomene ve parçaların toplamını aşan bir sinerjiye yol açar.\n\nDolayısıyla karmaşıklık çağı, klasik metodolojik kutuplaşmaları da yeniden değerlendirmeyi gerektirir. Bir olguyu yalnızca en küçük yapı taşlarına ayırarak açıklamaya çalışan katı indirgemecilik, belirme ve çoklu nedensellik karşısında yetersiz kalır. Çünkü tek tek nöronların kimyasını bilmek tek başına bilincin bütününü açıklamaya yetmez. Buna karşılık, alt düzey mekanizmaları göz ardı edip yalnızca genel soyutlamalara sığınan muğlak bir bütüncülük de bilimsel sınanabilirlikten uzaklaşır. İşlevselcilik ve çok katmanlı modelleme yaklaşımları, matematiksel model ile kavramsal model arasında köprü kurarak bu iki uç arasında verimli bir denge arar. Bu köprünün sağlamlığı ise yüzeysel analoji ile yapısal izomorfizm arasındaki farkı gözetmeye bağlıdır. İki farklı alanda işleyen süreçler ortak bir matematiksel ilişki biçimini paylaşıyorsa burada meşru bir izomorfizm vardır; örneğin ölçek bağımsız ağ topolojisi, yüksek bağlantısallık ve fraktal yapı hem sinir ağlarında hem de ulaşım ve iletişim ağlarında benzer stokastik süreçler üretir. Buna karşılık biyolojideki homoloji ortak evrimsel kökeni imler; dolayısıyla terim transferinde kavramsal eşleme yapılırken taksonomi ve tipoloji kurallarına sadık kalınmalı, geleneksel dağılım varsayımları bozulduğunda parametrik olmayan çözümleme araçlarına başvurulmalıdır. Böylece determinizmin kırıldığı noktada olasılıkçılık, bilimsel soyutlamanın yeni güvencesine dönüşür.\n\nBu kuramsal araçların somut gücü, yaşam bilimleri ile toplum bilimleri arasındaki güncel sentezlerde çarpıcı biçimde görünür. Biyolojide evrimsel dinamik, doğal seçilim ve seçilim baskısı altında gelişen uyarlanma süreçleri artık tek yönlü bir nedensel zincir olarak okunmamaktadır; epigenetik araştırmaları, sabit sanılan genotip ile gözlemlenen fenotip arasında çevresel etkenlerle biçimlenen iki yönlü bir etkileşim bulunduğunu göstermiştir. Doğadaki bu verimli çözümlerden esinlenen biyomimikri mühendisliğe yeni ufuklar açarken ekoloji ile iktisadın buluştuğu düzlemde ekosistem hizmeti ve taşıma kapasitesi kavramları, geleneksel piyasa hesabının dışsallık diye dışarıda bıraktığı ekolojik maliyetleri merkeze taşımakta ve döngüsel ekonomi modelini dayanıklılık kapasitesi için temel ilke hâline getirmektedir. Öte yandan davranışsal iktisat, nöroekonomi ve oyun kuramı, insan eylemlerini dar rasyonellik kalıbından çıkararak bilgi asimetrisi, dijital ağ etkisi, sıfır toplamlı oyun tuzakları ve küresel sistemik risk dinamiklerini açıklığa kavuşturur. Nihayetinde antropoloji bize tüm bu modellerin içinde insan toplumlarının aynı zamanda anlam üreten bir sembolik sistem olduğunu anımsatır. Gerçek terminolojik tutarlılık, disiplinlerin kendi özgün derinliğini silmekle değil, bu çok katmanlı kavram mimarisini ortak bir düşünsel disiplinle konuşturmakla mümkündür.",
+    "question": {
+      "id": "q_tr_c2_16_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 2-xatboshisiga ko‘ra `olumsuz geri besleme` va `olumlu geri besleme` mexanizmlari murakkab tizimlar dinamikasida bir-biridan qanday tubdan farq qiladi?",
+      "textRu": "В чём состоит принципиальное различие между `olumsuz geri besleme` и `olumlu geri besleme` в динамике сложных систем согласно 2-му абзацу текста?",
+      "options": [
+        "`Olumsuz geri besleme` og‘ishlarni bostirib `homeostaz` va `dinamik denge`ni ta’minlaydi; `olumlu geri besleme` esa kichik siljishni kuchaytirib `eşik etkisi`dan o‘tilgach tizimni `kararsız denge`, keskin `faz geçişi` yoki yuqori `entropi`li parchalanishga eltadi",
+        "`Olumsuz geri besleme` tizimda tartibsizlik va `entropi`ni oshiradi; `olumlu geri besleme` esa organizmning `homeostaz` va barqaror muvozanatini himoya qiladi",
+        "Har ikkala qayta aloqa mexanizmi faqat chiziqli va klassik `determinizm`ga bo‘ysunadigan yopiq fizik tizimlarda uchraydi, iqtisodiyot va ekologiyada ishlamaydi",
+        "`Olumsuz geri besleme` faqat qat’iy `hiyerarşik yapı` orqali boshqariladi, `olumlu geri besleme` esa doimo ijobiy `sinerji` va barqarorlik yaratadi"
+      ],
+      "correctIndex": 0,
+      "explanation": "2-xatboshida aniq aytilgan: «Olumsuz geri besleme sapmaları bastırarak organizmalarda homeostaz, ekolojik ve ekonomik sistemlerde ise dinamik denge üretir; olumlu geri besleme ise başlangıçtaki küçük bir sarsıntıyı katlayarak sistemi kararsız dengeye, hatta yüksek entropi içeren bir çözülme noktasına sürükler.»",
+      "explanationRu": "Во 2-м абзаце чётко противопоставлено: отрицательная обратная связь гасит отклонения и поддерживает `homeostaz` и `dinamik denge`, а положительная усиливает исходный толчок, ведя к `kararsız denge`, `faz geçişi` и росту энтропии.",
+      "explanations": [
+        "To‘g‘ri! Ikkala qayta aloqa halqasining tizim barqarorligi va beqarorligidagi roli matnga 100% mos.",
+        "Bu keng tarqalgan terminologik tuzoq: `olumlu` (musbat) «yaxshi», `olumsuz` (manfiy) «yomon» degani emas — aksincha `olumsuz` barqarorlashtiradi, `olumlu` esa og‘ishni tezlashtiradi.",
+        "Matn bu mexanizmlar aynan nochiziqli (`doğrusal olmayan`) biologik, ekologik va iqtisodiy tizimlarda ishlashini ta’kidlaydi.",
+        "Matnda `öz örgütlenme` markaziy iyerarxiyasiz yuzaga chiqishi va `olumlu geri besleme` beqarorlik/parchalanishga olib kelishi ko‘rsatilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c2_16_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Muallif 3-xatboshida `indirgemecilik` va `bütüncülük` ziddiyatini hamda `analoji`, `izomorfizm` va `homoloji` farqini qanday baholaydi?",
+        "textRu": "Как автор в 3-м абзаце оценивает противостояние `indirgemecilik` и `bütüncülük`, а также различие между `analoji`, `izomorfizm` и `homoloji`?",
+        "options": [
+          "Qat’iy `indirgemecilik` `belirme` va `çoklu nedensellik` oldida ojiz, quyi mexanizmlarsiz noaniq `bütüncülük` esa sinovdan uzoqlashadi; shuning uchun `işlevselcilik` va ko‘p qatlamli `modelleme` kerak, fanlararo ko‘chirish esa yuzaki `analoji`ga emas, matematik `izomorfizm`ga tayanishi va evolyutsion `homoloji` bilan chalkashtirilmasligi lozim",
+          "Qat’iy `indirgemecilik` zamonaviy neyrofan va tarmoq nazariyasida yagona to‘g‘ri usuldir, `bütüncülük` va `olasılıkçılık` esa ilmiy aniqlikka zid",
+          "`Analoji`, `izomorfizm` va `homoloji` tarmoq topologiyasida bir-birining to‘liq o‘rnini bosa oladigan sinonimlardir",
+          "`Ölçek bağımsız` va `fraktal yapı` faqat biologik tizimlarda uchragani bois, `parametrik olmayan` usullar ijtimoiy fanlarda qo‘llanmaydi"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida muallif ham `indirgemecilik`ning (`belirme` oldida), ham noaniq `bütüncülük`ning (sinanuvchanlik yo‘qolishi) cheklovlarini ko‘rsatib, ko‘p qatlamli modellashtirish hamda `analoji / izomorfizm / homoloji` chegarasini asoslaydi.",
+        "explanationRu": "В 3-м абзаце автор критикует крайности и редукционизма, и расплывчатого холизма, предлагая многоуровневое моделирование и строгое разграничение `analoji`, `izomorfizm` и `homoloji`.",
+        "explanations": [
+          "To‘g‘ri! 3-xatboshining ikkala metodologik tezisi ham aniq va to‘liq qamrab olingan.",
+          "Muallif neyronlar kimyosini bilish ong yaxlitligini izohlashga yetmasligini misol qilib, qat’iy `indirgemecilik`ni tanqid qiladi.",
+          "Matnda bu uch atama keskin ajratilgan: `izomorfizm` — matematik tuzilma mosligi, `homoloji` — umumiy evolyutsion kelib chiqish, `analoji` — yuzaki o‘xshashlik.",
+          "Matnda `ölçek bağımsız` va `fraktal yapı` ham asab, ham transport-aloqa tarmoqlarida uchrashi aytilgan."
+        ]
+      },
+      {
+        "id": "q_tr_c2_16_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 4-xatboshisida hayot fanlari, ekologiya, iqtisodiyot va antropologiya kesishmasidan qanday yakuniy xulosa chiqarilgan?",
+        "textRu": "Какой итоговый вывод делается в 4-м абзаце на стыке наук о жизни, экологии, экономики и антропологии?",
+        "options": [
+          "Epigenetika `genotip–fenotip` aloqasining ikki tomonlamaligini, `döngüsel ekonomi` ekologik `dışsallık`larni hisobga olish zaruratini, `davranışsal iktisat` va `oyun kuramı` esa `bilgi asimetrisi` hamda `sistemik risk`ni ochib beradi; antropologiya esa jamiyatning `sembolik sistem` ekanini eslatib, haqiqiy `terminolojik tutarlılık` fanlarning o‘ziga xosligini yo‘qotmasdan ularni muloqotga kiritishda ekanini ko‘rsatadi",
+          "Ekologik muammolarni hal qilish uchun barcha ijtimoiy fanlarni biologiyaga to‘liq birlashtirish va `sembolik sistem` tushunchasidan voz kechish kerak",
+          "An’anaviy bozor modeli `dışsallık` va `taşıma kapasitesi`ni allaqachon to‘liq hisoblab bergani uchun `davranışsal iktisat`ga ehtiyoj qolmagan",
+          "Haqiqiy `terminolojik tutarlılık` barcha fanlarning o‘ziga xos chuqurligini o‘chirib, bitta umumiy qisqa lug‘atga tushirish orqali erishiladi"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida epigenetika, biomimikriya, aylanma iqtisodiyot, xulq-atvor iqtisodiyoti va antropologiya sintezi orqali «Gerçek terminolojik tutarlılık, disiplinlerin kendi özgün derinliğini silmekle değil, bu çok katmanlı kavram mimarisini ortak bir düşünsel disiplinle konuşturmakla mümkündür» xulosasiga kelinadi.",
+        "explanationRu": "В 4-м абзаце синтез эпигенетики, циркулярной и поведенческой экономики и антропологии приводит к выводу: подлинная терминологическая согласованность достигается диалогом дисциплин без стирания их специфики.",
+        "explanations": [
+          "To‘g‘ri! 4-xatboshidagi barcha fanlararo misollar va yakuniy konseptual xulosa benuqson aks ettirilgan.",
+          "Muallif aksincha antropologiyaning `sembolik sistem` eslatmasini muhim hisoblaydi va fanlarning o‘ziga xosligini o‘chirishga qarshi chiqadi.",
+          "Matnda an’anaviy bozor modeli ekologik xarajatlarni `dışsallık` sifatida tashqarida qoldirgani tanqid qilingan.",
+          "So‘nggi jumla aynan «disiplinlerin kendi özgün derinliğini silmekle değil» deb bu qarashni rad etadi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c2_16_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "Murakkab tizimni faqat eng quyi tarkibiy qismlarning mexanik yig‘indisiga tushirib izohlovchi yondashuvning sof öztürkçe ilmiy atamasini (reduksionizm) yozing:",
+      "textRu": "Впишите исконно турецкий научный термин со значением «редукционизм» (сведение сложного явления к сумме его простейших частей):",
+      "blankTemplate": "Karmaşık bir olgunun bütünleşik düzeyde sergilediği belirme özelliklerini yok sayarak onu yalnızca tekil bileşenlerine indirgeyen katı ___ yaklaşımı çağdaş sistem kuramı tarafından eleştirilmektedir.",
+      "acceptedAnswers": [
+        "indirgemecilik",
+        "İndirgemecilik"
+      ],
+      "explanation": "`indirge-` (tushirib soddalashtirmoq) + `-me` + `-ci` + `-lik` → **`indirgemecilik`** (reduksionizm; ziddi: `bütüncülük` — xolizm).",
+      "explanationRu": "`indirge-` + `-me` + `-ci` + `-lik` → **`indirgemecilik`** (редукционизм; антоним: `bütüncülük` — холизм).",
+      "wrongFeedback": "«Reduksionizm»ning öztürkçe ilmiy muqobili `indirge-` o‘zagidan yasaladi: `indirgemecilik`.",
+      "wrongFeedbackRu": "Исконно турецкий эквивалент слова «редукционизм» образуется от основы `indirge-`: `indirgemecilik`."
+    },
+    "freePrompt": {
+      "id": "q_tr_c2_16_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 250,
+      "text": "C2 fanlararo tahliliy maqola parchasi (kamida 250 so‘z): «Tushunchalar fan chegarasini tanimaydi, ammo nazoratsiz tushunchalar ko‘chishi ilmiy izchillikni buzadi» (`Kavramlar disiplin sınırı tanımaz, ancak denetimsiz kavramsal göç terminolojik tutarlılığı zedeler`) tezisi yuzasidan nashr darajasida tahliliy esse yozing. Matningizda: 1) `çok disiplinli`, `disiplinler arası etkileşim` va `disiplinler üstü` o‘rtasidagi farqni hamda `kavramsal eşleme` zaruratini oching; 2) Kompleks tizimlardan kamida to‘rtta tushunchani (`belirme`, `öz örgütlenme`, `olumlu/olumsuz geri besleme`, `eşik etkisi`, `faz geçişi`, `entropi`, `homeostaz`) hamda `indirgemecilik` vs `bütüncülük` ziddiyatini aniq misollar bilan sharhlang; 3) `analoji` vs `izomorfizm` chegarasini ko‘rsatib, iqtisodiyot/ekologiya (`dışsallık`, `döngüsel ekonomi`, `sistemik risk`, `bilgi asimetrisi`) misolida yakuniy xulosa bering.",
+      "textRu": "Аналитический текст уровня C2 (не менее 250 слов) по тезису «Понятия не знают границ дисциплин, но бесконтрольная миграция понятий подрывает терминологическую согласованность». Раскройте: 1) различие `çok disiplinli / disiplinler arası / disiplinler üstü` и роль `kavramsal eşleme`; 2) минимум четыре понятия теории сложных систем (`belirme`, `öz örgütlenme`, `geri besleme`, `eşik etkisi`, `faz geçişi`, `entropi`) и спор `indirgemecilik` vs `bütüncülük`; 3) границу `analoji` vs `izomorfizm` на примере экономики/экологии (`dışsallık`, `sistemik risk`, `döngüsel ekonomi`).",
+      "contextSnippet": "Tuzilma: 1) Kirish: `kavramsal göç`, `terminolojik uyuşmazlık` va 3 integratsiya pog‘onasi → 2) `belirme`, `geri besleme döngüsü`, `eşik etkisi`, `indirgemecilik` vs `bütüncülük` → 3) `analoji` vs `izomorfizm` va iqtisodiy-ekologik sintez (`dışsallık`, `döngüsel ekonomi`, `sistemik risk`) → 4) `kavramsal eşleme`ga asoslangan xulosa.",
+      "sampleResponse": "Çağdaş bilim dünyasında iklim değişikliği, finansal kırılganlık ve dijital ağların toplumsal etkileri gibi çok katmanlı sorunlar, artık tek bir uzmanlık alanının dar sözlüğüyle kavranamamaktadır. Bu durum, farklı bilim insanlarının bulgularını yan yana sıralamakla yetinen çok disiplinli yaklaşımların ötesine geçerek gerçek bir disiplinler arası etkileşim ve giderek disiplinler üstü bir kuramsal model kurma ihtiyacını doğurmuştur. Ne var ki bir alandan diğerine doğru hızlanan kavramsal göç, sıkı bir kavramsal eşleme disiplinine bağlanmadığında kaçınılmaz biçimde terminolojik uyuşmazlık üretir ve ortak araştırma dilinin açıklayıcılığını zedeler.\n\nBu gerilim en açık biçimde sistem kuramı ile karmaşıklık kuramı kavramlarının sosyal bilimlere taşınmasında görülür. Doğa bilimlerinde net sınır koşulları ve parametrelerle tanımlanan entropi, faz geçişi ya da dinamik denge gibi kavramlar, soyutlama düzeyi belirtilmeden kullanıldığında gevşek bir metafora dönüşme riski taşır. Oysa finans piyasalarında bilgi asimetrisi altında büyüyen panik dalgaları veya ekosistem hizmetlerinin taşıma kapasitesi aşıldığında tetiklenen ani çöküşler, yüzeysel bir analoji değil, doğrusal olmayan sistem davranışına dayalı yapısal bir izomorfizmdir. Bu süreçlerde olumsuz geri besleme mekanizmaları homeostaz ve istikrarı korurken olumlu geri besleme döngüsü belirli bir eşik etkisinin ötesinde sistemik riski katlayarak kararsız dengeye yol açar. Üstelik yerel etkileşimlerden doğan öz örgütlenme ve belirme olguları, her gerçeği en küçük parçasına ayırarak açıklamaya çalışan katı indirgemecilik yaklaşımının sınırlarını görünür kılar; buna karşılık somut mekanizmaları ihmal eden muğlak bir bütüncülük de bilimsel sınanabilirliği zayıflatır.\n\nSonuç olarak, üretim süreçlerinin doğaya yüklediği olumsuz dışsallıkları hesaba katan döngüsel ekonomi modelleri ile davranışsal iktisat bulgularının gösterdiği üzere, disiplinler arası iş birliği bugün bir tercih değil, zorunluluktur. Ancak bu iş birliğinin sinerji ve dayanıklılık kapasitesi üretebilmesi, aktarılan her terimin bilimsel soyutlama düzeyini, kuramsal kapsamını ve öztürkçe ile uluslararası karşılıkları arasındaki sınırları şeffaf biçimde tanımlayan titiz bir terminolojik tutarlılığa bağlıdır.",
+      "rubricCriteria": [
+        {
+          "id": "c2_16_w_c1",
+          "labelUz": "Kamida 250 ta nashr darajasidagi turkcha so‘z; `çok disiplinli / disiplinler arası / disiplinler üstü` va `kavramsal eşleme` mantiqiy asoslangan",
+          "labelRu": "Минимум 250 слов научного регистра; чётко разведены `çok disiplinli / disiplinler arası / disiplinler üstü` и обоснована роль `kavramsal eşleme`"
+        },
+        {
+          "id": "c2_16_w_c2",
+          "labelUz": "Kompleks tizimlar atamalari (`belirme`, `öz örgütlenme`, `olumlu/olumsuz geri besleme`, `eşik etkisi`, `entropi`) va `indirgemecilik` vs `bütüncülük` to‘g‘ri qo‘llangan",
+          "labelRu": "Корректно применены термины сложных систем (`belirme`, `öz örgütlenme`, `geri besleme`, `eşik etkisi`) и противопоставление `indirgemecilik` vs `bütüncülük`"
+        },
+        {
+          "id": "c2_16_w_c3",
+          "labelUz": "`Analoji` vs `izomorfizm` farqi hamda iqtisodiy-ekologik misollar (`dışsallık`, `döngüsel ekonomi`, `sistemik risk`, `bilgi asimetrisi`) uzviy integratsiya qilingan",
+          "labelRu": "Различие `analoji` vs `izomorfizm` органично подкреплено эколого-экономическими примерами (`dışsallık`, `döngüsel ekonomi`, `sistemik risk`)"
+        },
+        {
+          "id": "c2_16_w_c4",
+          "labelUz": "`kuram/kuramsal` (≠ `kurum/kurumsal`), kelishik boshqaruvi (`-e indirgemek`, `-e uyarlanmak`) va TDK imlosi benuqson",
+          "labelRu": "Безупречное различение `kuram/kurum`, глагольное управление и орфография TDK"
+        }
+      ],
+      "explanation": "Namunaviy matn 270+ so‘zdan iborat bo‘lib, fanlararo integratsiya pog‘onalari, `kavramsal göç`, kompleks tizim mexanizmlari (`belirme`, `geri besleme`, `eşik etkisi`), `analoji/izomorfizm` chegarasi va `dışsallık/döngüsel ekonomi` sintezini benuqson C2 ilmiy uslubida jamlaydi.",
+      "explanationRu": "Образец объёмом более 270 слов безупречно раскрывает уровни междисциплинарности, системные механизмы, границу `analoji/izomorfizm` и синтез экономики с экологией в научном стиле C2."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c2_16_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek doktorant ilmiy tezisida uchta tipik C2 terminologik-grammatik tuzoqqa tushdi: `kurumsal` vs `kuramsal`, `dış görünüş` vs `dışsallık` hamda `indirgemek` fe’lining kelishik kalkasi (`*tek bir neden ile indirgeyerek`). Yagona benuqson tuzatishni tanlang:",
+      "textRu": "Докторант допустил три типичные ошибки C2: путаницу `kurumsal/kuramsal`, `dış görünüş/dışsallık` и кальку управления `*tek bir neden ile indirgeyerek`. Выберите единственно верное исправление:",
+      "sentenceWithError": "Bu kurumsal model, çevre kirliliğinin yarattığı olumsuz dış görünüşü tek bir neden ile indirgeyerek sistemik riski göz ardı etmektedir.",
+      "options": [
+        "Bu kuramsal model, çevre kirliliğinin yarattığı olumsuz dışsallığı tek bir nedene indirgeyerek sistemik riski göz ardı etmektedir.",
+        "Bu kurumsal model, çevre kirliliğinin yarattığı olumsuz dışsallığı tek bir neden ile indirgeyerek sistemik riski göz ardı etmektedir.",
+        "Bu kuramsal model, çevre kirliliğinin yarattığı olumsuz dış görünüşü tek bir nedenden indirgeyerek sistemik riski göz ardı etmektedir.",
+        "Bu kuramsal kurum, çevre kirliliğinin yarattığı olumsuz dışsallıkta tek bir nedene indirgeyerek sistemik riski göz ardı etmektedir."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda barcha uch xato tuzatilgan: `kuramsal model` (nazariy model; `kurumsal` — institutsional!), `olumsuz dışsallığı` (salbiy eksternaliyani; `dış görünüş` — tashqi ko‘rinish!) va `tek bir nedene indirgeyerek` (jo‘nalish kelishigi `-e`).",
+      "explanationRu": "В 1-м варианте исправлены все три ошибки: `kuramsal model` (теоретическая модель), `olumsuz dışsallığı` (негативная экстерналия) и верное управление `tek bir nedene indirgeyerek`.",
+      "explanations": [
+        "To‘g‘ri! `kuramsal`, `dışsallık` va `-e indirgemek` ilmiy turkcha me’yorlariga 100% mos.",
+        "`kurumsal model` («muassasaviy model» ❌) va `neden ile indirgeyerek` (xato boshqaruv ❌) saqlanib qolgan.",
+        "`dış görünüş` («tashqi ko‘rinish» ❌) va `nedenden indirgeyerek` (chiqish kelishigi xato ❌) bor.",
+        "`kuramsal kurum` ma’nosiz tamlama va `dışsallıkta` o‘rin-payt kelishigi `indirgemek` obyektiga mos emas (`dışsallığı` shart)."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c2_16_001",
+      "lemma": "disiplinler arası etkileşim",
+      "pos": "tamlama",
+      "uz": "fanlararo o‘zaro ta’sir",
+      "ru": "междисциплинарное взаимодействие",
+      "exampleTr": "İklim değişikliği gibi çok katmanlı sorunlar, tek bir bilim dalının sınırlarını aştığı için derin bir disiplinler arası etkileşim gerektirir.",
+      "exampleUz": "Iqlim o‘zgarishi kabi ko‘p qatlamli muammolar bitta fan doirasidan tashqariga chiqqani bois chuqur fanlararo o‘zaro ta’sirni talab qiladi.",
+      "exampleRu": "Многослойные проблемы вроде изменения климата выходят за рамки одной науки и требуют глубокого междисциплинарного взаимодействия.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_002",
+      "lemma": "çok disiplinli",
+      "pos": "sıfat",
+      "uz": "ko‘p fanli, multidissiplinar (bir nechta fan vakillari qatnashadigan)",
+      "ru": "мультидисциплинарный, многодисциплинарный",
+      "exampleTr": "Proje yürütücüleri; tıp, sosyoloji ve veri bilimi uzmanlarını aynı çatı altında toplayan çok disiplinli bir araştırma ekibi kurdu.",
+      "exampleUz": "Loyiha rahbarlari tibbiyot, sotsiologiya va ma’lumotlar fani mutaxassislarini bir tom ostida jamlagan multidissiplinar tadqiqot guruhini tuzdi.",
+      "exampleRu": "Руководители проекта сформировали мультидисциплинарную команду, объединившую специалистов в медицине, социологии и науке о данных.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_003",
+      "lemma": "disiplinler üstü",
+      "pos": "sıfat",
+      "uz": "fanlarusti, transdissiplinar (an’anaviy fan chegaralarini yagona tizimda birlashtiruvchi)",
+      "ru": "трансдисциплинарный",
+      "exampleTr": "Disiplinler üstü yaklaşımlar, akademik bilgi ile saha uygulayıcılarının deneyimini ortak bir kavramsal mimaride kaynaştırır.",
+      "exampleUz": "Transdissiplinar yondashuvlar akademik bilim bilan amaliyotchilar tajribasini yagona konseptual arxitekturada uyg‘unlashtiradi.",
+      "exampleRu": "Трансдисциплинарные подходы сплавляют академическое знание и опыт практиков в единую концептуальную архитектуру.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_004",
+      "lemma": "kavramsal eşleme",
+      "pos": "tamlama",
+      "uz": "konseptual moslashtirish (turli fanlardagi tushunchalarni o‘zaro muvofiqlashtirish)",
+      "ru": "концептуальное сопоставление (картирование соответствий)",
+      "exampleTr": "Hukukçularla bilgisayar mühendislerinin ortak algoritma tasarlayabilmesi için öncelikle titiz bir kavramsal eşleme yapılması şarttır.",
+      "exampleUz": "Huquqshunoslar va kompyuter muhandislari birgalikda algoritm yaratishi uchun avvalo sinchkov konseptual moslashtirish o‘tkazilishi zarur.",
+      "exampleRu": "Для совместной разработки алгоритмов юристами и инженерами прежде всего необходимо тщательное концептуальное сопоставление терминов.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_005",
+      "lemma": "terminolojik tutarlılık",
+      "pos": "tamlama",
+      "uz": "terminologik izchillik",
+      "ru": "терминологическая согласованность",
+      "exampleTr": "Farklı alanlardan yazarların katkı verdiği derleme kitaplarda terminolojik tutarlılık sağlanmadığında okur kavram kargaşası yaşar.",
+      "exampleUz": "Turli soha mualliflari qatnashgan jamoaviy kitoblarda terminologik izchillik ta’minlanmasa, o‘quvchi tushunchalar chigalligiga duch keladi.",
+      "exampleRu": "Если в коллективных монографиях авторов из разных областей не обеспечена терминологическая согласованность, читатель сталкивается с понятийной путаницей.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_006",
+      "lemma": "terminolojik uyuşmazlık",
+      "pos": "tamlama",
+      "uz": "terminologik nomuvofiqlik (bir atamaning turli fanlarda har xil ma’no kasb etishi)",
+      "ru": "терминологическое расхождение",
+      "exampleTr": "Fizikteki denge kavramı ile iktisattaki denge anlayışı arasındaki terminolojik uyuşmazlık, ortak projelerde sıkça yanlış okumalara yol açar.",
+      "exampleUz": "Fizikadagi muvozanat tushunchasi bilan iqtisodiyotdagi muvozanat talqini o‘rtasidagi terminologik nomuvofiqlik qo‘shma loyihalarda ko‘pincha xato tushunishga olib keladi.",
+      "exampleRu": "Терминологическое расхождение между понятием равновесия в физике и экономике часто порождает недоразумения в совместных проектах.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_007",
+      "lemma": "soyutlama düzeyi",
+      "pos": "tamlama",
+      "uz": "abstraksiya (mavhumlashtirish) darajasi",
+      "ru": "уровень абстракции",
+      "exampleTr": "Bir kuramın soyutlama düzeyi yükseldikçe kapsadığı olgu alanı genişler; ancak somut saha gözlemlerine doğrudan bağlanması güçleşir.",
+      "exampleUz": "Nazariyaning abstraksiya darajasi ko‘tarilgan sari u qamrab oladigan hodisalar doirasi kengayadi, ammo aniq amaliy kuzatuvlarga bevosita bog‘lanishi qiyinlashadi.",
+      "exampleRu": "По мере роста уровня абстракции теории расширяется круг охватываемых ею явлений, но усложняется её прямая привязка к полевым наблюдениям.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_008",
+      "lemma": "kuramsal model",
+      "pos": "tamlama",
+      "uz": "nazariy model",
+      "ru": "теоретическая модель",
+      "exampleTr": "Geliştirilen kuramsal model, bireysel kararların makro ölçekte nasıl beklenmedik toplumsal örüntüler ürettiğini başarıyla açıklamaktadır.",
+      "exampleUz": "Ishlab chiqilgan nazariy model individual qarorlar makro miqyosda qanday qilib kutilmagan ijtimoiy qonuniyatlar hosil qilishini muvaffaqiyatli izohlaydi.",
+      "exampleRu": "Разработанная теоретическая модель успешно объясняет, как индивидуальные решения порождают неожиданные социальные закономерности на макроуровне.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_009",
+      "lemma": "sistem kuramı",
+      "pos": "tamlama",
+      "uz": "tizimlar nazariyasi",
+      "ru": "теория систем",
+      "exampleTr": "Genel sistem kuramı, biyolojik organizmalardan kentsel altyapılara kadar pek çok yapının ortak işleyiş ilkeleri paylaştığını ortaya koyar.",
+      "exampleUz": "Umumiy tizimlar nazariyasi biologik organizmlardan shahar infratuzilmalarigacha bo‘lgan ko‘plab tuzilmalar umumiy ishlash tamoyillariga ega ekanini ko‘rsatadi.",
+      "exampleRu": "Общая теория систем показывает, что самые разные структуры — от живых организмов до городских инфраструктур — подчиняются сходным принципам функционирования.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_010",
+      "lemma": "karmaşıklık kuramı",
+      "pos": "tamlama",
+      "uz": "murakkablik nazariyasi (o‘zaro bog‘liq ko‘p unsurlu tizimlarni o‘rganuvchi yo‘nalish)",
+      "ru": "теория сложности",
+      "exampleTr": "Karmaşıklık kuramı, çok sayıda etkileşen ögeden oluşan ağlarda bütünün davranışının yalnızca parçaların toplamıyla öngörülemeyeceğini gösterir.",
+      "exampleUz": "Murakkablik nazariyasi o‘zaro ta’sirdagi ko‘plab unsurlardan tuzilgan tarmoqlarda yaxlit tizim xulqini faqat bo‘laklar yig‘indisi bilan bashorat qilib bo‘lmasligini ko‘rsatadi.",
+      "exampleRu": "Теория сложности доказывает, что в сетях из множества взаимодействующих элементов поведение целого нельзя предсказать простой суммой частей.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_011",
+      "lemma": "kaos kuramı",
+      "pos": "tamlama",
+      "uz": "xaos nazariyasi (boshlang‘ich shartlarga o‘ta sezgir dinamik tizimlar nazariyasi)",
+      "ru": "теория хаоса",
+      "exampleTr": "Kaos kuramı, deterministik yasalarla yönetilen bir sistemde bile başlangıç koşullarındaki küçücük farkların uzun vadede devasa sapmalar yaratabileceğini kanıtlar.",
+      "exampleUz": "Xaos nazariyasi deterministik qonunlarga bo‘ysunuvchi tizimda ham boshlang‘ich shartlardagi arzimas farqlar uzoq muddatda ulkan og‘ishlar keltirib chiqarishini isbotlaydi.",
+      "exampleRu": "Теория хаоса доказывает, что даже в детерминированной системе ничтожные различия в начальных условиях способны со временем породить колоссальные расхождения.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_012",
+      "lemma": "belirme",
+      "pos": "isim",
+      "uz": "emerjentlik (tizimning alohida qismlarida bo‘lmagan yangi xossaning yaxlitlikda yuzaga chiqishi)",
+      "ru": "эмерджентность (возникновение новых системных свойств)",
+      "exampleTr": "Tek bir karıncada gözlenmeyen karmaşık koloni zekâsı, karmaşık sistemlerde belirme olgusunun en bilinen biyolojik örneklerindendir.",
+      "exampleUz": "Yakka chumolida kuzatilmaydigan murakkab koloniya aqli murakkab tizimlardagi emerjentlik hodisasining eng mashhur biologik misollaridandir.",
+      "exampleRu": "Сложный коллективный разум муравейника, отсутствующий у отдельной особи, является одним из самых известных биологических примеров эмерджентности.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_013",
+      "lemma": "öz örgütlenme",
+      "pos": "tamlama",
+      "uz": "o‘z-o‘zini tashkil etish (tashqi markaziy buyruqsiz ichki tartibning shakllanishi)",
+      "ru": "самоорганизация",
+      "exampleTr": "Merkezî bir yöneticinin müdahalesi olmadan yerel etkileşimlerden düzenli yapılar doğması, fizik ve sosyolojide öz örgütlenme olarak adlandırılır.",
+      "exampleUz": "Markaziy boshqaruvchi aralashuvisiz mahalliy o‘zaro ta’sirlardan tartibli tuzilmalar vujudga kelishi fizika va sotsiologiyada o‘z-o‘zini tashkil etish deb ataladi.",
+      "exampleRu": "Возникновение упорядоченных структур из локальных взаимодействий без вмешательства центрального управляющего в физике и социологии называется самоорганизацией.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_014",
+      "lemma": "geri besleme döngüsü",
+      "pos": "tamlama",
+      "uz": "qayta aloqa halqasi (tizim chiqishining o‘z kirishiga qayta ta’sir etish mexanizmi)",
+      "ru": "петля обратной связи",
+      "exampleTr": "Kutup buzullarının erimesiyle yansıma oranının düşmesi, küresel ısınmayı daha da hızlandıran tehlikeli bir geri besleme döngüsü oluşturur.",
+      "exampleUz": "Qutb muzliklarining erishi oqibatida aks ettirish koeffitsiyentining pasayishi global isishni yanada tezlashtiruvchi xavfli qayta aloqa halqasini hosil qiladi.",
+      "exampleRu": "Таяние полярных льдов и снижение отражательной способности создают опасную петлю обратной связи, ещё сильнее ускоряющую глобальное потепление.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_015",
+      "lemma": "olumlu geri besleme",
+      "pos": "tamlama",
+      "uz": "musbat qayta aloqa (dastlabki siljishni yanada kuchaytiruvchi mexanizm)",
+      "ru": "положительная обратная связь",
+      "exampleTr": "Finans piyasalarında sürü davranışıyla tetiklenen olumlu geri besleme, küçük bir fiyat hareketini kısa sürede şişkin bir balona dönüştürebilir.",
+      "exampleUz": "Moliya bozorlarida olomon xulqi bilan qo‘zg‘atilgan musbat qayta aloqa kichik narx siljishini qisqa muddatda ulkan pufakka aylantirishi mumkin.",
+      "exampleRu": "Положительная обратная связь, запускаемая стадным поведением на финансовых рынках, способна быстро раздуть малое ценовое колебание в пузырь.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_016",
+      "lemma": "olumsuz geri besleme",
+      "pos": "tamlama",
+      "uz": "manfiy qayta aloqa (og‘ishni bostirib tizimni barqarorlikka qaytaruvchi mexanizm)",
+      "ru": "отрицательная обратная связь",
+      "exampleTr": "Canlılarda vücut sıcaklığını sabit tutan termoregülasyon mekanizması, sapmaları dengeleyen olumsuz geri beslemenin kusursuz bir örneğidir.",
+      "exampleUz": "Tirik organizmlarda tana haroratini barqaror saqlovchi termoregulyatsiya mexanizmi og‘ishlarni muvozanatlovchi manfiy qayta aloqaning mukammal namunasidir.",
+      "exampleRu": "Механизм терморегуляции, поддерживающий постоянную температуру тела у живых организмов, служит безупречным примером отрицательной обратной связи.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_017",
+      "lemma": "doğrusal olmayan",
+      "pos": "sıfat",
+      "uz": "nochiziqli (sabab va oqibat o‘zaro to‘g‘ri proporsional bo‘lmagan)",
+      "ru": "нелинейный",
+      "exampleTr": "Ekolojik sistemler çoğu zaman doğrusal olmayan bir dinamik izler bu yüzden belirli bir eşik aşıldığında değişim ani ve geri dönülmez olur.",
+      "exampleUz": "Ekologik tizimlar ko‘pincha nochiziqli dinamika bo‘ylab rivojlanadi, shu sababli muayyan chegara oshilganda o‘zgarish keskin va qaytmas tus oladi.",
+      "exampleRu": "Экологические системы чаще всего развиваются по нелинейной динамике, поэтому после пересечения порога изменения становятся внезапными и необратимыми.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_018",
+      "lemma": "eşik etkisi",
+      "pos": "tamlama",
+      "uz": "ostona (chegara) effekti (omil muayyan me’yordan oshgandagina keskin natija berishi)",
+      "ru": "пороговый эффект",
+      "exampleTr": "Kent ulaşımında araç yoğunluğu kritik bir sınırı geçtiğinde devreye giren eşik etkisi, tüm ana arterlerde ani bir kilitlenme doğurur.",
+      "exampleUz": "Shahar transportida avtomobil zichligi kritik chegaradan o‘tganda ishga tushuvchi ostona effekti barcha asosiy yo‘llarda keskin tirbandlik keltirib chiqaradi.",
+      "exampleRu": "Когда плотность транспорта в городе превышает критический предел, срабатывает пороговый эффект, вызывая внезапный затор на всех магистралях.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_019",
+      "lemma": "faz geçişi",
+      "pos": "tamlama",
+      "uz": "faza o‘tishi (tizimning sifat jihatdan mutlaqo yangi holatga sakrashi)",
+      "ru": "фазовый переход",
+      "exampleTr": "Termodinamikten toplumsal ağ analizine taşınan faz geçişi kavramı, bir sistemin aniden yeni bir düzen rejimine sıçramasını betimler.",
+      "exampleUz": "Termodinamikadan ijtimoiy tarmoq tahliliga ko‘chirilgan faza o‘tishi tushunchasi tizimning to‘satdan yangi tartib rejimiga sakrashini tasvirlaydi.",
+      "exampleRu": "Перенесённое из термодинамики в анализ социальных сетей понятие фазового перехода описывает резкий скачок системы в новый режим порядка.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_020",
+      "lemma": "dinamik denge",
+      "pos": "tamlama",
+      "uz": "dinamik muvozanat (uzluksiz harakat va almashinuv ichida saqlanuvchi barqarorlik)",
+      "ru": "динамическое равновесие",
+      "exampleTr": "Sağlıklı bir ekosistem durağan bir hareketsizlik değil, enerji akışı ile tür etkileşimlerinin sürdürdüğü kırılgan bir dinamik dengedir.",
+      "exampleUz": "Sog‘lom ekotizim qotib qolgan sokinlik emas, balki energiya oqimi va turlararo ta’sirlar ushlab turadigan nozik dinamik muvozanatdir.",
+      "exampleRu": "Здоровая экосистема — это не застывший покой, а хрупкое динамическое равновесие, поддерживаемое потоками энергии и взаимодействием видов.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_021",
+      "lemma": "kararsız denge",
+      "pos": "tamlama",
+      "uz": "beqaror muvozanat (arzimas turtkida buzilib ketadigan muvozanat holati)",
+      "ru": "неустойчивое равновесие",
+      "exampleTr": "Jeopolitik gerilimlerin arttığı dönemlerde kurulan geçici ittifaklar, en küçük dış şokta bozulmaya açık bir kararsız denge sergiler.",
+      "exampleUz": "Geosiyosiy keskinlik kuchaygan davrlarda tuzilgan vaqtinchalik ittifoqlar eng kichik tashqi zarbada buzilishga moyil beqaror muvozanatni namoyon etadi.",
+      "exampleRu": "Временные союзы в периоды геополитической напряжённости демонстрируют неустойчивое равновесие, способное рухнуть от малейшего внешнего толчка.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_022",
+      "lemma": "entropi",
+      "pos": "isim",
+      "uz": "entropiya (tizimdagi tartibsizlik yoki axborot noaniqligi o‘lchovi)",
+      "ru": "энтропия",
+      "exampleTr": "Bilgi kuramında entropi, bir kaynağın ürettiği iletideki öngörülemezlik ve ortalama bilgi yoğunluğunun matematiksel ölçüsünü verir.",
+      "exampleUz": "Axborot nazariyasida entropiya manba chiqaradigan xabardagi oldindan aytib bo‘lmaslik va o‘rtacha axborot zichligining matematik o‘lchovini beradi.",
+      "exampleRu": "В теории информации энтропия задаёт математическую меру непредсказуемости и средней информационной насыщенности сообщения источника.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_023",
+      "lemma": "homeostaz",
+      "pos": "isim",
+      "uz": "gomeostaz (ochiq tizimning tashqi o‘zgarishlarga qaramay ichki muhit barqarorligini saqlashi)",
+      "ru": "гомеостаз",
+      "exampleTr": "Fizyolojiden örgüt sosyolojisine uyarlanan homeostaz kavramı, kurumların dış baskılara karşı iç dengelerini koruma eğilimini açıklar.",
+      "exampleUz": "Fiziologiyadan tashkilot sotsiologiyasiga o‘zlashtirilgan gomeostaz tushunchasi muassasalarning tashqi bosimlarga qarshi ichki barqarorligini saqlash moyilligini izohlaydi.",
+      "exampleRu": "Перенесённое из физиологии в социологию организаций понятие гомеостаза объясняет стремление институтов сохранять внутреннюю стабильность при внешнем давлении.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_024",
+      "lemma": "sinerji",
+      "pos": "isim",
+      "uz": "sinerjiya (birgalikdagi ta’sir natijasining alohida ta’sirlar yig‘indisidan yuqori bo‘lishi)",
+      "ru": "синергия",
+      "exampleTr": "Farklı uzmanlık alanlarının uyumlu iş birliğiyle doğan sinerji, tekil araştırma laboratuvarlarının erişemeyeceği buluşların önünü açar.",
+      "exampleUz": "Turli ixtisoslik sohalarining uyg‘un hamkorligidan tug‘iladigan sinerjiya yakka tadqiqot laboratoriyalari yetisha olmaydigan kashfiyotlarga yo‘l ochadi.",
+      "exampleRu": "Синергия, рождаемая слаженным сотрудничеством разных областей знания, открывает путь к открытиям, недоступным отдельным лабораториям.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_025",
+      "lemma": "bütünleşik sistem",
+      "pos": "tamlama",
+      "uz": "integratsiyalashgan (yaxlit) tizim",
+      "ru": "интегрированная система",
+      "exampleTr": "Akıllı enerji şebekeleri; üretim, depolama ve tüketim düğümlerini gerçek zamanlı veriyle yöneten bütünleşik bir sistem olarak çalışır.",
+      "exampleUz": "Aqlli energetika tarmoqlari ishlab chiqarish, saqlash va iste’mol tugunlarini real vaqt ma’lumotlari bilan boshqaruvchi yaxlit tizim sifatida ishlaydi.",
+      "exampleRu": "Умные энергосети функционируют как интегрированная система, управляющая узлами генерации, хранения и потребления в режиме реального времени.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_026",
+      "lemma": "alt sistem",
+      "pos": "tamlama",
+      "uz": "quyi tizim, osttizim",
+      "ru": "подсистема",
+      "exampleTr": "Hukuk, ekonomi ve eğitim gibi her toplumsal alt sistem, kendi özgül kodlarıyla işlerken diğer alanlarla sürekli iletişim hâlindedir.",
+      "exampleUz": "Huquq, iqtisodiyot va ta’lim kabi har bir ijtimoiy quyi tizim o‘ziga xos qoidalari bilan ishlagan holda boshqa sohalar bilan uzluksiz aloqada bo‘ladi.",
+      "exampleRu": "Каждая социальная подсистема — право, экономика, образование — работает по собственным кодам, оставаясь в постоянной связи с другими сферами.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_027",
+      "lemma": "sınır koşulu",
+      "pos": "tamlama",
+      "uz": "chegaraviy shart (model yoki tizim amal qiladigan tashqi chegaralar)",
+      "ru": "граничное условие",
+      "exampleTr": "Matematiksel bir simülasyondan güvenilir öngörüler elde edebilmek için sistemin fiziksel ve kurumsal sınır koşullarını eksiksiz tanımlamak gerekir.",
+      "exampleUz": "Matematik simulyatsiyadan ishonchli bashoratlar olish uchun tizimning fizik va institutsional chegaraviy shartlarini to‘liq belgilash zarur.",
+      "exampleRu": "Чтобы получить надёжные прогнозы из математической симуляции, необходимо исчерпывающе задать физические и институциональные граничные условия системы.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_028",
+      "lemma": "başlangıç koşulu",
+      "pos": "tamlama",
+      "uz": "boshlang‘ich shart (jarayon start olgan paytdagi dastlabki holat ko‘rsatkichi)",
+      "ru": "начальное условие",
+      "exampleTr": "Tarihsel sosyoloji çalışmaları, kurumların bugünkü biçimini anlamak için yüz yıl önceki başlangıç koşullarının belirleyici etkisine dikkat çeker.",
+      "exampleUz": "Tarixiy sotsiologiya tadqiqotlari muassasalarning bugungi qiyofasini anglashda yuz yil avvalgi boshlang‘ich shartlarning hal qiluvchi ta’siriga e’tibor qaratadi.",
+      "exampleRu": "Исследования исторической социологии обращают внимание на определяющее влияние начальных условий столетней давности на нынешний облик институтов.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_029",
+      "lemma": "parametre",
+      "pos": "isim",
+      "uz": "parametr (model yoki tizim xossasini belgilovchi miqdoriy ko‘rsatkich)",
+      "ru": "параметр",
+      "exampleTr": "Duyarlılık analizinde tek bir temel parametre değiştirilerek modelin çıktı sonuçlarının bu değişime ne ölçüde tepki verdiği ölçülür.",
+      "exampleUz": "Sezgirlik tahlilida bitta asosiy parametr o‘zgartirilib, model natijalari ushbu o‘zgarishga qanchalik javob berishi o‘lchanadi.",
+      "exampleRu": "В анализе чувствительности изменяют один ключевой параметр, чтобы измерить степень отклика выходных результатов модели.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_030",
+      "lemma": "parametrik olmayan",
+      "pos": "sıfat",
+      "uz": "noparametrik (taqsimot shakliga oid qat’iy faraz talab qilmaydigan)",
+      "ru": "непараметрический",
+      "exampleTr": "Veri seti normal dağılım varsayımını karşılamadığı ve aşırı uç değerler barındırdığı için araştırmacılar parametrik olmayan testlere yöneldi.",
+      "exampleUz": "Ma’lumotlar to‘plami normal taqsimot shartiga javob bermagani va keskin chetki qiymatlarga egaligi bois tadqiqotchilar noparametrik testlarga murojaat qildi.",
+      "exampleRu": "Поскольку набор данных не удовлетворял допущению о нормальном распределении и содержал выбросы, исследователи применили непараметрические тесты.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_031",
+      "lemma": "modelleme",
+      "pos": "isim",
+      "uz": "modellashtirish (murakkab hodisaning soddalashtirilgan ilmiy timsolini yaratish)",
+      "ru": "моделирование",
+      "exampleTr": "Salgın yayılımının bilgisayar destekli modellemesi, sağlık otoritelerinin farklı aşılama senaryolarını önceden kıyaslamasına imkân tanır.",
+      "exampleUz": "Epidemiya tarqalishini kompyuterda modellashtirish sog‘liqni saqlash idoralariga turli emlash ssenariylarini oldindan taqqoslash imkonini beradi.",
+      "exampleRu": "Компьютерное моделирование распространения эпидемий позволяет органам здравоохранения заранее сравнивать различные сценарии вакцинации.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_032",
+      "lemma": "matematiksel model",
+      "pos": "tamlama",
+      "uz": "matematik model",
+      "ru": "математическая модель",
+      "exampleTr": "Hiçbir matematiksel model gerçekliğin tüm ayrıntılarını barındırmaz; ancak doğru soyutlama sayesinde temel mekanizmayı açığa çıkarır.",
+      "exampleUz": "Hech bir matematik model voqelikning barcha tafsilotlarini qamrab olmaydi, biroq to‘g‘ri mavhumlashtirish orqali asosiy mexanizmni ochib beradi.",
+      "exampleRu": "Ни одна математическая модель не вмещает всех деталей реальности, но за счёт верной абстракции обнажает главный механизм явления.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_033",
+      "lemma": "kavramsal model",
+      "pos": "tamlama",
+      "uz": "konseptual model",
+      "ru": "концептуальная модель",
+      "exampleTr": "Saha verisi toplanmadan önce çizilen kavramsal model, hangi değişkenler arasında kuramsal bağ beklendiğini tüm ekibe şeffaf biçimde sunar.",
+      "exampleUz": "Dala ma’lumotlari yig‘ilishidan avval chizilgan konseptual model qaysi o‘zgaruvchilar o‘rtasida nazariy bog‘liqlik kutilayotganini butun jamoaga ravshan ko‘rsatadi.",
+      "exampleRu": "Концептуальная модель, построенная до сбора полевых данных, прозрачно показывает всей команде ожидаемые теоретические связи между переменными.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_034",
+      "lemma": "analoji",
+      "pos": "isim",
+      "uz": "analogiya (turli sohalardagi tuzilmalararo o‘xshashlik asosida mulohaza yuritish)",
+      "ru": "аналогия",
+      "exampleTr": "Bilimsel yaratıcılıkta verimli bir analoji yeni hipotezler doğurabilir; ancak yapısal sınırları göz ardı edildiğinde yanıltıcı da olabilir.",
+      "exampleUz": "Ilmiy ijodda sermahsul analogiya yangi farazlar tug‘dirishi mumkin, biroq tuzilmaviy chegaralari e’tibordan chetda qolsa chalg‘ituvchi ham bo‘lishi ehtimol.",
+      "exampleRu": "В научном творчестве плодотворная аналогия способна породить новые гипотезы, но при игнорировании структурных границ она может ввести в заблуждение.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_035",
+      "lemma": "izomorfizm",
+      "pos": "isim",
+      "uz": "izomorfizm (ikki tizim o‘rtasidagi tuzilmani saqlovchi o‘zaro bir qiymatli moslik)",
+      "ru": "изоморфизм",
+      "exampleTr": "Farklı alanlara ait iki ağ arasında matematiksel izomorfizm saptanması, bir alanda kanıtlanan teoremlerin diğerine taşınmasını sağlar.",
+      "exampleUz": "Turli sohalarga oid ikki tarmoq o‘rtasida matematik izomorfizm aniqlanishi bir sohada isbotlangan teoremalarni ikkinchisiga ko‘chirish imkonini beradi.",
+      "exampleRu": "Установление математического изоморфизма между двумя сетями из разных областей позволяет переносить доказанные теоремы из одной сферы в другую.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_036",
+      "lemma": "homoloji",
+      "pos": "isim",
+      "uz": "gomologiya (umumiy kelib chiqishga asoslangan tuzilmaviy o‘xshashlik)",
+      "ru": "гомология",
+      "exampleTr": "Karşılaştırmalı biyoloji ve tarihsel dil biliminde homoloji, yalnızca yüzeysel benzerliği değil, ortak bir kökenden gelen yapısal akrabalığı ifade eder.",
+      "exampleUz": "Qiyosiy biologiya va tarixiy tilshunoslikda gomologiya shunchaki tashqi o‘xshashlikni emas, balki umumiy negizdan kelib chiqqan tuzilmaviy qarindoshlikni anglatadi.",
+      "exampleRu": "В сравнительной биологии и историческом языкознании гомология означает не просто поверхностное сходство, а структурное родство общего происхождения.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_037",
+      "lemma": "taksonomi",
+      "pos": "isim",
+      "uz": "taksonomiya (obyekt va tushunchalarni iyerarxik sinflarga ajratish tizimi)",
+      "ru": "таксономия",
+      "exampleTr": "Eğitim bilimlerinden bilgi mimarisine kadar pek çok disiplinde açık bir taksonomi oluşturmak, değerlendirme ölçütlerini standartlaştırır.",
+      "exampleUz": "Pedagogikadan axborot arxitekturasigacha bo‘lgan ko‘plab fanlarda aniq taksonomiya yaratish baholash mezonlarini standartlashtiradi.",
+      "exampleRu": "Во многих дисциплинах — от педагогики до информационной архитектуры — создание чёткой таксономии стандартизирует критерии оценки.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_038",
+      "lemma": "tipoloji",
+      "pos": "isim",
+      "uz": "tipologiya (hodisalarni umumiy belgilariga ko‘ra tiplarga tasniflash usuli)",
+      "ru": "типология",
+      "exampleTr": "Karşılaştırmalı siyaset biliminde geliştirilen rejim tipolojisi, farklı ülkelerdeki kurumsal yapıları sistematik olarak sınıflandırmaya yarar.",
+      "exampleUz": "Qiyosiy siyosatshunoslikda ishlab chiqilgan rejimlar tipologiyasi turli mamlakatlardagi institutsional tuzilmalarni tizimli tasniflashga xizmat qiladi.",
+      "exampleRu": "Разработанная в сравнительной политологии типология режимов служит для систематической классификации институциональных систем разных стран.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_039",
+      "lemma": "hiyerarşik yapı",
+      "pos": "tamlama",
+      "uz": "iyerarxik tuzilma (yuqoridan quyiga bo‘ysunuvchi pog‘onali tizim)",
+      "ru": "иерархическая структура",
+      "exampleTr": "Geleneksel bürokrasilerin katı hiyerarşik yapısı, hızlı yenilik gerektiren bilgi ekonomisinde yerini giderek esnek ağ örgütlenmelerine bırakmaktadır.",
+      "exampleUz": "An’anaviy byurokratiyalarning qat’iy iyerarxik tuzilmasi tezkor innovatsiya talab qiluvchi bilim iqtisodiyotida tobora moslashuvchan tarmoq shakllariga o‘rin bo‘shatmoqda.",
+      "exampleRu": "Жёсткая иерархическая структура традиционных бюрократий в экономике знаний всё чаще уступает место гибким сетевым организациям.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_040",
+      "lemma": "ağ topolojisi",
+      "pos": "tamlama",
+      "uz": "tarmoq topologiyasi (tarmoq tugunlari va aloqalarining fazoviy-tuzilmaviy joylashuvi)",
+      "ru": "топология сети",
+      "exampleTr": "Bilginin ya da bir virüsün toplum içinde ne hızla yayılacağı, büyük ölçüde o topluluğun sahip olduğu ağ topolojisine bağlıdır.",
+      "exampleUz": "Axborot yoki virusning jamiyat ichida qanchalik tez tarqalishi ko‘p jihatdan o‘sha jamoaning tarmoq topologiyasiga bog‘liq.",
+      "exampleRu": "Скорость распространения информации или вируса в обществе в значительной мере определяется топологией его социальной сети.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_041",
+      "lemma": "bağlantısallık",
+      "pos": "isim",
+      "uz": "o‘zaro bog‘langanlik, konnektivlik",
+      "ru": "связность, сетевая сопряжённость",
+      "exampleTr": "Küresel tedarik ağlarındaki aşırı bağlantısallık, verimliliği artırırken bölgesel bir aksaklığın hızla küresel krize dönüşmesine neden olabilmektedir.",
+      "exampleUz": "Global ta’minot tarmoqlaridagi haddan tashqari bog‘langanlik samaradorlikni oshirsa-da, mintaqaviy uzilishning tezda global inqirozga aylanishiga sabab bo‘lishi mumkin.",
+      "exampleRu": "Чрезмерная связность глобальных цепочек поставок повышает эффективность, но способна мгновенно превратить локальный сбой в мировой кризис.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_042",
+      "lemma": "ölçek bağımsız",
+      "pos": "sıfat",
+      "uz": "masshtabdan mustaqil (turli o‘lchamlarda bir xil taqsimot qonuniga bo‘ysunuvchi)",
+      "ru": "безмасштабный (инвариантный к масштабу)",
+      "exampleTr": "İnternet bağlantıları ve akademik atıf ağları, birkaç merkez düğümün ağırlık taşıdığı ölçek bağımsız ağ özelliği gösterir.",
+      "exampleUz": "Internet bog‘lanishlari va akademik iqtibos tarmoqlari bir nechta markaziy tugun ustunlik qiluvchi masshtabdan mustaqil tarmoq xususiyatini namoyon etadi.",
+      "exampleRu": "Интернет-связи и сети академического цитирования обладают свойствами безмасштабных сетей с доминированием нескольких центральных узлов.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_043",
+      "lemma": "fraktal yapı",
+      "pos": "tamlama",
+      "uz": "fraktal tuzilma (o‘z-o‘ziga o‘xshash takrorlanuvchi geometrik yoki tizimli shakl)",
+      "ru": "фрактальная структура",
+      "exampleTr": "Akciğer bronşlarından nehir deltalarına kadar doğadaki pek çok sistem, enerji dağılımını en iyileştiren bir fraktal yapı sergiler.",
+      "exampleUz": "O‘pka bronxlaridan daryo deltalarigacha tabiatdagi ko‘plab tizimlar energiya taqsimotini optimallashtiruvchi fraktal tuzilmaga ega.",
+      "exampleRu": "От лёгочных бронхов до речных дельт многие природные системы демонстрируют фрактальную структуру, оптимизирующую распределение энергии.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_044",
+      "lemma": "indirgemecilik",
+      "pos": "isim",
+      "uz": "reduksionizm (murakkab hodisani faqat eng quyi tarkibiy qismlarga tushirib izohlash)",
+      "ru": "редукционизм",
+      "exampleTr": "Kültürel ve toplumsal olguları yalnızca genetik etmenlerle açıklamaya çalışan katı indirgemecilik, karmaşık bağlam etkilerini gözden kaçırır.",
+      "exampleUz": "Madaniy va ijtimoiy hodisalarni faqat genetik omillar bilan izohlashga urinuvchi qat’iy reduksionizm murakkab kontekst ta’sirlarini nazardan qochiradi.",
+      "exampleRu": "Жёсткий редукционизм, пытающийся объяснить культурные и социальные явления одними генетическими факторами, упускает сложные контекстные влияния.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_045",
+      "lemma": "bütüncülük",
+      "pos": "isim",
+      "uz": "xolizm (yaxlitlikni uning qismlari yig‘indisidan ustun ko‘ruvchi metodologik tamoyil)",
+      "ru": "холизм",
+      "exampleTr": "Modern tıp ve çevre bilimlerinde güçlenen bütüncülük anlayışı, tekil belirtiler yerine organizma ile çevre arasındaki karşılıklı bağa odaklanır.",
+      "exampleUz": "Zamonaviy tibbiyot va ekologiya fanlarida kuchayib borayotgan xolizm qarashi yakka alomatlar o‘rniga organizm va muhit o‘rtasidagi o‘zaro bog‘liqlikka e’tibor qaratadi.",
+      "exampleRu": "Укрепляющийся в современной медицине и экологии холизм сосредоточивается не на отдельных симптомах, а на взаимосвязи организма и среды.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_046",
+      "lemma": "işlevselcilik",
+      "pos": "isim",
+      "uz": "funksionalizm (hodisani tizim ichida bajaradigan vazifasiga qarab izohlash yondashuvi)",
+      "ru": "функционализм",
+      "exampleTr": "Zihin felsefesinde işlevselcilik, bir zihinsel durumu onun hangi fiziksel maddeden yapıldığıyla değil, sistem içinde üstlendiği nedensel rolle tanımlar.",
+      "exampleUz": "Ong falsafasida funksionalizm ruhiy holatni uning qanday moddiy asosdan iboratligi bilan emas, balki tizimda bajaradigan sababiy vazifasi bilan ta’riflaydi.",
+      "exampleRu": "В философии сознания функционализм определяет ментальное состояние не через его физический носитель, а через каузальную роль в системе.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_047",
+      "lemma": "evrimsel dinamik",
+      "pos": "tamlama",
+      "uz": "evolyutsion dinamika (tizimlarning tanlanish va o‘zgarish orqali vaqt ichida rivojlanishi)",
+      "ru": "эволюционная динамика",
+      "exampleTr": "Kurumsal iktisatçılar, piyasa normlarının zaman içinde nasıl elenip yerleştiğini açıklarken biyolojiden ödünç alınan evrimsel dinamik modellerinden yararlanır.",
+      "exampleUz": "Institutsional iqtisodchilar bozor qoidalari vaqt o‘tishi bilan qanday saralanib qaror topishini izohlashda biologiyadan olingan evolyutsion dinamika modellaridan foydalanadi.",
+      "exampleRu": "Институциональные экономисты используют заимствованные из биологии модели эволюционной динамики, объясняя отбор и закрепление рыночных норм.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_048",
+      "lemma": "uyarlanma",
+      "pos": "isim",
+      "uz": "moslashish, adaptatsiya",
+      "ru": "адаптация, приспособление",
+      "exampleTr": "Hızlı iklim salınımlarına karşı yerel tarım topluluklarının gösterdiği kurumsal uyarlanma kapasitesi, gıda güvenliğinin temel belirleyicisidir.",
+      "exampleUz": "Keskin iqlim tebranishlariga nisbatan mahalliy qishloq xo‘jaligi jamoalarining institutsional adaptatsiya salohiyati oziq-ovqat xavfsizligining bosh omilidir.",
+      "exampleRu": "Институциональная способность местных аграрных сообществ к адаптации в условиях резких колебаний климата определяет продовольственную безопасность.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_049",
+      "lemma": "seçilim baskısı",
+      "pos": "tamlama",
+      "uz": "tanlanish bosimi (muhitning muayyan belgilarni saqlab, boshqalarini siqib chiqaruvchi ta’siri)",
+      "ru": "давление отбора",
+      "exampleTr": "Antibiyotiklerin denetimsiz kullanımı, bakteriler üzerinde güçlü bir seçilim baskısı yaratarak dirençli suşların hızla baskın hâle gelmesine yol açar.",
+      "exampleUz": "Antibiotiklardan nazoratsiz foydalanish bakteriyalarda kuchli tanlanish bosimi hosil qilib, chidamli shtammlarning tezda ustunlashuviga olib keladi.",
+      "exampleRu": "Бесконтрольное применение антибиотиков создаёт сильное давление отбора на бактерии, приводя к быстрому доминированию устойчивых штаммов.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_050",
+      "lemma": "doğal seçilim",
+      "pos": "tamlama",
+      "uz": "tabiiy tanlanish",
+      "ru": "естественный отбор",
+      "exampleTr": "Doğal seçilim, belirli bir hedefe doğru bilinçli ilerleyen bir tasarım değil, çevreye daha iyi uyum sağlayan varyasyonların hayatta kalma sürecidir.",
+      "exampleUz": "Tabiiy tanlanish muayyan maqsad sari ongli boradigan loyiha emas, balki muhitga yaxshiroq moslashgan xususiyatlarning yashab qolish jarayonidir.",
+      "exampleRu": "Естественный отбор — это не целенаправленное проектирование, а процесс преимущественного выживания вариаций, лучше приспособленных к среде.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_051",
+      "lemma": "epigenetik",
+      "pos": "isim",
+      "uz": "epigenetika (DNK ketma-ketligini o‘zgartirmasdan gen faolligini boshqaruvchi mexanizmlar fani)",
+      "ru": "эпигенетика",
+      "exampleTr": "Güncel epigenetik bulguları, erken dönem çevresel stresin genetik dizilimi değiştirmeksizin gen ifadesi üzerinde kalıcı izler bırakabildiğini göstermektedir.",
+      "exampleUz": "Zamonaviy epigenetika kashfiyotlari erta davrdagi muhit stressi genetik ketma-ketlikni o‘zgartirmasdan gen ekspressiyasida barqaror iz qoldirishi mumkinligini ko‘rsatmoqda.",
+      "exampleRu": "Современные данные эпигенетики показывают, что ранний средовой стресс может оставлять стойкие следы в экспрессии генов без изменения последовательности ДНК.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_052",
+      "lemma": "fenotip",
+      "pos": "isim",
+      "uz": "fenotip (organizmning irsiyat va muhit ta’sirida shakllangan kuzatiladigan belgilari majmui)",
+      "ru": "фенотип",
+      "exampleTr": "Aynı genetik mirası paylaşan tek yumurta ikizlerinde bile beslenme ve yaşam koşulları farklılaştıkça gözlemlenebilir fenotip özellikleri ayrışır.",
+      "exampleUz": "Bir xil irsiy merosga ega bir tuxumli egizaklarda ham ovqatlanish va turmush sharoitlari farqlangan sari kuzatiladigan fenotip xususiyatlari ajralib boradi.",
+      "exampleRu": "Даже у однояйцевых близнецов с одинаковой наследственностью по мере различия питания и условий жизни расходятся наблюдаемые признаки фенотипа.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_053",
+      "lemma": "genotip",
+      "pos": "isim",
+      "uz": "genotip (organizmning irsiy genetik kodi majmui)",
+      "ru": "генотип",
+      "exampleTr": "Modern biyomedikal çalışmalar, yalnızca genotip haritasını çıkarmanın yetmediğini çevre etkileşimlerinin de denkleme katılması gerektiğini vurgular.",
+      "exampleUz": "Zamonaviy biotibbiy tadqiqotlar faqat genotip xaritasini tuzish yetarli emasligini, muhit ta’sirlarini ham tenglamaga kiritish zarurligini ta’kidlaydi.",
+      "exampleRu": "Современные биомедицинские исследования подчёркивают, что составления карты генотипа недостаточно без учёта взаимодействия со средой.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_054",
+      "lemma": "biyomimikri",
+      "pos": "isim",
+      "uz": "biomimikriya (tabiatdagi biologik yechimlardan ilhomlanib muhandislik yaratish)",
+      "ru": "биомимикрия",
+      "exampleTr": "Mimarlık ve malzeme biliminde biyomimikri yaklaşımı, termit yuvalarının doğal havalandırma ilkelerini düşük enerjili binalara uyarlamaktadır.",
+      "exampleUz": "Me’morchilik va materialshunoslikda biomimikriya yondashuvi termit inlarining tabiiy shamollatish tamoyillarini kam energiyali binolarga tatbiq etmoqda.",
+      "exampleRu": "Подход биомимикрии в архитектуре и материаловедении переносит принципы естественной вентиляции термитников в энергоэффективные здания.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_055",
+      "lemma": "ekosistem hizmeti",
+      "pos": "tamlama",
+      "uz": "ekotizim xizmati (tabiiy muhitning insoniyatga ko‘rsatadigan hayotiy foydasi)",
+      "ru": "экосистемная услуга",
+      "exampleTr": "Sulak alanların suyu doğal olarak arıtması ve taşkınları emmesi, ekonomik bilançolarda çoğu kez görünmeyen yaşamsal bir ekosistem hizmetidir.",
+      "exampleUz": "Botqoqliklarning suvni tabiiy tozalashi va toshqinlarni yutib qolishi iqtisodiy hisobotlarda ko‘pincha ko‘rinmaydigan hayotiy ekotizim xizmatidir.",
+      "exampleRu": "Естественная очистка воды и поглощение паводков водно-болотными угодьями представляют собой жизненно важную экосистемную услугу, часто не учитываемую в балансах.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_056",
+      "lemma": "taşıma kapasitesi",
+      "pos": "tamlama",
+      "uz": "sig‘im chegarasi (ekotizim yoki muhit barqaror ko‘tara oladigan maksimal yuklama)",
+      "ru": "экологическая ёмкость (предельная нагрузка среды)",
+      "exampleTr": "Bir havzanın su kaynakları üzerinde taşıma kapasitesini aşan kentsel baskı kurulduğunda yer altı su seviyeleri geri dönülmez biçimde çöker.",
+      "exampleUz": "Havzaning suv resurslariga uning sig‘im chegarasidan ortiq shahar bosimi tushganda yer osti suvlari sathi qaytmas darajada pasayadi.",
+      "exampleRu": "Когда урбанистическая нагрузка на водные ресурсы бассейна превышает его экологическую ёмкость, уровень грунтовых вод необратимо падает.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_057",
+      "lemma": "döngüsel ekonomi",
+      "pos": "tamlama",
+      "uz": "aylanma (sirkulyar) iqtisodiyot (chiqindisiz qayta ishlab chiqarish modeli)",
+      "ru": "циркулярная экономика (экономика замкнутого цикла)",
+      "exampleTr": "Döngüsel ekonomi modeli, kaynakları çıkarıp kullandıktan sonra atmak yerine ürün ömrünü onarım ve geri kazanımla sürekli uzatmayı hedefler.",
+      "exampleUz": "Aylanma iqtisodiyot modeli resurslarni qazib ishlatib tashlab yuborish o‘rniga mahsulot umrini ta’mirlash va qayta tiklash orqali uzluksiz uzaytirishni ko‘zlaydi.",
+      "exampleRu": "Модель циркулярной экономики стремится не добывать и выбрасывать ресурсы, а постоянно продлевать жизненный цикл изделий за счёт ремонта и регенерации.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_058",
+      "lemma": "antropoloji",
+      "pos": "isim",
+      "uz": "antropologiya (insonning biologik va madaniy rivojlanishini o‘rganuvchi fan)",
+      "ru": "антропология",
+      "exampleTr": "Kültürel antropoloji, farklı toplumların akrabalık, ritüel ve ekonomik mübadele biçimlerini içeriden gözlem yoluyla karşılaştırmalı olarak inceler.",
+      "exampleUz": "Madaniy antropologiya turli jamiyatlarning qarindoshlik, marosim va iqtisodiy almashinuv shakllarini ichki kuzatuv orqali qiyosiy o‘rganadi.",
+      "exampleRu": "Культурная антропология сравнительно изучает системы родства, ритуалы и формы хозяйственного обмена разных обществ методом включённого наблюдения.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_059",
+      "lemma": "nöroekonomi",
+      "pos": "isim",
+      "uz": "neyroiqtisodiyot (iqtisodiy qaror qabul qilishning miya mexanizmlarini o‘rganuvchi soha)",
+      "ru": "нейроэкономика",
+      "exampleTr": "Nöroekonomi deneyleri, riskli finansal tercihlerde duygusal değerleme merkezlerinin soğukkanlı hesap bölgeleriyle eş zamanlı yarıştığını gösterir.",
+      "exampleUz": "Neyroiqtisodiyot tajribalari tavakkalchi moliyaviy tanlovlarda hissiy baholash markazlari sovuqqon hisoblash hududlari bilan bir vaqtda raqobatlashishini ko‘rsatadi.",
+      "exampleRu": "Эксперименты нейроэкономики показывают, что при рискованном финансовом выборе центры эмоциональной оценки конкурируют с зонами расчётливого анализа.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_060",
+      "lemma": "davranışsal iktisat",
+      "pos": "tamlama",
+      "uz": "xulq-atvor iqtisodiyoti (psixologik omillarning iqtisodiy qarorlarga ta’sirini o‘rganuvchi fan)",
+      "ru": "поведенческая экономика",
+      "exampleTr": "Davranışsal iktisat, insanların kayıptan kaçınma eğiliminin çoğu zaman rasyonel fayda maksimizasyonu varsayımını boşa çıkardığını kanıtlamıştır.",
+      "exampleUz": "Xulq-atvor iqtisodiyoti insonlarning yo‘qotishdan qochish moyilligi ko‘pincha ratsional foydani maksimallashtirish farazini puchga chiqarishini isbotlagan.",
+      "exampleRu": "Поведенческая экономика доказала, что склонность людей к избеганию потерь часто опровергает предпосылку рациональной максимизации полезности.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_061",
+      "lemma": "oyun kuramı",
+      "pos": "tamlama",
+      "uz": "o‘yinlar nazariyasi (strategik o‘zaro ta’sirlarni matematik tahlil qiluvchi soha)",
+      "ru": "теория игр",
+      "exampleTr": "Oyun kuramı, uluslararası silahsızlanma müzakerelerinden ihale tasarımlarına kadar stratejik aktörlerin olası hamlelerini öngörmede kullanılır.",
+      "exampleUz": "O‘yinlar nazariyasi xalqaro qurolsizlanish muzokaralaridan tender tizimlarini loyihalashgacha strategik ishtirokchilarning ehtimoliy yurishlarini bashorat qilishda qo‘llaniladi.",
+      "exampleRu": "Теория игр применяется для прогнозирования шагов стратегических акторов — от переговоров о разоружении до проектирования аукционов.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_062",
+      "lemma": "sıfır toplamlı oyun",
+      "pos": "tamlama",
+      "uz": "nol yig‘indili o‘yin (bir tomonning yutug‘i aynan ikkinchi tomonning yutqizishiga teng vaziyat)",
+      "ru": "игра с нулевой суммой",
+      "exampleTr": "Diplomatik süreçleri sıfır toplamlı oyun mantığıyla okumak, karşılıklı kazanç üretebilecek iş birliği seçeneklerinin görülmesini engeller.",
+      "exampleUz": "Diplomatik jarayonlarni nol yig‘indili o‘yin mantig‘i bilan talqin qilish o‘zaro foyda keltiruvchi hamkorlik imkoniyatlarini ko‘rishga to‘sqinlik qiladi.",
+      "exampleRu": "Восприятие дипломатических процессов в логике игры с нулевой суммой мешает увидеть варианты сотрудничества с взаимной выгодой.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_063",
+      "lemma": "bilgi asimetrisi",
+      "pos": "tamlama",
+      "uz": "axborot asimmetriyasi (bitim taraflaridan birining boshqasidan ko‘proq ma’lumotga egaligi)",
+      "ru": "асимметрия информации",
+      "exampleTr": "Sigorta ve sağlık piyasalarındaki bilgi asimetrisi, şeffaf denetim kuralları konulmadığında ters seçim sorununu derinleştirir.",
+      "exampleUz": "Sug‘urta va tibbiyot bozorlaridagi axborot asimmetriyasi shaffof nazorat qoidalari o‘rnatilmasa, salbiy saralanish muammosini chuqurlashtiradi.",
+      "exampleRu": "Асимметрия информации на рынках страхования и медицины при отсутствии прозрачного регулирования усугубляет проблему неблагоприятного отбора.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_064",
+      "lemma": "ağ etkisi",
+      "pos": "tamlama",
+      "uz": "tarmoq effekti (foydalanuvchilar soni ortgan sari xizmat qiymatining keskin oshishi)",
+      "ru": "сетевой эффект",
+      "exampleTr": "Dijital platformların hızla tekelleşme eğilimi göstermesinin temelinde, yeni kullanıcı katıldıkça büyüyen güçlü ağ etkisi yatar.",
+      "exampleUz": "Raqamli platformalarning tezda monopollashishga moyilligi negizida yangi foydalanuvchi qo‘shilgan sari kuchayadigan tarmoq effekti yotadi.",
+      "exampleRu": "В основе склонности цифровых платформ к быстрой монополизации лежит мощный сетевой эффект, усиливающийся с каждым новым пользователем.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_065",
+      "lemma": "dışsallık",
+      "pos": "isim",
+      "uz": "eksternaliya, tashqi ta’sir (iqtisodiy faoliyatning uchinchi shaxslarga narxda aks etmagan ta’siri)",
+      "ru": "экстерналия, внешний эффект",
+      "exampleTr": "Karbon vergisi politikaları, fosil yakıt kullanımının çevreye yüklediği olumsuz dışsallığı piyasa fiyatlarına yansıtmayı amaçlar.",
+      "exampleUz": "Uglerod solig‘i siyosati qazilma yoqilg‘i iste’molining atrof-muhitga yuklaydigan salbiy tashqi ta’sirini bozor narxlarida aks ettirishni ko‘zlaydi.",
+      "exampleRu": "Политика углеродного налога призвана включить в рыночные цены отрицательную экстерналию, которую сжигание ископаемого топлива создаёт для экологии.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_066",
+      "lemma": "sistemik risk",
+      "pos": "tamlama",
+      "uz": "tizimli xatar (butun tizimning zanjirli qulashiga olib kelishi mumkin bo‘lgan xavf)",
+      "ru": "системный риск",
+      "exampleTr": "Merkezî bir takas kurumunun ödeme güçlüğüne düşmesi, tekil bir iflasla sınırlı kalmayıp tüm bankacılık sektörünü sarsan sistemik risk doğurur.",
+      "exampleUz": "Markaziy kliring muassasasining to‘lovga layoqatsiz bo‘lib qolishi yakka bankrotlik bilan cheklanmay, butun bank tizimini larzaga soluvchi tizimli xatar tug‘diradi.",
+      "exampleRu": "Неплатёжеспособность центрального расчётного института не ограничивается единичным банкротством, а порождает системный риск для всего банковского сектора.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_067",
+      "lemma": "dayanıklılık kapasitesi",
+      "pos": "tamlama",
+      "uz": "barqarorlik (rezilyentlik) salohiyati (zarbadan so‘ng tez tiklanish qobiliyati)",
+      "ru": "потенциал устойчивости (резильентность)",
+      "exampleTr": "Kent planlamasında yeşil koridorların korunması, aşırı hava olaylarına karşı şehrin ekolojik dayanıklılık kapasitesini belirgin biçimde yükseltir.",
+      "exampleUz": "Shaharsozlikda yashil yo‘laklarni asrash ekstremal ob-havo hodisalariga qarshi shaharning ekologik barqarorlik salohiyatini sezilarli oshiradi.",
+      "exampleRu": "Сохранение зелёных коридоров в градостроительстве заметно повышает экологический потенциал устойчивости города к экстремальным погодным явлениям.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_068",
+      "lemma": "kavramsal göç",
+      "pos": "tamlama",
+      "uz": "tushunchalar ko‘chishi (bir fandan tug‘ilgan terminning boshqa fanlarga tarqalishi)",
+      "ru": "миграция понятий (концептуальный перенос)",
+      "exampleTr": "Bağışıklık ve entropi gibi terimlerin sosyal bilimlerde kullanımı, çağdaş akademide hızlanan kavramsal göç sürecinin tipik göstergeleridir.",
+      "exampleUz": "Immunitet va entropiya kabi atamalarning ijtimoiy fanlarda qo‘llanilishi zamonaviy akademiyada tezlashgan tushunchalar ko‘chishining tipik belgilaridir.",
+      "exampleRu": "Употребление терминов вроде иммунитета и энтропии в социальных науках служит типичным примером ускоряющейся миграции понятий в современной науке.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_069",
+      "lemma": "bilimsel soyutlama",
+      "pos": "tamlama",
+      "uz": "ilmiy mavhumlashtirish (ikkinchi darajali belgilarni ajratib mohiyatni umumlashtirish)",
+      "ru": "научная абстракция",
+      "exampleTr": "Sürtünmesiz düzlem varsayımı, gözlemlenen karmaşadan temel yasayı ayıklamayı sağlayan klasik bir bilimsel soyutlama örneğidir.",
+      "exampleUz": "Ishqalanishsiz tekislik farazi kuzatiladigan murakkablik ichidan asosiy qonunni ajratib olishga imkon beruvchi klassik ilmiy mavhumlashtirish namunasidir.",
+      "exampleRu": "Допущение о плоскости без трения представляет собой классический пример научной абстракции, позволяющей выделить базовый закон из сложной реальности.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_070",
+      "lemma": "determinizm",
+      "pos": "isim",
+      "uz": "determinizm (barcha hodisalarning qat’iy sababiy qonuniyatlar bilan belgilanishi tamoyili)",
+      "ru": "детерминизм",
+      "exampleTr": "Katı mekanik determinizm anlayışı, yirminci yüzyılda istatistiksel fizik ve belirsizlik ilkelerinin yükselişiyle ciddi biçimde esnetilmiştir.",
+      "exampleUz": "Qat’iy mexanik determinizm qarashi yigirmanchi asrda statistik fizika va noaniqlik tamoyillarining yuksalishi bilan jiddiy yumshatildi.",
+      "exampleRu": "Жёсткий механический детерминизм в двадцатом веке был существенно пересмотрен с развитием статистической физики и принципов неопределённости.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_071",
+      "lemma": "olasılıkçılık",
+      "pos": "isim",
+      "uz": "probabilizm, ehtimoliy yondashuv",
+      "ru": "вероятностный подход, пробабилизм",
+      "exampleTr": "Çağdaş bilim metodolojisinde olasılıkçılık, mutlak kesinlik arayışının yerine kanıta göre sürekli güncellenen güven derecelerini koyar.",
+      "exampleUz": "Zamonaviy fan metodologiyasida ehtimoliy yondashuv mutlaq qat’iylik izlash o‘rniga dalillar asosida doimiy yangilanadigan ishonch darajalarini qo‘yadi.",
+      "exampleRu": "В современной методологии науки вероятностный подход заменяет поиск абсолютной достоверности степенями уверенности, обновляемыми по мере поступления данных.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_072",
+      "lemma": "stokastik süreç",
+      "pos": "tamlama",
+      "uz": "stoxastik (tasodifiy ehtimoliy) jarayon",
+      "ru": "стохастический процесс",
+      "exampleTr": "Finansal varlık fiyatlarının günlük hareketi, rastgele şoklar ve eğilim bileşenleri barındıran bir stokastik süreç olarak modellenmektedir.",
+      "exampleUz": "Moliyaviy aktivlar narxining kunlik harakati tasodifiy silkinishlar va tendensiya unsurlarini o‘z ichiga olgan stoxastik jarayon sifatida modellashtiriladi.",
+      "exampleRu": "Ежедневная динамика цен финансовых активов моделируется как стохастический процесс, сочетающий случайные шоки и трендовые компоненты.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_073",
+      "lemma": "nedensel zincir",
+      "pos": "tamlama",
+      "uz": "sabab-oqibat zanjiri",
+      "ru": "причинная цепочка",
+      "exampleTr": "Tarihsel dönüşümleri tek bir etkene bağlamak yerine ara halkaları görünür kılan uzun bir nedensel zincir kurmak daha açıklayıcıdır.",
+      "exampleUz": "Tarixiy o‘zgarishlarni yagona omilga bog‘lash o‘rniga oraliq bo‘g‘inlarni ochib beruvchi uzun sabab-oqibat zanjirini qurish ancha tushunarliroqdir.",
+      "exampleRu": "Вместо сведения исторических перемен к одному фактору гораздо плодотворнее выстроить развёрнутую причинную цепочку, раскрывающую промежуточные звенья.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_074",
+      "lemma": "çoklu nedensellik",
+      "pos": "tamlama",
+      "uz": "ko‘p omilli sababiylik (bir hodisaning bir nechta o‘zaro kesishgan sabablardan tug‘ilishi)",
+      "ru": "множественная причинность",
+      "exampleTr": "Sosyal bilimlerde çoklu nedensellik ilkesi, aynı toplumsal sonucun farklı tarihsel yollardan ve değişken birleşimlerinden doğabileceğini kabul eder.",
+      "exampleUz": "Ijtimoiy fanlarda ko‘p omilli sababiylik tamoyili bir xil ijtimoiy natija turli tarixiy yo‘llar va o‘zgaruvchilar uyg‘unligidan tug‘ilishi mumkinligini tan oladi.",
+      "exampleRu": "Принцип множественной причинности в социальных науках признаёт, что один и тот же социальный исход может возникать из разных исторических траекторий и сочетаний факторов.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_16_075",
+      "lemma": "sembolik sistem",
+      "pos": "tamlama",
+      "uz": "ramziy (belgilar) tizimi",
+      "ru": "символическая система",
+      "exampleTr": "İnsan kültürü; dil, matematiksel notasyon ve hukuki kodlar gibi kuşaktan kuşağa aktarılan katmanlı sembolik sistemler üzerine kuruludur.",
+      "exampleUz": "Inson madaniyati til, matematik belgilar va huquqiy kodlar kabi avloddan avlodga o‘tadigan ko‘p qatlamli ramziy tizimlar ustiga qurilgan.",
+      "exampleRu": "Человеческая культура зиждется на многослойных символических системах — языке, математической нотации и правовых кодах, передаваемых из поколения в поколение.",
+      "topic": "Fanlararo ilmiy terminologiya va mavhum tushunchalar tizimi",
+      "cefrLevel": "C2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c2_16_1",
+      "front": "Belirme",
+      "ipa": "[be-lir-ME]",
+      "partOfSpeech": "isim",
+      "backUz": "Emerjentlik (tizimning alohida qismlarida bo‘lmagan yangi xossaning yaxlitlikda yuzaga chiqishi)",
+      "backRu": "Эмерджентность (возникновение новых системных свойств, отсутствующих у частей)",
+      "example": "Tekil nöronlarda bulunmayan bilinç olgusu, karmaşık sinir ağlarındaki belirme süreçlerinin çarpıcı bir örneğidir.",
+      "exampleUz": "Yakka neyronlarda mavjud bo‘lmagan ong hodisasi murakkab asab tarmoqlaridagi emerjentlik jarayonlarining yorqin namunasidir.",
+      "exampleRu": "Феномен сознания, отсутствующий в отдельных нейронах, — яркий пример процессов эмерджентности в сложных нейронных сетях."
+    },
+    {
+      "id": "fc_tr_c2_16_2",
+      "front": "Öz örgütlenme",
+      "ipa": "[ÖZ ör-güt-len-me]",
+      "partOfSpeech": "tamlama",
+      "backUz": "O‘z-o‘zini tashkil etish (tashqi markaziy buyruqsiz ichki tartibning shakllanishi)",
+      "backRu": "Самоорганизация (возникновение внутреннего порядка без внешнего центрального управления)",
+      "example": "Kuş sürülerindeki kusursuz uçuş düzeni, merkezî bir komuta olmadan yerel etkileşimlerle işleyen öz örgütlenme ilkesine dayanır.",
+      "exampleUz": "Qushlar galasidagi benuqson parvoz tartibi markaziy buyruqsiz, mahalliy o‘zaro ta’sirlar orqali ishlaydigan o‘z-o‘zini tashkil etish tamoyiliga tayanadi.",
+      "exampleRu": "Безупречный строй птичьей стаи основан на принципе самоорганизации через локальные взаимодействия без центрального приказа."
+    },
+    {
+      "id": "fc_tr_c2_16_3",
+      "front": "Geri besleme döngüsü",
+      "ipa": "[ge-Rİ bes-le-me dön-gü-sü]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Qayta aloqa halqasi (tizim chiqishining o‘z kirishiga qayta ta’sir etish mexanizmi)",
+      "backRu": "Петля обратной связи (влияние выхода системы обратно на её вход)",
+      "example": "Buzulların erimesiyle yansımanın azalması ve ısınmanın hızlanması, iklim biliminde tehlikeli bir geri besleme döngüsü oluşturur.",
+      "exampleUz": "Muzliklarning erishi bilan nurni qaytarishning kamayishi va isishning tezlashishi iqlimshunoslikda xavfli qayta aloqa halqasini hosil qiladi.",
+      "exampleRu": "Таяние ледников, снижающее отражение света и ускоряющее потепление, образует в климатологии опасную петлю обратной связи."
+    },
+    {
+      "id": "fc_tr_c2_16_4",
+      "front": "Eşik etkisi",
+      "ipa": "[e-ŞİK et-ki-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ostona (chegara) effekti (omil muayyan me’yordan oshgandagina keskin natija berishi)",
+      "backRu": "Пороговый эффект (резкое изменение системы после превышения критического порога)",
+      "example": "Doğrusal olmayan ekolojik sistemlerde kirlilik uzun süre gizli birikir, ancak belirli bir eşik etkisi aşıldığında göl ekosistemi hızla çöker.",
+      "exampleUz": "Nochiziqli ekologik tizimlarda ifloslanish uzoq vaqt yashirin to‘planadi, ammo muayyan ostona effekti oshilganda ko‘l ekotizimi tez qulaydi.",
+      "exampleRu": "В нелинейных экосистемах загрязнение долго накапливается скрытно, но при преодолении порогового эффекта экосистема озера стремительно разрушается."
+    },
+    {
+      "id": "fc_tr_c2_16_5",
+      "front": "İndirgemecilik",
+      "ipa": "[in-dir-ge-me-ci-LİK]",
+      "partOfSpeech": "isim",
+      "backUz": "Reduksionizm (murakkab hodisani faqat eng quyi tarkibiy qismlarga tushirib izohlash)",
+      "backRu": "Редукционизм (сведение сложного явления к свойствам его простейших частей)",
+      "example": "Toplumsal krizleri yalnızca bireysel psikolojiye bağlayan katı indirgemecilik, yapısal ve kurumsal dinamikleri görünmez kılar.",
+      "exampleUz": "Ijtimoiy inqirozlarni faqat shaxsiy psixologiyaga bog‘laydigan qat’iy reduksionizm tuzilmaviy va institutsional dinamikalarni ko‘rinmas qilib qo‘yadi.",
+      "exampleRu": "Жёсткий редукционизм, сводящий социальные кризисы лишь к индивидуальной психологии, делает невидимой структурную динамику."
+    },
+    {
+      "id": "fc_tr_c2_16_6",
+      "front": "Bütüncülük",
+      "ipa": "[bü-tün-cü-LÜK]",
+      "partOfSpeech": "isim",
+      "backUz": "Xolizm (yaxlitlikni uning qismlari yig‘indisidan ustun ko‘ruvchi metodologik tamoyil)",
+      "backRu": "Холизм (методологический принцип приоритета целого над суммой его частей)",
+      "example": "Sistem kuramındaki bütüncülük ilkesi, alt sistemler arasındaki ilişkileri tek tek parçalardan daha belirleyici görür.",
+      "exampleUz": "Tizimlar nazariyasidagi xolizm tamoyili quyi tizimlar o‘rtasidagi aloqalarni alohida qismlardan ko‘ra hal qiluvchiroq deb hisoblaydi.",
+      "exampleRu": "Принцип холизма в теории систем рассматривает связи между подсистемами как более определяющие, чем свойства отдельных элементов."
+    },
+    {
+      "id": "fc_tr_c2_16_7",
+      "front": "Dışsallık",
+      "ipa": "[dış-sal-LIK]",
+      "partOfSpeech": "isim",
+      "backUz": "Eksternaliya, tashqi ta’sir (iqtisodiy faoliyatning uchinchi shaxslarga narxda aks etmagan ta’siri)",
+      "backRu": "Экстерналия, внешний эффект (не учтённое в цене влияние экономической деятельности на третьих лиц)",
+      "example": "Sanayi tesislerinin nehirlere bıraktığı atıklar, piyasa fiyatlarına yansımayan ağır bir olumsuz dışsallık oluşturur.",
+      "exampleUz": "Sanoat korxonalarining daryolarga tashlagan chiqindilari bozor narxlarida aks etmaydigan og‘ir salbiy eksternaliya yaratadi.",
+      "exampleRu": "Отходы промышленных предприятий, сбрасываемые в реки, создают тяжёлую отрицательную экстерналию, не отражённую в рыночных ценах."
+    },
+    {
+      "id": "fc_tr_c2_16_8",
+      "front": "Kavramsal göç",
+      "ipa": "[kav-ram-SAL göç]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Tushunchalar ko‘chishi (bir fandan tug‘ilgan terminning boshqa fanlarga tarqalishi)",
+      "backRu": "Миграция понятий (перенос термина из исходной дисциплины в другие области науки)",
+      "example": "Termodinamikten bilgi kuramına ve sosyolojiye uzanan entropi terimi, bilim tarihindeki en verimli kavramsal göç örneklerinden biridir.",
+      "exampleUz": "Termodinamikadan axborot nazariyasi va sotsiologiyaga yoyilgan entropiya atamasi fan tarixidagi eng samarali tushunchalar ko‘chishi namunalaridan biridir.",
+      "exampleRu": "Термин «энтропия», перешедший из термодинамики в теорию информации и социологию, — один из самых плодотворных примеров миграции понятий."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c2_16_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Fizik Profesörü: İktisat ve ekoloji bölümleri bizim «faz geçişi» ile «eşik etkisi» kavramlarımızı aldığında ortada bilimsel kesinlik değil, yalnızca süslü bir edebî benzetme kalıyor.",
+        "Karmaşık Sistemler Uzmanı: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Fanlararo kengashda `analoji` bilan `izomorfizm` farqini ochib, konstruktiv ilmiy javob beruvchi eng kuchli C2 replikani tanlang:",
+      "textRu": "Выберите наиболее сильную реплику уровня C2 на междисциплинарном совете, разводящую `analoji` и `izomorfizm`:",
+      "options": [
+        "Kavramsal eşleme yapılmadan aktarılan terimlerin terminolojik uyuşmazlık doğuracağı uyarınız haklı; ancak kritik eşik aşıldığında olumlu geri beslemeyle tetiklenen ani sistem çöküşleri yüzeysel bir analoji değil, doğrusal olmayan dinamikler arasında kurulan yapısal bir izomorfizmdir — yeter ki soyutlama düzeyi ve sınır koşulları açıkça tanımlansın.",
+        "Bence fizik kavramlarını sosyal bilimlere taşırken hiçbir sınır koşulu belirtmeye gerek yoktur; zaten tüm disiplinlerde her sözcük aynı anlamı taşır.",
+        "Haklısınız, bu yüzden sosyal bilimler yalnızca katı indirgemecilikle yetinmeli ve sistem kuramı kavramlarını tamamen terk etmelidir.",
+        "İzomorfizm ile biyolojik homoloji zaten aynı şey olduğu için ekonomi modellerini doğrudan termodinamik yasalarıyla eşitlemek yeterlidir."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variant e’tirozning ilmiy asosini tan oladi, `analoji` bilan `izomorfizm`ni aniq farqlaydi va `soyutlama düzeyi / sınır koşulları` sharti bilan fanlararo kelishuv taklif etadi.",
+      "explanationRu": "1-й вариант признаёт обоснованность предупреждения, точно разводит `analoji` и `izomorfizm` и предлагает строгое решение через фиксацию `soyutlama düzeyi` и `sınır koşulları`.",
+      "explanations": [
+        "To‘g‘ri! Yuqori C2 akademik bahs madaniyati va terminologik aniqlikka 100% mos.",
+        "Chegaraviy shartlarni belgilamaslik aynan `terminolojik uyuşmazlık`ka olib keladi.",
+        "Qat’iy `indirgemecilik` murakkab tizimlardagi `belirme` va `çoklu nedensellik`ni izohlay olmaydi.",
+        "`İzomorfizm` (tuzilmaviy matematik moslik) bilan `homoloji` (umumiy evolyutsion kelib chiqish) bir xil tushuncha emas."
+      ]
+    },
+    {
+      "id": "q_tr_c2_16_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Fanlararo murakkab tizimlar va iqtisodiy-metodologik atamalarni ularning aniq ilmiy ta’rifi bilan juftlang:",
+      "textRu": "Сопоставьте междисциплинарные системные и экономико-методологические термины с их точными определениями:",
+      "options": [],
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "izomorfizm",
+          "right": "ikki turli tizim o‘rtasida tuzilmani saqlovchi bir qiymatli matematik moslik"
+        },
+        {
+          "id": "p2",
+          "left": "belirme",
+          "right": "alohida qismlarda bo‘lmagan yangi xossaning yaxlit tizim darajasida yuzaga chiqishi"
+        },
+        {
+          "id": "p3",
+          "left": "homeostaz",
+          "right": "ochiq tizimning tashqi o‘zgarishlarga qaramay ichki muhit barqarorligini saqlashi"
+        },
+        {
+          "id": "p4",
+          "left": "dışsallık",
+          "right": "iqtisodiy faoliyatning uchinchi shaxslarga bozor narxida aks etmagan ta’siri"
+        }
+      ],
+      "explanation": "`izomorfizm` = tuzilmaviy moslik, `belirme` = emerjentlik, `homeostaz` = ichki muhit barqarorligi, `dışsallık` = eksternaliya.",
+      "explanationRu": "`izomorfizm` — структурное соответствие, `belirme` — эмерджентность, `homeostaz` — внутреннее равновесие, `dışsallık` — экстерналия."
+    },
+    {
+      "id": "q_tr_c2_16_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Fanlararo integratsiya pog‘onalari (`çok disiplinli`, `disiplinler arası`, `disiplinler üstü`) hamda o‘xshashlik turlari (`analoji`, `izomorfizm`, `homoloji`) qaysi bandda 100% aniq qiyoslangan?",
+      "textRu": "В каком варианте на 100% точно сопоставлены уровни интеграции дисциплин и типы структурного сходства?",
+      "options": [
+        "`Çok disiplinli` — fanlar yonma-yon ishlaydi; `disiplinler arası` — metod va tushuncha almashadi; `disiplinler üstü` — fan chegaralaridan yuqori umumiy nazariy tizim quradi; `homoloji` esa `izomorfizm`dan farqli o‘laroq umumiy evolyutsion kelib chiqishga tayanadi",
+        "`Çok disiplinli` eng yuqori integratsiya bosqichi bo‘lib, `disiplinler üstü` dan kengroq; `analoji` esa `izomorfizm`dan qat’iyroq matematik moslikni bildiradi",
+        "`Disiplinler üstü` faqat ikki fanning bitta binoda ishlashini anglatadi; `homoloji` esa faqat iqtisodiyotdagi `bilgi asimetrisi`ni o‘lchaydi",
+        "`Analoji`, `homoloji` va `taksonomi` bir xil ma’noda bo‘lib, faqat `kaos kuramı`dagi `başlangıç koşulu`ni hisoblash uchun qo‘llanadi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Integratsiya o‘sish tartibi: `çok disiplinli` < `disiplinler arası` < `disiplinler üstü`; `izomorfizm` matematik tuzilma mosligi, `homoloji` esa umumiy kelib chiqishga asoslangan o‘xshashlikdir.",
+      "explanationRu": "Восходящая шкала: `çok disiplinli` < `disiplinler arası` < `disiplinler üstü`; `homoloji` опирается на общее происхождение в отличие от математического `izomorfizm`.",
+      "explanations": [
+        "To‘g‘ri! Barcha olti atamaning ilmiy chegarasi benuqson ta’riflangan.",
+        "Tartib teskari berilgan (`disiplinler üstü` eng yuqori bosqich, `izomorfizm` esa `analoji`dan qat’iyroq).",
+        "`Disiplinler üstü` ma’muriy joylashuv emas, umumiy konseptual sintez; `homoloji` biologik/tuzilmaviy kelib chiqish atamasidir.",
+        "`Taksonomi` — iyerarxik tasnif tizimi bo‘lib, `analoji` yoki `başlangıç koşulu` bilan sinonim emas."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c2_16_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Ishlab chiqarishning bozor narxiga kirmagan ekologik ziyonini hisobga oluvchi, chiziqli bo‘lmagan chegaraviy sakrashlarga chidamli va axborot tengsizligini kamaytiruvchi tizim» tasviriga qaysi C2 turkcha jumla eng aniq mos tushadi?",
+    "textRu": "Закрепление: какое турецкое предложение уровня C2 точнее всего описывает систему, учитывающую неучтённый экологический ущерб, устойчивую к нелинейным пороговым скачкам и снижающую информационное неравенство?",
+    "options": [
+      "Olumsuz dışsallıkları içselleştiren, doğrusal olmayan eşik etkilerine karşı yüksek dayanıklılık kapasitesi geliştiren ve bilgi asimetrisini azaltan döngüsel bir sistem",
+      "Olumsuz dış görünüşü yok sayan, doğrusal olmayan homolojiyi tek bir nedene indirgeyen ve sıfır toplamlı oyunu zorunlu kılan kurumsal bir sistem",
+      "Parametrik olmayan entropiyi katı determinizmle ortadan kaldıran ve olumlu geri besleme yoluyla homeostazı sürekli büyüten yalıtılmış bir alt sistem",
+      "Yalnızca çok disiplinli taksonomiyle yetinen, kavramsal göçü bütünüyle yasaklayan ve yüksek sistemik riski teşvik eden indirgemeci bir model"
+    ],
+    "correctIndex": 0,
+    "explanation": "1-variant barcha ilmiy ekvivalentlarni benuqson jamlaydi: `olumsuz dışsallık` (salbiy eksternaliya), `doğrusal olmayan eşik etkisi` (nochiziqli ostona effekti), `dayanıklılık kapasitesi` (rezilyentlik), `bilgi asimetrisi` (axborot tengsizligi) va `döngüsel` (aylanma).",
+    "explanationRu": "1-й вариант точно соединяет все термины: `olumsuz dışsallıklar`, `doğrusal olmayan eşik etkileri`, `dayanıklılık kapasitesi`, `bilgi asimetrisi` и `döngüsel sistem`.",
+    "explanations": [
+      "To‘g‘ri! Barcha 5 ta ilmiy tushuncha to‘g‘ri turkcha atamalari bilan berilgan.",
+      "`dış görünüş` (tashqi ko‘rinish), `sıfır toplamlı oyun` va `kurumsal` berilgan ta’rifga zid.",
+      "`Olumlu geri besleme` `homeostaz`ni saqlamaydi, aksincha og‘ishni kuchaytirib tizimni beqarorlashtiradi.",
+      "`İndirgemeci` va `sistemik riski teşvik eden` tasvir ma’nosiga butunlay qarama-qarshi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "kuram",
+      "turkishMeaningUz": "ilmiy nazariya, teoriya (`kuramsal` = nazariy)",
+      "turkishMeaningRu": "научная теория (`kuramsal` = теоретический)",
+      "uzbekLookalike": "kurum / qurum (tashkilot/muassasa)",
+      "uzbekMeaning": "muassasa, idora, tashkilot (TR: `kurum`, `kurumsal`)",
+      "exampleTr": "Yeni sistem kuramı, klasik kuramsal modellerin açıklayamadığı doğrusal olmayan faz geçişlerini ortaya koyuyor."
+    },
+    {
+      "turkish": "dışsallık",
+      "turkishMeaningUz": "eksternaliya — iqtisodiy faoliyatning uchinchi shaxslarga narxda aks etmagan ta’siri",
+      "turkishMeaningRu": "экстерналия — неучтённое в рыночной цене влияние на третьих лиц",
+      "uzbekLookalike": "tashqilik / tashqi ko‘rinish",
+      "uzbekMeaning": "tashqi qiyofa yoki ko‘rinish (TR: `dış görünüş`)",
+      "exampleTr": "Karbon vergisi, sanayi üretiminin yarattığı olumsuz dışsallığı piyasa fiyatına yansıtmayı hedefler."
+    },
+    {
+      "turkish": "belirme",
+      "turkishMeaningUz": "emerjentlik — quyi qismlarda bo‘lmagan yangi xossaning yaxlit tizim darajasida yuzaga chiqishi",
+      "turkishMeaningRu": "эмерджентность — возникновение качественно новых системных свойств",
+      "uzbekLookalike": "belgi / ko‘rinish",
+      "uzbekMeaning": "oddiy alomat yoki ko‘zga tashlanish (TR: `belirti / görünme`)",
+      "exampleTr": "Karmaşıklık kuramında belirme, tekil bileşenlerin etkileşiminden doğan öngörülemez bir üst düzey düzendir."
+    }
+  ],
+  "coversAuditGaps": [
+    "C2 interdisciplinary scientific vocabulary across systems theory, complexity science, evolutionary biology, ecology, and behavioral economics (75 core lemmas)",
+    "Distinguishing multidisciplinary vs interdisciplinary vs transdisciplinary frameworks, analogy vs isomorphism vs homology, öztürkçe vs international scientific doublets, and kuram/kurum false-friend precision"
+  ],
+  "culturalNoteUz": "Turkiyada 1930-yillardan buyon davom etgan «Dil Devrimi» (Til inqilobi) an’anasi ilmiy terminologiyada noyob qo‘sh qatlam yaratdi: bugun Boğaziçi, ODTÜ va İTÜ kabi universitetlarda `kuram` (teori), `belirme` (emerjans), `öz örgütlenme` (self-organization), `indirgemecilik` (redüksiyonizm), `bütüncülük` (holizm), `olasılıkçılık` (probabilizm) kabi sof turkcha atamalar xalqaro `entropi`, `homeostaz`, `izomorfizm`, `epigenetik` terminlari bilan yonma-yon ishlatiladi. C2 darajasidagi tadqiqotchi har ikki qatlamni erkin o‘qib tushunishi va o‘z maqolasida bir xil terminologik izchillikni saqlay olishi shart.",
+  "culturalNoteRu": "Традиция языковой реформы в Турции создала в научной терминологии уникальный двуслойный фонд: в ведущих университетах исконно турецкие термины (`kuram`, `belirme`, `öz örgütlenme`, `indirgemecilik`, `bütüncülük`) органично соседствуют с интернационализмами (`entropi`, `homeostaz`, `izomorfizm`, `epigenetik`). Исследователь уровня C2 свободно владеет обоими пластами и строго выдерживает терминологическую последовательность внутри публикации.",
+  "reviewStatus": "published"
+}

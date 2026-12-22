@@ -1,10 +1,15 @@
 {
   "id": "computer_m09",
   "title": "Kompyuter xavfsizligi va raqamli savodxonlik",
+  "titleRu": "Компьютерная безопасность и цифровая грамотность",
+  "descriptionRu": "Защита учётных записей, персональных данных и устройства от повседневных цифровых угроз.",
   "lessons": [
     {
       "title": "Kuchli parol yaratish va MFA",
+      "titleRu": "Создание надёжных паролей и MFA",
       "description": "Har akkauntga noyob parol tanlab, ko‘p bosqichli tasdiqlashni yoqing va tasdiqlash kodini sir tuting.",
+      "descriptionRu": "Используйте уникальный пароль для каждого аккаунта, включите многофакторную аутентификацию и храните коды подтверждения в тайне.",
+      "translationSource": "ai",
       "estimatedMinutes": 10,
       "difficulty": "easy",
       "objectives": [
@@ -12,34 +17,49 @@
         "MFA ning qo‘shimcha himoya vazifasini tushuntiradi.",
         "Kutilmagan tasdiqlash so‘rovini rad etib, kodni hech kimga bermaydi."
       ],
+      "objectivesRu": [
+        "Выбирает на примере преимущества длинного уникального пароля или парольной фразы (passphrase).",
+        "Объясняет роль MFA как дополнительного уровня защиты.",
+        "Отклоняет неожиданные запросы подтверждения входа и никому не передаёт коды."
+      ],
       "introduction": "Telefoningizga siz boshlamagan kirish uchun tasdiqlash xabari keldi. Parolni bilgan odam ham qo‘shimcha tasdiqlashsiz kira olmasligi mumkin; lekin siz so‘rovni o‘zingiz boshlamagan bo‘lsangiz, uni tasdiqlamang.",
+      "introductionRu": "На телефон пришло уведомление о подтверждении входа, который вы не начинали. Даже если кто-то узнал ваш пароль, дополнительное подтверждение способно остановить вход — но только если вы отклоните чужой запрос.",
       "explanation": [
         "Parol uzun va noyob bo‘lsa, boshqa saytlar buzilganda shu parol bilan boshqa akkauntingizga kirish qiyinlashadi. Har joyda bitta parol ishlatmang; ism, tug‘ilgan sana yoki “123456” kabi taxmin qilish oson qiymatni tanlamang. Ishonchli parol menejeri noyob parollarni saqlashga yordam berishi mumkin, lekin uning asosiy parolini himoyalang.",
         "MFA (ko‘p bosqichli tasdiqlash) paroldan tashqari yana bir dalil, masalan autentifikator ilovadagi vaqtinchalik kod, qurilma tasdig‘i yoki xavfsizlik kalitini so‘raydi. SMS kodi ham qo‘shimcha himoya beradi, lekin boshqa usullar mavjud bo‘lsa, xizmat tavsiya qilgan xavfsiz usulni tanlang. Hech bir usul xavfni butunlay yo‘q qilmaydi.",
         "Kutilmagan tasdiqlash so‘rovi parolingizni kimdir sinayotganini anglatishi mumkin. Uni rad eting, tasdiqlash kodini, recovery kodini yoki parolni qo‘ng‘iroq qilgan odamga ham bermang. Akkaunt xavfsizligi sahifasiga o‘zingiz rasmiy manzildan kirib, parolni yangilang va faol sessiyalarni tekshiring."
       ],
+      "explanationRu": [
+        "Если пароль длинный и уникальный, утечка на одном сайте не позволит злоумышленникам войти в другие ваши аккаунты. Не используйте один пароль везде и не выбирайте легко угадываемые значения вроде имени, даты рождения или «123456». Надёжный менеджер паролей помогает хранить уникальные пароли, но его главный пароль нужно тщательно защищать.",
+        "MFA (многофакторная аутентификация) требует помимо пароля второе подтверждение: например, временный код в приложении-аутентификаторе, подтверждение на устройстве или аппаратный ключ безопасности. SMS-код тоже добавляет защиту, но при наличии более надёжных вариантов лучше выбрать способ, рекомендованный сервисом. Ни один метод не сводит риск к абсолютному нулю.",
+        "Неожиданный запрос на подтверждение входа может означать, что кто-то пытается воспользоваться вашим паролем. Отклоните его и никому — даже позвонившему «сотруднику» — не сообщайте одноразовый код, код восстановления (recovery code) или пароль. Самостоятельно откройте официальную страницу безопасности аккаунта, смените пароль и проверьте активные сессии."
+      ],
       "terms": [
         {
           "term": "Noyob parol",
           "meaning": "Boshqa akkauntlarda ishlatilmaydigan parol.",
+          "meaningRu": "Пароль, который не используется ни в одном другом аккаунте.",
           "en": "Unique password",
           "ru": "Уникальный пароль"
         },
         {
           "term": "MFA",
           "meaning": "Kirishda ikki yoki undan ko‘p mustaqil tasdiq bosqichini talab qiladigan himoya.",
+          "meaningRu": "Защита, требующая два или более независимых этапа подтверждения при входе.",
           "en": "Multi-factor authentication",
           "ru": "Многофакторная аутентификация"
         },
         {
           "term": "Authenticator",
           "meaning": "Kirish tasdiqlash kodlarini yoki so‘rovlarini yaratadigan ilova/xizmat.",
+          "meaningRu": "Приложение или сервис, создающий одноразовые коды или запросы подтверждения входа.",
           "en": "Authenticator app",
           "ru": "Приложение-аутентификатор"
         },
         {
           "term": "Recovery code",
           "meaning": "Asosiy usul ishlamasa akkauntni tiklashga xizmat qilishi mumkin bo‘lgan zaxira kod.",
+          "meaningRu": "Резервный код, позволяющий восстановить доступ к аккаунту, если основной способ MFA недоступен.",
           "en": "Recovery code",
           "ru": "Резервный код"
         }
@@ -47,19 +67,25 @@
       "demonstration": [
         {
           "action": "Noyob parol yarating",
+          "actionRu": "Создайте уникальный пароль",
           "detail": "Uzun, taxmin qilish qiyin va boshqa akkauntlarda ishlatilmagan parol tanlang. Uni xabar yoki ochiq hujjatda saqlamang.",
+          "detailRu": "Придумайте длинный, трудно угадываемый пароль, не используемый в других аккаунтах. Не храните его в переписке или открытом документе.",
           "en": "Password",
           "ru": "Пароль"
         },
         {
           "action": "MFA sozlamasini toping",
+          "actionRu": "Найдите настройки MFA",
           "detail": "Xizmatning rasmiy Account security sahifasiga kiring; MFA yoki 2-Step Verification bo‘limini oching va mavjud usulni yoqing.",
+          "detailRu": "Откройте официальную страницу Account security сервиса, перейдите в раздел MFA или 2-Step Verification и включите доступный метод.",
           "en": "2-Step Verification",
           "ru": "Двухэтапная аутентификация"
         },
         {
           "action": "Zaxira va so‘rovni boshqaring",
+          "actionRu": "Сохраните резервные коды и контролируйте запросы",
           "detail": "Recovery kodlarini xavfsiz joyda saqlang; kutilmagan kirish tasdig‘ini rad eting va akkaunt xavfsizligini rasmiy sahifada ko‘ring.",
+          "detailRu": "Сохраните recovery-коды в надёжном месте; отклоняйте неожиданные запросы на вход и проверяйте безопасность аккаунта на официальной странице.",
           "en": "Backup codes / Deny",
           "ru": "Резервные коды / Отклонить"
         }
@@ -67,6 +93,7 @@
       "visual": {
         "kind": "flow",
         "title": "Kirishni ikki bosqichda himoyalash",
+        "titleRu": "Защита входа в два этапа",
         "labels": [
           "1. Noyob parol",
           "2. Xizmat MFA so‘raydi",
@@ -74,21 +101,40 @@
           "Tasdiqlash kodi: sir",
           "Recovery kodi: xavfsiz saqlang"
         ],
-        "caption": "Ikkinchi bosqich parolni almashtirmaydi; u qo‘shimcha himoya qatlamidir."
+        "labelsRu": [
+          "1. Уникальный пароль",
+          "2. Сервис запрашивает MFA",
+          "3. Подтверждайте только свой собственный вход",
+          "Код подтверждения: секрет",
+          "Recovery-коды: храните в безопасном месте"
+        ],
+        "caption": "Ikkinchi bosqich parolni almashtirmaydi; u qo‘shimcha himoya qatlamidir.",
+        "captionRu": "Второй этап не заменяет надёжный пароль — он служит дополнительным слоем защиты."
       },
       "activity": {
         "kind": "security",
         "goal": "Kutilmagan kirish tasdig‘iga xavfsiz javobni tanlang.",
+        "goalRu": "Выберите безопасную реакцию на неожиданный запрос подтверждения входа.",
         "instructions": [
           "Har bir akkaunt uchun parol qayta ishlatilgan-yo‘qligini ko‘rib chiqing.",
           "MFA yoqilganini simulyatsiyada belgilang.",
           "Siz boshlamagan so‘rovga Deny tanlab, keyin hisob xavfsizligini tekshiring."
         ],
-        "task": "Simulyatsiyada noyob parol va MFA tanlang; begona qurilmadan kelgan kutilmagan tasdiqni rad eting."
+        "instructionsRu": [
+          "Проверьте, не повторяются ли пароли в разных аккаунтах.",
+          "Включите MFA в симуляции.",
+          "Нажмите Deny (Отклонить) на чужой запрос и проверьте безопасность аккаунта."
+        ],
+        "task": "Simulyatsiyada noyob parol va MFA tanlang; begona qurilmadan kelgan kutilmagan tasdiqni rad eting.",
+        "taskRu": "В симуляции настройте уникальный пароль и MFA, а затем отклоните неожиданный запрос на вход с незнакомого устройства."
       },
       "examples": [
         "Email akkauntiga noyob parol va MFA o‘rnating, chunki email boshqa akkauntlarni tiklash uchun ishlatilishi mumkin.",
         "Bir marta foydalaniladigan kodni o‘zini xizmat xodimi deb tanishtirgan kishiga ham bermang."
+      ],
+      "examplesRu": [
+        "Настройте уникальный пароль и MFA в первую очередь для электронной почты, так как через неё часто восстанавливают доступ к другим аккаунтам.",
+        "Не диктуйте одноразовый код даже человеку, представившемуся сотрудником службы поддержки."
       ],
       "assignment": {
         "instructions": [
@@ -96,21 +142,38 @@
           "MFA sozlamasini rasmiy xizmat sahifasida toping yoki mavjudligini aniqlang.",
           "Recovery kodlarini kim ko‘rishi mumkinligini va kutilmagan tasdiqda nima qilishni yozing."
         ],
+        "instructionsRu": [
+          "Проверьте (не записывая сами пароли), не повторяется ли пароль в двух ваших важных аккаунтах.",
+          "Найдите раздел настроек MFA на официальной странице сервиса или уточните, поддерживается ли он.",
+          "Опишите, кто может видеть recovery-коды и как действовать при неожиданном запросе подтверждения."
+        ],
         "criteria": [
           "Parollarni akkauntlar orasida takrorlamaslikni tushuntiradi.",
           "MFA paroldan tashqari qatlam ekanini biladi.",
           "Kod va tasdiqlash so‘rovini maxfiy tutadi."
+        ],
+        "criteriaRu": [
+          "Объясняет, почему нельзя повторять пароли в разных аккаунтах.",
+          "Понимает, что MFA — дополнительный уровень поверх пароля.",
+          "Хранит коды и запросы подтверждения в тайне."
         ]
       },
       "quiz": [
         {
           "id": "q_lesson_computer_09_01_01",
           "prompt": "Bitta parolni email, bank va o‘yin akkauntlarida qayta ishlatgansiz. Qaysi o‘zgarish xavfni kamaytiradi?",
+          "promptRu": "Вы использовали один и тот же пароль для почты, банка и игрового аккаунта. Какое изменение снизит риск?",
           "options": [
             "Parolni do‘stga yuborib yodda saqlatish",
             "Tug‘ilgan kunni har joyda ishlatish",
             "Har akkauntga alohida uzun parol qo‘yib, MFA ni yoqish",
             "MFA kodlarini ochiq chatga yozish"
+          ],
+          "optionsRu": [
+            "Отправить пароль другу, чтобы помог запомнить",
+            "Использовать везде свою дату рождения",
+            "Установить отдельный длинный пароль для каждого аккаунта и включить MFA",
+            "Записать коды MFA в открытом чате"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -118,16 +181,29 @@
             "Tug‘ilgan kunni taxmin qilish oson.",
             "To‘g‘ri: noyob parollar bir sayt buzilganda boshqalariga kirishni qiyinlashtiradi, MFA qo‘shimcha qatlam bo‘ladi.",
             "Tasdiqlash kodini oshkor qilish himoyani chetlab o‘tishga yordam beradi."
+          ],
+          "explanationsRu": [
+            "Передача пароля другому человеку увеличивает риск.",
+            "Дату рождения легко угадать.",
+            "Верно: уникальные пароли изолируют утечки, а MFA добавляет второй рубеж защиты.",
+            "Раскрытие кодов подтверждения помогает обойти защиту."
           ]
         },
         {
           "id": "q_lesson_computer_09_01_02",
           "prompt": "Siz so‘ramagan kirish uchun telefonga “Approve sign-in?” chiqdi. Nima qilasiz?",
+          "promptRu": "На телефон пришло уведомление «Approve sign-in?» для входа, который вы не начинали. Что вы сделаете?",
           "options": [
             "Tasdiqlashni bosib, nima bo‘lishini ko‘rish",
             "Kod skrinshotini yuboruvchiga jo‘natish",
             "So‘rovni hammaga ulashish",
             "Deny ni tanlab, rasmiy akkaunt xavfsizligi sahifasini tekshirish"
+          ],
+          "optionsRu": [
+            "Нажму «Подтвердить», чтобы посмотреть, что будет",
+            "Отправлю скриншот кода отправителю",
+            "Перешлю уведомление всем знакомым",
+            "Выберу Deny (Отклонить) и проверю безопасность аккаунта на официальной странице"
           ],
           "correctIndex": 3,
           "explanations": [
@@ -135,16 +211,29 @@
             "Kod va tasdiqni boshqaga yubormang.",
             "Xabarni ulashish hisobni himoyalamaydi.",
             "To‘g‘ri: kutilmagan so‘rovni rad eting va akkauntni mustaqil tekshiring."
+          ],
+          "explanationsRu": [
+            "Подтверждение может пустить постороннего в ваш аккаунт.",
+            "Коды и подтверждения нельзя пересылать другим людям.",
+            "Пересылка уведомления не защищает учётную запись.",
+            "Верно: отклоните неожиданный запрос и самостоятельно проверьте аккаунт."
           ]
         },
         {
           "id": "q_lesson_computer_09_01_03",
           "prompt": "MFA nima qo‘shadi?",
+          "promptRu": "Что добавляет MFA?",
           "options": [
             "Internet tezligini oshiradi",
             "Paroldan tashqari yana bir tasdiqlash bosqichi",
             "Fayllarni zaxiralaydi",
             "Sayt nomini o‘zgartiradi"
+          ],
+          "optionsRu": [
+            "Увеличивает скорость интернета",
+            "Дополнительный этап подтверждения помимо пароля",
+            "Создаёт резервные копии файлов",
+            "Меняет название сайта"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -152,16 +241,29 @@
             "To‘g‘ri: MFA qo‘shimcha tasdiq talab qiladi.",
             "Backup alohida amaliyot.",
             "Domen yoki sayt nomi o‘zgarmaydi."
+          ],
+          "explanationsRu": [
+            "MFA не влияет на скорость интернет-соединения.",
+            "Верно: MFA запрашивает дополнительное подтверждение личности.",
+            "Резервное копирование — отдельная практика.",
+            "Домен и название сайта при этом не меняются."
           ]
         },
         {
           "id": "q_lesson_computer_09_01_04",
           "prompt": "Xizmatning support xodimi qo‘ng‘iroq qilib, bir martalik kodni aytishingizni so‘radi. To‘g‘ri javob?",
+          "promptRu": "Позвонил «сотрудник службы поддержки» и попросил продиктовать одноразовый код. Как правильно поступить?",
           "options": [
             "Kod maxfiyligini saqlash va qo‘ng‘iroqni rasmiy kanal orqali tekshirish",
             "Kod haqiqiy xizmatga tegishli bo‘lsa aytish",
             "Parol bilan birga kodni yuborish",
             "Kodlarni eslab qolish uchun guruhga yozish"
+          ],
+          "optionsRu": [
+            "Сохранить код в тайне и проверить обращение через официальный канал сервиса",
+            "Назвать код, если он действительно пришёл от этого сервиса",
+            "Отправить код вместе с паролем",
+            "Написать коды в общую группу, чтобы не забыть"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -169,16 +271,29 @@
             "Haqiqiy kod ham akkauntga kirish uchun ishlatilishi mumkin.",
             "Parol va kodni birga berish hisobni ochib berishi mumkin.",
             "Guruhdagi har kim kodni ko‘rishi mumkin."
+          ],
+          "explanationsRu": [
+            "Верно: одноразовый код никому не передаётся, а звонок проверяется независимо.",
+            "Настоящий код как раз и нужен мошеннику для входа в ваш аккаунт.",
+            "Передача пароля и кода полностью открывает аккаунт.",
+            "В группе код увидят посторонние."
           ]
         },
         {
           "id": "q_lesson_computer_09_01_05",
           "prompt": "Recovery kodlari nimaga kerak?",
+          "promptRu": "Для чего нужны recovery-коды (резервные коды)?",
           "options": [
             "Internetdan bepul dastur olishga",
             "Do‘stlar bilan parol ulashishga",
             "Asosiy MFA usuliga kira olmaganda akkauntni tiklashga yordam berishi mumkin",
             "MFA ni hammaga o‘chirishga"
+          ],
+          "optionsRu": [
+            "Для бесплатного скачивания программ из интернета",
+            "Чтобы делиться паролями с друзьями",
+            "Чтобы восстановить доступ к аккаунту, если основной способ MFA недоступен",
+            "Чтобы отключить MFA у всех пользователей"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -186,6 +301,12 @@
             "Kodlar shaxsiy va maxfiy.",
             "To‘g‘ri: recovery kodlarini xizmat tavsiyasiga ko‘ra xavfsiz saqlang.",
             "Ular xavfsizlikni o‘chiradigan tugma emas."
+          ],
+          "explanationsRu": [
+            "Они не имеют отношения к установке программ.",
+            "Эти коды строго личные и секретные.",
+            "Верно: храните recovery-коды в надёжном месте по рекомендациям сервиса.",
+            "Они не являются кнопкой отключения безопасности."
           ]
         }
       ],
@@ -193,11 +314,20 @@
         "Har akkauntga noyob va uzun parol ishlating; MFA qo‘shimcha himoya beradi.",
         "O‘zingiz boshlamagan so‘rovni rad eting, parol va kodni hech kimga bermang."
       ],
+      "summaryRu": [
+        "Используйте длинный уникальный пароль для каждого аккаунта; MFA добавляет второй уровень защиты.",
+        "Отклоняйте чужие запросы входа и никому не передавайте пароли и одноразовые коды."
+      ],
       "commonMistakes": [
         "Bir martalik kodni “support” deb tanishtirgan odamga aytish.",
         "Kutilmagan tasdiqlash xabarini tekshirmasdan qabul qilish."
       ],
+      "commonMistakesRu": [
+        "Диктовать одноразовый код человеку, назвавшемуся службой поддержки.",
+        "Подтверждать неожиданный запрос на вход без проверки."
+      ],
       "reminder": "Keyingi darsda email va havolalardagi phishing belgilarini aniqlaysiz.",
+      "reminderRu": "На следующем уроке вы научитесь распознавать признаки фишинга в письмах и ссылках.",
       "sources": [
         "https://www.cisa.gov/secure-our-world/use-strong-passwords",
         "https://www.cisa.gov/secure-our-world/turn-mfa"
@@ -210,7 +340,10 @@
     },
     {
       "title": "Phishing, firibgarlik va shubhali xabarlarni aniqlash",
+      "titleRu": "Распознавание фишинга, мошенничества и подозрительных сообщений",
       "description": "Shoshiltirish, soxta havola va kutilmagan ilovani tanib, xavfsiz tekshirish hamda xabar berishni mashq qiling.",
+      "descriptionRu": "Учитесь замечать давление спешкой, поддельные ссылки и неожиданные вложения, безопасно проверять их и отправлять жалобу.",
+      "translationSource": "ai",
       "estimatedMinutes": 10,
       "difficulty": "easy",
       "objectives": [
@@ -218,34 +351,49 @@
         "Havolani bosmasdan domen va yuboruvchini mustaqil tekshiradi.",
         "Shubhali xabarni ochmasdan report qilib, hisobga oid chorani bajaradi."
       ],
+      "objectivesRu": [
+        "Находит в сообщении не менее трёх возможных признаков фишинга.",
+        "Независимо проверяет домен и отправителя, не переходя по ссылке.",
+        "Отправляет жалобу на подозрительное сообщение без открытия вложения и знает шаги защиты аккаунта."
+      ],
       "introduction": "Telefoningizga “hisobingiz bir soatda yopiladi, shu havolaga kiring” degan SMS keldi. Shoshiltirish sizni tekshirmasdan bosishga undaydi; biz xabarni xavfsiz tekshiramiz.",
+      "introductionRu": "На телефон пришло SMS: «Ваш аккаунт закроют через час, перейдите по ссылке». Спешка подталкивает нажать без проверки — разберём, как безопасно проверить такое сообщение.",
       "explanation": [
         "Phishing: firibgar o‘zini bank, maktab, yetkazib beruvchi yoki tanish odamdek ko‘rsatib, parol, pul yoki shaxsiy ma’lumot olishga urinadigan usul. Xabar email, SMS, qo‘ng‘iroq, ijtimoiy tarmoq yoki QR kod orqali kelishi mumkin.",
         "Belgilar: kutilmagan shoshilinch tahdid, sovrin va’dasi, notanish yuboruvchi, domen imlosidagi farq, parol yoki MFA kodini so‘rash, kutilmagan fayl yoki to‘lov talabi. Bitta belgi o‘zi xatni firibgar deb isbotlamasligi mumkin, lekin tekshirishga sabab bo‘ladi.",
         "Havolani bosmasdan rasmiy manzilni brauzerga o‘zingiz kiriting yoki xizmatning tanish raqami orqali bog‘laning. Xabarni tashkilotning report/junk funksiyasi yoki IT mas’uliga yuboring. Agar ma’lumot kiritib qo‘ygan bo‘lsangiz, qurilmangizda rasmiy saytdan parolni yangilang, MFA ni tekshiring va moliyaviy ma’lumot bo‘lsa bankka darhol xabar bering."
       ],
+      "explanationRu": [
+        "Фишинг (phishing) — это вид обмана, при котором мошенник выдаёт себя за банк, школу, службу доставки или знакомого, чтобы выманить пароль, деньги или личные данные. Сообщение может прийти по email, SMS, телефону, в соцсетях или через QR-код.",
+        "Типичные признаки: неожиданная срочная угроза, обещание приза, незнакомый отправитель, опечатки в домене, запрос пароля или кода MFA, неожиданное вложение или требование оплаты. Один признак сам по себе ещё не доказывает обман, но является серьёзным поводом для проверки.",
+        "Не нажимайте на ссылку — введите официальный адрес вручную в браузере или свяжитесь с организацией по известному официальному номеру. Используйте кнопку Report phishing / Junk или сообщите IT-специалисту. Если вы уже успели ввести данные, зайдите на официальный сайт со своего устройства, смените пароль, проверьте MFA и при утечке финансовых данных немедленно свяжитесь с банком."
+      ],
       "terms": [
         {
           "term": "Phishing",
           "meaning": "Ishonchli manbani taqlid qilib, ma’lumot yoki pul olishga qaratilgan aldov.",
+          "meaningRu": "Обман, имитирующий надёжный источник для кражи данных или денег.",
           "en": "Phishing",
           "ru": "Фишинг"
         },
         {
           "term": "Spoofing",
           "meaning": "Yuboruvchining ism, domen yoki telefon raqamini soxtalashtirib ko‘rsatish.",
+          "meaningRu": "Подмена отображаемого имени, домена или номера телефона отправителя.",
           "en": "Spoofing",
           "ru": "Подмена отправителя"
         },
         {
           "term": "Report phishing",
           "meaning": "Shubhali xabarni pochta xizmatiga yoki tashkilotga xabar qilish.",
+          "meaningRu": "Отправка жалобы на подозрительное сообщение в почтовый сервис или организацию.",
           "en": "Report phishing",
           "ru": "Сообщить о фишинге"
         },
         {
           "term": "Link preview",
           "meaning": "Havola ochilishidan oldin uning manzilini ko‘rish imkoniyati.",
+          "meaningRu": "Просмотр настоящего адреса ссылки до её открытия.",
           "en": "Link preview",
           "ru": "Предварительный просмотр ссылки"
         }
@@ -253,19 +401,25 @@
       "demonstration": [
         {
           "action": "Bosim va so‘rovni ajrating",
+          "actionRu": "Выделите давление и суть запроса",
           "detail": "Xabardagi muddat, qo‘rqitish, sovrin, parol yoki pul so‘rovini belgilang.",
+          "detailRu": "Обратите внимание на искусственную срочность, запугивание, обещание приза, запрос пароля или денег.",
           "en": "Urgency / Credential request",
           "ru": "Срочность / Запрос учетных данных"
         },
         {
           "action": "Manzilni mustaqil tekshiring",
+          "actionRu": "Проверьте адрес независимо",
           "detail": "Havolani bosmang; brauzerga tashkilot manzilini o‘zingiz kiriting yoki ishonchli kanaldan bog‘laning.",
+          "detailRu": "Не нажимайте на ссылку; введите адрес организации в браузере вручную или свяжитесь по надёжному каналу.",
           "en": "Type address manually",
           "ru": "Введите адрес вручную"
         },
         {
           "action": "Xabar bering",
+          "actionRu": "Сообщите о фишинге",
           "detail": "Pochta yoki tashkilotdagi Report phishing/Junk funksiyasidan foydalaning. Agar link ochilib ma’lumot kiritilgan bo‘lsa, akkaunt xavfsizligini darhol ko‘ring.",
+          "detailRu": "Воспользуйтесь функцией Report phishing / Junk в почте или организации. Если ссылка уже была открыта и данные введены, немедленно проверьте безопасность аккаунта.",
           "en": "Report phishing",
           "ru": "Сообщить о фишинге"
         }
@@ -273,6 +427,7 @@
       "visual": {
         "kind": "comparison",
         "title": "Shubhali xabarni baholash",
+        "titleRu": "Оценка подозрительного сообщения",
         "labels": [
           "Kim yubordi?",
           "Kutilganmi?",
@@ -280,21 +435,40 @@
           "Domen mosmi?",
           "Bosmasdan rasmiy kanalda tekshir"
         ],
-        "caption": "Logo va ismni ko‘chirish mumkin. Xabar so‘ragan maxfiy ma’lumotni email/SMS orqali bermang."
+        "labelsRu": [
+          "Кто отправил?",
+          "Ожидали ли вы это?",
+          "Какое действие просят?",
+          "Совпадает ли домен?",
+          "Проверьте через официальный канал без перехода"
+        ],
+        "caption": "Logo va ismni ko‘chirish mumkin. Xabar so‘ragan maxfiy ma’lumotni email/SMS orqali bermang.",
+        "captionRu": "Логотип и имя легко скопировать. Никогда не передавайте секретные данные по просьбе из письма или SMS."
       },
       "activity": {
         "kind": "phishing",
         "goal": "Xayoliy xabarni xavf belgisi bo‘yicha baholang va xavfsiz javobni tanlang.",
+        "goalRu": "Оцените учебное сообщение по признакам риска и выберите безопасный ответ.",
         "instructions": [
           "Xabar matni, yuboruvchi va namuna URL ni ko‘ring.",
           "Xavf belgilarini aniqlab, qaysi dalil yetishmasligini ayting.",
           "Linkni ochmasdan tekshirish va report usulini tanlang."
         ],
-        "task": "“Toshkent stipendiyasi: sovrinni olish uchun parolingizni kiriting” xabarini tahlil qiling; rasmiy stipendiya sayti orqali mustaqil tekshirib, simulyatsiyada Report ni tanlang."
+        "instructionsRu": [
+          "Изучите текст сообщения, отправителя и пример URL.",
+          "Определите признаки риска и каких подтверждений не хватает.",
+          "Выберите способ независимой проверки без открытия ссылки и отправку жалобы."
+        ],
+        "task": "“Toshkent stipendiyasi: sovrinni olish uchun parolingizni kiriting” xabarini tahlil qiling; rasmiy stipendiya sayti orqali mustaqil tekshirib, simulyatsiyada Report ni tanlang.",
+        "taskRu": "Разберите сообщение «Ташкентская стипендия: введите пароль для получения приза»; проверьте сведения на официальном сайте стипендии и выберите Report в симуляции."
       },
       "examples": [
         "Yetkazib beruvchidan kutilmagan boj puli so‘ralgan xatni rasmiy ilova yoki telefon raqamidan tekshiring.",
         "Direktor nomidan pul o‘tkazish so‘ralsa, tanish ichki telefon orqali tasdiqlang."
+      ],
+      "examplesRu": [
+        "Неожиданное письмо от «службы доставки» с требованием оплатить пошлину проверяйте через официальное приложение или телефон компании.",
+        "Если от имени директора просят срочно перевести деньги, подтвердите запрос по знакомому внутреннему телефону."
       ],
       "assignment": {
         "instructions": [
@@ -302,21 +476,38 @@
           "Har birida mustaqil tekshiruv uchun qaysi rasmiy kanal mosligini yozing.",
           "Report amali va ma’lumot allaqachon kiritilgan bo‘lsa ko‘riladigan qadamni ayting."
         ],
+        "instructionsRu": [
+          "Выделите признаки риска в трёх учебных примерах сообщений.",
+          "Для каждого случая укажите официальный канал для независимой проверки.",
+          "Опишите действие Report и шаги на случай, если данные уже были введены."
+        ],
         "criteria": [
           "Kamida uchta belgi yoki kontekst savolini aniqlaydi.",
           "Havolani bosmay, mustaqil kanal orqali tekshiradi.",
           "Xabar beradi va ma’lumot kiritilgan bo‘lsa hisobni himoya qiladi."
+        ],
+        "criteriaRu": [
+          "Определяет не менее трёх признаков риска или контрольных вопросов.",
+          "Проверяет информацию через независимый канал, не нажимая на ссылку.",
+          "Сообщает о фишинге и знает, как защитить скомпрометированный аккаунт."
         ]
       },
       "quiz": [
         {
           "id": "q_lesson_computer_09_02_01",
           "prompt": "Siz kutmagan “sovrin” xati parolingizni so‘raydi va 10 daqiqada tugashini aytadi. Qaysi belgilar bor?",
+          "promptRu": "Неожиданное письмо о «призе» просит ваш пароль и утверждает, что срок истекает через 10 минут. Какие признаки здесь есть?",
           "options": [
             "Faqat uzun mavzu",
             "Kutilmagan sovrin, shoshiltirish va parol so‘rovi",
             "Tanish rangli logo",
             "O‘zbek tilida yozilgani"
+          ],
+          "optionsRu": [
+            "Только длинная тема письма",
+            "Неожиданный приз, спешка и запрос пароля",
+            "Знакомый цветной логотип",
+            "То, что письмо написано на знакомом языке"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -324,16 +515,29 @@
             "To‘g‘ri: bu belgilar shoshilinch tekshiruv talab qiladi.",
             "Logoni ko‘chirib ishlatish mumkin.",
             "Til xabar ishonchliligini tasdiqlamaydi."
+          ],
+          "explanationsRu": [
+            "Длинная тема сама по себе не доказывает мошенничество.",
+            "Верно: сочетание этих признаков требует немедленной осторожности и проверки.",
+            "Логотип легко скопировать.",
+            "Язык письма не подтверждает его подлинность."
           ]
         },
         {
           "id": "q_lesson_computer_09_02_02",
           "prompt": "Maktab portali xabarida havola school-login.example ko‘rinishida. Qanday tekshirasiz?",
+          "promptRu": "В сообщении якобы от школьного портала указана ссылка school-login.example. Как её проверить?",
           "options": [
             "Xabar logotipi maktabnikiga o‘xshagani uchun kiritish",
             "Parolni linkga yozib ko‘rish",
             "Xabarni boshqa sinfga uzatish",
             "Havolani bosmay, portalning rasmiy domenini o‘zingiz ochib solishtirish"
+          ],
+          "optionsRu": [
+            "Ввести данные, потому что логотип похож на школьный",
+            "Попробовать ввести пароль по ссылке",
+            "Переслать сообщение в другой класс",
+            "Не нажимать на ссылку, а самому открыть официальный домен портала и сверить"
           ],
           "correctIndex": 3,
           "explanations": [
@@ -341,16 +545,29 @@
             "Parolni noma’lum manzilga kiritish hisobni xavfga qo‘yadi.",
             "Uzatish boshqalarga ham xavf tug‘diradi.",
             "To‘g‘ri: rasmiy saytni alohida oching va domenni tasdiqlang."
+          ],
+          "explanationsRu": [
+            "Логотип можно скопировать.",
+            "Ввод пароля на незнакомом адресе ставит аккаунт под угрозу.",
+            "Пересылка подвергает опасности и других учеников.",
+            "Верно: откройте официальный сайт отдельно и убедитесь в домене."
           ]
         },
         {
           "id": "q_lesson_computer_09_02_03",
           "prompt": "Noma’lum jo‘natuvchidan kelgan fayl “invoice.exe” deb nomlangan. Eng xavfsiz tanlov?",
+          "promptRu": "От неизвестного отправителя пришёл файл «invoice.exe». Какой выбор самый безопасный?",
           "options": [
             "Ochmasdan, jo‘natuvchini boshqa ishonchli kanal orqali tekshirish va report qilish",
             "Ikonkasi hujjatga o‘xshasa ishga tushirish",
             "Antivirusni o‘chirib ochish",
             "Faylni hammaga yuborish"
+          ],
+          "optionsRu": [
+            "Не открывать, проверить отправителя по надёжному каналу и отправить жалобу (report)",
+            "Запустить, если значок похож на документ",
+            "Отключить антивирус и открыть файл",
+            "Разослать файл знакомым"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -358,16 +575,29 @@
             "Ikonkani almashtirish fayl turini o‘zgartirmaydi.",
             "Himoyani o‘chirish xavfni oshiradi.",
             "Boshqalarga yuborish zararli fayl tarqalishiga olib kelishi mumkin."
+          ],
+          "explanationsRu": [
+            "Верно: неожиданный исполняемый файл нельзя запускать — сообщите о нём.",
+            "Значок можно подменить, но тип файла останется исполняемым.",
+            "Отключение защиты повышает риск заражения.",
+            "Пересылка может распространить вредоносный файл."
           ]
         },
         {
           "id": "q_lesson_computer_09_02_04",
           "prompt": "Phishing xabaridagi havolani bosib, parolingizni kiritib qo‘ydingiz. Keyingi tezkor qadam?",
+          "promptRu": "Вы перешли по фишинговой ссылке и успели ввести пароль. Какой срочный шаг нужно сделать?",
           "options": [
             "Xabarni o‘chirish va hech nima qilmaslik",
             "Parolni yuboruvchidan o‘chirishni so‘rash",
             "Rasmiy saytni o‘zingiz ochib parolni almashtirish, MFA/sessiyalarni tekshirish va xabar berish",
             "Barcha akkauntlarda shu parolni yana ishlatish"
+          ],
+          "optionsRu": [
+            "Удалить письмо и больше ничего не делать",
+            "Попросить отправителя удалить пароль",
+            "Самому открыть официальный сайт, сменить пароль, проверить MFA и сессии и сообщить о случае",
+            "Продолжить использовать этот же пароль в остальных аккаунтах"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -375,16 +605,29 @@
             "Firibgardan so‘rash hisobni himoyalamaydi.",
             "To‘g‘ri: rasmiy qurilmadan akkauntni himoyalab, faol sessiyalarni ko‘ring va xabar bering.",
             "Parolni qayta ishlatish boshqa akkauntlarni ham xavfga qo‘yadi."
+          ],
+          "explanationsRu": [
+            "Удаление письма не отменяет передачу уже введённого пароля.",
+            "Просить мошенника удалить данные бесполезно.",
+            "Верно: защитите аккаунт с официальной страницы, проверьте активные входы и сообщите о фишинге.",
+            "Повторное использование скомпрометированного пароля угрожает другим аккаунтам."
           ]
         },
         {
           "id": "q_lesson_computer_09_02_05",
           "prompt": "Tashkilot nomidan kelgan xat “hisobni tekshirish” uchun kod so‘raydi. Nima qilasiz?",
+          "promptRu": "Письмо от имени организации запрашивает код «для проверки аккаунта». Как вы поступите?",
           "options": [
             "Xizmat logosi bor deb kodni yuborish",
             "Kod bermay, tashkilotga xatdagi kontaktdan tashqari rasmiy kanal orqali murojaat qilish",
             "Kodni telefon ekranida ko‘rsatish",
             "MFA ni butunlay o‘chirib yuborish"
+          ],
+          "optionsRu": [
+            "Отправлю код, раз в письме есть логотип сервиса",
+            "Не передам код и обращусь в организацию по официальному каналу, не указанному в письме",
+            "Покажу код на экране телефона",
+            "Полностью отключу MFA"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -392,6 +635,12 @@
             "To‘g‘ri: tasdiqlash kodini sir tuting va aloqani mustaqil tekshiring.",
             "Kod ekrani ham maxfiy bo‘lishi kerak.",
             "MFA ni o‘chirish himoyani kamaytiradi."
+          ],
+          "explanationsRu": [
+            "Логотип не доказывает подлинность отправителя.",
+            "Верно: храните коды в тайне и проверяйте запрос через независимый канал.",
+            "Экран с кодом также нужно беречь от посторонних.",
+            "Отключение MFA снижает защиту учётной записи."
           ]
         }
       ],
@@ -399,11 +648,20 @@
         "Phishing shoshiltirishi yoki ishonchli manbani taqlid qilib ma’lumot so‘rashi mumkin.",
         "Havolani bosmasdan mustaqil tekshiring, report qiling va kiritilgan ma’lumotni zudlik bilan himoyalang."
       ],
+      "summaryRu": [
+        "Фишинг часто использует спешку или маскировку под надёжный источник, чтобы выманить данные.",
+        "Проверяйте запросы независимо без перехода по ссылке, жалуйтесь на фишинг и срочно защищайте аккаунт при утечке."
+      ],
       "commonMistakes": [
         "Tanish logo yoki ko‘rinadigan nomni dalil deb olish.",
         "Faqat xatni o‘chirib, allaqachon berilgan parolni almashtirmaslik."
       ],
+      "commonMistakesRu": [
+        "Принимать знакомый логотип или отображаемое имя за доказательство подлинности.",
+        "Ограничиваться удалением письма, не меняя уже введённый пароль."
+      ],
       "reminder": "Keyingi darsda shaxsiy ma’lumotni qayerda ulashish xavfsizligini ko‘rasiz.",
+      "reminderRu": "На следующем уроке вы разберётесь, какие личные данные и где безопасно передавать.",
       "sources": [
         "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
         "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
@@ -416,7 +674,10 @@
     },
     {
       "title": "Shaxsiy ma’lumotlar va maxfiylik",
+      "titleRu": "Персональные данные и конфиденциальность",
       "description": "Shaxsiy ma’lumotlarning qadrini bilib, qurilma va xizmatda keraksiz ulashish hamda ruxsatlarni kamaytiring.",
+      "descriptionRu": "Понимайте ценность личных данных и ограничивайте лишние разрешения и публикации на устройствах и в сервисах.",
+      "translationSource": "ai",
       "estimatedMinutes": 10,
       "difficulty": "easy",
       "objectives": [
@@ -424,34 +685,49 @@
         "Sayt yoki ilova so‘ragan ma’lumot vazifaga kerakligini baholaydi.",
         "Ulashish ruxsati, joylashuv va umumiy qurilma sozlamasini vazifaga mos boshqaradi."
       ],
+      "objectivesRu": [
+        "Классифицирует на примерах общедоступную, личную и особо чувствительную информацию.",
+        "Оценивает, действительно ли запрашиваемые сайтом или приложением данные нужны для задачи.",
+        "Настраивает права доступа, геолокацию и завершение сеанса на общих устройствах."
+      ],
       "introduction": "Tanlovda bepul sovg‘a olish uchun sayt pasport rasmi, uy manzili va telefon raqamini so‘rayapti. Bu ma’lumot sovg‘a uchun zarurmi? Ruxsat berishdan oldin ehtiyoj va xizmatni tekshiramiz.",
+      "introductionRu": "Сайт конкурса обещает бесплатный подарок, но просит фото паспорта, домашний адрес и номер телефона. Нужны ли эти сведения для подарка? Перед тем как что-то отправлять, оценим цель и надёжность сервиса.",
       "explanation": [
         "Shaxsiy ma’lumot odamni aniqlash yoki bog‘lashga yordam beradi: ism, telefon, email, manzil, surat, qurilma joylashuvi. Bank ma’lumoti, parol, MFA kodi, pasport nusxasi va tibbiy yozuv yanada sezgir bo‘lishi mumkin. Ma’lumotni ommaviy post, shaxsiy xabar va maxfiy xizmat shakli orasida farqlang.",
         "Sayt yoki ilovaga faqat vazifani bajarish uchun kerak bo‘lgan ma’lumotni bering. Mikrofon, kamera, kontaktlar yoki joylashuv ruxsati funksiyaga mos bo‘lsa va ishonchli ilova bo‘lsa ruxsat eting; keyin Settings/Настройки yoki ilova ruxsatlari bo‘limidan qayta ko‘rishingiz mumkin. Aniq menyu versiya va qurilmaga qarab o‘zgaradi.",
         "Internetga joylangan postni keyin o‘chirsangiz ham nusxa yoki skrinshot qolishi mumkin. Umumiy kompyuterda shaxsiy fayl qoldirmang, akkauntdan chiqing, brauzer parolni saqlamasin. Bulut faylida kim ko‘rishi va tahrirlashi mumkinligini tekshiring. Maxfiy ma’lumotni ishonchliligi noma’lum saytlarga yoki AI chatiga kiritmang."
       ],
+      "explanationRu": [
+        "Персональные данные позволяют опознать человека или связаться с ним: имя, телефон, email, адрес, фотография, геолокация устройства. Банковские реквизиты, пароли, коды MFA, копия паспорта и медицинские записи относятся к особо чувствительным данным. Всегда различайте публичный пост, личную переписку и форму официального сервиса.",
+        "Предоставляйте сайту или приложению только те сведения, которые действительно нужны для работы функции. Доступ к микрофону, камере, контактам или геолокации выдавайте только надёжному приложению, если он необходим; позже разрешения можно пересмотреть в Settings / Настройки. Точные названия разделов зависят от устройства и версии системы.",
+        "Даже если позже удалить публикацию в интернете, у кого-то может остаться копия или скриншот. На общем компьютере не оставляйте личные файлы, выходите из аккаунтов и не сохраняйте пароли в браузере. В облачных документах проверяйте, кто может их просматривать и редактировать. Не вводите конфиденциальные данные на сомнительных сайтах и в чатах с ИИ."
+      ],
       "terms": [
         {
           "term": "Shaxsiy ma’lumot",
           "meaning": "Shaxsni aniqlashga yoki u bilan bog‘lanishga yordam beradigan ma’lumot.",
+          "meaningRu": "Сведения, позволяющие идентифицировать человека или связаться с ним.",
           "en": "Personal information",
           "ru": "Персональные данные"
         },
         {
           "term": "Maxfiylik ruxsati",
           "meaning": "Ilova yoki sayt qaysi qurilma yoki ma’lumotdan foydalana olishini belgilaydi.",
+          "meaningRu": "Настройка, определяющая, к каким функциям устройства или данным имеет доступ приложение или сайт.",
           "en": "Privacy permission",
           "ru": "Разрешение конфиденциальности"
         },
         {
           "term": "Location",
           "meaning": "Qurilmaning taxminiy yoki aniq geografik joylashuv ma’lumoti.",
+          "meaningRu": "Сведения о приблизительном или точном географическом положении устройства.",
           "en": "Location",
           "ru": "Местоположение"
         },
         {
           "term": "Raqamli iz",
           "meaning": "Internetdagi post, rasm, izoh va faoliyat natijasida qoladigan ma’lumotlar.",
+          "meaningRu": "Совокупность данных, остающихся в интернете после публикаций, фото, комментариев и других действий.",
           "en": "Digital footprint",
           "ru": "Цифровой след"
         }
@@ -459,19 +735,25 @@
       "demonstration": [
         {
           "action": "Ma’lumot zarurligini so‘rang",
+          "actionRu": "Оцените необходимость данных",
           "detail": "Sayt so‘rayotgan har bir maydonni xizmat maqsadi bilan solishtiring; sovg‘a uchun pasport nusxasi kerak emasdek ko‘rinsa, davom etmang.",
+          "detailRu": "Сравните каждое запрашиваемое поле с целью сервиса: если для подарка просят копию паспорта, откажитесь от продолжения.",
           "en": "Privacy notice",
           "ru": "Политика конфиденциальности"
         },
         {
           "action": "Ruxsatni ko‘rib chiqing",
+          "actionRu": "Проверьте разрешения приложений",
           "detail": "Windows Settings qidiruviga Privacy yoki Privacy & security deb yozing. Ilova ruxsatlarini vazifaga qarab cheklang; menyu nomlari Windows versiyasida farq qilishi mumkin.",
+          "detailRu": "В поиске Windows Settings введите Privacy или Privacy & security. Ограничьте разрешения приложений в соответствии с задачами; названия пунктов зависят от версии Windows.",
           "en": "Privacy & security",
           "ru": "Конфиденциальность и безопасность"
         },
         {
           "action": "Ulashishni tekshiring",
+          "actionRu": "Проверьте настройки доступа",
           "detail": "Cloud fayl, post yoki profil uchun ko‘rinish darajasini ko‘ring; umumiy qurilmada akkauntdan chiqing va fayllarni olib qo‘ying.",
+          "detailRu": "Просмотрите видимость облачного файла, публикации или профиля; на общем компьютере выйдите из аккаунта и уберите личные файлы.",
           "en": "Sharing settings / Sign out",
           "ru": "Настройки доступа / Выйти"
         }
@@ -479,27 +761,46 @@
       "visual": {
         "kind": "hierarchy",
         "title": "Ma’lumotni sezgirligiga qarab o‘ylang",
+        "titleRu": "Оценивайте данные по уровню чувствительности",
         "labels": [
           "Ommaviy: tadbir haqida e’lon",
           "Shaxsiy: telefon, manzil, surat",
           "Juda sezgir: parol, MFA kodi, bank/pasport ma’lumoti",
           "Avval zarurat va qabul qiluvchini tekshiring"
         ],
-        "caption": "Ma’lumot qanchalik sezgir bo‘lsa, uni kimga va nima sababdan berayotganingizni shunchalik diqqat bilan tekshiring."
+        "labelsRu": [
+          "Общедоступные: объявление о мероприятии",
+          "Личные: телефон, адрес, фотография",
+          "Особо чувствительные: пароль, код MFA, банковские и паспортные данные",
+          "Сначала проверьте необходимость и получателя"
+        ],
+        "caption": "Ma’lumot qanchalik sezgir bo‘lsa, uni kimga va nima sababdan berayotganingizni shunchalik diqqat bilan tekshiring.",
+        "captionRu": "Чем чувствительнее информация, тем внимательнее нужно проверять, кому и зачем вы её передаёте."
       },
       "activity": {
         "kind": "security",
         "goal": "Qaysi ma’lumotni ulashish kerak yoki xavfli ekanini vaziyatga qarab tanlang.",
+        "goalRu": "Определите в каждой ситуации, какие данные допустимо передать, а какие передавать опасно.",
         "instructions": [
           "Xizmat nima uchun qaysi ma’lumotni so‘rayotganini o‘qing.",
           "Zarur, ortiqcha va maxfiy maydonlarni ajrating.",
           "Ruxsatni kamaytirish yoki xizmatni tark etish qarorini tanlang."
         ],
-        "task": "Rasm tahrirlash ilovasi kontaktlar va joylashuvga ruxsat so‘raydi. Vazifaga kerakmi deb baholab, faqat kerakli ruxsatni qoldiring."
+        "instructionsRu": [
+          "Прочитайте, какие данные и зачем запрашивает сервис.",
+          "Разделите поля на необходимые, избыточные и секретные.",
+          "Примите решение ограничить разрешения или покинуть сервис."
+        ],
+        "task": "Rasm tahrirlash ilovasi kontaktlar va joylashuvga ruxsat so‘raydi. Vazifaga kerakmi deb baholab, faqat kerakli ruxsatni qoldiring.",
+        "taskRu": "Приложение для редактирования фото запрашивает доступ к контактам и геолокации. Оцените, нужны ли они для задачи, и оставьте только необходимые разрешения."
       },
       "examples": [
         "Ommaviy e’londa uchrashuv joyini yozish mumkin, ammo uy manzilini hamma bilan bo‘lishish kerak emas.",
         "AI yordamchisidan matnni yaxshilashni so‘rasangiz, pasport raqami yoki boshqa birovning tibbiy ma’lumotini olib tashlang."
+      ],
+      "examplesRu": [
+        "В открытом объявлении можно указать место встречи, но не стоит публиковать свой домашний адрес для всех.",
+        "Если просите ИИ-помощника отредактировать текст, заранее уберите из него номер паспорта и чужие медицинские сведения."
       ],
       "assignment": {
         "instructions": [
@@ -507,21 +808,38 @@
           "Bir ilovaning kamera/joylashuv ruxsatini sozlamada tekshirish rejasini yozing.",
           "Umumiy kompyuterda akkaunt va shaxsiy faylni qanday yopishingizni sanang."
         ],
+        "instructionsRu": [
+          "Разберите три учебных запроса сервисов и обоснуйте, какие данные действительно нужны.",
+          "Составьте план проверки разрешений на камеру и геолокацию для одного приложения в настройках.",
+          "Перечислите действия по безопасному выходу из аккаунта и удалению личных копий на общем компьютере."
+        ],
         "criteria": [
           "Ma’lumotni sezgirligiga ko‘ra farqlaydi.",
           "Keraksiz ruxsat bermaslikni asoslaydi.",
           "Ulashish auditoriyasi va umumiy qurilmadagi sessiyani tekshiradi."
+        ],
+        "criteriaRu": [
+          "Различает данные по уровню их чувствительности.",
+          "Обосновывает отказ от избыточных разрешений.",
+          "Проверяет аудиторию публикаций и завершает сессии на общих устройствах."
         ]
       },
       "quiz": [
         {
           "id": "q_lesson_computer_09_03_01",
           "prompt": "Rasm chizish ilovasi kontaktlar ro‘yxatiga ruxsat so‘radi. Siz rasm chizmoqchisiz. Qaysi qaror ma’qul?",
+          "promptRu": "Приложение для рисования запросило доступ к списку контактов. Вы просто хотите рисовать. Какое решение разумно?",
           "options": [
             "Barcha ruxsatni avtomatik qabul qilish",
             "Ilovaga email parolini berish",
             "Ruxsat vazifaga kerakligini tekshirib, kerak bo‘lmasa rad etish",
             "Telefon kontaktlarini ommaviy post qilish"
+          ],
+          "optionsRu": [
+            "Автоматически одобрить все запросы",
+            "Передать приложению пароль от электронной почты",
+            "Оценить, нужен ли доступ для задачи, и отклонить его, если он не требуется",
+            "Опубликовать контакты телефона в открытом доступе"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -529,16 +847,29 @@
             "Email paroli ilova ruxsati sifatida berilmaydi.",
             "To‘g‘ri: vazifaga aloqasi bo‘lmagan ma’lumotni bermaslik ma’qul.",
             "Kontaktlarni ommaviy qilish boshqa odamlarning ma’lumotini ham tarqatadi."
+          ],
+          "explanationsRu": [
+            "Избыточные разрешения снижают уровень приватности.",
+            "Пароль от почты не является разрешением приложения.",
+            "Верно: не стоит открывать данные, не связанные с функцией программы.",
+            "Публикация контактов раскрывает личные данные других людей."
           ]
         },
         {
           "id": "q_lesson_computer_09_03_02",
           "prompt": "Qaysi biri juda sezgir ma’lumot?",
+          "promptRu": "Что из перечисленного относится к особо чувствительным данным?",
           "options": [
             "Bir martalik MFA kodi",
             "Ommaviy kutubxona ish vaqti",
             "Tadbir sarlavhasi",
             "Kompyuter klaviaturasi turi"
+          ],
+          "optionsRu": [
+            "Одноразовый код MFA",
+            "Режим работы городской библиотеки",
+            "Название мероприятия",
+            "Тип компьютерной клавиатуры"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -546,16 +877,29 @@
             "Bu umumiy ommaviy ma’lumot.",
             "Tadbir sarlavhasi odatda shaxsiy ma’lumot emas.",
             "Klaviatura turi shaxsni tasdiqlovchi maxfiy ma’lumot emas."
+          ],
+          "explanationsRu": [
+            "Верно: код MFA может использоваться для подтверждения входа в аккаунт.",
+            "Это общедоступная информация.",
+            "Название мероприятия обычно не является личными данными.",
+            "Тип клавиатуры не относится к секретным персональным данным."
           ]
         },
         {
           "id": "q_lesson_computer_09_03_03",
           "prompt": "Ijtimoiy tarmoqqa uyga ketganingizni va aniq manzilingizni hammaga post qilmoqchisiz. Nima qilish kerak?",
+          "promptRu": "Вы хотите опубликовать в соцсети для всех, что уехали из дома, и указать точный адрес. Как поступить?",
           "options": [
             "Postni public qilish, chunki keyin o‘chirsa bo‘ladi",
             "Postga pasport raqamini ham qo‘shish",
             "Joylashuvni do‘stlar bilan ochiq ulashish",
             "Auditoriyani va zaruriyatni ko‘rib, aniq manzilni oshkor qilmaslik"
+          ],
+          "optionsRu": [
+            "Сделать пост открытым, ведь потом его можно удалить",
+            "Добавить к посту ещё и номер паспорта",
+            "Открыто делиться геолокацией со всеми",
+            "Оценить аудиторию и необходимость и не раскрывать точный адрес"
           ],
           "correctIndex": 3,
           "explanations": [
@@ -563,16 +907,29 @@
             "Pasport raqami yanada sezgir.",
             "Joylashuvni ulashishda qabul qiluvchi va vaqtni tekshiring.",
             "To‘g‘ri: manzil va safar ma’lumoti xavf tug‘dirishi mumkin; auditoriyani cheklang."
+          ],
+          "explanationsRu": [
+            "Даже после удаления могут остаться копии и скриншоты.",
+            "Номер паспорта ещё более чувствителен.",
+            "Перед передачей геолокации проверяйте, кому и когда она видна.",
+            "Верно: адрес и информация об отъезде могут создать риски — ограничивайте аудиторию."
           ]
         },
         {
           "id": "q_lesson_computer_09_03_04",
           "prompt": "Umumiy kompyuterda emailga kirdingiz. Ish tugagach qaysi qadam muhim?",
+          "promptRu": "Вы зашли в почту на общем компьютере. Что важно сделать после завершения работы?",
           "options": [
             "Brauzer tabini ochiq qoldirish",
             "Akkauntdan chiqish, parolni saqlamaslik va shaxsiy faylni olib tashlash",
             "Parolni stolga yozish",
             "Hujjatni Downloads papkasida qoldirish"
+          ],
+          "optionsRu": [
+            "Оставить вкладку браузера открытой",
+            "Выйти из аккаунта, не сохранять пароль и убрать личные файлы",
+            "Записать пароль на стикере на столе",
+            "Оставить документ в папке Downloads"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -580,16 +937,29 @@
             "To‘g‘ri: sessiya va mahalliy nusxalarni yopish kerak.",
             "Parolni ko‘rinadigan joyda qoldirmang.",
             "Shaxsiy hujjatni umumiy qurilmada qoldirish maxfiylikni buzadi."
+          ],
+          "explanationsRu": [
+            "Открытая сессия может дать доступ следующему человеку.",
+            "Верно: нужно завершить сессию и убрать локальные копии.",
+            "Нельзя оставлять пароль на видном месте.",
+            "Личный документ на общем компьютере нарушает конфиденциальность."
           ]
         },
         {
           "id": "q_lesson_computer_09_03_05",
           "prompt": "Onlayn tanlov saytida sovrin olish uchun pasport rasmi so‘raldi, lekin xizmat haqida ma’lumot yo‘q. Nima qilasiz?",
+          "promptRu": "Сайт онлайн-конкурса просит фото паспорта ради приза, но сведений об организаторе нет. Ваши действия?",
           "options": [
             "Sovrin va’dasi uchun darhol yuborish",
             "Pasportni ochiq guruhga jo‘natish",
             "Ma’lumot bermay, tanlov va tashkilotchining rasmiyligini mustaqil tekshirish",
             "MFA kodini ham qo‘shish"
+          ],
+          "optionsRu": [
+            "Сразу отправить фото ради обещанного приза",
+            "Выложить фото паспорта в открытую группу",
+            "Ничего не отправлять и независимо проверить организатора и подлинность конкурса",
+            "Добавить туда же код MFA"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -597,6 +967,12 @@
             "Ochiq guruhga yuborish yanada xavfli.",
             "To‘g‘ri: maqsad va tashkilot ishonchliligini tekshirmaguncha sezgir ma’lumot bermang.",
             "MFA kodi hech kimga berilmaydi."
+          ],
+          "explanationsRu": [
+            "Обещание приза не оправдывает передачу лишних документов.",
+            "Отправка в открытую группу ещё опаснее.",
+            "Верно: не передавайте чувствительные данные без проверки цели и надёжности организатора.",
+            "Коды MFA никому не передаются."
           ]
         }
       ],
@@ -604,11 +980,20 @@
         "Shaxsiy ma’lumotni sezgirligiga va xizmat ehtiyojiga qarab ulashing.",
         "Ruxsatlarni ko‘rib chiqing, auditoriyani cheklang va umumiy qurilmadan chiqing."
       ],
+      "summaryRu": [
+        "Делитесь персональными данными с учётом их чувствительности и реальной необходимости.",
+        "Пересматривайте разрешения, ограничивайте аудиторию и выходите из аккаунтов на общих устройствах."
+      ],
       "commonMistakes": [
         "Ilova so‘ragan barcha ruxsatni vazifani tekshirmasdan berish.",
         "Post keyin o‘chirilsa iz qolmaydi deb o‘ylash."
       ],
+      "commonMistakesRu": [
+        "Одобрять все запрошенные приложением разрешения без проверки смысла.",
+        "Думать, что после удаления поста в сети не остаётся следов."
+      ],
       "reminder": "Keyingi darsda Windows himoyasi, yangilanish va zaxira nusxani birga ko‘rasiz.",
+      "reminderRu": "На следующем уроке вы изучите защиту Windows, обновления и резервное копирование.",
       "sources": [
         "https://learn.microsoft.com/en-us/windows/privacy/",
         "https://support.google.com/accounts/answer/13533235?hl=en"
@@ -621,7 +1006,10 @@
     },
     {
       "title": "Antivirus, yangilanishlar va zaxira nusxalar",
+      "titleRu": "Антивирус, обновления и резервные копии",
       "description": "Windows Security va yangilanishlar bilan himoyani kuchaytirib, muhim faylning tiklanadigan nusxasini rejalang.",
+      "descriptionRu": "Усиливайте защиту через Windows Security и обновления, а для важных файлов планируйте проверяемые резервные копии.",
+      "translationSource": "ai",
       "estimatedMinutes": 10,
       "difficulty": "easy",
       "objectives": [
@@ -629,34 +1017,49 @@
         "Windows Security va Windows Update holatini ko‘rish yo‘lini topadi.",
         "Muhim fayllar uchun alohida, tekshiriladigan zaxira nusxa rejasini tuzadi."
       ],
+      "objectivesRu": [
+        "Объясняет отдельные задачи антивируса, обновлений и резервного копирования.",
+        "Находит, где проверить состояние Windows Security и Windows Update.",
+        "Составляет план отдельного и проверяемого резервного копирования важных файлов."
+      ],
       "introduction": "Kompyuterga muhim kurs ishingiz saqlangan, lekin disk to‘lib qoldi va yangilanish xabari chiqdi. Himoya vositalari bir-birini to‘ldiradi; ularning har biri nimani qila olishini bilib olamiz.",
+      "introductionRu": "На компьютере хранится важная курсовая работа, но на диске почти закончилось место и пришло уведомление об обновлении. Средства защиты дополняют друг друга — разберёмся, за что отвечает каждое из них.",
       "explanation": [
         "Antivirus zararli dasturlarni topish va bloklashga yordam beradi. Windows 11 dagi Windows Security/Microsoft Defender ko‘plab qurilmalarda ichki himoyani beradi; menyu va boshqaruv tashkilot siyosatiga qarab farq qilishi mumkin. Antivirus barcha firibgarlik yoki xatoni to‘xtatmaydi, shuning uchun ehtiyotkor xatti-harakat ham zarur.",
         "Windows va dastur yangilanishlari xavfsizlik tuzatishlari va barqarorlik yaxshilanishlarini olib kelishi mumkin. Windows Update holatini Settings dan ko‘ring. Yangilash vaqtida quvvat va internet kerak bo‘lishi mumkin; noutbukni quvvatga ulang, ishni saqlang va noma’lum “update” havolasini bosmang.",
         "Backup: asl fayldan alohida saqlangan nusxa; asl disk buzilsa yoki fayl xato o‘chsa tiklashga yordam beradi. Muhim hujjatni ruxsatli bulutga yoki tashqi diskka nusxalang. Bulut sinxronlash o‘chirishni ham tarqatishi mumkin, shuning uchun versiya tarixi yoki alohida nusxani tekshiring. Zaxira borligini bilish uchun vaqti-vaqti bilan faylni ochib ko‘ring."
       ],
+      "explanationRu": [
+        "Антивирус помогает обнаруживать и блокировать вредоносные программы. В Windows 11 встроенная защита Windows Security / Microsoft Defender работает на большинстве устройств; в организациях настройки могут управляться администратором. Антивирус не остановит любой обман или ошибку пользователя, поэтому осторожность всё равно необходима.",
+        "Обновления Windows и программ приносят исправления безопасности и повышают стабильность. Состояние Windows Update проверяйте в Settings. Для установки могут потребоваться питание и интернет: подключите ноутбук к сети, сохраните работу и никогда не переходите по подозрительным ссылкам с «обновлением».",
+        "Резервная копия (backup) — это отдельная копия файла, помогающая восстановить данные при поломке диска или случайном удалении. Копируйте важные документы в одобренное облако или на внешний диск. Учтите, что синхронизация (sync) может распространить и удаление, поэтому проверяйте историю версий или отдельную копию. Периодически открывайте резервный файл, чтобы убедиться в его сохранности."
+      ],
       "terms": [
         {
           "term": "Antivirus",
           "meaning": "Zararli dasturlarni aniqlash yoki bloklashga yordam beradigan himoya dasturi.",
+          "meaningRu": "Защитная программа, помогающая выявлять и блокировать вредоносное ПО.",
           "en": "Antivirus",
           "ru": "Антивирус"
         },
         {
           "term": "Windows Update",
           "meaning": "Windows uchun yangilanishlarni tekshiradigan va o‘rnatadigan xizmat.",
+          "meaningRu": "Сервис Windows, проверяющий наличие и устанавливающий обновления системы.",
           "en": "Windows Update",
           "ru": "Центр обновления Windows"
         },
         {
           "term": "Backup",
           "meaning": "Asl ma’lumotdan alohida saqlanib, tiklashga yordam beradigan nusxa.",
+          "meaningRu": "Отдельная копия важных данных, созданная для восстановления при утере оригинала.",
           "en": "Backup",
           "ru": "Резервная копия"
         },
         {
           "term": "Sync",
           "meaning": "Bir necha qurilma yoki joydagi fayllarni moslab turadigan amal; o‘chirish ham sinxronlashishi mumkin.",
+          "meaningRu": "Поддержание одинаковых версий файлов между устройствами или папками; удаление тоже может синхронизироваться.",
           "en": "Sync",
           "ru": "Синхронизация"
         }
@@ -664,19 +1067,25 @@
       "demonstration": [
         {
           "action": "Windows himoyasini toping",
+          "actionRu": "Откройте защиту Windows",
           "detail": "Start qidiruviga Windows Security deb yozing; Virus & threat protection holatini ko‘ring. Tashkilot kompyuterida administrator sozlamani boshqarishi mumkin.",
+          "detailRu": "Введите Windows Security в поиске Start и проверьте раздел Virus & threat protection. На рабочем компьютере параметрами может управлять администратор.",
           "en": "Windows Security / Virus & threat protection",
           "ru": "Безопасность Windows / Защита от вирусов и угроз"
         },
         {
           "action": "Yangilanish holatini tekshiring",
+          "actionRu": "Проверьте статус обновлений",
           "detail": "Settings dan Windows Update ni oching va rasmiy yangilanish holatini ko‘ring. Muhim ishni saqlab, quvvatni ulang.",
+          "detailRu": "Откройте Windows Update через Settings и просмотрите официальный статус обновлений. Сохраните важные файлы и подключите питание.",
           "en": "Settings → Windows Update",
           "ru": "Параметры → Центр обновления Windows"
         },
         {
           "action": "Nusxani alohida saqlang",
+          "actionRu": "Сохраните отдельную копию",
           "detail": "Muhim hujjatni tashkilot ruxsat bergan bulut yoki tashqi diskka nusxalang; faylni qayta ochib, zaxira joyi va versiyasini tasdiqlang.",
+          "detailRu": "Скопируйте важный документ в разрешённое облако или на внешний диск, затем откройте копию и убедитесь в дате и содержимом.",
           "en": "Back up your files",
           "ru": "Резервное копирование файлов"
         }
@@ -684,27 +1093,46 @@
       "visual": {
         "kind": "flow",
         "title": "Himoyaning uch qatlami",
+        "titleRu": "Три слоя защиты",
         "labels": [
           "Antivirus: xavfni aniqlashga yordam",
           "Yangilanish: tuzatishlarni olib keladi",
           "Backup: yo‘qolgan faylni tiklashga yordam",
           "Har birini alohida tekshirish"
         ],
-        "caption": "Antivirus backup o‘rnini bosmaydi; backup ham yangilanish va xavfsiz odatlarni almashtirmaydi."
+        "labelsRu": [
+          "Антивирус: помогает выявлять угрозы",
+          "Обновления: приносят исправления",
+          "Backup: помогает восстановить потерянный файл",
+          "Каждый слой проверяется отдельно"
+        ],
+        "caption": "Antivirus backup o‘rnini bosmaydi; backup ham yangilanish va xavfsiz odatlarni almashtirmaydi.",
+        "captionRu": "Антивирус не заменяет резервную копию, а backup не отменяет необходимость обновлений и безопасных привычек."
       },
       "activity": {
         "kind": "security",
         "goal": "Himoya vositasi va xavfsiz nusxa rejasini mos vaziyatga bog‘lang.",
+        "goalRu": "Соотнесите средство защиты и план резервного копирования с подходящей ситуацией.",
         "instructions": [
           "Vaziyatda fayl o‘chganmi, dastur yangilanishi kerakmi yoki tahdid bormi aniqlang.",
           "Mos qatlamni tanlang.",
           "Zaxira nusxani qayta ochish orqali tekshirishni bajaring."
         ],
-        "task": "Muhim dars faylini ruxsatli tashqi diskka nusxalang; simulyatsiyada Windows Security va Windows Update holatini toping."
+        "instructionsRu": [
+          "Определите, что произошло: удалён файл, требуется обновление программы или обнаружена угроза.",
+          "Выберите соответствующий уровень защиты.",
+          "Проверьте резервную копию, открыв её повторно."
+        ],
+        "task": "Muhim dars faylini ruxsatli tashqi diskka nusxalang; simulyatsiyada Windows Security va Windows Update holatini toping.",
+        "taskRu": "Скопируйте важный учебный файл на разрешённый внешний диск; в симуляции найдите состояние Windows Security и Windows Update."
       },
       "examples": [
         "MFA va antivirus mavjud bo‘lsa ham, soxta bank havolasini tekshirish kerak.",
         "Bulutka fayl sinxronlangani zaxira borligini har doim anglatmaydi; o‘chirilish boshqa joyga ham o‘tishi mumkin."
+      ],
+      "examplesRu": [
+        "Даже при включённых MFA и антивирусе поддельные банковские ссылки нужно проверять самостоятельно.",
+        "Синхронизация файла с облаком не всегда равна независимому бэкапу: удаление может повториться на других устройствах."
       ],
       "assignment": {
         "instructions": [
@@ -712,21 +1140,38 @@
           "Muhim, shaxsiy bo‘lmagan hujjatga zaxira joyi tanlang.",
           "Zaxira nusxani qayta ochib, tiklash mumkinligini tekshirish rejasini tuzing."
         ],
+        "instructionsRu": [
+          "Запишите, как открыть Windows Security и Windows Update на вашем устройстве.",
+          "Выберите место для резервной копии важного учебного документа без личных секретов.",
+          "Опишите план периодической проверки, открывается ли резервная копия."
+        ],
         "criteria": [
           "Antivirus, update va backup vazifasini farqlaydi.",
           "Rasmiy Windows sozlamasidan holatni ko‘radi.",
           "Alohida nusxa yaratib, mavjudligini tekshiradi."
+        ],
+        "criteriaRu": [
+          "Различает задачи антивируса, обновлений и резервного копирования.",
+          "Проверяет состояние через официальные настройки Windows.",
+          "Создаёт отдельную копию и проверяет её доступность."
         ]
       },
       "quiz": [
         {
           "id": "q_lesson_computer_09_04_01",
           "prompt": "Windows Security tekshiruvni yakunladi. Bu hujjatning zaxira nusxasi borligini anglatadimi?",
+          "promptRu": "Windows Security завершил проверку. Означает ли это, что у вашего документа есть резервная копия?",
           "options": [
             "Ha, antivirus barcha faylni avtomatik nusxalaydi",
             "Faqat kompyuterni qayta yoqsangiz",
             "Faqat Wi-Fi ni o‘chirsangiz",
             "Yo‘q, antivirus va backup alohida vazifa"
+          ],
+          "optionsRu": [
+            "Да, антивирус автоматически копирует все файлы",
+            "Только если перезагрузить компьютер",
+            "Только если выключить Wi-Fi",
+            "Нет, антивирус и backup решают разные задачи"
           ],
           "correctIndex": 3,
           "explanations": [
@@ -734,16 +1179,29 @@
             "Qayta yuklash nusxa yaratmaydi.",
             "Wi-Fi ni o‘chirish backup emas.",
             "To‘g‘ri: antivirus tahdidni qidiradi, backup alohida nusxa yaratadi."
+          ],
+          "explanationsRu": [
+            "Сканирование Windows Security не создаёт резервных копий.",
+            "Перезагрузка не создаёт резервную копию.",
+            "Отключение Wi-Fi не является резервным копированием.",
+            "Верно: антивирус ищет угрозы, а backup создаёт отдельную копию файлов."
           ]
         },
         {
           "id": "q_lesson_computer_09_04_02",
           "prompt": "Noma’lum SMS da “Windows yangilanishini shu havoladan o‘rnating” deyilgan. Nima qilasiz?",
+          "promptRu": "В неизвестном SMS написано «установите обновление Windows по этой ссылке». Как вы поступите?",
           "options": [
             "Havolani bosib administrator sifatida o‘rnatish",
             "Windows Update ni Settings orqali o‘zim ochib tekshirish",
             "Antivirusni o‘chirish",
             "Xabarni guruhga yuborish"
+          ],
+          "optionsRu": [
+            "Перейду по ссылке и установлю от имени администратора",
+            "Самостоятельно открою Windows Update через Settings и проверю наличие обновлений",
+            "Отключу антивирус",
+            "Перешлю сообщение в группу"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -751,16 +1209,29 @@
             "To‘g‘ri: noma’lum havoladagi update so‘roviga ergashmay, Windows Update ni Settings orqali o‘zingiz tekshiring.",
             "Himoyani o‘chirish xavfni oshiradi.",
             "Yuborish boshqalarga xavf tarqatadi."
+          ],
+          "explanationsRu": [
+            "Неизвестная ссылка может установить вредоносную программу.",
+            "Верно: не переходите по сомнительным ссылкам, проверяйте Windows Update самостоятельно в Settings.",
+            "Отключение защиты повышает риски.",
+            "Пересылка распространяет угрозу среди других."
           ]
         },
         {
           "id": "q_lesson_computer_09_04_03",
           "prompt": "Muhim faylni bulut papkaga ko‘chirdingiz; keyin tasodifan o‘chirdingiz va boshqa qurilmada ham yo‘qoldi. Bu nimani ko‘rsatadi?",
+          "promptRu": "Вы перенесли важный файл в синхронизируемую облачную папку, затем случайно удалили его — и он исчез на другом устройстве. О чём это говорит?",
           "options": [
             "Bulut hech qachon nusxa saqlamaydi",
             "Antivirus faylni yashirdi",
             "Sync o‘chirishni ham tarqatishi mumkin; alohida versiya yoki backup reja kerak",
             "Wi-Fi nomi o‘zgardi"
+          ],
+          "optionsRu": [
+            "Облако никогда не хранит копии",
+            "Антивирус спрятал файл",
+            "Синхронизация (Sync) может распространять удаление; нужна история версий или отдельный план backup",
+            "Изменилось название Wi-Fi"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -768,16 +1239,29 @@
             "Antivirus holatni tushuntirmaydi.",
             "To‘g‘ri: sinxronlash backup bilan aynan bir xil emas; versiya tarixini yoki alohida nusxani tekshiring.",
             "Tarmoq nomi fayl nusxasini boshqarmaydi."
+          ],
+          "explanationsRu": [
+            "В облачных сервисах бывают корзина и история версий, но условия зависят от сервиса.",
+            "Антивирус не объясняет такую ситуацию.",
+            "Верно: sync и backup — не одно и то же; проверяйте историю версий или отдельную копию.",
+            "Название сети не управляет копиями файлов."
           ]
         },
         {
           "id": "q_lesson_computer_09_04_04",
           "prompt": "Yangilanishni o‘rnatishdan oldin noutbukda nima qilish ma’qul?",
+          "promptRu": "Что разумно сделать на ноутбуке перед установкой системного обновления?",
           "options": [
             "Ishni saqlab, qurilmani quvvatga ulash va Settings dagi holatni ko‘rish",
             "Barcha faylni o‘chirish",
             "Noma’lum “cleaner” o‘rnatish",
             "Tok simini jarayon o‘rtasida tortish"
+          ],
+          "optionsRu": [
+            "Сохранить работу, подключить питание и проверить статус в Settings",
+            "Удалить все личные файлы",
+            "Установить неизвестную программу-«чистильщик»",
+            "Выдернуть кабель питания в середине процесса"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -785,16 +1269,29 @@
             "Fayl o‘chirish yangilanish talab qilmaydi.",
             "Noma’lum dastur qo‘shish xavf tug‘dirishi mumkin.",
             "Quvvatni uzish yangilanishni buzishi mumkin."
+          ],
+          "explanationsRu": [
+            "Верно: сохранение работы и питание делают процесс обновления безопаснее.",
+            "Удаление файлов для обновления не требуется.",
+            "Неизвестные программы могут оказаться опасными.",
+            "Отключение питания может повредить установку обновления."
           ]
         },
         {
           "id": "q_lesson_computer_09_04_05",
           "prompt": "Tashqi diskka nusxalagan hujjat zaxira bo‘ldimi, qanday tekshirasiz?",
+          "promptRu": "Как убедиться, что документ действительно сохранился на внешнем диске как резервная копия?",
           "options": [
             "Disk belgisi bor deb taxmin qilish",
             "Asl faylni darhol o‘chirish",
             "Fayl nomini xotirada saqlash",
             "Diskka o‘tib faylni ochib, sana va mazmunni tekshirish"
+          ],
+          "optionsRu": [
+            "Предположить, что всё в порядке, раз виден значок диска",
+            "Сразу удалить исходный файл",
+            "Просто запомнить имя файла",
+            "Перейти на диск, открыть файл и проверить дату и содержимое"
           ],
           "correctIndex": 3,
           "explanations": [
@@ -802,6 +1299,12 @@
             "Nusxani sinamaguncha aslini o‘chirmang.",
             "Nomni eslab qolish nusxa yaratmaydi.",
             "To‘g‘ri: fayl nusxasini ochib ko‘rish uning mavjud va o‘qiladiganligini tekshiradi."
+          ],
+          "explanationsRu": [
+            "Значок диска не доказывает, что нужный файл скопирован без ошибок.",
+            "Не удаляйте оригинал, пока не проверите копию.",
+            "Запоминание имени не создаёт копию.",
+            "Верно: открытие копии подтверждает, что файл существует и читается."
           ]
         }
       ],
@@ -809,11 +1312,20 @@
         "Antivirus tahdidni aniqlashga, yangilanish tuzatishlarga, backup faylni tiklashga yordam beradi.",
         "Nusxani asl fayldan alohida saqlang va vaqti-vaqti bilan ochib tekshiring."
       ],
+      "summaryRu": [
+        "Антивирус помогает выявлять угрозы, обновления закрывают уязвимости, а backup помогает восстановить файлы.",
+        "Храните резервную копию отдельно от оригинала и периодически проверяйте её открытие."
+      ],
       "commonMistakes": [
         "Antivirusni barcha xavfsizlik va zaxira vazifasini bajaradi deb hisoblash.",
         "Cloud sync ni mustaqil zaxira bilan adashtirish."
       ],
+      "commonMistakesRu": [
+        "Считать, что антивирус решает все задачи безопасности и резервного копирования.",
+        "Путать облачную синхронизацию с независимой резервной копией."
+      ],
       "reminder": "Keyingi darsda raqamli iz, onlayn odob va AI javoblarini tekshirishni o‘rganasiz.",
+      "reminderRu": "На следующем уроке вы изучите сетевой этикет, цифровой след и ответственную проверку ответов ИИ.",
       "sources": [
         "https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-security-center-antivirus",
         "https://support.microsoft.com/en-us/windows/windows-update-faq-8a903416-6f45-0718-f5c7-375e92dddeb2",
@@ -827,7 +1339,10 @@
     },
     {
       "title": "Internet etiketi, raqamli iz va sun’iy intellektdan mas’uliyatli foydalanish",
+      "titleRu": "Сетевой этикет, цифровой след и ответственное использование ИИ",
       "description": "Hurmat bilan muloqot qiling, iz qoldiradigan postni o‘ylang va AI bergan muhim ma’lumotni mustaqil tekshiring.",
+      "descriptionRu": "Общайтесь уважительно, думайте о цифровом следе публикаций и независимо проверяйте важные сведения от ИИ.",
+      "translationSource": "ai",
       "estimatedMinutes": 10,
       "difficulty": "easy",
       "objectives": [
@@ -835,34 +1350,49 @@
         "Post yoki izohning kelajakdagi raqamli izini baholaydi.",
         "AI javobidagi fakt, sana va manbani mustaqil, ishonchli manbada tekshiradi va maxfiy ma’lumot bermaydi."
       ],
+      "objectivesRu": [
+        "Корректирует тон переписки на уважительный и уместный для аудитории.",
+        "Оценивает возможный цифровой след публикации или комментария.",
+        "Проверяет факты, даты и источники из ответов ИИ по надёжным ресурсам и не передаёт ИИ секретные данные."
+      ],
       "introduction": "AI yordamchisi “2026-yilgi stipendiya muddati 31-dekabr” dedi, ammo havola ko‘rsatmadi. Bu javobni asos qilib hujjat topshirish xavfli; avval AI matnini dalil bilan tekshiramiz.",
+      "introductionRu": "ИИ-помощник ответил: «Срок подачи на стипендию в 2026 году — 31 декабря», но не привёл ссылки. Опираться на такой ответ при подаче документов рискованно — сначала проверим факты по первоисточникам.",
       "explanation": [
         "Internet etiketi: xabar va munozarada boshqalarga hurmat bilan muomala qilish. Fikrga javob bering, odamni haqorat qilmang; kinoya yoki katta harflar noto‘g‘ri talqin qilinishi mumkin. Guruhga yozishdan oldin kim o‘qishini va xabar ulashishga ruxsatingiz borligini o‘ylang.",
         "Raqamli iz: post, rasm, izoh va ulashilgan fayllarning vaqt o‘tib ham qolishi mumkin bo‘lgan izi. “Faqat do‘stlar ko‘radi” sozlamasi ham skrinshot yoki qayta ulashishni to‘liq to‘xtatmaydi. Boshqa odamning rasmi yoki telefonini ruxsatsiz joylamang; keyin o‘chirish ham nusxalarni yo‘q qilmaydi.",
         "Generativ AI foydali qoralama yoki izoh beradi, lekin ba’zan ishonchli ohangda noto‘g‘ri fakt, sana yoki mavjud bo‘lmagan manbani chiqarishi mumkin. Muhim javobni rasmiy birlamchi manbada mustaqil tekshiring, hujjat sanasi va hisob-kitobni solishtiring. AI ga parol, bank rekviziti, pasport yoki boshqa birovning maxfiy ma’lumotini kiritmang. O‘qish topshirig‘ida AI dan foydalanish qoidalariga amal qilib, AI yaratgan ishni o‘zingizniki deb ko‘rsatmang."
       ],
+      "explanationRu": [
+        "Сетевой этикет (netiquette) — это уважительное и ответственное общение в сообщениях и обсуждениях. Отвечайте на аргументы, не оскорбляйте людей; ирония или текст ЗАГЛАВНЫМИ буквами могут быть поняты неверно. Перед отправкой сообщения в группу подумайте, кто его прочитает и есть ли у вас разрешение делиться этими сведениями.",
+        "Цифровой след (digital footprint) — это данные о публикациях, фото, комментариях и файлах, которые могут сохраняться надолго. Даже настройка «только для друзей» не исключает полностью скриншоты или пересылку. Не публикуйте фото или номер телефона другого человека без его согласия; последующее удаление не уничтожит чужие копии.",
+        "Генеративный ИИ полезен для черновиков и объяснений, но иногда уверенным тоном выдаёт неточные факты, даты или несуществующие ссылки. Важные ответы всегда перепроверяйте в официальных первоисточниках, сверяя даты и расчёты. Не вводите в ИИ пароли, банковские реквизиты, данные паспорта или чужие секреты. В учебных работах соблюдайте правила использования ИИ и не выдавайте сгенерированный текст за полностью собственный."
+      ],
       "terms": [
         {
           "term": "Internet etiketi",
           "meaning": "Onlayn muloqotda hurmat va mas’uliyatni saqlash odatlari.",
+          "meaningRu": "Привычки уважительного и ответственного общения в интернете.",
           "en": "Netiquette",
           "ru": "Сетевой этикет"
         },
         {
           "term": "Raqamli iz",
           "meaning": "Internetdagi faoliyat natijasida qolishi va qayta ulashilishi mumkin bo‘lgan ma’lumot.",
+          "meaningRu": "Сведения о действиях в сети, которые могут сохраняться и распространяться дальше.",
           "en": "Digital footprint",
           "ru": "Цифровой след"
         },
         {
           "term": "Generativ AI",
           "meaning": "Matn, rasm yoki boshqa mazmunni so‘rov asosida yaratadigan sun’iy intellekt tizimi.",
+          "meaningRu": "Система искусственного интеллекта, создающая текст, изображения или другой контент по запросу.",
           "en": "Generative AI",
           "ru": "Генеративный ИИ"
         },
         {
           "term": "Birlamchi manba",
           "meaning": "Ma’lumotni bevosita chiqaradigan rasmiy tashkilot yoki hujjat.",
+          "meaningRu": "Официальная организация или документ, напрямую выпускающий информацию.",
           "en": "Primary source",
           "ru": "Первичный источник"
         }
@@ -870,19 +1400,25 @@
       "demonstration": [
         {
           "action": "Xabar ohangini qayta ko‘ring",
+          "actionRu": "Перечитайте тон сообщения",
           "detail": "Guruhga yozilgan xabarda haqorat, ortiqcha katta harf yoki ruxsatsiz shaxsiy ma’lumot bor-yo‘qligini tekshiring.",
+          "detailRu": "Проверьте, нет ли в сообщении для группы оскорблений, лишних заглавных букв или чужих личных данных без согласия.",
           "en": "Review message",
           "ru": "Проверить сообщение"
         },
         {
           "action": "AI javobini savolga ajrating",
+          "actionRu": "Разберите ответ ИИ на проверяемые части",
           "detail": "Qaysi qismi tekshiriladigan fakt, qaysi qismi fikr ekanini belgilang; sana va manba talab qiling.",
+          "detailRu": "Отделите проверяемые факты от общих рассуждений; уточните даты и потребуйте источник.",
           "en": "Verify information",
           "ru": "Проверить информацию"
         },
         {
           "action": "Mustaqil tasdiq toping",
+          "actionRu": "Найдите независимое подтверждение",
           "detail": "AI taklif qilgan havola bilan cheklanmay, tashkilotning rasmiy saytini o‘zingiz qidirib sanani va talabni solishtiring.",
+          "detailRu": "Не ограничивайтесь ссылкой от ИИ — самостоятельно найдите официальный сайт организации и сверьте дату и требования.",
           "en": "Official source",
           "ru": "Официальный источник"
         }
@@ -890,6 +1426,7 @@
       "visual": {
         "kind": "flow",
         "title": "AI javobidan ishonchli xulosagacha",
+        "titleRu": "От ответа ИИ к надёжному выводу",
         "labels": [
           "Savol berish: maxfiy ma’lumotsiz",
           "Javobdagi tekshiriladigan da’voni ajratish",
@@ -897,21 +1434,40 @@
           "Manba, sana va hisobni solishtirish",
           "Xulosani manba bilan qayd etish"
         ],
-        "caption": "AI javobi boshlang‘ich yo‘l ko‘rsatishi mumkin; muhim qarorda ishonchli dalil va o‘z tekshiruvingiz kerak."
+        "labelsRu": [
+          "Запрос без конфиденциальных данных",
+          "Выделение проверяемого утверждения в ответе",
+          "Поиск официального и актуального источника",
+          "Сверка источника, даты и расчётов",
+          "Фиксация вывода со ссылкой на источник"
+        ],
+        "caption": "AI javobi boshlang‘ich yo‘l ko‘rsatishi mumkin; muhim qarorda ishonchli dalil va o‘z tekshiruvingiz kerak.",
+        "captionRu": "Ответ ИИ может стать отправной точкой, но для важного решения нужны надёжные факты и ваша собственная проверка."
       },
       "activity": {
         "kind": "security",
         "goal": "Xayoliy AI javobidagi tasdiqlanmagan da’voni topib, to‘g‘ri tekshiruv rejasini tuzing.",
+        "goalRu": "Найдите неподтверждённое утверждение в учебном ответе ИИ и составьте план проверки.",
         "instructions": [
           "AI javobida fakt, sana va manba qayerda ekanini belgilang.",
           "Mustaqil tasdiq bera oladigan rasmiy tashkilotni toping.",
           "Maxfiy ma’lumot bo‘lsa, uni so‘rovdan olib tashlang."
         ],
-        "task": "AI “stipendiya uchun ariza 31-dekabrgacha, pasport rasmini chatga yuboring” dedi. Rasmiy tashkilot sahifasida muddatni tekshiring va pasportni chatga bermang."
+        "instructionsRu": [
+          "Отметьте в ответе ИИ, где указаны факты, даты и источники.",
+          "Определите официальную организацию, способную дать независимое подтверждение.",
+          "Уберите из запроса конфиденциальные данные, если они там есть."
+        ],
+        "task": "AI “stipendiya uchun ariza 31-dekabrgacha, pasport rasmini chatga yuboring” dedi. Rasmiy tashkilot sahifasida muddatni tekshiring va pasportni chatga bermang.",
+        "taskRu": "ИИ ответил: «Подача на стипендию до 31 декабря, пришлите фото паспорта в чат». Проверьте срок на официальной странице организации и не отправляйте паспорт в чат."
       },
       "examples": [
         "Taqdimotda AI yaratgan statistikani rasmiy hisobot bilan solishtirib, manbasini ko‘rsating.",
         "Guruh chatida sinfdosh suratini joylashdan oldin uning roziligini oling."
+      ],
+      "examplesRu": [
+        "Статистику, предложенную ИИ для презентации, сверьте с официальным отчётом и укажите его как источник.",
+        "Перед публикацией фотографии одноклассника в групповом чате спросите его согласия."
       ],
       "assignment": {
         "instructions": [
@@ -919,21 +1475,38 @@
           "Har birini rasmiy va yangi manbada solishtiring; havola va sanani qayd eting.",
           "Javob noto‘g‘ri bo‘lsa, xavfsiz tuzatish yozing va maxfiy ma’lumotni promptga kiritmaslik qoidasini tushuntiring."
         ],
+        "instructionsRu": [
+          "Выберите два проверяемых утверждения из учебного ответа ИИ.",
+          "Сверьте каждое с актуальным официальным источником, указав ссылку и дату.",
+          "Если ответ оказался неверным, запишите корректное исправление и объясните правило запрета ввода личных секретов в запрос (prompt)."
+        ],
         "criteria": [
           "AI javobini dalil deb qabul qilmaydi.",
           "Rasmiy manba, sana va da’voni tekshiradi.",
           "Maxfiy ma’lumotni kiritmaydi va ish muallifligini ochiq ko‘rsatadi."
+        ],
+        "criteriaRu": [
+          "Не воспринимает ответ ИИ как готовое доказательство.",
+          "Проверяет официальный источник, дату и суть утверждения.",
+          "Не вводит конфиденциальные данные и честно указывает авторство работы."
         ]
       },
       "quiz": [
         {
           "id": "q_lesson_computer_09_05_01",
           "prompt": "AI yordamchisi joriy stipendiya muddatini aniq sana bilan aytdi, lekin manba yo‘q. Nima qilasiz?",
+          "promptRu": "ИИ-помощник назвал точную дату окончания приёма на стипендию, но без источника. Как вы поступите?",
           "options": [
             "Tashkilotning rasmiy joriy e’lonidan sanani tekshirish",
             "AI ishonchli ohangda yozgani uchun hujjat topshirishni rejalash",
             "Sana javobda bor deb do‘stlarga uzatish",
             "AI ga pasport raqamini yuborib aniqlashtirish"
+          ],
+          "optionsRu": [
+            "Проверить дату в актуальном официальном объявлении организации",
+            "Построить план подачи только на ответе ИИ, раз тон уверенный",
+            "Сразу переслать дату друзьям",
+            "Отправить ИИ номер паспорта для уточнения"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -941,16 +1514,29 @@
             "Ishonchli ohang aniqlik kafolati emas.",
             "Ulashishdan oldin manbani toping.",
             "Pasport raqami maxfiy ma’lumot; uni AI promptga bermang."
+          ],
+          "explanationsRu": [
+            "Верно: важные и меняющиеся даты нужно сверять в официальном первоисточнике.",
+            "Уверенный тон не гарантирует точность.",
+            "Перед пересылкой сначала найдите источник.",
+            "Номер паспорта — конфиденциальные данные, их нельзя отправлять в запрос к ИИ."
           ]
         },
         {
           "id": "q_lesson_computer_09_05_02",
           "prompt": "AI mavjud bo‘lmagan maqola nomini manba deb ko‘rsatdi. Qaysi yo‘l ishonchli?",
+          "promptRu": "ИИ привёл в качестве источника название несуществующей статьи. Какой путь надёжен?",
           "options": [
             "AI iqtibosini tekshirmasdan yozuvga qo‘shish",
             "Manba nomini taxminan to‘ldirish",
             "Manbani mustaqil qidirib, mavjudligi va da’voni tasdiqlashini tekshirish",
             "Boshqa AI dan tasdiq so‘rash va shu bilan tugatish"
+          ],
+          "optionsRu": [
+            "Вставить цитату ИИ в работу без проверки",
+            "Придумать похожее название источника",
+            "Самостоятельно поискать источник и проверить, существует ли он и подтверждает ли утверждение",
+            "Спросить подтверждение у другого ИИ и остановиться на этом"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -958,16 +1544,29 @@
             "Taxminiy nom tekshiruv emas.",
             "To‘g‘ri: manba haqiqatan mavjudligini va da’voni qo‘llashini tekshiring.",
             "Ikkinchi model ham xato qilishi mumkin; mustaqil manba kerak."
+          ],
+          "explanationsRu": [
+            "ИИ может выдумать несуществующую ссылку или статью.",
+            "Выдуманное название не является проверкой.",
+            "Верно: убедитесь, что источник реально существует и поддерживает вывод.",
+            "Другая модель тоже может ошибиться; нужен независимый первоисточник."
           ]
         },
         {
           "id": "q_lesson_computer_09_05_03",
           "prompt": "Guruh chatida kursdoshning suratini joylamoqchisiz. Qaysi odobli amal mos?",
+          "promptRu": "Вы хотите выложить фото однокурсника в групповой чат. Как поступить корректно?",
           "options": [
             "Surat ommaviy joyda olingan deb o‘ylab hamma joyga tarqatish",
             "Avval roziligini so‘rash va auditoriyani tekshirish",
             "Tagiga telefon raqamini yozish",
             "Roziligisiz AI ga yuklab tanitish"
+          ],
+          "optionsRu": [
+            "Разослать повсюду, решив, что раз фото сделано в общественном месте, можно не спрашивать",
+            "Сначала спросить его согласия и проверить аудиторию чата",
+            "Подписать под фото его номер телефона",
+            "Загрузить фото в ИИ для распознавания без разрешения"
           ],
           "correctIndex": 1,
           "explanations": [
@@ -975,16 +1574,29 @@
             "To‘g‘ri: rozilik va auditoriya muhim.",
             "Telefon raqami shaxsiy ma’lumot.",
             "Boshqa odam rasmi va ma’lumotini ruxsatsiz yuklamang."
+          ],
+          "explanationsRu": [
+            "Общественное место не означает автоматического согласия на распространение фото.",
+            "Верно: важны согласие человека и состав аудитории.",
+            "Номер телефона — персональные данные.",
+            "Не загружайте чужие фото и данные без разрешения."
           ]
         },
         {
           "id": "q_lesson_computer_09_05_04",
           "prompt": "AI dan ariza matnini yaxshilashni so‘raysiz. Qaysi ma’lumotni kiritmaslik kerak?",
+          "promptRu": "Вы просите ИИ улучшить текст заявления. Какие сведения нельзя включать в запрос?",
           "options": [
             "Umumiy mavzu: “rasmiy uslubda yoz”",
             "Shaxsiy ma’lumotsiz matn qoralamasi",
             "Ochiq e’lon matni",
             "Pasport raqami va bank rekvizitlari"
+          ],
+          "optionsRu": [
+            "Общее пожелание: «напиши в деловом стиле»",
+            "Черновик текста без личных данных",
+            "Текст открытого объявления",
+            "Номер паспорта и банковские реквизиты"
           ],
           "correctIndex": 3,
           "explanations": [
@@ -992,16 +1604,29 @@
             "Shaxsiy ma’lumot olib tashlansa xavf kamayadi.",
             "Ochiq ma’lumot bo‘lishi mumkin, baribir kontekstni ko‘ring.",
             "To‘g‘ri: maxfiy identifikator va moliyaviy ma’lumotni promptga bermang."
+          ],
+          "explanationsRu": [
+            "Общий запрос о стиле не содержит секретов.",
+            "Обезличенный черновик снижает риск.",
+            "Открытый текст обычно безопасен, но контекст всё равно стоит проверять.",
+            "Верно: личные идентификаторы и финансовые реквизиты нельзя вводить в ИИ."
           ]
         },
         {
           "id": "q_lesson_computer_09_05_05",
           "prompt": "Internetda yozgan izohingizni ertaga o‘chirishingiz mumkin. Qaysi fikrni yodda tutish kerak?",
+          "promptRu": "Вы можете удалить свой комментарий в интернете завтра. О чём важно помнить уже сейчас?",
           "options": [
             "Boshqalar skrinshot yoki nusxa saqlab qolishi mumkin, shuning uchun hozir ham ehtiyot bo‘lish kerak",
             "O‘chirish barcha nusxalarni avtomatik yo‘q qiladi",
             "Faqat ism ko‘rinmasa iz qolmaydi",
             "Private profil hech qachon ulashilmaydi"
+          ],
+          "optionsRu": [
+            "Другие могут сохранить скриншот или копию, поэтому нужно думать до публикации",
+            "Удаление автоматически стирает все копии",
+            "Если не указано имя, следов не остаётся",
+            "Из закрытого профиля ничего никогда не пересылают"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -1009,6 +1634,12 @@
             "Skrinshot va repost qolishi mumkin.",
             "Matn yoki rasm orqali shaxsni baribir aniqlash mumkin.",
             "Private sozlama tarqatish xavfini butunlay bartaraf etmaydi."
+          ],
+          "explanationsRu": [
+            "Верно: удаление не стирает чужие копии — обдумывайте слова заранее.",
+            "Скриншоты и репосты могут сохраниться.",
+            "Личность всё равно нередко можно определить по тексту или изображению.",
+            "Закрытый профиль не устраняет риск пересылки полностью."
           ]
         }
       ],
@@ -1016,12 +1647,22 @@
         "Hurmatli yozing, boshqa odam ma’lumotini ruxsatsiz joylamang va raqamli izni hisobga oling.",
         "AI javobini mustaqil rasmiy manbada tekshiring; maxfiy ma’lumotni so‘rovga kiritmang."
       ],
+      "summaryRu": [
+        "Общайтесь уважительно, не публикуйте чужие данные без согласия и помните о цифровом следе.",
+        "Проверяйте ответы ИИ по официальным источникам и не вводите конфиденциальные сведения в запросы."
+      ],
       "commonMistakes": [
         "AI javobini manbasiz aniq fakt deb qabul qilish.",
         "Postni o‘chirsa nusxalar ham yo‘qoladi deb o‘ylash.",
         "Boshqa odamning suratini roziligisiz ulashish."
       ],
+      "commonMistakesRu": [
+        "Принимать ответ ИИ без источника за проверенный факт.",
+        "Считать, что удаление поста уничтожает все его копии.",
+        "Делиться фотографиями других людей без их согласия."
+      ],
       "reminder": "Keyingi modulda oddiy kompyuter muammolarini hal qilib, barcha ko‘nikmalarni yakuniy loyihada qo‘llaysiz.",
+      "reminderRu": "В следующем модуле вы научитесь решать простые компьютерные неполадки и объедините все навыки в итоговом проекте.",
       "sources": [
         "https://unesdoc.unesco.org/ark:/48223/pf0000386693",
         "https://www.nist.gov/itl/ai-risk-management-framework",

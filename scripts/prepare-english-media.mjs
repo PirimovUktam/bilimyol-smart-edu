@@ -9,6 +9,7 @@ const rawArgs = process.argv.slice(2);
 const args = new Set(rawArgs);
 const skipAudio = args.has('--skip-audio');
 const skipImage = args.has('--skip-image');
+const onlyMissing = args.has('--only-missing');
 
 function resolveManifestPaths() {
   if (args.has('--all')) {
@@ -17,6 +18,9 @@ function resolveManifestPaths() {
       'a1-media.json',
       'a2-media.json',
       'b1-media.json',
+      'b2-media.json',
+      'c1-media.json',
+      'c2-media.json',
       'placement-media.json',
     ];
     return ordered
@@ -167,31 +171,109 @@ function encodeCanonicalWave(samples, sampleRate, channels, bitsPerSample) {
   return buffer;
 }
 
+function isNeuralVoice(voice) {
+  return typeof voice === 'string' && /Neural$/i.test(voice.trim());
+}
+
+function formatEdgeRate(rate) {
+  const n = Number.isFinite(rate) ? Math.trunc(rate) : 0;
+  const pct = Math.max(-50, Math.min(50, n * 10));
+  return `${pct >= 0 ? '+' : ''}${pct}%`;
+}
+
+function synthesizeNeuralSegment(job, sampleRate, channels, tmpDir) {
+  const rawMp3 = path.join(tmpDir, `${job.id}.raw.mp3`);
+  const txtFile = path.join(tmpDir, `${job.id}.txt`);
+  fs.writeFileSync(txtFile, String(job.text ?? ''), 'utf8');
+  try {
+    const ttsArgs = [
+      '--voice',
+      job.voice,
+      `--rate=${formatEdgeRate(job.rate)}`,
+      '--file',
+      txtFile,
+      '--write-media',
+      rawMp3,
+    ];
+    let lastErr = null;
+    for (let attempt = 1; attempt <= 5; attempt += 1) {
+      try {
+        execFileSync('edge-tts', ttsArgs, { stdio: 'pipe', timeout: 60_000 });
+        lastErr = null;
+        break;
+      } catch (err) {
+        lastErr = err;
+        const waitMs = Math.min(8000, 1000 * attempt);
+        Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, waitMs);
+      }
+    }
+    if (lastErr) throw lastErr;
+    execFileSync(
+      'ffmpeg',
+      [
+        '-y',
+        '-v',
+        'error',
+        '-i',
+        rawMp3,
+        '-ac',
+        String(channels),
+        '-ar',
+        String(sampleRate),
+        '-c:a',
+        'pcm_s16le',
+        job.outPath,
+      ],
+      { stdio: 'pipe', timeout: 60_000 },
+    );
+  } finally {
+    fs.rmSync(rawMp3, { force: true });
+    fs.rmSync(txtFile, { force: true });
+  }
+}
+
 function synthesizeAudio(manifest, webDir, flutterDir) {
-  if (process.platform !== 'win32') {
-    throw new Error('System.Speech TTS regeneration requires Windows (win32). Run with --skip-audio on non-Windows.');
+  const itemsToBuild = manifest.audio.filter((item) => {
+    if (!onlyMissing) return true;
+    const webOut = path.join(webDir, item.filename);
+    const flutterOut = path.join(flutterDir, item.filename);
+    return !(fs.existsSync(webOut) && fs.existsSync(flutterOut));
+  });
+  if (itemsToBuild.length === 0) {
+    console.log('[audio] All audio files already exist (--only-missing), skipping.');
+    return;
   }
 
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'bilimyol-english-tts-'));
   try {
-    const jobs = [];
-    for (const item of manifest.audio) {
+    const sapiJobs = [];
+    const neuralJobs = [];
+    for (const item of itemsToBuild) {
       item.segments.forEach((seg, index) => {
-        jobs.push({
+        const job = {
           id: `${item.id}__${index}`,
           voice: seg.voice,
           rate: Number.isFinite(seg.rate) ? Math.trunc(seg.rate) : 0,
           text: seg.text,
           outPath: path.join(tmpDir, `${item.id}__${index}.wav`),
-        });
+        };
+        if (isNeuralVoice(seg.voice)) {
+          neuralJobs.push(job);
+        } else {
+          sapiJobs.push(job);
+        }
       });
     }
 
-    const jobsPath = path.join(tmpDir, 'jobs.json');
-    const psScriptPath = path.join(tmpDir, 'synthesize.ps1');
-    fs.writeFileSync(jobsPath, JSON.stringify(jobs, null, 2), 'utf8');
+    if (sapiJobs.length > 0) {
+      if (process.platform !== 'win32') {
+        throw new Error('System.Speech TTS regeneration requires Windows (win32). Run with --skip-audio on non-Windows.');
+      }
+      const jobsPath = path.join(tmpDir, 'jobs.json');
+      const psScriptPath = path.join(tmpDir, 'synthesize.ps1');
+      fs.writeFileSync(jobsPath, JSON.stringify(sapiJobs, null, 2), 'utf8');
 
-    const psScript = `
+      const psScript = `
 param([string]$JobsFile)
 $ErrorActionPreference = 'Stop'
 $gac = Get-ChildItem -Recurse 'C:\\Windows\\Microsoft.NET\\assembly\\GAC_MSIL\\System.Speech' -Filter 'System.Speech.dll' | Select-Object -First 1
@@ -218,16 +300,21 @@ try {
   $synth.Dispose()
 }
 `;
-    fs.writeFileSync(psScriptPath, psScript, 'utf8');
+      fs.writeFileSync(psScriptPath, psScript, 'utf8');
 
-    execFileSync(
-      'powershell.exe',
-      ['-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-File', psScriptPath, '-JobsFile', jobsPath],
-      { stdio: 'inherit' },
-    );
+      execFileSync(
+        'powershell.exe',
+        ['-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-File', psScriptPath, '-JobsFile', jobsPath],
+        { stdio: 'inherit' },
+      );
+    }
+
+    for (const job of neuralJobs) {
+      synthesizeNeuralSegment(job, manifest.sampleRate, manifest.channels, tmpDir);
+    }
 
     const bitsPerSample = manifest.sampleWidthBytes * 8;
-    for (const item of manifest.audio) {
+    for (const item of itemsToBuild) {
       const trimmedSegments = item.segments.map((_, index) => {
         const segPath = path.join(tmpDir, `${item.id}__${index}.wav`);
         const rawBuf = fs.readFileSync(segPath);

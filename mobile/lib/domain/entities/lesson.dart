@@ -289,6 +289,39 @@ class TurkishSpeakingActivity {
   });
 }
 
+class TurkishVocabBankItem {
+  final String id;
+  final String lemma;
+  final String pos;
+  final String uz;
+  final String ru;
+  final String exampleTr;
+  final String exampleUz;
+  final String exampleRu;
+  final String topic;
+  final String cefrLevel;
+
+  const TurkishVocabBankItem({
+    required this.id,
+    required this.lemma,
+    required this.pos,
+    required this.uz,
+    required this.ru,
+    required this.exampleTr,
+    required this.exampleUz,
+    required this.exampleRu,
+    required this.topic,
+    required this.cefrLevel,
+  });
+}
+
+class TurkishVocabBank {
+  final String? audioSrc;
+  final List<TurkishVocabBankItem> items;
+
+  const TurkishVocabBank({this.audioSrc, required this.items});
+}
+
 class LessonStep {
   final String id;
   final int stepNumber;
@@ -314,6 +347,7 @@ class LessonStep {
   final List<TurkishCarouselSlide>? turkishCarousel;
   final TurkishGrammarLab? turkishGrammarLab;
   final TurkishSpeakingActivity? turkishSpeaking;
+  final TurkishVocabBank? turkishVocabBank;
 
   const LessonStep({
     required this.id,
@@ -340,6 +374,7 @@ class LessonStep {
     this.turkishCarousel,
     this.turkishGrammarLab,
     this.turkishSpeaking,
+    this.turkishVocabBank,
   });
 
   String localizedTitle(String uiLocale) {
@@ -446,6 +481,7 @@ class Lesson {
   final String? summaryRu;
   final String? officialCefrDisclaimerUz;
   final String? officialCefrDisclaimerRu;
+  final String? translationSource;
   final TurkishEditorialStatus? turkishEditorial;
   final bool isTysMockExam;
   final List<LessonStep> steps;
@@ -472,6 +508,7 @@ class Lesson {
     this.summaryRu,
     this.officialCefrDisclaimerUz,
     this.officialCefrDisclaimerRu,
+    this.translationSource,
     this.turkishEditorial,
     this.isTysMockExam = false,
     required this.steps,
@@ -514,3 +551,5 @@ class Lesson {
     return (uz != null && uz.isNotEmpty) ? uz : null;
   }
 }
+
+bool isTurkishTysMock(Lesson? lesson) => lesson?.isTysMockExam ?? false;

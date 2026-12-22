@@ -1,0 +1,1299 @@
+{
+  "id": "lesson_tr_c1_07",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "7-qism · Tadqiqot kutubxonasida otlashtirish va zich akademik sintaksis",
+  "title": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+  "titleRu": "Номинализация и синтаксический разбор и перестройка плотных академических предложений",
+  "summary": "Turk akademik tilining chapga tarmoqlanuvchi sintaksisi: otlashtirish (adlaştırma / nominalizasyon) va zichlashtirish (yoğunlaştırma), girişik birleşik cümle, iç içe birleşik cümle, sıralı va bağlı cümle, eksiltili va kurallı cümle; eylemsi tizimi (mastar, ortaç, ulaç); belirtili, belirtisiz va zincirleme ad tamlaması (tamlayan–tamlanan); tümleç turlari (dolaylı tümleç, zarf tümleci, belirtili/belirtisiz nesne), ara söz, gönderim, eksilti, edilgenleştirme/etkenleştirme hamda anlam belirsizliği va gereksiz sözcük kullanımı ni bartaraf etib girift gaplarni duru uslubga aylantirish.",
+  "summaryRu": "Левоветвящийся синтаксис академического турецкого: номинализация (adlaştırma / nominalizasyon) и конденсация смысла (yoğunlaştırma), типы сложных предложений (girişik birleşik, iç içe, sıralı, bağlı, eksiltili, kurallı), система неличных глагольных форм (eylemsi: mastar, ortaç, ulaç), изафетные цепочки (belirtili, belirtisiz, zincirleme ad tamlaması), члены предложения, вводные конструкции (ara söz), референция (gönderim), эллипсис (eksilti), пассивизация/активизация и перестройка перегруженных (girift) фраз в ясный (duru) научный стиль.",
+  "canDoUz": "Zich otlashtirilgan va bir necha sifatdosh-ravishdosh qatlamiga ega 40–60 so‘zlik turkcha akademik gaplarni teskari tahlil (ayrıştırma) usulida bosh kesimdan boshlab aniq qismlarga ajrata olaman, ma’no noaniqligi va pleonazmni bartaraf etib ularni tiniq (duru) akademik gaplarga qayta tuza olaman.",
+  "canDoRu": "Могу поэтапно разбирать плотные академические предложения из 40–60 слов с цепочками номинализации и неличных глагольных форм, устранять смысловую двусмысленность и плеоназмы и перестраивать громоздкие фразы в прозрачный (duru) научный текст.",
+  "sceneVisualId": "scene_library_research",
+  "sceneVisualAltUz": "Universitet tadqiqot kutubxonasining o‘quv zalida sintaksis professori, jurnal muharriri va ikki doktorant ekranda murakkab akademik gaplarni bo‘laklarga ajratib qayta tuzmoqda.",
+  "sceneVisualAltRu": "В читальном зале университетской научной библиотеки профессор синтаксиса, редактор журнала и два докторанта разбирают и перестраивают сложные академические предложения.",
+  "hookUz": "Ilmiy turkcha maqolani o‘qiyotganda birgina gap butun xatboshini egallab, 50 so‘zdan keyin oxirida bitta «değerlendirilmektedir» kesimi bilan tugaganini ko‘rganmisiz? Aynan shu «adlaştırma» (nominalizasyon) va «girişik birleşik cümle» me’morchiligi turk akademik tiliga ixchamlik beradi — biroq me’yordan oshsa, matnni «girift» (chigal) qilib qo‘yadi. Bugun kutubxona tahrir ustaxonasida Prof. Dr. Defne, Dr. Emre, Seda va Bekzod bilan eng murakkab akademik gaplarning tugunini yechish va ularni tiniq («duru») uslubda qayta tuzishni o‘rganamiz!",
+  "hookRu": "Встречали ли вы в турецкой научной статье предложение на 50 слов, где вся интрига разрешается лишь одним финальным сказуемым «değerlendirilmektedir»? Именно архитектура номинализации («adlaştırma») и конструкций «girişik birleşik cümle» делает академический турецкий ёмким, но при перегрузке превращает текст в запутанный («girift»). Сегодня в библиотечной мастерской с проф. Дефне, д-ром Эмре, Седой и Бекзодом научимся безошибочно разбирать и перестраивать плотный академический синтаксис!",
+  "dialogueAudioId": "audio_tr_c1_07",
+  "dialogueLines": [
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hoş geldiniz, arkadaşlar. Bugünkü kütüphane yazım atölyemizde, doktora tezlerinde sıkça karşılaştığımız yoğun adlaştırma yapılarını ve kırk elli sözcüklük girişik birleşik cümleleri nasıl çözümleyip yeniden yapılandıracağımızı inceleyeceğiz. Seda, senin taslak bölümünden aldığımız o uzun tümceyi tahtaya yansıttık; birlikte bakalım mı?",
+      "uz": "Xush kelibsiz, do‘stlar. Bugungi kutubxona yozuv ustaxonamizda doktorlik dissertatsiyalarida tez-tez uchraydigan zich otlashtirish tuzilmalarini va qirq-ellik so‘zlik murakkab fe’l-shaklli qo‘shma gaplarni qanday tahlil qilib qayta tuzishimizni o‘rganamiz. Seda, sening qoralama bobingdan olgan o‘sha uzun gapni doskaga chiqardik; birga qaraylikmi?",
+      "ru": "Добро пожаловать, коллеги. На сегодняшнем библиотечном практикуме по письму мы разберём, как анализировать и перестраивать плотные конструкции номинализации и сложные предложения на сорок–пятьдесят слов («girişik birleşik cümle»), часто встречающиеся в диссертациях. Седа, мы вывели на экран то длинное предложение из твоего черновика; посмотрим вместе?"
+    },
+    {
+      "speaker": "Seda",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Elbette, hocam. Hakem raporunda iki paragrafım için «gereğinden fazla girift ve yer yer anlam belirsizliği taşıyor» eleştirisi gelmiş. Oysaki ben akademik yoğunlaştırma sağlamak için eylemsi ekleriyle — özellikle mastar ve ortaçlarla — her şeyi tek bir kurallı cümlede toplamaya çalışmıştım.",
+      "uz": "Albatta, ustoz. Taqriz hisobotida ikki xatboshim uchun «keragidan ortiq chigal va ayrim joylarda ma’no noaniqligiga ega» degan tanqid kelibdi. Vaholanki men akademik zichlashtirishga erishish uchun fe’l shakllari qo‘shimchalari — ayniqsa harakat nomi va sifatdoshlar — bilan hamma fikrni bitta to‘g‘ri tartibli gapga jamlashga uringan edim.",
+      "ru": "Конечно, профессор. В отзыве рецензента по поводу двух моих абзацев указано: «чрезмерно запутанно и местами содержит смысловую двусмысленность». А ведь я пыталась добиться академической плотности, собрав всё в одном предложении с прямым порядком слов через неличные формы глагола — масдары и причастия."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Dergi editörü olarak bu tabloyla neredeyse her sayıda karşılaşıyorum, Seda. Kaş yapayım derken göz çıkarmak misali, dört beş zincirleme ad tamlaması üst üste bindirildiğinde okur, hangi tamlayanın hangi tamlanana bağlandığını izlemekte zorlanıyor. Üstelik aşırı edilgenleştirme yüzünden eylemi kimin gerçekleştirdiği belirsizleşiyor.",
+      "uz": "Jurnal muharriri sifatida deyarli har sonda xuddi shu manzaraga duch kelaman, Seda. «Qosh qo‘yaman deb ko‘z chiqarish» degandek, to‘rt-beshta zanjirsimon ot birikmasi ustma-ust qo‘yilganda o‘quvchi qaysi aniqlovchi qaysi aniqlanmishga bog‘langanini kuzatishda qiynaladi. Ustiga-ustak, haddan tashqari majhul nisbatga o‘tkazish tufayli harakatni kim bajargani noaniq bo‘lib qoladi.",
+      "ru": "Как редактор журнала я сталкиваюсь с этим почти в каждом номере, Седа. По пословице «хотел подвести брови, а выколол глаз»: когда нагромождают четыре-пять цепочечных изафетов подряд, читатель теряет связь между определением («tamlayan») и определяемым («tamlanan»). К тому же из-за избыточной пассивизации исчезает исполнитель действия."
+    },
+    {
+      "speaker": "Bekzod",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Özbekçeden gelen bir araştırmacı olarak ben de ilk yıl tam tersi bir zorluk yaşadım: Uzun bir Türkçe bilimsel tümceyi baştan sona düz okumaya kalkınca düğümü çözemiyordum. Sonra önce temel tümcenin yüklemini bulup geriye doğru ayrıştırma yapmayı öğrenince yapısal bütünlük bir anda berraklaştı.",
+      "uz": "O‘zbek tilidan kelgan tadqiqotchi sifatida men ham birinchi yili buning teskarisi bo‘lgan qiyinchilikni boshdan kechirdim: uzun turkcha ilmiy gapni boshidan oxirigacha to‘g‘ri o‘qishga uringanimda tugunni yecha olmasdim. Keyin avval bosh gapning kesimini topib, orqaga qarab tarkibiy tahlil qilishni o‘rganganimda strukturaviy yaxlitlik bir zumda tiniqlashdi.",
+      "ru": "Как исследователь из узбекоязычной среды, в первый год я столкнулся с обратной проблемой: пытаясь линейно читать длинную турецкую научную фразу от начала до конца, я не мог распутать узел. Но стоило научиться сначала находить сказуемое главного предложения и разбирать фразу в обратном порядке, как структурная целостность сразу прояснилась."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bekzod'un anlattığı tersine ayrıştırma tekniği, akademik Türkçe okumanın altın kuralıdır. Şimdi Seda'nın cümlesine bakalım: «Üniversite yönetimlerinin araştırma bütçelerinin değerlendirilmesi sürecinin şeffaflığının artırılmasına yönelik kararlarının uygulanması beklenmektedir.» Tam altı sözcüklük bir zincirleme ad tamlamasıyla iç içe geçmiş uzun bir özne öbeği görüyoruz!",
+      "uz": "Bekzod aytgan teskari tahlil texnikasi akademik turkchani o‘qishning oltin qoidasidir. Endi Sedaning gapiga qaraylik: «Üniversite yönetimlerinin araştırma bütçelerinin değerlendirilmesi sürecinin şeffaflığının artırılmasına yönelik kararlarının uygulanması beklenmektedir.» Naq olti so‘zli zanjirsimon ot birikmasi bilan ichma-ich kirishgan uzun ega bo‘lagini ko‘ryapmiz!",
+      "ru": "Техника обратного разбора, о которой рассказал Бекзод, — золотое правило чтения академического турецкого. Посмотрим теперь на фразу Седы: «Üniversite yönetimlerinin araştırma bütçelerinin değerlendirilmesi sürecinin şeffaflığının artırılmasına yönelik kararlarının uygulanması beklenmektedir.» Здесь в длинную группу подлежащего вложен шестисловный цепочечный изафет!"
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hâlbuki bu yargıyı, bilimsel ağırlığından hiçbir şey kaybetmeden sadeleştirmek ve kısmi etkenleştirme ile çok daha duru hâle getirmek mümkün. Örneğin, ulaç ya da ortaçla iki dengeli öbek kuralım: «Üniversite yönetimlerinin, araştırma bütçelerini daha şeffaf biçimde değerlendirmek üzere aldığı kararları yürürlüğe koyması beklenmektedir.»",
+      "uz": "Holbuki bu hukmni ilmiy vaznidan hech narsa yo‘qotmasdan soddalashtirish va qisman aniq nisbatga o‘tkazish orqali ancha tiniq holga keltirish mumkin. Masalan, ravishdosh yoki sifatdosh bilan ikkita muvozanatli so‘z birikmasi tuzaylik: «Üniversite yönetimlerinin, araştırma bütçelerini daha şeffaf biçimde değerlendirmek üzere aldığı kararları yürürlüğe koyması beklenmektedir.»",
+      "ru": "Между тем это суждение можно упростить без потери научного веса, сделав его гораздо яснее через частичную активизацию. Например, выстроим две сбалансированные группы с причастием: «Üniversite yönetimlerinin, araştırma bütçelerini daha şeffaf biçimde değerlendirmek üzere aldığı kararları yürürlüğe koyması beklenmektedir.»"
+    },
+    {
+      "speaker": "Seda",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Aradaki fark inanılmaz! Hem gereksiz «-ının/-inin» yığılması ortadan kalktı hem de belirtili nesne — yani «aldığı kararları» — belirginleşti. Peki ya uzun cümlelerin ortasına eklediğimiz ara sözler ve gönderim ögeleri konusunda neye dikkat etmeliyiz?",
+      "uz": "Oradagi farq aql bovar qilmaydi! Ham ortiqcha «-ının/-inin» to‘planishi yo‘qoldi, ham aniq tushum to‘ldiruvchisi — ya’ni «aldığı kararları» — yaqqol ajralib chiqdi. Xo‘sh, uzun gaplarning o‘rtasiga qo‘shadigan kiritma bo‘laklar («ara söz») va ishora («gönderim») birliklari borasida nimaga e’tibor berishimiz kerak?",
+      "ru": "Разница колоссальная! И лишнее нагромождение «-ının/-inin» исчезло, и прямое дополнение («aldığı kararları») стало отчётливым. А на что обращать внимание при использовании вводных пояснений («ara söz») и референции («gönderim») в середине длинных предложений?"
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok kritik bir ayrıntı, Seda. Ara söz, okurun temel tümcedeki özne ile yüklem arasındaki bağı koparmayacak kadar kısa olmalı ve iki kısa çizgi ya da iki virgülle açıkça ayrılmalıdır. Gönderimde ise «bu durum» veya «söz konusu yaklaşım» dediğinizde, hemen önceki tümcede hangi kavrama işaret ettiğinizin kuşkuya yer bırakmaması gerekir.",
+      "uz": "Juda muhim tafsilot, Seda. Kiritma bo‘lak («ara söz») o‘quvchining bosh gapdagi ega va kesim o‘rtasidagi aloqasini uzib qo‘ymaydigan darajada qisqa bo‘lishi va ikkita tire yoki ikkita vergul bilan aniq ajratilishi kerak. Referensda esa «bu durum» yoki «söz konusu yaklaşım» deganingizda, darhol oldingi gapdagi qaysi tushunchaga ishora qilayotganingiz shubhaga o‘rin qoldirmasligi shart.",
+      "ru": "Крайне важная деталь, Седа. Вводное пояснение («ara söz») должно быть достаточно коротким, чтобы не разрывать связь между подлежащим и сказуемым главного предложения, и чётко выделяться тире или запятыми. А при референции («bu durum», «söz konusu yaklaşım») адресат отсылки в предыдущей фразе должен считываться однозначно."
+    },
+    {
+      "speaker": "Bekzod",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bir de gereksiz sözcük kullanımı ve çift edilgenlik tuzakları var, değil mi hocam? Geçen hafta taslağımda «veriler yeniden tekrar incelenildi» yazmışım; Emre Hocam hem «yeniden tekrar» pleonazmını hem de «incelenildi» biçimindeki çift edilgenliği kırmızıyla işaretlemiş.",
+      "uz": "Yana ortiqcha so‘z qo‘llash (pleonazm) va ikki karra majhullik tuzoqlari ham bor, shunday emasmi ustoz? O‘tgan hafta qoralamamda «veriler yeniden tekrar incelenildi» deb yozib qo‘yibman; Emre ustoz ham «yeniden tekrar» pleonazmini, ham «incelenildi» shaklidagi qo‘shaloq majhullikni qizil bilan belgilab beribdilar.",
+      "ru": "Есть ещё ловушки плеоназма и двойного пассива, верно, профессор? На прошлой неделе я написал в черновике «veriler yeniden tekrar incelenildi», и д-р Эмре красным подчеркнул и плеоназм «yeniden tekrar», и двойной пассив «incelenildi»."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Evet, çünkü «incele-» kökü tek bir «-n» ekiyle zaten edilgenleşir («incelendi»); ikinci bir «-il» eklemek biçim bilimi açısından bozuktur. Keza «karşılıklı olarak birbirleriyle etkileşim» ya da «mevcut hâlihazırdaki durum» gibi kalıplar da gereksiz sözcük kullanımına girer; duru üslup bu fazlalıkları ayıklamayı gerektirir.",
+      "uz": "Ha, chunki «incele-» o‘zagi bitta «-n» qo‘shimchasi bilan allaqachon majhul nisbatga o‘tadi («incelendi»); ikkinchi «-il» ni qo‘shish morfologiya jihatidan buzilishdir. Shuningdek, «karşılıklı olarak birbirleriyle etkileşim» yoki «mevcut hâlihazırdaki durum» kabi qoliplar ham ortiqcha so‘z qo‘llashga kiradi; tiniq uslub bu ortiqchaliklarni tozalashni talab qiladi.",
+      "ru": "Да, ведь основа «incele-» уже становится пассивной с одним аффиксом «-n» («incelendi»); добавление второго «-il» нарушает морфологию. Равным образом обороты вроде «karşılıklı olarak birbirleriyle etkileşim» или «mevcut hâlihazırdaki durum» относятся к речевой избыточности; ясный стиль требует отсекать такой балласт."
+    },
+    {
+      "speaker": "Seda",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Peki hocam, çok uzun bir girişik birleşik cümleyi sıralı cümleye ya da iki bağımsız kurallı cümleye bölüp noktalı virgül veya nokta kullanmak akademik düzeyi düşürür mü?",
+      "uz": "Xo‘sh, ustoz, juda uzun murakkab eylemsili gapni bog‘lovchisiz uyushgan gapga («sıralı cümle») yoki ikkita mustaqil to‘g‘ri tartibli gapga bo‘lib, nuqtali vergul yo nuqta ishlatish akademik saviyani pasaytiradimi?",
+      "ru": "А не снижает ли академический уровень, профессор, если разделить слишком длинное «girişik birleşik cümle» на бессоюзное сложное («sıralı cümle») или два самостоятельных предложения с точкой с запятой или точкой?"
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Asla düşürmez; tam aksine, yüksek C1 ustalığı her şeyi tek bir boğucu cümleye sığdırmak değil, karmaşık bir kavramı yalınlaştırarak açımlayabilmektir. Bugün atölyenin ikinci yarısında üç akademik paragrafı önce öge öge ayrıştıracak, ardından duru ve güçlü bir Türkçe ile yeniden yapılandıracağız.",
+      "uz": "Aslo pasaytirmaydi; aksincha, yuksak C1 mahorati hamma narsani bitta bo‘g‘uvchi gapga tiqish emas, balki murakkab tushunchani lo‘nda va ravon qilib ochib bera olishdir. Bugun ustaxonaning ikkinchi yarmida uchta akademik xatboshini avval bo‘lakma-bo‘lak tahlil qilamiz, so‘ng tiniq va kuchli turk tilida qayta tuzamiz.",
+      "ru": "Ни в коем случае; напротив, истинное мастерство C1 — не втискивать всё в одну удушливую фразу, а уметь лаконично и ясно раскрывать сложную мысль. Во второй половине практикума мы сначала разберём три научных абзаца по членам предложения, а затем перестроим их в прозрачном и сильном академическом стиле."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_07_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Kutubxona ustaxonasi dialogiga ko‘ra Dr. Emre Sedaning 6 so‘zli zanjirsimon izofali gapini qaysi usul bilan yaxshilagan va Bekzodning matnida qanday ikki xatoni aniqlagan?",
+    "textRu": "Каким способом д-р Эмре улучшил фразу Седы с цепочечным изафетом и какие две ошибки он выявил в черновике Бекзода?",
+    "options": [
+      "Ortiqcha «-ının/-inin» zanjirini qisman aniq nisbat («etkenleştirme») va sifatdoshli muvozanatli birikmaga almashtirib aniq to‘ldiruvchini («aldığı kararları») yaqqol ko‘rsatgan; Bekzodning matnida esa «yeniden tekrar» pleonazmini va «incelenildi» qo‘shaloq majhulligini aniqlagan",
+      "Barcha sifatdosh va harakat nomlarini olib tashlab gapni beshta qisqa sodda gapga bo‘lgan; Bekzodning matnida esa faqat tinish belgisi xatolarini tuzatgan",
+      "Olti so‘zli zanjirsimon izofani saqlab qolib unga yana ikkita kiritma gap qo‘shgan; Bekzodning matnida esa «ara söz» ning yo‘qligini tanqid qilgan",
+      "Gapni to‘liq majhul nisbatga («edilgenleştirme») o‘tkazib egani yashirgan; Bekzodga esa «mevcut hâlihazırdaki durum» iborasini ko‘proq ishlatishni tavsiya qilgan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dr. Emre Sedaning gapini «kısmi etkenleştirme» va «aldığı kararları» (belirtili nesne) orqali tiniqlashtirgan; Bekzodning qoralamasida esa «yeniden tekrar» («gereksiz sözcük kullanımı») hamda «incelenildi» (morfologik jihatdan buzilgan qo‘shaloq majhullik) xatolarini belgilagan.",
+    "explanationRu": "Д-р Эмре разгрузил цепочечный изафет Седы через частичную активизацию и чёткое прямое дополнение («aldığı kararları»), а в тексте Бекзода указал на плеоназм «yeniden tekrar» и ошибочный двойной пассив «incelenildi».",
+    "explanations": [
+      "To‘g‘ri! Ham Sedaning gapidagi qayta tuzish usuli, ham Bekzodning matnidagi ikki xato dialogga aynan mos.",
+      "Dr. Emre barcha eylemsilarni o‘chirmagan, aksincha «değerlendirmek üzere aldığı» sifatdosh-harakat nomi bilan ikki muvozanatli bo‘lak qurgan.",
+      "Dr. Emre zanjirsimon izofa yig‘ilishini kamaytirgan, ko‘paytirmagan.",
+      "Dr. Emre ortiqcha majhullikni kamaytirish («etkenleştirme») va «mevcut hâlihazırdaki durum» kabi pleonazmlarni tozalashni aytgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Otlashtirish me’morchiligi · Adlaştırma",
+      "badgeRu": "Архитектура номинализации · Adlaştırma",
+      "title": "Eylemsi uchligi: Mastar · Ortaç · Ulaç orqali zich akademik gap qurish",
+      "titleRu": "Триада неличных форм: Mastar · Ortaç · Ulaç в академическом предложении",
+      "turkishText": "Mastar (-mak/-ma/-ış)  |  Ortaç (-an/-dık/-acak/-mış)  |  Ulaç (-arak/-ıp/-dıkça/-maksızın)",
+      "pronunciation": "[mas-TAR (harakat nomi) · or-TAÇ (sifatdosh) · u-LAÇ (ravishdosh)]",
+      "uzExplanation": "Turk tilida murakkab akademik fikrlar bog‘lovchi («ki») bilan o‘ngga emas, balki «eylemsi» (fe’l shakllari) bilan chapga tarmoqlanib bitta «girişik birleşik cümle» ichiga jamlanadi: «mastar» harakatni otga aylantiradi («adlaştırma»), «ortaç» otni kengaytirib aniqlaydi, «ulaç» esa sabab-hol-payt munosabatini kesimga bog‘laydi.",
+      "ruExplanation": "В академическом турецком сложные суждения сворачиваются влево в единое «girişik birleşik cümle» с помощью трёх классов «eylemsi»: «mastar» превращает действие в существительное, «ortaç» строит развёрнутые определения, а «ulaç» задаёт обстоятельства образа действия, времени и причины."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "4-qadamli teskari tahlil (Ayrıştırma)",
+      "badgeRu": "4-шаговый обратный разбор (Ayrıştırma)",
+      "title": "50 so‘zlik «girift» akademik gapning tugunini 4 qadamda yechish",
+      "titleRu": "Как разобрать 50-словную академическую фразу за 4 шага",
+      "turkishText": "1. Temel yüklem → 2. Özne (Kim/Ne?) → 3. Tümleç blokları (Belirtili nesne · Dolaylı tümleç · Zarf tümleci) → 4. Ara söz & Gönderim",
+      "pronunciation": "Oxirdan boshga tahlil: «... beklenmektedir» → nima kutilmoqda? → qaysi maqsad/shart bilan?",
+      "uzExplanation": "Zich akademik gapni o‘qiyotganda hech qachon birinchi so‘zdan boshlab tarjima qilmang! 1) Gap oxiridagi «temel tümce» kesimini toping; 2) «Kim? / Ne?» savoli bilan asosiy egani va qaratqichli «belirtili ad tamlaması» juftlarini («tamlayan» + «tamlanan») bog‘lang; 3) «dolaylı tümleç» (-a/-da/-dan), «zarf tümleci» va «belirtili nesne» (-ı) bloklarini ajrating; 4) «ara söz» (kiritma) va «gönderim» (bu durum / söz konusu) ishoralarini tekshiring.",
+      "ruExplanation": "Не переводите длинную турецкую научную фразу линейно! 1) Найдите главное сказуемое в самом конце; 2) определите подлежащее и пары «tamlayan–tamlanan» в изафетах; 3) выделите блоки дополнений и обстоятельств («belirtili nesne», «dolaylı tümleç», «zarf tümleci»); 4) отделите вводную часть («ara söz») и проверьте референцию («gönderim»)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Gap va birikma turlari · Sintaksis lug‘ati",
+      "badgeRu": "Типы предложений и словосочетаний",
+      "title": "Girişik birleşik · İç içe · Sıralı · Bağlı · Eksiltili · Zincirleme tamlama",
+      "titleRu": "Girişik birleşik · İç içe · Sıralı · Bağlı · Eksiltili · Zincirleme tamlama",
+      "turkishText": "girişik birleşik cümle · iç içe birleşik cümle · sıralı cümle · bağlı cümle · eksiltili cümle · kurallı cümle · zincirleme ad tamlaması",
+      "pronunciation": "[gi-ri-ŞİK bir-le-ŞİK cüm-LE · zin-cir-le-ME AD tam-la-ma-sı · ek-sil-ti-Lİ]",
+      "uzExplanation": "Har bir tur aniq funksiyaga ega: «girişik birleşik cümle» — ichida eylemsi bo‘lgan qo‘shma gap; «iç içe birleşik cümle» — ichiga bevosita ko‘chirma gap kiritilgan qo‘shma gap; «sıralı cümle» — vergul yoki nuqtali vergul bilan bog‘langan qo‘shma gap; «bağlı cümle» — bog‘lovchili qo‘shma gap; «eksiltili cümle» — takror bo‘lak tushirib qoldirilgan («eksilti») gap; «kurallı cümle» — kesimi oxirida kelgan me’yoriy gap.",
+      "ruExplanation": "«girişik birleşik cümle» — сложное предложение с неличными формами; «iç içe» — с включённой прямой речью; «sıralı» — бессоюзное с запятой/точкой с запятой; «bağlı» — союзное; «eksiltili» — эллиптическое; «kurallı» — с прямым порядком слов (сказуемое в конце)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Tahrir va tiniqlashtirish fe’llari",
+      "badgeRu": "Глаголы редактирования и прояснения стиля",
+      "title": "Girift matndan «duru» uslubga: tahrir amallari",
+      "titleRu": "От запутанного (girift) текста к прозрачному (duru): операции правки",
+      "turkishText": "ayrıştırma · çözümlemek · yeniden yapılandırmak · dönüştürmek · indirgemek · sadeleştirmek · yalınlaştırmak · belirginleştirmek · açımlamak · duru · girift",
+      "pronunciation": "[ay-rış-tır-MA · a-çım-la-MAK · du-RU (tiniq) · gi-RİFT (chigal)]",
+      "uzExplanation": "Yaxshi akademik muharrir gapni shunchaki qisqartirmaydi («indirgemek»): avval murakkab «söz öbeği» larni «çözümlemek» va «ayrıştırma» orqali ochadi, so‘ng keraksiz «edilgenleştirme» ni qisman «etkenleştirme» ga «dönüştürmek», «gereksiz sözcük kullanımı» (pleonazm) va «anlam belirsizliği» ni tozalab fikrni «yalınlaştırmak», «belirginleştirmek» va «açımlamak» orqali «duru» (tiniq) qiladi.",
+      "ruExplanation": "Грамотное научное редактирование — не примитивное сокращение («indirgemek»), а разбор («ayrıştırma», «çözümlemek»), устранение плеоназмов («gereksiz sözcük kullanımı») и двусмысленности («anlam belirsizliği»), умеренная активизация («etkenleştirme») и раскрытие мысли («açımlamak») в ясном («duru») стиле."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Qaratqich va qo‘shaloq majhullik",
+      "badgeRu": "Узбекский ↔ Турецкий · Родительный падеж и двойной пассив",
+      "title": "Otlashtirishda qaratqich (-ın) ni tushirmang va qo‘shaloq majhullik (-n-ıl-) yasamang!",
+      "titleRu": "Не опускайте родительный падеж (-ın) и избегайте двойного пассива (-n-ıl-)!",
+      "turkishText": "Araştırmacıların bu yöntemi seçmesi  |  Verilerin incelenmesi (✅) ≠ incelenilmesi (❌)",
+      "pronunciation": "«Tamlayan (-ın) + Tamlanan (-sı)» mosligi + yagona majhul qo‘shimcha!",
+      "uzExplanation": "O‘zbek tilida «Tadqiqotchilar bu usulni tanlashi» gapida qaratqich («-ning») tushib qolishi mumkin, lekin akademik turk tilida otlashtirilgan aniq ega deyarli doimo qaratqich (-ın/-in/-un/-ün) oladi: «Araştırmacıların bu yöntemi seçmesi». Ikkinchi keng tarqalgan xato — allaqachon majhul bo‘lgan «yayımlan- / incelen- / uygulan-» asoslariga yana «-ıl» ulab «yayımlanılması / incelenilmesi» deb yozishdir (TDK ga zid!).",
+      "ruExplanation": "В отличие от узбекского, в академическом турецком определённый субъект номинализованной клаузы требует родительного падежа: «Araştırmacıların ... seçmesi». Вторая частая ошибка — двойной пассив «yayımlanılması / incelenilmesi» вместо нормативных «yayımlanması / incelenmesi».",
+      "wrongUzbekTransfer": "Uzmanlar yeni veriler hızlıca incelenilmesini talep etti. (❌)",
+      "naturalTurkish": "Uzmanlar, yeni verilerin hızlıca incelenmesini talep etti."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Sintaksis atamalari!",
+      "badgeRu": "Ложные друзья · Термины синтаксиса!",
+      "title": "kural (kurallı cümle) ≠ qurol (silah)!  öge (öge dizilişi) ≠ o‘gay (üvey)!",
+      "titleRu": "kural — правило (НЕ оружие!), öge — элемент/член предложения (НЕ неродной!)",
+      "turkishText": "kurallı cümle · yazım kuralı  |  cümle ögesi · öge dizilişi",
+      "pronunciation": "[ku-RAL = qoida · ku-ral-LI cüm-le = kesimi oxirida kelgan me’yoriy gap · ö-GE = element/bo‘lak]",
+      "uzExplanation": "1) O‘zbek tilida «qurol» — yarog‘ yoki asbob (TR: silah / araç); turk tilida esa «kural» — qoida, me’yor bo‘lib, «kurallı cümle» kesimi oxirida kelgan to‘g‘ri tartibli gapni anglatadi! 2) O‘zbek tilida «o‘gay» — qondosh bo‘lmagan qarindosh (TR: üvey); turk tilida esa «öge» — tarkibiy qism, element, sintaksisda esa gap bo‘lagi («cümle ögeleri», «öge dizilişi») demakdir!",
+      "ruExplanation": "1) Узб. «qurol» (оружие/инструмент) — это «silah / araç», а тур. «kural» означает правило, отсюда «kurallı cümle» (предложение с каноническим порядком слов). 2) Узб. «o‘gay» (приёмный/неродной) — это «üvey», тогда как тур. «öge» означает компонент, элемент или член предложения («öge dizilişi»).",
+      "wrongUzbekTransfer": "Bu saha çalışmasında güçlü bir kural kullandık; cümledeki öge ise üvey bir parçadır. (❌)",
+      "naturalTurkish": "Kurallı bir Türkçe tümcede öge dizilişi, anlam vurgusunu doğrudan belirleyen temel bir yapı kuralıdır."
+    }
+  ],
+  "grammarLab": {
+    "title": "Otlashtirish va majhullashtirish zanjiri: yapı → yapılan → yapılandır → yapılandırıl → yapılandırılması",
+    "titleRu": "Цепочка номинализации и пассивизации: yapı → yapılan → yapılandır → yapılandırıl → yapılandırılması",
+    "root": "yapı",
+    "rootMeaningUz": "tuzilma, struktura",
+    "rootMeaningRu": "структура, строение",
+    "harmonyType": "2-way + 4-way + kaynaştırma (s)",
+    "chain": [
+      {
+        "suffix": "-lan",
+        "surfaceForm": "yapılan",
+        "triggerVowel": "ı (kalın) → -lan (otdan fe’l yasash)",
+        "ruleNoteUz": "«yapı» otiga «-lan» qo‘shilib «tuzilma hosil qilmoq, shakllanmoq» o‘timsiz fe’lini yasaydi.",
+        "ruleNoteRu": "Суффикс «-lan» образует от существительного «yapı» непереходный глагол «структурироваться».",
+        "meaningUz": "shakllanmoq, strukturalanmoq",
+        "meaningRu": "структурироваться, оформляться"
+      },
+      {
+        "suffix": "-dır",
+        "surfaceForm": "yapılandır",
+        "triggerVowel": "a (kalın, düz) + n (jarangli) → -dır (orttirma)",
+        "ruleNoteUz": "Jarangli «n» dan keyin «-dır» qo‘shilib «qayta tuzmoq, strukturalamoq» o‘timli fe’lini beradi («yeniden yapılandırmak»).",
+        "ruleNoteRu": "После звонкой «n» каузатив «-dır» образует переходный глагол «структурировать, перестраивать».",
+        "meaningUz": "strukturalamoq, qayta tuzmoq",
+        "meaningRu": "структурировать, перестраивать"
+      },
+      {
+        "suffix": "-ıl",
+        "surfaceForm": "yapılandırıl",
+        "triggerVowel": "ı (kalın, düz) + r (undosh) → -ıl (majhul nisbat)",
+        "ruleNoteUz": "«r» undoshidan keyin «-ıl» qo‘shilib majhul nisbat («edilgenleştirme») hosil qiladi (ikkilamchi «-n» qo‘shilmaydi!).",
+        "ruleNoteRu": "После согласной «r» аффикс «-ıl» переводит глагол в страдательный залог («edilgenleştirme»).",
+        "meaningUz": "qayta tuzilmoq, strukturalanmoq",
+        "meaningRu": "перестраиваться, реструктурироваться"
+      },
+      {
+        "suffix": "-ması",
+        "surfaceForm": "yapılandırılması",
+        "triggerVowel": "ı (kalın) → -ma (adlaştırma) + s (kaynaştırma) + ı (3-shaxs egalik)",
+        "ruleNoteUz": "«-ma» otlashtirish qo‘shimchasi va 3-shaxs egalik «-sı» qo‘shilib «tümcelerin yeniden yapılandırılması» izofasini yakunlaydi.",
+        "ruleNoteRu": "Аффикс номинализации «-ma» и притяжательный «-sı» завершают академический изафет «tümcelerin yeniden yapılandırılması».",
+        "meaningUz": "(gaplarning) qayta tuzilishi",
+        "meaningRu": "перестройка / реструктуризация (предложений)"
+      }
+    ],
+    "challengePromptUz": "«Chigal akademik gaplarning tiniq uslubda qayta tuzilishi o‘qish tezligini oshiradi» gapiga mos aniq morfologik shaklni tanlang:",
+    "challengePromptRu": "Выберите морфологически точную форму для предложения «Перестройка сложных академических предложений в ясном стиле повышает скорость чтения»:",
+    "challengeStem": "Girift akademik tümcelerin duru bir biçemde yeniden ___ okuma akıcılığını artırır.",
+    "challengeOptions": [
+      "yapılandırılınması",
+      "yapılandırılması",
+      "yapılandırması",
+      "yapılandırılmesi"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«tümcelerin ...» qaratqichli birikmasida gaplar o‘zi emas, muharrir tomonidan qayta tuzilgani uchun yagona majhul «-ıl» + qalin «-ma» + egalik «-sı» keladi: «yapılandırılması».",
+    "explanationRu": "Поскольку предложения перестраиваются (пассив), нужен один пассивный аффикс «-ıl» + твёрдая гармония «-ma» + «-sı»: «yapılandırılması»."
+  },
+  "speaking": {
+    "scenario": "Tadqiqot seminarida yoki jurnal tahririyatida zich otlashtirilgan akademik matnni qanday tahlil qilish va tiniqlashtirishni tushuntirish",
+    "scenarioRu": "Объяснение стратегии синтаксического разбора и стилистической правки плотного научного текста на семинаре или в редакции",
+    "targetPhrase": "Aşırı yoğunlaştırma yüzünden girift hâle gelen bir girişik birleşik cümleyi önce temel yüklemden geriye doğru ayrıştırıp ardından kısmi etkenleştirme ile daha duru bir yapıya dönüştürmeliyiz.",
+    "pronunciationGuide": "[a-şı-RI yo-un-laş-tır-MA yü-zün-DEN gi-RİFT ha:-LE ge-LEN bir gi-ri-ŞİK bir-le-ŞİK cüm-le-Yİ · ÖN-ce te-MEL yük-lem-DEN ge-ri-YE do:-RU ay-rış-tı-RIP · ar-dın-DAN kıs-Mİ: et-ken-leş-tir-ME i-le DA-ha du-RU bir ya-pı-YA dö-nüş-tür-me-Lİ-yiz]",
+    "meaningUz": "Haddan tashqari zichlashtirish tufayli chigal holga kelgan murakkab fe’l-shaklli qo‘shma gapni avval bosh kesimdan orqaga qarab qismlarga ajratib, so‘ng qisman aniq nisbatga o‘tkazish orqali yanada tiniq tuzilmaga aylantirishimiz lozim.",
+    "meaningRu": "Сложное предложение с неличными формами, ставшее запутанным из-за чрезмерной конденсации, нужно сначала разобрать от главного сказуемого назад, а затем преобразовать в более прозрачную структуру с помощью частичной активизации.",
+    "roleplayPromptTr": "Hakem değerlendirmesinde bir makalenizin «aşırı nominalizasyon ve zincirleme ad tamlaması yüzünden anlaşılması güç» olduğu belirtilse metnin bilimsel niteliğini koruyarak nasıl bir revizyon stratejisi izlersiniz?",
+    "roleplayPromptUz": "Taqriz bahosida maqolangiz «haddan ortiq nominalizatsiya va zanjirsimon ot birikmalari tufayli tushunish qiyin» deb ko‘rsatilsa, matnning ilmiy saviyasini saqlab qolgan holda qanday tahrir strategiyasini tanlaysiz?",
+    "roleplayPromptRu": "Если рецензент отметит, что вашу статью «трудно понять из-за избыточной номинализации и цепочечных изафетов», какую стратегию правки вы выберете, чтобы сохранить научный уровень?",
+    "modelReplies": [
+      "Öncelikle elli sözcüğü aşan girişik birleşik cümlelerdeki temel yargı ile yan yargıları ayrıştırırım. Dört beş ögeli zincirleme ad tamlamalarını parçalayıp bazı edilgen eylemsileri etken fiillere dönüştürerek özneyi ve belirtili nesneyi belirginleştirir, böylece akademik kesinliği koruyarak metni yalınlaştırırım.",
+      "Revizyon sürecinde önce gereksiz sözcük kullanımını ve belirsiz gönderimleri temizlerim. Uzun ara sözlerin özne ile yüklem arasındaki mesafeyi açtığı yerlerde tek bir boğucu tümce yerine noktalı virgülle dengelenmiş sıralı cümleler kurarak hem yapısal bütünlüğü hem de duru üslubu güvence altına alırım."
+    ],
+    "tipsUz": [
+      "«zincirleme ad tamlaması» va «girişik birleşik cümle» kabi uzun terminlarni talaffuz qilganda har bir tarkibiy so‘z o‘rtasida ravon bog‘lanishni saqlang, ammo oxirgi tamlama bosh so‘ziga («tamlaması», «cümle») yengil ritmik urg‘u bering.",
+      "Akademik muhokamada «sadeleştirmek» (soddalashtirish) bilan «indirgemek» (mazmunni jo‘nlashtirib tushirib qo‘yish) farqini alohida ta’kidlang — bu C1 registridagi nozik lug‘at ustunligini ko‘rsatadi."
+    ],
+    "tipsRu": [
+      "Произносите составные термины вроде «zincirleme ad tamlaması» и «girişik birleşik cümle» плавно, без искусственных обрывов, делая лёгкий интонационный акцент на опорном слове группы.",
+      "В научной дискуссии противопоставляйте «yalınlaştırmak / duru kılmak» (сделать ясным) и «indirgemek» (примитивизировать) — это сразу выдаёт зрелый уровень C1."
+    ]
+  },
+  "reading": {
+    "title": "Akademik Türkçede Adlaştırma Mimarisi: Girift Cümleleri Çözümleme ve Duru Biçeme Dönüştürme İlkeleri",
+    "titleRu": "Архитектура номинализации в академическом турецком: принципы разбора запутанных предложений и перехода к прозрачному стилю",
+    "passageTr": "Türkçenin sondan eklemeli ve sola dallanan söz dizimi, bilimsel söylemde birden fazla önermeyi tek bir kurallı cümle içinde yoğunlaştırma konusunda olağanüstü bir esneklik sunar. Bu mimarinin temel taşı olan adlaştırma, yani nominalizasyon, çekimli bir fiili mastar, ortaç ve ulaç ekleri yardımıyla bir ad ya da sıfat öbeğine dönüştürerek temel tümcenin öznesi, nesnesi veya tümleci hâline getirme işlemidir. Söz gelimi günlük dilde üç ayrı kısa tümceyle anlatılabilecek bir süreç, akademik bir makalede eylemsi zincirleri ve belirtili ad tamlaması yapılarıyla tek bir girişik birleşik cümle biçiminde ifade edilebilir. Ne var ki yüksek düzeyli okur için tasarruf ve disiplin sağlayan bu yoğunlaştırma tekniği, ölçüsüz uygulandığında metni girift bir düğüme dönüştürerek anlam belirsizliği doğurur.\n\nAkademik metin çözümlemesinde deneyimli okuyucular, kırk veya elli sözcüğe ulaşan bir tümceyi ilk kelimeden başlayarak çizgisel biçimde çevirmeye çalışmazlar; çünkü Türkçede tüm yan yargıların mantıksal işlevi ancak cümle sonundaki temel tümce yüklemi görüldüğünde kesinleşir. Bu nedenle güvenilir bir ayrıştırma dört ardışık aşamada yürütülür. İlk adımda temel yüklem saptanır ve çatı özelliğine — etken mi yoksa edilgen mi olduğuna — bakılır. İkinci adımda «kim» veya «ne» sorusuyla özne öbeği belirlenir; bu öbek çoğu zaman bir belirtili veya zincirleme ad tamlaması içerdiği için tamlayan ile tamlanan eşleşmeleri dikkatle haritalandırılır. Üçüncü adımda belirtili nesne, dolaylı tümleç ve zarf tümleci blokları birbirinden ayrılır; bilhassa ulaç öbeklerinin zaman, neden veya koşul işlevleri ayırt edilir. Son adımda ise iki virgül ya da iki kısa çizgi arasına sıkıştırılmış ara sözler geçici olarak parantez dışına alınır ve «bu olgu», «söz konusu eğilim» gibi gönderim ifadelerinin önceki tümcede tam olarak hangi kavrama işaret ettiği denetlenir.\n\nÖte yandan bilimsel yazım atölyelerinde sıkça gözlemlenen bir yanılgı, cümle ne kadar uzarsa çalışmanın ilmî ağırlığının da o ölçüde artacağı sanısıdır. Hâlbuki beş altı basamaklı bir zincirleme ad tamlaması, art arda gelen «-ının/-inin» ekleri yüzünden okurun kısa süreli belleğini zorlar ve hangi tamlayanın hangi tamlananı nitelediğini bulanıklaştırır. Benzer biçimde, nesnel bir ton yakalamak adına her fiilin aşırı edilgenleştirme işlemine tabi tutulması, eylemi gerçekleştiren kurumu veya araştırmacıyı bütünüyle görünmez kılar; oysaki pek çok bağlamda kısmi etkenleştirme, sorumluluğu ve yöntemsel adımları çok daha berrak biçimde belirginleştirir. Ayrıca «verilerin yeniden tekrar değerlendirilmesi» ya da «mevcut hâlihazırdaki bulgular» gibi gereksiz sözcük kullanımı içeren kalıplar ve «incelenilmesi, uygulanılması» türünden biçim bilimi kurallarına aykırı çift edilgen yapılar, dergi hakemleri tarafından ciddi üslup kusurları olarak kayıt altına alınır.\n\nPeki bu denli yoğun bir taslak, kuramsal derinliğinden ödün vermeden nasıl yeniden yapılandırılır? Başarılı bir editör, düşünceyi yüzeyselliğe indirgemek yerine öge dizilişini dengeleyerek ifadeyi yalınlaştırmak ve gerektiğinde açımlamak yoluna gider. Öncelikle tek bir cümlede üçten fazla bağımsız önerme yığılmışsa bu yapı noktalı virgülle ayrılmış bir sıralı cümleye veya açık bağlaçlarla kurulu bir bağlı cümleye bölünebilir; uygun yerlerde ise yinelenen ortak ögeler eksilti yoluyla düşürülerek ritmik bir akıcılık elde edilir. İkinci olarak iç içe birleşik cümle içinde aktarılan uzun bir alıntı varsa tırnak içi söylemin sınırları kesinleştirilir ve takip eden yorum cümlesiyle arasındaki gönderim köprüsü sağlamlaştırılır. Üçüncü olarak uzun ara sözlerin özne ile yüklem arasındaki bağı zayıflattığı noktalarda, açıklayıcı bilgi ayrı bir cümleye taşınarak yapısal bütünlük korunur. Sonuç itibarıyla akademik Türkçede gerçek yetkinlik, lafı dolandırarak karmaşık tümceler üretmekte değil; yüksek kavramsal içeriği duru, ölçülü ve kusursuz işleyen bir söz dizimiyle okura aktarabilmektedir.",
+    "question": {
+      "id": "q_tr_c1_07_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnda bayon etilgan 4 bosqichli teskari tahlil («ayrıştırma») usuli nima uchun gap boshidan emas, balki eng oxiridagi bosh kesimdan boshlanadi?",
+      "textRu": "Почему описанный в тексте четырёхэтапный разбор («ayrıştırma») начинается не с начала фразы, а с главного сказуемого в конце?",
+      "options": [
+        "Chunki turk tilining chapga tarmoqlanuvchi sintaksisida barcha ergash hukmlarning mantiqiy vazifasi faqat gap oxiridagi bosh kesim ko‘rilgandagina uzil-kesil aniqlashadi",
+        "Chunki akademik turkcha matnlarda barcha gaplar teskari tartibli (devrik) bo‘lib, ega har doim oxirida keladi",
+        "Chunki sifatdosh va ravishdoshlar faqat gapning oxirgi ikki so‘zida uchraydi va boshida hech qanday bo‘lak bo‘lmaydi",
+        "Chunki «ara söz» va «gönderim» birliklari faqat kesimdan keyin yozilishi shart"
+      ],
+      "correctIndex": 0,
+      "explanation": "2-xatboshida aniq tushuntirilgan: «çünkü Türkçede tüm yan yargıların mantıksal işlevi ancak cümle sonundaki temel tümce yüklemi görüldüğünde kesinleşir».",
+      "explanationRu": "Во втором абзаце указано: «в турецком логическая функция всех побочных предикаций проясняется окончательно лишь тогда, когда видно главное сказуемое в конце предложения».",
+      "explanations": [
+        "To‘g‘ri! Chapga tarmoqlanuvchi sintaksisda barcha oldingi bloklar oxirgi «temel tümce yüklemi» ga bo‘ysunadi.",
+        "Matnda gaplarning «kurallı cümle» (kesimi oxirida) ekani aytilgan, «devrik» emas.",
+        "Sifatdosh va ravishdoshlar («ortaç», «ulaç») aksincha kesimdan oldingi uzun chap tarmoqlarda joylashadi.",
+        "«ara söz» ko‘pincha gap o‘rtasida ikki vergul yoki tire orasida keladi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_07_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "3-xatboshiga ko‘ra ilmiy jurnal taqrizchilari qaysi uslubiy va morfologik nuqsonlarni jiddiy kamchilik sifatida qayd etadilar?",
+        "textRu": "Какие стилистические и морфологические изъяны, согласно третьему абзацу, рецензенты журналов фиксируют как серьёзные недостатки?",
+        "options": [
+          "5–6 pog‘onali zanjirsimon izofa tiqilishi, harakat egasini ko‘rinmas qilib qo‘yuvchi haddan ortiq majhullik, «yeniden tekrar» kabi pleonazmlar hamda «incelenilmesi / uygulanılması» kabi qo‘shaloq majhul shakllar",
+          "Nuqtali vergul va uyushgan gaplardan foydalanish hamda qisman aniq nisbat («etkenleştirme») qo‘llash",
+          "Eylemsi (mastar, ortaç, ulaç) qo‘shimchalaridan ilmiy matnda umuman foydalanish",
+          "Tadqiqot natijalarini tushunarli va tiniq («duru») uslubda bayon etish"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida aynan shu to‘rt nuqson sanab o‘tilgan: 5–6 pog‘onali «zincirleme ad tamlaması», haddan ortiq «edilgenleştirme», «gereksiz sözcük kullanımı» («yeniden tekrar», «mevcut hâlihazırdaki») va morfologik xato «çift edilgen yapılar» («incelenilmesi, uygulanılması»).",
+        "explanationRu": "В третьем абзаце перечислены именно эти четыре дефекта: громоздкие 5–6-ступенчатые изафеты, чрезмерная пассивизация, плеоназмы («yeniden tekrar») и двойные пассивы («incelenilmesi, uygulanılması»).",
+        "explanations": [
+          "To‘g‘ri! 3-xatboshidagi barcha uslubiy va morfologik kamchiliklar to‘liq jamlangan.",
+          "Nuqtali vergul, «sıralı cümle» va qisman «etkenleştirme» matnda ijobiy tahrir vositalari sifatida tavsiya etilgan.",
+          "Eylemsi tizimi akademik turk tilining asosiy tayanchi sifatida e’tirof etilgan; faqat me’yorsiz yig‘ish tanqid qilingan.",
+          "«Duru» uslub matnning bosh maqsadi va yuksak mahorat mezoni sifatida ko‘rsatilgan."
+        ]
+      },
+      {
+        "id": "q_tr_c1_07_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "4-xatboshida muvaffaqiyatli ilmiy muharrir haddan ortiq zich qoralamani qayta tuzishda «indirgemek» o‘rniga qanday yondashuvni tanlashi aytilgan?",
+        "textRu": "Какой подход вместо упрощения до поверхностности («indirgemek») выбирает опытный редактор в четвёртом абзаце при перестройке плотного черновика?",
+        "options": [
+          "Fikrni yuzakilikka tushirmasdan gap bo‘laklari tartibini muvozanatlab ravonlashtirish, 3 tadan ortiq mustaqil hukmli gapni «sıralı» yoki «bağlı cümle» ga ajratish, umumiy bo‘laklarda «eksilti» qo‘llash va uzun «ara söz» ni alohida gapga ko‘chirish",
+          "Barcha nazariy atamalarni o‘chirib tashlab matnni kundalik so‘zlashuv tilidagi qisqa xabarlarga aylantirish",
+          "Ko‘chirma gaplardagi barcha qo‘shtirnoqlarni olib tashlab ularni bitta 60 so‘zli gapga qo‘shib yuborish",
+          "Ega va kesim o‘rtasiga yanada ko‘proq izohli kiritmalar («ara söz») kiritib matnni cho‘zish"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida muharrir «düşünceyi yüzeyselliğe indirgemek yerine öge dizilişini dengeleyerek ifadeyi yalınlaştırmak ve gerektiğinde açımlamak», «sıralı cümle / bağlı cümle», «eksilti» va uzun «ara söz» ni alohida gapga ko‘chirish usullaridan foydalanishi ko‘rsatilgan.",
+        "explanationRu": "В четвёртом абзаце указаны балансировка порядка слов без упрощения смысла, разделение перегруженных фраз на «sıralı / bağlı cümle», эллипсис общих членов («eksilti») и вынос длинных «ara söz» в отдельное предложение.",
+        "explanations": [
+          "To‘g‘ri! 4-xatboshidagi barcha konstruktiv qayta tuzish usullari aniq aks etgan.",
+          "Matnda fikrni yuzakilikka tushirish («yüzeyselliğe indirgemek») aksincha rad etilgan.",
+          "«Tırnak içi» (qo‘shtirnoqli) iqtibos chegaralarini aniqlashtirish aytilgan, o‘chirish emas.",
+          "Uzun «ara söz» ega va kesim aloqasini zaiflashtirgani uchun alohida gapga ko‘chirilishi tavsiya etilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_07_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "Zich akademik gaplarni teskari tahlil qilish tamoyilini ifodalovchi «kurallı» C1 turkcha gapni to‘g‘ri so‘z tartibida yig‘ing («Chigal gaplarning to‘g‘ri tahlil qilinishi avvalo bosh kesimning aniqlanishiga bog‘liq»):",
+      "textRu": "Соберите предложение уровня C1 с прямым порядком слов («kurallı cümle») о принципе обратного разбора («Правильный разбор запутанных предложений зависит прежде всего от определения главного сказуемого»):",
+      "orderedTokens": [
+        "Girift",
+        "tümcelerin",
+        "doğru",
+        "çözümlenmesi",
+        "öncelikle",
+        "temel",
+        "yüklemin",
+        "belirlenmesine",
+        "bağlıdır"
+      ],
+      "acceptedAnswers": [
+        "Girift tümcelerin doğru çözümlenmesi öncelikle temel yüklemin belirlenmesine bağlıdır",
+        "Girift tümcelerin doğru çözümlenmesi öncelikle temel yüklemin belirlenmesine bağlıdır.",
+        "Girift tümcelerin doğru çözümlenmesi, öncelikle temel yüklemin belirlenmesine bağlıdır",
+        "Girift tümcelerin doğru çözümlenmesi, öncelikle temel yüklemin belirlenmesine bağlıdır."
+      ],
+      "explanation": "Qaratqichli otlashtirilgan ega bloki («Girift tümcelerin doğru çözümlenmesi») + zarf («öncelikle») + jo‘nalish kelishigidagi otlashtirilgan to‘ldiruvchi («temel yüklemin belirlenmesine») + bosh kesim («bağlıdır»).",
+      "explanationRu": "Номинализованное подлежащее («Girift tümcelerin doğru çözümlenmesi») + наречие («öncelikle») + дополнение в дательном падеже («temel yüklemin belirlenmesine») + главное сказуемое («bağlıdır»).",
+      "wrongFeedback": "Gapni «Girift tümcelerin doğru çözümlenmesi» egasi bilan boshlang, so‘ng «öncelikle temel yüklemin belirlenmesine bağlıdır» tarzida yakunlang.",
+      "wrongFeedbackRu": "Начните с подлежащего «Girift tümcelerin doğru çözümlenmesi», затем поставьте «öncelikle temel yüklemin belirlenmesine bağlıdır»."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_07_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "Kamida 200 so‘zlik C1 akademik tahlil va tahrir matni («Akademik Türkçede Yoğun Adlaştırma ve Duru Biçem Dengesi») yozing. Quyidagi 4 talabni bajaring: 1) Haddan ortiq chigal («girift») bitta namunaviy akademik gap keltiring va uning tarkibiy muammolarini («zincirleme ad tamlaması», «aşırı edilgenleştirme», «anlam belirsizliği», «gereksiz sözcük kullanımı») tahlil qiling; 2) Shu gapni tiniq («duru») va muvozanatli C1 akademik uslubda qayta tuzib («yeniden yapılandırmak») taqqoslang; 3) Darsning kamida 7 ta sintaksis terminini («adlaştırma», «girişik birleşik cümle», «eylemsi», «tamlayan/tamlanan», «ara söz», «gönderim», «etkenleştirme», «yalınlaştırmak», «açımlamak») tabiiy kontekstda qo‘llang; 4) TDK imlosiga («hâlbuki/oysaki», sirkumfleks, nuqtali vergul) rioya qilib yakuniy xulosa chiqaring.",
+      "textRu": "Напишите аналитический текст уровня C1 с примером редактирования объёмом не менее 200 слов («Akademik Türkçede Yoğun Adlaştırma ve Duru Biçem Dengesi»). Выполните 4 требования: 1) приведите пример перегруженной («girift») академической фразы и разберите её дефекты («zincirleme ad tamlaması», «aşırı edilgenleştirme», «anlam belirsizliği», «gereksiz sözcük kullanımı»); 2) перестройте («yeniden yapılandırmak») эту фразу в прозрачный («duru») научный стиль и сопоставьте варианты; 3) естественно используйте минимум 7 синтаксических терминов урока; 4) соблюдайте орфографию TDK и сформулируйте вывод.",
+      "contextSnippet": "Qolip: Akademik metinlerde adlaştırma ve eylemsi yapıları... | Örnek girift tümce: «...» | Bu yapı ayrıştırıldığında zincirleme ad tamlaması ve aşırı edilgenleştirme... | Yeniden yapılandırılmış duru biçim: «...» | Sonuç olarak yalınlaştırmak, düşünceyi indirgemek değil...",
+      "sampleResponse": "Akademik Türkçede adlaştırma ve eylemsi yapıları, karmaşık bilimsel süreçleri tek bir girişik birleşik cümle içinde yoğunlaştırma imkânı sunduğu için yükseköğretim yazınında vazgeçilmez bir araçtır. Ne var ki yoğunlaştırma ölçüsü kaçırıldığında metin akıcılığını yitirir ve okurun zihninde ciddi bir anlam belirsizliği oluşur. Özellikle lisansüstü tezlerde sıkça karşılaşılan şu örneği ele alalım: «Bölüm kurullarının müfredat güncelleme çalışmalarının etkililiğinin ölçülmesine ilişkin değerlendirme süreçlerinin yeniden tekrar incelenilmesi planlanmaktadır.»\n\nBu tümce biçim bilimi ve söz dizimi açısından ayrıştırıldığında üç temel kusur göze çarpmaktadır. İlk olarak, arka arkaya dizilmiş zincirleme ad tamlaması halkaları tamlayan ile tamlanan ilişkisini izlemeyi güçleştirmektedir. İkinci olarak, «yeniden tekrar» ifadesi açık bir gereksiz sözcük kullanımı örneğidir; ayrıca «incelenilmesi» biçimi çift edilgenleştirme hatası taşımaktadır çünkü «incele-» kökü tek bir «-n» ekiyle zaten edilgenleşir. Üçüncü olarak, aşırı edilgen anlatım yüzünden değerlendirmeyi hangi kurumun yürüteceği belirsiz kalmaktadır.\n\nAynı yargıyı bilimsel ağırlığını koruyarak kısmi etkenleştirme yoluyla şu biçimde yeniden yapılandırmak mümkündür: «Bölüm kurullarının, güncellenen müfredatın etkililiğini ölçen değerlendirme süreçlerini titizlikle incelemesi planlanmaktadır.» Bu duru sürümde hem ortaç («ölçen») ve belirtili nesne («değerlendirme süreçlerini») belirginleşmiş hem de okurun temel yükleme ulaşması kolaylaşmıştır. Hâlbuki bu yapının tam ortasına uzun bir ara söz veya önceki cümleyle bağı kopuk belirsiz bir gönderim eklenseydi yapısal bütünlük yeniden zedelenir ve metnin bilimsel açıklığı gölgelenirdi. Sonuç olarak akademik bir metni yalınlaştırmak, kuramsal derinliği yüzeyselliğe indirgemek değil; öge dizilişini bilinçli biçimde dengeleyerek karmaşık bir düşünceyi berrak, tutarlı ve etkileyici biçimde açımlamaktır.",
+      "rubricCriteria": [
+        {
+          "id": "c1_07_w_c1",
+          "labelUz": "Kamida 200 ta turkcha so‘z hamda chigal namuna → 3–4 nuqson tahlili → tiniq qayta tuzilgan variant → nazariy xulosa tuzilmasi",
+          "labelRu": "Не менее 200 турецких слов и чёткая структура: запутанный пример → разбор дефектов → прозрачная перестройка → вывод"
+        },
+        {
+          "id": "c1_07_w_c2",
+          "labelUz": "Kamida 7 ta sintaksis va tahrir atamasi («adlaştırma», «girişik birleşik cümle», «zincirleme ad tamlaması», «etkenleştirme», «duru» va b.) aniq qo‘llangan",
+          "labelRu": "Точно употреблены минимум 7 терминов синтаксиса и редактирования из урока"
+        },
+        {
+          "id": "c1_07_w_c3",
+          "labelUz": "Qayta tuzilgan gapda qo‘shaloq majhullik, pleonazm va qaratqich mosligi xatolari to‘liq bartaraf etilgan",
+          "labelRu": "В перестроенной фразе полностью устранены двойной пассив, плеоназмы и ошибки согласования"
+        },
+        {
+          "id": "c1_07_w_c4",
+          "labelUz": "TDK imlosi (SOMBAHÇEMİ, sirkumfleks, nuqtali vergul) va xolis akademik registr saqlangan",
+          "labelRu": "Соблюдены орфография TDK и объективный академический стиль"
+        }
+      ],
+      "explanation": "Namunaviy C1 matnda chigal zanjirsimon izofali va qo‘shaloq majhul gap aniq tashxis qilinib, qisman «etkenleştirme», «ortaç» va «belirtili nesne» orqali «duru» shaklga keltirilgan hamda barcha sintaksis atamalari tabiiy qo‘llangan.",
+      "explanationRu": "В образцовом тексте C1 показана диагностика перегруженного цепочечного изафета, плеоназма и двойного пассива с последующей образцовой перестройкой в прозрачный академический стиль."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_07_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek doktorant akademik gapda otlashtirilgan eganing qaratqich kelishigini tushirib qoldirdi va qo‘shaloq majhul nisbat («yayımlanılmasını») yasadi. Barcha morfologik va sintaktik qoidalarga mos C1 turkcha gapni tanlang:",
+      "textRu": "Докторант опустил родительный падеж субъекта при номинализации и образовал ошибочный двойной пассив («yayımlanılmasını»). Выберите безупречный вариант C1:",
+      "sentenceWithError": "Araştırmacılar yeni bir yöntem seçmesi ve sonuçlar hızla yayımlanılmasını önemli bir adım olarak görüyoruz.",
+      "options": [
+        "Araştırmacılar yeni bir yöntem seçmesini ve sonuçların hızla yayımlanılmasını önemli bir adım olarak görüyoruz.",
+        "Araştırmacıların yeni bir yöntem seçmesi ve sonuçların hızla yayımlanması önemli bir adım olarak görüyoruz.",
+        "Araştırmacıların yeni bir yöntem seçmesini ve sonuçların hızla yayımlanmasını önemli bir adım olarak görüyoruz.",
+        "Araştırmacıların yeni bir yöntem seçmeklerini ve sonuçları hızla yayımlanmasını önemli bir adım olarak görüyoruz."
+      ],
+      "correctIndex": 2,
+      "explanation": "1) Otlashtirilgan ega qaratqichda bo‘ladi («Araştırmacıların ... seçmesini», «sonuçların ... yayımlanmasını»); 2) «görüyoruz» fe’lining ikkala aniq to‘ldiruvchisi ham tushum kelishigini (-ni) oladi; 3) «yayımla-» bitta «-n» bilan majhul bo‘ladi («yayımlanmasını», «yayımlanılmasını» emas!).",
+      "explanationRu": "1) Субъекты номинализации требуют родительного падежа («Araştırmacıların», «sonuçların»); 2) оба однородных прямых дополнения к «görüyoruz» требуют винительного падежа (-ni); 3) нормативный пассив — «yayımlanmasını», без лишнего «-ıl».",
+      "explanations": [
+        "Bu variantda «Araştırmacılar» da qaratqich tushib qolgan va «yayımlanılmasını» qo‘shaloq majhul xatosi saqlangan.",
+        "«seçmesi» va «yayımlanması» da «görüyoruz» fe’li talab qiladigan tushum kelishigi (-ni) yetishmaydi.",
+        "To‘g‘ri! Qaratqich mosligi, tushum kelishigi parallelligi va to‘g‘ri yagona majhul («yayımlanmasını») to‘liq bajarilgan.",
+        "«seçmeklerini» noto‘g‘ri shakl («-mak» egalik olmaydi, «-ma» oladi) va «sonuçları» qaratqichda bo‘lishi kerak."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_07_001",
+      "lemma": "adlaştırma",
+      "pos": "isim",
+      "uz": "otlashtirish, nominalizatsiya",
+      "ru": "номинализация, субстантивация",
+      "exampleTr": "Akademik metinlerde yoğun adlaştırma kullanımı bilgiyi tek bir tümcede toplamayı kolaylaştırır.",
+      "exampleUz": "Akademik matnlarda otlashtirishdan faol foydalanish axborotni bitta gapda jamlashni osonlashtiradi.",
+      "exampleRu": "Активное использование номинализации в академических текстах облегчает упаковку информации в одном предложении.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_002",
+      "lemma": "nominalizasyon",
+      "pos": "isim",
+      "uz": "nominalizatsiya (fe’l yoki sifatni otga aylantirish)",
+      "ru": "номинализация",
+      "exampleTr": "Aşırı nominalizasyon okurun zihinsel yükünü artırdığı için uzun cümleleri yer yer eylemlerle açmak gerekir.",
+      "exampleUz": "Haddan ortiq nominalizatsiya o‘quvchining kognitiv yukini oshirgani bois uzun gaplarni o‘rni bilan fe’llar orqali ochib berish lozim.",
+      "exampleRu": "Поскольку чрезмерная номинализация увеличивает когнитивную нагрузку на читателя, длинные предложения стоит местами раскрывать с помощью глаголов.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_003",
+      "lemma": "yoğunlaştırma",
+      "pos": "isim",
+      "uz": "zichlashtirish, ma’noni ixcham jamlash",
+      "ru": "уплотнение, конденсация (смысла в тексте)",
+      "exampleTr": "Bilimsel özetlerde yapısal yoğunlaştırma yapılırken anlam bütünlüğünün bozulmamasına özen gösterilir.",
+      "exampleUz": "Ilmiy referatlarda tarkibiy zichlashtirish amalga oshirilayotganda mazmun yaxlitligi buzilmasligiga e’tibor beriladi.",
+      "exampleRu": "При структурном уплотнении в научных аннотациях следят за тем, чтобы не нарушилась смысловая целостность.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_004",
+      "lemma": "tümce",
+      "pos": "isim",
+      "uz": "gap, jumla",
+      "ru": "предложение (лингв.)",
+      "exampleTr": "Karmaşık bir akademik tümceyi çözümlemenin ilk adımı ana yüklemi ve özneyi doğru biçimde saptamaktır.",
+      "exampleUz": "Murakkab akademik gapni tahlil qilishning birinchi qadami bosh kesim va egani to‘g‘ri aniqlashdir.",
+      "exampleRu": "Первый шаг к разбору сложного академического предложения — правильно определить главное сказуемое и подлежащее.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_005",
+      "lemma": "temel tümce",
+      "pos": "tamlama",
+      "uz": "bosh gap",
+      "ru": "главное предложение",
+      "exampleTr": "Yan tümceler ne kadar uzarsa uzasın temel tümce cümlenin asıl yargısını taşır.",
+      "exampleUz": "Ergash gaplar qanchalik cho‘zilmasin, bosh gap jumlaning asosiy hukmini tashiydi.",
+      "exampleRu": "Как бы ни разрастались придаточные части, главное предложение несёт основное суждение фразы.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_006",
+      "lemma": "girişik birleşik cümle",
+      "pos": "tamlama",
+      "uz": "fe’l shakllari (eylemsi) vositasida tuzilgan qo‘shma gap",
+      "ru": "сложноподчинённое предложение с неличными глагольными формами",
+      "exampleTr": "Türkçe akademik nesirde girişik birleşik cümle yapısı birden fazla yargıyı tek nefeste aktarmaya olanak tanır.",
+      "exampleUz": "Turk akademik nasrida eylemsi vositasida tuzilgan qo‘shma gap tuzilmasi bir nechta hukmni bitta nafasda ifodalash imkonini beradi.",
+      "exampleRu": "В турецкой академической прозе конструкция с неличными формами глагола позволяет передать несколько суждений в одной фразе.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_007",
+      "lemma": "iç içe birleşik cümle",
+      "pos": "tamlama",
+      "uz": "ichma-ich qo‘shma gap",
+      "ru": "сложное предложение с включённой прямой конструкцией",
+      "exampleTr": "Yazarın doğrudan alıntı kullandığı satırlarda iç içe birleşik cümle kuruluşu açıkça gözlemlenmektedir.",
+      "exampleUz": "Muallif to‘g‘ridan-to‘g‘ri iqtibos qo‘llagan satrlarda ichma-ich qo‘shma gap qurilishi yaqqol kuzatiladi.",
+      "exampleRu": "В строках, где автор использует прямую цитату, отчётливо наблюдается структура сложного предложения со вставным предложением.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_008",
+      "lemma": "sıralı cümle",
+      "pos": "tamlama",
+      "uz": "bog‘lovchisiz uyushgan qo‘shma gap",
+      "ru": "бессоюзное сложносочинённое предложение",
+      "exampleTr": "Yoğun bir paragrafı sadeleştirirken uzun yan tümceleri dengeli bir sıralı cümle düzenine dönüştürebilirsiniz.",
+      "exampleUz": "Zich paragrafni soddalashtirishda uzun ergash gaplarni muvozanatli bog‘lovchisiz qo‘shma gap tartibiga aylantirishingiz mumkin.",
+      "exampleRu": "Упрощая плотный абзац, вы можете преобразовать длинные придаточные в сбалансированное бессоюзное сложное предложение.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_009",
+      "lemma": "bağlı cümle",
+      "pos": "tamlama",
+      "uz": "bog‘lovchili qo‘shma gap",
+      "ru": "союзное сложное предложение",
+      "exampleTr": "İki bağımsız yargı arasında neden-sonuç ilişkisi kurmak için bağlı cümle biçimi sıklıkla tercih edilir.",
+      "exampleUz": "Ikkita mustaqil hukm o‘rtasida sabab-oqibat aloqasini o‘rnatish uchun bog‘lovchili qo‘shma gap shakli ko‘p tanlanadi.",
+      "exampleRu": "Чтобы установить причинно-следственную связь между двумя самостоятельными суждениями, часто выбирают союзное сложное предложение.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_010",
+      "lemma": "eksiltili cümle",
+      "pos": "tamlama",
+      "uz": "to‘liqsiz (elliptik) gap",
+      "ru": "эллиптическое (неполное) предложение",
+      "exampleTr": "Resmî ve bilimsel raporlarda yüklemi düşürülmüş eksiltili cümle kullanımından kaçınılması önerilir.",
+      "exampleUz": "Rasmiy va ilmiy hisobotlarda kesimi tushirib qoldirilgan to‘liqsiz gaplardan foydalanmaslik tavsiya etiladi.",
+      "exampleRu": "В официальных и научных отчётах рекомендуется избегать эллиптических предложений с опущенным сказуемым.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_011",
+      "lemma": "kurallı cümle",
+      "pos": "tamlama",
+      "uz": "to‘g‘ri tartibli (kesimi oxirida kelgan) gap",
+      "ru": "предложение с прямым порядком слов",
+      "exampleTr": "Yüklemi sonda yer alan kurallı cümle dizilimi akademik yazıda nesnelliği ve açıklığı pekiştirir.",
+      "exampleUz": "Kesimi oxirida joylashgan to‘g‘ri tartibli gap tuzilishi akademik yozuvda xolislik va aniqlikni kuchaytiradi.",
+      "exampleRu": "Прямой порядок слов со сказуемым в конце укрепляет объективность и ясность в академическом письме.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_012",
+      "lemma": "eylemsi",
+      "pos": "isim",
+      "uz": "fe’l shakli (harakat nomi, sifatdosh, ravishdosh)",
+      "ru": "неличная форма глагола (причастие, деепричастие, масдар)",
+      "exampleTr": "Tek bir cümlede beşten fazla eylemsi kullanmak metnin anlaşılmasını zorlaştıran bir sıkışıklık yaratabilir.",
+      "exampleUz": "Bitta gapda beshtadan ortiq fe’l shaklini qo‘llash matn tushunilishini qiyinlashtiradigan zichlik hosil qilishi mumkin.",
+      "exampleRu": "Употребление более пяти неличных глагольных форм в одном предложении может создать перегруженность, затрудняющую понимание текста.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_013",
+      "lemma": "mastar",
+      "pos": "isim",
+      "uz": "harakat nomi, infinitiv (-mak/-mek)",
+      "ru": "инфинитив, масдар",
+      "exampleTr": "Mastar ekleriyle türetilen ad öbekleri süreçleri soyut kavramlara dönüştürerek kuramsal anlatımı destekler.",
+      "exampleUz": "Harakat nomi qo‘shimchalari bilan yasalgan ot birikmalari jarayonlarni mavhum tushunchalarga aylantirib nazariy bayonni qo‘llab-quvvatlaydi.",
+      "exampleRu": "Именные группы, образованные с помощью суффиксов масдара, превращают процессы в абстрактные понятия, поддерживая теоретическое изложение.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_014",
+      "lemma": "ortaç",
+      "pos": "isim",
+      "uz": "sifatdosh (sıfat-fiil)",
+      "ru": "причастие",
+      "exampleTr": "Uzun ortaç öbeklerinin hangi adı nitelediğini netleştirmek çeviri ve yeniden yazım aşamasında hayati önem taşır.",
+      "exampleUz": "Uzun sifatdosh birikmalari qaysi otni aniqlayotganini aniq belgilash tarjima va qayta yozish bosqichida muhim ahamiyatga ega.",
+      "exampleRu": "Уточнение того, к какому существительному относятся длинные причастные обороты, критически важно при переводе и перефразировании.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_015",
+      "lemma": "ulaç",
+      "pos": "isim",
+      "uz": "ravishdosh (zarf-fiil)",
+      "ru": "деепричастие",
+      "exampleTr": "Zaman ve tarz ilişkisi kuran ulaç yapıları paragraftaki eylemleri mantıksal bir zincire bağlar.",
+      "exampleUz": "Payt va tarz munosabatini o‘rnatuvchi ravishdosh shakllari paragrafdagi harakatlarni mantiqiy zanjirga bog‘laydi.",
+      "exampleRu": "Деепричастные конструкции, выражающие время и образ действия, связывают действия в абзаце в логическую цепочку.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_016",
+      "lemma": "tamlama",
+      "pos": "isim",
+      "uz": "so‘z birikmasi, izofa",
+      "ru": "изафет, словосочетание (определительное)",
+      "exampleTr": "Aynı tamlanana bağlanan iki farklı tamlama ek uyumsuzluğuna yol açtığında cümle yeniden kurulmalıdır.",
+      "exampleUz": "Bitta aniqlanmishga bog‘langan ikkita turli birikma qo‘shimcha nomuvofiqligiga olib kelganda gap qaytadan tuzilishi kerak.",
+      "exampleRu": "Когда два разных словосочетания при одном определяемом вызывают рассогласование аффиксов, предложение следует перестроить.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_017",
+      "lemma": "belirtili ad tamlaması",
+      "pos": "tamlama",
+      "uz": "qaratqichli ot birikmasi (belgili izofa)",
+      "ru": "определённый (двухаффиксный) изафет",
+      "exampleTr": "Kuramın uygulanabilirliği gibi belirtili ad tamlaması yapıları akademik soyutlamayı belirgin kılar.",
+      "exampleUz": "Nazariyaning qo‘llanuvchanligi kabi qaratqichli ot birikmalari akademik mavhumlashtirishni yaqqol ifodalaydi.",
+      "exampleRu": "Конструкции определённого изафета вроде «применимость теории» делают академическую абстракцию чёткой.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_018",
+      "lemma": "belirtisiz ad tamlaması",
+      "pos": "tamlama",
+      "uz": "qaratqichsiz ot birikmasi (belgisiz izofa)",
+      "ru": "неопределённый (одноаффиксный) изафет",
+      "exampleTr": "Veri güvenliği ve ölçüm aracı örneklerindeki belirtisiz ad tamlaması bilimsel terminoloji üretiminde yaygındır.",
+      "exampleUz": "Ma’lumot xavfsizligi va o‘lchov vositasi misollaridagi qaratqichsiz ot birikmasi ilmiy terminologiya yaratishda keng tarqalgan.",
+      "exampleRu": "Неопределённый изафет, как в примерах «безопасность данных» и «инструмент измерения», широко используется в научной терминологии.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_019",
+      "lemma": "zincirleme ad tamlaması",
+      "pos": "tamlama",
+      "uz": "zanjirsimon ot birikmasi",
+      "ru": "цепочечный изафет",
+      "exampleTr": "Dört ögeli bir zincirleme ad tamlaması okurun takibini zorlaştırıyorsa öbek iki parçaya bölünebilir.",
+      "exampleUz": "To‘rt bo‘lakli zanjirsimon ot birikmasi o‘quvchining kuzatib borishini qiyinlashtirsa, birikma ikki qismga bo‘linishi mumkin.",
+      "exampleRu": "Если четырёхкомпонентный цепочечный изафет затрудняет восприятие, конструкцию можно разбить на две части.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_020",
+      "lemma": "sıfat tamlaması",
+      "pos": "tamlama",
+      "uz": "sifat birikmasi (aniqlovchili birikma)",
+      "ru": "атрибутивное (определительное) словосочетание",
+      "exampleTr": "Nitelik bildiren çok katmanlı bir sıfat tamlaması akademik tanımlarda kesinlik sağlar.",
+      "exampleUz": "Xususiyat bildiruvchi ko‘p qatlamli sifat birikmasi akademik ta’riflarda aniqlikni ta’minlaydi.",
+      "exampleRu": "Многослойное атрибутивное словосочетание, выражающее признак, обеспечивает точность в академических определениях.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_021",
+      "lemma": "tamlayan",
+      "pos": "isim",
+      "uz": "aniqlovchi qism (qaratqich bo‘lagi)",
+      "ru": "определение, первый компонент изафета",
+      "exampleTr": "Uzun bir cümlede tamlayan ile tamlanan arasına fazla söz öbeği girdiğinde anlam bağı zayıflar.",
+      "exampleUz": "Uzun gapda aniqlovchi va aniqlanmish orasiga ortiqcha so‘z birikmalari kirib qolganda mazmun bog‘liqligi zaiflashadi.",
+      "exampleRu": "Когда в длинном предложении между определением и определяемым вставляется слишком много оборотов, смысловая связь ослабевает.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_022",
+      "lemma": "tamlanan",
+      "pos": "isim",
+      "uz": "aniqlanmish qism (qaralmish bo‘lagi)",
+      "ru": "определяемое слово, второй компонент изафета",
+      "exampleTr": "Tamlama yanlışlarını düzeltmek için her tamlananın kendi iyelik ekini eksiksiz alıp almadığı denetlenir.",
+      "exampleUz": "So‘z birikmasi xatolarini tuzatish uchun har bir aniqlanmish o‘z egalik qo‘shimchasini to‘liq olgan-olmagani tekshiriladi.",
+      "exampleRu": "Для исправления ошибок в словосочетаниях проверяют, получил ли каждый определяемый компонент свой аффикс принадлежности.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_023",
+      "lemma": "söz öbeği",
+      "pos": "tamlama",
+      "uz": "so‘z birikmasi, sintagma",
+      "ru": "словосочетание, синтагма",
+      "exampleTr": "Akademik metin analizinde sözcükleri tek tek değil anlamlı söz öbeği blokları hâlinde okumak hızı artırır.",
+      "exampleUz": "Akademik matn tahlilida so‘zlarni bitta-bitta emas, mazmunli so‘z birikmasi bloklari tarzida o‘qish tezlikni oshiradi.",
+      "exampleRu": "При анализе академического текста чтение смысловыми синтагмами, а не отдельными словами повышает скорость понимания.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_024",
+      "lemma": "tümleç",
+      "pos": "isim",
+      "uz": "to‘ldiruvchi va hol bo‘lagi (ikkinchi darajali bo‘lak)",
+      "ru": "дополнение / обстоятельство (второстепенный член предложения)",
+      "exampleTr": "Farklı hâl ekleri isteyen iki yüklem aynı tümleç ile birleştirildiğinde anlatım bozukluğu doğar.",
+      "exampleUz": "Turli kelishik qo‘shimchalarini talab qiladigan ikki kesim bitta to‘ldiruvchi bilan birlashtirilganda uslubiy xato yuzaga keladi.",
+      "exampleRu": "Когда два сказуемых, требующих разных падежей, объединяются при одном дополнении, возникает стилистическая ошибка.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_025",
+      "lemma": "dolaylı tümleç",
+      "pos": "tamlama",
+      "uz": "vositali to‘ldiruvchi (yer tamlayıcısı)",
+      "ru": "косвенное дополнение / обстоятельство места",
+      "exampleTr": "Yönelme, bulunma ve ayrılma eklerini alan dolaylı tümleç öbekleri eylemin bağlamını somutlaştırır.",
+      "exampleUz": "Jo‘nalish, o‘rin-payt va chiqish kelishigi qo‘shimchalarini olgan vositali to‘ldiruvchi guruhlari harakat kontekstini aniqlashtiradi.",
+      "exampleRu": "Группы косвенного дополнения с направительным, местным и исходным падежами конкретизируют контекст действия.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_026",
+      "lemma": "zarf tümleci",
+      "pos": "tamlama",
+      "uz": "hol bo‘lagi",
+      "ru": "обстоятельство",
+      "exampleTr": "Neden, koşul ve zaman bildiren zarf tümleci yapıları cümlede vurgulanmak istenen ögeye göre yer değiştirebilir.",
+      "exampleUz": "Sabab, shart va payt bildiruvchi hol bo‘laklari gapda urg‘u berilishi kerak bo‘lgan qismga qarab o‘rin almashtirishi mumkin.",
+      "exampleRu": "Обстоятельства причины, условия и времени могут менять позицию в зависимости от выделяемого элемента предложения.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_027",
+      "lemma": "belirtili nesne",
+      "pos": "tamlama",
+      "uz": "tushum kelishigidagi aniq to‘ldiruvchi",
+      "ru": "оформленное прямое дополнение (в винительном падеже)",
+      "exampleTr": "Belirtili nesne ile yüklem arasına uzun açıklamalar girdiğinde belirtme durum ekinin doğru seçilmesi zorunludur.",
+      "exampleUz": "Aniq to‘ldiruvchi bilan kesim orasiga uzun izohlar kirganda tushum kelishigi qo‘shimchasini to‘g‘ri tanlash shartdir.",
+      "exampleRu": "Когда между прямым дополнением и сказуемым вставлены длинные пояснения, необходимо точно выдержать аффикс винительного падежа.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_028",
+      "lemma": "belirtisiz nesne",
+      "pos": "tamlama",
+      "uz": "belgisiz to‘ldiruvchi",
+      "ru": "неоформленное прямое дополнение",
+      "exampleTr": "Belirtisiz nesne genellikle yüklemin hemen önünde konumlanarak eylemle bütünleşik bir anlam kurar.",
+      "exampleUz": "Belgisiz to‘ldiruvchi odatda kesimdan bevosita oldin joylashib, harakat bilan yaxlit ma’no hosil qiladi.",
+      "exampleRu": "Неоформленное прямое дополнение обычно располагается непосредственно перед сказуемым, образуя с ним единое значение.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_029",
+      "lemma": "ara söz",
+      "pos": "tamlama",
+      "uz": "kiritma so‘z yoki kiritma gap",
+      "ru": "вводная конструкция, вставное пояснение",
+      "exampleTr": "Cümle içinde ek açıklama sunan ara söz iki virgül ya da iki kısa çizgi arasında gösterilir.",
+      "exampleUz": "Gap ichida qo‘shimcha izoh beruvchi kiritma birikma ikkita vergul yoki ikkita chiziqcha orasida ko‘rsatiladi.",
+      "exampleRu": "Вставное пояснение внутри предложения выделяется двумя запятыми или двумя дефисами.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_030",
+      "lemma": "gönderim",
+      "pos": "isim",
+      "uz": "ishora, referens (anafora/katafora)",
+      "ru": "референция, отсылка в тексте",
+      "exampleTr": "Zamirlerin önceki cümledeki hangi kavrama gönderim yaptığı açık değilse metnin bağdaşıklığı zedelenir.",
+      "exampleUz": "Olmoshlar oldingi gapdagi qaysi tushunchaga ishora qilayotgani aniq bo‘lmasa, matn bog‘lanishi zaiflashadi.",
+      "exampleRu": "Если неясно, к какому понятию из предыдущего предложения относится местоименная референция, связность текста нарушается.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_031",
+      "lemma": "eksilti",
+      "pos": "isim",
+      "uz": "ellipsis (qayta takrorlanuvchi bo‘lakni tushirib qoldirish)",
+      "ru": "эллипсис",
+      "exampleTr": "Karşılaştırmalı cümlelerde yerinde kullanılan eksilti gereksiz sözcük tekrarını önleyerek akıcılık kazandırır.",
+      "exampleUz": "Qiyosiy gaplarda o‘rinli qo‘llangan ellipsis ortiqcha so‘z takrorining oldini olib, ravonlik baxsh etadi.",
+      "exampleRu": "Уместный эллипсис в сравнительных предложениях предотвращает лишние повторы слов и придаёт плавность.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_032",
+      "lemma": "öge dizilişi",
+      "pos": "tamlama",
+      "uz": "gap bo‘laklari tartibi",
+      "ru": "порядок членов предложения",
+      "exampleTr": "Türkçede esnek öge dizilişi sayesinde yeni bilgi yüklemin hemen öncesine taşınarak vurgulanabilir.",
+      "exampleUz": "Turk tilidagi moslashuvchan gap bo‘laklari tartibi tufayli yangi axborot kesimdan bevosita oldinga ko‘chirilib urg‘ulanishi mumkin.",
+      "exampleRu": "Благодаря гибкому порядку членов предложения в турецком языке новую информацию можно выделить, переместив её прямо перед сказуемым.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_033",
+      "lemma": "biçim bilimi",
+      "pos": "tamlama",
+      "uz": "morfologiya (so‘z shakllari haqidagi fan)",
+      "ru": "морфология",
+      "exampleTr": "Türkçenin sondan eklemeli biçim bilimi tek bir kökten katmanlı akademik terimler türetmeye imkân verir.",
+      "exampleUz": "Turk tilining agglyutinativ morfologiyasi bitta o‘zakdan ko‘p qatlamli akademik terminlar yasash imkonini beradi.",
+      "exampleRu": "Агглютинативная морфология турецкого языка позволяет образовывать многослойные академические термины от одного корня.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_034",
+      "lemma": "cümle yapısı",
+      "pos": "tamlama",
+      "uz": "gap tuzilishi, sintaktik struktura",
+      "ru": "структура предложения",
+      "exampleTr": "Aynı düşüncenin farklı bir cümle yapısı ile yeniden kurulması özgün akademik yazımın temel becerilerindendir.",
+      "exampleUz": "Bir xil fikrni boshqacha gap tuzilishi bilan qayta qurish original akademik yozuvning asosiy ko‘nikmalaridandir.",
+      "exampleRu": "Перестроение той же мысли с иной структурой предложения относится к базовым навыкам оригинального академического письма.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_035",
+      "lemma": "yapısal bütünlük",
+      "pos": "tamlama",
+      "uz": "strukturaviy yaxlitlik",
+      "ru": "структурная целостность",
+      "exampleTr": "Uzun bir paragrafı bölerken her yeni tümcenin yapısal bütünlük taşıması ve önceki fikre bağlanması gerekir.",
+      "exampleUz": "Uzun paragrafni bo‘lishda har bir yangi gap strukturaviy yaxlitlikka ega bo‘lishi va oldingi fikrga bog‘lanishi lozim.",
+      "exampleRu": "При разбиении длинного абзаца каждое новое предложение должно сохранять структурную целостность и связь с предыдущей мыслью.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_036",
+      "lemma": "edilgenleştirme",
+      "pos": "isim",
+      "uz": "majhul nisbatga o‘tkazish",
+      "ru": "пассивизация",
+      "exampleTr": "Yöntem bölümünde eylemi yapan kişiden çok süreci öne çıkarmak amacıyla edilgenleştirme sıkça uygulanır.",
+      "exampleUz": "Metod bo‘limida harakat bajaruvchisidan ko‘ra jarayonni oldinga chiqarish maqsadida majhul nisbatga o‘tkazish ko‘p qo‘llanadi.",
+      "exampleRu": "В разделе методологии часто применяется пассивизация, чтобы выдвинуть на первый план процесс, а не исполнителя действия.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_037",
+      "lemma": "etkenleştirme",
+      "pos": "isim",
+      "uz": "aniq nisbatga o‘tkazish",
+      "ru": "активизация (перевод в действительный залог)",
+      "exampleTr": "Sorumluluğun belirsizleştiği karmaşık paragraflarda etkenleştirme yoluyla özne yeniden görünür kılınır.",
+      "exampleUz": "Mas’uliyat noaniqlashgan murakkab paragraflarda aniq nisbatga o‘tkazish orqali ega yana yaqqol ko‘rsatiladi.",
+      "exampleRu": "В сложных абзацах, где размывается ответственность, субъект действия вновь становится явным благодаря переводу в действительный залог.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_038",
+      "lemma": "anlam belirsizliği",
+      "pos": "tamlama",
+      "uz": "ma’no noaniqligi, ikki ma’nolilik",
+      "ru": "смысловая двусмысленность, неопределённость значения",
+      "exampleTr": "Eksik bir virgül ya da belirsiz bir zamir akademik metinde ciddi anlam belirsizliği doğurabilir.",
+      "exampleUz": "Tushib qolgan vergul yoki noaniq olmosh akademik matnda jiddiy ma’no noaniqligini keltirib chiqarishi mumkin.",
+      "exampleRu": "Пропущенная запятая или нечёткое местоимение могут породить серьёзную смысловую двусмысленность в научном тексте.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_039",
+      "lemma": "gereksiz sözcük kullanımı",
+      "pos": "tamlama",
+      "uz": "ortiqcha so‘z qo‘llash (pleonazm)",
+      "ru": "речевая избыточность, плеоназм",
+      "exampleTr": "Editör, taslaktaki gereksiz sözcük kullanımı örneklerini ayıklayarak makalenin anlatım gücünü yükseltti.",
+      "exampleUz": "Muharrir qoralamadagi ortiqcha so‘z qo‘llash holatlarini tozalab maqolaning ifoda kuchini oshirdi.",
+      "exampleRu": "Редактор убрал из черновика случаи речевой избыточности и тем самым усилил выразительность статьи.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_040",
+      "lemma": "sadeleştirmek",
+      "pos": "fiil",
+      "uz": "soddalashtirmoq, ravonlashtirmoq",
+      "ru": "упрощать",
+      "exampleTr": "Dört satır süren tek bir akademik cümleyi anlam kaybı yaşamadan iki net tümceye sadeleştirdik.",
+      "exampleUz": "To‘rt qator davom etgan bitta akademik gapni ma’no yo‘qotmasdan ikkita aniq jumlaga soddalashtirdik.",
+      "exampleRu": "Мы упростили одно академическое предложение длиной в четыре строки до двух чётких фраз без потери смысла.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_041",
+      "lemma": "ayrıştırma",
+      "pos": "isim",
+      "uz": "tarkibiy qismlarga ajratish, sintaktik tahlil",
+      "ru": "разбор, расчленение на составляющие",
+      "exampleTr": "Zorlayıcı paragraflarda öge ayrıştırma tekniği ana önermeyi yan desteklerden ayırmayı sağlar.",
+      "exampleUz": "Murakkab paragraflarda gap bo‘laklariga ajratish usuli asosiy tezisni yordamchi izohlardan farqlash imkonini beradi.",
+      "exampleRu": "В трудных абзацах техника синтаксического разбора позволяет отделить основной тезис от второстепенных пояснений.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_042",
+      "lemma": "çözümlemek",
+      "pos": "fiil",
+      "uz": "tahlil qilmoq, yechmoq",
+      "ru": "анализировать, разбирать",
+      "exampleTr": "Öğrenciler derste hukuk ve sosyoloji metinlerinden seçilmiş yoğun tümceleri adım adım çözümlediler.",
+      "exampleUz": "Talabalar darsda huquq va sotsiologiya matnlaridan tanlab olingan zich gaplarni bosqichma-bosqich tahlil qildilar.",
+      "exampleRu": "На занятии студенты шаг за шагом анализировали плотные предложения из юридических и социологических текстов.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_043",
+      "lemma": "yeniden yapılandırmak",
+      "pos": "fiil",
+      "uz": "qayta tuzmoq, qayta strukturalamoq",
+      "ru": "перестраивать, реструктурировать",
+      "exampleTr": "Özgün bir parafraz oluşturmak için yalnızca eş anlamlı sözcük değiştirmek yetmez; tümceyi yeniden yapılandırmak gerekir.",
+      "exampleUz": "Original parafraz yaratish uchun faqat sinonim so‘zlarni almashtirish yetarli emas; gapni qaytadan strukturalash kerak.",
+      "exampleRu": "Для создания оригинального перефразирования недостаточно заменить слова синонимами; нужно перестроить само предложение.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_044",
+      "lemma": "dönüştürmek",
+      "pos": "fiil",
+      "uz": "aylantirmoq, transformatsiya qilmoq",
+      "ru": "преобразовывать, трансформировать",
+      "exampleTr": "Eylemli bir yan tümceyi ad tamlamasına dönüştürmek metnin resmî tonunu belirgin biçimde yükseltir.",
+      "exampleUz": "Fe’lli ergash gapni ot birikmasiga aylantirish matnning rasmiy ohangini sezilarli darajada kuchaytiradi.",
+      "exampleRu": "Преобразование глагольного придаточного в именное словосочетание заметно усиливает официальный тон текста.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_045",
+      "lemma": "indirgemek",
+      "pos": "fiil",
+      "uz": "qisqartirmoq, soddaroq shaklga tushirmoq",
+      "ru": "сводить к, редуцировать",
+      "exampleTr": "Çok katmanlı bir nedensellik tartışmasını tek bir cümleye indirgemek kavramsal nüansları yok edebilir.",
+      "exampleUz": "Ko‘p qatlamli sababiylik muhokamasini bitta gapga qisqartirib qo‘yish konseptual nozikliklarni yo‘qotishi mumkin.",
+      "exampleRu": "Сведение многослойной дискуссии о причинности к одной фразе может уничтожить концептуальные нюансы.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_046",
+      "lemma": "yalınlaştırmak",
+      "pos": "fiil",
+      "uz": "lo‘nda va ravon qilmoq",
+      "ru": "делать лаконичнее и яснее",
+      "exampleTr": "Gereksiz dolaylamaları çıkararak metni yalınlaştırmak okuyucunun ana argümana odaklanmasını kolaylaştırır.",
+      "exampleUz": "Ortiqcha aylanma iboralarni chiqarib matnni lo‘ndalashtirish o‘quvchining asosiy argumentga diqqat qaratishini osonlashtiradi.",
+      "exampleRu": "Устранение лишних описательных оборотов и придание тексту лаконичности помогает читателю сосредоточиться на главном аргументе.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_047",
+      "lemma": "belirginleştirmek",
+      "pos": "fiil",
+      "uz": "yaqqol ko‘rsatmoq, aniqlashtirmoq",
+      "ru": "делать отчётливым, прояснять",
+      "exampleTr": "Cümle başındaki geçiş öbekleri paragraflar arasındaki karşıtlık ilişkisini belirginleştirmek için kullanılır.",
+      "exampleUz": "Gap boshidagi o‘tish birikmalari paragraflar o‘rtasidagi ziddiyat aloqasini yaqqol ko‘rsatish uchun ishlatiladi.",
+      "exampleRu": "Переходные обороты в начале предложения используются, чтобы сделать отчётливой контрастную связь между абзацами.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_048",
+      "lemma": "açımlamak",
+      "pos": "fiil",
+      "uz": "ochib bermoq, yoyib tushuntirmoq",
+      "ru": "развёртывать, раскрывать (смысл)",
+      "exampleTr": "Okurun takıldığı yoğun bir terimi, izleyen cümlede kısa bir örnekle açımlamak akademik yazıyı güçlendirir.",
+      "exampleUz": "O‘quvchi qiynaladigan zich terminni keyingi gapda qisqa misol bilan ochib berish akademik matnni kuchaytiradi.",
+      "exampleRu": "Раскрытие плотного термина в следующем предложении на кратком примере усиливает академический текст.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_049",
+      "lemma": "duru",
+      "pos": "sıfat",
+      "uz": "tiniq, ortiqcha so‘zlardan xoli (uslub)",
+      "ru": "ясный, прозрачный, чистый (о стиле)",
+      "exampleTr": "İyi bir akademik makale karmaşık fikirleri bile duru bir Türkçeyle ifade edebilme becerisine dayanır.",
+      "exampleUz": "Yaxshi akademik maqola murakkab g‘oyalarni ham tiniq turk tilida ifodalay olish mahoratiga tayanadi.",
+      "exampleRu": "Хорошая научная статья опирается на умение выражать даже сложные идеи ясным турецким языком.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_07_050",
+      "lemma": "girift",
+      "pos": "sıfat",
+      "uz": "chigal, ichma-ich murakkab",
+      "ru": "запутанный, замысловатый, сложный по переплетению",
+      "exampleTr": "Birbiri içine geçmiş girift tümceler çözümlenirken önce temel yüklem belirlenmeli, sonra yan yargılar ayrıştırılmalıdır.",
+      "exampleUz": "Bir-biriga chirmashgan chigal gaplarni tahlil qilishda avval bosh kesim aniqlanishi, so‘ng ergash hukmlar ajratilishi kerak.",
+      "exampleRu": "При разборе запутанных, вложенных друг в друга предложений сначала следует определить главное сказуемое, а затем выделить придаточные суждения.",
+      "topic": "Otlashtirish (nominalizasyon) va zich akademik gaplarni tahlil hamda qayta tuzish",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_07_1",
+      "front": "Adlaştırma",
+      "ipa": "[ad-laş-tır-MA]",
+      "partOfSpeech": "isim",
+      "backUz": "Otlashtirish, nominalizatsiya (fe’l yoki sifatni ot vazifasiga o‘tkazish)",
+      "backRu": "Номинализация, субстантивация",
+      "example": "Akademik Türkçede adlaştırma, birden fazla yargıyı tek bir tümcede yoğunlaştırmayı sağlar.",
+      "exampleUz": "Akademik turk tilida otlashtirish bir nechta hukmni bitta gapda zichlashtirish imkonini beradi.",
+      "exampleRu": "В академическом турецком номинализация позволяет объединить несколько суждений в одном предложении."
+    },
+    {
+      "id": "fc_tr_c1_07_2",
+      "front": "Girişik birleşik cümle",
+      "ipa": "[gi-ri-ŞİK bir-le-ŞİK cüm-LE]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Fe’l shakllari (eylemsi: mastar, ortaç, ulaç) vositasida tuzilgan qo‘shma gap",
+      "backRu": "Сложноподчинённое предложение с неличными глагольными формами",
+      "example": "Uzun bir girişik birleşik cümle çözümlenirken önce temel yüklem belirlenmelidir.",
+      "exampleUz": "Uzun fe’l-shaklli qo‘shma gapni tahlil qilishda avval bosh kesim aniqlanishi lozim.",
+      "exampleRu": "При разборе длинного предложения с неличными формами сначала нужно определить главное сказуемое."
+    },
+    {
+      "id": "fc_tr_c1_07_3",
+      "front": "Eylemsi",
+      "ipa": "[ey-lem-Sİ]",
+      "partOfSpeech": "isim",
+      "backUz": "Fe’l shakli (harakat nomi / mastar, sifatdosh / ortaç, ravishdosh / ulaç)",
+      "backRu": "Неличная форма глагола (причастие, деепричастие, масдар)",
+      "example": "Her eylemsi, yan yargıyı temel tümcenin bir ögesine dönüştürerek söz dizimini sıkılaştırır.",
+      "exampleUz": "Har bir fe’l shakli ergash hukmni bosh gapning bo‘lagiga aylantirib sintaksisni ixchamlashtiradi.",
+      "exampleRu": "Каждая неличная форма глагола превращает придаточную предикацию в член главного предложения."
+    },
+    {
+      "id": "fc_tr_c1_07_4",
+      "front": "Zincirleme ad tamlaması",
+      "ipa": "[zin-cir-le-ME AD tam-la-ma-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Zanjirsimon ot birikmasi (uch va undan ortiq otli izofa zanjiri)",
+      "backRu": "Цепочечный изафет",
+      "example": "Aşırı uzayan bir zincirleme ad tamlaması, okurun tamlayan ve tamlanan bağını yitirmesine yol açar.",
+      "exampleUz": "Haddan ortiq cho‘zilgan zanjirsimon ot birikmasi o‘quvchining aniqlovchi va aniqlanmish bog‘ini yo‘qotishiga olib keladi.",
+      "exampleRu": "Чрезмерно длинный цепочечный изафет мешает читателю удерживать связь между определением и определяемым."
+    },
+    {
+      "id": "fc_tr_c1_07_5",
+      "front": "Ara söz",
+      "ipa": "[a-RA söz]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Kiritma so‘z yoki kiritma gap (ikki vergul yo tire bilan ajratilgan izoh)",
+      "backRu": "Вводная конструкция, вставное пояснение",
+      "example": "İki kısa çizgi arasına alınan ara söz, cümlenin ana akışını kesmeden ek bir açıklama sunar.",
+      "exampleUz": "Ikki qisqa tire orasiga olingan kiritma bo‘lak gapning asosiy oqimini uzmasdan qo‘shimcha izoh beradi.",
+      "exampleRu": "Вводное пояснение между двумя тире даёт уточнение, не разрывая основной ход фразы."
+    },
+    {
+      "id": "fc_tr_c1_07_6",
+      "front": "Gönderim",
+      "ipa": "[gön-de-RİM]",
+      "partOfSpeech": "isim",
+      "backUz": "Ishora, referens (matndagi oldingi yoki keyingi tushunchaga bog‘lanish)",
+      "backRu": "Референция, отсылка в тексте",
+      "example": "«Bu yaklaşım» ifadesinin önceki paragrafta hangi kurama gönderim yaptığı açıkça anlaşılmalıdır.",
+      "exampleUz": "«Bu yaklaşım» iborasi oldingi xatboshida qaysi nazariyaga ishora qilayotgani aniq tushunilishi kerak.",
+      "exampleRu": "Должно быть ясно, к какой именно теории в предыдущем абзаце отсылает оборот «bu yaklaşım»."
+    },
+    {
+      "id": "fc_tr_c1_07_7",
+      "front": "Açımlamak",
+      "ipa": "[a-çım-la-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Ochib bermoq, yoyib va aniqlashtirib tushuntirmoq",
+      "backRu": "Развёртывать, раскрывать (смысл)",
+      "example": "Yazar, kuramsal çerçeveyi somut örneklerle açımlamak suretiyle metni daha anlaşılır kıldı.",
+      "exampleUz": "Muallif nazariy asosni aniq misollar bilan ochib berish orqali matnni yanada tushunarli qildi.",
+      "exampleRu": "Автор сделал текст понятнее, раскрыв теоретическую рамку на конкретных примерах."
+    },
+    {
+      "id": "fc_tr_c1_07_8",
+      "front": "Girift",
+      "ipa": "[gi-RİFT]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Chigal, ichma-ich murakkab (uslub yoki sintaktik tuzilma)",
+      "backRu": "Запутанный, замысловатый, сложный по переплетению",
+      "example": "Editör, okunması güç girift cümleleri duru ve dengeli bir akademik üsluba dönüştürdü.",
+      "exampleUz": "Muharrir o‘qilishi qiyin chigal gaplarni tiniq va muvozanatli akademik uslubga aylantirdi.",
+      "exampleRu": "Редактор преобразовал трудночитаемые запутанные фразы в прозрачный и сбалансированный академический стиль."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_07_m1",
+      "skillDomain": "grammar",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Yazar: Hakem, «Araştırmanın veri toplama sürecinin değerlendirilmesinin sonuçlarının raporlanması tamamlandı» cümlesini çok girift bulmuş. Bilimsel ciddiyeti bozmadan nasıl yeniden yapılandırabilirim?",
+        "Editör: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Muharrirning zanjirsimon izofani tiniqlashtiruvchi («duru») va ilmiy uslubni to‘liq saqlab qoluvchi eng to‘g‘ri tavsiyasini tanlang:",
+      "textRu": "Выберите наиболее профессиональную рекомендацию редактора, устраняющую перегруженный цепочечный изафет без потери научного стиля:",
+      "options": [
+        "Üst üste binen zincirleme ad tamlamasını sadeleştirip ortaç ve belirtili nesneyle dengeleyebilirsin: «Araştırmanın veri toplama sürecini değerlendiren raporlama aşaması tamamlandı» ya da kısmi etkenleştirmeyle «Ekip, veri toplama sürecine ilişkin değerlendirme sonuçlarını raporladı.»",
+        "Bu cümleyi hiç kısaltma; aksine başına iki uzun ara söz ve «yeniden tekrar» ifadesini ekleyerek akademik yoğunlaştırmayı daha da artır.",
+        "«Tamamlandı» yerine «tamamlanıldı» yazarak çift edilgenleştirme yaparsan hakem metni çok daha nesnel ve duru bulacaktır.",
+        "Akademik dilde tüm eylemsi eklerini yasaklamak gerekir; bu yüzden «Biz verileri topladık, sonra baktık, sonra yazdık» biçiminde değiştir."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda zanjirsimon «-nın/-nin» yig‘ilishi sifatdosh («değerlendiren») yoki qisman «etkenleştirme» («Ekip ... raporladı») orqali ilmiy vaznni saqlagan holda «duru» tuzilmaga aylantirilgan.",
+      "explanationRu": "В первом варианте нагромождение изафетов снято с помощью причастия («değerlendiren») или частичной активизации («Ekip ... raporladı») при сохранении академического регистра.",
+      "explanations": [
+        "To‘g‘ri! Har ikki qayta tuzilgan namuna zanjirsimon izofa yukini yechib, tiniq C1 uslubini saqlaydi.",
+        "«yeniden tekrar» pleonazm, ortiqcha «ara söz» esa chigallikni yanada kuchaytiradi.",
+        "«tamamlanıldı» — morfologik jihatdan xato qo‘shaloq majhul shakl!",
+        "Eylemsi qo‘shimchalaridan butkul voz kechib og‘zaki sodda gaplarga tushirish akademik uslubni buzadi."
+      ]
+    },
+    {
+      "id": "q_tr_c1_07_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Turk akademik sintaksisi va matn tahliliga oid atamalarni ularning aniq ta’rifi bilan juftlang:",
+      "textRu": "Сопоставьте термины турецкого академического синтаксиса с их точными определениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "eylemsi",
+          "right": "Fe’ldan yasalib gapda ot (mastar), sifat (ortaç) yoki hol (ulaç) vazifasini bajaruvchi shakl"
+        },
+        {
+          "id": "p2",
+          "left": "zincirleme ad tamlaması",
+          "right": "Kamida uchta otning bir-biriga qaratqich-egalik zanjirida bog‘lanishi"
+        },
+        {
+          "id": "p3",
+          "left": "ara söz",
+          "right": "Gap o‘rtasida ikki vergul yoki tire bilan ajratilgan qo‘shimcha izoh bo‘lagi"
+        },
+        {
+          "id": "p4",
+          "left": "eksilti",
+          "right": "Qayta takrorlanuvchi umumiy gap bo‘lagini ma’noni buzmasdan tushirib qoldirish (ellipsis)"
+        }
+      ],
+      "explanation": "«eylemsi» = «mastar / ortaç / ulaç» tizimi, «zincirleme ad tamlaması» = 3+ otli izofa zanjiri, «ara söz» = kiritma izoh, «eksilti» = ellipsis.",
+      "explanationRu": "«eylemsi» = неличные формы глагола, «zincirleme ad tamlaması» = цепочечный изафет, «ara söz» = вводное пояснение, «eksilti» = эллипсис."
+    },
+    {
+      "id": "q_tr_c1_07_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi akademik gaplardan qaysi biri «gereksiz sözcük kullanımı» (pleonazm), «anlam belirsizliği» va qo‘shaloq majhullik xatolaridan to‘liq xoli bo‘lib, «duru» C1 me’yoriga eng mukammal javob beradi?",
+      "textRu": "Какое из академических предложений полностью свободно от плеоназма, двусмысленности и двойного пассива и образцово отвечает норме «duru» уровня C1?",
+      "options": [
+        "Mevcut hâlihazırdaki verilerin yeniden tekrar analiz edilinmesi, araştırma ekibince uygun görülmüştür.",
+        "Komisyon, geçen yılki saha bulgularını güncel arşiv belgeleriyle karşılaştırarak kuramsal çerçeveyi yeniden yapılandırmıştır.",
+        "Danışmanın öğrencisinin makalesini okuduğunu söylediğinde onun ne kadar heyecanlandığını herkes fark etti.",
+        "Karşılıklı olarak birbirleriyle iş birliği yapan kurumların ortak raporunun taslağının hazırlanılması tamamlanıldı."
+      ],
+      "correctIndex": 1,
+      "explanation": "2-variantda aniq ega («Komisyon»), ravishdosh («karşılaştırarak»), aniq to‘ldiruvchi («kuramsal çerçeveyi») va to‘g‘ri kesim («yeniden yapılandırmıştır») hech qanday pleonazmsiz va noaniqliksiz tiniq qurilgan.",
+      "explanationRu": "Во втором предложении чёткий субъект («Komisyon»), деепричастие («karşılaştırarak») и точное прямое дополнение образуют прозрачную норму C1 без плеоназмов и двусмысленности.",
+      "explanations": [
+        "«mevcut hâlihazırdaki», «yeniden tekrar» — pleonazm; «edilinmesi» — noto‘g‘ri qo‘shaloq majhullik.",
+        "To‘g‘ri! Barcha gap bo‘laklari («öge dizilişi») muvozanatli, tiniq («duru») va xatosiz.",
+        "«onun» olmoshi noaniq «gönderim» va «anlam belirsizliği» keltirib chiqargan (danışmanmi yoki öğrencimi?).",
+        "«karşılıklı olarak birbirleriyle» — pleonazm; «hazırlanılması» va «tamamlanıldı» — qo‘shaloq majhullik xatolari."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_07_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: «Farklı disiplinlerden uzmanların — özellikle dil bilimciler ile veri analistlerinin — ortak bir derlem üzerinde çalışarak geliştirdiği yeni sınıflandırma modeli, uluslararası hakem kurullarınca benimsenmiştir.» gapining «temel tümce» (bosh gap) egasi va kesimi qaysi qatorda aniq ko‘rsatilgan?",
+    "textRu": "Закрепление: в какой строке верно определены подлежащее и сказуемое главного предложения («temel tümce») в сложной фразе «Farklı disiplinlerden uzmanların — özellikle dil bilimciler ile veri analistlerinin — ortak bir derlem üzerinde çalışarak geliştirdiği yeni sınıflandırma modeli, uluslararası hakem kurullarınca benimsenmiştir.»?",
+    "options": [
+      "Ega: «... yeni sınıflandırma modeli» (butun aniqlovchili ot birikmasi)  |  Kesim: «benimsenmiştir»",
+      "Ega: «Farklı disiplinlerden uzmanların»  |  Kesim: «çalışarak geliştirdiği»",
+      "Ega: «özellikle dil bilimciler ile veri analistlerinin»  |  Kesim: «ortak bir derlem üzerinde»",
+      "Ega: «uluslararası hakem kurullarınca»  |  Kesim: «geliştirdiği yeni sınıflandırma modeli»"
+    ],
+    "correctIndex": 0,
+    "explanation": "Teskari tahlilda bosh kesim «benimsenmiştir» (majhul: qabul qilingan). «Nima qabul qilingan?» savoliga javob beruvchi bosh ega — «... geliştirdiği yeni sınıflandırma modeli» birikmasidir; tirelar ichidagi qism esa «ara söz», «uluslararası hakem kurullarınca» esa «zarf tümleci / örtülü özne» dir.",
+    "explanationRu": "При обратном разборе главное сказуемое — «benimsenmiştir», главное подлежащее — вся определительная группа с вершиной «yeni sınıflandırma modeli»; вставка в тире — «ara söz», а «uluslararası hakem kurullarınca» — скрытый деятель/обстоятельство.",
+    "explanations": [
+      "To‘g‘ri! Bosh kesim «benimsenmiştir», uning egasi esa «yeni sınıflandırma modeli» bosh so‘zli kengaytirilgan birikmadir.",
+      "«çalışarak geliştirdiği» — bosh kesim emas, «yeni sınıflandırma modeli» ni aniqlovchi «ulaç + ortaç» birikmasi.",
+      "Tirelar orasidagi qism bosh ega emas, «ara söz» (kiritma izoh) hisoblanadi.",
+      "«uluslararası hakem kurullarınca» — «-ca» qo‘shimchali bilvosita bajaruvchi («örtülü özne»), bosh ega emas."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "kural (kurallı cümle)",
+      "turkishMeaningUz": "qoida, me’yor («kurallı cümle» = kesimi oxirida kelgan to‘g‘ri tartibli gap)",
+      "turkishMeaningRu": "правило, норма («kurallı cümle» = предложение с прямым порядком слов)",
+      "uzbekLookalike": "qurol",
+      "uzbekMeaning": "yarog‘, asbob-uskuna (TR: silah / araç)",
+      "exampleTr": "Türkçe söz diziminde yüklemin sonda yer aldığı cümlelere kurallı cümle denir."
+    },
+    {
+      "turkish": "öge (öge dizilişi)",
+      "turkishMeaningUz": "element, tarkibiy qism; sintaksisda gap bo‘lagi («öge dizilişi» = gap bo‘laklari tartibi)",
+      "turkishMeaningRu": "элемент, компонент; в синтаксисе — член предложения («öge dizilişi»)",
+      "uzbekLookalike": "o‘gay",
+      "uzbekMeaning": "qondosh bo‘lmagan, tutingan (TR: üvey)",
+      "exampleTr": "Öge dizilişi doğru kurulduğunda en uzun akademik tümce bile duru bir akış kazanır."
+    }
+  ],
+  "coversAuditGaps": [
+    "Turkish academic nominalization architecture (adlaştırma/nominalizasyon via eylemsi: mastar, ortaç, ulaç) and 4-step reverse-parsing of dense 40–60 word girişik birleşik cümle structures",
+    "Syntactic editing and clarity refinement: unpacking overloaded zincirleme ad tamlaması chains, balancing edilgenleştirme with etkenleştirme, managing ara söz and gönderim, and eliminating pleonasm (gereksiz sözcük kullanımı), double passives, and ambiguity (anlam belirsizliği)"
+  ],
+  "culturalNoteUz": "Turkiya universitetlarining tilshunoslik va akademik yozuv bo‘limlarida TDK ning «Öztürkçe» atamalar tizimi («tümce, eylemsi, ortaç, ulaç, öge, eksilti, duru») an’anaviy «cümle, sıfat-fiil, zarf-fiil, tamlama, girift» terminlari bilan yonma-yon qo‘llanadi; C1 darajasidagi tadqiqotchi har ikki terminologik qatlamni erkin tushunishi kutiladi.",
+  "culturalNoteRu": "В турецких университетах на кафедрах лингвистики и академического письма термины линии Öztürkçe («tümce, eylemsi, ortaç, ulaç, öge, eksilti, duru») используются параллельно с традиционными («cümle, sıfat-fiil, zarf-fiil, tamlama, girift»); от исследователя уровня C1 ожидается свободное владение обоими пластами терминологии.",
+  "reviewStatus": "published"
+}
