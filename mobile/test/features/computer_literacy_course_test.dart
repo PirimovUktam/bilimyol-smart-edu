@@ -68,7 +68,7 @@ void main() {
       expect(node.isCheckpoint, isTrue);
       expect(
         node.requiredScore,
-        node.nodeKind == LearningNodeKind.unitCheckpoint ? 70 : 80,
+        node.nodeKind == LearningNodeKind.levelAssessment ? 80 : 70,
       );
       final assessmentLesson = computerLiteracyLessons[node.targetLessonId]!;
       final questions = assessmentLesson.steps

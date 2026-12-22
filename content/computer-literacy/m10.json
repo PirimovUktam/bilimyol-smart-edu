@@ -1032,7 +1032,7 @@
       "introduction": "Topshiriqni chop etish kerak, lekin Windows joy kamligini va printer Offline ekanini ko‘rsatmoqda. Avval fayllarni shoshilib o‘chirmay joyni, keyin printer ulanishini tekshiramiz.",
       "introductionRu": "Нужно распечатать задание, но Windows сообщает о нехватке места на диске, а принтер отображается как Offline. Не спеша проверим хранилище без случайного удаления файлов, а затем — подключение принтера.",
       "explanation": [
-        "Diskda bo‘sh joy kam bo‘lsa, Settings / Параметры / Sozlamalar → System / Система / Tizim → Storage / Память / Xotira orqali foydalanish toifalarini ko‘ring. Downloads / Загрузки / Yuklamalar va Recycle Bin / Корзина / Savat ichidagi o‘zingizning fayllarni ochib ko‘ring, faqat kerak emasligini bilsangiz o‘chiring. Temporary files / Временные файлы / Vaqtinchalik fayllar va Storage Sense / Контроль памяти / Xotira nazorati kabi vositalar Windows sozlamalarida bor, lekin tanlovlarini o‘qib chiqing; Windows yoki Program Files / Программные файлы / Dastur fayllari papkalarini qo‘lda o‘chirmang.",
+        "Diskda bo‘sh joy kam bo‘lsa, Settings / Параметры / Sozlamalar → System / Система / Tizim → Storage / Память / Xotira orqali foydalanish toifalarini ko‘ring. Downloads / Загрузки / Yuklamalar va Recycle Bin / Корзина / Savat ichidagi o‘zingizning fayllarni ochib ko‘ring, faqat kerak emasligini bilsangiz o‘chiring. Temporary files / Временные файлы / Vaqtinchalik fayllar va Storage Sense / Контроль памяти / Xotira nazorati kabi vositalar Windows sozlamalarida bor. Lekin tanlovlarini o‘qib chiqing. Windows yoki Program Files / Программные файлы / Dastur fayllari papkalarini qo‘lda o‘chirmang.",
         "Windows Update yangilanish o‘rnatayotgan bo‘lsa, qurilmani tokdan ajratmang va qayta-qayta majburan o‘chirmang. Noutbuk quvvatga ulangan bo‘lsin, ishni saqlang va Settings / Параметры / Sozlamalar holatini tekshiring. Tashkilot qurilmasida yangilanish vaqti IT siyosati bilan boshqarilishi mumkin.",
         "Printer ishlamasa, to‘g‘ri printer tanlanganmi, quvvat va kabel/Wi-Fi ulanganmi, qog‘oz va siyoh/toner bormi tekshiring. Windows printer queue/navbatida hujjat kutib qolgan bo‘lishi mumkin; o‘zingiz yuborgan keraksiz ishni bekor qiling. Drayverni noma’lum saytdan olmang; ishlab chiqaruvchi yoki tashkilotning rasmiy yordamini ishlating."
       ],
@@ -1371,7 +1371,7 @@
       "introduction": "Mahallada kitobxonlik tadbiri bo‘ladi. Sizga e’lon, taxminiy xarajatlar va uch daqiqalik taqdimot tayyorlash topshirildi. Bu yakuniy loyiha fayl boshqaruvi, ofis dasturlari, internet va xavfsizlik ko‘nikmalarini birlashtiradi.",
       "introductionRu": "В махалле пройдёт день чтения. Вам поручили подготовить объявление, примерную смету расходов и трёхминутную презентацию. Этот итоговый проект объединит навыки работы с файлами, офисными программами, интернетом и безопасностью.",
       "explanation": [
-        "Loyihani bajarishga taxminan 45–60 daqiqa ajrating; xohlasangiz saqlangan holatda bir necha o‘tirishda davom ettiring. Ishni Tadbir_Kitobxonlik papkasidan boshlang: Hujjatlar, Jadval, Taqdimot va PDF kabi bo‘limlar yarating. Faylga sana yoki mazmunni bildiradigan nom bering. Tushunarli nom va papka tuzilmasi natijani topish, tekshirish va ulashishni osonlashtiradi.",
+        "Loyihani bajarishga taxminan 45-60 daqiqa ajrating; xohlasangiz saqlangan holatda bir necha o‘tirishda davom ettiring. Ishni Tadbir_Kitobxonlik papkasidan boshlang: Hujjatlar, Jadval, Taqdimot va PDF kabi bo‘limlar yarating. Faylga sana yoki mazmunni bildiradigan nom bering. Tushunarli nom va papka tuzilmasi natijani topish, tekshirish va ulashishni osonlashtiradi.",
         "Matn hujjatida tadbir maqsadi, vaqt-joy va aloqa usulini yozing; sarlavha va jadval bilan o‘qiladigan qiling. Elektron jadvalda kamida beshta xayoliy xarajatni alohida qatorga kiriting, SUM bilan jami hisoblang va natijani qo‘lda taxminan tekshiring. Taqdimotda kirish, asosiy fikrlar va yakun bo‘lsin; slaydlar uzun matn emas, tayanch fikrlarni ko‘rsatsin.",
         "Hujjatni PDF ga eksport qilib, ochib sahifa soni va matnni tekshiring. Tahrir uchun asl DOCX yoki boshqa ishchi nusxani saqlang. Yakuniy fayllarni kursdosh bilan ulashishda faqat zarur ko‘rish/tahrir ruxsatini tanlang; umumiy linkni va qabul qiluvchini tekshiring. Yakunda shaxsiy ma’lumot yo‘qligi va fayllar saqlanganini tekshirib, umumiy qurilmadan chiqib keting."
       ],
@@ -1444,7 +1444,7 @@
           "Papka: Tadbir_Kitobxonlik",
           "Hujjat: e’lon + jadval",
           "Jadval: 5+ xarajat + SUM",
-          "Taqdimot: 5–7 slayd",
+          "Taqdimot: 5-7 slayd",
           "PDF: eksport + qayta ko‘rish",
           "Ulashish: aniq ruxsat + xavfsizlik"
         ],
@@ -1493,7 +1493,7 @@
           "Documents/Документы ichida Tadbir_Kitobxonlik papkasini yarating; ichida Hujjatlar, Jadval, Taqdimot va PDF bo‘limlarini tashkil qiling.",
           "Hujjat muharririda e’lon yozing: mavzu, maqsad, sana/vaqt, joy va tartibli sarlavha/jadval qo‘shing.",
           "Excel, Sheets yoki Calc da besh yoki undan ko‘p xayoliy xarajat kiriting; SUM bilan jami hisoblab, natijani tekshiring.",
-          "PowerPoint, Slides yoki Impress da 5–7 slaydlik taqdimot yarating; bitta slaydda bitta asosiy fikr va tegishli vizual bo‘lsin.",
+          "PowerPoint, Slides yoki Impress da 5-7 slaydlik taqdimot yarating; bitta slaydda bitta asosiy fikr va tegishli vizual bo‘lsin.",
           "E’lonni PDF ga eksport qiling, qayta ochib tekshiring va barcha fayllarni mos papkaga saqlang.",
           "Simulyatsiyada ustozga hujjatni ko‘rish yoki izoh, guruh rahbariga tahrir ruxsatini bering; ommaviy linkni yoqmang.",
           "Ruxsat berilgan shaxsiy yoki maktab joyiga yakuniy fayllarni saqlang; ularni qayta ochib nomi, joyi va mazmunini tekshiring. Umumiy qurilmadagi vaqtinchalik shaxsiy nusxalarni faqat zaxira joyi tekshirilgach olib tashlang va akkauntdan chiqing."
