@@ -1501,7 +1501,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       state = state.copyWith(
         answerError: resolvedLocale == 'ru'
             ? 'Сначала выполните практическое задание.'
-            : 'Keyingi bosqichga o‘tishdan oldin amaliy mashqni bajaring.',
+            : 'Keyingi bosqiçga ötişdan oldin amaliy maşqni bajaring.',
       );
       return;
     }
@@ -1629,7 +1629,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
           state = state.copyWith(
             answerError: resolvedLocale == 'ru'
                 ? 'Сначала выполните практическое задание.'
-                : 'Keyingi bosqichga o‘tishdan oldin virtual laboratoriya yoki amaliy mashqni bajaring.',
+                : 'Keyingi bosqiçga ötişdan oldin virtual laboratoriya yoki amaliy maşqni bajaring.',
           );
           return;
         }
@@ -1895,7 +1895,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         state = state.copyWith(
           answerError: resolvedLocale == 'ru'
               ? 'Напишите минимум ${question.minWords} слов (сейчас: $words).'
-              : 'Kamida ${question.minWords} so‘z yozing (hozir: $words so‘z).',
+              : 'Kamida ${question.minWords} söz yozing (hozir: $words söz).',
         );
         return;
       }
@@ -2206,7 +2206,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
             variantStatus: VariantRequestStatus.error,
             variantError: resolvedLocale == 'ru'
                 ? 'Не удалось загрузить новое задание. Повторите попытку.'
-                : 'Yangi topshiriqni yuklab bo‘lmadi. Qayta urinib ko‘ring.',
+                : 'Yangi topşiriqni yuklab bölmadi. Qayta urinib köring.',
           );
         }
         rethrow;
@@ -2346,11 +2346,11 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
                   : 'Сначала выполните практическое задание урока.')
             : (activityRequirementsMet
                   ? (isTysMock
-                        ? 'TYS mock imtihonini yakunlash uchun barcha savollarga javob bering va yozma topshiriqlarda minimal so‘z talabini (125 / 200 so‘z) bajaring.'
+                        ? 'TYS mock imtihonini yakunlaş uçun barça savollarga javob bering va yozma topşiriqlarda minimal söz talabini (125 / 200 söz) bajaring.'
                         : isModularCourse
-                        ? 'Darsni yakunlash uchun savollarning kamida 80 foiziga to‘g‘ri javob bering.'
+                        ? 'Darsni yakunlaş uçun savollarning kamida 80 foiziga töğri javob bering.'
                         : 'Avval darsdagi barça interaktiv savollarga töğri javob bering.')
-                  : 'Darsni yakunlashdan oldin virtual laboratoriya yoki amaliy mashqni bajaring.'),
+                  : 'Darsni yakunlaşdan oldin virtual laboratoriya yoki amaliy maşqni bajaring.'),
       );
       return false;
     }

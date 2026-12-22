@@ -124,7 +124,7 @@ describe('Physics Simulation Mathematical Engine (All 42 Virtual Labs)', () => {
 
     // Glass (1.5) -> Air (1.0) at 60° (critical angle ~41.81°): Total Internal Reflection!
     const tir = evaluatePhysicsSimulation('snell_refraction', { alpha: 60, n1: 1.5, n2: 1.0 }, 0);
-    expect(tir.statusBanner?.text.toLowerCase()).toContain('to‘la ichki qaytish');
+    expect(tir.statusBanner?.text.toLowerCase()).toContain('töla içki qaytiş');
   });
 
   it('verifies Einstein photoelectric cutoff, relativistic Lorentz factor, and radioactive half-life', () => {
@@ -190,11 +190,11 @@ describe('Physics Simulation Mathematical Engine (All 42 Virtual Labs)', () => {
 
     // Kinematics 1D: v0 = 0, a = -2 speeds up in -OX (v*a > 0), whereas v0 = 10, a = -2, tMax = 2 decelerates (v*a < 0)
     const negSpeedup = evaluatePhysicsSimulation('kinematics_1d', { v0: 0, a: -2, tMax: 4 }, 0);
-    expect(negSpeedup.statusBanner?.text).toContain('Tezlanuvchan harakat');
+    expect(negSpeedup.statusBanner?.text).toContain('Tezlanuvçan harakat');
     const braking = evaluatePhysicsSimulation('kinematics_1d', { v0: 10, a: -2, tMax: 2 }, 0);
-    expect(braking.statusBanner?.text).toContain('Sekinlanuvchan harakat');
+    expect(braking.statusBanner?.text).toContain('Sekinlanuvçan harakat');
     const uniform = evaluatePhysicsSimulation('kinematics_1d', { v0: 6, a: 0, tMax: 4 }, 0);
-    expect(uniform.statusBanner?.text).toContain('tekis to‘g‘ri chiziqli');
+    expect(uniform.statusBanner?.text).toContain('tekis töğri çiziqli');
   });
 
   it('verifies all 10 newly added UZBMB specification virtual laboratory models', () => {
@@ -279,7 +279,7 @@ describe('Physics Simulation Mathematical Engine (All 42 Virtual Labs)', () => {
     const crit = evaluatePhysicsSimulation('nuclear_fission_fusion', { rodPct: 50, fuelMassG: 2.35, generations: 6 }, 0);
     expect(crit.readouts.find((r) => r.symbol === 'k')?.rawValue).toBeCloseTo(1.0, 5);
     expect(crit.readouts.find((r) => r.symbol === 'N_n')?.rawValue).toBeCloseTo(100, 5);
-    expect(crit.readouts.find((r) => r.symbol === 'E_to‘l')?.rawValue).toBeCloseTo(192, 3);
+    expect(crit.readouts.find((r) => r.symbol === 'E_töl')?.rawValue).toBeCloseTo(192, 3);
 
     const superCrit = evaluatePhysicsSimulation('nuclear_fission_fusion', { rodPct: 0, fuelMassG: 2.35, generations: 6 }, 0);
     expect(superCrit.readouts.find((r) => r.symbol === 'k')?.rawValue).toBeCloseTo(1.3, 5);

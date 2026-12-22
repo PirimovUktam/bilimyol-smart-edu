@@ -151,7 +151,7 @@ describe('Turkish speech recognition privacy, on-device probing, and consent gat
       <TurkishSpeakingStudio activity={sampleActivity} language="uz" />,
     );
     expect(html).toContain('data-testid="speech-unsupported-notice"');
-    expect(html).toContain('nutqni aniqlash yo‘q');
+    expect(html).toContain('nutqni aniqlaş yöq');
     expect(html).toContain('audio yozib olinmaydi');
     expect(html).not.toMatch(/avtomatik talaffuz bahosi/i);
   });

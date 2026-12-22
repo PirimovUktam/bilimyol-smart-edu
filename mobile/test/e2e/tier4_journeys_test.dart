@@ -178,7 +178,7 @@ void main() {
             : find.textContaining('Ta’lim yölini oçiş', findRichText: true);
         await scrollAndTap(tester, continueCta);
 
-        expect(find.text('Namuna rejimida birinchi dars ochiq'), findsOneWidget);
+        expect(find.text('Namuna rejimida birinçi dars oçiq'), findsOneWidget);
 
         recorder.expectClean();
       },

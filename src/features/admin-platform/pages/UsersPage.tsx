@@ -772,7 +772,7 @@ function UserDetailDrawer({ userId, ctx, can, navigate, courseTitleById, onClose
                         ? BLOCK_REASON[statusBlock]
                         : profile.account_status === 'active'
                           ? 'Bloklangan hisobda admin/ustoz huquqlari töxtatiladi.'
-                          : 'Blokni olib taşlaş va hisobni yana faol holatga qaytarish.'}
+                          : 'Blokni olib taşlaş va hisobni yana faol holatga qaytariş.'}
                     </p>
                   </div>
                   <button

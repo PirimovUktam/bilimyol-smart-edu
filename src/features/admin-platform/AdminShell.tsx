@@ -57,7 +57,7 @@ export function AdminShell(props: AdminShellProps) {
       {open && <button type="button" aria-label="Menyuni yopiş" className="fixed inset-0 z-50 bg-slate-950/40 lg:hidden" onClick={() => setOpen(false)} />}
       <aside className="admin-sidebar" data-open={open} aria-label="Admin navigatsiyasi">
         <div className="flex items-center justify-between gap-2 border-b border-hairline/70 px-4 py-3.5">
-          <button type="button" onClick={() => go(groups[0]?.items[0]?.id ?? 'dashboard')} className="flex min-w-0 flex-col items-start gap-1" aria-label="Admin bosh sahifasi">
+          <button type="button" onClick={() => go(groups[0]?.items[0]?.id ?? 'dashboard')} className="flex min-w-0 flex-col items-start gap-1" aria-label="Admin boş sahifasi">
             <BilimYolLogo variant="auto" size="sm" showSubtitle={false} />
             <span className="ml-11 rounded-full bg-brand/10 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-brand">
               {ctx.role === 'teacher' ? 'Ustoz paneli' : 'Admin panel'}

@@ -30,7 +30,7 @@ export function estimateTurkishTysBand(scores: TysSectionScores): TurkishTysEsti
   const res = computeTysResult(scores);
   const totalStr = formatTysScore(res.total);
   const disclaimerUz =
-    'Chiziqli taxminiy shkala (rasmiy MTT/Rasch kalibrlash emas). Yazma va Konuşma o‘zini baholash asosida hisoblanadi va Yunus Emre Enstitüsü rasmiy TYS sertifikatini bermaydi.';
+    'Çiziqli taxminiy şkala (rasmiy MTT/Rasch kalibrlaş emas). Yazma va Konuşma özini baholaş asosida hisoblanadi va Yunus Emre Enstitüsü rasmiy TYS sertifikatini bermaydi.';
   const disclaimerRu =
     'Линейная оценочная шкала (не официальная калибровка MTT/Rasch). Разделы Yazma и Konuşma основаны на самооценке и не заменяют официальный сертификат TYS (Yunus Emre Enstitüsü).';
 
@@ -41,7 +41,7 @@ export function estimateTurkishTysBand(scores: TysSectionScores): TurkishTysEsti
       totalScore: res.total,
       sectionScores: res.sectionScores,
       failedMinimums: res.failedMinimums,
-      labelUz: `Minimal bo‘lim chegarasi bajarilmadi (${totalStr}/100 · yetmagan: ${failedStr})`,
+      labelUz: `Minimal bölim çegarasi bajarilmadi (${totalStr}/100 · yetmagan: ${failedStr})`,
       labelRu: `Не выполнен минимальный порог раздела (${totalStr}/100 · ниже порога: ${failedStr})`,
       disclaimerUz,
       disclaimerRu,
@@ -53,7 +53,7 @@ export function estimateTurkishTysBand(scores: TysSectionScores): TurkishTysEsti
       totalScore: res.total,
       sectionScores: res.sectionScores,
       failedMinimums: [],
-      labelUz: `TYS C1 taxminiy tayyorlik (${totalStr}/100 · 70–100 va barcha minimumlar bajarilgan)`,
+      labelUz: `TYS C1 taxminiy tayyorlik (${totalStr}/100 · 70–100 va barça minimumlar bajarilgan)`,
       labelRu: `Ориентировочный уровень TYS C1 (${totalStr}/100 · 70–100 и все минимумы выполнены)`,
       disclaimerUz,
       disclaimerRu,
@@ -65,7 +65,7 @@ export function estimateTurkishTysBand(scores: TysSectionScores): TurkishTysEsti
       totalScore: res.total,
       sectionScores: res.sectionScores,
       failedMinimums: [],
-      labelUz: `TYS B2 taxminiy tayyorlik (${totalStr}/100 · 46–69 va barcha minimumlar bajarilgan)`,
+      labelUz: `TYS B2 taxminiy tayyorlik (${totalStr}/100 · 46–69 va barça minimumlar bajarilgan)`,
       labelRu: `Ориентировочный уровень TYS B2 (${totalStr}/100 · 46–69 и все минимумы выполнены)`,
       disclaimerUz,
       disclaimerRu,

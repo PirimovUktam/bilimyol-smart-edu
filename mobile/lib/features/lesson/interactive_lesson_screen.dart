@@ -1107,7 +1107,9 @@ class _InteractiveLessonScreenState
         ? lessonState.lesson!.steps[lessonState.currentStepIndex]
         : null;
     final isPhysicsReinforcementStep =
-        activeStep != null && activeStep.title.startsWith('10. Mustahkamlash');
+        activeStep != null &&
+        (activeStep.title.startsWith('10. Mustahkamlaş') ||
+            activeStep.title.startsWith('10. Mustahkamlash'));
 
     return AppCard(
       padding: const EdgeInsets.all(16),
@@ -1124,7 +1126,7 @@ class _InteractiveLessonScreenState
               ),
               if (isPhysicsReinforcementStep)
                 AppBadge(
-                  text: isRu ? 'Закрепление' : 'Mustahkamlash mashqi',
+                  text: isRu ? 'Закрепление' : 'Mustahkamlaş maşqi',
                   variant: AppBadgeVariant.emerald,
                 ),
               if (_richModeLabel(question.mode, isRu) != null)
@@ -1383,7 +1385,7 @@ class _InteractiveLessonScreenState
                             ),
                           ),
                           child: Text(
-                            '${isRu ? '$liveWords слов' : '$liveWords so‘z'}${minW > 0 ? (isRu ? ' · мин. $minW' : ' · kamida $minW so‘z') : ''}',
+                            '${isRu ? '$liveWords слов' : '$liveWords söz'}${minW > 0 ? (isRu ? ' · мин. $minW' : ' · kamida $minW söz') : ''}',
                             style: AppTypography.mono(
                               fontSize: 11.5,
                               fontWeight: FontWeight.w700,
@@ -1412,7 +1414,7 @@ class _InteractiveLessonScreenState
                             ? (isTr
                                   ? (isRu
                                         ? 'Запишите ваш устный ответ по-турецки…'
-                                        : 'Og‘zaki javobingiz matnini turk tilida yozing…')
+                                        : 'Oğzaki javobingiz matnini turk tilida yozing…')
                                   : (isRu
                                         ? 'Запишите краткие тезисы устного ответа на английском...'
                                         : 'Oğzaki javobingiz matnini ingliz tilida yozing...'))
@@ -2638,7 +2640,7 @@ class _InteractiveLessonScreenState
           content: Text(
             nextId == null
                 ? 'Kursning oxirgi darsi yakunlandi.'
-                : 'Dars saqlandi. Keyingi darsga o‘ting yoki modul yo‘liga qayting.',
+                : 'Dars saqlandi. Keyingi darsga öting yoki modul yöliga qayting.',
           ),
           actions: [
             TextButton(
@@ -2806,9 +2808,9 @@ class _InteractiveLessonScreenState
   String _physicsTierLabel(String tier, bool isRu) {
     switch (tier) {
       case 'beginner':
-        return isRu ? 'Beginner · Базовый' : 'Beginner · Boshlang‘ich';
+        return isRu ? 'Beginner · Базовый' : 'Beginner · Boşlanğiç';
       case 'intermediate':
-        return isRu ? 'Intermediate · Средний' : 'Intermediate · O‘rta';
+        return isRu ? 'Intermediate · Средний' : 'Intermediate · Örta';
       case 'advanced':
         return isRu ? 'Advanced · Продвинутый' : 'Advanced · Yuqori';
       case 'national_certificate':
@@ -2844,10 +2846,10 @@ class _InteractiveLessonScreenState
                   : '4-modul · Elektr va magnitizm');
       case 'phys_m05':
         return short
-            ? (isRu ? 'Колебания и волны' : 'Tebranish va to‘lqinlar')
+            ? (isRu ? 'Колебания и волны' : 'Tebraniş va tölqinlar')
             : (isRu
                   ? 'Модуль 5 · Колебания и волны'
-                  : '5-modul · Tebranishlar va to‘lqinlar');
+                  : '5-modul · Tebranişlar va tölqinlar');
       case 'phys_m06':
         return short
             ? (isRu ? 'Оптика' : 'Optika')
@@ -3018,7 +3020,7 @@ class _InteractiveLessonScreenState
                     ? 'A+ Daraja'
                     : ready
                     ? (isRu ? 'Порог 80% пройден' : '80% mezon bajarildi')
-                    : (isRu ? 'Нужно доработать (<80%)' : 'Qayta ishlash zarur (<80%)'),
+                    : (isRu ? 'Нужно доработать (<80%)' : 'Qayta işlaş zarur (<80%)'),
                 variant: scorePct >= 90 && uncompletedLabs.isEmpty
                     ? AppBadgeVariant.teal
                     : ready
@@ -3031,7 +3033,7 @@ class _InteractiveLessonScreenState
           Text(
             isRu
                 ? 'Результат проверки: $passedCount / $totalQuiz ($scorePct%)'
-                : 'Bilim tekshiruvi natijasi: $passedCount / $totalQuiz ($scorePct%)',
+                : 'Bilim tekşiruvi natijasi: $passedCount / $totalQuiz ($scorePct%)',
             style: AppTypography.ui(
               fontSize: 15,
               fontWeight: FontWeight.w800,
@@ -3109,10 +3111,10 @@ class _InteractiveLessonScreenState
             ready
                 ? (isRu
                       ? 'Все обязательные критерии выполнены.'
-                      : 'O‘tish mezoni (kamida $requiredQuiz/$totalQuiz ta to‘g‘ri javob) bajarildi.')
+                      : 'Ötiş mezoni (kamida $requiredQuiz/$totalQuiz ta töğri javob) bajarildi.')
                 : (isRu
                       ? 'Для завершения нужно минимум $requiredQuiz из $totalQuiz верных ответов.'
-                      : 'Yakunlash uchun kamida $requiredQuiz/$totalQuiz ta (80%) to‘g‘ri javob hamda virtual laboratoriya xulosasi zarur.'),
+                      : 'Yakunlaş uçun kamida $requiredQuiz/$totalQuiz ta (80%) töğri javob hamda virtual laboratoriya xulosasi zarur.'),
             style: AppTypography.ui(
               fontSize: 12.5,
               height: 1.4,
@@ -3136,7 +3138,7 @@ class _InteractiveLessonScreenState
                   Text(
                     isRu
                         ? 'Диагностика по разделам физики (8 модулей)'
-                        : 'Fizika bo‘limlari bo‘yicha diagnostika (8 modul)',
+                        : 'Fizika bölimlari böyiça diagnostika (8 modul)',
                     style: AppTypography.ui(
                       fontSize: 13,
                       fontWeight: FontWeight.w800,
@@ -3256,7 +3258,7 @@ class _InteractiveLessonScreenState
                       child: Text(
                         '${qOrder + 1}-savol'
                         '${entry.$3.skillDomain != null && entry.$3.skillDomain!.startsWith('phys_m') ? ' · ${_physicsDomainLabel(entry.$3.skillDomain!, isRu, short: true)}' : ''}'
-                        ' · ${entry.$2.title.startsWith('10. Mustahkamlash') ? (isRu ? 'Закрепление' : 'Mustahkamlash mashqi') : _physicsTierLabel(entry.$3.physicsTier ?? 'national_certificate', isRu)}',
+                        ' · ${(entry.$2.title.startsWith('10. Mustahkamlaş') || entry.$2.title.startsWith('10. Mustahkamlash')) ? (isRu ? 'Закрепление' : 'Mustahkamlaş maşqi') : _physicsTierLabel(entry.$3.physicsTier ?? 'national_certificate', isRu)}',
                         style: AppTypography.ui(
                           fontSize: 12.5,
                           fontWeight: FontWeight.w700,
@@ -3266,7 +3268,7 @@ class _InteractiveLessonScreenState
                     ),
                     if (passedIds.contains(entry.$3.id))
                       Text(
-                        isRu ? 'Верно ✓' : 'To‘g‘ri ✓',
+                        isRu ? 'Верно ✓' : 'Töğri ✓',
                         style: AppTypography.mono(
                           fontSize: 11.5,
                           fontWeight: FontWeight.w800,
@@ -3278,7 +3280,7 @@ class _InteractiveLessonScreenState
                         key: ValueKey('physics_review_question_${qOrder + 1}'),
                         onPressed: () =>
                             notifier.jumpToStep(entry.$1, uiLocale: lang),
-                        child: Text(isRu ? 'Разобрать →' : 'Qayta ishlash →'),
+                        child: Text(isRu ? 'Разобрать →' : 'Qayta işlaş →'),
                       ),
                   ],
                 ),

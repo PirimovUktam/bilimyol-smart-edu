@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import '../../core/l10n/uzbek_alphabet.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/entities/learning_path_node.dart';
 import '../../domain/entities/lesson.dart';
@@ -10,7 +11,10 @@ import 'computer_literacy_curriculum.g.dart';
 const String computerLiteracyCourseId = 'course_computer_literacy_01';
 
 final Map<String, dynamic> _document = Map<String, dynamic>.from(
-  jsonDecode(computerLiteracyCurriculumJson) as Map,
+  normalizeUzbekJson(
+    jsonDecode(computerLiteracyCurriculumJson) as Map,
+    courseId: computerLiteracyCourseId,
+  ) as Map,
 );
 final Map<String, dynamic> _course = Map<String, dynamic>.from(
   _document['course'] as Map,
@@ -185,27 +189,27 @@ Lesson _assessmentLesson(
       id: '${assessmentId}_step_01',
       stepNumber: 1,
       type: LessonStepType.concept,
-      title: 'Baholash maqsadi',
+      title: 'Baholaş maqsadi',
       content:
-          '${_string(assessment['description'])} Barcha savollarga javob bering; kamida ${_int(assessment['requiredScore'], 80)}% to‘g‘ri javob kerak.',
+          '${_string(assessment['description'])} Barça savollarga javob bering; kamida ${_int(assessment['requiredScore'], 80)}% töğri javob kerak.',
     ),
     for (final (index, question) in questions.indexed)
       LessonStep(
         id: '${assessmentId}_step_${(index + 2).toString().padLeft(2, '0')}',
         stepNumber: index + 2,
         type: LessonStepType.interactiveQuestion,
-        title: 'Amaliy baholash',
+        title: 'Amaliy baholaş',
         content:
-            'Vaziyatni o‘qing, eng xavfsiz va to‘g‘ri amalni tanlang. Xato javob izohini o‘qib, qayta urinishingiz mumkin.',
+            'Vaziyatni öqing, eng xavfsiz va töğri amalni tanlang. Xato javob izohini öqib, qayta urinişingiz mumkin.',
         interactiveQuestion: question,
       ),
     LessonStep(
       id: '${assessmentId}_step_${(questions.length + 2).toString().padLeft(2, '0')}',
       stepNumber: questions.length + 2,
       type: LessonStepType.concept,
-      title: 'Baholash yakuni',
+      title: 'Baholaş yakuni',
       content:
-          'Natijani ko‘rib chiqing. O‘tish chegarasiga yetmasangiz, darslarni takrorlab, baholashni qayta topshiring.',
+          'Natijani körib çiqing. Ötiş çegarasiga yetmasangiz, darslarni takrorlab, baholaşni qayta topşiring.',
     ),
   ];
   final lessonId = finalAssessment
@@ -270,7 +274,7 @@ Lesson _computerLesson(
       id: '${lessonId}_step_01',
       stepNumber: 1,
       type: LessonStepType.concept,
-      title: 'Kirish va maqsad',
+      title: 'Kiriş va maqsad',
       content: _string(authored['introduction']),
       highlightNotes: objectives,
     ),
@@ -279,7 +283,7 @@ Lesson _computerLesson(
         id: '${lessonId}_step_${(index + 2).toString().padLeft(2, '0')}',
         stepNumber: index + 2,
         type: LessonStepType.concept,
-        title: 'Asosiy tushuncha ${index + 1}',
+        title: 'Asosiy tuşunça ${index + 1}',
         content: paragraph,
       ),
     LessonStep(
@@ -287,7 +291,7 @@ Lesson _computerLesson(
       stepNumber: explanation.length + 2,
       type: LessonStepType.concept,
       title: 'Muhim atamalar',
-      content: 'Yangi atamani kundalik vazifadagi misol bilan bog‘lang.',
+      content: 'Yangi atamani kundalik vazifadagi misol bilan boğlang.',
       highlightNotes: terms,
     ),
     LessonStep(
@@ -296,7 +300,7 @@ Lesson _computerLesson(
       type: LessonStepType.visualExample,
       title: 'Birga bajaramiz',
       content:
-          'Qadamlarni asta bajaring. Windows yorliqlari til sozlamasiga qarab o‘zgaradi.',
+          'Qadamlarni asta bajaring. Windows yorliqlari til sozlamasiga qarab özgaradi.',
       highlightNotes: demonstrations,
     ),
     LessonStep(
@@ -331,16 +335,16 @@ Lesson _computerLesson(
         id: '${lessonId}_quiz_${index + 1}',
         stepNumber: explanation.length + 6 + index,
         type: LessonStepType.interactiveQuestion,
-        title: 'Bilimingizni tekshiring',
+        title: 'Bilimingizni tekşiring',
         content:
-            'Javobni tanlang. Noto‘g‘ri javobdan keyin izohni o‘qib, qayta urinib ko‘ring.',
+            'Javobni tanlang. Notöğri javobdan keyin izohni öqib, qayta urinib köring.',
         interactiveQuestion: question,
       ),
     LessonStep(
       id: '${lessonId}_assignment',
       stepNumber: explanation.length + 6 + quiz.length,
       type: LessonStepType.visualExample,
-      title: 'Amaliy topshiriq',
+      title: 'Amaliy topşiriq',
       content: _strings(assignment['instructions']).join('\n'),
       highlightNotes: _strings(assignment['criteria']),
     ),
@@ -420,7 +424,7 @@ List<LearningPathNode> _buildComputerLiteracyRoadmap() {
         title: _string(assessment['title']),
         description: _string(assessment['description']),
         canDoObjective:
-            'Modul ko‘nikmalarini baholashda kamida ${_int(assessment['requiredScore'], 80)}% to‘playdi.',
+            'Modul könikmalarini baholaşda kamida ${_int(assessment['requiredScore'], 80)}% töplaydi.',
         prerequisites: previousNodeId == null ? const [] : [previousNodeId],
         requiredScore: _int(assessment['requiredScore'], 80),
         status: NodeStatus.locked,
@@ -442,13 +446,13 @@ List<LearningPathNode> _buildComputerLiteracyRoadmap() {
       courseId: computerLiteracyCourseId,
       skillId: _moduleSkillId(10),
       moduleId: 'computer_m10',
-      moduleTitle: 'Yakuniy baholash',
+      moduleTitle: 'Yakuniy baholaş',
       nodeKind: LearningNodeKind.levelAssessment,
       isCheckpoint: true,
       title: _string(finalAssessment['title']),
       description: _string(finalAssessment['description']),
       canDoObjective:
-          'Kurs bo‘yicha yakuniy baholashda kamida ${_int(finalAssessment['requiredScore'], 80)}% to‘playdi.',
+          'Kurs böyiça yakuniy baholaşda kamida ${_int(finalAssessment['requiredScore'], 80)}% töplaydi.',
       prerequisites: previousNodeId == null ? const [] : [previousNodeId],
       requiredScore: _int(finalAssessment['requiredScore'], 80),
       status: NodeStatus.locked,

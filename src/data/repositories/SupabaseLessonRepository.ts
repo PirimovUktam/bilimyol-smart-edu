@@ -10,7 +10,7 @@ import { LearningPathNode } from '@/domain/entities/LearningPathNode';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { supabase, isSupabaseConfigured } from '@/core/config/supabase';
 import { requireAuthenticatedUser } from '@/core/utils/authenticatedUser';
-import { updatedUzbekSpelling, updatedCourseText } from '@/core/locales/uzbekAlphabet';
+import { normalizeUzbekData, updatedUzbekSpelling, updatedCourseText } from '@/core/locales/uzbekAlphabet';
 import { LocalizedError } from '@/core/locales/LocalizedError';
 import { MATH_MASTERY_COURSE } from '@/domain/personalization/learningStart';
 import type { InMemoryLessonRepository } from './InMemoryLessonRepository';
@@ -292,7 +292,7 @@ export function mapLearnerLesson(row: any): Lesson {
   }
   const rawAlt = row.alternate_exercise || row.alternateExercise;
   const alternateExercise = rawAlt ? sanitizeQuestion(rawAlt, row.course_id, row.skill_id) : undefined;
-  return {
+  return normalizeUzbekData({
     id: row.id,
     courseId: row.course_id,
     skillId: row.skill_id,
@@ -346,7 +346,7 @@ export function mapLearnerLesson(row: any): Lesson {
       return src === 'ai' || src === 'human' ? { translationSource: src as 'human' | 'ai' } : {};
     })()),
     ...(row.metadata && typeof row.metadata === 'object' ? { metadata: row.metadata } : {}),
-  };
+  }, row.course_id);
 }
 
 export class SupabaseLessonRepository implements ILessonRepository {

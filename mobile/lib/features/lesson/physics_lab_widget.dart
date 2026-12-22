@@ -153,68 +153,68 @@ const Map<String, List<PhysicsSliderSpecDart>> _sliderCatalog = {
   ],
   'measurement_error': [
     PhysicsSliderSpecDart(id: 'trueLengthMm', symbol: 'L₀', label: 'Buyum uzunligi', unit: 'mm', min: 20, max: 120, step: 2, defaultValue: 50),
-    PhysicsSliderSpecDart(id: 'scaleStepMm', symbol: 'c', label: 'Bo‘linma qiymati', unit: 'mm', min: 0.5, max: 5, step: 0.5, defaultValue: 1),
-    PhysicsSliderSpecDart(id: 'trials', symbol: 'N', label: 'O‘lchashlar soni', unit: 'marta', min: 3, max: 10, step: 1, defaultValue: 5),
+    PhysicsSliderSpecDart(id: 'scaleStepMm', symbol: 'c', label: 'Bölinma qiymati', unit: 'mm', min: 0.5, max: 5, step: 0.5, defaultValue: 1),
+    PhysicsSliderSpecDart(id: 'trials', symbol: 'N', label: 'Ölçaşlar soni', unit: 'marta', min: 3, max: 10, step: 1, defaultValue: 5),
   ],
   'math_trig_toolkit': [
-    PhysicsSliderSpecDart(id: 'hypotenuse', symbol: 'c', label: 'Gipotenuza (Kuch moduli)', unit: 'N', min: 5, max: 50, step: 1, defaultValue: 20),
-    PhysicsSliderSpecDart(id: 'alpha', symbol: 'α', label: 'O‘tkir burchak', unit: '°', min: 5, max: 85, step: 5, defaultValue: 30),
-    PhysicsSliderSpecDart(id: 'expN', symbol: 'n', label: '10ⁿ daraja ko‘rsatkichi', unit: '', min: -6, max: 6, step: 1, defaultValue: 3),
+    PhysicsSliderSpecDart(id: 'hypotenuse', symbol: 'c', label: 'Gipotenuza (Kuç moduli)', unit: 'N', min: 5, max: 50, step: 1, defaultValue: 20),
+    PhysicsSliderSpecDart(id: 'alpha', symbol: 'α', label: 'Ötkir burçak', unit: '°', min: 5, max: 85, step: 5, defaultValue: 30),
+    PhysicsSliderSpecDart(id: 'expN', symbol: 'n', label: '10ⁿ daraja körsatkiçi', unit: '', min: -6, max: 6, step: 1, defaultValue: 3),
   ],
   'vector_addition': [
     PhysicsSliderSpecDart(id: 'a', symbol: 'A', label: 'A vektor moduli', unit: 'N', min: 2, max: 20, step: 1, defaultValue: 6),
     PhysicsSliderSpecDart(id: 'b', symbol: 'B', label: 'B vektor moduli', unit: 'N', min: 2, max: 20, step: 1, defaultValue: 8),
-    PhysicsSliderSpecDart(id: 'theta', symbol: 'θ', label: 'Orasidagi burchak', unit: '°', min: 0, max: 180, step: 5, defaultValue: 90),
+    PhysicsSliderSpecDart(id: 'theta', symbol: 'θ', label: 'Orasidagi burçak', unit: '°', min: 0, max: 180, step: 5, defaultValue: 90),
   ],
   'motion_graphs': [
-    PhysicsSliderSpecDart(id: 'x0', symbol: 'x₀', label: 'Boshlang‘ich koordinata', unit: 'm', min: 0, max: 20, step: 1, defaultValue: 4),
+    PhysicsSliderSpecDart(id: 'x0', symbol: 'x₀', label: 'Boşlanğiç koordinata', unit: 'm', min: 0, max: 20, step: 1, defaultValue: 4),
     PhysicsSliderSpecDart(id: 'v', symbol: 'v', label: 'Tezlik proyeksiyasi', unit: 'm/s', min: -6, max: 10, step: 0.5, defaultValue: 3),
     PhysicsSliderSpecDart(id: 'duration', symbol: 't', label: 'Kuzatuv vaqti', unit: 's', min: 1, max: 10, step: 0.5, defaultValue: 5),
   ],
   'kinematics_1d': [
-    PhysicsSliderSpecDart(id: 'v0', symbol: 'v₀', label: 'Boshlang‘ich tezlik', unit: 'm/s', min: 0, max: 20, step: 1, defaultValue: 4),
+    PhysicsSliderSpecDart(id: 'v0', symbol: 'v₀', label: 'Boşlanğiç tezlik', unit: 'm/s', min: 0, max: 20, step: 1, defaultValue: 4),
     PhysicsSliderSpecDart(id: 'a', symbol: 'a', label: 'Tezlanish', unit: 'm/s²', min: -4, max: 8, step: 0.5, defaultValue: 2),
     PhysicsSliderSpecDart(id: 'tMax', symbol: 't', label: 'Harakat vaqti', unit: 's', min: 2, max: 10, step: 1, defaultValue: 5),
   ],
   'projectile_freefall': [
-    PhysicsSliderSpecDart(id: 'v0', symbol: 'v₀', label: 'Boshlang‘ich tezlik', unit: 'm/s', min: 5, max: 30, step: 1, defaultValue: 20),
-    PhysicsSliderSpecDart(id: 'alpha', symbol: 'α', label: 'Otish burchagi', unit: '°', min: 15, max: 90, step: 5, defaultValue: 45),
-    PhysicsSliderSpecDart(id: 'g', symbol: 'g', label: 'Erkin tushish tezlanishi', unit: 'm/s²', min: 1.6, max: 20, step: 0.2, defaultValue: 10),
+    PhysicsSliderSpecDart(id: 'v0', symbol: 'v₀', label: 'Boşlanğiç tezlik', unit: 'm/s', min: 5, max: 30, step: 1, defaultValue: 20),
+    PhysicsSliderSpecDart(id: 'alpha', symbol: 'α', label: 'Otiş burçagi', unit: '°', min: 15, max: 90, step: 5, defaultValue: 45),
+    PhysicsSliderSpecDart(id: 'g', symbol: 'g', label: 'Erkin tuşiş tezlanişi', unit: 'm/s²', min: 1.6, max: 20, step: 0.2, defaultValue: 10),
   ],
   'newton_dynamics': [
-    PhysicsSliderSpecDart(id: 'F', symbol: 'F', label: 'Tortish kuchi', unit: 'N', min: 0, max: 60, step: 1, defaultValue: 30),
+    PhysicsSliderSpecDart(id: 'F', symbol: 'F', label: 'Tortiş kuçi', unit: 'N', min: 0, max: 60, step: 1, defaultValue: 30),
     PhysicsSliderSpecDart(id: 'm', symbol: 'm', label: 'Jism massasi', unit: 'kg', min: 1, max: 15, step: 0.5, defaultValue: 5),
-    PhysicsSliderSpecDart(id: 'mu', symbol: 'μ', label: 'Ishqalanish koeffitsiyenti', unit: '', min: 0, max: 0.6, step: 0.05, defaultValue: 0.2),
+    PhysicsSliderSpecDart(id: 'mu', symbol: 'μ', label: 'Işqalaniş koeffitsiyenti', unit: '', min: 0, max: 0.6, step: 0.05, defaultValue: 0.2),
   ],
   'energy_skate_ramp': [
     PhysicsSliderSpecDart(id: 'm', symbol: 'm', label: 'Massa', unit: 'kg', min: 1, max: 10, step: 0.5, defaultValue: 2),
-    PhysicsSliderSpecDart(id: 'h0', symbol: 'h₀', label: 'Boshlang‘ich balandlik', unit: 'm', min: 1, max: 12, step: 0.5, defaultValue: 5),
-    PhysicsSliderSpecDart(id: 'damping', symbol: 'γ', label: 'Ishqalanish ulushi', unit: '', min: 0, max: 0.3, step: 0.02, defaultValue: 0),
+    PhysicsSliderSpecDart(id: 'h0', symbol: 'h₀', label: 'Boşlanğiç balandlik', unit: 'm', min: 1, max: 12, step: 0.5, defaultValue: 5),
+    PhysicsSliderSpecDart(id: 'damping', symbol: 'γ', label: 'Işqalaniş uluşi', unit: '', min: 0, max: 0.3, step: 0.02, defaultValue: 0),
   ],
   'momentum_collisions': [
-    PhysicsSliderSpecDart(id: 'm1', symbol: 'm₁', label: '1-aravacha massasi', unit: 'kg', min: 1, max: 10, step: 0.5, defaultValue: 4),
-    PhysicsSliderSpecDart(id: 'm2', symbol: 'm₂', label: '2-aravacha massasi', unit: 'kg', min: 1, max: 10, step: 0.5, defaultValue: 2),
+    PhysicsSliderSpecDart(id: 'm1', symbol: 'm₁', label: '1-aravaça massasi', unit: 'kg', min: 1, max: 10, step: 0.5, defaultValue: 4),
+    PhysicsSliderSpecDart(id: 'm2', symbol: 'm₂', label: '2-aravaça massasi', unit: 'kg', min: 1, max: 10, step: 0.5, defaultValue: 2),
     PhysicsSliderSpecDart(id: 'e', symbol: 'e', label: 'Elastiklik (0..1)', unit: '', min: 0, max: 1, step: 0.1, defaultValue: 1),
   ],
   'rotational_statics': [
-    PhysicsSliderSpecDart(id: 'm1', symbol: 'm₁', label: 'Chap yuk massasi', unit: 'kg', min: 1, max: 12, step: 0.5, defaultValue: 6),
-    PhysicsSliderSpecDart(id: 'd1', symbol: 'd₁', label: 'Chap kuch yelkasi', unit: 'm', min: 0.2, max: 2.0, step: 0.1, defaultValue: 0.8),
-    PhysicsSliderSpecDart(id: 'd2', symbol: 'd₂', label: 'O‘ng kuch yelkasi (m₂=4 kg)', unit: 'm', min: 0.2, max: 2.4, step: 0.1, defaultValue: 1.2),
+    PhysicsSliderSpecDart(id: 'm1', symbol: 'm₁', label: 'Çap yuk massasi', unit: 'kg', min: 1, max: 12, step: 0.5, defaultValue: 6),
+    PhysicsSliderSpecDart(id: 'd1', symbol: 'd₁', label: 'Çap kuç yelkasi', unit: 'm', min: 0.2, max: 2.0, step: 0.1, defaultValue: 0.8),
+    PhysicsSliderSpecDart(id: 'd2', symbol: 'd₂', label: 'Öng kuç yelkasi (m₂=4 kg)', unit: 'm', min: 0.2, max: 2.4, step: 0.1, defaultValue: 1.2),
   ],
   'universal_gravitation': [
     PhysicsSliderSpecDart(id: 'altKm', symbol: 'h', label: 'Orbita balandligi', unit: 'km', min: 0, max: 12800, step: 200, defaultValue: 1600),
-    PhysicsSliderSpecDart(id: 'satMassKg', symbol: 'm', label: 'Yo‘ldosh massasi', unit: 'kg', min: 100, max: 2000, step: 100, defaultValue: 500),
+    PhysicsSliderSpecDart(id: 'satMassKg', symbol: 'm', label: 'Yöldoş massasi', unit: 'kg', min: 100, max: 2000, step: 100, defaultValue: 500),
     PhysicsSliderSpecDart(id: 'planetMassRatio', symbol: 'M/M⊕', label: 'Sayyora massasi nisbati', unit: 'M⊕', min: 0.5, max: 3.0, step: 0.25, defaultValue: 1.0),
   ],
   'buoyancy_archimedes': [
-    PhysicsSliderSpecDart(id: 'rhoObj', symbol: 'ρ_j', label: 'Jism zichligi', unit: 'kg/m³', min: 200, max: 3000, step: 100, defaultValue: 700),
-    PhysicsSliderSpecDart(id: 'rhoFluid', symbol: 'ρ_s', label: 'Suyuqlik zichligi', unit: 'kg/m³', min: 700, max: 2000, step: 100, defaultValue: 1000),
+    PhysicsSliderSpecDart(id: 'rhoObj', symbol: 'ρ_j', label: 'Jism ziçligi', unit: 'kg/m³', min: 200, max: 3000, step: 100, defaultValue: 700),
+    PhysicsSliderSpecDart(id: 'rhoFluid', symbol: 'ρ_s', label: 'Suyuqlik ziçligi', unit: 'kg/m³', min: 700, max: 2000, step: 100, defaultValue: 1000),
     PhysicsSliderSpecDart(id: 'volumeL', symbol: 'V', label: 'Jism hajmi', unit: 'L', min: 1, max: 10, step: 0.5, defaultValue: 4),
   ],
   'kinetic_gas_particles': [
     PhysicsSliderSpecDart(id: 'moles', symbol: 'ν', label: 'Modda miqdori', unit: 'mol', min: 0.5, max: 5, step: 0.5, defaultValue: 2),
     PhysicsSliderSpecDart(id: 'tempK', symbol: 'T', label: 'Absolyut harorat', unit: 'K', min: 150, max: 600, step: 10, defaultValue: 300),
-    PhysicsSliderSpecDart(id: 'volumeL', symbol: 'V', label: 'Idish hajmi', unit: 'L', min: 5, max: 30, step: 1, defaultValue: 10),
+    PhysicsSliderSpecDart(id: 'volumeL', symbol: 'V', label: 'Idiş hajmi', unit: 'L', min: 5, max: 30, step: 1, defaultValue: 10),
   ],
   'ideal_gas_laws': [
     PhysicsSliderSpecDart(id: 'volumeL', symbol: 'V', label: 'Gaz hajmi', unit: 'L', min: 2, max: 20, step: 0.5, defaultValue: 8),
@@ -227,18 +227,18 @@ const Map<String, List<PhysicsSliderSpecDart>> _sliderCatalog = {
     PhysicsSliderSpecDart(id: 'humidityPct', symbol: 'φ', label: 'Nisbiy namlik (20°C)', unit: '%', min: 10, max: 100, step: 5, defaultValue: 60),
   ],
   'solids_elasticity_young': [
-    PhysicsSliderSpecDart(id: 'forceKn', symbol: 'F', label: 'Cho‘zuvchi kuch', unit: 'kN', min: 1, max: 40, step: 1, defaultValue: 12),
-    PhysicsSliderSpecDart(id: 'areaMm2', symbol: 'S', label: 'Ko‘ndalang kesim yuzi', unit: 'mm²', min: 10, max: 100, step: 5, defaultValue: 30),
+    PhysicsSliderSpecDart(id: 'forceKn', symbol: 'F', label: 'Çözuvçi kuç', unit: 'kN', min: 1, max: 40, step: 1, defaultValue: 12),
+    PhysicsSliderSpecDart(id: 'areaMm2', symbol: 'S', label: 'Köndalang kesim yuzi', unit: 'mm²', min: 10, max: 100, step: 5, defaultValue: 30),
     PhysicsSliderSpecDart(id: 'youngGpa', symbol: 'E', label: 'Yung moduli', unit: 'GPa', min: 70, max: 210, step: 10, defaultValue: 200),
   ],
   'calorimetry_heating': [
     PhysicsSliderSpecDart(id: 'massKg', symbol: 'm', label: 'Modda massasi', unit: 'kg', min: 0.5, max: 5, step: 0.5, defaultValue: 1),
-    PhysicsSliderSpecDart(id: 'powerKw', symbol: 'P', label: 'Isitkich quvvati', unit: 'kW', min: 0.5, max: 4, step: 0.5, defaultValue: 2),
-    PhysicsSliderSpecDart(id: 't0C', symbol: 't₀', label: 'Boshlang‘ich harorat', unit: '°C', min: -20, max: 40, step: 5, defaultValue: -10),
+    PhysicsSliderSpecDart(id: 'powerKw', symbol: 'P', label: 'Isitkiç quvvati', unit: 'kW', min: 0.5, max: 4, step: 0.5, defaultValue: 2),
+    PhysicsSliderSpecDart(id: 't0C', symbol: 't₀', label: 'Boşlanğiç harorat', unit: '°C', min: -20, max: 40, step: 5, defaultValue: -10),
   ],
   'thermodynamic_engine': [
-    PhysicsSliderSpecDart(id: 'T1', symbol: 'T₁', label: 'Isitkich harorati', unit: 'K', min: 400, max: 1000, step: 20, defaultValue: 600),
-    PhysicsSliderSpecDart(id: 'T2', symbol: 'T₂', label: 'Sovitkich harorati', unit: 'K', min: 200, max: 390, step: 10, defaultValue: 300),
+    PhysicsSliderSpecDart(id: 'T1', symbol: 'T₁', label: 'Isitkiç harorati', unit: 'K', min: 400, max: 1000, step: 20, defaultValue: 600),
+    PhysicsSliderSpecDart(id: 'T2', symbol: 'T₂', label: 'Sovitkiç harorati', unit: 'K', min: 200, max: 390, step: 10, defaultValue: 300),
     PhysicsSliderSpecDart(id: 'Q1', symbol: 'Q₁', label: 'Olingan issiqlik', unit: 'kJ', min: 10, max: 120, step: 5, defaultValue: 80),
   ],
   'coulomb_electric_field': [
@@ -253,33 +253,33 @@ const Map<String, List<PhysicsSliderSpecDart>> _sliderCatalog = {
   ],
   'ohm_circuit_lab': [
     PhysicsSliderSpecDart(id: 'emf', symbol: 'ℰ', label: 'Manba EYuKi', unit: 'V', min: 3, max: 24, step: 1, defaultValue: 12),
-    PhysicsSliderSpecDart(id: 'R', symbol: 'R', label: 'Tashqi qarshilik', unit: 'Ω', min: 1, max: 20, step: 0.5, defaultValue: 4),
-    PhysicsSliderSpecDart(id: 'r', symbol: 'r', label: 'Ichki qarshilik', unit: 'Ω', min: 0.5, max: 5, step: 0.5, defaultValue: 2),
+    PhysicsSliderSpecDart(id: 'R', symbol: 'R', label: 'Taşqi qarşilik', unit: 'Ω', min: 1, max: 20, step: 0.5, defaultValue: 4),
+    PhysicsSliderSpecDart(id: 'r', symbol: 'r', label: 'Içki qarşilik', unit: 'Ω', min: 0.5, max: 5, step: 0.5, defaultValue: 2),
   ],
   'series_parallel_circuits': [
-    PhysicsSliderSpecDart(id: 'R1', symbol: 'R₁', label: '1-rezistor qarshiligi', unit: 'Ω', min: 2, max: 20, step: 1, defaultValue: 6),
-    PhysicsSliderSpecDart(id: 'R2', symbol: 'R₂', label: '2-rezistor qarshiligi', unit: 'Ω', min: 2, max: 20, step: 1, defaultValue: 12),
-    PhysicsSliderSpecDart(id: 'mode', symbol: 'M', label: 'Ulash (0=ketma-ket, 1=parallel)', unit: '', min: 0, max: 1, step: 1, defaultValue: 0),
+    PhysicsSliderSpecDart(id: 'R1', symbol: 'R₁', label: '1-rezistor qarşiligi', unit: 'Ω', min: 2, max: 20, step: 1, defaultValue: 6),
+    PhysicsSliderSpecDart(id: 'R2', symbol: 'R₂', label: '2-rezistor qarşiligi', unit: 'Ω', min: 2, max: 20, step: 1, defaultValue: 12),
+    PhysicsSliderSpecDart(id: 'mode', symbol: 'M', label: 'Ulaş (0=ketma-ket, 1=parallel)', unit: '', min: 0, max: 1, step: 1, defaultValue: 0),
   ],
   'kirchhoff_networks': [
     PhysicsSliderSpecDart(id: 'E1', symbol: 'ℰ₁', label: '1-manba EYuKi (R₁=4 Ω)', unit: 'V', min: 2, max: 24, step: 1, defaultValue: 12),
     PhysicsSliderSpecDart(id: 'E2', symbol: 'ℰ₂', label: '2-manba EYuKi (R₂=6 Ω)', unit: 'V', min: 0, max: 24, step: 1, defaultValue: 6),
-    PhysicsSliderSpecDart(id: 'R3', symbol: 'R₃', label: 'Markaziy qarshilik', unit: 'Ω', min: 2, max: 20, step: 1, defaultValue: 4),
+    PhysicsSliderSpecDart(id: 'R3', symbol: 'R₃', label: 'Markaziy qarşilik', unit: 'Ω', min: 2, max: 20, step: 1, defaultValue: 4),
   ],
   'current_in_media_electrolysis': [
-    PhysicsSliderSpecDart(id: 'currentA', symbol: 'I', label: 'Elektroliz tok kuchi', unit: 'A', min: 0.5, max: 10, step: 0.5, defaultValue: 4),
+    PhysicsSliderSpecDart(id: 'currentA', symbol: 'I', label: 'Elektroliz tok kuçi', unit: 'A', min: 0.5, max: 10, step: 0.5, defaultValue: 4),
     PhysicsSliderSpecDart(id: 'timeMin', symbol: 't', label: 'Elektroliz vaqti', unit: 'min', min: 5, max: 60, step: 5, defaultValue: 25),
     PhysicsSliderSpecDart(id: 'kMgPerC', symbol: 'k', label: 'Elektrokimyoviy ekvivalent', unit: 'mg/C', min: 0.1, max: 1.2, step: 0.01, defaultValue: 0.33),
   ],
   'magnetic_induction': [
     PhysicsSliderSpecDart(id: 'B', symbol: 'B', label: 'Magnit induksiyasi', unit: 'T', min: 0.1, max: 2.0, step: 0.1, defaultValue: 0.8),
-    PhysicsSliderSpecDart(id: 'turns', symbol: 'N', label: 'O‘ramlar soni', unit: 'ta', min: 50, max: 500, step: 25, defaultValue: 200),
-    PhysicsSliderSpecDart(id: 'omega', symbol: 'ω', label: 'Harakat chastotasi', unit: 'rad/s', min: 1, max: 15, step: 0.5, defaultValue: 5),
+    PhysicsSliderSpecDart(id: 'turns', symbol: 'N', label: 'Öramlar soni', unit: 'ta', min: 50, max: 500, step: 25, defaultValue: 200),
+    PhysicsSliderSpecDart(id: 'omega', symbol: 'ω', label: 'Harakat çastotasi', unit: 'rad/s', min: 1, max: 15, step: 0.5, defaultValue: 5),
   ],
   'ac_transformer_lab': [
-    PhysicsSliderSpecDart(id: 'freqHz', symbol: 'f', label: 'O‘zgaruvchan tok chastotasi', unit: 'Hz', min: 20, max: 150, step: 5, defaultValue: 50),
+    PhysicsSliderSpecDart(id: 'freqHz', symbol: 'f', label: 'Özgaruvçan tok çastotasi', unit: 'Hz', min: 20, max: 150, step: 5, defaultValue: 50),
     PhysicsSliderSpecDart(id: 'indMh', symbol: 'L', label: 'Yuklama induktivligi', unit: 'mH', min: 20, max: 200, step: 10, defaultValue: 100),
-    PhysicsSliderSpecDart(id: 'turnsRatio', symbol: 'N₂/N₁', label: 'Transformator o‘ramlar nisbati', unit: '', min: 0.2, max: 3.0, step: 0.2, defaultValue: 2.0),
+    PhysicsSliderSpecDart(id: 'turnsRatio', symbol: 'N₂/N₁', label: 'Transformator öramlar nisbati', unit: '', min: 0.2, max: 3.0, step: 0.2, defaultValue: 2.0),
   ],
   'harmonic_oscillator': [
     PhysicsSliderSpecDart(id: 'm', symbol: 'm', label: 'Yuk massasi', unit: 'kg', min: 0.2, max: 5.0, step: 0.2, defaultValue: 1.0),
@@ -287,72 +287,72 @@ const Map<String, List<PhysicsSliderSpecDart>> _sliderCatalog = {
     PhysicsSliderSpecDart(id: 'ampCm', symbol: 'A', label: 'Amplituda', unit: 'sm', min: 2, max: 20, step: 1, defaultValue: 10),
   ],
   'resonance_damping': [
-    PhysicsSliderSpecDart(id: 'omega0', symbol: 'ω₀', label: 'Xususiy chastota', unit: 'rad/s', min: 2, max: 10, step: 0.5, defaultValue: 6),
-    PhysicsSliderSpecDart(id: 'omega', symbol: 'ω', label: 'Majburlovchi chastota', unit: 'rad/s', min: 1, max: 12, step: 0.25, defaultValue: 6),
-    PhysicsSliderSpecDart(id: 'beta', symbol: 'β', label: 'So‘nish koeffitsiyenti', unit: 's⁻¹', min: 0.3, max: 3.0, step: 0.1, defaultValue: 0.6),
+    PhysicsSliderSpecDart(id: 'omega0', symbol: 'ω₀', label: 'Xususiy çastota', unit: 'rad/s', min: 2, max: 10, step: 0.5, defaultValue: 6),
+    PhysicsSliderSpecDart(id: 'omega', symbol: 'ω', label: 'Majburlovçi çastota', unit: 'rad/s', min: 1, max: 12, step: 0.25, defaultValue: 6),
+    PhysicsSliderSpecDart(id: 'beta', symbol: 'β', label: 'Söniş koeffitsiyenti', unit: 's⁻¹', min: 0.3, max: 3.0, step: 0.1, defaultValue: 0.6),
   ],
   'wave_propagation': [
-    PhysicsSliderSpecDart(id: 'freq', symbol: 'f', label: 'To‘lqin chastotasi', unit: 'Hz', min: 0.5, max: 5.0, step: 0.25, defaultValue: 2.0),
-    PhysicsSliderSpecDart(id: 'speed', symbol: 'v', label: 'To‘lqin tezligi', unit: 'm/s', min: 2, max: 20, step: 1, defaultValue: 8),
+    PhysicsSliderSpecDart(id: 'freq', symbol: 'f', label: 'Tölqin çastotasi', unit: 'Hz', min: 0.5, max: 5.0, step: 0.25, defaultValue: 2.0),
+    PhysicsSliderSpecDart(id: 'speed', symbol: 'v', label: 'Tölqin tezligi', unit: 'm/s', min: 2, max: 20, step: 1, defaultValue: 8),
     PhysicsSliderSpecDart(id: 'ampCm', symbol: 'A', label: 'Amplituda', unit: 'sm', min: 2, max: 15, step: 1, defaultValue: 6),
   ],
   'lc_electromagnetic_wave': [
-    PhysicsSliderSpecDart(id: 'indMh', symbol: 'L', label: 'G‘altak induktivligi', unit: 'mH', min: 1, max: 50, step: 1, defaultValue: 10),
-    PhysicsSliderSpecDart(id: 'capUf', symbol: 'C', label: 'Kondensator sig‘imi', unit: 'μF', min: 1, max: 50, step: 1, defaultValue: 10),
-    PhysicsSliderSpecDart(id: 'umV', symbol: 'U_m', label: 'Maksimal kuchlanish', unit: 'V', min: 5, max: 50, step: 5, defaultValue: 20),
+    PhysicsSliderSpecDart(id: 'indMh', symbol: 'L', label: 'Ğaltak induktivligi', unit: 'mH', min: 1, max: 50, step: 1, defaultValue: 10),
+    PhysicsSliderSpecDart(id: 'capUf', symbol: 'C', label: 'Kondensator siğimi', unit: 'μF', min: 1, max: 50, step: 1, defaultValue: 10),
+    PhysicsSliderSpecDart(id: 'umV', symbol: 'U_m', label: 'Maksimal kuçlaniş', unit: 'V', min: 5, max: 50, step: 5, defaultValue: 20),
   ],
   'snell_refraction': [
-    PhysicsSliderSpecDart(id: 'alpha', symbol: 'α', label: 'Tushish burchagi', unit: '°', min: 0, max: 85, step: 1, defaultValue: 35),
-    PhysicsSliderSpecDart(id: 'n1', symbol: 'n₁', label: '1-muhit sindirish ko‘rsatkichi', unit: '', min: 1.0, max: 2.0, step: 0.05, defaultValue: 1.0),
-    PhysicsSliderSpecDart(id: 'n2', symbol: 'n₂', label: '2-muhit sindirish ko‘rsatkichi', unit: '', min: 1.0, max: 2.0, step: 0.05, defaultValue: 1.5),
+    PhysicsSliderSpecDart(id: 'alpha', symbol: 'α', label: 'Tuşiş burçagi', unit: '°', min: 0, max: 85, step: 1, defaultValue: 35),
+    PhysicsSliderSpecDart(id: 'n1', symbol: 'n₁', label: '1-muhit sindiriş körsatkiçi', unit: '', min: 1.0, max: 2.0, step: 0.05, defaultValue: 1.0),
+    PhysicsSliderSpecDart(id: 'n2', symbol: 'n₂', label: '2-muhit sindiriş körsatkiçi', unit: '', min: 1.0, max: 2.0, step: 0.05, defaultValue: 1.5),
   ],
   'spherical_mirror_lab': [
     PhysicsSliderSpecDart(id: 'radiusCm', symbol: 'R', label: 'Egrilik radiusi (+botiq, −qavariq)', unit: 'sm', min: -50, max: 50, step: 2, defaultValue: 24),
-    PhysicsSliderSpecDart(id: 'objDistCm', symbol: 'd', label: 'Buyumgacha masofa', unit: 'sm', min: 6, max: 60, step: 1, defaultValue: 36),
+    PhysicsSliderSpecDart(id: 'objDistCm', symbol: 'd', label: 'Buyumgaça masofa', unit: 'sm', min: 6, max: 60, step: 1, defaultValue: 36),
     PhysicsSliderSpecDart(id: 'objHeightCm', symbol: 'h', label: 'Buyum balandligi', unit: 'sm', min: 2, max: 10, step: 0.5, defaultValue: 4),
   ],
   'thin_lens_optics': [
-    PhysicsSliderSpecDart(id: 'focalCm', symbol: 'F', label: 'Fokus (+yig‘uvchi, −sochuvchi)', unit: 'sm', min: -25, max: 25, step: 1, defaultValue: 12),
-    PhysicsSliderSpecDart(id: 'objDistCm', symbol: 'd', label: 'Buyumgacha masofa', unit: 'sm', min: 6, max: 60, step: 1, defaultValue: 24),
+    PhysicsSliderSpecDart(id: 'focalCm', symbol: 'F', label: 'Fokus (+yiğuvçi, −soçuvçi)', unit: 'sm', min: -25, max: 25, step: 1, defaultValue: 12),
+    PhysicsSliderSpecDart(id: 'objDistCm', symbol: 'd', label: 'Buyumgaça masofa', unit: 'sm', min: 6, max: 60, step: 1, defaultValue: 24),
     PhysicsSliderSpecDart(id: 'objHeightCm', symbol: 'h', label: 'Buyum balandligi', unit: 'sm', min: 2, max: 10, step: 0.5, defaultValue: 4),
   ],
   'double_slit_interference': [
-    PhysicsSliderSpecDart(id: 'lambdaNm', symbol: 'λ', label: 'To‘lqin uzunligi', unit: 'nm', min: 400, max: 700, step: 10, defaultValue: 550),
-    PhysicsSliderSpecDart(id: 'slitMm', symbol: 'd', label: 'Tirqishlar orasi', unit: 'mm', min: 0.1, max: 1.0, step: 0.05, defaultValue: 0.25),
-    PhysicsSliderSpecDart(id: 'screenM', symbol: 'L', label: 'Ekrangacha masofa', unit: 'm', min: 0.5, max: 3.0, step: 0.1, defaultValue: 1.5),
+    PhysicsSliderSpecDart(id: 'lambdaNm', symbol: 'λ', label: 'Tölqin uzunligi', unit: 'nm', min: 400, max: 700, step: 10, defaultValue: 550),
+    PhysicsSliderSpecDart(id: 'slitMm', symbol: 'd', label: 'Tirqişlar orasi', unit: 'mm', min: 0.1, max: 1.0, step: 0.05, defaultValue: 0.25),
+    PhysicsSliderSpecDart(id: 'screenM', symbol: 'L', label: 'Ekrangaça masofa', unit: 'm', min: 0.5, max: 3.0, step: 0.1, defaultValue: 1.5),
   ],
   'polarization_malus': [
-    PhysicsSliderSpecDart(id: 'theta', symbol: 'θ', label: 'Analizator burchagi', unit: '°', min: 0, max: 180, step: 5, defaultValue: 45),
-    PhysicsSliderSpecDart(id: 'I0', symbol: 'I₀', label: 'Boshlang‘ich intensivlik', unit: 'W/m²', min: 20, max: 200, step: 10, defaultValue: 100),
+    PhysicsSliderSpecDart(id: 'theta', symbol: 'θ', label: 'Analizator burçagi', unit: '°', min: 0, max: 180, step: 5, defaultValue: 45),
+    PhysicsSliderSpecDart(id: 'I0', symbol: 'I₀', label: 'Boşlanğiç intensivlik', unit: 'W/m²', min: 20, max: 200, step: 10, defaultValue: 100),
   ],
   'relativistic_kinematics': [
-    PhysicsSliderSpecDart(id: 'beta', symbol: 'β', label: 'Tezlik ulushi (v/c)', unit: 'c', min: 0, max: 0.98, step: 0.02, defaultValue: 0.6),
+    PhysicsSliderSpecDart(id: 'beta', symbol: 'β', label: 'Tezlik uluşi (v/c)', unit: 'c', min: 0, max: 0.98, step: 0.02, defaultValue: 0.6),
     PhysicsSliderSpecDart(id: 'dt0', symbol: 'Δt₀', label: 'Xususiy vaqt', unit: 's', min: 1, max: 20, step: 1, defaultValue: 10),
     PhysicsSliderSpecDart(id: 'l0', symbol: 'l₀', label: 'Xususiy uzunlik', unit: 'm', min: 10, max: 100, step: 5, defaultValue: 50),
   ],
   'relativistic_energy': [
-    PhysicsSliderSpecDart(id: 'beta', symbol: 'β', label: 'Zarracha tezligi (v/c)', unit: 'c', min: 0, max: 0.98, step: 0.02, defaultValue: 0.8),
-    PhysicsSliderSpecDart(id: 'E0', symbol: 'E₀', label: 'Tinchlikdagi energiya', unit: 'MeV', min: 0.5, max: 50, step: 0.5, defaultValue: 10),
+    PhysicsSliderSpecDart(id: 'beta', symbol: 'β', label: 'Zarraça tezligi (v/c)', unit: 'c', min: 0, max: 0.98, step: 0.02, defaultValue: 0.8),
+    PhysicsSliderSpecDart(id: 'E0', symbol: 'E₀', label: 'Tinçlikdagi energiya', unit: 'MeV', min: 0.5, max: 50, step: 0.5, defaultValue: 10),
   ],
   'photoelectric_effect': [
-    PhysicsSliderSpecDart(id: 'lambda', symbol: 'λ', label: 'To‘lqin uzunligi', unit: 'nm', min: 200, max: 700, step: 10, defaultValue: 350),
-    PhysicsSliderSpecDart(id: 'workFn', symbol: 'A_ch', label: 'Chiqish ishi', unit: 'eV', min: 1.8, max: 4.8, step: 0.1, defaultValue: 2.3),
+    PhysicsSliderSpecDart(id: 'lambda', symbol: 'λ', label: 'Tölqin uzunligi', unit: 'nm', min: 200, max: 700, step: 10, defaultValue: 350),
+    PhysicsSliderSpecDart(id: 'workFn', symbol: 'A_ch', label: 'Çiqiş işi', unit: 'eV', min: 1.8, max: 4.8, step: 0.1, defaultValue: 2.3),
     PhysicsSliderSpecDart(id: 'intensity', symbol: 'J', label: 'Intensivlik', unit: '%', min: 10, max: 100, step: 10, defaultValue: 60),
   ],
   'bohr_atom_levels': [
     PhysicsSliderSpecDart(id: 'nHigh', symbol: 'n₂', label: 'Yuqori energetik sath', unit: '', min: 2, max: 6, step: 1, defaultValue: 3),
     PhysicsSliderSpecDart(id: 'nLow', symbol: 'n₁', label: 'Quyi energetik sath', unit: '', min: 1, max: 5, step: 1, defaultValue: 2),
-    PhysicsSliderSpecDart(id: 'mode', symbol: 'M', label: 'Jarayon (0=nurlanish, 1=yutilish)', unit: '', min: 0, max: 1, step: 1, defaultValue: 0),
+    PhysicsSliderSpecDart(id: 'mode', symbol: 'M', label: 'Jarayon (0=nurlaniş, 1=yutiliş)', unit: '', min: 0, max: 1, step: 1, defaultValue: 0),
   ],
   'radioactive_decay': [
-    PhysicsSliderSpecDart(id: 'N0', symbol: 'N₀', label: 'Boshlang‘ich yadrolar', unit: 'ta', min: 100, max: 1000, step: 50, defaultValue: 800),
-    PhysicsSliderSpecDart(id: 'halfLife', symbol: 'T_½', label: 'Yarim yemirilish davri', unit: 'soat', min: 1, max: 20, step: 1, defaultValue: 5),
+    PhysicsSliderSpecDart(id: 'N0', symbol: 'N₀', label: 'Boşlanğiç yadrolar', unit: 'ta', min: 100, max: 1000, step: 50, defaultValue: 800),
+    PhysicsSliderSpecDart(id: 'halfLife', symbol: 'T_½', label: 'Yarim yemiriliş davri', unit: 'soat', min: 1, max: 20, step: 1, defaultValue: 5),
     PhysicsSliderSpecDart(id: 'timeH', symbol: 't', label: 'Kuzatuv vaqti', unit: 'soat', min: 0, max: 60, step: 1, defaultValue: 15),
   ],
   'nuclear_fission_fusion': [
-    PhysicsSliderSpecDart(id: 'rodPct', symbol: 'u', label: 'Boshqaruv sterjenlari', unit: '%', min: 0, max: 100, step: 5, defaultValue: 50),
+    PhysicsSliderSpecDart(id: 'rodPct', symbol: 'u', label: 'Boşqaruv sterjenlari', unit: '%', min: 0, max: 100, step: 5, defaultValue: 50),
     PhysicsSliderSpecDart(id: 'fuelMassG', symbol: 'm', label: 'Uran-235 massasi', unit: 'g', min: 0.5, max: 10, step: 0.5, defaultValue: 2.35),
-    PhysicsSliderSpecDart(id: 'generations', symbol: 'n', label: 'Bo‘linish avlodlari', unit: 'ta', min: 1, max: 10, step: 1, defaultValue: 6),
+    PhysicsSliderSpecDart(id: 'generations', symbol: 'n', label: 'Böliniş avlodlari', unit: 'ta', min: 1, max: 10, step: 1, defaultValue: 6),
   ],
 };
 
@@ -480,7 +480,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('L̄', 'O‘rtacha qiymat', l0, 'mm', 2),
+          _ro('L̄', 'Örtaça qiymat', l0, 'mm', 2),
           _ro('ΔL', 'Absolyut noaniqlik', absErr, 'mm', 2, true),
           _ro('ε', 'Nisbiy noaniqlik', relPct, '%', 2, true),
           _ro('σ_N', 'Takroriy aniqlik', effErr, 'mm', 3),
@@ -550,8 +550,8 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         timeSeconds: t,
         readouts: [
           _ro('x(t)', 'Koordinata', xCur, 'm', 2, true),
-          _ro('Δx', 'Ko‘chish', v * tCur, 'm', 2),
-          _ro('s', 'Yo‘l', v.abs() * tCur, 'm', 2, true),
+          _ro('Δx', 'Köçiş', v * tCur, 'm', 2),
+          _ro('s', 'Yöl', v.abs() * tCur, 'm', 2, true),
         ],
         graph: _graph(
           'Koordinata grafigi x(t) = x₀ + v·t',
@@ -564,8 +564,8 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           '${_fmt(xCur, 1)} m',
         ),
         statusText: v >= 0
-            ? 'Musbat qiyalik: OX yo‘nalishida tekis harakat.'
-            : 'Manfiy qiyalik: OX ga teskari yo‘nalishda harakat.',
+            ? 'Musbat qiyalik: OX yönalişida tekis harakat.'
+            : 'Manfiy qiyalik: OX ga teskari yönalişda harakat.',
         scene: {'xCur': xCur, 'vCur': v, 'a': 0.0},
       );
 
@@ -580,7 +580,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('x(t)', 'Ko‘chish', xCur, 'm', 2, true),
+          _ro('x(t)', 'Köçiş', xCur, 'm', 2, true),
           _ro('v(t)', 'Oniy tezlik', vCur, 'm/s', 2, true),
           _ro('a', 'Tezlanish', a, 'm/s²', 2),
         ],
@@ -595,12 +595,12 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           '${_fmt(xCur, 1)} m',
         ),
         statusText: a.abs() < 1e-6
-            ? 'a = 0: tekis to‘g‘ri chiziqli harakat (tezlik o‘zgarmas).'
+            ? 'a = 0: tekis töğri çiziqli harakat (tezlik özgarmas).'
             : vCur * a > 1e-6
-            ? 'Tezlanuvchan harakat: tezlik va tezlanish yo‘nalishi mos, tezlik moduli ortmoqda.'
+            ? 'Tezlanuvçan harakat: tezlik va tezlaniş yönalişi mos, tezlik moduli ortmoqda.'
             : vCur * a < -1e-6
-            ? 'Sekinlanuvchan harakat: tezlik va tezlanish qarama-qarshi, tormozlanish kuzatilmoqda.'
-            : 'Oniy to‘xtash (burilish) nuqtasi: v(t) = 0 m/s, ammo a ≠ 0.',
+            ? 'Sekinlanuvçan harakat: tezlik va tezlaniş qarama-qarşi, tormozlaniş kuzatilmoqda.'
+            : 'Oniy töxtaş (buriliş) nuqtasi: v(t) = 0 m/s, ammo a ≠ 0.',
         scene: {'xCur': xCur, 'vCur': vCur, 'a': a},
       );
 
@@ -622,8 +622,8 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         timeSeconds: t,
         readouts: [
           _ro('H_max', 'Maks. balandlik', hMax, 'm', 2, true),
-          _ro('L', 'Uchish uzoqligi', rangeL, 'm', 2, true),
-          _ro('t_uch', 'Uchish vaqti', tFl, 's', 2),
+          _ro('L', 'Uçiş uzoqligi', rangeL, 'm', 2, true),
+          _ro('t_uch', 'Uçiş vaqti', tFl, 's', 2),
         ],
         graph: _graph(
           'Trayektoriya y(x)',
@@ -641,8 +641,8 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           yMinOverride: 0,
         ),
         statusText: alpha == 45
-            ? 'α = 45°: gorizontal uchish uzoqligi maksimal!'
-            : 'Gorizontal tezlik v_x = ${_fmt(vx, 1)} m/s o‘zgarmas.',
+            ? 'α = 45°: gorizontal uçiş uzoqligi maksimal!'
+            : 'Gorizontal tezlik v_x = ${_fmt(vx, 1)} m/s özgarmas.',
         scene: {
           'rangeL': rangeL,
           'hMax': hMax,
@@ -665,11 +665,11 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         timeSeconds: t,
         readouts: [
           _ro('a', 'Tezlanish', a, 'm/s²', 2, true),
-          _ro('F_nat', 'Natijaviy kuch', fNet, 'N', 2, true),
+          _ro('F_nat', 'Natijaviy kuç', fNet, 'N', 2, true),
           _ro('f_ishq', 'Ishqalanish', math.min(f, fMax), 'N', 2),
         ],
         graph: _graph(
-          'Tezlanish grafigi a(F)',
+          'Tezlaniş grafigi a(F)',
           'F (N)',
           'a (m/s²)',
           0,
@@ -680,8 +680,8 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           yMinOverride: 0,
         ),
         statusText: a > 0
-            ? 'F > f_max: jism a = ${_fmt(a, 2)} m/s² tezlanish oldi.'
-            : 'F ≤ f_max: tinchlikdagi ishqalanish kuchni muvozanatladi.',
+            ? 'F > f_max: jism a = ${_fmt(a, 2)} m/s² tezlaniş oldi.'
+            : 'F ≤ f_max: tinçlikdagi işqalaniş kuçni muvozanatladi.',
         scene: {
           'F': f,
           'm': m,
@@ -709,10 +709,10 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         readouts: [
           _ro('E_p', 'Potensial energiya', ep, 'J', 1, true),
           _ro('E_k', 'Kinetik energiya', ek, 'J', 1, true),
-          _ro('E_to‘la', 'To‘la energiya', eTot, 'J', 1),
+          _ro('E_töla', 'Töla energiya', eTot, 'J', 1),
         ],
         graph: _graph(
-          'Energiya aylanishi E_p(h) va E_k(h)',
+          'Energiya aylanişi E_p(h) va E_k(h)',
           'h (m)',
           'E (J)',
           0,
@@ -725,8 +725,8 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           secondaryLabel: 'E_k (J)',
         ),
         statusText: damp == 0
-            ? 'E_k + E_p = const (to‘liq mexanik energiya saqlanadi).'
-            : 'Ishqalanish tufayli Q = ${_fmt(qHeat, 1)} J issiqlik ajraldi.',
+            ? 'E_k + E_p = const (töliq mexanik energiya saqlanadi).'
+            : 'Işqalaniş tufayli Q = ${_fmt(qHeat, 1)} J issiqlik ajraldi.',
         scene: {
           'eTotal': eTot,
           'ep': ep,
@@ -752,12 +752,12 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         timeSeconds: t,
         readouts: [
           _ro('p₀=p₁', 'Saqlangan impuls', p0, 'kg·m/s', 2, true),
-          _ro('v₁\'', '1-aravacha tezligi', v1f, 'm/s', 2),
-          _ro('v₂\'', '2-aravacha tezligi', v2f, 'm/s', 2),
-          _ro('ΔE_k', 'Yo‘qolgan E_k', dEk, 'J', 2, true),
+          _ro('v₁\'', '1-aravaça tezligi', v1f, 'm/s', 2),
+          _ro('v₂\'', '2-aravaça tezligi', v2f, 'm/s', 2),
+          _ro('ΔE_k', 'Yöqolgan E_k', dEk, 'J', 2, true),
         ],
         graph: _graph(
-          'Yo‘qolgan kinetik energiya ΔE_k(e)',
+          'Yöqolgan kinetik energiya ΔE_k(e)',
           'e',
           'ΔE_k (J)',
           0,
@@ -771,7 +771,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           'ΔE_k = ${_fmt(dEk, 1)} J',
           yMinOverride: 0,
         ),
-        statusText: 'Yopiq tizim impulsi o‘zgarmaydi: p₀ = p₁ = ${_fmt(p0, 2)} kg·m/s.',
+        statusText: 'Yopiq tizim impulsi özgarmaydi: p₀ = p₁ = ${_fmt(p0, 2)} kg·m/s.',
         scene: {
           'm1': m1,
           'm2': m2,
@@ -793,14 +793,14 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('F_A', 'Arximed kuchi', fa, 'N', 2, true),
-          _ro('F_g', 'Og‘irlik kuchi', fg, 'N', 2),
-          _ro('η_bot', 'Botish ulushi', sub * 100, '%', 1, true),
+          _ro('F_A', 'Arximed kuçi', fa, 'N', 2, true),
+          _ro('F_g', 'Oğirlik kuçi', fg, 'N', 2),
+          _ro('η_bot', 'Botiş uluşi', sub * 100, '%', 1, true),
         ],
         graph: _graph(
-          'Botish ulushi η(ρ_j)',
+          'Botiş uluşi η(ρ_j)',
           'ρ_j (kg/m³)',
-          'Botish (%)',
+          'Botiş (%)',
           200,
           3000,
           _sample(200, 3000, 28, (ro) => math.min(100.0, (ro / rhoFl) * 100)),
@@ -811,7 +811,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         ),
         statusText: rhoObj <= rhoFl
             ? 'Jism suzmoqda (${_fmt(sub * 100, 1)}% qismi botgan).'
-            : 'ρ_j > ρ_s: jism cho‘kadi, suyuqlikdagi vazni ${_fmt(fg - fa, 1)} N.',
+            : 'ρ_j > ρ_s: jism çökadi, suyuqlikdagi vazni ${_fmt(fg - fa, 1)} N.',
         scene: {
           'subRatio': sub,
           'floats': rhoObj <= rhoFl ? 1.0 : 0.0,
@@ -831,7 +831,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         timeSeconds: t,
         readouts: [
           _ro('p', 'Gaz bosimi', pKpa, 'kPa', 1, true),
-          _ro('v_kv', 'O‘rtacha kv. tezlik', vRms, 'm/s', 0, true),
+          _ro('v_kv', 'Örtaça kv. tezlik', vRms, 'm/s', 0, true),
           _ro('T', 'Harorat', temp, 'K', 0),
         ],
         graph: _graph(
@@ -845,7 +845,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           '${_fmt(pKpa, 1)} kPa',
           yMinOverride: 0,
         ),
-        statusText: 'Molekulalar o‘rtacha kvadratik tezligi √T ga proporsional.',
+        statusText: 'Molekulalar örtaça kvadratik tezligi √T ga proporsional.',
         scene: {'T': temp, 'pistonRatio': (p('volumeL') / 30).clamp(0.15, 1.0)},
       );
 
@@ -859,8 +859,8 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         timeSeconds: t,
         readouts: [
           _ro('p', 'Gaz bosimi', pKpa, 'kPa', 1, true),
-          _ro('p·V', 'νRT ko‘paytmasi', (nu * 8.31 * temp) / 1000, 'kJ', 2, true),
-          _ro('U', 'Ichki energiya', 1.5 * nu * 8.31 * temp / 1000, 'kJ', 2),
+          _ro('p·V', 'νRT köpaytmasi', (nu * 8.31 * temp) / 1000, 'kJ', 2, true),
+          _ro('U', 'Içki energiya', 1.5 * nu * 8.31 * temp / 1000, 'kJ', 2),
         ],
         graph: _graph(
           'Boyl–Mariott izotermasi p(V)',
@@ -873,7 +873,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           '${_fmt(pKpa, 0)} kPa',
           yMinOverride: 0,
         ),
-        statusText: 'T = const da hajm kamaysa bosim p ~ 1/V bo‘yicha ortadi.',
+        statusText: 'T = const da hajm kamaysa bosim p ~ 1/V böyiça ortadi.',
         scene: {'T': temp, 'pistonRatio': (volL / 20).clamp(0.1, 1.0)},
       );
 
@@ -899,12 +899,12 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('Q_jami', '100°C gacha issiqlik', qTot, 'kJ', 1, true),
-          _ro('τ', 'Qaynash vaqti', qTot / pKw, 's', 0, true),
+          _ro('Q_jami', '100°C gaça issiqlik', qTot, 'kJ', 1, true),
+          _ro('τ', 'Qaynaş vaqti', qTot / pKw, 's', 0, true),
           _ro('t_jor', 'Joriy harorat', tCur, '°C', 1),
         ],
         graph: _graph(
-          'Isish va erish grafigi t(Q)',
+          'Isiş va eriş grafigi t(Q)',
           'Q (kJ)',
           't (°C)',
           0,
@@ -914,8 +914,8 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           '${_fmt(tCur, 1)} °C',
         ),
         statusText: t0 < 0
-            ? '0 °C dagi gorizontal qism — muz erish jarayoni (harorat o‘zgarmaydi).'
-            : 'Suyuqlik Q = c·m·Δt qonuni bo‘yicha chiziqli isimoqda.',
+            ? '0 °C dagi gorizontal qism — muz eriş jarayoni (harorat özgarmaydi).'
+            : 'Suyuqlik Q = c·m·Δt qonuni böyiça çiziqli isimoqda.',
         scene: {'tCurC': tCur, 'powerKw': pKw},
       );
 
@@ -930,8 +930,8 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         timeSeconds: t,
         readouts: [
           _ro('η_max', 'Karno FIKi', eta, '%', 1, true),
-          _ro('A', 'Foydali ish', work, 'kJ', 2, true),
-          _ro('Q₂', 'Sovitkichga issiqlik', q1 - work, 'kJ', 2),
+          _ro('A', 'Foydali iş', work, 'kJ', 2, true),
+          _ro('Q₂', 'Sovitkiçga issiqlik', q1 - work, 'kJ', 2),
         ],
         graph: _graph(
           'Karno FIKi η(T₁)',
@@ -959,8 +959,8 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('F', 'Kulon kuchi', force, 'N', 2, true),
-          _ro('E₁', 'Maydon kuchlanganligi', field, 'kV/m', 1, true),
+          _ro('F', 'Kulon kuçi', force, 'N', 2, true),
+          _ro('E₁', 'Maydon kuçlanganligi', field, 'kV/m', 1, true),
           _ro('r', 'Masofa (SI)', rM, 'm', 2),
         ],
         graph: _graph(
@@ -978,10 +978,10 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           yMinOverride: 0,
         ),
         statusText: q1 == 0 || q2 == 0
-            ? 'Zaryadlardan biri 0 bo‘lsa Kulon kuchi F = 0 N.'
+            ? 'Zaryadlardan biri 0 bölsa Kulon kuçi F = 0 N.'
             : q1 * q2 < 0
-            ? 'Qarama-qarshi ishorali zaryadlar tortishadi.'
-            : 'Bir xil ishorali zaryadlar itarishadi.',
+            ? 'Qarama-qarşi işorali zaryadlar tortişadi.'
+            : 'Bir xil işorali zaryadlar itarişadi.',
         scene: {
           'q1': q1,
           'q2': q2,
@@ -1000,7 +1000,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('C', 'Sig‘im (ε=2)', capPf, 'pF', 1, true),
+          _ro('C', 'Siğim (ε=2)', capPf, 'pF', 1, true),
           _ro('q', 'Zaryad', capPf * 1e-3 * u, 'nC', 2),
           _ro('W_e', 'Maydon energiyasi', wUj, 'μJ', 3, true),
         ],
@@ -1015,7 +1015,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           '${_fmt(wUj, 3)} μJ',
           yMinOverride: 0,
         ),
-        statusText: 'C = εε₀S/d: sig‘im yuza S ga to‘g‘ri, d ga teskari proporsional.',
+        statusText: 'C = εε₀S/d: siğim yuza S ga töğri, d ga teskari proporsional.',
         scene: {
           'areaCm2': p('areaCm2'),
           'gapMm': p('gapMm'),
@@ -1034,8 +1034,8 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('I', 'Tok kuchi', cur, 'A', 2, true),
-          _ro('U', 'Tashqi kuchlanish', u, 'V', 2, true),
+          _ro('I', 'Tok kuçi', cur, 'A', 2, true),
+          _ro('U', 'Taşqi kuçlaniş', u, 'V', 2, true),
           _ro('P', 'Foydali quvvat', pow, 'W', 2),
         ],
         graph: _graph(
@@ -1052,7 +1052,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           'P = ${_fmt(pow, 2)} W',
           yMinOverride: 0,
         ),
-        statusText: 'To‘la zanjir uchun Om qonuni: I = ℰ / (R + r).',
+        statusText: 'Töla zanjir uçun Om qonuni: I = ℰ / (R + r).',
         scene: {'I': cur, 'R': rExt, 'parallel': 0.0},
       );
 
@@ -1066,12 +1066,12 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('R_um', 'Umumiy qarshilik', req, 'Ω', 2, true),
+          _ro('R_um', 'Umumiy qarşilik', req, 'Ω', 2, true),
           _ro('I_um', 'Umumiy tok (12V)', cur, 'A', 2, true),
           _ro('P_um', 'Umumiy quvvat', 12.0 * cur, 'W', 1),
         ],
         graph: _graph(
-          parallel ? 'Parallel ulash R_um(R₂)' : 'Ketma-ket ulash R_um(R₂)',
+          parallel ? 'Parallel ulaş R_um(R₂)' : 'Ketma-ket ulaş R_um(R₂)',
           'R₂ (Ω)',
           'R_um (Ω)',
           2,
@@ -1082,8 +1082,8 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           yMinOverride: 0,
         ),
         statusText: parallel
-            ? 'Parallel ulashda kuchlanish bir xil, qarshilik kamayadi.'
-            : 'Ketma-ket ulashda tok kuchi bir xil, qarshiliklar qo‘shiladi.',
+            ? 'Parallel ulaşda kuçlaniş bir xil, qarşilik kamayadi.'
+            : 'Ketma-ket ulaşda tok kuçi bir xil, qarşiliklar qöşiladi.',
         scene: {'I': cur, 'parallel': parallel ? 1.0 : 0.0},
       );
 
@@ -1113,7 +1113,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           Offset(t % period, emfCur),
           '${_fmt(emfCur, 1)} V',
         ),
-        statusText: 'ℰ_i = −N · ΔΦ/Δt: magnit oqim o‘zgarishi EYuK uyg‘otadi.',
+        statusText: 'ℰ_i = −N · ΔΦ/Δt: magnit oqim özgarişi EYuK uyğotadi.',
         scene: {
           'B': b,
           'omega': omega,
@@ -1133,12 +1133,12 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('T', 'Tebranish davri', period, 's', 2, true),
-          _ro('ω', 'Siklik chastota', omega, 'rad/s', 2),
+          _ro('T', 'Tebraniş davri', period, 's', 2, true),
+          _ro('ω', 'Siklik çastota', omega, 'rad/s', 2),
           _ro('v_max', 'Maks. tezlik', omega * (ampCm / 100), 'm/s', 2, true),
         ],
         graph: _graph(
-          'Garmonik tebranish x(t) = A·cos(ωt)',
+          'Garmonik tebraniş x(t) = A·cos(ωt)',
           't (s)',
           'x (sm)',
           0,
@@ -1147,7 +1147,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           Offset(t % (period * 2), xCur),
           '${_fmt(xCur, 1)} sm',
         ),
-        statusText: 'T = 2π√(m/k) tebranish amplitudasiga bog‘liq emas.',
+        statusText: 'T = 2π√(m/k) tebraniş amplitudasiga boğliq emas.',
         scene: {'xCurCm': xCur, 'ampCm': ampCm},
       );
 
@@ -1170,11 +1170,11 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         timeSeconds: t,
         readouts: [
           _ro('A(ω)', 'Joriy amplituda', ampCur, 'sm', 2, true),
-          _ro('A_rez', 'Rezonans cho‘qqisi A_max', ampPeak, 'sm', 2, true),
-          _ro('ω/ω₀', 'Chastota nisbati', w / w0, '', 2),
+          _ro('A_rez', 'Rezonans çöqqisi A_max', ampPeak, 'sm', 2, true),
+          _ro('ω/ω₀', 'Çastota nisbati', w / w0, '', 2),
         ],
         graph: _graph(
-          'Rezonans egri chizig‘i A(ω)',
+          'Rezonans egri çiziği A(ω)',
           'ω (rad/s)',
           'A (sm)',
           0.5,
@@ -1185,8 +1185,8 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           yMinOverride: 0,
         ),
         statusText: (w - wRes).abs() <= 0.5
-            ? 'Rezonans holati: amplituda maksimal cho‘qqiga yaqinlashdi!'
-            : 'Majburlovchi chastotani rezonans chastotasiga yaqinlashtirib kuzating.',
+            ? 'Rezonans holati: amplituda maksimal çöqqiga yaqinlaşdi!'
+            : 'Majburlovçi çastotani rezonans çastotasiga yaqinlaştirib kuzating.',
         scene: {'ampCur': ampCur, 'phase': w * t},
       );
 
@@ -1202,12 +1202,12 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('λ', 'To‘lqin uzunligi', lambda, 'm', 2, true),
+          _ro('λ', 'Tölqin uzunligi', lambda, 'm', 2, true),
           _ro('T', 'Davr', 1 / f, 's', 2),
           _ro('v', 'Tezlik', v, 'm/s', 1, true),
         ],
         graph: _graph(
-          'To‘lqin profili y(x)',
+          'Tölqin profili y(x)',
           'x (m)',
           'y (sm)',
           0,
@@ -1216,7 +1216,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           Offset(xProbe, yProbe),
           'λ = ${_fmt(lambda, 2)} m',
         ),
-        statusText: 'λ = v / f: to‘lqin moddani ko‘chirmasdan energiya tashiydi.',
+        statusText: 'λ = v / f: tölqin moddani köçirmasdan energiya taşiydi.',
         scene: {'lambda': lambda, 'ampCm': amp, 'phase': 2 * math.pi * f * t},
       );
 
@@ -1238,7 +1238,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           _ro('I_m', 'Maksimal tok', iMax, 'A', 2),
         ],
         graph: _graph(
-          'LC kontur kuchlanishi u(t)',
+          'LC kontur kuçlanişi u(t)',
           't (ms)',
           'u (V)',
           0,
@@ -1263,12 +1263,12 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('γ', tir ? 'TIR (90°)' : 'Sinish burchagi', gamma, '°', 1, true),
-          _ro('α_cheg', 'Chegaraviy burchak', crit, '°', 1, true),
-          _ro('α', 'Tushish burchagi', alpha, '°', 1),
+          _ro('γ', tir ? 'TIR (90°)' : 'Siniş burçagi', gamma, '°', 1, true),
+          _ro('α_cheg', 'Çegaraviy burçak', crit, '°', 1, true),
+          _ro('α', 'Tuşiş burçagi', alpha, '°', 1),
         ],
         graph: _graph(
-          'Snell sinish qonuni γ(α)',
+          'Snell siniş qonuni γ(α)',
           'α (°)',
           'γ (°)',
           0,
@@ -1283,7 +1283,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           yMaxOverride: 95,
         ),
         statusText: tir
-            ? 'To‘la ichki qaytish (α > α_cheg): nur ikkinchi muhitga o‘tmaydi!'
+            ? 'Töla içki qaytiş (α > α_çeg): nur ikkinçi muhitga ötmaydi!'
             : 'n₁·sin α = n₂·sin γ qonuni bajarilmoqda.',
         scene: {
           'alpha': alpha,
@@ -1305,9 +1305,9 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('D', 'Optik kuch', optPower, 'dptr', 2, true),
+          _ro('D', 'Optik kuç', optPower, 'dptr', 2, true),
           _ro('f', 'Tasvir masofasi', fImg, 'sm', 1, true),
-          _ro('Γ', 'Kattalashtirish', mag, 'marta', 2),
+          _ro('Γ', 'Kattalaştiriş', mag, 'marta', 2),
         ],
         graph: _graph(
           'Yupqa linza |f(d)|',
@@ -1326,12 +1326,12 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           yMaxOverride: 125,
         ),
         statusText: isPlate
-            ? 'D = 0 dptr (F → ∞): yassi parallel shisha plastinka (Γ = 1,00).'
+            ? 'D = 0 dptr (F → ∞): yassi parallel şişa plastinka (Γ = 1,00).'
             : atFocus
-            ? 'd = F: nurlar parallel chiqadi, tasvir cheksizlikda.'
+            ? 'd = F: nurlar parallel çiqadi, tasvir çeksizlikda.'
             : fImg > 0
-            ? 'Haqiqiy va teskari tasvir hosil bo‘ldi.'
-            : 'Mavhum va to‘g‘ri tasvir hosil bo‘ldi.',
+            ? 'Haqiqiy va teskari tasvir hosil böldi.'
+            : 'Mavhum va töğri tasvir hosil böldi.',
         scene: {
           'F': fLen,
           'd': d,
@@ -1353,9 +1353,9 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('Δy', 'Yo‘l kengligi', dy, 'mm', 2, true),
+          _ro('Δy', 'Yöl kengligi', dy, 'mm', 2, true),
           _ro('y₂', '2-maksimum', 2 * dy, 'mm', 2, true),
-          _ro('λ', 'To‘lqin uzunligi', lam, 'nm', 0),
+          _ro('λ', 'Tölqin uzunligi', lam, 'nm', 0),
         ],
         graph: _graph(
           'Interferensiya intensivligi I(y)/I_max',
@@ -1386,8 +1386,8 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('I', 'O‘tgan intensivlik', inten, 'W/m²', 2, true),
-          _ro('cos²θ', 'O‘tkazish ulushi', cos2 * 100, '%', 1, true),
+          _ro('I', 'Ötgan intensivlik', inten, 'W/m²', 2, true),
+          _ro('cos²θ', 'Ötkaziş uluşi', cos2 * 100, '%', 1, true),
         ],
         graph: _graph(
           'Malyus qonuni I(θ) = I₀·cos²θ',
@@ -1404,8 +1404,8 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           yMinOverride: 0,
         ),
         statusText: theta == 90
-            ? 'θ = 90°: analizator nurni to‘liq to‘sdi (I = 0)!'
-            : 'Qutblanish yorug‘likning ko‘ndalang to‘lqin ekanini tasdiqlaydi.',
+            ? 'θ = 90°: analizator nurni töliq tösdi (I = 0)!'
+            : 'Qutblaniş yoruğlikning köndalang tölqin ekanini tasdiqlaydi.',
         scene: {'theta': theta, 'cos2': cos2},
       );
 
@@ -1434,7 +1434,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           yMinOverride: 1,
         ),
         statusText:
-            'Δt = γ·Δt₀ va l = l₀/γ: yorug‘lik tezligiga yaqinlashganda effekt kuchayadi.',
+            'Δt = γ·Δt₀ va l = l₀/γ: yoruğlik tezligiga yaqinlaşganda effekt kuçayadi.',
         scene: {'gamma': gamma, 'beta': beta},
       );
 
@@ -1447,7 +1447,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('E', 'To‘la energiya', gamma * e0, 'MeV', 2, true),
+          _ro('E', 'Töla energiya', gamma * e0, 'MeV', 2, true),
           _ro('E_k', 'Relyativistik E_k', ek, 'MeV', 2, true),
           _ro('E_k,kl', 'Klassik ½mv²', 0.5 * e0 * beta * beta, 'MeV', 2),
         ],
@@ -1481,10 +1481,10 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         readouts: [
           _ro('E_γ', 'Foton energiyasi', ePh, 'eV', 2, true),
           _ro('E_k,max', 'Fotoelektron E_k', ekMax, 'eV', 2, true),
-          _ro('I_to‘y', 'Fototok', emitted ? (inten / 100) * 4.5 : 0, 'mA', 2),
+          _ro('I_töy', 'Fototok', emitted ? (inten / 100) * 4.5 : 0, 'mA', 2),
         ],
         graph: _graph(
-          'Eynshteyn fotoeffekt tenglamasi E_k,max(λ)',
+          'Eynşteyn fotoeffekt tenglamasi E_k,max(λ)',
           'λ (nm)',
           'E_k,max (eV)',
           200,
@@ -1495,8 +1495,8 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           yMinOverride: 0,
         ),
         statusText: emitted
-            ? 'E_γ > A_chiq: fotoelektronlar uchib chiqmoqda!'
-            : 'λ > λ_qizil: intensivlik oshirilsa ham fotoeffekt yuz bermaydi.',
+            ? 'E_γ > A_çiq: fotoelektronlar uçib çiqmoqda!'
+            : 'λ > λ_qizil: intensivlik oşirilsa ham fotoeffekt yuz bermaydi.',
         scene: {'lambdaNm': lam, 'emitted': emitted ? 1.0 : 0.0},
       );
 
@@ -1511,7 +1511,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         timeSeconds: t,
         readouts: [
           _ro('ΔE', 'Kvant energiyasi', dE, 'eV', 2, true),
-          _ro('λ', 'To‘lqin uzunligi', 1240 / dE, 'nm', 1, true),
+          _ro('λ', 'Tölqin uzunligi', 1240 / dE, 'nm', 1, true),
           _ro('E_n1', '$nLow-sath', eLow, 'eV', 2),
         ],
         graph: _graph(
@@ -1530,7 +1530,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           yMaxOverride: 0,
         ),
         statusText:
-            'n=$nHigh ↔ n=$nLow o‘tishda ΔE = ${_fmt(dE, 2)} eV foton ishtirok etadi.',
+            'n=$nHigh ↔ n=$nLow ötişda ΔE = ${_fmt(dE, 2)} eV foton iştirok etadi.',
         scene: {
           'nLow': nLow.toDouble(),
           'nHigh': nHigh.toDouble(),
@@ -1552,7 +1552,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           _ro('t/T_½', 'Yarim davrlar', th / t12, 'ta', 2),
         ],
         graph: _graph(
-          'Radioaktiv yemirilish N(t) = N₀·2^(−t/T_½)',
+          'Radioaktiv yemiriliş N(t) = N₀·2^(−t/T_½)',
           't (soat)',
           'N(t)',
           0,
@@ -1564,7 +1564,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           yMaxOverride: n0 * 1.05,
         ),
         statusText:
-            '${_fmt(th / t12, 1)} yarim davrdan so‘ng yadrolarning ${_fmt((rem / n0) * 100, 1)}% qismi qoldi.',
+            '${_fmt(th / t12, 1)} yarim davrdan söng yadrolarning ${_fmt((rem / n0) * 100, 1)}% qismi qoldi.',
         scene: {'pct': (rem / math.max(1.0, n0)) * 100},
       );
 
@@ -1581,15 +1581,15 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('a', 'Qarshi katet (c·sinα)', oppA, 'N', 2, true),
-          _ro('b', 'Yopishgan katet (c·cosα)', adjB, 'N', 2, true),
+          _ro('a', 'Qarşi katet (c·sinα)', oppA, 'N', 2, true),
+          _ro('b', 'Yopişgan katet (c·cosα)', adjB, 'N', 2, true),
           _ro('tg α', 'Nisbat a/b', tanA, '', 3),
           _ro('c·10ⁿ', 'Ilmiy daraja', sciVal, 'N', 2),
         ],
         graph: _graph(
           'Trigonometrik proyeksiyalar c·sinα va c·cosα',
           'α (°)',
-          'Kuch (N)',
+          'Kuç (N)',
           0,
           90,
           _sample(0, 90, 36, (deg) => c * math.sin(deg * math.pi / 180)),
@@ -1606,7 +1606,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           secondaryLabel: 'c·cosα',
         ),
         statusText:
-            'Pifagor tekshiruvi: a² + b² = ${_fmt(c * c, 1)} = c²; sin²α + cos²α = 1.',
+            'Pifagor tekşiruvi: a² + b² = ${_fmt(c * c, 1)} = c²; sin²α + cos²α = 1.',
         scene: {'c': c, 'alpha': alpha, 'oppA': oppA, 'adjB': adjB},
       );
 
@@ -1626,10 +1626,10 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('M₁', 'Chap moment (F₁d₁)', mom1, 'N·m', 1, true),
-          _ro('M₂', 'O‘ng moment (F₂d₂)', mom2, 'N·m', 1, true),
+          _ro('M₁', 'Çap moment (F₁d₁)', mom1, 'N·m', 1, true),
+          _ro('M₂', 'Öng moment (F₂d₂)', mom2, 'N·m', 1, true),
           _ro('d₂_muv', 'Muvozanat yelkasi', d2Eq, 'm', 2, true),
-          _ro('N_tay', 'Tayanch reaksiyasi', f1 + f2, 'N', 0),
+          _ro('N_tay', 'Tayanç reaksiyasi', f1 + f2, 'N', 0),
         ],
         graph: _graph(
           'Momentlar muvozanati M₂(d₂) va M₁',
@@ -1645,8 +1645,8 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           secondaryLabel: 'M₁',
         ),
         statusText: balanced
-            ? 'Richag statik muvozanatda: M₁ = M₂ = ${_fmt(mom1, 1)} N·m!'
-            : 'Muvozanat uchun o‘ng yelkani d₂ = ${_fmt(d2Eq, 2)} m ga keltiring.',
+            ? 'Riçag statik muvozanatda: M₁ = M₂ = ${_fmt(mom1, 1)} N·m!'
+            : 'Muvozanat uçun öng yelkani d₂ = ${_fmt(d2Eq, 2)} m ga keltiring.',
         scene: {
           'd1': d1,
           'd2': d2,
@@ -1670,13 +1670,13 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('g(h)', 'Gravitatsion tezlanish', gH, 'm/s²', 2, true),
+          _ro('g(h)', 'Gravitatsion tezlaniş', gH, 'm/s²', 2, true),
           _ro('v_orb', 'Orbital tezlik', vOrb, 'km/s', 2, true),
-          _ro('T', 'Aylanish davri', periodMin, 'min', 1, true),
-          _ro('F_g', 'Tortishish kuchi', mSat * gH, 'N', 0),
+          _ro('T', 'Aylaniş davri', periodMin, 'min', 1, true),
+          _ro('F_g', 'Tortişiş kuçi', mSat * gH, 'N', 0),
         ],
         graph: _graph(
-          'Balandlik bo‘yicha g(h) = g₀·(R/(R+h))²',
+          'Balandlik böyiça g(h) = g₀·(R/(R+h))²',
           'h (km)',
           'g (m/s²)',
           0,
@@ -1709,9 +1709,9 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('h', 'Kapillyar ko‘tarilish', hMm, 'mm', 2, true),
+          _ro('h', 'Kapillyar kötariliş', hMm, 'mm', 2, true),
           _ro('Δp', 'Laplas bosimi (2σ/r)', laplacePa, 'Pa', 1, true),
-          _ro('p_bug‘', 'Bug‘ bosimi (20°C)', pVapor, 'kPa', 2, true),
+          _ro('p_buğ', 'Buğ bosimi (20°C)', pVapor, 'kPa', 2, true),
         ],
         graph: _graph(
           'Jurin qonuni: h(r) = 2σ / (ρgr)',
@@ -1730,8 +1730,8 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           yMinOverride: 0,
         ),
         statusText: phi >= 100
-            ? 'φ = 100% (shudring nuqtasi): bug‘ to‘yingan holatga yetdi!'
-            : 'Kapillyarda suyuqlik h = ${_fmt(hMm, 1)} mm balandlikka ko‘tarildi.',
+            ? 'φ = 100% (şudring nuqtasi): buğ töyingan holatga yetdi!'
+            : 'Kapillyarda suyuqlik h = ${_fmt(hMm, 1)} mm balandlikka kötarildi.',
         scene: {'hMm': hMm, 'rMm': rMm, 'phi': phi},
       );
 
@@ -1750,9 +1750,9 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('σ', 'Mexanik kuchlanish', stressMpa, 'MPa', 1, true),
-          _ro('Δl', 'Absolyut uzayish', deltaLMm, 'mm', 2, true),
-          _ro('ε', 'Nisbiy uzayish', strain * 100, '%', 3),
+          _ro('σ', 'Mexanik kuçlaniş', stressMpa, 'MPa', 1, true),
+          _ro('Δl', 'Absolyut uzayiş', deltaLMm, 'mm', 2, true),
+          _ro('ε', 'Nisbiy uzayiş', strain * 100, '%', 3),
           _ro('E_p', 'Elastik energiya', epJ, 'J', 2),
         ],
         graph: _graph(
@@ -1785,10 +1785,10 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('I₁', '1-shoxobcha toki', i1, 'A', 2, true),
-          _ro('I₂', '2-shoxobcha toki', i2, 'A', 2, true),
+          _ro('I₁', '1-şoxobça toki', i1, 'A', 2, true),
+          _ro('I₂', '2-şoxobça toki', i2, 'A', 2, true),
           _ro('I₃', 'Tugun toki (I₁+I₂)', i3, 'A', 2, true),
-          _ro('U_AB', 'Tugun kuchlanishi', uAb, 'V', 2),
+          _ro('U_AB', 'Tugun kuçlanişi', uAb, 'V', 2),
         ],
         graph: _graph(
           'Markaziy tarmoq toki I₃(R₃)',
@@ -1819,7 +1819,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         timeSeconds: t,
         readouts: [
           _ro('m', 'Ajralgan modda', massG, 'g', 3, true),
-          _ro('q', 'O‘tgan zaryad (I·t)', charge, 'C', 0, true),
+          _ro('q', 'Ötgan zaryad (I·t)', charge, 'C', 0, true),
           _ro('k', 'Elektrokimyoviy ekv.', kMg, 'mg/C', 2),
         ],
         graph: _graph(
@@ -1857,14 +1857,14 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('U₂', '2-chulg‘am kuchlanishi', u2, 'V', 1, true),
-          _ro('Z', 'To‘la impedans', zImp, 'Ω', 2, true),
+          _ro('U₂', '2-çulğam kuçlanişi', u2, 'V', 1, true),
+          _ro('Z', 'Töla impedans', zImp, 'Ω', 2, true),
           _ro('I₂', 'Effektiv tok', i2, 'A', 2, true),
           _ro('cos φ', 'Quvvat koeff.', cosPhi, '', 2),
           _ro('P', 'Faol quvvat', powerW, 'W', 1),
         ],
         graph: _graph(
-          'O‘zgaruvchan tok rezonans egri chizig‘i I₂(f)',
+          'Özgaruvçan tok rezonans egri çiziği I₂(f)',
           'f (Hz)',
           'I₂ (A)',
           20,
@@ -1898,13 +1898,13 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('F', 'Ko‘zgu fokusi (R/2)', foc, 'sm', 1, true),
+          _ro('F', 'Közgu fokusi (R/2)', foc, 'sm', 1, true),
           _ro('f', 'Tasvir masofasi', fImg, 'sm', 1, true),
-          _ro('Γ', 'Kattalashtirish', mag, 'marta', 2),
+          _ro('Γ', 'Kattalaştiriş', mag, 'marta', 2),
           _ro('H', 'Tasvir balandligi', imgH, 'sm', 1),
         ],
         graph: _graph(
-          'Sferik ko‘zgu tasvir masofasi |f(d)|',
+          'Sferik közgu tasvir masofasi |f(d)|',
           'd (sm)',
           '|f| (sm)',
           6,
@@ -1920,12 +1920,12 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           yMaxOverride: 125,
         ),
         statusText: isPlane
-            ? 'Yassi ko‘zgu: ko‘zgu ortida simmetrik mavhum tasvir (Γ = 1).'
+            ? 'Yassi közgu: közgu ortida simmetrik mavhum tasvir (Γ = 1).'
             : atFocus
-            ? 'd = F = R/2: botiq ko‘zgudan qaytgan nurlar parallel dasta bo‘lib ketadi!'
+            ? 'd = F = R/2: botiq közgudan qaytgan nurlar parallel dasta bölib ketadi!'
             : fImg > 0
-            ? 'Botiq ko‘zgu oldida haqiqiy, teskari tasvir hosil bo‘ldi.'
-            : 'Ko‘zgu ortida mavhum, to‘g‘ri tasvir hosil bo‘ldi.',
+            ? 'Botiq közgu oldida haqiqiy, teskari tasvir hosil böldi.'
+            : 'Közgu ortida mavhum, töğri tasvir hosil böldi.',
         scene: {
           'R': rawR,
           'F': foc,
@@ -1950,10 +1950,10 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
         simKind: simKind,
         timeSeconds: t,
         readouts: [
-          _ro('k', 'Ko‘payish koeffitsiyenti', kFactor, '', 2, true),
+          _ro('k', 'Köpayiş koeffitsiyenti', kFactor, '', 2, true),
           _ro('N_n', '$gen-avlod neytronlari', nGen, 'ta', 0, true),
-          _ro('E_to‘l', 'Bo‘linish energiyasi', energyGj, 'GJ', 1, true),
-          _ro('m_ko‘m', 'Ko‘mir ekvivalenti', energyGj / 30, 't', 1),
+          _ro('E_töl', 'Böliniş energiyasi', energyGj, 'GJ', 1, true),
+          _ro('m_köm', 'Kömir ekvivalenti', energyGj / 30, 't', 1),
         ],
         graph: _graph(
           'Zanjir reaksiyasi N(n) = N₀ · kⁿ',
@@ -1967,10 +1967,10 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           yMinOverride: 0,
         ),
         statusText: (kFactor - 1.0).abs() < 0.015
-            ? 'k = 1,00: boshqariladigan statsionar yadro reaktori rejimi!'
+            ? 'k = 1,00: boşqariladigan statsionar yadro reaktori rejimi!'
             : kFactor > 1.0
-            ? 'k > 1: superkritik ko‘chkisimon zanjir reaksiyasi!'
-            : 'k < 1: subkritik so‘nuvchi rejim (sterjenlar neytronlarni yutmoqda).',
+            ? 'k > 1: superkritik köçkisimon zanjir reaksiyasi!'
+            : 'k < 1: subkritik sönuvçi rejim (sterjenlar neytronlarni yutmoqda).',
         scene: {'rodPct': rodPct, 'kFactor': kFactor},
       );
 
@@ -1990,7 +1990,7 @@ PhysicsSimulationOutputDart evaluatePhysicsSimulationDart(
           _ro('v', 'Tezlik', speed, 'm/s', 4),
         ],
         graph: _graph(
-          'SI o‘tkazish grafigi L(m) = 0,01·L(sm)',
+          'SI ötkaziş grafigi L(m) = 0,01·L(sm)',
           'L (sm)',
           'L (m)',
           0,
@@ -4178,7 +4178,7 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    'Tajriba bosqichlari',
+                    'Tajriba bosqiçlari',
                     style: AppTypography.ui(
                       fontSize: 12,
                       fontWeight: FontWeight.w800,
@@ -4274,8 +4274,8 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
                   const SizedBox(height: 6),
                   MathText(
                     _selectedPrediction == lab.correctPredictionIndex
-                        ? 'Gipoteza to‘g‘ri! ${lab.predictionExplanation}'
-                        : 'Tajribada tekshiramiz: ${lab.predictionExplanation}',
+                        ? 'Gipoteza töğri! ${lab.predictionExplanation}'
+                        : 'Tajribada tekşiramiz: ${lab.predictionExplanation}',
                     style: AppTypography.ui(
                       fontSize: 12,
                       height: 1.4,
@@ -4292,7 +4292,7 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
           const SizedBox(height: 14),
           // 2. CONTROLS & SLIDERS
           Text(
-            '2. Parametrlarni boshqarish (EXPERIMENT)',
+            '2. Parametrlarni boşqariş (EXPERIMENT)',
             style: AppTypography.ui(
               fontSize: 13,
               fontWeight: FontWeight.w800,
@@ -4311,7 +4311,7 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
                   _playing ? Icons.pause_rounded : Icons.play_arrow_rounded,
                   size: 18,
                 ),
-                label: Text(_playing ? 'To‘xtatish' : 'Jonlantirish'),
+                label: Text(_playing ? 'Töxtatiş' : 'Jonlantirish'),
               ),
               OutlinedButton(
                 key: const ValueKey('physics_lab_step_button'),
@@ -4321,7 +4321,7 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
               OutlinedButton(
                 key: const ValueKey('physics_lab_reset_button'),
                 onPressed: _resetAll,
-                child: const Text('Tiklash'),
+                child: const Text('Tiklaş'),
               ),
             ],
           ),
@@ -4379,7 +4379,7 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
           const SizedBox(height: 10),
           // 3. LIVE READOUTS & DYNAMIC GRAPH
           Text(
-            '3. Jonli SI ko‘rsatkichlar va grafik (VISUALIZE)',
+            '3. Jonli SI körsatkiçlar va grafik (VISUALIZE)',
             style: AppTypography.ui(
               fontSize: 13,
               fontWeight: FontWeight.w800,
@@ -4509,7 +4509,7 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
             children: [
               Flexible(
                 child: Text(
-                  'Tajriba jadvali (${_trials.length} ta o‘lchov)',
+                  'Tajriba jadvali (${_trials.length} ta ölçov)',
                   style: AppTypography.ui(
                     fontSize: 13,
                     fontWeight: FontWeight.w800,
@@ -4521,7 +4521,7 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
                 key: const ValueKey('physics_lab_record_button'),
                 onPressed: () => _recordTrial(sliders, output),
                 icon: const Icon(Icons.add_chart_rounded, size: 18),
-                label: const Text('O‘lchovni yozish'),
+                label: const Text('Ölçovni yoziş'),
               ),
             ],
           ),
@@ -4584,8 +4584,8 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
                 : _selectedPrediction == null
                 ? 'Avval yuqoridagi gipotezani tanlang'
                 : !hasExperimented
-                ? 'Slayder yoki jonlantirish orqali tajriba o‘tkazing'
-                : 'Tajriba xulosasini tasdiqlash',
+                ? 'Slayder yoki jonlantiriş orqali tajriba ötkazing'
+                : 'Tajriba xulosasini tasdiqlaş',
             isFullWidth: true,
             onPressed: canConfirm ? widget.onCompleted : null,
           ),

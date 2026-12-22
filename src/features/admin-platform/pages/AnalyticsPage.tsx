@@ -1,4 +1,4 @@
-﻿import { useCallback, useId, useMemo, useState } from 'react';
+import { useCallback, useId, useMemo, useState } from 'react';
 import {
   ArrowDown, ArrowUp, ArrowUpDown, Calendar, Download, Info, RefreshCw,
 } from 'lucide-react';
@@ -41,7 +41,7 @@ const MAIN_SERIES_KEYS: Exclude<SeriesKey, 'new_users'>[] = ['active_users', 'le
 const METHODOLOGY_RULES = [
   {
     title: 'DAU / MAU va vaqt zonasi',
-    body: 'Barça kunlik va oylik chegaralar Asia/Tashkent (UTC+5) böyiça hisoblanadi. Faqat student rolidagi hisoblar sanaladi; ustoz va admin harakatlari statistikaga qöşilmaydi.',
+    body: 'Barça kunlik va oylik çegaralar Asia/Tashkent (UTC+5) böyiça hisoblanadi. Faqat student rolidagi hisoblar sanaladi; ustoz va admin harakatlari statistikaga qöşilmaydi.',
   },
   {
     title: 'Faol foydalaniş vaqti (Heartbeat)',

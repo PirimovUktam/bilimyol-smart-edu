@@ -38,12 +38,12 @@ const SUBTITLES: Record<AdminSection, string> = {
   teachers: 'Ustozlar, ularga biriktirilgan guruhlar va maxsus huquqlar',
   organizations: 'Maktablar, öquv markazlari va boşqa B2B hamkorlar',
   courses: 'Fanlar katalogi: yaratiş, taxrirlaş va körinişni boşqariş',
-  lessons: 'Darslar: nashr qiliş, arxivlaş va mazmunni taxrirlaş',
+  lessons: 'Darslar: naşr qiliş, arxivlaş va mazmunni taxrirlaş',
   tests: 'Test savollari banki va diagnostika savollari',
   content: 'Könikmalar va kontent tuzilmasi',
   assignments: 'Guruhlarga berilgan topşiriqlar va bajariliş holati',
   ai: 'Yölçi AI ustozidan foydalaniş statistikasi',
-  analytics: 'Davr böyiça öşiş, faollik va fanlar kesimidagi chuqur tahlil',
+  analytics: 'Davr böyiça öşiş, faollik va fanlar kesimidagi çuqur tahlil',
   notifications: 'Foydalanuvçilarga xabar yuboriş va yuborilganlar tarixi',
   finance: 'Obunalar va tölovlar',
   settings: 'Rollar, ruxsatlar, username siyosati va audit jurnali',
@@ -103,8 +103,8 @@ export function AdminPlatformView({ onNavigateApp }: AdminPlatformViewProps) {
           <p className="text-base font-bold text-ink">Kiriş çeklangan</p>
           <p className="mt-1 text-sm text-slatefine">{message}</p>
           <div className="mt-5 flex justify-center gap-2">
-            {context.error ? <button type="button" className="admin-btn admin-btn-outline" onClick={context.reload}>Qayta urinish</button> : null}
-            <button type="button" className="admin-btn admin-btn-primary" onClick={() => onNavigateApp?.('dashboard')}>Bosh sahifa</button>
+            {context.error ? <button type="button" className="admin-btn admin-btn-outline" onClick={context.reload}>Qayta uriniş</button> : null}
+            <button type="button" className="admin-btn admin-btn-primary" onClick={() => onNavigateApp?.('dashboard')}>Boş sahifa</button>
           </div>
         </div>
       </div>

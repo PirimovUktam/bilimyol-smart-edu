@@ -679,12 +679,12 @@ class _TurkishSpeakingStudioWidgetState
         title: Text(
           isRu
               ? 'Облачное распознавание речи'
-              : 'Bulutli nutqni aniqlash roziligi',
+              : 'Bulutli nutqni aniqlaş roziligi',
         ),
         content: Text(
           isRu
-              ? 'Локальное распознавание (on-device) tr-TR на этом устройстве недоступно. Системный сервис речи (Google / Apple) может обработать голосовой поток в облаке. BilimYo‘l не записывает, не загружает и не хранит ваши аудиозаписи. Разрешить только для этого сеанса?'
-              : 'Ushbu qurilmada tr-TR uchun qurilma içi (on-device) aniqlash mavjud emas. Tizim nutq xizmati (Google / Apple) ovoz oqimini bulutda qayta işlaşi mumkin. BilimYöl audio yozuvlaringizni yuklamaydi va saqlamaydi. Faqat şu seans uçun ruxsat berasizmi?',
+              ? 'Локальное распознавание (on-device) tr-TR на этом устройстве недоступно. Системный сервис речи (Google / Apple) может обработать голосовой поток в облаке. BilimYöl не записывает, не загружает и не хранит ваши аудиозаписи. Разрешить только для этого сеанса?'
+              : 'Uşbu qurilmada tr-TR uçun qurilma içi (on-device) aniqlaş mavjud emas. Tizim nutq xizmati (Google / Apple) ovoz oqimini bulutda qayta işlaşi mumkin. BilimYöl audio yozuvlaringizni yuklamaydi va saqlamaydi. Faqat şu seans uçun ruxsat berasizmi?',
         ),
         actions: [
           TextButton(
@@ -832,7 +832,7 @@ class _TurkishSpeakingStudioWidgetState
                     child: Text(
                       widget.isRu
                           ? 'На этом устройстве распознавание речи недоступно: повторите вслух и запишите ответ ниже (проверка совпадения ключевых слов, не оценка произношения).'
-                          : 'Bu qurilmada nutqni aniqlash mavjud emas: ovoz çiqarib takrorlang va javobni yozib tekşiring (kalit sözlar mosligi, talaffuz bahosi emas).',
+                          : 'Bu qurilmada nutqni aniqlaş mavjud emas: ovoz çiqarib takrorlang va javobni yozib tekşiring (kalit sözlar mosligi, talaffuz bahosi emas).',
                       style: Theme.of(context).textTheme.bodySmall?.copyWith(
                         color: c.slatefine,
                         fontWeight: FontWeight.w600,
@@ -866,9 +866,9 @@ class _TurkishSpeakingStudioWidgetState
                       _speechAvailability.supportsOnDevice
                           ? (widget.isRu
                                 ? 'Распознавание на устройстве (on-device) · аудио не загружается и не сохраняется · проверка совпадения ключевых слов (не оценка произношения).'
-                                : 'Qurilma içi (on-device) aniqlash · audio yuklanmaydi va saqlanmaydi · kalit sözlar mosligi maşqi (akustik talaffuz bahosi emas).')
+                                : 'Qurilma içi (on-device) aniqlaş · audio yuklanmaydi va saqlanmaydi · kalit sözlar mosligi maşqi (akustik talaffuz bahosi emas).')
                           : (widget.isRu
-                                ? 'Облачное STT только с вашего согласия · BilimYo‘l не сохраняет аудио · проверка ключевых слов (не оценка произношения).'
+                                ? 'Облачное STT только с вашего согласия · BilimYöl не сохраняет аудио · проверка ключевых слов (не оценка произношения).'
                                 : 'Bulutli STT faqat roziligingiz bilan · BilimYöl audio saqlamaydi · kalit sözlar mosligi (akustik talaffuz bahosi emas).'),
                       style: Theme.of(context).textTheme.bodySmall?.copyWith(
                         color: c.slatefine,
@@ -1096,7 +1096,7 @@ class TurkishEditorialBadgeWidget extends StatelessWidget {
         ? (isRu ? 'Одобрено экспертом ✓' : 'Ekspert tasdiqlagan ✓')
         : (isRu
             ? 'AI-проверка ✓ · Ожидает эксперта'
-            : 'AI tekshiruvi ✓ · Ekspert tekshiruvi kutilmoqda');
+            : 'AI tekşiruvi ✓ · Ekspert tekşiruvi kutilmoqda');
 
     return Container(
       key: const Key('turkish_editorial_badge'),
@@ -1187,10 +1187,10 @@ class TurkishLevelExitSummaryCardWidget extends StatelessWidget {
             passed
                 ? (isRu
                     ? 'Порог ≥ 80% выполнен — этап CEFR $cefrLevel пройден!'
-                    : '≥ 80% talabi bajarildi — CEFR $cefrLevel bosqichi yakunlandi!')
+                    : '≥ 80% talabi bajarildi — CEFR $cefrLevel bosqiçi yakunlandi!')
                 : (isRu
                     ? 'Для завершения этапа CEFR $cefrLevel необходимо набрать не менее 80%.'
-                    : 'CEFR $cefrLevel bosqichini yakunlash uchun kamida 80% natija talab qilinadi.'),
+                    : 'CEFR $cefrLevel bosqiçini yakunlaş uçun kamida 80% natija talab qilinadi.'),
             style: Theme.of(context).textTheme.bodyMedium?.copyWith(
               color: passed ? c.successText : c.ink,
               fontWeight: FontWeight.w700,
@@ -1226,8 +1226,8 @@ class TurkishLevelExitSummaryCardWidget extends StatelessWidget {
           const SizedBox(height: 6),
           Text(
             isRu
-                ? 'Это внутренняя проверка этапа BilimYo‘l (не оценка сертификата TYS).'
-                : 'Bu BilimYo‘l ichki bosqich tekshiruvi bo‘lib, TYS sertifikat darajasini anglatmaydi.',
+                ? 'Это внутренняя проверка этапа BilimYöl (не оценка сертификата TYS).'
+                : 'Bu BilimYöl içki bosqiç tekşiruvi bölib, TYS sertifikat darajasini anglatmaydi.',
             style: Theme.of(context).textTheme.bodySmall?.copyWith(
               color: c.slatefine,
               fontSize: 11.5,
@@ -1269,16 +1269,16 @@ class TurkishTysResultCardWidget extends StatelessWidget {
     final summary = switch (result.band) {
       TysBand.c1 => isRu
           ? 'Ориентировочный уровень TYS C1 ($totalStr/100 · все 4 минимальных порога выполнены)'
-          : 'TYS C1 taxminiy daraja ($totalStr/100 · barcha 4 bo‘lim minimumi bajarildi)',
+          : 'TYS C1 taxminiy daraja ($totalStr/100 · barça 4 bölim minimumi bajarildi)',
       TysBand.b2 => isRu
           ? 'Ориентировочный уровень TYS B2 ($totalStr/100 · все 4 минимальных порога выполнены)'
-          : 'TYS B2 taxminiy daraja ($totalStr/100 · barcha 4 bo‘lim minimumi bajarildi)',
+          : 'TYS B2 taxminiy daraja ($totalStr/100 · barça 4 bölim minimumi bajarildi)',
       TysBand.belowMinimum => isRu
           ? 'Уровень TYS не присваивается: не выполнен минимальный порог ($failedNames), независимо от суммы $totalStr/100.'
-          : 'TYS darajasi berilmaydi: umumiy $totalStr/100 ballga qaramasdan minimal bo‘lim chegarasi bajarilmadi ($failedNames).',
+          : 'TYS darajasi berilmaydi: umumiy $totalStr/100 ballga qaramasdan minimal bölim çegarasi bajarilmadi ($failedNames).',
       TysBand.belowB2 => isRu
           ? 'Ниже порога TYS B2 ($totalStr/100 < 46) — укрепите слабые навыки.'
-          : 'TYS B2 chegarasidan past ($totalStr/100 < 46) — zaif ko‘nikmalarni mustahkamlang.',
+          : 'TYS B2 çegarasidan past ($totalStr/100 < 46) — zaif könikmalarni mustahkamlang.',
     };
 
     final rows = <(TysSectionKey, String, double, int, bool)>[
@@ -1387,7 +1387,7 @@ class TurkishTysResultCardWidget extends StatelessWidget {
                                   ),
                             ),
                             Text(
-                              '${isRu ? 'мин.' : 'min'} $minVal${selfAssessed ? (isRu ? ' · самооценка' : ' · o‘zini baholash') : ''}',
+                              '${isRu ? 'мин.' : 'min'} $minVal${selfAssessed ? (isRu ? ' · самооценка' : ' · özini baholaş') : ''}',
                               style: Theme.of(context).textTheme.labelSmall
                                   ?.copyWith(
                                     color: failed ? c.errorText : c.slatefine,
@@ -1414,7 +1414,7 @@ class TurkishTysResultCardWidget extends StatelessWidget {
           Text(
             isRu
                 ? 'Оценочный результат по линейной шкале (не официальная калибровка MTT/Rasch); Yazma и Konuşma рассчитаны на основе самооценки. Не заменяет официальный сертификат TYS (Yunus Emre Enstitüsü, 2026-11-23).'
-                : 'Taxminiy chiziqli shkala (rasmiy MTT/Rasch kalibrlash emas); Yazma va Konuşma o‘zini baholash asosida hisoblangan. Yunus Emre Enstitüsü rasmiy TYS sertifikatini almashtirmaydi (2026-11-23 yo‘riqnoma chegaralari asosida).',
+                : 'Taxminiy çiziqli şkala (rasmiy MTT/Rasch kalibrlaş emas); Yazma va Konuşma özini baholaş asosida hisoblangan. Yunus Emre Enstitüsü rasmiy TYS sertifikatini almaştirmaydi (2026-11-23 yöriqnoma çegaralari asosida).',
             style: Theme.of(context).textTheme.bodySmall?.copyWith(
               color: c.slatefine,
               fontSize: 11.5,
@@ -1510,7 +1510,7 @@ class _TurkishVocabBankWidgetState extends State<TurkishVocabBankWidget> {
     for (final item in filtered) {
       final topic = item.topic.isNotEmpty
           ? item.topic
-          : (isRu ? 'Основная лексика' : 'Asosiy lug‘at');
+          : (isRu ? 'Основная лексика' : 'Asosiy luğat');
       grouped.putIfAbsent(topic, () => <TurkishVocabBankItem>[]).add(item);
     }
 
@@ -1541,7 +1541,7 @@ class _TurkishVocabBankWidgetState extends State<TurkishVocabBankWidget> {
                       borderRadius: BorderRadius.circular(999),
                     ),
                     child: Text(
-                      isRu ? 'Словарный банк' : 'Lug‘at banki',
+                      isRu ? 'Словарный банк' : 'Luğat banki',
                       style: Theme.of(context).textTheme.labelSmall?.copyWith(
                         color: const Color(0xFFB45309),
                         fontWeight: FontWeight.w800,
@@ -1568,8 +1568,8 @@ class _TurkishVocabBankWidgetState extends State<TurkishVocabBankWidget> {
                   ),
                   label: Text(
                     _playing
-                        ? (isRu ? 'Остановить' : 'To‘xtatish')
-                        : (isRu ? 'Слушать список' : 'Barcha so‘zlar'),
+                        ? (isRu ? 'Остановить' : 'Töxtatiş')
+                        : (isRu ? 'Слушать список' : 'Barça sözlar'),
                   ),
                 ),
             ],
@@ -1594,7 +1594,7 @@ class _TurkishVocabBankWidgetState extends State<TurkishVocabBankWidget> {
               prefixIcon: const Icon(Icons.search_rounded, size: 18),
               hintText: isRu
                   ? 'Поиск по слову, переводу или теме…'
-                  : 'So‘z, tarjima yoki mavzu bo‘yicha qidirish…',
+                  : 'Söz, tarjima yoki mavzu böyiça qidiriş…',
               filled: true,
               fillColor: c.subtle,
               contentPadding: const EdgeInsets.symmetric(
@@ -1614,7 +1614,7 @@ class _TurkishVocabBankWidgetState extends State<TurkishVocabBankWidget> {
           const SizedBox(height: 12),
           if (grouped.isEmpty)
             Text(
-              isRu ? 'Подходящие слова не найдены.' : 'Mos so‘zlar topilmadi.',
+              isRu ? 'Подходящие слова не найдены.' : 'Mos sözlar topilmadi.',
               style: Theme.of(context).textTheme.bodySmall?.copyWith(
                 color: c.slatefine,
               ),

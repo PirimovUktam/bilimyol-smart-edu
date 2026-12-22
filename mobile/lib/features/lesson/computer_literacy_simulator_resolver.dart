@@ -1,3 +1,4 @@
+import '../../core/l10n/uzbek_alphabet.dart';
 import '../../domain/entities/lesson.dart';
 
 /// Explicit simulator variant identifiers bound to canonical `lessonId`s
@@ -152,12 +153,12 @@ ComputerSimulatorVariant resolveComputerSimulatorVariant({
     if (mapped != null) return mapped;
   }
 
-  final task = activity.task.toLowerCase();
+  final task = legacyUzbekSpelling(activity.task).replaceAll('‘', "'").replaceAll('’', "'").toLowerCase();
   switch (activity.kind) {
     case 'mouse':
       return ComputerSimulatorVariant.mouse;
     case 'keyboard':
-      if (task.contains('bo‘sh joy qo‘shish')) {
+      if (task.contains("bo'sh joy qo'shish")) {
         return ComputerSimulatorVariant.keyboardBasics;
       }
       if (task.contains('matnni saqlang')) {
@@ -177,11 +178,10 @@ ComputerSimulatorVariant resolveComputerSimulatorVariant({
       if (task.contains('diagram')) {
         return ComputerSimulatorVariant.spreadsheetSortFilterChart;
       }
-      if (task.contains('o‘rtacha xarajat')) {
+      if (task.contains("o'rtacha xarajat")) {
         return ComputerSimulatorVariant.spreadsheetSumAverage5;
       }
-      if (task.contains('xarajatlar ro‘yxati') ||
-          task.contains("xarajatlar ro'yxati")) {
+      if (task.contains("xarajatlar ro'yxati")) {
         return ComputerSimulatorVariant.spreadsheetExpenseEntry3;
       }
       return ComputerSimulatorVariant.spreadsheetGeneric;
@@ -304,22 +304,22 @@ List<String> resolveFileOperations(
     case ComputerSimulatorVariant.filesZipCopy:
       return const ['copy', 'zip'];
     default:
+      final normTask = legacyUzbekSpelling(taskLower).replaceAll('‘', "'").replaceAll('’', "'").toLowerCase();
       final create =
-          taskLower.contains('papk') &&
-          (taskLower.contains('tuz') || taskLower.contains('yar'));
+          normTask.contains('papk') &&
+          (normTask.contains('tuz') || normTask.contains('yar'));
       final restore =
-          taskLower.contains('tikla') || taskLower.contains('qaytaring');
+          normTask.contains('tikla') || normTask.contains('qaytaring');
       final delete =
-          taskLower.contains('o‘chir') ||
-          taskLower.contains("o'chir") ||
-          taskLower.contains('savat') ||
-          taskLower.contains('recycle bin');
+          normTask.contains("o'chir") ||
+          normTask.contains('savat') ||
+          normTask.contains('recycle bin');
       final rename =
-          taskLower.contains('nomini') || taskLower.contains('nomlang');
-      final copy = taskLower.contains('nusxa') || taskLower.contains('zaxira');
-      final zip = taskLower.contains('zip') || taskLower.contains('arxiv');
+          normTask.contains('nomini') || normTask.contains('nomlang');
+      final copy = normTask.contains('nusxa') || normTask.contains('zaxira');
+      final zip = normTask.contains('zip') || normTask.contains('arxiv');
       final find =
-          taskLower.contains('topib') || taskLower.contains('qaysi papkada');
+          normTask.contains('topib') || normTask.contains('qaysi papkada');
       final ops = <String>[
         if (create) 'create',
         if (rename) 'rename',

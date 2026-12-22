@@ -908,7 +908,7 @@ const Map<String, Lesson> b1LessonsData = {
           difficulty: QuestionDifficulty.easy,
           explanation: '\'meanwhile\' links parallel actions, \'eventually\' marks the final outcome, \'where\' refers to a place, and \'who\' refers to a person.',
           explanationRu: '\'meanwhile\' связывает параллельные действия, \'eventually\' указывает на итог, \'where\' — на место, \'who\' — на человека.',
-          wrongFeedback: 'Har bir boğlovçining vaqt yoki shaxs/joyga işora qiluvçi vazifasini soliştiring.',
+          wrongFeedback: 'Har bir boğlovçining vaqt yoki şaxs/joyga işora qiluvçi vazifasini soliştiring.',
           wrongFeedbackRu: 'Сравните, указывает ли слово на время, итог, место или человека.',
         ),
       ),

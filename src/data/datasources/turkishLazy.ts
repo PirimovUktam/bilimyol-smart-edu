@@ -1,6 +1,7 @@
 import type { Lesson } from '@/domain/entities/Lesson';
 import type { LearningPathNode } from '@/domain/entities/LearningPathNode';
 import type { CefrLevelId, Question } from '@/domain/entities/Question';
+import { normalizeUzbekData } from '@/core/locales/uzbekAlphabet';
 import type { TurkishFlashcardEntry } from './turkishFlashcards';
 
 interface TurkishRoadmapIndexPayload {
@@ -40,7 +41,7 @@ export async function loadTurkishRoadmapIndex(): Promise<TurkishRoadmapIndexPayl
 
 export async function loadTurkishRoadmap(): Promise<LearningPathNode[]> {
   const index = await loadTurkishRoadmapIndex();
-  return index.roadmap;
+  return normalizeUzbekData(index.roadmap, 'course_turkish_01');
 }
 
 async function loadTurkishQuestionIndex(): Promise<Record<string, string>> {
@@ -63,7 +64,12 @@ export async function loadTurkishModuleChunk(chunkId: string): Promise<Record<st
       chunkId,
       loader().then((mod) => {
         const payload = (mod.default ?? mod) as unknown as TurkishModuleChunkPayload;
-        return Object.fromEntries((payload.lessons ?? []).map((lesson) => [lesson.id, lesson]));
+        return Object.fromEntries(
+          (payload.lessons ?? []).map((lesson) => [
+            lesson.id,
+            normalizeUzbekData(lesson, 'course_turkish_01'),
+          ]),
+        );
       }),
     );
   }
@@ -130,7 +136,12 @@ export async function loadTurkishFlashcardsForLevels(
         }
         loadedFlashcardsByLevel.set(
           lvl,
-          loader().then((mod) => ((mod.default ?? mod) as unknown as TurkishFlashcardEntry[]) ?? []),
+          loader().then((mod) =>
+            normalizeUzbekData(
+              ((mod.default ?? mod) as unknown as TurkishFlashcardEntry[]) ?? [],
+              'course_turkish_01',
+            ),
+          ),
         );
       }
       return loadedFlashcardsByLevel.get(lvl)!;

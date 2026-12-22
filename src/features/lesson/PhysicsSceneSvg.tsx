@@ -248,7 +248,7 @@ export const PhysicsSceneSvg: React.FC<{
             <rect x={Math.max(70, Math.min(355, c2x)) - 26} y="122" width="52" height="32" rx="7" fill="#10b981" stroke="#6ee7b7" strokeWidth="2" />
             <text x={Math.max(70, Math.min(355, c2x))} y="142" fill="#fff" fontSize="11" fontWeight="bold" textAnchor="middle">m₂={num('m2')}</text>
             <text x="200" y="45" fill="#e2e8f0" fontSize="11" fontWeight="bold" textAnchor="middle" fontFamily="monospace">
-              p₀ = {output.readouts[0]?.value} kg·m/s = p₁ ({collided ? 'To‘qnashuvdan keyin' : 'Yaqinlashmoqda'})
+              p₀ = {output.readouts[0]?.value} kg·m/s = p₁ ({collided ? 'Töqnaşuvdan keyin' : 'Yaqinlashmoqda'})
             </text>
           </g>
         );
@@ -338,7 +338,7 @@ export const PhysicsSceneSvg: React.FC<{
             <line x1="138" y1="110" x2="166" y2="110" stroke="#ef4444" strokeWidth="5" />
             <line x1="244" y1="110" x2="272" y2="110" stroke="#38bdf8" strokeWidth="4" />
             <line x1="205" y1="148" x2="205" y2="195" stroke="#10b981" strokeWidth="5" />
-            <text x="205" y="210" fill="#6ee7b7" fontSize="11" fontWeight="bold" textAnchor="middle">Foydali ish A</text>
+            <text x="205" y="210" fill="#6ee7b7" fontSize="11" fontWeight="bold" textAnchor="middle">Foydali iş A</text>
           </g>
         );
       }
@@ -519,7 +519,7 @@ export const PhysicsSceneSvg: React.FC<{
               </>
             )}
             <text x="190" y="204" fill="#cbd5e1" fontSize="11" fontWeight="bold" textAnchor="middle" fontFamily="monospace">
-              {simKind === 'magnetic_induction' ? `B⃗ maydon chiziqlari · ℰ_max = ${num('emfMax').toFixed(1)} V` : `T = ${num('periodMs').toFixed(2)} ms`}
+              {simKind === 'magnetic_induction' ? `B⃗ maydon çiziqlari · ℰ_max = ${num('emfMax').toFixed(1)} V` : `T = ${num('periodMs').toFixed(2)} ms`}
             </text>
           </g>
         );
@@ -760,7 +760,7 @@ export const PhysicsSceneSvg: React.FC<{
                 return <circle key={e} cx={ex} cy={90 + e * 16} r="4.5" fill="#10b981" />;
               })}
             <text x="200" y="198" fill={emitted ? '#6ee7b7' : '#fda4af'} fontSize="11" fontWeight="bold" textAnchor="middle">
-              {emitted ? `Fotoelektronlar E_k,max = ${num('ekMax').toFixed(2)} eV` : 'Qizil chegaradan past: elektron chiqmaydi'}
+              {emitted ? `Fotoelektronlar E_k,max = ${num('ekMax').toFixed(2)} eV` : 'Qizil çegaradan past: elektron çiqmaydi'}
             </text>
           </g>
         );

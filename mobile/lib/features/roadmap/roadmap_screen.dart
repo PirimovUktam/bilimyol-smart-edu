@@ -735,7 +735,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                         : 'Jonli dialoglar, neyral audio, qöşimçalar vizualizatori, karusellar va töliq 180 daqiqalik TYS mock (43 dars; C1–C2 kiriş bosqiçlari).')
                   : (lang == 'ru'
                         ? 'Освойте компьютер с нуля: Windows, файлы, интернет и цифровая безопасность.'
-                        : 'Noldan boshlab kompyuter, Windows, fayllar, internet va raqamli xavfsizlikni o‘rganing.'),
+                        : 'Noldan boşlab kompyuter, Windows, fayllar, internet va raqamli xavfsizlikni örganing.'),
             ),
           ),
           const SizedBox(height: 14),
@@ -750,7 +750,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                     Text(
                       lang == 'ru'
                           ? 'Прогресс курса'
-                          : 'Kurs bo‘yicha progress',
+                          : 'Kurs böyiça progress',
                       style: AppTypography.ui(
                         fontSize: 13.5,
                         fontWeight: FontWeight.w700,
@@ -849,7 +849,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                       Text(
                         lang == 'ru'
                             ? 'Формулы и законы СИ — интервальное повторение (SRS)'
-                            : 'Fizika formula va SI birliklari — SRS takrorlash',
+                            : 'Fizika formula va SI birliklari — SRS takrorlaş',
                         style: AppTypography.ui(
                           fontSize: 13.5,
                           fontWeight: FontWeight.w800,
@@ -860,7 +860,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                       Text(
                         lang == 'ru'
                             ? '${_physicsAllFlashcards.length} карточек по 8 модулям • ${unlockedPhysicsFlashcards.length} открыто'
-                            : '8 modul bo‘yicha ${_physicsAllFlashcards.length} ta flashcard • ${unlockedPhysicsFlashcards.length} ta ochiq',
+                            : '8 modul böyiça ${_physicsAllFlashcards.length} ta flashcard • ${unlockedPhysicsFlashcards.length} ta oçiq',
                         style: AppTypography.ui(
                           fontSize: 11.5,
                           color: c.graphite,
@@ -870,7 +870,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                   );
                   final srsButton = AppButton(
                     key: const ValueKey('physics_open_srs_button'),
-                    text: lang == 'ru' ? 'Повторение SRS' : 'SRS Takrorlash',
+                    text: lang == 'ru' ? 'Повторение SRS' : 'SRS Takrorlaş',
                     size: AppButtonSize.small,
                     variant: AppButtonVariant.secondary,
                     onPressed: () => _openSrsFlashcardsModal(

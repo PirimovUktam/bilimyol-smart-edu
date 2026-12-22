@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import '../../core/l10n/uzbek_alphabet.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/entities/learning_path_node.dart';
 import '../../domain/entities/lesson.dart';
@@ -10,7 +11,10 @@ import 'physics_curriculum.g.dart';
 const String physicsCourseId = 'course_physics_01';
 
 final Map<String, dynamic> _document = Map<String, dynamic>.from(
-  jsonDecode(physicsCurriculumJson) as Map,
+  normalizeUzbekJson(
+    jsonDecode(physicsCurriculumJson) as Map,
+    courseId: physicsCourseId,
+  ) as Map,
 );
 final Map<String, dynamic> _course = Map<String, dynamic>.from(
   _document['course'] as Map,
@@ -65,9 +69,9 @@ QuestionDifficulty _difficulty(Object? raw) {
 String _tierLabelUz(Object? raw) {
   switch (_string(raw)) {
     case 'beginner':
-      return 'Boshlang‘ich';
+      return 'Boşlanğiç';
     case 'intermediate':
-      return 'O‘rta';
+      return 'Örta';
     case 'advanced':
       return 'Yuqori';
     case 'national_certificate':
@@ -230,9 +234,9 @@ Lesson _assessmentLesson(
       id: '${assessmentId}_step_01',
       stepNumber: 1,
       type: LessonStepType.concept,
-      title: 'Sinov yo‘riqnomasi va Milliy sertifikat mezonlari',
+      title: 'Sinov yöriqnomasi va Milliy sertifikat mezonlari',
       content:
-          '${_string(assessment['description'])}\n\nStandart doimiylar: g = 10 m/s², c = 3·10⁸ m/s, R = 8,31 J/(mol·K). O‘tish chegarasi: kamida ${_int(assessment['requiredScore'], 80)}%.',
+          '${_string(assessment['description'])}\n\nStandart doimiylar: g = 10 m/s², c = 3·10⁸ m/s, R = 8,31 J/(mol·K). Ötiş çegarasi: kamida ${_int(assessment['requiredScore'], 80)}%.',
     ),
     for (final (index, question) in questions.indexed)
       LessonStep(
@@ -240,7 +244,7 @@ Lesson _assessmentLesson(
         stepNumber: index + 2,
         type: LessonStepType.interactiveQuestion,
         title: '${index + 1}-savol',
-        content: 'Shartni va SI o‘lchov birliklarini tekshirib javobni tanlang.',
+        content: 'Şartni va SI ölçov birliklarini tekşirib javobni tanlang.',
         masteryCheckpoint: 'application',
         interactiveQuestion: question,
       ),
@@ -250,7 +254,7 @@ Lesson _assessmentLesson(
       type: LessonStepType.concept,
       title: 'Sinov yakuni va xatolar tahlili',
       content:
-          'Barcha yechim izohlarini ko‘zdan kechiring. Agar natija 80% dan past bo‘lsa, tegishli dars va virtual laboratoriyani qayta ishlab sinovni qayta topshiring.',
+          'Barça yeçim izohlarini közdan keçiring. Agar natija 80% dan past bölsa, tegişli dars va virtual laboratoriyani qayta işlab sinovni qayta topşiring.',
     ),
   ];
   final lessonId = finalAssessment
@@ -343,7 +347,7 @@ Lesson _physicsLesson(
           for (final (idx, s) in solSteps.indexed) '${idx + 1}) $s',
         ].join('\n');
         return '${_string(we['title'])}\n'
-            'Shart: ${_string(we['problem'])}\n'
+            'Şart: ${_string(we['problem'])}\n'
             'Berilgan: ${_string(we['given'])}\n'
             '$numbered\n'
             'Javob: ${_string(we['answer'])}';
@@ -425,14 +429,14 @@ Lesson _physicsLesson(
       id: '${lessonId}_step_03',
       stepNumber: 3,
       type: LessonStepType.concept,
-      title: '3. Sodda va chuqur ilmiy tushuntirish',
+      title: '3. Sodda va çuqur ilmiy tuşuntiriş',
       content: explanation.join('\n\n'),
     ),
     LessonStep(
       id: '${lessonId}_step_04',
       stepNumber: 4,
       type: LessonStepType.concept,
-      title: '4. Qonunning kelib chiqishi, chegarasi va atamalar',
+      title: '4. Qonunning kelib çiqişi, çegarasi va atamalar',
       content: _string(authored['lawOriginAndLimits']),
       highlightNotes: terms,
     ),
@@ -448,7 +452,7 @@ Lesson _physicsLesson(
       id: '${lessonId}_step_06',
       stepNumber: 6,
       type: LessonStepType.concept,
-      title: '6. Bosqichma-bosqich yechilgan masalalar',
+      title: '6. Bosqiçma-bosqiç yeçilgan masalalar',
       content: workedText,
     ),
     LessonStep(
@@ -465,7 +469,7 @@ Lesson _physicsLesson(
       type: LessonStepType.concept,
       title: '8. Grafik tahlil va amaliy tadqiqot',
       content:
-          '${_string(authored['graphAnalysis'])}\n\nAmaliy o‘rganish — ${_string(practical['title'])}: ${_string(practical['goal'])}',
+          '${_string(authored['graphAnalysis'])}\n\nAmaliy örganiş — ${_string(practical['title'])}: ${_string(practical['goal'])}',
       highlightNotes: [
         for (final rule in _strings(practical['safetyRules']))
           'Xavfsizlik: $rule',
@@ -477,9 +481,9 @@ Lesson _physicsLesson(
       id: '${lessonId}_step_09',
       stepNumber: 9,
       type: LessonStepType.concept,
-      title: '9. Tipik xatolar va noto‘g‘ri tasavvurlar',
+      title: '9. Tipik xatolar va notöğri tasavvurlar',
       content:
-          'Masalalar yechish va Milliy sertifikat sinovlarida o‘quvchilar eng ko‘p yo‘l qo‘yadigan xatolarni diqqat bilan ko‘rib chiqing:',
+          'Masalalar yeçiş va Milliy sertifikat sinovlarida öquvçilar eng köp yöl qöyadigan xatolarni diqqat bilan körib çiqing:',
       highlightNotes: _strings(authored['commonMistakes']),
     ),
     LessonStep(
@@ -487,9 +491,9 @@ Lesson _physicsLesson(
       stepNumber: 10,
       type: LessonStepType.interactiveQuestion,
       title:
-          '10. Mustahkamlash mashqlari — amaliy mashq (${_tierLabelUz(rawReinf['tier'])})',
+          '10. Mustahkamlaş maşqlari — amaliy maşq (${_tierLabelUz(rawReinf['tier'])})',
       content:
-          'Asosiy fizik qonun va SI birliklarini qo‘llab mustahkamlash mashqini yeching. Javobdan keyin to‘liq yechim izohini tahlil qiling.',
+          'Asosiy fizik qonun va SI birliklarini qöllab mustahkamlaş maşqini yeçing. Javobdan keyin töliq yeçim izohini tahlil qiling.',
       masteryCheckpoint: 'retrieval',
       interactiveQuestion: reinforcement,
     ),
@@ -497,9 +501,9 @@ Lesson _physicsLesson(
       id: '${lessonId}_step_11',
       stepNumber: 11,
       type: LessonStepType.flashcard,
-      title: '11. Flashcardlar — faol xotira mashqi',
+      title: '11. Flashcardlar — faol xotira maşqi',
       content:
-          'Kartochkalarni aylantirib asosiy fizik qonunlar, formulalar va birliklarni eslab qoling.',
+          'Kartoçkalarni aylantirib asosiy fizik qonunlar, formulalar va birliklarni eslab qoling.',
       flashcards: flashcards,
     ),
     for (final (qIndex, question) in quiz.indexed)
@@ -508,9 +512,9 @@ Lesson _physicsLesson(
         stepNumber: 12 + qIndex,
         type: LessonStepType.interactiveQuestion,
         title:
-            '${12 + qIndex}. Bilim tekshiruvi (${_tierLabelUz(rawQuiz[qIndex]['tier'])})',
+            '${12 + qIndex}. Bilim tekşiruvi (${_tierLabelUz(rawQuiz[qIndex]['tier'])})',
         content:
-            'Masalani SI birliklarida tahlil qilib to‘g‘ri javobni belgilang. Har bir javobdan keyin fizik yechim izohini ko‘rib chiqing.',
+            'Masalani SI birliklarida tahlil qilib töğri javobni belgilang. Har bir javobdan keyin fizik yeçim izohini körib çiqing.',
         masteryCheckpoint: qIndex >= 3 ? 'application' : 'retrieval',
         interactiveQuestion: question,
       ),
@@ -591,7 +595,7 @@ List<LearningPathNode> _buildPhysicsRoadmap() {
         title: _string(assessment['title']),
         description: _string(assessment['description']),
         canDoObjective:
-            'Modul bo‘yicha fizik qonunlar va Milliy sertifikat masalalarida kamida ${_int(assessment['requiredScore'], 80)}% to‘playdi.',
+            'Modul böyiça fizik qonunlar va Milliy sertifikat masalalarida kamida ${_int(assessment['requiredScore'], 80)}% töplaydi.',
         prerequisites: previousNodeId == null ? const [] : [previousNodeId],
         requiredScore: _int(assessment['requiredScore'], 80),
         status: NodeStatus.locked,
@@ -619,7 +623,7 @@ List<LearningPathNode> _buildPhysicsRoadmap() {
       title: _string(finalAssessment['title']),
       description: _string(finalAssessment['description']),
       canDoObjective:
-          'Fizika kursi bo‘yicha Milliy sertifikat A+ yakuniy mock imtihonida kamida ${_int(finalAssessment['requiredScore'], 80)}% to‘playdi.',
+          'Fizika kursi böyiça Milliy sertifikat A+ yakuniy mock imtihonida kamida ${_int(finalAssessment['requiredScore'], 80)}% töplaydi.',
       prerequisites: previousNodeId == null ? const [] : [previousNodeId],
       requiredScore: _int(finalAssessment['requiredScore'], 80),
       status: NodeStatus.locked,

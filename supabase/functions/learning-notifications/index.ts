@@ -38,7 +38,7 @@ type Database = NonNullable<typeof db>;
 const lang = {
   uz: {
     title: "Öquv eslatmasi",
-    body: "Bugungi maqsad sari keyingi qadamni qo‘ying.",
+    body: "Bugungi maqsad sari keyingi qadamni qöying.",
     test: "Bu BilimYöl sinov bildirişnomasi.",
   },
   ru: {

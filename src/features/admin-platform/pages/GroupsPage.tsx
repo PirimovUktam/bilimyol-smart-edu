@@ -787,7 +787,7 @@ export default function GroupsPage({ ctx, can, navigate, params }: AdminPageProp
                       <Field
                         label="Öquvçi qöşiş (@username orqali)"
                         htmlFor={studentTextareaId}
-                        hint="Bitta yoki bir neçta aniq username kiriting (vergul, bo’ş joy yoki yangi qator bilan ajratilgan)."
+                        hint="Bitta yoki bir neçta aniq username kiriting (vergul, böş joy yoki yangi qator bilan ajratilgan)."
                       >
                         <textarea
                           id={studentTextareaId}

@@ -12,7 +12,7 @@ export const ROLE_LABELS: Record<AppRole, string> = {
 export const ROLE_DESCRIPTIONS: Record<AppRole, string> = {
   super_admin: 'Barça huquqlar, administratorlarni tayinlaş va oxirgi qaror.',
   admin: 'Platformani boşqariş: foydalanuvçilar, B2B, kontent, bildirişnomalar.',
-  moderator: 'Faqat körish: statistika, foydalanuvçilar va guruhlar (emailsiz).',
+  moderator: 'Faqat köriş: statistika, foydalanuvçilar va guruhlar (emailsiz).',
   teacher: 'Faqat öziga biriktirilgan guruhlar va ularning natijalari.',
   student: 'Platformada öqiydi; admin paneliga kirmaydi.',
 };
@@ -28,9 +28,9 @@ export const ORG_KIND_LABELS: Record<OrganizationKind, string> = {
 export const BROADCAST_KIND_LABELS: Record<BroadcastKind, string> = {
   news: 'Yangilik',
   announcement: 'Muhim e’lon',
-  course_update: 'Dars va kurs yangilaniši',
+  course_update: 'Dars va kurs yangilanişi',
   system: 'Tizim xabari',
-  warning: 'Ogohlantiriš',
+  warning: 'Ogohlantiriş',
 };
 
 export const AUDIENCE_LABELS: Record<AudienceType, string> = {
@@ -64,8 +64,8 @@ const ERROR_MESSAGES: Record<string, string> = {
   rate_limited: 'Juda köp xabar yuborildi. Bir soatdan keyin qayta urinib köring.',
   empty_audience: 'Tanlangan auditoriyada faol foydalanuvçi yöq.',
   group_archived: 'Arxivlangan guruhga öquvçi qöşib bölmaydi.',
-  unavailable: 'Server ulanmagan. Real ma’lumotlarni körish uçun Supabase ulaniši kerak.',
-  not_deployed: 'Server funksiyasi hali ishga tuşirilmagan (migratsiya qöllanmagan).',
+  unavailable: 'Server ulanmagan. Real ma’lumotlarni köriş uçun Supabase ulanişi kerak.',
+  not_deployed: 'Server funksiyasi hali işga tuşirilmagan (migratsiya qöllanmagan).',
   unknown: 'Kutilmagan xatolik yuz berdi. Qayta urinib köring.',
 };
 
@@ -73,7 +73,7 @@ const FIELD_LABELS: Record<string, string> = {
   name: 'nom', title: 'sarlavha', body: 'xabar matni', kind: 'tur', status: 'holat', grade: 'sinf',
   description: 'tavsif', course_id: 'kurs', lesson_id: 'dars', organization_id: 'taşkilot',
   contact_email: 'email', audience: 'auditoriya', teacher: 'ustoz', user_ids: 'öquvçilar röyxati',
-  range: 'sana oralig‘i', range_too_long: 'sana oralig‘i (2 yildan oşmasin)', reason: 'sabab',
+  range: 'sana oraliği', range_too_long: 'sana oraliği (2 yildan oşmasin)', reason: 'sabab',
 };
 
 export function adminErrorMessage(error: unknown): string {

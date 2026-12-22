@@ -12,6 +12,7 @@ import {
 } from './IAITutorService';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { LocalizedError } from '@/core/locales/LocalizedError';
+import { normalizeUzbekData, updatedCourseText, updatedUzbekSpelling } from '@/core/locales/uzbekAlphabet';
 import type { MessageKey } from '@/core/locales/messages';
 import { publishQuestionWithRegisteredKey } from '@/core/runtime/questionAnswerKeys';
 import { supabase, isSupabaseConfigured } from '../../core/config/supabase';
@@ -68,13 +69,14 @@ export class GeminiAITutorService implements IAITutorService {
         );
       }
 
+      const norm = (val: string) => updatedCourseText(val, request.courseId);
       return {
-        tutorName: data.tutorName || 'Yölçi AI',
-        title: data.title || 'Xatoni tahlil qiliş',
-        explanation: data.explanation || `Siz ${request.selectedOption} ni tanladingiz.`,
-        remediationStep: data.remediationStep || 'Mavzuni qadamma-qadam takrorlaş tavsiya etiladi.',
-        suggestedAction: data.suggestedAction || 'Keling, uşbu mavzuni qisqa maşq bilan mustahkamlaymiz.',
-        motivation: data.motivation,
+        tutorName: updatedUzbekSpelling(data.tutorName || 'Yölçi AI'),
+        title: norm(data.title || 'Xatoni tahlil qiliş'),
+        explanation: norm(data.explanation || `Siz ${request.selectedOption} ni tanladingiz.`),
+        remediationStep: norm(data.remediationStep || 'Mavzuni qadamma-qadam takrorlaş tavsiya etiladi.'),
+        suggestedAction: norm(data.suggestedAction || 'Keling, uşbu mavzuni qisqa maşq bilan mustahkamlaymiz.'),
+        motivation: typeof data.motivation === 'string' ? norm(data.motivation) : data.motivation,
         reinforcementNeeded: data.reinforcementNeeded ?? true,
         isDeterministicFallback: Boolean(data.isDeterministicFallback),
         isFallback: Boolean(data.isDeterministicFallback),
@@ -104,7 +106,7 @@ export class GeminiAITutorService implements IAITutorService {
         );
       }
 
-      return {
+      return normalizeUzbekData({
         id: data.id,
         courseId: request.courseId,
         skillId: request.skillId,
@@ -113,7 +115,7 @@ export class GeminiAITutorService implements IAITutorService {
         options: data.options,
         difficulty: request.difficulty,
         isAiGenerated: Boolean(data.isAiGenerated),
-      };
+      }, request.courseId);
     } catch (err) {
       if (err instanceof GeminiAIServiceError) throw err;
       throw new GeminiAIServiceError('tutor.networkError');
@@ -139,7 +141,7 @@ export class GeminiAITutorService implements IAITutorService {
         );
       }
 
-      return {
+      return normalizeUzbekData({
         id: data.id,
         courseId: request.courseId,
         skillId: request.skillId,
@@ -148,7 +150,7 @@ export class GeminiAITutorService implements IAITutorService {
         options: data.options,
         difficulty: 'easy',
         isAiGenerated: Boolean(data.isAiGenerated),
-      };
+      }, request.courseId);
     } catch (err) {
       if (err instanceof GeminiAIServiceError) throw err;
       throw new GeminiAIServiceError('tutor.networkError');
@@ -186,7 +188,7 @@ export class GeminiAITutorService implements IAITutorService {
       // Edge returns a deterministic fallback (isDeterministicFallback: true,
       // isAiGenerated: false) when GEMINI_API_KEY is missing or Gemini output
       // fails validation — never mislabel it as a real AI result.
-      return {
+      const rawLesson: GeneratedLessonResponse = {
         lessonId: data.lessonId,
         courseId: data.courseId,
         skillId: data.skillId,
@@ -203,6 +205,7 @@ export class GeminiAITutorService implements IAITutorService {
         model: data.model || 'gemini-3.6-flash',
         isDeterministicFallback: Boolean(data.isDeterministicFallback),
       };
+      return request.language === 'ru' ? rawLesson : normalizeUzbekData(rawLesson, data.courseId || request.courseId);
     } catch (err) {
       if (err instanceof GeminiAIServiceError) throw err;
       throw new GeminiAIServiceError('tutor.networkError');
@@ -246,9 +249,16 @@ export class GeminiAITutorService implements IAITutorService {
         );
       }
 
+      const rawAnswer = data.answer;
+      const answer =
+        request.language === 'ru'
+          ? rawAnswer
+          : request.courseId
+            ? updatedCourseText(rawAnswer, request.courseId)
+            : updatedUzbekSpelling(rawAnswer);
       return {
-        tutorName: data.tutorName || 'Yölçi AI',
-        answer: data.answer,
+        tutorName: updatedUzbekSpelling(data.tutorName || 'Yölçi AI'),
+        answer,
         isAiGenerated: Boolean(data.isAiGenerated),
         isDeterministicFallback: Boolean(data.isDeterministicFallback),
       };
@@ -278,7 +288,7 @@ export class GeminiAITutorService implements IAITutorService {
       case 'course_eng_01':
         return publishQuestionWithRegisteredKey({
           ...base,
-          text: 'Mustahkamlaş: “She is reading a book” gapida fe’l qaysi zamonida işlatilgan?',
+          text: 'Mustahkamlaş: “Şe is reading a book” gapida fe’l qaysi zamonida işlatilgan?',
           options: ['Present Continuous', 'Past Simple', 'Future Simple', 'Present Perfect'],
           correctIndex: 0,
           explanation: '“is reading” — hozirgi davomiy zamon (Present Continuous).',
@@ -294,11 +304,11 @@ export class GeminiAITutorService implements IAITutorService {
       case 'course_physics_01':
         return publishQuestionWithRegisteredKey({
           ...base,
-          text: 'Mustahkamlash: Massasi m = 5 kg bo‘lgan jismga F = 15 N natijaviy kuch ta’sir etganda u qanday tezlanish oladi?',
+          text: 'Mustahkamlaş: Massasi m = 5 kg bölgan jismga F = 15 N natijaviy kuç ta’sir etganda u qanday tezlaniş oladi?',
           formulaLatex: 'a = \\frac{F}{m}',
           options: ['3 m/s²', '75 m/s²', '0,33 m/s²', '10 m/s²'],
           correctIndex: 0,
-          explanation: 'Nyutonning II qonuniga ko‘ra a = F / m = 15 N / 5 kg = 3 m/s².',
+          explanation: 'Nyutonning II qonuniga köra a = F / m = 15 N / 5 kg = 3 m/s².',
         });
       case 'course_math_01':
         return publishQuestionWithRegisteredKey({

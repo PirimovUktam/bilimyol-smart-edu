@@ -2124,7 +2124,7 @@
         "difficulty": "medium",
         "questionType": "sentence_order",
         "evaluationMode": "deterministic",
-        "text": "Tugallangan sifatdosh oboroti (Perfect Participle) bilan boshlanuvçi gapni töğri tartibda tuzing.",
+        "text": "Tugallangan sifatdoş oboroti (Perfect Participle) bilan boşlanuvçi gapni töğri tartibda tuzing.",
         "textRu": "Соберите предложение, начинающееся с перфектного причастного оборота.",
         "options": [],
         "orderedTokens": [
@@ -2139,7 +2139,7 @@
         ],
         "explanation": "\"Having + V3\" comes first, followed by the matching human subject (\"Elena\") and the main past verb.",
         "explanationRu": "Сначала идёт оборот «Having + V3», затем согласованное подлежащее («Elena») и главный глагол.",
-        "wrongFeedback": "Avval «Having» bilan boshlanuvçi tugallangan harakat qismini, verguldan söng bajaruvçi şaxsni qöying.",
+        "wrongFeedback": "Avval «Having» bilan boşlanuvçi tugallangan harakat qismini, verguldan söng bajaruvçi şaxsni qöying.",
         "wrongFeedbackRu": "Начните с перфектного оборота, а после запятой поставьте субъект действия."
       }
     },
@@ -2893,7 +2893,7 @@
         ],
         "explanation": "Wh-cleft pattern: What + clause + is + focused noun (\"What matters most in grant letters is clarity\").",
         "explanationRu": "Модель Wh-cleft: What + придаточное + is + выделяемое слово.",
-        "wrongFeedback": "Wh-cleft qolipida avval muhim bölagini, oxirida bog‘lovçi fe’l orqali asosiy otni ajratib körsating.",
+        "wrongFeedback": "Wh-cleft qolipida avval muhim bölagini, oxirida boğlovçi fe’l orqali asosiy otni ajratib körsating.",
         "wrongFeedbackRu": "В модели Wh-cleft сначала задайте придаточную часть, а в конце выделите ключевое существительное."
       }
     },

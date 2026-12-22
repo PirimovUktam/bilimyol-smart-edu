@@ -153,7 +153,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 <Sparkles className="w-3 h-3 text-slate-950" /> PITCH DAY 3.0
               </span>
               <span className="text-slate-300 font-medium hidden sm:inline">
-                AIFU • IT Park • Alibaba • Inno Technopark Saralaş Bosqiçi
+                AIFU • IT Park • Alibaba • Inno Teçnopark Saralaş Bosqiçi
               </span>
             </div>
             <div className="flex items-center gap-2 mx-auto sm:mx-0">
@@ -247,7 +247,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
           >
             <div className="inline-flex items-center gap-2 border-l-2 border-indigo-300 pl-3 text-indigo-100 text-sm font-semibold">
               <Sparkles className="w-3.5 h-3.5 text-indigo-200" style={{ animationDuration: '6s' }} />
-              <span>Özbekiston EdTech Bozorida 1-Raqamli AI Ta’lim Ekotizimi</span>
+              <span>Özbekiston EdTeç Bozorida 1-Raqamli AI Ta’lim Ekotizimi</span>
             </div>
 
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight leading-[1.08] text-white">
@@ -581,7 +581,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 </div>
 
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  BilimYöl ekotizimining asosçisi va boş arxitektori. Web va Mobile ilovalar (React 19, Flutter), server-side anti-cheat scoring (PostgreSQL RPC) hamda Gemini AI (Yölçi) Edge integratsiyasini töliq kod darajasida noldan yaratgan.
+                  BilimYöl ekotizimining asosçisi va boş arxitektori. Web va Mobile ilovalar (React 19, Flutter), server-side anti-çeat scoring (PostgreSQL RPC) hamda Gemini AI (Yölçi) Edge integratsiyasini töliq kod darajasida noldan yaratgan.
                 </p>
 
                 <div className="mt-5 pt-4 border-t border-white/10 space-y-2">
@@ -852,7 +852,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
               </div>
               <h3 className="text-lg font-bold text-white mb-2">Ölçaş va optimizatsiya</h3>
               <p className="text-xs text-slate-300 leading-relaxed">
-                Real-time analytics boşlanğiç va joriy özlaştiriş (+Δ%), yopilgan böşliqlar hamda server-side anti-cheat natijalarini ölçaydi.
+                Real-time analytics boşlanğiç va joriy özlaştiriş (+Δ%), yopilgan böşliqlar hamda server-side anti-çeat natijalarini ölçaydi.
               </p>
             </motion.div>
           </div>
@@ -1085,7 +1085,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                 </div>
 
                 <p className="text-slate-300 text-sm leading-relaxed">
-                  Platformaning dastlabki <strong>Ğoya (Idea)</strong> va <strong>Prototip (Prototype)</strong> bosqiçlari töliq muvaffaqiyatli yakunlandi. Bugungi kunda BilimYöl Smart Edu töliq işlayotgan <strong>MVP holatida</strong>: Web SPA (React 19) va Mobil (Flutter) ilovalari, adaptiv diagnostika, server-side anti-cheat scoring (PostgreSQL RPC) va Gemini 2.5 Flash bilan integratsiyalaşgan Yölçi AI mentori amalda sinovdan ötmoqda.
+                  Platformaning dastlabki <strong>Ğoya (Idea)</strong> va <strong>Prototip (Prototype)</strong> bosqiçlari töliq muvaffaqiyatli yakunlandi. Bugungi kunda BilimYöl Smart Edu töliq işlayotgan <strong>MVP holatida</strong>: Web SPA (React 19) va Mobil (Flutter) ilovalari, adaptiv diagnostika, server-side anti-çeat scoring (PostgreSQL RPC) va Gemini 2.5 Flash bilan integratsiyalaşgan Yölçi AI mentori amalda sinovdan ötmoqda.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
@@ -1409,7 +1409,7 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     0 söm — bepul AI API modellaridan foydalanamiz
                   </div>
                   <p className="text-xs text-slate-400">
-                    Yölçi AI bepul open API modellarida işlaydi, şuning uçun foydalanuvçilar o'sganda ham AI xarajati o'smaydi — obuna narxi barqaror qoladi.
+                    Yölçi AI bepul open API modellarida işlaydi, şuning uçun foydalanuvçilar ösganda ham AI xarajati ösmaydi — obuna narxi barqaror qoladi.
                   </p>
                 </div>
 
@@ -1418,10 +1418,10 @@ export const PitchShowcaseView: React.FC<PitchShowcaseViewProps> = ({
                     Repetitorlar uçun
                   </div>
                   <div className="text-sm sm:text-base font-semibold text-white">
-                    BilimYol repetitorni almashtirmaydi, uning işini kuchaytiradi
+                    BilimYol repetitorni almaştirmaydi, uning işini kuçaytiradi
                   </div>
                   <p className="text-xs text-slate-400">
-                    Repetitor öquvçining natijalari va zaif nuqtalarini tayyor holda köradi, dars vaqtini qayta tushuntirishga emas, mustahkamlashga sarflaydi.
+                    Repetitor öquvçining natijalari va zaif nuqtalarini tayyor holda köradi, dars vaqtini qayta tuşuntirişga emas, mustahkamlaşga sarflaydi.
                   </p>
                 </div>
               </div>
@@ -1552,7 +1552,7 @@ const response = await aiClient.models.generateContent({
   "steps": [
     { "type": "concept", "summary": "y = kx + b formulasi burçak koeffitsienti bilan işlaydi" },
     { "type": "visual", "interactive_model": "linear_graph_builder" },
-    { "type": "reinforcement", "check_question": "k musbat bölsa grafik qaysi çoraklardan ötadi?" }
+    { "type": "reinforcement", "çeck_question": "k musbat bölsa grafik qaysi çoraklardan ötadi?" }
   ]
 }`}</pre>
                   </div>

@@ -579,7 +579,7 @@
           "Partner: Your auditors spent three extra weeks checking our licensing appendix—frankly, it felt excessive.",
           "Lead Negotiator (reframing constructively): ___"
         ],
-        "text": "Hamkorning noroziligini keskinlaştirmasdan, auditni ijobiy konnotatsiya bilan tushuntiruvçi javobni tanlang.",
+        "text": "Hamkorning noroziligini keskinlaştirmasdan, auditni ijobiy konnotatsiya bilan tuşuntiruvçi javobni tanlang.",
         "textRu": "Выберите дипломатичный ответ, переводящий упрёк в позитивную коннотацию.",
         "options": [
           "I appreciate the frustration; their thorough scrutiny was meant to safeguard both sides from regulatory surprises.",
@@ -590,11 +590,11 @@
         "correctIndex": 0,
         "mistakeFeedbackByOption": {
           "Our auditors are simply obstinate, so you just have to live with their nitpicking.": {
-            "uz": "«obstinate» va «nitpicking» salbiy konnotatsiyaga ega bölib, jamoangiz obro‘sini tuşiradi.",
+            "uz": "«obstinate» va «nitpicking» salbiy konnotatsiyaga ega bölib, jamoangiz obrösini tuşiradi.",
             "ru": "Слова «obstinate» и «nitpicking» несут негативную коннотацию и подрывают доверие."
           },
           "Would you have signed faster if you had nothing to hide?": {
-            "uz": "Yashirin ayblov muzokarani uzib qöyiş xavfini tuğdiradi.",
+            "uz": "Yaşirin ayblov muzokarani uzib qöyiş xavfini tuğdiradi.",
             "ru": "Скрытое обвинение способно сорвать переговоры."
           },
           "Three weeks is barely anything, so stop complaining about due diligence.": {
@@ -885,7 +885,7 @@
             ],
             "explanation": "Knowing connotation pairs lets C2 speakers praise firmness (\"resolute\") without accusing partners (\"obstinate\").",
             "explanationRu": "Владение парами коннотаций позволяет сохранять такт и точность на переговорах.",
-            "wrongFeedback": "Har bir ijobiy xislatning salbiy bo‘yoqli juftini ma’no böyiça soliştiring.",
+            "wrongFeedback": "Har bir ijobiy xislatning salbiy böyoqli juftini ma’no böyiça soliştiring.",
             "wrongFeedbackRu": "Соотнесите каждое одобрительное слово с его критическим аналогом."
           }
         }
@@ -1283,7 +1283,7 @@
             },
             "explanation": "Replacing \"Due to the fact that\" with \"Because\", \"failed to maintain\" with \"neglected\", and \"at this point in time\" with \"now\" cuts word count in half with sharper clarity.",
             "explanationRu": "Замена громоздких оборотов точными глаголами и «now» сокращает объём вдвое, усиливая ясность.",
-            "wrongFeedback": "Barcha asl faktlarni (signalizatsiya + uzoq keçikiş) saqlab, ortiqça iboralarni olib taşlagan variantni tanlang.",
+            "wrongFeedback": "Barça asl faktlarni (signalizatsiya + uzoq keçikiş) saqlab, ortiqça iboralarni olib taşlagan variantni tanlang.",
             "wrongFeedbackRu": "Выберите лаконичный вариант, сохраняющий все исходные факты."
           }
         },
@@ -1317,12 +1317,12 @@
               },
               {
                 "id": "crit_c2_m2_red",
-                "labelUz": "Kamida bitta qisqartirilgan sifatdosh oboroti (Plagued by / Locked out...) işlatildi",
+                "labelUz": "Kamida bitta qisqartirilgan sifatdoş oboroti (Plagued by / Locked out...) işlatildi",
                 "labelRu": "Использован краткий причастный оборот в начале предложения"
               },
               {
                 "id": "crit_c2_m2_irony",
-                "labelUz": "Yengil kinoya (understatement: «fell rather short») va barcha asosiy faktlar saqlandi",
+                "labelUz": "Yengil kinoya (understatement: «fell rather short») va barça asosiy faktlar saqlandi",
                 "labelRu": "Сохранены исходные факты и тонкое ироничное преуменьшение"
               }
             ],
@@ -1330,7 +1330,7 @@
             "selfAssessmentNoticeRu": "Самооценка (самостоятельная практика): проверьте ответ по критериям; задание не выдаёт официальный сертификат CEFR.",
             "explanation": "Cutting deadwood by half while introducing reduced clauses and dry understatement reflects C2 editorial craft.",
             "explanationRu": "Сокращение объёма вдвое с краткими оборотами и тонкой иронией — признак редакторского мастерства C2.",
-            "wrongFeedback": "Matningiz ixçamligi, qisqartirilgan oborot va barcha faktlar saqlanganini tekşiring.",
+            "wrongFeedback": "Matningiz ixçamligi, qisqartirilgan oborot va barça faktlar saqlanganini tekşiring.",
             "wrongFeedbackRu": "Проверьте лаконичность, наличие краткого оборота и сохранность всех фактов."
           }
         }

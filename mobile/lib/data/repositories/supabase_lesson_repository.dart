@@ -638,13 +638,16 @@ class SupabaseLessonRepository implements ILessonRepository {
         .toList(growable: false);
   }
 
-  static Lesson parseLearnerLesson(Map<String, dynamic> raw) {
-    if (raw['is_locked'] == true) {
+  static Lesson parseLearnerLesson(Map<String, dynamic> inputRaw) {
+    if (inputRaw['is_locked'] == true) {
       throw const FormatException(
         'Dars hali oçilmagan. Avval tayanç mavzularni özlaştiring.',
       );
     }
-    final courseId = _string(raw['course_id']);
+    final courseId = _string(inputRaw['course_id']);
+    final raw = Map<String, dynamic>.from(
+      normalizeUzbekJson(inputRaw, courseId: courseId) as Map,
+    );
     final skillId = _string(raw['skill_id']);
     final rawQuestions = raw['questions'];
     final rawReinforcement = raw['reinforcement_exercise'];

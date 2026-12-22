@@ -58,7 +58,7 @@ class RubricCriterion {
     if (uiLocale == 'ru' && labelRu.trim().isNotEmpty) {
       return labelRu;
     }
-    return labelUz;
+    return updatedUzbekSpelling(labelUz);
   }
 
   Map<String, dynamic> toJson() => {
@@ -95,7 +95,7 @@ class LocalizedFeedback {
   String localized(String uiLocale) {
     if (uiLocale == 'ru' && ru.trim().isNotEmpty) return ru;
     if (uiLocale == 'en' && en != null && en!.trim().isNotEmpty) return en!;
-    return uz.trim().isNotEmpty ? uz : ru;
+    return uz.trim().isNotEmpty ? updatedUzbekSpelling(uz) : ru;
   }
 
   factory LocalizedFeedback.fromJson(Map<String, dynamic> json) =>
@@ -342,7 +342,7 @@ class Question {
       if (ru != null && ru.isNotEmpty) return ru;
     }
     final uz = selfAssessmentNoticeUz?.trim();
-    return (uz != null && uz.isNotEmpty) ? uz : null;
+    return (uz != null && uz.isNotEmpty) ? updatedUzbekSpelling(uz) : null;
   }
 
   Question copyWith({

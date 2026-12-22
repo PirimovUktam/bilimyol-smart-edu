@@ -306,10 +306,10 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                   '🎓 TYS Konuşma (B2–C1): 5-шаговый разбор',
                 ]
               : const [
-                  '☕ Kafeda: «Bir Türk kahvesi lütfen» rol o‘yini',
-                  '🛍️ Do‘konda: narx so‘rash dialogi',
+                  '☕ Kafeda: «Bir Türk kahvesi lütfen» rol öyini',
+                  '🛍️ Dökonda: narx söraş dialogi',
                   '✈️ Aeroport va mehmonxona suhbati',
-                  '🎓 TYS Konuşma (B2–C1): 5 bosqichli tahlil',
+                  '🎓 TYS Konuşma (B2–C1): 5 bosqiçli tahlil',
                 ])
         : s.aiTutorQuickPrompts;
     final keyboardOpen = MediaQuery.viewInsetsOf(context).bottom > 100;

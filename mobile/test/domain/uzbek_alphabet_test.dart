@@ -93,4 +93,26 @@ void main() {
       );
     },
   );
+
+  test(
+    'normalizes nested JSON structures and protects Rasch, Chatbot, Asia/Tashkent, and fixes carons',
+    () {
+      expect(
+        updatedUzbekSpelling('Rasch kalibrlash, Chatbot, Asia/Tashkent va šartli čegara'),
+        'Rasch kalibrlaş, Chatbot, Asia/Tashkent va şartli çegara',
+      );
+      final normalized = normalizeUzbekJson({
+        'title': 'O‘lchash',
+        'titleRu': 'Измерение',
+        'mistakeFeedbackByOption': {
+          'O‘ng tomon': {'uz': 'Noto‘g‘ri yo‘nalish', 'ru': 'Неверное направление'},
+        },
+      }, courseId: 'course_physics_01') as Map<String, dynamic>;
+      expect(normalized['title'], 'Ölçaş');
+      expect(normalized['titleRu'], 'Измерение');
+      final fb = normalized['mistakeFeedbackByOption'] as Map<String, dynamic>;
+      expect((fb['Öng tomon'] as Map)['uz'], 'Notöğri yönaliş');
+      expect((fb['Öng tomon'] as Map)['ru'], 'Неверное направление');
+    },
+  );
 }

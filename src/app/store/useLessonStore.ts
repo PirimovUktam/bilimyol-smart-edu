@@ -633,7 +633,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     } catch (err: any) {
       if (!isCurrent()) return null;
       console.warn('[useLessonStore] generateAILesson error:', err);
-      const errorMessage = err?.message || 'Server javob bermadi yoki cheklovdan oşildi';
+      const errorMessage = err?.message || 'Server javob bermadi yoki çeklovdan oşildi';
       set({
         isLoading: false,
         error: `AI dars yaratişda xatolik yuz berdi: ${errorMessage}. Iltimos, qayta urinib köring.`,
@@ -654,8 +654,8 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       set({
         error:
           currentLesson.courseId === 'course_physics_01'
-            ? 'Keyingi qadamga o‘tishdan oldin virtual tajriba xulosasini tasdiqlang.'
-            : 'Keyingi qadamga o‘tishdan oldin amaliy mashqni bajaring.',
+            ? 'Keyingi qadamga ötişdan oldin virtual tajriba xulosasini tasdiqlang.'
+            : 'Keyingi qadamga ötişdan oldin amaliy maşqni bajaring.',
       });
       return;
     }
@@ -681,8 +681,8 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       set({
         error:
           currentLesson.courseId === 'course_physics_01'
-            ? 'Darsni yakunlashdan oldin virtual laboratoriya tajribasini bajaring va xulosani tasdiqlang.'
-            : 'Darsni yakunlashdan oldin amaliy mashqni bajaring.',
+            ? 'Darsni yakunlaşdan oldin virtual laboratoriya tajribasini bajaring va xulosani tasdiqlang.'
+            : 'Darsni yakunlaşdan oldin amaliy maşqni bajaring.',
       });
       return;
     }
@@ -697,11 +697,11 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       set({
         error:
           isTurkishTysMock(currentLesson)
-            ? 'TYS mock imtihonini yakunlash uchun barcha savollarga javob bering va yozma topshiriqlarda minimal so‘z talabini (125 / 200 so‘z) bajaring.'
+            ? 'TYS mock imtihonini yakunlaş uçun barça savollarga javob bering va yozma topşiriqlarda minimal söz talabini (125 / 200 söz) bajaring.'
             : currentLesson.courseId === 'course_physics_01' ||
               currentLesson.courseId === 'course_computer_literacy_01' ||
               currentLesson.courseId === 'course_turkish_01'
-            ? `Darsni yakunlash uchun sinov savollarining kamida ${requiredScorePct} foiziga to‘g‘ri javob bering.`
+            ? `Darsni yakunlaş uçun sinov savollarining kamida ${requiredScorePct} foiziga töğri javob bering.`
             : 'Darsni yakunlaş uçun barça yaroqli sinov savollariga töğri javob bering. Savol yetişmasa, darsni qayta oçing.',
       });
       return;
@@ -1493,7 +1493,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           const msg =
             err instanceof Error && err.message
               ? err.message
-              : 'Yangi topshiriqni yuklab bo‘lmadi. Qayta urinib ko‘ring.';
+              : 'Yangi topşiriqni yuklab bölmadi. Qayta urinib köring.';
           set({ variantStatus: 'error', variantError: msg });
         }
         throw err;

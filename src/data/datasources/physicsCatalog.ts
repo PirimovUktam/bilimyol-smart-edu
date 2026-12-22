@@ -4,8 +4,8 @@ import type { PhysicsAssessmentTier } from '@/domain/entities/Question';
 import type { Skill } from '@/domain/entities/Skill';
 
 export const PHYSICS_TIER_LABELS: Record<PhysicsAssessmentTier, { uz: string; ru: string }> = {
-  beginner: { uz: 'Beginner · Boshlang‘ich', ru: 'Beginner · Базовый' },
-  intermediate: { uz: 'Intermediate · O‘rta', ru: 'Intermediate · Средний' },
+  beginner: { uz: 'Beginner · Boşlanğiç', ru: 'Beginner · Базовый' },
+  intermediate: { uz: 'Intermediate · Örta', ru: 'Intermediate · Средний' },
   advanced: { uz: 'Advanced · Yuqori', ru: 'Advanced · Продвинутый' },
   national_certificate: { uz: 'Milliy sertifikat', ru: 'Национальный сертификат' },
   aplus_challenge: { uz: 'A+ Challenge', ru: 'A+ Challenge' },
@@ -37,9 +37,9 @@ export const PHYSICS_DOMAIN_LABELS: Record<string, { uz: string; ru: string; sho
     shortRu: 'Электродинамика',
   },
   phys_m05: {
-    uz: '5-modul · Tebranishlar va to‘lqinlar',
+    uz: '5-modul · Tebranişlar va tölqinlar',
     ru: 'Модуль 5 · Колебания и волны',
-    shortUz: 'Tebranish va to‘lqinlar',
+    shortUz: 'Tebraniş va tölqinlar',
     shortRu: 'Колебания и волны',
   },
   phys_m06: {

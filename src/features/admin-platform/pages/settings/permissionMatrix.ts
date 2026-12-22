@@ -46,6 +46,6 @@ export function permissionsForRole(role: AppRole): AdminPermission[] {
 /** Extra notes per role shown under the matrix (teacher scope is per-group, not a global permission). */
 export const ROLE_SCOPE_NOTES: Partial<Record<AppRole, string>> = {
   teacher: 'Global admin ruxsatlari yöq. Faqat öziga biriktirilgan guruhlar va ularning topşiriqlari; '
-    + 'guruh yaratiş, öquvçi qöşiş va topşiriq boşqariş huquqlari har bir ustoz uçun alohida beriladi (teacher_permissions).',
+    + 'guruh yaratiş, öquvçi qöşiş va topşiriq boşqariş huquqlari har bir ustoz uçun alohida beriladi (teaçer_permissions).',
   student: 'Admin paneliga kirmaydi; faqat öz ma’lumotlarini köradi.',
 };

@@ -338,38 +338,38 @@ class DemoAITutorService implements IAITutorService {
 
     if (request.courseId == 'course_turkish_01') {
       return AIExplanationResponse(
-        tutorName: 'Yo‘lchi AI · Turkcha Suhbatdosh',
+        tutorName: 'Yölçi AI · Turkça Suhbatdoş',
         title: isRu
             ? '5-шаговый разбор турецкого выражения'
-            : 'Turk tili 5 bosqichli xato tahlili',
+            : 'Turk tili 5 bosqiçli xato tahlili',
         explanation: isRu
             ? '1) Ваш ответ: «${request.selectedOption}».\n2) Верный вариант: «${request.correctOption}».\n3) Причина: проверьте гармонию гласных (Ünlü Uyumu), падежный аффикс или ложных друзей (Yalancı Eş Değer).\n4) Естественный вариант: «${request.correctOption}».'
-            : '1) Sizning javobingiz: «${request.selectedOption}».\n2) To‘g‘ri turkcha variant: «${request.correctOption}».\n3) Sababi: unlilar uyg‘unligi (Ünlü Uyumu), kelishik qo‘shimchasi yoki o‘zbekcha–turkcha soxta do‘st (Yalancı Eş Değer) qoidasini tekshiring.\n4) Tabiiyroq turkcha ifoda: «${request.correctOption}».',
+            : '1) Sizning javobingiz: «${request.selectedOption}».\n2) Töğri turkça variant: «${request.correctOption}».\n3) Sababi: unlilar uyğunligi (Ünlü Uyumu), kelişik qöşimçasi yoki özbekça–turkça soxta döst (Yalancı Eş Değer) qoidasini tekşiring.\n4) Tabiiyroq turkça ifoda: «${request.correctOption}».',
         remediationStep: isRu
             ? '5) Повторите фразу вслух 2 раза и составьте свой короткий пример по-турецки.'
-            : '5) Qayta mashq: to‘g‘ri turkcha gapni ovoz chiqarib 2 marta ayting va o‘zingizga mos 1 ta gap tuzing.',
+            : '5) Qayta maşq: töğri turkça gapni ovoz çiqarib 2 marta ayting va özingizga mos 1 ta gap tuzing.',
         suggestedAction: isRu
             ? 'Прослушайте аудио в темпе 0.75× и 1.0× в студии речи.'
-            : 'Gapirish studiyasida 0.75× va 1.0× tezlikda shadowing qilib mustahkamlang.',
+            : 'Gapiriş studiyasida 0.75× va 1.0× tezlikda shadowing qilib mustahkamlang.',
         isDeterministicFallback: true,
       );
     }
 
     if (request.courseId == 'course_physics_01') {
       return AIExplanationResponse(
-        tutorName: 'Yo‘lchi AI',
+        tutorName: 'Yölçi AI',
         title: isRu
             ? 'Физический разбор и проверка СИ'
-            : 'Fizik xato tahlili va SI tekshiruvi',
+            : 'Fizik xato tahlili va SI tekşiruvi',
         explanation: isRu
             ? 'Выбранный ответ (${request.selectedOption}) не совпадает с расчётом по физическому закону. Верный результат: ${request.correctOption}.'
-            : 'Siz belgilagan javob (${request.selectedOption}) fizik qonun va SI hisobiga mos kelmadi. To‘g‘ri natija: ${request.correctOption}.',
+            : 'Siz belgilagan javob (${request.selectedOption}) fizik qonun va SI hisobiga mos kelmadi. Töğri natija: ${request.correctOption}.',
         remediationStep: isRu
             ? 'Переведите все величины в основные единицы СИ (м, кг, с, А, К) и проверьте размерность формулы.'
-            : 'Barcha berilgan kattaliklarni asosiy SI birliklariga (m, kg, s, A, K) keltiring va formulaning o‘lchamligini qaytadan tekshiring.',
+            : 'Barça berilgan kattaliklarni asosiy SI birliklariga (m, kg, s, A, K) keltiring va formulaning ölçamligini qaytadan tekşiring.',
         suggestedAction: isRu
             ? 'Измените параметр в виртуальной лаборатории и сравните с графиком.'
-            : 'Virtual laboratoriyada parametrni o‘zgartirib, grafik va jadvaldagi o‘zgarishni solishtiring.',
+            : 'Virtual laboratoriyada parametrni özgartirib, grafik va jadvaldagi özgarişni soliştiring.',
         isDeterministicFallback: true,
       );
     }
@@ -468,9 +468,9 @@ class DemoAITutorService implements IAITutorService {
         difficulty: request.difficulty ?? 'medium',
         title: '$topic — Fizika va Virtual Laboratoriya',
         summary:
-            'Fizik hodisa, SI birliklar tizimi, asosiy qonun formulasi va amaliy masala yechimi.',
+            'Fizik hodisa, SI birliklar tizimi, asosiy qonun formulasi va amaliy masala yeçimi.',
         objective:
-            'Fizik qonun va SI birliklarini masalada xatosiz qo‘llash.',
+            'Fizik qonun va SI birliklarini masalada xatosiz qöllaş.',
         estimatedMinutes: 14,
         steps: const [
           {
@@ -497,7 +497,7 @@ class DemoAITutorService implements IAITutorService {
             'id': 'q_phys_gen_01',
             'courseId': 'course_physics_01',
             'text':
-                'Avtomobil 72 km/soat o‘zgarmas tezlik bilan 10 s harakatlandi. Bosib o‘tilgan yo‘lni SI birligida toping.',
+                'Avtomobil 72 km/soat özgarmas tezlik bilan 10 s harakatlandi. Bosib ötilgan yölni SI birligida toping.',
             'options': ['200 m', '720 m', '20 m', '72 m'],
             'difficulty': 'easy',
           },
@@ -621,11 +621,11 @@ class DemoAITutorService implements IAITutorService {
       if (spoilerRequested) {
         assembled = isRu
             ? 'Я не могу сразу назвать готовый ответ. Давайте разберём вопрос по шагам (шаг за шагом) по теме «$topicTitle» ($cefr): ${scaffoldHints.isNotEmpty ? scaffoldHints.join(' ') : 'обратите внимание на грамматическую структуру и контекст предложения.'}'
-            : 'Töğri javobni töğridan-töğri ayta olmayman, lekin «$topicTitle» ($cefr) böyiça qadam-baqadam yöl körsataman: ${scaffoldHints.isNotEmpty ? scaffoldHints.join(' ') : 'gapning tuzilishi va kontekstiga e’tibor bering.'}';
+            : 'Töğri javobni töğridan-töğri ayta olmayman, lekin «$topicTitle» ($cefr) böyiça qadam-baqadam yöl körsataman: ${scaffoldHints.isNotEmpty ? scaffoldHints.join(' ') : 'gapning tuzilişi va kontekstiga e’tibor bering.'}';
       } else {
         assembled = isRu
             ? 'По теме «$topicTitle» ($cefr): Давайте разберём вопрос по шагам (шаг за шагом). ${scaffoldHints.isNotEmpty ? scaffoldHints.join(' ') : 'Вспомните основное правило и проверьте его на одном примере.'}'
-            : '«$topicTitle» ($cefr) mavzusi böyiça buni qadam-baqadam körib çiqamiz: ${scaffoldHints.isNotEmpty ? scaffoldHints.join(' ') : 'asosiy qoidani eslab, uni sodda misolda tekshirib ko‘ring.'}';
+            : '«$topicTitle» ($cefr) mavzusi böyiça buni qadam-baqadam körib çiqamiz: ${scaffoldHints.isNotEmpty ? scaffoldHints.join(' ') : 'asosiy qoidani eslab, uni sodda misolda tekşirib köring.'}';
       }
 
       if (_containsForbiddenAnswer(assembled, forbidden)) {
@@ -647,12 +647,12 @@ class DemoAITutorService implements IAITutorService {
       final trAnswer = spoilerRequested
           ? (isRu
                 ? 'Я не могу сразу назвать готовый ответ, но разберём правило по теме «$topic» вместе: проверьте последнюю гласную основы (Ünlü Uyumu) и падежный аффикс, затем попробуйте ответить снова.'
-                : 'Tayyor javobni oshkor qila olmayman, lekin «$topic» bo‘yicha birga yechamiz: so‘z o‘zagining oxirgi unlisini (Ünlü Uyumu) va kelishik qo‘shimchasini tekshirib, turkcha javob yozing.')
+                : 'Tayyor javobni oşkor qila olmayman, lekin «$topic» böyiça birga yeçamiz: söz özagining oxirgi unlisini (Ünlü Uyumu) va kelişik qöşimçasini tekşirib, turkça javob yozing.')
           : (isRu
                 ? 'Merhaba! Практикуем тему «$topic»:\n1) Ваша фраза: «${request.message.trim()}»\n2) Ориентир: «Merhaba, Türkçe pratik yapmak istiyorum.»\n3) Подсказка: следите за гармонией гласных (-de/-da, -ler/-lar) и порядком слов (глагол в конце).\n4) Естественный вариант: «Harika! Bugün kafede mi yoksa işte mi konuşalım?»\n5) Ваш ход: ответьте 1–2 фразами по-турецки!'
-                : 'Merhaba! «$topic» mavzusida jonli turkcha suhbatlashamiz:\n1) Sizning gapingiz: «${request.message.trim()}»\n2) To‘g‘ri namuna: «Merhaba, bugün Türkçe pratik yapmak istiyorum.»\n3) Sabab va qoida: unlilar uyg‘unligi (-de/-da, -ler/-lar) va fe’lning gap oxirida kelishiga diqqat qiling.\n4) Tabiiyroq variant: «Harika! Kafede, mağazada veya iş görüşmesinde pratik yapalım mı?»\n5) Qayta mashq: menga 1–2 ta turkcha gap bilan javob yozing!');
+                : 'Merhaba! «$topic» mavzusida jonli turkça suhbatlaşamiz:\n1) Sizning gapingiz: «${request.message.trim()}»\n2) Töğri namuna: «Merhaba, bugün Türkçe pratik yapmak istiyorum.»\n3) Sabab va qoida: unlilar uyğunligi (-de/-da, -ler/-lar) va fe’lning gap oxirida kelişiga diqqat qiling.\n4) Tabiiyroq variant: «Harika! Kafede, mağazada veya iş görüşmesinde pratik yapalım mı?»\n5) Qayta maşq: menga 1–2 ta turkça gap bilan javob yozing!');
       return AskTutorResponse(
-        tutorName: 'Yo‘lchi AI · Turkcha Suhbatdosh',
+        tutorName: 'Yölçi AI · Turkça Suhbatdoş',
         answer: trAnswer,
         isAiGenerated: false,
         isDeterministicFallback: true,
@@ -664,12 +664,12 @@ class DemoAITutorService implements IAITutorService {
       final physAnswer = spoilerRequested
           ? (isRu
                 ? 'Я не могу назвать готовый ответ, но помогу разобрать физическую задачу шаг за шагом по теме «$topic»: 1) переведите все величины в систему СИ (м, кг, с); 2) запишите основной закон и проверьте размерность.'
-                : 'Tayyor javobni oshkor qila olmayman, lekin «$topic» bo‘yicha masalani bosqichma-bosqich birga yechamiz: 1) barcha kattaliklarni SI tizimiga (m, kg, s) o‘tkazing; 2) asosiy fizik qonun formulasini yozib, birliklar o‘lchamligini tekshiring.')
+                : 'Tayyor javobni oşkor qila olmayman, lekin «$topic» böyiça masalani bosqiçma-bosqiç birga yeçamiz: 1) barça kattaliklarni SI tizimiga (m, kg, s) ötkazing; 2) asosiy fizik qonun formulasini yozib, birliklar ölçamligini tekşiring.')
           : (isRu
                 ? 'Отличный вопрос по физике («$topic»)! Давайте разберём явление шаг за шагом: определите данные величины в системе СИ, выберите подходящий физический закон и проверьте предельные случаи в виртуальной лаборатории.'
-                : '«$topic» bo‘yicha ajoyib fizik savol! Keling, hodisani bosqichma-bosqich tahlil qilamiz: avval berilgan kattaliklarni SI birliklariga (m, kg, s) keltiring, mos fizik qonun formulasini tanlang va virtual laboratoriyada parametr o‘zgarishini sinab ko‘ring.');
+                : '«$topic» böyiça ajoyib fizik savol! Keling, hodisani bosqiçma-bosqiç tahlil qilamiz: avval berilgan kattaliklarni SI birliklariga (m, kg, s) keltiring, mos fizik qonun formulasini tanlang va virtual laboratoriyada parametr özgarişini sinab köring.');
       return AskTutorResponse(
-        tutorName: 'Yo‘lchi AI',
+        tutorName: 'Yölçi AI',
         answer: physAnswer,
         isAiGenerated: false,
         isDeterministicFallback: true,

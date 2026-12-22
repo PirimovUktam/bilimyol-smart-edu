@@ -1,13 +1,60 @@
 import { describe, expect, it } from 'vitest';
 import { uz } from '@/core/locales/messages';
-import { updatedCourseText, updatedUzbekSpelling } from '@/core/locales/uzbekAlphabet';
+import { normalizeUzbekData, updatedCourseText, updatedUzbekSpelling } from '@/core/locales/uzbekAlphabet';
 import { isAnswerRevealRequest } from '@/data/datasources/demoAiResponses';
+import { InMemoryLearnerRepository } from '@/data/repositories/InMemoryLearnerRepository';
 import { mapLearnerLesson } from '@/data/repositories/SupabaseLessonRepository';
 import { matchesAcceptedAnswer } from '@/domain/entities/Question';
 
 describe('updated Uzbek alphabet', () => {
-  it('renders authored Uzbek copy in the new alphabet', () => {
+  it('renders authored Uzbek copy in the new alphabet with zero legacy apostrophe/caron leaks', () => {
     expect(uz.admin.description).toBe('Öquv dasturlari, fanlar, darsliklar va test savollari boşqaruvi');
+    const allStrings: string[] = [];
+    const walk = (node: unknown) => {
+      if (typeof node === 'string') { allStrings.push(node); return; }
+      if (node && typeof node === 'object') Object.values(node).forEach(walk);
+    };
+    walk(uz);
+    const leaks = allStrings.filter((s) => /[oOgG][‘ʻ]|BilimYo[‘ʻ']l|[šŠčČ]/.test(s));
+    expect(leaks).toEqual([]);
+  });
+
+  it('normalizes nested structures and dynamic question variants while protecting tech/scientific terms', () => {
+    expect(updatedUzbekSpelling('Rasch kalibrlash, Chatbot, Asia/Tashkent va šartli čegara')).toBe(
+      'Rasch kalibrlaş, Chatbot, Asia/Tashkent va şartli çegara',
+    );
+    const normalized = normalizeUzbekData({
+      title: 'O‘lchash',
+      titleRu: 'Измерение',
+      mistakeFeedbackByOption: {
+        'O‘ng tomon': { uz: 'Noto‘g‘ri yo‘nalish', ru: 'Неверное направление' },
+      },
+    }, 'course_physics_01');
+    expect(normalized.title).toBe('Ölçaş');
+    expect(normalized.titleRu).toBe('Измерение');
+    expect(normalized.mistakeFeedbackByOption['Öng tomon']).toEqual({
+      uz: 'Notöğri yönaliş',
+      ru: 'Неверное направление',
+    });
+  });
+
+  it('normalizes dynamic question variants served by InMemoryLearnerRepository', async () => {
+    const repo = new InMemoryLearnerRepository();
+    await repo.submitAnswerAttempt({
+      lessonId: 'lesson_math_functions_01',
+      questionId: 'q_math_func_01_lesson',
+      selectedIndex: 0,
+      selectedAnswer: '9',
+    });
+    const res = await repo.requestQuestionVariant(
+      'lesson_math_functions_01',
+      'q_math_func_01_lesson',
+      'uz_alpha_check_1',
+      { courseId: 'course_math_01' },
+    );
+    expect(res.status).toBe('issued');
+    if (res.status !== 'issued') return;
+    expect(res.question.text).not.toMatch(/[oOgG][‘ʻ]|[šŠčČ]|\b(bo‘lsa|nechaga|o‘rniga)\b/i);
   });
 
   it('presents existing math content with current spelling and stable answer indices', () => {

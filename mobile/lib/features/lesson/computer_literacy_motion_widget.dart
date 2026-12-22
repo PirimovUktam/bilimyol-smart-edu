@@ -3,12 +3,18 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 
+import '../../core/l10n/uzbek_alphabet.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
 import '../../data/datasources/computer_literacy_motion.g.dart';
 
 final List<Map<String, dynamic>> computerMotionSequences =
-    ((jsonDecode(computerLiteracyMotionJson) as Map)['sequences'] as List)
+    ((normalizeUzbekJson(
+              jsonDecode(computerLiteracyMotionJson) as Map,
+              courseId: 'course_computer_literacy_01',
+            )
+            as Map)['sequences']
+        as List)
         .map((item) => Map<String, dynamic>.from(item as Map))
         .toList(growable: false);
 
@@ -209,7 +215,7 @@ class _MotionSequenceState extends State<_MotionSequence> {
               OutlinedButton.icon(
                 onPressed: _stepIndex == 0 ? null : () => _jump(_stepIndex - 1),
                 icon: const Icon(Icons.chevron_left),
-                label: const Text('Oldingi bosqich'),
+                label: const Text('Oldingi bosqiç'),
               ),
               OutlinedButton.icon(
                 key: ValueKey('${id}_play'),
@@ -217,10 +223,10 @@ class _MotionSequenceState extends State<_MotionSequence> {
                 icon: Icon(_playing ? Icons.pause : Icons.play_arrow),
                 label: Text(
                   reducedMotion
-                      ? 'Qadamlarni qo‘lda ko‘ring'
+                      ? 'Qadamlarni qölda köring'
                       : _playing
-                      ? 'To‘xtatish'
-                      : 'Ijro etish',
+                      ? 'Töxtatiş'
+                      : 'Ijro etiş',
                 ),
               ),
               OutlinedButton.icon(
@@ -229,20 +235,20 @@ class _MotionSequenceState extends State<_MotionSequence> {
                     ? null
                     : () => _jump(_stepIndex + 1),
                 icon: const Icon(Icons.chevron_right),
-                label: const Text('Keyingi bosqich'),
+                label: const Text('Keyingi bosqiç'),
               ),
               OutlinedButton.icon(
                 key: ValueKey('${id}_reset'),
                 onPressed: () => _jump(0),
                 icon: const Icon(Icons.replay),
-                label: const Text('Boshidan'),
+                label: const Text('Boşidan'),
               ),
             ],
           ),
           ExpansionTile(
             tilePadding: EdgeInsets.zero,
             title: Text(
-              'Barcha bosqichlarni o‘qish',
+              'Barça bosqiçlarni öqiş',
               style: AppTypography.ui(fontSize: 13, color: c.brandStrong),
             ),
             children: [

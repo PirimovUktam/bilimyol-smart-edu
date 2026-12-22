@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:math';
 
+import '../../core/l10n/uzbek_alphabet.dart';
 import '../../core/storage/local_storage_service.dart';
 import '../../domain/assessment/tys_scoring.dart';
 import '../../domain/entities/learner_profile.dart';
@@ -896,11 +897,15 @@ class InMemoryLearnerRepository extends ILearnerRepository {
         if (authVariant.usesOptionSelection &&
             authVariant.correctIndex >= 0 &&
             authVariant.correctIndex < authVariant.options.length) {
-          resolvedCorrectOption = authVariant.options[authVariant.correctIndex];
+          resolvedCorrectOption = updatedCourseText(
+            authVariant.options[authVariant.correctIndex],
+            courseId,
+          );
         }
-        resolvedExplanation = effectiveCorrect
+        final rawExp = effectiveCorrect
             ? authVariant.explanation
             : (authVariant.wrongFeedback ?? authVariant.explanation);
+        resolvedExplanation = updatedCourseText(rawExp, courseId);
       }
 
       final record = AnswerAttemptRecord(
@@ -1349,6 +1354,22 @@ class InMemoryLearnerRepository extends ILearnerRepository {
     return null;
   }
 
+  Question _normalizeDemoVariantQuestion(Question q, String courseId) {
+    return q.copyWith(
+      text: updatedCourseText(q.text, courseId),
+      contextSnippet: q.contextSnippet == null
+          ? null
+          : updatedCourseText(q.contextSnippet!, courseId),
+      options: q.options
+          .map((o) => updatedCourseText(o, courseId))
+          .toList(growable: false),
+      wrongFeedback: q.wrongFeedback == null
+          ? null
+          : updatedCourseText(q.wrongFeedback!, courseId),
+      explanation: updatedCourseText(q.explanation, courseId),
+    );
+  }
+
   RequestQuestionVariantResult _toIssuedVariantResult(
     _DemoIssuedVariantRecord rec, {
     bool replayed = false,
@@ -1356,7 +1377,7 @@ class InMemoryLearnerRepository extends ILearnerRepository {
   }) {
     return RequestQuestionVariantResult(
       status: RequestQuestionVariantStatus.issued,
-      question: rec.question,
+      question: _normalizeDemoVariantQuestion(rec.question, rec.courseId),
       variant: VariantIssueMeta(
         issueId: rec.issueId,
         baseQuestionId: rec.baseQuestionId,
@@ -1698,7 +1719,10 @@ class InMemoryLearnerRepository extends ILearnerRepository {
           LessonQuestionVariantState(
             baseQuestionId: baseId,
             state: LessonVariantStateKind.activeVariant,
-            activeVariantQuestion: active.question,
+            activeVariantQuestion: _normalizeDemoVariantQuestion(
+              active.question,
+              active.courseId,
+            ),
             activeVariantMeta: VariantIssueMeta(
               issueId: active.issueId,
               baseQuestionId: active.baseQuestionId,

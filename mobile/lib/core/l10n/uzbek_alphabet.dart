@@ -7,6 +7,10 @@ const _currentLetters = {
   'S': 'Ş',
   'c': 'ç',
   'C': 'Ç',
+  'š': 'ş',
+  'Š': 'Ş',
+  'č': 'ç',
+  'Č': 'Ç',
 };
 
 const _legacyLetters = {
@@ -22,16 +26,16 @@ const _legacyLetters = {
 
 const _protectedWords =
     r'Control\s+Panel|'
-    r'(?:Shift|Share|Sharing|Sheet|Sheets|Shortcut|Shortcuts|Chrome|Search|'
-    r'Screenshot|Screenshots|Shut|Show|Refresh|Archive|Publisher|Phishing|'
-    r'Flash|Flashcard|Flashcards|Spreadsheet|Spreadsheets|Worksheet|Slideshow|'
-    r'Dashboard|Trash|Cache|Checkbox|Checklist|Touchpad|Touchscreen|'
-    r'Troubleshooter|PowerShell|Bash|Bluetooth|Bandwidth|Photoshop|WhatsApp|'
+    r'(?:Shift|Share|Sharing|SharePoint|Sheet|Sheets|Shortcut|Shortcuts|Chrome|Search|'
+    r'Screenshot|Screenshots|Shutdown|Shut|Show|Refresh|Archive|Publisher|Phishing|'
+    r'Flash|Flashcard|Flashcards|Flashlight|Spreadsheet|Spreadsheets|Worksheet|Slideshow|'
+    r'Dashboard|Dash|Trash|Cache|Checkbox|Checklist|Checkout|Touch|Touchpad|Touchscreen|'
+    r'Troubleshooter|PowerShell|Shell|Bash|SSH|Bluetooth|Bandwidth|Photoshop|WhatsApp|ChatGPT|Chatbot|Rasch|Tashkent|'
     r'Slash|Switch|Match|Watch|Launch|Patch|Batch|Hash|Crash|Speech|Sketch|'
     r'Scratch|Check(?:-in|-out)?|Choose|Change|Changes|Channel|Attach|'
     r'Attachment|Schedule|School|Schema|Tech|Machine|Branch|Fetch|Finish|'
-    r'Shadowing|Research|Workshop|Hashtag|Chart|Push|Chat|English|Turkish|'
-    r'Spanish|French|Dutch|Czech|Windows|Microsoft|Macintosh|Ohm|Kirchhoff|'
+    r'Shadowing|Research|Workshop|Hashtag|Chart|Push|Chat|Pitch|Benchmark|Anchor|Rich|Mesh|'
+    r'English|Turkish|Spanish|French|Dutch|Czech|Windows|Microsoft|Macintosh|Ohm|Kirchhoff|'
     r'Archimedes|Wheatstone|Fahrenheit|Schr[öo]dinger|Mach|Bohr|Rutherford|'
     r'kWh|mAh|tashih|nüsha(?:lar[ıi]?)?|'
     r'fesh(?:i|etmek|etme|etti|edilebilir)|transhümanizm)'
@@ -56,6 +60,7 @@ final _legacyPattern = RegExp(
   r'\b(?:'
   '$_protectedWords'
   r')|'
+  r'([šŠčČ])|'
   r"([og])(?:[‘ʻʼ´]|['’\x60](?=\p{L}))|"
   r'([sc])h',
   caseSensitive: false,
@@ -70,7 +75,7 @@ final _currentPattern = RegExp(
 /// email, Windows/Office UI labels, and Turkish proper-noun suffixes.
 String updatedUzbekSpelling(String text) => text.replaceAllMapped(
   _legacyPattern,
-  (match) => _currentLetters[match[1] ?? match[2]] ?? match[0]!,
+  (match) => _currentLetters[match[1] ?? match[2] ?? match[3]] ?? match[0]!,
 );
 
 String legacyUzbekSpelling(String text) => text.replaceAllMapped(
@@ -141,4 +146,115 @@ String updatedCourseText(String text, String courseId) {
         ? updatedUzbekSpelling(word)
         : word;
   });
+}
+
+const Set<String> _skipExactKeys = {
+  'id', 'courseId', 'course_id', 'skillId', 'skill_id', 'lessonId', 'lesson_id',
+  'moduleId', 'module_id', 'unitId', 'unit_id', 'nodeId', 'targetLessonId', 'target_lesson_id',
+  'questionId', 'question_id', 'variantQuestionId', 'baseQuestionId', 'issueId', 'templateId',
+  'skillDomain', 'skill_domain', 'cefrLevel', 'cefr_level', 'physicsTier', 'physics_tier',
+  'difficulty', 'questionType', 'question_type', 'mode', 'evaluationMode', 'evaluation_mode',
+  'type', 'status', 'kind', 'simKind', 'sceneKind', 'iconName', 'icon_name', 'subject',
+  'primaryColor', 'secondaryColor', 'starterLessonId', 'nextLessonId', 'prerequisites',
+  'foundationLessonIds', 'lessons', 'skills', 'formulaLatex', 'formula_latex', 'latex',
+  'functionExpr', 'audioUrl', 'audio_url', 'imageUrl', 'image_url', 'videoUrl', 'video_url',
+  'url', 'src', 'href', 'avatarUrl', 'avatar_url', 'path', 'slug', 'code', 'symbol',
+  'unit', 'units', 'email', 'username', 'role', 'locale', 'language', 'accent', 'speaker',
+  'translationSource', 'translation_source', 'generationModel', 'generation_model',
+  'masteryCheckpoint', 'simulatorId', 'labId', 'sceneId', 'visualType', 'modelId', 'presetId',
+  'audioSimText', 'audio_sim_text', 'audioSimSpeaker', 'audio_sim_speaker',
+  'acceptedAnswers', 'accepted_answers', 'orderedTokens', 'ordered_tokens',
+  'dialogueContext', 'dialogue_context', 'sentenceWithError', 'sentence_with_error',
+  'blankTemplate', 'blank_template', 'sampleResponse', 'sample_response',
+  'turkish', 'turkishText', 'frontTr', 'exampleTr', 'phonetic', 'ipa', 'pronunciation',
+  'english', 'en', 'tr', 'ru', 'word', 'wordTr', 'sentence', 'sentenceTr', 'promptTr',
+  'stem', 'suffix', 'root', 'canonicalAnswer', 'matchKey', 'key', 'sources', 'provenance',
+  'humanReviewStatus', 'aiReviewStatus', 'editorial', 'term', 'trTerm', 'enTerm',
+  'transcript', 'subtitles', 'targetPhrase', 'sampleAudioText', 'pattern', 'example',
+  'left', 'right', 'matchPairs', 'match_pairs',
+};
+
+final RegExp _skipKeySuffixRe = RegExp(
+  r'(?:Ru|_ru|Tr|_tr|En|_en|Id|_id|Ids|_ids|Url|_url|Key|_key|Code|_code|Latex|_latex|Color|_color|Type|_type|Mode|_mode|Status|_status|At|_at|Kind|_kind)$',
+);
+
+bool _shouldSkipUzbekKey(String key, String? courseId) {
+  if (_skipExactKeys.contains(key) || _skipKeySuffixRe.hasMatch(key)) {
+    return true;
+  }
+  if (key == 'front' &&
+      (courseId == 'course_eng_01' || courseId == 'course_turkish_01')) {
+    return true;
+  }
+  return false;
+}
+
+String _normalizeForCourse(String text, String? courseId) =>
+    courseId != null && courseId.isNotEmpty
+        ? updatedCourseText(text, courseId)
+        : updatedUzbekSpelling(text);
+
+/// Recursively normalizes authored Uzbek strings inside decoded JSON maps/lists
+/// into the unified new Uzbek alphabet (ö, ğ, ş, ç) while preserving RU/TR/EN,
+/// IDs, URLs, LaTeX, answer keys, and technical enum values.
+dynamic normalizeUzbekJson(dynamic value, {String? courseId}) {
+  if (value is String) {
+    return _normalizeForCourse(value, courseId);
+  }
+  if (value is List) {
+    return [for (final item in value) normalizeUzbekJson(item, courseId: courseId)];
+  }
+  if (value is Map) {
+    final inferredCourseId =
+        courseId ??
+        (value['courseId'] is String && (value['courseId'] as String).isNotEmpty
+            ? value['courseId'] as String
+            : value['course_id'] is String &&
+                  (value['course_id'] as String).isNotEmpty
+            ? value['course_id'] as String
+            : null);
+
+    final out = <String, dynamic>{};
+    for (final entry in value.entries) {
+      final k = entry.key.toString();
+      final v = entry.value;
+      if (k == 'mistakeFeedbackByOption' || k == 'mistake_feedback_by_option') {
+        if (v is Map) {
+          final fbMap = <String, dynamic>{};
+          for (final fbEntry in v.entries) {
+            final normKey = _normalizeForCourse(
+              fbEntry.key.toString(),
+              inferredCourseId,
+            );
+            final fbVal = fbEntry.value;
+            if (fbVal is Map) {
+              final nextFb = Map<String, dynamic>.from(fbVal);
+              if (nextFb['uz'] is String) {
+                nextFb['uz'] = _normalizeForCourse(
+                  nextFb['uz'] as String,
+                  inferredCourseId,
+                );
+              }
+              fbMap[normKey] = nextFb;
+            } else if (fbVal is String) {
+              fbMap[normKey] = _normalizeForCourse(fbVal, inferredCourseId);
+            } else {
+              fbMap[normKey] = fbVal;
+            }
+          }
+          out[k] = fbMap;
+        } else {
+          out[k] = v;
+        }
+        continue;
+      }
+      if (_shouldSkipUzbekKey(k, inferredCourseId)) {
+        out[k] = v;
+        continue;
+      }
+      out[k] = normalizeUzbekJson(v, courseId: inferredCourseId);
+    }
+    return out;
+  }
+  return value;
 }

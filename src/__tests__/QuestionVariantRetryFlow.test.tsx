@@ -324,7 +324,7 @@ describe('QuestionVariantRetryFlow — Web Demo Runtime (T1, T2, T3, T7, T8, Ant
       </AuthProvider>,
     );
     expect(html).toContain('data-testid="needs-variant-gate"');
-    expect(html).toContain('Yangi variant olish');
+    expect(html).toContain('Yangi variant oliş');
     expect(html).not.toContain('data-option-index="0"');
   });
 });

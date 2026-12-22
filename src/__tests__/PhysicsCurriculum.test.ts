@@ -106,7 +106,7 @@ describe('Physics Education System (0 → Milliy Sertifikat A+)', () => {
       expect(formulaStep).toBeDefined();
       expect(labStep).toBeDefined();
       expect(reinfStep.stepNumber).toBe(10);
-      expect(reinfStep.title).toContain('10. Mustahkamlash mashqlari');
+      expect(reinfStep.title).toContain('10. Mustahkamlaş maşqlari');
       expect(reinfStep.interactiveQuestion?.id).toBe(loaded!.reinforcementExercise.id);
       expect(flashcardStep?.stepNumber).toBe(11);
       expect(interactiveSteps).toHaveLength(6);

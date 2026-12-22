@@ -443,7 +443,7 @@ export const TurkishGrammarVisualizer: React.FC<{
       {/* Interactive Suffix Mini-Check */}
       <div className="space-y-2.5 rounded-xl border border-hairline bg-paper/90 p-3.5">
         <p className="text-xs font-extrabold uppercase tracking-wide text-indigo-700 dark:text-indigo-300">
-          {isRu ? 'Мини-практика сборки' : 'Qöşimça yiğish maşqi'}
+          {isRu ? 'Мини-практика сборки' : 'Qöşimça yiğiş maşqi'}
         </p>
         <p className="text-sm font-bold text-ink">
           {isRu ? lab.challengePromptRu : lab.challengePromptUz}
@@ -543,7 +543,7 @@ export const TurkishEditorialBadge: React.FC<{
         ? (isRu ? 'Одобрено экспертом ✓' : 'Ekspert tasdiqlagan ✓')
         : (isRu
             ? 'AI-проверка ✓ · Ожидает проверки эксперта'
-            : 'AI tekshiruvi ✓ · Ekspert tekshiruvi kutilmoqda')}
+            : 'AI tekşiruvi ✓ · Ekspert tekşiruvi kutilmoqda')}
     </span>
   );
 };
@@ -634,7 +634,7 @@ export const TurkishSpeakingStudio: React.FC<{
       setSpeechError(
         isRu
           ? 'Микрофон недоступен. Потренируйтесь вслух и введите свой вариант ниже.'
-          : 'Mikrofon ulanmadi. Ovoz chiqarib takrorlang va javobingizni pastda yozib tekshiring.',
+          : 'Mikrofon ulanmadi. Ovoz çiqarib takrorlang va javobingizni pastda yozib tekşiring.',
       );
       setIsListening(false);
     };
@@ -660,7 +660,7 @@ export const TurkishSpeakingStudio: React.FC<{
       setSpeechError(
         isRu
           ? 'Не удалось загрузить локальный пакет tr-TR. Вы можете тренироваться текстом или разрешить облачное распознавание браузера на этот сеанс.'
-          : 'Qurilmadagi tr-TR offline paketini yuklab bo‘lmadi. Matn bilan mashq qilishingiz yoki brauzerning bulutli tanishiga shu seans uchun ruxsat berishingiz mumkin.',
+          : 'Qurilmadagi tr-TR offline paketini yuklab bölmadi. Matn bilan maşq qilişingiz yoki brauzerning bulutli tanişiga şu seans uçun ruxsat berişingiz mumkin.',
       );
     }
   };
@@ -736,14 +736,14 @@ export const TurkishSpeakingStudio: React.FC<{
     : null;
 
   const privacyBadgeText = !hasSpeechApi
-    ? (isRu ? 'Ввод текстом · аудио не записывается' : 'Matn mashqi · audio yozib olinmaydi')
+    ? (isRu ? 'Ввод текстом · аудио не записывается' : 'Matn maşqi · audio yozib olinmaydi')
     : onDeviceStatus === 'available'
     ? (isRu
         ? 'Распознавание на устройстве — аудио не покидает устройство'
-        : 'Qurilmada aniqlanadi — audio qurilmadan chiqmaydi')
+        : 'Qurilmada aniqlanadi — audio qurilmadan çiqmaydi')
     : (isRu
-        ? 'Облачное STT браузера только с согласия · BilimYo‘l не хранит аудио'
-        : 'Faqat rozilik bilan brauzer STT · BilimYo‘l audio saqlamaydi');
+        ? 'Облачное STT браузера только с согласия · BilimYöl не хранит аудио'
+        : 'Faqat rozilik bilan brauzer STT · BilimYöl audio saqlamaydi');
 
   return (
     <section
@@ -766,7 +766,7 @@ export const TurkishSpeakingStudio: React.FC<{
       {/* Shadowing Target Card */}
       <div className="rounded-xl border border-hairline bg-paper p-4">
         <p className="text-xs font-bold uppercase tracking-wide text-slatefine">
-          {isRu ? '1. Послушайте и повторите вслух (Shadowing)' : '1. Eshiting va ovoz chiqarib takrorlang (Shadowing)'}
+          {isRu ? '1. Послушайте и повторите вслух (Shadowing)' : '1. Eşiting va ovoz çiqarib takrorlang (Shadowing)'}
         </p>
         <p className="mt-1.5 text-lg font-extrabold text-ink sm:text-xl">{activity.targetPhrase}</p>
         <p className="mt-1 font-mono text-xs text-rose-700 dark:text-rose-300">{activity.pronunciationGuide}</p>
@@ -797,7 +797,7 @@ export const TurkishSpeakingStudio: React.FC<{
       {/* Role-play Turn */}
       <div className="space-y-3 rounded-xl border border-hairline bg-paper p-4">
         <p className="text-xs font-bold uppercase tracking-wide text-slatefine">
-          {isRu ? '2. Ответьте собеседнику по-турецки' : '2. Suhbatdoshga turkcha javob bering'}
+          {isRu ? '2. Ответьте собеседнику по-турецки' : '2. Suhbatdoşga turkça javob bering'}
         </p>
         <div className="rounded-xl border border-sky-500/25 bg-sky-500/8 px-3.5 py-2.5">
           <p className="text-sm font-extrabold text-ink">“{activity.roleplayPromptTr}”</p>
@@ -816,8 +816,8 @@ export const TurkishSpeakingStudio: React.FC<{
                 leftIcon={isListening ? <Square className="size-3.5" /> : <Mic className="size-4" />}
               >
                 {isListening
-                  ? (isRu ? 'Остановить запись' : 'Tinglashni to‘xtatish')
-                  : (isRu ? 'Говорить по-турецки (tr-TR)' : 'Turkcha gapirish (tr-TR)')}
+                  ? (isRu ? 'Остановить запись' : 'Tinglaşni töxtatiş')
+                  : (isRu ? 'Говорить по-турецки (tr-TR)' : 'Turkça gapiriş (tr-TR)')}
               </Button>
               {onDeviceStatus === 'downloadable' && (
                 <Button
@@ -829,7 +829,7 @@ export const TurkishSpeakingStudio: React.FC<{
                 >
                   {isInstallingLocal
                     ? (isRu ? 'Загрузка пакета tr-TR…' : 'Offline paket yuklanmoqda…')
-                    : (isRu ? 'Скачать турецкий offline-пакет' : 'Turkcha offline modelni yuklab olish')}
+                    : (isRu ? 'Скачать турецкий offline-пакет' : 'Turkça offline modelni yuklab oliş')}
                 </Button>
               )}
             </>
@@ -841,7 +841,7 @@ export const TurkishSpeakingStudio: React.FC<{
               <MicOff className="size-3.5 shrink-0" aria-hidden="true" />
               {isRu
                 ? 'В вашем браузере нет распознавания речи — повторяйте вслух и проверяйте ответом в тексте'
-                : 'Brauzeringizda nutqni aniqlash yo‘q — ovoz chiqarib takrorlang va matn bilan tekshiring'}
+                : 'Brauzeringizda nutqni aniqlaş yöq — ovoz çiqarib takrorlang va matn bilan tekşiring'}
             </span>
           )}
           <Button variant="ghost" size="sm" onClick={() => setShowModels((v) => !v)}>
@@ -855,7 +855,7 @@ export const TurkishSpeakingStudio: React.FC<{
         {showRemoteConsentPrompt && (
           <div
             role="region"
-            aria-label={isRu ? 'Согласие на распознавание речи' : 'Nutqni aniqlash roziligi'}
+            aria-label={isRu ? 'Согласие на распознавание речи' : 'Nutqni aniqlaş roziligi'}
             data-testid="remote-speech-consent-panel"
             className="space-y-3 rounded-xl border border-amber-500/40 bg-amber-500/10 p-3.5 text-xs"
           >
@@ -865,12 +865,12 @@ export const TurkishSpeakingStudio: React.FC<{
                 <p className="font-extrabold text-ink">
                   {isRu
                     ? 'Внешняя обработка голоса браузером'
-                    : 'Brauzerning tashqi nutq xizmati haqida ogohlantirish'}
+                    : 'Brauzerning taşqi nutq xizmati haqida ogohlantiriş'}
                 </p>
                 <p className="leading-relaxed text-graphite">
                   {isRu
-                    ? 'Локальное распознавание tr-TR в этом браузере недоступно. Для преобразования речи в текст ваш браузер может отправить аудиопоток в облачный сервис своего разработчика (Google / Microsoft / Apple). BilimYo‘l не получает, не записывает и не хранит ваши аудиозаписи.'
-                    : 'Ushbu brauzerda tr-TR uchun qurilma ichidagi (on-device) aniqlash mavjud emas. Nutqni matnga aylantirish uchun brauzer ovoz oqimini o‘z provayderi bulutiga (Google / Microsoft / Apple) yuborishi mumkin. BilimYo‘l audio yozuvlaringizni qabul qilmaydi va serverda saqlamaydi.'}
+                    ? 'Локальное распознавание tr-TR в этом браузере недоступно. Для преобразования речи в текст ваш браузер может отправить аудиопоток в облачный сервис своего разработчика (Google / Microsoft / Apple). BilimYöl не получает, не записывает и не хранит ваши аудиозаписи.'
+                    : 'Uşbu brauzerda tr-TR uçun qurilma içidagi (on-device) aniqlaş mavjud emas. Nutqni matnga aylantiriş uçun brauzer ovoz oqimini öz provayderi bulutiga (Google / Microsoft / Apple) yuborişi mumkin. BilimYöl audio yozuvlaringizni qabul qilmaydi va serverda saqlamaydi.'}
                 </p>
               </div>
             </div>
@@ -879,7 +879,7 @@ export const TurkishSpeakingStudio: React.FC<{
                 {isRu ? 'Согласен (только на этот сеанс)' : 'Roziman (faqat shu seans)'}
               </Button>
               <Button variant="outline" size="sm" onClick={handleDeclineRemoteConsent}>
-                {isRu ? 'Нет, потренируюсь текстом' : 'Yo‘q, matn bilan mashq qilaman'}
+                {isRu ? 'Нет, потренируюсь текстом' : 'Yöq, matn bilan maşq qilaman'}
               </Button>
             </div>
           </div>
@@ -892,8 +892,8 @@ export const TurkishSpeakingStudio: React.FC<{
             setRecognizedText('');
             setTypedPractice(e.target.value);
           }}
-          placeholder={isRu ? 'Или напишите вашу реплику по-турецки…' : 'Yoki turkcha javobingizni yozib tekshiring…'}
-          aria-label={isRu ? 'Ваша реплика по-турецки' : 'Turkcha javobingiz'}
+          placeholder={isRu ? 'Или напишите вашу реплику по-турецки…' : 'Yoki turkça javobingizni yozib tekşiring…'}
+          aria-label={isRu ? 'Ваша реплика по-турецки' : 'Turkça javobingiz'}
           className="form-input w-full px-3.5 py-2 text-sm"
         />
 
@@ -905,14 +905,14 @@ export const TurkishSpeakingStudio: React.FC<{
               {recognizedText
                 ? (isRu
                     ? `Совпадение ключевых слов в распознанном тексте: ${intelligibility.score}% — это не оценка произношения`
-                    : `Tanilgan matndagi kalit so‘zlar mosligi: ${intelligibility.score}% — bu talaffuz bahosi emas`)
+                    : `Tanilgan matndagi kalit sözlar mosligi: ${intelligibility.score}% — bu talaffuz bahosi emas`)
                 : (isRu
                     ? `Совпадение ключевых слов в тексте: ${intelligibility.score}% — это не оценка произношения`
-                    : `Yozilgan matndagi kalit so‘zlar mosligi: ${intelligibility.score}% — bu talaffuz bahosi emas`)}
+                    : `Yozilgan matndagi kalit sözlar mosligi: ${intelligibility.score}% — bu talaffuz bahosi emas`)}
             </p>
             {intelligibility.missingWords.length > 0 && (
               <p className="mt-1 text-slatefine">
-                {isRu ? 'Попробуйте также включить:' : 'Yana qo‘shib ayting:'}{' '}
+                {isRu ? 'Попробуйте также включить:' : 'Yana qöşib ayting:'}{' '}
                 <strong className="text-ink">{intelligibility.missingWords.slice(0, 4).join(', ')}</strong>
               </p>
             )}
@@ -921,7 +921,7 @@ export const TurkishSpeakingStudio: React.FC<{
 
         {showModels && activity.modelReplies.length > 0 && (
           <div className="space-y-1.5 rounded-xl border border-hairline bg-canvas/70 p-3 text-xs">
-            <p className="font-extrabold text-ink">{isRu ? 'Естественные варианты ответа:' : 'Tabiiy turkcha javob variantlari:'}</p>
+            <p className="font-extrabold text-ink">{isRu ? 'Естественные варианты ответа:' : 'Tabiiy turkça javob variantlari:'}</p>
             {activity.modelReplies.map((reply, idx) => (
               <p key={idx} className="font-semibold text-indigo-700 dark:text-indigo-300">• {reply}</p>
             ))}
@@ -970,10 +970,10 @@ export const TurkishLevelExitSummary: React.FC<{
         {passed
           ? (isRu
               ? `Порог ≥ 80% выполнен — этап CEFR ${cefrLevel} пройден!`
-              : `≥ 80% talabi bajarildi — CEFR ${cefrLevel} bosqichi yakunlandi!`)
+              : `≥ 80% talabi bajarildi — CEFR ${cefrLevel} bosqiçi yakunlandi!`)
           : (isRu
               ? `Для завершения этапа CEFR ${cefrLevel} необходимо набрать не менее 80%.`
-              : `CEFR ${cefrLevel} bosqichini yakunlash uchun kamida 80% natija talab qilinadi.`)}
+              : `CEFR ${cefrLevel} bosqiçini yakunlaş uçun kamida 80% natija talab qilinadi.`)}
       </p>
       {domainStats.length > 0 && (
         <div className="grid gap-2 sm:grid-cols-2">
@@ -989,8 +989,8 @@ export const TurkishLevelExitSummary: React.FC<{
       )}
       <p className="text-[11px] leading-relaxed text-slatefine">
         {isRu
-          ? 'Это внутренняя проверка этапа BilimYo‘l (не оценка сертификата TYS).'
-          : 'Bu BilimYo‘l ichki bosqich tekshiruvi bo‘lib, TYS sertifikat darajasini anglatmaydi.'}
+          ? 'Это внутренняя проверка этапа BilimYöl (не оценка сертификата TYS).'
+          : 'Bu BilimYöl içki bosqiç tekşiruvi bölib, TYS sertifikat darajasini anglatmaydi.'}
       </p>
     </section>
   );
@@ -1030,18 +1030,18 @@ export const TurkishTysReadinessCard: React.FC<{
     result.band === 'C1'
       ? (isRu
           ? `Ориентировочный уровень TYS C1 (${totalStr}/100 · все 4 минимальных порога выполнены)`
-          : `TYS C1 taxminiy daraja (${totalStr}/100 · barcha 4 bo‘lim minimumi bajarildi)`)
+          : `TYS C1 taxminiy daraja (${totalStr}/100 · barça 4 bölim minimumi bajarildi)`)
       : result.band === 'B2'
       ? (isRu
           ? `Ориентировочный уровень TYS B2 (${totalStr}/100 · все 4 минимальных порога выполнены)`
-          : `TYS B2 taxminiy daraja (${totalStr}/100 · barcha 4 bo‘lim minimumi bajarildi)`)
+          : `TYS B2 taxminiy daraja (${totalStr}/100 · barça 4 bölim minimumi bajarildi)`)
       : result.band === 'below_minimum'
       ? (isRu
           ? `Уровень TYS не присваивается: не выполнен минимальный порог (${result.failedMinimums.join(', ')}), независимо от суммы ${totalStr}/100.`
-          : `TYS darajasi berilmaydi: umumiy ${totalStr}/100 ballga qaramasdan minimal bo‘lim chegarasi bajarilmadi (${result.failedMinimums.join(', ')}).`)
+          : `TYS darajasi berilmaydi: umumiy ${totalStr}/100 ballga qaramasdan minimal bölim çegarasi bajarilmadi (${result.failedMinimums.join(', ')}).`)
       : (isRu
           ? `Ниже порога TYS B2 (${totalStr}/100 < 46) — укрепите слабые навыки.`
-          : `TYS B2 chegarasidan past (${totalStr}/100 < 46) — zaif ko‘nikmalarni mustahkamlang.`);
+          : `TYS B2 çegarasidan past (${totalStr}/100 < 46) — zaif könikmalarni mustahkamlang.`);
 
   return (
     <section
@@ -1088,7 +1088,7 @@ export const TurkishTysReadinessCard: React.FC<{
                 </p>
                 <p className={`text-[11px] font-semibold ${failed ? 'text-rose-700 dark:text-rose-300' : 'text-slatefine'}`}>
                   {isRu ? `мин. ${row.min}` : `min ${row.min}`}
-                  {row.selfAssessed ? (isRu ? ' · самооценка' : ' · o‘zini baholash') : ''}
+                  {row.selfAssessed ? (isRu ? ' · самооценка' : ' · özini baholaş') : ''}
                 </p>
               </div>
               <span className={`font-mono text-xs font-black ${failed ? 'text-rose-700 dark:text-rose-300' : 'text-ink'}`}>
@@ -1102,7 +1102,7 @@ export const TurkishTysReadinessCard: React.FC<{
       <p className="text-[11px] leading-relaxed text-slatefine">
         {isRu
           ? 'Оценочный результат по линейной шкале (не официальная калибровка MTT/Rasch); Yazma и Konuşma рассчитаны на основе самооценки. Не заменяет официальный сертификат Türkçe Yeterlik Sınavı (Yunus Emre Enstitüsü, 2026-11-23).'
-          : 'Taxminiy chiziqli shkala (rasmiy MTT/Rasch kalibrlash emas); Yazma va Konuşma o‘zini baholash asosida hisoblangan. Yunus Emre Enstitüsü rasmiy TYS sertifikatini almashtirmaydi (2026-11-23 yo‘riqnoma chegaralari asosida).'}
+          : 'Taxminiy çiziqli şkala (rasmiy MTT/Rasch kalibrlaş emas); Yazma va Konuşma özini baholaş asosida hisoblangan. Yunus Emre Enstitüsü rasmiy TYS sertifikatini almaştirmaydi (2026-11-23 yöriqnoma çegaralari asosida).'}
       </p>
     </section>
   );
@@ -1156,7 +1156,7 @@ export const TurkishVocabBankPanel: React.FC<{
   const groupedByTopic = useMemo(() => {
     const map = new Map<string, typeof filteredItems>();
     for (const item of filteredItems) {
-      const key = item.topic || (isRu ? 'Основная лексика' : 'Asosiy lug‘at');
+      const key = item.topic || (isRu ? 'Основная лексика' : 'Asosiy luğat');
       const list = map.get(key) ?? [];
       list.push(item);
       map.set(key, list);
@@ -1180,7 +1180,7 @@ export const TurkishVocabBankPanel: React.FC<{
         setAudioError(
           isRu
             ? 'Не удалось воспроизвести аудио списка слов.'
-            : 'Lug‘at ro‘yxati audiosini ijro etib bo‘lmadi.',
+            : 'Luğat röyxati audiosini ijro etib bölmadi.',
         );
       };
       audioRef.current = el;
@@ -1192,14 +1192,14 @@ export const TurkishVocabBankPanel: React.FC<{
       setAudioError(
         isRu
           ? 'Не удалось воспроизвести аудио списка слов.'
-          : 'Lug‘at ro‘yxati audiosini ijro etib bo‘lmadi.',
+          : 'Luğat röyxati audiosini ijro etib bölmadi.',
       );
     });
   };
 
   return (
     <section
-      aria-label={isRu ? 'Словарный банк урока' : 'Dars lug‘at banki'}
+      aria-label={isRu ? 'Словарный банк урока' : 'Dars luğat banki'}
       data-testid="turkish-vocab-bank"
       className="space-y-4 rounded-2xl border border-amber-500/30 bg-gradient-to-br from-amber-500/[0.06] via-paper to-indigo-500/[0.04] p-4 shadow-[var(--surface-shadow)] sm:p-5"
     >
@@ -1207,7 +1207,7 @@ export const TurkishVocabBankPanel: React.FC<{
         <div className="flex flex-wrap items-center gap-2">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-500/15 px-3 py-1 text-xs font-extrabold text-amber-700 dark:text-amber-300">
             <Sparkles className="size-3.5" aria-hidden="true" />
-            {isRu ? 'Словарный банк' : 'Lug‘at banki'}
+            {isRu ? 'Словарный банк' : 'Luğat banki'}
           </span>
           <span
             data-testid="turkish-vocab-count"
@@ -1231,8 +1231,8 @@ export const TurkishVocabBankPanel: React.FC<{
             }
           >
             {playingAudio
-              ? (isRu ? 'Остановить аудио' : 'Audioni to‘xtatish')
-              : (isRu ? 'Прослушать все слова' : 'Barcha so‘zlarni tinglash')}
+              ? (isRu ? 'Остановить аудио' : 'Audioni töxtatiş')
+              : (isRu ? 'Прослушать все слова' : 'Barça sözlarni tinglaş')}
           </Button>
         )}
       </div>
@@ -1253,7 +1253,7 @@ export const TurkishVocabBankPanel: React.FC<{
           placeholder={
             isRu
               ? 'Поиск по турецкому слову, переводу или теме…'
-              : 'Turkcha so‘z, tarjima yoki mavzu bo‘yicha qidirish…'
+              : 'Turkça söz, tarjima yoki mavzu böyiça qidiriş…'
           }
           className="w-full rounded-xl border border-hairline bg-paper py-2.5 pl-9 pr-3 text-sm text-ink placeholder:text-slatefine focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20"
         />
@@ -1261,7 +1261,7 @@ export const TurkishVocabBankPanel: React.FC<{
 
       {groupedByTopic.length === 0 ? (
         <p className="rounded-xl border border-hairline bg-paper p-4 text-center text-xs font-semibold text-slatefine">
-          {isRu ? 'Подходящие слова не найдены.' : 'Mos so‘zlar topilmadi.'}
+          {isRu ? 'Подходящие слова не найдены.' : 'Mos sözlar topilmadi.'}
         </p>
       ) : (
         <div className="space-y-4">

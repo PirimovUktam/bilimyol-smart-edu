@@ -6,6 +6,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import 'i_ai_tutor_service.dart';
 import 'demo_ai_tutor_service.dart';
 import '../../core/config/supabase_config.dart';
+import '../../core/l10n/uzbek_alphabet.dart';
 
 /// Raised when the AI edge function is reachable but refuses or fails the chat
 /// request. Chat has no deterministic fallback content, so the UI must surface
@@ -140,18 +141,28 @@ class SupabaseAITutorService implements IAITutorService {
 
       final data = res.data;
       if (data != null && data is Map<String, dynamic>) {
+        String norm(String val) =>
+            isRu ? val : updatedCourseText(val, request.courseId);
         return AIExplanationResponse(
-          tutorName: data['tutorName'] ?? 'Yölçi AI',
-          title: data['title'] ?? 'Xatoni tahlil qiliş',
-          explanation:
-              data['explanation'] ??
-              'Siz tanlagan javob (${request.selectedOption}) töğri emas.',
-          remediationStep:
-              data['remediationStep'] ??
-              'Mavzuni qadamma-qadam takrorlaş tavsiya etiladi.',
-          suggestedAction:
-              data['suggestedAction'] ??
-              'Keling, uşbu mavzuni qisqa maşq bilan mustahkamlaymiz.',
+          tutorName: isRu
+              ? (data['tutorName'] ?? 'Yölçi AI')
+              : updatedUzbekSpelling((data['tutorName'] ?? 'Yölçi AI').toString()),
+          title: norm((data['title'] ?? 'Xatoni tahlil qiliş').toString()),
+          explanation: norm(
+            (data['explanation'] ??
+                    'Siz tanlagan javob (${request.selectedOption}) töğri emas.')
+                .toString(),
+          ),
+          remediationStep: norm(
+            (data['remediationStep'] ??
+                    'Mavzuni qadamma-qadam takrorlaş tavsiya etiladi.')
+                .toString(),
+          ),
+          suggestedAction: norm(
+            (data['suggestedAction'] ??
+                    'Keling, uşbu mavzuni qisqa maşq bilan mustahkamlaymiz.')
+                .toString(),
+          ),
           isDeterministicFallback: data['isDeterministicFallback'] == true,
         );
       }
@@ -210,21 +221,25 @@ class SupabaseAITutorService implements IAITutorService {
       if (data != null &&
           data is Map<String, dynamic> &&
           data['title'] != null) {
+        final courseId = (data['courseId'] ?? request.courseId).toString();
+        final normData = Map<String, dynamic>.from(
+          normalizeUzbekJson(data, courseId: courseId) as Map,
+        );
         return GeneratedLessonResponse(
-          lessonId: data['lessonId'] ?? 'lesson_gen_${request.skillId}',
-          courseId: data['courseId'] ?? request.courseId,
-          skillId: data['skillId'] ?? request.skillId,
-          topic: data['topic'] ?? (request.topic ?? request.skillId),
-          level: data['level'] ?? (request.level ?? 'intermediate'),
-          difficulty: data['difficulty'] ?? (request.difficulty ?? 'medium'),
-          title: data['title'] ?? 'Interaktiv dars',
-          summary: data['summary'] ?? '',
-          objective: data['objective'] ?? '',
-          estimatedMinutes: data['estimatedMinutes'] ?? 15,
-          steps: data['steps'] is List ? data['steps'] : const [],
-          questions: data['questions'] is List ? data['questions'] : const [],
-          isAiGenerated: data['isAiGenerated'] == true,
-          model: data['model'] ?? 'gemini-3.6-flash',
+          lessonId: normData['lessonId'] ?? 'lesson_gen_${request.skillId}',
+          courseId: courseId,
+          skillId: normData['skillId'] ?? request.skillId,
+          topic: normData['topic'] ?? (request.topic ?? request.skillId),
+          level: normData['level'] ?? (request.level ?? 'intermediate'),
+          difficulty: normData['difficulty'] ?? (request.difficulty ?? 'medium'),
+          title: normData['title'] ?? 'Interaktiv dars',
+          summary: normData['summary'] ?? '',
+          objective: normData['objective'] ?? '',
+          estimatedMinutes: normData['estimatedMinutes'] ?? 15,
+          steps: normData['steps'] is List ? normData['steps'] : const [],
+          questions: normData['questions'] is List ? normData['questions'] : const [],
+          isAiGenerated: normData['isAiGenerated'] == true,
+          model: normData['model'] ?? 'gemini-3.6-flash',
         );
       }
 
@@ -299,9 +314,18 @@ class SupabaseAITutorService implements IAITutorService {
           data['isDeterministicFallback'] != true &&
           data['answer'] is String &&
           (data['answer'] as String).trim().isNotEmpty) {
+        final rawAns = data['answer'] as String;
+        final cid = request.courseId;
+        final ans = isRu
+            ? rawAns
+            : (cid != null && cid.isNotEmpty
+                  ? updatedCourseText(rawAns, cid)
+                  : updatedUzbekSpelling(rawAns));
         return AskTutorResponse(
-          tutorName: data['tutorName'] ?? 'Yölçi AI',
-          answer: data['answer'] as String,
+          tutorName: isRu
+              ? (data['tutorName'] ?? 'Yölçi AI')
+              : updatedUzbekSpelling((data['tutorName'] ?? 'Yölçi AI').toString()),
+          answer: ans,
           isAiGenerated: data['isAiGenerated'] == true,
           isDeterministicFallback: data['isDeterministicFallback'] == true,
         );

@@ -181,7 +181,7 @@ export const ru: Translated<typeof uz> = {
   },
   dashboard: {
     game: "Полёт знаний",
-    gameEyebrow: "Обучающая мини-игра BilimYo‘l",
+    gameEyebrow: "Обучающая мини-игра BilimYöl",
     gameDescription: "Управляйте ракетой и узнайте три факта о звёздах, планетах и астероидах.",
     gameDiscoveries: "3 станции · 3 открытия",
     gameStart: "Начать полёт",

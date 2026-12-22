@@ -40,39 +40,39 @@ import { drawRunnerScene } from "./gameScene";
 import { getRunnerFrameSounds, getRunnerResultSounds, isRunnerSoundEnabled, playRunnerSound, setRunnerSoundEnabled, suspendRunnerAudio } from "./gameAudio";
 
 const SECTOR_NAMES = [
-  { uz: "Yorug‘lik bekati", ru: "Станция света" },
-  { uz: "Sayyoralar yo‘li", ru: "Путь планет" },
+  { uz: "Yoruğlik bekati", ru: "Станция света" },
+  { uz: "Sayyoralar yöli", ru: "Путь планет" },
   { uz: "Kashfiyotlar kamari", ru: "Пояс открытий" },
 ] as const;
 
 const SECTOR_HINTS = [
-  { uz: "Yorug‘lik kristalini tuting — yulduzlar o‘zidan nur taratadi", ru: "Поймайте кристалл света — звёзды излучают его сами" },
+  { uz: "Yoruğlik kristalini tuting — yulduzlar özidan nur taratadi", ru: "Поймайте кристалл света — звёзды излучают его сами" },
   { uz: "Sayyora belgisini toping — u yulduz nurini qaytaradi", ru: "Найдите планету — она отражает свет звезды" },
-  { uz: "Asteroid ustidan sakrang — u kichik toshli osmon jismi", ru: "Перепрыгните астероид — это небольшое каменное тело" },
+  { uz: "Asteroid ustidan sakrang — u kiçik toşli osmon jismi", ru: "Перепрыгните астероид — это небольшое каменное тело" },
 ] as const;
 
 const DISCOVERIES = [
   {
     icon: Sun,
-    uz: { title: "Yulduzlar o‘zidan nur chiqaradi", fact: "Yulduzlar, jumladan Quyosh, o‘zidan yorug‘lik va issiqlik chiqaradi." },
+    uz: { title: "Yulduzlar özidan nur çiqaradi", fact: "Yulduzlar, jumladan Quyoş, özidan yoruğlik va issiqlik çiqaradi." },
     ru: { title: "Звёзды светят сами", fact: "Звёзды, в том числе Солнце, сами излучают свет и тепло." },
   },
   {
     icon: Orbit,
-    uz: { title: "Sayyoralar yulduz nurini qaytaradi", fact: "Sayyoralar yulduzlar kabi ko‘rinadigan yorug‘lik chiqarmaydi; biz ularni ko‘pincha yulduz nurini qaytargani uchun ko‘ramiz." },
+    uz: { title: "Sayyoralar yulduz nurini qaytaradi", fact: "Sayyoralar yulduzlar kabi körinadigan yoruğlik çiqarmaydi; biz ularni köpinça yulduz nurini qaytargani uçun köramiz." },
     ru: { title: "Планеты отражают свет звезды", fact: "Планеты не излучают видимый свет, как звёзды; чаще всего мы видим их благодаря отражённому звёздному свету." },
   },
   {
     icon: CircleDot,
-    uz: { title: "Asteroidlar — tosh jismlar", fact: "Asteroidlar — Quyosh atrofida aylanadigan kichik tosh va metall jismlar." },
+    uz: { title: "Asteroidlar — tosh jismlar", fact: "Asteroidlar — Quyoş atrofida aylanadigan kiçik toş va metall jismlar." },
     ru: { title: "Астероиды — каменные тела", fact: "Астероиды — небольшие каменные и металлические тела, которые вращаются вокруг Солнца." },
   },
 ] as const;
 
 const DISCOVERY_HINTS = [
-  { uz: "Birinchi bekatda yorug‘lik kristalini tuting.", ru: "Поймайте кристалл света на первой станции." },
-  { uz: "Ikkinchi bekatda sayyora bilan uchrashing.", ru: "Встретьте планету на второй станции." },
-  { uz: "Uchinchi bekatda asteroid ustidan sakrang.", ru: "Перепрыгните астероид на третьей станции." },
+  { uz: "Birinçi bekatda yoruğlik kristalini tuting.", ru: "Поймайте кристалл света на первой станции." },
+  { uz: "Ikkinçi bekatda sayyora bilan uçraşing.", ru: "Встретьте планету на второй станции." },
+  { uz: "Uçinçi bekatda asteroid ustidan sakrang.", ru: "Перепрыгните астероид на третьей станции." },
 ] as const;
 
 const RUNNER_RANK_NAMES = [
@@ -331,29 +331,29 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
   const rank = getRunnerRank(record.totalStars);
   const rankName = RUNNER_RANK_NAMES[rank.level - 1];
   const announcement = (() => {
-    if (game.status === "ready") return t("O‘yin boshlashga tayyor", "Игра готова к запуску");
-    if (game.status === "paused") return t("O‘yin pauzada", "Игра на паузе");
-    if (game.status === "over") return t("O‘yin tugadi. Natijangiz saqlandi.", "Игра окончена. Результат сохранён.");
-    if (game.status === "complete") return t("Uch hududdan o‘tdingiz. O‘yin yakunlandi.", "Вы прошли три сектора. Игра завершена.");
+    if (game.status === "ready") return t("Öyin boşlaşga tayyor", "Игра готова к запуску");
+    if (game.status === "paused") return t("Öyin pauzada", "Игра на паузе");
+    if (game.status === "over") return t("Öyin tugadi. Natijangiz saqlandi.", "Игра окончена. Результат сохранён.");
+    if (game.status === "complete") return t("Uç hududdan ötdingiz. Öyin yakunlandi.", "Вы прошли три сектора. Игра завершена.");
     if (game.event === "discovery" && game.insightIndex !== null) {
       const discovery = DISCOVERIES[game.insightIndex];
       return t("Yangi bilim: " + discovery.uz.title + ": " + discovery.uz.fact, "Новое знание: " + discovery.ru.title + ": " + discovery.ru.fact);
     }
     if (game.event === "star") return t("Yulduz olindi", "Звезда собрана");
     if (game.event === "hit") return t("Asteroid tegdi. Jon kamaydi.", "Астероид задел вас. Жизней стало меньше.");
-    if (game.event === "barrier") return t("To‘siq tegdi. Jon kamaydi.", "Столкновение с барьером. Жизней стало меньше.");
+    if (game.event === "barrier") return t("Tösiq tegdi. Jon kamaydi.", "Столкновение с барьером. Жизней стало меньше.");
     if (game.event === "planet") return t("Sayyora topildi", "Планета найдена");
     if (game.event === "dodge") return t("Asteroid ustidan ajoyib sakradingiz", "Отличный прыжок через астероид");
     if (game.event === "sector") return t("Yangi kosmik hududga kirdingiz", "Вы вошли в новый космический сектор");
-    return t(String(game.lane + 1) + "-yo‘lak", "Полоса " + String(game.lane + 1));
+    return t(String(game.lane + 1) + "-yölak", "Полоса " + String(game.lane + 1));
   })();
 
   const messageForEvent = () => {
     if (game.event === "star") return t("Yulduz olindi · +5", "Звезда собрана · +5");
     if (game.event === "hit") return t("Asteroid tegdi", "Астероид задел вас");
-    if (game.event === "barrier") return t("To‘siq urildi", "Столкновение с барьером");
+    if (game.event === "barrier") return t("Tösiq urildi", "Столкновение с барьером");
     if (game.event === "planet") return t("Sayyora topildi · +120", "Планета найдена · +120");
-    if (game.event === "dodge") return t("Sakrash aniq bo‘ldi · +60", "Точный прыжок · +60");
+    if (game.event === "dodge") return t("Sakraş aniq böldi · +60", "Точный прыжок · +60");
     if (game.event === "discovery" && game.insightIndex !== null) {
       const discovery = DISCOVERIES[game.insightIndex];
       return t(discovery.uz.title, discovery.ru.title);
@@ -379,30 +379,30 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
           className="cosmic-back-link cursor-pointer border-0 bg-transparent"
         >
           <ArrowLeft aria-hidden="true" className="size-4" />
-          {t("BilimYo‘lga qaytish", "Вернуться в BilimYo‘l")}
+          {t("BilimYölga qaytiş", "Вернуться в BilimYöl")}
         </button>
-        <span className="cosmic-brand-mark"><Orbit aria-hidden="true" className="size-4" /> BILIMYO‘L · ZIYO PARVOZI</span>
+        <span className="cosmic-brand-mark"><Orbit aria-hidden="true" className="size-4" /> BILIMYÖL · ZIYO PARVOZI</span>
       </header>
 
       <section className="cosmic-intro">
         <div>
-          <p className="cosmic-eyebrow"><Sparkles aria-hidden="true" className="size-3.5" /> {t("BILIMYO‘L KOSMIK SARGUZASHTI", "КОСМИЧЕСКОЕ ПРИКЛЮЧЕНИЕ BILIMYO‘L")}</p>
+          <p className="cosmic-eyebrow"><Sparkles aria-hidden="true" className="size-3.5" /> {t("BILIMYÖL KOSMIK SARGUZAŞTI", "КОСМИЧЕСКОЕ ПРИКЛЮЧЕНИЕ BILIMYÖL")}</p>
           <h1 id="game-title">{t("Ziyo parvozi", "Полёт знаний")}</h1>
           <p className="cosmic-description">
             {t(
-              "Uch bekatda kosmosni o‘rganing: nur kristalini yig‘ing, sayyora belgisini toping va asteroid ustidan sakrang. Har bir topilma yangi bilim ochadi.",
+              "Uç bekatda kosmosni örganing: nur kristalini yiğing, sayyora belgisini toping va asteroid ustidan sakrang. Har bir topilma yangi bilim oçadi.",
               "Исследуйте космос на трёх станциях: соберите кристалл света, найдите планету и перепрыгните астероид. Каждая находка открывает новое знание.",
             )}
           </p>
         </div>
-        <aside className="cosmic-record" aria-label={t("Shaxsiy rekord", "Личный рекорд")}>
-          <span><Trophy aria-hidden="true" className="size-4" /> {t("ENG YAXSHI NATIJA", "ЛУЧШИЙ РЕЗУЛЬТАТ")}</span>
+        <aside className="cosmic-record" aria-label={t("Şaxsiy rekord", "Личный рекорд")}>
+          <span><Trophy aria-hidden="true" className="size-4" /> {t("ENG YAXŞI NATIJA", "ЛУЧШИЙ РЕЗУЛЬТАТ")}</span>
           <strong>{formatNumber(record.bestScore, language)}</strong>
-          <small>{t("shu qurilmada", "на этом устройстве")}</small>
+          <small>{t("şu qurilmada", "на этом устройстве")}</small>
           <div className="cosmic-rank" aria-label={t("Bilim darajangiz", "Ваш уровень знаний")}>
             <span><Award aria-hidden="true" /> {t("DARAJA " + rank.level + " / 5", "УРОВЕНЬ " + rank.level + " / 5")}</span>
             <strong>{t(rankName.uz, rankName.ru)}</strong>
-            <div className="cosmic-rank-track" role="progressbar" aria-label={t("Keyingi bilim darajasiga o‘sish", "Прогресс до следующего уровня")} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(rank.progressPercent)}>
+            <div className="cosmic-rank-track" role="progressbar" aria-label={t("Keyingi bilim darajasiga ösiş", "Прогресс до следующего уровня")} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(rank.progressPercent)}>
               <span style={{ width: String(rank.progressPercent) + "%" }} />
             </div>
             <small>{rank.nextStars === null
@@ -412,7 +412,7 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
         </aside>
       </section>
 
-      <section className="cosmic-machine" aria-label={t("Ziyo parvozi o‘yini", "Игра «Полёт знаний»")}>
+      <section className="cosmic-machine" aria-label={t("Ziyo parvozi öyini", "Игра «Полёт знаний»")}>
         <div className="cosmic-hud">
           <div className="cosmic-sector-readout">
             <span>{t("HUDUD", "СЕКТОР")}</span>
@@ -427,13 +427,13 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
               <Heart key={index} aria-hidden="true" className={index < game.lives ? "is-alive" : "is-lost"} />
             ))}
           </div>
-          <button type="button" className="cosmic-pause cosmic-sound-toggle" aria-label={soundEnabled ? t("Ovozni o‘chirish", "Выключить звук") : t("Ovozni yoqish", "Включить звук")} aria-pressed={soundEnabled} title={soundEnabled ? t("Ovozni o‘chirish", "Выключить звук") : t("Ovozni yoqish", "Включить звук")} onClick={toggleSound}>
+          <button type="button" className="cosmic-pause cosmic-sound-toggle" aria-label={soundEnabled ? t("Ovozni öçiriş", "Выключить звук") : t("Ovozni yoqish", "Включить звук")} aria-pressed={soundEnabled} title={soundEnabled ? t("Ovozni öçiriş", "Выключить звук") : t("Ovozni yoqish", "Включить звук")} onClick={toggleSound}>
             {soundEnabled ? <Volume2 aria-hidden="true" className="size-4" /> : <VolumeX aria-hidden="true" className="size-4" />}
           </button>
           <button
             type="button"
             className="cosmic-pause"
-            aria-label={game.status === "paused" ? t("O‘yinni davom ettirish", "Продолжить игру") : t("Pauza", "Пауза")}
+            aria-label={game.status === "paused" ? t("Öyinni davom ettiriş", "Продолжить игру") : t("Pauza", "Пауза")}
             onClick={togglePause}
             disabled={game.status !== "running" && game.status !== "paused"}
           >
@@ -445,7 +445,7 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
           className="cosmic-stage"
           ref={stageRef}
           tabIndex={0}
-          aria-label={t("O‘yin maydoni. Yo‘lak uchun chap yoki o‘ng, sakrash uchun yuqoriga yoki Space bosing.", "Игровое поле. Стрелки влево и вправо меняют полосу, вверх или Space — прыжок.")}
+          aria-label={t("Öyin maydoni. Yölak uçun çap yoki öng, sakraş uçun yuqoriga yoki Space bosing.", "Игровое поле. Стрелки влево и вправо меняют полосу, вверх или Space — прыжок.")}
           onKeyDown={onKeyDown}
           onPointerDown={onPointerDown}
           onPointerUp={onPointerUp}
@@ -464,7 +464,7 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
             <aside className="cosmic-discovery-toast" aria-hidden="true">
               <span><BookOpenCheck aria-hidden="true" /></span>
               <div>
-                <small>{t("YANGI BILIM OCHILDI", "ОТКРЫТО НОВОЕ ЗНАНИЕ")}</small>
+                <small>{t("YANGI BILIM OÇILDI", "ОТКРЫТО НОВОЕ ЗНАНИЕ")}</small>
                 <strong>{t(DISCOVERIES[game.insightIndex].uz.title, DISCOVERIES[game.insightIndex].ru.title)}</strong>
                 <p>{t(DISCOVERIES[game.insightIndex].uz.fact, DISCOVERIES[game.insightIndex].ru.fact)}</p>
               </div>
@@ -478,13 +478,13 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
                   <span className="cosmic-orbit-icon"><Orbit aria-hidden="true" className="size-7" /></span>
                   <p className="cosmic-overlay-kicker">{t("3 BEKAT · 3 KASHFIYOT", "3 СТАНЦИИ · 3 ОТКРЫТИЯ")}</p>
                   <h2>{t("Koinot sirlarini ochamizmi?", "Откроем тайны космоса?")}</h2>
-                  <p className="cosmic-overlay-copy">{t("Yo‘lakni chap-o‘ngga suring. Kristallarni tuting, asteroidlarni sakrab o‘ting — harakat bilan bilim oching.", "Меняйте полосу влево и вправо. Ловите кристаллы, перепрыгивайте астероиды и открывайте знания в движении.")}</p>
-                  <div className="cosmic-key-guide" aria-label={t("Boshqaruv", "Управление")}>
-                    <span><kbd>←</kbd><kbd>→</kbd> <small>{t("yo‘lak", "полоса")}</small></span>
+                  <p className="cosmic-overlay-copy">{t("Yölakni çap-öngga suring. Kristallarni tuting, asteroidlarni sakrab öting — harakat bilan bilim oçing.", "Меняйте полосу влево и вправо. Ловите кристаллы, перепрыгивайте астероиды и открывайте знания в движении.")}</p>
+                  <div className="cosmic-key-guide" aria-label={t("Boşqaruv", "Управление")}>
+                    <span><kbd>←</kbd><kbd>→</kbd> <small>{t("yölak", "полоса")}</small></span>
                     <span><kbd>SPACE</kbd> <small>{t("sakrash", "прыжок")}</small></span>
                   </div>
                   <Button size="lg" className="cosmic-start-button" onClick={start} leftIcon={<Play aria-hidden="true" className="size-4" />}>
-                    {t("Parvozni boshlash", "Начать полёт")}
+                    {t("Parvozni boşlaş", "Начать полёт")}
                   </Button>
                 </div>
               ) : (
@@ -493,8 +493,8 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
                     {game.status === "complete" ? <Trophy aria-hidden="true" className="size-7" /> : <Orbit aria-hidden="true" className="size-7" />}
                   </span>
                   <p className="cosmic-overlay-kicker">{game.status === "complete" ? t("MISSIYA BAJARILDI", "МИССИЯ ВЫПОЛНЕНА") : t("PARVOZ TUGADI", "ПОЛЁТ ЗАВЕРШЁН")}</p>
-                  <h2>{game.status === "complete" ? t("Koinot yo‘li zabt etildi!", "Космический маршрут пройден!") : t("Yana bir parvoz qilamizmi?", "Совершим ещё один полёт?")}</h2>
-                  <p className="cosmic-overlay-copy">{game.status === "complete" ? t("Harakat qildingiz, topdingiz va yangi bilimlarni ochdingiz.", "Вы двигались, находили и открывали новые знания.") : t("Yaxshi urinish! Yana parvoz qiling va kashfiyotlarni davom ettiring.", "Хорошая попытка! Полетите ещё раз и продолжите открытия.")}</p>
+                  <h2>{game.status === "complete" ? t("Koinot yöli zabt etildi!", "Космический маршрут пройден!") : t("Yana bir parvoz qilamizmi?", "Совершим ещё один полёт?")}</h2>
+                  <p className="cosmic-overlay-copy">{game.status === "complete" ? t("Harakat qildingiz, topdingiz va yangi bilimlarni oçdingiz.", "Вы двигались, находили и открывали новые знания.") : t("Yaxşi uriniş! Yana parvoz qiling va kaşfiyotlarni davom ettiring.", "Хорошая попытка! Полетите ещё раз и продолжите открытия.")}</p>
                   <div className="cosmic-result-stats">
                     <div><span>{t("NATIJA", "СЧЁТ")}</span><strong>{formatNumber(game.score, language)}</strong></div>
                     <div><span>{t("YULDUZ", "ЗВЁЗДЫ")}</span><strong>{formatNumber(game.stars, language)}</strong></div>
@@ -502,7 +502,7 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
                   </div>
                   <p className="cosmic-result-discoveries"><BookOpenCheck aria-hidden="true" className="size-4" /> {t("Ochildi: " + discoveryCount + " / 3 kashfiyot", "Открыто: " + discoveryCount + " / 3 открытия")}</p>
                   {newRecord && game.score > 0 && (
-                    <p className="cosmic-new-record"><Trophy aria-hidden="true" className="size-4" /> {t("Yangi shaxsiy rekord!", "Новый личный рекорд!")}</p>
+                    <p className="cosmic-new-record"><Trophy aria-hidden="true" className="size-4" /> {t("Yangi şaxsiy rekord!", "Новый личный рекорд!")}</p>
                   )}
                   <Button size="lg" className="cosmic-start-button" onClick={start} leftIcon={<RotateCcw aria-hidden="true" className="size-4" />}>
                     {t("Yana parvoz", "Новый полёт")}
@@ -518,7 +518,7 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
                 <span className="cosmic-orbit-icon"><Pause aria-hidden="true" className="size-7" /></span>
                 <p className="cosmic-overlay-kicker">{t("NAFAS ROSTLANG", "ПЕРЕДЫШКА")}</p>
                 <h2>{t("Parvoz pauzada", "Полёт на паузе")}</h2>
-                <p className="cosmic-overlay-copy">{t("Tayyor bo‘lsangiz, davom eting.", "Продолжайте, когда будете готовы.")}</p>
+                <p className="cosmic-overlay-copy">{t("Tayyor bölsangiz, davom eting.", "Продолжайте, когда будете готовы.")}</p>
                 <Button size="lg" className="cosmic-start-button" onClick={togglePause} leftIcon={<Play aria-hidden="true" className="size-4" />}>
                   {t("Davom etish", "Продолжить")}
                 </Button>
@@ -535,7 +535,7 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
           <div
             className="cosmic-progress-track"
             role="progressbar"
-            aria-label={t(SECTOR_NAMES[sectorIndex].uz + " bosqichi", SECTOR_NAMES[sectorIndex].ru + " — этап")}
+            aria-label={t(SECTOR_NAMES[sectorIndex].uz + " bosqiçi", SECTOR_NAMES[sectorIndex].ru + " — этап")}
             aria-valuemin={0}
             aria-valuemax={100}
             aria-valuenow={Math.round(sectorProgress)}
@@ -550,19 +550,19 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
         </div>
       </section>
 
-      <section className="cosmic-controls" aria-label={t("O‘yin boshqaruvi", "Управление игрой")}>
+      <section className="cosmic-controls" aria-label={t("Öyin boşqaruvi", "Управление игрой")}>
         <div className="cosmic-controls-note">
           <Gamepad2 aria-hidden="true" className="size-5" />
-          <div><strong>{t("Yo‘lingizni tanlang", "Выбирайте путь")}</strong><span>{t("Klaviatura: ← → · sakrash: Space", "Клавиатура: ← → · прыжок: Space")}</span></div>
+          <div><strong>{t("Yölingizni tanlang", "Выбирайте путь")}</strong><span>{t("Klaviatura: ← → · sakrash: Space", "Клавиатура: ← → · прыжок: Space")}</span></div>
         </div>
         <div className="cosmic-touch-controls">
-          <button type="button" className="cosmic-control-button" aria-label={t("Chapga o‘tish", "Сместиться влево")} onClick={() => move(-1)} disabled={game.status !== "running"}>
+          <button type="button" className="cosmic-control-button" aria-label={t("Çapga ötiş", "Сместиться влево")} onClick={() => move(-1)} disabled={game.status !== "running"}>
             <ArrowLeft aria-hidden="true" />
           </button>
           <button type="button" className="cosmic-control-button cosmic-jump-button" aria-label={t("Sakrash", "Прыжок")} onClick={jump} disabled={game.status !== "running"}>
             <Zap aria-hidden="true" /><span>{t("SAKRASH", "ПРЫЖОК")}</span>
           </button>
-          <button type="button" className="cosmic-control-button" aria-label={t("O‘ngga o‘tish", "Сместиться вправо")} onClick={() => move(1)} disabled={game.status !== "running"}>
+          <button type="button" className="cosmic-control-button" aria-label={t("Öngga ötiş", "Сместиться вправо")} onClick={() => move(1)} disabled={game.status !== "running"}>
             <ArrowRight aria-hidden="true" />
           </button>
         </div>
@@ -572,8 +572,8 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
         <header className="cosmic-codex-header">
           <div>
             <p className="cosmic-codex-eyebrow"><BookOpenCheck aria-hidden="true" className="size-4" /> {t("PARVOZ DAFTARCHASI", "ЖУРНАЛ ПОЛЁТА")}</p>
-            <h2 id="cosmic-codex-title">{t("Uch kichik kashfiyot", "Три маленьких открытия")}</h2>
-            <p>{t("Har bir belgini o‘yindagi harakat bilan oching.", "Откройте каждый факт действием в игре.")}</p>
+            <h2 id="cosmic-codex-title">{t("Uç kiçik kaşfiyot", "Три маленьких открытия")}</h2>
+            <p>{t("Har bir belgini öyindagi harakat bilan oçing.", "Откройте каждый факт действием в игре.")}</p>
           </div>
           <strong className="cosmic-codex-count">{formatNumber(discoveryCount, language)}<span> / 3</span></strong>
         </header>
@@ -599,7 +599,7 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
       <p className="cosmic-storage-note" aria-live="polite">
         <Heart aria-hidden="true" className="size-3.5" />
         {saved
-          ? t("Rekord shu qurilmada saqlanadi · jami " + formatNumber(record.totalStars, language) + " yulduz", "Рекорд хранится на этом устройстве · всего звёзд: " + formatNumber(record.totalStars, language))
+          ? t("Rekord şu qurilmada saqlanadi · jami " + formatNumber(record.totalStars, language) + " yulduz", "Рекорд хранится на этом устройстве · всего звёзд: " + formatNumber(record.totalStars, language))
           : t("Brauzer rekordni saqlay olmadi. Joriy parvoz davom etadi.", "Браузер не сохранил рекорд. Текущий полёт продолжается.")}
       </p>
       <p className="sr-only" role="status" aria-live="polite" aria-atomic="true">{announcement}</p>

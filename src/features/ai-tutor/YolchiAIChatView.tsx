@@ -26,11 +26,11 @@ const prompts = [
   { get title() { return t('tutor.quiz'); }, icon: HelpCircle },
 ];
 const TURKISH_ROLEPLAY_PROMPTS_UZ = [
-  { title: '☕ Kafeda: «Bir Türk kahvesi lütfen» — rol o‘yini boshlaylik', icon: MessagesSquare },
-  { title: '🛍️ Do‘konda: narx so‘rash va savdolashish dialogi', icon: MessagesSquare },
-  { title: '✈️ Aeroport va mehmonxonada ro‘yxatdan o‘tish suhbati', icon: MessagesSquare },
-  { title: '💼 Ish suhbati / Universitetda o‘zimni tanishtirish', icon: BookOpen },
-  { title: '🎓 TYS Konuşma (B2–C1): fikr bildirish va 5 bosqichli tahlil', icon: HelpCircle },
+  { title: '☕ Kafeda: «Bir Türk kahvesi lütfen» — rol öyini boşlaylik', icon: MessagesSquare },
+  { title: '🛍️ Dökonda: narx söraş va savdolaşiş dialogi', icon: MessagesSquare },
+  { title: '✈️ Aeroport va mehmonxonada röyxatdan ötiş suhbati', icon: MessagesSquare },
+  { title: '💼 Iş suhbati / Universitetda özimni taniştiriş', icon: BookOpen },
+  { title: '🎓 TYS Konuşma (B2–C1): fikr bildiriş va 5 bosqiçli tahlil', icon: HelpCircle },
 ];
 const TURKISH_ROLEPLAY_PROMPTS_RU = [
   { title: '☕ В кафе: ролевая игра «Bir Türk kahvesi lütfen»', icon: MessagesSquare },

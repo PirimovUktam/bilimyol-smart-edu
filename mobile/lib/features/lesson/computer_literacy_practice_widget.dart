@@ -67,20 +67,20 @@ class _ComputerLiteracyPracticeWidgetState
     'Hujjatlar',
     'Yuklamalar',
     'Savat',
-    'USB flesh-xotira',
+    'USB fleş-xotira',
   };
   final Set<String> _fileActionsDone = {};
   final List<String> _capstone = [
-    'Virtual papka yaratish',
-    'Hujjatni saqlash',
-    'Hujjatni formatlash',
-    'Jadval yaratish',
-    'Yig‘indini hisoblash',
-    'Taqdimot tayyorlash',
-    'PDF nusxa tayyorlash',
-    'Fayllarni papkaga joylash',
-    'Ko‘ruvchi ruxsatini tanlash',
-    'Shubhali xabarni aniqlash',
+    'Virtual papka yaratiş',
+    'Hujjatni saqlaş',
+    'Hujjatni formatlaş',
+    'Jadval yaratiş',
+    'Yiğindini hisoblaş',
+    'Taqdimot tayyorlaş',
+    'PDF nusxa tayyorlaş',
+    'Fayllarni papkaga joylaş',
+    'Köruvçi ruxsatini tanlaş',
+    'Şubhali xabarni aniqlaş',
   ];
   String _selected = '';
   String _folder = 'Hujjatlar';
@@ -126,7 +126,7 @@ class _ComputerLiteracyPracticeWidgetState
       case ComputerSimulatorVariant.keyboardShortcuts:
         _firstController.text = 'Maktab loyihasi';
       case ComputerSimulatorVariant.keyboardEditing:
-        _firstController.text = 'Bugun dars dars boshlandi';
+        _firstController.text = 'Bugun dars dars boşlandi';
       default:
         _firstController.text = 'Kompyuter';
     }
@@ -258,7 +258,7 @@ class _ComputerLiteracyPracticeWidgetState
       _fileActionsDone.clear();
       _folders
         ..clear()
-        ..addAll({'Hujjatlar', 'Yuklamalar', 'Savat', 'USB flesh-xotira'});
+        ..addAll({'Hujjatlar', 'Yuklamalar', 'Savat', 'USB fleş-xotira'});
       _selected = '';
       _folder = 'Hujjatlar';
       _formula = 'SUM';
@@ -359,17 +359,17 @@ class _ComputerLiteracyPracticeWidgetState
   }
 
   void _handleKeyboardCorrection({bool deletionKeyAction = false}) {
-    final changed = _firstController.text != 'Bugun dars dars boshlandi';
+    final changed = _firstController.text != 'Bugun dars dars boşlandi';
     final isCorrectSentence =
-        _firstController.text.trim() == 'Bugun dars boshlandi';
+        _firstController.text.trim() == 'Bugun dars boşlandi';
     setState(() {
       if (deletionKeyAction && changed && isCorrectSentence) {
         _keyboardDeleteCorrectlyDone = true;
       }
       _keyboardCorrected = _keyboardDeleteCorrectlyDone && isCorrectSentence;
       _keyboardFeedback = _keyboardCorrected
-          ? 'Takroriy so‘z olib tashlandi.'
-          : 'Takroriy “dars” so‘zini o‘chirib, jumlani tekshiring.';
+          ? 'Takroriy söz olib taşlandi.'
+          : 'Takroriy “dars” sözini öçirib, jumlani tekşiring.';
     });
     _finishKeyboardEditingIfReady();
   }
@@ -390,7 +390,7 @@ class _ComputerLiteracyPracticeWidgetState
     );
     setState(
       () => _keyboardFeedback =
-          'Takroriy “dars” va undan keyingi bo‘sh joy belgilandi.',
+          'Takroriy “dars” va undan keyingi böş joy belgilandi.',
     );
   }
 
@@ -424,8 +424,8 @@ class _ComputerLiteracyPracticeWidgetState
     } else {
       setState(
         () => _keyboardFeedback = backward
-            ? 'Backspace uchun kursorni belgidan keyin qo‘ying.'
-            : 'Delete uchun kursorni belgidan oldin qo‘ying.',
+            ? 'Backspace uçun kursorni belgidan keyin qöying.'
+            : 'Delete uçun kursorni belgidan oldin qöying.',
       );
     }
   }
@@ -434,12 +434,12 @@ class _ComputerLiteracyPracticeWidgetState
     crossAxisAlignment: CrossAxisAlignment.start,
     children: [
       _label(
-        'Space, Shift, Tab va yo‘nalish tugmalarini vazifaga mos sinang.',
+        'Space, Shift, Tab va yönaliş tugmalarini vazifaga mos sinang.',
         c,
       ),
       const SizedBox(height: 8),
       _textField(
-        'Birinchi maydon',
+        'Birinçi maydon',
         _firstController,
         c,
         key: const ValueKey('computer_keyboard_first_field'),
@@ -457,7 +457,7 @@ class _ComputerLiteracyPracticeWidgetState
         children: [
           _keyboardButton('computer_keyboard_space', 'Space', () {
             _insertAtCursor(_activeKeyboardField, ' ');
-            setState(() => _keyboardFeedback = 'Bo‘sh joy kiritildi.');
+            setState(() => _keyboardFeedback = 'Böş joy kiritildi.');
             _recordKeyboardTaskAction('space', required: 4);
           }),
           _keyboardButton('computer_keyboard_shift', 'Shift', () {
@@ -473,7 +473,7 @@ class _ComputerLiteracyPracticeWidgetState
               _keyboardShiftPending = false;
               _keyboardFeedback = wasShifted
                   ? 'Shift bilan katta A kiritildi.'
-                  : 'Kichik a kiritildi. Katta harf uchun avval Shiftni bosing.';
+                  : 'Kiçik a kiritildi. Katta harf uçun avval Shiftni bosing.';
             });
             if (wasShifted) {
               _recordKeyboardTaskAction('shift', required: 4);
@@ -481,30 +481,30 @@ class _ComputerLiteracyPracticeWidgetState
           }),
           _keyboardButton('computer_keyboard_cursor_left', '← kursor', () {
             if (_moveKeyboardCursor(_activeKeyboardField, -1)) {
-              setState(() => _keyboardFeedback = 'Kursor chapga siljidi.');
+              setState(() => _keyboardFeedback = 'Kursor çapga siljidi.');
               _recordKeyboardTaskAction('cursor', required: 4);
             } else {
               setState(
                 () => _keyboardFeedback =
-                    'Kursor chap chetda turibdi; avval matn kiriting.',
+                    'Kursor çap çetda turibdi; avval matn kiriting.',
               );
             }
           }),
           _keyboardButton('computer_keyboard_cursor_right', '→ kursor', () {
             if (_moveKeyboardCursor(_activeKeyboardField, 1)) {
-              setState(() => _keyboardFeedback = 'Kursor o‘ngga siljidi.');
+              setState(() => _keyboardFeedback = 'Kursor öngga siljidi.');
               _recordKeyboardTaskAction('cursor', required: 4);
             } else {
               setState(
                 () => _keyboardFeedback =
-                    'Kursor o‘ng chetda turibdi; avval matn kiriting.',
+                    'Kursor öng çetda turibdi; avval matn kiriting.',
               );
             }
           }),
           _keyboardButton('computer_keyboard_tab', 'Tab: keyingi maydon', () {
             setState(() {
               _keyboardSecondField = true;
-              _keyboardFeedback = 'Keyingi maydon faollashdi.';
+              _keyboardFeedback = 'Keyingi maydon faollaşdi.';
             });
             _secondFieldFocus.requestFocus();
             _recordKeyboardTaskAction('tab', required: 4);
@@ -518,7 +518,7 @@ class _ComputerLiteracyPracticeWidgetState
       ),
       Text(
         _keyboardFeedback.isEmpty
-            ? 'To‘rtta vazifani bajaring.'
+            ? 'Törtta vazifani bajaring.'
             : _keyboardFeedback,
         key: const ValueKey('computer_keyboard_task_feedback'),
         style: AppTypography.ui(fontSize: 12, color: c.slatefine),
@@ -542,7 +542,7 @@ class _ComputerLiteracyPracticeWidgetState
       ),
       Wrap(
         children: [
-          _keyboardButton('computer_keyboard_save', 'Ctrl+S: saqlash', () {
+          _keyboardButton('computer_keyboard_save', 'Ctrl+S: saqlaş', () {
             setState(() {
               _saved = true;
               _keyboardFeedback = 'Matn virtual hujjatga saqlandi.';
@@ -551,16 +551,16 @@ class _ComputerLiteracyPracticeWidgetState
           }),
           _keyboardButton(
             'computer_keyboard_select_all',
-            'Ctrl+A: tanlash',
+            'Ctrl+A: tanlaş',
             () {
               _firstController.selection = TextSelection(
                 baseOffset: 0,
                 extentOffset: _firstController.text.length,
               );
-              setState(() => _keyboardFeedback = 'Matn to‘liq belgilandi.');
+              setState(() => _keyboardFeedback = 'Matn töliq belgilandi.');
             },
           ),
-          _keyboardButton('computer_keyboard_copy', 'Ctrl+C: nusxalash', () {
+          _keyboardButton('computer_keyboard_copy', 'Ctrl+C: nusxalaş', () {
             final previousClipboard = _clipboard;
             _copyKeyboardSelection(_firstController);
             if (_clipboard.isNotEmpty && _clipboard != previousClipboard ||
@@ -572,7 +572,7 @@ class _ComputerLiteracyPracticeWidgetState
           }),
           _keyboardButton(
             'computer_keyboard_alt_tab',
-            'Alt+Tab: oynani almashtirish',
+            'Alt+Tab: oynani almaştiriş',
             () {
               setState(() {
                 _keyboardActiveWindow = _keyboardActiveWindow == 'Dars.docx'
@@ -583,7 +583,7 @@ class _ComputerLiteracyPracticeWidgetState
               _recordKeyboardTaskAction('alt_tab', required: 4);
             },
           ),
-          _keyboardButton('computer_keyboard_lock', 'Windows+L: qulflash', () {
+          _keyboardButton('computer_keyboard_lock', 'Windows+L: qulflaş', () {
             setState(() {
               _keyboardLocked = true;
               _keyboardFeedback = 'Virtual qurilma qulflandi.';
@@ -594,10 +594,10 @@ class _ComputerLiteracyPracticeWidgetState
       ),
       if (_saved) _label('Maktab loyihasi.docx virtual hujjati saqlandi.', c),
       _label('Faol oyna: $_keyboardActiveWindow', c),
-      _label('Qurilma holati: ${_keyboardLocked ? 'Qulflangan' : 'Ochiq'}', c),
+      _label('Qurilma holati: ${_keyboardLocked ? 'Qulflangan' : 'Oçiq'}', c),
       Text(
         _keyboardFeedback.isEmpty
-            ? 'Saqlash, nusxalash, oynani almashtirish va qulflashni bajaring (${_actions.length}/4).'
+            ? 'Saqlaş, nusxalaş, oynani almaştiriş va qulflaşni bajaring (${_actions.length}/4).'
             : '$_keyboardFeedback · ${_actions.length}/4',
         key: const ValueKey('computer_keyboard_task_feedback'),
         style: AppTypography.ui(fontSize: 12, color: c.slatefine),
@@ -609,7 +609,7 @@ class _ComputerLiteracyPracticeWidgetState
     crossAxisAlignment: CrossAxisAlignment.start,
     children: [
       _label(
-        'Takroriy so‘zni belgilang va Backspace yoki Delete bilan olib tashlang.',
+        'Takroriy sözni belgilang va Backspace yoki Delete bilan olib taşlang.',
         c,
       ),
       const SizedBox(height: 8),
@@ -622,7 +622,7 @@ class _ComputerLiteracyPracticeWidgetState
       ),
       const SizedBox(height: 8),
       _textField(
-        'To‘g‘ri jumlani pastga qo‘ying',
+        'Töğri jumlani pastga qöying',
         _secondController,
         c,
         key: const ValueKey('computer_keyboard_second_field'),
@@ -647,27 +647,27 @@ class _ComputerLiteracyPracticeWidgetState
           ),
           _keyboardButton(
             'computer_keyboard_select_all',
-            'Ctrl+A: jumlani tanlash',
+            'Ctrl+A: jumlani tanlaş',
             () {
               _firstController.selection = TextSelection(
                 baseOffset: 0,
                 extentOffset: _firstController.text.length,
               );
-              setState(() => _keyboardFeedback = 'To‘g‘ri jumla belgilandi.');
+              setState(() => _keyboardFeedback = 'Töğri jumla belgilandi.');
             },
           ),
           _keyboardButton(
             'computer_keyboard_copy',
-            'Ctrl+C: nusxalash',
+            'Ctrl+C: nusxalaş',
             () => _copyKeyboardSelection(_firstController),
           ),
           _keyboardButton(
             'computer_keyboard_paste',
-            'Ctrl+V: pastga qo‘yish',
+            'Ctrl+V: pastga qöyiş',
             () {
               if (_clipboard.isEmpty) {
                 setState(
-                  () => _keyboardFeedback = 'Avval to‘g‘ri jumlani nusxalang.',
+                  () => _keyboardFeedback = 'Avval töğri jumlani nusxalang.',
                 );
                 return;
               }
@@ -675,10 +675,10 @@ class _ComputerLiteracyPracticeWidgetState
               setState(() {
                 _keyboardSecondField = true;
                 _keyboardPastedCorrectly =
-                    _secondController.text.trim() == 'Bugun dars boshlandi';
+                    _secondController.text.trim() == 'Bugun dars boşlandi';
                 _keyboardFeedback = _keyboardPastedCorrectly
-                    ? 'To‘g‘ri jumla pastga nusxalandi.'
-                    : 'Pastdagi jumlani tekshiring.';
+                    ? 'Töğri jumla pastga nusxalandi.'
+                    : 'Pastdagi jumlani tekşiring.';
               });
               _secondFieldFocus.requestFocus();
               _finishKeyboardEditingIfReady();
@@ -688,7 +688,7 @@ class _ComputerLiteracyPracticeWidgetState
       ),
       Text(
         _keyboardFeedback.isEmpty
-            ? 'Avval jumlani to‘g‘rilang, keyin to‘liq belgilang va nusxalang.'
+            ? 'Avval jumlani töğrilang, keyin töliq belgilang va nusxalang.'
             : _keyboardFeedback,
         key: const ValueKey('computer_keyboard_task_feedback'),
         style: AppTypography.ui(fontSize: 12, color: c.slatefine),
@@ -722,7 +722,7 @@ class _ComputerLiteracyPracticeWidgetState
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         _label(
-          'Virtual File Explorer · ushbu mashq haqiqiy fayllarga tegmaydi.',
+          'Virtual File Explorer · uşbu maşq haqiqiy fayllarga tegmaydi.',
           c,
         ),
         const SizedBox(height: 8),
@@ -759,14 +759,14 @@ class _ComputerLiteracyPracticeWidgetState
         const SizedBox(height: 8),
         AppButton(
           text: switch (operation) {
-            'create' => 'Papka yaratish',
-            'restore' => 'Savatdan tiklash',
-            'delete' => 'Savatga o‘chirish',
-            'rename' => 'Nomini saqlash',
-            'copy' => 'Nusxa olish',
-            'zip' => 'ZIP arxiv tayyorlash',
-            'find' => 'Tanlangan faylni topish',
-            _ => 'Papka ichiga ko‘chirish',
+            'create' => 'Papka yaratiş',
+            'restore' => 'Savatdan tiklaş',
+            'delete' => 'Savatga öçiriş',
+            'rename' => 'Nomini saqlaş',
+            'copy' => 'Nusxa oliş',
+            'zip' => 'ZIP arxiv tayyorlaş',
+            'find' => 'Tanlangan faylni topiş',
+            _ => 'Papka içiga köçiriş',
           },
           onPressed: () {
             if (operation == 'create') {
@@ -821,7 +821,7 @@ class _ComputerLiteracyPracticeWidgetState
           Padding(
             padding: const EdgeInsets.only(top: 6),
             child: Text(
-              'Bajarildi: ${_fileActionsDone.length}/${operations.length} bosqich',
+              'Bajarildi: ${_fileActionsDone.length}/${operations.length} bosqiç',
               style: AppTypography.ui(fontSize: 12, color: c.slatefine),
             ),
           ),
@@ -862,7 +862,7 @@ class _ComputerLiteracyPracticeWidgetState
               liveRegion: true,
               child: _label(
                 selected == decision.answer
-                    ? 'To‘g‘ri. ${decision.feedback}'
+                    ? 'Töğri. ${decision.feedback}'
                     : decision.feedback,
                 c,
                 size: 12,
@@ -908,7 +908,7 @@ class _ComputerLiteracyPracticeWidgetState
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             _label(
-              'Bir marta, ikki marta va uzoq bosishni sinang. So‘ng Dars.docx faylini Hujjatlar papkasiga sudrang.',
+              'Bir marta, ikki marta va uzoq bosişni sinang. Söng Dars.docx faylini Hujjatlar papkasiga sudrang.',
               c,
             ),
             const SizedBox(height: 10),
@@ -932,7 +932,7 @@ class _ComputerLiteracyPracticeWidgetState
                     const Icon(Icons.mouse_outlined, size: 32),
                     const SizedBox(height: 5),
                     Text(
-                      'Bir marta · ikki marta · bosib turish',
+                      'Bir marta · ikki marta · bosib turiş',
                       textAlign: TextAlign.center,
                       style: AppTypography.ui(fontSize: 12, color: c.ink),
                     ),
@@ -973,7 +973,7 @@ class _ComputerLiteracyPracticeWidgetState
                         children: [
                           const Icon(Icons.folder_open_outlined),
                           Text(
-                            'Hujjatlar papkasi — faylni shu yerga tashlang',
+                            'Hujjatlar papkasi — faylni şu yerga taşlang',
                             textAlign: TextAlign.center,
                             style: AppTypography.ui(fontSize: 12, color: c.ink),
                           ),
@@ -1015,7 +1015,7 @@ class _ComputerLiteracyPracticeWidgetState
                             _record('drag', required: 4);
                           },
                     icon: const Icon(Icons.drive_file_move_outline),
-                    label: const Text('Faylni papkaga ko‘chirish'),
+                    label: const Text('Faylni papkaga köçiriş'),
                     style: OutlinedButton.styleFrom(
                       minimumSize: const Size(44, 44),
                     ),
@@ -1045,7 +1045,7 @@ class _ComputerLiteracyPracticeWidgetState
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             _label(
-              'Matnni yozing, keyin tugmalar vazifasini virtual boshqaruv bilan sinang.',
+              'Matnni yozing, keyin tugmalar vazifasini virtual boşqaruv bilan sinang.',
               c,
             ),
             const SizedBox(height: 8),
@@ -1057,15 +1057,15 @@ class _ComputerLiteracyPracticeWidgetState
                   _firstController.text += 'A';
                   _record('shift', required: 3);
                 }),
-                _actionButton('Ctrl+A tanlash', () {
+                _actionButton('Ctrl+A tanlaş', () {
                   _firstController.selection = TextSelection(
                     baseOffset: 0,
                     extentOffset: _firstController.text.length,
                   );
-                  setState(() => _keyboardFeedback = 'Matn to‘liq belgilandi.');
+                  setState(() => _keyboardFeedback = 'Matn töliq belgilandi.');
                   _record('ctrl_a', required: 3);
                 }),
-                _actionButton('Alt+Tab oynani almashtirish', () {
+                _actionButton('Alt+Tab oynani almaştiriş', () {
                   setState(() {
                     _keyboardActiveWindow = _keyboardActiveWindow == 'Dars.docx'
                         ? 'Hisobot.docx'
@@ -1099,7 +1099,7 @@ class _ComputerLiteracyPracticeWidgetState
                   }
                   _record('copy', required: 3);
                 }),
-                _actionButton('Qo‘yish', () {
+                _actionButton('Qöyiş', () {
                   if (_clipboard.isNotEmpty) {
                     _insertAtCursor(_firstController, _clipboard);
                   }
@@ -1114,8 +1114,8 @@ class _ComputerLiteracyPracticeWidgetState
             ),
             Text(
               _keyboardFeedback.isEmpty
-                  ? 'Uchta alohida klaviatura amalini bajaring (${_actions.length}/3).'
-                  : '$_keyboardFeedback Uchta alohida amal: ${_actions.length}/3.',
+                  ? 'Uçta alohida klaviatura amalini bajaring (${_actions.length}/3).'
+                  : '$_keyboardFeedback Uçta alohida amal: ${_actions.length}/3.',
               key: const ValueKey('computer_keyboard_feedback'),
               style: AppTypography.ui(fontSize: 12, color: c.slatefine),
             ),
@@ -1125,7 +1125,7 @@ class _ComputerLiteracyPracticeWidgetState
         return Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            _label('Virtual oynaning holatini o‘zgartirib ko‘ring.', c),
+            _label('Virtual oynaning holatini özgartirib köring.', c),
             Text(
               'Joriy holat: $_windowMode',
               style: AppTypography.ui(
@@ -1139,8 +1139,8 @@ class _ComputerLiteracyPracticeWidgetState
                   [
                         'Kichraytirish',
                         'Kattalashtirish',
-                        'Chapga joylash',
-                        'O‘ngga joylash',
+                        'Çapga joylaş',
+                        'Öngga joylaş',
                         'Qaytarish',
                       ]
                       .map(
@@ -1161,7 +1161,7 @@ class _ComputerLiteracyPracticeWidgetState
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             _label(
-              'Qismlarni tanlab, vazifasini ko‘ring. Kamida uch qismini o‘rganing.',
+              'Qismlarni tanlab, vazifasini köring. Kamida uç qismini örganing.',
               c,
             ),
             Wrap(
@@ -1208,7 +1208,7 @@ class _ComputerLiteracyPracticeWidgetState
           return Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              _label('Beshta xayoliy xarajatni kiriting (so‘m).', c),
+              _label('Beşta xayoliy xarajatni kiriting (söm).', c),
               for (var index = 0; index < _expenseControllers.length; index++)
                 _textField(
                   'Xarajat ${index + 1}',
@@ -1233,7 +1233,7 @@ class _ComputerLiteracyPracticeWidgetState
                 }),
               ),
               AppButton(
-                text: 'SUM ni hisoblash',
+                text: 'SUM ni hisoblaş',
                 onPressed: costsReady && sumFormulaReady
                     ? () {
                         setState(() {
@@ -1244,9 +1244,9 @@ class _ComputerLiteracyPracticeWidgetState
                       }
                     : null,
               ),
-              if (_sumResult != null) _label('Jami: $_sumResult so‘m', c),
+              if (_sumResult != null) _label('Jami: $_sumResult söm', c),
               _textField(
-                'O‘rtacha formulasi (masalan, =AVERAGE(B2:B6))',
+                'Örtaça formulasi (masalan, =AVERAGE(B2:B6))',
                 _secondController,
                 c,
                 onChanged: (_) => setState(() {
@@ -1255,7 +1255,7 @@ class _ComputerLiteracyPracticeWidgetState
                 }),
               ),
               AppButton(
-                text: 'AVERAGE ni hisoblash',
+                text: 'AVERAGE ni hisoblaş',
                 onPressed: costsReady && averageFormulaReady
                     ? () {
                         setState(() {
@@ -1267,16 +1267,16 @@ class _ComputerLiteracyPracticeWidgetState
                     : null,
               ),
               if (_averageResult != null)
-                _label('O‘rtacha: $_averageResult so‘m', c),
+                _label('Örtaça: $_averageResult söm', c),
               if (_firstController.text.isNotEmpty && !sumFormulaReady)
                 _label(
-                  'Jami formulasi =SUM(B2:B6) yoki =СУММ(B2:B6) ko‘rinishida bo‘lsin.',
+                  'Jami formulasi =SUM(B2:B6) yoki =СУММ(B2:B6) körinişida bölsin.',
                   c,
                   size: 12,
                 ),
               if (_secondController.text.isNotEmpty && !averageFormulaReady)
                 _label(
-                  'O‘rtacha formulasi =AVERAGE(B2:B6) yoki =СРЗНАЧ(B2:B6) ko‘rinishida bo‘lsin.',
+                  'Örtaça formulasi =AVERAGE(B2:B6) yoki =СРЗНАЧ(B2:B6) körinişida bölsin.',
                   c,
                   size: 12,
                 ),
@@ -1286,13 +1286,13 @@ class _ComputerLiteracyPracticeWidgetState
         if (chartTask) {
           const amounts = <String, int>{
             'Bozor': 45000,
-            'Yo‘l': 12000,
+            'Yöl': 12000,
             'Kitob': 8000,
           };
           return Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              _label('Xayoliy xarajatlar (so‘m). Eng katta summani toping.', c),
+              _label('Xayoliy xarajatlar (söm). Eng katta summani toping.', c),
               for (final entry in amounts.entries)
                 ListTile(
                   dense: true,
@@ -1309,7 +1309,7 @@ class _ComputerLiteracyPracticeWidgetState
                   ),
                   DropdownMenuItem(
                     value: 'Yo‘l',
-                    child: Text('Eng katta: Yo‘l'),
+                    child: Text('Eng katta: Yöl'),
                   ),
                   DropdownMenuItem(
                     value: 'Kitob',
@@ -1336,7 +1336,7 @@ class _ComputerLiteracyPracticeWidgetState
               _textField('Diagramma sarlavhasi', _chartTitleController, c),
               const SizedBox(height: 8),
               AppButton(
-                text: 'Ustunli diagramma yaratish',
+                text: 'Ustunli diagramma yaratiş',
                 onPressed:
                     _selected == 'Bozor' &&
                         _checked.contains('filter') &&
@@ -1394,12 +1394,12 @@ class _ComputerLiteracyPracticeWidgetState
           return Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              _label('Uch xarajatni alohida qatorlarda kiriting.', c),
+              _label('Uç xarajatni alohida qatorlarda kiriting.', c),
               _textField('Kategoriya', _firstController, c),
               const SizedBox(height: 6),
-              _textField('Summa (so‘m)', _secondController, c),
+              _textField('Summa (söm)', _secondController, c),
               AppButton(
-                text: 'Qator qo‘shish (${_checked.length}/3)',
+                text: 'Qator qöşiş (${_checked.length}/3)',
                 onPressed:
                     _firstController.text.trim().isNotEmpty &&
                         int.tryParse(
@@ -1409,7 +1409,7 @@ class _ComputerLiteracyPracticeWidgetState
                     ? () {
                         setState(() {
                           _checked.add(
-                            '${_firstController.text.trim()}: ${_secondController.text.trim()} so‘m',
+                            '${_firstController.text.trim()}: ${_secondController.text.trim()} söm',
                           );
                           _firstController.clear();
                           _secondController.clear();
@@ -1425,7 +1425,7 @@ class _ComputerLiteracyPracticeWidgetState
         }
         final expenseRows = [
           ('Bozor', 12000),
-          ('Yo‘l', 8000),
+          ('Yöl', 8000),
           ('Kitob', 5000),
           ('Tushlik', 22000),
           ('Daftar', 3000),
@@ -1462,7 +1462,7 @@ class _ComputerLiteracyPracticeWidgetState
             ),
             const SizedBox(height: 8),
             AppButton(
-              text: 'Hisoblash',
+              text: 'Hisoblaş',
               onPressed: () {
                 setState(() => _saved = true);
                 _finish();
@@ -1471,8 +1471,8 @@ class _ComputerLiteracyPracticeWidgetState
             if (_saved)
               Text(
                 _formula == 'SUM' || _formula == 'СУММ'
-                    ? 'Natija: $sum so‘m'
-                    : 'O‘rtacha: ${sum ~/ expenseRows.length} so‘m',
+                    ? 'Natija: $sum söm'
+                    : 'Örtaça: ${sum ~/ expenseRows.length} söm',
                 style: AppTypography.ui(
                   fontSize: 14,
                   fontWeight: FontWeight.w700,
@@ -1493,7 +1493,7 @@ class _ComputerLiteracyPracticeWidgetState
               _textField('Hujjat sarlavhasi', _firstController, c),
               const SizedBox(height: 8),
               _textField(
-                'Ikki bo‘lim va uchta jadval qatorini alohida satrlarda yozing',
+                'Ikki bölim va uçta jadval qatorini alohida satrlarda yozing',
                 _secondController,
                 c,
                 lines: 5,
@@ -1509,7 +1509,7 @@ class _ComputerLiteracyPracticeWidgetState
                   }
                 }),
                 title: const Text(
-                  'Bo‘lim sarlavhalariga Heading uslubini qo‘llash',
+                  'Bölim sarlavhalariga Heading uslubini qöllaş',
                 ),
               ),
               CheckboxListTile(
@@ -1522,10 +1522,10 @@ class _ComputerLiteracyPracticeWidgetState
                     _checked.remove('document_table');
                   }
                 }),
-                title: const Text('Uch qatorni jadvalga joylash'),
+                title: const Text('Uç qatorni jadvalga joylaş'),
               ),
               AppButton(
-                text: 'Hujjatni ko‘rib saqlash',
+                text: 'Hujjatni körib saqlaş',
                 onPressed:
                     _firstController.text.trim().isNotEmpty &&
                         rows.length >= 5 &&
@@ -1565,15 +1565,15 @@ class _ComputerLiteracyPracticeWidgetState
               _textField('Ariza matni', _secondController, c, lines: 3),
               const SizedBox(height: 8),
               AppButton(
-                text: 'Chop etishdan oldin ko‘rib chiqish',
+                text: 'Çop etişdan oldin körib çiqiş',
                 onPressed: canPreview
                     ? () => setState(() => _checked.add('document_preview'))
                     : null,
               ),
               if (_checked.contains('document_preview')) ...[
-                _label('Ko‘rib chiqish: $pageCount sahifa', c),
+                _label('Körib çiqiş: $pageCount sahifa', c),
                 AppButton(
-                  text: 'PDF ga eksport qilish',
+                  text: 'PDF ga eksport qiliş',
                   onPressed: () {
                     setState(() => _saved = true);
                     _finish();
@@ -1597,7 +1597,7 @@ class _ComputerLiteracyPracticeWidgetState
             const SizedBox(height: 8),
             DropdownButtonFormField<String>(
               initialValue: _documentFormat,
-              decoration: const InputDecoration(labelText: 'Saqlash formati'),
+              decoration: const InputDecoration(labelText: 'Saqlaş formati'),
               items: const [
                 DropdownMenuItem(value: 'DOCX', child: Text('DOCX')),
                 DropdownMenuItem(value: 'ODT', child: Text('ODT')),
@@ -1607,7 +1607,7 @@ class _ComputerLiteracyPracticeWidgetState
             ),
             const SizedBox(height: 8),
             AppButton(
-              text: _saved ? 'Saqlandi' : 'Hujjatni saqlash',
+              text: _saved ? 'Saqlandi' : 'Hujjatni saqlaş',
               onPressed:
                   _firstController.text.trim().isNotEmpty &&
                       _secondController.text.trim().length >= 20 &&
@@ -1636,14 +1636,14 @@ class _ComputerLiteracyPracticeWidgetState
             _textField('Taqdimot sarlavhasi', _firstController, c),
             const SizedBox(height: 8),
             _textField(
-              'Besh slaydga bittadan asosiy fikrni yangi qatordan yozing',
+              'Beş slaydga bittadan asosiy fikrni yangi qatordan yozing',
               _secondController,
               c,
               lines: 5,
             ),
             const SizedBox(height: 8),
             AppButton(
-              text: 'Besh slaydli rejani saqlash',
+              text: 'Beş slaydli rejani saqlaş',
               onPressed:
                   _firstController.text.trim().isNotEmpty &&
                       slidePoints.length == 5
@@ -1675,7 +1675,7 @@ class _ComputerLiteracyPracticeWidgetState
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               _label(
-                'Virtual Inbox · xat yuboruvchisini va talabni tekshiring.',
+                'Virtual Inbox · xat yuboruvçisini va talabni tekşiring.',
                 c,
               ),
               RadioListTile<String>(
@@ -1691,7 +1691,7 @@ class _ComputerLiteracyPracticeWidgetState
                 ),
               ),
               AppButton(
-                text: 'Shubhali xatni Report qilish',
+                text: 'Şubhali xatni Report qiliş',
                 onPressed: _selected == 'phishing' ? _finish : null,
               ),
             ],
@@ -1701,7 +1701,7 @@ class _ComputerLiteracyPracticeWidgetState
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             _label(
-              'Qabul qiluvchi: o‘qituvchi@example.edu (uydirma manzil)',
+              'Qabul qiluvçi: oqituvchi@example.edu (uydirma manzil)',
               c,
             ),
             const SizedBox(height: 8),
@@ -1715,8 +1715,8 @@ class _ComputerLiteracyPracticeWidgetState
                   setState(() => _attachment = value ?? false),
               title: Text(
                 isPdfArchiveReport
-                    ? 'Hajmi 1 MB dan kichik PDF ni biriktirish'
-                    : 'Virtual Matn.docx faylini biriktirish',
+                    ? 'Hajmi 1 MB dan kiçik PDF ni biriktiriş'
+                    : 'Virtual Matn.docx faylini biriktiriş',
               ),
             ),
             if (isPdfArchiveReport) ...[
@@ -1730,7 +1730,7 @@ class _ComputerLiteracyPracticeWidgetState
                     _checked.remove('archive');
                   }
                 }),
-                title: const Text('Eski e’lonni arxivlash'),
+                title: const Text('Eski e’lonni arxivlaş'),
               ),
               CheckboxListTile(
                 contentPadding: EdgeInsets.zero,
@@ -1742,11 +1742,11 @@ class _ComputerLiteracyPracticeWidgetState
                     _checked.remove('report');
                   }
                 }),
-                title: const Text('Shubhali xatni Report qilish'),
+                title: const Text('Şubhali xatni Report qiliş'),
               ),
             ],
             AppButton(
-              text: 'Sinov xatini yuborish',
+              text: 'Sinov xatini yuboriş',
               onPressed:
                   _firstController.text.trim().isNotEmpty &&
                       _secondController.text.trim().isNotEmpty &&
@@ -1758,7 +1758,7 @@ class _ComputerLiteracyPracticeWidgetState
             ),
             if (_completed)
               _label(
-                'Xat virtual muhitda yuborildi; haqiqiy manzilga jo‘natilmadi.',
+                'Xat virtual muhitda yuborildi; haqiqiy manzilga jönatilmadi.',
                 c,
               ),
           ],
@@ -1775,7 +1775,7 @@ class _ComputerLiteracyPracticeWidgetState
           return Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              _label('Har bir oluvchiga faqat kerakli ruxsatni bering.', c),
+              _label('Har bir oluvçiga faqat kerakli ruxsatni bering.', c),
               for (final entry in recipients.entries)
                 DropdownButtonFormField<String>(
                   key: ValueKey('computer_sharing_${entry.key}'),
@@ -1784,10 +1784,10 @@ class _ComputerLiteracyPracticeWidgetState
                   isExpanded: true,
                   decoration: InputDecoration(
                     labelText: entry.key == 'internet'
-                        ? 'Qolgan internet foydalanuvchilari'
+                        ? 'Qolgan internet foydalanuvçilari'
                         : entry.key == 'ustoz'
                         ? 'Ustoz'
-                        : 'Guruhdosh ${entry.key.substring(entry.key.length - 1)}',
+                        : 'Guruhdoş ${entry.key.substring(entry.key.length - 1)}',
                   ),
                   items: const [
                     DropdownMenuItem(
@@ -1810,7 +1810,7 @@ class _ComputerLiteracyPracticeWidgetState
                 ),
               const SizedBox(height: 8),
               AppButton(
-                text: 'Ruxsatlarni tekshirish',
+                text: 'Ruxsatlarni tekşiriş',
                 onPressed:
                     _sharedPermissions['guruhdosh1'] == 'Tahrir · Editor' &&
                         _sharedPermissions['guruhdosh2'] == 'Tahrir · Editor' &&
@@ -1832,11 +1832,11 @@ class _ComputerLiteracyPracticeWidgetState
               items: const [
                 DropdownMenuItem(
                   value: 'Viewer',
-                  child: Text('Ko‘ruvchi · Viewer · Читатель'),
+                  child: Text('Köruvçi · Viewer · Читатель'),
                 ),
                 DropdownMenuItem(
                   value: 'Editor',
-                  child: Text('Tahrirlovchi · Editor · Редактор'),
+                  child: Text('Tahrirlovçi · Editor · Редактор'),
                 ),
               ],
               onChanged: (value) =>
@@ -1845,11 +1845,11 @@ class _ComputerLiteracyPracticeWidgetState
             ),
             const SizedBox(height: 8),
             AppButton(
-              text: 'Ruxsat bilan ulashish',
+              text: 'Ruxsat bilan ulaşiş',
               onPressed: _permission == 'Viewer' ? _finish : null,
             ),
             if (_completed)
-              _label('Ulashish faqat sinov muhitida bajarildi.', c),
+              _label('Ulaşiş faqat sinov muhitida bajarildi.', c),
           ],
         );
       case 'phishing':
@@ -1865,14 +1865,14 @@ class _ComputerLiteracyPracticeWidgetState
                   borderRadius: BorderRadius.circular(12),
                 ),
                 child: const Text(
-                  '“Toshkent stipendiyasi: sovrinni olish uchun parolingizni kiriting.”',
+                  '“Toşkent stipendiyasi: sovrinni oliş uçun parolingizni kiriting.”',
                 ),
               ),
               const SizedBox(height: 8),
               AppButton(
                 text: _verifiedOfficial
-                    ? 'Rasmiy manbada tekshirildi'
-                    : 'Stipendiya tashkilotining rasmiy saytini mustaqil ochib tekshirish',
+                    ? 'Rasmiy manbada tekşirildi'
+                    : 'Stipendiya taşkilotining rasmiy saytini mustaqil oçib tekşiriş',
                 onPressed: _verifiedOfficial
                     ? null
                     : () => setState(() => _verifiedOfficial = true),
@@ -1890,10 +1890,10 @@ class _ComputerLiteracyPracticeWidgetState
                         }
                       })
                     : null,
-                title: const Text('Simulyatsiyada Report amalini tanlash'),
+                title: const Text('Simulyatsiyada Report amalini tanlaş'),
               ),
               AppButton(
-                text: 'Shubhali xabarni xabar qilish',
+                text: 'Şubhali xabarni xabar qiliş',
                 onPressed: _verifiedOfficial && _checked.contains('report')
                     ? _finish
                     : null,
@@ -1912,14 +1912,14 @@ class _ComputerLiteracyPracticeWidgetState
                 borderRadius: BorderRadius.circular(12),
               ),
               child: const Text(
-                'Yuboruvchi: support@account-update.example\n\nAKKAUNTINGIZ BUGUN YOPILADI. Parolingizni kiriting: https://account-update.example/verify',
+                'Yuboruvçi: support@account-update.example\n\nAKKAUNTINGIZ BUGUN YOPILADI. Parolingizni kiriting: https://account-update.example/verify',
               ),
             ),
             const SizedBox(height: 8),
             for (final clue in const [
-              'Yuboruvchi manzili shubhali',
-              'Shoshilinch bosim bor',
-              'Havola notanish domenga olib boradi',
+              'Yuboruvçi manzili şubhali',
+              'Şoşilinç bosim bor',
+              'Havola notaniş domenga olib boradi',
             ])
               CheckboxListTile(
                 contentPadding: EdgeInsets.zero,
@@ -1934,7 +1934,7 @@ class _ComputerLiteracyPracticeWidgetState
                 title: Text(clue),
               ),
             AppButton(
-              text: 'Belgilarni tekshirish (${_checked.length}/3)',
+              text: 'Belgilarni tekşiriş (${_checked.length}/3)',
               onPressed: _checked.length == 3 ? _finish : null,
             ),
           ],
@@ -1945,7 +1945,7 @@ class _ComputerLiteracyPracticeWidgetState
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               _label(
-                'Rasm tahrirlash uchun qaysi ruxsatlar vazifaga kerak?',
+                'Rasm tahrirlaş uçun qaysi ruxsatlar vazifaga kerak?',
                 c,
               ),
               RadioListTile<String>(
@@ -1957,11 +1957,11 @@ class _ComputerLiteracyPracticeWidgetState
                 contentPadding: EdgeInsets.zero,
                 value: 'contacts',
                 title: const Text(
-                  'Kontaktlar va joylashuvni ham ruxsat qilish',
+                  'Kontaktlar va joylaşuvni ham ruxsat qiliş',
                 ),
               ),
               AppButton(
-                text: 'Ruxsatni tekshirish',
+                text: 'Ruxsatni tekşiriş',
                 onPressed: _selected == 'photos' ? _finish : null,
               ),
             ],
@@ -1969,9 +1969,9 @@ class _ComputerLiteracyPracticeWidgetState
         }
         if (variant == ComputerSimulatorVariant.securityBackupAndWindowsSecurity) {
           const items = [
-            'Muhim dars faylini ruxsatli tashqi diskka nusxalash',
-            'Windows Security holatini ko‘rish',
-            'Windows Update holatini ko‘rish',
+            'Muhim dars faylini ruxsatli taşqi diskka nusxalaş',
+            'Windows Security holatini köriş',
+            'Windows Update holatini köriş',
           ];
           return Column(
             crossAxisAlignment: CrossAxisAlignment.start,
@@ -1990,7 +1990,7 @@ class _ComputerLiteracyPracticeWidgetState
                   title: Text(item),
                 ),
               AppButton(
-                text: 'Xavfsiz amallarni tekshirish',
+                text: 'Xavfsiz amallarni tekşiriş',
                 onPressed: _checked.length == items.length ? _finish : null,
               ),
             ],
@@ -2001,7 +2001,7 @@ class _ComputerLiteracyPracticeWidgetState
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               _label(
-                'AI xabaridagi muddatni rasmiy tashkilot sahifasidan tekshiring; pasport nusxasini chatga bermang.',
+                'AI xabaridagi muddatni rasmiy taşkilot sahifasidan tekşiring; pasport nusxasini chatga bermang.',
                 c,
               ),
               CheckboxListTile(
@@ -2009,7 +2009,7 @@ class _ComputerLiteracyPracticeWidgetState
                 value: _verifiedOfficial,
                 onChanged: (value) =>
                     setState(() => _verifiedOfficial = value ?? false),
-                title: const Text('Muddatni rasmiy saytda mustaqil tekshirdim'),
+                title: const Text('Muddatni rasmiy saytda mustaqil tekşirdim'),
               ),
               CheckboxListTile(
                 contentPadding: EdgeInsets.zero,
@@ -2024,7 +2024,7 @@ class _ComputerLiteracyPracticeWidgetState
                 title: const Text('Pasport tasvirini chatga yubormayman'),
               ),
               AppButton(
-                text: 'Qarorni tekshirish',
+                text: 'Qarorni tekşiriş',
                 onPressed: _verifiedOfficial && _checked.contains('privacy')
                     ? _finish
                     : null,
@@ -2048,7 +2048,7 @@ class _ComputerLiteracyPracticeWidgetState
             RadioListTile<String>(
               contentPadding: EdgeInsets.zero,
               value: 'Tong yomg‘iri · 4 daftar · 2 yo‘l',
-              title: const Text('Tong yomg‘iri · 4 daftar · 2 yo‘l'),
+              title: const Text('Tong yomğiri · 4 daftar · 2 yöl'),
             ),
             CheckboxListTile(
               contentPadding: EdgeInsets.zero,
@@ -2067,7 +2067,7 @@ class _ComputerLiteracyPracticeWidgetState
                   _checked.remove('reject_login');
                 }
               }),
-              title: const Text('Kutilmagan begona tasdiq so‘rovini rad etish'),
+              title: const Text('Kutilmagan begona tasdiq sörovini rad etiş'),
             ),
             AppButton(
               text: 'Tekshirish',
@@ -2086,21 +2086,21 @@ class _ComputerLiteracyPracticeWidgetState
             (
               id: 'network_scope',
               prompt:
-                  'Wi-Fi ulangan, ammo barcha qurilmalarda saytlar ochilmaydi. Avval nima qilasiz?',
+                  'Wi-Fi ulangan, ammo barça qurilmalarda saytlar oçilmaydi. Avval nima qilasiz?',
               answer: 'status',
               feedback:
-                  'Routerdagi Internet/WAN holati va provayderdagi uzilishni tekshiring.',
+                  'Routerdagi Internet/WAN holati va provayderdagi uzilişni tekşiring.',
               choices: {
-                'status': 'Router Internet chirog‘i va provayderdagi holat',
-                'unplug': 'Kabel va simlarni bittalab uzish',
-                'reset': 'Router sozlamasini darhol zavod holatiga qaytarish',
+                'status': 'Router Internet çiroği va provayderdagi holat',
+                'unplug': 'Kabel va simlarni bittalab uziş',
+                'reset': 'Router sozlamasini darhol zavod holatiga qaytariş',
               },
             ),
           ];
           return _decisionForm(
             c,
-            title: 'Muammoni Wi-Fi va internet xizmati o‘rtasida ajrating.',
-            submitLabel: 'Xavfsiz qadamni tekshirish',
+            title: 'Muammoni Wi-Fi va internet xizmati örtasida ajrating.',
+            submitLabel: 'Xavfsiz qadamni tekşiriş',
             decisions: decisions,
           );
         }
@@ -2109,14 +2109,14 @@ class _ComputerLiteracyPracticeWidgetState
             (
               id: 'browser_wait',
               prompt:
-                  'Boshqa ilovalar ishlayapti, brauzer formasida saqlanmagan matn bor. Avval nima qilasiz?',
+                  'Boşqa ilovalar işlayapti, brauzer formasida saqlanmagan matn bor. Avval nima qilasiz?',
               answer: 'wait',
               feedback:
                   'Biroz kuting; brauzer tiklansa matnni nusxalang yoki yuboring.',
               choices: {
-                'wait': 'Kutib, tiklansa matnni saqlash',
-                'end': 'Task Manager orqali darhol majburan yopish',
-                'restart': 'Kompyuterni darhol qayta yoqish',
+                'wait': 'Kutib, tiklansa matnni saqlaş',
+                'end': 'Task Manager orqali darhol majburan yopiş',
+                'restart': 'Kompyuterni darhol qayta yoqiş',
               },
             ),
             (
@@ -2125,18 +2125,18 @@ class _ComputerLiteracyPracticeWidgetState
                   'Brauzer uzoq kutgandan keyin ham tiklanmasa, nimani yodda tutasiz?',
               answer: 'loss',
               feedback:
-                  'Majburan yopish saqlanmagan formadagi matnni yo‘qotishi mumkin.',
+                  'Majburan yopiş saqlanmagan formadagi matnni yöqotişi mumkin.',
               choices: {
                 'loss':
-                    'Matn yo‘qolishi mumkin; boshqa ishlayotgan hujjatni saqlang',
-                'safe': 'Majburan yopish barcha matnni albatta saqlaydi',
+                    'Matn yöqolişi mumkin; boşqa işlayotgan hujjatni saqlang',
+                'safe': 'Majburan yopiş barça matnni albatta saqlaydi',
               },
             ),
           ];
           return _decisionForm(
             c,
             title: 'Brauzerda saqlanmagan ma’lumotni asrang.',
-            submitLabel: 'Xavfsiz qarorni tekshirish',
+            submitLabel: 'Xavfsiz qarorni tekşiriş',
             decisions: decisions,
           );
         }
@@ -2145,14 +2145,14 @@ class _ComputerLiteracyPracticeWidgetState
             (
               id: 'editor_wait',
               prompt:
-                  'Hujjat muharriri javob bermayapti, boshqa ilovalar ishlaydi. Birinchi qadam?',
+                  'Hujjat muharriri javob bermayapti, boşqa ilovalar işlaydi. Birinçi qadam?',
               answer: 'wait',
               feedback:
-                  'Biroz kuting va holatini kuzating; qayta-qayta bosish vaziyatni og‘irlashtirishi mumkin.',
+                  'Biroz kuting va holatini kuzating; qayta-qayta bosiş vaziyatni oğirlaştirişi mumkin.',
               choices: {
-                'wait': 'Kutib, holatini kuzatish',
-                'power': 'Kompyuterni majburan o‘chirish',
-                'click': 'Tugmalarni tez-tez bosish',
+                'wait': 'Kutib, holatini kuzatiş',
+                'power': 'Kompyuterni majburan öçiriş',
+                'click': 'Tugmalarni tez-tez bosiş',
               },
             ),
             (
@@ -2160,17 +2160,17 @@ class _ComputerLiteracyPracticeWidgetState
               prompt: 'Muharrir tiklansa, keyin nima qilasiz?',
               answer: 'save',
               feedback:
-                  'Hujjatni darhol saqlang va tiklangan nusxani tekshiring.',
+                  'Hujjatni darhol saqlang va tiklangan nusxani tekşiring.',
               choices: {
-                'save': 'Faylni saqlab, tiklangan nusxani tekshirish',
-                'close': 'Saqlamasdan oynani yopish',
+                'save': 'Faylni saqlab, tiklangan nusxani tekşiriş',
+                'close': 'Saqlamasdan oynani yopiş',
               },
             ),
           ];
           return _decisionForm(
             c,
-            title: 'Saqlanmagan hujjatni yo‘qotmaslik uchun shoshilmang.',
-            submitLabel: 'Xavfsiz amallarni tekshirish',
+            title: 'Saqlanmagan hujjatni yöqotmaslik uçun şoşilmang.',
+            submitLabel: 'Xavfsiz amallarni tekşiriş',
             decisions: decisions,
           );
         }
@@ -2179,21 +2179,21 @@ class _ComputerLiteracyPracticeWidgetState
             (
               id: 'sound_output',
               prompt:
-                  'Video ovozi Bluetooth quloqchinga chiqsin. Qaysi sozlamani ochasiz?',
+                  'Video ovozi Bluetooth quloqçinga çiqsin. Qaysi sozlamani oçasiz?',
               answer: 'output',
               feedback:
-                  'Sound output qurilmasida Bluetooth quloqchinni tanlang.',
+                  'Sound output qurilmasida Bluetooth quloqçinni tanlang.',
               choices: {
                 'output': 'Sound output device / Устройство вывода',
                 'input': 'Microphone input / Устройство ввода',
-                'wifi': 'Wi-Fi tarmog‘i',
+                'wifi': 'Wi-Fi tarmoği',
               },
             ),
           ];
           return _decisionForm(
             c,
-            title: 'Ovoz kirishini va chiqishini farqlang.',
-            submitLabel: 'Chiqish qurilmasini tekshirish',
+            title: 'Ovoz kirişini va çiqişini farqlang.',
+            submitLabel: 'Çiqiş qurilmasini tekşiriş',
             decisions: decisions,
           );
         }
@@ -2203,55 +2203,55 @@ class _ComputerLiteracyPracticeWidgetState
               id: 'update_wait',
               prompt: 'Windows Update 60% da davom etyapti. Nima qilasiz?',
               answer: 'wait',
-              feedback: 'Yangilanish tugaguncha quvvatni uzmang va kuting.',
+              feedback: 'Yangilaniş tugagunça quvvatni uzmang va kuting.',
               choices: {
-                'wait': 'Quvvatni ulangan holda kutish',
-                'force': 'Kompyuterni o‘chirib yuborish',
+                'wait': 'Quvvatni ulangan holda kutiş',
+                'force': 'Kompyuterni öçirib yuboriş',
               },
             ),
             (
               id: 'disk_storage',
-              prompt: 'Diskda joy kam. Qaysi yo‘l xavfsizroq?',
+              prompt: 'Diskda joy kam. Qaysi yöl xavfsizroq?',
               answer: 'storage',
               feedback:
-                  'Storage sozlamasida vaqtinchalik fayllarni ko‘ring; shaxsiy fayllarni tekshirmasdan o‘chirmang.',
+                  'Storage sozlamasida vaqtinçalik fayllarni köring; şaxsiy fayllarni tekşirmasdan öçirmang.',
               choices: {
-                'storage': 'Settings > System > Storage bo‘limini ko‘rish',
-                'delete': 'Downloads papkasini butunlay o‘chirish',
+                'storage': 'Settings > System > Storage bölimini köriş',
+                'delete': 'Downloads papkasini butunlay öçiriş',
               },
             ),
             (
               id: 'printer_offline',
               prompt:
-                  'Yangilanish tugagach printer Offline ko‘rinsa, avval nima tekshirasiz?',
+                  'Yangilaniş tugagaç printer Offline körinsa, avval nima tekşirasiz?',
               answer: 'printer',
               feedback:
-                  'Printerning quvvati, aloqa kabeli yoki Wi-Fi va chop etish navbatini tekshiring.',
+                  'Printerning quvvati, aloqa kabeli yoki Wi-Fi va çop etiş navbatini tekşiring.',
               choices: {
-                'printer': 'Quvvat, ulanish va chop etish navbati',
-                'reinstall': 'Tasodifiy saytdan driver yuklab olish',
+                'printer': 'Quvvat, ulaniş va çop etiş navbati',
+                'reinstall': 'Tasodifiy saytdan driver yuklab oliş',
               },
             ),
           ];
           return _decisionForm(
             c,
             title:
-                'Disk, yangilanish va printer muammolarini xavfsiz ajrating.',
-            submitLabel: 'Uchala qadamni tekshirish',
+                'Disk, yangilaniş va printer muammolarini xavfsiz ajrating.',
+            submitLabel: 'Uçala qadamni tekşiriş',
             decisions: decisions,
           );
         }
         const items = [
-          'Monitor quvvatini tekshirish',
-          'Kabel ulanishini ko‘rish',
-          'Tizim bloki yoniqligini tekshirish',
-          'Tasvir manbasini tekshirish',
+          'Monitor quvvatini tekşiriş',
+          'Kabel ulanişini köriş',
+          'Tizim bloki yoniqligini tekşiriş',
+          'Tasvir manbasini tekşiriş',
         ];
         return Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             _label(
-              'Monitor yondi, tasvir yo‘q. Oddiy xavfsiz tekshiruvlardan boshlang.',
+              'Monitor yondi, tasvir yöq. Oddiy xavfsiz tekşiruvlardan boşlang.',
               c,
             ),
             const SizedBox(height: 8),
@@ -2269,7 +2269,7 @@ class _ComputerLiteracyPracticeWidgetState
                 title: Text(item),
               ),
             AppButton(
-              text: 'Tekshiruvni yakunlash',
+              text: 'Tekşiruvni yakunlaş',
               onPressed: _checked.length >= 3 ? _finish : null,
             ),
           ],
@@ -2278,49 +2278,49 @@ class _ComputerLiteracyPracticeWidgetState
         if (variant == ComputerSimulatorVariant.browserTabsAndSignOut) {
           const choices = {
             'school': 'Maktab sayti',
-            'dictionary': 'Lug‘at',
-            'close': 'Barcha tablarni yopish',
+            'dictionary': 'Luğat',
+            'close': 'Barça tablarni yopiş',
           };
           const decisions = <_ScenarioDecision>[
             (
               id: 'tab_school',
-              prompt: 'Birinchi tabda nimani ochasiz?',
+              prompt: 'Birinçi tabda nimani oçasiz?',
               answer: 'school',
-              feedback: 'Maktab sayti birinchi tabda ochiq qoladi.',
+              feedback: 'Maktab sayti birinçi tabda oçiq qoladi.',
               choices: choices,
             ),
             (
               id: 'tab_dictionary',
-              prompt: 'Ikkinchi tabda nimani ochasiz?',
+              prompt: 'Ikkinçi tabda nimani oçasiz?',
               answer: 'dictionary',
-              feedback: 'Lug‘atni ikkinchi tabda oching.',
+              feedback: 'Luğatni ikkinçi tabda oçing.',
               choices: choices,
             ),
             (
               id: 'tab_return',
-              prompt: 'Darsga qaytish uchun qaysi tabni tanlaysiz?',
+              prompt: 'Darsga qaytiş uçun qaysi tabni tanlaysiz?',
               answer: 'school',
-              feedback: 'Maktab sayti turgan birinchi tabga qayting.',
+              feedback: 'Maktab sayti turgan birinçi tabga qayting.',
               choices: choices,
             ),
             (
               id: 'browser_sign_out',
-              prompt: 'Umumiy kompyuterda ish tugagach nima qilasiz?',
+              prompt: 'Umumiy kompyuterda iş tugagaç nima qilasiz?',
               answer: 'signout',
               feedback:
-                  'Umumiy qurilmada saytdan yoki hisobdan xavfsiz chiqing.',
+                  'Umumiy qurilmada saytdan yoki hisobdan xavfsiz çiqing.',
               choices: {
-                'signout': 'Hisobdan chiqish',
-                'minimize': 'Faqat oynani kichraytirish',
-                'leave': 'Hisobni ochiq qoldirish',
+                'signout': 'Hisobdan çiqiş',
+                'minimize': 'Faqat oynani kiçraytiriş',
+                'leave': 'Hisobni oçiq qoldiriş',
               },
             ),
           ];
           return _decisionForm(
             c,
             title:
-                'Ikki tab orasida o‘ting va umumiy kompyuterda xavfsiz chiqing.',
-            submitLabel: 'Brauzer ishini tekshirish',
+                'Ikki tab orasida öting va umumiy kompyuterda xavfsiz çiqing.',
+            submitLabel: 'Brauzer işini tekşiriş',
             decisions: decisions,
           );
         }
@@ -2331,30 +2331,30 @@ class _ComputerLiteracyPracticeWidgetState
               prompt: 'Qaysi manzilning rasmiyligi tasdiqlanmagan?',
               answer: 'lookalike',
               feedback:
-                  'O‘xshash nomli domenni avtomatik ishonchli deb bo‘lmaydi.',
+                  'Öxşaş nomli domenni avtomatik işonçli deb bölmaydi.',
               choices: {
                 'bank': 'mybank.uz',
                 'lookalike': 'mybank-login-help.example',
-                'both': 'Sarlavha o‘xshash bo‘lsa ikkalasi ham ishonchli',
+                'both': 'Sarlavha öxşaş bölsa ikkalasi ham işonçli',
               },
             ),
             (
               id: 'url_verify',
-              prompt: 'Bankka kirishdan oldin qaysi yo‘l bilan tekshirasiz?',
+              prompt: 'Bankka kirişdan oldin qaysi yöl bilan tekşirasiz?',
               answer: 'official',
               feedback:
-                  'Bankning manzilini rasmiy hujjat, ilova yoki avval saqlangan ishonchli manzildan tekshiring.',
+                  'Bankning manzilini rasmiy hujjat, ilova yoki avval saqlangan işonçli manzildan tekşiring.',
               choices: {
-                'official': 'Rasmiy manzildan mustaqil tasdiqlash',
-                'link': 'Xabardagi havolani ochish',
-                'name': 'Faqat sahifa sarlavhasiga ishonish',
+                'official': 'Rasmiy manzildan mustaqil tasdiqlaş',
+                'link': 'Xabardagi havolani oçiş',
+                'name': 'Faqat sahifa sarlavhasiga işoniş',
               },
             ),
           ];
           return _decisionForm(
             c,
-            title: 'Domenni ko‘rib, manzilni alohida tasdiqlang.',
-            submitLabel: 'Manzilni tekshirish',
+            title: 'Domenni körib, manzilni alohida tasdiqlang.',
+            submitLabel: 'Manzilni tekşiriş',
             decisions: decisions,
           );
         }
@@ -2368,26 +2368,26 @@ class _ComputerLiteracyPracticeWidgetState
               choices: {
                 'download': 'Portal > Qurilma / Download',
                 'upload': 'Qurilma > Portal / Upload',
-                'public': 'Noma’lum ommaviy havolani ochish',
+                'public': 'Noma’lum ommaviy havolani oçiş',
               },
             ),
             (
               id: 'file_upload',
-              prompt: 'Javobni yuborishdan oldin nimani tasdiqlaysiz?',
+              prompt: 'Javobni yuborişdan oldin nimani tasdiqlaysiz?',
               answer: 'course',
               feedback:
-                  'Upload qurilmadan portalga yuboradi; fayl nomi va kursni tekshiring.',
+                  'Upload qurilmadan portalga yuboradi; fayl nomi va kursni tekşiring.',
               choices: {
-                'course': 'To‘g‘ri kurs va fayl nomi',
-                'public': 'Faylni hamma uchun ochiq ulashish',
-                'password': 'Parolni fayl yonida yuborish',
+                'course': 'Töğri kurs va fayl nomi',
+                'public': 'Faylni hamma uçun oçiq ulaşiş',
+                'password': 'Parolni fayl yonida yuboriş',
               },
             ),
           ];
           return _decisionForm(
             c,
-            title: 'Yuklab olish va portalga yuborish yo‘nalishini farqlang.',
-            submitLabel: 'Fayl yo‘nalishini tekshirish',
+            title: 'Yuklab oliş va portalga yuboriş yönalişini farqlang.',
+            submitLabel: 'Fayl yönalişini tekşiriş',
             decisions: decisions,
           );
         }
@@ -2397,7 +2397,7 @@ class _ComputerLiteracyPracticeWidgetState
             _textField('URL manzili', _firstController, c),
             const SizedBox(height: 8),
             AppButton(
-              text: 'Manzilni tekshirish',
+              text: 'Manzilni tekşiriş',
               onPressed: () {
                 final host =
                     Uri.tryParse(
@@ -2413,7 +2413,7 @@ class _ComputerLiteracyPracticeWidgetState
               },
             ),
             _label(
-              'Sinov brauzeri internetga ulanmaydi va hech narsa yuklab olmaydi.',
+              'Sinov brauzeri internetga ulanmaydi va heç narsa yuklab olmaydi.',
               c,
               size: 12,
             ),
@@ -2423,12 +2423,12 @@ class _ComputerLiteracyPracticeWidgetState
         return Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            _textField('Qidiruv so‘rovi', _firstController, c),
+            _textField('Qidiruv sörovi', _firstController, c),
             const SizedBox(height: 8),
             for (final result in const [
               ('Windows hujjatlari', 'support.microsoft.com'),
-              ('Windows qo‘llanmasi', 'learn.microsoft.com'),
-              ('Bepul yordamchi yuklab oling', 'unknown.example'),
+              ('Windows qöllanmasi', 'learn.microsoft.com'),
+              ('Bepul yordamçi yuklab oling', 'unknown.example'),
             ])
               RadioListTile<String>(
                 contentPadding: EdgeInsets.zero,
@@ -2437,7 +2437,7 @@ class _ComputerLiteracyPracticeWidgetState
                 subtitle: Text(result.$2),
               ),
             AppButton(
-              text: 'Manbani baholash',
+              text: 'Manbani baholaş',
               onPressed:
                   (_selected == 'support.microsoft.com' ||
                           _selected == 'learn.microsoft.com') &&
@@ -2452,10 +2452,10 @@ class _ComputerLiteracyPracticeWidgetState
           const decisions = <_ScenarioDecision>[
             (
               id: 'app_writer',
-              prompt: 'Maktabga ariza yozish',
+              prompt: 'Maktabga ariza yoziş',
               answer: 'writer',
               feedback:
-                  'Matn muharriri hujjat yozish va tahrirlash uchun ishlatiladi.',
+                  'Matn muharriri hujjat yoziş va tahrirlaş uçun işlatiladi.',
               choices: {
                 'writer': 'Matn muharriri',
                 'spreadsheet': 'Elektron jadval',
@@ -2464,9 +2464,9 @@ class _ComputerLiteracyPracticeWidgetState
             ),
             (
               id: 'app_budget',
-              prompt: 'Uy xarajatini hisoblash',
+              prompt: 'Uy xarajatini hisoblaş',
               answer: 'spreadsheet',
-              feedback: 'Elektron jadval sonlarni hisoblashga yordam beradi.',
+              feedback: 'Elektron jadval sonlarni hisoblaşga yordam beradi.',
               choices: {
                 'writer': 'Matn muharriri',
                 'spreadsheet': 'Elektron jadval',
@@ -2475,9 +2475,9 @@ class _ComputerLiteracyPracticeWidgetState
             ),
             (
               id: 'app_search',
-              prompt: 'Saytdan ma’lumot qidirish',
+              prompt: 'Saytdan ma’lumot qidiriş',
               answer: 'browser',
-              feedback: 'Brauzer veb-sahifalarni ochadi.',
+              feedback: 'Brauzer veb-sahifalarni oçadi.',
               choices: {
                 'writer': 'Matn muharriri',
                 'spreadsheet': 'Elektron jadval',
@@ -2488,7 +2488,7 @@ class _ComputerLiteracyPracticeWidgetState
           return _decisionForm(
             c,
             title: 'Har bir vazifaga mos ilovani tanlang.',
-            submitLabel: 'Tanlovlarni tekshirish',
+            submitLabel: 'Tanlovlarni tekşiriş',
             decisions: decisions,
           );
         }
@@ -2501,31 +2501,31 @@ class _ComputerLiteracyPracticeWidgetState
           const decisions = <_ScenarioDecision>[
             (
               id: 'update_store',
-              prompt: 'Microsoft Store ilovasini yangilash',
+              prompt: 'Microsoft Store ilovasini yangilaş',
               answer: 'store',
-              feedback: 'Store ilovalari Microsoft Store ichidan yangilanadi.',
+              feedback: 'Store ilovalari Microsoft Store içidan yangilanadi.',
               choices: choices,
             ),
             (
               id: 'update_windows',
-              prompt: 'Windows tizimini yangilash',
+              prompt: 'Windows tizimini yangilaş',
               answer: 'windows',
-              feedback: 'Tizim yangilanishlarini Windows Update boshqaradi.',
+              feedback: 'Tizim yangilanişlarini Windows Update boşqaradi.',
               choices: choices,
             ),
             (
               id: 'remove_app',
-              prompt: 'Keraksiz o‘yinni olib tashlash',
+              prompt: 'Keraksiz öyinni olib taşlaş',
               answer: 'apps',
               feedback:
-                  'O‘rnatilgan ilovalarni Settings > Apps bo‘limida boshqarasiz.',
+                  'Örnatilgan ilovalarni Settings > Apps bölimida boşqarasiz.',
               choices: choices,
             ),
           ];
           return _decisionForm(
             c,
-            title: 'Vazifaga mos Windows yo‘lini tanlang.',
-            submitLabel: 'Yo‘llarni tekshirish',
+            title: 'Vazifaga mos Windows yölini tanlang.',
+            submitLabel: 'Yöllarni tekşiriş',
             decisions: decisions,
           );
         }
@@ -2536,10 +2536,10 @@ class _ComputerLiteracyPracticeWidgetState
               prompt: 'Xatolik oynasidan qaysi qismini suratga olasiz?',
               answer: 'area',
               feedback:
-                  'Yordam uchun kerakli xato qismini oling, shaxsiy ma’lumotni berkitib qo‘ying.',
+                  'Yordam uçun kerakli xato qismini oling, şaxsiy ma’lumotni berkitib qöying.',
               choices: {
                 'area': 'Faqat kerakli xato qismi',
-                'desktop': 'Butun ish stoli va boshqa oynalar',
+                'desktop': 'Butun iş stoli va boşqa oynalar',
                 'password': 'Parol yozilgan joy',
               },
             ),
@@ -2548,31 +2548,31 @@ class _ComputerLiteracyPracticeWidgetState
               prompt: 'Rasmni qayerga joylaysiz?',
               answer: 'document',
               feedback:
-                  'Kerakli xato qismini izohli yordam hujjatiga qo‘shing.',
+                  'Kerakli xato qismini izohli yordam hujjatiga qöşing.',
               choices: {
-                'document': 'Yordam so‘raladigan hujjat',
-                'public': 'Ochiq ommaviy sahifa',
+                'document': 'Yordam söraladigan hujjat',
+                'public': 'Oçiq ommaviy sahifa',
                 'password': 'Parol bilan birga yuboriladigan xat',
               },
             ),
             (
               id: 'print_preview',
               prompt:
-                  'Ikki sahifali hujjatni chop etishdan oldin qayerda ko‘rasiz?',
+                  'Ikki sahifali hujjatni çop etişdan oldin qayerda körasiz?',
               answer: 'preview',
               feedback:
-                  'Print preview sahifalarning joylashuvini oldindan ko‘rsatadi.',
+                  'Print preview sahifalarning joylaşuvini oldindan körsatadi.',
               choices: {
                 'preview': 'Print preview / Предварительный просмотр',
-                'send': 'Darhol printerga yuborish',
-                'screenshot': 'Faqat skrinshotni ochish',
+                'send': 'Darhol printerga yuboriş',
+                'screenshot': 'Faqat skrinşotni oçiş',
               },
             ),
           ];
           return _decisionForm(
             c,
-            title: 'Skrinshot va chop etishdan oldin maxfiylikni tekshiring.',
-            submitLabel: 'Amallarni tekshirish',
+            title: 'Skrinşot va çop etişdan oldin maxfiylikni tekşiring.',
+            submitLabel: 'Amallarni tekşiriş',
             decisions: decisions,
           );
         }
@@ -2583,22 +2583,22 @@ class _ComputerLiteracyPracticeWidgetState
               prompt: 'Microsoft Store ilovasi',
               answer: 'trusted',
               feedback:
-                  'Rasmiy do‘kon ishonchli tarqatish manbalaridan biridir.',
+                  'Rasmiy dökon işonçli tarqatiş manbalaridan biridir.',
               choices: {
-                'trusted': 'Ishonchli manba',
-                'verify': 'Manzil va nashriyotchini tekshirish',
-                'avoid': 'Yuklab olishdan qochish',
+                'trusted': 'Işonçli manba',
+                'verify': 'Manzil va naşriyotçini tekşiriş',
+                'avoid': 'Yuklab olişdan qoçiş',
               },
             ),
             (
               id: 'install_vendor',
-              prompt: 'Ishlab chiqaruvchining rasmiy sayti',
+              prompt: 'Işlab çiqaruvçining rasmiy sayti',
               answer: 'verify',
-              feedback: 'Domen va nashriyotchini tekshirib keyin foydalaning.',
+              feedback: 'Domen va naşriyotçini tekşirib keyin foydalaning.',
               choices: {
-                'trusted': 'Hech tekshirmay yuklab olish',
-                'verify': 'Domenni tekshirib keyin foydalanish',
-                'avoid': 'Har doim bloklash',
+                'trusted': 'Heç tekşirmay yuklab oliş',
+                'verify': 'Domenni tekşirib keyin foydalaniş',
+                'avoid': 'Har doim bloklaş',
               },
             ),
             (
@@ -2606,18 +2606,18 @@ class _ComputerLiteracyPracticeWidgetState
               prompt: 'Noma’lum free-download sayti',
               answer: 'avoid',
               feedback:
-                  'Noma’lum tarqatuvchi o‘zgartirilgan yoki zararli o‘rnatgich berishi mumkin.',
+                  'Noma’lum tarqatuvçi özgartirilgan yoki zararli örnatgiç berişi mumkin.',
               choices: {
-                'trusted': 'Ishonchli deb qabul qilish',
-                'verify': 'Parol so‘rasa davom etish',
+                'trusted': 'Işonçli deb qabul qiliş',
+                'verify': 'Parol sörasa davom etiş',
                 'avoid': 'Yuklab olmaslik',
               },
             ),
           ];
           return _decisionForm(
             c,
-            title: 'Yuklab olish takliflarini xavfsizligiga qarab baholang.',
-            submitLabel: 'Manbalarni tekshirish',
+            title: 'Yuklab oliş takliflarini xavfsizligiga qarab baholang.',
+            submitLabel: 'Manbalarni tekşiriş',
             decisions: decisions,
           );
         }
@@ -2625,7 +2625,7 @@ class _ComputerLiteracyPracticeWidgetState
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             _label(
-              'Misol dastur: LibreOffice. Dastur o‘rnatmaymiz, faqat manbani tekshiramiz.',
+              'Misol dastur: LibreOffice. Dastur örnatmaymiz, faqat manbani tekşiramiz.',
               c,
             ),
             const SizedBox(height: 8),
@@ -2640,17 +2640,17 @@ class _ComputerLiteracyPracticeWidgetState
               title: const Text('free-office-download.example · noma’lum'),
             ),
             AppButton(
-              text: 'Manbani tekshirish',
+              text: 'Manbani tekşiriş',
               onPressed: _appSource == 'libreoffice.org' ? _finish : null,
             ),
-            if (_completed) _label('Haqiqiy dastur o‘rnatilmadi.', c, size: 12),
+            if (_completed) _label('Haqiqiy dastur örnatilmadi.', c, size: 12),
           ],
         );
       case 'capstone':
         return Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            _label('Loyihani bosqichma-bosqich virtual muhitda bajaring.', c),
+            _label('Loyihani bosqiçma-bosqiç virtual muhitda bajaring.', c),
             for (var i = 0; i < _capstone.length; i++)
               ListTile(
                 dense: true,
@@ -2691,8 +2691,8 @@ class _ComputerLiteracyPracticeWidgetState
                 answer: 'input',
                 feedback: 'Klaviatura matn va buyruqlarni kiritadi.',
                 choices: {
-                  'input': 'Kiritish',
-                  'output': 'Chiqarish',
+                  'input': 'Kiritiş',
+                  'output': 'Çiqariş',
                   'both': 'Ikkalasi',
                 },
               ),
@@ -2702,8 +2702,8 @@ class _ComputerLiteracyPracticeWidgetState
                 answer: 'input',
                 feedback: 'Mikrofon ovozni kompyuterga kiritadi.',
                 choices: {
-                  'input': 'Kiritish',
-                  'output': 'Chiqarish',
+                  'input': 'Kiritiş',
+                  'output': 'Çiqariş',
                   'both': 'Ikkalasi',
                 },
               ),
@@ -2711,10 +2711,10 @@ class _ComputerLiteracyPracticeWidgetState
                 id: 'device_monitor',
                 prompt: 'Monitor',
                 answer: 'output',
-                feedback: 'Monitor tasvirni chiqaradi.',
+                feedback: 'Monitor tasvirni çiqaradi.',
                 choices: {
-                  'input': 'Kiritish',
-                  'output': 'Chiqarish',
+                  'input': 'Kiritiş',
+                  'output': 'Çiqariş',
                   'both': 'Ikkalasi',
                 },
               ),
@@ -2722,10 +2722,10 @@ class _ComputerLiteracyPracticeWidgetState
                 id: 'device_printer',
                 prompt: 'Printer',
                 answer: 'output',
-                feedback: 'Printer ma’lumotni qog‘ozga chiqaradi.',
+                feedback: 'Printer ma’lumotni qoğozga çiqaradi.',
                 choices: {
-                  'input': 'Kiritish',
-                  'output': 'Chiqarish',
+                  'input': 'Kiritiş',
+                  'output': 'Çiqariş',
                   'both': 'Ikkalasi',
                 },
               ),
@@ -2733,10 +2733,10 @@ class _ComputerLiteracyPracticeWidgetState
                 id: 'device_speaker',
                 prompt: 'Karnay',
                 answer: 'output',
-                feedback: 'Karnay tovushni chiqaradi.',
+                feedback: 'Karnay tovuşni çiqaradi.',
                 choices: {
-                  'input': 'Kiritish',
-                  'output': 'Chiqarish',
+                  'input': 'Kiritiş',
+                  'output': 'Çiqariş',
                   'both': 'Ikkalasi',
                 },
               ),
@@ -2745,10 +2745,10 @@ class _ComputerLiteracyPracticeWidgetState
                 prompt: 'Sensorli ekran',
                 answer: 'both',
                 feedback:
-                    'Sensorli ekran teginishni qabul qiladi va tasvirni ko‘rsatadi.',
+                    'Sensorli ekran teginişni qabul qiladi va tasvirni körsatadi.',
                 choices: {
-                  'input': 'Kiritish',
-                  'output': 'Chiqarish',
+                  'input': 'Kiritiş',
+                  'output': 'Çiqariş',
                   'both': 'Ikkalasi',
                 },
               ),
@@ -2756,8 +2756,8 @@ class _ComputerLiteracyPracticeWidgetState
             return _decisionForm(
               c,
               title:
-                  'Har bir qurilma axborotni kiritadimi, chiqaradimi yoki ikkalasini bajaradimi?',
-              submitLabel: 'Guruhlarni tekshirish',
+                  'Har bir qurilma axborotni kiritadimi, çiqaradimi yoki ikkalasini bajaradimi?',
+              submitLabel: 'Guruhlarni tekşiriş',
               decisions: decisions,
             );
           }
@@ -2766,7 +2766,7 @@ class _ComputerLiteracyPracticeWidgetState
               id: 'part_keyboard',
               prompt: 'Klaviatura',
               answer: 'hardware',
-              feedback: 'Klaviatura ushlab ishlatiladigan jismoniy qurilma.',
+              feedback: 'Klaviatura uşlab işlatiladigan jismoniy qurilma.',
               choices: {
                 'hardware': 'Hardware · qurilma',
                 'software': 'Software · dastur',
@@ -2796,7 +2796,7 @@ class _ComputerLiteracyPracticeWidgetState
               id: 'part_monitor',
               prompt: 'Monitor',
               answer: 'hardware',
-              feedback: 'Monitor jismoniy chiqarish qurilmasi.',
+              feedback: 'Monitor jismoniy çiqariş qurilmasi.',
               choices: {
                 'hardware': 'Hardware · qurilma',
                 'software': 'Software · dastur',
@@ -2817,7 +2817,7 @@ class _ComputerLiteracyPracticeWidgetState
             c,
             title:
                 'Buyumlarni jismoniy qurilma yoki dastur sifatida tasniflang.',
-            submitLabel: 'Javoblarni tekshirish',
+            submitLabel: 'Javoblarni tekşiriş',
             decisions: decisions,
           );
         }
@@ -2826,7 +2826,7 @@ class _ComputerLiteracyPracticeWidgetState
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               _label(
-                'O‘quvchi haftada uch joyda onlayn darsga qatnashadi. Qaysi qurilma mos?',
+                'Öquvçi haftada uç joyda onlayn darsga qatnaşadi. Qaysi qurilma mos?',
                 c,
               ),
               RadioListTile<String>(
@@ -2837,28 +2837,28 @@ class _ComputerLiteracyPracticeWidgetState
               RadioListTile<String>(
                 contentPadding: EdgeInsets.zero,
                 value: 'noutbuk',
-                title: const Text('Noutbuk · ko‘chirish qulay · batareyali'),
+                title: const Text('Noutbuk · köçiriş qulay · batareyali'),
               ),
               AppButton(
-                text: 'Mos qurilmani tekshirish',
+                text: 'Mos qurilmani tekşiriş',
                 onPressed: _selected == 'noutbuk' ? _finish : null,
               ),
             ],
           );
         }
         if (variant == ComputerSimulatorVariant.orientationSafety) {
-          const correct = 'Suyuqlikni uzoqlashtirish → saqlash → Shut down';
+          const correct = 'Suyuqlikni uzoqlaştiriş → saqlaş → Shut down';
           return Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               _label(
-                'Kompyuter yaqinida suyuqlik bor, ish ham ochiq. Xavfsiz tartibni tanlang.',
+                'Kompyuter yaqinida suyuqlik bor, iş ham oçiq. Xavfsiz tartibni tanlang.',
                 c,
               ),
               for (final choice in const [
                 correct,
-                'Tokni uzish → suvni artish → saqlash',
-                'Klaviaturaga matn yozishda davom etish',
+                'Tokni uziş → suvni artiş → saqlaş',
+                'Klaviaturaga matn yozişda davom etiş',
               ])
                 RadioListTile<String>(
                   contentPadding: EdgeInsets.zero,
@@ -2866,21 +2866,21 @@ class _ComputerLiteracyPracticeWidgetState
                   title: Text(choice),
                 ),
               AppButton(
-                text: 'Tartibni tekshirish',
+                text: 'Tartibni tekşiriş',
                 onPressed: _selected == correct ? _finish : null,
               ),
             ],
           );
         }
         const options = [
-          'Dastur ochish → matn yozish → faylni saqlash',
-          'Avval o‘chirish → keyin fayl yaratish',
+          'Dastur oçiş → matn yoziş → faylni saqlaş',
+          'Avval öçiriş → keyin fayl yaratiş',
           'Monitor — bu hujjat saqlaydigan dastur',
         ];
         return Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            _label('Topshiriq uchun to‘g‘ri ish tartibini tanlang.', c),
+            _label('Topşiriq uçun töğri iş tartibini tanlang.', c),
             for (final option in options)
               RadioListTile<String>(
                 contentPadding: EdgeInsets.zero,
@@ -2888,28 +2888,28 @@ class _ComputerLiteracyPracticeWidgetState
                 title: Text(option),
               ),
             AppButton(
-              text: 'Tartibni tekshirish',
+              text: 'Tartibni tekşiriş',
               onPressed: _selected == options.first ? _finish : null,
             ),
           ],
         );
       default:
-        return _label('Ushbu mashq turi uchun amal qo‘llanmagan.', c);
+        return _label('Uşbu maşq turi uçun amal qöllanmagan.', c);
     }
   }
 
   String _partDescription(String part) => switch (part) {
-    'CPU' => 'Buyruqlarni hisoblab, dastur ishini bajaradi.',
-    'RAM' => 'Ochiq dasturlar foydalanadigan vaqtinchalik xotira.',
+    'CPU' => 'Buyruqlarni hisoblab, dastur işini bajaradi.',
+    'RAM' => 'Oçiq dasturlar foydalanadigan vaqtinçalik xotira.',
     'SSD/HDD' =>
-      'Fayl va dasturlarni uzoq muddat saqlaydi; SSD flesh xotira, HDD magnit diskdan foydalanadi.',
+      'Fayl va dasturlarni uzoq muddat saqlaydi; SSD fleş xotira, HDD magnit diskdan foydalanadi.',
     'Motherboard' =>
-      'Asosiy qismlar va ularning ulanishlarini bir-biriga bog‘laydi.',
-    'Monitor' => 'Tasvir va matnni ekranda ko‘rsatadi.',
+      'Asosiy qismlar va ularning ulanişlarini bir-biriga boğlaydi.',
+    'Monitor' => 'Tasvir va matnni ekranda körsatadi.',
     'Klaviatura' => 'Harf va buyruqlarni kompyuterga kiritadi.',
     'Sichqoncha' =>
-      'Ko‘rsatkichni siljitish va buyruq berish uchun ishlatiladi.',
-    _ => 'Ushbu qismning vazifasi darsda ko‘rsatilmagan.',
+      'Körsatkiçni siljitiş va buyruq beriş uçun işlatiladi.',
+    _ => 'Uşbu qismning vazifasi darsda körsatilmagan.',
   };
 
   @override
@@ -2995,7 +2995,7 @@ class _ComputerLiteracyPracticeWidgetState
               ),
               const SizedBox(height: 10),
               AppButton(
-                text: 'Mashqni qayta boshlash',
+                text: 'Maşqni qayta boşlaş',
                 variant: AppButtonVariant.outline,
                 onPressed: _reset,
               ),
@@ -3004,7 +3004,7 @@ class _ComputerLiteracyPracticeWidgetState
                 Semantics(
                   liveRegion: true,
                   child: Text(
-                    'Mashq bajarildi.',
+                    'Maşq bajarildi.',
                     style: AppTypography.ui(
                       fontSize: 12,
                       fontWeight: FontWeight.w700,

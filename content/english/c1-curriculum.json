@@ -1626,7 +1626,7 @@
             ],
             "explanation": "Natural verb-noun collocations (\"mitigate exposure\", \"cap overruns\", \"trigger a reserve\") distinguish C1 writing.",
             "explanationRu": "Точные глагольно-именные коллокации отличают профессиональное письмо C1.",
-            "wrongFeedback": "Har bir fe’l qaysi moliyaviy yoki xavf tushunçasi bilan tabiiy qöllanişini tekşiring.",
+            "wrongFeedback": "Har bir fe’l qaysi moliyaviy yoki xavf tuşunçasi bilan tabiiy qöllanişini tekşiring.",
             "wrongFeedbackRu": "Проверьте сочетаемость каждого глагола с проектным термином."
           }
         }
@@ -1962,7 +1962,7 @@
             "correctIndex": 0,
             "mistakeFeedbackByOption": {
               "Pursuant to HVAC Annex 4.2, particulate attenuation coefficients reached a 95% confidence threshold across Tier-2 zones.": {
-                "uz": "Bu haddan taşqari og‘ir texnik jargon bölib, mutaxassislarga mos, ota-onalarga emas.",
+                "uz": "Bu haddan taşqari oğir texnik jargon bölib, mutaxassislarga mos, ota-onalarga emas.",
                 "ru": "Слишком тяжёлый технический жаргон, подходящий для инженеров, но не для родителей."
               },
               "Complex although the filtration engineering is, read the attached forty-page mechanical schematic to learn more.": {
@@ -1976,7 +1976,7 @@
             },
             "explanation": "Leading with the concrete impact for Monday and reassuring parents about unchanged schedules matches C1 audience calibration.",
             "explanationRu": "Чёткий практический эффект с понедельника без лишнего жаргона идеально соответствует аудитории родителей.",
-            "wrongFeedback": "Jargonsiz, aniq va ota-onaga darhol tushunarli amaliy xulosani tanlang.",
+            "wrongFeedback": "Jargonsiz, aniq va ota-onaga darhol tuşunarli amaliy xulosani tanlang.",
             "wrongFeedbackRu": "Выберите ясную практическую формулировку без технического жаргона и небрежности."
           }
         },

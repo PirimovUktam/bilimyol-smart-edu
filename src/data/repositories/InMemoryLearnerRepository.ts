@@ -19,6 +19,7 @@ import { PLACEMENT_QUESTIONS } from '@/data/datasources/questions';
 import { SEED_LESSONS } from '@/data/datasources/lessons';
 import { SEED_ROADMAP_NODES } from '@/data/datasources/roadmaps';
 import { getQuestionAnswerKey } from '@/core/runtime/questionAnswerKeys';
+import { normalizeUzbekData, updatedCourseText } from '@/core/locales/uzbekAlphabet';
 import { computeQuestionContentHash } from '@/domain/variants/contentHash';
 import { CURATED_VARIANT_BANK_QUESTIONS } from '@/domain/variants/curatedBank';
 import { deriveDemoSeed } from '@/domain/variants/prng';
@@ -629,7 +630,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
         : minWords > 0
         ? (lang === 'ru'
             ? `Нужно минимум ${minWords} слов (сейчас: ${words}). Дополните текст и отправьте снова.`
-            : `Kamida ${minWords} ta so‘z yozing (hozir: ${words} ta). Matnni to‘ldirib qayta topshiring.`)
+            : `Kamida ${minWords} ta söz yozing (hozir: ${words} ta). Matnni töldirib qayta topşiring.`)
         : (lang === 'ru'
             ? 'Пожалуйста, сначала напишите свой ответ (не менее 3 символов).'
             : 'Iltimos, avval javobingizni yozing (kamida 3 ta belgi).');
@@ -736,8 +737,11 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     return {
       isCorrect,
       correctIndex,
-      correctOption,
-      explanation,
+      correctOption:
+        lang === 'uz' && typeof correctOption === 'string'
+          ? updatedCourseText(correctOption, request.courseId)
+          : correctOption,
+      explanation: lang === 'uz' ? updatedCourseText(explanation, request.courseId) : explanation,
       newSkillScore: newScoreVal,
       overallScore,
       xpAwarded,
@@ -1041,7 +1045,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     };
     return {
       status: 'issued',
-      question: JSON.parse(JSON.stringify(rec.question)),
+      question: normalizeUzbekData(JSON.parse(JSON.stringify(rec.question)), rec.courseId),
       variant,
       replayed: flags.replayed,
       reused: flags.reused,

@@ -94,7 +94,7 @@ const DEMO_CHAPTERS = [
     title: '8. Amaliyot va Server-Side Scoring',
     timestamp: '01:18 - 01:30',
     secondsStart: 78,
-    description: 'Javoblar PostgreSQL RPC orqali serverda xavfsiz tekşiriladi, anti-cheat ball soxtalaştirişni tösadi.',
+    description: 'Javoblar PostgreSQL RPC orqali serverda xavfsiz tekşiriladi, anti-çeat ball soxtalaştirişni tösadi.',
     screen: 'lesson',
     highlightBadge: 'Amaliyot & Scoring',
   },
@@ -357,7 +357,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                   }}
                   onPause={() => setIsVideoPlaying(false)}
                   onError={() => {
-                    setVideoError('Video formatini avtomatik yuklaşda cheklov yuz berdi. Quyidagi havolalar orqali töğridan-töğri oçing.');
+                    setVideoError('Video formatini avtomatik yuklaşda çeklov yuz berdi. Quyidagi havolalar orqali töğridan-töğri oçing.');
                   }}
                 >
                   <source src="/videos/bilimyol-pitch-demo.mp4" type="video/mp4" />
@@ -577,7 +577,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                       </div>
                       <div className="space-y-2 max-w-lg">
                         <span className="text-xs text-emerald-800 font-bold uppercase tracking-wider">
-                          5-Qadam: Server-Side Scoring & Anti-Cheat
+                          5-Qadam: Server-Side Scoring & Anti-Çeat
                         </span>
                         <h3 className="text-2xl sm:text-3xl font-black text-white">
                           Serverda Xolis Tekşiruv & +20 XP
@@ -661,7 +661,7 @@ export const DemoShowcaseView: React.FC<DemoShowcaseViewProps> = ({
                           0-100% Bilim Matritsasi (Knowledge Map)
                         </h3>
                         <p className="text-xs text-slate-300">
-                          Har bir mavzuning özlaştiriş foizi va zaif/kuchli nuqtalar aniq tahlil qilinadi.
+                          Har bir mavzuning özlaştiriş foizi va zaif/kuçli nuqtalar aniq tahlil qilinadi.
                         </p>
                       </div>
                     </motion.div>

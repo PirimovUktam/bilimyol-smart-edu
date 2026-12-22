@@ -102,8 +102,8 @@ void main() {
           ),
         );
 
-        expect(find.text('SUM ni hisoblash'), findsOneWidget);
-        expect(find.text('AVERAGE ni hisoblash'), findsOneWidget);
+        expect(find.text('SUM ni hisoblaş'), findsOneWidget);
+        expect(find.text('AVERAGE ni hisoblaş'), findsOneWidget);
       },
     );
   });

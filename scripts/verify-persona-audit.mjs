@@ -59,7 +59,34 @@ check('Alphabet converter (Web & Flutter) unified without course exclusions', ()
     !/o‘|g‘|O‘|G‘/.test(logicStr),
     'content/logic/published.json still contains legacy o‘/g‘ digraphs',
   );
-  return 'Web & Flutter active for all courses, Logic normalized';
+  // Ensure zero legacy apostrophe/caron Uzbek leaks in core locale & Edge Function surfaces
+  const strictCleanFiles = [
+    'src/core/locales/messages.ts',
+    'src/features/admin-platform/i18n.ts',
+    'mobile/lib/core/l10n/app_strings.dart',
+    'supabase/functions/learning-notifications/index.ts',
+  ];
+  for (const rel of strictCleanFiles) {
+    const content = fs.readFileSync(path.join(ROOT, rel), 'utf8');
+    assert(
+      !/[oOgG][‘ʻ]|BilimYo[‘ʻ']l|[šŠčČ]/.test(content),
+      `${rel} contains legacy Uzbek apostrophe/caron characters`,
+    );
+  }
+  const yolchiEdge = fs.readFileSync(path.join(ROOT, 'supabase/functions/yolchi-tutor/index.ts'), 'utf8');
+  assert(
+    yolchiEdge.includes('normalizeUzbekResponse'),
+    'supabase/functions/yolchi-tutor/index.ts must post-process Uzbek responses with normalizeUzbekResponse',
+  );
+  const yolchiNonRuleLines = yolchiEdge
+    .split('\n')
+    .filter((line) => !line.includes('O‘/o‘ → Ö/ö'))
+    .join('\n');
+  assert(
+    !/[oOgG][‘ʻ]|BilimYo[‘ʻ']l|[šŠčČ]/.test(yolchiNonRuleLines),
+    'supabase/functions/yolchi-tutor/index.ts still contains legacy Uzbek strings',
+  );
+  return 'Web, Flutter & Edge Functions unified on new Uzbek alphabet (ö, ğ, ş, ç) with zero locale/edge leaks';
 });
 
 // 2. Full RU coverage (Math 79, Physics 51+24, CL 62+22)

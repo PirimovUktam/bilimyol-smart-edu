@@ -1,4 +1,4 @@
-﻿import { useId, useMemo, useState } from 'react';
+import { useId, useMemo, useState } from 'react';
 import {
   Activity, AtSign, Check, Clock, Database, Lock, Minus, RefreshCw, ShieldCheck,
 } from 'lucide-react';
@@ -209,7 +209,7 @@ function UsernamePolicyTab() {
             <dd className="mt-1.5 text-xs leading-relaxed text-slatefine">
               Röyxatdan ötişda <code className="font-mono text-[11px] text-ink">profiles_username_guard</code> triggeri
               foydalanuvçi ismi (özbek lotin va kirill transliteratsiyasi) yoki email qismidan oqilona bazaviy nom
-              yasaydi. Parallel so’rovlar <code className="font-mono text-[11px] text-ink">pg_advisory_xact_lock</code>{' '}
+              yasaydi. Parallel sörovlar <code className="font-mono text-[11px] text-ink">pg_advisory_xact_lock</code>{' '}
               orqali navbatga qöyiladi, şuning uçun röyxatdan ötiş heç qaçon username töqnaşuvi sababli uzilmaydi.
             </dd>
           </div>
@@ -448,7 +448,7 @@ function SystemInfoTab() {
       body: 'Oxirgi 30 ta Asia/Tashkent kalendar kuni (bugun - 29 dan bugungaça) davomida kamida bir marta real öquv faoliyati qayd etilgan noyob student hisoblar soni.',
     },
     {
-      title: 'Faol vaqt (5 daqiqalik heartbeat chegarasi)',
+      title: 'Faol vaqt (5 daqiqalik heartbeat çegarasi)',
       body: 'Öquvçi oynasi faol bölgan paytda yuboriladigan heartbeat signallari orasidagi farq 5 daqiqadan oşmasa faol vaqt sifatida qöşiladi. Oçiq qoldirilgan nofaol sahifa (idle) öqiş vaqtiga hisoblanmaydi.',
     },
     {

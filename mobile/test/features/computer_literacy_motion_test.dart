@@ -21,12 +21,12 @@ void main() {
     await tester.ensureVisible(next);
     await tester.tap(next);
     await tester.pump();
-    expect(tester.widget<Text>(currentStep).data, contains('2/5. Asosiy qismlar tekshiriladi'));
+    expect(tester.widget<Text>(currentStep).data, contains('2/5. Asosiy qismlar tekşiriladi'));
     expect(tester.widget<AnimatedAlign>(find.byKey(const ValueKey('computer_boot_indicator'))).duration, Duration.zero);
     final play = find.byKey(const ValueKey('computer_boot_play'));
     expect(tester.widget<OutlinedButton>(play).onPressed, isNull);
     await tester.pump(const Duration(milliseconds: 2200));
-    expect(tester.widget<Text>(currentStep).data, contains('2/5. Asosiy qismlar tekshiriladi'));
+    expect(tester.widget<Text>(currentStep).data, contains('2/5. Asosiy qismlar tekşiriladi'));
     await tester.tap(find.byKey(const ValueKey('computer_boot_reset')));
     await tester.pump();
     expect(tester.widget<Text>(currentStep).data, contains('1/5. Quvvat beriladi'));
@@ -45,10 +45,10 @@ void main() {
     await tester.tap(play);
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 2200));
-    expect(tester.widget<Text>(currentStep).data, contains('2/5. Asosiy qismlar tekshiriladi'));
+    expect(tester.widget<Text>(currentStep).data, contains('2/5. Asosiy qismlar tekşiriladi'));
     await tester.tap(play);
     await tester.pump();
     await tester.pump(const Duration(seconds: 3));
-    expect(tester.widget<Text>(currentStep).data, contains('2/5. Asosiy qismlar tekshiriladi'));
+    expect(tester.widget<Text>(currentStep).data, contains('2/5. Asosiy qismlar tekşiriladi'));
   });
 }

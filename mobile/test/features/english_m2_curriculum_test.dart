@@ -324,7 +324,7 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(find.byKey(const Key('retry_new_variant_btn')), findsOneWidget);
-      expect(find.text('Yangi misol bilan qayta urinish'), findsOneWidget);
+      expect(find.text('Yangi misol bilan qayta uriniş'), findsOneWidget);
 
       // Speaking prompt self-assessment renders sample response & rubric checkboxes
       await container.read(lessonSessionNotifierProvider.notifier).startLesson('lesson_eng_a1_m1_speaking');
@@ -787,7 +787,7 @@ void main() {
 
       expect(find.text('Mavzuni mustahkamlaş'), findsOneWidget);
       expect(find.byKey(const Key('retry_new_variant_btn')), findsOneWidget);
-      expect(find.text('Yangi misol bilan qayta urinish'), findsOneWidget);
+      expect(find.text('Yangi misol bilan qayta uriniş'), findsOneWidget);
 
       // Open ReinforcementSheet for q_eng_a1_u3_cp_reinf (skill_eng_listening)
       final reinfBtn = find.text('Mavzuni mustahkamlaş');

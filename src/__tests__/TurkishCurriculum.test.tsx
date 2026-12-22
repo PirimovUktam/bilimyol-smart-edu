@@ -350,7 +350,7 @@ describe('BilimYo‘l Turkish Language Experience (CEFR A1–C2 + TYS B2–C1)',
       />,
     );
     expect(vocabBankHtml).toContain('randevu');
-    expect(vocabBankHtml).toContain('Lug‘at banki');
+    expect(vocabBankHtml).toContain('Luğat banki');
 
     const exitHtml = renderToStaticMarkup(
       <TurkishLevelExitSummary

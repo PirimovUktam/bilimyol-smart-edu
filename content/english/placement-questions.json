@@ -621,7 +621,7 @@
       "wrongFeedbackRu": "Подумайте, как резервные батареи влияют на негативные последствия перебоев сети.",
       "mistakeFeedbackByOption": {
         "aggravate": {
-          "uz": "«Aggravate» — yanada og‘irlaştirmoq, zaxira batareya maqsadiga teskari.",
+          "uz": "«Aggravate» — yanada oğirlaştirmoq, zaxira batareya maqsadiga teskari.",
           "ru": "«Aggravate» — усугубить, противоположно цели резервного питания."
         },
         "fabricate": {

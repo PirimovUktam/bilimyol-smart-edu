@@ -808,7 +808,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
                 <p className="text-xs font-semibold text-rose-600 dark:text-rose-400">
                   {language === 'ru'
                     ? 'CEFR A1–C2 полный курс и подготовка к TYS B2–C1 · 27 модулей · 189 уроков · 3 полных TYS Mock · Живые диалоги, карусель и студия речи'
-                    : 'CEFR A1–C2 to‘liq kurs va TYS B2–C1 tayyorgarlik · 27 modul · 189 dars · 3 ta to‘liq TYS Mock · Jonli audio, karusel va gapirish studiyasi'}
+                    : 'CEFR A1–C2 töliq kurs va TYS B2–C1 tayyorgarlik · 27 modul · 189 dars · 3 ta töliq TYS Mock · Jonli audio, karusel va gapiriş studiyasi'}
                 </p>
               )}
               <h2 className="heading text-lg font-extrabold">

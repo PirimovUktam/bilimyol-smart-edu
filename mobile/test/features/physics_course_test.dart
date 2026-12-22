@@ -49,7 +49,7 @@ void main() {
       expect(reinfStep.stepNumber, 10, reason: lessonId);
       expect(
         reinfStep.title,
-        startsWith('10. Mustahkamlash mashqlari'),
+        startsWith('10. Mustahkamlaş maşqlari'),
         reason: lessonId,
       );
       expect(
@@ -229,7 +229,7 @@ void main() {
     await tester.ensureVisible(recordBtn);
     await tester.tap(recordBtn);
     await tester.pump();
-    expect(find.textContaining('1 ta o‘lchov'), findsOneWidget);
+    expect(find.textContaining('1 ta ölçov'), findsOneWidget);
 
     // Confirm experiment conclusion.
     await tester.ensureVisible(completeFinder);
@@ -354,7 +354,7 @@ void main() {
     session.markComputerActivityCompleted(physLesson.steps[6].id);
     session.jumpToStep(9, uiLocale: 'uz');
     await tester.pumpAndSettle();
-    expect(find.text('Mustahkamlash mashqi'), findsOneWidget);
+    expect(find.text('Mustahkamlaş maşqi'), findsOneWidget);
 
     await tester.pumpWidget(
       UncontrolledProviderScope(
@@ -410,7 +410,7 @@ void main() {
       const {'rodPct': 50, 'fuelMassG': 2.35, 'generations': 6},
     );
     expect(reactor.readouts.firstWhere((r) => r.symbol == 'k').rawValue, closeTo(1.0, 1e-6));
-    expect(reactor.readouts.firstWhere((r) => r.symbol == 'E_to‘l').rawValue, closeTo(192, 1e-3));
+    expect(reactor.readouts.firstWhere((r) => r.symbol == 'E_töl').rawValue, closeTo(192, 1e-3));
 
     final damp = evaluatePhysicsSimulationDart(
       'resonance_damping',

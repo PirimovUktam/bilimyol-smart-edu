@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import '../../core/l10n/uzbek_alphabet.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/entities/learning_path_node.dart';
 import '../../domain/entities/lesson.dart';
@@ -11,7 +12,10 @@ import 'turkish_curriculum.g.dart';
 const String turkishCourseId = 'course_turkish_01';
 
 final Map<String, dynamic> _document = Map<String, dynamic>.from(
-  jsonDecode(turkishCurriculumJson) as Map,
+  normalizeUzbekJson(
+    jsonDecode(turkishCurriculumJson) as Map,
+    courseId: turkishCourseId,
+  ) as Map,
 );
 final Map<String, dynamic> _course = Map<String, dynamic>.from(
   _document['course'] as Map,

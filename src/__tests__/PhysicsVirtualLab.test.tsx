@@ -146,7 +146,7 @@ describe('PhysicsVirtualLab & PhysicsSceneSvg Component Suite', () => {
     const findButton = (label: string) =>
       collectElements(tree, (el) => el.type === 'button' && textContent(el).includes(label))[0];
 
-    expect(findButton('Tajriba xulosasini tasdiqlash')?.props.disabled).toBe(true);
+    expect(findButton('Tajriba xulosasini tasdiqlaş')?.props.disabled).toBe(true);
 
     // 1. Select wrong prediction hypothesis first -> must NOT use low-contrast bg-amber-50 with text-ink
     const wrongPredBtn = collectElements(tree, (el) => el.props['data-prediction-option'] === 1)[0];
@@ -162,7 +162,7 @@ describe('PhysicsVirtualLab & PhysicsSceneSvg Component Suite', () => {
     tree = mount();
     expect(textContent(tree)).toContain('Taxminingiz asosli!');
     // Still disabled until parameter slider or measurement interaction occurs
-    expect(findButton('Tajriba xulosasini tasdiqlash')?.props.disabled).toBe(true);
+    expect(findButton('Tajriba xulosasini tasdiqlaş')?.props.disabled).toBe(true);
 
     // 2. Adjust Force slider F -> 50 N (m=5, mu=0.2 => f=10 N => a = (50-10)/5 = 8 m/s²)
     const sliders = collectElements(tree, (el) => el.type === 'input' && el.props.type === 'range');
@@ -172,12 +172,12 @@ describe('PhysicsVirtualLab & PhysicsSceneSvg Component Suite', () => {
     expect(textContent(tree)).toContain('a = 8');
 
     // 3. Record measurement row in table
-    (findButton('O‘lchovni yozish').props.onClick as () => void)();
+    (findButton('Ölçovni yoziş').props.onClick as () => void)();
     tree = mount();
-    expect(textContent(tree)).toContain('Tajriba o‘lchovlari jadvali (1)');
+    expect(textContent(tree)).toContain('Tajriba ölçovlari jadvali (1)');
 
     // 4. Confirm conclusion -> invokes onComplete
-    const concludeBtn = findButton('Tajriba xulosasini tasdiqlash');
+    const concludeBtn = findButton('Tajriba xulosasini tasdiqlaş');
     expect(concludeBtn.props.disabled).toBe(false);
     (concludeBtn.props.onClick as () => void)();
     expect(onComplete).toHaveBeenCalledTimes(1);
@@ -185,11 +185,11 @@ describe('PhysicsVirtualLab & PhysicsSceneSvg Component Suite', () => {
     expect(textContent(tree)).toContain('Ilmiy xulosa:');
 
     // 5. Reset -> clears trials, resets F back to 30 N, disables conclusion button, invokes onReset
-    (findButton('Qayta boshlash').props.onClick as () => void)();
+    (findButton('Qayta boşlaş').props.onClick as () => void)();
     expect(onReset).toHaveBeenCalledTimes(1);
     tree = mount();
-    expect(textContent(tree)).not.toContain('Tajriba o‘lchovlari jadvali');
-    expect(findButton('Tajriba xulosasini tasdiqlash')?.props.disabled).toBe(true);
+    expect(textContent(tree)).not.toContain('Tajriba ölçovlari jadvali');
+    expect(findButton('Tajriba xulosasini tasdiqlaş')?.props.disabled).toBe(true);
   });
 
   it('keeps vector_addition within [0..400]x[0..220] viewBox and traces forward rays + virtual extensions across all thin_lens_optics regimes', () => {

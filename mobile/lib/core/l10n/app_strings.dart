@@ -2,6 +2,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 
+import 'uzbek_alphabet.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/entities/skill_score.dart';
 import '../../domain/personalization/skill_scoring_engine.dart';
@@ -35,7 +36,8 @@ class AppStrings {
 
   static AppStrings forCode(String code) => code == 'ru' ? ru : uz;
 
-  String _t(String uzText, String ruText) => isRu ? ruText : uzText;
+  String _t(String uzText, String ruText) =>
+      isRu ? ruText : updatedUzbekSpelling(uzText);
 
   // --- Brand & Core Nav ---
   String get brandTag => 'Smart Edu';
@@ -156,14 +158,14 @@ class AppStrings {
   String get demoEnterAction =>
       _t('Namuna hisobi bilan kiriş', 'Войти с демо-аккаунтом');
   String get demoLessonGateTitle =>
-      _t('Namuna rejimida birinchi dars ochiq', 'Первый урок открыт в деморежиме');
+      _t('Namuna rejimida birinçi dars oçiq', 'Первый урок открыт в деморежиме');
   String get demoLessonGateDescription => _t(
-    'Ikkinchi darsdan boshlab davom etish uchun ro‘yxatdan o‘ting yoki hisobingizga kiring.',
+    'Ikkinçi darsdan boşlab davom etiş uçun röyxatdan öting yoki hisobingizga kiring.',
     'Чтобы продолжить со второго урока, зарегистрируйтесь или войдите в аккаунт.',
   );
   String get demoLessonGateRegisterAction =>
-      _t('Ro‘yxatdan o‘tish', 'Зарегистрироваться');
-  String get demoLessonGateLoginAction => _t('Kirish', 'Войти');
+      _t('Röyxatdan ötiş', 'Зарегистрироваться');
+  String get demoLessonGateLoginAction => _t('Kiriş', 'Войти');
   String get registerAction => _t('Röyxatdan ötiş', 'Регистрация');
   String get registerHeading =>
       _t('Yangi hisob yaratiş', 'Создать новый аккаунт');
@@ -401,29 +403,29 @@ class AppStrings {
   String get reinforceTopicBtn =>
       _t('Mavzuni mustahkamlaş', 'Закрепить тему');
   String get retryWithNewVariant => _t(
-    'Yangi misol bilan qayta urinish',
+    'Yangi misol bilan qayta uriniş',
     'Попробовать с новым заданием',
   );
   String get preparingVariant => _t(
-    'Yangi topshiriq tayyorlanmoqda…',
+    'Yangi topşiriq tayyorlanmoqda…',
     'Подготавливаем новое задание…',
   );
   String get yolchiNextExampleHint => _t(
-    'Endi shu qoidani boshqa misolda sinab ko‘ramiz.',
+    'Endi şu qoidani boşqa misolda sinab köramiz.',
     'Теперь проверим это правило на другом примере.',
   );
   String get variantExhaustedNotice => _t(
-    'Bu mavzu bo‘yicha yangi topshiriq tayyorlanmoqda. Yo‘lchi tushuntirishini ko‘rib chiqing va birozdan so‘ng qayta urinib ko‘ring.',
+    'Bu mavzu böyiça yangi topşiriq tayyorlanmoqda. Yölçi tuşuntirişini körib çiqing va birozdan söng qayta urinib köring.',
     'По этой теме готовится новое задание. Изучите объяснение Yölçi и повторите попытку чуть позже.',
   );
-  String get recheckVariant => _t('Qayta tekshirish', 'Проверить снова');
-  String get getNewVariant => _t('Yangi variant olish', 'Получить новый вариант');
+  String get recheckVariant => _t('Qayta tekşiriş', 'Проверить снова');
+  String get getNewVariant => _t('Yangi variant oliş', 'Получить новый вариант');
   String get needsVariantDescription => _t(
-    'Oldingi savolda xato qayd etilgan. Davom etish uchun yangi topshiriq variantini oling.',
+    'Oldingi savolda xato qayd etilgan. Davom etiş uçun yangi topşiriq variantini oling.',
     'В предыдущем задании была ошибка. Получите новый вариант задания, чтобы продолжить.',
   );
   String get variantError => _t(
-    'Yangi topshiriqni yuklab bo‘lmadi. Qayta urinib ko‘ring.',
+    'Yangi topşiriqni yuklab bölmadi. Qayta urinib köring.',
     'Не удалось загрузить новое задание. Повторите попытку.',
   );
   String get interactiveGraphTitle => _t(
@@ -753,7 +755,7 @@ class AppStrings {
     SubjectType.turkish => _t('Xorijiy til', 'Иностранный язык'),
   };
   String get entryPhysics => _t(
-    'Fizik hodisalarni virtual laboratoriyalar, grafiklar va Milliy sertifikat A+ masalalari orqali bosqichma-bosqich o‘zlashtirish.',
+    'Fizik hodisalarni virtual laboratoriyalar, grafiklar va Milliy sertifikat A+ masalalari orqali bosqiçma-bosqiç özlaştiriş.',
     'Освоение физики от базовых явлений и виртуальных лабораторий до задач уровня A+ Национального сертификата.',
   );
   String get entryTurkish => _t(

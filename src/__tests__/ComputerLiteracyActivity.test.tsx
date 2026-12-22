@@ -85,7 +85,7 @@ describe('ComputerLiteracyActivity mouse and keyboard practice', () => {
     const first = render(activity('mouse'), onComplete);
     const file = findElement(first.tree, (element) => element.type === 'button' && element.props.draggable === true);
     const folder = findElement(first.tree, (element) => element.props['aria-label'] === 'Hujjatlar papkasi');
-    expect(textContent(folder.props.children)).toContain('Dars.docx faylini shu papkaga sudrab tashlang');
+    expect(textContent(folder.props.children)).toContain('Dars.docx faylini şu papkaga sudrab taşlang');
 
     (file.props.onDragStart as (event: unknown) => void)({ dataTransfer: { setData: vi.fn() } });
     const dragging = render(activity('mouse'), onComplete);
@@ -98,7 +98,7 @@ describe('ComputerLiteracyActivity mouse and keyboard practice', () => {
     expect(textContent(droppedFolder.props.children)).toContain('Dars.docx joylandi');
     expect(textContent(findElement(dropped.tree, (element) => element.props['aria-live'] === 'polite' && textContent(element.props.children).includes('Bajarildi:')).props.children).replace(/\s/g, '')).toContain('1/4');
 
-    for (const name of ['Bir marta bosing', 'Ikki marta bosing', 'O‘ng tugma']) {
+    for (const name of ['Bir marta bosing', 'Ikki marta bosing', 'Öng tugma']) {
       const current = render(activity('mouse'), onComplete);
       const button = findElement(current.tree, (element) => element.type === 'button' && textContent(element.props.children).includes(name));
       (button.props.onClick as () => void)();
@@ -120,11 +120,11 @@ describe('ComputerLiteracyActivity mouse and keyboard practice', () => {
     hookState.slots = [];
     const physicalComplete = vi.fn();
     const physicalStart = render(activity('keyboard'), physicalComplete);
-    const group = findElement(physicalStart.tree, (element) => element.props.role === 'group' && element.props['aria-label'] === 'Klaviatura mashqi');
+    const group = findElement(physicalStart.tree, (element) => element.props.role === 'group' && element.props['aria-label'] === 'Klaviatura maşqi');
     (group.props.onKeyDownCapture as (event: { key: string; repeat: boolean }) => void)({ key: 'Control', repeat: false });
     const physicalCtrl = render(activity('keyboard'), physicalComplete);
     expect(findElement(physicalCtrl.tree, (element) => element.type === 'button' && textContent(element.props.children) === 'Ctrl').props['aria-pressed']).toBe(true);
-    const physicalGroup = findElement(physicalCtrl.tree, (element) => element.props.role === 'group' && element.props['aria-label'] === 'Klaviatura mashqi');
+    const physicalGroup = findElement(physicalCtrl.tree, (element) => element.props.role === 'group' && element.props['aria-label'] === 'Klaviatura maşqi');
     (physicalGroup.props.onKeyUpCapture as (event: { key: string }) => void)({ key: 'Control' });
     (physicalGroup.props.onKeyDownCapture as (event: { key: string; repeat: boolean }) => void)({ key: 'Alt', repeat: false });
     const physicalAlt = render(activity('keyboard'), physicalComplete);
@@ -156,16 +156,16 @@ describe('ComputerLiteracyActivity mouse and keyboard practice', () => {
     const onComplete = vi.fn();
     const task = 'Matnni saqlang, nusxalang, oynani almashtiring va qurilmani qulflang.';
     let tree = render(activity('keyboard', task), onComplete, 'lesson_computer_02_03').tree;
-    clickButton(tree, 'Ctrl+S: saqlash');
+    clickButton(tree, 'Ctrl+S: saqlaş');
     tree = render(activity('keyboard', task), onComplete, 'lesson_computer_02_03').tree;
-    clickButton(tree, 'Ctrl+A: tanlash');
+    clickButton(tree, 'Ctrl+A: tanlaş');
     tree = render(activity('keyboard', task), onComplete, 'lesson_computer_02_03').tree;
-    clickButton(tree, 'Ctrl+C: nusxalash');
+    clickButton(tree, 'Ctrl+C: nusxalaş');
     tree = render(activity('keyboard', task), onComplete, 'lesson_computer_02_03').tree;
-    clickButton(tree, 'Alt+Tab: oynani almashtirish');
+    clickButton(tree, 'Alt+Tab: oynani almaştiriş');
     expect(onComplete).not.toHaveBeenCalled();
     tree = render(activity('keyboard', task), onComplete, 'lesson_computer_02_03').tree;
-    clickButton(tree, 'Windows+L: qulflash');
+    clickButton(tree, 'Windows+L: qulflaş');
     expect(onComplete).toHaveBeenCalledTimes(1);
   });
 
@@ -174,25 +174,25 @@ describe('ComputerLiteracyActivity mouse and keyboard practice', () => {
     const task = '“Bugun dars dars boshlandi” jumlasidagi takrorni tuzating va to‘g‘ri jumlani pastga nusxalang.';
     let tree = render(activity('keyboard', task), onComplete, 'lesson_computer_02_04').tree;
     const firstDraft = findElement(tree, (element) => element.type === 'textarea' && element.props['aria-label'] === 'Xatoli jumla');
-    (firstDraft.props.onChange as (event: { target: { value: string } }) => void)({ target: { value: 'Bugun dars boshlandi' } });
+    (firstDraft.props.onChange as (event: { target: { value: string } }) => void)({ target: { value: 'Bugun dars boşlandi' } });
     tree = render(activity('keyboard', task), onComplete, 'lesson_computer_02_04').tree;
     expect(onComplete).not.toHaveBeenCalled();
     const restoredDraft = findElement(tree, (element) => element.type === 'textarea' && element.props['aria-label'] === 'Xatoli jumla');
-    (restoredDraft.props.onChange as (event: { target: { value: string } }) => void)({ target: { value: 'Bugun dars dars boshlandi' } });
+    (restoredDraft.props.onChange as (event: { target: { value: string } }) => void)({ target: { value: 'Bugun dars dars boşlandi' } });
     tree = render(activity('keyboard', task), onComplete, 'lesson_computer_02_04').tree;
     clickButton(tree, 'Takroriy “dars”ni belgilang');
     tree = render(activity('keyboard', task), onComplete, 'lesson_computer_02_04').tree;
     clickButton(tree, 'Delete');
     tree = render(activity('keyboard', task), onComplete, 'lesson_computer_02_04').tree;
     const corrected = findElement(tree, (element) => element.type === 'textarea' && element.props['aria-label'] === 'Xatoli jumla');
-    expect(corrected.props.value).toBe('Bugun dars boshlandi');
-    clickButton(tree, 'Ctrl+A: jumlani tanlash');
+    expect(corrected.props.value).toBe('Bugun dars boşlandi');
+    clickButton(tree, 'Ctrl+A: jumlani tanlaş');
     tree = render(activity('keyboard', task), onComplete, 'lesson_computer_02_04').tree;
-    clickButton(tree, 'Ctrl+C: nusxalash');
+    clickButton(tree, 'Ctrl+C: nusxalaş');
     tree = render(activity('keyboard', task), onComplete, 'lesson_computer_02_04').tree;
-    clickButton(tree, 'Ctrl+V: pastga qo‘yish');
+    clickButton(tree, 'Ctrl+V: pastga qöyiş');
     const pasted = render(activity('keyboard', task), onComplete, 'lesson_computer_02_04').tree;
-    expect(findElement(pasted, (element) => element.type === 'textarea' && element.props['aria-label'] === 'To‘g‘ri jumlani pastga qo‘ying').props.value).toBe('Bugun dars boshlandi');
+    expect(findElement(pasted, (element) => element.type === 'textarea' && element.props['aria-label'] === 'Töğri jumlani pastga qöying').props.value).toBe('Bugun dars boşlandi');
     expect(onComplete).toHaveBeenCalledTimes(1);
   });
 });
@@ -210,16 +210,16 @@ describe('ComputerLiteracyActivity task-specific practice', () => {
     (averageFormula.props.onChange as (event: { target: { value: string } }) => void)({ target: { value: '=СРЗНАЧ(B2:B6)' } });
 
     tree = render(activity('spreadsheet'), onComplete, lessonId).tree;
-    const sumButton = findElement(tree, (element) => element.type === 'button' && textContent(element.props.children) === 'SUM ni hisoblash');
+    const sumButton = findElement(tree, (element) => element.type === 'button' && textContent(element.props.children) === 'SUM ni hisoblaş');
     (sumButton.props.onClick as () => void)();
     tree = render(activity('spreadsheet'), onComplete, lessonId).tree;
-    expect(textContent(tree).replace(/\s+/g, ' ')).toContain('Jami: 35 000 so‘m');
+    expect(textContent(tree).replace(/\s+/g, ' ')).toContain('Jami: 35 000 söm');
     expect(onComplete).not.toHaveBeenCalled();
 
-    const averageButton = findElement(tree, (element) => element.type === 'button' && textContent(element.props.children) === 'AVERAGE ni hisoblash');
+    const averageButton = findElement(tree, (element) => element.type === 'button' && textContent(element.props.children) === 'AVERAGE ni hisoblaş');
     (averageButton.props.onClick as () => void)();
     tree = render(activity('spreadsheet'), onComplete, lessonId).tree;
-    expect(textContent(tree).replace(/\s+/g, ' ')).toContain('O‘rtacha: 7 000 so‘m');
+    expect(textContent(tree).replace(/\s+/g, ' ')).toContain('Örtaça: 7 000 söm');
     expect(onComplete).toHaveBeenCalledTimes(1);
   });
 
@@ -228,29 +228,29 @@ describe('ComputerLiteracyActivity task-specific practice', () => {
     const lessonId = 'lesson_computer_05_01';
     let tree = render(activity('apps'), onComplete, lessonId).tree;
     const answers = [
-      ['Maktabga ariza yozish uchun qaysi turdagi ilova kerak?', 'writer'],
-      ['Uy xarajatlarini hisoblash uchun qaysi ilova mos?', 'spreadsheet'],
-      ['Rasmiy saytdan ma’lumot qidirish uchun qaysi ilova mos?', 'browser'],
+      ['Maktabga ariza yoziş uçun qaysi turdagi ilova kerak?', 'writer'],
+      ['Uy xarajatlarini hisoblaş uçun qaysi ilova mos?', 'spreadsheet'],
+      ['Rasmiy saytdan ma’lumot qidiriş uçun qaysi ilova mos?', 'browser'],
     ];
     for (const [prompt, value] of answers) {
       const field = findElement(tree, (element) => element.type === 'select' && element.props['aria-label'] === prompt);
       (field.props.onChange as (event: { target: { value: string } }) => void)({ target: { value } });
       tree = render(activity('apps'), onComplete, lessonId).tree;
     }
-    const check = findElement(tree, (element) => element.type === 'button' && textContent(element.props.children) === 'Javoblarni tekshirish');
+    const check = findElement(tree, (element) => element.type === 'button' && textContent(element.props.children) === 'Javoblarni tekşiriş');
     (check.props.onClick as () => void)();
     expect(onComplete).toHaveBeenCalledTimes(1);
   });
 
   it('keeps the shared course file restricted while assigning the requested roles', () => {
     const onComplete = vi.fn();
-    const task = 'Maktab loyihasini uch guruhdoshga tahrirlash, ustozga izoh qoldirish, qolgan internet foydalanuvchilariga esa yopiq holda ulashing.';
+    const task = 'Maktab loyihasini uç guruhdoşga tahrirlaş, ustozga izoh qoldiriş, qolgan internet foydalanuvçilariga esa yopiq holda ulaşing.';
     let tree = render(activity('sharing', task), onComplete).tree;
-    const button = () => findElement(tree, (element) => element.type === 'button' && textContent(element.props.children) === 'Ruxsatlarni tekshirish');
+    const button = () => findElement(tree, (element) => element.type === 'button' && textContent(element.props.children) === 'Ruxsatlarni tekşiriş');
     expect(button().props.disabled).toBe(true);
     const recipients = [
-      ['Guruhdosh 1', 'editor'], ['Guruhdosh 2', 'editor'], ['Guruhdosh 3', 'editor'],
-      ['Ustoz', 'commenter'], ['Qolgan internet foydalanuvchilari', 'restricted'],
+      ['Guruhdoş 1', 'editor'], ['Guruhdoş 2', 'editor'], ['Guruhdoş 3', 'editor'],
+      ['Ustoz', 'commenter'], ['Qolgan internet foydalanuvçilari', 'restricted'],
     ];
     for (const [label, value] of recipients) {
       const select = findElement(tree, (element) => element.type === 'select' && element.props['aria-label'] === label);
@@ -258,55 +258,55 @@ describe('ComputerLiteracyActivity task-specific practice', () => {
       tree = render(activity('sharing', task), onComplete).tree;
     }
     expect(button().props.disabled).toBe(false);
-    clickButton(tree, 'Ruxsatlarni tekshirish');
+    clickButton(tree, 'Ruxsatlarni tekşiriş');
     expect(onComplete).toHaveBeenCalledTimes(1);
   });
 
   it('requires both tabs, a return to the school tab, and a shared-computer sign-out', () => {
     const onComplete = vi.fn();
-    const task = 'Bir tabda maktab sayti, ikkinchisida lug‘atni oching; birinchi tabga qayting va umumiy kompyuterda xavfsiz chiqing.';
+    const task = 'Bir tabda maktab sayti, ikkinçisida luğatni oçing; birinçi tabga qayting va umumiy kompyuterda xavfsiz çiqing.';
     let tree = render(activity('browser', task), onComplete).tree;
-    clickButton(tree, 'Maktab saytini birinchi tabda ochish');
+    clickButton(tree, 'Maktab saytini birinçi tabda oçiş');
     tree = render(activity('browser', task), onComplete).tree;
-    const openDictionary = findElement(tree, (element) => element.type === 'button' && textContent(element.props.children) === 'Lug‘atni yangi tabda ochish');
+    const openDictionary = findElement(tree, (element) => element.type === 'button' && textContent(element.props.children) === 'Luğatni yangi tabda oçiş');
     expect(openDictionary.props.disabled).toBe(false);
     (openDictionary.props.onClick as () => void)();
     tree = render(activity('browser', task), onComplete).tree;
     clickButton(tree, 'Maktab sayti');
     tree = render(activity('browser', task), onComplete).tree;
     expect(onComplete).not.toHaveBeenCalled();
-    clickButton(tree, 'Umumiy kompyuterda hisobdan chiqish');
+    clickButton(tree, 'Umumiy kompyuterda hisobdan çiqiş');
     expect(onComplete).toHaveBeenCalledTimes(1);
   });
 
   it('distinguishes download from uploading a response to the correct course', () => {
     const onComplete = vi.fn();
-    const task = 'Rasmiy dars portalidan PDF topshiriqni yuklab oling, keyin javobni portalga yuboring.';
+    const task = 'Rasmiy dars portalidan PDF topşiriqni yuklab oling, keyin javobni portalga yuboring.';
     let tree = render(activity('browser', task), onComplete).tree;
-    clickButton(tree, 'Rasmiy portaldan topshiriq.pdf ni Yuklamalar papkasiga olish');
+    clickButton(tree, 'Rasmiy portaldan topshiriq.pdf ni Yuklamalar papkasiga oliş');
     tree = render(activity('browser', task), onComplete).tree;
     const filename = findElement(tree, (element) => element.type === 'input' && element.props.placeholder === 'Javob.docx');
     (filename.props.onChange as (event: { target: { value: string } }) => void)({ target: { value: 'Javob.docx' } });
     tree = render(activity('browser', task), onComplete).tree;
-    const destination = findElement(tree, (element) => element.type === 'select' && element.props['aria-label'] === 'Qabul qiluvchi joy');
+    const destination = findElement(tree, (element) => element.type === 'select' && element.props['aria-label'] === 'Qabul qiluvçi joy');
     (destination.props.onChange as (event: { target: { value: string } }) => void)({ target: { value: 'course' } });
     tree = render(activity('browser', task), onComplete).tree;
-    clickButton(tree, 'Javobni kurs portaliga yuklash');
+    clickButton(tree, 'Javobni kurs portaliga yuklaş');
     expect(onComplete).toHaveBeenCalledTimes(1);
   });
 
   it('requires a five-slide outline before saving the presentation', () => {
     const onComplete = vi.fn();
-    let tree = render(activity('slides', 'Navro‘z uchun besh slaydli reja tuzing.'), onComplete).tree;
+    let tree = render(activity('slides', 'Navröz uçun beş slaydli reja tuzing.'), onComplete).tree;
     const outline = findElement(tree, (element) => element.type === 'textarea');
-    (outline.props.onChange as (event: { target: { value: string } }) => void)({ target: { value: 'Kirish\nAn’ana\nTayyorgarlik\nReja' } });
+    (outline.props.onChange as (event: { target: { value: string } }) => void)({ target: { value: 'Kiriş\nAn’ana\nTayyorgarlik\nReja' } });
     tree = render(activity('slides'), onComplete).tree;
-    const save = findElement(tree, (element) => element.type === 'button' && textContent(element.props.children) === 'Besh slaydli rejani saqlash');
+    const save = findElement(tree, (element) => element.type === 'button' && textContent(element.props.children) === 'Beş slaydli rejani saqlaş');
     expect(save.props.disabled).toBe(true);
     const currentOutline = findElement(tree, (element) => element.type === 'textarea');
-    (currentOutline.props.onChange as (event: { target: { value: string } }) => void)({ target: { value: 'Kirish\nAn’ana\nTayyorgarlik\nReja\nXulosa' } });
+    (currentOutline.props.onChange as (event: { target: { value: string } }) => void)({ target: { value: 'Kiriş\nAn’ana\nTayyorgarlik\nReja\nXulosa' } });
     tree = render(activity('slides'), onComplete).tree;
-    clickButton(tree, 'Besh slaydli rejani saqlash');
+    clickButton(tree, 'Beş slaydli rejani saqlaş');
     expect(onComplete).toHaveBeenCalledTimes(1);
   });
 });

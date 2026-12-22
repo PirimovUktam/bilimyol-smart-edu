@@ -1076,7 +1076,12 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       text: updatedCourseText(raw['text']?.toString() ?? '', courseId),
       textRu: raw['textRu'] as String? ?? raw['text_ru'] as String?,
       contextSnippet:
-          raw['contextSnippet'] as String? ?? raw['context_snippet'] as String?,
+          (raw['contextSnippet'] as String? ?? raw['context_snippet'] as String?) == null
+              ? null
+              : updatedCourseText(
+                  (raw['contextSnippet'] ?? raw['context_snippet']) as String,
+                  courseId,
+                ),
       mode: mode,
       options: options,
       // Strict client sanitization: never keep answer keys before submission.
@@ -1095,7 +1100,12 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       explanation: '',
       explanationRu: null,
       wrongFeedback:
-          raw['wrongFeedback'] as String? ?? raw['wrong_feedback'] as String?,
+          (raw['wrongFeedback'] as String? ?? raw['wrong_feedback'] as String?) == null
+              ? null
+              : updatedCourseText(
+                  (raw['wrongFeedback'] ?? raw['wrong_feedback']) as String,
+                  courseId,
+                ),
       wrongFeedbackRu:
           raw['wrongFeedbackRu'] as String? ??
           raw['wrong_feedback_ru'] as String?,

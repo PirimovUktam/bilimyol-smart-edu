@@ -15,7 +15,7 @@ import {
 import { FlashcardSrsEntry, LearnerProfile } from '../../domain/entities/LearnerProfile';
 import type { CefrLevelId } from '../../domain/entities/Question';
 import { computeNextFlashcardSrs } from '@/domain/personalization/FlashcardSrsEngine';
-import { updatedCourseText } from '@/core/locales/uzbekAlphabet';
+import { normalizeUzbekData, updatedCourseText } from '@/core/locales/uzbekAlphabet';
 import type { PlacementSession } from '@/domain/entities/Assessment';
 import { learningDate } from '@/core/utils/learningDate';
 import { SkillScore } from '../../domain/entities/SkillScore';
@@ -733,7 +733,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
     }
     const courseId = String(rawQ.courseId || fallbackCourseId || '');
     const skillId = String(rawQ.skillId || fallbackSkillId || '');
-    const question = sanitizeQuestion(rawQ, courseId, skillId);
+    const question = normalizeUzbekData(sanitizeQuestion(rawQ, courseId, skillId), courseId);
     const kind =
       rawVar.kind === 'parametric' || rawVar.kind === 'pool' || rawVar.kind === 'ai'
         ? rawVar.kind
@@ -773,7 +773,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
     });
 
     if (error) {
-      const retryable = new Error(error.message || 'Yangi variant so‘rovini bajarib bo‘lmadi.');
+      const retryable = new Error(error.message || 'Yangi variant sörovini bajarib bölmadi.');
       (retryable as Error & { code?: string; retryable?: boolean }).code = error.code;
       (retryable as Error & { retryable?: boolean }).retryable = true;
       throw retryable;
