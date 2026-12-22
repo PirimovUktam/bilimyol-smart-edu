@@ -477,15 +477,15 @@
           ],
           "visual": {
             "kind": "comparison",
-            "title": "Ikki kompyuter, ikki xil tuzilish",
+            "title": "Qurilma turiga qarab saqlash usullari",
             "labels": [
-              "Stol kompyuteri: alohida qismlar",
-              "Noutbuk: bir korpus",
-              "Vazifa",
-              "Ulanishlar"
+              "Stol kompyuteri: katta ekran va tizim bloki alohida, Ctrl+S yoki menyu",
+              "Noutbuk: bir korpusda, Ctrl+S yoki menyu orqali saqlash",
+              "Saqlash: Fayl menyusida yoki Ctrl+S tugmasi",
+              "Saqlash joyi: papka tanlash va nom berish"
             ],
-            "caption": "Qurilma nomiga emas, vazifangiz va aniq model xususiyatlariga qarab qaror qiling.",
-            "altText": "Ikki kompyuter, ikki xil tuzilish. Stol kompyuteri: alohida qismlar. Noutbuk: bir korpus. Vazifa. Ulanishlar. Qurilma nomiga emas, vazifangiz va aniq model xususiyatlariga qarab qaror qiling.",
+            "caption": "Saqlash usuli qurilma turiga qarab farq qiladi: stol kompyuterida kattakon tugmalar, noutbukda kichik klaviatura. Har birida Ctrl+S ishlaydi.",
+            "altText": "Qurilma turiga qarab saqlash usullari. Stol kompyuteri: katta ekran va tizim bloki alohida, Ctrl+S yoki menyu. Noutbuk: bir korpusda, Ctrl+S yoki menyu orqali saqlash. Saqlash: Fayl menyusida yoki Ctrl+S tugmasi. Saqlash joyi: papka tanlash va nom berish. Saqlash usuli qurilma turiga qarab farq qiladi: stol kompyuterida kattakon tugmalar, noutbukda kichik klaviatura. Har birida Ctrl+S ishlaydi.",
             "assetSource": "O‘quv mavzusiga mos, ilova ichida semantik HTML/SVG ko‘rinishida chiziladi; tashqi rasm ishlatilmaydi."
           },
           "activity": {
@@ -508,13 +508,15 @@
           ],
           "assignment": {
             "instructions": [
-              "Uyingiz yoki maktabingizdagi kompyuter turini aniqlang.",
-              "Unda ekran, klaviatura va tizim qismlari qanday joylashganini yozing.",
-              "Bitta vazifa uchun tanlovingizni ikki xususiyat bilan oqlang."
+              "Uyingiz yoki maktabingizdagi kompyuter turini aniqlang: stol kompyuteri yoki noutbuk.",
+              "Unda ekran, klaviatura va tizim qismlarini qanday joylashganini yozing yoki suratini oling.",
+              "Bitta kundalik vazifa (masalan: hujjat yozish, onlayn darsga qatnashish) uchun qaysi qurilmani tanlardingizni ikki xususiyat bilan asoslang.",
+              "Saqlash tugmasini (Ctrl+S) qayerda topishni va qaysi papkaga saqlashni aniq ko‘rsating."
             ],
             "criteria": [
               "Qurilma turi to‘g‘ri atalgan.",
-              "Kamida ikki aniq tuzilish yoki foydalanish xususiyati keltirilgan."
+              "Kamida ikki aniq tuzilish yoki foydalanish xususiyati keltirilgan.",
+              "Saqlash joyi va papka nomi ko‘rsatilgan."
             ]
           },
           "quiz": [
@@ -4912,13 +4914,13 @@
             "kind": "diagram",
             "title": "URL ning qismlari",
             "labels": [
-              "https://: aloqa protokoli",
-              "example.uz: ro‘yxatdan o‘tgan domen; portal.example.uz: xost",
-              "/darslar/1: sahifa yo‘li",
-              "Reklama: pulli natija belgisi"
+              "https://: shifrlangan aloqa protokoli",
+              "example.uz: roʻyxatdan oʻtgan domen; portal.example.uz: xost",
+              "/darslar/1: sahifa yoʻli",
+              "Ad yoki Sponsored: pulli reklama belgisi, organik natija emas"
             ],
-            "caption": "Shifrlangan aloqa foydali, ammo siz kiritayotgan domen baribir to‘g‘ri ekanini alohida tekshiring.",
-            "altText": "URL ning qismlari. https://: aloqa protokoli. example.uz: ro‘yxatdan o‘tgan domen; portal.example.uz: xost. /darslar/1: sahifa yo‘li. Reklama: pulli natija belgisi. Shifrlangan aloqa foydali, ammo siz kiritayotgan domen baribir to‘g‘ri ekanini alohida tekshiring.",
+            "caption": "HTTPS shifrlangan aloqani bildiradi, lekin domenning rasmiyligini kafolatlamaydi. Domenni har doim alohida tekshiring.",
+            "altText": "URL ning qismlari. https://: shifrlangan aloqa protokoli. example.uz: roʻyxatdan oʻtgan domen; portal.example.uz: xost. /darslar/1: sahifa yoʻli. Ad yoki Sponsored: pulli reklama belgisi, organik natija emas. HTTPS shifrlangan aloqani bildiradi, lekin domenning rasmiyligini kafolatlamaydi. Domenni har doim alohida tekshiring.",
             "assetSource": "O‘quv mavzusiga mos, ilova ichida semantik HTML/SVG ko‘rinishida chiziladi; tashqi rasm ishlatilmaydi."
           },
           "activity": {
@@ -4930,7 +4932,7 @@
               "Qaysi manzilni rasmiy manbadan yana tekshirish kerakligini tanlang."
             ],
             "task": "Namunalardan “mybank.uz” va “mybank-login-help.example” manzillarini ko‘ring. Sarlavha o‘xshash bo‘lsa ham, domeni rasmiy tasdiqlanmaganini belgilang.",
-            "successCriteria": "URL, domen va yo‘lni farqlaydi.",
+            "successCriteria": "URL, domen va yo'lni farqlaydi.",
             "errorFeedback": "HTTPS belgisi yoki sayt ma’lumoti bor saytni albatta rasmiy deb hisoblash. Qayta ko‘rib, yana urinib ko‘ring.",
             "resetBehavior": "Qayta boshlash joriy simulyatsiya holatini tozalab, vazifani boshidan boshlaydi."
           },
@@ -4941,13 +4943,16 @@
           "assignment": {
             "instructions": [
               "Ommaviy, maxfiy bo‘lmagan bir sahifani oching.",
-              "URL dan domenni va sahifa yo‘lini toping.",
-              "Agar sahifa xizmat yoki to‘lov so‘rasa, domenni qaysi rasmiy manba bilan solishtirishingizni yozing."
+              "Manzil satrini tekshiring: URL ning barcha qismlarini ajrating (protokol, domen, yo'l).",
+              "Natijada Ad yoki Sponsored belgisi bo'lsa, uni organik natija bilan aralashtirmang.",
+              "HTTPS holatini tekshiring va o'z xulosangizni yozing.",
+              "Agar sahifa xizmat yoki to'lov so'rasa, domenni qaysi rasmiy manba bilan solishtirishingizni yozing."
             ],
             "criteria": [
-              "URL, domen va yo‘lni farqlaydi.",
+              "URL, domen va yo'lni farqlaydi.",
               "HTTPS ni shifrlangan aloqa belgisi sifatida talqin qiladi.",
-              "Reklama yoki o‘xshash nomni rasmiylik isboti deb qabul qilmaydi."
+              "Ad yoki Sponsored belgisi organik natija emasligi tushuntirilgan.",
+              "Manba taqqoslash jarayoni tushuntirilgan."
             ]
           },
           "quiz": [
