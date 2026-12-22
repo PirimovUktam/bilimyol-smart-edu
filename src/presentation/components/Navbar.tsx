@@ -10,6 +10,7 @@ import {
   Gamepad2,
   House,
   Layers,
+  LifeBuoy,
   Route,
   Settings,
   Shield,
@@ -38,6 +39,7 @@ const studyLinks = [
   { id: 'ai-tutor', label: 'common.tutor', icon: MessageCircle },
   { id: 'progress', label: 'common.progress', icon: ChartNoAxesCombined },
   { id: 'knowledge-map', label: 'common.map', icon: Map },
+  { id: 'help', label: 'common.help', icon: LifeBuoy },
 ] as const;
 
 const mobileLinks = [

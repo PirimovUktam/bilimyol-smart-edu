@@ -561,6 +561,7 @@ class AppStrings {
   String get profileSecurity => _t('Xavfsizlik', 'Безопасность');
   String get profileResetPassword => _t('Parolni özgartiriş', 'Изменить пароль');
   String get profileDevices => _t('Qurilmalar', 'Устройства');
+  String get profileSupportCenter => _t('Yordam va Support', 'Центр поддержки');
   String get profileDevicesSubtitle => _t(
     'Hisobingizga kirilgan barça qurilmalar va faol sessiyalar röyxati.',
     'Все устройства и активные сеансы, с которых выполнен вход в ваш аккаунт.',

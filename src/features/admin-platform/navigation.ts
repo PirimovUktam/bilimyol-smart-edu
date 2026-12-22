@@ -1,12 +1,12 @@
 import {
   BarChart3, BookOpen, Bot, Building2, ClipboardCheck, FileQuestion, FolderKanban, GraduationCap,
-  LayoutDashboard, Library, Bell, Settings, UserCog, Users, Wallet, type LucideIcon,
+  LayoutDashboard, Library, LifeBuoy, Bell, Settings, UserCog, Users, Wallet, type LucideIcon,
 } from 'lucide-react';
 import type { AdminPermission, AdminSessionContext } from './types';
 
 export type AdminSection =
   | 'dashboard' | 'users' | 'groups' | 'teachers' | 'organizations' | 'courses' | 'lessons' | 'tests'
-  | 'assignments' | 'ai' | 'analytics' | 'notifications' | 'finance' | 'content' | 'settings';
+  | 'assignments' | 'ai' | 'analytics' | 'notifications' | 'support' | 'finance' | 'content' | 'settings';
 
 export interface NavItem {
   id: AdminSection;
@@ -43,6 +43,7 @@ export const NAV_GROUPS: NavGroup[] = [
     id: 'insights', label: 'Tahlil va aloqa', collapsible: true, items: [
       { id: 'analytics', label: 'Analitika', icon: BarChart3, anyOf: ['analytics.view'] },
       { id: 'notifications', label: 'Bildirişnomalar', icon: Bell, anyOf: ['notifications.view'] },
+      { id: 'support', label: 'Yordam / Murojaatlar', icon: LifeBuoy, anyOf: ['notifications.view', 'dashboard.view'] },
       { id: 'finance', label: 'Moliya / Obunalar', icon: Wallet, anyOf: ['dashboard.view'] },
     ],
   },

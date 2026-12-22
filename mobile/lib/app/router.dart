@@ -15,6 +15,7 @@ import '../features/auth/forgot_password_screen.dart';
 import '../features/auth/reset_password_screen.dart';
 import '../features/profile/device_sessions_screen.dart';
 import '../features/profile/profile_screen.dart';
+import '../features/help/support_screen.dart';
 import '../features/course_selection/course_selection_screen.dart';
 import '../features/onboarding/onboarding_screen.dart';
 import '../features/placement/placement_test_screen.dart';
@@ -178,6 +179,10 @@ final GoRouter appRouter = GoRouter(
     GoRoute(
       path: '/profile/devices',
       builder: (context, state) => const DeviceSessionsScreen(),
+    ),
+    GoRoute(
+      path: '/support',
+      builder: (context, state) => const SupportScreen(),
     ),
     GoRoute(
       path: '/courses',

@@ -508,6 +508,11 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
             ],
             const Divider(),
             _ProfileAction(
+              icon: Icons.support_agent_rounded,
+              label: s.profileSupportCenter,
+              onTap: () => context.push('/support'),
+            ),
+            _ProfileAction(
               icon: Icons.play_circle_outline_rounded,
               label: s.tourReplayAction,
               onTap: () {

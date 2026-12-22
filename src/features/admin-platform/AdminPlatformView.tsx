@@ -27,6 +27,7 @@ const pages: Record<AdminSection, ComponentType<AdminPageProps>> = {
   ai: lazy(() => import('./pages/AiTutorPage')),
   analytics: lazy(() => import('./pages/AnalyticsPage')),
   notifications: lazy(() => import('./pages/NotificationsPage')),
+  support: lazy(() => import('./pages/SupportPage')),
   finance: lazy(() => import('./pages/FinancePage')),
   settings: lazy(() => import('./pages/SettingsPage')),
 };
@@ -45,6 +46,7 @@ const SUBTITLES: Record<AdminSection, string> = {
   ai: 'Yölçi AI ustozidan foydalaniş statistikasi',
   analytics: 'Davr böyiça öşiş, faollik va fanlar kesimidagi çuqur tahlil',
   notifications: 'Foydalanuvçilarga xabar yuboriş va yuborilganlar tarixi',
+  support: 'Foydalanuvçi murojaatlari, texnik savollar va javoblar markazi',
   finance: 'Obunalar va tölovlar',
   settings: 'Rollar, ruxsatlar, username siyosati va audit jurnali',
 };

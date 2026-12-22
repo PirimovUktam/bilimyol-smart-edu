@@ -7,6 +7,25 @@ import type {
   SubjectPopularity, TeacherPermissionInput, TeacherRow, TodayActivity, UserListQuery, UserRef, UsernameCheck,
   AppRole, AccountStatus,
 } from './types';
+import type {
+  SupportCategory,
+  SupportPriority,
+  SupportStatus,
+  SupportTicketSummary,
+  SupportTicketThread,
+} from '@/features/help/supportService';
+
+export interface AdminSupportTicketsResponse extends Paged<SupportTicketSummary> {
+  counts: {
+    all: number;
+    open: number;
+    in_progress: number;
+    answered: number;
+    resolved: number;
+    closed: number;
+    unread: number;
+  };
+}
 
 /**
  * Error raised by admin RPCs. `code` is the machine code the database raised
@@ -132,6 +151,36 @@ export const adminPlatformService = {
   myNotifications: (limit = 20) => rpc<{ unread: number; rows: MyNotification[] }>('my_notifications', { p_limit: limit }),
   markNotificationsRead: (ids?: number[]) =>
     rpc<{ updated: number }>('mark_notifications_read', { p_ids: ids && ids.length ? ids : null }),
+
+  // Support Center Inbox
+  listSupportTickets: (opts: {
+    status?: SupportStatus | null;
+    category?: SupportCategory | null;
+    search?: string;
+    limit?: number;
+    offset?: number;
+  } = {}) =>
+    rpc<AdminSupportTicketsResponse>('admin_list_support_tickets', {
+      p_status: opts.status ?? null,
+      p_category: opts.category ?? null,
+      p_search: opts.search?.trim() || null,
+      p_limit: opts.limit ?? 25,
+      p_offset: opts.offset ?? 0,
+    }),
+  supportTicketThread: (ticketId: string) =>
+    rpc<SupportTicketThread>('get_support_ticket_thread', { p_ticket_id: ticketId }),
+  replySupportTicket: (ticketId: string, body: string, status: Exclude<SupportStatus, 'open'> = 'answered') =>
+    rpc<RpcResult & { message_id: number; status: SupportStatus }>('admin_reply_support_ticket', {
+      p_ticket_id: ticketId,
+      p_body: body.trim(),
+      p_status: status,
+    }),
+  updateSupportTicketStatus: (ticketId: string, status: SupportStatus, priority?: SupportPriority) =>
+    rpc<RpcResult & { status: SupportStatus; priority: SupportPriority }>('admin_update_support_ticket_status', {
+      p_ticket_id: ticketId,
+      p_status: status,
+      p_priority: priority ?? null,
+    }),
 };
 
 export type AdminPlatformService = typeof adminPlatformService;

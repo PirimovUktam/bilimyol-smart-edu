@@ -263,7 +263,7 @@ export function AppRouter() {
   }, [notification, waitingForNotification, isLoading, hasUsableAuth, isPasswordRecovery, readyLearner, pushAccount, navigate]);
 
   useEffect(() => {
-    if (isLoading || isShowcase || isTourView || view === 'game' || view === 'reset-password') return;
+    if (isLoading || isShowcase || isTourView || view === 'game' || view === 'reset-password' || view === 'help') return;
     if (isPasswordRecovery) navigate('reset-password', undefined, true);
     else if (!hasUsableAuth && (isWorkspace || (notification && view === 'welcome'))) navigate('login', undefined, true);
     else if (hasUsableAuth && !isWorkspace) {
@@ -365,7 +365,7 @@ export function AppRouter() {
       );
     }
     if (isWorkspace && learnerId && view !== 'admin' && view !== 'profile' && (!learnerProfile || readyLearner !== learnerId)) return <RouteFallback />;
-    if (!isWorkspace && !isShowcase && !isTourView && view !== 'game' && view !== 'reset-password' && hasUsableAuth) return <RouteFallback />;
+    if (!isWorkspace && !isShowcase && !isTourView && view !== 'game' && view !== 'reset-password' && view !== 'help' && hasUsableAuth) return <RouteFallback />;
 
     switch (view) {
       case 'welcome':
@@ -415,7 +415,14 @@ export function AppRouter() {
           onOpenLearningPlan={() => navigate('onboarding', 'profile')} onReplayTour={() => navigate('tour')}
           onOpenHelp={() => navigate('help')} />;
       case 'help':
-        return <LazyHelpView />;
+        return (
+          <LazyHelpView
+            onBack={() => navigate(hasUsableAuth ? home : 'welcome')}
+            onOpenAiTutor={() => navigate('ai-tutor')}
+            onOpenLogin={() => navigate('login')}
+            onOpenRegister={() => navigate('register')}
+          />
+        );
       case 'course-selection':
         return <LazyCourseSelectionView onSelectCourse={(id) => {
           const chosen = useCourseStore.getState().activeCourse;
@@ -478,7 +485,7 @@ export function AppRouter() {
     }
   };
 
-  const showNavigation = isWorkspace && hasUsableAuth && view !== 'lesson' && view !== 'admin';
+  const showNavigation = (isWorkspace || view === 'help') && hasUsableAuth && view !== 'lesson' && view !== 'admin';
   const isShowingFirstVisitTour =
     view === 'welcome' &&
     !isLoading &&
@@ -496,7 +503,7 @@ export function AppRouter() {
           <LazyNavbar currentView={view} onNavigate={navigate} />
         </Suspense>
       )}
-      <div className={isWorkspace && view !== 'admin' ? 'workspace-content' : undefined}>
+      <div className={(isWorkspace || (view === 'help' && hasUsableAuth)) && view !== 'admin' ? 'workspace-content' : undefined}>
         {isWorkspace && <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:rounded-xl focus:bg-paper focus:p-3">{t('shell.skip')}</a>}
         <main ref={main} id="main-content" tabIndex={-1} className="focus:outline-none">
           <RouteErrorBoundary key={view + (lessonId ?? '')}>
@@ -514,6 +521,14 @@ export function AppRouter() {
             >
               Pirimov Öktam
             </a>
+            {' · '}
+            <button
+              type="button"
+              onClick={() => navigate('help')}
+              className="cursor-pointer font-bold text-brand-dark hover:underline"
+            >
+              {t('help.title')}
+            </button>
           </footer>
         )}
       </div>
