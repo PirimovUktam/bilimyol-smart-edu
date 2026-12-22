@@ -60,6 +60,18 @@ import {
   ENGLISH_B1_LESSONS_LIST,
   ENGLISH_B1_QUESTIONS,
   ENGLISH_B1_ROADMAP_NODES,
+  ENGLISH_B2_CURRICULUM_META,
+  ENGLISH_B2_FLASHCARDS,
+  ENGLISH_B2_LESSONS_LIST,
+  ENGLISH_B2_QUESTIONS,
+  ENGLISH_C1_CURRICULUM_META,
+  ENGLISH_C1_FLASHCARDS,
+  ENGLISH_C1_LESSONS_LIST,
+  ENGLISH_C1_QUESTIONS,
+  ENGLISH_C2_CURRICULUM_META,
+  ENGLISH_C2_FLASHCARDS,
+  ENGLISH_C2_LESSONS_LIST,
+  ENGLISH_C2_QUESTIONS,
   ENGLISH_FLASHCARD_BY_ID,
   ENGLISH_FLASHCARDS_BY_LESSON,
 } from '@/data/datasources/english';
@@ -130,10 +142,10 @@ afterEach(async () => {
 });
 
 describe('M3.3 Web CEFR A2 & B1 Curriculum Suite', () => {
-  it('1. wires A1+A2+B1 totals, canonical metadata, unique IDs, and on-disk approved media assets', () => {
+  it('1. wires A1-C2 totals, canonical metadata, unique IDs, and on-disk approved media assets', () => {
     const englishCourse = SEED_COURSES.find((c) => c.id === 'course_eng_01');
     expect(englishCourse).toBeDefined();
-    expect(englishCourse?.lessons).toHaveLength(33);
+    expect(englishCourse?.lessons).toHaveLength(53);
     expect(englishCourse?.lessons[0]).toBe('lesson_eng_listening_01');
     expect(englishCourse?.starterLessonId).toBe('lesson_eng_starter');
     expect(englishCourse?.foundationLessonIds).toEqual([
@@ -144,18 +156,24 @@ describe('M3.3 Web CEFR A2 & B1 Curriculum Suite', () => {
     expect(ENGLISH_A1_LESSONS_LIST).toHaveLength(17);
     expect(ENGLISH_A2_LESSONS_LIST).toHaveLength(8);
     expect(ENGLISH_B1_LESSONS_LIST).toHaveLength(8);
-    expect(ENGLISH_ALL_LESSONS_LIST).toHaveLength(33);
-    expect(Object.keys(ENGLISH_ALL_LESSONS)).toHaveLength(33);
-    expect(ENGLISH_ALL_LESSONS_ORDER).toHaveLength(33);
-    expect(new Set(ENGLISH_ALL_LESSONS_ORDER).size).toBe(33);
+    expect(ENGLISH_B2_LESSONS_LIST).toHaveLength(8);
+    expect(ENGLISH_C1_LESSONS_LIST).toHaveLength(6);
+    expect(ENGLISH_C2_LESSONS_LIST).toHaveLength(6);
+    expect(ENGLISH_ALL_LESSONS_LIST).toHaveLength(53);
+    expect(Object.keys(ENGLISH_ALL_LESSONS)).toHaveLength(53);
+    expect(ENGLISH_ALL_LESSONS_ORDER).toHaveLength(53);
+    expect(new Set(ENGLISH_ALL_LESSONS_ORDER).size).toBe(53);
 
     expect(ENGLISH_A2_CURRICULUM_META.cefrLevel).toBe('A2');
     expect(ENGLISH_B1_CURRICULUM_META.cefrLevel).toBe('B1');
+    expect(ENGLISH_B2_CURRICULUM_META.cefrLevel).toBe('B2');
+    expect(ENGLISH_C1_CURRICULUM_META.cefrLevel).toBe('C1');
+    expect(ENGLISH_C2_CURRICULUM_META.cefrLevel).toBe('C2');
 
     const nodes = SEED_ROADMAP_NODES['course_eng_01'];
-    expect(nodes).toHaveLength(31);
-    expect(ENGLISH_ALL_ROADMAP_NODES).toHaveLength(31);
-    expect(nodes.map((n) => n.order)).toEqual(Array.from({ length: 31 }, (_, i) => i + 1));
+    expect(nodes).toHaveLength(51);
+    expect(ENGLISH_ALL_ROADMAP_NODES).toHaveLength(51);
+    expect(nodes.map((n) => n.order)).toEqual(Array.from({ length: 51 }, (_, i) => i + 1));
 
     for (const node of nodes) {
       const targetLesson = SEED_LESSONS[node.targetLessonId!];
@@ -175,20 +193,26 @@ describe('M3.3 Web CEFR A2 & B1 Curriculum Suite', () => {
 
     expect(ENGLISH_A2_QUESTIONS).toHaveLength(27);
     expect(ENGLISH_B1_QUESTIONS).toHaveLength(29);
-    expect(ENGLISH_ALL_QUESTIONS).toHaveLength(98);
-    expect(new Set(ENGLISH_ALL_QUESTIONS.map((q) => q.id)).size).toBe(98);
+    expect(ENGLISH_B2_QUESTIONS).toHaveLength(34);
+    expect(ENGLISH_C1_QUESTIONS).toHaveLength(26);
+    expect(ENGLISH_C2_QUESTIONS).toHaveLength(26);
+    expect(ENGLISH_ALL_QUESTIONS).toHaveLength(184);
+    expect(new Set(ENGLISH_ALL_QUESTIONS.map((q) => q.id)).size).toBe(184);
 
     expect(ENGLISH_A2_FLASHCARDS).toHaveLength(16);
     expect(ENGLISH_B1_FLASHCARDS).toHaveLength(16);
-    expect(ENGLISH_ALL_FLASHCARDS).toHaveLength(49);
-    expect(ENGLISH_ALL_FLASHCARD_ENTRIES).toHaveLength(49);
-    expect(Object.keys(ENGLISH_FLASHCARD_BY_ID)).toHaveLength(49);
-    expect(Object.keys(ENGLISH_FLASHCARDS_BY_LESSON)).toHaveLength(33);
+    expect(ENGLISH_B2_FLASHCARDS).toHaveLength(16);
+    expect(ENGLISH_C1_FLASHCARDS).toHaveLength(12);
+    expect(ENGLISH_C2_FLASHCARDS).toHaveLength(12);
+    expect(ENGLISH_ALL_FLASHCARDS).toHaveLength(89);
+    expect(ENGLISH_ALL_FLASHCARD_ENTRIES).toHaveLength(89);
+    expect(Object.keys(ENGLISH_FLASHCARD_BY_ID)).toHaveLength(89);
+    expect(Object.keys(ENGLISH_FLASHCARDS_BY_LESSON)).toHaveLength(53);
 
-    expect(ENGLISH_ALL_AUDIO_ASSETS).toHaveLength(68);
-    expect(ENGLISH_ALL_IMAGE_ASSETS).toHaveLength(15);
-    expect(new Set(ENGLISH_ALL_AUDIO_ASSETS.map((a) => a.id)).size).toBe(68);
-    expect(new Set(ENGLISH_ALL_IMAGE_ASSETS.map((i) => i.id)).size).toBe(15);
+    expect(ENGLISH_ALL_AUDIO_ASSETS).toHaveLength(128);
+    expect(ENGLISH_ALL_IMAGE_ASSETS).toHaveLength(25);
+    expect(new Set(ENGLISH_ALL_AUDIO_ASSETS.map((a) => a.id)).size).toBe(128);
+    expect(new Set(ENGLISH_ALL_IMAGE_ASSETS.map((i) => i.id)).size).toBe(25);
 
     const approvedSources = new Set([
       ...ENGLISH_ALL_AUDIO_ASSETS.filter((a) => a.reviewStatus === 'approved').map(
@@ -199,7 +223,13 @@ describe('M3.3 Web CEFR A2 & B1 Curriculum Suite', () => {
       ),
     ]);
 
-    for (const lesson of [...ENGLISH_A2_LESSONS_LIST, ...ENGLISH_B1_LESSONS_LIST]) {
+    for (const lesson of [
+      ...ENGLISH_A2_LESSONS_LIST,
+      ...ENGLISH_B1_LESSONS_LIST,
+      ...ENGLISH_B2_LESSONS_LIST,
+      ...ENGLISH_C1_LESSONS_LIST,
+      ...ENGLISH_C2_LESSONS_LIST,
+    ]) {
       for (const step of lesson.steps) {
         if (step.media) {
           const validated = readApprovedLessonMedia(step.media);
@@ -410,15 +440,21 @@ describe('M3.3 Web CEFR A2 & B1 Curriculum Suite', () => {
     }
   });
 
-  it('4. supports all 9 QuestionType modes in A2 & B1, passes isValidAssessment across all 98 Qs, and strips keys in mapLearnerLesson', async () => {
+  it('4. supports all 9 QuestionType modes in A2-C2, passes isValidAssessment across all 184 Qs, and strips keys in mapLearnerLesson', async () => {
     const a2Types = new Set(ENGLISH_A2_QUESTIONS.map((q) => q.questionType ?? 'multiple_choice'));
     const b1Types = new Set(ENGLISH_B1_QUESTIONS.map((q) => q.questionType ?? 'multiple_choice'));
+    const b2Types = new Set(ENGLISH_B2_QUESTIONS.map((q) => q.questionType ?? 'multiple_choice'));
+    const c1Types = new Set(ENGLISH_C1_QUESTIONS.map((q) => q.questionType ?? 'multiple_choice'));
+    const c2Types = new Set(ENGLISH_C2_QUESTIONS.map((q) => q.questionType ?? 'multiple_choice'));
     for (const mode of ALL_NINE_QUESTION_TYPES) {
       expect(a2Types.has(mode)).toBe(true);
       expect(b1Types.has(mode)).toBe(true);
+      expect(b2Types.has(mode)).toBe(true);
+      expect(c1Types.has(mode)).toBe(true);
+      expect(c2Types.has(mode)).toBe(true);
     }
 
-    // All 33 English lessons & 98 questions pass isValidAssessment with isIntegratedEnglishLesson
+    // All 53 English lessons & 184 questions pass isValidAssessment with isIntegratedEnglishLesson
     let validatedCount = 0;
     for (const id of ENGLISH_ALL_LESSONS_ORDER) {
       const lesson = SEED_LESSONS[id];
@@ -442,7 +478,7 @@ describe('M3.3 Web CEFR A2 & B1 Curriculum Suite', () => {
         validatedCount++;
       }
     }
-    expect(validatedCount).toBe(98);
+    expect(validatedCount).toBe(184);
 
     // Strict isolation: A1 non-integrated lesson still rejects cross-skill question, and B1 still rejects math skill
     const a1Vocab = SEED_LESSONS['lesson_eng_vocab_01'];
@@ -834,20 +870,24 @@ describe('M3.3 Web CEFR A2 & B1 Curriculum Suite', () => {
     const b2SectionAfterA2 = extractSectionByCefr(htmlAfterA2, 'B2');
     expect(b2SectionAfterA2).toContain('Qulflangan');
     expect(b2SectionAfterA2).toContain('Avval yakunlang · B1');
-    expect(b2SectionAfterA2).toContain('Rejalaştirilgan grammatika va luğat qamrovi');
+    expect(b2SectionAfterA2).toContain('data-node-id="node_eng_b2_m1_interview"');
+    expect(b2SectionAfterA2).not.toContain('Rejalaştirilgan grammatika va luğat qamrovi');
 
-    // Case 3: A1 + A2 + B1 exit completed -> SRS Hub has all 49 cards, unpopulated B2 remains Locked
+    // Case 3: A1 + A2 + B1 exit completed -> B2 unlocks (SRS Hub = 17 A1 + 16 A2 + 16 B1 + 4 B2 M1 = 53), C1 stays Locked
     const afterB1Completed = [...afterA2Completed, ...ENGLISH_B1_ROADMAP_NODES.map((n) => n.id)];
     const afterB1LessonIds = [...afterA2LessonIds, ...ENGLISH_B1_LESSONS_LIST.map((l) => l.id)];
     const htmlAfterB1 = renderRoadmapWithCompleted(afterB1Completed, afterB1LessonIds);
 
-    expect(htmlAfterB1).toContain('Flashcard takrorlaş (49)');
+    expect(htmlAfterB1).toContain('Flashcard takrorlaş (53)');
 
     const b2SectionAfterB1 = extractSectionByCefr(htmlAfterB1, 'B2');
-    expect(b2SectionAfterB1).toContain('Qulflangan');
-    expect(b2SectionAfterB1).not.toContain('Oçiq');
-    expect(b2SectionAfterB1).toContain('Avval yakunlang · B1');
-    expect(b2SectionAfterB1).toContain('Rejalaştirilgan grammatika va luğat qamrovi');
+    expect(b2SectionAfterB1).toContain('Oçiq');
+    expect(b2SectionAfterB1).not.toContain('Avval yakunlang · B1');
+    expect(b2SectionAfterB1).toContain('Darsni boşlaş');
+
+    const c1SectionAfterB1 = extractSectionByCefr(htmlAfterB1, 'C1');
+    expect(c1SectionAfterB1).toContain('Qulflangan');
+    expect(c1SectionAfterB1).toContain('Avval yakunlang · B2');
 
     // Check cefr-skeleton raw JSON still matches the rendered level count
     const skeleton = JSON.parse(readFileSync('content/english/cefr-skeleton.json', 'utf8'));

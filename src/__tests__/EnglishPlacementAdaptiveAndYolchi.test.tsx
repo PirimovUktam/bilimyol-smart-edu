@@ -82,17 +82,20 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
     usePreferences.setState({ language: 'uz', theme: 'light' });
   });
 
-  it('provides 12 calibrated A1-B1 placement items with approved en WAV media and zero Audio context leaks', () => {
+  it('provides 24 A1-C2 placement items with approved en WAV media and zero Audio context leaks', () => {
     const bank = PLACEMENT_QUESTIONS['course_eng_01'];
-    expect(bank).toHaveLength(12);
+    expect(bank).toHaveLength(24);
 
     const skills = ['skill_eng_vocab', 'skill_eng_grammar', 'skill_eng_listening', 'skill_eng_reading'];
     for (const skillId of skills) {
       const skillItems = bank.filter((q) => q.skillId === skillId);
-      expect(skillItems).toHaveLength(3);
+      expect(skillItems).toHaveLength(6);
       expect(skillItems.map((q) => `${q.difficulty}:${q.cefrLevel}`).sort()).toEqual([
         'easy:A1',
         'hard:B1',
+        'hard:B2',
+        'hard:C1',
+        'hard:C2',
         'medium:A2',
       ]);
     }
@@ -102,7 +105,7 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
       expect(q.text).not.toContain('Audio context:');
       expect(q.textRu).toBeTruthy();
       expect(q.textRu).not.toContain('Audio context:');
-      expect(['A1', 'A2', 'B1']).toContain(q.cefrLevel);
+      expect(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']).toContain(q.cefrLevel);
       expect(q.options).toHaveLength(4);
       expect(q.mistakeFeedbackByOption).toBeDefined();
       for (const opt of q.options) {
@@ -112,49 +115,67 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
     }
 
     const listeningItems = bank.filter((q) => q.skillId === 'skill_eng_listening');
-    expect(listeningItems).toHaveLength(3);
+    expect(listeningItems).toHaveLength(6);
     for (const item of listeningItems) {
       const approved = readApprovedLessonMedia(item.media);
       expect(approved).toBeDefined();
       expect(approved?.kind).toBe('audio');
       expect(approved?.language).toBe('en');
-      expect(approved?.provenance).toBe('local-system-speech');
+      const expectedProvenance = ['A1', 'A2', 'B1'].includes(item.cefrLevel ?? '')
+        ? 'local-system-speech'
+        : 'local-edge-neural';
+      expect(approved?.provenance).toBe(expectedProvenance);
       expect(approved?.durationSeconds).toBeGreaterThan(0);
       const publicPath = resolve(process.cwd(), 'public', approved!.source.replace(/^\//, ''));
       expect(existsSync(publicPath)).toBe(true);
     }
   });
 
-  it('starts English placement at easy (A1), prevents miss jumps to hard, and computes scores strictly over answered items', () => {
+  it('starts English placement at A2 (rank 2), adapts across A1-C2 ladder (+2/-1), and computes scores strictly over answered items', () => {
     const engBank = PLACEMENT_QUESTIONS['course_eng_01'];
     const skills = ['skill_eng_vocab', 'skill_eng_grammar', 'skill_eng_listening', 'skill_eng_reading'];
 
-    const first = AdaptiveQuestionSelector.getNextQuestion(engBank, skills, [], 2);
-    expect(first?.difficulty).toBe('easy');
-    expect(first?.cefrLevel).toBe('A1');
+    const first = AdaptiveQuestionSelector.getNextQuestion(engBank, skills, [], 3);
+    expect(first?.difficulty).toBe('medium');
+    expect(first?.cefrLevel).toBe('A2');
 
-    // Miss on easy A1 vocab -> next vocab question should stay medium (never hard if easy exhausted)
+    // Miss on A2 vocab -> drops -1 to A1; correct on A2 -> jumps +2 to B2
     const afterMiss = AdaptiveQuestionSelector.getNextQuestion(
       engBank,
       skills,
       [
-        { questionId: first!.id, skillId: 'skill_eng_vocab', difficulty: 'easy', isCorrect: false },
-        { questionId: 'q_eng_place_grammar_a1', skillId: 'skill_eng_grammar', difficulty: 'easy', isCorrect: true },
-        { questionId: 'q_eng_place_listening_a1', skillId: 'skill_eng_listening', difficulty: 'easy', isCorrect: true },
-        { questionId: 'q_eng_place_reading_a1', skillId: 'skill_eng_reading', difficulty: 'easy', isCorrect: true },
+        { questionId: first!.id, skillId: 'skill_eng_vocab', difficulty: 'medium', isCorrect: false },
+        { questionId: 'q_eng_place_grammar_a2', skillId: 'skill_eng_grammar', difficulty: 'medium', isCorrect: true },
+        { questionId: 'q_eng_place_listening_a2', skillId: 'skill_eng_listening', difficulty: 'medium', isCorrect: true },
+        { questionId: 'q_eng_place_reading_a2', skillId: 'skill_eng_reading', difficulty: 'medium', isCorrect: true },
       ],
-      2,
+      3,
     );
     expect(afterMiss?.skillId).toBe('skill_eng_vocab');
-    expect(afterMiss?.difficulty).toBe('medium');
+    expect(afterMiss?.cefrLevel).toBe('A1');
+    expect(afterMiss?.difficulty).toBe('easy');
 
-    // 8 answered items out of 12-item bank -> 8/8 = 100%, 0/8 = 0% (never 67% from unasked 4)
-    const asked8 = engBank.filter((q) => q.difficulty !== 'hard');
-    expect(asked8).toHaveLength(8);
+    const afterHit = AdaptiveQuestionSelector.getNextQuestion(
+      engBank,
+      skills,
+      [
+        { questionId: first!.id, skillId: 'skill_eng_vocab', difficulty: 'medium', isCorrect: true },
+        { questionId: 'q_eng_place_grammar_a2', skillId: 'skill_eng_grammar', difficulty: 'medium', isCorrect: true },
+        { questionId: 'q_eng_place_listening_a2', skillId: 'skill_eng_listening', difficulty: 'medium', isCorrect: true },
+        { questionId: 'q_eng_place_reading_a2', skillId: 'skill_eng_reading', difficulty: 'medium', isCorrect: true },
+      ],
+      3,
+    );
+    expect(afterHit?.skillId).toBe('skill_eng_vocab');
+    expect(afterHit?.cefrLevel).toBe('B2');
+
+    // 12 answered items out of 24-item bank (A2+B2+C2) -> 12/12 = 100%, 0/12 = 0%
+    const asked12 = engBank.filter((q) => ['A2', 'B2', 'C2'].includes(q.cefrLevel ?? ''));
+    expect(asked12).toHaveLength(12);
     const allRight = SkillScoringEngine.computePlacementScores(
       'course_eng_01',
       engBank,
-      asked8.map((q) => ({ questionId: q.id, selectedIndex: q.correctIndex ?? 0, isCorrect: true, timeSpentSeconds: 5 })),
+      asked12.map((q) => ({ questionId: q.id, selectedIndex: q.correctIndex ?? 0, isCorrect: true, timeSpentSeconds: 5 })),
     );
     for (const s of Object.values(allRight)) {
       expect(s.score).toBe(100);
@@ -163,7 +184,7 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
     const allWrong = SkillScoringEngine.computePlacementScores(
       'course_eng_01',
       engBank,
-      asked8.map((q) => ({ questionId: q.id, selectedIndex: ((q.correctIndex ?? 0) + 1) % 4, isCorrect: false, timeSpentSeconds: 5 })),
+      asked12.map((q) => ({ questionId: q.id, selectedIndex: ((q.correctIndex ?? 0) + 1) % 4, isCorrect: false, timeSpentSeconds: 5 })),
     );
     for (const s of Object.values(allWrong)) {
       expect(s.score).toBe(0);
@@ -171,15 +192,15 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
     }
   });
 
-  it('isolates placement scores from independent mastery and caps CEFR tier at B1 without fabricating completions', async () => {
+  it('isolates placement scores from independent mastery and computes full A1-C2 ladder without fabricating completions', async () => {
     const courseRepo = new InMemoryCourseRepository();
     const learnerRepo = new InMemoryLearnerRepository();
     await learnerRepo.resetAll();
     const useCase = new SubmitPlacementTestUseCase(courseRepo, learnerRepo);
 
     const bank = await courseRepo.getPlacementQuestions('course_eng_01');
-    const asked8 = bank.filter((q) => q.difficulty !== 'hard');
-    const perfectSubs: QuestionAnswerSubmission[] = asked8.map((q) => ({
+    const asked12 = bank.filter((q) => ['A2', 'B2', 'C2'].includes(q.cefrLevel ?? ''));
+    const perfectSubs: QuestionAnswerSubmission[] = asked12.map((q) => ({
       questionId: q.id,
       selectedIndex: q.correctIndex ?? 0,
       isCorrect: false, // verify server-side evaluation ignores client flag
@@ -188,12 +209,12 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
 
     const result = await useCase.execute('course_eng_01', perfectSubs);
     expect(result.overallScore).toBe(100);
-    expect(result.placementCefr).toBe('B1');
-    expect(result.recommendedNodeId).toBe('node_eng_b1_m1_travel');
+    expect(result.placementCefr).toBe('C2');
+    expect(result.recommendedNodeId).toBe('node_eng_c2_m1_negotiation');
 
     const profile = await learnerRepo.getProfile();
     expect(profile.placementScoreByCourse?.['course_eng_01']).toBe(100);
-    expect(profile.placementCefrByCourse?.['course_eng_01']).toBe('B1');
+    expect(profile.placementCefrByCourse?.['course_eng_01']).toBe('C2');
     expect(profile.scoresByCourse['course_eng_01']).toBeUndefined();
     expect(profile.completedLessonIds).toEqual([]);
     expect(profile.completedNodeIds).toEqual([]);
@@ -211,15 +232,20 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
     const afterLessonAttempt = await learnerRepo.getProfile();
     expect(afterLessonAttempt.scoresByCourse['course_eng_01']?.['skill_eng_vocab']?.score).toBe(0);
 
-    // CEFR tier capping & foundation routing
+    // CEFR exit floors & entry nodes across full A1-C2 ladder
     expect(computeEnglishPlacementCefr(bank, [], ['node_eng_a2_exit'])).toBe('B1');
+    expect(computeEnglishPlacementCefr(bank, [], ['node_eng_b1_exit'])).toBe('B2');
+    expect(computeEnglishPlacementCefr(bank, [], ['node_eng_b2_exit'])).toBe('C1');
+    expect(computeEnglishPlacementCefr(bank, [], ['node_eng_c1_exit'])).toBe('C2');
     expect(
       computeEnglishPlacementCefr(
         bank,
-        asked8.map((q) => ({ questionId: q.id, selectedIndex: 0, isCorrect: false, timeSpentSeconds: 5 })),
+        asked12.map((q) => ({ questionId: q.id, selectedIndex: 0, isCorrect: false, timeSpentSeconds: 5 })),
       ),
     ).toBe('Pre-A1');
-    expect(getEnglishPlacementEntryNodeId('B2')).toBe('node_eng_b1_m1_travel');
+    expect(getEnglishPlacementEntryNodeId('B2')).toBe('node_eng_b2_m1_interview');
+    expect(getEnglishPlacementEntryNodeId('C1')).toBe('node_eng_c1_m1_seminar');
+    expect(getEnglishPlacementEntryNodeId('C2')).toBe('node_eng_c2_m1_negotiation');
 
     const engCourse = SEED_COURSES.find((c) => c.id === 'course_eng_01')!;
     expect(hasStartedCourse(engCourse, profile)).toBe(true);
@@ -307,7 +333,8 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
       </AuthProvider>,
     );
     expect(resultHtml).toContain('CEFR daraja: B1');
-    expect(resultHtml).toContain('DEFERRED');
+    expect(resultHtml).toContain('A1–C2');
+    expect(resultHtml).not.toContain('DEFERRED');
   });
 
   it('supports placement-aware A2/B1 entry, 50-69 targeted practice, 2x-mistake remedial UI, and Deferred B2-C2 display', async () => {
@@ -407,8 +434,8 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
         />
       </AuthProvider>,
     );
-    expect(roadmapHtml).toContain('CEFR darajalari · A1–B1');
-    expect(roadmapHtml).toContain('Keyingi bosqiç (DEFERRED)');
+    expect(roadmapHtml).toContain('CEFR darajalari · A1–C2');
+    expect(roadmapHtml).not.toContain('DEFERRED');
     expect(roadmapHtml).toContain('text-[#FCD34D]');
     expect(roadmapHtml).not.toContain('text-[#92400E]');
     expect(roadmapHtml).not.toContain('text-[#047857]');
@@ -433,8 +460,8 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
         />
       </AuthProvider>,
     );
-    expect(roadmapRuHtml).toContain('Уровни CEFR · A1–B1');
-    expect(roadmapRuHtml).toContain('Скоро (в следующем этапе)');
+    expect(roadmapRuHtml).toContain('Уровни CEFR · A1–C2');
+    expect(roadmapRuHtml).not.toContain('Скоро (в следующем этапе)');
     expect(roadmapRuHtml).not.toContain('text-[#92400E]');
 
     // Foundation timeline completed badge uses localized t('path.completed') in RU mode
@@ -823,7 +850,7 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
   it('recomputes CEFR on Supabase retake, completes word_match in ReinforcementModal, isolates submitAnswerAttempt, and fixes light contrast', async () => {
     // 1. Live Supabase placement retake recomputes 'B1' over stale 'A1'
     const engBank = PLACEMENT_QUESTIONS['course_eng_01'];
-    const asked8 = engBank.filter((q) => q.difficulty !== 'hard');
+    const askedB1 = engBank.filter((q) => ['A1', 'A2', 'B1'].includes(q.cefrLevel ?? ''));
     const staleProfile: LearnerProfile = {
       id: 'learner_sb_01',
       name: 'Retaker',
@@ -853,14 +880,14 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
     vi.spyOn(supabaseLearnerRepository, 'advancePlacement').mockResolvedValue({
       id: 'sess_retake_1',
       question: null,
-      number: 8,
-      total: 8,
+      number: 12,
+      total: 12,
       canRetake: true,
       wasReset: false,
       result: {
         assessmentId: 'plc_retake_1',
         courseId: 'course_eng_01',
-        submissions: asked8.map((q) => ({
+        submissions: askedB1.map((q) => ({
           questionId: q.id,
           selectedIndex: q.correctIndex ?? 0,
           isCorrect: true,
@@ -881,19 +908,19 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
       }),
     );
 
-    // 2. CEFR calibration check: 4/4 A1 + 1/4 A2 stays A1; 4/4 A1 + 2/4 A2 -> A2
-    const a1Items = engBank.filter((q) => q.difficulty === 'easy');
-    const a2Items = engBank.filter((q) => q.difficulty === 'medium');
+    // 2. CEFR ladder 2nd-lowest check: 4/4 A1 + 2/4 A2 stays A1; 4/4 A1 + 3/4 A2 -> A2
+    const a1Items = engBank.filter((q) => q.cefrLevel === 'A1');
+    const a2Items = engBank.filter((q) => q.cefrLevel === 'A2');
     expect(
       computeEnglishPlacementCefr(engBank, [
         ...a1Items.map((q) => ({ questionId: q.id, selectedIndex: 0, isCorrect: true, timeSpentSeconds: 5 })),
-        ...a2Items.map((q, idx) => ({ questionId: q.id, selectedIndex: 0, isCorrect: idx === 0, timeSpentSeconds: 5 })),
+        ...a2Items.map((q, idx) => ({ questionId: q.id, selectedIndex: 0, isCorrect: idx < 2, timeSpentSeconds: 5 })),
       ]),
     ).toBe('A1');
     expect(
       computeEnglishPlacementCefr(engBank, [
         ...a1Items.map((q) => ({ questionId: q.id, selectedIndex: 0, isCorrect: true, timeSpentSeconds: 5 })),
-        ...a2Items.map((q, idx) => ({ questionId: q.id, selectedIndex: 0, isCorrect: idx < 2, timeSpentSeconds: 5 })),
+        ...a2Items.map((q, idx) => ({ questionId: q.id, selectedIndex: 0, isCorrect: idx < 3, timeSpentSeconds: 5 })),
       ]),
     ).toBe('A2');
 
@@ -1009,10 +1036,10 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
     expect(lessonRuHtml).toContain('Повторных ошибок подряд: 2');
   });
 
-  it('audits all 110 English questions for zero anti-spoiler leaks and zero word-fragment corruption', async () => {
+  it('audits all 208 English questions for zero anti-spoiler leaks and zero word-fragment corruption', async () => {
     const demoAi = new DemoAITutorService();
     const allEnglishQuestions = [...ENGLISH_ALL_QUESTIONS, ...PLACEMENT_QUESTIONS['course_eng_01']];
-    expect(allEnglishQuestions).toHaveLength(110);
+    expect(allEnglishQuestions).toHaveLength(208);
 
     for (const q of allEnglishQuestions) {
       const refusalUz = await demoAi.askTutor({
@@ -1099,5 +1126,5 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
         }
       }
     }
-  }, 30000);
+  }, 60000);
 });

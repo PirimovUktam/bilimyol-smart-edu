@@ -1,4 +1,5 @@
 import '../entities/question.dart';
+import 'skill_scoring_engine.dart';
 
 class AnswerHistoryItem {
   final String questionId;
@@ -15,6 +16,9 @@ class AnswerHistoryItem {
 }
 
 class AdaptiveQuestionSelector {
+  static int placementQuestionsPerSkill(String? courseId) =>
+      courseId == 'course_eng_01' ? 3 : 2;
+
   /// Determines the target difficulty for the next question for a given skill.
   /// Standard progression:
   /// - Default / Initial: medium
@@ -52,8 +56,14 @@ class AdaptiveQuestionSelector {
     List<Question> questionBank,
     List<String> targetSkillIds,
     List<AnswerHistoryItem> history, [
-    int targetQuestionsPerSkill = 2,
+    int? targetQuestionsPerSkill,
   ]) {
+    final isEnglishBank =
+        questionBank.isNotEmpty &&
+        questionBank.every((q) => q.courseId == 'course_eng_01');
+    final effectivePerSkill =
+        targetQuestionsPerSkill ?? (isEnglishBank ? 3 : 2);
+
     final askedQuestionIds = history.map((h) => h.questionId).toSet();
     final unasked = questionBank
         .where((q) => !askedQuestionIds.contains(q.id))
@@ -69,7 +79,7 @@ class AdaptiveQuestionSelector {
     final pendingSkills = targetSkillIds
         .where(
           (sid) =>
-              (skillCounts[sid] ?? 0) < targetQuestionsPerSkill &&
+              (skillCounts[sid] ?? 0) < effectivePerSkill &&
               unasked.any((q) => q.skillId == sid),
         )
         .toList();
@@ -84,15 +94,39 @@ class AdaptiveQuestionSelector {
     );
     final nextSkillId = pendingSkills.first;
     final candidates = unasked.where((q) => q.skillId == nextSkillId).toList();
-    final isEnglish = candidates.any((q) => q.courseId == 'course_eng_01');
 
-    // 2. Determine target difficulty (English A1-B1 starts at easy/A1)
+    // English-only A1..C2 CEFR ladder (rank 1..6; starts at rank 2, +2 on correct, -1 on wrong)
+    if (isEnglishBank) {
+      final bankById = {for (final q in questionBank) q.id: q};
+      final skillHistory = history
+          .where((h) => h.skillId == nextSkillId)
+          .toList();
+      var desiredRank = 2;
+      if (skillHistory.isNotEmpty) {
+        final last = skillHistory.last;
+        final lastQ = bankById[last.questionId];
+        final lastRank = lastQ != null
+            ? SkillScoringEngine.englishQuestionCefrRank(lastQ)
+            : 2;
+        desiredRank = (lastRank + (last.isCorrect ? 2 : -1)).clamp(1, 6);
+      }
+      candidates.sort((a, b) {
+        final ra = SkillScoringEngine.englishQuestionCefrRank(a);
+        final rb = SkillScoringEngine.englishQuestionCefrRank(b);
+        final da = (ra - desiredRank).abs();
+        final db = (rb - desiredRank).abs();
+        if (da != db) return da.compareTo(db);
+        if (ra != rb) return ra.compareTo(rb);
+        return a.id.compareTo(b.id);
+      });
+      return candidates.first;
+    }
+
+    // 2. Determine target difficulty for non-English courses
     final targetDiff = determineNextDifficulty(
       nextSkillId,
       history,
-      initialDifficulty: isEnglish
-          ? QuestionDifficulty.easy
-          : QuestionDifficulty.medium,
+      initialDifficulty: QuestionDifficulty.medium,
     );
 
     // 3. Find candidate questions matching skill & nearest difficulty

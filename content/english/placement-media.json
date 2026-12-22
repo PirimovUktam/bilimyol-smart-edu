@@ -111,6 +111,102 @@
         }
       ],
       "durationSeconds": 20.064
+    },
+    {
+      "id": "media_eng_place_listening_b2",
+      "lessonId": "placement_eng",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "provenance": "local-edge-neural",
+      "filename": "q_eng_place_listening_b2.wav",
+      "canonicalSource": "/lesson-media/english/placement/q_eng_place_listening_b2.wav",
+      "title": "Ofisdagi gibrid jadval bahsi",
+      "titleUz": "Ofisdagi gibrid jadval bahsi",
+      "titleRu": "Обсуждение гибридного графика в офисе",
+      "transcript": "Sora: Although the new four-day office pilot improved spontaneous brainstorming, our commuting survey showed staff lost six hours a week in traffic.\nDaniel: Fair point. Rather than cancelling the pilot outright, let's switch to two core collaboration days so regional commuters keep their focus time.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Sora",
+          "voice": "en-GB-HollieNeural",
+          "rate": 0,
+          "text": "Although the new four-day office pilot improved spontaneous brainstorming, our commuting survey showed staff lost six hours a week in traffic.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Daniel",
+          "voice": "en-US-AndrewMultilingualNeural",
+          "rate": 0,
+          "text": "Fair point. Rather than cancelling the pilot outright, let's switch to two core collaboration days so regional commuters keep their focus time."
+        }
+      ],
+      "durationSeconds": 16.914
+    },
+    {
+      "id": "media_eng_place_listening_c1",
+      "lessonId": "placement_eng",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "provenance": "local-edge-neural",
+      "filename": "q_eng_place_listening_c1.wav",
+      "canonicalSource": "/lesson-media/english/placement/q_eng_place_listening_c1.wav",
+      "title": "Akademik seminar tanqidiy bahosi",
+      "titleUz": "Akademik seminar tanqidiy bahosi",
+      "titleRu": "Критическая реплика на академическом семинаре",
+      "transcript": "Dr. Patel: The startup's literacy app boasts a forty percent jump in reading speed, though one can't help noticing the study lasted barely three weeks and tracked only honors students.\nModerator: So you view the headline gain as premature until a broader control trial is published?",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Dr. Patel",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "The startup's literacy app boasts a forty percent jump in reading speed, though one can't help noticing the study lasted barely three weeks and tracked only honors students.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Moderator",
+          "voice": "en-AU-NatashaNeural",
+          "rate": 0,
+          "text": "So you view the headline gain as premature until a broader control trial is published?"
+        }
+      ],
+      "durationSeconds": 14.883
+    },
+    {
+      "id": "media_eng_place_listening_c2",
+      "lessonId": "placement_eng",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "provenance": "local-edge-neural",
+      "filename": "q_eng_place_listening_c2.wav",
+      "canonicalSource": "/lesson-media/english/placement/q_eng_place_listening_c2.wav",
+      "title": "Xalqaro kelişuvdagi nozik şart",
+      "titleUz": "Xalqaro kelişuvdagi nozik şart",
+      "titleRu": "Тонкое условие на международных переговорах",
+      "transcript": "Ambassador Lin: Were the consortium to insist on perpetual patent exclusivity, smaller clinics would quietly withdraw before ratification.\nCounsel Grant: Quite. Describing that clause as 'slightly ambitious' in the draft was diplomatic understatement; we need a five-year sunset proviso to keep every signatory on board.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Ambassador Lin",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": 0,
+          "text": "Were the consortium to insist on perpetual patent exclusivity, smaller clinics would quietly withdraw before ratification.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Counsel Grant",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "Quite. Describing that clause as 'slightly ambitious' in the draft was diplomatic understatement; we need a five-year sunset proviso to keep every signatory on board."
+        }
+      ],
+      "durationSeconds": 17.445
     }
   ],
   "images": []

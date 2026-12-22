@@ -106,21 +106,23 @@ void main() {
       expect(SkillScoringEngine.calculateReinforcementScore(90), equals(100));
     });
 
-    test('computePlacementScores uses answered count as denominator in 8-of-12 adaptive English placement', () {
-      final answered8 = [
-        for (final q in englishPlacementQuestionsRaw.where((q) => q.difficulty != QuestionDifficulty.hard))
+    test('computePlacementScores uses answered count as denominator in 12-of-24 adaptive English placement', () {
+      final answered12 = [
+        for (final q in englishPlacementQuestionsRaw.where(
+          (q) => const {'A2', 'B2', 'C2'}.contains(q.cefrLevel),
+        ))
           QuestionAnswerSubmission(
             questionId: q.id,
             selectedIndex: q.correctIndex,
             isCorrect: true,
           ),
       ];
-      expect(answered8.length, equals(8));
+      expect(answered12.length, equals(12));
 
       final scores = SkillScoringEngine.computePlacementScores(
         'course_eng_01',
         englishPlacementQuestionsRaw,
-        answered8,
+        answered12,
       );
       expect(scores.length, equals(4));
       for (final s in scores.values) {
@@ -131,7 +133,9 @@ void main() {
         'course_eng_01',
         englishPlacementQuestionsRaw,
         [
-          for (final q in englishPlacementQuestionsRaw.where((q) => q.difficulty != QuestionDifficulty.hard))
+          for (final q in englishPlacementQuestionsRaw.where(
+            (q) => const {'A2', 'B2', 'C2'}.contains(q.cefrLevel),
+          ))
             QuestionAnswerSubmission(
               questionId: q.id,
               selectedIndex: (q.correctIndex + 1) % q.options.length,
@@ -144,7 +148,7 @@ void main() {
       }
     });
 
-    test('computeEnglishPlacementCefr calibrates Pre-A1..B1 and strictly caps at B1', () {
+    test('computeEnglishPlacementCefr computes full Pre-A1..C2 ladder via 2nd-lowest skill and maps entry targets', () {
       final a1Qs = englishPlacementQuestionsRaw
           .where((q) => q.cefrLevel == 'A1')
           .toList();
@@ -154,8 +158,17 @@ void main() {
       final b1Qs = englishPlacementQuestionsRaw
           .where((q) => q.cefrLevel == 'B1')
           .toList();
+      final b2Qs = englishPlacementQuestionsRaw
+          .where((q) => q.cefrLevel == 'B2')
+          .toList();
+      final c1Qs = englishPlacementQuestionsRaw
+          .where((q) => q.cefrLevel == 'C1')
+          .toList();
+      final c2Qs = englishPlacementQuestionsRaw
+          .where((q) => q.cefrLevel == 'C2')
+          .toList();
 
-      // 0/8 -> Pre-A1
+      // 0/12 -> Pre-A1
       expect(
         SkillScoringEngine.computeEnglishPlacementCefr(
           englishPlacementQuestionsRaw,
@@ -167,7 +180,7 @@ void main() {
         equals('Pre-A1'),
       );
 
-      // 4/8 A1-only -> A1
+      // 4/4 A1 + 0/4 A2 -> A1
       expect(
         SkillScoringEngine.computeEnglishPlacementCefr(
           englishPlacementQuestionsRaw,
@@ -181,7 +194,7 @@ void main() {
         equals('A1'),
       );
 
-      // 6/8 (A1 + half A2) -> A2
+      // 4/4 A1 + 2/4 A2 -> A1 (2nd-lowest skill is A1); 4/4 A1 + 3/4 A2 -> A2
       expect(
         SkillScoringEngine.computeEnglishPlacementCefr(
           englishPlacementQuestionsRaw,
@@ -194,38 +207,50 @@ void main() {
             QuestionAnswerSubmission(questionId: a2Qs[3].id, selectedIndex: 0, isCorrect: false),
           ],
         ),
+        equals('A1'),
+      );
+      expect(
+        SkillScoringEngine.computeEnglishPlacementCefr(
+          englishPlacementQuestionsRaw,
+          [
+            for (final q in a1Qs)
+              QuestionAnswerSubmission(questionId: q.id, selectedIndex: q.correctIndex, isCorrect: true),
+            QuestionAnswerSubmission(questionId: a2Qs[0].id, selectedIndex: a2Qs[0].correctIndex, isCorrect: true),
+            QuestionAnswerSubmission(questionId: a2Qs[1].id, selectedIndex: a2Qs[1].correctIndex, isCorrect: true),
+            QuestionAnswerSubmission(questionId: a2Qs[2].id, selectedIndex: a2Qs[2].correctIndex, isCorrect: true),
+            QuestionAnswerSubmission(questionId: a2Qs[3].id, selectedIndex: 0, isCorrect: false),
+          ],
+        ),
         equals('A2'),
       );
 
-      // 8/8 (A1 + A2 100%) -> B1 (capped)
-      expect(
-        SkillScoringEngine.computeEnglishPlacementCefr(
-          englishPlacementQuestionsRaw,
-          [
-            for (final q in [...a1Qs, ...a2Qs])
-              QuestionAnswerSubmission(questionId: q.id, selectedIndex: q.correctIndex, isCorrect: true),
-          ],
-        ),
-        equals('B1'),
-      );
-
-      // 12/12 including B1 -> B1 (never B2/C1/C2)
-      expect(
-        SkillScoringEngine.computeEnglishPlacementCefr(
-          englishPlacementQuestionsRaw,
-          [
-            for (final q in [...a1Qs, ...a2Qs, ...b1Qs])
-              QuestionAnswerSubmission(questionId: q.id, selectedIndex: q.correctIndex, isCorrect: true),
-          ],
-        ),
-        equals('B1'),
-      );
+      // B1, B2, C1, C2 full-skill rungs
+      for (final entry in <String, List<Question>>{
+        'B1': b1Qs,
+        'B2': b2Qs,
+        'C1': c1Qs,
+        'C2': c2Qs,
+      }.entries) {
+        expect(
+          SkillScoringEngine.computeEnglishPlacementCefr(
+            englishPlacementQuestionsRaw,
+            [
+              for (final q in entry.value)
+                QuestionAnswerSubmission(questionId: q.id, selectedIndex: q.correctIndex, isCorrect: true),
+            ],
+          ),
+          equals(entry.key),
+        );
+      }
 
       expect(SkillScoringEngine.englishEntryTargetForCefr('Pre-A1').lessonId, 'lesson_eng_starter');
       expect(SkillScoringEngine.englishEntryTargetForCefr('A1').lessonId, 'lesson_eng_starter');
       expect(SkillScoringEngine.englishEntryTargetForCefr('A2').nodeId, 'node_eng_a2_m1_directions');
       expect(SkillScoringEngine.englishEntryTargetForCefr('B1').nodeId, 'node_eng_b1_m1_travel');
-      expect(SkillScoringEngine.englishEntryTargetForCefr('B2').cefrLevel, 'B1');
+      expect(SkillScoringEngine.englishEntryTargetForCefr('B2').cefrLevel, 'B2');
+      expect(SkillScoringEngine.englishEntryTargetForCefr('B2').nodeId, 'node_eng_b2_m1_interview');
+      expect(SkillScoringEngine.englishEntryTargetForCefr('C1').nodeId, 'node_eng_c1_m1_seminar');
+      expect(SkillScoringEngine.englishEntryTargetForCefr('C2').nodeId, 'node_eng_c2_m1_negotiation');
     });
 
     test('computePlacementScores counts only submitted questions in partial adaptive banks', () {

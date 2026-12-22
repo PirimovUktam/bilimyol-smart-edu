@@ -168,7 +168,7 @@ void main() {
           ),
           equals('lesson_eng_starter'),
         );
-        for (final placedTier in const ['A1', 'A2', 'B1']) {
+        for (final placedTier in const ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) {
           expect(
             pendingFoundationLesson(
               engCourse,
@@ -291,28 +291,60 @@ void main() {
           ),
           equals('B1'),
         );
+        expect(
+          SkillScoringEngine.computeEnglishPlacementCefr(
+            englishPlacementQuestionsRaw,
+            retakeReviews.map((r) => r.submission).toList(),
+            completedNodeIds: const ['node_eng_b1_exit'],
+          ),
+          equals('B2'),
+        );
+        expect(
+          SkillScoringEngine.computeEnglishPlacementCefr(
+            englishPlacementQuestionsRaw,
+            retakeReviews.map((r) => r.submission).toList(),
+            completedNodeIds: const ['node_eng_b2_exit'],
+          ),
+          equals('C1'),
+        );
+        expect(
+          SkillScoringEngine.computeEnglishPlacementCefr(
+            englishPlacementQuestionsRaw,
+            retakeReviews.map((r) => r.submission).toList(),
+            completedNodeIds: const ['node_eng_c1_exit'],
+          ),
+          equals('C2'),
+        );
 
-        // RouteEngine normalizes B2/C1/C2 -> B1 (node_eng_b1_m1_travel)
+        // RouteEngine maps B2/C1/C2 tiers directly to their own level entry nodes
         final engNodes = seedRoadmapNodes['course_eng_01']!;
-        for (final legacyTier in const ['B2', 'C1', 'C2', 'b2', 'c1', 'c2']) {
+        const expectedEntries = <String, String>{
+          'B2': 'node_eng_b2_m1_interview',
+          'b2': 'node_eng_b2_m1_interview',
+          'C1': 'node_eng_c1_m1_seminar',
+          'c1': 'node_eng_c1_m1_seminar',
+          'C2': 'node_eng_c2_m1_negotiation',
+          'c2': 'node_eng_c2_m1_negotiation',
+        };
+        for (final entry in expectedEntries.entries) {
           final roadmap = RouteEngine.adaptRoadmap(
             courseId: 'course_eng_01',
             baseNodes: engNodes,
             skillScores: const {},
             completedNodeIds: const [],
             completedReinforcementIds: const [],
-            placementCefrTier: legacyTier,
+            placementCefrTier: entry.key,
           );
-          expect(roadmap.activeNodeId, equals('node_eng_b1_m1_travel'));
-          final b1Entry = roadmap.nodes.firstWhere(
-            (n) => n.id == 'node_eng_b1_m1_travel',
+          expect(roadmap.activeNodeId, equals(entry.value));
+          final targetEntry = roadmap.nodes.firstWhere(
+            (n) => n.id == entry.value,
           );
-          expect(b1Entry.status, equals(NodeStatus.available));
+          expect(targetEntry.status, equals(NodeStatus.available));
           expect(
             RouteEngine.canStartNode(
-              b1Entry,
+              targetEntry,
               const [],
-              placementCefrTier: legacyTier,
+              placementCefrTier: entry.key,
             ),
             isTrue,
           );

@@ -23,6 +23,24 @@ import {
   ENGLISH_B1_ROADMAP_NODES,
 } from '@/data/datasources/english/b1';
 import {
+  ENGLISH_B2_CURRICULUM,
+  ENGLISH_B2_LESSONS,
+  ENGLISH_B2_QUESTIONS,
+  ENGLISH_B2_ROADMAP_NODES,
+} from '@/data/datasources/english/b2';
+import {
+  ENGLISH_C1_CURRICULUM,
+  ENGLISH_C1_LESSONS,
+  ENGLISH_C1_QUESTIONS,
+  ENGLISH_C1_ROADMAP_NODES,
+} from '@/data/datasources/english/c1';
+import {
+  ENGLISH_C2_CURRICULUM,
+  ENGLISH_C2_LESSONS,
+  ENGLISH_C2_QUESTIONS,
+  ENGLISH_C2_ROADMAP_NODES,
+} from '@/data/datasources/english/c2';
+import {
   ENGLISH_ALL_FLASHCARDS,
   ENGLISH_ALL_LESSONS_ORDER,
   ENGLISH_ALL_QUESTIONS,
@@ -33,6 +51,9 @@ import {
   ENGLISH_A1_FLASHCARDS,
   ENGLISH_A2_FLASHCARDS,
   ENGLISH_B1_FLASHCARDS,
+  ENGLISH_B2_FLASHCARDS,
+  ENGLISH_C1_FLASHCARDS,
+  ENGLISH_C2_FLASHCARDS,
 } from '@/data/datasources/english/flashcards';
 import {
   ENGLISH_ALL_AUDIO_ASSETS,
@@ -40,10 +61,10 @@ import {
 } from '@/data/datasources/english/media';
 
 describe('M2.2 & M3.3 Web English Curriculum Canonical Parity', () => {
-  it('wires all 33 A1+A2+B1 lessons, 31 roadmap nodes, 98 questions, and 49 flashcards from canonical JSON', () => {
+  it('wires all 53 A1-C2 lessons, 51 roadmap nodes, 184 questions, and 89 flashcards from canonical JSON', () => {
     const englishCourse = SEED_COURSES.find((c) => c.id === 'course_eng_01');
     expect(englishCourse).toBeDefined();
-    expect(englishCourse?.lessons).toHaveLength(33);
+    expect(englishCourse?.lessons).toHaveLength(53);
     expect(englishCourse?.lessons[0]).toBe('lesson_eng_listening_01');
     expect(englishCourse?.starterLessonId).toBe('lesson_eng_starter');
     expect(englishCourse?.foundationLessonIds).toEqual([
@@ -66,11 +87,26 @@ describe('M2.2 & M3.3 Web English Curriculum Canonical Parity', () => {
     expect(ENGLISH_B1_QUESTIONS).toHaveLength(29);
     expect(ENGLISH_B1_FLASHCARDS).toHaveLength(16);
 
-    expect(ENGLISH_ALL_LESSONS_ORDER).toHaveLength(33);
-    expect(ENGLISH_ALL_ROADMAP_NODES).toHaveLength(31);
-    expect(SEED_ROADMAP_NODES['course_eng_01']).toHaveLength(31);
-    expect(ENGLISH_ALL_QUESTIONS).toHaveLength(98);
-    expect(ENGLISH_ALL_FLASHCARDS).toHaveLength(49);
+    expect(Object.keys(ENGLISH_B2_LESSONS)).toHaveLength(8);
+    expect(ENGLISH_B2_ROADMAP_NODES).toHaveLength(8);
+    expect(ENGLISH_B2_QUESTIONS).toHaveLength(34);
+    expect(ENGLISH_B2_FLASHCARDS).toHaveLength(16);
+
+    expect(Object.keys(ENGLISH_C1_LESSONS)).toHaveLength(6);
+    expect(ENGLISH_C1_ROADMAP_NODES).toHaveLength(6);
+    expect(ENGLISH_C1_QUESTIONS).toHaveLength(26);
+    expect(ENGLISH_C1_FLASHCARDS).toHaveLength(12);
+
+    expect(Object.keys(ENGLISH_C2_LESSONS)).toHaveLength(6);
+    expect(ENGLISH_C2_ROADMAP_NODES).toHaveLength(6);
+    expect(ENGLISH_C2_QUESTIONS).toHaveLength(26);
+    expect(ENGLISH_C2_FLASHCARDS).toHaveLength(12);
+
+    expect(ENGLISH_ALL_LESSONS_ORDER).toHaveLength(53);
+    expect(ENGLISH_ALL_ROADMAP_NODES).toHaveLength(51);
+    expect(SEED_ROADMAP_NODES['course_eng_01']).toHaveLength(51);
+    expect(ENGLISH_ALL_QUESTIONS).toHaveLength(184);
+    expect(ENGLISH_ALL_FLASHCARDS).toHaveLength(89);
 
     expect(ENGLISH_CEFR_LEVELS.map((l) => l.cefrLevel)).toEqual([
       'A1',
@@ -147,7 +183,7 @@ describe('M2.2 & M3.3 Web English Curriculum Canonical Parity', () => {
     }
   });
 
-  it('matches canonical JSON counts against content/english/{a1,a2,b1}-curriculum.json', () => {
+  it('matches canonical JSON counts against content/english/{a1..c2}-curriculum.json', () => {
     const rawA1 = JSON.parse(readFileSync('content/english/a1-curriculum.json', 'utf8'));
     expect(ENGLISH_A1_CURRICULUM.lessons).toHaveLength(rawA1.lessons.length);
     expect(ENGLISH_A1_CURRICULUM.roadmapNodes).toHaveLength(rawA1.roadmapNodes.length);
@@ -159,5 +195,17 @@ describe('M2.2 & M3.3 Web English Curriculum Canonical Parity', () => {
     const rawB1 = JSON.parse(readFileSync('content/english/b1-curriculum.json', 'utf8'));
     expect(ENGLISH_B1_CURRICULUM.lessons).toHaveLength(rawB1.lessons.length);
     expect(ENGLISH_B1_CURRICULUM.roadmapNodes).toHaveLength(rawB1.roadmapNodes.length);
+
+    const rawB2 = JSON.parse(readFileSync('content/english/b2-curriculum.json', 'utf8'));
+    expect(ENGLISH_B2_CURRICULUM.lessons).toHaveLength(rawB2.lessons.length);
+    expect(ENGLISH_B2_CURRICULUM.roadmapNodes).toHaveLength(rawB2.roadmapNodes.length);
+
+    const rawC1 = JSON.parse(readFileSync('content/english/c1-curriculum.json', 'utf8'));
+    expect(ENGLISH_C1_CURRICULUM.lessons).toHaveLength(rawC1.lessons.length);
+    expect(ENGLISH_C1_CURRICULUM.roadmapNodes).toHaveLength(rawC1.roadmapNodes.length);
+
+    const rawC2 = JSON.parse(readFileSync('content/english/c2-curriculum.json', 'utf8'));
+    expect(ENGLISH_C2_CURRICULUM.lessons).toHaveLength(rawC2.lessons.length);
+    expect(ENGLISH_C2_CURRICULUM.roadmapNodes).toHaveLength(rawC2.roadmapNodes.length);
   });
 });

@@ -80,7 +80,9 @@ const placementDoc = JSON.parse(
 
 const allLessons = levelDocs.flatMap((doc) => doc.lessons ?? []);
 const allNodes = levelDocs.flatMap((doc) => doc.roadmapNodes ?? []);
-const placementQuestions = placementDoc.questions ?? [];
+const placementQuestions = (placementDoc.questions ?? []).filter((q) =>
+  ['A1', 'A2', 'B1'].includes(q.cefrLevel),
+);
 
 assert.equal(allLessons.length, 33, `Expected 33 A1-B1 lessons, got ${allLessons.length}`);
 assert.equal(allNodes.length, 31, `Expected 31 A1-B1 roadmap nodes, got ${allNodes.length}`);

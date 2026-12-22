@@ -2,6 +2,10 @@ import { LearningPathNode, LearningPath } from '../entities/LearningPathNode';
 import { SkillScore } from '../entities/SkillScore';
 import { ADAPTIVE_THRESHOLDS, getRouteStrategy } from '@/core/constants/adaptiveThresholds';
 import {
+  getEnglishPlacementEntryNodeId,
+  getEnglishPlacementUnlockedNodeIds,
+} from './EnglishCefrPlacement';
+import {
   getTurkishPlacementEntryNodeId,
   getTurkishPlacementUnlockedNodeIds,
 } from './TurkishCefrPlacement';
@@ -33,16 +37,12 @@ export class RouteEngine {
     const placementUnlockedIds = new Set<string>();
     let recommendedEntryId: string | undefined;
     if (courseId === 'course_eng_01' && options?.placementCefr) {
-      if (options.placementCefr === 'B1' || options.placementCefr === 'B2' || options.placementCefr === 'C1' || options.placementCefr === 'C2') {
-        placementUnlockedIds.add('node_eng_a2_m1_directions');
-        placementUnlockedIds.add('node_eng_b1_m1_travel');
-        recommendedEntryId = 'node_eng_b1_m1_travel';
-      } else if (options.placementCefr === 'A2') {
-        placementUnlockedIds.add('node_eng_a2_m1_directions');
-        recommendedEntryId = 'node_eng_a2_m1_directions';
-      } else if (options.placementCefr === 'A1' || options.placementCefr === 'Pre-A1') {
-        recommendedEntryId = 'node_eng_a1_m1_greetings';
+      for (const unlockedId of getEnglishPlacementUnlockedNodeIds(options.placementCefr)) {
+        placementUnlockedIds.add(unlockedId);
       }
+      recommendedEntryId = getEnglishPlacementEntryNodeId(
+        options.placementCefr as Parameters<typeof getEnglishPlacementEntryNodeId>[0],
+      );
     } else if (courseId === 'course_turkish_01' && options?.placementCefr) {
       for (const unlockedId of getTurkishPlacementUnlockedNodeIds(options.placementCefr)) {
         placementUnlockedIds.add(unlockedId);

@@ -1,0 +1,534 @@
+{
+  "schemaVersion": 1,
+  "courseId": "course_eng_01",
+  "cefrLevel": "C2",
+  "language": "en",
+  "reviewStatus": "approved",
+  "sampleRate": 22050,
+  "channels": 1,
+  "sampleWidthBytes": 2,
+  "svgSourceDir": "content/english/svg/c2",
+  "copySvgToWeb": false,
+  "webOutputDir": "public/lesson-media/english/c2",
+  "flutterOutputDir": "mobile/assets/lesson_media/english/c2",
+  "audio": [
+    {
+      "id": "media_eng_c2_m1_negotiation_dialogue",
+      "lessonId": "lesson_eng_c2_m1_negotiation",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c2-m1-negotiation-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/c2/c2-m1-negotiation-dialogue.wav",
+      "posterImage": "/lesson-media/english/c2/c2-m1-negotiation-table.png",
+      "posterAltUz": "Diplomatik davra stoli va kelişuv hujjati tasviri",
+      "posterAltRu": "Дипломатический круглый стол и документ соглашения",
+      "titleUz": "C2 Muzokara: Nozik huquqiy va diplomatik ifodalar",
+      "titleRu": "Переговоры C2: дипломатические нюансы",
+      "transcript": "Envoy A: Were we to sign the exclusivity clause as drafted, regional partners would forfeit access to open research grants. Might we reframe it as a right of first refusal?\nEnvoy B: Should your ministry guarantee a thirty-day review window, our consortium would be inclined to accept that wording without further indemnity.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Envoy A",
+          "voice": "en-GB-HollieNeural",
+          "rate": 0,
+          "text": "Were we to sign the exclusivity clause as drafted, regional partners would forfeit access to open research grants. Might we reframe it as a right of first refusal?",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Envoy B",
+          "voice": "en-US-AndrewMultilingualNeural",
+          "rate": 0,
+          "text": "Should your ministry guarantee a thirty-day review window, our consortium would be inclined to accept that wording without further indemnity."
+        }
+      ],
+      "durationSeconds": 19.185
+    },
+    {
+      "id": "media_eng_c2_m1_stipulate",
+      "lessonId": "lesson_eng_c2_m1_negotiation",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c2-m1-stipulate.wav",
+      "canonicalSource": "/lesson-media/english/c2/c2-m1-stipulate.wav",
+      "titleUz": "Talaffuz: stipulate",
+      "titleRu": "Произношение: stipulate",
+      "transcript": "stipulate",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-GB-HollieNeural",
+          "rate": 0,
+          "text": "stipulate"
+        }
+      ],
+      "durationSeconds": 1.643
+    },
+    {
+      "id": "media_eng_c2_m1_concede",
+      "lessonId": "lesson_eng_c2_m1_negotiation",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c2-m1-concede.wav",
+      "canonicalSource": "/lesson-media/english/c2/c2-m1-concede.wav",
+      "titleUz": "Talaffuz: concede",
+      "titleRu": "Произношение: concede",
+      "transcript": "concede",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-US-AndrewMultilingualNeural",
+          "rate": 0,
+          "text": "concede"
+        }
+      ],
+      "durationSeconds": 1.616
+    },
+    {
+      "id": "media_eng_c2_m1_proviso",
+      "lessonId": "lesson_eng_c2_m1_negotiation",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c2-m1-proviso.wav",
+      "canonicalSource": "/lesson-media/english/c2/c2-m1-proviso.wav",
+      "titleUz": "Talaffuz: proviso",
+      "titleRu": "Произношение: proviso",
+      "transcript": "proviso",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-GB-HollieNeural",
+          "rate": 0,
+          "text": "proviso"
+        }
+      ],
+      "durationSeconds": 1.63
+    },
+    {
+      "id": "media_eng_c2_m1_indemnity",
+      "lessonId": "lesson_eng_c2_m1_negotiation",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c2-m1-indemnity.wav",
+      "canonicalSource": "/lesson-media/english/c2/c2-m1-indemnity.wav",
+      "titleUz": "Talaffuz: indemnity",
+      "titleRu": "Произношение: indemnity",
+      "transcript": "indemnity",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-US-AndrewMultilingualNeural",
+          "rate": 0,
+          "text": "indemnity"
+        }
+      ],
+      "durationSeconds": 1.647
+    },
+    {
+      "id": "media_eng_c2_u1_cp_dialogue",
+      "lessonId": "lesson_eng_c2_u1_checkpoint",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c2-u1-cp-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/c2/c2-u1-cp-dialogue.wav",
+      "posterImage": "/lesson-media/english/c2/c2-m1-negotiation-table.png",
+      "posterAltUz": "Muzokara stoli va kelişuv bandi",
+      "posterAltRu": "Стол переговоров и пункты договора",
+      "titleUz": "C2 1-bölim sinovi: Şartnoma bandi aniqligi",
+      "titleRu": "Проверка раздела 1 C2: точность формулировок",
+      "transcript": "Counsel: Had it not been for the sunset proviso, the licensing obligation would have bound both universities indefinitely.\nMediator: Indeed. Calling the clause \"prudent\" rather than \"obstinate\" also helped preserve goodwill at the closing session.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Counsel",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "Had it not been for the sunset proviso, the licensing obligation would have bound both universities indefinitely.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Mediator",
+          "voice": "en-AU-NatashaNeural",
+          "rate": 0,
+          "text": "Indeed. Calling the clause \"prudent\" rather than \"obstinate\" also helped preserve goodwill at the closing session."
+        }
+      ],
+      "durationSeconds": 13.506
+    },
+    {
+      "id": "media_eng_c2_m2_irony_dialogue",
+      "lessonId": "lesson_eng_c2_m2_irony_editing",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c2-m2-irony-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/c2/c2-m2-irony-dialogue.wav",
+      "posterImage": "/lesson-media/english/c2/c2-m2-editorial-desk.png",
+      "posterAltUz": "Tahrir varagi, qizil tuzatiş çiziqlari va lupa tasviri",
+      "posterAltRu": "Редакционный лист, красные правки и лупа",
+      "titleUz": "C2 Kinoya va tahrir: Yaşirin ma’no va ixçamlik",
+      "titleRu": "Ирония и редактура C2",
+      "transcript": "Chief Editor: When the columnist writes that a six-hour rail delay was \"hardly an inconvenience worth mentioning,\" that is textbook understatement, not praise.\nCopy Editor: Right. Stripped of padded phrases like \"due to the fact that,\" the critique lands twice as sharply in half the word count.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Chief Editor",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "When the columnist writes that a six-hour rail delay was \"hardly an inconvenience worth mentioning,\" that is textbook understatement, not praise.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Copy Editor",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": 0,
+          "text": "Right. Stripped of padded phrases like \"due to the fact that,\" the critique lands twice as sharply in half the word count."
+        }
+      ],
+      "durationSeconds": 15.28
+    },
+    {
+      "id": "media_eng_c2_m2_understatement",
+      "lessonId": "lesson_eng_c2_m2_irony_editing",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c2-m2-understatement.wav",
+      "canonicalSource": "/lesson-media/english/c2/c2-m2-understatement.wav",
+      "titleUz": "Talaffuz: understatement",
+      "titleRu": "Произношение: understatement",
+      "transcript": "understatement",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "understatement"
+        }
+      ],
+      "durationSeconds": 1.592
+    },
+    {
+      "id": "media_eng_c2_m2_verbose",
+      "lessonId": "lesson_eng_c2_m2_irony_editing",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c2-m2-verbose.wav",
+      "canonicalSource": "/lesson-media/english/c2/c2-m2-verbose.wav",
+      "titleUz": "Talaffuz: verbose",
+      "titleRu": "Произношение: verbose",
+      "transcript": "verbose",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": 0,
+          "text": "verbose"
+        }
+      ],
+      "durationSeconds": 1.645
+    },
+    {
+      "id": "media_eng_c2_m2_trenchant",
+      "lessonId": "lesson_eng_c2_m2_irony_editing",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c2-m2-trenchant.wav",
+      "canonicalSource": "/lesson-media/english/c2/c2-m2-trenchant.wav",
+      "titleUz": "Talaffuz: trenchant",
+      "titleRu": "Произношение: trenchant",
+      "transcript": "trenchant",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "trenchant"
+        }
+      ],
+      "durationSeconds": 1.596
+    },
+    {
+      "id": "media_eng_c2_m2_equivocal",
+      "lessonId": "lesson_eng_c2_m2_irony_editing",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c2-m2-equivocal.wav",
+      "canonicalSource": "/lesson-media/english/c2/c2-m2-equivocal.wav",
+      "titleUz": "Talaffuz: equivocal",
+      "titleRu": "Произношение: equivocal",
+      "transcript": "equivocal",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": 0,
+          "text": "equivocal"
+        }
+      ],
+      "durationSeconds": 1.639
+    },
+    {
+      "id": "media_eng_c2_u2_cp_dialogue",
+      "lessonId": "lesson_eng_c2_u2_checkpoint",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c2-u2-cp-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/c2/c2-u2-cp-dialogue.wav",
+      "posterImage": "/lesson-media/english/c2/c2-m2-editorial-desk.png",
+      "posterAltUz": "Tahrir stoli va lupa tasviri",
+      "posterAltRu": "Редакционный стол и лупа",
+      "titleUz": "C2 2-bölim sinovi: Tahririy ixçamlaştiriş",
+      "titleRu": "Проверка раздела 2 C2: редакционная точность",
+      "transcript": "Editor: Written in haste, the op-ed buried its central thesis under three redundant clauses.\nWriter: Fair point. Tightening the opening sentence removes the ambiguity without dulling the ironic edge.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Editor",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": 0,
+          "text": "Written in haste, the op-ed buried its central thesis under three redundant clauses.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Writer",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "Fair point. Tightening the opening sentence removes the ambiguity without dulling the ironic edge."
+        }
+      ],
+      "durationSeconds": 11.872
+    },
+    {
+      "id": "media_eng_c2_m3_rephrasing_dialogue",
+      "lessonId": "lesson_eng_c2_m3_rephrasing",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c2-m3-rephrasing-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/c2/c2-m3-rephrasing-dialogue.wav",
+      "posterImage": "/lesson-media/english/c2/c2-m3-synthesis-bridge.png",
+      "posterAltUz": "Ikki qarama-qarşi ravoqni markaziy toşda birlaştiruvçi köprik",
+      "posterAltRu": "Мост, соединяющий две противоположные арки в центре",
+      "titleUz": "C2 Qayta ifodalaş: Zid pozitsiyalarni xolis jamlash",
+      "titleRu": "Перифраз C2: нейтральное изложение позиций",
+      "transcript": "Rapporteur: Proponents contend that congestion pricing funds cleaner transit, whereas retailers maintain that delivery surcharges erode thin margins.\nChair: Notice how neutral attribution (\"contend\", \"maintain\") keeps our briefing impartial, unlike loaded verbs such as \"boast\" or \"admit.\"",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Rapporteur",
+          "voice": "en-AU-NatashaNeural",
+          "rate": 0,
+          "text": "Proponents contend that congestion pricing funds cleaner transit, whereas retailers maintain that delivery surcharges erode thin margins.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Chair",
+          "voice": "en-US-BrianMultilingualNeural",
+          "rate": 0,
+          "text": "Notice how neutral attribution (\"contend\", \"maintain\") keeps our briefing impartial, unlike loaded verbs such as \"boast\" or \"admit.\""
+        }
+      ],
+      "durationSeconds": 18.267
+    },
+    {
+      "id": "media_eng_c2_m3_impartial",
+      "lessonId": "lesson_eng_c2_m3_rephrasing",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c2-m3-impartial.wav",
+      "canonicalSource": "/lesson-media/english/c2/c2-m3-impartial.wav",
+      "titleUz": "Talaffuz: impartial",
+      "titleRu": "Произношение: impartial",
+      "transcript": "impartial",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-AU-NatashaNeural",
+          "rate": 0,
+          "text": "impartial"
+        }
+      ],
+      "durationSeconds": 1.645
+    },
+    {
+      "id": "media_eng_c2_m3_contention",
+      "lessonId": "lesson_eng_c2_m3_rephrasing",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c2-m3-contention.wav",
+      "canonicalSource": "/lesson-media/english/c2/c2-m3-contention.wav",
+      "titleUz": "Talaffuz: contention",
+      "titleRu": "Произношение: contention",
+      "transcript": "contention",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-US-BrianMultilingualNeural",
+          "rate": 0,
+          "text": "contention"
+        }
+      ],
+      "durationSeconds": 1.662
+    },
+    {
+      "id": "media_eng_c2_m3_reconcile",
+      "lessonId": "lesson_eng_c2_m3_rephrasing",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c2-m3-reconcile.wav",
+      "canonicalSource": "/lesson-media/english/c2/c2-m3-reconcile.wav",
+      "titleUz": "Talaffuz: reconcile",
+      "titleRu": "Произношение: reconcile",
+      "transcript": "reconcile",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-AU-NatashaNeural",
+          "rate": 0,
+          "text": "reconcile"
+        }
+      ],
+      "durationSeconds": 1.638
+    },
+    {
+      "id": "media_eng_c2_m3_nuance",
+      "lessonId": "lesson_eng_c2_m3_rephrasing",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c2-m3-nuance.wav",
+      "canonicalSource": "/lesson-media/english/c2/c2-m3-nuance.wav",
+      "titleUz": "Talaffuz: nuance",
+      "titleRu": "Произношение: nuance",
+      "transcript": "nuance",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-US-BrianMultilingualNeural",
+          "rate": 0,
+          "text": "nuance"
+        }
+      ],
+      "durationSeconds": 1.683
+    },
+    {
+      "id": "media_eng_c2_exit_dialogue",
+      "lessonId": "lesson_eng_c2_exit",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "c2-exit-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/c2/c2-exit-dialogue.wav",
+      "posterImage": "/lesson-media/english/c2/c2-m3-synthesis-bridge.png",
+      "posterAltUz": "C2 yakuniy sinov köprigi tasviri",
+      "posterAltRu": "Мост итогового экзамена C2",
+      "titleUz": "C2 Çiqiş sinovi: Xalqaro komissiya yakuni",
+      "titleRu": "Итоговый тест C2: брифинг комиссии",
+      "transcript": "Delegate: Were the treaty to omit independent verification, signatories would face an equivocal compliance standard.\nChair: Yet critics who dismiss the interim framework as \"mere window dressing\" overlook its binding reporting milestones. Our communiqué must reflect both positions neutrally.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Delegate",
+          "voice": "en-GB-HollieNeural",
+          "rate": 0,
+          "text": "Were the treaty to omit independent verification, signatories would face an equivocal compliance standard.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Chair",
+          "voice": "en-AU-WilliamMultilingualNeural",
+          "rate": 0,
+          "text": "Yet critics who dismiss the interim framework as \"mere window dressing\" overlook its binding reporting milestones. Our communiqué must reflect both positions neutrally."
+        }
+      ],
+      "durationSeconds": 15.765
+    }
+  ],
+  "images": [
+    {
+      "id": "img_eng_c2_m1_negotiation",
+      "lessonId": "lesson_eng_c2_m1_negotiation",
+      "kind": "image",
+      "language": "en",
+      "reviewStatus": "approved",
+      "svgFilename": "c2-m1-negotiation-table.svg",
+      "filename": "c2-m1-negotiation-table.png",
+      "canonicalSource": "/lesson-media/english/c2/c2-m1-negotiation-table.png",
+      "width": 800,
+      "height": 600,
+      "altUz": "Diplomatik davra stoli va kelişuv hujjati tasviri",
+      "altRu": "Дипломатический круглый стол и документ соглашения"
+    },
+    {
+      "id": "img_eng_c2_m2_irony",
+      "lessonId": "lesson_eng_c2_m2_irony_editing",
+      "kind": "image",
+      "language": "en",
+      "reviewStatus": "approved",
+      "svgFilename": "c2-m2-editorial-desk.svg",
+      "filename": "c2-m2-editorial-desk.png",
+      "canonicalSource": "/lesson-media/english/c2/c2-m2-editorial-desk.png",
+      "width": 800,
+      "height": 600,
+      "altUz": "Tahrir varagi, qizil tuzatiş çiziqlari va lupa tasviri",
+      "altRu": "Редакционный лист, красные правки и лупа"
+    },
+    {
+      "id": "img_eng_c2_m3_rephrasing",
+      "lessonId": "lesson_eng_c2_m3_rephrasing",
+      "kind": "image",
+      "language": "en",
+      "reviewStatus": "approved",
+      "svgFilename": "c2-m3-synthesis-bridge.svg",
+      "filename": "c2-m3-synthesis-bridge.png",
+      "canonicalSource": "/lesson-media/english/c2/c2-m3-synthesis-bridge.png",
+      "width": 800,
+      "height": 600,
+      "altUz": "Ikki qarama-qarşi ravoqni markaziy toşda birlaştiruvçi köprik",
+      "altRu": "Мост, соединяющий две противоположные арки в центре"
+    }
+  ]
+}

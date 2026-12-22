@@ -1,0 +1,2673 @@
+{
+  "schemaVersion": 1,
+  "documentType": "level_curriculum",
+  "courseId": "course_eng_01",
+  "cefrLevel": "C1",
+  "starterLessonId": "lesson_eng_starter",
+  "foundationLessonIds": [
+    "lesson_eng_starter",
+    "lesson_eng_foundation_02"
+  ],
+  "skills": [
+    "skill_eng_vocab",
+    "skill_eng_grammar",
+    "skill_eng_listening",
+    "skill_eng_reading"
+  ],
+  "lessonsOrder": [
+    "lesson_eng_c1_m1_seminar",
+    "lesson_eng_c1_u1_checkpoint",
+    "lesson_eng_c1_m2_proposal",
+    "lesson_eng_c1_u2_checkpoint",
+    "lesson_eng_c1_m3_audience",
+    "lesson_eng_c1_exit"
+  ],
+  "officialCefrDisclaimerUz": "Içki modul sinovlari va C1 çiqiş testi öquv dasturi doirasidagi tayyorgarlikni tekşiradi; ular rasmiy xalqaro CEFR sertifikatini bermaydi.",
+  "officialCefrDisclaimerRu": "Внутренние модульные проверки и итоговый тест C1 оценивают учебный прогресс и не выдают официальный международный сертификат CEFR.",
+  "modules": [
+    {
+      "id": "mod_eng_c1_m1",
+      "cefrLevel": "C1",
+      "order": 1,
+      "titleUz": "Akademik seminar va yaşirin munosabat",
+      "titleRu": "Академический семинар и скрытый подтекст",
+      "canDoObjectiveUz": "Ma’ruzachining kinoya, şubha yoki yaşirin qöllab-quvvatlaşini ilğaydi.",
+      "canDoObjectiveRu": "Улавливает сомнение, иронию или скрытое одобрение докладчика.",
+      "prerequisites": [
+        "node_eng_b2_exit"
+      ],
+      "units": [
+        {
+          "id": "unit_eng_c1_u1",
+          "moduleId": "mod_eng_c1_m1",
+          "order": 1,
+          "titleUz": "1-bölim: Seminar nutqi va pragmatik ma’no",
+          "titleRu": "Раздел 1: Семинарская речь и прагматика",
+          "canDoObjectiveUz": "Intonatsiya va leksik işoralardan muallif pozitsiyasini aniqlaydi.",
+          "canDoObjectiveRu": "Определяет позицию автора по интонации и лексическим маркерам.",
+          "prerequisites": [
+            "node_eng_b2_exit"
+          ],
+          "plannedLessonIds": [
+            "lesson_eng_c1_m1_seminar",
+            "lesson_eng_c1_u1_checkpoint"
+          ],
+          "checkpointNodeId": "node_eng_c1_u1_checkpoint"
+        }
+      ],
+      "grammarScope": [
+        "Negative adverbial inversion (Rarely, Not only)",
+        "Subjunctive and hedging expressions"
+      ],
+      "vocabularyThemes": [
+        "Academic discourse markers",
+        "Attitude and evaluation"
+      ],
+      "plannedLessonIds": [
+        "lesson_eng_c1_m1_seminar",
+        "lesson_eng_c1_u1_checkpoint"
+      ],
+      "checkpointNodeId": "node_eng_c1_u1_checkpoint"
+    },
+    {
+      "id": "mod_eng_c1_m2",
+      "cefrLevel": "C1",
+      "order": 2,
+      "titleUz": "Loyiha taklifi va manbalar sintezi",
+      "titleRu": "Проектное предложение и синтез источников",
+      "canDoObjectiveUz": "Tadqiqot va statistik dalillarni birlaştirib asosli loyiha taklifi yozadi.",
+      "canDoObjectiveRu": "Синтезирует данные исследований в убедительное проектное предложение.",
+      "prerequisites": [
+        "node_eng_c1_u1_checkpoint"
+      ],
+      "units": [
+        {
+          "id": "unit_eng_c1_u2",
+          "moduleId": "mod_eng_c1_m2",
+          "order": 1,
+          "titleUz": "2-bölim: Tizimli taklif va xavf tahlili",
+          "titleRu": "Раздел 2: Структурное предложение и оценка рисков",
+          "canDoObjectiveUz": "Muqobil yeçimlarni mezonlar böyiça baholab taqdim etadi.",
+          "canDoObjectiveRu": "Оценивает альтернативные решения по заданным критериям.",
+          "prerequisites": [
+            "node_eng_c1_u1_checkpoint"
+          ],
+          "plannedLessonIds": [
+            "lesson_eng_c1_m2_proposal",
+            "lesson_eng_c1_u2_checkpoint"
+          ],
+          "checkpointNodeId": "node_eng_c1_u2_checkpoint"
+        }
+      ],
+      "grammarScope": [
+        "Nominalization",
+        "Complex passive reporting structures"
+      ],
+      "vocabularyThemes": [
+        "Project proposals",
+        "Risk mitigation and impact"
+      ],
+      "plannedLessonIds": [
+        "lesson_eng_c1_m2_proposal",
+        "lesson_eng_c1_u2_checkpoint"
+      ],
+      "checkpointNodeId": "node_eng_c1_u2_checkpoint"
+    },
+    {
+      "id": "mod_eng_c1_m3",
+      "cefrLevel": "C1",
+      "order": 3,
+      "titleUz": "Auditoriyaga mos murakkab bayon",
+      "titleRu": "Адаптация сложного изложения под аудиторию",
+      "canDoObjectiveUz": "Bir xil murakkab ğoyani mutaxassislar va keng jamoatçilikka moslab bayon qiladi.",
+      "canDoObjectiveRu": "Излагает сложную идею как для экспертов, так и для широкой аудитории.",
+      "prerequisites": [
+        "node_eng_c1_u2_checkpoint"
+      ],
+      "units": [
+        {
+          "id": "unit_eng_c1_u3",
+          "moduleId": "mod_eng_c1_m3",
+          "order": 1,
+          "titleUz": "3-bölim: Auditoriya moslaşuvi va C1 çiqiş sinovi",
+          "titleRu": "Раздел 3: Адаптация стиля и итоговый тест C1",
+          "canDoObjectiveUz": "Murakkab matnni qayta quradi va C1 darajasini yakunlaydi.",
+          "canDoObjectiveRu": "Перестраивает сложный текст под аудиторию и завершает уровень C1.",
+          "prerequisites": [
+            "node_eng_c1_u2_checkpoint"
+          ],
+          "plannedLessonIds": [
+            "lesson_eng_c1_m3_audience",
+            "lesson_eng_c1_exit"
+          ],
+          "checkpointNodeId": "node_eng_c1_u3_checkpoint"
+        }
+      ],
+      "grammarScope": [
+        "Ellipsis and substitution",
+        "Fronting and rhetorical emphasis"
+      ],
+      "vocabularyThemes": [
+        "Audience adaptation",
+        "Executive summaries"
+      ],
+      "plannedLessonIds": [
+        "lesson_eng_c1_m3_audience",
+        "lesson_eng_c1_exit"
+      ],
+      "checkpointNodeId": "node_eng_c1_u3_checkpoint"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson_eng_c1_m1_seminar",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_listening",
+      "skillDomain": "listening",
+      "communicativeFocus": "speaking",
+      "cefrLevel": "C1",
+      "moduleId": "mod_eng_c1_m1",
+      "unitId": "unit_eng_c1_u1",
+      "canDoObjective": "Akademik seminarda yaşirin şubha va ohangni ilğaydi, inkor inversiyasi (Rarely / Not only) hamda yumşatilgan (hedged) tanqidni qöllaydi.",
+      "canDoObjectiveRu": "Распознаёт скрытый скепсис на семинаре, применяет отрицательную инверсию (Rarely / Not only) и академическое хеджирование.",
+      "prerequisites": [
+        "node_eng_b2_exit"
+      ],
+      "title": "Academic Seminars: Implicit Attitude & Inversion",
+      "titleRu": "Академический семинар: подтекст и инверсия",
+      "estimatedMinutes": 13,
+      "summary": "Detect implicit skepticism behind polite academic praise, master negative adverbial inversion (Rarely have we...), and deliver hedged seminar critiques.",
+      "summaryRu": "Научитесь улавливать скрытое сомнение за вежливыми формулами и использовать инверсию и сослагательное наклонение.",
+      "requiresMastery": false,
+      "officialCefrDisclaimerUz": "Uşbu C1 darsidagi baholaş öquv jarayonidagi tayyorgarlikni tekşiradi; rasmiy xalqaro CEFR sertifikatini bermaydi.",
+      "officialCefrDisclaimerRu": "Оценка в этом уроке C1 проверяет учебный прогресс и не выдаёт официальный международный сертификат CEFR.",
+      "pedagogy17": {
+        "intro": {
+          "uz": "C1 darajasidagi seminarlarda mutaxassislar kamdan-kam «bu xato» deydi; ular «intriguing, though one might question...» kabi yaşirin şubha işoralaridan foydalanadi.",
+          "ru": "На семинарах уровня C1 критику редко выражают прямо — чаще звучат сдержанные маркеры сомнения вроде «intriguing, though one might question...»."
+        },
+        "learningObjective": {
+          "uz": "Decode implicit speaker attitude, form negative adverbial inversion, and apply mandative subjunctive in critiques.",
+          "ru": "Распознавать подтекст докладчика, строить отрицательную инверсию и применять сослагательное наклонение."
+        },
+        "warmUp": {
+          "uz": "Nima uçun «Rarely have we seen» gapida yordamçi fe’l egadan oldinga ötganini tekşiramiz.",
+          "ru": "Разберём, почему в «Rarely have we seen» вспомогательный глагол стоит перед подлежащим."
+        },
+        "vocabularyItems": [
+          {
+            "word": "tentative",
+            "uz": "dastlabki (taxminiy)",
+            "ru": "предварительный",
+            "ipa": "/ˈtentətɪv/"
+          },
+          {
+            "word": "caveat",
+            "uz": "muhim işora (şart)",
+            "ru": "важная оговорка",
+            "ipa": "/ˈkæviæt/"
+          },
+          {
+            "word": "implicit",
+            "uz": "yaşirin (bilvosita)",
+            "ru": "подразумеваемый",
+            "ipa": "/ɪmˈplɪsɪt/"
+          },
+          {
+            "word": "substantiate",
+            "uz": "dalil bilan isbotlaş",
+            "ru": "подкрепить доказательствами",
+            "ipa": "/səbˈstænʃieɪt/"
+          }
+        ],
+        "grammarNote": {
+          "rule": "Negative Adverbial Inversion (Rarely / Not only + Aux + S + V) & Mandative Subjunctive",
+          "simpleExplanationUz": "Gap inkor yoki çegirlovçi raviş (Rarely, Seldom, Not only, Scarcely) bilan boşlansa, söroq tartibidagi kabi yordamçi fe’l egadan oldin keladi. «Suggest / recommend / essential that + S + V1» şaklida fe’l özgarishsiz qoladi (he submit, the panel treat).",
+          "simpleExplanationRu": "Если предложение начинается с отрицательного наречия (Rarely, Not only, Scarcely), ставится инверсия: вспомогательный глагол перед подлежащим. После «suggest/essential that» в академическом стиле используется базовый инфинитив без -s.",
+          "structure": "Rarely + have/did + S + V | Not only + did + S + V, S + also + V | suggest that + S + base V",
+          "positiveExamples": [
+            "Rarely have we seen a trial claim universal gains without controls.",
+            "Not only did the authors omit rural schools, they also used self-reports.",
+            "I suggest the panel treat the projections as tentative."
+          ],
+          "negativeExamples": [
+            "Seldom does a single pilot substantiate nationwide reform."
+          ],
+          "questions": [
+            "What implicit caveat did the professor raise about sample size?"
+          ],
+          "commonMistakes": [
+            "Forgetting auxiliary inversion after \"Not only\" (\"Not only the authors omitted...\" is wrong; say \"Not only did the authors omit...\")."
+          ]
+        },
+        "pronunciationFocus": {
+          "uz": "«Caveat» /ˈkæviæt/ uç böğinli; «substantiate» /səbˈstænʃieɪt/ sözida ikkinçi böğin urğulanadi.",
+          "ru": "Слово «caveat» /ˈkæviæt/ состоит из трёх слогов; в «substantiate» ударение на втором слоге."
+        },
+        "examples": [
+          "I would suggest the panel treat the projections as tentative."
+        ],
+        "guidedPractice": {
+          "uz": "Professor va opponent muhokamasini tinglang hamda 4 ta C1 kartoçkasini takrorlang.",
+          "ru": "Прослушайте семинар и повторите 4 академические карточки C1."
+        },
+        "independentPractice": {
+          "uz": "Yaşirin munosabat testi, inversiya böşliği va seminar tanqidi nutqini bajaring.",
+          "ru": "Выполните тест на подтекст, инверсию и устную реплику на семинаре."
+        },
+        "listeningRef": "media_eng_c1_m1_seminar_dialogue",
+        "readingRef": "lesson_eng_c1_m1_concept",
+        "speakingTask": {
+          "uz": "Tadqiqot natijasiga nisbatan yumşatilgan (hedged) akademik tanqidni 4 gapda ayting.",
+          "ru": "Устно сформулируйте сдержанную академическую критику в 4 предложениях."
+        },
+        "writingTask": {
+          "uz": "Inversiyali gapdagi yordamçi fe’lni töldiring.",
+          "ru": "Дополните вспомогательный глагол в инверсии."
+        },
+        "knowledgeCheck": "q_eng_c1_m1_listen_mcq",
+        "finalQuiz": "q_eng_c1_m1_speaking",
+        "feedbackRules": {
+          "uz": "Distraktorlar yuzaki maqtov va haqiqiy akademik şubha farqini tushuntiradi.",
+          "ru": "Дистракторы объясняют разницу между вежливой вводной и реальной критикой."
+        },
+        "summaryAndRevision": {
+          "uz": "Seminar lugat kartoçkalari SRS navbatiga saqlandi.",
+          "ru": "Карточки академического семинара добавлены в SRS."
+        }
+      },
+      "steps": [
+        {
+          "id": "lesson_eng_c1_m1_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "Implicit Skepticism, Inversion & Subjunctive",
+          "titleRu": "Скрытый скепсис, инверсия и сослагательное наклонение",
+          "content": "In C1 academic discourse, speakers soften strong criticism with phrases like \"intriguing, though one might question...\" or \"treat as tentative\". Structurally, opening with a negative adverbial triggers subject-auxiliary inversion (\"Rarely have we seen...\", \"Not only did they omit...\"). In formal recommendations, the mandative subjunctive keeps the base verb (\"suggest that the panel treat\", \"essential that she submit\").",
+          "contentRu": "В академической речи C1 критику смягчают фразами вроде «intriguing, though one might question...». Отрицательные наречия в начале фразы требуют инверсии («Rarely have we seen...», «Not only did they omit...»), а после «suggest/essential that» используется сослагательный инфинитив без -s.",
+          "highlightNotes": [
+            "Inversion: Rarely have we seen / Not only did the authors omit...",
+            "Subjunctive: I suggest the panel treat the data as tentative.",
+            "Pragmatics: \"Intriguing, though...\" signals skepticism, not praise."
+          ]
+        },
+        {
+          "id": "lesson_eng_c1_m1_audio",
+          "stepNumber": 2,
+          "type": "audio_simulation",
+          "title": "Listening: Curriculum Trial Critique",
+          "titleRu": "Аудирование: Критика учебного эксперимента",
+          "content": "Listen to the professor and discussant evaluating a curriculum trial. Notice the implicit reservations behind polite wording.",
+          "contentRu": "Прослушайте реплики профессора и оппонента о школьном эксперименте и определите скрытую оценку.",
+          "media": {
+            "id": "media_eng_c1_m1_seminar_dialogue",
+            "kind": "audio",
+            "language": "en",
+            "source": "/lesson-media/english/c1/c1-m1-seminar-dialogue.wav",
+            "title": "C1 Seminar: Yaşirin şubha va inversiya",
+            "titleUz": "C1 Seminar: Yaşirin şubha va inversiya",
+            "titleRu": "Семинар C1: скрытый скепсис и инверсия",
+            "transcript": "Professor: Rarely have we seen a curriculum trial claim universal gains without controlling for prior tutoring. The headline figures are intriguing, though one might question the sample size.\nDiscussant: Not only did the authors omit rural schools, they also relied on self-reported study hours. I would suggest the panel treat the projections as tentative.",
+            "posterImage": "/lesson-media/english/c1/c1-m1-seminar-hall.png",
+            "posterAlt": "Universitet seminari minbari, tovuş tölqinlari va tinglovçilar tasviri",
+            "posterAltUz": "Universitet seminari minbari, tovuş tölqinlari va tinglovçilar tasviri",
+            "posterAltRu": "Трибуна университетского семинара, звуковые волны и аудитория",
+            "durationSeconds": 19.597,
+            "reviewStatus": "approved"
+          },
+          "visualModelData": {
+            "type": "audio_wave",
+            "audioTranscript": "Professor: Rarely have we seen a curriculum trial claim universal gains without controlling for prior tutoring. The headline figures are intriguing, though one might question the sample size.\nDiscussant: Not only did the authors omit rural schools, they also relied on self-reported study hours. I would suggest the panel treat the projections as tentative.",
+            "speakerName": "Professor & Discussant"
+          }
+        },
+        {
+          "id": "lesson_eng_c1_m1_flashcards",
+          "stepNumber": 3,
+          "type": "flashcard",
+          "title": "Academic Evaluation Flashcards",
+          "titleRu": "Карточки: Академическая оценка",
+          "content": "Master these four high-precision C1 seminar terms.",
+          "contentRu": "Отработайте четыре точных академических термина уровня C1.",
+          "flashcards": [
+            {
+              "id": "fc_eng_c1_m1_1",
+              "front": "tentative",
+              "backUz": "dastlabki (taxminiy)",
+              "backRu": "предварительный",
+              "partOfSpeech": "adjective",
+              "ipa": "/ˈtentətɪv/",
+              "ipaAmE": "/ˈtentətɪv/",
+              "cefrLevel": "C1",
+              "example": "Without rural data, the team's projections remain strictly tentative.",
+              "exampleUz": "Qişloq ma’lumotlarisiz jamoaning prognozlari qat’iy dastlabki bölib qoladi.",
+              "exampleRu": "Без данных из сёл прогнозы команды остаются строго предварительными.",
+              "audioSrc": "/lesson-media/english/c1/c1-m1-tentative.wav",
+              "imageSrc": "/lesson-media/english/c1/c1-m1-seminar-hall.png",
+              "alt": "Qalam bilan yengil çizilgan nöqtali eskiz",
+              "altRu": "Лёгкий пунктирный набросок карандашом на листе",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            },
+            {
+              "id": "fc_eng_c1_m1_2",
+              "front": "caveat",
+              "backUz": "muhim işora (şart)",
+              "backRu": "важная оговорка",
+              "partOfSpeech": "noun",
+              "ipa": "/ˈkæviæt/",
+              "ipaAmE": "/ˈkæviɑːt/",
+              "cefrLevel": "C1",
+              "example": "The findings are promising, with one major caveat regarding sample bias.",
+              "exampleUz": "Natijalar umidbaxş, ammo tanlov xolisligi borasida bitta muhim işora bor.",
+              "exampleRu": "Выводы обнадёживают, но есть одна важная оговорка о выборке.",
+              "audioSrc": "/lesson-media/english/c1/c1-m1-caveat.wav",
+              "imageSrc": "/lesson-media/english/c1/c1-m1-seminar-hall.png",
+              "alt": "Hujjat burçagidagi sariq diqqat üçburçagi",
+              "altRu": "Жёлтый треугольник внимания в углу документа",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            },
+            {
+              "id": "fc_eng_c1_m1_3",
+              "front": "implicit",
+              "backUz": "yaşirin (bilvosita)",
+              "backRu": "подразумеваемый",
+              "partOfSpeech": "adjective",
+              "ipa": "/ɪmˈplɪsɪt/",
+              "ipaAmE": "/ɪmˈplɪsɪt/",
+              "cefrLevel": "C1",
+              "example": "Listeners must infer the implicit criticism beneath polite phrasing.",
+              "exampleUz": "Tinglovçilar odobli iboralar ortidagi yaşirin tanqidni ilğay olişi kerak.",
+              "exampleRu": "Слушателям нужно улавливать подразумеваемую критику за вежливой формой.",
+              "audioSrc": "/lesson-media/english/c1/c1-m1-implicit.wav",
+              "imageSrc": "/lesson-media/english/c1/c1-m1-seminar-hall.png",
+              "alt": "Qatlam ostidan körinib turgan soyali şakl",
+              "altRu": "Тонкий контур, проступающий под полупрозрачным слоем",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            },
+            {
+              "id": "fc_eng_c1_m1_4",
+              "front": "substantiate",
+              "backUz": "dalil bilan isbotlaş",
+              "backRu": "подкрепить доказательствами",
+              "partOfSpeech": "verb",
+              "ipa": "/səbˈstænʃieɪt/",
+              "ipaAmE": "/səbˈstænʃieɪt/",
+              "cefrLevel": "C1",
+              "example": "Further longitudinal trials are required to substantiate the headline claim.",
+              "exampleUz": "Asosiy da’voni dalil bilan isbotlaş uçun qöşimça uzoq muddatli sinovlar zarur.",
+              "exampleRu": "Нужны дополнительные длительные испытания, чтобы подкрепить главный тезис.",
+              "audioSrc": "/lesson-media/english/c1/c1-m1-substantiate.wav",
+              "imageSrc": "/lesson-media/english/c1/c1-m1-seminar-hall.png",
+              "alt": "Ustun ostiga qöyilgan poydevor bloklari",
+              "altRu": "Каменные блоки фундамента под опорой колонны",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson_eng_c1_m1_listen_q",
+          "stepNumber": 4,
+          "type": "interactive_question",
+          "title": "Listening: Pragmatic Stance",
+          "titleRu": "Аудирование: Скрытая позиция спикеров",
+          "content": "Identify the speakers’ true attitude toward the trial’s headline figures.",
+          "contentRu": "Определите реальное отношение выступающих к заявленным результатам.",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_m1_listen_mcq",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_listening",
+            "skillDomain": "listening",
+            "cefrLevel": "C1",
+            "topic": "Listening: Implicit academic skepticism",
+            "difficulty": "hard",
+            "questionType": "multiple_choice",
+            "evaluationMode": "deterministic",
+            "text": "Professor va opponentning sinov natijalariga bölgan haqiqiy munosabati qaysi javobda töğri ifodalangan?",
+            "textRu": "Какой вариант точно передаёт реальную позицию профессора и оппонента к итогам эксперимента?",
+            "options": [
+              "Ular uslubiy kamçiliklar (tanlov hajmi, qişloq maktablari yöqligi va öz hisobotiga tayanish) sababli natijalarga şubha bilan qaraydi",
+              "Ular sinov natijalarini töliq qöllab-quvvatlab, darhol joriy etişni tavsiya qiladi",
+              "Ular faqat qişloq maktablarida ösish bölmaganini tanqid qiladi",
+              "Ular repetitorlik dasturlarini kengaytiriş kerak deb hisoblaydi"
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "Ular sinov natijalarini töliq qöllab-quvvatlab, darhol joriy etişni tavsiya qiladi": {
+                "uz": "«Intriguing» bu yerda töliq maqtov emas; har ikki spiker jiddiy uslubiy nuqsonlarni sanadi.",
+                "ru": "Слово «intriguing» здесь — вежливая преамбула к серьёзным методологическим замечаниям."
+              },
+              "Ular faqat qişloq maktablarida ösish bölmaganini tanqid qiladi": {
+                "uz": "Qişloq maktablari umuman sinovga kiritilmagan («omit rural schools»), bölmagan ösish haqida gap yöq.",
+                "ru": "Сельские школы вообще не включили в исследование («omit»)."
+              },
+              "Ular repetitorlik dasturlarini kengaytiriş kerak deb hisoblaydi": {
+                "uz": "Repetitorlik nazorat qilinmagan omil sifatida tilga olindi, tavsiya sifatida emas.",
+                "ru": "Репетиторство упомянуто как неучтённый фактор, а не рекомендация."
+              }
+            },
+            "explanation": "Both speakers express hedged skepticism over uncontrolled tutoring, sample size, omitted rural schools, and self-reported hours.",
+            "explanationRu": "Оба спикера выражают сдержанный скепсис из-за выборки, отсутствия сельских школ и самоотчётов.",
+            "wrongFeedback": "Professorning «though» dan keyingi işorasini va opponent keltirgan ikki kamçilikni qayta tinglang.",
+            "wrongFeedbackRu": "Переслушайте оговорку профессора после «though» и два замечания оппонента."
+          }
+        },
+        {
+          "id": "lesson_eng_c1_m1_fill_q",
+          "stepNumber": 5,
+          "type": "interactive_question",
+          "title": "Grammar Practice: Negative Inversion",
+          "titleRu": "Грамматика: Отрицательная инверсия",
+          "content": "Supply the inverted auxiliary and subject after \"Not only\".",
+          "contentRu": "Вставьте инверсию вспомогательного глагола и подлежащего после «Not only».",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_m1_fill",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_grammar",
+            "skillDomain": "grammar",
+            "cefrLevel": "C1",
+            "topic": "Not only + did + subject inversion",
+            "difficulty": "hard",
+            "questionType": "fill_blank",
+            "evaluationMode": "deterministic",
+            "text": "Ötgan zamondagi inkor inversiyasini bitta yordamçi fe’l bilan töldiring: «Not only ___ the study overlook rural clinics, it also lacked a control group.»",
+            "textRu": "Впишите вспомогательный глагол прошедшего времени для инверсии: «Not only ___ the study overlook rural clinics, it also lacked a control group.»",
+            "blankTemplate": "Not only ___ the study overlook rural clinics, it also lacked a control group.",
+            "options": [],
+            "acceptedAnswers": [
+              "did"
+            ],
+            "explanation": "Because the main verb \"overlook\" is in base form and the parallel clause is past (\"lacked\"), Past Simple inversion requires \"did\".",
+            "explanationRu": "Базовая форма «overlook» и прошедшее время во второй части («lacked») требуют вспомогательного глагола «did».",
+            "wrongFeedback": "Asosiy fe’l asosiy şaklda («overlook»), ikkinçi qism esa ötgan zamonda («lacked»); qaysi yordamçi fe’l kerak?",
+            "wrongFeedbackRu": "Определите вспомогательный глагол для Past Simple в инверсии перед «the study overlook»."
+          }
+        },
+        {
+          "id": "lesson_eng_c1_m1_speak_q",
+          "stepNumber": 6,
+          "type": "interactive_question",
+          "title": "Speaking: Hedged Seminar Critique",
+          "titleRu": "Speaking: Сдержанная критика на семинаре",
+          "content": "Deliver a 45-second seminar comment questioning a 2-week app trial, using one negative inversion and one hedged subjunctive recommendation.",
+          "contentRu": "Подготовьте устную реплику для семинара (45 секунд) с критикой короткого эксперимента, применив инверсию и сослагательное наклонение.",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_m1_speaking",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_listening",
+            "skillDomain": "speaking",
+            "cefrLevel": "C1",
+            "topic": "Speaking: Academic seminar hedging",
+            "difficulty": "hard",
+            "questionType": "speaking_prompt",
+            "evaluationMode": "self_assessed",
+            "text": "Faqat ikki hafta davom etgan ta’lim ilovasi sinovi böyiça 4–5 gapli odobli, lekin tanqidiy seminar fikrini ingliz tilida ayting (kamida bitta inversiya va bitta hedging/subjunctive bilan).",
+            "textRu": "Озвучьте на английском сдержанную критическую реплику для семинара (4–5 предложений) о двухнедельном тесте приложения, используя инверсию и хеджирование.",
+            "options": [],
+            "sampleResponse": "The early engagement metrics are certainly intriguing; however, one important caveat concerns duration. Rarely have we seen two-week gains substantiate lasting literacy growth without follow-up testing. Not only did the pilot exclude offline learners, it also relied on voluntary feedback. I would suggest that the team treat these figures as strictly tentative.",
+            "rubricCriteria": [
+              {
+                "id": "crit_c1_m1_inv",
+                "labelUz": "Inkor inversiyasi (Rarely / Not only + Aux + S) xatosiz qöllandi",
+                "labelRu": "Корректно применена отрицательная инверсия"
+              },
+              {
+                "id": "crit_c1_m1_hedge",
+                "labelUz": "Yumşatilgan akademik ohang va subjunctive tavsiya işlatildi",
+                "labelRu": "Использованы академическое хеджирование и рекомендация"
+              },
+              {
+                "id": "crit_c1_m1_lex",
+                "labelUz": "Kamida 2 ta C1 atama qöllandi (tentative, caveat, implicit, substantiate)",
+                "labelRu": "Применены минимум 2 термина C1 (tentative, caveat, implicit, substantiate)"
+              }
+            ],
+            "selfAssessmentNoticeUz": "Özini baholaş (mustaqil amaliyot): javobingizni mezonlar böyiça tekşiring; u avtomatik CEFR sertifikati bermaydi.",
+            "selfAssessmentNoticeRu": "Самооценка (самостоятельная практика): проверьте ответ по критериям; задание не выдаёт официальный сертификат CEFR.",
+            "explanation": "Balancing courteous acknowledgement with precise methodological caveats and inversion signals authentic C1 academic control.",
+            "explanationRu": "Сочетание вежливой оценки, чётких оговорок и инверсии отражает высокий уровень C1.",
+            "wrongFeedback": "Nutqingizda inversiya, yumşatilgan ohang va kamida 2 ta modul atamasi borligini tekşiring.",
+            "wrongFeedbackRu": "Проверьте наличие инверсии, сдержанного тона и двух терминов модуля."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_eng_c1_m1_reinf_err",
+        "courseId": "course_eng_01",
+        "skillId": "skill_eng_grammar",
+        "skillDomain": "grammar",
+        "cefrLevel": "C1",
+        "topic": "Error Correction: Negative inversion syntax",
+        "difficulty": "hard",
+        "questionType": "error_correction",
+        "evaluationMode": "deterministic",
+        "sentenceWithError": "Seldom the committee accepts unverified projections without a replication study.",
+        "text": "«Seldom» bilan boşlangan inversiya xatosini tuzatib töğri gapni tanlang.",
+        "textRu": "Выберите вариант, исправляющий ошибку инверсии после «Seldom».",
+        "options": [
+          "Seldom does the committee accept unverified projections without a replication study.",
+          "Seldom does the committee accepts unverified projections without a replication study.",
+          "Seldom is the committee accept unverified projections without a replication study.",
+          "Seldom the committee does accept unverified projections without a replication study."
+        ],
+        "correctIndex": 0,
+        "mistakeFeedbackByOption": {
+          "Seldom does the committee accepts unverified projections without a replication study.": {
+            "uz": "«does» yordamçi fe’lidan keyin asosiy fe’lda «-s» qöşimçasi tuşib qoladi.",
+            "ru": "После вспомогательного «does» окончание «-s» у основного глагола не ставится."
+          },
+          "Seldom is the committee accept unverified projections without a replication study.": {
+            "uz": "Faol fe’l «accept» bilan «is» emas, «does» yordamçi fe’li keladi.",
+            "ru": "С активным глаголом «accept» используется «does», а не «is»."
+          },
+          "Seldom the committee does accept unverified projections without a replication study.": {
+            "uz": "Inversiyada yordamçi fe’l egadan keyin emas, egadan oldin turişi şart.",
+            "ru": "При инверсии вспомогательный глагол должен стоять перед подлежащим."
+          }
+        },
+        "explanation": "Present Simple inversion after \"Seldom\" puts \"does\" before the singular subject and keeps \"accept\" in base form.",
+        "explanationRu": "Инверсия в Present Simple ставит «does» перед подлежащим и базовую форму «accept».",
+        "wrongFeedback": "Yordamçi fe’lning egadan oldinda turişi va asosiy fe’l şaklini tekşiring.",
+        "wrongFeedbackRu": "Проверьте позицию вспомогательного глагола и отсутствие окончания -s."
+      }
+    },
+    {
+      "id": "lesson_eng_c1_u1_checkpoint",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_grammar",
+      "skillDomain": "listening",
+      "communicativeFocus": "checkpoint",
+      "cefrLevel": "C1",
+      "moduleId": "mod_eng_c1_m1",
+      "unitId": "unit_eng_c1_u1",
+      "canDoObjective": "Etika kengaşidagi yaşirin tanqidni aniqlaydi, Scarcely inversiyasi va mandative subjunctive şaklini xatosiz qöllaydi.",
+      "canDoObjectiveRu": "Выделяет суть замечания на этическом совете и верно применяет инверсию и сослагательное наклонение.",
+      "prerequisites": [
+        "node_eng_c1_m1_seminar"
+      ],
+      "title": "Unit 1 Checkpoint: Ethics Review & Subjunctive",
+      "titleRu": "Проверка раздела 1: Этический совет и инверсия",
+      "estimatedMinutes": 8,
+      "summary": "Confirm C1 Module 1 mastery across implied review critiques, negative inversion ordering, and mandative subjunctive precision.",
+      "summaryRu": "Проверьте освоение модуля 1 C1 на материале заседания совета по этике и синтаксических заданий.",
+      "requiresMastery": true,
+      "officialCefrDisclaimerUz": "Uşbu C1 darsidagi baholaş öquv jarayonidagi tayyorgarlikni tekşiradi; rasmiy xalqaro CEFR sertifikatini bermaydi.",
+      "officialCefrDisclaimerRu": "Оценка в этом уроке C1 проверяет учебный прогресс и не выдаёт официальный международный сертификат CEFR.",
+      "pedagogy17": {
+        "intro": {
+          "uz": "1-bölim sinovi ma’ruza ohangini, Scarcely inversiyasini va subjunctive qolipini tekşiradi.",
+          "ru": "Проверка раздела 1 оценивает распознавание критики, инверсию и сослагательное наклонение."
+        },
+        "learningObjective": {
+          "uz": "Verify implicit stance comprehension and C1 formal syntax.",
+          "ru": "Проверить понимание подтекста и официальный синтаксис C1."
+        },
+        "warmUp": {
+          "uz": "Taqrizçining «reads smoothly on the surface; nevertheless...» burilişiga e’tibor bering.",
+          "ru": "Обратите внимание на поворот «on the surface; nevertheless...» в реплике рецензента."
+        },
+        "vocabularyItems": [
+          {
+            "word": "annex",
+            "uz": "hujjat ilovasi",
+            "ru": "приложение к документу",
+            "ipa": "/ˈæneks/"
+          }
+        ],
+        "grammarNote": {
+          "rule": "Scarcely + Aux + S + V | It is essential that + S + base verb",
+          "simpleExplanationUz": "«It is essential that the team submit...» da «submits» emas, asosiy şakl «submit» qöllanadi.",
+          "simpleExplanationRu": "После «It is essential that» в официальном английском используется базовая форма глагола без -s.",
+          "structure": "It is essential that + S + V1",
+          "positiveExamples": [
+            "It is essential that the team submit an updated governance annex."
+          ],
+          "negativeExamples": [
+            "Scarcely does the draft address third-party plugins."
+          ],
+          "questions": [
+            "What condition must be met before ethics clearance?"
+          ],
+          "commonMistakes": [
+            "Adding third-person -s inside formal mandative subjunctive clauses."
+          ]
+        },
+        "pronunciationFocus": {
+          "uz": "«Governance» /ˈɡʌvənəns/ sözida birinçi böğin urğulanadi.",
+          "ru": "В слове «governance» ударение падает на первый слог."
+        },
+        "examples": [
+          "Scarcely does it address data privacy once plugins are enabled."
+        ],
+        "guidedPractice": {
+          "uz": "Taqrizçi va rais muhokamasini tinglang.",
+          "ru": "Прослушайте диалог рецензента и председателя."
+        },
+        "independentPractice": {
+          "uz": "Tinglaş, tartib, subjunctive va seminar davomi maşqlarini bajaring.",
+          "ru": "Выполните аудирование, порядок слов, ввод глагола и выбор реплики."
+        },
+        "listeningRef": "media_eng_c1_u1_cp_dialogue",
+        "readingRef": "lesson_eng_c1_u1_cp_concept",
+        "speakingTask": {
+          "uz": "Etika kengaşining talabini 2 gapda xulosa qiling.",
+          "ru": "Подведите итог требования комиссии в 2 предложениях."
+        },
+        "writingTask": {
+          "uz": "Mandative subjunctive fe’lini töğri şaklda yozing.",
+          "ru": "Впишите форму глагола в сослагательном наклонении."
+        },
+        "knowledgeCheck": "q_eng_c1_u1_cp_listen",
+        "finalQuiz": "q_eng_c1_u1_cp_text",
+        "feedbackRules": {
+          "uz": "Izohlar rasmiy subjunctive da -s qöyilmasligini eslatadi.",
+          "ru": "Подсказки напоминают об отсутствии -s в сослагательном наклонении."
+        },
+        "summaryAndRevision": {
+          "uz": "Sinovdan söng 2-modul (Loyiha taklifi va sintez) oçiladi.",
+          "ru": "После проверки открывается модуль 2 (Проектное предложение)."
+        }
+      },
+      "steps": [
+        {
+          "id": "lesson_eng_c1_u1_cp_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "Checkpoint Rule: Mandative Subjunctive",
+          "titleRu": "Правило: Формальное сослагательное наклонение",
+          "content": "After formal adjectives and verbs of requirement (\"essential\", \"vital\", \"recommend\", \"insist\" + that), C1 academic English uses the bare infinitive regardless of singular subjects: \"It is vital that the researcher submit...\" (not \"submits\").",
+          "contentRu": "После формальных слов требования («essential», «vital», «recommend» + that) используется чистый инфинитив без -s даже в 3-м лице: «It is vital that the researcher submit...»."
+        },
+        {
+          "id": "lesson_eng_c1_u1_cp_audio",
+          "stepNumber": 2,
+          "type": "audio_simulation",
+          "title": "Listening: Ethics Clearance Condition",
+          "titleRu": "Аудирование: Условие этического одобрения",
+          "content": "Listen to the reviewer and chair discussing a research proposal’s privacy section.",
+          "contentRu": "Прослушайте диалог рецензента и председателя о защите данных в заявке.",
+          "media": {
+            "id": "media_eng_c1_u1_cp_dialogue",
+            "kind": "audio",
+            "language": "en",
+            "source": "/lesson-media/english/c1/c1-u1-cp-dialogue.wav",
+            "title": "C1 1-bölim sinovi: Ma’ruza ohangini baholaş",
+            "titleUz": "C1 1-bölim sinovi: Ma’ruza ohangini baholaş",
+            "titleRu": "Проверка раздела 1 C1: оценка тона доклада",
+            "transcript": "Reviewer: The proposal reads smoothly on the surface; nevertheless, scarcely does it address data privacy once third-party plugins are enabled.\nChair: Agreed. It is essential that the research team submit an updated governance annex before ethics clearance.",
+            "posterImage": "/lesson-media/english/c1/c1-m1-seminar-hall.png",
+            "posterAlt": "Akademik seminar muhokamasi sahnasi",
+            "posterAltUz": "Akademik seminar muhokamasi sahnasi",
+            "posterAltRu": "Сцена академического семинара",
+            "durationSeconds": 15.262,
+            "reviewStatus": "approved"
+          },
+          "visualModelData": {
+            "type": "audio_wave",
+            "audioTranscript": "Reviewer: The proposal reads smoothly on the surface; nevertheless, scarcely does it address data privacy once third-party plugins are enabled.\nChair: Agreed. It is essential that the research team submit an updated governance annex before ethics clearance.",
+            "speakerName": "Reviewer & Chair"
+          }
+        },
+        {
+          "id": "lesson_eng_c1_u1_cp_q1",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "Listening: Blocking Issue & Condition",
+          "titleRu": "Аудирование: Препятствие и требование",
+          "content": "Identify why the proposal cannot yet receive ethics clearance.",
+          "contentRu": "Определите, почему заявка пока не может получить одобрение.",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_u1_cp_listen",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_listening",
+            "skillDomain": "listening",
+            "cefrLevel": "C1",
+            "topic": "C1 Unit 1 Checkpoint listening",
+            "difficulty": "hard",
+            "questionType": "multiple_choice",
+            "evaluationMode": "deterministic",
+            "text": "Taqrizçi va rais suhbatiga köra, tadqiqot jamoasi etika ruxsatini olişdan oldin nimani taqdim etişi şart?",
+            "textRu": "Согласно диалогу, что исследовательская группа обязана предоставить до получения этического допуска?",
+            "options": [
+              "Taşqi plaginlar yoqilganda ma’lumotlar maxfiyligini qamrab oluvçi yangilangan boşqaruv ilovasini",
+              "Loyiha matnining qisqartirilgan va soddalaştirilgan nusxasini",
+              "Taşqi plaginlarni butunlay öçirib taşlaş haqidagi tilxatni",
+              "Moliyaviy xarajatlarning qöşimça smetasini"
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "Loyiha matnining qisqartirilgan va soddalaştirilgan nusxasini": {
+                "uz": "Taqrizçi matn silliq yozilganini aytdi; muammo uslubda emas, maxfiylik kafolatida.",
+                "ru": "Рецензент отметил плавный стиль; проблема касается защиты данных, а не длины текста."
+              },
+              "Taşqi plaginlarni butunlay öçirib taşlaş haqidagi tilxatni": {
+                "uz": "Plaginlarni öçiriş emas, ular yoqilganda maxfiylikni tartibga soluvçi ilova söradi.",
+                "ru": "Требуется приложение о регулировании данных, а не полный отказ от плагинов."
+              },
+              "Moliyaviy xarajatlarning qöşimça smetasini": {
+                "uz": "Moliyaviy smeta suhbatda tilga olinmagan.",
+                "ru": "Финансовая смета в диалоге не обсуждалась."
+              }
+            },
+            "explanation": "The reviewer flagged missing data-privacy coverage for third-party plugins, and the chair required an updated governance annex.",
+            "explanationRu": "Рецензент указал на пробел в защите данных при сторонних плагинах, а председатель запросил обновлённое приложение.",
+            "wrongFeedback": "Taqrizçi tilga olgan maxfiylik kamçiligi va rais söragan hujjatni qayta tinglang.",
+            "wrongFeedbackRu": "Переслушайте замечание о приватности данных и требование председателя."
+          }
+        },
+        {
+          "id": "lesson_eng_c1_u1_cp_q2",
+          "stepNumber": 4,
+          "type": "interactive_question",
+          "title": "Sentence Order: Scarcely Inversion",
+          "titleRu": "Порядок слов: Инверсия со Scarcely",
+          "content": "Order the tokens to form a formal inverted C1 statement.",
+          "contentRu": "Соберите формальное предложение с инверсией после «Scarcely».",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_u1_cp_order",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_grammar",
+            "skillDomain": "grammar",
+            "cefrLevel": "C1",
+            "topic": "Scarcely inversion word order",
+            "difficulty": "hard",
+            "questionType": "sentence_order",
+            "evaluationMode": "deterministic",
+            "text": "«Scarcely» bilan boşlanuvçi rasmiy inversiya gapini töğri tartibda joylaştiring.",
+            "textRu": "Расположите слова в правильном порядке для инверсии со «Scarcely».",
+            "options": [],
+            "orderedTokens": [
+              "Scarcely",
+              "does",
+              "the",
+              "annex",
+              "mention",
+              "data",
+              "retention."
+            ],
+            "explanation": "\"Scarcely\" triggers inversion: auxiliary \"does\" precedes subject \"the annex\", followed by bare verb \"mention\".",
+            "explanationRu": "После «Scarcely» вспомогательный глагол «does» стоит перед подлежащим и чистым инфинитивом.",
+            "wrongFeedback": "Gapni çegirlovçi raviş, söng yordamçi fe’l va ega tartibida boşlang.",
+            "wrongFeedbackRu": "Поставьте наречие в начало, затем вспомогательный глагол перед подлежащим."
+          }
+        },
+        {
+          "id": "lesson_eng_c1_u1_cp_q3",
+          "stepNumber": 5,
+          "type": "interactive_question",
+          "title": "Production: Mandative Subjunctive",
+          "titleRu": "Практика: Форма глагола в Subjunctive",
+          "content": "Type the exact mandative subjunctive verb form meaning \"review and improve the text\".",
+          "contentRu": "Впишите точную форму глагола в официальном сослагательном наклонении со значением «пересмотреть и доработать».",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_u1_cp_text",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_grammar",
+            "skillDomain": "grammar",
+            "cefrLevel": "C1",
+            "topic": "Mandative subjunctive base form",
+            "difficulty": "hard",
+            "questionType": "text_input",
+            "evaluationMode": "deterministic",
+            "text": "«The board recommended that the author ___ the consent form before Monday» gapidagi böş öringa «qayta körib çiqib tuzatmoq» ma’nosidagi fe’lni rasmiy subjunctive şaklida yozing.",
+            "textRu": "Впишите глагол со значением «пересмотреть / доработать» в форме официального сослагательного наклонения: «The board recommended that the author ___ the consent form before Monday.»",
+            "options": [],
+            "acceptedAnswers": [
+              "revise",
+              "amend",
+              "update"
+            ],
+            "explanation": "Mandative subjunctive after \"recommended that\" uses the bare base form (\"revise\", \"amend\", or \"update\", never with -s) even with singular \"the author\".",
+            "explanationRu": "После «recommended that» в официальном сослагательном наклонении ставится чистый инфинитив без -s («revise», «amend», «update»).",
+            "wrongFeedback": "Ega 3-şaxs birlikda bölsa-da, rasmiy subjunctive da -s qöşimçasisiz asosiy şakl işlatilişini eslang.",
+            "wrongFeedbackRu": "Вспомните правило: в официальном сослагательном наклонении окончание 3-го лица не добавляется."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_eng_c1_u1_cp_reinf_conv",
+        "courseId": "course_eng_01",
+        "skillId": "skill_eng_vocab",
+        "skillDomain": "speaking",
+        "cefrLevel": "C1",
+        "topic": "Conversation: Hedged seminar question",
+        "difficulty": "hard",
+        "questionType": "conversation_completion",
+        "evaluationMode": "deterministic",
+        "dialogueContext": [
+          "Presenter: Our pilot showed a sharp rise in test scores among voluntary after-school participants.",
+          "Discussant (raising selection bias politely): ___"
+        ],
+        "text": "Taqdimotçiga tanlov noxolisligi (selection bias) haqida madaniy, C1 darajadagi savol beruvçi javobni tanlang.",
+        "textRu": "Выберите вежливый и точный академический вопрос о возможной предвзятости выборки.",
+        "options": [
+          "Those gains are encouraging; might self-selection among volunteers partly account for the gap?",
+          "Your pilot is completely fake because only smart kids stayed after school.",
+          "Why did you forget to test every single student in the country?",
+          "Those scores prove nothing, so let us skip directly to the next speaker."
+        ],
+        "correctIndex": 0,
+        "mistakeFeedbackByOption": {
+          "Your pilot is completely fake because only smart kids stayed after school.": {
+            "uz": "Qöpol ayblov akademik seminar odobiga mutlaqo zid.",
+            "ru": "Резкое обвинение нарушает академический этикет."
+          },
+          "Why did you forget to test every single student in the country?": {
+            "uz": "Kinoyali va haddan taşqari talabçan savol ilmiy muhokamaga mos emas.",
+            "ru": "Саркастичная и нереалистичная формулировка не подходит для семинара."
+          },
+          "Those scores prove nothing, so let us skip directly to the next speaker.": {
+            "uz": "Raqib fikrini inkor etib töxtatiş konstruktiv muhokama emas.",
+            "ru": "Пренебрежительный отказ от обсуждения противоречит нормам C1."
+          }
+        },
+        "explanation": "Using \"encouraging; might ... partly account for...\" pairs polite acknowledgement with a precise methodological probe.",
+        "explanationRu": "Сочетание признания результатов и мягкого вопроса «might ... partly account for» — образец C1.",
+        "wrongFeedback": "Ham odobli muqaddima, ham aniq uslubiy savol bor variantni tanlang.",
+        "wrongFeedbackRu": "Выберите конструктивный и вежливый академический вопрос."
+      }
+    },
+    {
+      "id": "lesson_eng_c1_m2_proposal",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_reading",
+      "skillDomain": "writing",
+      "communicativeFocus": "writing",
+      "cefrLevel": "C1",
+      "moduleId": "mod_eng_c1_m2",
+      "unitId": "unit_eng_c1_u2",
+      "canDoObjective": "Nominalizatsiya va murakkab passiv hisobot tuzilmalari orqali xavflarni kamaytirişga qaratilgan loyiha taklifi yozadi.",
+      "canDoObjectiveRu": "Пишет структурированное проектное предложение с номинализацией и сложными пассивными конструкциями.",
+      "prerequisites": [
+        "node_eng_c1_u1_checkpoint"
+      ],
+      "title": "Project Proposals: Nominalization & Risk Mitigation",
+      "titleRu": "Проектное предложение: номинализация и риски",
+      "estimatedMinutes": 13,
+      "summary": "Elevate proposal prose with nominalization (\"rapid expansion\", \"risk allocation\") and complex passive reporting (\"is expected to cut\", \"is proposed for\").",
+      "summaryRu": "Сделайте текст проектного предложения профессиональнее через номинализацию и сложные пассивные обороты.",
+      "requiresMastery": false,
+      "officialCefrDisclaimerUz": "Uşbu C1 darsidagi baholaş öquv jarayonidagi tayyorgarlikni tekşiradi; rasmiy xalqaro CEFR sertifikatini bermaydi.",
+      "officialCefrDisclaimerRu": "Оценка в этом уроке C1 проверяет учебный прогресс и не выдаёт официальный международный сертификат CEFR.",
+      "pedagogy17": {
+        "intro": {
+          "uz": "Katta grant va investitsiya takliflari aniq, zich va xavflarni oldindan körgan tilda yoziladi — bunda nominalizatsiya asosiy vositadir.",
+          "ru": "Проектные заявки на финансирование требуют плотного аналитического стиля с номинализацией и оценкой рисков."
+        },
+        "learningObjective": {
+          "uz": "Convert verbose verb clauses into nominalized phrases and use complex passive reporting structures.",
+          "ru": "Преобразовывать громоздкие глагольные фразы в номинализации и применять сложный пассив."
+        },
+        "warmUp": {
+          "uz": "«Because we expanded storage rapidly» örniga «Rapid expansion of storage» qanday ixçamlik berişini körasiz.",
+          "ru": "Сравним глагольную фразу с её компактной номинализованной версией."
+        },
+        "vocabularyItems": [
+          {
+            "word": "mitigate",
+            "uz": "xavfni kamaytiriş",
+            "ru": "смягчить последствия",
+            "ipa": "/ˈmɪtɪɡeɪt/"
+          },
+          {
+            "word": "viability",
+            "uz": "hayotiylik (samaradorlik)",
+            "ru": "жизнеспособность",
+            "ipa": "/ˌvaɪəˈbɪləti/"
+          },
+          {
+            "word": "allocation",
+            "uz": "taqsimlaş (ajratiş)",
+            "ru": "распределение ресурсов",
+            "ipa": "/ˌæləˈkeɪʃn/"
+          },
+          {
+            "word": "contingency",
+            "uz": "zaxira reja",
+            "ru": "резервный вариант",
+            "ipa": "/kənˈtɪndʒənsi/"
+          }
+        ],
+        "grammarNote": {
+          "rule": "Nominalization (Verb/Adj -> Noun) & Complex Passive Reporting (is expected to / is believed to have)",
+          "simpleExplanationUz": "Nominalizatsiya harakatni otga aylantirib (expand -> expansion, allocate -> allocation) gapni akademik va zich qiladi. «Storage is expected to cut loss» — murakkab passiv hisobot qolipidir.",
+          "simpleExplanationRu": "Номинализация превращает глагол в существительное (expand -> expansion), делая текст сжатым. Сложный пассив «is expected to + V1» / «is believed to have + V3» передаёт прогнозы и оценки.",
+          "structure": "Adj + Nominalized Noun + is expected to + V1 / is believed to have + V3",
+          "positiveExamples": [
+            "Rapid expansion of cold-chain storage is expected to cut loss by a third.",
+            "Hybrid battery backup is proposed to mitigate grid exposure."
+          ],
+          "negativeExamples": [
+            "Poor allocation of reserve funds undermines long-term viability."
+          ],
+          "questions": [
+            "How does the proposal mitigate peak-load power outages?"
+          ],
+          "commonMistakes": [
+            "Using \"that\" after personal passive subjects (\"Storage is expected that it cuts\" is wrong; say \"Storage is expected to cut\")."
+          ]
+        },
+        "pronunciationFocus": {
+          "uz": "«Viability» /ˌvaɪəˈbɪləti/ sözida urğu /ˈbɪ/ böğinida, «contingency» da /ˈtɪn/ böğinida tuşadi.",
+          "ru": "Проверьте ударения в словах «viability» и «contingency»."
+        },
+        "examples": [
+          "Hybrid battery backup is proposed for each regional hub."
+        ],
+        "guidedPractice": {
+          "uz": "Sovutgich zanjiri loyihasi muhokamasini tinglang va 4 ta kartoçkani takrorlang.",
+          "ru": "Прослушайте диалог о холодовой цепи и изучите 4 карточки."
+        },
+        "independentPractice": {
+          "uz": "Xavf tahlili testi, nominalizatsiya juftligi va loyiha taklifi matnini bajaring.",
+          "ru": "Выполните анализ рисков, сопоставление номинализаций и письменный фрагмент заявки."
+        },
+        "listeningRef": "media_eng_c1_m2_proposal_dialogue",
+        "readingRef": "lesson_eng_c1_m2_concept",
+        "speakingTask": {
+          "uz": "Energiya uzilişi xavfiga qarşi zaxira rejani 3 gapda oğzaki taqdim eting.",
+          "ru": "Устно представьте резервный план против перебоев электросети (3 предложения)."
+        },
+        "writingTask": {
+          "uz": "Maqsad, kutilgan foyda va xavfni yumşatiş rejasini öz içiga olgan 5 gapli taklif yozing.",
+          "ru": "Напишите структурированный абзац проектного предложения (5 предложений)."
+        },
+        "knowledgeCheck": "q_eng_c1_m2_listen_mcq",
+        "finalQuiz": "q_eng_c1_m2_writing",
+        "feedbackRules": {
+          "uz": "Izohlar passiv hisobotda infinitiv va perfekt infinitiv farqini körsatadi.",
+          "ru": "Комментарии поясняют разницу между простым и перфектным инфинитивом в пассиве."
+        },
+        "summaryAndRevision": {
+          "uz": "4 ta loyiha taklifi kartoçkasi SRS navbatiga saqlandi.",
+          "ru": "Четыре карточки модуля добавлены в SRS."
+        }
+      },
+      "steps": [
+        {
+          "id": "lesson_eng_c1_m2_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "Nominalization & Complex Passive Reporting",
+          "titleRu": "Номинализация и сложные пассивные обороты",
+          "content": "Proposals gain authority when actions become compact noun phrases (\"expand storage rapidly\" -> \"rapid expansion of storage\"; \"allocate funds\" -> \"fund allocation\"). Pair nominal subjects with complex passive reporting: \"is expected to + V1\" for future outcomes and \"is believed to have + V3\" for past causes.",
+          "contentRu": "Проектные заявки звучат весомее благодаря номинализации («rapid expansion of storage», «fund allocation»). Сочетайте их со сложным пассивом: «is expected to + V1» для прогнозов и «is believed to have + V3» для оценки прошлых причин.",
+          "highlightNotes": [
+            "Nominalization: expand rapidly -> rapid expansion; viable -> viability.",
+            "Future passive: Expansion is expected to cut losses by a third.",
+            "Past passive: Delayed tenders are believed to have raised costs."
+          ]
+        },
+        {
+          "id": "lesson_eng_c1_m2_audio",
+          "stepNumber": 2,
+          "type": "audio_simulation",
+          "title": "Listening: Cold-Chain Risk Mitigation",
+          "titleRu": "Аудирование: Снижение рисков холодовой цепи",
+          "content": "Listen to the project lead and engineer balancing expected agricultural impact against power-grid risk.",
+          "contentRu": "Прослушайте диалог руководителя и инженера о снижении потерь урожая и резервном питании.",
+          "media": {
+            "id": "media_eng_c1_m2_proposal_dialogue",
+            "kind": "audio",
+            "language": "en",
+            "source": "/lesson-media/english/c1/c1-m2-proposal-dialogue.wav",
+            "title": "C1 Loyiha taklifi: Manbalar sintezi va xavflar",
+            "titleUz": "C1 Loyiha taklifi: Manbalar sintezi va xavflar",
+            "titleRu": "Проектное предложение C1: синтез и риски",
+            "transcript": "Lead: Rapid expansion of cold-chain storage is expected to cut post-harvest loss by a third, yet grid instability remains a critical risk.\nEngineer: To mitigate that exposure, hybrid battery backup is proposed for each regional hub, ensuring uninterrupted refrigeration during peak load.",
+            "posterImage": "/lesson-media/english/c1/c1-m2-proposal-blueprint.png",
+            "posterAlt": "Loyiha çizmasi, xavf matritsasi va samaradorlik halqasi",
+            "posterAltUz": "Loyiha çizmasi, xavf matritsasi va samaradorlik halqasi",
+            "posterAltRu": "Чертёж проекта, матрица рисков и индикатор результата",
+            "durationSeconds": 16.359,
+            "reviewStatus": "approved"
+          },
+          "visualModelData": {
+            "type": "audio_wave",
+            "audioTranscript": "Lead: Rapid expansion of cold-chain storage is expected to cut post-harvest loss by a third, yet grid instability remains a critical risk.\nEngineer: To mitigate that exposure, hybrid battery backup is proposed for each regional hub, ensuring uninterrupted refrigeration during peak load.",
+            "speakerName": "Lead & Engineer"
+          }
+        },
+        {
+          "id": "lesson_eng_c1_m2_flashcards",
+          "stepNumber": 3,
+          "type": "flashcard",
+          "title": "Proposal & Risk Flashcards",
+          "titleRu": "Карточки: Проекты и риски",
+          "content": "Study these four C1 proposal terms before matching nominalization pairs.",
+          "contentRu": "Изучите четыре проектных термина уровня C1.",
+          "flashcards": [
+            {
+              "id": "fc_eng_c1_m2_1",
+              "front": "mitigate",
+              "backUz": "xavfni kamaytiriş",
+              "backRu": "смягчить последствия",
+              "partOfSpeech": "verb",
+              "ipa": "/ˈmɪtɪɡeɪt/",
+              "ipaAmE": "/ˈmɪtɪɡeɪt/",
+              "cefrLevel": "C1",
+              "example": "Staggered vendor payments help mitigate budget overrun exposure.",
+              "exampleUz": "Bosqiçma-bosqiç tölovlar byudjet oşib ketişi xavfini kamaytirişga yordam beradi.",
+              "exampleRu": "Поэтапные выплаты помогают смягчить риск превышения бюджета.",
+              "audioSrc": "/lesson-media/english/c1/c1-m2-mitigate.wav",
+              "imageSrc": "/lesson-media/english/c1/c1-m2-proposal-blueprint.png",
+              "alt": "Yumşoq qalqon ortida pasaygan qizil tölqin",
+              "altRu": "Красная волна, затихающая за защитным щитом",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            },
+            {
+              "id": "fc_eng_c1_m2_2",
+              "front": "viability",
+              "backUz": "hayotiylik (samaradorlik)",
+              "backRu": "жизнеспособность",
+              "partOfSpeech": "noun",
+              "ipa": "/ˌvaɪəˈbɪləti/",
+              "ipaAmE": "/ˌvaɪəˈbɪləti/",
+              "cefrLevel": "C1",
+              "example": "Auditors tested the commercial viability of regional storage hubs.",
+              "exampleUz": "Auditorlar hududiy ombor markazlarining tijoriy hayotiyligini sinab kördi.",
+              "exampleRu": "Аудиторы проверили коммерческую жизнеспособность региональных хабов.",
+              "audioSrc": "/lesson-media/english/c1/c1-m2-viability.wav",
+              "imageSrc": "/lesson-media/english/c1/c1-m2-proposal-blueprint.png",
+              "alt": "Mustahkam ildiz otgan yosh nihol çizmasi",
+              "altRu": "Крепкий росток с глубокими корнями на схеме",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            },
+            {
+              "id": "fc_eng_c1_m2_3",
+              "front": "allocation",
+              "backUz": "taqsimlaş (ajratiş)",
+              "backRu": "распределение ресурсов",
+              "partOfSpeech": "noun",
+              "ipa": "/ˌæləˈkeɪʃn/",
+              "ipaAmE": "/ˌæləˈkeɪʃn/",
+              "cefrLevel": "C1",
+              "example": "Transparent resource allocation prevents bottlenecks during peak harvest.",
+              "exampleUz": "Şaffof resurs taqsimlaş hosil mavsumida tösiqlarning oldini oladi.",
+              "exampleRu": "Прозрачное распределение ресурсов предотвращает сбои в пик сезона.",
+              "audioSrc": "/lesson-media/english/c1/c1-m2-allocation.wav",
+              "imageSrc": "/lesson-media/english/c1/c1-m2-proposal-blueprint.png",
+              "alt": "Tört rangli sektorli doira diagramma",
+              "altRu": "Круговая диаграмма из четырёх цветных секторов",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            },
+            {
+              "id": "fc_eng_c1_m2_4",
+              "front": "contingency",
+              "backUz": "zaxira reja",
+              "backRu": "резервный вариант",
+              "partOfSpeech": "noun",
+              "ipa": "/kənˈtɪndʒənsi/",
+              "ipaAmE": "/kənˈtɪndʒənsi/",
+              "cefrLevel": "C1",
+              "example": "Every infrastructure grant must include a realistic contingency budget.",
+              "exampleUz": "Har bir infratuzilma grantida real zaxira reja byudjeti bölişi kerak.",
+              "exampleRu": "Каждая заявка на инфраструктуру должна включать резервный вариант бюджета.",
+              "audioSrc": "/lesson-media/english/c1/c1-m2-contingency.wav",
+              "imageSrc": "/lesson-media/english/c1/c1-m2-proposal-blueprint.png",
+              "alt": "Asosiy yölak yonidan ötuvçi ikkinçi şoxça",
+              "altRu": "Параллельная ветка маршрута рядом с основной линией",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson_eng_c1_m2_q1",
+          "stepNumber": 4,
+          "type": "interactive_question",
+          "title": "Listening: Impact vs Risk Control",
+          "titleRu": "Аудирование: Эффект и защита от риска",
+          "content": "Identify the main risk named by the lead and the engineer’s technical safeguard.",
+          "contentRu": "Определите главный риск и инженерную меру защиты из диалога.",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_m2_listen_mcq",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_listening",
+            "skillDomain": "listening",
+            "cefrLevel": "C1",
+            "topic": "Listening: Project risk mitigation",
+            "difficulty": "hard",
+            "questionType": "multiple_choice",
+            "evaluationMode": "deterministic",
+            "text": "Loyiha rahbari qaysi asosiy xavfni tilga oldi va muhandis uni bartaraf etiş uçun nimani taklif qildi?",
+            "textRu": "Какой критический риск назвал руководитель и какое решение предложил инженер?",
+            "options": [
+              "Elektr tarmoği beqarorligi; har bir hududiy markaz uçun gibrid batareya zaxirasini",
+              "Hosil yetişmovçiligi; qöşimça yuk maşinalari sotib olişni",
+              "Xodimlar yetişmasligi; omborlarni qisqartirişni",
+              "Sovutgichlar narxi oşişi; loyihani keyingi yilga qoldirişni"
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "Hosil yetişmovçiligi; qöşimça yuk maşinalari sotib olişni": {
+                "uz": "Loyiha hosildan keyingi isrofni uçdan birga kamaytirişga qaratilgan, yuk maşinalari haqida gap yöq.",
+                "ru": "Речь идёт о сокращении потерь после сбора урожая, грузовики не упоминались."
+              },
+              "Xodimlar yetişmasligi; omborlarni qisqartirişni": {
+                "uz": "Xodimlar emas, elektr tarmoği uzilişlari asosiy xavf sifatida aytildi.",
+                "ru": "Ключевой риск — нестабильность электросети, а не нехватка кадров."
+              },
+              "Sovutgichlar narxi oşişi; loyihani keyingi yilga qoldirişni": {
+                "uz": "Muhandis loyihani kechiktirişni emas, zaxira akkumulyator örnatişni taklif qildi.",
+                "ru": "Инженер предложил резервные батареи, а не перенос сроков."
+              }
+            },
+            "explanation": "Grid instability threatens refrigeration during peak load, so hybrid battery backup is proposed for every regional hub.",
+            "explanationRu": "Нестабильность сети угрожает охлаждению в пиковые часы, поэтому предложены гибридные батареи.",
+            "wrongFeedback": "Loyiha rahbari aytgan tarmoq muammosi va muhandisning texnik zaxirasini qayta tinglang.",
+            "wrongFeedbackRu": "Переслушайте название риска у руководителя и меру защиты у инженера."
+          }
+        },
+        {
+          "id": "lesson_eng_c1_m2_match_q",
+          "stepNumber": 5,
+          "type": "interactive_question",
+          "title": "Matching: Clause to Nominalization",
+          "titleRu": "Сопоставление: Переход к номинализации",
+          "content": "Match each everyday verb clause to its concise C1 nominalized equivalent.",
+          "contentRu": "Сопоставьте глагольную фразу с её компактной номинализованной формой C1.",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_m2_match",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_vocab",
+            "skillDomain": "writing",
+            "cefrLevel": "C1",
+            "topic": "Nominalization equivalents",
+            "difficulty": "hard",
+            "questionType": "word_match",
+            "evaluationMode": "deterministic",
+            "text": "Oddiy fe’lli ifodalarni ularga mos C1 nominalizatsiya (otlaşgan) şakllari bilan juftlaștiring.",
+            "textRu": "Сопоставьте обычные глагольные конструкции с их номинализациями уровня C1.",
+            "options": [],
+            "matchPairs": [
+              {
+                "id": "mp_c1_m2_1",
+                "left": "we expand storage rapidly",
+                "right": "rapid storage expansion"
+              },
+              {
+                "id": "mp_c1_m2_2",
+                "left": "the grid becomes unstable",
+                "right": "power-grid instability"
+              },
+              {
+                "id": "mp_c1_m2_3",
+                "left": "we allocate funds fairly",
+                "right": "equitable fund allocation"
+              },
+              {
+                "id": "mp_c1_m2_4",
+                "left": "the plan proves viable",
+                "right": "demonstrated project viability"
+              }
+            ],
+            "explanation": "Nominalization packs agency, quality, and action into crisp noun phrases ideal for executive proposals.",
+            "explanationRu": "Номинализация сжимает действие и характеристику в компактную именную группу для деловых документов.",
+            "wrongFeedback": "Har bir fe’l va sifatdan hosil bölgan ot ildizini soliştiring.",
+            "wrongFeedbackRu": "Соотнесите корень глагола или прилагательного с производным существительным."
+          }
+        },
+        {
+          "id": "lesson_eng_c1_m2_write_q",
+          "stepNumber": 6,
+          "type": "interactive_question",
+          "title": "Writing: Proposal Risk & Viability Section",
+          "titleRu": "Writing: Раздел рисков проектного предложения",
+          "content": "Write a 5-sentence proposal excerpt pitching a solar micro-grid for rural clinics, combining nominalization, one complex passive (\"is expected to\"), and one risk-mitigation contingency.",
+          "contentRu": "Напишите фрагмент заявки (5 предложений) о солнечной микросети для сельских клиник, используя номинализацию, сложный пассив и план смягчения рисков.",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_m2_writing",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_reading",
+            "skillDomain": "writing",
+            "cefrLevel": "C1",
+            "topic": "Writing: Structured project proposal",
+            "difficulty": "hard",
+            "questionType": "writing_prompt",
+            "evaluationMode": "self_assessed",
+            "text": "Qişloq klinikalari uçun quyosh mikro-tarmoği loyihasi böyiça 5 gapli taklif yozing (nominalizatsiya, «is expected to» passivi va zaxira reja bölsin).",
+            "textRu": "Напишите 5 предложений проектной заявки о солнечной микросети для сельских клиник (с номинализацией, «is expected to» и мерой снижения риска).",
+            "options": [],
+            "sampleResponse": "Targeted deployment of solar micro-grids across twelve rural clinics is expected to cut vaccine spoilage by forty percent. However, seasonal dust accumulation poses a measurable threat to panel efficiency. To mitigate this risk, a quarterly maintenance allocation and automated output monitoring are proposed for every site. In addition, a ten-percent contingency reserve ensures uninterrupted operations if inverter replacements arise early. Together, these safeguards confirm both the technical and financial viability of the initiative.",
+            "rubricCriteria": [
+              {
+                "id": "crit_c1_m2_nom",
+                "labelUz": "Kamida ikkita nominalizatsiya birikmasi (deployment, accumulation, allocation, viability) işlatildi",
+                "labelRu": "Использованы минимум две номинализации"
+              },
+              {
+                "id": "crit_c1_m2_pass",
+                "labelUz": "Murakkab passiv hisobot («is expected to» / «are proposed») xatosiz qöllandi",
+                "labelRu": "Верно применена сложная пассивная конструкция"
+              },
+              {
+                "id": "crit_c1_m2_risk",
+                "labelUz": "Aniq xavf va uni yumşatiş çorasi (contingency) asoslab berildi",
+                "labelRu": "Чётко описаны риск и мера его смягчения"
+              }
+            ],
+            "selfAssessmentNoticeUz": "Özini baholaş (mustaqil amaliyot): javobingizni mezonlar böyiça tekşiring; u avtomatik CEFR sertifikati bermaydi.",
+            "selfAssessmentNoticeRu": "Самооценка (самостоятельная практика): проверьте ответ по критериям; задание не выдаёт официальный сертификат CEFR.",
+            "explanation": "Strong C1 proposals anticipate risks proactively rather than hiding them, pairing nominalization with objective passive framing.",
+            "explanationRu": "Сильные заявки C1 заранее раскрывают риски и опираются на номинализацию и объективный пассив.",
+            "wrongFeedback": "Taklifingizda nominalizatsiya, murakkab passiv hamda aniq zaxira çorasi borligini tekşiring.",
+            "wrongFeedbackRu": "Проверьте наличие номинализации, сложного пассива и резервного плана."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_eng_c1_m2_reinf_fill",
+        "courseId": "course_eng_01",
+        "skillId": "skill_eng_grammar",
+        "skillDomain": "grammar",
+        "cefrLevel": "C1",
+        "topic": "Complex passive perfect infinitive",
+        "difficulty": "hard",
+        "questionType": "fill_blank",
+        "evaluationMode": "deterministic",
+        "text": "Ötmişdagi sababni ifodalovçi murakkab passivni bitta yordamçi söz bilan töldiring: «Supply delays are widely believed to ___ increased phase-one costs.»",
+        "textRu": "Впишите один вспомогательный глагол для перфектного инфинитива в пассиве: «Supply delays are widely believed to ___ increased phase-one costs.»",
+        "blankTemplate": "Supply delays are widely believed to ___ increased phase-one costs.",
+        "options": [],
+        "acceptedAnswers": [
+          "have"
+        ],
+        "explanation": "Complex passive reporting about a past event uses the perfect infinitive: \"to have + V3\" (\"to have increased\").",
+        "explanationRu": "Для отсылки к прошлому в сложном пассиве нужен перфектный инфинитив «to have + V3».",
+        "wrongFeedback": "«Increased» (V3) oldida «to» dan keyin perfekt infinitiv yasovçi qaysi yordamçi fe’l turişini eslang.",
+        "wrongFeedbackRu": "Вспомните элемент перфектного инфинитива между «to» и третьей формой глагола."
+      }
+    },
+    {
+      "id": "lesson_eng_c1_u2_checkpoint",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_reading",
+      "skillDomain": "reading",
+      "communicativeFocus": "checkpoint",
+      "cefrLevel": "C1",
+      "moduleId": "mod_eng_c1_m2",
+      "unitId": "unit_eng_c1_u2",
+      "canDoObjective": "Muqobil loyiha variantlarini xavf çegarasi böyiça baholaydi va murakkab passiv hisobot xatolarini tuzatadi.",
+      "canDoObjectiveRu": "Оценивает проектные альтернативы по порогу риска и исправляет ошибки в сложном пассиве.",
+      "prerequisites": [
+        "node_eng_c1_m2_proposal"
+      ],
+      "title": "Unit 2 Checkpoint: Budget Risk & Passive Reporting",
+      "titleRu": "Проверка раздела 2: Оценка рисков и сложный пассив",
+      "estimatedMinutes": 8,
+      "summary": "Test Module 2 control on vendor-milestone contingency listening, complex passive repair, and academic proposal collocations.",
+      "summaryRu": "Проверьте навыки модуля 2: аудирование по смете, правка сложного пассива и коллокации.",
+      "requiresMastery": true,
+      "officialCefrDisclaimerUz": "Uşbu C1 darsidagi baholaş öquv jarayonidagi tayyorgarlikni tekşiradi; rasmiy xalqaro CEFR sertifikatini bermaydi.",
+      "officialCefrDisclaimerRu": "Оценка в этом уроке C1 проверяет учебный прогресс и не выдаёт официальный международный сертификат CEFR.",
+      "pedagogy17": {
+        "intro": {
+          "uz": "2-bölim sinovi loyiha variantlarini taqqoslaş va murakkab passiv aniqligini tekşiradi.",
+          "ru": "Проверка раздела 2 оценивает сравнение вариантов проекта и точность пассивного репортинга."
+        },
+        "learningObjective": {
+          "uz": "Evaluate contingency trade-offs and fix personal passive reporting syntax.",
+          "ru": "Оценивать компромиссы по рискам и исправлять сложный пассив."
+        },
+        "warmUp": {
+          "uz": "B variant xarajatlarni qaysi foizda çegaralaşini tinglab aniqlang.",
+          "ru": "Услышьте, каким процентом вариант B ограничивает перерасход."
+        },
+        "vocabularyItems": [
+          {
+            "word": "overrun",
+            "uz": "byudjetdan oşib ketiş",
+            "ru": "перерасход сметы",
+            "ipa": "/ˈəʊvərʌn/"
+          }
+        ],
+        "grammarNote": {
+          "rule": "Subject + is believed / expected + to + V1 / to have + V3",
+          "simpleExplanationUz": "Şaxsli passivda («Procurement is believed...») heç qaçon «that» qöyilmaydi, faqat «to + infinitive» keladi.",
+          "simpleExplanationRu": "В личном пассиве («Procurement is believed...») вместо «that» всегда идёт инфинитив с «to».",
+          "structure": "It is believed that S + V  <=>  S + is believed to + V / to have + V3",
+          "positiveExamples": [
+            "Delayed procurement is widely believed to have inflated costs."
+          ],
+          "negativeExamples": [
+            "Option B caps overrun risk without delaying launch."
+          ],
+          "questions": [
+            "What ceiling does Option B set on cost overruns?"
+          ],
+          "commonMistakes": [
+            "Mixing impersonal and personal passive (\"Costs are believed that they rose\")."
+          ]
+        },
+        "pronunciationFocus": {
+          "uz": "«Procurement» /prəˈkjʊəmənt/ ikkinçi böğinda urğulanadi.",
+          "ru": "В слове «procurement» ударение падает на второй слог."
+        },
+        "examples": [
+          "Option B caps overrun risk at five percent without delaying launch."
+        ],
+        "guidedPractice": {
+          "uz": "Direktor va rejalovçi suhbatini tinglang.",
+          "ru": "Прослушайте беседу директора и планировщика."
+        },
+        "independentPractice": {
+          "uz": "Tinglaş, xato tuzatiş va kollokatsiya juftlaştirişni bajaring.",
+          "ru": "Выполните аудирование, правку ошибки и сопоставление коллокаций."
+        },
+        "listeningRef": "media_eng_c1_u2_cp_dialogue",
+        "readingRef": "lesson_eng_c1_u2_cp_concept",
+        "speakingTask": {
+          "uz": "Nima uçun B variant xavfni çegaralaşini 2 gapda tushuntiring.",
+          "ru": "Объясните в 2 предложениях преимущество варианта B."
+        },
+        "writingTask": {
+          "uz": "«Viable» sifatidan yasalgan nominalizatsiya otini yozing.",
+          "ru": "Напишите существительное от прилагательного «viable»."
+        },
+        "knowledgeCheck": "q_eng_c1_u2_cp_listen",
+        "finalQuiz": "q_eng_c1_u2_cp_err",
+        "feedbackRules": {
+          "uz": "Izohlar şaxssiz (It is believed that) va şaxsli (X is believed to) qoliplar farqini körsatadi.",
+          "ru": "Комментарии объясняют различие между безличным и личным пассивом."
+        },
+        "summaryAndRevision": {
+          "uz": "Sinov yakunlangaç 3-modul (Auditoriyaga mos bayon) oçiladi.",
+          "ru": "После проверки открывается модуль 3 (Адаптация под аудиторию)."
+        }
+      },
+      "steps": [
+        {
+          "id": "lesson_eng_c1_u2_cp_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "Checkpoint Rule: Personal vs Impersonal Passive",
+          "titleRu": "Правило: Личный и безличный пассив",
+          "content": "Use either impersonal \"It is widely believed that delays inflated costs\" OR personal \"Delays are widely believed to have inflated costs\". Never blend the two (\"Delays are believed that...\").",
+          "contentRu": "Используйте либо безличный оборот («It is widely believed that...»), либо личный с инфинитивом («Delays are widely believed to have inflated...»), но не смешивайте их."
+        },
+        {
+          "id": "lesson_eng_c1_u2_cp_audio",
+          "stepNumber": 2,
+          "type": "audio_simulation",
+          "title": "Listening: Vendor Milestone Contingency",
+          "titleRu": "Аудирование: Резерв по этапам подрядчика",
+          "content": "Listen to the director and planner discussing Phase 1 cost inflation and Option B.",
+          "contentRu": "Прослушайте диалог директора и планировщика о перерасходе фазы 1 и варианте B.",
+          "media": {
+            "id": "media_eng_c1_u2_cp_dialogue",
+            "kind": "audio",
+            "language": "en",
+            "source": "/lesson-media/english/c1/c1-u2-cp-dialogue.wav",
+            "title": "C1 2-bölim sinovi: Byudjet va xavf tahlili",
+            "titleUz": "C1 2-bölim sinovi: Byudjet va xavf tahlili",
+            "titleRu": "Проверка раздела 2 C1: бюджет и риски",
+            "transcript": "Director: Delayed procurement is widely believed to have inflated phase-one costs. What contingency does option B provide?\nPlanner: Option B introduces staggered vendor milestones, which caps overrun risk at five percent without delaying launch.",
+            "posterImage": "/lesson-media/english/c1/c1-m2-proposal-blueprint.png",
+            "posterAlt": "Loyiha çizmasi va xavf matritsasi",
+            "posterAltUz": "Loyiha çizmasi va xavf matritsasi",
+            "posterAltRu": "Чертёж и матрица рисков проекта",
+            "durationSeconds": 14.266,
+            "reviewStatus": "approved"
+          },
+          "visualModelData": {
+            "type": "audio_wave",
+            "audioTranscript": "Director: Delayed procurement is widely believed to have inflated phase-one costs. What contingency does option B provide?\nPlanner: Option B introduces staggered vendor milestones, which caps overrun risk at five percent without delaying launch.",
+            "speakerName": "Director & Planner"
+          }
+        },
+        {
+          "id": "lesson_eng_c1_u2_cp_q1",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "Listening: Option B Safeguard",
+          "titleRu": "Аудирование: Гарантия варианта B",
+          "content": "Identify the exact cost safeguard and schedule impact of Option B.",
+          "contentRu": "Определите ценовой предел и влияние на сроки для варианта B.",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_u2_cp_listen",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_listening",
+            "skillDomain": "listening",
+            "cefrLevel": "C1",
+            "topic": "C1 Unit 2 Checkpoint listening",
+            "difficulty": "hard",
+            "questionType": "multiple_choice",
+            "evaluationMode": "deterministic",
+            "text": "Rejalovçi javobiga köra, B variant loyiha muddatiga zarar yetkazmasdan qanday moliyaviy himoya beradi?",
+            "textRu": "Какую финансовую защиту обеспечивает вариант B без переноса запуска?",
+            "options": [
+              "Bosqiçli yetkazib beruvçi marralari orqali xarajatlardan oşib ketiş xavfini 5 foiz bilan çegaralaydi",
+              "Birinçi bosqiç xarajatlarini 50 foizga kamaytirib, muddatni uç oyga uzaytiradi",
+              "Barça yetkazib beruvçilarni bekor qilib, işni içki jamoaga ötkazadi",
+              "Xarajat oşişini töliq sugurta kompaniyasi zimmasiga yuklaydi"
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "Birinçi bosqiç xarajatlarini 50 foizga kamaytirib, muddatni uç oyga uzaytiradi": {
+                "uz": "Rejalovçi muddat kechikmasligini («without delaying launch») aniq aytdi.",
+                "ru": "Планировщик прямо подчеркнул отсутствие задержки запуска."
+              },
+              "Barça yetkazib beruvçilarni bekor qilib, işni içki jamoaga ötkazadi": {
+                "uz": "Yetkazib beruvçilar bekor qilinmaydi, balki bosqiçli marralar («staggered vendor milestones») kiritiladi.",
+                "ru": "Подрядчиков не отменяют — вводятся поэтапные вехи приёмки."
+              },
+              "Xarajat oşişini töliq sugurta kompaniyasi zimmasiga yuklaydi": {
+                "uz": "Suğurta kompaniyasi haqida audioda gapirilmagan.",
+                "ru": "Страховые компании в диалоге не упоминались."
+              }
+            },
+            "explanation": "Option B uses staggered vendor milestones to cap overrun risk at 5% without delaying launch.",
+            "explanationRu": "Вариант B вводит поэтапные вехи подрядчиков, ограничивая перерасход 5% без задержки запуска.",
+            "wrongFeedback": "B variantdagi foiz çegarasi va muddat haqidagi izohni qayta tinglang.",
+            "wrongFeedbackRu": "Переслушайте реплику планировщика о проценте ограничения и сроках."
+          }
+        },
+        {
+          "id": "lesson_eng_c1_u2_cp_q2",
+          "stepNumber": 4,
+          "type": "interactive_question",
+          "title": "Error Correction: Complex Passive Reporting",
+          "titleRu": "Исправление ошибки: Сложный пассив",
+          "content": "Choose the sentence that fixes the blended passive reporting clause.",
+          "contentRu": "Выберите предложение, исправляющее ошибку смешения пассивных оборотов.",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_u2_cp_err",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_grammar",
+            "skillDomain": "grammar",
+            "cefrLevel": "C1",
+            "topic": "Personal passive reporting repair",
+            "difficulty": "hard",
+            "questionType": "error_correction",
+            "evaluationMode": "deterministic",
+            "sentenceWithError": "The new tariff is expected that it will reduce regional storage costs.",
+            "text": "Şaxsli va şaxssiz passiv aralaşib ketgan gapning töğri şaklini tanlang.",
+            "textRu": "Исправьте ошибочное смешение личного и безличного пассива.",
+            "options": [
+              "The new tariff is expected to reduce regional storage costs.",
+              "The new tariff is expected reducing regional storage costs.",
+              "The new tariff expects that it will reduce regional storage costs.",
+              "It is expected the new tariff to reduce regional storage costs."
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "The new tariff is expected reducing regional storage costs.": {
+                "uz": "«is expected» dan keyin -ing emas, «to + V1» infinitivi keladi.",
+                "ru": "После «is expected» требуется инфинитив с «to», а не герундий."
+              },
+              "The new tariff expects that it will reduce regional storage costs.": {
+                "uz": "Tarif özini özi «expect» qila olmaydi — majhul nisbat kerak.",
+                "ru": "Тариф не может сам «ожидать» — нужен пассив."
+              },
+              "It is expected the new tariff to reduce regional storage costs.": {
+                "uz": "«It is expected» bilan «that + S + V» keladi, infinitiv emas.",
+                "ru": "С безличным «It is expected» ставится придаточное с «that»."
+              }
+            },
+            "explanation": "Personal passive reporting uses \"Subject + is expected + to + base verb\".",
+            "explanationRu": "Личный пассив строится по модели «Подлежащее + is expected + to + инфинитив».",
+            "wrongFeedback": "Ega boşida kelgan passiv hisobotda «that» örniga qaysi infinitiv tuzilmasi kelişini tekşiring.",
+            "wrongFeedbackRu": "Выберите модель личного пассива с инфинитивом с «to»."
+          }
+        },
+        {
+          "id": "lesson_eng_c1_u2_cp_q3",
+          "stepNumber": 5,
+          "type": "interactive_question",
+          "title": "Matching: Proposal Collocations",
+          "titleRu": "Сопоставление: Коллокации заявок",
+          "content": "Pair each C1 verb with its natural executive proposal noun.",
+          "contentRu": "Соедините глагол с естественным существительным из проектных заявок C1.",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_u2_cp_match",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_vocab",
+            "skillDomain": "vocabulary",
+            "cefrLevel": "C1",
+            "topic": "Executive proposal collocations",
+            "difficulty": "hard",
+            "questionType": "word_match",
+            "evaluationMode": "deterministic",
+            "text": "Loyiha hujjatlarida tabiiy birikadigan fe’l va ot juftliklarini moslaştiring.",
+            "textRu": "Сопоставьте глаголы и существительные в устойчивых проектных коллокациях.",
+            "options": [],
+            "matchPairs": [
+              {
+                "id": "mp_c1_u2_1",
+                "left": "mitigate",
+                "right": "downside exposure"
+              },
+              {
+                "id": "mp_c1_u2_2",
+                "left": "cap",
+                "right": "cost overruns"
+              },
+              {
+                "id": "mp_c1_u2_3",
+                "left": "assess",
+                "right": "commercial viability"
+              },
+              {
+                "id": "mp_c1_u2_4",
+                "left": "trigger",
+                "right": "a contingency reserve"
+              }
+            ],
+            "explanation": "Natural verb-noun collocations (\"mitigate exposure\", \"cap overruns\", \"trigger a reserve\") distinguish C1 writing.",
+            "explanationRu": "Точные глагольно-именные коллокации отличают профессиональное письмо C1.",
+            "wrongFeedback": "Har bir fe’l qaysi moliyaviy yoki xavf tushunçasi bilan tabiiy qöllanişini tekşiring.",
+            "wrongFeedbackRu": "Проверьте сочетаемость каждого глагола с проектным термином."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_eng_c1_u2_cp_reinf_text",
+        "courseId": "course_eng_01",
+        "skillId": "skill_eng_vocab",
+        "skillDomain": "vocabulary",
+        "cefrLevel": "C1",
+        "topic": "Nominalization word formation",
+        "difficulty": "medium",
+        "questionType": "text_input",
+        "evaluationMode": "deterministic",
+        "text": "«allocate» fe’lidan yasaladigan «taqsimlaş / ajratiş» ma’nosidagi inglizça otni yozing.",
+        "textRu": "Напишите существительное, образованное от глагола «allocate» (распределение).",
+        "options": [],
+        "acceptedAnswers": [
+          "allocation"
+        ],
+        "explanation": "The nominalized noun from \"allocate\" is \"allocation\" (-ate -> -ation).",
+        "explanationRu": "От глагола «allocate» образуется существительное «allocation».",
+        "wrongFeedback": "«-ate» bilan tugagan fe’llardan «-tion» qöşimçasi orqali yasaladigan otni eslang.",
+        "wrongFeedbackRu": "Вспомните модель образования существительного с суффиксом «-tion»."
+      }
+    },
+    {
+      "id": "lesson_eng_c1_m3_audience",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_vocab",
+      "skillDomain": "writing",
+      "communicativeFocus": "writing",
+      "cefrLevel": "C1",
+      "moduleId": "mod_eng_c1_m3",
+      "unitId": "unit_eng_c1_u3",
+      "canDoObjective": "Murakkab ilmiy ma’lumotni mutaxassislar va keng auditoriyaga moslab qayta quradi, fronting (Complex though...) va ellipsni qöllaydi.",
+      "canDoObjectiveRu": "Адаптирует сложные данные под экспертов и широкую аудиторию, применяя вынос определения (fronting) и эллипсис.",
+      "prerequisites": [
+        "node_eng_c1_u2_checkpoint"
+      ],
+      "title": "Audience Calibration: Fronting & Ellipsis",
+      "titleRu": "Адаптация под аудиторию: Fronting и эллипсис",
+      "estimatedMinutes": 13,
+      "summary": "Reframe technical evidence for specialists versus executives or parents using concessive fronting (\"Complex though the model is...\") and clean ellipsis.",
+      "summaryRu": "Адаптируйте технические выводы для экспертов и неспециалистов с помощью fronting («Complex though...») и эллипсиса.",
+      "requiresMastery": false,
+      "officialCefrDisclaimerUz": "Uşbu C1 darsidagi baholaş öquv jarayonidagi tayyorgarlikni tekşiradi; rasmiy xalqaro CEFR sertifikatini bermaydi.",
+      "officialCefrDisclaimerRu": "Оценка в этом уроке C1 проверяет учебный прогресс и не выдаёт официальный международный сертификат CEFR.",
+      "pedagogy17": {
+        "intro": {
+          "uz": "Bir xil tadqiqotni şifokorga statistika bilan, ota-onaga esa dushanba kuni maktabda nima özgarişini aytib yetkaziş — C1 muloqot mahoratidir.",
+          "ru": "Умение донести одно исследование врачам через статистику, а родителям через конкретные шаги — ключевой навык C1."
+        },
+        "learningObjective": {
+          "uz": "Adapt lexicon and framing to distinct audiences while applying fronting and ellipsis for rhetorical polish.",
+          "ru": "Подбирать лексику под аудиторию и применять fronting и эллипсис."
+        },
+        "warmUp": {
+          "uz": "«Although the model is complex» örniga «Complex though the model is» qanday ritorik urg‘u berişini körasiz.",
+          "ru": "Сравним обычную уступку с выносом прилагательного вперёд (fronting)."
+        },
+        "vocabularyItems": [
+          {
+            "word": "calibrate",
+            "uz": "aniq sozlaş",
+            "ru": "точно настроить",
+            "ipa": "/ˈkælɪbreɪt/"
+          },
+          {
+            "word": "distill",
+            "uz": "mohiyatini ajratiş",
+            "ru": "выделить суть",
+            "ipa": "/dɪˈstɪl/"
+          },
+          {
+            "word": "jargon",
+            "uz": "tor soha atamalari",
+            "ru": "узкая терминология",
+            "ipa": "/ˈdʒɑːɡən/"
+          },
+          {
+            "word": "salient",
+            "uz": "eng közga taşlanadigan",
+            "ru": "наиболее заметный",
+            "ipa": "/ˈseɪliənt/"
+          }
+        ],
+        "grammarNote": {
+          "rule": "Concessive Fronting (Adj + though/as + S + V) & Substitution/Ellipsis",
+          "simpleExplanationUz": "Sifatni gap boşiga çiqariş («Complex though the model is...») qarama-qarşilikka kuçli uslubiy urğu beradi. Ellips takroriy sözlarni tüşirib qoldirib matnni yengillaştiradi («Some teams kept the annex; others did not [keep it]»).",
+          "simpleExplanationRu": "Вынос прилагательного («Complex though the model is...») усиливает контраст. Эллипсис и замена («did so», «those of») убирают повторы.",
+          "structure": "Adjective + though/as + S + V, main clause | ... while others did not.",
+          "positiveExamples": [
+            "Complex though the underlying model is, the brief must stay clear.",
+            "Clinicians require confidence intervals; parents do not."
+          ],
+          "negativeExamples": [
+            "Avoid burying salient decisions beneath technical jargon."
+          ],
+          "questions": [
+            "What takeaway should lead a briefing written for parents?"
+          ],
+          "commonMistakes": [
+            "Putting \"although\" after a fronted adjective (\"Complex although the model is\" is wrong; use \"though\" or \"as\")."
+          ]
+        },
+        "pronunciationFocus": {
+          "uz": "«Salient» /ˈseɪliənt/ birinçi böğinda /eɪ/ bilan, «distill» /dɪˈstɪl/ ikkinçi böğinda urğulanadi.",
+          "ru": "В «salient» ударение на первом слоге /ˈseɪ/, в «distill» — на втором."
+        },
+        "examples": [
+          "The executive brief should translate jargon into everyday decisions."
+        ],
+        "guidedPractice": {
+          "uz": "Muharrir va muallif suhbatini tinglang hamda 4 ta kartoçkani takrorlang.",
+          "ru": "Прослушайте диалог редактора и автора и повторите 4 карточки."
+        },
+        "independentPractice": {
+          "uz": "Auditoriya tanlovi, ijro xulosasi dialogi va ikki auditoriya uçun yozuv maşqini bajaring.",
+          "ru": "Выполните выбор стиля, диалог и напишите два варианта резюме."
+        },
+        "listeningRef": "media_eng_c1_m3_audience_dialogue",
+        "readingRef": "lesson_eng_c1_m3_concept",
+        "speakingTask": {
+          "uz": "Texnik muammoni rahbarlar uçun 3 ta sodda gapda oğzaki jamlang.",
+          "ru": "Устно переведите технический вывод на язык руководителей (3 предложения)."
+        },
+        "writingTask": {
+          "uz": "Bir xil ma’lumotni ham mutaxassisga, ham keng ommaga moslab yozing.",
+          "ru": "Напишите два коротких резюме одной новости для разных аудиторий."
+        },
+        "knowledgeCheck": "q_eng_c1_m3_audience_mcq",
+        "finalQuiz": "q_eng_c1_m3_writing",
+        "feedbackRules": {
+          "uz": "Izohlar jargon va amaliy xulosa örnini farqlaydi.",
+          "ru": "Комментарии поясняют грань между терминологией и ясностью."
+        },
+        "summaryAndRevision": {
+          "uz": "4 ta auditoriya moslaşuvi kartoçkasi SRS ga qöşildi.",
+          "ru": "Четыре карточки модуля добавлены в SRS."
+        }
+      },
+      "steps": [
+        {
+          "id": "lesson_eng_c1_m3_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "Audience Framing, Fronting & Ellipsis",
+          "titleRu": "Адаптация стиля, Fronting и эллипсис",
+          "content": "Expert readers expect methodology and confidence intervals; non-specialist readers need one salient action upfront without unexplained jargon. To give formal summaries rhetorical momentum, front the key adjective with \"though\" or \"as\" (\"Complex though the model is...\" — never \"although\" in fronted position) and trim repetition via ellipsis (\"Clinicians need raw intervals; parents do not\").",
+          "contentRu": "Экспертам важна статистика, а широкой аудитории — главный практический вывод без перегрузки терминами. Для выразительности выносите прилагательное с «though/as» («Complex though the model is...», но не «although») и убирайте повторы эллипсисом.",
+          "highlightNotes": [
+            "Fronting: Complex though the model is, the takeaway is simple.",
+            "Never: Complex although the model is (use though/as).",
+            "Ellipsis: Specialists check confidence intervals; parents do not."
+          ]
+        },
+        {
+          "id": "lesson_eng_c1_m3_audio",
+          "stepNumber": 2,
+          "type": "audio_simulation",
+          "title": "Listening: Dual-Audience Briefing",
+          "titleRu": "Аудирование: Редактура для двух аудиторий",
+          "content": "Listen to the editor and author deciding what stays in a clinical brief versus a parent update.",
+          "contentRu": "Прослушайте разговор редактора и автора об адаптации текста для врачей и родителей.",
+          "media": {
+            "id": "media_eng_c1_m3_audience_dialogue",
+            "kind": "audio",
+            "language": "en",
+            "source": "/lesson-media/english/c1/c1-m3-audience-dialogue.wav",
+            "title": "C1 Auditoriyaga moslaşuv: Mutaxassis va omma",
+            "titleUz": "C1 Auditoriyaga moslaşuv: Mutaxassis va omma",
+            "titleRu": "Адаптация под аудиторию C1",
+            "transcript": "Editor: For clinicians, keep the statistical confidence interval. For parents, however, lead with one clear takeaway: what changes at school next Monday?\nAuthor: Good call. Complex though the underlying model is, the executive brief should translate jargon into everyday decisions.",
+            "posterImage": "/lesson-media/english/c1/c1-m3-audience-prism.png",
+            "posterAlt": "Bitta signalni uç alohida auditoriya yönalişiga ajratuvçi prizma",
+            "posterAltUz": "Bitta signalni uç alohida auditoriya yönalişiga ajratuvçi prizma",
+            "posterAltRu": "Призма, разделяющая один сигнал на три аудитории",
+            "durationSeconds": 18.215,
+            "reviewStatus": "approved"
+          },
+          "visualModelData": {
+            "type": "audio_wave",
+            "audioTranscript": "Editor: For clinicians, keep the statistical confidence interval. For parents, however, lead with one clear takeaway: what changes at school next Monday?\nAuthor: Good call. Complex though the underlying model is, the executive brief should translate jargon into everyday decisions.",
+            "speakerName": "Editor & Author"
+          }
+        },
+        {
+          "id": "lesson_eng_c1_m3_flashcards",
+          "stepNumber": 3,
+          "type": "flashcard",
+          "title": "Audience Adaptation Flashcards",
+          "titleRu": "Карточки: Адаптация изложения",
+          "content": "Practice these four C1 editorial and executive communication words.",
+          "contentRu": "Изучите четыре слова для адаптации текста на уровне C1.",
+          "flashcards": [
+            {
+              "id": "fc_eng_c1_m3_1",
+              "front": "calibrate",
+              "backUz": "aniq sozlaş",
+              "backRu": "точно настроить",
+              "partOfSpeech": "verb",
+              "ipa": "/ˈkælɪbreɪt/",
+              "ipaAmE": "/ˈkælɪbreɪt/",
+              "cefrLevel": "C1",
+              "example": "Skilled presenters calibrate technical depth to their audience.",
+              "exampleUz": "Tajribali notiqlar texnik çuqurlikni auditoriyaga qarab aniq sozlaydi.",
+              "exampleRu": "Опытные докладчики умеют точно настроить глубину терминологии под зал.",
+              "audioSrc": "/lesson-media/english/c1/c1-m3-calibrate.wav",
+              "imageSrc": "/lesson-media/english/c1/c1-m3-audience-prism.png",
+              "alt": "Ölçov şkalasi strelkasini markazga keltiriş",
+              "altRu": "Стрелка прибора, подводимая к центру шкалы",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            },
+            {
+              "id": "fc_eng_c1_m3_2",
+              "front": "distill",
+              "backUz": "mohiyatini ajratiş",
+              "backRu": "выделить суть",
+              "partOfSpeech": "verb",
+              "ipa": "/dɪˈstɪl/",
+              "ipaAmE": "/dɪˈstɪl/",
+              "cefrLevel": "C1",
+              "example": "An executive brief must distill forty pages into three decisions.",
+              "exampleUz": "Rahbar xulosasi qirq sahifadan uçta qarorning mohiyatini ajratişi kerak.",
+              "exampleRu": "Краткая сводка должна выделить суть сорока страниц в трёх пунктах.",
+              "audioSrc": "/lesson-media/english/c1/c1-m3-distill.wav",
+              "imageSrc": "/lesson-media/english/c1/c1-m3-audience-prism.png",
+              "alt": "Huni orqali bir tomçiga yiğilgan tiniq oqim",
+              "altRu": "Воронка, собирающая поток в одну чистую каплю",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            },
+            {
+              "id": "fc_eng_c1_m3_3",
+              "front": "jargon",
+              "backUz": "tor soha atamalari",
+              "backRu": "узкая терминология",
+              "partOfSpeech": "noun",
+              "ipa": "/ˈdʒɑːɡən/",
+              "ipaAmE": "/ˈdʒɑːrɡən/",
+              "cefrLevel": "C1",
+              "example": "Unexplained medical jargon alienates families reading school health notices.",
+              "exampleUz": "Izohsiz tibbiy tor soha atamalari maktab xabarnomasini ota-onalarga qiyinlaştiradi.",
+              "exampleRu": "Необъяснённая узкая терминология мешает родителям понять школьную памятку.",
+              "audioSrc": "/lesson-media/english/c1/c1-m3-jargon.wav",
+              "imageSrc": "/lesson-media/english/c1/c1-m3-audience-prism.png",
+              "alt": "Murakkab belgi va kodlar bilan tölgan pufakça",
+              "altRu": "Речевое облако, заполненное сложными значками",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            },
+            {
+              "id": "fc_eng_c1_m3_4",
+              "front": "salient",
+              "backUz": "eng közga taşlanadigan",
+              "backRu": "наиболее заметный",
+              "partOfSpeech": "adjective",
+              "ipa": "/ˈseɪliənt/",
+              "ipaAmE": "/ˈseɪliənt/",
+              "cefrLevel": "C1",
+              "example": "Open the parent newsletter with the single most salient timetable change.",
+              "exampleUz": "Ota-onalar xabarnomasini eng közga taşlanadigan jadval özgarişidan boşlang.",
+              "exampleRu": "Начните рассылку с наиболее заметного изменения в расписании.",
+              "audioSrc": "/lesson-media/english/c1/c1-m3-salient.wav",
+              "imageSrc": "/lesson-media/english/c1/c1-m3-audience-prism.png",
+              "alt": "Kulrang fon ustida yorqin yonib turgan nuqta",
+              "altRu": "Яркая светящаяся точка на спокойном сером фоне",
+              "srsDefaults": {
+                "initialBucket": 0,
+                "intervalsDays": [
+                  0,
+                  1,
+                  3,
+                  7,
+                  14
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "lesson_eng_c1_m3_q1",
+          "stepNumber": 4,
+          "type": "interactive_question",
+          "title": "Audience Choice: Parent Health Update",
+          "titleRu": "Выбор стиля: Сообщение для родителей",
+          "content": "Select the best opening sentence for a parent-facing notice about updated classroom ventilation.",
+          "contentRu": "Выберите лучшее вступление для письма родителям об обновлении вентиляции в классах.",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_m3_audience_mcq",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_vocab",
+            "skillDomain": "writing",
+            "cefrLevel": "C1",
+            "topic": "Audience calibration in public communication",
+            "difficulty": "hard",
+            "questionType": "multiple_choice",
+            "evaluationMode": "deterministic",
+            "text": "Sinf havosini tozalovçi yangi filtrlar haqida ota-onalarga yuboriladigan xabarnoma qanday boşlanişi eng samarali?",
+            "textRu": "Какое вступление наиболее эффективно для уведомления родителей о новых фильтрах воздуха в классах?",
+            "options": [
+              "Starting Monday, every classroom has quieter air filters that refresh indoor air twice as fast—no schedule changes are needed.",
+              "Pursuant to HVAC Annex 4.2, particulate attenuation coefficients reached a 95% confidence threshold across Tier-2 zones.",
+              "Complex although the filtration engineering is, read the attached forty-page mechanical schematic to learn more.",
+              "Engineers installed stuff in the ceiling, so maybe classrooms feel nicer next week."
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "Pursuant to HVAC Annex 4.2, particulate attenuation coefficients reached a 95% confidence threshold across Tier-2 zones.": {
+                "uz": "Bu haddan taşqari og‘ir texnik jargon bölib, mutaxassislarga mos, ota-onalarga emas.",
+                "ru": "Слишком тяжёлый технический жаргон, подходящий для инженеров, но не для родителей."
+              },
+              "Complex although the filtration engineering is, read the attached forty-page mechanical schematic to learn more.": {
+                "uz": "Ham «Complex although» grammatik xato (though/as kerak), ham 40 sahifalik çizma ota-onalar uçun ortiqça.",
+                "ru": "Ошибка «Complex although» (нужно «though/as») и нереалистичное требование читать 40 страниц."
+              },
+              "Engineers installed stuff in the ceiling, so maybe classrooms feel nicer next week.": {
+                "uz": "«stuff» va «maybe feel nicer» haddan taşqari noaniq va rasmiy maktab xabarnomasiga mos emas.",
+                "ru": "Слишком небрежно и неинформативно для официального школьного сообщения."
+              }
+            },
+            "explanation": "Leading with the concrete impact for Monday and reassuring parents about unchanged schedules matches C1 audience calibration.",
+            "explanationRu": "Чёткий практический эффект с понедельника без лишнего жаргона идеально соответствует аудитории родителей.",
+            "wrongFeedback": "Jargonsiz, aniq va ota-onaga darhol tushunarli amaliy xulosani tanlang.",
+            "wrongFeedbackRu": "Выберите ясную практическую формулировку без технического жаргона и небрежности."
+          }
+        },
+        {
+          "id": "lesson_eng_c1_m3_conv_q",
+          "stepNumber": 5,
+          "type": "interactive_question",
+          "title": "Dialogue: Executive Summary Pivot",
+          "titleRu": "Диалог: Переход к сути для руководства",
+          "content": "Choose the concise C1 bridge that moves a board briefing from technical detail to decision.",
+          "contentRu": "Выберите лаконичную связку C1, переводящую доклад от деталей к решению.",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_m3_conv",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_vocab",
+            "skillDomain": "speaking",
+            "cefrLevel": "C1",
+            "topic": "Conversation: Distilling technical briefings",
+            "difficulty": "hard",
+            "questionType": "conversation_completion",
+            "evaluationMode": "deterministic",
+            "dialogueContext": [
+              "Board Member: We only have five minutes before the vote—what is the bottom line from your 30-page traffic simulation?",
+              "Analyst: ___"
+            ],
+            "text": "Kengaş a’zosiga 30 sahifalik simulyatsiyaning eng muhim xulosasini 1–2 jumlada aniq yetkazadigan javobni tanlang.",
+            "textRu": "Выберите самый точный и ёмкий ответ, выделяющий суть 30-страничного отчёта.",
+            "options": [
+              "In short, adjusting signal timing cuts peak congestion by 18% at a tenth of the cost of widening the avenue.",
+              "Before answering, let me read all twelve regression tables aloud from page four onward.",
+              "Technically the stochastic variance matrix is quite complex, so I cannot really summarize it.",
+              "Just trust our model and vote yes immediately."
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "Before answering, let me read all twelve regression tables aloud from page four onward.": {
+                "uz": "Beş daqiqalik vaqtda 12 ta jadvalni öqiş auditoriya ehtiyojini hisobga olmaslikdir.",
+                "ru": "Чтение 12 таблиц при лимите 5 минут игнорирует запрос аудитории."
+              },
+              "Technically the stochastic variance matrix is quite complex, so I cannot really summarize it.": {
+                "uz": "Murakkablikni bahona qilib asosiy xulosani aytmaslik C1 darajasiga zid.",
+                "ru": "Отказ перевести технический вывод на ясный язык недопустим на C1."
+              },
+              "Just trust our model and vote yes immediately.": {
+                "uz": "Dalilsiz bosim ötkaziş professional taqdimotga töğri kelmaydi.",
+                "ru": "Требование голосовать без ключевых цифр непрофессионально."
+              }
+            },
+            "explanation": "Distilling 30 pages into one quantified benefit and cost comparison directly answers an executive decision-maker.",
+            "explanationRu": "Сжатие отчёта до конкретного процента и сравнения затрат точно отвечает запросу руководства.",
+            "wrongFeedback": "Qisqa vaqt içida qaror qabul qiluvçiga eng kerakli raqam va taqqoslaşni beradigan javobni tanlang.",
+            "wrongFeedbackRu": "Выберите ответ, дающий лицу, принимающему решение, конкретную цифру и сравнение."
+          }
+        },
+        {
+          "id": "lesson_eng_c1_m3_write_q",
+          "stepNumber": 6,
+          "type": "interactive_question",
+          "title": "Writing: Dual-Audience Summary",
+          "titleRu": "Writing: Два резюме для разных аудиторий",
+          "content": "Rewrite one finding (a new bus ticketing API cuts boarding time by 22% via NFC caching) into two 2-sentence versions: (A) for IT architects and (B) for city commuters, using one fronted concession.",
+          "contentRu": "Перепишите один факт (новый NFC-алгоритм ускоряет посадку в автобус на 22%) в двух мини-текстах по 2 предложения: для IT-архитекторов и для пассажиров, добавив fronting.",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_m3_writing",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_vocab",
+            "skillDomain": "writing",
+            "cefrLevel": "C1",
+            "topic": "Writing: Dual-audience adaptation",
+            "difficulty": "hard",
+            "questionType": "writing_prompt",
+            "evaluationMode": "self_assessed",
+            "text": "Yangi NFC avtobus çipta tizimi çiqiş vaqtini 22% tezlaştirgani haqida ikki qisqa matn (har biri 2 gap) yozing: (A) IT mutaxassislari uçun, (B) oddiy yölovçilar uçun (bitta fronting tuzilmasi bilan).",
+            "textRu": "Напишите два кратких текста по 2 предложения о новой NFC-оплате в автобусах (ускорение на 22%): (A) для IT-специалистов, (B) для пассажиров, включив fronting.",
+            "options": [],
+            "sampleResponse": "(A) Technical Brief: Offline NFC token caching reduced validator round-trip latency below 90 ms, yielding a 22% drop in boarding dwell time. Modest though the hardware footprint is, edge validation eliminates cellular handshake failures during rush hour. (B) Commuter Update: Tap your transport card once and board faster—our upgraded readers now clear morning queues nearly a quarter quicker. Existing cards work automatically, so you do not need to replace yours.",
+            "rubricCriteria": [
+              {
+                "id": "crit_c1_m3_cal",
+                "labelUz": "A matn aniq texnik terminologiya bilan, B matn jargonsiz kundalik tilda yozildi",
+                "labelRu": "Текст A точен технически, текст B понятен пассажирам без жаргона"
+              },
+              {
+                "id": "crit_c1_m3_front",
+                "labelUz": "Kamida bitta fronting («Modest/Complex though...») töğri qöllandi",
+                "labelRu": "Корректно применена конструкция fronting («... though ... is»)"
+              },
+              {
+                "id": "crit_c1_m3_fact",
+                "labelUz": "Har ikki matnda asosiy fakt (22% tezlashuv) ma’no buzilmasdan saqlandi",
+                "labelRu": "В обеих версиях сохранён исходный факт без искажений"
+              }
+            ],
+            "selfAssessmentNoticeUz": "Özini baholaş (mustaqil amaliyot): javobingizni mezonlar böyiça tekşiring; u avtomatik CEFR sertifikati bermaydi.",
+            "selfAssessmentNoticeRu": "Самооценка (самостоятельная практика): проверьте ответ по критериям; задание не выдаёт официальный сертификат CEFR.",
+            "explanation": "Maintaining factual accuracy while shifting lexical density and framing between experts and commuters exemplifies C1 mastery.",
+            "explanationRu": "Точность фактов при гибкой смене плотности терминов — показатель уверенного C1.",
+            "wrongFeedback": "Ikkala auditoriya uçun alohida ohang, fronting va aniq fakt saqlanganini tekşiring.",
+            "wrongFeedbackRu": "Проверьте различие стиля двух текстов, наличие fronting и точность факта."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_eng_c1_m3_reinf_order",
+        "courseId": "course_eng_01",
+        "skillId": "skill_eng_grammar",
+        "skillDomain": "grammar",
+        "cefrLevel": "C1",
+        "topic": "Concessive fronting word order",
+        "difficulty": "hard",
+        "questionType": "sentence_order",
+        "evaluationMode": "deterministic",
+        "text": "Sifatni gap boşiga çiqaruvçi (fronting) C1 zidlik gapini töğri tartibda joylaştiring.",
+        "textRu": "Соберите предложение с выносом прилагательного вперёд (fronting).",
+        "options": [],
+        "orderedTokens": [
+          "Dense",
+          "though",
+          "the",
+          "report",
+          "is,",
+          "its",
+          "advice",
+          "helps."
+        ],
+        "explanation": "Fronted concession puts the adjective first, followed by \"though + subject + verb\", then the main clause.",
+        "explanationRu": "В конструкции fronting сначала идёт прилагательное, затем «though + подлежащее + глагол».",
+        "wrongFeedback": "Gapni sifat bilan boşlab, söng zidlik boğlovçisi va ega-kesimni joylaștiring.",
+        "wrongFeedbackRu": "Начните с вынесенного прилагательного, затем поставьте «though» и подлежащее с глаголом."
+      }
+    },
+    {
+      "id": "lesson_eng_c1_exit",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_reading",
+      "skillDomain": "integrated",
+      "communicativeFocus": "exit_assessment",
+      "cefrLevel": "C1",
+      "moduleId": "mod_eng_c1_m3",
+      "unitId": "unit_eng_c1_u3",
+      "canDoObjective": "C1 yakuniy imtihonida yaşirin tanqid, keng qamrovli sintez, inversiya va nominalizatsiyani muvaffaqiyatli topşirib C2 darajasini oçadi.",
+      "canDoObjectiveRu": "Проходит комплексный итоговый тест C1 (подтекст, синтез, инверсия и номинализация) и открывает C2.",
+      "prerequisites": [
+        "node_eng_c1_m3_audience"
+      ],
+      "title": "C1 Level Exit Assessment",
+      "titleRu": "Итоговый экзамен уровня C1",
+      "estimatedMinutes": 15,
+      "summary": "Comprehensive C1 assessment combining policy panel listening, multi-source reading synthesis, inversion/ellipsis repair, and nominalized rewriting.",
+      "summaryRu": "Итоговый экзамен C1: аудирование совета, синтез источников, исправление инверсии и номинализация.",
+      "requiresMastery": true,
+      "officialCefrDisclaimerUz": "Uşbu C1 darsidagi baholaş öquv jarayonidagi tayyorgarlikni tekşiradi; rasmiy xalqaro CEFR sertifikatini bermaydi.",
+      "officialCefrDisclaimerRu": "Оценка в этом уроке C1 проверяет учебный прогресс и не выдаёт официальный международный сертификат CEFR.",
+      "pedagogy17": {
+        "intro": {
+          "uz": "C1 çiqiş sinovi 3 ta modulning barça akademik va professional könikmalarini bitta imtihonda baholaydi.",
+          "ru": "Итоговый тест C1 комплексно проверяет навыки всех трёх модулей уровня."
+        },
+        "learningObjective": {
+          "uz": "Demonstrate C1 mastery across implicit listening, multi-source synthesis, inversion, and nominalization.",
+          "ru": "Подтвердить комплексное владение уровнем C1 для перехода на C2."
+        },
+        "warmUp": {
+          "uz": "Suv tejash kengaşidagi «Compelling though... little did...» birikmalariga diqqat qiling.",
+          "ru": "Обратите внимание на сочетание fronting и инверсии «little did» в аудировании."
+        },
+        "vocabularyItems": [
+          {
+            "word": "downstream",
+            "uz": "quyi oqimda (keyingi zanjirda)",
+            "ru": "ниже по течению (в последствиях)",
+            "ipa": "/ˌdaʊnˈstriːm/"
+          }
+        ],
+        "grammarNote": {
+          "rule": "Integrated C1: Fronting + Little did + Subjunctive + Nominalization",
+          "simpleExplanationUz": "«Little did the release reveal...» inkor inversiyasi kutilmagan yashirin faktni ta’kidlaydi.",
+          "simpleExplanationRu": "Инверсия «Little did ... reveal» подчёркивает, как мало было раскрыто изначально.",
+          "structure": "Adj + though + S + V, little + did + S + V1",
+          "positiveExamples": [
+            "Compelling though urban savings appear, little did the release reveal about farms."
+          ],
+          "negativeExamples": [
+            "Never put \"although\" after a fronted adjective."
+          ],
+          "questions": [
+            "What two deliverables did the moderator request?"
+          ],
+          "commonMistakes": [
+            "Omitting auxiliary inversion after \"Little\" (\"Little the press release revealed\")."
+          ]
+        },
+        "pronunciationFocus": {
+          "uz": "«Synthesize» /ˈsɪnθəsaɪz/ birinçi böğinda urğulanadi.",
+          "ru": "В слове «synthesize» ударение падает на первый слог."
+        },
+        "examples": [
+          "The board recommends that the briefing synthesize both datasets."
+        ],
+        "guidedPractice": {
+          "uz": "Ilmiy kengaş muhokamasini tinglang.",
+          "ru": "Прослушайте дискуссию научного совета."
+        },
+        "independentPractice": {
+          "uz": "Barça 4 ta imtihon bosqiçi va mustahkamlaş maşqini yakunlang.",
+          "ru": "Выполните все 4 экзаменационных этапа и закрепление."
+        },
+        "listeningRef": "media_eng_c1_exit_dialogue",
+        "readingRef": "lesson_eng_c1_exit_concept",
+        "speakingTask": {
+          "uz": "Şahar va fermerlar manfaatini birlaştiruvçi 2 gap ayting.",
+          "ru": "Сформулируйте в 2 предложениях баланс между городом и фермерами."
+        },
+        "writingTask": {
+          "uz": "Gapni nominalizatsiya orqali ixçamlaştirib yozing.",
+          "ru": "Сократите фразу с помощью номинализации."
+        },
+        "knowledgeCheck": "q_eng_c1_exit_listen",
+        "finalQuiz": "q_eng_c1_exit_err",
+        "feedbackRules": {
+          "uz": "Har bir izoh C1 darajasi talablari böyiça aniq sabab beradi.",
+          "ru": "Подсказки детально объясняют требования уровня C1."
+        },
+        "summaryAndRevision": {
+          "uz": "Muvaffaqiyatli natija C2 (Mukammal egallaş) bosqiçini oçadi.",
+          "ru": "Успешное прохождение открывает уровень C2."
+        }
+      },
+      "steps": [
+        {
+          "id": "lesson_eng_c1_exit_concept",
+          "stepNumber": 1,
+          "type": "concept",
+          "title": "C1 Exit Briefing: Synthesis & Register Control",
+          "titleRu": "Инструкция экзамена C1",
+          "content": "This exit exam evaluates implicit listening comprehension, multi-source policy synthesis, negative inversion, fronting, and nominalization. Scoring 70% or higher unlocks C2.",
+          "contentRu": "Итоговый тест проверяет понимание подтекста, синтез источников, инверсию, fronting и номинализацию. Результат от 70% открывает уровень C2."
+        },
+        {
+          "id": "lesson_eng_c1_exit_audio",
+          "stepNumber": 2,
+          "type": "audio_simulation",
+          "title": "Listening: Water Policy Trade-Offs",
+          "titleRu": "Аудирование: Водная политика и компромиссы",
+          "content": "Listen to the panelist and moderator evaluating urban water savings versus agricultural impacts.",
+          "contentRu": "Прослушайте обмен репликами эксперта и модератора о городской экономии воды и сельском хозяйстве.",
+          "media": {
+            "id": "media_eng_c1_exit_dialogue",
+            "kind": "audio",
+            "language": "en",
+            "source": "/lesson-media/english/c1/c1-exit-dialogue.wav",
+            "title": "C1 Çiqiş sinovi: Ilmiy kengaş muhokamasi",
+            "titleUz": "C1 Çiqiş sinovi: Ilmiy kengaş muhokamasi",
+            "titleRu": "Итоговый тест C1: дискуссия совета",
+            "transcript": "Panelist: Compelling though the urban water savings appear, little did the initial press release reveal about agricultural trade-offs downstream.\nModerator: Precisely. The board recommends that the final briefing synthesize both datasets and tailor a plain-language summary for regional farmers.",
+            "posterImage": "/lesson-media/english/c1/c1-m3-audience-prism.png",
+            "posterAlt": "C1 yakuniy sinov prizmasi",
+            "posterAltUz": "C1 yakuniy sinov prizmasi",
+            "posterAltRu": "Призма итогового теста C1",
+            "durationSeconds": 15.211,
+            "reviewStatus": "approved"
+          },
+          "visualModelData": {
+            "type": "audio_wave",
+            "audioTranscript": "Panelist: Compelling though the urban water savings appear, little did the initial press release reveal about agricultural trade-offs downstream.\nModerator: Precisely. The board recommends that the final briefing synthesize both datasets and tailor a plain-language summary for regional farmers.",
+            "speakerName": "Panelist & Moderator"
+          }
+        },
+        {
+          "id": "lesson_eng_c1_exit_q1",
+          "stepNumber": 3,
+          "type": "interactive_question",
+          "title": "Listening: Unreported Trade-Off & Next Step",
+          "titleRu": "Аудирование: Скрытый компромисс и решение",
+          "content": "Identify what the initial press release omitted and what the board now requires.",
+          "contentRu": "Определите, что упустил исходный пресс-релиз и чего теперь требует совет.",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_exit_listen",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_listening",
+            "skillDomain": "listening",
+            "cefrLevel": "C1",
+            "topic": "C1 Exit listening",
+            "difficulty": "hard",
+            "questionType": "multiple_choice",
+            "evaluationMode": "deterministic",
+            "text": "Ilk matbuot xabarnomasi nimani oçiq aytmagan va kengaş yakuniy hisobotda nima qilişni tavsiya qildi?",
+            "textRu": "О чём умолчал исходный пресс-релиз и какую рекомендацию дал совет для итогового брифинга?",
+            "options": [
+              "Quyi oqimdagi qişloq xöjaligi salbiy oqibatlarini; ikkala ma’lumotni birlaştirib hududiy fermerlar uçun sodda xulosa tayyorlaşni",
+              "Şahar suv tejovi umuman natija bermaganini; dasturni töliq yopişni",
+              "Suv tariflari kötarilganini; faqat olimlar uçun texnik maqola çiqarişni",
+              "Fermerlar şahar tarmoğini töliq nazorat qilişini; qöşimça soliq joriy etişni"
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "Şahar suv tejovi umuman natija bermaganini; dasturni töliq yopişni": {
+                "uz": "Ekspert şahar tejovi işontiruvçi körinişini tan oldi («Compelling though...»); dastur yopilmayapti.",
+                "ru": "Эксперт признал убедительность городской экономии; речь о закрытии программы не идёт."
+              },
+              "Suv tariflari kötarilganini; faqat olimlar uçun texnik maqola çiqarişni": {
+                "uz": "Moderator aksinça, hududiy fermerlar uçun sodda tildagi xulosa («plain-language summary») söradi.",
+                "ru": "Модератор, напротив, запросил понятное резюме для региональных фермеров."
+              },
+              "Fermerlar şahar tarmoğini töliq nazorat qilişini; qöşimça soliq joriy etişni": {
+                "uz": "Soliq yoki şahar tarmoği nazorati haqida suhbatda aytilmagan.",
+                "ru": "Налоги и управление городскими сетями не упоминались."
+              }
+            },
+            "explanation": "The press release omitted downstream agricultural trade-offs, so the board asked for a combined briefing plus a plain-language farmer summary.",
+            "explanationRu": "Релиз не упомянул последствия для сельского хозяйства, поэтому совет запросил синтез данных и ясную сводку для фермеров.",
+            "wrongFeedback": "Qişloq xöjaligi ta’siri va moderator söragan ikki hujjat talabini qayta tinglang.",
+            "wrongFeedbackRu": "Переслушайте замечание о фермерах и итоговое требование модератора."
+          }
+        },
+        {
+          "id": "lesson_eng_c1_exit_q2",
+          "stepNumber": 4,
+          "type": "interactive_question",
+          "title": "Reading: Multi-Source Policy Synthesis",
+          "titleRu": "Чтение: Синтез трёх источников",
+          "content": "Synthesize the three brief excerpts to select the only fully supported recommendation.",
+          "contentRu": "Объедините три источника и выберите единственный полностью обоснованный вывод.",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_exit_read",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_reading",
+            "skillDomain": "reading",
+            "cefrLevel": "C1",
+            "topic": "C1 Exit multi-source synthesis",
+            "difficulty": "hard",
+            "questionType": "multiple_choice",
+            "evaluationMode": "deterministic",
+            "contextSnippet": "Source 1 (Grid Operator): Night-time EV charging lowers wholesale balancing costs by 14%. Source 2 (City Survey): Only 30% of apartment residents have overnight garage chargers. Source 3 (Finance Brief): Curbside slow chargers cost a fifth as much as highway fast hubs.",
+            "text": "Uçala manbani birlaştirganda qaysi şahar strategiyasi eng asosli va hayotiy xulosa hisoblanadi?",
+            "textRu": "Какая городская стратегия логично вытекает из синтеза всех трёх источников?",
+            "options": [
+              "Köp qavatli uylar yonida arzon köça tungi zaryadlagichlarini örnatiş tungi tejamkorlikni keng auditoriyaga oçadi",
+              "Faqat trassa böyidagi qimmat tezkor stansiyalarni quriş tungi balans xarajatini pasaytiradi",
+              "Köp qavatli uy aholisining 70 foizi allaqaçon şaxsiy garaj zaryadkalariga ega",
+              "Tungi elektr zaryadlaş tarmoq xarajatlarini 14 foizga oşirib yuboradi"
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "Faqat trassa böyidagi qimmat tezkor stansiyalarni quriş tungi balans xarajatini pasaytiradi": {
+                "uz": "3-manbaga köra tezkor stansiyalar 5 baravar qimmat va köp qavatli uylardagi tungi zaryadlaş muammosini hal qilmaydi.",
+                "ru": "По источнику 3 быстрые станции в пять раз дороже и не решают проблему ночной зарядки у домов."
+              },
+              "Köp qavatli uy aholisining 70 foizi allaqaçon şaxsiy garaj zaryadkalariga ega": {
+                "uz": "2-manbada atigi 30 foizda borligi yozilgan — 70 foizda esa yöq.",
+                "ru": "В источнике 2 сказано, что зарядки есть лишь у 30%, а не у 70%."
+              },
+              "Tungi elektr zaryadlaş tarmoq xarajatlarini 14 foizga oşirib yuboradi": {
+                "uz": "1-manbada xarajatlar oşişi emas, 14 foizga pasayişi («lowers») aytilgan.",
+                "ru": "Источник 1 указывает на снижение расходов на 14%, а не на рост."
+              }
+            },
+            "explanation": "Combining overnight grid savings (Source 1), the 70% apartment charger gap (Source 2), and low curbside cost (Source 3) directly supports neighborhood curbside overnight chargers.",
+            "explanationRu": "Синтез экономии ночью (1), дефицита у многоэтажек (2) и низкой цены уличных зарядок (3) обосновывает установку дворовых ночных точек.",
+            "wrongFeedback": "Uçala manbadagi raqamlar (14%, 30%, beşdan bir narx) qanday bitta yeçimda birlaşişini soliştiring.",
+            "wrongFeedbackRu": "Соедините факты всех трёх источников (14%, 30%, цена в пять раз ниже)."
+          }
+        },
+        {
+          "id": "lesson_eng_c1_exit_q3",
+          "stepNumber": 5,
+          "type": "interactive_question",
+          "title": "Error Correction: Fronting & Inversion",
+          "titleRu": "Исправление ошибки: Fronting и инверсия",
+          "content": "Select the sentence that obeys C1 fronting and negative inversion rules.",
+          "contentRu": "Выберите предложение без ошибок в fronting и отрицательной инверсии.",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_exit_err",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_grammar",
+            "skillDomain": "grammar",
+            "cefrLevel": "C1",
+            "topic": "C1 Exit fronting & inversion repair",
+            "difficulty": "hard",
+            "questionType": "error_correction",
+            "evaluationMode": "deterministic",
+            "sentenceWithError": "Promising although the draft looked, little the authors disclosed about maintenance fees.",
+            "text": "Ham fronting, ham inkor inversiyasi buzilgan gapning töğri şaklini tanlang.",
+            "textRu": "Выберите вариант, исправляющий обе ошибки — в fronting и в инверсии.",
+            "options": [
+              "Promising though the draft looked, little did the authors disclose about maintenance fees.",
+              "Promising although the draft looked, little did the authors disclose about maintenance fees.",
+              "Promising though the draft looked, little the authors did disclose about maintenance fees.",
+              "Promising as the draft looked, little did the authors disclosed about maintenance fees."
+            ],
+            "correctIndex": 0,
+            "mistakeFeedbackByOption": {
+              "Promising although the draft looked, little did the authors disclose about maintenance fees.": {
+                "uz": "Oldinga çiqarilgan sifatdan keyin «although» emas, «though» yoki «as» işlatiladi.",
+                "ru": "После вынесенного прилагательного «although» не употребляется — нужно «though/as»."
+              },
+              "Promising though the draft looked, little the authors did disclose about maintenance fees.": {
+                "uz": "«Little» dan keyin yordamçi fe’l «did» egadan oldinga çiqişi şart.",
+                "ru": "После «little» вспомогательный глагол «did» должен стоять перед подлежащим."
+              },
+              "Promising as the draft looked, little did the authors disclosed about maintenance fees.": {
+                "uz": "«did» bor joyda asosiy fe’l ötgan şaklda («disclosed») emas, asosiy şaklda («disclose») keladi.",
+                "ru": "После «did» ставится чистый инфинитив без «-ed»."
+              }
+            },
+            "explanation": "Fronted concession requires \"though/as\" (never \"although\"), and \"little\" triggers \"did + subject + bare verb\".",
+            "explanationRu": "В fronting нужно «though/as», а после «little» — инверсия «did + подлежащее + инфинитив».",
+            "wrongFeedback": "Sifatdan keyingi boğlovçini va «little» dan keyingi yordamçi fe’l + asosiy fe’l şaklini tekşiring.",
+            "wrongFeedbackRu": "Проверьте союз после прилагательного и порядок слов с базовой формой после «little»."
+          }
+        },
+        {
+          "id": "lesson_eng_c1_exit_q4",
+          "stepNumber": 6,
+          "type": "interactive_question",
+          "title": "Production: Academic Nominalization",
+          "titleRu": "Практика: Академическая номинализация",
+          "content": "Turn the verb \"expand\" into its academic noun form to complete the sentence.",
+          "contentRu": "Преобразуйте глагол «expand» в академическое существительное.",
+          "interactiveQuestion": {
+            "id": "q_eng_c1_exit_text",
+            "courseId": "course_eng_01",
+            "skillId": "skill_eng_vocab",
+            "skillDomain": "writing",
+            "cefrLevel": "C1",
+            "topic": "C1 Exit nominalization",
+            "difficulty": "medium",
+            "questionType": "text_input",
+            "evaluationMode": "deterministic",
+            "text": "«Rapid ___ (expand) of regional rail links requires transparent funding» gapidagi böş öringa qavsdagi fe’ldan yasalgan otni yozing.",
+            "textRu": "Образуйте существительное от глагола в скобках: «Rapid ___ (expand) of regional rail links requires transparent funding.»",
+            "options": [],
+            "acceptedAnswers": [
+              "expansion"
+            ],
+            "explanation": "The noun form of \"expand\" is \"expansion\" (-nd -> -nsion).",
+            "explanationRu": "От глагола «expand» образуется существительное «expansion».",
+            "wrongFeedback": "«Expand» fe’lidan «-sion» qöşimçasi bilan yasaladigan otni yozing.",
+            "wrongFeedbackRu": "Вспомните существительное с окончанием «-sion» от глагола «expand»."
+          }
+        }
+      ],
+      "reinforcementExercise": {
+        "id": "q_eng_c1_exit_reinf_order",
+        "courseId": "course_eng_01",
+        "skillId": "skill_eng_grammar",
+        "skillDomain": "grammar",
+        "cefrLevel": "C1",
+        "topic": "C1 Exit subjunctive order",
+        "difficulty": "hard",
+        "questionType": "sentence_order",
+        "evaluationMode": "deterministic",
+        "text": "Rasmiy mandative subjunctive tavsiyasini töğri tartibda joylaştiring.",
+        "textRu": "Соберите официальную рекомендацию с сослагательным наклонением.",
+        "options": [],
+        "orderedTokens": [
+          "The",
+          "panel",
+          "insists",
+          "that",
+          "he",
+          "submit",
+          "raw",
+          "data."
+        ],
+        "explanation": "Mandative subjunctive keeps base verb \"submit\" after \"that he\".",
+        "explanationRu": "После «insists that he» сохраняется базовый глагол «submit».",
+        "wrongFeedback": "Avval kengaş talabini, söng «that» bilan boşlanuvçi subjunctive qismini joylaștiring.",
+        "wrongFeedbackRu": "Поставьте главную часть требования, затем придаточное с «that» и базовым глаголом."
+      },
+      "alternateExercise": {
+        "id": "q_eng_c1_exit_alt",
+        "courseId": "course_eng_01",
+        "skillId": "skill_eng_reading",
+        "skillDomain": "reading",
+        "cefrLevel": "C1",
+        "topic": "C1 Exit alternate synthesis check",
+        "difficulty": "hard",
+        "questionType": "multiple_choice",
+        "evaluationMode": "deterministic",
+        "contextSnippet": "Editorial Note: Although the peer-reviewed appendix validates the diagnostic algorithm in urban clinics, its accuracy fell sharply in low-bandwidth districts where voice clips timed out.",
+        "text": "Qayta sinov: Taqrizçi ilovasiga köra, algoritmning zaif tomoni qayerda namoyon bölgan?",
+        "textRu": "Повторная проверка: в каких условиях проявилась уязвимость алгоритма?",
+        "options": [
+          "Internet tezligi past hududlarda ovozli kliplar uzilib qolganda aniqlik keskin paşaygan",
+          "Şahar klinikalarida algoritm umuman tasdiqlanmagan",
+          "Ilova faqat matnli xabarlar bilan işlay olmagan",
+          "Tadqiqotçilar ilovani şahar klinikalarida sinab körmagan"
+        ],
+        "correctIndex": 0,
+        "mistakeFeedbackByOption": {
+          "Şahar klinikalarida algoritm umuman tasdiqlanmagan": {
+            "uz": "Matnda şahar klinikalarida tasdiqlangani («validates ... in urban clinics») aniq yozilgan.",
+            "ru": "В заметке прямо указано, что в городских клиниках алгоритм подтвердил точность."
+          },
+          "Ilova faqat matnli xabarlar bilan işlay olmagan": {
+            "uz": "Muammo matnli xabarlarda emas, ovozli kliplar uzilişida («voice clips timed out»).",
+            "ru": "Сбой касался тайм-аута аудиозаписей, а не текстовых сообщений."
+          },
+          "Tadqiqotçilar ilovani şahar klinikalarida sinab körmagan": {
+            "uz": "Aksinça, şahar klinikalaridagi natija ijobiy bölgan.",
+            "ru": "В городских клиниках испытания прошли успешно."
+          }
+        },
+        "explanation": "Accuracy dropped sharply specifically in low-bandwidth districts when voice clips timed out.",
+        "explanationRu": "Точность резко упала именно в районах со слабой связью из-за обрыва аудиозаписей.",
+        "wrongFeedback": "Matnning ikkinçi qismidagi «low-bandwidth districts» şaroitini qayta öqing.",
+        "wrongFeedbackRu": "Перечитайте вторую часть заметки об условиях слабой связи."
+      }
+    }
+  ],
+  "roadmapNodes": [
+    {
+      "id": "node_eng_c1_m1_seminar",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_listening",
+      "skillDomain": "listening",
+      "cefrLevel": "C1",
+      "moduleId": "mod_eng_c1_m1",
+      "moduleTitle": "1-modul: Akademik seminar va yaşirin munosabat",
+      "moduleTitleRu": "Модуль 1: Академический семинар и скрытый подтекст",
+      "unitId": "unit_eng_c1_u1",
+      "canDoObjective": "Seminar nutqidagi yaşirin şubhani aniqlaydi, inkor inversiyasi va hedging bilan fikr bildiradi",
+      "canDoObjectiveRu": "Распознаёт скрытый скепсис на семинаре и использует инверсию с хеджированием",
+      "nodeKind": "lesson",
+      "isCheckpoint": false,
+      "hasRichExercise": true,
+      "taskKind": "speaking_prompt",
+      "title": "Akademik seminar: Yaşirin munosabat va inversiya",
+      "titleRu": "Семинар: Подтекст и отрицательная инверсия",
+      "description": "Rarely/Not only inversiyasi, tentative/caveat kartoçkalari va seminar nutqi.",
+      "descriptionRu": "Инверсия Rarely/Not only, карточки академической оценки и устная критика.",
+      "prerequisites": [
+        "node_eng_b2_exit"
+      ],
+      "requiredScore": 50,
+      "status": "locked",
+      "isReinforcement": false,
+      "targetLessonId": "lesson_eng_c1_m1_seminar",
+      "estimatedMinutes": 13,
+      "order": 40
+    },
+    {
+      "id": "node_eng_c1_u1_checkpoint",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_grammar",
+      "skillDomain": "listening",
+      "cefrLevel": "C1",
+      "moduleId": "mod_eng_c1_m1",
+      "moduleTitle": "1-modul: Akademik seminar va yaşirin munosabat",
+      "moduleTitleRu": "Модуль 1: Академический семинар и скрытый подтекст",
+      "unitId": "unit_eng_c1_u1",
+      "canDoObjective": "1-bölim sinovidan ötib loyiha taklifi va sintez modulini oçadi",
+      "canDoObjectiveRu": "Проходит проверку раздела 1 и открывает модуль проектных предложений",
+      "nodeKind": "unit_checkpoint",
+      "isCheckpoint": true,
+      "hasRichExercise": true,
+      "taskKind": "standard",
+      "title": "C1 1-bölim sinovi: Etika kengaşi va Subjunctive",
+      "titleRu": "Итог раздела 1 C1: Совет по этике и Subjunctive",
+      "description": "Maxfiylik talabi tinglaşi, Scarcely inversiyasi va mandative subjunctive.",
+      "descriptionRu": "Аудирование совета, порядок инверсии Scarcely и сослагательное наклонение.",
+      "prerequisites": [
+        "node_eng_c1_m1_seminar"
+      ],
+      "requiredScore": 70,
+      "status": "locked",
+      "isReinforcement": false,
+      "targetLessonId": "lesson_eng_c1_u1_checkpoint",
+      "estimatedMinutes": 8,
+      "order": 41
+    },
+    {
+      "id": "node_eng_c1_m2_proposal",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_reading",
+      "skillDomain": "writing",
+      "cefrLevel": "C1",
+      "moduleId": "mod_eng_c1_m2",
+      "moduleTitle": "2-modul: Loyiha taklifi va manbalar sintezi",
+      "moduleTitleRu": "Модуль 2: Проектное предложение и синтез источников",
+      "unitId": "unit_eng_c1_u2",
+      "canDoObjective": "Nominalizatsiya va murakkab passiv bilan xavflarni kamaytiruvçi loyiha taklifi yozadi",
+      "canDoObjectiveRu": "Пишет проектную заявку с номинализацией, сложным пассивом и мерами риска",
+      "nodeKind": "lesson",
+      "isCheckpoint": false,
+      "hasRichExercise": true,
+      "taskKind": "writing_prompt",
+      "title": "Writing: Loyiha taklifi va nominalizatsiya",
+      "titleRu": "Writing: Проектное предложение и риски",
+      "description": "Xavfni yumşatiş suhbati, mitigate/viability kartoçkalari va taklif matni yoziş.",
+      "descriptionRu": "Диалог о рисках, карточки проектной лексики и написание фрагмента заявки.",
+      "prerequisites": [
+        "node_eng_c1_u1_checkpoint"
+      ],
+      "requiredScore": 50,
+      "status": "locked",
+      "isReinforcement": false,
+      "targetLessonId": "lesson_eng_c1_m2_proposal",
+      "estimatedMinutes": 13,
+      "order": 42
+    },
+    {
+      "id": "node_eng_c1_u2_checkpoint",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_reading",
+      "skillDomain": "reading",
+      "cefrLevel": "C1",
+      "moduleId": "mod_eng_c1_m2",
+      "moduleTitle": "2-modul: Loyiha taklifi va manbalar sintezi",
+      "moduleTitleRu": "Модуль 2: Проектное предложение и синтез источников",
+      "unitId": "unit_eng_c1_u2",
+      "canDoObjective": "2-bölim sinovidan ötib auditoriyaga mos bayon modulini oçadi",
+      "canDoObjectiveRu": "Проходит проверку раздела 2 и открывает модуль адаптации стиля",
+      "nodeKind": "unit_checkpoint",
+      "isCheckpoint": true,
+      "hasRichExercise": true,
+      "taskKind": "standard",
+      "title": "C1 2-bölim sinovi: Byudjet xavfi va passiv",
+      "titleRu": "Итог раздела 2 C1: Бюджетные риски и пассив",
+      "description": "Zaxira marralari tinglaşi, şaxsli passiv tuzatiş va loyiha kollokatsiyalari.",
+      "descriptionRu": "Аудирование по смете, правка сложного пассива и деловые коллокации.",
+      "prerequisites": [
+        "node_eng_c1_m2_proposal"
+      ],
+      "requiredScore": 70,
+      "status": "locked",
+      "isReinforcement": false,
+      "targetLessonId": "lesson_eng_c1_u2_checkpoint",
+      "estimatedMinutes": 8,
+      "order": 43
+    },
+    {
+      "id": "node_eng_c1_m3_audience",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_vocab",
+      "skillDomain": "writing",
+      "cefrLevel": "C1",
+      "moduleId": "mod_eng_c1_m3",
+      "moduleTitle": "3-modul: Auditoriyaga mos murakkab bayon",
+      "moduleTitleRu": "Модуль 3: Адаптация сложного изложения под аудиторию",
+      "unitId": "unit_eng_c1_u3",
+      "canDoObjective": "Murakkab ma’lumotni mutaxassis va omma uçun moslab, fronting va ellips qöllaydi",
+      "canDoObjectiveRu": "Адаптирует сложные данные под разные аудитории, используя fronting и эллипсис",
+      "nodeKind": "lesson",
+      "isCheckpoint": false,
+      "hasRichExercise": true,
+      "taskKind": "writing_prompt",
+      "title": "Writing: Auditoriyaga moslaşuv va Fronting",
+      "titleRu": "Writing: Адаптация стиля и Fronting",
+      "description": "Mutaxassis va ota-ona xulosasi, calibrate/distill kartoçkalari va ikki versiyali matn.",
+      "descriptionRu": "Редактура под аудиторию, карточки и написание двух вариантов резюме.",
+      "prerequisites": [
+        "node_eng_c1_u2_checkpoint"
+      ],
+      "requiredScore": 50,
+      "status": "locked",
+      "isReinforcement": false,
+      "targetLessonId": "lesson_eng_c1_m3_audience",
+      "estimatedMinutes": 13,
+      "order": 44
+    },
+    {
+      "id": "node_eng_c1_exit",
+      "courseId": "course_eng_01",
+      "skillId": "skill_eng_reading",
+      "skillDomain": "integrated",
+      "cefrLevel": "C1",
+      "moduleId": "mod_eng_c1_m3",
+      "moduleTitle": "3-modul: Auditoriyaga mos murakkab bayon",
+      "moduleTitleRu": "Модуль 3: Адаптация сложного изложения под аудиторию",
+      "unitId": "unit_eng_c1_u3",
+      "canDoObjective": "C1 darajasini integratsiyalaşgan imtihon bilan yakunlab C2 bosqiçiga ötişni oçadi",
+      "canDoObjectiveRu": "Завершает уровень C1 итоговым экзаменом и открывает переход на C2",
+      "nodeKind": "level_assessment",
+      "isCheckpoint": true,
+      "hasRichExercise": true,
+      "taskKind": "standard",
+      "title": "C1 Bosqiç sinovi: Yakuniy imtihon",
+      "titleRu": "Итоговый экзамен уровня C1",
+      "description": "Kengaş tinglaşi, uç manba sintezi, fronting/inversiya va nominalizatsiya.",
+      "descriptionRu": "Комплексный экзамен C1: аудирование, синтез трёх источников, инверсия и стиль.",
+      "prerequisites": [
+        "node_eng_c1_m3_audience"
+      ],
+      "requiredScore": 70,
+      "status": "locked",
+      "isReinforcement": false,
+      "targetLessonId": "lesson_eng_c1_exit",
+      "estimatedMinutes": 15,
+      "order": 45
+    }
+  ]
+}

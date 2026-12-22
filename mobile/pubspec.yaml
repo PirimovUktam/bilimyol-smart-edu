@@ -81,6 +81,9 @@ flutter:
     - assets/lesson_media/english/a1/
     - assets/lesson_media/english/a2/
     - assets/lesson_media/english/b1/
+    - assets/lesson_media/english/b2/
+    - assets/lesson_media/english/c1/
+    - assets/lesson_media/english/c2/
     - assets/lesson_media/english/placement/
     - assets/lesson_media/logic/
     - assets/lesson_media/turkish/

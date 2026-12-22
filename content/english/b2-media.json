@@ -1,0 +1,727 @@
+{
+  "schemaVersion": 1,
+  "courseId": "course_eng_01",
+  "cefrLevel": "B2",
+  "language": "en",
+  "reviewStatus": "approved",
+  "sampleRate": 22050,
+  "channels": 1,
+  "sampleWidthBytes": 2,
+  "svgSourceDir": "content/english/svg/b2",
+  "copySvgToWeb": false,
+  "webOutputDir": "public/lesson-media/english/b2",
+  "flutterOutputDir": "mobile/assets/lesson_media/english/b2",
+  "audio": [
+    {
+      "id": "media_eng_b2_m1_interview_dialogue",
+      "lessonId": "lesson_eng_b2_m1_interview",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m1-interview-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m1-interview-dialogue.wav",
+      "posterImage": "/lesson-media/english/b2/b2-m1-interview-panel.png",
+      "posterAltUz": "Intervyu paneli, yutuq belgilari va ösiş ustunlari tasvirlangan sahna",
+      "posterAltRu": "Панель собеседования, значок результата и столбцы роста показателей",
+      "titleUz": "B2 Intervyu: STAR dalillari va natija suhbati",
+      "titleRu": "Интервью B2: доказательства опыта по модели STAR",
+      "transcript": "Interviewer: Could you walk us through a project where a tight deadline forced your team to redesign its workflow?\nAziz: Certainly. Last spring our analytics dashboard was delayed by inconsistent supplier data. If we had waited for manual fixes, the launch would have slipped by three weeks.\nInterviewer: How was that bottleneck resolved under pressure?\nAziz: An automated validation pipeline was built in four days, and weekly checkpoints were introduced. As a result, reporting errors dropped by sixty percent before release.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Interviewer",
+          "voice": "en-GB-HollieNeural",
+          "rate": 0,
+          "text": "Could you walk us through a project where a tight deadline forced your team to redesign its workflow?",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Aziz",
+          "voice": "en-US-AndrewMultilingualNeural",
+          "rate": 0,
+          "text": "Certainly. Last spring our analytics dashboard was delayed by inconsistent supplier data. If we had waited for manual fixes, the launch would have slipped by three weeks.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Interviewer",
+          "voice": "en-GB-HollieNeural",
+          "rate": 0,
+          "text": "How was that bottleneck resolved under pressure?",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Aziz",
+          "voice": "en-US-AndrewMultilingualNeural",
+          "rate": 0,
+          "text": "An automated validation pipeline was built in four days, and weekly checkpoints were introduced. As a result, reporting errors dropped by sixty percent before release."
+        }
+      ],
+      "durationSeconds": 30.831
+    },
+    {
+      "id": "media_eng_b2_m1_bottleneck",
+      "lessonId": "lesson_eng_b2_m1_interview",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m1-bottleneck.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m1-bottleneck.wav",
+      "titleUz": "Talaffuz: bottleneck",
+      "titleRu": "Произношение: bottleneck",
+      "transcript": "bottleneck",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-GB-HollieNeural",
+          "rate": 0,
+          "text": "bottleneck"
+        }
+      ],
+      "durationSeconds": 1.629
+    },
+    {
+      "id": "media_eng_b2_m1_benchmark",
+      "lessonId": "lesson_eng_b2_m1_interview",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m1-benchmark.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m1-benchmark.wav",
+      "titleUz": "Talaffuz: benchmark",
+      "titleRu": "Произношение: benchmark",
+      "transcript": "benchmark",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-US-AndrewMultilingualNeural",
+          "rate": 0,
+          "text": "benchmark"
+        }
+      ],
+      "durationSeconds": 1.611
+    },
+    {
+      "id": "media_eng_b2_m1_streamline",
+      "lessonId": "lesson_eng_b2_m1_interview",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m1-streamline.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m1-streamline.wav",
+      "titleUz": "Talaffuz: streamline",
+      "titleRu": "Произношение: streamline",
+      "transcript": "streamline",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-GB-HollieNeural",
+          "rate": 0,
+          "text": "streamline"
+        }
+      ],
+      "durationSeconds": 1.617
+    },
+    {
+      "id": "media_eng_b2_m1_accountable",
+      "lessonId": "lesson_eng_b2_m1_interview",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m1-accountable.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m1-accountable.wav",
+      "titleUz": "Talaffuz: accountable",
+      "titleRu": "Произношение: accountable",
+      "transcript": "accountable",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-US-AndrewMultilingualNeural",
+          "rate": 0,
+          "text": "accountable"
+        }
+      ],
+      "durationSeconds": 1.638
+    },
+    {
+      "id": "media_eng_b2_u1_cp_dialogue",
+      "lessonId": "lesson_eng_b2_u1_checkpoint",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-u1-cp-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-u1-cp-dialogue.wav",
+      "posterImage": "/lesson-media/english/b2/b2-m1-interview-panel.png",
+      "posterAltUz": "Intervyu natijalari va loyiha hisobot paneli",
+      "posterAltRu": "Панель итогов собеседования и отчёта",
+      "titleUz": "B2 1-bölim sinovi: Rahbar tavsiyasi suhbati",
+      "titleRu": "Проверка раздела 1 B2: отзыв руководителя",
+      "transcript": "Recruiter: In your reference call, your former manager said the onboarding guide was rewritten in two weeks.\nDilshod: Yes, new hires used to spend ten days waiting for access. If the checklist had not been standardized, support tickets would have doubled during autumn intake.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Recruiter",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": 0,
+          "text": "In your reference call, your former manager said the onboarding guide was rewritten in two weeks.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Dilshod",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "Yes, new hires used to spend ten days waiting for access. If the checklist had not been standardized, support tickets would have doubled during autumn intake."
+        }
+      ],
+      "durationSeconds": 15.047
+    },
+    {
+      "id": "media_eng_b2_m2_debate_dialogue",
+      "lessonId": "lesson_eng_b2_m2_debate",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m2-debate-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m2-debate-dialogue.wav",
+      "posterImage": "/lesson-media/english/b2/b2-m2-debate-stage.png",
+      "posterAltUz": "Ikki qarama-qarşi dalil pallasi va tarozi tasviri",
+      "posterAltRu": "Весы и две карточки противоположных доводов",
+      "titleUz": "B2 Munozara: Gibrid iş rejimi dalillari",
+      "titleRu": "Дискуссия B2: аргументы о гибридной работе",
+      "transcript": "Nadia: Although remote work cuts daily commuting time, some teams struggle to mentor junior staff effectively online.\nLiam: I see your point. However, despite the drop in hallway chats, our quarterly review shows productivity rose twelve percent once meetings were trimmed.\nNadia: True, that gain must have come from deeper focus blocks. Still, keeping two anchor days in the office could balance both needs.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Nadia",
+          "voice": "en-AU-NatashaNeural",
+          "rate": 0,
+          "text": "Although remote work cuts daily commuting time, some teams struggle to mentor junior staff effectively online.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Liam",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "I see your point. However, despite the drop in hallway chats, our quarterly review shows productivity rose twelve percent once meetings were trimmed.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Nadia",
+          "voice": "en-AU-NatashaNeural",
+          "rate": 0,
+          "text": "True, that gain must have come from deeper focus blocks. Still, keeping two anchor days in the office could balance both needs."
+        }
+      ],
+      "durationSeconds": 25.314
+    },
+    {
+      "id": "media_eng_b2_m2_concession",
+      "lessonId": "lesson_eng_b2_m2_debate",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m2-concession.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m2-concession.wav",
+      "titleUz": "Talaffuz: concession",
+      "titleRu": "Произношение: concession",
+      "transcript": "concession",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-AU-NatashaNeural",
+          "rate": 0,
+          "text": "concession"
+        }
+      ],
+      "durationSeconds": 1.637
+    },
+    {
+      "id": "media_eng_b2_m2_counterargument",
+      "lessonId": "lesson_eng_b2_m2_debate",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m2-counterargument.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m2-counterargument.wav",
+      "titleUz": "Talaffuz: counterargument",
+      "titleRu": "Произношение: counterargument",
+      "transcript": "counterargument",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "counterargument"
+        }
+      ],
+      "durationSeconds": 1.593
+    },
+    {
+      "id": "media_eng_b2_m2_compelling",
+      "lessonId": "lesson_eng_b2_m2_debate",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m2-compelling.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m2-compelling.wav",
+      "titleUz": "Talaffuz: compelling",
+      "titleRu": "Произношение: compelling",
+      "transcript": "compelling",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-AU-NatashaNeural",
+          "rate": 0,
+          "text": "compelling"
+        }
+      ],
+      "durationSeconds": 1.637
+    },
+    {
+      "id": "media_eng_b2_m2_feasible",
+      "lessonId": "lesson_eng_b2_m2_debate",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m2-feasible.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m2-feasible.wav",
+      "titleUz": "Talaffuz: feasible",
+      "titleRu": "Произношение: feasible",
+      "transcript": "feasible",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "feasible"
+        }
+      ],
+      "durationSeconds": 1.592
+    },
+    {
+      "id": "media_eng_b2_u2_cp_dialogue",
+      "lessonId": "lesson_eng_b2_u2_checkpoint",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-u2-cp-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-u2-cp-dialogue.wav",
+      "posterImage": "/lesson-media/english/b2/b2-m2-debate-stage.png",
+      "posterAltUz": "Munozara tarozisi va dalil kartalari",
+      "posterAltRu": "Весы дискуссии и карточки аргументов",
+      "titleUz": "B2 2-bölim sinovi: Şahar transporti bahsi",
+      "titleRu": "Проверка раздела 2 B2: спор о транспорте",
+      "transcript": "Host: Despite the initial opposition from downtown drivers, bus ridership jumped thirty percent after dedicated lanes opened.\nGuest: Even critics admit the timetable became reliable. Planners must have underestimated how many commuters preferred buses once delays fell.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Host",
+          "voice": "en-US-BrianMultilingualNeural",
+          "rate": 0,
+          "text": "Despite the initial opposition from downtown drivers, bus ridership jumped thirty percent after dedicated lanes opened.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Guest",
+          "voice": "en-GB-HollieNeural",
+          "rate": 0,
+          "text": "Even critics admit the timetable became reliable. Planners must have underestimated how many commuters preferred buses once delays fell."
+        }
+      ],
+      "durationSeconds": 17.302
+    },
+    {
+      "id": "media_eng_b2_m3_sources_dialogue",
+      "lessonId": "lesson_eng_b2_m3_sources",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m3-sources-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m3-sources-dialogue.wav",
+      "posterImage": "/lesson-media/english/b2/b2-m3-source-matrix.png",
+      "posterAltUz": "Ikki tahliliy hisobot va grafikni soliştiruvçi lupa tasviri",
+      "posterAltRu": "Два аналитических отчёта, графики и лупа сравнения",
+      "titleUz": "B2 Manbalar tahlili: Ikki tadqiqot qiyosi",
+      "titleRu": "Анализ источников B2: сравнение двух отчётов",
+      "transcript": "Farida: Comparing the two energy briefs, Report A claims rooftop solar pays back in four years, whereas Report B warns maintenance costs extend payback to six.\nOwen: Having reviewed both datasets, I noticed Report A excluded inverter replacement in year five. Report B insists on counting full lifecycle expenses.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Farida",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": 0,
+          "text": "Comparing the two energy briefs, Report A claims rooftop solar pays back in four years, whereas Report B warns maintenance costs extend payback to six.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Owen",
+          "voice": "en-AU-WilliamMultilingualNeural",
+          "rate": 0,
+          "text": "Having reviewed both datasets, I noticed Report A excluded inverter replacement in year five. Report B insists on counting full lifecycle expenses."
+        }
+      ],
+      "durationSeconds": 19.046
+    },
+    {
+      "id": "media_eng_b2_m3_discrepancy",
+      "lessonId": "lesson_eng_b2_m3_sources",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m3-discrepancy.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m3-discrepancy.wav",
+      "titleUz": "Talaffuz: discrepancy",
+      "titleRu": "Произношение: discrepancy",
+      "transcript": "discrepancy",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": 0,
+          "text": "discrepancy"
+        }
+      ],
+      "durationSeconds": 1.64
+    },
+    {
+      "id": "media_eng_b2_m3_corroborate",
+      "lessonId": "lesson_eng_b2_m3_sources",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m3-corroborate.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m3-corroborate.wav",
+      "titleUz": "Talaffuz: corroborate",
+      "titleRu": "Произношение: corroborate",
+      "transcript": "corroborate",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-AU-WilliamMultilingualNeural",
+          "rate": 0,
+          "text": "corroborate"
+        }
+      ],
+      "durationSeconds": 1.584
+    },
+    {
+      "id": "media_eng_b2_m3_methodology",
+      "lessonId": "lesson_eng_b2_m3_sources",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m3-methodology.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m3-methodology.wav",
+      "titleUz": "Talaffuz: methodology",
+      "titleRu": "Произношение: methodology",
+      "transcript": "methodology",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-US-EmmaMultilingualNeural",
+          "rate": 0,
+          "text": "methodology"
+        }
+      ],
+      "durationSeconds": 1.637
+    },
+    {
+      "id": "media_eng_b2_m3_bias",
+      "lessonId": "lesson_eng_b2_m3_sources",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m3-bias.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m3-bias.wav",
+      "titleUz": "Talaffuz: bias",
+      "titleRu": "Произношение: bias",
+      "transcript": "bias",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-AU-WilliamMultilingualNeural",
+          "rate": 0,
+          "text": "bias"
+        }
+      ],
+      "durationSeconds": 1.633
+    },
+    {
+      "id": "media_eng_b2_u3_cp_dialogue",
+      "lessonId": "lesson_eng_b2_u3_checkpoint",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-u3-cp-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-u3-cp-dialogue.wav",
+      "posterImage": "/lesson-media/english/b2/b2-m3-source-matrix.png",
+      "posterAltUz": "Ikki jadval va tahliliy grafiklarni soliştiriş",
+      "posterAltRu": "Сравнение двух аналитических графиков",
+      "titleUz": "B2 3-bölim sinovi: Kutubxona sörovi tahlili",
+      "titleRu": "Проверка раздела 3 B2: анализ опросов",
+      "transcript": "Analyst: Taken together, both campus surveys confirm longer evening hours raise library attendance. However, only the autumn study noted noise complaints in the reading wing.\nDean: Thank you. Having flagged that gap, we should add acoustic partitions before extending hours.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Analyst",
+          "voice": "en-GB-HollieNeural",
+          "rate": 0,
+          "text": "Taken together, both campus surveys confirm longer evening hours raise library attendance. However, only the autumn study noted noise complaints in the reading wing.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Dean",
+          "voice": "en-US-AndrewMultilingualNeural",
+          "rate": 0,
+          "text": "Thank you. Having flagged that gap, we should add acoustic partitions before extending hours."
+        }
+      ],
+      "durationSeconds": 16.611
+    },
+    {
+      "id": "media_eng_b2_m4_register_dialogue",
+      "lessonId": "lesson_eng_b2_m4_register",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m4-register-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m4-register-dialogue.wav",
+      "posterImage": "/lesson-media/english/b2/b2-m4-register-desk.png",
+      "posterAltUz": "Muhrlangan rasmiy maktub va mobil çat oynalari qiyosi",
+      "posterAltRu": "Сравнение официального письма с печатью и чата",
+      "titleUz": "B2 Uslub va registr: Rasmiy xatga ötkaziş",
+      "titleRu": "Регистр B2: переход к официальному стилю",
+      "transcript": "Mentor: Your draft email to the grant committee says \"Hey folks, send the cash ASAP.\" What is it that makes that line risky?\nLaylo: It is the informal tone and slang. I should write: \"I would be grateful if you could confirm the disbursement schedule at your earliest convenience.\"",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Mentor",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "Your draft email to the grant committee says \"Hey folks, send the cash ASAP.\" What is it that makes that line risky?",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Laylo",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": 0,
+          "text": "It is the informal tone and slang. I should write: \"I would be grateful if you could confirm the disbursement schedule at your earliest convenience.\""
+        }
+      ],
+      "durationSeconds": 16.036
+    },
+    {
+      "id": "media_eng_b2_m4_correspondence",
+      "lessonId": "lesson_eng_b2_m4_register",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m4-correspondence.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m4-correspondence.wav",
+      "titleUz": "Talaffuz: correspondence",
+      "titleRu": "Произношение: correspondence",
+      "transcript": "correspondence",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "correspondence"
+        }
+      ],
+      "durationSeconds": 1.592
+    },
+    {
+      "id": "media_eng_b2_m4_disbursement",
+      "lessonId": "lesson_eng_b2_m4_register",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m4-disbursement.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m4-disbursement.wav",
+      "titleUz": "Talaffuz: disbursement",
+      "titleRu": "Произношение: disbursement",
+      "transcript": "disbursement",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": 0,
+          "text": "disbursement"
+        }
+      ],
+      "durationSeconds": 1.726
+    },
+    {
+      "id": "media_eng_b2_m4_concise",
+      "lessonId": "lesson_eng_b2_m4_register",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m4-concise.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m4-concise.wav",
+      "titleUz": "Talaffuz: concise",
+      "titleRu": "Произношение: concise",
+      "transcript": "concise",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-GB-OliverNeural",
+          "rate": 0,
+          "text": "concise"
+        }
+      ],
+      "durationSeconds": 1.588
+    },
+    {
+      "id": "media_eng_b2_m4_courteous",
+      "lessonId": "lesson_eng_b2_m4_register",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-m4-courteous.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-m4-courteous.wav",
+      "titleUz": "Talaffuz: courteous",
+      "titleRu": "Произношение: courteous",
+      "transcript": "courteous",
+      "interTurnPauseMs": 0,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Narrator",
+          "voice": "en-US-AvaMultilingualNeural",
+          "rate": 0,
+          "text": "courteous"
+        }
+      ],
+      "durationSeconds": 1.691
+    },
+    {
+      "id": "media_eng_b2_exit_dialogue",
+      "lessonId": "lesson_eng_b2_exit",
+      "kind": "audio",
+      "language": "en",
+      "reviewStatus": "approved",
+      "filename": "b2-exit-dialogue.wav",
+      "canonicalSource": "/lesson-media/english/b2/b2-exit-dialogue.wav",
+      "posterImage": "/lesson-media/english/b2/b2-m4-register-desk.png",
+      "posterAltUz": "B2 yakuniy sinov: rasmiy yozuv va tahlil paneli",
+      "posterAltRu": "Итоговый тест B2: панель письма и анализа",
+      "titleUz": "B2 Çiqiş sinovi: Komissiya qarori tinglaşi",
+      "titleRu": "Итоговый тест B2: решение комиссии",
+      "transcript": "Chair: Although the pilot budget exceeded forecast by eight percent, independent audits verified a twenty-five percent drop in student dropout rates.\nAdvisor: What impressed the board most was the transparent methodology. Had the team concealed those extra costs, funding would not have been renewed.",
+      "interTurnPauseMs": 420,
+      "edgePaddingMs": 40,
+      "segments": [
+        {
+          "speaker": "Chair",
+          "voice": "en-GB-HollieNeural",
+          "rate": 0,
+          "text": "Although the pilot budget exceeded forecast by eight percent, independent audits verified a twenty-five percent drop in student dropout rates.",
+          "pauseAfterMs": 420
+        },
+        {
+          "speaker": "Advisor",
+          "voice": "en-US-BrianMultilingualNeural",
+          "rate": 0,
+          "text": "What impressed the board most was the transparent methodology. Had the team concealed those extra costs, funding would not have been renewed."
+        }
+      ],
+      "durationSeconds": 17.27
+    }
+  ],
+  "images": [
+    {
+      "id": "img_eng_b2_m1_interview",
+      "lessonId": "lesson_eng_b2_m1_interview",
+      "kind": "image",
+      "language": "en",
+      "reviewStatus": "approved",
+      "svgFilename": "b2-m1-interview-panel.svg",
+      "filename": "b2-m1-interview-panel.png",
+      "canonicalSource": "/lesson-media/english/b2/b2-m1-interview-panel.png",
+      "width": 800,
+      "height": 600,
+      "altUz": "Intervyu paneli, yutuq belgilari va ösiş ustunlari tasvirlangan sahna",
+      "altRu": "Панель собеседования, значок результата и столбцы роста показателей"
+    },
+    {
+      "id": "img_eng_b2_m2_debate",
+      "lessonId": "lesson_eng_b2_m2_debate",
+      "kind": "image",
+      "language": "en",
+      "reviewStatus": "approved",
+      "svgFilename": "b2-m2-debate-stage.svg",
+      "filename": "b2-m2-debate-stage.png",
+      "canonicalSource": "/lesson-media/english/b2/b2-m2-debate-stage.png",
+      "width": 800,
+      "height": 600,
+      "altUz": "Ikki qarama-qarşi dalil pallasi va tarozi tasviri",
+      "altRu": "Весы и две карточки противоположных доводов"
+    },
+    {
+      "id": "img_eng_b2_m3_sources",
+      "lessonId": "lesson_eng_b2_m3_sources",
+      "kind": "image",
+      "language": "en",
+      "reviewStatus": "approved",
+      "svgFilename": "b2-m3-source-matrix.svg",
+      "filename": "b2-m3-source-matrix.png",
+      "canonicalSource": "/lesson-media/english/b2/b2-m3-source-matrix.png",
+      "width": 800,
+      "height": 600,
+      "altUz": "Ikki tahliliy hisobot va grafikni soliştiruvçi lupa tasviri",
+      "altRu": "Два аналитических отчёта, графики и лупа сравнения"
+    },
+    {
+      "id": "img_eng_b2_m4_register",
+      "lessonId": "lesson_eng_b2_m4_register",
+      "kind": "image",
+      "language": "en",
+      "reviewStatus": "approved",
+      "svgFilename": "b2-m4-register-desk.svg",
+      "filename": "b2-m4-register-desk.png",
+      "canonicalSource": "/lesson-media/english/b2/b2-m4-register-desk.png",
+      "width": 800,
+      "height": 600,
+      "altUz": "Muhrlangan rasmiy maktub va mobil çat oynalari qiyosi",
+      "altRu": "Сравнение официального письма с печатью и чата"
+    }
+  ]
+}

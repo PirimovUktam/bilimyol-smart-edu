@@ -4,17 +4,53 @@ import '../../core/constants/adaptive_thresholds.dart';
 
 class RouteEngine {
   static String? _normalizedEnglishPlacementTier(String? rawTier) {
-    final normalized = rawTier?.trim().toUpperCase();
-    if (normalized == 'B1' ||
-        normalized == 'B2' ||
-        normalized == 'C1' ||
-        normalized == 'C2') {
-      return 'B1';
-    }
-    if (normalized == 'A2') return 'A2';
-    if (normalized == 'A1') return 'A1';
-    if (normalized == 'PRE-A1') return 'Pre-A1';
-    return null;
+    return switch (rawTier?.trim().toUpperCase()) {
+      'C2' => 'C2',
+      'C1' => 'C1',
+      'B2' => 'B2',
+      'B1' => 'B1',
+      'A2' => 'A2',
+      'A1' => 'A1',
+      'PRE-A1' => 'Pre-A1',
+      _ => null,
+    };
+  }
+
+  static Set<String> _englishPlacementUnlockedIds(String? rawTier) {
+    return switch (_normalizedEnglishPlacementTier(rawTier)) {
+      'C2' => const {
+        'node_eng_a2_m1_directions',
+        'node_eng_b1_m1_travel',
+        'node_eng_b2_m1_interview',
+        'node_eng_c1_m1_seminar',
+        'node_eng_c2_m1_negotiation',
+      },
+      'C1' => const {
+        'node_eng_a2_m1_directions',
+        'node_eng_b1_m1_travel',
+        'node_eng_b2_m1_interview',
+        'node_eng_c1_m1_seminar',
+      },
+      'B2' => const {
+        'node_eng_a2_m1_directions',
+        'node_eng_b1_m1_travel',
+        'node_eng_b2_m1_interview',
+      },
+      'B1' => const {'node_eng_a2_m1_directions', 'node_eng_b1_m1_travel'},
+      'A2' => const {'node_eng_a2_m1_directions'},
+      _ => const {},
+    };
+  }
+
+  static String? _englishPlacementEntryId(String? rawTier) {
+    return switch (_normalizedEnglishPlacementTier(rawTier)) {
+      'C2' => 'node_eng_c2_m1_negotiation',
+      'C1' => 'node_eng_c1_m1_seminar',
+      'B2' => 'node_eng_b2_m1_interview',
+      'B1' => 'node_eng_b1_m1_travel',
+      'A2' => 'node_eng_a2_m1_directions',
+      _ => null,
+    };
   }
 
   static Set<String> _turkishPlacementUnlockedIds(String? rawTier) {
@@ -59,9 +95,7 @@ class RouteEngine {
     required List<String> completedReinforcementIds,
     String? placementCefrTier,
   }) {
-    final effectivePlacementTier = _normalizedEnglishPlacementTier(
-      placementCefrTier,
-    );
+    final englishUnlocked = _englishPlacementUnlockedIds(placementCefrTier);
     if (baseNodes.any((node) => node.serverMastery)) {
       final next = baseNodes
           .where(
@@ -96,11 +130,7 @@ class RouteEngine {
       );
       final placementUnlocked =
           (courseId == 'course_eng_01' &&
-              ((effectivePlacementTier == 'A2' &&
-                      baseNode.id == 'node_eng_a2_m1_directions') ||
-                  (effectivePlacementTier == 'B1' &&
-                      (baseNode.id == 'node_eng_a2_m1_directions' ||
-                          baseNode.id == 'node_eng_b1_m1_travel')))) ||
+              englishUnlocked.contains(baseNode.id)) ||
           (courseId == 'course_turkish_01' &&
               _turkishPlacementUnlockedIds(placementCefrTier)
                   .contains(baseNode.id));
@@ -187,11 +217,7 @@ class RouteEngine {
 
     // Determine active node (respect placed English/Turkish entry when unlocked)
     final placedTargetId = courseId == 'course_eng_01'
-        ? (effectivePlacementTier == 'B1'
-              ? 'node_eng_b1_m1_travel'
-              : effectivePlacementTier == 'A2'
-              ? 'node_eng_a2_m1_directions'
-              : null)
+        ? _englishPlacementEntryId(placementCefrTier)
         : courseId == 'course_turkish_01'
         ? _turkishPlacementEntryId(placementCefrTier)
         : null;
@@ -235,15 +261,8 @@ class RouteEngine {
   }) {
     if (node.status == NodeStatus.locked) return false;
     if (node.serverMastery) return true;
-    final effectivePlacementTier = _normalizedEnglishPlacementTier(
-      placementCefrTier,
-    );
     if (node.courseId == 'course_eng_01' &&
-        ((effectivePlacementTier == 'A2' &&
-                node.id == 'node_eng_a2_m1_directions') ||
-            (effectivePlacementTier == 'B1' &&
-                (node.id == 'node_eng_a2_m1_directions' ||
-                    node.id == 'node_eng_b1_m1_travel')))) {
+        _englishPlacementUnlockedIds(placementCefrTier).contains(node.id)) {
       return true;
     }
     if (node.courseId == 'course_turkish_01' &&

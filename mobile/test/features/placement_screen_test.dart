@@ -84,7 +84,7 @@ void main() {
       await tester.pumpAndSettle();
 
       var sawListeningMedia = false;
-      for (var step = 1; step <= 8; step++) {
+      for (var step = 1; step <= 12; step++) {
         final state = container.read(placementStateNotifierProvider);
         final q = state.currentQuestion;
         expect(q, isNotNull);
@@ -108,13 +108,13 @@ void main() {
         await tester.pumpAndSettle();
 
         final nextBtn = find.text(
-          step == 8 ? 'Natijalarni Köriş' : 'Keyingi Savol',
+          step == 12 ? 'Natijalarni Köriş' : 'Keyingi Savol',
         );
         await tester.ensureVisible(nextBtn);
         await tester.tap(nextBtn);
         await tester.pumpAndSettle();
 
-        if (step == 8) {
+        if (step == 12) {
           await tester.tap(find.text('Topşiriş'));
           await tester.pumpAndSettle();
         } else {
@@ -128,9 +128,10 @@ void main() {
 
       expect(sawListeningMedia, isTrue);
       expect(find.text('Diagnostika yakunlandi'), findsOneWidget);
-      expect(find.text('0 / 8 javob töğri.'), findsOneWidget);
+      expect(find.text('0 / 12 javob töğri.'), findsOneWidget);
       expect(find.text('Pre-A1'), findsWidgets);
-      expect(find.textContaining('B2–C2'), findsWidgets);
+      expect(find.textContaining('A1–C2'), findsWidgets);
+      expect(find.textContaining('DEFERRED'), findsNothing);
 
       final profile = container.read(learnerStateNotifierProvider).value!;
       expect(profile.placementCefrByCourse['course_eng_01'], equals('Pre-A1'));

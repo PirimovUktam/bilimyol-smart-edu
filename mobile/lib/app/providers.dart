@@ -828,10 +828,14 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
     }
     if (!isCurrent()) return;
     final targetSkills = allQuestions.map((q) => q.skillId).toSet().toList();
+    final perSkill = AdaptiveQuestionSelector.placementQuestionsPerSkill(
+      courseId,
+    );
     final total = targetSkills.fold<int>(
       0,
       (sum, skill) =>
-          sum + allQuestions.where((q) => q.skillId == skill).take(2).length,
+          sum +
+          allQuestions.where((q) => q.skillId == skill).take(perSkill).length,
     );
 
     final firstQ =
@@ -839,7 +843,7 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
           allQuestions,
           targetSkills,
           [],
-          2,
+          perSkill,
         ) ??
         (allQuestions.isNotEmpty ? allQuestions.first : null);
 
@@ -1070,7 +1074,7 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
       state.allQuestions,
       targetSkills,
       updatedHistory,
-      2,
+      AdaptiveQuestionSelector.placementQuestionsPerSkill(courseId),
     );
 
     final isDone =

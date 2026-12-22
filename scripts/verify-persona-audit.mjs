@@ -71,18 +71,35 @@ check('Russian translation coverage (verify-ru-coverage.mjs)', () => {
   return 'Math 79, Physics 51+24, CL 62+22 verified';
 });
 
-// 3. English canonical counts (33/31/12) + DB migration sync
-check('English curriculum counts (33/31/12) & SQL migration', () => {
+// 3. English canonical counts (53/51/24) + DB migration sync
+check('English curriculum counts (53/51/24) & SQL migration', () => {
   const a1 = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/english/a1-curriculum.json'), 'utf8'));
   const a2 = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/english/a2-curriculum.json'), 'utf8'));
   const b1 = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/english/b1-curriculum.json'), 'utf8'));
+  const b2 = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/english/b2-curriculum.json'), 'utf8'));
+  const c1 = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/english/c1-curriculum.json'), 'utf8'));
+  const c2 = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/english/c2-curriculum.json'), 'utf8'));
   const pl = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/english/placement-questions.json'), 'utf8'));
-  const lessons = [...a1.lessons, ...a2.lessons, ...b1.lessons];
-  const nodes = [...a1.roadmapNodes, ...a2.roadmapNodes, ...b1.roadmapNodes];
+  const lessons = [
+    ...a1.lessons,
+    ...a2.lessons,
+    ...b1.lessons,
+    ...b2.lessons,
+    ...c1.lessons,
+    ...c2.lessons,
+  ];
+  const nodes = [
+    ...a1.roadmapNodes,
+    ...a2.roadmapNodes,
+    ...b1.roadmapNodes,
+    ...b2.roadmapNodes,
+    ...c1.roadmapNodes,
+    ...c2.roadmapNodes,
+  ];
   const pqs = Array.isArray(pl) ? pl : pl.questions;
-  assert(lessons.length === 33, `Expected 33 English lessons, got ${lessons.length}`);
-  assert(nodes.length === 31, `Expected 31 English roadmap nodes, got ${nodes.length}`);
-  assert(pqs.length === 12, `Expected 12 English placement questions, got ${pqs.length}`);
+  assert(lessons.length === 53, `Expected 53 English lessons, got ${lessons.length}`);
+  assert(nodes.length === 51, `Expected 51 English roadmap nodes, got ${nodes.length}`);
+  assert(pqs.length === 24, `Expected 24 English placement questions, got ${pqs.length}`);
 
   const migDir = path.join(ROOT, 'supabase/migrations');
   const engMigs = fs
@@ -97,7 +114,7 @@ check('English curriculum counts (33/31/12) & SQL migration', () => {
   for (const q of pqs) {
     assert(engMigs.includes(`'${q.id}'`), `English migration missing placement ${q.id}`);
   }
-  return '33 lessons, 31 nodes, 12 placement synced in SQL';
+  return '53 lessons, 51 nodes, 24 placement synced in SQL';
 });
 
 // 4. Computer Literacy placement >= 11 (22 items) across content, Web, Flutter, SQL

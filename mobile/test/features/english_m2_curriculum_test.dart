@@ -59,7 +59,7 @@ void main() {
 
       final engCourse = seedCourses.firstWhere((c) => c.id == 'course_eng_01');
       expect(engCourse.lessons.first, 'lesson_eng_listening_01');
-      expect(engCourse.lessons.length, 33);
+      expect(engCourse.lessons.length, 53);
       for (final a1Id in a1LessonsData.keys) {
         expect(engCourse.lessons, contains(a1Id));
       }

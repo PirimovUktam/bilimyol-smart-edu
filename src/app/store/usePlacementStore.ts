@@ -5,7 +5,11 @@ import { supabaseCourseRepository } from '@/data/repositories/SupabaseCourseRepo
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { SubmitPlacementTestUseCase } from '@/domain/usecases/SubmitPlacementTestUseCase';
-import { AdaptiveQuestionSelector, AnswerHistoryItem } from '@/domain/personalization/AdaptiveQuestionSelector';
+import {
+  AdaptiveQuestionSelector,
+  AnswerHistoryItem,
+  getPlacementQuestionsPerSkill,
+} from '@/domain/personalization/AdaptiveQuestionSelector';
 import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
 import {
   computeEnglishPlacementCefr,
@@ -63,14 +67,17 @@ function inferLegacyEnglishPlacementQuestion(sub: QuestionAnswerSubmission & {
       : id.includes('listen') ? 'skill_eng_listening'
       : id.includes('read') ? 'skill_eng_reading'
       : 'skill_eng_vocab');
-  const inferredDifficulty: Question['difficulty'] = sub.difficulty
-    ?? (id.includes('_b1') || id.includes('hard') || id.includes('scarce') || id.includes('past_condition') || id.includes('inference') || id.includes('change')
-      ? 'hard'
-      : id.includes('_a2') || id.includes('medium') || id.includes('place')
-      ? 'medium'
-      : 'easy');
   const inferredCefr: Question['cefrLevel'] = sub.cefrLevel
-    ?? (inferredDifficulty === 'hard' ? 'B1' : inferredDifficulty === 'medium' ? 'A2' : 'A1');
+    ?? (id.includes('_c2') ? 'C2'
+      : id.includes('_c1') ? 'C1'
+      : id.includes('_b2') ? 'B2'
+      : id.includes('_b1') || id.includes('hard') || id.includes('scarce') || id.includes('past_condition') || id.includes('inference') || id.includes('change')
+      ? 'B1'
+      : id.includes('_a2') || id.includes('medium') || id.includes('place')
+      ? 'A2'
+      : 'A1');
+  const inferredDifficulty: Question['difficulty'] = sub.difficulty
+    ?? (inferredCefr === 'A1' ? 'easy' : inferredCefr === 'A2' ? 'medium' : 'hard');
   return {
     id: sub.questionId,
     courseId: 'course_eng_01',
@@ -226,12 +233,13 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
       const allQuestions = await supabaseCourseRepository.getPlacementQuestions(courseId);
       if (!isCurrent()) return;
       const targetSkills = getTargetSkillsForCourse(allQuestions);
-      const totalQuestionsToAsk = getPlacementQuestionCount(allQuestions, targetSkills);
+      const perSkill = getPlacementQuestionsPerSkill(courseId);
+      const totalQuestionsToAsk = getPlacementQuestionCount(allQuestions, targetSkills, perSkill);
       const firstQ = AdaptiveQuestionSelector.getNextQuestion(
         allQuestions,
         targetSkills,
         [],
-        QUESTIONS_PER_SKILL
+        perSkill
       );
       if (!isCurrent()) return;
 
@@ -365,7 +373,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
       allQuestions,
       targetSkills,
       updatedHistory,
-      2
+      getPlacementQuestionsPerSkill(currentQuestion.courseId)
     );
 
     const isDone = !nextQ || questionNumber >= totalQuestionsToAsk;

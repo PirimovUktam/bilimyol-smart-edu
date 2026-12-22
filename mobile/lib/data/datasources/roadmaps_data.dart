@@ -2,6 +2,9 @@ import 'logic_curriculum.dart';
 import 'english/a1_roadmap_data.dart';
 import 'english/a2_roadmap_data.dart';
 import 'english/b1_roadmap_data.dart';
+import 'english/b2_roadmap_data.dart';
+import 'english/c1_roadmap_data.dart';
+import 'english/c2_roadmap_data.dart';
 import '../../domain/entities/learning_path_node.dart';
 
 const Map<String, List<LearningPathNode>> seedRoadmapNodes = {
@@ -68,7 +71,14 @@ const Map<String, List<LearningPathNode>> seedRoadmapNodes = {
     ),
   ],
 
-  'course_eng_01': [...a1RoadmapNodes, ...a2RoadmapNodes, ...b1RoadmapNodes],
+  'course_eng_01': [
+    ...a1RoadmapNodes,
+    ...a2RoadmapNodes,
+    ...b1RoadmapNodes,
+    ...b2RoadmapNodes,
+    ...c1RoadmapNodes,
+    ...c2RoadmapNodes,
+  ],
 
   'course_logic': logicRoadmap,
 };

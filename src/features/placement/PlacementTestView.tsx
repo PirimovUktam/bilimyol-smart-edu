@@ -92,9 +92,6 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
                 <Badge variant="indigo" size="sm">
                   {t('assessment.cefrResultBadge', { level: result.placementCefr })}
                 </Badge>
-                <Badge variant="amber" size="sm">
-                  {t('path.deferredStageBadge')}
-                </Badge>
               </div>
               <p className="text-xs font-semibold text-ink">{t('assessment.cefrB2DeferredNote')}</p>
               <p className="flex items-start gap-1.5 text-xs text-slatefine">

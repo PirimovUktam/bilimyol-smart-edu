@@ -4,6 +4,9 @@ import '../../domain/entities/lesson.dart';
 import 'english/a1_lessons_data.dart';
 import 'english/a2_lessons_data.dart';
 import 'english/b1_lessons_data.dart';
+import 'english/b2_lessons_data.dart';
+import 'english/c1_lessons_data.dart';
+import 'english/c2_lessons_data.dart';
 import '../../domain/entities/question.dart';
 import 'starter_lessons_data.dart';
 
@@ -391,6 +394,15 @@ final Map<String, Lesson> seedLessons = {
     (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
   ),
   ...b1LessonsData.map(
+    (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
+  ),
+  ...b2LessonsData.map(
+    (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
+  ),
+  ...c1LessonsData.map(
+    (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
+  ),
+  ...c2LessonsData.map(
     (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
   ),
 
