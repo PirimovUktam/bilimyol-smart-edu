@@ -377,6 +377,36 @@ class LessonStep {
     this.turkishVocabBank,
   });
 
+  LessonStep copyWithQuestion(Question nextQuestion) {
+    return LessonStep(
+      id: id,
+      stepNumber: stepNumber,
+      type: type,
+      title: title,
+      titleRu: titleRu,
+      subtitle: subtitle,
+      subtitleRu: subtitleRu,
+      content: content,
+      contentRu: contentRu,
+      highlightNotes: highlightNotes,
+      highlightNotesRu: highlightNotesRu,
+      masteryCheckpoint: masteryCheckpoint,
+      formulaData: formulaData,
+      visualModelData: visualModelData,
+      media: media,
+      flashcards: flashcards,
+      interactiveQuestion: nextQuestion,
+      computerVisual: computerVisual,
+      computerActivity: computerActivity,
+      physicsVisual: physicsVisual,
+      physicsLab: physicsLab,
+      turkishCarousel: turkishCarousel,
+      turkishGrammarLab: turkishGrammarLab,
+      turkishSpeaking: turkishSpeaking,
+      turkishVocabBank: turkishVocabBank,
+    );
+  }
+
   String localizedTitle(String uiLocale) {
     if (uiLocale == 'ru') {
       final ru = titleRu?.trim();
@@ -516,6 +546,36 @@ class Lesson {
     this.alternateExercise,
     this.requiresMastery = false,
   });
+
+  Lesson copyWithSteps(List<LessonStep> nextSteps) {
+    return Lesson(
+      id: id,
+      courseId: courseId,
+      skillId: skillId,
+      skillDomain: skillDomain,
+      communicativeFocus: communicativeFocus,
+      cefrLevel: cefrLevel,
+      moduleId: moduleId,
+      unitId: unitId,
+      canDoObjective: canDoObjective,
+      canDoObjectiveRu: canDoObjectiveRu,
+      prerequisites: prerequisites,
+      title: title,
+      titleRu: titleRu,
+      estimatedMinutes: estimatedMinutes,
+      summary: summary,
+      summaryRu: summaryRu,
+      officialCefrDisclaimerUz: officialCefrDisclaimerUz,
+      officialCefrDisclaimerRu: officialCefrDisclaimerRu,
+      translationSource: translationSource,
+      turkishEditorial: turkishEditorial,
+      isTysMockExam: isTysMockExam,
+      steps: nextSteps,
+      reinforcementExercise: reinforcementExercise,
+      alternateExercise: alternateExercise,
+      requiresMastery: requiresMastery,
+    );
+  }
 
   String localizedTitle(String uiLocale) {
     if (uiLocale == 'ru') {

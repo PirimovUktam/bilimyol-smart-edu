@@ -8,12 +8,82 @@ import 'package:bilimyol_mobile/app/providers.dart';
 import 'package:bilimyol_mobile/core/audio/lesson_audio_controller.dart';
 import 'package:bilimyol_mobile/data/datasources/english/a1_lessons_data.dart';
 import 'package:bilimyol_mobile/data/datasources/english/a2_lessons_data.dart';
+import 'package:bilimyol_mobile/data/repositories/in_memory_learner_repository.dart';
 import 'package:bilimyol_mobile/domain/entities/learner_profile.dart';
+import 'package:bilimyol_mobile/domain/entities/question.dart';
 import 'package:bilimyol_mobile/domain/entities/skill_score.dart';
+import 'package:bilimyol_mobile/domain/repositories/i_learner_repository.dart';
 import 'package:bilimyol_mobile/features/lesson/flashcard_deck_widget.dart';
 import 'package:bilimyol_mobile/features/lesson/interactive_lesson_screen.dart';
 import 'package:bilimyol_mobile/features/reinforcement/reinforcement_sheet.dart';
 import 'package:bilimyol_mobile/features/roadmap/roadmap_screen.dart';
+
+class _RemedialVariantLearnerRepo extends InMemoryLearnerRepository {
+  static const _variantId = 'q_remedial_test_v2';
+
+  @override
+  Future<RequestQuestionVariantResult> requestQuestionVariant({
+    required String lessonId,
+    required String baseQuestionId,
+    required String requestKey,
+    String? courseId,
+    String? skillId,
+  }) async {
+    return RequestQuestionVariantResult(
+      status: RequestQuestionVariantStatus.issued,
+      question: Question(
+        id: _variantId,
+        courseId: courseId ?? 'course_eng_01',
+        skillId: skillId ?? 'skill_eng_vocab',
+        text: 'Choose the right greeting for morning:',
+        textRu: 'Выберите правильное приветствие для утра:',
+        options: const ['Good morning', 'Good night', 'Goodbye', 'See you'],
+        correctIndex: -1,
+        difficulty: QuestionDifficulty.easy,
+        explanation: '',
+      ),
+      variant: VariantIssueMeta(
+        issueId: 'iss_rem_v2',
+        baseQuestionId: baseQuestionId,
+        variantQuestionId: _variantId,
+        kind: 'pool',
+        attemptNo: 1,
+      ),
+    );
+  }
+
+  @override
+  Future<AnswerAttemptRecord> recordAnswerAttempt({
+    required String courseId,
+    required String skillId,
+    required String lessonId,
+    required String questionId,
+    required int selectedIndex,
+    required String selectedAnswer,
+    required bool isCorrect,
+  }) {
+    if (questionId == _variantId) {
+      return super.recordAnswerAttempt(
+        courseId: courseId,
+        skillId: skillId,
+        lessonId: lessonId,
+        questionId: questionId,
+        selectedIndex: selectedIndex,
+        selectedAnswer: selectedAnswer,
+        isCorrect: selectedIndex == 0,
+      );
+    }
+    return super.recordAnswerAttempt(
+      courseId: courseId,
+      skillId: skillId,
+      lessonId: lessonId,
+      questionId: questionId,
+      selectedIndex: selectedIndex,
+      selectedAnswer: selectedAnswer,
+      isCorrect: isCorrect,
+    );
+  }
+}
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -57,6 +127,9 @@ void main() {
       SharedPreferences.setMockInitialValues({});
       final container = ProviderContainer(
         overrides: [
+          learnerRepositoryProvider.overrideWithValue(
+            _RemedialVariantLearnerRepo(),
+          ),
           lessonAudioControllerFactoryProvider.overrideWithValue(
             () => FakeLessonAudioController(),
           ),
@@ -92,9 +165,7 @@ void main() {
           .steps[container.read(lessonSessionNotifierProvider).currentStepIndex]
           .interactiveQuestion!;
       final wrongIdx1 = (q.correctIndex + 1) % q.options.length;
-      final wrongIdx2 = (q.correctIndex + 2) % q.options.length;
       final wrongOption1 = find.text(q.options[wrongIdx1]);
-      final wrongOption2 = find.text(q.options[wrongIdx2]);
 
       // 1st wrong answer -> no repeated mistake banner yet
       await tester.ensureVisible(wrongOption1);
@@ -104,7 +175,13 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text('Takroriy xato aniqlandi'), findsNothing);
 
-      // 2nd consecutive wrong answer -> remedial banner appears
+      // Request new variant, then submit wrong option on new variant -> remedial banner appears
+      final retryBtn = find.byKey(const Key('retry_new_variant_btn'));
+      await tester.ensureVisible(retryBtn);
+      await tester.tap(retryBtn);
+      await tester.pumpAndSettle();
+
+      final wrongOption2 = find.text('Good night');
       await tester.ensureVisible(wrongOption2);
       await tester.tap(wrongOption2);
       await tester.pumpAndSettle();
@@ -129,6 +206,9 @@ void main() {
       SharedPreferences.setMockInitialValues({});
       final container = ProviderContainer(
         overrides: [
+          learnerRepositoryProvider.overrideWithValue(
+            _RemedialVariantLearnerRepo(),
+          ),
           lessonAudioControllerFactoryProvider.overrideWithValue(
             () => FakeLessonAudioController(),
           ),
@@ -164,19 +244,24 @@ void main() {
           .steps[container.read(lessonSessionNotifierProvider).currentStepIndex]
           .interactiveQuestion!;
       final wrongIdx1 = (q.correctIndex + 1) % q.options.length;
-      final wrongIdx2 = (q.correctIndex + 2) % q.options.length;
-      final wrongOptions = [
-        find.text(q.options[wrongIdx1]),
-        find.text(q.options[wrongIdx2]),
-      ];
+      final wrongOption1 = find.text(q.options[wrongIdx1]);
+      await tester.ensureVisible(wrongOption1);
+      await tester.tap(wrongOption1);
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Проверить'));
+      await tester.pumpAndSettle();
 
-      for (var attempt = 0; attempt < 2; attempt++) {
-        await tester.ensureVisible(wrongOptions[attempt]);
-        await tester.tap(wrongOptions[attempt]);
-        await tester.pumpAndSettle();
-        await tester.tap(find.text('Проверить'));
-        await tester.pumpAndSettle();
-      }
+      final retryBtn = find.byKey(const Key('retry_new_variant_btn'));
+      await tester.ensureVisible(retryBtn);
+      await tester.tap(retryBtn);
+      await tester.pumpAndSettle();
+
+      final wrongOption2 = find.text('Good night');
+      await tester.ensureVisible(wrongOption2);
+      await tester.tap(wrongOption2);
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Проверить'));
+      await tester.pumpAndSettle();
 
       expect(find.text('Повторная ошибка'), findsOneWidget);
       expect(find.text('Дополнительное упражнение'), findsOneWidget);

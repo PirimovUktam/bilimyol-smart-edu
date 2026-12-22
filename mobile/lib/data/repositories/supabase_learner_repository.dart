@@ -1005,6 +1005,312 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     await _fallbackRepo.resetAll();
   }
 
+  static Question _sanitizeVariantQuestion(
+    Map<String, dynamic> raw, {
+    required String fallbackCourseId,
+    required String fallbackSkillId,
+  }) {
+    final courseId =
+        (raw['courseId'] ?? raw['course_id'])?.toString().trim() ??
+        fallbackCourseId;
+    final skillId =
+        (raw['skillId'] ?? raw['skill_id'])?.toString().trim() ??
+        fallbackSkillId;
+    final rawMode = (raw['questionType'] ?? raw['question_type'] ?? raw['mode'])
+        ?.toString()
+        .replaceAll('_', '')
+        .toLowerCase();
+    final mode = switch (rawMode) {
+      'textinput' => QuestionMode.textInput,
+      'fillblank' => QuestionMode.fillBlank,
+      'wordmatch' => QuestionMode.wordMatch,
+      'sentenceorder' => QuestionMode.sentenceOrder,
+      'errorcorrection' => QuestionMode.errorCorrection,
+      'conversationcompletion' => QuestionMode.conversationCompletion,
+      'speakingprompt' => QuestionMode.speakingPrompt,
+      'writingprompt' => QuestionMode.writingPrompt,
+      _ => QuestionMode.multipleChoice,
+    };
+    final rawDiff = raw['difficulty']?.toString().trim().toLowerCase();
+    final difficulty = switch (rawDiff) {
+      'easy' || 'oson' => QuestionDifficulty.easy,
+      'hard' || 'qiyin' => QuestionDifficulty.hard,
+      _ => QuestionDifficulty.medium,
+    };
+    final optionsRaw = raw['options'];
+    final options = optionsRaw is List
+        ? optionsRaw
+              .map((e) => updatedCourseText(e.toString(), courseId))
+              .toList(growable: false)
+        : const <String>[];
+    final matchPairsRaw = raw['matchPairs'] ?? raw['match_pairs'];
+    final matchPairs = matchPairsRaw is List
+        ? matchPairsRaw
+              .whereType<Map>()
+              .map((m) => WordMatchPair.fromJson(Map<String, dynamic>.from(m)))
+              .where(
+                (p) => p.id.isNotEmpty && p.left.isNotEmpty && p.right.isNotEmpty,
+              )
+              .toList(growable: false)
+        : const <WordMatchPair>[];
+    final orderedRaw = raw['orderedTokens'] ?? raw['ordered_tokens'];
+    final orderedTokens = orderedRaw is List
+        ? orderedRaw.map((e) => e.toString()).toList(growable: false)
+        : const <String>[];
+    final dialogueRaw = raw['dialogueContext'] ?? raw['dialogue_context'];
+    final dialogueContext = dialogueRaw is List
+        ? dialogueRaw.map((e) => e.toString()).toList(growable: false)
+        : const <String>[];
+
+    return Question(
+      id: raw['id']?.toString() ?? '',
+      courseId: courseId,
+      skillId: skillId,
+      skillDomain:
+          raw['skillDomain'] as String? ?? raw['skill_domain'] as String?,
+      cefrLevel: raw['cefrLevel'] as String? ?? raw['cefr_level'] as String?,
+      physicsTier:
+          raw['physicsTier'] as String? ?? raw['physics_tier'] as String?,
+      topic: raw['topic'] as String?,
+      evaluationMode: 'deterministic',
+      text: updatedCourseText(raw['text']?.toString() ?? '', courseId),
+      textRu: raw['textRu'] as String? ?? raw['text_ru'] as String?,
+      contextSnippet:
+          raw['contextSnippet'] as String? ?? raw['context_snippet'] as String?,
+      mode: mode,
+      options: options,
+      // Strict client sanitization: never keep answer keys before submission.
+      correctIndex: -1,
+      acceptedAnswers: const <String>[],
+      blankTemplate:
+          raw['blankTemplate'] as String? ?? raw['blank_template'] as String?,
+      sentenceWithError:
+          raw['sentenceWithError'] as String? ??
+          raw['sentence_with_error'] as String?,
+      dialogueContext: dialogueContext,
+      matchPairs: matchPairs,
+      orderedTokens: orderedTokens,
+      mistakeFeedbackByOption: const <String, LocalizedFeedback>{},
+      difficulty: difficulty,
+      explanation: '',
+      explanationRu: null,
+      wrongFeedback:
+          raw['wrongFeedback'] as String? ?? raw['wrong_feedback'] as String?,
+      wrongFeedbackRu:
+          raw['wrongFeedbackRu'] as String? ??
+          raw['wrong_feedback_ru'] as String?,
+      formulaLatex:
+          raw['formulaLatex'] as String? ?? raw['formula_latex'] as String?,
+      isPlacement: false,
+    );
+  }
+
+  static RequestQuestionVariantResult _parseIssuedVariantPayload(
+    Map<String, dynamic> raw, {
+    String? fallbackCourseId,
+    String? fallbackSkillId,
+  }) {
+    final rawQ = raw['question'];
+    final rawVar = raw['variant'];
+    if (rawQ is! Map || rawVar is! Map) {
+      return const RequestQuestionVariantResult(
+        status: RequestQuestionVariantStatus.exhausted,
+      );
+    }
+    final qMap = Map<String, dynamic>.from(rawQ);
+    final varMap = Map<String, dynamic>.from(rawVar);
+    final baseId = varMap['baseQuestionId']?.toString() ?? '';
+    final qId = qMap['id']?.toString() ?? '';
+    if (baseId.isEmpty || qId.isEmpty) {
+      return const RequestQuestionVariantResult(
+        status: RequestQuestionVariantStatus.exhausted,
+      );
+    }
+    final question = _sanitizeVariantQuestion(
+      qMap,
+      fallbackCourseId: fallbackCourseId ?? '',
+      fallbackSkillId: fallbackSkillId ?? '',
+    );
+    final rawKind = varMap['kind']?.toString();
+    final kind =
+        (rawKind == 'parametric' || rawKind == 'pool' || rawKind == 'ai')
+        ? rawKind!
+        : 'pool';
+    final meta = VariantIssueMeta(
+      issueId: varMap['issueId']?.toString() ?? '',
+      baseQuestionId: baseId,
+      variantQuestionId: varMap['variantQuestionId']?.toString() ?? question.id,
+      kind: kind,
+      templateId: varMap['templateId'] is String
+          ? varMap['templateId'] as String
+          : null,
+      attemptNo: (varMap['attemptNo'] as num?)?.toInt() ?? 1,
+    );
+    return RequestQuestionVariantResult(
+      status: RequestQuestionVariantStatus.issued,
+      question: question,
+      variant: meta,
+      replayed: raw['replayed'] == true,
+      reused: raw['reused'] == true,
+    );
+  }
+
+  @override
+  Future<RequestQuestionVariantResult> requestQuestionVariant({
+    required String lessonId,
+    required String baseQuestionId,
+    required String requestKey,
+    String? courseId,
+    String? skillId,
+  }) async {
+    if (!SupabaseConfig.hasRemoteConfiguration) {
+      return _fallbackRepo.requestQuestionVariant(
+        lessonId: lessonId,
+        baseQuestionId: baseQuestionId,
+        requestKey: requestKey,
+        courseId: courseId,
+        skillId: skillId,
+      );
+    }
+
+    final client = Supabase.instance.client;
+    if (client.auth.currentUser == null) {
+      throw Exception('Autentifikatsiyadan ötilmagan.');
+    }
+
+    final raw = await client.rpc(
+      'issue_question_variant',
+      params: {
+        'p_lesson_id': lessonId,
+        'p_question_id': baseQuestionId,
+        'p_request_key': requestKey,
+      },
+    );
+    if (raw is! Map) {
+      return const RequestQuestionVariantResult(
+        status: RequestQuestionVariantStatus.exhausted,
+      );
+    }
+    final payload = Map<String, dynamic>.from(raw);
+    final status = payload['status']?.toString();
+    if (status == 'not_needed') {
+      return const RequestQuestionVariantResult(
+        status: RequestQuestionVariantStatus.notNeeded,
+      );
+    }
+    if (status == 'issued') {
+      return _parseIssuedVariantPayload(
+        payload,
+        fallbackCourseId: courseId,
+        fallbackSkillId: skillId,
+      );
+    }
+    if (status == 'needs_generation') {
+      try {
+        final resolvedBaseId =
+            payload['baseQuestionId']?.toString() ?? baseQuestionId;
+        final resolvedCourseId =
+            payload['courseId']?.toString() ?? courseId ?? '';
+        final resolvedSkillId =
+            payload['skillId']?.toString() ?? skillId ?? '';
+        final edgeResp = await client.functions.invoke(
+          'yolchi-tutor',
+          body: {
+            'action': 'generate_question_variant',
+            'lessonId': lessonId,
+            'questionId': resolvedBaseId,
+            'requestKey': requestKey,
+            'courseId': resolvedCourseId,
+            'skillId': resolvedSkillId,
+          },
+        );
+        final edgeData = edgeResp.data;
+        if (edgeData is Map) {
+          final edgeMap = Map<String, dynamic>.from(edgeData);
+          if (edgeMap['status']?.toString() == 'issued') {
+            return _parseIssuedVariantPayload(
+              edgeMap,
+              fallbackCourseId: resolvedCourseId,
+              fallbackSkillId: resolvedSkillId,
+            );
+          }
+        }
+      } catch (_) {
+        // AI generation failure degrades safely to exhausted — never returns base.
+      }
+      return const RequestQuestionVariantResult(
+        status: RequestQuestionVariantStatus.exhausted,
+      );
+    }
+    return const RequestQuestionVariantResult(
+      status: RequestQuestionVariantStatus.exhausted,
+    );
+  }
+
+  @override
+  Future<List<LessonQuestionVariantState>> getLessonVariantState(
+    String lessonId,
+  ) async {
+    if (!SupabaseConfig.hasRemoteConfiguration) {
+      return _fallbackRepo.getLessonVariantState(lessonId);
+    }
+    try {
+      final client = Supabase.instance.client;
+      if (client.auth.currentUser == null) {
+        return const <LessonQuestionVariantState>[];
+      }
+      final raw = await client.rpc(
+        'get_lesson_variant_state',
+        params: {'p_lesson_id': lessonId},
+      );
+      if (raw is! List) return const <LessonQuestionVariantState>[];
+      final states = <LessonQuestionVariantState>[];
+      for (final item in raw) {
+        if (item is! Map) continue;
+        final row = Map<String, dynamic>.from(item);
+        final baseId = row['baseQuestionId']?.toString() ?? '';
+        final st = row['state']?.toString();
+        if (baseId.isEmpty) continue;
+        if (st == 'active_variant' && row['activeVariant'] is Map) {
+          final parsed = _parseIssuedVariantPayload(
+            Map<String, dynamic>.from(row['activeVariant'] as Map),
+          );
+          if (parsed.status == RequestQuestionVariantStatus.issued &&
+              parsed.question != null &&
+              parsed.variant != null) {
+            states.add(
+              LessonQuestionVariantState(
+                baseQuestionId: baseId,
+                state: LessonVariantStateKind.activeVariant,
+                activeVariantQuestion: parsed.question,
+                activeVariantMeta: parsed.variant,
+              ),
+            );
+            continue;
+          }
+        }
+        if (st == 'needs_variant') {
+          states.add(
+            LessonQuestionVariantState(
+              baseQuestionId: baseId,
+              state: LessonVariantStateKind.needsVariant,
+            ),
+          );
+        } else if (st == 'mastered') {
+          states.add(
+            LessonQuestionVariantState(
+              baseQuestionId: baseId,
+              state: LessonVariantStateKind.mastered,
+            ),
+          );
+        }
+      }
+      return states;
+    } catch (_) {
+      return const <LessonQuestionVariantState>[];
+    }
+  }
+
   static OnboardingGoal _parseGoal(Object? raw) {
     final value = raw?.toString().trim().toLowerCase();
     switch (value) {

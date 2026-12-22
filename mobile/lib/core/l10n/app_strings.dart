@@ -400,6 +400,32 @@ class AppStrings {
   String get yolchiAnalysisBtn => _t('Yölçi AI tahlili', 'Разбор Yölçi AI');
   String get reinforceTopicBtn =>
       _t('Mavzuni mustahkamlaş', 'Закрепить тему');
+  String get retryWithNewVariant => _t(
+    'Yangi misol bilan qayta urinish',
+    'Попробовать с новым заданием',
+  );
+  String get preparingVariant => _t(
+    'Yangi topshiriq tayyorlanmoqda…',
+    'Подготавливаем новое задание…',
+  );
+  String get yolchiNextExampleHint => _t(
+    'Endi shu qoidani boshqa misolda sinab ko‘ramiz.',
+    'Теперь проверим это правило на другом примере.',
+  );
+  String get variantExhaustedNotice => _t(
+    'Bu mavzu bo‘yicha yangi topshiriq tayyorlanmoqda. Yo‘lchi tushuntirishini ko‘rib chiqing va birozdan so‘ng qayta urinib ko‘ring.',
+    'По этой теме готовится новое задание. Изучите объяснение Yölçi и повторите попытку чуть позже.',
+  );
+  String get recheckVariant => _t('Qayta tekshirish', 'Проверить снова');
+  String get getNewVariant => _t('Yangi variant olish', 'Получить новый вариант');
+  String get needsVariantDescription => _t(
+    'Oldingi savolda xato qayd etilgan. Davom etish uchun yangi topshiriq variantini oling.',
+    'В предыдущем задании была ошибка. Получите новый вариант задания, чтобы продолжить.',
+  );
+  String get variantError => _t(
+    'Yangi topshiriqni yuklab bo‘lmadi. Qayta urinib ko‘ring.',
+    'Не удалось загрузить новое задание. Повторите попытку.',
+  );
   String get interactiveGraphTitle => _t(
     'Interaktiv Grafik: f(x) = 2x + 3',
     'Интерактивный график: f(x) = 2x + 3',

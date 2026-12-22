@@ -95,6 +95,15 @@ interface AskTutorRequest {
   history?: { sender: "user" | "ai"; text: string }[];
 }
 
+interface GenerateQuestionVariantRequest {
+  action: "generate_question_variant";
+  courseId: string;
+  skillId: string;
+  lessonId: string;
+  questionId: string;
+  requestKey: string;
+}
+
 class TutorHttpError extends Error {
   constructor(readonly status: number, message: string) {
     super(message);
@@ -196,7 +205,7 @@ serve(async (req: Request) => {
     const payload = await readPayload(req);
     const action = payload.action ?? "diagnose_mistake";
     if (typeof action !== "string" || ![
-      "generate_lesson", "generate_question", "generate_reinforcement", "askTutor", "diagnose_mistake",
+      "generate_lesson", "generate_question", "generate_reinforcement", "generate_question_variant", "askTutor", "diagnose_mistake",
     ].includes(action)) {
       throw new TutorHttpError(400, "Yölçi AI harakati noma’lum.");
     }
@@ -204,6 +213,9 @@ serve(async (req: Request) => {
       if (payload[field] != null && !isId(payload[field])) {
         throw new TutorHttpError(400, "Fan, mavzu yoki savol identifikatori notöğri.");
       }
+    }
+    if (payload.requestKey != null && !isId(payload.requestKey)) {
+      throw new TutorHttpError(400, "So‘rov kaliti noto‘g‘ri.");
     }
     if (action === "askTutor") {
       if (!isText(payload.message)) {
@@ -223,7 +235,15 @@ serve(async (req: Request) => {
     if (action === "diagnose_mistake" && !isId(payload.questionId)) {
       throw new TutorHttpError(400, "Savol identifikatori kerak.");
     }
-    if (isMathDraftGeneration(payload.courseId, action)) {
+    if (action === "generate_question_variant") {
+      if (!isId(payload.lessonId) || !isId(payload.questionId) || typeof payload.requestKey !== "string" || !/^[A-Za-z0-9_-]{1,80}$/.test(payload.requestKey)) {
+        throw new TutorHttpError(400, "Variant yaratish uchun lessonId, questionId va requestKey talab qilinadi.");
+      }
+      if (isMathDraftGeneration(payload.courseId, action)) {
+        logAudit({ requestId, userId: user.id, action, latency: Date.now() - startTime, status: 200 });
+        return json({ status: "unavailable" });
+      }
+    } else if (isMathDraftGeneration(payload.courseId, action)) {
       throw new TutorHttpError(422, "Matematika maşqlarini ta’lim yölidan oçing. Yölçi AI şu darsdagi tuşunçani tuşuntira oladi.");
     }
 
@@ -242,6 +262,20 @@ serve(async (req: Request) => {
     let result: unknown;
     if (action === "askTutor") {
       result = await handleAskTutor(payload as unknown as AskTutorRequest, learner, user.id, geminiApiKey);
+    } else if (action === "generate_question_variant") {
+      result = await handleGenerateQuestionVariant(
+        {
+          action: "generate_question_variant",
+          courseId: payload.courseId as string,
+          skillId: payload.skillId as string,
+          lessonId: payload.lessonId as string,
+          questionId: payload.questionId as string,
+          requestKey: payload.requestKey as string,
+        },
+        user.id,
+        service,
+        geminiApiKey,
+      );
     } else if (action === "diagnose_mistake") {
       const { data: context, error } = await service.rpc("tutor_mistake_context", {
         p_user_id: user.id,
@@ -1937,6 +1971,191 @@ function getDeterministicQuestionFallback(courseId: string, skillId: string, dif
         formulaLatex: null,
         options: ["Tuşundim", "Qayta köriş kerak", "Savollarim bor", "Yana maşq qilaman"],
       };
+  }
+}
+
+// ==========================================
+// ACTION: GENERATE QUESTION VARIANT (TIER 3 AI WITH BLIND CROSS-CHECK)
+// ==========================================
+function parseAiJsonObject(raw: string): Record<string, unknown> | null {
+  for (const candidate of [raw, sanitizeJsonStringLiterals(raw)]) {
+    try {
+      const parsed = JSON.parse(candidate);
+      if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+        return parsed as Record<string, unknown>;
+      }
+    } catch {
+      // Try next strategy
+    }
+  }
+  const match = raw.match(/\{[\s\S]*\}/);
+  if (match) {
+    try {
+      const parsed = JSON.parse(sanitizeJsonStringLiterals(match[0]));
+      if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+        return parsed as Record<string, unknown>;
+      }
+    } catch {
+      return null;
+    }
+  }
+  return null;
+}
+
+async function handleGenerateQuestionVariant(
+  payload: GenerateQuestionVariantRequest,
+  userId: string,
+  service: SupabaseClient,
+  geminiApiKey?: string,
+): Promise<Record<string, unknown>> {
+  if (payload.courseId === MATH_MASTERY_COURSE) {
+    return { status: "unavailable" };
+  }
+
+  try {
+    const { data: ctx, error: ctxErr } = await service.rpc("question_variant_context", {
+      p_user_id: userId,
+      p_lesson_id: payload.lessonId,
+      p_question_id: payload.questionId,
+    });
+    if (ctxErr || !ctx) {
+      return { status: "unavailable" };
+    }
+    if (ctx.status === "already_active" && ctx.payload) {
+      return ctx.payload as Record<string, unknown>;
+    }
+    if (ctx.status !== "ready") {
+      return { status: "unavailable" };
+    }
+    if (!geminiApiKey) {
+      return { status: "unavailable" };
+    }
+
+    const base = (ctx.base ?? {}) as Record<string, unknown>;
+    const priorTexts = Array.isArray(ctx.priorTexts) ? (ctx.priorTexts as string[]) : [];
+    const avoidIndex = typeof ctx.avoidIndex === "number" ? ctx.avoidIndex : -1;
+
+    const genSystem = [
+      "You are an expert EdTech assessment author for BilimYo'l Smart Edu.",
+      "Generate ONE brand-new multiple-choice question testing the EXACT same competency, difficulty, CEFR level (if any), and language as the reference question.",
+      "RULES:",
+      "1. Use a COMPLETELY NEW scenario, sentence, examples, or numbers — never rephrase or reuse the reference question or prior variants.",
+      "2. Return JSON ONLY with exact keys: text (string), textRu (optional string), contextSnippet (optional string), options (array of exactly 4 unique non-empty strings), optionsRu (optional array of 4 strings), correctIndex (integer 0..3), explanation (string explaining why the correct option is right).",
+      "3. Exactly ONE option must be unambiguously correct; the other 3 must be plausible distractors.",
+      "4. Never output markdown fences or commentary outside the JSON object.",
+    ].join("\n");
+
+    const genUser = JSON.stringify({
+      courseId: ctx.courseId,
+      skillId: ctx.gradedSkillId,
+      difficulty: ctx.difficulty,
+      cefrLevel: ctx.cefrLevel ?? null,
+      topic: ctx.topic ?? null,
+      referenceQuestion: {
+        text: base.text ?? "",
+        textRu: base.textRu ?? null,
+        contextSnippet: base.contextSnippet ?? null,
+        options: base.options ?? [],
+      },
+      forbiddenPriorTexts: priorTexts.slice(0, 6),
+    });
+
+    const rawDraft = await callGeminiAPI(genSystem, genUser, geminiApiKey);
+    if (!rawDraft) return { status: "unavailable" };
+
+    const parsed = parseAiJsonObject(rawDraft);
+    if (!parsed) return { status: "unavailable" };
+
+    const text = typeof parsed.text === "string" ? parsed.text.trim() : "";
+    const textRu = typeof parsed.textRu === "string" && parsed.textRu.trim() ? parsed.textRu.trim() : undefined;
+    const contextSnippet = typeof parsed.contextSnippet === "string" && parsed.contextSnippet.trim()
+      ? parsed.contextSnippet.trim()
+      : undefined;
+    const explanation = typeof parsed.explanation === "string" ? parsed.explanation.trim() : "";
+    const rawOptions = Array.isArray(parsed.options)
+      ? parsed.options.map((o) => String(o ?? "").trim()).filter(Boolean)
+      : [];
+    const rawOptionsRu = Array.isArray(parsed.optionsRu) && parsed.optionsRu.length === 4
+      ? parsed.optionsRu.map((o) => String(o ?? "").trim())
+      : undefined;
+    const draftCorrectIndex = typeof parsed.correctIndex === "number" ? parsed.correctIndex : -1;
+
+    if (
+      !text ||
+      !explanation ||
+      rawOptions.length !== 4 ||
+      new Set(rawOptions.map((o) => o.toLowerCase())).size !== 4 ||
+      !Number.isInteger(draftCorrectIndex) ||
+      draftCorrectIndex < 0 ||
+      draftCorrectIndex > 3
+    ) {
+      return { status: "unavailable" };
+    }
+
+    // Blind shuffled independent cross-check (no answer key or explanation provided)
+    const perm = [2, 0, 3, 1];
+    const shuffledOptions = perm.map((idx) => rawOptions[idx]);
+    const expectedShuffledIndex = perm.indexOf(draftCorrectIndex);
+
+    const verifySystem = [
+      "You are an independent strict exam grader.",
+      "Solve the multiple-choice question below without external hints.",
+      'Return JSON ONLY: {"answerIndex": <integer 0..3>}.',
+    ].join("\n");
+    const verifyUser = JSON.stringify({
+      text,
+      contextSnippet: contextSnippet ?? null,
+      options: shuffledOptions,
+    });
+
+    const rawVerify = await callGeminiAPI(verifySystem, verifyUser, geminiApiKey);
+    if (!rawVerify) return { status: "unavailable" };
+    const verified = parseAiJsonObject(rawVerify);
+    const verifiedIdx = typeof verified?.answerIndex === "number" ? verified.answerIndex : -1;
+    if (verifiedIdx !== expectedShuffledIndex) {
+      return { status: "unavailable" };
+    }
+
+    // Shift correct option away from avoidIndex
+    const finalOptions = [...rawOptions];
+    const finalOptionsRu = rawOptionsRu ? [...rawOptionsRu] : undefined;
+    let finalCorrectIndex = draftCorrectIndex;
+    if (avoidIndex >= 0 && avoidIndex <= 3 && finalCorrectIndex === avoidIndex) {
+      const swapWith = (finalCorrectIndex + 1) % 4;
+      [finalOptions[finalCorrectIndex], finalOptions[swapWith]] = [
+        finalOptions[swapWith],
+        finalOptions[finalCorrectIndex],
+      ];
+      if (finalOptionsRu) {
+        [finalOptionsRu[finalCorrectIndex], finalOptionsRu[swapWith]] = [
+          finalOptionsRu[swapWith],
+          finalOptionsRu[finalCorrectIndex],
+        ];
+      }
+      finalCorrectIndex = swapWith;
+    }
+
+    const { data: recorded, error: recErr } = await service.rpc("record_ai_question_variant", {
+      p_user_id: userId,
+      p_lesson_id: payload.lessonId,
+      p_question_id: payload.questionId,
+      p_request_key: payload.requestKey,
+      p_variant: {
+        text,
+        textRu: textRu ?? null,
+        contextSnippet: contextSnippet ?? null,
+        options: finalOptions,
+        optionsRu: finalOptionsRu ?? finalOptions,
+        correctIndex: finalCorrectIndex,
+        explanation,
+      },
+    });
+    if (recErr || !recorded || recorded.status !== "issued") {
+      return { status: "unavailable" };
+    }
+    return recorded as Record<string, unknown>;
+  } catch {
+    return { status: "unavailable" };
   }
 }
 

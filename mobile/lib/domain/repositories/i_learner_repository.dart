@@ -1,5 +1,6 @@
 import '../entities/learner_profile.dart';
 import '../entities/placement_session.dart';
+import '../entities/question.dart';
 import '../entities/skill_score.dart';
 
 enum LearnerProfileField {
@@ -108,6 +109,58 @@ class DailyActivitySummary {
     required this.activeMinutes,
     required this.xpEarned,
     required this.lessonsCompleted,
+  });
+}
+
+class VariantIssueMeta {
+  final String issueId;
+  final String baseQuestionId;
+  final String variantQuestionId;
+  final String kind; // 'parametric' | 'pool' | 'ai'
+  final String? templateId;
+  final int attemptNo;
+
+  const VariantIssueMeta({
+    required this.issueId,
+    required this.baseQuestionId,
+    required this.variantQuestionId,
+    required this.kind,
+    this.templateId,
+    required this.attemptNo,
+  });
+}
+
+enum RequestQuestionVariantStatus { issued, notNeeded, exhausted }
+
+class RequestQuestionVariantResult {
+  final RequestQuestionVariantStatus status;
+  final Question? question;
+  final VariantIssueMeta? variant;
+  final bool replayed;
+  final bool reused;
+
+  const RequestQuestionVariantResult({
+    required this.status,
+    this.question,
+    this.variant,
+    this.replayed = false,
+    this.reused = false,
+  });
+}
+
+enum LessonVariantStateKind { activeVariant, needsVariant, mastered }
+
+class LessonQuestionVariantState {
+  final String baseQuestionId;
+  final LessonVariantStateKind state;
+  final Question? activeVariantQuestion;
+  final VariantIssueMeta? activeVariantMeta;
+
+  const LessonQuestionVariantState({
+    required this.baseQuestionId,
+    required this.state,
+    this.activeVariantQuestion,
+    this.activeVariantMeta,
   });
 }
 
@@ -337,4 +390,18 @@ abstract class ILearnerRepository {
   Future<int> recordDailyActivity([String? dateStr]);
   Future<void> clearLocalState();
   Future<LearnerProfile> resetAll();
+
+  Future<RequestQuestionVariantResult> requestQuestionVariant({
+    required String lessonId,
+    required String baseQuestionId,
+    required String requestKey,
+    String? courseId,
+    String? skillId,
+  }) async => const RequestQuestionVariantResult(
+    status: RequestQuestionVariantStatus.exhausted,
+  );
+
+  Future<List<LessonQuestionVariantState>> getLessonVariantState(
+    String lessonId,
+  ) async => const <LessonQuestionVariantState>[];
 }

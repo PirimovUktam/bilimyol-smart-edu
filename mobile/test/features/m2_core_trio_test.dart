@@ -1068,10 +1068,35 @@ void main() {
             isNull,
           );
 
-          // Picking a different option re-enables TEKŞIRIŞ/ПРОВЕРИТЬ
+          // Tapping any option on the old wrong question keeps TEKŞIRIŞ/ПРОВЕРИТЬ disabled
           final rightOpt = find.text('11').first;
           await tester.ensureVisible(rightOpt);
           await tester.tap(rightOpt);
+          await tester.pumpAndSettle();
+          expect(
+            tester
+                .widget<ElevatedButton>(
+                  find.widgetWithText(ElevatedButton, s.checkAnswer),
+                )
+                .onPressed,
+            isNull,
+          );
+
+          // Requesting a new variant swaps to fresh numbers and picking an option re-enables TEKŞIRIŞ/ПРОВЕРИТЬ
+          final retryBtn = find.byKey(const Key('retry_new_variant_btn'));
+          await tester.ensureVisible(retryBtn);
+          await tester.tap(retryBtn);
+          await tester.pumpAndSettle();
+
+          final newQ = container
+              .read(lessonSessionNotifierProvider)
+              .lesson!
+              .steps[container.read(lessonSessionNotifierProvider).currentStepIndex]
+              .interactiveQuestion!;
+          expect(newQ.id, isNot('q_math_func_01_lesson'));
+          final firstNewOpt = find.text(newQ.options.first).first;
+          await tester.ensureVisible(firstNewOpt);
+          await tester.tap(firstNewOpt);
           await tester.pumpAndSettle();
           expect(
             tester

@@ -54,7 +54,7 @@ const normalizeQuestionType = (rawType: unknown): QuestionType | undefined =>
     ? (rawType as QuestionType)
     : undefined;
 
-const sanitizeQuestion = (raw: any, courseId: string, skillId: string): Question => {
+export const sanitizeQuestion = (raw: any, courseId: string, skillId: string): Question => {
   const questionType = normalizeQuestionType(raw.questionType || raw.question_type);
   const evaluationMode =
     (raw.evaluationMode || raw.evaluation_mode) === 'self_assessed' ||

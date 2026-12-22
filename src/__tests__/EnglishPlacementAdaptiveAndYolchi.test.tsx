@@ -373,7 +373,7 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
     const rec = RecommendationEngine.generateRecommendation('course_eng_01', engSkills, targetedScores, targetedPath);
     expect(rec.title).toContain('Maqsadli maşq');
 
-    // Consecutive mistake tracking (>= 2) across clearAnswerResult retries
+    // Consecutive mistake tracking (>= 2) across retryWithNewVariant retries
     const starter = ENGLISH_ALL_LESSONS['lesson_eng_starter'];
     useCourseStore.setState({ courses: SEED_COURSES, activeCourse: engCourse, activeCourseSkills: engSkills });
     useLessonStore.setState({
@@ -383,13 +383,38 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
       lastAnswerResult: null,
       consecutiveMistakes: 0,
       consecutiveMistakeSkillId: null,
+      needsVariantQuestionIds: [],
+      variantBaseByQuestionId: {},
+      variantAttemptCountByBase: {},
     });
     await useLessonStore.getState().submitTextAnswer('Sam');
     expect(useLessonStore.getState().consecutiveMistakes).toBe(1);
-    useLessonStore.getState().clearAnswerResult();
+    const variantSpy = vi.spyOn(supabaseLearnerRepository, 'requestQuestionVariant').mockResolvedValueOnce({
+      status: 'issued',
+      question: {
+        id: 'q_lesson_eng_starter_quiz_v2',
+        courseId: 'course_eng_01',
+        skillId: starter.skillId,
+        questionType: 'text_input',
+        text: "Someone asks: \"What's your name?\" Write a full introduction.",
+        options: [],
+        difficulty: 'easy',
+        explanation: '',
+      },
+      variant: {
+        issueId: 'test_issue_starter_v2',
+        baseQuestionId: 'q_lesson_eng_starter_quiz',
+        variantQuestionId: 'q_lesson_eng_starter_quiz_v2',
+        kind: 'pool',
+        attemptNo: 1,
+      },
+    });
+    const variantRes = await useLessonStore.getState().retryWithNewVariant();
+    expect(variantRes?.status).toBe('issued');
     expect(useLessonStore.getState().consecutiveMistakes).toBe(1);
     await useLessonStore.getState().submitTextAnswer('Goodbye');
     expect(useLessonStore.getState().consecutiveMistakes).toBe(2);
+    variantSpy.mockRestore();
 
     const lessonHtml = renderToStaticMarkup(
       <AuthProvider>

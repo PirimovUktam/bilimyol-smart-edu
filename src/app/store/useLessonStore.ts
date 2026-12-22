@@ -6,6 +6,14 @@ import { supabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepo
 import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { GeminiAITutorService } from '@/data/services/GeminiAITutorService';
 import { SubmitLessonAnswerUseCase, LessonAnswerResult } from '@/domain/usecases/SubmitLessonAnswerUseCase';
+import {
+  GetLessonVariantStateUseCase,
+  RequestQuestionVariantUseCase,
+} from '@/domain/usecases/RequestQuestionVariantUseCase';
+import type {
+  LessonQuestionVariantState,
+  RequestQuestionVariantResult,
+} from '@/domain/repositories/ILearnerRepository';
 import { usePreferences } from '@/core/preferences/preferences';
 
 import { useLearnerStore } from '@/app/store/useLearnerStore';
@@ -23,6 +31,88 @@ let pendingMasteryAnswer: { session: object; questionId: string; answerKey: stri
 // discard UI work, but must not start a second RPC or repeat a confirmed write
 // when only the profile read-back needs retrying.
 let completionRequest: { session: object; lesson: Lesson; promise: Promise<void> } | null = null;
+const pendingVariantRequests = new Map<
+  string,
+  { session: object; requestKey: string; promise: Promise<RequestQuestionVariantResult> | null }
+>();
+
+const countAnsweredStepQuestions = (
+  lesson: Lesson,
+  answeredIds: string[],
+  baseMap: Record<string, string>,
+): number => {
+  const seen = new Set<string>();
+  for (const step of lesson.steps) {
+    const q = step.interactiveQuestion;
+    if (!q) continue;
+    const baseId = baseMap[q.id] ?? q.id;
+    if (answeredIds.includes(q.id) || answeredIds.includes(baseId)) {
+      seen.add(baseId);
+    }
+  }
+  return seen.size;
+};
+
+const applyVariantStatesToLesson = (
+  lesson: Lesson,
+  states: LessonQuestionVariantState[],
+): {
+  lesson: Lesson;
+  variantBaseByQuestionId: Record<string, string>;
+  variantAttemptCountByBase: Record<string, number>;
+  needsVariantQuestionIds: string[];
+  answeredQuestionIds: string[];
+  attemptedQuestionIds: string[];
+} => {
+  const byBase = new Map<string, LessonQuestionVariantState>();
+  for (const entry of states) {
+    byBase.set(entry.baseQuestionId, entry);
+  }
+  const variantBaseByQuestionId: Record<string, string> = {};
+  const variantAttemptCountByBase: Record<string, number> = {};
+  const needsVariantQuestionIds: string[] = [];
+  const answeredQuestionIds: string[] = [];
+  const attemptedQuestionIds: string[] = [];
+
+  const updatedSteps = lesson.steps.map((step) => {
+    const q = step.interactiveQuestion;
+    if (!q) return step;
+    const entry = byBase.get(q.id);
+    if (!entry) return step;
+    if (entry.state === 'active_variant' && entry.activeVariant) {
+      variantBaseByQuestionId[entry.activeVariant.question.id] = entry.baseQuestionId;
+      variantAttemptCountByBase[entry.baseQuestionId] = entry.activeVariant.variant.attemptNo;
+      return { ...step, interactiveQuestion: entry.activeVariant.question };
+    }
+    if (entry.state === 'needs_variant') {
+      if (!needsVariantQuestionIds.includes(entry.baseQuestionId)) {
+        needsVariantQuestionIds.push(entry.baseQuestionId);
+      }
+      if (!attemptedQuestionIds.includes(entry.baseQuestionId)) {
+        attemptedQuestionIds.push(entry.baseQuestionId);
+      }
+      return step;
+    }
+    if (entry.state === 'mastered') {
+      if (!answeredQuestionIds.includes(entry.baseQuestionId)) {
+        answeredQuestionIds.push(entry.baseQuestionId);
+      }
+      if (!attemptedQuestionIds.includes(entry.baseQuestionId)) {
+        attemptedQuestionIds.push(entry.baseQuestionId);
+      }
+    }
+    return step;
+  });
+
+  return {
+    lesson: { ...lesson, steps: updatedSteps },
+    variantBaseByQuestionId,
+    variantAttemptCountByBase,
+    needsVariantQuestionIds,
+    answeredQuestionIds,
+    attemptedQuestionIds,
+  };
+};
 
 const persistCompletion = (lesson: Lesson, session: object): Promise<void> => {
   if (completionRequest?.session === session && completionRequest.lesson === lesson) {
@@ -181,6 +271,11 @@ interface LessonState {
   correctAnswerCount: number;
   consecutiveMistakes: number;
   consecutiveMistakeSkillId: string | null;
+  variantBaseByQuestionId: Record<string, string>;
+  variantAttemptCountByBase: Record<string, number>;
+  needsVariantQuestionIds: string[];
+  variantStatus: 'idle' | 'loading' | 'exhausted' | 'error';
+  variantError: string | null;
 
   loadLesson: (lessonId: string) => Promise<void>;
   generateAILesson: (
@@ -211,6 +306,7 @@ interface LessonState {
     totalCriteria: number,
   ) => void;
   switchToAlternateExercise: () => boolean;
+  retryWithNewVariant: () => Promise<RequestQuestionVariantResult | null>;
   clearAnswerResult: () => void;
   openAIPanel: () => void;
   openReinforcement: () => void;
@@ -240,6 +336,11 @@ export const useLessonStore = create<LessonState>((set, get) => ({
   correctAnswerCount: 0,
   consecutiveMistakes: 0,
   consecutiveMistakeSkillId: null,
+  variantBaseByQuestionId: {},
+  variantAttemptCountByBase: {},
+  needsVariantQuestionIds: [],
+  variantStatus: 'idle',
+  variantError: null,
 
   clearError: () => set({ error: null }),
 
@@ -271,10 +372,39 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const requestToken = sessionToken = {};
     evaluationToken = {};
     completionRequest = null;
+    pendingVariantRequests.clear();
     const isCurrent = () => sessionToken === requestToken;
     const syncDemoLesson = hasText(lessonId)
       ? supabaseLessonRepository.getCachedDemoLessonSync?.(lessonId) ?? null
       : null;
+    const restoreVariantState = async (loadedLesson: Lesson) => {
+      try {
+        const states = await new GetLessonVariantStateUseCase(supabaseLearnerRepository).execute(loadedLesson.id);
+        if (!isCurrent() || states.length === 0) return;
+        const applied = applyVariantStatesToLesson(loadedLesson, states);
+        set((state) => {
+          if (state.currentLesson?.id !== loadedLesson.id) return state;
+          const mergedAnswered = Array.from(new Set([...state.answeredQuestionIds, ...applied.answeredQuestionIds]));
+          const mergedAttempted = Array.from(new Set([...state.attemptedQuestionIds, ...applied.attemptedQuestionIds]));
+          const mergedNeeds = Array.from(new Set([...state.needsVariantQuestionIds, ...applied.needsVariantQuestionIds]));
+          const mergedBaseMap = { ...state.variantBaseByQuestionId, ...applied.variantBaseByQuestionId };
+          return {
+            currentLesson: applied.lesson,
+            variantBaseByQuestionId: mergedBaseMap,
+            variantAttemptCountByBase: {
+              ...state.variantAttemptCountByBase,
+              ...applied.variantAttemptCountByBase,
+            },
+            needsVariantQuestionIds: mergedNeeds,
+            answeredQuestionIds: mergedAnswered,
+            attemptedQuestionIds: mergedAttempted,
+            correctAnswerCount: countAnsweredStepQuestions(applied.lesson, mergedAnswered, mergedBaseMap),
+          };
+        });
+      } catch {
+        // Non-blocking: lesson remains usable if variant-state read fails.
+      }
+    };
     if (syncDemoLesson && syncDemoLesson.id === lessonId) {
       set({
         isLoading: false,
@@ -296,7 +426,13 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         correctAnswerCount: 0,
         consecutiveMistakes: 0,
         consecutiveMistakeSkillId: null,
+        variantBaseByQuestionId: {},
+        variantAttemptCountByBase: {},
+        needsVariantQuestionIds: [],
+        variantStatus: 'idle',
+        variantError: null,
       });
+      await restoreVariantState(syncDemoLesson);
       return;
     }
     set({
@@ -319,6 +455,11 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       correctAnswerCount: 0,
       consecutiveMistakes: 0,
       consecutiveMistakeSkillId: null,
+      variantBaseByQuestionId: {},
+      variantAttemptCountByBase: {},
+      needsVariantQuestionIds: [],
+      variantStatus: 'idle',
+      variantError: null,
     });
 
     try {
@@ -336,7 +477,44 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         return;
       }
       if (lesson.id !== lessonId) throw new Error('Söralgan dars örniga boşqa dars qaytdi.');
-      set({ currentLesson: lesson, lessonSessionId: ++nextLessonSessionId, isLoading: false, error: null });
+      let effectiveLesson = lesson;
+      let variantBaseByQuestionId: Record<string, string> = {};
+      let variantAttemptCountByBase: Record<string, number> = {};
+      let needsVariantQuestionIds: string[] = [];
+      let answeredQuestionIds: string[] = [];
+      let attemptedQuestionIds: string[] = [];
+      try {
+        const states = await new GetLessonVariantStateUseCase(supabaseLearnerRepository).execute(lesson.id);
+        if (!isCurrent()) return;
+        if (states.length > 0) {
+          const applied = applyVariantStatesToLesson(lesson, states);
+          effectiveLesson = applied.lesson;
+          variantBaseByQuestionId = applied.variantBaseByQuestionId;
+          variantAttemptCountByBase = applied.variantAttemptCountByBase;
+          needsVariantQuestionIds = applied.needsVariantQuestionIds;
+          answeredQuestionIds = applied.answeredQuestionIds;
+          attemptedQuestionIds = applied.attemptedQuestionIds;
+        }
+      } catch {
+        // Non-blocking: lesson remains usable if variant-state read fails.
+      }
+      if (!isCurrent()) return;
+      set({
+        currentLesson: effectiveLesson,
+        lessonSessionId: ++nextLessonSessionId,
+        isLoading: false,
+        error: null,
+        variantBaseByQuestionId,
+        variantAttemptCountByBase,
+        needsVariantQuestionIds,
+        answeredQuestionIds,
+        attemptedQuestionIds,
+        correctAnswerCount: countAnsweredStepQuestions(
+          effectiveLesson,
+          answeredQuestionIds,
+          variantBaseByQuestionId,
+        ),
+      });
     } catch (err: any) {
       if (!isCurrent()) return;
       set({
@@ -356,6 +534,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const requestToken = sessionToken = {};
     evaluationToken = {};
     completionRequest = null;
+    pendingVariantRequests.clear();
     const isCurrent = () => sessionToken === requestToken;
     set({
       isLoading: true,
@@ -376,6 +555,11 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       correctAnswerCount: 0,
       consecutiveMistakes: 0,
       consecutiveMistakeSkillId: null,
+      variantBaseByQuestionId: {},
+      variantAttemptCountByBase: {},
+      needsVariantQuestionIds: [],
+      variantStatus: 'idle',
+      variantError: null,
     });
 
     try {
@@ -483,6 +667,8 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         selectedAnswerIndex: null,
         lastAnswerResult: null,
         showAIPanel: false,
+        variantStatus: 'idle',
+        variantError: null,
         error: null,
       });
       return;
@@ -569,6 +755,8 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         selectedAnswerIndex: null,
         lastAnswerResult: null,
         showAIPanel: false,
+        variantStatus: 'idle',
+        variantError: null,
         error: null,
       });
     }
@@ -586,6 +774,8 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         selectedAnswerIndex: null,
         lastAnswerResult: null,
         showAIPanel: false,
+        variantStatus: 'idle',
+        variantError: null,
         error: null,
       });
     }
@@ -602,6 +792,15 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     if (!isValidAssessment(question, currentLesson.courseId, currentLesson.skillId, isIntegratedEnglishLesson(currentLesson)) ||
         !isChoiceMode ||
         !Number.isInteger(selectedIndex) || selectedIndex < 0 || selectedIndex >= question.options.length) return null;
+
+    const baseQuestionId = get().variantBaseByQuestionId[question.id] ?? question.id;
+    // Block resubmitting the same question after a wrong answer without issuing a new variant.
+    if (
+      get().needsVariantQuestionIds.includes(baseQuestionId) ||
+      (get().lastAnswerResult !== null && !get().lastAnswerResult!.isCorrect)
+    ) {
+      return null;
+    }
 
     const requestSession = sessionToken;
     const requestEvaluation = evaluationToken = {};
@@ -645,14 +844,15 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       if (pendingMasteryAnswer?.key === attemptKey) pendingMasteryAnswer = null;
       if (!isCurrent()) return null;
 
-      const attemptedQuestionIds = get().attemptedQuestionIds.includes(question.id)
-        ? get().attemptedQuestionIds
-        : [...get().attemptedQuestionIds, question.id];
+      const attemptedQuestionIds = Array.from(
+        new Set([...get().attemptedQuestionIds, question.id, baseQuestionId]),
+      );
 
       if (result.isCorrect) {
-        const answeredQuestionIds = get().answeredQuestionIds.includes(question.id)
-          ? get().answeredQuestionIds
-          : [...get().answeredQuestionIds, question.id];
+        const answeredQuestionIds = Array.from(
+          new Set([...get().answeredQuestionIds, question.id, baseQuestionId]),
+        );
+        const needsVariantQuestionIds = get().needsVariantQuestionIds.filter((id) => id !== baseQuestionId);
         const isCompleted = shouldCompleteLesson(currentStepIndex, currentLesson.steps.length) &&
           hasPassedRequiredQuestions(
             currentLesson,
@@ -674,7 +874,14 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           showAIPanel: false,
           answeredQuestionIds,
           attemptedQuestionIds,
-          correctAnswerCount: answeredQuestionIds.length,
+          needsVariantQuestionIds,
+          variantStatus: 'idle',
+          variantError: null,
+          correctAnswerCount: countAnsweredStepQuestions(
+            currentLesson,
+            answeredQuestionIds,
+            get().variantBaseByQuestionId,
+          ),
           consecutiveMistakes: 0,
           consecutiveMistakeSkillId: null,
           error: null,
@@ -684,6 +891,9 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         if (!isCurrent()) return null;
         const nextMistakeCount =
           get().consecutiveMistakeSkillId === question.skillId ? get().consecutiveMistakes + 1 : 1;
+        const needsVariantQuestionIds = get().needsVariantQuestionIds.includes(baseQuestionId)
+          ? get().needsVariantQuestionIds
+          : [...get().needsVariantQuestionIds, baseQuestionId];
         // Wrong answer -> the inline feedback card already reveals the correct
         // answer + explanation. The detailed AI panel is opt-in so a blocking
         // modal never hides the answer from the learner.
@@ -692,6 +902,9 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           isEvaluatingAnswer: false,
           showAIPanel: false,
           attemptedQuestionIds,
+          needsVariantQuestionIds,
+          variantStatus: 'idle',
+          variantError: null,
           consecutiveMistakes: nextMistakeCount,
           consecutiveMistakeSkillId: question.skillId,
           error: null,
@@ -722,6 +935,14 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const isTextMode = question?.questionType === 'text_input' || question?.questionType === 'fill_blank';
     if (!isValidAssessment(question, currentLesson.courseId, currentLesson.skillId, isIntegratedEnglishLesson(currentLesson)) ||
         !isTextMode || !normalized) {
+      return null;
+    }
+
+    const baseQuestionId = get().variantBaseByQuestionId[question.id] ?? question.id;
+    if (
+      get().needsVariantQuestionIds.includes(baseQuestionId) ||
+      (get().lastAnswerResult !== null && !get().lastAnswerResult!.isCorrect)
+    ) {
       return null;
     }
 
@@ -765,14 +986,15 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       if (pendingMasteryAnswer?.key === attemptKey) pendingMasteryAnswer = null;
       if (!isCurrent()) return null;
 
-      const attemptedQuestionIds = get().attemptedQuestionIds.includes(question.id)
-        ? get().attemptedQuestionIds
-        : [...get().attemptedQuestionIds, question.id];
+      const attemptedQuestionIds = Array.from(
+        new Set([...get().attemptedQuestionIds, question.id, baseQuestionId]),
+      );
 
       if (result.isCorrect) {
-        const answeredQuestionIds = get().answeredQuestionIds.includes(question.id)
-          ? get().answeredQuestionIds
-          : [...get().answeredQuestionIds, question.id];
+        const answeredQuestionIds = Array.from(
+          new Set([...get().answeredQuestionIds, question.id, baseQuestionId]),
+        );
+        const needsVariantQuestionIds = get().needsVariantQuestionIds.filter((id) => id !== baseQuestionId);
         const isCompleted = shouldCompleteLesson(currentStepIndex, currentLesson.steps.length) &&
           hasPassedRequiredQuestions(
             currentLesson,
@@ -794,7 +1016,14 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           showAIPanel: false,
           answeredQuestionIds,
           attemptedQuestionIds,
-          correctAnswerCount: answeredQuestionIds.length,
+          needsVariantQuestionIds,
+          variantStatus: 'idle',
+          variantError: null,
+          correctAnswerCount: countAnsweredStepQuestions(
+            currentLesson,
+            answeredQuestionIds,
+            get().variantBaseByQuestionId,
+          ),
           consecutiveMistakes: 0,
           consecutiveMistakeSkillId: null,
           error: null,
@@ -804,11 +1033,17 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         if (!isCurrent()) return null;
         const nextMistakeCount =
           get().consecutiveMistakeSkillId === question.skillId ? get().consecutiveMistakes + 1 : 1;
+        const needsVariantQuestionIds = get().needsVariantQuestionIds.includes(baseQuestionId)
+          ? get().needsVariantQuestionIds
+          : [...get().needsVariantQuestionIds, baseQuestionId];
         set({
           lastAnswerResult: result,
           isEvaluatingAnswer: false,
           showAIPanel: false,
           attemptedQuestionIds,
+          needsVariantQuestionIds,
+          variantStatus: 'idle',
+          variantError: null,
           consecutiveMistakes: nextMistakeCount,
           consecutiveMistakeSkillId: question.skillId,
           error: null,
@@ -839,6 +1074,14 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const qType = question?.questionType;
     if (!isValidAssessment(question, currentLesson.courseId, currentLesson.skillId, isIntegratedEnglishLesson(currentLesson)) ||
         (qType !== 'word_match' && qType !== 'sentence_order')) {
+      return null;
+    }
+
+    const baseQuestionId = get().variantBaseByQuestionId[question.id] ?? question.id;
+    if (
+      get().needsVariantQuestionIds.includes(baseQuestionId) ||
+      (get().lastAnswerResult !== null && !get().lastAnswerResult!.isCorrect)
+    ) {
       return null;
     }
     if (qType === 'word_match' && Object.keys(payload.matchPairs ?? {}).length === 0) {
@@ -910,14 +1153,15 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       );
       if (!isCurrent()) return null;
 
-      const attemptedQuestionIds = get().attemptedQuestionIds.includes(question.id)
-        ? get().attemptedQuestionIds
-        : [...get().attemptedQuestionIds, question.id];
+      const attemptedQuestionIds = Array.from(
+        new Set([...get().attemptedQuestionIds, question.id, baseQuestionId]),
+      );
 
       if (result.isCorrect) {
-        const answeredQuestionIds = get().answeredQuestionIds.includes(question.id)
-          ? get().answeredQuestionIds
-          : [...get().answeredQuestionIds, question.id];
+        const answeredQuestionIds = Array.from(
+          new Set([...get().answeredQuestionIds, question.id, baseQuestionId]),
+        );
+        const needsVariantQuestionIds = get().needsVariantQuestionIds.filter((id) => id !== baseQuestionId);
         const completed = shouldCompleteLesson(currentStepIndex, currentLesson.steps.length) &&
           hasPassedRequiredQuestions(
             currentLesson,
@@ -939,7 +1183,14 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           showAIPanel: false,
           answeredQuestionIds,
           attemptedQuestionIds,
-          correctAnswerCount: answeredQuestionIds.length,
+          needsVariantQuestionIds,
+          variantStatus: 'idle',
+          variantError: null,
+          correctAnswerCount: countAnsweredStepQuestions(
+            currentLesson,
+            answeredQuestionIds,
+            get().variantBaseByQuestionId,
+          ),
           consecutiveMistakes: 0,
           consecutiveMistakeSkillId: null,
           error: null,
@@ -949,11 +1200,17 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         if (!isCurrent()) return null;
         const nextMistakeCount =
           get().consecutiveMistakeSkillId === question.skillId ? get().consecutiveMistakes + 1 : 1;
+        const needsVariantQuestionIds = get().needsVariantQuestionIds.includes(baseQuestionId)
+          ? get().needsVariantQuestionIds
+          : [...get().needsVariantQuestionIds, baseQuestionId];
         set({
           lastAnswerResult: result,
           isEvaluatingAnswer: false,
           showAIPanel: false,
           attemptedQuestionIds,
+          needsVariantQuestionIds,
+          variantStatus: 'idle',
+          variantError: null,
           consecutiveMistakes: nextMistakeCount,
           consecutiveMistakeSkillId: question.skillId,
           error: null,
@@ -1112,6 +1369,9 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     if (currentLesson.steps.some((item) => item.interactiveQuestion?.id === alt.id)) {
       return false;
     }
+    const baseQuestionId = step.interactiveQuestion
+      ? (get().variantBaseByQuestionId[step.interactiveQuestion.id] ?? step.interactiveQuestion.id)
+      : null;
     const updatedSteps = currentLesson.steps.map((item, idx) =>
       idx === currentStepIndex ? { ...item, interactiveQuestion: alt } : item
     );
@@ -1123,9 +1383,134 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       showAIPanel: false,
       consecutiveMistakes: 0,
       consecutiveMistakeSkillId: null,
+      needsVariantQuestionIds: baseQuestionId
+        ? get().needsVariantQuestionIds.filter((id) => id !== baseQuestionId)
+        : get().needsVariantQuestionIds,
+      variantBaseByQuestionId: baseQuestionId
+        ? { ...get().variantBaseByQuestionId, [alt.id]: baseQuestionId }
+        : get().variantBaseByQuestionId,
+      variantStatus: 'idle',
+      variantError: null,
       error: null,
     });
     return true;
+  },
+
+  retryWithNewVariant: async () => {
+    const { currentLesson, currentStepIndex, isLoading, isEvaluatingAnswer, isCompletingLesson, isCompleted } = get();
+    if (!currentLesson || isLoading || isEvaluatingAnswer || isCompletingLesson || isCompleted) return null;
+    const step = currentLesson.steps[currentStepIndex];
+    const question = step?.interactiveQuestion;
+    if (!question) return null;
+    const qType = question.questionType ?? 'multiple_choice';
+    if (qType === 'speaking_prompt' || qType === 'writing_prompt') return null;
+
+    const baseId = get().variantBaseByQuestionId[question.id] ?? question.id;
+    const canRequest =
+      (get().lastAnswerResult !== null && !get().lastAnswerResult!.isCorrect) ||
+      get().needsVariantQuestionIds.includes(baseId);
+    if (!canRequest) return null;
+
+    const requestSession = sessionToken;
+    const attemptNo = (get().variantAttemptCountByBase[baseId] ?? 0) + 1;
+    const pendingKey = `${currentLesson.id}:${baseId}:${attemptNo}`;
+    const existing = pendingVariantRequests.get(pendingKey);
+    if (existing && existing.session === requestSession && existing.promise) {
+      return existing.promise;
+    }
+
+    const requestKey =
+      existing && existing.session === requestSession
+        ? existing.requestKey
+        : crypto.randomUUID().replace(/[^A-Za-z0-9_-]/g, '');
+
+    const isCurrent = () =>
+      sessionToken === requestSession &&
+      get().currentLesson?.id === currentLesson.id &&
+      get().currentStepIndex === currentStepIndex;
+
+    set({ variantStatus: 'loading', variantError: null, error: null });
+
+    const useCase = new RequestQuestionVariantUseCase(supabaseLearnerRepository);
+    const promise = (async (): Promise<RequestQuestionVariantResult> => {
+      try {
+        const res = await useCase.execute(currentLesson.id, baseId, requestKey, {
+          courseId: currentLesson.courseId,
+          skillId: currentLesson.skillId,
+        });
+        pendingVariantRequests.delete(pendingKey);
+        if (!isCurrent()) return res;
+
+        if (res.status === 'issued') {
+          const latestLesson = get().currentLesson;
+          if (!latestLesson) return res;
+          const updatedSteps = latestLesson.steps.map((item, idx) =>
+            idx === currentStepIndex ? { ...item, interactiveQuestion: res.question } : item,
+          );
+          evaluationToken = {};
+          set((state) => ({
+            currentLesson: { ...latestLesson, steps: updatedSteps },
+            variantBaseByQuestionId: {
+              ...state.variantBaseByQuestionId,
+              [res.question.id]: baseId,
+            },
+            variantAttemptCountByBase: {
+              ...state.variantAttemptCountByBase,
+              [baseId]: Math.max(attemptNo, res.variant.attemptNo),
+            },
+            needsVariantQuestionIds: state.needsVariantQuestionIds.filter((id) => id !== baseId),
+            selectedAnswerIndex: null,
+            lastAnswerResult: null,
+            showAIPanel: false,
+            variantStatus: 'idle',
+            variantError: null,
+            error: null,
+          }));
+        } else if (res.status === 'exhausted') {
+          set((state) => ({
+            needsVariantQuestionIds: state.needsVariantQuestionIds.includes(baseId)
+              ? state.needsVariantQuestionIds
+              : [...state.needsVariantQuestionIds, baseId],
+            variantStatus: 'exhausted',
+            variantError: null,
+          }));
+        } else {
+          set((state) => ({
+            needsVariantQuestionIds: state.needsVariantQuestionIds.filter((id) => id !== baseId),
+            variantStatus: 'idle',
+            variantError: null,
+          }));
+        }
+        return res;
+      } catch (err: unknown) {
+        // Keep requestKey for network retry idempotency, clear in-flight promise.
+        pendingVariantRequests.set(pendingKey, {
+          session: requestSession,
+          requestKey,
+          promise: null,
+        });
+        if (isCurrent()) {
+          const msg =
+            err instanceof Error && err.message
+              ? err.message
+              : 'Yangi topshiriqni yuklab bo‘lmadi. Qayta urinib ko‘ring.';
+          set({ variantStatus: 'error', variantError: msg });
+        }
+        throw err;
+      }
+    })();
+
+    pendingVariantRequests.set(pendingKey, {
+      session: requestSession,
+      requestKey,
+      promise,
+    });
+
+    try {
+      return await promise;
+    } catch {
+      return null;
+    }
   },
 
   clearAnswerResult: () => {
@@ -1152,6 +1537,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     sessionToken = {};
     evaluationToken = {};
     completionRequest = null;
+    pendingVariantRequests.clear();
     set({
       currentLesson: null,
       lessonSessionId: 0,
@@ -1172,6 +1558,11 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       correctAnswerCount: 0,
       consecutiveMistakes: 0,
       consecutiveMistakeSkillId: null,
+      variantBaseByQuestionId: {},
+      variantAttemptCountByBase: {},
+      needsVariantQuestionIds: [],
+      variantStatus: 'idle',
+      variantError: null,
     });
   },
 
@@ -1179,6 +1570,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     sessionToken = {};
     evaluationToken = {};
     completionRequest = null;
+    pendingVariantRequests.clear();
     set({
       currentStepIndex: 0,
       isLoading: false,
@@ -1197,6 +1589,11 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       correctAnswerCount: 0,
       consecutiveMistakes: 0,
       consecutiveMistakeSkillId: null,
+      variantBaseByQuestionId: {},
+      variantAttemptCountByBase: {},
+      needsVariantQuestionIds: [],
+      variantStatus: 'idle',
+      variantError: null,
     });
   },
 }));

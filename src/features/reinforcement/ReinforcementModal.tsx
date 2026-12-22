@@ -1,10 +1,12 @@
 import { useTranslation } from '@/core/locales/useTranslation';
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import confetti from 'canvas-confetti';
-import { CheckCircle2, XCircle, Award, ArrowRight, Zap, X } from 'lucide-react';
+import { CheckCircle2, XCircle, Award, ArrowRight, Zap, X, RotateCcw } from 'lucide-react';
 import { Question, type WordMatchPair } from '@/domain/entities/Question';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
+import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
+import { RequestQuestionVariantUseCase } from '@/domain/usecases/RequestQuestionVariantUseCase';
 import { deriveReinforcementNodeId } from './reinforcementNodeId';
 import { Button } from '@/presentation/components/Button';
 import { Formula } from '@/presentation/components/FormulaView';
@@ -16,6 +18,7 @@ interface ReinforcementModalProps {
   question: Question;
   courseId: string;
   skillId: string;
+  lessonId?: string;
   onSuccess: () => void;
   onClose: () => void;
 }
@@ -25,12 +28,14 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
   question,
   courseId,
   skillId,
+  lessonId,
   onSuccess,
   onClose,
 }) => {
   const { language, t } = useTranslation();
   const { completeReinforcement, isUpdating, roadmap, error: submissionError } = useRoadmapStore();
 
+  const [activeQuestion, setActiveQuestion] = useState<Question>(question);
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
   const [textInput, setTextInput] = useState('');
   const [matchedPairs, setMatchedPairs] = useState<Record<string, string>>({});
@@ -39,31 +44,38 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
   const [feedbackState, setFeedbackState] = useState<'answering' | 'success' | 'incorrect'>('answering');
   const [scoreTransition, setScoreTransition] = useState<{ oldScore: number; newScore: number; xpAwarded?: number } | null>(null);
   const [failureFeedback, setFailureFeedback] = useState<{ correctOption?: string; explanation?: string } | null>(null);
+  const [variantStatus, setVariantStatus] = useState<'idle' | 'loading' | 'exhausted' | 'error'>('idle');
+  const [variantError, setVariantError] = useState<string | null>(null);
+  const variantRequestKeyRef = useRef<string | null>(null);
+  const questionRef = useRef<Question>(question);
+  questionRef.current = question;
 
-  const qType = question.questionType ?? 'multiple_choice';
+  const qType = activeQuestion.questionType ?? 'multiple_choice';
   const isTextMode = qType === 'text_input' || qType === 'fill_blank';
   const isMatchMode = qType === 'word_match';
   const isOrderMode = qType === 'sentence_order';
   const isSelfAssessed = qType === 'speaking_prompt' || qType === 'writing_prompt';
   const isChoiceMode = !isTextMode && !isOrderMode && !isMatchMode && !isSelfAssessed;
+  const isLockedAfterMistake = feedbackState === 'incorrect' && !isSelfAssessed;
 
   const shuffledRightPairs = React.useMemo<WordMatchPair[]>(() => {
-    const pairs = question.matchPairs ?? [];
+    const pairs = activeQuestion.matchPairs ?? [];
     if (pairs.length <= 1) return [...pairs];
-    const shift = Math.max(1, question.id.length % pairs.length);
+    const shift = Math.max(1, activeQuestion.id.length % pairs.length);
     return [...pairs.slice(shift), ...pairs.slice(0, shift)];
-  }, [question.id, question.matchPairs]);
+  }, [activeQuestion.id, activeQuestion.matchPairs]);
 
   const shuffledOrder = React.useMemo(() => {
-    const tokens = question.orderedTokens ?? [];
+    const tokens = activeQuestion.orderedTokens ?? [];
     if (tokens.length <= 1) return tokens.map((token, idx) => ({ idx, token }));
     const copy = tokens.map((token, idx) => ({ idx, token }));
-    const shift = Math.max(1, question.id.length % copy.length);
+    const shift = Math.max(1, activeQuestion.id.length % copy.length);
     return [...copy.slice(shift), ...copy.slice(0, shift)];
-  }, [question.id, question.orderedTokens]);
+  }, [activeQuestion.id, activeQuestion.orderedTokens]);
 
   useEffect(() => {
     if (isOpen) {
+      setActiveQuestion(questionRef.current);
       setSelectedIdx(null);
       setTextInput('');
       setMatchedPairs({});
@@ -72,29 +84,32 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
       setFeedbackState('answering');
       setScoreTransition(null);
       setFailureFeedback(null);
+      setVariantStatus('idle');
+      setVariantError(null);
+      variantRequestKeyRef.current = null;
     }
   }, [isOpen, question.id]);
 
   if (!isOpen) return null;
 
-  const canSubmit = isChoiceMode
+  const canSubmit = !isLockedAfterMistake && (isChoiceMode
     ? selectedIdx !== null
     : isTextMode || isSelfAssessed
     ? textInput.trim().length > 0
     : isMatchMode
-    ? (question.matchPairs?.length ?? 0) > 0 &&
-      Object.keys(matchedPairs).length === (question.matchPairs?.length ?? 0)
-    : pickedTokenIndices.length > 0;
+    ? (activeQuestion.matchPairs?.length ?? 0) > 0 &&
+      Object.keys(matchedPairs).length === (activeQuestion.matchPairs?.length ?? 0)
+    : pickedTokenIndices.length > 0);
 
   const handleSelectMatchLeft = (pairId: string) => {
-    if (isUpdating) return;
+    if (isUpdating || isLockedAfterMistake) return;
     setFeedbackState('answering');
     setFailureFeedback(null);
     setSelectedMatchLeft((prev) => (prev === pairId ? null : pairId));
   };
 
   const handleSelectMatchRight = (rightValue: string) => {
-    if (isUpdating) return;
+    if (isUpdating || isLockedAfterMistake) return;
     setFeedbackState('answering');
     setFailureFeedback(null);
     if (!selectedMatchLeft) {
@@ -113,6 +128,54 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
     next[selectedMatchLeft] = rightValue;
     setMatchedPairs(next);
     setSelectedMatchLeft(null);
+  };
+
+  const handleRequestNewVariant = async () => {
+    if (variantStatus === 'loading' || isUpdating) return;
+    const resolvedLessonId =
+      lessonId ||
+      roadmap?.nodes.find((n) => n.skillId === skillId && n.targetLessonId)?.targetLessonId;
+    if (!resolvedLessonId) {
+      setVariantStatus('exhausted');
+      return;
+    }
+    setVariantStatus('loading');
+    setVariantError(null);
+    const key =
+      variantRequestKeyRef.current ??
+      crypto.randomUUID().replace(/[^A-Za-z0-9_-]/g, '');
+    variantRequestKeyRef.current = key;
+    try {
+      const res = await new RequestQuestionVariantUseCase(supabaseLearnerRepository).execute(
+        resolvedLessonId,
+        question.id,
+        key,
+        { courseId, skillId },
+      );
+      variantRequestKeyRef.current = null;
+      if (
+        res.status === 'issued' &&
+        res.question.courseId === courseId &&
+        res.question.skillId === skillId
+      ) {
+        setActiveQuestion(res.question);
+        setSelectedIdx(null);
+        setTextInput('');
+        setMatchedPairs({});
+        setSelectedMatchLeft(null);
+        setPickedTokenIndices([]);
+        setFeedbackState('answering');
+        setFailureFeedback(null);
+        setVariantStatus('idle');
+      } else {
+        setVariantStatus('exhausted');
+      }
+    } catch (err: unknown) {
+      setVariantStatus('error');
+      setVariantError(
+        err instanceof Error && err.message ? err.message : t('lesson.variantError'),
+      );
+    }
   };
 
   const handleSubmit = async () => {
@@ -137,7 +200,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
         courseId,
         skillId,
         reinforcementNodeId,
-        question,
+        activeQuestion,
         selectedIdx ?? 0,
         overrideAnswer,
         language,
@@ -172,6 +235,8 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
         correctOption: result.correctOption,
         explanation: result.explanation,
       });
+      setVariantStatus('idle');
+      setVariantError(null);
       setFeedbackState('incorrect');
     }
   };
@@ -211,28 +276,28 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
               {/* Question */}
               <div className="p-5 rounded-xl bg-canvas border border-hairline space-y-3">
                 <h4 className="font-display text-base sm:text-lg font-bold text-ink">
-                  {(language === 'ru' && question.textRu) ? question.textRu : question.text}
+                  {(language === 'ru' && activeQuestion.textRu) ? activeQuestion.textRu : activeQuestion.text}
                 </h4>
-                {question.sentenceWithError && (
+                {activeQuestion.sentenceWithError && (
                   <p className="rounded-lg border border-coral/30 bg-coral/10 px-3 py-2 font-mono text-xs font-bold text-ink">
-                    {question.sentenceWithError}
+                    {activeQuestion.sentenceWithError}
                   </p>
                 )}
-                {question.dialogueContext && question.dialogueContext.length > 0 && (
+                {activeQuestion.dialogueContext && activeQuestion.dialogueContext.length > 0 && (
                   <div className="space-y-1 rounded-lg border border-brand/25 bg-sand px-3 py-2 text-xs text-ink">
-                    {question.dialogueContext.map((line, i) => (
+                    {activeQuestion.dialogueContext.map((line, i) => (
                       <p key={i}>{line}</p>
                     ))}
                   </div>
                 )}
-                {question.blankTemplate && (
+                {activeQuestion.blankTemplate && (
                   <p className="rounded-lg border border-brand/25 bg-sand px-3 py-2 text-xs font-semibold text-ink">
-                    {question.blankTemplate}
+                    {activeQuestion.blankTemplate}
                   </p>
                 )}
-                {question.formulaLatex && (
+                {activeQuestion.formulaLatex && (
                   <div className="p-3 bg-paper rounded-lg border border-hairline text-center font-mono font-bold text-brand-dark text-sm">
-                    <Formula source={question.formulaLatex} display />
+                    <Formula source={activeQuestion.formulaLatex} display />
                   </div>
                 )}
               </div>
@@ -244,12 +309,13 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                     type="text"
                     value={textInput}
                     onChange={(e) => {
+                      if (isLockedAfterMistake) return;
                       setTextInput(e.target.value);
                       setFeedbackState('answering');
                       setFailureFeedback(null);
                     }}
                     placeholder={t('lesson.answerPlaceholder')}
-                    disabled={isUpdating}
+                    disabled={isUpdating || isLockedAfterMistake}
                     className="form-input min-h-11 w-full px-4 py-3"
                   />
                 </div>
@@ -267,13 +333,13 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                     disabled={isUpdating}
                     className="form-input w-full px-4 py-3"
                   />
-                  {question.sampleResponse && (
+                  {activeQuestion.sampleResponse && (
                     <p className="rounded-xl border border-hairline bg-canvas px-3 py-2 text-xs text-slatefine">
-                      {t('lesson.modelResponse')}: {question.sampleResponse}
+                      {t('lesson.modelResponse')}: {activeQuestion.sampleResponse}
                     </p>
                   )}
                 </div>
-              ) : isMatchMode && question.matchPairs ? (
+              ) : isMatchMode && activeQuestion.matchPairs ? (
                 <div className="space-y-3">
                   <p className="text-xs font-medium text-slatefine">{t('lesson.wordMatchSelectPrompt')}</p>
                   <div
@@ -285,7 +351,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                       <span className="block font-mono text-[11px] font-bold uppercase tracking-wider text-slatefine">
                         {t('lesson.wordMatchLeft')}
                       </span>
-                      {question.matchPairs.map((pair) => {
+                      {activeQuestion.matchPairs.map((pair) => {
                         const isSelectedLeft = selectedMatchLeft === pair.id;
                         const assignedRight = matchedPairs[pair.id];
                         return (
@@ -295,7 +361,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                             data-match-item
                             data-pair-id={pair.id}
                             aria-pressed={isSelectedLeft}
-                            disabled={isUpdating}
+                            disabled={isUpdating || isLockedAfterMistake}
                             onClick={() => handleSelectMatchLeft(pair.id)}
                             className={`flex min-h-11 w-full cursor-pointer items-center justify-between gap-2 rounded-xl border px-3.5 py-2.5 text-left text-sm font-bold transition-colors ${
                               isSelectedLeft
@@ -329,7 +395,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                             data-match-item
                             data-pair-id={pair.id}
                             aria-pressed={isUsed}
-                            disabled={isUpdating}
+                            disabled={isUpdating || isLockedAfterMistake}
                             onClick={() => handleSelectMatchRight(pair.right)}
                             className={`flex min-h-11 w-full cursor-pointer items-center justify-between gap-2 rounded-xl border px-3.5 py-2.5 text-left text-sm font-semibold transition-colors ${
                               isUsed
@@ -343,7 +409,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                       })}
                     </div>
                   </div>
-                  {Object.keys(matchedPairs).length > 0 && (
+                  {Object.keys(matchedPairs).length > 0 && !isLockedAfterMistake && (
                     <div>
                       <Button
                         type="button"
@@ -370,6 +436,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                       <button
                         key={`${sIdx}-${pos}`}
                         type="button"
+                        disabled={isUpdating || isLockedAfterMistake}
                         onClick={() => setPickedTokenIndices((prev) => prev.filter((_, i) => i !== pos))}
                         className="min-h-10 cursor-pointer rounded-lg border border-brand/40 bg-brand/15 px-3 py-1 text-xs font-bold text-brand-dark"
                       >
@@ -384,7 +451,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                         <button
                           key={`${item.idx}-${item.token}`}
                           type="button"
-                          disabled={picked || isUpdating}
+                          disabled={picked || isUpdating || isLockedAfterMistake}
                           onClick={() => setPickedTokenIndices((prev) => [...prev, sIdx])}
                           className={`min-h-10 cursor-pointer rounded-lg border px-3 py-1.5 text-xs font-bold ${
                             picked ? 'border-hairline bg-sand text-slatefine opacity-45' : 'border-hairline bg-paper text-ink hover:bg-sand'
@@ -398,7 +465,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                 </div>
               ) : (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                  {question.options.map((opt, idx) => {
+                  {activeQuestion.options.map((opt, idx) => {
                     const isSelected = selectedIdx === idx;
                     const letter = String.fromCharCode(65 + idx);
                     const showResult = feedbackState === 'incorrect';
@@ -411,11 +478,12 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                         key={idx}
                         type="button"
                         onClick={() => {
+                          if (isLockedAfterMistake) return;
                           setSelectedIdx(idx);
                           setFeedbackState('answering');
                           setFailureFeedback(null);
                         }}
-                        disabled={isUpdating}
+                        disabled={isUpdating || isLockedAfterMistake}
                         className={`p-4 rounded-xl border text-left font-mono font-bold text-sm transition-all cursor-pointer flex items-center justify-between ${
                           isCorrectOption
                             ? 'border-mint/50 bg-mint/10 ring-2 ring-mint/30 text-[#6EE7B7]'
@@ -458,7 +526,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                   <div className="flex flex-col sm:flex-row sm:items-center gap-2">
                     {isChoiceMode && selectedIdx !== null && (
                       <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-coral/15 border border-coral/30 font-mono text-[11px] font-bold text-ink">
-                        <XCircle className="w-3.5 h-3.5 text-coral" />{t('lesson.selectedAnswer')}{' '}{question.options[selectedIdx]}
+                        <XCircle className="w-3.5 h-3.5 text-coral" />{t('lesson.selectedAnswer')}{' '}{activeQuestion.options[selectedIdx]}
                       </span>
                     )}
                     {isChoiceMode && failureFeedback?.correctOption && (
@@ -470,6 +538,21 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                   <p className="text-xs font-medium text-ink leading-relaxed">
                     {failureFeedback?.explanation || t('assessment.incorrect')}
                   </p>
+                  {!isSelfAssessed && (
+                    <p className="rounded-lg border border-brand/25 bg-sand px-2.5 py-1.5 text-xs font-semibold text-brand-dark">
+                      {t('lesson.yolchiNextExampleHint')}
+                    </p>
+                  )}
+                  {variantStatus === 'exhausted' && (
+                    <p className="rounded-lg border border-amber-500/40 bg-amber-500/10 px-2.5 py-2 text-xs font-medium text-ink">
+                      {t('lesson.variantExhaustedNotice')}
+                    </p>
+                  )}
+                  {variantStatus === 'error' && (
+                    <p role="alert" className="rounded-lg border border-coral/35 bg-coral/10 px-2.5 py-1.5 text-xs font-semibold text-ink">
+                      {variantError || t('lesson.variantError')}
+                    </p>
+                  )}
                 </div>
               )}
               {submissionError && (
@@ -477,18 +560,36 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
               )}
 
               {/* Action Buttons */}
-              <div className="pt-4 border-t border-hairline flex items-center justify-between">
+              <div className="pt-4 border-t border-hairline flex items-center justify-between gap-2">
                 <Button variant="ghost" size="md" onClick={onClose} className="font-mono text-xs font-bold text-slatefine">{t('courses.cancel')}</Button>
 
-                <Button
-                  variant="primary"
-                  size="md"
-                  disabled={!canSubmit || isUpdating}
-                  isLoading={isUpdating}
-                  onClick={handleSubmit}
-                  rightIcon={<ArrowRight className="w-4 h-4" />}
-                  className="font-bold uppercase tracking-wider text-xs px-6 py-2.5"
-                >{t('assessment.check')}</Button>
+                {isLockedAfterMistake ? (
+                  <Button
+                    variant="outline"
+                    size="md"
+                    isLoading={variantStatus === 'loading'}
+                    disabled={variantStatus === 'loading' || isUpdating}
+                    onClick={() => void handleRequestNewVariant()}
+                    leftIcon={<RotateCcw className="w-4 h-4" />}
+                    className="font-bold text-xs px-5 py-2.5"
+                  >
+                    {variantStatus === 'loading'
+                      ? t('lesson.preparingVariant')
+                      : variantStatus === 'exhausted'
+                      ? t('lesson.recheckVariant')
+                      : t('lesson.retryWithNewVariant')}
+                  </Button>
+                ) : (
+                  <Button
+                    variant="primary"
+                    size="md"
+                    disabled={!canSubmit || isUpdating}
+                    isLoading={isUpdating}
+                    onClick={handleSubmit}
+                    rightIcon={<ArrowRight className="w-4 h-4" />}
+                    className="font-bold uppercase tracking-wider text-xs px-6 py-2.5"
+                  >{t('assessment.check')}</Button>
+                )}
               </div>
             </div>
           ) : (

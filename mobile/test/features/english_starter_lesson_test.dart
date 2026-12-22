@@ -24,11 +24,81 @@ import 'package:bilimyol_mobile/domain/entities/lesson.dart';
 import 'package:bilimyol_mobile/domain/entities/lesson_media.dart';
 import 'package:bilimyol_mobile/domain/entities/question.dart';
 import 'package:bilimyol_mobile/domain/entities/skill_score.dart';
+import 'package:bilimyol_mobile/domain/repositories/i_learner_repository.dart';
 import 'package:bilimyol_mobile/domain/personalization/learning_start.dart';
 import 'package:bilimyol_mobile/features/lesson/flashcard_deck_widget.dart';
 import 'package:bilimyol_mobile/features/lesson/interactive_lesson_screen.dart';
 import 'package:bilimyol_mobile/features/lesson/lesson_media_widget.dart';
 import 'package:bilimyol_mobile/features/roadmap/roadmap_screen.dart';
+
+class _StarterTextVariantRepo extends InMemoryLearnerRepository {
+  static const _varId = 'q_lesson_eng_starter_quiz_v2';
+
+  @override
+  Future<RequestQuestionVariantResult> requestQuestionVariant({
+    required String lessonId,
+    required String baseQuestionId,
+    required String requestKey,
+    String? courseId,
+    String? skillId,
+  }) async {
+    return RequestQuestionVariantResult(
+      status: RequestQuestionVariantStatus.issued,
+      question: Question(
+        id: _varId,
+        courseId: courseId ?? 'course_eng_01',
+        skillId: skillId ?? 'skill_eng_vocab',
+        mode: QuestionMode.textInput,
+        text: 'A new classmate asks: "What is your name?" Introduce yourself:',
+        options: const [],
+        correctIndex: -1,
+        difficulty: QuestionDifficulty.easy,
+        explanation: '',
+      ),
+      variant: VariantIssueMeta(
+        issueId: 'iss_starter_v2',
+        baseQuestionId: baseQuestionId,
+        variantQuestionId: _varId,
+        kind: 'pool',
+        attemptNo: 1,
+      ),
+    );
+  }
+
+  @override
+  Future<AnswerAttemptRecord> recordAnswerAttempt({
+    required String courseId,
+    required String skillId,
+    required String lessonId,
+    required String questionId,
+    required int selectedIndex,
+    required String selectedAnswer,
+    required bool isCorrect,
+  }) {
+    if (questionId == _varId) {
+      final norm = selectedAnswer.trim().toLowerCase();
+      final ok = norm.contains("i'm sam") || norm.contains('my name is sam');
+      return super.recordAnswerAttempt(
+        courseId: courseId,
+        skillId: skillId,
+        lessonId: lessonId,
+        questionId: questionId,
+        selectedIndex: selectedIndex,
+        selectedAnswer: selectedAnswer,
+        isCorrect: ok,
+      );
+    }
+    return super.recordAnswerAttempt(
+      courseId: courseId,
+      skillId: skillId,
+      lessonId: lessonId,
+      questionId: questionId,
+      selectedIndex: selectedIndex,
+      selectedAnswer: selectedAnswer,
+      isCorrect: isCorrect,
+    );
+  }
+}
 
 void main() {
   setUpAll(() {
@@ -847,6 +917,9 @@ void main() {
       await tester.pumpWidget(
         ProviderScope(
           overrides: [
+            learnerRepositoryProvider.overrideWithValue(
+              _StarterTextVariantRepo(),
+            ),
             lessonAudioControllerFactoryProvider.overrideWithValue(() {
               final c = FakeLessonAudioController();
               audioControllers.add(c);
@@ -949,6 +1022,12 @@ void main() {
         find.textContaining('Faqat ism yoki xayrlaşuv sözini yozmang'),
         findsOneWidget,
       );
+
+      // Request new variant before entering accepted answer
+      final retryBtn = find.byKey(const Key('retry_new_variant_btn'));
+      await tester.ensureVisible(retryBtn);
+      await tester.tap(retryBtn);
+      await tester.pumpAndSettle();
 
       await tester.enterText(input, "I'm Sam");
       await tester.pumpAndSettle();

@@ -8,6 +8,9 @@ import {
   SubmitAnswerAttemptRequest,
   SubmitAnswerAttemptResult,
   DailyActivitySummary,
+  LessonQuestionVariantState,
+  RequestQuestionVariantResult,
+  VariantIssueMeta,
 } from '../../domain/repositories/ILearnerRepository';
 import { FlashcardSrsEntry, LearnerProfile } from '../../domain/entities/LearnerProfile';
 import type { CefrLevelId } from '../../domain/entities/Question';
@@ -17,7 +20,7 @@ import type { PlacementSession } from '@/domain/entities/Assessment';
 import { learningDate } from '@/core/utils/learningDate';
 import { SkillScore } from '../../domain/entities/SkillScore';
 import type { InMemoryLearnerRepository } from './InMemoryLearnerRepository';
-import { supabaseLessonRepository } from './SupabaseLessonRepository';
+import { sanitizeQuestion, supabaseLessonRepository } from './SupabaseLessonRepository';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { supabase, isSupabaseConfigured } from '../../core/config/supabase';
 import { requireAuthenticatedUser } from '@/core/utils/authenticatedUser';
@@ -716,6 +719,149 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
   async resetAll(): Promise<LearnerProfile> {
     if (isDemoRuntimeActive() || !isSupabaseConfigured) return (await this.demoRepository()).resetAll();
     throw new Error('Production learner reset is not supported by the server contract.');
+  }
+
+  private parseIssuedVariantPayload(
+    raw: Record<string, unknown>,
+    fallbackCourseId?: string,
+    fallbackSkillId?: string,
+  ): RequestQuestionVariantResult {
+    const rawQ = raw.question as Record<string, unknown> | undefined;
+    const rawVar = raw.variant as Record<string, unknown> | undefined;
+    if (!rawQ || !rawVar || typeof rawQ.id !== 'string' || typeof rawVar.baseQuestionId !== 'string') {
+      return { status: 'exhausted' };
+    }
+    const courseId = String(rawQ.courseId || fallbackCourseId || '');
+    const skillId = String(rawQ.skillId || fallbackSkillId || '');
+    const question = sanitizeQuestion(rawQ, courseId, skillId);
+    const kind =
+      rawVar.kind === 'parametric' || rawVar.kind === 'pool' || rawVar.kind === 'ai'
+        ? rawVar.kind
+        : 'pool';
+    const variant: VariantIssueMeta = {
+      issueId: String(rawVar.issueId || ''),
+      baseQuestionId: String(rawVar.baseQuestionId),
+      variantQuestionId: String(rawVar.variantQuestionId || question.id),
+      kind,
+      templateId: typeof rawVar.templateId === 'string' ? rawVar.templateId : null,
+      attemptNo: typeof rawVar.attemptNo === 'number' ? rawVar.attemptNo : 1,
+    };
+    return {
+      status: 'issued',
+      question,
+      variant,
+      replayed: Boolean(raw.replayed),
+      reused: Boolean(raw.reused),
+    };
+  }
+
+  async requestQuestionVariant(
+    lessonId: string,
+    baseQuestionId: string,
+    requestKey: string,
+    context?: { courseId?: string; skillId?: string },
+  ): Promise<RequestQuestionVariantResult> {
+    if (isDemoRuntimeActive() || !isSupabaseConfigured) {
+      return (await this.demoRepository()).requestQuestionVariant(lessonId, baseQuestionId, requestKey, context);
+    }
+
+    await this.requireAuthenticatedUser();
+    const { data, error } = await supabase.rpc('issue_question_variant', {
+      p_lesson_id: lessonId,
+      p_question_id: baseQuestionId,
+      p_request_key: requestKey,
+    });
+
+    if (error) {
+      const retryable = new Error(error.message || 'Yangi variant so‘rovini bajarib bo‘lmadi.');
+      (retryable as Error & { code?: string; retryable?: boolean }).code = error.code;
+      (retryable as Error & { retryable?: boolean }).retryable = true;
+      throw retryable;
+    }
+
+    if (!data || typeof data !== 'object') {
+      return { status: 'exhausted' };
+    }
+
+    const payload = data as Record<string, unknown>;
+    if (payload.status === 'not_needed') {
+      return { status: 'not_needed' };
+    }
+    if (payload.status === 'issued') {
+      return this.parseIssuedVariantPayload(payload, context?.courseId, context?.skillId);
+    }
+    if (payload.status === 'needs_generation') {
+      try {
+        const { data: edgeData, error: edgeErr } = await supabase.functions.invoke('yolchi-tutor', {
+          body: {
+            action: 'generate_question_variant',
+            lessonId,
+            questionId: typeof payload.baseQuestionId === 'string' ? payload.baseQuestionId : baseQuestionId,
+            requestKey,
+            courseId: typeof payload.courseId === 'string' ? payload.courseId : (context?.courseId ?? ''),
+            skillId: typeof payload.skillId === 'string' ? payload.skillId : (context?.skillId ?? ''),
+          },
+        });
+        if (edgeErr || !edgeData || typeof edgeData !== 'object') {
+          return { status: 'exhausted' };
+        }
+        const edgeObj = edgeData as Record<string, unknown>;
+        if (edgeObj.status === 'issued') {
+          return this.parseIssuedVariantPayload(
+            edgeObj,
+            typeof payload.courseId === 'string' ? payload.courseId : context?.courseId,
+            typeof payload.skillId === 'string' ? payload.skillId : context?.skillId,
+          );
+        }
+      } catch {
+        // AI generation failure degrades safely to exhausted — never returns base question
+      }
+      return { status: 'exhausted' };
+    }
+
+    return { status: 'exhausted' };
+  }
+
+  async getLessonVariantState(lessonId: string): Promise<LessonQuestionVariantState[]> {
+    if (isDemoRuntimeActive() || !isSupabaseConfigured) {
+      return (await this.demoRepository()).getLessonVariantState(lessonId);
+    }
+
+    try {
+      await this.requireAuthenticatedUser();
+      const { data, error } = await supabase.rpc('get_lesson_variant_state', {
+        p_lesson_id: lessonId,
+      });
+      if (error || !Array.isArray(data)) return [];
+      const states: LessonQuestionVariantState[] = [];
+      for (const item of data) {
+        if (!item || typeof item !== 'object') continue;
+        const row = item as Record<string, unknown>;
+        const baseQuestionId = typeof row.baseQuestionId === 'string' ? row.baseQuestionId : '';
+        const state = row.state;
+        if (
+          !baseQuestionId ||
+          (state !== 'active_variant' && state !== 'needs_variant' && state !== 'mastered')
+        ) {
+          continue;
+        }
+        if (state === 'active_variant' && row.activeVariant && typeof row.activeVariant === 'object') {
+          const parsed = this.parseIssuedVariantPayload(row.activeVariant as Record<string, unknown>);
+          if (parsed.status === 'issued') {
+            states.push({
+              baseQuestionId,
+              state: 'active_variant',
+              activeVariant: { question: parsed.question, variant: parsed.variant },
+            });
+            continue;
+          }
+        }
+        states.push({ baseQuestionId, state });
+      }
+      return states;
+    } catch {
+      return [];
+    }
   }
 
   async recordFlashcardSrs(

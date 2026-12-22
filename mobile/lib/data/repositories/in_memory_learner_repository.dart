@@ -5,10 +5,15 @@ import 'dart:math';
 import '../../core/storage/local_storage_service.dart';
 import '../../domain/assessment/tys_scoring.dart';
 import '../../domain/entities/learner_profile.dart';
+import '../../domain/entities/lesson.dart';
 import '../../domain/entities/question.dart';
 import '../../domain/entities/skill_score.dart';
 import '../../domain/personalization/skill_scoring_engine.dart';
 import '../../domain/repositories/i_learner_repository.dart';
+import '../../domain/variants/content_hash.dart';
+import '../../domain/variants/engine.dart';
+import '../../domain/variants/pool.dart';
+import '../../domain/variants/prng.dart';
 import '../datasources/lessons_data.dart';
 import '../datasources/questions_data.dart';
 import '../datasources/roadmaps_data.dart';
@@ -16,6 +21,216 @@ import '../datasources/starter_lessons_data.dart';
 import '../datasources/computer_literacy_curriculum.dart';
 import '../datasources/physics_curriculum.dart';
 import '../datasources/turkish_curriculum.dart';
+import '../datasources/variant_templates_data.dart';
+
+class _DemoIssuedVariantRecord {
+  final String issueId;
+  final String lessonId;
+  final String courseId;
+  final String skillId;
+  final String baseQuestionId;
+  final String variantQuestionId;
+  final String kind;
+  final String? templateId;
+  final int? generationSeed;
+  final String contentHash;
+  final int attemptNo;
+  final String requestKey;
+  String status; // 'active' | 'answered_correct' | 'answered_wrong'
+  final Question question; // sanitized client copy
+  final int correctIndex;
+  final List<String> acceptedAnswers;
+  final String explanation;
+  final String? explanationRu;
+  final String? wrongFeedback;
+  final String? wrongFeedbackRu;
+  final List<WordMatchPair> matchPairs;
+  final List<String> orderedTokens;
+
+  _DemoIssuedVariantRecord({
+    required this.issueId,
+    required this.lessonId,
+    required this.courseId,
+    required this.skillId,
+    required this.baseQuestionId,
+    required this.variantQuestionId,
+    required this.kind,
+    this.templateId,
+    this.generationSeed,
+    required this.contentHash,
+    required this.attemptNo,
+    required this.requestKey,
+    required this.status,
+    required this.question,
+    required this.correctIndex,
+    this.acceptedAnswers = const <String>[],
+    required this.explanation,
+    this.explanationRu,
+    this.wrongFeedback,
+    this.wrongFeedbackRu,
+    this.matchPairs = const <WordMatchPair>[],
+    this.orderedTokens = const <String>[],
+  });
+
+  Question toAuthoritativeQuestion() => Question(
+    id: question.id,
+    courseId: question.courseId,
+    skillId: question.skillId,
+    skillDomain: question.skillDomain,
+    cefrLevel: question.cefrLevel,
+    physicsTier: question.physicsTier,
+    topic: question.topic,
+    evaluationMode: question.evaluationMode,
+    text: question.text,
+    textRu: question.textRu,
+    contextSnippet: question.contextSnippet,
+    mode: question.mode,
+    options: question.options,
+    correctIndex: correctIndex,
+    acceptedAnswers: acceptedAnswers,
+    blankTemplate: question.blankTemplate,
+    sentenceWithError: question.sentenceWithError,
+    dialogueContext: question.dialogueContext,
+    matchPairs: matchPairs.isNotEmpty ? matchPairs : question.matchPairs,
+    orderedTokens: orderedTokens.isNotEmpty
+        ? orderedTokens
+        : question.orderedTokens,
+    difficulty: question.difficulty,
+    explanation: explanation,
+    explanationRu: explanationRu,
+    wrongFeedback: wrongFeedback,
+    wrongFeedbackRu: wrongFeedbackRu,
+    formulaLatex: question.formulaLatex,
+  );
+
+  Map<String, dynamic> toJson() => {
+    'issueId': issueId,
+    'lessonId': lessonId,
+    'courseId': courseId,
+    'skillId': skillId,
+    'baseQuestionId': baseQuestionId,
+    'variantQuestionId': variantQuestionId,
+    'kind': kind,
+    'templateId': templateId,
+    'generationSeed': generationSeed,
+    'contentHash': contentHash,
+    'attemptNo': attemptNo,
+    'requestKey': requestKey,
+    'status': status,
+    'question': {
+      'id': question.id,
+      'courseId': question.courseId,
+      'skillId': question.skillId,
+      'skillDomain': question.skillDomain,
+      'cefrLevel': question.cefrLevel,
+      'physicsTier': question.physicsTier,
+      'topic': question.topic,
+      'text': question.text,
+      'textRu': question.textRu,
+      'contextSnippet': question.contextSnippet,
+      'mode': question.mode.name,
+      'options': question.options,
+      'blankTemplate': question.blankTemplate,
+      'sentenceWithError': question.sentenceWithError,
+      'dialogueContext': question.dialogueContext,
+      'matchPairs': question.matchPairs.map((p) => p.toJson()).toList(),
+      'orderedTokens': question.orderedTokens,
+      'difficulty': question.difficulty.name,
+      'formulaLatex': question.formulaLatex,
+    },
+    'privateKey': {
+      'correctIndex': correctIndex,
+      'acceptedAnswers': acceptedAnswers,
+      'explanation': explanation,
+      'explanationRu': explanationRu,
+      'wrongFeedback': wrongFeedback,
+      'wrongFeedbackRu': wrongFeedbackRu,
+      'matchPairs': matchPairs.map((p) => p.toJson()).toList(),
+      'orderedTokens': orderedTokens,
+    },
+  };
+
+  static _DemoIssuedVariantRecord? fromJson(dynamic raw) {
+    if (raw is! Map) return null;
+    final m = Map<String, dynamic>.from(raw);
+    final qRaw = m['question'];
+    final pkRaw = m['privateKey'];
+    if (qRaw is! Map || pkRaw is! Map) return null;
+    final qm = Map<String, dynamic>.from(qRaw);
+    final pk = Map<String, dynamic>.from(pkRaw);
+    final id = qm['id'] as String?;
+    final baseId = m['baseQuestionId'] as String?;
+    final varId = m['variantQuestionId'] as String?;
+    if (id == null || baseId == null || varId == null) return null;
+
+    final modeName = qm['mode'] as String?;
+    final mode =
+        QuestionMode.values.where((v) => v.name == modeName).firstOrNull ??
+        QuestionMode.multipleChoice;
+    final diffName = qm['difficulty'] as String?;
+    final diff =
+        QuestionDifficulty.values.where((v) => v.name == diffName).firstOrNull ??
+        QuestionDifficulty.medium;
+    List<WordMatchPair> parsePairs(dynamic val) => val is List
+        ? val
+              .whereType<Map>()
+              .map((p) => WordMatchPair.fromJson(Map<String, dynamic>.from(p)))
+              .toList(growable: false)
+        : const <WordMatchPair>[];
+    List<String> parseStrings(dynamic val) =>
+        val is List ? val.whereType<String>().toList(growable: false) : const [];
+
+    final q = Question(
+      id: id,
+      courseId: qm['courseId'] as String? ?? (m['courseId'] as String? ?? ''),
+      skillId: qm['skillId'] as String? ?? (m['skillId'] as String? ?? ''),
+      skillDomain: qm['skillDomain'] as String?,
+      cefrLevel: qm['cefrLevel'] as String?,
+      physicsTier: qm['physicsTier'] as String?,
+      topic: qm['topic'] as String?,
+      text: qm['text'] as String? ?? '',
+      textRu: qm['textRu'] as String?,
+      contextSnippet: qm['contextSnippet'] as String?,
+      mode: mode,
+      options: parseStrings(qm['options']),
+      correctIndex: -1,
+      acceptedAnswers: const <String>[],
+      blankTemplate: qm['blankTemplate'] as String?,
+      sentenceWithError: qm['sentenceWithError'] as String?,
+      dialogueContext: parseStrings(qm['dialogueContext']),
+      matchPairs: parsePairs(qm['matchPairs']),
+      orderedTokens: parseStrings(qm['orderedTokens']),
+      difficulty: diff,
+      explanation: '',
+      formulaLatex: qm['formulaLatex'] as String?,
+    );
+
+    return _DemoIssuedVariantRecord(
+      issueId: m['issueId'] as String? ?? '',
+      lessonId: m['lessonId'] as String? ?? '',
+      courseId: m['courseId'] as String? ?? q.courseId,
+      skillId: m['skillId'] as String? ?? q.skillId,
+      baseQuestionId: baseId,
+      variantQuestionId: varId,
+      kind: m['kind'] as String? ?? 'pool',
+      templateId: m['templateId'] as String?,
+      generationSeed: (m['generationSeed'] as num?)?.toInt(),
+      contentHash: m['contentHash'] as String? ?? '',
+      attemptNo: (m['attemptNo'] as num?)?.toInt() ?? 1,
+      requestKey: m['requestKey'] as String? ?? '',
+      status: m['status'] as String? ?? 'active',
+      question: q,
+      correctIndex: (pk['correctIndex'] as num?)?.toInt() ?? -1,
+      acceptedAnswers: parseStrings(pk['acceptedAnswers']),
+      explanation: pk['explanation'] as String? ?? '',
+      explanationRu: pk['explanationRu'] as String?,
+      wrongFeedback: pk['wrongFeedback'] as String?,
+      wrongFeedbackRu: pk['wrongFeedbackRu'] as String?,
+      matchPairs: parsePairs(pk['matchPairs']),
+      orderedTokens: parseStrings(pk['orderedTokens']),
+    );
+  }
+}
 
 class _SkillBaseline {
   final int score;
@@ -73,6 +288,8 @@ class InMemoryLearnerRepository extends ILearnerRepository {
   final Set<String> _processedActionKeys = {};
   final Set<String> _recordedActivityDates = {};
   final Map<String, Map<String, _SkillBaseline>> _skillBaselines = {};
+  final List<_DemoIssuedVariantRecord> _issuedVariants = [];
+  final Map<String, Question> _variantKeysByQuestionId = {};
 
   LearnerProfile _profile = _defaultProfile();
 
@@ -181,6 +398,17 @@ class InMemoryLearnerRepository extends ILearnerRepository {
         }
       }
 
+      final issuedVariantsJson = decoded['issuedVariants'];
+      final parsedIssuedVariants = <_DemoIssuedVariantRecord>[];
+      if (issuedVariantsJson is List) {
+        for (final item in issuedVariantsJson) {
+          final parsed = _DemoIssuedVariantRecord.fromJson(item);
+          if (parsed != null) {
+            parsedIssuedVariants.add(parsed);
+          }
+        }
+      }
+
       if (_hydrationEpoch != epoch) return;
       _profile = parsedProfile;
       _answerAttempts
@@ -195,6 +423,14 @@ class InMemoryLearnerRepository extends ILearnerRepository {
       _skillBaselines
         ..clear()
         ..addAll(parsedBaselines);
+      _issuedVariants
+        ..clear()
+        ..addAll(parsedIssuedVariants);
+      _variantKeysByQuestionId.clear();
+      for (final rec in _issuedVariants) {
+        _variantKeysByQuestionId[rec.variantQuestionId] =
+            rec.toAuthoritativeQuestion();
+      }
     } catch (_) {
       // Corrupt snapshot payloads are ignored safely so fresh demo state loads.
     } finally {
@@ -261,6 +497,7 @@ class InMemoryLearnerRepository extends ILearnerRepository {
                 skillEntry.key: skillEntry.value.toJson(),
             },
         },
+        'issuedVariants': _issuedVariants.map((v) => v.toJson()).toList(),
       };
       final encoded = jsonEncode(payload);
       await store.setDemoLearnerSnapshot(encoded);
@@ -602,6 +839,40 @@ class InMemoryLearnerRepository extends ILearnerRepository {
     );
   }
 
+  bool _evaluateQuestionAnswer(
+    Question candidate,
+    int selectedIndex,
+    String selectedAnswer,
+  ) {
+    if (candidate.usesTextEvaluation) {
+      return candidate.isTextAnswerCorrect(selectedAnswer);
+    }
+    if (candidate.mode == QuestionMode.wordMatch) {
+      try {
+        final decoded = jsonDecode(selectedAnswer);
+        if (decoded is Map) {
+          final map = decoded.map(
+            (k, v) => MapEntry(k.toString(), v.toString()),
+          );
+          return candidate.isWordMatchCorrect(map);
+        }
+      } catch (_) {}
+      return false;
+    }
+    if (candidate.mode == QuestionMode.sentenceOrder) {
+      return candidate.isTextAnswerCorrect(selectedAnswer) ||
+          candidate.orderedTokens.join(' ').trim() == selectedAnswer.trim();
+    }
+    if (candidate.isSelfAssessed) {
+      if (selectedAnswer.trim().isEmpty) return false;
+      if (candidate.minWords != null && candidate.minWords! > 0) {
+        return countWords(selectedAnswer) >= candidate.minWords!;
+      }
+      return true;
+    }
+    return selectedIndex == candidate.correctIndex;
+  }
+
   @override
   Future<AnswerAttemptRecord> recordAnswerAttempt({
     required String courseId,
@@ -614,6 +885,23 @@ class InMemoryLearnerRepository extends ILearnerRepository {
   }) {
     return _runSerializedMutation((epoch) async {
       await _ensureHydrated();
+      final authVariant = _variantKeysByQuestionId[questionId];
+      final effectiveCorrect = authVariant != null
+          ? _evaluateQuestionAnswer(authVariant, selectedIndex, selectedAnswer)
+          : isCorrect;
+      String? resolvedCorrectOption = effectiveCorrect ? selectedAnswer : null;
+      String? resolvedExplanation;
+      if (authVariant != null) {
+        if (authVariant.usesOptionSelection &&
+            authVariant.correctIndex >= 0 &&
+            authVariant.correctIndex < authVariant.options.length) {
+          resolvedCorrectOption = authVariant.options[authVariant.correctIndex];
+        }
+        resolvedExplanation = effectiveCorrect
+            ? authVariant.explanation
+            : (authVariant.wrongFeedback ?? authVariant.explanation);
+      }
+
       final record = AnswerAttemptRecord(
         id: 'att_${DateTime.now().millisecondsSinceEpoch}_${Random().nextInt(9999)}',
         courseId: courseId,
@@ -622,18 +910,53 @@ class InMemoryLearnerRepository extends ILearnerRepository {
         questionId: questionId,
         selectedIndex: selectedIndex,
         selectedAnswer: selectedAnswer,
-        isCorrect: isCorrect,
+        isCorrect: effectiveCorrect,
         timestamp: DateTime.now().millisecondsSinceEpoch,
-        correctOption: isCorrect ? selectedAnswer : null,
+        correctOption: resolvedCorrectOption,
+        explanation: resolvedExplanation,
       );
       if (epoch != _hydrationEpoch) return record;
 
       final prevProfile = _profile;
       final prevWasDirty = _dirtySnapshotPendingPersist;
       final today = DateTime.now().toIso8601String().split('T').first;
-      final actionKey = isCorrect ? 'answer_${questionId}_${record.id}' : null;
+      final actionKey =
+          effectiveCorrect ? 'answer_${questionId}_${record.id}' : null;
 
       _answerAttempts.add(record);
+
+      // Mirror Postgres credit_variant_attempt trigger in demo runtime
+      final activeVariant = _issuedVariants
+          .where(
+            (v) =>
+                v.lessonId == lessonId &&
+                v.variantQuestionId == questionId &&
+                v.status == 'active',
+          )
+          .firstOrNull;
+      if (activeVariant != null) {
+        activeVariant.status =
+            effectiveCorrect ? 'answered_correct' : 'answered_wrong';
+        if (effectiveCorrect) {
+          final creditKey = 'variant-credit:${activeVariant.issueId}';
+          if (_processedActionKeys.add(creditKey)) {
+            _answerAttempts.add(
+              AnswerAttemptRecord(
+                id: 'att_credit_${activeVariant.issueId}',
+                courseId: activeVariant.courseId,
+                skillId: activeVariant.skillId,
+                lessonId: activeVariant.lessonId,
+                questionId: activeVariant.baseQuestionId,
+                selectedIndex: selectedIndex,
+                selectedAnswer: 'variant:$questionId',
+                isCorrect: true,
+                timestamp: DateTime.now().millisecondsSinceEpoch + 1,
+              ),
+            );
+          }
+        }
+      }
+
       final addedActionKey =
           actionKey != null && _processedActionKeys.add(actionKey);
       final addedToday = _applyDailyActivityInMemory(today);
@@ -728,16 +1051,18 @@ class InMemoryLearnerRepository extends ILearnerRepository {
     required String selectedAnswer,
   }) async {
     await _ensureHydrated();
-    Question? question;
-    for (final candidate in [
-      ...placementQuestionsData.values.expand((items) => items),
-      ...computerLiteracyPlacementQuestions,
-      ...physicsPlacementQuestions,
-      ...turkishPlacementQuestions,
-    ]) {
-      if (candidate.id == questionId) {
-        question = candidate;
-        break;
+    Question? question = _variantKeysByQuestionId[questionId];
+    if (question == null) {
+      for (final candidate in [
+        ...placementQuestionsData.values.expand((items) => items),
+        ...computerLiteracyPlacementQuestions,
+        ...physicsPlacementQuestions,
+        ...turkishPlacementQuestions,
+      ]) {
+        if (candidate.id == questionId) {
+          question = candidate;
+          break;
+        }
       }
     }
     if (question == null) {
@@ -962,6 +1287,8 @@ class InMemoryLearnerRepository extends ILearnerRepository {
     _processedActionKeys.clear();
     _recordedActivityDates.clear();
     _skillBaselines.clear();
+    _issuedVariants.clear();
+    _variantKeysByQuestionId.clear();
     final clearOp = _pendingClearChain.then(
       (_) => storage.clearDemoLearnerSnapshot(),
     );
@@ -973,6 +1300,316 @@ class InMemoryLearnerRepository extends ILearnerRepository {
   @override
   Future<void> clearLocalState() async {
     await resetAll();
+  }
+
+  Lesson? _resolveDemoLesson(String lessonId) {
+    return computerLiteracyLessons[lessonId] ??
+        physicsLessons[lessonId] ??
+        turkishLessons[lessonId] ??
+        seedLessons[lessonId];
+  }
+
+  List<Lesson> _resolveDemoCourseLessons(String courseId) {
+    if (courseId == computerLiteracyCourseId) {
+      return computerLiteracyLessons.values.toList(growable: false);
+    }
+    if (courseId == physicsCourseId) {
+      return physicsLessons.values.toList(growable: false);
+    }
+    if (courseId == turkishCourseId) {
+      return turkishLessons.values.toList(growable: false);
+    }
+    return seedLessons.values
+        .where((l) => l.courseId == courseId)
+        .toList(growable: false);
+  }
+
+  bool? _getEffectiveLatestForBase(String lessonId, String baseQuestionId) {
+    final relatedIds = <String>{baseQuestionId};
+    for (final v in _issuedVariants) {
+      if (v.lessonId == lessonId && v.baseQuestionId == baseQuestionId) {
+        relatedIds.add(v.variantQuestionId);
+      }
+    }
+    for (var i = _answerAttempts.length - 1; i >= 0; i--) {
+      final att = _answerAttempts[i];
+      if (att.lessonId == lessonId && relatedIds.contains(att.questionId)) {
+        return att.isCorrect;
+      }
+    }
+    return null;
+  }
+
+  RequestQuestionVariantResult _toIssuedVariantResult(
+    _DemoIssuedVariantRecord rec, {
+    bool replayed = false,
+    bool reused = false,
+  }) {
+    return RequestQuestionVariantResult(
+      status: RequestQuestionVariantStatus.issued,
+      question: rec.question,
+      variant: VariantIssueMeta(
+        issueId: rec.issueId,
+        baseQuestionId: rec.baseQuestionId,
+        variantQuestionId: rec.variantQuestionId,
+        kind: rec.kind,
+        templateId: rec.templateId,
+        attemptNo: rec.attemptNo,
+      ),
+      replayed: replayed,
+      reused: reused,
+    );
+  }
+
+  @override
+  Future<RequestQuestionVariantResult> requestQuestionVariant({
+    required String lessonId,
+    required String baseQuestionId,
+    required String requestKey,
+    String? courseId,
+    String? skillId,
+  }) {
+    return _runSerializedMutation((epoch) async {
+      await _ensureHydrated();
+      final replay = _issuedVariants
+          .where((v) => v.requestKey == requestKey)
+          .firstOrNull;
+      if (replay != null) {
+        return _toIssuedVariantResult(replay, replayed: true);
+      }
+
+      final byVariant = _issuedVariants
+          .where(
+            (v) =>
+                v.lessonId == lessonId && v.variantQuestionId == baseQuestionId,
+          )
+          .firstOrNull;
+      final rootId = byVariant?.baseQuestionId ?? baseQuestionId;
+
+      final existingActive = _issuedVariants
+          .where(
+            (v) =>
+                v.lessonId == lessonId &&
+                v.baseQuestionId == rootId &&
+                v.status == 'active',
+          )
+          .firstOrNull;
+      if (existingActive != null) {
+        return _toIssuedVariantResult(existingActive, reused: true);
+      }
+
+      final latest = _getEffectiveLatestForBase(lessonId, rootId);
+      if (latest == null || latest == true) {
+        return const RequestQuestionVariantResult(
+          status: RequestQuestionVariantStatus.notNeeded,
+        );
+      }
+
+      final lesson = _resolveDemoLesson(lessonId);
+      if (lesson == null) {
+        return const RequestQuestionVariantResult(
+          status: RequestQuestionVariantStatus.exhausted,
+        );
+      }
+
+      final stepQuestions = lesson.steps
+          .map((s) => s.interactiveQuestion)
+          .whereType<Question>()
+          .toList(growable: false);
+      Question? base = stepQuestions
+          .where((q) => q.id == rootId)
+          .firstOrNull;
+      if (base == null && lesson.reinforcementExercise.id == rootId) {
+        base = lesson.reinforcementExercise;
+      }
+      if (base == null && lesson.alternateExercise?.id == rootId) {
+        base = lesson.alternateExercise;
+      }
+      if (base == null) {
+        return const RequestQuestionVariantResult(
+          status: RequestQuestionVariantStatus.exhausted,
+        );
+      }
+
+      final gradedSkillId = lesson.skillId;
+      final stepQuestionIds = stepQuestions.map((q) => q.id).toSet();
+      final courseLessons = _resolveDemoCourseLessons(lesson.courseId);
+      final catalog = <PoolCandidate>[];
+      for (final l in courseLessons) {
+        catalog.add(
+          PoolCandidate(
+            question: l.reinforcementExercise,
+            gradedSkillId: l.skillId,
+            source: PoolCandidateSource.lessonReinforcement,
+            lessonId: l.id,
+            moduleId: l.moduleId,
+            topic: l.reinforcementExercise.topic,
+          ),
+        );
+        if (l.alternateExercise != null) {
+          catalog.add(
+            PoolCandidate(
+              question: l.alternateExercise!,
+              gradedSkillId: l.skillId,
+              source: PoolCandidateSource.lessonAlternate,
+              lessonId: l.id,
+              moduleId: l.moduleId,
+              topic: l.alternateExercise!.topic,
+            ),
+          );
+        }
+      }
+
+      final priorForBase = _issuedVariants
+          .where((v) => v.lessonId == lessonId && v.baseQuestionId == rootId)
+          .toList(growable: false);
+      final seenQuestionIds = <String>{
+        rootId,
+        ...stepQuestionIds,
+        ..._answerAttempts.map((a) => a.questionId),
+        ...priorForBase.map((v) => v.variantQuestionId),
+      };
+      final seenContentHashes = <String>{
+        computeQuestionContentHash(
+          base.text,
+          contextSnippet: base.contextSnippet,
+          options: base.options,
+        ),
+        ...priorForBase.map((v) => v.contentHash),
+      };
+      final priorTexts = <String>[
+        base.text,
+        ...priorForBase.map((v) => v.question.text),
+      ];
+      final lastCorrectIndex = priorForBase.isNotEmpty
+          ? priorForBase.last.correctIndex
+          : base.correctIndex;
+      final attemptNo = priorForBase.length + 1;
+
+      final history = VariantHistory(
+        seenQuestionIds: seenQuestionIds,
+        seenContentHashes: seenContentHashes,
+        priorTexts: priorTexts,
+        lastCorrectIndex: lastCorrectIndex,
+        attemptCount: priorForBase.length,
+      );
+
+      final result = await issueVariant(
+        base: base,
+        gradedSkillId: gradedSkillId,
+        lessonId: lessonId,
+        lessonStepQuestionIds: stepQuestionIds,
+        moduleId: lesson.moduleId,
+        topic: base.topic,
+        userId: _profile.id,
+        catalog: catalog,
+        templates: kQuestionVariantTemplates,
+        history: history,
+        seedFor: (tryNo) =>
+            deriveDemoSeed(_profile.id, rootId, attemptNo, tryNo),
+      );
+
+      if (result.status != IssueVariantStatus.issued ||
+          result.question == null ||
+          result.meta == null) {
+        return RequestQuestionVariantResult(
+          status: result.status == IssueVariantStatus.notNeeded
+              ? RequestQuestionVariantStatus.notNeeded
+              : RequestQuestionVariantStatus.exhausted,
+        );
+      }
+
+      final meta = result.meta!;
+      final rec = _DemoIssuedVariantRecord(
+        issueId:
+            'demo_issue_${lessonId}_${rootId}_${attemptNo}_${DateTime.now().millisecondsSinceEpoch}',
+        lessonId: lessonId,
+        courseId: lesson.courseId,
+        skillId: gradedSkillId,
+        baseQuestionId: rootId,
+        variantQuestionId: result.question!.id,
+        kind: meta.kind,
+        templateId: meta.templateId,
+        generationSeed: meta.generationSeed,
+        contentHash: meta.contentHash,
+        attemptNo: attemptNo,
+        requestKey: requestKey,
+        status: 'active',
+        question: result.question!,
+        correctIndex: meta.correctIndex,
+        acceptedAnswers: meta.acceptedAnswers,
+        explanation: meta.explanation,
+        explanationRu: meta.explanationRu,
+        wrongFeedback: meta.wrongFeedback,
+        wrongFeedbackRu: meta.wrongFeedbackRu,
+        matchPairs: meta.matchPairs,
+        orderedTokens: meta.orderedTokens,
+      );
+      _issuedVariants.add(rec);
+      _variantKeysByQuestionId[rec.variantQuestionId] =
+          rec.toAuthoritativeQuestion();
+      _markDirty();
+      await _persistSnapshot(expectedEpoch: epoch);
+      return _toIssuedVariantResult(rec);
+    });
+  }
+
+  @override
+  Future<List<LessonQuestionVariantState>> getLessonVariantState(
+    String lessonId,
+  ) async {
+    await _ensureHydrated();
+    final lesson = _resolveDemoLesson(lessonId);
+    if (lesson == null) return const <LessonQuestionVariantState>[];
+
+    final baseIds = <String>{
+      for (final step in lesson.steps)
+        if (step.interactiveQuestion != null) step.interactiveQuestion!.id,
+      lesson.reinforcementExercise.id,
+    };
+
+    final states = <LessonQuestionVariantState>[];
+    for (final baseId in baseIds) {
+      final active = _issuedVariants
+          .where(
+            (v) =>
+                v.lessonId == lessonId &&
+                v.baseQuestionId == baseId &&
+                v.status == 'active',
+          )
+          .firstOrNull;
+      if (active != null) {
+        states.add(
+          LessonQuestionVariantState(
+            baseQuestionId: baseId,
+            state: LessonVariantStateKind.activeVariant,
+            activeVariantQuestion: active.question,
+            activeVariantMeta: VariantIssueMeta(
+              issueId: active.issueId,
+              baseQuestionId: active.baseQuestionId,
+              variantQuestionId: active.variantQuestionId,
+              kind: active.kind,
+              templateId: active.templateId,
+              attemptNo: active.attemptNo,
+            ),
+          ),
+        );
+        continue;
+      }
+
+      final latest = _getEffectiveLatestForBase(lessonId, baseId);
+      if (latest != null) {
+        states.add(
+          LessonQuestionVariantState(
+            baseQuestionId: baseId,
+            state: latest
+                ? LessonVariantStateKind.mastered
+                : LessonVariantStateKind.needsVariant,
+          ),
+        );
+      }
+    }
+    return states;
   }
 
   // --- JSON Serialization Helpers ---

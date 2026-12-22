@@ -1,0 +1,240 @@
+[
+  {
+    "questionId": "q_pilot_lesson_math_add_sub_01_1",
+    "courseId": "course_math_01",
+    "kind": "math_add_2digit",
+    "baseParams": { "a": 38, "b": 24 },
+    "rationale": "Exact 2-digit addition (38 + 24 = 62) in lesson_math_add_sub_01."
+  },
+  {
+    "questionId": "q_pilot_lesson_math_add_sub_01_3",
+    "courseId": "course_math_01",
+    "kind": "math_add_2digit",
+    "baseParams": { "a": 26, "b": 19 },
+    "rationale": "2-digit addition word problem (26 + 19 = 45) in lesson_math_add_sub_01."
+  },
+  {
+    "questionId": "q_pilot_lesson_math_add_sub_01_2",
+    "courseId": "course_math_01",
+    "kind": "math_sub_2digit",
+    "baseParams": { "a": 91, "b": 47 },
+    "rationale": "Exact 2-digit subtraction (91 - 47 = 44) in lesson_math_add_sub_01."
+  },
+  {
+    "questionId": "q_pilot_lesson_math_add_sub_01_5",
+    "courseId": "course_math_01",
+    "kind": "math_sub_2digit",
+    "baseParams": { "a": 40, "b": 17 },
+    "rationale": "Inverse subtraction equation (x + 17 = 40 -> 40 - 17 = 23) in lesson_math_add_sub_01."
+  },
+  {
+    "questionId": "q_pilot_lesson_math_mul_div_01_1",
+    "courseId": "course_math_01",
+    "kind": "math_mul_table",
+    "baseParams": { "a": 7, "b": 8 },
+    "rationale": "Exact multiplication table item (7 x 8 = 56) in lesson_math_mul_div_01."
+  },
+  {
+    "questionId": "q_pilot_lesson_math_mul_div_01_3",
+    "courseId": "course_math_01",
+    "kind": "math_mul_table",
+    "baseParams": { "a": 4, "b": 6 },
+    "rationale": "Equal-groups multiplication word problem (4 x 6 = 24) in lesson_math_mul_div_01."
+  },
+  {
+    "questionId": "q_pilot_lesson_math_combinatorics_01_1",
+    "courseId": "course_math_01",
+    "kind": "math_mul_table",
+    "baseParams": { "a": 3, "b": 4 },
+    "rationale": "Basic multiplication rule (3 x 4 = 12) in lesson_math_combinatorics_01."
+  },
+  {
+    "questionId": "q_pilot_lesson_math_mul_div_01_2",
+    "courseId": "course_math_01",
+    "kind": "math_div_exact",
+    "baseParams": { "a": 72, "b": 9 },
+    "rationale": "Exact integer division (72 / 9 = 8) in lesson_math_mul_div_01."
+  },
+  {
+    "questionId": "q_pilot_lesson_math_algebra_intro_01_2",
+    "courseId": "course_math_01",
+    "kind": "math_div_exact",
+    "baseParams": { "a": 21, "b": 3 },
+    "rationale": "One-step exact division equation (3x = 21 -> 21 / 3 = 7) in lesson_math_algebra_intro_01."
+  },
+  {
+    "questionId": "q_pilot_lesson_math_algebra_intro_01_3",
+    "courseId": "course_math_01",
+    "kind": "math_linear_eq",
+    "baseParams": { "a": 2, "b": 5, "c": 13 },
+    "rationale": "Two-step linear equation (2x + 5 = 13 -> x = 4) in lesson_math_algebra_intro_01."
+  },
+  {
+    "questionId": "q_pilot_lesson_math_linear_eq_01_1",
+    "courseId": "course_math_01",
+    "kind": "math_linear_eq",
+    "baseParams": { "a": 4, "b": -3, "c": 17 },
+    "rationale": "Two-step linear equation (4x - 3 = 17 -> x = 5) in lesson_math_linear_eq_01."
+  },
+  {
+    "questionId": "q_demo_math_equations_01_quiz",
+    "courseId": "course_math_01",
+    "kind": "math_linear_eq",
+    "baseParams": { "a": 5, "b": -4, "c": 16 },
+    "rationale": "Two-step linear equation (5x - 4 = 16 -> x = 4) in SEED_LESSONS lesson_math_equations_01."
+  },
+  {
+    "questionId": "q_pilot_lesson_math_linear_function_01_1",
+    "courseId": "course_math_01",
+    "kind": "math_linear_fn_value",
+    "baseParams": { "k": 3, "m": 2, "x0": 4 },
+    "rationale": "Linear function evaluation (y = 3x + 2 at x = 4 -> 14) in lesson_math_linear_function_01."
+  },
+  {
+    "questionId": "q_pilot_lesson_math_function_concept_01_1",
+    "courseId": "course_math_01",
+    "kind": "math_linear_fn_value",
+    "baseParams": { "k": 2, "m": 1, "x0": 3 },
+    "rationale": "Linear function evaluation (f(x) = 2x + 1 at x = 3 -> 7) in lesson_math_function_concept_01."
+  },
+  {
+    "questionId": "q_math_func_01_lesson",
+    "courseId": "course_math_01",
+    "kind": "math_linear_fn_value",
+    "baseParams": { "k": 2, "m": 3, "x0": 4 },
+    "rationale": "Linear function evaluation (f(x) = 2x + 3 at x = 4 -> 11) in SEED_LESSONS lesson_math_functions_01."
+  },
+  {
+    "questionId": "q_math_func_02_lesson",
+    "courseId": "course_math_01",
+    "kind": "math_linear_fn_value",
+    "baseParams": { "k": 3, "m": 2, "x0": 2 },
+    "rationale": "Linear function evaluation (f(x) = 3x + 2 at x = 2 -> 8) in SEED_LESSONS lesson_math_functions_01 reinforcement."
+  },
+  {
+    "questionId": "q_pilot_lesson_math_percent_01_1",
+    "courseId": "course_math_01",
+    "kind": "math_percent_of",
+    "baseParams": { "n": 300, "p": 20 },
+    "rationale": "Percentage of integer quantity (20% of 300 = 60) in lesson_math_percent_01."
+  },
+  {
+    "questionId": "q_pilot_lesson_math_percent_01_3",
+    "courseId": "course_math_01",
+    "kind": "math_percent_of",
+    "baseParams": { "n": 250, "p": 4 },
+    "rationale": "Percentage of integer quantity (4% of 250 = 10) in lesson_math_percent_01."
+  },
+  {
+    "questionId": "q_pilot_lesson_math_decimals_01_5",
+    "courseId": "course_math_01",
+    "kind": "math_percent_of",
+    "baseParams": { "n": 80, "p": 25 },
+    "rationale": "Percentage of integer quantity (25% of 80 = 20) in lesson_math_decimals_01."
+  },
+  {
+    "questionId": "q_pilot_lesson_math_order_ops_01_1",
+    "courseId": "course_math_01",
+    "kind": "math_order_of_ops",
+    "baseParams": { "a": 5, "b": 3, "c": 4 },
+    "rationale": "Order of operations without brackets (5 + 3 x 4 = 17) in lesson_math_order_ops_01."
+  },
+  {
+    "questionId": "q_phys_01_01_02",
+    "courseId": "course_physics_01",
+    "kind": "phys_distance_si_kmh",
+    "baseParams": { "v": 54, "t": 2 },
+    "rationale": "Uniform motion with SI conversion (54 km/h for 2 min = 1800 m) in lesson_phys_01_01."
+  },
+  {
+    "questionId": "q_phys_01_01_04",
+    "courseId": "course_physics_01",
+    "kind": "phys_density_si_liter",
+    "baseParams": { "r": 8, "V": 25 },
+    "rationale": "Mass from density in g/cm3 and volume in L (0.8 g/cm3 x 25 L = 20 kg) in lesson_phys_01_01."
+  },
+  {
+    "questionId": "q_phys_02_01_02",
+    "courseId": "course_physics_01",
+    "kind": "phys_uniform_accel_distance",
+    "baseParams": { "a": 2, "t": 6 },
+    "rationale": "Distance from rest under constant acceleration (2 * 6^2 / 2 = 36 m) in lesson_phys_02_01."
+  },
+  {
+    "questionId": "q_phys_02_01_reinf",
+    "courseId": "course_physics_01",
+    "kind": "phys_stopping_time",
+    "baseParams": { "v0": 15, "a": 5 },
+    "rationale": "Braking time to rest (15 / 5 = 3 s) in lesson_phys_02_01 reinforcement."
+  },
+  {
+    "questionId": "q_phys_02_02_02",
+    "courseId": "course_physics_01",
+    "kind": "phys_free_fall_time",
+    "baseParams": { "h": 80 },
+    "rationale": "Free fall time from height h = 80 m with g = 10 m/s2 (4 s) in lesson_phys_02_02."
+  },
+  {
+    "questionId": "q_phys_02_03_reinf",
+    "courseId": "course_physics_01",
+    "kind": "phys_net_force_accel",
+    "baseParams": { "F1": 36, "F2": 12, "m": 8 },
+    "rationale": "Acceleration from opposing collinear forces ((36 - 12) / 8 = 3 m/s2) in lesson_phys_02_03 reinforcement."
+  },
+  {
+    "questionId": "q_phys_02_03_03",
+    "courseId": "course_physics_01",
+    "kind": "phys_elevator_weight",
+    "baseParams": { "m": 50, "a": 2 },
+    "rationale": "Apparent weight in downward-accelerating elevator (50 * (10 - 2) = 400 N) in lesson_phys_02_03."
+  },
+  {
+    "questionId": "q_phys_02_04_02",
+    "courseId": "course_physics_01",
+    "kind": "phys_work_delta_ke",
+    "baseParams": { "m": 2, "v1": 3, "v2": 7 },
+    "rationale": "Work-energy theorem (2 * (7^2 - 3^2) / 2 = 40 J) in lesson_phys_02_04."
+  },
+  {
+    "questionId": "q_phys_02_06_02",
+    "courseId": "course_physics_01",
+    "kind": "phys_centripetal_accel",
+    "baseParams": { "R": 2, "v": 6 },
+    "rationale": "Centripetal acceleration (6^2 / 2 = 18 m/s2) in lesson_phys_02_06."
+  },
+  {
+    "questionId": "q_phys_02_08_03",
+    "courseId": "course_physics_01",
+    "kind": "phys_hydraulic_press",
+    "baseParams": { "S1": 5, "S2": 200, "F1": 150 },
+    "rationale": "Hydraulic press force amplification (150 * 200 / 5 = 6000 N) in lesson_phys_02_08."
+  },
+  {
+    "questionId": "q_phys_02_08_reinf",
+    "courseId": "course_physics_01",
+    "kind": "phys_hydrostatic_pressure",
+    "baseParams": { "h": 15 },
+    "rationale": "Hydrostatic pressure of freshwater column (10 * 15 = 150 kPa) in lesson_phys_02_08 reinforcement."
+  },
+  {
+    "questionId": "q_phys_03_01_reinf",
+    "courseId": "course_physics_01",
+    "kind": "phys_celsius_kelvin",
+    "baseParams": { "t": 27 },
+    "rationale": "Celsius to Kelvin conversion (27 + 273 = 300 K) in lesson_phys_03_01 reinforcement."
+  },
+  {
+    "questionId": "q_phys_03_01_02",
+    "courseId": "course_physics_01",
+    "kind": "phys_moles_mass",
+    "baseParams": { "m": 64, "M": 32 },
+    "rationale": "Amount of substance in moles (64 / 32 = 2 mol) in lesson_phys_03_01."
+  },
+  {
+    "questionId": "q_phys_04_02_reinf",
+    "courseId": "course_physics_01",
+    "kind": "phys_uniform_field_voltage",
+    "baseParams": { "E": 2500, "d": 4 },
+    "rationale": "Potential difference in uniform electric field (2500 * 4 / 100 = 100 V) in lesson_phys_04_02 reinforcement."
+  }
+]

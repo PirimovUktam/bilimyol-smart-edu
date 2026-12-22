@@ -6,8 +6,12 @@ import {
   SubmitAnswerAttemptRequest,
   SubmitAnswerAttemptResult,
   DailyActivitySummary,
+  LessonQuestionVariantState,
+  RequestQuestionVariantResult,
+  VariantIssueMeta,
 } from '@/domain/repositories/ILearnerRepository';
 import { LearnerProfile } from '@/domain/entities/LearnerProfile';
+import type { Lesson } from '@/domain/entities/Lesson';
 import { SkillScore } from '@/domain/entities/SkillScore';
 import { computeNextFlashcardSrs } from '@/domain/personalization/FlashcardSrsEngine';
 import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
@@ -15,6 +19,12 @@ import { PLACEMENT_QUESTIONS } from '@/data/datasources/questions';
 import { SEED_LESSONS } from '@/data/datasources/lessons';
 import { SEED_ROADMAP_NODES } from '@/data/datasources/roadmaps';
 import { getQuestionAnswerKey } from '@/core/runtime/questionAnswerKeys';
+import { computeQuestionContentHash } from '@/domain/variants/contentHash';
+import { deriveDemoSeed } from '@/domain/variants/prng';
+import { issueVariant, type VariantHistory } from '@/domain/variants/engine';
+import type { ParametricKindId } from '@/domain/variants/generators';
+import type { PoolCandidate } from '@/domain/variants/pool';
+import questionTemplatesJson from '../../../content/variants/question-templates.json';
 import {
   Question,
   evaluateSentenceOrder,
@@ -218,12 +228,48 @@ const normalizeStoredProfile = (raw: unknown): LearnerProfile => {
   };
 };
 
+const DEMO_VARIANT_TEMPLATES = new Map<string, ParametricKindId>(
+  (questionTemplatesJson as Array<{ questionId: string; kind: ParametricKindId }>).map((entry) => [
+    entry.questionId,
+    entry.kind,
+  ]),
+);
+
+interface DemoIssuedVariantRecord {
+  issueId: string;
+  lessonId: string;
+  courseId: string;
+  skillId: string;
+  baseQuestionId: string;
+  variantQuestionId: string;
+  kind: 'parametric' | 'pool' | 'ai';
+  templateId?: string | null;
+  generationSeed?: number;
+  contentHash: string;
+  attemptNo: number;
+  requestKey: string;
+  status: 'active' | 'answered_correct' | 'answered_wrong';
+  question: Question;
+  privateKey: {
+    correctIndex: number;
+    acceptedAnswers?: string[];
+    explanation: string;
+    explanationRu?: string;
+    wrongFeedback?: string;
+    wrongFeedbackRu?: string;
+    matchPairs?: Question['matchPairs'];
+    orderedTokens?: Question['orderedTokens'];
+  };
+}
+
 export class InMemoryLearnerRepository implements ILearnerRepository {
   readonly supportsNodeCompletion = true;
   private profile: LearnerProfile = createDefaultProfile();
   private answerAttempts: AnswerAttemptRecord[] = [];
   private processedActionKeys: Set<string> = new Set();
   private recordedActivityDates: Set<string> = new Set();
+  private issuedVariants: DemoIssuedVariantRecord[] = [];
+  private variantKeysByQuestionId: Map<string, Question> = new Map();
 
   constructor(private readonly tabStorage?: () => Storage) {
     try {
@@ -236,7 +282,34 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       );
       this.processedActionKeys = new Set(normalizeStringArray(stored.processedActionKeys));
       this.recordedActivityDates = new Set(normalizeStringArray(stored.recordedActivityDates));
+      if (Array.isArray(stored.issuedVariants)) {
+        this.issuedVariants = stored.issuedVariants.filter(
+          (item: unknown): item is DemoIssuedVariantRecord =>
+            isPlainRecord(item) &&
+            typeof item.variantQuestionId === 'string' &&
+            typeof item.baseQuestionId === 'string' &&
+            isPlainRecord(item.question) &&
+            isPlainRecord(item.privateKey),
+        );
+        for (const v of this.issuedVariants) {
+          this.registerPrivateVariantGradingKey(v);
+        }
+      }
     } catch { /* A malformed snapshot starts a fresh demo. */ }
+  }
+
+  private registerPrivateVariantGradingKey(rec: DemoIssuedVariantRecord) {
+    this.variantKeysByQuestionId.set(rec.variantQuestionId, {
+      ...rec.question,
+      correctIndex: rec.privateKey.correctIndex,
+      acceptedAnswers: rec.privateKey.acceptedAnswers,
+      explanation: rec.privateKey.explanation,
+      explanationRu: rec.privateKey.explanationRu,
+      wrongFeedback: rec.privateKey.wrongFeedback,
+      wrongFeedbackRu: rec.privateKey.wrongFeedbackRu,
+      matchPairs: rec.privateKey.matchPairs ?? rec.question.matchPairs,
+      orderedTokens: rec.privateKey.orderedTokens ?? rec.question.orderedTokens,
+    });
   }
 
   private saveTabProgress() {
@@ -246,6 +319,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
         answerAttempts: this.answerAttempts,
         processedActionKeys: [...this.processedActionKeys],
         recordedActivityDates: [...this.recordedActivityDates],
+        issuedVariants: this.issuedVariants,
       }));
     } catch { /* The demo still works when browser storage is unavailable. */ }
   }
@@ -404,7 +478,21 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
   async submitAnswerAttempt(request: SubmitAnswerAttemptRequest): Promise<SubmitAnswerAttemptResult> {
     // Server-side lookup of the authoritative question before computing idempotency key
     // so direct callers omitting questionType still get payload-keyed idempotency.
-    let matchedQuestion = this.findQuestionById(request.questionId);
+    let matchedQuestion: Question | undefined =
+      this.variantKeysByQuestionId.get(request.questionId) ?? this.findQuestionById(request.questionId);
+    if (!matchedQuestion && request.courseId === 'course_math_01') {
+      const { loadMathLessonById } = await import('../datasources/mathLazy');
+      const mathLesson = await loadMathLessonById(request.lessonId);
+      if (mathLesson) {
+        if (mathLesson.reinforcementExercise?.id === request.questionId) {
+          matchedQuestion = mathLesson.reinforcementExercise;
+        } else {
+          matchedQuestion = mathLesson.steps.find(
+            (step) => step.interactiveQuestion?.id === request.questionId,
+          )?.interactiveQuestion;
+        }
+      }
+    }
     if (!matchedQuestion && request.courseId === 'course_computer_literacy_01') {
       const { COMPUTER_LITERACY_LESSONS } = await import('../datasources/computerLiteracy');
       for (const lesson of Object.values(COMPUTER_LITERACY_LESSONS)) {
@@ -580,6 +668,35 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     };
     this.answerAttempts.push(record);
 
+    // Mirror server-side credit_variant_attempt trigger in demo runtime
+    const activeVariant = this.issuedVariants.find(
+      (item) =>
+        item.lessonId === request.lessonId &&
+        item.variantQuestionId === request.questionId &&
+        item.status === 'active',
+    );
+    if (activeVariant) {
+      activeVariant.status = isCorrect ? 'answered_correct' : 'answered_wrong';
+      if (isCorrect) {
+        const creditKey = `variant-credit:${activeVariant.issueId}`;
+        if (!this.processedActionKeys.has(creditKey)) {
+          this.processedActionKeys.add(creditKey);
+          this.answerAttempts.push({
+            id: `att_credit_${activeVariant.issueId}`,
+            userId: this.profile.id,
+            courseId: activeVariant.courseId,
+            skillId: activeVariant.skillId,
+            lessonId: activeVariant.lessonId,
+            questionId: activeVariant.baseQuestionId,
+            selectedIndex: request.selectedIndex,
+            selectedAnswer: `variant:${request.questionId}`,
+            isCorrect: true,
+            timestamp: Date.now() + 1,
+          });
+        }
+      }
+    }
+
     let xpAwarded = 0;
     if (isCorrect) {
       const xpKey = `xp_question_${request.questionId}`;
@@ -634,6 +751,35 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       timestamp: Date.now(),
     };
     this.answerAttempts.push(record);
+
+    // Mirror server-side credit_variant_attempt trigger in demo runtime
+    const activeVariant = this.issuedVariants.find(
+      (item) =>
+        item.lessonId === attempt.lessonId &&
+        item.variantQuestionId === attempt.questionId &&
+        item.status === 'active',
+    );
+    if (activeVariant) {
+      activeVariant.status = attempt.isCorrect ? 'answered_correct' : 'answered_wrong';
+      if (attempt.isCorrect) {
+        const creditKey = `variant-credit:${activeVariant.issueId}`;
+        if (!this.processedActionKeys.has(creditKey)) {
+          this.processedActionKeys.add(creditKey);
+          this.answerAttempts.push({
+            id: `att_credit_${activeVariant.issueId}`,
+            userId: this.profile.id,
+            courseId: activeVariant.courseId,
+            skillId: activeVariant.skillId,
+            lessonId: activeVariant.lessonId,
+            questionId: activeVariant.baseQuestionId,
+            selectedIndex: attempt.selectedIndex,
+            selectedAnswer: `variant:${attempt.questionId}`,
+            isCorrect: true,
+            timestamp: Date.now() + 1,
+          });
+        }
+      }
+    }
 
     // If answer is correct, award +2 XP idempotently
     if (attempt.isCorrect) {
@@ -741,8 +887,271 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     this.answerAttempts = [];
     this.processedActionKeys.clear();
     this.recordedActivityDates.clear();
+    this.issuedVariants = [];
+    this.variantKeysByQuestionId.clear();
     this.saveTabProgress();
     return this.getProfile();
+  }
+
+  private async resolveDemoLessonAndPool(lessonId: string): Promise<{
+    lesson: Lesson | null;
+    courseLessons: Lesson[];
+  }> {
+    let lesson: Lesson | null = SEED_LESSONS[lessonId] ?? null;
+    if (!lesson && lessonId.startsWith('lesson_phys_')) {
+      const { PHYSICS_LESSONS } = await import('../datasources/physics');
+      lesson = PHYSICS_LESSONS[lessonId] ?? null;
+    }
+    if (!lesson && lessonId.startsWith('lesson_computer_')) {
+      const { COMPUTER_LITERACY_LESSONS } = await import('../datasources/computerLiteracy');
+      lesson = COMPUTER_LITERACY_LESSONS[lessonId] ?? null;
+    }
+    if (!lesson && lessonId.startsWith('lesson_math_')) {
+      const { loadMathLessonById } = await import('../datasources/mathLazy');
+      lesson = (await loadMathLessonById(lessonId)) ?? null;
+    }
+    if (!lesson && lessonId.startsWith('lesson_tr_')) {
+      const { loadTurkishLessonById } = await import('../datasources/turkishLazy');
+      lesson = (await loadTurkishLessonById(lessonId)) ?? null;
+    }
+    if (!lesson) return { lesson: null, courseLessons: [] };
+
+    const courseId = lesson.courseId;
+    let courseLessons: Lesson[] = Object.values(SEED_LESSONS).filter((l) => l.courseId === courseId);
+    if (courseId === 'course_physics_01') {
+      const { PHYSICS_LESSONS } = await import('../datasources/physics');
+      courseLessons = Object.values(PHYSICS_LESSONS);
+    } else if (courseId === 'course_computer_literacy_01') {
+      const { COMPUTER_LITERACY_LESSONS } = await import('../datasources/computerLiteracy');
+      courseLessons = Object.values(COMPUTER_LITERACY_LESSONS);
+    } else if (courseId === 'course_turkish_01') {
+      const { loadTurkishLessonById } = await import('../datasources/turkishLazy');
+      const loaded = await loadTurkishLessonById(lessonId);
+      if (loaded) courseLessons = [loaded];
+    }
+    return { lesson, courseLessons };
+  }
+
+  private getEffectiveLatestForBase(lessonId: string, baseQuestionId: string): boolean | null {
+    const relatedIds = new Set<string>([baseQuestionId]);
+    for (const v of this.issuedVariants) {
+      if (v.lessonId === lessonId && v.baseQuestionId === baseQuestionId) {
+        relatedIds.add(v.variantQuestionId);
+      }
+    }
+    for (let i = this.answerAttempts.length - 1; i >= 0; i--) {
+      const att = this.answerAttempts[i];
+      if (att.lessonId === lessonId && relatedIds.has(att.questionId)) {
+        return att.isCorrect;
+      }
+    }
+    return null;
+  }
+
+  private toIssuedResult(
+    rec: DemoIssuedVariantRecord,
+    flags: { replayed?: boolean; reused?: boolean } = {},
+  ): RequestQuestionVariantResult {
+    const variant: VariantIssueMeta = {
+      issueId: rec.issueId,
+      baseQuestionId: rec.baseQuestionId,
+      variantQuestionId: rec.variantQuestionId,
+      kind: rec.kind,
+      templateId: rec.templateId ?? null,
+      attemptNo: rec.attemptNo,
+    };
+    return {
+      status: 'issued',
+      question: JSON.parse(JSON.stringify(rec.question)),
+      variant,
+      replayed: flags.replayed,
+      reused: flags.reused,
+    };
+  }
+
+  async requestQuestionVariant(
+    lessonId: string,
+    baseQuestionId: string,
+    requestKey: string,
+    _context?: { courseId?: string; skillId?: string },
+  ): Promise<RequestQuestionVariantResult> {
+    const replay = this.issuedVariants.find((v) => v.requestKey === requestKey);
+    if (replay) {
+      return this.toIssuedResult(replay, { replayed: true, reused: false });
+    }
+
+    // Map variant question ID back to root base ID
+    const byVariant = this.issuedVariants.find(
+      (v) => v.lessonId === lessonId && v.variantQuestionId === baseQuestionId,
+    );
+    const rootId = byVariant ? byVariant.baseQuestionId : baseQuestionId;
+
+    const existingActive = this.issuedVariants.find(
+      (v) => v.lessonId === lessonId && v.baseQuestionId === rootId && v.status === 'active',
+    );
+    if (existingActive) {
+      return this.toIssuedResult(existingActive, { replayed: false, reused: true });
+    }
+
+    const latest = this.getEffectiveLatestForBase(lessonId, rootId);
+    if (latest === null || latest === true) {
+      return { status: 'not_needed' };
+    }
+
+    const { lesson, courseLessons } = await this.resolveDemoLessonAndPool(lessonId);
+    if (!lesson) return { status: 'exhausted' };
+
+    const stepQuestions = lesson.steps
+      .map((s) => s.interactiveQuestion)
+      .filter((q): q is Question => Boolean(q));
+    let base: Question | undefined =
+      stepQuestions.find((q) => q.id === rootId) ??
+      (lesson.reinforcementExercise?.id === rootId ? lesson.reinforcementExercise : undefined) ??
+      (lesson.alternateExercise?.id === rootId ? lesson.alternateExercise : undefined);
+    if (!base) return { status: 'exhausted' };
+
+    const gradedSkillId = lesson.skillId;
+    const stepQuestionIds = new Set(stepQuestions.map((q) => q.id));
+
+    const catalog: PoolCandidate[] = [];
+    for (const l of courseLessons) {
+      if (l.reinforcementExercise) {
+        catalog.push({
+          question: l.reinforcementExercise,
+          gradedSkillId: l.skillId,
+          source: 'lesson_reinforcement',
+          lessonId: l.id,
+          moduleId: l.moduleId,
+          topic: l.reinforcementExercise.topic,
+        });
+      }
+      if (l.alternateExercise) {
+        catalog.push({
+          question: l.alternateExercise,
+          gradedSkillId: l.skillId,
+          source: 'lesson_alternate',
+          lessonId: l.id,
+          moduleId: l.moduleId,
+          topic: l.alternateExercise.topic,
+        });
+      }
+    }
+
+    const priorForBase = this.issuedVariants.filter(
+      (v) => v.lessonId === lessonId && v.baseQuestionId === rootId,
+    );
+    const seenQuestionIds = new Set<string>([
+      rootId,
+      ...stepQuestionIds,
+      ...this.answerAttempts.map((a) => a.questionId),
+      ...priorForBase.map((v) => v.variantQuestionId),
+    ]);
+    const seenContentHashes = new Set<string>([
+      computeQuestionContentHash(base.text, base.contextSnippet, base.options),
+      ...priorForBase.map((v) => v.contentHash),
+    ]);
+    const priorTexts = [base.text, ...priorForBase.map((v) => v.question.text)];
+    const lastCorrectIndex =
+      priorForBase.length > 0
+        ? priorForBase[priorForBase.length - 1].privateKey.correctIndex
+        : (base.correctIndex ?? -1);
+    const attemptNo = priorForBase.length + 1;
+
+    const history: VariantHistory = {
+      seenQuestionIds,
+      seenContentHashes,
+      priorTexts,
+      lastCorrectIndex,
+      attemptCount: priorForBase.length,
+    };
+
+    const result = await issueVariant({
+      base,
+      gradedSkillId,
+      lessonId,
+      lessonStepQuestionIds: stepQuestionIds,
+      moduleId: lesson.moduleId,
+      topic: base.topic,
+      userId: this.profile.id,
+      catalog,
+      templates: DEMO_VARIANT_TEMPLATES,
+      history,
+      seedFor: (tryNo) => deriveDemoSeed(this.profile.id, rootId, attemptNo, tryNo),
+    });
+
+    if (result.status !== 'issued') {
+      return result;
+    }
+
+    const rec: DemoIssuedVariantRecord = {
+      issueId: `demo_issue_${lessonId}_${rootId}_${attemptNo}_${Date.now()}`,
+      lessonId,
+      courseId: lesson.courseId,
+      skillId: gradedSkillId,
+      baseQuestionId: rootId,
+      variantQuestionId: result.question.id,
+      kind: result.meta.kind,
+      templateId: result.meta.templateId ?? null,
+      generationSeed: result.meta.generationSeed,
+      contentHash: result.meta.contentHash,
+      attemptNo,
+      requestKey,
+      status: 'active',
+      question: result.question,
+      privateKey: {
+        correctIndex: result.meta.correctIndex,
+        acceptedAnswers: result.meta.acceptedAnswers,
+        explanation: result.meta.explanation,
+        explanationRu: result.meta.explanationRu,
+        wrongFeedback: result.meta.wrongFeedback,
+        wrongFeedbackRu: result.meta.wrongFeedbackRu,
+        matchPairs: result.meta.matchPairs,
+        orderedTokens: result.meta.orderedTokens,
+      },
+    };
+
+    this.issuedVariants.push(rec);
+    this.registerPrivateVariantGradingKey(rec);
+    this.saveTabProgress();
+    return this.toIssuedResult(rec, { replayed: false, reused: false });
+  }
+
+  async getLessonVariantState(lessonId: string): Promise<LessonQuestionVariantState[]> {
+    const { lesson } = await this.resolveDemoLessonAndPool(lessonId);
+    if (!lesson) return [];
+
+    const baseIds = new Set<string>();
+    for (const step of lesson.steps) {
+      if (step.interactiveQuestion?.id) baseIds.add(step.interactiveQuestion.id);
+    }
+    if (lesson.reinforcementExercise?.id) baseIds.add(lesson.reinforcementExercise.id);
+
+    const states: LessonQuestionVariantState[] = [];
+    for (const baseQuestionId of baseIds) {
+      const active = this.issuedVariants.find(
+        (v) => v.lessonId === lessonId && v.baseQuestionId === baseQuestionId && v.status === 'active',
+      );
+      if (active) {
+        const res = this.toIssuedResult(active, { reused: true });
+        if (res.status === 'issued') {
+          states.push({
+            baseQuestionId,
+            state: 'active_variant',
+            activeVariant: { question: res.question, variant: res.variant },
+          });
+          continue;
+        }
+      }
+
+      const latest = this.getEffectiveLatestForBase(lessonId, baseQuestionId);
+      if (latest !== null) {
+        states.push({
+          baseQuestionId,
+          state: latest ? 'mastered' : 'needs_variant',
+        });
+      }
+    }
+    return states;
   }
 }
 

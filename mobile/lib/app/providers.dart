@@ -1187,6 +1187,8 @@ class SelfAssessmentSnapshot {
   });
 }
 
+enum VariantRequestStatus { idle, loading, exhausted, error }
+
 class LessonSessionState {
   final Lesson? lesson;
   final bool isLoading;
@@ -1204,6 +1206,11 @@ class LessonSessionState {
   final LessonAnswerResult? answerResult;
   final Map<String, int> consecutiveMistakesBySkill;
   final Map<String, int> consecutiveMistakesByQuestion;
+  final Map<String, String> variantBaseByQuestionId;
+  final Map<String, int> variantAttemptCountByBase;
+  final Set<String> needsVariantQuestionIds;
+  final VariantRequestStatus variantStatus;
+  final String? variantError;
   final bool isSubmittingAnswer;
   final bool showReinforcementSheet;
   final ReinforcementResult? reinforcementResult;
@@ -1227,6 +1234,11 @@ class LessonSessionState {
     this.answerResult,
     this.consecutiveMistakesBySkill = const {},
     this.consecutiveMistakesByQuestion = const {},
+    this.variantBaseByQuestionId = const {},
+    this.variantAttemptCountByBase = const {},
+    this.needsVariantQuestionIds = const {},
+    this.variantStatus = VariantRequestStatus.idle,
+    this.variantError,
     this.isSubmittingAnswer = false,
     this.showReinforcementSheet = false,
     this.reinforcementResult,
@@ -1251,6 +1263,11 @@ class LessonSessionState {
     LessonAnswerResult? answerResult,
     Map<String, int>? consecutiveMistakesBySkill,
     Map<String, int>? consecutiveMistakesByQuestion,
+    Map<String, String>? variantBaseByQuestionId,
+    Map<String, int>? variantAttemptCountByBase,
+    Set<String>? needsVariantQuestionIds,
+    VariantRequestStatus? variantStatus,
+    String? variantError,
     bool? isSubmittingAnswer,
     bool? showReinforcementSheet,
     ReinforcementResult? reinforcementResult,
@@ -1258,6 +1275,7 @@ class LessonSessionState {
     String? lessonError,
     bool clearAnswerResult = false,
     bool clearAnswerError = false,
+    bool clearVariantError = false,
     bool clearSelectedOption = false,
     bool clearTextAnswer = false,
     bool clearRichExerciseState = false,
@@ -1298,6 +1316,16 @@ class LessonSessionState {
           consecutiveMistakesBySkill ?? this.consecutiveMistakesBySkill,
       consecutiveMistakesByQuestion:
           consecutiveMistakesByQuestion ?? this.consecutiveMistakesByQuestion,
+      variantBaseByQuestionId:
+          variantBaseByQuestionId ?? this.variantBaseByQuestionId,
+      variantAttemptCountByBase:
+          variantAttemptCountByBase ?? this.variantAttemptCountByBase,
+      needsVariantQuestionIds:
+          needsVariantQuestionIds ?? this.needsVariantQuestionIds,
+      variantStatus: variantStatus ?? this.variantStatus,
+      variantError: clearVariantError
+          ? null
+          : (variantError ?? this.variantError),
       isSubmittingAnswer: isSubmittingAnswer ?? this.isSubmittingAnswer,
       showReinforcementSheet:
           showReinforcementSheet ?? this.showReinforcementSheet,
@@ -1318,6 +1346,12 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
   final Set<String> _passedQuestionIds = {};
   final Set<String> _attemptedQuestionIds = {};
   final Map<String, LessonAnswerResult> _pendingSubmittedResults = {};
+  final Map<
+    String,
+    ({int session, String requestKey, Future<RequestQuestionVariantResult>? future})
+  >
+  _pendingVariantRequests = {};
+  int _variantKeySeq = 0;
   ReinforcementResult? _completedReinforcement;
   String? _lastLessonId;
 
@@ -1347,6 +1381,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     _passedQuestionIds.clear();
     _attemptedQuestionIds.clear();
     _pendingSubmittedResults.clear();
+    _pendingVariantRequests.clear();
     _completedReinforcement = null;
     _lastLessonId = lessonId;
     final resolvedLocale = _resolveLocale(uiLocale);
@@ -1378,11 +1413,58 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
           ? 0
           : rawRestoredStep.clamp(0, lesson.steps.length - 1);
       if (!mounted || generation != _lessonGeneration) return;
+      var effectiveLesson = lesson;
+      final restoredBaseMap = <String, String>{};
+      final restoredAttemptMap = <String, int>{};
+      final restoredNeedsVariant = <String>{};
+      try {
+        final variantStates = await ref
+            .read(learnerRepositoryProvider)
+            .getLessonVariantState(lesson.id);
+        if (!mounted || generation != _lessonGeneration) return;
+        if (variantStates.isNotEmpty) {
+          final byBase = <String, LessonQuestionVariantState>{
+            for (final entry in variantStates) entry.baseQuestionId: entry,
+          };
+          final updatedSteps = lesson.steps.map((step) {
+            final q = step.interactiveQuestion;
+            if (q == null) return step;
+            final entry = byBase[q.id];
+            if (entry == null) return step;
+            if (entry.state == LessonVariantStateKind.activeVariant &&
+                entry.activeVariantQuestion != null &&
+                entry.activeVariantMeta != null) {
+              restoredBaseMap[entry.activeVariantQuestion!.id] =
+                  entry.baseQuestionId;
+              restoredAttemptMap[entry.baseQuestionId] =
+                  entry.activeVariantMeta!.attemptNo;
+              return step.copyWithQuestion(entry.activeVariantQuestion!);
+            }
+            if (entry.state == LessonVariantStateKind.needsVariant) {
+              restoredNeedsVariant.add(entry.baseQuestionId);
+              _attemptedQuestionIds.add(entry.baseQuestionId);
+            } else if (entry.state == LessonVariantStateKind.mastered) {
+              _passedQuestionIds.add(entry.baseQuestionId);
+              _attemptedQuestionIds.add(entry.baseQuestionId);
+            }
+            return step;
+          }).toList(growable: false);
+          effectiveLesson = lesson.copyWithSteps(updatedSteps);
+        }
+      } catch (_) {
+        // Non-blocking: lesson remains usable if variant-state read fails.
+      }
+      if (!mounted || generation != _lessonGeneration) return;
       state = LessonSessionState(
-        lesson: lesson,
+        lesson: effectiveLesson,
         currentStepIndex: restoredStep,
         selectedOptionIndex: null,
         answerResult: null,
+        variantBaseByQuestionId: restoredBaseMap,
+        variantAttemptCountByBase: restoredAttemptMap,
+        needsVariantQuestionIds: restoredNeedsVariant,
+        variantStatus: VariantRequestStatus.idle,
+        variantError: null,
         isSubmittingAnswer: false,
         lessonError: null,
       );
@@ -1434,6 +1516,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         clearRichExerciseState: true,
         clearAnswerResult: true,
         clearAnswerError: true,
+        variantStatus: VariantRequestStatus.idle,
+        clearVariantError: true,
         clearReinforcementResult: true,
         showReinforcementSheet: false,
       );
@@ -1488,6 +1572,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         clearRichExerciseState: true,
         clearAnswerResult: true,
         clearAnswerError: true,
+        variantStatus: VariantRequestStatus.idle,
+        clearVariantError: true,
         clearReinforcementResult: true,
         showReinforcementSheet: false,
       );
@@ -1558,6 +1644,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       clearRichExerciseState: true,
       clearAnswerResult: true,
       clearAnswerError: true,
+      variantStatus: VariantRequestStatus.idle,
+      clearVariantError: true,
       clearReinforcementResult: true,
       showReinforcementSheet: false,
     );
@@ -1588,6 +1676,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       clearRichExerciseState: true,
       clearAnswerResult: true,
       clearAnswerError: true,
+      variantStatus: VariantRequestStatus.idle,
+      clearVariantError: true,
       clearReinforcementResult: true,
       showReinforcementSheet: false,
     );
@@ -1611,6 +1701,16 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     return lesson.steps[state.currentStepIndex];
   }
 
+  String _baseQuestionIdFor(String questionId) =>
+      state.variantBaseByQuestionId[questionId] ?? questionId;
+
+  bool _isLockedAfterMistake(Question? question) {
+    if (question == null || question.isSelfAssessed) return false;
+    final baseId = _baseQuestionIdFor(question.id);
+    if (state.needsVariantQuestionIds.contains(baseId)) return true;
+    return state.answerResult != null && !state.answerResult!.isCorrect;
+  }
+
   void selectOption(int index) {
     final lesson = state.lesson;
     if (lesson == null || state.isSubmittingAnswer || state.isCompleted) return;
@@ -1618,10 +1718,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     if (question == null || index < 0 || index >= question.options.length) {
       return;
     }
-    if (!lesson.requiresMastery &&
-        state.answerResult != null &&
-        !state.answerResult!.isCorrect &&
-        state.selectedOptionIndex == index) {
+    if (_isLockedAfterMistake(question)) {
       return;
     }
     state = state.copyWith(
@@ -1634,6 +1731,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
   void setTextAnswer(String value) {
     final lesson = state.lesson;
     if (lesson == null || state.isSubmittingAnswer || state.isCompleted) return;
+    final question = _activeStep(lesson)?.interactiveQuestion;
+    if (_isLockedAfterMistake(question)) return;
     state = state.copyWith(
       textAnswer: value,
       clearAnswerResult: true,
@@ -1644,6 +1743,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
   void selectMatchLeft(String leftId) {
     final lesson = state.lesson;
     if (lesson == null || state.isSubmittingAnswer || state.isCompleted) return;
+    final question = _activeStep(lesson)?.interactiveQuestion;
+    if (_isLockedAfterMistake(question)) return;
     state = state.copyWith(
       activeMatchLeftId: leftId,
       clearAnswerResult: true,
@@ -1656,6 +1757,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     if (lesson == null || state.isSubmittingAnswer || state.isCompleted) return;
     final question = _activeStep(lesson)?.interactiveQuestion;
     if (question == null || question.mode != QuestionMode.wordMatch) return;
+    if (_isLockedAfterMistake(question)) return;
 
     var targetLeftId = state.activeMatchLeftId;
     if (targetLeftId == null) {
@@ -1694,6 +1796,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
   void addOrderToken(String token) {
     final lesson = state.lesson;
     if (lesson == null || state.isSubmittingAnswer || state.isCompleted) return;
+    final question = _activeStep(lesson)?.interactiveQuestion;
+    if (_isLockedAfterMistake(question)) return;
     final updated = List<String>.from(state.selectedOrderTokens)..add(token);
     state = state.copyWith(
       selectedOrderTokens: updated,
@@ -1705,6 +1809,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
   void removeOrderTokenAt(int index) {
     final lesson = state.lesson;
     if (lesson == null || state.isSubmittingAnswer || state.isCompleted) return;
+    final question = _activeStep(lesson)?.interactiveQuestion;
+    if (_isLockedAfterMistake(question)) return;
     if (index < 0 || index >= state.selectedOrderTokens.length) return;
     final updated = List<String>.from(state.selectedOrderTokens)
       ..removeAt(index);
@@ -1717,6 +1823,9 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
 
   void resetOrderTokens() {
     if (state.isSubmittingAnswer || state.isCompleted) return;
+    final lesson = state.lesson;
+    final question = lesson == null ? null : _activeStep(lesson)?.interactiveQuestion;
+    if (_isLockedAfterMistake(question)) return;
     state = state.copyWith(
       selectedOrderTokens: const [],
       clearAnswerResult: true,
@@ -1763,6 +1872,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     final currentStep = _activeStep(lesson);
     final question = currentStep?.interactiveQuestion;
     if (question == null) return;
+    if (_isLockedAfterMistake(question)) return;
+    final baseQuestionId = _baseQuestionIdFor(question.id);
 
     final isTextOrSelf = question.usesTextEvaluation || question.isSelfAssessed;
     final isWordMatch = question.mode == QuestionMode.wordMatch;
@@ -1844,6 +1955,10 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         state.consecutiveMistakesByQuestion,
       );
       _attemptedQuestionIds.add(question.id);
+      _attemptedQuestionIds.add(baseQuestionId);
+      final updatedNeedsVariant = Set<String>.from(
+        state.needsVariantQuestionIds,
+      );
       Map<String, SelfAssessmentSnapshot>? updatedSnapshots;
       if (question.isSelfAssessed) {
         updatedSnapshots = Map<String, SelfAssessmentSnapshot>.from(
@@ -1863,7 +1978,10 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       if (result.isCorrect) {
         updatedSkillStreaks[question.skillId] = 0;
         updatedQuestionStreaks[question.id] = 0;
+        updatedQuestionStreaks[baseQuestionId] = 0;
         _passedQuestionIds.add(question.id);
+        _passedQuestionIds.add(baseQuestionId);
+        updatedNeedsVariant.remove(baseQuestionId);
         if (completedOnFinalStep) {
           final completed = await _completeLesson(
             lesson,
@@ -1897,6 +2015,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
               selfAssessmentByQuestionId: updatedSnapshots,
               consecutiveMistakesBySkill: updatedSkillStreaks,
               consecutiveMistakesByQuestion: updatedQuestionStreaks,
+              needsVariantQuestionIds: updatedNeedsVariant,
             );
             return;
           }
@@ -1907,6 +2026,13 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
             (updatedSkillStreaks[question.skillId] ?? 0) + 1;
         updatedQuestionStreaks[question.id] =
             (updatedQuestionStreaks[question.id] ?? 0) + 1;
+        if (baseQuestionId != question.id) {
+          updatedQuestionStreaks[baseQuestionId] =
+              (updatedQuestionStreaks[baseQuestionId] ?? 0) + 1;
+        }
+        if (!question.isSelfAssessed) {
+          updatedNeedsVariant.add(baseQuestionId);
+        }
       }
       if (!completedOnFinalStep) {
         await ref
@@ -1936,6 +2062,9 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         selfAssessmentByQuestionId: updatedSnapshots,
         consecutiveMistakesBySkill: updatedSkillStreaks,
         consecutiveMistakesByQuestion: updatedQuestionStreaks,
+        needsVariantQuestionIds: updatedNeedsVariant,
+        variantStatus: VariantRequestStatus.idle,
+        clearVariantError: true,
         clearAnswerError: true,
       );
     } catch (_) {
@@ -1954,6 +2083,146 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
             ? 'Не удалось проверить ответ. Проверьте интернет и попробуйте снова.'
             : 'Javobni tekşirib bölmadi. Internetni tekşirib, qayta urinib köring.',
       );
+    }
+  }
+
+  Future<RequestQuestionVariantResult?> retryWithNewVariant({
+    String? uiLocale,
+  }) async {
+    final lesson = state.lesson;
+    if (lesson == null || state.isSubmittingAnswer || state.isCompleted) {
+      return null;
+    }
+    final stepIdx = state.currentStepIndex;
+    final question = _activeStep(lesson)?.interactiveQuestion;
+    if (question == null || question.isSelfAssessed) return null;
+
+    final baseId = _baseQuestionIdFor(question.id);
+    final canRequest =
+        (state.answerResult != null && !state.answerResult!.isCorrect) ||
+        state.needsVariantQuestionIds.contains(baseId);
+    if (!canRequest) return null;
+
+    final session = _lessonGeneration;
+    final stepGen = _stepGeneration;
+    final attemptNo = (state.variantAttemptCountByBase[baseId] ?? 0) + 1;
+    final pendingKey = '${lesson.id}:$baseId:$attemptNo';
+    final existing = _pendingVariantRequests[pendingKey];
+    if (existing != null &&
+        existing.session == session &&
+        existing.future != null) {
+      return existing.future;
+    }
+
+    final resolvedLocale = _resolveLocale(uiLocale);
+    final requestKey = (existing != null && existing.session == session)
+        ? existing.requestKey
+        : 'vr_${DateTime.now().microsecondsSinceEpoch}_${++_variantKeySeq}';
+
+    state = state.copyWith(
+      variantStatus: VariantRequestStatus.loading,
+      clearVariantError: true,
+      clearAnswerError: true,
+    );
+
+    final repo = ref.read(learnerRepositoryProvider);
+    final future = () async {
+      try {
+        final res = await repo.requestQuestionVariant(
+          lessonId: lesson.id,
+          baseQuestionId: baseId,
+          requestKey: requestKey,
+          courseId: lesson.courseId,
+          skillId: lesson.skillId,
+        );
+        _pendingVariantRequests.remove(pendingKey);
+        if (!mounted ||
+            session != _lessonGeneration ||
+            stepGen != _stepGeneration ||
+            state.lesson?.id != lesson.id ||
+            state.currentStepIndex != stepIdx) {
+          return res;
+        }
+        if (res.status == RequestQuestionVariantStatus.issued &&
+            res.question != null &&
+            res.variant != null) {
+          final latestLesson = state.lesson!;
+          final updatedSteps = List<LessonStep>.from(latestLesson.steps);
+          updatedSteps[stepIdx] = updatedSteps[stepIdx].copyWithQuestion(
+            res.question!,
+          );
+          final nextBaseMap = Map<String, String>.from(
+            state.variantBaseByQuestionId,
+          )..[res.question!.id] = baseId;
+          final nextAttemptMap = Map<String, int>.from(
+            state.variantAttemptCountByBase,
+          )..[baseId] = res.variant!.attemptNo > attemptNo
+                ? res.variant!.attemptNo
+                : attemptNo;
+          final nextNeeds = Set<String>.from(state.needsVariantQuestionIds)
+            ..remove(baseId);
+          _answerGeneration++;
+          state = state.copyWith(
+            lesson: latestLesson.copyWithSteps(updatedSteps),
+            variantBaseByQuestionId: nextBaseMap,
+            variantAttemptCountByBase: nextAttemptMap,
+            needsVariantQuestionIds: nextNeeds,
+            clearSelectedOption: true,
+            clearTextAnswer: true,
+            clearRichExerciseState: true,
+            clearAnswerResult: true,
+            clearAnswerError: true,
+            variantStatus: VariantRequestStatus.idle,
+            clearVariantError: true,
+          );
+        } else if (res.status == RequestQuestionVariantStatus.exhausted) {
+          final nextNeeds = Set<String>.from(state.needsVariantQuestionIds)
+            ..add(baseId);
+          state = state.copyWith(
+            needsVariantQuestionIds: nextNeeds,
+            variantStatus: VariantRequestStatus.exhausted,
+            clearVariantError: true,
+          );
+        } else {
+          final nextNeeds = Set<String>.from(state.needsVariantQuestionIds)
+            ..remove(baseId);
+          state = state.copyWith(
+            needsVariantQuestionIds: nextNeeds,
+            variantStatus: VariantRequestStatus.idle,
+            clearVariantError: true,
+          );
+        }
+        return res;
+      } catch (_) {
+        _pendingVariantRequests[pendingKey] = (
+          session: session,
+          requestKey: requestKey,
+          future: null,
+        );
+        if (mounted &&
+            session == _lessonGeneration &&
+            stepGen == _stepGeneration) {
+          state = state.copyWith(
+            variantStatus: VariantRequestStatus.error,
+            variantError: resolvedLocale == 'ru'
+                ? 'Не удалось загрузить новое задание. Повторите попытку.'
+                : 'Yangi topshiriqni yuklab bo‘lmadi. Qayta urinib ko‘ring.',
+          );
+        }
+        rethrow;
+      }
+    }();
+
+    _pendingVariantRequests[pendingKey] = (
+      session: session,
+      requestKey: requestKey,
+      future: future,
+    );
+
+    try {
+      return await future;
+    } catch (_) {
+      return null;
     }
   }
 
@@ -2001,8 +2270,12 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
           question.usesOptionSelection &&
           (question.options.length < 2 ||
               question.options.any((option) => option.trim().isEmpty));
+      final isIssuedVariant = state.variantBaseByQuestionId.containsKey(
+        question.id,
+      );
       final invalidText =
           question.usesTextEvaluation &&
+          !isIssuedVariant &&
           !SupabaseConfig.hasRemoteConfiguration &&
           !question.acceptedAnswers.any((answer) => answer.trim().isNotEmpty);
       final invalidWordMatch =
@@ -2045,6 +2318,9 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     final requiredCorrectAnswers = isModularCourse
         ? (requiredIds.length * 0.8).ceil()
         : requiredIds.length;
+    final passedStepCount = requiredQuestions
+        .where((q) => _passedQuestionIds.contains(q.id))
+        .length;
     final assessmentRequirementsMet = isTysMock
         ? (_attemptedQuestionIds.containsAll(requiredIds) &&
               requiredQuestions.every((q) {
@@ -2053,7 +2329,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
                 return snap != null && snap.words >= q.minWords!;
               }))
         : isModularCourse
-        ? _passedQuestionIds.length >= requiredCorrectAnswers
+        ? passedStepCount >= requiredCorrectAnswers
         : _passedQuestionIds.containsAll(requiredIds);
     if (requiredIds.isEmpty ||
         hasInvalidAssessment ||

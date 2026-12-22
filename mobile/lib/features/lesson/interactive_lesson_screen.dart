@@ -20,6 +20,7 @@ import '../../domain/assessment/tys_scoring.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/entities/lesson.dart';
 import '../../domain/entities/question.dart';
+import '../../domain/repositories/i_learner_repository.dart';
 import '../../domain/usecases/submit_lesson_answer_use_case.dart';
 import '../ai_tutor/ai_tutor_screen.dart';
 import '../ai_tutor/yolchi_ai_sheet.dart';
@@ -940,15 +941,24 @@ class _InteractiveLessonScreenState
                                   isTurkishTysMock(lesson)) ||
                               (lesson.requiresMastery &&
                                   lesson.alternateExercise == null));
-                      final wrongRevealNonMastery =
-                          !lesson.requiresMastery &&
+                      final baseId = q != null
+                          ? (lessonState.variantBaseByQuestionId[q.id] ?? q.id)
+                          : '';
+                      final stepNeedsVariant =
+                          q != null &&
+                          !q.isSelfAssessed &&
+                          lessonState.needsVariantQuestionIds.contains(baseId);
+                      final wrongRevealLocked =
+                          q != null &&
+                          !q.isSelfAssessed &&
                           !isTurkishTysMock(lesson) &&
-                          lessonState.answerResult != null &&
-                          !lessonState.answerResult!.isCorrect;
+                          (stepNeedsVariant ||
+                              (lessonState.answerResult != null &&
+                                  !lessonState.answerResult!.isCorrect));
                       final quizCtaDisabled =
                           ((!hasQuizInput || lessonState.isSubmittingAnswer) &&
                               !canAdvanceAfterQuiz) ||
-                          (!canAdvanceAfterQuiz && wrongRevealNonMastery);
+                          (!canAdvanceAfterQuiz && wrongRevealLocked);
 
                       final primaryAction = q != null
                           ? SizedBox(
@@ -1081,6 +1091,14 @@ class _InteractiveLessonScreenState
     final selectedIdx = lessonState.selectedOptionIndex;
     final result = lessonState.answerResult;
     final reveal = result != null && !result.isCorrect;
+    final baseQuestionId =
+        lessonState.variantBaseByQuestionId[question.id] ?? question.id;
+    final stepNeedsVariant =
+        !question.isSelfAssessed &&
+        lessonState.needsVariantQuestionIds.contains(baseQuestionId);
+    final showNeedsVariantGate = stepNeedsVariant && result == null;
+    final isOldQuestionLocked =
+        stepNeedsVariant || (reveal && !question.isSelfAssessed);
     final correctText = result?.correctOption ?? '';
     final isRu = lang == 'ru';
     final activeStep = lessonState.lesson != null &&
@@ -1277,11 +1295,13 @@ class _InteractiveLessonScreenState
           ],
           const SizedBox(height: 16),
 
-          if (question.usesTextEvaluation) ...[
+          if (showNeedsVariantGate) ...[
+            _buildNeedsVariantGate(context, lang, lessonState, c, s),
+          ] else if (question.usesTextEvaluation) ...[
             TextField(
               key: const Key('free_text_answer_input'),
               controller: _textController,
-              enabled: !lessonState.isSubmittingAnswer,
+              enabled: !lessonState.isSubmittingAnswer && !isOldQuestionLocked,
               textInputAction: TextInputAction.done,
               style: AppTypography.ui(
                 fontSize: 15,
@@ -1562,7 +1582,9 @@ class _InteractiveLessonScreenState
                         : c.paper,
                     borderRadius: BorderRadius.circular(14),
                     child: InkWell(
-                      onTap: lessonState.isSubmittingAnswer
+                      onTap:
+                          (lessonState.isSubmittingAnswer ||
+                              isOldQuestionLocked)
                           ? null
                           : () => notifier.selectOption(idx),
                       borderRadius: BorderRadius.circular(14),
@@ -2043,16 +2065,163 @@ class _InteractiveLessonScreenState
     );
   }
 
+  Widget _buildNeedsVariantGate(
+    BuildContext context,
+    String lang,
+    LessonSessionState lessonState,
+    AppSemanticColors c,
+    AppStrings s,
+  ) {
+    final lesson = lessonState.lesson;
+    final isFinalStep =
+        lesson == null || lessonState.currentStepIndex >= lesson.steps.length - 1;
+    final isLoading =
+        lessonState.variantStatus == VariantRequestStatus.loading;
+    final isExhausted =
+        lessonState.variantStatus == VariantRequestStatus.exhausted;
+    final isError = lessonState.variantStatus == VariantRequestStatus.error;
+
+    return Container(
+      key: const Key('needs_variant_gate'),
+      width: double.infinity,
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: Color.alphaBlend(c.brandSoft, c.paper),
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: c.brand.withValues(alpha: 0.35)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            s.needsVariantDescription,
+            style: AppTypography.ui(
+              fontSize: 13.5,
+              fontWeight: FontWeight.w700,
+              color: c.ink,
+              height: 1.4,
+            ),
+          ),
+          const SizedBox(height: 12),
+          if (isExhausted)
+            _buildExhaustedVariantCard(context, lang, isFinalStep, c, s)
+          else ...[
+            if (isError) ...[
+              Text(
+                lessonState.variantError ?? s.variantError,
+                style: AppTypography.ui(
+                  fontSize: 12.5,
+                  fontWeight: FontWeight.w600,
+                  color: c.errorText,
+                ),
+              ),
+              const SizedBox(height: 8),
+            ],
+            FilledButton.icon(
+              key: const Key('request_variant_btn'),
+              onPressed: isLoading
+                  ? null
+                  : () => _handleRetryVariant(context, lang),
+              icon: isLoading
+                  ? const SizedBox(
+                      width: 16,
+                      height: 16,
+                      child: CircularProgressIndicator(
+                        strokeWidth: 2,
+                        color: Colors.white,
+                      ),
+                    )
+                  : const Icon(Icons.refresh_rounded, size: 18),
+              label: Text(isLoading ? s.preparingVariant : s.getNewVariant),
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+
+  Widget _buildExhaustedVariantCard(
+    BuildContext context,
+    String lang,
+    bool isFinalStep,
+    AppSemanticColors c,
+    AppStrings s,
+  ) {
+    return Container(
+      key: const Key('variant_exhausted_notice'),
+      width: double.infinity,
+      padding: const EdgeInsets.all(12),
+      decoration: BoxDecoration(
+        color: Color.alphaBlend(c.warningSoft, c.paper),
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(color: c.warning.withValues(alpha: 0.45)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            s.variantExhaustedNotice,
+            style: AppTypography.ui(
+              fontSize: 12.5,
+              fontWeight: FontWeight.w600,
+              color: c.ink,
+              height: 1.4,
+            ),
+          ),
+          const SizedBox(height: 10),
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            children: [
+              OutlinedButton.icon(
+                key: const Key('recheck_variant_btn'),
+                onPressed: () => _handleRetryVariant(context, lang),
+                icon: const Icon(Icons.refresh_rounded, size: 16),
+                label: Text(s.recheckVariant),
+              ),
+              if (!isFinalStep)
+                FilledButton.icon(
+                  onPressed: () => _handleNextStep(context),
+                  icon: const Icon(Icons.arrow_forward_rounded, size: 16),
+                  label: Text(s.nextStep),
+                ),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+
+  Future<void> _handleRetryVariant(BuildContext context, String lang) async {
+    _clearInlineSuccess();
+    ScaffoldMessenger.of(context).clearSnackBars();
+    final res = await ref
+        .read(lessonSessionNotifierProvider.notifier)
+        .retryWithNewVariant(uiLocale: lang);
+    if (!mounted) return;
+    if (res?.status == RequestQuestionVariantStatus.issued) {
+      _textController.clear();
+    }
+  }
+
   Widget _buildInlineAnswerReveal(
     Question question,
     String lang,
     AppSemanticColors c,
     AppStrings s,
   ) {
-    final lessonState = ref.read(lessonSessionNotifierProvider);
+    final lessonState = ref.watch(lessonSessionNotifierProvider);
     final result = lessonState.answerResult;
     final lesson = lessonState.lesson;
     if (result == null || result.isCorrect) return const SizedBox.shrink();
+    final isFinalStep =
+        lesson == null || lessonState.currentStepIndex >= lesson.steps.length - 1;
+    final variantLoading =
+        lessonState.variantStatus == VariantRequestStatus.loading;
+    final variantExhausted =
+        lessonState.variantStatus == VariantRequestStatus.exhausted;
+    final variantError =
+        lessonState.variantStatus == VariantRequestStatus.error;
     final isRu = lang == 'ru';
     final isTextOrRich = !question.usesOptionSelection;
     final correctText = result.correctOption.isNotEmpty
@@ -2147,6 +2316,40 @@ class _InteractiveLessonScreenState
                 ),
               ),
             ],
+            const SizedBox(height: 8),
+            Container(
+              key: const Key('yolchi_next_example_hint'),
+              width: double.infinity,
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+              decoration: BoxDecoration(
+                color: Color.alphaBlend(c.brandSoft, c.paper),
+                borderRadius: BorderRadius.circular(10),
+                border: Border.all(color: c.brand.withValues(alpha: 0.25)),
+              ),
+              child: Text(
+                s.yolchiNextExampleHint,
+                style: AppTypography.ui(
+                  fontSize: 12,
+                  fontWeight: FontWeight.w700,
+                  color: c.brandStrong,
+                ),
+              ),
+            ),
+            if (variantExhausted) ...[
+              const SizedBox(height: 10),
+              _buildExhaustedVariantCard(context, lang, isFinalStep, c, s),
+            ],
+            if (variantError) ...[
+              const SizedBox(height: 8),
+              Text(
+                lessonState.variantError ?? s.variantError,
+                style: AppTypography.ui(
+                  fontSize: 12,
+                  fontWeight: FontWeight.w600,
+                  color: c.errorText,
+                ),
+              ),
+            ],
             if (hasRepeatedMistake) ...[
               const SizedBox(height: 10),
               Container(
@@ -2232,6 +2435,35 @@ class _InteractiveLessonScreenState
               spacing: 8,
               runSpacing: 8,
               children: [
+                if (!variantExhausted)
+                  FilledButton.icon(
+                    key: const Key('retry_new_variant_btn'),
+                    onPressed: variantLoading
+                        ? null
+                        : () => _handleRetryVariant(context, lang),
+                    style: FilledButton.styleFrom(
+                      minimumSize: const Size(44, 44),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 14,
+                        vertical: 10,
+                      ),
+                    ),
+                    icon: variantLoading
+                        ? const SizedBox(
+                            width: 16,
+                            height: 16,
+                            child: CircularProgressIndicator(
+                              strokeWidth: 2,
+                              color: Colors.white,
+                            ),
+                          )
+                        : const Icon(Icons.refresh_rounded, size: 16),
+                    label: Text(
+                      variantLoading
+                          ? s.preparingVariant
+                          : s.retryWithNewVariant,
+                    ),
+                  ),
                 OutlinedButton.icon(
                   onPressed: () => _openMistakeAnalysis(question, result, lang),
                   style: OutlinedButton.styleFrom(
@@ -2260,15 +2492,6 @@ class _InteractiveLessonScreenState
                   icon: const Icon(Icons.bolt_rounded, size: 16),
                   label: Text(s.reinforceTopicBtn),
                 ),
-                if (isCheckpointOrAlt)
-                  TextButton(
-                    onPressed: () =>
-                        _openReinforcementModal(context, useAlternate: true),
-                    style: TextButton.styleFrom(
-                      minimumSize: const Size(44, 44),
-                    ),
-                    child: Text(isRu ? 'Повторить упражнение' : 'Qayta maşq'),
-                  ),
               ],
             ),
           ],

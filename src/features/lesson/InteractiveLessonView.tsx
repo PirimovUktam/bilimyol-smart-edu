@@ -145,6 +145,10 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     completedPracticeStepIds,
     correctAnswerCount,
     consecutiveMistakes,
+    variantBaseByQuestionId,
+    needsVariantQuestionIds,
+    variantStatus,
+    variantError,
     loadLesson,
     clearSession,
     markPracticeStepCompleted,
@@ -157,7 +161,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     submitStructuredAnswer,
     submitSelfAssessment,
     updateSelfAssessmentRubric,
-    switchToAlternateExercise,
+    retryWithNewVariant,
     clearAnswerResult,
     openAIPanel,
     openReinforcement,
@@ -321,6 +325,15 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const isSentenceOrder = qType === 'sentence_order';
   const isSelfAssessed = qType === 'speaking_prompt' || qType === 'writing_prompt';
   const isChoiceQuestion = !isTextQuestion && !isWordMatch && !isSentenceOrder && !isSelfAssessed;
+  const activeBaseQuestionId = interactiveQ
+    ? (variantBaseByQuestionId[interactiveQ.id] ?? interactiveQ.id)
+    : '';
+  const stepNeedsVariant = Boolean(
+    interactiveQ && !isSelfAssessed && needsVariantQuestionIds.includes(activeBaseQuestionId),
+  );
+  const showNeedsVariantGate = stepNeedsVariant && !lastAnswerResult;
+  const isOldQuestionLocked =
+    Boolean(lastAnswerResult && !lastAnswerResult.isCorrect && !isSelfAssessed) || stepNeedsVariant;
 
   const localizedLessonTitle = (language === 'ru' && currentLesson.titleRu) ? currentLesson.titleRu : currentLesson.title;
   const localizedLessonSummary = (language === 'ru' && currentLesson.summaryRu) ? currentLesson.summaryRu : currentLesson.summary;
@@ -509,18 +522,26 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     }
   };
 
-  const handleRetryExercise = () => {
-    clearAnswerResult();
-    setPickedOption(null);
-    setMatchedPairs({});
-    setSelectedMatchLeft(null);
-    setOrderedTokenIndices([]);
-    setLocalInputError(null);
-    setHasSubmittedCurrent(false);
-    if (isTextQuestion) {
-      setTimeout(() => textInputRef.current?.focus(), 0);
-    } else if (isSelfAssessed) {
+  const handleRetryExercise = async () => {
+    if (isSelfAssessed) {
+      clearAnswerResult();
+      setLocalInputError(null);
+      setHasSubmittedCurrent(false);
       setTimeout(() => productiveInputRef.current?.focus(), 0);
+      return;
+    }
+    const res = await retryWithNewVariant();
+    if (res?.status === 'issued') {
+      setPickedOption(null);
+      setTextAnswer('');
+      setMatchedPairs({});
+      setSelectedMatchLeft(null);
+      setOrderedTokenIndices([]);
+      setLocalInputError(null);
+      setHasSubmittedCurrent(false);
+      if (isTextQuestion) {
+        setTimeout(() => textInputRef.current?.focus(), 0);
+      }
     }
   };
 
@@ -958,6 +979,72 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                   )}
                 </div>
 
+                {showNeedsVariantGate ? (
+                  <div
+                    data-testid="needs-variant-gate"
+                    className="space-y-3 rounded-2xl border border-brand/30 bg-sand p-5 text-sm text-ink"
+                  >
+                    <p className="font-semibold text-ink">{t('lesson.needsVariantDescription')}</p>
+                    {variantStatus === 'exhausted' ? (
+                      <div
+                        data-testid="variant-exhausted-notice"
+                        role="status"
+                        aria-live="polite"
+                        className="space-y-3 rounded-xl border border-amber-500/40 bg-paper p-4"
+                      >
+                        <p className="text-xs sm:text-sm font-medium text-ink">
+                          {t('lesson.variantExhaustedNotice')}
+                        </p>
+                        <div className="flex flex-wrap gap-2">
+                          <Button
+                            variant="outline"
+                            size="sm"
+                            onClick={() => void handleRetryExercise()}
+                            leftIcon={<RotateCcw className="w-4 h-4" />}
+                            className="min-h-11"
+                          >
+                            {t('lesson.recheckVariant')}
+                          </Button>
+                          {!isFinalStep && (
+                            <Button
+                              variant="primary"
+                              size="sm"
+                              onClick={() => void nextStep()}
+                              rightIcon={<ArrowRight className="w-4 h-4" />}
+                              className="min-h-11"
+                            >
+                              {t('lesson.nextStep')}
+                            </Button>
+                          )}
+                        </div>
+                      </div>
+                    ) : (
+                      <>
+                        {variantStatus === 'error' && (
+                          <p
+                            role="alert"
+                            className="rounded-xl border border-coral/35 bg-coral/10 px-3 py-2 text-xs font-semibold text-ink"
+                          >
+                            {variantError || t('lesson.variantError')}
+                          </p>
+                        )}
+                        <Button
+                          data-testid="request-variant-btn"
+                          variant="gradient"
+                          size="md"
+                          isLoading={variantStatus === 'loading'}
+                          disabled={variantStatus === 'loading'}
+                          onClick={() => void handleRetryExercise()}
+                          leftIcon={<RotateCcw className="w-4 h-4" />}
+                          className="min-h-11 font-bold"
+                        >
+                          {variantStatus === 'loading' ? t('lesson.preparingVariant') : t('lesson.getNewVariant')}
+                        </Button>
+                      </>
+                    )}
+                  </div>
+                ) : (
+                <>
                 {/* Mode 1 & 2: text_input & fill_blank */}
                 {isTextQuestion && (
                   <form onSubmit={handleTextSubmit} className="space-y-3">
@@ -975,14 +1062,12 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       type="text"
                       value={textAnswer}
                       onChange={(e) => {
+                        if (isOldQuestionLocked) return;
                         setTextAnswer(e.target.value);
                         setLocalInputError(null);
-                        if (hasSubmittedCurrent && !lastAnswerResult?.isCorrect) {
-                          setHasSubmittedCurrent(false);
-                        }
                       }}
                       placeholder={t('lesson.answerPlaceholder')}
-                      disabled={isEvaluatingAnswer || (hasSubmittedCurrent && lastAnswerResult?.isCorrect === true)}
+                      disabled={isEvaluatingAnswer || hasSubmittedCurrent || isOldQuestionLocked}
                       autoComplete="off"
                       className="form-input min-h-11 px-4 py-3"
                     />
@@ -1267,9 +1352,11 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                     </div>
                   </div>
                 )}
+                </>
+                )}
                 </div>
 
-                {!hasSubmittedCurrent &&
+                {!showNeedsVariantGate && !hasSubmittedCurrent &&
                   ((isWordMatch && Object.keys(matchedPairs).length > 0) ||
                     (isSentenceOrder && orderedTokenIndices.length > 0)) && (
                     <div>
@@ -1422,28 +1509,55 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                               : t('lesson.incorrect'))}
                         </p>
 
-                        {currentLesson.alternateExercise &&
-                          !currentLesson.steps.some((step) => step.interactiveQuestion?.id === currentLesson.alternateExercise?.id) && (
-                          <div className="space-y-2 rounded-xl border border-amber/30 bg-amber/10 px-3 py-2.5">
-                            <p className="text-xs font-semibold text-ink">{t('lesson.checkpointRemedialNotice')}</p>
-                            <Button
-                              size="sm"
-                              variant="outline"
-                              onClick={() => {
-                                if (switchToAlternateExercise()) {
-                                  setPickedOption(null);
-                                  setTextAnswer('');
-                                  setMatchedPairs({});
-                                  setSelectedMatchLeft(null);
-                                  setOrderedTokenIndices([]);
-                                  setHasSubmittedCurrent(false);
-                                }
-                              }}
-                              className="min-h-11"
-                            >
-                              {t('lesson.tryAlternateVariant')}
-                            </Button>
+                        <p
+                          data-testid="yolchi-next-example-hint"
+                          className="rounded-xl border border-brand/25 bg-sand px-3 py-2 text-xs font-semibold text-brand-dark"
+                        >
+                          {t('lesson.yolchiNextExampleHint')}
+                        </p>
+
+                        {variantStatus === 'exhausted' && (
+                          <div
+                            data-testid="variant-exhausted-notice"
+                            role="status"
+                            aria-live="polite"
+                            className="space-y-2.5 rounded-xl border border-amber-500/40 bg-amber-500/10 px-3.5 py-3"
+                          >
+                            <p className="text-xs sm:text-sm font-medium text-ink">
+                              {t('lesson.variantExhaustedNotice')}
+                            </p>
+                            <div className="flex flex-wrap gap-2">
+                              <Button
+                                size="sm"
+                                variant="outline"
+                                onClick={() => void handleRetryExercise()}
+                                leftIcon={<RotateCcw className="w-4 h-4" />}
+                                className="min-h-11"
+                              >
+                                {t('lesson.recheckVariant')}
+                              </Button>
+                              {!isFinalStep && (
+                                <Button
+                                  size="sm"
+                                  variant="primary"
+                                  onClick={() => void nextStep()}
+                                  rightIcon={<ArrowRight className="w-4 h-4" />}
+                                  className="min-h-11"
+                                >
+                                  {t('lesson.nextStep')}
+                                </Button>
+                              )}
+                            </div>
                           </div>
+                        )}
+
+                        {variantStatus === 'error' && (
+                          <p
+                            role="alert"
+                            className="rounded-xl border border-coral/35 bg-coral/10 px-3 py-2 text-xs font-semibold text-ink"
+                          >
+                            {variantError || t('lesson.variantError')}
+                          </p>
                         )}
 
                         {consecutiveMistakes >= 2 && (
@@ -1502,12 +1616,13 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                 )}
 
                 {/* Quiz Submission Button */}
+                {!showNeedsVariantGate && (
                 <div className="pt-2 flex justify-end">
                   {!hasSubmittedCurrent ? (
                     <Button
                       variant="gradient"
                       size="lg"
-                      disabled={isSubmitDisabled}
+                      disabled={isSubmitDisabled || isOldQuestionLocked}
                       isLoading={isEvaluatingAnswer}
                       onClick={submitPrimary}
                       rightIcon={<ArrowRight className="w-5 h-5" />}
@@ -1515,14 +1630,23 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                     >{t('lesson.check')}</Button>
                   ) : (
                     <div className="flex flex-wrap items-center gap-3 w-full sm:w-auto">
-                      {!lastAnswerResult?.isCorrect && (
+                      {!lastAnswerResult?.isCorrect && variantStatus !== 'exhausted' && (
                         <Button
+                          data-testid="retry-new-variant-btn"
                           variant="outline"
                           size="md"
-                          onClick={handleRetryExercise}
+                          isLoading={variantStatus === 'loading'}
+                          disabled={variantStatus === 'loading'}
+                          onClick={() => void handleRetryExercise()}
                           leftIcon={<RotateCcw className="w-4 h-4" />}
                           className="min-h-11 flex-1 sm:flex-none"
-                        >{t('courses.retry')}</Button>
+                        >
+                          {variantStatus === 'loading'
+                            ? t('lesson.preparingVariant')
+                            : isSelfAssessed
+                            ? t('courses.retry')
+                            : t('lesson.retryWithNewVariant')}
+                        </Button>
                       )}
                       {canAdvanceAfterSubmit && (
                         <Button
@@ -1539,6 +1663,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                     </div>
                   )}
                 </div>
+                )}
               </div>
             )}
 
@@ -1974,6 +2099,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
         question={currentLesson.reinforcementExercise}
         courseId={currentLesson.courseId}
         skillId={currentLesson.reinforcementExercise.skillId || currentLesson.skillId}
+        lessonId={currentLesson.id}
         onSuccess={() => {
           closeReinforcement();
           onFinish();

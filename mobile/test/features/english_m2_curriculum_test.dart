@@ -323,7 +323,8 @@ void main() {
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
 
-      expect(find.text('Qayta maşq'), findsOneWidget);
+      expect(find.byKey(const Key('retry_new_variant_btn')), findsOneWidget);
+      expect(find.text('Yangi misol bilan qayta urinish'), findsOneWidget);
 
       // Speaking prompt self-assessment renders sample response & rubric checkboxes
       await container.read(lessonSessionNotifierProvider.notifier).startLesson('lesson_eng_a1_m1_speaking');
@@ -721,19 +722,31 @@ void main() {
         await tester.pumpAndSettle();
       }
 
-      // Single token -> partial hint
+      // Single token -> Tozalaş clears selection before submit
       await tester.tap(find.widgetWithText(ActionChip, 'They'));
       await tester.pumpAndSettle();
       expect(find.text('Tozalaş'), findsOneWidget);
+      await tester.tap(find.text('Tozalaş'));
+      await tester.pumpAndSettle();
+      expect(find.text('Tozalaş'), findsNothing);
       expect(tester.takeException(), isNull);
 
+      // Single token submitted -> partial hint + anti-resubmit variant retry CTA
+      await tester.tap(find.widgetWithText(ActionChip, 'They'));
+      await tester.pumpAndSettle();
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
       expect(find.textContaining('Gapdagi barça sözlarni tartiblang (1/6)'), findsOneWidget);
+      expect(find.byKey(const Key('retry_new_variant_btn')), findsOneWidget);
 
-      await tester.tap(find.text('Tozalaş'));
+      // Fresh session completes the full 6-token sentence cleanly
+      await container.read(learnerRepositoryProvider).resetAll();
+      await container.read(lessonSessionNotifierProvider.notifier).startLesson('lesson_eng_a1_m2_sentence_builder');
       await tester.pumpAndSettle();
-
+      while (find.text('Gapni tartib bilan tuzing:').evaluate().isEmpty) {
+        await tester.tap(find.text('Keyingi qadam'));
+        await tester.pumpAndSettle();
+      }
       for (final token in ['They', 'read', 'books', 'in', 'the', 'library.']) {
         await tester.tap(find.widgetWithText(ActionChip, token));
         await tester.pumpAndSettle();
@@ -773,7 +786,8 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(find.text('Mavzuni mustahkamlaş'), findsOneWidget);
-      expect(find.text('Qayta maşq'), findsOneWidget);
+      expect(find.byKey(const Key('retry_new_variant_btn')), findsOneWidget);
+      expect(find.text('Yangi misol bilan qayta urinish'), findsOneWidget);
 
       // Open ReinforcementSheet for q_eng_a1_u3_cp_reinf (skill_eng_listening)
       final reinfBtn = find.text('Mavzuni mustahkamlaş');

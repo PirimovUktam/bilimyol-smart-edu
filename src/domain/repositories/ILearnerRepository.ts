@@ -1,5 +1,5 @@
 import { LearnerProfile } from '../entities/LearnerProfile';
-import type { QuestionType } from '../entities/Question';
+import type { Question, QuestionType } from '../entities/Question';
 import { SkillScore } from '../entities/SkillScore';
 
 export interface AnswerAttemptRecord {
@@ -84,6 +84,35 @@ export interface DailyActivitySummary {
   correctAnswers?: number;
 }
 
+export interface VariantIssueMeta {
+  issueId: string;
+  baseQuestionId: string;
+  variantQuestionId: string;
+  kind: 'parametric' | 'pool' | 'ai';
+  templateId?: string | null;
+  attemptNo: number;
+}
+
+export type RequestQuestionVariantResult =
+  | {
+      status: 'issued';
+      question: Question;
+      variant: VariantIssueMeta;
+      replayed?: boolean;
+      reused?: boolean;
+    }
+  | { status: 'not_needed' }
+  | { status: 'exhausted' };
+
+export interface LessonQuestionVariantState {
+  baseQuestionId: string;
+  state: 'active_variant' | 'needs_variant' | 'mastered';
+  activeVariant?: {
+    question: Question;
+    variant: VariantIssueMeta;
+  };
+}
+
 export interface ILearnerRepository {
   /**
    * In-memory repositories can persist roadmap-node completion locally. The
@@ -120,5 +149,12 @@ export interface ILearnerRepository {
     rating: 'need_practice' | 'remembered',
     intervalsDays?: readonly number[],
   ): Promise<LearnerProfile>;
+  requestQuestionVariant?(
+    lessonId: string,
+    baseQuestionId: string,
+    requestKey: string,
+    context?: { courseId?: string; skillId?: string },
+  ): Promise<RequestQuestionVariantResult>;
+  getLessonVariantState?(lessonId: string): Promise<LessonQuestionVariantState[]>;
   resetAll(): Promise<LearnerProfile>;
 }

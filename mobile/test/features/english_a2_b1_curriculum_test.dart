@@ -37,9 +37,82 @@ import 'package:bilimyol_mobile/domain/entities/question.dart';
 import 'package:bilimyol_mobile/domain/entities/skill_score.dart';
 import 'package:bilimyol_mobile/domain/personalization/learning_start.dart';
 import 'package:bilimyol_mobile/domain/personalization/route_engine.dart';
+import 'package:bilimyol_mobile/domain/repositories/i_learner_repository.dart';
 import 'package:bilimyol_mobile/features/lesson/flashcard_deck_widget.dart';
 import 'package:bilimyol_mobile/features/lesson/interactive_lesson_screen.dart';
 import 'package:bilimyol_mobile/features/roadmap/roadmap_screen.dart';
+
+class _A2VariantRepo extends InMemoryLearnerRepository {
+  static const _varId = 'q_a2_dir_var_v2';
+
+  @override
+  Future<RequestQuestionVariantResult> requestQuestionVariant({
+    required String lessonId,
+    required String baseQuestionId,
+    required String requestKey,
+    String? courseId,
+    String? skillId,
+  }) async {
+    return RequestQuestionVariantResult(
+      status: RequestQuestionVariantStatus.issued,
+      question: Question(
+        id: _varId,
+        courseId: courseId ?? 'course_eng_01',
+        skillId: skillId ?? 'skill_eng_listening',
+        cefrLevel: 'A2',
+        text: 'How do you ask for directions to the station?',
+        options: const [
+          'Excuse me, how do I get to the station?',
+          'I am a station yesterday.',
+          'The station eats lunch.',
+          'Good night, station.',
+        ],
+        correctIndex: -1,
+        difficulty: QuestionDifficulty.easy,
+        explanation: '',
+      ),
+      variant: VariantIssueMeta(
+        issueId: 'iss_a2_dir_v2',
+        baseQuestionId: baseQuestionId,
+        variantQuestionId: _varId,
+        kind: 'pool',
+        attemptNo: 1,
+      ),
+    );
+  }
+
+  @override
+  Future<AnswerAttemptRecord> recordAnswerAttempt({
+    required String courseId,
+    required String skillId,
+    required String lessonId,
+    required String questionId,
+    required int selectedIndex,
+    required String selectedAnswer,
+    required bool isCorrect,
+  }) {
+    if (questionId == _varId) {
+      return super.recordAnswerAttempt(
+        courseId: courseId,
+        skillId: skillId,
+        lessonId: lessonId,
+        questionId: questionId,
+        selectedIndex: selectedIndex,
+        selectedAnswer: selectedAnswer,
+        isCorrect: selectedIndex == 0,
+      );
+    }
+    return super.recordAnswerAttempt(
+      courseId: courseId,
+      skillId: skillId,
+      lessonId: lessonId,
+      questionId: questionId,
+      selectedIndex: selectedIndex,
+      selectedAnswer: selectedAnswer,
+      isCorrect: isCorrect,
+    );
+  }
+}
 
 String _mobileRootPath() {
   final cwd = Directory.current.path;
@@ -549,6 +622,7 @@ void main() {
 
       final container = ProviderContainer(
         overrides: [
+          learnerRepositoryProvider.overrideWithValue(_A2VariantRepo()),
           lessonAudioControllerFactoryProvider.overrideWithValue(
             () => FakeLessonAudioController(),
           ),
@@ -687,6 +761,7 @@ void main() {
 
       final container = ProviderContainer(
         overrides: [
+          learnerRepositoryProvider.overrideWithValue(_A2VariantRepo()),
           lessonAudioControllerFactoryProvider.overrideWithValue(
             () => FakeLessonAudioController(),
           ),
@@ -734,10 +809,15 @@ void main() {
         findsOneWidget,
       );
 
-      // Now select correct answer and advance
-      final correctText = qMcq.options[qMcq.correctIndex];
-      await tester.scrollUntilVisible(find.text(correctText), 200);
-      await tester.tap(find.text(correctText));
+      // Request new variant, then select correct answer on the new variant and advance
+      final retryBtn = find.byKey(const Key('retry_new_variant_btn'));
+      await tester.ensureVisible(retryBtn);
+      await tester.tap(retryBtn);
+      await tester.pumpAndSettle();
+
+      const variantCorrectText = 'Excuse me, how do I get to the station?';
+      await tester.scrollUntilVisible(find.text(variantCorrectText), 200);
+      await tester.tap(find.text(variantCorrectText));
       await tester.pumpAndSettle();
       await tester.tap(find.text('TEKŞIRIŞ'));
       await tester.pumpAndSettle();
@@ -873,6 +953,7 @@ void main() {
       SharedPreferences.setMockInitialValues({});
       final container = ProviderContainer(
         overrides: [
+          learnerRepositoryProvider.overrideWithValue(_A2VariantRepo()),
           lessonAudioControllerFactoryProvider.overrideWithValue(
             () => FakeLessonAudioController(),
           ),
