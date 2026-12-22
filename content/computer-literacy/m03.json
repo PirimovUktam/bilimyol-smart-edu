@@ -17,7 +17,7 @@
       "introduction": "Kompyuter yoqilgach ish stoli paydo bo‘ladi, ilovalar ochiladi va fayllar saqlanadi. Windows shu ishlarning ortida qanday yordam berishini bilsangiz, kundalik amallar tushunarli bo‘ladi.",
       "explanation": [
         "Operatsion tizim kompyuterning asosiy dasturiy qatlami. Windows protsessor, xotira, ekran va boshqa qurilmalar bilan ishlashni muvofiqlashtiradi, fayllarga kirish va ilovalarni ishga tushirishga yo‘l beradi. Qurilma yoqilganda Windows ishga tushishi uchun vaqt kerak bo‘ladi.",
-        "Windows ilova bilan bir xil emas. Windows — muhit, Paint yoki brauzer esa alohida vazifa bajaradigan ilovalar. Bir nechta ilovadan foydalanib, ularning oynalari orasida almashishingiz mumkin. Dastur yangilanishi yoki qurilma xususiyatiga qarab ko‘rinish biroz farq qiladi.",
+        "Windows ilova bilan bir xil emas. Windows: muhit, Paint yoki brauzer esa alohida vazifa bajaradigan ilovalar. Bir nechta ilovadan foydalanib, ularning oynalari orasida almashishingiz mumkin. Dastur yangilanishi yoki qurilma xususiyatiga qarab ko‘rinish biroz farq qiladi.",
         "Windows 10 bilan hali ishlash mumkin, ammo uning odatiy qo‘llab-quvvatlashi 2025-yil 14-oktabrda tugagan. Microsoft kengaytirilgan xavfsizlik yangilanishlarini (ESU) alohida shartlarga mos qurilma va foydalanuvchilarga taklif qiladi. Maktab yoki ish qurilmasi bo‘lsa, yangilashni IT mas’uli bilan rejalashtiring va almashtirishdan oldin muhim fayllarni zaxiralang.",
         "Ishdan qisqa muddatga ketayotgan bo‘lsangiz Windows+L bilan qulflang. Akkauntni yopmoqchi bo‘lsangiz Start > profil belgisidan Sign outni tanlang. Ishni tugatgach fayllarni saqlab Start > Power > Shut downni tanlang. Restart qayta yuklaydi; u o‘chirish bilan bir xil emas."
       ],
@@ -345,7 +345,7 @@
       ],
       "introduction": "Dars hujjatini tez ochish kerak, lekin ish stolida ko‘p belgi bor. Desktop, Start va Taskbar nimaga xizmat qilishini bilish ilovaga yo‘l topishni osonlashtiradi.",
       "explanation": [
-        "Desktop — Windowsga kirgandan keyin ko‘rinadigan ish maydoni. Unda fon, yorliqlar, fayl va papkalar bo‘lishi mumkin. Yorliq dastur yoki faylning o‘ziga olib boradi; yorliqni o‘chirish odatda asl faylni o‘chirish bilan bir xil emas.",
+        "Desktop: Windowsga kirgandan keyin ko‘rinadigan ish maydoni. Unda fon, yorliqlar, fayl va papkalar bo‘lishi mumkin. Yorliq dastur yoki faylning o‘ziga olib boradi; yorliqni o‘chirish odatda asl faylni o‘chirish bilan bir xil emas.",
         "Start menyusi ilovalar, qidiruv va quvvat amallariga kirish beradi. Windows 11da Start tugmasi odatda Taskbar markazida, Windows 10da odatda chap tomonda turadi; foydalanuvchi joylashuvni o‘zgartirishi mumkin. Windows tugmasi Startni ochadi.",
         "Taskbar Windows 10da ekran chetiga ko‘chirilishi mumkin; Windows 11da odatda pastda turadi va belgilarini chap yoki markazga tekislash mumkin. U ochiq oynalar va mahkamlangan ilovalarni ko‘rsatadi. Belgini tanlab oynaga o‘ting; kontekst menyusidan ilovani Taskbarga mahkamlash yoki olib tashlash mumkin. Versiyaga qarab menyu ko‘rinishi farqlanadi."
       ],
@@ -991,7 +991,7 @@
       ],
       "introduction": "Kompyuterda ovoz balandligini yoki ekran yorqinligini o‘zgartirish kerak. Kerakli sozlama qayerdaligini bilmasangiz ham, Settings qidiruvi yo‘l topishga yordam beradi.",
       "explanation": [
-        "Settings — Windows tizim sozlamalarini boshqaradigan ilova. Windows 11da Start > Settings yoki Windows+I orqali ochiladi. Windows 10da ham Windows+I ishlaydi; kategoriyalar nomi va joyi versiya yangilanishiga qarab farq qilishi mumkin.",
+        "Settings: Windows tizim sozlamalarini boshqaradigan ilova. Windows 11da Start > Settings yoki Windows+I orqali ochiladi. Windows 10da ham Windows+I ishlaydi; kategoriyalar nomi va joyi versiya yangilanishiga qarab farq qilishi mumkin.",
         "Settings ichida System, Bluetooth & devices, Network & internet, Personalization, Apps, Accounts va boshqa bo‘limlar mavjud. Qidiruv maydoniga ‘sound’ yoki ‘display’ kabi so‘z yozib, mos natijani toping. Ruscha Windowsda sozlama nomlari rus tilida ko‘rinadi.",
         "Sozlamani o‘zgartirishdan oldin qaysi qurilma yoki foydalanuvchiga ta’sir qilishini o‘qing. Ba’zi amallar administrator ruxsati talab qiladi. Noma’lum qiymatni almashtirmang; tavsiya qilingan yoki mavjud holatni qayd qilib, zarur bo‘lsa kattalardan yoki IT yordamidan so‘rang."
       ],
