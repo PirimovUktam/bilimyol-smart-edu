@@ -1,27 +1,33 @@
 # BilimYo‘l Smart Edu — Universal Savol Variantlari Qamrov Hisoboti
 
 **Sana:** 2026-12-22  
-**Manba:** Staging Supabase (`ncidqtwzykziwcgbeyaw`, `public.lessons` + `public.questions`) va lokal `content/variants/question-templates.json` (`22` generator turi, `34` aniq xarita yozuvi).
+**Manba:** Staging Supabase (`ncidqtwzykziwcgbeyaw`, `public.lessons` + `public.questions` + `20261222700000`..`700700` migratsiyalari) va lokal `content/variants/` (`22` generator turi, `34` parametrik xarita, `108` ta tasdiqlangan ikki tilli amaliyot banki savoli).
 
 ---
 
-## 1. Fanlar kesimida halol qamrov jadvali
+## 1. Fanlar kesimida halol qamrov jadvali (6 ta nashr qilingan kurs — 0 `at_risk`)
 
-Quyidagi jadval har bir kursdagi nashr qilingan qadam savollari (`lessons.steps[].interactiveQuestion`) bo‘yicha qaysi ta’minot darajasi (Tier) ishlashini real baza ma’lumotlari asosida ko‘rsatadi:
+Quyidagi jadval Staging bazasidagi real nashr qilingan qadam savollari (`lessons.steps[].interactiveQuestion`) bo‘yicha 1-bosqich (Parametrik) va 2-bosqich (Pog‘onali Havza + 108 ta kuratsiya banki, Ranks 1–10) qamrovini **hatto AI kalitisiz (oflayn/demo)** holatda ko‘rsatadi:
 
-| Kurs (`course_id`) | Jami qadam savollari | O‘z-o‘zini baholash (`not_needed`) | 1-bosqich: Parametrik (`question-templates.json`) | 2-bosqich: Havza (`pool_eligible`) | 3-bosqich: Faqat AI (`ai_only_choice`) | Tugash xavfi (`at_risk`: havzasiz va AIsiz) |
+| Kurs (`course_id`) | Jami qadam savollari | O‘z-o‘zini baholash (`not_needed`) | 1-bosqich: Parametrik (`question-templates.json`) | 2-bosqich: Pog‘onali Havza + Bank (`Ranks 1–10`) | 3-bosqich: AI (`yolchi-tutor`, Production faol) | AIsiz tugash xavfi (`at_risk_without_ai`) |
 |---|---:|---:|---:|---:|---:|---:|
-| `course_math_01` | 395 | 0 | 20 *(17 Staging+lokal, 3 faqat SEED)* | 35 | 0 *(Matematikada AI taqiqlangan)* | 343 *(parametrik bilan qoplanmagan)* |
-| `course_physics_01` | 316 | 0 | 14 *(14/14 Staging+lokal)* | 154 | 162 *(14 tasidan boshqa tanlov savollari)* | 0 *(AI kaliti faol bo‘lsa)* |
-| `course_eng_01` | 115 | 16 | 0 | 52 | 22 | 25 *(matn/moslash/tartiblash havzasiz)* |
-| `course_computer_literacy_01` | 315 | 0 | 0 | 0 | 315 | 0 *(AI kaliti faol bo‘lsa)* |
-| `course_logic` | 24 | 0 | 0 | 24 | 0 | 0 |
-| `course_turkish_01` | 1 944 | 192 | 0 | 1 317 | 122 | 313 *(matn/moslash/tartiblash havzasiz)* |
+| `course_math_01` | 395 | 0 | 20 *(17 Staging+lokal, 3 faqat SEED)* | **395 / 395** *(+64 tasdiqlangan bank savoli)* | 0 *(Matematikada AI taqiqlangan)* | **0** |
+| `course_physics_01` | 316 | 0 | 14 *(14/14 Staging+lokal)* | **316 / 316** | 316 *(tanlov savollari)* | **0** |
+| `course_eng_01` | 115 | 16 | 0 | **99 / 99** *(100% baholanadigan)* | 64 *(tanlov savollari)* | **0** |
+| `course_computer_literacy_01` | 315 | 0 | 0 | **315 / 315** *(+44 tasdiqlangan bank savoli)* | 315 *(tanlov savollari)* | **0** |
+| `course_logic` | 24 | 0 | 0 | **24 / 24** | 24 *(tanlov savollari)* | **0** |
+| `course_turkish_01` | 1 944 | 192 | 0 | **1 752 / 1 752** *(100% baholanadigan)* | 1 439 *(tanlov savollari)* | **0** |
+| **JAMI** | **3 109** | **208** | **34** | **2 901 / 2 901 (100%)** | **2 158** | **0** |
 
 > **Muhim izohlar:**
-> - **Kimyo, biologiya, tarix, geografiya va dasturlash (`course_it` 0 ta dars):** platformada hozircha nashr qilingan darslar mavjud emas. Variant motori fan nomiga qattiq bog‘lanmagan (universal) bo‘lib, informatika (kod I/O), tarix va geografiya uchun fixture kataloglar bilan avtomatlashtirilgan testlarda (`T4`, `T5`) tasdiqlangan.
-> - **Matematika 7 ta eski pilot darsi (`ID` tafovuti):** `20261116000100_math_mastery_pilot.sql` Staging bazasidagi 7 ta eski pilot darsini (`lesson_math_starter`, `lesson_math_foundation_02`, `lesson_math_expressions_intro`, `lesson_math_equations_01`, `lesson_math_functions_01`, `lesson_math_functions_03`, `lesson_math_algebra_01`) `q_pilot_lesson_math_*` ID lar bilan yangilagan, lokal `SEED_LESSONS` (`starterLessons.ts`, `lessons.ts`) esa eski `q_lesson_math_*` / `q_demo_math_*` ID larni saqlagan. Mapping qoidasiga binoan faqat lokal katalogda mavjud va `solve(kind, baseParams)` tengligidan 100% o‘tadigan savollar xaritaga kiritildi (72 ta modul darsidagi `q_pilot_lesson_math_*` Staging, Web va Flutter o‘rtasida 1:1 mos). Staging-only 7 ta pilot dars savollari havza yoki `exhausted` bosqichiga tushadi.
-> - **AI bosqichi va `exhausted` holati:** `yolchi-tutor` Edge Function’da AI provider kaliti bo‘lmagan yoki provayder javob bermagan muhitda `ai_only_choice` savollari ham xavfsiz `exhausted` holatiga o‘tadi — eski savol hech qachon yashirincha qaytarilmaydi.
+> - **Kimyo, biologiya, tarix, geografiya va `course_it`:** platformada hozircha nashr qilingan darslar mavjud emas. Variant motori fan nomiga bog‘lanmagan (universal) bo‘lib, informatika (kod I/O), tarix va geografiya uchun fixture kataloglar bilan avtomatlashtirilgan testlarda (`T4`, `T5`) tasdiqlangan.
+> - **Havza variantlari javob tartibini aralashtirish (`pool_shuffled`):** 2-bosqichdagi barcha standart `multiple_choice` havza va bank savollarida javob variantlari deterministik Park–Miller Fisher–Yates algoritmi bilan aralashtiriladi (`qv_ps_*`), to‘g‘ri javob joylashuvi oldingi urinishdagi `correct_position` dan farqli bo‘lishi kafolatlanadi. Pozitsiyaga bog‘liq variantlar (`"A va B"`, `"Yuqoridagilarning barchasi"`, `"Hech biri"` va h.k.) avtomatik himoya filtri bilan asl tartibida saqlanadi.
+> - **Pog‘onali havza ustuvorligi (`Ranks 1–10`):**
+>   - `Ranks 1–4`: bir xil sub-ko‘nikma + qiyinchilik + rejim oilasi + CEFR (joriy dars reinf/alt → modul → mavzu → bank);
+>   - `Ranks 5–6`: bir xil sub-ko‘nikma + rejim oilasi, qo‘shni qiyinchilik (`±1`) va bo‘sh CEFR banki;
+>   - `Ranks 7–9`: bir xil sub-ko‘nikma, matn/moslash/tartiblash savollari uchun kuratsiya qilingan muqobil rejim;
+>   - `Rank 10`: integratsiyalashgan Ingliz tili darslarida bir xil `graded_skill` (`lesson.skill_id`) va bir xil CEFR bo‘yicha zaxira nomzod.
+> - **AI bosqichi (3-bosqich):** Production Supabase (`jlqbenwojcgbloamfyis`) muhitida `AI_API_KEY`, `GEMINI_API_KEY` va `OPENCODE_API_KEY` sozlangan bo‘lib, `yolchi-tutor` nomatematik tanlov savollarida havza tugagach ko‘r-ko‘rona ikki bosqichli tekshiruv bilan yangi AI variant yaratadi.
 
 ---
 
@@ -55,9 +61,18 @@ Quyidagi jadval har bir kursdagi nashr qilingan qadam savollari (`lessons.steps[
 
 ---
 
-## 3. Reinforcement modal — keyingi ish
+## 3. Tasdiqlangan ikki tilli amaliyot banki (`content/variants/curated-variant-bank.json`)
 
-`ReinforcementModal` (`src/features/reinforcement/ReinforcementModal.tsx`) mustahkamlash urinishlarini `SubmitReinforcementUseCase` orqali `lesson_id = reinf_*` (tugun identifikatori) bilan saqlaydi, chunki `public.complete_reinforcement` aynan `lesson_id = p_reinforcement_node_id` bo‘yicha tekshiradi. `issue_question_variant` esa faqat `public.lessons.id` darslari bilan ishlaydi.
+- **108 ta mustaqil tekshirilgan ikki tilli (UZ + RU) savol** (`20261222700500_question_variant_bank_seed.sql`, `curatedBank.ts`, `variant_bank_data.dart`):
+  - **64 ta Matematika bank savoli** — barcha 16 ta ko‘nikma uchun 4 tadan (`easy`, `medium`, `medium`, `hard`).
+  - **44 ta Kompyuter savodxonligi bank savoli** — barcha 11 ta ko‘nikma (`skill_computer_00`..`10`) uchun 4 tadan (`easy`, `medium`, `medium`, `hard`).
+- Barcha 108 savol pozitsion havolasiz (`shuffle-safe`), to‘g‘ri javob indekslari qat’iy muvozanatlangan (`27/27/27/27 = 25%`).
 
-- **Hozirgi xavfsiz xulq:** `ReinforcementModal` noto‘g‘ri javobdan so‘ng eski savol variantlarini/kiritish maydonini darhol qulflaydi va qayta topshirishni bloklaydi; foydalanuvchi yangi variant so‘raganda server yoki demo engine `not_needed` / `exhausted` qaytarsa, modal eski savolni yashirincha qayta bermaydi, balki halol `exhausted` ogohlantirishini ko‘rsatadi.
-- **Keyingi bosqich:** `complete_reinforcement` va `issue_question_variant` o‘rtasida `reinforcement_node_id` kontekstini bog‘lovchi alohida kelajak migratsiyasi bilan mustahkamlash modalida ham to‘liq dinamik variant chiqarish yoqilishi mumkin.
+---
+
+## 4. Mustahkamlash oynasi (`ReinforcementModal` / `ReinforcementSheet` — `reinf_*`)
+
+`20261222700400_question_variant_reinforcement_and_pool_shuffle.sql` va `20261222700600_math_reinforcement_can_open_gate.sql` migratsiyalari orqali mustahkamlash tugunlari (`reinf_*`) endi to‘liq dinamik variant oqimini qo‘llab-quvvatlaydi:
+- `resolve_variant_base`, `issue_question_variant`, `get_lesson_variant_state` va `can_open_math_lesson` `public.complete_reinforcement` bilan bir xil egalik va prerequisite qoidalari asosida `reinf_*` kontekstini tanib oladi.
+- Noto‘g‘ri javobdan keyin Web (`ReinforcementModal.tsx`) va Flutter (`ReinforcementSheet`) eski variantlarni qulflaydi, Yo‘lchi eslatmasi va «Yangi misol bilan qayta urinish» tugmasini chiqaradi, qayta ochilganda faol variantni tiklaydi.
+- Variant to‘g‘ri yechilganda `credit_variant_attempt` triggeri bazaviy savolga baho o‘tkazadi va `public.complete_reinforcement` serverda muvaffaqiyatli tasdiqlanadi.

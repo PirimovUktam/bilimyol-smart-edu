@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:bilimyol_mobile/data/datasources/variant_bank_data.dart';
 import 'package:bilimyol_mobile/data/datasources/variant_templates_data.dart';
 import 'package:bilimyol_mobile/domain/entities/question.dart';
 import 'package:bilimyol_mobile/domain/variants/content_hash.dart';
@@ -73,6 +74,22 @@ void main() {
         expect(out.explanationRu, v['explanationRu']);
         expect(out.contentHash, v['contentHash']);
       }
+
+      final shuffleVectors = decoded['poolShuffleVectors'] as List<dynamic>;
+      expect(shuffleVectors.length, greaterThanOrEqualTo(7));
+      for (final item in shuffleVectors) {
+        final sv = item as Map<String, dynamic>;
+        final actual = computePoolShufflePermutation(
+          (sv['n'] as num).toInt(),
+          (sv['correctIndex'] as num).toInt(),
+          (sv['seed'] as num).toInt(),
+          (sv['avoidIndex'] as num).toInt(),
+        );
+        expect(actual.perm, (sv['perm'] as List<dynamic>).map((e) => (e as num).toInt()).toList());
+        expect(actual.newCorrectIndex, (sv['newCorrectIndex'] as num).toInt());
+      }
+
+      expect(kCuratedVariantBankQuestions.length, 108);
     });
 
     test('T6 & T10: 3 consecutive wrong attempts yield 3 distinct sanitized variants', () async {

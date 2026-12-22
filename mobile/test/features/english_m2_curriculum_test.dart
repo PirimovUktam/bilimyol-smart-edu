@@ -855,6 +855,7 @@ void main() {
                   String? selectedText,
                   Map<String, String>? matchedPairs,
                   List<String>? orderedTokens,
+                  Question? activeQuestion,
                 }) => container
                     .read(lessonSessionNotifierProvider.notifier)
                     .submitReinforcement(
@@ -862,6 +863,7 @@ void main() {
                       selectedText: selectedText,
                       matchedPairs: matchedPairs,
                       orderedTokens: orderedTokens,
+                      activeQuestionOverride: activeQuestion,
                     ),
                 onGoToDashboard: () {},
               ),

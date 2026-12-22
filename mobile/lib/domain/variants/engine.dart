@@ -217,16 +217,19 @@ Future<IssueVariantResult> issueVariant({
   );
   if (poolHit != null) {
     final picked = poolHit.candidate.question;
+    final shuffleSeed = seedFor(1);
+    final shuffled = applyPoolChoiceShuffle(picked, shuffleSeed, avoidIndex);
     return IssueVariantResult(
       status: IssueVariantStatus.issued,
-      question: sanitizeVariantForClient(picked, gradedSkillId),
+      question: sanitizeVariantForClient(shuffled.question, gradedSkillId),
       meta: IssuedVariantMeta(
         baseQuestionId: base.id,
-        variantQuestionId: picked.id,
+        variantQuestionId: shuffled.question.id,
         kind: 'pool',
+        generationSeed: shuffled.shuffled ? shuffleSeed : null,
         contentHash: poolHit.contentHash,
         attemptNo: nextAttemptNo,
-        correctIndex: picked.correctIndex,
+        correctIndex: shuffled.correctIndex,
         acceptedAnswers: picked.acceptedAnswers,
         explanation: picked.explanation,
         explanationRu: picked.explanationRu,

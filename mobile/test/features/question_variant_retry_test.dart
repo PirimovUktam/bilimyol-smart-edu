@@ -223,8 +223,10 @@ void main() {
       final vq = issued!.question!;
       expect(issued.variant!.kind, 'pool');
       expect(
-        vq.id,
-        isIn(['q_eng_a1_u1_cp_alt', 'q_eng_a1_u1_cp_reinf']),
+        vq.id == 'q_eng_a1_u1_cp_alt' ||
+            vq.id == 'q_eng_a1_u1_cp_reinf' ||
+            vq.id.startsWith('qv_ps_'),
+        isTrue,
       );
       expect(vq.id, isNot(baseQ.id));
       expect(vq.text, isNot(baseQ.text));
@@ -233,6 +235,44 @@ void main() {
       expect(vq.cefrLevel, baseQ.cefrLevel);
       expect(vq.correctIndex, -1);
       expect(vq.explanation, '');
+    },
+  );
+
+  test(
+    'Reinforcement (reinf_*): wrong attempt issues dynamic variant and restores active_variant',
+    () async {
+      final storage = LocalStorageService();
+      final repo = InMemoryLearnerRepository(storage: storage);
+      const reinfNodeId = 'reinf_course_math_01_skill_math_equations';
+      final seedLesson = seedLessons['lesson_math_equations_01']!;
+      final baseReinf = seedLesson.reinforcementExercise;
+      final wrongIdx = (baseReinf.correctIndex + 1) % baseReinf.options.length;
+
+      final wrongRes = await repo.submitAnswerAttempt(
+        courseId: 'course_math_01',
+        skillId: 'skill_math_equations',
+        lessonId: reinfNodeId,
+        questionId: baseReinf.id,
+        selectedIndex: wrongIdx,
+        selectedAnswer: baseReinf.options[wrongIdx],
+      );
+      expect(wrongRes.isCorrect, isFalse);
+
+      final issued = await repo.requestQuestionVariant(
+        lessonId: reinfNodeId,
+        baseQuestionId: baseReinf.id,
+        requestKey: 'req_flutter_reinf_1',
+        courseId: 'course_math_01',
+        skillId: 'skill_math_equations',
+      );
+      expect(issued.status, RequestQuestionVariantStatus.issued);
+      expect(issued.question!.id, isNot(baseReinf.id));
+      expect(issued.question!.text, isNot(baseReinf.text));
+      expect(issued.question!.correctIndex, -1);
+
+      final state = await repo.getLessonVariantState(reinfNodeId);
+      final match = state.where((s) => s.baseQuestionId == baseReinf.id).firstOrNull;
+      expect(match?.state, LessonVariantStateKind.activeVariant);
     },
   );
 

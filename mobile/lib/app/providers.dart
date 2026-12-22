@@ -2381,12 +2381,84 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     return true;
   }
 
+  String _resolveReinforcementSkillId(
+    Lesson lesson,
+    Question targetQuestion,
+  ) {
+    final allowMultiSkill =
+        _isIntegratedEnglishLesson(lesson) &&
+        targetQuestion.courseId == lesson.courseId &&
+        targetQuestion.skillId.startsWith('skill_eng_');
+    return allowMultiSkill ? targetQuestion.skillId : lesson.skillId;
+  }
+
+  String _resolveReinforcementNodeId(Lesson lesson, String skillId) {
+    String reinforcementNodeId = 'reinf_${lesson.courseId}_$skillId';
+    try {
+      final roadmap = ref.read(roadmapStateNotifierProvider).value;
+      if (roadmap != null && roadmap.courseId == lesson.courseId) {
+        final node = roadmap.nodes
+            .where((n) => n.isReinforcement && n.skillId == skillId)
+            .firstOrNull;
+        if (node != null) reinforcementNodeId = node.id;
+      }
+    } catch (_) {
+      // Keep the deterministic scoped fallback id.
+    }
+    return reinforcementNodeId;
+  }
+
+  Future<RequestQuestionVariantResult> requestReinforcementVariant({
+    required Question baseQuestion,
+    required String requestKey,
+    bool useAlternate = false,
+  }) async {
+    final lesson = state.lesson;
+    if (lesson == null) {
+      return const RequestQuestionVariantResult(
+        status: RequestQuestionVariantStatus.exhausted,
+      );
+    }
+    final targetQuestion = (useAlternate && lesson.alternateExercise != null)
+        ? lesson.alternateExercise!
+        : lesson.reinforcementExercise;
+    final skillId = _resolveReinforcementSkillId(lesson, targetQuestion);
+    final reinforcementNodeId = _resolveReinforcementNodeId(lesson, skillId);
+    final learnerRepo = ref.read(learnerRepositoryProvider);
+    return learnerRepo.requestQuestionVariant(
+      lessonId: reinforcementNodeId,
+      baseQuestionId: baseQuestion.id,
+      requestKey: requestKey,
+      courseId: lesson.courseId,
+      skillId: skillId,
+    );
+  }
+
+  Future<LessonQuestionVariantState?> loadReinforcementVariantState({
+    required Question baseQuestion,
+    bool useAlternate = false,
+  }) async {
+    final lesson = state.lesson;
+    if (lesson == null) return null;
+    final targetQuestion = (useAlternate && lesson.alternateExercise != null)
+        ? lesson.alternateExercise!
+        : lesson.reinforcementExercise;
+    final skillId = _resolveReinforcementSkillId(lesson, targetQuestion);
+    final reinforcementNodeId = _resolveReinforcementNodeId(lesson, skillId);
+    final learnerRepo = ref.read(learnerRepositoryProvider);
+    final states = await learnerRepo.getLessonVariantState(reinforcementNodeId);
+    return states
+        .where((s) => s.baseQuestionId == baseQuestion.id)
+        .firstOrNull;
+  }
+
   Future<ReinforcementResult?> submitReinforcement(
     int selectedIndex, {
     String? selectedText,
     Map<String, String>? matchedPairs,
     List<String>? orderedTokens,
     bool useAlternate = false,
+    Question? activeQuestionOverride,
   }) async {
     final lesson = state.lesson;
     if (lesson == null || state.isSubmittingAnswer || state.isCompleted) {
@@ -2399,29 +2471,12 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     state = state.copyWith(isSubmittingAnswer: true);
 
     final courseId = lesson.courseId;
-    final targetQuestion = (useAlternate && lesson.alternateExercise != null)
+    final baseTarget = (useAlternate && lesson.alternateExercise != null)
         ? lesson.alternateExercise!
         : lesson.reinforcementExercise;
-    final allowMultiSkill =
-        _isIntegratedEnglishLesson(lesson) &&
-        targetQuestion.courseId == courseId &&
-        targetQuestion.skillId.startsWith('skill_eng_');
-    final skillId = allowMultiSkill ? targetQuestion.skillId : lesson.skillId;
-
-    // Derive a course-scoped reinforcement node id — never hardcode another
-    // course's node (the old 'reinf_node_math_func' leaked across courses).
-    String reinforcementNodeId = 'reinf_${courseId}_$skillId';
-    try {
-      final roadmap = ref.read(roadmapStateNotifierProvider).value;
-      if (roadmap != null && roadmap.courseId == courseId) {
-        final node = roadmap.nodes
-            .where((n) => n.isReinforcement && n.skillId == skillId)
-            .firstOrNull;
-        if (node != null) reinforcementNodeId = node.id;
-      }
-    } catch (_) {
-      // Keep the deterministic scoped fallback id.
-    }
+    final targetQuestion = activeQuestionOverride ?? baseTarget;
+    final skillId = _resolveReinforcementSkillId(lesson, baseTarget);
+    final reinforcementNodeId = _resolveReinforcementNodeId(lesson, skillId);
 
     try {
       if (!_isCurrent(session, step, generation)) return null;

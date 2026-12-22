@@ -37,6 +37,13 @@ DECLARE
   v_credit_cnt INT;
   v_lq_cnt INT;
   v_lq_var_cnt INT;
+  v_cl_k INT;
+  v_cl_prev_pos INT;
+  v_cl_cur_pos INT;
+  v_cl_ids TEXT[] := ARRAY[]::TEXT[];
+  v_reinf_node TEXT := 'reinf_course_math_01_skill_math_addition';
+  v_reinf_qid TEXT;
+  v_reinf_ci INT;
 BEGIN
   -- 1. Create temporary fixture learner
   INSERT INTO auth.users (
@@ -343,7 +350,7 @@ BEGIN
   END IF;
 
   -- =========================================================================
-  -- T9: NON-MATH EXHAUSTED POOL -> needs_generation (NEVER BASE)
+  -- T9 + CURATED BANK + POOL CHOICE SHUFFLE: CL 4x shuffled bank -> 5th needs_generation
   -- =========================================================================
   RESET ROLE;
   SELECT l.skill_id, COALESCE((s->'interactiveQuestion'->>'correctIndex')::INT, 0)
@@ -353,14 +360,105 @@ BEGIN
     AND s->'interactiveQuestion'->>'id' = 'lesson_computer_00_01_q1'
   LIMIT 1;
 
+  -- Verify positional guard & deterministic pool shuffle helper
+  IF NOT bilimyol_private.has_positional_option_ref('["A va B","10","20","30"]'::jsonb, NULL) THEN
+    RAISE EXCEPTION 'FAIL Pool Guard: positional ref not detected';
+  END IF;
+  IF (bilimyol_private.compute_pool_shuffle(4, 0, 1, 0)->>'newCorrectIndex')::INT = 0 THEN
+    RAISE EXCEPTION 'FAIL Pool Shuffle: avoidIndex=0 was not avoided';
+  END IF;
+
   SET LOCAL ROLE authenticated;
   PERFORM public.submit_answer_attempt(
     v_uid, 'course_computer_literacy_01', v_skill, 'lesson_computer_00_01',
-    'lesson_computer_00_01_q1', (v_ci + 1) % 4, 'wrong_cl', 'reg_t9_wrong'
+    'lesson_computer_00_01_q1', (v_ci + 1) % 4, 'wrong_cl_0', 'reg_t9_wrong_0'
   );
-  v_res := public.issue_question_variant('lesson_computer_00_01', 'lesson_computer_00_01_q1', 'req_t9_1');
+  v_cl_prev_pos := v_ci;
+
+  FOR v_cl_k IN 1..4 LOOP
+    v_res := public.issue_question_variant('lesson_computer_00_01', 'lesson_computer_00_01_q1', 'req_t9_bank_' || v_cl_k::TEXT);
+    IF v_res->>'status' IS DISTINCT FROM 'issued' OR v_res->'variant'->>'kind' IS DISTINCT FROM 'pool' THEN
+      RAISE EXCEPTION 'FAIL CL Bank %: expected pool issued, got %', v_cl_k, v_res;
+    END IF;
+    v_qid := v_res->'question'->>'id';
+    IF v_qid NOT LIKE 'qv\_ps\_%' ESCAPE '\' THEN
+      RAISE EXCEPTION 'FAIL CL Pool Shuffle %: expected qv_ps_ ID, got %', v_cl_k, v_qid;
+    END IF;
+    IF v_qid = ANY(v_cl_ids) THEN
+      RAISE EXCEPTION 'FAIL CL Bank %: duplicate variant %', v_cl_k, v_qid;
+    END IF;
+    v_cl_ids := array_append(v_cl_ids, v_qid);
+
+    v_issue_id := (v_res->'variant'->>'issueId')::UUID;
+    RESET ROLE;
+    SELECT i.correct_position INTO v_cl_cur_pos
+    FROM bilimyol_private.question_variant_issues i WHERE i.id = v_issue_id;
+    IF v_cl_cur_pos = v_cl_prev_pos THEN
+      RAISE EXCEPTION 'FAIL CL Pool Shuffle %: correct_position did not rotate (% = %)', v_cl_k, v_cl_cur_pos, v_cl_prev_pos;
+    END IF;
+    v_cl_prev_pos := v_cl_cur_pos;
+
+    SET LOCAL ROLE authenticated;
+    PERFORM public.submit_answer_attempt(
+      v_uid, 'course_computer_literacy_01', v_skill, 'lesson_computer_00_01',
+      v_qid, (v_cl_cur_pos + 1) % 4, 'wrong_cl_' || v_cl_k::TEXT, 'reg_t9_wrong_' || v_cl_k::TEXT
+    );
+  END LOOP;
+
+  -- After exhausting all 4 bank questions for skill_computer_00 -> hands off to Tier 3 AI (needs_generation)
+  v_res := public.issue_question_variant('lesson_computer_00_01', 'lesson_computer_00_01_q1', 'req_t9_exhaust_5');
   IF v_res->>'status' IS DISTINCT FROM 'needs_generation' THEN
-    RAISE EXCEPTION 'FAIL T9: expected needs_generation for pool-less non-math choice, got %', v_res;
+    RAISE EXCEPTION 'FAIL T9: expected needs_generation after exhausting CL bank, got %', v_res;
+  END IF;
+
+  -- =========================================================================
+  -- REINFORCEMENT (reinf_*) DYNAMIC VARIANT + complete_reinforcement E2E
+  -- =========================================================================
+  RESET ROLE;
+  SELECT id, correct_index INTO v_reinf_qid, v_reinf_ci
+  FROM public.questions
+  WHERE course_id = 'course_math_01' AND skill_id = 'skill_math_addition'
+    AND NOT is_placement AND NOT is_variant
+  ORDER BY id ASC
+  LIMIT 1;
+
+  SET LOCAL ROLE authenticated;
+  PERFORM public.submit_answer_attempt(
+    v_uid, 'course_math_01', 'skill_math_addition', v_reinf_node,
+    v_reinf_qid, (v_reinf_ci + 1) % 4, 'wrong_reinf', 'reg_reinf_wrong'
+  );
+
+  v_res := public.issue_question_variant(v_reinf_node, v_reinf_qid, 'req_reinf_1');
+  IF v_res->>'status' IS DISTINCT FROM 'issued' THEN
+    RAISE EXCEPTION 'FAIL Reinforcement issue_question_variant: %', v_res;
+  END IF;
+  v_qid := v_res->'question'->>'id';
+  v_issue_id := (v_res->'variant'->>'issueId')::UUID;
+  IF v_qid = v_reinf_qid THEN
+    RAISE EXCEPTION 'FAIL Reinforcement: re-served base question %', v_qid;
+  END IF;
+
+  v_state := public.get_lesson_variant_state(v_reinf_node);
+  IF NOT EXISTS (
+    SELECT 1 FROM jsonb_array_elements(v_state) elem
+    WHERE elem->>'baseQuestionId' = v_reinf_qid AND elem->>'state' = 'active_variant'
+  ) THEN
+    RAISE EXCEPTION 'FAIL Reinforcement get_lesson_variant_state: %', v_state;
+  END IF;
+
+  RESET ROLE;
+  SELECT i.correct_position INTO v_prev_pos
+  FROM bilimyol_private.question_variant_issues i WHERE i.id = v_issue_id;
+
+  SET LOCAL ROLE authenticated;
+  PERFORM public.submit_answer_attempt(
+    v_uid, 'course_math_01', 'skill_math_addition', v_reinf_node,
+    v_qid, v_prev_pos, 'correct_reinf_var', 'reg_reinf_correct'
+  );
+
+  v_res := public.complete_reinforcement(v_reinf_node, 'course_math_01', 'skill_math_addition', v_qid, 30);
+  IF (v_res->>'already_processed')::BOOLEAN IS DISTINCT FROM false OR (v_res->>'xp_awarded')::INT <> 30 THEN
+    RAISE EXCEPTION 'FAIL Reinforcement complete_reinforcement after variant: %', v_res;
   END IF;
 
   -- =========================================================================

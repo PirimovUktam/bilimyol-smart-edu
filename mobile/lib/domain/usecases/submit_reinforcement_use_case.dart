@@ -15,6 +15,8 @@ class ReinforcementResult {
   final int newScore;
   final int xpAwarded;
   final LearningPath updatedRoadmap;
+  final String? correctOption;
+  final String? explanation;
 
   const ReinforcementResult({
     required this.isCorrect,
@@ -22,6 +24,8 @@ class ReinforcementResult {
     required this.newScore,
     required this.xpAwarded,
     required this.updatedRoadmap,
+    this.correctOption,
+    this.explanation,
   });
 }
 
@@ -118,6 +122,8 @@ class SubmitReinforcementUseCase {
         newScore: actualScore,
         xpAwarded: 0,
         updatedRoadmap: currentRoadmap,
+        correctOption: answerAttempt.correctOption,
+        explanation: answerAttempt.explanation,
       );
     }
 

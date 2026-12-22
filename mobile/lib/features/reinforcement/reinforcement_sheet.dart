@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
@@ -8,6 +10,7 @@ import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
 import '../../domain/entities/question.dart';
+import '../../domain/repositories/i_learner_repository.dart';
 import '../../domain/usecases/submit_reinforcement_use_case.dart';
 
 class ReinforcementSheet extends StatefulWidget {
@@ -18,7 +21,14 @@ class ReinforcementSheet extends StatefulWidget {
     String? selectedText,
     Map<String, String>? matchedPairs,
     List<String>? orderedTokens,
+    Question? activeQuestion,
   })? onSubmitRich;
+  final Future<RequestQuestionVariantResult> Function(
+    Question baseQuestion,
+    String requestKey,
+  )? onRequestVariant;
+  final Future<LessonQuestionVariantState?> Function(Question baseQuestion)?
+      onLoadInitialVariant;
   final VoidCallback onGoToDashboard;
 
   const ReinforcementSheet({
@@ -26,6 +36,8 @@ class ReinforcementSheet extends StatefulWidget {
     required this.question,
     required this.onSubmit,
     this.onSubmitRich,
+    this.onRequestVariant,
+    this.onLoadInitialVariant,
     required this.onGoToDashboard,
   });
 
@@ -34,6 +46,7 @@ class ReinforcementSheet extends StatefulWidget {
 }
 
 class _ReinforcementSheetState extends State<ReinforcementSheet> {
+  late Question _activeQuestion;
   int? _selectedOption;
   final TextEditingController _textController = TextEditingController();
   final List<String> _selectedTokens = [];
@@ -43,9 +56,103 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
   bool _isSubmitting = false;
   ReinforcementResult? _result;
   String? _error;
+  bool _variantLoading = false;
+  bool _variantExhausted = false;
+  bool _needsVariantLock = false;
+  String? _variantError;
+  String? _pendingVariantRequestKey;
 
   static String _optionLabel(int idx) =>
       idx < 26 ? String.fromCharCode(65 + idx) : '${idx + 1}';
+
+  @override
+  void initState() {
+    super.initState();
+    _activeQuestion = widget.question;
+    _restoreInitialVariant();
+  }
+
+  Future<void> _restoreInitialVariant() async {
+    final loader = widget.onLoadInitialVariant;
+    if (loader == null) return;
+    try {
+      final state = await loader(widget.question);
+      if (!mounted || state == null) return;
+      if (state.state == LessonVariantStateKind.activeVariant &&
+          state.activeVariantQuestion != null) {
+        setState(() {
+          _activeQuestion = state.activeVariantQuestion!;
+          _needsVariantLock = false;
+          _result = null;
+          _error = null;
+        });
+      } else if (state.state == LessonVariantStateKind.needsVariant) {
+        setState(() {
+          _needsVariantLock = true;
+        });
+      }
+    } catch (_) {
+      // Best-effort restore
+    }
+  }
+
+  String _nextRequestKey() {
+    final rand = Random();
+    final suffix = List.generate(
+      12,
+      (_) => rand.nextInt(36).toRadixString(36),
+    ).join();
+    return 'reinf_${DateTime.now().millisecondsSinceEpoch}_$suffix';
+  }
+
+  Future<void> _handleRequestVariant(AppStrings s) async {
+    if (_variantLoading || _isSubmitting) return;
+    final requester = widget.onRequestVariant;
+    if (requester == null) {
+      setState(() {
+        _variantExhausted = true;
+      });
+      return;
+    }
+    final key = _pendingVariantRequestKey ?? _nextRequestKey();
+    _pendingVariantRequestKey = key;
+    setState(() {
+      _variantLoading = true;
+      _variantError = null;
+    });
+    try {
+      final res = await requester(widget.question, key);
+      if (!mounted) return;
+      _pendingVariantRequestKey = null;
+      if (res.status == RequestQuestionVariantStatus.issued &&
+          res.question != null) {
+        setState(() {
+          _activeQuestion = res.question!;
+          _selectedOption = null;
+          _textController.clear();
+          _selectedTokens.clear();
+          _matchedPairs.clear();
+          _activeMatchLeftId = null;
+          _result = null;
+          _error = null;
+          _needsVariantLock = false;
+          _variantExhausted = false;
+          _variantLoading = false;
+        });
+      } else {
+        setState(() {
+          _variantLoading = false;
+          _variantExhausted = true;
+        });
+      }
+    } catch (_) {
+      if (!mounted) return;
+      setState(() {
+        _variantLoading = false;
+        _variantError = s.variantError;
+      });
+    }
+  }
 
   @override
   void dispose() {
@@ -76,21 +183,27 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
     final disableAnimations =
         MediaQuery.maybeDisableAnimationsOf(context) ?? false;
 
-    final q = widget.question;
+    final q = _activeQuestion;
     final isOrder = q.mode == QuestionMode.sentenceOrder;
     final isWordMatch = q.mode == QuestionMode.wordMatch;
     final isText = q.usesTextEvaluation;
     final isSelfAssessed = q.isSelfAssessed;
-    final canSubmit = isOrder
+    final isLockedAfterMistake =
+        !isSelfAssessed &&
+        (_needsVariantLock || (_result != null && !_result!.isCorrect));
+    final canSubmit = !isLockedAfterMistake && (isOrder
         ? _selectedTokens.isNotEmpty
         : isWordMatch
             ? _matchedPairs.isNotEmpty
             : (isText || isSelfAssessed)
                 ? _textController.text.trim().isNotEmpty
-                : _selectedOption != null;
+                : _selectedOption != null);
     final hasValidCorrectIdx =
         q.correctIndex >= 0 && q.correctIndex < q.options.length;
-    final correctText = hasValidCorrectIdx ? q.options[q.correctIndex] : '';
+    final correctText = (_result?.correctOption != null &&
+            _result!.correctOption!.trim().isNotEmpty)
+        ? _result!.correctOption!
+        : (hasValidCorrectIdx ? q.options[q.correctIndex] : '');
 
     return Container(
       decoration: BoxDecoration(
@@ -265,7 +378,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                         _selectedTokens.length,
                         (i) => InputChip(
                           label: Text(_selectedTokens[i]),
-                          onPressed: _isSubmitting
+                          onPressed: (_isSubmitting || isLockedAfterMistake)
                               ? null
                               : () => setState(() {
                                     _selectedTokens.removeAt(i);
@@ -284,7 +397,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                         .map(
                           (token) => ActionChip(
                             label: Text(token),
-                            onPressed: _isSubmitting
+                            onPressed: (_isSubmitting || isLockedAfterMistake)
                                 ? null
                                 : () => setState(() {
                                       _selectedTokens.add(token);
@@ -315,7 +428,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                       if (_matchedPairs.isNotEmpty) ...[
                         const SizedBox(width: 8),
                         TextButton(
-                          onPressed: _isSubmitting
+                          onPressed: (_isSubmitting || isLockedAfterMistake)
                               ? null
                               : () => setState(() {
                                     _matchedPairs.clear();
@@ -335,7 +448,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                     return Padding(
                       padding: const EdgeInsets.only(bottom: 8),
                       child: InkWell(
-                        onTap: _isSubmitting
+                        onTap: (_isSubmitting || isLockedAfterMistake)
                             ? null
                             : () => setState(() {
                                   _activeMatchLeftId = pair.id;
@@ -420,7 +533,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                             backgroundColor: used
                                 ? Color.alphaBlend(c.brandSoft, c.paper)
                                 : c.paper,
-                            onPressed: _isSubmitting
+                            onPressed: (_isSubmitting || isLockedAfterMistake)
                                 ? null
                                 : () => setState(() {
                                       var targetLeftId = _activeMatchLeftId;
@@ -555,7 +668,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                 ] else if (isText) ...[
                   TextField(
                     controller: _textController,
-                    enabled: !_isSubmitting,
+                    enabled: !_isSubmitting && !isLockedAfterMistake,
                     onChanged: (_) => setState(() {
                       _result = null;
                       _error = null;
@@ -597,7 +710,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                                       : c.paper,
                           borderRadius: BorderRadius.circular(12),
                           child: InkWell(
-                            onTap: _isSubmitting
+                            onTap: (_isSubmitting || isLockedAfterMistake)
                                 ? null
                                 : () => setState(() {
                                       _selectedOption = idx;
@@ -698,7 +811,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                     );
                   }),
 
-                if (_result != null && !_result!.isCorrect) ...[
+                if (isLockedAfterMistake) ...[
                   const SizedBox(height: 6),
                   Container(
                     width: double.infinity,
@@ -713,7 +826,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        if (q.usesOptionSelection) ...[
+                        if (q.usesOptionSelection && _result != null) ...[
                           if (_selectedOption != null &&
                               _selectedOption! >= 0 &&
                               _selectedOption! < q.options.length)
@@ -736,7 +849,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                               ),
                             ),
                           ],
-                        ] else if (isOrder) ...[
+                        ] else if (isOrder && _result != null) ...[
                           Text(
                             isRu
                                 ? 'Правильный порядок: ${q.orderedTokens.join(' ')}'
@@ -748,14 +861,74 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                             ),
                           ),
                         ],
-                        if (q.localizedExplanation(lang).trim().isNotEmpty) ...[
+                        if ((_result?.explanation ?? q.localizedExplanation(lang))
+                            .trim()
+                            .isNotEmpty) ...[
                           const SizedBox(height: 6),
                           Text(
-                            q.localizedExplanation(lang),
+                            (_result?.explanation?.trim().isNotEmpty == true)
+                                ? _result!.explanation!
+                                : q.localizedExplanation(lang),
                             style: AppTypography.ui(
                               fontSize: 12.5,
                               height: 1.4,
                               color: c.graphite,
+                            ),
+                          ),
+                        ],
+                        const SizedBox(height: 8),
+                        Container(
+                          width: double.infinity,
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 10,
+                            vertical: 8,
+                          ),
+                          decoration: BoxDecoration(
+                            color: c.brandSoft,
+                            borderRadius: BorderRadius.circular(8),
+                            border: Border.all(
+                              color: c.brand.withValues(alpha: 0.28),
+                            ),
+                          ),
+                          child: Text(
+                            s.yolchiNextExampleHint,
+                            style: AppTypography.ui(
+                              fontSize: 12,
+                              fontWeight: FontWeight.w700,
+                              color: c.isDark ? c.brandStrong : c.brand,
+                            ),
+                          ),
+                        ),
+                        if (_variantExhausted) ...[
+                          const SizedBox(height: 8),
+                          Container(
+                            width: double.infinity,
+                            padding: const EdgeInsets.all(10),
+                            decoration: BoxDecoration(
+                              color: c.warningSoft,
+                              borderRadius: BorderRadius.circular(8),
+                              border: Border.all(
+                                color: c.warning.withValues(alpha: 0.4),
+                              ),
+                            ),
+                            child: Text(
+                              s.variantExhaustedNotice,
+                              style: AppTypography.ui(
+                                fontSize: 12,
+                                fontWeight: FontWeight.w600,
+                                color: c.ink,
+                              ),
+                            ),
+                          ),
+                        ],
+                        if (_variantError != null) ...[
+                          const SizedBox(height: 6),
+                          Text(
+                            _variantError!,
+                            style: AppTypography.ui(
+                              fontSize: 12,
+                              fontWeight: FontWeight.w600,
+                              color: c.errorText,
                             ),
                           ),
                         ],
@@ -765,52 +938,71 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                 ],
                 const SizedBox(height: 16),
 
-                AppButton(
-                  text: s.checkAnswerBtn,
-                  isFullWidth: true,
-                  size: AppButtonSize.large,
-                  isLoading: _isSubmitting,
-                  onPressed: !canSubmit
-                      ? null
-                      : () async {
-                          setState(() => _isSubmitting = true);
-                          ReinforcementResult? res;
-                          try {
-                            if (widget.onSubmitRich != null) {
-                              res = await widget.onSubmitRich!(
-                                selectedIndex: _selectedOption ?? 0,
-                                selectedText: (isText || isSelfAssessed)
-                                    ? _textController.text.trim()
-                                    : null,
-                                matchedPairs: isWordMatch
-                                    ? Map<String, String>.from(_matchedPairs)
-                                    : null,
-                                orderedTokens: isOrder ? _selectedTokens : null,
-                              );
-                            } else {
-                              res = await widget.onSubmit(_selectedOption ?? 0);
+                if (isLockedAfterMistake)
+                  AppButton(
+                    key: const Key('reinf_retry_new_variant_btn'),
+                    text: _variantLoading
+                        ? s.preparingVariant
+                        : _variantExhausted
+                            ? s.recheckVariant
+                            : s.retryWithNewVariant,
+                    isFullWidth: true,
+                    size: AppButtonSize.large,
+                    isLoading: _variantLoading,
+                    onPressed: _variantLoading
+                        ? null
+                        : () => _handleRequestVariant(s),
+                  )
+                else
+                  AppButton(
+                    text: s.checkAnswerBtn,
+                    isFullWidth: true,
+                    size: AppButtonSize.large,
+                    isLoading: _isSubmitting,
+                    onPressed: !canSubmit
+                        ? null
+                        : () async {
+                            setState(() => _isSubmitting = true);
+                            ReinforcementResult? res;
+                            try {
+                              if (widget.onSubmitRich != null) {
+                                res = await widget.onSubmitRich!(
+                                  selectedIndex: _selectedOption ?? 0,
+                                  selectedText: (isText || isSelfAssessed)
+                                      ? _textController.text.trim()
+                                      : null,
+                                  matchedPairs: isWordMatch
+                                      ? Map<String, String>.from(_matchedPairs)
+                                      : null,
+                                  orderedTokens: isOrder ? _selectedTokens : null,
+                                  activeQuestion: _activeQuestion,
+                                );
+                              } else {
+                                res = await widget.onSubmit(_selectedOption ?? 0);
+                              }
+                            } catch (_) {
+                              if (!mounted) return;
+                              setState(() {
+                                _isSubmitting = false;
+                                _error = s.reinforcementSaveFailed;
+                              });
+                              return;
                             }
-                          } catch (_) {
                             if (!mounted) return;
+                            if (res?.isCorrect == true) {
+                              HapticFeedback.mediumImpact();
+                            } else {
+                              HapticFeedback.heavyImpact();
+                            }
                             setState(() {
                               _isSubmitting = false;
-                              _error = s.reinforcementSaveFailed;
+                              _result = res;
+                              _variantExhausted = false;
+                              _variantError = null;
+                              _error = res == null ? s.reinforcementLoadFailed : null;
                             });
-                            return;
-                          }
-                          if (!mounted) return;
-                          if (res?.isCorrect == true) {
-                            HapticFeedback.mediumImpact();
-                          } else {
-                            HapticFeedback.heavyImpact();
-                          }
-                          setState(() {
-                            _isSubmitting = false;
-                            _result = res;
-                            _error = res == null ? s.reinforcementLoadFailed : null;
-                          });
-                        },
-                ),
+                          },
+                  ),
                 if (_error != null) ...[
                   const SizedBox(height: 10),
                   Semantics(

@@ -6,7 +6,12 @@ import {
   validateParametricVariant,
   type ParametricKindId,
 } from './generators';
-import { getAnswerModeFamily, selectPoolVariant, type PoolCandidate } from './pool';
+import {
+  applyPoolChoiceShuffle,
+  getAnswerModeFamily,
+  selectPoolVariant,
+  type PoolCandidate,
+} from './pool';
 
 export interface VariantHistory {
   seenQuestionIds: Set<string>;
@@ -181,16 +186,19 @@ export async function issueVariant(params: IssueVariantParams): Promise<IssueVar
   );
   if (poolHit) {
     const picked = poolHit.candidate.question;
+    const shuffleSeed = seedFor(1);
+    const shuffled = applyPoolChoiceShuffle(picked, shuffleSeed, avoidIndex);
     return {
       status: 'issued',
-      question: sanitizeVariantForClient(picked, gradedSkillId),
+      question: sanitizeVariantForClient(shuffled.question, gradedSkillId),
       meta: {
         baseQuestionId: base.id,
-        variantQuestionId: picked.id,
+        variantQuestionId: shuffled.question.id,
         kind: 'pool',
+        ...(shuffled.shuffled ? { generationSeed: shuffleSeed } : {}),
         contentHash: poolHit.contentHash,
         attemptNo: nextAttemptNo,
-        correctIndex: picked.correctIndex ?? 0,
+        correctIndex: shuffled.correctIndex,
         acceptedAnswers: picked.acceptedAnswers,
         explanation: picked.explanation,
         explanationRu: picked.explanationRu,

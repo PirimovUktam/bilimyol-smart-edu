@@ -6,7 +6,10 @@ import { CheckCircle2, XCircle, Award, ArrowRight, Zap, X, RotateCcw } from 'luc
 import { Question, type WordMatchPair } from '@/domain/entities/Question';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
-import { RequestQuestionVariantUseCase } from '@/domain/usecases/RequestQuestionVariantUseCase';
+import {
+  GetLessonVariantStateUseCase,
+  RequestQuestionVariantUseCase,
+} from '@/domain/usecases/RequestQuestionVariantUseCase';
 import { deriveReinforcementNodeId } from './reinforcementNodeId';
 import { Button } from '@/presentation/components/Button';
 import { Formula } from '@/presentation/components/FormulaView';
@@ -28,7 +31,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
   question,
   courseId,
   skillId,
-  lessonId,
+  lessonId: _lessonId,
   onSuccess,
   onClose,
 }) => {
@@ -74,21 +77,47 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
   }, [activeQuestion.id, activeQuestion.orderedTokens]);
 
   useEffect(() => {
-    if (isOpen) {
-      setActiveQuestion(questionRef.current);
-      setSelectedIdx(null);
-      setTextInput('');
-      setMatchedPairs({});
-      setSelectedMatchLeft(null);
-      setPickedTokenIndices([]);
-      setFeedbackState('answering');
-      setScoreTransition(null);
-      setFailureFeedback(null);
-      setVariantStatus('idle');
-      setVariantError(null);
-      variantRequestKeyRef.current = null;
-    }
-  }, [isOpen, question.id]);
+    if (!isOpen) return;
+    let cancelled = false;
+    setActiveQuestion(questionRef.current);
+    setSelectedIdx(null);
+    setTextInput('');
+    setMatchedPairs({});
+    setSelectedMatchLeft(null);
+    setPickedTokenIndices([]);
+    setFeedbackState('answering');
+    setScoreTransition(null);
+    setFailureFeedback(null);
+    setVariantStatus('idle');
+    setVariantError(null);
+    variantRequestKeyRef.current = null;
+
+    const reinforcementNodeId = deriveReinforcementNodeId(roadmap, courseId, skillId);
+    void new GetLessonVariantStateUseCase(supabaseLearnerRepository)
+      .execute(reinforcementNodeId)
+      .then((states) => {
+        if (cancelled) return;
+        const entry = states.find((s) => s.baseQuestionId === questionRef.current.id);
+        if (
+          entry?.state === 'active_variant' &&
+          entry.activeVariant?.question &&
+          entry.activeVariant.question.courseId === courseId &&
+          entry.activeVariant.question.skillId === skillId
+        ) {
+          setActiveQuestion(entry.activeVariant.question);
+          setFeedbackState('answering');
+        } else if (entry?.state === 'needs_variant') {
+          setFeedbackState('incorrect');
+        }
+      })
+      .catch(() => {
+        // Best-effort restore
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [isOpen, question.id, roadmap, courseId, skillId]);
 
   if (!isOpen) return null;
 
@@ -132,13 +161,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
 
   const handleRequestNewVariant = async () => {
     if (variantStatus === 'loading' || isUpdating) return;
-    const resolvedLessonId =
-      lessonId ||
-      roadmap?.nodes.find((n) => n.skillId === skillId && n.targetLessonId)?.targetLessonId;
-    if (!resolvedLessonId) {
-      setVariantStatus('exhausted');
-      return;
-    }
+    const reinforcementNodeId = deriveReinforcementNodeId(roadmap, courseId, skillId);
     setVariantStatus('loading');
     setVariantError(null);
     const key =
@@ -147,7 +170,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
     variantRequestKeyRef.current = key;
     try {
       const res = await new RequestQuestionVariantUseCase(supabaseLearnerRepository).execute(
-        resolvedLessonId,
+        reinforcementNodeId,
         question.id,
         key,
         { courseId, skillId },
@@ -567,6 +590,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                   <Button
                     variant="outline"
                     size="md"
+                    data-testid="reinf-retry-new-variant-btn"
                     isLoading={variantStatus === 'loading'}
                     disabled={variantStatus === 'loading' || isUpdating}
                     onClick={() => void handleRequestNewVariant()}

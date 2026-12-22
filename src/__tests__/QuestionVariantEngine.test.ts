@@ -12,7 +12,14 @@ import {
   validateParametricVariant,
   type ParametricKindId,
 } from '@/domain/variants/generators';
-import { selectPoolVariant, type PoolCandidate } from '@/domain/variants/pool';
+import {
+  applyPoolChoiceShuffle,
+  computePoolShufflePermutation,
+  hasPositionalOptionRef,
+  selectPoolVariant,
+  type PoolCandidate,
+} from '@/domain/variants/pool';
+import { CURATED_VARIANT_BANK_QUESTIONS } from '@/domain/variants/curatedBank';
 import { issueVariant, type VariantHistory } from '@/domain/variants/engine';
 
 const GOLDEN_SEEDS = [1, 7, 42, 99991, 2147483000];
@@ -321,12 +328,70 @@ describe('QuestionVariantEngine — PRNG, Hash, Jaccard, Generators & Tiers', ()
 
       expect(res.status, fixture.label).toBe('issued');
       if (res.status !== 'issued') throw new Error('Expected pool variant');
-      expect(res.question.id).toBe(fixture.poolItem.id);
+      expect(res.question.id).toMatch(/^qv_ps_/);
       expect(res.question.id).not.toBe(fixture.base.id);
+      expect(res.question.text).toBe(fixture.poolItem.text);
       expect(res.question.skillId).toBe(fixture.skillId);
       expect(res.question.difficulty).toBe(fixture.base.difficulty);
       expect(res.question.correctIndex).toBeUndefined();
+      expect(res.meta.correctIndex).not.toBe(fixture.base.correctIndex ?? 0);
     }
+  });
+
+  it('matches all 7 poolShuffleVectors in golden-vectors.json bit-for-bit and protects positional options', () => {
+    const goldenPath = path.resolve(process.cwd(), 'content/variants/golden-vectors.json');
+    const golden = JSON.parse(fs.readFileSync(goldenPath, 'utf8')) as {
+      poolShuffleVectors: Array<{
+        n: number;
+        correctIndex: number;
+        seed: number;
+        avoidIndex: number;
+        perm: number[];
+        newCorrectIndex: number;
+      }>;
+    };
+    const shuffleVectors = golden.poolShuffleVectors;
+    expect(shuffleVectors.length).toBeGreaterThanOrEqual(7);
+
+    for (const sv of shuffleVectors) {
+      const actual = computePoolShufflePermutation(sv.n, sv.correctIndex, sv.seed, sv.avoidIndex);
+      expect(actual.perm).toEqual(sv.perm);
+      expect(actual.newCorrectIndex).toBe(sv.newCorrectIndex);
+      if (sv.avoidIndex >= 0 && sv.n >= 2) {
+        expect(actual.newCorrectIndex).not.toBe(sv.avoidIndex);
+      }
+    }
+
+    expect(hasPositionalOptionRef(['A va B', 'Faqat A', 'Faqat B', 'Hech biri'])).toBe(true);
+    expect(hasPositionalOptionRef(['Yuqoridagilarning barchasi', '10', '20', '30'])).toBe(true);
+    expect(hasPositionalOptionRef(['10', '20', '30', '40'])).toBe(false);
+
+    const positionalQ: Question = {
+      id: 'q_pos_guard',
+      courseId: 'course_math_01',
+      skillId: 'skill_math_addition',
+      text: 'Test positional guard',
+      options: ['10', '20', '30', 'Yuqoridagilarning barchasi'],
+      correctIndex: 3,
+      difficulty: 'easy',
+      explanation: 'Guard test.',
+    };
+    const untouched = applyPoolChoiceShuffle(positionalQ, 42, 3);
+    expect(untouched.shuffled).toBe(false);
+    expect(untouched.question.id).toBe('q_pos_guard');
+    expect(untouched.question.options).toEqual(positionalQ.options);
+  });
+
+  it('ships 108 verified bilingual curated bank questions covering all 16 Math and 11 CL skills', () => {
+    expect(CURATED_VARIANT_BANK_QUESTIONS.length).toBe(108);
+    const mathSkills = new Set(
+      CURATED_VARIANT_BANK_QUESTIONS.filter((q) => q.courseId === 'course_math_01').map((q) => q.skillId),
+    );
+    const clSkills = new Set(
+      CURATED_VARIANT_BANK_QUESTIONS.filter((q) => q.courseId === 'course_computer_literacy_01').map((q) => q.skillId),
+    );
+    expect(mathSkills.size).toBe(16);
+    expect(clSkills.size).toBe(11);
   });
 
   it('rejects near-duplicate pool candidates (Jaccard >= 0.85) and rejects step questions from other lessons', () => {

@@ -23,19 +23,22 @@
           "term": "Stol kompyuteri",
           "meaning": "Ko‘pincha alohida monitor va tizim blokidan tuziladigan kompyuter.",
           "en": "Desktop computer",
-          "ru": "Настольный компьютер"
+          "ru": "Настольный компьютер",
+          "meaningRu": "Компьютер, который чаще всего состоит из отдельных монитора и системного блока."
         },
         {
           "term": "Noutbuk",
           "meaning": "Ekran, klaviatura va asosiy qismlari bir korpusda bo‘lgan ko‘chma kompyuter.",
           "en": "Laptop",
-          "ru": "Ноутбук"
+          "ru": "Ноутбук",
+          "meaningRu": "Портативный компьютер, у которого экран, клавиатура и основные части объединены в одном корпусе."
         },
         {
           "term": "Port",
           "meaning": "Kabel yoki qurilma ulanadigan teshik yoki ulagich.",
           "en": "Port",
-          "ru": "Порт"
+          "ru": "Порт",
+          "meaningRu": "Разъём или гнездо для подключения кабеля или внешнего устройства."
         }
       ],
       "demonstration": [
@@ -43,19 +46,25 @@
           "action": "Stol kompyuteridagi qismlarni toping",
           "detail": "Monitor tasvir beradi; tizim bloki hisoblash va saqlash qismlarini o‘z ichiga oladi.",
           "en": "Monitor / System unit",
-          "ru": "Монитор / Системный блок"
+          "ru": "Монитор / Системный блок",
+          "actionRu": "Определите части настольного компьютера",
+          "detailRu": "Монитор выводит изображение, а системный блок содержит компоненты для вычислений и хранения данных."
         },
         {
           "action": "Noutbukni tekshiring",
           "detail": "Klaviatura va sensorli panel korpusga biriktirilgan; quvvat kabeli batareyani quvvatlaydi.",
           "en": "Touchpad / Battery",
-          "ru": "Сенсорная панель / Аккумулятор"
+          "ru": "Сенсорная панель / Аккумулятор",
+          "actionRu": "Осмотрите ноутбук",
+          "detailRu": "Клавиатура и сенсорная панель встроены в корпус, а кабель питания заряжает аккумулятор."
         },
         {
           "action": "Vazifani solishtiring",
           "detail": "Ko‘p ko‘chirsangiz vazn va batareyani; doimiy ish joyida esa ekran va ulanishlarni tekshiring.",
           "en": "Specifications",
-          "ru": "Характеристики"
+          "ru": "Характеристики",
+          "actionRu": "Сравните с задачами",
+          "detailRu": "Если часто носите устройство с собой, проверьте вес и батарею; для постоянного рабочего места оцените экран и разъёмы."
         }
       ],
       "visual": {
@@ -67,7 +76,15 @@
           "Saqlash: Fayl menyusida yoki Ctrl+S tugmasi",
           "Saqlash joyi: papka tanlash va nom berish"
         ],
-        "caption": "Saqlash usuli qurilma turiga qarab farq qiladi: stol kompyuterida kattakon tugmalar, noutbukda kichik klaviatura. Har birida Ctrl+S ishlaydi."
+        "caption": "Saqlash usuli qurilma turiga qarab farq qiladi: stol kompyuterida kattakon tugmalar, noutbukda kichik klaviatura. Har birida Ctrl+S ishlaydi.",
+        "titleRu": "Два компьютера — два вида конструкции",
+        "labelsRu": [
+          "Настольный компьютер: отдельные части",
+          "Ноутбук: единый корпус",
+          "Задача",
+          "Подключения"
+        ],
+        "captionRu": "Принимайте решение не по названию устройства, а исходя из задач и характеристик конкретной модели."
       },
       "activity": {
         "kind": "orientation",
@@ -78,7 +95,15 @@
           "Qurilmani tanlab, ikki sabab yozing.",
           "Boshqa vaziyat bilan qayta urinib ko‘ring."
         ],
-        "task": "Haftada uch joyda onlayn darsga qatnashadigan o‘quvchiga qaysi qurilma mos? Batareya va ko‘chirish sabablarini ko‘rsating."
+        "task": "Haftada uch joyda onlayn darsga qatnashadigan o‘quvchiga qaysi qurilma mos? Batareya va ko‘chirish sabablarini ko‘rsating.",
+        "goalRu": "Обоснованно выберите устройство, подходящее для повседневной задачи.",
+        "instructionsRu": [
+          "Прочитайте карточку с ситуацией.",
+          "Сравните потребности в переноске, экране и подключениях.",
+          "Выберите устройство и укажите две причины.",
+          "Попробуйте снова с другой ситуацией."
+        ],
+        "taskRu": "Какое устройство подойдёт ученику, который участвует в онлайн-уроках из трёх разных мест в неделю? Укажите причины, связанные с батареей и мобильностью."
       },
       "examples": [
         "Uyda doim bir stolda hujjat tayyorlash uchun katta monitorli stol kompyuteri qulay bo‘lishi mumkin.",
@@ -95,6 +120,17 @@
           "Qurilma turi to‘g‘ri atalgan.",
           "Kamida ikki aniq tuzilish yoki foydalanish xususiyati keltirilgan.",
           "Saqlash joyi va papka nomi ko‘rsatilgan."
+        ],
+        "instructionsRu": [
+          "Определите тип компьютера дома или в школе: настольный компьютер или ноутбук.",
+          "Опишите, как в нём расположены экран, клавиатура и системная часть, или сделайте фото.",
+          "Обоснуйте выбор устройства для одной повседневной задачи (например, набор текста или онлайн-урок) с помощью двух характеристик.",
+          "Точно укажите, где находится команда сохранения (Ctrl+S) и в какую папку вы сохраните файл."
+        ],
+        "criteriaRu": [
+          "Тип устройства назван правильно.",
+          "Приведены как минимум две конкретные конструктивные или пользовательские особенности.",
+          "Указаны место сохранения и название папки."
         ]
       },
       "quiz": [
@@ -113,6 +149,19 @@
             "Bu rangni bildiradi, ko‘tarib yurish va quvvat ehtiyojini emas.",
             "Alohida monitorning o‘zi ko‘chma ishlashni ta’minlamaydi.",
             "Sim uzunligi kompyuter turini va batareya ehtiyojini hal qilmaydi."
+          ],
+          "promptRu": "Вы каждый день носите компьютер на занятия. Какая характеристика важна в первую очередь?",
+          "optionsRu": [
+            "Аккумулятор и вес ноутбука",
+            "Цвет корпуса настольного компьютера",
+            "То, что монитор стоит отдельно",
+            "Длина провода мыши"
+          ],
+          "explanationsRu": [
+            "При переноске вес и батарея напрямую влияют на удобство и работу без розетки.",
+            "Цвет корпуса не решает задачу переноски и автономного питания.",
+            "Отдельный монитор сам по себе не делает компьютер портативным.",
+            "Длина кабеля мыши не определяет тип компьютера и потребность в аккумуляторе."
           ]
         },
         {
@@ -130,6 +179,19 @@
             "Alohida tizim bloki kompyuterning asosiy qismlarini o‘z ichiga oladi; monitor faqat tasvirni ko‘rsatadi.",
             "Monitor odatda hisoblashni bajarmaydi.",
             "Klaviatura ma’lumot kiritadi, hisoblash qismini almashtirmaydi."
+          ],
+          "promptRu": "У настольного компьютера включился монитор, но отдельный системный блок выключен. Чего следует ожидать?",
+          "optionsRu": [
+            "Аккумулятор автоматически включит компьютер",
+            "Windows и программы не будут работать",
+            "Монитор сам выполнит вычисления для всех программ",
+            "Клавиатура станет системным блоком"
+          ],
+          "explanationsRu": [
+            "У настольного компьютера обычно нет встроенного аккумулятора.",
+            "Основные компоненты находятся в отдельном системном блоке; монитор лишь выводит изображение.",
+            "Обычный монитор не выполняет вычисления компьютера.",
+            "Клавиатура служит для ввода данных и не заменяет системный блок."
           ]
         },
         {
@@ -147,6 +209,19 @@
             "Xususiyatni tekshirish vazifaga mos kelishini aniqlaydi.",
             "Bir xil turdagi qurilmalar ham quvvat, sig‘im va ulanishlarda farq qiladi.",
             "Rang ishlash imkoniyatlarini bildirmaydi."
+          ],
+          "promptRu": "Покупатель хочет выбрать ноутбук только потому, что его можно носить с собой. Какой совет по проверке полезнее?",
+          "optionsRu": [
+            "Считать, что любой ноутбук быстрее настольного компьютера",
+            "Купить устройство, не изучая характеристики модели",
+            "Сравнить также батарею, память, экран и нужные порты",
+            "Проверить только цвет на коробке"
+          ],
+          "explanationsRu": [
+            "Скорость зависит от комплектующих конкретной модели, а не от самого типа устройства.",
+            "Проверка характеристик помогает убедиться, что устройство подходит под задачи.",
+            "Даже устройства одного типа сильно различаются по мощности, объёму памяти и разъёмам.",
+            "Цвет не отражает рабочие возможности компьютера."
           ]
         },
         {
@@ -164,6 +239,19 @@
             "Monitor tasvir chiqaradi, asosiy fayl xotirasi emas.",
             "Korpusni ochish elektr va shikastlanish xavfini tug‘diradi.",
             "Tashqi qurilmalar ko‘pincha alohida ulanadi va almashtiriladi; ichki qismlarga esa ehtiyotkorlik kerak."
+          ],
+          "promptRu": "Вы заменили клавиатуру у настольного компьютера. О чём это говорит?",
+          "optionsRu": [
+            "Компьютерные программы больше не нужны",
+            "Монитор начнёт выполнять роль памяти",
+            "Любую деталь можно безопасно вскрывать при включённом питании",
+            "Некоторые внешние части можно заменять отдельно"
+          ],
+          "explanationsRu": [
+            "Замена клавиатуры не отменяет необходимость программ.",
+            "Монитор выводит изображение и не служит основной памятью для файлов.",
+            "Вскрытие корпуса при включённом питании опасно из-за риска поражения током и поломки.",
+            "Внешние устройства часто подключаются и заменяются отдельно, а с внутренними частями нужна осторожность."
           ]
         },
         {
@@ -181,6 +269,19 @@
             "Ko‘p noutbuklar tashqi monitor ulashni qo‘llaydi, portini tekshirish kerak.",
             "Batareya ekran sifatining yagona mezoni emas.",
             "Vazifa va talablar tanlovning asosiy mezonlaridir."
+          ],
+          "promptRu": "Для работы с графикой на одном рабочем месте нужен большой экран. Какой вывод верен?",
+          "optionsRu": [
+            "Настольный компьютер с подходящим большим монитором может оказаться удобным",
+            "Ноутбук никогда не работает с внешним монитором",
+            "Качество экрана определяется только ёмкостью батареи",
+            "Задачи пользователя не важны при выборе компьютера"
+          ],
+          "explanationsRu": [
+            "На постоянном рабочем месте можно подобрать отдельный большой экран и нужную конфигурацию.",
+            "Многие ноутбуки поддерживают подключение внешнего монитора — нужно лишь проверить наличие порта.",
+            "Ёмкость аккумулятора не является единственным критерием качества экрана.",
+            "Задачи и требования — главные ориентиры при выборе устройства."
           ]
         }
       ],
@@ -201,7 +302,33 @@
       "prerequisites": [
         "lesson_computer_00_02"
       ],
-      "nextLessonId": "lesson_computer_01_02"
+      "nextLessonId": "lesson_computer_01_02",
+      "translationSource": "ai",
+      "titleRu": "Настольный компьютер и ноутбук: отличия",
+      "descriptionRu": "При выборе устройства сравните его конструкцию, удобство переноски и ваши задачи.",
+      "objectivesRu": [
+        "Сравнивает основные части настольного компьютера и ноутбука.",
+        "Выбирает подходящее устройство для заданной ситуации с двумя аргументами."
+      ],
+      "introductionRu": "Вам нужно печатать тексты в школе, а дома подключаться к онлайн-урокам. Зная разницу между настольным компьютером и ноутбуком, вы сможете выбрать вариант, который удобнее именно для ваших задач.",
+      "explanationRu": [
+        "Настольный компьютер обычно состоит из монитора, системного блока, клавиатуры и мыши. Поскольку части раздельные, его устанавливают на постоянном месте и подключают к электросети. У некоторых настольных компьютеров системная часть встроена в монитор; такой тип называется all-in-one (моноблок).",
+        "В ноутбуке экран, клавиатура, сенсорная панель, аккумулятор и основные компоненты находятся в одном корпусе. Его удобно носить с собой. Аккумулятор позволяет работать без розетки, но время автономной работы зависит от модели и состояния батареи.",
+        "Выбор ноутбука зависит не только от компактности. Проверьте также размер экрана, объём памяти, наличие портов, аккумулятор, удобство ремонта и цену. В настольном компьютере отдельные компоненты иногда проще заменить по отдельности, но это тоже зависит от конкретной модели."
+      ],
+      "examplesRu": [
+        "Для постоянной работы с документами дома за одним столом может быть удобен настольный компьютер с большим монитором.",
+        "Для ноутбука, который вы берёте в библиотеку, учитывайте вес, время работы от батареи и адаптер питания."
+      ],
+      "summaryRu": [
+        "У настольного компьютера компоненты часто разделены, а у ноутбука объединены в одном корпусе.",
+        "Наиболее подходящее устройство выбирают, сравнивая задачи, аккумулятор, экран, память и порты."
+      ],
+      "commonMistakesRu": [
+        "Думать, что все ноутбуки обладают одинаковой скоростью и возможностями.",
+        "Считать монитор частью, которая выполняет все вычисления компьютера."
+      ],
+      "reminderRu": "На следующем уроке вы научитесь различать устройства ввода данных и вывода результата."
     },
     {
       "title": "Monitor, klaviatura, sichqoncha va boshqa qurilmalar",
@@ -223,19 +350,22 @@
           "term": "Kirish qurilmasi",
           "meaning": "Kompyuterga ma’lumot yoki buyruq yuboradi.",
           "en": "Input device",
-          "ru": "Устройство ввода"
+          "ru": "Устройство ввода",
+          "meaningRu": "Передаёт данные или команды в компьютер."
         },
         {
           "term": "Chiqish qurilmasi",
           "meaning": "Kompyuter natijasini ko‘rsatadi, chiqaradi yoki bosib beradi.",
           "en": "Output device",
-          "ru": "Устройство вывода"
+          "ru": "Устройство вывода",
+          "meaningRu": "Показывает, воспроизводит или печатает результат работы компьютера."
         },
         {
           "term": "Sensorli ekran",
           "meaning": "Tasvirni ko‘rsatib, barmoq yoki ruchka tegishini ham qabul qiladi.",
           "en": "Touchscreen",
-          "ru": "Сенсорный экран"
+          "ru": "Сенсорный экран",
+          "meaningRu": "Одновременно отображает изображение и реагирует на касание пальцем или стилусом."
         }
       ],
       "demonstration": [
@@ -243,19 +373,25 @@
           "action": "Klaviatura va sichqonchani ulang",
           "detail": "USB ulagichni mos portga tekis kiriting; simni tortmang.",
           "en": "USB port",
-          "ru": "USB-порт"
+          "ru": "USB-порт",
+          "actionRu": "Подключите клавиатуру и мышь",
+          "detailRu": "Аккуратно вставьте USB-разъём в подходящий порт; не тяните за провод."
         },
         {
           "action": "Ovoz qurilmasini tekshiring",
           "detail": "Karnay yoki quloqchin natijani chiqaradi; mikrofon ovozni kompyuterga kiritadi.",
           "en": "Speakers / Microphone",
-          "ru": "Динамики / Микрофон"
+          "ru": "Динамики / Микрофон",
+          "actionRu": "Проверьте аудиоустройство",
+          "detailRu": "Динамики или наушники выводят результат, а микрофон вводит звук в компьютер."
         },
         {
           "action": "Tasvir chiqishini toping",
           "detail": "Monitor yoki printerda natijani ko‘rasiz; printerda qog‘oz va siyoh holatini ham tekshirasiz.",
           "en": "Display / Printer",
-          "ru": "Дисплей / Принтер"
+          "ru": "Дисплей / Принтер",
+          "actionRu": "Найдите устройство вывода изображения",
+          "detailRu": "Результат виден на мониторе или на бумаге из принтера; у принтера также проверяют бумагу и чернила."
         }
       ],
       "visual": {
@@ -268,7 +404,16 @@
           "Monitor: tasvir chiqaradi",
           "Printer: qog‘ozga chiqaradi"
         ],
-        "caption": "Qurilma turini uning axborot oqimidagi vazifasiga qarab aniqlang."
+        "caption": "Qurilma turini uning axborot oqimidagi vazifasiga qarab aniqlang.",
+        "titleRu": "Информация поступает в компьютер и выходит из него",
+        "labelsRu": [
+          "Клавиатура: вводит текст",
+          "Микрофон: вводит звук",
+          "Компьютер",
+          "Монитор: выводит изображение",
+          "Принтер: выводит на бумагу"
+        ],
+        "captionRu": "Определяйте тип устройства по его роли в потоке информации."
       },
       "activity": {
         "kind": "orientation",
@@ -279,7 +424,15 @@
           "Sensorli ekran kabi ikki vazifali qurilmani ikkala tomonga joylang.",
           "Javob izohini o‘qib, mashqni qaytaring."
         ],
-        "task": "Klaviatura, mikrofon, monitor, printer, karnay va sensorli ekranni vazifasiga ko‘ra guruhlang."
+        "task": "Klaviatura, mikrofon, monitor, printer, karnay va sensorli ekranni vazifasiga ko‘ra guruhlang.",
+        "goalRu": "Различите устройства ввода, вывода и комбинированные устройства.",
+        "instructionsRu": [
+          "Выберите карточку устройства.",
+          "Отметьте, вводит ли оно данные или выводит результат.",
+          "Устройство с двумя функциями, например сенсорный экран, отнесите к обеим категориям.",
+          "Прочитайте пояснение к ответу и повторите упражнение."
+        ],
+        "taskRu": "Сгруппируйте по назначению клавиатуру, микрофон, монитор, принтер, динамики и сенсорный экран."
       },
       "examples": [
         "Videomuloqotda kamera va mikrofon kirish, quloqchin esa chiqish qurilmasi bo‘ladi.",
@@ -294,6 +447,15 @@
         "criteria": [
           "Olti qurilma to‘g‘ri tasniflangan.",
           "Ikki vazifali ekran misoli kiritilgan."
+        ],
+        "instructionsRu": [
+          "Выпишите шесть устройств рядом с компьютером.",
+          "Для каждого укажите: ввод, вывод или двойное назначение.",
+          "Подтвердите назначение одного из устройств на практике."
+        ],
+        "criteriaRu": [
+          "Все шесть устройств классифицированы верно.",
+          "Приведён пример устройства двойного назначения (сенсорного экрана)."
         ]
       },
       "quiz": [
@@ -312,6 +474,19 @@
             "Mikrofon tovushni qabul qilib, kompyuterga kiritadi.",
             "Karnay tovushni kompyuterdan chiqaradi.",
             "Monitor asosan tasvirni ko‘rsatadi."
+          ],
+          "promptRu": "Вы хотите отправить голосовое сообщение. Через какое устройство голос поступает в компьютер?",
+          "optionsRu": [
+            "Принтер",
+            "Микрофон",
+            "Динамики",
+            "Монитор"
+          ],
+          "explanationsRu": [
+            "Принтер выводит результат на бумагу.",
+            "Микрофон принимает звук и передаёт его в компьютер.",
+            "Динамики выводят звук из компьютера.",
+            "Монитор в основном отображает изображение."
           ]
         },
         {
@@ -329,6 +504,19 @@
             "Kamera tasvirni kiritadi.",
             "Printer raqamli hujjatni qog‘ozga chiqaradi.",
             "Mikrofon ovozni kiritadi."
+          ],
+          "promptRu": "Что нужно, чтобы напечатать текст документа на бумаге?",
+          "optionsRu": [
+            "Мышь",
+            "Веб-камера",
+            "Принтер",
+            "Микрофон"
+          ],
+          "explanationsRu": [
+            "Мышь управляет указателем на экране.",
+            "Веб-камера вводит изображение.",
+            "Принтер переносит цифровой документ на бумагу.",
+            "Микрофон вводит звук."
           ]
         },
         {
@@ -346,6 +534,19 @@
             "Ekran saqlash qurilmasi emas.",
             "Hisoblashni kompyuterning protsessori bajaradi.",
             "Ekran natijani chiqaradi va barmoq tegishini kirish sifatida qabul qiladi."
+          ],
+          "promptRu": "Почему сенсорный экран считается устройством с двумя функциями?",
+          "optionsRu": [
+            "Он воспроизводит только звук",
+            "Он только хранит файлы",
+            "Он сам выполняет все команды компьютера",
+            "Он показывает изображение и принимает прикосновения"
+          ],
+          "explanationsRu": [
+            "За вывод звука обычно отвечают динамики или наушники.",
+            "Экран не является накопителем для хранения файлов.",
+            "Вычисления выполняет процессор компьютера.",
+            "Экран выводит изображение и одновременно принимает касания как ввод."
           ]
         },
         {
@@ -363,6 +564,19 @@
             "Monitor natijani ko‘rsatadi, printer qog‘ozga chiqaradi; savol kiritilmaydi.",
             "Ikkalasi ham chiqarish qurilmalari.",
             "Sichqoncha tanlaydi, quvvat kabeli esa elektr yetkazadi."
+          ],
+          "promptRu": "Во время урока нужно слушать учителя и печатать вопрос. Какая пара устройств подходит?",
+          "optionsRu": [
+            "Наушники и клавиатура",
+            "Принтер и монитор",
+            "Динамики и принтер",
+            "Мышь и кабель питания"
+          ],
+          "explanationsRu": [
+            "Наушники выводят звук, а клавиатура позволяет ввести вопрос.",
+            "Монитор показывает изображение, принтер печатает на бумаге — вопрос ими не ввести.",
+            "Оба устройства предназначены только для вывода.",
+            "Мышь выбирает элементы, а кабель питания подаёт электричество."
           ]
         },
         {
@@ -380,6 +594,19 @@
             "Ulagichlarni kuch bilan bosish port yoki kabelni shikastlashi mumkin.",
             "Kuch ishlatish kontaktlarni buzishi mumkin.",
             "Kabelni o‘zgartirish xavfli va keraksiz."
+          ],
+          "promptRu": "USB-разъём не входит в порт. Какой следующий шаг безопасен?",
+          "optionsRu": [
+            "Вскрыть корпус компьютера",
+            "Проверить форму и сторону разъёма и аккуратно попробовать снова без усилия",
+            "Сильно надавить на кабель, чтобы вставить",
+            "Подрезать разъём, чтобы он подошёл"
+          ],
+          "explanationsRu": [
+            "Из-за внешнего кабеля не нужно открывать корпус компьютера.",
+            "Чрезмерное усилие может повредить порт или разъём кабеля.",
+            "Сильное давление способно сломать контакты.",
+            "Изменять конструкцию кабеля опасно и бессмысленно."
           ]
         }
       ],
@@ -400,7 +627,33 @@
       "prerequisites": [
         "lesson_computer_01_01"
       ],
-      "nextLessonId": "lesson_computer_01_03"
+      "nextLessonId": "lesson_computer_01_03",
+      "translationSource": "ai",
+      "titleRu": "Монитор, клавиатура, мышь и другие устройства",
+      "descriptionRu": "Научитесь различать устройства ввода и вывода на повседневных задачах.",
+      "objectivesRu": [
+        "Классифицирует не менее четырёх устройств по назначению: ввод или вывод.",
+        "Подбирает подходящие внешние устройства для выполнения двух задач."
+      ],
+      "introductionRu": "На онлайн-уроке нужно слышать учителя, напечатать вопрос и дать ответ. Каждое устройство вводит информацию, выводит её или участвует в обоих процессах.",
+      "explanationRu": [
+        "Устройство ввода передаёт данные в компьютер. Клавиатура вводит буквы и команды, мышь выбирает элементы, микрофон принимает звук, камера передаёт изображение. Сенсорный экран также распознаёт прикосновения.",
+        "Устройство вывода доносит результат работы компьютера до вас. Монитор показывает изображение, динамики воспроизводят звук, принтер печатает на бумаге. Наушники также выводят звук пользователю.",
+        "Некоторые устройства работают в обоих направлениях. Сенсорный экран и показывает изображение, и принимает касания. Подбирайте подходящий разъём и подключайте кабель без усилия: форма у USB, HDMI и аудиоразъёмов различается."
+      ],
+      "examplesRu": [
+        "Во время видеосвязи камера и микрофон служат устройствами ввода, а наушники — устройством вывода.",
+        "Перед сдачей задания вы получаете бумажную копию на принтере, а электронную версию просматриваете на экране."
+      ],
+      "summaryRu": [
+        "Устройства ввода передают данные в компьютер, а устройства вывода показывают или воспроизводят результат.",
+        "Такое устройство, как сенсорный экран, может выполнять обе функции."
+      ],
+      "commonMistakesRu": [
+        "Путать назначение микрофона и динамиков.",
+        "Вставлять кабель с силой, если разъём не подходит."
+      ],
+      "reminderRu": "На следующем уроке вы разберёте разницу между физическим оборудованием и программным обеспечением."
     },
     {
       "title": "Hardware va Software: kompyuterning jismoniy va dasturiy qismlari",
@@ -422,19 +675,22 @@
           "term": "Hardware",
           "meaning": "Kompyuterning jismoniy, ushlab ko‘rish mumkin bo‘lgan qismlari.",
           "en": "Hardware",
-          "ru": "Аппаратное обеспечение"
+          "ru": "Аппаратное обеспечение",
+          "meaningRu": "Физические компоненты компьютера, которые можно увидеть и потрогать."
         },
         {
           "term": "Software",
           "meaning": "Kompyuterda ishlaydigan dastur va ko‘rsatmalar.",
           "en": "Software",
-          "ru": "Программное обеспечение"
+          "ru": "Программное обеспечение",
+          "meaningRu": "Программы и инструкции, выполняемые на компьютере."
         },
         {
           "term": "Operatsion tizim",
           "meaning": "Qurilma resurslari va ilovalar ishini boshqaradigan asosiy dastur.",
           "en": "Operating system",
-          "ru": "Операционная система"
+          "ru": "Операционная система",
+          "meaningRu": "Основная программа, управляющая ресурсами устройства и работой приложений."
         }
       ],
       "demonstration": [
@@ -442,19 +698,25 @@
           "action": "Jismoniy qismlarni ajrating",
           "detail": "Klaviaturani bosish va monitorni ko‘rish mumkin; ular hardware.",
           "en": "Hardware",
-          "ru": "Аппаратное обеспечение"
+          "ru": "Аппаратное обеспечение",
+          "actionRu": "Выделите физические части",
+          "detailRu": "На клавиатуру можно нажать, а монитор увидеть — это Hardware."
         },
         {
           "action": "Windowsni aniqlang",
           "detail": "Windows qurilmalarni boshqarib, ilovalarni ishga tushirish muhitini beradi.",
           "en": "Windows operating system",
-          "ru": "Операционная система Windows"
+          "ru": "Операционная система Windows",
+          "actionRu": "Определите роль Windows",
+          "detailRu": "Windows управляет устройствами и предоставляет среду для запуска приложений."
         },
         {
           "action": "Vazifaga mos ilovani oching",
           "detail": "Matn yozish uchun matn muharririni ishga tushiring; u Windows ichida ishlaydi.",
           "en": "Application",
-          "ru": "Приложение"
+          "ru": "Приложение",
+          "actionRu": "Откройте подходящее приложение",
+          "detailRu": "Для набора текста запустите текстовый редактор — он работает внутри Windows."
         }
       ],
       "visual": {
@@ -466,7 +728,15 @@
           "Matn muharriri: ilova",
           "Monitor: hardware"
         ],
-        "caption": "Vazifa bitta qismda emas, o‘zaro ishlaydigan qismlarda bajariladi."
+        "caption": "Vazifa bitta qismda emas, o‘zaro ishlaydigan qismlarda bajariladi.",
+        "titleRu": "Что работает при вводе текста?",
+        "labelsRu": [
+          "Клавиатура: Hardware",
+          "Windows: операционная система",
+          "Текстовый редактор: приложение",
+          "Монитор: Hardware"
+        ],
+        "captionRu": "Задача выполняется не одной деталью, а взаимодействием нескольких частей."
       },
       "activity": {
         "kind": "orientation",
@@ -477,7 +747,15 @@
           "Xato javob izohini ko‘rib, qayta tasniflang.",
           "Matn kiritish oqimini bosqichlab ko‘rsating."
         ],
-        "task": "Klaviatura, Windows, matn muharriri, monitor va kalkulyator ilovasini guruhlang."
+        "task": "Klaviatura, Windows, matn muharriri, monitor va kalkulyator ilovasini guruhlang.",
+        "goalRu": "Сгруппируйте элементы системы по их назначению.",
+        "instructionsRu": [
+          "Прочитайте карточку с примером.",
+          "Выберите: Hardware, операционная система или приложение.",
+          "При ошибке изучите пояснение и распределите элемент заново.",
+          "Покажите поэтапно процесс ввода текста."
+        ],
+        "taskRu": "Сгруппируйте клавиатуру, Windows, текстовый редактор, монитор и приложение «Калькулятор»."
       },
       "examples": [
         "Hisob-kitobda kalkulyator ilova, raqam kiritish esa klaviatura hardware vazifasidir.",
@@ -492,6 +770,15 @@
         "criteria": [
           "Qurilma va dastur to‘g‘ri farqlangan.",
           "Operatsion tizim bilan ilova vazifalari ajratilgan."
+        ],
+        "instructionsRu": [
+          "Выберите одну задачу, которую хотите выполнить на компьютере.",
+          "Запишите два компонента Hardware, операционную систему и приложение, участвующие в ней.",
+          "Одной фразой объясните вклад каждого элемента."
+        ],
+        "criteriaRu": [
+          "Устройства и программы различены правильно.",
+          "Роли операционной системы и приложения разделены."
         ]
       },
       "quiz": [
@@ -510,6 +797,19 @@
             "Port jismoniy ulagichdir.",
             "Matn muharriri kompyuterda bajariladigan dasturdir.",
             "Hardware jismoniy qism bo‘ladi."
+          ],
+          "promptRu": "Вы открыли приложение на экране, чтобы напечатать текст. К какому типу относится текстовый редактор?",
+          "optionsRu": [
+            "Кабель",
+            "Порт вывода",
+            "Software (программное обеспечение)",
+            "Hardware (аппаратное обеспечение)"
+          ],
+          "explanationsRu": [
+            "Кабель служит для передачи питания или данных.",
+            "Порт — это физический разъём.",
+            "Текстовый редактор — это программа, выполняемая на компьютере.",
+            "Hardware — это физические компоненты."
           ]
         },
         {
@@ -527,6 +827,19 @@
             "Monitor matnni ko‘rsatadi, ilova emas.",
             "Ular bog‘liq bo‘lsa-da, alohida tushunchalar.",
             "Dastur ochiq bo‘lishi kiritish qurilmasi ishlayotganini anglatmaydi."
+          ],
+          "promptRu": "Клавиатура перестала работать, хотя текстовый редактор открыт. Какой вывод правильный?",
+          "optionsRu": [
+            "Клавиатура — это сама система Windows",
+            "Текстовый редактор — часть монитора",
+            "Hardware и Software — одно и то же",
+            "Приложение — это Software, клавиатура — Hardware; проверять нужно оба"
+          ],
+          "explanationsRu": [
+            "Клавиатура — физическое устройство ввода.",
+            "Монитор отображает текст, но не является приложением.",
+            "Хотя они связаны, это разные понятия.",
+            "Открытая программа сама по себе не гарантирует исправность устройства ввода."
           ]
         },
         {
@@ -544,6 +857,19 @@
             "Qog‘ozni foydalanuvchi printerga joylaydi.",
             "Klaviatura bosishni foydalanuvchi bajaradi.",
             "Windows odatda monitor o‘rnini bosmaydi."
+          ],
+          "promptRu": "После запуска Windows вы можете открыть текстовый редактор. Какова роль Windows?",
+          "optionsRu": [
+            "Координировать работу устройств и приложений",
+            "Закладывать бумагу в принтер",
+            "Нажимать каждую клавишу на клавиатуре",
+            "Показывать изображение вместо монитора"
+          ],
+          "explanationsRu": [
+            "Операционная система управляет устройствами и обеспечивает среду работы приложений.",
+            "Бумагу в принтер закладывает пользователь.",
+            "Клавиши нажимает сам пользователь.",
+            "Windows не заменяет физический монитор."
           ]
         },
         {
@@ -561,6 +887,19 @@
             "Kiritish klaviaturadan keladi, dasturlar uni qayta ishlaydi, monitor natijani chiqaradi.",
             "Tartib kirish va chiqish vazifalarini chalkashtiradi.",
             "Bu ketma-ketlik matn yozishni tushuntirmaydi."
+          ],
+          "promptRu": "Выберите правильную цепочку работы для вывода текста на экран.",
+          "optionsRu": [
+            "Приложение → розетка → камера",
+            "Клавиатура → Windows и текстовый редактор → монитор",
+            "Монитор → принтер → клавиатура",
+            "Кабель → бумага → Windows"
+          ],
+          "explanationsRu": [
+            "Камера и розетка не образуют цепочку вывода текста на экран.",
+            "Ввод поступает с клавиатуры, программы обрабатывают его, а монитор отображает результат.",
+            "В этом порядке перепутаны функции ввода и вывода.",
+            "Такая последовательность не объясняет ввод текста."
           ]
         },
         {
@@ -578,6 +917,19 @@
             "Belgi dasturga kirish yo‘li, jismoniy qism emas.",
             "Klaviatura hardware bo‘lib, dastur o‘chirilganda ham alohida jismoniy qurilma bo‘lib qoladi.",
             "Dastur oynasi bilan birga ilova yopiladi."
+          ],
+          "promptRu": "Если удалить приложение «Калькулятор», что останется физическим объектом?",
+          "optionsRu": [
+            "Команда запуска калькулятора в Windows",
+            "Значок приложения",
+            "Клавиатура",
+            "Окно программы «Калькулятор»"
+          ],
+          "explanationsRu": [
+            "Windows и её команды относятся к программной части.",
+            "Значок — это ссылка на программу, а не физическая деталь.",
+            "Клавиатура — это Hardware, и после удаления программы она остаётся отдельным физическим устройством.",
+            "Окно программы закрывается вместе с приложением."
           ]
         }
       ],
@@ -598,7 +950,33 @@
       "prerequisites": [
         "lesson_computer_01_02"
       ],
-      "nextLessonId": "lesson_computer_01_04"
+      "nextLessonId": "lesson_computer_01_04",
+      "translationSource": "ai",
+      "titleRu": "Hardware и Software: аппаратная и программная части компьютера",
+      "descriptionRu": "Различите устройство, операционную систему и приложение на примере одной задачи.",
+      "objectivesRu": [
+        "Классифицирует приведённые примеры как Hardware или Software.",
+        "Объясняет роль устройства, операционной системы и приложения в одной задаче."
+      ],
+      "introductionRu": "Вы набираете текст, видите его на экране и сохраняете в файл. Эту работу выполняет не только клавиатура и не только программа: физические компоненты и программы действуют вместе.",
+      "explanationRu": [
+        "Hardware (аппаратное обеспечение) — это физические части компьютера, которые можно увидеть или потрогать: монитор, клавиатура, процессор, память и кабели. Назначение устройства можно понять не только по названию, но и на практике.",
+        "Software (программное обеспечение) — это программы и инструкции, указывающие компьютеру, что делать. Операционная система Windows координирует работу устройств, файлов и приложений. Текстовый редактор служит для конкретной задачи, например создания документа.",
+        "Например, клавиатура вводит букву, Windows передаёт ввод активному приложению, текстовый редактор отображает букву в документе, а монитор выводит её на экран. Для работы программ нужно Hardware, а пользоваться Hardware удобно благодаря программным инструкциям."
+      ],
+      "examplesRu": [
+        "При вычислениях «Калькулятор» выступает как приложение, а клавиатура для ввода цифр — как Hardware.",
+        "Хотя звуковое устройство физическое, его работой управляют настройки Windows."
+      ],
+      "summaryRu": [
+        "Hardware — физические устройства, Software — программы и инструкции.",
+        "Windows как операционная система координирует работу приложений и оборудования."
+      ],
+      "commonMistakesRu": [
+        "Называть Windows такой же программой, как текстовый редактор.",
+        "Думать, что если программа открыта, все подключённые устройства гарантированно работают."
+      ],
+      "reminderRu": "На следующем уроке вы познакомитесь с внутренними компонентами компьютера: CPU, RAM, SSD, HDD и Motherboard."
     },
     {
       "title": "Kompyuter ichida nimalar bor: CPU, RAM, SSD, HDD va motherboard",
@@ -620,25 +998,29 @@
           "term": "CPU",
           "meaning": "Dastur buyruqlarini bajarib, hisoblashlarni amalga oshiradigan protsessor.",
           "en": "Central processing unit (CPU)",
-          "ru": "Центральный процессор (CPU)"
+          "ru": "Центральный процессор (CPU)",
+          "meaningRu": "Процессор, выполняющий команды программ и вычисления."
         },
         {
           "term": "RAM",
           "meaning": "Ochiq ish uchun ma’lumotni vaqtincha saqlaydigan xotira.",
           "en": "Random-access memory (RAM)",
-          "ru": "Оперативная память (RAM)"
+          "ru": "Оперативная память (RAM)",
+          "meaningRu": "Оперативная память, временно хранящая данные для открытых программ."
         },
         {
           "term": "SSD / HDD",
           "meaning": "Fayl va dasturlarni uzoq muddat saqlaydigan qurilmalar.",
           "en": "Solid-state drive / Hard disk drive",
-          "ru": "Твердотельный накопитель / Жёсткий диск"
+          "ru": "Твердотельный накопитель / Жёсткий диск",
+          "meaningRu": "Накопители для долговременного хранения файлов и программ."
         },
         {
           "term": "Motherboard",
           "meaning": "Kompyuter ichidagi asosiy qismlarni o‘zaro ulaydigan plata.",
           "en": "Motherboard",
-          "ru": "Материнская плата"
+          "ru": "Материнская плата",
+          "meaningRu": "Основная плата, соединяющая главные внутренние компоненты компьютера."
         }
       ],
       "demonstration": [
@@ -646,19 +1028,25 @@
           "action": "Faylni oching",
           "detail": "Windows saqlash qurilmasidan fayl ma’lumotini oladi va dasturga yuklaydi.",
           "en": "Open",
-          "ru": "Открыть"
+          "ru": "Открыть",
+          "actionRu": "Откройте файл",
+          "detailRu": "Windows считывает данные файла с накопителя и загружает их в программу."
         },
         {
           "action": "Dastur bilan ishlang",
           "detail": "CPU buyruqlarni bajaradi; ochiq ishga kerakli ma’lumot RAMda vaqtincha turadi.",
           "en": "CPU / RAM",
-          "ru": "Процессор / Оперативная память"
+          "ru": "Процессор / Оперативная память",
+          "actionRu": "Поработайте в программе",
+          "detailRu": "CPU выполняет команды, а нужные для текущей работы данные временно находятся в RAM."
         },
         {
           "action": "Faylni saqlang",
           "detail": "Saqlash buyrug‘i o‘zgarishlarni SSD yoki HDDga yozadi; RAMning o‘zi doimiy nusxa emas.",
           "en": "Save",
-          "ru": "Сохранить"
+          "ru": "Сохранить",
+          "actionRu": "Сохраните файл",
+          "detailRu": "Команда Save записывает изменения на SSD или HDD; сама по себе RAM не создаёт постоянную копию."
         }
       ],
       "visual": {
@@ -671,7 +1059,16 @@
           "Motherboard: ulanishlar",
           "GPU: tasvir"
         ],
-        "caption": "Komponentni tanlab, har biri qaysi vazifani bajarishini tekshiring."
+        "caption": "Komponentni tanlab, har biri qaysi vazifani bajarishini tekshiring.",
+        "titleRu": "Взаимодействие внутренних компонентов",
+        "labelsRu": [
+          "CPU: команды",
+          "RAM: временная рабочая область",
+          "SSD/HDD: постоянное хранение",
+          "Motherboard: соединения",
+          "GPU: графика"
+        ],
+        "captionRu": "Выберите компонент и проверьте, какую задачу он выполняет."
       },
       "activity": {
         "kind": "anatomy",
@@ -683,7 +1080,16 @@
           "Xato bo‘lsa diagrammadagi izohni o‘qib, qayta urinib ko‘ring."
         ],
         "task": "CPU, RAM, SSD/HDD va motherboardni toping; hujjatni ochish va saqlash oqimini ko‘rsating.",
-        "successCriteria": "CPU hisoblaydi, RAM vaqtincha ushlab turadi, SSD/HDD saqlaydi va motherboard qismlarni ulaydi."
+        "successCriteria": "CPU hisoblaydi, RAM vaqtincha ushlab turadi, SSD/HDD saqlaydi va motherboard qismlarni ulaydi.",
+        "goalRu": "Соотнесите внутренние компоненты с их названиями и функциями.",
+        "instructionsRu": [
+          "Выберите компонент.",
+          "Укажите его назначение из трёх вариантов.",
+          "Соберите последовательность от открытия файла до его сохранения.",
+          "При ошибке прочитайте пояснение на схеме и попробуйте снова."
+        ],
+        "taskRu": "Найдите CPU, RAM, SSD/HDD и Motherboard; покажите порядок действий при открытии и сохранении документа.",
+        "successCriteriaRu": "CPU выполняет вычисления, RAM временно удерживает данные, SSD/HDD сохраняет файлы, а Motherboard соединяет компоненты."
       },
       "examples": [
         "Ko‘p dastur ochiq bo‘lsa, RAMga talab oshadi; bu saqlangan hujjatlar RAMga ko‘chib ketdi degani emas.",
@@ -698,6 +1104,15 @@
         "criteria": [
           "CPU, RAM va saqlash vazifalari to‘g‘ri ajratilgan.",
           "RAM vaqtinchaligi va SSD/HDD doimiy saqlashi chalkashtirilmagan."
+        ],
+        "instructionsRu": [
+          "Найдите в окне свойств компьютера или на наклейке производителя сведения о процессоре, RAM и типе накопителя.",
+          "Если данных нет, не угадывайте — отметьте «неизвестно».",
+          "В одном предложении свяжите каждый компонент с его назначением."
+        ],
+        "criteriaRu": [
+          "Функции CPU, RAM и накопителя разделены верно.",
+          "Временная природа RAM и постоянное хранение на SSD/HDD не перепутаны."
         ]
       },
       "quiz": [
@@ -716,6 +1131,19 @@
             "Motherboard qismlarni ulaydi, lekin bu savol vaqtincha xotira haqida.",
             "Monitor tasvir chiqaradi, ma’lumotni vaqtincha saqlamaydi.",
             "Ochiq dasturlarga kerakli ma’lumot RAMda vaqtincha turadi; sekinlikning boshqa sabablari ham bo‘lishi mumkin."
+          ],
+          "promptRu": "Пока документ открыт, запустилось ещё несколько программ, и система замедлилась. В какой части временно хранятся рабочие данные?",
+          "optionsRu": [
+            "Принтер",
+            "Название Motherboard",
+            "Монитор",
+            "Память RAM"
+          ],
+          "explanationsRu": [
+            "Принтер выводит данные на бумагу.",
+            "Motherboard соединяет компоненты, но в вопросе речь идёт о временной памяти.",
+            "Монитор отображает картинку и не служит временной памятью для данных.",
+            "Данные для открытых программ временно находятся в RAM; впрочем, у замедления могут быть и другие причины."
           ]
         },
         {
@@ -733,6 +1161,19 @@
             "RAM elektr o‘chganda vaqtinchalik ma’lumotni yo‘qotadi.",
             "CPU buyruq bajaradi; u foydalanuvchi fayllari uchun saqlash qurilmasi emas.",
             "Klaviatura ma’lumot kiritadi."
+          ],
+          "promptRu": "Вы нажали кнопку сохранения. На какой компонент записывается файл, чтобы его можно было открыть позже?",
+          "optionsRu": [
+            "Накопитель SSD или HDD",
+            "Только память RAM",
+            "Вычислительный процесс внутри CPU",
+            "Клавиатура"
+          ],
+          "explanationsRu": [
+            "Файл записывается на накопитель SSD или HDD и остаётся там даже после выключения компьютера.",
+            "RAM теряет временные данные при отключении питания.",
+            "CPU выполняет команды и не хранит пользовательские файлы.",
+            "Клавиатура предназначена для ввода данных."
           ]
         },
         {
@@ -750,6 +1191,19 @@
             "CPU dastur buyruqlarini bajarib, hisob-kitob qiladi.",
             "SSD ma’lumotni saqlaydi.",
             "Monitor natijani ko‘rsatadi."
+          ],
+          "promptRu": "На компьютере выполняется команда программы. Какой компонент производит вычисления?",
+          "optionsRu": [
+            "Вентилятор корпуса",
+            "Процессор CPU",
+            "Накопитель SSD",
+            "Монитор"
+          ],
+          "explanationsRu": [
+            "Вентилятор охлаждает компоненты, но не выполняет вычислений.",
+            "CPU обрабатывает команды программ и выполняет расчёты.",
+            "SSD служит для хранения данных.",
+            "Монитор показывает результат."
           ]
         },
         {
@@ -767,6 +1221,19 @@
             "Fleshka tashqi saqlash qurilmasi.",
             "Motherboard asosiy ichki qismlar va ulanishlar uchun tayanch bo‘ladi.",
             "Klaviatura tashqi kiritish qurilmasi."
+          ],
+          "promptRu": "Какой компонент соединяет внутренние детали компьютера для их совместной работы?",
+          "optionsRu": [
+            "Наушники",
+            "USB-флешка",
+            "Плата Motherboard",
+            "Клавиатура"
+          ],
+          "explanationsRu": [
+            "Наушники выводят звук.",
+            "Флешка — это внешний накопитель.",
+            "Motherboard служит основой, объединяющей главные внутренние компоненты и соединения.",
+            "Клавиатура — внешнее устройство ввода."
           ]
         },
         {
@@ -784,6 +1251,19 @@
             "Tasvirni GPU va monitor chiqaradi.",
             "Quvvat ulanishini elektr adapteri yoki quvvat manbai bajaradi.",
             "RAM vaqtinchalik ish uchun xizmat qiladi; saqlash qurilmasiga alohida saqlash kerak."
+          ],
+          "promptRu": "Какой вывод о RAM верен по аналогии с письменным столом?",
+          "optionsRu": [
+            "RAM хранит все документы вечно",
+            "RAM только рисует изображение на экране",
+            "RAM подключает компьютер к розетке",
+            "RAM — временное рабочее пространство, оно не заменяет сохранение файла"
+          ],
+          "explanationsRu": [
+            "Постоянное хранение обеспечивают SSD или HDD.",
+            "За вывод изображения отвечают GPU и монитор.",
+            "Питание от розетки обеспечивает адаптер или блок питания.",
+            "RAM используется временно в процессе работы; файл нужно отдельно сохранять на накопитель."
           ]
         }
       ],
@@ -805,7 +1285,35 @@
       "prerequisites": [
         "lesson_computer_01_03"
       ],
-      "nextLessonId": "lesson_computer_02_01"
+      "nextLessonId": "lesson_computer_02_01",
+      "translationSource": "ai",
+      "titleRu": "Что находится внутри компьютера: CPU, RAM, SSD, HDD и Motherboard",
+      "descriptionRu": "Просто и точно сравните внутренние компоненты компьютера по их назначению.",
+      "objectivesRu": [
+        "Различает на примере функции CPU, RAM, SSD/HDD и Motherboard.",
+        "Упорядочивает взаимодействие компонентов при открытии программы и сохранении файла."
+      ],
+      "introductionRu": "Одновременно открыты браузер, видеоурок и документ. Почему иногда компьютер замедляется, а сохранённый файл остаётся на месте, пока вы его не удалите? Понимание внутренних компонентов поможет разобраться.",
+      "explanationRu": [
+        "CPU, или процессор, выполняет команды программ и производит вычисления. Это ключевой вычислительный компонент, но скорость зависит не только от CPU: на неё также влияют память, накопитель, программы и охлаждение.",
+        "RAM временно хранит данные, с которыми сейчас работают открытые программы. В аналогии с письменным столом RAM — это рабочая поверхность стола, а SSD/HDD — полка шкафа. После отключения питания временные данные в RAM не сохраняются; сохранённый файл остаётся на SSD или HDD.",
+        "SSD и HDD — это устройства долговременного хранения. SSD использует флеш-память без движущихся частей, а HDD хранит данные на вращающемся магнитном диске. Motherboard (материнская плата) соединяет компоненты между собой. В одних компьютерах графику обрабатывает встроенный в CPU модуль GPU, в других установлена отдельная видеокарта."
+      ],
+      "examplesRu": [
+        "Если открыто много программ, растёт нагрузка на RAM; это не значит, что сохранённые документы перенеслись в RAM.",
+        "Объём SSD или HDD определяет, сколько новых файлов и программ можно сохранить на компьютере."
+      ],
+      "summaryRu": [
+        "CPU выполняет команды, RAM временно хранит текущую работу, а SSD/HDD сохраняют файлы постоянно.",
+        "Motherboard соединяет компоненты; скорость компьютера определяется не одной деталью."
+      ],
+      "commonMistakesRu": [
+        "Считать RAM постоянной памятью, в которой хранятся документы.",
+        "Думать, что SSD и HDD одинаковы во всём, или объяснять скорость работы только процессором CPU."
+      ],
+      "reminderRu": "В следующем модуле вы отработаете управление компьютером с помощью мыши и клавиатуры."
     }
-  ]
+  ],
+  "titleRu": "Устройства компьютера и их функции",
+  "descriptionRu": "Изучите внешние и внутренние компоненты компьютера на примере повседневных задач."
 }

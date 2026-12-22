@@ -20,6 +20,7 @@ import { SEED_LESSONS } from '@/data/datasources/lessons';
 import { SEED_ROADMAP_NODES } from '@/data/datasources/roadmaps';
 import { getQuestionAnswerKey } from '@/core/runtime/questionAnswerKeys';
 import { computeQuestionContentHash } from '@/domain/variants/contentHash';
+import { CURATED_VARIANT_BANK_QUESTIONS } from '@/domain/variants/curatedBank';
 import { deriveDemoSeed } from '@/domain/variants/prng';
 import { issueVariant, type VariantHistory } from '@/domain/variants/engine';
 import type { ParametricKindId } from '@/domain/variants/generators';
@@ -515,6 +516,9 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       const { loadTurkishQuestionById } = await import('../datasources/turkishLazy');
       matchedQuestion = await loadTurkishQuestionById(request.questionId);
     }
+    if (!matchedQuestion) {
+      matchedQuestion = CURATED_VARIANT_BANK_QUESTIONS.find((q) => q.id === request.questionId);
+    }
     const resolvedType = matchedQuestion?.questionType ?? request.questionType ?? 'multiple_choice';
     const lang = request.language ?? 'uz';
     const isPayloadKeyedType =
@@ -893,9 +897,32 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     return this.getProfile();
   }
 
-  private async resolveDemoLessonAndPool(lessonId: string): Promise<{
+  private async loadDemoCourseLessons(courseId: string, preferredLessonId?: string): Promise<Lesson[]> {
+    if (courseId === 'course_physics_01') {
+      const { PHYSICS_LESSONS } = await import('../datasources/physics');
+      return Object.values(PHYSICS_LESSONS);
+    }
+    if (courseId === 'course_computer_literacy_01') {
+      const { COMPUTER_LITERACY_LESSONS } = await import('../datasources/computerLiteracy');
+      return Object.values(COMPUTER_LITERACY_LESSONS);
+    }
+    if (courseId === 'course_turkish_01') {
+      const { loadTurkishLessonById } = await import('../datasources/turkishLazy');
+      const loaded = preferredLessonId ? await loadTurkishLessonById(preferredLessonId) : null;
+      return loaded ? [loaded] : [];
+    }
+    return Object.values(SEED_LESSONS).filter((l) => l.courseId === courseId);
+  }
+
+  private async resolveDemoLessonAndPool(
+    lessonId: string,
+    context?: { courseId?: string; skillId?: string },
+  ): Promise<{
     lesson: Lesson | null;
     courseLessons: Lesson[];
+    isReinforcement: boolean;
+    resolvedCourseId?: string;
+    resolvedSkillId?: string;
   }> {
     let lesson: Lesson | null = SEED_LESSONS[lessonId] ?? null;
     if (!lesson && lessonId.startsWith('lesson_phys_')) {
@@ -914,22 +941,74 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       const { loadTurkishLessonById } = await import('../datasources/turkishLazy');
       lesson = (await loadTurkishLessonById(lessonId)) ?? null;
     }
-    if (!lesson) return { lesson: null, courseLessons: [] };
 
-    const courseId = lesson.courseId;
-    let courseLessons: Lesson[] = Object.values(SEED_LESSONS).filter((l) => l.courseId === courseId);
-    if (courseId === 'course_physics_01') {
-      const { PHYSICS_LESSONS } = await import('../datasources/physics');
-      courseLessons = Object.values(PHYSICS_LESSONS);
-    } else if (courseId === 'course_computer_literacy_01') {
-      const { COMPUTER_LITERACY_LESSONS } = await import('../datasources/computerLiteracy');
-      courseLessons = Object.values(COMPUTER_LITERACY_LESSONS);
-    } else if (courseId === 'course_turkish_01') {
-      const { loadTurkishLessonById } = await import('../datasources/turkishLazy');
-      const loaded = await loadTurkishLessonById(lessonId);
-      if (loaded) courseLessons = [loaded];
+    if (lesson) {
+      const courseLessons = await this.loadDemoCourseLessons(lesson.courseId, lesson.id);
+      return {
+        lesson,
+        courseLessons,
+        isReinforcement: false,
+        resolvedCourseId: lesson.courseId,
+        resolvedSkillId: lesson.skillId,
+      };
     }
-    return { lesson, courseLessons };
+
+    // Support reinforcement node IDs (reinf_*) identically to server resolve_variant_base
+    if (lessonId.startsWith('reinf_')) {
+      let courseId = context?.courseId;
+      let skillId = context?.skillId;
+      let targetLessonId: string | undefined;
+
+      for (const [cid, nodes] of Object.entries(SEED_ROADMAP_NODES)) {
+        const hit = nodes.find(
+          (n) => `reinf_${n.id}` === lessonId || (n.isReinforcement && n.id === lessonId),
+        );
+        if (hit) {
+          courseId = courseId ?? cid;
+          skillId = skillId ?? hit.skillId;
+          targetLessonId = hit.targetLessonId;
+          break;
+        }
+      }
+
+      if (!courseId) {
+        const knownCourses = [
+          'course_computer_literacy_01',
+          'course_physics_01',
+          'course_turkish_01',
+          'course_math_01',
+          'course_eng_01',
+          'course_logic',
+        ];
+        for (const cid of knownCourses) {
+          const prefix = `reinf_${cid}_`;
+          if (lessonId.startsWith(prefix)) {
+            courseId = cid;
+            skillId = skillId ?? lessonId.slice(prefix.length);
+            break;
+          }
+        }
+      }
+
+      if (courseId) {
+        const courseLessons = await this.loadDemoCourseLessons(courseId, targetLessonId);
+        let backingLesson: Lesson | null = targetLessonId
+          ? (courseLessons.find((l) => l.id === targetLessonId) ?? SEED_LESSONS[targetLessonId] ?? null)
+          : null;
+        if (!backingLesson && skillId) {
+          backingLesson = courseLessons.find((l) => l.skillId === skillId) ?? null;
+        }
+        return {
+          lesson: backingLesson,
+          courseLessons,
+          isReinforcement: true,
+          resolvedCourseId: courseId,
+          resolvedSkillId: skillId ?? backingLesson?.skillId,
+        };
+      }
+    }
+
+    return { lesson: null, courseLessons: [], isReinforcement: false };
   }
 
   private getEffectiveLatestForBase(lessonId: string, baseQuestionId: string): boolean | null {
@@ -973,7 +1052,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     lessonId: string,
     baseQuestionId: string,
     requestKey: string,
-    _context?: { courseId?: string; skillId?: string },
+    context?: { courseId?: string; skillId?: string },
   ): Promise<RequestQuestionVariantResult> {
     const replay = this.issuedVariants.find((v) => v.requestKey === requestKey);
     if (replay) {
@@ -998,20 +1077,47 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       return { status: 'not_needed' };
     }
 
-    const { lesson, courseLessons } = await this.resolveDemoLessonAndPool(lessonId);
-    if (!lesson) return { status: 'exhausted' };
+    const { lesson, courseLessons, isReinforcement, resolvedCourseId, resolvedSkillId } =
+      await this.resolveDemoLessonAndPool(lessonId, context);
+    const effectiveCourseId = lesson?.courseId ?? resolvedCourseId;
+    if (!effectiveCourseId) return { status: 'exhausted' };
 
-    const stepQuestions = lesson.steps
+    const stepQuestions = (lesson?.steps ?? [])
       .map((s) => s.interactiveQuestion)
       .filter((q): q is Question => Boolean(q));
     let base: Question | undefined =
       stepQuestions.find((q) => q.id === rootId) ??
-      (lesson.reinforcementExercise?.id === rootId ? lesson.reinforcementExercise : undefined) ??
-      (lesson.alternateExercise?.id === rootId ? lesson.alternateExercise : undefined);
+      (lesson?.reinforcementExercise?.id === rootId ? lesson.reinforcementExercise : undefined) ??
+      (lesson?.alternateExercise?.id === rootId ? lesson.alternateExercise : undefined);
+
+    if (!base && isReinforcement) {
+      for (const l of courseLessons) {
+        if (l.reinforcementExercise?.id === rootId) {
+          base = l.reinforcementExercise;
+          break;
+        }
+        if (l.alternateExercise?.id === rootId) {
+          base = l.alternateExercise;
+          break;
+        }
+        const hitStep = l.steps.find((s) => s.interactiveQuestion?.id === rootId)?.interactiveQuestion;
+        if (hitStep) {
+          base = hitStep;
+          break;
+        }
+      }
+      if (!base) {
+        base = CURATED_VARIANT_BANK_QUESTIONS.find(
+          (q) => q.id === rootId && q.courseId === effectiveCourseId,
+        );
+      }
+    }
     if (!base) return { status: 'exhausted' };
 
-    const gradedSkillId = lesson.skillId;
-    const stepQuestionIds = new Set(stepQuestions.map((q) => q.id));
+    const gradedSkillId = resolvedSkillId ?? lesson?.skillId ?? base.skillId;
+    const stepQuestionIds = isReinforcement
+      ? new Set<string>()
+      : new Set(stepQuestions.map((q) => q.id));
 
     const catalog: PoolCandidate[] = [];
     for (const l of courseLessons) {
@@ -1033,6 +1139,15 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
           lessonId: l.id,
           moduleId: l.moduleId,
           topic: l.alternateExercise.topic,
+        });
+      }
+    }
+    for (const bankQ of CURATED_VARIANT_BANK_QUESTIONS) {
+      if (bankQ.courseId === effectiveCourseId) {
+        catalog.push({
+          question: bankQ,
+          gradedSkillId: bankQ.skillId,
+          source: 'question_bank',
         });
       }
     }
@@ -1068,9 +1183,9 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     const result = await issueVariant({
       base,
       gradedSkillId,
-      lessonId,
+      lessonId: lesson?.id ?? lessonId,
       lessonStepQuestionIds: stepQuestionIds,
-      moduleId: lesson.moduleId,
+      moduleId: lesson?.moduleId,
       topic: base.topic,
       userId: this.profile.id,
       catalog,
@@ -1086,7 +1201,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     const rec: DemoIssuedVariantRecord = {
       issueId: `demo_issue_${lessonId}_${rootId}_${attemptNo}_${Date.now()}`,
       lessonId,
-      courseId: lesson.courseId,
+      courseId: effectiveCourseId,
       skillId: gradedSkillId,
       baseQuestionId: rootId,
       variantQuestionId: result.question.id,
@@ -1117,14 +1232,29 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
   }
 
   async getLessonVariantState(lessonId: string): Promise<LessonQuestionVariantState[]> {
-    const { lesson } = await this.resolveDemoLessonAndPool(lessonId);
-    if (!lesson) return [];
+    const { lesson, isReinforcement } = await this.resolveDemoLessonAndPool(lessonId);
+    if (!lesson && !isReinforcement) return [];
 
     const baseIds = new Set<string>();
-    for (const step of lesson.steps) {
-      if (step.interactiveQuestion?.id) baseIds.add(step.interactiveQuestion.id);
+    if (lesson) {
+      for (const step of lesson.steps) {
+        if (step.interactiveQuestion?.id) baseIds.add(step.interactiveQuestion.id);
+      }
+      if (lesson.reinforcementExercise?.id) baseIds.add(lesson.reinforcementExercise.id);
     }
-    if (lesson.reinforcementExercise?.id) baseIds.add(lesson.reinforcementExercise.id);
+    if (isReinforcement) {
+      for (const v of this.issuedVariants) {
+        if (v.lessonId === lessonId) baseIds.add(v.baseQuestionId);
+      }
+      const issuedVariantIds = new Set(
+        this.issuedVariants.filter((v) => v.lessonId === lessonId).map((v) => v.variantQuestionId),
+      );
+      for (const a of this.answerAttempts) {
+        if (a.lessonId === lessonId && !issuedVariantIds.has(a.questionId)) {
+          baseIds.add(a.questionId);
+        }
+      }
+    }
 
     const states: LessonQuestionVariantState[] = [];
     for (const baseQuestionId of baseIds) {

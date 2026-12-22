@@ -3365,6 +3365,7 @@ class _InteractiveLessonScreenState
               String? selectedText,
               Map<String, String>? matchedPairs,
               List<String>? orderedTokens,
+              Question? activeQuestion,
             }) async {
               if (!context.mounted ||
                   !identical(
@@ -3381,8 +3382,42 @@ class _InteractiveLessonScreenState
                 matchedPairs: matchedPairs,
                 orderedTokens: orderedTokens,
                 useAlternate: useAlternate,
+                activeQuestionOverride: activeQuestion,
               );
             },
+        onRequestVariant: (baseQuestion, requestKey) async {
+          if (!context.mounted ||
+              !identical(
+                ref.read(lessonSessionNotifierProvider.notifier),
+                notifier,
+              ) ||
+              notifier.sessionGeneration != session ||
+              notifier.stepGeneration != step) {
+            return const RequestQuestionVariantResult(
+              status: RequestQuestionVariantStatus.exhausted,
+            );
+          }
+          return await notifier.requestReinforcementVariant(
+            baseQuestion: baseQuestion,
+            requestKey: requestKey,
+            useAlternate: useAlternate,
+          );
+        },
+        onLoadInitialVariant: (baseQuestion) async {
+          if (!context.mounted ||
+              !identical(
+                ref.read(lessonSessionNotifierProvider.notifier),
+                notifier,
+              ) ||
+              notifier.sessionGeneration != session ||
+              notifier.stepGeneration != step) {
+            return null;
+          }
+          return await notifier.loadReinforcementVariantState(
+            baseQuestion: baseQuestion,
+            useAlternate: useAlternate,
+          );
+        },
         onGoToDashboard: () {
           Navigator.pop(ctx);
           if (!context.mounted ||

@@ -21,6 +21,7 @@ import '../datasources/starter_lessons_data.dart';
 import '../datasources/computer_literacy_curriculum.dart';
 import '../datasources/physics_curriculum.dart';
 import '../datasources/turkish_curriculum.dart';
+import '../datasources/variant_bank_data.dart';
 import '../datasources/variant_templates_data.dart';
 
 class _DemoIssuedVariantRecord {
@@ -1088,6 +1089,14 @@ class InMemoryLearnerRepository extends ILearnerRepository {
         if (question != null) break;
       }
     }
+    if (question == null) {
+      for (final candidate in kCuratedVariantBankQuestions) {
+        if (candidate.id == questionId) {
+          question = candidate;
+          break;
+        }
+      }
+    }
     bool hasValidPayload(Question candidate) {
       if (candidate.usesTextEvaluation || candidate.isSelfAssessed) {
         return selectedAnswer.trim().isNotEmpty;
@@ -1406,24 +1415,102 @@ class InMemoryLearnerRepository extends ILearnerRepository {
       }
 
       final lesson = _resolveDemoLesson(lessonId);
-      if (lesson == null) {
+      final isReinforcement = lesson == null && lessonId.startsWith('reinf_');
+      String? resolvedCourseId = lesson?.courseId ?? courseId;
+      String? resolvedSkillId = lesson?.skillId ?? skillId;
+      String? targetLessonId;
+
+      if (isReinforcement) {
+        for (final entry in seedRoadmapNodes.entries) {
+          final hit = entry.value
+              .where(
+                (n) =>
+                    'reinf_${n.id}' == lessonId ||
+                    (n.isReinforcement && n.id == lessonId),
+              )
+              .firstOrNull;
+          if (hit != null) {
+            resolvedCourseId ??= entry.key;
+            resolvedSkillId ??= hit.skillId;
+            targetLessonId = hit.targetLessonId;
+            break;
+          }
+        }
+        if (resolvedCourseId == null) {
+          const knownCourses = <String>[
+            'course_computer_literacy_01',
+            'course_physics_01',
+            'course_turkish_01',
+            'course_math_01',
+            'course_eng_01',
+            'course_logic',
+          ];
+          for (final cid in knownCourses) {
+            final prefix = 'reinf_${cid}_';
+            if (lessonId.startsWith(prefix)) {
+              resolvedCourseId = cid;
+              resolvedSkillId ??= lessonId.substring(prefix.length);
+              break;
+            }
+          }
+        }
+      }
+
+      if (resolvedCourseId == null) {
         return const RequestQuestionVariantResult(
           status: RequestQuestionVariantStatus.exhausted,
         );
       }
 
-      final stepQuestions = lesson.steps
+      final courseLessons = _resolveDemoCourseLessons(resolvedCourseId);
+      Lesson? backingLesson = lesson;
+      if (backingLesson == null && targetLessonId != null) {
+        backingLesson =
+            courseLessons.where((l) => l.id == targetLessonId).firstOrNull ??
+            _resolveDemoLesson(targetLessonId);
+      }
+      if (backingLesson == null && resolvedSkillId != null) {
+        backingLesson = courseLessons
+            .where((l) => l.skillId == resolvedSkillId)
+            .firstOrNull;
+      }
+
+      final stepQuestions = (backingLesson?.steps ?? const <LessonStep>[])
           .map((s) => s.interactiveQuestion)
           .whereType<Question>()
           .toList(growable: false);
       Question? base = stepQuestions
           .where((q) => q.id == rootId)
           .firstOrNull;
-      if (base == null && lesson.reinforcementExercise.id == rootId) {
-        base = lesson.reinforcementExercise;
+      if (base == null && backingLesson?.reinforcementExercise.id == rootId) {
+        base = backingLesson!.reinforcementExercise;
       }
-      if (base == null && lesson.alternateExercise?.id == rootId) {
-        base = lesson.alternateExercise;
+      if (base == null && backingLesson?.alternateExercise?.id == rootId) {
+        base = backingLesson!.alternateExercise;
+      }
+      if (base == null && isReinforcement) {
+        for (final l in courseLessons) {
+          if (l.reinforcementExercise.id == rootId) {
+            base = l.reinforcementExercise;
+            break;
+          }
+          if (l.alternateExercise?.id == rootId) {
+            base = l.alternateExercise;
+            break;
+          }
+          final stepHit = l.steps
+              .map((s) => s.interactiveQuestion)
+              .whereType<Question>()
+              .where((q) => q.id == rootId)
+              .firstOrNull;
+          if (stepHit != null) {
+            base = stepHit;
+            break;
+          }
+        }
+        base ??= kCuratedVariantBankQuestions
+            .where((q) => q.id == rootId && q.courseId == resolvedCourseId)
+            .firstOrNull;
       }
       if (base == null) {
         return const RequestQuestionVariantResult(
@@ -1431,9 +1518,11 @@ class InMemoryLearnerRepository extends ILearnerRepository {
         );
       }
 
-      final gradedSkillId = lesson.skillId;
-      final stepQuestionIds = stepQuestions.map((q) => q.id).toSet();
-      final courseLessons = _resolveDemoCourseLessons(lesson.courseId);
+      final gradedSkillId =
+          resolvedSkillId ?? backingLesson?.skillId ?? base.skillId;
+      final stepQuestionIds = isReinforcement
+          ? <String>{}
+          : stepQuestions.map((q) => q.id).toSet();
       final catalog = <PoolCandidate>[];
       for (final l in courseLessons) {
         catalog.add(
@@ -1455,6 +1544,17 @@ class InMemoryLearnerRepository extends ILearnerRepository {
               lessonId: l.id,
               moduleId: l.moduleId,
               topic: l.alternateExercise!.topic,
+            ),
+          );
+        }
+      }
+      for (final bankQ in kCuratedVariantBankQuestions) {
+        if (bankQ.courseId == resolvedCourseId) {
+          catalog.add(
+            PoolCandidate(
+              question: bankQ,
+              gradedSkillId: bankQ.skillId,
+              source: PoolCandidateSource.questionBank,
             ),
           );
         }
@@ -1497,9 +1597,9 @@ class InMemoryLearnerRepository extends ILearnerRepository {
       final result = await issueVariant(
         base: base,
         gradedSkillId: gradedSkillId,
-        lessonId: lessonId,
+        lessonId: backingLesson?.id ?? lessonId,
         lessonStepQuestionIds: stepQuestionIds,
-        moduleId: lesson.moduleId,
+        moduleId: backingLesson?.moduleId,
         topic: base.topic,
         userId: _profile.id,
         catalog: catalog,
@@ -1524,7 +1624,7 @@ class InMemoryLearnerRepository extends ILearnerRepository {
         issueId:
             'demo_issue_${lessonId}_${rootId}_${attemptNo}_${DateTime.now().millisecondsSinceEpoch}',
         lessonId: lessonId,
-        courseId: lesson.courseId,
+        courseId: resolvedCourseId,
         skillId: gradedSkillId,
         baseQuestionId: rootId,
         variantQuestionId: result.question!.id,
@@ -1560,12 +1660,27 @@ class InMemoryLearnerRepository extends ILearnerRepository {
   ) async {
     await _ensureHydrated();
     final lesson = _resolveDemoLesson(lessonId);
-    if (lesson == null) return const <LessonQuestionVariantState>[];
+    final isReinforcement = lesson == null && lessonId.startsWith('reinf_');
+    if (lesson == null && !isReinforcement) {
+      return const <LessonQuestionVariantState>[];
+    }
 
     final baseIds = <String>{
-      for (final step in lesson.steps)
-        if (step.interactiveQuestion != null) step.interactiveQuestion!.id,
-      lesson.reinforcementExercise.id,
+      if (lesson != null) ...[
+        for (final step in lesson.steps)
+          if (step.interactiveQuestion != null) step.interactiveQuestion!.id,
+        lesson.reinforcementExercise.id,
+      ],
+      if (isReinforcement) ...[
+        for (final v in _issuedVariants)
+          if (v.lessonId == lessonId) v.baseQuestionId,
+        for (final a in _answerAttempts)
+          if (a.lessonId == lessonId &&
+              !_issuedVariants.any(
+                (v) => v.lessonId == lessonId && v.variantQuestionId == a.questionId,
+              ))
+            a.questionId,
+      ],
     };
 
     final states = <LessonQuestionVariantState>[];

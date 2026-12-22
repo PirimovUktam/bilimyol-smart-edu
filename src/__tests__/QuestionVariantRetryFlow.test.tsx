@@ -200,6 +200,37 @@ describe('QuestionVariantRetryFlow — Web Demo Runtime (T1, T2, T3, T7, T8, Ant
     assertNoAnswerKeys(issued.question);
   });
 
+  it('Reinforcement (reinf_*): wrong answer -> issues dynamic variant -> solving variant credits reinforcement', async () => {
+    const repo = new InMemoryLearnerRepository(() => createMemoryStorage());
+    const reinfNodeId = 'reinf_course_math_01_skill_math_functions';
+    const seedLesson = SEED_LESSONS['lesson_math_functions_01'];
+    const baseReinf = seedLesson.reinforcementExercise!;
+    const wrongIdx = ((baseReinf.correctIndex ?? 0) + 1) % baseReinf.options.length;
+
+    const wrongRes = await repo.submitAnswerAttempt({
+      courseId: 'course_math_01',
+      skillId: 'skill_math_functions',
+      lessonId: reinfNodeId,
+      questionId: baseReinf.id,
+      selectedIndex: wrongIdx,
+      selectedAnswer: baseReinf.options[wrongIdx],
+    });
+    expect(wrongRes.isCorrect).toBe(false);
+
+    const issued = await repo.requestQuestionVariant(reinfNodeId, baseReinf.id, 'req_reinf_math_1', {
+      courseId: 'course_math_01',
+      skillId: 'skill_math_functions',
+    });
+    expect(issued.status).toBe('issued');
+    if (issued.status !== 'issued') return;
+    expect(issued.question.id).not.toBe(baseReinf.id);
+    expect(issued.question.text).not.toBe(baseReinf.text);
+    assertNoAnswerKeys(issued.question);
+
+    const state = await repo.getLessonVariantState(reinfNodeId);
+    expect(state.find((s) => s.baseQuestionId === baseReinf.id)?.state).toBe('active_variant');
+  });
+
   it('T7 client double-tap: two concurrent retryWithNewVariant calls coalesce into one repository call and one requestKey', async () => {
     const lessonId = 'lesson_math_functions_01';
     const seedLesson = SEED_LESSONS[lessonId];
