@@ -479,12 +479,12 @@
         "kind": "diagram",
         "title": "URL ning qismlari",
         "labels": [
-          "https://: aloqa protokoli",
-          "example.uz: ro‘yxatdan o‘tgan domen; portal.example.uz: xost",
-          "/darslar/1: sahifa yo‘li",
-          "Reklama: pulli natija belgisi"
+          "https://: shifrlangan aloqa protokoli",
+          "example.uz: roʻyxatdan oʻtgan domen; portal.example.uz: xost",
+          "/darslar/1: sahifa yoʻli",
+          "Ad yoki Sponsored: pulli reklama belgisi, organik natija emas"
         ],
-        "caption": "Shifrlangan aloqa foydali, ammo siz kiritayotgan domen baribir to‘g‘ri ekanini alohida tekshiring."
+        "caption": "HTTPS shifrlangan aloqani bildiradi, lekin domenning rasmiyligini kafolatlamaydi. Domenni har doim alohida tekshiring."
       },
       "activity": {
         "kind": "browser",
@@ -503,13 +503,16 @@
       "assignment": {
         "instructions": [
           "Ommaviy, maxfiy bo‘lmagan bir sahifani oching.",
-          "URL dan domenni va sahifa yo‘lini toping.",
-          "Agar sahifa xizmat yoki to‘lov so‘rasa, domenni qaysi rasmiy manba bilan solishtirishingizni yozing."
+          "Manzil satrini tekshiring: URL ning barcha qismlarini ajrating (protokol, domen, yo'l).",
+          "Natijada Ad yoki Sponsored belgisi bo'lsa, uni organik natija bilan aralashtirmang.",
+          "HTTPS holatini tekshiring va o'z xulosangizni yozing.",
+          "Agar sahifa xizmat yoki to'lov so'rasa, domenni qaysi rasmiy manba bilan solishtirishingizni yozing."
         ],
         "criteria": [
-          "URL, domen va yo‘lni farqlaydi.",
+          "URL, domen va yo'lni farqlaydi.",
           "HTTPS ni shifrlangan aloqa belgisi sifatida talqin qiladi.",
-          "Reklama yoki o‘xshash nomni rasmiylik isboti deb qabul qilmaydi."
+          "Ad yoki Sponsored belgisi organik natija emasligi tushuntirilgan.",
+          "Manba taqqoslash jarayoni tushuntirilgan."
         ]
       },
       "quiz": [

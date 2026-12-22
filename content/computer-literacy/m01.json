@@ -60,14 +60,14 @@
       ],
       "visual": {
         "kind": "comparison",
-        "title": "Ikki kompyuter, ikki xil tuzilish",
+        "title": "Qurilma turiga qarab saqlash usullari",
         "labels": [
-          "Stol kompyuteri: alohida qismlar",
-          "Noutbuk: bir korpus",
-          "Vazifa",
-          "Ulanishlar"
+          "Stol kompyuteri: katta ekran va tizim bloki alohida, Ctrl+S yoki menyu",
+          "Noutbuk: bir korpusda, Ctrl+S yoki menyu orqali saqlash",
+          "Saqlash: Fayl menyusida yoki Ctrl+S tugmasi",
+          "Saqlash joyi: papka tanlash va nom berish"
         ],
-        "caption": "Qurilma nomiga emas, vazifangiz va aniq model xususiyatlariga qarab qaror qiling."
+        "caption": "Saqlash usuli qurilma turiga qarab farq qiladi: stol kompyuterida kattakon tugmalar, noutbukda kichik klaviatura. Har birida Ctrl+S ishlaydi."
       },
       "activity": {
         "kind": "orientation",
@@ -86,13 +86,15 @@
       ],
       "assignment": {
         "instructions": [
-          "Uyingiz yoki maktabingizdagi kompyuter turini aniqlang.",
-          "Unda ekran, klaviatura va tizim qismlari qanday joylashganini yozing.",
-          "Bitta vazifa uchun tanlovingizni ikki xususiyat bilan oqlang."
+          "Uyingiz yoki maktabingizdagi kompyuter turini aniqlang: stol kompyuteri yoki noutbuk.",
+          "Unda ekran, klaviatura va tizim qismlarini qanday joylashganini yozing yoki suratini oling.",
+          "Bitta kundalik vazifa (masalan: hujjat yozish, onlayn darsga qatnashish) uchun qaysi qurilmani tanlardingizni ikki xususiyat bilan asoslang.",
+          "Saqlash tugmasini (Ctrl+S) qayerda topishni va qaysi papkaga saqlashni aniq ko‘rsating."
         ],
         "criteria": [
           "Qurilma turi to‘g‘ri atalgan.",
-          "Kamida ikki aniq tuzilish yoki foydalanish xususiyati keltirilgan."
+          "Kamida ikki aniq tuzilish yoki foydalanish xususiyati keltirilgan.",
+          "Saqlash joyi va papka nomi ko‘rsatilgan."
         ]
       },
       "quiz": [
