@@ -505,6 +505,7 @@ export const ru: Translated<typeof uz> = {
     masteredTopics: "тем освоено",
     locked: "Закрыто",
     available: "Доступно",
+    adminUnlockBadge: "Режим администратора · Все темы открыты",
     needsReview: "Нужна практика",
     optionalChallenge: "Дополнительное сложное задание",
     scheduledReview: "Пора повторить",

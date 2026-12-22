@@ -283,9 +283,14 @@ class _InteractiveLessonScreenState
       lesson.steps.length - 1,
     );
     final currentStep = lesson.steps[currentStepIndex];
+    final hasFullLessonUnlock =
+        ref.watch(learnerStateNotifierProvider).valueOrNull
+            ?.hasFullLessonUnlock ??
+        false;
     final requiresPracticeCompletion =
         currentStep.computerActivity != null || currentStep.physicsLab != null;
     final activityCompleted =
+        hasFullLessonUnlock ||
         !requiresPracticeCompletion ||
         lessonState.completedComputerActivityStepIds.contains(currentStep.id);
     final totalSteps = lesson.steps.length;
@@ -441,6 +446,67 @@ class _InteractiveLessonScreenState
                           valueColor: AlwaysStoppedAnimation<Color>(c.brand),
                         ),
                       ),
+                      if (hasFullLessonUnlock && totalSteps > 1) ...[
+                        const SizedBox(height: 8),
+                        SizedBox(
+                          height: 36,
+                          child: ListView.separated(
+                            scrollDirection: Axis.horizontal,
+                            itemCount: totalSteps,
+                            separatorBuilder: (_, _) =>
+                                const SizedBox(width: 6),
+                            itemBuilder: (_, idx) {
+                              final stepItem = lesson.steps[idx];
+                              final isCurrent = idx == currentStepIndex;
+                              final isLab =
+                                  stepItem.physicsLab != null ||
+                                  stepItem.computerActivity != null;
+                              final isQuiz =
+                                  stepItem.interactiveQuestion != null;
+                              return ChoiceChip(
+                                key: ValueKey('admin_step_chip_$idx'),
+                                selected: isCurrent,
+                                visualDensity: VisualDensity.compact,
+                                avatar: isLab
+                                    ? Icon(
+                                        Icons.science_outlined,
+                                        size: 14,
+                                        color: isCurrent ? Colors.white : c.brand,
+                                      )
+                                    : isQuiz
+                                    ? Icon(
+                                        Icons.quiz_outlined,
+                                        size: 14,
+                                        color: isCurrent ? Colors.white : c.brand,
+                                      )
+                                    : null,
+                                label: Text(
+                                  isLab
+                                      ? '${idx + 1} · Lab'
+                                      : isQuiz
+                                      ? '${idx + 1} · Test'
+                                      : '${idx + 1}',
+                                  style: AppTypography.mono(
+                                    fontSize: 11.5,
+                                    fontWeight: FontWeight.w700,
+                                    color: isCurrent ? Colors.white : c.ink,
+                                  ),
+                                ),
+                                selectedColor: c.brand,
+                                backgroundColor: c.paper,
+                                side: BorderSide(
+                                  color: isCurrent ? c.brand : c.hairline,
+                                ),
+                                onSelected: (_) => ref
+                                    .read(
+                                      lessonSessionNotifierProvider.notifier,
+                                    )
+                                    .jumpToStep(idx, uiLocale: lang),
+                              );
+                            },
+                          ),
+                        ),
+                      ],
                     ],
                   ),
                 ),

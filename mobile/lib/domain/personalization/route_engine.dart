@@ -94,10 +94,20 @@ class RouteEngine {
     required List<String> completedNodeIds,
     required List<String> completedReinforcementIds,
     String? placementCefrTier,
+    bool unlockAllNodes = false,
   }) {
     final englishUnlocked = _englishPlacementUnlockedIds(placementCefrTier);
     if (baseNodes.any((node) => node.serverMastery)) {
-      final next = baseNodes
+      final normalizedNodes = unlockAllNodes
+          ? baseNodes
+                .map(
+                  (node) => node.status == NodeStatus.locked
+                      ? node.copyWith(status: NodeStatus.available)
+                      : node,
+                )
+                .toList(growable: false)
+          : baseNodes;
+      final next = normalizedNodes
           .where(
             (node) =>
                 !node.isOptional &&
@@ -109,7 +119,7 @@ class RouteEngine {
         id: 'roadmap_$courseId',
         courseId: courseId,
         title: 'Moslaşuvçan Yöl Xaritasi',
-        nodes: baseNodes,
+        nodes: normalizedNodes,
         activeNodeId: next?.id ?? '',
         updatedAt: DateTime.now().millisecondsSinceEpoch,
       );
@@ -125,9 +135,11 @@ class RouteEngine {
       final int? score = skillScoreObj?.score;
       final bool needsPractice =
           score != null && score < AdaptiveThresholds.targetedPracticeMin;
-      final prerequisitesMet = baseNode.prerequisites.every(
-        (prereqId) => effectiveCompletedIds.contains(prereqId),
-      );
+      final prerequisitesMet =
+          unlockAllNodes ||
+          baseNode.prerequisites.every(
+            (prereqId) => effectiveCompletedIds.contains(prereqId),
+          );
       final placementUnlocked =
           (courseId == 'course_eng_01' &&
               englishUnlocked.contains(baseNode.id)) ||
@@ -258,7 +270,9 @@ class RouteEngine {
     LearningPathNode node,
     List<String> completedNodeIds, {
     String? placementCefrTier,
+    bool unlockAllNodes = false,
   }) {
+    if (unlockAllNodes) return true;
     if (node.status == NodeStatus.locked) return false;
     if (node.serverMastery) return true;
     if (node.courseId == 'course_eng_01' &&

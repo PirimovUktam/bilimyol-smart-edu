@@ -126,7 +126,13 @@ export function AdminPlatformView({ onNavigateApp }: AdminPlatformViewProps) {
       avatarUrl={profile?.avatarUrl}
       onNavigate={navigate}
       onOpenProfile={() => onNavigateApp?.('profile')}
-      onOpenLearnerApp={ctx.role === 'teacher' ? () => onNavigateApp?.('dashboard') : undefined}
+      onOpenLearnerApp={
+        ctx.role === 'teacher'
+          ? () => onNavigateApp?.('dashboard')
+          : ctx.role === 'admin' || ctx.role === 'super_admin'
+          ? () => onNavigateApp?.('course-selection')
+          : undefined
+      }
       onSignOut={() => { void signOut(); }}
     >
       <RouteErrorBoundary key={active}>

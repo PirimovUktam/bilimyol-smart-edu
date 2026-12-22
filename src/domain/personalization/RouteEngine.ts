@@ -12,6 +12,7 @@ import {
 
 export interface AdaptRoadmapOptions {
   placementCefr?: string;
+  unlockAllNodes?: boolean;
 }
 
 export class RouteEngine {
@@ -26,11 +27,18 @@ export class RouteEngine {
     completedReinforcementIds: string[],
     options?: AdaptRoadmapOptions
   ): LearningPath {
+    const unlockAll = options?.unlockAllNodes === true;
+
     if (baseNodes.some((node) => node.mastery)) {
-      const next = baseNodes.find((node) => !node.isOptional && node.status !== 'locked' && node.status !== 'completed');
+      const normalizedNodes = unlockAll
+        ? baseNodes.map((node) =>
+            node.status === 'locked' ? { ...node, status: 'available' as const } : node
+          )
+        : baseNodes;
+      const next = normalizedNodes.find((node) => !node.isOptional && node.status !== 'locked' && node.status !== 'completed');
       return {
         id: `roadmap_${courseId}`, courseId, title: 'Moslaşuvçan Yöl Xaritasi',
-        nodes: baseNodes, activeNodeId: next?.id ?? '', updatedAt: Date.now(),
+        nodes: normalizedNodes, activeNodeId: next?.id ?? '', updatedAt: Date.now(),
       };
     }
 
@@ -63,6 +71,7 @@ export class RouteEngine {
 
       // Check prerequisites
       const prerequisitesMet =
+        unlockAll ||
         baseNode.prerequisites.every((prereqId) => completedNodeIds.includes(prereqId)) ||
         isPlacementUnlocked;
 
@@ -157,7 +166,12 @@ export class RouteEngine {
   /**
    * Evaluates if a specific node can be started by the learner.
    */
-  public static canStartNode(node: LearningPathNode, completedNodeIds: string[]): boolean {
+  public static canStartNode(
+    node: LearningPathNode,
+    completedNodeIds: string[],
+    unlockAllNodes = false
+  ): boolean {
+    if (unlockAllNodes) return true;
     if (node.status === 'locked') return false;
     if (node.mastery || node.isPlacementUnlocked || node.isPlacementRecommended) return true;
     return node.prerequisites.every((id) => completedNodeIds.includes(id));

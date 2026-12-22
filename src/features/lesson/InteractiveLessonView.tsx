@@ -25,6 +25,7 @@ import { foundationLessons } from '@/domain/personalization/learningStart';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { useAuth } from '@/core/context/AuthContext';
+import { isAdminLessonUnlockRole } from '@/domain/entities/LearnerProfile';
 import { isLessonCourseMismatch } from '@/app/router/lessonResolution';
 import type { WordMatchPair } from '@/domain/entities/Question';
 import { Badge } from '@/presentation/components/Badge';
@@ -214,6 +215,11 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     setHasSubmittedCurrent(false);
   }, [currentStepIndex, activeQuestionId]);
 
+  const hasAdminLessonUnlock = isAdminLessonUnlockRole(
+    account?.role ?? profile?.role,
+    account?.accountStatus ?? profile?.accountStatus,
+  );
+
   useEffect(() => {
     if (!account || !currentLesson || currentLesson.id !== lessonId || currentLesson.courseId !== activeCourse?.id) return;
     const sessionKey = `${account.id}:${currentLesson.id}:${lessonSessionId}`;
@@ -224,25 +230,27 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       );
       const position = needsReview
         ? Math.max(0, currentLesson.steps.findIndex((step) => step.type === 'visual_example'))
-        : readLessonPosition(account.id, currentLesson);
+        : readLessonPosition(account.id, currentLesson, hasAdminLessonUnlock);
       if (position !== currentStepIndex) {
         goToStep(position);
         return;
       }
     }
     if (isCompleted) clearLessonPosition(account.id, currentLesson);
-    else saveLessonPosition(account.id, currentLesson, currentStepIndex);
-  }, [account, currentLesson, lessonSessionId, lessonId, activeCourse?.id, currentStepIndex, isCompleted, goToStep]);
+    else saveLessonPosition(account.id, currentLesson, currentStepIndex, hasAdminLessonUnlock);
+  }, [account, currentLesson, lessonSessionId, lessonId, activeCourse?.id, currentStepIndex, isCompleted, goToStep, hasAdminLessonUnlock]);
 
   const currentStep = currentLesson?.steps[currentStepIndex];
   const supportsComputerLessonNavigation =
     activeCourse?.id === 'course_computer_literacy_01' || activeCourse?.id === 'course_physics_01';
   const computerActivityComplete = Boolean(currentStep && completedPracticeStepIds.includes(currentStep.id));
   const physicsLabComplete = Boolean(currentStep && completedPracticeStepIds.includes(currentStep.id));
-  const canOpenComputerStep = (index: number) => !currentLesson?.steps.some((step, stepIndex) =>
-    stepIndex < index &&
-    ((step.computerActivity && !completedPracticeStepIds.includes(step.id)) ||
-      (step.physicsLab && !completedPracticeStepIds.includes(step.id))));
+  const canOpenComputerStep = (index: number) =>
+    hasAdminLessonUnlock ||
+    !currentLesson?.steps.some((step, stepIndex) =>
+      stepIndex < index &&
+      ((step.computerActivity && !completedPracticeStepIds.includes(step.id)) ||
+        (step.physicsLab && !completedPracticeStepIds.includes(step.id))));
   const interactiveQ = currentStep?.interactiveQuestion;
 
   const shuffledRightPairs = useMemo<WordMatchPair[]>(() => {
@@ -573,7 +581,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const previousLessonId = courseLessonIndex > 0 ? activeCourse.lessons[courseLessonIndex - 1] : undefined;
   const nextLessonId = courseLessonIndex >= 0 ? activeCourse.lessons[courseLessonIndex + 1] : undefined;
   const canOpenNextComputerLesson = supportsComputerLessonNavigation && Boolean(
-    nextLessonId && profile?.completedLessonIds.includes(currentLesson.id),
+    nextLessonId && (hasAdminLessonUnlock || profile?.completedLessonIds.includes(currentLesson.id)),
   );
 
   return (
@@ -691,7 +699,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       </div>
 
       {/* Step Category Navigation Tabs */}
-      {!isFoundation && <nav aria-label={t('lesson.steps')} className="flex max-w-full items-center gap-1 overflow-x-auto py-1">
+      {(!isFoundation || hasAdminLessonUnlock) && <nav aria-label={t('lesson.steps')} className="flex max-w-full items-center gap-1 overflow-x-auto py-1">
         {currentLesson.steps.map((st, idx) => {
           const isActive = currentStepIndex === idx;
           const isPassed = currentStepIndex > idx;
@@ -2056,7 +2064,13 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                   variant="primary"
                   size="md"
                   onClick={nextStep}
-                  disabled={isCompletingLesson || isEvaluatingAnswer || isCompleted || Boolean(currentStep.computerActivity && !computerActivityComplete) || Boolean(currentStep.physicsLab && !physicsLabComplete)}
+                  disabled={
+                    isCompletingLesson ||
+                    isEvaluatingAnswer ||
+                    isCompleted ||
+                    (!hasAdminLessonUnlock && Boolean(currentStep.computerActivity && !computerActivityComplete)) ||
+                    (!hasAdminLessonUnlock && Boolean(currentStep.physicsLab && !physicsLabComplete))
+                  }
                   isLoading={isCompletingLesson}
                   aria-busy={isCompletingLesson}
                   rightIcon={<ArrowRight className="w-5 h-5" />}

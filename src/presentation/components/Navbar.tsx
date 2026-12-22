@@ -19,6 +19,7 @@ import {
 } from 'lucide-react';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { isStaffRole, useAuth } from '@/core/context/AuthContext';
+import { isAdminLessonUnlockRole } from '@/domain/entities/LearnerProfile';
 import type { AppView } from '@/app/router/AppRouter';
 import { Avatar } from './Avatar';
 import { BilimYolLogo } from './BilimYolLogo';
@@ -57,6 +58,8 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
   const course = useCourseStore((state) => state.activeCourse);
   const [premiumSoonOpen, setPremiumSoonOpen] = useState(false);
   const isAdmin = isStaffRole(profile?.role);
+  const isAdminQaUnlocked = isAdminLessonUnlockRole(profile?.role, profile?.accountStatus);
+  const restrictToAdminOnly = isAdmin && !isAdminQaUnlocked;
   const isTeacher = profile?.role === 'teacher';
 
   useEffect(() => {
@@ -111,13 +114,20 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
           >
             <BilimYolLogo variant="auto" showSubtitle={false} />
           </button>
-          {!isAdmin && <NotificationBell placement="sidebar" />}
+          {!restrictToAdminOnly && <NotificationBell placement="sidebar" />}
         </div>
 
-        {!isAdmin && subjectButton(false)}
+        {!restrictToAdminOnly && subjectButton(false)}
 
         <nav aria-label={t('common.navigation')} className="mt-5 space-y-1.5">
-          {(isAdmin ? [adminLink] : isTeacher ? [...studyLinks, teacherLink] : studyLinks).map(
+          {(restrictToAdminOnly
+            ? [adminLink]
+            : isAdminQaUnlocked
+            ? [...studyLinks, adminLink]
+            : isTeacher
+            ? [...studyLinks, teacherLink]
+            : studyLinks
+          ).map(
             ({ id, label, icon: Icon }) => (
               <button
                 type="button"
@@ -191,7 +201,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
         >
           <BilimYolLogo size="sm" variant="auto" showSubtitle={false} />
         </button>
-        {isAdmin ? (
+        {restrictToAdminOnly ? (
           <button
             type="button"
             onClick={() => select('profile')}
@@ -205,7 +215,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
         )}
       </header>
 
-      {!isAdmin && (
+      {!restrictToAdminOnly && (
         <nav className="workspace-mobile-nav" aria-label={t('common.mobileNavigation')}>
           {mobileLinks.map(({ id, label, icon: Icon }) => (
             <button

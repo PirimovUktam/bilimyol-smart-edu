@@ -14,6 +14,7 @@ import { useLessonStore } from '@/app/store/useLessonStore';
 import { resolveNextLearningLesson } from '@/app/router/lessonResolution';
 import { isNotificationLessonInCourse, keepPendingNotification, readPendingNotification } from '@/app/router/notificationDestination';
 import { isStaffRole, useAuth } from '@/core/context/AuthContext';
+import { isAdminLessonUnlockRole } from '@/domain/entities/LearnerProfile';
 import { isProtectedAuthReady } from '@/core/utils/authGuards';
 import { canStartDemoLesson, markDemoLessonStarted } from '@/core/runtime/demoLessonAccess';
 import { hasStartedCourse } from '@/domain/personalization/learningStart';
@@ -182,6 +183,7 @@ export function AppRouter() {
   const { profile, session, isDemoMode, isPasswordRecovery, isLoading, signOut } = useAuth();
   const hasUsableAuth = isProtectedAuthReady(session, profile, isDemoMode);
   const isAdmin = isStaffRole(profile?.role);
+  const isAdminQaUnlocked = isAdminLessonUnlockRole(profile?.role, profile?.accountStatus);
   const isTeacher = profile?.role === 'teacher';
   const isShowcase = view === 'demo' || view === 'pitch';
   const isTourView = view === 'tour';
@@ -196,7 +198,7 @@ export function AppRouter() {
     setTourCompleted(true);
     navigate(hasUsableAuth ? 'profile' : 'welcome');
   }, [hasUsableAuth, navigate]);
-  const learnerId = hasUsableAuth && !isAdmin && !isPasswordRecovery ? profile?.id : undefined;
+  const learnerId = hasUsableAuth && (!isAdmin || isAdminQaUnlocked) && !isPasswordRecovery ? profile?.id : undefined;
   const pushAccount = !isDemoMode && learnerId === session?.user.id ? learnerId : undefined;
   const waitingForNotification = notification != null && notification.recipient === pushAccount;
   const home: AppView = isAdmin ? 'admin' : 'dashboard';
@@ -270,10 +272,10 @@ export function AppRouter() {
       else if (setupError || (learnerId && readyLearner === learnerId && (isDemoMode || learnerProfile?.id === learnerId))) {
         navigate(setupError || (activeCourse && hasStartedCourse(activeCourse, learnerProfile)) ? 'dashboard' : 'course-selection', undefined, true);
       }
-    } else if (hasUsableAuth && isAdmin && view !== 'admin' && view !== 'profile') {
+    } else if (hasUsableAuth && isAdmin && !isAdminQaUnlocked && view !== 'admin' && view !== 'profile') {
       navigate('admin', undefined, true);
     }
-  }, [isLoading, isShowcase, isTourView, isPasswordRecovery, hasUsableAuth, isWorkspace, isAdmin, isDemoMode, view, readyLearner, learnerId, setupError, activeCourse, learnerProfile, navigate, notification, waitingForNotification]);
+  }, [isLoading, isShowcase, isTourView, isPasswordRecovery, hasUsableAuth, isWorkspace, isAdmin, isAdminQaUnlocked, isDemoMode, view, readyLearner, learnerId, setupError, activeCourse, learnerProfile, navigate, notification, waitingForNotification]);
 
   const courseId = activeCourse?.id;
   const trackLesson = useLessonStore((state) => {
@@ -418,7 +420,13 @@ export function AppRouter() {
         return <LazyCourseSelectionView onSelectCourse={(id) => {
           const chosen = useCourseStore.getState().activeCourse;
           if (chosen?.id !== id) return;
-          navigate(hasStartedCourse(chosen, useLearnerStore.getState().profile) ? 'dashboard' : 'onboarding');
+          navigate(
+            isAdminQaUnlocked
+              ? 'roadmap'
+              : hasStartedCourse(chosen, useLearnerStore.getState().profile)
+              ? 'dashboard'
+              : 'onboarding',
+          );
         }} />;
       case 'onboarding':
         return <LazyOnboardingView key={courseId} editing={Boolean(planOrigin)} onComplete={(id, level, diagnostic) => {
@@ -481,7 +489,7 @@ export function AppRouter() {
     isRootWelcomeEntry(window.location);
   return (
     <div className={showNavigation ? 'workspace-shell bg-canvas text-ink' : 'min-h-screen bg-canvas text-ink'}
-      data-learner={showNavigation && !isAdmin ? '' : undefined}
+      data-learner={showNavigation && (!isAdmin || isAdminQaUnlocked) ? '' : undefined}
       data-view={view}>
       {showNavigation && (
         <Suspense fallback={null}>

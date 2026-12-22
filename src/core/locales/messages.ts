@@ -503,6 +503,7 @@ export const uz = {
     masteredTopics: "mavzu özlaştirilgan",
     locked: "Qulflangan",
     available: "Oçiq",
+    adminUnlockBadge: "Admin rejim · Barça mavzular oçiq",
     needsReview: "Qayta maşq kerak",
     optionalChallenge: "Ixtiyoriy murakkab maşq",
     scheduledReview: "Takrorlaş vaqti keldi",

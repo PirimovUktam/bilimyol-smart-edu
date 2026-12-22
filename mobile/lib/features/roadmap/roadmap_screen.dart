@@ -312,6 +312,10 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
     final courseState = ref.watch(courseStateNotifierProvider);
     final activeCourse = courseState.activeCourse;
     final roadmapAsync = ref.watch(roadmapStateNotifierProvider);
+    final hasFullLessonUnlock =
+        ref.watch(learnerStateNotifierProvider).valueOrNull
+            ?.hasFullLessonUnlock ??
+        false;
     final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
 
     return Scaffold(
@@ -347,6 +351,20 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
             child: Column(
               children: [
                 // Top Toggle Switch: [Bilim xaritasi | Ta’lim yöli]
+                if (hasFullLessonUnlock)
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(20, 8, 20, 0),
+                    child: Align(
+                      alignment: Alignment.centerLeft,
+                      child: AppBadge(
+                        key: const Key('admin_unlock_roadmap_badge'),
+                        text: isRu
+                            ? 'Режим администратора · Все темы открыты'
+                            : 'Admin rejim · Barça mavzular oçiq',
+                        variant: AppBadgeVariant.blue,
+                      ),
+                    ),
+                  ),
                 Padding(
                   padding: const EdgeInsets.symmetric(
                     horizontal: 20,

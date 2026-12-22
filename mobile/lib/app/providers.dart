@@ -1367,6 +1367,10 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
   String? get _accountId =>
       ref.read(learnerStateNotifierProvider).valueOrNull?.id;
 
+  bool get _hasFullLessonUnlock =>
+      ref.read(learnerStateNotifierProvider).valueOrNull?.hasFullLessonUnlock ??
+      false;
+
   String _resolveLocale(String? uiLocale) =>
       uiLocale ??
       ((ref.read(appSettingsProvider).localeCode == 'ru' ||
@@ -1407,6 +1411,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
           ? await LessonReadingPositionStore.readStepIndex(
               lesson,
               accountId: profile?.id,
+              unrestricted: profile?.hasFullLessonUnlock ?? false,
             )
           : 0;
       final restoredStep = lesson.steps.isEmpty
@@ -1495,7 +1500,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     if (lesson == null || state.isSubmittingAnswer || state.isCompleted) return;
     final resolvedLocale = _resolveLocale(uiLocale);
     final activeStep = lesson.steps[state.currentStepIndex];
-    if ((activeStep.computerActivity != null ||
+    if (!_hasFullLessonUnlock &&
+        (activeStep.computerActivity != null ||
             activeStep.physicsLab != null) &&
         !state.completedComputerActivityStepIds.contains(activeStep.id)) {
       state = state.copyWith(
@@ -1527,6 +1533,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
             lesson,
             nextIndex,
             accountId: _accountId,
+            unrestricted: _hasFullLessonUnlock,
           ),
         );
       }
@@ -1620,7 +1627,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         targetIndex == state.currentStepIndex) {
       return;
     }
-    if (targetIndex > state.currentStepIndex) {
+    if (!_hasFullLessonUnlock && targetIndex > state.currentStepIndex) {
       for (var i = state.currentStepIndex; i < targetIndex; i++) {
         final step = lesson.steps[i];
         if ((step.computerActivity != null || step.physicsLab != null) &&
@@ -1655,6 +1662,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
           lesson,
           targetIndex,
           accountId: _accountId,
+          unrestricted: _hasFullLessonUnlock,
         ),
       );
     }
@@ -2305,6 +2313,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         .map((step) => step.id)
         .toSet();
     final activityRequirementsMet =
+        _hasFullLessonUnlock ||
         !isModularCourse ||
         (requiredComputerActivities.isEmpty ||
             state.completedComputerActivityStepIds.containsAll(

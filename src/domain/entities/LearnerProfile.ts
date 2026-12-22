@@ -21,6 +21,13 @@ export interface FlashcardSrsEntry {
   nextReviewAt: string;
 }
 
+export const isAdminLessonUnlockRole = (
+  role: string | null | undefined,
+  accountStatus: string | null | undefined = 'active',
+): boolean =>
+  (role === 'admin' || role === 'super_admin') &&
+  (accountStatus == null || accountStatus === 'active');
+
 export interface LearnerProfile {
   id: string;
   name: string;
@@ -28,6 +35,8 @@ export interface LearnerProfile {
   lastName?: string;
   email?: string;
   avatarUrl?: string;
+  role?: 'student' | 'teacher' | 'moderator' | 'admin' | 'super_admin';
+  accountStatus?: 'active' | 'suspended';
   selectedCourseId: string;
   goal: OnboardingGoal;
   dailyMinutes: DailyTimeCommitment;

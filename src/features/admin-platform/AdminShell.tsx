@@ -99,7 +99,10 @@ export function AdminShell(props: AdminShellProps) {
         <div className="space-y-1 border-t border-hairline p-3">
           {onOpenLearnerApp && (
             <button type="button" className="admin-nav-item" onClick={onOpenLearnerApp}>
-              <ArrowLeftRight aria-hidden="true" className="size-[18px]" /> Öquvçi interfeysi
+              <ArrowLeftRight aria-hidden="true" className="size-[18px]" />{' '}
+              {ctx.role === 'admin' || ctx.role === 'super_admin'
+                ? 'Kurslar va darslar'
+                : 'Öquvçi interfeysi'}
             </button>
           )}
           <button type="button" className="admin-nav-item" onClick={onOpenProfile}>

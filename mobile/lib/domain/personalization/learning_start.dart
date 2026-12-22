@@ -10,7 +10,8 @@ bool usesMathMastery(String? courseId) =>
 
 bool hasStartedCourse(Course course, LearnerProfile? profile) =>
     profile != null &&
-    (profile.courseLevels.containsKey(course.id) ||
+    (profile.hasFullLessonUnlock ||
+        profile.courseLevels.containsKey(course.id) ||
         (profile.scoresByCourse[course.id]?.isNotEmpty ?? false) ||
         profile.placementScoreByCourse.containsKey(course.id) ||
         profile.placementCefrByCourse.containsKey(course.id) ||
@@ -26,6 +27,7 @@ String? pendingFoundationLesson(Course? course, LearnerProfile? profile) {
   if (course == null ||
       usesMathMastery(course.id) ||
       profile == null ||
+      profile.hasFullLessonUnlock ||
       profile.courseLevels[course.id] != InitialLevel.beginner) {
     return null;
   }

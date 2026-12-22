@@ -134,6 +134,8 @@ class LearnerProfile {
 
   bool get isSuspended => accountStatus != 'active';
   bool get isStaffOrTeacher => staffOrTeacherRoles.contains(role);
+  bool get hasFullLessonUnlock =>
+      accountStatus == 'active' && (role == 'admin' || role == 'super_admin');
 
   String get fullName =>
       [name, lastName].where((part) => part.isNotEmpty).join(' ');

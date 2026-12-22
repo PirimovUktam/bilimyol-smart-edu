@@ -183,7 +183,9 @@ class CourseSelectionScreen extends ConsumerWidget {
                             .read(learnerStateNotifierProvider)
                             .value;
                         ScaffoldMessenger.of(context).clearSnackBars();
-                        if (hasStartedCourse(course, profile)) {
+                        if (profile?.hasFullLessonUnlock ?? false) {
+                          context.go('/roadmap');
+                        } else if (hasStartedCourse(course, profile)) {
                           context.go('/dashboard');
                         } else {
                           context.push('/onboarding');

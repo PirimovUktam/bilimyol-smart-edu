@@ -157,7 +157,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       const [profileRes, learner, gamification, scores, progress, reinforcement] = await Promise.all([
         supabase
           .from('profiles')
-          .select('id, first_name, last_name, display_name, email, avatar_url, created_at, updated_at')
+          .select('id, first_name, last_name, display_name, email, avatar_url, role, account_status, created_at, updated_at')
           .eq('id', user.id)
           .maybeSingle(),
         supabase.from('learner_profiles').select('*').eq('user_id', user.id).maybeSingle(),
@@ -195,7 +195,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         const { error: provisionError } = await provision;
         if (provisionError) throw provisionError;
         const { data: provisioned, error: readError } = await supabase.from('profiles')
-          .select('id, first_name, last_name, display_name, email, avatar_url, created_at, updated_at')
+          .select('id, first_name, last_name, display_name, email, avatar_url, role, account_status, created_at, updated_at')
           .eq('id', user.id).single();
         if (readError) throw readError;
         userProfileData = provisioned;
@@ -249,6 +249,15 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
 
       const localPlacement = readLocalPlacementMeta(user.id);
 
+      const resolvedRole = (
+        userProfileData?.role === 'student' ||
+        userProfileData?.role === 'teacher' ||
+        userProfileData?.role === 'moderator' ||
+        userProfileData?.role === 'admin' ||
+        userProfileData?.role === 'super_admin'
+      ) ? userProfileData.role : 'student';
+      const resolvedAccountStatus = userProfileData?.account_status === 'suspended' ? 'suspended' : 'active';
+
       return {
         id: user.id,
         name: firstName,
@@ -256,6 +265,8 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         lastName,
         email: user.email || userProfileData?.email || '',
         avatarUrl: userProfileData?.avatar_url || '',
+        role: resolvedRole,
+        accountStatus: resolvedAccountStatus,
          selectedCourseId: learnerData?.selected_course_id || '',
         goal: learnerData?.goal || 'mastery',
         dailyMinutes: learnerData?.daily_minutes || 15,

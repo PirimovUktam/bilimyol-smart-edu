@@ -24,9 +24,15 @@ class LessonReadingPositionStore {
     return lesson.steps.length - 1;
   }
 
-  static int clampStepIndex(Lesson lesson, int? rawIndex) {
+  static int clampStepIndex(
+    Lesson lesson,
+    int? rawIndex, {
+    bool unrestricted = false,
+  }) {
     if (rawIndex == null || lesson.steps.isEmpty) return 0;
-    final maxSafe = maxSafeStepIndex(lesson);
+    final maxSafe = unrestricted
+        ? lesson.steps.length - 1
+        : maxSafeStepIndex(lesson);
     if (rawIndex < 0) return 0;
     if (rawIndex > maxSafe) return maxSafe;
     return rawIndex;
@@ -83,13 +89,14 @@ class LessonReadingPositionStore {
   static Future<int> readStepIndex(
     Lesson lesson, {
     String? accountId,
+    bool unrestricted = false,
     Future<SharedPreferences> Function()? preferencesProvider,
   }) async {
     final prefs = await getPrefsSafe(preferencesProvider);
     if (prefs == null) return 0;
     final primary = _readInt(prefs, primaryKey(lesson.id));
     if (primary != null) {
-      return clampStepIndex(lesson, primary);
+      return clampStepIndex(lesson, primary, unrestricted: unrestricted);
     }
     if (accountId != null && accountId.isNotEmpty) {
       final tupleVal = _readInt(
@@ -97,7 +104,7 @@ class LessonReadingPositionStore {
         tupleKey(accountId, lesson.courseId, lesson.id),
       );
       if (tupleVal != null) {
-        return clampStepIndex(lesson, tupleVal);
+        return clampStepIndex(lesson, tupleVal, unrestricted: unrestricted);
       }
     }
     return 0;
@@ -107,11 +114,16 @@ class LessonReadingPositionStore {
     Lesson lesson,
     int stepIndex, {
     String? accountId,
+    bool unrestricted = false,
     Future<SharedPreferences> Function()? preferencesProvider,
   }) async {
     final prefs = await getPrefsSafe(preferencesProvider);
     if (prefs == null) return;
-    final clamped = clampStepIndex(lesson, stepIndex);
+    final clamped = clampStepIndex(
+      lesson,
+      stepIndex,
+      unrestricted: unrestricted,
+    );
     try {
       await prefs.setString(primaryKey(lesson.id), clamped.toString());
       if (accountId != null && accountId.isNotEmpty) {

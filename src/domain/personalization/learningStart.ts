@@ -1,5 +1,5 @@
 import type { Course } from '@/domain/entities/Course';
-import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
+import { isAdminLessonUnlockRole, type LearnerProfile } from '@/domain/entities/LearnerProfile';
 import type { InitialLevel } from '@/core/types/common';
 import { isSupabaseConfigured } from '@/core/config/supabase';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
@@ -12,6 +12,7 @@ export function usesMathMastery(courseId: string | undefined): boolean {
 
 export function hasStartedCourse(course: Course, profile: LearnerProfile | null): boolean {
   if (!profile) return false;
+  if (isAdminLessonUnlockRole(profile.role, profile.accountStatus)) return true;
   return Boolean(profile.courseLevels?.[course.id]) ||
     profile.placementScoreByCourse?.[course.id] !== undefined ||
     Boolean(profile.placementCefrByCourse?.[course.id]) ||
@@ -30,6 +31,7 @@ export function pendingFoundationLesson(course: Course | null, profile: LearnerP
 
 export function pendingFoundationLessons(course: Course | null, profile: LearnerProfile | null, level?: InitialLevel | null): string[] {
   if (!course || usesMathMastery(course.id) || level !== 'beginner') return [];
+  if (isAdminLessonUnlockRole(profile?.role, profile?.accountStatus)) return [];
   const placedCefr = profile?.placementCefrByCourse?.[course.id];
   if (placedCefr && placedCefr !== 'Pre-A1') return [];
   return foundationLessons(course).filter((id) => !profile?.completedLessonIds.includes(id));

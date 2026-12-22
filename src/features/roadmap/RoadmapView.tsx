@@ -34,6 +34,7 @@ import { supabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepo
 import type { LessonFlashcard } from '@/domain/entities/Lesson';
 import type { LearningPathNode } from '@/domain/entities/LearningPathNode';
 import type { CefrLevelId, Question } from '@/domain/entities/Question';
+import { isAdminLessonUnlockRole } from '@/domain/entities/LearnerProfile';
 import { isFlashcardDue } from '@/domain/personalization/FlashcardSrsEngine';
 import { foundationLessons, hasStartedCourse, pendingFoundationLesson } from '@/domain/personalization/learningStart';
 import { AdaptiveCycleEngine } from '@/domain/personalization/AdaptiveCycleEngine';
@@ -87,6 +88,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
   const isPhysicsCourse = courseId === 'course_physics_01';
   const isTurkishCourse = courseId === 'course_turkish_01';
   const supportsSrsHub = isEnglishCourse || isPhysicsCourse || isTurkishCourse;
+  const hasAdminLessonUnlock = isAdminLessonUnlockRole(profile?.role, profile?.accountStatus);
 
   useEffect(() => {
     if (courseId) void useRoadmapStore.getState().loadRoadmap(courseId);
@@ -704,7 +706,13 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
         highlightWord={t('path.highlight')}
         description={t('path.description')}
         action={
-          ready && <div className="flex flex-wrap gap-2">
+          ready && <div className="flex flex-wrap items-center gap-2">
+            {hasAdminLessonUnlock && (
+              <Badge variant="purple" size="sm" data-testid="admin-unlock-badge">
+                <ShieldCheck aria-hidden="true" className="mr-1 inline size-3.5" />
+                {t('path.adminUnlockBadge')}
+              </Badge>
+            )}
             <Button variant="outline" leftIcon={<SlidersHorizontal aria-hidden="true" className="size-4 text-brand" />} onClick={onEditPlan ?? onConfigure}>{t('studyPlan.edit')}</Button>
             <Button variant="outline" leftIcon={<Compass aria-hidden="true" className="size-4 text-brand" />} onClick={onOpenKnowledgeMap}>{t('path.map')}</Button>
           </div>

@@ -18,6 +18,7 @@ import { usePreferences } from '@/core/preferences/preferences';
 
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
+import { isAdminLessonUnlockRole } from '@/domain/entities/LearnerProfile';
 
 const aiService = new GeminiAITutorService();
 
@@ -646,8 +647,11 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const { currentLesson, currentStepIndex, isLoading, isCompletingLesson, isCompleted } = get();
     if (!currentLesson || isLoading || isCompletingLesson || isCompleted) return;
     if (!Number.isInteger(currentStepIndex) || currentStepIndex < 0 || !currentLesson.steps[currentStepIndex]) return;
+    const learnerProfile = useLearnerStore.getState().profile;
+    const isAdminUnlocked = isAdminLessonUnlockRole(learnerProfile?.role, learnerProfile?.accountStatus);
     const activeStep = currentLesson.steps[currentStepIndex];
     if (
+      !isAdminUnlocked &&
       (activeStep.physicsLab || activeStep.computerActivity) &&
       !get().completedPracticeStepIds.includes(activeStep.id)
     ) {
@@ -677,7 +681,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     const requiredPracticeIds = currentLesson.steps
       .filter((step) => Boolean(step.physicsLab || step.computerActivity))
       .map((step) => step.id);
-    if (requiredPracticeIds.some((id) => !get().completedPracticeStepIds.includes(id))) {
+    if (!isAdminUnlocked && requiredPracticeIds.some((id) => !get().completedPracticeStepIds.includes(id))) {
       set({
         error:
           currentLesson.courseId === 'course_physics_01'
