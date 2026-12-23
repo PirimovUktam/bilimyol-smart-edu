@@ -367,11 +367,13 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
               }}
               placeholder={
                 lang === 'ru'
-                  ? 'Поиск: лаборатория, пароль, TYS…'
-                  : 'Qidiriş: laboratoriya, parol, TYS…'
+                  ? 'Поиск: лаб, пароль, TYS…'
+                  : 'Qidiriş: lab, parol, TYS…'
               }
               aria-label={lang === 'ru' ? 'Поиск по центру помощи' : 'Yordam markazidan qidiriş'}
-              className="min-h-12 w-full rounded-2xl border border-hairline bg-canvas pl-11 pr-11 text-sm font-medium text-ink shadow-xs outline-none transition-all placeholder:text-slatefine focus:border-brand focus:ring-2 focus:ring-brand/20 sm:pr-16"
+              className={`min-h-12 w-full rounded-2xl border border-hairline bg-canvas pl-11 text-sm font-medium text-ink shadow-xs outline-none transition-all placeholder:text-slatefine focus:border-brand focus:ring-2 focus:ring-brand/20 sm:pr-16 ${
+                search ? 'pr-12' : 'pr-4'
+              }`}
             />
             {search ? (
               <button
