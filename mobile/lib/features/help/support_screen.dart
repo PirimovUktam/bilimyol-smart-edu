@@ -71,7 +71,9 @@ String _formatShortDt(DateTime dt) {
 }
 
 class SupportScreen extends ConsumerStatefulWidget {
-  const SupportScreen({super.key});
+  final String? initialTicketId;
+
+  const SupportScreen({super.key, this.initialTicketId});
 
   @override
   ConsumerState<SupportScreen> createState() => _SupportScreenState();
@@ -91,17 +93,23 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
   final _subjectController = TextEditingController();
   final _bodyController = TextEditingController();
   final _replyController = TextEditingController();
+  final _chatScrollController = ScrollController();
   bool _submitting = false;
+  String? _subjectError;
+  String? _bodyError;
   String? _formError;
   ({String id, String ticketCode})? _createdReceipt;
 
-  // Tickets state
+  // Tickets & thread state
   List<SupportTicketSummary> _tickets = const [];
   int _unreadCount = 0;
   bool _loadingTickets = false;
   String? _ticketsError;
+  String? _selectedTicketId;
   SupportTicketThread? _activeThread;
   bool _loadingThread = false;
+  String? _threadError;
+  int _threadRequestSeq = 0;
   bool _sendingReply = false;
   String? _replyError;
 
@@ -109,8 +117,17 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
   void initState() {
     super.initState();
     _selectedCourseId = ref.read(courseStateNotifierProvider).activeCourse?.id;
+    final initialId = widget.initialTicketId?.trim();
+    if (initialId != null && initialId.isNotEmpty) {
+      _tabIndex = 2;
+    }
     if (ref.read(supportServiceProvider).isAvailable) {
       unawaited(_loadMyTickets());
+      if (initialId != null && initialId.isNotEmpty) {
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (mounted) unawaited(_openThread(initialId));
+        });
+      }
     }
   }
 
@@ -120,7 +137,18 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
     _subjectController.dispose();
     _bodyController.dispose();
     _replyController.dispose();
+    _chatScrollController.dispose();
     super.dispose();
+  }
+
+  void _scrollChatToBottom() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted || !_chatScrollController.hasClients) return;
+      final maxExtent = _chatScrollController.position.maxScrollExtent;
+      if (maxExtent > 0) {
+        _chatScrollController.jumpTo(maxExtent);
+      }
+    });
   }
 
   bool _isRu(BuildContext context) {
@@ -157,16 +185,24 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
   }
 
   Future<void> _openThread(String ticketId) async {
+    final seq = ++_threadRequestSeq;
+    if (!mounted) return;
     setState(() {
+      _selectedTicketId = ticketId;
       _loadingThread = true;
+      _threadError = null;
       _replyError = null;
+      if (_activeThread?.ticket.id != ticketId) {
+        _activeThread = null;
+      }
     });
     try {
       final thread = await ref.read(supportServiceProvider).getThread(ticketId);
-      if (!mounted) return;
+      if (!mounted || seq != _threadRequestSeq) return;
       setState(() {
         _activeThread = thread;
         _loadingThread = false;
+        _threadError = null;
         _tickets = _tickets
             .map(
               (item) => item.id == ticketId
@@ -190,36 +226,57 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
             .toList(growable: false);
         _unreadCount = _tickets.where((t) => t.userHasUnread).length;
       });
+      _scrollChatToBottom();
+      unawaited(
+        ref
+            .read(notificationFeedNotifierProvider.notifier)
+            .refresh(silent: true),
+      );
     } catch (e) {
-      if (!mounted) return;
+      if (!mounted || seq != _threadRequestSeq) return;
       setState(() {
         _loadingThread = false;
-        _replyError = e.toString();
+        _threadError = e.toString();
       });
     }
+  }
+
+  void _closeThread() {
+    _threadRequestSeq += 1;
+    setState(() {
+      _selectedTicketId = null;
+      _activeThread = null;
+      _loadingThread = false;
+      _threadError = null;
+      _replyError = null;
+    });
   }
 
   Future<void> _submitTicket(bool isRu) async {
     final subject = _subjectController.text.trim();
     final body = _bodyController.text.trim();
-    if (subject.length < 3) {
+    final subjectErr = subject.length < 3
+        ? (isRu
+              ? 'Тема должна содержать минимум 3 символа.'
+              : 'Mavzu kamida 3 ta belgidan iborat bölişi kerak.')
+        : null;
+    final bodyErr = body.length < 5
+        ? (isRu
+              ? 'Опишите проблему подробнее (минимум 5 символов).'
+              : 'Muammoni batafsilroq yozing (kamida 5 ta belgi).')
+        : null;
+    if (subjectErr != null || bodyErr != null) {
       setState(() {
-        _formError = isRu
-            ? 'Тема должна содержать минимум 3 символа.'
-            : 'Mavzu kamida 3 ta belgidan iborat bölişi kerak.';
-      });
-      return;
-    }
-    if (body.length < 5) {
-      setState(() {
-        _formError = isRu
-            ? 'Опишите проблему подробнее (минимум 5 символов).'
-            : 'Muammoni batafsilroq yozing (kamida 5 ta belgi).';
+        _subjectError = subjectErr;
+        _bodyError = bodyErr;
+        _formError = null;
       });
       return;
     }
     setState(() {
       _submitting = true;
+      _subjectError = null;
+      _bodyError = null;
       _formError = null;
     });
     try {
@@ -241,10 +298,15 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
       unawaited(_loadMyTickets());
     } catch (e) {
       if (!mounted) return;
-      final msg = e.toString().contains('rate_limited')
+      final raw = e.toString();
+      final msg = raw.contains('rate_limited')
           ? (isRu
                 ? 'Слишком много обращений. Попробуйте позже.'
                 : 'Qisqa vaqt içida juda köp murojaat yuborildi. Birozdan söng urinib köring.')
+          : raw.contains('app_context_too_large')
+          ? (isRu
+                ? 'Технический контекст слишком велик.'
+                : 'Texnik kontekst hajmi juda katta.')
           : (isRu
                 ? 'Не удалось отправить обращение. Проверьте соединение.'
                 : 'Murojaat yuborilmadi. Internet aloqasini tekşiring.');
@@ -309,6 +371,7 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
     );
 
     return Scaffold(
+      resizeToAvoidBottomInset: true,
       appBar: AppBar(
         title: Text(
           isRu ? 'Центр помощи' : 'Yordam va Support',
@@ -320,9 +383,20 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
         child: Center(
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 680),
-            child: ListView(
-              padding: const EdgeInsets.fromLTRB(20, 12, 20, 28),
-              children: [
+            child: RefreshIndicator(
+              onRefresh: () async {
+                if (!service.isAvailable) return;
+                if (_tabIndex == 2 && _selectedTicketId != null) {
+                  await _openThread(_selectedTicketId!);
+                } else {
+                  await _loadMyTickets();
+                }
+              },
+              child: ListView(
+                physics: const AlwaysScrollableScrollPhysics(),
+                keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
+                padding: const EdgeInsets.fromLTRB(20, 12, 20, 28),
+                children: [
                 // Hero Card + Live Search
                 AppCard(
                   padding: const EdgeInsets.all(18),
@@ -377,6 +451,7 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
                       TextField(
                         key: const Key('support_faq_search'),
                         controller: _searchController,
+                        textInputAction: TextInputAction.search,
                         onChanged: (val) {
                           setState(() {
                             _searchQuery = val;
@@ -626,7 +701,7 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
                           Text(
                             isRu
                                 ? 'В демо-режиме вы можете написать нам напрямую в Telegram.'
-                                : 'Demo rejimda töğridan-töğri Telegram orqali yozishingiz mumkin.',
+                                : 'Demo rejimda töğridan-töğri Telegram orqali yozişingiz mumkin.',
                             textAlign: TextAlign.center,
                             style: AppTypography.ui(
                               fontSize: 13,
@@ -754,6 +829,7 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
                           if (courses.isNotEmpty) ...[
                             const SizedBox(height: 14),
                             DropdownButtonFormField<String?>(
+                              isExpanded: true,
                               initialValue: courses.any(
                                       (x) => x.id == _selectedCourseId)
                                   ? _selectedCourseId
@@ -773,6 +849,8 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
                                     isRu
                                         ? 'Не связано с предметом'
                                         : 'Muayyan fanga boğliq emas',
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
                                   ),
                                 ),
                                 for (final course in courses)
@@ -782,6 +860,8 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
                                       isRu && course.titleRu != null
                                           ? course.titleRu!
                                           : course.title,
+                                      maxLines: 1,
+                                      overflow: TextOverflow.ellipsis,
                                     ),
                                   ),
                               ],
@@ -794,8 +874,15 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
                             key: const Key('support_subject_input'),
                             controller: _subjectController,
                             maxLength: 160,
+                            textInputAction: TextInputAction.next,
+                            onChanged: (_) {
+                              if (_subjectError != null) {
+                                setState(() => _subjectError = null);
+                              }
+                            },
                             decoration: InputDecoration(
                               labelText: isRu ? 'Тема обращения' : 'Mavzu',
+                              errorText: _subjectError,
                               border: OutlineInputBorder(
                                 borderRadius: BorderRadius.circular(12),
                               ),
@@ -807,10 +894,17 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
                             controller: _bodyController,
                             maxLines: 5,
                             maxLength: 4000,
+                            textInputAction: TextInputAction.newline,
+                            onChanged: (_) {
+                              if (_bodyError != null) {
+                                setState(() => _bodyError = null);
+                              }
+                            },
                             decoration: InputDecoration(
                               labelText: isRu
                                   ? 'Подробное описание'
                                   : 'Batafsil izoh',
+                              errorText: _bodyError,
                               alignLabelWithHint: true,
                               border: OutlineInputBorder(
                                 borderRadius: BorderRadius.circular(12),
@@ -854,6 +948,63 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
                             : 'Murojaatlarni köriş uçun hisobingizga kiring.',
                         textAlign: TextAlign.center,
                         style: AppTypography.ui(fontSize: 13.5, color: c.graphite),
+                      ),
+                    )
+                  else if (_selectedTicketId != null &&
+                      _loadingThread &&
+                      _activeThread == null)
+                    AppCard(
+                      key: const Key('support_thread_loading'),
+                      padding: const EdgeInsets.all(20),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          TextButton.icon(
+                            key: const Key('support_thread_back_btn'),
+                            onPressed: _closeThread,
+                            icon: const Icon(Icons.arrow_back_rounded, size: 18),
+                            label: Text(isRu ? 'Назад' : 'Orqaga'),
+                          ),
+                          const SizedBox(height: 24),
+                          const Center(child: CircularProgressIndicator()),
+                          const SizedBox(height: 14),
+                          Center(
+                            child: Text(
+                              isRu
+                                  ? 'Загружаем переписку…'
+                                  : 'Yozişma yuklanmoqda…',
+                              style: AppTypography.ui(
+                                fontSize: 13.5,
+                                color: c.slatefine,
+                              ),
+                            ),
+                          ),
+                          const SizedBox(height: 16),
+                        ],
+                      ),
+                    )
+                  else if (_selectedTicketId != null &&
+                      _threadError != null &&
+                      _activeThread == null)
+                    AppCard(
+                      key: const Key('support_thread_error'),
+                      padding: const EdgeInsets.all(16),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          TextButton.icon(
+                            key: const Key('support_thread_back_btn'),
+                            onPressed: _closeThread,
+                            icon: const Icon(Icons.arrow_back_rounded, size: 18),
+                            label: Text(isRu ? 'Назад' : 'Orqaga'),
+                          ),
+                          FriendlyErrorState(
+                            message: isRu
+                                ? 'Не удалось загрузить переписку. Проверьте соединение и повторите попытку.'
+                                : 'Yozişmani yuklab bölmadi. Internet aloqasini tekşirib qayta urinib köring.',
+                            onRetry: () => _openThread(_selectedTicketId!),
+                          ),
+                        ],
                       ),
                     )
                   else if (_activeThread != null)
@@ -919,18 +1070,24 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
                                     ),
                                     const SizedBox(width: 6),
                                   ],
-                                  Text(
-                                    item.ticketCode,
-                                    style: AppTypography.mono(
-                                      fontSize: 12,
-                                      fontWeight: FontWeight.w700,
-                                      color: c.slatefine,
+                                  Expanded(
+                                    child: Text(
+                                      item.ticketCode,
+                                      maxLines: 1,
+                                      overflow: TextOverflow.ellipsis,
+                                      style: AppTypography.mono(
+                                        fontSize: 12,
+                                        fontWeight: FontWeight.w700,
+                                        color: c.slatefine,
+                                      ),
                                     ),
                                   ),
-                                  const Spacer(),
-                                  AppBadge(
-                                    text: _statusMeta(item.status, isRu).$1,
-                                    variant: _statusMeta(item.status, isRu).$2,
+                                  const SizedBox(width: 8),
+                                  Flexible(
+                                    child: AppBadge(
+                                      text: _statusMeta(item.status, isRu).$1,
+                                      variant: _statusMeta(item.status, isRu).$2,
+                                    ),
                                   ),
                                 ],
                               ),
@@ -958,14 +1115,18 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
                               const SizedBox(height: 8),
                               Row(
                                 children: [
-                                  Text(
-                                    _categoryLabel(item.category, isRu),
-                                    style: AppTypography.ui(
-                                      fontSize: 11.5,
-                                      color: c.slatefine,
+                                  Expanded(
+                                    child: Text(
+                                      _categoryLabel(item.category, isRu),
+                                      maxLines: 1,
+                                      overflow: TextOverflow.ellipsis,
+                                      style: AppTypography.ui(
+                                        fontSize: 11.5,
+                                        color: c.slatefine,
+                                      ),
                                     ),
                                   ),
-                                  const Spacer(),
+                                  const SizedBox(width: 8),
                                   Text(
                                     _formatShortDt(item.lastMessageAt),
                                     style: AppTypography.mono(
@@ -982,6 +1143,7 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
                   ],
                 ],
               ],
+            ),
             ),
           ),
         ),
@@ -1000,17 +1162,25 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Row(
+          Wrap(
+            spacing: 8,
+            runSpacing: 6,
+            alignment: WrapAlignment.spaceBetween,
+            crossAxisAlignment: WrapCrossAlignment.center,
             children: [
               TextButton.icon(
-                onPressed: () => setState(() => _activeThread = null),
+                key: const Key('support_thread_back_btn'),
+                onPressed: _closeThread,
                 icon: const Icon(Icons.arrow_back_rounded, size: 18),
                 label: Text(isRu ? 'Назад' : 'Orqaga'),
               ),
-              const Spacer(),
               AppBadge(text: statusInfo.$1, variant: statusInfo.$2),
             ],
           ),
+          if (_loadingThread) ...[
+            const SizedBox(height: 6),
+            const LinearProgressIndicator(minHeight: 2.5),
+          ],
           const SizedBox(height: 6),
           Text(
             '${thread.ticket.ticketCode} · ${thread.ticket.subject}',
@@ -1021,57 +1191,79 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
             ),
           ),
           const Divider(height: 22),
-          if (_loadingThread)
-            const Center(child: CircularProgressIndicator())
-          else
-            for (final msg in thread.messages)
-              Padding(
-                padding: const EdgeInsets.only(bottom: 10),
-                child: Align(
-                  alignment: msg.senderRole == 'staff'
-                      ? Alignment.centerLeft
-                      : Alignment.centerRight,
-                  child: Container(
-                    constraints: const BoxConstraints(maxWidth: 420),
-                    padding: const EdgeInsets.all(12),
-                    decoration: BoxDecoration(
-                      color: msg.senderRole == 'staff'
-                          ? c.brand.withValues(alpha: 0.1)
-                          : c.canvas,
-                      borderRadius: BorderRadius.circular(14),
-                      border: Border.all(
-                        color: msg.senderRole == 'staff'
-                            ? c.brand.withValues(alpha: 0.3)
-                            : c.hairline,
-                      ),
-                    ),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          '${msg.senderRole == 'staff' ? msg.senderName : (isRu ? 'Вы' : 'Siz')} · ${_formatShortDt(msg.createdAt)}',
-                          style: AppTypography.ui(
-                            fontSize: 11,
-                            fontWeight: FontWeight.w700,
-                            color: msg.senderRole == 'staff'
-                                ? c.brand
-                                : c.slatefine,
-                          ),
-                        ),
-                        const SizedBox(height: 4),
-                        Text(
-                          msg.body,
-                          style: AppTypography.ui(
-                            fontSize: 13.5,
-                            height: 1.45,
-                            color: c.ink,
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
+          if (thread.messages.isEmpty)
+            Padding(
+              key: const Key('support_thread_empty'),
+              padding: const EdgeInsets.symmetric(vertical: 16),
+              child: Center(
+                child: Text(
+                  isRu
+                      ? 'В этом обращении пока нет сообщений.'
+                      : 'Bu murojaatda hozirça xabarlar yöq.',
+                  style: AppTypography.ui(fontSize: 13, color: c.slatefine),
                 ),
               ),
+            )
+          else
+            ConstrainedBox(
+              constraints: const BoxConstraints(maxHeight: 340),
+              child: ListView.builder(
+                key: const Key('support_chat_list'),
+                controller: _chatScrollController,
+                shrinkWrap: true,
+                itemCount: thread.messages.length,
+                itemBuilder: (context, index) {
+                  final msg = thread.messages[index];
+                  return Padding(
+                    padding: const EdgeInsets.only(bottom: 10),
+                    child: Align(
+                      alignment: msg.senderRole == 'staff'
+                          ? Alignment.centerLeft
+                          : Alignment.centerRight,
+                      child: Container(
+                        constraints: const BoxConstraints(maxWidth: 420),
+                        padding: const EdgeInsets.all(12),
+                        decoration: BoxDecoration(
+                          color: msg.senderRole == 'staff'
+                              ? c.brand.withValues(alpha: 0.1)
+                              : c.canvas,
+                          borderRadius: BorderRadius.circular(14),
+                          border: Border.all(
+                            color: msg.senderRole == 'staff'
+                                ? c.brand.withValues(alpha: 0.3)
+                                : c.hairline,
+                          ),
+                        ),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              '${msg.senderRole == 'staff' ? msg.senderName : (isRu ? 'Вы' : 'Siz')} · ${_formatShortDt(msg.createdAt)}',
+                              style: AppTypography.ui(
+                                fontSize: 11,
+                                fontWeight: FontWeight.w700,
+                                color: msg.senderRole == 'staff'
+                                    ? (c.isDark ? c.brandStrong : c.brand)
+                                    : c.slatefine,
+                              ),
+                            ),
+                            const SizedBox(height: 4),
+                            Text(
+                              msg.body,
+                              style: AppTypography.ui(
+                                fontSize: 13.5,
+                                height: 1.45,
+                                color: c.ink,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                  );
+                },
+              ),
+            ),
           const SizedBox(height: 8),
           if (thread.ticket.status == 'closed')
             Text(
@@ -1080,24 +1272,28 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
             )
           else ...[
             TextField(
+              key: const Key('support_reply_input'),
               controller: _replyController,
+              minLines: 1,
               maxLines: 3,
+              textInputAction: TextInputAction.send,
+              onChanged: (_) {
+                if (_replyError != null) {
+                  setState(() => _replyError = null);
+                }
+              },
+              onSubmitted: (_) => unawaited(_sendReply(isRu)),
               decoration: InputDecoration(
                 hintText: isRu ? 'Напишите ответ…' : 'Javob yozing…',
+                errorText: _replyError,
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(12),
                 ),
               ),
             ),
-            if (_replyError != null) ...[
-              const SizedBox(height: 6),
-              Text(
-                _replyError!,
-                style: AppTypography.ui(fontSize: 12, color: c.errorText),
-              ),
-            ],
             const SizedBox(height: 10),
             AppButton(
+              key: const Key('support_reply_send_btn'),
               text: isRu ? 'Отправить' : 'Yuboriş',
               isFullWidth: true,
               isLoading: _sendingReply,

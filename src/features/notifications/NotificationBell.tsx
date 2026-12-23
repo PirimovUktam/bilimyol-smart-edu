@@ -4,9 +4,9 @@ import { Bell, CheckCheck } from 'lucide-react';
 import { useAuth } from '@/core/context/AuthContext';
 import { adminPlatformService, isBackendAvailable } from '@/features/admin-platform/adminPlatformService';
 import { formatRelative } from '@/features/admin-platform/format';
-import { BROADCAST_KIND_LABELS } from '@/features/admin-platform/i18n';
+import { NOTIFICATION_KIND_LABELS } from '@/features/admin-platform/i18n';
 import { Pill } from '@/features/admin-platform/components/ui';
-import { BROADCAST_KIND_TONES } from '@/features/admin-platform/pages/notifications/notificationsModel';
+import { NOTIFICATION_KIND_TONES } from '@/features/admin-platform/pages/notifications/notificationsModel';
 import { badgeLabel, createFeedStore, POLL_INTERVAL_MS, shouldPoll } from './notificationFeed';
 
 const sharedFeed = createFeedStore({
@@ -88,12 +88,18 @@ function detachPoller() {
   }
 }
 
+export function refreshSharedNotifications() {
+  requestRefresh();
+}
+
 export interface NotificationBellProps {
   /** Controls popover placement so the sidebar overflow never clips it. */
   placement?: 'sidebar' | 'header';
+  /** Opens a support ticket thread directly when a support_reply notification is clicked. */
+  onOpenSupportTicket?: (ticketId: string) => void;
 }
 
-export function NotificationBell({ placement = 'header' }: NotificationBellProps) {
+export function NotificationBell({ placement = 'header', onOpenSupportTicket }: NotificationBellProps) {
   const { profile } = useAuth();
   const userId = profile?.id ?? null;
   const backendReady = isBackendAvailable();
@@ -196,12 +202,18 @@ export function NotificationBell({ placement = 'header' }: NotificationBellProps
           state.rows.map((item) => {
             const unread = !item.read_at;
             const expanded = expandedId === item.id;
+            const ticketId = item.support_ticket_id ?? null;
             return (
               <button
                 key={item.id}
                 type="button"
                 onClick={() => {
                   if (unread) void sharedFeed.markRead([item.id]);
+                  if (ticketId && onOpenSupportTicket) {
+                    setOpen(false);
+                    onOpenSupportTicket(ticketId);
+                    return;
+                  }
                   setExpandedId(expanded ? null : item.id);
                 }}
                 className={`block w-full cursor-pointer px-4 py-3 text-left transition-colors hover:bg-sand/70 ${
@@ -209,8 +221,8 @@ export function NotificationBell({ placement = 'header' }: NotificationBellProps
                 }`}
               >
                 <div className="flex items-center justify-between gap-2">
-                  <Pill tone={BROADCAST_KIND_TONES[item.kind]}>
-                    {BROADCAST_KIND_LABELS[item.kind]}
+                  <Pill tone={NOTIFICATION_KIND_TONES[item.kind] ?? 'slate'}>
+                    {NOTIFICATION_KIND_LABELS[item.kind] ?? NOTIFICATION_KIND_LABELS.system}
                   </Pill>
                   <span className="inline-flex items-center gap-1.5 text-[11px] text-faint">
                     {unread && <span aria-label="Öqilmagan" className="size-2 rounded-full bg-brand" />}
@@ -223,6 +235,11 @@ export function NotificationBell({ placement = 'header' }: NotificationBellProps
                 <p className={`mt-1 whitespace-pre-line break-words text-xs leading-relaxed text-slatefine ${expanded ? '' : 'line-clamp-2'}`}>
                   {item.body}
                 </p>
+                {ticketId && onOpenSupportTicket && (
+                  <p className="mt-1.5 text-[11px] font-bold text-brand-dark dark:text-brand">
+                    Murojaatni oçiş →
+                  </p>
+                )}
               </button>
             );
           })

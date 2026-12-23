@@ -13,7 +13,8 @@ enum BroadcastKind {
   announcement,
   courseUpdate,
   system,
-  warning;
+  warning,
+  supportReply;
 
   static BroadcastKind parse(Object? raw) {
     return switch (raw?.toString().trim().toLowerCase()) {
@@ -21,6 +22,7 @@ enum BroadcastKind {
       'announcement' => BroadcastKind.announcement,
       'course_update' => BroadcastKind.courseUpdate,
       'warning' => BroadcastKind.warning,
+      'support_reply' => BroadcastKind.supportReply,
       _ => BroadcastKind.system,
     };
   }
@@ -33,6 +35,7 @@ class BroadcastNotification {
   final BroadcastKind kind;
   final DateTime createdAt;
   final DateTime? readAt;
+  final String? supportTicketId;
 
   const BroadcastNotification({
     required this.id,
@@ -41,6 +44,7 @@ class BroadcastNotification {
     required this.kind,
     required this.createdAt,
     this.readAt,
+    this.supportTicketId,
   });
 
   bool get isUnread => readAt == null;
@@ -53,6 +57,7 @@ class BroadcastNotification {
       kind: kind,
       createdAt: createdAt,
       readAt: readAt ?? this.readAt,
+      supportTicketId: supportTicketId,
     );
   }
 
@@ -78,6 +83,10 @@ class BroadcastNotification {
 
     final readRaw = raw['read_at'];
     final readAt = readRaw is String ? DateTime.tryParse(readRaw)?.toUtc() : null;
+    final rawTicketId = raw['support_ticket_id'];
+    final supportTicketId = rawTicketId is String && rawTicketId.trim().isNotEmpty
+        ? rawTicketId.trim()
+        : null;
 
     return BroadcastNotification(
       id: id,
@@ -86,6 +95,7 @@ class BroadcastNotification {
       kind: BroadcastKind.parse(raw['kind']),
       createdAt: createdAt,
       readAt: readAt,
+      supportTicketId: supportTicketId,
     );
   }
 }

@@ -182,7 +182,9 @@ final GoRouter appRouter = GoRouter(
     ),
     GoRoute(
       path: '/support',
-      builder: (context, state) => const SupportScreen(),
+      builder: (context, state) => SupportScreen(
+        initialTicketId: state.uri.queryParameters['ticket'],
+      ),
     ),
     GoRoute(
       path: '/courses',

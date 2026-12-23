@@ -121,7 +121,12 @@ const views = [
 
 type AppView = typeof views[number];
 
-const readRoute = (): { view: AppView; lessonId: string | null; planOrigin: 'roadmap' | 'profile' | null } => {
+const readRoute = (): {
+  view: AppView;
+  lessonId: string | null;
+  helpTicketId: string | null;
+  planOrigin: 'roadmap' | 'profile' | null;
+} => {
   const { pathname, search, hash } = window.location;
   const path = pathname.toLowerCase().slice(1);
   const params = new URLSearchParams(search);
@@ -133,6 +138,7 @@ const readRoute = (): { view: AppView; lessonId: string | null; planOrigin: 'roa
   return {
     view,
     lessonId: view === 'lesson' ? params.get('lessonId') : null,
+    helpTicketId: view === 'help' ? params.get('ticket') : null,
     planOrigin: view === 'onboarding' && (from === 'roadmap' || from === 'profile') ? from : null,
   };
 };
@@ -144,20 +150,30 @@ export { type AppView };
 
 export function AppRouter() {
   const { t, language } = useTranslation();
-  const [{ view, lessonId, planOrigin }, setRoute] = useState(readRoute);
+  const [{ view, lessonId, helpTicketId, planOrigin }, setRoute] = useState(readRoute);
   const [notification, setNotification] = useState(() => readPendingNotification(window.location.search));
   const main = useRef<HTMLElement>(null);
   const navigate = useCallback((next: AppView, id?: string, replace = false) => {
     const nextLesson = next === 'lesson' ? id ?? null : null;
+    const nextHelpTicket = next === 'help' ? id ?? null : null;
     const planOrigin = next === 'onboarding' && (id === 'roadmap' || id === 'profile') ? id : null;
     const query = new URLSearchParams({ view: next });
     if (nextLesson) query.set('lessonId', nextLesson);
     if (planOrigin) query.set('from', planOrigin);
-    const url = next === 'welcome' ? '/' : standaloneViews.has(next) ? '/' + next : '/?' + query;
+    let url: string;
+    if (next === 'welcome') {
+      url = '/';
+    } else if (next === 'help' && nextHelpTicket) {
+      url = `/help?ticket=${encodeURIComponent(nextHelpTicket)}`;
+    } else if (standaloneViews.has(next)) {
+      url = '/' + next;
+    } else {
+      url = '/?' + query;
+    }
     if (url !== window.location.pathname + window.location.search + window.location.hash) {
       window.history[replace ? 'replaceState' : 'pushState'](null, '', url);
     }
-    setRoute({ view: next, lessonId: nextLesson, planOrigin });
+    setRoute({ view: next, lessonId: nextLesson, helpTicketId: nextHelpTicket, planOrigin });
   }, []);
 
   useEffect(() => {
@@ -417,6 +433,7 @@ export function AppRouter() {
       case 'help':
         return (
           <LazyHelpView
+            initialTicketId={helpTicketId}
             onBack={() => navigate(hasUsableAuth ? home : 'welcome')}
             onOpenAiTutor={() => navigate('ai-tutor')}
             onOpenLogin={() => navigate('login')}
@@ -511,21 +528,21 @@ export function AppRouter() {
           </RouteErrorBoundary>
         </main>
         {!isShowcase && !isTourView && !isShowingFirstVisitTour && view !== 'admin' && (
-          <footer className="border-t border-hairline px-4 py-5 text-center text-xs text-slatefine">
-            {t('shell.footer')} ·{' '}
+          <footer className="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-1 border-t border-hairline px-4 py-3 text-center text-xs text-slatefine">
+            <span>{t('shell.footer')} ·</span>
             <a
               href={CREATOR_TELEGRAM_URL}
               target="_blank"
               rel="noreferrer"
-              className="font-bold text-brand-dark hover:underline"
+              className="inline-flex min-h-11 items-center px-1.5 font-bold text-brand-dark hover:underline dark:text-brand"
             >
               Pirimov Öktam
             </a>
-            {' · '}
+            <span aria-hidden="true">·</span>
             <button
               type="button"
               onClick={() => navigate('help')}
-              className="cursor-pointer font-bold text-brand-dark hover:underline"
+              className="inline-flex min-h-11 cursor-pointer items-center px-1.5 font-bold text-brand-dark hover:underline dark:text-brand"
             >
               {t('help.title')}
             </button>

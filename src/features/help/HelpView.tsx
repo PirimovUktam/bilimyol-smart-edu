@@ -26,6 +26,7 @@ import { Button } from '@/presentation/components/Button';
 import { Card } from '@/presentation/components/Card';
 import { CREATOR_TELEGRAM_URL } from '@/presentation/components/CreatorCredit';
 import { SectionState } from '@/presentation/components/SectionState';
+import { refreshSharedNotifications } from '@/features/notifications/NotificationBell';
 import { FAQ_CATEGORIES, filterFaqItems, type FaqCategoryId } from './faqCatalog';
 import {
   isSupportBackendAvailable,
@@ -50,6 +51,7 @@ import {
 type HelpTab = 'faq' | 'new_ticket' | 'my_tickets';
 
 export interface HelpViewProps {
+  initialTicketId?: string | null;
   onBack?: () => void;
   onOpenAiTutor?: () => void;
   onOpenLogin?: () => void;
@@ -69,7 +71,7 @@ function formatShortDateTime(iso: string, lang: 'uz' | 'ru'): string {
   }
 }
 
-export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }: HelpViewProps) {
+export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }: HelpViewProps) {
   const { language, t } = useTranslation();
   const lang: 'uz' | 'ru' = language === 'ru' ? 'ru' : 'uz';
   const { session, profile, isDemoMode } = useAuth();
@@ -107,10 +109,14 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
   const [replyBody, setReplyBody] = useState('');
   const [replying, setReplying] = useState(false);
   const [replyError, setReplyError] = useState<string | null>(null);
+  const chatScrollRef = useRef<HTMLDivElement>(null);
+  const deepLinkedRef = useRef<string | null>(null);
 
+  const searchFieldId = useId();
   const subjectFieldId = useId();
   const bodyFieldId = useId();
   const courseFieldId = useId();
+  const replyFieldId = useId();
 
   useEffect(() => {
     if (activeCourse?.id && !selectedCourseId) {
@@ -165,21 +171,42 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
       try {
         const res = await supportService.getThread(ticketId);
         setThread(res);
-        setTickets((prev) =>
-          prev.map((item) => (item.id === ticketId ? { ...item, user_has_unread: false } : item)),
-        );
-        setUnreadCount((prev) => {
-          const wasUnread = tickets.find((item) => item.id === ticketId)?.user_has_unread;
-          return wasUnread ? Math.max(0, prev - 1) : prev;
+        setTickets((prev) => {
+          let decremented = false;
+          const next = prev.map((item) => {
+            if (item.id === ticketId && item.user_has_unread) {
+              decremented = true;
+              return { ...item, user_has_unread: false };
+            }
+            return item;
+          });
+          if (decremented) {
+            setUnreadCount((u) => Math.max(0, u - 1));
+          }
+          return next;
         });
+        refreshSharedNotifications();
       } catch (err) {
         setThreadError(supportErrorMessage(err, lang));
       } finally {
         setThreadLoading(false);
       }
     },
-    [lang, tickets],
+    [lang],
   );
+
+  useEffect(() => {
+    if (!initialTicketId || !isAuthenticated || deepLinkedRef.current === initialTicketId) return;
+    deepLinkedRef.current = initialTicketId;
+    setTab('my_tickets');
+    void openThread(initialTicketId);
+  }, [initialTicketId, isAuthenticated, openThread]);
+
+  useEffect(() => {
+    const el = chatScrollRef.current;
+    if (!el) return;
+    el.scrollTop = el.scrollHeight;
+  }, [activeTicketId, thread?.messages.length]);
 
   const filteredFaq = useMemo(
     () => filterFaqItems(search, faqCategory, lang),
@@ -260,22 +287,26 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
   return (
     <div className="learning-page max-w-[68rem]! space-y-6">
       {showStandaloneTopBar && (
-        <header className="flex flex-wrap items-center justify-between gap-3 border-b border-hairline pb-4">
-          <div className="flex items-center gap-3">
+        <header className="flex items-center justify-between gap-2 border-b border-hairline pb-4">
+          <div className="flex min-w-0 items-center gap-2 sm:gap-3">
             {onBack && (
               <Button
                 variant="outline"
                 size="sm"
                 onClick={onBack}
+                aria-label={lang === 'ru' ? 'Назад' : 'Orqaga'}
+                className="shrink-0 px-2.5 sm:px-3.5"
                 leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />}
               >
-                {lang === 'ru' ? 'Назад' : 'Orqaga'}
+                <span className="hidden sm:inline">{lang === 'ru' ? 'Назад' : 'Orqaga'}</span>
               </Button>
             )}
-            <BilimYolLogo variant="auto" size="sm" showSubtitle={false} />
+            <div className="min-w-0 overflow-hidden">
+              <BilimYolLogo variant="auto" size="sm" showSubtitle={false} />
+            </div>
           </div>
           {!session?.user && onOpenLogin && (
-            <Button variant="primary" size="sm" onClick={onOpenLogin}>
+            <Button variant="primary" size="sm" onClick={onOpenLogin} className="shrink-0">
               {lang === 'ru' ? 'Войти' : 'Kiriş'}
             </Button>
           )}
@@ -294,7 +325,7 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
               <button
                 type="button"
                 onClick={() => setTab('my_tickets')}
-                className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-brand/30 bg-brand/10 px-3 py-1 text-xs font-bold text-brand-dark transition-colors hover:bg-brand/15"
+                className="inline-flex min-h-11 cursor-pointer items-center gap-1.5 rounded-full border border-brand/30 bg-brand/10 px-3.5 py-1.5 text-xs font-bold text-brand-dark transition-colors hover:bg-brand/15 dark:text-brand"
               >
                 <span className="size-2 rounded-full bg-brand" />
                 {lang === 'ru'
@@ -325,6 +356,8 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
               className="pointer-events-none absolute left-4 top-[calc(50%+2px)] size-4 -translate-y-1/2 text-slatefine"
             />
             <input
+              id={searchFieldId}
+              name="faqSearch"
               ref={searchInputRef}
               type="search"
               value={search}
@@ -334,18 +367,18 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
               }}
               placeholder={
                 lang === 'ru'
-                  ? 'Поиск по вопросам: лаборатория, пароль, TYS, аудио…'
-                  : 'Savol qidiring: laboratoriya, parol, TYS, audio…'
+                  ? 'Поиск: лаборатория, пароль, TYS…'
+                  : 'Qidiriş: laboratoriya, parol, TYS…'
               }
               aria-label={lang === 'ru' ? 'Поиск по центру помощи' : 'Yordam markazidan qidiriş'}
-              className="min-h-12 w-full rounded-2xl border border-hairline bg-canvas pl-11 pr-16 text-sm font-medium text-ink shadow-xs outline-none transition-all placeholder:text-slatefine focus:border-brand focus:ring-2 focus:ring-brand/20"
+              className="min-h-12 w-full rounded-2xl border border-hairline bg-canvas pl-11 pr-11 text-sm font-medium text-ink shadow-xs outline-none transition-all placeholder:text-slatefine focus:border-brand focus:ring-2 focus:ring-brand/20 sm:pr-16"
             />
             {search ? (
               <button
                 type="button"
                 aria-label={t('common.close')}
                 onClick={() => setSearch('')}
-                className="absolute right-3 top-[calc(50%+2px)] grid size-8 -translate-y-1/2 cursor-pointer place-items-center rounded-xl text-slatefine hover:bg-sand hover:text-ink"
+                className="absolute right-1.5 top-[calc(50%+2px)] grid size-11 -translate-y-1/2 cursor-pointer place-items-center rounded-xl text-slatefine hover:bg-sand hover:text-ink"
               >
                 <X className="size-4" />
               </button>
@@ -500,11 +533,13 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
               data-testid={`support-tab-${id}`}
               onClick={() => {
                 setTab(id);
-                if (id === 'my_tickets' && isAuthenticated) void loadMyTickets();
+                if (id === 'my_tickets' && isAuthenticated && tickets.length === 0 && !ticketsLoading) {
+                  void loadMyTickets();
+                }
               }}
               className={`inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-xl border px-4 py-2 text-sm font-bold transition-all ${
                 active
-                  ? 'border-brand bg-brand text-white shadow-sm'
+                  ? 'border-[#4539a1] bg-[#4539a1] text-white shadow-sm dark:border-[#6366f1] dark:bg-[#4f46e5] dark:text-white'
                   : 'border-hairline bg-paper text-graphite hover:border-brand/40 hover:text-ink'
               }`}
             >
@@ -539,9 +574,9 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
                   key={cat.id}
                   type="button"
                   onClick={() => setFaqCategory(cat.id)}
-                  className={`min-h-9 cursor-pointer rounded-full border px-3.5 py-1.5 text-xs font-bold transition-colors ${
+                  className={`min-h-11 cursor-pointer rounded-full border px-3.5 py-2 text-xs font-bold transition-colors ${
                     selected
-                      ? 'border-brand bg-brand/12 text-brand-dark'
+                      ? 'border-brand bg-brand/12 text-brand-dark dark:text-brand'
                       : 'border-hairline bg-paper text-slatefine hover:border-brand/30 hover:text-ink'
                   }`}
                 >
@@ -600,7 +635,7 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
                     >
                       <div className="min-w-0 space-y-1">
                         {catMeta && (
-                          <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-brand-dark">
+                          <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-brand-dark dark:text-brand">
                             {lang === 'ru' ? catMeta.ru : catMeta.uz}
                           </span>
                         )}
@@ -775,7 +810,7 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
                               : 'border-hairline bg-canvas hover:border-brand/30'
                           }`}
                         >
-                          <p className={`text-sm font-bold ${active ? 'text-brand-dark' : 'text-ink'}`}>
+                          <p className={`text-sm font-bold ${active ? 'text-brand-dark dark:text-brand' : 'text-ink'}`}>
                             {lang === 'ru' ? meta.ru : meta.uz}
                           </p>
                           <p className="mt-0.5 text-xs leading-snug text-slatefine">
@@ -801,9 +836,9 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
                             key={p}
                             type="button"
                             onClick={() => setPriority(p)}
-                            className={`min-h-10 cursor-pointer rounded-xl border px-2 text-xs font-bold transition-colors ${
+                            className={`min-h-11 cursor-pointer rounded-xl border px-2 text-xs font-bold transition-colors ${
                               active
-                                ? 'border-brand bg-brand text-white'
+                                ? 'border-[#4539a1] bg-[#4539a1] text-white dark:border-[#6366f1] dark:bg-[#4f46e5] dark:text-white'
                                 : 'border-hairline bg-canvas text-graphite hover:border-brand/35'
                             }`}
                           >
@@ -823,9 +858,10 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
                     </label>
                     <select
                       id={courseFieldId}
+                      name="courseId"
                       value={selectedCourseId}
                       onChange={(e) => setSelectedCourseId(e.target.value)}
-                      className="min-h-10 w-full rounded-xl border border-hairline bg-canvas px-3 text-sm font-medium text-ink outline-none focus:border-brand"
+                      className="min-h-11 w-full rounded-xl border border-hairline bg-canvas px-3 text-sm font-medium text-ink outline-none focus:border-brand"
                     >
                       <option value="">
                         {lang === 'ru' ? 'Не связано с предметом' : 'Muayyan fanga boğliq emas'}
@@ -851,6 +887,7 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
                   </div>
                   <input
                     id={subjectFieldId}
+                    name="subject"
                     type="text"
                     maxLength={SUPPORT_SUBJECT_MAX}
                     value={subject}
@@ -884,6 +921,7 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
                   </div>
                   <textarea
                     id={bodyFieldId}
+                    name="body"
                     rows={5}
                     maxLength={SUPPORT_BODY_MAX}
                     value={body}
@@ -996,7 +1034,7 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
                   <button
                     type="button"
                     onClick={() => void loadMyTickets()}
-                    className="inline-flex cursor-pointer items-center gap-1 text-xs font-bold text-brand-dark hover:underline"
+                    className="inline-flex min-h-11 cursor-pointer items-center gap-1.5 rounded-xl px-2.5 text-xs font-bold text-brand-dark hover:bg-brand/10 dark:text-brand"
                   >
                     <RefreshCw className={`size-3.5 ${ticketsLoading ? 'animate-spin' : ''}`} />
                     {lang === 'ru' ? 'Обновить' : 'Yangilaş'}
@@ -1051,7 +1089,7 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
                       <p className="text-xs text-slatefine">
                         {lang === 'ru'
                           ? 'Нажмите на обращение слева, чтобы увидеть переписку и ответ поддержки.'
-                          : 'Yozışma tarixi va yordam jamoasi javobini köriş uçun çap tomondan murojaatni bosing.'}
+                          : 'Yozişma tarixi va yordam jamoasi javobini köriş uçun çap tomondan murojaatni bosing.'}
                       </p>
                     </div>
                   </div>
@@ -1060,7 +1098,7 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
                 ) : threadError || !thread ? (
                   <SectionState
                     kind="error"
-                    title={lang === 'ru' ? 'Не удалось открыть переписку' : 'Yozışmani oçib bölmadi'}
+                    title={lang === 'ru' ? 'Не удалось открыть переписку' : 'Yozişmani oçib bölmadi'}
                     description={threadError ?? undefined}
                     onRetry={() => void openThread(activeTicketId)}
                   />
@@ -1087,7 +1125,7 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
                       </span>
                     </header>
 
-                    <div className="flex-1 space-y-3 overflow-y-auto pr-1">
+                    <div ref={chatScrollRef} className="max-h-[26rem] flex-1 space-y-3 overflow-y-auto pr-1">
                       {thread.messages.map((msg) => {
                         const isStaff = msg.sender_role === 'staff';
                         return (
@@ -1103,7 +1141,7 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
                               }`}
                             >
                               <div className="mb-1 flex items-center gap-2 text-[11px] font-bold">
-                                <span className={isStaff ? 'text-brand-dark' : 'text-slatefine'}>
+                                <span className={isStaff ? 'text-brand-dark dark:text-brand' : 'text-slatefine'}>
                                   {isStaff ? msg.sender_name : lang === 'ru' ? 'Вы' : 'Siz'}
                                 </span>
                                 <span className="font-normal text-slatefine">
@@ -1130,7 +1168,12 @@ export function HelpView({ onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }:
                       </div>
                     ) : (
                       <form onSubmit={handleReply} className="space-y-2 border-t border-hairline pt-3">
+                        <label htmlFor={replyFieldId} className="sr-only">
+                          {lang === 'ru' ? 'Текст ответа' : 'Javob matni'}
+                        </label>
                         <textarea
+                          id={replyFieldId}
+                          name="replyBody"
                           rows={2}
                           value={replyBody}
                           onChange={(e) => {

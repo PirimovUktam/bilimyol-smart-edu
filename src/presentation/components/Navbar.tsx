@@ -28,7 +28,7 @@ import { NotificationBell } from '@/features/notifications/NotificationBell';
 
 interface NavbarProps {
   currentView: AppView;
-  onNavigate: (view: AppView) => void;
+  onNavigate: (view: AppView, id?: string) => void;
 }
 
 const studyLinks = [
@@ -116,7 +116,12 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
           >
             <BilimYolLogo variant="auto" showSubtitle={false} />
           </button>
-          {!restrictToAdminOnly && <NotificationBell placement="sidebar" />}
+          {!restrictToAdminOnly && (
+            <NotificationBell
+              placement="sidebar"
+              onOpenSupportTicket={(ticketId) => select('help', ticketId)}
+            />
+          )}
         </div>
 
         {!restrictToAdminOnly && subjectButton(false)}
@@ -211,7 +216,10 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
           >{t('profile.profile')}</button>
         ) : (
           <div className="flex min-w-0 items-center gap-2">
-            <NotificationBell placement="header" />
+            <NotificationBell
+              placement="header"
+              onOpenSupportTicket={(ticketId) => select('help', ticketId)}
+            />
             {subjectButton(true)}
           </div>
         )}

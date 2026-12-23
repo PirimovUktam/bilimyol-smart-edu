@@ -236,6 +236,16 @@ export function supportErrorMessage(err: unknown, lang: 'uz' | 'ru'): string {
       ? 'Проверьте длину темы (от 3 до 160 символов).'
       : 'Mavzu uzunligini tekşiring (3–160 belgi).';
   }
+  if (raw.includes('invalid_input:app_context_too_large')) {
+    return lang === 'ru'
+      ? 'Технический контекст слишком велик (максимум 4 КБ).'
+      : 'Texnik kontekst hajmi juda katta (maksimal 4 KB).';
+  }
+  if (raw.includes('invalid_input:course_id') || raw.includes('invalid_input:lesson_id')) {
+    return lang === 'ru'
+      ? 'Некорректный идентификатор курса или урока.'
+      : 'Kurs yoki dars identifikatori notöğri formatda.';
+  }
   if (raw.includes('invalid_input:body')) {
     return lang === 'ru'
       ? 'Проверьте текст сообщения.'

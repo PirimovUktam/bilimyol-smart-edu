@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState, type FormEvent } from 'react';
+import { useCallback, useEffect, useId, useMemo, useRef, useState, type FormEvent } from 'react';
 import {
   CheckCircle2,
   Clock,
@@ -87,6 +87,15 @@ export default function SupportPage(_props: AdminPageProps) {
   const [sending, setSending] = useState(false);
   const [updatingStatus, setUpdatingStatus] = useState(false);
   const [notice, setNotice] = useState<{ tone: 'success' | 'error' | 'info'; text: string } | null>(null);
+  const [readOverlayIds, setReadOverlayIds] = useState<string[]>([]);
+  const chatScrollRef = useRef<HTMLDivElement>(null);
+
+  const searchFieldId = useId();
+  const categoryFieldId = useId();
+  const statusFieldId = useId();
+  const priorityFieldId = useId();
+  const replyFieldId = useId();
+  const replyStatusFieldId = useId();
 
   const list = useAsync(
     () =>
@@ -100,9 +109,10 @@ export default function SupportPage(_props: AdminPageProps) {
     [statusFilter, categoryFilter, debouncedSearch, offset],
   );
 
+  // Clear local optimistic read overlay once fresh server rows arrive
   useEffect(() => {
-    setOffset(0);
-  }, [statusFilter, categoryFilter, debouncedSearch]);
+    setReadOverlayIds([]);
+  }, [list.data]);
 
   const loadThread = useCallback(async (ticketId: string) => {
     setSelectedId(ticketId);
@@ -112,12 +122,19 @@ export default function SupportPage(_props: AdminPageProps) {
     try {
       const res = await adminPlatformService.supportTicketThread(ticketId);
       setThread(res);
+      setReadOverlayIds((prev) => (prev.includes(ticketId) ? prev : [...prev, ticketId]));
     } catch (err) {
       setThreadError(adminErrorMessage(err));
     } finally {
       setThreadLoading(false);
     }
   }, []);
+
+  useEffect(() => {
+    const el = chatScrollRef.current;
+    if (!el) return;
+    el.scrollTop = el.scrollHeight;
+  }, [selectedId, thread?.messages.length]);
 
   const handleReply = async (e: FormEvent) => {
     e.preventDefault();
@@ -167,7 +184,22 @@ export default function SupportPage(_props: AdminPageProps) {
     closed: 0,
     unread: 0,
   };
-  const rows = list.data?.rows ?? [];
+  const readSet = useMemo(() => new Set(readOverlayIds), [readOverlayIds]);
+  const rawRows = useMemo(() => list.data?.rows ?? [], [list.data?.rows]);
+  const rows = useMemo(
+    () =>
+      rawRows.map((item) =>
+        item.admin_has_unread && readSet.has(item.id)
+          ? { ...item, admin_has_unread: false }
+          : item,
+      ),
+    [rawRows, readSet],
+  );
+  const newlyReadOnPage = useMemo(
+    () => rawRows.filter((item) => item.admin_has_unread && item.status !== 'closed' && readSet.has(item.id)).length,
+    [rawRows, readSet],
+  );
+  const unreadKpiCount = Math.max(0, counts.unread - newlyReadOnPage);
 
   return (
     <div className="space-y-5">
@@ -193,9 +225,9 @@ export default function SupportPage(_props: AdminPageProps) {
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <KpiCard
           label="Öqilmagan murojaatlar"
-          value={formatNumber(counts.unread)}
+          value={formatNumber(unreadKpiCount)}
           icon={<LifeBuoy className="size-4" />}
-          tone={counts.unread > 0 ? 'rose' : 'brand'}
+          tone={unreadKpiCount > 0 ? 'rose' : 'brand'}
         />
         <KpiCard
           label="Yangi (kutilmoqda)"
@@ -225,20 +257,33 @@ export default function SupportPage(_props: AdminPageProps) {
               aria-hidden="true"
               className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-faint"
             />
+            <label htmlFor={searchFieldId} className="sr-only">
+              Murojaat qidiriş
+            </label>
             <input
+              id={searchFieldId}
+              name="supportSearch"
               type="search"
               value={search}
-              onChange={(e) => setSearch(e.target.value)}
-              placeholder="SUP-kod, mavzu, ism yoki username böyiça qidiriş…"
+              onChange={(e) => {
+                setSearch(e.target.value);
+                if (offset !== 0) setOffset(0);
+              }}
+              placeholder="SUP-kod, mavzu, ism yoki username…"
               aria-label="Murojaat qidiriş"
-              className="admin-input pl-9"
+              className="admin-input min-h-11 pl-9"
             />
           </div>
           <select
+            id={categoryFieldId}
+            name="supportCategory"
             aria-label="Kategoriya filtri"
             value={categoryFilter}
-            onChange={(e) => setCategoryFilter(e.target.value as SupportCategory | '')}
-            className="admin-input w-auto min-w-44"
+            onChange={(e) => {
+              setCategoryFilter(e.target.value as SupportCategory | '');
+              if (offset !== 0) setOffset(0);
+            }}
+            className="admin-input min-h-11 w-auto min-w-44"
           >
             <option value="">Barça kategoriyalar</option>
             {SUPPORT_CATEGORIES.map((cat) => (
@@ -265,11 +310,14 @@ export default function SupportPage(_props: AdminPageProps) {
               <button
                 key={item.value || 'all'}
                 type="button"
-                onClick={() => setStatusFilter(item.value)}
+                onClick={() => {
+                  setStatusFilter(item.value);
+                  if (offset !== 0) setOffset(0);
+                }}
                 className={
                   active
-                    ? 'rounded-xl border border-brand bg-brand px-3 py-1.5 text-xs font-bold text-white'
-                    : 'rounded-xl border border-hairline bg-canvas px-3 py-1.5 text-xs font-bold text-slatefine hover:border-brand/40 hover:text-ink'
+                    ? 'min-h-11 cursor-pointer rounded-xl border border-[#4539a1] bg-[#4539a1] px-3.5 py-2 text-xs font-bold text-white dark:border-[#6366f1] dark:bg-[#4f46e5] dark:text-white'
+                    : 'min-h-11 cursor-pointer rounded-xl border border-hairline bg-canvas px-3.5 py-2 text-xs font-bold text-slatefine hover:border-brand/40 hover:text-ink'
                 }
               >
                 {item.label}
@@ -377,10 +425,10 @@ export default function SupportPage(_props: AdminPageProps) {
             <StateBlock
               kind="empty"
               title="Murojaatni tanlang"
-              description="Çap röyxatdan istalgan murojaatni bosib yozışmani oqing va javob yuboring."
+              description="Çap röyxatdan istalgan murojaatni bosib yozişmani öqing va javob yuboring."
             />
           ) : threadLoading ? (
-            <StateBlock kind="loading" title="Yozışma yuklanmoqda…" />
+            <StateBlock kind="loading" title="Yozişma yuklanmoqda…" />
           ) : threadError || !thread ? (
             <StateBlock
               kind="error"
@@ -410,11 +458,13 @@ export default function SupportPage(_props: AdminPageProps) {
                   {/* Status & Priority Quick Switch */}
                   <div className="flex flex-wrap items-center gap-2">
                     <select
+                      id={statusFieldId}
+                      name="ticketStatus"
                       aria-label="Murojaat holati"
                       disabled={updatingStatus}
                       value={thread.ticket.status}
                       onChange={(e) => void handleStatusChange(e.target.value as SupportStatus)}
-                      className="admin-input w-auto py-1.5 text-xs font-semibold"
+                      className="admin-input min-h-11 w-auto py-1.5 text-xs font-semibold"
                     >
                       {SUPPORT_STATUSES.map((st) => (
                         <option key={st} value={st}>
@@ -423,13 +473,15 @@ export default function SupportPage(_props: AdminPageProps) {
                       ))}
                     </select>
                     <select
+                      id={priorityFieldId}
+                      name="ticketPriority"
                       aria-label="Muhimlik darajasi"
                       disabled={updatingStatus}
                       value={thread.ticket.priority}
                       onChange={(e) =>
                         void handleStatusChange(thread.ticket.status, e.target.value as SupportPriority)
                       }
-                      className="admin-input w-auto py-1.5 text-xs font-semibold"
+                      className="admin-input min-h-11 w-auto py-1.5 text-xs font-semibold"
                     >
                       {SUPPORT_PRIORITIES.map((pr) => (
                         <option key={pr} value={pr}>
@@ -487,7 +539,7 @@ export default function SupportPage(_props: AdminPageProps) {
               </div>
 
               {/* Conversation Thread */}
-              <div className="max-h-96 space-y-2.5 overflow-y-auto pr-1">
+              <div ref={chatScrollRef} className="max-h-96 space-y-2.5 overflow-y-auto pr-1">
                 {thread.messages.map((msg) => {
                   const isStaff = msg.sender_role === 'staff';
                   return (
@@ -528,14 +580,19 @@ export default function SupportPage(_props: AdminPageProps) {
                       key={tpl.label}
                       type="button"
                       onClick={() => setReplyText(tpl.text)}
-                      className="rounded-lg border border-hairline bg-canvas px-2.5 py-1 text-[11px] font-semibold text-graphite hover:border-brand/40 hover:text-ink"
+                      className="min-h-11 cursor-pointer rounded-xl border border-hairline bg-canvas px-3 py-1.5 text-xs font-semibold text-graphite hover:border-brand/40 hover:text-ink"
                     >
                       {tpl.label}
                     </button>
                   ))}
                 </div>
 
+                <label htmlFor={replyFieldId} className="sr-only">
+                  Rasmiy javob matni
+                </label>
                 <textarea
+                  id={replyFieldId}
+                  name="replyBody"
                   rows={3}
                   value={replyText}
                   onChange={(e) => setReplyText(e.target.value)}
@@ -544,14 +601,16 @@ export default function SupportPage(_props: AdminPageProps) {
                 />
 
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <label className="inline-flex items-center gap-2 text-xs font-semibold text-slatefine">
+                  <label htmlFor={replyStatusFieldId} className="inline-flex items-center gap-2 text-xs font-semibold text-slatefine">
                     Javobdan keyingi holat:
                     <select
+                      id={replyStatusFieldId}
+                      name="replyStatus"
                       value={replyStatus}
                       onChange={(e) =>
                         setReplyStatus(e.target.value as Exclude<SupportStatus, 'open'>)
                       }
-                      className="admin-input w-auto py-1 text-xs font-semibold"
+                      className="admin-input min-h-11 w-auto py-1 text-xs font-semibold"
                     >
                       <option value="answered">Javob berildi</option>
                       <option value="in_progress">Körib çiqilmoqda</option>

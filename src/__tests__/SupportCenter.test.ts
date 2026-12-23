@@ -9,9 +9,11 @@ import {
   validateSupportTicketDraft,
 } from '@/features/help/supportService';
 import { ALL_SECTIONS, canOpen, findItem } from '@/features/admin-platform/navigation';
+import { NOTIFICATION_KIND_LABELS } from '@/features/admin-platform/i18n';
+import { NOTIFICATION_KIND_TONES } from '@/features/admin-platform/pages/notifications/notificationsModel';
 import type { AdminSessionContext } from '@/features/admin-platform/types';
 
-describe('Support Center (FAQ, Validation, Admin Inbox Navigation)', () => {
+describe('Support Center (FAQ, Validation, Notifications & Admin Inbox Navigation)', () => {
   it('covers all 6 subjects in FAQ with Uzbek new-alphabet + Russian parity', () => {
     expect(FAQ_ITEMS.length).toBeGreaterThanOrEqual(12);
     const subjectsFaq = FAQ_ITEMS.find((item) => item.id === 'subjects')!;
@@ -24,9 +26,10 @@ describe('Support Center (FAQ, Validation, Admin Inbox Navigation)', () => {
       expect(item.qRu.trim().length).toBeGreaterThan(8);
       expect(item.aUz.trim().length).toBeGreaterThan(20);
       expect(item.aRu.trim().length).toBeGreaterThan(20);
-      // Enforce new Uzbek alphabet (no o'/g' legacy apostrophes)
+      // Enforce new Uzbek alphabet (no o'/g' legacy apostrophes or sh/ch typos)
       expect(item.qUz).not.toMatch(/[oOgG]['‘’`ʻ]/);
       expect(item.aUz).not.toMatch(/[oOgG]['‘’`ʻ]/);
+      expect(item.aUz).not.toMatch(/\b(boshqa|bosishda|yozish)\b/i);
     }
     expect(FAQ_CATEGORIES.map((c) => c.id)).toContain('technical');
   });
@@ -52,6 +55,8 @@ describe('Support Center (FAQ, Validation, Admin Inbox Navigation)', () => {
 
     expect(supportErrorMessage(new Error('rate_limited'), 'uz')).toContain('juda köp');
     expect(supportErrorMessage(new Error('invalid_input:ticket_closed'), 'uz')).toContain('yopilgan');
+    expect(supportErrorMessage(new Error('invalid_input:app_context_too_large'), 'uz')).toContain('4 KB');
+    expect(supportErrorMessage(new Error('invalid_input:course_id'), 'ru')).toContain('идентификатор');
     expect(supportErrorMessage(new Error('forbidden'), 'ru')).toContain('активный аккаунт');
     expect(supportErrorMessage(new Error('unavailable'), 'uz')).toContain('Telegram');
 
@@ -63,6 +68,11 @@ describe('Support Center (FAQ, Validation, Admin Inbox Navigation)', () => {
       expect(SUPPORT_STATUS_META[st].uz.length).toBeGreaterThan(2);
       expect(SUPPORT_STATUS_META[st].ru.length).toBeGreaterThan(2);
     }
+  });
+
+  it('registers support_reply notification metadata cleanly without altering broadcast composer', () => {
+    expect(NOTIFICATION_KIND_LABELS.support_reply).toBe('Yordam javobi');
+    expect(NOTIFICATION_KIND_TONES.support_reply).toBe('green');
   });
 
   it('exposes the support inbox in Admin navigation for staff roles only', () => {

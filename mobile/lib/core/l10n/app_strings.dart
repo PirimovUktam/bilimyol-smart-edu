@@ -674,6 +674,10 @@ class AppStrings {
   String get notificationKindSystem =>
       _t('Tizim xabari', 'Системное сообщение');
   String get notificationKindWarning => _t('Ogohlantiriş', 'Предупреждение');
+  String get notificationKindSupportReply =>
+      _t('Yordam javobi', 'Ответ поддержки');
+  String get notificationOpenTicket =>
+      _t('Murojaatni oçiş →', 'Открыть обращение →');
   String get timeJustNow => _t('hozirgina', 'только что');
   String timeMinutesAgo(int minutes) =>
       _t('$minutes daqiqa oldin', '$minutes мин назад');

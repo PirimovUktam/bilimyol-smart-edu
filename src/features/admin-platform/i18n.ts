@@ -1,5 +1,5 @@
 // Uzbek (updated Latin alphabet) copy for the admin platform.
-import type { ActivityEventType, AppRole, AudienceType, BroadcastKind, OrganizationKind } from './types';
+import type { ActivityEventType, AppRole, AudienceType, BroadcastKind, NotificationKind, OrganizationKind } from './types';
 
 export const ROLE_LABELS: Record<AppRole, string> = {
   super_admin: 'Super Admin',
@@ -31,6 +31,11 @@ export const BROADCAST_KIND_LABELS: Record<BroadcastKind, string> = {
   course_update: 'Dars va kurs yangilanişi',
   system: 'Tizim xabari',
   warning: 'Ogohlantiriş',
+};
+
+export const NOTIFICATION_KIND_LABELS: Record<NotificationKind, string> = {
+  ...BROADCAST_KIND_LABELS,
+  support_reply: 'Yordam javobi',
 };
 
 export const AUDIENCE_LABELS: Record<AudienceType, string> = {
@@ -74,6 +79,7 @@ const FIELD_LABELS: Record<string, string> = {
   description: 'tavsif', course_id: 'kurs', lesson_id: 'dars', organization_id: 'taşkilot',
   contact_email: 'email', audience: 'auditoriya', teacher: 'ustoz', user_ids: 'öquvçilar röyxati',
   range: 'sana oraliği', range_too_long: 'sana oraliği (2 yildan oşmasin)', reason: 'sabab',
+  app_context: 'texnik kontekst', app_context_too_large: 'texnik kontekst (4 KB dan oşmasin)',
 };
 
 export function adminErrorMessage(error: unknown): string {

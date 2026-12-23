@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../app/providers.dart';
 import '../../core/constants/app_colors.dart';
@@ -137,6 +138,7 @@ class _NotificationInboxSheetState
       BroadcastKind.courseUpdate => s.notificationKindCourseUpdate,
       BroadcastKind.system => s.notificationKindSystem,
       BroadcastKind.warning => s.notificationKindWarning,
+      BroadcastKind.supportReply => s.notificationKindSupportReply,
     };
   }
 
@@ -150,6 +152,7 @@ class _NotificationInboxSheetState
       BroadcastKind.courseUpdate => (bg: c.successSoft, fg: c.successText),
       BroadcastKind.system => (bg: c.subtle, fg: c.graphite),
       BroadcastKind.warning => (bg: c.warningSoft, fg: c.warningText),
+      BroadcastKind.supportReply => (bg: c.successSoft, fg: c.successText),
     };
   }
 
@@ -384,6 +387,13 @@ class _NotificationInboxSheetState
               if (unread) {
                 unawaited(notifier.markRead(ids: [item.id]));
               }
+              final ticketId = item.supportTicketId;
+              if (ticketId != null && ticketId.isNotEmpty) {
+                final router = GoRouter.maybeOf(context);
+                Navigator.of(context).pop();
+                router?.push('/support?ticket=${Uri.encodeComponent(ticketId)}');
+                return;
+              }
               setState(() {
                 _expandedId = expanded ? null : item.id;
               });
@@ -467,6 +477,18 @@ class _NotificationInboxSheetState
                         fontSize: 13,
                         color: c.slatefine,
                         height: 1.45,
+                      ),
+                    ),
+                  ],
+                  if (item.supportTicketId != null &&
+                      item.supportTicketId!.isNotEmpty) ...[
+                    const SizedBox(height: 6),
+                    Text(
+                      s.notificationOpenTicket,
+                      style: AppTypography.ui(
+                        fontSize: 12,
+                        fontWeight: FontWeight.w700,
+                        color: c.isDark ? c.brandStrong : c.brand,
                       ),
                     ),
                   ],

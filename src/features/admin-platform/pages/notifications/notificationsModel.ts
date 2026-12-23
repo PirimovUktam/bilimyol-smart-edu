@@ -1,5 +1,5 @@
 // Pure helpers for the admin notification composer and history.
-import type { AudienceType, BroadcastInput, BroadcastKind } from '../../types';
+import type { AudienceType, BroadcastInput, BroadcastKind, NotificationKind } from '../../types';
 
 export const TITLE_MIN = 3;
 export const TITLE_MAX = 120;
@@ -18,6 +18,11 @@ export const BROADCAST_KIND_TONES: Record<BroadcastKind, PillTone> = {
   course_update: 'sky',
   system: 'slate',
   warning: 'red',
+};
+
+export const NOTIFICATION_KIND_TONES: Record<NotificationKind, PillTone> = {
+  ...BROADCAST_KIND_TONES,
+  support_reply: 'green',
 };
 
 export function audienceNeedsTarget(type: AudienceType): boolean {

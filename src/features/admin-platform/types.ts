@@ -211,6 +211,7 @@ export interface AssignmentInput {
 }
 
 export type BroadcastKind = 'news' | 'announcement' | 'course_update' | 'system' | 'warning';
+export type NotificationKind = BroadcastKind | 'support_reply';
 export type AudienceType = 'all' | 'students' | 'teachers' | 'organization' | 'group';
 
 export interface BroadcastInput {
@@ -224,7 +225,13 @@ export interface BroadcastRow {
 }
 
 export interface MyNotification {
-  id: number; title: string; body: string; kind: BroadcastKind; created_at: string; read_at: string | null;
+  id: number;
+  title: string;
+  body: string;
+  kind: NotificationKind;
+  created_at: string;
+  read_at: string | null;
+  support_ticket_id?: string | null;
 }
 
 export interface AiUsage {
