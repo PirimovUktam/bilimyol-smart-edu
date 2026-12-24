@@ -281,7 +281,15 @@ describe('Tier 5 Component Hook Harness Regressions', () => {
     // Initial mount loads lesson_eng_a1_exit; second render mimics React re-rendering with loaded lesson
     renderView();
     renderView();
-    await vi.waitFor(() => expect(useLessonStore.getState().currentLesson?.id).toBe('lesson_eng_a1_exit'));
+    // The mount effect starts loadLesson, and the first demo lookup is async
+    // because the in-memory repository is imported lazily. Wait for that load
+    // to settle instead of relying on Vitest's 1000 ms default.
+    await vi.waitFor(() => {
+      const state = useLessonStore.getState();
+      expect(state.error).toBeNull();
+      expect(state.isLoading).toBe(false);
+      expect(state.currentLesson?.id).toBe('lesson_eng_a1_exit');
+    }, { timeout: 5_000 });
     renderView();
     const exitLesson = useLessonStore.getState().currentLesson!;
 

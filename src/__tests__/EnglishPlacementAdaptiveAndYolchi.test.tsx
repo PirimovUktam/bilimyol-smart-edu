@@ -219,6 +219,19 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
     expect(profile.completedLessonIds).toEqual([]);
     expect(profile.completedNodeIds).toEqual([]);
 
+    const unequalBank = await courseRepo.getPlacementQuestions('course_eng_01');
+    const vocabA1 = unequalBank.find((question) => question.id === 'q_eng_place_vocab_a1');
+    const vocabA2 = unequalBank.find((question) => question.id === 'q_eng_place_vocab_a2');
+    const listeningA1 = unequalBank.find((question) => question.id === 'q_eng_place_listening_a1');
+    const unequal = await useCase.execute('course_eng_01', [
+      { questionId: vocabA1!.id, selectedIndex: vocabA1!.correctIndex ?? 0, isCorrect: false, timeSpentSeconds: 4 },
+      { questionId: vocabA2!.id, selectedIndex: vocabA2!.correctIndex ?? 0, isCorrect: false, timeSpentSeconds: 4 },
+      { questionId: listeningA1!.id, selectedIndex: ((listeningA1!.correctIndex ?? 0) + 1) % listeningA1!.options.length, isCorrect: false, timeSpentSeconds: 4 },
+    ]);
+    expect(unequal.overallScore).toBe(67);
+    expect(unequal.computedScores.skill_eng_vocab?.score).toBe(100);
+    expect(unequal.computedScores.skill_eng_listening?.score).toBe(0);
+
     // Subsequent wrong lesson attempt should calculate mastery strictly from independent lesson attempts (not placement)
     await learnerRepo.recordAnswerAttempt({
       courseId: 'course_eng_01',

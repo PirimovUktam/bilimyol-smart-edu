@@ -321,7 +321,7 @@ void _assertQuestionMatches(
   expect(q.skillDomain, canon['skillDomain']);
   expect(q.cefrLevel, canon['cefrLevel']);
   expect(q.topic, canon['topic']);
-  expect(q.difficulty.name, canon['difficulty']);
+  expect(q.difficulty?.name, canon['difficulty']);
   expect(_questionModeToCanonical(q.mode), canon['questionType']);
   expect(q.evaluationMode, canon['evaluationMode'] ?? 'deterministic');
   expect(q.isPlacement, canon['isPlacement'] ?? false);

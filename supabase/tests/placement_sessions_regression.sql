@@ -16,11 +16,72 @@ SELECT pg_temp.assert_condition(NOT has_function_privilege('authenticated', 'pub
   'arbitrary evaluation and incomplete finalization denied');
 SELECT pg_temp.assert_condition(NOT has_schema_privilege('authenticated', 'bilimyol_private', 'USAGE'),
   'private question and answer state is inaccessible');
-SELECT pg_temp.assert_condition((SELECT count(*) = 14 FROM (
-  SELECT course_id, skill_id FROM bilimyol_private.placement_question_bank
-  WHERE course_id NOT IN ('course_math_01', 'course_it')
-  GROUP BY course_id, skill_id HAVING count(DISTINCT difficulty) = 3
-) covered), 'all fourteen active non-pilot placement skills (English 4 + Logic 2 + Physics 8) have separate questions at all three difficulties');
+-- The three-difficulty ladder is the live bank for English, Logic, Physics, and Turkish.
+-- Math stays on the two-skill pilot. Computer literacy asks two questions per skill
+-- and does not publish a hard item for every skill, so it is checked separately.
+SELECT pg_temp.assert_condition((
+  SELECT count(*) = 4 FROM (
+    SELECT skill_id FROM bilimyol_private.placement_question_bank
+    WHERE course_id = 'course_eng_01'
+    GROUP BY skill_id HAVING count(DISTINCT difficulty) = 3
+  ) english
+) AND (
+  SELECT count(*) = 2 FROM (
+    SELECT skill_id FROM bilimyol_private.placement_question_bank
+    WHERE course_id = 'course_logic'
+    GROUP BY skill_id HAVING count(DISTINCT difficulty) = 3
+  ) logic
+) AND (
+  SELECT count(*) = 8 FROM (
+    SELECT skill_id FROM bilimyol_private.placement_question_bank
+    WHERE course_id = 'course_physics_01'
+    GROUP BY skill_id HAVING count(DISTINCT difficulty) = 3
+  ) physics
+) AND (
+  SELECT count(*) = 6 FROM (
+    SELECT skill_id FROM bilimyol_private.placement_question_bank
+    WHERE course_id = 'course_turkish_01'
+    GROUP BY skill_id HAVING count(DISTINCT difficulty) = 3
+  ) turkish
+) AND (
+  SELECT count(*) = 20 FROM (
+    SELECT course_id, skill_id FROM bilimyol_private.placement_question_bank
+    WHERE course_id IN ('course_eng_01', 'course_logic', 'course_physics_01', 'course_turkish_01')
+    GROUP BY course_id, skill_id HAVING count(DISTINCT difficulty) = 3
+  ) covered
+), 'English 4, Logic 2, Physics 8, and Turkish 6 placement skills each have easy, medium, and hard questions');
+SELECT pg_temp.assert_condition(NOT EXISTS (
+  SELECT 1
+  FROM public.skills s
+  JOIN public.courses c ON c.id = s.course_id AND c.is_active
+  WHERE s.course_id IN ('course_eng_01', 'course_logic', 'course_physics_01', 'course_turkish_01')
+    AND NOT EXISTS (
+      SELECT 1 FROM bilimyol_private.placement_question_bank b
+      WHERE b.course_id = s.course_id AND b.skill_id = s.id
+        AND b.difficulty IN ('easy', 'medium', 'hard')
+      GROUP BY b.skill_id
+      HAVING count(DISTINCT b.difficulty) = 3
+    )
+), 'every active English, Logic, Physics, and Turkish skill is in the three-difficulty placement bank');
+SELECT pg_temp.assert_condition(
+  (SELECT count(*) = 4 AND count(DISTINCT skill_id) = 2 AND bool_and(difficulty = 'easy')
+   FROM bilimyol_private.placement_question_bank WHERE course_id = 'course_math_01')
+  AND (SELECT count(*) = 22 AND count(DISTINCT skill_id) = 11
+   FROM bilimyol_private.placement_question_bank WHERE course_id = 'course_computer_literacy_01')
+  AND NOT EXISTS (
+    SELECT 1 FROM bilimyol_private.placement_question_bank
+    WHERE course_id = 'course_computer_literacy_01'
+    GROUP BY skill_id HAVING count(*) <> 2
+  ),
+  'math placement stays on the two pilot skills, and computer literacy keeps two questions for each of its eleven skills');
+SELECT pg_temp.assert_condition(NOT EXISTS (
+  SELECT id FROM bilimyol_private.placement_question_bank GROUP BY id HAVING count(*) > 1
+) AND NOT EXISTS (
+  SELECT 1
+  FROM bilimyol_private.placement_question_bank b
+  LEFT JOIN public.skills s ON s.id = b.skill_id AND s.course_id = b.course_id
+  WHERE s.id IS NULL
+), 'placement questions are unique and each one belongs to a skill of the same course');
 SELECT pg_temp.assert_condition(NOT EXISTS (
   SELECT 1 FROM bilimyol_private.placement_question_bank
   WHERE id IN ('q_eng_p1', 'q_it_py_01', 'q_logic_pat_01', 'q_math_alg_01')
@@ -32,18 +93,22 @@ SELECT pg_temp.assert_condition(
     AND NOT EXISTS (SELECT 1 FROM public.questions WHERE course_id = 'course_it' AND is_placement),
   'unavailable coding course and placement content stay retired'
 );
+SELECT pg_temp.assert_condition(NOT EXISTS (
+  SELECT 1 FROM public.questions
+  WHERE course_id = 'course_eng_01' AND is_placement AND id NOT LIKE 'q_eng_place_%'
+), 'retired English placement questions stay out of the live bank');
 DO $$
 DECLARE
-  history JSONB := '[{"question_id":"q_live_eng_vocab_context","is_correct":true},
-    {"question_id":"q_live_eng_grammar_daily","is_correct":true},
-    {"question_id":"q_live_eng_listening_place","is_correct":true},
-    {"question_id":"q_live_eng_reading_evidence","is_correct":true}]';
+  history JSONB := '[{"question_id":"q_eng_place_vocab_a2","is_correct":true},
+    {"question_id":"q_eng_place_grammar_a2","is_correct":true},
+    {"question_id":"q_eng_place_listening_a2","is_correct":true},
+    {"question_id":"q_eng_place_reading_a2","is_correct":true}]';
 BEGIN
   PERFORM pg_temp.assert_condition(
-    bilimyol_private.next_placement_question('course_eng_01', history) = 'q_live_eng_vocab_scarce'
+    bilimyol_private.next_placement_question('course_eng_01', history) = 'q_eng_place_vocab_b2'
       AND bilimyol_private.next_placement_question('course_eng_01',
-        jsonb_set(history, '{0,is_correct}', 'false'::jsonb)) = 'q_live_eng_vocab_borrow',
-    'non-pilot skill coverage still adapts to the previous answer');
+        jsonb_set(history, '{0,is_correct}', 'false'::jsonb)) = 'q_eng_place_vocab_a1',
+    'English placement still raises the next vocab item after a correct A2 answer and lowers it after a wrong one');
 END;
 $$;
 
@@ -69,9 +134,10 @@ BEGIN
   session_id := (first_state->>'session_id')::UUID;
   answer_count := (first_state->>'total_questions')::INT;
   last_question := first_state->'question'->>'id';
-  PERFORM pg_temp.assert_condition(answer_count = 8 AND last_question IS NOT NULL
-    AND first_state->'result' = 'null'::jsonb AND NOT (first_state->'question') ?| ARRAY['correct_index', 'explanation', 'difficulty'],
-    'start returns one sanitized question');
+  PERFORM pg_temp.assert_condition(answer_count = 12 AND last_question LIKE 'q_eng_place_%'
+    AND first_state->'result' = 'null'::jsonb
+    AND NOT (first_state->'question') ?| ARRAY['correct_index', 'explanation', 'correct_option'],
+    'start returns one English question without the answer key');
 
   BEGIN
     PERFORM public.submit_answer_attempt(original_user, course_id, first_state->'question'->>'skill_id',
@@ -81,7 +147,7 @@ BEGIN
   BEGIN
     PERFORM public.advance_placement(course_id, session_id, 'unasked-question', 0);
     RAISE EXCEPTION 'ASSERT: a user selected the next question';
-  EXCEPTION WHEN invalid_parameter_value THEN NULL; END;
+  EXCEPTION WHEN insufficient_privilege THEN NULL; END;
   PERFORM set_config('request.jwt.claim.sub', other_user::TEXT, true);
   BEGIN
     PERFORM public.advance_placement(course_id, session_id, last_question, 0);
@@ -98,7 +164,7 @@ BEGIN
   BEGIN
     PERFORM public.advance_placement(course_id, session_id, last_question, 1);
     RAISE EXCEPTION 'ASSERT: a committed choice was changed';
-  EXCEPTION WHEN invalid_parameter_value THEN NULL; END;
+  EXCEPTION WHEN insufficient_privilege THEN NULL; END;
   PERFORM pg_temp.assert_condition(NOT EXISTS (SELECT 1 FROM public.placement_attempts WHERE user_id = original_user),
     'partial sessions have no published assessment');
 
@@ -111,8 +177,8 @@ BEGIN
     AND (current_state->'result'->'answers'->0) ? 'correct_option', 'review is delivered after the final answer');
   PERFORM pg_temp.assert_condition(NOT EXISTS (
     SELECT 1 FROM jsonb_array_elements(current_state->'result'->'answers') answer
-    WHERE answer->>'question_id' NOT LIKE 'q_live_%'
-  ), 'diagnostic never scores bundled sample questions');
+    WHERE answer->>'question_id' NOT LIKE 'q_eng_place_%'
+  ), 'English diagnostic scores only the live placement bank');
   retry_state := public.advance_placement(course_id, session_id, last_question, 0);
   PERFORM pg_temp.assert_condition(retry_state = current_state
     AND public.advance_placement(course_id, p_restart => true) = current_state,
@@ -123,6 +189,44 @@ BEGIN
   PERFORM pg_temp.assert_condition((SELECT count(*) FROM public.learner_skill_scores
       WHERE user_id = original_user AND learner_skill_scores.course_id = 'course_eng_01') = 4,
     'diagnostic result persists all four course skill scores for the roadmap');
+END;
+$$;
+DO $$
+DECLARE
+  current_state JSONB;
+  session_id UUID;
+  last_question TEXT;
+  answer_count INT;
+  covered_skills TEXT[];
+  learner UUID := '00000000-0000-0000-0000-000000000502';
+BEGIN
+  PERFORM set_config('request.jwt.claim.sub', learner::TEXT, true);
+  current_state := public.advance_placement('course_turkish_01');
+  session_id := (current_state->>'session_id')::UUID;
+  answer_count := (current_state->>'total_questions')::INT;
+  PERFORM pg_temp.assert_condition(answer_count = 12 AND current_state->'question'->>'id' LIKE 'q_tr_place_%'
+    AND current_state->'result' = 'null'::jsonb
+    AND NOT (current_state->'question') ?| ARRAY['correct_index', 'explanation', 'correct_option'],
+    'Turkish placement starts with twelve questions, two for each of the six skills, and hides the answer key');
+
+  FOR i IN 1..answer_count LOOP
+    last_question := current_state->'question'->>'id';
+    current_state := public.advance_placement('course_turkish_01', session_id, last_question, 0);
+  END LOOP;
+
+  SELECT array_agg(DISTINCT answer->>'skill_id' ORDER BY answer->>'skill_id')
+    INTO covered_skills
+  FROM jsonb_array_elements(current_state->'result'->'answers') answer;
+  PERFORM pg_temp.assert_condition(current_state->'question' = 'null'::jsonb
+    AND jsonb_array_length(current_state->'result'->'answers') = 12
+    AND covered_skills = ARRAY[
+      'skill_tr_grammar', 'skill_tr_listening', 'skill_tr_reading',
+      'skill_tr_speaking', 'skill_tr_vocab', 'skill_tr_writing'
+    ],
+    'Turkish placement asks every Turkish skill and reviews all twelve answers');
+  PERFORM pg_temp.assert_condition((SELECT count(*) FROM public.learner_skill_scores
+      WHERE user_id = learner AND learner_skill_scores.course_id = 'course_turkish_01') = 6,
+    'Turkish diagnostic result persists all six course skill scores');
 END;
 $$;
 RESET ROLE;

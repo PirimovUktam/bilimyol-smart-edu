@@ -264,6 +264,8 @@ describe('Cross-course content isolation regression', () => {
       expect(mapCourseSubject({ id: 'course_eng_01', subject: null })).toBe('english');
       expect(mapCourseSubject({ id: 'course_math_01', subject: null })).toBe('mathematics');
       expect(mapCourseSubject({ id: 'course_physics_01', subject: null })).toBe('physics');
+      expect(mapCourseSubject({ id: 'course_turkish_01', subject: 'turkish' })).toBe('turkish');
+      expect(mapCourseSubject({ id: 'course_turkish_01', subject: null })).toBe('turkish');
       expect(mapCourseSubject({ id: 'course_custom_1', subject: 'physics' })).toBe('physics');
       expect(mapCourseSubject({ id: 'course_custom_1', subject: 'chemistry' })).toBe('other');
     });
