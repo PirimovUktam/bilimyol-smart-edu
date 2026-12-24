@@ -8,6 +8,9 @@ class PlacementReview {
   final String correct;
   final String explanation;
   final String? explanationRu;
+  final String? skillId;
+  final String? cefrLevel;
+  final QuestionDifficulty? difficulty;
 
   const PlacementReview({
     required this.submission,
@@ -17,6 +20,9 @@ class PlacementReview {
     required this.correct,
     required this.explanation,
     this.explanationRu,
+    this.skillId,
+    this.cefrLevel,
+    this.difficulty,
   });
 
   String localizedQuestion(String uiLocale) {

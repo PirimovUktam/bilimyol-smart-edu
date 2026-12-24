@@ -11,8 +11,8 @@ import '../../domain/entities/skill_score.dart';
 import '../../core/config/supabase_config.dart';
 import '../../core/storage/local_storage_service.dart';
 import '../../domain/personalization/learning_start.dart';
+import '../../domain/placement/placement_rpc_mapping.dart';
 import 'in_memory_learner_repository.dart';
-import 'supabase_course_repository.dart';
 
 class SupabaseLearnerRepository extends ILearnerRepository {
   static const _profileColumns =
@@ -62,7 +62,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       totalQuestions: data['total_questions'] as int,
       question: question == null
           ? null
-          : SupabaseCourseRepository.questionFromRow(question),
+          : PlacementRpcMapping.questionFromRow(question),
       result: result == null
           ? null
           : CompletedPlacement(
@@ -70,21 +70,10 @@ class SupabaseLearnerRepository extends ILearnerRepository {
               weakestSkillId: result['weakest_skill_id'] as String? ?? '',
               completedAt: DateTime.parse(result['completed_at'] as String),
               review: (result['answers'] as List)
-                  .map((answer) {
-                    final row = answer as Map<String, dynamic>;
-                    return PlacementReview(
-                      submission: QuestionAnswerSubmission(
-                        questionId: row['question_id'] as String,
-                        selectedIndex: row['selected_index'] as int,
-                        isCorrect: row['is_correct'] as bool,
-                        timeSpentSeconds: row['time_spent_seconds'] as int,
-                      ),
-                      question: updatedCourseText(row['question_text'] as String, courseId),
-                      selected: updatedCourseText(row['selected_option'] as String, courseId),
-                      correct: updatedCourseText(row['correct_option'] as String, courseId),
-                      explanation: updatedCourseText(row['explanation'] as String, courseId),
-                    );
-                  })
+                  .map((answer) => PlacementRpcMapping.reviewFromRow(
+                        Map<String, dynamic>.from(answer as Map),
+                        courseId,
+                      ))
                   .toList(growable: false),
             ),
       wasReset: data['reset'] == true,

@@ -192,7 +192,7 @@ class Question {
   final String? selfAssessmentNoticeRu;
   final Map<String, LocalizedFeedback> mistakeFeedbackByOption;
   final LessonMedia? media;
-  final QuestionDifficulty difficulty;
+  final QuestionDifficulty? difficulty;
   final String explanation;
   final String? explanationRu;
   final String? wrongFeedback;
@@ -231,7 +231,7 @@ class Question {
     this.selfAssessmentNoticeRu,
     this.mistakeFeedbackByOption = const {},
     this.media,
-    required this.difficulty,
+    this.difficulty,
     required this.explanation,
     this.explanationRu,
     this.wrongFeedback,

@@ -123,7 +123,10 @@ class SubmitPlacementTestUseCase {
       }
     }
 
-    final overallScore = SkillScoringEngine.computeOverallScore(computedScores);
+    final overallScore = SkillScoringEngine.computeOverallAccuracy(
+      verifiedSubmissions.where((submission) => submission.isCorrect).length,
+      verifiedSubmissions.length,
+    );
     final isCefrLanguageCourse =
         courseId == 'course_eng_01' || courseId == 'course_turkish_01';
     List<String> completedNodeIds = const [];
@@ -134,15 +137,20 @@ class SubmitPlacementTestUseCase {
         completedNodeIds = const [];
       }
     }
-    final cefrLevel = courseId == 'course_eng_01'
+    final cefrQuestions = questions
+        .where((question) => (question.cefrLevel ?? '').trim().isNotEmpty)
+        .toList(growable: false);
+    final cefrLevel = cefrQuestions.isEmpty
+        ? null
+        : courseId == 'course_eng_01'
         ? SkillScoringEngine.computeEnglishPlacementCefr(
-            questions,
+            cefrQuestions,
             verifiedSubmissions,
             completedNodeIds: completedNodeIds,
           )
         : courseId == 'course_turkish_01'
         ? SkillScoringEngine.computeTurkishPlacementCefr(
-            questions,
+            cefrQuestions,
             verifiedSubmissions,
             completedNodeIds: completedNodeIds,
           )
@@ -169,10 +177,6 @@ class SubmitPlacementTestUseCase {
 
     // The production placement RPC already awards XP and activity atomically.
     if (learnerRepository.supportsServerPlacementPersistence) {
-      final persistedProfile = await learnerRepository.getProfile();
-      if (!isCefrLanguageCourse) {
-        computedScores = persistedProfile.scoresByCourse[courseId] ?? {};
-      }
       weakestSkillId = '';
       minScore = 101;
       for (final score in computedScores.values) {
@@ -221,6 +225,9 @@ class SubmitPlacementTestUseCase {
               correct: question.options[question.correctIndex],
               explanation: question.explanation,
               explanationRu: question.explanationRu,
+              skillId: question.skillId.trim().isEmpty ? null : question.skillId,
+              cefrLevel: question.cefrLevel,
+              difficulty: question.difficulty,
             ),
       ],
     );

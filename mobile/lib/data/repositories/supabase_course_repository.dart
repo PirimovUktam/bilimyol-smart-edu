@@ -5,6 +5,7 @@ import '../../core/l10n/uzbek_alphabet.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/entities/question.dart';
 import '../../domain/entities/skill.dart';
+import '../../domain/placement/placement_rpc_mapping.dart';
 import '../../domain/repositories/i_course_repository.dart';
 import 'in_memory_course_repository.dart';
 
@@ -65,23 +66,6 @@ class SupabaseCourseRepository implements ICourseRepository {
     }
   }
 
-  static QuestionDifficulty _difficulty(Object? raw) {
-    switch (raw?.toString().trim().toLowerCase()) {
-      case 'easy':
-      case 'oson':
-        return QuestionDifficulty.easy;
-      case 'hard':
-      case 'qiyin':
-        return QuestionDifficulty.hard;
-      case 'medium':
-      case 'örta':
-      case 'o‘rta':
-      case "o'rta":
-      default:
-        return QuestionDifficulty.medium;
-    }
-  }
-
   static Course _course(Map<String, dynamic> row, List<String> lessons) {
     final starter = row['starter_lesson_id'] as String?;
     final courseId = row['id'] as String;
@@ -124,25 +108,7 @@ class SupabaseCourseRepository implements ICourseRepository {
   }
 
   static Question questionFromRow(Map<String, dynamic> row) {
-    final courseId = row['course_id'] as String;
-    return Question(
-      id: row['id'] as String,
-      courseId: courseId,
-      skillId: row['skill_id'] as String,
-      text: updatedCourseText(row['text'] as String? ?? '', courseId),
-      contextSnippet: row['context_snippet'] as String?,
-      options: _strings(row['options'])
-          .map((text) => updatedCourseText(text, courseId))
-          .toList(growable: false),
-      // learner_questions deliberately has no answer-key column. A negative
-      // sentinel prevents accidental local scoring; the server RPC owns it.
-      correctIndex: -1,
-      difficulty: _difficulty(row['difficulty']),
-      explanation: '',
-      formulaLatex: row['formula_latex'] as String?,
-      audioSimText: row['audio_sim_text'] as String?,
-      audioSimSpeaker: row['audio_sim_speaker'] as String?,
-    );
+    return PlacementRpcMapping.questionFromRow(row);
   }
 
   @override
@@ -215,7 +181,7 @@ class SupabaseCourseRepository implements ICourseRepository {
         .from('learner_questions')
         .select(
           'id, course_id, skill_id, text, context_snippet, options, '
-          'difficulty, formula_latex, audio_sim_text, audio_sim_speaker',
+          'difficulty, cefr_level, formula_latex, audio_sim_text, audio_sim_speaker',
         )
         .eq('course_id', courseId)
         .eq('is_placement', true)

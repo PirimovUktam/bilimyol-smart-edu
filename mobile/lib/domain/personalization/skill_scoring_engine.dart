@@ -54,6 +54,13 @@ class SkillScoringEngine {
     return clampScore(ratio);
   }
 
+  /// Placement accuracy across every submitted answer.
+  /// Matches save_placement_attempt: ROUND(correct / total * 100).
+  static int computeOverallAccuracy(int correctCount, int totalCount) {
+    if (totalCount <= 0) return 0;
+    return clampScore((correctCount / totalCount) * 100);
+  }
+
   /// Calibrates skill mastery from lesson attempts while respecting starter
   /// difficulty bounds and preserving prior diagnostic/demo evidence.
   static int computeCalibratedSkillScore({
@@ -119,7 +126,7 @@ class SkillScoringEngine {
     for (final sub in submissions) {
       if (!seenQuestionIds.add(sub.questionId)) continue;
       final q = questionsById[sub.questionId];
-      if (q == null) continue;
+      if (q == null || q.skillId.trim().isEmpty) continue;
       final stats = skillStats.putIfAbsent(q.skillId, () => _SkillStats());
       stats.total += 1;
       if (sub.isCorrect) {
@@ -170,6 +177,7 @@ class SkillScoringEngine {
       _ => switch (q.difficulty) {
         QuestionDifficulty.hard => 3,
         QuestionDifficulty.medium => 2,
+        null => 1,
         QuestionDifficulty.easy => 1,
       },
     };
@@ -321,6 +329,7 @@ class SkillScoringEngine {
         _ => switch (q.difficulty) {
           QuestionDifficulty.hard => 'B2',
           QuestionDifficulty.medium => 'B1',
+          null => 'A1',
           QuestionDifficulty.easy => 'A1',
         },
       };
