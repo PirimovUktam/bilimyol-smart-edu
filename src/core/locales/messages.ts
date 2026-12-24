@@ -769,6 +769,7 @@ export const uz = {
     english: "Söz va iboralarni örganib, ularni gaplarda qöllaysiz.",
     it: "Kompyuter, hujjatlar, internet va raqamli xavfsizlikni amaliy maşqlar bilan örganasiz.",
     physics: "Fizik hodisalarni virtual laboratoriya va masalalar orqali çuqur özlaştirasiz.",
+    turkish: "Turk tili sözlari, tinglaş va gaplarni kurs tartibida örganasiz.",
     other: "Mavzularni kurs tartibida, birma-bir örganasiz.",
     examHint: "Oçiq nazorat darsi bölsa, reja uni oldinroq körsatadi.",
     practiceHint: "Natijalaringiz qiyin mavzuni körsatsa, unga oid maşqlar oldinga ötadi.",
