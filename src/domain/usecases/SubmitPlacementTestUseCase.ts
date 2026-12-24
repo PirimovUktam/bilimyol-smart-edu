@@ -74,7 +74,10 @@ export class SubmitPlacementTestUseCase {
 
     // Compute real scores strictly from actual submissions
     let computedScores = SkillScoringEngine.computePlacementScores(courseId, questions, verifiedSubmissions);
-    const overallScore = SkillScoringEngine.computeOverallScore(computedScores);
+    const overallScore = SkillScoringEngine.computeOverallAccuracy(
+      verifiedSubmissions.filter((submission) => submission.isCorrect).length,
+      verifiedSubmissions.length,
+    );
 
     // Find weakest skill dynamically
     const findWeakestSkillId = (scores: typeof computedScores): string =>

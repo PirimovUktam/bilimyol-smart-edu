@@ -64,6 +64,15 @@ export class SkillScoringEngine {
   }
 
   /**
+   * Placement accuracy across every submitted answer.
+   * Matches save_placement_attempt: ROUND(correct / total * 100).
+   */
+  public static computeOverallAccuracy(correctCount: number, totalCount: number): number {
+    if (totalCount <= 0) return 0;
+    return this.clampScore((correctCount / totalCount) * 100);
+  }
+
+  /**
    * Computes overall knowledge score as exact arithmetic mean of skill scores
    */
   public static computeOverallScore(skillScores: Record<SkillId, SkillScore> | SkillScore[]): number {

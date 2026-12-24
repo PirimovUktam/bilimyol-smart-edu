@@ -24,6 +24,15 @@ import { sanitizeQuestion, supabaseLessonRepository } from './SupabaseLessonRepo
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { supabase, isSupabaseConfigured } from '../../core/config/supabase';
 import { requireAuthenticatedUser } from '@/core/utils/authenticatedUser';
+import { parsePlacementDifficulty } from '@/domain/placement/placementDifficulty';
+
+const PLACEMENT_CEFR_LEVELS: readonly CefrLevelId[] = ['Pre-A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+
+function readPlacementCefr(value: unknown): CefrLevelId | undefined {
+  return typeof value === 'string' && (PLACEMENT_CEFR_LEVELS as readonly string[]).includes(value)
+    ? value as CefrLevelId
+    : undefined;
+}
 
 /**
  * Resolves which course a lesson belongs to: explicit caller context first,
@@ -432,12 +441,18 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
     const review = data.result?.answers.map((a: {
       question_id: string; selected_index: number; is_correct: boolean; time_spent_seconds: number;
       question_text: string; selected_option: string; correct_option: string; explanation: string;
+      cefr_level?: string | null; difficulty?: string | null; skill_id?: string | null;
     }) => ({
       questionId: a.question_id, selectedIndex: a.selected_index, isCorrect: a.is_correct,
       timeSpentSeconds: a.time_spent_seconds, questionText: updatedCourseText(a.question_text, courseId),
       selectedOption: updatedCourseText(a.selected_option, courseId),
       correctOption: updatedCourseText(a.correct_option, courseId),
       explanation: updatedCourseText(a.explanation, courseId),
+      ...(typeof a.skill_id === 'string' && a.skill_id.trim() ? { skillId: a.skill_id } : {}),
+      ...(readPlacementCefr(a.cefr_level) ? { cefrLevel: readPlacementCefr(a.cefr_level) } : {}),
+      ...(parsePlacementDifficulty(a.difficulty)
+        ? { difficulty: parsePlacementDifficulty(a.difficulty)! }
+        : {}),
     }));
     return {
       id: data.session_id, number: data.question_number, total: data.total_questions,
@@ -446,7 +461,11 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         id: q.id, courseId: q.course_id, skillId: q.skill_id, text: updatedCourseText(q.text, courseId),
         options: Array.isArray(q.options) ? q.options.map((text: string) => updatedCourseText(text, courseId)) : [], contextSnippet: q.context_snippet, formulaLatex: q.formula_latex,
         audioSimText: q.audio_sim_text, audioSimSpeaker: q.audio_sim_speaker,
-        difficulty: 'medium', explanation: '',
+        ...(parsePlacementDifficulty(q.difficulty)
+          ? { difficulty: parsePlacementDifficulty(q.difficulty)! }
+          : {}),
+        ...(readPlacementCefr(q.cefr_level) ? { cefrLevel: readPlacementCefr(q.cefr_level) } : {}),
+        explanation: '',
       } : null,
       result: data.result ? {
         assessmentId: data.result.attempt_id, courseId, weakestSkillId: data.result.weakest_skill_id ?? '',

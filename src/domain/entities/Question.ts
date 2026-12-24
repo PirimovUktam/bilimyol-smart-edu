@@ -72,7 +72,7 @@ export interface Question {
   selfAssessmentNoticeUz?: string;
   selfAssessmentNoticeRu?: string;
   mistakeFeedbackByOption?: Record<string, LocalizedFeedback>;
-  difficulty: DifficultyLevel;
+  difficulty?: DifficultyLevel;
   explanation: string;
   explanationRu?: string;
   wrongFeedback?: string;
