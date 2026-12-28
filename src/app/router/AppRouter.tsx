@@ -109,6 +109,9 @@ const LazyProfileView = lazy(() =>
 const LazyHelpView = lazy(() =>
   import('@/features/help/HelpView').then((m) => ({ default: m.HelpView }))
 );
+const LazyLegalPageView = lazy(() =>
+  import('@/features/legal/LegalPageView').then((m) => ({ default: m.LegalPageView }))
+);
 
 
 const RouteFallback = () => {
@@ -122,6 +125,7 @@ const views = [
   'pitch', 'demo', 'game', 'tour', 'course-selection', 'onboarding', 'placement', 'knowledge-map',
   'roadmap', 'lesson', 'dashboard', 'ai-tutor', 'progress', 'login', 'register',
   'forgot-password', 'reset-password', 'auth-callback', 'profile', 'admin', 'welcome', 'help',
+  'privacy', 'terms',
 ] as const;
 
 type AppView = typeof views[number];
@@ -141,13 +145,11 @@ const readRoute = (): {
     views.some((supported) => supported === candidate),
   ) ?? 'welcome';
 
-  // If Supabase OAuth falls back to the site root with ?code= or ?error=, handle via AuthCallbackView.
+  // If Supabase OAuth or email link falls back to the site root, route to the matching auth handler.
   if (view === 'welcome' && hasAuthCallbackParams(window.location)) {
     const hashParams = new URLSearchParams(hash.startsWith('#') ? hash.slice(1) : hash);
     const type = (params.get('type') ?? hashParams.get('type') ?? '').toLowerCase();
-    if (type !== 'recovery') {
-      view = 'auth-callback';
-    }
+    view = type === 'recovery' ? 'reset-password' : 'auth-callback';
   }
 
   const from = params.get('from');
@@ -159,7 +161,7 @@ const readRoute = (): {
   };
 };
 
-const standaloneViews = new Set<AppView>(['welcome', 'tour', 'login', 'register', 'forgot-password', 'reset-password', 'auth-callback', 'pitch', 'demo', 'game', 'help']);
+const standaloneViews = new Set<AppView>(['welcome', 'tour', 'login', 'register', 'forgot-password', 'reset-password', 'auth-callback', 'pitch', 'demo', 'game', 'help', 'privacy', 'terms']);
 const learningViews = new Set<AppView>(['lesson', 'placement', 'roadmap', 'knowledge-map', 'ai-tutor']);
 
 export { type AppView };
@@ -297,7 +299,7 @@ export function AppRouter() {
   }, [notification, waitingForNotification, isLoading, hasUsableAuth, isPasswordRecovery, readyLearner, pushAccount, navigate]);
 
   useEffect(() => {
-    if (isLoading || isShowcase || isTourView || view === 'game' || view === 'reset-password' || view === 'help') return;
+    if (isLoading || isShowcase || isTourView || view === 'game' || view === 'reset-password' || view === 'help' || view === 'privacy' || view === 'terms') return;
     if (isPasswordRecovery) navigate('reset-password', undefined, true);
     else if (!hasUsableAuth && (isWorkspace || (notification && view === 'welcome'))) navigate('login', undefined, true);
     else if (hasUsableAuth && !isWorkspace) {
@@ -399,7 +401,7 @@ export function AppRouter() {
       );
     }
     if (isWorkspace && learnerId && view !== 'admin' && view !== 'profile' && (!learnerProfile || readyLearner !== learnerId)) return <RouteFallback />;
-    if (!isWorkspace && !isShowcase && !isTourView && view !== 'game' && view !== 'reset-password' && view !== 'help' && hasUsableAuth) return <RouteFallback />;
+    if (!isWorkspace && !isShowcase && !isTourView && view !== 'game' && view !== 'reset-password' && view !== 'help' && view !== 'privacy' && view !== 'terms' && hasUsableAuth) return <RouteFallback />;
 
     switch (view) {
       case 'welcome':
@@ -443,7 +445,29 @@ export function AppRouter() {
       case 'forgot-password':
         return <LazyForgotPasswordView onNavigateLogin={login} />;
       case 'reset-password':
-        return <LazyResetPasswordView onNavigateLogin={login} />;
+        return <LazyResetPasswordView onNavigateLogin={login} onNavigateForgotPassword={() => navigate('forgot-password')} />;
+      case 'privacy':
+        return (
+          <LazyLegalPageView
+            kind="privacy"
+            isSignedIn={hasUsableAuth}
+            onBack={() => navigate(hasUsableAuth ? home : 'welcome')}
+            onNavigateLogin={() => navigate('login')}
+            onNavigateHelp={() => navigate('help')}
+            onNavigateOther={() => navigate('terms')}
+          />
+        );
+      case 'terms':
+        return (
+          <LazyLegalPageView
+            kind="terms"
+            isSignedIn={hasUsableAuth}
+            onBack={() => navigate(hasUsableAuth ? home : 'welcome')}
+            onNavigateLogin={() => navigate('login')}
+            onNavigateHelp={() => navigate('help')}
+            onNavigateOther={() => navigate('privacy')}
+          />
+        );
       case 'auth-callback':
         return <LazyAuthCallbackView onNavigateLogin={login} />;
       case 'profile':
@@ -566,6 +590,28 @@ export function AppRouter() {
             >
               {t('help.title')}
             </button>
+            <span aria-hidden="true">·</span>
+            <a
+              href="/privacy"
+              onClick={(event) => {
+                event.preventDefault();
+                navigate('privacy');
+              }}
+              className="inline-flex min-h-11 items-center px-1.5 font-bold text-brand-dark hover:underline dark:text-brand"
+            >
+              {t('auth.privacyPolicy')}
+            </a>
+            <span aria-hidden="true">·</span>
+            <a
+              href="/terms"
+              onClick={(event) => {
+                event.preventDefault();
+                navigate('terms');
+              }}
+              className="inline-flex min-h-11 items-center px-1.5 font-bold text-brand-dark hover:underline dark:text-brand"
+            >
+              {t('auth.termsOfService')}
+            </a>
           </footer>
         )}
       </div>
