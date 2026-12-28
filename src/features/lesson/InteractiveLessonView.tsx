@@ -1,4 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
+import { toContentLanguage } from '@/core/preferences/preferences';
 import React, { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import confetti from 'canvas-confetti';
@@ -125,7 +126,8 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   onBackToRoadmap,
   onStartLesson,
 }) => {
-  const { language, t } = useTranslation();
+  const { language: uiLanguage, t } = useTranslation();
+  const language = toContentLanguage(uiLanguage);
   const { activeCourse, activeCourseSkills } = useCourseStore();
   const { profile } = useLearnerStore();
   const { profile: account, isDemoMode } = useAuth();

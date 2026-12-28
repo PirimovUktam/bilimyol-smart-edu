@@ -123,6 +123,8 @@ export const uz = {
     openCourse: "{title} kursini oçiş",
     masteredTopics: "{count} ta mavzu",
     resendCountdown: "Qayta söraş: {seconds} soniya",
+    otpResendCountdown: "Qayta yuboriş: {seconds} soniya",
+    otpDigitAria: "Tasdiqlaş kodining {index}-raqami",
     activitySummary: "Oxirgi {days} kunda {minutes} daqiqa",
     minutes: "{count} daqiqa",
     days: "{count} kun",
@@ -155,6 +157,20 @@ export const uz = {
     passwordConnection: "Parolni yangilaş xizmatiga ulanib bölmadi.",
     profileMissing: "Profil topilmadi",
     profileSave: "Profil serverda saqlanmadi. Qayta urinib köring.",
+    invalidPhone: "Telefon raqamini töliq kiriting: +998 dan keyin 9 ta raqam.",
+    smsSendFailed: "SMS kodni yuborib bölmadi. Birozdan söng qayta urinib köring.",
+    smsRateLimit: "SMS sörovlari çegarasiga yetdingiz. Biroz kutib, qayta urinib köring.",
+    smsProviderUnavailable: "SMS xizmati hozirça faol emas. Google yoki email orqali kiring.",
+    phoneNotConfirmed: "Telefon raqamingiz hali tasdiqlanmagan. Yangi SMS kod sörang.",
+    phoneExists: "Bu telefon raqam bilan hisob allaqaçon mavjud.",
+    otpInvalid: "Tasdiqlaş kodi notöğri. 6 xonali kodni tekşirib qayta kiriting.",
+    otpExpired: "Tasdiqlaş kodi muddati tugagan. Yangi SMS kod yuboring.",
+    networkOffline: "Internet aloqasi uzilgan. Ulanişni tekşirib qayta urinib köring.",
+    oauthCancelled: "Google orqali kiriş bekor qilindi. Istagan payt qayta urinib körişingiz mumkin.",
+    oauthProviderUnavailable: "Google orqali kiriş hozirça ulanmagan. Telefon yoki email orqali kiring.",
+    oauthInvalidRedirect: "Google yönaltiriş manzili sozlamasida xatolik bor. Qayta urinib köring.",
+    oauthFailed: "Google orqali kirib bölmadi. Qayta urinib köring.",
+    captchaFailed: "Xavfsizlik tekşiruvi tasdiqlanmadi. Qayta urinib köring.",
   },
   shell: {
     logoDescription: "AI yordamida şaxsiylaştirilgan ta’lim",
@@ -316,6 +332,11 @@ export const uz = {
     usernameChecking: "Tekşirilmoqda…",
     usernameAvailable: "Bu username böş.",
     save: "Profilni saqlaş",
+    phone: "Telefon raqami",
+    connectedMethods: "Ulangan kiriş usullari",
+    providerPhone: "Telefon (SMS)",
+    providerGoogle: "Google",
+    providerEmail: "Email",
     security: "Xavfsizlik",
     demoSecurity: "Parol va qurilmalar sozlamalari şaxsiy hisobda mavjud.",
     password: "Parolni yangilaş",
@@ -996,6 +1017,38 @@ export const uz = {
     about: 'BilimYöl haqida', aiEducation: 'AI yordamida ta’lim', sloganStart: 'Darslik emas —', sloganEnd: 'şaxsiy ta’lim yöli.',
     introduction: 'Noldan boşlang yoki bilimingizga mos mavzuni tanlang. Qisqa darslar bilan öz sur’atingizda örganing.',
     levelPath: 'Darajangizga mos ta’lim yöli', exercises: 'Interaktiv dars va maşqlar', explanations: 'Yölçi AI bilan bosqiçli tuşuntiriş',
+    startLearning: 'Bilim olişni boşlang!',
+    signInOrCreate: 'Hisobingizga kiring yoki yangi hisob yarating',
+    phoneLabel: 'Telefon raqami',
+    phonePlaceholder: '90 123 45 67',
+    phoneHint: '+998 dan keyin 9 ta raqam kiriting. Yangi hisob avtomatik yaratiladi.',
+    sendSmsCode: 'SMS kod yuboriş',
+    sendingSms: 'SMS yuborilmoqda…',
+    smsSentStatus: 'SMS kod yuborildi',
+    verifyPhoneTitle: 'Telefon raqamingizni tasdiqlang',
+    verifyPhoneDescription: '6 xonali SMS kod şu raqamga yuborildi:',
+    otpCodeLabel: '6 xonali tasdiqlaş kodi',
+    otpVerifyAction: 'Tasdiqlaş va kiriş',
+    otpVerifying: 'Kod tekşirilmoqda…',
+    otpResend: 'SMS kodni qayta yuboriş',
+    changePhone: 'Telefon raqamini özgartiriş',
+    continueWithGoogle: 'Google orqali davom etiş',
+    googleRedirecting: 'Google sahifasiga ötilmoqda…',
+    useEmailLogin: 'Email va parol orqali kiriş',
+    usePhoneLogin: 'Telefon raqami orqali kiriş',
+    emailLoginSubtitle: 'Mavjud email va parolingiz bilan hisobingizga kiring.',
+    restoringSession: 'Sessiya tiklanmoqda…',
+    preparingProfile: 'Profil tayyorlanmoqda…',
+    callbackTitle: 'Hisob tekşirilmoqda',
+    callbackRetry: 'Qayta uriniş',
+    termsNoticePrefix: 'Davom etiş orqali siz',
+    termsOfService: 'Foydalaniş şartlari',
+    termsAnd: 'va',
+    privacyPolicy: 'Maxfiylik siyosati',
+    termsNoticeSuffix: 'bilan tanişganingizni tasdiqlaysiz.',
+    termsSummary: 'BilimYöl ta’lim platformasi öquvçilar uçun xavfsiz şaxsiy hisob taqdim etadi. Hisob ma’lumotlaringizni uçinçi şaxslarga bermang va faqat öz hisobingizdan foydalaning.',
+    privacySummary: 'Telefon raqami va Google profili faqat xavfsiz autentifikatsiya hamda öquv natijalaringizni saqlaş uçun işlatiladi. Telefon raqamingiz reklama, analitika yoki oçiq loglarga yozilmaydi.',
+    continuePhoneOrGoogle: 'Telefon yoki Google orqali tezkor kiriş',
   },
   tour: {
     eyebrow: "BilimYöl bilan tanişing",
@@ -1046,18 +1099,36 @@ export const uz = {
 } as const;
 
 export type Translated<T> = { [K in keyof T]: T[K] extends string ? string : Translated<T[K]> };
+export type PartialTranslated<T> = { [K in keyof T]?: T[K] extends string ? string : PartialTranslated<T[K]> };
 export type MessageKey = { [N in keyof typeof uz]: `${N}.${keyof typeof uz[N] & string}` }[keyof typeof uz];
 let russian: Translated<typeof uz> | undefined;
-let loading: Promise<void> | undefined;
+let english: PartialTranslated<typeof uz> | undefined;
+let loadingRu: Promise<void> | undefined;
+let loadingEn: Promise<void> | undefined;
 
 export function loadRussian(): Promise<void> {
-  return loading ??= import('./messages.ru').then(({ ru }) => { russian = ru; }).catch((error: unknown) => {
-    loading = undefined;
+  return loadingRu ??= import('./messages.ru').then(({ ru }) => { russian = ru; }).catch((error: unknown) => {
+    loadingRu = undefined;
     throw error;
   });
 }
 
-export function message(language: 'uz' | 'ru', key: MessageKey): string {
+export function loadEnglish(): Promise<void> {
+  return loadingEn ??= import('./messages.en').then(({ en }) => { english = en; }).catch((error: unknown) => {
+    loadingEn = undefined;
+    throw error;
+  });
+}
+
+export function message(language: 'uz' | 'ru' | 'en', key: MessageKey): string {
   const [namespace, name] = key.split('.') as [keyof typeof uz, string];
-  return (language === 'ru' ? russian ?? uz : uz)[namespace][name as never];
+  if (language === 'ru') {
+    return (russian ?? uz)[namespace][name as never];
+  }
+  if (language === 'en') {
+    const enNs = english?.[namespace] as Record<string, string | undefined> | undefined;
+    const translated = enNs?.[name];
+    if (typeof translated === 'string' && translated.length > 0) return translated;
+  }
+  return uz[namespace][name as never];
 }

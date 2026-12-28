@@ -9,7 +9,10 @@ import { useLessonStore } from '@/app/store/useLessonStore';
 import { usePlacementStore } from '@/app/store/usePlacementStore';
 import { isDemoRuntimeActive, setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { clearTutorHistory } from '@/core/runtime/tutorHistory';
-import { authError } from '@/core/utils/authErrors';
+import { authError, extractRetryAfterSeconds } from '@/core/utils/authErrors';
+import { extractSafeProfileMetadata } from '@/core/utils/accountLinking';
+import { getSafeOAuthCallbackUrl, isSafeProviderRedirectUrl } from '@/core/utils/oauthRedirect';
+import { canonicalizeAuthPhone, normalizeOtpCode, normalizeUzPhoneToE164, OTP_DIGIT_COUNT } from '@/core/utils/uzPhone';
 import { getJwtSessionId, touchDeviceSession } from '@/core/services/deviceSessions';
 import { disableWebPush } from '@/core/services/webPush';
 
@@ -27,6 +30,7 @@ export interface UserProfile {
   lastName: string;
   username: string | null;
   email: string;
+  phone?: string | null;
   avatarUrl?: string;
   role?: AppRole;
   accountStatus?: 'active' | 'suspended';
@@ -43,6 +47,9 @@ interface AuthContextType {
   clearSuspendedMessage: () => void;
   signIn: (email: string, password: string) => Promise<{ error: Error | null; profile?: UserProfile | null }>;
   signUp: (email: string, password: string, firstName: string, lastName: string) => Promise<{ error: Error | null; requiresEmailConfirmation?: boolean }>;
+  sendPhoneOtp: (phone: string) => Promise<{ error: Error | null; phone?: string; retryAfterSeconds?: number }>;
+  verifyPhoneOtp: (phone: string, code: string) => Promise<{ error: Error | null; profile?: UserProfile | null }>;
+  signInWithGoogle: () => Promise<{ error: Error | null }>;
   signOut: (scope?: 'local' | 'global') => Promise<void>;
   resetPassword: (email: string) => Promise<{ error: Error | null }>;
   resendConfirmation: (email: string) => Promise<{ error: Error | null }>;
@@ -98,12 +105,36 @@ function storeDemoProfile(profile: UserProfile | null) {
 }
 
 interface ProfileFetchOptions {
+  phone?: string | null;
+  userMetadata?: Pick<User, 'user_metadata'> | null;
   provisionIfMissing?: {
     firstName: string;
     lastName: string;
   };
   throwOnError?: boolean;
   throwOnSuspended?: boolean;
+}
+
+const DEFAULT_PLACEHOLDER_NAMES = new Set(['foydalanuvchi', 'foydalanuvçi', '']);
+
+function getEventIdentifier(sessionUser: User | null | undefined): string | undefined {
+  if (!sessionUser) return undefined;
+  const email = sessionUser.email?.toLowerCase().trim();
+  if (email) return email;
+  const phone = canonicalizeAuthPhone(sessionUser.phone);
+  return phone ?? undefined;
+}
+
+function isOAuthOrPhoneUser(sessionUser: User | null | undefined): boolean {
+  if (!sessionUser) return false;
+  if (sessionUser.phone) return true;
+  const provider = typeof sessionUser.app_metadata?.provider === 'string'
+    ? sessionUser.app_metadata.provider.toLowerCase()
+    : '';
+  if (provider === 'google' || provider === 'phone') return true;
+  return Array.isArray(sessionUser.identities) && sessionUser.identities.some(
+    (identity) => identity?.provider === 'google' || identity?.provider === 'phone',
+  );
 }
 
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
@@ -120,11 +151,12 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const authRevision = useRef(0);
   const authAction = useRef(0);
   const activeUserId = useRef<string | null>(null);
-  const pendingAuth = useRef<{ request: number; email: string; userId?: string } | null>(null);
+  const pendingAuth = useRef<{ request: number; identifier: string; userId?: string } | null>(null);
   // Entries live only until their action settles, including canceled SDK calls.
   const authOperations = useRef(new Map<number, string>());
   const signingOut = useRef<number | null>(null);
   const recoveryUserId = useRef<string | null>(null);
+  const otpRequestInFlight = useRef(false);
 
   const clearSuspendedMessage = useCallback(() => {
     setSuspendedMessage(null);
@@ -168,14 +200,17 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     setIsLoading(false);
   }, [clearSessionStores, invalidatePendingAuth, setRecoveryUser]);
 
-  const beginAuthAction = (email: string) => {
+  const beginAuthAction = (identifier: string) => {
     const request = ++authAction.current;
     authRevision.current++;
     profileRequest.current++;
     setDemoRuntimeActive(false);
     storeDemoProfile(null);
-    pendingAuth.current = { request, email: email.toLowerCase().trim() };
-    authOperations.current.set(request, pendingAuth.current.email);
+    const normalizedId = identifier.startsWith('+')
+      ? (canonicalizeAuthPhone(identifier) ?? identifier.trim())
+      : identifier.toLowerCase().trim();
+    pendingAuth.current = { request, identifier: normalizedId };
+    authOperations.current.set(request, pendingAuth.current.identifier);
     // A previous account's data must not render while another login is pending.
     if (activeUserId.current || profile) clearSessionStores();
     activeUserId.current = null;
@@ -215,24 +250,32 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       }
 
       if (!data && options.provisionIfMissing) {
+        const safeMeta = extractSafeProfileMetadata(options.userMetadata);
         const firstName = options.provisionIfMissing.firstName.trim()
+          || safeMeta.firstName
           || (email ? email.split('@')[0] : 'Foydalanuvçi');
-        const lastName = options.provisionIfMissing.lastName.trim();
+        const lastName = options.provisionIfMissing.lastName.trim() || safeMeta.lastName;
         const displayName = lastName ? `${firstName} ${lastName}` : firstName;
 
         // The trigger is authoritative for role. This fallback deliberately
         // inserts only self-owned, non-privileged profile columns.
+        const insertPayload: Record<string, string> = {
+          id: userId,
+          first_name: firstName,
+          last_name: lastName,
+          display_name: displayName,
+          email: email || '',
+        };
+        if (safeMeta.avatarUrl) {
+          insertPayload.avatar_url = safeMeta.avatarUrl;
+        }
+
         const { error: provisionError } = await supabase
           .from('profiles')
-          .insert({
-            id: userId,
-            first_name: firstName,
-            last_name: lastName,
-            display_name: displayName,
-            email: email || '',
-          });
+          .insert(insertPayload);
 
-        if (provisionError) {
+        // Idempotent recovery: if the DB trigger inserted concurrently (23505), re-read the row.
+        if (provisionError && provisionError.code !== '23505') {
           throw new LocalizedError('errors.profileCreate');
         }
 
@@ -271,14 +314,52 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       if (data && data.id === userId && (APP_ROLES as readonly string[]).includes(data.role)) {
         // Authoritative role from public.profiles
         const userRole = data.role as NonNullable<UserProfile['role']>;
-        const resolvedFirst = data.first_name || (email ? email.split('@')[0] : 'Foydalanuvçi');
+        let resolvedFirst = data.first_name || (email ? email.split('@')[0] : 'Foydalanuvçi');
+        let resolvedLast = data.last_name || '';
+        let resolvedAvatar = data.avatar_url || '';
+
+        // Best-effort first-login hydration for OAuth users whose DB trigger wrote a placeholder name.
+        // Never sends privileged columns (role, account_status, email).
+        if (options.userMetadata) {
+          const safeMeta = extractSafeProfileMetadata(options.userMetadata);
+          const hasPlaceholderName = DEFAULT_PLACEHOLDER_NAMES.has((data.first_name ?? '').trim().toLowerCase());
+          const patch: Record<string, string> = {};
+          if (hasPlaceholderName && safeMeta.firstName) {
+            patch.first_name = safeMeta.firstName;
+            if (!resolvedLast && safeMeta.lastName) patch.last_name = safeMeta.lastName;
+            patch.display_name = [safeMeta.firstName, patch.last_name ?? resolvedLast].filter(Boolean).join(' ');
+          }
+          if (!resolvedAvatar && safeMeta.avatarUrl) {
+            patch.avatar_url = safeMeta.avatarUrl;
+          }
+          if (Object.keys(patch).length > 0) {
+            try {
+              const table = supabase.from('profiles') as unknown as {
+                update?: (values: Record<string, string>) => { eq: (col: string, val: string) => PromiseLike<{ error: unknown }> };
+              };
+              if (typeof table.update === 'function') {
+                const { error: hydrateError } = await table.update({ ...patch, updated_at: new Date().toISOString() }).eq('id', userId);
+                if (!hydrateError && isCurrent()) {
+                  if (patch.first_name) resolvedFirst = patch.first_name;
+                  if (patch.last_name) resolvedLast = patch.last_name;
+                  if (patch.avatar_url) resolvedAvatar = patch.avatar_url;
+                }
+              }
+            } catch {
+              // Authoritative DB profile remains valid even if metadata hydration is skipped.
+            }
+          }
+        }
+
+        const resolvedPhone = canonicalizeAuthPhone(options.phone);
         const userProfile: UserProfile = {
           id: data.id,
           firstName: resolvedFirst,
-          lastName: data.last_name || '',
+          lastName: resolvedLast,
           username: data.username ?? null,
           email: data.email || email,
-          avatarUrl: data.avatar_url || '',
+          ...(resolvedPhone ? { phone: resolvedPhone } : {}),
+          avatarUrl: resolvedAvatar,
           role: userRole,
           ...(data.account_status === 'active' ? { accountStatus: 'active' as const } : {}),
         };
@@ -323,7 +404,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     const { data: userData } = await supabase.auth.getUser();
     if (revision !== authRevision.current || userId !== activeUserId.current) return null;
     if (userData.user?.id === userId) {
-      return await fetchProfile(userData.user.id, userData.user.email ?? '');
+      return await fetchProfile(userData.user.id, userData.user.email ?? '', {
+        phone: userData.user.phone,
+      });
     }
     return null;
   }, [fetchProfile, isDemoMode, profile]);
@@ -361,7 +444,15 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
             startupHandledUserId = data.session.user.id;
             storeDemoProfile(null);
             setDemoRuntimeActive(false);
-            await fetchProfile(data.session.user.id, data.session.user.email ?? '');
+            const sessionUser = data.session.user;
+            const safeMeta = extractSafeProfileMetadata(sessionUser);
+            await fetchProfile(sessionUser.id, sessionUser.email ?? '', {
+              phone: sessionUser.phone,
+              userMetadata: sessionUser,
+              ...(isOAuthOrPhoneUser(sessionUser)
+                ? { provisionIfMissing: { firstName: safeMeta.firstName, lastName: safeMeta.lastName } }
+                : {}),
+            });
           } else {
             clearSessionStores();
             restoreDemo();
@@ -387,11 +478,11 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         }
         if (!newSession?.user && isDemoRuntimeActive()) return;
         if (signingOut.current !== null && newSession?.user) return;
-        const eventEmail = newSession?.user.email?.toLowerCase();
+        const eventIdentifier = getEventIdentifier(newSession?.user);
         const pending = pendingAuth.current;
-        const isOwnAuthEvent = Boolean(pending && pending.email === eventEmail);
-        if (eventEmail && !isOwnAuthEvent && [...authOperations.current].some(
-          ([request, email]) => request !== authAction.current && email === eventEmail
+        const isOwnAuthEvent = Boolean(pending && eventIdentifier && pending.identifier === eventIdentifier);
+        if (eventIdentifier && !isOwnAuthEvent && [...authOperations.current].some(
+          ([request, identifier]) => request !== authAction.current && identifier === eventIdentifier
         )) return;
         authRevision.current++;
         if (event === 'SIGNED_OUT' || !newSession?.user) {
@@ -432,7 +523,15 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         // Keep this callback synchronous; DB reads can need the auth session lock.
         queueMicrotask(() => {
           if (mounted && revision === authRevision.current && activeUserId.current === newSession.user.id) {
-            void fetchProfile(newSession.user.id, newSession.user.email ?? '');
+            const sessionUser = newSession.user;
+            const safeMeta = extractSafeProfileMetadata(sessionUser);
+            void fetchProfile(sessionUser.id, sessionUser.email ?? '', {
+              phone: sessionUser.phone,
+              userMetadata: sessionUser,
+              ...(isOAuthOrPhoneUser(sessionUser)
+                ? { provisionIfMissing: { firstName: safeMeta.firstName, lastName: safeMeta.lastName } }
+                : {}),
+            });
           }
         });
       });
@@ -593,6 +692,129 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     }
   };
 
+  const sendPhoneOtp = async (
+    phoneInput: string,
+  ): Promise<{ error: Error | null; phone?: string; retryAfterSeconds?: number }> => {
+    if (signingOut.current !== null) return { error: staleActionError() };
+    const normalizedPhone = normalizeUzPhoneToE164(phoneInput);
+    if (!normalizedPhone) return { error: new LocalizedError('errors.invalidPhone', 'invalid_phone') };
+    if (!isSupabaseConfigured) return { error: new LocalizedError('errors.unavailable') };
+    if (otpRequestInFlight.current) {
+      return { error: new LocalizedError('errors.rateLimit', 'duplicate_request') };
+    }
+
+    otpRequestInFlight.current = true;
+    try {
+      const { error } = await supabase.auth.signInWithOtp({
+        phone: normalizedPhone,
+        options: {
+          shouldCreateUser: true,
+        },
+      });
+      if (error) {
+        return {
+          error: authError(error, 'errors.smsSendFailed'),
+          retryAfterSeconds: extractRetryAfterSeconds(error),
+        };
+      }
+      return { error: null, phone: normalizedPhone };
+    } catch (err) {
+      return { error: authError(err, 'errors.smsSendFailed') };
+    } finally {
+      otpRequestInFlight.current = false;
+    }
+  };
+
+  const verifyPhoneOtp = async (
+    phoneInput: string,
+    codeInput: string,
+  ): Promise<{ error: Error | null; profile?: UserProfile | null }> => {
+    if (signingOut.current !== null) return { error: staleActionError() };
+    const normalizedPhone = normalizeUzPhoneToE164(phoneInput);
+    if (!normalizedPhone) return { error: new LocalizedError('errors.invalidPhone', 'invalid_phone') };
+    const token = normalizeOtpCode(codeInput);
+    if (token.length !== OTP_DIGIT_COUNT) {
+      return { error: new LocalizedError('errors.otpInvalid', 'otp_invalid') };
+    }
+    if (!isSupabaseConfigured) return { error: new LocalizedError('errors.unavailable') };
+
+    const request = beginAuthAction(normalizedPhone);
+    try {
+      const { data: authData, error } = await supabase.auth.verifyOtp({
+        phone: normalizedPhone,
+        token,
+        type: 'sms',
+      });
+      if (request !== authAction.current) return { error: staleActionError() };
+      if (error || !authData.user || !authData.session) {
+        return { error: authError(error, 'errors.otpInvalid') };
+      }
+      if (pendingAuth.current?.userId && pendingAuth.current.userId !== authData.user.id) {
+        return { error: staleActionError() };
+      }
+      activeUserId.current = authData.user.id;
+      setUser(authData.user);
+      setSession(authData.session);
+      const safeMeta = extractSafeProfileMetadata(authData.user);
+      const resolved = await fetchProfile(
+        authData.user.id,
+        authData.user.email ?? '',
+        {
+          phone: canonicalizeAuthPhone(authData.user.phone) ?? normalizedPhone,
+          userMetadata: authData.user,
+          provisionIfMissing: { firstName: safeMeta.firstName, lastName: safeMeta.lastName },
+          throwOnSuspended: true,
+          throwOnError: true,
+        },
+      );
+      if (request !== authAction.current) return { error: staleActionError() };
+      return resolved
+        ? { error: null, profile: resolved }
+        : { error: new LocalizedError('errors.profileLoad') };
+    } catch (err) {
+      if (err instanceof AccountSuspendedError) {
+        return { error: err };
+      }
+      return { error: request !== authAction.current ? staleActionError() : authError(err, 'errors.otpInvalid') };
+    } finally {
+      authOperations.current.delete(request);
+      if (request === authAction.current) {
+        pendingAuth.current = null;
+        setIsLoading(false);
+      }
+    }
+  };
+
+  const signInWithGoogle = async (): Promise<{ error: Error | null }> => {
+    if (signingOut.current !== null) return { error: staleActionError() };
+    if (!isSupabaseConfigured) return { error: new LocalizedError('errors.unavailable') };
+
+    const redirectTo = getSafeOAuthCallbackUrl();
+    if (!redirectTo) {
+      return { error: new LocalizedError('errors.oauthInvalidRedirect', 'invalid_redirect') };
+    }
+
+    try {
+      const { data, error } = await supabase.auth.signInWithOAuth({
+        provider: 'google',
+        options: {
+          redirectTo,
+          scopes: 'openid email profile',
+          queryParams: {
+            prompt: 'select_account',
+          },
+        },
+      });
+      if (error) return { error: authError(error, 'errors.oauthFailed') };
+      if (data?.url && !isSafeProviderRedirectUrl(data.url)) {
+        return { error: new LocalizedError('errors.oauthInvalidRedirect', 'invalid_redirect') };
+      }
+      return { error: null };
+    } catch (err) {
+      return { error: authError(err, 'errors.oauthFailed') };
+    }
+  };
+
   const signOut = async (scope: 'local' | 'global' = 'local') => {
     if (!isSupabaseConfigured || isDemoMode) {
       clearAuthState();
@@ -747,6 +969,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         clearSuspendedMessage,
         signIn,
         signUp,
+        sendPhoneOtp,
+        verifyPhoneOtp,
+        signInWithGoogle,
         signOut,
         resetPassword,
         resendConfirmation,

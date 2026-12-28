@@ -21,7 +21,7 @@ if (fonts) {
 
 async function mount() {
   const { language, setLanguage } = usePreferences.getState()
-  if (language === 'ru') {
+  if (language === 'ru' || language === 'en') {
     try { await setLanguage(language, false) }
     catch { await setLanguage('uz', false) }
   }

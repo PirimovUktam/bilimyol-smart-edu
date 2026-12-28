@@ -3,6 +3,7 @@ import { ArrowRight, CalendarClock, CheckCircle2, ClipboardList, Users } from 'l
 import { isSupabaseConfigured, supabase } from '@/core/config/supabase';
 import { useAuth } from '@/core/context/AuthContext';
 import { useTranslation } from '@/core/locales/useTranslation';
+import { toContentLanguage } from '@/core/preferences/preferences';
 import { Button } from '@/presentation/components/Button';
 
 export interface StudentGroupAssignment {
@@ -225,7 +226,7 @@ export function StudentGroupAssignments({
     <StudentGroupAssignmentsCard
       assignments={assignments}
       completedLessonIds={completedLessonIds}
-      language={language}
+      language={toContentLanguage(language)}
       onOpenAssignment={onOpenAssignment}
     />
   );

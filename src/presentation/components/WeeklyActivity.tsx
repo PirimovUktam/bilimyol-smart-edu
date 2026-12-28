@@ -1,13 +1,14 @@
 import { useTranslation } from '@/core/locales/useTranslation';
 import type { DailyActivitySummary } from '@/domain/repositories/ILearnerRepository';
 
-const WEEKDAY_LABELS: Record<'uz' | 'ru', readonly string[]> = {
+const WEEKDAY_LABELS: Record<'uz' | 'ru' | 'en', readonly string[]> = {
   // Date#getUTCDay(): 0=Sun, 1=Mon, 2=Tue, 3=Wed, 4=Thu, 5=Fri, 6=Sat
   uz: ['Yak', 'Du', 'Se', 'Çor', 'Pay', 'Jum', 'Şan'],
   ru: ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'],
+  en: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
 };
 
-function formatLocalizedWeekday(isoDate: string, language: 'uz' | 'ru'): string {
+function formatLocalizedWeekday(isoDate: string, language: 'uz' | 'ru' | 'en'): string {
   const dayIndex = new Date(isoDate + 'T00:00:00Z').getUTCDay();
   const table = WEEKDAY_LABELS[language] ?? WEEKDAY_LABELS.uz;
   return Number.isInteger(dayIndex) && dayIndex >= 0 && dayIndex <= 6

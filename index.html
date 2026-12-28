@@ -2,7 +2,7 @@
 <html lang="uz" data-theme="light" class="h-full antialiased">
   <head>
     <meta charset="UTF-8" />
-    <script>(()=>{let t='light',l='uz';try{if(localStorage.getItem('bilimyol.theme')==='dark')t='dark';if(localStorage.getItem('bilimyol.language')==='ru')l='ru'}catch{}document.documentElement.dataset.theme=t;document.documentElement.classList.toggle('dark',t==='dark');document.documentElement.lang=l;document.documentElement.style.colorScheme=t})();</script>
+    <script>(()=>{let t='light',l='uz';try{if(localStorage.getItem('bilimyol.theme')==='dark')t='dark';const s=localStorage.getItem('bilimyol.language');if(s==='ru'||s==='en')l=s}catch{}document.documentElement.dataset.theme=t;document.documentElement.classList.toggle('dark',t==='dark');document.documentElement.lang=l;document.documentElement.style.colorScheme=t})();</script>
     <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/images/bilimyol-icon-192.png" />

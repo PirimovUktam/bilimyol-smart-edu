@@ -1,14 +1,17 @@
 import { useCallback, useEffect, useLayoutEffect, useState } from 'react';
 import { Moon, Sun } from 'lucide-react';
 import { useTranslation } from '@/core/locales/useTranslation';
-import { preferenceKeys, syncPreferenceDocument, usePreferences } from '@/core/preferences/preferences';
+import { preferenceKeys, syncPreferenceDocument, usePreferences, type Language } from '@/core/preferences/preferences';
+
+const isSupportedLanguage = (value: string | null): value is Language =>
+  value === 'uz' || value === 'ru' || value === 'en';
 
 export function PreferencesBar() {
   const { theme, language, setTheme, setLanguage } = usePreferences();
   const { t } = useTranslation();
   const [changingLanguage, setChangingLanguage] = useState(false);
   const [languageFailed, setLanguageFailed] = useState(false);
-  const changeLanguage = useCallback(async (next: 'uz' | 'ru', persist = true) => {
+  const changeLanguage = useCallback(async (next: Language, persist = true) => {
     setChangingLanguage(true);
     setLanguageFailed(false);
     try { await setLanguage(next, persist); }
@@ -21,7 +24,7 @@ export function PreferencesBar() {
       if (event.key === preferenceKeys.theme && (event.newValue === 'light' || event.newValue === 'dark')) {
         usePreferences.setState({ theme: event.newValue });
       }
-      if (event.key === preferenceKeys.language && (event.newValue === 'uz' || event.newValue === 'ru')) {
+      if (event.key === preferenceKeys.language && isSupportedLanguage(event.newValue)) {
         void changeLanguage(event.newValue, false);
       }
     };
@@ -36,9 +39,13 @@ export function PreferencesBar() {
     </button>
     <label className="sr-only" htmlFor="interface-language">{t('common.language')}</label>
     <select id="interface-language" className="preference-control" value={language} disabled={changingLanguage}
-      onChange={(event) => void changeLanguage(event.target.value === 'ru' ? 'ru' : 'uz')}>
+      onChange={(event) => {
+        const value = event.target.value;
+        void changeLanguage(isSupportedLanguage(value) ? value : 'uz');
+      }}>
       <option value="uz">UZ · Özbekça</option>
       <option value="ru">RU · Русский</option>
+      <option value="en">EN · English</option>
     </select>
     {languageFailed && <span role="alert" title={t('admin.loadFailed')} className="max-w-36 text-xs text-coral">{t('admin.loadFailed')}</span>}
   </header>;
