@@ -274,6 +274,7 @@ export const en: PartialTranslated<typeof uz> & {
     preparingProfile: 'Preparing your student profile…',
     callbackTitle: 'Completing sign-in',
     callbackRetry: 'Try again',
+    emailLinkVerified: 'Your email link has been verified. Sign in to continue.',
     termsNoticePrefix: 'By continuing, you agree to the',
     termsOfService: 'Terms of Service',
     termsAnd: 'and',

@@ -1047,6 +1047,7 @@ export const uz = {
     preparingProfile: 'Profil tayyorlanmoqda…',
     callbackTitle: 'Hisob tekşirilmoqda',
     callbackRetry: 'Qayta uriniş',
+    emailLinkVerified: 'Email havolasi tasdiqlandi. Davom etiş uçun hisobingizga kiring.',
     termsNoticePrefix: 'Davom etiş orqali siz',
     termsOfService: 'Foydalaniş şartlari',
     termsAnd: 'va',

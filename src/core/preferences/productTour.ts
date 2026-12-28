@@ -1,6 +1,7 @@
 export const PRODUCT_TOUR_STORAGE_KEY = 'bilimyol.product_tour_completed';
 
 const AUTH_CALLBACK_TYPES = new Set([
+  'email',
   'recovery',
   'signup',
   'invite',

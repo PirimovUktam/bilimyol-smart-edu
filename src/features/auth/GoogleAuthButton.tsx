@@ -47,8 +47,8 @@ export function GoogleAuthButton({
       onClick={onClick}
       className={
         isPrimary
-          ? 'commonBtn inline-flex min-h-13 w-full cursor-pointer items-center justify-center gap-3 rounded-[var(--radius-control)] px-5 py-3 text-base font-bold transition-[background-color,border-color,transform,opacity] duration-200 active:scale-[0.99] disabled:pointer-events-none disabled:opacity-55 motion-reduce:transition-none'
-          : 'inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-3 rounded-[var(--radius-control)] border border-[var(--control-border)] bg-paper px-5 py-3 text-sm font-bold text-ink shadow-xs transition-[background-color,border-color,transform,opacity] duration-200 hover:border-brand hover:bg-sand/70 active:scale-[0.99] disabled:pointer-events-none disabled:opacity-55 motion-reduce:transition-none'
+          ? 'commonBtn inline-flex min-h-13 w-full cursor-pointer items-center justify-center gap-3 rounded-[var(--radius-control)] px-5 py-3 text-base font-bold transition-[background-color,border-color,transform,opacity] duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand active:scale-[0.99] disabled:pointer-events-none disabled:opacity-55 motion-reduce:transition-none'
+          : 'inline-flex min-h-12 w-full cursor-pointer items-center justify-center gap-3 rounded-[var(--radius-control)] border border-[var(--control-border)] bg-paper px-5 py-3 text-sm font-bold text-ink shadow-xs transition-[background-color,border-color,transform,opacity] duration-200 hover:border-brand hover:bg-sand/70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand active:scale-[0.99] disabled:pointer-events-none disabled:opacity-55 motion-reduce:transition-none'
       }
     >
       {isLoading ? (

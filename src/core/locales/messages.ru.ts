@@ -1049,6 +1049,7 @@ export const ru: Translated<typeof uz> = {
     preparingProfile: 'Подготавливаем профиль…',
     callbackTitle: 'Проверка аккаунта',
     callbackRetry: 'Повторить попытку',
+    emailLinkVerified: 'Ссылка из письма подтверждена. Войдите в аккаунт, чтобы продолжить.',
     termsNoticePrefix: 'Продолжая, вы принимаете',
     termsOfService: 'Условия использования',
     termsAnd: 'и',

@@ -156,8 +156,13 @@ type ReadableStorage = Pick<Storage, 'getItem'> & Partial<Pick<Storage, 'length'
 
 function resolveDefaultProjectRef(): string {
   const raw = (import.meta.env.VITE_SUPABASE_URL || '').trim();
-  const host = raw.replace(/^https?:\/\//i, '').split('/')[0] ?? '';
-  return host.split('.')[0] || 'invalid-not-configured';
+  if (!raw) return 'invalid-not-configured';
+  try {
+    return new URL(raw).hostname.split('.')[0] || 'invalid-not-configured';
+  } catch {
+    const host = raw.replace(/^https?:\/\//i, '').split('/')[0] ?? '';
+    return host.split(':')[0]?.split('.')[0] || 'invalid-not-configured';
+  }
 }
 
 /**
