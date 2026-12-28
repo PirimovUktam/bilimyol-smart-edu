@@ -70,6 +70,16 @@ export function authError(error: unknown, fallback: MessageKey = 'errors.auth'):
   const message = (readStringField(error, 'message') ?? '').toLowerCase();
   const status = readStatus(error);
 
+  if (fallback === 'errors.emailLinkInvalid') {
+    if (isNetworkAuthError(error)) {
+      return new LocalizedError('errors.networkOffline', code ?? 'network_offline');
+    }
+    if (status === 429 || code === 'over_request_rate_limit' || message.includes('rate limit')) {
+      return new LocalizedError('errors.rateLimit', code ?? 'over_request_rate_limit');
+    }
+    return new LocalizedError('errors.emailLinkInvalid', code ?? 'email_link_invalid');
+  }
+
   if (code && Object.hasOwn(providerErrors, code)) {
     return new LocalizedError(providerErrors[code]!, code);
   }

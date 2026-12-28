@@ -20,8 +20,19 @@ export function AuthCallbackView({ onNavigateLogin }: AuthCallbackViewProps) {
   const auth = useAuth() as ReturnType<typeof useAuth> & {
     suspendedMessage?: string | null;
     clearSuspendedMessage?: () => void;
+    authLinkError?: Error | null;
+    clearAuthLinkError?: () => void;
   };
-  const { session, profile, isLoading, signInWithGoogle, suspendedMessage, clearSuspendedMessage } = auth;
+  const {
+    session,
+    profile,
+    isLoading,
+    signInWithGoogle,
+    suspendedMessage,
+    clearSuspendedMessage,
+    authLinkError,
+    clearAuthLinkError,
+  } = auth;
   const callbackParams = useMemo(
     () => parseOAuthCallbackParams(window.location.search, window.location.hash),
     [],
@@ -47,17 +58,19 @@ export function AuthCallbackView({ onNavigateLogin }: AuthCallbackViewProps) {
   // Strip sensitive OAuth params from the address bar once captured or settled.
   useEffect(() => {
     if (window.location.search || window.location.hash) {
-      if (error || suspendedMessage || session) {
+      if (error || authLinkError || suspendedMessage || session) {
         window.history.replaceState(null, '', '/auth/callback');
       }
     }
-  }, [error, suspendedMessage, session]);
+  }, [error, authLinkError, suspendedMessage, session]);
 
   // Fail safely if OAuth callback has no tokens/code, auth init settled without a usable profile, or timed out.
   useEffect(() => {
-    if (error || suspendedMessage || (session && profile)) return;
+    if (error || authLinkError || suspendedMessage || (session && profile)) return;
 
-    const hasCallbackPayload = Boolean(callbackParams.code || callbackParams.hasAccessToken);
+    const hasCallbackPayload = Boolean(
+      callbackParams.code || callbackParams.hasAccessToken || callbackParams.tokenHash,
+    );
     if (!hasCallbackPayload && !isLoading && !session) {
       setError(new LocalizedError('errors.oauthFailed', 'missing_callback_code'));
       return;
@@ -75,12 +88,23 @@ export function AuthCallbackView({ onNavigateLogin }: AuthCallbackViewProps) {
     }, delayMs);
 
     return () => window.clearTimeout(timer);
-  }, [callbackParams.code, callbackParams.hasAccessToken, error, isLoading, profile, session, suspendedMessage]);
+  }, [
+    authLinkError,
+    callbackParams.code,
+    callbackParams.hasAccessToken,
+    callbackParams.tokenHash,
+    error,
+    isLoading,
+    profile,
+    session,
+    suspendedMessage,
+  ]);
 
   const handleRetryGoogle = async () => {
     setRetrying(true);
     setError(null);
     clearSuspendedMessage?.();
+    clearAuthLinkError?.();
     try {
       const result = await signInWithGoogle();
       if (result.error) setError(result.error);
@@ -93,13 +117,15 @@ export function AuthCallbackView({ onNavigateLogin }: AuthCallbackViewProps) {
 
   const handleBackToLogin = () => {
     clearSuspendedMessage?.();
+    clearAuthLinkError?.();
     onNavigateLogin();
   };
 
+  const effectiveError = error ?? authLinkError ?? null;
   const alertMessage = suspendedMessage
     ? t('errors.accountSuspended')
-    : error
-      ? displayError(error, t)
+    : effectiveError
+      ? displayError(effectiveError, t)
       : null;
 
   const statusTitle = session && !profile
@@ -119,7 +145,7 @@ export function AuthCallbackView({ onNavigateLogin }: AuthCallbackViewProps) {
             <span>{alertMessage}</span>
           </p>
           <div className="space-y-2.5">
-            {!suspendedMessage && (
+            {!suspendedMessage && !authLinkError && (
               <Button
                 type="button"
                 size="lg"

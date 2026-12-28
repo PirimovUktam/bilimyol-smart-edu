@@ -262,7 +262,10 @@ enable_confirmations = false
 # Template for sending OTP to users
 template = "Your code is {{ .Code }}"
 # Controls the minimum amount of time that must pass before sending another sms otp.
-max_frequency = "5s"
+max_frequency = "60s"
+# Note: Supabase CLI 2.114.0 does not expose an `otp_expiry` / `sms_otp_exp` key under [auth.sms]
+# (only enable_signup, enable_confirmations, template, max_frequency, and provider tables).
+# Set hosted Supabase Auth SMS OTP expiry (`sms_otp_exp`) to 300 seconds (5 minutes) in the Dashboard / Management API.
 
 # Use pre-defined map of phone number to OTP for testing.
 # [auth.sms.test_otp]

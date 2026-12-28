@@ -1,6 +1,6 @@
 import type { PartialTranslated, Translated, uz } from './messages';
 
-type RequiredEnNamespaces = 'auth' | 'errors' | 'dynamic' | 'common' | 'shell';
+type RequiredEnNamespaces = 'auth' | 'errors' | 'dynamic' | 'common' | 'shell' | 'legal';
 
 export const en: PartialTranslated<typeof uz> & {
   [K in RequiredEnNamespaces]: Translated<typeof uz[K]>;
@@ -56,10 +56,12 @@ export const en: PartialTranslated<typeof uz> & {
     smsSendFailed: 'Could not send the SMS code. Please try again shortly.',
     smsRateLimit: 'Too many SMS requests. Please wait before trying again.',
     smsProviderUnavailable: 'SMS authentication is not active yet. Sign in with Google or email.',
+    phoneAuthUnavailable: 'Phone sign-in is currently unavailable. Please sign in with Google or email.',
     phoneNotConfirmed: 'Your phone number is not verified yet. Request a new SMS code.',
     phoneExists: 'An account with this phone number already exists.',
     otpInvalid: 'Incorrect verification code. Check the 6-digit code and try again.',
     otpExpired: 'This verification code has expired. Request a new SMS code.',
+    emailLinkInvalid: 'This email verification link is invalid or has expired. Please request a new link.',
     networkOffline: 'You appear to be offline. Check your connection and try again.',
     oauthCancelled: 'Google sign-in was cancelled. You can try again anytime.',
     oauthProviderUnavailable: 'Google sign-in is not enabled yet. Sign in with phone or email.',
@@ -196,6 +198,9 @@ export const en: PartialTranslated<typeof uz> & {
     checkingRecovery: 'Checking recovery link…',
     noRecovery: 'No active recovery link found',
     requestNewRecovery: 'You can request a new recovery link from the sign-in page.',
+    recoveryCrossDeviceTitle: 'Open this link in your original browser',
+    recoveryCrossDeviceDescription: 'Open the link in the browser where you requested it, or request a new link.',
+    requestNewRecoveryLink: 'Request a new link',
     logoutFailed: 'Could not end your session. Please try again.',
     resendConfirmation: 'Resend confirmation email',
     resendAccepted: 'Request received. If an account is pending confirmation, check your inbox and spam folder.',
@@ -277,5 +282,34 @@ export const en: PartialTranslated<typeof uz> & {
     termsSummary: 'BilimYöl provides a safe personal student account for learning. Keep your credentials private and do not share verification codes with anyone.',
     privacySummary: 'Your phone number and Google identity are used strictly for authentication and saving your learning progress. Phone numbers are never shared with ad networks or written to plain-text logs.',
     continuePhoneOrGoogle: 'Quick sign-in with phone or Google',
+  },
+  legal: {
+    lastUpdatedLabel: 'Last updated:',
+    lastUpdatedDate: '2026-12-29',
+    backToLogin: 'Back to sign in',
+    backToApp: 'Back to app',
+    helpCenterLink: 'Help center (/help)',
+    privacyTitle: 'Privacy Policy',
+    privacySubtitle: 'How BilimYöl collects, uses, stores, and protects your account and learning data.',
+    privacyCollectTitle: 'Data we collect',
+    privacyCollectBody: 'We collect your name, email address, phone number (when phone sign-in is enabled), Google profile name, email, and picture when you sign in with Google, as well as your course choices and learning progress.',
+    privacyUseTitle: 'How we use data',
+    privacyUseBody: 'Your data is used only for signing in and saving your learning progress. We do not sell personal data or use it for advertising. Phone numbers are never written to analytics or public logs.',
+    privacyStorageTitle: 'Storage and deletion',
+    privacyStorageBody: 'Account and learning records are stored securely on Supabase. You may request deletion of your account and personal data at any time.',
+    privacyMinorsTitle: 'Learners under 18',
+    privacyMinorsBody: 'Learners using BilimYöl may be under 18 and should use the platform with parent or guardian awareness.',
+    privacyContactTitle: 'Contact',
+    privacyContactBody: 'For privacy questions or account deletion requests, use the in-app Help center (/help) or email oktamtatu@gmail.com.',
+    termsTitle: 'Terms of Service',
+    termsSubtitle: 'Plain rules for using the BilimYöl learning platform.',
+    termsUseTitle: 'Acceptable use',
+    termsUseBody: 'Use BilimYöl for personal learning and practice. Do not disrupt the service, attempt unauthorized access to other accounts, or run automated abuse against the platform.',
+    termsAccountTitle: 'Account responsibility',
+    termsAccountBody: 'You are responsible for keeping your password and verification codes private. Accounts that violate these rules may be suspended.',
+    termsContentTitle: 'Educational content',
+    termsContentBody: 'Lessons, diagnostic estimates, and Yölçi AI explanations are provided for study support and do not replace official exams or accredited certificates.',
+    termsContactTitle: 'Contact',
+    termsContactBody: 'For questions about these terms, contact us through the Help center (/help) or email oktamtatu@gmail.com.',
   },
 };

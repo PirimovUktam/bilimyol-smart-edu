@@ -3,6 +3,7 @@ import { translate } from '@/core/locales/useTranslation';
 import React, { createContext, useContext, useEffect, useState, useCallback, useRef } from 'react';
 import { User, Session } from '@supabase/supabase-js';
 import { supabase, isSupabaseConfigured } from '../config/supabase';
+import { isPhoneAuthEnabled } from '../config/authFeatures';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useCourseStore, ACTIVE_COURSE_STORAGE_KEY } from '@/app/store/useCourseStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
@@ -12,7 +13,12 @@ import { isDemoRuntimeActive, setDemoRuntimeActive } from '@/core/runtime/demoRu
 import { clearTutorHistory } from '@/core/runtime/tutorHistory';
 import { authError, extractRetryAfterSeconds } from '@/core/utils/authErrors';
 import { extractSafeProfileMetadata } from '@/core/utils/accountLinking';
-import { getSafeOAuthCallbackUrl, isSafeProviderRedirectUrl } from '@/core/utils/oauthRedirect';
+import { processEmailTokenHashCallback } from '@/core/utils/emailTokenHash';
+import {
+  getSafeOAuthCallbackUrl,
+  isSafeProviderRedirectUrl,
+  type SupportedEmailTokenHashType,
+} from '@/core/utils/oauthRedirect';
 import { canonicalizeAuthPhone, normalizeOtpCode, normalizeUzPhoneToE164, OTP_DIGIT_COUNT } from '@/core/utils/uzPhone';
 import { getJwtSessionId, touchDeviceSession } from '@/core/services/deviceSessions';
 import { disableWebPush } from '@/core/services/webPush';
@@ -46,6 +52,8 @@ interface AuthContextType {
   isPasswordRecovery: boolean;
   suspendedMessage: string | null;
   clearSuspendedMessage: () => void;
+  authLinkError: Error | null;
+  clearAuthLinkError: () => void;
   signIn: (email: string, password: string) => Promise<{ error: Error | null; profile?: UserProfile | null }>;
   signUp: (email: string, password: string, firstName: string, lastName: string) => Promise<{ error: Error | null; requiresEmailConfirmation?: boolean }>;
   sendPhoneOtp: (phone: string) => Promise<{ error: Error | null; phone?: string; retryAfterSeconds?: number }>;
@@ -149,6 +157,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const [isDemoMode, setIsDemoMode] = useState<boolean>(false);
   const [isPasswordRecovery, setIsPasswordRecovery] = useState(false);
   const [suspendedMessage, setSuspendedMessage] = useState<string | null>(null);
+  const [authLinkError, setAuthLinkError] = useState<Error | null>(null);
   const profileRequest = useRef(0);
   const authRevision = useRef(0);
   const authAction = useRef(0);
@@ -159,9 +168,14 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const signingOut = useRef<number | null>(null);
   const recoveryUserId = useRef<string | null>(null);
   const otpRequestInFlight = useRef(false);
+  const verifyingTokenHash = useRef<SupportedEmailTokenHashType | null>(null);
 
   const clearSuspendedMessage = useCallback(() => {
     setSuspendedMessage(null);
+  }, []);
+
+  const clearAuthLinkError = useCallback(() => {
+    setAuthLinkError(null);
   }, []);
 
   const setRecoveryUser = useCallback((userId: string | null) => {
@@ -199,6 +213,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     setProfile(null);
     setIsDemoMode(false);
     setRecoveryUser(null);
+    setAuthLinkError(null);
     setIsLoading(false);
   }, [clearSessionStores, invalidatePendingAuth, setRecoveryUser]);
 
@@ -222,6 +237,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     setIsDemoMode(false);
     setRecoveryUser(null);
     setSuspendedMessage(null);
+    setAuthLinkError(null);
     setIsLoading(true);
     return request;
   };
@@ -437,6 +453,52 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           return;
         }
 
+        if (typeof window !== 'undefined' && typeof supabase.auth.verifyOtp === 'function') {
+          const tokenHashOutcome = await processEmailTokenHashCallback({
+            search: window.location?.search ?? '',
+            hash: window.location?.hash ?? '',
+            verifyOtp: (params) => supabase.auth.verifyOtp(params),
+            onStart: (type) => {
+              verifyingTokenHash.current = type;
+            },
+            onFinish: () => {
+              verifyingTokenHash.current = null;
+            },
+          });
+
+          if (tokenHashOutcome.handled) {
+            if (!isCurrentStartup()) return;
+            if (!tokenHashOutcome.ok) {
+              setAuthLinkError(tokenHashOutcome.error);
+              setDemoRuntimeActive(false);
+              setIsDemoMode(false);
+              setIsLoading(false);
+              return;
+            }
+            if (tokenHashOutcome.session?.user) {
+              const verifiedSession = tokenHashOutcome.session;
+              const verifiedUser = verifiedSession.user;
+              startupHandledUserId = verifiedUser.id;
+              activeUserId.current = verifiedUser.id;
+              storeDemoProfile(null);
+              setDemoRuntimeActive(false);
+              setAuthLinkError(null);
+              setSession(verifiedSession);
+              setUser(verifiedUser);
+              if (tokenHashOutcome.isRecovery) {
+                setRecoveryUser(verifiedUser.id);
+              }
+              const safeMeta = extractSafeProfileMetadata(verifiedUser);
+              await fetchProfile(verifiedUser.id, verifiedUser.email ?? '', {
+                phone: verifiedUser.phone,
+                userMetadata: verifiedUser,
+                provisionIfMissing: { firstName: safeMeta.firstName, lastName: safeMeta.lastName },
+              });
+              return;
+            }
+          }
+        }
+
         const { data } = await supabase.auth.getSession();
         if (isCurrentStartup()) {
           activeUserId.current = data.session?.user.id ?? null;
@@ -480,6 +542,12 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         }
         if (!newSession?.user && isDemoRuntimeActive()) return;
         if (signingOut.current !== null && newSession?.user) return;
+        if (
+          verifyingTokenHash.current !== null &&
+          (event === 'SIGNED_IN' || event === 'PASSWORD_RECOVERY')
+        ) {
+          return; // initAuth owns the authoritative recovery/profile setup for token_hash verification.
+        }
         const eventIdentifiers = getEventIdentifiers(newSession?.user);
         const pending = pendingAuth.current;
         const isOwnAuthEvent = Boolean(pending && eventIdentifiers.includes(pending.identifier));
@@ -697,6 +765,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const sendPhoneOtp = async (
     phoneInput: string,
   ): Promise<{ error: Error | null; phone?: string; retryAfterSeconds?: number }> => {
+    if (!isPhoneAuthEnabled()) {
+      return { error: new LocalizedError('errors.phoneAuthUnavailable', 'phone_auth_disabled') };
+    }
     if (signingOut.current !== null) return { error: staleActionError() };
     const normalizedPhone = normalizeUzPhoneToE164(phoneInput);
     if (!normalizedPhone) return { error: new LocalizedError('errors.invalidPhone', 'invalid_phone') };
@@ -731,6 +802,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     phoneInput: string,
     codeInput: string,
   ): Promise<{ error: Error | null; profile?: UserProfile | null }> => {
+    if (!isPhoneAuthEnabled()) {
+      return { error: new LocalizedError('errors.phoneAuthUnavailable', 'phone_auth_disabled') };
+    }
     if (signingOut.current !== null) return { error: staleActionError() };
     const normalizedPhone = normalizeUzPhoneToE164(phoneInput);
     if (!normalizedPhone) return { error: new LocalizedError('errors.invalidPhone', 'invalid_phone') };
@@ -797,10 +871,14 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     }
 
     // Clear any local demo session so cancelling Google OAuth returns cleanly to the callback error instead of demo workspace.
+    if (isDemoMode || isDemoRuntimeActive()) {
+      clearSessionStores();
+    }
     setDemoRuntimeActive(false);
     storeDemoProfile(null);
     setIsDemoMode(false);
     setSuspendedMessage(null);
+    setAuthLinkError(null);
 
     try {
       const { data, error } = await supabase.auth.signInWithOAuth({
@@ -979,6 +1057,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         isPasswordRecovery,
         suspendedMessage,
         clearSuspendedMessage,
+        authLinkError,
+        clearAuthLinkError,
         signIn,
         signUp,
         sendPhoneOtp,

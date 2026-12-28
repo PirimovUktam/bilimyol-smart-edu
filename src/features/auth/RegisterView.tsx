@@ -1,25 +1,53 @@
 import { LocalizedError, displayError } from '@/core/locales/LocalizedError';
 import { useTranslation } from '@/core/locales/useTranslation';
-import { useState, type FormEvent } from 'react';
+import { useEffect, useState, type FormEvent } from 'react';
 import { ArrowLeft, ArrowRight, MailCheck, Phone } from 'lucide-react';
 import { useAuth } from '@/core/context/AuthContext';
+import { isPhoneAuthEnabled } from '@/core/config/authFeatures';
 import { Button } from '@/presentation/components/Button';
 import { PasswordInput } from '@/presentation/components/PasswordInput';
 import { AuthLayout } from './AuthLayout';
 import { AuthLegalNotice } from './AuthLegalNotice';
 import { ConfirmationResend } from './ConfirmationResend';
+import { GoogleAuthButton } from './GoogleAuthButton';
 
 export function RegisterView({ onNavigateLogin }: { onNavigateLogin: () => void }) {
   const { t } = useTranslation();
-  const { signUp } = useAuth();
+  const { signUp, signInWithGoogle } = useAuth();
+  const phoneAuthEnabled = isPhoneAuthEnabled();
   const [firstName, setFirstName] = useState('');
   const [lastName, setLastName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [confirmation, setConfirmation] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [isGoogleLoading, setIsGoogleLoading] = useState(false);
   const [needsConfirmation, setNeedsConfirmation] = useState(false);
   const [error, setError] = useState<Error | null>(null);
+
+  useEffect(() => {
+    const onPageShow = (event: PageTransitionEvent) => {
+      if (event.persisted) setIsGoogleLoading(false);
+    };
+    window.addEventListener('pageshow', onPageShow);
+    return () => window.removeEventListener('pageshow', onPageShow);
+  }, []);
+
+  const handleGoogleSignIn = async () => {
+    if (isSubmitting || isGoogleLoading) return;
+    setError(null);
+    setIsGoogleLoading(true);
+    try {
+      const result = await signInWithGoogle();
+      if (result.error) {
+        setError(result.error);
+        setIsGoogleLoading(false);
+      }
+    } catch {
+      setError(new LocalizedError('errors.oauthFailed'));
+      setIsGoogleLoading(false);
+    }
+  };
 
   const submit = async (event: FormEvent) => {
     event.preventDefault();
@@ -78,8 +106,16 @@ export function RegisterView({ onNavigateLogin }: { onNavigateLogin: () => void 
         </form>
       )}
       <div className="mt-4 space-y-2">
-        <Button type="button" variant="outline" className="w-full" onClick={onNavigateLogin}
-          leftIcon={<Phone aria-hidden="true" className="size-4 text-brand-dark" />}>{t('auth.continuePhoneOrGoogle')}</Button>
+        {phoneAuthEnabled ? (
+          <Button type="button" variant="outline" className="w-full" onClick={onNavigateLogin}
+            leftIcon={<Phone aria-hidden="true" className="size-4 text-brand-dark" />}>{t('auth.continuePhoneOrGoogle')}</Button>
+        ) : (
+          <GoogleAuthButton
+            onClick={() => void handleGoogleSignIn()}
+            isLoading={isGoogleLoading}
+            disabled={isSubmitting}
+          />
+        )}
         <Button type="button" variant="ghost" className="w-full" onClick={onNavigateLogin}
           leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />}>{t('auth.backLogin')}</Button>
       </div>

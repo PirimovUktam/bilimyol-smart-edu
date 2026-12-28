@@ -13,6 +13,7 @@ import {
   WifiOff,
 } from 'lucide-react';
 import { useAuth } from '@/core/context/AuthContext';
+import { isPhoneAuthEnabled } from '@/core/config/authFeatures';
 import { isSupabaseConfigured } from '@/core/config/supabase';
 import {
   maskUzPhone,
@@ -34,14 +35,14 @@ interface LoginViewProps {
   onNavigateForgotPassword: () => void;
 }
 
-type AuthMode = 'phone' | 'otp' | 'email';
+type AuthMode = 'primary' | 'otp' | 'email';
 
 const DEFAULT_RESEND_COOLDOWN_SECONDS = 60;
 
 function readInitialAuthMode(): AuthMode {
-  if (typeof window === 'undefined') return 'phone';
+  if (typeof window === 'undefined') return 'primary';
   const method = new URLSearchParams(window.location.search).get('method')?.toLowerCase();
-  return method === 'email' ? 'email' : 'phone';
+  return method === 'email' ? 'email' : 'primary';
 }
 
 export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: LoginViewProps) {
@@ -49,6 +50,8 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
   const auth = useAuth() as ReturnType<typeof useAuth> & {
     suspendedMessage?: string | null;
     clearSuspendedMessage?: () => void;
+    authLinkError?: Error | null;
+    clearAuthLinkError?: () => void;
   };
   const {
     signIn,
@@ -58,8 +61,11 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
     setDemoUser,
     suspendedMessage,
     clearSuspendedMessage,
+    authLinkError,
+    clearAuthLinkError,
   } = auth;
 
+  const phoneAuthEnabled = isPhoneAuthEnabled();
   const [mode, setMode] = useState<AuthMode>(readInitialAuthMode);
 
   // Phone OTP state
@@ -114,17 +120,20 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
 
   const switchMode = (nextMode: AuthMode) => {
     if (isBusy) return;
+    if (nextMode === 'otp' && !phoneAuthEnabled) return;
     setError(null);
     clearSuspendedMessage?.();
+    clearAuthLinkError?.();
     setSmsSentNotice(false);
     setMode(nextMode);
   };
 
   const handleSendOtp = async (event: FormEvent) => {
     event.preventDefault();
-    if (isBusy) return;
+    if (isBusy || !phoneAuthEnabled) return;
     setError(null);
     clearSuspendedMessage?.();
+    clearAuthLinkError?.();
 
     const e164 = normalizeUzPhoneToE164(phoneDigits);
     if (!e164) {
@@ -160,7 +169,7 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
 
   const handleVerifyOtp = async (event: FormEvent) => {
     event.preventDefault();
-    if (isBusy) return;
+    if (isBusy || !phoneAuthEnabled) return;
     setError(null);
     clearSuspendedMessage?.();
 
@@ -184,7 +193,7 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
   };
 
   const handleResendOtp = async () => {
-    if (isBusy || resendCooldown > 0 || !pendingPhoneE164) return;
+    if (isBusy || !phoneAuthEnabled || resendCooldown > 0 || !pendingPhoneE164) return;
     setError(null);
     clearSuspendedMessage?.();
     setSmsSentNotice(false);
@@ -216,6 +225,7 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
     if (isBusy) return;
     setError(null);
     clearSuspendedMessage?.();
+    clearAuthLinkError?.();
     setIsGoogleLoading(true);
     try {
       const result = await signInWithGoogle();
@@ -234,6 +244,7 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
     if (isBusy) return;
     setError(null);
     clearSuspendedMessage?.();
+    clearAuthLinkError?.();
     setIsEmailSubmitting(true);
     try {
       const result = await signIn(email.trim(), password);
@@ -245,19 +256,22 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
     }
   };
 
+  const effectiveError = error ?? authLinkError ?? null;
   const alertMessage = suspendedMessage
     ? t('errors.accountSuspended')
-    : error
-      ? displayError(error, t)
+    : effectiveError
+      ? displayError(effectiveError, t)
       : null;
 
-  const layoutTitle = mode === 'otp'
+  const isOtpMode = phoneAuthEnabled && mode === 'otp';
+
+  const layoutTitle = isOtpMode
     ? t('auth.verifyPhoneTitle')
     : mode === 'email'
       ? t('auth.welcome')
       : t('auth.startLearning');
 
-  const layoutSubtitle = mode === 'otp'
+  const layoutSubtitle = isOtpMode
     ? (
       <>
         {t('auth.verifyPhoneDescription')}{' '}
@@ -276,7 +290,7 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
           data-testid={
             suspendedMessage
               ? 'suspended-account-alert'
-              : mode === 'otp'
+              : isOtpMode
                 ? 'otp-error-alert'
                 : 'login-error-alert'
           }
@@ -295,58 +309,77 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
         </p>
       )}
 
-      {mode === 'phone' && (
+      {mode === 'primary' && (
         <>
-          <form onSubmit={handleSendOtp} className="space-y-4" noValidate>
-            <div>
-              <label htmlFor="login-phone" className="mb-1.5 block text-sm font-bold text-ink">
-                {t('auth.phoneLabel')}
-              </label>
-              <UzPhoneInput
-                id="login-phone"
-                value={phoneDigits}
-                onChange={(digits) => {
-                  setPhoneDigits(digits);
-                  if (error) setError(null);
-                  clearSuspendedMessage?.();
-                }}
-                placeholder={t('auth.phonePlaceholder')}
+          {phoneAuthEnabled ? (
+            <>
+              <form onSubmit={handleSendOtp} className="space-y-4" noValidate>
+                <div>
+                  <label htmlFor="login-phone" className="mb-1.5 block text-sm font-bold text-ink">
+                    {t('auth.phoneLabel')}
+                  </label>
+                  <UzPhoneInput
+                    id="login-phone"
+                    value={phoneDigits}
+                    onChange={(digits) => {
+                      setPhoneDigits(digits);
+                      if (error) setError(null);
+                      clearSuspendedMessage?.();
+                    }}
+                    placeholder={t('auth.phonePlaceholder')}
+                    disabled={isBusy}
+                    hasError={error instanceof LocalizedError && error.messageKey === 'errors.invalidPhone'}
+                    describedBy="login-phone-hint"
+                  />
+                  <p id="login-phone-hint" className="mt-1.5 text-xs leading-relaxed text-slatefine">
+                    {t('auth.phoneHint')}
+                  </p>
+                </div>
+                <Button
+                  type="submit"
+                  size="lg"
+                  data-testid="send-sms-btn"
+                  className="w-full"
+                  isLoading={isSendingSms}
+                  disabled={isBusy || isPhoneSendCoolingDown}
+                  rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}
+                >
+                  {isSendingSms
+                    ? t('auth.sendingSms')
+                    : isPhoneSendCoolingDown
+                      ? t('dynamic.otpResendCountdown', { seconds: resendCooldown })
+                      : t('auth.sendSmsCode')}
+                </Button>
+              </form>
+
+              <div className="my-5 flex items-center gap-3 text-xs font-semibold text-slatefine" aria-hidden="true">
+                <span className="h-px flex-1 bg-hairline" />
+                <span>{t('auth.or')}</span>
+                <span className="h-px flex-1 bg-hairline" />
+              </div>
+
+              <GoogleAuthButton
+                onClick={() => void handleGoogleSignIn()}
+                isLoading={isGoogleLoading}
                 disabled={isBusy}
-                hasError={error instanceof LocalizedError && error.messageKey === 'errors.invalidPhone'}
-                describedBy="login-phone-hint"
               />
-              <p id="login-phone-hint" className="mt-1.5 text-xs leading-relaxed text-slatefine">
-                {t('auth.phoneHint')}
-              </p>
-            </div>
-            <Button
-              type="submit"
-              size="lg"
-              data-testid="send-sms-btn"
-              className="w-full"
-              isLoading={isSendingSms}
-              disabled={isBusy || isPhoneSendCoolingDown}
-              rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}
-            >
-              {isSendingSms
-                ? t('auth.sendingSms')
-                : isPhoneSendCoolingDown
-                  ? t('dynamic.otpResendCountdown', { seconds: resendCooldown })
-                  : t('auth.sendSmsCode')}
-            </Button>
-          </form>
+            </>
+          ) : (
+            <>
+              <GoogleAuthButton
+                variant="primary"
+                onClick={() => void handleGoogleSignIn()}
+                isLoading={isGoogleLoading}
+                disabled={isBusy}
+              />
 
-          <div className="my-5 flex items-center gap-3 text-xs font-semibold text-slatefine" aria-hidden="true">
-            <span className="h-px flex-1 bg-hairline" />
-            <span>{t('auth.or')}</span>
-            <span className="h-px flex-1 bg-hairline" />
-          </div>
-
-          <GoogleAuthButton
-            onClick={() => void handleGoogleSignIn()}
-            isLoading={isGoogleLoading}
-            disabled={isBusy}
-          />
+              <div className="my-5 flex items-center gap-3 text-xs font-semibold text-slatefine" aria-hidden="true">
+                <span className="h-px flex-1 bg-hairline" />
+                <span>{t('auth.or')}</span>
+                <span className="h-px flex-1 bg-hairline" />
+              </div>
+            </>
+          )}
 
           <div className="mt-4 flex flex-col gap-2">
             <button
@@ -381,7 +414,7 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
         </>
       )}
 
-      {mode === 'otp' && (
+      {isOtpMode && (
         <div className="space-y-4">
           {smsSentNotice && !alertMessage && (
             <p
@@ -450,7 +483,7 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
               leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />}
               onClick={() => {
                 setOtpCode('');
-                switchMode('phone');
+                switchMode('primary');
               }}
             >
               {t('auth.changePhone')}
@@ -524,17 +557,25 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
           </div>
 
           <div className="space-y-2.5">
-            <Button
-              type="button"
-              variant="secondary"
-              data-testid="switch-phone-login-btn"
-              className="w-full"
-              disabled={isBusy}
-              leftIcon={<Phone aria-hidden="true" className="size-4" />}
-              onClick={() => switchMode('phone')}
-            >
-              {t('auth.usePhoneLogin')}
-            </Button>
+            {phoneAuthEnabled ? (
+              <Button
+                type="button"
+                variant="secondary"
+                data-testid="switch-phone-login-btn"
+                className="w-full"
+                disabled={isBusy}
+                leftIcon={<Phone aria-hidden="true" className="size-4" />}
+                onClick={() => switchMode('primary')}
+              >
+                {t('auth.usePhoneLogin')}
+              </Button>
+            ) : (
+              <GoogleAuthButton
+                onClick={() => void handleGoogleSignIn()}
+                isLoading={isGoogleLoading}
+                disabled={isBusy}
+              />
+            )}
 
             <Button
               type="button"
