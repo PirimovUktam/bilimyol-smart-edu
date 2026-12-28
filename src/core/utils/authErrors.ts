@@ -85,9 +85,7 @@ export function authError(error: unknown, fallback: MessageKey = 'errors.auth'):
     );
   }
 
-  if (message.includes('expired')) {
-    return new LocalizedError('errors.otpExpired', code ?? 'otp_expired');
-  }
+  const isOtpFlow = fallback === 'errors.otpInvalid' || fallback === 'errors.smsSendFailed';
 
   if (
     message.includes('unsupported phone provider') ||
@@ -105,8 +103,13 @@ export function authError(error: unknown, fallback: MessageKey = 'errors.auth'):
     return new LocalizedError('errors.oauthInvalidRedirect', code ?? 'invalid_redirect');
   }
 
-  if (message.includes('invalid token') || message.includes('token has expired or is invalid')) {
-    return new LocalizedError('errors.otpInvalid', code ?? 'otp_invalid');
+  if (isOtpFlow || message.includes('otp') || message.includes('sms')) {
+    if (message.includes('token has expired or is invalid') || message.includes('invalid token')) {
+      return new LocalizedError('errors.otpInvalid', code ?? 'otp_invalid');
+    }
+    if (message.includes('expired')) {
+      return new LocalizedError('errors.otpExpired', code ?? 'otp_expired');
+    }
   }
 
   return new LocalizedError(fallback, code);

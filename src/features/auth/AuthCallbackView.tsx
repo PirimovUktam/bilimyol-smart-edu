@@ -13,10 +13,15 @@ interface AuthCallbackViewProps {
 }
 
 const CALLBACK_TIMEOUT_MS = 10000;
+const CALLBACK_SETTLE_MS = 800;
 
 export function AuthCallbackView({ onNavigateLogin }: AuthCallbackViewProps) {
   const { t } = useTranslation();
-  const { session, profile, isLoading, signInWithGoogle } = useAuth();
+  const auth = useAuth() as ReturnType<typeof useAuth> & {
+    suspendedMessage?: string | null;
+    clearSuspendedMessage?: () => void;
+  };
+  const { session, profile, isLoading, signInWithGoogle, suspendedMessage, clearSuspendedMessage } = auth;
   const callbackParams = useMemo(
     () => parseOAuthCallbackParams(window.location.search, window.location.hash),
     [],
@@ -39,18 +44,18 @@ export function AuthCallbackView({ onNavigateLogin }: AuthCallbackViewProps) {
   const [error, setError] = useState<Error | null>(initialError);
   const [retrying, setRetrying] = useState(false);
 
-  // Strip sensitive OAuth params from the address bar once captured.
+  // Strip sensitive OAuth params from the address bar once captured or settled.
   useEffect(() => {
     if (window.location.search || window.location.hash) {
-      if (initialError || session) {
+      if (error || suspendedMessage || session) {
         window.history.replaceState(null, '', '/auth/callback');
       }
     }
-  }, [initialError, session]);
+  }, [error, suspendedMessage, session]);
 
-  // Fail safely if OAuth callback has no tokens/code or times out.
+  // Fail safely if OAuth callback has no tokens/code, auth init settled without a usable profile, or timed out.
   useEffect(() => {
-    if (error || (session && profile)) return;
+    if (error || suspendedMessage || (session && profile)) return;
 
     const hasCallbackPayload = Boolean(callbackParams.code || callbackParams.hasAccessToken);
     if (!hasCallbackPayload && !isLoading && !session) {
@@ -58,18 +63,24 @@ export function AuthCallbackView({ onNavigateLogin }: AuthCallbackViewProps) {
       return;
     }
 
+    // When AuthContext finishes initialization (!isLoading) without a complete session+profile,
+    // fail promptly after a brief settle grace window instead of spinning for 10 seconds.
+    const delayMs = !isLoading ? CALLBACK_SETTLE_MS : CALLBACK_TIMEOUT_MS;
     const timer = window.setTimeout(() => {
-      if (!session || !profile) {
+      if (!session) {
         setError(new LocalizedError('errors.oauthFailed', 'oauth_timeout'));
+      } else if (!profile) {
+        setError(new LocalizedError('errors.profileLoad', 'profile_load_failed'));
       }
-    }, CALLBACK_TIMEOUT_MS);
+    }, delayMs);
 
     return () => window.clearTimeout(timer);
-  }, [callbackParams.code, callbackParams.hasAccessToken, error, isLoading, profile, session]);
+  }, [callbackParams.code, callbackParams.hasAccessToken, error, isLoading, profile, session, suspendedMessage]);
 
   const handleRetryGoogle = async () => {
     setRetrying(true);
     setError(null);
+    clearSuspendedMessage?.();
     try {
       const result = await signInWithGoogle();
       if (result.error) setError(result.error);
@@ -80,40 +91,53 @@ export function AuthCallbackView({ onNavigateLogin }: AuthCallbackViewProps) {
     }
   };
 
+  const handleBackToLogin = () => {
+    clearSuspendedMessage?.();
+    onNavigateLogin();
+  };
+
+  const alertMessage = suspendedMessage
+    ? t('errors.accountSuspended')
+    : error
+      ? displayError(error, t)
+      : null;
+
   const statusTitle = session && !profile
     ? t('auth.preparingProfile')
     : t('auth.restoringSession');
 
   return (
     <AuthLayout title={t('auth.callbackTitle')} subtitle={t('auth.signInOrCreate')}>
-      {error ? (
+      {alertMessage ? (
         <div className="space-y-4">
           <p
             role="alert"
-            data-testid="oauth-callback-error"
+            data-testid={suspendedMessage ? 'suspended-account-alert' : 'oauth-callback-error'}
             className="flex items-start gap-2.5 rounded-xl border border-coral/25 bg-rose-50 p-3.5 text-sm leading-relaxed text-coral dark:bg-rose-950/35"
           >
             <AlertCircle aria-hidden="true" className="mt-0.5 size-4 shrink-0" />
-            <span>{displayError(error, t)}</span>
+            <span>{alertMessage}</span>
           </p>
           <div className="space-y-2.5">
-            <Button
-              type="button"
-              size="lg"
-              className="w-full"
-              isLoading={retrying}
-              leftIcon={<RefreshCw aria-hidden="true" className="size-4" />}
-              onClick={() => void handleRetryGoogle()}
-            >
-              {t('auth.callbackRetry')}
-            </Button>
+            {!suspendedMessage && (
+              <Button
+                type="button"
+                size="lg"
+                className="w-full"
+                isLoading={retrying}
+                leftIcon={<RefreshCw aria-hidden="true" className="size-4" />}
+                onClick={() => void handleRetryGoogle()}
+              >
+                {t('auth.callbackRetry')}
+              </Button>
+            )}
             <Button
               type="button"
               variant="ghost"
               className="w-full"
               disabled={retrying}
               leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />}
-              onClick={onNavigateLogin}
+              onClick={handleBackToLogin}
             >
               {t('auth.backLogin')}
             </Button>

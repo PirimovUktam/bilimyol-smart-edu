@@ -173,6 +173,7 @@ export const ru: Translated<typeof uz> = {
     oauthInvalidRedirect: "Ошибка адреса перенаправления Google. Повторите попытку позже.",
     oauthFailed: "Не удалось войти через Google. Повторите попытку.",
     captchaFailed: "Проверка безопасности не пройдена. Повторите попытку.",
+    accountSuspended: "Ваш аккаунт временно приостановлен. Обратитесь в поддержку.",
   },
   shell: {
     logoDescription: "Персональное обучение с ИИ",

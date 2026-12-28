@@ -171,6 +171,7 @@ export const uz = {
     oauthInvalidRedirect: "Google yönaltiriş manzili sozlamasida xatolik bor. Qayta urinib köring.",
     oauthFailed: "Google orqali kirib bölmadi. Qayta urinib köring.",
     captchaFailed: "Xavfsizlik tekşiruvi tasdiqlanmadi. Qayta urinib köring.",
+    accountSuspended: "Hisobingiz vaqtinça töxtatilgan. Ma’muriyat bilan boğlaning.",
   },
   shell: {
     logoDescription: "AI yordamida şaxsiylaştirilgan ta’lim",

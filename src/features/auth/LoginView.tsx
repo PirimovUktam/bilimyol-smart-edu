@@ -19,7 +19,6 @@ import {
   normalizeOtpCode,
   normalizeUzPhoneToE164,
   OTP_DIGIT_COUNT,
-  UZ_LOCAL_DIGIT_COUNT,
 } from '@/core/utils/uzPhone';
 import { Button } from '@/presentation/components/Button';
 import { PasswordInput } from '@/presentation/components/PasswordInput';
@@ -66,6 +65,7 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
   // Phone OTP state
   const [phoneDigits, setPhoneDigits] = useState('');
   const [pendingPhoneE164, setPendingPhoneE164] = useState('');
+  const [rateLimitedPhone, setRateLimitedPhone] = useState<string | null>(null);
   const [otpCode, setOtpCode] = useState('');
   const [smsSentNotice, setSmsSentNotice] = useState(false);
   const [resendCooldown, setResendCooldown] = useState(0);
@@ -85,16 +85,32 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
   const [error, setError] = useState<Error | null>(null);
 
   useEffect(() => {
-    if (resendCooldown <= 0) return;
+    if (resendCooldown <= 0) {
+      setRateLimitedPhone(null);
+      return;
+    }
     const timer = window.setTimeout(() => {
       setResendCooldown((seconds) => Math.max(0, seconds - 1));
     }, 1000);
     return () => window.clearTimeout(timer);
   }, [resendCooldown]);
 
+  // Reset OAuth redirect loading if user returns via browser back/bfcache.
+  useEffect(() => {
+    const onPageShow = (event: PageTransitionEvent) => {
+      if (event.persisted) setIsGoogleLoading(false);
+    };
+    window.addEventListener('pageshow', onPageShow);
+    return () => window.removeEventListener('pageshow', onPageShow);
+  }, []);
+
   const isBusy = isSendingSms || isVerifyingOtp || isResendingSms || isGoogleLoading || isEmailSubmitting;
   const isOfflineError = error instanceof LocalizedError && error.messageKey === 'errors.networkOffline';
   const isExpiredOtpError = error instanceof LocalizedError && error.messageKey === 'errors.otpExpired';
+  const currentPhoneE164 = normalizeUzPhoneToE164(phoneDigits);
+  const isPhoneSendCoolingDown = Boolean(
+    resendCooldown > 0 && rateLimitedPhone && currentPhoneE164 === rateLimitedPhone,
+  );
 
   const switchMode = (nextMode: AuthMode) => {
     if (isBusy) return;
@@ -121,11 +137,15 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
       const result = await sendPhoneOtp(e164);
       if (result.error) {
         setError(result.error);
-        if (result.retryAfterSeconds) {
-          setResendCooldown(result.retryAfterSeconds);
+        const isRateLimit = result.error instanceof LocalizedError
+          && (result.error.messageKey === 'errors.smsRateLimit' || result.error.messageKey === 'errors.rateLimit');
+        if (result.retryAfterSeconds || isRateLimit) {
+          setRateLimitedPhone(e164);
+          setResendCooldown(result.retryAfterSeconds ?? DEFAULT_RESEND_COOLDOWN_SECONDS);
         }
         return;
       }
+      setRateLimitedPhone(null);
       setPendingPhoneE164(result.phone ?? e164);
       setOtpCode('');
       setSmsSentNotice(true);
@@ -173,8 +193,14 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
       const result = await sendPhoneOtp(pendingPhoneE164);
       if (result.error) {
         setError(result.error);
-        setResendCooldown(result.retryAfterSeconds ?? DEFAULT_RESEND_COOLDOWN_SECONDS);
+        const isRateLimit = result.error instanceof LocalizedError
+          && (result.error.messageKey === 'errors.smsRateLimit' || result.error.messageKey === 'errors.rateLimit');
+        if (result.retryAfterSeconds || isRateLimit) {
+          setRateLimitedPhone(pendingPhoneE164);
+          setResendCooldown(result.retryAfterSeconds ?? DEFAULT_RESEND_COOLDOWN_SECONDS);
+        }
       } else {
+        setRateLimitedPhone(null);
         setOtpCode('');
         setSmsSentNotice(true);
         setResendCooldown(result.retryAfterSeconds ?? DEFAULT_RESEND_COOLDOWN_SECONDS);
@@ -220,7 +246,7 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
   };
 
   const alertMessage = suspendedMessage
-    ? suspendedMessage
+    ? t('errors.accountSuspended')
     : error
       ? displayError(error, t)
       : null;
@@ -299,10 +325,14 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
               data-testid="send-sms-btn"
               className="w-full"
               isLoading={isSendingSms}
-              disabled={isBusy}
+              disabled={isBusy || isPhoneSendCoolingDown}
               rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}
             >
-              {isSendingSms ? t('auth.sendingSms') : t('auth.sendSmsCode')}
+              {isSendingSms
+                ? t('auth.sendingSms')
+                : isPhoneSendCoolingDown
+                  ? t('dynamic.otpResendCountdown', { seconds: resendCooldown })
+                  : t('auth.sendSmsCode')}
             </Button>
           </form>
 
@@ -531,9 +561,6 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
           <AuthLegalNotice />
         </>
       )}
-
-      {/* Keep Uzbekistan digit length reference tree-shaken cleanly */}
-      {phoneDigits.length > UZ_LOCAL_DIGIT_COUNT ? null : null}
     </AuthLayout>
   );
 }

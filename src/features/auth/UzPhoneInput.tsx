@@ -63,7 +63,7 @@ export function UzPhoneInput({
         disabled={disabled}
         placeholder={placeholder}
         value={formatted}
-        maxLength={14}
+        maxLength={24}
         aria-invalid={hasError || undefined}
         aria-describedby={describedBy}
         onPaste={handlePaste}

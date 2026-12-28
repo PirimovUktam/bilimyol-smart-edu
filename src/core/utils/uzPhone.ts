@@ -126,3 +126,61 @@ export function canonicalizeAuthPhone(phone: string | null | undefined): string 
 export function normalizeOtpCode(input: string): string {
   return input.replace(/\D/g, '').slice(0, OTP_DIGIT_COUNT);
 }
+
+/**
+ * Applies a single-slot or multi-digit OTP input change while preventing
+ * single-digit overwrites in filled slots from wiping the rest of the code
+ * and keeping cursor focus aligned with dense OTP slots.
+ */
+export function applyOtpSlotChange(
+  currentCode: string,
+  index: number,
+  rawInput: string,
+): { code: string; nextFocusIndex: number } {
+  const clean = normalizeOtpCode(currentCode);
+  const clampedIndex = Math.max(0, Math.min(OTP_DIGIT_COUNT - 1, index));
+  const digits = Array.from({ length: OTP_DIGIT_COUNT }, (_, idx) => clean[idx] ?? '');
+  const inputDigits = rawInput.replace(/\D/g, '');
+
+  if (!inputDigits) {
+    const next = [...digits];
+    next[clampedIndex] = '';
+    return { code: next.join(''), nextFocusIndex: clampedIndex };
+  }
+
+  // Replacing a digit inside an already-filled slot (e.g. mobile tap without text selection)
+  // yields 2 digits (old + new); update only this slot instead of wiping the whole OTP.
+  if (inputDigits.length === 2 && digits[clampedIndex]) {
+    const typed = inputDigits[0] === digits[clampedIndex] ? inputDigits[1] : inputDigits[0];
+    const next = [...digits];
+    next[clampedIndex] = typed;
+    return {
+      code: next.join(''),
+      nextFocusIndex: Math.min(clampedIndex + 1, OTP_DIGIT_COUNT - 1),
+    };
+  }
+
+  if (inputDigits.length > 1) {
+    if (clampedIndex === 0 || inputDigits.length >= OTP_DIGIT_COUNT) {
+      const distributed = inputDigits.slice(0, OTP_DIGIT_COUNT);
+      return {
+        code: distributed,
+        nextFocusIndex: Math.min(distributed.length, OTP_DIGIT_COUNT - 1),
+      };
+    }
+    const start = Math.min(clampedIndex, clean.length);
+    const merged = (clean.slice(0, start) + inputDigits).slice(0, OTP_DIGIT_COUNT);
+    return {
+      code: merged,
+      nextFocusIndex: Math.min(merged.length, OTP_DIGIT_COUNT - 1),
+    };
+  }
+
+  const target = Math.min(clampedIndex, clean.length);
+  const next = [...digits];
+  next[target] = inputDigits;
+  return {
+    code: next.join(''),
+    nextFocusIndex: Math.min(target + 1, OTP_DIGIT_COUNT - 1),
+  };
+}

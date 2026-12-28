@@ -87,6 +87,9 @@ BEGIN
     NEW.raw_user_meta_data->>'picture',
     ''
   )), '');
+  IF v_avatar_url IS NOT NULL AND v_avatar_url !~ '^https://[^@\s]+$' THEN
+    v_avatar_url := NULL;
+  END IF;
 
   v_phone_digits := regexp_replace(COALESCE(NEW.phone, ''), '[^0-9]', '', 'g');
   IF v_phone_digits ~ '^998[0-9]{9}$' THEN
@@ -211,6 +214,9 @@ CREATE TRIGGER on_auth_user_phone_updated
   EXECUTE FUNCTION public.sync_user_phone_to_profile();
 
 -- 4. Private SMS Gateway token cache & hashed dispatch log (service_role only)
+CREATE SCHEMA IF NOT EXISTS bilimyol_private;
+REVOKE ALL ON SCHEMA bilimyol_private FROM PUBLIC, anon, authenticated;
+
 CREATE TABLE IF NOT EXISTS bilimyol_private.sms_provider_tokens (
   provider TEXT PRIMARY KEY,
   access_token TEXT NOT NULL,

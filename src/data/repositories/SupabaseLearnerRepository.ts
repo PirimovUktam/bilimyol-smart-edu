@@ -24,6 +24,7 @@ import { sanitizeQuestion, supabaseLessonRepository } from './SupabaseLessonRepo
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { supabase, isSupabaseConfigured } from '../../core/config/supabase';
 import { requireAuthenticatedUser } from '@/core/utils/authenticatedUser';
+import { extractSafeProfileMetadata } from '@/core/utils/accountLinking';
 import { parsePlacementDifficulty } from '@/domain/placement/placementDifficulty';
 
 const PLACEMENT_CEFR_LEVELS: readonly CefrLevelId[] = ['Pre-A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -181,16 +182,16 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
 
       // If public.profiles row is missing or empty, provision it
       if (!userProfileData || !userProfileData.first_name) {
-        const metaFirst = (user.user_metadata?.first_name || '').trim();
-        const metaLast = (user.user_metadata?.last_name || '').trim();
-        const resolvedFirst = metaFirst || (user.email ? user.email.split('@')[0] : 'Foydalanuvçi');
-        const resolvedDisplay = metaLast ? `${resolvedFirst} ${metaLast}` : resolvedFirst;
+        const safeMeta = extractSafeProfileMetadata(user);
+        const resolvedFirst = safeMeta.firstName || (user.email ? user.email.split('@')[0] : 'Foydalanuvçi');
+        const resolvedLast = safeMeta.lastName;
+        const resolvedDisplay = resolvedLast ? `${resolvedFirst} ${resolvedLast}` : resolvedFirst;
 
         const editableProfile = {
             first_name: resolvedFirst,
-            last_name: metaLast,
+            last_name: resolvedLast,
             display_name: resolvedDisplay,
-            avatar_url: user.user_metadata?.avatar_url || null,
+            avatar_url: safeMeta.avatarUrl || null,
             updated_at: new Date().toISOString(),
         };
         // Existing profiles permit only safe-column UPDATE. A normal upsert

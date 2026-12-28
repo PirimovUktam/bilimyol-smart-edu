@@ -1,6 +1,6 @@
 import { useRef, type ClipboardEvent, type KeyboardEvent } from 'react';
 import { useTranslation } from '@/core/locales/useTranslation';
-import { normalizeOtpCode, OTP_DIGIT_COUNT } from '@/core/utils/uzPhone';
+import { applyOtpSlotChange, normalizeOtpCode, OTP_DIGIT_COUNT } from '@/core/utils/uzPhone';
 
 interface OtpCodeInputProps {
   idPrefix?: string;
@@ -36,24 +36,11 @@ export function OtpCodeInput({
   };
 
   const handleChange = (index: number, raw: string) => {
-    const pastedDigits = raw.replace(/\D/g, '');
-    if (!pastedDigits) {
-      const next = [...digits];
-      next[index] = '';
-      onChange(next.join(''));
-      return;
+    const result = applyOtpSlotChange(clean, index, raw);
+    onChange(result.code);
+    if (result.nextFocusIndex !== index || result.code.length > clean.length) {
+      focusSlot(result.nextFocusIndex);
     }
-
-    if (pastedDigits.length > 1) {
-      const distributed = pastedDigits.slice(0, OTP_DIGIT_COUNT);
-      onChange(distributed);
-      focusSlot(Math.min(distributed.length, OTP_DIGIT_COUNT - 1));
-      return;
-    }
-
-    const next = [...digits];
-    next[index] = pastedDigits;
-    commitDigits(next, Math.min(index + 1, OTP_DIGIT_COUNT - 1));
   };
 
   const handleKeyDown = (index: number, event: KeyboardEvent<HTMLInputElement>) => {
@@ -66,6 +53,15 @@ export function OtpCodeInput({
       } else if (index > 0) {
         next[index - 1] = '';
         commitDigits(next, index - 1);
+      }
+      return;
+    }
+    if (event.key === 'Delete') {
+      event.preventDefault();
+      if (digits[index]) {
+        const next = [...digits];
+        next[index] = '';
+        onChange(next.join(''));
       }
       return;
     }

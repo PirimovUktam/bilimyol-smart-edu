@@ -122,7 +122,13 @@ export class EskizProvider implements SmsProvider {
       return { ok: false, provider: 'eskiz', errorCode: `eskiz_http_${response.status}` };
     }
 
-    const body = (await response.json().catch(() => null)) as { id?: string | number } | null;
+    const body = (await response.json().catch(() => null)) as {
+      id?: string | number;
+      status?: string;
+    } | null;
+    if (typeof body?.status === 'string' && body.status.toLowerCase() === 'error') {
+      return { ok: false, provider: 'eskiz', errorCode: 'eskiz_rejected' };
+    }
     return {
       ok: true,
       provider: 'eskiz',
@@ -200,6 +206,28 @@ export class TelegramGatewayProvider implements SmsProvider {
   }
 }
 
+export class FallbackSmsProvider implements SmsProvider {
+  readonly name: 'eskiz' | 'telegram';
+  private readonly primary: SmsProvider;
+  private readonly fallback: SmsProvider;
+
+  constructor(primary: SmsProvider, fallback: SmsProvider) {
+    this.primary = primary;
+    this.fallback = fallback;
+    this.name = primary.name;
+  }
+
+  async sendOtp(phoneE164: string, otp: string): Promise<SmsSendResult> {
+    try {
+      const primaryResult = await this.primary.sendOtp(phoneE164, otp);
+      if (primaryResult.ok) return primaryResult;
+    } catch {
+      // Fall through to secondary provider when primary transport fails.
+    }
+    return await this.fallback.sendOtp(phoneE164, otp);
+  }
+}
+
 export function decodeWebhookSecret(secret: string): Uint8Array {
   const cleaned = secret.trim().replace(/^v1,/, '').replace(/^whsec_/, '');
   const binary = atob(cleaned);
@@ -243,8 +271,10 @@ export async function verifyStandardWebhookSignature(options: {
 
   if (!secret || !webhookId || !webhookTimestamp || !webhookSignature) return false;
 
-  const ts = Number(webhookTimestamp);
-  if (!Number.isFinite(ts) || Math.abs(nowSeconds - ts) > toleranceSeconds) return false;
+  const trimmedTimestamp = webhookTimestamp.trim();
+  if (!/^\d+$/.test(trimmedTimestamp)) return false;
+  const ts = Number(trimmedTimestamp);
+  if (!Number.isSafeInteger(ts) || Math.abs(nowSeconds - ts) > toleranceSeconds) return false;
 
   let secretBytes: Uint8Array;
   try {
@@ -252,6 +282,7 @@ export async function verifyStandardWebhookSignature(options: {
   } catch {
     return false;
   }
+  if (secretBytes.length === 0) return false;
 
   const key = await crypto.subtle.importKey(
     'raw',

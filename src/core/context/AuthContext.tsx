@@ -1,4 +1,5 @@
 import { LocalizedError } from '@/core/locales/LocalizedError';
+import { translate } from '@/core/locales/useTranslation';
 import React, { createContext, useContext, useEffect, useState, useCallback, useRef } from 'react';
 import { User, Session } from '@supabase/supabase-js';
 import { supabase, isSupabaseConfigured } from '../config/supabase';
@@ -70,13 +71,12 @@ const defaultDemoProfile: UserProfile = {
 };
 
 const DEMO_SESSION_KEY = 'bilimyol_demo_session';
-const ACCOUNT_SUSPENDED_MESSAGE = 'Hisobingiz vaqtinça töxtatilgan. Ma’muriyat bilan boğlaning.';
 const profileColumns = 'id, first_name, last_name, display_name, username, email, avatar_url, role, account_status';
 const usernamePattern = /^[a-z0-9_]{3,24}$/;
 
-class AccountSuspendedError extends Error {
+class AccountSuspendedError extends LocalizedError {
   constructor() {
-    super(ACCOUNT_SUSPENDED_MESSAGE);
+    super('errors.accountSuspended', 'account_suspended');
     this.name = 'AccountSuspendedError';
   }
 }
@@ -117,12 +117,14 @@ interface ProfileFetchOptions {
 
 const DEFAULT_PLACEHOLDER_NAMES = new Set(['foydalanuvchi', 'foydalanuvçi', '']);
 
-function getEventIdentifier(sessionUser: User | null | undefined): string | undefined {
-  if (!sessionUser) return undefined;
+function getEventIdentifiers(sessionUser: User | null | undefined): string[] {
+  if (!sessionUser) return [];
+  const identifiers: string[] = [];
   const email = sessionUser.email?.toLowerCase().trim();
-  if (email) return email;
+  if (email) identifiers.push(email);
   const phone = canonicalizeAuthPhone(sessionUser.phone);
-  return phone ?? undefined;
+  if (phone) identifiers.push(phone);
+  return identifiers;
 }
 
 function isOAuthOrPhoneUser(sessionUser: User | null | undefined): boolean {
@@ -293,7 +295,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       }
 
       if (data && data.id === userId && data.account_status !== undefined && data.account_status !== 'active') {
-        setSuspendedMessage(ACCOUNT_SUSPENDED_MESSAGE);
+        setSuspendedMessage(translate('errors.accountSuspended'));
         activeUserId.current = null;
         setDemoRuntimeActive(false);
         storeDemoProfile(null);
@@ -370,9 +372,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       }
 
       // Missing/unavailable DB role is not permission to trust signup metadata.
-      throw new Error(options.provisionIfMissing
-        ? 'Profil serverda yaratildi, ammo authoritative roli öqilmadi. Qayta urinib köring.'
-        : 'Profil serverda topilmadi. Qayta urinib köring.');
+      throw new LocalizedError(
+        options.provisionIfMissing ? 'errors.profileCreatedRead' : 'errors.profileLoad',
+      );
     } catch (err) {
       if (err instanceof AccountSuspendedError) {
         if (options.throwOnError || options.throwOnSuspended) {
@@ -478,11 +480,11 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         }
         if (!newSession?.user && isDemoRuntimeActive()) return;
         if (signingOut.current !== null && newSession?.user) return;
-        const eventIdentifier = getEventIdentifier(newSession?.user);
+        const eventIdentifiers = getEventIdentifiers(newSession?.user);
         const pending = pendingAuth.current;
-        const isOwnAuthEvent = Boolean(pending && eventIdentifier && pending.identifier === eventIdentifier);
-        if (eventIdentifier && !isOwnAuthEvent && [...authOperations.current].some(
-          ([request, identifier]) => request !== authAction.current && identifier === eventIdentifier
+        const isOwnAuthEvent = Boolean(pending && eventIdentifiers.includes(pending.identifier));
+        if (eventIdentifiers.length > 0 && !isOwnAuthEvent && [...authOperations.current].some(
+          ([request, identifier]) => request !== authAction.current && eventIdentifiers.includes(identifier)
         )) return;
         authRevision.current++;
         if (event === 'SIGNED_OUT' || !newSession?.user) {
@@ -794,6 +796,12 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       return { error: new LocalizedError('errors.oauthInvalidRedirect', 'invalid_redirect') };
     }
 
+    // Clear any local demo session so cancelling Google OAuth returns cleanly to the callback error instead of demo workspace.
+    setDemoRuntimeActive(false);
+    storeDemoProfile(null);
+    setIsDemoMode(false);
+    setSuspendedMessage(null);
+
     try {
       const { data, error } = await supabase.auth.signInWithOAuth({
         provider: 'google',
@@ -803,11 +811,15 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           queryParams: {
             prompt: 'select_account',
           },
+          skipBrowserRedirect: true,
         },
       });
       if (error) return { error: authError(error, 'errors.oauthFailed') };
-      if (data?.url && !isSafeProviderRedirectUrl(data.url)) {
+      if (!data?.url || !isSafeProviderRedirectUrl(data.url)) {
         return { error: new LocalizedError('errors.oauthInvalidRedirect', 'invalid_redirect') };
+      }
+      if (typeof window !== 'undefined' && typeof window.location?.assign === 'function') {
+        window.location.assign(data.url);
       }
       return { error: null };
     } catch (err) {
