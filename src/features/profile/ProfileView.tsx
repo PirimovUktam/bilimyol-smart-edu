@@ -9,7 +9,9 @@ import { isStaffRole, useAuth, type UserProfile } from '@/core/context/AuthConte
 import { LocalizedError } from '@/core/locales/LocalizedError';
 import type { MessageKey } from '@/core/locales/messages';
 import { useTranslation } from '@/core/locales/useTranslation';
-import { usePreferences } from '@/core/preferences/preferences';
+import { usePreferences, toContentLanguage, type Language } from '@/core/preferences/preferences';
+import { getConnectedAuthProviders, type ConnectedAuthProvider } from '@/core/utils/accountLinking';
+import { formatUzPhoneDisplay } from '@/core/utils/uzPhone';
 import { disableWebPush, enableWebPush, getWebPushStatus, testWebPush, type WebPushStatus } from '@/core/services/webPush';
 import type { DailyTimeCommitment, InitialLevel, OnboardingGoal } from '@/core/types/common';
 import { normalizeUsername, USERNAME_MAX, validateUsername } from '@/core/utils/usernameRules';
@@ -99,7 +101,14 @@ type UsernameAvailabilityState = 'checking' | 'available' | 'taken' | 'reserved'
 
 function PersonalDetails({ profile, isDemoMode }: { profile: UserProfile; isDemoMode: boolean }) {
   const { t } = useTranslation();
-  const { updateProfile } = useAuth();
+  const { user, updateProfile } = useAuth();
+  const connectedProviders = isDemoMode ? [] : getConnectedAuthProviders(user);
+  const providerLabel = (provider: ConnectedAuthProvider): MessageKey =>
+    provider === 'phone'
+      ? 'profile.providerPhone'
+      : provider === 'google'
+        ? 'profile.providerGoogle'
+        : 'profile.providerEmail';
   const [draft, setDraft] = useState<Partial<DetailsDraft>>({});
   const [result, setResult] = useState<{ kind: 'error' | 'saved'; key: MessageKey } | null>(null);
   const [saving, setSaving] = useState(false);
@@ -230,7 +239,25 @@ function PersonalDetails({ profile, isDemoMode }: { profile: UserProfile; isDemo
         <ProfileAvatar key={profile.avatarUrl} name={name} source={profile.avatarUrl} />
         <div className="min-w-0">
           <p className="wrap-break-word font-extrabold text-ink">{name}</p>
-          <p className="wrap-anywhere text-sm text-slatefine">{profile.email}</p>
+          {profile.email && <p className="wrap-anywhere text-sm text-slatefine">{profile.email}</p>}
+          {profile.phone && (
+            <p className="font-mono text-sm text-slatefine">{formatUzPhoneDisplay(profile.phone)}</p>
+          )}
+          {!profile.email && !profile.phone && profile.username && (
+            <p className="text-sm text-slatefine">@{profile.username}</p>
+          )}
+          {connectedProviders.length > 0 && (
+            <div className="mt-1.5 flex flex-wrap items-center gap-1.5" aria-label={t('profile.connectedMethods')}>
+              {connectedProviders.map((provider) => (
+                <span
+                  key={provider}
+                  className="inline-flex items-center rounded-full border border-hairline bg-paper px-2 py-0.5 text-[11px] font-semibold text-slatefine"
+                >
+                  {t(providerLabel(provider))}
+                </span>
+              ))}
+            </div>
+          )}
           {isDemoMode && <p className="mt-0.5 text-xs font-semibold text-brand-dark">{t('profile.demo')}</p>}
         </div>
       </div>
@@ -466,10 +493,12 @@ function AccountSettings({ onSignOut, onReplayTour, onOpenHelp }: Pick<ProfileVi
           </h3>
           {isDemoMode ? <p className="text-sm text-slatefine">{t('profile.demoSecurity')}</p> : (
             <div className="flex flex-wrap gap-2">
-              <Button variant="outline" size="sm" isLoading={securityAction === 'email'} disabled={securityAction !== null}
-                onClick={() => void requestRecovery()} leftIcon={<KeyRound aria-hidden="true" className="size-4" />}>
-                {t('profile.password')}
-              </Button>
+              {Boolean(profile?.email) && (
+                <Button variant="outline" size="sm" isLoading={securityAction === 'email'} disabled={securityAction !== null}
+                  onClick={() => void requestRecovery()} leftIcon={<KeyRound aria-hidden="true" className="size-4" />}>
+                  {t('profile.password')}
+                </Button>
+              )}
               <Button variant="outline" size="sm" disabled={securityAction !== null} onClick={() => setDevicesOpen(true)}
                 leftIcon={<MonitorSmartphone aria-hidden="true" className="size-4" />}>
                 {t('profile.devices')}
@@ -534,7 +563,7 @@ function AppearancePreferences() {
   const [changingLanguage, setChangingLanguage] = useState(false);
   const [failed, setFailed] = useState(false);
 
-  const changeLanguage = async (next: 'uz' | 'ru') => {
+  const changeLanguage = async (next: Language) => {
     setChangingLanguage(true);
     setFailed(false);
     try {
@@ -553,9 +582,13 @@ function AppearancePreferences() {
         <div className="min-w-0">
           <label className="block text-sm font-bold" htmlFor="profile-language">{t('common.language')}</label>
           <select id="profile-language" className="form-input mt-1.5 px-3 font-normal" value={language} disabled={changingLanguage}
-            onChange={(event) => void changeLanguage(event.target.value === 'ru' ? 'ru' : 'uz')}>
+            onChange={(event) => {
+              const v = event.target.value;
+              void changeLanguage(v === 'ru' || v === 'en' ? v : 'uz');
+            }}>
             <option value="uz">Özbekça</option>
             <option value="ru">Русский</option>
+            <option value="en">English</option>
           </select>
         </div>
         <div className="min-w-0">
@@ -655,7 +688,7 @@ function DevicePushPreferences({ accountId, remindersEnabled }: { accountId: str
     setError(false);
     setTestSent(false);
     try {
-      if (next === 'enable') await enableWebPush(accountId, language);
+      if (next === 'enable') await enableWebPush(accountId, toContentLanguage(language));
       else if (next === 'disable') await disableWebPush(accountId);
       else {
         await testWebPush(accountId);

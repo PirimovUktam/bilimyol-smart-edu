@@ -3,10 +3,12 @@ import { useState, useEffect, useCallback, useRef, Suspense, lazy } from 'react'
 import { WelcomeView } from '@/features/auth/WelcomeView';
 import { ProductTourView } from '@/features/tour/ProductTourView';
 import {
+  hasAuthCallbackParams,
   hasCompletedProductTour,
   isRootWelcomeEntry,
   markProductTourCompleted,
 } from '@/core/preferences/productTour';
+import { toContentLanguage } from '@/core/preferences/preferences';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
@@ -52,6 +54,9 @@ const LazyForgotPasswordView = lazy(() =>
 );
 const LazyResetPasswordView = lazy(() =>
   import('@/features/auth/ResetPasswordView').then((m) => ({ default: m.ResetPasswordView }))
+);
+const LazyAuthCallbackView = lazy(() =>
+  import('@/features/auth/AuthCallbackView').then((m) => ({ default: m.AuthCallbackView }))
 );
 
 // Route-level code-splitting for heavy, rarely-opened surfaces. The marketing
@@ -116,7 +121,7 @@ const RouteFallback = () => {
 const views = [
   'pitch', 'demo', 'game', 'tour', 'course-selection', 'onboarding', 'placement', 'knowledge-map',
   'roadmap', 'lesson', 'dashboard', 'ai-tutor', 'progress', 'login', 'register',
-  'forgot-password', 'reset-password', 'profile', 'admin', 'welcome', 'help',
+  'forgot-password', 'reset-password', 'auth-callback', 'profile', 'admin', 'welcome', 'help',
 ] as const;
 
 type AppView = typeof views[number];
@@ -128,12 +133,23 @@ const readRoute = (): {
   planOrigin: 'roadmap' | 'profile' | null;
 } => {
   const { pathname, search, hash } = window.location;
-  const path = pathname.toLowerCase().slice(1);
+  const path = pathname.toLowerCase().replace(/^\/+|\/+$/g, '');
+  const normalizedPath = path === 'auth/callback' ? 'auth-callback' : path;
   const params = new URLSearchParams(search);
-  const candidates = [path, params.get('view'), hash.slice(1).toLowerCase()];
-  const view = candidates.find((candidate): candidate is AppView =>
+  const candidates = [normalizedPath, params.get('view'), hash.slice(1).toLowerCase()];
+  let view = candidates.find((candidate): candidate is AppView =>
     views.some((supported) => supported === candidate),
   ) ?? 'welcome';
+
+  // If Supabase OAuth falls back to the site root with ?code= or ?error=, handle via AuthCallbackView.
+  if (view === 'welcome' && hasAuthCallbackParams(window.location)) {
+    const hashParams = new URLSearchParams(hash.startsWith('#') ? hash.slice(1) : hash);
+    const type = (params.get('type') ?? hashParams.get('type') ?? '').toLowerCase();
+    if (type !== 'recovery') {
+      view = 'auth-callback';
+    }
+  }
+
   const from = params.get('from');
   return {
     view,
@@ -143,7 +159,7 @@ const readRoute = (): {
   };
 };
 
-const standaloneViews = new Set<AppView>(['welcome', 'tour', 'login', 'register', 'forgot-password', 'reset-password', 'pitch', 'demo', 'game', 'help']);
+const standaloneViews = new Set<AppView>(['welcome', 'tour', 'login', 'register', 'forgot-password', 'reset-password', 'auth-callback', 'pitch', 'demo', 'game', 'help']);
 const learningViews = new Set<AppView>(['lesson', 'placement', 'roadmap', 'knowledge-map', 'ai-tutor']);
 
 export { type AppView };
@@ -163,6 +179,8 @@ export function AppRouter() {
     let url: string;
     if (next === 'welcome') {
       url = '/';
+    } else if (next === 'auth-callback') {
+      url = '/auth/callback';
     } else if (next === 'help' && nextHelpTicket) {
       url = `/help?ticket=${encodeURIComponent(nextHelpTicket)}`;
     } else if (standaloneViews.has(next)) {
@@ -220,7 +238,7 @@ export function AppRouter() {
   const home: AppView = isAdmin ? 'admin' : 'dashboard';
 
   useEffect(() => {
-    if (pushAccount) void refreshWebPush(pushAccount, language).catch(() => {});
+    if (pushAccount) void refreshWebPush(pushAccount, toContentLanguage(language)).catch(() => {});
   }, [pushAccount, language]);
 
   useEffect(() => keepPendingNotification(notification), [notification]);
@@ -426,6 +444,8 @@ export function AppRouter() {
         return <LazyForgotPasswordView onNavigateLogin={login} />;
       case 'reset-password':
         return <LazyResetPasswordView onNavigateLogin={login} />;
+      case 'auth-callback':
+        return <LazyAuthCallbackView onNavigateLogin={login} />;
       case 'profile':
         return <LazyProfileView onSignOut={login} onChooseSubject={() => navigate('course-selection')}
           onOpenLearningPlan={() => navigate('onboarding', 'profile')} onReplayTour={() => navigate('tour')}

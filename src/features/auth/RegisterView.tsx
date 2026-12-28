@@ -1,11 +1,12 @@
 import { LocalizedError, displayError } from '@/core/locales/LocalizedError';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useState, type FormEvent } from 'react';
-import { ArrowLeft, ArrowRight, MailCheck } from 'lucide-react';
+import { ArrowLeft, ArrowRight, MailCheck, Phone } from 'lucide-react';
 import { useAuth } from '@/core/context/AuthContext';
 import { Button } from '@/presentation/components/Button';
 import { PasswordInput } from '@/presentation/components/PasswordInput';
 import { AuthLayout } from './AuthLayout';
+import { AuthLegalNotice } from './AuthLegalNotice';
 import { ConfirmationResend } from './ConfirmationResend';
 
 export function RegisterView({ onNavigateLogin }: { onNavigateLogin: () => void }) {
@@ -76,8 +77,13 @@ export function RegisterView({ onNavigateLogin }: { onNavigateLogin: () => void 
             rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>{t('auth.register')}</Button>
         </form>
       )}
-      <Button type="button" variant="ghost" className="mt-4 w-full" onClick={onNavigateLogin}
-        leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />}>{t('auth.backLogin')}</Button>
+      <div className="mt-4 space-y-2">
+        <Button type="button" variant="outline" className="w-full" onClick={onNavigateLogin}
+          leftIcon={<Phone aria-hidden="true" className="size-4 text-brand-dark" />}>{t('auth.continuePhoneOrGoogle')}</Button>
+        <Button type="button" variant="ghost" className="w-full" onClick={onNavigateLogin}
+          leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />}>{t('auth.backLogin')}</Button>
+      </div>
+      <AuthLegalNotice />
     </AuthLayout>
   );
 }
