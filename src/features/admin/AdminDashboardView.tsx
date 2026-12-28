@@ -1077,6 +1077,7 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ initialT
                     <option value="it">{t('admin.computerLiteracy')}</option>
                     <option value="logic">{t('admin.logic')}</option>
                     <option value="physics">Fizika</option>
+                    <option value="turkish">Turk tili</option>
                     <option value="other">{t('admin.other')}</option>
                   </select>
                 </div>

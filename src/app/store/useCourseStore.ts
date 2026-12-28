@@ -112,6 +112,11 @@ export const useCourseStore = create<CourseState>((set, get) => {
           invalidateCourseScopedState();
         }
         if (activeCourse) persistCourseId(activeCourse.id);
+        else if (profile) {
+          try {
+            if (typeof localStorage !== 'undefined') localStorage.removeItem(ACTIVE_COURSE_STORAGE_KEY);
+          } catch { /* server profile remains the source of truth */ }
+        }
         set({ courses, activeCourse, activeCourseSkills: skills, isLoading: false, error: null });
       } catch (err) {
         if (currentOperation !== operation) return;

@@ -7,6 +7,7 @@ import { SubjectType } from '@/core/types/common';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { supabase, isSupabaseConfigured } from '@/core/config/supabase';
 import { requireAuthenticatedUser } from '@/core/utils/authenticatedUser';
+import { parsePlacementDifficulty } from '@/domain/placement/placementDifficulty';
 
 const normalizeSubjectValue = (value: string): SubjectType | null => {
   const v = legacyUzbekSpelling(value.trim()).toLowerCase();
@@ -15,6 +16,7 @@ const normalizeSubjectValue = (value: string): SubjectType | null => {
   if (['it', 'code', 'programming', 'dasturlash'].includes(v)) return 'it';
   if (['logic', 'mantiq', 'mantiqiy', 'mantiqiy fikrlash'].includes(v)) return 'logic';
   if (['physics', 'fizika'].includes(v)) return 'physics';
+  if (['turkish', 'turk', 'turk tili', 'turkce'].includes(v)) return 'turkish';
   return null;
 };
 
@@ -31,6 +33,7 @@ export function mapCourseSubject(row: { id: string; subject?: string | null }): 
   const id = row.id.toLowerCase();
   if (id.includes('eng')) return 'english';
   if (id.includes('phys') || id.includes('fizik')) return 'physics';
+  if (id.includes('turkish') || id.includes('turk')) return 'turkish';
   if (id.includes('logic') || id.includes('mantiq')) return 'logic';
   if (id.includes('it') || id.includes('code') || id.includes('program')) return 'it';
   if (id.includes('math')) return 'mathematics';
@@ -187,7 +190,9 @@ export class SupabaseCourseRepository implements ICourseRepository {
         options: Array.isArray(q.options) ? q.options.map((text: string) => updatedCourseText(text, courseId)) : [],
         // The answer key is intentionally not exposed to the learner client.
         correctIndex: undefined,
-        difficulty: q.difficulty || 'medium',
+        ...(parsePlacementDifficulty(q.difficulty)
+          ? { difficulty: parsePlacementDifficulty(q.difficulty)! }
+          : {}),
         explanation: '',
         formulaLatex: q.formula_latex || undefined,
         audioSimText: q.audio_sim_text || undefined,

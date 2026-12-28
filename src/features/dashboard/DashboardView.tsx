@@ -796,6 +796,8 @@ export function DashboardView({
                   ? Monitor
                   : c.subject === 'logic'
                   ? Brain
+                  : c.subject === 'turkish'
+                  ? Languages
                   : Atom;
 
                 return (

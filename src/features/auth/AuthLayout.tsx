@@ -11,7 +11,7 @@ const features = [
   { icon: Sparkles, title: 'auth.explanations' as const },
 ];
 
-export function AuthLayout({ title, subtitle, children }: { title: string; subtitle?: string; children: ReactNode }) {
+export function AuthLayout({ title, subtitle, children }: { title: string; subtitle?: ReactNode; children: ReactNode }) {
   const { t } = useTranslation();
   return (
     <div className="mx-auto grid min-h-[calc(100dvh-62px)] max-w-360 items-stretch gap-4 p-3 lg:grid-cols-[minmax(0,1fr)_minmax(26rem,0.88fr)] lg:p-6">
@@ -45,15 +45,15 @@ export function AuthLayout({ title, subtitle, children }: { title: string; subti
         </div>
         <CreatorCredit tone="dark" />
       </aside>
-      <div className="fade-up flex items-center justify-center px-2 py-6 sm:px-8 sm:py-10">
-        <div className="w-full max-w-112 rounded-2xl border border-hairline bg-paper p-5 sm:p-9">
+      <div className="fade-up flex items-center justify-center px-2 py-5 sm:px-8 sm:py-10">
+        <div className="w-full max-w-112 rounded-2xl border border-hairline bg-paper p-5 shadow-[var(--surface-shadow)] sm:p-9">
           <div className="mb-6 lg:hidden"><BilimYolLogo variant="auto" showSubtitle={false} /></div>
           <header className="mb-6">
-            <span className="mb-2.5 inline-flex items-center gap-2 text-xs font-semibold text-slatefine">
+            <span className="highlight mb-3">
               <Sparkles aria-hidden="true" className="size-3.5" />
               BilimYöl Smart Edu
             </span>
-            <h1 className="heading text-3xl font-extrabold tracking-tight text-ink">{title}</h1>
+            <h1 className="heading text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">{title}</h1>
             {subtitle && <p className="mt-2 text-sm leading-relaxed text-slatefine">{subtitle}</p>}
           </header>
           {children}

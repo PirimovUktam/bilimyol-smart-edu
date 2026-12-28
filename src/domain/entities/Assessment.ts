@@ -29,6 +29,9 @@ export interface PlacementReviewAnswer extends QuestionAnswerSubmission {
   correctOption: string;
   explanation: string;
   explanationRu?: string;
+  skillId?: string;
+  cefrLevel?: Question['cefrLevel'];
+  difficulty?: Question['difficulty'];
 }
 
 export interface PlacementSession {

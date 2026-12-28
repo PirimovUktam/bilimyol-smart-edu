@@ -1,0 +1,24 @@
+{
+  "parseCases": [
+    {"input": "easy", "expected": "easy"},
+    {"input": "medium", "expected": "medium"},
+    {"input": "hard", "expected": "hard"},
+    {"input": "EASY", "expected": "easy"},
+    {"input": "Medium", "expected": "medium"},
+    {"input": "HARD", "expected": "hard"},
+    {"input": "  hard  ", "expected": "hard"},
+    {"input": null, "expected": null},
+    {"input": "", "expected": null},
+    {"input": "expert", "expected": null},
+    {"input": "unknown-value", "expected": null}
+  ],
+  "resolveCases": [
+    {"id": "A", "server": "easy", "local": "hard", "localIdMatch": true, "expected": "easy"},
+    {"id": "B", "server": "hard", "local": "easy", "localIdMatch": true, "expected": "hard"},
+    {"id": "C", "server": null, "local": "hard", "localIdMatch": true, "expected": "hard"},
+    {"id": "D", "server": "expert", "local": "easy", "localIdMatch": true, "expected": "easy"},
+    {"id": "E", "server": "expert", "local": "easy", "localIdMatch": false, "expected": null},
+    {"id": "F", "serverMissing": true, "local": "medium", "localIdMatch": true, "expected": "medium"},
+    {"id": "G", "server": null, "local": null, "localIdMatch": false, "expected": null}
+  ]
+}

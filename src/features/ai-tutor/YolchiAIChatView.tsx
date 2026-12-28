@@ -1,5 +1,6 @@
 import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
+import { toContentLanguage } from '@/core/preferences/preferences';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type FormEvent } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import { ArrowDown, ArrowRight, BookOpen, HelpCircle, Lightbulb, Plus, RefreshCw, Send, MessagesSquare, BookMarked } from 'lucide-react';
@@ -224,7 +225,7 @@ export function TutorConversation({
       const normalizedQuestionId = questionId?.trim() || undefined;
       const response = await tutor.askTutor({
         message: text,
-        language,
+        language: toContentLanguage(language),
         courseId,
         skillId,
         lessonId,

@@ -160,7 +160,7 @@ async function enterEnglishStarter(context) {
   }
 
   await click('Kiriş');
-  await heading('Xuş kelibsiz!');
+  await heading('Bilim olişni boşlang!');
   await click('Namuna hisobi bilan kiriş');
   await heading('Özingizga mos fanni tanlang');
   await click(/Ingliz tili fanini tanlaş/);

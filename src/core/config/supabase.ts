@@ -1,4 +1,5 @@
 import { createClient, SupabaseClient } from '@supabase/supabase-js';
+import { recordEarlyPasswordRecoveryUserId } from '@/core/runtime/earlyAuthEvents';
 
 export const isProduction = import.meta.env.PROD;
 export const rawSupabaseUrl = import.meta.env.VITE_SUPABASE_URL || '';
@@ -25,7 +26,13 @@ const FALLBACK_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.e30.mock-anon-key';
 const supabaseUrl = isSupabaseConfigured ? rawSupabaseUrl : FALLBACK_URL;
 const supabaseAnonKey = isSupabaseConfigured ? rawSupabaseKey : FALLBACK_KEY;
 
-export const supabaseProjectRef = supabaseUrl.replace(/^https?:\/\//, '').split('.')[0];
+export const supabaseProjectRef = (() => {
+  try {
+    return new URL(supabaseUrl).hostname.split('.')[0] || 'invalid-not-configured';
+  } catch {
+    return supabaseUrl.replace(/^https?:\/\//, '').split(/[/:.]/)[0] || 'invalid-not-configured';
+  }
+})();
 
 export const buildFingerprint = {
   isProduction,
@@ -50,6 +57,19 @@ export const supabase: SupabaseClient = createClient(supabaseUrl, supabaseAnonKe
     persistSession: true,
     autoRefreshToken: true,
     detectSessionInUrl: true,
+    flowType: 'pkce',
   },
 });
+
+// Capture PASSWORD_RECOVERY events emitted during initial URL exchange before React mounts
+// (e.g., while main.tsx awaits async RU/EN locale bundles).
+if (isSupabaseConfigured) {
+  supabase.auth.onAuthStateChange((event, session) => {
+    if (event === 'PASSWORD_RECOVERY' && session?.user?.id) {
+      recordEarlyPasswordRecoveryUserId(session.user.id);
+    } else if (event === 'SIGNED_OUT') {
+      recordEarlyPasswordRecoveryUserId(null);
+    }
+  });
+}
 

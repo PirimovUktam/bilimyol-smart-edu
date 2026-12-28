@@ -69,6 +69,17 @@ describe('BilimYo‘l Turkish Language Experience (CEFR A1–C2 + TYS B2–C1)',
     expect(course).not.toBeNull();
     expect(course?.id).toBe(TURKISH_COURSE.id);
     expect(course?.title).toBe('Turk tili');
+    expect(course?.subject).toBe('turkish');
+    expect(TURKISH_COURSE.subject).toBe('turkish');
+    const catalog = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content/turkish/catalog.json'), 'utf8')) as {
+      subject: string;
+      dbSubject: string;
+    };
+    expect(catalog.subject).toBe('turkish');
+    expect(catalog.dbSubject).toBe('turkish');
+    const generator = fs.readFileSync(path.join(process.cwd(), 'scripts/prepare-turkish.mjs'), 'utf8');
+    expect(generator).toContain("subject: 'turkish'");
+    expect(generator).not.toContain("subject: 'other'");
     expect(course?.skills).toHaveLength(6);
     expect(course?.lessons).toHaveLength(189);
     expect(TURKISH_MODULES).toHaveLength(27);

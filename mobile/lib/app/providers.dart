@@ -38,6 +38,10 @@ import '../domain/personalization/adaptive_question_selector.dart';
 import '../domain/personalization/learning_start.dart';
 
 import '../data/datasources/english/placement_questions_data.dart';
+import '../data/datasources/turkish_curriculum.dart';
+import '../domain/placement/placement_difficulty.dart';
+import '../domain/placement/placement_result_scoring.dart';
+import '../domain/placement/placement_rpc_mapping.dart';
 import '../data/services/i_ai_tutor_service.dart';
 import '../data/services/demo_ai_tutor_service.dart';
 import '../data/services/supabase_ai_tutor_service.dart';
@@ -827,6 +831,13 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
       return;
     }
     if (!isCurrent()) return;
+    if (allQuestions.any((question) => question.difficulty == null)) {
+      state = state.copyWith(
+        hasLoaded: true,
+        notice: 'Savol qiyinlik darajasi aniqlanmadi. Sessiyani qayta yuklang.',
+      );
+      return;
+    }
     final targetSkills = allQuestions.map((q) => q.skillId).toSet().toList();
     final perSkill = AdaptiveQuestionSelector.placementQuestionsPerSkill(
       courseId,
@@ -875,67 +886,36 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
           .loadProfile(isCurrent: isCurrent);
       if (!isCurrent()) return;
       final profile = ref.read(learnerStateNotifierProvider).valueOrNull;
-      final reviewSubmissions = completed.review
-          .map((answer) => answer.submission)
-          .toList(growable: false);
-      var placementQuestions = const <Question>[];
-      var computedScores = profile?.scoresByCourse[courseId] ?? {};
-      var overallScore = 0;
-      String? cefrLevel;
-      if (courseId == 'course_eng_01') {
-        try {
-          placementQuestions = await ref
-              .read(courseRepositoryProvider)
-              .getPlacementQuestions(courseId);
-        } catch (_) {
-          placementQuestions = englishPlacementQuestionsRaw;
-        }
-        if (!isCurrent()) return;
-        if (placementQuestions.isEmpty) {
-          placementQuestions = englishPlacementQuestionsRaw;
-        }
-        if (reviewSubmissions.isNotEmpty) {
-          computedScores = SkillScoringEngine.computePlacementScores(
-            courseId,
-            placementQuestions,
-            reviewSubmissions,
-          );
-          overallScore = SkillScoringEngine.computeOverallScore(computedScores);
-          cefrLevel = SkillScoringEngine.computeEnglishPlacementCefr(
-            placementQuestions,
-            reviewSubmissions,
-            completedNodeIds: profile?.completedNodeIds ?? const [],
-          );
-        } else {
-          overallScore = profile?.placementScoreByCourse[courseId] ?? 0;
-          final rawCefr =
-              profile?.placementCefrByCourse[courseId] ??
-              SkillScoringEngine.computeEnglishPlacementCefr(
-                placementQuestions,
-                reviewSubmissions,
-                completedNodeIds: profile?.completedNodeIds ?? const [],
-              );
-          cefrLevel = SkillScoringEngine.englishEntryTargetForCefr(
-            rawCefr,
-          ).cefrLevel;
-        }
-      } else {
-        final correctCount = reviewSubmissions.where((s) => s.isCorrect).length;
-        overallScore = reviewSubmissions.isEmpty
-            ? 0
-            : SkillScoringEngine.computeSkillScore(
-                correctCount,
-                reviewSubmissions.length,
-              );
+      var localBank = const <Question>[];
+      try {
+        localBank = await ref
+            .read(courseRepositoryProvider)
+            .getPlacementQuestions(courseId);
+      } catch (_) {
+        localBank = const [];
       }
+      if (!isCurrent()) return;
+      if (localBank.isEmpty && courseId == 'course_eng_01') {
+        localBank = englishPlacementQuestionsRaw;
+      }
+      if (localBank.isEmpty && courseId == 'course_turkish_01') {
+        localBank = turkishPlacementQuestions;
+      }
+      final scored = PlacementResultScoring.fromReview(
+        courseId: courseId,
+        reviews: completed.review,
+        localBank: localBank,
+        historicalScores: profile?.scoresByCourse[courseId] ?? const {},
+        completedNodeIds: profile?.completedNodeIds ?? const [],
+      );
       result = AssessmentResult(
         assessmentId: completed.attemptId,
         courseId: courseId,
-        submissions: reviewSubmissions,
-        computedScores: computedScores,
+        submissions: scored.submissions,
+        computedScores: scored.computedScores,
         weakestSkillId: completed.weakestSkillId,
-        overallScore: overallScore,
-        cefrLevel: cefrLevel,
+        overallScore: scored.overallScore,
+        cefrLevel: scored.cefrLevel,
         timestamp: completed.completedAt.millisecondsSinceEpoch,
         review: completed.review,
       );
@@ -947,13 +927,79 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
         if (!isCurrent()) return;
       }
     }
+    var currentQuestion = session.question;
+    if (currentQuestion != null) {
+      Question? localMatch;
+      try {
+        final bank = await ref
+            .read(courseRepositoryProvider)
+            .getPlacementQuestions(courseId);
+        for (final question in bank) {
+          if (question.id == currentQuestion.id) {
+            localMatch = question;
+            break;
+          }
+        }
+      } catch (_) {
+        localMatch = null;
+      }
+      if (localMatch == null && courseId == 'course_eng_01') {
+        for (final question in englishPlacementQuestionsRaw) {
+          if (question.id == currentQuestion.id) {
+            localMatch = question;
+            break;
+          }
+        }
+      }
+      if (localMatch == null && courseId == 'course_turkish_01') {
+        for (final question in turkishPlacementQuestions) {
+          if (question.id == currentQuestion.id) {
+            localMatch = question;
+            break;
+          }
+        }
+      }
+      final resolvedDifficulty = PlacementRpcMapping.readDifficulty(
+            resolvePlacementDifficulty(
+              currentQuestion.difficulty?.name,
+              localMatch?.difficulty?.name,
+            ),
+          );
+      if (session.result == null && resolvedDifficulty == null) {
+        state = PlacementState(
+          courseId: courseId,
+          allQuestions: const [],
+          history: const [],
+          submissions: const [],
+          sessionId: session.id,
+          currentQuestion: null,
+          questionNumber: session.questionNumber,
+          totalQuestionsToAsk: session.totalQuestions,
+          hasLoaded: true,
+          canRetake: session.canRetake,
+          notice: 'Savol qiyinlik darajasi aniqlanmadi. Sessiyani qayta yuklang.',
+        );
+        return;
+      }
+      currentQuestion = currentQuestion.copyWith(
+        skillId: localMatch == null
+            ? currentQuestion.skillId
+            : (PlacementRpcMapping.readSkillId(currentQuestion.skillId) ??
+                localMatch.skillId),
+        cefrLevel: localMatch == null
+            ? currentQuestion.cefrLevel
+            : (PlacementRpcMapping.readCefr(currentQuestion.cefrLevel) ??
+                localMatch.cefrLevel),
+        difficulty: resolvedDifficulty ?? currentQuestion.difficulty,
+      );
+    }
     state = PlacementState(
       courseId: courseId,
       allQuestions: const [],
       history: const [],
       submissions: result?.submissions ?? const [],
       sessionId: session.id,
-      currentQuestion: session.question,
+      currentQuestion: currentQuestion,
       questionNumber: session.questionNumber,
       totalQuestionsToAsk: session.totalQuestions,
       result: result,
@@ -980,6 +1026,12 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
   }) async {
     final currentQ = state.currentQuestion;
     if (currentQ == null || state.isSubmitting) return false;
+    if (currentQ.difficulty == null) {
+      state = state.copyWith(
+        notice: 'Savol qiyinlik darajasi aniqlanmadi. Sessiyani qayta yuklang.',
+      );
+      return false;
+    }
 
     // Rate limiting: prevent rapid-fire submission abuse on intermediate steps,
     // while never silently dropping a confirmed final submission.
@@ -1048,7 +1100,7 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
     final historyItem = AnswerHistoryItem(
       questionId: currentQ.id,
       skillId: currentQ.skillId,
-      difficulty: currentQ.difficulty,
+      difficulty: currentQ.difficulty!,
       isCorrect: isCorrect,
     );
 

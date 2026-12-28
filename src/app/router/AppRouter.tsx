@@ -3,10 +3,12 @@ import { useState, useEffect, useCallback, useRef, Suspense, lazy } from 'react'
 import { WelcomeView } from '@/features/auth/WelcomeView';
 import { ProductTourView } from '@/features/tour/ProductTourView';
 import {
+  hasAuthCallbackParams,
   hasCompletedProductTour,
   isRootWelcomeEntry,
   markProductTourCompleted,
 } from '@/core/preferences/productTour';
+import { toContentLanguage } from '@/core/preferences/preferences';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
@@ -52,6 +54,9 @@ const LazyForgotPasswordView = lazy(() =>
 );
 const LazyResetPasswordView = lazy(() =>
   import('@/features/auth/ResetPasswordView').then((m) => ({ default: m.ResetPasswordView }))
+);
+const LazyAuthCallbackView = lazy(() =>
+  import('@/features/auth/AuthCallbackView').then((m) => ({ default: m.AuthCallbackView }))
 );
 
 // Route-level code-splitting for heavy, rarely-opened surfaces. The marketing
@@ -104,6 +109,9 @@ const LazyProfileView = lazy(() =>
 const LazyHelpView = lazy(() =>
   import('@/features/help/HelpView').then((m) => ({ default: m.HelpView }))
 );
+const LazyLegalPageView = lazy(() =>
+  import('@/features/legal/LegalPageView').then((m) => ({ default: m.LegalPageView }))
+);
 
 
 const RouteFallback = () => {
@@ -116,7 +124,8 @@ const RouteFallback = () => {
 const views = [
   'pitch', 'demo', 'game', 'tour', 'course-selection', 'onboarding', 'placement', 'knowledge-map',
   'roadmap', 'lesson', 'dashboard', 'ai-tutor', 'progress', 'login', 'register',
-  'forgot-password', 'reset-password', 'profile', 'admin', 'welcome', 'help',
+  'forgot-password', 'reset-password', 'auth-callback', 'profile', 'admin', 'welcome', 'help',
+  'privacy', 'terms',
 ] as const;
 
 type AppView = typeof views[number];
@@ -128,12 +137,21 @@ const readRoute = (): {
   planOrigin: 'roadmap' | 'profile' | null;
 } => {
   const { pathname, search, hash } = window.location;
-  const path = pathname.toLowerCase().slice(1);
+  const path = pathname.toLowerCase().replace(/^\/+|\/+$/g, '');
+  const normalizedPath = path === 'auth/callback' ? 'auth-callback' : path;
   const params = new URLSearchParams(search);
-  const candidates = [path, params.get('view'), hash.slice(1).toLowerCase()];
-  const view = candidates.find((candidate): candidate is AppView =>
+  const candidates = [normalizedPath, params.get('view'), hash.slice(1).toLowerCase()];
+  let view = candidates.find((candidate): candidate is AppView =>
     views.some((supported) => supported === candidate),
   ) ?? 'welcome';
+
+  // If Supabase OAuth or email link falls back to the site root, route to the matching auth handler.
+  if (view === 'welcome' && hasAuthCallbackParams(window.location)) {
+    const hashParams = new URLSearchParams(hash.startsWith('#') ? hash.slice(1) : hash);
+    const type = (params.get('type') ?? hashParams.get('type') ?? '').toLowerCase();
+    view = type === 'recovery' ? 'reset-password' : 'auth-callback';
+  }
+
   const from = params.get('from');
   return {
     view,
@@ -143,7 +161,7 @@ const readRoute = (): {
   };
 };
 
-const standaloneViews = new Set<AppView>(['welcome', 'tour', 'login', 'register', 'forgot-password', 'reset-password', 'pitch', 'demo', 'game', 'help']);
+const standaloneViews = new Set<AppView>(['welcome', 'tour', 'login', 'register', 'forgot-password', 'reset-password', 'auth-callback', 'pitch', 'demo', 'game', 'help', 'privacy', 'terms']);
 const learningViews = new Set<AppView>(['lesson', 'placement', 'roadmap', 'knowledge-map', 'ai-tutor']);
 
 export { type AppView };
@@ -163,6 +181,8 @@ export function AppRouter() {
     let url: string;
     if (next === 'welcome') {
       url = '/';
+    } else if (next === 'auth-callback') {
+      url = '/auth/callback';
     } else if (next === 'help' && nextHelpTicket) {
       url = `/help?ticket=${encodeURIComponent(nextHelpTicket)}`;
     } else if (standaloneViews.has(next)) {
@@ -220,7 +240,7 @@ export function AppRouter() {
   const home: AppView = isAdmin ? 'admin' : 'dashboard';
 
   useEffect(() => {
-    if (pushAccount) void refreshWebPush(pushAccount, language).catch(() => {});
+    if (pushAccount) void refreshWebPush(pushAccount, toContentLanguage(language)).catch(() => {});
   }, [pushAccount, language]);
 
   useEffect(() => keepPendingNotification(notification), [notification]);
@@ -279,7 +299,7 @@ export function AppRouter() {
   }, [notification, waitingForNotification, isLoading, hasUsableAuth, isPasswordRecovery, readyLearner, pushAccount, navigate]);
 
   useEffect(() => {
-    if (isLoading || isShowcase || isTourView || view === 'game' || view === 'reset-password' || view === 'help') return;
+    if (isLoading || isShowcase || isTourView || view === 'game' || view === 'reset-password' || view === 'help' || view === 'privacy' || view === 'terms') return;
     if (isPasswordRecovery) navigate('reset-password', undefined, true);
     else if (!hasUsableAuth && (isWorkspace || (notification && view === 'welcome'))) navigate('login', undefined, true);
     else if (hasUsableAuth && !isWorkspace) {
@@ -381,7 +401,7 @@ export function AppRouter() {
       );
     }
     if (isWorkspace && learnerId && view !== 'admin' && view !== 'profile' && (!learnerProfile || readyLearner !== learnerId)) return <RouteFallback />;
-    if (!isWorkspace && !isShowcase && !isTourView && view !== 'game' && view !== 'reset-password' && view !== 'help' && hasUsableAuth) return <RouteFallback />;
+    if (!isWorkspace && !isShowcase && !isTourView && view !== 'game' && view !== 'reset-password' && view !== 'help' && view !== 'privacy' && view !== 'terms' && hasUsableAuth) return <RouteFallback />;
 
     switch (view) {
       case 'welcome':
@@ -425,7 +445,31 @@ export function AppRouter() {
       case 'forgot-password':
         return <LazyForgotPasswordView onNavigateLogin={login} />;
       case 'reset-password':
-        return <LazyResetPasswordView onNavigateLogin={login} />;
+        return <LazyResetPasswordView onNavigateLogin={login} onNavigateForgotPassword={() => navigate('forgot-password')} />;
+      case 'privacy':
+        return (
+          <LazyLegalPageView
+            kind="privacy"
+            isSignedIn={hasUsableAuth}
+            onBack={() => navigate(hasUsableAuth ? home : 'welcome')}
+            onNavigateLogin={() => navigate('login')}
+            onNavigateHelp={() => navigate('help')}
+            onNavigateOther={() => navigate('terms')}
+          />
+        );
+      case 'terms':
+        return (
+          <LazyLegalPageView
+            kind="terms"
+            isSignedIn={hasUsableAuth}
+            onBack={() => navigate(hasUsableAuth ? home : 'welcome')}
+            onNavigateLogin={() => navigate('login')}
+            onNavigateHelp={() => navigate('help')}
+            onNavigateOther={() => navigate('privacy')}
+          />
+        );
+      case 'auth-callback':
+        return <LazyAuthCallbackView onNavigateLogin={login} />;
       case 'profile':
         return <LazyProfileView onSignOut={login} onChooseSubject={() => navigate('course-selection')}
           onOpenLearningPlan={() => navigate('onboarding', 'profile')} onReplayTour={() => navigate('tour')}
@@ -546,6 +590,28 @@ export function AppRouter() {
             >
               {t('help.title')}
             </button>
+            <span aria-hidden="true">·</span>
+            <a
+              href="/privacy"
+              onClick={(event) => {
+                event.preventDefault();
+                navigate('privacy');
+              }}
+              className="inline-flex min-h-11 items-center px-1.5 font-bold text-brand-dark hover:underline dark:text-brand"
+            >
+              {t('auth.privacyPolicy')}
+            </a>
+            <span aria-hidden="true">·</span>
+            <a
+              href="/terms"
+              onClick={(event) => {
+                event.preventDefault();
+                navigate('terms');
+              }}
+              className="inline-flex min-h-11 items-center px-1.5 font-bold text-brand-dark hover:underline dark:text-brand"
+            >
+              {t('auth.termsOfService')}
+            </a>
           </footer>
         )}
       </div>

@@ -144,7 +144,9 @@ void main() {
       QuestionAnswerSubmission(questionId: question.id, selectedIndex: 0, isCorrect: true),
     ]);
     expect(result.assessmentId, 'persisted-placement');
-    expect(result.computedScores['skill_math_algebra']?.score, 73);
+    expect(result.computedScores['skill_math_algebra']?.score, 0);
+    expect(result.overallScore, 0);
+    expect((await repository.getProfile()).scoresByCourse['course_math_01']?['skill_math_algebra']?.score, 73);
     expect(repository.savedPlacement?.submissions.single.isCorrect, isFalse);
     expect(repository.placementSaves, 1);
     expect(repository.auditWrites, 0);

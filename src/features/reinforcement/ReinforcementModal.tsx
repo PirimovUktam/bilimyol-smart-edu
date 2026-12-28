@@ -1,4 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
+import { toContentLanguage } from '@/core/preferences/preferences';
 import React, { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import confetti from 'canvas-confetti';
@@ -226,7 +227,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
         activeQuestion,
         selectedIdx ?? 0,
         overrideAnswer,
-        language,
+        toContentLanguage(language),
       );
     } catch {
       setFeedbackState('answering');

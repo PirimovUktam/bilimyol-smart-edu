@@ -123,6 +123,8 @@ export const uz = {
     openCourse: "{title} kursini oçiş",
     masteredTopics: "{count} ta mavzu",
     resendCountdown: "Qayta söraş: {seconds} soniya",
+    otpResendCountdown: "Qayta yuboriş: {seconds} soniya",
+    otpDigitAria: "Tasdiqlaş kodining {index}-raqami",
     activitySummary: "Oxirgi {days} kunda {minutes} daqiqa",
     minutes: "{count} daqiqa",
     days: "{count} kun",
@@ -155,6 +157,23 @@ export const uz = {
     passwordConnection: "Parolni yangilaş xizmatiga ulanib bölmadi.",
     profileMissing: "Profil topilmadi",
     profileSave: "Profil serverda saqlanmadi. Qayta urinib köring.",
+    invalidPhone: "Telefon raqamini töliq kiriting: +998 dan keyin 9 ta raqam.",
+    smsSendFailed: "SMS kodni yuborib bölmadi. Birozdan söng qayta urinib köring.",
+    smsRateLimit: "SMS sörovlari çegarasiga yetdingiz. Biroz kutib, qayta urinib köring.",
+    smsProviderUnavailable: "SMS xizmati hozirça faol emas. Google yoki email orqali kiring.",
+    phoneAuthUnavailable: "Telefon raqami orqali kiriş hozirça öçirilgan. Google yoki email orqali kiring.",
+    phoneNotConfirmed: "Telefon raqamingiz hali tasdiqlanmagan. Yangi SMS kod sörang.",
+    phoneExists: "Bu telefon raqam bilan hisob allaqaçon mavjud.",
+    otpInvalid: "Tasdiqlaş kodi notöğri. 6 xonali kodni tekşirib qayta kiriting.",
+    otpExpired: "Tasdiqlaş kodi muddati tugagan. Yangi SMS kod yuboring.",
+    emailLinkInvalid: "Email tasdiqlaş havolasi notöğri yoki muddati tugagan. Yangi havola sörang.",
+    networkOffline: "Internet aloqasi uzilgan. Ulanişni tekşirib qayta urinib köring.",
+    oauthCancelled: "Google orqali kiriş bekor qilindi. Istagan payt qayta urinib körişingiz mumkin.",
+    oauthProviderUnavailable: "Google orqali kiriş hozirça ulanmagan. Telefon yoki email orqali kiring.",
+    oauthInvalidRedirect: "Google yönaltiriş manzili sozlamasida xatolik bor. Qayta urinib köring.",
+    oauthFailed: "Google orqali kirib bölmadi. Qayta urinib köring.",
+    captchaFailed: "Xavfsizlik tekşiruvi tasdiqlanmadi. Qayta urinib köring.",
+    accountSuspended: "Hisobingiz vaqtinça töxtatilgan. Ma’muriyat bilan boğlaning.",
   },
   shell: {
     logoDescription: "AI yordamida şaxsiylaştirilgan ta’lim",
@@ -316,6 +335,11 @@ export const uz = {
     usernameChecking: "Tekşirilmoqda…",
     usernameAvailable: "Bu username böş.",
     save: "Profilni saqlaş",
+    phone: "Telefon raqami",
+    connectedMethods: "Ulangan kiriş usullari",
+    providerPhone: "Telefon (SMS)",
+    providerGoogle: "Google",
+    providerEmail: "Email",
     security: "Xavfsizlik",
     demoSecurity: "Parol va qurilmalar sozlamalari şaxsiy hisobda mavjud.",
     password: "Parolni yangilaş",
@@ -769,6 +793,7 @@ export const uz = {
     english: "Söz va iboralarni örganib, ularni gaplarda qöllaysiz.",
     it: "Kompyuter, hujjatlar, internet va raqamli xavfsizlikni amaliy maşqlar bilan örganasiz.",
     physics: "Fizik hodisalarni virtual laboratoriya va masalalar orqali çuqur özlaştirasiz.",
+    turkish: "Turk tili sözlari, tinglaş va gaplarni kurs tartibida örganasiz.",
     other: "Mavzularni kurs tartibida, birma-bir örganasiz.",
     examHint: "Oçiq nazorat darsi bölsa, reja uni oldinroq körsatadi.",
     practiceHint: "Natijalaringiz qiyin mavzuni körsatsa, unga oid maşqlar oldinga ötadi.",
@@ -963,6 +988,9 @@ export const uz = {
     checkingRecovery: "Tiklaş havolasi tekşirilmoqda…",
     noRecovery: "Faol tiklaş havolasi topilmadi",
     requestNewRecovery: "Kiriş sahifasidan yangi tiklaş havolasini söraşingiz mumkin.",
+    recoveryCrossDeviceTitle: "Havolani avvalgi brauzerda oçing",
+    recoveryCrossDeviceDescription: "Bu tiklaş havolasini sörov yuborilgan brauzerda oçing yoki yangi havola sörang.",
+    requestNewRecoveryLink: "Yangi havola söraş",
     logoutFailed: "Sessiyani tugatib bölmadi. Qayta urinib köring.",
     resendConfirmation: "Tasdiqlaş xatini qayta söraş",
     resendAccepted: "Sörov qabul qilindi. Tasdiqlaş kutilayotgan hisob bölsa, poçtangiz va spam papkasini tekşiring.",
@@ -995,6 +1023,39 @@ export const uz = {
     about: 'BilimYöl haqida', aiEducation: 'AI yordamida ta’lim', sloganStart: 'Darslik emas —', sloganEnd: 'şaxsiy ta’lim yöli.',
     introduction: 'Noldan boşlang yoki bilimingizga mos mavzuni tanlang. Qisqa darslar bilan öz sur’atingizda örganing.',
     levelPath: 'Darajangizga mos ta’lim yöli', exercises: 'Interaktiv dars va maşqlar', explanations: 'Yölçi AI bilan bosqiçli tuşuntiriş',
+    startLearning: 'Bilim olişni boşlang!',
+    signInOrCreate: 'Hisobingizga kiring yoki yangi hisob yarating',
+    phoneLabel: 'Telefon raqami',
+    phonePlaceholder: '90 123 45 67',
+    phoneHint: '+998 dan keyin 9 ta raqam kiriting. Yangi hisob avtomatik yaratiladi.',
+    sendSmsCode: 'SMS kod yuboriş',
+    sendingSms: 'SMS yuborilmoqda…',
+    smsSentStatus: 'SMS kod yuborildi',
+    verifyPhoneTitle: 'Telefon raqamingizni tasdiqlang',
+    verifyPhoneDescription: '6 xonali SMS kod şu raqamga yuborildi:',
+    otpCodeLabel: '6 xonali tasdiqlaş kodi',
+    otpVerifyAction: 'Tasdiqlaş va kiriş',
+    otpVerifying: 'Kod tekşirilmoqda…',
+    otpResend: 'SMS kodni qayta yuboriş',
+    changePhone: 'Telefon raqamini özgartiriş',
+    continueWithGoogle: 'Google orqali davom etiş',
+    googleRedirecting: 'Google sahifasiga ötilmoqda…',
+    useEmailLogin: 'Email va parol orqali kiriş',
+    usePhoneLogin: 'Telefon raqami orqali kiriş',
+    emailLoginSubtitle: 'Mavjud email va parolingiz bilan hisobingizga kiring.',
+    restoringSession: 'Sessiya tiklanmoqda…',
+    preparingProfile: 'Profil tayyorlanmoqda…',
+    callbackTitle: 'Hisob tekşirilmoqda',
+    callbackRetry: 'Qayta uriniş',
+    emailLinkVerified: 'Email havolasi tasdiqlandi. Davom etiş uçun hisobingizga kiring.',
+    termsNoticePrefix: 'Davom etiş orqali siz',
+    termsOfService: 'Foydalaniş şartlari',
+    termsAnd: 'va',
+    privacyPolicy: 'Maxfiylik siyosati',
+    termsNoticeSuffix: 'bilan tanişganingizni tasdiqlaysiz.',
+    termsSummary: 'BilimYöl ta’lim platformasi öquvçilar uçun xavfsiz şaxsiy hisob taqdim etadi. Hisob ma’lumotlaringizni uçinçi şaxslarga bermang va faqat öz hisobingizdan foydalaning.',
+    privacySummary: 'Telefon raqami va Google profili faqat xavfsiz autentifikatsiya hamda öquv natijalaringizni saqlaş uçun işlatiladi. Telefon raqamingiz reklama, analitika yoki oçiq loglarga yozilmaydi.',
+    continuePhoneOrGoogle: 'Telefon yoki Google orqali tezkor kiriş',
   },
   tour: {
     eyebrow: "BilimYöl bilan tanişing",
@@ -1042,21 +1103,68 @@ export const uz = {
     replayFromProfile: "Taniştiruvni qayta köriş",
     replayFromProfileDesc: "BilimYöl qanday işlaşini uç sahnali qisqa namoyişda qayta köring.",
   },
+  legal: {
+    lastUpdatedLabel: "Oxirgi yangilaniş:",
+    lastUpdatedDate: "2026-12-29",
+    backToLogin: "Kiriş sahifasiga qaytiş",
+    backToApp: "Ilovaga qaytiş",
+    helpCenterLink: "Yordam markazi (/help)",
+    privacyTitle: "Maxfiylik siyosati",
+    privacySubtitle: "BilimYöl foydalanuvçi ma’lumotlarini qanday töplaşi, saqlaşi va himoya qilişi haqida qisqa va aniq ma’lumot.",
+    privacyCollectTitle: "Qanday ma’lumotlar töplanadi",
+    privacyCollectBody: "Hisob yaratiş va öqiş jarayonini yuritib boriş uçun ism va familiya, email manzili, telefon raqami (telefon orqali kiriş yoqilgan bölsa), Google orqali kirilganda Google hisobidagi ism, email va profil rasmi, şuningdek tanlangan fanlar va dars natijalari saqlanadi.",
+    privacyUseTitle: "Ma’lumotlardan foydalaniş maqsadi",
+    privacyUseBody: "Ma’lumotlar faqat hisobga kiriş va öquv natijalaringizni saqlaş uçun işlatiladi. Biz şaxsiy ma’lumotlarni sotmaymiz va reklama maqsadida uçinçi şaxslarga bermaymiz. Telefon raqami analitika tizimlariga yoki oçiq loglarga yozilmaydi.",
+    privacyStorageTitle: "Saqlaş va öçiriş",
+    privacyStorageBody: "Hisob va öquv ma’lumotlari Supabase bulut xizmatida himoyalangan holda saqlanadi. Istalgan vaqtda hisobingizni va şaxsiy ma’lumotlaringizni öçirişni sörab murojaat qilişingiz mumkin.",
+    privacyMinorsTitle: "Voyaga yetmagan öquvçilar",
+    privacyMinorsBody: "BilimYöl öquvçilari 18 yoşdan kiçik bölişi mumkin. Voyaga yetmagan foydalanuvçilar platformadan ota-onalari yoki qonuniy vakillari xabardorligida foydalanişlari tavsiya etiladi.",
+    privacyContactTitle: "Boğlaniş",
+    privacyContactBody: "Maxfiylik yoki ma’lumotlarni öçiriş böyiça savollar uçun ilova içidagi Yordam markazi (/help) orqali murojaat qiling yoki oktamtatu@gmail.com manziliga yozing.",
+    termsTitle: "Foydalaniş şartlari",
+    termsSubtitle: "BilimYöl ta’lim platformasidan foydalanişning asosiy va tuşunarli qoidalari.",
+    termsUseTitle: "Ruxsat etilgan foydalaniş",
+    termsUseBody: "Platforma faqat şaxsiy ta’lim va maşq qiliş uçun möljallangan. Tizim işiga xalaqit beriş, boşqa foydalanuvçilar hisobiga ruxsatsiz kiriş yoki avtomatlaştirilgan hujumlar uyuştiriş taqiqlanadi.",
+    termsAccountTitle: "Hisob mas’uliyati",
+    termsAccountBody: "Kiriş ma’lumotlari, parol va tasdiqlaş kodlarini sir saqlaş foydalanuvçining mas’uliyatidir. Qoidabuzarlik aniqlansa, hisob vaqtinça töxtatilişi mumkin.",
+    termsContentTitle: "Ta’lim materiallari",
+    termsContentBody: "Darslar, diagnostika natijalari va Yölçi AI izohlari öqişga yordam beriş uçun taqdim etiladi. Ular rasmiy davlat imtihoni yoki xalqaro sertifikat örnini bosmaydi.",
+    termsContactTitle: "Boğlaniş",
+    termsContactBody: "Foydalaniş şartlari böyiça savollar uçun Yordam markazi (/help) orqali murojaat qiling yoki oktamtatu@gmail.com manziliga yozing.",
+  },
 } as const;
 
 export type Translated<T> = { [K in keyof T]: T[K] extends string ? string : Translated<T[K]> };
+export type PartialTranslated<T> = { [K in keyof T]?: T[K] extends string ? string : PartialTranslated<T[K]> };
 export type MessageKey = { [N in keyof typeof uz]: `${N}.${keyof typeof uz[N] & string}` }[keyof typeof uz];
 let russian: Translated<typeof uz> | undefined;
-let loading: Promise<void> | undefined;
+let english: PartialTranslated<typeof uz> | undefined;
+let loadingRu: Promise<void> | undefined;
+let loadingEn: Promise<void> | undefined;
 
 export function loadRussian(): Promise<void> {
-  return loading ??= import('./messages.ru').then(({ ru }) => { russian = ru; }).catch((error: unknown) => {
-    loading = undefined;
+  return loadingRu ??= import('./messages.ru').then(({ ru }) => { russian = ru; }).catch((error: unknown) => {
+    loadingRu = undefined;
     throw error;
   });
 }
 
-export function message(language: 'uz' | 'ru', key: MessageKey): string {
+export function loadEnglish(): Promise<void> {
+  return loadingEn ??= import('./messages.en').then(({ en }) => { english = en; }).catch((error: unknown) => {
+    loadingEn = undefined;
+    throw error;
+  });
+}
+
+export function message(language: 'uz' | 'ru' | 'en', key: MessageKey): string {
   const [namespace, name] = key.split('.') as [keyof typeof uz, string];
-  return (language === 'ru' ? russian ?? uz : uz)[namespace][name as never];
+  if (language === 'ru') {
+    return (russian ?? uz)[namespace][name as never];
+  }
+  if (language === 'en') {
+    const enNs = english?.[namespace] as Record<string, string | undefined> | undefined;
+    const translated = enNs?.[name];
+    if (typeof translated === 'string' && translated.length > 0) return translated;
+  }
+  return uz[namespace][name as never];
 }

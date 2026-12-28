@@ -137,7 +137,7 @@ class _DemoIssuedVariantRecord {
       'dialogueContext': question.dialogueContext,
       'matchPairs': question.matchPairs.map((p) => p.toJson()).toList(),
       'orderedTokens': question.orderedTokens,
-      'difficulty': question.difficulty.name,
+      'difficulty': question.difficulty?.name,
       'formulaLatex': question.formulaLatex,
     },
     'privateKey': {
@@ -171,8 +171,7 @@ class _DemoIssuedVariantRecord {
         QuestionMode.multipleChoice;
     final diffName = qm['difficulty'] as String?;
     final diff =
-        QuestionDifficulty.values.where((v) => v.name == diffName).firstOrNull ??
-        QuestionDifficulty.medium;
+        QuestionDifficulty.values.where((v) => v.name == diffName).firstOrNull;
     List<WordMatchPair> parsePairs(dynamic val) => val is List
         ? val
               .whereType<Map>()

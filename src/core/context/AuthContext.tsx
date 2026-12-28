@@ -1,15 +1,27 @@
 import { LocalizedError } from '@/core/locales/LocalizedError';
+import type { MessageKey } from '@/core/locales/messages';
+import { translate } from '@/core/locales/useTranslation';
 import React, { createContext, useContext, useEffect, useState, useCallback, useRef } from 'react';
 import { User, Session } from '@supabase/supabase-js';
 import { supabase, isSupabaseConfigured } from '../config/supabase';
+import { isPhoneAuthEnabled } from '../config/authFeatures';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useCourseStore, ACTIVE_COURSE_STORAGE_KEY } from '@/app/store/useCourseStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { useLessonStore } from '@/app/store/useLessonStore';
 import { usePlacementStore } from '@/app/store/usePlacementStore';
 import { isDemoRuntimeActive, setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
+import { consumeEarlyPasswordRecoveryUserId } from '@/core/runtime/earlyAuthEvents';
 import { clearTutorHistory } from '@/core/runtime/tutorHistory';
-import { authError } from '@/core/utils/authErrors';
+import { authError, extractRetryAfterSeconds } from '@/core/utils/authErrors';
+import { extractSafeProfileMetadata } from '@/core/utils/accountLinking';
+import { processEmailTokenHashCallback } from '@/core/utils/emailTokenHash';
+import {
+  getSafeOAuthCallbackUrl,
+  isSafeProviderRedirectUrl,
+  type SupportedEmailTokenHashType,
+} from '@/core/utils/oauthRedirect';
+import { canonicalizeAuthPhone, normalizeOtpCode, normalizeUzPhoneToE164, OTP_DIGIT_COUNT } from '@/core/utils/uzPhone';
 import { getJwtSessionId, touchDeviceSession } from '@/core/services/deviceSessions';
 import { disableWebPush } from '@/core/services/webPush';
 
@@ -27,6 +39,7 @@ export interface UserProfile {
   lastName: string;
   username: string | null;
   email: string;
+  phone?: string | null;
   avatarUrl?: string;
   role?: AppRole;
   accountStatus?: 'active' | 'suspended';
@@ -41,8 +54,15 @@ interface AuthContextType {
   isPasswordRecovery: boolean;
   suspendedMessage: string | null;
   clearSuspendedMessage: () => void;
+  authLinkError: Error | null;
+  clearAuthLinkError: () => void;
+  authLinkStatus: MessageKey | null;
+  clearAuthLinkStatus: () => void;
   signIn: (email: string, password: string) => Promise<{ error: Error | null; profile?: UserProfile | null }>;
   signUp: (email: string, password: string, firstName: string, lastName: string) => Promise<{ error: Error | null; requiresEmailConfirmation?: boolean }>;
+  sendPhoneOtp: (phone: string) => Promise<{ error: Error | null; phone?: string; retryAfterSeconds?: number }>;
+  verifyPhoneOtp: (phone: string, code: string) => Promise<{ error: Error | null; profile?: UserProfile | null }>;
+  signInWithGoogle: () => Promise<{ error: Error | null }>;
   signOut: (scope?: 'local' | 'global') => Promise<void>;
   resetPassword: (email: string) => Promise<{ error: Error | null }>;
   resendConfirmation: (email: string) => Promise<{ error: Error | null }>;
@@ -63,13 +83,12 @@ const defaultDemoProfile: UserProfile = {
 };
 
 const DEMO_SESSION_KEY = 'bilimyol_demo_session';
-const ACCOUNT_SUSPENDED_MESSAGE = 'Hisobingiz vaqtinça töxtatilgan. Ma’muriyat bilan boğlaning.';
 const profileColumns = 'id, first_name, last_name, display_name, username, email, avatar_url, role, account_status';
 const usernamePattern = /^[a-z0-9_]{3,24}$/;
 
-class AccountSuspendedError extends Error {
+class AccountSuspendedError extends LocalizedError {
   constructor() {
-    super(ACCOUNT_SUSPENDED_MESSAGE);
+    super('errors.accountSuspended', 'account_suspended');
     this.name = 'AccountSuspendedError';
   }
 }
@@ -98,12 +117,38 @@ function storeDemoProfile(profile: UserProfile | null) {
 }
 
 interface ProfileFetchOptions {
+  phone?: string | null;
+  userMetadata?: Pick<User, 'user_metadata'> | null;
   provisionIfMissing?: {
     firstName: string;
     lastName: string;
   };
   throwOnError?: boolean;
   throwOnSuspended?: boolean;
+}
+
+const DEFAULT_PLACEHOLDER_NAMES = new Set(['foydalanuvchi', 'foydalanuvçi', '']);
+
+function getEventIdentifiers(sessionUser: User | null | undefined): string[] {
+  if (!sessionUser) return [];
+  const identifiers: string[] = [];
+  const email = sessionUser.email?.toLowerCase().trim();
+  if (email) identifiers.push(email);
+  const phone = canonicalizeAuthPhone(sessionUser.phone);
+  if (phone) identifiers.push(phone);
+  return identifiers;
+}
+
+function isOAuthOrPhoneUser(sessionUser: User | null | undefined): boolean {
+  if (!sessionUser) return false;
+  if (sessionUser.phone) return true;
+  const provider = typeof sessionUser.app_metadata?.provider === 'string'
+    ? sessionUser.app_metadata.provider.toLowerCase()
+    : '';
+  if (provider === 'google' || provider === 'phone') return true;
+  return Array.isArray(sessionUser.identities) && sessionUser.identities.some(
+    (identity) => identity?.provider === 'google' || identity?.provider === 'phone',
+  );
 }
 
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
@@ -116,18 +161,30 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const [isDemoMode, setIsDemoMode] = useState<boolean>(false);
   const [isPasswordRecovery, setIsPasswordRecovery] = useState(false);
   const [suspendedMessage, setSuspendedMessage] = useState<string | null>(null);
+  const [authLinkError, setAuthLinkError] = useState<Error | null>(null);
+  const [authLinkStatus, setAuthLinkStatus] = useState<MessageKey | null>(null);
   const profileRequest = useRef(0);
   const authRevision = useRef(0);
   const authAction = useRef(0);
   const activeUserId = useRef<string | null>(null);
-  const pendingAuth = useRef<{ request: number; email: string; userId?: string } | null>(null);
+  const pendingAuth = useRef<{ request: number; identifier: string; userId?: string } | null>(null);
   // Entries live only until their action settles, including canceled SDK calls.
   const authOperations = useRef(new Map<number, string>());
   const signingOut = useRef<number | null>(null);
   const recoveryUserId = useRef<string | null>(null);
+  const otpRequestInFlight = useRef(false);
+  const verifyingTokenHash = useRef<SupportedEmailTokenHashType | null>(null);
 
   const clearSuspendedMessage = useCallback(() => {
     setSuspendedMessage(null);
+  }, []);
+
+  const clearAuthLinkError = useCallback(() => {
+    setAuthLinkError(null);
+  }, []);
+
+  const clearAuthLinkStatus = useCallback(() => {
+    setAuthLinkStatus(null);
   }, []);
 
   const setRecoveryUser = useCallback((userId: string | null) => {
@@ -165,17 +222,22 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     setProfile(null);
     setIsDemoMode(false);
     setRecoveryUser(null);
+    setAuthLinkError(null);
+    setAuthLinkStatus(null);
     setIsLoading(false);
   }, [clearSessionStores, invalidatePendingAuth, setRecoveryUser]);
 
-  const beginAuthAction = (email: string) => {
+  const beginAuthAction = (identifier: string) => {
     const request = ++authAction.current;
     authRevision.current++;
     profileRequest.current++;
     setDemoRuntimeActive(false);
     storeDemoProfile(null);
-    pendingAuth.current = { request, email: email.toLowerCase().trim() };
-    authOperations.current.set(request, pendingAuth.current.email);
+    const normalizedId = identifier.startsWith('+')
+      ? (canonicalizeAuthPhone(identifier) ?? identifier.trim())
+      : identifier.toLowerCase().trim();
+    pendingAuth.current = { request, identifier: normalizedId };
+    authOperations.current.set(request, pendingAuth.current.identifier);
     // A previous account's data must not render while another login is pending.
     if (activeUserId.current || profile) clearSessionStores();
     activeUserId.current = null;
@@ -185,6 +247,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     setIsDemoMode(false);
     setRecoveryUser(null);
     setSuspendedMessage(null);
+    setAuthLinkError(null);
+    setAuthLinkStatus(null);
     setIsLoading(true);
     return request;
   };
@@ -215,24 +279,32 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       }
 
       if (!data && options.provisionIfMissing) {
+        const safeMeta = extractSafeProfileMetadata(options.userMetadata);
         const firstName = options.provisionIfMissing.firstName.trim()
+          || safeMeta.firstName
           || (email ? email.split('@')[0] : 'Foydalanuvçi');
-        const lastName = options.provisionIfMissing.lastName.trim();
+        const lastName = options.provisionIfMissing.lastName.trim() || safeMeta.lastName;
         const displayName = lastName ? `${firstName} ${lastName}` : firstName;
 
         // The trigger is authoritative for role. This fallback deliberately
         // inserts only self-owned, non-privileged profile columns.
+        const insertPayload: Record<string, string> = {
+          id: userId,
+          first_name: firstName,
+          last_name: lastName,
+          display_name: displayName,
+          email: email || '',
+        };
+        if (safeMeta.avatarUrl) {
+          insertPayload.avatar_url = safeMeta.avatarUrl;
+        }
+
         const { error: provisionError } = await supabase
           .from('profiles')
-          .insert({
-            id: userId,
-            first_name: firstName,
-            last_name: lastName,
-            display_name: displayName,
-            email: email || '',
-          });
+          .insert(insertPayload);
 
-        if (provisionError) {
+        // Idempotent recovery: if the DB trigger inserted concurrently (23505), re-read the row.
+        if (provisionError && provisionError.code !== '23505') {
           throw new LocalizedError('errors.profileCreate');
         }
 
@@ -250,7 +322,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       }
 
       if (data && data.id === userId && data.account_status !== undefined && data.account_status !== 'active') {
-        setSuspendedMessage(ACCOUNT_SUSPENDED_MESSAGE);
+        setSuspendedMessage(translate('errors.accountSuspended'));
         activeUserId.current = null;
         setDemoRuntimeActive(false);
         storeDemoProfile(null);
@@ -271,14 +343,52 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       if (data && data.id === userId && (APP_ROLES as readonly string[]).includes(data.role)) {
         // Authoritative role from public.profiles
         const userRole = data.role as NonNullable<UserProfile['role']>;
-        const resolvedFirst = data.first_name || (email ? email.split('@')[0] : 'Foydalanuvçi');
+        let resolvedFirst = data.first_name || (email ? email.split('@')[0] : 'Foydalanuvçi');
+        let resolvedLast = data.last_name || '';
+        let resolvedAvatar = data.avatar_url || '';
+
+        // Best-effort first-login hydration for OAuth users whose DB trigger wrote a placeholder name.
+        // Never sends privileged columns (role, account_status, email).
+        if (options.userMetadata) {
+          const safeMeta = extractSafeProfileMetadata(options.userMetadata);
+          const hasPlaceholderName = DEFAULT_PLACEHOLDER_NAMES.has((data.first_name ?? '').trim().toLowerCase());
+          const patch: Record<string, string> = {};
+          if (hasPlaceholderName && safeMeta.firstName) {
+            patch.first_name = safeMeta.firstName;
+            if (!resolvedLast && safeMeta.lastName) patch.last_name = safeMeta.lastName;
+            patch.display_name = [safeMeta.firstName, patch.last_name ?? resolvedLast].filter(Boolean).join(' ');
+          }
+          if (!resolvedAvatar && safeMeta.avatarUrl) {
+            patch.avatar_url = safeMeta.avatarUrl;
+          }
+          if (Object.keys(patch).length > 0) {
+            try {
+              const table = supabase.from('profiles') as unknown as {
+                update?: (values: Record<string, string>) => { eq: (col: string, val: string) => PromiseLike<{ error: unknown }> };
+              };
+              if (typeof table.update === 'function') {
+                const { error: hydrateError } = await table.update({ ...patch, updated_at: new Date().toISOString() }).eq('id', userId);
+                if (!hydrateError && isCurrent()) {
+                  if (patch.first_name) resolvedFirst = patch.first_name;
+                  if (patch.last_name) resolvedLast = patch.last_name;
+                  if (patch.avatar_url) resolvedAvatar = patch.avatar_url;
+                }
+              }
+            } catch {
+              // Authoritative DB profile remains valid even if metadata hydration is skipped.
+            }
+          }
+        }
+
+        const resolvedPhone = canonicalizeAuthPhone(options.phone);
         const userProfile: UserProfile = {
           id: data.id,
           firstName: resolvedFirst,
-          lastName: data.last_name || '',
+          lastName: resolvedLast,
           username: data.username ?? null,
           email: data.email || email,
-          avatarUrl: data.avatar_url || '',
+          ...(resolvedPhone ? { phone: resolvedPhone } : {}),
+          avatarUrl: resolvedAvatar,
           role: userRole,
           ...(data.account_status === 'active' ? { accountStatus: 'active' as const } : {}),
         };
@@ -289,9 +399,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       }
 
       // Missing/unavailable DB role is not permission to trust signup metadata.
-      throw new Error(options.provisionIfMissing
-        ? 'Profil serverda yaratildi, ammo authoritative roli öqilmadi. Qayta urinib köring.'
-        : 'Profil serverda topilmadi. Qayta urinib köring.');
+      throw new LocalizedError(
+        options.provisionIfMissing ? 'errors.profileCreatedRead' : 'errors.profileLoad',
+      );
     } catch (err) {
       if (err instanceof AccountSuspendedError) {
         if (options.throwOnError || options.throwOnSuspended) {
@@ -323,7 +433,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     const { data: userData } = await supabase.auth.getUser();
     if (revision !== authRevision.current || userId !== activeUserId.current) return null;
     if (userData.user?.id === userId) {
-      return await fetchProfile(userData.user.id, userData.user.email ?? '');
+      return await fetchProfile(userData.user.id, userData.user.email ?? '', {
+        phone: userData.user.phone,
+      });
     }
     return null;
   }, [fetchProfile, isDemoMode, profile]);
@@ -352,6 +464,86 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           return;
         }
 
+        if (typeof window !== 'undefined' && typeof supabase.auth.verifyOtp === 'function') {
+          const tokenHashOutcome = await processEmailTokenHashCallback({
+            search: window.location?.search ?? '',
+            hash: window.location?.hash ?? '',
+            verifyOtp: (params) => supabase.auth.verifyOtp(params),
+            onStart: (type) => {
+              verifyingTokenHash.current = type;
+            },
+            onFinish: () => {
+              verifyingTokenHash.current = null;
+            },
+          });
+
+          if (tokenHashOutcome.handled) {
+            if (!isCurrentStartup()) return;
+            if (!tokenHashOutcome.ok) {
+              setAuthLinkError(tokenHashOutcome.error);
+              setAuthLinkStatus(null);
+              setDemoRuntimeActive(false);
+              setIsDemoMode(false);
+              setIsLoading(false);
+              return;
+            }
+            if (tokenHashOutcome.session?.user) {
+              const verifiedSession = tokenHashOutcome.session;
+              const verifiedUser = verifiedSession.user;
+              startupHandledUserId = verifiedUser.id;
+              if (isDemoRuntimeActive()) clearSessionStores();
+              activeUserId.current = verifiedUser.id;
+              storeDemoProfile(null);
+              setDemoRuntimeActive(false);
+              setIsDemoMode(false);
+              setAuthLinkError(null);
+              setAuthLinkStatus(null);
+              setSession(verifiedSession);
+              setUser(verifiedUser);
+              if (tokenHashOutcome.isRecovery) {
+                setRecoveryUser(verifiedUser.id);
+              }
+              const safeMeta = extractSafeProfileMetadata(verifiedUser);
+              await fetchProfile(verifiedUser.id, verifiedUser.email ?? '', {
+                phone: verifiedUser.phone,
+                userMetadata: verifiedUser,
+                provisionIfMissing: { firstName: safeMeta.firstName, lastName: safeMeta.lastName },
+              });
+              return;
+            }
+            // Sessionless email_change confirmation (e.g., cross-device link or double_confirm_changes).
+            const { data: postVerifySessionData } = await supabase.auth.getSession();
+            if (!isCurrentStartup()) return;
+            if (!postVerifySessionData.session?.user) {
+              setAuthLinkError(null);
+              setAuthLinkStatus('auth.emailLinkVerified');
+              setDemoRuntimeActive(false);
+              setIsDemoMode(false);
+              setIsLoading(false);
+              return;
+            }
+            const existingUser = postVerifySessionData.session.user;
+            startupHandledUserId = existingUser.id;
+            activeUserId.current = existingUser.id;
+            storeDemoProfile(null);
+            setDemoRuntimeActive(false);
+            setIsDemoMode(false);
+            setAuthLinkError(null);
+            setAuthLinkStatus(null);
+            setSession(postVerifySessionData.session);
+            setUser(existingUser);
+            const safeMeta = extractSafeProfileMetadata(existingUser);
+            await fetchProfile(existingUser.id, existingUser.email ?? '', {
+              phone: existingUser.phone,
+              userMetadata: existingUser,
+              ...(isOAuthOrPhoneUser(existingUser)
+                ? { provisionIfMissing: { firstName: safeMeta.firstName, lastName: safeMeta.lastName } }
+                : {}),
+            });
+            return;
+          }
+        }
+
         const { data } = await supabase.auth.getSession();
         if (isCurrentStartup()) {
           activeUserId.current = data.session?.user.id ?? null;
@@ -361,7 +553,18 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
             startupHandledUserId = data.session.user.id;
             storeDemoProfile(null);
             setDemoRuntimeActive(false);
-            await fetchProfile(data.session.user.id, data.session.user.email ?? '');
+            const sessionUser = data.session.user;
+            if (consumeEarlyPasswordRecoveryUserId(sessionUser.id)) {
+              setRecoveryUser(sessionUser.id);
+            }
+            const safeMeta = extractSafeProfileMetadata(sessionUser);
+            await fetchProfile(sessionUser.id, sessionUser.email ?? '', {
+              phone: sessionUser.phone,
+              userMetadata: sessionUser,
+              ...(isOAuthOrPhoneUser(sessionUser)
+                ? { provisionIfMissing: { firstName: safeMeta.firstName, lastName: safeMeta.lastName } }
+                : {}),
+            });
           } else {
             clearSessionStores();
             restoreDemo();
@@ -387,11 +590,17 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         }
         if (!newSession?.user && isDemoRuntimeActive()) return;
         if (signingOut.current !== null && newSession?.user) return;
-        const eventEmail = newSession?.user.email?.toLowerCase();
+        if (
+          verifyingTokenHash.current !== null &&
+          (event === 'SIGNED_IN' || event === 'PASSWORD_RECOVERY')
+        ) {
+          return; // initAuth owns the authoritative recovery/profile setup for token_hash verification.
+        }
+        const eventIdentifiers = getEventIdentifiers(newSession?.user);
         const pending = pendingAuth.current;
-        const isOwnAuthEvent = Boolean(pending && pending.email === eventEmail);
-        if (eventEmail && !isOwnAuthEvent && [...authOperations.current].some(
-          ([request, email]) => request !== authAction.current && email === eventEmail
+        const isOwnAuthEvent = Boolean(pending && eventIdentifiers.includes(pending.identifier));
+        if (eventIdentifiers.length > 0 && !isOwnAuthEvent && [...authOperations.current].some(
+          ([request, identifier]) => request !== authAction.current && eventIdentifiers.includes(identifier)
         )) return;
         authRevision.current++;
         if (event === 'SIGNED_OUT' || !newSession?.user) {
@@ -405,6 +614,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         }
         const changedAccount = activeUserId.current !== newSession.user.id;
         if (event === 'PASSWORD_RECOVERY') {
+          consumeEarlyPasswordRecoveryUserId(newSession.user.id);
           setRecoveryUser(newSession.user.id);
         } else if (changedAccount) {
           setRecoveryUser(null);
@@ -432,7 +642,15 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         // Keep this callback synchronous; DB reads can need the auth session lock.
         queueMicrotask(() => {
           if (mounted && revision === authRevision.current && activeUserId.current === newSession.user.id) {
-            void fetchProfile(newSession.user.id, newSession.user.email ?? '');
+            const sessionUser = newSession.user;
+            const safeMeta = extractSafeProfileMetadata(sessionUser);
+            void fetchProfile(sessionUser.id, sessionUser.email ?? '', {
+              phone: sessionUser.phone,
+              userMetadata: sessionUser,
+              ...(isOAuthOrPhoneUser(sessionUser)
+                ? { provisionIfMissing: { firstName: safeMeta.firstName, lastName: safeMeta.lastName } }
+                : {}),
+            });
           }
         });
       });
@@ -593,6 +811,150 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     }
   };
 
+  const sendPhoneOtp = async (
+    phoneInput: string,
+  ): Promise<{ error: Error | null; phone?: string; retryAfterSeconds?: number }> => {
+    if (!isPhoneAuthEnabled()) {
+      return { error: new LocalizedError('errors.phoneAuthUnavailable', 'phone_auth_disabled') };
+    }
+    if (signingOut.current !== null) return { error: staleActionError() };
+    const normalizedPhone = normalizeUzPhoneToE164(phoneInput);
+    if (!normalizedPhone) return { error: new LocalizedError('errors.invalidPhone', 'invalid_phone') };
+    if (!isSupabaseConfigured) return { error: new LocalizedError('errors.unavailable') };
+    if (otpRequestInFlight.current) {
+      return { error: new LocalizedError('errors.rateLimit', 'duplicate_request') };
+    }
+
+    otpRequestInFlight.current = true;
+    try {
+      const { error } = await supabase.auth.signInWithOtp({
+        phone: normalizedPhone,
+        options: {
+          shouldCreateUser: true,
+        },
+      });
+      if (error) {
+        return {
+          error: authError(error, 'errors.smsSendFailed'),
+          retryAfterSeconds: extractRetryAfterSeconds(error),
+        };
+      }
+      return { error: null, phone: normalizedPhone };
+    } catch (err) {
+      return { error: authError(err, 'errors.smsSendFailed') };
+    } finally {
+      otpRequestInFlight.current = false;
+    }
+  };
+
+  const verifyPhoneOtp = async (
+    phoneInput: string,
+    codeInput: string,
+  ): Promise<{ error: Error | null; profile?: UserProfile | null }> => {
+    if (!isPhoneAuthEnabled()) {
+      return { error: new LocalizedError('errors.phoneAuthUnavailable', 'phone_auth_disabled') };
+    }
+    if (signingOut.current !== null) return { error: staleActionError() };
+    const normalizedPhone = normalizeUzPhoneToE164(phoneInput);
+    if (!normalizedPhone) return { error: new LocalizedError('errors.invalidPhone', 'invalid_phone') };
+    const token = normalizeOtpCode(codeInput);
+    if (token.length !== OTP_DIGIT_COUNT) {
+      return { error: new LocalizedError('errors.otpInvalid', 'otp_invalid') };
+    }
+    if (!isSupabaseConfigured) return { error: new LocalizedError('errors.unavailable') };
+
+    const request = beginAuthAction(normalizedPhone);
+    try {
+      const { data: authData, error } = await supabase.auth.verifyOtp({
+        phone: normalizedPhone,
+        token,
+        type: 'sms',
+      });
+      if (request !== authAction.current) return { error: staleActionError() };
+      if (error || !authData.user || !authData.session) {
+        return { error: authError(error, 'errors.otpInvalid') };
+      }
+      if (pendingAuth.current?.userId && pendingAuth.current.userId !== authData.user.id) {
+        return { error: staleActionError() };
+      }
+      activeUserId.current = authData.user.id;
+      setUser(authData.user);
+      setSession(authData.session);
+      const safeMeta = extractSafeProfileMetadata(authData.user);
+      const resolved = await fetchProfile(
+        authData.user.id,
+        authData.user.email ?? '',
+        {
+          phone: canonicalizeAuthPhone(authData.user.phone) ?? normalizedPhone,
+          userMetadata: authData.user,
+          provisionIfMissing: { firstName: safeMeta.firstName, lastName: safeMeta.lastName },
+          throwOnSuspended: true,
+          throwOnError: true,
+        },
+      );
+      if (request !== authAction.current) return { error: staleActionError() };
+      return resolved
+        ? { error: null, profile: resolved }
+        : { error: new LocalizedError('errors.profileLoad') };
+    } catch (err) {
+      if (err instanceof AccountSuspendedError) {
+        return { error: err };
+      }
+      return { error: request !== authAction.current ? staleActionError() : authError(err, 'errors.otpInvalid') };
+    } finally {
+      authOperations.current.delete(request);
+      if (request === authAction.current) {
+        pendingAuth.current = null;
+        setIsLoading(false);
+      }
+    }
+  };
+
+  const signInWithGoogle = async (): Promise<{ error: Error | null }> => {
+    if (signingOut.current !== null) return { error: staleActionError() };
+    if (!isSupabaseConfigured) return { error: new LocalizedError('errors.unavailable') };
+
+    const redirectTo = getSafeOAuthCallbackUrl();
+    if (!redirectTo) {
+      return { error: new LocalizedError('errors.oauthInvalidRedirect', 'invalid_redirect') };
+    }
+
+    // Clear any local demo session so cancelling Google OAuth returns cleanly to the callback error instead of demo workspace.
+    if (isDemoMode || isDemoRuntimeActive()) {
+      clearSessionStores();
+    }
+    setDemoRuntimeActive(false);
+    storeDemoProfile(null);
+    setIsDemoMode(false);
+    setSuspendedMessage(null);
+    setAuthLinkError(null);
+    setAuthLinkStatus(null);
+
+    try {
+      const { data, error } = await supabase.auth.signInWithOAuth({
+        provider: 'google',
+        options: {
+          redirectTo,
+          scopes: 'openid email profile',
+          queryParams: {
+            prompt: 'select_account',
+          },
+          skipBrowserRedirect: true,
+        },
+      });
+      if (error) return { error: authError(error, 'errors.oauthFailed') };
+      if (!data?.url || !isSafeProviderRedirectUrl(data.url)) {
+        return { error: new LocalizedError('errors.oauthInvalidRedirect', 'invalid_redirect') };
+      }
+      if (typeof window !== 'undefined' && typeof window.location?.assign === 'function') {
+        window.location.assign(data.url);
+      }
+      return { error: null };
+    } catch (err) {
+      return { error: authError(err, 'errors.oauthFailed') };
+    }
+  };
+
   const signOut = async (scope: 'local' | 'global' = 'local') => {
     if (!isSupabaseConfigured || isDemoMode) {
       clearAuthState();
@@ -745,8 +1107,15 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         isPasswordRecovery,
         suspendedMessage,
         clearSuspendedMessage,
+        authLinkError,
+        clearAuthLinkError,
+        authLinkStatus,
+        clearAuthLinkStatus,
         signIn,
         signUp,
+        sendPhoneOtp,
+        verifyPhoneOtp,
+        signInWithGoogle,
         signOut,
         resetPassword,
         resendConfirmation,

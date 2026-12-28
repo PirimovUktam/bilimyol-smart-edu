@@ -103,7 +103,7 @@ export const TURKISH_COURSE: Course = {
   id: raw.id,
   title: raw.title,
   ...(raw.titleRu ? { titleRu: raw.titleRu } : {}),
-  subject: 'other',
+  subject: 'turkish',
   description: raw.description,
   ...(raw.descriptionRu ? { descriptionRu: raw.descriptionRu } : {}),
   iconName: raw.iconName,

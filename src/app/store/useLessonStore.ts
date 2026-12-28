@@ -14,7 +14,7 @@ import type {
   LessonQuestionVariantState,
   RequestQuestionVariantResult,
 } from '@/domain/repositories/ILearnerRepository';
-import { usePreferences } from '@/core/preferences/preferences';
+import { toContentLanguage, usePreferences } from '@/core/preferences/preferences';
 
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
@@ -843,7 +843,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         }
         attemptKey = pendingMasteryAnswer.key;
       }
-      const language = usePreferences.getState().language;
+      const language = toContentLanguage(usePreferences.getState().language);
       const result = await useCase.execute(question, selectedIndex, currentLesson.id, attemptKey, language);
       if (pendingMasteryAnswer?.key === attemptKey) pendingMasteryAnswer = null;
       if (!isCurrent()) return null;
@@ -985,7 +985,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         }
         attemptKey = pendingMasteryAnswer.key;
       }
-      const language = usePreferences.getState().language;
+      const language = toContentLanguage(usePreferences.getState().language);
       const result = await useCase.executeText(question, trimmed, currentLesson.id, attemptKey, language);
       if (pendingMasteryAnswer?.key === attemptKey) pendingMasteryAnswer = null;
       if (!isCurrent()) return null;
@@ -1142,7 +1142,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     try {
       const useCase = new SubmitLessonAnswerUseCase(supabaseLearnerRepository);
       if (!isCurrent()) return null;
-      const language = usePreferences.getState().language;
+      const language = toContentLanguage(usePreferences.getState().language);
       const result = await useCase.executeStructured(
         question,
         {
@@ -1273,7 +1273,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     try {
       const useCase = new SubmitLessonAnswerUseCase(supabaseLearnerRepository);
       if (!isCurrent()) return null;
-      const language = usePreferences.getState().language;
+      const language = toContentLanguage(usePreferences.getState().language);
       const result = await useCase.executeSelfAssessed(
         question,
         trimmed,

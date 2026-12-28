@@ -1,0 +1,55 @@
+{
+  "english": {
+    "courseId": "course_eng_01",
+    "answers": [
+      {"questionId": "q_eng_place_vocab_a1", "skillId": "skill_eng_vocab", "cefrLevel": "A1", "difficulty": "easy", "isCorrect": true},
+      {"questionId": "q_eng_place_vocab_a2", "skillId": "skill_eng_vocab", "cefrLevel": "A2", "difficulty": "medium", "isCorrect": true},
+      {"questionId": "q_eng_place_listening_a1", "skillId": "skill_eng_listening", "cefrLevel": "A1", "difficulty": "easy", "isCorrect": false}
+    ],
+    "expectedOverall": 67,
+    "expectedSkills": {"skill_eng_vocab": 100, "skill_eng_listening": 0},
+    "expectedCefr": "Pre-A1"
+  },
+  "physics": {
+    "courseId": "course_physics_01",
+    "answers": [
+      {"questionId": "q_live_phys_01_easy", "skillId": "skill_phys_01", "cefrLevel": null, "difficulty": "easy", "isCorrect": true},
+      {"questionId": "q_live_phys_01_hard", "skillId": "skill_phys_01", "cefrLevel": null, "difficulty": "hard", "isCorrect": false},
+      {"questionId": "q_live_phys_02_medium", "skillId": "skill_phys_02", "cefrLevel": null, "difficulty": "medium", "isCorrect": true}
+    ],
+    "expectedOverall": 67,
+    "expectedSkills": {"skill_phys_01": 50, "skill_phys_02": 100},
+    "expectedCefr": null
+  },
+  "logic": {
+    "courseId": "course_logic",
+    "answers": [
+      {"questionId": "q_logic_puz_01", "skillId": "skill_logic_puzzles", "cefrLevel": null, "difficulty": "easy", "isCorrect": true},
+      {"questionId": "q_logic_pat_01", "skillId": "skill_logic_patterns", "cefrLevel": null, "difficulty": "medium", "isCorrect": false}
+    ],
+    "expectedOverall": 50,
+    "expectedSkills": {"skill_logic_puzzles": 100, "skill_logic_patterns": 0},
+    "expectedCefr": null
+  },
+  "turkish": {
+    "courseId": "course_turkish_01",
+    "answers": [
+      {"questionId": "q_tr_place_01", "skillId": "skill_tr_speaking", "cefrLevel": "A1", "difficulty": "easy", "isCorrect": true},
+      {"questionId": "q_tr_place_02", "skillId": "skill_tr_speaking", "cefrLevel": "B1", "difficulty": "medium", "isCorrect": false},
+      {"questionId": "q_tr_place_07", "skillId": "skill_tr_vocab", "cefrLevel": "A2", "difficulty": "easy", "isCorrect": true}
+    ],
+    "expectedOverall": 67,
+    "expectedSkills": {"skill_tr_speaking": 50, "skill_tr_vocab": 100},
+    "expectedCefr": "A2"
+  },
+  "mixedUnknownSkill": {
+    "courseId": "course_eng_01",
+    "answers": [
+      {"questionId": "q_eng_place_grammar_a1", "skillId": "skill_eng_grammar", "cefrLevel": "A1", "difficulty": "easy", "isCorrect": true},
+      {"questionId": "q_server_only_item", "skillId": null, "cefrLevel": null, "difficulty": "hard", "isCorrect": false}
+    ],
+    "expectedOverall": 50,
+    "expectedSkills": {"skill_eng_grammar": 100},
+    "expectedCefr": "A1"
+  }
+}

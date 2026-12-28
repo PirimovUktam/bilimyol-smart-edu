@@ -26,10 +26,13 @@ try {
   await new Promise((resolve) => server.httpServer.close(resolve));
 }
 if (!process.exitCode) {
-  const pilot = spawn(process.execPath, ['tests/e2e/pilot-knowledge-map.mjs'], {
-    stdio: 'inherit',
-    env: process.env,
-  });
-  const [pilotExit] = await once(pilot, 'exit');
-  process.exitCode = pilotExit ?? 1;
+  for (const standalone of ['tests/e2e/pilot-knowledge-map.mjs', 'tests/e2e/auth-phone-google.mjs']) {
+    const child = spawn(process.execPath, [standalone], {
+      stdio: 'inherit',
+      env: process.env,
+    });
+    const [childExit] = await once(child, 'exit');
+    process.exitCode = childExit ?? 1;
+    if (process.exitCode !== 0) break;
+  }
 }

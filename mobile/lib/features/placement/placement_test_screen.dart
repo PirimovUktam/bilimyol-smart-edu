@@ -180,7 +180,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
           .length;
       final pct = totalSubs > 0 ? ((correct / totalSubs) * 100).round() : 0;
       final isEnglish = placementState.courseId == 'course_eng_01';
-      final cefrTier = result.cefrLevel ?? 'Pre-A1';
+      final cefrTier = result.cefrLevel;
       final showSkillBreakdown =
           !usesMathMastery(placementState.courseId) &&
           result.computedScores.isNotEmpty;
@@ -301,7 +301,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                       ],
                     ),
                   ),
-                  if (isEnglish) ...[
+                  if (isEnglish && cefrTier != null) ...[
                     const SizedBox(height: 14),
                     AppCard(
                       padding: const EdgeInsets.all(16),
@@ -877,10 +877,11 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                 ),
                               ),
                             ),
-                            if (placementState.sessionId == null)
+                            if (placementState.sessionId == null &&
+                                currentQ.difficulty != null)
                               AppBadge(
                                 text: _getDifficultyLabel(
-                                  currentQ.difficulty,
+                                  currentQ.difficulty!,
                                   s,
                                 ),
                                 variant: AppBadgeVariant.slate,

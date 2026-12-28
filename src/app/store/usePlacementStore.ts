@@ -15,6 +15,12 @@ import {
   computeEnglishPlacementCefr,
   getEnglishPlacementEntryNodeId,
 } from '@/domain/personalization/EnglishCefrPlacement';
+import {
+  parsePlacementDifficulty,
+  resolvePlacementDifficulty,
+} from '@/domain/placement/placementDifficulty';
+
+const UNKNOWN_DIFFICULTY_ERROR = 'Savol qiyinlik darajasi aniqlanmadi. Sessiyani qayta yuklang.';
 
 /** Minimum interval between answer submissions (ms) to prevent rapid-fire abuse. */
 const MIN_SUBMIT_INTERVAL_MS = 800;
@@ -55,35 +61,31 @@ export const getTargetSkillsForCourse = (allQuestions: Question[]): string[] =>
 const QUESTIONS_PER_SKILL = 2;
 let placementRequestToken: object = {};
 
-function inferLegacyEnglishPlacementQuestion(sub: QuestionAnswerSubmission & {
-  skillId?: string;
-  cefrLevel?: Question['cefrLevel'];
-  difficulty?: Question['difficulty'];
-}): Question {
-  const id = sub.questionId.toLowerCase();
-  const inferredSkill = sub.skillId
-    ?? (id.includes('vocab') ? 'skill_eng_vocab'
-      : id.includes('gram') ? 'skill_eng_grammar'
-      : id.includes('listen') ? 'skill_eng_listening'
-      : id.includes('read') ? 'skill_eng_reading'
-      : 'skill_eng_vocab');
-  const inferredCefr: Question['cefrLevel'] = sub.cefrLevel
-    ?? (id.includes('_c2') ? 'C2'
-      : id.includes('_c1') ? 'C1'
-      : id.includes('_b2') ? 'B2'
-      : id.includes('_b1') || id.includes('hard') || id.includes('scarce') || id.includes('past_condition') || id.includes('inference') || id.includes('change')
-      ? 'B1'
-      : id.includes('_a2') || id.includes('medium') || id.includes('place')
-      ? 'A2'
-      : 'A1');
-  const inferredDifficulty: Question['difficulty'] = sub.difficulty
-    ?? (inferredCefr === 'A1' ? 'easy' : inferredCefr === 'A2' ? 'medium' : 'hard');
+function resolveEnglishPlacementQuestion(
+  questionId: string,
+  review: {
+    skillId?: string;
+    cefrLevel?: Question['cefrLevel'];
+    difficulty?: Question['difficulty'];
+  } | undefined,
+  localQuestion: Question | undefined,
+): Question | null {
+  const skillId = review?.skillId || localQuestion?.skillId;
+  if (!skillId) return null;
+  if (localQuestion) {
+    return {
+      ...localQuestion,
+      skillId,
+      cefrLevel: review?.cefrLevel ?? localQuestion.cefrLevel,
+      difficulty: review?.difficulty ?? localQuestion.difficulty,
+    };
+  }
   return {
-    id: sub.questionId,
+    id: questionId,
     courseId: 'course_eng_01',
-    skillId: inferredSkill,
-    cefrLevel: inferredCefr,
-    difficulty: inferredDifficulty,
+    skillId,
+    cefrLevel: review?.cefrLevel,
+    difficulty: review?.difficulty,
     text: '',
     options: [],
     explanation: '',
@@ -95,13 +97,14 @@ async function hydrateServerPlacementQuestion(question: Question | null): Promis
   const { PLACEMENT_QUESTIONS } = await import('@/data/datasources/questions');
   const bank = PLACEMENT_QUESTIONS[question.courseId] ?? [];
   const match = bank.find((item) => item.id === question.id);
-  if (!match) return question;
+  const difficulty = resolvePlacementDifficulty(question.difficulty, match?.difficulty) ?? undefined;
+  if (!match) return { ...question, difficulty };
   // Hydrate ONLY non-spoiler display/metadata fields (never correctIndex or explanation).
   return {
     ...question,
     media: question.media ?? match.media,
     cefrLevel: question.cefrLevel ?? match.cefrLevel,
-    difficulty: question.difficulty || match.difficulty,
+    difficulty,
     textRu: question.textRu ?? match.textRu,
     contextSnippet: question.contextSnippet ?? match.contextSnippet,
     formulaLatex: question.formulaLatex ?? match.formulaLatex,
@@ -114,46 +117,62 @@ async function sessionState(session: PlacementSession, isCurrent: () => boolean)
   const result = session.result;
   const hydratedQuestion = await hydrateServerPlacementQuestion(session.question);
   if (!isCurrent()) return {};
+  if (hydratedQuestion && !result && !parsePlacementDifficulty(hydratedQuestion.difficulty)) {
+    return {
+      allQuestions: [],
+      currentQuestion: null,
+      questionNumber: session.number,
+      totalQuestionsToAsk: session.total,
+      sessionId: session.id,
+      canRetake: session.canRetake,
+      submissions: [],
+      history: [],
+      hasFinished: false,
+      assessmentResult: null,
+      isLoading: false,
+      isSubmitting: false,
+      error: UNKNOWN_DIFFICULTY_ERROR,
+    };
+  }
   if (result && isCurrent()) await useLearnerStore.getState().loadProfile().catch(() => undefined);
   let learner = useLearnerStore.getState().profile;
   if (result && result.courseId === 'course_eng_01' && isCurrent()) {
     const { PLACEMENT_QUESTIONS } = await import('@/data/datasources/questions');
     if (!isCurrent()) return {};
     const engBank = PLACEMENT_QUESTIONS['course_eng_01'] ?? [];
-    const knownIds = new Set(engBank.map((q) => q.id));
+    const localById = new Map(engBank.map((question) => [question.id, question]));
     const reviewById = new Map((result.review ?? []).map((item) => [item.questionId, item]));
-    const extraQuestions: Question[] = [];
+    const effectiveBank: Question[] = [];
+    const seenQuestionIds = new Set<string>();
     for (const sub of result.submissions) {
-      if (!knownIds.has(sub.questionId)) {
-        knownIds.add(sub.questionId);
-        const rev = reviewById.get(sub.questionId) as (QuestionAnswerSubmission & {
-          skillId?: string;
-          cefrLevel?: Question['cefrLevel'];
-          difficulty?: Question['difficulty'];
-        }) | undefined;
-        extraQuestions.push(inferLegacyEnglishPlacementQuestion({ ...sub, ...rev }));
-      }
+      if (seenQuestionIds.has(sub.questionId)) continue;
+      seenQuestionIds.add(sub.questionId);
+      const review = reviewById.get(sub.questionId) as (QuestionAnswerSubmission & {
+        skillId?: string;
+        cefrLevel?: Question['cefrLevel'];
+        difficulty?: Question['difficulty'];
+      }) | undefined;
+      const resolved = resolveEnglishPlacementQuestion(sub.questionId, review, localById.get(sub.questionId));
+      if (resolved) effectiveBank.push(resolved);
     }
-    const effectiveBank = extraQuestions.length > 0 ? [...engBank, ...extraQuestions] : engBank;
     const computedScores = SkillScoringEngine.computePlacementScores(result.courseId, effectiveBank, result.submissions);
-    const placementScores = Object.keys(computedScores).length > 0
-      ? computedScores
-      : (learner?.scoresByCourse[result.courseId] ?? {});
-    const overallScore = Object.keys(placementScores).length > 0
-      ? SkillScoringEngine.computeOverallScore(placementScores)
-      : (result.submissions.length > 0
-        ? Math.round((result.submissions.filter((s) => s.isCorrect).length / result.submissions.length) * 100)
-        : 0);
-    const placementCefr =
-      result.submissions.length > 0
-        ? computeEnglishPlacementCefr(effectiveBank, result.submissions, learner?.completedNodeIds ?? [])
-        : (learner?.placementCefrByCourse?.[result.courseId] ??
-           computeEnglishPlacementCefr(effectiveBank, result.submissions, learner?.completedNodeIds ?? []));
-    const recommendedNodeId = getEnglishPlacementEntryNodeId(placementCefr);
+    const overallScore = SkillScoringEngine.computeOverallAccuracy(
+      result.submissions.filter((submission) => submission.isCorrect).length,
+      result.submissions.length,
+    );
+    const cefrBank = effectiveBank.filter((question) => Boolean(question.cefrLevel));
+    const placementCefr = cefrBank.length > 0
+      ? computeEnglishPlacementCefr(cefrBank, result.submissions, learner?.completedNodeIds ?? [])
+      : undefined;
+    const recommendedNodeId = placementCefr ? getEnglishPlacementEntryNodeId(placementCefr) : undefined;
     await supabaseLearnerRepository.updateProfile({
       placementScoreByCourse: { ...(learner?.placementScoreByCourse ?? {}), [result.courseId]: overallScore },
-      placementCefrByCourse: { ...(learner?.placementCefrByCourse ?? {}), [result.courseId]: placementCefr },
-      placementSkillScoresByCourse: { ...(learner?.placementSkillScoresByCourse ?? {}), [result.courseId]: placementScores },
+      ...(placementCefr
+        ? { placementCefrByCourse: { ...(learner?.placementCefrByCourse ?? {}), [result.courseId]: placementCefr } }
+        : {}),
+      ...(Object.keys(computedScores).length > 0
+        ? { placementSkillScoresByCourse: { ...(learner?.placementSkillScoresByCourse ?? {}), [result.courseId]: computedScores } }
+        : {}),
     }).catch(() => undefined);
     if (isCurrent()) await useLearnerStore.getState().loadProfile().catch(() => undefined);
     learner = useLearnerStore.getState().profile;
@@ -163,7 +182,7 @@ async function sessionState(session: PlacementSession, isCurrent: () => boolean)
       submissions: result.submissions, history: [], hasFinished: true,
       assessmentResult: {
         ...result,
-        computedScores: placementScores,
+        computedScores,
         overallScore,
         placementCefr,
         recommendedNodeId,
@@ -172,14 +191,85 @@ async function sessionState(session: PlacementSession, isCurrent: () => boolean)
       error: session.wasReset ? 'Savollar yangilandi yoki sessiya muddati tugadi. Diagnostika boşidan boşlandi.' : null,
     };
   }
+  if (result && isCurrent()) {
+    const attemptQuestions = attemptQuestionsFromReview(result.courseId, result.review ?? []);
+    const computedScores = SkillScoringEngine.computePlacementScores(result.courseId, attemptQuestions, result.submissions);
+    const overallScore = SkillScoringEngine.computeOverallAccuracy(
+      result.submissions.filter((submission) => submission.isCorrect).length,
+      result.submissions.length,
+    );
+    let placementCefr: AssessmentResult['placementCefr'];
+    let recommendedNodeId: string | undefined;
+    if (result.courseId === 'course_turkish_01') {
+      const { PLACEMENT_QUESTIONS } = await import('@/data/datasources/questions');
+      if (!isCurrent()) return {};
+      const localById = new Map((PLACEMENT_QUESTIONS.course_turkish_01 ?? []).map((question) => [question.id, question]));
+      const cefrQuestions = (result.review ?? []).flatMap((answer) => {
+        const review = answer as typeof answer & { skillId?: string; cefrLevel?: Question['cefrLevel']; difficulty?: Question['difficulty'] };
+        const cefrLevel = review.cefrLevel ?? localById.get(answer.questionId)?.cefrLevel;
+        if (!cefrLevel) return [];
+        return [{
+          id: answer.questionId,
+          courseId: result.courseId,
+          skillId: review.skillId ?? localById.get(answer.questionId)?.skillId ?? '',
+          cefrLevel,
+          difficulty: review.difficulty ?? localById.get(answer.questionId)?.difficulty,
+          text: '',
+          options: [],
+          explanation: '',
+        }];
+      });
+      if (cefrQuestions.length > 0) {
+        const { computeTurkishPlacementCefr, getTurkishPlacementEntryNodeId } = await import('@/domain/personalization/TurkishCefrPlacement');
+        if (!isCurrent()) return {};
+        placementCefr = computeTurkishPlacementCefr(cefrQuestions, result.submissions, learner?.completedNodeIds ?? []);
+        recommendedNodeId = getTurkishPlacementEntryNodeId(placementCefr);
+      }
+    }
+    await supabaseLearnerRepository.updateProfile({
+      placementScoreByCourse: { ...(learner?.placementScoreByCourse ?? {}), [result.courseId]: overallScore },
+      ...(placementCefr
+        ? { placementCefrByCourse: { ...(learner?.placementCefrByCourse ?? {}), [result.courseId]: placementCefr } }
+        : {}),
+      ...(Object.keys(computedScores).length > 0
+        ? { placementSkillScoresByCourse: { ...(learner?.placementSkillScoresByCourse ?? {}), [result.courseId]: computedScores } }
+        : {}),
+    }).catch(() => undefined);
+    if (isCurrent()) await useLearnerStore.getState().loadProfile().catch(() => undefined);
+    return {
+      allQuestions: [], currentQuestion: hydratedQuestion, questionNumber: session.number,
+      totalQuestionsToAsk: session.total, sessionId: session.id, canRetake: session.canRetake,
+      submissions: result.submissions, history: [], hasFinished: true,
+      assessmentResult: { ...result, computedScores, overallScore, placementCefr, recommendedNodeId },
+      isLoading: false, isSubmitting: false,
+      error: session.wasReset ? 'Savollar yangilandi yoki sessiya muddati tugadi. Diagnostika boşidan boşlandi.' : null,
+    };
+  }
   return {
     allQuestions: [], currentQuestion: hydratedQuestion, questionNumber: session.number,
     totalQuestionsToAsk: session.total, sessionId: session.id, canRetake: session.canRetake,
     submissions: result?.submissions ?? [], history: [], hasFinished: result !== null,
-    assessmentResult: result ? { ...result, computedScores: learner?.scoresByCourse[result.courseId] ?? {} } : null,
+    assessmentResult: null,
     isLoading: false, isSubmitting: false,
     error: session.wasReset ? 'Savollar yangilandi yoki sessiya muddati tugadi. Diagnostika boşidan boşlandi.' : null,
   };
+}
+
+function attemptQuestionsFromReview(courseId: string, review: NonNullable<AssessmentResult['review']>): Question[] {
+  return review.flatMap((answer) => {
+    const skillId = answer.skillId;
+    if (!skillId) return [];
+    return [{
+      id: answer.questionId,
+      courseId,
+      skillId,
+      cefrLevel: answer.cefrLevel,
+      difficulty: answer.difficulty,
+      text: '',
+      options: [],
+      explanation: '',
+    }];
+  });
 }
 
 /** The displayed total is derived from the configured target coverage and bank. */
@@ -232,6 +322,9 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
       }
       const allQuestions = await supabaseCourseRepository.getPlacementQuestions(courseId);
       if (!isCurrent()) return;
+      if (allQuestions.some((question) => !parsePlacementDifficulty(question.difficulty))) {
+        throw new Error(UNKNOWN_DIFFICULTY_ERROR);
+      }
       const targetSkills = getTargetSkillsForCourse(allQuestions);
       const perSkill = getPlacementQuestionsPerSkill(courseId);
       const totalQuestionsToAsk = getPlacementQuestionCount(allQuestions, targetSkills, perSkill);
@@ -290,6 +383,10 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
     } = get();
 
     if (isSubmitting || !currentQuestion || totalQuestionsToAsk === 0) return false;
+    if (!parsePlacementDifficulty(currentQuestion.difficulty)) {
+      set({ error: UNKNOWN_DIFFICULTY_ERROR, isSubmitting: false });
+      return false;
+    }
 
     // Rate limiting: prevent rapid-fire submission abuse
     const now = Date.now();
@@ -348,7 +445,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
     const newHistoryItem: AnswerHistoryItem = {
       questionId: currentQuestion.id,
       skillId: currentQuestion.skillId,
-      difficulty: currentQuestion.difficulty,
+      difficulty: parsePlacementDifficulty(currentQuestion.difficulty)!,
       isCorrect,
     };
 

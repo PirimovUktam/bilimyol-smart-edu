@@ -250,7 +250,9 @@ SelectedPoolVariant? selectPoolVariant(
 
   final baseQuestionSkill = ctx.base.skillId.trim();
   final baseCefr = (ctx.base.cefrLevel ?? '').trim();
-  final baseDiffNum = _difficultyRank(ctx.base.difficulty);
+  final baseDifficulty = ctx.base.difficulty;
+  if (baseDifficulty == null) return null;
+  final baseDiffNum = _difficultyRank(baseDifficulty);
 
   final qualified = <({
     PoolCandidate candidate,
@@ -283,8 +285,10 @@ SelectedPoolVariant? selectPoolVariant(
     }
 
     final exactCefr = baseCefr.isEmpty || candCefr == baseCefr;
-    final exactDiff = q.difficulty == ctx.base.difficulty;
-    final diffDist = (_difficultyRank(q.difficulty) - baseDiffNum).abs();
+    final candidateDifficulty = q.difficulty;
+    if (candidateDifficulty == null) continue;
+    final exactDiff = candidateDifficulty == baseDifficulty;
+    final diffDist = (_difficultyRank(candidateDifficulty) - baseDiffNum).abs();
     final sameFamily = candFamily == baseFamily;
 
     final contentHash = computeQuestionContentHash(

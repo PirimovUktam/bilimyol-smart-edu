@@ -28,6 +28,36 @@ const click = async (name, scope = main) =>
 const heading = async (name) =>
   main.getByRole('heading', { name, exact: false }).first().waitFor({ state: 'visible' });
 
+const PROTECTED_PHYSICS_TOKENS =
+  /\b(?:Shift|Ohm|Kirchhoff|Archimedes|Wheatstone|Fahrenheit|Schr[öo]dinger|Mach|Bohr|Rutherford|kWh|mAh|Flashcard|Flashcards)(?=(?:['’]?(?:ni|ga|da|dan|lar(?:i|ni|ga|da|dan)?|ning|i|ini|iga|ida|idan))?\b)/gi;
+
+const toUz = (text) => {
+  const saved = [];
+  const masked = text
+    .replace(/\$\$[\s\S]*?\$\$|\$(?!\s)(?:[^$\n\\]|\\.)+?(?<!\s)\$|\\[a-zA-Z]+/g, (m) => {
+      saved.push(m);
+      return `__UZ_KEEP_${saved.length - 1}__`;
+    })
+    .replace(PROTECTED_PHYSICS_TOKENS, (m) => {
+      saved.push(m);
+      return `__UZ_KEEP_${saved.length - 1}__`;
+    });
+  const converted = masked
+    .replace(/([og])(?:[‘ʻʼ´]|['’`](?=\p{L}))/giu, (_, v) => ({ o: 'ö', O: 'Ö', g: 'ğ', G: 'Ğ' }[v]))
+    .replace(/([sc])h/giu, (_, c) => ({ s: 'ş', S: 'Ş', c: 'ç', C: 'Ç' }[c]));
+  return converted.replace(/__UZ_KEEP_(\d+)__/g, (_, idx) => saved[Number(idx)]);
+};
+
+const setDemoPhysicsLesson = (id) =>
+  page.evaluate(
+    (lessonId) =>
+      localStorage.setItem(
+        'bilimyol_demo_started_lessons_by_course',
+        JSON.stringify({ course_physics_01: lessonId }),
+      ),
+    id,
+  );
+
 async function assertNoHorizontalOverflow(label) {
   const metrics = await page.evaluate(() => ({
     scrollWidth: document.documentElement.scrollWidth,
@@ -105,7 +135,7 @@ try {
   await click('Ötkazib yuboriş');
   await heading('Özingizga mos yöldan örganing.');
   await click('Kiriş');
-  await heading('Xuş kelibsiz!');
+  await heading('Bilim olişni boşlang!');
   await click('Namuna hisobi bilan kiriş');
   await heading('Özingizga mos fanni tanlang');
 
@@ -125,7 +155,7 @@ try {
   await startFirstLesson.click();
 
   const firstLesson = curriculum.modules[0].lessons[0];
-  await heading(firstLesson.title);
+  await heading(toUz(firstLesson.title));
 
   // External provenance/bibliography must never be exposed in the learner UI
   assert.equal(
@@ -158,9 +188,9 @@ try {
 
   // Step 5 -> 6 (Worked examples — rendered once as structured cards, never duplicated) -> 7 (Virtual Laboratory)
   await click('Keyingi qadam');
-  await heading('6. Bosqichma-bosqich yechilgan masalalar');
+  await heading('6. Bosqiçma-bosqiç yeçilgan masalalar');
   assert.equal(
-    await main.getByText(firstLesson.workedExamples[0].title, { exact: false }).count(),
+    await main.getByText(toUz(firstLesson.workedExamples[0].title), { exact: false }).count(),
     1,
     'Step 6 worked examples must render once as structured cards without duplicate plain-text dump.',
   );
@@ -191,16 +221,16 @@ try {
   await wrongPredBtn.click();
   await assertWcagContrast(wrongPredBtn, 4.5, 'PhysicsVirtualLab wrong prediction option');
   assert.equal(
-    await labSection.getByRole('button', { name: 'Tajriba xulosasini tasdiqlash', exact: false }).isDisabled(),
+    await labSection.getByRole('button', { name: 'Tajriba xulosasini tasdiqlaş', exact: false }).isDisabled(),
     true,
     'Selecting a prediction without running an experiment must keep conclusion confirmation locked.',
   );
 
   // Log a measurement trial, test reset, then confirm conclusion
-  await click('O‘lchovni yozish', labSection);
-  await labSection.getByText('Tajriba o‘lchovlari jadvali (1)').waitFor();
+  await click('Ölçovni yoziş', labSection);
+  await labSection.getByText('Tajriba ölçovlari jadvali (1)').waitFor();
 
-  await click('Qayta boshlash', labSection);
+  await click('Qayta boşlaş', labSection);
   assert.equal(
     await nextStepBtn.isDisabled(),
     true,
@@ -208,8 +238,8 @@ try {
   );
 
   await labSection.locator(`[data-prediction-option="${firstLesson.lab.correctPredictionIndex}"]`).click();
-  await click('O‘lchovni yozish', labSection);
-  await click('Tajriba xulosasini tasdiqlash', labSection);
+  await click('Ölçovni yoziş', labSection);
+  await click('Tajriba xulosasini tasdiqlaş', labSection);
   await labSection.getByText('Tajriba yakunlandi', { exact: true }).waitFor();
   assert.equal(await nextStepBtn.isEnabled(), true, 'Confirming conclusion must unlock Next Step.');
   await click('Keyingi qadam');
@@ -220,34 +250,34 @@ try {
   await heading('7. Virtual laboratoriya');
   const reloadedLab = main.locator('[data-physics-lab="measurement_si"]');
   await reloadedLab.locator(`[data-prediction-option="${firstLesson.lab.correctPredictionIndex}"]`).click();
-  await click('O‘lchovni yozish', reloadedLab);
-  await click('Tajriba xulosasini tasdiqlash', reloadedLab);
+  await click('Ölçovni yoziş', reloadedLab);
+  await click('Tajriba xulosasini tasdiqlaş', reloadedLab);
   await click('Keyingi qadam');
 
-  // Step 8 (Graph analysis & practical activity) -> Step 9 (Common mistakes) -> Step 10 (Visible Mustahkamlash mashqlari!)
+  // Step 8 (Graph analysis & practical activity) -> Step 9 (Common mistakes) -> Step 10 (Visible Mustahkamlaş maşqlari!)
   await heading('8. Grafik tahlil va amaliy tadqiqot');
   await click('Keyingi qadam');
-  await heading('9. Tipik xatolar va noto‘g‘ri tasavvurlar');
+  await heading('9. Tipik xatolar va notöğri tasavvurlar');
   await click('Keyingi qadam');
 
-  // Step 10: Visible Mustahkamlash mashqlari (Section 5, Item 11)
-  await heading('10. Mustahkamlash mashqlari');
-  await main.getByText('Mustahkamlash mashqi', { exact: true }).waitFor();
-  await main.getByRole('heading', { name: firstLesson.reinforcement.prompt, exact: true }).waitFor();
+  // Step 10: Visible Mustahkamlaş maşqlari (Section 5, Item 11)
+  await heading('10. Mustahkamlaş maşqlari');
+  await main.getByText('Mustahkamlaş maşqi', { exact: true }).waitFor();
+  await main.getByRole('heading', { name: toUz(firstLesson.reinforcement.prompt), exact: true }).waitFor();
   await main.locator(`[data-option-index="${firstLesson.reinforcement.correctIndex}"]`).click();
   await click(/TEKŞIRIŞ/i);
   await main.getByText('Töğri javob tanlandi!', { exact: true }).waitFor();
   await click('Keyingi savol');
 
   // Step 11: Flashcards
-  await heading('11. Flashcardlar — faol xotira mashqi');
+  await heading('11. Flashcardlar — faol xotira maşqi');
   await click('Keyingi qadam');
 
   // Steps 12..16: 5-tier assessment questions (Beginner -> A+ Challenge)
   const questions = firstLesson.quiz;
   assert.equal(questions.length, 5);
   for (const question of questions) {
-    await main.getByRole('heading', { name: question.prompt, exact: true }).waitFor();
+    await main.getByRole('heading', { name: toUz(question.prompt), exact: true }).waitFor();
     await main.locator(`[data-option-index="${question.correctIndex}"]`).click();
     await click(/TEKŞIRIŞ/i);
     await main.getByText('Töğri javob tanlandi!', { exact: true }).waitFor();
@@ -313,7 +343,7 @@ try {
   await page.goto(`${base}/?view=lesson&lessonId=lesson_phys_01_02`, {
     waitUntil: 'domcontentloaded',
   });
-  await heading('Namuna rejimida birinchi dars ochiq');
+  await heading('Namuna rejimida birinçi dars oçiq');
 
   // =========================================================================
   // LIVE HEADLESS CHROMIUM AUDIT OF ALL 42 VIRTUAL LABS + MAGNETIC FIELD LINES
@@ -327,7 +357,7 @@ try {
     const lessonId = lesson.id;
     const simKind = lesson.lab.simKind;
 
-    await page.evaluate((id) => localStorage.setItem('bilimyol_demo_started_lesson', id), lessonId);
+    await setDemoPhysicsLesson(lessonId);
     await page.goto(`${base}/?view=lesson&lessonId=${lessonId}`, { waitUntil: 'domcontentloaded' });
     await heading('1. Fizik hodisa');
 
@@ -397,9 +427,7 @@ try {
   assert.equal(await page.locator('html').getAttribute('lang'), 'ru');
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
 
-  await page.evaluate(() => {
-    localStorage.setItem('bilimyol_demo_started_lesson', 'lesson_phys_04_08');
-  });
+  await setDemoPhysicsLesson('lesson_phys_04_08');
   await page.setViewportSize({ width: 360, height: 800 });
   await page.goto(`${base}/?view=lesson&lessonId=lesson_phys_04_08`, { waitUntil: 'domcontentloaded' });
   await main.locator('[data-physics-lab="ac_transformer_lab"]').waitFor({ state: 'visible' });
@@ -416,7 +444,7 @@ try {
   // =========================================================================
   // LIVE CHROMIUM VERIFICATION OF 24-QUESTION MULTI-DOMAIN MOCK EXAM & ERROR ANALYSIS
   // =========================================================================
-  await page.evaluate(() => localStorage.setItem('bilimyol_demo_started_lesson', 'lesson_phys_09_01'));
+  await setDemoPhysicsLesson('lesson_phys_09_01');
   await page.goto(`${base}/?view=lesson&lessonId=lesson_phys_09_01`, { waitUntil: 'domcontentloaded' });
   await heading('Fizika Milliy Sertifikat A+ Yakuniy Mock Imtihoni');
   await click('Keyingi qadam');
@@ -426,7 +454,7 @@ try {
   // Answer 20 out of 24 right (83% -> Grade Band 'A', passing >=80% threshold, leaving 4 missed in M1/M2 for domain diagnostic check)
   for (let i = 0; i < mockQuestions.length; i++) {
     const q = mockQuestions[i];
-    await main.getByRole('heading', { name: q.prompt, exact: true }).waitFor();
+    await main.getByRole('heading', { name: toUz(q.prompt), exact: true }).waitFor();
     const pickIdx = i < 4 ? (q.correctIndex + 1) % 4 : q.correctIndex;
     await main.locator(`[data-option-index="${pickIdx}"]`).click();
     await click(/TEKŞIRIŞ/i);
@@ -443,7 +471,7 @@ try {
   await domainBreakdown.waitFor({ state: 'visible' });
   await domainBreakdown.getByText('1-modul · Fizika asoslari', { exact: false }).waitFor();
   await domainBreakdown.getByText('8-modul · Kvant va yadro fizikasi', { exact: false }).waitFor();
-  await domainBreakdown.getByText('Mustahkamlash tavsiya etiladigan bo‘limlar:', { exact: false }).waitFor();
+  await domainBreakdown.getByText('Mustahkamlaş tavsiya etiladigan bölimlar:', { exact: false }).waitFor();
 
   await page.setViewportSize({ width: 360, height: 800 });
   await assertNoHorizontalOverflow('FinalMockErrorAnalysis 360px');
