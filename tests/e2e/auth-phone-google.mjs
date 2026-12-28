@@ -35,6 +35,7 @@ function makeFixtureJwt(sub, sessionId = 'sess-fixture-1') {
 
 const phoneUserId = '00000000-0000-4000-8000-000000000042';
 const googleUserId = '00000000-0000-4000-8000-000000000099';
+const dualIdentityUserId = '00000000-0000-4000-8000-000000000077';
 
 const phoneUser = {
   id: phoneUserId,
@@ -46,6 +47,23 @@ const phoneUser = {
   app_metadata: { provider: 'phone', providers: ['phone'] },
   user_metadata: { role: 'admin' }, // Forged metadata must NEVER escalate role
   identities: [{ id: 'id-phone-1', user_id: phoneUserId, provider: 'phone' }],
+  created_at: new Date().toISOString(),
+};
+
+const dualIdentityUser = {
+  id: dualIdentityUserId,
+  aud: 'authenticated',
+  role: 'authenticated',
+  email: 'dual.student@example.invalid',
+  email_confirmed_at: new Date().toISOString(),
+  phone: '998917654321',
+  phone_confirmed_at: new Date().toISOString(),
+  app_metadata: { provider: 'email', providers: ['email', 'phone'] },
+  user_metadata: {},
+  identities: [
+    { id: 'id-dual-email', user_id: dualIdentityUserId, provider: 'email' },
+    { id: 'id-dual-phone', user_id: dualIdentityUserId, provider: 'phone' },
+  ],
   created_at: new Date().toISOString(),
 };
 
@@ -114,9 +132,12 @@ try {
   const verifyRequests = [];
   const oauthNavigations = [];
   let otpMode = 'ok'; // 'ok' | 'offline' | 'rate_limit'
-  let verifyMode = 'invalid'; // 'invalid' | 'expired' | 'ok'
+  let verifyMode = 'invalid'; // 'invalid' | 'expired' | 'ok' | 'dual'
+  let pkceMode = 'google'; // 'google' | 'suspended' | 'invalid' | 'recovery'
   let activeProfileUser = phoneUser;
   let hydratedGoogleFirstName = 'Foydalanuvchi';
+  let recoverRequests = 0;
+  let passwordUpdates = 0;
 
   page.on('pageerror', (err) => pageErrors.push(err.message));
   await page.route('https://fonts.googleapis.com/**', (route) => route.abort());
@@ -155,13 +176,29 @@ try {
       if (verifyMode === 'invalid') {
         return json(route, 403, { code: 'otp_invalid', msg: 'Invalid token' });
       }
+      if (verifyMode === 'dual') {
+        activeProfileUser = dualIdentityUser;
+        return json(route, 200, makeSession(dualIdentityUser));
+      }
       activeProfileUser = phoneUser;
       return json(route, 200, makeSession(phoneUser));
+    }
+
+    if (path.endsWith('/auth/v1/recover')) {
+      recoverRequests++;
+      return json(route, 200, {});
     }
 
     if (path.endsWith('/auth/v1/token')) {
       const grantType = url.searchParams.get('grant_type');
       if (grantType === 'pkce') {
+        if (pkceMode === 'invalid') {
+          return json(route, 400, { error: 'invalid_grant', error_description: 'Invalid PKCE code' });
+        }
+        if (pkceMode === 'recovery') {
+          activeProfileUser = dualIdentityUser;
+          return json(route, 200, makeSession(dualIdentityUser));
+        }
         activeProfileUser = googleUser;
         return json(route, 200, makeSession(googleUser));
       }
@@ -169,6 +206,9 @@ try {
     }
 
     if (path.endsWith('/auth/v1/user')) {
+      if (req.method() === 'PUT') {
+        passwordUpdates++;
+      }
       return json(route, 200, activeProfileUser);
     }
 
@@ -190,6 +230,19 @@ try {
           display_name: hydratedGoogleFirstName,
           username: 'aziza_k',
           email: googleUser.email,
+          avatar_url: '',
+          role: 'student',
+          account_status: pkceMode === 'suspended' ? 'suspended' : 'active',
+        });
+      }
+      if (activeProfileUser.id === dualIdentityUserId) {
+        return json(route, 200, {
+          id: dualIdentityUserId,
+          first_name: 'Bobur',
+          last_name: 'Alimov',
+          display_name: 'Bobur Alimov',
+          username: 'bobur_a',
+          email: dualIdentityUser.email,
           avatar_url: '',
           role: 'student',
           account_status: 'active',
@@ -299,6 +352,10 @@ try {
   });
   assert.equal(await phoneInput.inputValue(), '90 123 45 67');
 
+  // Browser autofill of 17-char "+998 90 123 45 67" (bypasses onPaste) must NOT truncate
+  await phoneInput.fill('+998 90 123 45 67');
+  assert.equal(await phoneInput.inputValue(), '90 123 45 67');
+
   // Typing extra digits beyond 9 must clamp cleanly
   await phoneInput.press('8');
   await phoneInput.press('9');
@@ -312,7 +369,7 @@ try {
   await page.getByRole('dialog', { name: 'Foydalaniş şartlari' }).waitFor();
   await page.keyboard.press('Escape');
 
-  // Multilanguage live switch (UZ -> RU -> EN -> UZ)
+  // Multilanguage live switch (UZ -> RU -> EN -> UZ) + zero Uzbek leaks in EN login/footer/modal
   const langSelect = page.locator('#interface-language');
   await langSelect.selectOption('ru');
   await page.getByRole('heading', { level: 1, name: 'Начните учиться!' }).waitFor();
@@ -320,6 +377,13 @@ try {
   await langSelect.selectOption('en');
   await page.getByRole('heading', { level: 1, name: 'Start learning!' }).waitFor();
   await page.getByRole('button', { name: 'Continue with Google' }).waitFor();
+  await page.getByText('Founder & Creator', { exact: true }).waitFor();
+  await page.getByRole('button', { name: 'Help center', exact: true }).waitFor();
+  await page.getByRole('button', { name: 'Terms of Service' }).click();
+  const enTermsDialog = page.getByRole('dialog', { name: 'Terms of Service' });
+  await enTermsDialog.waitFor();
+  await enTermsDialog.getByRole('button', { name: 'Close', exact: true }).waitFor();
+  await page.keyboard.press('Escape');
   await langSelect.selectOption('uz');
   await page.getByRole('heading', { level: 1, name: 'Bilim olişni boşlang!' }).waitFor();
 
@@ -337,11 +401,24 @@ try {
   await page.getByRole('heading', { level: 1, name: 'Bilim olişni boşlang!' }).waitFor();
   console.log('PASS desktop UI, masking, paste, validation, legal modals, email toggle & UZ/RU/EN switch');
 
-  // 2. Network offline error on SMS send
+  // 2. Network offline & server rate-limit cooldown on Phone screen
   otpMode = 'offline';
   await page.getByTestId('send-sms-btn').click();
   await page.getByTestId('login-error-alert').getByText(/Internet aloqasi uzilgan/).waitFor();
+  assert.equal(await page.getByTestId('send-sms-btn').isDisabled(), false, 'Offline error must not trigger cooldown lockout');
+
+  otpMode = 'rate_limit';
+  await page.getByTestId('send-sms-btn').click();
+  await page.getByTestId('login-error-alert').getByText(/SMS sörovlari çegarasiga/).waitFor();
+  assert.equal(await page.getByTestId('send-sms-btn').isDisabled(), true, 'Server rate-limit must cool down same phone');
+  // Switching to a different phone number immediately re-enables SMS sending
+  await phoneInput.fill('917654321');
+  assert.equal(await page.getByTestId('send-sms-btn').isDisabled(), false);
+  await phoneInput.fill('901234567');
+  // Clear cooldown by navigating fresh to /login with normal mode
   otpMode = 'ok';
+  await page.goto(`${baseUrl}/login`, { waitUntil: 'domcontentloaded' });
+  await page.locator('#login-phone').fill('901234567');
 
   // 3. Send SMS -> OTP screen, masked phone, keyboard nav, paste, invalid/expired/valid OTP
   await page.getByTestId('send-sms-btn').click();
@@ -386,6 +463,12 @@ try {
   });
   assert.equal(await page.locator('#otp-digit-6').inputValue(), '2');
 
+  // Overwriting a filled middle slot without full selection (e.g. mobile cursor at end) must NOT wipe the 6-digit code
+  await page.locator('#otp-digit-2').fill('19');
+  assert.equal(await page.locator('#otp-digit-1').inputValue(), '1');
+  assert.equal(await page.locator('#otp-digit-2').inputValue(), '9');
+  assert.equal(await page.locator('#otp-digit-6').inputValue(), '2');
+
   // Invalid OTP error
   verifyMode = 'invalid';
   await page.getByTestId('verify-otp-btn').click();
@@ -417,7 +500,26 @@ try {
   await page.getByRole('heading', { level: 1, name: 'Bilim olişni boşlang!' }).waitFor();
   await page.goto(`${baseUrl}/?view=dashboard`, { waitUntil: 'domcontentloaded' });
   await page.getByRole('heading', { level: 1, name: 'Bilim olişni boşlang!' }).waitFor();
-  console.log('PASS Phone OTP end-to-end lifecycle, reload persistence, profile display, logout & route guard');
+
+  // Dual-identity account (has BOTH email and linked phone) signs in cleanly via Phone OTP
+  // without onAuthStateChange false-positive sessionChanged errors
+  verifyMode = 'dual';
+  await page.locator('#login-phone').fill('917654321');
+  await page.getByTestId('send-sms-btn').click();
+  await page.getByRole('heading', { level: 1, name: 'Telefon raqamingizni tasdiqlang' }).waitFor();
+  await page.locator('#otp-digit-1').evaluate((el) => {
+    const dt = new DataTransfer();
+    dt.setData('text/plain', '654321');
+    el.dispatchEvent(new ClipboardEvent('paste', { clipboardData: dt, bubbles: true, cancelable: true }));
+  });
+  await page.getByTestId('verify-otp-btn').click();
+  await page.getByRole('heading', { name: 'Özingizga mos fanni tanlang' }).waitFor({ timeout: 15000 });
+  await page.goto(`${baseUrl}/?view=profile`, { waitUntil: 'domcontentloaded' });
+  await page.getByText('Telefon (SMS)').waitFor();
+  await page.getByText('Email', { exact: true }).waitFor();
+  await page.getByRole('button', { name: 'Çiqiş', exact: true }).click();
+  await page.getByRole('heading', { level: 1, name: 'Bilim olişni boşlang!' }).waitFor();
+  console.log('PASS Phone OTP end-to-end lifecycle, dual-identity login, reload persistence, profile display, logout & route guard');
 
   // 4. Google OAuth start verifies PKCE + minimal scopes + /auth/callback redirect
   await page.getByTestId('google-auth-btn').click();
@@ -443,7 +545,32 @@ try {
   });
   await page.getByTestId('oauth-callback-error').getByText(/hozirça ulanmagan/).waitFor();
 
+  // 5b. Failed PKCE code exchange fails promptly (<3s, not 10s hang) and strips ?code=
+  pkceMode = 'invalid';
+  const failedStart = Date.now();
+  await page.goto(`${baseUrl}/auth/callback?code=invalid_pkce_code`, {
+    waitUntil: 'domcontentloaded',
+  });
+  await page.getByTestId('oauth-callback-error').waitFor({ timeout: 4000 });
+  assert.ok(Date.now() - failedStart < 4500, 'Failed PKCE callback must fail promptly without 10s hang');
+  assert.equal(new URL(page.url()).search, '', 'Failed PKCE callback must strip ?code= from URL');
+
+  // 5c. Suspended Google account on /auth/callback immediately shows localized suspended alert
+  pkceMode = 'suspended';
+  await page.goto(`${baseUrl}/login`, { waitUntil: 'domcontentloaded' });
+  await page.getByTestId('google-auth-btn').click();
+  await page.waitForURL((url) => url.pathname.endsWith('/auth/v1/authorize'), { timeout: 10000 });
+  await page.goto(`${baseUrl}/auth/callback?code=suspended_google_pkce_code`, {
+    waitUntil: 'domcontentloaded',
+  });
+  await page.getByTestId('suspended-account-alert').getByText(/vaqtinça töxtatilgan/).waitFor({ timeout: 5000 });
+  assert.equal(new URL(page.url()).search, '', 'Suspended callback must strip ?code= from URL');
+
   // 6. OAuth PKCE code callback -> exchanges session -> hydrates Google student profile -> survives reload
+  pkceMode = 'google';
+  await page.goto(`${baseUrl}/login`, { waitUntil: 'domcontentloaded' });
+  await page.getByTestId('google-auth-btn').click();
+  await page.waitForURL((url) => url.pathname.endsWith('/auth/v1/authorize'), { timeout: 10000 });
   await page.goto(`${baseUrl}/auth/callback?code=fixture_pkce_code_123`, {
     waitUntil: 'domcontentloaded',
   });
@@ -456,7 +583,28 @@ try {
   await page.getByText('aziza.student@example.invalid').waitFor();
   await page.getByText('Google', { exact: true }).waitFor();
   assert.equal(hydratedGoogleFirstName, 'Aziza');
-  console.log('PASS Google OAuth callback PKCE exchange, safe profile hydration, student role & reload');
+  await page.getByRole('button', { name: 'Çiqiş', exact: true }).click();
+  await page.getByRole('heading', { level: 1, name: 'Bilim olişni boşlang!' }).waitFor();
+  console.log('PASS Google OAuth callback PKCE exchange, suspended guard, fast error, safe profile hydration & reload');
+
+  // 7. Password Recovery regression under flowType: 'pkce' (ForgotPassword -> /reset-password?code=... -> updatePassword)
+  pkceMode = 'recovery';
+  await page.getByTestId('switch-email-login-btn').click();
+  await page.getByRole('button', { name: 'Unutdingizmi?' }).click();
+  await page.locator('input[type="email"]').fill(dualIdentityUser.email);
+  await page.getByRole('button', { name: 'Tiklaş havolasini yuboriş' }).click();
+  await page.getByText('Sörov qabul qilindi').waitFor();
+  assert.equal(recoverRequests, 1);
+  await page.goto(`${baseUrl}/reset-password?code=fixture_recovery_pkce_code`, {
+    waitUntil: 'domcontentloaded',
+  });
+  await page.locator('#reset-password').waitFor({ timeout: 10000 });
+  await page.locator('#reset-password').fill('NewSafePass123!');
+  await page.locator('#reset-confirm').fill('NewSafePass123!');
+  await page.getByRole('button', { name: 'Parolni saqlaş' }).click();
+  await page.getByText('Parol yangilandi!').waitFor({ timeout: 10000 });
+  assert.equal(passwordUpdates, 1);
+  console.log('PASS PKCE password recovery flow preserved (recover -> /reset-password?code= -> updatePassword)');
 
   assert.deepEqual(pageErrors, [], 'Zero uncaught browser errors');
   await context.close();

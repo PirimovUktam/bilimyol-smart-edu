@@ -1,7 +1,9 @@
 import { assertEquals } from 'jsr:@std/assert@1';
+import { createSendSmsHookHandler } from './index.ts';
 import { maskPhoneForLog, normalizeUzE164, sha256Hex } from './phone.ts';
 import {
   EskizProvider,
+  FallbackSmsProvider,
   TelegramGatewayProvider,
   renderOtpMessage,
   verifyStandardWebhookSignature,
@@ -68,6 +70,32 @@ Deno.test('verifyStandardWebhookSignature accepts valid signatures and rejects t
       rawBody: body,
       webhookId: 'msg_1',
       webhookTimestamp: String(now - 600),
+      webhookSignature: sig,
+      nowSeconds: now,
+    }),
+    false,
+  );
+
+  // Empty decoded secret must return false safely without throwing DataError
+  assertEquals(
+    await verifyStandardWebhookSignature({
+      secret: 'v1,whsec_',
+      rawBody: body,
+      webhookId: 'msg_1',
+      webhookTimestamp: String(now),
+      webhookSignature: sig,
+      nowSeconds: now,
+    }),
+    false,
+  );
+
+  // Fractional / non-integer timestamps must be rejected
+  assertEquals(
+    await verifyStandardWebhookSignature({
+      secret,
+      rawBody: body,
+      webhookId: 'msg_1',
+      webhookTimestamp: `${now}.5`,
       webhookSignature: sig,
       nowSeconds: now,
     }),
@@ -141,4 +169,87 @@ Deno.test('TelegramGatewayProvider sends expected JSON payload and handles rejec
   });
   const failed = await rejectingProvider.sendOtp('+998901234567', '987654');
   assertEquals(failed, { ok: false, provider: 'telegram', errorCode: 'PHONE_NUMBER_INVALID' });
+});
+
+Deno.test('EskizProvider rejects HTTP 200 status=error and FallbackSmsProvider falls back to Telegram', async () => {
+  const eskizRejected = new EskizProvider({
+    email: 'ops@example.invalid',
+    password: 'fixture-password',
+    fetcher: (input) => {
+      const url = String(input);
+      if (url.endsWith('/api/auth/login')) {
+        return Promise.resolve(new Response(JSON.stringify({ data: { token: 'tok_1' } }), { status: 200 }));
+      }
+      return Promise.resolve(
+        new Response(JSON.stringify({ status: 'error', message: 'Waiting for moderation' }), { status: 200 }),
+      );
+    },
+  });
+  const directRes = await eskizRejected.sendOtp('+998901234567', '123456');
+  assertEquals(directRes, { ok: false, provider: 'eskiz', errorCode: 'eskiz_rejected' });
+
+  const telegramOk = new TelegramGatewayProvider({
+    token: 'fixture-tg-token',
+    fetcher: () =>
+      Promise.resolve(new Response(JSON.stringify({ ok: true, result: { request_id: 'tg_fb_1' } }), { status: 200 })),
+  });
+  const fallback = new FallbackSmsProvider(eskizRejected, telegramOk);
+  const fbRes = await fallback.sendOtp('+998901234567', '123456');
+  assertEquals(fbRes, { ok: true, provider: 'telegram', providerRef: 'tg_fb_1' });
+});
+
+Deno.test('createSendSmsHookHandler enforces HTTP method, signature, UZ phone, OTP format, and privacy-safe logs', async () => {
+  const secretRaw = btoa('hook-handler-secret-key-32-bytes');
+  const secret = `v1,whsec_${secretRaw}`;
+  const now = 1_750_000_000;
+  const logs: string[] = [];
+  let failSend = false;
+
+  const handler = createSendSmsHookHandler({
+    getSecret: () => secret,
+    nowSeconds: () => now,
+    logError: (msg) => logs.push(msg),
+    provider: {
+      name: 'eskiz',
+      sendOtp: () =>
+        Promise.resolve(
+          failSend
+            ? { ok: false, provider: 'eskiz', errorCode: 'eskiz_http_500' }
+            : { ok: true, provider: 'eskiz', providerRef: 'ok_1' },
+        ),
+    },
+  });
+
+  const makeSignedRequest = async (payload: unknown) => {
+    const rawBody = typeof payload === 'string' ? payload : JSON.stringify(payload);
+    const sig = await signWebhook(secretRaw, 'msg_http_1', String(now), rawBody);
+    return new Request('http://localhost/send-sms-hook', {
+      method: 'POST',
+      headers: {
+        'content-type': 'application/json',
+        'webhook-id': 'msg_http_1',
+        'webhook-timestamp': String(now),
+        'webhook-signature': sig,
+      },
+      body: rawBody,
+    });
+  };
+
+  assertEquals((await handler(new Request('http://localhost/send-sms-hook', { method: 'GET' }))).status, 405);
+  assertEquals((await handler(new Request('http://localhost/send-sms-hook', { method: 'POST', body: '{}' }))).status, 401);
+  assertEquals((await handler(await makeSignedRequest('not-json'))).status, 400);
+  assertEquals((await handler(await makeSignedRequest({ user: { phone: '+14155552671' }, sms: { otp: '654321' } }))).status, 400);
+  assertEquals((await handler(await makeSignedRequest({ user: { phone: '+998901234567' }, sms: { otp: 'abc' } }))).status, 400);
+
+  const okRes = await handler(await makeSignedRequest({ user: { phone: '+998901234567' }, sms: { otp: '654321' } }));
+  assertEquals(okRes.status, 200);
+  assertEquals(await okRes.json(), {});
+
+  failSend = true;
+  const failRes = await handler(await makeSignedRequest({ user: { phone: '+998901234567' }, sms: { otp: '654321' } }));
+  assertEquals(failRes.status, 502);
+  assertEquals(logs.length, 1);
+  assertEquals(logs[0].includes('901234567'), false);
+  assertEquals(logs[0].includes('654321'), false);
+  assertEquals(logs[0].includes('+99890*****67'), true);
 });

@@ -40,6 +40,9 @@ const backend = vi.hoisted(() => ({
   signInWithOAuth: vi.fn(),
   signOut: vi.fn(),
   getUser: vi.fn(),
+  getSession: vi.fn(),
+  onAuthStateChange: vi.fn(),
+  assign: vi.fn(),
 }));
 
 vi.mock('@/core/config/supabase', () => ({
@@ -52,6 +55,8 @@ vi.mock('@/core/config/supabase', () => ({
       signInWithOAuth: backend.signInWithOAuth,
       signOut: backend.signOut,
       getUser: backend.getUser,
+      getSession: backend.getSession,
+      onAuthStateChange: backend.onAuthStateChange,
     },
   },
 }));
@@ -104,7 +109,13 @@ beforeEach(() => {
     removeItem: (key: string) => tabStorage.delete(key),
   });
   vi.stubGlobal('window', {
-    location: { origin: 'https://bilimyol.uz', search: '', hash: '', pathname: '/login' },
+    location: {
+      origin: 'https://bilimyol.uz',
+      search: '',
+      hash: '',
+      pathname: '/login',
+      assign: backend.assign,
+    },
   });
 
   backend.from.mockReturnValue({
@@ -122,6 +133,8 @@ beforeEach(() => {
     error: null,
   });
   backend.signOut.mockResolvedValue({ error: null });
+  backend.getSession.mockResolvedValue({ data: { session: null }, error: null });
+  backend.onAuthStateChange.mockReturnValue({ data: { subscription: { unsubscribe: vi.fn() } } });
   vi.spyOn(console, 'warn').mockImplementation(() => {});
 });
 
@@ -271,29 +284,46 @@ describe('Phone OTP authentication flows', () => {
     const auth = captureAuth();
     const res = await auth.verifyPhoneOtp('+998901234567', '654321');
 
-    expect(res.error).toBeInstanceOf(Error);
+    expect(res.error).toBeInstanceOf(LocalizedError);
     expect(res.error?.name).toBe('AccountSuspendedError');
+    expect((res.error as LocalizedError).messageKey).toBe('errors.accountSuspended');
     expect(backend.signOut).toHaveBeenCalledWith({ scope: 'local' });
+  });
+
+  it('reports profile read failure (not wrong OTP) when OTP succeeds but DB profile lacks an authoritative role', async () => {
+    backend.query.mockResolvedValueOnce({ data: { ...studentRow, role: 'unknown_role' }, error: null });
+
+    const auth = captureAuth();
+    const res = await auth.verifyPhoneOtp('+998901234567', '654321');
+
+    expect(res.error).toBeInstanceOf(LocalizedError);
+    expect((res.error as LocalizedError).messageKey).toBe('errors.profileCreatedRead');
   });
 });
 
 describe('Google OAuth initiation and security guards', () => {
-  it('starts Google OAuth with minimal scopes and validated callback URL', async () => {
+  it('starts Google OAuth with minimal scopes, skipBrowserRedirect validation, and clears demo state', async () => {
     const auth = captureAuth();
+    auth.setDemoUser();
+    expect(sessionStorage.getItem('bilimyol_demo_session')).not.toBeNull();
+
     const res = await auth.signInWithGoogle();
 
     expect(res.error).toBeNull();
+    expect(sessionStorage.getItem('bilimyol_demo_session')).toBeNull();
     expect(backend.signInWithOAuth).toHaveBeenCalledWith({
       provider: 'google',
       options: {
         redirectTo: 'https://bilimyol.uz/auth/callback',
         scopes: 'openid email profile',
         queryParams: { prompt: 'select_account' },
+        skipBrowserRedirect: true,
       },
     });
+    expect(backend.assign).toHaveBeenCalledWith('https://accounts.google.com/o/oauth2/v2/auth');
   });
 
-  it('handles disabled Google provider, invalid redirect, and unconfigured environment safely', async () => {
+  it('handles disabled Google provider, unsafe redirect URL (without navigating), and unconfigured environment safely', async () => {
     const auth = captureAuth();
 
     backend.signInWithOAuth.mockResolvedValueOnce({
@@ -302,6 +332,7 @@ describe('Google OAuth initiation and security guards', () => {
     });
     const unavailable = await auth.signInWithGoogle();
     expect((unavailable.error as LocalizedError).messageKey).toBe('errors.oauthProviderUnavailable');
+    expect(backend.assign).not.toHaveBeenCalled();
 
     backend.signInWithOAuth.mockResolvedValueOnce({
       data: { provider: 'google', url: 'javascript:alert(1)' },
@@ -309,10 +340,14 @@ describe('Google OAuth initiation and security guards', () => {
     });
     const badProviderUrl = await auth.signInWithGoogle();
     expect((badProviderUrl.error as LocalizedError).messageKey).toBe('errors.oauthInvalidRedirect');
+    expect(backend.assign).not.toHaveBeenCalled();
 
-    vi.stubGlobal('window', { location: { origin: 'http://evil.example', search: '', hash: '', pathname: '/login' } });
+    vi.stubGlobal('window', {
+      location: { origin: 'http://evil.example', search: '', hash: '', pathname: '/login', assign: backend.assign },
+    });
     const badOrigin = await auth.signInWithGoogle();
     expect((badOrigin.error as LocalizedError).messageKey).toBe('errors.oauthInvalidRedirect');
+    expect(backend.assign).not.toHaveBeenCalled();
 
     backend.configured = false;
     const unconfigured = await auth.signInWithGoogle();

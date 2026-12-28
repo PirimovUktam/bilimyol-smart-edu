@@ -9,6 +9,7 @@ import {
   parseOAuthCallbackParams,
 } from '@/core/utils/oauthRedirect';
 import {
+  applyOtpSlotChange,
   canonicalizeAuthPhone,
   extractUzLocalDigits,
   formatUzLocalDigits,
@@ -71,6 +72,18 @@ describe('Uzbekistan +998 phone validation, formatting, masking and paste handli
     expect(canonicalizeAuthPhone('+998901234567')).toBe('+998901234567');
     expect(normalizeOtpCode(' 12-34 56 78 ')).toBe('123456');
   });
+
+  it('handles OTP single-digit overwrites, cursor alignment, and OS autofill without wiping the code', () => {
+    // Overwriting a filled middle slot without full selection yields 2 digits (old+new)
+    expect(applyOtpSlotChange('123456', 1, '29')).toEqual({ code: '193456', nextFocusIndex: 2 });
+    expect(applyOtpSlotChange('123456', 1, '92')).toEqual({ code: '193456', nextFocusIndex: 2 });
+    // Typing into a later empty slot aligns digit and focus with the first empty slot
+    expect(applyOtpSlotChange('1', 4, '2')).toEqual({ code: '12', nextFocusIndex: 2 });
+    // Full 6-digit OS SMS autofill distributes across all slots
+    expect(applyOtpSlotChange('', 0, '482910')).toEqual({ code: '482910', nextFocusIndex: 5 });
+    // Clearing a single slot removes only that digit
+    expect(applyOtpSlotChange('123456', 5, '')).toEqual({ code: '12345', nextFocusIndex: 5 });
+  });
 });
 
 describe('OAuth redirect validation, callback parsing, and error mapping', () => {
@@ -106,6 +119,10 @@ describe('OAuth redirect validation, callback parsing, and error mapping', () =>
     expect(authError({ code: 'phone_provider_disabled' }).messageKey).toBe('errors.smsProviderUnavailable');
     expect(authError({ code: 'over_sms_send_rate_limit' }).messageKey).toBe('errors.smsRateLimit');
     expect(authError({ name: 'AuthRetryableFetchError', message: 'Failed to fetch' }).messageKey).toBe('errors.networkOffline');
+    // Non-OTP flows must NOT map generic "expired" messages to SMS OTP expired
+    expect(authError({ message: 'Email link is invalid or has expired' }, 'errors.recoveryRequest').messageKey).toBe('errors.recoveryRequest');
+    expect(authError({ message: 'Token has expired or is invalid' }, 'errors.otpInvalid').messageKey).toBe('errors.otpInvalid');
+    expect(authError({ message: 'Token has expired' }, 'errors.otpInvalid').messageKey).toBe('errors.otpExpired');
     expect(extractRetryAfterSeconds({ message: 'For security purposes, you can only request this after 45 seconds.' })).toBe(45);
     expect(extractRetryAfterSeconds({ message: 'after 999999 seconds' })).toBe(3600);
   });
@@ -175,6 +192,10 @@ describe('Multilanguage auth copy (uz, ru, en)', () => {
       'errors.otpExpired',
       'errors.networkOffline',
       'errors.oauthCancelled',
+      'errors.accountSuspended',
+      'creator.role',
+      'help.title',
+      'courses.close',
     ];
     for (const key of keys) {
       const uzVal = message('uz', key);
