@@ -80,7 +80,16 @@ async function signup(account) {
 }
 
 async function login(account, password = account.password) {
-  await page.getByLabel('Email manzilingiz', { exact: true }).fill(account.email);
+  const emailInput = page.getByLabel('Email manzilingiz', { exact: true });
+  const emailToggle = page.getByTestId('switch-email-login-btn');
+  await Promise.race([
+    emailInput.waitFor({ state: 'visible' }),
+    emailToggle.waitFor({ state: 'visible' }),
+  ]);
+  if (await emailToggle.isVisible().catch(() => false)) {
+    await emailToggle.click();
+  }
+  await emailInput.fill(account.email);
   await page.getByLabel('Parol', { exact: true }).fill(password);
   await click('Kiriş');
 }
@@ -277,9 +286,9 @@ try {
   const reminders = await owner.from('user_preferences').select('notifications_enabled').eq('user_id', ownerId).single();
   assert.equal(reminders.data?.notifications_enabled, false);
   await click('Çiqiş', main);
-  await waitFor(heading('Xuş kelibsiz!'));
+  await waitFor(heading('Bilim olişni boşlang!'));
   await page.reload({ waitUntil: 'domcontentloaded' });
-  await waitFor(heading('Xuş kelibsiz!'));
+  await waitFor(heading('Bilim olişni boşlang!'));
   await login(first, 'Wrong-' + randomUUID());
   await waitFor(main.getByRole('alert').getByText('Email yoki parol xato.'));
   await waitFor(heading('Xuş kelibsiz!'));
@@ -296,7 +305,7 @@ try {
   await click('Parolni saqlaş');
   await waitFor(page.getByText('Parol yangilandi!'));
   await click('Kiriş sahifasiga qaytiş');
-  await waitFor(heading('Xuş kelibsiz!'));
+  await waitFor(heading('Bilim olişni boşlang!'));
   await login(first, newPassword);
   await waitFor(heading(/Assalomu alaykum, Sinovçi/));
   console.log('PASS real recovery email, password update and login with the new password');

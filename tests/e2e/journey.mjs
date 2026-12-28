@@ -73,6 +73,8 @@ try {
   await screenshot('after-welcome-390.png');
   await page.setViewportSize({ width: 1440, height: 960 });
   await click('Kiriş');
+  await heading('Bilim olişni boşlang!');
+  await click('Email va parol orqali kiriş');
   await heading('Xuş kelibsiz!');
   await click('Parolni körsatiş');
   assert.equal(await page.getByLabel('Parol', { exact: true }).getAttribute('type'), 'text');

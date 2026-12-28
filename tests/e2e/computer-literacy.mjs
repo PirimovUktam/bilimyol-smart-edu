@@ -27,7 +27,7 @@ try {
   await click('Ötkazib yuboriş');
   await heading('Özingizga mos yöldan örganing.');
   await click('Kiriş');
-  await heading('Xuş kelibsiz!');
+  await heading('Bilim olişni boşlang!');
   await click('Namuna hisobi bilan kiriş');
   await heading('Özingizga mos fanni tanlang');
   assert.equal(await main.getByRole('button', { name: /IT & Kodlaş fanini/ }).count(), 0, 'The retired course must not appear in the catalog.');
