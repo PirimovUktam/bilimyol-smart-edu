@@ -4,9 +4,14 @@ import { extractSafeProfileMetadata, getConnectedAuthProviders } from '@/core/ut
 import { authError, extractRetryAfterSeconds } from '@/core/utils/authErrors';
 import {
   getSafeOAuthCallbackUrl,
+  hasStoredPkceCodeVerifier,
+  isMissingPkceRecoveryVerifier,
   isSafeProviderRedirectUrl,
   mapOAuthErrorToMessageKey,
+  parseEmailTokenHashParams,
   parseOAuthCallbackParams,
+  stripAuthParamsFromUrl,
+  SUPPORTED_EMAIL_TOKEN_HASH_TYPES,
 } from '@/core/utils/oauthRedirect';
 import {
   applyOtpSlotChange,
@@ -123,8 +128,69 @@ describe('OAuth redirect validation, callback parsing, and error mapping', () =>
     expect(authError({ message: 'Email link is invalid or has expired' }, 'errors.recoveryRequest').messageKey).toBe('errors.recoveryRequest');
     expect(authError({ message: 'Token has expired or is invalid' }, 'errors.otpInvalid').messageKey).toBe('errors.otpInvalid');
     expect(authError({ message: 'Token has expired' }, 'errors.otpInvalid').messageKey).toBe('errors.otpExpired');
+    // Email token_hash link failures must NEVER tell users to request a new SMS code
+    expect(authError({ code: 'otp_expired', message: 'Email link has expired' }, 'errors.emailLinkInvalid').messageKey).toBe('errors.emailLinkInvalid');
+    expect(authError({ name: 'AuthRetryableFetchError', message: 'Failed to fetch' }, 'errors.emailLinkInvalid').messageKey).toBe('errors.networkOffline');
+    expect(authError({ status: 429, message: 'Rate limit exceeded' }, 'errors.emailLinkInvalid').messageKey).toBe('errors.rateLimit');
     expect(extractRetryAfterSeconds({ message: 'For security purposes, you can only request this after 45 seconds.' })).toBe(45);
     expect(extractRetryAfterSeconds({ message: 'after 999999 seconds' })).toBe(3600);
+  });
+
+  it('parses cross-device email token_hash params, detects missing PKCE verifier, and strips URL params', () => {
+    for (const type of SUPPORTED_EMAIL_TOKEN_HASH_TYPES) {
+      expect(parseEmailTokenHashParams(`?token_hash=hash_${type}&type=${type}`)).toEqual({
+        tokenHash: `hash_${type}`,
+        type,
+      });
+    }
+    expect(parseEmailTokenHashParams('', '#token_hash=from_hash&type=RECOVERY')).toEqual({
+      tokenHash: 'from_hash',
+      type: 'recovery',
+    });
+    expect(parseEmailTokenHashParams('?token_hash=abc&type=sms')).toBeNull();
+    expect(parseEmailTokenHashParams('?token_hash=&type=recovery')).toBeNull();
+    expect(parseEmailTokenHashParams('?code=pkce_123')).toBeNull();
+
+    const makeStorage = (entries: Record<string, string>) => {
+      const keys = Object.keys(entries);
+      return {
+        getItem: (k: string) => entries[k] ?? null,
+        get length() { return keys.length; },
+        key: (i: number) => keys[i] ?? null,
+      };
+    };
+
+    const emptyStorage = makeStorage({});
+    const indexOnlyStorage = makeStorage({ 'sb-demo-auth-token-flows-code-verifier': '["flow1"]' });
+    const legacyVerifierStorage = makeStorage({ 'sb-demo-auth-token-code-verifier': 'verifier-secret' });
+    const flowVerifierStorage = makeStorage({ 'sb-demo-auth-token-flow-abc123-code-verifier': 'verifier-flow' });
+
+    expect(hasStoredPkceCodeVerifier('?code=123', emptyStorage, 'demo')).toBe(false);
+    expect(hasStoredPkceCodeVerifier('?code=123', indexOnlyStorage, 'demo')).toBe(false);
+    expect(hasStoredPkceCodeVerifier('?code=123', legacyVerifierStorage, 'demo')).toBe(true);
+    expect(hasStoredPkceCodeVerifier('?code=123&sb_flow_id=abc123', flowVerifierStorage, 'demo')).toBe(true);
+    expect(hasStoredPkceCodeVerifier('?code=123&sb_flow_id=other', flowVerifierStorage, 'demo')).toBe(false);
+
+    expect(isMissingPkceRecoveryVerifier({ search: '?code=pkce_123', hash: '' }, emptyStorage, 'demo')).toBe(true);
+    expect(isMissingPkceRecoveryVerifier({ search: '?code=pkce_123', hash: '' }, legacyVerifierStorage, 'demo')).toBe(false);
+    expect(isMissingPkceRecoveryVerifier({ search: '?token_hash=th&type=recovery', hash: '' }, emptyStorage, 'demo')).toBe(false);
+    expect(isMissingPkceRecoveryVerifier({ search: '', hash: '' }, emptyStorage, 'demo')).toBe(false);
+
+    let replacedUrl: string | null = null;
+    const prevWindow = globalThis.window;
+    Object.defineProperty(globalThis, 'window', {
+      configurable: true,
+      value: {
+        location: { pathname: '/reset-password', search: '?token_hash=secret&type=recovery&keep=1', hash: '' },
+        history: { replaceState: (_s: unknown, _t: string, url: string) => { replacedUrl = url; } },
+      },
+    });
+    try {
+      stripAuthParamsFromUrl(['token_hash', 'type']);
+      expect(replacedUrl).toBe('/reset-password?keep=1');
+    } finally {
+      Object.defineProperty(globalThis, 'window', { configurable: true, value: prevWindow });
+    }
   });
 });
 
@@ -193,6 +259,19 @@ describe('Multilanguage auth copy (uz, ru, en)', () => {
       'errors.networkOffline',
       'errors.oauthCancelled',
       'errors.accountSuspended',
+      'errors.phoneAuthUnavailable',
+      'errors.emailLinkInvalid',
+      'auth.recoveryCrossDeviceTitle',
+      'auth.recoveryCrossDeviceDescription',
+      'auth.requestNewRecoveryLink',
+      'legal.privacyTitle',
+      'legal.privacyCollectBody',
+      'legal.privacyUseBody',
+      'legal.privacyStorageBody',
+      'legal.privacyMinorsBody',
+      'legal.privacyContactBody',
+      'legal.termsTitle',
+      'legal.termsUseBody',
       'creator.role',
       'help.title',
       'courses.close',

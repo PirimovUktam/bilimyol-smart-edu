@@ -35,6 +35,7 @@ function makeFixtureJwt(sub, sessionId = 'sess-fixture-1') {
 
 const phoneUserId = '00000000-0000-4000-8000-000000000042';
 const googleUserId = '00000000-0000-4000-8000-000000000099';
+const returningGoogleUserId = '00000000-0000-4000-8000-000000000088';
 const dualIdentityUserId = '00000000-0000-4000-8000-000000000077';
 
 const phoneUser = {
@@ -86,6 +87,24 @@ const googleUser = {
   created_at: new Date().toISOString(),
 };
 
+const returningGoogleUser = {
+  id: returningGoogleUserId,
+  aud: 'authenticated',
+  role: 'authenticated',
+  email: 'sardor.returning@example.invalid',
+  email_confirmed_at: new Date().toISOString(),
+  phone: '',
+  app_metadata: { provider: 'google', providers: ['google'] },
+  user_metadata: {
+    full_name: 'Sardor Karimov',
+    given_name: 'Sardor',
+    family_name: 'Karimov',
+    picture: 'https://lh3.googleusercontent.com/a/sardor-avatar',
+  },
+  identities: [{ id: 'id-google-returning', user_id: returningGoogleUserId, provider: 'google' }],
+  created_at: new Date().toISOString(),
+};
+
 function makeSession(user) {
   return {
     access_token: makeFixtureJwt(user.id),
@@ -98,16 +117,31 @@ function makeSession(user) {
 }
 
 let server;
+let flagOffServer;
 let baseUrl = process.env.E2E_APP_URL;
+let flagOffBaseUrl = null;
 if (!baseUrl) {
   process.env.VITE_SUPABASE_URL = fixtureOrigin;
   process.env.VITE_SUPABASE_ANON_KEY = fixtureAnonKey;
+  process.env.VITE_PHONE_AUTH_ENABLED = 'true';
   const { build, preview } = await import('vite');
   const outDir = 'dist-e2e-auth';
   const mode = 'e2e-auth-fixture';
   await build({ mode, build: { outDir } });
   server = await preview({ mode, build: { outDir }, preview: { host, port, strictPort: true } });
   baseUrl = `http://${host}:${port}`;
+
+  // Second isolated preview with default flag-off behavior (VITE_PHONE_AUTH_ENABLED=false)
+  process.env.VITE_PHONE_AUTH_ENABLED = 'false';
+  const flagOffOutDir = 'dist-e2e-auth-flag-off';
+  const flagOffPort = port + 1;
+  await build({ mode: 'e2e-auth-flag-off', build: { outDir: flagOffOutDir } });
+  flagOffServer = await preview({
+    mode: 'e2e-auth-flag-off',
+    build: { outDir: flagOffOutDir },
+    preview: { host, port: flagOffPort, strictPort: true },
+  });
+  flagOffBaseUrl = `http://${host}:${flagOffPort}`;
 }
 
 const json = (route, status, body) =>
@@ -133,9 +167,10 @@ try {
   const oauthNavigations = [];
   let otpMode = 'ok'; // 'ok' | 'offline' | 'rate_limit'
   let verifyMode = 'invalid'; // 'invalid' | 'expired' | 'ok' | 'dual'
-  let pkceMode = 'google'; // 'google' | 'suspended' | 'invalid' | 'recovery'
+  let pkceMode = 'google'; // 'google' | 'returning_google' | 'suspended' | 'invalid' | 'recovery'
   let activeProfileUser = phoneUser;
   let hydratedGoogleFirstName = 'Foydalanuvchi';
+  let returningProfilePatchCount = 0;
   let recoverRequests = 0;
   let passwordUpdates = 0;
 
@@ -170,6 +205,13 @@ try {
     if (path.endsWith('/auth/v1/verify')) {
       const payload = req.postDataJSON();
       verifyRequests.push(payload);
+      if (payload?.token_hash) {
+        if (payload.token_hash === 'fixture_recovery_hash' && payload.type === 'recovery') {
+          activeProfileUser = dualIdentityUser;
+          return json(route, 200, makeSession(dualIdentityUser));
+        }
+        return json(route, 403, { code: 'otp_expired', msg: 'Email link is invalid or has expired' });
+      }
       if (verifyMode === 'expired') {
         return json(route, 403, { code: 'otp_expired', msg: 'Token has expired' });
       }
@@ -199,6 +241,10 @@ try {
           activeProfileUser = dualIdentityUser;
           return json(route, 200, makeSession(dualIdentityUser));
         }
+        if (pkceMode === 'returning_google') {
+          activeProfileUser = returningGoogleUser;
+          return json(route, 200, makeSession(returningGoogleUser));
+        }
         activeProfileUser = googleUser;
         return json(route, 200, makeSession(googleUser));
       }
@@ -219,8 +265,25 @@ try {
     if (path.includes('/rest/v1/profiles')) {
       if (req.method() === 'PATCH') {
         const body = req.postDataJSON();
-        if (body?.first_name) hydratedGoogleFirstName = body.first_name;
+        if (activeProfileUser.id === returningGoogleUserId) {
+          returningProfilePatchCount++;
+        } else if (body?.first_name) {
+          hydratedGoogleFirstName = body.first_name;
+        }
         return json(route, 200, []);
+      }
+      if (activeProfileUser.id === returningGoogleUserId) {
+        return json(route, 200, {
+          id: returningGoogleUserId,
+          first_name: 'Sardor',
+          last_name: 'Karimov',
+          display_name: 'Sardor Karimov',
+          username: 'sardor_k',
+          email: returningGoogleUser.email,
+          avatar_url: 'https://lh3.googleusercontent.com/a/sardor-avatar',
+          role: 'student',
+          account_status: 'active',
+        });
       }
       if (activeProfileUser.id === googleUserId) {
         return json(route, 200, {
@@ -269,14 +332,53 @@ try {
           subject: 'mathematics',
           description: 'Matematika kursi',
           icon_name: 'Calculator',
-          primary_color: '#4F46E5',
-          secondary_color: '#818CF8',
+          primary_color_hex: '#4F46E5',
+          secondary_color_hex: '#818CF8',
+          is_active: true,
+        },
+        {
+          id: 'course_eng_01',
+          title: 'Ingliz tili',
+          subject: 'english',
+          description: 'Ingliz tili kursi',
+          icon_name: 'Languages',
+          primary_color_hex: '#0EA5E9',
+          secondary_color_hex: '#38BDF8',
+          starter_lesson_id: 'lesson_eng_starter',
+          foundation_lesson_ids: ['lesson_eng_starter', 'lesson_eng_foundation_02'],
           is_active: true,
         },
       ]);
     }
 
+    if (path.includes('/rest/v1/learner_lessons')) {
+      return json(route, 200, [
+        { id: 'lesson_math_starter', course_id: 'course_math_01' },
+        { id: 'lesson_eng_starter', course_id: 'course_eng_01' },
+        { id: 'lesson_eng_foundation_02', course_id: 'course_eng_01' },
+      ]);
+    }
+
+    if (path.includes('/rest/v1/lesson_progress')) {
+      if (activeProfileUser.id === returningGoogleUserId) {
+        return json(route, 200, [
+          { lesson_id: 'lesson_eng_starter', status: 'completed' },
+        ]);
+      }
+      return json(route, 200, []);
+    }
+
     if (path.includes('/rest/v1/learner_profiles')) {
+      if (activeProfileUser.id === returningGoogleUserId) {
+        return json(route, 200, {
+          user_id: returningGoogleUserId,
+          selected_course_id: 'course_eng_01',
+          goal: 'mastery',
+          daily_minutes: 30,
+          initial_level: 'beginner',
+          course_levels: { course_eng_01: 'beginner' },
+        });
+      }
       return json(route, 200, {
         user_id: activeProfileUser.id,
         selected_course_id: null,
@@ -288,6 +390,14 @@ try {
     }
 
     if (path.includes('/rest/v1/gamification_profiles')) {
+      if (activeProfileUser.id === returningGoogleUserId) {
+        return json(route, 200, {
+          user_id: returningGoogleUserId,
+          xp: 145,
+          streak_days: 5,
+          last_activity_date: '2026-12-28',
+        });
+      }
       return json(route, 200, {
         user_id: activeProfileUser.id,
         xp: 0,
@@ -361,15 +471,12 @@ try {
   await phoneInput.press('9');
   assert.equal(await phoneInput.inputValue(), '90 123 45 67');
 
-  // Legal modals open and close cleanly
-  await page.getByRole('button', { name: 'Maxfiylik siyosati' }).click();
-  await page.getByRole('dialog', { name: 'Maxfiylik siyosati' }).waitFor();
-  await page.keyboard.press('Escape');
-  await page.getByRole('button', { name: 'Foydalaniş şartlari' }).click();
-  await page.getByRole('dialog', { name: 'Foydalaniş şartlari' }).waitFor();
-  await page.keyboard.press('Escape');
+  // Legal links point directly to /terms and /privacy
+  const loginMain = page.getByRole('main');
+  assert.equal(await loginMain.getByRole('link', { name: 'Foydalaniş şartlari' }).getAttribute('href'), '/terms');
+  assert.equal(await loginMain.getByRole('link', { name: 'Maxfiylik siyosati' }).getAttribute('href'), '/privacy');
 
-  // Multilanguage live switch (UZ -> RU -> EN -> UZ) + zero Uzbek leaks in EN login/footer/modal
+  // Multilanguage live switch (UZ -> RU -> EN -> UZ) + zero Uzbek leaks in EN login/footer
   const langSelect = page.locator('#interface-language');
   await langSelect.selectOption('ru');
   await page.getByRole('heading', { level: 1, name: 'Начните учиться!' }).waitFor();
@@ -379,11 +486,8 @@ try {
   await page.getByRole('button', { name: 'Continue with Google' }).waitFor();
   await page.getByText('Founder & Creator', { exact: true }).waitFor();
   await page.getByRole('button', { name: 'Help center', exact: true }).waitFor();
-  await page.getByRole('button', { name: 'Terms of Service' }).click();
-  const enTermsDialog = page.getByRole('dialog', { name: 'Terms of Service' });
-  await enTermsDialog.waitFor();
-  await enTermsDialog.getByRole('button', { name: 'Close', exact: true }).waitFor();
-  await page.keyboard.press('Escape');
+  assert.equal(await loginMain.getByRole('link', { name: 'Terms of Service' }).getAttribute('href'), '/terms');
+  assert.equal(await loginMain.getByRole('link', { name: 'Privacy Policy' }).getAttribute('href'), '/privacy');
   await langSelect.selectOption('uz');
   await page.getByRole('heading', { level: 1, name: 'Bilim olişni boşlang!' }).waitFor();
 
@@ -529,9 +633,10 @@ try {
   assert.equal(authUrl.searchParams.get('provider'), 'google');
   assert.equal(authUrl.searchParams.get('redirect_to'), `${baseUrl}/auth/callback`);
   assert.equal(authUrl.searchParams.get('scopes'), 'openid email profile');
+  assert.equal(authUrl.searchParams.get('prompt'), 'select_account');
   assert.ok(authUrl.searchParams.get('code_challenge'), 'PKCE code_challenge must be sent');
   assert.equal(authUrl.searchParams.get('code_challenge_method'), 's256');
-  console.log('PASS Google OAuth initiates PKCE S256 with minimal scopes and /auth/callback');
+  console.log('PASS Google OAuth initiates PKCE S256 with prompt=select_account, minimal scopes and /auth/callback');
 
   // 5. OAuth cancel & provider error handling on /auth/callback
   await page.goto(`${baseUrl}/auth/callback?error=access_denied&error_description=User+cancelled`, {
@@ -587,6 +692,32 @@ try {
   await page.getByRole('heading', { level: 1, name: 'Bilim olişni boşlang!' }).waitFor();
   console.log('PASS Google OAuth callback PKCE exchange, suspended guard, fast error, safe profile hydration & reload');
 
+  // 6b. Returning Google user with existing started course + progress resumes directly on dashboard (NOT course-selection)
+  pkceMode = 'returning_google';
+  await page.evaluate(() => {
+    // Seed a stale different course in localStorage to prove the server's active course wins
+    localStorage.setItem('bilimyol_active_course_id', 'course_math_01');
+  });
+  await page.getByTestId('google-auth-btn').click();
+  await page.waitForURL((url) => url.pathname.endsWith('/auth/v1/authorize'), { timeout: 10000 });
+  await page.goto(`${baseUrl}/auth/callback?code=returning_google_pkce_code`, {
+    waitUntil: 'domcontentloaded',
+  });
+  await page.getByRole('heading', { name: /Assalomu alaykum, Sardor/ }).waitFor({ timeout: 15000 });
+  assert.equal(new URL(page.url()).searchParams.get('view'), 'dashboard', 'Returning user must land on dashboard');
+  await page.getByRole('main').getByText('Ingliz tili', { exact: false }).first().waitFor();
+  assert.equal(await page.getByRole('heading', { name: 'Özingizga mos fanni tanlang' }).count(), 0);
+  assert.equal(returningProfilePatchCount, 0, 'Returning user profile must not be overwritten');
+  assert.equal(
+    await page.evaluate(() => localStorage.getItem('bilimyol_active_course_id')),
+    'course_eng_01',
+    'Server active course must replace stale localStorage course',
+  );
+  await page.goto(`${baseUrl}/?view=profile`, { waitUntil: 'domcontentloaded' });
+  await page.getByRole('button', { name: 'Çiqiş', exact: true }).click();
+  await page.getByRole('heading', { level: 1, name: 'Bilim olişni boşlang!' }).waitFor();
+  console.log('PASS returning Google user resumes on dashboard with server active course and progress');
+
   // 7. Password Recovery regression under flowType: 'pkce' (ForgotPassword -> /reset-password?code=... -> updatePassword)
   pkceMode = 'recovery';
   await page.getByTestId('switch-email-login-btn').click();
@@ -604,7 +735,99 @@ try {
   await page.getByRole('button', { name: 'Parolni saqlaş' }).click();
   await page.getByText('Parol yangilandi!').waitFor({ timeout: 10000 });
   assert.equal(passwordUpdates, 1);
+  await page.getByRole('button', { name: 'Kiriş sahifasiga qaytiş' }).click();
+  await page.getByRole('heading', { level: 1, name: 'Bilim olişni boşlang!' }).waitFor();
   console.log('PASS PKCE password recovery flow preserved (recover -> /reset-password?code= -> updatePassword)');
+
+  // 8. Cross-device email links (token_hash + type) AND missing PKCE code_verifier on /reset-password?code=...
+  await page.goto(`${baseUrl}/?token_hash=fixture_recovery_hash&type=recovery`, {
+    waitUntil: 'domcontentloaded',
+  });
+  await page.locator('#reset-password').waitFor({ timeout: 10000 });
+  assert.equal(new URL(page.url()).search, '', 'token_hash recovery must strip query params via replaceState');
+  await page.locator('#reset-password').fill('CrossDevicePass123!');
+  await page.locator('#reset-confirm').fill('CrossDevicePass123!');
+  await page.getByRole('button', { name: 'Parolni saqlaş' }).click();
+  await page.getByText('Parol yangilandi!').waitFor({ timeout: 10000 });
+  assert.equal(passwordUpdates, 2);
+  await page.getByRole('button', { name: 'Kiriş sahifasiga qaytiş' }).click();
+  await page.getByRole('heading', { level: 1, name: 'Bilim olişni boşlang!' }).waitFor();
+
+  // Failed token_hash link displays localized email link error (not SMS or Google error) and strips query params
+  await page.goto(`${baseUrl}/?token_hash=fixture_bad_hash&type=signup`, {
+    waitUntil: 'domcontentloaded',
+  });
+  await page.getByTestId('oauth-callback-error').getByText(/Email tasdiqlaş havolasi/).waitFor({ timeout: 10000 });
+  assert.equal(new URL(page.url()).search, '', 'Failed token_hash link must strip query params');
+
+  // Cross-device /reset-password?code=... without PKCE code_verifier shows friendly localized message in uz, ru, en
+  await page.evaluate(() => localStorage.clear());
+  await page.goto(`${baseUrl}/reset-password?code=cross_device_missing_verifier`, {
+    waitUntil: 'domcontentloaded',
+  });
+  await page.getByTestId('recovery-cross-device-notice').getByText(/sörov yuborilgan brauzerda oçing/).waitFor({ timeout: 10000 });
+  assert.equal(new URL(page.url()).search, '', 'Cross-device /reset-password?code= must strip query params');
+  await page.locator('#interface-language').selectOption('ru');
+  await page.getByTestId('recovery-cross-device-notice').getByText(/в котором вы её запрашивали/).waitFor();
+  await page.locator('#interface-language').selectOption('en');
+  await page.getByTestId('recovery-cross-device-notice').getByText(/browser where you requested it/).waitFor();
+  await page.locator('#interface-language').selectOption('uz');
+  console.log('PASS cross-device token_hash recovery/error and missing PKCE verifier localized recovery notice');
+
+  // 9. Public standalone /privacy and /terms load directly without auth and bypass product tour
+  const legalCtx = await browser.newContext({ viewport: { width: 1280, height: 800 }, reducedMotion: 'reduce' });
+  const legalPage = await legalCtx.newPage();
+  legalPage.on('pageerror', (err) => pageErrors.push(err.message));
+  await legalPage.route('https://fonts.googleapis.com/**', (route) => route.abort());
+  await legalPage.route('https://fonts.gstatic.com/**', (route) => route.abort());
+  await legalPage.goto(`${baseUrl}/privacy`, { waitUntil: 'domcontentloaded' });
+  await legalPage.getByRole('heading', { level: 1, name: 'Maxfiylik siyosati' }).waitFor();
+  await legalPage.getByText('oktamtatu@gmail.com').first().waitFor();
+  await legalPage.getByText('2026-12-29').waitFor();
+  assert.equal(await legalPage.getByRole('button', { name: 'Sinab köriş', exact: true }).count(), 0);
+  await legalPage.goto(`${baseUrl}/terms`, { waitUntil: 'domcontentloaded' });
+  await legalPage.getByRole('heading', { level: 1, name: 'Foydalaniş şartlari' }).waitFor();
+  await legalPage.getByText('oktamtatu@gmail.com').first().waitFor();
+  await legalPage.getByText('2026-12-29').waitFor();
+  assert.equal(await legalPage.getByRole('button', { name: 'Sinab köriş', exact: true }).count(), 0);
+  await legalCtx.close();
+  console.log('PASS public standalone /privacy and /terms bypass auth and product tour');
+
+  // 10. Flag-off verification (VITE_PHONE_AUTH_ENABLED=false)
+  if (flagOffBaseUrl) {
+    const flagOffCtx = await browser.newContext({ viewport: { width: 1280, height: 800 }, reducedMotion: 'reduce' });
+    const flagOffPage = await flagOffCtx.newPage();
+    flagOffPage.on('pageerror', (err) => pageErrors.push(err.message));
+    await flagOffPage.route('https://fonts.googleapis.com/**', (route) => route.abort());
+    await flagOffPage.route('https://fonts.gstatic.com/**', (route) => route.abort());
+
+    for (const loginPath of ['/login', '/login?method=phone']) {
+      await flagOffPage.goto(`${flagOffBaseUrl}${loginPath}`, { waitUntil: 'domcontentloaded' });
+      await flagOffPage.getByRole('heading', { level: 1, name: 'Bilim olişni boşlang!' }).waitFor();
+      assert.equal(await flagOffPage.locator('#login-phone').count(), 0, `${loginPath}: phone input must not render when flag is off`);
+      assert.equal(await flagOffPage.getByTestId('send-sms-btn').count(), 0, `${loginPath}: SMS button must not render when flag is off`);
+      assert.equal(await flagOffPage.getByText('+998').count(), 0, `${loginPath}: +998 prefix must not render when flag is off`);
+      const googleBtn = flagOffPage.getByTestId('google-auth-btn');
+      await googleBtn.waitFor();
+      assert.equal(await googleBtn.getAttribute('data-variant'), 'primary', 'Google button must be primary when phone auth is off');
+      await flagOffPage.getByText('yoki', { exact: true }).waitFor();
+      await flagOffPage.getByTestId('switch-email-login-btn').waitFor();
+      await flagOffPage.getByRole('button', { name: 'Namuna hisobi bilan kiriş' }).waitFor();
+      assert.equal(
+        await flagOffPage.getByRole('main').getByRole('link', { name: 'Maxfiylik siyosati' }).getAttribute('href'),
+        '/privacy',
+      );
+    }
+
+    // Switching to email login when flag is off must not show a phone login switch
+    await flagOffPage.getByTestId('switch-email-login-btn').click();
+    await flagOffPage.locator('#login-email').waitFor();
+    assert.equal(await flagOffPage.getByTestId('switch-phone-login-btn').count(), 0);
+    await flagOffPage.getByTestId('google-auth-btn').waitFor();
+
+    await flagOffCtx.close();
+    console.log('PASS VITE_PHONE_AUTH_ENABLED=false hides phone/SMS UI, promotes Google primary CTA, and ignores ?method=phone');
+  }
 
   assert.deepEqual(pageErrors, [], 'Zero uncaught browser errors');
   await context.close();
@@ -614,5 +837,10 @@ try {
     server.httpServer.closeAllConnections?.();
     await new Promise((resolve) => server.httpServer.close(resolve));
     await rm('dist-e2e-auth', { recursive: true, force: true }).catch(() => {});
+  }
+  if (flagOffServer) {
+    flagOffServer.httpServer.closeAllConnections?.();
+    await new Promise((resolve) => flagOffServer.httpServer.close(resolve));
+    await rm('dist-e2e-auth-flag-off', { recursive: true, force: true }).catch(() => {});
   }
 }

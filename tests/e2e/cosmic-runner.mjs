@@ -24,29 +24,29 @@ try {
   await page.goto(base + "/game", { waitUntil: "domcontentloaded" });
   await page.getByRole("heading", { name: "Ziyo parvozi" }).waitFor();
   assert.equal(new URL(page.url()).pathname, "/game");
-  assert.equal(await page.getByRole("button", { name: "Parvozni boshlash" }).isVisible(), true);
-  assert.equal(await page.getByRole("button", { name: /Javobni tekshirish/ }).count(), 0);
+  assert.equal(await page.getByRole("button", { name: "Parvozni boşlaş" }).isVisible(), true);
+  assert.equal(await page.getByRole("button", { name: /Javobni tekşiriş/ }).count(), 0);
   assert.equal(await page.locator("canvas.cosmic-canvas").count(), 1);
   assert.equal(await page.locator(".cosmic-progress-track[role=progressbar]").getAttribute("aria-valuenow"), "0");
   assert.equal(await page.locator(".cosmic-discovery-card").count(), 3);
   assert.equal((await page.locator(".cosmic-codex-count").innerText()).replace(/\s+/g, " ").trim(), "0 / 3");
   assert.equal(await page.getByText("DARAJA 1 / 5").isVisible(), true);
-  const soundButton = page.getByRole("button", { name: "Ovozni o‘chirish" });
+  const soundButton = page.getByRole("button", { name: "Ovozni öçiriş" });
   await soundButton.click();
   assert.equal(await page.getByRole("button", { name: "Ovozni yoqish" }).getAttribute("aria-pressed"), "false");
   await page.getByRole("button", { name: "Ovozni yoqish" }).click();
-  assert.equal(await page.getByRole("button", { name: "Ovozni o‘chirish" }).getAttribute("aria-pressed"), "true");
+  assert.equal(await page.getByRole("button", { name: "Ovozni öçiriş" }).getAttribute("aria-pressed"), "true");
   await page.getByRole("button", { name: /Qoron/ }).click();
   assert.equal(await page.evaluate(() => document.documentElement.dataset.theme), "dark");
   assert.equal(await page.locator("#game-title").evaluate((element) => getComputedStyle(element).color), "rgb(243, 245, 255)");
 
-  await page.getByRole("button", { name: "Parvozni boshlash" }).click();
+  await page.getByRole("button", { name: "Parvozni boşlaş" }).click();
   const stage = page.locator(".cosmic-stage");
   await stage.focus();
   await page.keyboard.press("ArrowRight");
-  assert.match(await page.getByRole("status").innerText(), /3-yo‘lak/);
+  assert.match(await page.getByRole("status").innerText(), /3-yölak/);
   await page.keyboard.press("ArrowLeft");
-  assert.match(await page.getByRole("status").innerText(), /2-yo‘lak/);
+  assert.match(await page.getByRole("status").innerText(), /2-yölak/);
   await page.keyboard.press("Space");
 
   const progress = page.locator(".cosmic-progress-track[role=progressbar]");
@@ -66,9 +66,9 @@ try {
       bubbles: true, pointerId: 7, pointerType: "touch", clientX: 165, clientY: 300,
     }));
   });
-  assert.match(await page.getByRole("status").innerText(), /1-yo‘lak/);
+  assert.match(await page.getByRole("status").innerText(), /1-yölak/);
   await page.getByRole("button", { name: "Sakrash" }).click();
-  await page.getByRole("button", { name: "O‘ngga o‘tish" }).click();
+  await page.getByRole("button", { name: "Öngga ötiş" }).click();
 
   await page.setViewportSize({ width: 320, height: 780 });
   const mobileWidth = await page.evaluate(() => document.documentElement.scrollWidth);
@@ -81,7 +81,7 @@ try {
 
   await page.reload({ waitUntil: "domcontentloaded" });
   await page.getByRole("heading", { name: "Ziyo parvozi" }).waitFor();
-  assert.equal(await page.getByRole("button", { name: "Parvozni boshlash" }).isVisible(), true);
+  assert.equal(await page.getByRole("button", { name: "Parvozni boşlaş" }).isVisible(), true);
   const record = await page.evaluate(() => localStorage.getItem("bilimyol.cosmic-runner.v1"));
   assert.equal(record, null, "An unfinished run must not be recorded.");
 
@@ -115,8 +115,8 @@ try {
   const fullRunErrors = [];
   fullRunPage.on("pageerror", (error) => fullRunErrors.push(error.message));
   await fullRunPage.goto(base + "/game", { waitUntil: "domcontentloaded" });
-  await fullRunPage.getByRole("button", { name: "Parvozni boshlash" }).click();
-  await fullRunPage.getByRole("heading", { name: "Koinot yo‘li zabt etildi!" }).waitFor({ timeout: 25_000 });
+  await fullRunPage.getByRole("button", { name: "Parvozni boşlaş" }).click();
+  await fullRunPage.getByRole("heading", { name: "Koinot yöli zabt etildi!" }).waitFor({ timeout: 25_000 });
   await fullRunPage.waitForFunction(() => document.querySelectorAll('.cosmic-discovery-card[data-discovered="true"]').length === 3);
   const completedRecord = await fullRunPage.evaluate(() =>
     JSON.parse(localStorage.getItem("bilimyol.cosmic-runner.v1")),

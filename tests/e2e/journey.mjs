@@ -156,19 +156,27 @@ try {
   await heading('Boşlanğiç darslar');
   console.log('PASS welcome, one-tap subject choice, beginner instruction, contextual help and reading checkpoint');
 
+  // Second lesson in the SAME subject (Ingliz tili) hits the demo registration gate
+  await page.goto(`${base}/?view=lesson&lessonId=lesson_eng_foundation_02`, { waitUntil: 'domcontentloaded' });
+  await heading('Namuna rejimida birinçi dars oçiq');
+  await main.getByRole('button', { name: 'Röyxatdan ötiş', exact: true }).waitFor();
+  await main.getByRole('button', { name: 'Kiriş', exact: true }).waitFor();
+
+  // Per-course demo allowance: Kompyuter savodxonligi opens its first lesson, then blocks its second lesson
+  await page.goto(`${base}/?view=dashboard`, { waitUntil: 'domcontentloaded' });
+  await heading(/Assalomu alaykum/);
   await switchSubject(/Kompyuter savodxonligi fanini tanlaş/);
   await chooseLearningPlan('Mavzuni özim tanlayman');
   await click('Ta’lim yölini oçiş');
   await heading('Mening ta’lim yölim');
   await click('Boş sahifa', nav);
   await click('Davom etiş');
-  await heading('Namuna rejimida birinchi dars ochiq');
-  await main.getByRole('button', { name: 'Ro‘yxatdan o‘tish', exact: true }).waitFor();
-  await main.getByRole('button', { name: 'Kirish', exact: true }).waitFor();
-  assert.equal(await main.getByRole('heading', { name: 'Kompyuter savodxonligi nima va nima uchun kerak?', exact: true }).count(), 0);
+  await heading('Kompyuter savodxonligi nima va nima uçun kerak?');
   await page.goto(`${base}/?view=lesson&lessonId=lesson_computer_00_02`, { waitUntil: 'domcontentloaded' });
-  await heading('Namuna rejimida birinchi dars ochiq');
-  console.log('PASS second subject and direct lesson URL are blocked after the demo lesson is used');
+  await heading('Namuna rejimida birinçi dars oçiq');
+  await main.getByRole('button', { name: 'Röyxatdan ötiş', exact: true }).waitFor();
+  await main.getByRole('button', { name: 'Kiriş', exact: true }).waitFor();
+  console.log('PASS per-course demo allowance opens first lesson per subject and blocks second lesson URLs');
 
   await page.goto(`${base}/?view=dashboard`, { waitUntil: 'domcontentloaded' });
   await heading(/Assalomu alaykum/);
@@ -178,19 +186,21 @@ try {
   await heading('Mening ta’lim yölim');
   await click('Boş sahifa', nav);
   await click('Davom etiş');
-  await heading('Namuna rejimida birinchi dars ochiq');
-  assert.equal(await main.getByRole('heading', { name: 'Kvadratni oçiş', exact: true }).count(), 0);
+  await heading('Kvadratni oçiş');
+  await page.goto(`${base}/?view=lesson&lessonId=lesson_math_starter`, { waitUntil: 'domcontentloaded' });
+  await heading('Namuna rejimida birinçi dars oçiq');
+  assert.equal(await main.getByRole('heading', { name: 'Qöşiş va ayirişdan boşlaymiz', exact: true }).count(), 0);
   await page.goto(`${base}/?view=dashboard`, { waitUntil: 'domcontentloaded' });
   await heading(/Assalomu alaykum/);
   await screenshot('after-learn-1440.png');
-  await click('O‘yin', nav);
+  await click('Öyin', nav);
   await heading('Ziyo parvozi');
   assert.equal(new URL(page.url()).pathname, '/game');
-  await page.getByRole('link', { name: /BilimYo‘lga qaytish/ }).click();
+  await page.getByRole('button', { name: /BilimYölga qaytiş/ }).click();
   await heading(/Assalomu alaykum/);
   await page.setViewportSize({ width: 360, height: 844 });
   const mobileNav = page.getByRole('navigation', { name: 'Mobil navigatsiya' });
-  assert.equal(await mobileNav.getByRole('button', { name: 'O‘yin', exact: true }).isVisible(), true);
+  assert.equal(await mobileNav.getByRole('button', { name: 'Öyin', exact: true }).isVisible(), true);
   await checkWidth('game navigation', 360);
   await click('Bildirişnomalar');
   await checkWidth('open reminders', 360);
@@ -230,8 +240,8 @@ try {
     ['placement', 'Boşlanğiç diagnostika'],
     ['knowledge-map', 'Bilim xaritasi'],
     ['roadmap', 'Mening ta’lim yölim'],
-    ['lesson&lessonId=lesson_math_algebra_01', 'Namuna rejimida birinchi dars ochiq'],
-    ['lesson&lessonId=lesson_math_starter', 'Namuna rejimida birinchi dars ochiq'],
+    ['lesson&lessonId=lesson_math_algebra_01', 'Kvadratni oçiş'],
+    ['lesson&lessonId=lesson_math_starter', 'Namuna rejimida birinçi dars oçiq'],
     ['ai-tutor', 'Yölçi AI'],
     ['progress', 'Ta’lim körsatkiçlari'],
     ['profile', 'Profil'],
@@ -280,7 +290,7 @@ try {
     ['placement', 'Входная диагностика'],
     ['knowledge-map', 'Карта знаний'],
     ['roadmap', 'Мой путь обучения'],
-    ['lesson&lessonId=lesson_math_algebra_01', 'Первый урок открыт в деморежиме'],
+    ['lesson&lessonId=lesson_math_starter', 'Первый урок открыт в деморежиме'],
     ['ai-tutor', 'Yölçi AI'],
     ['progress', 'Результаты обучения'],
     ['profile', 'Профиль'],

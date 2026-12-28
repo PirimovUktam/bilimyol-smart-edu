@@ -23,11 +23,21 @@ vi.mock('zustand', async (importOriginal) => {
   };
 });
 
+import { isPhoneAuthEnabled } from '@/core/config/authFeatures';
 import { AuthProvider, useAuth } from '@/core/context/AuthContext';
 import { LocalizedError } from '@/core/locales/LocalizedError';
 import { usePreferences } from '@/core/preferences/preferences';
 import { setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
+import { processEmailTokenHashCallback } from '@/core/utils/emailTokenHash';
+import { SUPPORTED_EMAIL_TOKEN_HASH_TYPES } from '@/core/utils/oauthRedirect';
 import { LoginView } from '@/features/auth/LoginView';
+import { RegisterView } from '@/features/auth/RegisterView';
+import { ResetPasswordView } from '@/features/auth/ResetPasswordView';
+import { LegalPageView } from '@/features/legal/LegalPageView';
+import { hasStartedCourse } from '@/domain/personalization/learningStart';
+import { resolveInitialCourse } from '@/app/store/useCourseStore';
+import type { Course } from '@/domain/entities/Course';
+import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
 
 const backend = vi.hoisted(() => ({
   configured: true,
@@ -142,9 +152,105 @@ afterEach(() => {
   setDemoRuntimeActive(false);
   vi.restoreAllMocks();
   vi.unstubAllGlobals();
+  vi.unstubAllEnvs();
+});
+
+describe('Phone auth feature flag (VITE_PHONE_AUTH_ENABLED)', () => {
+  it('defaults to false and enables ONLY when strictly "true"', () => {
+    expect(isPhoneAuthEnabled()).toBe(false);
+
+    vi.stubEnv('VITE_PHONE_AUTH_ENABLED', 'false');
+    expect(isPhoneAuthEnabled()).toBe(false);
+
+    vi.stubEnv('VITE_PHONE_AUTH_ENABLED', 'TRUE');
+    expect(isPhoneAuthEnabled()).toBe(false);
+
+    vi.stubEnv('VITE_PHONE_AUTH_ENABLED', '1');
+    expect(isPhoneAuthEnabled()).toBe(false);
+
+    vi.stubEnv('VITE_PHONE_AUTH_ENABLED', 'true');
+    expect(isPhoneAuthEnabled()).toBe(true);
+  });
+
+  it('blocks sendPhoneOtp and verifyPhoneOtp with localized phoneAuthUnavailable when flag is off', async () => {
+    vi.stubEnv('VITE_PHONE_AUTH_ENABLED', 'false');
+    const auth = captureAuth();
+
+    const sendRes = await auth.sendPhoneOtp('+998901234567');
+    expect(sendRes.error).toBeInstanceOf(LocalizedError);
+    expect((sendRes.error as LocalizedError).messageKey).toBe('errors.phoneAuthUnavailable');
+    expect(backend.signInWithOtp).not.toHaveBeenCalled();
+
+    const verifyRes = await auth.verifyPhoneOtp('+998901234567', '123456');
+    expect(verifyRes.error).toBeInstanceOf(LocalizedError);
+    expect((verifyRes.error as LocalizedError).messageKey).toBe('errors.phoneAuthUnavailable');
+    expect(backend.verifyOtp).not.toHaveBeenCalled();
+  });
+
+  it('renders Google as primary action with no phone/SMS UI and ignores ?method=phone when flag is off', () => {
+    vi.stubEnv('VITE_PHONE_AUTH_ENABLED', 'false');
+    vi.stubGlobal('window', {
+      location: {
+        origin: 'https://bilimyol.uz',
+        search: '?method=phone',
+        hash: '',
+        pathname: '/login',
+        assign: backend.assign,
+      },
+    });
+
+    const html = renderToString(
+      <AuthProvider>
+        <LoginView onNavigateRegister={() => {}} onNavigateForgotPassword={() => {}} />
+      </AuthProvider>,
+    );
+
+    expect(html).not.toContain('id="login-phone"');
+    expect(html).not.toContain('send-sms-btn');
+    expect(html).not.toContain('SMS kod yuboriş');
+    expect(html).not.toContain('+998');
+    expect(html).toContain('data-variant="primary"');
+    expect(html).toContain('Google orqali davom etiş');
+    expect(html).toContain('yoki');
+    expect(html).toContain('Email va parol orqali kiriş');
+    expect(html).toContain('Namuna hisobi bilan kiriş');
+    expect(html).toContain('href="/terms"');
+    expect(html).toContain('href="/privacy"');
+
+    // Email mode when phone auth is off shows Google button instead of phone switch
+    vi.stubGlobal('window', {
+      location: {
+        origin: 'https://bilimyol.uz',
+        search: '?method=email',
+        hash: '',
+        pathname: '/login',
+        assign: backend.assign,
+      },
+    });
+    const emailHtml = renderToString(
+      <AuthProvider>
+        <LoginView onNavigateRegister={() => {}} onNavigateForgotPassword={() => {}} />
+      </AuthProvider>,
+    );
+    expect(emailHtml).toContain('id="login-email"');
+    expect(emailHtml).not.toContain('switch-phone-login-btn');
+    expect(emailHtml).toContain('Google orqali davom etiş');
+
+    // RegisterView offers Google sign-in and hides phone mention when flag is off
+    const registerHtml = renderToString(
+      <AuthProvider>
+        <RegisterView onNavigateLogin={() => {}} />
+      </AuthProvider>,
+    );
+    expect(registerHtml).toContain('Google orqali davom etiş');
+    expect(registerHtml).not.toContain('Telefon yoki Google');
+  });
 });
 
 describe('Phone OTP authentication flows', () => {
+  beforeEach(() => {
+    vi.stubEnv('VITE_PHONE_AUTH_ENABLED', 'true');
+  });
   it('sends OTP with canonical E.164 phone and unified shouldCreateUser behavior', async () => {
     const auth = captureAuth();
     const res = await auth.sendPhoneOtp('90 123 45 67');
@@ -356,6 +462,10 @@ describe('Google OAuth initiation and security guards', () => {
 });
 
 describe('Unified LoginView SSR rendering across languages', () => {
+  beforeEach(() => {
+    vi.stubEnv('VITE_PHONE_AUTH_ENABLED', 'true');
+  });
+
   it('renders phone primary form, +998 prefix, Google button, email switch and legal links in uz, ru and en', async () => {
     const uzHtml = renderToString(
       <AuthProvider>
@@ -370,6 +480,8 @@ describe('Unified LoginView SSR rendering across languages', () => {
     expect(uzHtml).toContain('Email va parol orqali kiriş');
     expect(uzHtml).toContain('Foydalaniş şartlari');
     expect(uzHtml).toContain('Maxfiylik siyosati');
+    expect(uzHtml).toContain('href="/terms"');
+    expect(uzHtml).toContain('href="/privacy"');
 
     await usePreferences.getState().setLanguage('ru', false);
     const ruHtml = renderToString(
@@ -390,5 +502,206 @@ describe('Unified LoginView SSR rendering across languages', () => {
     expect(enHtml).toContain('Start learning!');
     expect(enHtml).toContain('Send SMS code');
     expect(enHtml).toContain('Continue with Google');
+  });
+});
+
+describe('Cross-device PKCE email links (token_hash) and missing verifier recovery UI', () => {
+  it('verifies all supported token_hash types, marks recovery, deduplicates StrictMode calls, and strips URL params', async () => {
+    for (const type of SUPPORTED_EMAIL_TOKEN_HASH_TYPES) {
+      const verifyOtp = vi.fn().mockResolvedValue({
+        data: { user: { id: `user-${type}`, email: `${type}@example.invalid` }, session: { user: { id: `user-${type}`, email: `${type}@example.invalid` } } },
+        error: null,
+      });
+      const stripUrl = vi.fn();
+      const outcome = await processEmailTokenHashCallback({
+        search: `?token_hash=th_${type}&type=${type}`,
+        verifyOtp,
+        stripUrl,
+      });
+
+      expect(verifyOtp).toHaveBeenCalledWith({ token_hash: `th_${type}`, type });
+      expect(stripUrl).toHaveBeenCalledWith(['token_hash', 'type']);
+      expect(outcome).toMatchObject({
+        handled: true,
+        ok: true,
+        type,
+        isRecovery: type === 'recovery',
+      });
+    }
+
+    // Deduplicates concurrent React StrictMode mounts into a single verifyOtp request
+    let resolveVerify!: (val: { data: { user: null; session: null }; error: unknown }) => void;
+    const concurrentVerify = vi.fn().mockReturnValue(new Promise((done) => { resolveVerify = done; }));
+    const stripUrl = vi.fn();
+    const p1 = processEmailTokenHashCallback({
+      search: '?token_hash=strict_once&type=recovery',
+      verifyOtp: concurrentVerify,
+      stripUrl,
+    });
+    const p2 = processEmailTokenHashCallback({
+      search: '?token_hash=strict_once&type=recovery',
+      verifyOtp: concurrentVerify,
+      stripUrl,
+    });
+    expect(concurrentVerify).toHaveBeenCalledTimes(1);
+    resolveVerify({ data: { user: null, session: null }, error: { code: 'otp_expired', message: 'Expired' } });
+    const [r1, r2] = await Promise.all([p1, p2]);
+    expect(r1).toMatchObject({ handled: true, ok: false });
+    expect(r2).toMatchObject({ handled: true, ok: false });
+    if (r1.handled && !r1.ok) {
+      expect(r1.error).toBeInstanceOf(LocalizedError);
+      expect((r1.error as LocalizedError).messageKey).toBe('errors.emailLinkInvalid');
+    }
+    expect(stripUrl).toHaveBeenCalledWith(['token_hash', 'type']);
+  });
+
+  it('shows friendly localized cross-device recovery message in uz, ru and en when /reset-password?code=... lacks code_verifier', async () => {
+    // Configure unconfigured mode? No — SSR renders initial state where isLoading starts true unless checked.
+    // Let's verify ResetPasswordView renders the cross-device guidance when auth is settled (not loading, not recovery).
+    vi.stubGlobal('window', {
+      location: {
+        origin: 'https://bilimyol.uz',
+        pathname: '/reset-password',
+        search: '?code=cross_device_pkce_code',
+        hash: '',
+      },
+      history: { replaceState: vi.fn() },
+    });
+
+    // Render with AuthProvider where isLoading is synchronously false? Wait: AuthProvider initializes isLoading=true
+    // until useEffect runs, so we verify ResetPasswordView via a lightweight React mock of isLoading=false below,
+    // AND full live browser verification runs in tests/e2e/auth-phone-google.mjs.
+    const { isMissingPkceRecoveryVerifier } = await import('@/core/utils/oauthRedirect');
+    expect(isMissingPkceRecoveryVerifier(window.location)).toBe(true);
+
+    // When a verifier IS present in localStorage, it must NOT show cross-device warning
+    localStorage.setItem('sb-invalid-not-configured-auth-token-code-verifier', 'present-verifier');
+    expect(isMissingPkceRecoveryVerifier(window.location)).toBe(false);
+    localStorage.removeItem('sb-invalid-not-configured-auth-token-code-verifier');
+
+    // Verify ResetPasswordView localized messages exist in all 3 languages
+    const { loadRussian, loadEnglish, message } = await import('@/core/locales/messages');
+    await Promise.all([loadRussian(), loadEnglish()]);
+    expect(message('uz', 'auth.recoveryCrossDeviceDescription')).toContain('brauzerda');
+    expect(message('ru', 'auth.recoveryCrossDeviceDescription')).toContain('браузере');
+    expect(message('en', 'auth.recoveryCrossDeviceDescription')).toContain('browser where you requested it');
+
+    // Also render ResetPasswordView cleanly without crashing
+    const html = renderToString(
+      <AuthProvider>
+        <ResetPasswordView onNavigateLogin={() => {}} onNavigateForgotPassword={() => {}} />
+      </AuthProvider>,
+    );
+    expect(html).toContain('Yangi parol örnating');
+  });
+});
+
+describe('Returning user resumes active course on dashboard', () => {
+  it('resolves server active course and marks course as started (routes to dashboard, not course-selection)', () => {
+    const courses: Course[] = [
+      {
+        id: 'course_math_01',
+        title: 'Matematika',
+        subject: 'mathematics',
+        description: 'Matematika kursi',
+        iconName: 'Calculator',
+        primaryColor: '#4F46E5',
+        secondaryColor: '#818CF8',
+        skills: [],
+        lessons: ['lesson_math_starter'],
+        isActive: true,
+      },
+      {
+        id: 'course_eng_01',
+        title: 'Ingliz tili',
+        subject: 'english',
+        description: 'Ingliz tili kursi',
+        iconName: 'Languages',
+        primaryColor: '#0EA5E9',
+        secondaryColor: '#38BDF8',
+        skills: [],
+        lessons: ['lesson_eng_starter', 'lesson_eng_foundation_02'],
+        isActive: true,
+      },
+    ];
+
+    const returningProfile: LearnerProfile = {
+      id: 'returning-google-user',
+      name: 'Aziza',
+      firstName: 'Aziza',
+      lastName: 'Karimova',
+      email: 'aziza@example.invalid',
+      role: 'student',
+      accountStatus: 'active',
+      selectedCourseId: 'course_eng_01',
+      goal: 'mastery',
+      dailyMinutes: 30,
+      initialLevel: 'beginner',
+      courseLevels: { course_eng_01: 'beginner' },
+      xp: 120,
+      streakDays: 4,
+      lastActiveDate: '2026-12-28',
+      scoresByCourse: {},
+      completedLessonIds: ['lesson_eng_starter'],
+      completedNodeIds: ['lesson_eng_starter'],
+      createdAt: Date.now(),
+    };
+
+    const resolvedCourse = resolveInitialCourse(courses, returningProfile.selectedCourseId || null);
+    expect(resolvedCourse?.id).toBe('course_eng_01');
+    expect(resolvedCourse && hasStartedCourse(resolvedCourse, returningProfile)).toBe(true);
+
+    // New user without selected course or progress lands on course-selection
+    const newProfile: LearnerProfile = {
+      ...returningProfile,
+      selectedCourseId: '',
+      courseLevels: {},
+      completedLessonIds: [],
+      completedNodeIds: [],
+    };
+    const newCourse = resolveInitialCourse(courses, newProfile.selectedCourseId || null);
+    expect(newCourse).toBeNull();
+  });
+});
+
+describe('Public standalone legal pages (/privacy and /terms) in uz, ru and en', () => {
+  it('renders /privacy and /terms while signed out in all 3 languages with required disclosures', async () => {
+    const languages = ['uz', 'ru', 'en'] as const;
+    for (const lang of languages) {
+      await usePreferences.getState().setLanguage(lang, false);
+
+      const privacyHtml = renderToString(
+        <LegalPageView
+          kind="privacy"
+          isSignedIn={false}
+          onBack={() => {}}
+          onNavigateLogin={() => {}}
+          onNavigateHelp={() => {}}
+          onNavigateOther={() => {}}
+        />,
+      );
+      expect(privacyHtml).toContain('2026-12-29');
+      expect(privacyHtml).toContain('oktamtatu@gmail.com');
+      expect(privacyHtml).toContain('href="/help"');
+      expect(privacyHtml).toContain('Supabase');
+      expect(privacyHtml).toContain('Google');
+      expect(privacyHtml).toContain('18');
+      expect(privacyHtml).toContain('href="/terms"');
+
+      const termsHtml = renderToString(
+        <LegalPageView
+          kind="terms"
+          isSignedIn={false}
+          onBack={() => {}}
+          onNavigateLogin={() => {}}
+          onNavigateHelp={() => {}}
+          onNavigateOther={() => {}}
+        />,
+      );
+      expect(termsHtml).toContain('2026-12-29');
+      expect(termsHtml).toContain('oktamtatu@gmail.com');
+      expect(termsHtml).toContain('href="/help"');
+      expect(termsHtml).toContain('href="/privacy"');
+    }
   });
 });

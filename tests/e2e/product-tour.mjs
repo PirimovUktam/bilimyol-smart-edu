@@ -228,6 +228,12 @@ try {
     const direct = await openFreshContext();
     await direct.page.goto(base + '/login', { waitUntil: 'domcontentloaded' });
     await direct.page.getByRole('heading', { level: 1, name: 'Bilim olişni boşlang!' }).waitFor();
+    await direct.page.goto(base + '/privacy', { waitUntil: 'domcontentloaded' });
+    await direct.page.getByRole('heading', { level: 1, name: 'Maxfiylik siyosati' }).waitFor();
+    assert.equal(await direct.page.getByRole('button', { name: 'Sinab köriş', exact: true }).count(), 0);
+    await direct.page.goto(base + '/terms', { waitUntil: 'domcontentloaded' });
+    await direct.page.getByRole('heading', { level: 1, name: 'Foydalaniş şartlari' }).waitFor();
+    assert.equal(await direct.page.getByRole('button', { name: 'Sinab köriş', exact: true }).count(), 0);
     await direct.page.goto(base + '/#access_token=dummy&type=recovery', { waitUntil: 'domcontentloaded' });
     assert.equal(
       await direct.page.getByRole('button', { name: 'Sinab köriş', exact: true }).count(),
