@@ -173,12 +173,51 @@ try {
   await click('Işlangan misolga qaytiş', main);
   await waitFor(heading('Birga misol köramiz'));
   await goToFirstAssessment();
+  const resolveMathAdditionVariantAnswer = (questionText) => {
+    const known = [
+      [/6 ta daftardan 2 tasi/, '4'],
+      [/47 ta daftar va 36 ta ru[cç]ka/i, '83'],
+      [/164\s*[−-]\s*78/, '86'],
+      [/125 ta olma/, '48'],
+      [/315 ga teng/, '19'],
+      [/38\s*\+\s*24/, '62'],
+      [/91\s*[−-]\s*47/, '44'],
+      [/26 ta, ikkin[cç]isida 19 ta/i, '45'],
+      [/[oö][‘']?zaro qanday amallar/i, 'Teskarisi (invers)'],
+      [/x\s*\+\s*17\s*=\s*40/i, '23'],
+      [/2 ta daftar yoniga yana 3/, '5'],
+      [/8 ta qalamdan 3 tasi/, '5'],
+      [/4 ta qalamga yana 2/, '6'],
+    ];
+    for (const [pattern, answerText] of known) {
+      if (pattern.test(questionText)) return answerText;
+    }
+    const expr = questionText.match(/(\d+)\s*([+−-])\s*(\d+)/);
+    if (expr) {
+      const a = Number(expr[1]);
+      const b = Number(expr[3]);
+      return String(expr[2] === '+' ? a + b : a - b);
+    }
+    throw new Error('Unknown math addition variant prompt: ' + questionText);
+  };
   const answer = async (text) => {
     await main.getByText(text, { exact: true }).click();
     await click(/Tekşiriş/i, main);
     await click('Keyingi savol', main);
   };
-  await answer('7');
+  await waitFor(main.getByTestId('needs-variant-gate'));
+  const variantResponsePromise = page.waitForResponse(
+    (response) => new URL(response.url()).pathname.endsWith('/rpc/issue_question_variant'),
+  );
+  await main.getByTestId('request-variant-btn').click();
+  const variantPayload = await (await variantResponsePromise).json();
+  assert.equal(variantPayload?.status, 'issued', 'Returning after a wrong answer must issue a fresh question variant.');
+  assert.notEqual(
+    variantPayload?.question?.id,
+    'q_pilot_lesson_math_starter_1',
+    'Issued variant must not repeat the missed base question.',
+  );
+  await answer(resolveMathAdditionVariantAnswer(variantPayload.question.text));
   await answer('5');
   await answer('6 toşga 2 toş qöşildi');
   await waitFor(heading('Qoidani eslang'));
@@ -210,7 +249,8 @@ try {
   await switchSubject(/Ingliz tili fanini tanlaş/);
   await click(/Ixtiyoriy diagnostika/, main);
   await waitFor(heading('Boşlanğiç diagnostika'));
-  const step = (number) => main.getByText(number + ' / 8 savol', { exact: true });
+  const totalPlacementQuestions = 12;
+  const step = (number) => main.getByText(`${number} / ${totalPlacementQuestions} savol`, { exact: true });
   const option = () => main.getByRole('radio').first();
   await waitFor(step(1));
   await option().check();
@@ -222,16 +262,16 @@ try {
   assert.deepEqual(unfinished.data, []);
   assert.equal(await main.getByText('Javoblar tahlili').count(), 0);
 
-  for (let number = 2; number <= 8; number++) {
+  for (let number = 2; number <= totalPlacementQuestions; number++) {
     await waitFor(step(number));
     await option().check();
-    if (number < 8) await click('Keyingi savol', main);
+    if (number < totalPlacementQuestions) await click('Keyingi savol', main);
   }
   await click('Natijani köriş', main);
   const confirmation = page.getByRole('dialog', { name: 'Javoblarni topşirasizmi?' });
   await waitFor(confirmation);
   await click('Qaytiş', confirmation);
-  await waitFor(step(8));
+  await waitFor(step(totalPlacementQuestions));
   await click('Natijani köriş', main);
   await click('Topşiriş', confirmation);
   await waitFor(heading('Diagnostika yakunlandi'));
@@ -241,8 +281,11 @@ try {
   const placement = await owner.from('placement_attempts').select('id,score,weakest_skill_id').eq('course_id', 'course_eng_01').single();
   assert(placement.data?.weakest_skill_id);
   const answers = await owner.from('placement_answers').select('is_correct').eq('attempt_id', placement.data.id);
-  assert.equal(answers.data?.length, 8);
-  assert.equal(placement.data.score, Math.round(answers.data.filter(({ is_correct }) => is_correct).length * 100 / 8));
+  assert.equal(answers.data?.length, totalPlacementQuestions);
+  assert.equal(
+    placement.data.score,
+    Math.round(answers.data.filter(({ is_correct }) => is_correct).length * 100 / totalPlacementQuestions),
+  );
   await click('Şaxsiy yölni köriş', main);
   await waitFor(heading('Mening ta’lim yölim'));
   console.log('PASS diagnostic resumes, grades once, reveals review after submission, and opens the roadmap');

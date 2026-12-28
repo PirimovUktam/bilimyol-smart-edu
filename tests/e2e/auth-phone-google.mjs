@@ -210,6 +210,9 @@ try {
           activeProfileUser = dualIdentityUser;
           return json(route, 200, makeSession(dualIdentityUser));
         }
+        if (payload.token_hash === 'fixture_email_change_hash' && payload.type === 'email_change') {
+          return json(route, 200, { user: dualIdentityUser, session: null });
+        }
         return json(route, 403, { code: 'otp_expired', msg: 'Email link is invalid or has expired' });
       }
       if (verifyMode === 'expired') {
@@ -645,6 +648,12 @@ try {
   await page.getByTestId('oauth-callback-error').getByText(/bekor qilindi/).waitFor();
   assert.equal(new URL(page.url()).search, '', 'Callback error query params must be stripped');
 
+  // Clicking Retry on /auth/callback redirects to Google cleanly without flashing a fallback error
+  const prevNavCount = oauthNavigations.length;
+  await page.getByRole('button', { name: 'Qayta uriniş', exact: true }).click();
+  await page.waitForURL((url) => url.pathname.endsWith('/auth/v1/authorize'), { timeout: 10000 });
+  assert.equal(oauthNavigations.length, prevNavCount + 1, 'Callback retry must start a new Google OAuth request');
+
   await page.goto(`${baseUrl}/auth/callback?error=provider_disabled`, {
     waitUntil: 'domcontentloaded',
   });
@@ -737,7 +746,24 @@ try {
   assert.equal(passwordUpdates, 1);
   await page.getByRole('button', { name: 'Kiriş sahifasiga qaytiş' }).click();
   await page.getByRole('heading', { level: 1, name: 'Bilim olişni boşlang!' }).waitFor();
-  console.log('PASS PKCE password recovery flow preserved (recover -> /reset-password?code= -> updatePassword)');
+  // 7b. PKCE recovery in RU locale (async locale bundle load in main.tsx must NOT drop early PASSWORD_RECOVERY event)
+  await page.locator('#interface-language').selectOption('ru');
+  await page.getByRole('heading', { level: 1, name: 'Начните учиться!' }).waitFor();
+  await page.getByTestId('switch-email-login-btn').click();
+  await page.getByRole('button', { name: 'Забыли пароль?' }).click();
+  await page.locator('input[type="email"]').fill(dualIdentityUser.email);
+  await page.getByRole('button', { name: 'Отправить ссылку' }).click();
+  await page.getByText('Запрос принят').waitFor();
+  await page.goto(`${baseUrl}/reset-password?code=fixture_recovery_ru_pkce_code`, {
+    waitUntil: 'domcontentloaded',
+  });
+  await page.locator('#reset-password').waitFor({ timeout: 10000 });
+  await page.getByRole('heading', { level: 1, name: 'Установите новый пароль' }).waitFor();
+  await page.getByRole('button', { name: 'Вернуться ко входу' }).click();
+  await page.getByRole('heading', { level: 1, name: 'Начните учиться!' }).waitFor();
+  await page.locator('#interface-language').selectOption('uz');
+  await page.getByRole('heading', { level: 1, name: 'Bilim olişni boşlang!' }).waitFor();
+  console.log('PASS PKCE password recovery flow preserved in UZ and async-loaded RU locale');
 
   // 8. Cross-device email links (token_hash + type) AND missing PKCE code_verifier on /reset-password?code=...
   await page.goto(`${baseUrl}/?token_hash=fixture_recovery_hash&type=recovery`, {
@@ -750,6 +776,17 @@ try {
   await page.getByRole('button', { name: 'Parolni saqlaş' }).click();
   await page.getByText('Parol yangilandi!').waitFor({ timeout: 10000 });
   assert.equal(passwordUpdates, 2);
+  await page.getByRole('button', { name: 'Kiriş sahifasiga qaytiş' }).click();
+  await page.getByRole('heading', { level: 1, name: 'Bilim olişni boşlang!' }).waitFor();
+
+  // Cross-device sessionless email_change confirmation shows success status (NOT Google OAuth error)
+  await page.goto(`${baseUrl}/?token_hash=fixture_email_change_hash&type=email_change`, {
+    waitUntil: 'domcontentloaded',
+  });
+  await page.getByTestId('auth-link-verified-status').getByText(/Email havolasi tasdiqlandi/).waitFor({ timeout: 10000 });
+  assert.equal(new URL(page.url()).search, '', 'email_change token_hash must strip query params');
+  assert.equal(await page.getByTestId('oauth-callback-error').count(), 0, 'Sessionless email_change must not show OAuth error');
+  assert.equal(await page.getByRole('button', { name: 'Qayta uriniş', exact: true }).count(), 0, 'email_change must not show Google retry CTA');
   await page.getByRole('button', { name: 'Kiriş sahifasiga qaytiş' }).click();
   await page.getByRole('heading', { level: 1, name: 'Bilim olişni boşlang!' }).waitFor();
 

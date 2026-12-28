@@ -28,6 +28,10 @@ import { AuthProvider, useAuth } from '@/core/context/AuthContext';
 import { LocalizedError } from '@/core/locales/LocalizedError';
 import { usePreferences } from '@/core/preferences/preferences';
 import { setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
+import {
+  consumeEarlyPasswordRecoveryUserId,
+  recordEarlyPasswordRecoveryUserId,
+} from '@/core/runtime/earlyAuthEvents';
 import { processEmailTokenHashCallback } from '@/core/utils/emailTokenHash';
 import { SUPPORTED_EMAIL_TOKEN_HASH_TYPES } from '@/core/utils/oauthRedirect';
 import { LoginView } from '@/features/auth/LoginView';
@@ -553,11 +557,32 @@ describe('Cross-device PKCE email links (token_hash) and missing verifier recove
       expect((r1.error as LocalizedError).messageKey).toBe('errors.emailLinkInvalid');
     }
     expect(stripUrl).toHaveBeenCalledWith(['token_hash', 'type']);
+    // Sessionless email_change confirmation succeeds cleanly without requiring a session
+    const emailChangeVerify = vi.fn().mockResolvedValue({
+      data: { user: { id: 'user-ec', email: 'new@example.invalid' }, session: null },
+      error: null,
+    });
+    const emailChangeOutcome = await processEmailTokenHashCallback({
+      search: '?token_hash=ec_cross_device&type=email_change',
+      verifyOtp: emailChangeVerify,
+      stripUrl,
+    });
+    expect(emailChangeOutcome).toMatchObject({
+      handled: true,
+      ok: true,
+      type: 'email_change',
+      session: null,
+      isRecovery: false,
+    });
+
+    // Early PASSWORD_RECOVERY capture survives async mount (e.g., RU/EN locale load) and consumes once
+    recordEarlyPasswordRecoveryUserId('recovery-user-42');
+    expect(consumeEarlyPasswordRecoveryUserId('other-user')).toBe(false);
+    expect(consumeEarlyPasswordRecoveryUserId('recovery-user-42')).toBe(true);
+    expect(consumeEarlyPasswordRecoveryUserId('recovery-user-42')).toBe(false);
   });
 
-  it('shows friendly localized cross-device recovery message in uz, ru and en when /reset-password?code=... lacks code_verifier', async () => {
-    // Configure unconfigured mode? No — SSR renders initial state where isLoading starts true unless checked.
-    // Let's verify ResetPasswordView renders the cross-device guidance when auth is settled (not loading, not recovery).
+  it('detects missing PKCE code_verifier for cross-device recovery links and keeps localized copy in uz, ru and en', async () => {
     vi.stubGlobal('window', {
       location: {
         origin: 'https://bilimyol.uz',
@@ -568,9 +593,6 @@ describe('Cross-device PKCE email links (token_hash) and missing verifier recove
       history: { replaceState: vi.fn() },
     });
 
-    // Render with AuthProvider where isLoading is synchronously false? Wait: AuthProvider initializes isLoading=true
-    // until useEffect runs, so we verify ResetPasswordView via a lightweight React mock of isLoading=false below,
-    // AND full live browser verification runs in tests/e2e/auth-phone-google.mjs.
     const { isMissingPkceRecoveryVerifier } = await import('@/core/utils/oauthRedirect');
     expect(isMissingPkceRecoveryVerifier(window.location)).toBe(true);
 
@@ -586,7 +608,7 @@ describe('Cross-device PKCE email links (token_hash) and missing verifier recove
     expect(message('ru', 'auth.recoveryCrossDeviceDescription')).toContain('браузере');
     expect(message('en', 'auth.recoveryCrossDeviceDescription')).toContain('browser where you requested it');
 
-    // Also render ResetPasswordView cleanly without crashing
+    // Also render ResetPasswordView cleanly inside AuthProvider
     const html = renderToString(
       <AuthProvider>
         <ResetPasswordView onNavigateLogin={() => {}} onNavigateForgotPassword={() => {}} />

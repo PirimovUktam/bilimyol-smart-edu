@@ -1,5 +1,6 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { loadEnglish, loadRussian, message, type MessageKey } from '@/core/locales/messages';
+import { hasAuthCallbackParams } from '@/core/preferences/productTour';
 import { extractSafeProfileMetadata, getConnectedAuthProviders } from '@/core/utils/accountLinking';
 import { authError, extractRetryAfterSeconds } from '@/core/utils/authErrors';
 import {
@@ -171,6 +172,19 @@ describe('OAuth redirect validation, callback parsing, and error mapping', () =>
     expect(hasStoredPkceCodeVerifier('?code=123&sb_flow_id=abc123', flowVerifierStorage, 'demo')).toBe(true);
     expect(hasStoredPkceCodeVerifier('?code=123&sb_flow_id=other', flowVerifierStorage, 'demo')).toBe(false);
 
+    // Localhost URL with port must strip :54321 when resolving default project ref
+    vi.stubEnv('VITE_SUPABASE_URL', 'http://localhost:54321');
+    try {
+      const localhostFlowStorage = {
+        getItem: (k: string) => (k === 'sb-localhost-auth-token-flow-localflow1-code-verifier' ? 'v' : null),
+      };
+      expect(hasStoredPkceCodeVerifier('?code=123&sb_flow_id=localflow1', localhostFlowStorage)).toBe(true);
+    } finally {
+      vi.unstubAllEnvs();
+    }
+
+    expect(hasAuthCallbackParams({ search: '?type=email', hash: '' })).toBe(true);
+
     expect(isMissingPkceRecoveryVerifier({ search: '?code=pkce_123', hash: '' }, emptyStorage, 'demo')).toBe(true);
     expect(isMissingPkceRecoveryVerifier({ search: '?code=pkce_123', hash: '' }, legacyVerifierStorage, 'demo')).toBe(false);
     expect(isMissingPkceRecoveryVerifier({ search: '?token_hash=th&type=recovery', hash: '' }, emptyStorage, 'demo')).toBe(false);
@@ -264,6 +278,7 @@ describe('Multilanguage auth copy (uz, ru, en)', () => {
       'auth.recoveryCrossDeviceTitle',
       'auth.recoveryCrossDeviceDescription',
       'auth.requestNewRecoveryLink',
+      'auth.emailLinkVerified',
       'legal.privacyTitle',
       'legal.privacyCollectBody',
       'legal.privacyUseBody',
