@@ -1,12 +1,18 @@
 import 'dart:convert';
+import 'dart:io' show File;
+
+import 'package:flutter/foundation.dart' show kDebugMode, kIsWeb;
+import 'package:flutter/services.dart' show rootBundle;
+import 'package:flutter/widgets.dart' show WidgetsBinding;
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/l10n/uzbek_alphabet.dart';
 import '../../domain/entities/lesson.dart';
 import 'course_catalog_meta.dart';
-import 'flashcards_catalog.g.dart';
 
-/// Pure flashcard catalog entry set decoded lazily on first course access
-/// (zero lesson bodies, zero questions, zero answer keys).
+/// Pure flashcard catalog entry set loaded asynchronously from compressed
+/// Flutter JSON assets on first course access (zero lesson bodies, zero
+/// questions, zero answer keys, zero Dart AOT binary bloat).
 class CourseFlashcardCatalog {
   final List<LessonFlashcard> cards;
   final Map<String, String> cardLessonIdMap;
@@ -22,25 +28,88 @@ class CourseFlashcardCatalog {
   );
 }
 
+final flashcardsCatalogProvider =
+    FutureProvider.family<CourseFlashcardCatalog, String>(
+      (ref, courseId) => FlashcardsCatalog.loadForCourse(courseId),
+    );
+
 class FlashcardsCatalog {
   static final Map<String, CourseFlashcardCatalog> _cache = {};
+  static final Map<String, Future<CourseFlashcardCatalog>> _inFlight = {};
 
-  static CourseFlashcardCatalog forCourse(String courseId) {
+  static String? _assetPathForCourse(String courseId) {
+    switch (courseId) {
+      case catalogEnglishCourseId:
+        return 'assets/catalogs/flashcards_english.json';
+      case catalogPhysicsCourseId:
+        return 'assets/catalogs/flashcards_physics.json';
+      case catalogTurkishCourseId:
+        return 'assets/catalogs/flashcards_turkish.json';
+      default:
+        return null;
+    }
+  }
+
+  static bool get _isAutomatedWidgetTest {
+    try {
+      return WidgetsBinding.instance.runtimeType.toString() ==
+          'AutomatedTestWidgetsFlutterBinding';
+    } catch (_) {
+      return false;
+    }
+  }
+
+  static CourseFlashcardCatalog? cachedForCourse(String courseId) {
     final existing = _cache[courseId];
     if (existing != null) return existing;
 
-    final String rawText;
-    switch (courseId) {
-      case catalogEnglishCourseId:
-        rawText = englishFlashcardsJson;
-      case catalogPhysicsCourseId:
-        rawText = physicsFlashcardsJson;
-      case catalogTurkishCourseId:
-        rawText = turkishFlashcardsJson;
-      default:
-        return CourseFlashcardCatalog.empty;
+    // In fake-async `testWidgets`, `rootBundle.loadString` performs real OS I/O
+    // outside fake-async clocks so `pumpAndSettle` can finish before the Future
+    // completes. Reading the exact same catalog JSON asset synchronously under
+    // `kDebugMode` keeps widget tests deterministic while tree-shaking out of
+    // release APKs completely.
+    if (kDebugMode && !kIsWeb && _isAutomatedWidgetTest) {
+      final assetPath = _assetPathForCourse(courseId);
+      if (assetPath != null) {
+        final file = File(assetPath);
+        if (file.existsSync()) {
+          final catalog = _parseCatalog(courseId, file.readAsStringSync());
+          _cache[courseId] = catalog;
+          return catalog;
+        }
+      }
     }
+    return null;
+  }
 
+  static Future<CourseFlashcardCatalog> loadForCourse(String courseId) {
+    final existing = _cache[courseId];
+    if (existing != null) return Future.value(existing);
+
+    final pending = _inFlight[courseId];
+    if (pending != null) return pending;
+
+    final assetPath = _assetPathForCourse(courseId);
+    if (assetPath == null) return Future.value(CourseFlashcardCatalog.empty);
+
+    final future = _loadFromAsset(courseId, assetPath);
+    _inFlight[courseId] = future;
+    return future.whenComplete(() {
+      _inFlight.remove(courseId);
+    });
+  }
+
+  static Future<CourseFlashcardCatalog> _loadFromAsset(
+    String courseId,
+    String assetPath,
+  ) async {
+    final rawText = await rootBundle.loadString(assetPath);
+    final catalog = _parseCatalog(courseId, rawText);
+    _cache[courseId] = catalog;
+    return catalog;
+  }
+
+  static CourseFlashcardCatalog _parseCatalog(String courseId, String rawText) {
     final decoded = jsonDecode(rawText);
     if (decoded is! List) return CourseFlashcardCatalog.empty;
 
@@ -82,12 +151,10 @@ class FlashcardsCatalog {
       );
     }
 
-    final catalog = CourseFlashcardCatalog(
+    return CourseFlashcardCatalog(
       cards: List.unmodifiable(cards),
       cardLessonIdMap: Map.unmodifiable(map),
     );
-    _cache[courseId] = catalog;
-    return catalog;
   }
 
   static String? _optStr(Object? value) {

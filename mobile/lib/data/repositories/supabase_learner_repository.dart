@@ -673,7 +673,24 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         ? SupabaseConfig.client
         : null;
     if (client == null || client.auth.currentUser == null) {
-      return _fallbackRepo.checkUsernameAvailability(username);
+      if (SupabaseConfig.kIncludeInMemoryBanks) {
+        return _fallbackRepo.checkUsernameAvailability(username);
+      }
+      if (!isValidProfileUsername(normalized)) {
+        return UsernameAvailability(
+          available: false,
+          normalized: normalized,
+          reason: 'invalid',
+        );
+      }
+      if (isReservedProfileUsername(normalized)) {
+        return UsernameAvailability(
+          available: false,
+          normalized: normalized,
+          reason: 'reserved',
+        );
+      }
+      throw StateError('Autentifikatsiyadan ötilmagan.');
     }
     final raw = await client.rpc(
       'check_username_available',
@@ -1280,6 +1297,8 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     clearCachedProfile();
     if (SupabaseConfig.kIncludeInMemoryBanks) {
       await _fallbackRepo.resetAll();
+    } else {
+      await _storage.clearDemoLearnerSnapshot();
     }
   }
 

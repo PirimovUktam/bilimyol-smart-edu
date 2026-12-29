@@ -105,7 +105,7 @@ jobs:
               "--dart-define=SUPABASE_ANON_KEY=${SUPABASE_ANON_KEY}"
             )
           fi
-          flutter build apk --release --split-per-abi "${EXTRA_DEFINES[@]}"
+          flutter build apk --release --split-per-abi --split-debug-info=build/app/outputs/symbols "${EXTRA_DEFINES[@]}"
           ls -lh build/app/outputs/flutter-apk/app-*-release.apk
       - name: Upload release APK artifacts
         uses: actions/upload-artifact@v4

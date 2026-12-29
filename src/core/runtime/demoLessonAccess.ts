@@ -4,7 +4,6 @@ const DEMO_LESSONS_BY_COURSE_KEY = 'bilimyol_demo_started_lessons_by_course';
 let inMemoryDemoLessonsByCourse: Record<string, string> = {};
 
 function inferCourseBucket(lessonId: string, courseId?: string | null): string {
-  if (courseId && courseId.trim()) return courseId.trim();
   const id = lessonId.toLowerCase();
   if (id.startsWith('lesson_phys_')) return 'course_physics_01';
   if (id.startsWith('lesson_logic_')) return 'course_logic';
@@ -12,6 +11,7 @@ function inferCourseBucket(lessonId: string, courseId?: string | null): string {
   if (id.startsWith('lesson_eng_')) return 'course_eng_01';
   if (id.startsWith('lesson_tr_')) return 'course_turkish_01';
   if (id.startsWith('lesson_math_')) return 'course_math_01';
+  if (courseId && courseId.trim()) return courseId.trim();
   return 'default';
 }
 

@@ -71,7 +71,7 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning,
         highlightWord={t('assessment.initialHighlight')}
         eyebrow={course ? getLocalizedCourseTitle(course, t) : t('assessment.level')}
         description={t('assessment.optional')}
-        action={course && !result ? <Button variant="outline" onClick={onStartLearning}>{t('assessment.lessonFirst')}</Button> : undefined}
+        action={course && !result && !demoPlacementGated ? <Button variant="outline" onClick={onStartLearning}>{t('assessment.lessonFirst')}</Button> : undefined}
       />
       {!courseId ? (
         <Card className="space-y-4">

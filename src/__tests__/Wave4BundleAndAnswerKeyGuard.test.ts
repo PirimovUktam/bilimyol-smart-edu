@@ -1,13 +1,22 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import {
   DEMO_STARTER_LESSON_BY_COURSE,
   loadDemoStarterLessonById,
 } from '@/data/datasources/demoStarterLessons';
+import { COMPUTER_LITERACY_ROADMAP } from '@/data/datasources/computerLiteracy';
+import { ENGLISH_ALL_ROADMAP_NODES } from '@/data/datasources/english';
+import { ENGLISH_ALL_FLASHCARD_ENTRIES } from '@/data/datasources/english/flashcards';
 import { loadMathRoadmap } from '@/data/datasources/mathLazy';
+import { PHYSICS_ROADMAP } from '@/data/datasources/physics';
 import { loadPlacementMetadataByCourse } from '@/data/datasources/placementMetadata';
 import { PLACEMENT_QUESTIONS } from '@/data/datasources/questions';
+import {
+  loadComputerLiteracyRoadmapIndex,
+  loadPhysicsRoadmapIndex,
+} from '@/data/datasources/roadmapIndexes';
+import { SEED_ROADMAP_NODES } from '@/data/datasources/roadmaps';
 import { InMemoryLessonRepository } from '@/data/repositories/InMemoryLessonRepository';
 
 const ROOT = resolve(process.cwd());
@@ -23,7 +32,9 @@ describe('Wave 4 bundle & answer-key integrity contracts', () => {
       'content/physics/roadmap-index.json',
       'content/logic/roadmap-index.json',
       'content/placement-metadata.json',
-      'mobile/lib/data/datasources/flashcards_catalog.g.dart',
+      'mobile/assets/catalogs/flashcards_english.json',
+      'mobile/assets/catalogs/flashcards_physics.json',
+      'mobile/assets/catalogs/flashcards_turkish.json',
       'mobile/lib/data/datasources/placement_metadata.g.dart',
     ];
 
@@ -31,6 +42,7 @@ describe('Wave 4 bundle & answer-key integrity contracts', () => {
       const content = readFileSync(resolve(ROOT, rel), 'utf8');
       expect(content, `${rel} must not contain correctIndex`).not.toContain('correctIndex');
       expect(content, `${rel} must not contain correct_index`).not.toContain('correct_index');
+      expect(content, `${rel} must not contain acceptedAnswers`).not.toContain('acceptedAnswers');
     }
   });
 
@@ -54,11 +66,26 @@ describe('Wave 4 bundle & answer-key integrity contracts', () => {
     expect(await loadDemoStarterLessonById('lesson_phys_08_05')).toBeNull();
   });
 
-  it('loads all 72 math roadmap nodes from lightweight roadmap-index.json', async () => {
-    const nodes = await loadMathRoadmap();
-    expect(nodes.length).toBe(72);
-    expect(nodes[0]?.courseId).toBe('course_math_01');
-    expect(nodes.every((n) => typeof n.id === 'string' && typeof n.targetLessonId === 'string')).toBe(true);
+  it('keeps lightweight roadmap indexes and English flashcards aligned with canonical sources', async () => {
+    const mathNodes = await loadMathRoadmap();
+    expect(mathNodes.length).toBe(72);
+    expect(mathNodes[0]?.courseId).toBe('course_math_01');
+    expect(mathNodes.every((n) => typeof n.id === 'string' && typeof n.targetLessonId === 'string')).toBe(true);
+
+    expect(SEED_ROADMAP_NODES.course_eng_01.length).toBe(ENGLISH_ALL_ROADMAP_NODES.length);
+    const clNodes = await loadComputerLiteracyRoadmapIndex();
+    expect(clNodes.length).toBe(COMPUTER_LITERACY_ROADMAP.length);
+    const physNodes = await loadPhysicsRoadmapIndex();
+    expect(physNodes.length).toBe(PHYSICS_ROADMAP.length);
+
+    const engFlashcards = JSON.parse(
+      readFileSync(resolve(ROOT, 'content/english/flashcards.json'), 'utf8'),
+    ) as unknown[];
+    const engFlashcardsIndex = JSON.parse(
+      readFileSync(resolve(ROOT, 'content/english/flashcards-index.json'), 'utf8'),
+    ) as unknown[];
+    expect(engFlashcards.length).toBe(ENGLISH_ALL_FLASHCARD_ENTRIES.length);
+    expect(engFlashcardsIndex.length).toBe(ENGLISH_ALL_FLASHCARD_ENTRIES.length);
   });
 
   it('covers all placement question IDs in placement-metadata.json without spoilers', async () => {
@@ -76,5 +103,20 @@ describe('Wave 4 bundle & answer-key integrity contracts', () => {
         expect('options' in meta).toBe(false);
       }
     }
+  });
+
+  it('infers course bucket from canonical lessonId prefix so cross-course demo starters are not blocked', async () => {
+    vi.resetModules();
+    const { canStartDemoLesson, markDemoLessonStarted } = await import('@/core/runtime/demoLessonAccess');
+    expect(markDemoLessonStarted('lesson_math_starter', 'course_math_01')).toBe(true);
+    // Even if caller passes stale activeCourseId = course_math_01, another course's
+    // canonical starter lesson resolves to its own course bucket and remains accessible.
+    expect(canStartDemoLesson('lesson_eng_starter', 'course_math_01')).toBe(true);
+    expect(canStartDemoLesson('lesson_phys_01_01', 'course_math_01')).toBe(true);
+    expect(canStartDemoLesson('lesson_tr_a1_01', 'course_math_01')).toBe(true);
+    expect(canStartDemoLesson('lesson_computer_00_01', 'course_math_01')).toBe(true);
+    expect(canStartDemoLesson('lesson_logic_starter', 'course_math_01')).toBe(true);
+    // Non-starter math lesson is still blocked after lesson_math_starter started.
+    expect(canStartDemoLesson('lesson_math_foundation_02', 'course_math_01')).toBe(false);
   });
 });

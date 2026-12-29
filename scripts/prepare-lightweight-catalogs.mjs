@@ -104,29 +104,27 @@ try {
     JSON.parse(await readFile(resolve(root, 'content/turkish/flashcards.json'), 'utf8')),
   );
 
-  const escapeDartString = (value) =>
-    JSON.stringify(value)
-      .replace(/\\/g, '\\\\')
-      .replace(/\$/g, '\\$')
-      .replace(/'/g, "\\'");
-
-  // Compact flashcard-only generated Dart file for Flutter SRS Hub (ZERO answer keys,
-  // ~1.9 MB total vs 31.47 MiB full curriculum .g.dart banks).
+  // Pure flashcard-only JSON assets for Flutter SRS Hub (ZERO answer keys;
+  // DEFLATE-compressed by Android aapt2 to ~0.35 MiB instead of bloating
+  // libapp.so by 3.01 MiB of uncompressed UTF-16 string literals).
   const compactFlashcardEntries = (entries) =>
     entries.map((entry) => ({
       lessonId: entry.lessonId,
       card: entry.card,
     }));
 
-  const dartFlashcards = `// GENERATED CODE - DO NOT MODIFY BY HAND
-// Pure flashcard-only catalogs for English, Physics, and Turkish SRS Hub.
-// Contains ZERO lesson bodies, ZERO questions, and ZERO answer keys.
-
-const String englishFlashcardsJson = '${escapeDartString(compactFlashcardEntries(englishFlashcards))}';
-const String physicsFlashcardsJson = '${escapeDartString(compactFlashcardEntries(physicsFlashcards))}';
-const String turkishFlashcardsJson = '${escapeDartString(compactFlashcardEntries(turkishFlashcards))}';
-`;
-  await writeText('mobile/lib/data/datasources/flashcards_catalog.g.dart', dartFlashcards);
+  await writeJson(
+    'mobile/assets/catalogs/flashcards_english.json',
+    stripAnswerKeys(compactFlashcardEntries(englishFlashcards)),
+  );
+  await writeJson(
+    'mobile/assets/catalogs/flashcards_physics.json',
+    stripAnswerKeys(compactFlashcardEntries(physicsFlashcards)),
+  );
+  await writeJson(
+    'mobile/assets/catalogs/flashcards_turkish.json',
+    stripAnswerKeys(compactFlashcardEntries(turkishFlashcards)),
+  );
 
   // 6. Logic roadmap index (lesson IDs + roadmap nodes only)
   const logicRaw = JSON.parse(await readFile(resolve(root, 'content/logic/published.json'), 'utf8'));

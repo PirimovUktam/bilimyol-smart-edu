@@ -49,6 +49,14 @@ android {
         }
     }
 
+    packaging {
+        jniLibs {
+            // Compress native .so libraries in release APKs so split-per-ABI
+            // download size stays well below 80 MB without dropping used media.
+            useLegacyPackaging = true
+        }
+    }
+
     buildTypes {
         release {
             // TODO: Add your own signing config for the release build.
