@@ -38,7 +38,7 @@ export function PreferencesBar() {
       <Icon className="size-4" aria-hidden="true" />
     </button>
     <label className="sr-only" htmlFor="interface-language">{t('common.language')}</label>
-    <select id="interface-language" className="preference-control" value={language} disabled={changingLanguage}
+    <select id="interface-language" name="interfaceLanguage" className="preference-control" value={language} disabled={changingLanguage}
       onChange={(event) => {
         const value = event.target.value;
         void changeLanguage(isSupportedLanguage(value) ? value : 'uz');

@@ -1,4 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
+import { getLocalizedCourseDescription, getLocalizedCourseTitle } from '@/core/locales/courseLocalization';
 import { useState } from 'react';
 import { Search } from 'lucide-react';
 import { useCourseStore } from '@/app/store/useCourseStore';
@@ -15,8 +16,11 @@ export function CourseSelectionView({ onSelectCourse }: { onSelectCourse: (cours
   const error = useCourseStore((state) => state.error);
   const profile = useLearnerStore((state) => state.profile);
   const [query, setQuery] = useState('');
-  const search = query.trim().toLocaleLowerCase('uz');
-  const visible = courses.filter((course) => (course.title + ' ' + course.description).toLocaleLowerCase('uz').includes(search));
+  const search = query.trim().toLowerCase();
+  const visible = courses.filter((course) => {
+    const localized = `${getLocalizedCourseTitle(course, t)} ${getLocalizedCourseDescription(course, t)} ${course.title} ${course.description}`;
+    return localized.toLowerCase().includes(search);
+  });
   const selected = courses.find((course) => course.id === activeCourseId);
   const completed = new Set(profile?.completedLessonIds);
   const completedByCourseId = Object.fromEntries(courses.map((course) => [
@@ -48,6 +52,8 @@ export function CourseSelectionView({ onSelectCourse }: { onSelectCourse: (cours
           <span className="sr-only">{t('courses.search')}</span>
           <Search aria-hidden="true" className="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-slatefine" />
           <input
+            id="course-selection-search"
+            name="courseSearch"
             type="search"
             className="form-input pl-10 pr-4"
             placeholder={t('courses.search')}

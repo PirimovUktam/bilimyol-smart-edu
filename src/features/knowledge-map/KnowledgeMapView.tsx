@@ -1,4 +1,10 @@
 import { useTranslation } from '@/core/locales/useTranslation';
+import {
+  getLocalizedCourseTitle,
+  getLocalizedNodeDescription,
+  getLocalizedNodeTitle,
+  getLocalizedSkillName,
+} from '@/core/locales/courseLocalization';
 import { useEffect } from 'react';
 import { ArrowRight, Check, Compass, Lock, Sparkles, Target, Zap } from 'lucide-react';
 import { useCourseStore } from '@/app/store/useCourseStore';
@@ -22,7 +28,7 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
   onChooseCourse: () => void;
   onStartLesson?: (lessonId: string) => void;
 }) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const course = useCourseStore((state) => state.activeCourse);
   const skills = useCourseStore((state) => state.activeCourseSkills);
   const profile = useLearnerStore((state) => state.profile);
@@ -41,10 +47,10 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
   const mathPilot = usesMathMastery(courseId);
   const objectives = path?.nodes.filter((node) => node.mastery && !node.isOptional) ?? [];
   const entries = mathPilot ? objectives.map((node) => ({
-    id: node.id, name: node.title, description: node.description, node,
+    id: node.id, name: getLocalizedNodeTitle(node, language), description: getLocalizedNodeDescription(node, language), node,
     score: node.mastery?.answered ? Math.round(100 * node.mastery.correct / node.mastery.answered) : undefined,
   })) : skills.map((skill) => ({
-    ...skill, node: path?.nodes.find((item) => !item.isReinforcement && item.skillId === skill.id),
+    ...skill, name: getLocalizedSkillName(skill, language), node: path?.nodes.find((item) => !item.isReinforcement && item.skillId === skill.id),
     score: scores[skill.id]?.score,
   }));
   const evaluated = entries.filter((skill) => skill.score != null);
@@ -62,10 +68,12 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
   const diagnosticGaps = diagnosticScores
     .filter((item) => item.score < 100)
     .sort((a, b) => a.score - b.score || a.skillId.localeCompare(b.skillId));
-  const resolveSkillName = (skillId: string) =>
-    skills.find((item) => item.id === skillId)?.name
-    ?? path?.nodes.find((item) => item.skillId === skillId)?.title
-    ?? skillId;
+  const resolveSkillName = (skillId: string) => {
+    const matchedSkill = skills.find((item) => item.id === skillId);
+    if (matchedSkill) return getLocalizedSkillName(matchedSkill, language);
+    const matchedNode = path?.nodes.find((item) => item.skillId === skillId);
+    return matchedNode ? getLocalizedNodeTitle(matchedNode, language) : skillId;
+  };
   const nextLessonId = resolveNextLearningLesson(course, profile, path);
   const effectiveness = mathPilot ? null : AdaptiveCycleEngine.measureEffectiveness({
     course,
@@ -73,6 +81,7 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
     skills,
     skillScores: scores,
     roadmap: path,
+    language,
   });
   const weak = entries.filter((skill) => mathPilot
     ? skill.node?.status === 'reinforcement' || skill.node?.mastery?.reviewDue
@@ -82,8 +91,8 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
     <div className="learning-page space-y-6 sm:space-y-8">
       <PageHeader
         title={t('path.map')}
-        highlightWord="xaritasi"
-        eyebrow={course?.title ?? t('path.skills')}
+        highlightWord={t('path.mapHighlight')}
+        eyebrow={course ? getLocalizedCourseTitle(course, t) : t('path.skills')}
         description={t('path.mapDescription')}
         action={
           <Button onClick={onProceedToRoadmap} rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>{t('path.path')}</Button>

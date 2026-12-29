@@ -1,4 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
+import { formatLearnerDisplayName, getLocalizedCourseTitle } from '@/core/locales/courseLocalization';
 import { useEffect, useState } from 'react';
 import {
   ArrowRight,
@@ -70,7 +71,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
     return () => window.clearTimeout(timer);
   }, [premiumSoonOpen]);
   const name = profile
-    ? [profile.firstName, profile.lastName].filter(Boolean).join(' ')
+    ? formatLearnerDisplayName(profile.firstName, profile.lastName, t('courses.student'))
     : t('profile.profile');
   const home = isAdmin ? 'admin' : 'dashboard';
   const section =
@@ -96,7 +97,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
       <span className="grid size-7 shrink-0 place-items-center rounded-lg bg-[#4438a2] text-white shadow-xs">
         <BookOpen aria-hidden="true" className="size-3.5" />
       </span>
-      <span className="max-w-32 truncate">{course?.title ?? t('common.chooseCourse')}</span>
+      <span className="max-w-32 truncate">{course ? getLocalizedCourseTitle(course, t) : t('common.chooseCourse')}</span>
       <ChevronDown
         aria-hidden="true"
         className="ml-auto size-4 shrink-0 text-brand-dark"

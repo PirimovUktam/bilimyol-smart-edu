@@ -1,11 +1,13 @@
 import { useState } from 'react';
 import { ArrowRight, Cpu, Folder, HardDrive, Keyboard, Monitor, Mouse, MemoryStick, Network, Printer } from 'lucide-react';
+import { useTranslation } from '@/core/locales/useTranslation';
 import type { ComputerVisual } from '@/domain/entities/Lesson';
 import { ComputerLiteracyMotion } from './ComputerLiteracyMotion';
 
 const icons = [Cpu, MemoryStick, HardDrive, Monitor, Keyboard, Mouse, Folder, Printer, Network];
 
 export function ComputerLiteracyVisual({ visual, lessonId }: { visual: ComputerVisual; lessonId?: string }) {
+  const { t } = useTranslation();
   const [selected, setSelected] = useState(0);
   const labels = visual.labels.filter(Boolean);
   const selectedLabel = labels[selected] ?? labels[0] ?? visual.title;
@@ -53,7 +55,7 @@ export function ComputerLiteracyVisual({ visual, lessonId }: { visual: ComputerV
             })}
           </div>
           <div className="flex min-h-28 flex-col justify-center border-s-2 border-brand ps-4" aria-live="polite">
-            <span className="text-xs font-semibold text-slatefine">Tanlangan qism</span>
+            <span className="text-xs font-semibold text-slatefine">{t('lesson.selectedPart')}</span>
             <strong className="break-words text-lg text-ink">{selectedLabel}</strong>
             <span className="text-sm text-slatefine">{visual.caption}</span>
           </div>

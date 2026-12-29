@@ -1,4 +1,11 @@
 import { useTranslation } from '@/core/locales/useTranslation';
+import {
+  formatLearnerDisplayName,
+  getLocalizedCourseDescription,
+  getLocalizedCourseTitle,
+  getLocalizedNodeDescription,
+  getLocalizedNodeTitle,
+} from '@/core/locales/courseLocalization';
 import { formatCount } from '@/core/locales/pluralize';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
@@ -173,12 +180,23 @@ export function DashboardView({
   const foundationPosition = foundation
     ? firstSteps.indexOf(foundation) + 1
     : 0;
-  const name = account?.firstName || profile?.firstName || t('courses.student');
+  const name = formatLearnerDisplayName(
+    account?.firstName || profile?.firstName,
+    null,
+    t('courses.student'),
+  );
+  const activeCourseTitle = course ? getLocalizedCourseTitle(course, t) : '';
+  const localizedNextTopicTitle = nextTopic
+    ? getLocalizedNodeTitle(nextTopic, language)
+    : undefined;
+  const localizedNextTopicDesc = nextTopic
+    ? getLocalizedNodeDescription(nextTopic, language)
+    : undefined;
   const nextTitle = !started
     ? t('dashboard.firstSubject')
     : foundation
     ? t('dashboard.foundation')
-    : nextTopic?.title ?? t('dashboard.yourPath');
+    : localizedNextTopicTitle ?? t('dashboard.yourPath');
 
   const courseScores = useMemo(
     () => (courseId ? profile?.scoresByCourse[courseId] ?? {} : {}),
@@ -327,13 +345,17 @@ export function DashboardView({
     }> = [];
 
     for (const c of courses) {
+      const cTitle = getLocalizedCourseTitle(c, t);
+      const cDesc = getLocalizedCourseDescription(c, t);
       if (
+        cTitle.toLowerCase().includes(q) ||
+        cDesc.toLowerCase().includes(q) ||
         c.title.toLowerCase().includes(q) ||
         c.description.toLowerCase().includes(q)
       ) {
         results.push({
           id: 'course_' + c.id,
-          title: c.title,
+          title: cTitle,
           subtitle: t('dynamic.courseSummary', { count: c.lessons.length }),
           onSelect: () => void handleCourseAction(c.id),
         });
@@ -341,14 +363,17 @@ export function DashboardView({
     }
 
     for (const node of path?.nodes ?? []) {
+      const nodeTitle = getLocalizedNodeTitle(node, language);
+      const nodeDesc = getLocalizedNodeDescription(node, language);
       if (
-        node.title.toLowerCase().includes(q) ||
-        (node.description ?? '').toLowerCase().includes(q)
+        nodeTitle.toLowerCase().includes(q) ||
+        nodeDesc.toLowerCase().includes(q) ||
+        node.title.toLowerCase().includes(q)
       ) {
         results.push({
           id: 'node_' + node.id,
-          title: node.title,
-          subtitle: (course?.title ?? t('courses.topic')) + ' · ' + t('dynamic.minutes', { count: node.estimatedMinutes }),
+          title: nodeTitle,
+          subtitle: (activeCourseTitle || t('courses.topic')) + ' · ' + t('dynamic.minutes', { count: node.estimatedMinutes }),
           onSelect: () => {
             setSearchQuery('');
             if (node.targetLessonId) onContinueLesson(node.targetLessonId);
@@ -358,7 +383,7 @@ export function DashboardView({
       }
     }
     return results.slice(0, 5);
-  }, [searchQuery, courses, path?.nodes, course?.title, handleCourseAction, onContinueLesson, onOpenRoadmap, t]);
+  }, [searchQuery, courses, path?.nodes, activeCourseTitle, language, handleCourseAction, onContinueLesson, onOpenRoadmap, t]);
 
   return (
     <div className="learning-page space-y-6 text-ink">
@@ -443,9 +468,9 @@ export function DashboardView({
                 className="absolute inset-x-0 top-full z-[90] mt-2 rounded-2xl border border-hairline bg-paper p-4 shadow-2xl sm:left-auto sm:w-72"
               >
                 <p className="text-xs font-extrabold text-ink">{t('dashboard.reminders')}</p>
-                <p className="mt-1.5 text-xs leading-relaxed text-slatefine">{t('dashboard.dailyGoal')}{' '}<strong>{profile?.dailyMinutes ?? 15}{t('courses.minutes')}</strong>.{' '}
+                <p className="mt-1.5 text-xs leading-relaxed text-slatefine">{t('dashboard.dailyGoal')}{' '}<strong>{profile?.dailyMinutes ?? 15}{' '}{t('courses.minutes')}</strong>.{' '}
                   {started
-                    ? t('dynamic.currentSubject', { title: course?.title ?? '', progress: progressPct })
+                    ? t('dynamic.currentSubject', { title: activeCourseTitle, progress: progressPct })
                     : t('dashboard.chooseToStart')}
                 </p>
                 <div className="mt-3 flex gap-2">
@@ -495,7 +520,7 @@ export function DashboardView({
                 {name}
               </p>
               <p className="max-w-28 truncate text-[10px] font-medium text-slatefine">
-                {isDemoMode ? t('profile.demo') : course?.title ?? t('courses.student')}
+                {isDemoMode ? t('profile.demo') : activeCourseTitle || t('courses.student')}
               </p>
             </div>
             <ChevronDown aria-hidden="true" className="size-3.5 text-slatefine" />
@@ -630,7 +655,7 @@ export function DashboardView({
               <div className="flex flex-wrap items-center gap-2">
                 <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-100">
                   <Compass aria-hidden="true" className="size-3.5" />
-                  {started ? course?.title : t('dashboard.startingPath')}
+                  {started ? activeCourseTitle : t('dashboard.startingPath')}
                 </span>
                 {(profile?.xp ?? 0) > 0 && (
                   <span className="inline-flex items-center gap-1 rounded-full border border-amber-300/30 bg-amber-400/15 px-3 py-1 text-xs font-bold text-amber-200">
@@ -652,7 +677,7 @@ export function DashboardView({
                   : foundation
                   ? t('dynamic.foundationPosition', { total: firstSteps.length, position: foundationPosition, title: nextTitle })
                   : `${nextTitle} — ${
-                      nextTopic?.description ||
+                      localizedNextTopicDesc ||
                       t('dashboard.dailyDescription')
                     }`}
               </p>
@@ -802,6 +827,7 @@ export function DashboardView({
                   ? Languages
                   : Atom;
 
+                const courseCardTitle = getLocalizedCourseTitle(c, t);
                 return (
                   <article
                     key={c.id}
@@ -818,7 +844,7 @@ export function DashboardView({
                       <div className="min-w-0 flex-1">
                         <div className="flex items-start justify-between gap-1.5">
                           <h3 className="line-clamp-2 font-display text-sm leading-snug font-extrabold text-ink">
-                            {c.title}
+                            {courseCardTitle}
                           </h3>
                           <span className="shrink-0 font-mono text-xs font-extrabold text-slatefine">
                             {pct}%
@@ -848,7 +874,7 @@ export function DashboardView({
                       </div>
                       <button
                         type="button"
-                        aria-label={t('dynamic.openCourse', { title: c.title })}
+                        aria-label={t('dynamic.openCourse', { title: courseCardTitle })}
                         onClick={() => void handleCourseAction(c.id)}
                         className="grid size-11 shrink-0 cursor-pointer place-items-center rounded-full bg-sand text-brand-dark hover:bg-brand/15"
                       >
@@ -880,7 +906,7 @@ export function DashboardView({
               {[
                 {
                   id: 'sub_math',
-                  label: t('admin.mathematics'),
+                  label: t('courses.titleMath'),
                   symbol: 'π',
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'mathematics');
@@ -890,7 +916,7 @@ export function DashboardView({
                 },
                 {
                   id: 'sub_eng',
-                  label: t('dashboard.english'),
+                  label: t('courses.titleEnglish'),
                   symbol: 'Aa',
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'english');
@@ -900,7 +926,7 @@ export function DashboardView({
                 },
                 {
                   id: 'sub_physics',
-                  label: courses.find((c) => c.id === 'course_physics_01')?.title ?? 'Fizika',
+                  label: t('courses.titlePhysics'),
                   icon: Atom,
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'physics' || c.id === 'course_physics_01');
@@ -910,7 +936,7 @@ export function DashboardView({
                 },
                 {
                   id: 'sub_logic',
-                  label: t('admin.logic'),
+                  label: t('courses.titleLogic'),
                   icon: Brain,
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'logic');
@@ -1181,7 +1207,7 @@ export function DashboardView({
                 {nextTitle}
               </h3>
               <p className="truncate text-xs font-medium text-slatefine">
-                {course?.title ?? t('dashboard.mainSubject')} · {completed + 1}{t('path.topicNumber')}</p>
+                {activeCourseTitle || t('dashboard.mainSubject')} · {completed + 1}{t('path.topicNumber')}</p>
 
               <div className="flex items-center gap-2.5 pt-1">
                 <div className="h-2 flex-1 overflow-hidden rounded-full bg-sand">

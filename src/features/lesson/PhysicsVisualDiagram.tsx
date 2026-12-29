@@ -1,11 +1,13 @@
 import React, { useMemo, useState } from 'react';
+import type { Language } from '@/core/preferences/preferences';
 import type { PhysicsVisual } from '@/domain/entities/Lesson';
 import { evaluatePhysicsSimulation, getDefaultPhysicsParams } from './physicsModels';
 import { PhysicsSceneSvg } from './PhysicsSceneSvg';
 
 export const PhysicsVisualDiagram: React.FC<{
   visual: PhysicsVisual;
-}> = ({ visual }) => {
+  language?: Language;
+}> = ({ visual, language = 'uz' }) => {
   const [selectedIdx, setSelectedIdx] = useState(0);
   const output = useMemo(
     () => evaluatePhysicsSimulation(visual.simKind, getDefaultPhysicsParams(visual.simKind), 0.8),
@@ -20,7 +22,9 @@ export const PhysicsVisualDiagram: React.FC<{
     >
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div>
-          <span className="highlight text-xs">FIZIK DIAGRAMMA</span>
+          <span className="highlight text-xs">
+            {language === 'ru' ? 'ФИЗИЧЕСКАЯ ДИАГРАММА' : language === 'en' ? 'PHYSICS DIAGRAM' : 'FIZIK DIAGRAMMA'}
+          </span>
           <figcaption className="mt-1 text-base font-extrabold text-ink sm:text-lg">
             {visual.title}
           </figcaption>
@@ -31,7 +35,11 @@ export const PhysicsVisualDiagram: React.FC<{
 
       {visual.callouts.length > 0 && (
         <div className="space-y-2.5">
-          <div className="flex flex-wrap gap-2" role="group" aria-label="Fizik kattaliklar izohi">
+          <div
+            className="flex flex-wrap gap-2"
+            role="group"
+            aria-label={language === 'ru' ? 'Пояснения физических величин' : language === 'en' ? 'Physical quantities legend' : 'Fizik kattaliklar izohi'}
+          >
             {visual.callouts.map((item, idx) => {
               const active = idx === selectedIdx;
               return (

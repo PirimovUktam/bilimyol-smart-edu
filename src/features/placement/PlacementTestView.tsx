@@ -1,4 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
+import { getLocalizedCourseTitle } from '@/core/locales/courseLocalization';
 import { useEffect, useState } from 'react';
 import { ArrowRight, Check, ClipboardCheck, ShieldCheck } from 'lucide-react';
 import { useAuth } from '@/core/context/AuthContext';
@@ -61,8 +62,8 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
     <div className="learning-page max-w-200! space-y-4">
       <PageHeader
         title={t('assessment.initial')}
-        highlightWord="diagnostika"
-        eyebrow={course?.title ?? t('assessment.level')}
+        highlightWord={t('assessment.initialHighlight')}
+        eyebrow={course ? getLocalizedCourseTitle(course, t) : t('assessment.level')}
         description={t('assessment.optional')}
         action={course && !result ? <Button variant="outline" onClick={onStartLearning}>{t('assessment.lessonFirst')}</Button> : undefined}
       />

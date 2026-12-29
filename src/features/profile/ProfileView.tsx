@@ -7,6 +7,7 @@ import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { isStaffRole, useAuth, type UserProfile } from '@/core/context/AuthContext';
 import { LocalizedError } from '@/core/locales/LocalizedError';
+import { formatLearnerDisplayName, getLocalizedCourseTitle } from '@/core/locales/courseLocalization';
 import type { MessageKey } from '@/core/locales/messages';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { usePreferences, type Language } from '@/core/preferences/preferences';
@@ -114,7 +115,7 @@ function PersonalDetails({ profile, isDemoMode }: { profile: UserProfile; isDemo
   const [saving, setSaving] = useState(false);
   const [availability, setAvailability] = useState<{ value: string; state: UsernameAvailabilityState } | null>(null);
   const details = { ...profile, ...draft };
-  const name = [profile.firstName, profile.lastName].filter(Boolean).join(' ') || t('courses.student');
+  const name = formatLearnerDisplayName(profile.firstName, profile.lastName, t('courses.student'));
 
   const currentUsername = normalizeUsername(profile.username);
   const usernameEdited = draft.username !== undefined;
@@ -263,12 +264,12 @@ function PersonalDetails({ profile, isDemoMode }: { profile: UserProfile; isDemo
       </div>
       <form onSubmit={save} className="space-y-4">
         <fieldset disabled={saving} className="grid min-w-0 gap-3.5 sm:grid-cols-2">
-          <label className="block min-w-0 text-sm font-bold">{t('profile.firstName')}
-            <input className="form-input mt-1.5 px-3 font-normal" required maxLength={80} autoComplete="given-name"
+          <label htmlFor="profile-first-name" className="block min-w-0 text-sm font-bold">{t('profile.firstName')}
+            <input id="profile-first-name" name="firstName" className="form-input mt-1.5 px-3 font-normal" required maxLength={80} autoComplete="given-name"
               value={details.firstName} onChange={(event) => edit('firstName', event.target.value)} />
           </label>
-          <label className="block min-w-0 text-sm font-bold">{t('profile.lastName')}
-            <input className="form-input mt-1.5 px-3 font-normal" maxLength={80} autoComplete="family-name"
+          <label htmlFor="profile-last-name" className="block min-w-0 text-sm font-bold">{t('profile.lastName')}
+            <input id="profile-last-name" name="lastName" className="form-input mt-1.5 px-3 font-normal" maxLength={80} autoComplete="family-name"
               value={details.lastName} onChange={(event) => edit('lastName', event.target.value)} />
           </label>
           <div className="min-w-0 sm:col-span-2">
@@ -276,7 +277,7 @@ function PersonalDetails({ profile, isDemoMode }: { profile: UserProfile; isDemo
               {t('profile.username')}
               {usernameRequired && <span aria-hidden="true" className="ml-0.5 text-coral">*</span>}
             </label>
-            <input id="profile-username" className="form-input mt-1.5 px-3" required={usernameRequired} maxLength={USERNAME_MAX + 1} autoComplete="username"
+            <input id="profile-username" name="username" className="form-input mt-1.5 px-3" required={usernameRequired} maxLength={USERNAME_MAX + 1} autoComplete="username"
               autoCapitalize="none" spellCheck={false}
               aria-describedby={usernameStatus ? 'profile-username-status profile-username-hint' : 'profile-username-hint'}
               aria-invalid={usernameStatus?.kind === 'error' || usernameSubmitError}
@@ -331,7 +332,7 @@ function LearningPreferences({ learner, course, onChooseSubject, onOpenLearningP
         <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 py-2.5">
           <div className="min-w-0">
             <dt className="text-xs font-semibold text-slatefine">{t('profile.currentSubject')}</dt>
-            <dd className="wrap-break-word text-sm font-bold">{course?.title ?? t('profile.noSubject')}</dd>
+            <dd className="wrap-break-word text-sm font-bold">{course ? getLocalizedCourseTitle(course, t) : t('profile.noSubject')}</dd>
           </div>
           <Button variant="outline" size="sm" onClick={onChooseSubject}>{t('profile.switchSubject')}</Button>
         </div>
@@ -384,14 +385,14 @@ function StudyPreferences({ learner }: { learner: LearnerProfile }) {
       <fieldset disabled={saving} className="grid min-w-0 gap-3.5 sm:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)]">
         <div className="min-w-0">
           <label htmlFor="profile-goal" className="block text-sm font-bold">{t('courses.goal')}</label>
-          <select id="profile-goal" className="form-input mt-1.5 px-3 font-normal" value={goal}
+          <select id="profile-goal" name="goal" className="form-input mt-1.5 px-3 font-normal" value={goal}
             onChange={(event) => { setDraft({ goal: event.target.value as OnboardingGoal, dailyMinutes }); setResult(null); }}>
             {Object.entries(goals).map(([value, key]) => <option key={value} value={value}>{t(key)}</option>)}
           </select>
         </div>
         <div className="min-w-0">
           <label htmlFor="profile-daily-minutes" className="block text-sm font-bold">{t('courses.dailyTime')}</label>
-          <select id="profile-daily-minutes" className="form-input mt-1.5 px-3 font-normal" value={dailyMinutes}
+          <select id="profile-daily-minutes" name="dailyMinutes" className="form-input mt-1.5 px-3 font-normal" value={dailyMinutes}
             onChange={(event) => { setDraft({ goal, dailyMinutes: Number(event.target.value) as DailyTimeCommitment }); setResult(null); }}>
             {[15, 30, 60].map((value) => <option key={value} value={value}>{value}{' '}{t('courses.minutes')}</option>)}
           </select>
@@ -418,7 +419,7 @@ function LearningProgress({ learner, course }: { learner: LearnerProfile | null;
       <div className="grid gap-4 sm:grid-cols-2 sm:gap-6">
         <div className="min-w-0 space-y-2">
           <div className="flex items-baseline justify-between gap-2">
-            <h3 className="wrap-break-word text-sm font-bold">{course?.title ?? t('profile.noSubject')}</h3>
+            <h3 className="wrap-break-word text-sm font-bold">{course ? getLocalizedCourseTitle(course, t) : t('profile.noSubject')}</h3>
             <p className="text-lg font-extrabold text-brand-dark tabular-nums">{percentage}%</p>
           </div>
           <Progress value={percentage} size="sm" ariaLabel={t('profile.progress')} />
@@ -581,7 +582,7 @@ function AppearancePreferences() {
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
         <div className="min-w-0">
           <label className="block text-sm font-bold" htmlFor="profile-language">{t('common.language')}</label>
-          <select id="profile-language" className="form-input mt-1.5 px-3 font-normal" value={language} disabled={changingLanguage}
+          <select id="profile-language" name="language" className="form-input mt-1.5 px-3 font-normal" value={language} disabled={changingLanguage}
             onChange={(event) => {
               const v = event.target.value;
               void changeLanguage(v === 'ru' || v === 'en' ? v : 'uz');
@@ -593,7 +594,7 @@ function AppearancePreferences() {
         </div>
         <div className="min-w-0">
           <label className="block text-sm font-bold" htmlFor="profile-theme">{t('profile.theme')}</label>
-          <select id="profile-theme" className="form-input mt-1.5 px-3 font-normal" value={theme}
+          <select id="profile-theme" name="theme" className="form-input mt-1.5 px-3 font-normal" value={theme}
             onChange={(event) => setTheme(event.target.value === 'dark' ? 'dark' : 'light')}>
             <option value="light">{t('profile.lightTheme')}</option>
             <option value="dark">{t('profile.darkTheme')}</option>
@@ -647,8 +648,10 @@ function ReminderPreferences({ accountId }: { accountId?: string }) {
           <p role="status" className="text-sm text-slatefine">{t('profile.loading')}</p>
         )
       ) : (
-        <label className="flex min-h-11 w-fit cursor-pointer items-center gap-3 text-sm font-bold">
+        <label htmlFor="profile-daily-reminder" className="flex min-h-11 w-fit cursor-pointer items-center gap-3 text-sm font-bold">
           <input
+            id="profile-daily-reminder"
+            name="dailyReminder"
             type="checkbox"
             checked={enabled}
             disabled={saving}

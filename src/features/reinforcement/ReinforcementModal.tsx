@@ -330,6 +330,8 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
               {isTextMode ? (
                 <div className="space-y-2">
                   <input
+                    id="reinforcement-text-answer"
+                    name="reinforcementAnswer"
                     type="text"
                     value={textInput}
                     onChange={(e) => {
@@ -346,6 +348,8 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
               ) : isSelfAssessed ? (
                 <div className="space-y-3">
                   <textarea
+                    id="reinforcement-productive-answer"
+                    name="reinforcementProductiveAnswer"
                     rows={4}
                     value={textInput}
                     onChange={(e) => {

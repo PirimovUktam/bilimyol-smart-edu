@@ -499,6 +499,7 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
               <label htmlFor="login-email" className="mb-1.5 block text-sm font-bold">{t('auth.email')}</label>
               <input
                 id="login-email"
+                name="email"
                 className="form-input px-3.5"
                 type="email"
                 required

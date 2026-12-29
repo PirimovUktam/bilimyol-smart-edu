@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, BookOpen, Check, ClipboardCheck, Route, ListChecks, Target } from 'lucide-react';
 import { useTranslation } from '@/core/locales/useTranslation';
+import { getLocalizedCourseTitle } from '@/core/locales/courseLocalization';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
@@ -86,7 +87,7 @@ export function OnboardingView({ onComplete, onBack, editing = false }: {
     <div className="learning-page max-w-296 space-y-5 pb-12 sm:space-y-7 sm:pb-14">
       <header className="space-y-2">
         <Button variant="ghost" size="sm" className="-ml-3 text-slatefine" disabled={pending} onClick={onBack} leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />}>{t(editing ? 'courses.back' : 'courses.backSubjects')}</Button>
-        {course && <p className="pt-1 text-sm font-bold text-brand-dark">{course.title}</p>}
+        {course && <p className="pt-1 text-sm font-bold text-brand-dark">{getLocalizedCourseTitle(course, t)}</p>}
         <h1 className="heading max-w-3xl text-[clamp(1.85rem,5vw,3.55rem)] font-extrabold leading-[1.05] tracking-[-0.055em]">{t('courses.plan')}</h1>
         <p className="max-w-2xl text-sm leading-relaxed text-slatefine sm:text-base">{t('entryPlan.intro')}</p>
       </header>
