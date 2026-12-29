@@ -10,12 +10,7 @@ import '../../core/widgets/app_card.dart';
 import '../../core/widgets/friendly_error_state.dart';
 import '../../data/device_sessions_service.dart';
 
-AppStrings _deviceStrings(BuildContext context) {
-  final localized = Localizations.of<AppStrings>(context, AppStrings);
-  if (localized != null) return localized;
-  final lang = Localizations.maybeLocaleOf(context)?.languageCode;
-  return lang == 'ru' ? AppStrings.ru : AppStrings.uz;
-}
+AppStrings _deviceStrings(BuildContext context) => AppStrings.resolve(context);
 
 String _pad2(int n) => n.toString().padLeft(2, '0');
 

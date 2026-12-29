@@ -32,22 +32,14 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
   int _courseTabIndex = 0; // 0: Aktiv, 1: Tavsiya, 2: Barçasi
   String _searchQuery = '';
 
-  static AppStrings _resolveStrings(BuildContext context) {
-    final localized = Localizations.of<AppStrings>(context, AppStrings);
-    if (localized != null) return localized;
-    final appLang = Localizations.maybeLocaleOf(context)?.languageCode;
-    if (appLang == 'ru') return AppStrings.ru;
-    if (appLang == 'uz') return AppStrings.uz;
-    return WidgetsBinding.instance.platformDispatcher.locale.languageCode == 'ru'
-        ? AppStrings.ru
-        : AppStrings.uz;
-  }
+  static AppStrings _resolveStrings(BuildContext context) =>
+      AppStrings.resolve(context);
 
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
     final s = _resolveStrings(context);
-    final lang = s.isRu ? 'ru' : 'uz';
+    final lang = s.languageCode;
     final state = ref.watch(courseStateNotifierProvider);
     final learner = ref.watch(learnerStateNotifierProvider);
     final activeCourse = state.activeCourse;

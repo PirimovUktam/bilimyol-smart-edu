@@ -9,6 +9,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../config/supabase_config.dart';
+import '../l10n/app_strings.dart';
 import '../storage/local_storage_service.dart';
 import 'notification_target.dart';
 
@@ -313,6 +314,10 @@ class NativeNotifications extends ChangeNotifier {
   Session _requireSession() =>
       _session ?? (throw StateError('No signed-in learner.'));
 
+  @visibleForTesting
+  static String normalizedPushLocale(String? code) =>
+      AppStrings.normalizeLocaleCode(code);
+
   Future<String> _register(Session session) async {
     if (defaultTargetPlatform == TargetPlatform.iOS) {
       await waitForApnsToken(_messaging.getAPNSToken);
@@ -324,7 +329,7 @@ class NativeNotifications extends ChangeNotifier {
       throw StateError('No push token for the current account.');
     }
 
-    final locale = _storage.getLocaleCodeSync();
+    final locale = normalizedPushLocale(await _storage.getLocaleCode());
     final previous = _enrollment;
     if (_syncedToken == token &&
         _syncedLocale == locale &&
@@ -335,7 +340,7 @@ class NativeNotifications extends ChangeNotifier {
       session,
       'register',
       token,
-      locale: locale == 'ru' ? 'ru' : 'uz',
+      locale: locale,
     );
     if (_session?.user.id != session.user.id) {
       await _invoke(session, 'unregister', token);

@@ -83,7 +83,7 @@ class _NotificationSettingsState extends ConsumerState<NotificationSettings> {
 
   @override
   Widget build(BuildContext context) {
-    final strings = AppStrings.of(context);
+    final strings = AppStrings.resolve(context);
     final notifications = ref.watch(nativeNotificationsProvider);
     return AppCard(
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),

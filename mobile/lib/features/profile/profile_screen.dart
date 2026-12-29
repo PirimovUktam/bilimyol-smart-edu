@@ -22,16 +22,7 @@ import '../../domain/entities/learner_profile.dart';
 import '../progress/progress_badges.dart';
 import 'notification_settings.dart';
 
-AppStrings _profileStrings(BuildContext context) {
-  return Localizations.of<AppStrings>(context, AppStrings) ??
-      switch (Localizations.maybeLocaleOf(context)?.languageCode) {
-        'ru' => AppStrings.ru,
-        'uz' => AppStrings.uz,
-        _ => AppStrings.forCode(
-          WidgetsBinding.instance.platformDispatcher.locale.languageCode,
-        ),
-      };
-}
+AppStrings _profileStrings(BuildContext context) => AppStrings.resolve(context);
 
 class ProfileScreen extends ConsumerStatefulWidget {
   const ProfileScreen({super.key});
@@ -515,6 +506,11 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                   label: Text(s.languageRu),
                   selected: settings.localeCode == 'ru',
                   onSelected: (_) => notifier.setLocale('ru'),
+                ),
+                ChoiceChip(
+                  label: Text(s.languageEn),
+                  selected: settings.localeCode == 'en',
+                  onSelected: (_) => notifier.setLocale('en'),
                 ),
               ],
             ),

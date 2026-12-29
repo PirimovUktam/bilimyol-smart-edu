@@ -19,16 +19,8 @@ class DemoControlBar extends ConsumerStatefulWidget {
 class _DemoControlBarState extends ConsumerState<DemoControlBar> {
   bool _resetting = false;
 
-  static AppStrings _resolveStrings(BuildContext context) {
-    final localized = Localizations.of<AppStrings>(context, AppStrings);
-    if (localized != null) return localized;
-    final appLang = Localizations.maybeLocaleOf(context)?.languageCode;
-    if (appLang == 'ru') return AppStrings.ru;
-    if (appLang == 'uz') return AppStrings.uz;
-    return WidgetsBinding.instance.platformDispatcher.locale.languageCode == 'ru'
-        ? AppStrings.ru
-        : AppStrings.uz;
-  }
+  static AppStrings _resolveStrings(BuildContext context) =>
+      AppStrings.resolve(context);
 
   Future<void> _resetDemo() async {
     if (_resetting || SupabaseConfig.hasRemoteConfiguration) return;

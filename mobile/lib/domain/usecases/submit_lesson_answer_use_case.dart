@@ -59,9 +59,11 @@ class SubmitLessonAnswerUseCase {
       final wrongExplanation =
           starterFeedback ??
           question.localizedWrongFeedback(uiLocale) ??
-          (uiLocale == 'ru'
-              ? 'Проверьте правило и попробуйте ещё раз.'
-              : 'Qoidani tekşirib, qayta urinib köring.');
+          switch (uiLocale) {
+            'ru' => 'Проверьте правило и попробуйте ещё раз.',
+            'en' => 'Review the rule and try again.',
+            _ => 'Qoidani tekşirib, qayta urinib köring.',
+          };
 
       return LessonAnswerResult(
         isCorrect: isCorrect,
@@ -101,16 +103,23 @@ class SubmitLessonAnswerUseCase {
       );
       final isPartial = pairs.length < question.matchPairs.length;
       final partialHint = isPartial
-          ? (uiLocale == 'ru'
-              ? 'Сопоставьте все пары (${pairs.length}/${question.matchPairs.length}). '
-              : 'Barça juftliklarni moslang (${pairs.length}/${question.matchPairs.length}). ')
+          ? switch (uiLocale) {
+              'ru' =>
+                'Сопоставьте все пары (${pairs.length}/${question.matchPairs.length}). ',
+              'en' =>
+                'Match all pairs (${pairs.length}/${question.matchPairs.length}). ',
+              _ =>
+                'Barça juftliklarni moslang (${pairs.length}/${question.matchPairs.length}). ',
+            }
           : '';
       final feedbackText = '$partialHint${question.localizedWrongFeedback(uiLocale) ?? ''}'.trim();
       final wrongExplanation = feedbackText.isNotEmpty
           ? feedbackText
-          : (uiLocale == 'ru'
-                ? 'Проверьте пары слов и попробуйте ещё раз.'
-                : 'Juftliklarni tekşirib, qayta urinib köring.');
+          : switch (uiLocale) {
+              'ru' => 'Проверьте пары слов и попробуйте ещё раз.',
+              'en' => 'Check the word pairs and try again.',
+              _ => 'Juftliklarni tekşirib, qayta urinib köring.',
+            };
       return LessonAnswerResult(
         isCorrect: attempt.isCorrect,
         selectedOption: summary.isEmpty ? '—' : summary,
@@ -142,16 +151,23 @@ class SubmitLessonAnswerUseCase {
       );
       final isPartial = tokens.length < question.orderedTokens.length;
       final partialHint = isPartial
-          ? (uiLocale == 'ru'
-              ? 'Расставьте все слова предложения (${tokens.length}/${question.orderedTokens.length}). '
-              : 'Gapdagi barça sözlarni tartiblang (${tokens.length}/${question.orderedTokens.length}). ')
+          ? switch (uiLocale) {
+              'ru' =>
+                'Расставьте все слова предложения (${tokens.length}/${question.orderedTokens.length}). ',
+              'en' =>
+                'Arrange all words in the sentence (${tokens.length}/${question.orderedTokens.length}). ',
+              _ =>
+                'Gapdagi barça sözlarni tartiblang (${tokens.length}/${question.orderedTokens.length}). ',
+            }
           : '';
       final feedbackText = '$partialHint${question.localizedWrongFeedback(uiLocale) ?? ''}'.trim();
       final wrongExplanation = feedbackText.isNotEmpty
           ? feedbackText
-          : (uiLocale == 'ru'
-                ? 'Проверьте порядок слов и попробуйте ещё раз.'
-                : 'Söz tartibini tekşirib, qayta urinib köring.');
+          : switch (uiLocale) {
+              'ru' => 'Проверьте порядок слов и попробуйте ещё раз.',
+              'en' => 'Check the word order and try again.',
+              _ => 'Söz tartibini tekşirib, qayta urinib köring.',
+            };
       return LessonAnswerResult(
         isCorrect: attempt.isCorrect,
         selectedOption: joined.isEmpty ? '—' : joined,

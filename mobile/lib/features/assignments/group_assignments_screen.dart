@@ -18,16 +18,8 @@ import '../../domain/entities/group_assignment.dart';
 class GroupAssignmentsScreen extends ConsumerWidget {
   const GroupAssignmentsScreen({super.key});
 
-  static AppStrings _resolveStrings(BuildContext context) {
-    final localized = Localizations.of<AppStrings>(context, AppStrings);
-    if (localized != null) return localized;
-    final appLang = Localizations.maybeLocaleOf(context)?.languageCode;
-    if (appLang == 'ru') return AppStrings.ru;
-    if (appLang == 'uz') return AppStrings.uz;
-    return WidgetsBinding.instance.platformDispatcher.locale.languageCode == 'ru'
-        ? AppStrings.ru
-        : AppStrings.uz;
-  }
+  static AppStrings _resolveStrings(BuildContext context) =>
+      AppStrings.resolve(context);
 
   Future<void> _openAssignment(
     BuildContext context,
@@ -60,7 +52,7 @@ class GroupAssignmentsScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final c = AppSemanticColors.of(context);
     final s = _resolveStrings(context);
-    final lang = s.isRu ? 'ru' : 'uz';
+    final lang = s.languageCode;
     final isDemo = demoSessionActive.value;
     final assignmentsAsync = ref.watch(studentGroupAssignmentsProvider);
 

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../auth/demo_session.dart';
+import '../l10n/app_strings.dart';
 
 /// Persists client preferences and offline demo snapshots safely.
 ///
@@ -143,7 +144,7 @@ class LocalStorageService {
 
   Future<void> setString(String key, String value) async {
     _memoryFallback[key] = value;
-    final prefs = await _resolvePrefs();
+    final prefs = _prefs ?? await _resolvePrefs();
     if (prefs != null) {
       await prefs.setString(key, value);
     }
@@ -241,7 +242,8 @@ class LocalStorageService {
     return true;
   }
 
-  static String _normalizeLocale(String? code) => code == 'ru' ? 'ru' : 'uz';
+  static String _normalizeLocale(String? code) =>
+      AppStrings.normalizeLocaleCode(code);
 
   static ThemeMode _parseThemeMode(String? raw) {
     switch (raw) {

@@ -32,15 +32,8 @@ class _DictionarySheetState extends State<DictionarySheet> {
     super.dispose();
   }
 
-  static AppStrings _resolveStrings(BuildContext context) {
-    final registered = Localizations.of<AppStrings>(context, AppStrings);
-    if (registered != null) return registered;
-    final locCode = Localizations.maybeLocaleOf(context)?.languageCode;
-    final platformCode =
-        WidgetsBinding.instance.platformDispatcher.locale.languageCode;
-    final isRu = locCode == 'ru' || (locCode != 'uz' && platformCode == 'ru');
-    return isRu ? AppStrings.ru : AppStrings.uz;
-  }
+  static AppStrings _resolveStrings(BuildContext context) =>
+      AppStrings.resolve(context);
 
   Future<void> _lookup() async {
     final s = _resolveStrings(context);

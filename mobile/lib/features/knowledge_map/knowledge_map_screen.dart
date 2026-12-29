@@ -39,18 +39,6 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
     WidgetsBinding.instance.addPostFrameCallback((_) => _ensureRoadmapLoaded());
   }
 
-  String _resolveLang(BuildContext context) {
-    if (Localizations.of<AppStrings>(context, AppStrings) case final strings?) {
-      return strings.isRu ? 'ru' : 'uz';
-    }
-    final locCode = Localizations.maybeLocaleOf(context)?.languageCode;
-    final platformCode =
-        WidgetsBinding.instance.platformDispatcher.locale.languageCode;
-    return (locCode == 'ru' || (locCode != 'uz' && platformCode == 'ru'))
-        ? 'ru'
-        : 'uz';
-  }
-
   void _ensureRoadmapLoaded({String? courseId, bool force = false}) {
     if (!mounted) return;
     final resolvedCourseId =
@@ -156,11 +144,8 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
-    final lang = _resolveLang(context);
-    final isRu = lang == 'ru';
-    final s =
-        Localizations.of<AppStrings>(context, AppStrings) ??
-        AppStrings.forCode(lang);
+    final s = AppStrings.resolve(context);
+    final lang = s.languageCode;
     final courseState = ref.watch(courseStateNotifierProvider);
     final learnerAsync = ref.watch(learnerStateNotifierProvider);
     final roadmapAsync = ref.watch(roadmapStateNotifierProvider);
@@ -179,7 +164,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
       },
     );
 
-    final baseTitle = isRu ? s.knowledgeMapTitle : 'Bilim Xaritasi';
+    final baseTitle = s.isUz ? 'Bilim Xaritasi' : s.knowledgeMapTitle;
 
     return Scaffold(
       backgroundColor: c.isDark ? AppColors.darkBackground : c.canvas,
@@ -438,7 +423,6 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
     required LearnerProfile profile,
     required LearningPath path,
   }) {
-    final isRu = lang == 'ru';
     if (path.courseId != course.id) {
       return const Center(child: CircularProgressIndicator());
     }
@@ -521,12 +505,20 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 AppBadge(
-                  text: isRu ? 'Статус диагностики' : 'Diagnostika holati',
+                  text: s.pick(
+                    uz: 'Diagnostika holati',
+                    ru: 'Статус диагностики',
+                    en: 'Diagnostic status',
+                  ),
                   variant: AppBadgeVariant.blue,
                 ),
                 const SizedBox(height: 10),
                 Text(
-                  isRu ? 'Оценённые темы' : 'Baholangan mavzular',
+                  s.pick(
+                    uz: 'Baholangan mavzular',
+                    ru: 'Оценённые темы',
+                    en: 'Evaluated topics',
+                  ),
                   style: AppTypography.ui(
                     fontSize: 17,
                     fontWeight: FontWeight.w800,
@@ -535,9 +527,11 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                 ),
                 const SizedBox(height: 6),
                 Text(
-                  isRu
-                      ? 'Диагностика помогает настроить ваш учебный план.'
-                      : 'Diagnostika öquv rejangizni moslaştirişga yordam beradi.',
+                  s.pick(
+                    uz: 'Diagnostika öquv rejangizni moslaştirişga yordam beradi.',
+                    ru: 'Диагностика помогает настроить ваш учебный план.',
+                    en: 'The diagnostic helps tailor your study plan.',
+                  ),
                   style: AppTypography.ui(
                     fontSize: 13,
                     color: c.graphite,
@@ -546,7 +540,11 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                 ),
                 const SizedBox(height: 14),
                 AppButton(
-                  text: isRu ? 'Начать диагностику' : 'Diagnostikani boşlaş',
+                  text: s.pick(
+                    uz: 'Diagnostikani boşlaş',
+                    ru: 'Начать диагностику',
+                    en: 'Start diagnostic',
+                  ),
                   variant: AppButtonVariant.outline,
                   size: AppButtonSize.small,
                   onPressed: () => context.push('/placement'),
@@ -567,7 +565,11 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                   crossAxisAlignment: WrapCrossAlignment.center,
                   children: [
                     AppBadge(
-                      text: isRu ? 'Статус диагностики' : 'Diagnostika holati',
+                      text: s.pick(
+                        uz: 'Diagnostika holati',
+                        ru: 'Статус диагностики',
+                        en: 'Diagnostic status',
+                      ),
                       variant: AppBadgeVariant.blue,
                     ),
                     Text(
@@ -591,9 +593,11 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                 ),
                 const SizedBox(height: 6),
                 Text(
-                  isRu
-                      ? 'Диагностика: $diagnosticAvg% (${diagnosticScores.length} навыков). Освоение уроков: $overallMastery%.'
-                      : 'Diagnostika: $diagnosticAvg% (${diagnosticScores.length} ta könikma). Darslardagi özlaştiriş: $overallMastery%.',
+                  s.pick(
+                    uz: 'Diagnostika: $diagnosticAvg% (${diagnosticScores.length} ta könikma). Darslardagi özlaştiriş: $overallMastery%.',
+                    ru: 'Диагностика: $diagnosticAvg% (${diagnosticScores.length} навыков). Освоение уроков: $overallMastery%.',
+                    en: 'Diagnostic: $diagnosticAvg% (${diagnosticScores.length} skills). Lesson mastery: $overallMastery%.',
+                  ),
                   style: AppTypography.ui(
                     fontSize: 13,
                     color: c.graphite,
@@ -610,14 +614,18 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 AppBadge(
-                  text: isRu ? 'Зона внимания' : 'Diqqat markazi',
+                  text: s.pick(
+                    uz: 'Diqqat markazi',
+                    ru: 'Зона внимания',
+                    en: 'Focus area',
+                  ),
                   variant: diagnosticGaps.isNotEmpty
                       ? AppBadgeVariant.rose
                       : AppBadgeVariant.emerald,
                 ),
                 const SizedBox(height: 10),
                 Text(
-                  isRu ? 'Следующий шаг' : 'Keyingi qadam',
+                  s.nextStep,
                   style: AppTypography.ui(
                     fontSize: 17,
                     fontWeight: FontWeight.w800,
@@ -627,9 +635,11 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                 const SizedBox(height: 6),
                 if (diagnosticGaps.isNotEmpty) ...[
                   Text(
-                    isRu
-                        ? 'По результатам диагностики требуется дополнительная практика по следующим навыкам:'
-                        : 'Diagnostikada quyidagi könikmalar böyiça qöşimça maşq kerak:',
+                    s.pick(
+                      uz: 'Diagnostikada quyidagi könikmalar böyiça qöşimça maşq kerak:',
+                      ru: 'По результатам диагностики требуется дополнительная практика по следующим навыкам:',
+                      en: 'Your diagnostic recommends extra practice in these skills:',
+                    ),
                     style: AppTypography.ui(
                       fontSize: 13,
                       color: c.graphite,
@@ -663,9 +673,11 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                     ),
                   const SizedBox(height: 6),
                   Text(
-                    isRu
-                        ? 'Следующий шаг: выполните первое упражнение базового урока, чтобы укрепить знания.'
-                        : 'Keyingi qadam: tayanç darsdagi birinçi maşqni bajarib, bilimingizni mustahkamlang.',
+                    s.pick(
+                      uz: 'Keyingi qadam: tayanç darsdagi birinçi maşqni bajarib, bilimingizni mustahkamlang.',
+                      ru: 'Следующий шаг: выполните первое упражнение базового урока, чтобы укрепить знания.',
+                      en: 'Next step: complete the first exercise in the foundation lesson to build mastery.',
+                    ),
                     style: AppTypography.ui(
                       fontSize: 13,
                       color: c.graphite,
@@ -674,9 +686,11 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                   ),
                 ] else
                   Text(
-                    isRu
-                        ? 'Вы ответили верно на все вопросы диагностики. Подтвердите знания в базовом упражнении, чтобы открыть следующую тему.'
-                        : 'Diagnostikadagi barça savollarga töğri javob berdingiz. Bilimingizni amalda tasdiqlaş uçun tayanç maşq beriladi, şundan söng keyingi mavzu oçiladi.',
+                    s.pick(
+                      uz: 'Diagnostikadagi barça savollarga töğri javob berdingiz. Bilimingizni amalda tasdiqlaş uçun tayanç maşq beriladi, şundan söng keyingi mavzu oçiladi.',
+                      ru: 'Вы ответили верно на все вопросы диагностики. Подтвердите знания в базовом упражнении, чтобы открыть следующую тему.',
+                      en: 'You answered every diagnostic question correctly. Confirm your skills in the foundation exercise to unlock the next topic.',
+                    ),
                     style: AppTypography.ui(
                       fontSize: 13,
                       color: c.graphite,
@@ -685,9 +699,11 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                   ),
                 const SizedBox(height: 14),
                 AppButton(
-                  text: isRu
-                      ? 'Начать первое упражнение'
-                      : 'Birinçi maşqni boşlaş',
+                  text: s.pick(
+                    uz: 'Birinçi maşqni boşlaş',
+                    ru: 'Начать первое упражнение',
+                    en: 'Start first exercise',
+                  ),
                   isFullWidth: true,
                   isLoading: _isStartingLesson,
                   rightIcon: const Icon(
@@ -714,9 +730,11 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                   crossAxisAlignment: WrapCrossAlignment.center,
                   children: [
                     AppBadge(
-                      text: isRu
-                          ? 'Общее освоение'
-                          : 'Umumiy özlaştiriş',
+                      text: s.pick(
+                        uz: 'Umumiy özlaştiriş',
+                        ru: 'Общее освоение',
+                        en: 'Overall mastery',
+                      ),
                       variant: AppBadgeVariant.emerald,
                     ),
                     Text(
@@ -731,9 +749,11 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                 ),
                 const SizedBox(height: 10),
                 Text(
-                  isRu
-                      ? '$evaluatedTopicsCount · Оценённые темы'
-                      : '$evaluatedTopicsCount · Baholangan mavzular',
+                  s.pick(
+                    uz: '$evaluatedTopicsCount · Baholangan mavzular',
+                    ru: '$evaluatedTopicsCount · Оценённые темы',
+                    en: '$evaluatedTopicsCount · Evaluated topics',
+                  ),
                   style: AppTypography.ui(
                     fontSize: 16,
                     fontWeight: FontWeight.w800,
@@ -757,10 +777,16 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
         EdTechReveal(
           index: 0,
           child: EdTechSectionHeader(
-            pillText: isRu ? 'Учебные цели' : 'Öquv maqsadlari',
-            title: isRu
-                ? 'Темы и освоение'
-                : 'Mavzular va özlaştiriş',
+            pillText: s.pick(
+              uz: 'Öquv maqsadlari',
+              ru: 'Учебные цели',
+              en: 'Learning objectives',
+            ),
+            title: s.pick(
+              uz: 'Mavzular va özlaştiriş',
+              ru: 'Темы и освоение',
+              en: 'Topics & mastery',
+            ),
           ),
         ),
         const SizedBox(height: 12),
@@ -802,14 +828,14 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
     LearningPathNode node,
     int topicNumber,
   ) {
-    final isRu = lang == 'ru';
     final label = node.reviewDue
         ? s.statusReviewDue
         : switch (node.status) {
-            NodeStatus.locked =>
-              isRu
-                  ? 'Требуется базовая тема'
-                  : 'Tayanç mavzu talab qilinadi',
+            NodeStatus.locked => s.pick(
+              uz: 'Tayanç mavzu talab qilinadi',
+              ru: 'Требуется базовая тема',
+              en: 'Prerequisite topic required',
+            ),
             NodeStatus.completed => s.statusMastered,
             NodeStatus.reinforcement => s.statusReinforcement,
             NodeStatus.inProgress => s.statusInProgress,
@@ -865,7 +891,11 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                   crossAxisAlignment: WrapCrossAlignment.center,
                   children: [
                     AppBadge(
-                      text: isRu ? 'Тема $topicNumber' : '$topicNumber-mavzu',
+                      text: s.pick(
+                        uz: '$topicNumber-mavzu',
+                        ru: 'Тема $topicNumber',
+                        en: 'Topic $topicNumber',
+                      ),
                       variant: isCompleted
                           ? AppBadgeVariant.emerald
                           : isLocked
@@ -961,12 +991,16 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
               Expanded(
                 child: Text(
                   node.prerequisites.isEmpty
-                      ? (isRu
-                            ? 'Независимый стартовый модуль'
-                            : 'Mustaqil boşlanğiç modul')
-                      : (isRu
-                            ? 'Базовый этап: ${node.prerequisites.length}'
-                            : 'Tayanç bosqiç: ${node.prerequisites.length} ta'),
+                      ? s.pick(
+                          uz: 'Mustaqil boşlanğiç modul',
+                          ru: 'Независимый стартовый модуль',
+                          en: 'Independent starter module',
+                        )
+                      : s.pick(
+                          uz: 'Tayanç bosqiç: ${node.prerequisites.length} ta',
+                          ru: 'Базовый этап: ${node.prerequisites.length}',
+                          en: 'Prerequisites: ${node.prerequisites.length}',
+                        ),
                   style: AppTypography.ui(
                     fontSize: 11.5,
                     fontWeight: FontWeight.w600,
@@ -1050,9 +1084,9 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                   titleText: s.weakSkillPrompt(
                     weakestSkillObj?.name ?? s.lessonLabel,
                   ),
-                  subtitleText: s.isRu
-                      ? s.weakSkillRoadmapNote
-                      : 'Yöl xaritasida uşbu mavzuga maxsus mustahkamlaş qadami qöşildi.',
+                  subtitleText: s.isUz
+                      ? 'Yöl xaritasida uşbu mavzuga maxsus mustahkamlaş qadami qöşildi.'
+                      : s.weakSkillRoadmapNote,
                 ),
               ],
               const SizedBox(height: 20),
@@ -1335,9 +1369,9 @@ class _KnowledgeOverviewHero extends StatelessWidget {
             ),
           const SizedBox(height: 12),
           Text(
-            s.isRu
-                ? s.knowledgeMapBannerDesc
-                : 'Haqiqiy javoblaringiz tahlili asosida bilim xaritangiz şakllantirildi.',
+            s.isUz
+                ? 'Haqiqiy javoblaringiz tahlili asosida bilim xaritangiz şakllantirildi.'
+                : s.knowledgeMapBannerDesc,
             style: AppTypography.ui(
               fontSize: 12.5,
               color: const Color(0xFFE2E8F0),

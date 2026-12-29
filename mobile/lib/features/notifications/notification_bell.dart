@@ -11,16 +11,8 @@ import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
 import 'notification_feed.dart';
 
-AppStrings _notificationStrings(BuildContext context) {
-  return Localizations.of<AppStrings>(context, AppStrings) ??
-      switch (Localizations.maybeLocaleOf(context)?.languageCode) {
-        'ru' => AppStrings.ru,
-        'uz' => AppStrings.uz,
-        _ => AppStrings.forCode(
-          WidgetsBinding.instance.platformDispatcher.locale.languageCode,
-        ),
-      };
-}
+AppStrings _notificationStrings(BuildContext context) =>
+    AppStrings.resolve(context);
 
 class NotificationBell extends ConsumerStatefulWidget {
   const NotificationBell({super.key});
