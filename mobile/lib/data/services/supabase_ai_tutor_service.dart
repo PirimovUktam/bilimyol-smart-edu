@@ -20,7 +20,16 @@ class AITutorUnavailableException implements Exception {
 }
 
 class SupabaseAITutorService implements IAITutorService {
-  final DemoAITutorService _fallbackService = DemoAITutorService();
+  DemoAITutorService? _fallbackService;
+
+  DemoAITutorService _requireFallbackService() {
+    if (!SupabaseConfig.kIncludeInMemoryBanks) {
+      throw const AITutorUnavailableException(
+        'Yölçi AI xizmatiga ulanib bölmadi. Internet aloqasini tekşirib qayta urinib köring.',
+      );
+    }
+    return _fallbackService ??= DemoAITutorService();
+  }
 
   static bool _indicatesSuspended(Object? details, String? reason) {
     final raw = '${details ?? ''} ${reason ?? ''}'.toLowerCase();
@@ -167,7 +176,8 @@ class SupabaseAITutorService implements IAITutorService {
         );
       }
 
-      if (SupabaseConfig.hasRemoteConfiguration) {
+      if (!SupabaseConfig.kIncludeInMemoryBanks ||
+          SupabaseConfig.hasRemoteConfiguration) {
         throw AITutorUnavailableException(
           isRu
               ? 'Yölçi AI пока не смог ответить. Пожалуйста, попробуйте ещё раз.'
@@ -177,15 +187,16 @@ class SupabaseAITutorService implements IAITutorService {
       debugPrint(
         '[AITutor] explainMistake returned no usable payload — using deterministic fallback.',
       );
-      return _fallbackService.explainMistake(request);
+      return _requireFallbackService().explainMistake(request);
     } catch (err) {
-      if (SupabaseConfig.hasRemoteConfiguration) {
+      if (!SupabaseConfig.kIncludeInMemoryBanks ||
+          SupabaseConfig.hasRemoteConfiguration) {
         throw mapError(err, isRu: isRu);
       }
       debugPrint(
         '[AITutor] explainMistake failed ($err) — using deterministic fallback.',
       );
-      return _fallbackService.explainMistake(request);
+      return _requireFallbackService().explainMistake(request);
     }
   }
 
@@ -243,7 +254,8 @@ class SupabaseAITutorService implements IAITutorService {
         );
       }
 
-      if (SupabaseConfig.hasRemoteConfiguration) {
+      if (!SupabaseConfig.kIncludeInMemoryBanks ||
+          SupabaseConfig.hasRemoteConfiguration) {
         throw const AITutorUnavailableException(
           'Dars kontenti hozirça yuklanmadi. Internetni tekşirib qayta urinib köring.',
         );
@@ -251,15 +263,16 @@ class SupabaseAITutorService implements IAITutorService {
       debugPrint(
         '[AITutor] generateLesson returned no usable payload — using deterministic fallback.',
       );
-      return _fallbackService.generateLesson(request);
+      return _requireFallbackService().generateLesson(request);
     } catch (err) {
-      if (SupabaseConfig.hasRemoteConfiguration) {
+      if (!SupabaseConfig.kIncludeInMemoryBanks ||
+          SupabaseConfig.hasRemoteConfiguration) {
         throw mapError(err, isRu: false);
       }
       debugPrint(
         '[AITutor] generateLesson failed ($err) — using deterministic fallback.',
       );
-      return _fallbackService.generateLesson(request);
+      return _requireFallbackService().generateLesson(request);
     }
   }
 

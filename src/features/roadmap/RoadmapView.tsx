@@ -29,14 +29,15 @@ import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { resolveNextLearningLesson, resolveRoadmapNodeLessonId } from '@/app/router/lessonResolution';
-import { ENGLISH_ALL_FLASHCARD_ENTRIES } from '@/data/datasources/english/flashcards';
+import englishFlashcardsIndex from '../../../content/english/flashcards-index.json';
+import type { EnglishFlashcardEntry } from '@/data/datasources/english/flashcards';
 import { ENGLISH_CEFR_LEVELS } from '@/data/datasources/english/curriculum';
-import { PHYSICS_ALL_FLASHCARD_ENTRIES } from '@/data/datasources/physicsFlashcards';
+import type { PhysicsFlashcardEntry } from '@/data/datasources/physicsFlashcards';
 import type { TurkishFlashcardEntry } from '@/data/datasources/turkishFlashcards';
 import {
   inferTurkishCefrLevelFromLessonId,
   loadTurkishFlashcardsForLevels,
-} from '@/data/datasources/turkishLazy';
+} from '@/data/datasources/turkishFlashcardsLazy';
 import { supabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepository';
 import type { LessonFlashcard } from '@/domain/entities/Lesson';
 import type { LearningPathNode } from '@/domain/entities/LearningPathNode';
@@ -82,8 +83,11 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
   const [practiceLoading, setPracticeLoading] = useState<string | null>(null);
   const [practiceError, setPracticeError] = useState('');
   const practiceRequest = useRef(0);
+  const srsToggleRequest = useRef(0);
   const [lockedNoticeNodeId, setLockedNoticeNodeId] = useState<string | null>(null);
   const [showSrsHub, setShowSrsHub] = useState(false);
+  const [englishFlashcardEntries, setEnglishFlashcardEntries] = useState<EnglishFlashcardEntry[]>([]);
+  const [physicsFlashcardEntries, setPhysicsFlashcardEntries] = useState<PhysicsFlashcardEntry[]>([]);
   const [turkishFlashcardEntries, setTurkishFlashcardEntries] = useState<TurkishFlashcardEntry[]>([]);
   const [srsHubSession, setSrsHubSession] = useState<{
     cards: LessonFlashcard[];
@@ -154,6 +158,37 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
   }, [isTurkishCourse, nodes, profile?.completedLessonIds]);
 
   useEffect(() => {
+    if (!isEnglishCourse) {
+      setEnglishFlashcardEntries([]);
+      return;
+    }
+    let cancelled = false;
+    void import('../../../content/english/flashcards.json').then((fcMod) => {
+      if (cancelled) return;
+      setEnglishFlashcardEntries(
+        ((fcMod.default ?? fcMod) as unknown as EnglishFlashcardEntry[]) ?? [],
+      );
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [isEnglishCourse]);
+
+  useEffect(() => {
+    if (!isPhysicsCourse) {
+      setPhysicsFlashcardEntries([]);
+      return;
+    }
+    let cancelled = false;
+    void import('@/data/datasources/physicsFlashcards').then((mod) => {
+      if (!cancelled) setPhysicsFlashcardEntries(mod.PHYSICS_ALL_FLASHCARD_ENTRIES);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [isPhysicsCourse]);
+
+  useEffect(() => {
     if (!isTurkishCourse || !unlockedTurkishLevelKey) {
       setTurkishFlashcardEntries([]);
       return;
@@ -168,13 +203,9 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     };
   }, [isTurkishCourse, unlockedTurkishLevelKey]);
 
-  const unlockedCourseFlashcards = useMemo(() => {
-    if (!supportsSrsHub) return [];
-    const entries = isPhysicsCourse
-      ? PHYSICS_ALL_FLASHCARD_ENTRIES
-      : isTurkishCourse
-      ? turkishFlashcardEntries
-      : ENGLISH_ALL_FLASHCARD_ENTRIES;
+  const computeUnlockedCards = (
+    entries: ReadonlyArray<{ lessonId: string; card: LessonFlashcard }>,
+  ): LessonFlashcard[] => {
     const starterDefaults = isPhysicsCourse
       ? (course?.foundationLessonIds ?? ['lesson_phys_01_01', 'lesson_phys_01_02', 'lesson_phys_01_03'])
       : isTurkishCourse
@@ -191,7 +222,51 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
       .filter((entry) => unlockedLessonIds.has(entry.lessonId))
       .map((entry) => entry.card);
     return pool.length > 0 ? pool : entries.map((entry) => entry.card);
-  }, [course?.foundationLessonIds, supportsSrsHub, isPhysicsCourse, isTurkishCourse, turkishFlashcardEntries, nodes, profile?.completedLessonIds]);
+  };
+
+  const sortDueFlashcards = (cards: LessonFlashcard[]): LessonFlashcard[] => {
+    const due = cards.filter((card) => isFlashcardDue(activeSrsMap[card.id]));
+    const rank = (cardId: string): number => {
+      const entry = activeSrsMap[cardId];
+      if (entry?.status === 'need_practice') return 0;
+      if (entry) return 1;
+      return 2;
+    };
+    return due.sort((a, b) => {
+      const ra = rank(a.id);
+      const rb = rank(b.id);
+      if (ra !== rb) return ra - rb;
+      if (ra === 1) {
+        return Date.parse(activeSrsMap[a.id]?.nextReviewAt ?? '') - Date.parse(activeSrsMap[b.id]?.nextReviewAt ?? '');
+      }
+      return 0;
+    });
+  };
+
+  const unlockedCourseFlashcards = useMemo(() => {
+    if (!supportsSrsHub) return [];
+    const entries = isPhysicsCourse
+      ? physicsFlashcardEntries
+      : isTurkishCourse
+      ? turkishFlashcardEntries
+      : englishFlashcardEntries;
+    const starterDefaults = isPhysicsCourse
+      ? (course?.foundationLessonIds ?? ['lesson_phys_01_01', 'lesson_phys_01_02', 'lesson_phys_01_03'])
+      : isTurkishCourse
+      ? (course?.foundationLessonIds ?? ['lesson_tr_a1_01', 'lesson_tr_a1_02'])
+      : ['lesson_eng_starter', 'lesson_eng_foundation_02'];
+    const unlockedLessonIds = new Set<string>([
+      ...starterDefaults,
+      ...nodes
+        .filter((n) => n.status !== 'locked' && n.targetLessonId)
+        .map((n) => n.targetLessonId as string),
+      ...(profile?.completedLessonIds ?? []),
+    ]);
+    const pool = entries
+      .filter((entry) => unlockedLessonIds.has(entry.lessonId))
+      .map((entry) => entry.card);
+    return pool.length > 0 ? pool : entries.map((entry) => entry.card);
+  }, [course?.foundationLessonIds, supportsSrsHub, isPhysicsCourse, isTurkishCourse, englishFlashcardEntries, physicsFlashcardEntries, turkishFlashcardEntries, nodes, profile?.completedLessonIds]);
 
   const dueCourseFlashcards = useMemo(() => {
     const due = unlockedCourseFlashcards.filter((card) => isFlashcardDue(activeSrsMap[card.id]));
@@ -212,11 +287,61 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     });
   }, [unlockedCourseFlashcards, activeSrsMap]);
 
-  const handleToggleSrsHub = () => {
+  const dueCourseFlashcardCount = useMemo(() => {
+    if (dueCourseFlashcards.length > 0 || !isEnglishCourse || englishFlashcardEntries.length > 0) {
+      return dueCourseFlashcards.length;
+    }
+    const unlockedLessonIds = new Set<string>([
+      'lesson_eng_starter',
+      'lesson_eng_foundation_02',
+      ...nodes
+        .filter((n) => n.status !== 'locked' && n.targetLessonId)
+        .map((n) => n.targetLessonId as string),
+      ...(profile?.completedLessonIds ?? []),
+    ]);
+    const indexPairs = englishFlashcardsIndex as unknown as ReadonlyArray<readonly [string, string]>;
+    const unlocked = indexPairs.filter(([, lessonId]) => unlockedLessonIds.has(lessonId));
+    const pool = unlocked.length > 0 ? unlocked : indexPairs;
+    return pool.filter(([cardId]) => isFlashcardDue(activeSrsMap[cardId])).length;
+  }, [dueCourseFlashcards.length, isEnglishCourse, englishFlashcardEntries.length, nodes, profile?.completedLessonIds, activeSrsMap]);
+
+  const handleToggleSrsHub = async () => {
+    const requestId = ++srsToggleRequest.current;
+    const requestedCourseId = courseId;
     if (!showSrsHub) {
-      const hasDue = dueCourseFlashcards.length > 0;
+      let cardsToUse = unlockedCourseFlashcards;
+      let dueToUse = dueCourseFlashcards;
+      if (isEnglishCourse && englishFlashcardEntries.length === 0) {
+        const fcMod = await import('../../../content/english/flashcards.json');
+        if (requestId !== srsToggleRequest.current || useCourseStore.getState().activeCourse?.id !== requestedCourseId) {
+          return;
+        }
+        const entries = ((fcMod.default ?? fcMod) as unknown as EnglishFlashcardEntry[]) ?? [];
+        setEnglishFlashcardEntries(entries);
+        cardsToUse = computeUnlockedCards(entries);
+        dueToUse = sortDueFlashcards(cardsToUse);
+      } else if (isPhysicsCourse && physicsFlashcardEntries.length === 0) {
+        const mod = await import('@/data/datasources/physicsFlashcards');
+        if (requestId !== srsToggleRequest.current || useCourseStore.getState().activeCourse?.id !== requestedCourseId) {
+          return;
+        }
+        const entries = mod.PHYSICS_ALL_FLASHCARD_ENTRIES;
+        setPhysicsFlashcardEntries(entries);
+        cardsToUse = computeUnlockedCards(entries);
+        dueToUse = sortDueFlashcards(cardsToUse);
+      } else if (isTurkishCourse && turkishFlashcardEntries.length === 0 && unlockedTurkishLevelKey) {
+        const levels = unlockedTurkishLevelKey.split(',') as CefrLevelId[];
+        const entries = await loadTurkishFlashcardsForLevels(levels);
+        if (requestId !== srsToggleRequest.current || useCourseStore.getState().activeCourse?.id !== requestedCourseId) {
+          return;
+        }
+        setTurkishFlashcardEntries(entries);
+        cardsToUse = computeUnlockedCards(entries);
+        dueToUse = sortDueFlashcards(cardsToUse);
+      }
+      const hasDue = dueToUse.length > 0;
       setSrsHubSession({
-        cards: hasDue ? dueCourseFlashcards : unlockedCourseFlashcards,
+        cards: hasDue ? dueToUse : cardsToUse,
         startEmpty: !hasDue,
       });
       setShowSrsHub(true);
@@ -856,9 +981,9 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
                   aria-expanded={showSrsHub}
                   leftIcon={<Layers aria-hidden="true" className="size-4" />}
                   className="min-h-11 w-fit"
-                  onClick={handleToggleSrsHub}
+                  onClick={() => void handleToggleSrsHub()}
                 >
-                  {t('path.srsHubButton')} ({dueCourseFlashcards.length})
+                  {t('path.srsHubButton')} ({dueCourseFlashcardCount})
                 </Button>
               )}
               {lesson && !nextPlanId && (
@@ -879,7 +1004,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
             >
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="space-y-1">
-                  <span className="highlight">{t('path.srsDueCount', { count: dueCourseFlashcards.length })}</span>
+                  <span className="highlight">{t('path.srsDueCount', { count: dueCourseFlashcardCount })}</span>
                   <h2 className="heading text-lg font-extrabold sm:text-xl">{t('path.srsHubTitle')}</h2>
                 </div>
                 <Button

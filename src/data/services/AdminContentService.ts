@@ -5,8 +5,6 @@ import { Lesson } from '@/domain/entities/Lesson';
 import { Question } from '@/domain/entities/Question';
 import { SEED_COURSES } from '../datasources/courses';
 import { SEED_SKILLS } from '../datasources/skills';
-import { SEED_LESSONS } from '../datasources/lessons';
-import { PLACEMENT_QUESTIONS } from '../datasources/questions';
 import { mapCourseSubject } from '@/data/repositories/SupabaseCourseRepository';
 import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { updatedCourseText, updatedUzbekSpelling } from '@/core/locales/uzbekAlphabet';
@@ -32,23 +30,46 @@ function demoPage<T>(rows: T[], page: number) {
   return pageOf(rows.slice(page * pageSize, (page + 1) * pageSize + 1));
 }
 
-// In-memory fallbacks mutable stores
+// In-memory fallbacks mutable stores (populated lazily only when demo/unconfigured)
 let inMemoryCourses: Course[] = [...SEED_COURSES];
 let inMemorySkills: Skill[] = [...SEED_SKILLS];
-let inMemoryLessons: AdminLessonRecord[] = Object.values(SEED_LESSONS).map((l) => ({
-  ...l,
-  isPublished: true,
-  isArchived: false,
-}));
-let inMemoryQuestions: AdminQuestionRecord[] = [];
-for (const [courseId, qList] of Object.entries(PLACEMENT_QUESTIONS)) {
-  for (const q of qList) {
-    inMemoryQuestions.push({
-      ...q,
-      courseId,
-      isPlacement: true,
-    });
+let inMemoryLessons: AdminLessonRecord[] | null = null;
+let inMemoryQuestions: AdminQuestionRecord[] | null = null;
+
+async function ensureDemoLessons(): Promise<AdminLessonRecord[]> {
+  if (!inMemoryLessons) {
+    if (import.meta.env.MODE !== 'production') {
+      const { SEED_LESSONS } = await import('../datasources/lessons');
+      inMemoryLessons = Object.values(SEED_LESSONS).map((l) => ({
+        ...l,
+        isPublished: true,
+        isArchived: false,
+      }));
+    } else {
+      inMemoryLessons = [];
+    }
   }
+  return inMemoryLessons;
+}
+
+async function ensureDemoQuestions(): Promise<AdminQuestionRecord[]> {
+  if (!inMemoryQuestions) {
+    const list: AdminQuestionRecord[] = [];
+    if (import.meta.env.MODE !== 'production') {
+      const { PLACEMENT_QUESTIONS } = await import('../datasources/questions');
+      for (const [courseId, qList] of Object.entries(PLACEMENT_QUESTIONS)) {
+        for (const q of qList) {
+          list.push({
+            ...q,
+            courseId,
+            isPlacement: true,
+          });
+        }
+      }
+    }
+    inMemoryQuestions = list;
+  }
+  return inMemoryQuestions;
 }
 
 const validateAndNormalizeChoiceQuestion = <T extends Partial<Question>>(
@@ -241,7 +262,8 @@ export class AdminContentService {
   // =========================================================================
   async getLessons(courseId: string, page = 0) {
     if (!isSupabaseConfigured || isDemoRuntimeActive()) {
-      return demoPage(inMemoryLessons.filter((l) => l.courseId === courseId), page);
+      const list = await ensureDemoLessons();
+      return demoPage(list.filter((l) => l.courseId === courseId), page);
     }
     // Learner access uses learner_lessons; CMS reads use the role-gated view
     // so answer-key JSON never travels to ordinary authenticated clients.
@@ -266,7 +288,8 @@ export class AdminContentService {
 
   async getLessonDetails(lessonId: string): Promise<Pick<AdminLessonRecord, 'steps' | 'reinforcementExercise'>> {
     if (!isSupabaseConfigured || isDemoRuntimeActive()) {
-      const lesson = inMemoryLessons.find((row) => row.id === lessonId);
+      const list = await ensureDemoLessons();
+      const lesson = list.find((row) => row.id === lessonId);
       if (!lesson) throw new Error('Dars topilmadi.');
       return { steps: lesson.steps, reinforcementExercise: lesson.reinforcementExercise };
     }
@@ -362,9 +385,10 @@ export class AdminContentService {
       return newLesson;
     }
 
-    const idx = inMemoryLessons.findIndex((l) => l.id === id);
-    if (idx >= 0) inMemoryLessons[idx] = newLesson;
-    else inMemoryLessons.unshift(newLesson);
+    const list = await ensureDemoLessons();
+    const idx = list.findIndex((l) => l.id === id);
+    if (idx >= 0) list[idx] = newLesson;
+    else list.unshift(newLesson);
 
     return newLesson;
   }
@@ -378,7 +402,8 @@ export class AdminContentService {
       if (error) throw new Error(`Naşr holatini özgartirişda xatolik: ${error.message}`);
       return;
     }
-    const l = inMemoryLessons.find((item) => item.id === lessonId);
+    const list = await ensureDemoLessons();
+    const l = list.find((item) => item.id === lessonId);
     if (l) l.isPublished = isPublished;
   }
 
@@ -391,7 +416,8 @@ export class AdminContentService {
       if (error) throw new Error(`Arxiv holatini özgartirişda xatolik: ${error.message}`);
       return;
     }
-    const l = inMemoryLessons.find((item) => item.id === lessonId);
+    const list = await ensureDemoLessons();
+    const l = list.find((item) => item.id === lessonId);
     if (l) l.isArchived = isArchived;
   }
 
@@ -401,7 +427,8 @@ export class AdminContentService {
       if (error) throw new Error(`Darsni öçirişda xatolik: ${error.message}`);
       return;
     }
-    inMemoryLessons = inMemoryLessons.filter((l) => l.id !== lessonId);
+    const list = await ensureDemoLessons();
+    inMemoryLessons = list.filter((l) => l.id !== lessonId);
   }
 
   // =========================================================================
@@ -409,7 +436,8 @@ export class AdminContentService {
   // =========================================================================
   async getQuestions(courseId: string, skillId?: string, page = 0) {
     if (!isSupabaseConfigured || isDemoRuntimeActive()) {
-      return demoPage(inMemoryQuestions.filter((q) => q.courseId === courseId && (!skillId || q.skillId === skillId)), page);
+      const list = await ensureDemoQuestions();
+      return demoPage(list.filter((q) => q.courseId === courseId && (!skillId || q.skillId === skillId)), page);
     }
     // Answer keys are exposed only through the admin-only security-definer
     // view; learner-facing question reads never receive correct_index.
@@ -478,9 +506,10 @@ export class AdminContentService {
       return newQuestion;
     }
 
-    const idx = inMemoryQuestions.findIndex((q) => q.id === id);
-    if (idx >= 0) inMemoryQuestions[idx] = newQuestion;
-    else inMemoryQuestions.unshift(newQuestion);
+    const list = await ensureDemoQuestions();
+    const idx = list.findIndex((q) => q.id === id);
+    if (idx >= 0) list[idx] = newQuestion;
+    else list.unshift(newQuestion);
 
     return newQuestion;
   }
@@ -491,7 +520,8 @@ export class AdminContentService {
       if (error) throw new Error(`Savolni öçirişda xatolik: ${error.message}`);
       return;
     }
-    inMemoryQuestions = inMemoryQuestions.filter((q) => q.id !== questionId);
+    const list = await ensureDemoQuestions();
+    inMemoryQuestions = list.filter((q) => q.id !== questionId);
   }
 }
 

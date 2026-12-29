@@ -15,13 +15,20 @@ import type { Lesson } from '@/domain/entities/Lesson';
 import { SkillScore } from '@/domain/entities/SkillScore';
 import { computeNextFlashcardSrs } from '@/domain/personalization/FlashcardSrsEngine';
 import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
-import { PLACEMENT_QUESTIONS } from '@/data/datasources/questions';
-import { SEED_LESSONS } from '@/data/datasources/lessons';
 import { SEED_ROADMAP_NODES } from '@/data/datasources/roadmaps';
+import {
+  findQuestionInLesson,
+  loadDemoStarterLessonByCourse,
+  loadDemoStarterLessonById,
+} from '@/data/datasources/demoStarterLessons';
+import {
+  loadComputerLiteracyRoadmapIndex,
+  loadPhysicsRoadmapIndex,
+  loadTurkishRoadmapOnly,
+} from '@/data/datasources/roadmapIndexes';
 import { getQuestionAnswerKey } from '@/core/runtime/questionAnswerKeys';
 import { normalizeUzbekData, updatedCourseText } from '@/core/locales/uzbekAlphabet';
 import { computeQuestionContentHash } from '@/domain/variants/contentHash';
-import { CURATED_VARIANT_BANK_QUESTIONS } from '@/domain/variants/curatedBank';
 import { deriveDemoSeed } from '@/domain/variants/prng';
 import { issueVariant, type VariantHistory } from '@/domain/variants/engine';
 import type { ParametricKindId } from '@/domain/variants/generators';
@@ -431,18 +438,22 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     questionId: string,
     selectedIndex: number
   ): Promise<{ isCorrect: boolean }> {
-    const question = PLACEMENT_QUESTIONS[courseId]?.find((item) => item.id === questionId);
-    return { isCorrect: question?.correctIndex === selectedIndex };
+    if (import.meta.env.MODE !== 'production') {
+      const { PLACEMENT_QUESTIONS } = await import('@/data/datasources/questions');
+      const question = PLACEMENT_QUESTIONS[courseId]?.find((item) => item.id === questionId);
+      return { isCorrect: question?.correctIndex === selectedIndex };
+    }
+    return { isCorrect: false };
   }
 
   async markLessonCompleted(lessonId: string, courseId?: string | null): Promise<void> {
     if (!this.profile.completedLessonIds.includes(lessonId)) {
       const roadmapNodes = courseId === 'course_computer_literacy_01'
-        ? (await import('../datasources/computerLiteracy')).COMPUTER_LITERACY_ROADMAP
+        ? await loadComputerLiteracyRoadmapIndex()
         : courseId === 'course_physics_01'
-        ? (await import('../datasources/physics')).PHYSICS_ROADMAP
+        ? await loadPhysicsRoadmapIndex()
         : courseId === 'course_turkish_01'
-        ? await (await import('../datasources/turkishLazy')).loadTurkishRoadmap()
+        ? await loadTurkishRoadmapOnly()
         : courseId
         ? SEED_ROADMAP_NODES[courseId] || []
         : Object.values(SEED_ROADMAP_NODES).flat();
@@ -480,23 +491,34 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     }
   }
 
-  private findQuestionById(questionId: string): Question | undefined {
-    for (const qList of Object.values(PLACEMENT_QUESTIONS)) {
-      const found = qList.find((q) => q.id === questionId);
-      if (found) return found;
+  private async findQuestionById(
+    questionId: string,
+    courseId?: string,
+    lessonId?: string,
+  ): Promise<Question | undefined> {
+    if (import.meta.env.MODE !== 'production') {
+      const [{ PLACEMENT_QUESTIONS }, { SEED_LESSONS }] = await Promise.all([
+        import('@/data/datasources/questions'),
+        import('@/data/datasources/lessons'),
+      ]);
+      for (const qList of Object.values(PLACEMENT_QUESTIONS)) {
+        const found = qList.find((q) => q.id === questionId);
+        if (found) return found;
+      }
+      for (const lesson of Object.values(SEED_LESSONS)) {
+        const found = findQuestionInLesson(lesson, questionId);
+        if (found) return found;
+      }
+      return undefined;
     }
-    for (const lesson of Object.values(SEED_LESSONS)) {
-      if (lesson.reinforcementExercise && lesson.reinforcementExercise.id === questionId) {
-        return lesson.reinforcementExercise;
-      }
-      if (lesson.alternateExercise && lesson.alternateExercise.id === questionId) {
-        return lesson.alternateExercise;
-      }
-      for (const step of lesson.steps) {
-        if (step.interactiveQuestion && step.interactiveQuestion.id === questionId) {
-          return step.interactiveQuestion;
-        }
-      }
+
+    if (lessonId) {
+      const byLesson = findQuestionInLesson(await loadDemoStarterLessonById(lessonId), questionId);
+      if (byLesson) return byLesson;
+    }
+    if (courseId) {
+      const byCourse = findQuestionInLesson(await loadDemoStarterLessonByCourse(courseId), questionId);
+      if (byCourse) return byCourse;
     }
     return undefined;
   }
@@ -505,44 +527,38 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     // Server-side lookup of the authoritative question before computing idempotency key
     // so direct callers omitting questionType still get payload-keyed idempotency.
     let matchedQuestion: Question | undefined =
-      this.variantKeysByQuestionId.get(request.questionId) ?? this.findQuestionById(request.questionId);
-    if (!matchedQuestion && request.courseId === 'course_math_01') {
-      const { loadMathLessonById } = await import('../datasources/mathLazy');
-      const mathLesson = await loadMathLessonById(request.lessonId);
-      if (mathLesson) {
-        if (mathLesson.reinforcementExercise?.id === request.questionId) {
-          matchedQuestion = mathLesson.reinforcementExercise;
-        } else {
-          matchedQuestion = mathLesson.steps.find(
-            (step) => step.interactiveQuestion?.id === request.questionId,
-          )?.interactiveQuestion;
+      this.variantKeysByQuestionId.get(request.questionId) ??
+      (await this.findQuestionById(request.questionId, request.courseId, request.lessonId));
+    if (import.meta.env.MODE !== 'production') {
+      if (!matchedQuestion && request.courseId === 'course_math_01') {
+        const { loadMathLessonById } = await import('../datasources/mathLazy');
+        const mathLesson = await loadMathLessonById(request.lessonId);
+        if (mathLesson) {
+          matchedQuestion = findQuestionInLesson(mathLesson, request.questionId);
         }
       }
-    }
-    if (!matchedQuestion && request.courseId === 'course_computer_literacy_01') {
-      const { COMPUTER_LITERACY_LESSONS } = await import('../datasources/computerLiteracy');
-      for (const lesson of Object.values(COMPUTER_LITERACY_LESSONS)) {
-        const question = lesson.steps.find((step) => step.interactiveQuestion?.id === request.questionId)?.interactiveQuestion;
-        if (question) { matchedQuestion = question; break; }
-      }
-    }
-    if (!matchedQuestion && request.courseId === 'course_physics_01') {
-      const { PHYSICS_LESSONS } = await import('../datasources/physics');
-      for (const lesson of Object.values(PHYSICS_LESSONS)) {
-        if (lesson.reinforcementExercise?.id === request.questionId) {
-          matchedQuestion = lesson.reinforcementExercise;
-          break;
+      if (!matchedQuestion && request.courseId === 'course_computer_literacy_01') {
+        const { COMPUTER_LITERACY_LESSONS } = await import('../datasources/computerLiteracy');
+        for (const lesson of Object.values(COMPUTER_LITERACY_LESSONS)) {
+          const question = findQuestionInLesson(lesson, request.questionId);
+          if (question) { matchedQuestion = question; break; }
         }
-        const question = lesson.steps.find((step) => step.interactiveQuestion?.id === request.questionId)?.interactiveQuestion;
-        if (question) { matchedQuestion = question; break; }
       }
-    }
-    if (!matchedQuestion && request.courseId === 'course_turkish_01') {
-      const { loadTurkishQuestionById } = await import('../datasources/turkishLazy');
-      matchedQuestion = await loadTurkishQuestionById(request.questionId);
-    }
-    if (!matchedQuestion) {
-      matchedQuestion = CURATED_VARIANT_BANK_QUESTIONS.find((q) => q.id === request.questionId);
+      if (!matchedQuestion && request.courseId === 'course_physics_01') {
+        const { PHYSICS_LESSONS } = await import('../datasources/physics');
+        for (const lesson of Object.values(PHYSICS_LESSONS)) {
+          const question = findQuestionInLesson(lesson, request.questionId);
+          if (question) { matchedQuestion = question; break; }
+        }
+      }
+      if (!matchedQuestion && request.courseId === 'course_turkish_01') {
+        const { loadTurkishQuestionById } = await import('../datasources/turkishLazy');
+        matchedQuestion = await loadTurkishQuestionById(request.questionId);
+      }
+      if (!matchedQuestion) {
+        const { CURATED_VARIANT_BANK_QUESTIONS } = await import('@/domain/variants/curatedBank');
+        matchedQuestion = CURATED_VARIANT_BANK_QUESTIONS.find((q) => q.id === request.questionId);
+      }
     }
     const resolvedType = matchedQuestion?.questionType ?? request.questionType ?? 'multiple_choice';
     const lang = request.language ?? 'uz';
@@ -935,20 +951,25 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
   }
 
   private async loadDemoCourseLessons(courseId: string, preferredLessonId?: string): Promise<Lesson[]> {
-    if (courseId === 'course_physics_01') {
-      const { PHYSICS_LESSONS } = await import('../datasources/physics');
-      return Object.values(PHYSICS_LESSONS);
+    if (import.meta.env.MODE !== 'production') {
+      if (courseId === 'course_physics_01') {
+        const { PHYSICS_LESSONS } = await import('../datasources/physics');
+        return Object.values(PHYSICS_LESSONS);
+      }
+      if (courseId === 'course_computer_literacy_01') {
+        const { COMPUTER_LITERACY_LESSONS } = await import('../datasources/computerLiteracy');
+        return Object.values(COMPUTER_LITERACY_LESSONS);
+      }
+      if (courseId === 'course_turkish_01') {
+        const { loadTurkishLessonById } = await import('../datasources/turkishLazy');
+        const loaded = preferredLessonId ? await loadTurkishLessonById(preferredLessonId) : null;
+        return loaded ? [loaded] : [];
+      }
+      const { SEED_LESSONS } = await import('@/data/datasources/lessons');
+      return Object.values(SEED_LESSONS).filter((l) => l.courseId === courseId);
     }
-    if (courseId === 'course_computer_literacy_01') {
-      const { COMPUTER_LITERACY_LESSONS } = await import('../datasources/computerLiteracy');
-      return Object.values(COMPUTER_LITERACY_LESSONS);
-    }
-    if (courseId === 'course_turkish_01') {
-      const { loadTurkishLessonById } = await import('../datasources/turkishLazy');
-      const loaded = preferredLessonId ? await loadTurkishLessonById(preferredLessonId) : null;
-      return loaded ? [loaded] : [];
-    }
-    return Object.values(SEED_LESSONS).filter((l) => l.courseId === courseId);
+    const starter = await loadDemoStarterLessonByCourse(courseId);
+    return starter ? [starter] : [];
   }
 
   private async resolveDemoLessonAndPool(
@@ -961,22 +982,28 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     resolvedCourseId?: string;
     resolvedSkillId?: string;
   }> {
-    let lesson: Lesson | null = SEED_LESSONS[lessonId] ?? null;
-    if (!lesson && lessonId.startsWith('lesson_phys_')) {
-      const { PHYSICS_LESSONS } = await import('../datasources/physics');
-      lesson = PHYSICS_LESSONS[lessonId] ?? null;
-    }
-    if (!lesson && lessonId.startsWith('lesson_computer_')) {
-      const { COMPUTER_LITERACY_LESSONS } = await import('../datasources/computerLiteracy');
-      lesson = COMPUTER_LITERACY_LESSONS[lessonId] ?? null;
-    }
-    if (!lesson && lessonId.startsWith('lesson_math_')) {
-      const { loadMathLessonById } = await import('../datasources/mathLazy');
-      lesson = (await loadMathLessonById(lessonId)) ?? null;
-    }
-    if (!lesson && lessonId.startsWith('lesson_tr_')) {
-      const { loadTurkishLessonById } = await import('../datasources/turkishLazy');
-      lesson = (await loadTurkishLessonById(lessonId)) ?? null;
+    let lesson: Lesson | null = null;
+    if (import.meta.env.MODE !== 'production') {
+      const { SEED_LESSONS } = await import('@/data/datasources/lessons');
+      lesson = SEED_LESSONS[lessonId] ?? null;
+      if (!lesson && lessonId.startsWith('lesson_phys_')) {
+        const { PHYSICS_LESSONS } = await import('../datasources/physics');
+        lesson = PHYSICS_LESSONS[lessonId] ?? null;
+      }
+      if (!lesson && lessonId.startsWith('lesson_computer_')) {
+        const { COMPUTER_LITERACY_LESSONS } = await import('../datasources/computerLiteracy');
+        lesson = COMPUTER_LITERACY_LESSONS[lessonId] ?? null;
+      }
+      if (!lesson && lessonId.startsWith('lesson_math_')) {
+        const { loadMathLessonById } = await import('../datasources/mathLazy');
+        lesson = (await loadMathLessonById(lessonId)) ?? null;
+      }
+      if (!lesson && lessonId.startsWith('lesson_tr_')) {
+        const { loadTurkishLessonById } = await import('../datasources/turkishLazy');
+        lesson = (await loadTurkishLessonById(lessonId)) ?? null;
+      }
+    } else {
+      lesson = await loadDemoStarterLessonById(lessonId);
     }
 
     if (lesson) {
@@ -1030,8 +1057,12 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       if (courseId) {
         const courseLessons = await this.loadDemoCourseLessons(courseId, targetLessonId);
         let backingLesson: Lesson | null = targetLessonId
-          ? (courseLessons.find((l) => l.id === targetLessonId) ?? SEED_LESSONS[targetLessonId] ?? null)
+          ? (courseLessons.find((l) => l.id === targetLessonId) ?? null)
           : null;
+        if (!backingLesson && targetLessonId && import.meta.env.MODE !== 'production') {
+          const { SEED_LESSONS } = await import('@/data/datasources/lessons');
+          backingLesson = SEED_LESSONS[targetLessonId] ?? null;
+        }
         if (!backingLesson && skillId) {
           backingLesson = courseLessons.find((l) => l.skillId === skillId) ?? null;
         }
@@ -1143,7 +1174,8 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
           break;
         }
       }
-      if (!base) {
+      if (!base && import.meta.env.MODE !== 'production') {
+        const { CURATED_VARIANT_BANK_QUESTIONS } = await import('@/domain/variants/curatedBank');
         base = CURATED_VARIANT_BANK_QUESTIONS.find(
           (q) => q.id === rootId && q.courseId === effectiveCourseId,
         );
@@ -1179,13 +1211,16 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
         });
       }
     }
-    for (const bankQ of CURATED_VARIANT_BANK_QUESTIONS) {
-      if (bankQ.courseId === effectiveCourseId) {
-        catalog.push({
-          question: bankQ,
-          gradedSkillId: bankQ.skillId,
-          source: 'question_bank',
-        });
+    if (import.meta.env.MODE !== 'production') {
+      const { CURATED_VARIANT_BANK_QUESTIONS } = await import('@/domain/variants/curatedBank');
+      for (const bankQ of CURATED_VARIANT_BANK_QUESTIONS) {
+        if (bankQ.courseId === effectiveCourseId) {
+          catalog.push({
+            question: bankQ,
+            gradedSkillId: bankQ.skillId,
+            source: 'question_bank',
+          });
+        }
       }
     }
 

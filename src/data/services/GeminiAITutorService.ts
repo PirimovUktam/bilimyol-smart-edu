@@ -14,7 +14,6 @@ import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { LocalizedError } from '@/core/locales/LocalizedError';
 import { normalizeUzbekData, updatedCourseText, updatedUzbekSpelling } from '@/core/locales/uzbekAlphabet';
 import type { MessageKey } from '@/core/locales/messages';
-import { publishQuestionWithRegisteredKey } from '@/core/runtime/questionAnswerKeys';
 import { supabase, isSupabaseConfigured } from '../../core/config/supabase';
 
 /**
@@ -89,7 +88,8 @@ export class GeminiAITutorService implements IAITutorService {
 
   async generateQuestion(request: GenerateQuestionRequest): Promise<GeneratedQuestionResponse> {
     if (isDemoRuntimeActive() || !isSupabaseConfigured) {
-      return this.getFallbackQuestion(request, request.difficulty);
+      const { demoAITutorService } = await import('./DemoAITutorService');
+      return demoAITutorService.getFallbackQuestion(request, request.difficulty);
     }
 
     try {
@@ -124,7 +124,8 @@ export class GeminiAITutorService implements IAITutorService {
 
   async generateReinforcement(request: GenerateReinforcementRequest): Promise<GeneratedQuestionResponse> {
     if (isDemoRuntimeActive() || !isSupabaseConfigured) {
-      return this.getFallbackQuestion(request, 'easy');
+      const { demoAITutorService } = await import('./DemoAITutorService');
+      return demoAITutorService.getFallbackQuestion(request, 'easy');
     }
 
     try {
@@ -265,68 +266,6 @@ export class GeminiAITutorService implements IAITutorService {
     } catch (err) {
       if (err instanceof GeminiAIServiceError) throw err;
       throw new GeminiAIServiceError(describeEdgeError(extractStatus(err)));
-    }
-  }
-
-  private getFallbackQuestion(
-    request: { courseId: string; skillId: string },
-    difficulty: 'easy' | 'medium' | 'hard'
-  ): GeneratedQuestionResponse {
-    const base = {
-      id: `q_fallback_${request.skillId}_${difficulty}`,
-      courseId: request.courseId,
-      skillId: request.skillId,
-      difficulty,
-      isAiGenerated: false,
-      isDeterministicFallback: true,
-    } as const;
-
-    // Subject-scoped deterministic fallbacks — a math question must never be
-    // served for English / IT / logic courses (and vice versa). The answer key
-    // is registered server-side (demo) and stripped from the client payload.
-    switch (request.courseId) {
-      case 'course_eng_01':
-        return publishQuestionWithRegisteredKey({
-          ...base,
-          text: 'Mustahkamlaş: “Şe is reading a book” gapida fe’l qaysi zamonida işlatilgan?',
-          options: ['Present Continuous', 'Past Simple', 'Future Simple', 'Present Perfect'],
-          correctIndex: 0,
-          explanation: '“is reading” — hozirgi davomiy zamon (Present Continuous).',
-        });
-      case 'course_logic':
-        return publishQuestionWithRegisteredKey({
-          ...base,
-          text: 'Mustahkamlaş: 2, 4, 8, 16, ... ketma-ketligidagi keyingi son qaysi?',
-          options: ['24', '30', '32', '34'],
-          correctIndex: 2,
-          explanation: 'Har bir had 2 baravar oşadi: 16 × 2 = 32.',
-        });
-      case 'course_physics_01':
-        return publishQuestionWithRegisteredKey({
-          ...base,
-          text: 'Mustahkamlaş: Massasi m = 5 kg bölgan jismga F = 15 N natijaviy kuç ta’sir etganda u qanday tezlaniş oladi?',
-          formulaLatex: 'a = \\frac{F}{m}',
-          options: ['3 m/s²', '75 m/s²', '0,33 m/s²', '10 m/s²'],
-          correctIndex: 0,
-          explanation: 'Nyutonning II qonuniga köra a = F / m = 15 N / 5 kg = 3 m/s².',
-        });
-      case 'course_math_01':
-        return publishQuestionWithRegisteredKey({
-          ...base,
-          text: 'Mustahkamlaş: f(x) = 3x + 2 funksiya berilgan. Agar x = 2 bölsa, f(2) neçaga teng?',
-          formulaLatex: 'f(2) = 3(2) + 2',
-          options: ['8', '6', '7', '5'],
-          correctIndex: 0,
-          explanation: 'f(2) = 3×2 + 2 = 6 + 2 = 8.',
-        });
-      default:
-        return publishQuestionWithRegisteredKey({
-          ...base,
-          text: 'Mustahkamlaş: uşbu mavzuni qayta körib çiqiş va misollar yeçiş tavsiya etiladi.',
-          options: ['Tuşundim', 'Qayta köriş kerak', 'Savollarim bor', 'Yana maşq qilaman'],
-          correctIndex: 0,
-          explanation: 'Mavzuni mustahkamlaş uçun qöşimça misollar yeçib köring.',
-        });
     }
   }
 }

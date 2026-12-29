@@ -1,7 +1,6 @@
-import logic from '../../../content/logic/published.json';
+import englishRoadmapIndex from '../../../content/english/roadmap-index.json';
+import logicRoadmapIndex from '../../../content/logic/roadmap-index.json';
 import { Course } from '@/domain/entities/Course';
-import { ENGLISH_A1_CURRICULUM_META } from './english/a1';
-import { ENGLISH_ALL_LESSONS_ORDER } from './english';
 import { COMPUTER_LITERACY_COURSE, COMPUTER_LITERACY_SKILLS } from './computerLiteracyCatalog';
 import { PHYSICS_COURSE } from './physicsCatalog';
 import { TURKISH_COURSE } from './turkishCatalog';
@@ -30,10 +29,10 @@ export const SEED_COURSES: Course[] = [
     iconName: 'Headphones',
     primaryColor: '#14B8A6',
     secondaryColor: '#0D9488',
-    skills: ENGLISH_A1_CURRICULUM_META.skills,
-    lessons: ENGLISH_ALL_LESSONS_ORDER,
-    starterLessonId: ENGLISH_A1_CURRICULUM_META.starterLessonId,
-    foundationLessonIds: ENGLISH_A1_CURRICULUM_META.foundationLessonIds,
+    skills: englishRoadmapIndex.skills,
+    lessons: englishRoadmapIndex.lessonsOrder,
+    starterLessonId: englishRoadmapIndex.starterLessonId,
+    foundationLessonIds: englishRoadmapIndex.foundationLessonIds,
     totalStudentsEstimate: 1890,
   },
   {
@@ -52,7 +51,7 @@ export const SEED_COURSES: Course[] = [
     primaryColor: '#10B981',
     secondaryColor: '#059669',
     skills: ['skill_logic_puzzles', 'skill_logic_patterns'],
-    lessons: logic.lessons.map((lesson) => lesson.id),
+    lessons: logicRoadmapIndex.lessonIds,
     starterLessonId: 'lesson_logic_starter',
     foundationLessonIds: ['lesson_logic_starter', 'lesson_logic_foundation_02'],
     totalStudentsEstimate: 850,

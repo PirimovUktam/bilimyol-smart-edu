@@ -54,7 +54,7 @@ export class DemoAITutorService implements IAITutorService {
     }
 
     if (request.courseId === 'course_eng_01') {
-      return buildEnglishMistakeExplanation(request);
+      return await buildEnglishMistakeExplanation(request);
     }
 
     if (request.courseId === 'course_turkish_01') {
@@ -524,7 +524,7 @@ export class DemoAITutorService implements IAITutorService {
     }
 
     if (request.courseId === 'course_eng_01') {
-      const reply = buildEnglishTutorReply(request);
+      const reply = await buildEnglishTutorReply(request);
       return {
         ...reply,
         answer: `${demoPrefix}\n${reply.answer}\n\n${signInFooter}`,
@@ -623,6 +623,65 @@ export class DemoAITutorService implements IAITutorService {
       isAiGenerated: false,
       isDeterministicFallback: true,
     };
+  }
+
+  getFallbackQuestion(
+    request: { courseId: string; skillId: string },
+    difficulty: 'easy' | 'medium' | 'hard',
+  ): GeneratedQuestionResponse {
+    const base = {
+      id: `q_fallback_${request.skillId}_${difficulty}`,
+      courseId: request.courseId,
+      skillId: request.skillId,
+      difficulty,
+      isAiGenerated: false,
+      isDeterministicFallback: true,
+    } as const;
+
+    switch (request.courseId) {
+      case 'course_eng_01':
+        return publishQuestionWithRegisteredKey({
+          ...base,
+          text: 'Mustahkamlaş: “Şe is reading a book” gapida fe’l qaysi zamonida işlatilgan?',
+          options: ['Present Continuous', 'Past Simple', 'Future Simple', 'Present Perfect'],
+          correctIndex: 0,
+          explanation: '“is reading” — hozirgi davomiy zamon (Present Continuous).',
+        });
+      case 'course_logic':
+        return publishQuestionWithRegisteredKey({
+          ...base,
+          text: 'Mustahkamlaş: 2, 4, 8, 16, ... ketma-ketligidagi keyingi son qaysi?',
+          options: ['24', '30', '32', '34'],
+          correctIndex: 2,
+          explanation: 'Har bir had 2 baravar oşadi: 16 × 2 = 32.',
+        });
+      case 'course_physics_01':
+        return publishQuestionWithRegisteredKey({
+          ...base,
+          text: 'Mustahkamlaş: Massasi m = 5 kg bölgan jismga F = 15 N natijaviy kuç ta’sir etganda u qanday tezlaniş oladi?',
+          formulaLatex: 'a = \\frac{F}{m}',
+          options: ['3 m/s²', '75 m/s²', '0,33 m/s²', '10 m/s²'],
+          correctIndex: 0,
+          explanation: 'Nyutonning II qonuniga köra a = F / m = 15 N / 5 kg = 3 m/s².',
+        });
+      case 'course_math_01':
+        return publishQuestionWithRegisteredKey({
+          ...base,
+          text: 'Mustahkamlaş: f(x) = 3x + 2 funksiya berilgan. Agar x = 2 bölsa, f(2) neçaga teng?',
+          formulaLatex: 'f(2) = 3(2) + 2',
+          options: ['8', '6', '7', '5'],
+          correctIndex: 0,
+          explanation: 'f(2) = 3×2 + 2 = 6 + 2 = 8.',
+        });
+      default:
+        return publishQuestionWithRegisteredKey({
+          ...base,
+          text: 'Mustahkamlaş: uşbu mavzuni qayta körib çiqiş va misollar yeçiş tavsiya etiladi.',
+          options: ['Tuşundim', 'Qayta köriş kerak', 'Savollarim bor', 'Yana maşq qilaman'],
+          correctIndex: 0,
+          explanation: 'Mavzuni mustahkamlaş uçun qöşimça misollar yeçib köring.',
+        });
+    }
   }
 }
 

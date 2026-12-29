@@ -1,8 +1,9 @@
+import { DEMO_STARTER_LESSON_BY_COURSE } from '@/data/datasources/demoStarterLessons';
+
 const DEMO_LESSONS_BY_COURSE_KEY = 'bilimyol_demo_started_lessons_by_course';
 let inMemoryDemoLessonsByCourse: Record<string, string> = {};
 
 function inferCourseBucket(lessonId: string, courseId?: string | null): string {
-  if (courseId && courseId.trim()) return courseId.trim();
   const id = lessonId.toLowerCase();
   if (id.startsWith('lesson_phys_')) return 'course_physics_01';
   if (id.startsWith('lesson_logic_')) return 'course_logic';
@@ -10,6 +11,7 @@ function inferCourseBucket(lessonId: string, courseId?: string | null): string {
   if (id.startsWith('lesson_eng_')) return 'course_eng_01';
   if (id.startsWith('lesson_tr_')) return 'course_turkish_01';
   if (id.startsWith('lesson_math_')) return 'course_math_01';
+  if (courseId && courseId.trim()) return courseId.trim();
   return 'default';
 }
 
@@ -33,6 +35,12 @@ function readStartedLessonsMap(): Record<string, string> {
 
 export function canStartDemoLesson(lessonId: string, courseId?: string | null): boolean {
   const bucket = inferCourseBucket(lessonId, courseId);
+  if (import.meta.env.MODE === 'production') {
+    const starterForCourse = DEMO_STARTER_LESSON_BY_COURSE[bucket];
+    if (starterForCourse && lessonId !== starterForCourse) {
+      return false;
+    }
+  }
   const startedMap = readStartedLessonsMap();
   const startedForCourse = startedMap[bucket];
   return startedForCourse === undefined || startedForCourse === lessonId;

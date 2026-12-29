@@ -162,7 +162,8 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
         (lessonState.lesson?.courseId == effectiveCourseId
             ? lessonState.lesson
             : null) ??
-        (activeNode?.targetLessonId != null
+        (SupabaseConfig.kIncludeInMemoryBanks &&
+                activeNode?.targetLessonId != null
             ? seedLessons[activeNode!.targetLessonId!]
             : null);
     final resolvedQuestion =
@@ -201,7 +202,17 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
           continue;
         }
         if (!attempt.isCorrect) {
-          final skillName = findSkillById(attempt.skillId)?.name;
+          final activeSkills = ref
+              .read(courseStateNotifierProvider)
+              .activeSkills;
+          final skillName =
+              activeSkills
+                  .where((skill) => skill.id == attempt.skillId)
+                  .firstOrNull
+                  ?.name ??
+              (SupabaseConfig.kIncludeInMemoryBanks
+                  ? findSkillById(attempt.skillId)?.name
+                  : null);
           if (skillName != null && skillName.trim().isNotEmpty) {
             mistakeLabels.add(skillName);
           }

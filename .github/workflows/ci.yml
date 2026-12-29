@@ -93,12 +93,24 @@ jobs:
         run: flutter analyze
       - name: Tests
         run: flutter test
-      - name: Build release APK
-        run: flutter build apk --release
-      - name: Upload release APK artifact
+      - name: Build release APKs (split-per-abi)
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          EXTRA_DEFINES=()
+          if [ -n "${SUPABASE_URL:-}" ] && [ -n "${SUPABASE_ANON_KEY:-}" ]; then
+            EXTRA_DEFINES+=(
+              "--dart-define=SUPABASE_URL=${SUPABASE_URL}"
+              "--dart-define=SUPABASE_ANON_KEY=${SUPABASE_ANON_KEY}"
+            )
+          fi
+          flutter build apk --release --split-per-abi --split-debug-info=build/app/outputs/symbols "${EXTRA_DEFINES[@]}"
+          ls -lh build/app/outputs/flutter-apk/app-*-release.apk
+      - name: Upload release APK artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: bilimyol-mobile-release-apk
-          path: mobile/build/app/outputs/flutter-apk/app-release.apk
+          name: bilimyol-mobile-release-apks
+          path: mobile/build/app/outputs/flutter-apk/app-*-release.apk
           if-no-files-found: error
           retention-days: 30

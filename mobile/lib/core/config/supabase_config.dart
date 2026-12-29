@@ -7,6 +7,17 @@ class SupabaseConfig {
   static const String supabaseAnonKey = String.fromEnvironment(
     'SUPABASE_ANON_KEY',
   );
+
+  /// Compile-time check so Dart AOT tree-shaking eliminates full in-memory
+  /// answer banks (`.g.dart`, offline seed lessons/questions) from production
+  /// remote release builds (`--dart-define=SUPABASE_URL=...`), while keeping
+  /// local dev/test builds (`flutter test`, offline demo) 100% functional.
+  static const bool kCompileTimeRemoteConfigured =
+      supabaseUrl != '' && supabaseAnonKey != '';
+  static const bool kIncludeInMemoryBanks = bool.fromEnvironment(
+    'INCLUDE_IN_MEMORY_BANKS',
+    defaultValue: !kCompileTimeRemoteConfigured,
+  );
   static const passwordRecoveryUrl =
       'uz.bilimyol.mobile://auth/reset-password';
   static const oauthCallbackUrl = 'uz.bilimyol.mobile://auth/callback';

@@ -95,8 +95,8 @@ function resolveEnglishPlacementQuestion(
 
 async function hydrateServerPlacementQuestion(question: Question | null): Promise<Question | null> {
   if (!question) return null;
-  const { PLACEMENT_QUESTIONS } = await import('@/data/datasources/questions');
-  const bank = PLACEMENT_QUESTIONS[question.courseId] ?? [];
+  const { loadPlacementMetadataByCourse } = await import('@/data/datasources/placementMetadata');
+  const bank = (await loadPlacementMetadataByCourse())[question.courseId] ?? [];
   const match = bank.find((item) => item.id === question.id);
   const difficulty = resolvePlacementDifficulty(question.difficulty, match?.difficulty) ?? undefined;
   if (!match) return { ...question, difficulty };
@@ -138,10 +138,24 @@ async function sessionState(session: PlacementSession, isCurrent: () => boolean)
   if (result && isCurrent()) await useLearnerStore.getState().loadProfile().catch(() => undefined);
   let learner = useLearnerStore.getState().profile;
   if (result && result.courseId === 'course_eng_01' && isCurrent()) {
-    const { PLACEMENT_QUESTIONS } = await import('@/data/datasources/questions');
+    const { loadPlacementMetadataByCourse } = await import('@/data/datasources/placementMetadata');
+    const engBank = (await loadPlacementMetadataByCourse())['course_eng_01'] ?? [];
     if (!isCurrent()) return {};
-    const engBank = PLACEMENT_QUESTIONS['course_eng_01'] ?? [];
-    const localById = new Map(engBank.map((question) => [question.id, question]));
+    const localById = new Map(
+      engBank.map((meta) => [
+        meta.id,
+        {
+          id: meta.id,
+          courseId: meta.courseId,
+          skillId: meta.skillId,
+          ...(meta.cefrLevel ? { cefrLevel: meta.cefrLevel } : {}),
+          ...(meta.difficulty ? { difficulty: meta.difficulty } : {}),
+          text: '',
+          options: [],
+          explanation: '',
+        } as Question,
+      ]),
+    );
     const reviewById = new Map((result.review ?? []).map((item) => [item.questionId, item]));
     const effectiveBank: Question[] = [];
     const seenQuestionIds = new Set<string>();
@@ -202,9 +216,10 @@ async function sessionState(session: PlacementSession, isCurrent: () => boolean)
     let placementCefr: AssessmentResult['placementCefr'];
     let recommendedNodeId: string | undefined;
     if (result.courseId === 'course_turkish_01') {
-      const { PLACEMENT_QUESTIONS } = await import('@/data/datasources/questions');
+      const { loadPlacementMetadataByCourse } = await import('@/data/datasources/placementMetadata');
+      const trBank = (await loadPlacementMetadataByCourse()).course_turkish_01 ?? [];
       if (!isCurrent()) return {};
-      const localById = new Map((PLACEMENT_QUESTIONS.course_turkish_01 ?? []).map((question) => [question.id, question]));
+      const localById = new Map(trBank.map((meta) => [meta.id, meta]));
       const cefrQuestions = (result.review ?? []).flatMap((answer) => {
         const review = answer as typeof answer & { skillId?: string; cefrLevel?: Question['cefrLevel']; difficulty?: Question['difficulty'] };
         const cefrLevel = review.cefrLevel ?? localById.get(answer.questionId)?.cefrLevel;
