@@ -1,8 +1,10 @@
 # BilimYo‘l Turkish (`course_turkish_01`) — Final Quality Hardening Report
 
-**Date:** 2026-12-19  
-**Branch:** `feat/turkish-quality-hardening` (based on `origin/main` `ffe63a9`, hardening Turkish v1 `e325f58`)  
+**Date:** 2026-12-19 *(Updated 2026-12-29 after CEFR expansion & native Flutter STT integration)*  
+**Branch:** `feat/turkish-quality-hardening` (based on `origin/main` `ffe63a9`, hardening Turkish v1 `e325f58`; subsequently expanded on `main` to 27 modules / 189 lessons and native Flutter STT)  
 **Scope:** Hardening, auditing, and correcting the shipped Turkish education system across Web (React/TypeScript), Flutter Mobile (Dart), Supabase (Staging + Production), content pipelines, and documentation — without rewriting working features or touching non-Turkish courses.
+
+> **Current Shipped Snapshot (as of 2026-12-29):** The v1 quality hardening baseline documented below (43 lessons, no native Flutter STT) has since been expanded in production to **27 modules, 189 lessons** (180 teaching lessons + 9 CEFR level/TYS assessments), **1,296 flashcards**, and **36 placement items** (`content/turkish/published.json`), and Flutter Mobile now integrates **native on-device-preferred STT** via `speech_to_text: ^7.5.0` (`mobile/lib/core/speech/turkish_speech_engine.dart`). Independent human native-linguist review remains `pending`.
 
 ---
 
@@ -35,7 +37,7 @@
 
 Full 10-dimension audit artifacts: [`docs/turkish/CEFR_COVERAGE_AUDIT.md`](CEFR_COVERAGE_AUDIT.md) and [`content/turkish/cefr-coverage.json`](../../content/turkish/cefr-coverage.json).
 
-- **Honesty Verdict:** The current **43 lessons** (36 teaching + 6 exit checkpoints + 1 full 180-min TYS Mock; 737 estimated minutes / 12.28 hours; 144 flashcards / 139 unique headwords; 55 rendered listening clips = 36.62 min; 271 total MP3 files) are a **high-craft Uzbek-contrastive micro-curriculum spine**, **NOT** a complete standalone zero-to-C2 programme (~19% weighted A1–C2 coverage vs ~1,000–1,200+ guided hours and ~10,000+ active words).
+- **Honesty Verdict (v1 baseline → current expanded spine):** The initial v1 baseline audited on 2026-12-19 had **43 lessons** (36 teaching + 6 exit checkpoints + 1 full 180-min TYS Mock; 144 flashcards; ~19% weighted A1–C2 coverage). Subsequent CEFR expansion on `main` grew `content/turkish/published.json` to **27 modules, 189 lessons** (180 teaching + 9 level/TYS assessments), **1,296 flashcards**, and **36 placement items**, covering the P0–P2 expansion modules (`tr_a1_b/c`, `tr_a2_b/c`, `tr_b1_b/c/d`, `tr_b2_b/c/d`, `tr_c1_b/c/d/e`, `tr_c2_b/c/d/e`, `tr_tys_b/c`). It remains an Uzbek-contrastive structured curriculum spine rather than a 1,000+ guided-hour live-instructor programme, and independent human native-linguist sign-off is still `pending`.
 - **Per-Level Honest Coverage Estimates & Major Missing Topics:**
   - **A1 (`tr_a1`, 7 lessons) — 28%:** Missing full 6-person nominal `ek-fiil` & `değil`, demonstratives (`bu/şu/o`), full WH-questions, imperative (`emir kipi`), basic possessives/`-a`/`-dan`/`ile`, `-mak istemek`, ordinal/distributive numbers (`on beşer`), months/weather/clothing/health vocabulary, and free A1 writing (0 free writing prompts).
   - **A2 (`tr_a2`, 7 lessons) — 26%:** Missing **`-(y)abil-` / `-(y)ama-` ability/possibility** (not systematically taught anywhere in A1–C2), nominal past copula (`idi/imiş`), temporal connectors (`-madan önce`, `-dıktan sonra`), `-ki`, `kendi`, `ünlü düşmesi` (`şehir→şehri`), health/invitations/`geçmiş olsun`, and free A2 writing (0 free writing prompts).
@@ -75,7 +77,7 @@ Full specification: [`docs/turkish/SPEAKING_PRIVACY.md`](SPEAKING_PRIVACY.md).
 | **Web — Chromium 139+ (pack available/installable)** | Yes (`SpeechRecognition.available({ langs: ['tr-TR'], processLocally: true })` + `.install()`, forces `processLocally = true`) | Not used when on-device succeeds | Not needed for local-only path (`Qurilmada aniqlanadi` badge) | **None** — audio never leaves device; zero BilimYo‘l recording/storage | Transcript **keyword-overlap text check only** (NOT acoustic pronunciation/fluency scoring) |
 | **Web — Chrome <139 / Edge / Safari (remote-only SpeechRecognition)** | Unavailable | Browser vendor STT (`tr-TR`) | **Mandatory inline consent panel** before first `start()`; stored in `sessionStorage` (`bilimyol_tr_remote_speech_consent = 'granted'`) only for active tab session | **None** on BilimYo‘l servers (discloses vendor cloud routing before calling `start()`) | Transcript **keyword-overlap text check only** (NOT acoustic pronunciation/fluency scoring) |
 | **Web — Firefox / unsupported WebViews** | Unavailable | Unavailable | N/A | **None** | Shadowing audio (1.0× / 0.75×) + typed Turkish keyword-overlap check |
-| **Flutter Mobile (Android / iOS)** | **No native STT integrated** (`just_audio` only in `pubspec.yaml`) | **None** | N/A — explicit disclosure banner (`flutter_speaking_no_stt_notice`) | **None** — microphone is never accessed | Shadowing audio (1.0× / 0.75×) + typed Turkish keyword-overlap check |
+| **Flutter Mobile (Android / iOS)** | **Native STT integrated** via `speech_to_text: ^7.5.0` (`SpeechToTextTurkishEngine` in `mobile/lib/core/speech/turkish_speech_engine.dart`, prefers `onDevice: true` with `tr_TR` locale) | Platform fallback only when on-device pack is unavailable | Explicit user interaction + OS microphone permission; graceful fallback on unsupported devices/tests | **None** — audio is never recorded, uploaded, or stored on BilimYo‘l servers | Live transcript keyword-overlap check + shadowing audio (1.0× / 0.75×) + typed Turkish fallback |
 
 ---
 
@@ -136,8 +138,7 @@ Six new additive migrations were authored (existing `20261219120000`..`120300` m
 
 ## 7. Remaining Work & Next Phases
 
-1. **Human Native-Expert Review (Required for `humanReviewStatus: "approved"`):** All **43/43 lessons** remain `pending` until a native Turkish C1/C2 educator completes [`docs/turkish/EXPERT_REVIEW_CHECKLIST.md`](EXPERT_REVIEW_CHECKLIST.md) and signs off [`content/turkish/review/expert-review-sheet.csv`](../../content/turkish/review/expert-review-sheet.csv).
-2. **Phase 0 Polish:** Add machine-enforced `minWords` to the 6 teaching `writing_prompt` tasks (`b1_06`, `b2_05`, `b2_06`, `c1_05`, `c2_03`, `tys_02`), add model sample essays to the 2 TYS Mock writing tasks, and deduplicate the 4 repeated flashcard headwords (`dilekçe`, `uyarmak`, `öte yandan`, `nitekim`).
-3. **Additional TYS Mock Forms:** Author Mock #2 (`tr_tys_b`) and Mock #3 (`tr_tys_c`), add a Task 1 chart/graph writing variant, and diversify audio beyond 2 studio neural voices.
-4. **CEFR +20 Module / +146 Lesson Expansion Roadmap:** Follow the non-breaking roadmap in [`docs/turkish/CEFR_COVERAGE_AUDIT.md`](CEFR_COVERAGE_AUDIT.md) (starting with P0 modules `tr_a1_b`, `tr_a2_b`, `tr_b1_b`, `tr_b2_b`, `tr_c1_b`, `tr_tys_b` to close `-(y)abil-`, `idi/imiş`, free A1/A2 writing, longer B2–C1 texts, and productive exit checkpoints).
-5. **Empirical Placement & Scoring Calibration:** Run learner norming pilots for IRT/Rasch calibration on an expanded placement bank (including A2/B2 audio and C2 items + C2 output tier) and explore AI/human rubric grading for Writing/Speaking.
+1. **Human Native-Expert Review (Required for `humanReviewStatus: "approved"`):** All **189/189 lessons** remain `pending` until a native Turkish C1/C2 educator completes [`docs/turkish/EXPERT_REVIEW_CHECKLIST.md`](EXPERT_REVIEW_CHECKLIST.md) and signs off [`content/turkish/review/expert-review-sheet.csv`](../../content/turkish/review/expert-review-sheet.csv).
+2. **Phase 0 Polish:** Continue auditing `writing_prompt` `minWords` enforcement, model sample essays, and flashcard deduplication across the expanded 189-lesson bank.
+3. **Completed Since v1 Audit:** Additional TYS Mock Forms (`tr_tys_b`, `tr_tys_c`), the +20 module / +146 lesson CEFR expansion (43 → **189 lessons**, 144 → **1,296 flashcards**), and native Flutter STT (`speech_to_text: ^7.5.0`) have been implemented on `main`.
+4. **Empirical Placement & Scoring Calibration:** Run learner norming pilots for IRT/Rasch calibration on the expanded 36-item placement bank and explore AI/human rubric grading for Writing/Speaking.

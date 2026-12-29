@@ -24,7 +24,7 @@ Uşbu repozitoriy ikkita ilovani öz içiga oladi:
 - **Yölçi AI** — xatoni pedagogik tahlil qiladi va remediativ qadam beradi.
 - **Mustahkamlaş** — zaif mavzu uçun qisqa maşq, bal va XP yangilanadi.
 - **Gamifikatsiya** — XP, streak, kunlik maqsad, natijalar analitikasi.
-- **Tört fan** — Matematika, Ingliz tili, IT & Kodlaş, Mantiq (web va mobil).
+- **Olti fan** — Matematika, Ingliz tili, Kompyuter savodxonligi, Mantiq, Fizika, Turk tili (web va mobil).
 
 ---
 
@@ -38,10 +38,22 @@ npm run dev        # http://localhost:5173
 Sifat tekşiruvlari:
 
 ```bash
-npm run typecheck  # tsc --noEmit
-npm run lint       # oxlint
-npm test           # vitest (232 test)
+npm run typecheck  # tsc -b --pretty false
+npm run lint       # oxlint (0 warning)
+npm test           # vitest (841 test)
 npm run build      # production build
+npm run test:e2e   # Playwright E2E
+```
+
+Edge Function testlari (Deno):
+
+```bash
+deno test --allow-env --node-modules-dir=none --no-lock \
+  supabase/functions/delete-account \
+  supabase/functions/learning-notifications \
+  supabase/functions/send-sms-hook \
+  supabase/functions/yolchi-tutor/math-pilot_test.ts \
+  supabase/functions/yolchi-tutor/language-policy_test.ts  # 27 test
 ```
 
 Oflayn demo rejimi: Supabase sozlanmagan bölsa, ilova `Namuna hisobi bilan
@@ -57,9 +69,11 @@ Batafsil: [`mobile/README.md`](mobile/README.md).
 cd mobile
 flutter pub get
 flutter analyze    # 0 issue
-flutter test       # 69 test
-flutter build apk --release
-# build/app/outputs/flutter-apk/app-release.apk
+flutter test       # 719 test
+flutter build apk --release --split-per-abi
+# build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
+# build/app/outputs/flutter-apk/app-armeabi-v7a-release.apk
+# build/app/outputs/flutter-apk/app-x86_64-release.apk
 ```
 
 Mobil ilova Supabase kalitisiz ham **oflayn demo rejimida** işlaydi. Hakamlar

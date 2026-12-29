@@ -3,6 +3,7 @@ import React from 'react';
 
 interface BilimYolLogoProps {
   size?: 'sm' | 'md' | 'lg';
+  compact?: boolean;
   showSubtitle?: boolean;
   className?: string;
   variant?: 'light' | 'dark' | 'auto';
@@ -11,6 +12,7 @@ interface BilimYolLogoProps {
 
 export const BilimYolLogo: React.FC<BilimYolLogoProps> = ({
   size = 'md',
+  compact = false,
   showSubtitle = true,
   className = '',
   variant = 'auto',
@@ -45,20 +47,32 @@ export const BilimYolLogo: React.FC<BilimYolLogoProps> = ({
     : 'text-slate-900';
 
   return (
-    <div className={`flex items-center gap-3 select-none ${className}`}>
+    <div className={`flex min-w-0 items-center ${compact ? 'gap-2.5' : 'gap-3'} select-none ${className}`}>
       <img
         src="/images/bilimyol-app-icon-512.png"
         alt=""
-        className={`${iconSizes[size]} rounded-2xl shrink-0`}
+        className={`${compact ? 'w-9 h-9' : iconSizes[size]} rounded-2xl shrink-0`}
       />
 
-      <div className="flex flex-col">
-        <div className="flex items-center gap-1.5 leading-tight">
-          <span className={`font-black tracking-tight ${resolvedTextColor} ${titleSizes[size]}`}>
+      <div className="flex min-w-0 flex-col">
+        <div
+          className={
+            compact
+              ? 'flex flex-col items-start gap-0.5 leading-tight'
+              : 'flex items-center gap-1.5 leading-tight'
+          }
+        >
+          <span
+            className={`font-black tracking-tight ${resolvedTextColor} ${
+              compact ? 'text-lg leading-none' : titleSizes[size]
+            }`}
+          >
             Bilim<span className={isDark ? 'text-indigo-200' : 'text-brand-dark'}>Yöl</span>
           </span>
           <span
-            className={`px-1.5 py-0.5 text-[11px] font-bold tracking-normal normal-case rounded-md shadow-2xs ${
+            className={`whitespace-nowrap px-1.5 py-0.5 font-bold tracking-normal normal-case rounded-md shadow-2xs ${
+              compact ? 'text-[10px] leading-none' : 'text-[11px]'
+            } ${
               isDark
                 ? 'bg-white/10 text-indigo-100 border border-white/20'
                 : 'bg-brand/8 text-brand-dark border border-brand/20'

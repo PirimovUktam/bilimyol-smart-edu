@@ -241,7 +241,7 @@ export const en: Translated<typeof uz> = {
     groupAssignmentsOpen: "Open assignment",
   },
   dashboard: {
-    game: "Ziyo Flight",
+    game: "Light Flight",
     gameEyebrow: "BilimYöl mini-game",
     gameDescription: "Pilot your rocket and discover 3 science facts about stars, planets, and asteroids.",
     gameDiscoveries: "3 stops · 3 discoveries",
@@ -678,7 +678,7 @@ export const en: Translated<typeof uz> = {
     needed: "needed",
     noWeak: "No evaluated topics scored below 50%.",
     weakAfter: "Areas to review will appear after assessment.",
-    topicNumber: " · Topic",
+    topicNumber: "Topic {number}",
     currentTopic: "Current topic",
     unassessed: "Not assessed yet",
     related: "Prerequisites · ",

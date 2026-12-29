@@ -26,6 +26,7 @@ vi.mock('zustand', async (importOriginal) => {
 });
 
 import { loadEnglish, loadRussian, message, uz, type MessageKey } from '@/core/locales/messages';
+import { translate } from '@/core/locales/useTranslation';
 import { ru } from '@/core/locales/messages.ru';
 import { en } from '@/core/locales/messages.en';
 import { usePreferences } from '@/core/preferences/preferences';
@@ -63,6 +64,8 @@ import {
 import { PhysicsVirtualLab } from '@/features/lesson/PhysicsVirtualLab';
 import { PhysicsVisualDiagram } from '@/features/lesson/PhysicsVisualDiagram';
 import { computeTysResult } from '@/domain/assessment/tysScoring';
+import { ROLE_SCOPE_NOTES } from '@/features/admin-platform/pages/settings/permissionMatrix';
+import { WelcomeView } from '@/features/auth/WelcomeView';
 
 const root = resolve(__dirname, '../..');
 const readRepoFile = (rel: string) => readFileSync(resolve(root, rel), 'utf8');
@@ -593,6 +596,62 @@ describe('Wave 2 — Web i18n Completeness & Key Parity', () => {
       );
       expect(diagRu).toContain('ФИЗИЧЕСКАЯ ДИАГРАММА');
       expect(diagRu).not.toContain('FIZIK DIAGRAMMA');
+    });
+
+    it('localizes all math seed roadmap nodes (Algebra asoslari, etc.) in RU and EN without Uzbek leaks, unifies Light Flight, and fixes topicNumber & UX polish', async () => {
+      for (const node of SEED_ROADMAP_NODES.course_math_01) {
+        const titleRu = getLocalizedNodeTitle(node, 'ru');
+        const titleEn = getLocalizedNodeTitle(node, 'en');
+        const descRu = getLocalizedNodeDescription(node, 'ru');
+        const descEn = getLocalizedNodeDescription(node, 'en');
+
+        expect(titleRu).not.toBe(node.title);
+        expect(titleEn).not.toBe(node.title);
+        expect(descRu).not.toBe(node.description);
+        expect(descEn).not.toBe(node.description);
+        expect(UZBEK_ONLY_CHARS.test(titleRu)).toBe(false);
+        expect(UZBEK_ONLY_CHARS.test(titleEn)).toBe(false);
+        expect(UZBEK_ONLY_CHARS.test(descRu)).toBe(false);
+        expect(UZBEK_ONLY_CHARS.test(descEn)).toBe(false);
+
+        // Even if titleRu / descriptionRu are missing (e.g. legacy payload), skillId fallback prevents Uzbek leaks
+        const stripped = { ...node, titleRu: undefined, descriptionRu: undefined };
+        expect(getLocalizedNodeTitle(stripped, 'ru')).not.toBe(node.title);
+        expect(getLocalizedNodeTitle(stripped, 'en')).not.toBe(node.title);
+        expect(getLocalizedNodeDescription(stripped, 'ru')).not.toBe(node.description);
+        expect(getLocalizedNodeDescription(stripped, 'en')).not.toBe(node.description);
+      }
+
+      expect(getLocalizedNodeTitle(SEED_ROADMAP_NODES.course_math_01[0], 'en')).toBe('Algebra basics');
+      expect(getLocalizedNodeTitle(SEED_ROADMAP_NODES.course_math_01[0], 'ru')).toBe('Основы алгебры');
+      expect(getLocalizedNodeTitle({ title: 'Algebra asoslari' }, 'en')).toBe('Algebra basics');
+      expect(getLocalizedNodeTitle({ title: 'Algebra asoslari' }, 'ru')).toBe('Основы алгебры');
+
+      // Unified EN game name
+      expect(en.dashboard.game).toBe('Light Flight');
+      expect(en.dashboard.game).not.toBe('Ziyo Flight');
+
+      // Natural interpolated topicNumber across all 3 locales
+      await usePreferences.getState().setLanguage('uz', false);
+      expect(translate('path.topicNumber', { number: 2 })).toBe('2-mavzu');
+      await usePreferences.getState().setLanguage('ru', false);
+      expect(translate('path.topicNumber', { number: 2 })).toBe('Тема 2');
+      await usePreferences.getState().setLanguage('en', false);
+      expect(translate('path.topicNumber', { number: 2 })).toBe('Topic 2');
+
+      // permissionMatrix display typo fixed
+      expect(ROLE_SCOPE_NOTES.teacher).toContain('teacher_permissions');
+      expect(ROLE_SCOPE_NOTES.teacher).not.toContain('teaçer_permissions');
+
+      // WelcomeView has no bare unlabelled hardcoded stat
+      await usePreferences.getState().setLanguage('en', false);
+      const welcomeHtml = renderToStaticMarkup(
+        <AuthProvider>
+          <WelcomeView onRegister={() => {}} onLogin={() => {}} onGame={() => {}} />
+        </AuthProvider>,
+      );
+      expect(welcomeHtml).toContain('Light Flight');
+      expect(welcomeHtml).not.toContain('6 870 545');
     });
   });
 });

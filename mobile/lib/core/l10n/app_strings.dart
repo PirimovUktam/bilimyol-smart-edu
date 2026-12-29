@@ -1720,7 +1720,7 @@ class AppStrings {
     'Open the teacher and admin web console in your browser.',
   );
   String get ziyoParvoziTitle =>
-      _t('Ziyo parvozi', 'Полёт знаний', 'Flight of Knowledge');
+      _t('Ziyo parvozi', 'Полёт знаний', 'Light Flight');
   String get ziyoParvoziDesc => _t(
     'Tezkor bilimlar öyini bilan mavzularni mustahkamlang.',
     'Закрепляйте знания в динамичной образовательной игре.',

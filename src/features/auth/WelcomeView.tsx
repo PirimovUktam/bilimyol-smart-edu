@@ -1,6 +1,6 @@
 import { useTranslation } from '@/core/locales/useTranslation';
 import { ArrowRight, BarChart3, BookOpen, Check, Compass, Gamepad2, Layers, Sparkles, Target, Zap } from 'lucide-react';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { BilimYolLogo } from '@/presentation/components/BilimYolLogo';
 import { Button } from '@/presentation/components/Button';
 import { CreatorCredit } from '@/presentation/components/CreatorCredit';
@@ -67,9 +67,6 @@ export function WelcomeView({ onRegister, onLogin, onGame }: { onRegister: () =>
           <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slatefine">
             <Zap aria-hidden="true" className="size-3.5 text-brand" />
             {t('auth.alwaysTutor')}
-          </span>
-          <span className="font-mono text-xs tabular-nums text-slatefine">
-            6 870 545 · +9,3%
           </span>
         </div>
         <div className="pt-2">

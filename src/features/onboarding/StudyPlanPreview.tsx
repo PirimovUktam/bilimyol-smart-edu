@@ -34,7 +34,7 @@ export function StudyPlanPreview({ sessions, minutes, status, action, wide = fal
             <li key={item.id} className="grid grid-cols-[auto_minmax(0,1fr)] items-start gap-x-2 gap-y-1 text-sm leading-snug [&>button]:col-start-2 [&>button]:justify-self-start">
               <Icon aria-hidden="true" className={item.ready ? 'mt-0.5 size-3.5 shrink-0 text-brand-dark' : 'mt-0.5 size-3.5 shrink-0 text-slatefine'} />
               <span className="min-w-0 break-words">
-                {getLocalizedNodeTitle({ title: item.title, titleRu: item.titleRu, isReinforcement: item.kind === 'practice' && /^(?:Mustahkamla[şs]h?|Закрепление):/i.test(item.title) }, language)}
+                {getLocalizedNodeTitle({ title: item.title, titleRu: item.titleRu, skillId: item.skillId, isReinforcement: item.kind === 'practice' && /^(?:Mustahkamla[şs]h?|Закрепление):/i.test(item.title) }, language)}
                 <span className="sr-only">{` · ${t(item.ready ? `studyPlan.${item.kind}` : 'studyPlan.locked')}`}</span>
               </span>
               {action && index === 0 && itemIndex === 0 && (
