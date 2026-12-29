@@ -209,12 +209,22 @@ final notificationFeedServiceProvider = Provider<INotificationFeedService>(
 final accountDeletionServiceProvider = Provider<AccountDeletionService>(
   (ref) => const SupabaseAccountDeletionService(),
 );
-final signedInAccountProvider = Provider<({String id, String? email})?>((ref) {
-  if (demoSessionActive.value) return null;
-  final user = SupabaseConfig.client?.auth.currentUser;
-  if (user == null) return null;
-  return (id: user.id, email: user.email);
-});
+final signedInAccountProvider =
+    Provider.autoDispose<({String id, String? email})?>((ref) {
+      void onDemoChanged() => ref.invalidateSelf();
+      demoSessionActive.addListener(onDemoChanged);
+      final authSub = SupabaseConfig.client?.auth.onAuthStateChange.listen(
+        (_) => ref.invalidateSelf(),
+      );
+      ref.onDispose(() {
+        demoSessionActive.removeListener(onDemoChanged);
+        if (authSub != null) unawaited(authSub.cancel());
+      });
+      if (demoSessionActive.value) return null;
+      final user = SupabaseConfig.client?.auth.currentUser;
+      if (user == null) return null;
+      return (id: user.id, email: user.email);
+    });
 final externalLinksServiceProvider = Provider<ExternalLinksService>(
   (ref) => const ExternalLinksService(),
 );

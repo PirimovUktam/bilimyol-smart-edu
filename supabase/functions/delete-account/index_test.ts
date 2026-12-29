@@ -25,6 +25,15 @@ function makeClient(overrides: Partial<DeleteAccountAdminClient> = {}) {
           error: null,
         };
       }
+      if (token === "anon-provider-jwt") {
+        return {
+          user: {
+            id: "anon-2",
+            app_metadata: { provider: "anonymous" },
+          } as DeleteAccountUser,
+          error: null,
+        };
+      }
       return { user: null, error: new Error("invalid jwt") };
     },
     async getUserRole() {
@@ -98,7 +107,14 @@ Deno.test("rejects missing, invalid, and anonymous JWT callers with 401", async 
   const { client, deletedUserIds } = makeClient();
   const handler = createDeleteAccountHandler({ client, allowedOrigins });
 
-  for (const authHeader of [undefined, "Bearer bad-jwt", "Bearer anon-jwt"]) {
+  for (
+    const authHeader of [
+      undefined,
+      "Bearer bad-jwt",
+      "Bearer anon-jwt",
+      "Bearer anon-provider-jwt",
+    ]
+  ) {
     const res = await handler(
       new Request("https://example.supabase.co/functions/v1/delete-account", {
         method: "POST",
@@ -112,6 +128,20 @@ Deno.test("rejects missing, invalid, and anonymous JWT callers with 401", async 
     assertEquals(res.status, 401);
     assertEquals(await res.json(), { error: "unauthorized" });
   }
+
+  // Invalid JWT with malformed/missing confirmation still returns 401 before body validation
+  const badAuthBadBody = await handler(
+    new Request("https://example.supabase.co/functions/v1/delete-account", {
+      method: "POST",
+      headers: {
+        Authorization: "Bearer bad-jwt",
+        "Content-Type": "application/json",
+      },
+      body: "not-json",
+    }),
+  );
+  assertEquals(badAuthBadBody.status, 401);
+  assertEquals(await badAuthBadBody.json(), { error: "unauthorized" });
   assertEquals(deletedUserIds.length, 0);
 });
 
@@ -262,6 +292,30 @@ Deno.test("rejects oversized payloads with 413 and unconfigured backend with 503
     }),
   );
   assertEquals(oversized.status, 413);
+
+  // Streamed chunked body without Content-Length aborts early at > 4 KB
+  let chunksPulled = 0;
+  const streamedBody = new ReadableStream<Uint8Array>({
+    pull(controller) {
+      chunksPulled += 1;
+      controller.enqueue(new Uint8Array(2048).fill(65));
+      if (chunksPulled >= 20) controller.close();
+    },
+  });
+  const streamedOversized = await handler(
+    new Request("https://example.supabase.co/functions/v1/delete-account", {
+      method: "POST",
+      headers: {
+        Authorization: "Bearer valid-jwt",
+        "Content-Type": "application/json",
+      },
+      body: streamedBody,
+    }),
+  );
+  assertEquals(streamedOversized.status, 413);
+  if (chunksPulled >= 10) {
+    throw new Error(`Expected early stream cancel, pulled ${chunksPulled} chunks`);
+  }
 
   const unavailableHandler = createDeleteAccountHandler({
     client: null,

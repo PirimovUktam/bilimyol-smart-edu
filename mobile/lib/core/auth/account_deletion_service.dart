@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../config/supabase_config.dart';
@@ -9,6 +11,28 @@ class AccountDeletionException implements Exception {
 
   @override
   String toString() => 'AccountDeletionException($code)';
+}
+
+String extractAccountDeletionErrorCode(Object? payload) {
+  if (payload is Map) {
+    final code = payload['error'];
+    if (code is String && code.trim().isNotEmpty) {
+      return code.trim();
+    }
+  } else if (payload is String && payload.trim().isNotEmpty) {
+    try {
+      final decoded = jsonDecode(payload);
+      if (decoded is Map) {
+        final code = decoded['error'];
+        if (code is String && code.trim().isNotEmpty) {
+          return code.trim();
+        }
+      }
+    } catch (_) {
+      // Fall back to generic deletion_failed below.
+    }
+  }
+  return 'deletion_failed';
 }
 
 abstract class AccountDeletionService {
@@ -39,18 +63,13 @@ class SupabaseAccountDeletionService implements AccountDeletionService {
           data['ok'] == true) {
         return;
       }
-      final code = data is Map && data['error'] is String
-          ? data['error'] as String
-          : 'deletion_failed';
-      throw AccountDeletionException(code);
+      throw AccountDeletionException(extractAccountDeletionErrorCode(data));
     } on AccountDeletionException {
       rethrow;
     } on FunctionException catch (error) {
-      final details = error.details;
-      final code = details is Map && details['error'] is String
-          ? details['error'] as String
-          : 'deletion_failed';
-      throw AccountDeletionException(code);
+      throw AccountDeletionException(
+        extractAccountDeletionErrorCode(error.details),
+      );
     } catch (_) {
       throw const AccountDeletionException('deletion_failed');
     }

@@ -79,8 +79,15 @@ class SupabaseLearnerRepository extends ILearnerRepository {
   final FlashcardSrsRemoteStore _srsRemoteStore;
   final bool? _remoteConfiguredOverride;
   final Future<LearnerProfile> Function()? _profileLoaderOverride;
+  LearnerProfile? _cachedProfile;
   Future<void> _srsWriteChain = Future<void>.value();
   ({String scope, String key})? _pendingMasteryAnswer;
+
+  void clearCachedProfile([String? userId]) {
+    if (userId == null || _cachedProfile?.id == userId) {
+      _cachedProfile = null;
+    }
+  }
 
   SupabaseLearnerRepository({
     LocalStorageService? storage,
@@ -142,15 +149,79 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     }
   }
 
+  static bool _isRecordNewer(
+    FlashcardSrsRecord candidate,
+    FlashcardSrsRecord baseline,
+  ) {
+    final cTime = DateTime.tryParse(candidate.lastReviewedAt);
+    final bTime = DateTime.tryParse(baseline.lastReviewedAt);
+    if (cTime != null && bTime != null && !cTime.isAtSameMomentAs(bTime)) {
+      return cTime.isAfter(bTime);
+    }
+    if ((cTime != null) != (bTime != null)) {
+      return cTime != null;
+    }
+    return candidate.reviewCount > baseline.reviewCount;
+  }
+
+  static ({
+    Map<String, Map<String, FlashcardSrsRecord>> merged,
+    List<({String courseId, String cardId, FlashcardSrsRecord record})>
+    pendingSync,
+  })
+  mergeFlashcardSrsMaps(
+    Map<String, Map<String, FlashcardSrsRecord>> remote,
+    Map<String, Map<String, FlashcardSrsRecord>> local,
+  ) {
+    final merged = <String, Map<String, FlashcardSrsRecord>>{
+      for (final entry in remote.entries)
+        entry.key: Map<String, FlashcardSrsRecord>.from(entry.value),
+    };
+    final pendingSync =
+        <({String courseId, String cardId, FlashcardSrsRecord record})>[];
+    for (final courseEntry in local.entries) {
+      for (final cardEntry in courseEntry.value.entries) {
+        final existingRemote = merged[courseEntry.key]?[cardEntry.key];
+        if (existingRemote == null ||
+            _isRecordNewer(cardEntry.value, existingRemote)) {
+          merged.putIfAbsent(
+            courseEntry.key,
+            () => <String, FlashcardSrsRecord>{},
+          )[cardEntry.key] = cardEntry.value;
+          pendingSync.add((
+            courseId: courseEntry.key,
+            cardId: cardEntry.key,
+            record: cardEntry.value,
+          ));
+        }
+      }
+    }
+    return (merged: merged, pendingSync: pendingSync);
+  }
+
   Future<Map<String, Map<String, FlashcardSrsRecord>>> loadFlashcardSrsForUser(
     String userId,
   ) async {
+    final cached = await _readCachedSrs(userId);
     try {
       final remote = await _srsRemoteStore.fetchAll(userId);
-      await _writeCachedSrs(userId, remote);
-      return remote;
+      final result = mergeFlashcardSrsMaps(remote, cached);
+      await _writeCachedSrs(userId, result.merged);
+      for (final pending in result.pendingSync) {
+        try {
+          await _srsRemoteStore.upsert(
+            userId: userId,
+            courseId: pending.courseId,
+            cardId: pending.cardId,
+            record: pending.record,
+          );
+        } catch (_) {
+          // Offline replay is best-effort; cache retains the newer record.
+        }
+      }
+      return result.merged;
     } catch (_) {
-      return _readCachedSrs(userId);
+      return cached;
     }
   }
 
@@ -436,7 +507,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
       if (client.auth.currentUser?.id != user.id) {
         throw StateError('Faol sessiya özgargan. Qayta kiring.');
       }
-      return LearnerProfile(
+      final profile = LearnerProfile(
         id: user.id,
         name: firstName,
         lastName: userProfile['last_name'] as String? ?? '',
@@ -473,6 +544,8 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         flashcardSrsByCourse: flashcardSrsByCourse,
         createdAt: DateTime.now().millisecondsSinceEpoch,
       );
+      _cachedProfile = profile;
+      return profile;
     } catch (_) {
       // An authenticated user's failed remote read must not be replaced by a
       // previous/demo profile. Let the caller render a retry state instead.
@@ -625,12 +698,20 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     final next = _srsWriteChain
         .catchError((Object _) {})
         .then((_) async {
-          final remoteProfile = _profileLoaderOverride != null
-              ? await _profileLoaderOverride()
-              : await getProfile();
+          if (_profileLoaderOverride == null && _cachedProfile != null) {
+            final activeUserId = SupabaseConfig.client?.auth.currentUser?.id;
+            if (activeUserId == null || activeUserId != _cachedProfile!.id) {
+              _cachedProfile = null;
+            }
+          }
+          final baseProfile =
+              _cachedProfile ??
+              (_profileLoaderOverride != null
+                  ? await _profileLoaderOverride()
+                  : await getProfile());
           final currentByCourse =
               <String, Map<String, FlashcardSrsRecord>>{
-                for (final entry in remoteProfile.flashcardSrsByCourse.entries)
+                for (final entry in baseProfile.flashcardSrsByCourse.entries)
                   entry.key: Map<String, FlashcardSrsRecord>.from(entry.value),
               };
           final courseMap = currentByCourse.putIfAbsent(
@@ -642,7 +723,7 @@ class SupabaseLearnerRepository extends ILearnerRepository {
           courseMap[cardId] = nextRecord;
           try {
             await _srsRemoteStore.upsert(
-              userId: remoteProfile.id,
+              userId: baseProfile.id,
               courseId: courseId,
               cardId: cardId,
               record: nextRecord,
@@ -650,8 +731,12 @@ class SupabaseLearnerRepository extends ILearnerRepository {
           } catch (_) {
             // Keep offline cache updated when remote sync is unreachable.
           }
-          await _writeCachedSrs(remoteProfile.id, currentByCourse);
-          return remoteProfile.copyWith(flashcardSrsByCourse: currentByCourse);
+          await _writeCachedSrs(baseProfile.id, currentByCourse);
+          final updated = baseProfile.copyWith(
+            flashcardSrsByCourse: currentByCourse,
+          );
+          _cachedProfile = updated;
+          return updated;
         });
     _srsWriteChain = next.then<void>((_) {}, onError: (Object _) {});
     return next;

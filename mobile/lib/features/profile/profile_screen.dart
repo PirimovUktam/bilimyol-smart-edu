@@ -95,6 +95,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
       container.invalidate(placementStateNotifierProvider);
       container.invalidate(lessonSessionNotifierProvider);
       demoSessionActive.value = false;
+      container.invalidate(signedInAccountProvider);
       context.go('/login');
       return;
     }
@@ -108,6 +109,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
         // Device cleanup must not block account sign-out.
       }
       await auth.signOut(scope: SignOutScope.local);
+      container.invalidate(signedInAccountProvider);
       container.invalidate(learnerStateNotifierProvider);
       container.invalidate(courseStateNotifierProvider);
       container.invalidate(roadmapStateNotifierProvider);
@@ -153,6 +155,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
       } on Object {
         // Server user is already removed; local sign-out failure must not block redirect.
       }
+      container.invalidate(signedInAccountProvider);
       container.invalidate(learnerStateNotifierProvider);
       container.invalidate(courseStateNotifierProvider);
       container.invalidate(roadmapStateNotifierProvider);
@@ -663,61 +666,66 @@ class _DeleteAccountDialogState extends State<_DeleteAccountDialog> {
   Widget build(BuildContext context) {
     final s = widget.strings;
     final errorColor = Theme.of(context).colorScheme.error;
-    return AlertDialog(
-      title: Text(s.deleteAccountTitle),
-      content: SingleChildScrollView(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          spacing: 12,
-          children: [
-            Text(s.deleteAccountWarning),
-            CheckboxListTile(
-              key: const Key('delete_account_confirm_checkbox'),
-              contentPadding: EdgeInsets.zero,
-              controlAffinity: ListTileControlAffinity.leading,
-              value: _confirmed,
-              onChanged: _submitting
-                  ? null
-                  : (value) => setState(() => _confirmed = value == true),
-              title: Text(
-                s.deleteAccountCheckbox,
-                style: Theme.of(context).textTheme.bodyMedium,
-              ),
-            ),
-            if (_error != null)
-              Text(
-                _error!,
-                key: const Key('delete_account_error_text'),
-                style: TextStyle(
-                  color: errorColor,
-                  fontWeight: FontWeight.w600,
+    return PopScope(
+      canPop: !_submitting,
+      child: AlertDialog(
+        title: Text(s.deleteAccountTitle),
+        content: SingleChildScrollView(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            spacing: 12,
+            children: [
+              Text(s.deleteAccountWarning),
+              CheckboxListTile(
+                key: const Key('delete_account_confirm_checkbox'),
+                contentPadding: EdgeInsets.zero,
+                controlAffinity: ListTileControlAffinity.leading,
+                value: _confirmed,
+                onChanged: _submitting
+                    ? null
+                    : (value) => setState(() => _confirmed = value == true),
+                title: Text(
+                  s.deleteAccountCheckbox,
+                  style: Theme.of(context).textTheme.bodyMedium,
                 ),
               ),
-          ],
-        ),
-      ),
-      actions: [
-        TextButton(
-          onPressed: _submitting ? null : () => Navigator.of(context).pop(false),
-          child: Text(s.cancel),
-        ),
-        FilledButton(
-          key: const Key('delete_account_confirm_button'),
-          style: FilledButton.styleFrom(backgroundColor: errorColor),
-          onPressed: (_confirmed && !_submitting) ? _submit : null,
-          child: _submitting
-              ? const SizedBox(
-                  width: 18,
-                  height: 18,
-                  child: CircularProgressIndicator(
-                    strokeWidth: 2,
-                    color: Colors.white,
+              if (_error != null)
+                Text(
+                  _error!,
+                  key: const Key('delete_account_error_text'),
+                  style: TextStyle(
+                    color: errorColor,
+                    fontWeight: FontWeight.w600,
                   ),
-                )
-              : Text(s.deleteAccountConfirmAction),
+                ),
+            ],
+          ),
         ),
-      ],
+        actions: [
+          TextButton(
+            onPressed: _submitting
+                ? null
+                : () => Navigator.of(context).pop(false),
+            child: Text(s.cancel),
+          ),
+          FilledButton(
+            key: const Key('delete_account_confirm_button'),
+            style: FilledButton.styleFrom(backgroundColor: errorColor),
+            onPressed: (_confirmed && !_submitting) ? _submit : null,
+            child: _submitting
+                ? const SizedBox(
+                    width: 18,
+                    height: 18,
+                    child: CircularProgressIndicator(
+                      strokeWidth: 2,
+                      color: Colors.white,
+                    ),
+                  )
+                : Text(s.deleteAccountConfirmAction),
+          ),
+        ],
+      ),
     );
   }
 }

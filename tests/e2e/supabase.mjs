@@ -419,6 +419,47 @@ try {
     await click(/Test Banki \(/, main);
     console.log('PASS authenticated CMS creates a real inactive course with its selected subject');
   }
+
+  // Wave 3: live PostgREST flashcard SRS persistence + cross-user RLS + live delete-account Edge Function
+  const srsWrite = await owner.from('learner_flashcard_srs').upsert({
+    user_id: ownerId,
+    course_id: 'course_eng_01',
+    card_id: 'fc_e2e_wave3_1',
+    state: {
+      cardId: 'fc_e2e_wave3_1',
+      status: 'remembered',
+      bucket: 'learning',
+      reviewCount: 1,
+      intervalDays: 1,
+      lastReviewedAt: '2026-12-29T10:00:00.000Z',
+      nextReviewAt: '2026-12-30T10:00:00.000Z',
+    },
+  }, { onConflict: 'user_id,course_id,card_id' });
+  assert(!srsWrite.error, 'Owner can upsert own learner_flashcard_srs row.');
+  const ownerSrs = await owner.from('learner_flashcard_srs')
+    .select('card_id,state')
+    .eq('user_id', ownerId)
+    .eq('card_id', 'fc_e2e_wave3_1')
+    .single();
+  assert.equal(ownerSrs.data?.state?.status, 'remembered');
+  const outsiderSrsRead = await outsider.from('learner_flashcard_srs').select('card_id').eq('user_id', ownerId);
+  assert.deepEqual(outsiderSrsRead.data, []);
+
+  const unconfirmedDelete = await outsider.functions.invoke('delete-account', { body: { confirm: false } });
+  assert.equal(unconfirmedDelete.error?.context?.status, 400, 'delete-account requires confirm: true.');
+  const confirmedDelete = await outsider.functions.invoke('delete-account', { body: { confirm: true } });
+  assert(!confirmedDelete.error, 'delete-account succeeds for authenticated disposable user.');
+  assert.deepEqual(confirmedDelete.data, { ok: true, deleted: true });
+  const deletedSignIn = await api().auth.signInWithPassword(second);
+  assert(deletedSignIn.error, 'Deleted account can no longer sign in.');
+  const ownerSrsAfterDelete = await owner.from('learner_flashcard_srs')
+    .select('card_id')
+    .eq('user_id', ownerId)
+    .eq('card_id', 'fc_e2e_wave3_1')
+    .single();
+  assert.equal(ownerSrsAfterDelete.data?.card_id, 'fc_e2e_wave3_1');
+  console.log('PASS live learner_flashcard_srs RLS and live delete-account Edge Function deletion');
+
   assert.deepEqual(errors, [], 'No browser exceptions.');
 } catch (error) {
   // Do not print request bodies, recovery URLs or auth tokens in test logs.

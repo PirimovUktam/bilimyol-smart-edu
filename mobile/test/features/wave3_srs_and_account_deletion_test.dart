@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:bilimyol_mobile/app/providers.dart';
 import 'package:bilimyol_mobile/core/auth/account_deletion_service.dart';
 import 'package:bilimyol_mobile/core/auth/demo_session.dart';
@@ -56,10 +58,14 @@ class _FakeSrsRemoteStore implements FlashcardSrsRemoteStore {
 class _FakeAccountDeletionService implements AccountDeletionService {
   int deleteCalls = 0;
   Object? errorToThrow;
+  Completer<void>? pendingGate;
 
   @override
   Future<void> deleteCurrentAccount() async {
     deleteCalls += 1;
+    if (pendingGate != null) {
+      await pendingGate!.future;
+    }
     if (errorToThrow != null) throw errorToThrow!;
   }
 }
@@ -246,6 +252,131 @@ void main() {
         'remembered',
       );
     });
+
+    test(
+      'recordFlashcardReview reuses cached profile while completely offline without re-calling profileLoader',
+      () async {
+        SharedPreferences.setMockInitialValues({});
+        final storage = LocalStorageService();
+        final remote = _FakeSrsRemoteStore();
+        var profileLoads = 0;
+        var profileOffline = false;
+
+        late SupabaseLearnerRepository repo;
+        repo = SupabaseLearnerRepository(
+          storage: storage,
+          srsRemoteStore: remote,
+          remoteConfiguredOverride: true,
+          profileLoaderOverride: () async {
+            profileLoads += 1;
+            if (profileOffline) throw Exception('network offline');
+            final srs = await repo.loadFlashcardSrsForUser('user_true_offline');
+            return _baseRemoteProfile(id: 'user_true_offline', srs: srs);
+          },
+        );
+
+        // Initial online review loads profile once
+        await repo.recordFlashcardReview(
+          courseId: 'course_eng_01',
+          cardId: 'fc_online_1',
+          remembered: true,
+        );
+        expect(profileLoads, 1);
+
+        // Complete offline outage: even profileLoader throws if called
+        profileOffline = true;
+        remote.failFetch = true;
+        remote.failUpsert = true;
+
+        final offline = await repo.recordFlashcardReview(
+          courseId: 'course_eng_01',
+          cardId: 'fc_offline_2',
+          remembered: false,
+        );
+        expect(profileLoads, 1);
+        expect(
+          offline.flashcardSrsByCourse['course_eng_01']?['fc_online_1']?.status,
+          'remembered',
+        );
+        expect(
+          offline
+              .flashcardSrsByCourse['course_eng_01']?['fc_offline_2']
+              ?.status,
+          'need_practice',
+        );
+      },
+    );
+
+    test(
+      'loadFlashcardSrsForUser merges by lastReviewedAt and replays newer offline reviews to remote',
+      () async {
+        SharedPreferences.setMockInitialValues({});
+        final storage = LocalStorageService();
+        await storage.setFlashcardSrsCache(
+          'user_merge_mob',
+          '{"course_eng_01":{'
+          '"fc_offline_newer":{"status":"remembered","reviewCount":2,"intervalBucket":2,"lastReviewedAt":"2026-12-29T12:00:00Z","nextReviewBucket":"3_days","nextReviewAt":"2027-01-01T12:00:00Z"},'
+          '"fc_remote_newer":{"status":"need_practice","reviewCount":1,"intervalBucket":0,"lastReviewedAt":"2026-12-28T08:00:00Z","nextReviewBucket":"session_next","nextReviewAt":"2026-12-28T08:00:00Z"}'
+          '}}',
+        );
+        final remote = _FakeSrsRemoteStore();
+        remote.store['user_merge_mob'] = {
+          'course_eng_01': {
+            'fc_offline_newer': const FlashcardSrsRecord(
+              status: 'need_practice',
+              reviewCount: 1,
+              intervalBucket: 0,
+              lastReviewedAt: '2026-12-29T10:00:00Z',
+              nextReviewBucket: 'session_next',
+              nextReviewAt: '2026-12-29T10:00:00Z',
+            ),
+            'fc_remote_newer': const FlashcardSrsRecord(
+              status: 'remembered',
+              reviewCount: 4,
+              intervalBucket: 3,
+              lastReviewedAt: '2026-12-29T11:00:00Z',
+              nextReviewBucket: 'mastered',
+              nextReviewAt: '2027-01-05T11:00:00Z',
+            ),
+          },
+        };
+
+        final repo = SupabaseLearnerRepository(
+          storage: storage,
+          srsRemoteStore: remote,
+          remoteConfiguredOverride: true,
+        );
+        final merged = await repo.loadFlashcardSrsForUser('user_merge_mob');
+        expect(
+          merged['course_eng_01']?['fc_offline_newer']?.status,
+          'remembered',
+        );
+        expect(
+          merged['course_eng_01']?['fc_remote_newer']?.nextReviewBucket,
+          'mastered',
+        );
+        // Newer offline card was replayed up to remote store
+        expect(remote.upsertCalls, 1);
+        expect(
+          remote.store['user_merge_mob']?['course_eng_01']?['fc_offline_newer']
+              ?.status,
+          'remembered',
+        );
+      },
+    );
+
+    test('extractAccountDeletionErrorCode handles Map, JSON String, and invalid inputs', () {
+      expect(
+        extractAccountDeletionErrorCode({'error': 'last_super_admin_protected'}),
+        'last_super_admin_protected',
+      );
+      expect(
+        extractAccountDeletionErrorCode('{"error":"last_super_admin_protected"}'),
+        'last_super_admin_protected',
+      );
+      expect(extractAccountDeletionErrorCode('not-json'), 'deletion_failed');
+      expect(extractAccountDeletionErrorCode(null), 'deletion_failed');
+    });
   });
 
   group('Wave 3 — Flutter ProfileScreen Self-Service Account Deletion', () {
@@ -386,6 +517,72 @@ void main() {
 
         expect(fakeDeletion.deleteCalls, 2);
         expect(await storage.getFlashcardSrsCache('user_del_1'), isNull);
+        expect(find.text('LOGIN_SCREEN'), findsOneWidget);
+      },
+    );
+
+    testWidgets(
+      'blocks back dismissal via PopScope while account deletion is in flight',
+      (tester) async {
+        SharedPreferences.setMockInitialValues({});
+        demoSessionActive.value = false;
+        final storage = LocalStorageService();
+        final gate = Completer<void>();
+        final fakeDeletion = _FakeAccountDeletionService()..pendingGate = gate;
+        final container = ProviderContainer(
+          overrides: [
+            localStorageServiceProvider.overrideWithValue(storage),
+            learnerRepositoryProvider.overrideWithValue(
+              InMemoryLearnerRepository(storage: storage),
+            ),
+            courseRepositoryProvider.overrideWithValue(InMemoryCourseRepository()),
+            signedInAccountProvider.overrideWithValue((
+              id: 'user_del_inflight',
+              email: 'inflight@bilimyol.uz',
+            )),
+            accountDeletionServiceProvider.overrideWithValue(fakeDeletion),
+          ],
+        );
+        addTearDown(container.dispose);
+        await container.read(learnerStateNotifierProvider.notifier).loadProfile();
+
+        final router = GoRouter(
+          initialLocation: '/profile',
+          routes: [
+            GoRoute(path: '/profile', builder: (_, _) => const ProfileScreen()),
+            GoRoute(
+              path: '/login',
+              builder: (_, _) => const Scaffold(body: Text('LOGIN_SCREEN')),
+            ),
+          ],
+        );
+
+        await tester.pumpWidget(
+          buildProfileApp(container: container, router: router, localeCode: 'uz'),
+        );
+        await tester.pumpAndSettle();
+
+        final deleteBtn = find.byKey(const Key('delete_account_button'));
+        await tester.scrollUntilVisible(
+          deleteBtn,
+          200,
+          scrollable: find.byType(Scrollable).first,
+        );
+        await tester.tap(deleteBtn);
+        await tester.pumpAndSettle();
+
+        await tester.tap(find.byKey(const Key('delete_account_confirm_checkbox')));
+        await tester.pumpAndSettle();
+        await tester.tap(find.byKey(const Key('delete_account_confirm_button')));
+        await tester.pump();
+
+        // While deletion is in flight, PopScope.canPop must be false
+        final popScope = tester.widget<PopScope>(find.byType(PopScope).last);
+        expect(popScope.canPop, isFalse);
+
+        // Complete deletion and verify clean navigation to /login
+        gate.complete();
+        await tester.pumpAndSettle();
         expect(find.text('LOGIN_SCREEN'), findsOneWidget);
       },
     );

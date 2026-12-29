@@ -122,8 +122,55 @@ export function normalizeFlashcardSrsEntry(cardId: string, raw: unknown): Flashc
   };
 }
 
+function isFlashcardSrsEntryNewer(
+  candidate: FlashcardSrsEntry,
+  baseline: FlashcardSrsEntry,
+): boolean {
+  const candidateMs = Date.parse(candidate.lastReviewedAt);
+  const baselineMs = Date.parse(baseline.lastReviewedAt);
+  const cValid = Number.isFinite(candidateMs);
+  const bValid = Number.isFinite(baselineMs);
+  if (cValid && bValid && candidateMs !== baselineMs) {
+    return candidateMs > baselineMs;
+  }
+  if (cValid !== bValid) {
+    return cValid;
+  }
+  return candidate.reviewCount > baseline.reviewCount;
+}
+
+export function mergeFlashcardSrsMaps(
+  remote: Record<string, Record<string, FlashcardSrsEntry>>,
+  local: Record<string, Record<string, FlashcardSrsEntry>>,
+): {
+  merged: Record<string, Record<string, FlashcardSrsEntry>>;
+  pendingSync: Array<{ courseId: string; cardId: string; entry: FlashcardSrsEntry }>;
+} {
+  const merged: Record<string, Record<string, FlashcardSrsEntry>> = {};
+  for (const [courseId, deck] of Object.entries(remote)) {
+    merged[courseId] = { ...deck };
+  }
+  const pendingSync: Array<{ courseId: string; cardId: string; entry: FlashcardSrsEntry }> = [];
+  for (const [courseId, localDeck] of Object.entries(local)) {
+    if (!localDeck || typeof localDeck !== 'object') continue;
+    for (const [cardId, rawLocal] of Object.entries(localDeck)) {
+      const normalizedLocal = normalizeFlashcardSrsEntry(cardId, rawLocal);
+      if (!normalizedLocal) continue;
+      const existingRemote = merged[courseId]?.[cardId];
+      if (!existingRemote || isFlashcardSrsEntryNewer(normalizedLocal, existingRemote)) {
+        merged[courseId] ??= {};
+        merged[courseId][cardId] = normalizedLocal;
+        pendingSync.push({ courseId, cardId, entry: normalizedLocal });
+      }
+    }
+  }
+  return { merged, pendingSync };
+}
+
 export function clearLocalLearnerCaches(userId: string): void {
-  if (typeof window === 'undefined' || !userId) return;
+  if (!userId) return;
+  supabaseLearnerRepository.clearCachedProfile(userId);
+  if (typeof window === 'undefined') return;
   try {
     window.localStorage.removeItem(`${LOCAL_SRS_STORAGE_PREFIX}${userId}`);
     window.localStorage.removeItem(`${LOCAL_PLACEMENT_STORAGE_PREFIX}${userId}`);
@@ -136,7 +183,18 @@ function readLocalFlashcardSrs(userId: string): Record<string, Record<string, Fl
     const raw = window.localStorage.getItem(`${LOCAL_SRS_STORAGE_PREFIX}${userId}`);
     if (!raw) return {};
     const parsed = JSON.parse(raw) as unknown;
-    return parsed && typeof parsed === 'object' ? (parsed as Record<string, Record<string, FlashcardSrsEntry>>) : {};
+    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return {};
+    const normalized: Record<string, Record<string, FlashcardSrsEntry>> = {};
+    for (const [courseId, deck] of Object.entries(parsed as Record<string, unknown>)) {
+      if (!deck || typeof deck !== 'object' || Array.isArray(deck)) continue;
+      for (const [cardId, rawEntry] of Object.entries(deck as Record<string, unknown>)) {
+        const entry = normalizeFlashcardSrsEntry(cardId, rawEntry);
+        if (!entry) continue;
+        normalized[courseId] ??= {};
+        normalized[courseId][cardId] = entry;
+      }
+    }
+    return normalized;
   } catch {
     return {};
   }
@@ -155,6 +213,13 @@ function writeLocalFlashcardSrs(
 export class SupabaseLearnerRepository implements ILearnerRepository {
   private demoReminders = true;
   private srsQueue: Promise<unknown> = Promise.resolve();
+  private cachedProfile: LearnerProfile | null = null;
+
+  clearCachedProfile(userId?: string): void {
+    if (!userId || this.cachedProfile?.id === userId) {
+      this.cachedProfile = null;
+    }
+  }
 
   async getLearningReminders(): Promise<boolean> {
     if (isDemoRuntimeActive() || !isSupabaseConfigured) return this.demoReminders;
@@ -223,8 +288,28 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         remote[row.course_id] ??= {};
         remote[row.course_id][row.card_id] = normalized;
       }
-      writeLocalFlashcardSrs(userId, remote);
-      return remote;
+      const { merged, pendingSync } = mergeFlashcardSrsMaps(remote, cached);
+      writeLocalFlashcardSrs(userId, merged);
+      if (pendingSync.length > 0) {
+        try {
+          const rows = pendingSync.map(({ courseId, cardId, entry }) => ({
+            user_id: userId,
+            course_id: courseId,
+            card_id: cardId,
+            state: entry,
+            updated_at: entry.lastReviewedAt || new Date().toISOString(),
+          }));
+          const { error: replayError } = await supabase
+            .from('learner_flashcard_srs')
+            .upsert(rows, { onConflict: 'user_id,course_id,card_id' });
+          if (replayError) {
+            console.warn('Failed to replay offline flashcard SRS to Supabase:', replayError.message);
+          }
+        } catch (err) {
+          console.warn('Offline flashcard SRS replay skipped:', err);
+        }
+      }
+      return merged;
     } catch {
       return cached;
     }
@@ -343,7 +428,7 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       ) ? userProfileData.role : 'student';
       const resolvedAccountStatus = userProfileData?.account_status === 'suspended' ? 'suspended' : 'active';
 
-      return {
+      const loadedProfile: LearnerProfile = {
         id: user.id,
         name: firstName,
         firstName,
@@ -370,6 +455,8 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         flashcardSrsByCourse,
         createdAt: new Date(learnerData?.created_at || Date.now()).getTime(),
       };
+      this.cachedProfile = loadedProfile;
+      return loadedProfile;
     } catch (err) {
       console.warn('Error fetching Supabase learner profile:', err);
       throw err;
@@ -987,8 +1074,33 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       if (isDemoRuntimeActive() || !isSupabaseConfigured) {
         return (await this.demoRepository()).recordFlashcardSrs(courseId, cardId, rating, intervalsDays);
       }
-      const profile = await this.getProfile();
-      const byCourse = { ...(profile.flashcardSrsByCourse ?? {}) };
+      let profile: LearnerProfile;
+      try {
+        profile = await this.getProfile();
+      } catch (err) {
+        if (this.cachedProfile) {
+          try {
+            const { data: sessionData } = await supabase.auth.getSession();
+            const activeUserId = sessionData?.session?.user?.id;
+            if (activeUserId && activeUserId !== this.cachedProfile.id) {
+              this.cachedProfile = null;
+            }
+          } catch {
+            // Local session check is best-effort while offline.
+          }
+        }
+        if (!this.cachedProfile) throw err;
+        const cachedLocal = readLocalFlashcardSrs(this.cachedProfile.id);
+        const { merged } = mergeFlashcardSrsMaps(
+          this.cachedProfile.flashcardSrsByCourse ?? {},
+          cachedLocal,
+        );
+        profile = { ...this.cachedProfile, flashcardSrsByCourse: merged };
+      }
+      const byCourse: Record<string, Record<string, FlashcardSrsEntry>> = {};
+      for (const [cid, deck] of Object.entries(profile.flashcardSrsByCourse ?? {})) {
+        byCourse[cid] = { ...deck };
+      }
       const courseDeck = { ...(byCourse[courseId] ?? {}) };
       const nextEntry = computeNextFlashcardSrs(courseDeck[cardId], cardId, rating, new Date(), intervalsDays);
       courseDeck[cardId] = nextEntry;
@@ -1013,7 +1125,9 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
         console.warn('Offline flashcard SRS sync fallback:', err);
       }
       writeLocalFlashcardSrs(profile.id, byCourse);
-      return { ...profile, flashcardSrsByCourse: byCourse };
+      const updatedProfile: LearnerProfile = { ...profile, flashcardSrsByCourse: byCourse };
+      this.cachedProfile = updatedProfile;
+      return updatedProfile;
     };
 
     const next = this.srsQueue.then(run, run);

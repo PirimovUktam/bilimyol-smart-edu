@@ -33,9 +33,6 @@ CREATE TABLE IF NOT EXISTS public.learner_flashcard_srs (
   PRIMARY KEY (user_id, course_id, card_id)
 );
 
-CREATE INDEX IF NOT EXISTS idx_learner_flashcard_srs_user_course
-  ON public.learner_flashcard_srs (user_id, course_id);
-
 ALTER TABLE public.learner_flashcard_srs ENABLE ROW LEVEL SECURITY;
 
 REVOKE ALL ON TABLE public.learner_flashcard_srs FROM PUBLIC, anon, authenticated;

@@ -83,6 +83,7 @@ import { usePreferences } from '@/core/preferences/preferences';
 import { setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import {
   clearLocalLearnerCaches,
+  mergeFlashcardSrsMaps,
   normalizeFlashcardSrsEntry,
   SupabaseLearnerRepository,
 } from '@/data/repositories/SupabaseLearnerRepository';
@@ -344,6 +345,167 @@ describe('Wave 3 — Flashcard SRS Supabase Persistence & Offline Fallback', () 
     const repo = new SupabaseLearnerRepository();
     const profile = await repo.getProfile();
     expect(profile.flashcardSrsByCourse?.['course_eng_01']?.['fc_cached_only']?.status).toBe('need_practice');
+  });
+
+  it('records flashcard SRS completely offline after initial getProfile() without re-fetching remote tables', async () => {
+    const localStorageMock = createMemoryStorage();
+    vi.stubGlobal('window', { localStorage: localStorageMock });
+
+    const getUserSpy = vi.spyOn(supabase.auth, 'getUser').mockResolvedValue({
+      data: { user: { id: 'real_offline_user', email: 'realoff@bilimyol.uz', user_metadata: {} } as never },
+      error: null,
+    });
+    vi.spyOn(supabase.auth, 'getSession').mockResolvedValue({
+      data: { session: { user: { id: 'real_offline_user' } } as never },
+      error: null,
+    });
+    const fromSpy = vi.spyOn(supabase, 'from').mockImplementation((table: string) => {
+      if (table === 'profiles') {
+        return makeQueryChain({
+          data: { id: 'real_offline_user', first_name: 'Aziza', last_name: '', email: 'realoff@bilimyol.uz', role: 'student', account_status: 'active' },
+          error: null,
+        }) as never;
+      }
+      if (table === 'learner_profiles') return makeQueryChain({ data: { selected_course_id: 'course_eng_01' }, error: null }) as never;
+      if (table === 'gamification_profiles') return makeQueryChain({ data: { xp: 0, streak_days: 0 }, error: null }) as never;
+      return makeQueryChain({ data: [], error: null }) as never;
+    });
+
+    const repo = new SupabaseLearnerRepository();
+    await repo.getProfile();
+
+    // Now simulate COMPLETE network outage on every Supabase call (no getProfile mock!)
+    getUserSpy.mockRejectedValue(new Error('network offline'));
+    const failingUpsert = vi.fn().mockRejectedValue(new Error('network offline'));
+    fromSpy.mockImplementation((table: string) => {
+      if (table === 'learner_flashcard_srs') {
+        return { upsert: failingUpsert } as never;
+      }
+      throw new Error(`network offline: ${table}`);
+    });
+
+    const updated = await repo.recordFlashcardSrs('course_eng_01', 'fc_true_offline_1', 'remembered');
+    expect(failingUpsert).toHaveBeenCalledTimes(1);
+    expect(updated.flashcardSrsByCourse?.['course_eng_01']?.['fc_true_offline_1']?.status).toBe('remembered');
+
+    const second = await repo.recordFlashcardSrs('course_eng_01', 'fc_true_offline_2', 'need_practice');
+    expect(second.flashcardSrsByCourse?.['course_eng_01']?.['fc_true_offline_1']?.status).toBe('remembered');
+    expect(second.flashcardSrsByCourse?.['course_eng_01']?.['fc_true_offline_2']?.status).toBe('need_practice');
+
+    const cached = JSON.parse(localStorageMock.getItem('bilimyol_srs:real_offline_user') ?? '{}') as Record<
+      string,
+      Record<string, { status?: string }>
+    >;
+    expect(cached['course_eng_01']?.['fc_true_offline_1']?.status).toBe('remembered');
+    expect(cached['course_eng_01']?.['fc_true_offline_2']?.status).toBe('need_practice');
+  });
+
+  it('merges remote and local SRS by lastReviewedAt on reconnect and replays newer offline reviews', async () => {
+    const localStorageMock = createMemoryStorage();
+    localStorageMock.setItem(
+      'bilimyol_srs:merge_user_01',
+      JSON.stringify({
+        course_eng_01: {
+          // Offline review is NEWER than remote -> must be preserved and replayed
+          fc_offline_newer: {
+            cardId: 'fc_offline_newer',
+            status: 'remembered',
+            bucket: 'review',
+            reviewCount: 2,
+            intervalDays: 3,
+            lastReviewedAt: '2026-12-29T12:00:00.000Z',
+            nextReviewAt: '2027-01-01T12:00:00.000Z',
+          },
+          // Local copy is OLDER than remote -> remote must win
+          fc_remote_newer: {
+            cardId: 'fc_remote_newer',
+            status: 'need_practice',
+            bucket: 'need_practice',
+            reviewCount: 1,
+            intervalDays: 0,
+            lastReviewedAt: '2026-12-28T08:00:00.000Z',
+            nextReviewAt: '2026-12-28T08:00:00.000Z',
+          },
+        },
+      }),
+    );
+    vi.stubGlobal('window', { localStorage: localStorageMock });
+
+    const { merged, pendingSync } = mergeFlashcardSrsMaps(
+      {
+        course_eng_01: {
+          fc_offline_newer: {
+            cardId: 'fc_offline_newer',
+            status: 'need_practice',
+            bucket: 'need_practice',
+            reviewCount: 1,
+            intervalDays: 0,
+            lastReviewedAt: '2026-12-29T10:00:00.000Z',
+            nextReviewAt: '2026-12-29T10:00:00.000Z',
+          },
+          fc_remote_newer: {
+            cardId: 'fc_remote_newer',
+            status: 'remembered',
+            bucket: 'mastered',
+            reviewCount: 4,
+            intervalDays: 7,
+            lastReviewedAt: '2026-12-29T11:00:00.000Z',
+            nextReviewAt: '2027-01-05T11:00:00.000Z',
+          },
+        },
+      },
+      JSON.parse(localStorageMock.getItem('bilimyol_srs:merge_user_01') ?? '{}'),
+    );
+    expect(merged['course_eng_01']?.['fc_offline_newer']?.status).toBe('remembered');
+    expect(merged['course_eng_01']?.['fc_remote_newer']?.bucket).toBe('mastered');
+    expect(pendingSync.map((item) => item.cardId)).toEqual(['fc_offline_newer']);
+
+    vi.spyOn(supabase.auth, 'getUser').mockResolvedValue({
+      data: { user: { id: 'merge_user_01', email: 'merge@bilimyol.uz', user_metadata: {} } as never },
+      error: null,
+    });
+    const replayUpsert = vi.fn().mockResolvedValue({ error: null });
+    vi.spyOn(supabase, 'from').mockImplementation((table: string) => {
+      if (table === 'profiles') {
+        return makeQueryChain({
+          data: { id: 'merge_user_01', first_name: 'Merge', last_name: '', email: 'merge@bilimyol.uz', role: 'student', account_status: 'active' },
+          error: null,
+        }) as never;
+      }
+      if (table === 'learner_profiles') return makeQueryChain({ data: { selected_course_id: 'course_eng_01' }, error: null }) as never;
+      if (table === 'gamification_profiles') return makeQueryChain({ data: { xp: 0, streak_days: 0 }, error: null }) as never;
+      if (table === 'learner_flashcard_srs') {
+        const chain = makeQueryChain({
+          data: [
+            {
+              course_id: 'course_eng_01',
+              card_id: 'fc_remote_newer',
+              state: {
+                cardId: 'fc_remote_newer',
+                status: 'remembered',
+                bucket: 'mastered',
+                reviewCount: 4,
+                intervalDays: 7,
+                lastReviewedAt: '2026-12-29T11:00:00.000Z',
+                nextReviewAt: '2027-01-05T11:00:00.000Z',
+              },
+            },
+          ],
+          error: null,
+        });
+        chain.upsert = replayUpsert;
+        return chain as never;
+      }
+      return makeQueryChain({ data: [], error: null }) as never;
+    });
+
+    const repo = new SupabaseLearnerRepository();
+    const profile = await repo.getProfile();
+    expect(profile.flashcardSrsByCourse?.['course_eng_01']?.['fc_offline_newer']?.status).toBe('remembered');
+    expect(profile.flashcardSrsByCourse?.['course_eng_01']?.['fc_remote_newer']?.bucket).toBe('mastered');
+    expect(replayUpsert).toHaveBeenCalledTimes(1);
+    const [replayedRows] = replayUpsert.mock.calls[0] as [Array<{ card_id: string }>];
+    expect(replayedRows.map((row) => row.card_id)).toEqual(['fc_offline_newer']);
   });
 });
 

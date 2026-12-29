@@ -54,6 +54,7 @@ Future<String?> finishSignIn(
 }) async {
   finishingSignIn.value = true;
   try {
+    container.invalidate(signedInAccountProvider);
     container.invalidate(courseStateNotifierProvider);
     container.invalidate(roadmapStateNotifierProvider);
     container.invalidate(placementStateNotifierProvider);

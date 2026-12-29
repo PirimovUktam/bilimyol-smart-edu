@@ -30,6 +30,44 @@ const authOptions = {
 export interface DeleteAccountUser {
   id: string;
   is_anonymous?: boolean;
+  app_metadata?: { provider?: unknown } | null;
+}
+
+function isAnonymousUser(user: DeleteAccountUser): boolean {
+  return user.is_anonymous === true || user.app_metadata?.provider === "anonymous";
+}
+
+async function readBoundedBody(
+  req: Request,
+  maxBytes: number,
+): Promise<{ text: string } | { tooLarge: true }> {
+  const declaredLength = Number(req.headers.get("content-length"));
+  if (Number.isFinite(declaredLength) && declaredLength > maxBytes) {
+    return { tooLarge: true };
+  }
+  const reader = req.body?.getReader();
+  if (!reader) {
+    return { text: "" };
+  }
+  const decoder = new TextDecoder();
+  let text = "";
+  let totalBytes = 0;
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      totalBytes += value.byteLength;
+      if (totalBytes > maxBytes) {
+        await reader.cancel();
+        return { tooLarge: true };
+      }
+      text += decoder.decode(value, { stream: true });
+    }
+    text += decoder.decode();
+    return { text };
+  } finally {
+    reader.releaseLock();
+  }
 }
 
 export interface DeleteAccountAdminClient {
@@ -52,7 +90,13 @@ function createSupabaseAdminClient(): DeleteAccountAdminClient | null {
     async getUser(token) {
       const { data: { user }, error } = await client.auth.getUser(token);
       return {
-        user: user ? { id: user.id, is_anonymous: user.is_anonymous } : null,
+        user: user
+          ? {
+            id: user.id,
+            is_anonymous: user.is_anonymous,
+            app_metadata: user.app_metadata,
+          }
+          : null,
         error,
       };
     },
@@ -129,19 +173,19 @@ export function createDeleteAccountHandler(
     }
 
     try {
-      const declaredLength = Number(req.headers.get("content-length"));
-      if (Number.isFinite(declaredLength) && declaredLength > MAX_BODY_BYTES) {
-        return reply({ error: "payload_too_large" }, 413);
+      const { user, error: authError } = await client.getUser(token);
+      if (authError || !user || !user.id || isAnonymousUser(user)) {
+        return reply({ error: "unauthorized" }, 401);
       }
 
-      const rawBody = await req.text();
-      if (new TextEncoder().encode(rawBody).byteLength > MAX_BODY_BYTES) {
+      const bodyResult = await readBoundedBody(req, MAX_BODY_BYTES);
+      if ("tooLarge" in bodyResult) {
         return reply({ error: "payload_too_large" }, 413);
       }
 
       let payload: unknown;
       try {
-        payload = JSON.parse(rawBody);
+        payload = JSON.parse(bodyResult.text);
       } catch {
         return reply({ error: "confirmation_required" }, 400);
       }
@@ -153,11 +197,6 @@ export function createDeleteAccountHandler(
         (payload as Record<string, unknown>).confirm !== true
       ) {
         return reply({ error: "confirmation_required" }, 400);
-      }
-
-      const { user, error: authError } = await client.getUser(token);
-      if (authError || !user || !user.id || user.is_anonymous) {
-        return reply({ error: "unauthorized" }, 401);
       }
 
       const role = await client.getUserRole(user.id);

@@ -979,7 +979,11 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     if (!isSupabaseConfigured || isDemoMode) {
       return { error: new LocalizedError('errors.unavailable') };
     }
-    const targetUserId = session?.user.id ?? user?.id ?? profile?.id ?? null;
+    const targetUserId =
+      session?.user.id ??
+      user?.id ??
+      profile?.id ??
+      (await supabase.auth.getSession().then((r) => r.data.session?.user?.id ?? null).catch(() => null));
     if (!targetUserId) {
       return { error: new LocalizedError('profile.deleteAccountFailed') };
     }
@@ -995,9 +999,27 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         if (data && typeof data === 'object' && typeof (data as { error?: unknown }).error === 'string') {
           errorCode = (data as { error: string }).error;
         } else if (error && typeof error === 'object' && 'context' in error) {
-          const ctx = (error as { context?: { json?: () => Promise<unknown> } }).context;
-          if (ctx && typeof ctx.json === 'function') {
-            const body = await ctx.json().catch(() => null);
+          const ctx = (error as {
+            context?: {
+              clone?: () => { json?: () => Promise<unknown>; text?: () => Promise<string> };
+              json?: () => Promise<unknown>;
+              text?: () => Promise<string>;
+            };
+          }).context;
+          if (ctx) {
+            const readable = typeof ctx.clone === 'function' ? ctx.clone() : ctx;
+            let body: unknown = null;
+            if (typeof readable.json === 'function') {
+              body = await readable.json().catch(() => null);
+            }
+            if (body === null && typeof ctx.text === 'function') {
+              const rawText = await ctx.text().catch(() => '');
+              try {
+                body = rawText ? JSON.parse(rawText) : null;
+              } catch {
+                body = null;
+              }
+            }
             if (body && typeof body === 'object' && typeof (body as { error?: unknown }).error === 'string') {
               errorCode = (body as { error: string }).error;
             }
