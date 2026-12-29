@@ -631,6 +631,27 @@ class AppStrings {
   String get themeLight => _t('Yoruğ', 'Светлая');
   String get themeDark => _t('Qoronği', 'Тёмная');
   String get logout => _t('Hisobdan çiqiş', 'Выйти');
+  String get deleteAccountAction => _t('Hisobni öçiriş', 'Удалить аккаунт');
+  String get deleteAccountTitle =>
+      _t('Hisobni butunlay öçiriş', 'Удалить аккаунт навсегда');
+  String get deleteAccountWarning => _t(
+    'Bu amal qaytarib bölmaydi. Hisobingiz, profil ma’lumotlaringiz, dars natijalaringiz, flashcard SRS tarixingiz va faol sessiyalaringiz butunlay öçiriladi.',
+    'Это действие необратимо. Ваш аккаунт, профиль, учебный прогресс, история карточек SRS и активные сеансы будут удалены навсегда.',
+  );
+  String get deleteAccountCheckbox => _t(
+    'Hisobim va barça öquv ma’lumotlarim qaytarib bölmas darajada öçirilişini tuşunaman.',
+    'Я понимаю, что аккаунт и все учебные данные будут удалены без возможности восстановления.',
+  );
+  String get deleteAccountConfirmAction =>
+      _t('Hisobni butunlay öçiriş', 'Удалить аккаунт навсегда');
+  String get deleteAccountFailed => _t(
+    'Hisobni öçirib bölmadi. Qayta urinib köring yoki Yordam markaziga murojaat qiling.',
+    'Не удалось удалить аккаунт. Повторите попытку или обратитесь в Центр поддержки.',
+  );
+  String get deleteAccountLastSuperAdmin => _t(
+    'Yagona Super Admin hisobini öçirib bölmaydi. Avval boşqa Super Admin tayinlang.',
+    'Нельзя удалить единственного Super Admin. Сначала назначьте другого Super Admin.',
+  );
   String get notificationsLabel => _t('Bildirişnomalar', 'Уведомления');
   String get accountReminder =>
       _t('Kunlik öquv eslatmasi', 'Ежедневное напоминание');

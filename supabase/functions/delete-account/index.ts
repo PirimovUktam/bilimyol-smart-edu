@@ -1,0 +1,191 @@
+import { createClient } from "npm:@supabase/supabase-js@2";
+
+const DEFAULT_ORIGINS = [
+  "https://bilimyol.uz",
+  "https://www.bilimyol.uz",
+  "https://app.bilimyol.uz",
+  "https://bilimyol-smart-edu.vercel.app",
+];
+
+function buildAllowedOrigins(envOrigins?: string): Set<string> {
+  const extra = (
+    envOrigins ??
+    Deno.env.get("APP_ORIGINS") ??
+    Deno.env.get("APP_ORIGIN") ??
+    ""
+  )
+    .split(",")
+    .map((origin) => origin.trim().replace(/\/$/, ""))
+    .filter(Boolean);
+  return new Set([...DEFAULT_ORIGINS, ...extra]);
+}
+
+const MAX_BODY_BYTES = 4096;
+const authOptions = {
+  persistSession: false,
+  autoRefreshToken: false,
+  detectSessionInUrl: false,
+};
+
+export interface DeleteAccountUser {
+  id: string;
+  is_anonymous?: boolean;
+}
+
+export interface DeleteAccountAdminClient {
+  getUser(token: string): Promise<{
+    user: DeleteAccountUser | null;
+    error: unknown;
+  }>;
+  getUserRole(userId: string): Promise<string | null>;
+  countOtherActiveSuperAdmins(userId: string): Promise<number>;
+  deleteUser(userId: string): Promise<{ error: unknown }>;
+}
+
+function createSupabaseAdminClient(): DeleteAccountAdminClient | null {
+  const baseUrl = Deno.env.get("SUPABASE_URL") ?? "";
+  const serviceKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
+  if (!baseUrl || !serviceKey) return null;
+
+  const client = createClient(baseUrl, serviceKey, { auth: authOptions });
+  return {
+    async getUser(token) {
+      const { data: { user }, error } = await client.auth.getUser(token);
+      return {
+        user: user ? { id: user.id, is_anonymous: user.is_anonymous } : null,
+        error,
+      };
+    },
+    async getUserRole(userId) {
+      const { data, error } = await client
+        .from("profiles")
+        .select("role")
+        .eq("id", userId)
+        .maybeSingle();
+      if (error) throw error;
+      return (data as { role?: string } | null)?.role ?? null;
+    },
+    async countOtherActiveSuperAdmins(userId) {
+      const { count, error } = await client
+        .from("profiles")
+        .select("id", { count: "exact", head: true })
+        .eq("role", "super_admin")
+        .eq("account_status", "active")
+        .neq("id", userId);
+      if (error) throw error;
+      return count ?? 0;
+    },
+    async deleteUser(userId) {
+      const { error } = await client.auth.admin.deleteUser(userId);
+      return { error };
+    },
+  };
+}
+
+export interface DeleteAccountHandlerOptions {
+  client: DeleteAccountAdminClient | null;
+  allowedOrigins?: Set<string>;
+}
+
+export function createDeleteAccountHandler(
+  options: DeleteAccountHandlerOptions,
+) {
+  const { client } = options;
+  const origins = options.allowedOrigins ?? buildAllowedOrigins();
+
+  return async (req: Request): Promise<Response> => {
+    const origin = req.headers.get("Origin")?.replace(/\/$/, "");
+    const headers: Record<string, string> = {
+      ...(origin && origins.has(origin)
+        ? { "Access-Control-Allow-Origin": origin }
+        : {}),
+      "Access-Control-Allow-Headers":
+        "authorization, x-client-info, apikey, content-type",
+      "Access-Control-Allow-Methods": "OPTIONS, POST",
+      "Cache-Control": "no-store",
+      "Vary": "Origin",
+    };
+
+    const reply = (body: Record<string, unknown>, status = 200) =>
+      Response.json(body, { status, headers });
+
+    if (origin && !origins.has(origin)) {
+      return reply({ error: "origin_not_allowed" }, 403);
+    }
+    if (req.method === "OPTIONS") {
+      return new Response(null, { status: 204, headers });
+    }
+    if (req.method !== "POST") {
+      return reply({ error: "method_not_allowed" }, 405);
+    }
+    if (!client) {
+      return reply({ error: "unavailable" }, 503);
+    }
+
+    const token = req.headers.get("Authorization")?.match(/^Bearer (\S+)$/i)
+      ?.[1];
+    if (!token) {
+      return reply({ error: "unauthorized" }, 401);
+    }
+
+    try {
+      const declaredLength = Number(req.headers.get("content-length"));
+      if (Number.isFinite(declaredLength) && declaredLength > MAX_BODY_BYTES) {
+        return reply({ error: "payload_too_large" }, 413);
+      }
+
+      const rawBody = await req.text();
+      if (new TextEncoder().encode(rawBody).byteLength > MAX_BODY_BYTES) {
+        return reply({ error: "payload_too_large" }, 413);
+      }
+
+      let payload: unknown;
+      try {
+        payload = JSON.parse(rawBody);
+      } catch {
+        return reply({ error: "confirmation_required" }, 400);
+      }
+
+      if (
+        !payload ||
+        typeof payload !== "object" ||
+        Array.isArray(payload) ||
+        (payload as Record<string, unknown>).confirm !== true
+      ) {
+        return reply({ error: "confirmation_required" }, 400);
+      }
+
+      const { user, error: authError } = await client.getUser(token);
+      if (authError || !user || !user.id || user.is_anonymous) {
+        return reply({ error: "unauthorized" }, 401);
+      }
+
+      const role = await client.getUserRole(user.id);
+      if (role === "super_admin") {
+        const remaining = await client.countOtherActiveSuperAdmins(user.id);
+        if (remaining <= 0) {
+          return reply({ error: "last_super_admin_protected" }, 409);
+        }
+      }
+
+      const { error: deleteError } = await client.deleteUser(user.id);
+      if (deleteError) {
+        console.error("Account deletion failed");
+        return reply({ error: "deletion_failed" }, 500);
+      }
+
+      return reply({ ok: true, deleted: true }, 200);
+    } catch {
+      console.error("Account deletion request failed");
+      return reply({ error: "deletion_failed" }, 500);
+    }
+  };
+}
+
+if (import.meta.main) {
+  Deno.serve(
+    createDeleteAccountHandler({
+      client: createSupabaseAdminClient(),
+    }),
+  );
+}

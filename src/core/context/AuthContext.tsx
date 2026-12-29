@@ -24,6 +24,7 @@ import {
 import { canonicalizeAuthPhone, normalizeOtpCode, normalizeUzPhoneToE164, OTP_DIGIT_COUNT } from '@/core/utils/uzPhone';
 import { getJwtSessionId, touchDeviceSession } from '@/core/services/deviceSessions';
 import { disableWebPush } from '@/core/services/webPush';
+import { clearLocalLearnerCaches } from '@/data/repositories/SupabaseLearnerRepository';
 
 /** Roles stored in public.profiles.role (see admin_platform migration). */
 export const APP_ROLES = ['student', 'teacher', 'moderator', 'admin', 'super_admin'] as const;
@@ -64,6 +65,7 @@ interface AuthContextType {
   verifyPhoneOtp: (phone: string, code: string) => Promise<{ error: Error | null; profile?: UserProfile | null }>;
   signInWithGoogle: () => Promise<{ error: Error | null }>;
   signOut: (scope?: 'local' | 'global') => Promise<void>;
+  deleteAccount: () => Promise<{ error: Error | null }>;
   resetPassword: (email: string) => Promise<{ error: Error | null }>;
   resendConfirmation: (email: string) => Promise<{ error: Error | null }>;
   updatePassword: (newPassword: string) => Promise<{ error: Error | null }>;
@@ -973,6 +975,52 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     }
   };
 
+  const deleteAccount = async (): Promise<{ error: Error | null }> => {
+    if (!isSupabaseConfigured || isDemoMode) {
+      return { error: new LocalizedError('errors.unavailable') };
+    }
+    const targetUserId = session?.user.id ?? user?.id ?? profile?.id ?? null;
+    if (!targetUserId) {
+      return { error: new LocalizedError('profile.deleteAccountFailed') };
+    }
+    const request = authAction.current;
+    signingOut.current = request;
+    try {
+      const { data, error } = await supabase.functions.invoke('delete-account', {
+        body: { confirm: true },
+      });
+
+      if (error || !data || typeof data !== 'object' || (data as { ok?: unknown }).ok !== true) {
+        let errorCode: string | null = null;
+        if (data && typeof data === 'object' && typeof (data as { error?: unknown }).error === 'string') {
+          errorCode = (data as { error: string }).error;
+        } else if (error && typeof error === 'object' && 'context' in error) {
+          const ctx = (error as { context?: { json?: () => Promise<unknown> } }).context;
+          if (ctx && typeof ctx.json === 'function') {
+            const body = await ctx.json().catch(() => null);
+            if (body && typeof body === 'object' && typeof (body as { error?: unknown }).error === 'string') {
+              errorCode = (body as { error: string }).error;
+            }
+          }
+        }
+        if (errorCode === 'last_super_admin_protected') {
+          return { error: new LocalizedError('profile.deleteAccountLastSuperAdmin') };
+        }
+        return { error: new LocalizedError('profile.deleteAccountFailed') };
+      }
+
+      await disableWebPush(targetUserId).catch(() => {});
+      clearLocalLearnerCaches(targetUserId);
+      await supabase.auth.signOut({ scope: 'local' }).catch(() => {});
+      if (authAction.current === request) clearAuthState();
+      return { error: null };
+    } catch {
+      return { error: new LocalizedError('profile.deleteAccountFailed') };
+    } finally {
+      if (signingOut.current === request) signingOut.current = null;
+    }
+  };
+
   const resetPassword = async (email: string) => {
     if (!isSupabaseConfigured) {
       return { error: new LocalizedError('errors.demoRecovery') };
@@ -1118,6 +1166,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         verifyPhoneOtp,
         signInWithGoogle,
         signOut,
+        deleteAccount,
         resetPassword,
         resendConfirmation,
         updatePassword,

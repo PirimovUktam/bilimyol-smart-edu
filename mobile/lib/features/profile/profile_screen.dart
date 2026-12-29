@@ -6,6 +6,7 @@ import 'package:go_router/go_router.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../app/providers.dart';
+import '../../core/auth/account_deletion_service.dart';
 import '../../core/auth/auth_error_message.dart';
 import '../../core/auth/demo_session.dart';
 import '../../core/config/supabase_config.dart';
@@ -43,6 +44,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
   bool _isLoggingOut = false;
   bool _isResetting = false;
   bool _isSendingReset = false;
+  bool _isDeletingAccount = false;
 
   Future<void> _editProfile(LearnerProfile profile, {required bool demo}) async {
     final s = _profileStrings(context);
@@ -120,6 +122,49 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
     }
   }
 
+  Future<void> _handleDeleteAccount(String userId) async {
+    if (_isDeletingAccount || _isLoggingOut || demoSessionActive.value) return;
+    final s = _profileStrings(context);
+    final container = ProviderScope.containerOf(context, listen: false);
+    final deletionService = ref.read(accountDeletionServiceProvider);
+    final deleted = await showDialog<bool>(
+      context: context,
+      barrierDismissible: false,
+      builder: (_) => _DeleteAccountDialog(
+        strings: s,
+        onConfirmDelete: deletionService.deleteCurrentAccount,
+      ),
+    );
+    if (deleted != true || !mounted) return;
+    setState(() => _isDeletingAccount = true);
+    try {
+      try {
+        await ref.read(nativeNotificationsProvider)?.disable();
+      } on Object {
+        // Device cleanup must not block post-deletion sign-out.
+      }
+      try {
+        await ref.read(localStorageServiceProvider).clearFlashcardSrsCache(userId);
+      } on Object {
+        // Local cache cleanup is best-effort.
+      }
+      try {
+        await SupabaseConfig.client?.auth.signOut(scope: SignOutScope.local);
+      } on Object {
+        // Server user is already removed; local sign-out failure must not block redirect.
+      }
+      container.invalidate(learnerStateNotifierProvider);
+      container.invalidate(courseStateNotifierProvider);
+      container.invalidate(roadmapStateNotifierProvider);
+      container.invalidate(placementStateNotifierProvider);
+      container.invalidate(lessonSessionNotifierProvider);
+      container.invalidate(notificationFeedNotifierProvider);
+      if (mounted) context.go('/login');
+    } finally {
+      if (mounted) setState(() => _isDeletingAccount = false);
+    }
+  }
+
   Future<void> _sendPasswordReset() async {
     final auth = SupabaseConfig.client?.auth;
     final user = auth?.currentUser;
@@ -174,7 +219,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
     );
     final settings = ref.watch(appSettingsProvider);
     final demo = demoSessionActive.value;
-    final user = demo ? null : SupabaseConfig.client?.auth.currentUser;
+    final signedInAccount = demo ? null : ref.watch(signedInAccountProvider);
     final largeText = MediaQuery.textScalerOf(context).scale(1) > 1.35;
 
     return Scaffold(
@@ -214,8 +259,8 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                   final account = _account(
                     settings,
                     demo: demo,
-                    signedIn: user != null,
-                    email: user?.email,
+                    signedInUserId: signedInAccount?.id,
+                    email: signedInAccount?.email,
                   );
                   return SingleChildScrollView(
                     padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
@@ -440,9 +485,10 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
   Widget _account(
     AppSettingsState settings, {
     required bool demo,
-    required bool signedIn,
+    required String? signedInUserId,
     required String? email,
   }) {
+    final signedIn = signedInUserId != null;
     final s = _profileStrings(context);
     final c = AppSemanticColors.of(context);
     final notifier = ref.read(appSettingsProvider.notifier);
@@ -546,7 +592,130 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
             color: Colors.white,
           ),
           isLoading: _isLoggingOut,
-          onPressed: _handleLogout,
+          onPressed: _isDeletingAccount ? null : _handleLogout,
+        ),
+        if (signedIn && !demo)
+          AppButton(
+            key: const Key('delete_account_button'),
+            text: s.deleteAccountAction,
+            isFullWidth: true,
+            variant: AppButtonVariant.outline,
+            leftIcon: Icon(
+              Icons.delete_forever_rounded,
+              size: 18,
+              color: Theme.of(context).colorScheme.error,
+            ),
+            isLoading: _isDeletingAccount,
+            onPressed: _isLoggingOut
+                ? null
+                : () => _handleDeleteAccount(signedInUserId),
+          ),
+      ],
+    );
+  }
+}
+
+class _DeleteAccountDialog extends StatefulWidget {
+  const _DeleteAccountDialog({
+    required this.strings,
+    required this.onConfirmDelete,
+  });
+
+  final AppStrings strings;
+  final Future<void> Function() onConfirmDelete;
+
+  @override
+  State<_DeleteAccountDialog> createState() => _DeleteAccountDialogState();
+}
+
+class _DeleteAccountDialogState extends State<_DeleteAccountDialog> {
+  bool _confirmed = false;
+  bool _submitting = false;
+  String? _error;
+
+  Future<void> _submit() async {
+    if (!_confirmed || _submitting) return;
+    setState(() {
+      _submitting = true;
+      _error = null;
+    });
+    try {
+      await widget.onConfirmDelete();
+      if (mounted) Navigator.of(context).pop(true);
+    } on AccountDeletionException catch (e) {
+      if (!mounted) return;
+      setState(() {
+        _submitting = false;
+        _error = e.code == 'last_super_admin_protected'
+            ? widget.strings.deleteAccountLastSuperAdmin
+            : widget.strings.deleteAccountFailed;
+      });
+    } on Object {
+      if (!mounted) return;
+      setState(() {
+        _submitting = false;
+        _error = widget.strings.deleteAccountFailed;
+      });
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final s = widget.strings;
+    final errorColor = Theme.of(context).colorScheme.error;
+    return AlertDialog(
+      title: Text(s.deleteAccountTitle),
+      content: SingleChildScrollView(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          spacing: 12,
+          children: [
+            Text(s.deleteAccountWarning),
+            CheckboxListTile(
+              key: const Key('delete_account_confirm_checkbox'),
+              contentPadding: EdgeInsets.zero,
+              controlAffinity: ListTileControlAffinity.leading,
+              value: _confirmed,
+              onChanged: _submitting
+                  ? null
+                  : (value) => setState(() => _confirmed = value == true),
+              title: Text(
+                s.deleteAccountCheckbox,
+                style: Theme.of(context).textTheme.bodyMedium,
+              ),
+            ),
+            if (_error != null)
+              Text(
+                _error!,
+                key: const Key('delete_account_error_text'),
+                style: TextStyle(
+                  color: errorColor,
+                  fontWeight: FontWeight.w600,
+                ),
+              ),
+          ],
+        ),
+      ),
+      actions: [
+        TextButton(
+          onPressed: _submitting ? null : () => Navigator.of(context).pop(false),
+          child: Text(s.cancel),
+        ),
+        FilledButton(
+          key: const Key('delete_account_confirm_button'),
+          style: FilledButton.styleFrom(backgroundColor: errorColor),
+          onPressed: (_confirmed && !_submitting) ? _submit : null,
+          child: _submitting
+              ? const SizedBox(
+                  width: 18,
+                  height: 18,
+                  child: CircularProgressIndicator(
+                    strokeWidth: 2,
+                    color: Colors.white,
+                  ),
+                )
+              : Text(s.deleteAccountConfirmAction),
         ),
       ],
     );

@@ -32,6 +32,7 @@ export function LegalPageView({
         { title: t('legal.privacyCollectTitle'), body: t('legal.privacyCollectBody') },
         { title: t('legal.privacyUseTitle'), body: t('legal.privacyUseBody') },
         { title: t('legal.privacyStorageTitle'), body: t('legal.privacyStorageBody') },
+        { title: t('legal.privacySubprocessorsTitle'), body: t('legal.privacySubprocessorsBody') },
         { title: t('legal.privacyMinorsTitle'), body: t('legal.privacyMinorsBody') },
         { title: t('legal.privacyContactTitle'), body: t('legal.privacyContactBody') },
       ]

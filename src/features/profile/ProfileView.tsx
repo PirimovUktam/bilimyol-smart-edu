@@ -1,7 +1,7 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import {
   Bell, BookOpen, ChartNoAxesCombined, ChevronRight, Compass, HelpCircle, KeyRound, LogOut, MonitorSmartphone, Settings2, ShieldCheck,
-  Trophy, UserRound, type LucideIcon,
+  Trash2, Trophy, UserRound, type LucideIcon,
 } from 'lucide-react';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useCourseStore } from '@/app/store/useCourseStore';
@@ -447,11 +447,14 @@ function LearningProgress({ learner, course }: { learner: LearnerProfile | null;
 
 function AccountSettings({ onSignOut, onReplayTour, onOpenHelp }: Pick<ProfileViewProps, 'onSignOut' | 'onReplayTour' | 'onOpenHelp'>) {
   const { t } = useTranslation();
-  const { profile, session, signOut, resetPassword, isDemoMode } = useAuth();
+  const { profile, session, signOut, deleteAccount, resetPassword, isDemoMode } = useAuth();
   const [securityStatus, setSecurityStatus] = useState('');
   const [securityError, setSecurityError] = useState('');
-  const [securityAction, setSecurityAction] = useState<'email' | 'exit' | null>(null);
+  const [securityAction, setSecurityAction] = useState<'email' | 'exit' | 'delete' | null>(null);
   const [confirmExit, setConfirmExit] = useState(false);
+  const [confirmDelete, setConfirmDelete] = useState(false);
+  const [deleteConfirmed, setDeleteConfirmed] = useState(false);
+  const [deleteError, setDeleteError] = useState('');
   const [devicesOpen, setDevicesOpen] = useState(false);
   const isAdmin = isStaffRole(profile?.role);
 
@@ -484,6 +487,33 @@ function AccountSettings({ onSignOut, onReplayTour, onOpenHelp }: Pick<ProfileVi
     }
   };
 
+  const openDeleteModal = () => {
+    setDeleteConfirmed(false);
+    setDeleteError('');
+    setConfirmDelete(true);
+  };
+
+  const confirmAccountDeletion = async () => {
+    if (!deleteConfirmed || securityAction !== null) return;
+    setDeleteError('');
+    setSecurityStatus('');
+    setSecurityError('');
+    setSecurityAction('delete');
+    try {
+      const { error } = await deleteAccount();
+      if (error) {
+        setDeleteError(error instanceof LocalizedError ? t(error.messageKey) : t('profile.deleteAccountFailed'));
+        return;
+      }
+      setConfirmDelete(false);
+      onSignOut();
+    } catch {
+      setDeleteError(t('profile.deleteAccountFailed'));
+    } finally {
+      setSecurityAction(null);
+    }
+  };
+
   return (
     <section className={sectionClass + ' lg:col-span-2'} aria-labelledby="profile-account">
       <SectionHeading id="profile-account" icon={Settings2} title={t('profile.settings')} />
@@ -506,6 +536,15 @@ function AccountSettings({ onSignOut, onReplayTour, onOpenHelp }: Pick<ProfileVi
               </Button>
               <Button variant="outline" size="sm" disabled={securityAction !== null} onClick={() => setConfirmExit(true)}>
                 {t('profile.logoutAll')}
+              </Button>
+              <Button
+                variant="danger"
+                size="sm"
+                disabled={securityAction !== null}
+                onClick={openDeleteModal}
+                leftIcon={<Trash2 aria-hidden="true" className="size-4" />}
+              >
+                {t('profile.deleteAccount')}
               </Button>
             </div>
           )}
@@ -552,6 +591,57 @@ function AccountSettings({ onSignOut, onReplayTour, onOpenHelp }: Pick<ProfileVi
           <Button variant="danger" isLoading={securityAction === 'exit'} onClick={() => void exit('global')}>{t('profile.logout')}</Button>
         </div>
       </Modal>
+
+      {!isDemoMode && (
+        <Modal
+          isOpen={confirmDelete}
+          title={t('profile.deleteAccountTitle')}
+          maxWidth="sm"
+          dismissable={securityAction !== 'delete'}
+          onClose={() => {
+            if (securityAction !== 'delete') setConfirmDelete(false);
+          }}
+        >
+          <div className="space-y-4">
+            <p id="profile-delete-warning" className="text-sm leading-relaxed text-slatefine">
+              {t('profile.deleteAccountWarning')}
+            </p>
+            <label
+              htmlFor="profile-delete-confirm-checkbox"
+              className="flex min-h-11 cursor-pointer items-start gap-3 rounded-xl border border-coral/30 bg-coral/5 p-3 text-sm font-semibold text-ink"
+            >
+              <input
+                id="profile-delete-confirm-checkbox"
+                type="checkbox"
+                checked={deleteConfirmed}
+                disabled={securityAction === 'delete'}
+                aria-describedby="profile-delete-warning"
+                className="mt-0.5 size-5 shrink-0 accent-coral"
+                onChange={(event) => setDeleteConfirmed(event.target.checked)}
+              />
+              <span>{t('profile.deleteAccountCheckbox')}</span>
+            </label>
+            <Feedback error={deleteError} status="" />
+            <div className="flex flex-wrap justify-end gap-2">
+              <Button
+                variant="ghost"
+                disabled={securityAction === 'delete'}
+                onClick={() => setConfirmDelete(false)}
+              >
+                {t('courses.cancel')}
+              </Button>
+              <Button
+                variant="danger"
+                disabled={!deleteConfirmed || securityAction !== null}
+                isLoading={securityAction === 'delete'}
+                onClick={() => void confirmAccountDeletion()}
+              >
+                {t('profile.deleteAccountConfirmAction')}
+              </Button>
+            </div>
+          </div>
+        </Modal>
+      )}
     </section>
   );
 }

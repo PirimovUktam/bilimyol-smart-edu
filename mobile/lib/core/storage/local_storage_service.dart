@@ -17,6 +17,10 @@ class LocalStorageService {
   static const String demoLearnerSnapshotKey = 'bilimyol.demo_learner_snapshot';
   static const String demoStartedLessonKey = 'bilimyol.demo_started_lesson';
   static const String pendingOAuthSignInKey = 'bilimyol.pending_oauth_sign_in';
+  static const String flashcardSrsCachePrefix = 'bilimyol.flashcard_srs.';
+
+  static String flashcardSrsCacheKey(String userId) =>
+      '$flashcardSrsCachePrefix$userId';
 
   SharedPreferences? _prefs;
   Future<SharedPreferences?>? _prefsFuture;
@@ -204,6 +208,15 @@ class LocalStorageService {
       setString(demoLearnerSnapshotKey, json);
 
   Future<void> clearDemoLearnerSnapshot() => remove(demoLearnerSnapshotKey);
+
+  Future<String?> getFlashcardSrsCache(String userId) =>
+      getString(flashcardSrsCacheKey(userId));
+
+  Future<void> setFlashcardSrsCache(String userId, String json) =>
+      setString(flashcardSrsCacheKey(userId), json);
+
+  Future<void> clearFlashcardSrsCache(String userId) =>
+      remove(flashcardSrsCacheKey(userId));
 
   Future<bool> reserveDemoLesson(String lessonId) async {
     await _resolvePrefs();
