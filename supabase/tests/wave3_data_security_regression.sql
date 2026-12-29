@@ -25,7 +25,7 @@ DECLARE
   v_blocking TEXT;
 BEGIN
   SELECT string_agg(
-    n.nspname || '.' || c.relname || ' (' || con.conname || ' -> ' || con.confdeltype || ')',
+    n.nspname::text || '.' || c.relname::text || ' (' || con.conname::text || ' -> ' || con.confdeltype::text || ')',
     ', '
   )
   INTO v_blocking
@@ -35,7 +35,7 @@ BEGIN
   WHERE con.contype = 'f'
     AND con.confrelid IN ('auth.users'::regclass, 'public.profiles'::regclass)
     AND n.nspname IN ('public', 'bilimyol_private')
-    AND con.confdeltype NOT IN ('c', 'n');
+    AND con.confdeltype::text NOT IN ('c', 'n');
 
   IF v_blocking IS NOT NULL THEN
     RAISE EXCEPTION 'ASSERT: blocking FK(s) without CASCADE/SET NULL on auth.users/profiles: %', v_blocking;
