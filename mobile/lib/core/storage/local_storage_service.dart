@@ -16,6 +16,7 @@ class LocalStorageService {
   static const String demoSessionActiveKey = 'bilimyol.demo_session_active';
   static const String demoLearnerSnapshotKey = 'bilimyol.demo_learner_snapshot';
   static const String demoStartedLessonKey = 'bilimyol.demo_started_lesson';
+  static const String pendingOAuthSignInKey = 'bilimyol.pending_oauth_sign_in';
 
   SharedPreferences? _prefs;
   Future<SharedPreferences?>? _prefsFuture;
@@ -187,6 +188,15 @@ class LocalStorageService {
 
   Future<void> setDemoSessionActive(bool active) =>
       setBool(demoSessionActiveKey, active);
+
+  bool getPendingOAuthSignInSync() =>
+      getBoolSync(pendingOAuthSignInKey, defaultValue: false);
+
+  Future<bool> getPendingOAuthSignIn() =>
+      getBool(pendingOAuthSignInKey, defaultValue: false);
+
+  Future<void> setPendingOAuthSignIn(bool pending) =>
+      setBool(pendingOAuthSignInKey, pending);
 
   Future<String?> getDemoLearnerSnapshot() => getString(demoLearnerSnapshotKey);
 

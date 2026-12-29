@@ -30,6 +30,11 @@ class ActiveLearningTracker {
     if (this.tracking) this.tracking.lessonId = lessonId;
   }
 
+  flush(): void {
+    this.recordInteraction();
+    void this.sendHeartbeat();
+  }
+
   stop(): void {
     if (!this.tracking) return;
     window.clearInterval(this.tracking.timer);

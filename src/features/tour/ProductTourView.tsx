@@ -35,6 +35,7 @@ export interface ProductTourViewProps {
   onComplete: () => void;
   onSkip: () => void;
   onOpenGame: () => void;
+  onLogin?: () => void;
 }
 
 type MiniOption = 'am' | 'is' | 'are';
@@ -46,6 +47,7 @@ export function ProductTourView({
   onComplete,
   onSkip,
   onOpenGame,
+  onLogin,
 }: ProductTourViewProps) {
   const { t } = useTranslation();
   const prefersReducedMotion = usePrefersReducedMotion();
@@ -141,6 +143,16 @@ export function ProductTourView({
             >
               {t('tour.skip')}
             </button>
+            {onLogin && (
+              <button
+                type="button"
+                data-testid="tour-login-btn"
+                onClick={onLogin}
+                className="inline-flex min-h-11 shrink-0 cursor-pointer items-center whitespace-nowrap rounded-xl border border-brand/35 bg-brand/10 px-2.5 text-xs font-bold text-brand-dark transition-colors hover:bg-brand/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand sm:px-3.5 sm:text-sm"
+              >
+                {t('auth.login')}
+              </button>
+            )}
           </div>
         </div>
 

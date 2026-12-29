@@ -745,6 +745,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   ): Promise<{ error: Error | null; requiresEmailConfirmation?: boolean }> => {
     if (signingOut.current !== null) return { error: staleActionError() };
     if (!isSupabaseConfigured) return { error: new LocalizedError('errors.unavailable') };
+    if (password.trim().length < 8) return { error: new LocalizedError('auth.shortPassword') };
 
     const request = beginAuthAction(email);
     try {
@@ -1007,7 +1008,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     if (!isSupabaseConfigured || !recoveryId || recoveryId !== activeUserId.current) {
       return { error: new LocalizedError('errors.recoveryRequired') };
     }
-    if (newPassword.trim().length < 6) {
+    if (newPassword.trim().length < 8) {
       return { error: new LocalizedError('auth.shortPassword') };
     }
     try {

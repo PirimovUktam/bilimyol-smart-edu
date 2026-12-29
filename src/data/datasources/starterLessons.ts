@@ -5,16 +5,16 @@ export const STARTER_LESSONS: Record<string, Lesson> = {
   lesson_math_starter: {
     id: "lesson_math_starter",
     courseId: "course_math_01",
-    skillId: "skill_math_algebra",
+    skillId: "skill_math_addition",
     title: "Qöşiş va ayirişdan boşlaymiz",
     estimatedMinutes: 5,
     summary: "Qöşiş ikki guruhni birlaştiradi. Ayiriş guruhdan bir qismini olib taşlaydi.",
     steps: [
       { "id":"lesson_math_starter_read","stepNumber":1,"type":"concept","title":"Asosiy tuşunça","content":"Qöşiş ikki guruhni birlaştiradi. Ayiriş guruhdan bir qismini olib taşlaydi." },
       { "id":"lesson_math_starter_example","stepNumber":2,"type":"visual_example","title":"Birga misol köramiz","content":"Sizda 3 ta olma bor. Yana 2 ta olma olsangiz, jami 5 ta böladi. Yozilişi 3 + 2 = 5. Jami 5 tadan 2 tasini bersangiz, 5 − 2 = 3 ta qoladi." },
-      { "id":"lesson_math_starter_try","stepNumber":3,"type":"interactive_question","title":"Örganganingizni sinab köring","content":"Misoldan foydalanib bitta javobni tanlang.","interactiveQuestion":{"id":"q_lesson_math_starter_quiz","courseId":"course_math_01","skillId":"skill_math_algebra","text":"4 ta qalamga yana 2 ta qalam qöşilsa, jami neçta böladi?","options":["2","4","6","8"],"correctIndex":2,"difficulty":"easy","explanation":"4 ta va 2 ta qalamni birlaştiramiz. 4 + 2 = 6."} },
+      { "id":"lesson_math_starter_try","stepNumber":3,"type":"interactive_question","title":"Örganganingizni sinab köring","content":"Misoldan foydalanib bitta javobni tanlang.","interactiveQuestion":{"id":"q_lesson_math_starter_quiz","courseId":"course_math_01","skillId":"skill_math_addition","text":"4 ta qalamga yana 2 ta qalam qöşilsa, jami neçta böladi?","options":["2","4","6","8"],"correctIndex":2,"difficulty":"easy","explanation":"4 ta va 2 ta qalamni birlaştiramiz. 4 + 2 = 6."} },
     ],
-    reinforcementExercise: {"id":"q_lesson_math_starter_practice","courseId":"course_math_01","skillId":"skill_math_algebra","text":"6 ta daftardan 2 tasi olinsa, neçta qoladi?","options":["4","2","6","8"],"correctIndex":0,"difficulty":"easy","explanation":"6 − 2 = 4."},
+    reinforcementExercise: {"id":"q_lesson_math_starter_practice","courseId":"course_math_01","skillId":"skill_math_addition","text":"6 ta daftardan 2 tasi olinsa, neçta qoladi?","options":["4","2","6","8"],"correctIndex":0,"difficulty":"easy","explanation":"6 − 2 = 4."},
   },
   lesson_eng_starter: ENGLISH_A1_LESSONS['lesson_eng_starter'],
   lesson_logic_starter: {
@@ -35,7 +35,7 @@ export const STARTER_LESSONS: Record<string, Lesson> = {
   lesson_math_foundation_02: {
   "id": "lesson_math_foundation_02",
   "courseId": "course_math_01",
-  "skillId": "skill_math_algebra",
+  "skillId": "skill_math_multiplication",
   "title": "Teng guruhlar va köpaytiriş",
   "estimatedMinutes": 5,
   "summary": "Köpaytiriş teng sonlarni takror qöşişdir. 3 × 2 uçta 2 sonini qöşişni bildiradi.",
@@ -63,7 +63,7 @@ export const STARTER_LESSONS: Record<string, Lesson> = {
       "interactiveQuestion": {
         "id": "q_lesson_math_foundation_02",
         "courseId": "course_math_01",
-        "skillId": "skill_math_algebra",
+        "skillId": "skill_math_multiplication",
         "text": "Har birida 3 ta olma bölgan 2 savatda jami neçta olma bor?",
         "options": [
           "5",
@@ -79,7 +79,7 @@ export const STARTER_LESSONS: Record<string, Lesson> = {
   "reinforcementExercise": {
     "id": "q_lesson_math_foundation_02_practice",
     "courseId": "course_math_01",
-    "skillId": "skill_math_algebra",
+    "skillId": "skill_math_multiplication",
     "text": "Har birida 3 ta olma bölgan 2 savatda jami neçta olma bor?",
     "options": [
       "5",

@@ -520,9 +520,10 @@ function computeIntelligibility(spoken: string, targets: string[]): { score: num
 
 export const TurkishEditorialBadge: React.FC<{
   editorial?: TurkishEditorialStatus;
-  language: UiLanguage;
+  language: UiLanguage | 'en';
 }> = ({ editorial, language }) => {
   const isRu = language === 'ru';
+  const isEn = language === 'en';
   const isHumanApproved = Boolean(
     editorial &&
       editorial.humanReviewStatus === 'approved' &&
@@ -540,9 +541,11 @@ export const TurkishEditorialBadge: React.FC<{
     >
       <ShieldCheck className="size-3.5 shrink-0" aria-hidden="true" />
       {isHumanApproved
-        ? (isRu ? 'Одобрено экспертом ✓' : 'Ekspert tasdiqlagan ✓')
+        ? (isRu ? 'Одобрено экспертом ✓' : isEn ? 'Expert reviewed ✓' : 'Ekspert tasdiqlagan ✓')
         : (isRu
             ? 'AI-проверка ✓ · Ожидает проверки эксперта'
+            : isEn
+            ? 'AI-checked ✓ · Human philologist review pending'
             : 'AI tekşiruvi ✓ · Ekspert tekşiruvi kutilmoqda')}
     </span>
   );

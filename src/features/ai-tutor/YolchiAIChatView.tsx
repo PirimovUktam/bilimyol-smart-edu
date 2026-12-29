@@ -41,7 +41,13 @@ const TURKISH_ROLEPLAY_PROMPTS_RU = [
   { title: '🎓 TYS Konuşma (B2–C1): монолог и разбор ошибок по 5 шагам', icon: HelpCircle },
 ];
 
-export function YolchiAIChatView({ onStartLesson }: { onStartLesson: () => void }) {
+export function YolchiAIChatView({
+  onStartLesson,
+  onSignIn,
+}: {
+  onStartLesson: () => void;
+  onSignIn?: () => void;
+}) {
   const { t } = useTranslation();
   const { profile, isDemoMode } = useAuth();
   const course = useCourseStore((state) => state.activeCourse);
@@ -99,6 +105,7 @@ export function YolchiAIChatView({ onStartLesson }: { onStartLesson: () => void 
         questionSkillId={activeStepQuestion?.skillId}
         recentMistakes={recentMistakes}
         isDemoMode={isDemoMode}
+        onSignIn={onSignIn}
       />
     </div>
   );
@@ -117,6 +124,7 @@ export function TutorConversation({
   questionSkillId,
   recentMistakes,
   isDemoMode,
+  onSignIn,
   compact = false,
 }: {
   conversation: string;
@@ -131,6 +139,7 @@ export function TutorConversation({
   questionSkillId?: string;
   recentMistakes?: string[];
   isDemoMode: boolean;
+  onSignIn?: () => void;
   compact?: boolean;
 }) {
   const { t, language } = useTranslation();
@@ -225,7 +234,7 @@ export function TutorConversation({
       const normalizedQuestionId = questionId?.trim() || undefined;
       const response = await tutor.askTutor({
         message: text,
-        language: toContentLanguage(language),
+        language: isDemoMode ? language : toContentLanguage(language),
         courseId,
         skillId,
         lessonId,
@@ -286,7 +295,7 @@ export function TutorConversation({
             <div>
               <h2 className="heading font-extrabold">{t('tutor.chat')}</h2>
               <p className="break-words text-xs font-medium text-slatefine">
-                {isDemoMode ? t('tutor.demoAnswers') : topic ?? courseTitle ?? t('tutor.generalQuestions')}
+                {isDemoMode ? t('tutor.demoModeBadge') : topic ?? courseTitle ?? t('tutor.generalQuestions')}
               </p>
             </div>
           </div>
@@ -304,6 +313,22 @@ export function TutorConversation({
             >{t('tutor.newChat')}</Button>
           )}
         </div>
+        {isDemoMode && (
+          <div
+            data-testid="tutor-demo-banner"
+            className="flex flex-wrap items-center justify-between gap-2 border-b border-amber-500/30 bg-amber-500/10 px-4 py-2.5 text-xs sm:px-6"
+          >
+            <div className="min-w-0 flex-1 space-y-0.5">
+              <p className="font-bold text-ink">{t('tutor.demoModeBadge')}</p>
+              <p className="text-slatefine">{t('tutor.demoModeSignInHint')}</p>
+            </div>
+            {onSignIn && (
+              <Button size="sm" variant="primary" onClick={onSignIn} className="min-h-11 shrink-0">
+                {t('tutor.demoSignInCta')}
+              </Button>
+            )}
+          </div>
+        )}
         <div
           ref={stream}
           onScroll={(event) => {

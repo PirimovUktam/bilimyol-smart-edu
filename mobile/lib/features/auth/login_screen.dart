@@ -20,6 +20,7 @@ import '../../core/widgets/bilim_yol_logo.dart';
 import '../../core/widgets/yolchi_ai_mascot.dart';
 import '../../domain/personalization/learning_start.dart';
 import 'auth_error_banner.dart';
+import 'auth_legal_links.dart';
 
 class LoginScreen extends ConsumerStatefulWidget {
   const LoginScreen({super.key});
@@ -53,12 +54,13 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
-    _syncSuspendedNotice();
-    suspendedAccountNotice.addListener(_syncSuspendedNotice);
+    _syncNotices();
+    suspendedAccountNotice.addListener(_syncNotices);
+    authErrorNotice.addListener(_syncNotices);
   }
 
-  void _syncSuspendedNotice() {
-    final notice = suspendedAccountNotice.value;
+  void _syncNotices() {
+    final notice = suspendedAccountNotice.value ?? authErrorNotice.value;
     if (notice != null && notice.trim().isNotEmpty && mounted) {
       setState(() => _errorMsg = notice);
     }
@@ -68,7 +70,8 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
     _oauthCancelTimer?.cancel();
-    suspendedAccountNotice.removeListener(_syncSuspendedNotice);
+    suspendedAccountNotice.removeListener(_syncNotices);
+    authErrorNotice.removeListener(_syncNotices);
     _emailController.dispose();
     _passwordController.dispose();
     super.dispose();
@@ -78,10 +81,12 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed && _isGoogleLoading) {
       _oauthCancelTimer?.cancel();
-      _oauthCancelTimer = Timer(const Duration(seconds: 1), () {
+      // Only stop the button spinner if no session arrived yet; never clear
+      // pendingOAuthSignIn here because a slow 3G PKCE exchange may still complete.
+      _oauthCancelTimer = Timer(const Duration(milliseconds: 1500), () {
         if (!mounted) return;
-        if (SupabaseConfig.client?.auth.currentSession == null) {
-          pendingOAuthSignIn.value = false;
+        if (SupabaseConfig.client?.auth.currentSession == null &&
+            !finishingSignIn.value) {
           setState(() => _isGoogleLoading = false);
         }
       });
@@ -105,7 +110,10 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
     }
 
     final container = ProviderScope.containerOf(context, listen: false);
+    final storage = ref.read(localStorageServiceProvider);
     suspendedAccountNotice.value = null;
+    authErrorNotice.value = null;
+    setPendingOAuthSignIn(false, storage: storage);
     setState(() {
       _isLoading = true;
       _errorMsg = null;
@@ -146,8 +154,10 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
       return;
     }
 
+    final storage = ref.read(localStorageServiceProvider);
     suspendedAccountNotice.value = null;
-    pendingOAuthSignIn.value = true;
+    authErrorNotice.value = null;
+    setPendingOAuthSignIn(true, storage: storage);
     setState(() {
       _isGoogleLoading = true;
       _errorMsg = null;
@@ -161,14 +171,14 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
         queryParams: const {'prompt': 'select_account'},
       );
       if (!launched && mounted) {
-        pendingOAuthSignIn.value = false;
+        setPendingOAuthSignIn(false, storage: storage);
         setState(() {
           _isGoogleLoading = false;
           _errorMsg = s.googleSignInFailed;
         });
       }
     } catch (error) {
-      pendingOAuthSignIn.value = false;
+      setPendingOAuthSignIn(false, storage: storage);
       if (mounted) {
         setState(() {
           _isGoogleLoading = false;
@@ -588,6 +598,8 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
                     ),
                   ),
                   const SizedBox(height: 12),
+                  AuthLegalLinks(strings: s),
+                  const SizedBox(height: 4),
 
                   Center(
                     child: TextButton.icon(

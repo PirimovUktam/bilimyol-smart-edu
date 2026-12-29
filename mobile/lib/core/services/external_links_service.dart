@@ -7,6 +7,8 @@ class ExternalLinksService {
 
   static final Uri adminPanelUri = Uri.parse('https://bilimyol.uz/?view=admin');
   static final Uri ziyoParvoziUri = Uri.parse('https://bilimyol.uz/?view=game');
+  static final Uri privacyPolicyUri = Uri.parse('https://bilimyol.uz/privacy');
+  static final Uri termsOfServiceUri = Uri.parse('https://bilimyol.uz/terms');
 
   Future<bool> launchUrlInApp(Uri uri) async {
     try {
@@ -28,4 +30,8 @@ class ExternalLinksService {
   Future<bool> openAdminPanel() => launchUrlInApp(adminPanelUri);
 
   Future<bool> openZiyoParvozi() => launchUrlInApp(ziyoParvoziUri);
+
+  Future<bool> openPrivacyPolicy() => launchUrlInApp(privacyPolicyUri);
+
+  Future<bool> openTermsOfService() => launchUrlInApp(termsOfServiceUri);
 }

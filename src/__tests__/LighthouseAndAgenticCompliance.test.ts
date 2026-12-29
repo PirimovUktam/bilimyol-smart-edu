@@ -93,6 +93,8 @@ describe('Lighthouse Accessibility, Agentic Browsing, and Security Compliance', 
     const headerMap = Object.fromEntries(globalHeaders.map((h) => [h.key, h.value]));
 
     expect(headerMap['Content-Security-Policy']).toContain(`'${expectedSha}'`);
+    expect(headerMap['Content-Security-Policy']).toContain("worker-src 'self' blob:");
+    expect(headerMap['Permissions-Policy']).toContain('microphone=(self)');
     expect(headerMap['Cross-Origin-Opener-Policy']).toBe('same-origin');
     expect(headerMap['X-Frame-Options']).toBe('DENY');
     expect(headerMap['X-Content-Type-Options']).toBe('nosniff');

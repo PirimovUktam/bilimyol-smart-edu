@@ -1,5 +1,5 @@
 import { assertEquals } from 'jsr:@std/assert@1';
-import { createSendSmsHookHandler } from './index.ts';
+import { buildProviderFromEnv, createSendSmsHookHandler, InMemoryTokenCache } from './index.ts';
 import { maskPhoneForLog, normalizeUzE164, sha256Hex } from './phone.ts';
 import {
   EskizProvider,
@@ -252,4 +252,53 @@ Deno.test('createSendSmsHookHandler enforces HTTP method, signature, UZ phone, O
   assertEquals(logs[0].includes('901234567'), false);
   assertEquals(logs[0].includes('654321'), false);
   assertEquals(logs[0].includes('+99890*****67'), true);
+});
+
+Deno.test('buildProviderFromEnv wires shared TokenCache into EskizProvider so tokens are reused across calls and instances', async () => {
+  let loginCalls = 0;
+  let sendCalls = 0;
+  let now = 1_750_000_000_000;
+  const cache = new InMemoryTokenCache(() => now);
+
+  const fetcher: typeof fetch = (input, init) => {
+    const url = String(input);
+    if (url.endsWith('/api/auth/login')) {
+      loginCalls++;
+      return Promise.resolve(
+        new Response(JSON.stringify({ data: { token: `cached_tok_${loginCalls}` } }), { status: 200 }),
+      );
+    }
+    sendCalls++;
+    const auth = ((init as RequestInit | undefined)?.headers as Record<string, string>)?.Authorization;
+    assertEquals(auth, `Bearer cached_tok_${loginCalls}`);
+    return Promise.resolve(new Response(JSON.stringify({ id: `sms_${sendCalls}` }), { status: 200 }));
+  };
+
+  const envMap: Record<string, string> = {
+    SMS_PROVIDER: 'eskiz',
+    ESKIZ_EMAIL: 'ops@example.invalid',
+    ESKIZ_PASSWORD: 'fixture-password',
+    ESKIZ_FROM: '4546',
+  };
+  const getEnv = (key: string) => envMap[key];
+
+  // First EskizProvider instance logs in once and populates the shared cache.
+  const providerA = buildProviderFromEnv(getEnv, { cache, fetcher });
+  const res1 = await providerA.sendOtp('+998901234567', '111222');
+  assertEquals(res1.ok, true);
+  assertEquals(loginCalls, 1);
+
+  // Second EskizProvider instance sharing the module cache reuses cached_tok_1 with ZERO extra login calls.
+  const providerB = buildProviderFromEnv(getEnv, { cache, fetcher });
+  const res2 = await providerB.sendOtp('+998901234567', '333444');
+  assertEquals(res2.ok, true);
+  assertEquals(loginCalls, 1);
+  assertEquals(sendCalls, 2);
+
+  // Once the 29-day TTL elapses, a fresh instance re-authenticates automatically.
+  now += 30 * 24 * 60 * 60 * 1000;
+  const providerC = buildProviderFromEnv(getEnv, { cache, fetcher });
+  const res3 = await providerC.sendOtp('+998901234567', '555666');
+  assertEquals(res3.ok, true);
+  assertEquals(loginCalls, 2);
 });

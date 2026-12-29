@@ -25,6 +25,7 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
   NativeNotifications? _notifications;
   StreamSubscription<AuthState>? _authSub;
   bool _opening = false;
+  bool _completingOAuth = false;
 
   void _touchDeviceSessionIfSignedIn() {
     if (demoSessionActive.value) return;
@@ -32,7 +33,18 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
     unawaited(ref.read(deviceSessionsServiceProvider).touch());
   }
 
+  AppStrings _resolveErrorStrings() {
+    final isRu =
+        ref.read(appSettingsProvider).localeCode == 'ru' ||
+        WidgetsBinding.instance.platformDispatcher.locale.languageCode == 'ru';
+    return isRu ? AppStrings.ru : AppStrings.uz;
+  }
+
   Future<void> _completeOAuthSignIn() async {
+    if (_completingOAuth) return;
+    _completingOAuth = true;
+    final storage = ref.read(localStorageServiceProvider);
+    setPendingOAuthSignIn(false, storage: storage);
     try {
       final dest = await finishSignIn(
         ProviderScope.containerOf(context, listen: false),
@@ -41,14 +53,23 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
       appRouter.go(dest ?? '/login');
     } on AccountSuspendedException {
       if (!mounted) return;
-      final isRu =
-          ref.read(appSettingsProvider).localeCode == 'ru' ||
-          WidgetsBinding.instance.platformDispatcher.locale.languageCode ==
-              'ru';
+      final isRu = _resolveErrorStrings() == AppStrings.ru;
       suspendedAccountNotice.value ??= suspendedAccountMessage(isRu: isRu);
       appRouter.go('/login');
-    } catch (_) {
+    } catch (error) {
+      if (!mounted) return;
+      authErrorNotice.value = authErrorMessage(
+        error,
+        strings: _resolveErrorStrings(),
+      );
+      // Clear local session so GoRouter does not bounce /login back to /courses
+      // in an infinite loop while the profile failed to load.
+      try {
+        await SupabaseConfig.client?.auth.signOut(scope: SignOutScope.local);
+      } catch (_) {}
       if (mounted) appRouter.go('/login');
+    } finally {
+      _completingOAuth = false;
     }
   }
 
@@ -57,13 +78,23 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
     super.initState();
     WidgetsBinding.instance.addObserver(this);
     _touchDeviceSessionIfSignedIn();
+    // Recover an in-flight OAuth flow after Android process death once the
+    // deep link has already restored the Supabase session before initState.
+    if (pendingOAuthSignIn.value &&
+        SupabaseConfig.client?.auth.currentSession != null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) unawaited(_completeOAuthSignIn());
+      });
+    }
     _authSub = SupabaseConfig.client?.auth.onAuthStateChange.listen((state) {
       if (state.event == AuthChangeEvent.signedIn ||
           state.event == AuthChangeEvent.tokenRefreshed) {
         _touchDeviceSessionIfSignedIn();
       }
-      if (state.event == AuthChangeEvent.signedIn && pendingOAuthSignIn.value) {
-        pendingOAuthSignIn.value = false;
+      if (state.event == AuthChangeEvent.signedIn &&
+          (pendingOAuthSignIn.value ||
+              appRouter.routeInformationProvider.value.uri.path ==
+                  '/callback')) {
         unawaited(_completeOAuthSignIn());
       }
     });

@@ -53,7 +53,7 @@ export function RegisterView({ onNavigateLogin }: { onNavigateLogin: () => void 
     event.preventDefault();
     setError(null);
     if (!firstName.trim()) return setError(new LocalizedError('auth.enterName'));
-    if (password.trim().length < 6) return setError(new LocalizedError('auth.shortPassword'));
+    if (password.trim().length < 8) return setError(new LocalizedError('auth.shortPassword'));
     if (password !== confirmation) return setError(new LocalizedError('auth.mismatch'));
     setIsSubmitting(true);
     try {
@@ -93,7 +93,7 @@ export function RegisterView({ onNavigateLogin }: { onNavigateLogin: () => void 
           </label>
           <div>
             <label htmlFor="register-password" className="mb-1.5 block text-sm font-bold">{t('auth.password')}</label>
-            <PasswordInput id="register-password" value={password} required minLength={6} autoComplete="new-password"
+            <PasswordInput id="register-password" value={password} required minLength={8} autoComplete="new-password"
               placeholder={t('auth.sixCharacters')} onChange={(event) => setPassword(event.target.value)} />
           </div>
           <div>

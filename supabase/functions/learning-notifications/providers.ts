@@ -5,13 +5,15 @@ export type WebSubscription = {
   endpoint: string;
   keys: { p256dh: string; auth: string };
 };
+export type DeviceLocale = "uz" | "ru" | "en";
+
 export type Device = {
   id: string;
   user_id: string;
   transport: "web" | "fcm";
   address: string;
   subscription: WebSubscription | null;
-  locale: "uz" | "ru";
+  locale: DeviceLocale;
   refreshed_at: string;
   last_reminder_on: string | null;
 };

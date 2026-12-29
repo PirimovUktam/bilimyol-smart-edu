@@ -143,6 +143,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     showAIPanel,
     showReinforcementModal,
     isCompleted,
+    showCompletionModal,
     answeredQuestionIds,
     selfAssessmentByQuestionId,
     completedPracticeStepIds,
@@ -170,6 +171,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     openReinforcement,
     closeReinforcement,
     closeAIPanel,
+    openCompletionModal,
   } = useLessonStore();
 
   const [pickedOption, setPickedOption] = useState<number | null>(null);
@@ -1588,10 +1590,10 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                             </p>
                             <Button
                               size="sm"
-                              variant="coral"
+                              variant="outline"
                               onClick={currentLesson.requiresMastery ? reviewWorkedExample : openReinforcement}
                               rightIcon={<ArrowRight className="size-4" aria-hidden="true" />}
-                              className="min-h-11 font-bold"
+                              className="min-h-11 font-semibold"
                             >
                               {t(currentLesson.requiresMastery ? 'lesson.reviewExample' : 'lesson.remedialAction')}
                             </Button>
@@ -1602,21 +1604,21 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                           {t('adaptive.lessonImpactWrong')}
                         </p>
 
-                        <div className="flex flex-col sm:flex-row gap-2 mt-1">
+                        <div className="flex flex-wrap items-center gap-2 mt-1">
                           <Button
-                            variant="outline"
+                            variant="ghost"
                             size="sm"
                             onClick={openAIPanel}
                             leftIcon={<Sparkles className="w-4 h-4 text-brand" />}
-                            className="min-h-11 font-bold"
+                            className="min-h-11 font-semibold"
                           >{t('lesson.aiAnalysis')}</Button>
                           {consecutiveMistakes < 2 && (
                             <Button
-                              variant="coral"
+                              variant="outline"
                               size="sm"
                               onClick={currentLesson.requiresMastery ? reviewWorkedExample : openReinforcement}
                               rightIcon={<ArrowRight className="w-4 h-4" />}
-                              className="min-h-11 font-bold"
+                              className="min-h-11 font-semibold"
                             >{t(currentLesson.requiresMastery ? 'lesson.reviewExample' : 'tutor.reinforce')}</Button>
                           )}
                         </div>
@@ -1639,17 +1641,17 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       className="min-h-11 w-full sm:w-auto px-6 py-3 font-bold"
                     >{t('lesson.check')}</Button>
                   ) : (
-                    <div className="flex flex-wrap items-center gap-3 w-full sm:w-auto">
+                    <div className="flex flex-wrap items-center justify-end gap-3 w-full sm:w-auto">
                       {!lastAnswerResult?.isCorrect && variantStatus !== 'exhausted' && (
                         <Button
                           data-testid="retry-new-variant-btn"
-                          variant="outline"
+                          variant="primary"
                           size="md"
                           isLoading={variantStatus === 'loading'}
                           disabled={variantStatus === 'loading'}
                           onClick={() => void handleRetryExercise()}
                           leftIcon={<RotateCcw className="w-4 h-4" />}
-                          className="min-h-11 flex-1 sm:flex-none"
+                          className="min-h-11 flex-1 sm:flex-none font-bold"
                         >
                           {variantStatus === 'loading'
                             ? t('lesson.preparingVariant')
@@ -1658,16 +1660,17 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                             : t('lesson.retryWithNewVariant')}
                         </Button>
                       )}
-                      {canAdvanceAfterSubmit && (
+                      {canAdvanceAfterSubmit && (lastAnswerResult?.isCorrect || !isFinalStep) && (
                         <Button
-                          variant="gradient"
+                          data-testid={isCompleted && !showCompletionModal ? 'finish-lesson-btn' : undefined}
+                          variant={lastAnswerResult?.isCorrect ? 'gradient' : 'ghost'}
                           size="md"
-                          onClick={nextStep}
+                          onClick={isCompleted && !showCompletionModal ? openCompletionModal : nextStep}
                           isLoading={isCompletingLesson}
                           rightIcon={<ArrowRight className="w-4 h-4" />}
-                          className="min-h-11 flex-1 sm:flex-none font-black"
+                          className={`min-h-11 flex-1 sm:flex-none ${lastAnswerResult?.isCorrect ? 'font-black' : 'font-semibold'}`}
                         >
-                          {isSelfAssessed && isFinalStep ? t('lesson.complete') : t('lesson.nextQuestion')}
+                          {(isSelfAssessed || isCompleted) && isFinalStep ? t('lesson.complete') : t('lesson.nextQuestion')}
                         </Button>
                       )}
                     </div>
@@ -2124,7 +2127,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       />
 
       <LessonCompletionModal
-        isOpen={isCompleted}
+        isOpen={showCompletionModal}
         correctCount={correctAnswerCount}
         totalCount={currentLesson.steps.filter((step) => Boolean(step.interactiveQuestion)).length}
         lessonTitle={localizedLessonTitle}

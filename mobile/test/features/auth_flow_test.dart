@@ -3,17 +3,20 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:bilimyol_mobile/app/providers.dart';
+import 'package:bilimyol_mobile/app/router.dart';
 import 'package:bilimyol_mobile/core/auth/auth_error_message.dart';
 import 'package:bilimyol_mobile/core/auth/demo_session.dart';
 import 'package:bilimyol_mobile/core/auth/post_sign_in.dart';
 import 'package:bilimyol_mobile/core/config/supabase_config.dart';
 import 'package:bilimyol_mobile/core/l10n/app_strings.dart';
+import 'package:bilimyol_mobile/core/storage/local_storage_service.dart';
 import 'package:bilimyol_mobile/core/theme/app_theme.dart';
 import 'package:bilimyol_mobile/data/repositories/in_memory_course_repository.dart';
 import 'package:bilimyol_mobile/data/repositories/in_memory_learner_repository.dart';
 import 'package:bilimyol_mobile/data/repositories/in_memory_lesson_repository.dart';
 import 'package:bilimyol_mobile/domain/entities/learner_profile.dart';
 import 'package:bilimyol_mobile/features/auth/login_screen.dart';
+import 'package:bilimyol_mobile/features/auth/register_screen.dart';
 
 class _FixedProfileLearnerRepository extends InMemoryLearnerRepository {
   final LearnerProfile _profile;
@@ -222,6 +225,144 @@ void main() {
         throwsA(isA<AccountSuspendedException>()),
       );
       expect(suspendedAccountNotice.value, isNotNull);
+    });
+
+    test('resolveAppRedirect handles uz.bilimyol.mobile://auth/callback and guards while finishSignIn is executing', () {
+      // While finishSignIn is executing, redirect holds on current route (no /courses flash).
+      expect(
+        resolveAppRedirect(
+          path: '/login',
+          uri: Uri.parse('/login'),
+          recoveryActive: false,
+          isRemoteConfigured: true,
+          isLoggedIn: true,
+          isDemoActive: false,
+          isTourCompleted: true,
+          hasStartedAnyCourse: true,
+          isFinishingSignIn: true,
+        ),
+        isNull,
+      );
+
+      // Deep-link callback while OAuth exchange is pending stays on /callback spinner.
+      expect(
+        resolveAppRedirect(
+          path: '/callback',
+          uri: Uri.parse('uz.bilimyol.mobile://auth/callback?code=pkce_123'),
+          recoveryActive: false,
+          isRemoteConfigured: true,
+          isLoggedIn: false,
+          isDemoActive: false,
+          isTourCompleted: true,
+          hasStartedAnyCourse: false,
+          isPendingOAuth: true,
+        ),
+        isNull,
+      );
+
+      // Deep-link callback once signed in and finishSignIn done routes straight to /dashboard.
+      expect(
+        resolveAppRedirect(
+          path: '/callback',
+          uri: Uri.parse('uz.bilimyol.mobile://auth/callback?code=pkce_123'),
+          recoveryActive: false,
+          isRemoteConfigured: true,
+          isLoggedIn: true,
+          isDemoActive: false,
+          isTourCompleted: true,
+          hasStartedAnyCourse: true,
+          isFinishingSignIn: false,
+        ),
+        '/dashboard',
+      );
+
+      // Bare unauthenticated /callback with no pending OAuth routes cleanly to /login.
+      expect(
+        resolveAppRedirect(
+          path: '/callback',
+          uri: Uri.parse('uz.bilimyol.mobile://auth/callback'),
+          recoveryActive: false,
+          isRemoteConfigured: true,
+          isLoggedIn: false,
+          isDemoActive: false,
+          isTourCompleted: true,
+          hasStartedAnyCourse: false,
+          isPendingOAuth: false,
+        ),
+        '/login',
+      );
+    });
+
+    test('pendingOAuthSignIn persists across SharedPreferences process restarts', () async {
+      SharedPreferences.setMockInitialValues({});
+      final storageBeforeKill = await LocalStorageService.load();
+      setPendingOAuthSignIn(true, storage: storageBeforeKill);
+      await storageBeforeKill.setPendingOAuthSignIn(true);
+
+      // Simulate fresh process reload reading the same SharedPreferences store.
+      final storageAfterRestart = await LocalStorageService.load();
+      expect(storageAfterRestart.getPendingOAuthSignInSync(), isTrue);
+
+      setPendingOAuthSignIn(false, storage: storageAfterRestart);
+      await storageAfterRestart.setPendingOAuthSignIn(false);
+      final storageCleared = await LocalStorageService.load();
+      expect(storageCleared.getPendingOAuthSignInSync(), isFalse);
+    });
+
+    testWidgets('LoginScreen displays authErrorNotice in AuthErrorBanner instead of silent loop', (tester) async {
+      authErrorNotice.value = null;
+      addTearDown(() => authErrorNotice.value = null);
+
+      await tester.pumpWidget(_buildLoginTestApp(const Locale('uz')));
+      await tester.pumpAndSettle();
+
+      authErrorNotice.value = 'Sessiyani tiklab bölmadi.';
+      await tester.pumpAndSettle();
+
+      expect(find.text('Sessiyani tiklab bölmadi.'), findsOneWidget);
+      expect(find.byKey(const ValueKey('auth-legal-terms-link')), findsOneWidget);
+      expect(find.byKey(const ValueKey('auth-legal-privacy-link')), findsOneWidget);
+    });
+
+    testWidgets('RegisterScreen shows Google button, legal links, and enforces 8-char min password', (tester) async {
+      final previousRemote = SupabaseConfig.hasRemoteConfiguration;
+      SupabaseConfig.hasRemoteConfiguration = true;
+      addTearDown(() => SupabaseConfig.hasRemoteConfiguration = previousRemote);
+
+      await tester.pumpWidget(
+        ProviderScope(
+          child: MaterialApp(
+            theme: AppTheme.lightTheme,
+            locale: const Locale('uz'),
+            supportedLocales: AppStrings.supportedLocales,
+            localizationsDelegates: AppStrings.localizationsDelegates,
+            home: const RegisterScreen(),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      final googleFinder = find.byKey(const ValueKey('register-google-sign-in-button'));
+      expect(googleFinder, findsOneWidget);
+      expect(tester.getRect(googleFinder).height, greaterThanOrEqualTo(48));
+
+      expect(find.byKey(const ValueKey('auth-legal-terms-link')), findsOneWidget);
+      expect(find.byKey(const ValueKey('auth-legal-privacy-link')), findsOneWidget);
+
+      // 7-character password must be rejected by the 8-char minimum validator.
+      final fields = find.byType(TextField);
+      await tester.enterText(fields.at(0), 'Dilshod');
+      await tester.enterText(fields.at(1), 'dilshod@example.com');
+      await tester.enterText(fields.at(2), '1234567');
+      await tester.enterText(fields.at(3), '1234567');
+      await tester.pump();
+
+      final submitBtn = find.text(AppStrings.uz.createAccountAction);
+      await tester.ensureVisible(submitBtn);
+      await tester.tap(submitBtn);
+      await tester.pumpAndSettle();
+
+      expect(find.text(AppStrings.uz.shortPassword8Error), findsOneWidget);
     });
   });
 }

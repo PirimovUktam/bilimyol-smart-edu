@@ -12,7 +12,8 @@ function notificationUrl(data) {
   return '/?' + params;
 }
 
-const cacheName = 'bilimyol-app-v2';
+const SW_CACHE_VERSION = 'v3'; // stamped per production build by Vite
+const cacheName = `bilimyol-app-${SW_CACHE_VERSION}`;
 const cacheable = new Set(['script', 'style', 'font', 'image', 'manifest']);
 const immutableAsset = /^\/assets\/.+-[A-Za-z0-9_-]{8,}\.(?:js|css|woff2)$/;
 

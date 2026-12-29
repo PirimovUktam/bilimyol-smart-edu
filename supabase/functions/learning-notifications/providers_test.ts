@@ -1,4 +1,16 @@
-import { nativeAddress, readSubscription, webAddress } from "./providers.ts";
+import {
+  buildPushMessage,
+  createLearningNotificationsHandler,
+  normalizeLocale,
+  type NotificationDbClient,
+} from "./index.ts";
+import {
+  type Device,
+  nativeAddress,
+  type PushMessage,
+  readSubscription,
+  webAddress,
+} from "./providers.ts";
 
 Deno.test("browser endpoints must belong to HTTPS push services", () => {
   for (
@@ -52,5 +64,178 @@ Deno.test("registration accepts only expected key lengths and FCM token syntax",
     nativeAddress("https://example.invalid/token")
   ) {
     throw new Error("FCM token parsing differs from the contract");
+  }
+});
+
+Deno.test("normalizeLocale and buildPushMessage support uz, ru, and en locales", () => {
+  if (normalizeLocale("en") !== "en") throw new Error("Expected 'en'");
+  if (normalizeLocale("ru") !== "ru") throw new Error("Expected 'ru'");
+  if (normalizeLocale("uz") !== "uz") throw new Error("Expected 'uz'");
+  if (normalizeLocale("fr") !== "uz") throw new Error("Unknown locale must fall back to 'uz'");
+
+  const enDevice: Device = {
+    id: "dev_en_1",
+    user_id: "00000000-0000-4000-8000-000000000001",
+    transport: "fcm",
+    address: "fcm:abcdefghijklmnop",
+    subscription: null,
+    locale: "en",
+    refreshed_at: "2026-12-29T00:00:00Z",
+    last_reminder_on: "2026-12-29",
+  };
+  const daily = buildPushMessage(enDevice, { course_id: "course_eng_01", lesson_id: "lesson_eng_starter" }, true);
+  if (daily.title !== "Study reminder" || !daily.body.includes("today's goal")) {
+    throw new Error(`Unexpected EN daily copy: ${JSON.stringify(daily)}`);
+  }
+  const testMsg = buildPushMessage(enDevice, null, false);
+  if (!testMsg.body.includes("test notification")) {
+    throw new Error(`Unexpected EN test copy: ${JSON.stringify(testMsg)}`);
+  }
+});
+
+Deno.test("handler denies suspended accounts on register/test and skips them on dispatch", async () => {
+  const secret = "dispatcher-secret-value-at-least-32-chars!";
+  const statuses = new Map<string, string>([
+    ["user-active", "active"],
+    ["user-suspended", "suspended"],
+  ]);
+  const upserted: Array<{ user_id: string; locale: string }> = [];
+  const delivered: Array<{ userId: string; message: PushMessage }> = [];
+
+  const mockDb: NotificationDbClient = {
+    getUser: (token) =>
+      Promise.resolve({
+        user: token === "tok-active"
+          ? { id: "user-active" }
+          : token === "tok-suspended"
+          ? { id: "user-suspended" }
+          : null,
+        error: null,
+      }),
+    getAccountStatus: (userId) => Promise.resolve(statuses.get(userId) ?? null),
+    getActiveUserIds: (userIds) =>
+      Promise.resolve(new Set(userIds.filter((id) => statuses.get(id) === "active"))),
+    getPushTarget: () => Promise.resolve({ course_id: "course_math_01" }),
+    claimReminders: () =>
+      Promise.resolve([
+        {
+          id: "dev_1",
+          user_id: "user-active",
+          transport: "fcm",
+          address: "fcm:active-device-token-1234",
+          subscription: null,
+          locale: "en",
+          refreshed_at: "2026-12-29T00:00:00Z",
+          last_reminder_on: "2026-12-29",
+        },
+        {
+          id: "dev_2",
+          user_id: "user-suspended",
+          transport: "fcm",
+          address: "fcm:suspended-device-token-1234",
+          subscription: null,
+          locale: "uz",
+          refreshed_at: "2026-12-29T00:00:00Z",
+          last_reminder_on: "2026-12-29",
+        },
+      ]),
+    upsertDevice: (row) => {
+      upserted.push({ user_id: row.user_id, locale: row.locale });
+      return Promise.resolve();
+    },
+    deleteDevice: () => Promise.resolve(),
+    deleteExpiredDevice: () => Promise.resolve(),
+    scheduleRetry: () => Promise.resolve(),
+    claimTestDevice: (userId) =>
+      Promise.resolve({
+        id: "dev_test",
+        user_id: userId,
+        transport: "fcm",
+        address: "fcm:test-device-token-1234",
+        subscription: null,
+        locale: "en",
+        refreshed_at: "2026-12-29T00:00:00Z",
+        last_reminder_on: null,
+      }),
+  };
+
+  const handler = createLearningNotificationsHandler({
+    client: mockDb,
+    deliverFn: (device, message) => {
+      delivered.push({ userId: device.user_id, message });
+      return Promise.resolve("sent");
+    },
+    isWebReady: true,
+    isFcmReady: true,
+    secret,
+  });
+
+  // Suspended account rejected with 403 on register
+  const suspendedReg = await handler(
+    new Request("https://bilimyol.uz/functions/v1/learning-notifications", {
+      method: "POST",
+      headers: { Authorization: "Bearer tok-suspended", "Content-Type": "application/json" },
+      body: JSON.stringify({
+        action: "register",
+        transport: "fcm",
+        token: "fcm:suspended-device-token-1234",
+        locale: "en",
+      }),
+    }),
+  );
+  if (suspendedReg.status !== 403) {
+    throw new Error(`Expected 403 for suspended register, got ${suspendedReg.status}`);
+  }
+
+  // Suspended account rejected with 403 on test push
+  const suspendedTest = await handler(
+    new Request("https://bilimyol.uz/functions/v1/learning-notifications", {
+      method: "POST",
+      headers: { Authorization: "Bearer tok-suspended", "Content-Type": "application/json" },
+      body: JSON.stringify({
+        action: "test",
+        transport: "fcm",
+        token: "fcm:suspended-device-token-1234",
+      }),
+    }),
+  );
+  if (suspendedTest.status !== 403) {
+    throw new Error(`Expected 403 for suspended test, got ${suspendedTest.status}`);
+  }
+
+  // Active account registers with 'en' locale cleanly
+  const activeReg = await handler(
+    new Request("https://bilimyol.uz/functions/v1/learning-notifications", {
+      method: "POST",
+      headers: { Authorization: "Bearer tok-active", "Content-Type": "application/json" },
+      body: JSON.stringify({
+        action: "register",
+        transport: "fcm",
+        token: "fcm:active-device-token-1234",
+        locale: "en",
+      }),
+    }),
+  );
+  if (activeReg.status !== 200) {
+    throw new Error(`Expected 200 for active register, got ${activeReg.status}`);
+  }
+  if (upserted.length !== 1 || upserted[0].locale !== "en") {
+    throw new Error(`Expected 'en' upsert, got ${JSON.stringify(upserted)}`);
+  }
+
+  // Dispatch delivers only to active user in EN and skips suspended user
+  const dispatchRes = await handler(
+    new Request("https://bilimyol.uz/functions/v1/learning-notifications", {
+      method: "POST",
+      headers: { "x-dispatch-secret": secret, "Content-Type": "application/json" },
+      body: JSON.stringify({ action: "dispatch" }),
+    }),
+  );
+  const dispatchBody = await dispatchRes.json() as { claimed: number; sent: number; skipped: number };
+  if (dispatchBody.claimed !== 2 || dispatchBody.sent !== 1 || dispatchBody.skipped !== 1) {
+    throw new Error(`Unexpected dispatch result: ${JSON.stringify(dispatchBody)}`);
+  }
+  if (delivered.length !== 1 || delivered[0].userId !== "user-active" || delivered[0].message.title !== "Study reminder") {
+    throw new Error(`Unexpected delivered messages: ${JSON.stringify(delivered)}`);
   }
 });

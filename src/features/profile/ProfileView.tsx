@@ -9,7 +9,7 @@ import { isStaffRole, useAuth, type UserProfile } from '@/core/context/AuthConte
 import { LocalizedError } from '@/core/locales/LocalizedError';
 import type { MessageKey } from '@/core/locales/messages';
 import { useTranslation } from '@/core/locales/useTranslation';
-import { usePreferences, toContentLanguage, type Language } from '@/core/preferences/preferences';
+import { usePreferences, type Language } from '@/core/preferences/preferences';
 import { getConnectedAuthProviders, type ConnectedAuthProvider } from '@/core/utils/accountLinking';
 import { formatUzPhoneDisplay } from '@/core/utils/uzPhone';
 import { disableWebPush, enableWebPush, getWebPushStatus, testWebPush, type WebPushStatus } from '@/core/services/webPush';
@@ -688,7 +688,7 @@ function DevicePushPreferences({ accountId, remindersEnabled }: { accountId: str
     setError(false);
     setTestSent(false);
     try {
-      if (next === 'enable') await enableWebPush(accountId, toContentLanguage(language));
+      if (next === 'enable') await enableWebPush(accountId, language);
       else if (next === 'disable') await disableWebPush(accountId);
       else {
         await testWebPush(accountId);

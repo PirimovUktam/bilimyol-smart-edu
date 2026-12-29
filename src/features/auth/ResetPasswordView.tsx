@@ -42,6 +42,7 @@ export function ResetPasswordView({ onNavigateLogin, onNavigateForgotPassword }:
     event.preventDefault();
     setError(null);
     clearAuthLinkError?.();
+    if (password.trim().length < 8) return setError(new LocalizedError('auth.shortPassword'));
     if (password !== confirmation) return setError(new LocalizedError('auth.mismatch'));
     setSubmitting(true);
     try {
@@ -88,7 +89,7 @@ export function ResetPasswordView({ onNavigateLogin, onNavigateForgotPassword }:
         <form onSubmit={submit} className="space-y-4">
           <div>
             <label htmlFor="reset-password" className="mb-1.5 block text-sm font-bold">{t('auth.newPassword')}</label>
-            <PasswordInput id="reset-password" value={password} minLength={6} required autoComplete="new-password"
+            <PasswordInput id="reset-password" value={password} minLength={8} required autoComplete="new-password"
               onChange={(event) => setPassword(event.target.value)} />
           </div>
           <div>

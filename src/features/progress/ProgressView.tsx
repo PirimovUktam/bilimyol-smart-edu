@@ -1,4 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
+import { formatCount } from '@/core/locales/pluralize';
 import { useEffect, useState } from 'react';
 import { ArrowRight, BookOpenCheck, ChartNoAxesCombined, CheckCircle2, Clock, Flame, RefreshCw, Sparkles, Target, TrendingUp, Trophy, XCircle, Zap, type LucideIcon } from 'lucide-react';
 import { useCourseStore } from '@/app/store/useCourseStore';
@@ -25,7 +26,7 @@ interface ProgressViewProps {
 }
 
 export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeMap }: ProgressViewProps) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const activeCourse = useCourseStore((state) => state.activeCourse);
   const courses = useCourseStore((state) => state.courses);
   const skills = useCourseStore((state) => state.activeCourseSkills);
@@ -292,7 +293,8 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
                       <strong className="heading font-extrabold">{course.title}</strong>
                       {course.lessons.length > 0 && (
                         <Badge variant="indigo" size="sm">
-                          {lessonCount} / {course.lessons.length}{t('courses.lesson')}</Badge>
+                          {lessonCount} / {formatCount(language, 'lesson', course.lessons.length)}
+                        </Badge>
                       )}
                     </div>
                     {scored ? (

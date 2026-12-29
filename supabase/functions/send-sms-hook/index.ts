@@ -5,7 +5,35 @@ import {
   TelegramGatewayProvider,
   verifyStandardWebhookSignature,
   type SmsProvider,
+  type TokenCache,
 } from './providers.ts';
+
+export class InMemoryTokenCache implements TokenCache {
+  private readonly entries = new Map<string, { token: string; expiresAt: number }>();
+  private readonly nowMs: () => number;
+
+  constructor(nowMs: () => number = () => Date.now()) {
+    this.nowMs = nowMs;
+  }
+
+  get(provider: string): Promise<string | null> {
+    const entry = this.entries.get(provider);
+    if (!entry) return Promise.resolve(null);
+    if (entry.expiresAt <= this.nowMs()) {
+      this.entries.delete(provider);
+      return Promise.resolve(null);
+    }
+    return Promise.resolve(entry.token);
+  }
+
+  set(provider: string, token: string, ttlSeconds: number): Promise<void> {
+    const ttlMs = Math.max(0, ttlSeconds) * 1000;
+    this.entries.set(provider, { token, expiresAt: this.nowMs() + ttlMs });
+    return Promise.resolve();
+  }
+}
+
+const moduleTokenCache = new InMemoryTokenCache();
 
 interface SendSmsHookPayload {
   user?: { phone?: string };
@@ -28,14 +56,20 @@ function errorResponse(httpCode: number, message: string): Response {
   });
 }
 
-export function buildProviderFromEnv(getEnv: (key: string) => string | undefined = Deno.env.get): SmsProvider {
+export function buildProviderFromEnv(
+  getEnv: (key: string) => string | undefined = Deno.env.get,
+  options?: { cache?: TokenCache; fetcher?: typeof fetch },
+): SmsProvider {
   const mode = (getEnv('SMS_PROVIDER') ?? 'eskiz').trim().toLowerCase();
   const fallbackMode = (getEnv('SMS_FALLBACK_PROVIDER') ?? '').trim().toLowerCase();
+  const tokenCache = options?.cache ?? moduleTokenCache;
+  const fetcher = options?.fetcher;
 
   const makeTelegram = () =>
     new TelegramGatewayProvider({
       token: getEnv('TELEGRAM_GATEWAY_TOKEN') ?? '',
       senderUsername: getEnv('TELEGRAM_GATEWAY_SENDER_USERNAME') ?? undefined,
+      ...(fetcher ? { fetcher } : {}),
     });
 
   const makeEskiz = () =>
@@ -44,6 +78,8 @@ export function buildProviderFromEnv(getEnv: (key: string) => string | undefined
       password: getEnv('ESKIZ_PASSWORD') ?? '',
       from: getEnv('ESKIZ_FROM') ?? '4546',
       template: getEnv('ESKIZ_OTP_TEMPLATE') ?? 'bilimyol.uz tasdiqlash kodi: {{code}}',
+      cache: tokenCache,
+      ...(fetcher ? { fetcher } : {}),
     });
 
   if (mode === 'telegram') {
