@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:supabase_flutter/supabase_flutter.dart' show SignOutScope;
 import '../core/audio/lesson_audio_controller.dart';
+import '../core/auth/account_deletion_service.dart';
 import '../core/auth/auth_error_message.dart';
 import '../core/auth/demo_session.dart';
 import '../core/config/supabase_config.dart';
@@ -205,6 +206,25 @@ final learnerRepositoryProvider = Provider<ILearnerRepository>(
 final notificationFeedServiceProvider = Provider<INotificationFeedService>(
   (ref) => const SupabaseNotificationFeedService(),
 );
+final accountDeletionServiceProvider = Provider<AccountDeletionService>(
+  (ref) => const SupabaseAccountDeletionService(),
+);
+final signedInAccountProvider =
+    Provider.autoDispose<({String id, String? email})?>((ref) {
+      void onDemoChanged() => ref.invalidateSelf();
+      demoSessionActive.addListener(onDemoChanged);
+      final authSub = SupabaseConfig.client?.auth.onAuthStateChange.listen(
+        (_) => ref.invalidateSelf(),
+      );
+      ref.onDispose(() {
+        demoSessionActive.removeListener(onDemoChanged);
+        if (authSub != null) unawaited(authSub.cancel());
+      });
+      if (demoSessionActive.value) return null;
+      final user = SupabaseConfig.client?.auth.currentUser;
+      if (user == null) return null;
+      return (id: user.id, email: user.email);
+    });
 final externalLinksServiceProvider = Provider<ExternalLinksService>(
   (ref) => const ExternalLinksService(),
 );

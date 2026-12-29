@@ -118,6 +118,7 @@ export const useLearnerStore = create<LearnerState>((set) => {
     clearSession: () => {
       currentOperation = null;
       sessionEpoch += 1;
+      supabaseLearnerRepository.clearCachedProfile?.();
       set({ profile: null, isLoading: false });
     },
 

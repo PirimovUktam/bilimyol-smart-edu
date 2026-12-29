@@ -59,12 +59,39 @@ class FlashcardSrsRecord {
             rawStatus == 'new'
         ? rawStatus!
         : 'new';
+    final int intervalBucket;
+    if (json['intervalBucket'] is num) {
+      intervalBucket = (json['intervalBucket'] as num).toInt().clamp(0, 3);
+    } else if (json['intervalDays'] is num) {
+      final days = (json['intervalDays'] as num).toInt();
+      intervalBucket = days <= 0
+          ? 0
+          : days <= 1
+          ? 1
+          : days <= 3
+          ? 2
+          : 3;
+    } else {
+      intervalBucket = status == 'remembered' ? 1 : 0;
+    }
+    final rawNextBucket = (json['nextReviewBucket'] as String?)?.trim();
+    final nextReviewBucket =
+        rawNextBucket != null && rawNextBucket.isNotEmpty
+        ? rawNextBucket
+        : status == 'need_practice'
+        ? 'session_next'
+        : switch (intervalBucket) {
+            1 => 'daily',
+            2 => '3_days',
+            >= 3 => 'mastered',
+            _ => 'now',
+          };
     return FlashcardSrsRecord(
       status: status,
       reviewCount: (json['reviewCount'] as num?)?.toInt() ?? 0,
-      intervalBucket: (json['intervalBucket'] as num?)?.toInt() ?? 0,
+      intervalBucket: intervalBucket,
       lastReviewedAt: (json['lastReviewedAt'] as String?) ?? '',
-      nextReviewBucket: (json['nextReviewBucket'] as String?) ?? 'now',
+      nextReviewBucket: nextReviewBucket,
       nextReviewAt: (json['nextReviewAt'] as String?) ?? '',
     );
   }

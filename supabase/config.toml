@@ -394,6 +394,9 @@ verify_jwt = false
 [functions.send-sms-hook]
 verify_jwt = false
 
+[functions.delete-account]
+verify_jwt = true
+
 [analytics]
 enabled = true
 port = 54327
