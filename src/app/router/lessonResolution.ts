@@ -3,9 +3,13 @@ import { LearningPath, LearningPathNode } from '@/domain/entities/LearningPathNo
 import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
 import { hasStartedCourse, pendingFoundationLesson, usesMathMastery } from '@/domain/personalization/learningStart';
 import { buildStudyPlan } from '@/domain/personalization/studyPlan';
+import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 
 export function resolveNextLearningLesson(course: Course | null, profile: LearnerProfile | null, roadmap: LearningPath | null): string | null {
   if (!course || !profile || !hasStartedCourse(course, profile)) return null;
+  if (import.meta.env.MODE === 'production' && isDemoRuntimeActive() && course.starterLessonId) {
+    return course.starterLessonId;
+  }
   const path = roadmap?.courseId === course.id ? roadmap : null;
   const foundation = path?.nodes.some((node) => node.mastery) ? null : pendingFoundationLesson(course, profile);
   if (foundation || !path) return foundation;

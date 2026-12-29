@@ -94,8 +94,18 @@ jobs:
       - name: Tests
         run: flutter test
       - name: Build release APKs (split-per-abi)
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
         run: |
-          flutter build apk --release --split-per-abi
+          EXTRA_DEFINES=()
+          if [ -n "${SUPABASE_URL:-}" ] && [ -n "${SUPABASE_ANON_KEY:-}" ]; then
+            EXTRA_DEFINES+=(
+              "--dart-define=SUPABASE_URL=${SUPABASE_URL}"
+              "--dart-define=SUPABASE_ANON_KEY=${SUPABASE_ANON_KEY}"
+            )
+          fi
+          flutter build apk --release --split-per-abi "${EXTRA_DEFINES[@]}"
           ls -lh build/app/outputs/flutter-apk/app-*-release.apk
       - name: Upload release APK artifacts
         uses: actions/upload-artifact@v4
