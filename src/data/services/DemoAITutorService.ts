@@ -496,6 +496,15 @@ export class DemoAITutorService implements IAITutorService {
       const a = Number(mathMatch[1]);
       const op = mathMatch[2];
       const b = Number(mathMatch[3]);
+      if ((op === '/' || op === '÷') && b === 0) {
+        const answer =
+          lang === 'ru'
+            ? `${demoPrefix}\nРазбор выражения «${userLine}»: деление на 0 в математике не определено — ни одно число при умножении на 0 не даёт ${a === 0 ? 'однозначный результат' : a}.\n${signInFooter}`
+            : lang === 'en'
+            ? `${demoPrefix}\nBreakdown for "${userLine}": division by 0 is undefined in mathematics because no single number multiplied by 0 yields ${a === 0 ? 'a unique result' : a}.\n${signInFooter}`
+            : `${demoPrefix}\n«${userLine}» misoli tahlili: matematikada 0 ga böliş aniqlanmagan — heç qaysi sonni 0 ga köpaytirib ${a === 0 ? 'yagona natija' : a} olib bölmaydi.\n${signInFooter}`;
+        return { tutorName: 'Yölçi AI', answer, isAiGenerated: false, isDeterministicFallback: true };
+      }
       let result: number | null = null;
       let opSymbol = op;
       if (op === '+') result = a + b;
@@ -554,17 +563,30 @@ export class DemoAITutorService implements IAITutorService {
 
     if (request.courseId === 'course_physics_01') {
       const topic = request.topic || (lang === 'ru' ? 'физическое явление' : lang === 'en' ? 'this physics topic' : 'fizik hodisa');
+      const promptRefRu = userLine ? `ваш вопрос «${userLine}» ` : '';
+      const promptRefEn = userLine ? `"${userLine}" (${topic})` : topic;
+      const promptRefUz = userLine ? `«${userLine}» savolini ` : '';
       return {
         tutorName: 'Yölçi AI',
         answer:
           lang === 'ru'
-            ? `${demoPrefix}\nРазберём ваш вопрос «${userLine}» по теме «${topic}»:\n1) Определите физическое явление и переведите данные в СИ (м, кг, с).\n2) Запишите связывающий закон и проверьте размерность ответа.\n${signInFooter}`
+            ? `${demoPrefix}\nРазберём ${promptRefRu}по теме «${topic}»:\n1) Определите физическое явление и переведите данные в СИ (м, кг, с).\n2) Запишите связывающий закон и проверьте размерность ответа.\n${signInFooter}`
             : lang === 'en'
-            ? `${demoPrefix}\nSample physics breakdown for "${userLine}" (${topic}):\n1) Identify the physical law and convert all given values to SI units (m, kg, s).\n2) Substitute step by step and check the resulting unit.\n${signInFooter}`
-            : `${demoPrefix}\n«${userLine}» savolini «${topic}» böyiça bosqiçma-bosqiç tahlil qilamiz:\n1) Kattaliklarni SI birliklariga (m, kg, s) ötkazing.\n2) Tegişli fizik qonunni yozib, ölçamlikni tekşiring.\n${signInFooter}`,
+            ? `${demoPrefix}\nSample physics breakdown for ${promptRefEn}:\n1) Identify the physical law and convert all given values to SI units (m, kg, s).\n2) Substitute step by step and check the resulting unit.\n${signInFooter}`
+            : `${demoPrefix}\n${promptRefUz}«${topic}» böyiça bosqiçma-bosqiç tahlil qilamiz:\n1) Kattaliklarni SI birliklariga (m, kg, s) ötkazing.\n2) Tegişli fizik qonunni yozib, ölçamlikni tekşiring.\n${signInFooter}`,
         isAiGenerated: false,
         isDeterministicFallback: true,
       };
+    }
+
+    if (!userLine) {
+      const answer =
+        lang === 'ru'
+          ? `${demoPrefix}\nНапишите конкретный вопрос или пример (например, «5 + 7» или правило по теме), и я покажу разбор по шагам.\n${signInFooter}`
+          : lang === 'en'
+          ? `${demoPrefix}\nEnter a specific question or example (such as "5 + 7" or a topic rule) for step-by-step sample guidance.\n${signInFooter}`
+          : `${demoPrefix}\nAniq savol yoki misol yozing (masalan, «5 + 7» yoki mavzu qoidasi) — qadamma-qadam namunaviy izoh beraman.\n${signInFooter}`;
+      return { tutorName: 'Yölçi AI', answer, isAiGenerated: false, isDeterministicFallback: true };
     }
 
     const lower = userLine.toLowerCase();

@@ -101,12 +101,26 @@ String? resolveAppRedirect({
   final isAuthCallback =
       path == '/callback' ||
       path == '/auth/callback' ||
-      (uri.scheme == 'uz.bilimyol.mobile' && uri.path == '/callback');
+      isAuthCallbackUri(uri);
+  final hasOAuthError =
+      uri.queryParameters.containsKey('error') ||
+      uri.queryParameters.containsKey('error_description');
+
+  // If the OAuth provider returned an explicit error callback, leave the
+  // callback spinner immediately so the user sees the login error banner.
+  if (isAuthCallback && hasOAuthError && !isFinishingSignIn) {
+    return '/login';
+  }
 
   // Hold navigation while finishSignIn() is loading profile & started-course
-  // state so the user never sees a premature /courses flash.
-  if (isFinishingSignIn) {
-    return null;
+  // state, OR while an OAuth sign-in has just authenticated and is waiting for
+  // _completeOAuthSignIn() to run (including cold start after process death),
+  // so the user never sees a premature /courses flash.
+  if (isFinishingSignIn || (isPendingOAuth && isLoggedIn)) {
+    if (isAuthCallback || path == '/login' || path == '/register') {
+      return null;
+    }
+    return '/callback';
   }
 
   final isSessionActive = isRemoteConfigured ? isLoggedIn : isDemoActive;

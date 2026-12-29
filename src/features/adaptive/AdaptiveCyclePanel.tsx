@@ -193,6 +193,7 @@ export function AdaptiveCyclePanel({
             variant="outline"
             onClick={onPrimaryAction}
             rightIcon={<ArrowRight aria-hidden="true" className="size-3.5" />}
+            className="min-h-11"
           >
             {primaryActionLabel}
           </Button>

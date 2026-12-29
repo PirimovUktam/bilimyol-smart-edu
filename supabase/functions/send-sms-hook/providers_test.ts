@@ -301,4 +301,29 @@ Deno.test('buildProviderFromEnv wires shared TokenCache into EskizProvider so to
   const res3 = await providerC.sendOtp('+998901234567', '555666');
   assertEquals(res3.ok, true);
   assertEquals(loginCalls, 2);
+
+  // If Eskiz rejects a cached token with 401 early, a fresh instance refreshes and updates the shared cache.
+  let rejectedOnce = false;
+  const refreshFetcher: typeof fetch = (input, init) => {
+    const url = String(input);
+    if (url.endsWith('/api/auth/login')) {
+      loginCalls++;
+      return Promise.resolve(
+        new Response(JSON.stringify({ data: { token: `cached_tok_${loginCalls}` } }), { status: 200 }),
+      );
+    }
+    const auth = ((init as RequestInit | undefined)?.headers as Record<string, string>)?.Authorization;
+    if (!rejectedOnce && auth === 'Bearer cached_tok_2') {
+      rejectedOnce = true;
+      return Promise.resolve(new Response('unauthorized', { status: 401 }));
+    }
+    assertEquals(auth, 'Bearer cached_tok_3');
+    sendCalls++;
+    return Promise.resolve(new Response(JSON.stringify({ id: `sms_${sendCalls}` }), { status: 200 }));
+  };
+  const providerD = buildProviderFromEnv(getEnv, { cache, fetcher: refreshFetcher });
+  const res4 = await providerD.sendOtp('+998901234567', '777888');
+  assertEquals(res4.ok, true);
+  assertEquals(loginCalls, 3);
+  assertEquals(await cache.get('eskiz'), 'cached_tok_3');
 });

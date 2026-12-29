@@ -129,6 +129,7 @@ export const en: PartialTranslated<typeof uz> & {
     turkishEditorialNotice: 'AI-checked ✓ · Human philologist review pending',
   },
   lesson: {
+    prevLesson: 'Previous lesson',
     nextLesson: 'Next lesson',
     complete: 'Finish lesson',
     completed: 'Lesson completed',

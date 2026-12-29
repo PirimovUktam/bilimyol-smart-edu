@@ -118,6 +118,7 @@ interface InteractiveLessonViewProps {
   onFinish: () => void;
   onBackToRoadmap: () => void;
   onStartLesson?: (lessonId: string) => void;
+  onSignIn?: () => void;
 }
 
 export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
@@ -125,6 +126,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   onFinish,
   onBackToRoadmap,
   onStartLesson,
+  onSignIn,
 }) => {
   const { language: uiLanguage, t } = useTranslation();
   const language = toContentLanguage(uiLanguage);
@@ -620,9 +622,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
             </span>
           )}
           {supportsComputerLessonNavigation && previousLessonId && onStartLesson && <Button variant="outline" size="sm" onClick={() => onStartLesson(previousLessonId)}
-            leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />} className="min-h-11">Oldingi dars</Button>}
+            leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />} className="min-h-11">{t('lesson.prevLesson')}</Button>}
           {canOpenNextComputerLesson && nextLessonId && onStartLesson && <Button variant="primary" size="sm" onClick={() => onStartLesson(nextLessonId)}
-            rightIcon={<ArrowRight aria-hidden="true" className="size-4" />} className="min-h-11">Keyingi dars</Button>}
+            rightIcon={<ArrowRight aria-hidden="true" className="size-4" />} className="min-h-11">{t('lesson.nextLesson')}</Button>}
           <Button variant="outline" size="sm" onClick={onBackToRoadmap}
             leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />} className="min-h-11">{t('lesson.backPath')}</Button>
         </div>} />
@@ -1630,7 +1632,19 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                 {/* Quiz Submission Button */}
                 {!showNeedsVariantGate && (
                 <div className="pt-2 flex justify-end">
-                  {!hasSubmittedCurrent ? (
+                  {isCompleted && !showCompletionModal ? (
+                    <Button
+                      data-testid="finish-lesson-btn"
+                      variant="gradient"
+                      size="md"
+                      onClick={openCompletionModal}
+                      isLoading={isCompletingLesson}
+                      rightIcon={<ArrowRight className="w-4 h-4" />}
+                      className="min-h-11 w-full sm:w-auto font-black"
+                    >
+                      {t('lesson.complete')}
+                    </Button>
+                  ) : !hasSubmittedCurrent ? (
                     <Button
                       variant="gradient"
                       size="lg"
@@ -2068,11 +2082,11 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                 <Button
                   variant="primary"
                   size="md"
-                  onClick={nextStep}
+                  onClick={isCompleted && !showCompletionModal && isFinalStep ? openCompletionModal : nextStep}
                   disabled={
                     isCompletingLesson ||
                     isEvaluatingAnswer ||
-                    isCompleted ||
+                    (isCompleted && showCompletionModal) ||
                     (!hasAdminLessonUnlock && Boolean(currentStep.computerActivity && !computerActivityComplete)) ||
                     (!hasAdminLessonUnlock && Boolean(currentStep.physicsLab && !physicsLabComplete))
                   }
@@ -2098,7 +2112,8 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
           questionPrompt={interactiveQ ? localizedQuestionText : undefined}
           questionSkillId={interactiveQ?.skillId}
           recentMistakes={recentMistakeHints}
-          isDemoMode={isDemoMode} /> : <DictionaryLookup />}
+          isDemoMode={isDemoMode}
+          onSignIn={onSignIn} /> : <DictionaryLookup />}
       </Modal>}
 
       {/* Yölçi AI Feedback Panel */}

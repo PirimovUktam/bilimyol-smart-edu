@@ -29,10 +29,34 @@ export class SkillScoringEngine {
   }
 
   /**
-   * Uzbek level label
+   * Localized mastery level label
    */
-  public static getMasteryLabelUz(score: number): string {
+  public static getMasteryLabel(score: number, language: 'uz' | 'ru' | 'en' = 'uz'): string {
     const level = this.getMasteryLevel(score);
+    if (language === 'ru') {
+      switch (level) {
+        case 'needs_remediation':
+          return 'Начальный';
+        case 'developing':
+          return 'Развивается';
+        case 'proficient':
+          return 'Средний';
+        case 'mastered':
+          return 'Высокий';
+      }
+    }
+    if (language === 'en') {
+      switch (level) {
+        case 'needs_remediation':
+          return 'Beginner';
+        case 'developing':
+          return 'Developing';
+        case 'proficient':
+          return 'Proficient';
+        case 'mastered':
+          return 'Mastered';
+      }
+    }
     switch (level) {
       case 'needs_remediation':
         return 'Boşlanğiç';
@@ -43,6 +67,13 @@ export class SkillScoringEngine {
       case 'mastered':
         return 'Yuqori';
     }
+  }
+
+  /**
+   * Uzbek level label
+   */
+  public static getMasteryLabelUz(score: number): string {
+    return this.getMasteryLabel(score, 'uz');
   }
 
   /**

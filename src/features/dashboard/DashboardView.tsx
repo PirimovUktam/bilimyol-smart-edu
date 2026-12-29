@@ -368,7 +368,7 @@ export function DashboardView({
       <div className="fade-up relative z-40 flex flex-nowrap items-center justify-between gap-2 sm:gap-3">
         {/* Search Bar */}
         <div className="relative min-w-0 flex-1 sm:max-w-md lg:max-w-lg">
-          <div className="flex h-11 items-center gap-2 rounded-lg border border-[var(--control-border)] bg-paper px-3 focus-within:border-brand sm:gap-2.5 sm:px-3.5">
+          <div className="flex h-[46px] items-center gap-2 rounded-lg border border-[var(--control-border)] bg-paper px-3 focus-within:border-brand sm:gap-2.5 sm:px-3.5">
             <Search aria-hidden="true" className="size-4 shrink-0 text-slatefine" />
             <input
               ref={searchInputRef}
@@ -379,7 +379,7 @@ export function DashboardView({
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder={t('dashboard.searchPlaceholder')}
               aria-label={t('dashboard.searchLabel')}
-              className="min-w-0 flex-1 bg-transparent text-xs sm:text-sm text-ink placeholder:text-slatefine focus:outline-none"
+              className="h-full min-w-0 flex-1 bg-transparent text-xs sm:text-sm text-ink placeholder:text-slatefine focus:outline-none"
             />
             <kbd className="hidden rounded-lg border border-hairline bg-paper px-2 py-0.5 font-mono text-[10px] font-semibold text-slatefine sm:inline-block">
               Ctrl K
@@ -758,7 +758,7 @@ export function DashboardView({
                     role="tab"
                     aria-selected={courseTab === key}
                     onClick={() => setCourseTab(key)}
-                    className={`min-h-11 cursor-pointer rounded-lg px-2.5 text-xs font-bold transition-colors ${
+                    className={`inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-lg px-2.5 text-xs font-bold transition-colors ${
                       courseTab === key
                         ? 'bg-sand text-brand-dark underline decoration-2 underline-offset-4'
                         : 'text-slatefine hover:bg-sand hover:text-ink'

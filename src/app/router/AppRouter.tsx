@@ -526,7 +526,8 @@ export function AppRouter() {
           onStartPlacement={() => navigate('placement')} />;
       case 'lesson':
         return lessonId ? <LazyInteractiveLessonView key={lessonId} lessonId={lessonId}
-          onFinish={openRoadmap} onBackToRoadmap={openRoadmap} onStartLesson={startLesson} />
+          onFinish={openRoadmap} onBackToRoadmap={openRoadmap} onStartLesson={startLesson}
+          onSignIn={() => openAuthFromDemoGate('login')} />
           : <div className="learning-page"><SectionState title={t('shell.lessonMissing')}
             description={t('shell.chooseLesson')} />
             <Button className="mt-4" onClick={openRoadmap}>{t('lesson.backPath')}</Button></div>;

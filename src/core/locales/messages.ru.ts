@@ -720,6 +720,7 @@ export const ru: Translated<typeof uz> = {
     getNewVariant: "Получить новый вариант",
     needsVariantDescription: "В предыдущем задании была ошибка. Получите новый вариант задания, чтобы продолжить.",
     variantError: "Не удалось загрузить новое задание. Повторите попытку.",
+    prevLesson: "Предыдущий урок",
     nextLesson: "Следующий урок",
   },
   tutor: {

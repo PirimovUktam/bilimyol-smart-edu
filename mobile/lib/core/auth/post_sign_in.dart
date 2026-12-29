@@ -23,6 +23,15 @@ final ValueNotifier<bool> finishingSignIn = ValueNotifier<bool>(false);
 /// screen instead of silently swallowing them or looping redirects.
 final ValueNotifier<String?> authErrorNotice = ValueNotifier<String?>(null);
 
+/// True when [uri] matches our custom-scheme or path OAuth callback deep link.
+bool isAuthCallbackUri(Uri uri) {
+  return uri.path == '/callback' ||
+      uri.path == '/auth/callback' ||
+      (uri.scheme == 'uz.bilimyol.mobile' &&
+          uri.host == 'auth' &&
+          uri.path == '/callback');
+}
+
 /// Updates [pendingOAuthSignIn] in memory and persists it when [storage] is provided.
 void setPendingOAuthSignIn(bool pending, {LocalStorageService? storage}) {
   pendingOAuthSignIn.value = pending;
@@ -34,8 +43,15 @@ void setPendingOAuthSignIn(bool pending, {LocalStorageService? storage}) {
 /// Refreshes learner providers after authentication and returns the destination
 /// route (`/dashboard` or `/courses`), or `null` when the session was cleared
 /// due to a suspended account. Throws [AccountSuspendedException] if loaded as
-/// suspended.
-Future<String?> finishSignIn(ProviderContainer container) async {
+/// suspended, or rethrows any profile-load failure so callers can surface an
+/// error banner and avoid routing with an unloaded profile.
+///
+/// When [keepFinishingGuard] is `true`, the caller takes ownership of clearing
+/// [finishingSignIn] after navigation or error sign-out settles.
+Future<String?> finishSignIn(
+  ProviderContainer container, {
+  bool keepFinishingGuard = false,
+}) async {
   finishingSignIn.value = true;
   try {
     container.invalidate(courseStateNotifierProvider);
@@ -46,7 +62,7 @@ Future<String?> finishSignIn(ProviderContainer container) async {
 
     final profileState = container.read(learnerStateNotifierProvider);
     final profileError = profileState.hasError ? profileState.error : null;
-    if (profileError is AccountSuspendedException) {
+    if (profileError != null) {
       throw profileError;
     }
     if (suspendedAccountNotice.value != null &&
@@ -56,6 +72,8 @@ Future<String?> finishSignIn(ProviderContainer container) async {
 
     return activeSessionHasStartedCourse.value ? '/dashboard' : '/courses';
   } finally {
-    finishingSignIn.value = false;
+    if (!keepFinishingGuard) {
+      finishingSignIn.value = false;
+    }
   }
 }

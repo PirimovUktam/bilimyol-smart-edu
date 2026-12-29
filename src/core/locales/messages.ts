@@ -718,6 +718,7 @@ export const uz = {
     getNewVariant: "Yangi variant oliş",
     needsVariantDescription: "Oldingi savolda xato qayd etilgan. Davom etiş uçun yangi topşiriq variantini oling.",
     variantError: "Yangi topşiriqni yuklab bölmadi. Qayta urinib köring.",
+    prevLesson: "Oldingi dars",
     nextLesson: "Keyingi dars",
   },
   tutor: {

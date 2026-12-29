@@ -7,6 +7,7 @@ import { DailyMicroTask, ExplainableFactor } from '../entities/Recommendation';
 import { Skill } from '../entities/Skill';
 import { SkillScore } from '../entities/SkillScore';
 import { SkillScoringEngine } from './SkillScoringEngine';
+import { formatCount } from '@/core/locales/pluralize';
 
 export type AdaptiveStepId = 1 | 2 | 3 | 4 | 5;
 export type AdaptiveStepKey = 'diagnostic' | 'profile' | 'path' | 'practice' | 'progress';
@@ -455,7 +456,7 @@ export class AdaptiveCycleEngine {
         label: language === 'ru' ? 'Уровень знаний' : language === 'en' ? 'Knowledge level' : 'Bilim darajasi',
         value:
           scoreValues.length > 0
-            ? `${overall}% (${SkillScoringEngine.getMasteryLabelUz(overall)})`
+            ? `${overall}% (${SkillScoringEngine.getMasteryLabel(overall, language)})`
             : language === 'ru'
             ? 'Ожидает начальной оценки'
             : language === 'en'
@@ -526,7 +527,7 @@ export class AdaptiveCycleEngine {
         value: speedLabel,
         impact:
           language === 'ru'
-            ? `Завершено уроков: ${completedCount} · серия ${streakDays} дн. — нагрузка адаптирована.`
+            ? `Завершено уроков: ${completedCount} · серия ${formatCount('ru', 'day', streakDays)} — нагрузка адаптирована.`
             : language === 'en'
             ? `${completedCount} lesson${completedCount === 1 ? '' : 's'} completed · ${streakDays}-day streak — pace adapted.`
             : `${completedCount} dars yakunlangan · ${streakDays} kun ketma-ket faollik asosida qadam yuklamasi moslandi.`,

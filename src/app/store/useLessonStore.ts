@@ -653,9 +653,27 @@ export const useLessonStore = create<LessonState>((set, get) => ({
   },
 
   nextStep: async () => {
-    const { currentLesson, currentStepIndex, isLoading, isCompletingLesson, isCompleted } = get();
-    if (!currentLesson || isLoading || isCompletingLesson || isCompleted) return;
+    const { currentLesson, currentStepIndex, isLoading, isCompletingLesson, isCompleted, showCompletionModal } = get();
+    if (!currentLesson || isLoading || isCompletingLesson) return;
     if (!Number.isInteger(currentStepIndex) || currentStepIndex < 0 || !currentLesson.steps[currentStepIndex]) return;
+    if (isCompleted) {
+      if (currentStepIndex < currentLesson.steps.length - 1) {
+        evaluationToken = {};
+        set({
+          currentStepIndex: currentStepIndex + 1,
+          isEvaluatingAnswer: false,
+          selectedAnswerIndex: null,
+          lastAnswerResult: null,
+          showAIPanel: false,
+          variantStatus: 'idle',
+          variantError: null,
+          error: null,
+        });
+      } else if (!showCompletionModal) {
+        set({ showCompletionModal: true });
+      }
+      return;
+    }
     const learnerProfile = useLearnerStore.getState().profile;
     const isAdminUnlocked = isAdminLessonUnlockRole(learnerProfile?.role, learnerProfile?.accountStatus);
     const activeStep = currentLesson.steps[currentStepIndex];

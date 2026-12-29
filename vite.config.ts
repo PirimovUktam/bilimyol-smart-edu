@@ -26,12 +26,13 @@ function serviceWorkerCacheVersionPlugin(): Plugin {
     writeBundle(_options, bundle) {
       const swPath = resolve(outDir, 'notifications-sw.js')
       if (!existsSync(swPath)) return
+      const original = readFileSync(swPath, 'utf8')
       const hash = createHash('sha256')
+      hash.update(original)
       for (const key of Object.keys(bundle).sort()) {
         hash.update(key)
       }
       const version = `v3-${hash.digest('hex').slice(0, 10)}`
-      const original = readFileSync(swPath, 'utf8')
       writeFileSync(swPath, stampServiceWorkerCacheVersion(original, version), 'utf8')
     },
   }

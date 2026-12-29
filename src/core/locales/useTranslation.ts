@@ -9,13 +9,23 @@ function resolveLocalizedMessage(
   key: MessageKey,
   values?: Record<string, string | number>,
 ): string {
-  if (values && typeof values.count === 'number' && (language === 'ru' || language === 'en')) {
-    if (key === 'dynamic.lessonCount') return formatCount(language, 'lesson', values.count);
-    if (key === 'dynamic.masteredTopics') return formatCount(language, 'topic', values.count);
-    if (key === 'dynamic.days') return formatCount(language, 'day', values.count);
-    if (key === 'dynamic.courseSummary') {
-      const prefix = language === 'ru' ? 'Курс' : 'Course';
-      return `${prefix} · ${formatCount(language, 'lesson', values.count)}`;
+  if (values && (language === 'ru' || language === 'en')) {
+    if (typeof values.count === 'number') {
+      if (key === 'dynamic.lessonCount') return formatCount(language, 'lesson', values.count);
+      if (key === 'dynamic.masteredTopics') return formatCount(language, 'topic', values.count);
+      if (key === 'dynamic.days') return formatCount(language, 'day', values.count);
+      if (key === 'dynamic.courseSummary') {
+        const prefix = language === 'ru' ? 'Курс' : 'Course';
+        return `${prefix} · ${formatCount(language, 'lesson', values.count)}`;
+      }
+    }
+    if (language === 'en') {
+      if (key === 'dynamic.lessonCompletion' && typeof values.done === 'number' && typeof values.total === 'number') {
+        return `${values.done} / ${formatCount('en', 'lesson', values.total)} completed`;
+      }
+      if (key === 'dynamic.activitySummary' && typeof values.days === 'number' && typeof values.minutes === 'number') {
+        return `${values.minutes} min over the last ${formatCount('en', 'day', values.days)}`;
+      }
     }
   }
   const formatted = format(message(language, key), values);

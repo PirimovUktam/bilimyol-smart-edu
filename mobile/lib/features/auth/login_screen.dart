@@ -119,10 +119,12 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
       _errorMsg = null;
     });
 
+    finishingSignIn.value = true;
     try {
       await client.auth.signInWithPassword(email: email, password: password);
-      final dest = await finishSignIn(container);
+      final dest = await finishSignIn(container, keepFinishingGuard: true);
       if (dest == null) {
+        finishingSignIn.value = false;
         if (mounted) {
           setState(() {
             _isLoading = false;
@@ -132,11 +134,18 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
         return;
       }
 
+      finishingSignIn.value = false;
       if (mounted) {
         setState(() => _isLoading = false);
         context.go(dest);
       }
     } catch (error) {
+      if (client.auth.currentSession != null) {
+        try {
+          await client.auth.signOut(scope: SignOutScope.local);
+        } catch (_) {}
+      }
+      finishingSignIn.value = false;
       if (mounted) {
         setState(() {
           _isLoading = false;

@@ -235,8 +235,9 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
                   variant={period === days ? 'primary' : 'ghost'}
                   aria-pressed={period === days}
                   onClick={() => setPeriod(days)}
+                  className="min-h-11"
                 >
-                  {days}{' '}{t('courses.day')}</Button>
+                  {formatCount(language, 'day', days)}</Button>
               ))}
             </div>
           </div>

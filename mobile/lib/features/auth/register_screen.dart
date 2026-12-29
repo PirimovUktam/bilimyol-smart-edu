@@ -164,6 +164,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen>
       _errorMsg = null;
     });
 
+    finishingSignIn.value = true;
     try {
       final res = await client.auth.signUp(
         email: email,
@@ -173,6 +174,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen>
       );
 
       if (res.session == null) {
+        finishingSignIn.value = false;
         if (!mounted) return;
         setState(() => _isLoading = false);
         ScaffoldMessenger.of(context).showSnackBar(
@@ -182,8 +184,9 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen>
         return;
       }
 
-      final dest = await finishSignIn(container);
+      final dest = await finishSignIn(container, keepFinishingGuard: true);
       if (dest == null) {
+        finishingSignIn.value = false;
         if (mounted) {
           setState(() {
             _isLoading = false;
@@ -193,11 +196,18 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen>
         return;
       }
 
+      finishingSignIn.value = false;
       if (mounted) {
         setState(() => _isLoading = false);
         context.go(dest);
       }
     } catch (e) {
+      if (client.auth.currentSession != null) {
+        try {
+          await client.auth.signOut(scope: SignOutScope.local);
+        } catch (_) {}
+      }
+      finishingSignIn.value = false;
       if (mounted) {
         setState(() => _isLoading = false);
         _setError(authErrorMessage(e, strings: s));

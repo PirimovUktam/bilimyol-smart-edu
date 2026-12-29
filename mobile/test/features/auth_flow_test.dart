@@ -27,6 +27,12 @@ class _FixedProfileLearnerRepository extends InMemoryLearnerRepository {
   Future<LearnerProfile> getProfile() async => _profile;
 }
 
+class _ThrowingProfileLearnerRepository extends InMemoryLearnerRepository {
+  @override
+  Future<LearnerProfile> getProfile() async =>
+      throw Exception('Simulated network timeout');
+}
+
 LearnerProfile _makeProfile({
   String accountStatus = 'active',
   List<String> completedLessonIds = const [],
@@ -291,6 +297,86 @@ void main() {
         ),
         '/login',
       );
+
+      // Pending OAuth + already signed in (before _completeOAuthSignIn engages
+      // finishingSignIn) MUST NOT flash /courses.
+      expect(
+        resolveAppRedirect(
+          path: '/login',
+          uri: Uri.parse('/login'),
+          recoveryActive: false,
+          isRemoteConfigured: true,
+          isLoggedIn: true,
+          isDemoActive: false,
+          isTourCompleted: true,
+          hasStartedAnyCourse: false,
+          isFinishingSignIn: false,
+          isPendingOAuth: true,
+        ),
+        isNull,
+      );
+
+      // Cold start after Android process death with pending OAuth + restored
+      // session redirects /welcome -> /callback spinner (never /courses flash).
+      expect(
+        resolveAppRedirect(
+          path: '/welcome',
+          uri: Uri.parse('/welcome'),
+          recoveryActive: false,
+          isRemoteConfigured: true,
+          isLoggedIn: true,
+          isDemoActive: false,
+          isTourCompleted: true,
+          hasStartedAnyCourse: false,
+          isFinishingSignIn: false,
+          isPendingOAuth: true,
+        ),
+        '/callback',
+      );
+
+      // OAuth error callback must never trap on the callback spinner.
+      expect(
+        resolveAppRedirect(
+          path: '/callback',
+          uri: Uri.parse('uz.bilimyol.mobile://auth/callback?error=access_denied'),
+          recoveryActive: false,
+          isRemoteConfigured: true,
+          isLoggedIn: false,
+          isDemoActive: false,
+          isTourCompleted: true,
+          hasStartedAnyCourse: false,
+          isPendingOAuth: true,
+        ),
+        '/login',
+      );
+
+      expect(
+        isAuthCallbackUri(Uri.parse('uz.bilimyol.mobile://auth/callback?code=1')),
+        isTrue,
+      );
+      expect(isAuthCallbackUri(Uri.parse('/auth/callback')), isTrue);
+      expect(isAuthCallbackUri(Uri.parse('/login')), isFalse);
+    });
+
+    test('finishSignIn rethrows non-suspension profile load errors instead of routing to /courses', () async {
+      SharedPreferences.setMockInitialValues({});
+      finishingSignIn.value = false;
+      final container = ProviderContainer(
+        overrides: [
+          learnerRepositoryProvider.overrideWithValue(
+            _ThrowingProfileLearnerRepository(),
+          ),
+          courseRepositoryProvider.overrideWithValue(InMemoryCourseRepository()),
+          lessonRepositoryProvider.overrideWithValue(InMemoryLessonRepository()),
+        ],
+      );
+      addTearDown(container.dispose);
+
+      await expectLater(
+        finishSignIn(container),
+        throwsA(isA<Exception>()),
+      );
+      expect(finishingSignIn.value, isFalse);
     });
 
     test('pendingOAuthSignIn persists across SharedPreferences process restarts', () async {

@@ -114,6 +114,10 @@ describe('Wave 1 Audit Remediation Regressions', () => {
       expect(translate('dynamic.masteredTopics', { count: 1 })).toBe('1 topic');
       expect(translate('dynamic.masteredTopics', { count: 4 })).toBe('4 topics');
       expect(translate('dynamic.lessonCount', { count: 1 })).toBe('1 lesson');
+      expect(translate('dynamic.lessonCompletion', { done: 1, total: 1 })).toBe('1 / 1 lesson completed');
+      expect(translate('dynamic.lessonCompletion', { done: 1, total: 79 })).toBe('1 / 79 lessons completed');
+      expect(translate('dynamic.activitySummary', { days: 1, minutes: 5 })).toBe('5 min over the last 1 day');
+      expect(translate('dynamic.activitySummary', { days: 7, minutes: 5 })).toBe('5 min over the last 7 days');
 
       await loadRussian();
       await usePreferences.getState().setLanguage('ru', false);
@@ -219,6 +223,15 @@ describe('Wave 1 Audit Remediation Regressions', () => {
         expect(skillFactor.impact).not.toMatch(/Eng past|слаб|weakest/i);
         expect(skillFactor.value).not.toMatch(/^Fokus:/);
 
+        const knowledgeFactor = factors.find((f) => f.key === 'knowledge_level')!;
+        if (language === 'ru') {
+          expect(knowledgeFactor.value).toContain('Высокий');
+          expect(knowledgeFactor.value).not.toContain('Yuqori');
+        } else if (language === 'en') {
+          expect(knowledgeFactor.value).toContain('Mastered');
+          expect(knowledgeFactor.value).not.toContain('Yuqori');
+        }
+
         const tasks = AdaptiveCycleEngine.buildDailyMicroTasks({
           course: mathCourse,
           profile,
@@ -245,17 +258,34 @@ describe('Wave 1 Audit Remediation Regressions', () => {
       expect(totalCompleted).toBeGreaterThanOrEqual(1);
     });
 
-    it('keeps showCompletionModal false until explicitly opened after final quiz completion', () => {
-      useLessonStore.setState({ isCompleted: true, showCompletionModal: false });
+    it('keeps showCompletionModal false until explicitly opened and never soft-locks after switching steps', async () => {
+      const starter = STARTER_LESSONS.lesson_math_starter;
+      useLessonStore.setState({
+        currentLesson: starter,
+        currentStepIndex: starter.steps.length - 1,
+        isCompleted: true,
+        showCompletionModal: false,
+      });
       expect(useLessonStore.getState().isCompleted).toBe(true);
       expect(useLessonStore.getState().showCompletionModal).toBe(false);
 
-      useLessonStore.getState().openCompletionModal();
+      // Stepping back to step 0 and calling nextStep() must advance cleanly without soft-locking.
+      useLessonStore.getState().goToStep(0);
+      expect(useLessonStore.getState().currentStepIndex).toBe(0);
+      await useLessonStore.getState().nextStep();
+      expect(useLessonStore.getState().currentStepIndex).toBe(1);
+      await useLessonStore.getState().nextStep();
+      expect(useLessonStore.getState().currentStepIndex).toBe(2);
+      // Calling nextStep() at the final step while completed opens the completion modal.
+      await useLessonStore.getState().nextStep();
       expect(useLessonStore.getState().showCompletionModal).toBe(true);
 
       const lessonViewSrc = readSrc('src/features/lesson/InteractiveLessonView.tsx');
       expect(lessonViewSrc).toContain('isOpen={showCompletionModal}');
-      expect(lessonViewSrc).toContain("data-testid={isCompleted && !showCompletionModal ? 'finish-lesson-btn' : undefined}");
+      expect(lessonViewSrc).toContain('isCompleted && !showCompletionModal ? (');
+      expect(lessonViewSrc).toContain("t('lesson.prevLesson')");
+      expect(lessonViewSrc).toContain("t('lesson.nextLesson')");
+      expect(lessonViewSrc).toContain('onSignIn={onSignIn}');
     });
 
     it('fixes Dashboard progress consistency, search id/name, parenthesis spacing, touch targets, and 2-line titles', () => {
@@ -341,6 +371,21 @@ describe('Wave 1 Audit Remediation Regressions', () => {
       });
       expect(enMath.answer).toContain('42');
       expect(enMath.answer).toContain('[Demo mode');
+
+      const divZero = await demoAITutorService.askTutor({
+        message: '10 / 0',
+        language: 'en',
+        courseId: 'course_math_01',
+      });
+      expect(divZero.answer).toMatch(/division by 0 is undefined/i);
+
+      const emptyRes = await demoAITutorService.askTutor({
+        message: '   ',
+        language: 'uz',
+        courseId: 'course_math_01',
+      });
+      expect(emptyRes.answer).toContain('[Namuna rejimi');
+      expect(emptyRes.answer).not.toContain('«»');
     });
 
     it('shows Demo mode banner and sign-in CTA inside TutorConversation in demo mode', () => {

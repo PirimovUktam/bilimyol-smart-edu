@@ -122,7 +122,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     ? AdaptiveCycleEngine.evaluateCycle({ course, profile, skills, skillScores: courseScores, roadmap: path, language })
     : null;
   const adaptiveRec = path && !policy
-    ? RecommendationEngine.generateRecommendation(courseId ?? '', skills, courseScores, path, profile)
+    ? RecommendationEngine.generateRecommendation(courseId ?? '', skills, courseScores, path, profile, language)
     : null;
 
   const activeSrsMap = useMemo(
