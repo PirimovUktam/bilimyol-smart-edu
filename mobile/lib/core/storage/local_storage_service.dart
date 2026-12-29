@@ -26,6 +26,8 @@ class LocalStorageService {
   SharedPreferences? _prefs;
   Future<SharedPreferences?>? _prefsFuture;
   final Map<String, Object> _memoryFallback = {};
+  final Map<String, int> _pendingWriteSeq = {};
+  int _writeCounter = 0;
 
   LocalStorageService({SharedPreferences? prefs})
     : _prefs = prefs,
@@ -93,6 +95,10 @@ class LocalStorageService {
   }
 
   String? getStringSync(String key) {
+    if (_pendingWriteSeq.containsKey(key)) {
+      final mem = _memoryFallback[key];
+      return mem is String ? mem : null;
+    }
     final prefs = _prefs;
     if (prefs != null) {
       try {
@@ -129,7 +135,15 @@ class LocalStorageService {
   }
 
   Future<String?> getString(String key) async {
+    if (_pendingWriteSeq.containsKey(key)) {
+      final mem = _memoryFallback[key];
+      return mem is String ? mem : null;
+    }
     final prefs = await _resolvePrefs();
+    if (_pendingWriteSeq.containsKey(key)) {
+      final mem = _memoryFallback[key];
+      return mem is String ? mem : null;
+    }
     if (prefs != null) {
       try {
         final raw = prefs.get(key);
@@ -143,18 +157,34 @@ class LocalStorageService {
   }
 
   Future<void> setString(String key, String value) async {
+    final seq = ++_writeCounter;
+    _pendingWriteSeq[key] = seq;
     _memoryFallback[key] = value;
-    final prefs = _prefs ?? await _resolvePrefs();
-    if (prefs != null) {
-      await prefs.setString(key, value);
+    try {
+      final prefs = _prefs ?? await _resolvePrefs();
+      if (prefs != null) {
+        await prefs.setString(key, value);
+      }
+    } finally {
+      if (_pendingWriteSeq[key] == seq) {
+        _pendingWriteSeq.remove(key);
+      }
     }
   }
 
   Future<void> remove(String key) async {
+    final seq = ++_writeCounter;
+    _pendingWriteSeq[key] = seq;
     _memoryFallback.remove(key);
-    final prefs = await _resolvePrefs();
-    if (prefs != null) {
-      await prefs.remove(key);
+    try {
+      final prefs = _prefs ?? await _resolvePrefs();
+      if (prefs != null) {
+        await prefs.remove(key);
+      }
+    } finally {
+      if (_pendingWriteSeq[key] == seq) {
+        _pendingWriteSeq.remove(key);
+      }
     }
   }
 

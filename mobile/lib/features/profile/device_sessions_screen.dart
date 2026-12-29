@@ -293,7 +293,7 @@ class _DeviceSessionCard extends StatelessWidget {
                       crossAxisAlignment: WrapCrossAlignment.center,
                       children: [
                         Text(
-                          session.displayLabel,
+                          session.localizedDisplayLabel(strings),
                           style: Theme.of(context).textTheme.titleSmall?.copyWith(
                             fontWeight: FontWeight.w700,
                             color: c.ink,

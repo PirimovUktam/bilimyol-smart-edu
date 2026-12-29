@@ -135,12 +135,15 @@ class AppSettingsNotifier extends StateNotifier<AppSettingsState> {
     _latestLocaleCode = normalized;
     var targetSeq = ++_localeWriteSeq;
     var targetValue = normalized;
+    // Kick off persistence before notifying listeners so subscribers (e.g.
+    // NativeNotifications.refresh) immediately observe the updated locale.
+    final firstWrite = _storage.setLocaleCode(targetValue);
     state = state.copyWith(localeCode: normalized);
-    while (true) {
-      await _storage.setLocaleCode(targetValue);
-      if (targetSeq == _localeWriteSeq) break;
+    await firstWrite;
+    while (targetSeq != _localeWriteSeq) {
       targetSeq = _localeWriteSeq;
       targetValue = _latestLocaleCode;
+      await _storage.setLocaleCode(targetValue);
     }
   }
 
@@ -859,7 +862,11 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
     if (allQuestions.any((question) => question.difficulty == null)) {
       state = state.copyWith(
         hasLoaded: true,
-        notice: 'Savol qiyinlik darajasi aniqlanmadi. Sessiyani qayta yuklang.',
+        notice: _resolveAppStrings(ref).pick(
+          uz: 'Savol qiyinlik darajasi aniqlanmadi. Sessiyani qayta yuklang.',
+          ru: 'Не удалось определить сложность вопроса. Перезагрузите сессию.',
+          en: 'Could not determine question difficulty. Please reload the session.',
+        ),
       );
       return;
     }

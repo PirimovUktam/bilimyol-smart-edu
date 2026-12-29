@@ -781,41 +781,40 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
             AppCard(
               key: const ValueKey('turkish_srs_flashcard_hub'),
               padding: const EdgeInsets.all(14),
-              child: Row(
-                children: [
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          s.pick(
-                            uz: 'Turkça vizual luğat va audio kartalar (SRS)',
-                            ru: 'Визуальный словарь и аудио-карточки (SRS)',
-                            en: 'Visual vocabulary & audio flashcards (SRS)',
-                          ),
-                          style: AppTypography.ui(
-                            fontSize: 13.5,
-                            fontWeight: FontWeight.w800,
-                            color: c.ink,
-                          ),
+              child: Builder(
+                builder: (context) {
+                  final isLargeText =
+                      MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
+                  final srsDetails = Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        s.pick(
+                          uz: 'Turkça vizual luğat va audio kartalar (SRS)',
+                          ru: 'Визуальный словарь и аудио-карточки (SRS)',
+                          en: 'Visual vocabulary & audio flashcards (SRS)',
                         ),
-                        const SizedBox(height: 2),
-                        Text(
-                          s.pick(
-                            uz: 'A1–C2 böyiça ${turkishCatalog.cards.length} ta flashcard • ${unlockedTurkishFlashcards.length} ta oçiq',
-                            ru: '${turkishCatalog.cards.length} карточек A1–C2 • ${unlockedTurkishFlashcards.length} открыто',
-                            en: '${turkishCatalog.cards.length} cards A1–C2 • ${unlockedTurkishFlashcards.length} unlocked',
-                          ),
-                          style: AppTypography.ui(
-                            fontSize: 11.5,
-                            color: c.graphite,
-                          ),
+                        style: AppTypography.ui(
+                          fontSize: 13.5,
+                          fontWeight: FontWeight.w800,
+                          color: c.ink,
                         ),
-                      ],
-                    ),
-                  ),
-                  const SizedBox(width: 10),
-                  AppButton(
+                      ),
+                      const SizedBox(height: 2),
+                      Text(
+                        s.pick(
+                          uz: 'A1–C2 böyiça ${turkishCatalog.cards.length} ta flashcard • ${unlockedTurkishFlashcards.length} ta oçiq',
+                          ru: '${turkishCatalog.cards.length} карточек A1–C2 • ${unlockedTurkishFlashcards.length} открыто',
+                          en: '${turkishCatalog.cards.length} cards A1–C2 • ${unlockedTurkishFlashcards.length} unlocked',
+                        ),
+                        style: AppTypography.ui(
+                          fontSize: 11.5,
+                          color: c.graphite,
+                        ),
+                      ),
+                    ],
+                  );
+                  final srsButton = AppButton(
                     key: const ValueKey('turkish_open_srs_button'),
                     text: s.pick(
                       uz: 'SRS Takrorlaş',
@@ -831,8 +830,25 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                       unlockedTurkishFlashcards,
                       courseId: catalogTurkishCourseId,
                     ),
-                  ),
-                ],
+                  );
+                  if (isLargeText) {
+                    return Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        srsDetails,
+                        const SizedBox(height: 12),
+                        srsButton,
+                      ],
+                    );
+                  }
+                  return Row(
+                    children: [
+                      Expanded(child: srsDetails),
+                      const SizedBox(width: 10),
+                      srsButton,
+                    ],
+                  );
+                },
               ),
             ),
           ],

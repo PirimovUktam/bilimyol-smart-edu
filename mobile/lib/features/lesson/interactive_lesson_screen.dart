@@ -326,7 +326,11 @@ class _InteractiveLessonScreenState
               lesson.courseId == 'course_physics_01') ...[
             IconButton(
               key: const Key('computer_previous_lesson'),
-              tooltip: 'Oldingi dars',
+              tooltip: s.pick(
+                uz: 'Oldingi dars',
+                ru: 'Предыдущий урок',
+                en: 'Previous lesson',
+              ),
               constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
               onPressed: () async {
                 final lessons = activeCourse?.lessons ?? const <String>[];
@@ -340,7 +344,11 @@ class _InteractiveLessonScreenState
             ),
             IconButton(
               key: const Key('computer_next_lesson'),
-              tooltip: 'Keyingi dars',
+              tooltip: s.pick(
+                uz: 'Keyingi dars',
+                ru: 'Следующий урок',
+                en: 'Next lesson',
+              ),
               constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
               onPressed: () async {
                 if (!lessonState.isCompleted) return;
@@ -479,7 +487,11 @@ class _InteractiveLessonScreenState
                                   isLab
                                       ? '${idx + 1} · Lab'
                                       : isQuiz
-                                      ? '${idx + 1} · Test'
+                                      ? s.pick(
+                                          uz: '${idx + 1} · Test',
+                                          ru: '${idx + 1} · Тест',
+                                          en: '${idx + 1} · Quiz',
+                                        )
                                       : '${idx + 1}',
                                   style: AppTypography.mono(
                                     fontSize: 11.5,
@@ -3572,7 +3584,7 @@ class _InteractiveLessonScreenState
                     const SizedBox(width: 8),
                     Expanded(
                       child: Text(
-                        '${s.pick(uz: '${qOrder + 1}-savol', ru: '${qOrder + 1}-savol', en: 'Question ${qOrder + 1}')}'
+                        '${s.pick(uz: '${qOrder + 1}-savol', ru: 'Вопрос ${qOrder + 1}', en: 'Question ${qOrder + 1}')}'
                         '${entry.$3.skillDomain != null && entry.$3.skillDomain!.startsWith('phys_m') ? ' · ${_physicsDomainLabel(entry.$3.skillDomain!, s, short: true)}' : ''}'
                         ' · ${(entry.$2.title.startsWith('10. Mustahkamlaş') || entry.$2.title.startsWith('10. Mustahkamlash')) ? s.pick(uz: 'Mustahkamlaş maşqi', ru: 'Закрепление', en: 'Reinforcement') : _physicsTierLabel(entry.$3.physicsTier ?? 'national_certificate', s)}',
                         style: AppTypography.ui(

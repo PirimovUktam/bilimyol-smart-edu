@@ -166,7 +166,7 @@ class _OAuthCallbackScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final s = AppStrings.of(context);
+    final s = AppStrings.resolve(context);
     return Scaffold(
       body: Center(
         child: Padding(
@@ -299,7 +299,7 @@ final GoRouter appRouter = GoRouter(
     ),
   ],
   errorBuilder: (context, state) {
-    final s = AppStrings.of(context);
+    final s = AppStrings.resolve(context);
     return Scaffold(
       body: Center(
         child: Padding(

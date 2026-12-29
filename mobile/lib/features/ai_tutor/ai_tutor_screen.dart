@@ -177,7 +177,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
     final effectiveTopic =
         effectiveLesson?.localizedTitle(lang) ??
         activeNode?.localizedTitle(lang) ??
-        course?.localizedTitle(lang);
+        (course != null ? s.localizedCourseTitle(course) : null);
     int? learnerScore;
     if (effectiveCourseId != null && effectiveSkillId != null) {
       learnerScore =

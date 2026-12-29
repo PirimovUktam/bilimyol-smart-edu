@@ -150,6 +150,65 @@ class SupabaseAITutorService implements IAITutorService {
     );
   }
 
+  @visibleForTesting
+  static AIExplanationResponse parseExplainMistakeResponse(
+    Map<String, dynamic> data,
+    AIExplanationRequest request,
+  ) {
+    final isRu = request.language == 'ru';
+    final s = AppStrings.forCode(request.language);
+    String pickField(String key, String fallback) {
+      final raw = data[key];
+      if (raw == null) return fallback;
+      final str = raw.toString();
+      return isRu ? str : updatedCourseText(str, request.courseId);
+    }
+
+    final rawTutorName = data['tutorName'];
+    final tutorName = rawTutorName == null
+        ? 'Yölçi AI'
+        : (isRu
+              ? rawTutorName.toString()
+              : updatedUzbekSpelling(rawTutorName.toString()));
+
+    return AIExplanationResponse(
+      tutorName: tutorName,
+      title: pickField(
+        'title',
+        s.pick(
+          uz: 'Xatoni tahlil qiliş',
+          ru: 'Разбор ошибки',
+          en: 'Mistake review',
+        ),
+      ),
+      explanation: pickField(
+        'explanation',
+        s.pick(
+          uz: 'Siz tanlagan javob (${request.selectedOption}) töğri emas.',
+          ru: 'Выбранный ответ (${request.selectedOption}) неверен.',
+          en: 'Your selected answer (${request.selectedOption}) is not correct.',
+        ),
+      ),
+      remediationStep: pickField(
+        'remediationStep',
+        s.pick(
+          uz: 'Mavzuni qadamma-qadam takrorlaş tavsiya etiladi.',
+          ru: 'Рекомендуется повторить тему шаг за шагом.',
+          en: 'We recommend reviewing the topic step by step.',
+        ),
+      ),
+      suggestedAction: pickField(
+        'suggestedAction',
+        s.pick(
+          uz: 'Keling, uşbu mavzuni qisqa maşq bilan mustahkamlaymiz.',
+          ru: 'Давайте закрепим эту тему коротким упражнением.',
+          en: 'Let’s reinforce this topic with a short practice exercise.',
+        ),
+      ),
+      isDeterministicFallback: data['isDeterministicFallback'] == true,
+    );
+  }
+
   @override
   Future<AIExplanationResponse> explainMistake(
     AIExplanationRequest request,
@@ -190,50 +249,7 @@ class SupabaseAITutorService implements IAITutorService {
 
       final data = res.data;
       if (data != null && data is Map<String, dynamic>) {
-        String norm(String val) =>
-            isRu ? val : updatedCourseText(val, request.courseId);
-        return AIExplanationResponse(
-          tutorName: isRu
-              ? (data['tutorName'] ?? 'Yölçi AI')
-              : updatedUzbekSpelling((data['tutorName'] ?? 'Yölçi AI').toString()),
-          title: norm(
-            (data['title'] ??
-                    s.pick(
-                      uz: 'Xatoni tahlil qiliş',
-                      ru: 'Разбор ошибки',
-                      en: 'Mistake review',
-                    ))
-                .toString(),
-          ),
-          explanation: norm(
-            (data['explanation'] ??
-                    s.pick(
-                      uz: 'Siz tanlagan javob (${request.selectedOption}) töğri emas.',
-                      ru: 'Выбранный ответ (${request.selectedOption}) неверен.',
-                      en: 'Your selected answer (${request.selectedOption}) is not correct.',
-                    ))
-                .toString(),
-          ),
-          remediationStep: norm(
-            (data['remediationStep'] ??
-                    s.pick(
-                      uz: 'Mavzuni qadamma-qadam takrorlaş tavsiya etiladi.',
-                      ru: 'Рекомендуется повторить тему шаг за шагом.',
-                      en: 'We recommend reviewing the topic step by step.',
-                    ))
-                .toString(),
-          ),
-          suggestedAction: norm(
-            (data['suggestedAction'] ??
-                    s.pick(
-                      uz: 'Keling, uşbu mavzuni qisqa maşq bilan mustahkamlaymiz.',
-                      ru: 'Давайте закрепим эту тему коротким упражнением.',
-                      en: 'Let’s reinforce this topic with a short practice exercise.',
-                    ))
-                .toString(),
-          ),
-          isDeterministicFallback: data['isDeterministicFallback'] == true,
-        );
+        return parseExplainMistakeResponse(data, request);
       }
 
       if (!SupabaseConfig.kIncludeInMemoryBanks ||
@@ -270,6 +286,8 @@ class SupabaseAITutorService implements IAITutorService {
   Future<GeneratedLessonResponse> generateLesson(
     GenerateLessonRequest request,
   ) async {
+    final isRu = request.language == 'ru';
+    final s = AppStrings.forCode(request.language);
     try {
       final client = Supabase.instance.client;
       final session = client.auth.currentSession;
@@ -291,7 +309,12 @@ class SupabaseAITutorService implements IAITutorService {
       );
 
       if (res.status >= 400) {
-        throw mapHttpStatus(res.status, isRu: false, details: res.data);
+        throw mapHttpStatus(
+          res.status,
+          isRu: isRu,
+          language: request.language,
+          details: res.data,
+        );
       }
 
       final data = res.data;
@@ -322,23 +345,31 @@ class SupabaseAITutorService implements IAITutorService {
 
       if (!SupabaseConfig.kIncludeInMemoryBanks ||
           SupabaseConfig.hasRemoteConfiguration) {
-        throw const AITutorUnavailableException(
-          'Dars kontenti hozirça yuklanmadi. Internetni tekşirib qayta urinib köring.',
+        throw AITutorUnavailableException(
+          s.pick(
+            uz: 'Dars kontenti hozirça yuklanmadi. Internetni tekşirib qayta urinib köring.',
+            ru: 'Контент урока пока не загрузился. Проверьте интернет и попробуйте снова.',
+            en: 'Lesson content could not be loaded right now. Check your connection and try again.',
+          ),
         );
       }
       debugPrint(
         '[AITutor] generateLesson returned no usable payload — using deterministic fallback.',
       );
-      return _requireFallbackService().generateLesson(request);
+      return _requireFallbackService(
+        language: request.language,
+      ).generateLesson(request);
     } catch (err) {
       if (!SupabaseConfig.kIncludeInMemoryBanks ||
           SupabaseConfig.hasRemoteConfiguration) {
-        throw mapError(err, isRu: false);
+        throw mapError(err, isRu: isRu, language: request.language);
       }
       debugPrint(
         '[AITutor] generateLesson failed ($err) — using deterministic fallback.',
       );
-      return _requireFallbackService().generateLesson(request);
+      return _requireFallbackService(
+        language: request.language,
+      ).generateLesson(request);
     }
   }
 

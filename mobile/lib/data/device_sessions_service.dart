@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../core/auth/demo_session.dart';
+import '../core/l10n/app_strings.dart';
 
 enum DeviceFormFactor { mobile, tablet, desktop }
 
@@ -14,17 +15,28 @@ class DescribedUserAgent {
   const DescribedUserAgent({required this.label, required this.kind});
 }
 
-DescribedUserAgent describeDeviceUserAgent(String? ua) {
+DescribedUserAgent describeDeviceUserAgent(
+  String? ua, {
+  AppStrings strings = AppStrings.uz,
+}) {
   final raw = (ua ?? '').trim();
   if (raw.isEmpty) {
-    return const DescribedUserAgent(
-      label: 'Noma’lum qurilma',
+    return DescribedUserAgent(
+      label: strings.pick(
+        uz: 'Noma’lum qurilma',
+        ru: 'Неизвестное устройство',
+        en: 'Unknown device',
+      ),
       kind: DeviceFormFactor.desktop,
     );
   }
   if (RegExp(r'\bDart\b|dart:io', caseSensitive: false).hasMatch(raw)) {
-    return const DescribedUserAgent(
-      label: 'BilimYöl ilova',
+    return DescribedUserAgent(
+      label: strings.pick(
+        uz: 'BilimYöl ilova',
+        ru: 'Приложение BilimYöl',
+        en: 'BilimYöl app',
+      ),
       kind: DeviceFormFactor.mobile,
     );
   }
@@ -76,8 +88,12 @@ DescribedUserAgent describeDeviceUserAgent(String? ua) {
   if (os.isNotEmpty) {
     return DescribedUserAgent(label: os, kind: kind);
   }
-  return const DescribedUserAgent(
-    label: 'Noma’lum brauzer',
+  return DescribedUserAgent(
+    label: strings.pick(
+      uz: 'Noma’lum brauzer',
+      ru: 'Неизвестный браузер',
+      en: 'Unknown browser',
+    ),
     kind: DeviceFormFactor.desktop,
   );
 }
@@ -122,10 +138,12 @@ class DeviceSession {
     required this.isCurrent,
   });
 
-  String get displayLabel {
+  String get displayLabel => localizedDisplayLabel(AppStrings.uz);
+
+  String localizedDisplayLabel(AppStrings strings) {
     final trimmed = deviceLabel?.trim();
     if (trimmed != null && trimmed.isNotEmpty) return trimmed;
-    return describeDeviceUserAgent(userAgent).label;
+    return describeDeviceUserAgent(userAgent, strings: strings).label;
   }
 
   DeviceFormFactor get formFactor {

@@ -16,6 +16,8 @@ import 'package:bilimyol_mobile/core/l10n/app_strings.dart';
 import 'package:bilimyol_mobile/core/notifications/native_notifications.dart';
 import 'package:bilimyol_mobile/core/storage/local_storage_service.dart';
 import 'package:bilimyol_mobile/core/theme/app_theme.dart';
+import 'package:bilimyol_mobile/data/datasources/flashcards_catalog.dart';
+import 'package:bilimyol_mobile/data/device_sessions_service.dart';
 import 'package:bilimyol_mobile/data/repositories/in_memory_course_repository.dart';
 import 'package:bilimyol_mobile/data/repositories/in_memory_learner_repository.dart';
 import 'package:bilimyol_mobile/data/repositories/in_memory_lesson_repository.dart';
@@ -24,19 +26,81 @@ import 'package:bilimyol_mobile/data/services/i_ai_tutor_service.dart';
 import 'package:bilimyol_mobile/data/services/supabase_ai_tutor_service.dart';
 import 'package:bilimyol_mobile/data/support_service.dart';
 import 'package:bilimyol_mobile/domain/entities/course.dart';
+import 'package:bilimyol_mobile/domain/entities/learning_path_node.dart';
+import 'package:bilimyol_mobile/domain/entities/lesson.dart';
 import 'package:bilimyol_mobile/domain/entities/question.dart';
+import 'package:bilimyol_mobile/domain/entities/skill.dart';
 import 'package:bilimyol_mobile/domain/personalization/starter_question_feedback.dart';
+import 'package:bilimyol_mobile/domain/repositories/i_course_repository.dart';
 import 'package:bilimyol_mobile/domain/usecases/submit_lesson_answer_use_case.dart';
+import 'package:bilimyol_mobile/domain/usecases/submit_reinforcement_use_case.dart';
+import 'package:bilimyol_mobile/features/ai_tutor/ai_tutor_screen.dart';
+import 'package:bilimyol_mobile/features/assignments/group_assignments_screen.dart';
+import 'package:bilimyol_mobile/features/auth/forgot_password_screen.dart';
 import 'package:bilimyol_mobile/features/auth/login_screen.dart';
+import 'package:bilimyol_mobile/features/auth/register_screen.dart';
+import 'package:bilimyol_mobile/features/auth/reset_password_screen.dart';
 import 'package:bilimyol_mobile/features/auth/welcome_screen.dart';
 import 'package:bilimyol_mobile/features/course_selection/course_selection_screen.dart';
+import 'package:bilimyol_mobile/features/dashboard/dashboard_screen.dart';
 import 'package:bilimyol_mobile/features/help/support_screen.dart';
+import 'package:bilimyol_mobile/features/knowledge_map/knowledge_map_screen.dart';
+import 'package:bilimyol_mobile/features/lesson/flashcard_deck_widget.dart';
 import 'package:bilimyol_mobile/features/lesson/interactive_lesson_screen.dart';
+import 'package:bilimyol_mobile/features/lesson/turkish_experience_widgets.dart';
+import 'package:bilimyol_mobile/features/onboarding/onboarding_screen.dart';
+import 'package:bilimyol_mobile/features/placement/placement_test_screen.dart';
+import 'package:bilimyol_mobile/features/profile/device_sessions_screen.dart';
 import 'package:bilimyol_mobile/features/profile/profile_screen.dart';
+import 'package:bilimyol_mobile/features/progress/progress_screen.dart';
+import 'package:bilimyol_mobile/features/reinforcement/reinforcement_sheet.dart';
+import 'package:bilimyol_mobile/features/roadmap/roadmap_screen.dart';
 
 class _NoOpAccountDeletionService implements AccountDeletionService {
   @override
   Future<void> deleteCurrentAccount() async {}
+}
+
+class _FakeDeviceSessionsService implements DeviceSessionsService {
+  final List<DeviceSession> sessions;
+  _FakeDeviceSessionsService(this.sessions);
+
+  @override
+  Future<List<DeviceSession>> list() async => sessions;
+
+  @override
+  Future<bool> revoke(String sessionId) async => true;
+
+  @override
+  Future<void> touch({bool force = false}) async {}
+}
+
+class _NullDifficultyCourseRepo implements ICourseRepository {
+  final InMemoryCourseRepository _inner = InMemoryCourseRepository();
+
+  @override
+  Future<List<Course>> getAllCourses() => _inner.getAllCourses();
+
+  @override
+  Future<Course?> getCourseById(String id) => _inner.getCourseById(id);
+
+  @override
+  Future<List<Skill>> getSkillsByCourseId(String courseId) =>
+      _inner.getSkillsByCourseId(courseId);
+
+  @override
+  Future<List<Question>> getPlacementQuestions(String courseId) async => const [
+    Question(
+      id: 'q_null_diff',
+      courseId: 'course_math_01',
+      skillId: 'skill_math_algebra',
+      text: 'Test?',
+      options: ['A', 'B'],
+      correctIndex: 0,
+      difficulty: null,
+      explanation: 'Exp',
+    ),
+  ];
 }
 
 /// Exercises every getter and parameterized string method in [AppStrings] so
@@ -1181,6 +1245,440 @@ void main() {
       expect(find.text('New ticket'), findsOneWidget);
       expect(find.text('My tickets'), findsOneWidget);
       expect(tester.takeException(), isNull);
+    });
+
+    test('EN regression checks: AI tutor EN fallbacks, placement null-difficulty notice, and device session labels', () async {
+      // 1. SupabaseAITutorService.parseExplainMistakeResponse must not corrupt EN fallbacks (short -> şort)
+      final parsedEn = SupabaseAITutorService.parseExplainMistakeResponse(
+        const <String, dynamic>{},
+        const AIExplanationRequest(
+          courseId: 'course_math_01',
+          skillId: 'skill_math_algebra',
+          questionId: 'q_1',
+          questionText: '2 + 2 = ?',
+          selectedOption: '5',
+          correctOption: '4',
+          language: 'en',
+        ),
+      );
+      expect(parsedEn.title, 'Mistake review');
+      expect(
+        parsedEn.suggestedAction,
+        'Let’s reinforce this topic with a short practice exercise.',
+      );
+      expect(parsedEn.suggestedAction, isNot(contains('şort')));
+
+      // 2. PlacementStateNotifier.loadQuestions null-difficulty notice localized in EN and RU
+      for (final entry in const [
+        ('en', 'Could not determine question difficulty.'),
+        ('ru', 'Не удалось определить сложность вопроса.'),
+      ]) {
+        SharedPreferences.setMockInitialValues({
+          LocalStorageService.localeKey: entry.$1,
+        });
+        final storage = await LocalStorageService.load();
+        final container = ProviderContainer(
+          overrides: [
+            localStorageServiceProvider.overrideWithValue(storage),
+            initialAppSettingsProvider.overrideWithValue(
+              AppSettingsState(localeCode: entry.$1),
+            ),
+            courseRepositoryProvider.overrideWithValue(
+              _NullDifficultyCourseRepo(),
+            ),
+            learnerRepositoryProvider.overrideWithValue(
+              InMemoryLearnerRepository(storage: storage),
+            ),
+          ],
+        );
+        addTearDown(container.dispose);
+
+        await container
+            .read(placementStateNotifierProvider.notifier)
+            .loadQuestions('course_math_01');
+        expect(
+          container.read(placementStateNotifierProvider).notice,
+          contains(entry.$2),
+        );
+      }
+
+      // 3. DeviceSession labels localized for EN/RU while preserving UZ default displayLabel
+      final now = DateTime.now();
+      final appSession = DeviceSession(
+        id: 'app_1',
+        createdAt: now,
+        lastActiveAt: now,
+        userAgent: 'Dart/3.6 (dart:io)',
+        client: 'android',
+        isCurrent: true,
+      );
+      final unknownSession = DeviceSession(
+        id: 'unk_1',
+        createdAt: now,
+        lastActiveAt: now,
+        userAgent: '',
+        client: 'web',
+        isCurrent: false,
+      );
+      final unknownBrowserSession = DeviceSession(
+        id: 'unk_b',
+        createdAt: now,
+        lastActiveAt: now,
+        userAgent: 'CustomAgent/1.0',
+        client: 'web',
+        isCurrent: false,
+      );
+      expect(appSession.displayLabel, 'BilimYöl ilova');
+      expect(appSession.localizedDisplayLabel(AppStrings.en), 'BilimYöl app');
+      expect(
+        appSession.localizedDisplayLabel(AppStrings.ru),
+        'Приложение BilimYöl',
+      );
+      expect(
+        unknownSession.localizedDisplayLabel(AppStrings.en),
+        'Unknown device',
+      );
+      expect(
+        unknownBrowserSession.localizedDisplayLabel(AppStrings.en),
+        'Unknown browser',
+      );
+
+      // 4. Synchronous Riverpod listener (e.g. NativeNotifications.refresh) sees 'en'
+      // immediately upon setLocale('en'), even before SharedPreferences pre-hydration.
+      SharedPreferences.setMockInitialValues({
+        LocalStorageService.localeKey: 'uz',
+      });
+      final coldStorage = LocalStorageService();
+      final coldContainer = ProviderContainer(
+        overrides: [localStorageServiceProvider.overrideWithValue(coldStorage)],
+      );
+      addTearDown(coldContainer.dispose);
+      Future<String>? observedFromListener;
+      coldContainer.listen<AppSettingsState>(appSettingsProvider, (prev, next) {
+        if (prev?.localeCode != next.localeCode) {
+          observedFromListener = coldStorage.getLocaleCode();
+        }
+      });
+      await coldContainer.read(appSettingsProvider.notifier).setLocale('en');
+      expect(observedFromListener, isNotNull);
+      expect(await observedFromListener, 'en');
+    });
+
+    testWidgets('360x640 @ 2.0x EN overflow & localization sweep across all core, roadmap, lesson, and modal screens', (tester) async {
+      Future<ProviderContainer> makeContainer({
+        String courseId = 'course_math_01',
+        List<Override> extra = const [],
+      }) async {
+        SharedPreferences.setMockInitialValues({
+          LocalStorageService.localeKey: 'en',
+        });
+        final storage = await LocalStorageService.load();
+        demoSessionActive.value = true;
+        final container = ProviderContainer(
+          overrides: [
+            localStorageServiceProvider.overrideWithValue(storage),
+            initialAppSettingsProvider.overrideWithValue(
+              const AppSettingsState(localeCode: 'en'),
+            ),
+            courseRepositoryProvider.overrideWithValue(
+              InMemoryCourseRepository(),
+            ),
+            lessonRepositoryProvider.overrideWithValue(
+              InMemoryLessonRepository(),
+            ),
+            learnerRepositoryProvider.overrideWithValue(
+              InMemoryLearnerRepository(storage: storage),
+            ),
+            ...extra,
+          ],
+        );
+        await container.read(courseStateNotifierProvider.notifier).init();
+        await container.read(learnerStateNotifierProvider.notifier).loadProfile();
+        await container
+            .read(courseStateNotifierProvider.notifier)
+            .selectCourse(courseId);
+        await container
+            .read(roadmapStateNotifierProvider.notifier)
+            .loadRoadmap(courseId);
+        return container;
+      }
+
+      Future<List<String>> pumpAt360x2({
+        required ProviderContainer container,
+        required Widget home,
+        Future<void> Function()? afterPump,
+      }) async {
+        final errors = <String>[];
+        final prev = FlutterError.onError;
+        FlutterError.onError = (d) => errors.add(d.exceptionAsString());
+        tester.view.physicalSize = const Size(360, 640);
+        tester.view.devicePixelRatio = 1.0;
+        try {
+          await tester.pumpWidget(
+            UncontrolledProviderScope(
+              container: container,
+              child: MaterialApp(
+                theme: AppTheme.lightTheme,
+                locale: const Locale('en'),
+                supportedLocales: AppStrings.supportedLocales,
+                localizationsDelegates: AppStrings.localizationsDelegates,
+                builder: (context, child) => MediaQuery(
+                  data: MediaQuery.of(context).copyWith(
+                    textScaler: const TextScaler.linear(2.0),
+                  ),
+                  child: child!,
+                ),
+                home: home,
+              ),
+            ),
+          );
+          await tester.pumpAndSettle();
+          if (afterPump != null) {
+            await afterPump();
+            await tester.pumpAndSettle();
+          }
+          final ex = tester.takeException();
+          if (ex != null) errors.add(ex.toString());
+        } finally {
+          FlutterError.onError = prev;
+          tester.view.resetPhysicalSize();
+          tester.view.resetDevicePixelRatio();
+        }
+        return errors;
+      }
+
+      final failures = <String>[];
+
+      // 1. Auth & Core screens at 360x640 @ 2.0x EN
+      final cCore = await makeContainer();
+      addTearDown(cCore.dispose);
+      for (final (name, widget) in [
+        ('LoginScreen', const LoginScreen()),
+        ('RegisterScreen', const RegisterScreen()),
+        ('ForgotPasswordScreen', const ForgotPasswordScreen()),
+        ('ResetPasswordScreen', const ResetPasswordScreen()),
+        ('WelcomeScreen', const WelcomeScreen()),
+        ('CourseSelectionScreen', const CourseSelectionScreen()),
+        ('DashboardScreen', const DashboardScreen()),
+        ('OnboardingScreen', const OnboardingScreen()),
+        ('KnowledgeMapScreen', const KnowledgeMapScreen()),
+        ('ProgressScreen', const ProgressScreen()),
+        ('ProfileScreen', const ProfileScreen()),
+        ('AITutorScreen', const AITutorScreen()),
+        ('SupportScreen', const SupportScreen()),
+        ('GroupAssignmentsScreen', const GroupAssignmentsScreen()),
+      ]) {
+        final errs = await pumpAt360x2(container: cCore, home: widget);
+        if (errs.isNotEmpty) failures.add('$name: ${errs.join(" | ")}');
+      }
+
+      // 2. All 6 Roadmap tracks at 360x640 @ 2.0x EN (including Turkish SRS hub)
+      await tester.runAsync(
+        () => FlashcardsCatalog.loadForCourse('course_turkish_01'),
+      );
+      for (final courseId in const [
+        'course_math_01',
+        'course_eng_01',
+        'course_physics_01',
+        'course_turkish_01',
+        'course_computer_literacy_01',
+        'course_logic',
+      ]) {
+        final cRoad = await makeContainer(courseId: courseId);
+        addTearDown(cRoad.dispose);
+        final errs = await pumpAt360x2(
+          container: cRoad,
+          home: const RoadmapScreen(),
+        );
+        if (errs.isNotEmpty) {
+          failures.add('RoadmapScreen ($courseId): ${errs.join(" | ")}');
+        }
+      }
+
+      // 3. PlacementTestScreen at 360x640 @ 2.0x EN
+      final cPlace = await makeContainer(courseId: 'course_math_01');
+      addTearDown(cPlace.dispose);
+      await cPlace
+          .read(placementStateNotifierProvider.notifier)
+          .loadQuestions('course_math_01');
+      final placeErrs = await pumpAt360x2(
+        container: cPlace,
+        home: const PlacementTestScreen(),
+      );
+      if (placeErrs.isNotEmpty) {
+        failures.add('PlacementTestScreen: ${placeErrs.join(" | ")}');
+      }
+
+      // 4. InteractiveLessonScreen for all 6 courses + Physics prev/next tooltips
+      final courseRepo = InMemoryCourseRepository();
+      for (final courseId in const [
+        'course_math_01',
+        'course_eng_01',
+        'course_computer_literacy_01',
+        'course_logic',
+        'course_physics_01',
+        'course_turkish_01',
+      ]) {
+        final course = await courseRepo.getCourseById(courseId);
+        final lessonId = course!.starterLessonId ?? course.lessons.first;
+        final cLesson = await makeContainer(courseId: courseId);
+        addTearDown(cLesson.dispose);
+        await cLesson
+            .read(lessonSessionNotifierProvider.notifier)
+            .startLesson(lessonId, uiLocale: 'en');
+        final errs = await pumpAt360x2(
+          container: cLesson,
+          home: const InteractiveLessonScreen(),
+          afterPump: courseId == 'course_physics_01'
+              ? () async {
+                  final prevBtn = tester.widget<IconButton>(
+                    find.byKey(const Key('computer_previous_lesson')),
+                  );
+                  final nextBtn = tester.widget<IconButton>(
+                    find.byKey(const Key('computer_next_lesson')),
+                  );
+                  if (prevBtn.tooltip != 'Previous lesson') {
+                    failures.add('Physics prev tooltip: ${prevBtn.tooltip}');
+                  }
+                  if (nextBtn.tooltip != 'Next lesson') {
+                    failures.add('Physics next tooltip: ${nextBtn.tooltip}');
+                  }
+                }
+              : null,
+        );
+        if (errs.isNotEmpty) {
+          failures.add('InteractiveLessonScreen ($courseId): ${errs.join(" | ")}');
+        }
+      }
+
+      // 5. DeviceSessionsScreen at 360x640 @ 2.0x EN with localized device labels
+      final now = DateTime.now();
+      final cDev = await makeContainer(
+        extra: [
+          deviceSessionsServiceProvider.overrideWithValue(
+            _FakeDeviceSessionsService([
+              DeviceSession(
+                id: 's1',
+                createdAt: now,
+                lastActiveAt: now,
+                userAgent: 'Dart/3.6 (dart:io)',
+                client: 'android',
+                isCurrent: true,
+              ),
+              DeviceSession(
+                id: 's2',
+                createdAt: now,
+                lastActiveAt: now,
+                userAgent: '',
+                client: 'web',
+                isCurrent: false,
+              ),
+            ]),
+          ),
+        ],
+      );
+      addTearDown(cDev.dispose);
+      final devErrs = await pumpAt360x2(
+        container: cDev,
+        home: const DeviceSessionsScreen(),
+        afterPump: () async {
+          if (find.text('BilimYöl app').evaluate().isEmpty) {
+            failures.add('DeviceSessionsScreen missing EN label: BilimYöl app');
+          }
+          if (find.text('BilimYöl ilova').evaluate().isNotEmpty) {
+            failures.add('DeviceSessionsScreen leaked UZ label: BilimYöl ilova');
+          }
+          await tester.scrollUntilVisible(
+            find.text('Unknown device'),
+            200,
+            scrollable: find.byType(Scrollable).first,
+          );
+          if (find.text('Unknown device').evaluate().isEmpty) {
+            failures.add('DeviceSessionsScreen missing EN label: Unknown device');
+          }
+          if (find.text('Noma’lum qurilma').evaluate().isNotEmpty) {
+            failures.add(
+              'DeviceSessionsScreen leaked UZ label: Noma’lum qurilma',
+            );
+          }
+        },
+      );
+      if (devErrs.isNotEmpty) {
+        failures.add('DeviceSessionsScreen: ${devErrs.join(" | ")}');
+      }
+
+      // 6. FlashcardDeckWidget, TurkishDomainPill & ReinforcementSheet at 360x640 @ 2.0x EN
+      final widgetErrs = await pumpAt360x2(
+        container: cCore,
+        home: const Scaffold(
+          body: SingleChildScrollView(
+            child: Column(
+              children: [
+                TurkishDomainPill(
+                  domain: 'speaking',
+                  isRu: false,
+                  localeCode: 'en',
+                ),
+                FlashcardDeckWidget(
+                  flashcards: [
+                    LessonFlashcard(
+                      id: 'fc_en_1',
+                      front: 'apple',
+                      backUz: 'olma',
+                      backRu: 'яблоко',
+                      example: 'I eat an apple.',
+                    ),
+                  ],
+                  uiLocale: 'en',
+                ),
+              ],
+            ),
+          ),
+        ),
+      );
+      if (widgetErrs.isNotEmpty) {
+        failures.add('FlashcardDeckWidget/Turkish: ${widgetErrs.join(" | ")}');
+      }
+
+      const reinfQ = Question(
+        id: 'q_reinf_en',
+        courseId: 'course_math_01',
+        skillId: 'skill_math_algebra',
+        text: '2 + 2 = ?',
+        options: ['3', '4', '5'],
+        correctIndex: 1,
+        difficulty: QuestionDifficulty.easy,
+        explanation: '2 + 2 = 4',
+      );
+      final reinfErrs = await pumpAt360x2(
+        container: cCore,
+        home: Scaffold(
+          body: ReinforcementSheet(
+            question: reinfQ,
+            onSubmit: (_) async => const ReinforcementResult(
+              isCorrect: true,
+              oldScore: 40,
+              newScore: 70,
+              xpAwarded: 15,
+              explanation: '2 + 2 = 4',
+              updatedRoadmap: LearningPath(
+                id: 'lp_en',
+                courseId: 'course_math_01',
+                title: 'Path',
+                nodes: [],
+                activeNodeId: '',
+                updatedAt: 0,
+              ),
+            ),
+            onGoToDashboard: () {},
+          ),
+        ),
+      );
+      if (reinfErrs.isNotEmpty) {
+        failures.add('ReinforcementSheet: ${reinfErrs.join(" | ")}');
+      }
+
+      expect(failures, isEmpty, reason: failures.join('\n\n'));
     });
   });
 }
