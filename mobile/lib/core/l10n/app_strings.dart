@@ -151,6 +151,12 @@ class AppStrings {
       _t('Parolni körsatiş', 'Показать пароль');
   String get passwordHideTooltip => _t('Parolni yaşiriş', 'Скрыть пароль');
   String get orDivider => _t('yoki', 'или');
+  String get continueWithGoogle =>
+      _t('Google orqali davom etiş', 'Продолжить через Google');
+  String get googleSignInFailed => _t(
+    'Google orqali kirib bölmadi. Qayta urinib köring.',
+    'Не удалось войти через Google. Попробуйте снова.',
+  );
   String get noAccountQuestion => _t('Hisobingiz yöqmi?', 'Нет аккаунта?');
   String get haveAccountQuestion =>
       _t('Hisobingiz bormi?', 'Уже есть аккаунт?');

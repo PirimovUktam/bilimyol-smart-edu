@@ -1,10 +1,14 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../app/providers.dart';
 import '../../core/auth/auth_error_message.dart';
 import '../../core/auth/demo_session.dart';
+import '../../core/auth/post_sign_in.dart';
 import '../../core/config/supabase_config.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/storage/local_storage_service.dart';
@@ -24,10 +28,13 @@ class LoginScreen extends ConsumerStatefulWidget {
   ConsumerState<LoginScreen> createState() => _LoginScreenState();
 }
 
-class _LoginScreenState extends ConsumerState<LoginScreen> {
+class _LoginScreenState extends ConsumerState<LoginScreen>
+    with WidgetsBindingObserver {
   final _emailController = TextEditingController();
   final _passwordController = TextEditingController();
+  Timer? _oauthCancelTimer;
   bool _isLoading = false;
+  bool _isGoogleLoading = false;
   bool _passwordVisible = false;
   String? _errorMsg;
 
@@ -45,6 +52,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
     _syncSuspendedNotice();
     suspendedAccountNotice.addListener(_syncSuspendedNotice);
   }
@@ -58,10 +66,26 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
 
   @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    _oauthCancelTimer?.cancel();
     suspendedAccountNotice.removeListener(_syncSuspendedNotice);
     _emailController.dispose();
     _passwordController.dispose();
     super.dispose();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.resumed && _isGoogleLoading) {
+      _oauthCancelTimer?.cancel();
+      _oauthCancelTimer = Timer(const Duration(seconds: 1), () {
+        if (!mounted) return;
+        if (SupabaseConfig.client?.auth.currentSession == null) {
+          pendingOAuthSignIn.value = false;
+          setState(() => _isGoogleLoading = false);
+        }
+      });
+    }
   }
 
   Future<void> _handleLogin() async {
@@ -89,25 +113,8 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
 
     try {
       await client.auth.signInWithPassword(email: email, password: password);
-      container.invalidate(courseStateNotifierProvider);
-      container.invalidate(roadmapStateNotifierProvider);
-      container.invalidate(placementStateNotifierProvider);
-      container.invalidate(lessonSessionNotifierProvider);
-      await container.read(learnerStateNotifierProvider.notifier).loadProfile();
-
-      final profileState = container.read(learnerStateNotifierProvider);
-      final profileError = profileState.hasError ? profileState.error : null;
-      if (profileError is AccountSuspendedException) {
-        if (mounted) {
-          setState(() {
-            _isLoading = false;
-            _errorMsg = authErrorMessage(profileError, strings: s);
-          });
-        }
-        return;
-      }
-      if (suspendedAccountNotice.value != null &&
-          client.auth.currentUser == null) {
+      final dest = await finishSignIn(container);
+      if (dest == null) {
         if (mounted) {
           setState(() {
             _isLoading = false;
@@ -119,14 +126,52 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
 
       if (mounted) {
         setState(() => _isLoading = false);
-        context.go(
-          activeSessionHasStartedCourse.value ? '/dashboard' : '/courses',
-        );
+        context.go(dest);
       }
     } catch (error) {
       if (mounted) {
         setState(() {
           _isLoading = false;
+          _errorMsg = authErrorMessage(error, strings: s);
+        });
+      }
+    }
+  }
+
+  Future<void> _handleGoogle() async {
+    final s = _resolveStrings(context);
+    final client = SupabaseConfig.client;
+    if (client == null) {
+      setState(() => _errorMsg = s.authServiceOfflineShort);
+      return;
+    }
+
+    suspendedAccountNotice.value = null;
+    pendingOAuthSignIn.value = true;
+    setState(() {
+      _isGoogleLoading = true;
+      _errorMsg = null;
+    });
+
+    try {
+      final launched = await client.auth.signInWithOAuth(
+        OAuthProvider.google,
+        redirectTo: SupabaseConfig.oauthCallbackUrl,
+        authScreenLaunchMode: LaunchMode.externalApplication,
+        queryParams: const {'prompt': 'select_account'},
+      );
+      if (!launched && mounted) {
+        pendingOAuthSignIn.value = false;
+        setState(() {
+          _isGoogleLoading = false;
+          _errorMsg = s.googleSignInFailed;
+        });
+      }
+    } catch (error) {
+      pendingOAuthSignIn.value = false;
+      if (mounted) {
+        setState(() {
+          _isGoogleLoading = false;
           _errorMsg = authErrorMessage(error, strings: s);
         });
       }
@@ -281,6 +326,57 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                           const SizedBox(height: 14),
                         ],
 
+                        if (SupabaseConfig.hasRemoteConfiguration) ...[
+                          AppButton(
+                            key: const ValueKey('google-sign-in-button'),
+                            text: s.continueWithGoogle,
+                            isFullWidth: true,
+                            size: AppButtonSize.large,
+                            isLoading: _isGoogleLoading,
+                            leftIcon: Container(
+                              width: 24,
+                              height: 24,
+                              alignment: Alignment.center,
+                              decoration: const BoxDecoration(
+                                color: Colors.white,
+                                shape: BoxShape.circle,
+                              ),
+                              child: Text(
+                                'G',
+                                style: AppTypography.ui(
+                                  fontSize: 14,
+                                  fontWeight: FontWeight.w800,
+                                  color: c.ctaPrimary,
+                                ),
+                              ),
+                            ),
+                            onPressed: (_isLoading || _isGoogleLoading)
+                                ? null
+                                : _handleGoogle,
+                          ),
+                          const SizedBox(height: 14),
+                          Row(
+                            children: [
+                              Expanded(child: Divider(color: c.hairline)),
+                              Padding(
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 10,
+                                ),
+                                child: Text(
+                                  s.orDivider,
+                                  style: AppTypography.ui(
+                                    fontSize: 11.5,
+                                    fontWeight: FontWeight.w700,
+                                    color: c.faint,
+                                  ),
+                                ),
+                              ),
+                              Expanded(child: Divider(color: c.hairline)),
+                            ],
+                          ),
+                          const SizedBox(height: 14),
+                        ],
+
                         Text(
                           s.emailLabel,
                           style: AppTypography.ui(
@@ -364,7 +460,9 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                             }
                           },
                           onSubmitted: (_) {
-                            if (!_isLoading) _handleLogin();
+                            if (!_isLoading && !_isGoogleLoading) {
+                              _handleLogin();
+                            }
                           },
                           style: AppTypography.ui(
                             fontSize: 14,
@@ -410,7 +508,9 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                             size: 18,
                             color: Colors.white,
                           ),
-                          onPressed: _isLoading ? null : _handleLogin,
+                          onPressed: (_isLoading || _isGoogleLoading)
+                              ? null
+                              : _handleLogin,
                         ),
                         const SizedBox(height: 14),
 

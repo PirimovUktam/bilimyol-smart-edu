@@ -3,7 +3,9 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import '../core/auth/auth_error_message.dart';
 import '../core/auth/demo_session.dart';
+import '../core/auth/post_sign_in.dart';
 import '../core/config/supabase_config.dart';
 import '../core/l10n/app_strings.dart';
 import '../core/notifications/native_notifications.dart';
@@ -30,6 +32,26 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
     unawaited(ref.read(deviceSessionsServiceProvider).touch());
   }
 
+  Future<void> _completeOAuthSignIn() async {
+    try {
+      final dest = await finishSignIn(
+        ProviderScope.containerOf(context, listen: false),
+      );
+      if (!mounted) return;
+      appRouter.go(dest ?? '/login');
+    } on AccountSuspendedException {
+      if (!mounted) return;
+      final isRu =
+          ref.read(appSettingsProvider).localeCode == 'ru' ||
+          WidgetsBinding.instance.platformDispatcher.locale.languageCode ==
+              'ru';
+      suspendedAccountNotice.value ??= suspendedAccountMessage(isRu: isRu);
+      appRouter.go('/login');
+    } catch (_) {
+      if (mounted) appRouter.go('/login');
+    }
+  }
+
   @override
   void initState() {
     super.initState();
@@ -39,6 +61,10 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
       if (state.event == AuthChangeEvent.signedIn ||
           state.event == AuthChangeEvent.tokenRefreshed) {
         _touchDeviceSessionIfSignedIn();
+      }
+      if (state.event == AuthChangeEvent.signedIn && pendingOAuthSignIn.value) {
+        pendingOAuthSignIn.value = false;
+        unawaited(_completeOAuthSignIn());
       }
     });
     _notifications = ref.read(nativeNotificationsProvider);

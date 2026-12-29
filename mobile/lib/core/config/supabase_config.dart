@@ -9,6 +9,7 @@ class SupabaseConfig {
   );
   static const passwordRecoveryUrl =
       'uz.bilimyol.mobile://auth/reset-password';
+  static const oauthCallbackUrl = 'uz.bilimyol.mobile://auth/callback';
 
   static bool isConfigured = false;
 
