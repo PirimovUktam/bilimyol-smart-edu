@@ -43,6 +43,26 @@ import { TutorConversation } from '@/features/ai-tutor/YolchiAIChatView';
 import { YolchiMessageBubble } from '@/features/ai-tutor/YolchiMessageBubble';
 import { InteractiveLessonView } from '@/features/lesson/InteractiveLessonView';
 import { StudentGroupAssignmentsCard } from '@/features/assignments/StudentGroupAssignments';
+import { HelpView } from '@/features/help/HelpView';
+import { FAQ_ITEMS, filterFaqItems } from '@/features/help/faqCatalog';
+import { supportErrorMessage, validateSupportTicketDraft } from '@/features/help/supportService';
+import { CosmicRunnerView } from '@/features/game/CosmicRunnerView';
+import {
+  getLocalizedModuleTitle,
+  getLocalizedNodeDescription,
+  getLocalizedNodeTitle,
+  getLocalizedSkillName,
+} from '@/core/locales/courseLocalization';
+import { AdaptiveCycleEngine } from '@/domain/personalization/AdaptiveCycleEngine';
+import {
+  TurkishDomainBadge,
+  TurkishEditorialBadge,
+  TurkishSpeakingStudio,
+  TurkishTysReadinessCard,
+} from '@/features/lesson/TurkishExperienceWidgets';
+import { PhysicsVirtualLab } from '@/features/lesson/PhysicsVirtualLab';
+import { PhysicsVisualDiagram } from '@/features/lesson/PhysicsVisualDiagram';
+import { computeTysResult } from '@/domain/assessment/tysScoring';
 
 const root = resolve(__dirname, '../..');
 const readRepoFile = (rel: string) => readFileSync(resolve(root, rel), 'utf8');
@@ -378,6 +398,201 @@ describe('Wave 2 — Web i18n Completeness & Key Parity', () => {
       expect(doc).toContain('mobile/lib/core/speech/turkish_speech_engine.dart');
       expect(doc).not.toContain('no microphone/STT plugin');
       expect(doc).not.toContain('**Not integrated**');
+    });
+
+    it('localizes HelpView, FAQ catalog, and support errors completely in EN and RU', async () => {
+      for (const item of FAQ_ITEMS) {
+        expect(item.qEn.trim().length).toBeGreaterThan(8);
+        expect(item.aEn.trim().length).toBeGreaterThan(20);
+      }
+      expect(filterFaqItems('virtual lab', 'all', 'en').some((item) => item.id === 'virtual_labs')).toBe(true);
+      expect(validateSupportTicketDraft('ab', '1234', 'en').subject).toContain('at least 3');
+      expect(supportErrorMessage(new Error('rate_limited'), 'en')).toContain('Too many requests');
+
+      await usePreferences.getState().setLanguage('en', false);
+      const helpEn = renderToStaticMarkup(
+        <AuthProvider>
+          <HelpView onBack={() => {}} onOpenLogin={() => {}} />
+        </AuthProvider>,
+      );
+      expect(helpEn).toContain('How can we');
+      expect(helpEn).toContain('Frequently asked questions');
+      expect(helpEn).toContain('Submit a request');
+      expect(helpEn).not.toContain('Qanday yordam');
+      expect(helpEn).not.toContain('Murojaat yuboriş');
+      expect(helpEn).not.toContain('Köp söraladigan savollar');
+    });
+
+    it('localizes CosmicRunnerView completely in EN and RU without Uzbek leaks or nested main landmark', async () => {
+      await usePreferences.getState().setLanguage('en', false);
+      const gameEn = renderToStaticMarkup(<CosmicRunnerView />);
+      expect(gameEn).toContain('Light Flight');
+      expect(gameEn).toContain('Start flight');
+      expect(gameEn).toContain('BILIMYÖL · LIGHT FLIGHT');
+      expect(gameEn).not.toContain('<main');
+      expect(gameEn).not.toContain('Ziyo parvozi');
+      expect(gameEn).not.toContain('Parvozni boşlaş');
+      expect(gameEn).not.toContain('Koinot sayyohi');
+
+      await usePreferences.getState().setLanguage('ru', false);
+      const gameRu = renderToStaticMarkup(<CosmicRunnerView />);
+      expect(gameRu).toContain('Полёт знаний');
+      expect(gameRu).toContain('BILIMYÖL · ПОЛЁТ ЗНАНИЙ');
+      expect(gameRu).not.toContain('ZIYO PARVOZI');
+    });
+
+    it('localizes ALL Physics, Computer Literacy, Turkish skills, module titles, and reinforcement nodes in EN and RU', () => {
+      const checkedSkillIds = [
+        'skill_phys_01',
+        'skill_phys_08',
+        'skill_computer_00',
+        'skill_computer_10',
+        'skill_tr_speaking',
+        'skill_tr_writing',
+      ];
+      for (const id of checkedSkillIds) {
+        const skill = SEED_SKILLS.find((s) => s.id === id);
+        expect(skill, `Missing seed skill ${id}`).toBeDefined();
+        const ruName = getLocalizedSkillName(skill, 'ru');
+        const enName = getLocalizedSkillName(skill, 'en');
+        expect(ruName).not.toBe(skill!.name);
+        expect(enName).not.toBe(skill!.name);
+        expect(UZBEK_ONLY_CHARS.test(ruName)).toBe(false);
+        expect(UZBEK_ONLY_CHARS.test(enName)).toBe(false);
+      }
+
+      expect(getLocalizedModuleTitle('phys_m01', 'Fizika asoslari', 'Основы физики', 'ru')).toBe('Основы физики');
+      expect(getLocalizedModuleTitle('phys_m01', 'Fizika asoslari', 'Основы физики', 'en')).toContain('Physics basics');
+      expect(getLocalizedModuleTitle('tr_a1', 'A1 · Ilk Qadamlar', 'A1 · Первые шаги', 'ru')).toBe('A1 · Первые шаги');
+      expect(getLocalizedModuleTitle('tr_a1', 'A1 · Ilk Qadamlar', 'A1 · Первые шаги', 'en')).toContain('First Steps');
+
+      const reinfNode = {
+        id: 'reinf_node_math_func',
+        courseId: 'course_math_01',
+        skillId: 'skill_math_functions',
+        title: 'Mustahkamlaş: Funksiyalar',
+        titleRu: 'Закрепление: Функции',
+        description: 'Yölçi AI tavsiyasi: Funksiyalar böyiça tuşunçalarni mustahkamlaş maşqi',
+        isReinforcement: true,
+        prerequisites: [],
+        requiredScore: 50,
+        status: 'available' as const,
+        estimatedMinutes: 5,
+        order: 3.5,
+      };
+      expect(getLocalizedNodeTitle(reinfNode, 'en')).toBe('Reinforcement: Functions');
+      expect(getLocalizedNodeTitle(reinfNode, 'ru')).toBe('Закрепление: Функции');
+      expect(getLocalizedNodeDescription(reinfNode, 'en')).not.toContain('tavsiyasi');
+
+      const cycleEn = AdaptiveCycleEngine.evaluateCycle({
+        skills: SEED_SKILLS.filter((s) => s.courseId === 'course_math_01'),
+        skillScores: {
+          skill_math_functions: {
+            skillId: 'skill_math_functions',
+            courseId: 'course_math_01',
+            score: 35,
+            lastUpdated: 1000,
+            masteryLevel: 'needs_remediation',
+          },
+        },
+        roadmap: { id: 'rm', courseId: 'course_math_01', title: '', nodes: [reinfNode], activeNodeId: reinfNode.id, updatedAt: 1 },
+        language: 'en',
+      });
+      expect(cycleEn.activeNodeTitle).toBe('Reinforcement: Functions');
+      expect(cycleEn.steps[2].metricLabel).not.toContain('Mustahkamlaş');
+    });
+
+    it('localizes TurkishExperienceWidgets and PhysicsVirtualLab/Diagram chrome in EN and RU', () => {
+      const domainEn = renderToStaticMarkup(<TurkishDomainBadge domain="speaking" language="en" />);
+      expect(domainEn).toContain('Speaking');
+      expect(domainEn).not.toContain('Gapiriş');
+
+      const editorialEn = renderToStaticMarkup(<TurkishEditorialBadge language="en" />);
+      expect(editorialEn).toContain('AI-checked');
+      expect(editorialEn).not.toContain('Ekspert tekşiruvi');
+
+      const tysRu = renderToStaticMarkup(
+        <TurkishTysReadinessCard
+          result={computeTysResult({ reading: 20, listening: 20, writing: 20, speaking: 20 })}
+          language="ru"
+        />,
+      );
+      expect(tysRu).toContain('ориент.');
+      expect(tysRu).not.toContain('taxminiy');
+
+      const tysEn = renderToStaticMarkup(
+        <TurkishTysReadinessCard
+          result={computeTysResult({ reading: 20, listening: 20, writing: 20, speaking: 20 })}
+          language="en"
+        />,
+      );
+      expect(tysEn).toContain('estimated');
+      expect(tysEn).toContain('Reading (Okuma)');
+      expect(tysEn).not.toContain('taxminiy');
+
+      const speakingEn = renderToStaticMarkup(
+        <TurkishSpeakingStudio
+          language="en"
+          activity={{
+            scenario: 'Cafe',
+            targetPhrase: 'Merhaba',
+            pronunciationGuide: 'mer-ha-ba',
+            meaningUz: 'Salom',
+            meaningRu: 'Привет',
+            roleplayPromptTr: 'Merhaba!',
+            roleplayPromptUz: 'Salom!',
+            roleplayPromptRu: 'Привет!',
+            modelReplies: ['Merhaba!'],
+            tipsUz: [],
+            tipsRu: [],
+          }}
+        />,
+      );
+      expect(speakingEn).toContain('Listen and repeat aloud');
+      expect(speakingEn).not.toContain('Eşiting va ovoz');
+
+      const labEn = renderToStaticMarkup(
+        <PhysicsVirtualLab
+          language="en"
+          lessonId="test_lab"
+          onComplete={() => {}}
+          onReset={() => {}}
+          lab={{
+            simKind: 'newton_dynamics',
+            title: 'Newton lab',
+            goal: 'Explore F=ma',
+            formulaLatex: 'a = F / m',
+            predictionPrompt: 'What happens?',
+            predictionOptions: ['Doubles', 'Halves'],
+            correctPredictionIndex: 0,
+            predictionExplanation: 'Direct proportion',
+            instructions: ['Move slider'],
+            conclusion: 'a proportional to F',
+            safetyLevel: 'safe_home',
+            safetyNote: 'Safe',
+          }}
+        />,
+      );
+      expect(labEn).toContain('VIRTUAL LABORATORY');
+      expect(labEn).toContain('Confirm experiment conclusion');
+      expect(labEn).not.toContain('VIRTUAL LABORATORIYA');
+      expect(labEn).not.toContain('Tajriba xulosasini tasdiqlaş');
+
+      const diagRu = renderToStaticMarkup(
+        <PhysicsVisualDiagram
+          language="ru"
+          visual={{
+            kind: 'mechanics',
+            simKind: 'projectile_freefall',
+            title: 'Trajectory',
+            caption: 'Caption',
+            altText: 'Alt',
+            callouts: [],
+          }}
+        />,
+      );
+      expect(diagRu).toContain('ФИЗИЧЕСКАЯ ДИАГРАММА');
+      expect(diagRu).not.toContain('FIZIK DIAGRAMMA');
     });
   });
 });

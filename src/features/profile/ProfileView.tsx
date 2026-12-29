@@ -385,14 +385,14 @@ function StudyPreferences({ learner }: { learner: LearnerProfile }) {
       <fieldset disabled={saving} className="grid min-w-0 gap-3.5 sm:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)]">
         <div className="min-w-0">
           <label htmlFor="profile-goal" className="block text-sm font-bold">{t('courses.goal')}</label>
-          <select id="profile-goal" className="form-input mt-1.5 px-3 font-normal" value={goal}
+          <select id="profile-goal" name="goal" className="form-input mt-1.5 px-3 font-normal" value={goal}
             onChange={(event) => { setDraft({ goal: event.target.value as OnboardingGoal, dailyMinutes }); setResult(null); }}>
             {Object.entries(goals).map(([value, key]) => <option key={value} value={value}>{t(key)}</option>)}
           </select>
         </div>
         <div className="min-w-0">
           <label htmlFor="profile-daily-minutes" className="block text-sm font-bold">{t('courses.dailyTime')}</label>
-          <select id="profile-daily-minutes" className="form-input mt-1.5 px-3 font-normal" value={dailyMinutes}
+          <select id="profile-daily-minutes" name="dailyMinutes" className="form-input mt-1.5 px-3 font-normal" value={dailyMinutes}
             onChange={(event) => { setDraft({ goal, dailyMinutes: Number(event.target.value) as DailyTimeCommitment }); setResult(null); }}>
             {[15, 30, 60].map((value) => <option key={value} value={value}>{value}{' '}{t('courses.minutes')}</option>)}
           </select>
@@ -582,7 +582,7 @@ function AppearancePreferences() {
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
         <div className="min-w-0">
           <label className="block text-sm font-bold" htmlFor="profile-language">{t('common.language')}</label>
-          <select id="profile-language" className="form-input mt-1.5 px-3 font-normal" value={language} disabled={changingLanguage}
+          <select id="profile-language" name="language" className="form-input mt-1.5 px-3 font-normal" value={language} disabled={changingLanguage}
             onChange={(event) => {
               const v = event.target.value;
               void changeLanguage(v === 'ru' || v === 'en' ? v : 'uz');
@@ -594,7 +594,7 @@ function AppearancePreferences() {
         </div>
         <div className="min-w-0">
           <label className="block text-sm font-bold" htmlFor="profile-theme">{t('profile.theme')}</label>
-          <select id="profile-theme" className="form-input mt-1.5 px-3 font-normal" value={theme}
+          <select id="profile-theme" name="theme" className="form-input mt-1.5 px-3 font-normal" value={theme}
             onChange={(event) => setTheme(event.target.value === 'dark' ? 'dark' : 'light')}>
             <option value="light">{t('profile.lightTheme')}</option>
             <option value="dark">{t('profile.darkTheme')}</option>

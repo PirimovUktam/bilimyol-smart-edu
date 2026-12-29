@@ -14,6 +14,7 @@ import type {
   LessonQuestionVariantState,
   RequestQuestionVariantResult,
 } from '@/domain/repositories/ILearnerRepository';
+import { translate } from '@/core/locales/useTranslation';
 import { toContentLanguage, usePreferences } from '@/core/preferences/preferences';
 import { activeLearningTracker } from '@/core/services/ActiveLearningTracker';
 
@@ -685,8 +686,8 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       set({
         error:
           currentLesson.courseId === 'course_physics_01'
-            ? 'Keyingi qadamga ötişdan oldin virtual tajriba xulosasini tasdiqlang.'
-            : 'Keyingi qadamga ötişdan oldin amaliy maşqni bajaring.',
+            ? translate('errors.lessonCompleteLabFirst')
+            : translate('errors.lessonCompletePracticeFirst'),
       });
       return;
     }
@@ -712,8 +713,8 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       set({
         error:
           currentLesson.courseId === 'course_physics_01'
-            ? 'Darsni yakunlaşdan oldin virtual laboratoriya tajribasini bajaring va xulosani tasdiqlang.'
-            : 'Darsni yakunlaşdan oldin amaliy maşqni bajaring.',
+            ? translate('errors.lessonFinishLabFirst')
+            : translate('errors.lessonFinishPracticeFirst'),
       });
       return;
     }
@@ -728,12 +729,12 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       set({
         error:
           isTurkishTysMock(currentLesson)
-            ? 'TYS mock imtihonini yakunlaş uçun barça savollarga javob bering va yozma topşiriqlarda minimal söz talabini (125 / 200 söz) bajaring.'
+            ? translate('errors.lessonCompleteTysRequired')
             : currentLesson.courseId === 'course_physics_01' ||
               currentLesson.courseId === 'course_computer_literacy_01' ||
               currentLesson.courseId === 'course_turkish_01'
-            ? `Darsni yakunlaş uçun sinov savollarining kamida ${requiredScorePct} foiziga töğri javob bering.`
-            : 'Darsni yakunlaş uçun barça yaroqli sinov savollariga töğri javob bering. Savol yetişmasa, darsni qayta oçing.',
+            ? translate('errors.lessonCompleteScoreRequired', { percent: requiredScorePct })
+            : translate('errors.lessonCompleteAllRequired'),
       });
       return;
     }
@@ -1524,7 +1525,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           const msg =
             err instanceof Error && err.message
               ? err.message
-              : 'Yangi topşiriqni yuklab bölmadi. Qayta urinib köring.';
+              : translate('errors.lessonVariantLoadFailed');
           set({ variantStatus: 'error', variantError: msg });
         }
         throw err;

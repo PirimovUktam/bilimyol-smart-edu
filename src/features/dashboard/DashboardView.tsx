@@ -3,6 +3,8 @@ import {
   formatLearnerDisplayName,
   getLocalizedCourseDescription,
   getLocalizedCourseTitle,
+  getLocalizedNodeDescription,
+  getLocalizedNodeTitle,
 } from '@/core/locales/courseLocalization';
 import { formatCount } from '@/core/locales/pluralize';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
@@ -185,10 +187,10 @@ export function DashboardView({
   );
   const activeCourseTitle = course ? getLocalizedCourseTitle(course, t) : '';
   const localizedNextTopicTitle = nextTopic
-    ? ((language === 'ru' && nextTopic.titleRu) ? nextTopic.titleRu : nextTopic.title)
+    ? getLocalizedNodeTitle(nextTopic, language)
     : undefined;
   const localizedNextTopicDesc = nextTopic
-    ? ((language === 'ru' && nextTopic.descriptionRu) ? nextTopic.descriptionRu : nextTopic.description)
+    ? getLocalizedNodeDescription(nextTopic, language)
     : undefined;
   const nextTitle = !started
     ? t('dashboard.firstSubject')
@@ -361,8 +363,8 @@ export function DashboardView({
     }
 
     for (const node of path?.nodes ?? []) {
-      const nodeTitle = (language === 'ru' && node.titleRu) ? node.titleRu : node.title;
-      const nodeDesc = (language === 'ru' && node.descriptionRu) ? node.descriptionRu : (node.description ?? '');
+      const nodeTitle = getLocalizedNodeTitle(node, language);
+      const nodeDesc = getLocalizedNodeDescription(node, language);
       if (
         nodeTitle.toLowerCase().includes(q) ||
         nodeDesc.toLowerCase().includes(q) ||
@@ -466,7 +468,7 @@ export function DashboardView({
                 className="absolute inset-x-0 top-full z-[90] mt-2 rounded-2xl border border-hairline bg-paper p-4 shadow-2xl sm:left-auto sm:w-72"
               >
                 <p className="text-xs font-extrabold text-ink">{t('dashboard.reminders')}</p>
-                <p className="mt-1.5 text-xs leading-relaxed text-slatefine">{t('dashboard.dailyGoal')}{' '}<strong>{profile?.dailyMinutes ?? 15}{t('courses.minutes')}</strong>.{' '}
+                <p className="mt-1.5 text-xs leading-relaxed text-slatefine">{t('dashboard.dailyGoal')}{' '}<strong>{profile?.dailyMinutes ?? 15}{' '}{t('courses.minutes')}</strong>.{' '}
                   {started
                     ? t('dynamic.currentSubject', { title: activeCourseTitle, progress: progressPct })
                     : t('dashboard.chooseToStart')}

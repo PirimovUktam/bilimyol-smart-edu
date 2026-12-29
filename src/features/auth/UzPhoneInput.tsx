@@ -56,6 +56,7 @@ export function UzPhoneInput({
       </span>
       <input
         id={id}
+        name="phone"
         type="tel"
         inputMode="numeric"
         autoComplete="tel-national"

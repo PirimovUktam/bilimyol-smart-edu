@@ -75,7 +75,7 @@ export function DictionaryLookup() {
   return <div className="space-y-3">
     <p className="text-sm text-slatefine">{t('tutor.dictionaryDescription')}</p>
     <form onSubmit={(event) => void lookup(event)} className="flex flex-wrap items-end gap-2">
-      <label className="min-w-0 flex-1 basis-40 text-sm font-bold">{t('tutor.englishWord')}<input type="text" value={word} maxLength={40} autoComplete="off" spellCheck={false} onChange={(event) => setWord(event.target.value)}
+      <label htmlFor="dictionary-word" className="min-w-0 flex-1 basis-40 text-sm font-bold">{t('tutor.englishWord')}<input id="dictionary-word" name="dictionaryWord" type="text" value={word} maxLength={40} autoComplete="off" spellCheck={false} onChange={(event) => setWord(event.target.value)}
           placeholder="hello" className="form-input mt-1 px-3" />
       </label>
       <Button type="submit" isLoading={loading} disabled={!word.trim()} leftIcon={<Search aria-hidden="true" className="size-4" />}>{t('tutor.searchWord')}</Button>

@@ -78,17 +78,17 @@ export function RegisterView({ onNavigateLogin }: { onNavigateLogin: () => void 
         <form onSubmit={submit} className="space-y-4">
           {error && <p role="alert" className="rounded-xl bg-rose-50 p-3 text-sm text-coral">{displayError(error, t)}</p>}
           <div className="grid gap-3 sm:grid-cols-2">
-            <label className="block text-sm font-bold">{t('auth.firstName')}
-              <input className="form-input mt-1.5 px-3.5 font-normal" value={firstName}
+            <label htmlFor="register-first-name" className="block text-sm font-bold">{t('auth.firstName')}
+              <input id="register-first-name" name="firstName" className="form-input mt-1.5 px-3.5 font-normal" value={firstName}
                 onChange={(event) => setFirstName(event.target.value)} required maxLength={80} autoComplete="given-name" />
             </label>
-            <label className="block text-sm font-bold">{t('auth.lastName')}
-              <input className="form-input mt-1.5 px-3.5 font-normal" value={lastName}
+            <label htmlFor="register-last-name" className="block text-sm font-bold">{t('auth.lastName')}
+              <input id="register-last-name" name="lastName" className="form-input mt-1.5 px-3.5 font-normal" value={lastName}
                 onChange={(event) => setLastName(event.target.value)} maxLength={80} autoComplete="family-name" />
             </label>
           </div>
-          <label className="block text-sm font-bold">{t('auth.email')}
-            <input className="form-input mt-1.5 px-3.5 font-normal" type="email" required autoComplete="email"
+          <label htmlFor="register-email" className="block text-sm font-bold">{t('auth.email')}
+            <input id="register-email" name="email" className="form-input mt-1.5 px-3.5 font-normal" type="email" required autoComplete="email"
               value={email} onChange={(event) => setEmail(event.target.value)} placeholder={t('auth.emailPlaceholder')} />
           </label>
           <div>

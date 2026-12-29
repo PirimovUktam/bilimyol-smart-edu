@@ -1,5 +1,10 @@
 import { useTranslation } from '@/core/locales/useTranslation';
-import { getLocalizedCourseTitle, getLocalizedSkillName } from '@/core/locales/courseLocalization';
+import {
+  getLocalizedCourseTitle,
+  getLocalizedNodeDescription,
+  getLocalizedNodeTitle,
+  getLocalizedSkillName,
+} from '@/core/locales/courseLocalization';
 import { useEffect } from 'react';
 import { ArrowRight, Check, Compass, Lock, Sparkles, Target, Zap } from 'lucide-react';
 import { useCourseStore } from '@/app/store/useCourseStore';
@@ -42,7 +47,7 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
   const mathPilot = usesMathMastery(courseId);
   const objectives = path?.nodes.filter((node) => node.mastery && !node.isOptional) ?? [];
   const entries = mathPilot ? objectives.map((node) => ({
-    id: node.id, name: (language === 'ru' && node.titleRu) ? node.titleRu : node.title, description: (language === 'ru' && node.descriptionRu) ? node.descriptionRu : node.description, node,
+    id: node.id, name: getLocalizedNodeTitle(node, language), description: getLocalizedNodeDescription(node, language), node,
     score: node.mastery?.answered ? Math.round(100 * node.mastery.correct / node.mastery.answered) : undefined,
   })) : skills.map((skill) => ({
     ...skill, name: getLocalizedSkillName(skill, language), node: path?.nodes.find((item) => !item.isReinforcement && item.skillId === skill.id),
@@ -67,7 +72,7 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
     const matchedSkill = skills.find((item) => item.id === skillId);
     if (matchedSkill) return getLocalizedSkillName(matchedSkill, language);
     const matchedNode = path?.nodes.find((item) => item.skillId === skillId);
-    return matchedNode ? ((language === 'ru' && matchedNode.titleRu) ? matchedNode.titleRu : matchedNode.title) : skillId;
+    return matchedNode ? getLocalizedNodeTitle(matchedNode, language) : skillId;
   };
   const nextLessonId = resolveNextLearningLesson(course, profile, path);
   const effectiveness = mathPilot ? null : AdaptiveCycleEngine.measureEffectiveness({

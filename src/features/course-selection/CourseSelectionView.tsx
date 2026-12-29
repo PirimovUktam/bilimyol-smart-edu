@@ -52,6 +52,8 @@ export function CourseSelectionView({ onSelectCourse }: { onSelectCourse: (cours
           <span className="sr-only">{t('courses.search')}</span>
           <Search aria-hidden="true" className="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-slatefine" />
           <input
+            id="course-selection-search"
+            name="courseSearch"
             type="search"
             className="form-input pl-10 pr-4"
             placeholder={t('courses.search')}

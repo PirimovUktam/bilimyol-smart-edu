@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight, Pause, Play, RotateCcw } from 'lucide-react';
 import { useReducedMotion } from 'framer-motion';
 import content from '../../../content/computer-literacy/motion.json';
+import { useTranslation } from '@/core/locales/useTranslation';
 import { normalizeUzbekData } from '@/core/locales/uzbekAlphabet';
 
 interface ComputerMotionStep { title: string; detail: string; activeNode: number; values: string[]; }
@@ -13,6 +14,7 @@ const normalizedSequences: ComputerMotionSequence[] = normalizeUzbekData(
 const motionForLesson = (lessonId?: string) => normalizedSequences.filter((sequence) => sequence.lessonId === lessonId);
 
 function MotionSequence({ sequence }: { sequence: ComputerMotionSequence }) {
+  const { t } = useTranslation();
   const [stepIndex, setStepIndex] = useState(0);
   const [playing, setPlaying] = useState(false);
   const prefersReducedMotion = useReducedMotion();
@@ -50,13 +52,13 @@ function MotionSequence({ sequence }: { sequence: ComputerMotionSequence }) {
       <p className="text-sm font-bold text-ink">{stepIndex + 1}/{sequence.steps.length}. {step.title}</p>
       <p className="text-sm leading-relaxed text-slatefine">{step.detail}</p>
     </div>
-    <div className="flex flex-wrap gap-2" role="group" aria-label={`${sequence.title}: boşqaruv`}>
-      <button type="button" className={buttonClass} onClick={() => jump(stepIndex - 1)} disabled={stepIndex === 0}><ChevronLeft aria-hidden="true" className="size-4" />Oldingi bosqiç</button>
-      <button type="button" className={buttonClass} aria-pressed={playing} disabled={Boolean(prefersReducedMotion)} onClick={() => { if (!playing && stepIndex === last) setStepIndex(0); setPlaying(!playing); }}>{playing ? <Pause aria-hidden="true" className="size-4" /> : <Play aria-hidden="true" className="size-4" />}{prefersReducedMotion ? 'Qadamlarni qölda köring' : playing ? 'Töxtatiş' : 'Ijro etiş'}</button>
-      <button type="button" className={buttonClass} onClick={() => jump(stepIndex + 1)} disabled={stepIndex === last}>Keyingi bosqiç<ChevronRight aria-hidden="true" className="size-4" /></button>
-      <button type="button" className={buttonClass} onClick={() => jump(0)}><RotateCcw aria-hidden="true" className="size-4" />Boşidan</button>
+    <div className="flex flex-wrap gap-2" role="group" aria-label={`${sequence.title}: ${t('lesson.motionControlsSuffix')}`}>
+      <button type="button" className={buttonClass} onClick={() => jump(stepIndex - 1)} disabled={stepIndex === 0}><ChevronLeft aria-hidden="true" className="size-4" />{t('lesson.motionPrev')}</button>
+      <button type="button" className={buttonClass} aria-pressed={playing} disabled={Boolean(prefersReducedMotion)} onClick={() => { if (!playing && stepIndex === last) setStepIndex(0); setPlaying(!playing); }}>{playing ? <Pause aria-hidden="true" className="size-4" /> : <Play aria-hidden="true" className="size-4" />}{prefersReducedMotion ? t('lesson.motionManualMode') : playing ? t('lesson.motionPause') : t('lesson.motionPlay')}</button>
+      <button type="button" className={buttonClass} onClick={() => jump(stepIndex + 1)} disabled={stepIndex === last}>{t('lesson.motionNext')}<ChevronRight aria-hidden="true" className="size-4" /></button>
+      <button type="button" className={buttonClass} onClick={() => jump(0)}><RotateCcw aria-hidden="true" className="size-4" />{t('lesson.motionRestart')}</button>
     </div>
-    <details className="text-sm text-slatefine"><summary className="min-h-11 cursor-pointer py-2 font-semibold text-brand-dark">Barça bosqiçlarni öqiş</summary><ol className="list-decimal space-y-2 ps-5">{sequence.steps.map((item) => <li key={item.title}><strong>{item.title}.</strong> {item.detail}</li>)}</ol></details>
+    <details className="text-sm text-slatefine"><summary className="min-h-11 cursor-pointer py-2 font-semibold text-brand-dark">{t('lesson.motionReadAll')}</summary><ol className="list-decimal space-y-2 ps-5">{sequence.steps.map((item) => <li key={item.title}><strong>{item.title}.</strong> {item.detail}</li>)}</ol></details>
   </section>;
 }
 

@@ -1,5 +1,9 @@
 import { useTranslation } from '@/core/locales/useTranslation';
-import { getLocalizedCourseTitle } from '@/core/locales/courseLocalization';
+import {
+  getLocalizedCourseTitle,
+  getLocalizedModuleTitle,
+  getLocalizedSkillName,
+} from '@/core/locales/courseLocalization';
 import { toContentLanguage } from '@/core/preferences/preferences';
 import React, { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
@@ -376,8 +380,12 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     : [];
   const lessonTranslationSource = currentLesson.translationSource ?? currentLesson.metadata?.translationSource;
   const showRuAiTranslationBadge = uiLanguage === 'ru' && lessonTranslationSource === 'ai';
+  const stepLacksRuContent = Boolean(
+    (currentStep.content?.trim() && !currentStep.contentRu?.trim()) ||
+    (interactiveQ && !interactiveQ.textRu?.trim()),
+  );
   const showUzbekBodyNotice =
-    uiLanguage === 'en' || (uiLanguage === 'ru' && !currentStep.contentRu?.trim());
+    uiLanguage === 'en' || (uiLanguage === 'ru' && stepLacksRuContent);
 
   // Answer reveal: after submission we always show which option was correct and
   // (on a mistake) which option the learner picked, so feedback is never blind.
@@ -581,8 +589,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     lastAnswerResult?.isCorrect === true;
 
   const savedScore = profile?.scoresByCourse[currentLesson.courseId]?.[currentLesson.skillId]?.score;
+  const matchedSkill = activeCourseSkills.find((skill) => skill.id === currentLesson.skillId);
   const completedSkill = currentLesson.requiresMastery || savedScore == null ? undefined : {
-    name: activeCourseSkills.find((skill) => skill.id === currentLesson.skillId)?.name ?? localizedLessonTitle,
+    name: matchedSkill ? getLocalizedSkillName(matchedSkill, uiLanguage) : localizedLessonTitle,
     score: savedScore,
   };
   const courseLessonIndex = activeCourse.lessons.indexOf(currentLesson.id);
@@ -645,11 +654,11 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
             <Badge variant="indigo" size="sm">CEFR {currentLesson.cefrLevel}</Badge>
           )}
           {currentLesson.skillDomain && (
-            <TurkishDomainBadge domain={currentLesson.skillDomain} language={language} />
+            <TurkishDomainBadge domain={currentLesson.skillDomain} language={uiLanguage} />
           )}
           <TurkishEditorialBadge
             editorial={currentLesson.turkishContent?.editorial}
-            language={language}
+            language={uiLanguage}
           />
         </div>
       )}
@@ -657,7 +666,13 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
         <section className="space-y-3 rounded-2xl border border-hairline bg-paper p-4 sm:p-5" aria-labelledby="physics-lesson-objectives">
           <div className="space-y-1">
             <span className="highlight">
-              {t('lesson.physicsFlowEyebrow')} · {currentLesson.physicsContent.moduleTitle}
+              {t('lesson.physicsFlowEyebrow')} ·{' '}
+              {getLocalizedModuleTitle(
+                currentLesson.moduleId,
+                currentLesson.physicsContent.moduleTitle,
+                undefined,
+                uiLanguage,
+              )}
             </span>
             <h2 id="physics-lesson-objectives" className="heading text-base font-extrabold text-ink">{t('lesson.physicsObjectivesTitle')}</h2>
           </div>
@@ -693,7 +708,17 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       )}
       {currentLesson.computerContent && currentStepIndex === 0 && (
         <section className="space-y-3 rounded-2xl border border-hairline bg-paper p-4 sm:p-5" aria-labelledby="computer-lesson-objectives">
-          <div><p className="text-xs font-semibold text-slatefine">{currentLesson.computerContent.moduleTitle}</p><h2 id="computer-lesson-objectives" className="text-base font-bold text-ink">{t('lesson.computerObjectivesTitle')}</h2></div>
+          <div>
+            <p className="text-xs font-semibold text-slatefine">
+              {getLocalizedModuleTitle(
+                currentLesson.moduleId,
+                currentLesson.computerContent.moduleTitle,
+                undefined,
+                uiLanguage,
+              )}
+            </p>
+            <h2 id="computer-lesson-objectives" className="text-base font-bold text-ink">{t('lesson.computerObjectivesTitle')}</h2>
+          </div>
           <ul className="space-y-1.5 text-sm text-graphite">{currentLesson.computerContent.objectives.map((objective) => <li key={objective} className="flex gap-2"><CheckCircle2 aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-brand" />{objective}</li>)}</ul>
           <details><summary className="min-h-11 cursor-pointer py-2 text-sm font-semibold text-brand-dark">{t('lesson.computerTermsSummary', { count: currentLesson.computerContent.terms.length })}</summary>
             <dl className="grid gap-2 sm:grid-cols-2">{currentLesson.computerContent.terms.map((term) => <div key={`${term.term}-${term.en}`} className="rounded-lg bg-canvas p-3"><dt className="font-semibold text-ink">{term.term}</dt><dd className="mt-1 text-sm text-graphite">{term.meaning}</dd><dd className="mt-1 text-xs text-slatefine">EN: {term.en} · RU: {term.ru}</dd></div>)}</dl>
@@ -792,12 +817,13 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
               onComplete={() => markPracticeStepCompleted(currentStep.id)}
               onReset={() => resetPracticeStep(currentStep.id)}
             />}
-            {currentStep.physicsVisual && <PhysicsVisualDiagram visual={currentStep.physicsVisual} />}
+            {currentStep.physicsVisual && <PhysicsVisualDiagram visual={currentStep.physicsVisual} language={uiLanguage} />}
             {currentStep.physicsLab && (
               <PhysicsVirtualLab
                 key={`${currentLesson.id}-${currentStep.id}`}
                 lab={currentStep.physicsLab}
                 lessonId={currentLesson.id}
+                language={uiLanguage}
                 onComplete={() => markPracticeStepCompleted(currentStep.id)}
                 onReset={() => resetPracticeStep(currentStep.id)}
               />
@@ -886,24 +912,24 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
 
             {/* Turkish Experience Interactive Widgets */}
             {currentStep.turkishCarousel && currentStep.turkishCarousel.length > 0 && (
-              <TurkishCarouselDeck slides={currentStep.turkishCarousel} language={language} />
+              <TurkishCarouselDeck slides={currentStep.turkishCarousel} language={uiLanguage} />
             )}
 
             {currentStep.turkishGrammarLab && (
               <TurkishGrammarVisualizer
                 lab={currentStep.turkishGrammarLab}
-                language={language}
+                language={uiLanguage}
                 isCompleted={completedPracticeStepIds.includes(currentStep.id)}
                 onComplete={() => markPracticeStepCompleted(currentStep.id)}
               />
             )}
 
             {currentStep.turkishSpeaking && (
-              <TurkishSpeakingStudio activity={currentStep.turkishSpeaking} language={language} />
+              <TurkishSpeakingStudio activity={currentStep.turkishSpeaking} language={uiLanguage} />
             )}
 
             {currentStep.turkishVocabBank && (
-              <TurkishVocabBankPanel bank={currentStep.turkishVocabBank} language={language} />
+              <TurkishVocabBankPanel bank={currentStep.turkishVocabBank} language={uiLanguage} />
             )}
 
             {/* Step Flashcard Deck (if any) */}
@@ -924,7 +950,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
               <div className="pt-4 border-t border-hairline space-y-5">
                 {currentLesson.courseId === 'course_turkish_01' && interactiveQ.skillDomain && (
                   <div className="flex flex-wrap items-center gap-2">
-                    <TurkishDomainBadge domain={interactiveQ.skillDomain} language={language} />
+                    <TurkishDomainBadge domain={interactiveQ.skillDomain} language={uiLanguage} />
                     {interactiveQ.cefrLevel && (
                       <Badge variant="slate" size="sm">CEFR {interactiveQ.cefrLevel}</Badge>
                     )}
@@ -1078,6 +1104,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                     <input
                       ref={textInputRef}
                       id={textInputId}
+                      name="lessonAnswer"
                       type="text"
                       value={textAnswer}
                       onChange={(e) => {
@@ -1261,6 +1288,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       <textarea
                         ref={productiveInputRef}
                         id={productiveInputId}
+                        name="productiveResponse"
                         rows={minWordsReq >= 125 ? 8 : 4}
                         value={textAnswer}
                         onChange={(e) => {
@@ -1435,6 +1463,8 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                               <li key={criterion.id}>
                                 <label className="flex min-h-11 cursor-pointer items-center gap-2.5 rounded-xl border border-hairline bg-paper px-3 py-2 text-xs sm:text-sm font-medium text-ink">
                                   <input
+                                    id={`rubric-${criterion.id}`}
+                                    name={`rubric_${criterion.id}`}
                                     type="checkbox"
                                     checked={checked}
                                     onChange={() => {
@@ -1769,7 +1799,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                   writing: writingScore,
                   speaking: speakingScore,
                 });
-                return <TurkishTysReadinessCard result={tysResult} language={language} />;
+                return <TurkishTysReadinessCard result={tysResult} language={uiLanguage} />;
               }
 
               if (!currentLesson.id.endsWith('_99')) {
@@ -1792,7 +1822,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                   correctCount={passed}
                   totalCount={total}
                   domainStats={Array.from(map.values())}
-                  language={language}
+                  language={uiLanguage}
                 />
               );
             })()}

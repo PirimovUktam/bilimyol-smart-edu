@@ -18,8 +18,10 @@ export interface TurkishTysEstimate {
   failedMinimums: TysSectionKey[];
   labelUz: string;
   labelRu: string;
+  labelEn: string;
   disclaimerUz: string;
   disclaimerRu: string;
+  disclaimerEn: string;
 }
 
 /**
@@ -33,6 +35,8 @@ export function estimateTurkishTysBand(scores: TysSectionScores): TurkishTysEsti
     'Çiziqli taxminiy şkala (rasmiy MTT/Rasch kalibrlaş emas). Yazma va Konuşma özini baholaş asosida hisoblanadi va Yunus Emre Enstitüsü rasmiy TYS sertifikatini bermaydi.';
   const disclaimerRu =
     'Линейная оценочная шкала (не официальная калибровка MTT/Rasch). Разделы Yazma и Konuşma основаны на самооценке и не заменяют официальный сертификат TYS (Yunus Emre Enstitüsü).';
+  const disclaimerEn =
+    'Linear estimated scale (not official MTT/Rasch calibration). Writing and Speaking are self-assessed and do not replace an official TYS certificate (Yunus Emre Enstitüsü).';
 
   if (res.band === 'below_minimum') {
     const failedStr = res.failedMinimums.join(', ');
@@ -43,8 +47,10 @@ export function estimateTurkishTysBand(scores: TysSectionScores): TurkishTysEsti
       failedMinimums: res.failedMinimums,
       labelUz: `Minimal bölim çegarasi bajarilmadi (${totalStr}/100 · yetmagan: ${failedStr})`,
       labelRu: `Не выполнен минимальный порог раздела (${totalStr}/100 · ниже порога: ${failedStr})`,
+      labelEn: `Minimum section threshold not met (${totalStr}/100 · below threshold: ${failedStr})`,
       disclaimerUz,
       disclaimerRu,
+      disclaimerEn,
     };
   }
   if (res.band === 'C1') {
@@ -55,8 +61,10 @@ export function estimateTurkishTysBand(scores: TysSectionScores): TurkishTysEsti
       failedMinimums: [],
       labelUz: `TYS C1 taxminiy tayyorlik (${totalStr}/100 · 70–100 va barça minimumlar bajarilgan)`,
       labelRu: `Ориентировочный уровень TYS C1 (${totalStr}/100 · 70–100 и все минимумы выполнены)`,
+      labelEn: `Estimated TYS C1 readiness (${totalStr}/100 · 70–100 with all minimums met)`,
       disclaimerUz,
       disclaimerRu,
+      disclaimerEn,
     };
   }
   if (res.band === 'B2') {
@@ -67,8 +75,10 @@ export function estimateTurkishTysBand(scores: TysSectionScores): TurkishTysEsti
       failedMinimums: [],
       labelUz: `TYS B2 taxminiy tayyorlik (${totalStr}/100 · 46–69 va barça minimumlar bajarilgan)`,
       labelRu: `Ориентировочный уровень TYS B2 (${totalStr}/100 · 46–69 и все минимумы выполнены)`,
+      labelEn: `Estimated TYS B2 readiness (${totalStr}/100 · 46–69 with all minimums met)`,
       disclaimerUz,
       disclaimerRu,
+      disclaimerEn,
     };
   }
   return {
@@ -78,8 +88,10 @@ export function estimateTurkishTysBand(scores: TysSectionScores): TurkishTysEsti
     failedMinimums: [],
     labelUz: `B2 chegarasidan past (${totalStr}/100 · maqsad ≥ 46)`,
     labelRu: `Ниже порога B2 (${totalStr}/100 · цель ≥ 46)`,
+    labelEn: `Below B2 threshold (${totalStr}/100 · target ≥ 46)`,
     disclaimerUz,
     disclaimerRu,
+    disclaimerEn,
   };
 }
 

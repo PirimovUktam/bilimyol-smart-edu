@@ -8,7 +8,7 @@ import { Skill } from '../entities/Skill';
 import { SkillScore } from '../entities/SkillScore';
 import { SkillScoringEngine } from './SkillScoringEngine';
 import { formatCount } from '@/core/locales/pluralize';
-import { getLocalizedSkillName } from '@/core/locales/courseLocalization';
+import { getLocalizedNodeTitle, getLocalizedSkillName } from '@/core/locales/courseLocalization';
 
 export type AdaptiveStepId = 1 | 2 | 3 | 4 | 5;
 export type AdaptiveStepKey = 'diagnostic' | 'profile' | 'path' | 'practice' | 'progress';
@@ -126,7 +126,7 @@ function resolveActiveNode(roadmap: LearningPath | null | undefined): LearningPa
 
 function localizedNodeTitle(node: LearningPathNode | null | undefined, language: AdaptiveLanguage): string | null {
   if (!node) return null;
-  return language === 'ru' && node.titleRu ? node.titleRu : node.title;
+  return getLocalizedNodeTitle(node, language);
 }
 
 /**

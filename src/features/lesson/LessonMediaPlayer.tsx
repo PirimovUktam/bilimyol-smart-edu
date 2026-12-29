@@ -227,6 +227,7 @@ export function LessonMediaPlayer({ media, accountId, lessonId }: {
               </label>
               <select
                 id={speedId}
+                name="mediaPlaybackSpeed"
                 defaultValue={1}
                 className="min-h-11 rounded-xl border border-hairline bg-paper px-3 py-2 text-sm text-ink"
                 onChange={(e) => {

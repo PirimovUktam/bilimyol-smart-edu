@@ -1,6 +1,12 @@
 import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
-import { getLocalizedCourseTitle } from '@/core/locales/courseLocalization';
+import {
+  getLocalizedCefrLevelTitle,
+  getLocalizedCourseTitle,
+  getLocalizedModuleTitle,
+  getLocalizedNodeDescription,
+  getLocalizedNodeTitle,
+} from '@/core/locales/courseLocalization';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowRight,
@@ -260,22 +266,13 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
       ? PenTool
       : BookOpen;
 
-    const rawBaseTitle = node.isReinforcement
-      ? ((language === 'ru' && node.titleRu)
-          ? node.titleRu.replace(/^Закрепление:\s*/i, '')
-          : node.title.replace(/^Mustahkamlaş:\s*/i, ''))
-      : '';
-    const localizedNodeTitle = node.isReinforcement
-      ? t('path.reinforceNodeTitle', { topic: rawBaseTitle })
-      : (language === 'ru' && node.titleRu) ? node.titleRu : node.title;
-    const localizedNodeDesc = node.isReinforcement
-      ? t('path.reinforceNodeDesc', { topic: rawBaseTitle })
-      : (language === 'ru' && node.descriptionRu) ? node.descriptionRu : node.description;
+    const localizedNodeTitle = getLocalizedNodeTitle(node, language);
+    const localizedNodeDesc = getLocalizedNodeDescription(node, language);
     const localizedCanDo = (language === 'ru' && node.canDoObjectiveRu) ? node.canDoObjectiveRu : node.canDoObjective;
     const prerequisites = node.prerequisites.flatMap((id) => {
       const previous = nodes.find((item) => item.id === id);
       if (!previous) return [];
-      return [(language === 'ru' && previous.titleRu) ? previous.titleRu : previous.title];
+      return [getLocalizedNodeTitle(previous, language)];
     });
 
     const iconBoxTone = done
@@ -498,8 +495,12 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
       <div className="space-y-6">
         {ENGLISH_CEFR_LEVELS.map((levelMeta, levelIdx) => {
           const levelId: CefrLevelId = levelMeta.cefrLevel;
-          const levelTitle = language === 'ru' ? levelMeta.titleRu : levelMeta.titleUz;
-          const levelTitleClean = levelTitle.replace(new RegExp(`^${levelId}\\s*[—-]\\s*`), '');
+          const levelTitleClean = getLocalizedCefrLevelTitle(
+            levelId,
+            levelMeta.titleUz,
+            levelMeta.titleRu,
+            language,
+          );
           const levelCanDos = language === 'ru' ? levelMeta.canDoObjectivesRu : levelMeta.canDoObjectivesUz;
           const levelNodes = shown.filter((node) => (node.cefrLevel ?? 'A1') === levelId);
           const allLevelTopics = topics.filter((node) => (node.cefrLevel ?? 'A1') === levelId);
@@ -682,7 +683,16 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     for (const node of nodes) {
       if (node.isReinforcement) continue;
       const key = node.moduleId ?? node.id;
-      const group = groups.get(key) ?? { title: node.moduleTitle ?? node.title, nodes: [], all: [] };
+      const group = groups.get(key) ?? {
+        title: getLocalizedModuleTitle(
+          node.moduleId,
+          node.moduleTitle ?? node.title,
+          node.moduleTitleRu ?? node.titleRu,
+          language,
+        ),
+        nodes: [],
+        all: [],
+      };
       group.all.push(node);
       groups.set(key, group);
     }
@@ -794,7 +804,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
             <span className="highlight">{t('path.progress')}</span>
             <h2 className="heading text-lg font-extrabold">{t('path.result')}</h2>
             <p className="text-sm text-slatefine">
-              {foundationCompleted} / {foundationPath.length}{t('path.lessonsDone')}</p>
+              {foundationCompleted} / {foundationPath.length} {t('path.lessonsDone')}</p>
             <Progress value={(100 * foundationCompleted) / foundationPath.length} tone="emerald" ariaLabel={t('path.foundationProgress')} />
             {(isEnglishCourse || isPhysicsCourse || isTurkishCourse) && onStartPlacement && (
               <Button variant="outline" size="sm" onClick={onStartPlacement} className="min-h-11 w-full">

@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { translate } from '@/core/locales/useTranslation';
 import { Question, QuestionAnswerSubmission } from '@/domain/entities/Question';
 import type { AssessmentResult, PlacementSession } from '@/domain/entities/Assessment';
 import { supabaseCourseRepository } from '@/data/repositories/SupabaseCourseRepository';
@@ -188,7 +189,7 @@ async function sessionState(session: PlacementSession, isCurrent: () => boolean)
         recommendedNodeId,
       },
       isLoading: false, isSubmitting: false,
-      error: session.wasReset ? 'Savollar yangilandi yoki sessiya muddati tugadi. Diagnostika boşidan boşlandi.' : null,
+      error: session.wasReset ? translate('errors.placementSessionReset') : null,
     };
   }
   if (result && isCurrent()) {
@@ -242,7 +243,7 @@ async function sessionState(session: PlacementSession, isCurrent: () => boolean)
       submissions: result.submissions, history: [], hasFinished: true,
       assessmentResult: { ...result, computedScores, overallScore, placementCefr, recommendedNodeId },
       isLoading: false, isSubmitting: false,
-      error: session.wasReset ? 'Savollar yangilandi yoki sessiya muddati tugadi. Diagnostika boşidan boşlandi.' : null,
+      error: session.wasReset ? translate('errors.placementSessionReset') : null,
     };
   }
   return {
@@ -346,7 +347,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
         assessmentResult: null,
         isSubmitting: false,
         isLoading: false,
-        error: firstQ ? null : 'Uşbu fan uçun diagnostika savollari topilmadi.',
+        error: firstQ ? null : translate('errors.placementNoQuestions'),
         hasFinished: false,
         _questionStartedAt: firstQ ? Date.now() : 0,
         _lastSubmittedAt: 0,
@@ -361,7 +362,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
         isLoading: false,
         isSubmitting: false,
         hasFinished: false,
-        error: err instanceof Error ? err.message : 'Diagnostika savollarini yuklaşda xatolik yuz berdi.',
+        error: err instanceof Error ? err.message : translate('errors.placementLoadFailed'),
       });
     }
   },
@@ -417,7 +418,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
         return session.result !== null;
       } catch (error) {
         if (isCurrent()) set({ isSubmitting: false,
-          error: error instanceof Error ? error.message : 'Javobni yuborib bölmadi. Qayta urinib köring.' });
+          error: error instanceof Error ? error.message : translate('errors.placementSubmitFailed') });
         return false;
       }
     }
@@ -437,7 +438,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
         isSubmitting: false,
         error: err instanceof Error
           ? err.message
-          : 'Javobni serverda tekşirib bölmadi. Internetni tekşirib qayta urinib köring.',
+          : translate('errors.placementVerifyOffline'),
       });
       return false;
     }
@@ -504,7 +505,7 @@ export const usePlacementStore = create<PlacementState>((set, get) => ({
           isSubmitting: false,
           error: err instanceof Error
             ? err.message
-            : 'Diagnostika natijasini serverga saqlab bölmadi. Qayta urinib köring.',
+            : translate('errors.placementSaveFailed'),
         });
         return false;
       }

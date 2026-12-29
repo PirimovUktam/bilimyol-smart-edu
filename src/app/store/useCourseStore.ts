@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { translate } from '@/core/locales/useTranslation';
 import { Course } from '@/domain/entities/Course';
 import { Skill } from '@/domain/entities/Skill';
 import { supabaseCourseRepository } from '@/data/repositories/SupabaseCourseRepository';
@@ -120,7 +121,7 @@ export const useCourseStore = create<CourseState>((set, get) => {
         set({ courses, activeCourse, activeCourseSkills: skills, isLoading: false, error: null });
       } catch (err) {
         if (currentOperation !== operation) return;
-        set({ isLoading: false, error: err instanceof Error ? err.message : 'Kurslarni yuklaşda xatolik yuz berdi.' });
+        set({ isLoading: false, error: err instanceof Error ? err.message : translate('errors.coursesLoadFailed') });
         throw err;
       }
     },
@@ -157,7 +158,7 @@ export const useCourseStore = create<CourseState>((set, get) => {
         set({ courses, activeCourse, activeCourseSkills: skills, isLoading: false, error: null });
       } catch (err) {
         if (currentOperation !== operation) return;
-        set({ isLoading: false, error: err instanceof Error ? err.message : 'Kursni tanlaşda xatolik yuz berdi.' });
+        set({ isLoading: false, error: err instanceof Error ? err.message : translate('errors.courseSelectFailed') });
         throw err;
       }
     },

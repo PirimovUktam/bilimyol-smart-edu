@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { translate } from '@/core/locales/useTranslation';
 import { LearningPath, LearningPathNode } from '@/domain/entities/LearningPathNode';
 import { supabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepository';
 import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
@@ -28,7 +29,7 @@ interface RoadmapState {
 }
 
 const reinforcementCancelled = (): Error => {
-  const error = new Error('Mustahkamlaş amali bekor qilindi. Joriy ta’lim yölida qayta urinib köring.');
+  const error = new Error(translate('errors.reinforcementCancelled'));
   error.name = 'AbortError';
   return error;
 };
@@ -77,7 +78,7 @@ export const useRoadmapStore = create<RoadmapState>((set) => {
           roadmap: null,
           selectedNode: null,
           isLoading: false,
-          error: err instanceof Error ? err.message : 'Ta’lim yöli yuklanmadi.',
+          error: err instanceof Error ? err.message : translate('errors.roadmapLoadFailed'),
         });
       }
     },
@@ -134,7 +135,7 @@ export const useRoadmapStore = create<RoadmapState>((set) => {
         if (currentOperation !== operation) throw reinforcementCancelled();
         set({
           isUpdating: false,
-          error: err instanceof Error ? err.message : 'Mustahkamlaş javobi serverda saqlanmadi.',
+          error: err instanceof Error ? err.message : translate('errors.reinforcementSaveFailed'),
         });
         throw err;
       } finally {

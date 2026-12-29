@@ -19,7 +19,9 @@ import {
 } from 'lucide-react';
 import { useAuth } from '@/core/context/AuthContext';
 import { useCourseStore } from '@/app/store/useCourseStore';
+import { getLocalizedCourseTitle } from '@/core/locales/courseLocalization';
 import { useTranslation } from '@/core/locales/useTranslation';
+import type { Language } from '@/core/preferences/preferences';
 import { Badge } from '@/presentation/components/Badge';
 import { BilimYolLogo } from '@/presentation/components/BilimYolLogo';
 import { Button } from '@/presentation/components/Button';
@@ -58,9 +60,10 @@ export interface HelpViewProps {
   onOpenRegister?: () => void;
 }
 
-function formatShortDateTime(iso: string, lang: 'uz' | 'ru'): string {
+function formatShortDateTime(iso: string, lang: Language): string {
   try {
-    return new Intl.DateTimeFormat(lang === 'ru' ? 'ru-RU' : 'uz-UZ', {
+    const locale = lang === 'ru' ? 'ru-RU' : lang === 'en' ? 'en-US' : 'uz-UZ';
+    return new Intl.DateTimeFormat(locale, {
       day: '2-digit',
       month: 'short',
       hour: '2-digit',
@@ -73,7 +76,7 @@ function formatShortDateTime(iso: string, lang: 'uz' | 'ru'): string {
 
 export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, onOpenRegister }: HelpViewProps) {
   const { language, t } = useTranslation();
-  const lang: 'uz' | 'ru' = language === 'ru' ? 'ru' : 'uz';
+  const lang: Language = language;
   const { session, profile, isDemoMode } = useAuth();
   const activeCourse = useCourseStore((s) => s.activeCourse);
   const courses = useCourseStore((s) => s.courses);
@@ -254,11 +257,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
     if (!activeTicketId) return;
     const clean = replyBody.trim();
     if (clean.length < SUPPORT_REPLY_MIN) {
-      setReplyError(
-        lang === 'ru'
-          ? 'Введите ответ (минимум 2 символа).'
-          : 'Javob matnini kiriting (kamida 2 ta belgi).',
-      );
+      setReplyError(t('help.replyTooShort'));
       return;
     }
     setReplying(true);
@@ -294,11 +293,11 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                 variant="outline"
                 size="sm"
                 onClick={onBack}
-                aria-label={lang === 'ru' ? 'Назад' : 'Orqaga'}
+                aria-label={t('help.back')}
                 className="shrink-0 px-2.5 sm:px-3.5"
                 leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />}
               >
-                <span className="hidden sm:inline">{lang === 'ru' ? 'Назад' : 'Orqaga'}</span>
+                <span className="hidden sm:inline">{t('help.back')}</span>
               </Button>
             )}
             <div className="min-w-0 overflow-hidden">
@@ -307,7 +306,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
           </div>
           {!session?.user && onOpenLogin && (
             <Button variant="primary" size="sm" onClick={onOpenLogin} className="shrink-0">
-              {lang === 'ru' ? 'Войти' : 'Kiriş'}
+              {t('help.login')}
             </Button>
           )}
         </header>
@@ -328,23 +327,14 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                 className="inline-flex min-h-11 cursor-pointer items-center gap-1.5 rounded-full border border-brand/30 bg-brand/10 px-3.5 py-1.5 text-xs font-bold text-brand-dark transition-colors hover:bg-brand/15 dark:text-brand"
               >
                 <span className="size-2 rounded-full bg-brand" />
-                {lang === 'ru'
-                  ? `Новых ответов: ${unreadCount}`
-                  : `Yangi javoblar: ${unreadCount}`}
+                {t('help.newReplies', { count: unreadCount })}
               </button>
             )}
           </div>
 
           <h1 className="heading text-2xl font-extrabold tracking-tight sm:text-4xl">
-            {lang === 'ru' ? (
-              <>
-                Как мы можем <span className="heading-accent">вам помочь?</span>
-              </>
-            ) : (
-              <>
-                Qanday yordam <span className="heading-accent">bera olamiz?</span>
-              </>
-            )}
+            {t('help.heroHeadingStart')}{' '}
+            <span className="heading-accent">{t('help.heroHeadingAccent')}</span>
           </h1>
 
           <p className="text-sm leading-relaxed text-slatefine sm:text-base">{t('help.intro')}</p>
@@ -365,12 +355,8 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                 setSearch(e.target.value);
                 if (tab !== 'faq') setTab('faq');
               }}
-              placeholder={
-                lang === 'ru'
-                  ? 'Поиск: лаб, пароль, TYS…'
-                  : 'Qidiriş: lab, parol, TYS…'
-              }
-              aria-label={lang === 'ru' ? 'Поиск по центру помощи' : 'Yordam markazidan qidiriş'}
+              placeholder={t('help.searchPlaceholder')}
+              aria-label={t('help.searchAria')}
               className={`min-h-12 w-full rounded-2xl border border-hairline bg-canvas pl-11 text-sm font-medium text-ink shadow-xs outline-none transition-all placeholder:text-slatefine focus:border-brand focus:ring-2 focus:ring-brand/20 sm:pr-16 ${
                 search ? 'pr-12' : 'pr-4'
               }`}
@@ -394,18 +380,18 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2 pt-1 text-xs font-semibold text-slatefine">
             <span className="inline-flex items-center gap-1.5">
               <Clock aria-hidden="true" className="size-3.5 text-brand" />
-              {lang === 'ru' ? 'Среднее время ответа: 2–4 часа' : 'Örtaça javob vaqti: 2–4 soat'}
+              {t('help.responseTime')}
             </span>
             <span className="inline-flex items-center gap-1.5">
               <ShieldCheck aria-hidden="true" className="size-3.5 text-emerald-500" />
-              {lang === 'ru' ? 'Поддержка на узбекском и русском' : 'Özbek va rus tillarida yordam'}
+              {t('help.languagesNote')}
             </span>
           </div>
         </div>
       </section>
 
       {/* 3 Quick Support Channels */}
-      <section aria-label={lang === 'ru' ? 'Способы связи' : 'Tezkor yordam kanallari'} className="grid gap-3 sm:grid-cols-3">
+      <section aria-label={t('help.channelsAria')} className="grid gap-3 sm:grid-cols-3">
         <button
           type="button"
           onClick={() => jumpToNewTicket()}
@@ -416,12 +402,10 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
           </span>
           <div className="min-w-0 space-y-1">
             <p className="text-sm font-extrabold text-ink">
-              {lang === 'ru' ? 'Отправить обращение' : 'Murojaat yuboriş'}
+              {t('help.submitTicketTitle')}
             </p>
             <p className="text-xs leading-relaxed text-slatefine">
-              {lang === 'ru'
-                ? 'Опишите проблему и отслеживайте статус ответа прямо в платформе.'
-                : 'Muammoni yozing va javob holatini platformaning özida kuzating.'}
+              {t('help.submitTicketDesc')}
             </p>
           </div>
         </button>
@@ -437,12 +421,10 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
             </span>
             <div className="min-w-0 space-y-1">
               <p className="text-sm font-extrabold text-ink">
-                {lang === 'ru' ? 'Спросить Yölçi AI' : 'Yölçi AI ustoz'}
+                {t('help.askAiTitle')}
               </p>
               <p className="text-xs leading-relaxed text-slatefine">
-                {lang === 'ru'
-                  ? 'Мгновенная помощь по формулам, задачам и правилам уроков.'
-                  : 'Formula, masala va dars qoidalari böyiça tezkor AI tahlil.'}
+                {t('help.askAiDesc')}
               </p>
             </div>
           </button>
@@ -460,12 +442,10 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
             </span>
             <div className="min-w-0 space-y-1">
               <p className="text-sm font-extrabold text-ink">
-                {lang === 'ru' ? 'Руководство по урокам' : 'Darslar qöllanmasi'}
+                {t('help.lessonGuideTitle')}
               </p>
               <p className="text-xs leading-relaxed text-slatefine">
-                {lang === 'ru'
-                  ? 'Виртуальные лаборатории, SRS-карточки и динамические задания.'
-                  : 'Virtual laboratoriyalar, SRS kartalar va dinamik topşiriqlar.'}
+                {t('help.lessonGuideDesc')}
               </p>
             </div>
           </button>
@@ -483,9 +463,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
           <div className="min-w-0 space-y-1">
             <p className="text-sm font-extrabold text-ink">Telegram Support</p>
             <p className="text-xs leading-relaxed text-slatefine">
-              {lang === 'ru'
-                ? 'Срочные вопросы и B2B-подключение напрямую в @pirimovuktam.'
-                : 'Şoşilinç savollar va B2B ulaniş uçun töğridan-töğri @pirimovuktam.'}
+              {t('help.telegramDesc')}
             </p>
           </div>
         </a>
@@ -494,7 +472,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
       {/* Main Segmented Tabs */}
       <div
         role="tablist"
-        aria-label={lang === 'ru' ? 'Разделы центра помощи' : 'Yordam bölimlari'}
+        aria-label={t('help.tabsAria')}
         className="flex flex-wrap gap-2 border-b border-hairline pb-3"
       >
         {(
@@ -502,18 +480,18 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
             {
               id: 'faq' as const,
               icon: Search,
-              label: lang === 'ru' ? 'Частые вопросы (FAQ)' : 'Köp söraladigan savollar',
+              label: t('help.tabFaq'),
               count: filteredFaq.length,
             },
             {
               id: 'new_ticket' as const,
               icon: MessageSquarePlus,
-              label: lang === 'ru' ? 'Новое обращение' : 'Murojaat yuboriş',
+              label: t('help.tabNewTicket'),
             },
             {
               id: 'my_tickets' as const,
               icon: Inbox,
-              label: lang === 'ru' ? 'Мои обращения' : 'Mening murojaatlarim',
+              label: t('help.tabMyTickets'),
               count: isAuthenticated ? tickets.length : undefined,
               badgeUnread: unreadCount > 0 ? unreadCount : undefined,
             },
@@ -582,7 +560,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                       : 'border-hairline bg-paper text-slatefine hover:border-brand/30 hover:text-ink'
                   }`}
                 >
-                  {lang === 'ru' ? cat.ru : cat.uz}
+                  {cat[lang]}
                 </button>
               );
             })}
@@ -591,27 +569,19 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
           {filteredFaq.length === 0 ? (
             <Card className="space-y-4 text-center" padding="lg">
               <SectionState
-                title={
-                  lang === 'ru'
-                    ? 'По вашему запросу ничего не найдено'
-                    : 'Sörovingiz böyiça savol topilmadi'
-                }
-                description={
-                  lang === 'ru'
-                    ? 'Попробуйте другие слова или отправьте нам обращение — мы обязательно поможем.'
-                    : 'Boşqa kalit söz bilan qidiring yoki murojaat yuboring — jamoamiz albatta yordam beradi.'
-                }
+                title={t('help.faqEmptyTitle')}
+                description={t('help.faqEmptyDesc')}
               />
               <div className="flex flex-wrap justify-center gap-2">
                 <Button variant="outline" size="sm" onClick={() => { setSearch(''); setFaqCategory('all'); }}>
-                  {lang === 'ru' ? 'Сбросить фильтры' : 'Filtrni tozalaş'}
+                  {t('help.resetFilters')}
                 </Button>
                 <Button
                   variant="primary"
                   size="sm"
                   onClick={() => jumpToNewTicket('other', search.trim().slice(0, 120))}
                 >
-                  {lang === 'ru' ? 'Задать вопрос поддержке' : 'Murojaat yuboriş'}
+                  {t('help.askSupport')}
                 </Button>
               </div>
             </Card>
@@ -619,8 +589,8 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
             <div className="space-y-2.5">
               {filteredFaq.map((item) => {
                 const isOpen = openFaqId === item.id;
-                const question = lang === 'ru' ? item.qRu : item.qUz;
-                const answer = lang === 'ru' ? item.aRu : item.aUz;
+                const question = lang === 'ru' ? item.qRu : lang === 'en' ? item.qEn : item.qUz;
+                const answer = lang === 'ru' ? item.aRu : lang === 'en' ? item.aEn : item.aUz;
                 const catMeta = FAQ_CATEGORIES.find((c) => c.id === item.category);
                 return (
                   <div
@@ -638,7 +608,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                       <div className="min-w-0 space-y-1">
                         {catMeta && (
                           <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-brand-dark dark:text-brand">
-                            {lang === 'ru' ? catMeta.ru : catMeta.uz}
+                            {catMeta[lang]}
                           </span>
                         )}
                         <p className="text-sm font-extrabold text-ink sm:text-[15px]">{question}</p>
@@ -655,13 +625,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                         <p className="text-sm leading-relaxed text-graphite">{answer}</p>
                         <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-hairline/60 pt-3">
                           <span className="text-xs font-medium text-slatefine">
-                            {helpfulIds[item.id]
-                              ? lang === 'ru'
-                                ? 'Спасибо за отзыв!'
-                                : 'Fikringiz uçun rahmat!'
-                              : lang === 'ru'
-                              ? 'Ответ помог?'
-                              : 'Bu javob foydali böldimi?'}
+                            {helpfulIds[item.id] ? t('help.thanksFeedback') : t('help.wasHelpful')}
                           </span>
                           <div className="flex flex-wrap items-center gap-2">
                             {!helpfulIds[item.id] && (
@@ -670,7 +634,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                                 size="sm"
                                 onClick={() => setHelpfulIds((prev) => ({ ...prev, [item.id]: true }))}
                               >
-                                {lang === 'ru' ? 'Да, помогло' : 'Ha, foydali böldi'}
+                                {t('help.yesHelpful')}
                               </Button>
                             )}
                             <Button
@@ -689,7 +653,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                                 )
                               }
                             >
-                              {lang === 'ru' ? 'Всё ещё нужна помощь' : 'Murojaat yoziş'}
+                              {t('help.stillNeedHelp')}
                             </Button>
                           </div>
                         </div>
@@ -705,31 +669,27 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
 
       {/* TAB 2: CREATE TICKET */}
       {tab === 'new_ticket' && (
-        <section className="space-y-4" aria-label={lang === 'ru' ? 'Форма обращения' : 'Murojaat formasi'}>
+        <section className="space-y-4" aria-label={t('help.ticketFormAria')}>
           {!isAuthenticated ? (
             <Card className="space-y-4 text-center" padding="lg">
               <div className="mx-auto grid size-12 place-items-center rounded-2xl bg-brand/12 text-brand">
                 <Ticket aria-hidden="true" className="size-6" />
               </div>
               <h2 className="heading text-xl font-extrabold">
-                {lang === 'ru'
-                  ? 'Войдите, чтобы отправить обращение'
-                  : 'Murojaat yuboriş uçun hisobingizga kiring'}
+                {t('help.signInToSubmitTitle')}
               </h2>
               <p className="mx-auto max-w-md text-sm leading-relaxed text-slatefine">
-                {lang === 'ru'
-                  ? 'После входа вы сможете отправлять обращения и видеть ответы команды поддержки в личном кабинете.'
-                  : 'Hisobga kirganingizdan söng murojaat yuborişingiz va yordam jamoasi javoblarini şaxsiy kabinetda kuzatişingiz mumkin.'}
+                {t('help.signInToSubmitDesc')}
               </p>
               <div className="flex flex-wrap justify-center gap-2 pt-1">
                 {onOpenLogin && (
                   <Button variant="primary" onClick={onOpenLogin}>
-                    {lang === 'ru' ? 'Войти' : 'Kiriş'}
+                    {t('help.login')}
                   </Button>
                 )}
                 {onOpenRegister && (
                   <Button variant="outline" onClick={onOpenRegister}>
-                    {lang === 'ru' ? 'Регистрация' : 'Röyxatdan ötiş'}
+                    {t('help.register')}
                   </Button>
                 )}
                 <a
@@ -754,12 +714,10 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                     {createdReceipt.ticket_code}
                   </Badge>
                   <h2 className="heading text-xl font-extrabold">
-                    {lang === 'ru' ? 'Обращение принято!' : 'Murojaatingiz qabul qilindi!'}
+                    {t('help.ticketReceivedTitle')}
                   </h2>
                   <p className="text-sm leading-relaxed text-slatefine">
-                    {lang === 'ru'
-                      ? 'Команда BilimYöl уже получила ваше сообщение. Ответ появится в разделе «Мои обращения».'
-                      : 'BilimYöl yordam jamoasi xabaringizni oldi. Javob «Mening murojaatlarim» bölimida körinadi.'}
+                    {t('help.ticketReceivedDesc')}
                   </p>
                 </div>
               </div>
@@ -771,10 +729,10 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                     void openThread(createdReceipt.id);
                   }}
                 >
-                  {lang === 'ru' ? 'Открыть обращение' : 'Murojaatni köriş'}
+                  {t('help.openTicket')}
                 </Button>
                 <Button variant="outline" onClick={() => setCreatedReceipt(null)}>
-                  {lang === 'ru' ? 'Отправить ещё одно' : 'Yana murojaat yuboriş'}
+                  {t('help.submitAnother')}
                 </Button>
               </div>
             </Card>
@@ -783,19 +741,17 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
               <form onSubmit={handleCreateTicket} className="space-y-5" noValidate>
                 <div className="space-y-1">
                   <h2 className="heading text-lg font-extrabold">
-                    {lang === 'ru' ? 'Новое обращение в поддержку' : 'Yordam xizmatiga yangi murojaat'}
+                    {t('help.newTicketTitle')}
                   </h2>
                   <p className="text-xs text-slatefine">
-                    {lang === 'ru'
-                      ? 'Выберите тему и подробно опишите ситуацию — так мы поможем быстрее.'
-                      : 'Yönalişni tanlang va vaziyatni aniq yozing — bu yordam berişni tezlaştiradi.'}
+                    {t('help.newTicketDesc')}
                   </p>
                 </div>
 
                 {/* Category Grid */}
                 <fieldset className="space-y-2">
                   <legend className="text-xs font-bold uppercase tracking-wider text-slatefine">
-                    {lang === 'ru' ? 'Категория' : 'Kategoriya'}
+                    {t('help.categoryLabel')}
                   </legend>
                   <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
                     {SUPPORT_CATEGORIES.map((cat) => {
@@ -813,10 +769,10 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                           }`}
                         >
                           <p className={`text-sm font-bold ${active ? 'text-brand-dark dark:text-brand' : 'text-ink'}`}>
-                            {lang === 'ru' ? meta.ru : meta.uz}
+                            {meta[lang]}
                           </p>
                           <p className="mt-0.5 text-xs leading-snug text-slatefine">
-                            {lang === 'ru' ? meta.hintRu : meta.hintUz}
+                            {lang === 'ru' ? meta.hintRu : lang === 'en' ? meta.hintEn : meta.hintUz}
                           </p>
                         </button>
                       );
@@ -828,7 +784,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                 <div className="grid gap-4 sm:grid-cols-2">
                   <div className="space-y-1.5">
                     <span className="block text-xs font-bold uppercase tracking-wider text-slatefine">
-                      {lang === 'ru' ? 'Приоритет' : 'Muhimlik darajasi'}
+                      {t('help.priorityLabel')}
                     </span>
                     <div className="grid grid-cols-4 gap-1.5">
                       {SUPPORT_PRIORITIES.map((p) => {
@@ -844,7 +800,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                                 : 'border-hairline bg-canvas text-graphite hover:border-brand/35'
                             }`}
                           >
-                            {lang === 'ru' ? SUPPORT_PRIORITY_META[p].ru : SUPPORT_PRIORITY_META[p].uz}
+                            {SUPPORT_PRIORITY_META[p][lang]}
                           </button>
                         );
                       })}
@@ -856,7 +812,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                       htmlFor={courseFieldId}
                       className="block text-xs font-bold uppercase tracking-wider text-slatefine"
                     >
-                      {lang === 'ru' ? 'Предмет (необязательно)' : 'Fan (ixtiyoriy)'}
+                      {t('help.subjectOptionalLabel')}
                     </label>
                     <select
                       id={courseFieldId}
@@ -866,11 +822,11 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                       className="min-h-11 w-full rounded-xl border border-hairline bg-canvas px-3 text-sm font-medium text-ink outline-none focus:border-brand"
                     >
                       <option value="">
-                        {lang === 'ru' ? 'Не связано с предметом' : 'Muayyan fanga boğliq emas'}
+                        {t('help.noSubjectOption')}
                       </option>
                       {courses.map((c) => (
                         <option key={c.id} value={c.id}>
-                          {c.title}
+                          {getLocalizedCourseTitle(c, t)}
                         </option>
                       ))}
                     </select>
@@ -881,7 +837,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                 <div className="space-y-1.5">
                   <div className="flex items-center justify-between gap-2">
                     <label htmlFor={subjectFieldId} className="text-xs font-bold uppercase tracking-wider text-slatefine">
-                      {lang === 'ru' ? 'Тема обращения' : 'Murojaat mavzusi'}
+                      {t('help.topicLabel')}
                     </label>
                     <span className="font-mono text-[11px] text-slatefine">
                       {subject.trim().length}/{SUPPORT_SUBJECT_MAX}
@@ -897,11 +853,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                       setSubject(e.target.value);
                       if (fieldErrors.subject) setFieldErrors((prev) => ({ ...prev, subject: undefined }));
                     }}
-                    placeholder={
-                      lang === 'ru'
-                        ? 'Например: Не открывается виртуальная лаборатория по физике'
-                        : 'Masalan: Fizika 4-darsdagi virtual laboratoriya yuklanmayapti'
-                    }
+                    placeholder={t('help.topicPlaceholder')}
                     className="min-h-11 w-full rounded-xl border border-hairline bg-canvas px-3.5 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/20"
                   />
                   {fieldErrors.subject && (
@@ -915,7 +867,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                 <div className="space-y-1.5">
                   <div className="flex items-center justify-between gap-2">
                     <label htmlFor={bodyFieldId} className="text-xs font-bold uppercase tracking-wider text-slatefine">
-                      {lang === 'ru' ? 'Подробное описание' : 'Batafsil izoh'}
+                      {t('help.detailsLabel')}
                     </label>
                     <span className="font-mono text-[11px] text-slatefine">
                       {body.trim().length}/{SUPPORT_BODY_MAX}
@@ -931,11 +883,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                       setBody(e.target.value);
                       if (fieldErrors.body) setFieldErrors((prev) => ({ ...prev, body: undefined }));
                     }}
-                    placeholder={
-                      lang === 'ru'
-                        ? 'Опишите, что произошло, на каком шаге или экране, и что вы ожидали увидеть…'
-                        : 'Nima sodir bölganini, qaysi dars yoki qadamda xato çiqqanini batafsil yozing…'
-                    }
+                    placeholder={t('help.detailsPlaceholder')}
                     className="w-full resize-y rounded-xl border border-hairline bg-canvas p-3.5 text-sm leading-relaxed text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/20"
                   />
                   {fieldErrors.body && (
@@ -956,9 +904,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
 
                 <div className="flex flex-wrap items-center justify-between gap-3 border-t border-hairline pt-4">
                   <p className="text-xs text-slatefine">
-                    {lang === 'ru'
-                      ? 'Технический контекст (язык и размер экрана) прикрепится автоматически.'
-                      : 'Texnik kontekst (til va ekran ölçami) yordamni tezlaştiriş uçun avtomatik qöşiladi.'}
+                    {t('help.contextAutoNote')}
                   </p>
                   <Button
                     type="submit"
@@ -966,7 +912,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                     isLoading={submitting}
                     leftIcon={<Send aria-hidden="true" className="size-4" />}
                   >
-                    {lang === 'ru' ? 'Отправить обращение' : 'Murojaatni yuboriş'}
+                    {t('help.sendTicket')}
                   </Button>
                 </div>
               </form>
@@ -977,21 +923,17 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
 
       {/* TAB 3: MY TICKETS & LIVE THREAD */}
       {tab === 'my_tickets' && (
-        <section className="space-y-4" aria-label={lang === 'ru' ? 'Мои обращения' : 'Mening murojaatlarim'}>
+        <section className="space-y-4" aria-label={t('help.myTicketsAria')}>
           {!isAuthenticated ? (
             <Card className="space-y-4 text-center" padding="lg">
               <SectionState
-                title={lang === 'ru' ? 'Войдите для просмотра обращений' : 'Murojaatlarni köriş uçun kiring'}
-                description={
-                  lang === 'ru'
-                    ? 'История ваших обращений привязана к вашему аккаунту.'
-                    : 'Murojaatlar tarixi sizning şaxsiy hisobingizga biriktirilgan.'
-                }
+                title={t('help.signInToViewTitle')}
+                description={t('help.signInToViewDesc')}
               />
               {onOpenLogin && (
                 <div className="flex justify-center">
                   <Button variant="primary" onClick={onOpenLogin}>
-                    {lang === 'ru' ? 'Войти' : 'Kiriş'}
+                    {t('help.login')}
                   </Button>
                 </div>
               )}
@@ -1004,7 +946,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
             <Card padding="lg">
               <SectionState
                 kind="error"
-                title={lang === 'ru' ? 'Не удалось загрузить обращения' : 'Murojaatlarni yuklab bölmadi'}
+                title={t('help.ticketsLoadFailed')}
                 description={ticketsError}
                 onRetry={() => void loadMyTickets()}
               />
@@ -1012,16 +954,12 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
           ) : tickets.length === 0 ? (
             <Card className="space-y-4 text-center" padding="lg">
               <SectionState
-                title={lang === 'ru' ? 'У вас пока нет обращений' : 'Hozirça murojaatlaringiz yöq'}
-                description={
-                  lang === 'ru'
-                    ? 'Если возник вопрос или техническая ошибка, отправьте обращение — мы ответим здесь.'
-                    : 'Savolingiz yoki texnik muammo bölsa, murojaat yuboring — javobni şu yerda olasiz.'
-                }
+                title={t('help.noTicketsTitle')}
+                description={t('help.noTicketsDesc')}
               />
               <div className="flex justify-center">
                 <Button variant="primary" onClick={() => jumpToNewTicket()}>
-                  {lang === 'ru' ? 'Создать обращение' : 'Birinçi murojaatni yuboriş'}
+                  {t('help.createFirstTicket')}
                 </Button>
               </div>
             </Card>
@@ -1031,7 +969,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
               <div className="space-y-2.5">
                 <div className="flex items-center justify-between px-1">
                   <p className="text-xs font-bold uppercase tracking-wider text-slatefine">
-                    {lang === 'ru' ? `Всего: ${tickets.length}` : `Jami: ${tickets.length}`}
+                    {t('help.totalCount', { count: tickets.length })}
                   </p>
                   <button
                     type="button"
@@ -1039,7 +977,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                     className="inline-flex min-h-11 cursor-pointer items-center gap-1.5 rounded-xl px-2.5 text-xs font-bold text-brand-dark hover:bg-brand/10 dark:text-brand"
                   >
                     <RefreshCw className={`size-3.5 ${ticketsLoading ? 'animate-spin' : ''}`} />
-                    {lang === 'ru' ? 'Обновить' : 'Yangilaş'}
+                    {t('help.refresh')}
                   </button>
                 </div>
                 {tickets.map((item) => {
@@ -1063,7 +1001,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                           {item.ticket_code}
                         </span>
                         <Badge variant={statusMeta.badgeVariant} size="sm">
-                          {lang === 'ru' ? statusMeta.ru : statusMeta.uz}
+                          {statusMeta[lang]}
                         </Badge>
                       </div>
                       <p className="mt-1.5 line-clamp-1 text-sm font-extrabold text-ink">{item.subject}</p>
@@ -1071,7 +1009,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                         <p className="mt-1 line-clamp-2 text-xs text-slatefine">{item.last_message_preview}</p>
                       )}
                       <div className="mt-2.5 flex items-center justify-between text-[11px] font-medium text-slatefine">
-                        <span>{lang === 'ru' ? catMeta.ru : catMeta.uz}</span>
+                        <span>{catMeta[lang]}</span>
                         <span>{formatShortDateTime(item.last_message_at, lang)}</span>
                       </div>
                     </button>
@@ -1086,12 +1024,10 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                     <div className="max-w-xs space-y-2">
                       <Inbox aria-hidden="true" className="mx-auto size-8 text-slatefine" />
                       <p className="text-sm font-bold text-ink">
-                        {lang === 'ru' ? 'Выберите обращение' : 'Murojaatni tanlang'}
+                        {t('help.selectTicketTitle')}
                       </p>
                       <p className="text-xs text-slatefine">
-                        {lang === 'ru'
-                          ? 'Нажмите на обращение слева, чтобы увидеть переписку и ответ поддержки.'
-                          : 'Yozişma tarixi va yordam jamoasi javobini köriş uçun çap tomondan murojaatni bosing.'}
+                        {t('help.selectTicketDesc')}
                       </p>
                     </div>
                   </div>
@@ -1100,7 +1036,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                 ) : threadError || !thread ? (
                   <SectionState
                     kind="error"
-                    title={lang === 'ru' ? 'Не удалось открыть переписку' : 'Yozişmani oçib bölmadi'}
+                    title={t('help.threadLoadFailed')}
                     description={threadError ?? undefined}
                     onRetry={() => void openThread(activeTicketId)}
                   />
@@ -1113,9 +1049,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                             {thread.ticket.ticket_code}
                           </span>
                           <Badge variant={SUPPORT_STATUS_META[thread.ticket.status].badgeVariant} size="sm">
-                            {lang === 'ru'
-                              ? SUPPORT_STATUS_META[thread.ticket.status].ru
-                              : SUPPORT_STATUS_META[thread.ticket.status].uz}
+                            {SUPPORT_STATUS_META[thread.ticket.status][lang]}
                           </Badge>
                         </div>
                         <h3 className="heading text-base font-extrabold text-ink">
@@ -1144,7 +1078,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                             >
                               <div className="mb-1 flex items-center gap-2 text-[11px] font-bold">
                                 <span className={isStaff ? 'text-brand-dark dark:text-brand' : 'text-slatefine'}>
-                                  {isStaff ? msg.sender_name : lang === 'ru' ? 'Вы' : 'Siz'}
+                                  {isStaff ? msg.sender_name : t('help.you')}
                                 </span>
                                 <span className="font-normal text-slatefine">
                                   · {formatShortDateTime(msg.created_at, lang)}
@@ -1160,18 +1094,16 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                     {thread.ticket.status === 'closed' ? (
                       <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-hairline bg-canvas px-4 py-3 text-xs text-slatefine">
                         <span>
-                          {lang === 'ru'
-                            ? 'Это обращение закрыто.'
-                            : 'Bu murojaat yopilgan.'}
+                          {t('help.ticketClosedNotice')}
                         </span>
                         <Button variant="outline" size="sm" onClick={() => jumpToNewTicket(thread.ticket.category)}>
-                          {lang === 'ru' ? 'Открыть новое обращение' : 'Yangi murojaat oçiş'}
+                          {t('help.openNewTicket')}
                         </Button>
                       </div>
                     ) : (
                       <form onSubmit={handleReply} className="space-y-2 border-t border-hairline pt-3">
                         <label htmlFor={replyFieldId} className="sr-only">
-                          {lang === 'ru' ? 'Текст ответа' : 'Javob matni'}
+                          {t('help.replyLabel')}
                         </label>
                         <textarea
                           id={replyFieldId}
@@ -1182,11 +1114,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                             setReplyBody(e.target.value);
                             if (replyError) setReplyError(null);
                           }}
-                          placeholder={
-                            lang === 'ru'
-                              ? 'Допишите уточнение или ответ…'
-                              : 'Qöşimça ma’lumot yoki javob yozing…'
-                          }
+                          placeholder={t('help.replyPlaceholder')}
                           className="w-full resize-none rounded-xl border border-hairline bg-canvas p-3 text-sm text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/20"
                         />
                         {replyError && (
@@ -1202,7 +1130,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                             isLoading={replying}
                             leftIcon={<Send aria-hidden="true" className="size-3.5" />}
                           >
-                            {lang === 'ru' ? 'Отправить' : 'Yuboriş'}
+                            {t('help.sendReply')}
                           </Button>
                         </div>
                       </form>

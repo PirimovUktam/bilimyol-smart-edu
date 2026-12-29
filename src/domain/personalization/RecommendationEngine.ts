@@ -4,7 +4,7 @@ import { LearningPath } from '../entities/LearningPathNode';
 import { Skill } from '../entities/Skill';
 import { LearnerProfile } from '../entities/LearnerProfile';
 import { ADAPTIVE_THRESHOLDS } from '@/core/constants/adaptiveThresholds';
-import { getLocalizedSkillName } from '@/core/locales/courseLocalization';
+import { getLocalizedNodeTitle, getLocalizedSkillName } from '@/core/locales/courseLocalization';
 import { AdaptiveCycleEngine, type AdaptiveLanguage } from './AdaptiveCycleEngine';
 
 export class RecommendationEngine {
@@ -39,7 +39,7 @@ export class RecommendationEngine {
       (n) => n.status === 'reinforcement' || n.status === 'available' || n.status === 'in_progress'
     ) || roadmap.nodes[0];
     const activeNodeTitle = activeNode
-      ? ((language === 'ru' && activeNode.titleRu) ? activeNode.titleRu : activeNode.title)
+      ? getLocalizedNodeTitle(activeNode, language)
       : targetSkillName;
 
     const isReinforcement = activeNode ? activeNode.isReinforcement || activeNode.status === 'reinforcement' : false;
