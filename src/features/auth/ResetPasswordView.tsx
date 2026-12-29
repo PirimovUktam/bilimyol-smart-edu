@@ -2,7 +2,7 @@ import { LocalizedError, displayError } from '@/core/locales/LocalizedError';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useEffect, useMemo, useState, type FormEvent } from 'react';
 import { ArrowLeft, CheckCircle2, RefreshCw } from 'lucide-react';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { isMissingPkceRecoveryVerifier, stripAuthParamsFromUrl } from '@/core/utils/oauthRedirect';
 import { Button } from '@/presentation/components/Button';
 import { PasswordInput } from '@/presentation/components/PasswordInput';

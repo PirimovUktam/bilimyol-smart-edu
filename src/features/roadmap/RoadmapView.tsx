@@ -102,13 +102,14 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
   const hasAdminLessonUnlock = isAdminLessonUnlockRole(profile?.role, profile?.accountStatus);
 
   useEffect(() => {
+    const pendingPracticeRef = practiceRequest;
     if (courseId) void useRoadmapStore.getState().loadRoadmap(courseId);
     setLockedNoticeNodeId(null);
     setShowSrsHub(false);
     setPractice(null);
     setPracticeLoading(null);
     setPracticeError('');
-    return () => { practiceRequest.current++; };
+    return () => { pendingPracticeRef.current++; };
   }, [courseId]);
 
   const path = roadmap?.courseId === courseId ? roadmap : null;

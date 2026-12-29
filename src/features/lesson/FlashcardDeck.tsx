@@ -4,25 +4,7 @@ import { useTranslation } from '@/core/locales/useTranslation';
 import type { FlashcardSrsEntry, FlashcardStudyMode } from '@/domain/entities/LearnerProfile';
 import type { LessonFlashcard } from '@/domain/entities/Lesson';
 import { Button } from '@/presentation/components/Button';
-
-export function requeueDeckCard(queue: LessonFlashcard[]): LessonFlashcard[] {
-  if (queue.length <= 1) return [...queue];
-  return [...queue.slice(1), queue[0]];
-}
-
-export function markDeckCardRemembered(
-  queue: LessonFlashcard[],
-  rememberedIds: string[]
-): { nextQueue: LessonFlashcard[]; nextRememberedIds: string[] } {
-  if (queue.length === 0) {
-    return { nextQueue: [], nextRememberedIds: rememberedIds };
-  }
-  const [current, ...rest] = queue;
-  const nextRememberedIds = rememberedIds.includes(current.id)
-    ? rememberedIds
-    : [...rememberedIds, current.id];
-  return { nextQueue: rest, nextRememberedIds };
-}
+import { markDeckCardRemembered, requeueDeckCard } from './flashcardDeckHelpers';
 
 function deterministicShuffle(cards: LessonFlashcard[], salt: number): LessonFlashcard[] {
   const copy = [...cards];

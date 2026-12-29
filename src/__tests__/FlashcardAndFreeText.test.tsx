@@ -7,11 +7,11 @@ import {
 import { InMemoryLearnerRepository } from '@/data/repositories/InMemoryLearnerRepository';
 import { SubmitLessonAnswerUseCase } from '@/domain/usecases/SubmitLessonAnswerUseCase';
 import { SEED_LESSONS } from '@/data/datasources/lessons';
+import { FlashcardDeck } from '@/features/lesson/FlashcardDeck';
 import {
-  FlashcardDeck,
   markDeckCardRemembered,
   requeueDeckCard,
-} from '@/features/lesson/FlashcardDeck';
+} from '@/features/lesson/flashcardDeckHelpers';
 import type { LessonFlashcard } from '@/domain/entities/Lesson';
 
 describe('Free-text normalization & matching', () => {

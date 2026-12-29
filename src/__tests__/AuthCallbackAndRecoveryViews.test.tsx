@@ -43,7 +43,7 @@ const authState = vi.hoisted(() => ({
   },
 }));
 
-vi.mock('@/core/context/AuthContext', () => ({
+vi.mock('@/core/context/useAuth', () => ({
   useAuth: () => authState.value,
 }));
 

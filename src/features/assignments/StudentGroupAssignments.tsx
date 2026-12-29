@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { ArrowRight, CalendarClock, CheckCircle2, ClipboardList, Users } from 'lucide-react';
 import { isSupabaseConfigured, supabase } from '@/core/config/supabase';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { useTranslation } from '@/core/locales/useTranslation';
 import type { Language } from '@/core/preferences/preferences';
 import { Button } from '@/presentation/components/Button';

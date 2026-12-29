@@ -1,6 +1,6 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useState, type ComponentType } from 'react';
 import { ShieldAlert } from 'lucide-react';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import type { AppView } from '@/app/router/AppRouter';
 import { RouteErrorBoundary } from '@/presentation/components/RouteErrorBoundary';
 import { adminPlatformService } from './adminPlatformService';

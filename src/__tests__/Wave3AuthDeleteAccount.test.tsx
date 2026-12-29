@@ -2,7 +2,8 @@ import React from 'react';
 import { renderToString } from 'react-dom/server';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { FunctionsHttpError } from '@supabase/supabase-js';
-import { AuthProvider, useAuth } from '@/core/context/AuthContext';
+import { AuthProvider } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { LocalizedError } from '@/core/locales/LocalizedError';
 import { setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 

@@ -17,7 +17,7 @@ import {
   Ticket,
   X,
 } from 'lucide-react';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { getLocalizedCourseTitle } from '@/core/locales/courseLocalization';
 import { useTranslation } from '@/core/locales/useTranslation';
@@ -28,7 +28,7 @@ import { Button } from '@/presentation/components/Button';
 import { Card } from '@/presentation/components/Card';
 import { CREATOR_TELEGRAM_URL } from '@/presentation/components/CreatorCredit';
 import { SectionState } from '@/presentation/components/SectionState';
-import { refreshSharedNotifications } from '@/features/notifications/NotificationBell';
+import { refreshSharedNotifications } from '@/features/notifications/notificationPoller';
 import { FAQ_CATEGORIES, filterFaqItems, type FaqCategoryId } from './faqCatalog';
 import {
   isSupportBackendAvailable,

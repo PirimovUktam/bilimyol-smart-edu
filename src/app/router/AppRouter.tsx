@@ -14,7 +14,7 @@ import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { useLessonStore } from '@/app/store/useLessonStore';
 import { resolveNextLearningLesson } from '@/app/router/lessonResolution';
 import { isNotificationLessonInCourse, keepPendingNotification, readPendingNotification } from '@/app/router/notificationDestination';
-import { isStaffRole, useAuth } from '@/core/context/AuthContext';
+import { isStaffRole, useAuth } from '@/core/context/useAuth';
 import { isAdminLessonUnlockRole } from '@/domain/entities/LearnerProfile';
 import { isProtectedAuthReady } from '@/core/utils/authGuards';
 import { canStartDemoLesson, markDemoLessonStarted } from '@/core/runtime/demoLessonAccess';

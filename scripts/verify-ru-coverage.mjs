@@ -43,7 +43,8 @@ function isPureFormulaOrInvariant(text) {
     .replace(/[\w.+-]+@[\w.-]+\.[a-z]{2,}/gi, ' ')
     .replace(/\b[a-z0-9-]+\.(?:uz|com|org|net|test|exe|pdf|docx|xlsx|pptx|zip|png|jpg|mp3|mp4)\b/gi, ' ')
     .replace(/\b(?:Ctrl|Alt|Shift|Windows|Win)\s*\+\s*[A-Za-z0-9+]+/gi, ' ')
-    .replace(/[0-9.,:;!?()[\]{}<>=+\-−×÷·*/^_%°′″π∞√≈≠≤≥±→←↔⇒⇔∈∉⊂∪∩∅∑∫∆ΔαβγδεζηθικλμνξρστυφχψωΩΓΛΣΦΨℰ⃗⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉⁺⁻½¼¾⅓⅔|"'«»‘’“”—–·…\s]/g, ' ');
+    .replace(/\u20d7/g, ' ')
+    .replace(/[0-9.,:;!?()[\]{}<>=+\-−×÷·*/^_%°′″π∞√≈≠≤≥±→←↔⇒⇔∈∉⊂∪∩∅∑∫∆ΔαβγδεζηθικλμνξρστυφχψωΩΓΛΣΦΨℰ⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉⁺⁻½¼¾⅓⅔|"'«»‘’“”—–·…\s]/g, ' ');
   const words = stripped.match(/[A-Za-zÇĞİÖŞÜçğıöşü]+/g) ?? [];
   if (words.length === 0) return true;
   // If every remaining Latin word is a 1-2 char symbol/variable/unit or known tech/UI token, treat as invariant
