@@ -38,8 +38,7 @@ $$;
 
 REVOKE ALL ON FUNCTION bilimyol_private.ensure_monotonic_answer_attempt_timestamp() FROM PUBLIC, anon, authenticated;
 
-DROP TRIGGER IF EXISTS trg_answer_attempts_monotonic_created_at ON public.answer_attempts;
-CREATE TRIGGER trg_answer_attempts_monotonic_created_at
+CREATE OR REPLACE TRIGGER trg_answer_attempts_monotonic_created_at
   BEFORE INSERT ON public.answer_attempts
   FOR EACH ROW
   EXECUTE FUNCTION bilimyol_private.ensure_monotonic_answer_attempt_timestamp();
