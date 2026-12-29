@@ -52,15 +52,8 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
   Timer? _streamingTimer;
   String? _lastFailedPrompt;
 
-  static AppStrings _resolveStrings(BuildContext context) {
-    final registered = Localizations.of<AppStrings>(context, AppStrings);
-    if (registered != null) return registered;
-    final locCode = Localizations.maybeLocaleOf(context)?.languageCode;
-    final platformCode =
-        WidgetsBinding.instance.platformDispatcher.locale.languageCode;
-    final isRu = locCode == 'ru' || (locCode != 'uz' && platformCode == 'ru');
-    return isRu ? AppStrings.ru : AppStrings.uz;
-  }
+  static AppStrings _resolveStrings(BuildContext context) =>
+      AppStrings.resolve(context);
 
   @override
   void dispose() {
@@ -146,7 +139,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
     _scrollToBottom(force: true);
 
     final s = _resolveStrings(context);
-    final lang = s.isRu ? 'ru' : 'uz';
+    final lang = s.languageCode;
     final course = ref.read(courseStateNotifierProvider).activeCourse;
     final lessonState = ref.read(lessonSessionNotifierProvider);
     final roadmap = ref.read(roadmapStateNotifierProvider).valueOrNull;
@@ -184,7 +177,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
     final effectiveTopic =
         effectiveLesson?.localizedTitle(lang) ??
         activeNode?.localizedTitle(lang) ??
-        course?.localizedTitle(lang);
+        (course != null ? s.localizedCourseTitle(course) : null);
     int? learnerScore;
     if (effectiveCourseId != null && effectiveSkillId != null) {
       learnerScore =
@@ -304,7 +297,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
     final s = _resolveStrings(context);
-    final lang = s.isRu ? 'ru' : 'uz';
+    final lang = s.languageCode;
     final course = ref.watch(courseStateNotifierProvider).activeCourse;
     final isTurkishCourse =
         (widget.lesson?.courseId ?? course?.id) == 'course_turkish_01';
@@ -315,6 +308,13 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                   '🛍️ В магазине: диалог о цене',
                   '✈️ Аэропорт и отель: регистрация',
                   '🎓 TYS Konuşma (B2–C1): 5-шаговый разбор',
+                ]
+              : s.isEn
+              ? const [
+                  '☕ At a café: Turkish roleplay',
+                  '🛍️ At a shop: asking the price',
+                  '✈️ Airport & hotel check-in dialogue',
+                  '🎓 TYS Konuşma (B2–C1): 5-step review',
                 ]
               : const [
                   '☕ Kafeda: «Bir Türk kahvesi lütfen» rol öyini',

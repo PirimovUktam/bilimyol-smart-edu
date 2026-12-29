@@ -34,10 +34,12 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
   }
 
   AppStrings _resolveErrorStrings() {
-    final isRu =
-        ref.read(appSettingsProvider).localeCode == 'ru' ||
-        WidgetsBinding.instance.platformDispatcher.locale.languageCode == 'ru';
-    return isRu ? AppStrings.ru : AppStrings.uz;
+    final code = ref.read(appSettingsProvider).localeCode;
+    if (code == 'ru' || code == 'en') return AppStrings.forCode(code);
+    return WidgetsBinding.instance.platformDispatcher.locale.languageCode ==
+            'ru'
+        ? AppStrings.ru
+        : AppStrings.uz;
   }
 
   Future<void> _completeOAuthSignIn() async {
@@ -58,8 +60,9 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
       appRouter.go(dest ?? '/login');
     } on AccountSuspendedException {
       if (!mounted) return;
-      final isRu = _resolveErrorStrings() == AppStrings.ru;
-      suspendedAccountNotice.value ??= suspendedAccountMessage(isRu: isRu);
+      suspendedAccountNotice.value ??= suspendedAccountMessage(
+        localeCode: _resolveErrorStrings().languageCode,
+      );
       finishingSignIn.value = false;
       appRouter.go('/login');
     } catch (error) {

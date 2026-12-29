@@ -70,6 +70,26 @@ class LessonAudioState {
           return 'Неверный адрес медиафайла.';
       }
     }
+    if (uiLocale == 'en' && errorCode != null) {
+      switch (errorCode!) {
+        case LessonAudioErrorCode.loadFailed:
+          return 'Could not load the audio file.';
+        case LessonAudioErrorCode.remoteLoadFailed:
+          return 'This audio streams over the internet. Check your connection.';
+        case LessonAudioErrorCode.interrupted:
+          return 'Audio playback was interrupted.';
+        case LessonAudioErrorCode.missingPlugin:
+          return 'Audio player is not available on this device.';
+        case LessonAudioErrorCode.openFailed:
+          return 'Could not open the audio file.';
+        case LessonAudioErrorCode.playFailed:
+          return 'Could not play the audio.';
+        case LessonAudioErrorCode.replayFailed:
+          return 'Could not replay the audio.';
+        case LessonAudioErrorCode.invalidSource:
+          return 'Invalid media source address.';
+      }
+    }
     if (errorMessage != null && errorMessage!.trim().isNotEmpty) {
       return errorMessage;
     }

@@ -7,6 +7,7 @@ import 'package:google_fonts/google_fonts.dart';
 import '../../app/providers.dart';
 import '../../core/audio/lesson_audio_controller.dart';
 import '../../core/constants/app_colors.dart';
+import '../../core/l10n/app_strings.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/edtech_reveal.dart';
@@ -125,12 +126,10 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
 
   String _resolveLocale(BuildContext context) {
     final explicit = widget.uiLocale;
-    if (explicit == 'ru' || explicit == 'uz') return explicit!;
-    final code = Localizations.maybeLocaleOf(context)?.languageCode;
-    if (code == 'ru' || code == 'uz') return code!;
-    final platformCode =
-        WidgetsBinding.instance.platformDispatcher.locale.languageCode;
-    return platformCode == 'ru' ? 'ru' : 'uz';
+    if (explicit == 'ru' || explicit == 'uz' || explicit == 'en') {
+      return explicit!;
+    }
+    return AppStrings.resolve(context).languageCode;
   }
 
   String _formatDuration(Duration? d) {
@@ -174,7 +173,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
       return const SizedBox.shrink();
     }
     final locale = _resolveLocale(context);
-    final isRu = locale == 'ru';
+    final s = AppStrings.forCode(locale);
     final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
     final imagePath = widget.media.kind == LessonMediaKind.image
         ? widget.media.resolvedSourceAssetPath
@@ -225,8 +224,12 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
                       ),
                       AppBadge(
                         text: widget.media.kind == LessonMediaKind.image
-                            ? (isRu ? 'Иллюстрация' : 'Rasm')
-                            : (isRu ? 'Аудио' : 'Audio'),
+                            ? s.pick(
+                                uz: 'Rasm',
+                                ru: 'Иллюстрация',
+                                en: 'Illustration',
+                              )
+                            : s.pick(uz: 'Audio', ru: 'Аудио', en: 'Audio'),
                         variant: AppBadgeVariant.teal,
                       ),
                     ],
@@ -321,8 +324,8 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
                     final playButton = Semantics(
                       button: true,
                       label: _audioState.isPlaying
-                          ? (isRu ? 'Пауза' : 'Pauza')
-                          : (isRu ? 'Слушать' : 'Tinglaş'),
+                          ? s.pick(uz: 'Pauza', ru: 'Пауза', en: 'Pause')
+                          : s.pick(uz: 'Tinglaş', ru: 'Слушать', en: 'Listen'),
                       child: IconButton.filled(
                         style: IconButton.styleFrom(
                           backgroundColor: AppColors.primary,
@@ -330,8 +333,8 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
                           minimumSize: const Size(48, 48),
                         ),
                         tooltip: _audioState.isPlaying
-                            ? (isRu ? 'Пауза' : 'Pauza')
-                            : (isRu ? 'Слушать' : 'Tinglaş'),
+                            ? s.pick(uz: 'Pauza', ru: 'Пауза', en: 'Pause')
+                            : s.pick(uz: 'Tinglaş', ru: 'Слушать', en: 'Listen'),
                         onPressed: _audioState.isLoading
                             ? null
                             : _togglePlayPause,
@@ -354,7 +357,11 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
                     );
                     final replayButton = Semantics(
                       button: true,
-                      label: isRu ? 'Повторить' : 'Qayta tinglaş',
+                      label: s.pick(
+                        uz: 'Qayta tinglaş',
+                        ru: 'Повторить',
+                        en: 'Replay',
+                      ),
                       child: IconButton.outlined(
                         style: IconButton.styleFrom(
                           minimumSize: const Size(48, 48),
@@ -362,7 +369,11 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
                             color: AppColors.borderColor(context),
                           ),
                         ),
-                        tooltip: isRu ? 'Повторить' : 'Qayta tinglaş',
+                        tooltip: s.pick(
+                          uz: 'Qayta tinglaş',
+                          ru: 'Повторить',
+                          en: 'Replay',
+                        ),
                         onPressed: _audioState.isLoading ? null : _replay,
                         icon: Icon(
                           Icons.replay_rounded,
@@ -404,7 +415,11 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
                     );
                     final speedButton = Semantics(
                       button: true,
-                      label: isRu ? 'Скорость воспроизведения' : 'Tezlik',
+                      label: s.pick(
+                        uz: 'Tezlik',
+                        ru: 'Скорость воспроизведения',
+                        en: 'Playback speed',
+                      ),
                       child: InkWell(
                         onTap: _cycleSpeed,
                         borderRadius: BorderRadius.circular(12),
@@ -445,9 +460,11 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
                     );
                     final errorText = Text(
                       _audioState.localizedErrorMessage(locale) ??
-                          (isRu
-                              ? 'Не удалось воспроизвести аудио. Откройте текст ниже.'
-                              : 'Audioni ijro etib bölmadi. Pastdagi matnli bayondan foydalaning.'),
+                          s.pick(
+                            uz: 'Audioni ijro etib bölmadi. Pastdagi matnli bayondan foydalaning.',
+                            ru: 'Не удалось воспроизвести аудио. Откройте текст ниже.',
+                            en: 'Could not play audio. Open the transcript below.',
+                          ),
                       style: GoogleFonts.plusJakartaSans(
                         fontSize: 12,
                         fontWeight: FontWeight.w600,
@@ -460,7 +477,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
                       ),
                       onPressed: _loadCurrentMedia,
                       child: Text(
-                        isRu ? 'Повторить' : 'Qayta uriniş',
+                        s.retry,
                         style: GoogleFonts.plusJakartaSans(
                           fontSize: 12,
                           fontWeight: FontWeight.w800,
@@ -609,7 +626,11 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
                           const SizedBox(width: 8),
                           Expanded(
                             child: Text(
-                              isRu ? 'Текст' : 'Matnli bayon',
+                              s.pick(
+                                uz: 'Matnli bayon',
+                                ru: 'Текст',
+                                en: 'Transcript',
+                              ),
                               style: GoogleFonts.plusJakartaSans(
                                 fontSize: 13,
                                 fontWeight: FontWeight.w700,

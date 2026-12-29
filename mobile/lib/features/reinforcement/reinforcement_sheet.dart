@@ -160,26 +160,11 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
     super.dispose();
   }
 
-  String _resolveLang(BuildContext context) {
-    if (Localizations.of<AppStrings>(context, AppStrings) case final strings?) {
-      return strings.isRu ? 'ru' : 'uz';
-    }
-    final locCode = Localizations.maybeLocaleOf(context)?.languageCode;
-    final platformCode =
-        WidgetsBinding.instance.platformDispatcher.locale.languageCode;
-    return (locCode == 'ru' || (locCode != 'uz' && platformCode == 'ru'))
-        ? 'ru'
-        : 'uz';
-  }
-
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
-    final lang = _resolveLang(context);
-    final isRu = lang == 'ru';
-    final s =
-        Localizations.of<AppStrings>(context, AppStrings) ??
-        AppStrings.forCode(lang);
+    final s = AppStrings.resolve(context);
+    final lang = s.languageCode;
     final disableAnimations =
         MediaQuery.maybeDisableAnimationsOf(context) ?? false;
 
@@ -257,9 +242,11 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                             runSpacing: 6,
                             children: [
                               AppBadge(
-                                text: isRu
-                                    ? 'Тренировка закрепления'
-                                    : s.reinforcementBadge,
+                                text: s.pick(
+                                  uz: s.reinforcementBadge,
+                                  ru: 'Тренировка закрепления',
+                                  en: s.reinforcementBadge,
+                                ),
                                 variant: AppBadgeVariant.amber,
                               ),
                               AppBadge(
@@ -415,9 +402,11 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                     children: [
                       Expanded(
                         child: Text(
-                          isRu
-                              ? 'Выберите пару слева и справа:'
-                              : 'Çapdan sözni tanlang va öngdagi mosini bosing:',
+                          s.pick(
+                            uz: 'Çapdan sözni tanlang va öngdagi mosini bosing:',
+                            ru: 'Выберите пару слева и справа:',
+                            en: 'Select an item on the left, then tap its match on the right:',
+                          ),
                           style: AppTypography.ui(
                             fontSize: 12.5,
                             fontWeight: FontWeight.w600,
@@ -436,7 +425,9 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                                     _result = null;
                                     _error = null;
                                   }),
-                          child: Text(isRu ? 'Сбросить' : 'Tozalaş'),
+                          child: Text(
+                            s.pick(uz: 'Tozalaş', ru: 'Сбросить', en: 'Clear'),
+                          ),
                         ),
                       ],
                     ],
@@ -572,9 +563,11 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                       _error = null;
                     }),
                     decoration: InputDecoration(
-                      hintText: isRu
-                          ? 'Напишите ваш ответ на английском...'
-                          : 'Javobingizni ingliz tilida yozing...',
+                      hintText: s.pick(
+                        uz: 'Javobingizni ingliz tilida yozing...',
+                        ru: 'Напишите ваш ответ на английском...',
+                        en: 'Write your answer in English...',
+                      ),
                       border: OutlineInputBorder(
                         borderRadius: BorderRadius.circular(12),
                       ),
@@ -619,7 +612,11 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            isRu ? 'Пример ответа:' : 'Namuna javob:',
+                            s.pick(
+                              uz: 'Namuna javob:',
+                              ru: 'Пример ответа:',
+                              en: 'Sample answer:',
+                            ),
                             style: AppTypography.ui(
                               fontSize: 11.5,
                               fontWeight: FontWeight.w800,
@@ -674,7 +671,11 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                       _error = null;
                     }),
                     decoration: InputDecoration(
-                      hintText: isRu ? 'Введите ответ...' : 'Javobni yozing...',
+                      hintText: s.pick(
+                        uz: 'Javobni yozing...',
+                        ru: 'Введите ответ...',
+                        en: 'Type your answer...',
+                      ),
                       border: OutlineInputBorder(
                         borderRadius: BorderRadius.circular(12),
                       ),
@@ -851,9 +852,11 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                           ],
                         ] else if (isOrder && _result != null) ...[
                           Text(
-                            isRu
-                                ? 'Правильный порядок: ${q.orderedTokens.join(' ')}'
-                                : 'Töğri tartib: ${q.orderedTokens.join(' ')}',
+                            s.pick(
+                              uz: 'Töğri tartib: ${q.orderedTokens.join(' ')}',
+                              ru: 'Правильный порядок: ${q.orderedTokens.join(' ')}',
+                              en: 'Correct order: ${q.orderedTokens.join(' ')}',
+                            ),
                             style: AppTypography.ui(
                               fontSize: 12.5,
                               fontWeight: FontWeight.w800,
@@ -1088,7 +1091,11 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                             mainAxisSize: MainAxisSize.min,
                             children: [
                               Text(
-                                isRu ? 'Прежний балл' : s.oldScoreLabel,
+                                s.pick(
+                                  uz: s.oldScoreLabel,
+                                  ru: 'Прежний балл',
+                                  en: s.oldScoreLabel,
+                                ),
                                 style: AppTypography.ui(
                                   fontSize: 11.5,
                                   color: c.slatefine,
@@ -1113,7 +1120,11 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                             mainAxisSize: MainAxisSize.min,
                             children: [
                               Text(
-                                isRu ? 'Новый балл' : s.newScoreLabel,
+                                s.pick(
+                                  uz: s.newScoreLabel,
+                                  ru: 'Новый балл',
+                                  en: s.newScoreLabel,
+                                ),
                                 style: AppTypography.ui(
                                   fontSize: 11.5,
                                   color: c.slatefine,
@@ -1199,7 +1210,11 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                 const SizedBox(height: 18),
 
                 AppButton(
-                  text: isRu ? 'Перейти на главную' : s.goToDashboardBtn,
+                  text: s.pick(
+                    uz: s.goToDashboardBtn,
+                    ru: 'Перейти на главную',
+                    en: s.goToDashboardBtn,
+                  ),
                   isFullWidth: true,
                   size: AppButtonSize.large,
                   rightIcon: const Icon(

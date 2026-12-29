@@ -70,7 +70,7 @@ class AppSettingsState {
     this.productTourCompleted = false,
   });
 
-  Locale get locale => Locale(localeCode == 'ru' ? 'ru' : 'uz');
+  Locale get locale => Locale(AppStrings.normalizeLocaleCode(localeCode));
 
   AppSettingsState copyWith({
     String? localeCode,
@@ -104,7 +104,7 @@ class AppSettingsNotifier extends StateNotifier<AppSettingsState> {
     if (initial == null) {
       _hydrate();
     } else {
-      _latestLocaleCode = initial.localeCode == 'ru' ? 'ru' : 'uz';
+      _latestLocaleCode = AppStrings.normalizeLocaleCode(initial.localeCode);
       _latestThemeMode = initial.themeMode;
       _latestTourCompleted = initial.productTourCompleted;
       productTourCompleted.value = initial.productTourCompleted;
@@ -131,16 +131,19 @@ class AppSettingsNotifier extends StateNotifier<AppSettingsState> {
 
   Future<void> setLocale(String code) async {
     _localeMutated = true;
-    final normalized = code == 'ru' ? 'ru' : 'uz';
+    final normalized = AppStrings.normalizeLocaleCode(code);
     _latestLocaleCode = normalized;
     var targetSeq = ++_localeWriteSeq;
     var targetValue = normalized;
+    // Kick off persistence before notifying listeners so subscribers (e.g.
+    // NativeNotifications.refresh) immediately observe the updated locale.
+    final firstWrite = _storage.setLocaleCode(targetValue);
     state = state.copyWith(localeCode: normalized);
-    while (true) {
-      await _storage.setLocaleCode(targetValue);
-      if (targetSeq == _localeWriteSeq) break;
+    await firstWrite;
+    while (targetSeq != _localeWriteSeq) {
       targetSeq = _localeWriteSeq;
       targetValue = _latestLocaleCode;
+      await _storage.setLocaleCode(targetValue);
     }
   }
 
@@ -258,6 +261,18 @@ bool _isRuPlatformLocale() {
   }
 }
 
+String _resolveEffectiveLocaleCode(Ref ref, [String? explicit]) {
+  if (explicit == 'ru' || explicit == 'en' || explicit == 'uz') {
+    return explicit!;
+  }
+  final configured = ref.read(appSettingsProvider).localeCode;
+  if (configured == 'ru' || configured == 'en') return configured;
+  return _isRuPlatformLocale() ? 'ru' : 'uz';
+}
+
+AppStrings _resolveAppStrings(Ref ref, [String? explicit]) =>
+    AppStrings.forCode(_resolveEffectiveLocaleCode(ref, explicit));
+
 bool _isIntegratedEnglishLesson(Lesson lesson) {
   if (lesson.courseId != 'course_eng_01') return false;
   if (lesson.skillDomain == 'integrated' ||
@@ -367,10 +382,10 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
           isCurrent?.call() == false) {
         return;
       }
-      final isRu =
-          ref.read(appSettingsProvider).localeCode == 'ru' ||
-          _isRuPlatformLocale();
-      suspendedAccountNotice.value = suspendedAccountMessage(isRu: isRu);
+      final localeCode = _resolveEffectiveLocaleCode(ref);
+      suspendedAccountNotice.value = suspendedAccountMessage(
+        localeCode: localeCode,
+      );
       try {
         await SupabaseConfig.client?.auth.signOut(scope: SignOutScope.local);
       } catch (_) {}
@@ -669,11 +684,7 @@ class CourseStateNotifier extends StateNotifier<CourseState> {
       if (!mounted || generation != _initGeneration) return;
       state = state.copyWith(
         isLoading: false,
-        error:
-            (ref.read(appSettingsProvider).localeCode == 'ru' ||
-                _isRuPlatformLocale())
-            ? 'Не удалось загрузить предметы. Попробуйте снова.'
-            : 'Kurslarni yuklab bölmadi. Qayta urinib köring.',
+        error: _resolveAppStrings(ref).courseLoadError,
       );
     }
   }
@@ -708,11 +719,7 @@ class CourseStateNotifier extends StateNotifier<CourseState> {
       if (!mounted) return;
       state = state.copyWith(
         isLoading: false,
-        error:
-            (ref.read(appSettingsProvider).localeCode == 'ru' ||
-                _isRuPlatformLocale())
-            ? 'Не удалось выбрать предмет. Попробуйте снова.'
-            : 'Kursni tanlab bölmadi. Qayta urinib köring.',
+        error: _resolveAppStrings(ref).courseSelectError,
       );
     } finally {
       _isSelecting = false;
@@ -855,7 +862,11 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
     if (allQuestions.any((question) => question.difficulty == null)) {
       state = state.copyWith(
         hasLoaded: true,
-        notice: 'Savol qiyinlik darajasi aniqlanmadi. Sessiyani qayta yuklang.',
+        notice: _resolveAppStrings(ref).pick(
+          uz: 'Savol qiyinlik darajasi aniqlanmadi. Sessiyani qayta yuklang.',
+          ru: 'Не удалось определить сложность вопроса. Перезагрузите сессию.',
+          en: 'Could not determine question difficulty. Please reload the session.',
+        ),
       );
       return;
     }
@@ -988,7 +999,11 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
           totalQuestionsToAsk: session.totalQuestions,
           hasLoaded: true,
           canRetake: session.canRetake,
-          notice: 'Savol qiyinlik darajasi aniqlanmadi. Sessiyani qayta yuklang.',
+          notice: _resolveAppStrings(ref).pick(
+            uz: 'Savol qiyinlik darajasi aniqlanmadi. Sessiyani qayta yuklang.',
+            ru: 'Не удалось определить сложность вопроса. Перезагрузите сессию.',
+            en: 'Could not determine question difficulty. Please reload the session.',
+          ),
         );
         return;
       }
@@ -1017,10 +1032,11 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
       hasLoaded: true,
       canRetake: session.canRetake,
       notice: session.wasReset
-          ? ((ref.read(appSettingsProvider).localeCode == 'ru' ||
-                    _isRuPlatformLocale())
-                ? 'Вопросы обновлены или срок сессии истёк. Диагностика началась заново.'
-                : 'Savollar yangilandi yoki sessiya muddati tugadi. Diagnostika boşidan boşlandi.')
+          ? _resolveAppStrings(ref).pick(
+              uz: 'Savollar yangilandi yoki sessiya muddati tugadi. Diagnostika boşidan boşlandi.',
+              ru: 'Вопросы обновлены или срок сессии истёк. Диагностика началась заново.',
+              en: 'Questions were updated or the session expired. The diagnostic restarted.',
+            )
           : null,
     );
   }
@@ -1039,7 +1055,11 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
     if (currentQ == null || state.isSubmitting) return false;
     if (currentQ.difficulty == null) {
       state = state.copyWith(
-        notice: 'Savol qiyinlik darajasi aniqlanmadi. Sessiyani qayta yuklang.',
+        notice: _resolveAppStrings(ref).pick(
+          uz: 'Savol qiyinlik darajasi aniqlanmadi. Sessiyani qayta yuklang.',
+          ru: 'Не удалось определить сложность вопроса. Перезагрузите сессию.',
+          en: 'Could not determine question difficulty. Please reload the session.',
+        ),
       );
       return false;
     }
@@ -1435,11 +1455,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       false;
 
   String _resolveLocale(String? uiLocale) =>
-      uiLocale ??
-      ((ref.read(appSettingsProvider).localeCode == 'ru' ||
-              _isRuPlatformLocale())
-          ? 'ru'
-          : 'uz');
+      _resolveEffectiveLocaleCode(ref, uiLocale);
 
   Future<void> startLesson(String lessonId, {String? uiLocale}) async {
     final generation = ++_lessonGeneration;
@@ -1546,9 +1562,11 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       // another course's content.
       state = LessonSessionState(
         lesson: null,
-        lessonError: resolvedLocale == 'ru'
-            ? 'Не удалось загрузить данные урока. Попробуйте снова.'
-            : 'Dars ma’lumotlari yuklanmadi. Qayta urinib köring.',
+        lessonError: AppStrings.forCode(resolvedLocale).pick(
+          uz: 'Dars ma’lumotlari yuklanmadi. Qayta urinib köring.',
+          ru: 'Не удалось загрузить данные урока. Попробуйте снова.',
+          en: 'Could not load lesson data. Please try again.',
+        ),
       );
     }
   }
@@ -1568,9 +1586,11 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
             activeStep.physicsLab != null) &&
         !state.completedComputerActivityStepIds.contains(activeStep.id)) {
       state = state.copyWith(
-        answerError: resolvedLocale == 'ru'
-            ? 'Сначала выполните практическое задание.'
-            : 'Keyingi bosqiçga ötişdan oldin amaliy maşqni bajaring.',
+        answerError: AppStrings.forCode(resolvedLocale).pick(
+          uz: 'Keyingi bosqiçga ötişdan oldin amaliy maşqni bajaring.',
+          ru: 'Сначала выполните практическое задание.',
+          en: 'Complete the practical exercise before moving to the next step.',
+        ),
       );
       return;
     }
@@ -1621,9 +1641,11 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       if (!_isCurrent(session, step, answer)) return;
       state = state.copyWith(
         isSubmittingAnswer: false,
-        answerError: resolvedLocale == 'ru'
-            ? 'Не удалось завершить урок. Попробуйте снова.'
-            : 'Darsni yakunlab bölmadi. Qayta urinib köring.',
+        answerError: AppStrings.forCode(resolvedLocale).pick(
+          uz: 'Darsni yakunlab bölmadi. Qayta urinib köring.',
+          ru: 'Не удалось завершить урок. Попробуйте снова.',
+          en: 'Could not finish the lesson. Please try again.',
+        ),
       );
     }
   }
@@ -1697,9 +1719,11 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
             !state.completedComputerActivityStepIds.contains(step.id)) {
           final resolvedLocale = _resolveLocale(uiLocale);
           state = state.copyWith(
-            answerError: resolvedLocale == 'ru'
-                ? 'Сначала выполните практическое задание.'
-                : 'Keyingi bosqiçga ötişdan oldin virtual laboratoriya yoki amaliy maşqni bajaring.',
+            answerError: AppStrings.forCode(resolvedLocale).pick(
+              uz: 'Keyingi bosqiçga ötişdan oldin virtual laboratoriya yoki amaliy maşqni bajaring.',
+              ru: 'Сначала выполните практическое задание.',
+              en: 'Complete the virtual lab or practical exercise before skipping ahead.',
+            ),
           );
           return;
         }
@@ -1964,9 +1988,11 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       final words = countWords(state.textAnswer);
       if (words < question.minWords!) {
         state = state.copyWith(
-          answerError: resolvedLocale == 'ru'
-              ? 'Напишите минимум ${question.minWords} слов (сейчас: $words).'
-              : 'Kamida ${question.minWords} söz yozing (hozir: $words söz).',
+          answerError: AppStrings.forCode(resolvedLocale).pick(
+            uz: 'Kamida ${question.minWords} söz yozing (hozir: $words söz).',
+            ru: 'Напишите минимум ${question.minWords} слов (сейчас: $words).',
+            en: 'Write at least ${question.minWords} words (currently: $words).',
+          ),
         );
         return;
       }
@@ -2150,9 +2176,11 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       }
       state = state.copyWith(
         isSubmittingAnswer: false,
-        answerError: resolvedLocale == 'ru'
-            ? 'Не удалось проверить ответ. Проверьте интернет и попробуйте снова.'
-            : 'Javobni tekşirib bölmadi. Internetni tekşirib, qayta urinib köring.',
+        answerError: AppStrings.forCode(resolvedLocale).pick(
+          uz: 'Javobni tekşirib bölmadi. Internetni tekşirib, qayta urinib köring.',
+          ru: 'Не удалось проверить ответ. Проверьте интернет и попробуйте снова.',
+          en: 'Could not check your answer. Check your connection and try again.',
+        ),
       );
     }
   }
@@ -2275,9 +2303,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
             stepGen == _stepGeneration) {
           state = state.copyWith(
             variantStatus: VariantRequestStatus.error,
-            variantError: resolvedLocale == 'ru'
-                ? 'Не удалось загрузить новое задание. Повторите попытку.'
-                : 'Yangi topşiriqni yuklab bölmadi. Qayta urinib köring.',
+            variantError: AppStrings.forCode(resolvedLocale).variantError,
           );
         }
         rethrow;
@@ -2407,22 +2433,31 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         hasInvalidAssessment ||
         !activityRequirementsMet ||
         (!lesson.requiresMastery && !assessmentRequirementsMet)) {
+      final s = AppStrings.forCode(uiLocale);
       state = state.copyWith(
-        answerError: uiLocale == 'ru'
-            ? (activityRequirementsMet
-                  ? (isTysMock
-                        ? 'Для завершения пробного TYS выполните все задания и соблюдайте минимальный объём слов (125 / 200 слов).'
-                        : isModularCourse
-                        ? 'Ответьте правильно минимум на 80% вопросов урока.'
-                        : 'Сначала правильно ответьте на все интерактивные вопросы урока.')
-                  : 'Сначала выполните практическое задание урока.')
-            : (activityRequirementsMet
-                  ? (isTysMock
-                        ? 'TYS mock imtihonini yakunlaş uçun barça savollarga javob bering va yozma topşiriqlarda minimal söz talabini (125 / 200 söz) bajaring.'
-                        : isModularCourse
-                        ? 'Darsni yakunlaş uçun savollarning kamida 80 foiziga töğri javob bering.'
-                        : 'Avval darsdagi barça interaktiv savollarga töğri javob bering.')
-                  : 'Darsni yakunlaşdan oldin virtual laboratoriya yoki amaliy maşqni bajaring.'),
+        answerError: activityRequirementsMet
+            ? (isTysMock
+                  ? s.pick(
+                      uz: 'TYS mock imtihonini yakunlaş uçun barça savollarga javob bering va yozma topşiriqlarda minimal söz talabini (125 / 200 söz) bajaring.',
+                      ru: 'Для завершения пробного TYS выполните все задания и соблюдайте минимальный объём слов (125 / 200 слов).',
+                      en: 'To finish the TYS mock exam, complete all questions and meet the minimum word counts (125 / 200 words).',
+                    )
+                  : isModularCourse
+                  ? s.pick(
+                      uz: 'Darsni yakunlaş uçun savollarning kamida 80 foiziga töğri javob bering.',
+                      ru: 'Ответьте правильно минимум на 80% вопросов урока.',
+                      en: 'Answer at least 80% of the lesson questions correctly to finish.',
+                    )
+                  : s.pick(
+                      uz: 'Avval darsdagi barça interaktiv savollarga töğri javob bering.',
+                      ru: 'Сначала правильно ответьте на все интерактивные вопросы урока.',
+                      en: 'Answer all interactive questions in this lesson correctly first.',
+                    ))
+            : s.pick(
+                uz: 'Darsni yakunlaşdan oldin virtual laboratoriya yoki amaliy maşqni bajaring.',
+                ru: 'Сначала выполните практическое задание урока.',
+                en: 'Complete the virtual lab or practical exercise before finishing the lesson.',
+              ),
       );
       return false;
     }

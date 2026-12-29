@@ -49,15 +49,8 @@ class _InteractiveLessonScreenState
   String? _inlineSuccessMessage;
   Timer? _successBannerTimer;
 
-  static AppStrings _resolveStrings(BuildContext context) {
-    final registered = Localizations.of<AppStrings>(context, AppStrings);
-    if (registered != null) return registered;
-    final locCode = Localizations.maybeLocaleOf(context)?.languageCode;
-    final platformCode =
-        WidgetsBinding.instance.platformDispatcher.locale.languageCode;
-    final isRu = locCode == 'ru' || (locCode != 'uz' && platformCode == 'ru');
-    return isRu ? AppStrings.ru : AppStrings.uz;
-  }
+  static AppStrings _resolveStrings(BuildContext context) =>
+      AppStrings.resolve(context);
 
   static String _optionLabel(int idx) =>
       idx < 26 ? String.fromCharCode(65 + idx) : '${idx + 1}';
@@ -91,7 +84,7 @@ class _InteractiveLessonScreenState
     final s = _resolveStrings(context);
     final lessonState = ref.watch(lessonSessionNotifierProvider);
     final lesson = lessonState.lesson;
-    final lang = s.isRu ? 'ru' : 'uz';
+    final lang = s.languageCode;
     final isRu = s.isRu;
 
     if (lessonState.isLoading) {
@@ -258,9 +251,11 @@ class _InteractiveLessonScreenState
                   const SizedBox(height: 8),
                 ],
                 Text(
-                  isRu
-                      ? 'Шаги урока не найдены.'
-                      : 'Dars bosqiçlari topilmadi.',
+                  s.pick(
+                    uz: 'Dars bosqiçlari topilmadi.',
+                    ru: 'Шаги урока не найдены.',
+                    en: 'No lesson steps found.',
+                  ),
                   textAlign: TextAlign.center,
                 ),
                 const SizedBox(height: 12),
@@ -331,7 +326,11 @@ class _InteractiveLessonScreenState
               lesson.courseId == 'course_physics_01') ...[
             IconButton(
               key: const Key('computer_previous_lesson'),
-              tooltip: 'Oldingi dars',
+              tooltip: s.pick(
+                uz: 'Oldingi dars',
+                ru: 'Предыдущий урок',
+                en: 'Previous lesson',
+              ),
               constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
               onPressed: () async {
                 final lessons = activeCourse?.lessons ?? const <String>[];
@@ -345,7 +344,11 @@ class _InteractiveLessonScreenState
             ),
             IconButton(
               key: const Key('computer_next_lesson'),
-              tooltip: 'Keyingi dars',
+              tooltip: s.pick(
+                uz: 'Keyingi dars',
+                ru: 'Следующий урок',
+                en: 'Next lesson',
+              ),
               constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
               onPressed: () async {
                 if (!lessonState.isCompleted) return;
@@ -484,7 +487,11 @@ class _InteractiveLessonScreenState
                                   isLab
                                       ? '${idx + 1} · Lab'
                                       : isQuiz
-                                      ? '${idx + 1} · Test'
+                                      ? s.pick(
+                                          uz: '${idx + 1} · Test',
+                                          ru: '${idx + 1} · Тест',
+                                          en: '${idx + 1} · Quiz',
+                                        )
                                       : '${idx + 1}',
                                   style: AppTypography.mono(
                                     fontSize: 11.5,
@@ -557,7 +564,7 @@ class _InteractiveLessonScreenState
                               minWidth: 28,
                               minHeight: 28,
                             ),
-                            tooltip: isRu ? 'Закрыть' : 'Yopiş',
+                            tooltip: s.close,
                           ),
                         ],
                       ),
@@ -585,6 +592,42 @@ class _InteractiveLessonScreenState
                           ),
                           const SizedBox(height: 6),
                         ],
+                        if (s.isEn) ...[
+                          Container(
+                            key: const Key('lesson_body_language_notice'),
+                            width: double.infinity,
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 12,
+                              vertical: 8,
+                            ),
+                            decoration: BoxDecoration(
+                              color: c.subtle,
+                              borderRadius: BorderRadius.circular(12),
+                              border: Border.all(color: c.hairline),
+                            ),
+                            child: Row(
+                              children: [
+                                Icon(
+                                  Icons.language_rounded,
+                                  size: 15,
+                                  color: c.brand,
+                                ),
+                                const SizedBox(width: 8),
+                                Expanded(
+                                  child: Text(
+                                    s.lessonBodyLanguageNotice,
+                                    style: AppTypography.ui(
+                                      fontSize: 12,
+                                      fontWeight: FontWeight.w600,
+                                      color: c.slatefine,
+                                    ),
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                          const SizedBox(height: 10),
+                        ],
                         if (isRu && lesson.translationSource == 'ai') ...[
                           Container(
                             key: const Key('ai_translation_badge'),
@@ -609,7 +652,7 @@ class _InteractiveLessonScreenState
                                 ),
                                 const SizedBox(width: 5),
                                 Text(
-                                  'AI-перевод',
+                                  s.aiTranslationBadge,
                                   style: AppTypography.ui(
                                     fontSize: 11.5,
                                     fontWeight: FontWeight.w700,
@@ -638,10 +681,12 @@ class _InteractiveLessonScreenState
                                 TurkishDomainPill(
                                   domain: lesson.skillDomain!,
                                   isRu: isRu,
+                                  localeCode: lang,
                                 ),
                               TurkishEditorialBadgeWidget(
                                 editorial: lesson.turkishEditorial,
                                 isRu: isRu,
+                                localeCode: lang,
                               ),
                             ],
                           ),
@@ -849,7 +894,8 @@ class _InteractiveLessonScreenState
                               'turkish_carousel_${lesson.id}_${currentStep.id}',
                             ),
                             slides: currentStep.turkishCarousel!,
-                            isRu: lang == 'ru',
+                            isRu: isRu,
+                            localeCode: lang,
                           ),
                           const SizedBox(height: 16),
                         ],
@@ -859,7 +905,8 @@ class _InteractiveLessonScreenState
                               'turkish_grammar_${lesson.id}_${currentStep.id}',
                             ),
                             lab: currentStep.turkishGrammarLab!,
-                            isRu: lang == 'ru',
+                            isRu: isRu,
+                            localeCode: lang,
                             isCompleted: lessonState
                                 .completedComputerActivityStepIds
                                 .contains(currentStep.id),
@@ -875,7 +922,8 @@ class _InteractiveLessonScreenState
                               'turkish_speaking_${lesson.id}_${currentStep.id}',
                             ),
                             activity: currentStep.turkishSpeaking!,
-                            isRu: lang == 'ru',
+                            isRu: isRu,
+                            localeCode: lang,
                           ),
                           const SizedBox(height: 16),
                         ],
@@ -885,7 +933,8 @@ class _InteractiveLessonScreenState
                               'turkish_vocab_${lesson.id}_${currentStep.id}',
                             ),
                             bank: currentStep.turkishVocabBank!,
-                            isRu: lang == 'ru',
+                            isRu: isRu,
+                            localeCode: lang,
                           ),
                           const SizedBox(height: 16),
                         ],
@@ -954,7 +1003,7 @@ class _InteractiveLessonScreenState
                           _buildTurkishFinalSummaryCard(
                             lesson,
                             lessonState,
-                            isRu,
+                            s,
                           ),
                           const SizedBox(height: 16),
                         ],
@@ -964,7 +1013,7 @@ class _InteractiveLessonScreenState
                           _buildPhysicsErrorAnalysisCard(
                             lesson,
                             lessonState,
-                            lang,
+                            s,
                             c,
                           ),
                           const SizedBox(height: 16),
@@ -1166,7 +1215,6 @@ class _InteractiveLessonScreenState
     final isOldQuestionLocked =
         stepNeedsVariant || (reveal && !question.isSelfAssessed);
     final correctText = result?.correctOption ?? '';
-    final isRu = lang == 'ru';
     final activeStep = lessonState.lesson != null &&
             lessonState.currentStepIndex >= 0 &&
             lessonState.currentStepIndex < lessonState.lesson!.steps.length
@@ -1192,12 +1240,16 @@ class _InteractiveLessonScreenState
               ),
               if (isPhysicsReinforcementStep)
                 AppBadge(
-                  text: isRu ? 'Закрепление' : 'Mustahkamlaş maşqi',
+                  text: s.pick(
+                    uz: 'Mustahkamlaş maşqi',
+                    ru: 'Закрепление',
+                    en: 'Reinforcement',
+                  ),
                   variant: AppBadgeVariant.emerald,
                 ),
-              if (_richModeLabel(question.mode, isRu) != null)
+              if (_richModeLabel(question.mode, s) != null)
                 AppBadge(
-                  text: _richModeLabel(question.mode, isRu)!,
+                  text: _richModeLabel(question.mode, s)!,
                   variant: AppBadgeVariant.slate,
                 ),
               if (question.cefrLevel != null &&
@@ -1209,20 +1261,24 @@ class _InteractiveLessonScreenState
               if (question.skillDomain != null &&
                   question.skillDomain!.startsWith('phys_m'))
                 AppBadge(
-                  text: _physicsDomainLabel(question.skillDomain!, isRu),
+                  text: _physicsDomainLabel(question.skillDomain!, s),
                   variant: AppBadgeVariant.slate,
                 ),
               if (question.physicsTier != null &&
                   question.physicsTier!.trim().isNotEmpty)
                 AppBadge(
-                  text: _physicsTierLabel(question.physicsTier!, isRu),
+                  text: _physicsTierLabel(question.physicsTier!, s),
                   variant: question.physicsTier == 'aplus_challenge'
                       ? AppBadgeVariant.amber
                       : AppBadgeVariant.teal,
                 ),
               if (question.isSelfAssessed)
                 AppBadge(
-                  text: isRu ? 'Самооценка' : 'Öz-özini baholaş',
+                  text: s.pick(
+                    uz: 'Öz-özini baholaş',
+                    ru: 'Самооценка',
+                    en: 'Self-assessment',
+                  ),
                   variant: AppBadgeVariant.amber,
                 ),
             ],
@@ -1378,12 +1434,16 @@ class _InteractiveLessonScreenState
               ),
               decoration: InputDecoration(
                 hintText: question.mode == QuestionMode.fillBlank
-                    ? (isRu
-                          ? 'Введите пропущенное слово...'
-                          : 'Böş joyga mos sözni yozing...')
-                    : (isRu
-                          ? 'Напишите ответ на английском...'
-                          : 'Javobingizni ingliz tilida yozing...'),
+                    ? s.pick(
+                        uz: 'Böş joyga mos sözni yozing...',
+                        ru: 'Введите пропущенное слово...',
+                        en: 'Type the missing word...',
+                      )
+                    : s.pick(
+                        uz: 'Javobingizni ingliz tilida yozing...',
+                        ru: 'Напишите ответ на английском...',
+                        en: 'Type your answer in English...',
+                      ),
                 hintStyle: AppTypography.ui(fontSize: 13.5, color: c.slatefine),
                 filled: true,
                 fillColor: c.subtle,
@@ -1425,7 +1485,11 @@ class _InteractiveLessonScreenState
                       crossAxisAlignment: WrapCrossAlignment.center,
                       children: [
                         Text(
-                          isRu ? 'Ваш ответ:' : 'Sizning javobingiz:',
+                          s.pick(
+                            uz: 'Sizning javobingiz:',
+                            ru: 'Ваш ответ:',
+                            en: 'Your answer:',
+                          ),
                           style: AppTypography.ui(
                             fontSize: 12.5,
                             fontWeight: FontWeight.w700,
@@ -1451,7 +1515,7 @@ class _InteractiveLessonScreenState
                             ),
                           ),
                           child: Text(
-                            '${isRu ? '$liveWords слов' : '$liveWords söz'}${minW > 0 ? (isRu ? ' · мин. $minW' : ' · kamida $minW söz') : ''}',
+                            '${s.pick(uz: '$liveWords söz', ru: '$liveWords слов', en: '$liveWords words')}${minW > 0 ? s.pick(uz: ' · kamida $minW söz', ru: ' · мин. $minW', en: ' · min. $minW') : ''}',
                             style: AppTypography.mono(
                               fontSize: 11.5,
                               fontWeight: FontWeight.w700,
@@ -1478,19 +1542,27 @@ class _InteractiveLessonScreenState
                       decoration: InputDecoration(
                         hintText: question.mode == QuestionMode.speakingPrompt
                             ? (isTr
-                                  ? (isRu
-                                        ? 'Запишите ваш устный ответ по-турецки…'
-                                        : 'Oğzaki javobingiz matnini turk tilida yozing…')
-                                  : (isRu
-                                        ? 'Запишите краткие тезисы устного ответа на английском...'
-                                        : 'Oğzaki javobingiz matnini ingliz tilida yozing...'))
+                                  ? s.pick(
+                                      uz: 'Oğzaki javobingiz matnini turk tilida yozing…',
+                                      ru: 'Запишите ваш устный ответ по-турецки…',
+                                      en: 'Write your spoken response in Turkish…',
+                                    )
+                                  : s.pick(
+                                      uz: 'Oğzaki javobingiz matnini ingliz tilida yozing...',
+                                      ru: 'Запишите краткие тезисы устного ответа на английском...',
+                                      en: 'Write key notes for your spoken response in English...',
+                                    ))
                             : (isTr
-                                  ? (isRu
-                                        ? 'Напишите ваш текст по-турецки…'
-                                        : 'Matningizni turk tilida yozing…')
-                                  : (isRu
-                                        ? 'Напишите ваш короткий текст на английском...'
-                                        : 'Qisqa matningizni ingliz tilida yozing...')),
+                                  ? s.pick(
+                                      uz: 'Matningizni turk tilida yozing…',
+                                      ru: 'Напишите ваш текст по-турецки…',
+                                      en: 'Write your text in Turkish…',
+                                    )
+                                  : s.pick(
+                                      uz: 'Qisqa matningizni ingliz tilida yozing...',
+                                      ru: 'Напишите ваш короткий текст на английском...',
+                                      en: 'Write your short response in English...',
+                                    )),
                         hintStyle: AppTypography.ui(
                           fontSize: 13,
                           color: c.slatefine,
@@ -1553,7 +1625,11 @@ class _InteractiveLessonScreenState
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        isRu ? 'Пример ответа:' : 'Namuna javob:',
+                        s.pick(
+                          uz: 'Namuna javob:',
+                          ru: 'Пример ответа:',
+                          en: 'Sample answer:',
+                        ),
                         style: AppTypography.ui(
                           fontSize: 12,
                           fontWeight: FontWeight.w800,
@@ -1575,7 +1651,11 @@ class _InteractiveLessonScreenState
               ],
               if (question.rubricCriteria.isNotEmpty) ...[
                 Text(
-                  isRu ? 'Чек-лист самопроверки:' : 'Özini tekşiriş mezoni:',
+                  s.pick(
+                    uz: 'Özini tekşiriş mezoni:',
+                    ru: 'Чек-лист самопроверки:',
+                    en: 'Self-check rubric:',
+                  ),
                   style: AppTypography.ui(
                     fontSize: 12.5,
                     fontWeight: FontWeight.w800,
@@ -1611,7 +1691,7 @@ class _InteractiveLessonScreenState
               question,
               lessonState,
               notifier,
-              isRu,
+              s,
               c,
             ),
           ] else if (question.mode == QuestionMode.sentenceOrder) ...[
@@ -1620,7 +1700,7 @@ class _InteractiveLessonScreenState
               question,
               lessonState,
               notifier,
-              isRu,
+              s,
               c,
             ),
           ] else
@@ -1628,7 +1708,7 @@ class _InteractiveLessonScreenState
               final opt = question.options[idx];
               final displayOpt = question.localizedOption(
                 idx,
-                isRu ? 'ru' : 'uz',
+                s.contentLanguageCode,
               );
               final isSelected = selectedIdx == idx;
               final isCorrectOption =
@@ -1797,22 +1877,50 @@ class _InteractiveLessonScreenState
     );
   }
 
-  String? _richModeLabel(QuestionMode mode, bool isRu) {
+  String? _richModeLabel(QuestionMode mode, AppStrings s) {
     switch (mode) {
       case QuestionMode.fillBlank:
-        return isRu ? 'Заполните пропуск' : 'Böş joyni töldiring';
+        return s.pick(
+          uz: 'Böş joyni töldiring',
+          ru: 'Заполните пропуск',
+          en: 'Fill in the blank',
+        );
       case QuestionMode.wordMatch:
-        return isRu ? 'Сопоставьте слова' : 'Sözlarni moslang';
+        return s.pick(
+          uz: 'Sözlarni moslang',
+          ru: 'Сопоставьте слова',
+          en: 'Match the words',
+        );
       case QuestionMode.sentenceOrder:
-        return isRu ? 'Составьте предложение' : 'Sözlarni tartiblang';
+        return s.pick(
+          uz: 'Sözlarni tartiblang',
+          ru: 'Составьте предложение',
+          en: 'Build the sentence',
+        );
       case QuestionMode.errorCorrection:
-        return isRu ? 'Исправьте ошибку' : 'Xatoni tuzating';
+        return s.pick(
+          uz: 'Xatoni tuzating',
+          ru: 'Исправьте ошибку',
+          en: 'Fix the error',
+        );
       case QuestionMode.conversationCompletion:
-        return isRu ? 'Дополните диалог' : 'Suhbatni töldiring';
+        return s.pick(
+          uz: 'Suhbatni töldiring',
+          ru: 'Дополните диалог',
+          en: 'Complete the dialogue',
+        );
       case QuestionMode.speakingPrompt:
-        return isRu ? 'Устная речь' : 'Oğzaki nutq';
+        return s.pick(
+          uz: 'Oğzaki nutq',
+          ru: 'Устная речь',
+          en: 'Speaking',
+        );
       case QuestionMode.writingPrompt:
-        return isRu ? 'Письмо' : 'Yozma iş';
+        return s.pick(
+          uz: 'Yozma iş',
+          ru: 'Письмо',
+          en: 'Writing',
+        );
       case QuestionMode.multipleChoice:
       case QuestionMode.textInput:
         return null;
@@ -1824,7 +1932,7 @@ class _InteractiveLessonScreenState
     Question question,
     LessonSessionState lessonState,
     LessonSessionNotifier notifier,
-    bool isRu,
+    AppStrings s,
     AppSemanticColors c,
   ) {
     final sortedRights = question.matchPairs.map((p) => p.right).toList()
@@ -1837,9 +1945,11 @@ class _InteractiveLessonScreenState
           children: [
             Expanded(
               child: Text(
-                isRu
-                    ? 'Выберите пару слева и справа:'
-                    : 'Çapdan sözni tanlang va öngdagi mosini bosing:',
+                s.pick(
+                  uz: 'Çapdan sözni tanlang va öngdagi mosini bosing:',
+                  ru: 'Выберите пару слева и справа:',
+                  en: 'Select an item on the left, then tap its match on the right:',
+                ),
                 style: AppTypography.ui(
                   fontSize: 12,
                   fontWeight: FontWeight.w600,
@@ -1853,7 +1963,9 @@ class _InteractiveLessonScreenState
                 onPressed: lessonState.isSubmittingAnswer
                     ? null
                     : notifier.clearMatchPairs,
-                child: Text(isRu ? 'Сбросить' : 'Tozalaş'),
+                child: Text(
+                  s.pick(uz: 'Tozalaş', ru: 'Сбросить', en: 'Clear'),
+                ),
               ),
             ],
           ],
@@ -1979,7 +2091,7 @@ class _InteractiveLessonScreenState
     Question question,
     LessonSessionState lessonState,
     LessonSessionNotifier notifier,
-    bool isRu,
+    AppStrings s,
     AppSemanticColors c,
   ) {
     final sortedBank = List<String>.from(question.orderedTokens)..sort();
@@ -2009,7 +2121,11 @@ class _InteractiveLessonScreenState
           children: [
             Expanded(
               child: Text(
-                isRu ? 'Соберите предложение:' : 'Gapni tartib bilan tuzing:',
+                s.pick(
+                  uz: 'Gapni tartib bilan tuzing:',
+                  ru: 'Соберите предложение:',
+                  en: 'Arrange the words in order:',
+                ),
                 style: AppTypography.ui(
                   fontSize: 12,
                   fontWeight: FontWeight.w600,
@@ -2023,7 +2139,9 @@ class _InteractiveLessonScreenState
                 onPressed: lessonState.isSubmittingAnswer
                     ? null
                     : notifier.resetOrderTokens,
-                child: Text(isRu ? 'Сбросить' : 'Tozalaş'),
+                child: Text(
+                  s.pick(uz: 'Tozalaş', ru: 'Сбросить', en: 'Clear'),
+                ),
               ),
             ],
           ],
@@ -2040,9 +2158,11 @@ class _InteractiveLessonScreenState
           ),
           child: lessonState.selectedOrderTokens.isEmpty
               ? Text(
-                  isRu
-                      ? 'Нажимайте на слова ниже по порядку'
-                      : 'Quyidagi sözlarni ketma-ket bosing',
+                  s.pick(
+                    uz: 'Quyidagi sözlarni ketma-ket bosing',
+                    ru: 'Нажимайте на слова ниже по порядку',
+                    en: 'Tap the words below in order',
+                  ),
                   style: AppTypography.ui(fontSize: 12.5, color: c.slatefine),
                 )
               : LayoutBuilder(
@@ -2294,7 +2414,6 @@ class _InteractiveLessonScreenState
         lessonState.variantStatus == VariantRequestStatus.exhausted;
     final variantError =
         lessonState.variantStatus == VariantRequestStatus.error;
-    final isRu = lang == 'ru';
     final isTextOrRich = !question.usesOptionSelection;
     final correctText = result.correctOption.isNotEmpty
         ? result.correctOption
@@ -2343,9 +2462,7 @@ class _InteractiveLessonScreenState
           children: [
             Text(
               isTextOrRich
-                  ? (isRu
-                        ? 'Ваш ответ: ${result.selectedOption}'
-                        : 'Sizning javobingiz: ${result.selectedOption}')
+                  ? s.yourAnswerLine(result.selectedOption)
                   : s.youSelected(result.selectedOption),
               style: AppTypography.ui(
                 fontSize: 12.5,
@@ -2436,7 +2553,11 @@ class _InteractiveLessonScreenState
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      isRu ? 'Повторная ошибка' : 'Takroriy xato aniqlandi',
+                      s.pick(
+                        uz: 'Takroriy xato aniqlandi',
+                        ru: 'Повторная ошибка',
+                        en: 'Repeated mistake detected',
+                      ),
                       style: AppTypography.ui(
                         fontSize: 12.5,
                         fontWeight: FontWeight.w800,
@@ -2445,9 +2566,11 @@ class _InteractiveLessonScreenState
                     ),
                     const SizedBox(height: 4),
                     Text(
-                      isRu
-                          ? 'Несколько ошибок подряд. Выполните дополнительное упражнение для закрепления.'
-                          : 'Ketma-ket xato qilindi. Mavzuni mustahkamlaş uçun qöşimça maşqni bajaring.',
+                      s.pick(
+                        uz: 'Ketma-ket xato qilindi. Mavzuni mustahkamlaş uçun qöşimça maşqni bajaring.',
+                        ru: 'Несколько ошибок подряд. Выполните дополнительное упражнение для закрепления.',
+                        en: 'Several mistakes in a row. Complete an extra practice exercise to reinforce this topic.',
+                      ),
                       style: AppTypography.ui(
                         fontSize: 12,
                         height: 1.35,
@@ -2460,9 +2583,11 @@ class _InteractiveLessonScreenState
                       runSpacing: 6,
                       children: [
                         AppButton(
-                          text: isRu
-                              ? 'Дополнительное упражнение'
-                              : 'Qöşimça maşq',
+                          text: s.pick(
+                            uz: 'Qöşimça maşq',
+                            ru: 'Дополнительное упражнение',
+                            en: 'Extra practice',
+                          ),
                           size: AppButtonSize.small,
                           variant: AppButtonVariant.primary,
                           onPressed: () => _openReinforcementModal(
@@ -2471,9 +2596,11 @@ class _InteractiveLessonScreenState
                           ),
                         ),
                         AppButton(
-                          text: isRu
-                              ? 'Посмотреть пример'
-                              : 'Namuna misolni köriş',
+                          text: s.pick(
+                            uz: 'Namuna misolni köriş',
+                            ru: 'Посмотреть пример',
+                            en: 'Review worked example',
+                          ),
                           size: AppButtonSize.small,
                           variant: AppButtonVariant.outline,
                           onPressed: () => ref
@@ -2658,9 +2785,11 @@ class _InteractiveLessonScreenState
       } else if (currentQuestion?.isSelfAssessed == true) {
         // Leave self-assessed sample response & rubric checklist visible without blocking bottom actions.
         _showInlineSuccess(
-          lang == 'ru'
-              ? 'Сравните ответ с образцом и отметьте критерии.'
-              : 'Javobingizni namuna bilan soliştirib, mezonlarni belgilang.',
+          s.pick(
+            uz: 'Javobingizni namuna bilan soliştirib, mezonlarni belgilang.',
+            ru: 'Сравните ответ с образцом и отметьте критерии.',
+            en: 'Compare your answer with the sample and check the rubric.',
+          ),
         );
       } else {
         _showInlineSuccess(s.correctAnswerToast);
@@ -2673,7 +2802,7 @@ class _InteractiveLessonScreenState
     _clearInlineSuccess();
     ScaffoldMessenger.of(context).clearSnackBars();
     final s = _resolveStrings(context);
-    final lang = s.isRu ? 'ru' : 'uz';
+    final lang = s.languageCode;
     final notifier = ref.read(lessonSessionNotifierProvider.notifier);
     final session = notifier.sessionGeneration;
     await notifier.nextStep(uiLocale: lang);
@@ -2709,8 +2838,16 @@ class _InteractiveLessonScreenState
           title: Text(s.lessonCompletedToast),
           content: Text(
             nextId == null
-                ? 'Kursning oxirgi darsi yakunlandi.'
-                : 'Dars saqlandi. Keyingi darsga öting yoki modul yöliga qayting.',
+                ? s.pick(
+                    uz: 'Kursning oxirgi darsi yakunlandi.',
+                    ru: 'Последний урок курса завершён.',
+                    en: 'You have completed the final lesson of this course.',
+                  )
+                : s.pick(
+                    uz: 'Dars saqlandi. Keyingi darsga öting yoki modul yöliga qayting.',
+                    ru: 'Урок сохранён. Перейдите к следующему уроку или вернитесь к пути обучения.',
+                    en: 'Lesson saved. Continue to the next lesson or return to your learning path.',
+                  ),
           ),
           actions: [
             TextButton(
@@ -2727,10 +2864,16 @@ class _InteractiveLessonScreenState
                   Navigator.of(dialogContext).pop();
                   await ref
                       .read(lessonSessionNotifierProvider.notifier)
-                      .startLesson(nextId, uiLocale: s.isRu ? 'ru' : 'uz');
+                      .startLesson(nextId, uiLocale: s.languageCode);
                 },
                 icon: const Icon(Icons.skip_next_rounded),
-                label: const Text('Keyingi dars'),
+                label: Text(
+                  s.pick(
+                    uz: 'Keyingi dars',
+                    ru: 'Следующий урок',
+                    en: 'Next lesson',
+                  ),
+                ),
               ),
           ],
         ),
@@ -2760,7 +2903,7 @@ class _InteractiveLessonScreenState
   Widget _buildTurkishFinalSummaryCard(
     Lesson lesson,
     LessonSessionState lessonState,
-    bool isRu,
+    AppStrings s,
   ) {
     final notifier = ref.read(lessonSessionNotifierProvider.notifier);
     final passedIds = notifier.passedQuestionIds;
@@ -2841,7 +2984,11 @@ class _InteractiveLessonScreenState
           speaking: speakingScore,
         ),
       );
-      return TurkishTysResultCardWidget(result: result, isRu: isRu);
+      return TurkishTysResultCardWidget(
+        result: result,
+        isRu: s.isRu,
+        localeCode: s.languageCode,
+      );
     }
 
     if (!lesson.id.endsWith('_99')) {
@@ -2871,150 +3018,231 @@ class _InteractiveLessonScreenState
             total: entry.value.total,
           ),
       ],
-      isRu: isRu,
+      isRu: s.isRu,
+      localeCode: s.languageCode,
     );
   }
 
-  String _physicsTierLabel(String tier, bool isRu) {
+  String _physicsTierLabel(String tier, AppStrings s) {
     switch (tier) {
       case 'beginner':
-        return isRu ? 'Beginner · Базовый' : 'Beginner · Boşlanğiç';
+        return s.pick(
+          uz: 'Beginner · Boşlanğiç',
+          ru: 'Beginner · Базовый',
+          en: 'Beginner',
+        );
       case 'intermediate':
-        return isRu ? 'Intermediate · Средний' : 'Intermediate · Örta';
+        return s.pick(
+          uz: 'Intermediate · Örta',
+          ru: 'Intermediate · Средний',
+          en: 'Intermediate',
+        );
       case 'advanced':
-        return isRu ? 'Advanced · Продвинутый' : 'Advanced · Yuqori';
+        return s.pick(
+          uz: 'Advanced · Yuqori',
+          ru: 'Advanced · Продвинутый',
+          en: 'Advanced',
+        );
       case 'national_certificate':
-        return isRu ? 'Национальный сертификат' : 'Milliy sertifikat';
+        return s.pick(
+          uz: 'Milliy sertifikat',
+          ru: 'Национальный сертификат',
+          en: 'National Certificate',
+        );
       case 'aplus_challenge':
         return 'A+ Challenge';
       default:
-        return isRu ? 'Национальный сертификат' : 'Milliy sertifikat';
+        return s.pick(
+          uz: 'Milliy sertifikat',
+          ru: 'Национальный сертификат',
+          en: 'National Certificate',
+        );
     }
   }
 
-  String _physicsDomainLabel(String domainId, bool isRu, {bool short = false}) {
+  String _physicsDomainLabel(String domainId, AppStrings s, {bool short = false}) {
     switch (domainId) {
       case 'phys_m01':
         return short
-            ? (isRu ? 'Основы физики' : 'Fizika asoslari')
-            : (isRu ? 'Модуль 1 · Основы физики' : '1-modul · Fizika asoslari');
+            ? s.pick(
+                uz: 'Fizika asoslari',
+                ru: 'Основы физики',
+                en: 'Physics fundamentals',
+              )
+            : s.pick(
+                uz: '1-modul · Fizika asoslari',
+                ru: 'Модуль 1 · Основы физики',
+                en: 'Module 1 · Physics fundamentals',
+              );
       case 'phys_m02':
         return short
-            ? (isRu ? 'Механика' : 'Mexanika')
-            : (isRu ? 'Модуль 2 · Механика' : '2-modul · Mexanika');
+            ? s.pick(uz: 'Mexanika', ru: 'Механика', en: 'Mechanics')
+            : s.pick(
+                uz: '2-modul · Mexanika',
+                ru: 'Модуль 2 · Механика',
+                en: 'Module 2 · Mechanics',
+              );
       case 'phys_m03':
         return short
-            ? (isRu ? 'МКТ и Термодинамика' : 'MKN va Termodinamika')
-            : (isRu
-                  ? 'Модуль 3 · Молекулярная физика и термодинамика'
-                  : '3-modul · Molekulyar fizika va termodinamika');
+            ? s.pick(
+                uz: 'MKN va Termodinamika',
+                ru: 'МКТ и Термодинамика',
+                en: 'Molecular physics & thermodynamics',
+              )
+            : s.pick(
+                uz: '3-modul · Molekulyar fizika va termodinamika',
+                ru: 'Модуль 3 · Молекулярная физика и термодинамика',
+                en: 'Module 3 · Molecular physics & thermodynamics',
+              );
       case 'phys_m04':
         return short
-            ? (isRu ? 'Электродинамика' : 'Elektrodinamika')
-            : (isRu
-                  ? 'Модуль 4 · Электричество и магнетизм'
-                  : '4-modul · Elektr va magnitizm');
+            ? s.pick(
+                uz: 'Elektrodinamika',
+                ru: 'Электродинамика',
+                en: 'Electrodynamics',
+              )
+            : s.pick(
+                uz: '4-modul · Elektr va magnitizm',
+                ru: 'Модуль 4 · Электричество и магнетизм',
+                en: 'Module 4 · Electricity & magnetism',
+              );
       case 'phys_m05':
         return short
-            ? (isRu ? 'Колебания и волны' : 'Tebraniş va tölqinlar')
-            : (isRu
-                  ? 'Модуль 5 · Колебания и волны'
-                  : '5-modul · Tebranişlar va tölqinlar');
+            ? s.pick(
+                uz: 'Tebraniş va tölqinlar',
+                ru: 'Колебания и волны',
+                en: 'Oscillations & waves',
+              )
+            : s.pick(
+                uz: '5-modul · Tebranişlar va tölqinlar',
+                ru: 'Модуль 5 · Колебания и волны',
+                en: 'Module 5 · Oscillations & waves',
+              );
       case 'phys_m06':
         return short
-            ? (isRu ? 'Оптика' : 'Optika')
-            : (isRu ? 'Модуль 6 · Оптика' : '6-modul · Optika');
+            ? s.pick(uz: 'Optika', ru: 'Оптика', en: 'Optics')
+            : s.pick(
+                uz: '6-modul · Optika',
+                ru: 'Модуль 6 · Оптика',
+                en: 'Module 6 · Optics',
+              );
       case 'phys_m07':
         return short
-            ? (isRu ? 'Теория относительности' : 'Nisbiylik nazariyasi')
-            : (isRu
-                  ? 'Модуль 7 · Теория относительности'
-                  : '7-modul · Nisbiylik nazariyasi');
+            ? s.pick(
+                uz: 'Nisbiylik nazariyasi',
+                ru: 'Теория относительности',
+                en: 'Relativity',
+              )
+            : s.pick(
+                uz: '7-modul · Nisbiylik nazariyasi',
+                ru: 'Модуль 7 · Теория относительности',
+                en: 'Module 7 · Theory of relativity',
+              );
       case 'phys_m08':
         return short
-            ? (isRu ? 'Квант и ядро' : 'Kvant va yadro')
-            : (isRu
-                  ? 'Модуль 8 · Квантовая и ядерная физика'
-                  : '8-modul · Kvant va yadro fizikasi');
+            ? s.pick(
+                uz: 'Kvant va yadro',
+                ru: 'Квант и ядро',
+                en: 'Quantum & nuclear',
+              )
+            : s.pick(
+                uz: '8-modul · Kvant va yadro fizikasi',
+                ru: 'Модуль 8 · Квантовая и ядерная физика',
+                en: 'Module 8 · Quantum & nuclear physics',
+              );
       default:
         return domainId;
     }
   }
 
-  (String, String) _estimatePhysicsCertificateGrade(int scorePct, bool isRu) {
+  (String, String) _estimatePhysicsCertificateGrade(int scorePct, AppStrings s) {
     final clamped = scorePct.clamp(0, 100);
     if (clamped >= 90) {
       final approx = (70 + ((clamped - 90) / 10) * 15).round();
       return (
         'A+',
-        isRu
-            ? 'Уровень A+ (~$approx баллов · Максимальная льгота, шкала 70+)'
-            : 'A+ daraja (~$approx ball · Maksimal imtiyoz, 70+ shkala)',
+        s.pick(
+          uz: 'A+ daraja (~$approx ball · Maksimal imtiyoz, 70+ shkala)',
+          ru: 'Уровень A+ (~$approx баллов · Максимальная льгота, шкала 70+)',
+          en: 'Grade A+ (~$approx pts · Top tier, 70+ scale)',
+        ),
       );
     }
     if (clamped >= 82) {
       final approx = (65 + ((clamped - 82) / 8) * 4.5).round();
       return (
         'A',
-        isRu
-            ? 'Уровень A (~$approx баллов · Максимальная льгота, 65–69,9)'
-            : 'A daraja (~$approx ball · Maksimal imtiyoz, 65–69,9 shkala)',
+        s.pick(
+          uz: 'A daraja (~$approx ball · Maksimal imtiyoz, 65–69,9 shkala)',
+          ru: 'Уровень A (~$approx баллов · Максимальная льгота, 65–69,9)',
+          en: 'Grade A (~$approx pts · Top tier, 65–69.9 scale)',
+        ),
       );
     }
     if (clamped >= 74) {
       final approx = (60 + ((clamped - 74) / 8) * 4.5).round();
       return (
         'B+',
-        isRu
-            ? 'Уровень B+ (~$approx баллов · Пропорциональный балл, 60–64,9)'
-            : 'B+ daraja (~$approx ball · Proporsional ball, 60–64,9 shkala)',
+        s.pick(
+          uz: 'B+ daraja (~$approx ball · Proporsional ball, 60–64,9 shkala)',
+          ru: 'Уровень B+ (~$approx баллов · Пропорциональный балл, 60–64,9)',
+          en: 'Grade B+ (~$approx pts · Proportional credit, 60–64.9 scale)',
+        ),
       );
     }
     if (clamped >= 65) {
       final approx = (55 + ((clamped - 65) / 9) * 4.5).round();
       return (
         'B',
-        isRu
-            ? 'Уровень B (~$approx баллов · Пропорциональный балл, 55–59,9)'
-            : 'B daraja (~$approx ball · Proporsional ball, 55–59,9 shkala)',
+        s.pick(
+          uz: 'B daraja (~$approx ball · Proporsional ball, 55–59,9 shkala)',
+          ru: 'Уровень B (~$approx баллов · Пропорциональный балл, 55–59,9)',
+          en: 'Grade B (~$approx pts · Proportional credit, 55–59.9 scale)',
+        ),
       );
     }
     if (clamped >= 55) {
       final approx = (50 + ((clamped - 55) / 10) * 4.5).round();
       return (
         'C+',
-        isRu
-            ? 'Уровень C+ (~$approx баллов · Пропорциональный балл, 50–54,9)'
-            : 'C+ daraja (~$approx ball · Proporsional ball, 50–54,9 shkala)',
+        s.pick(
+          uz: 'C+ daraja (~$approx ball · Proporsional ball, 50–54,9 shkala)',
+          ru: 'Уровень C+ (~$approx баллов · Пропорциональный балл, 50–54,9)',
+          en: 'Grade C+ (~$approx pts · Proportional credit, 50–54.9 scale)',
+        ),
       );
     }
     if (clamped >= 46) {
       final approx = (46 + ((clamped - 46) / 9) * 3.5).round();
       return (
         'C',
-        isRu
-            ? 'Уровень C (~$approx баллов · Базовый сертификат, 46–49,9)'
-            : 'C daraja (~$approx ball · Sertifikat chegarasi, 46–49,9 shkala)',
+        s.pick(
+          uz: 'C daraja (~$approx ball · Sertifikat chegarasi, 46–49,9 shkala)',
+          ru: 'Уровень C (~$approx баллов · Базовый сертификат, 46–49,9)',
+          en: 'Grade C (~$approx pts · Base certificate, 46–49.9 scale)',
+        ),
       );
     }
     final approx = ((clamped / 46) * 45).round();
     return (
       '<46',
-      isRu
-          ? 'Ниже порога сертификата (~$approx баллов < 46)'
-          : 'Sertifikat chegarasidan past (~$approx ball < 46 ball)',
+      s.pick(
+        uz: 'Sertifikat chegarasidan past (~$approx ball < 46 ball)',
+        ru: 'Ниже порога сертификата (~$approx баллов < 46)',
+        en: 'Below certificate threshold (~$approx pts < 46)',
+      ),
     );
   }
 
   Widget _buildPhysicsErrorAnalysisCard(
     Lesson lesson,
     LessonSessionState lessonState,
-    String lang,
+    AppStrings s,
     AppSemanticColors c,
   ) {
     final notifier = ref.read(lessonSessionNotifierProvider.notifier);
     final passedIds = notifier.passedQuestionIds;
-    final isRu = lang == 'ru';
+    final lang = s.languageCode;
     final quizSteps = <(int, LessonStep, Question)>[];
     final uncompletedLabs = <(int, LessonStep)>[];
     for (final (idx, step) in lesson.steps.indexed) {
@@ -3035,7 +3263,7 @@ class _InteractiveLessonScreenState
     final ready = passedCount >= requiredQuiz && uncompletedLabs.isEmpty;
     final (gradeBand, gradeLabel) = _estimatePhysicsCertificateGrade(
       scorePct,
-      isRu,
+      s,
     );
 
     final domainOrder = <String>[];
@@ -3080,17 +3308,27 @@ class _InteractiveLessonScreenState
             crossAxisAlignment: WrapCrossAlignment.center,
             children: [
               AppBadge(
-                text: isRu
-                    ? 'Диагностика и разбор ошибок'
-                    : 'Milliy sertifikat · Xatolar tahlili',
+                text: s.pick(
+                  uz: 'Milliy sertifikat · Xatolar tahlili',
+                  ru: 'Диагностика и разбор ошибок',
+                  en: 'National Certificate · Error analysis',
+                ),
                 variant: AppBadgeVariant.blue,
               ),
               AppBadge(
                 text: scorePct >= 90 && uncompletedLabs.isEmpty
-                    ? 'A+ Daraja'
+                    ? s.pick(uz: 'A+ Daraja', ru: 'A+ Daraja', en: 'A+ Tier')
                     : ready
-                    ? (isRu ? 'Порог 80% пройден' : '80% mezon bajarildi')
-                    : (isRu ? 'Нужно доработать (<80%)' : 'Qayta işlaş zarur (<80%)'),
+                    ? s.pick(
+                        uz: '80% mezon bajarildi',
+                        ru: 'Порог 80% пройден',
+                        en: '80% threshold met',
+                      )
+                    : s.pick(
+                        uz: 'Qayta işlaş zarur (<80%)',
+                        ru: 'Нужно доработать (<80%)',
+                        en: 'Review needed (<80%)',
+                      ),
                 variant: scorePct >= 90 && uncompletedLabs.isEmpty
                     ? AppBadgeVariant.teal
                     : ready
@@ -3101,9 +3339,11 @@ class _InteractiveLessonScreenState
           ),
           const SizedBox(height: 8),
           Text(
-            isRu
-                ? 'Результат проверки: $passedCount / $totalQuiz ($scorePct%)'
-                : 'Bilim tekşiruvi natijasi: $passedCount / $totalQuiz ($scorePct%)',
+            s.pick(
+              uz: 'Bilim tekşiruvi natijasi: $passedCount / $totalQuiz ($scorePct%)',
+              ru: 'Результат проверки: $passedCount / $totalQuiz ($scorePct%)',
+              en: 'Assessment result: $passedCount / $totalQuiz ($scorePct%)',
+            ),
             style: AppTypography.ui(
               fontSize: 15,
               fontWeight: FontWeight.w800,
@@ -3127,9 +3367,11 @@ class _InteractiveLessonScreenState
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        isRu
-                            ? 'Оценка уровня Национального сертификата'
-                            : 'Taxminiy Milliy sertifikat darajasi',
+                        s.pick(
+                          uz: 'Taxminiy Milliy sertifikat darajasi',
+                          ru: 'Оценка уровня Национального сертификата',
+                          en: 'Estimated National Certificate tier',
+                        ),
                         style: AppTypography.ui(
                           fontSize: 11,
                           fontWeight: FontWeight.w700,
@@ -3179,12 +3421,16 @@ class _InteractiveLessonScreenState
           const SizedBox(height: 8),
           Text(
             ready
-                ? (isRu
-                      ? 'Все обязательные критерии выполнены.'
-                      : 'Ötiş mezoni (kamida $requiredQuiz/$totalQuiz ta töğri javob) bajarildi.')
-                : (isRu
-                      ? 'Для завершения нужно минимум $requiredQuiz из $totalQuiz верных ответов.'
-                      : 'Yakunlaş uçun kamida $requiredQuiz/$totalQuiz ta (80%) töğri javob hamda virtual laboratoriya xulosasi zarur.'),
+                ? s.pick(
+                    uz: 'Ötiş mezoni (kamida $requiredQuiz/$totalQuiz ta töğri javob) bajarildi.',
+                    ru: 'Все обязательные критерии выполнены.',
+                    en: 'All passing criteria ($requiredQuiz/$totalQuiz correct) have been met.',
+                  )
+                : s.pick(
+                    uz: 'Yakunlaş uçun kamida $requiredQuiz/$totalQuiz ta (80%) töğri javob hamda virtual laboratoriya xulosasi zarur.',
+                    ru: 'Для завершения нужно минимум $requiredQuiz из $totalQuiz верных ответов.',
+                    en: 'At least $requiredQuiz of $totalQuiz (80%) correct answers and the virtual lab takeaway are required to finish.',
+                  ),
             style: AppTypography.ui(
               fontSize: 12.5,
               height: 1.4,
@@ -3206,9 +3452,11 @@ class _InteractiveLessonScreenState
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    isRu
-                        ? 'Диагностика по разделам физики (8 модулей)'
-                        : 'Fizika bölimlari böyiça diagnostika (8 modul)',
+                    s.pick(
+                      uz: 'Fizika bölimlari böyiça diagnostika (8 modul)',
+                      ru: 'Диагностика по разделам физики (8 модулей)',
+                      en: 'Diagnostic by physics domain (8 modules)',
+                    ),
                     style: AppTypography.ui(
                       fontSize: 13,
                       fontWeight: FontWeight.w800,
@@ -3223,7 +3471,7 @@ class _InteractiveLessonScreenState
                         children: [
                           Expanded(
                             child: Text(
-                              '${_physicsDomainLabel(domainId, isRu)}: ${domainPassed[domainId]}/${domainTotals[domainId]} (${((domainPassed[domainId]! / domainTotals[domainId]!) * 100).round()}%)',
+                              '${_physicsDomainLabel(domainId, s)}: ${domainPassed[domainId]}/${domainTotals[domainId]} (${((domainPassed[domainId]! / domainTotals[domainId]!) * 100).round()}%)',
                               style: AppTypography.ui(
                                 fontSize: 12,
                                 fontWeight: FontWeight.w700,
@@ -3237,7 +3485,13 @@ class _InteractiveLessonScreenState
                                 domainFirstMissed[domainId]!,
                                 uiLocale: lang,
                               ),
-                              child: Text(isRu ? 'К вопросу →' : 'Savolga →'),
+                              child: Text(
+                                s.pick(
+                                  uz: 'Savolga →',
+                                  ru: 'К вопросу →',
+                                  en: 'Review →',
+                                ),
+                              ),
                             )
                           else
                             Text(
@@ -3254,14 +3508,16 @@ class _InteractiveLessonScreenState
                   if (weakDomains.isNotEmpty) ...[
                     const SizedBox(height: 4),
                     Text(
-                      (isRu
-                              ? 'Повторить разделы: '
-                              : 'Mustahkamlash tavsiya etiladi: ') +
+                      s.pick(
+                            uz: 'Mustahkamlash tavsiya etiladi: ',
+                            ru: 'Повторить разделы: ',
+                            en: 'Recommended review: ',
+                          ) +
                           weakDomains
                               .map(
                                 (d) => _physicsDomainLabel(
                                   d,
-                                  isRu,
+                                  s,
                                   short: true,
                                 ),
                               )
@@ -3287,9 +3543,11 @@ class _InteractiveLessonScreenState
                   onPressed: () => notifier.jumpToStep(labIdx, uiLocale: lang),
                   icon: const Icon(Icons.science_outlined, size: 16),
                   label: Text(
-                    isRu
-                        ? 'Открыть виртуальную лабораторию (шаг ${labStep.stepNumber})'
-                        : 'Virtual laboratoriyaga qaytish (${labStep.stepNumber}-qadam)',
+                    s.pick(
+                      uz: 'Virtual laboratoriyaga qaytish (${labStep.stepNumber}-qadam)',
+                      ru: 'Открыть виртуальную лабораторию (шаг ${labStep.stepNumber})',
+                      en: 'Open virtual lab (step ${labStep.stepNumber})',
+                    ),
                   ),
                 ),
               ),
@@ -3326,9 +3584,9 @@ class _InteractiveLessonScreenState
                     const SizedBox(width: 8),
                     Expanded(
                       child: Text(
-                        '${qOrder + 1}-savol'
-                        '${entry.$3.skillDomain != null && entry.$3.skillDomain!.startsWith('phys_m') ? ' · ${_physicsDomainLabel(entry.$3.skillDomain!, isRu, short: true)}' : ''}'
-                        ' · ${(entry.$2.title.startsWith('10. Mustahkamlaş') || entry.$2.title.startsWith('10. Mustahkamlash')) ? (isRu ? 'Закрепление' : 'Mustahkamlaş maşqi') : _physicsTierLabel(entry.$3.physicsTier ?? 'national_certificate', isRu)}',
+                        '${s.pick(uz: '${qOrder + 1}-savol', ru: 'Вопрос ${qOrder + 1}', en: 'Question ${qOrder + 1}')}'
+                        '${entry.$3.skillDomain != null && entry.$3.skillDomain!.startsWith('phys_m') ? ' · ${_physicsDomainLabel(entry.$3.skillDomain!, s, short: true)}' : ''}'
+                        ' · ${(entry.$2.title.startsWith('10. Mustahkamlaş') || entry.$2.title.startsWith('10. Mustahkamlash')) ? s.pick(uz: 'Mustahkamlaş maşqi', ru: 'Закрепление', en: 'Reinforcement') : _physicsTierLabel(entry.$3.physicsTier ?? 'national_certificate', s)}',
                         style: AppTypography.ui(
                           fontSize: 12.5,
                           fontWeight: FontWeight.w700,
@@ -3338,7 +3596,7 @@ class _InteractiveLessonScreenState
                     ),
                     if (passedIds.contains(entry.$3.id))
                       Text(
-                        isRu ? 'Верно ✓' : 'Töğri ✓',
+                        s.pick(uz: 'Töğri ✓', ru: 'Верно ✓', en: 'Correct ✓'),
                         style: AppTypography.mono(
                           fontSize: 11.5,
                           fontWeight: FontWeight.w800,
@@ -3350,7 +3608,13 @@ class _InteractiveLessonScreenState
                         key: ValueKey('physics_review_question_${qOrder + 1}'),
                         onPressed: () =>
                             notifier.jumpToStep(entry.$1, uiLocale: lang),
-                        child: Text(isRu ? 'Разобрать →' : 'Qayta işlaş →'),
+                        child: Text(
+                          s.pick(
+                            uz: 'Qayta işlaş →',
+                            ru: 'Разобрать →',
+                            en: 'Review →',
+                          ),
+                        ),
                       ),
                   ],
                 ),

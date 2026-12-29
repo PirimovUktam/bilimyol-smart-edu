@@ -40,16 +40,8 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen>
   bool _confirmVisible = false;
   String? _errorMsg;
 
-  static AppStrings _resolveStrings(BuildContext context) {
-    final localized = Localizations.of<AppStrings>(context, AppStrings);
-    if (localized != null) return localized;
-    final appLang = Localizations.maybeLocaleOf(context)?.languageCode;
-    if (appLang == 'ru') return AppStrings.ru;
-    if (appLang == 'uz') return AppStrings.uz;
-    return WidgetsBinding.instance.platformDispatcher.locale.languageCode == 'ru'
-        ? AppStrings.ru
-        : AppStrings.uz;
-  }
+  static AppStrings _resolveStrings(BuildContext context) =>
+      AppStrings.resolve(context);
 
   @override
   void initState() {

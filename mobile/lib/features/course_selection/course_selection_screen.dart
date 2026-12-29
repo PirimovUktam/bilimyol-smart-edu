@@ -19,17 +19,8 @@ import '../../domain/personalization/learning_start.dart';
 class CourseSelectionScreen extends ConsumerWidget {
   const CourseSelectionScreen({super.key});
 
-  static AppStrings _resolveStrings(BuildContext context) {
-    final localized = Localizations.of<AppStrings>(context, AppStrings);
-    if (localized != null) return localized;
-    final appLang = Localizations.maybeLocaleOf(context)?.languageCode;
-    if (appLang == 'ru') return AppStrings.ru;
-    if (appLang == 'uz') return AppStrings.uz;
-    return WidgetsBinding.instance.platformDispatcher.locale.languageCode ==
-            'ru'
-        ? AppStrings.ru
-        : AppStrings.uz;
-  }
+  static AppStrings _resolveStrings(BuildContext context) =>
+      AppStrings.resolve(context);
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -228,23 +219,8 @@ class _CourseCatalogCard extends StatelessWidget {
     final vis = subjectVisual(course.subject, c);
     final totalLessons = course.lessons.length;
     final progress = totalLessons > 0 ? completedLessons / totalLessons : 0.0;
-    final lang = s.isRu ? 'ru' : 'uz';
-    final rawTitle = s.localizedCourseTitle(course);
-    final title =
-        s.isRu &&
-            rawTitle == course.title &&
-            course.titleRu != null &&
-            course.titleRu!.trim().isNotEmpty
-        ? course.localizedTitle(lang)
-        : rawTitle;
-    final rawDescription = s.localizedCourseDescription(course);
-    final description =
-        s.isRu &&
-            rawDescription == course.description &&
-            course.descriptionRu != null &&
-            course.descriptionRu!.trim().isNotEmpty
-        ? course.localizedDescription(lang)
-        : rawDescription;
+    final title = s.localizedCourseTitle(course);
+    final description = s.localizedCourseDescription(course);
 
     return Semantics(
       button: true,

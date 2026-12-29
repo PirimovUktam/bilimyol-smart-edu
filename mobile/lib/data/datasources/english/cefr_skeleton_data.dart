@@ -74,6 +74,7 @@ class CefrLevelSkeleton {
 
 const String cefrOfficialDisclaimerUz = 'Içki modul sinovlari va daraja testlari öquv jarayonidagi tayyorgarlikni baholaydi; ular rasmiy xalqaro CEFR sertifikati bermaydi.';
 const String cefrOfficialDisclaimerRu = 'Внутренние модульные и итоговые тесты оценивают учебный прогресс и не заменяют официальный международный сертификат CEFR.';
+const String cefrOfficialDisclaimerEn = 'Internal module and level checkpoints assess learning readiness and do not grant an official international CEFR certificate.';
 const String cefrPreA1TargetLevel = 'Pre-A1';
 const List<String> cefrPreA1LessonIds = ['lesson_eng_starter', 'lesson_eng_foundation_02'];
 const String cefrPreA1RationaleUz = 'Pre-A1 bosqiçi noldan boşlovçi öquvçilarni A1 1-moduliga tayyorlaydi: salomlaşiş, ism söraş va «to be» (am/is/are) bilan ilk sodda gaplarni tuziş.';

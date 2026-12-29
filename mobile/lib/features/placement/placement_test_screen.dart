@@ -48,18 +48,6 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
     );
   }
 
-  String _resolveLang(BuildContext context) {
-    if (Localizations.of<AppStrings>(context, AppStrings) case final strings?) {
-      return strings.isRu ? 'ru' : 'uz';
-    }
-    final locCode = Localizations.maybeLocaleOf(context)?.languageCode;
-    final platformCode =
-        WidgetsBinding.instance.platformDispatcher.locale.languageCode;
-    return (locCode == 'ru' || (locCode != 'uz' && platformCode == 'ru'))
-        ? 'ru'
-        : 'uz';
-  }
-
   String _getDifficultyLabel(QuestionDifficulty diff, AppStrings s) {
     switch (diff) {
       case QuestionDifficulty.easy:
@@ -108,7 +96,11 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
           context: context,
           builder: (context) => AlertDialog(
             title: Text(
-              lang == 'ru' ? 'Отправить ответы?' : 'Javoblarni topşirasizmi?',
+              s.pick(
+                uz: 'Javoblarni topşirasizmi?',
+                ru: 'Отправить ответы?',
+                en: 'Submit your answers?',
+              ),
             ),
             content: Text(s.placementConfirmBody),
             actions: [
@@ -159,11 +151,8 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
-    final lang = _resolveLang(context);
-    final isRu = lang == 'ru';
-    final s =
-        Localizations.of<AppStrings>(context, AppStrings) ??
-        AppStrings.forCode(lang);
+    final s = AppStrings.resolve(context);
+    final lang = s.languageCode;
     final courseState = ref.watch(courseStateNotifierProvider);
     final placementState = ref.watch(placementStateNotifierProvider);
     final activeCourse = courseState.activeCourse;
@@ -319,9 +308,11 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                 variant: AppBadgeVariant.blue,
                               ),
                               Text(
-                                isRu
-                                    ? 'Стартовый уровень: $cefrTier (${result.overallScore}%)'
-                                    : 'Tavsiya etilgan bosqiç: $cefrTier (${result.overallScore}%)',
+                                s.pick(
+                                  uz: 'Tavsiya etilgan bosqiç: $cefrTier (${result.overallScore}%)',
+                                  ru: 'Стартовый уровень: $cefrTier (${result.overallScore}%)',
+                                  en: 'Recommended starting level: $cefrTier (${result.overallScore}%)',
+                                ),
                                 style: AppTypography.ui(
                                   fontSize: 14,
                                   fontWeight: FontWeight.w800,
@@ -332,9 +323,11 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                           ),
                           const SizedBox(height: 8),
                           Text(
-                            isRu
-                                ? 'Полный маршрут CEFR A1–C2 активен. Результат — экспертная ориентировочная оценка (не калибрована по IRT/Rasch).'
-                                : 'A1–C2 CEFR yöli töliq faol. Natija ekspert bahosiga asoslangan dastlabki yönaliş (IRT/Rasch kalibrlaşi emas).',
+                            s.pick(
+                              uz: 'A1–C2 CEFR yöli töliq faol. Natija ekspert bahosiga asoslangan dastlabki yönaliş (IRT/Rasch kalibrlaşi emas).',
+                              ru: 'Полный маршрут CEFR A1–C2 активен. Результат — экспертная ориентировочная оценка (не калибрована по IRT/Rasch).',
+                              en: 'The full CEFR A1–C2 path is active. This score is an indicative placement estimate (not IRT/Rasch-calibrated).',
+                            ),
                             style: AppTypography.ui(
                               fontSize: 12.5,
                               color: c.graphite,
@@ -343,9 +336,11 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                           ),
                           const SizedBox(height: 6),
                           Text(
-                            isRu
-                                ? 'Результат диагностики определяет стартовый маршрут и не заменяет освоение уроков. $cefrOfficialDisclaimerRu'
-                                : 'Diagnostika natijasi boşlanğiç yölni körsatadi va mustaqil dars özlaştirişidan alohida saqlanadi. $cefrOfficialDisclaimerUz',
+                            s.pick(
+                              uz: 'Diagnostika natijasi boşlanğiç yölni körsatadi va mustaqil dars özlaştirişidan alohida saqlanadi. $cefrOfficialDisclaimerUz',
+                              ru: 'Результат диагностики определяет стартовый маршрут и не заменяет освоение уроков. $cefrOfficialDisclaimerRu',
+                              en: 'Diagnostic results set your starting path and are tracked separately from lesson mastery. $cefrOfficialDisclaimerEn',
+                            ),
                             style: AppTypography.ui(
                               fontSize: 11.5,
                               color: c.slatefine,

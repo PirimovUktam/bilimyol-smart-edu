@@ -10,12 +10,7 @@ import '../../core/widgets/app_card.dart';
 import '../../core/widgets/friendly_error_state.dart';
 import '../../data/device_sessions_service.dart';
 
-AppStrings _deviceStrings(BuildContext context) {
-  final localized = Localizations.of<AppStrings>(context, AppStrings);
-  if (localized != null) return localized;
-  final lang = Localizations.maybeLocaleOf(context)?.languageCode;
-  return lang == 'ru' ? AppStrings.ru : AppStrings.uz;
-}
+AppStrings _deviceStrings(BuildContext context) => AppStrings.resolve(context);
 
 String _pad2(int n) => n.toString().padLeft(2, '0');
 
@@ -298,7 +293,7 @@ class _DeviceSessionCard extends StatelessWidget {
                       crossAxisAlignment: WrapCrossAlignment.center,
                       children: [
                         Text(
-                          session.displayLabel,
+                          session.localizedDisplayLabel(strings),
                           style: Theme.of(context).textTheme.titleSmall?.copyWith(
                             fontWeight: FontWeight.w700,
                             color: c.ink,

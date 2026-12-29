@@ -6,6 +6,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import 'i_ai_tutor_service.dart';
 import 'demo_ai_tutor_service.dart';
 import '../../core/config/supabase_config.dart';
+import '../../core/l10n/app_strings.dart';
 import '../../core/l10n/uzbek_alphabet.dart';
 
 /// Raised when the AI edge function is reachable but refuses or fails the chat
@@ -22,10 +23,15 @@ class AITutorUnavailableException implements Exception {
 class SupabaseAITutorService implements IAITutorService {
   DemoAITutorService? _fallbackService;
 
-  DemoAITutorService _requireFallbackService() {
+  DemoAITutorService _requireFallbackService({String language = 'uz'}) {
     if (!SupabaseConfig.kIncludeInMemoryBanks) {
-      throw const AITutorUnavailableException(
-        'Yölçi AI xizmatiga ulanib bölmadi. Internet aloqasini tekşirib qayta urinib köring.',
+      final s = AppStrings.forCode(language);
+      throw AITutorUnavailableException(
+        s.pick(
+          uz: 'Yölçi AI xizmatiga ulanib bölmadi. Internet aloqasini tekşirib qayta urinib köring.',
+          ru: 'Не удалось подключиться к Yölçi AI. Проверьте интернет и попробуйте снова.',
+          en: 'Could not reach Yölçi AI. Check your internet connection and try again.',
+        ),
       );
     }
     return _fallbackService ??= DemoAITutorService();
@@ -43,45 +49,59 @@ class SupabaseAITutorService implements IAITutorService {
   static AITutorUnavailableException mapHttpStatus(
     int status, {
     required bool isRu,
+    String? language,
     Object? details,
     String? reason,
   }) {
+    final s = language != null
+        ? AppStrings.forCode(language)
+        : (isRu ? AppStrings.ru : AppStrings.uz);
     if (status == 429) {
       return AITutorUnavailableException(
-        isRu
-            ? 'Дневной лимит запросов Yölçi AI исчерпан. Попробуйте снова завтра.'
-            : 'Kunlik Yölçi AI sörovlar limiti tugadi. Ertaga qayta urinib köring.',
+        s.pick(
+          uz: 'Kunlik Yölçi AI sörovlar limiti tugadi. Ertaga qayta urinib köring.',
+          ru: 'Дневной лимит запросов Yölçi AI исчерпан. Попробуйте снова завтра.',
+          en: 'Your daily Yölçi AI request limit has been reached. Try again tomorrow.',
+        ),
         statusCode: status,
       );
     }
     if (status == 401 || status == 403) {
       if (_indicatesSuspended(details, reason)) {
         return AITutorUnavailableException(
-          isRu
-              ? 'Ваш аккаунт временно приостановлен. Обратитесь к администрации.'
-              : 'Hisobingiz vaqtinça töxtatilgan. Ma’muriyat bilan boğlaning.',
+          s.pick(
+            uz: 'Hisobingiz vaqtinça töxtatilgan. Ma’muriyat bilan boğlaning.',
+            ru: 'Ваш аккаунт временно приостановлен. Обратитесь к администрации.',
+            en: 'Your account is temporarily suspended. Please contact support.',
+          ),
           statusCode: status,
         );
       }
       return AITutorUnavailableException(
-        isRu
-            ? 'Сессия истекла или доступ ограничен. Войдите в аккаунт снова.'
-            : 'Sessiyangiz muddati tugagan yoki ruxsat çeklangan. Qayta tizimga kiring.',
+        s.pick(
+          uz: 'Sessiyangiz muddati tugagan yoki ruxsat çeklangan. Qayta tizimga kiring.',
+          ru: 'Сессия истекла или доступ ограничен. Войдите в аккаунт снова.',
+          en: 'Your session expired or access is restricted. Please sign in again.',
+        ),
         statusCode: status,
       );
     }
     if (status >= 500) {
       return AITutorUnavailableException(
-        isRu
-            ? 'Сервер Yölçi AI временно недоступен. Попробуйте чуть позже.'
-            : 'Yölçi AI serveri vaqtinça band. Birozdan söng qayta urinib köring.',
+        s.pick(
+          uz: 'Yölçi AI serveri vaqtinça band. Birozdan söng qayta urinib köring.',
+          ru: 'Сервер Yölçi AI временно недоступен. Попробуйте чуть позже.',
+          en: 'Yölçi AI server is temporarily busy. Please try again shortly.',
+        ),
         statusCode: status,
       );
     }
     return AITutorUnavailableException(
-      isRu
-          ? 'Yölçi AI пока не смог обработать запрос. Попробуйте ещё раз.'
-          : 'Yölçi AI sörovni bajara olmadi. Qayta urinib köring.',
+      s.pick(
+        uz: 'Yölçi AI sörovni bajara olmadi. Qayta urinib köring.',
+        ru: 'Yölçi AI пока не смог обработать запрос. Попробуйте ещё раз.',
+        en: 'Yölçi AI could not process your request. Please try again.',
+      ),
       statusCode: status,
     );
   }
@@ -89,30 +109,103 @@ class SupabaseAITutorService implements IAITutorService {
   static AITutorUnavailableException mapError(
     Object err, {
     required bool isRu,
+    String? language,
   }) {
+    final s = language != null
+        ? AppStrings.forCode(language)
+        : (isRu ? AppStrings.ru : AppStrings.uz);
     if (err is AITutorUnavailableException) return err;
     if (err is FunctionException) {
       return mapHttpStatus(
         err.status,
         isRu: isRu,
+        language: language,
         details: err.details,
         reason: err.reasonPhrase,
       );
     }
     if (err is AuthException) {
-      return mapHttpStatus(401, isRu: isRu, reason: err.message);
+      return mapHttpStatus(
+        401,
+        isRu: isRu,
+        language: language,
+        reason: err.message,
+      );
     }
     if (err is TimeoutException || err is SocketException) {
       return AITutorUnavailableException(
-        isRu
-            ? 'Не удалось подключиться к Yölçi AI. Проверьте интернет-соединение и попробуйте снова.'
-            : 'Yölçi AI xizmatiga ulanib bölmadi. Internet aloqasini tekşirib qayta urinib köring.',
+        s.pick(
+          uz: 'Yölçi AI xizmatiga ulanib bölmadi. Internet aloqasini tekşirib qayta urinib köring.',
+          ru: 'Не удалось подключиться к Yölçi AI. Проверьте интернет-соединение и попробуйте снова.',
+          en: 'Could not connect to Yölçi AI. Check your internet connection and try again.',
+        ),
       );
     }
     return AITutorUnavailableException(
-      isRu
-          ? 'Не удалось подключиться к Yölçi AI. Проверьте интернет и попробуйте снова.'
-          : 'Yölçi AI xizmatiga ulanib bölmadi. Internet aloqasini tekşirib qayta urinib köring.',
+      s.pick(
+        uz: 'Yölçi AI xizmatiga ulanib bölmadi. Internet aloqasini tekşirib qayta urinib köring.',
+        ru: 'Не удалось подключиться к Yölçi AI. Проверьте интернет и попробуйте снова.',
+        en: 'Could not connect to Yölçi AI. Check your connection and try again.',
+      ),
+    );
+  }
+
+  @visibleForTesting
+  static AIExplanationResponse parseExplainMistakeResponse(
+    Map<String, dynamic> data,
+    AIExplanationRequest request,
+  ) {
+    final isRu = request.language == 'ru';
+    final s = AppStrings.forCode(request.language);
+    String pickField(String key, String fallback) {
+      final raw = data[key];
+      if (raw == null) return fallback;
+      final str = raw.toString();
+      return isRu ? str : updatedCourseText(str, request.courseId);
+    }
+
+    final rawTutorName = data['tutorName'];
+    final tutorName = rawTutorName == null
+        ? 'Yölçi AI'
+        : (isRu
+              ? rawTutorName.toString()
+              : updatedUzbekSpelling(rawTutorName.toString()));
+
+    return AIExplanationResponse(
+      tutorName: tutorName,
+      title: pickField(
+        'title',
+        s.pick(
+          uz: 'Xatoni tahlil qiliş',
+          ru: 'Разбор ошибки',
+          en: 'Mistake review',
+        ),
+      ),
+      explanation: pickField(
+        'explanation',
+        s.pick(
+          uz: 'Siz tanlagan javob (${request.selectedOption}) töğri emas.',
+          ru: 'Выбранный ответ (${request.selectedOption}) неверен.',
+          en: 'Your selected answer (${request.selectedOption}) is not correct.',
+        ),
+      ),
+      remediationStep: pickField(
+        'remediationStep',
+        s.pick(
+          uz: 'Mavzuni qadamma-qadam takrorlaş tavsiya etiladi.',
+          ru: 'Рекомендуется повторить тему шаг за шагом.',
+          en: 'We recommend reviewing the topic step by step.',
+        ),
+      ),
+      suggestedAction: pickField(
+        'suggestedAction',
+        s.pick(
+          uz: 'Keling, uşbu mavzuni qisqa maşq bilan mustahkamlaymiz.',
+          ru: 'Давайте закрепим эту тему коротким упражнением.',
+          en: 'Let’s reinforce this topic with a short practice exercise.',
+        ),
+      ),
+      isDeterministicFallback: data['isDeterministicFallback'] == true,
     );
   }
 
@@ -121,6 +214,7 @@ class SupabaseAITutorService implements IAITutorService {
     AIExplanationRequest request,
   ) async {
     final isRu = request.language == 'ru';
+    final s = AppStrings.forCode(request.language);
     try {
       final client = Supabase.instance.client;
       final session = client.auth.currentSession;
@@ -145,58 +239,46 @@ class SupabaseAITutorService implements IAITutorService {
       );
 
       if (res.status >= 400) {
-        throw mapHttpStatus(res.status, isRu: isRu, details: res.data);
+        throw mapHttpStatus(
+          res.status,
+          isRu: isRu,
+          language: request.language,
+          details: res.data,
+        );
       }
 
       final data = res.data;
       if (data != null && data is Map<String, dynamic>) {
-        String norm(String val) =>
-            isRu ? val : updatedCourseText(val, request.courseId);
-        return AIExplanationResponse(
-          tutorName: isRu
-              ? (data['tutorName'] ?? 'Yölçi AI')
-              : updatedUzbekSpelling((data['tutorName'] ?? 'Yölçi AI').toString()),
-          title: norm((data['title'] ?? 'Xatoni tahlil qiliş').toString()),
-          explanation: norm(
-            (data['explanation'] ??
-                    'Siz tanlagan javob (${request.selectedOption}) töğri emas.')
-                .toString(),
-          ),
-          remediationStep: norm(
-            (data['remediationStep'] ??
-                    'Mavzuni qadamma-qadam takrorlaş tavsiya etiladi.')
-                .toString(),
-          ),
-          suggestedAction: norm(
-            (data['suggestedAction'] ??
-                    'Keling, uşbu mavzuni qisqa maşq bilan mustahkamlaymiz.')
-                .toString(),
-          ),
-          isDeterministicFallback: data['isDeterministicFallback'] == true,
-        );
+        return parseExplainMistakeResponse(data, request);
       }
 
       if (!SupabaseConfig.kIncludeInMemoryBanks ||
           SupabaseConfig.hasRemoteConfiguration) {
         throw AITutorUnavailableException(
-          isRu
-              ? 'Yölçi AI пока не смог ответить. Пожалуйста, попробуйте ещё раз.'
-              : 'Yölçi AI hozirça javob bera olmadi. Iltimos, qayta urinib köring.',
+          s.pick(
+            uz: 'Yölçi AI hozirça javob bera olmadi. Iltimos, qayta urinib köring.',
+            ru: 'Yölçi AI пока не смог ответить. Пожалуйста, попробуйте ещё раз.',
+            en: 'Yölçi AI could not respond right now. Please try again.',
+          ),
         );
       }
       debugPrint(
         '[AITutor] explainMistake returned no usable payload — using deterministic fallback.',
       );
-      return _requireFallbackService().explainMistake(request);
+      return _requireFallbackService(
+        language: request.language,
+      ).explainMistake(request);
     } catch (err) {
       if (!SupabaseConfig.kIncludeInMemoryBanks ||
           SupabaseConfig.hasRemoteConfiguration) {
-        throw mapError(err, isRu: isRu);
+        throw mapError(err, isRu: isRu, language: request.language);
       }
       debugPrint(
         '[AITutor] explainMistake failed ($err) — using deterministic fallback.',
       );
-      return _requireFallbackService().explainMistake(request);
+      return _requireFallbackService(
+        language: request.language,
+      ).explainMistake(request);
     }
   }
 
@@ -204,6 +286,8 @@ class SupabaseAITutorService implements IAITutorService {
   Future<GeneratedLessonResponse> generateLesson(
     GenerateLessonRequest request,
   ) async {
+    final isRu = request.language == 'ru';
+    final s = AppStrings.forCode(request.language);
     try {
       final client = Supabase.instance.client;
       final session = client.auth.currentSession;
@@ -225,7 +309,12 @@ class SupabaseAITutorService implements IAITutorService {
       );
 
       if (res.status >= 400) {
-        throw mapHttpStatus(res.status, isRu: false, details: res.data);
+        throw mapHttpStatus(
+          res.status,
+          isRu: isRu,
+          language: request.language,
+          details: res.data,
+        );
       }
 
       final data = res.data;
@@ -256,33 +345,46 @@ class SupabaseAITutorService implements IAITutorService {
 
       if (!SupabaseConfig.kIncludeInMemoryBanks ||
           SupabaseConfig.hasRemoteConfiguration) {
-        throw const AITutorUnavailableException(
-          'Dars kontenti hozirça yuklanmadi. Internetni tekşirib qayta urinib köring.',
+        throw AITutorUnavailableException(
+          s.pick(
+            uz: 'Dars kontenti hozirça yuklanmadi. Internetni tekşirib qayta urinib köring.',
+            ru: 'Контент урока пока не загрузился. Проверьте интернет и попробуйте снова.',
+            en: 'Lesson content could not be loaded right now. Check your connection and try again.',
+          ),
         );
       }
       debugPrint(
         '[AITutor] generateLesson returned no usable payload — using deterministic fallback.',
       );
-      return _requireFallbackService().generateLesson(request);
+      return _requireFallbackService(
+        language: request.language,
+      ).generateLesson(request);
     } catch (err) {
       if (!SupabaseConfig.kIncludeInMemoryBanks ||
           SupabaseConfig.hasRemoteConfiguration) {
-        throw mapError(err, isRu: false);
+        throw mapError(err, isRu: isRu, language: request.language);
       }
       debugPrint(
         '[AITutor] generateLesson failed ($err) — using deterministic fallback.',
       );
-      return _requireFallbackService().generateLesson(request);
+      return _requireFallbackService(
+        language: request.language,
+      ).generateLesson(request);
     }
   }
 
   @override
   Future<AskTutorResponse> askTutor(AskTutorRequest request) async {
     final isRu = request.language == 'ru';
+    final s = AppStrings.forCode(request.language);
     final message = request.message.trim();
     if (message.isEmpty) {
       throw AITutorUnavailableException(
-        isRu ? 'Пожалуйста, введите ваш вопрос.' : 'Iltimos, savolingizni yozing.',
+        s.pick(
+          uz: 'Iltimos, savolingizni yozing.',
+          ru: 'Пожалуйста, введите ваш вопрос.',
+          en: 'Please enter your question.',
+        ),
       );
     }
 
@@ -318,7 +420,12 @@ class SupabaseAITutorService implements IAITutorService {
       );
 
       if (res.status >= 400) {
-        throw mapHttpStatus(res.status, isRu: isRu, details: res.data);
+        throw mapHttpStatus(
+          res.status,
+          isRu: isRu,
+          language: request.language,
+          details: res.data,
+        );
       }
 
       final data = res.data;
@@ -345,15 +452,17 @@ class SupabaseAITutorService implements IAITutorService {
       }
 
       throw AITutorUnavailableException(
-        isRu
-            ? 'Yölçi AI пока не смог ответить. Пожалуйста, попробуйте ещё раз.'
-            : 'Yölçi AI hozirça javob bera olmadi. Iltimos, qayta urinib köring.',
+        s.pick(
+          uz: 'Yölçi AI hozirça javob bera olmadi. Iltimos, qayta urinib köring.',
+          ru: 'Yölçi AI пока не смог ответить. Пожалуйста, попробуйте ещё раз.',
+          en: 'Yölçi AI could not respond right now. Please try again.',
+        ),
       );
     } on AITutorUnavailableException {
       rethrow;
     } catch (err) {
       debugPrint('[AITutor] askTutor failed: $err');
-      throw mapError(err, isRu: isRu);
+      throw mapError(err, isRu: isRu, language: request.language);
     }
   }
 }

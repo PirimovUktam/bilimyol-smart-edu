@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:just_audio/just_audio.dart';
 
+import '../../core/l10n/app_strings.dart';
 import '../../core/media/turkish_media_source.dart';
 import '../../core/speech/turkish_speech_engine.dart';
 import '../../core/theme/app_semantic_colors.dart';
@@ -11,56 +12,97 @@ import '../../domain/assessment/tys_scoring.dart';
 import '../../domain/entities/lesson.dart';
 import '../../domain/entities/question.dart';
 
+AppStrings _resolveTurkishStrings(
+  BuildContext context,
+  bool isRu,
+  String? localeCode,
+) {
+  if (localeCode != null) return AppStrings.forCode(localeCode);
+  if (isRu) return AppStrings.ru;
+  return AppStrings.resolve(context);
+}
+
 class TurkishDomainPill extends StatelessWidget {
   const TurkishDomainPill({
     super.key,
     required this.domain,
     required this.isRu,
+    this.localeCode,
   });
 
   final String domain;
   final bool isRu;
+  final String? localeCode;
 
   @override
   Widget build(BuildContext context) {
+    final s = _resolveTurkishStrings(context, isRu, localeCode);
     final (label, color, icon) = switch (domain) {
       'speaking' => (
-        isRu ? 'Konuşma · Говорение' : 'Konuşma · Gapiriş',
+        s.pick(
+          uz: 'Konuşma · Gapiriş',
+          ru: 'Konuşma · Говорение',
+          en: 'Konuşma · Speaking',
+        ),
         const Color(0xFFE11D48),
         Icons.mic_rounded,
       ),
       'listening' => (
-        isRu ? 'Dinleme · Аудирование' : 'Dinleme · Tinglaş',
+        s.pick(
+          uz: 'Dinleme · Tinglaş',
+          ru: 'Dinleme · Аудирование',
+          en: 'Dinleme · Listening',
+        ),
         const Color(0xFF0284C7),
         Icons.headphones_rounded,
       ),
       'vocab' => (
-        isRu ? 'Sözcük · Словарь' : 'Sözcük · Vizual luğat',
+        s.pick(
+          uz: 'Sözcük · Vizual luğat',
+          ru: 'Sözcük · Словарь',
+          en: 'Sözcük · Vocabulary',
+        ),
         const Color(0xFFD97706),
         Icons.auto_awesome_rounded,
       ),
       'grammar' => (
-        isRu ? 'Dil Bilgisi · Грамматика' : 'Dil Bilgisi · Grammatika',
+        s.pick(
+          uz: 'Dil Bilgisi · Grammatika',
+          ru: 'Dil Bilgisi · Грамматика',
+          en: 'Dil Bilgisi · Grammar',
+        ),
         const Color(0xFF4F46E5),
         Icons.layers_rounded,
       ),
       'reading' => (
-        isRu ? 'Okuma · Чтение' : 'Okuma · Öqiş',
+        s.pick(
+          uz: 'Okuma · Öqiş',
+          ru: 'Okuma · Чтение',
+          en: 'Okuma · Reading',
+        ),
         const Color(0xFF059669),
         Icons.menu_book_rounded,
       ),
       'writing' => (
-        isRu ? 'Yazma · Письмо' : 'Yazma · Yoziş',
+        s.pick(
+          uz: 'Yazma · Yoziş',
+          ru: 'Yazma · Письмо',
+          en: 'Yazma · Writing',
+        ),
         const Color(0xFF7C3AED),
         Icons.edit_note_rounded,
       ),
       'tys' => (
-        isRu ? 'TYS B2–C1 Экзамен' : 'TYS B2–C1 Imtihon',
+        s.pick(
+          uz: 'TYS B2–C1 Imtihon',
+          ru: 'TYS B2–C1 Экзамен',
+          en: 'TYS B2–C1 Exam',
+        ),
         const Color(0xFF312E81),
         Icons.workspace_premium_rounded,
       ),
       _ => (
-        isRu ? 'Турецкий язык' : 'Turk tili',
+        s.pick(uz: 'Turk tili', ru: 'Турецкий язык', en: 'Turkish'),
         const Color(0xFFE11D48),
         Icons.translate_rounded,
       ),
@@ -99,10 +141,12 @@ class TurkishCarouselDeckWidget extends StatefulWidget {
     super.key,
     required this.slides,
     required this.isRu,
+    this.localeCode,
   });
 
   final List<TurkishCarouselSlide> slides;
   final bool isRu;
+  final String? localeCode;
 
   @override
   State<TurkishCarouselDeckWidget> createState() =>
@@ -297,14 +341,26 @@ class _TurkishCarouselDeckWidgetState extends State<TurkishCarouselDeckWidget> {
             OutlinedButton.icon(
               onPressed: safeIdx > 0 ? () => setState(() => _index--) : null,
               icon: const Icon(Icons.chevron_left_rounded, size: 18),
-              label: Text(widget.isRu ? 'Назад' : 'Oldingi'),
+              label: Text(
+                _resolveTurkishStrings(
+                  context,
+                  widget.isRu,
+                  widget.localeCode,
+                ).pick(uz: 'Oldingi', ru: 'Назад', en: 'Previous'),
+              ),
             ),
             OutlinedButton.icon(
               onPressed: safeIdx < widget.slides.length - 1
                   ? () => setState(() => _index++)
                   : null,
               icon: const Icon(Icons.chevron_right_rounded, size: 18),
-              label: Text(widget.isRu ? 'Дальше' : 'Keyingi'),
+              label: Text(
+                _resolveTurkishStrings(
+                  context,
+                  widget.isRu,
+                  widget.localeCode,
+                ).pick(uz: 'Keyingi', ru: 'Дальше', en: 'Next'),
+              ),
             ),
           ],
         ),
@@ -318,12 +374,14 @@ class TurkishGrammarVisualizerWidget extends StatefulWidget {
     super.key,
     required this.lab,
     required this.isRu,
+    this.localeCode,
     this.isCompleted = false,
     this.onCompleted,
   });
 
   final TurkishGrammarLab lab;
   final bool isRu;
+  final String? localeCode;
   final bool isCompleted;
   final VoidCallback? onCompleted;
 
@@ -357,6 +415,7 @@ class _TurkishGrammarVisualizerWidgetState
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
+    final s = _resolveTurkishStrings(context, widget.isRu, widget.localeCode);
     final lab = widget.lab;
     final clamped = _stage.clamp(0, lab.chain.length);
     final current = clamped > 0 ? lab.chain[clamped - 1] : null;
@@ -372,7 +431,11 @@ class _TurkishGrammarVisualizerWidgetState
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          TurkishDomainPill(domain: 'grammar', isRu: widget.isRu),
+          TurkishDomainPill(
+            domain: 'grammar',
+            isRu: widget.isRu,
+            localeCode: s.languageCode,
+          ),
           const SizedBox(height: 8),
           Text(
             widget.isRu ? (lab.titleRu ?? lab.title) : lab.title,
@@ -442,7 +505,7 @@ class _TurkishGrammarVisualizerWidgetState
                 if (current != null) ...[
                   const SizedBox(height: 8),
                   Text(
-                    '${widget.isRu ? 'Опорный звук' : 'Kalit tovuş'}: ${current.triggerVowel} · ${widget.isRu ? current.ruleNoteRu : current.ruleNoteUz}',
+                    '${s.pick(uz: 'Kalit tovuş', ru: 'Опорный звук', en: 'Trigger vowel')}: ${current.triggerVowel} · ${widget.isRu ? current.ruleNoteRu : current.ruleNoteUz}',
                     textAlign: TextAlign.center,
                     style: Theme.of(context).textTheme.bodySmall?.copyWith(
                       color: c.slatefine,
@@ -458,14 +521,20 @@ class _TurkishGrammarVisualizerWidgetState
                       onPressed: clamped > 0
                           ? () => setState(() => _stage = 0)
                           : null,
-                      child: Text(widget.isRu ? 'Сброс' : 'Boşidan'),
+                      child: Text(
+                        s.pick(uz: 'Boşidan', ru: 'Сброс', en: 'Reset'),
+                      ),
                     ),
                     OutlinedButton(
                       onPressed: clamped < lab.chain.length
                           ? () => setState(() => _stage++)
                           : null,
                       child: Text(
-                        widget.isRu ? 'Следующий аффикс' : 'Keyingi qöşimça',
+                        s.pick(
+                          uz: 'Keyingi qöşimça',
+                          ru: 'Следующий аффикс',
+                          en: 'Next suffix',
+                        ),
                       ),
                     ),
                   ],
@@ -535,9 +604,11 @@ class _TurkishGrammarVisualizerWidgetState
                 if (_solved) ...[
                   const SizedBox(height: 6),
                   Text(
-                    widget.isRu
-                        ? '✓ Правило аффикса освоено'
-                        : '✓ Qöşimça qoidasi tasdiqlandi',
+                    s.pick(
+                      uz: '✓ Qöşimça qoidasi tasdiqlandi',
+                      ru: '✓ Правило аффикса освоено',
+                      en: '✓ Suffix rule confirmed',
+                    ),
                     style: Theme.of(context).textTheme.labelSmall?.copyWith(
                       color: c.successText,
                       fontWeight: FontWeight.w700,
@@ -603,11 +674,13 @@ class TurkishSpeakingStudioWidget extends StatefulWidget {
     super.key,
     required this.activity,
     required this.isRu,
+    this.localeCode,
     this.speechEngine,
   });
 
   final TurkishSpeakingActivity activity;
   final bool isRu;
+  final String? localeCode;
   final TurkishSpeechEngine? speechEngine;
 
   @override
@@ -671,38 +744,46 @@ class _TurkishSpeakingStudioWidgetState
   }
 
   Future<bool> _requestCloudSpeechConsent() async {
-    final isRu = widget.isRu;
+    final s = _resolveTurkishStrings(context, widget.isRu, widget.localeCode);
     final agreed = await showDialog<bool>(
       context: context,
       builder: (dialogCtx) => AlertDialog(
         key: const Key('turkish_stt_cloud_consent_dialog'),
         title: Text(
-          isRu
-              ? 'Облачное распознавание речи'
-              : 'Bulutli nutqni aniqlaş roziligi',
+          s.pick(
+            uz: 'Bulutli nutqni aniqlaş roziligi',
+            ru: 'Облачное распознавание речи',
+            en: 'Cloud speech recognition consent',
+          ),
         ),
         content: Text(
-          isRu
-              ? 'Локальное распознавание (on-device) tr-TR на этом устройстве недоступно. Системный сервис речи (Google / Apple) может обработать голосовой поток в облаке. BilimYöl не записывает, не загружает и не хранит ваши аудиозаписи. Разрешить только для этого сеанса?'
-              : 'Uşbu qurilmada tr-TR uçun qurilma içi (on-device) aniqlaş mavjud emas. Tizim nutq xizmati (Google / Apple) ovoz oqimini bulutda qayta işlaşi mumkin. BilimYöl audio yozuvlaringizni yuklamaydi va saqlamaydi. Faqat şu seans uçun ruxsat berasizmi?',
+          s.pick(
+            uz: 'Uşbu qurilmada tr-TR uçun qurilma içi (on-device) aniqlaş mavjud emas. Tizim nutq xizmati (Google / Apple) ovoz oqimini bulutda qayta işlaşi mumkin. BilimYöl audio yozuvlaringizni yuklamaydi va saqlamaydi. Faqat şu seans uçun ruxsat berasizmi?',
+            ru: 'Локальное распознавание (on-device) tr-TR на этом устройстве недоступно. Системный сервис речи (Google / Apple) может обработать голосовой поток в облаке. BilimYöl не записывает, не загружает и не хранит ваши аудиозаписи. Разрешить только для этого сеанса?',
+            en: 'On-device tr-TR speech recognition is unavailable on this device. Your system speech service (Google / Apple) may process audio in the cloud. BilimYöl never records, uploads, or stores your audio. Allow for this session only?',
+          ),
         ),
         actions: [
           TextButton(
             key: const Key('turkish_stt_consent_decline'),
             onPressed: () => Navigator.of(dialogCtx).pop(false),
             child: Text(
-              isRu
-                  ? 'Нет, потренируюсь текстом'
-                  : 'Yöq, matn bilan maşq qilaman',
+              s.pick(
+                uz: 'Yöq, matn bilan maşq qilaman',
+                ru: 'Нет, потренируюсь текстом',
+                en: 'No, I’ll practice by typing',
+              ),
             ),
           ),
           FilledButton(
             key: const Key('turkish_stt_consent_accept'),
             onPressed: () => Navigator.of(dialogCtx).pop(true),
             child: Text(
-              isRu
-                  ? 'Согласен (только этот сеанс)'
-                  : 'Roziman (faqat şu seans)',
+              s.pick(
+                uz: 'Roziman (faqat şu seans)',
+                ru: 'Согласен (только этот сеанс)',
+                en: 'Allow (this session only)',
+              ),
             ),
           ),
         ],
@@ -742,11 +823,18 @@ class _TurkishSpeakingStudioWidgetState
       },
       onError: (_) {
         if (!mounted) return;
+        final s = _resolveTurkishStrings(
+          context,
+          widget.isRu,
+          widget.localeCode,
+        );
         setState(() {
           _isListening = false;
-          _speechError = widget.isRu
-              ? 'Микрофон недоступен. Повторите вслух и введите ответ ниже.'
-              : 'Mikrofon ulanmadi. Ovoz çiqarib takrorlang va javobni pastda yozib tekşiring.';
+          _speechError = s.pick(
+            uz: 'Mikrofon ulanmadi. Ovoz çiqarib takrorlang va javobni pastda yozib tekşiring.',
+            ru: 'Микрофон недоступен. Повторите вслух и введите ответ ниже.',
+            en: 'Microphone unavailable. Repeat aloud and type your answer below.',
+          );
         });
       },
       onDone: () {
@@ -783,10 +871,17 @@ class _TurkishSpeakingStudioWidgetState
       await _player!.play();
     } catch (_) {
       if (mounted && resolved.isRemote) {
+        final s = _resolveTurkishStrings(
+          context,
+          widget.isRu,
+          widget.localeCode,
+        );
         setState(() {
-          _audioNotice = widget.isRu
-              ? 'Это аудио загружается через интернет.'
-              : 'Bu audio internet orqali yuklanadi.';
+          _audioNotice = s.pick(
+            uz: 'Bu audio internet orqali yuklanadi.',
+            ru: 'Это аудио загружается через интернет.',
+            en: 'This audio streams over the internet.',
+          );
         });
       }
     } finally {
@@ -797,6 +892,7 @@ class _TurkishSpeakingStudioWidgetState
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
+    final s = _resolveTurkishStrings(context, widget.isRu, widget.localeCode);
     final a = widget.activity;
     final overlap = computeTurkishKeywordOverlap(_controller.text, [
       a.targetPhrase,
@@ -812,7 +908,11 @@ class _TurkishSpeakingStudioWidgetState
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          TurkishDomainPill(domain: 'speaking', isRu: widget.isRu),
+          TurkishDomainPill(
+            domain: 'speaking',
+            isRu: widget.isRu,
+            localeCode: s.languageCode,
+          ),
           const SizedBox(height: 8),
           if (!_speechAvailability.isSupported)
             Container(
@@ -830,9 +930,11 @@ class _TurkishSpeakingStudioWidgetState
                   const SizedBox(width: 8),
                   Expanded(
                     child: Text(
-                      widget.isRu
-                          ? 'На этом устройстве распознавание речи недоступно: повторите вслух и запишите ответ ниже (проверка совпадения ключевых слов, не оценка произношения).'
-                          : 'Bu qurilmada nutqni aniqlaş mavjud emas: ovoz çiqarib takrorlang va javobni yozib tekşiring (kalit sözlar mosligi, talaffuz bahosi emas).',
+                      s.pick(
+                        uz: 'Bu qurilmada nutqni aniqlaş mavjud emas: ovoz çiqarib takrorlang va javobni yozib tekşiring (kalit sözlar mosligi, talaffuz bahosi emas).',
+                        ru: 'На этом устройстве распознавание речи недоступно: повторите вслух и запишите ответ ниже (проверка совпадения ключевых слов, не оценка произношения).',
+                        en: 'Speech recognition is unavailable on this device: repeat aloud and type your reply below (keyword match check, not pronunciation grading).',
+                      ),
                       style: Theme.of(context).textTheme.bodySmall?.copyWith(
                         color: c.slatefine,
                         fontWeight: FontWeight.w600,
@@ -864,12 +966,16 @@ class _TurkishSpeakingStudioWidgetState
                   Expanded(
                     child: Text(
                       _speechAvailability.supportsOnDevice
-                          ? (widget.isRu
-                                ? 'Распознавание на устройстве (on-device) · аудио не загружается и не сохраняется · проверка совпадения ключевых слов (не оценка произношения).'
-                                : 'Qurilma içi (on-device) aniqlaş · audio yuklanmaydi va saqlanmaydi · kalit sözlar mosligi maşqi (akustik talaffuz bahosi emas).')
-                          : (widget.isRu
-                                ? 'Облачное STT только с вашего согласия · BilimYöl не сохраняет аудио · проверка ключевых слов (не оценка произношения).'
-                                : 'Bulutli STT faqat roziligingiz bilan · BilimYöl audio saqlamaydi · kalit sözlar mosligi (akustik talaffuz bahosi emas).'),
+                          ? s.pick(
+                              uz: 'Qurilma içi (on-device) aniqlaş · audio yuklanmaydi va saqlanmaydi · kalit sözlar mosligi maşqi (akustik talaffuz bahosi emas).',
+                              ru: 'Распознавание на устройстве (on-device) · аудио не загружается и не сохраняется · проверка совпадения ключевых слов (не оценка произношения).',
+                              en: 'On-device recognition · audio is never uploaded or stored · keyword match practice (not acoustic pronunciation scoring).',
+                            )
+                          : s.pick(
+                              uz: 'Bulutli STT faqat roziligingiz bilan · BilimYöl audio saqlamaydi · kalit sözlar mosligi (akustik talaffuz bahosi emas).',
+                              ru: 'Облачное STT только с вашего согласия · BilimYöl не сохраняет аудио · проверка ключевых слов (не оценка произношения).',
+                              en: 'Cloud STT only with your consent · BilimYöl does not store audio · keyword match check (not pronunciation scoring).',
+                            ),
                       style: Theme.of(context).textTheme.bodySmall?.copyWith(
                         color: c.slatefine,
                         fontWeight: FontWeight.w600,
@@ -930,12 +1036,24 @@ class _TurkishSpeakingStudioWidgetState
                       OutlinedButton.icon(
                         onPressed: _playing ? null : () => _play(slow: false),
                         icon: const Icon(Icons.play_arrow_rounded, size: 18),
-                        label: Text(widget.isRu ? '1.0× Норм' : '1.0× Tabiiy'),
+                        label: Text(
+                          s.pick(
+                            uz: '1.0× Tabiiy',
+                            ru: '1.0× Норм',
+                            en: '1.0× Normal',
+                          ),
+                        ),
                       ),
                       OutlinedButton.icon(
                         onPressed: _playing ? null : () => _play(slow: true),
                         icon: const Icon(Icons.hearing_rounded, size: 18),
-                        label: Text(widget.isRu ? '0.75× Медл' : '0.75× Sekin'),
+                        label: Text(
+                          s.pick(
+                            uz: '0.75× Sekin',
+                            ru: '0.75× Медл',
+                            en: '0.75× Slow',
+                          ),
+                        ),
                       ),
                     ],
                   ),
@@ -989,12 +1107,16 @@ class _TurkishSpeakingStudioWidgetState
                     ),
                     label: Text(
                       _isListening
-                          ? (widget.isRu
-                                ? 'Остановить запись'
-                                : 'Tinglaşni töxtatiş')
-                          : (widget.isRu
-                                ? 'Говорить по-турецки (tr-TR)'
-                                : 'Turkça gapiriş (tr-TR)'),
+                          ? s.pick(
+                              uz: 'Tinglaşni töxtatiş',
+                              ru: 'Остановить запись',
+                              en: 'Stop listening',
+                            )
+                          : s.pick(
+                              uz: 'Turkça gapiriş (tr-TR)',
+                              ru: 'Говорить по-турецки (tr-TR)',
+                              en: 'Speak Turkish (tr-TR)',
+                            ),
                     ),
                   ),
                 ],
@@ -1013,9 +1135,11 @@ class _TurkishSpeakingStudioWidgetState
                   controller: _controller,
                   onChanged: (_) => setState(() => _fromSpeech = false),
                   decoration: InputDecoration(
-                    hintText: widget.isRu
-                        ? 'Произнесите вслух или запишите ответ по-турецки…'
-                        : 'Ovoz çiqarib ayting yoki turkça javobingizni yozing…',
+                    hintText: s.pick(
+                      uz: 'Ovoz çiqarib ayting yoki turkça javobingizni yozing…',
+                      ru: 'Произнесите вслух или запишите ответ по-турецки…',
+                      en: 'Say aloud or type your Turkish response…',
+                    ),
                     border: const OutlineInputBorder(),
                     isDense: true,
                   ),
@@ -1024,12 +1148,16 @@ class _TurkishSpeakingStudioWidgetState
                   const SizedBox(height: 8),
                   Text(
                     _fromSpeech
-                        ? (widget.isRu
-                              ? 'Совпадение ключевых слов в распознанном тексте: ${overlap.score}% — это не акустическая оценка произношения'
-                              : 'Tanilgan matndagi kalit sözlar mosligi: ${overlap.score}% — bu akustik talaffuz bahosi emas')
-                        : (widget.isRu
-                              ? 'Совпадение ключевых слов в тексте: ${overlap.score}% — это не акустическая оценка произношения'
-                              : 'Yozilgan javobdagi kalit sözlar mosligi: ${overlap.score}% — bu akustik talaffuz bahosi emas'),
+                        ? s.pick(
+                            uz: 'Tanilgan matndagi kalit sözlar mosligi: ${overlap.score}% — bu akustik talaffuz bahosi emas',
+                            ru: 'Совпадение ключевых слов в распознанном тексте: ${overlap.score}% — это не акустическая оценка произношения',
+                            en: 'Recognized speech keyword match: ${overlap.score}% — not an acoustic pronunciation score',
+                          )
+                        : s.pick(
+                            uz: 'Yozilgan javobdagi kalit sözlar mosligi: ${overlap.score}% — bu akustik talaffuz bahosi emas',
+                            ru: 'Совпадение ключевых слов в тексте: ${overlap.score}% — это не акустическая оценка произношения',
+                            en: 'Typed reply keyword match: ${overlap.score}% — not an acoustic pronunciation score',
+                          ),
                     style: Theme.of(context).textTheme.bodySmall?.copyWith(
                       color: c.successText,
                       fontWeight: FontWeight.w700,
@@ -1038,7 +1166,7 @@ class _TurkishSpeakingStudioWidgetState
                   if (overlap.missingWords.isNotEmpty) ...[
                     const SizedBox(height: 4),
                     Text(
-                      '${widget.isRu ? 'Попробуйте также включить' : 'Yana qöşib ayting'}: ${overlap.missingWords.take(4).join(', ')}',
+                      '${s.pick(uz: 'Yana qöşib ayting', ru: 'Попробуйте также включить', en: 'Try also including')}: ${overlap.missingWords.take(4).join(', ')}',
                       style: Theme.of(context).textTheme.labelSmall?.copyWith(
                         color: c.slatefine,
                       ),
@@ -1052,8 +1180,16 @@ class _TurkishSpeakingStudioWidgetState
                     onPressed: () => setState(() => _showModels = !_showModels),
                     child: Text(
                       _showModels
-                          ? (widget.isRu ? 'Скрыть образцы' : 'Namunani yaşiriş')
-                          : (widget.isRu ? 'Образцы ответа' : 'Tabiiy javob namunasi'),
+                          ? s.pick(
+                              uz: 'Namunani yaşiriş',
+                              ru: 'Скрыть образцы',
+                              en: 'Hide sample replies',
+                            )
+                          : s.pick(
+                              uz: 'Tabiiy javob namunasi',
+                              ru: 'Образцы ответа',
+                              en: 'Sample replies',
+                            ),
                     ),
                   ),
                 ),
@@ -1083,20 +1219,29 @@ class TurkishEditorialBadgeWidget extends StatelessWidget {
     super.key,
     required this.editorial,
     required this.isRu,
+    this.localeCode,
   });
 
   final TurkishEditorialStatus? editorial;
   final bool isRu;
+  final String? localeCode;
 
   @override
   Widget build(BuildContext context) {
+    final s = _resolveTurkishStrings(context, isRu, localeCode);
     final approved = editorial?.isHumanApproved == true;
     final color = approved ? const Color(0xFF059669) : const Color(0xFFD97706);
     final label = approved
-        ? (isRu ? 'Одобрено экспертом ✓' : 'Ekspert tasdiqlagan ✓')
-        : (isRu
-            ? 'AI-проверка ✓ · Ожидает эксперта'
-            : 'AI tekşiruvi ✓ · Ekspert tekşiruvi kutilmoqda');
+        ? s.pick(
+            uz: 'Ekspert tasdiqlagan ✓',
+            ru: 'Одобрено экспертом ✓',
+            en: 'Expert reviewed ✓',
+          )
+        : s.pick(
+            uz: 'AI tekşiruvi ✓ · Ekspert tekşiruvi kutilmoqda',
+            ru: 'AI-проверка ✓ · Ожидает эксперта',
+            en: 'AI checked ✓ · Pending expert review',
+          );
 
     return Container(
       key: const Key('turkish_editorial_badge'),
@@ -1135,6 +1280,7 @@ class TurkishLevelExitSummaryCardWidget extends StatelessWidget {
     required this.totalCount,
     required this.domainStats,
     required this.isRu,
+    this.localeCode,
   });
 
   final String cefrLevel;
@@ -1142,10 +1288,12 @@ class TurkishLevelExitSummaryCardWidget extends StatelessWidget {
   final int totalCount;
   final List<({String domain, int passed, int total})> domainStats;
   final bool isRu;
+  final String? localeCode;
 
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
+    final s = _resolveTurkishStrings(context, isRu, localeCode);
     final pct = totalCount > 0 ? ((correctCount / totalCount) * 100).round() : 0;
     final passed = totalCount > 0 && correctCount >= (totalCount * 0.8).ceil();
 
@@ -1166,7 +1314,7 @@ class TurkishLevelExitSummaryCardWidget extends StatelessWidget {
             runSpacing: 6,
             children: [
               Text(
-                'CEFR $cefrLevel · ${isRu ? 'Итог этапа' : 'Daraja sinovi'}',
+                'CEFR $cefrLevel · ${s.pick(uz: 'Daraja sinovi', ru: 'Итог этапа', en: 'Level checkpoint')}',
                 style: Theme.of(context).textTheme.titleSmall?.copyWith(
                   color: const Color(0xFF059669),
                   fontWeight: FontWeight.w800,
@@ -1185,12 +1333,16 @@ class TurkishLevelExitSummaryCardWidget extends StatelessWidget {
           const SizedBox(height: 8),
           Text(
             passed
-                ? (isRu
-                    ? 'Порог ≥ 80% выполнен — этап CEFR $cefrLevel пройден!'
-                    : '≥ 80% talabi bajarildi — CEFR $cefrLevel bosqiçi yakunlandi!')
-                : (isRu
-                    ? 'Для завершения этапа CEFR $cefrLevel необходимо набрать не менее 80%.'
-                    : 'CEFR $cefrLevel bosqiçini yakunlaş uçun kamida 80% natija talab qilinadi.'),
+                ? s.pick(
+                    uz: '≥ 80% talabi bajarildi — CEFR $cefrLevel bosqiçi yakunlandi!',
+                    ru: 'Порог ≥ 80% выполнен — этап CEFR $cefrLevel пройден!',
+                    en: '≥ 80% threshold met — CEFR $cefrLevel stage completed!',
+                  )
+                : s.pick(
+                    uz: 'CEFR $cefrLevel bosqiçini yakunlaş uçun kamida 80% natija talab qilinadi.',
+                    ru: 'Для завершения этапа CEFR $cefrLevel необходимо набрать не менее 80%.',
+                    en: 'At least 80% is required to complete CEFR $cefrLevel.',
+                  ),
             style: Theme.of(context).textTheme.bodyMedium?.copyWith(
               color: passed ? c.successText : c.ink,
               fontWeight: FontWeight.w700,
@@ -1208,6 +1360,7 @@ class TurkishLevelExitSummaryCardWidget extends StatelessWidget {
                       child: TurkishDomainPill(
                         domain: stat.domain,
                         isRu: isRu,
+                        localeCode: s.languageCode,
                       ),
                     ),
                     const SizedBox(width: 8),
@@ -1225,9 +1378,11 @@ class TurkishLevelExitSummaryCardWidget extends StatelessWidget {
           ],
           const SizedBox(height: 6),
           Text(
-            isRu
-                ? 'Это внутренняя проверка этапа BilimYöl (не оценка сертификата TYS).'
-                : 'Bu BilimYöl içki bosqiç tekşiruvi bölib, TYS sertifikat darajasini anglatmaydi.',
+            s.pick(
+              uz: 'Bu BilimYöl içki bosqiç tekşiruvi bölib, TYS sertifikat darajasini anglatmaydi.',
+              ru: 'Это внутренняя проверка этапа BilimYöl (не оценка сертификата TYS).',
+              en: 'This is an internal BilimYöl stage check, not an official TYS certificate rating.',
+            ),
             style: Theme.of(context).textTheme.bodySmall?.copyWith(
               color: c.slatefine,
               fontSize: 11.5,
@@ -1244,68 +1399,94 @@ class TurkishTysResultCardWidget extends StatelessWidget {
     super.key,
     required this.result,
     required this.isRu,
+    this.localeCode,
   });
 
   final TysResult result;
   final bool isRu;
+  final String? localeCode;
 
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
+    final s = _resolveTurkishStrings(context, isRu, localeCode);
     final totalStr = formatTysScore(result.total);
     final isFail =
         result.band == TysBand.belowMinimum || result.band == TysBand.belowB2;
     final headerColor = isFail ? const Color(0xFFE11D48) : const Color(0xFF4F46E5);
 
     final bandLabel = switch (result.band) {
-      TysBand.c1 => 'TYS · C1 (taxminiy)',
-      TysBand.b2 => 'TYS · B2 (taxminiy)',
-      TysBand.belowMinimum =>
-        isRu ? 'TYS · Минимум не выполнен' : 'TYS · Minimal baraj bajarilmadi',
-      TysBand.belowB2 => isRu ? 'TYS · Ниже B2' : 'TYS · B2 dan past',
+      TysBand.c1 => s.pick(
+        uz: 'TYS · C1 (taxminiy)',
+        ru: 'TYS · C1 (taxminiy)',
+        en: 'TYS · C1 (estimated)',
+      ),
+      TysBand.b2 => s.pick(
+        uz: 'TYS · B2 (taxminiy)',
+        ru: 'TYS · B2 (taxminiy)',
+        en: 'TYS · B2 (estimated)',
+      ),
+      TysBand.belowMinimum => s.pick(
+        uz: 'TYS · Minimal baraj bajarilmadi',
+        ru: 'TYS · Минимум не выполнен',
+        en: 'TYS · Section minimum not met',
+      ),
+      TysBand.belowB2 => s.pick(
+        uz: 'TYS · B2 dan past',
+        ru: 'TYS · Ниже B2',
+        en: 'TYS · Below B2',
+      ),
     };
 
-    final failedNames = result.failedMinimums.map((s) => s.name).join(', ');
+    final failedNames = result.failedMinimums.map((sec) => sec.name).join(', ');
     final summary = switch (result.band) {
-      TysBand.c1 => isRu
-          ? 'Ориентировочный уровень TYS C1 ($totalStr/100 · все 4 минимальных порога выполнены)'
-          : 'TYS C1 taxminiy daraja ($totalStr/100 · barça 4 bölim minimumi bajarildi)',
-      TysBand.b2 => isRu
-          ? 'Ориентировочный уровень TYS B2 ($totalStr/100 · все 4 минимальных порога выполнены)'
-          : 'TYS B2 taxminiy daraja ($totalStr/100 · barça 4 bölim minimumi bajarildi)',
-      TysBand.belowMinimum => isRu
-          ? 'Уровень TYS не присваивается: не выполнен минимальный порог ($failedNames), независимо от суммы $totalStr/100.'
-          : 'TYS darajasi berilmaydi: umumiy $totalStr/100 ballga qaramasdan minimal bölim çegarasi bajarilmadi ($failedNames).',
-      TysBand.belowB2 => isRu
-          ? 'Ниже порога TYS B2 ($totalStr/100 < 46) — укрепите слабые навыки.'
-          : 'TYS B2 çegarasidan past ($totalStr/100 < 46) — zaif könikmalarni mustahkamlang.',
+      TysBand.c1 => s.pick(
+        uz: 'TYS C1 taxminiy daraja ($totalStr/100 · barça 4 bölim minimumi bajarildi)',
+        ru: 'Ориентировочный уровень TYS C1 ($totalStr/100 · все 4 минимальных порога выполнены)',
+        en: 'Estimated TYS C1 ($totalStr/100 · all 4 section minimums met)',
+      ),
+      TysBand.b2 => s.pick(
+        uz: 'TYS B2 taxminiy daraja ($totalStr/100 · barça 4 bölim minimumi bajarildi)',
+        ru: 'Ориентировочный уровень TYS B2 ($totalStr/100 · все 4 минимальных порога выполнены)',
+        en: 'Estimated TYS B2 ($totalStr/100 · all 4 section minimums met)',
+      ),
+      TysBand.belowMinimum => s.pick(
+        uz: 'TYS darajasi berilmaydi: umumiy $totalStr/100 ballga qaramasdan minimal bölim çegarasi bajarilmadi ($failedNames).',
+        ru: 'Уровень TYS не присваивается: не выполнен минимальный порог ($failedNames), независимо от суммы $totalStr/100.',
+        en: 'No TYS band awarded: section minimum not met ($failedNames), regardless of total $totalStr/100.',
+      ),
+      TysBand.belowB2 => s.pick(
+        uz: 'TYS B2 çegarasidan past ($totalStr/100 < 46) — zaif könikmalarni mustahkamlang.',
+        ru: 'Ниже порога TYS B2 ($totalStr/100 < 46) — укрепите слабые навыки.',
+        en: 'Below TYS B2 threshold ($totalStr/100 < 46) — strengthen weaker skills.',
+      ),
     };
 
     final rows = <(TysSectionKey, String, double, int, bool)>[
       (
         TysSectionKey.reading,
-        isRu ? 'Чтение (Okuma)' : 'Okuma',
+        s.pick(uz: 'Okuma', ru: 'Чтение (Okuma)', en: 'Reading (Okuma)'),
         result.sectionScores.reading,
         TysOfficialRules.readingMinPoints.toInt(),
         false,
       ),
       (
         TysSectionKey.listening,
-        isRu ? 'Аудирование (Dinleme)' : 'Dinleme',
+        s.pick(uz: 'Dinleme', ru: 'Аудирование (Dinleme)', en: 'Listening (Dinleme)'),
         result.sectionScores.listening,
         TysOfficialRules.listeningMinPoints.toInt(),
         false,
       ),
       (
         TysSectionKey.writing,
-        isRu ? 'Письмо (Yazma)' : 'Yazma',
+        s.pick(uz: 'Yazma', ru: 'Письмо (Yazma)', en: 'Writing (Yazma)'),
         result.sectionScores.writing,
         TysOfficialRules.writingMinPoints.toInt(),
         true,
       ),
       (
         TysSectionKey.speaking,
-        isRu ? 'Говорение (Konuşma)' : 'Konuşma',
+        s.pick(uz: 'Konuşma', ru: 'Говорение (Konuşma)', en: 'Speaking (Konuşma)'),
         result.sectionScores.speaking,
         TysOfficialRules.speakingMinPoints.toInt(),
         true,
@@ -1387,7 +1568,7 @@ class TurkishTysResultCardWidget extends StatelessWidget {
                                   ),
                             ),
                             Text(
-                              '${isRu ? 'мин.' : 'min'} $minVal${selfAssessed ? (isRu ? ' · самооценка' : ' · özini baholaş') : ''}',
+                              '${s.pick(uz: 'min', ru: 'мин.', en: 'min')} $minVal${selfAssessed ? s.pick(uz: ' · özini baholaş', ru: ' · самооценка', en: ' · self-assessed') : ''}',
                               style: Theme.of(context).textTheme.labelSmall
                                   ?.copyWith(
                                     color: failed ? c.errorText : c.slatefine,
@@ -1412,9 +1593,11 @@ class TurkishTysResultCardWidget extends StatelessWidget {
           ],
           const SizedBox(height: 4),
           Text(
-            isRu
-                ? 'Оценочный результат по линейной шкале (не официальная калибровка MTT/Rasch); Yazma и Konuşma рассчитаны на основе самооценки. Не заменяет официальный сертификат TYS (Yunus Emre Enstitüsü, 2026-11-23).'
-                : 'Taxminiy çiziqli şkala (rasmiy MTT/Rasch kalibrlaş emas); Yazma va Konuşma özini baholaş asosida hisoblangan. Yunus Emre Enstitüsü rasmiy TYS sertifikatini almaştirmaydi (2026-11-23 yöriqnoma çegaralari asosida).',
+            s.pick(
+              uz: 'Taxminiy çiziqli şkala (rasmiy MTT/Rasch kalibrlaş emas); Yazma va Konuşma özini baholaş asosida hisoblangan. Yunus Emre Enstitüsü rasmiy TYS sertifikatini almaştirmaydi (2026-11-23 yöriqnoma çegaralari asosida).',
+              ru: 'Оценочный результат по линейной шкале (не официальная калибровка MTT/Rasch); Yazma и Konuşma рассчитаны на основе самооценки. Не заменяет официальный сертификат TYS (Yunus Emre Enstitüsü, 2026-11-23).',
+              en: 'Estimated linear scale (not official MTT/Rasch calibration); Yazma and Konuşma are self-assessed. Does not replace an official Yunus Emre Enstitüsü TYS certificate.',
+            ),
             style: Theme.of(context).textTheme.bodySmall?.copyWith(
               color: c.slatefine,
               fontSize: 11.5,
@@ -1432,10 +1615,12 @@ class TurkishVocabBankWidget extends StatefulWidget {
     super.key,
     required this.bank,
     required this.isRu,
+    this.localeCode,
   });
 
   final TurkishVocabBank bank;
   final bool isRu;
+  final String? localeCode;
 
   @override
   State<TurkishVocabBankWidget> createState() => _TurkishVocabBankWidgetState();
@@ -1477,10 +1662,17 @@ class _TurkishVocabBankWidgetState extends State<TurkishVocabBankWidget> {
       await _player!.play();
     } catch (_) {
       if (mounted) {
+        final s = _resolveTurkishStrings(
+          context,
+          widget.isRu,
+          widget.localeCode,
+        );
         setState(() {
-          _audioNotice = widget.isRu
-              ? 'Это аудио загружается через интернет.'
-              : 'Bu audio internet orqali yuklanadi.';
+          _audioNotice = s.pick(
+            uz: 'Bu audio internet orqali yuklanadi.',
+            ru: 'Это аудио загружается через интернет.',
+            en: 'This audio streams over the internet.',
+          );
         });
       }
     } finally {
@@ -1491,7 +1683,8 @@ class _TurkishVocabBankWidgetState extends State<TurkishVocabBankWidget> {
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
-    final isRu = widget.isRu;
+    final s = _resolveTurkishStrings(context, widget.isRu, widget.localeCode);
+    final isRu = s.isRu;
     final norm = normalizeTurkishTextAnswer(_query);
     final filtered = norm.isEmpty
         ? widget.bank.items
@@ -1510,7 +1703,11 @@ class _TurkishVocabBankWidgetState extends State<TurkishVocabBankWidget> {
     for (final item in filtered) {
       final topic = item.topic.isNotEmpty
           ? item.topic
-          : (isRu ? 'Основная лексика' : 'Asosiy luğat');
+          : s.pick(
+              uz: 'Asosiy luğat',
+              ru: 'Основная лексика',
+              en: 'Core vocabulary',
+            );
       grouped.putIfAbsent(topic, () => <TurkishVocabBankItem>[]).add(item);
     }
 
@@ -1541,7 +1738,11 @@ class _TurkishVocabBankWidgetState extends State<TurkishVocabBankWidget> {
                       borderRadius: BorderRadius.circular(999),
                     ),
                     child: Text(
-                      isRu ? 'Словарный банк' : 'Luğat banki',
+                      s.pick(
+                        uz: 'Luğat banki',
+                        ru: 'Словарный банк',
+                        en: 'Vocabulary bank',
+                      ),
                       style: Theme.of(context).textTheme.labelSmall?.copyWith(
                         color: const Color(0xFFB45309),
                         fontWeight: FontWeight.w800,
@@ -1568,8 +1769,12 @@ class _TurkishVocabBankWidgetState extends State<TurkishVocabBankWidget> {
                   ),
                   label: Text(
                     _playing
-                        ? (isRu ? 'Остановить' : 'Töxtatiş')
-                        : (isRu ? 'Слушать список' : 'Barça sözlar'),
+                        ? s.pick(uz: 'Töxtatiş', ru: 'Остановить', en: 'Stop')
+                        : s.pick(
+                            uz: 'Barça sözlar',
+                            ru: 'Слушать список',
+                            en: 'Listen to list',
+                          ),
                   ),
                 ),
             ],
@@ -1592,9 +1797,11 @@ class _TurkishVocabBankWidgetState extends State<TurkishVocabBankWidget> {
             onChanged: (val) => setState(() => _query = val),
             decoration: InputDecoration(
               prefixIcon: const Icon(Icons.search_rounded, size: 18),
-              hintText: isRu
-                  ? 'Поиск по слову, переводу или теме…'
-                  : 'Söz, tarjima yoki mavzu böyiça qidiriş…',
+              hintText: s.pick(
+                uz: 'Söz, tarjima yoki mavzu böyiça qidiriş…',
+                ru: 'Поиск по слову, переводу или теме…',
+                en: 'Search by word, translation, or topic…',
+              ),
               filled: true,
               fillColor: c.subtle,
               contentPadding: const EdgeInsets.symmetric(
@@ -1614,7 +1821,11 @@ class _TurkishVocabBankWidgetState extends State<TurkishVocabBankWidget> {
           const SizedBox(height: 12),
           if (grouped.isEmpty)
             Text(
-              isRu ? 'Подходящие слова не найдены.' : 'Mos sözlar topilmadi.',
+              s.pick(
+                uz: 'Mos sözlar topilmadi.',
+                ru: 'Подходящие слова не найдены.',
+                en: 'No matching words found.',
+              ),
               style: Theme.of(context).textTheme.bodySmall?.copyWith(
                 color: c.slatefine,
               ),

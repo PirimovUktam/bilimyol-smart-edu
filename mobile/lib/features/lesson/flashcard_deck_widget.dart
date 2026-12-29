@@ -8,6 +8,7 @@ import 'package:google_fonts/google_fonts.dart';
 import '../../app/providers.dart';
 import '../../core/audio/lesson_audio_controller.dart';
 import '../../core/constants/app_colors.dart';
+import '../../core/l10n/app_strings.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
@@ -310,12 +311,10 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
 
   String _resolveLocale(BuildContext context) {
     final explicit = widget.uiLocale;
-    if (explicit == 'ru' || explicit == 'uz') return explicit!;
-    final code = Localizations.maybeLocaleOf(context)?.languageCode;
-    if (code == 'ru' || code == 'uz') return code!;
-    final platformCode =
-        WidgetsBinding.instance.platformDispatcher.locale.languageCode;
-    return platformCode == 'ru' ? 'ru' : 'uz';
+    if (explicit == 'ru' || explicit == 'uz' || explicit == 'en') {
+      return explicit!;
+    }
+    return AppStrings.resolve(context).languageCode;
   }
 
   Future<void> _playCardAudio(LessonFlashcard card) async {
@@ -420,14 +419,18 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
     });
   }
 
-  String _modeLabel(FlashcardStudyMode mode, bool isRu) {
+  String _modeLabel(FlashcardStudyMode mode, AppStrings s) {
     switch (mode) {
       case FlashcardStudyMode.srsDue:
-        return isRu ? 'Следующее повторение (SRS)' : 'Keyingi takrorlaş (SRS)';
+        return s.pick(
+          uz: 'Keyingi takrorlaş (SRS)',
+          ru: 'Следующее повторение (SRS)',
+          en: 'Next review (SRS)',
+        );
       case FlashcardStudyMode.enToNative:
-        return isRu ? 'En → Ru' : 'En → Uz';
+        return s.isRu ? 'En → Ru' : 'En → Uz';
       case FlashcardStudyMode.nativeToEn:
-        return isRu ? 'Ru → En' : 'Uz → En';
+        return s.isRu ? 'Ru → En' : 'Uz → En';
       case FlashcardStudyMode.audioToWord:
         return 'Audio → Word';
       case FlashcardStudyMode.imageToWord:
@@ -437,22 +440,26 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
     }
   }
 
-  String _bucketLabel(String bucket, bool isRu) {
+  String _bucketLabel(String bucket, AppStrings s) {
     switch (bucket) {
       case 'session_next':
-        return isRu ? 'Сейчас ещё раз' : 'Şu darsda';
+        return s.pick(
+          uz: 'Şu darsda',
+          ru: 'Сейчас ещё раз',
+          en: 'Again now',
+        );
       case 'daily':
-        return isRu ? '1 день' : '1 kun';
+        return s.pick(uz: '1 kun', ru: '1 день', en: '1 day');
       case '3_days':
-        return isRu ? '3 дня' : '3 kun';
+        return s.pick(uz: '3 kun', ru: '3 дня', en: '3 days');
       case 'mastered':
-        return isRu ? 'Освоено' : 'Özlaştirildi';
+        return s.pick(uz: 'Özlaştirildi', ru: 'Освоено', en: 'Mastered');
       default:
         return bucket;
     }
   }
 
-  Widget _buildModeSelector(bool isRu) {
+  Widget _buildModeSelector(AppStrings s) {
     final modes = widget.standaloneSrsMode
         ? FlashcardStudyMode.values
         : FlashcardStudyMode.values
@@ -467,7 +474,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
           final selected = _studyMode == mode;
           return ChoiceChip(
             label: Text(
-              _modeLabel(mode, isRu),
+              _modeLabel(mode, s),
               style: GoogleFonts.plusJakartaSans(
                 fontSize: 11.5,
                 fontWeight: FontWeight.w700,
@@ -489,7 +496,8 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
     }
 
     final locale = _resolveLocale(context);
-    final isRu = locale == 'ru';
+    final s = AppStrings.forCode(locale);
+    final isRu = s.isRu;
     final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
     final profile = ref.watch(learnerStateNotifierProvider).valueOrNull;
     final srsMap =
@@ -506,14 +514,16 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              _buildModeSelector(isRu),
+              _buildModeSelector(s),
               Row(
                 children: [
                   Flexible(
                     child: AppBadge(
-                      text: isRu
-                          ? 'Карточки • ${pool.length} / ${pool.length}'
-                          : 'Flashcard • ${pool.length} / ${pool.length}',
+                      text: s.pick(
+                        uz: 'Flashcard • ${pool.length} / ${pool.length}',
+                        ru: 'Карточки • ${pool.length} / ${pool.length}',
+                        en: 'Flashcards • ${pool.length} / ${pool.length}',
+                      ),
                       variant: AppBadgeVariant.emerald,
                       icon: Icon(
                         Icons.check_circle_rounded,
@@ -526,9 +536,11 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
               ),
               const SizedBox(height: 12),
               Text(
-                isRu
-                    ? 'Все карточки повторены!'
-                    : 'Barça kartoçkalar körib çiqildi!',
+                s.pick(
+                  uz: 'Barça kartoçkalar körib çiqildi!',
+                  ru: 'Все карточки повторены!',
+                  en: 'All flashcards reviewed!',
+                ),
                 style: GoogleFonts.plusJakartaSans(
                   fontSize: 16,
                   fontWeight: FontWeight.w800,
@@ -537,9 +549,11 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
               ),
               const SizedBox(height: 6),
               Text(
-                isRu
-                    ? 'Все карточки для текущего интервала SRS повторены. Вы можете запустить случайную тренировку или перейти к уроку.'
-                    : 'Joriy SRS navbatidagi barça kartoçkalar bajarildi. Tasodifiy maşqni boşlaşingiz yoki keyingi qadamga ötişingiz mumkin.',
+                s.pick(
+                  uz: 'Joriy SRS navbatidagi barça kartoçkalar bajarildi. Tasodifiy maşqni boşlaşingiz yoki keyingi qadamga ötişingiz mumkin.',
+                  ru: 'Все карточки для текущего интервала SRS повторены. Вы можете запустить случайную тренировку или перейти к уроку.',
+                  en: 'All cards due for this SRS interval are done. Start a random review or move on to the next step.',
+                ),
                 style: GoogleFonts.plusJakartaSans(
                   fontSize: 13,
                   height: 1.4,
@@ -552,16 +566,22 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                 runSpacing: 10,
                 children: [
                   AppButton(
-                    text: isRu
-                        ? 'Случайная тренировка'
-                        : 'Tasodifiy maşq',
+                    text: s.pick(
+                      uz: 'Tasodifiy maşq',
+                      ru: 'Случайная тренировка',
+                      en: 'Random practice',
+                    ),
                     variant: AppButtonVariant.primary,
                     onPressed: () =>
                         _selectStudyMode(FlashcardStudyMode.randomPractice),
                   ),
                   if (!widget.standaloneSrsMode)
                     AppButton(
-                      text: isRu ? 'Повторить снова' : 'Qayta takrorlaş',
+                      text: s.pick(
+                        uz: 'Qayta takrorlaş',
+                        ru: 'Повторить снова',
+                        en: 'Review again',
+                      ),
                       variant: AppButtonVariant.outline,
                       onPressed: _resetDeck,
                     ),
@@ -591,12 +611,16 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
         ? meaning
         : hideFrontTextBeforeReveal
         ? (isAudioPrompt
-              ? (isRu
-                    ? 'Прослушайте и вспомните слово'
-                    : 'Audioni tinglab sözni toping')
-              : (isRu
-                    ? 'Посмотрите на картинку и вспомните слово'
-                    : 'Rasmga qarab sözni toping'))
+              ? s.pick(
+                  uz: 'Audioni tinglab sözni toping',
+                  ru: 'Прослушайте и вспомните слово',
+                  en: 'Listen and recall the word',
+                )
+              : s.pick(
+                  uz: 'Rasmga qarab sözni toping',
+                  ru: 'Посмотрите на картинку и вспомните слово',
+                  en: 'Look at the picture and recall the word',
+                ))
         : card.front;
     final answerHeading = isNativePrompt
         ? card.front
@@ -618,9 +642,11 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
               crossAxisAlignment: WrapCrossAlignment.center,
               children: [
                 AppBadge(
-                  text: isRu
-                      ? 'Карточки • ${_reviewedIds.length}/$total'
-                      : 'Flashcard • ${_reviewedIds.length}/$total',
+                  text: s.pick(
+                    uz: 'Flashcard • ${_reviewedIds.length}/$total',
+                    ru: 'Карточки • ${_reviewedIds.length}/$total',
+                    en: 'Flashcards • ${_reviewedIds.length}/$total',
+                  ),
                   variant: AppBadgeVariant.blue,
                 ),
                 if (card.cefrLevel != null && card.cefrLevel!.isNotEmpty)
@@ -630,9 +656,11 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                   ),
                 if (srsRecord != null)
                   AppBadge(
-                    text: isRu
-                        ? 'Повт.: ${srsRecord.reviewCount} • ${_bucketLabel(srsRecord.nextReviewBucket, true)}'
-                        : 'Takrorlaş: ${srsRecord.reviewCount} • ${_bucketLabel(srsRecord.nextReviewBucket, false)}',
+                    text: s.pick(
+                      uz: 'Takrorlaş: ${srsRecord.reviewCount} • ${_bucketLabel(srsRecord.nextReviewBucket, s)}',
+                      ru: 'Повт.: ${srsRecord.reviewCount} • ${_bucketLabel(srsRecord.nextReviewBucket, s)}',
+                      en: 'Reviews: ${srsRecord.reviewCount} • ${_bucketLabel(srsRecord.nextReviewBucket, s)}',
+                    ),
                     variant: srsRecord.status == 'remembered'
                         ? AppBadgeVariant.emerald
                         : AppBadgeVariant.amber,
@@ -740,17 +768,21 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                   const SizedBox(width: 8),
                   Semantics(
                     button: true,
-                    label: isRu
-                        ? 'Прослушать произношение'
-                        : 'Talaffuzni tinglaş',
+                    label: s.pick(
+                      uz: 'Talaffuzni tinglaş',
+                      ru: 'Прослушать произношение',
+                      en: 'Listen to pronunciation',
+                    ),
                     child: IconButton.filledTonal(
                       style: IconButton.styleFrom(
                         minimumSize: const Size(48, 48),
                         backgroundColor: AppColors.primaryTint(context),
                       ),
-                      tooltip: isRu
-                          ? 'Прослушать произношение'
-                          : 'Talaffuzni tinglaş',
+                      tooltip: s.pick(
+                        uz: 'Talaffuzni tinglaş',
+                        ru: 'Прослушать произношение',
+                        en: 'Listen to pronunciation',
+                      ),
                       onPressed: () => _playCardAudio(card),
                       icon: Icon(
                         Icons.volume_up_rounded,
@@ -766,9 +798,11 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
               const SizedBox(height: 6),
               Text(
                 _audioState.localizedErrorMessage(locale) ??
-                    (isRu
-                        ? 'Аудио недоступно.'
-                        : 'Talaffuz audiosini ijro etib bölmadi.'),
+                    s.pick(
+                      uz: 'Talaffuz audiosini ijro etib bölmadi.',
+                      ru: 'Аудио недоступно.',
+                      en: 'Pronunciation audio is unavailable.',
+                    ),
                 style: GoogleFonts.plusJakartaSans(
                   fontSize: 12,
                   color: Theme.of(context).colorScheme.error,
@@ -781,7 +815,11 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
 
             if (!_isRevealed)
               AppButton(
-                text: isRu ? 'Показать ответ' : 'Javobni köriş',
+                text: s.pick(
+                  uz: 'Javobni köriş',
+                  ru: 'Показать ответ',
+                  en: 'Show answer',
+                ),
                 isFullWidth: true,
                 leftIcon: const Icon(
                   Icons.visibility_rounded,
@@ -861,14 +899,22 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     AppButton(
-                      text: isRu ? 'Повторить ещё' : 'Yana maşq qilaman',
+                      text: s.pick(
+                        uz: 'Yana maşq qilaman',
+                        ru: 'Повторить ещё',
+                        en: 'Practice again',
+                      ),
                       variant: AppButtonVariant.outline,
                       isFullWidth: true,
                       onPressed: _markNeedPractice,
                     ),
                     const SizedBox(height: 10),
                     AppButton(
-                      text: isRu ? 'Запомнил(а)' : 'Eslab qoldim',
+                      text: s.pick(
+                        uz: 'Eslab qoldim',
+                        ru: 'Запомнил(а)',
+                        en: 'Got it',
+                      ),
                       variant: AppButtonVariant.secondary,
                       isFullWidth: true,
                       onPressed: _markRemembered,
@@ -880,7 +926,11 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                   children: [
                     Expanded(
                       child: AppButton(
-                        text: isRu ? 'Повторить ещё' : 'Yana maşq qilaman',
+                        text: s.pick(
+                          uz: 'Yana maşq qilaman',
+                          ru: 'Повторить ещё',
+                          en: 'Practice again',
+                        ),
                         variant: AppButtonVariant.outline,
                         onPressed: _markNeedPractice,
                       ),
@@ -888,7 +938,11 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                     const SizedBox(width: 10),
                     Expanded(
                       child: AppButton(
-                        text: isRu ? 'Запомнил(а)' : 'Eslab qoldim',
+                        text: s.pick(
+                          uz: 'Eslab qoldim',
+                          ru: 'Запомнил(а)',
+                          en: 'Got it',
+                        ),
                         variant: AppButtonVariant.secondary,
                         onPressed: _markRemembered,
                       ),
@@ -897,7 +951,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                 ),
             ],
             const SizedBox(height: 12),
-            _buildModeSelector(isRu),
+            _buildModeSelector(s),
           ],
         ),
       ),

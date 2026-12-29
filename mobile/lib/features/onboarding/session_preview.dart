@@ -29,8 +29,7 @@ class SessionPreview extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final state = ref.watch(roadmapStateNotifierProvider);
     final path = state.valueOrNull;
-    final ru = strings.isRu;
-    final locale = ru ? 'ru' : 'uz';
+    final locale = strings.contentLanguageCode;
     final first = pendingFoundationLesson(course, profile);
     final rows = <String>[];
     final included = <String>{};
@@ -90,8 +89,16 @@ class SessionPreview extends ConsumerWidget {
       }
     }
     final heading = sample
-        ? (ru ? 'Пример плана для начинающих' : 'Boşlanğiç reja namunasi')
-        : (ru ? 'Первое занятие' : 'Birinçi maşğulot');
+        ? strings.pick(
+            uz: 'Boşlanğiç reja namunasi',
+            ru: 'Пример плана для начинающих',
+            en: 'Sample beginner plan',
+          )
+        : strings.pick(
+            uz: 'Birinçi maşğulot',
+            ru: 'Первое занятие',
+            en: 'First session',
+          );
     final colors = Theme.of(context).colorScheme;
     return Container(
       padding: const EdgeInsets.all(16),
@@ -154,7 +161,11 @@ class SessionPreview extends ConsumerWidget {
             )
           else if (rows.isEmpty)
             Text(
-              ru ? 'Новых уроков пока нет.' : 'Hozirça yangi dars yöq.',
+              strings.pick(
+                uz: 'Hozirça yangi dars yöq.',
+                ru: 'Новых уроков пока нет.',
+                en: 'No new lessons yet.',
+              ),
               style: TextStyle(color: colors.onSurface),
             ),
         ],

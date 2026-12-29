@@ -39,16 +39,8 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
   bool _passwordVisible = false;
   String? _errorMsg;
 
-  static AppStrings _resolveStrings(BuildContext context) {
-    final localized = Localizations.of<AppStrings>(context, AppStrings);
-    if (localized != null) return localized;
-    final appLang = Localizations.maybeLocaleOf(context)?.languageCode;
-    if (appLang == 'ru') return AppStrings.ru;
-    if (appLang == 'uz') return AppStrings.uz;
-    return WidgetsBinding.instance.platformDispatcher.locale.languageCode == 'ru'
-        ? AppStrings.ru
-        : AppStrings.uz;
-  }
+  static AppStrings _resolveStrings(BuildContext context) =>
+      AppStrings.resolve(context);
 
   @override
   void initState() {
@@ -227,6 +219,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
     final s = _resolveStrings(context);
+    final settings = ref.watch(appSettingsProvider);
 
     return Scaffold(
       body: SafeArea(
@@ -239,22 +232,78 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  const SizedBox(height: 6),
-                  Center(
-                    child: Column(
-                      children: [
-                        const BilimYolLogo(size: 38),
-                        const SizedBox(height: 6),
-                        Text(
-                          s.authTagline,
-                          textAlign: TextAlign.center,
-                          style: AppTypography.ui(
-                            fontSize: 12.5,
-                            fontWeight: FontWeight.w600,
-                            color: c.slatefine,
+                  Row(
+                    crossAxisAlignment: CrossAxisAlignment.center,
+                    children: [
+                      const Expanded(
+                        child: Align(
+                          alignment: Alignment.centerLeft,
+                          child: BilimYolLogo(size: 38),
+                        ),
+                      ),
+                      const SizedBox(width: 8),
+                      Tooltip(
+                        message: s.tourLanguageToggleTooltip,
+                        child: InkWell(
+                          key: const Key('login_language_toggle'),
+                          borderRadius: BorderRadius.circular(999),
+                          onTap: () {
+                            final next = switch (settings.localeCode) {
+                              'uz' => 'ru',
+                              'ru' => 'en',
+                              _ => 'uz',
+                            };
+                            ref
+                                .read(appSettingsProvider.notifier)
+                                .setLocale(next);
+                          },
+                          child: Container(
+                            constraints: const BoxConstraints(
+                              minWidth: 44,
+                              minHeight: 44,
+                            ),
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 12,
+                              vertical: 8,
+                            ),
+                            decoration: BoxDecoration(
+                              color: c.subtle,
+                              borderRadius: BorderRadius.circular(999),
+                              border: Border.all(color: c.hairline),
+                            ),
+                            child: Row(
+                              mainAxisSize: MainAxisSize.min,
+                              mainAxisAlignment: MainAxisAlignment.center,
+                              children: [
+                                Icon(
+                                  Icons.language_rounded,
+                                  size: 15,
+                                  color: c.ink,
+                                ),
+                                const SizedBox(width: 5),
+                                Text(
+                                  settings.localeCode.toUpperCase(),
+                                  style: AppTypography.mono(
+                                    fontSize: 12,
+                                    fontWeight: FontWeight.w800,
+                                    color: c.ink,
+                                  ),
+                                ),
+                              ],
+                            ),
                           ),
                         ),
-                      ],
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 6),
+                  Text(
+                    s.authTagline,
+                    textAlign: TextAlign.left,
+                    style: AppTypography.ui(
+                      fontSize: 12.5,
+                      fontWeight: FontWeight.w600,
+                      color: c.slatefine,
                     ),
                   ),
                   const SizedBox(height: 16),

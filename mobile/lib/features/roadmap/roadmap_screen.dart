@@ -44,18 +44,6 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
     });
   }
 
-  String _resolveLang(BuildContext context) {
-    if (Localizations.of<AppStrings>(context, AppStrings) case final strings?) {
-      return strings.isRu ? 'ru' : 'uz';
-    }
-    final locCode = Localizations.maybeLocaleOf(context)?.languageCode;
-    final platformCode =
-        WidgetsBinding.instance.platformDispatcher.locale.languageCode;
-    return (locCode == 'ru' || (locCode != 'uz' && platformCode == 'ru'))
-        ? 'ru'
-        : 'uz';
-  }
-
   List<LessonFlashcard> _unlockedEnglishFlashcards(
     CourseFlashcardCatalog catalog,
     List<LearningPathNode> nodes,
@@ -136,7 +124,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
     List<LessonFlashcard> unlockedFlashcards, {
     String courseId = 'course_eng_01',
   }) {
-    final isRu = lang == 'ru';
+    final s = AppStrings.forCode(lang);
     showModalBottomSheet<void>(
       context: context,
       isScrollControlled: true,
@@ -160,7 +148,11 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                   children: [
                     Expanded(
                       child: Text(
-                        isRu ? 'Повторение SRS' : 'SRS Takrorlaş',
+                        s.pick(
+                          uz: 'SRS Takrorlaş',
+                          ru: 'Повторение SRS',
+                          en: 'SRS Review',
+                        ),
                         style: AppTypography.ui(
                           fontSize: 18,
                           fontWeight: FontWeight.w800,
@@ -196,17 +188,21 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
     Map<String, LearningPathNode> nodeById,
     String lang,
   ) {
-    final isRu = lang == 'ru';
+    final s = AppStrings.forCode(lang);
     final prereqLabels = node.prerequisites
         .map((id) => nodeById[id]?.localizedTitle(lang) ?? id)
         .toList();
     final msg = prereqLabels.isEmpty
-        ? (isRu
-              ? 'Этот этап пока заблокирован.'
-              : 'Bu bosqiç hozirça bloklangan.')
-        : (isRu
-              ? 'Сначала завершите: ${prereqLabels.join(', ')}'
-              : 'Avval oldingi bosqiçni yakunlang: ${prereqLabels.join(', ')}');
+        ? s.pick(
+            uz: 'Bu bosqiç hozirça bloklangan.',
+            ru: 'Этот этап пока заблокирован.',
+            en: 'This stage is currently locked.',
+          )
+        : s.pick(
+            uz: 'Avval oldingi bosqiçni yakunlang: ${prereqLabels.join(', ')}',
+            ru: 'Сначала завершите: ${prereqLabels.join(', ')}',
+            en: 'Complete first: ${prereqLabels.join(', ')}',
+          );
     ScaffoldMessenger.of(context)
       ..hideCurrentSnackBar()
       ..showSnackBar(SnackBar(content: Text(msg)));
@@ -215,16 +211,18 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
   void _showLockedCefrSnackBar(
     BuildContext context,
     CefrLevelSkeleton level,
-    bool isRu, {
+    String lang, {
     bool isUpcoming = false,
     Map<String, LearningPathNode> nodeById = const {},
   }) {
-    final lang = isRu ? 'ru' : 'uz';
+    final s = AppStrings.forCode(lang);
     final String msg;
     if (isUpcoming) {
-      msg = isRu
-          ? 'Уровень ${level.cefrLevel} появится в следующем обновлении.'
-          : '${level.cefrLevel} bosqiçi keyingi yangilanişda qöşiladi.';
+      msg = s.pick(
+        uz: '${level.cefrLevel} bosqiçi keyingi yangilanişda qöşiladi.',
+        ru: 'Уровень ${level.cefrLevel} появится в следующем обновлении.',
+        en: 'Level ${level.cefrLevel} will arrive in a future update.',
+      );
     } else {
       final prereqTitles = level.prerequisites
           .map((id) => nodeById[id]?.localizedTitle(lang))
@@ -232,11 +230,17 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
           .where((t) => t.trim().isNotEmpty)
           .toList();
       final prereqText = prereqTitles.isEmpty
-          ? (isRu ? 'предыдущий уровень' : 'oldingi bosqiçni')
+          ? s.pick(
+              uz: 'oldingi bosqiçni',
+              ru: 'предыдущий уровень',
+              en: 'the previous level',
+            )
           : prereqTitles.join(', ');
-      msg = isRu
-          ? 'Уровень ${level.cefrLevel} заблокирован. Сначала завершите: $prereqText'
-          : '${level.cefrLevel} darajasi bloklangan. Avval oldingi bosqiçni yakunlang: $prereqText';
+      msg = s.pick(
+        uz: '${level.cefrLevel} darajasi bloklangan. Avval oldingi bosqiçni yakunlang: $prereqText',
+        ru: 'Уровень ${level.cefrLevel} заблокирован. Сначала завершите: $prereqText',
+        en: 'Level ${level.cefrLevel} is locked. Complete first: $prereqText',
+      );
     }
     ScaffoldMessenger.of(context)
       ..hideCurrentSnackBar()
@@ -246,11 +250,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
-    final lang = _resolveLang(context);
-    final isRu = lang == 'ru';
-    final s =
-        Localizations.of<AppStrings>(context, AppStrings) ??
-        AppStrings.forCode(lang);
+    final s = AppStrings.resolve(context);
+    final lang = s.languageCode;
     final courseState = ref.watch(courseStateNotifierProvider);
     final activeCourse = courseState.activeCourse;
     final roadmapAsync = ref.watch(roadmapStateNotifierProvider);
@@ -264,7 +265,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
       appBar: AppBar(
         toolbarHeight: isLargeText ? 144 : null,
         title: Text(
-          isRu ? 'Мой учебный путь' : s.myRoadmapTitle,
+          s.isRu ? 'Мой учебный путь' : s.myRoadmapTitle,
           softWrap: true,
           maxLines: isLargeText ? null : 1,
           overflow: isLargeText ? TextOverflow.visible : TextOverflow.ellipsis,
@@ -300,9 +301,11 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                       alignment: Alignment.centerLeft,
                       child: AppBadge(
                         key: const Key('admin_unlock_roadmap_badge'),
-                        text: isRu
-                            ? 'Режим администратора · Все темы открыты'
-                            : 'Admin rejim · Barça mavzular oçiq',
+                        text: s.pick(
+                          uz: 'Admin rejim · Barça mavzular oçiq',
+                          ru: 'Режим администратора · Все темы открыты',
+                          en: 'Admin mode · All topics unlocked',
+                        ),
                         variant: AppBadgeVariant.blue,
                       ),
                     ),
@@ -675,38 +678,56 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
             index: 0,
             child: EdTechSectionHeader(
               pillText: isPhysics
-                  ? (lang == 'ru'
-                        ? '8 модулей · ${nodes.where((n) => !n.isCheckpoint).length} уроков · Виртуальная лаборатория'
-                        : '8 modul · ${nodes.where((n) => !n.isCheckpoint).length} dars · Virtual Lab')
+                  ? s.pick(
+                      uz: '8 modul · ${nodes.where((n) => !n.isCheckpoint).length} dars · Virtual Lab',
+                      ru: '8 модулей · ${nodes.where((n) => !n.isCheckpoint).length} уроков · Виртуальная лаборатория',
+                      en: '8 modules · ${nodes.where((n) => !n.isCheckpoint).length} lessons · Virtual Lab',
+                    )
                   : isTurkish
-                  ? (lang == 'ru'
-                        ? 'A1–B2 базовый + C1–C2 вводный и TYS B2–C1 · 7 модулей'
-                        : 'A1–B2 asosiy + C1–C2 kiriş va TYS B2–C1 · 7 modul')
-                  : (lang == 'ru'
-                        ? '11 модулей · 50 уроков'
-                        : '11 modul · 50 dars'),
+                  ? s.pick(
+                      uz: 'A1–B2 asosiy + C1–C2 kiriş va TYS B2–C1 · 7 modul',
+                      ru: 'A1–B2 базовый + C1–C2 вводный и TYS B2–C1 · 7 модулей',
+                      en: 'A1–B2 core + C1–C2 intro & TYS B2–C1 · 7 modules',
+                    )
+                  : s.pick(
+                      uz: '11 modul · 50 dars',
+                      ru: '11 модулей · 50 уроков',
+                      en: '11 modules · 50 lessons',
+                    ),
               title: isPhysics
-                  ? (lang == 'ru'
-                        ? 'Физика: с нуля до A+'
-                        : 'Fizika: 0 dan Milliy Sertifikat A+ gacha')
+                  ? s.pick(
+                      uz: 'Fizika: 0 dan Milliy Sertifikat A+ gacha',
+                      ru: 'Физика: с нуля до A+',
+                      en: 'Physics: from zero to A+',
+                    )
                   : isTurkish
-                  ? (lang == 'ru'
-                        ? 'Турецкий язык: A1–B2, вводный C1–C2 и TYS'
-                        : 'Turk tili: A1–B2 asosiy, C1–C2 kiriş va TYS')
-                  : (lang == 'ru'
-                        ? 'Компьютерная грамотность'
-                        : 'Kompyuter savodxonligi'),
+                  ? s.pick(
+                      uz: 'Turk tili: A1–B2 asosiy, C1–C2 kiriş va TYS',
+                      ru: 'Турецкий язык: A1–B2, вводный C1–C2 и TYS',
+                      en: 'Turkish: A1–B2 core, C1–C2 intro & TYS',
+                    )
+                  : s.pick(
+                      uz: 'Kompyuter savodxonligi',
+                      ru: 'Компьютерная грамотность',
+                      en: 'Computer Literacy',
+                    ),
               subtitle: isPhysics
-                  ? (lang == 'ru'
-                        ? 'Явления, виртуальные эксперименты, графики, формулы СИ и задачи Национального сертификата.'
-                        : 'Fizik hodisalar, virtual tajribalar, jonli grafiklar, SI formulalari va Milliy sertifikat masalalari.')
+                  ? s.pick(
+                      uz: 'Fizik hodisalar, virtual tajribalar, jonli grafiklar, SI formulalari va Milliy sertifikat masalalari.',
+                      ru: 'Явления, виртуальные эксперименты, графики, формулы СИ и задачи Национального сертификата.',
+                      en: 'Physical phenomena, virtual labs, live graphs, SI formulas, and National Certificate problems.',
+                    )
                   : isTurkish
-                  ? (lang == 'ru'
-                        ? 'Живые диалоги, нейронное аудио, визуализатор аффиксов, карусели и полный 180-мин пробный TYS (43 урока; C1–C2 — вводные модули).'
-                        : 'Jonli dialoglar, neyral audio, qöşimçalar vizualizatori, karusellar va töliq 180 daqiqalik TYS mock (43 dars; C1–C2 kiriş bosqiçlari).')
-                  : (lang == 'ru'
-                        ? 'Освойте компьютер с нуля: Windows, файлы, интернет и цифровая безопасность.'
-                        : 'Noldan boşlab kompyuter, Windows, fayllar, internet va raqamli xavfsizlikni örganing.'),
+                  ? s.pick(
+                      uz: 'Jonli dialoglar, neyral audio, qöşimçalar vizualizatori, karusellar va töliq 180 daqiqalik TYS mock (43 dars; C1–C2 kiriş bosqiçlari).',
+                      ru: 'Живые диалоги, нейронное аудио, визуализатор аффиксов, карусели и полный 180-мин пробный TYS (43 урока; C1–C2 — вводные модули).',
+                      en: 'Dialogues, neural audio, suffix visualizer, carousels, and a full 180-min TYS mock (43 lessons; C1–C2 intro modules).',
+                    )
+                  : s.pick(
+                      uz: 'Noldan boşlab kompyuter, Windows, fayllar, internet va raqamli xavfsizlikni örganing.',
+                      ru: 'Освойте компьютер с нуля: Windows, файлы, интернет и цифровая безопасность.',
+                      en: 'Learn computers from scratch: Windows, files, the internet, and digital safety.',
+                    ),
             ),
           ),
           const SizedBox(height: 14),
@@ -719,9 +740,11 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                   alignment: WrapAlignment.spaceBetween,
                   children: [
                     Text(
-                      lang == 'ru'
-                          ? 'Прогресс курса'
-                          : 'Kurs böyiça progress',
+                      s.pick(
+                        uz: 'Kurs böyiça progress',
+                        ru: 'Прогресс курса',
+                        en: 'Course progress',
+                      ),
                       style: AppTypography.ui(
                         fontSize: 13.5,
                         fontWeight: FontWeight.w700,
@@ -758,39 +781,46 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
             AppCard(
               key: const ValueKey('turkish_srs_flashcard_hub'),
               padding: const EdgeInsets.all(14),
-              child: Row(
-                children: [
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          lang == 'ru'
-                              ? 'Визуальный словарь и аудио-карточки (SRS)'
-                              : 'Turkça vizual luğat va audio kartalar (SRS)',
-                          style: AppTypography.ui(
-                            fontSize: 13.5,
-                            fontWeight: FontWeight.w800,
-                            color: c.ink,
-                          ),
+              child: Builder(
+                builder: (context) {
+                  final isLargeText =
+                      MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
+                  final srsDetails = Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        s.pick(
+                          uz: 'Turkça vizual luğat va audio kartalar (SRS)',
+                          ru: 'Визуальный словарь и аудио-карточки (SRS)',
+                          en: 'Visual vocabulary & audio flashcards (SRS)',
                         ),
-                        const SizedBox(height: 2),
-                        Text(
-                          lang == 'ru'
-                              ? '${turkishCatalog.cards.length} карточек A1–C2 • ${unlockedTurkishFlashcards.length} открыто'
-                              : 'A1–C2 böyiça ${turkishCatalog.cards.length} ta flashcard • ${unlockedTurkishFlashcards.length} ta oçiq',
-                          style: AppTypography.ui(
-                            fontSize: 11.5,
-                            color: c.graphite,
-                          ),
+                        style: AppTypography.ui(
+                          fontSize: 13.5,
+                          fontWeight: FontWeight.w800,
+                          color: c.ink,
                         ),
-                      ],
-                    ),
-                  ),
-                  const SizedBox(width: 10),
-                  AppButton(
+                      ),
+                      const SizedBox(height: 2),
+                      Text(
+                        s.pick(
+                          uz: 'A1–C2 böyiça ${turkishCatalog.cards.length} ta flashcard • ${unlockedTurkishFlashcards.length} ta oçiq',
+                          ru: '${turkishCatalog.cards.length} карточек A1–C2 • ${unlockedTurkishFlashcards.length} открыто',
+                          en: '${turkishCatalog.cards.length} cards A1–C2 • ${unlockedTurkishFlashcards.length} unlocked',
+                        ),
+                        style: AppTypography.ui(
+                          fontSize: 11.5,
+                          color: c.graphite,
+                        ),
+                      ),
+                    ],
+                  );
+                  final srsButton = AppButton(
                     key: const ValueKey('turkish_open_srs_button'),
-                    text: lang == 'ru' ? 'Повторение SRS' : 'SRS Takrorlaş',
+                    text: s.pick(
+                      uz: 'SRS Takrorlaş',
+                      ru: 'Повторение SRS',
+                      en: 'SRS Review',
+                    ),
                     size: AppButtonSize.small,
                     variant: AppButtonVariant.secondary,
                     onPressed: () => _openSrsFlashcardsModal(
@@ -800,8 +830,25 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                       unlockedTurkishFlashcards,
                       courseId: catalogTurkishCourseId,
                     ),
-                  ),
-                ],
+                  );
+                  if (isLargeText) {
+                    return Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        srsDetails,
+                        const SizedBox(height: 12),
+                        srsButton,
+                      ],
+                    );
+                  }
+                  return Row(
+                    children: [
+                      Expanded(child: srsDetails),
+                      const SizedBox(width: 10),
+                      srsButton,
+                    ],
+                  );
+                },
               ),
             ),
           ],
@@ -818,9 +865,11 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        lang == 'ru'
-                            ? 'Формулы и законы СИ — интервальное повторение (SRS)'
-                            : 'Fizika formula va SI birliklari — SRS takrorlaş',
+                        s.pick(
+                          uz: 'Fizika formula va SI birliklari — SRS takrorlaş',
+                          ru: 'Формулы и законы СИ — интервальное повторение (SRS)',
+                          en: 'Physics formulas & SI units — SRS review',
+                        ),
                         style: AppTypography.ui(
                           fontSize: 13.5,
                           fontWeight: FontWeight.w800,
@@ -829,9 +878,11 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                       ),
                       const SizedBox(height: 2),
                       Text(
-                        lang == 'ru'
-                            ? '${physicsCatalog.cards.length} карточек по 8 модулям • ${unlockedPhysicsFlashcards.length} открыто'
-                            : '8 modul böyiça ${physicsCatalog.cards.length} ta flashcard • ${unlockedPhysicsFlashcards.length} ta oçiq',
+                        s.pick(
+                          uz: '8 modul böyiça ${physicsCatalog.cards.length} ta flashcard • ${unlockedPhysicsFlashcards.length} ta oçiq',
+                          ru: '${physicsCatalog.cards.length} карточек по 8 модулям • ${unlockedPhysicsFlashcards.length} открыто',
+                          en: '${physicsCatalog.cards.length} cards across 8 modules • ${unlockedPhysicsFlashcards.length} unlocked',
+                        ),
                         style: AppTypography.ui(
                           fontSize: 11.5,
                           color: c.graphite,
@@ -841,7 +892,11 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                   );
                   final srsButton = AppButton(
                     key: const ValueKey('physics_open_srs_button'),
-                    text: lang == 'ru' ? 'Повторение SRS' : 'SRS Takrorlaş',
+                    text: s.pick(
+                      uz: 'SRS Takrorlaş',
+                      ru: 'Повторение SRS',
+                      en: 'SRS Review',
+                    ),
                     size: AppButtonSize.small,
                     variant: AppButtonVariant.secondary,
                     onPressed: () => _openSrsFlashcardsModal(
@@ -885,9 +940,11 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                     crossAxisAlignment: WrapCrossAlignment.center,
                     children: [
                       AppBadge(
-                        text: lang == 'ru'
-                            ? 'Модуль ${moduleIndex + 1}'
-                            : '${moduleIndex + 1}-modul',
+                        text: s.pick(
+                          uz: '${moduleIndex + 1}-modul',
+                          ru: 'Модуль ${moduleIndex + 1}',
+                          en: 'Module ${moduleIndex + 1}',
+                        ),
                         variant: AppBadgeVariant.blue,
                       ),
                       Text(
@@ -941,7 +998,6 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
     List<LearningPathNode> nodes,
     String lang,
   ) {
-    final isRu = lang == 'ru';
     final profile = ref.watch(learnerStateNotifierProvider).valueOrNull;
     final placementCefr = profile?.placementCefrByCourse['course_eng_01'];
     final placementScore = profile?.placementScoreByCourse['course_eng_01'];
@@ -974,29 +1030,45 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
 
     String entryLessonTitle(String cefr) {
       if (cefr == 'A2') {
-        return isRu ? 'Транспорт и ориентирование' : 'Transport va yöl söraş';
+        return s.pick(
+          uz: 'Transport va yöl söraş',
+          ru: 'Транспорт и ориентирование',
+          en: 'Transport and asking for directions',
+        );
       }
       if (cefr == 'B1') {
-        return isRu
-            ? 'Поездки и опыт: Present Perfect и Past Simple'
-            : 'Sayohat logistikasi: Present Perfect vs Past Simple';
+        return s.pick(
+          uz: 'Sayohat logistikasi: Present Perfect vs Past Simple',
+          ru: 'Поездки и опыт: Present Perfect и Past Simple',
+          en: 'Travel logistics: Present Perfect vs Past Simple',
+        );
       }
       if (cefr == 'B2') {
-        return isRu
-            ? 'Собеседование и доказательства опыта'
-            : 'Intervyu dalillari: Third Conditional va Passive';
+        return s.pick(
+          uz: 'Intervyu dalillari: Third Conditional va Passive',
+          ru: 'Собеседование и доказательства опыта',
+          en: 'Interview evidence: Third Conditional & Passive',
+        );
       }
       if (cefr == 'C1') {
-        return isRu
-            ? 'Академический семинар: подтекст и инверсия'
-            : 'Akademik seminar: Yaşirin munosabat va inversiya';
+        return s.pick(
+          uz: 'Akademik seminar: Yaşirin munosabat va inversiya',
+          ru: 'Академический семинар: подтекст и инверсия',
+          en: 'Academic seminar: Subtext & inversion',
+        );
       }
       if (cefr == 'C2') {
-        return isRu
-            ? 'Дипломатические переговоры и нюансы смысла'
-            : 'Diplomatik muzokara: Were/Should inversiyasi';
+        return s.pick(
+          uz: 'Diplomatik muzokara: Were/Should inversiyasi',
+          ru: 'Дипломатические переговоры и нюансы смысла',
+          en: 'Diplomatic negotiation: Were/Should inversion',
+        );
       }
-      return isRu ? 'Первые английские слова' : 'Birinçi inglizça sözlar';
+      return s.pick(
+        uz: 'Birinçi inglizça sözlar',
+        ru: 'Первые английские слова',
+        en: 'First English words',
+      );
     }
 
     return SingleChildScrollView(
@@ -1007,15 +1079,21 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
           EdTechReveal(
             index: 0,
             child: EdTechSectionHeader(
-              pillText: isRu
-                  ? 'Маршрут CEFR $wiredRangeLabel'
-                  : 'CEFR $wiredRangeLabel marşruti',
-              title: isRu
-                  ? 'Пошаговый курс английского'
-                  : 'Ingliz tili CEFR yöli',
-              subtitle: isRu
-                  ? cefrOfficialDisclaimerRu
-                  : cefrOfficialDisclaimerUz,
+              pillText: s.pick(
+                uz: 'CEFR $wiredRangeLabel marşruti',
+                ru: 'Маршрут CEFR $wiredRangeLabel',
+                en: 'CEFR $wiredRangeLabel path',
+              ),
+              title: s.pick(
+                uz: 'Ingliz tili CEFR yöli',
+                ru: 'Пошаговый курс английского',
+                en: 'English CEFR path',
+              ),
+              subtitle: s.pick(
+                uz: cefrOfficialDisclaimerUz,
+                ru: cefrOfficialDisclaimerRu,
+                en: cefrOfficialDisclaimerEn,
+              ),
             ),
           ),
           if (placementCefr != null && placementTarget != null) ...[
@@ -1034,9 +1112,11 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                     crossAxisAlignment: WrapCrossAlignment.center,
                     children: [
                       AppBadge(
-                        text: isRu
-                            ? 'Рекомендуемый старт • ${placementTarget.cefrLevel}'
-                            : 'Tavsiya etilgan boşlaniş • ${placementTarget.cefrLevel}',
+                        text: s.pick(
+                          uz: 'Tavsiya etilgan boşlaniş • ${placementTarget.cefrLevel}',
+                          ru: 'Рекомендуемый старт • ${placementTarget.cefrLevel}',
+                          en: 'Recommended start • ${placementTarget.cefrLevel}',
+                        ),
                         variant: AppBadgeVariant.blue,
                       ),
                       if (placementScore != null)
@@ -1057,14 +1137,20 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                   ),
                   const SizedBox(height: 4),
                   Text(
-                    isRu
-                        ? 'Результат диагностики рекомендовал стартовый урок. Маршрут CEFR A1–C2 полностью активен.'
-                        : 'Diagnostika natijasi boşlanğiç darsni tavsiya qildi. A1–C2 CEFR yöli töliq faol.',
+                    s.pick(
+                      uz: 'Diagnostika natijasi boşlanğiç darsni tavsiya qildi. A1–C2 CEFR yöli töliq faol.',
+                      ru: 'Результат диагностики рекомендовал стартовый урок. Маршрут CEFR A1–C2 полностью активен.',
+                      en: 'Your diagnostic recommended this starter lesson. The full CEFR A1–C2 path is active.',
+                    ),
                     style: AppTypography.ui(fontSize: 11.5, color: c.graphite),
                   ),
                   const SizedBox(height: 10),
                   AppButton(
-                    text: isRu ? 'Начать урок' : 'Darsni boşlaş',
+                    text: s.pick(
+                      uz: 'Darsni boşlaş',
+                      ru: 'Начать урок',
+                      en: 'Start lesson',
+                    ),
                     size: AppButtonSize.small,
                     variant: AppButtonVariant.primary,
                     onPressed: () async {
@@ -1093,9 +1179,11 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      isRu
-                          ? 'Карточки интервального повторения'
-                          : 'Intervalli takrorlaş (SRS)',
+                      s.pick(
+                        uz: 'Intervalli takrorlaş (SRS)',
+                        ru: 'Карточки интервального повторения',
+                        en: 'Spaced repetition flashcards (SRS)',
+                      ),
                       style: AppTypography.ui(
                         fontSize: 13.5,
                         fontWeight: FontWeight.w800,
@@ -1104,9 +1192,11 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                     ),
                     const SizedBox(height: 2),
                     Text(
-                      isRu
-                          ? 'Закрепляйте ${englishCatalog.cards.length} карточек $wiredRangeLabel по режиму SRS • ${unlockedFlashcards.length} открыто'
-                          : '$wiredRangeLabel bosqiçlaridagi ${englishCatalog.cards.length} ta söz va iborani SRS asosida takrorlang • ${unlockedFlashcards.length} ta oçiq',
+                      s.pick(
+                        uz: '$wiredRangeLabel bosqiçlaridagi ${englishCatalog.cards.length} ta söz va iborani SRS asosida takrorlang • ${unlockedFlashcards.length} ta oçiq',
+                        ru: 'Закрепляйте ${englishCatalog.cards.length} карточек $wiredRangeLabel по режиму SRS • ${unlockedFlashcards.length} открыто',
+                        en: 'Review ${englishCatalog.cards.length} $wiredRangeLabel flashcards with SRS • ${unlockedFlashcards.length} unlocked',
+                      ),
                       style: AppTypography.ui(
                         fontSize: 11.5,
                         color: c.graphite,
@@ -1115,7 +1205,11 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                   ],
                 );
                 final srsButton = AppButton(
-                  text: isRu ? 'Повторение SRS' : 'SRS Takrorlaş',
+                  text: s.pick(
+                    uz: 'SRS Takrorlaş',
+                    ru: 'Повторение SRS',
+                    en: 'SRS Review',
+                  ),
                   size: AppButtonSize.small,
                   variant: AppButtonVariant.secondary,
                   onPressed: () async {
@@ -1215,7 +1309,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                           ? () => _showLockedCefrSnackBar(
                               context,
                               lvl,
-                              isRu,
+                              lang,
                               nodeById: nodeById,
                             )
                           : null,
@@ -1414,9 +1508,11 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
           if (plannedLevels.isNotEmpty) ...[
             const SizedBox(height: 8),
             Text(
-              isRu
-                  ? 'Следующие уровни (${plannedLevels.first.cefrLevel}–${plannedLevels.last.cefrLevel})'
-                  : 'Keyingi darajalar (${plannedLevels.first.cefrLevel}–${plannedLevels.last.cefrLevel})',
+              s.pick(
+                uz: 'Keyingi darajalar (${plannedLevels.first.cefrLevel}–${plannedLevels.last.cefrLevel})',
+                ru: 'Следующие уровни (${plannedLevels.first.cefrLevel}–${plannedLevels.last.cefrLevel})',
+                en: 'Upcoming levels (${plannedLevels.first.cefrLevel}–${plannedLevels.last.cefrLevel})',
+              ),
               style: AppTypography.ui(
                 fontSize: 15,
                 fontWeight: FontWeight.w800,
@@ -1434,7 +1530,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                   onTap: () => _showLockedCefrSnackBar(
                     context,
                     lvl,
-                    isRu,
+                    lang,
                     isUpcoming: true,
                   ),
                   child: Material(
@@ -1446,7 +1542,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                           _showLockedCefrSnackBar(
                             context,
                             lvl,
-                            isRu,
+                            lang,
                             isUpcoming: true,
                           );
                         }
@@ -1475,17 +1571,21 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                             ),
                           ),
                           AppBadge(
-                            text: isRu
-                                ? 'В разработке'
-                                : 'Tayyorlanmoqda',
+                            text: s.pick(
+                              uz: 'Tayyorlanmoqda',
+                              ru: 'В разработке',
+                              en: 'Coming soon',
+                            ),
                             variant: AppBadgeVariant.slate,
                           ),
                         ],
                       ),
                       subtitle: Text(
-                        isRu
-                            ? '${lvl.modules.length} модуля • Скоро в следующих этапах'
-                            : '${lvl.modules.length} modul • Keyingi bosqiçda oçiladi',
+                        s.pick(
+                          uz: '${lvl.modules.length} modul • Keyingi bosqiçda oçiladi',
+                          ru: '${lvl.modules.length} модуля • Скоро в следующих этапах',
+                          en: '${lvl.modules.length} modules • Opening in a future stage',
+                        ),
                         style: AppTypography.ui(
                           fontSize: 11.5,
                           color: c.slatefine,
@@ -1518,7 +1618,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                             onTap: () => _showLockedCefrSnackBar(
                               context,
                               lvl,
-                              isRu,
+                              lang,
                               isUpcoming: true,
                             ),
                           ),
@@ -1544,7 +1644,6 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
     Map<String, LearningPathNode> nodeById = const {},
     String lang = 'uz',
   }) {
-    final isRu = lang == 'ru';
     final isCompleted = node.status == NodeStatus.completed;
     final isReinforcement =
         node.status == NodeStatus.reinforcement || node.isReinforcement;
@@ -1680,7 +1779,11 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                         children: [
                           if (isCheckpointNode)
                             AppBadge(
-                              text: isRu ? 'Тест модуля' : 'Modul sinovi',
+                              text: s.pick(
+                                uz: 'Modul sinovi',
+                                ru: 'Тест модуля',
+                                en: 'Module test',
+                              ),
                               variant: AppBadgeVariant.amber,
                             ),
                           statusBadge,
@@ -1689,7 +1792,11 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                               !node.reviewDue &&
                               node.needsTargetedPractice)
                             AppBadge(
-                              text: isRu ? 'Целевая практика' : 'Maqsadli maşq',
+                              text: s.pick(
+                                uz: 'Maqsadli maşq',
+                                ru: 'Целевая практика',
+                                en: 'Targeted practice',
+                              ),
                               variant: AppBadgeVariant.amber,
                             ),
                         ],

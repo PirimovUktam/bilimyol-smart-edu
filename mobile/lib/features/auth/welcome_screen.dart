@@ -91,16 +91,8 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
     await _completeTour();
   }
 
-  static AppStrings _resolveStrings(BuildContext context) {
-    final localized = Localizations.of<AppStrings>(context, AppStrings);
-    if (localized != null) return localized;
-    final appLang = Localizations.maybeLocaleOf(context)?.languageCode;
-    if (appLang == 'ru') return AppStrings.ru;
-    if (appLang == 'uz') return AppStrings.uz;
-    return WidgetsBinding.instance.platformDispatcher.locale.languageCode == 'ru'
-        ? AppStrings.ru
-        : AppStrings.uz;
-  }
+  static AppStrings _resolveStrings(BuildContext context) =>
+      AppStrings.resolve(context);
 
   @override
   Widget build(BuildContext context) {
@@ -166,8 +158,11 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                         child: InkWell(
                           borderRadius: BorderRadius.circular(999),
                           onTap: () {
-                            final next =
-                                settings.localeCode == 'uz' ? 'ru' : 'uz';
+                            final next = switch (settings.localeCode) {
+                              'uz' => 'ru',
+                              'ru' => 'en',
+                              _ => 'uz',
+                            };
                             ref
                                 .read(appSettingsProvider.notifier)
                                 .setLocale(next);
@@ -746,9 +741,9 @@ class _InteractiveLessonStage extends StatelessWidget {
                     Expanded(
                       child: Text(
                         isCorrect
-                            ? (s.isRu
-                                  ? s.tourSlide2CorrectFeedback
-                                  : q.explanation)
+                            ? (s.isUz
+                                  ? q.explanation
+                                  : s.tourSlide2CorrectFeedback)
                             : s.tourSlide2WrongFeedback,
                         style: AppTypography.ui(
                           fontSize: 12.5,

@@ -68,16 +68,8 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
     }
   }
 
-  static AppStrings _resolveStrings(BuildContext context) {
-    final localized = Localizations.of<AppStrings>(context, AppStrings);
-    if (localized != null) return localized;
-    final appLang = Localizations.maybeLocaleOf(context)?.languageCode;
-    if (appLang == 'ru') return AppStrings.ru;
-    if (appLang == 'uz') return AppStrings.uz;
-    return WidgetsBinding.instance.platformDispatcher.locale.languageCode == 'ru'
-        ? AppStrings.ru
-        : AppStrings.uz;
-  }
+  static AppStrings _resolveStrings(BuildContext context) =>
+      AppStrings.resolve(context);
 
   Course _resolveCourse(List<Course> loadedCourses, String id, Course fallback) {
     return loadedCourses.where((c) => c.id == id).firstOrNull ?? fallback;

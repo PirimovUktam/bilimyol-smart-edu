@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
 
@@ -146,13 +147,17 @@ class YolchiBubble extends StatelessWidget {
                               const SizedBox(width: 5),
                               Flexible(
                                 child: Text(
-                                  uiLocale == 'ru'
-                                      ? (isHelpful
-                                            ? 'Отмечено полезным'
-                                            : 'Полезный ответ')
-                                      : (isHelpful
-                                            ? 'Foydali deb belgilandi'
-                                            : 'Foydali javob'),
+                                  AppStrings.forCode(uiLocale).pick(
+                                    uz: isHelpful
+                                        ? 'Foydali deb belgilandi'
+                                        : 'Foydali javob',
+                                    ru: isHelpful
+                                        ? 'Отмечено полезным'
+                                        : 'Полезный ответ',
+                                    en: isHelpful
+                                        ? 'Marked helpful'
+                                        : 'Helpful answer',
+                                  ),
                                   style: AppTypography.ui(
                                     fontSize: 11.5,
                                     fontWeight: FontWeight.w700,
@@ -320,13 +325,14 @@ class _YolchiTypingIndicatorState extends State<YolchiTypingIndicator>
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
-    final locCode = Localizations.maybeLocaleOf(context)?.languageCode;
-    final platformCode =
-        WidgetsBinding.instance.platformDispatcher.locale.languageCode;
-    final isRu = locCode == 'ru' || (locCode != 'uz' && platformCode == 'ru');
+    final s = AppStrings.resolve(context);
     return Semantics(
       container: true,
-      label: isRu ? 'Yölçi AI печатает...' : 'Yölçi AI yozmoqda...',
+      label: s.pick(
+        uz: 'Yölçi AI yozmoqda...',
+        ru: 'Yölçi AI печатает...',
+        en: 'Yölçi AI is typing...',
+      ),
       child: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
         child: Row(

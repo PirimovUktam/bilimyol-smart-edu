@@ -33,7 +33,7 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
   }
 
   Future<void> _save() async {
-    final s = AppStrings.of(context);
+    final s = AppStrings.resolve(context);
     if (_busy || !_form.currentState!.validate()) return;
     setState(() {
       _busy = true;
@@ -59,7 +59,7 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
   }
 
   Future<void> _leave() async {
-    final s = AppStrings.of(context);
+    final s = AppStrings.resolve(context);
     if (_busy) return;
     setState(() {
       _busy = true;
@@ -80,7 +80,7 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
-    final s = AppStrings.of(context);
+    final s = AppStrings.resolve(context);
 
     return Scaffold(
       appBar: AppBar(

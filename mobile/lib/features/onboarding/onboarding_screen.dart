@@ -16,16 +16,7 @@ import '../../domain/entities/course.dart';
 import '../../domain/entities/learner_profile.dart';
 import '../../domain/personalization/learning_start.dart';
 
-AppStrings _resolveStrings(BuildContext context) {
-  final localized = Localizations.of<AppStrings>(context, AppStrings);
-  if (localized != null) return localized;
-  final appLang = Localizations.maybeLocaleOf(context)?.languageCode;
-  if (appLang == 'ru') return AppStrings.ru;
-  if (appLang == 'uz') return AppStrings.uz;
-  return WidgetsBinding.instance.platformDispatcher.locale.languageCode == 'ru'
-      ? AppStrings.ru
-      : AppStrings.uz;
-}
+AppStrings _resolveStrings(BuildContext context) => AppStrings.resolve(context);
 
 class OnboardingScreen extends ConsumerWidget {
   const OnboardingScreen({super.key});
@@ -186,7 +177,7 @@ class _LearningPlanFormState extends ConsumerState<_LearningPlanForm> {
       if (level == InitialLevel.beginner && starter != null) {
         await ref
             .read(lessonSessionNotifierProvider.notifier)
-            .startLesson(starter, uiLocale: s.isRu ? 'ru' : 'uz');
+            .startLesson(starter, uiLocale: s.languageCode);
         if (!mounted ||
             ref.read(courseStateNotifierProvider).activeCourse?.id !=
                 course.id) {
