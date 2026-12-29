@@ -120,18 +120,18 @@ export function ProductTourView({
             className="min-w-0 shrink gap-2! [&_span]:whitespace-nowrap [&_span.uppercase]:hidden sm:[&_span.uppercase]:inline-block"
           />
 
-          <div className="flex shrink-0 items-center gap-1.5 sm:gap-3">
+          <div className="flex max-w-full flex-wrap items-center justify-end gap-1.5 sm:flex-nowrap sm:gap-3">
             <button
               type="button"
               onClick={onOpenGame}
               aria-label={t('dashboard.game')}
-              className="inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-2 rounded-xl border border-hairline bg-paper px-2.5 text-xs font-bold text-brand-dark transition-colors hover:bg-sand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand sm:px-3 sm:text-sm"
+              className="inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-1.5 rounded-xl border border-hairline bg-paper px-2 text-xs font-bold text-brand-dark transition-colors hover:bg-sand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand sm:gap-2 sm:px-3 sm:text-sm"
             >
               <Gamepad2 aria-hidden="true" className="size-4" />
               <span>{t('dashboard.game')}</span>
             </button>
             <span
-              className="font-mono-num hidden min-h-9 shrink-0 items-center whitespace-nowrap border-l border-hairline px-2.5 text-xs font-bold text-slatefine min-[360px]:inline-flex sm:px-3"
+              className="font-mono-num hidden min-h-9 shrink-0 items-center whitespace-nowrap border-l border-hairline px-2.5 text-xs font-bold text-slatefine sm:inline-flex sm:px-3"
               aria-live="polite"
             >
               {t('tour.stepCounter', { current: sceneIndex + 1, total: scenes.length })}
