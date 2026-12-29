@@ -13,10 +13,7 @@ import '../../core/widgets/edtech_section_header.dart';
 import '../../core/widgets/friendly_error_state.dart';
 import '../../core/widgets/subject_icon.dart';
 import '../../core/widgets/yolchi_ai_mascot.dart';
-import '../../data/datasources/courses_data.dart';
-import '../../data/datasources/computer_literacy_curriculum.dart';
-import '../../data/datasources/physics_curriculum.dart';
-import '../../data/datasources/turkish_curriculum.dart';
+import '../../data/datasources/course_catalog_meta.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/personalization/learning_start.dart';
 import '../../domain/personalization/skill_scoring_engine.dart';
@@ -234,32 +231,32 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                 final mathCourse = _resolveCourse(
                   courseState.courses,
                   mathMasteryCourse,
-                  seedCourses[0],
+                  catalogMathCourse,
                 );
                 final engCourse = _resolveCourse(
                   courseState.courses,
-                  'course_eng_01',
-                  seedCourses[1],
+                  catalogEnglishCourseId,
+                  catalogEnglishCourse,
                 );
                 final itCourse = _resolveCourse(
                   courseState.courses,
-                  computerLiteracyCourseId,
-                  computerLiteracyCourse,
+                  catalogComputerLiteracyCourseId,
+                  catalogComputerLiteracyCourse,
                 );
                 final logicCourse = _resolveCourse(
                   courseState.courses,
-                  'course_logic',
-                  seedCourses[2],
+                  catalogLogicCourseId,
+                  catalogLogicCourse,
                 );
                 final physCourse = _resolveCourse(
                   courseState.courses,
-                  physicsCourseId,
-                  physicsCourse,
+                  catalogPhysicsCourseId,
+                  catalogPhysicsCourse,
                 );
                 final trCourse = _resolveCourse(
                   courseState.courses,
-                  turkishCourseId,
-                  turkishCourse,
+                  catalogTurkishCourseId,
+                  catalogTurkishCourse,
                 );
 
                 final badges = progressBadges(profile, s);
@@ -474,9 +471,9 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                             _SubjectBar(
                               title: s.localizedCourseTitle(itCourse),
                               percent:
-                                  (profile.scoresByCourse[computerLiteracyCourseId] != null)
+                                  (profile.scoresByCourse[catalogComputerLiteracyCourseId] != null)
                                       ? SkillScoringEngine.computeOverallScore(
-                                          profile.scoresByCourse[computerLiteracyCourseId]!,
+                                          profile.scoresByCourse[catalogComputerLiteracyCourseId]!,
                                         )
                                       : 0,
                               visual: subjectVisual(SubjectType.it, c),
@@ -496,10 +493,10 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                             _SubjectBar(
                               title: s.localizedCourseTitle(physCourse),
                               percent:
-                                  (profile.scoresByCourse[physicsCourseId] !=
+                                  (profile.scoresByCourse[catalogPhysicsCourseId] !=
                                       null)
                                   ? SkillScoringEngine.computeOverallScore(
-                                      profile.scoresByCourse[physicsCourseId]!,
+                                      profile.scoresByCourse[catalogPhysicsCourseId]!,
                                     )
                                   : 0,
                               visual: subjectVisual(SubjectType.physics, c),
@@ -508,10 +505,10 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                             _SubjectBar(
                               title: s.localizedCourseTitle(trCourse),
                               percent:
-                                  (profile.scoresByCourse[turkishCourseId] !=
+                                  (profile.scoresByCourse[catalogTurkishCourseId] !=
                                       null)
                                   ? SkillScoringEngine.computeOverallScore(
-                                      profile.scoresByCourse[turkishCourseId]!,
+                                      profile.scoresByCourse[catalogTurkishCourseId]!,
                                     )
                                   : 0,
                               visual: subjectVisual(SubjectType.turkish, c),

@@ -1,3 +1,5 @@
+import { DEMO_STARTER_LESSON_BY_COURSE } from '@/data/datasources/demoStarterLessons';
+
 const DEMO_LESSONS_BY_COURSE_KEY = 'bilimyol_demo_started_lessons_by_course';
 let inMemoryDemoLessonsByCourse: Record<string, string> = {};
 
@@ -33,6 +35,12 @@ function readStartedLessonsMap(): Record<string, string> {
 
 export function canStartDemoLesson(lessonId: string, courseId?: string | null): boolean {
   const bucket = inferCourseBucket(lessonId, courseId);
+  if (import.meta.env.MODE === 'production') {
+    const starterForCourse = DEMO_STARTER_LESSON_BY_COURSE[bucket];
+    if (starterForCourse && lessonId !== starterForCourse) {
+      return false;
+    }
+  }
   const startedMap = readStartedLessonsMap();
   const startedForCourse = startedMap[bucket];
   return startedForCourse === undefined || startedForCourse === lessonId;

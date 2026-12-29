@@ -5,7 +5,6 @@ import { Question } from '@/domain/entities/Question';
 import { normalizeUzbekData } from '@/core/locales/uzbekAlphabet';
 import { SEED_COURSES } from '../datasources/courses';
 import { SEED_SKILLS } from '../datasources/skills';
-import { PLACEMENT_QUESTIONS } from '../datasources/questions';
 
 export class InMemoryCourseRepository implements ICourseRepository {
   async getAllCourses(): Promise<Course[]> {
@@ -24,9 +23,13 @@ export class InMemoryCourseRepository implements ICourseRepository {
   }
 
   async getPlacementQuestions(courseId: string): Promise<Question[]> {
-    return PLACEMENT_QUESTIONS[courseId]
-      ? PLACEMENT_QUESTIONS[courseId].map((q) => normalizeUzbekData(q, courseId))
-      : [];
+    if (import.meta.env.MODE !== 'production') {
+      const { PLACEMENT_QUESTIONS } = await import('../datasources/questions');
+      return PLACEMENT_QUESTIONS[courseId]
+        ? PLACEMENT_QUESTIONS[courseId].map((q) => normalizeUzbekData(q, courseId))
+        : [];
+    }
+    return [];
   }
 }
 

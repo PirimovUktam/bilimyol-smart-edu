@@ -15,7 +15,14 @@ import 'in_memory_course_repository.dart';
 /// without remote credentials. Once credentials are configured, every remote
 /// failure is surfaced to the caller instead of silently showing seed content.
 class SupabaseCourseRepository implements ICourseRepository {
-  final InMemoryCourseRepository _fallback = InMemoryCourseRepository();
+  InMemoryCourseRepository? _fallback;
+
+  InMemoryCourseRepository _requireFallback() {
+    if (!SupabaseConfig.kIncludeInMemoryBanks) {
+      throw StateError('Supabase işga tuşmadi. Qayta urinib köring.');
+    }
+    return _fallback ??= InMemoryCourseRepository();
+  }
 
   SupabaseClient _requireClient() {
     final client = SupabaseConfig.client;
@@ -113,8 +120,9 @@ class SupabaseCourseRepository implements ICourseRepository {
 
   @override
   Future<List<Course>> getAllCourses() async {
-    if (!SupabaseConfig.hasRemoteConfiguration) {
-      return _fallback.getAllCourses();
+    if (!SupabaseConfig.hasRemoteConfiguration &&
+        SupabaseConfig.kIncludeInMemoryBanks) {
+      return _requireFallback().getAllCourses();
     }
     return _readCourses();
   }
@@ -144,16 +152,18 @@ class SupabaseCourseRepository implements ICourseRepository {
 
   @override
   Future<Course?> getCourseById(String courseId) async {
-    if (!SupabaseConfig.hasRemoteConfiguration) {
-      return _fallback.getCourseById(courseId);
+    if (!SupabaseConfig.hasRemoteConfiguration &&
+        SupabaseConfig.kIncludeInMemoryBanks) {
+      return _requireFallback().getCourseById(courseId);
     }
     return (await _readCourses(courseId)).firstOrNull;
   }
 
   @override
   Future<List<Skill>> getSkillsByCourseId(String courseId) async {
-    if (!SupabaseConfig.hasRemoteConfiguration) {
-      return _fallback.getSkillsByCourseId(courseId);
+    if (!SupabaseConfig.hasRemoteConfiguration &&
+        SupabaseConfig.kIncludeInMemoryBanks) {
+      return _requireFallback().getSkillsByCourseId(courseId);
     }
     final client = _requireClient();
     await _requireAuthenticated(client);
@@ -172,8 +182,9 @@ class SupabaseCourseRepository implements ICourseRepository {
 
   @override
   Future<List<Question>> getPlacementQuestions(String courseId) async {
-    if (!SupabaseConfig.hasRemoteConfiguration) {
-      return _fallback.getPlacementQuestions(courseId);
+    if (!SupabaseConfig.hasRemoteConfiguration &&
+        SupabaseConfig.kIncludeInMemoryBanks) {
+      return _requireFallback().getPlacementQuestions(courseId);
     }
     final client = _requireClient();
     await _requireAuthenticated(client);

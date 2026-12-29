@@ -514,7 +514,9 @@ export function AppRouter() {
         }} onBack={() => navigate(planOrigin ?? 'course-selection')} />;
       case 'placement':
         return <LazyPlacementTestView onComplete={openRoadmap} onChooseCourse={() => navigate('course-selection')}
-          onStartLearning={openRoadmap} />;
+          onStartLearning={openRoadmap}
+          onSignUp={() => openAuthFromDemoGate('register')}
+          onSignIn={() => openAuthFromDemoGate('login')} />;
       case 'knowledge-map':
         return <LazyKnowledgeMapView onProceedToRoadmap={openRoadmap}
           onStartPlacement={() => navigate('placement')} onChooseCourse={() => navigate('course-selection')}

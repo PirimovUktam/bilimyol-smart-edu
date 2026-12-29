@@ -1,6 +1,6 @@
-import logic from '../../../content/logic/published.json';
+import englishRoadmapIndex from '../../../content/english/roadmap-index.json';
+import logicRoadmapIndex from '../../../content/logic/roadmap-index.json';
 import { LearningPathNode } from '@/domain/entities/LearningPathNode';
-import { ENGLISH_ALL_ROADMAP_NODES } from './english';
 
 export const SEED_ROADMAP_NODES: Record<string, LearningPathNode[]> = {
   course_math_01: [
@@ -66,7 +66,7 @@ export const SEED_ROADMAP_NODES: Record<string, LearningPathNode[]> = {
     },
   ],
 
-  course_eng_01: ENGLISH_ALL_ROADMAP_NODES,
+  course_eng_01: englishRoadmapIndex.roadmapNodes as LearningPathNode[],
 
-  course_logic: logic.roadmap as LearningPathNode[],
+  course_logic: logicRoadmapIndex.roadmap as LearningPathNode[],
 };

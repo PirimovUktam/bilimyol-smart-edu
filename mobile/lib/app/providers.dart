@@ -38,8 +38,7 @@ import '../domain/assessment/tys_scoring.dart';
 import '../domain/personalization/adaptive_question_selector.dart';
 import '../domain/personalization/learning_start.dart';
 
-import '../data/datasources/english/placement_questions_data.dart';
-import '../data/datasources/turkish_curriculum.dart';
+import '../data/datasources/placement_metadata.g.dart';
 import '../domain/placement/placement_difficulty.dart';
 import '../domain/placement/placement_result_scoring.dart';
 import '../domain/placement/placement_rpc_mapping.dart';
@@ -187,11 +186,13 @@ final appSettingsProvider =
     });
 
 // --- Singleton Service & Repository Providers ---
-final aiTutorServiceProvider = Provider<IAITutorService>(
-  (ref) => SupabaseConfig.hasRemoteConfiguration
-      ? SupabaseAITutorService()
-      : DemoAITutorService(),
-);
+final aiTutorServiceProvider = Provider<IAITutorService>((ref) {
+  if (SupabaseConfig.kIncludeInMemoryBanks &&
+      !SupabaseConfig.hasRemoteConfiguration) {
+    return DemoAITutorService();
+  }
+  return SupabaseAITutorService();
+});
 final courseRepositoryProvider = Provider<ICourseRepository>(
   (ref) => SupabaseCourseRepository(),
 );
@@ -915,11 +916,8 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
         localBank = const [];
       }
       if (!isCurrent()) return;
-      if (localBank.isEmpty && courseId == 'course_eng_01') {
-        localBank = englishPlacementQuestionsRaw;
-      }
-      if (localBank.isEmpty && courseId == 'course_turkish_01') {
-        localBank = turkishPlacementQuestions;
+      if (localBank.isEmpty) {
+        localBank = placementMetadataByCourse[courseId] ?? const [];
       }
       final scored = PlacementResultScoring.fromReview(
         courseId: courseId,
@@ -963,16 +961,9 @@ class PlacementStateNotifier extends StateNotifier<PlacementState> {
       } catch (_) {
         localMatch = null;
       }
-      if (localMatch == null && courseId == 'course_eng_01') {
-        for (final question in englishPlacementQuestionsRaw) {
-          if (question.id == currentQuestion.id) {
-            localMatch = question;
-            break;
-          }
-        }
-      }
-      if (localMatch == null && courseId == 'course_turkish_01') {
-        for (final question in turkishPlacementQuestions) {
+      if (localMatch == null) {
+        for (final question
+            in placementMetadataByCourse[courseId] ?? const <Question>[]) {
           if (question.id == currentQuestion.id) {
             localMatch = question;
             break;

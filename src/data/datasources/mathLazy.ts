@@ -5,6 +5,7 @@ import { permuteQuestionOptions } from '@/core/utils/questionOptionOrder';
 import { registerQuestionAnswerKey } from '@/core/runtime/questionAnswerKeys';
 import { updatedCourseText } from '@/core/locales/uzbekAlphabet';
 import { MATH_LESSON_TO_MODULE, MATH_SKILL_TO_FIRST_LESSON } from './mathCatalog';
+import { loadMathRoadmapIndex } from './roadmapIndexes';
 
 interface RawMathModulePayload {
   lessons: Array<Record<string, unknown>>;
@@ -172,8 +173,5 @@ export async function loadMathLessonBySkill(skillId: string): Promise<Lesson | n
 }
 
 export async function loadMathRoadmap(): Promise<LearningPathNode[]> {
-  const modules = await Promise.all(
-    Array.from({ length: 12 }, (_, idx) => loadMathModule(idx + 1)),
-  );
-  return modules.flatMap((mod) => mod.roadmap);
+  return loadMathRoadmapIndex();
 }

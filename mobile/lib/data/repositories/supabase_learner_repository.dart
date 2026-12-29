@@ -75,13 +75,22 @@ class SupabaseLearnerRepository extends ILearnerRepository {
   static const _profileColumns =
       'id, first_name, last_name, display_name, email, avatar_url, username, role, account_status, status_reason';
   final LocalStorageService _storage;
-  final InMemoryLearnerRepository _fallbackRepo;
+  InMemoryLearnerRepository? _fallbackRepoInstance;
   final FlashcardSrsRemoteStore _srsRemoteStore;
   final bool? _remoteConfiguredOverride;
   final Future<LearnerProfile> Function()? _profileLoaderOverride;
   LearnerProfile? _cachedProfile;
   Future<void> _srsWriteChain = Future<void>.value();
   ({String scope, String key})? _pendingMasteryAnswer;
+
+  InMemoryLearnerRepository get _fallbackRepo {
+    if (!SupabaseConfig.kIncludeInMemoryBanks) {
+      throw StateError('Supabase işga tuşmadi. Qayta urinib köring.');
+    }
+    return _fallbackRepoInstance ??= InMemoryLearnerRepository(
+      storage: _storage,
+    );
+  }
 
   void clearCachedProfile([String? userId]) {
     if (userId == null || _cachedProfile?.id == userId) {
@@ -95,7 +104,6 @@ class SupabaseLearnerRepository extends ILearnerRepository {
     this._remoteConfiguredOverride,
     this._profileLoaderOverride,
   }) : _storage = storage ?? LocalStorageService(),
-       _fallbackRepo = InMemoryLearnerRepository(storage: storage),
        _srsRemoteStore =
            srsRemoteStore ?? const _SupabaseFlashcardSrsRemoteStore();
 
@@ -1269,7 +1277,10 @@ class SupabaseLearnerRepository extends ILearnerRepository {
 
   @override
   Future<void> clearLocalState() async {
-    await _fallbackRepo.resetAll();
+    clearCachedProfile();
+    if (SupabaseConfig.kIncludeInMemoryBanks) {
+      await _fallbackRepo.resetAll();
+    }
   }
 
   static Question _sanitizeVariantQuestion(

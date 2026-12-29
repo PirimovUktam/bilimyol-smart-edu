@@ -8,13 +8,7 @@ import type {
 import type { Lesson, LessonFlashcard } from '@/domain/entities/Lesson';
 import type { Question } from '@/domain/entities/Question';
 import { getLocalizedMistakeFeedback, getLocalizedQuestionExplanation } from '@/domain/entities/Question';
-import {
-  ENGLISH_ALL_LESSONS,
-  ENGLISH_ALL_LESSONS_LIST,
-  ENGLISH_ALL_QUESTIONS,
-} from './english';
-import { ENGLISH_FLASHCARDS_BY_LESSON } from './english/flashcards';
-import { PLACEMENT_QUESTIONS } from './questions';
+import { findQuestionInLesson, loadDemoStarterLessonById } from './demoStarterLessons';
 import { SEED_SKILLS } from './skills';
 
 export interface AIDemoFeedback {
@@ -69,31 +63,54 @@ const SKILL_COACHING_NOTES: Record<string, { uz: string; ru: string }> = {
   },
 };
 
-function findEnglishQuestion(questionId?: string): Question | undefined {
-  if (!questionId) return undefined;
-  return (
-    ENGLISH_ALL_QUESTIONS.find((q) => q.id === questionId) ||
-    (PLACEMENT_QUESTIONS['course_eng_01'] ?? []).find((q) => q.id === questionId)
-  );
-}
+async function loadEnglishDemoContext(
+  lessonId?: string,
+  questionId?: string,
+  skillId?: string,
+): Promise<{ question?: Question; lesson?: Lesson; flashcards: LessonFlashcard[] }> {
+  if (import.meta.env.MODE !== 'production') {
+    const [{ ENGLISH_ALL_LESSONS, ENGLISH_ALL_LESSONS_LIST, ENGLISH_ALL_QUESTIONS }, { ENGLISH_FLASHCARDS_BY_LESSON }, { PLACEMENT_QUESTIONS }] =
+      await Promise.all([
+        import('./english'),
+        import('./english/flashcards'),
+        import('./questions'),
+      ]);
+    const question = questionId
+      ? ENGLISH_ALL_QUESTIONS.find((q) => q.id === questionId) ||
+        (PLACEMENT_QUESTIONS['course_eng_01'] ?? []).find((q) => q.id === questionId)
+      : undefined;
+    const resolvedSkillId = question?.skillId || skillId;
+    let lesson: Lesson | undefined;
+    if (lessonId && ENGLISH_ALL_LESSONS[lessonId]) {
+      lesson = ENGLISH_ALL_LESSONS[lessonId];
+    } else if (questionId) {
+      lesson = ENGLISH_ALL_LESSONS_LIST.find(
+        (l) =>
+          l.reinforcementExercise?.id === questionId ||
+          l.alternateExercise?.id === questionId ||
+          l.steps.some((step) => step.interactiveQuestion?.id === questionId),
+      );
+    }
+    if (!lesson && resolvedSkillId) {
+      lesson = ENGLISH_ALL_LESSONS_LIST.find((l) => l.skillId === resolvedSkillId);
+    }
+    const flashcards = lesson ? (ENGLISH_FLASHCARDS_BY_LESSON[lesson.id] ?? []) : [];
+    return { question, lesson, flashcards };
+  }
 
-function findEnglishLesson(lessonId?: string, questionId?: string, skillId?: string): Lesson | undefined {
-  if (lessonId && ENGLISH_ALL_LESSONS[lessonId]) {
-    return ENGLISH_ALL_LESSONS[lessonId];
+  const starter = (await loadDemoStarterLessonById('lesson_eng_starter')) ?? undefined;
+  const question = questionId ? findQuestionInLesson(starter, questionId) : undefined;
+  const lesson =
+    starter && (!lessonId || lessonId === starter.id || Boolean(question))
+      ? starter
+      : undefined;
+  let flashcards: LessonFlashcard[] = [];
+  if (lesson) {
+    const fcMod = await import('../../../content/english/flashcards.json');
+    const entries = ((fcMod.default ?? fcMod) as unknown as Array<{ lessonId: string; card: LessonFlashcard }>) ?? [];
+    flashcards = entries.filter((entry) => entry.lessonId === lesson.id).map((entry) => entry.card);
   }
-  if (questionId) {
-    const byQuestion = ENGLISH_ALL_LESSONS_LIST.find(
-      (lesson) =>
-        lesson.reinforcementExercise?.id === questionId ||
-        lesson.alternateExercise?.id === questionId ||
-        lesson.steps.some((step) => step.interactiveQuestion?.id === questionId)
-    );
-    if (byQuestion) return byQuestion;
-  }
-  if (skillId) {
-    return ENGLISH_ALL_LESSONS_LIST.find((lesson) => lesson.skillId === skillId);
-  }
-  return undefined;
+  return { question, lesson, flashcards };
 }
 
 function collectSecretAnswers(question?: Question): string[] {
@@ -289,11 +306,10 @@ export function isAnswerRevealRequest(message: string): boolean {
   ].some((pattern) => pattern.test(normalized));
 }
 
-export function buildEnglishMistakeExplanation(request: AIExplanationRequest): AIExplanationResponse {
+export async function buildEnglishMistakeExplanation(request: AIExplanationRequest): Promise<AIExplanationResponse> {
   const lang: 'uz' | 'ru' = request.language === 'ru' ? 'ru' : 'uz';
-  const question = findEnglishQuestion(request.questionId);
+  const { question, lesson } = await loadEnglishDemoContext(request.lessonId, request.questionId, request.skillId);
   const resolvedSkillId = question?.skillId || request.skillId;
-  const lesson = findEnglishLesson(request.lessonId, request.questionId, resolvedSkillId);
   const skill = SEED_SKILLS.find((s) => s.id === resolvedSkillId);
   const lessonTitle = selectSafeLessonTitle(lesson, question, lang, '');
   const canDo = selectSafeCanDo(lesson, question, lang);
@@ -395,13 +411,15 @@ export function buildEnglishMistakeExplanation(request: AIExplanationRequest): A
   };
 }
 
-export function buildEnglishTutorReply(request: AskTutorRequest): AskTutorResponse {
+export async function buildEnglishTutorReply(request: AskTutorRequest): Promise<AskTutorResponse> {
   const lang: 'uz' | 'ru' = request.language === 'ru' ? 'ru' : 'uz';
-  const question = findEnglishQuestion(request.questionId);
+  const { question, lesson, flashcards } = await loadEnglishDemoContext(
+    request.lessonId,
+    request.questionId,
+    request.questionSkillId || request.skillId,
+  );
   const resolvedSkillId = request.questionSkillId || question?.skillId || request.skillId;
-  const lesson = findEnglishLesson(request.lessonId, request.questionId, resolvedSkillId);
   const skill = SEED_SKILLS.find((s) => s.id === resolvedSkillId);
-  const flashcards = lesson ? (ENGLISH_FLASHCARDS_BY_LESSON[lesson.id] ?? []) : [];
   const safeCard = pickSafeFlashcard(flashcards, question);
 
   const lessonTitle = selectSafeLessonTitle(

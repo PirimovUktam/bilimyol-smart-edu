@@ -351,6 +351,7 @@ export function mapLearnerLesson(row: any): Lesson {
 
 export class SupabaseLessonRepository implements ILessonRepository {
   private demoLessons: InMemoryLessonRepository | null = null;
+  private localGeneratedLessons = new Map<string, Lesson>();
 
   private async demoRepository() {
     if (!this.demoLessons) {
@@ -368,7 +369,7 @@ export class SupabaseLessonRepository implements ILessonRepository {
     if (!isDemoRuntimeActive() && isSupabaseConfigured) {
       return null;
     }
-    return this.demoLessons?.getLessonByIdSync(lessonId) ?? null;
+    return this.localGeneratedLessons.get(lessonId) ?? this.demoLessons?.getLessonByIdSync(lessonId) ?? null;
   }
 
   async getLessonById(lessonId: string): Promise<Lesson | null> {
@@ -510,7 +511,11 @@ export class SupabaseLessonRepository implements ILessonRepository {
     // `generated_lessons` table is exclusively the Edge Function's
     // responsibility (service_role) — clients must never write the shared
     // cache, otherwise one learner could poison content for everyone.
-    await (await this.demoRepository()).saveLesson(lesson);
+    const normalized = normalizeUzbekData({ ...lesson }, lesson.courseId);
+    this.localGeneratedLessons.set(lesson.id, normalized);
+    if (isDemoRuntimeActive() || !isSupabaseConfigured) {
+      await (await this.demoRepository()).saveLesson(normalized);
+    }
   }
 }
 

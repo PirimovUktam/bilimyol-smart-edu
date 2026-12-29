@@ -14,8 +14,19 @@ import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/bilim_yol_logo.dart';
 import '../../core/widgets/yolchi_ai_mascot.dart';
-import '../../data/datasources/starter_lessons_data.dart';
 import '../../domain/entities/question.dart';
+
+const String _tourMiniLessonTitle = 'Qöşiş va ayirişdan boşlaymiz';
+const Question _tourMiniQuestion = Question(
+  id: 'q_lesson_math_starter_quiz',
+  courseId: 'course_math_01',
+  skillId: 'skill_math_algebra',
+  text: '4 ta qalamga yana 2 ta qalam qöşilsa, jami neçta böladi?',
+  options: ['2', '4', '6', '8'],
+  correctIndex: 2,
+  difficulty: QuestionDifficulty.easy,
+  explanation: '4 ta va 2 ta qalamni birlaştiramiz. 4 + 2 = 6.',
+);
 
 class WelcomeScreen extends ConsumerStatefulWidget {
   final bool isReplay;
@@ -99,12 +110,7 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
     final disableAnimations =
         MediaQuery.maybeDisableAnimationsOf(context) ?? false;
 
-    final starterLesson = starterLessons['lesson_math_starter'];
-    final Question? miniQuestion =
-        starterLesson?.steps
-            .where((step) => step.interactiveQuestion != null)
-            .map((step) => step.interactiveQuestion!)
-            .firstOrNull;
+    const Question miniQuestion = _tourMiniQuestion;
 
     final slides = [
       _TourSlideSpec(
@@ -123,9 +129,7 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
         visualBuilder: (context) => _InteractiveLessonStage(
           c: c,
           s: s,
-          lessonTitle: s.tourSlide2MiniLessonTitle(
-            starterLesson?.title ?? s.lessonLabel,
-          ),
+          lessonTitle: s.tourSlide2MiniLessonTitle(_tourMiniLessonTitle),
           question: miniQuestion,
           selectedIndex: _miniQuizSelectedIndex,
           onSelect: (idx) => setState(() => _miniQuizSelectedIndex = idx),

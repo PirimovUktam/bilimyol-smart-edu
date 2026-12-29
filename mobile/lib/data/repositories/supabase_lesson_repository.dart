@@ -12,7 +12,14 @@ import 'in_memory_lesson_repository.dart';
 
 /// Reads only learner-safe lesson views when the remote backend is configured.
 class SupabaseLessonRepository implements ILessonRepository {
-  final InMemoryLessonRepository _fallback = InMemoryLessonRepository();
+  InMemoryLessonRepository? _fallback;
+
+  InMemoryLessonRepository _requireFallback() {
+    if (!SupabaseConfig.kIncludeInMemoryBanks) {
+      throw StateError('Supabase işga tuşmadi. Qayta urinib köring.');
+    }
+    return _fallback ??= InMemoryLessonRepository();
+  }
 
   SupabaseClient _requireClient() {
     final client = SupabaseConfig.client;
@@ -787,8 +794,9 @@ class SupabaseLessonRepository implements ILessonRepository {
 
   @override
   Future<Lesson?> getLessonById(String lessonId) async {
-    if (!SupabaseConfig.hasRemoteConfiguration) {
-      return _fallback.getLessonById(lessonId);
+    if (!SupabaseConfig.hasRemoteConfiguration &&
+        SupabaseConfig.kIncludeInMemoryBanks) {
+      return _requireFallback().getLessonById(lessonId);
     }
     final client = _requireClient();
     await _requireAuthenticated(client);
@@ -801,8 +809,9 @@ class SupabaseLessonRepository implements ILessonRepository {
     String courseId,
     String skillId,
   ) async {
-    if (!SupabaseConfig.hasRemoteConfiguration) {
-      return _fallback.getLessonByCourseAndSkill(courseId, skillId);
+    if (!SupabaseConfig.hasRemoteConfiguration &&
+        SupabaseConfig.kIncludeInMemoryBanks) {
+      return _requireFallback().getLessonByCourseAndSkill(courseId, skillId);
     }
     final client = _requireClient();
     await _requireAuthenticated(client);
@@ -944,8 +953,9 @@ class SupabaseLessonRepository implements ILessonRepository {
 
   @override
   Future<List<LearningPathNode>> getBaseRoadmapNodes(String courseId) async {
-    if (!SupabaseConfig.hasRemoteConfiguration) {
-      return _fallback.getBaseRoadmapNodes(courseId);
+    if (!SupabaseConfig.hasRemoteConfiguration &&
+        SupabaseConfig.kIncludeInMemoryBanks) {
+      return _requireFallback().getBaseRoadmapNodes(courseId);
     }
     final client = _requireClient();
     await _requireAuthenticated(client);

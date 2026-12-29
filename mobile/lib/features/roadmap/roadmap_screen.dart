@@ -13,78 +13,14 @@ import '../../core/widgets/bilimyol_bottom_nav.dart';
 import '../../core/widgets/edtech_reveal.dart';
 import '../../core/widgets/edtech_section_header.dart';
 import '../../core/widgets/friendly_error_state.dart';
-import '../../data/datasources/english/a1_lessons_data.dart';
-import '../../data/datasources/english/a2_lessons_data.dart';
-import '../../data/datasources/english/b1_lessons_data.dart';
-import '../../data/datasources/english/b2_lessons_data.dart';
-import '../../data/datasources/english/c1_lessons_data.dart';
-import '../../data/datasources/english/c2_lessons_data.dart';
+import '../../data/datasources/course_catalog_meta.dart';
 import '../../data/datasources/english/cefr_skeleton_data.dart';
-import '../../data/datasources/physics_curriculum.dart';
-import '../../data/datasources/turkish_curriculum.dart';
+import '../../data/datasources/flashcards_catalog.dart';
 import '../../domain/entities/learner_profile.dart';
 import '../../domain/entities/learning_path_node.dart';
 import '../../domain/entities/lesson.dart';
 import '../../domain/personalization/skill_scoring_engine.dart';
 import '../lesson/flashcard_deck_widget.dart';
-
-const List<LessonFlashcard> _englishAllFlashcards = [
-  ...a1AllFlashcards,
-  ...a2AllFlashcards,
-  ...b1AllFlashcards,
-  ...b2AllFlashcards,
-  ...c1AllFlashcards,
-  ...c2AllFlashcards,
-];
-
-final Map<String, String> _englishCardLessonIdMap = _buildCardLessonIdMap();
-final List<LessonFlashcard> _physicsAllFlashcards = _buildPhysicsAllFlashcards();
-final Map<String, String> _physicsCardLessonIdMap = _buildPhysicsCardLessonIdMap();
-
-List<LessonFlashcard> _buildPhysicsAllFlashcards() {
-  final cards = <LessonFlashcard>[];
-  for (final lessonId in physicsTeachingLessonIds) {
-    final lesson = physicsLessons[lessonId];
-    if (lesson == null) continue;
-    for (final step in lesson.steps) {
-      cards.addAll(step.flashcards ?? const <LessonFlashcard>[]);
-    }
-  }
-  return List.unmodifiable(cards);
-}
-
-Map<String, String> _buildPhysicsCardLessonIdMap() {
-  final map = <String, String>{};
-  for (final lessonId in physicsTeachingLessonIds) {
-    final lesson = physicsLessons[lessonId];
-    if (lesson == null) continue;
-    for (final step in lesson.steps) {
-      for (final card in step.flashcards ?? const <LessonFlashcard>[]) {
-        map[card.id] = lesson.id;
-      }
-    }
-  }
-  return Map.unmodifiable(map);
-}
-
-Map<String, String> _buildCardLessonIdMap() {
-  final map = <String, String>{};
-  for (final lesson in [
-    ...a1LessonsData.values,
-    ...a2LessonsData.values,
-    ...b1LessonsData.values,
-    ...b2LessonsData.values,
-    ...c1LessonsData.values,
-    ...c2LessonsData.values,
-  ]) {
-    for (final step in lesson.steps) {
-      for (final card in step.flashcards ?? const <LessonFlashcard>[]) {
-        map[card.id] = lesson.id;
-      }
-    }
-  }
-  return map;
-}
 
 class RoadmapScreen extends ConsumerStatefulWidget {
   const RoadmapScreen({super.key});
@@ -124,6 +60,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
     List<LearningPathNode> nodes,
     LearnerProfile? profile,
   ) {
+    final catalog = FlashcardsCatalog.forCourse(catalogEnglishCourseId);
+    if (catalog.cards.isEmpty) return const [];
     final unlockedLessonIds = <String>{
       'lesson_eng_starter',
       'lesson_eng_foundation_02',
@@ -134,21 +72,23 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
             node.targetLessonId!.trim().isNotEmpty)
           node.targetLessonId!,
     };
-    final filtered = _englishAllFlashcards.where((card) {
-      final lessonId = _englishCardLessonIdMap[card.id];
+    final filtered = catalog.cards.where((card) {
+      final lessonId = catalog.cardLessonIdMap[card.id];
       return lessonId == null || unlockedLessonIds.contains(lessonId);
     }).toList();
     return filtered.isNotEmpty
         ? filtered
-        : _englishAllFlashcards.take(2).toList();
+        : catalog.cards.take(2).toList();
   }
 
   List<LessonFlashcard> _unlockedPhysicsFlashcards(
     List<LearningPathNode> nodes,
     LearnerProfile? profile,
   ) {
+    final catalog = FlashcardsCatalog.forCourse(catalogPhysicsCourseId);
+    if (catalog.cards.isEmpty) return const [];
     final unlockedLessonIds = <String>{
-      ...physicsCourse.foundationLessonIds,
+      ...catalogPhysicsFoundationLessonIds,
       ...profile?.completedLessonIds ?? const [],
       for (final node in nodes)
         if (node.status != NodeStatus.locked &&
@@ -156,21 +96,23 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
             node.targetLessonId!.trim().isNotEmpty)
           node.targetLessonId!,
     };
-    final filtered = _physicsAllFlashcards.where((card) {
-      final lessonId = _physicsCardLessonIdMap[card.id];
+    final filtered = catalog.cards.where((card) {
+      final lessonId = catalog.cardLessonIdMap[card.id];
       return lessonId == null || unlockedLessonIds.contains(lessonId);
     }).toList();
     return filtered.isNotEmpty
         ? filtered
-        : _physicsAllFlashcards.take(3).toList();
+        : catalog.cards.take(3).toList();
   }
 
   List<LessonFlashcard> _unlockedTurkishFlashcards(
     List<LearningPathNode> nodes,
     LearnerProfile? profile,
   ) {
+    final catalog = FlashcardsCatalog.forCourse(catalogTurkishCourseId);
+    if (catalog.cards.isEmpty) return const [];
     final unlockedLessonIds = <String>{
-      ...turkishCourse.foundationLessonIds,
+      ...catalogTurkishFoundationLessonIds,
       ...profile?.completedLessonIds ?? const [],
       for (final node in nodes)
         if (node.status != NodeStatus.locked &&
@@ -178,13 +120,13 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
             node.targetLessonId!.trim().isNotEmpty)
           node.targetLessonId!,
     };
-    final filtered = turkishAllFlashcards.where((card) {
-      final lessonId = turkishCardLessonIdMap[card.id];
+    final filtered = catalog.cards.where((card) {
+      final lessonId = catalog.cardLessonIdMap[card.id];
       return lessonId == null || unlockedLessonIds.contains(lessonId);
     }).toList();
     return filtered.isNotEmpty
         ? filtered
-        : turkishAllFlashcards.take(4).toList();
+        : catalog.cards.take(4).toList();
   }
 
   void _openSrsFlashcardsModal(
@@ -542,9 +484,9 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                             }
 
                             if (roadmap.courseId ==
-                                    'course_computer_literacy_01' ||
-                                roadmap.courseId == 'course_physics_01' ||
-                                roadmap.courseId == turkishCourseId) {
+                                    catalogComputerLiteracyCourseId ||
+                                roadmap.courseId == catalogPhysicsCourseId ||
+                                roadmap.courseId == catalogTurkishCourseId) {
                               return _buildComputerLiteracyRoadmap(
                                 context,
                                 c,
@@ -552,8 +494,9 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                                 nodes,
                                 lang,
                                 isPhysics:
-                                    roadmap.courseId == 'course_physics_01',
-                                isTurkish: roadmap.courseId == turkishCourseId,
+                                    roadmap.courseId == catalogPhysicsCourseId,
+                                isTurkish:
+                                    roadmap.courseId == catalogTurkishCourseId,
                               );
                             }
 
@@ -706,6 +649,12 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
         .length;
     final progress = nodes.isEmpty ? 0.0 : completed / nodes.length;
     final profile = ref.watch(learnerStateNotifierProvider).valueOrNull;
+    final physicsCatalog = isPhysics
+        ? FlashcardsCatalog.forCourse(catalogPhysicsCourseId)
+        : CourseFlashcardCatalog.empty;
+    final turkishCatalog = isTurkish
+        ? FlashcardsCatalog.forCourse(catalogTurkishCourseId)
+        : CourseFlashcardCatalog.empty;
     final unlockedPhysicsFlashcards = isPhysics
         ? _unlockedPhysicsFlashcards(nodes, profile)
         : const <LessonFlashcard>[];
@@ -800,7 +749,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
               ],
             ),
           ),
-          if (isTurkish && turkishAllFlashcards.isNotEmpty) ...[
+          if (isTurkish && turkishCatalog.cards.isNotEmpty) ...[
             const SizedBox(height: 12),
             AppCard(
               key: const ValueKey('turkish_srs_flashcard_hub'),
@@ -824,8 +773,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                         const SizedBox(height: 2),
                         Text(
                           lang == 'ru'
-                              ? '${turkishAllFlashcards.length} карточек A1–C2 • ${unlockedTurkishFlashcards.length} открыто'
-                              : 'A1–C2 böyiça ${turkishAllFlashcards.length} ta flashcard • ${unlockedTurkishFlashcards.length} ta oçiq',
+                              ? '${turkishCatalog.cards.length} карточек A1–C2 • ${unlockedTurkishFlashcards.length} открыто'
+                              : 'A1–C2 böyiça ${turkishCatalog.cards.length} ta flashcard • ${unlockedTurkishFlashcards.length} ta oçiq',
                           style: AppTypography.ui(
                             fontSize: 11.5,
                             color: c.graphite,
@@ -845,14 +794,14 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                       c,
                       lang,
                       unlockedTurkishFlashcards,
-                      courseId: turkishCourseId,
+                      courseId: catalogTurkishCourseId,
                     ),
                   ),
                 ],
               ),
             ),
           ],
-          if (isPhysics && _physicsAllFlashcards.isNotEmpty) ...[
+          if (isPhysics && physicsCatalog.cards.isNotEmpty) ...[
             const SizedBox(height: 12),
             AppCard(
               key: const ValueKey('physics_srs_flashcard_hub'),
@@ -877,8 +826,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                       const SizedBox(height: 2),
                       Text(
                         lang == 'ru'
-                            ? '${_physicsAllFlashcards.length} карточек по 8 модулям • ${unlockedPhysicsFlashcards.length} открыто'
-                            : '8 modul böyiça ${_physicsAllFlashcards.length} ta flashcard • ${unlockedPhysicsFlashcards.length} ta oçiq',
+                            ? '${physicsCatalog.cards.length} карточек по 8 модулям • ${unlockedPhysicsFlashcards.length} открыто'
+                            : '8 modul böyiça ${physicsCatalog.cards.length} ta flashcard • ${unlockedPhysicsFlashcards.length} ta oçiq',
                         style: AppTypography.ui(
                           fontSize: 11.5,
                           color: c.graphite,
@@ -896,7 +845,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                       c,
                       lang,
                       unlockedPhysicsFlashcards,
-                      courseId: physicsCourseId,
+                      courseId: catalogPhysicsCourseId,
                     ),
                   );
                   if (isLargeText) {
@@ -1144,8 +1093,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                     const SizedBox(height: 2),
                     Text(
                       isRu
-                          ? 'Закрепляйте ${_englishAllFlashcards.length} карточек $wiredRangeLabel по режиму SRS • ${unlockedFlashcards.length} открыто'
-                          : '$wiredRangeLabel bosqiçlaridagi ${_englishAllFlashcards.length} ta söz va iborani SRS asosida takrorlang • ${unlockedFlashcards.length} ta oçiq',
+                          ? 'Закрепляйте ${FlashcardsCatalog.forCourse(catalogEnglishCourseId).cards.length} карточек $wiredRangeLabel по режиму SRS • ${unlockedFlashcards.length} открыто'
+                          : '$wiredRangeLabel bosqiçlaridagi ${FlashcardsCatalog.forCourse(catalogEnglishCourseId).cards.length} ta söz va iborani SRS asosida takrorlang • ${unlockedFlashcards.length} ta oçiq',
                       style: AppTypography.ui(
                         fontSize: 11.5,
                         color: c.graphite,

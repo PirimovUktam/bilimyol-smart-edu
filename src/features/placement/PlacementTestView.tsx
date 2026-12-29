@@ -18,11 +18,15 @@ import { AudioSimWave } from '@/features/lesson/AudioSimWave';
 import { LessonMediaPlayer } from '@/features/lesson/LessonMediaPlayer';
 import { usesMathMastery } from '@/domain/personalization/learningStart';
 
-export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning }: {
-  onComplete: () => void; onChooseCourse: () => void; onStartLearning: () => void;
+export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning, onSignUp, onSignIn }: {
+  onComplete: () => void;
+  onChooseCourse: () => void;
+  onStartLearning: () => void;
+  onSignUp?: () => void;
+  onSignIn?: () => void;
 }) {
   const { language, t } = useTranslation();
-  const { profile: account } = useAuth();
+  const { profile: account, isDemoMode } = useAuth();
   const course = useCourseStore((state) => state.activeCourse);
   const skills = useCourseStore((state) => state.activeCourseSkills);
   const question = usePlacementStore((state) => state.currentQuestion);
@@ -44,10 +48,12 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
     void usePlacementStore.getState().initPlacement(id, restart);
   };
 
+  const demoPlacementGated = Boolean(isDemoMode && import.meta.env.MODE === 'production');
+
   useEffect(() => {
-    if (courseId) init(courseId);
+    if (courseId && !demoPlacementGated) init(courseId);
     return () => usePlacementStore.getState().resetPlacement();
-  }, [courseId]);
+  }, [courseId, demoPlacementGated]);
 
   const submit = async () => {
     if (selection == null || submitting) return;
@@ -71,6 +77,16 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning 
         <Card className="space-y-4">
           <SectionState title={t('courses.chooseFirst')} />
           <Button onClick={onChooseCourse}>{t('courses.subjects')}</Button>
+        </Card>
+      ) : demoPlacementGated ? (
+        <Card className="space-y-4 text-center" padding="md">
+          <h2 className="heading text-xl font-extrabold">{t('auth.demoLessonGateTitle')}</h2>
+          <p className="text-sm leading-relaxed text-slatefine">{t('auth.demoLessonGateDescription')}</p>
+          <div className="flex flex-wrap justify-center gap-3 pt-1">
+            {onSignUp && <Button onClick={onSignUp}>{t('auth.demoLessonGateRegister')}</Button>}
+            {onSignIn && <Button variant="outline" onClick={onSignIn}>{t('auth.demoLessonGateLogin')}</Button>}
+            <Button variant="ghost" onClick={onStartLearning}>{t('assessment.lessonFirst')}</Button>
+          </div>
         </Card>
       ) : loading ? (
         <SectionState kind="loading" title={t('assessment.loading')} />
