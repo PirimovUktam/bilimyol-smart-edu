@@ -972,7 +972,10 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                         ],
                         const SizedBox(height: 20),
                         ...List.generate(currentQ.options.length, (idx) {
-                          final optionText = currentQ.options[idx];
+                          final optionText = currentQ.localizedOption(
+                            idx,
+                            lang,
+                          );
                           final isSelected = _selectedOption == idx;
                           final letter = idx < 26
                               ? String.fromCharCode(65 + idx)

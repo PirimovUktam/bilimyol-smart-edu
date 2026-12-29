@@ -1,6 +1,72 @@
 import type { Lesson } from '@/domain/entities/Lesson';
 import type { Question } from '@/domain/entities/Question';
-import { normalizeUzbekData } from '@/core/locales/uzbekAlphabet';
+import { normalizeUzbekData, updatedCourseText } from '@/core/locales/uzbekAlphabet';
+import type { PlanLesson } from '@/domain/personalization/studyPlan';
+
+export interface DemoFoundationPlanMeta extends PlanLesson {
+  courseId: string;
+}
+
+/**
+ * Lightweight, zero-answer-key metadata for foundation lessons that sit before
+ * the roadmap index (used by Onboarding/Roadmap study-plan previews in Demo
+ * mode where non-starter full lesson bodies are intentionally stripped).
+ */
+export const DEMO_FOUNDATION_PLAN_META: Readonly<Record<string, DemoFoundationPlanMeta>> = {
+  lesson_math_starter: {
+    id: 'lesson_math_starter',
+    courseId: 'course_math_01',
+    title: updatedCourseText('Qöşiş va ayirişdan boşlaymiz', 'course_math_01'),
+    titleRu: 'Начинаем со сложения и вычитания',
+    estimatedMinutes: 5,
+  },
+  lesson_math_foundation_02: {
+    id: 'lesson_math_foundation_02',
+    courseId: 'course_math_01',
+    title: updatedCourseText('Teng guruhlar va köpaytiriş', 'course_math_01'),
+    titleRu: 'Равные группы и умножение',
+    estimatedMinutes: 5,
+  },
+  lesson_eng_starter: {
+    id: 'lesson_eng_starter',
+    courseId: 'course_eng_01',
+    title: updatedCourseText('Birinçi inglizça sözlar', 'course_eng_01'),
+    titleRu: 'Первые английские слова',
+    estimatedMinutes: 5,
+  },
+  lesson_eng_foundation_02: {
+    id: 'lesson_eng_foundation_02',
+    courseId: 'course_eng_01',
+    title: updatedCourseText('Men, siz va oddiy gaplar', 'course_eng_01'),
+    titleRu: 'Личные местоимения и глагол «to be»',
+    estimatedMinutes: 5,
+  },
+  lesson_logic_starter: {
+    id: 'lesson_logic_starter',
+    courseId: 'course_logic',
+    title: updatedCourseText('Rost va yolğon gaplar', 'course_logic'),
+    titleRu: 'Истинные и ложные высказывания',
+    estimatedMinutes: 5,
+  },
+  lesson_logic_foundation_02: {
+    id: 'lesson_logic_foundation_02',
+    courseId: 'course_logic',
+    title: updatedCourseText('Mulohazani inkor qiliş', 'course_logic'),
+    titleRu: 'Отрицание высказывания',
+    estimatedMinutes: 5,
+  },
+};
+
+export function getDemoFoundationPlanLesson(
+  courseId: string,
+  lessonId: string,
+): PlanLesson | null {
+  const entry = DEMO_FOUNDATION_PLAN_META[lessonId];
+  if (!entry || entry.courseId !== courseId || entry.estimatedMinutes <= 0) {
+    return null;
+  }
+  return entry;
+}
 
 export const DEMO_STARTER_LESSON_BY_COURSE: Readonly<Record<string, string>> = {
   course_math_01: 'lesson_math_starter',
@@ -51,7 +117,13 @@ function loadStarterJson(lessonId: string): Promise<Lesson | null> {
 export async function loadDemoStarterLessonById(lessonId: string): Promise<Lesson | null> {
   if (!DEMO_STARTER_LESSON_IDS.has(lessonId)) return null;
   if (!starterCache.has(lessonId)) {
-    starterCache.set(lessonId, loadStarterJson(lessonId));
+    const pending = loadStarterJson(lessonId).catch((error) => {
+      if (starterCache.get(lessonId) === pending) {
+        starterCache.delete(lessonId);
+      }
+      throw error;
+    });
+    starterCache.set(lessonId, pending);
   }
   return starterCache.get(lessonId)!;
 }

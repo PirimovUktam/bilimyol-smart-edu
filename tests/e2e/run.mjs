@@ -26,7 +26,7 @@ try {
   await new Promise((resolve) => server.httpServer.close(resolve));
 }
 if (!process.exitCode) {
-  for (const standalone of ['tests/e2e/pilot-knowledge-map.mjs', 'tests/e2e/auth-phone-google.mjs']) {
+  for (const standalone of ['tests/e2e/pilot-knowledge-map.mjs', 'tests/e2e/auth-phone-google.mjs', 'tests/e2e/wave5-prod-demo-smoke.mjs']) {
     const child = spawn(process.execPath, [standalone], {
       stdio: 'inherit',
       env: process.env,

@@ -15,6 +15,9 @@ import 'in_memory_course_repository.dart';
 /// without remote credentials. Once credentials are configured, every remote
 /// failure is surfaced to the caller instead of silently showing seed content.
 class SupabaseCourseRepository implements ICourseRepository {
+  SupabaseCourseRepository({SupabaseClient? client}) : _clientOverride = client;
+
+  final SupabaseClient? _clientOverride;
   InMemoryCourseRepository? _fallback;
 
   InMemoryCourseRepository _requireFallback() {
@@ -25,7 +28,7 @@ class SupabaseCourseRepository implements ICourseRepository {
   }
 
   SupabaseClient _requireClient() {
-    final client = SupabaseConfig.client;
+    final client = _clientOverride ?? SupabaseConfig.client;
     if (client == null) {
       throw StateError('Supabase işga tuşmadi. Qayta urinib köring.');
     }

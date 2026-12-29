@@ -30,43 +30,75 @@ let turkishRoadmapPromise: Promise<LearningPathNode[]> | null = null;
 
 export function loadMathRoadmapIndex(): Promise<LearningPathNode[]> {
   if (!mathRoadmapPromise) {
-    mathRoadmapPromise = import('../../../content/math/roadmap-index.json').then((mod) =>
-      ((mod.default ?? mod) as unknown as Array<Record<string, unknown>>).map(normalizeMathNode),
-    );
+    const pending = import('../../../content/math/roadmap-index.json')
+      .then((mod) =>
+        ((mod.default ?? mod) as unknown as Array<Record<string, unknown>>).map(normalizeMathNode),
+      )
+      .catch((error) => {
+        if (mathRoadmapPromise === pending) {
+          mathRoadmapPromise = null;
+        }
+        throw error;
+      });
+    mathRoadmapPromise = pending;
   }
   return mathRoadmapPromise;
 }
 
 export function loadComputerLiteracyRoadmapIndex(): Promise<LearningPathNode[]> {
   if (!clRoadmapPromise) {
-    clRoadmapPromise = import('../../../content/computer-literacy/roadmap-index.json').then((mod) =>
-      normalizeUzbekData(
-        (mod.default ?? mod) as unknown as LearningPathNode[],
-        'course_computer_literacy_01',
-      ),
-    );
+    const pending = import('../../../content/computer-literacy/roadmap-index.json')
+      .then((mod) =>
+        normalizeUzbekData(
+          (mod.default ?? mod) as unknown as LearningPathNode[],
+          'course_computer_literacy_01',
+        ),
+      )
+      .catch((error) => {
+        if (clRoadmapPromise === pending) {
+          clRoadmapPromise = null;
+        }
+        throw error;
+      });
+    clRoadmapPromise = pending;
   }
   return clRoadmapPromise;
 }
 
 export function loadPhysicsRoadmapIndex(): Promise<LearningPathNode[]> {
   if (!physicsRoadmapPromise) {
-    physicsRoadmapPromise = import('../../../content/physics/roadmap-index.json').then((mod) =>
-      normalizeUzbekData(
-        (mod.default ?? mod) as unknown as LearningPathNode[],
-        'course_physics_01',
-      ),
-    );
+    const pending = import('../../../content/physics/roadmap-index.json')
+      .then((mod) =>
+        normalizeUzbekData(
+          (mod.default ?? mod) as unknown as LearningPathNode[],
+          'course_physics_01',
+        ),
+      )
+      .catch((error) => {
+        if (physicsRoadmapPromise === pending) {
+          physicsRoadmapPromise = null;
+        }
+        throw error;
+      });
+    physicsRoadmapPromise = pending;
   }
   return physicsRoadmapPromise;
 }
 
 export function loadTurkishRoadmapOnly(): Promise<LearningPathNode[]> {
   if (!turkishRoadmapPromise) {
-    turkishRoadmapPromise = import('../../../content/turkish/roadmap-index.json').then((mod) => {
-      const payload = (mod.default ?? mod) as unknown as { roadmap: LearningPathNode[] };
-      return normalizeUzbekData(payload.roadmap, 'course_turkish_01');
-    });
+    const pending = import('../../../content/turkish/roadmap-index.json')
+      .then((mod) => {
+        const payload = (mod.default ?? mod) as unknown as { roadmap: LearningPathNode[] };
+        return normalizeUzbekData(payload.roadmap, 'course_turkish_01');
+      })
+      .catch((error) => {
+        if (turkishRoadmapPromise === pending) {
+          turkishRoadmapPromise = null;
+        }
+        throw error;
+      });
+    turkishRoadmapPromise = pending;
   }
   return turkishRoadmapPromise;
 }

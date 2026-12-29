@@ -1626,6 +1626,10 @@ class _InteractiveLessonScreenState
           ] else
             ...List.generate(question.options.length, (idx) {
               final opt = question.options[idx];
+              final displayOpt = question.localizedOption(
+                idx,
+                isRu ? 'ru' : 'uz',
+              );
               final isSelected = selectedIdx == idx;
               final isCorrectOption =
                   reveal && correctText.isNotEmpty && opt == correctText;
@@ -1748,7 +1752,7 @@ class _InteractiveLessonScreenState
                                   if (opt != _optionLabel(idx))
                                     Expanded(
                                       child: MathText(
-                                        opt,
+                                        displayOpt,
                                         style: AppTypography.ui(
                                           fontSize: 14.5,
                                           fontWeight: isSelected

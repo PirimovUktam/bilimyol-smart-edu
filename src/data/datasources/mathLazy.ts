@@ -141,9 +141,8 @@ export async function loadMathModule(
     if (!loader) {
       return { lessons: {}, roadmap: [] };
     }
-    loadedModules.set(
-      moduleNum,
-      loader().then((mod) => {
+    const pending = loader()
+      .then((mod) => {
         const payload = (mod.default ?? mod) as unknown as RawMathModulePayload;
         const lessons = Object.fromEntries(
           (payload.lessons ?? []).map((item) => {
@@ -153,8 +152,14 @@ export async function loadMathModule(
         );
         const roadmap = (payload.roadmap ?? []).map(normalizeMathNode);
         return { lessons, roadmap };
-      }),
-    );
+      })
+      .catch((error) => {
+        if (loadedModules.get(moduleNum) === pending) {
+          loadedModules.delete(moduleNum);
+        }
+        throw error;
+      });
+    loadedModules.set(moduleNum, pending);
   }
   return loadedModules.get(moduleNum)!;
 }

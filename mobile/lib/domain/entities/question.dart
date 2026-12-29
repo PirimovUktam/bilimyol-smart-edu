@@ -177,6 +177,7 @@ class Question {
   final String? contextSnippet;
   final QuestionMode mode;
   final List<String> options;
+  final List<String> optionsRu;
   final int correctIndex;
   final List<String> acceptedAnswers;
   final String? blankTemplate;
@@ -216,6 +217,7 @@ class Question {
     this.contextSnippet,
     this.mode = QuestionMode.multipleChoice,
     this.options = const [],
+    this.optionsRu = const [],
     this.correctIndex = 0,
     this.acceptedAnswers = const [],
     this.blankTemplate,
@@ -310,6 +312,14 @@ class Question {
     return text;
   }
 
+  String localizedOption(int index, String uiLocale) {
+    if (uiLocale == 'ru' && index >= 0 && index < optionsRu.length) {
+      final ru = optionsRu[index].trim();
+      if (ru.isNotEmpty) return ru;
+    }
+    return index >= 0 && index < options.length ? options[index] : '';
+  }
+
   String localizedExplanation(String uiLocale) {
     if (uiLocale == 'ru') {
       final ru = explanationRu?.trim();
@@ -359,6 +369,7 @@ class Question {
     String? contextSnippet,
     QuestionMode? mode,
     List<String>? options,
+    List<String>? optionsRu,
     int? correctIndex,
     List<String>? acceptedAnswers,
     String? blankTemplate,
@@ -398,6 +409,7 @@ class Question {
       contextSnippet: contextSnippet ?? this.contextSnippet,
       mode: mode ?? this.mode,
       options: options ?? this.options,
+      optionsRu: optionsRu ?? this.optionsRu,
       correctIndex: correctIndex ?? this.correctIndex,
       acceptedAnswers: acceptedAnswers ?? this.acceptedAnswers,
       blankTemplate: blankTemplate ?? this.blankTemplate,

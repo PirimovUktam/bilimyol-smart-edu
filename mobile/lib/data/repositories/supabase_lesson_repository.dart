@@ -12,6 +12,9 @@ import 'in_memory_lesson_repository.dart';
 
 /// Reads only learner-safe lesson views when the remote backend is configured.
 class SupabaseLessonRepository implements ILessonRepository {
+  SupabaseLessonRepository({SupabaseClient? client}) : _clientOverride = client;
+
+  final SupabaseClient? _clientOverride;
   InMemoryLessonRepository? _fallback;
 
   InMemoryLessonRepository _requireFallback() {
@@ -22,7 +25,7 @@ class SupabaseLessonRepository implements ILessonRepository {
   }
 
   SupabaseClient _requireClient() {
-    final client = SupabaseConfig.client;
+    final client = _clientOverride ?? SupabaseConfig.client;
     if (client == null) {
       throw StateError('Supabase işga tuşmadi. Qayta urinib köring.');
     }
@@ -164,6 +167,7 @@ class SupabaseLessonRepository implements ILessonRepository {
       options: _strings(raw['options'])
           .map((text) => updatedCourseText(text, courseId))
           .toList(growable: false),
+      optionsRu: _strings(raw['options_ru'] ?? raw['optionsRu']),
       // Safe views intentionally omit all answer-key fields.
       correctIndex: -1,
       acceptedAnswers: _strings(

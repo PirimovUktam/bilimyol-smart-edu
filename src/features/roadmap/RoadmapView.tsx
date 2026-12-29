@@ -163,12 +163,14 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
       return;
     }
     let cancelled = false;
-    void import('../../../content/english/flashcards.json').then((fcMod) => {
-      if (cancelled) return;
-      setEnglishFlashcardEntries(
-        ((fcMod.default ?? fcMod) as unknown as EnglishFlashcardEntry[]) ?? [],
-      );
-    });
+    void import('../../../content/english/flashcards.json')
+      .then((fcMod) => {
+        if (cancelled) return;
+        setEnglishFlashcardEntries(
+          ((fcMod.default ?? fcMod) as unknown as EnglishFlashcardEntry[]) ?? [],
+        );
+      })
+      .catch(() => undefined);
     return () => {
       cancelled = true;
     };
@@ -180,9 +182,11 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
       return;
     }
     let cancelled = false;
-    void import('@/data/datasources/physicsFlashcards').then((mod) => {
-      if (!cancelled) setPhysicsFlashcardEntries(mod.PHYSICS_ALL_FLASHCARD_ENTRIES);
-    });
+    void import('@/data/datasources/physicsFlashcards')
+      .then((mod) => {
+        if (!cancelled) setPhysicsFlashcardEntries(mod.PHYSICS_ALL_FLASHCARD_ENTRIES);
+      })
+      .catch(() => undefined);
     return () => {
       cancelled = true;
     };
@@ -195,9 +199,11 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     }
     let cancelled = false;
     const levels = unlockedTurkishLevelKey.split(',') as CefrLevelId[];
-    void loadTurkishFlashcardsForLevels(levels).then((loaded) => {
-      if (!cancelled) setTurkishFlashcardEntries(loaded);
-    });
+    void loadTurkishFlashcardsForLevels(levels)
+      .then((loaded) => {
+        if (!cancelled) setTurkishFlashcardEntries(loaded);
+      })
+      .catch(() => undefined);
     return () => {
       cancelled = true;
     };

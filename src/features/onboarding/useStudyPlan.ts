@@ -1,5 +1,8 @@
 import { useEffect, useState } from 'react';
 import type { DailyTimeCommitment, InitialLevel, OnboardingGoal } from '@/core/types/common';
+import { isSupabaseConfigured } from '@/core/config/supabase';
+import { isDemoRuntimeActive } from '@/core/runtime/demoRuntime';
+import { getDemoFoundationPlanLesson } from '@/data/datasources/demoStarterLessons';
 import { supabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepository';
 import type { Course } from '@/domain/entities/Course';
 import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
@@ -20,7 +23,18 @@ export function useStudyPlan(
       linked.set(node.targetLessonId, { ...node, id: node.targetLessonId });
     }
   }
-  const missing = pending.filter((id) => !linked.has(id)).join('|');
+  const demoMode = !isSupabaseConfigured || isDemoRuntimeActive();
+  const resolveStaticFoundation = (id: string): PlanLesson | undefined => {
+    const fromRoadmap = linked.get(id);
+    if (fromRoadmap) return fromRoadmap;
+    if (demoMode && courseId) {
+      return getDemoFoundationPlanLesson(courseId, id) ?? undefined;
+    }
+    return undefined;
+  };
+  const unresolved = pending.filter((id) => !resolveStaticFoundation(id));
+  const waitingForPath = Boolean(courseId && !matchingPath && unresolved.length > 0);
+  const missing = waitingForPath ? '' : unresolved.join('|');
   const [fetched, setFetched] = useState<{ courseId: string; key: string; lessons: PlanLesson[] }>();
   const cached = fetched?.courseId === courseId && fetched?.key === missing ? fetched : null;
 
@@ -38,10 +52,10 @@ export function useStudyPlan(
   }, [courseId, missing]);
 
   const foundation = pending.flatMap((id) => {
-    const lesson = linked.get(id) ?? cached?.lessons.find((entry) => entry.id === id);
+    const lesson = resolveStaticFoundation(id) ?? cached?.lessons.find((entry) => entry.id === id);
     return lesson ? [lesson] : [];
   });
-  const loading = Boolean(missing && !cached);
+  const loading = Boolean(waitingForPath || (missing && !cached));
   const unavailable = pending.length !== foundation.length && !loading;
   const sessions = courseId && level && !loading && !unavailable
     ? buildStudyPlan(courseId, matchingPath, foundation, profile?.completedLessonIds ?? [], goal, minutes)

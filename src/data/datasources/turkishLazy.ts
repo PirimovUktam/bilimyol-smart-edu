@@ -30,9 +30,15 @@ const loadedChunkLessons = new Map<string, Promise<Record<string, Lesson>>>();
 
 export async function loadTurkishRoadmapIndex(): Promise<TurkishRoadmapIndexPayload> {
   if (!roadmapIndexPromise) {
-    roadmapIndexPromise = import('../../../content/turkish/roadmap-index.json').then(
-      (mod) => mod.default as unknown as TurkishRoadmapIndexPayload,
-    );
+    const pending = import('../../../content/turkish/roadmap-index.json')
+      .then((mod) => mod.default as unknown as TurkishRoadmapIndexPayload)
+      .catch((error) => {
+        if (roadmapIndexPromise === pending) {
+          roadmapIndexPromise = null;
+        }
+        throw error;
+      });
+    roadmapIndexPromise = pending;
   }
   return roadmapIndexPromise;
 }
@@ -44,9 +50,15 @@ export async function loadTurkishRoadmap(): Promise<LearningPathNode[]> {
 
 async function loadTurkishQuestionIndex(): Promise<Record<string, string>> {
   if (!questionIndexPromise) {
-    questionIndexPromise = import('../../../content/turkish/question-index.json').then(
-      (mod) => mod.default as unknown as Record<string, string>,
-    );
+    const pending = import('../../../content/turkish/question-index.json')
+      .then((mod) => mod.default as unknown as Record<string, string>)
+      .catch((error) => {
+        if (questionIndexPromise === pending) {
+          questionIndexPromise = null;
+        }
+        throw error;
+      });
+    questionIndexPromise = pending;
   }
   return questionIndexPromise;
 }
@@ -58,9 +70,8 @@ export async function loadTurkishModuleChunk(chunkId: string): Promise<Record<st
     if (!loader) {
       return {};
     }
-    loadedChunkLessons.set(
-      chunkId,
-      loader().then((mod) => {
+    const pending = loader()
+      .then((mod) => {
         const payload = (mod.default ?? mod) as unknown as TurkishModuleChunkPayload;
         return Object.fromEntries(
           (payload.lessons ?? []).map((lesson) => [
@@ -68,8 +79,14 @@ export async function loadTurkishModuleChunk(chunkId: string): Promise<Record<st
             normalizeUzbekData(lesson, 'course_turkish_01'),
           ]),
         );
-      }),
-    );
+      })
+      .catch((error) => {
+        if (loadedChunkLessons.get(chunkId) === pending) {
+          loadedChunkLessons.delete(chunkId);
+        }
+        throw error;
+      });
+    loadedChunkLessons.set(chunkId, pending);
   }
   return loadedChunkLessons.get(chunkId)!;
 }
