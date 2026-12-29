@@ -4,7 +4,7 @@ import { LearningPath } from '../entities/LearningPathNode';
 import { Skill } from '../entities/Skill';
 import { LearnerProfile } from '../entities/LearnerProfile';
 import { ADAPTIVE_THRESHOLDS } from '@/core/constants/adaptiveThresholds';
-import { AdaptiveCycleEngine } from './AdaptiveCycleEngine';
+import { AdaptiveCycleEngine, type AdaptiveLanguage } from './AdaptiveCycleEngine';
 
 export class RecommendationEngine {
   /**
@@ -15,7 +15,8 @@ export class RecommendationEngine {
     skills: Skill[],
     skillScores: Record<string, SkillScore>,
     roadmap: LearningPath,
-    profile?: LearnerProfile | null
+    profile?: LearnerProfile | null,
+    language: AdaptiveLanguage = 'uz'
   ): Recommendation {
     // 1. Find weakest skill
     let weakestSkill: SkillScore | null = null;
@@ -42,18 +43,20 @@ export class RecommendationEngine {
       weakestScoreValue >= ADAPTIVE_THRESHOLDS.TARGETED_PRACTICE_MIN &&
       weakestScoreValue <= ADAPTIVE_THRESHOLDS.TARGETED_PRACTICE_MAX;
 
-    const cycle = AdaptiveCycleEngine.evaluateCycle({ skills, skillScores, roadmap, profile });
+    const cycle = AdaptiveCycleEngine.evaluateCycle({ skills, skillScores, roadmap, profile, language });
     const explainableFactors = AdaptiveCycleEngine.buildExplainableFactors({
       skills,
       skillScores,
       roadmap,
       profile,
+      language,
     });
     const dailyMicroTasks = AdaptiveCycleEngine.buildDailyMicroTasks({
       skills,
       skillScores,
       roadmap,
       profile,
+      language,
     });
 
     return {

@@ -17,7 +17,7 @@ export function AuthLegalNotice() {
         href="/privacy"
         className="font-semibold text-brand-dark underline decoration-brand-dark/40 underline-offset-2 hover:decoration-brand-dark"
       >
-        {t('auth.privacyPolicy')}
+        {t('auth.privacyPolicyConsent')}
       </a>
       {t('auth.termsNoticeSuffix') === '.' ? '.' : ` ${t('auth.termsNoticeSuffix')}`}
     </p>

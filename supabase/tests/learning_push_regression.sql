@@ -60,4 +60,27 @@ SELECT pg_temp.assert_condition(
  (SELECT count(*) FROM public.claim_learning_push_reminders(true, true, '2026-12-01T14:10:00Z')) = 0,
  'same device not sent twice on the same day');
 RESET ROLE;
+
+-- Verify 'en' locale registration and suspended-account exclusion.
+INSERT INTO auth.users (id, email, raw_user_meta_data) VALUES
+  ('00000000-0000-0000-0000-000000000554', 'push-en-active@example.invalid', '{}'),
+  ('00000000-0000-0000-0000-000000000555', 'push-suspended@example.invalid', '{}');
+UPDATE public.learner_profiles
+SET selected_course_id = 'course_logic', daily_minutes = 15
+WHERE user_id IN ('00000000-0000-0000-0000-000000000554', '00000000-0000-0000-0000-000000000555');
+UPDATE public.profiles
+SET account_status = 'suspended'
+WHERE id = '00000000-0000-0000-0000-000000000555';
+INSERT INTO public.learning_push_devices (user_id, transport, address, subscription, locale, refreshed_at) VALUES
+  ('00000000-0000-0000-0000-000000000554', 'fcm', 'native-fictional-en-active', NULL, 'en', '2026-12-01T13:00:00Z'),
+  ('00000000-0000-0000-0000-000000000555', 'fcm', 'native-fictional-suspended', NULL, 'en', '2026-12-01T13:00:00Z');
+
+SET LOCAL ROLE service_role;
+SELECT pg_temp.assert_condition(
+ (SELECT count(*) FROM public.claim_learning_push_reminders(false, true, '2026-12-01T14:15:00Z') WHERE user_id = '00000000-0000-0000-0000-000000000554' AND locale = 'en') = 1,
+ 'active English-locale device is claimed cleanly');
+SELECT pg_temp.assert_condition(
+ (SELECT count(*) FROM public.claim_learning_push_reminders(false, true, '2026-12-01T14:20:00Z') WHERE user_id = '00000000-0000-0000-0000-000000000555') = 0,
+ 'suspended accounts are never claimed for scheduled reminders');
+RESET ROLE;
 ROLLBACK;

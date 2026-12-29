@@ -25,6 +25,7 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
   NativeNotifications? _notifications;
   StreamSubscription<AuthState>? _authSub;
   bool _opening = false;
+  bool _completingOAuth = false;
 
   void _touchDeviceSessionIfSignedIn() {
     if (demoSessionActive.value) return;
@@ -32,23 +33,51 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
     unawaited(ref.read(deviceSessionsServiceProvider).touch());
   }
 
+  AppStrings _resolveErrorStrings() {
+    final isRu =
+        ref.read(appSettingsProvider).localeCode == 'ru' ||
+        WidgetsBinding.instance.platformDispatcher.locale.languageCode == 'ru';
+    return isRu ? AppStrings.ru : AppStrings.uz;
+  }
+
   Future<void> _completeOAuthSignIn() async {
+    if (_completingOAuth) return;
+    _completingOAuth = true;
+    // Engage finishingSignIn BEFORE clearing pendingOAuthSignIn so GoRouter
+    // never observes a gap where both guards are false while logged in.
+    finishingSignIn.value = true;
+    final storage = ref.read(localStorageServiceProvider);
+    setPendingOAuthSignIn(false, storage: storage);
     try {
       final dest = await finishSignIn(
         ProviderScope.containerOf(context, listen: false),
+        keepFinishingGuard: true,
       );
       if (!mounted) return;
+      finishingSignIn.value = false;
       appRouter.go(dest ?? '/login');
     } on AccountSuspendedException {
       if (!mounted) return;
-      final isRu =
-          ref.read(appSettingsProvider).localeCode == 'ru' ||
-          WidgetsBinding.instance.platformDispatcher.locale.languageCode ==
-              'ru';
+      final isRu = _resolveErrorStrings() == AppStrings.ru;
       suspendedAccountNotice.value ??= suspendedAccountMessage(isRu: isRu);
+      finishingSignIn.value = false;
       appRouter.go('/login');
-    } catch (_) {
+    } catch (error) {
+      if (!mounted) return;
+      authErrorNotice.value = authErrorMessage(
+        error,
+        strings: _resolveErrorStrings(),
+      );
+      // Clear local session BEFORE releasing finishingSignIn so GoRouter does
+      // not bounce /login back to /courses while the profile failed to load.
+      try {
+        await SupabaseConfig.client?.auth.signOut(scope: SignOutScope.local);
+      } catch (_) {}
+      finishingSignIn.value = false;
       if (mounted) appRouter.go('/login');
+    } finally {
+      finishingSignIn.value = false;
+      _completingOAuth = false;
     }
   }
 
@@ -57,16 +86,53 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
     super.initState();
     WidgetsBinding.instance.addObserver(this);
     _touchDeviceSessionIfSignedIn();
-    _authSub = SupabaseConfig.client?.auth.onAuthStateChange.listen((state) {
-      if (state.event == AuthChangeEvent.signedIn ||
-          state.event == AuthChangeEvent.tokenRefreshed) {
-        _touchDeviceSessionIfSignedIn();
-      }
-      if (state.event == AuthChangeEvent.signedIn && pendingOAuthSignIn.value) {
-        pendingOAuthSignIn.value = false;
-        unawaited(_completeOAuthSignIn());
-      }
-    });
+    final initialUri = appRouter.routeInformationProvider.value.uri;
+    final currentSession = SupabaseConfig.client?.auth.currentSession;
+    // Recover an in-flight OAuth flow after Android process death once the
+    // deep link has already restored the Supabase session before initState.
+    if (pendingOAuthSignIn.value && currentSession != null) {
+      finishingSignIn.value = true;
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) unawaited(_completeOAuthSignIn());
+      });
+    } else if (pendingOAuthSignIn.value &&
+        currentSession == null &&
+        !isAuthCallbackUri(initialUri)) {
+      // Clear a stale flag left over from a previously cancelled browser tab
+      // when cold-starting normally outside an auth callback deep link.
+      setPendingOAuthSignIn(
+        false,
+        storage: ref.read(localStorageServiceProvider),
+      );
+    }
+    _authSub = SupabaseConfig.client?.auth.onAuthStateChange.listen(
+      (state) {
+        if (state.event == AuthChangeEvent.signedIn ||
+            state.event == AuthChangeEvent.tokenRefreshed) {
+          _touchDeviceSessionIfSignedIn();
+        }
+        final currentUri = appRouter.routeInformationProvider.value.uri;
+        if (state.event == AuthChangeEvent.signedIn &&
+            (pendingOAuthSignIn.value || isAuthCallbackUri(currentUri))) {
+          unawaited(_completeOAuthSignIn());
+        }
+      },
+      onError: (Object error) {
+        if (!mounted) return;
+        final currentUri = appRouter.routeInformationProvider.value.uri;
+        if (pendingOAuthSignIn.value || isAuthCallbackUri(currentUri)) {
+          setPendingOAuthSignIn(
+            false,
+            storage: ref.read(localStorageServiceProvider),
+          );
+          authErrorNotice.value = authErrorMessage(
+            error,
+            strings: _resolveErrorStrings(),
+          );
+          appRouter.go('/login');
+        }
+      },
+    );
     _notifications = ref.read(nativeNotificationsProvider);
     if (_notifications == null) return;
     _notifications!.addListener(_scheduleNotification);

@@ -157,6 +157,17 @@ class AppStrings {
     'Google orqali kirib bölmadi. Qayta urinib köring.',
     'Не удалось войти через Google. Попробуйте снова.',
   );
+  String get completingSignIn =>
+      _t('Hisob tekşirilmoqda…', 'Завершаем вход…');
+  String get legalNoticePrefix =>
+      _t('Davom etiş orqali siz', 'Продолжая, вы принимаете');
+  String get termsOfService =>
+      _t('Foydalaniş şartlari', 'Условия использования');
+  String get legalAnd => _t('va', 'и');
+  String get privacyPolicyConsent =>
+      _t('Maxfiylik siyosati', 'Политику конфиденциальности');
+  String get legalNoticeSuffix =>
+      _t('bilan tanişganingizni tasdiqlaysiz.', '.');
   String get noAccountQuestion => _t('Hisobingiz yöqmi?', 'Нет аккаунта?');
   String get haveAccountQuestion =>
       _t('Hisobingiz bormi?', 'Уже есть аккаунт?');
@@ -179,8 +190,9 @@ class AppStrings {
   String get firstNameHint => _t('Ismingiz', 'Ваше имя');
   String get registerEmailLabel => _t('Email *', 'Email *');
   String get registerPasswordLabel => _t('Parol *', 'Пароль *');
-  String get passwordMin6Hint =>
-      _t('Kamida 6 ta belgi', 'Минимум 6 символов');
+  String get passwordMin8Hint =>
+      _t('Kamida 8 ta belgi', 'Минимум 8 символов');
+  String get passwordMin6Hint => passwordMin8Hint;
   String get confirmPasswordLabel =>
       _t('Parolni tasdiqlang *', 'Подтвердите пароль *');
   String get confirmPasswordHint =>
@@ -226,14 +238,11 @@ class AppStrings {
     'Email manzilini töğri kiriting.',
     'Введите корректный адрес электронной почты.',
   );
-  String get shortPassword6Error => _t(
-    'Parol kamida 6 ta belgidan iborat bölişi kerak.',
-    'Пароль должен содержать минимум 6 символов.',
-  );
   String get shortPassword8Error => _t(
-    'Kamida 8 ta belgi kiriting.',
-    'Введите минимум 8 символов.',
+    'Parol kamida 8 ta belgidan iborat bölişi kerak.',
+    'Пароль должен содержать минимум 8 символов.',
   );
+  String get shortPassword6Error => shortPassword8Error;
   String get passwordMismatchError => _t(
     'Kiritilgan parollar bir-biriga mos kelmadi.',
     'Введённые пароли не совпадают.',

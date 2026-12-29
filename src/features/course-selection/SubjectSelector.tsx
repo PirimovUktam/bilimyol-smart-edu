@@ -1,6 +1,6 @@
 import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
-import { ArrowRight, Atom, BookOpen, Brain, Calculator, Check, Languages, Monitor, type LucideIcon } from 'lucide-react';
+import { ArrowRight, Atom, BookOpen, Brain, Calculator, Check, Languages, Monitor, ShieldCheck, type LucideIcon } from 'lucide-react';
 import type { Course } from '@/domain/entities/Course';
 import { Progress } from '@/presentation/components/Progress';
 import { SectionState } from '@/presentation/components/SectionState';
@@ -24,7 +24,7 @@ interface SubjectSelectorProps {
 const subjects: Record<Course['subject'], { icon: LucideIcon; tone: string; category: string }> = {
   mathematics: { icon: Calculator, tone: 'bg-sand text-brand-dark', get category() { return t('courses.science'); } },
   english: { icon: Languages, tone: 'bg-sand text-brand-dark', get category() { return t('courses.foreign'); } },
-  it: { icon: Monitor, tone: 'bg-sand text-brand-dark', get category() { return t('shell.computerLiteracy'); } },
+  it: { icon: Monitor, tone: 'bg-sand text-brand-dark', get category() { return t('courses.digitalSkills'); } },
   logic: { icon: Brain, tone: 'bg-sand text-brand-dark', get category() { return t('shell.thinking'); } },
   physics: { icon: Atom, tone: 'bg-sand text-brand-dark', get category() { return t('courses.science'); } },
   turkish: { icon: Languages, tone: 'bg-sand text-brand-dark', get category() { return t('courses.foreign'); } },
@@ -68,12 +68,15 @@ export function SubjectSelector({
               ? Languages
               : subjectMeta.icon;
           const { tone } = subjectMeta;
-          const category =
+          const rawCategory =
             course.id === 'course_physics_01'
               ? t('courses.science')
               : course.id === 'course_turkish_01'
               ? t('courses.foreign')
               : subjectMeta.category;
+          const category = rawCategory.trim().toLowerCase() === course.title.trim().toLowerCase()
+            ? null
+            : rawCategory;
           const selected = course.id === selectedCourseId;
           const progress = progressByCourseId?.[course.id];
           const completed = completedByCourseId?.[course.id];
@@ -98,9 +101,29 @@ export function SubjectSelector({
                 <Icon aria-hidden="true" className="size-5" />
               </span>
               <span className="min-w-0">
-                <span className="block text-xs font-semibold text-slatefine">{selected ? <span className="inline-flex items-center gap-1 text-brand-dark"><Check aria-hidden="true" className="size-3.5" />{t('courses.selected')}</span> : category}</span>
-                <span className="heading block break-words text-lg font-extrabold leading-tight text-ink">{course.title}</span>
+                {(selected || category) && (
+                  <span className="block text-xs font-semibold text-slatefine">
+                    {selected ? (
+                      <span className="inline-flex items-center gap-1 text-brand-dark">
+                        <Check aria-hidden="true" className="size-3.5" />
+                        {t('courses.selected')}
+                      </span>
+                    ) : (
+                      category
+                    )}
+                  </span>
+                )}
+                <span className="heading line-clamp-2 block break-words text-lg font-extrabold leading-snug text-ink">{course.title}</span>
                 <span className="mt-1 block text-sm leading-snug text-slatefine">{course.description}</span>
+                {course.id === 'course_turkish_01' && (
+                  <span
+                    data-testid="turkish-catalog-editorial-badge"
+                    className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-amber-500/35 bg-amber-500/12 px-2.5 py-0.5 text-[11px] font-bold text-amber-800 dark:text-amber-200"
+                  >
+                    <ShieldCheck aria-hidden="true" className="size-3.5 shrink-0" />
+                    {t('courses.turkishEditorialNotice')}
+                  </span>
+                )}
               </span>
               <span className="col-start-2 block">
                 <span className="mb-1 flex items-center justify-between gap-2 text-xs text-slatefine">

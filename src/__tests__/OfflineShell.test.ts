@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { runInNewContext } from 'node:vm';
 import { describe, expect, it, vi } from 'vitest';
+import { stampServiceWorkerCacheVersion } from '../../vite.config';
 
 describe('offline app shell service worker', () => {
   function setup() {
@@ -73,5 +74,44 @@ describe('offline app shell service worker', () => {
     expect(dispatch({ ...request('https://bilimyol.uz/assets/app.js'), method: 'POST' })).toBeUndefined();
     expect(dispatch(request('https://bilimyol.uz/videos/intro.mp4', 'no-cors', 'video'))).toBeUndefined();
     expect(fetch).not.toHaveBeenCalled();
+  });
+
+  it('deletes stale bilimyol-app-* caches on activate and supports build-version stamping', async () => {
+    const handlers = new Map<string, (event: Record<string, unknown>) => void>();
+    const stores = new Map<string, Map<string, unknown>>([
+      ['bilimyol-app-v1', new Map()],
+      ['bilimyol-app-v2', new Map()],
+      ['unrelated-cache', new Map()],
+    ]);
+    const caches = {
+      open: async (name: string) => {
+        if (!stores.has(name)) stores.set(name, new Map());
+        const store = stores.get(name)!;
+        return {
+          put: async (request: { url: string }, response: unknown) => { store.set(request.url, response); },
+          match: async (request: { url: string }) => store.get(request.url),
+        };
+      },
+      keys: async () => [...stores.keys()],
+      delete: async (name: string) => stores.delete(name),
+      match: async () => undefined,
+    };
+    const self = {
+      location: { origin: 'https://bilimyol.uz' },
+      addEventListener: (type: string, callback: (event: Record<string, unknown>) => void) => handlers.set(type, callback),
+      skipWaiting: vi.fn(),
+      clients: { claim: vi.fn() },
+    };
+    const stamped = stampServiceWorkerCacheVersion(readFileSync('public/notifications-sw.js', 'utf8'), 'v3-abc1234567');
+    expect(stamped).toContain("const SW_CACHE_VERSION = 'v3-abc1234567';");
+    stores.set('bilimyol-app-v3-abc1234567', new Map());
+
+    runInNewContext(stamped, { self, URL, URLSearchParams, caches, fetch: vi.fn(), Response: { error: () => ({ ok: false }) }, Set });
+    let pending: Promise<unknown> | undefined;
+    handlers.get('activate')!({ waitUntil: (promise: Promise<unknown>) => { pending = promise; } });
+    await pending;
+
+    expect(await caches.keys()).toEqual(['unrelated-cache', 'bilimyol-app-v3-abc1234567']);
+    expect(self.clients.claim).toHaveBeenCalledOnce();
   });
 });

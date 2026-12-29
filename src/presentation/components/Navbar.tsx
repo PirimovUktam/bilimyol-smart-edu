@@ -204,7 +204,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
           type="button"
           aria-label={t('shell.home')}
           onClick={() => select(home)}
-          className="min-w-0 cursor-pointer text-left"
+          className="inline-flex min-h-11 min-w-0 cursor-pointer items-center text-left"
         >
           <BilimYolLogo size="sm" variant="auto" showSubtitle={false} />
         </button>
@@ -259,7 +259,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
             <button
               type="button"
               onClick={() => setPremiumSoonOpen(false)}
-              className="cursor-pointer rounded-lg px-2 py-1 text-xs font-bold text-slatefine hover:bg-sand hover:text-ink"
+              className="inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-lg px-2 py-1 text-xs font-bold text-slatefine hover:bg-sand hover:text-ink"
             >{t('courses.close')}</button>
           </div>
         </div>

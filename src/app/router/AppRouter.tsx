@@ -8,7 +8,6 @@ import {
   isRootWelcomeEntry,
   markProductTourCompleted,
 } from '@/core/preferences/productTour';
-import { toContentLanguage } from '@/core/preferences/preferences';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
@@ -234,13 +233,18 @@ export function AppRouter() {
     setTourCompleted(true);
     navigate(hasUsableAuth ? 'profile' : 'welcome');
   }, [hasUsableAuth, navigate]);
+  const openLoginFromTour = useCallback(() => {
+    markProductTourCompleted();
+    setTourCompleted(true);
+    navigate('login');
+  }, [navigate]);
   const learnerId = hasUsableAuth && (!isAdmin || isAdminQaUnlocked) && !isPasswordRecovery ? profile?.id : undefined;
   const pushAccount = !isDemoMode && learnerId === session?.user.id ? learnerId : undefined;
   const waitingForNotification = notification != null && notification.recipient === pushAccount;
   const home: AppView = isAdmin ? 'admin' : 'dashboard';
 
   useEffect(() => {
-    if (pushAccount) void refreshWebPush(pushAccount, toContentLanguage(language)).catch(() => {});
+    if (pushAccount) void refreshWebPush(pushAccount, language).catch(() => {});
   }, [pushAccount, language]);
 
   useEffect(() => keepPendingNotification(notification), [notification]);
@@ -413,6 +417,7 @@ export function AppRouter() {
               onComplete={finishFirstVisitTour}
               onSkip={finishFirstVisitTour}
               onOpenGame={() => navigate('game')}
+              onLogin={openLoginFromTour}
             />
           );
         }
@@ -425,6 +430,7 @@ export function AppRouter() {
             onComplete={finishReplayTour}
             onSkip={finishReplayTour}
             onOpenGame={() => navigate('game')}
+            onLogin={!hasUsableAuth ? openLoginFromTour : undefined}
           />
         );
       case 'pitch':
@@ -520,7 +526,8 @@ export function AppRouter() {
           onStartPlacement={() => navigate('placement')} />;
       case 'lesson':
         return lessonId ? <LazyInteractiveLessonView key={lessonId} lessonId={lessonId}
-          onFinish={openRoadmap} onBackToRoadmap={openRoadmap} onStartLesson={startLesson} />
+          onFinish={openRoadmap} onBackToRoadmap={openRoadmap} onStartLesson={startLesson}
+          onSignIn={() => openAuthFromDemoGate('login')} />
           : <div className="learning-page"><SectionState title={t('shell.lessonMissing')}
             description={t('shell.chooseLesson')} />
             <Button className="mt-4" onClick={openRoadmap}>{t('lesson.backPath')}</Button></div>;
@@ -532,7 +539,13 @@ export function AppRouter() {
           onStartPlacement={() => navigate('placement')} onOpenAITutor={() => navigate('ai-tutor')}
           onOpenProgress={() => navigate('progress')} onOpenProfile={() => navigate('profile')} />;
       case 'ai-tutor':
-        return <LazyYolchiAIChatView key={profile?.id} onStartLesson={() => continueLesson()} />;
+        return (
+          <LazyYolchiAIChatView
+            key={profile?.id}
+            onStartLesson={() => continueLesson()}
+            onSignIn={() => openAuthFromDemoGate('login')}
+          />
+        );
       case 'progress':
         return <LazyProgressView onContinueLesson={() => continueLesson()}
           onOpenRoadmap={openRoadmap} onOpenKnowledgeMap={openKnowledgeMap} />;

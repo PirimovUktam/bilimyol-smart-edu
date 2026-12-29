@@ -15,6 +15,7 @@ import type {
   RequestQuestionVariantResult,
 } from '@/domain/repositories/ILearnerRepository';
 import { toContentLanguage, usePreferences } from '@/core/preferences/preferences';
+import { activeLearningTracker } from '@/core/services/ActiveLearningTracker';
 
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
@@ -122,7 +123,9 @@ const persistCompletion = (lesson: Lesson, session: object): Promise<void> => {
   const request = {
     session,
     lesson,
-    promise: supabaseLearnerRepository.markLessonCompleted(lesson.id, lesson.courseId).catch((error) => {
+    promise: supabaseLearnerRepository.markLessonCompleted(lesson.id, lesson.courseId).then(() => {
+      activeLearningTracker.flush();
+    }).catch((error) => {
       if (completionRequest === request) completionRequest = null;
       throw error;
     }),
@@ -265,6 +268,7 @@ interface LessonState {
   showAIPanel: boolean;
   showReinforcementModal: boolean;
   isCompleted: boolean;
+  showCompletionModal: boolean;
   answeredQuestionIds: string[];
   attemptedQuestionIds: string[];
   selfAssessmentByQuestionId: Record<string, SelfAssessmentSnapshot>;
@@ -313,6 +317,7 @@ interface LessonState {
   openReinforcement: () => void;
   closeReinforcement: () => void;
   closeAIPanel: () => void;
+  openCompletionModal: () => void;
   resetLessonState: () => void;
   clearSession: () => void;
 }
@@ -330,6 +335,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
   showAIPanel: false,
   showReinforcementModal: false,
   isCompleted: false,
+  showCompletionModal: false,
   answeredQuestionIds: [],
   attemptedQuestionIds: [],
   selfAssessmentByQuestionId: {},
@@ -420,6 +426,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         showAIPanel: false,
         showReinforcementModal: false,
         isCompleted: false,
+        showCompletionModal: false,
         answeredQuestionIds: [],
         attemptedQuestionIds: [],
         selfAssessmentByQuestionId: {},
@@ -449,6 +456,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       showAIPanel: false,
       showReinforcementModal: false,
       isCompleted: false,
+      showCompletionModal: false,
       answeredQuestionIds: [],
       attemptedQuestionIds: [],
       selfAssessmentByQuestionId: {},
@@ -549,6 +557,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       showAIPanel: false,
       showReinforcementModal: false,
       isCompleted: false,
+      showCompletionModal: false,
       answeredQuestionIds: [],
       attemptedQuestionIds: [],
       selfAssessmentByQuestionId: {},
@@ -644,9 +653,27 @@ export const useLessonStore = create<LessonState>((set, get) => ({
   },
 
   nextStep: async () => {
-    const { currentLesson, currentStepIndex, isLoading, isCompletingLesson, isCompleted } = get();
-    if (!currentLesson || isLoading || isCompletingLesson || isCompleted) return;
+    const { currentLesson, currentStepIndex, isLoading, isCompletingLesson, isCompleted, showCompletionModal } = get();
+    if (!currentLesson || isLoading || isCompletingLesson) return;
     if (!Number.isInteger(currentStepIndex) || currentStepIndex < 0 || !currentLesson.steps[currentStepIndex]) return;
+    if (isCompleted) {
+      if (currentStepIndex < currentLesson.steps.length - 1) {
+        evaluationToken = {};
+        set({
+          currentStepIndex: currentStepIndex + 1,
+          isEvaluatingAnswer: false,
+          selectedAnswerIndex: null,
+          lastAnswerResult: null,
+          showAIPanel: false,
+          variantStatus: 'idle',
+          variantError: null,
+          error: null,
+        });
+      } else if (!showCompletionModal) {
+        set({ showCompletionModal: true });
+      }
+      return;
+    }
     const learnerProfile = useLearnerStore.getState().profile;
     const isAdminUnlocked = isAdminLessonUnlockRole(learnerProfile?.role, learnerProfile?.accountStatus);
     const activeStep = currentLesson.steps[currentStepIndex];
@@ -737,7 +764,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       }
       useLearnerStore.setState({ profile, isLoading: false });
       if (!isCurrent()) return;
-      set({ isCompleted: true, isCompletingLesson: false, error: null });
+      set({ isCompleted: true, showCompletionModal: true, isCompletingLesson: false, error: null });
     } catch (err: any) {
       if (!isCurrent()) return;
       set({
@@ -1537,6 +1564,12 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     set({ showAIPanel: false });
   },
 
+  openCompletionModal: () => {
+    if (get().isCompleted) {
+      set({ showCompletionModal: true });
+    }
+  },
+
   clearSession: () => {
     sessionToken = {};
     evaluationToken = {};
@@ -1555,6 +1588,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       showAIPanel: false,
       showReinforcementModal: false,
       isCompleted: false,
+      showCompletionModal: false,
       answeredQuestionIds: [],
       attemptedQuestionIds: [],
       selfAssessmentByQuestionId: {},
@@ -1586,6 +1620,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       showAIPanel: false,
       showReinforcementModal: false,
       isCompleted: false,
+      showCompletionModal: false,
       answeredQuestionIds: [],
       attemptedQuestionIds: [],
       selfAssessmentByQuestionId: {},

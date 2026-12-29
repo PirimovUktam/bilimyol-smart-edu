@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'providers.dart';
 import '../core/auth/demo_session.dart';
+import '../core/auth/post_sign_in.dart';
 import '../core/config/supabase_config.dart';
 import '../core/l10n/app_strings.dart';
 import '../domain/personalization/learning_start.dart';
@@ -86,6 +87,8 @@ String? resolveAppRedirect({
   required bool isDemoActive,
   required bool isTourCompleted,
   required bool hasStartedAnyCourse,
+  bool isFinishingSignIn = false,
+  bool isPendingOAuth = false,
 }) {
   if (recoveryActive) {
     return path == '/reset-password' ? null : '/reset-password';
@@ -95,7 +98,39 @@ String? resolveAppRedirect({
     return null;
   }
 
+  final isAuthCallback =
+      path == '/callback' ||
+      path == '/auth/callback' ||
+      isAuthCallbackUri(uri);
+  final hasOAuthError =
+      uri.queryParameters.containsKey('error') ||
+      uri.queryParameters.containsKey('error_description');
+
+  // If the OAuth provider returned an explicit error callback, leave the
+  // callback spinner immediately so the user sees the login error banner.
+  if (isAuthCallback && hasOAuthError && !isFinishingSignIn) {
+    return '/login';
+  }
+
+  // Hold navigation while finishSignIn() is loading profile & started-course
+  // state, OR while an OAuth sign-in has just authenticated and is waiting for
+  // _completeOAuthSignIn() to run (including cold start after process death),
+  // so the user never sees a premature /courses flash.
+  if (isFinishingSignIn || (isPendingOAuth && isLoggedIn)) {
+    if (isAuthCallback || path == '/login' || path == '/register') {
+      return null;
+    }
+    return '/callback';
+  }
+
   final isSessionActive = isRemoteConfigured ? isLoggedIn : isDemoActive;
+  if (isAuthCallback) {
+    if (isSessionActive) {
+      return hasStartedAnyCourse ? '/dashboard' : '/courses';
+    }
+    return isPendingOAuth ? null : '/login';
+  }
+
   if (isSessionActive) {
     final destination = hasStartedAnyCourse ? '/dashboard' : '/courses';
     if (path == '/' ||
@@ -126,6 +161,30 @@ String? resolveAppRedirect({
   return null;
 }
 
+class _OAuthCallbackScreen extends StatelessWidget {
+  const _OAuthCallbackScreen();
+
+  @override
+  Widget build(BuildContext context) {
+    final s = AppStrings.of(context);
+    return Scaffold(
+      body: Center(
+        child: Padding(
+          padding: const EdgeInsets.all(24),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              const CircularProgressIndicator(),
+              const SizedBox(height: 16),
+              Text(s.completingSignIn, textAlign: TextAlign.center),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 final _authRefresh = _AuthRefreshNotifier();
 final GoRouter appRouter = GoRouter(
   initialLocation: '/welcome',
@@ -134,6 +193,8 @@ final GoRouter appRouter = GoRouter(
     demoSessionActive,
     productTourCompleted,
     activeSessionHasStartedCourse,
+    finishingSignIn,
+    pendingOAuthSignIn,
   ]),
   redirect: (context, state) {
     return resolveAppRedirect(
@@ -145,6 +206,8 @@ final GoRouter appRouter = GoRouter(
       isDemoActive: demoSessionActive.value,
       isTourCompleted: productTourCompleted.value,
       hasStartedAnyCourse: _resolveHasStartedCourse(context),
+      isFinishingSignIn: finishingSignIn.value,
+      isPendingOAuth: pendingOAuthSignIn.value,
     );
   },
   routes: [
@@ -152,6 +215,14 @@ final GoRouter appRouter = GoRouter(
       path: '/',
       redirect: (context, state) =>
           productTourCompleted.value ? '/login' : '/welcome',
+    ),
+    GoRoute(
+      path: '/callback',
+      builder: (context, state) => const _OAuthCallbackScreen(),
+    ),
+    GoRoute(
+      path: '/auth/callback',
+      builder: (context, state) => const _OAuthCallbackScreen(),
     ),
     GoRoute(
       path: '/welcome',

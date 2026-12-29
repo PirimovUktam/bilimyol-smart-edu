@@ -703,11 +703,18 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
 
       const byDate = new Map<string, DailyActivitySummary>();
       for (const row of data || []) {
+        const activeSeconds = row.active_seconds || 0;
+        const lessonsCompleted = row.lessons_completed || 0;
+        const activeMinutes = activeSeconds > 0
+          ? Math.max(1, Math.round(activeSeconds / 60))
+          : lessonsCompleted > 0
+          ? lessonsCompleted
+          : 0;
         byDate.set(row.activity_date, {
           date: row.activity_date,
-          activeMinutes: Math.floor((row.active_seconds || 0) / 60),
+          activeMinutes,
           xpEarned: row.xp_earned || 0,
-          lessonsCompleted: row.lessons_completed || 0,
+          lessonsCompleted,
           questionsAnswered: row.questions_answered ?? 0,
           correctAnswers: row.correct_answers ?? 0,
         });

@@ -93,6 +93,19 @@ html, body, .workspace-shell, .workspace-shell[data-view="dashboard"] {
 }
 .workspace-mobile-header { top: 3.5rem; }
 .workspace-sidebar { top: 3.5rem; height: calc(100dvh - 3.5rem); }
+@media (max-width: 63.99rem) {
+  /* Collapse stacked mobile sticky bars: PreferencesBar scrolls away while only the single workspace header stays sticky. */
+  .preferences-bar {
+    position: static;
+    min-height: 3rem;
+    padding: .25rem max(.75rem, env(safe-area-inset-right));
+  }
+  .workspace-mobile-header {
+    top: 0;
+    min-height: 3.5rem;
+    padding: .375rem .75rem;
+  }
+}
 .workspace-nav-link, .workspace-tab { color: var(--color-slatefine); }
 .workspace-nav-link:hover, .workspace-nav-link[aria-current], .workspace-tab[aria-current] {
   background: var(--color-sand); color: var(--color-brand-dark); box-shadow: none; border-color: var(--color-hairline);

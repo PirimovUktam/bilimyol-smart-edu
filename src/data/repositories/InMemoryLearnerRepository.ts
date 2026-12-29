@@ -270,6 +270,8 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
   private answerAttempts: AnswerAttemptRecord[] = [];
   private processedActionKeys: Set<string> = new Set();
   private recordedActivityDates: Set<string> = new Set();
+  private studyMinutesByDate: Record<string, number> = {};
+  private lessonsCompletedByDate: Record<string, number> = {};
   private issuedVariants: DemoIssuedVariantRecord[] = [];
   private variantKeysByQuestionId: Map<string, Question> = new Map();
 
@@ -284,6 +286,20 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       );
       this.processedActionKeys = new Set(normalizeStringArray(stored.processedActionKeys));
       this.recordedActivityDates = new Set(normalizeStringArray(stored.recordedActivityDates));
+      if (isPlainRecord(stored.studyMinutesByDate)) {
+        for (const [date, mins] of Object.entries(stored.studyMinutesByDate)) {
+          if (typeof mins === 'number' && Number.isFinite(mins) && mins >= 0) {
+            this.studyMinutesByDate[date] = Math.round(mins);
+          }
+        }
+      }
+      if (isPlainRecord(stored.lessonsCompletedByDate)) {
+        for (const [date, count] of Object.entries(stored.lessonsCompletedByDate)) {
+          if (typeof count === 'number' && Number.isFinite(count) && count >= 0) {
+            this.lessonsCompletedByDate[date] = Math.round(count);
+          }
+        }
+      }
       if (Array.isArray(stored.issuedVariants)) {
         this.issuedVariants = stored.issuedVariants.filter(
           (item: unknown): item is DemoIssuedVariantRecord =>
@@ -321,6 +337,8 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
         answerAttempts: this.answerAttempts,
         processedActionKeys: [...this.processedActionKeys],
         recordedActivityDates: [...this.recordedActivityDates],
+        studyMinutesByDate: this.studyMinutesByDate,
+        lessonsCompletedByDate: this.lessonsCompletedByDate,
         issuedVariants: this.issuedVariants,
       }));
     } catch { /* The demo still works when browser storage is unavailable. */ }
@@ -435,6 +453,12 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       this.profile.completedNodeIds = [
         ...new Set([...this.profile.completedNodeIds, ...targetNodeIds]),
       ];
+      const today = new Date().toISOString().split('T')[0];
+      const lessonNode = roadmapNodes.find((node) => node.targetLessonId === lessonId);
+      const studyMinutes = Math.max(1, Math.min(lessonNode?.estimatedMinutes ?? 5, 15));
+      this.studyMinutesByDate[today] = (this.studyMinutesByDate[today] ?? 0) + studyMinutes;
+      this.lessonsCompletedByDate[today] = (this.lessonsCompletedByDate[today] ?? 0) + 1;
+      this.saveTabProgress();
       await this.addXp(20, `lesson_completed_${lessonId}`);
       await this.recordDailyActivity();
     }
@@ -831,11 +855,18 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
         (a) => new Date(a.timestamp).toISOString().split('T')[0] === dateStr
       );
       const correct = dayAttempts.filter((a) => a.isCorrect).length;
+      const recordedMinutes = this.studyMinutesByDate[dateStr] ?? 0;
+      const lessonsCompleted = this.lessonsCompletedByDate[dateStr] ?? 0;
+      const activeMinutes = recordedMinutes > 0
+        ? recordedMinutes
+        : dayAttempts.length > 0
+        ? Math.max(1, Math.ceil(dayAttempts.length * 0.5))
+        : 0;
       result.push({
         date: dateStr,
-        activeMinutes: 0,
-        xpEarned: correct * 2,
-        lessonsCompleted: 0,
+        activeMinutes,
+        xpEarned: correct * 2 + lessonsCompleted * 20,
+        lessonsCompleted,
         questionsAnswered: dayAttempts.length,
         correctAnswers: correct,
       });
@@ -895,6 +926,8 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
     this.answerAttempts = [];
     this.processedActionKeys.clear();
     this.recordedActivityDates.clear();
+    this.studyMinutesByDate = {};
+    this.lessonsCompletedByDate = {};
     this.issuedVariants = [];
     this.variantKeysByQuestionId.clear();
     this.saveTabProgress();

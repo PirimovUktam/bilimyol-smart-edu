@@ -69,7 +69,7 @@ export interface GenerateLessonRequest {
 
 export interface AskTutorRequest {
   message: string;
-  language?: 'uz' | 'ru';
+  language?: 'uz' | 'ru' | 'en';
   courseId?: string;
   skillId?: string;
   lessonId?: string;

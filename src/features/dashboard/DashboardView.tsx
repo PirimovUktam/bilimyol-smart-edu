@@ -1,4 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
+import { formatCount } from '@/core/locales/pluralize';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowRight,
@@ -21,6 +22,7 @@ import {
   Orbit,
   Play,
   Search,
+  ShieldCheck,
   Sparkles,
   Star,
   Target,
@@ -39,7 +41,6 @@ import {
   pendingFoundationLesson,
   usesMathMastery,
 } from '@/domain/personalization/learningStart';
-import { SkillScoringEngine } from '@/domain/personalization/SkillScoringEngine';
 import { AdaptiveCycleEngine, type AdaptiveStepKey } from '@/domain/personalization/AdaptiveCycleEngine';
 import { AdaptiveCyclePanel } from '@/features/adaptive/AdaptiveCyclePanel';
 import { StudentGroupAssignments } from '@/features/assignments/StudentGroupAssignments';
@@ -77,7 +78,7 @@ export function DashboardView({
   onOpenProgress,
   onOpenProfile,
 }: DashboardViewProps) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const course = useCourseStore((state) => state.activeCourse);
   const courses = useCourseStore((state) => state.courses);
   const selectCourse = useCourseStore((state) => state.selectCourseById);
@@ -184,19 +185,18 @@ export function DashboardView({
     [courseId, profile?.scoresByCourse],
   );
   const scoreValues = Object.values(courseScores);
-  const overallMastery =
-    !mathPilot && scoreValues.length > 0
-      ? SkillScoringEngine.computeOverallScore(courseScores)
-      : progressPct;
+  // Keep the overall progress indicator consistent with course lesson completion
+  // so 1 completed lesson never shows "100% Umumiy" alongside "1%" course progress.
+  const overallMastery = progressPct;
   const adaptiveBundle = useMemo(() => {
     if (mathPilot) return null;
-    const input = { course, profile, skills, skillScores: courseScores, roadmap: path };
+    const input = { course, profile, skills, skillScores: courseScores, roadmap: path, language };
     return {
       cycle: AdaptiveCycleEngine.evaluateCycle(input),
       factors: AdaptiveCycleEngine.buildExplainableFactors(input),
       dailyTasks: AdaptiveCycleEngine.buildDailyMicroTasks(input),
     };
-  }, [course, profile, skills, courseScores, path, mathPilot]);
+  }, [course, profile, skills, courseScores, path, mathPilot, language]);
 
   const handleCycleStepAction = useCallback((stepKey: AdaptiveStepKey) => {
     switch (stepKey) {
@@ -365,19 +365,21 @@ export function DashboardView({
       {/* =====================================================================
           TOP NAVBAR ROW: Search (Ctrl+K), Notifications, Streak, User Profile
          ===================================================================== */}
-      <div className="fade-up relative z-40 flex flex-wrap items-center justify-between gap-3">
+      <div className="fade-up relative z-40 flex flex-nowrap items-center justify-between gap-2 sm:gap-3">
         {/* Search Bar */}
         <div className="relative min-w-0 flex-1 sm:max-w-md lg:max-w-lg">
-          <div className="flex h-11 items-center gap-2.5 rounded-lg border border-[var(--control-border)] bg-paper px-3.5 focus-within:border-brand">
+          <div className="flex h-[46px] items-center gap-2 rounded-lg border border-[var(--control-border)] bg-paper px-3 focus-within:border-brand sm:gap-2.5 sm:px-3.5">
             <Search aria-hidden="true" className="size-4 shrink-0 text-slatefine" />
             <input
               ref={searchInputRef}
+              id="dashboard-search"
+              name="dashboardSearch"
               type="search"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder={t('dashboard.searchPlaceholder')}
               aria-label={t('dashboard.searchLabel')}
-              className="min-w-0 flex-1 bg-transparent text-xs sm:text-sm text-ink placeholder:text-slatefine focus:outline-none"
+              className="h-full min-w-0 flex-1 bg-transparent text-xs sm:text-sm text-ink placeholder:text-slatefine focus:outline-none"
             />
             <kbd className="hidden rounded-lg border border-hairline bg-paper px-2 py-0.5 font-mono text-[10px] font-semibold text-slatefine sm:inline-block">
               Ctrl K
@@ -453,12 +455,12 @@ export function DashboardView({
                       setShowNotifications(false);
                       onOpenOnboarding();
                     }}
-                    className="cursor-pointer rounded-xl bg-purple-500/25 px-3 py-1.5 text-xs font-bold text-brand-dark hover:bg-purple-500/35"
+                    className="min-h-11 cursor-pointer rounded-xl bg-purple-500/25 px-3 py-1.5 text-xs font-bold text-brand-dark hover:bg-purple-500/35"
                   >{t('dashboard.configure')}</button>
                   <button
                     type="button"
                     onClick={() => setShowNotifications(false)}
-                    className="cursor-pointer rounded-xl px-2.5 py-1.5 text-xs font-semibold text-slatefine hover:text-ink"
+                    className="min-h-11 cursor-pointer rounded-xl px-3 py-1.5 text-xs font-semibold text-slatefine hover:text-ink"
                   >{t('courses.close')}</button>
                 </div>
               </div>
@@ -466,14 +468,14 @@ export function DashboardView({
           </div>}
 
           {/* Streak Pill */}
-          <div className="flex h-11 items-center gap-2 rounded-2xl border border-hairline bg-paper px-3.5">
+          <div className="flex h-11 shrink-0 items-center gap-1.5 rounded-2xl border border-hairline bg-paper px-2.5 sm:gap-2 sm:px-3.5">
             <span className="grid size-7 place-items-center rounded-xl bg-gradient-to-br from-amber-400/25 to-orange-500/25 text-amber-400">
               <Flame aria-hidden="true" className="size-4 fill-amber-400" />
             </span>
             <div className="leading-tight">
-              <p className="text-xs font-extrabold text-ink">
-                {profile?.streakDays ?? 0}{t('courses.day')}</p>
-              <p className="text-[10px] font-medium text-slatefine">{t('dashboard.consecutive')}</p>
+              <p className="whitespace-nowrap text-xs font-extrabold text-ink">
+                {formatCount(language, 'day', profile?.streakDays ?? 0)}</p>
+              <p className="hidden text-[10px] font-medium text-slatefine sm:block">{t('dashboard.consecutive')}</p>
             </div>
           </div>
 
@@ -681,8 +683,8 @@ export function DashboardView({
                   <button
                     type="button"
                     onClick={onOpenRoadmap}
-                    className="cursor-pointer rounded-full border border-white/20 bg-white/10 px-4 py-2.5 text-xs font-bold text-indigo-100 backdrop-blur-xs transition-colors hover:bg-white/20"
-                  >{t('dashboard.pathCount')}{' '}{completed}/{requiredCount})
+                    className="inline-flex min-h-11 cursor-pointer items-center rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-bold text-indigo-100 backdrop-blur-xs transition-colors hover:bg-white/20"
+                  >{t('dashboard.pathCount')}{completed}/{requiredCount})
                   </button>
                 )}
               </div>
@@ -756,7 +758,7 @@ export function DashboardView({
                     role="tab"
                     aria-selected={courseTab === key}
                     onClick={() => setCourseTab(key)}
-                    className={`min-h-11 cursor-pointer rounded-lg px-2.5 text-xs font-bold transition-colors ${
+                    className={`inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-lg px-2.5 text-xs font-bold transition-colors ${
                       courseTab === key
                         ? 'bg-sand text-brand-dark underline decoration-2 underline-offset-4'
                         : 'text-slatefine hover:bg-sand hover:text-ink'
@@ -814,8 +816,8 @@ export function DashboardView({
                         <IconComp aria-hidden="true" className="size-5.5" />
                       </span>
                       <div className="min-w-0 flex-1">
-                        <div className="flex items-center justify-between gap-1">
-                          <h3 className="truncate font-display text-sm font-extrabold text-ink">
+                        <div className="flex items-start justify-between gap-1.5">
+                          <h3 className="line-clamp-2 font-display text-sm leading-snug font-extrabold text-ink">
                             {c.title}
                           </h3>
                           <span className="shrink-0 font-mono text-xs font-extrabold text-slatefine">
@@ -823,8 +825,17 @@ export function DashboardView({
                           </span>
                         </div>
                         <p className="mt-0.5 truncate text-[11px] font-medium text-slatefine">
-                          {done}/{total}{' '}{t('dashboard.lessonCount')}{' '}{isCurrent ? t('dashboard.activeCourse') : t('dashboard.mainCourse')}
+                          {done}/{formatCount(language, 'lesson', total)} · {isCurrent ? t('dashboard.activeCourse') : t('dashboard.mainCourse')}
                         </p>
+                        {c.id === 'course_turkish_01' && (
+                          <p
+                            data-testid="turkish-dashboard-editorial-badge"
+                            className="mt-1 inline-flex max-w-full items-center gap-1 rounded-full border border-amber-500/35 bg-amber-500/12 px-2 py-0.5 text-[10px] font-bold text-amber-800 dark:text-amber-200"
+                          >
+                            <ShieldCheck aria-hidden="true" className="size-3 shrink-0" />
+                            <span className="truncate">{t('courses.turkishEditorialNotice')}</span>
+                          </p>
+                        )}
                       </div>
                     </div>
 
@@ -860,7 +871,7 @@ export function DashboardView({
               <button
                 type="button"
                 onClick={onOpenCourses}
-                className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-hairline bg-paper px-3.5 py-1.5 text-xs font-bold text-slatefine transition-colors hover:border-hairline hover:text-ink"
+                className="inline-flex min-h-11 cursor-pointer items-center gap-1.5 rounded-full border border-hairline bg-paper px-3.5 py-2 text-xs font-bold text-slatefine transition-colors hover:border-hairline hover:text-ink"
               >{t('dashboard.allSubjects')}<ArrowRight aria-hidden="true" className="size-3.5" />
               </button>
             </div>
@@ -983,21 +994,21 @@ export function DashboardView({
               />
             </div>
 
-            <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 border-t border-hairline pt-3 text-[11px] text-slatefine">
+            <div className="mt-3.5 flex flex-wrap items-center justify-between gap-1 border-t border-hairline pt-2 text-[11px] text-slatefine">
               <span>{t('dashboard.dailyPlan')}{' '}{profile?.dailyMinutes ?? 15}{t('dashboard.min')}</span>
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-1">
                 <button
                   type="button"
                   onClick={onOpenOnboarding}
-                  className="cursor-pointer font-bold text-brand-dark hover:text-ink"
+                  className="inline-flex min-h-11 cursor-pointer items-center rounded-lg px-2 font-bold text-brand-dark hover:bg-sand hover:text-ink"
                 >{t('dashboard.configure')}</button>
                 {started && (
                   <>
-                    <span>·</span>
+                    <span aria-hidden="true">·</span>
                     <button
                       type="button"
                       onClick={onStartPlacement}
-                      className="cursor-pointer font-bold text-path hover:text-ink"
+                      className="inline-flex min-h-11 cursor-pointer items-center rounded-lg px-2 font-bold text-path hover:bg-sand hover:text-ink"
                     >{t('courses.optionalDiagnostic')}</button>
                   </>
                 )}
@@ -1049,7 +1060,7 @@ export function DashboardView({
                 type="button"
                 aria-label={t('dashboard.viewResults')}
                 onClick={onOpenProgress}
-                className="grid size-8 cursor-pointer place-items-center rounded-full border border-hairline bg-sand text-slatefine transition-colors hover:bg-sand hover:text-ink"
+                className="grid size-11 cursor-pointer place-items-center rounded-full border border-hairline bg-sand text-slatefine transition-colors hover:bg-sand hover:text-ink"
               >
                 <ArrowRight aria-hidden="true" className="size-4" />
               </button>
@@ -1062,7 +1073,7 @@ export function DashboardView({
                   <Star aria-hidden="true" className="size-6 fill-white" />
                 </div>
                 <p className="mt-2 text-xs font-extrabold text-ink">
-                  {profile?.streakDays ?? 0}{t('courses.day')}</p>
+                  {formatCount(language, 'day', profile?.streakDays ?? 0)}</p>
                 <p className="text-[10px] text-slatefine">{t('dashboard.consecutiveLower')}</p>
               </div>
 
@@ -1072,7 +1083,7 @@ export function DashboardView({
                   <BookOpen aria-hidden="true" className="size-6" />
                 </div>
                 <p className="mt-2 text-xs font-extrabold text-ink">
-                  {totalCompletedAllCourses}{' '}{t('courses.lesson')}</p>
+                  {formatCount(language, 'lesson', totalCompletedAllCourses)}</p>
                 <p className="text-[10px] text-slatefine">{t('dashboard.completed')}</p>
               </div>
 
@@ -1156,7 +1167,7 @@ export function DashboardView({
                     ? onContinueLesson(nextId)
                     : onOpenRoadmap()
                 }
-                className="relative z-10 grid size-10 cursor-pointer place-items-center rounded-full bg-white/90 text-[#4F46E5] shadow-lg transition-transform hover:scale-105"
+                className="relative z-10 grid size-11 cursor-pointer place-items-center rounded-full bg-white/90 text-[#4F46E5] shadow-lg transition-transform hover:scale-105"
               >
                 <Play aria-hidden="true" className="size-4 fill-[#4F46E5]" />
               </button>
@@ -1192,7 +1203,7 @@ export function DashboardView({
                       ? onContinueLesson(nextId)
                       : onOpenRoadmap()
                   }
-                  className="grid size-8 shrink-0 cursor-pointer place-items-center rounded-full bg-gradient-to-br from-[#8B5CF6] to-[#6366F1] text-white shadow-md shadow-purple-500/35"
+                  className="grid size-11 shrink-0 cursor-pointer place-items-center rounded-full bg-gradient-to-br from-[#8B5CF6] to-[#6366F1] text-white shadow-md shadow-purple-500/35"
                 >
                   <Play aria-hidden="true" className="size-3.5 fill-current" />
                 </button>
@@ -1204,7 +1215,7 @@ export function DashboardView({
                     type="button"
                     disabled={generating}
                     onClick={() => void generate()}
-                    className="cursor-pointer text-xs font-bold text-path hover:text-ink disabled:opacity-50"
+                    className="inline-flex min-h-11 cursor-pointer items-center text-xs font-bold text-path hover:text-ink disabled:opacity-50"
                   >
                     {generating
                       ? t('dashboard.generating')

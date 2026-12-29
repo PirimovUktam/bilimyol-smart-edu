@@ -4,6 +4,7 @@ import 'package:google_fonts/google_fonts.dart';
 import 'app/app.dart';
 import 'app/providers.dart';
 import 'core/auth/demo_session.dart';
+import 'core/auth/post_sign_in.dart';
 import 'core/config/supabase_config.dart';
 import 'core/notifications/native_notifications.dart';
 import 'core/storage/local_storage_service.dart';
@@ -17,6 +18,10 @@ void main() async {
   final notifications = await NativeNotifications.initialize(storage);
 
   productTourCompleted.value = storage.getProductTourCompletedSync();
+  pendingOAuthSignIn.value = storage.getPendingOAuthSignInSync();
+  pendingOAuthSignIn.addListener(() {
+    storage.setPendingOAuthSignIn(pendingOAuthSignIn.value);
+  });
   if (!SupabaseConfig.hasRemoteConfiguration) {
     demoSessionActive.value = storage.getDemoSessionActiveSync();
     activeSessionHasStartedCourse.value = demoSessionActive.value

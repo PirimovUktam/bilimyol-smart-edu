@@ -475,48 +475,151 @@ export class DemoAITutorService implements IAITutorService {
   }
 
   async askTutor(request: AskTutorRequest): Promise<AskTutorResponse> {
-    if (request.courseId === 'course_eng_01') {
-      return buildEnglishTutorReply(request);
+    const lang = request.language === 'ru' ? 'ru' : request.language === 'en' ? 'en' : 'uz';
+    const userLine = (request.message ?? '').trim();
+    const demoPrefix =
+      lang === 'ru'
+        ? '[Демо-режим — офлайн-подсказка]'
+        : lang === 'en'
+        ? '[Demo mode — offline sample guidance]'
+        : '[Namuna rejimi — oflayn maslahat]';
+    const signInFooter =
+      lang === 'ru'
+        ? 'Для полноценного живого ИИ-наставника войдите в аккаунт.'
+        : lang === 'en'
+        ? 'Sign in to unlock full live Yölçi AI tutoring.'
+        : 'Töliq jonli Yölçi AI ustozidan foydalaniş uçun hisobingizga kiring.';
+
+    // Safe step-by-step arithmetic parser for direct math expressions like "5 + 7" or "18 / 3"
+    const mathMatch = userLine.match(/(-?\d+(?:\.\d+)?)\s*([+\-−*×/÷])\s*(-?\d+(?:\.\d+)?)/);
+    if (mathMatch) {
+      const a = Number(mathMatch[1]);
+      const op = mathMatch[2];
+      const b = Number(mathMatch[3]);
+      if ((op === '/' || op === '÷') && b === 0) {
+        const answer =
+          lang === 'ru'
+            ? `${demoPrefix}\nРазбор выражения «${userLine}»: деление на 0 в математике не определено — ни одно число при умножении на 0 не даёт ${a === 0 ? 'однозначный результат' : a}.\n${signInFooter}`
+            : lang === 'en'
+            ? `${demoPrefix}\nBreakdown for "${userLine}": division by 0 is undefined in mathematics because no single number multiplied by 0 yields ${a === 0 ? 'a unique result' : a}.\n${signInFooter}`
+            : `${demoPrefix}\n«${userLine}» misoli tahlili: matematikada 0 ga böliş aniqlanmagan — heç qaysi sonni 0 ga köpaytirib ${a === 0 ? 'yagona natija' : a} olib bölmaydi.\n${signInFooter}`;
+        return { tutorName: 'Yölçi AI', answer, isAiGenerated: false, isDeterministicFallback: true };
+      }
+      let result: number | null = null;
+      let opSymbol = op;
+      if (op === '+') result = a + b;
+      else if (op === '-' || op === '−') { result = a - b; opSymbol = '−'; }
+      else if (op === '*' || op === '×') { result = a * b; opSymbol = '×'; }
+      else if ((op === '/' || op === '÷') && b !== 0) { result = Number((a / b).toFixed(4)); opSymbol = '÷'; }
+
+      if (result !== null) {
+        const answer =
+          lang === 'ru'
+            ? `${demoPrefix}\nДавайте разберём вопрос по шагам: «${userLine}».\n1) Выделяем числа: ${a} и ${b}, действие: ${opSymbol}.\n2) Вычисляем: ${a} ${opSymbol} ${b} = ${result}.\n3) Проверка: убедитесь, что знак и порядок действий верны.\n${signInFooter}`
+            : lang === 'en'
+            ? `${demoPrefix}\nLet's solve "${userLine}" step by step:\n1) Identify the values: ${a} and ${b} with operation ${opSymbol}.\n2) Compute: ${a} ${opSymbol} ${b} = ${result}.\n3) Quick check: verify the sign and operation.\n${signInFooter}`
+            : `${demoPrefix}\n«${userLine}» misolini qadamma-qadam yeçamiz:\n1) Sonlarni ajratamiz: ${a} va ${b}, amal: ${opSymbol}.\n2) Hisoblaymiz: ${a} ${opSymbol} ${b} = ${result}.\n3) Tekşiruv: amal işorasi va natijani teskari amal bilan tekşiring.\n${signInFooter}`;
+        return { tutorName: 'Yölçi AI', answer, isAiGenerated: false, isDeterministicFallback: true };
+      }
     }
+
+    if (request.courseId === 'course_eng_01') {
+      const reply = buildEnglishTutorReply(request);
+      return {
+        ...reply,
+        answer: `${demoPrefix}\n${reply.answer}\n\n${signInFooter}`,
+      };
+    }
+
     if (request.courseId === 'course_turkish_01') {
-      const userLine = request.message.trim();
       const topic = request.topic || 'Kundalik muloqot';
       return {
         tutorName: 'Yölçi AI · Turkça Suhbatdoş',
-        answer: request.language === 'ru'
-          ? `Merhaba! Продолжаем живой диалог по теме «${topic}».\n\n` +
-            `1) Ваша фраза: «${userLine}»\n` +
-            `2) Ориентир по-турецки: «Merhaba, nasılsınız? Ben İstanbul’da pratik yapıyorum.»\n` +
-            `3) На что обратить внимание: проверяйте гармонию гласных (-de/-da, -ler/-lar) и порядок «подлежащее + дополнение + глагол в конце».\n` +
-            `4) Более естественный вариант: «Harika! Peki bugün nerede ve ne yapmak istiyorsunuz?»\n` +
-            `5) Ваш ход: ответьте 1–2 предложениями по-турецки — я разберу каждую деталь и продолжу диалог!`
-          : `Merhaba! «${topic}» mavzusida jonli turkça suhbatni davom ettiramiz.\n\n` +
-            `1) Siz yozgan gap: «${userLine}»\n` +
-            `2) Töğri turkça namuna: «Merhaba, nasılsınız? Bugün Türkçe pratik yapmak istiyorum.»\n` +
-            `3) Diqqat qiling: unlilar uyğunligi (-de/-da, -ler/-lar) va fe’lning gap oxirida kelişini tekşiring (özbek tilidagi «bekor» ≠ turkça «bekâr» — böydoq).\n` +
-            `4) Tabiiyroq jonli variant: «Harika! Hangi ortamda pratik yapalım — kafede mi, yoksa iş görüşmesinde mi?»\n` +
-            `5) Qayta maşq: menga 1–2 ta turkça gap bilan javob bering, xatolaringizni 5 bosqiçda tahlil qilib suhbatni davom ettiraman!`,
+        answer:
+          lang === 'ru'
+            ? `${demoPrefix}\nРазбираем ваш запрос по теме «${topic}»:\n` +
+              `1) Ваша фраза: «${userLine}»\n` +
+              `2) Ориентир по-турецки: проверьте падежный аффикс (-de/-da/-te/-ta) и основу слова.\n` +
+              `3) Гармония гласных (Ünlü Uyumu): подбирайте гласную аффикса к последнему слогу корня.\n` +
+              `4) Естественный порядок слов: подлежащее + дополнение + глагол в конце.\n` +
+              `5) Ваш ход: перепишите фразу в 1–2 простых турецких предложениях.\n${signInFooter}`
+            : lang === 'en'
+            ? `${demoPrefix}\nSample 5-step guidance for "${topic}":\n` +
+              `1) Your phrase: "${userLine}"\n` +
+              `2) Turkish check: verify case suffixes (-de/-da/-te/-ta) and consonant softening.\n` +
+              `3) Vowel harmony (Ünlü Uyumu): match the suffix vowel to the last vowel of the stem.\n` +
+              `4) Natural word order: subject + object/place + verb at the end.\n` +
+              `5) Your turn: rewrite your sentence in 1–2 short Turkish lines.\n${signInFooter}`
+            : `${demoPrefix}\n«${topic}» mavzusi böyiça 5 bosqiçli namunaviy tahlil:\n` +
+              `1) Siz yozgan gap: «${userLine}»\n` +
+              `2) Tekşiruv: kelişik qöşimçalari (-de/-da/-te/-ta) va tildagi jarangsizlaşuvni tekşiring.\n` +
+              `3) Unlilar uyğunligi (Ünlü Uyumu): qöşimça unlisini özakning oxirgi böğiniga moslang.\n` +
+              `4) Tabiiy söz tartibi: ega + töldiruvçi/hol + fe’l (gap oxirida).\n` +
+              `5) Qayta maşq: şu qolipda 1–2 ta qisqa turkça gap tuzib köring.\n${signInFooter}`,
         isAiGenerated: false,
         isDeterministicFallback: true,
       };
     }
+
     if (request.courseId === 'course_physics_01') {
-      const topic = request.topic || 'ushbu fizik hodisa';
+      const topic = request.topic || (lang === 'ru' ? 'физическое явление' : lang === 'en' ? 'this physics topic' : 'fizik hodisa');
+      const promptRefRu = userLine ? `ваш вопрос «${userLine}» ` : '';
+      const promptRefEn = userLine ? `"${userLine}" (${topic})` : topic;
+      const promptRefUz = userLine ? `«${userLine}» savolini ` : '';
       return {
         tutorName: 'Yölçi AI',
-        answer: request.language === 'ru'
-          ? `Разберём тему «${topic}» как физики: 1) какое явление происходит, 2) какие величины даны и переведены ли они в СИ (м, кг, с), 3) какой закон их связывает? Напишите, на каком шаге возник вопрос.`
-          : `«${topic}» mavzusini fizik olimdek bosqiçma-bosqiç tahlil qilamiz: 1) bu yerda qanday tabiiy hodisa yuz beryapti, 2) berilgan kattaliklar SI birliklariga (m, kg, s) ötkazilganmi, 3) qaysi saqlaniş yoki dinamika qonuni ularni boğlaydi? Keling, birinçi kattalikdan boşlaymiz!`,
+        answer:
+          lang === 'ru'
+            ? `${demoPrefix}\nРазберём ${promptRefRu}по теме «${topic}»:\n1) Определите физическое явление и переведите данные в СИ (м, кг, с).\n2) Запишите связывающий закон и проверьте размерность ответа.\n${signInFooter}`
+            : lang === 'en'
+            ? `${demoPrefix}\nSample physics breakdown for ${promptRefEn}:\n1) Identify the physical law and convert all given values to SI units (m, kg, s).\n2) Substitute step by step and check the resulting unit.\n${signInFooter}`
+            : `${demoPrefix}\n${promptRefUz}«${topic}» böyiça bosqiçma-bosqiç tahlil qilamiz:\n1) Kattaliklarni SI birliklariga (m, kg, s) ötkazing.\n2) Tegişli fizik qonunni yozib, ölçamlikni tekşiring.\n${signInFooter}`,
         isAiGenerated: false,
         isDeterministicFallback: true,
       };
     }
-    const topic = request.topic || 'bu mavzu';
+
+    if (!userLine) {
+      const answer =
+        lang === 'ru'
+          ? `${demoPrefix}\nНапишите конкретный вопрос или пример (например, «5 + 7» или правило по теме), и я покажу разбор по шагам.\n${signInFooter}`
+          : lang === 'en'
+          ? `${demoPrefix}\nEnter a specific question or example (such as "5 + 7" or a topic rule) for step-by-step sample guidance.\n${signInFooter}`
+          : `${demoPrefix}\nAniq savol yoki misol yozing (masalan, «5 + 7» yoki mavzu qoidasi) — qadamma-qadam namunaviy izoh beraman.\n${signInFooter}`;
+      return { tutorName: 'Yölçi AI', answer, isAiGenerated: false, isDeterministicFallback: true };
+    }
+
+    const lower = userLine.toLowerCase();
+    const topic = request.topic || (lang === 'ru' ? 'выбранная тема' : lang === 'en' ? 'this topic' : 'bu mavzu');
+    const isSquareOrAlgebra = /kvadrat|квадрат|square|\(a|x\^2|tenglama|уравнен|equation/.test(lower);
+    const isFractionOrPercent = /kasr|дроб|fraction|foiz|процент|%/.test(lower);
+
+    const specificHint = isSquareOrAlgebra
+      ? lang === 'ru'
+        ? 'Используйте формулу (a ± b)² = a² ± 2ab + b²: сначала возведите в квадрат оба члена, затем добавьте удвоенное произведение.'
+        : lang === 'en'
+        ? 'Use the identity (a ± b)² = a² ± 2ab + b² (or isolate the variable step by step on both sides).'
+        : '(a ± b)² = a² ± 2ab + b² qoidasini qöllang yoki tenglamaning ikki tomonida bir xil amalni bajaring.'
+      : isFractionOrPercent
+      ? lang === 'ru'
+        ? 'Приведите дроби к общему знаменателю или переведите проценты в долю от 100 перед вычислением.'
+        : lang === 'en'
+        ? 'Find a common denominator for fractions, or convert percentages to parts per 100 first.'
+        : 'Kasrlarni umumiy maxrajga keltiring yoki foizni 100 ga bölib onlik kasr körinişiga ötkazing.'
+      : lang === 'ru'
+      ? `Выделите ключевое правило по теме «${topic}» и проверьте его на одном простом численном примере.`
+      : lang === 'en'
+      ? `Identify the core rule in "${topic}" and test it on one small concrete example first.`
+      : `«${topic}» böyiça asosiy qoidani ajratib oling va uni bitta kichik misolda tekşirib köring.`;
+
     return {
       tutorName: 'Yölçi AI',
-      answer: request.language === 'ru'
-        ? 'Давайте разберём вопрос по шагам. Какое правило здесь подходит? Попробуйте применить его к простому примеру.'
-        : `${topic} böyiça savolingiz juda yaxşi! Keling, birgalikda qadam-baqadam körib çiqamiz: avval asosiy qoidani eslaysizmi? Uni birgalikda misolda qöllab köramiz.`,
+      answer:
+        lang === 'ru'
+          ? `${demoPrefix}\nДавайте разберём вопрос по шагам: «${userLine}».\n${specificHint}\n${signInFooter}`
+          : lang === 'en'
+          ? `${demoPrefix}\nHere is sample guidance for "${userLine}":\n${specificHint}\n${signInFooter}`
+          : `${demoPrefix}\n«${userLine}» savolingiz böyiça namunaviy yöl-yöriq:\n${specificHint}\n${signInFooter}`,
       isAiGenerated: false,
       isDeterministicFallback: true,
     };

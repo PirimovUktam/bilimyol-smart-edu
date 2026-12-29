@@ -32,7 +32,7 @@ export function LessonCompletionModal({ isOpen, correctCount, totalCount, lesson
         </p>
         {skill && <Progress value={skill.score} showLabel ariaLabel={skill.name} tone="emerald" />}
         <Button className="w-full" onClick={onProceedToNext} rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>{t('lesson.openPath')}</Button>
-        {onNextLesson && <Button className="w-full" variant="outline" onClick={onNextLesson} rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>Keyingi dars</Button>}
+        {onNextLesson && <Button className="w-full" variant="outline" onClick={onNextLesson} rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>{t('lesson.nextLesson')}</Button>}
       </div>
     </Modal>
   );
