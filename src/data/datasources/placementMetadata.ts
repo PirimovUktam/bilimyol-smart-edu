@@ -18,9 +18,15 @@ let cachedPlacementMeta: Promise<Record<string, PlacementQuestionMeta[]>> | null
 
 export async function loadPlacementMetadataByCourse(): Promise<Record<string, PlacementQuestionMeta[]>> {
   if (!cachedPlacementMeta) {
-    cachedPlacementMeta = import('../../../content/placement-metadata.json').then(
-      (mod) => (mod.default ?? mod) as unknown as Record<string, PlacementQuestionMeta[]>,
-    );
+    const pending = import('../../../content/placement-metadata.json')
+      .then((mod) => (mod.default ?? mod) as unknown as Record<string, PlacementQuestionMeta[]>)
+      .catch((error) => {
+        if (cachedPlacementMeta === pending) {
+          cachedPlacementMeta = null;
+        }
+        throw error;
+      });
+    cachedPlacementMeta = pending;
   }
   return cachedPlacementMeta;
 }

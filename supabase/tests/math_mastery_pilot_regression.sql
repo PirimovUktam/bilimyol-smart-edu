@@ -45,23 +45,39 @@ BEGIN
     AND (SELECT is_locked AND steps = '[]'::jsonb FROM public.learner_lessons WHERE id = 'lesson_math_functions_03'),
     'A: foundational content is easy and advanced content is gated');
   state := public.advance_placement('course_math_01');
-  IF state->'question'->>'id' IS DISTINCT FROM 'q_math_pilot_place_add_01' THEN
-    RAISE EXCEPTION 'Expected an arithmetic foundation question, received: %', state->'question'->>'text';
+  IF state->'question'->>'id' IS DISTINCT FROM 'q_live_math_num_decimal' THEN
+    RAISE EXCEPTION 'Expected a Module 1 numbers placement question, received: %', state->'question'->>'text';
   END IF;
-  FOR i IN 1..4 LOOP
+  FOR i IN 1..32 LOOP
     qid := state->'question'->>'id';
-    idx := CASE qid WHEN 'q_math_pilot_place_add_01' THEN 1 WHEN 'q_math_pilot_place_add_02' THEN 0
-      WHEN 'q_math_pilot_place_mul_01' THEN 2 WHEN 'q_math_pilot_place_mul_02' THEN 0 END;
+    idx := CASE qid
+      WHEN 'q_live_math_num_decimal' THEN 0 WHEN 'q_live_math_frac_add' THEN 2
+      WHEN 'q_live_math_add_medium' THEN 1 WHEN 'q_live_math_mul_medium' THEN 1
+      WHEN 'q_live_math_pct_discount' THEN 1 WHEN 'q_live_math_alg_square' THEN 3
+      WHEN 'q_live_math_eq_fraction' THEN 1 WHEN 'q_live_math_ratio_split' THEN 2
+      WHEN 'q_live_math_func_compose' THEN 2 WHEN 'q_live_math_pow_rules' THEN 1
+      WHEN 'q_live_math_graph_slope' THEN 0 WHEN 'q_live_math_root_simplify' THEN 1
+      WHEN 'q_live_math_prob_stats' THEN 0 WHEN 'q_live_math_geo_pythagoras' THEN 0
+      WHEN 'q_live_math_trig_identity' THEN 1 WHEN 'q_live_math_calc_extrema' THEN 2
+      WHEN 'q_live_math_num_compare' THEN 3 WHEN 'q_live_math_frac_div' THEN 0
+      WHEN 'q_live_math_add_hard' THEN 2 WHEN 'q_live_math_mul_hard' THEN 3
+      WHEN 'q_live_math_pct_reverse' THEN 0 WHEN 'q_live_math_alg_difference' THEN 0
+      WHEN 'q_live_math_eq_roots' THEN 3 WHEN 'q_live_math_ratio_scale' THEN 1
+      WHEN 'q_live_math_func_change' THEN 1 WHEN 'q_live_math_pow_neg' THEN 0
+      WHEN 'q_live_math_graph_cross' THEN 1 WHEN 'q_live_math_root_prod' THEN 1
+      WHEN 'q_live_math_prob_comb' THEN 1 WHEN 'q_live_math_geo_circle' THEN 2
+      WHEN 'q_live_math_trig_double' THEN 2 WHEN 'q_live_math_calc_integral' THEN 2
+    END;
     IF idx IS NULL OR state->'question' ? 'correct_index' THEN
-      RAISE EXCEPTION 'Expected a safe foundation item, received %', qid;
+      RAISE EXCEPTION 'Expected a safe math placement item, received %', qid;
     END IF;
     state := public.advance_placement('course_math_01', (state->>'session_id')::UUID, qid, idx);
   END LOOP;
-  PERFORM pg_temp.check_scenario(state->>'total_questions' = '4' AND state->'result'->>'score' = '100'
+  PERFORM pg_temp.check_scenario(state->>'total_questions' = '32' AND state->'result'->>'score' = '100'
     AND public.get_math_progression() = nodes
     AND (SELECT count(*) FROM public.learner_skill_scores WHERE user_id = auth.uid()
-      AND course_id = 'course_math_01' AND score = 100 AND skill_id IN ('skill_math_addition', 'skill_math_multiplication')) = 2,
-    'B: perfect placement scores only two skills and leaves the gates untouched');
+      AND course_id = 'course_math_01' AND score = 100) = 16,
+    'B: perfect 12-module placement scores all 16 skills and leaves the mastery gates untouched');
 
   PERFORM public.submit_answer_attempt(auth.uid(), 'course_math_01', 'skill_math_addition', 'lesson_math_starter',
     'q_pilot_lesson_math_starter_1', 0, '', 'pilot-first');

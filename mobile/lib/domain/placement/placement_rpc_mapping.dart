@@ -53,6 +53,10 @@ class PlacementRpcMapping {
         (row['text'] as String?) ?? localQuestion?.text ?? '',
         courseId,
       ),
+      textRu:
+          (row['text_ru'] as String?) ??
+          (row['textRu'] as String?) ??
+          localQuestion?.textRu,
       contextSnippet: row['context_snippet'] as String? ?? localQuestion?.contextSnippet,
       options: options,
       correctIndex: -1,

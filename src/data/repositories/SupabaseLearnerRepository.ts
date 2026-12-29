@@ -622,7 +622,10 @@ export class SupabaseLearnerRepository implements ILearnerRepository {
       wasReset: data.reset, canRetake: data.can_retake,
       question: q ? {
         id: q.id, courseId: q.course_id, skillId: q.skill_id, text: updatedCourseText(q.text, courseId),
-        options: Array.isArray(q.options) ? q.options.map((text: string) => updatedCourseText(text, courseId)) : [], contextSnippet: q.context_snippet, formulaLatex: q.formula_latex,
+        ...(typeof q.text_ru === 'string' && q.text_ru.trim() ? { textRu: q.text_ru } : {}),
+        options: Array.isArray(q.options) ? q.options.map((text: string) => updatedCourseText(text, courseId)) : [],
+        ...(Array.isArray(q.options_ru) && q.options_ru.length > 0 ? { optionsRu: q.options_ru } : {}),
+        contextSnippet: q.context_snippet, formulaLatex: q.formula_latex,
         audioSimText: q.audio_sim_text, audioSimSpeaker: q.audio_sim_speaker,
         ...(parsePlacementDifficulty(q.difficulty)
           ? { difficulty: parsePlacementDifficulty(q.difficulty)! }

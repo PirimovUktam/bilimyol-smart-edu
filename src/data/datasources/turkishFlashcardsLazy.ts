@@ -36,15 +36,20 @@ export async function loadTurkishFlashcardsForLevels(
         if (!loader) {
           return Promise.resolve([] as TurkishFlashcardEntry[]);
         }
-        loadedFlashcardsByLevel.set(
-          lvl,
-          loader().then((mod) =>
+        const pending = loader()
+          .then((mod) =>
             normalizeUzbekData(
               ((mod.default ?? mod) as unknown as TurkishFlashcardEntry[]) ?? [],
               'course_turkish_01',
             ),
-          ),
-        );
+          )
+          .catch((error) => {
+            if (loadedFlashcardsByLevel.get(lvl) === pending) {
+              loadedFlashcardsByLevel.delete(lvl);
+            }
+            throw error;
+          });
+        loadedFlashcardsByLevel.set(lvl, pending);
       }
       return loadedFlashcardsByLevel.get(lvl)!;
     }),

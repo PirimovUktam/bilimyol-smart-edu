@@ -16,9 +16,9 @@ SELECT pg_temp.assert_condition(NOT has_function_privilege('authenticated', 'pub
   'arbitrary evaluation and incomplete finalization denied');
 SELECT pg_temp.assert_condition(NOT has_schema_privilege('authenticated', 'bilimyol_private', 'USAGE'),
   'private question and answer state is inaccessible');
--- The three-difficulty ladder is the live bank for English, Logic, Physics, and Turkish.
--- Math stays on the two-skill pilot. Computer literacy asks two questions per skill
--- and does not publish a hard item for every skill, so it is checked separately.
+-- The three-difficulty ladder is the live bank for English, Logic, Math, Physics, and Turkish.
+-- Computer literacy asks two questions per skill and does not publish a hard item for every skill,
+-- so it is checked separately.
 SELECT pg_temp.assert_condition((
   SELECT count(*) = 4 FROM (
     SELECT skill_id FROM bilimyol_private.placement_question_bank
@@ -32,6 +32,12 @@ SELECT pg_temp.assert_condition((
     GROUP BY skill_id HAVING count(DISTINCT difficulty) = 3
   ) logic
 ) AND (
+  SELECT count(*) = 16 FROM (
+    SELECT skill_id FROM bilimyol_private.placement_question_bank
+    WHERE course_id = 'course_math_01'
+    GROUP BY skill_id HAVING count(DISTINCT difficulty) = 3
+  ) math
+) AND (
   SELECT count(*) = 8 FROM (
     SELECT skill_id FROM bilimyol_private.placement_question_bank
     WHERE course_id = 'course_physics_01'
@@ -44,17 +50,17 @@ SELECT pg_temp.assert_condition((
     GROUP BY skill_id HAVING count(DISTINCT difficulty) = 3
   ) turkish
 ) AND (
-  SELECT count(*) = 20 FROM (
+  SELECT count(*) = 36 FROM (
     SELECT course_id, skill_id FROM bilimyol_private.placement_question_bank
-    WHERE course_id IN ('course_eng_01', 'course_logic', 'course_physics_01', 'course_turkish_01')
+    WHERE course_id IN ('course_eng_01', 'course_logic', 'course_math_01', 'course_physics_01', 'course_turkish_01')
     GROUP BY course_id, skill_id HAVING count(DISTINCT difficulty) = 3
   ) covered
-), 'English 4, Logic 2, Physics 8, and Turkish 6 placement skills each have easy, medium, and hard questions');
+), 'English 4, Logic 2, Math 16, Physics 8, and Turkish 6 placement skills each have easy, medium, and hard questions');
 SELECT pg_temp.assert_condition(NOT EXISTS (
   SELECT 1
   FROM public.skills s
   JOIN public.courses c ON c.id = s.course_id AND c.is_active
-  WHERE s.course_id IN ('course_eng_01', 'course_logic', 'course_physics_01', 'course_turkish_01')
+  WHERE s.course_id IN ('course_eng_01', 'course_logic', 'course_math_01', 'course_physics_01', 'course_turkish_01')
     AND NOT EXISTS (
       SELECT 1 FROM bilimyol_private.placement_question_bank b
       WHERE b.course_id = s.course_id AND b.skill_id = s.id
@@ -62,9 +68,9 @@ SELECT pg_temp.assert_condition(NOT EXISTS (
       GROUP BY b.skill_id
       HAVING count(DISTINCT b.difficulty) = 3
     )
-), 'every active English, Logic, Physics, and Turkish skill is in the three-difficulty placement bank');
+), 'every active English, Logic, Math, Physics, and Turkish skill is in the three-difficulty placement bank');
 SELECT pg_temp.assert_condition(
-  (SELECT count(*) = 4 AND count(DISTINCT skill_id) = 2 AND bool_and(difficulty = 'easy')
+  (SELECT count(*) = 50 AND count(DISTINCT skill_id) = 16
    FROM bilimyol_private.placement_question_bank WHERE course_id = 'course_math_01')
   AND (SELECT count(*) = 22 AND count(DISTINCT skill_id) = 11
    FROM bilimyol_private.placement_question_bank WHERE course_id = 'course_computer_literacy_01')
@@ -73,7 +79,7 @@ SELECT pg_temp.assert_condition(
     WHERE course_id = 'course_computer_literacy_01'
     GROUP BY skill_id HAVING count(*) <> 2
   ),
-  'math placement stays on the two pilot skills, and computer literacy keeps two questions for each of its eleven skills');
+  'math placement covers all 16 skills across all 12 modules (50 items), and computer literacy keeps two questions for each of its eleven skills');
 SELECT pg_temp.assert_condition(NOT EXISTS (
   SELECT id FROM bilimyol_private.placement_question_bank GROUP BY id HAVING count(*) > 1
 ) AND NOT EXISTS (

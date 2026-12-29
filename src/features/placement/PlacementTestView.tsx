@@ -229,7 +229,9 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning,
                     className="size-4 shrink-0 accent-brand"
                     onChange={() => setSelection(index)}
                   />
-                  <span className="min-w-0 flex-1 break-words">{option}</span>
+                  <span className="min-w-0 flex-1 break-words">
+                    {language === 'ru' && question.optionsRu?.[index] ? question.optionsRu[index] : option}
+                  </span>
                   {selection === index && <Check aria-hidden="true" className="size-4 shrink-0 text-brand" />}
                 </label>
               ))}
