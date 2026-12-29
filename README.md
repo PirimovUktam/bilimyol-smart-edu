@@ -40,7 +40,7 @@ Sifat tekşiruvlari:
 ```bash
 npm run typecheck  # tsc -b --pretty false
 npm run lint       # oxlint (0 warning)
-npm test           # vitest (841 test)
+npm test           # vitest (842 test)
 npm run build      # production build
 npm run test:e2e   # Playwright E2E
 ```

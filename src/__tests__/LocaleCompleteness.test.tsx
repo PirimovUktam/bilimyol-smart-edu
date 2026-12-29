@@ -627,6 +627,49 @@ describe('Wave 2 — Web i18n Completeness & Key Parity', () => {
       expect(getLocalizedNodeTitle({ title: 'Algebra asoslari' }, 'en')).toBe('Algebra basics');
       expect(getLocalizedNodeTitle({ title: 'Algebra asoslari' }, 'ru')).toBe('Основы алгебры');
 
+      // Reinforcement nodes preserve explicit titleRu in RU and strip prefix when resolving Uzbek seed titles without skillId
+      expect(
+        getLocalizedNodeTitle(
+          {
+            title: 'Mustahkamlaş: Salomlaşiş va sözlarni moslaş',
+            titleRu: 'Закрепление: Приветствия и сопоставление фраз',
+            skillId: 'skill_eng_vocab',
+            isReinforcement: true,
+          },
+          'ru',
+        ),
+      ).toBe('Закрепление: Приветствия и сопоставление фраз');
+      expect(
+        getLocalizedNodeTitle({ title: 'Mustahkamlaş: Algebra asoslari', isReinforcement: true }, 'en'),
+      ).toBe('Reinforcement: Algebra basics');
+      expect(
+        getLocalizedNodeTitle({ title: 'Mustahkamlaş: Algebra asoslari', isReinforcement: true }, 'ru'),
+      ).toBe('Закрепление: Основы алгебры');
+
+      // All English roadmap modules resolve cleanly in EN without Uzbek leaks
+      for (const node of SEED_ROADMAP_NODES.course_eng_01) {
+        if (!node.moduleId) continue;
+        const modEn = getLocalizedModuleTitle(node.moduleId, node.moduleTitle, node.moduleTitleRu, 'en');
+        expect(modEn).toMatch(/^Module \d+:/);
+        expect(UZBEK_ONLY_CHARS.test(modEn)).toBe(false);
+      }
+
+      // Demo foundation plan metadata includes skillId so EN previews do not leak Uzbek
+      const { DEMO_FOUNDATION_PLAN_META } = await import('@/data/datasources/demoStarterLessons');
+      for (const meta of Object.values(DEMO_FOUNDATION_PLAN_META)) {
+        expect(meta.skillId).toBeTruthy();
+        const enTitle = getLocalizedNodeTitle(meta, 'en');
+        expect(enTitle).not.toBe(meta.title);
+        expect(UZBEK_ONLY_CHARS.test(enTitle)).toBe(false);
+      }
+
+      // KnowledgeMapView prerequisites and ProgressView mastery rows use getLocalizedNodeTitle (no raw node.title leak)
+      const kmSrc = readFileSync(resolve(process.cwd(), 'src/features/knowledge-map/KnowledgeMapView.tsx'), 'utf-8');
+      expect(kmSrc).not.toContain('return item ? [item.title] : [];');
+      expect(kmSrc).toContain('getLocalizedNodeTitle(item, language)');
+      const progressSrc = readFileSync(resolve(process.cwd(), 'src/features/progress/ProgressView.tsx'), 'utf-8');
+      expect(progressSrc).toContain('getLocalizedNodeTitle(node, language)');
+
       // Unified EN game name
       expect(en.dashboard.game).toBe('Light Flight');
       expect(en.dashboard.game).not.toBe('Ziyo Flight');

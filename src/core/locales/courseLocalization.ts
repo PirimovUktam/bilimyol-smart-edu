@@ -124,6 +124,28 @@ const MODULE_TITLE_EN_BY_ID: Record<string, string> = {
   tr_tys: 'TYS B2–C1 · Exam Strategy & 4-Skill Preparation',
   tr_tys_b: 'TYS Practice Pack #2 · Graph Analysis, Multi-Speaker Listening & Full Mock #2',
   tr_tys_c: 'TYS Practice Pack #3 · C1 Essay, Error Clinic & Full Mock #3',
+  mod_eng_a1_m1: 'Module 1: Introductions & greetings',
+  mod_eng_a1_m2: 'Module 2: “To be” & Present Simple',
+  mod_eng_a1_m3: 'Module 3: Home, prepositions of place & time',
+  mod_eng_a1_m4: 'Module 4: Reading, writing & A1 review',
+  mod_eng_a2_m1: 'Module 1: Transport & getting around town',
+  mod_eng_a2_m2: 'Module 2: Shopping, prices & comparisons',
+  mod_eng_a2_m3: 'Module 3: Invitations, past events & plans',
+  mod_eng_a2_m4: 'Module 4: Short notices & meeting messages',
+  mod_eng_b1_m1: 'Module 1: Travel & everyday experiences',
+  mod_eng_b1_m2: 'Module 2: Study, work & solving problems',
+  mod_eng_b1_m3: 'Module 3: Coherent storytelling & narration',
+  mod_eng_b1_m4: 'Module 4: Discussion, advice & next steps',
+  mod_eng_b2_m1: 'Module 1: Interviews & professional conversations',
+  mod_eng_b2_m2: 'Module 2: Debate, arguments & counterarguments',
+  mod_eng_b2_m3: 'Module 3: Comparing two sources & analysis',
+  mod_eng_b2_m4: 'Module 4: Formal & informal writing styles',
+  mod_eng_c1_m1: 'Module 1: Academic seminars & implicit stance',
+  mod_eng_c1_m2: 'Module 2: Project proposals & source synthesis',
+  mod_eng_c1_m3: 'Module 3: Adapting complex discourse for an audience',
+  mod_eng_c2_m1: 'Module 1: Negotiation & subtle shades of meaning',
+  mod_eng_c2_m2: 'Module 2: Irony, style & professional editing',
+  mod_eng_c2_m3: 'Module 3: Accurately reframing opposing viewpoints',
 };
 
 const MODULE_TITLE_RU_BY_ID: Record<string, string> = {
@@ -407,13 +429,13 @@ const UZ_TITLE_TO_SKILL_ID: Record<string, string> = {
   grafiklar: 'skill_math_graphs',
 };
 
+const REINFORCEMENT_PREFIX_RE = /^(?:Mustahkamla[şs]h?|Закрепление|Reinforcement)\s*:\s*/i;
+
 function resolveNodeSkillId(node: { title?: string; skillId?: string }): string | undefined {
   if (node.skillId && SKILL_NAME_BY_ID[node.skillId]) return node.skillId;
-  const key = node.title?.trim().toLowerCase();
+  const key = node.title?.replace(REINFORCEMENT_PREFIX_RE, '').trim().toLowerCase();
   return key ? UZ_TITLE_TO_SKILL_ID[key] : undefined;
 }
-
-const REINFORCEMENT_PREFIX_RE = /^(?:Mustahkamla[şs]h?|Закрепление|Reinforcement)\s*:\s*/i;
 
 export function getLocalizedNodeTitle(
   node: { title: string; titleRu?: string; isReinforcement?: boolean; skillId?: string } | null | undefined,
@@ -422,14 +444,15 @@ export function getLocalizedNodeTitle(
   if (!node) return '';
   const resolvedSkillId = resolveNodeSkillId(node);
   if (node.isReinforcement) {
-    const rawBase =
-      language === 'ru' && node.titleRu
-        ? node.titleRu.replace(REINFORCEMENT_PREFIX_RE, '')
-        : node.title.replace(REINFORCEMENT_PREFIX_RE, '');
-    const base =
-      language !== 'uz' && resolvedSkillId && SKILL_NAME_BY_ID[resolvedSkillId]?.[language]
+    const explicitRuBase =
+      language === 'ru' && node.titleRu?.trim()
+        ? node.titleRu.replace(REINFORCEMENT_PREFIX_RE, '').trim()
+        : '';
+    const rawBase = node.title.replace(REINFORCEMENT_PREFIX_RE, '');
+    const base = explicitRuBase
+      || (language !== 'uz' && resolvedSkillId && SKILL_NAME_BY_ID[resolvedSkillId]?.[language]
         ? SKILL_NAME_BY_ID[resolvedSkillId][language]
-        : rawBase;
+        : rawBase);
     if (language === 'ru') return `Закрепление: ${base}`;
     if (language === 'en') return `Reinforcement: ${base}`;
     return `Mustahkamlaş: ${rawBase}`;
@@ -457,14 +480,15 @@ export function getLocalizedNodeDescription(
   if (!node) return '';
   const resolvedSkillId = resolveNodeSkillId(node);
   if (node.isReinforcement) {
-    const rawBase =
-      language === 'ru' && node.titleRu
-        ? node.titleRu.replace(REINFORCEMENT_PREFIX_RE, '')
-        : node.title.replace(REINFORCEMENT_PREFIX_RE, '');
-    const base =
-      language !== 'uz' && resolvedSkillId && SKILL_NAME_BY_ID[resolvedSkillId]?.[language]
+    const explicitRuBase =
+      language === 'ru' && node.titleRu?.trim()
+        ? node.titleRu.replace(REINFORCEMENT_PREFIX_RE, '').trim()
+        : '';
+    const rawBase = node.title.replace(REINFORCEMENT_PREFIX_RE, '');
+    const base = explicitRuBase
+      || (language !== 'uz' && resolvedSkillId && SKILL_NAME_BY_ID[resolvedSkillId]?.[language]
         ? SKILL_NAME_BY_ID[resolvedSkillId][language]
-        : rawBase;
+        : rawBase);
     if (language === 'ru') return `Рекомендация Yölçi AI: закрепление темы «${base}»`;
     if (language === 'en') return `Yölçi AI recommendation: reinforcement practice for “${base}”`;
     return node.description ?? `Yölçi AI tavsiyasi: ${rawBase} böyiça tuşunçalarni mustahkamlaş maşqi`;

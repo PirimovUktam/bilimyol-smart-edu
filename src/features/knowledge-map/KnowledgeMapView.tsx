@@ -215,7 +215,7 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
                 const prerequisites =
                   node?.prerequisites.flatMap((id) => {
                     const item = path?.nodes.find((candidate) => candidate.id === id);
-                    return item ? [item.title] : [];
+                    return item ? [getLocalizedNodeTitle(item, language)] : [];
                   }) ?? [];
 
                 return (

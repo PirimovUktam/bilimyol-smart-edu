@@ -214,4 +214,33 @@ describe('GeminiAITutorService EN/RU/UZ language handling (F-AI-02)', () => {
     expect(uzChat.tutorName).toBe('Yölçi AI');
     expect(uzChat.answer).toBe('Öquvçi uçun şartni tuşuniş muhim.');
   });
+
+  it('DemoAITutorService.explainMistake returns clean English for Turkish and Physics courses', async () => {
+    const { demoAITutorService } = await import('@/data/services/DemoAITutorService');
+    const trEn = await demoAITutorService.explainMistake({
+      courseId: 'course_turkish_01',
+      skillId: 'skill_tr_grammar',
+      questionId: 'q_tr_custom_en',
+      questionText: 'Select the locative suffix',
+      selectedOption: 'İstanbul’de',
+      correctOption: 'İstanbul’da',
+      language: 'en',
+    });
+    expect(trEn.title).toContain('Turkish');
+    expect(trEn.explanation).toContain('vowel harmony');
+    expect(trEn.explanation).not.toContain('Siz aytgan');
+
+    const physEn = await demoAITutorService.explainMistake({
+      courseId: 'course_physics_01',
+      skillId: 'skill_phys_02',
+      questionId: 'q_phys_custom_en',
+      questionText: 'Find acceleration a = F/m',
+      selectedOption: '80 m/s²',
+      correctOption: '5 m/s²',
+      language: 'en',
+    });
+    expect(physEn.title).toContain('Physics');
+    expect(physEn.remediationStep).toContain('base SI units');
+    expect(physEn.explanation).not.toContain('Siz tanlagan');
+  });
 });

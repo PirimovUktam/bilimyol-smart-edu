@@ -8,10 +8,14 @@ import { scopeFallbackQuestionId, stripAnswerKeys } from "./learner-content.ts";
 import { isMathDraftGeneration, MATH_MASTERY_COURSE, readMathTutorAnswer, selectMathObjective } from "./math-pilot.ts";
 import { updatedCourseText } from "./uzbek-alphabet.ts";
 import {
+  appendUzbekSpellingRuleIfNeeded,
   buildAskTutorSystemPrompt,
   buildDiagnoseMistakeFallback,
   buildDiagnoseMistakeSystemPrompt,
   buildLanguageOverrideNote,
+  buildLessonDefaultFallbacks,
+  buildLessonLanguageRule,
+  buildQuestionTextPlaceholder,
   finalizeTutorResponse,
   normalizeTutorLanguage,
   type TutorLanguage,
@@ -410,12 +414,14 @@ async function handleGenerateLesson(
   }
 
   // 3. Prompt Engineering for Google Gemini 3.6 Flash
-  const languageNote = buildLanguageOverrideNote(normalizeTutorLanguage(payload.language));
+  const lessonLanguage = normalizeTutorLanguage(payload.language);
+  const lessonDefaults = buildLessonDefaultFallbacks(lessonLanguage);
+  const languageNote = buildLanguageOverrideNote(lessonLanguage);
   const systemPrompt = `Sen Özbekistondagi eng ilğor ta’lim platformasi bölgan "BilimYöl Smart Edu"ning boş metodist va sun'iy intellekt öqituvçisisan.
 Sening vazifang berilgan fan va mavzu böyiça töliq, pedagogik jihatdan mukammal, öquvçiga tuşunarli va interaktiv dars yaratişdir.
 
 MUHIM TALABLAR:
-1. Dars özbek tilida (lotin alifbosida), juda ravon va qiziqarli yozilişi şart.
+${buildLessonLanguageRule(lessonLanguage)}
 2. Dars bosqiçlari (steps):
    - 1-qadam: Asosiy tuşunça va ta'rif (type: "concept")
    - 2-qadam: Asosiy qoida yoki formula (type: "formula")
@@ -509,7 +515,7 @@ Qiyinçilik darajasi: ${normalizedDifficulty}
 Öquvçi özlaştiriş balli: ${payload.learnerScore ?? 50}%
 Talab etiladigan savollar soni: ${questionCount}`;
 
-  const rawJson = await callGeminiAPI(systemPrompt, userPrompt, geminiApiKey);
+  const rawJson = await callGeminiAPI(systemPrompt, userPrompt, geminiApiKey, undefined, lessonLanguage);
   if (!rawJson) {
     return getDeterministicLessonForClient(
       payload.courseId,
@@ -565,7 +571,7 @@ Talab etiladigan savollar soni: ${questionCount}`;
           options: q.options,
           correct_index: q.correctIndex,
           difficulty: q.difficulty || normalizedDifficulty,
-          explanation: q.explanation || "Töğri yeçim.",
+          explanation: q.explanation || lessonDefaults.explanation,
         });
       }
     }
@@ -600,7 +606,7 @@ Talab etiladigan savollar soni: ${questionCount}`;
       difficulty: normalizedDifficulty,
       title: parsed.title,
       summary: parsed.summary || parsed.title,
-      objective: parsed.objective || "Mavzuni töliq özlaştiriş",
+      objective: parsed.objective || lessonDefaults.objective,
       estimated_minutes: parsed.estimatedMinutes || 15,
       steps: parsed.steps,
       questions: validQuestions,
@@ -636,7 +642,7 @@ Talab etiladigan savollar soni: ${questionCount}`;
       difficulty: normalizedDifficulty,
       title: parsed.title,
       summary: parsed.summary || parsed.title,
-      objective: parsed.objective || "Mavzuni töliq özlaştiriş",
+      objective: parsed.objective || lessonDefaults.objective,
       estimatedMinutes: parsed.estimatedMinutes || 15,
        steps: parsed.steps.map((step: any) => {
          const safeStep = stripAnswerKeys(step);
@@ -681,7 +687,7 @@ async function handleDiagnoseMistake(payload: DiagnoseMistakeRequest, geminiApiK
 
   const isTurkish = payload.courseId === "course_turkish_01";
   const systemPrompt = buildDiagnoseMistakeSystemPrompt({ language, isTurkish });
-  const rawJson = await callGeminiAPI(systemPrompt, JSON.stringify(payload), geminiApiKey);
+  const rawJson = await callGeminiAPI(systemPrompt, JSON.stringify(payload), geminiApiKey, undefined, language);
   if (!rawJson) return fallback;
   try {
     const parsed = JSON.parse(rawJson);
@@ -719,13 +725,14 @@ async function handleGenerateQuestion(
     );
   }
 
-  const questionLanguageNote = buildLanguageOverrideNote(normalizeTutorLanguage(payload.language));
+  const questionLanguage = normalizeTutorLanguage(payload.language);
+  const questionLanguageNote = buildLanguageOverrideNote(questionLanguage);
   const systemPrompt = `Sen BilimYöl Smart Edu platformasining professional test tuzuvçisisan.
 Belgilangan könikma va qiyinçilik darajasi böyiça 1 ta yangi, töliq tekşirilgan va 100% töğri test savolini tuz.
 Variantlar (options) içida HEÇ QANDAY javob kaliti yoki işora bölmasin.
 Javobingni FAQAT quyidagi JSON formatida qaytar:
 {
-  "text": "Savol matni (Özbek tilida)",
+  "text": "${buildQuestionTextPlaceholder(questionLanguage)}",
   "formulaLatex": "Matematik formula (ixtiyoriy, masalan: f(x) = 3x - 2)",
   "options": ["Toza variant 1", "Toza variant 2", "Toza variant 3", "Toza variant 4"],
   "correctIndex": 0,
@@ -738,7 +745,7 @@ Könikma nomi: ${payload.skillName || payload.skillId}
 Qiyinçilik darajasi: ${payload.difficulty}
 Öquvçi balli: ${payload.learnerScore ?? 50}%`;
 
-  const rawJson = await callGeminiAPI(systemPrompt, userPrompt, geminiApiKey);
+  const rawJson = await callGeminiAPI(systemPrompt, userPrompt, geminiApiKey, undefined, questionLanguage);
   if (!rawJson) {
     return getPersistedDeterministicQuestionFallback(
       payload.courseId,
@@ -830,13 +837,14 @@ async function handleGenerateReinforcement(
     );
   }
 
-  const reinforcementLanguageNote = buildLanguageOverrideNote(normalizeTutorLanguage(payload.language));
+  const reinforcementLanguage = normalizeTutorLanguage(payload.language);
+  const reinforcementLanguageNote = buildLanguageOverrideNote(reinforcementLanguage);
   const systemPrompt = `Sen BilimYöl Smart Edu tizimining mustahkamlovçi maşq tuzuvçi pedagogik intellektisan.
 Öquvçi oldingi misolda xato qildi. Uşbu xatoni bartaraf etiş uçun moslaştirilgan 1 ta sodda mustahkamlaş misolini tuz.
 Variantlar içida javob kaliti bölmasin.
 Javobingni FAQAT quyidagi JSON formatida qaytar:
 {
-  "text": "Mustahkamlaş savoli matni",
+  "text": "${buildQuestionTextPlaceholder(reinforcementLanguage)}",
   "formulaLatex": "Formula",
   "options": ["Variant 1", "Variant 2", "Variant 3", "Variant 4"],
   "correctIndex": 0,
@@ -848,7 +856,7 @@ Javobingni FAQAT quyidagi JSON formatida qaytar:
 Aniqlangan xatolik: ${payload.misconceptionTitle || 'Umumiy xatolik'}
 Oldingi savol: ${payload.previousQuestionText || ''}`;
 
-  const rawJson = await callGeminiAPI(systemPrompt, userPrompt, geminiApiKey);
+  const rawJson = await callGeminiAPI(systemPrompt, userPrompt, geminiApiKey, undefined, reinforcementLanguage);
   if (!rawJson) {
     return getPersistedDeterministicQuestionFallback(
       payload.courseId,
@@ -993,7 +1001,7 @@ async function handleAskTutor(
   }), geminiApiKey, (completion) => {
     answer = extractTutorAnswer(completion, mathPilot);
     return Boolean(answer);
-  });
+  }, language);
   if (answer) return { tutorName: "Yölçi AI", answer, isAiGenerated: true, isDeterministicFallback: false };
   throw new TutorHttpError(503, "Yölçi AI javob bera olmadi. Qayta urinib köring.");
 }
@@ -1218,9 +1226,9 @@ async function callGeminiAPI(
   userPrompt: string,
   apiKey: string,
   accept?: (completion: string) => boolean,
+  language: TutorLanguage = "uz",
 ): Promise<string | null> {
-  const prompt = `${systemPrompt}
-When writing Uzbek, apply O‘/o‘ → Ö/ö, G‘/g‘ → Ğ/ğ, Sh/sh → Ş/ş, Ch/ch → Ç/ç. This spelling rule does not select the response language. Preserve other languages, names, code, formulas, and JSON keys.`;
+  const prompt = appendUzbekSpellingRuleIfNeeded(systemPrompt, language);
   let candidates = buildProviderChain(apiKey);
   const deadline = accept ? Date.now() + 24000 : null;
   if (accept) {

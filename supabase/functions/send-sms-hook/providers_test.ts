@@ -400,4 +400,50 @@ Deno.test('EskizProvider refreshes expired token on the same instance before cal
     assertEquals(loginCalls, 2);
     assertEquals(sentAuthHeaders, ['Bearer mem_tok_1', 'Bearer mem_tok_1', 'Bearer mem_tok_2']);
   }
+
+  // Case C: cache hits must NOT slide/extend memoryTokenExpiresAtMs when cache later throws
+  {
+    let now = 1_750_000_000_000;
+    let loginCalls = 0;
+    let failCacheRead = false;
+    const sentAuthHeaders: string[] = [];
+    const innerCache = new InMemoryTokenCache(() => now);
+    const flakyCache = {
+      get: (key: string) => (failCacheRead ? Promise.reject(new Error('cache unavailable')) : innerCache.get(key)),
+      set: (key: string, token: string, ttlSeconds: number) => innerCache.set(key, token, ttlSeconds),
+    };
+    const provider = new EskizProvider({
+      email: 'ops@example.invalid',
+      password: 'fixture-password',
+      cache: flakyCache,
+      nowMs: () => now,
+      fetcher: (input, init) => {
+        const url = String(input);
+        if (url.endsWith('/api/auth/login')) {
+          loginCalls++;
+          return Promise.resolve(
+            new Response(JSON.stringify({ data: { token: `flaky_tok_${loginCalls}` } }), { status: 200 }),
+          );
+        }
+        const auth = ((init as RequestInit | undefined)?.headers as Record<string, string>)?.Authorization ?? '';
+        sentAuthHeaders.push(auth);
+        return Promise.resolve(new Response(JSON.stringify({ id: 'sms_ok' }), { status: 200 }));
+      },
+    });
+
+    assertEquals((await provider.sendOtp('+998901234567', '666666')).ok, true);
+    assertEquals(loginCalls, 1);
+
+    // Day 28: cache hit must NOT reset memoryTokenExpiresAtMs to another 29 days
+    now += 28 * 24 * 60 * 60 * 1000;
+    assertEquals((await provider.sendOtp('+998901234567', '777777')).ok, true);
+    assertEquals(loginCalls, 1);
+
+    // Day 30 (past original 29-day TTL) + transient cache failure: must NOT reuse expired memoryToken
+    now += 2 * 24 * 60 * 60 * 1000;
+    failCacheRead = true;
+    assertEquals((await provider.sendOtp('+998901234567', '888888')).ok, true);
+    assertEquals(loginCalls, 2);
+    assertEquals(sentAuthHeaders, ['Bearer flaky_tok_1', 'Bearer flaky_tok_1', 'Bearer flaky_tok_2']);
+  }
 });

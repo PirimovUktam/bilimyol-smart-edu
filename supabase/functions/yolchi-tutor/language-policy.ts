@@ -156,3 +156,50 @@ export function buildLanguageOverrideNote(language: TutorLanguage): string {
   }
   return "";
 }
+
+export function buildLessonLanguageRule(language: TutorLanguage): string {
+  if (language === "en") {
+    return "1. Write the entire lesson in clear, engaging English.";
+  }
+  if (language === "ru") {
+    return "1. Напиши весь урок на естественном, понятном и увлекательном русском языке (кириллица).";
+  }
+  return "1. Dars özbek tilida (lotin alifbosida), juda ravon va qiziqarli yozilişi şart.";
+}
+
+export function buildQuestionTextPlaceholder(language: TutorLanguage): string {
+  if (language === "en") return "Question text (in English)";
+  if (language === "ru") return "Текст вопроса (на русском языке)";
+  return "Savol matni (Özbek tilida)";
+}
+
+export function buildLessonDefaultFallbacks(language: TutorLanguage): {
+  objective: string;
+  explanation: string;
+} {
+  if (language === "en") {
+    return {
+      objective: "Master the topic thoroughly.",
+      explanation: "Correct solution.",
+    };
+  }
+  if (language === "ru") {
+    return {
+      objective: "Полностью освоить тему.",
+      explanation: "Правильное решение.",
+    };
+  }
+  return {
+    objective: "Mavzuni töliq özlaştiriş",
+    explanation: "Töğri yeçim.",
+  };
+}
+
+export function appendUzbekSpellingRuleIfNeeded(
+  systemPrompt: string,
+  language: TutorLanguage = "uz",
+): string {
+  if (language !== "uz") return systemPrompt;
+  return `${systemPrompt}
+When writing Uzbek, apply O‘/o‘ → Ö/ö, G‘/g‘ → Ğ/ğ, Sh/sh → Ş/ş, Ch/ch → Ç/ç. This spelling rule does not select the response language. Preserve other languages, names, code, formulas, and JSON keys.`;
+}

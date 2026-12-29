@@ -58,6 +58,21 @@ export class DemoAITutorService implements IAITutorService {
     }
 
     if (request.courseId === 'course_turkish_01') {
+      if (request.language === 'en') {
+        const correctEn = request.correctOption ? request.correctOption : 'check the rule below';
+        return {
+          tutorName: 'Yölçi AI · Turkish Speaking Partner',
+          title: '5-step Turkish mistake review',
+          explanation:
+            `1) Your choice: “${request.selectedOption}”.\n` +
+            `2) Correct Turkish version: “${correctEn}”.\n` +
+            `3) Why it was incorrect: Turkish relies on vowel harmony (Ünlü Uyumu), case suffixes (-de/-da, -den/-dan, -(y)e/-(y)a), and false friends (Yalancı Eş Değerler).\n` +
+            `4) Natural spoken phrasing: “${correctEn}”.`,
+          remediationStep: '5) Repeat the correct phrase aloud twice and build one similar short sentence about your day.',
+          suggestedAction: 'Reinforce this form in the speaking studio and continue to the next exercise.',
+          isDeterministicFallback: true,
+        };
+      }
       if (request.language === 'ru') {
         const correctRu = request.correctOption ? request.correctOption : 'проверьте правило ниже';
         return {
@@ -89,6 +104,17 @@ export class DemoAITutorService implements IAITutorService {
     }
 
     if (request.courseId === 'course_physics_01') {
+      if (request.language === 'en') {
+        const correctEn = request.correctOption ? `Correct answer: ${request.correctOption}.` : '';
+        return {
+          tutorName: 'Yölçi AI',
+          title: 'Physics law & SI units review',
+          explanation: `Your selected answer (${request.selectedOption}) does not match the physical law or SI unit conversion. ${correctEn}`.trim(),
+          remediationStep: 'Convert every quantity into base SI units (m, kg, s, A, K), check the formula dimensions, and recalculate.',
+          suggestedAction: 'Explore the variable relationship in the virtual lab and solve a short follow-up problem.',
+          isDeterministicFallback: true,
+        };
+      }
       if (request.language === 'ru') {
         const correctRu = request.correctOption ? `Верный ответ: ${request.correctOption}.` : '';
         return {

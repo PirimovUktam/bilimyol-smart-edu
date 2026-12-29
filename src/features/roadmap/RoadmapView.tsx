@@ -919,7 +919,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
                         <Badge variant={done ? 'emerald' : current ? 'indigo' : 'slate'} size="sm">
                           {done ? t('path.completed') : current ? t('path.nextLesson') : t('path.nextStage')}
                         </Badge>
-                        <h3 className="heading text-base font-extrabold">{entry ? (language === 'ru' ? entry.titleRu ?? entry.title : entry.title) : `${index + 1}${t('path.foundationNumber')}`}</h3>
+                        <h3 className="heading text-base font-extrabold">{entry ? getLocalizedNodeTitle(entry, language) : `${index + 1}${t('path.foundationNumber')}`}</h3>
                       </div>
                       {(current || done) && (
                         <Button variant={current ? 'primary' : 'outline'} size="sm" onClick={() => onStartLesson(id)}>

@@ -1,9 +1,13 @@
 import { assertEquals, assertStringIncludes } from "jsr:@std/assert@1";
 import {
+  appendUzbekSpellingRuleIfNeeded,
   buildAskTutorSystemPrompt,
   buildDiagnoseMistakeFallback,
   buildDiagnoseMistakeSystemPrompt,
   buildLanguageOverrideNote,
+  buildLessonDefaultFallbacks,
+  buildLessonLanguageRule,
+  buildQuestionTextPlaceholder,
   finalizeTutorResponse,
   normalizeTutorLanguage,
   promptLanguageLabel,
@@ -46,6 +50,21 @@ Deno.test("buildAskTutorSystemPrompt and diagnose prompt select English for en r
   assertStringIncludes(buildLanguageOverrideNote("en"), "natural English");
   assertStringIncludes(buildLanguageOverrideNote("ru"), "natural Russian");
   assertEquals(buildLanguageOverrideNote("uz"), "");
+
+  // Lesson & question prompts must not carry contradictory Uzbek-only rules or fallbacks in EN/RU
+  assertStringIncludes(buildLessonLanguageRule("en"), "English");
+  assertEquals(buildLessonLanguageRule("en").includes("özbek"), false);
+  assertStringIncludes(buildLessonLanguageRule("ru"), "русском языке");
+  assertStringIncludes(buildQuestionTextPlaceholder("en"), "English");
+  assertEquals(buildQuestionTextPlaceholder("en").includes("Özbek"), false);
+  assertEquals(buildLessonDefaultFallbacks("en").explanation, "Correct solution.");
+  assertEquals(buildLessonDefaultFallbacks("ru").explanation, "Правильное решение.");
+
+  // Uzbek spelling prompt suffix is appended ONLY for uz
+  const basePrompt = "Return JSON only.";
+  assertEquals(appendUzbekSpellingRuleIfNeeded(basePrompt, "en"), basePrompt);
+  assertEquals(appendUzbekSpellingRuleIfNeeded(basePrompt, "ru"), basePrompt);
+  assertStringIncludes(appendUzbekSpellingRuleIfNeeded(basePrompt, "uz"), "When writing Uzbek");
 });
 
 Deno.test("finalizeTutorResponse skips Uzbek normalization for en and ru while preserving it for uz", () => {

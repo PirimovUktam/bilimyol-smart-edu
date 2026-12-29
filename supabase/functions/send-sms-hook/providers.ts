@@ -86,8 +86,6 @@ export class EskizProvider implements SmsProvider {
           return null;
         });
         if (cached) {
-          this.memoryToken = cached;
-          this.memoryTokenExpiresAtMs = this.nowMs() + ESKIZ_TOKEN_TTL_SECONDS * 1000;
           return cached;
         }
         if (!cacheReadFailed) {
