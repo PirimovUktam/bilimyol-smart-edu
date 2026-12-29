@@ -58,6 +58,15 @@ try {
   });
   await context.addInitScript(() => {
     localStorage.setItem('bilimyol_product_tour_completed_v1', '1');
+    window.__onboardingPlanErrorFlashes = [];
+    const observer = new MutationObserver(() => {
+      if ((document.body?.innerText ?? '').includes('Rejani yuklab')) {
+        window.__onboardingPlanErrorFlashes.push(Date.now());
+      }
+    });
+    document.addEventListener('DOMContentLoaded', () => {
+      observer.observe(document.body, { childList: true, subtree: true, characterData: true });
+    });
   });
   const page = await context.newPage();
   await page.route('https://fonts.googleapis.com/**', (route) =>
@@ -66,6 +75,11 @@ try {
   await page.route('https://fonts.gstatic.com/**', (route) =>
     route.fulfill({ status: 200, contentType: 'font/woff2', body: '' }),
   );
+  // Delay roadmap-index chunks slightly so any premature useStudyPlan unavailable-flash race would reproduce.
+  await page.route('**/assets/roadmap-index-*.js', async (route) => {
+    await new Promise((resolve) => setTimeout(resolve, 200));
+    await route.continue();
+  });
 
   const pageErrors = [];
   const consoleErrors = [];
@@ -115,45 +129,121 @@ try {
   }
   await main.getByRole('heading', { name: 'Özingizga mos fanni tanlang' }).waitFor();
 
-  // 1. Matematika Onboarding live preview check
-  await main.getByRole('button', { name: /Matematika fanini tanlaş/ }).click();
-  await main.getByRole('heading', { name: 'Örganiş rejangizni sozlang' }).waitFor();
-  const mathPreview = main.getByRole('region', { name: /Boşlanğiç reja namunasi|Örganiş rejangiz/ });
-  await mathPreview.getByText('Qöşiş va ayirişdan boşlaymiz', { exact: false }).waitFor();
-  await mathPreview.getByText('Teng guruhlar va köpaytiriş', { exact: false }).waitFor();
-  assert.equal(
-    await main.getByText('Rejani yuklab bölmadi', { exact: false }).count(),
-    0,
-    'Matematika Onboarding preview must not render error card in production Demo mode',
+  // 1. Verify ALL 6 subjects on Onboarding live preview under slow roadmap-index loading:
+  // zero "Rejani yuklab bölmadi" error flashes AND zero premature starter-*.js downloads on Onboarding.
+  const onboardingSubjects = [
+    { name: 'Matematika', expectTitles: ['Qöşiş va ayirişdan boşlaymiz', 'Teng guruhlar va köpaytiriş'] },
+    { name: 'Ingliz tili', expectTitles: ['Birinçi inglizça sözlar', 'Men, siz va oddiy gaplar'] },
+    { name: 'Mantiq', expectTitles: ['Rost va yolğon gaplar', 'Mulohazani inkor qiliş'] },
+    { name: 'Kompyuter savodxonligi', expectTitles: [] },
+    { name: 'Fizika', expectTitles: [] },
+    { name: 'Turk tili', expectTitles: [] },
+  ];
+
+  for (const subject of onboardingSubjects) {
+    await page.evaluate(() => {
+      window.__onboardingPlanErrorFlashes = [];
+    });
+    const startersBefore = Array.from(jsAssets.keys()).filter((p) => /\/starter-.*\.js$/.test(p)).length;
+
+    await main.getByRole('button', { name: new RegExp(`${subject.name} fanini tanlaş`) }).click();
+    await main.getByRole('heading', { name: 'Örganiş rejangizni sozlang' }).waitFor();
+    const previewRegion = main.getByRole('region', { name: /Boşlanğiç reja namunasi|Örganiş rejangiz/ });
+    // Wait for first session item list to populate cleanly.
+    await previewRegion.locator('ol li').first().waitFor();
+    for (const expectedTitle of subject.expectTitles) {
+      await previewRegion.getByText(expectedTitle, { exact: false }).waitFor();
+    }
+
+    const flashes = await page.evaluate(() => window.__onboardingPlanErrorFlashes);
+    assert.equal(
+      flashes.length,
+      0,
+      `${subject.name} Onboarding preview flashed "Rejani yuklab bölmadi" (${flashes.length}x)`,
+    );
+    assert.equal(
+      await main.getByText('Rejani yuklab bölmadi', { exact: false }).count(),
+      0,
+      `${subject.name} Onboarding preview rendered error card in production Demo mode`,
+    );
+    const startersAfter = Array.from(jsAssets.keys()).filter((p) => /\/starter-.*\.js$/.test(p)).length;
+    assert.equal(
+      startersAfter,
+      startersBefore,
+      `${subject.name} Onboarding preview eagerly fetched a starter lesson bundle before lesson start`,
+    );
+
+    await main.getByRole('button', { name: 'Fanlarga qaytiş' }).click();
+    await main.getByRole('heading', { name: 'Özingizga mos fanni tanlang' }).waitFor();
+  }
+
+  // 2. Start Matematika starter lesson and verify Wave 4 decoded JS budget & lazy boundaries (fresh page for exact cold budget)
+  const budgetContext = await browser.newContext({
+    viewport: { width: 1440, height: 960 },
+    reducedMotion: 'reduce',
+  });
+  await budgetContext.addInitScript(() => {
+    localStorage.setItem('bilimyol_product_tour_completed_v1', '1');
+  });
+  const budgetPage = await budgetContext.newPage();
+  await budgetPage.route('https://fonts.googleapis.com/**', (route) =>
+    route.fulfill({ status: 200, contentType: 'text/css', body: '/* E2E font stub */' }),
   );
-
-  // 2. Ingliz tili Onboarding live preview check
-  await main.getByRole('button', { name: 'Fanlarga qaytiş' }).click();
-  await main.getByRole('heading', { name: 'Özingizga mos fanni tanlang' }).waitFor();
-  await main.getByRole('button', { name: /Ingliz tili fanini tanlaş/ }).click();
-  await main.getByRole('heading', { name: 'Örganiş rejangizni sozlang' }).waitFor();
-  const engPreview = main.getByRole('region', { name: /Boşlanğiç reja namunasi|Örganiş rejangiz/ });
-  await engPreview.getByText('Birinçi inglizça sözlar', { exact: false }).waitFor();
-  await engPreview.getByText('Men, siz va oddiy gaplar', { exact: false }).waitFor();
-  assert.equal(
-    await main.getByText('Rejani yuklab bölmadi', { exact: false }).count(),
-    0,
-    'Ingliz tili Onboarding preview must not render error card in production Demo mode',
+  await budgetPage.route('https://fonts.gstatic.com/**', (route) =>
+    route.fulfill({ status: 200, contentType: 'font/woff2', body: '' }),
   );
+  const budgetJsAssets = new Map();
+  budgetPage.on('pageerror', (err) => pageErrors.push(err.message));
+  budgetPage.on('console', (msg) => {
+    if (msg.type() === 'error') {
+      consoleErrors.push(msg.text().split('\n')[0].slice(0, 240));
+    }
+  });
+  budgetPage.on('response', async (response) => {
+    try {
+      const url = new URL(response.url());
+      if (url.origin !== baseUrl || !url.pathname.endsWith('.js')) return;
+      if (budgetJsAssets.has(url.pathname)) return;
+      const buf = await response.body();
+      budgetJsAssets.set(url.pathname, buf.byteLength);
+    } catch {
+      // Ignore aborted responses during navigation teardown.
+    }
+  });
+  budgetPage.setDefaultTimeout(15000);
+  const budgetMain = budgetPage.getByRole('main');
+  await budgetPage.goto(baseUrl, { waitUntil: 'domcontentloaded' });
+  const budgetSkipTour = budgetPage.getByRole('button', { name: 'Ötkazib yuboriş', exact: true });
+  const budgetWelcome = budgetMain.getByRole('heading', { name: 'Özingizga mos yöldan örganing.' });
+  await Promise.race([
+    budgetSkipTour.waitFor({ state: 'visible' }),
+    budgetWelcome.waitFor({ state: 'visible' }),
+  ]);
+  if (await budgetSkipTour.isVisible().catch(() => false)) {
+    await budgetSkipTour.click();
+  }
+  await budgetWelcome.waitFor();
+  const budgetDemoBtn = budgetPage.getByRole('button', { name: /Demo rejimda sinab köring|Namuna hisobi bilan kiriş/ });
+  if (await budgetDemoBtn.first().isVisible().catch(() => false)) {
+    await budgetDemoBtn.first().click();
+  } else {
+    await budgetMain.getByRole('button', { name: 'Kiriş', exact: true }).click();
+    await budgetMain.getByRole('button', { name: 'Email va parol orqali kiriş' }).click();
+    await budgetMain.getByRole('button', { name: 'Namuna hisobi bilan kiriş' }).click();
+  }
+  await budgetMain.getByRole('heading', { name: 'Özingizga mos fanni tanlang' }).waitFor();
+  await budgetMain.getByRole('button', { name: /Matematika fanini tanlaş/ }).click();
+  await budgetMain.getByRole('heading', { name: 'Örganiş rejangizni sozlang' }).waitFor();
+  await budgetMain.getByRole('radio', { name: /Dars bilan boşlaş/ }).check();
+  await budgetMain.getByRole('button', { name: 'Birinçi darsni boşlaş' }).click();
+  await budgetMain.getByRole('heading', { name: 'Qöşiş va ayirişdan boşlaymiz' }).waitFor();
 
-  // 3. Start Matematika starter lesson and verify Wave 4 decoded JS budget & lazy boundaries
-  await main.getByRole('button', { name: 'Fanlarga qaytiş' }).click();
-  await main.getByRole('heading', { name: 'Özingizga mos fanni tanlang' }).waitFor();
-  await main.getByRole('button', { name: /Matematika fanini tanlaş/ }).click();
-  await main.getByRole('heading', { name: 'Örganiş rejangizni sozlang' }).waitFor();
-  await main.getByRole('radio', { name: /Dars bilan boşlaş/ }).check();
-  await main.getByRole('button', { name: 'Birinçi darsni boşlaş' }).click();
-  await main.getByRole('heading', { name: 'Qöşiş va ayirişdan boşlaymiz' }).waitFor();
-
-  const totalJsBytes = Array.from(jsAssets.values()).reduce((sum, n) => sum + n, 0);
+  const totalJsBytes = Array.from(budgetJsAssets.values()).reduce((sum, n) => sum + n, 0);
   const totalJsMiB = totalJsBytes / (1024 * 1024);
-  const flashcardChunks = Array.from(jsAssets.keys()).filter((p) => /flashcard/i.test(p));
-  const mathModuleChunks = Array.from(jsAssets.keys()).filter((p) => /published-module-/i.test(p));
+  const flashcardChunks = Array.from(budgetJsAssets.keys()).filter((p) => /flashcard/i.test(p));
+  const mathModuleChunks = Array.from(budgetJsAssets.keys()).filter((p) => /published-module-/i.test(p));
+
+  await budgetContext.close();
 
   assert.equal(flashcardChunks.length, 0, `Unexpected flashcard chunks on demo math starter: ${flashcardChunks.join(', ')}`);
   assert.equal(mathModuleChunks.length, 0, `Unexpected math module chunks on demo math starter: ${mathModuleChunks.join(', ')}`);
@@ -165,7 +255,7 @@ try {
   assert.deepEqual(consoleErrors, [], `Console errors detected: ${consoleErrors.join('; ')}`);
 
   console.log(
-    `PASS wave5 prod demo smoke: Matematika & Ingliz tili Onboarding previews clean, decoded JS=${totalJsMiB.toFixed(3)} MiB (< 2 MiB), flashcards=0, published-module=0, leakedKeys=0`,
+    `PASS wave5 prod demo smoke: all 6 Onboarding previews clean (0 error flashes, 0 premature starter fetches), decoded JS=${totalJsMiB.toFixed(3)} MiB (< 2 MiB), flashcards=0, published-module=0, leakedKeys=0`,
   );
 } finally {
   await browser.close();

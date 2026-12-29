@@ -290,7 +290,9 @@ Future<SupabaseClient> _createSignedInMockClient(
           'interactiveQuestion': {
             'id': 'q_pilot_lesson_math_integral_concept_01_$i',
             'text': 'Integral savoli #$i',
-            'options': ['x² + C', '2x + C', 'x³/3 + C'],
+            'textRu': 'Вопрос об интеграле #$i',
+            'options': ['Boshlang‘ich funksiya', 'Hosila', 'Limit'],
+            'optionsRu': ['Первообразная', 'Производная', 'Предел'],
             'difficulty': 'easy',
           },
         },
@@ -476,30 +478,59 @@ void main() {
               .every((s) => s.interactiveQuestion!.correctIndex == -1),
           isTrue,
         );
+        expect(
+          mod12Lesson.reinforcementExercise.localizedOption(0, 'ru'),
+          'Первообразная',
+        );
       },
     );
 
     test(
-      'PlacementRpcMapping preserves text_ru, difficulty, and formula_latex without leaking correct_index',
+      'PlacementRpcMapping preserves text_ru, options_ru, spoiler-free formula_latex, and bilingual review without leaking correct_index',
       () {
         final q = PlacementRpcMapping.questionFromRow({
-          'id': 'q_live_math_calc_integral',
+          'id': 'q_live_math_num_place',
           'course_id': 'course_math_01',
-          'skill_id': 'skill_math_analysis',
-          'text': '∫₀² 3x² dx aniq integralning qiymatini hisoblang.',
-          'text_ru': 'Вычислите значение определённого интеграла ∫₀² 3x² dx.',
-          'options': ['4', '6', '8', '12'],
-          'difficulty': 'hard',
-          'formula_latex': r'\int_0^2 3x^2\,dx = 8',
+          'skill_id': 'skill_math_numbers',
+          'text': '4 725 sonida 7 raqami qaysi xonada turadi?',
+          'text_ru': 'В каком разряде стоит цифра 7 в числе 4 725?',
+          'options': ['Birlar', 'O‘nlar', 'Yuzlar', 'Minglar'],
+          'options_ru': ['Единицы', 'Десятки', 'Сотни', 'Тысячи'],
+          'difficulty': 'easy',
+          'formula_latex': 'f(x) = x^3 - 4x + 7',
           'correct_index': 2,
         });
 
-        expect(q.id, 'q_live_math_calc_integral');
-        expect(q.skillId, 'skill_math_analysis');
-        expect(q.textRu, 'Вычислите значение определённого интеграла ∫₀² 3x² dx.');
-        expect(q.difficulty, QuestionDifficulty.hard);
-        expect(q.formulaLatex, r'\int_0^2 3x^2\,dx = 8');
+        expect(q.id, 'q_live_math_num_place');
+        expect(q.skillId, 'skill_math_numbers');
+        expect(q.textRu, 'В каком разряде стоит цифра 7 в числе 4 725?');
+        expect(q.optionsRu, ['Единицы', 'Десятки', 'Сотни', 'Тысячи']);
+        expect(q.localizedOption(2, 'ru'), 'Сотни');
+        expect(q.localizedOption(2, 'uz'), 'Yuzlar');
+        expect(q.difficulty, QuestionDifficulty.easy);
+        expect(q.formulaLatex, 'f(x) = x^3 - 4x + 7');
         expect(q.correctIndex, -1);
+
+        final review = PlacementRpcMapping.reviewFromRow({
+          'question_id': 'q_live_math_num_place',
+          'selected_index': 2,
+          'is_correct': true,
+          'time_spent_seconds': 6,
+          'question_text': '4 725 sonida 7 raqami qaysi xonada turadi?',
+          'question_text_ru': 'В каком разряде стоит цифра 7 в числе 4 725?',
+          'selected_option': 'Yuzlar',
+          'correct_option': 'Yuzlar',
+          'explanation': '7 yuzlar xonasida turadi.',
+          'explanation_ru': '7 — сотни.',
+          'skill_id': 'skill_math_numbers',
+          'difficulty': 'easy',
+        }, 'course_math_01');
+
+        expect(
+          review.localizedQuestion('ru'),
+          'В каком разряде стоит цифра 7 в числе 4 725?',
+        );
+        expect(review.localizedExplanation('ru'), '7 — сотни.');
       },
     );
 

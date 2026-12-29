@@ -23,10 +23,13 @@ vi.mock('zustand', async (importOriginal) => {
   };
 });
 
+import { AuthProvider } from '@/core/context/AuthContext';
+import { loadRussian } from '@/core/locales/messages';
 import { setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { usePreferences } from '@/core/preferences/preferences';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
+import { usePlacementStore } from '@/app/store/usePlacementStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { SEED_COURSES } from '@/data/datasources/courses';
 import {
@@ -38,6 +41,7 @@ import { SEED_ROADMAP_NODES } from '@/data/datasources/roadmaps';
 import { supabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepository';
 import { OnboardingView } from '@/features/onboarding/OnboardingView';
 import { useStudyPlan } from '@/features/onboarding/useStudyPlan';
+import { PlacementTestView } from '@/features/placement/PlacementTestView';
 import type { LearnerProfile } from '@/domain/entities/LearnerProfile';
 import type { LearningPath } from '@/domain/entities/LearningPathNode';
 
@@ -144,6 +148,46 @@ describe('Wave 5 — Demo Onboarding StudyPlan preview & lazy loader retry resil
       }
 
       // Demo mode resolved foundation metadata statically without needing stripped non-starter fetches.
+      expect(getLessonSpy).not.toHaveBeenCalled();
+    });
+
+    it('waits for roadmap path without flashing unavailable or fetching starter lessons on Physics, Computer Literacy, and Turkish', () => {
+      const getLessonSpy = vi
+        .spyOn(supabaseLessonRepository, 'getLessonById')
+        .mockResolvedValue(null);
+
+      for (const courseId of [
+        'course_physics_01',
+        'course_computer_literacy_01',
+        'course_turkish_01',
+      ] as const) {
+        const course = SEED_COURSES.find((c) => c.id === courseId)!;
+        const profile = makeDemoProfile(courseId);
+
+        let captured: ReturnType<typeof useStudyPlan> | null = null;
+        const Probe = () => {
+          captured = useStudyPlan(course, profile, null, 'beginner', 'mastery', 15);
+          return React.createElement('div');
+        };
+        renderToStaticMarkup(React.createElement(Probe));
+
+        expect(captured).not.toBeNull();
+        expect(captured!.loading, `${courseId} should stay loading while roadmap is null`).toBe(true);
+        expect(captured!.unavailable, `${courseId} must not flash unavailable while roadmap is null`).toBe(false);
+
+        useCourseStore.setState({ activeCourse: course, activeCourseSkills: [] });
+        useLearnerStore.setState({ profile });
+        useRoadmapStore.setState({ roadmap: null, error: null, isLoading: true });
+
+        const html = renderToStaticMarkup(
+          React.createElement(OnboardingView, {
+            onComplete: () => undefined,
+            onBack: () => undefined,
+          }),
+        );
+        expect(html).not.toContain('Rejani yuklab bölmadi');
+      }
+
       expect(getLessonSpy).not.toHaveBeenCalled();
     });
   });
@@ -378,10 +422,111 @@ describe('Wave 5 — Demo Onboarding StudyPlan preview & lazy loader retry resil
       expect(trAttempts).toBe(2);
       vi.doUnmock('../../content/turkish/roadmap-index.json');
     });
+
+    it('evicts failed mathLazy module chunk promise so retry succeeds', async () => {
+      vi.resetModules();
+      let mathModAttempts = 0;
+      vi.doMock('../../content/math/published-module-02.json', () => {
+        mathModAttempts += 1;
+        if (mathModAttempts === 1) {
+          throw new Error('net::ERR_FAILED');
+        }
+        return {
+          default: {
+            lessons: [
+              {
+                id: 'lesson_math_percent_01',
+                courseId: 'course_math_01',
+                skillId: 'skill_math_percent',
+                title: 'Foiz asoslari',
+                estimatedMinutes: 9,
+                summary: 'Foizlar.',
+                steps: [],
+              },
+            ],
+            roadmap: [],
+          },
+        };
+      });
+
+      const { loadMathModule } = await import('@/data/datasources/mathLazy');
+      let firstError: unknown;
+      try {
+        await loadMathModule(2);
+      } catch (err) {
+        firstError = err;
+      }
+      expect(firstError).toBeInstanceOf(Error);
+
+      const loaded = await loadMathModule(2);
+      expect(loaded.lessons.lesson_math_percent_01?.id).toBe('lesson_math_percent_01');
+      expect(mathModAttempts).toBe(2);
+      vi.doUnmock('../../content/math/published-module-02.json');
+    });
+
+    it('evicts failed Turkish module chunk and question index promises so retry succeeds', async () => {
+      vi.resetModules();
+      let qIndexAttempts = 0;
+      let chunkAttempts = 0;
+      vi.doMock('../../content/turkish/question-index.json', () => {
+        qIndexAttempts += 1;
+        if (qIndexAttempts === 1) {
+          throw new Error('net::ERR_FAILED');
+        }
+        return { default: { q_tr_retry_01: 'cp_a1' } };
+      });
+      vi.doMock('../../content/turkish/chunks/module_cp_a1.json', () => {
+        chunkAttempts += 1;
+        if (chunkAttempts === 1) {
+          throw new Error('net::ERR_FAILED');
+        }
+        return {
+          default: {
+            chunkId: 'cp_a1',
+            moduleId: 'tr_a1_m1',
+            cefrLevel: 'A1',
+            lessons: [
+              {
+                id: 'lesson_tr_a1_01',
+                courseId: 'course_turkish_01',
+                skillId: 'skill_tr_speaking',
+                title: 'Salomlaşiş',
+                estimatedMinutes: 8,
+                summary: 'A1',
+                steps: [],
+                reinforcementExercise: {
+                  id: 'q_tr_retry_01',
+                  courseId: 'course_turkish_01',
+                  skillId: 'skill_tr_speaking',
+                  text: 'Merhaba?',
+                  options: ['Merhaba', 'Güle güle'],
+                  correctIndex: 0,
+                  difficulty: 'easy',
+                  explanation: 'Salom.',
+                },
+              },
+            ],
+          },
+        };
+      });
+
+      const { loadTurkishQuestionById } = await import('@/data/datasources/turkishLazy');
+      // 1st attempt fails on question-index.json
+      await expect(loadTurkishQuestionById('q_tr_retry_01')).rejects.toThrow();
+      // 2nd attempt succeeds on question-index.json, fails on module_cp_a1.json
+      await expect(loadTurkishQuestionById('q_tr_retry_01')).rejects.toThrow();
+      // 3rd attempt recovers cleanly from both evicted slots
+      const q = await loadTurkishQuestionById('q_tr_retry_01');
+      expect(q?.id).toBe('q_tr_retry_01');
+      expect(qIndexAttempts).toBe(2);
+      expect(chunkAttempts).toBe(2);
+      vi.doUnmock('../../content/turkish/question-index.json');
+      vi.doUnmock('../../content/turkish/chunks/module_cp_a1.json');
+    });
   });
 
   describe('Math placement bilingual RPC mapping (text_ru & options_ru)', () => {
-    it('forwards text_ru, options_ru, formula_latex, and difficulty from advance_placement without answer keys', async () => {
+    it('forwards text_ru, options_ru, spoiler-free formula_latex, and difficulty from advance_placement without answer keys', async () => {
       vi.resetModules();
       const rpcMock = vi.fn().mockResolvedValue({
         data: {
@@ -392,15 +537,15 @@ describe('Wave 5 — Demo Onboarding StudyPlan preview & lazy loader retry resil
           can_retake: false,
           result: null,
           question: {
-            id: 'q_live_math_calc_integral',
+            id: 'q_live_math_calc_deriv',
             course_id: 'course_math_01',
             skill_id: 'skill_math_analysis',
-            text: '∫₀² 3x² dx aniq integralning qiymatini hisoblang.',
-            text_ru: 'Вычислите значение определённого интеграла ∫₀² 3x² dx.',
-            options: ['4', '6', '8', '12'],
-            options_ru: ['4', '6', '8', '12'],
-            formula_latex: '\\int_0^2 3x^2\\,dx',
-            difficulty: 'hard',
+            text: 'f(x) = x³ − 4x + 7 funksiyaning hosilasi f′(x) ni toping.',
+            text_ru: 'Найдите производную f′(x) функции f(x) = x³ − 4x + 7.',
+            options: ['3x² − 4', '3x² − 4x', 'x² − 4', '3x² + 7'],
+            options_ru: ['3x² − 4', '3x² − 4x', 'x² − 4', '3x² + 7'],
+            formula_latex: 'f(x) = x^3 - 4x + 7',
+            difficulty: 'easy',
           },
         },
         error: null,
@@ -418,14 +563,59 @@ describe('Wave 5 — Demo Onboarding StudyPlan preview & lazy loader retry resil
       const session = await new SupabaseLearnerRepository().advancePlacement('course_math_01');
 
       expect(session.total).toBe(32);
-      expect(session.question?.id).toBe('q_live_math_calc_integral');
+      expect(session.question?.id).toBe('q_live_math_calc_deriv');
       expect(session.question?.skillId).toBe('skill_math_analysis');
-      expect(session.question?.textRu).toBe('Вычислите значение определённого интеграла ∫₀² 3x² dx.');
-      expect(session.question?.optionsRu).toEqual(['4', '6', '8', '12']);
-      expect(session.question?.formulaLatex).toBe('\\int_0^2 3x^2\\,dx');
-      expect(session.question?.difficulty).toBe('hard');
+      expect(session.question?.textRu).toBe('Найдите производную f′(x) функции f(x) = x³ − 4x + 7.');
+      expect(session.question?.optionsRu).toEqual(['3x² − 4', '3x² − 4x', 'x² − 4', '3x² + 7']);
+      expect(session.question?.formulaLatex).toBe('f(x) = x^3 - 4x + 7');
+      expect(session.question?.difficulty).toBe('easy');
       expect(session.question?.correctIndex).toBeUndefined();
       vi.doUnmock('@/core/config/supabase');
+    });
+
+    it('renders PlacementTestView textRu and optionsRu in Russian locale without spoilers', async () => {
+      await loadRussian();
+      await usePreferences.getState().setLanguage('ru', false);
+      const mathCourse = SEED_COURSES.find((c) => c.id === 'course_math_01')!;
+      useCourseStore.setState({ activeCourse: mathCourse, activeCourseSkills: [] });
+      usePlacementStore.setState({
+        currentQuestion: {
+          id: 'q_live_math_num_place',
+          courseId: 'course_math_01',
+          skillId: 'skill_math_numbers',
+          text: '4 725 sonida 7 raqami qaysi xonada turadi?',
+          textRu: 'В каком разряде стоит цифра 7 в числе 4 725?',
+          options: ['Birlar', 'O‘nlar', 'Yuzlar', 'Minglar'],
+          optionsRu: ['Единицы', 'Десятки', 'Сотни', 'Тысячи'],
+          difficulty: 'easy',
+          explanation: '',
+        },
+        questionNumber: 1,
+        totalQuestionsToAsk: 32,
+        isLoading: false,
+        isSubmitting: false,
+        error: null,
+        assessmentResult: null,
+      });
+
+      const html = renderToStaticMarkup(
+        React.createElement(
+          AuthProvider,
+          null,
+          React.createElement(PlacementTestView, {
+            onComplete: () => undefined,
+            onChooseCourse: () => undefined,
+            onStartLearning: () => undefined,
+          }),
+        ),
+      );
+
+      expect(html).toContain('В каком разряде стоит цифра 7 в числе 4 725?');
+      expect(html).toContain('Единицы');
+      expect(html).toContain('Сотни');
+      expect(html).not.toContain('Yuzlar');
+      expect(html).not.toContain('4725 = 4');
+      usePlacementStore.getState().resetPlacement();
     });
   });
 });

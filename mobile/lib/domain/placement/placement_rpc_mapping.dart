@@ -44,6 +44,10 @@ class PlacementRpcMapping {
             .map((text) => updatedCourseText(text.toString(), courseId))
             .toList(growable: false)
         : (localQuestion?.options ?? const <String>[]);
+    final optionsRuRaw = row['options_ru'] ?? row['optionsRu'];
+    final optionsRu = optionsRuRaw is List
+        ? optionsRuRaw.map((text) => text.toString()).toList(growable: false)
+        : (localQuestion?.optionsRu ?? const <String>[]);
 
     return Question(
       id: (row['id'] ?? localQuestion?.id ?? '').toString(),
@@ -59,6 +63,7 @@ class PlacementRpcMapping {
           localQuestion?.textRu,
       contextSnippet: row['context_snippet'] as String? ?? localQuestion?.contextSnippet,
       options: options,
+      optionsRu: optionsRu,
       correctIndex: -1,
       cefrLevel: serverCefr ?? localQuestion?.cefrLevel,
       difficulty: serverDifficulty ?? localDifficulty,
@@ -79,9 +84,15 @@ class PlacementRpcMapping {
         timeSpentSeconds: row['time_spent_seconds'] as int,
       ),
       question: updatedCourseText(row['question_text'] as String? ?? '', courseId),
+      questionRu:
+          (row['question_text_ru'] as String?) ??
+          (row['questionTextRu'] as String?),
       selected: updatedCourseText(row['selected_option'] as String? ?? '', courseId),
       correct: updatedCourseText(row['correct_option'] as String? ?? '', courseId),
       explanation: updatedCourseText(row['explanation'] as String? ?? '', courseId),
+      explanationRu:
+          (row['explanation_ru'] as String?) ??
+          (row['explanationRu'] as String?),
       skillId: readSkillId(row['skill_id'] ?? row['skillId']),
       cefrLevel: readCefr(row['cefr_level'] ?? row['cefrLevel']),
       difficulty: readDifficulty(row['difficulty']),

@@ -167,6 +167,7 @@ class SupabaseLessonRepository implements ILessonRepository {
       options: _strings(raw['options'])
           .map((text) => updatedCourseText(text, courseId))
           .toList(growable: false),
+      optionsRu: _strings(raw['options_ru'] ?? raw['optionsRu']),
       // Safe views intentionally omit all answer-key fields.
       correctIndex: -1,
       acceptedAnswers: _strings(

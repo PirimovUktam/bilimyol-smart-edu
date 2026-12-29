@@ -2,7 +2,8 @@
 -- Strictly additive & idempotent (non-destructive).
 -- 1. Enriches the 4 existing pilot placement items and 12 live algebra/equations/functions/graphs
 --    placement items for course_math_01 with Russian translations (text_ru, options_ru, explanation_ru)
---    and formula_latex while preserving their original IDs, skills, difficulties, and answer indices.
+--    and spoiler-free prompt formula_latex while preserving their original IDs, skills, difficulties,
+--    and answer indices.
 -- 2. Seeds 34 additional bilingual (uz + ru) placement questions so every one of the 16 active
 --    course_math_01 skills (spanning all 12 published math modules) has easy, medium, and hard
 --    diagnostic items (50 total live bank questions; advance_placement asks 32 adaptive items = 16 x 2).
@@ -28,7 +29,7 @@ VALUES
     2, 'easy',
     'O‘ngdan chapga sanaymiz: 5 birlar, 2 o‘nlar, 7 yuzlar, 4 minglar xonasida turadi.',
     'Считаем справа налево: 5 — единицы, 2 — десятки, 7 — сотни, 4 — тысячи.',
-    '4725 = 4 \cdot 1000 + 7 \cdot 100 + 2 \cdot 10 + 5',
+    NULL,
     true
   ),
   (
@@ -40,7 +41,7 @@ VALUES
     0, 'medium',
     '0,75 = 75/100. Surat va maxrajni 25 ga bo‘lsak, 3/4 hosil bo‘ladi.',
     '0,75 = 75/100. Разделив числитель и знаменатель на 25, получим 3/4.',
-    '0.75 = \frac{75}{100} = \frac{3}{4}',
+    NULL,
     true
   ),
   (
@@ -52,7 +53,7 @@ VALUES
     3, 'hard',
     'Mingdan birlar xonasigacha tenglashtiramiz: 0,450 > 0,449 > 0,405 > 0,049.',
     'Уравняем знаки до тысячных: 0,450 > 0,449 > 0,405 > 0,049.',
-    '0.450 > 0.449 > 0.405 > 0.049',
+    NULL,
     true
   ),
 
@@ -68,7 +69,7 @@ VALUES
     1, 'easy',
     'Surat va maxrajni 2 ga bo‘lamiz: (6 ÷ 2) / (8 ÷ 2) = 3/4.',
     'Разделим числитель и знаменатель на 2: (6 ÷ 2) / (8 ÷ 2) = 3/4.',
-    '\frac{6}{8} = \frac{3}{4}',
+    NULL,
     true
   ),
   (
@@ -80,7 +81,7 @@ VALUES
     2, 'medium',
     'Umumiy maxraj 6: 1/3 = 2/6, demak 2/6 + 1/6 = 3/6 = 1/2.',
     'Общий знаменатель 6: 1/3 = 2/6, значит 2/6 + 1/6 = 3/6 = 1/2.',
-    '\frac{1}{3} + \frac{1}{6} = \frac{2}{6} + \frac{1}{6} = \frac{1}{2}',
+    NULL,
     true
   ),
   (
@@ -92,7 +93,7 @@ VALUES
     0, 'hard',
     'Kasrga bo‘lish — uning teskarisiga ko‘paytirish: (3/4) × (8/3) = 8/4 = 2.',
     'Деление на дробь заменяется умножением на обратную: (3/4) × (8/3) = 8/4 = 2.',
-    '\frac{3}{4} \div \frac{3}{8} = \frac{3}{4} \cdot \frac{8}{3} = 2',
+    NULL,
     true
   ),
 
@@ -108,7 +109,7 @@ VALUES
     1, 'easy',
     '2 + 3 = 5.',
     '2 + 3 = 5.',
-    '2 + 3 = 5',
+    NULL,
     true
   ),
   (
@@ -120,7 +121,7 @@ VALUES
     0, 'easy',
     '8 − 3 = 5.',
     '8 − 3 = 5.',
-    '8 - 3 = 5',
+    NULL,
     true
   ),
   (
@@ -132,7 +133,7 @@ VALUES
     1, 'medium',
     'Avval 38 + 47 = 85, so‘ng 85 − 29 = 56.',
     'Сначала 38 + 47 = 85, затем 85 − 29 = 56.',
-    '38 + 47 - 29 = 56',
+    NULL,
     true
   ),
   (
@@ -144,7 +145,7 @@ VALUES
     2, 'hard',
     'Kattaroq son = (94 + 18) ÷ 2 = 112 ÷ 2 = 56. Tekshirish: 56 + 38 = 94 va 56 − 38 = 18.',
     'Большее число = (94 + 18) ÷ 2 = 112 ÷ 2 = 56. Проверка: 56 + 38 = 94 и 56 − 38 = 18.',
-    '\frac{94 + 18}{2} = 56',
+    NULL,
     true
   ),
 
@@ -160,7 +161,7 @@ VALUES
     2, 'easy',
     '3 + 3 = 6.',
     '3 + 3 = 6.',
-    '2 \times 3 = 6',
+    NULL,
     true
   ),
   (
@@ -172,7 +173,7 @@ VALUES
     0, 'easy',
     '4 soni 3 marta qo‘shilgan.',
     'Число 4 сложили 3 раза: 3 × 4.',
-    '4 + 4 + 4 = 3 \times 4',
+    NULL,
     true
   ),
   (
@@ -184,7 +185,7 @@ VALUES
     1, 'medium',
     'Jami qalamlar: 7 × 14 = 98. Qolgani: 98 − 18 = 80.',
     'Всего карандашей: 7 × 14 = 98. Осталось: 98 − 18 = 80.',
-    '7 \times 14 - 18 = 80',
+    NULL,
     true
   ),
   (
@@ -196,7 +197,7 @@ VALUES
     3, 'hard',
     '6 × 14 = 84 va 89 − 84 = 5, demak qoldiq 5 ga teng.',
     '6 × 14 = 84 и 89 − 84 = 5, значит остаток равен 5.',
-    '89 = 6 \times 14 + 5',
+    NULL,
     true
   ),
 
@@ -212,7 +213,7 @@ VALUES
     2, 'easy',
     '200 ning 1% i 2 ga teng, demak 15% i 15 × 2 = 30.',
     '1% от 200 равен 2, значит 15% равны 15 × 2 = 30.',
-    '200 \times 0.15 = 30',
+    NULL,
     true
   ),
   (
@@ -224,7 +225,7 @@ VALUES
     1, 'medium',
     '25% chegirma = 120 000 ÷ 4 = 30 000 so‘m. Yangi narx: 120 000 − 30 000 = 90 000 so‘m.',
     'Скидка 25% = 120 000 ÷ 4 = 30 000 сумов. Новая цена: 120 000 − 30 000 = 90 000 сумов.',
-    '120\,000 \times (1 - 0.25) = 90\,000',
+    NULL,
     true
   ),
   (
@@ -236,7 +237,7 @@ VALUES
     0, 'hard',
     '1,2 × 0,8 = 0,96. Demak yakuniy narx dastlabkisining 96% ini tashkil etadi — 4% ga kamaydi.',
     '1,2 × 0,8 = 0,96. Итоговая цена составляет 96% от исходной — она уменьшилась на 4%.',
-    '1.2 \times 0.8 = 0.96',
+    NULL,
     true
   ),
 
@@ -252,7 +253,7 @@ VALUES
     2, 'easy',
     'Proporsiyaning asosiy xossasi: 5x = 3 × 20 = 60, demak x = 12.',
     'По основному свойству пропорции: 5x = 3 × 20 = 60, значит x = 12.',
-    '\frac{3}{5} = \frac{x}{20} \Rightarrow x = 12',
+    '3 / 5 = x / 20',
     true
   ),
   (
@@ -264,7 +265,7 @@ VALUES
     2, 'medium',
     'Jami 2 + 3 = 5 qism. Har bir qism 45 ÷ 5 = 9 ta daftar. Katta qism: 3 × 9 = 27 ta.',
     'Всего 2 + 3 = 5 частей. Одна часть — 45 ÷ 5 = 9 тетрадей. Большая часть: 3 × 9 = 27.',
-    '3 \times \frac{45}{2 + 3} = 27',
+    NULL,
     true
   ),
   (
@@ -276,7 +277,7 @@ VALUES
     1, 'hard',
     '6 sm × 50 000 = 300 000 sm = 3 000 m = 3 km.',
     '6 см × 50 000 = 300 000 см = 3 000 м = 3 км.',
-    '6 \times 50\,000\text{ sm} = 3\text{ km}',
+    NULL,
     true
   ),
 
@@ -292,7 +293,7 @@ VALUES
     1, 'easy',
     '4 ni qavsdagi har bir hadga ko‘paytiramiz.',
     'Умножаем 4 на каждый член в скобках: 4·2x − 4·3 = 8x − 12.',
-    '4(2x - 3) = 8x - 12',
+    '4(2x - 3)',
     true
   ),
   (
@@ -304,7 +305,7 @@ VALUES
     3, 'medium',
     'O‘rta had 2 × 2x × 3 = 12x.',
     'Средний член разложения равен 2 × 2x × 3 = 12x, поэтому коэффициент равен 12.',
-    '(2x + 3)^2 = 4x^2 + 12x + 9',
+    '(2x + 3)^2',
     true
   ),
   (
@@ -316,7 +317,7 @@ VALUES
     0, 'hard',
     'Bir xil kvadrat hadlari qisqaradi. 4ab − (−4ab) = 8ab.',
     'Одинаковые квадратные члены взаимно уничтожаются: 4ab − (−4ab) = 8ab.',
-    '(2a + b)^2 - (2a - b)^2 = 8ab',
+    '(2a + b)^2 - (2a - b)^2',
     true
   ),
 
@@ -332,7 +333,7 @@ VALUES
     3, 'easy',
     '2⁵ = 2 × 2 × 2 × 2 × 2 = 32.',
     '2⁵ = 2 × 2 × 2 × 2 × 2 = 32.',
-    '2^5 = 32',
+    '2^5',
     true
   ),
   (
@@ -344,7 +345,7 @@ VALUES
     1, 'medium',
     'Bir xil asosli darajalar qoidasi: 3⁴⁺²⁻³ = 3³ = 27.',
     'По свойствам степеней с одинаковым основанием: 3⁴⁺²⁻³ = 3³ = 27.',
-    '\frac{3^4 \cdot 3^2}{3^3} = 3^3 = 27',
+    NULL,
     true
   ),
   (
@@ -356,7 +357,7 @@ VALUES
     0, 'hard',
     '(2³)² = 2⁶. Keyin 2⁶ · 2⁻⁴ = 2⁶⁻⁴ = 2² = 4.',
     '(2³)² = 2⁶. Далее 2⁶ · 2⁻⁴ = 2⁶⁻⁴ = 2² = 4.',
-    '(2^3)^2 \cdot 2^{-4} = 2^2 = 4',
+    NULL,
     true
   ),
 
@@ -372,7 +373,7 @@ VALUES
     0, 'easy',
     '√81 = 9 va √16 = 4, demak 9 + 4 = 13.',
     '√81 = 9 и √16 = 4, поэтому 9 + 4 = 13.',
-    '\sqrt{81} + \sqrt{16} = 9 + 4 = 13',
+    NULL,
     true
   ),
   (
@@ -384,7 +385,7 @@ VALUES
     1, 'medium',
     '√50 = √(25 · 2) = √25 · √2 = 5√2.',
     '√50 = √(25 · 2) = √25 · √2 = 5√2.',
-    '\sqrt{50} = \sqrt{25 \cdot 2} = 5\sqrt{2}',
+    NULL,
     true
   ),
   (
@@ -396,7 +397,7 @@ VALUES
     1, 'hard',
     '√12 · √27 = √324 = 18 va √36 = 6, demak 18 − 6 = 12.',
     '√12 · √27 = √324 = 18 и √36 = 6, поэтому 18 − 6 = 12.',
-    '\sqrt{12}\cdot\sqrt{27} - \sqrt{36} = 18 - 6 = 12',
+    NULL,
     true
   ),
 
@@ -412,7 +413,7 @@ VALUES
     2, 'easy',
     'Ikki tomonga 4 qo‘shib, 25 ni 5 ga bo‘lamiz.',
     'Прибавим 4 к обеим частям: 5x = 25, откуда x = 5.',
-    '5x - 4 = 21 \Rightarrow x = 5',
+    '5x - 4 = 21',
     true
   ),
   (
@@ -424,7 +425,7 @@ VALUES
     1, 'medium',
     'Ikki tomonni 3 ga ko‘paytiramiz. x + 2 = 12, demak x = 10.',
     'Умножим обе части на 3: x + 2 = 12, значит x = 10.',
-    '\frac{x + 2}{3} = 4 \Rightarrow x = 10',
+    '(x + 2) / 3 = 4',
     true
   ),
   (
@@ -436,7 +437,7 @@ VALUES
     3, 'hard',
     '(x − 2)(x − 5) = 0 ko‘rinishidan ildizlar 2 va 5.',
     'Из разложения (x − 2)(x − 5) = 0 получаем корни 2 и 5.',
-    'x^2 - 7x + 10 = (x - 2)(x - 5) = 0',
+    'x^2 - 7x + 10 = 0',
     true
   ),
 
@@ -452,7 +453,7 @@ VALUES
     0, 'easy',
     '3 × 4 − 2 = 10.',
     'Подставим x = 4: 3 × 4 − 2 = 10.',
-    'g(4) = 3(4) - 2 = 10',
+    'g(x) = 3x - 2',
     true
   ),
   (
@@ -464,7 +465,7 @@ VALUES
     2, 'medium',
     'Avval f(2) = 5. So‘ng f(5) = 11.',
     'Сначала f(2) = 5, затем f(5) = 2·5 + 1 = 11.',
-    'f(f(2)) = f(5) = 11',
+    'f(x) = 2x + 1',
     true
   ),
   (
@@ -476,7 +477,7 @@ VALUES
     1, 'hard',
     'f(a + 1) = a² + 4a + 3. Undan a² + 2a ni ayiring.',
     'f(a + 1) = a² + 4a + 3. Вычтем a² + 2a и получим 2a + 3.',
-    'f(a+1) - f(a) = 2a + 3',
+    'f(x) = x^2 + 2x',
     true
   ),
 
@@ -492,7 +493,7 @@ VALUES
     3, 'easy',
     'y o‘qidagi nuqtalarda x = 0. y = −1.',
     'На оси y координата x = 0, поэтому y = −1, точка (0, −1).',
-    'y(0) = 2(0) - 1 = -1',
+    'y = 2x - 1',
     true
   ),
   (
@@ -504,7 +505,7 @@ VALUES
     0, 'medium',
     'y ning o‘zgarishi −8, x ning o‘zgarishi 4. Qiyalik −8 / 4 = −2.',
     'Изменение y равно −8, изменение x равно 4. Угловой коэффициент: −8 / 4 = −2.',
-    'k = \frac{-4 - 4}{2 - (-2)} = -2',
+    NULL,
     true
   ),
   (
@@ -516,7 +517,7 @@ VALUES
     1, 'hard',
     '3x − 2 = −x + 6 dan x = 2, y = 4.',
     'Из 3x − 2 = −x + 6 получаем 4x = 8, x = 2 и y = 4.',
-    '3x - 2 = -x + 6 \Rightarrow (2, 4)',
+    NULL,
     true
   ),
 
@@ -532,7 +533,7 @@ VALUES
     2, 'easy',
     '6 ta natijadan 3 tasi juft (2, 4, 6), demak ehtimol 3/6 = 1/2.',
     'Из 6 равновозможных исходов чётных три (2, 4, 6), поэтому вероятность равна 3/6 = 1/2.',
-    'P = \frac{3}{6} = \frac{1}{2}',
+    NULL,
     true
   ),
   (
@@ -544,7 +545,7 @@ VALUES
     0, 'medium',
     'Yig‘indi 4 + 7 + 9 + 10 + 15 = 45, o‘rtacha 45 ÷ 5 = 9. Tartiblangan qatorning o‘rtadagi soni ham 9.',
     'Сумма равна 45, среднее 45 ÷ 5 = 9. Центральное число упорядоченного ряда также равно 9.',
-    '\bar{x} = \frac{45}{5} = 9,\quad \text{Me} = 9',
+    NULL,
     true
   ),
   (
@@ -556,7 +557,7 @@ VALUES
     1, 'hard',
     'Kombinatsiyalar soni: C(5, 2) = (5 × 4) ÷ 2 = 10.',
     'Число сочетаний: C(5, 2) = (5 × 4) ÷ 2 = 10.',
-    'C_5^2 = \frac{5 \times 4}{2} = 10',
+    NULL,
     true
   ),
 
@@ -572,7 +573,7 @@ VALUES
     1, 'easy',
     'Uchburchak ichki burchaklari yig‘indisi 180°: 180° − (45° + 65°) = 70°.',
     'Сумма углов треугольника равна 180°: 180° − (45° + 65°) = 70°.',
-    '180^\circ - (45^\circ + 65^\circ) = 70^\circ',
+    NULL,
     true
   ),
   (
@@ -584,7 +585,7 @@ VALUES
     0, 'medium',
     'Pifagor teoremasi: c = √(6² + 8²) = √(36 + 64) = √100 = 10 sm.',
     'По теореме Пифагора: c = √(6² + 8²) = √(36 + 64) = √100 = 10 см.',
-    'c = \sqrt{6^2 + 8^2} = 10',
+    NULL,
     true
   ),
   (
@@ -596,7 +597,7 @@ VALUES
     2, 'hard',
     'C = 2πr = 12π dan radius r = 6 sm. Doira yuzasi S = πr² = 36π sm².',
     'Из C = 2πr = 12π находим r = 6 см. Площадь круга S = πr² = 36π см².',
-    '2\pi r = 12\pi \Rightarrow r = 6,\quad S = \pi r^2 = 36\pi',
+    NULL,
     true
   ),
 
@@ -612,7 +613,7 @@ VALUES
     2, 'easy',
     'sin 30° = 1/2 va cos 60° = 1/2, demak 1/2 + 1/2 = 1.',
     'sin 30° = 1/2 и cos 60° = 1/2, следовательно 1/2 + 1/2 = 1.',
-    '\sin 30^\circ + \cos 60^\circ = \frac{1}{2} + \frac{1}{2} = 1',
+    NULL,
     true
   ),
   (
@@ -624,7 +625,7 @@ VALUES
     1, 'medium',
     'sin²α + cos²α = 1 ayniyatdan: cos α = √(1 − 9/25) = √(16/25) = 4/5.',
     'Из основного тождества sin²α + cos²α = 1: cos α = √(1 − 9/25) = 4/5.',
-    '\cos\alpha = \sqrt{1 - \left(\frac{3}{5}\right)^2} = \frac{4}{5}',
+    NULL,
     true
   ),
   (
@@ -636,7 +637,7 @@ VALUES
     2, 'hard',
     'Ikkilangan burchak formulasi: sin 2α = 2 sin α cos α = 2 · (3/5) · (4/5) = 24/25.',
     'По формуле двойного угла: sin 2α = 2 sin α cos α = 2 · (3/5) · (4/5) = 24/25.',
-    '\sin 2\alpha = 2\sin\alpha\cos\alpha = \frac{24}{25}',
+    NULL,
     true
   ),
 
@@ -652,7 +653,7 @@ VALUES
     0, 'easy',
     'Quvvat qoidasi bo‘yicha (x³)′ = 3x², (−4x)′ = −4 va (7)′ = 0, demak f′(x) = 3x² − 4.',
     'По степенному правилу (x³)′ = 3x², (−4x)′ = −4 и (7)′ = 0, откуда f′(x) = 3x² − 4.',
-    'f''(x) = (x^3 - 4x + 7)'' = 3x^2 - 4',
+    'f(x) = x^3 - 4x + 7',
     true
   ),
   (
@@ -664,7 +665,7 @@ VALUES
     2, 'medium',
     'f′(x) = 2x − 6. 2x − 6 = 0 tenglamadan x = 3 topiladi.',
     'f′(x) = 2x − 6. Из уравнения 2x − 6 = 0 находим x = 3.',
-    'f''(x) = 2x - 6 = 0 \Rightarrow x = 3',
+    'f(x) = x^2 - 6x + 5',
     true
   ),
   (
@@ -676,7 +677,7 @@ VALUES
     2, 'hard',
     '3x² ning antiderivativi x³. Nyuton–Leybnits formulasi: [x³]₀² = 2³ − 0³ = 8.',
     'Первообразная для 3x² равна x³. По формуле Ньютона — Лейбница: [x³]₀² = 2³ − 0³ = 8.',
-    '\int_0^2 3x^2\,dx = \left[x^3\right]_0^2 = 8',
+    NULL,
     true
   )
 ON CONFLICT (id) DO UPDATE SET
@@ -745,6 +746,17 @@ BEGIN
       OR jsonb_array_length(b.options_ru) <> jsonb_array_length(b.options)
       OR b.correct_index < 0
       OR b.correct_index >= jsonb_array_length(b.options)
+      OR (
+        b.formula_latex IS NOT NULL
+        AND (
+          position('\' IN b.formula_latex) > 0
+          OR position('=>' IN b.formula_latex) > 0
+          OR position('>' IN b.formula_latex) > 0
+          OR position('f''(' IN b.formula_latex) > 0
+          OR b.formula_latex LIKE '% = ' || (b.options->>b.correct_index)
+          OR b.formula_latex LIKE '%=' || (b.options->>b.correct_index)
+        )
+      )
     );
 
   IF v_bank_count < 48 OR v_skill_count < 16 OR v_missing_skills > 0 OR v_bad_rows > 0 THEN

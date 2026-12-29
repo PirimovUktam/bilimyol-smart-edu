@@ -76,6 +76,17 @@ SELECT pg_temp.assert_math_placement(
         OR jsonb_array_length(b.options_ru) <> jsonb_array_length(b.options)
         OR b.correct_index < 0
         OR b.correct_index >= jsonb_array_length(b.options)
+        OR (
+          b.formula_latex IS NOT NULL
+          AND (
+            position('\' IN b.formula_latex) > 0
+            OR position('=>' IN b.formula_latex) > 0
+            OR position('>' IN b.formula_latex) > 0
+            OR position('f''(' IN b.formula_latex) > 0
+            OR b.formula_latex LIKE '% = ' || (b.options->>b.correct_index)
+            OR b.formula_latex LIKE '%=' || (b.options->>b.correct_index)
+          )
+        )
       )
   ) AND NOT EXISTS (
     SELECT 1
@@ -83,7 +94,7 @@ SELECT pg_temp.assert_math_placement(
     JOIN bilimyol_private.demo_placement_question_ids d ON d.question_id = b.id
     WHERE b.course_id = 'course_math_01'
   ),
-  'all 50 course_math_01 placement items have valid uz+ru content and exclude legacy demo seeds'
+  'all 50 course_math_01 placement items have valid uz+ru content, spoiler-free formula_latex, and exclude legacy demo seeds'
 );
 
 -- 2. Adaptive difficulty check: wrong medium answer drops to easy, correct medium answer rises to hard.
@@ -164,6 +175,11 @@ BEGIN
     v_qid := v_state->'question'->>'id';
     IF (v_state->'question') ?| ARRAY['correct_index', 'explanation', 'correct_option'] THEN
       RAISE EXCEPTION 'Answer key leaked on step % for question %', i, v_qid;
+    END IF;
+    IF position('\' IN COALESCE(v_state->'question'->>'formula_latex', '')) > 0
+      OR position('=>' IN COALESCE(v_state->'question'->>'formula_latex', '')) > 0
+      OR position('>' IN COALESCE(v_state->'question'->>'formula_latex', '')) > 0 THEN
+      RAISE EXCEPTION 'Spoiler formula_latex leaked on step % for question %: %', i, v_qid, v_state->'question'->>'formula_latex';
     END IF;
     v_idx := CASE v_qid
       WHEN 'q_live_math_num_decimal' THEN 0

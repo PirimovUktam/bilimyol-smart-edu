@@ -32,7 +32,9 @@ export function useStudyPlan(
     }
     return undefined;
   };
-  const missing = pending.filter((id) => !resolveStaticFoundation(id)).join('|');
+  const unresolved = pending.filter((id) => !resolveStaticFoundation(id));
+  const waitingForPath = Boolean(courseId && !matchingPath && unresolved.length > 0);
+  const missing = waitingForPath ? '' : unresolved.join('|');
   const [fetched, setFetched] = useState<{ courseId: string; key: string; lessons: PlanLesson[] }>();
   const cached = fetched?.courseId === courseId && fetched?.key === missing ? fetched : null;
 
@@ -53,7 +55,7 @@ export function useStudyPlan(
     const lesson = resolveStaticFoundation(id) ?? cached?.lessons.find((entry) => entry.id === id);
     return lesson ? [lesson] : [];
   });
-  const loading = Boolean(missing && !cached);
+  const loading = Boolean(waitingForPath || (missing && !cached));
   const unavailable = pending.length !== foundation.length && !loading;
   const sessions = courseId && level && !loading && !unavailable
     ? buildStudyPlan(courseId, matchingPath, foundation, profile?.completedLessonIds ?? [], goal, minutes)
