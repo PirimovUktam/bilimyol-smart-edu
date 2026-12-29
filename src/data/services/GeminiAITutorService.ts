@@ -40,13 +40,18 @@ const describeEdgeError = (status: number | null): MessageKey => {
   return 'tutor.invalidRequest';
 };
 
+const resolveTutorLanguage = (language?: string): 'uz' | 'ru' | 'en' =>
+  language === 'ru' || language === 'en' ? language : 'uz';
+
 export class GeminiAITutorService implements IAITutorService {
   async explainMistake(request: AIExplanationRequest): Promise<AIExplanationResponse> {
+    const language = resolveTutorLanguage(request.language);
     const questionId = request.questionId?.trim() || undefined;
     if (isDemoRuntimeActive() || !isSupabaseConfigured) {
       const { demoAITutorService } = await import('./DemoAITutorService');
       const fb = await demoAITutorService.explainMistake({
         ...request,
+        language,
         questionId: questionId ?? '',
       });
       return { ...fb, isFallback: true };
@@ -58,6 +63,7 @@ export class GeminiAITutorService implements IAITutorService {
         body: {
           action: 'diagnose_mistake',
           ...request,
+          language,
           questionId,
         },
       });
@@ -68,13 +74,40 @@ export class GeminiAITutorService implements IAITutorService {
         );
       }
 
-      const norm = (val: string) => updatedCourseText(val, request.courseId);
+      const isUz = language === 'uz';
+      const norm = (val: string) => (isUz ? updatedCourseText(val, request.courseId) : val);
+      const fallbackTitle =
+        language === 'en'
+          ? 'Mistake review'
+          : language === 'ru'
+            ? 'Разбор ошибки'
+            : 'Xatoni tahlil qiliş';
+      const fallbackExplanation =
+        language === 'en'
+          ? `Your selected answer (${request.selectedOption}) is not correct.`
+          : language === 'ru'
+            ? `Выбранный ответ (${request.selectedOption}) неверен.`
+            : `Siz ${request.selectedOption} ni tanladingiz.`;
+      const fallbackRemediation =
+        language === 'en'
+          ? 'We recommend reviewing the topic step by step.'
+          : language === 'ru'
+            ? 'Рекомендуется повторить тему шаг за шагом.'
+            : 'Mavzuni qadamma-qadam takrorlaş tavsiya etiladi.';
+      const fallbackAction =
+        language === 'en'
+          ? 'Let’s reinforce this topic with a short practice exercise.'
+          : language === 'ru'
+            ? 'Давайте закрепим эту тему коротким упражнением.'
+            : 'Keling, uşbu mavzuni qisqa maşq bilan mustahkamlaymiz.';
+
+      const rawTutorName = data.tutorName || 'Yölçi AI';
       return {
-        tutorName: updatedUzbekSpelling(data.tutorName || 'Yölçi AI'),
-        title: norm(data.title || 'Xatoni tahlil qiliş'),
-        explanation: norm(data.explanation || `Siz ${request.selectedOption} ni tanladingiz.`),
-        remediationStep: norm(data.remediationStep || 'Mavzuni qadamma-qadam takrorlaş tavsiya etiladi.'),
-        suggestedAction: norm(data.suggestedAction || 'Keling, uşbu mavzuni qisqa maşq bilan mustahkamlaymiz.'),
+        tutorName: isUz ? updatedUzbekSpelling(rawTutorName) : rawTutorName,
+        title: norm(data.title || fallbackTitle),
+        explanation: norm(data.explanation || fallbackExplanation),
+        remediationStep: norm(data.remediationStep || fallbackRemediation),
+        suggestedAction: norm(data.suggestedAction || fallbackAction),
         motivation: typeof data.motivation === 'string' ? norm(data.motivation) : data.motivation,
         reinforcementNeeded: data.reinforcementNeeded ?? true,
         isDeterministicFallback: Boolean(data.isDeterministicFallback),
@@ -87,6 +120,7 @@ export class GeminiAITutorService implements IAITutorService {
   }
 
   async generateQuestion(request: GenerateQuestionRequest): Promise<GeneratedQuestionResponse> {
+    const language = resolveTutorLanguage(request.language);
     if (isDemoRuntimeActive() || !isSupabaseConfigured) {
       const { demoAITutorService } = await import('./DemoAITutorService');
       return demoAITutorService.getFallbackQuestion(request, request.difficulty);
@@ -97,6 +131,7 @@ export class GeminiAITutorService implements IAITutorService {
         body: {
           action: 'generate_question',
           ...request,
+          language,
         },
       });
 
@@ -106,7 +141,7 @@ export class GeminiAITutorService implements IAITutorService {
         );
       }
 
-      return normalizeUzbekData({
+      const rawQuestion: GeneratedQuestionResponse = {
         id: data.id,
         courseId: request.courseId,
         skillId: request.skillId,
@@ -115,7 +150,8 @@ export class GeminiAITutorService implements IAITutorService {
         options: data.options,
         difficulty: request.difficulty,
         isAiGenerated: Boolean(data.isAiGenerated),
-      }, request.courseId);
+      };
+      return language === 'uz' ? normalizeUzbekData(rawQuestion, request.courseId) : rawQuestion;
     } catch (err) {
       if (err instanceof GeminiAIServiceError) throw err;
       throw new GeminiAIServiceError('tutor.networkError');
@@ -123,6 +159,7 @@ export class GeminiAITutorService implements IAITutorService {
   }
 
   async generateReinforcement(request: GenerateReinforcementRequest): Promise<GeneratedQuestionResponse> {
+    const language = resolveTutorLanguage(request.language);
     if (isDemoRuntimeActive() || !isSupabaseConfigured) {
       const { demoAITutorService } = await import('./DemoAITutorService');
       return demoAITutorService.getFallbackQuestion(request, 'easy');
@@ -133,6 +170,7 @@ export class GeminiAITutorService implements IAITutorService {
         body: {
           action: 'generate_reinforcement',
           ...request,
+          language,
         },
       });
 
@@ -142,7 +180,7 @@ export class GeminiAITutorService implements IAITutorService {
         );
       }
 
-      return normalizeUzbekData({
+      const rawReinforcement: GeneratedQuestionResponse = {
         id: data.id,
         courseId: request.courseId,
         skillId: request.skillId,
@@ -151,7 +189,10 @@ export class GeminiAITutorService implements IAITutorService {
         options: data.options,
         difficulty: 'easy',
         isAiGenerated: Boolean(data.isAiGenerated),
-      }, request.courseId);
+      };
+      return language === 'uz'
+        ? normalizeUzbekData(rawReinforcement, request.courseId)
+        : rawReinforcement;
     } catch (err) {
       if (err instanceof GeminiAIServiceError) throw err;
       throw new GeminiAIServiceError('tutor.networkError');
@@ -159,9 +200,10 @@ export class GeminiAITutorService implements IAITutorService {
   }
 
   async generateLesson(request: GenerateLessonRequest): Promise<GeneratedLessonResponse> {
+    const language = resolveTutorLanguage(request.language);
     if (isDemoRuntimeActive() || !isSupabaseConfigured) {
       const { demoAITutorService } = await import('./DemoAITutorService');
-      return demoAITutorService.generateLesson(request);
+      return demoAITutorService.generateLesson({ ...request, language });
     }
 
     try {
@@ -169,13 +211,14 @@ export class GeminiAITutorService implements IAITutorService {
         body: {
           action: 'generate_lesson',
           ...request,
+          language,
         },
       });
 
       if (error) {
         const status = extractStatus(error);
         if (status !== null && status >= 400) {
-          // Auth / rate-limit / server failures: surface a clear Uzbek error
+          // Auth / rate-limit / server failures: surface a clear localized error
           // so the UI can offer retry instead of showing fake AI success.
           throw new GeminiAIServiceError(describeEdgeError(status));
         }
@@ -206,7 +249,9 @@ export class GeminiAITutorService implements IAITutorService {
         model: data.model || 'gemini-3.6-flash',
         isDeterministicFallback: Boolean(data.isDeterministicFallback),
       };
-      return request.language === 'ru' ? rawLesson : normalizeUzbekData(rawLesson, data.courseId || request.courseId);
+      return language === 'uz'
+        ? normalizeUzbekData(rawLesson, data.courseId || request.courseId)
+        : rawLesson;
     } catch (err) {
       if (err instanceof GeminiAIServiceError) throw err;
       throw new GeminiAIServiceError('tutor.networkError');
@@ -214,12 +259,18 @@ export class GeminiAITutorService implements IAITutorService {
   }
 
   async askTutor(request: AskTutorRequest): Promise<AskTutorResponse> {
+    const language = resolveTutorLanguage(request.language);
     const message = request.message.trim();
     const questionId = request.questionId?.trim() || undefined;
     if (!message) {
       return {
         tutorName: 'Yölçi AI',
-        answer: request.language === 'ru' ? 'Пожалуйста, напишите ваш вопрос.' : 'Iltimos, savolingizni yozing.',
+        answer:
+          language === 'ru'
+            ? 'Пожалуйста, напишите ваш вопрос.'
+            : language === 'en'
+              ? 'Please enter your question.'
+              : 'Iltimos, savolingizni yozing.',
         isAiGenerated: false,
         isDeterministicFallback: true,
       };
@@ -231,7 +282,7 @@ export class GeminiAITutorService implements IAITutorService {
 
     if (isDemoRuntimeActive() || !isSupabaseConfigured) {
       const { demoAITutorService } = await import('./DemoAITutorService');
-      return demoAITutorService.askTutor({ ...request, questionId });
+      return demoAITutorService.askTutor({ ...request, language, questionId });
     }
 
     try {
@@ -239,6 +290,7 @@ export class GeminiAITutorService implements IAITutorService {
         body: {
           action: 'askTutor',
           ...request,
+          language,
           questionId,
           message,
         },
@@ -250,15 +302,16 @@ export class GeminiAITutorService implements IAITutorService {
         );
       }
 
+      const isUz = language === 'uz';
       const rawAnswer = data.answer;
-      const answer =
-        request.language === 'ru'
-          ? rawAnswer
-          : request.courseId
-            ? updatedCourseText(rawAnswer, request.courseId)
-            : updatedUzbekSpelling(rawAnswer);
+      const answer = isUz
+        ? request.courseId
+          ? updatedCourseText(rawAnswer, request.courseId)
+          : updatedUzbekSpelling(rawAnswer)
+        : rawAnswer;
+      const rawTutorName = data.tutorName || 'Yölçi AI';
       return {
-        tutorName: updatedUzbekSpelling(data.tutorName || 'Yölçi AI'),
+        tutorName: isUz ? updatedUzbekSpelling(rawTutorName) : rawTutorName,
         answer,
         isAiGenerated: Boolean(data.isAiGenerated),
         isDeterministicFallback: Boolean(data.isDeterministicFallback),

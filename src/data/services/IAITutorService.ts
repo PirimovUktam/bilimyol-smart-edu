@@ -8,7 +8,7 @@ export interface AIExplanationRequest {
   selectedOption: string;
   correctOption?: string;
   learnerName?: string;
-  language?: 'uz' | 'ru';
+  language?: 'uz' | 'ru' | 'en';
   lessonId?: string;
   learnerScore?: number;
   recentMistakes?: string[];
@@ -31,6 +31,7 @@ export interface GenerateQuestionRequest {
   skillId: string;
   skillName?: string;
   difficulty: 'easy' | 'medium' | 'hard';
+  language?: 'uz' | 'ru' | 'en';
   learnerScore?: number;
   recentMistakes?: string[];
 }
@@ -53,6 +54,7 @@ export interface GenerateReinforcementRequest {
   skillName?: string;
   misconceptionTitle?: string;
   previousQuestionText?: string;
+  language?: 'uz' | 'ru' | 'en';
 }
 
 export interface GenerateLessonRequest {

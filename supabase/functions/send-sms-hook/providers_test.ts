@@ -327,3 +327,77 @@ Deno.test('buildProviderFromEnv wires shared TokenCache into EskizProvider so to
   assertEquals(loginCalls, 3);
   assertEquals(await cache.get('eskiz'), 'cached_tok_3');
 });
+
+Deno.test('EskizProvider refreshes expired token on the same instance before calling Eskiz SMS send', async () => {
+  // Case A: same provider instance backed by an expiring TokenCache
+  {
+    let now = 1_750_000_000_000;
+    let loginCalls = 0;
+    const sentAuthHeaders: string[] = [];
+    const cache = new InMemoryTokenCache(() => now);
+    const provider = new EskizProvider({
+      email: 'ops@example.invalid',
+      password: 'fixture-password',
+      cache,
+      nowMs: () => now,
+      fetcher: (input, init) => {
+        const url = String(input);
+        if (url.endsWith('/api/auth/login')) {
+          loginCalls++;
+          return Promise.resolve(
+            new Response(JSON.stringify({ data: { token: `cache_tok_${loginCalls}` } }), { status: 200 }),
+          );
+        }
+        const auth = ((init as RequestInit | undefined)?.headers as Record<string, string>)?.Authorization ?? '';
+        sentAuthHeaders.push(auth);
+        return Promise.resolve(new Response(JSON.stringify({ id: 'sms_ok' }), { status: 200 }));
+      },
+    });
+
+    assertEquals((await provider.sendOtp('+998901234567', '111111')).ok, true);
+    assertEquals(loginCalls, 1);
+    assertEquals(sentAuthHeaders, ['Bearer cache_tok_1']);
+
+    // Advance past 29-day TTL; the SAME provider instance must re-login BEFORE calling sms/send.
+    now += 30 * 24 * 60 * 60 * 1000;
+    assertEquals((await provider.sendOtp('+998901234567', '222222')).ok, true);
+    assertEquals(loginCalls, 2);
+    assertEquals(sentAuthHeaders, ['Bearer cache_tok_1', 'Bearer cache_tok_2']);
+  }
+
+  // Case B: same provider instance without external cache still expires its in-memory token by TTL
+  {
+    let now = 1_750_000_000_000;
+    let loginCalls = 0;
+    const sentAuthHeaders: string[] = [];
+    const provider = new EskizProvider({
+      email: 'ops@example.invalid',
+      password: 'fixture-password',
+      nowMs: () => now,
+      fetcher: (input, init) => {
+        const url = String(input);
+        if (url.endsWith('/api/auth/login')) {
+          loginCalls++;
+          return Promise.resolve(
+            new Response(JSON.stringify({ data: { token: `mem_tok_${loginCalls}` } }), { status: 200 }),
+          );
+        }
+        const auth = ((init as RequestInit | undefined)?.headers as Record<string, string>)?.Authorization ?? '';
+        sentAuthHeaders.push(auth);
+        return Promise.resolve(new Response(JSON.stringify({ id: 'sms_ok' }), { status: 200 }));
+      },
+    });
+
+    assertEquals((await provider.sendOtp('+998901234567', '333333')).ok, true);
+    assertEquals(loginCalls, 1);
+    // Within TTL: reuses memoryToken without extra login
+    now += 10 * 24 * 60 * 60 * 1000;
+    assertEquals((await provider.sendOtp('+998901234567', '444444')).ok, true);
+    assertEquals(loginCalls, 1);
+    // Past 29-day TTL: refreshes BEFORE sending
+    now += 20 * 24 * 60 * 60 * 1000;
+    assertEquals((await provider.sendOtp('+998901234567', '555555')).ok, true);
+    assertEquals(loginCalls, 2);
+    assertEquals(sentAuthHeaders, ['Bearer mem_tok_1', 'Bearer mem_tok_1', 'Bearer mem_tok_2']);
+  }
+});

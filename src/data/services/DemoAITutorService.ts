@@ -112,6 +112,19 @@ export class DemoAITutorService implements IAITutorService {
     }
 
     // Generic pedagogical fallback for any other question
+    if (request.language === 'en') {
+      const correctLineEn = request.correctOption
+        ? `Correct answer: ${request.correctOption}.`
+        : '';
+      return {
+        tutorName: 'Yölçi AI',
+        title: 'Mistake review',
+        explanation: `Your selected answer (${request.selectedOption}) is not correct. ${correctLineEn}`.trim(),
+        remediationStep: 'Review the solution step by step to solidify this topic.',
+        suggestedAction: 'Let’s reinforce this skill with a short practice exercise.',
+        isDeterministicFallback: true,
+      };
+    }
     if (request.language === 'ru') {
       const correctLineRu = request.correctOption
         ? `Правильный ответ: ${request.correctOption}.`

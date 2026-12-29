@@ -20,8 +20,36 @@ class AITutorUnavailableException implements Exception {
   String toString() => message;
 }
 
+typedef TutorFunctionInvoker =
+    Future<FunctionResponse> Function(
+      String functionName, {
+      Map<String, String>? headers,
+      Object? body,
+    });
+
 class SupabaseAITutorService implements IAITutorService {
+  @visibleForTesting
+  final TutorFunctionInvoker? invokeOverride;
   DemoAITutorService? _fallbackService;
+
+  SupabaseAITutorService({@visibleForTesting this.invokeOverride});
+
+  static String normalizeLanguage(String? language) =>
+      language == 'ru' || language == 'en' ? language! : 'uz';
+
+  Future<FunctionResponse> _invokeTutor(Map<String, dynamic> body) {
+    final override = invokeOverride;
+    if (override != null) {
+      return override('yolchi-tutor', body: body);
+    }
+    final client = Supabase.instance.client;
+    final token = client.auth.currentSession?.accessToken;
+    return client.functions.invoke(
+      'yolchi-tutor',
+      headers: token != null ? {'Authorization': 'Bearer $token'} : {},
+      body: body,
+    );
+  }
 
   DemoAITutorService _requireFallbackService({String language = 'uz'}) {
     if (!SupabaseConfig.kIncludeInMemoryBanks) {
@@ -155,21 +183,22 @@ class SupabaseAITutorService implements IAITutorService {
     Map<String, dynamic> data,
     AIExplanationRequest request,
   ) {
-    final isRu = request.language == 'ru';
-    final s = AppStrings.forCode(request.language);
+    final lang = normalizeLanguage(request.language);
+    final isUz = lang == 'uz';
+    final s = AppStrings.forCode(lang);
     String pickField(String key, String fallback) {
       final raw = data[key];
       if (raw == null) return fallback;
       final str = raw.toString();
-      return isRu ? str : updatedCourseText(str, request.courseId);
+      return isUz ? updatedCourseText(str, request.courseId) : str;
     }
 
     final rawTutorName = data['tutorName'];
     final tutorName = rawTutorName == null
         ? 'Yölçi AI'
-        : (isRu
-              ? rawTutorName.toString()
-              : updatedUzbekSpelling(rawTutorName.toString()));
+        : (isUz
+              ? updatedUzbekSpelling(rawTutorName.toString())
+              : rawTutorName.toString());
 
     return AIExplanationResponse(
       tutorName: tutorName,
@@ -213,30 +242,23 @@ class SupabaseAITutorService implements IAITutorService {
   Future<AIExplanationResponse> explainMistake(
     AIExplanationRequest request,
   ) async {
-    final isRu = request.language == 'ru';
-    final s = AppStrings.forCode(request.language);
+    final lang = normalizeLanguage(request.language);
+    final isRu = lang == 'ru';
+    final s = AppStrings.forCode(lang);
     try {
-      final client = Supabase.instance.client;
-      final session = client.auth.currentSession;
-      final token = session?.accessToken;
-
-      final res = await client.functions.invoke(
-        'yolchi-tutor',
-        headers: token != null ? {'Authorization': 'Bearer $token'} : {},
-        body: {
-          'action': 'diagnose_mistake',
-          'courseId': request.courseId,
-          'skillId': request.skillId,
-          'questionId': request.questionId,
-          'questionText': request.questionText,
-          'selectedOption': request.selectedOption,
-          'correctOption': request.correctOption,
-          'learnerName': request.learnerName,
-          if (request.lessonId != null) 'lessonId': request.lessonId,
-          if (request.topic != null) 'topic': request.topic,
-          'language': isRu ? 'ru' : 'uz',
-        },
-      );
+      final res = await _invokeTutor({
+        'action': 'diagnose_mistake',
+        'courseId': request.courseId,
+        'skillId': request.skillId,
+        'questionId': request.questionId,
+        'questionText': request.questionText,
+        'selectedOption': request.selectedOption,
+        'correctOption': request.correctOption,
+        'learnerName': request.learnerName,
+        if (request.lessonId != null) 'lessonId': request.lessonId,
+        if (request.topic != null) 'topic': request.topic,
+        'language': lang,
+      });
 
       if (res.status >= 400) {
         throw mapHttpStatus(
@@ -286,33 +308,28 @@ class SupabaseAITutorService implements IAITutorService {
   Future<GeneratedLessonResponse> generateLesson(
     GenerateLessonRequest request,
   ) async {
-    final isRu = request.language == 'ru';
-    final s = AppStrings.forCode(request.language);
+    final lang = normalizeLanguage(request.language);
+    final isRu = lang == 'ru';
+    final isUz = lang == 'uz';
+    final s = AppStrings.forCode(lang);
     try {
-      final client = Supabase.instance.client;
-      final session = client.auth.currentSession;
-      final token = session?.accessToken;
-
-      final res = await client.functions.invoke(
-        'yolchi-tutor',
-        headers: token != null ? {'Authorization': 'Bearer $token'} : {},
-        body: {
-          'action': 'generate_lesson',
-          'courseId': request.courseId,
-          'skillId': request.skillId,
-          'topic': request.topic,
-          'level': request.level,
-          'difficulty': request.difficulty,
-          'questionCount': request.questionCount ?? 5,
-          'learnerScore': request.learnerScore,
-        },
-      );
+      final res = await _invokeTutor({
+        'action': 'generate_lesson',
+        'courseId': request.courseId,
+        'skillId': request.skillId,
+        'topic': request.topic,
+        'level': request.level,
+        'difficulty': request.difficulty,
+        'questionCount': request.questionCount ?? 5,
+        'learnerScore': request.learnerScore,
+        'language': lang,
+      });
 
       if (res.status >= 400) {
         throw mapHttpStatus(
           res.status,
           isRu: isRu,
-          language: request.language,
+          language: lang,
           details: res.data,
         );
       }
@@ -322,9 +339,11 @@ class SupabaseAITutorService implements IAITutorService {
           data is Map<String, dynamic> &&
           data['title'] != null) {
         final courseId = (data['courseId'] ?? request.courseId).toString();
-        final normData = Map<String, dynamic>.from(
-          normalizeUzbekJson(data, courseId: courseId) as Map,
-        );
+        final normData = isUz
+            ? Map<String, dynamic>.from(
+                normalizeUzbekJson(data, courseId: courseId) as Map,
+              )
+            : data;
         return GeneratedLessonResponse(
           lessonId: normData['lessonId'] ?? 'lesson_gen_${request.skillId}',
           courseId: courseId,
@@ -332,7 +351,13 @@ class SupabaseAITutorService implements IAITutorService {
           topic: normData['topic'] ?? (request.topic ?? request.skillId),
           level: normData['level'] ?? (request.level ?? 'intermediate'),
           difficulty: normData['difficulty'] ?? (request.difficulty ?? 'medium'),
-          title: normData['title'] ?? 'Interaktiv dars',
+          title:
+              normData['title'] ??
+              s.pick(
+                uz: 'Interaktiv dars',
+                ru: 'Интерактивный урок',
+                en: 'Interactive lesson',
+              ),
           summary: normData['summary'] ?? '',
           objective: normData['objective'] ?? '',
           estimatedMinutes: normData['estimatedMinutes'] ?? 15,
@@ -375,8 +400,10 @@ class SupabaseAITutorService implements IAITutorService {
 
   @override
   Future<AskTutorResponse> askTutor(AskTutorRequest request) async {
-    final isRu = request.language == 'ru';
-    final s = AppStrings.forCode(request.language);
+    final lang = normalizeLanguage(request.language);
+    final isRu = lang == 'ru';
+    final isUz = lang == 'uz';
+    final s = AppStrings.forCode(lang);
     final message = request.message.trim();
     if (message.isEmpty) {
       throw AITutorUnavailableException(
@@ -389,41 +416,33 @@ class SupabaseAITutorService implements IAITutorService {
     }
 
     try {
-      final client = Supabase.instance.client;
-      final session = client.auth.currentSession;
-      final token = session?.accessToken;
-
-      final res = await client.functions.invoke(
-        'yolchi-tutor',
-        headers: token != null ? {'Authorization': 'Bearer $token'} : {},
-        body: {
-          'action': 'askTutor',
-          'message': message,
-          'courseId': request.courseId,
-          'skillId': request.skillId,
-          'lessonId': request.lessonId,
-          'topic': request.topic,
-          if (request.questionId != null) 'questionId': request.questionId,
-          if (request.questionPrompt != null)
-            'questionPrompt': request.questionPrompt,
-          if (request.questionSkillId != null)
-            'questionSkillId': request.questionSkillId,
-          if (request.learnerScore != null) 'learnerScore': request.learnerScore,
-          if (request.recentMistakes.isNotEmpty)
-            'recentMistakes': request.recentMistakes,
-          'language': isRu ? 'ru' : 'uz',
-          'history': [
-            for (final turn in request.history)
-              {'sender': turn.sender, 'text': turn.text},
-          ],
-        },
-      );
+      final res = await _invokeTutor({
+        'action': 'askTutor',
+        'message': message,
+        'courseId': request.courseId,
+        'skillId': request.skillId,
+        'lessonId': request.lessonId,
+        'topic': request.topic,
+        if (request.questionId != null) 'questionId': request.questionId,
+        if (request.questionPrompt != null)
+          'questionPrompt': request.questionPrompt,
+        if (request.questionSkillId != null)
+          'questionSkillId': request.questionSkillId,
+        if (request.learnerScore != null) 'learnerScore': request.learnerScore,
+        if (request.recentMistakes.isNotEmpty)
+          'recentMistakes': request.recentMistakes,
+        'language': lang,
+        'history': [
+          for (final turn in request.history)
+            {'sender': turn.sender, 'text': turn.text},
+        ],
+      });
 
       if (res.status >= 400) {
         throw mapHttpStatus(
           res.status,
           isRu: isRu,
-          language: request.language,
+          language: lang,
           details: res.data,
         );
       }
@@ -436,15 +455,15 @@ class SupabaseAITutorService implements IAITutorService {
           (data['answer'] as String).trim().isNotEmpty) {
         final rawAns = data['answer'] as String;
         final cid = request.courseId;
-        final ans = isRu
-            ? rawAns
-            : (cid != null && cid.isNotEmpty
+        final ans = isUz
+            ? (cid != null && cid.isNotEmpty
                   ? updatedCourseText(rawAns, cid)
-                  : updatedUzbekSpelling(rawAns));
+                  : updatedUzbekSpelling(rawAns))
+            : rawAns;
         return AskTutorResponse(
-          tutorName: isRu
-              ? (data['tutorName'] ?? 'Yölçi AI')
-              : updatedUzbekSpelling((data['tutorName'] ?? 'Yölçi AI').toString()),
+          tutorName: isUz
+              ? updatedUzbekSpelling((data['tutorName'] ?? 'Yölçi AI').toString())
+              : (data['tutorName'] ?? 'Yölçi AI').toString(),
           answer: ans,
           isAiGenerated: data['isAiGenerated'] == true,
           isDeterministicFallback: data['isDeterministicFallback'] == true,

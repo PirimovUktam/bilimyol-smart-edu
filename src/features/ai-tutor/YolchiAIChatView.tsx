@@ -1,6 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
 import { getLocalizedCourseTitle } from '@/core/locales/courseLocalization';
-import { toContentLanguage } from '@/core/preferences/preferences';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type FormEvent } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import { ArrowDown, ArrowRight, BookOpen, HelpCircle, Lightbulb, Plus, RefreshCw, Send, MessagesSquare, BookMarked } from 'lucide-react';
@@ -8,7 +7,7 @@ import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useLessonStore } from '@/app/store/useLessonStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { readTutorHistory, writeTutorHistory, type TutorMessage } from '@/core/runtime/tutorHistory';
 import { GeminiAITutorService, GeminiAIServiceError } from '@/data/services/GeminiAITutorService';
 import type { MessageKey } from '@/core/locales/messages';
@@ -227,7 +226,7 @@ export function TutorConversation({
       const normalizedQuestionId = questionId?.trim() || undefined;
       const response = await tutor.askTutor({
         message: text,
-        language: isDemoMode ? language : toContentLanguage(language),
+        language,
         courseId,
         skillId,
         lessonId,
