@@ -1,5 +1,5 @@
-import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
+import { getLocalizedCourseTitle } from '@/core/locales/courseLocalization';
 import { toContentLanguage } from '@/core/preferences/preferences';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type FormEvent } from 'react';
 import { AnimatePresence } from 'framer-motion';
@@ -21,25 +21,18 @@ import { YolchiAIMascot } from '@/presentation/components/YolchiAIMascot';
 
 const tutor = new GeminiAITutorService();
 const time = new Intl.DateTimeFormat('uz-Latn', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Tashkent' });
-const prompts = [
-  { get title() { return t('tutor.explain'); }, icon: Lightbulb },
-  { get title() { return t('tutor.example'); }, icon: BookOpen },
-  { get title() { return t('tutor.quiz'); }, icon: HelpCircle },
-];
-const TURKISH_ROLEPLAY_PROMPTS_UZ = [
-  { title: '☕ Kafeda: «Bir Türk kahvesi lütfen» — rol öyini boşlaylik', icon: MessagesSquare },
-  { title: '🛍️ Dökonda: narx söraş va savdolaşiş dialogi', icon: MessagesSquare },
-  { title: '✈️ Aeroport va mehmonxonada röyxatdan ötiş suhbati', icon: MessagesSquare },
-  { title: '💼 Iş suhbati / Universitetda özimni taniştiriş', icon: BookOpen },
-  { title: '🎓 TYS Konuşma (B2–C1): fikr bildiriş va 5 bosqiçli tahlil', icon: HelpCircle },
-];
-const TURKISH_ROLEPLAY_PROMPTS_RU = [
-  { title: '☕ В кафе: ролевая игра «Bir Türk kahvesi lütfen»', icon: MessagesSquare },
-  { title: '🛍️ В магазине: диалог о цене и размерах на турецком', icon: MessagesSquare },
-  { title: '✈️ Аэропорт и отель: регистрация и вопросы по-турецки', icon: MessagesSquare },
-  { title: '💼 Собеседование / Университет: рассказ о себе на турецком', icon: BookOpen },
-  { title: '🎓 TYS Konuşma (B2–C1): монолог и разбор ошибок по 5 шагам', icon: HelpCircle },
-];
+const PROMPT_SPECS = [
+  { key: 'tutor.explain', icon: Lightbulb },
+  { key: 'tutor.example', icon: BookOpen },
+  { key: 'tutor.quiz', icon: HelpCircle },
+] as const;
+const TURKISH_ROLEPLAY_SPECS = [
+  { key: 'tutor.turkishRoleplay1', icon: MessagesSquare },
+  { key: 'tutor.turkishRoleplay2', icon: MessagesSquare },
+  { key: 'tutor.turkishRoleplay3', icon: MessagesSquare },
+  { key: 'tutor.turkishRoleplay4', icon: BookOpen },
+  { key: 'tutor.turkishRoleplay5', icon: HelpCircle },
+] as const;
 
 export function YolchiAIChatView({
   onStartLesson,
@@ -95,7 +88,7 @@ export function YolchiAIChatView({
         key={conversation}
         conversation={conversation}
         courseId={courseId}
-        courseTitle={course?.title}
+        courseTitle={course ? getLocalizedCourseTitle(course, t) : undefined}
         skillId={skillId}
         lessonId={activeLesson?.id ?? node?.targetLessonId}
         topic={topic}
@@ -143,9 +136,9 @@ export function TutorConversation({
   compact?: boolean;
 }) {
   const { t, language } = useTranslation();
-  const activePrompts = courseId === 'course_turkish_01'
-    ? (language === 'ru' ? TURKISH_ROLEPLAY_PROMPTS_RU : TURKISH_ROLEPLAY_PROMPTS_UZ)
-    : prompts;
+  const activePrompts = (courseId === 'course_turkish_01' ? TURKISH_ROLEPLAY_SPECS : PROMPT_SPECS).map(
+    ({ key, icon }) => ({ title: t(key), icon }),
+  );
   const [messages, setMessages] = useState(() => readTutorHistory(conversation));
   const [draft, setDraft] = useState('');
   const [waiting, setWaiting] = useState(false);
@@ -404,6 +397,8 @@ export function TutorConversation({
           <div className="flex items-end gap-2.5">
             <textarea
               ref={input}
+              id={compact ? 'yolchi-panel-prompt' : 'yolchi-chat-prompt'}
+              name="yolchiPrompt"
               aria-label={t('tutor.questionLabel')}
               rows={2}
               maxLength={4000}

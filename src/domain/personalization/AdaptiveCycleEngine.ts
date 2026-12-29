@@ -8,6 +8,7 @@ import { Skill } from '../entities/Skill';
 import { SkillScore } from '../entities/SkillScore';
 import { SkillScoringEngine } from './SkillScoringEngine';
 import { formatCount } from '@/core/locales/pluralize';
+import { getLocalizedSkillName } from '@/core/locales/courseLocalization';
 
 export type AdaptiveStepId = 1 | 2 | 3 | 4 | 5;
 export type AdaptiveStepKey = 'diagnostic' | 'profile' | 'path' | 'practice' | 'progress';
@@ -123,6 +124,11 @@ function resolveActiveNode(roadmap: LearningPath | null | undefined): LearningPa
   );
 }
 
+function localizedNodeTitle(node: LearningPathNode | null | undefined, language: AdaptiveLanguage): string | null {
+  if (!node) return null;
+  return language === 'ru' && node.titleRu ? node.titleRu : node.title;
+}
+
 /**
  * Pure domain engine implementing BilimYöl's 5-step Adaptive Learning Cycle,
  * 6-input Explainable AI transparent reasoning, and cycle effectiveness metrics.
@@ -152,8 +158,10 @@ export class AdaptiveCycleEngine {
         lowestScoreObj.score < 100
     );
     const weakestSkill = hasActionableWeakest ? lowestSkill : null;
+    const weakestSkillLabel = weakestSkill ? getLocalizedSkillName(weakestSkill, language) : null;
     const weakestScoreObj = hasActionableWeakest ? lowestScoreObj : null;
     const activeNode = resolveActiveNode(roadmap);
+    const activeNodeLabel = localizedNodeTitle(activeNode, language);
     const needsReinforcement =
       weakScores.length > 0 || Boolean(activeNode && (activeNode.isReinforcement || activeNode.status === 'reinforcement'));
 
@@ -241,8 +249,8 @@ export class AdaptiveCycleEngine {
         code: '03',
         key: 'path',
         status: stepStatus(3, hasPathSelected),
-        metricLabel: activeNode
-          ? activeNode.title
+        metricLabel: activeNodeLabel
+          ? activeNodeLabel
           : language === 'ru'
           ? 'Подбирается шаг'
           : language === 'en'
@@ -256,10 +264,10 @@ export class AdaptiveCycleEngine {
         status: stepStatus(4, hasPracticeActivity),
         metricLabel: needsReinforcement
           ? language === 'ru'
-            ? `Закрепление: ${weakestSkill?.name ?? 'слабая тема'}`
+            ? `Закрепление: ${weakestSkillLabel ?? 'слабая тема'}`
             : language === 'en'
-            ? `Practice: ${weakestSkill?.name ?? 'focus topic'}`
-            : `Mustahkamlaş: ${weakestSkill?.name ?? 'zaif mavzu'}`
+            ? `Practice: ${weakestSkillLabel ?? 'focus topic'}`
+            : `Mustahkamlaş: ${weakestSkillLabel ?? 'zaif mavzu'}`
           : language === 'ru'
           ? `Выполнено: ${completedLessonsCount + completedReinforcementsCount}`
           : language === 'en'
@@ -300,34 +308,34 @@ export class AdaptiveCycleEngine {
         : language === 'en'
         ? 'Your personalized next step updates automatically once you complete a diagnostic or first lesson.'
         : 'Diagnostika yoki ilk dars natijasi profilga yozilişi bilan keyingi şaxsiy qadam avtomatik yangilanadi.'
-      : needsReinforcement && weakestSkill
+      : needsReinforcement && weakestSkillLabel
       ? language === 'ru'
-        ? `По теме «${weakestSkill.name}» зафиксировано ${weakestScoreObj?.score ?? 0}% — следующим шагом добавлено закрепление.`
+        ? `По теме «${weakestSkillLabel}» зафиксировано ${weakestScoreObj?.score ?? 0}% — следующим шагом добавлено закрепление.`
         : language === 'en'
-        ? `"${weakestSkill.name}" scored ${weakestScoreObj?.score ?? 0}% — a reinforcement exercise was selected next.`
-        : `"${weakestSkill.name}" mavzusida ${weakestScoreObj?.score ?? 0}% körsatkiç qayd etildi — şu sababli keyingi qadam sifatida mustahkamlaş maşqi tanlandi.`
-      : hasTargetedPractice && weakestSkill
+        ? `"${weakestSkillLabel}" scored ${weakestScoreObj?.score ?? 0}% — a reinforcement exercise was selected next.`
+        : `"${weakestSkillLabel}" mavzusida ${weakestScoreObj?.score ?? 0}% körsatkiç qayd etildi — şu sababli keyingi qadam sifatida mustahkamlaş maşqi tanlandi.`
+      : hasTargetedPractice && weakestSkillLabel
       ? language === 'ru'
-        ? `Тема «${weakestSkill.name}» на уровне ${weakestScoreObj?.score ?? 0}% (50–69%) — рекомендуем целевую практику до 70%+.`
+        ? `Тема «${weakestSkillLabel}» на уровне ${weakestScoreObj?.score ?? 0}% (50–69%) — рекомендуем целевую практику до 70%+.`
         : language === 'en'
-        ? `"${weakestSkill.name}" is at ${weakestScoreObj?.score ?? 0}% (50–69%) — targeted practice is recommended to reach 70%+.`
-        : `"${weakestSkill.name}" mavzusi ${weakestScoreObj?.score ?? 0}% (50–69%) darajada — 70%+ mustahkam natija uçun maqsadli maşq tavsiya qilindi.`
+        ? `"${weakestSkillLabel}" is at ${weakestScoreObj?.score ?? 0}% (50–69%) — targeted practice is recommended to reach 70%+.`
+        : `"${weakestSkillLabel}" mavzusi ${weakestScoreObj?.score ?? 0}% (50–69%) darajada — 70%+ mustahkam natija uçun maqsadli maşq tavsiya qilindi.`
       : language === 'ru'
-      ? `Оценённые навыки достигли ${overall}% — открыт следующий шаг «${activeNode?.title ?? 'следующая тема'}».`
+      ? `Оценённые навыки достигли ${overall}% — открыт следующий шаг «${activeNodeLabel ?? 'следующая тема'}».`
       : language === 'en'
-      ? `Assessed skills reached ${overall}% — your next step "${activeNode?.title ?? 'next topic'}" is ready.`
-      : `Sönggi natijalar asosida baholangan könikmalar ${overall}% ga yetdi va navbatdagi bosqiç "${activeNode?.title ?? 'keyingi mavzu'}" oçildi.`;
+      ? `Assessed skills reached ${overall}% — your next step "${activeNodeLabel ?? 'next topic'}" is ready.`
+      : `Sönggi natijalar asosida baholangan könikmalar ${overall}% ga yetdi va navbatdagi bosqiç "${activeNodeLabel ?? 'keyingi mavzu'}" oçildi.`;
 
     return {
       activeStep,
       steps,
       loopUpdateSummary,
-      weakestSkillName: weakestSkill?.name ?? null,
+      weakestSkillName: weakestSkillLabel,
       weakestScore: weakestScoreObj?.score ?? null,
       strongSkillsCount: strongScores.length,
       weakSkillsCount: weakScores.length,
       needsReinforcement,
-      activeNodeTitle: activeNode?.title ?? null,
+      activeNodeTitle: activeNodeLabel,
     };
   }
 
@@ -343,6 +351,7 @@ export class AdaptiveCycleEngine {
       : (profile?.completedLessonIds.length ?? 0);
     const streakDays = profile?.streakDays ?? 0;
     const activeNode = resolveActiveNode(roadmap);
+    const activeNodeLabel = localizedNodeTitle(activeNode, language);
 
     const speedLabel =
       completedCount >= 4 || streakDays >= 5
@@ -371,21 +380,22 @@ export class AdaptiveCycleEngine {
       lowestSkill && lowestScoreObj && lowestScoreObj.score >= ADAPTIVE_THRESHOLDS.STANDARD_MIN
     );
 
-    const skillProfileValue = hasWeakSkill && lowestSkill
+    const lowestSkillLabel = lowestSkill ? getLocalizedSkillName(lowestSkill, language) : null;
+    const skillProfileValue = hasWeakSkill && lowestSkillLabel
       ? language === 'ru'
-        ? `Фокус: ${lowestSkill.name}`
+        ? `Фокус: ${lowestSkillLabel}`
         : language === 'en'
-        ? `Focus: ${lowestSkill.name}`
-        : `Fokus: ${lowestSkill.name}`
-      : hasDevelopingSkill && lowestSkill
+        ? `Focus: ${lowestSkillLabel}`
+        : `Fokus: ${lowestSkillLabel}`
+      : hasDevelopingSkill && lowestSkillLabel
       ? language === 'ru'
-        ? `Укрепить: ${lowestSkill.name}`
+        ? `Укрепить: ${lowestSkillLabel}`
         : language === 'en'
-        ? `Strengthen: ${lowestSkill.name}`
-        : `Mustahkamlaş: ${lowestSkill.name}`
-      : hasOnlyStrongSkills && lowestSkill && lowestScoreObj
+        ? `Strengthen: ${lowestSkillLabel}`
+        : `Mustahkamlaş: ${lowestSkillLabel}`
+      : hasOnlyStrongSkills && lowestSkillLabel && lowestScoreObj
       ? scoreValues.length === 1
-        ? `${lowestSkill.name} (${lowestScoreObj.score}%)`
+        ? `${lowestSkillLabel} (${lowestScoreObj.score}%)`
         : language === 'ru'
         ? `Сильный старт (${scoreValues.length})`
         : language === 'en'
@@ -409,12 +419,12 @@ export class AdaptiveCycleEngine {
         : language === 'en'
         ? `Current score is ${lowestScoreObj.score}% — targeted practice will lift it above 70%.`
         : `Joriy natija ${lowestScoreObj.score}% — maqsadli maşq bilan 70%+ mustahkam darajaga çiqiş tavsiya etiladi.`
-      : hasOnlyStrongSkills && lowestSkill && lowestScoreObj
+      : hasOnlyStrongSkills && lowestSkillLabel && lowestScoreObj
       ? language === 'ru'
-        ? `Оценённая тема «${lowestSkill.name}» освоена на ${lowestScoreObj.score}% без пробелов — можно двигаться к новым темам.`
+        ? `Оценённая тема «${lowestSkillLabel}» освоена на ${lowestScoreObj.score}% без пробелов — можно двигаться к новым темам.`
         : language === 'en'
-        ? `Assessed topic "${lowestSkill.name}" is solid at ${lowestScoreObj.score}% with no gaps — ready for new topics.`
-        : `Baholangan "${lowestSkill.name}" mavzusi ${lowestScoreObj.score}% bilan mustahkam özlaştirildi — keyingi yangi mavzularga ötişga tayyorsiz.`
+        ? `Assessed topic "${lowestSkillLabel}" is solid at ${lowestScoreObj.score}% with no gaps — ready for new topics.`
+        : `Baholangan "${lowestSkillLabel}" mavzusi ${lowestScoreObj.score}% bilan mustahkam özlaştirildi — keyingi yangi mavzularga ötişga tayyorsiz.`
       : language === 'ru'
       ? 'После диагностики сформируется карта сильных тем и пробелов.'
       : language === 'en'
@@ -505,16 +515,16 @@ export class AdaptiveCycleEngine {
         impact:
           weakCount > 0
             ? language === 'ru'
-              ? `Упражнение на закрепление по теме «${activeNode?.title ?? lowestSkill?.name ?? 'Тема'}» добавлено в маршрут.`
+              ? `Упражнение на закрепление по теме «${activeNodeLabel ?? lowestSkillLabel ?? 'Тема'}» добавлено в маршрут.`
               : language === 'en'
-              ? `Reinforcement practice for "${activeNode?.title ?? lowestSkill?.name ?? 'Topic'}" was added to your path.`
-              : `"${activeNode?.title ?? lowestSkill?.name ?? 'Mavzu'}" böyiça mustahkamlaş maşqi yöl xaritasiga qöşildi.`
+              ? `Reinforcement practice for "${activeNodeLabel ?? lowestSkillLabel ?? 'Topic'}" was added to your path.`
+              : `"${activeNodeLabel ?? lowestSkillLabel ?? 'Mavzu'}" böyiça mustahkamlaş maşqi yöl xaritasiga qöşildi.`
             : targetedCount > 0
             ? language === 'ru'
-              ? `По теме «${lowestSkill?.name ?? activeNode?.title ?? 'Тема'}» предложена практика для выхода на 70%+.`
+              ? `По теме «${lowestSkillLabel ?? activeNodeLabel ?? 'Тема'}» предложена практика для выхода на 70%+.`
               : language === 'en'
-              ? `Targeted practice for "${lowestSkill?.name ?? activeNode?.title ?? 'Topic'}" is suggested to reach 70%+.`
-              : `"${lowestSkill?.name ?? activeNode?.title ?? 'Mavzu'}" böyiça 70%+ ga çiqiş uçun maqsadli maşq tavsiya etildi.`
+              ? `Targeted practice for "${lowestSkillLabel ?? activeNodeLabel ?? 'Topic'}" is suggested to reach 70%+.`
+              : `"${lowestSkillLabel ?? activeNodeLabel ?? 'Mavzu'}" böyiça 70%+ ga çiqiş uçun maqsadli maşq tavsiya etildi.`
             : language === 'ru'
             ? 'Если появится ошибка, система автоматически предложит повторную практику.'
             : language === 'en'
@@ -556,6 +566,7 @@ export class AdaptiveCycleEngine {
     const dailyMinutes = profile?.dailyMinutes ?? 15;
     const activeNode = resolveActiveNode(roadmap);
     const { skill: weakestSkill, scoreObj: weakestScoreObj } = findWeakestSkill(skills, skillScores);
+    const weakestSkillLabel = weakestSkill ? getLocalizedSkillName(weakestSkill, language) : '';
     const hasScores = Object.keys(skillScores).length > 0;
     const tasks: DailyMicroTask[] = [];
 
@@ -582,10 +593,10 @@ export class AdaptiveCycleEngine {
         id: 'micro_reinf',
         title:
           language === 'ru'
-            ? `Закрыть пробел: ${weakestSkill.name}`
+            ? `Закрыть пробел: ${weakestSkillLabel}`
             : language === 'en'
-            ? `Close gap: ${weakestSkill.name}`
-            : `Böşliqni yopiş: ${weakestSkill.name}`,
+            ? `Close gap: ${weakestSkillLabel}`
+            : `Böşliqni yopiş: ${weakestSkillLabel}`,
         minutes: 5,
         type: 'reinforcement',
         targetNodeId: `reinf_${activeNode?.id ?? weakestSkill.id}`,
@@ -605,10 +616,10 @@ export class AdaptiveCycleEngine {
         id: 'micro_targeted',
         title:
           language === 'ru'
-            ? `Целевая практика: ${weakestSkill.name}`
+            ? `Целевая практика: ${weakestSkillLabel}`
             : language === 'en'
-            ? `Targeted practice: ${weakestSkill.name}`
-            : `Maqsadli maşq: ${weakestSkill.name}`,
+            ? `Targeted practice: ${weakestSkillLabel}`
+            : `Maqsadli maşq: ${weakestSkillLabel}`,
         minutes: 5,
         type: 'reinforcement',
         targetNodeId: activeNode?.id,
@@ -624,7 +635,7 @@ export class AdaptiveCycleEngine {
     if (activeNode) {
       tasks.push({
         id: `micro_node_${activeNode.id}`,
-        title: activeNode.title,
+        title: localizedNodeTitle(activeNode, language) ?? activeNode.title,
         minutes: Math.min(activeNode.estimatedMinutes, dailyMinutes >= 30 ? 15 : 10),
         type: activeNode.isReinforcement ? 'reinforcement' : 'lesson',
         targetNodeId: activeNode.id,
@@ -664,7 +675,7 @@ export class AdaptiveCycleEngine {
   }
 
   public static measureEffectiveness(input: AdaptiveContextInput): AdaptiveEffectivenessMetrics {
-    const { course, profile, skills, skillScores, roadmap } = input;
+    const { course, profile, skills, skillScores, roadmap, language = 'uz' } = input;
     const level = getCourseLevel(course, profile);
     const baseEstimate = BASELINE_BY_LEVEL[level];
     const scoreValues = Object.values(skillScores);
@@ -690,6 +701,7 @@ export class AdaptiveCycleEngine {
     let closedGapsCount = 0;
 
     const skillDeltas: AdaptiveSkillDelta[] = skills.map((skill) => {
+      const skillName = getLocalizedSkillName(skill, language);
       const scoreObj = skillScores[skill.id];
       const hasReinforcementCompleted = Array.from(completedReinforcements).some((rid) =>
         roadmap?.nodes.some((n) => n.id === rid && n.skillId === skill.id)
@@ -698,7 +710,7 @@ export class AdaptiveCycleEngine {
       if (!scoreObj) {
         return {
           skillId: skill.id,
-          skillName: skill.name,
+          skillName,
           baseline: baseEstimate,
           current: 0,
           delta: 0,
@@ -731,7 +743,7 @@ export class AdaptiveCycleEngine {
 
       return {
         skillId: skill.id,
-        skillName: skill.name,
+        skillName,
         baseline: skillBaseline,
         current: scoreObj.score,
         delta: Math.max(0, scoreObj.score - skillBaseline),

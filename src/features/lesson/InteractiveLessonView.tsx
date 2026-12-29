@@ -1,4 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
+import { getLocalizedCourseTitle } from '@/core/locales/courseLocalization';
 import { toContentLanguage } from '@/core/preferences/preferences';
 import React, { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
@@ -11,6 +12,7 @@ import {
   XCircle,
   Sparkles,
   Clock,
+  Globe,
   Lightbulb,
   FileText,
   HelpCircle,
@@ -287,11 +289,13 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     ].slice(0, 3);
   }, [currentLesson?.courseId, currentStep, interactiveQ, language, lastAnswerResult, profile?.scoresByCourse]);
 
+  const localizedCourseTitle = activeCourse ? getLocalizedCourseTitle(activeCourse, t) : '';
+
   if (isLoading) {
     return (
       <AILessonGeneratingCard
-        topic={currentLesson?.title || activeCourse?.title || t('lesson.analysis')}
-        courseTitle={activeCourse?.title || t('admin.subject')}
+        topic={currentLesson?.title || localizedCourseTitle || t('lesson.analysis')}
+        courseTitle={localizedCourseTitle || t('admin.subject')}
         onCancel={onBackToRoadmap}
         onRetry={() => loadLesson(lessonId)}
       />
@@ -302,8 +306,8 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     return (
       <AILessonGeneratingCard
         error={error || t('lesson.missing')}
-        topic={activeCourse?.title || 'Dars'}
-        courseTitle={activeCourse?.title || t('admin.subject')}
+        topic={localizedCourseTitle || t('lesson.defaultTitle')}
+        courseTitle={localizedCourseTitle || t('admin.subject')}
         onCancel={onBackToRoadmap}
         onRetry={() => loadLesson(lessonId)}
       />
@@ -371,7 +375,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
         : interactiveQ.options)
     : [];
   const lessonTranslationSource = currentLesson.translationSource ?? currentLesson.metadata?.translationSource;
-  const showRuAiTranslationBadge = language === 'ru' && lessonTranslationSource === 'ai';
+  const showRuAiTranslationBadge = uiLanguage === 'ru' && lessonTranslationSource === 'ai';
+  const showUzbekBodyNotice =
+    uiLanguage === 'en' || (uiLanguage === 'ru' && !currentStep.contentRu?.trim());
 
   // Answer reveal: after submission we always show which option was correct and
   // (on a mistake) which option the learner picked, so feedback is never blind.
@@ -517,11 +523,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     if (interactiveQ?.minWords && interactiveQ.minWords > 0) {
       const words = countWords(textAnswer);
       if (words < interactiveQ.minWords) {
-        setLocalInputError(
-          language === 'ru'
-            ? `Напишите минимум ${interactiveQ.minWords} слов (сейчас: ${words}).`
-            : `Kamida ${interactiveQ.minWords} söz yozing (hozir: ${words} söz).`,
-        );
+        setLocalInputError(t('lesson.minWordsError', { min: interactiveQ.minWords, count: words }));
         productiveInputRef.current?.focus();
         return;
       }
@@ -609,7 +611,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
         </div>
       )}
 
-      <PageHeader title={localizedLessonTitle} eyebrow={activeCourse.title}
+      <PageHeader title={localizedLessonTitle} eyebrow={localizedCourseTitle}
         description={localizedLessonSummary === localizedStepContent ? undefined : localizedLessonSummary}
         action={<div className="flex flex-wrap items-center gap-2">
           {showRuAiTranslationBadge && (
@@ -618,7 +620,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
               className="inline-flex items-center gap-1.5 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-3 py-1 text-xs font-bold text-indigo-700 dark:text-indigo-300"
             >
               <Sparkles aria-hidden="true" className="size-3.5" />
-              AI-перевод
+              {t('lesson.aiTranslationBadge')}
             </span>
           )}
           {supportsComputerLessonNavigation && previousLessonId && onStartLesson && <Button variant="outline" size="sm" onClick={() => onStartLesson(previousLessonId)}
@@ -628,6 +630,15 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
           <Button variant="outline" size="sm" onClick={onBackToRoadmap}
             leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />} className="min-h-11">{t('lesson.backPath')}</Button>
         </div>} />
+      {showUzbekBodyNotice && (
+        <p
+          data-testid="lesson-body-language-notice"
+          className="flex items-center gap-2 rounded-xl border border-hairline bg-sand/70 px-3.5 py-2 text-xs font-medium text-slatefine"
+        >
+          <Globe aria-hidden="true" className="size-3.5 shrink-0 text-brand-dark" />
+          <span>{t('lesson.bodyLanguageNotice')}</span>
+        </p>
+      )}
       {currentLesson.courseId === 'course_turkish_01' && (
         <div className="flex flex-wrap items-center gap-2">
           {currentLesson.cefrLevel && (
@@ -646,9 +657,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
         <section className="space-y-3 rounded-2xl border border-hairline bg-paper p-4 sm:p-5" aria-labelledby="physics-lesson-objectives">
           <div className="space-y-1">
             <span className="highlight">
-              {language === 'ru' ? 'Явление → Эксперимент → Мастерство' : 'Hodisa → Tajriba → Özlaştiriş'} · {currentLesson.physicsContent.moduleTitle}
+              {t('lesson.physicsFlowEyebrow')} · {currentLesson.physicsContent.moduleTitle}
             </span>
-            <h2 id="physics-lesson-objectives" className="heading text-base font-extrabold text-ink">Darsning öquv maqsadlari</h2>
+            <h2 id="physics-lesson-objectives" className="heading text-base font-extrabold text-ink">{t('lesson.physicsObjectivesTitle')}</h2>
           </div>
           <ul className="space-y-1.5 text-sm text-graphite">
             {currentLesson.physicsContent.objectives.map((objective) => (
@@ -661,7 +672,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
           {currentLesson.physicsContent.terms.length > 0 && (
             <details>
               <summary className="min-h-11 cursor-pointer py-2 text-sm font-semibold text-brand-dark">
-                Fizik kattaliklar va SI atamalari ({currentLesson.physicsContent.terms.length})
+                {t('lesson.physicsTermsSummary', { count: currentLesson.physicsContent.terms.length })}
               </summary>
               <dl className="grid gap-2 sm:grid-cols-2">
                 {currentLesson.physicsContent.terms.map((term) => (
@@ -682,12 +693,12 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       )}
       {currentLesson.computerContent && currentStepIndex === 0 && (
         <section className="space-y-3 rounded-2xl border border-hairline bg-paper p-4 sm:p-5" aria-labelledby="computer-lesson-objectives">
-          <div><p className="text-xs font-semibold text-slatefine">{currentLesson.computerContent.moduleTitle}</p><h2 id="computer-lesson-objectives" className="text-base font-bold text-ink">Darsdan keyingi maqsadlar</h2></div>
+          <div><p className="text-xs font-semibold text-slatefine">{currentLesson.computerContent.moduleTitle}</p><h2 id="computer-lesson-objectives" className="text-base font-bold text-ink">{t('lesson.computerObjectivesTitle')}</h2></div>
           <ul className="space-y-1.5 text-sm text-graphite">{currentLesson.computerContent.objectives.map((objective) => <li key={objective} className="flex gap-2"><CheckCircle2 aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-brand" />{objective}</li>)}</ul>
-          <details><summary className="min-h-11 cursor-pointer py-2 text-sm font-semibold text-brand-dark">Asosiy atamalar ({currentLesson.computerContent.terms.length})</summary>
+          <details><summary className="min-h-11 cursor-pointer py-2 text-sm font-semibold text-brand-dark">{t('lesson.computerTermsSummary', { count: currentLesson.computerContent.terms.length })}</summary>
             <dl className="grid gap-2 sm:grid-cols-2">{currentLesson.computerContent.terms.map((term) => <div key={`${term.term}-${term.en}`} className="rounded-lg bg-canvas p-3"><dt className="font-semibold text-ink">{term.term}</dt><dd className="mt-1 text-sm text-graphite">{term.meaning}</dd><dd className="mt-1 text-xs text-slatefine">EN: {term.en} · RU: {term.ru}</dd></div>)}</dl>
           </details>
-          <details><summary className="min-h-11 cursor-pointer py-2 text-sm font-semibold text-brand-dark">Dars manbalari ({currentLesson.computerContent.sources.length})</summary>
+          <details><summary className="min-h-11 cursor-pointer py-2 text-sm font-semibold text-brand-dark">{t('lesson.computerSourcesSummary', { count: currentLesson.computerContent.sources.length })}</summary>
             <ul className="space-y-1 text-sm">{currentLesson.computerContent.sources.map((source) => <li key={source}><a href={source} target="_blank" rel="noreferrer" className="break-all text-brand underline underline-offset-2">{source}</a></li>)}</ul>
           </details>
         </section>
@@ -763,9 +774,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
             currentStep.stepNumber === 6 &&
             currentLesson.physicsContent.workedExamples.length > 0 ? (
               <p className="text-sm text-slatefine sm:text-base">
-                {language === 'ru'
-                  ? 'Разберите пошаговые решения типовых задач с переводом величин в единицы СИ:'
-                  : 'Quyidagi namunaviy masalalarni SI birliklariga ötkaziş va bosqiçma-bosqiç yeçim mantiqiga e’tibor berib tahlil qiling:'}
+                {t('lesson.physicsWorkedExamplesIntro')}
               </p>
             ) : (
               <div className="text-sm text-slatefine sm:text-base"><LearningText text={localizedStepContent} /></div>
@@ -806,7 +815,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       <p className="text-sm leading-relaxed text-graphite">{we.problem}</p>
                       <div className="flex min-w-0 flex-wrap items-center gap-2 text-xs">
                         <span className="max-w-full break-words rounded-lg bg-paper px-2.5 py-1 font-mono font-semibold text-brand-dark border border-hairline">
-                          Berilgan: {we.given}
+                          {t('lesson.givenLabel')} {we.given}
                         </span>
                         <span className="max-w-full min-w-0 overflow-x-auto rounded-lg bg-paper px-2.5 py-1 font-mono text-ink border border-hairline">
                           <Formula source={we.formulaLatex} />
@@ -818,7 +827,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                         ))}
                       </ol>
                       <p className="inline-block rounded-xl bg-emerald-50 px-3 py-1.5 font-mono text-xs font-bold text-emerald-800 border border-emerald-200">
-                        Javob: {we.resultText ?? we.answer}
+                        {t('lesson.answerLabel')} {we.resultText ?? we.answer}
                       </p>
                     </article>
                   ))}
@@ -940,14 +949,12 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       {currentLesson.courseId === 'course_physics_01' &&
                         currentStep.title.startsWith('10. Mustahkamlaş') && (
                           <Badge variant="emerald" size="sm">
-                            {language === 'ru' ? 'Закрепление' : 'Mustahkamlaş maşqi'}
+                            {t('lesson.physicsReinforcementBadge')}
                           </Badge>
                         )}
                       {interactiveQ.skillDomain && PHYSICS_DOMAIN_LABELS[interactiveQ.skillDomain] && (
                         <Badge variant="slate" size="sm">
-                          {language === 'ru'
-                            ? PHYSICS_DOMAIN_LABELS[interactiveQ.skillDomain].ru
-                            : PHYSICS_DOMAIN_LABELS[interactiveQ.skillDomain].uz}
+                          {PHYSICS_DOMAIN_LABELS[interactiveQ.skillDomain][uiLanguage]}
                         </Badge>
                       )}
                       {interactiveQ.physicsTier && (
@@ -963,9 +970,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                           }
                           size="sm"
                         >
-                          {language === 'ru'
-                            ? PHYSICS_TIER_LABELS[interactiveQ.physicsTier].ru
-                            : PHYSICS_TIER_LABELS[interactiveQ.physicsTier].uz}
+                          {PHYSICS_TIER_LABELS[interactiveQ.physicsTier][uiLanguage]}
                         </Badge>
                       )}
                       {isSelfAssessed && (
@@ -1246,9 +1251,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                                 : 'border-hairline bg-canvas text-slatefine'
                             }`}
                           >
-                            {language === 'ru' ? `${liveWordCount} слов` : `${liveWordCount} söz`}
+                            {t('lesson.wordCount', { count: liveWordCount })}
                             {minWordsReq > 0
-                              ? (language === 'ru' ? ` · мин. ${minWordsReq}` : ` · kamida ${minWordsReq} söz`)
+                              ? t('lesson.minWordsSuffix', { min: minWordsReq })
                               : ''}
                           </span>
                         </div>
@@ -1519,7 +1524,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                         <p className="font-medium text-graphite">
                           {lastAnswerResult.explanation ||
                             (lastAnswerResult.correctOption
-                              ? `Nima uçun xato? Töğri javob — "${lastAnswerResult.correctOption}". Yeçimni qadam-baqadam tekşirib köring.`
+                              ? t('lesson.incorrectFallbackWithAnswer', { answer: lastAnswerResult.correctOption })
                               : t('lesson.incorrect'))}
                         </p>
 
@@ -1856,20 +1861,18 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div className="space-y-1">
                       <span className="highlight">
-                        {language === 'ru' ? 'Диагностика и разбор ошибок' : 'Milliy sertifikat · Xatolar tahlili'}
+                        {t('lesson.physicsDiagEyebrow')}
                       </span>
                       <h3 className="heading text-base sm:text-lg font-extrabold text-ink">
-                        {language === 'ru'
-                          ? `Результат проверки: ${passedQuiz} / ${totalQuiz} (${scorePct}%)`
-                          : `Bilim tekşiruvi natijasi: ${passedQuiz} / ${totalQuiz} (${scorePct}%)`}
+                        {t('lesson.physicsDiagResult', { passed: passedQuiz, total: totalQuiz, pct: scorePct })}
                       </h3>
                     </div>
                     <Badge variant={scorePct >= 90 && allLabsDone ? 'emerald' : readyToComplete ? 'indigo' : 'amber'} size="sm">
                       {scorePct >= 90 && allLabsDone
-                        ? 'A+ Daraja'
+                        ? t('lesson.physicsGradeAPlus')
                         : readyToComplete
-                          ? (language === 'ru' ? 'Порог 80% пройден' : '80% mezon bajarildi')
-                          : (language === 'ru' ? 'Нужно доработать (<80%)' : 'Qayta işlaş zarur (<80%)')}
+                          ? t('lesson.physicsPass80')
+                          : t('lesson.physicsNeedWork80')}
                     </Badge>
                   </div>
 
@@ -1880,12 +1883,14 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                   >
                     <div className="min-w-0 flex-1 space-y-0.5">
                       <p className="text-[11px] font-bold uppercase tracking-wider text-slatefine">
-                        {language === 'ru'
-                          ? 'Оценка уровня Национального сертификата'
-                          : 'Taxminiy Milliy sertifikat darajasi'}
+                        {t('lesson.physicsCertEstimateLabel')}
                       </p>
                       <p className="break-words text-xs sm:text-sm font-bold text-ink">
-                        {language === 'ru' ? gradeEstimate.labelRu : gradeEstimate.labelUz}
+                        {uiLanguage === 'ru'
+                          ? gradeEstimate.labelRu
+                          : uiLanguage === 'en'
+                          ? gradeEstimate.labelEn
+                          : gradeEstimate.labelUz}
                       </p>
                     </div>
                     <span
@@ -1905,12 +1910,14 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
 
                   <p className="text-xs sm:text-sm text-graphite">
                     {readyToComplete
-                      ? (language === 'ru'
-                          ? 'Все обязательные критерии выполнены. Вы можете завершить урок или повторить оставшиеся задачи.'
-                          : `Ötiş mezoni (kamida ${requiredQuiz}/${totalQuiz} ta töğri javob${labItems.length ? ' va virtual laboratoriya' : ''}) bajarildi.`)
-                      : (language === 'ru'
-                          ? `Для завершения требуется минимум ${requiredQuiz} из ${totalQuiz} верных ответов${labItems.length ? ' и подтверждение виртуальной лаборатории' : ''}. Нажмите на пункт ниже для перехода.`
-                          : `Yakunlaş uçun kamida ${requiredQuiz}/${totalQuiz} ta (80%) töğri javob${labItems.length ? ' hamda virtual laboratoriya xulosasi' : ''} zarur. Quyidagi bandni bosib töğridan-töğri öşa savolga qayting:`)}
+                      ? t(labItems.length ? 'lesson.physicsReadySummaryWithLab' : 'lesson.physicsReadySummary', {
+                          required: requiredQuiz,
+                          total: totalQuiz,
+                        })
+                      : t(labItems.length ? 'lesson.physicsNotReadySummaryWithLab' : 'lesson.physicsNotReadySummary', {
+                          required: requiredQuiz,
+                          total: totalQuiz,
+                        })}
                   </p>
 
                   {/* Per-Domain Strengths & Weaknesses Breakdown (Multi-domain Mock Exam) */}
@@ -1921,23 +1928,17 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                     >
                       <div className="flex flex-wrap items-center justify-between gap-2">
                         <h4 className="text-xs sm:text-sm font-extrabold text-ink">
-                          {language === 'ru'
-                            ? 'Диагностика по разделам физики (8 модулей)'
-                            : 'Fizika bölimlari böyiça diagnostika (8 modul)'}
+                          {t('lesson.physicsDomainsTitle')}
                         </h4>
                         <span className="text-[11px] font-semibold text-slatefine">
-                          {language === 'ru'
-                            ? `Сильные: ${strongDomains.length} · Повторить: ${weakDomains.length}`
-                            : `Kuçli: ${strongDomains.length} ta · Mustahkamlaş zarur: ${weakDomains.length} ta`}
+                          {t('lesson.physicsDomainsCounts', { strong: strongDomains.length, weak: weakDomains.length })}
                         </span>
                       </div>
 
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                         {domainStats.map((stat) => {
                           const labelObj = PHYSICS_DOMAIN_LABELS[stat.domainId];
-                          const domainTitle = labelObj
-                            ? (language === 'ru' ? labelObj.ru : labelObj.uz)
-                            : stat.domainId;
+                          const domainTitle = labelObj ? labelObj[uiLanguage] : stat.domainId;
                           const pct = Math.round((stat.passed / stat.total) * 100);
                           const strong = pct >= 80;
                           return (
@@ -1961,7 +1962,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                                   onClick={() => goToStep(stat.firstMissedStepIndex as number)}
                                   className="shrink-0 cursor-pointer rounded-md border border-brand/45 bg-sand px-2 py-1 text-[11px] font-bold text-ink hover:bg-brand/25"
                                 >
-                                  {language === 'ru' ? 'К вопросу →' : 'Savolga →'}
+                                  {t('lesson.physicsGoToQuestion')}
                                 </button>
                               ) : (
                                 <span className="font-mono text-[11px] font-bold text-mint">100% ✓</span>
@@ -1973,16 +1974,18 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
 
                       {weakDomains.length > 0 && (
                         <p className="rounded-lg border border-amber/40 bg-amber/12 px-3 py-2 text-xs font-medium text-ink">
-                          {language === 'ru' ? 'Рекомендуем повторить: ' : 'Mustahkamlaş tavsiya etiladigan bölimlar: '}
+                          {t('lesson.physicsRecommendReview')}{' '}
                           <span className="font-bold text-amber-300">
                             {weakDomains
-                              .map((d) =>
-                                PHYSICS_DOMAIN_LABELS[d.domainId]
-                                  ? (language === 'ru'
-                                      ? PHYSICS_DOMAIN_LABELS[d.domainId].shortRu
-                                      : PHYSICS_DOMAIN_LABELS[d.domainId].shortUz)
-                                  : d.domainId,
-                              )
+                              .map((d) => {
+                                const info = PHYSICS_DOMAIN_LABELS[d.domainId];
+                                if (!info) return d.domainId;
+                                return uiLanguage === 'ru'
+                                  ? info.shortRu
+                                  : uiLanguage === 'en'
+                                  ? info.shortEn
+                                  : info.shortUz;
+                              })
                               .join(', ')}
                           </span>
                         </p>
@@ -1993,9 +1996,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                   {labItems.some((lab) => !lab.completed) && (
                     <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber/45 bg-amber/15 px-3.5 py-2.5 text-xs sm:text-sm">
                       <span className="font-semibold text-ink">
-                        {language === 'ru'
-                          ? 'Виртуальная лаборатория ещё не подтверждена'
-                          : 'Virtual laboratoriya xulosasi hali tasdiqlanmagan'}
+                        {t('lesson.physicsLabUnconfirmed')}
                       </span>
                       {labItems.filter((lab) => !lab.completed).map((lab) => (
                         <button
@@ -2004,7 +2005,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                           onClick={() => goToStep(lab.stepIndex)}
                           className="cursor-pointer rounded-lg bg-amber-600 px-3 py-1.5 text-xs font-bold text-white hover:bg-amber-700"
                         >
-                          {language === 'ru' ? `Открыть шаг ${lab.stepNumber} →` : `${lab.stepNumber}-qadamga qaytiş →`}
+                          {t('lesson.physicsOpenStep', { step: lab.stepNumber })}
                         </button>
                       ))}
                     </div>
@@ -2015,15 +2016,19 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       const tier = item.question.physicsTier;
                       const isReinfStep = item.stepTitle.startsWith('10. Mustahkamlaş');
                       const tierText = isReinfStep
-                        ? (language === 'ru' ? 'Закрепление' : 'Mustahkamlaş maşqi')
+                        ? t('lesson.physicsReinforcementBadge')
                         : tier
-                        ? (language === 'ru' ? PHYSICS_TIER_LABELS[tier].ru : PHYSICS_TIER_LABELS[tier].uz)
-                        : 'Milliy sertifikat';
+                        ? PHYSICS_TIER_LABELS[tier][uiLanguage]
+                        : PHYSICS_TIER_LABELS.national_certificate[uiLanguage];
                       const domainObj = item.question.skillDomain
                         ? PHYSICS_DOMAIN_LABELS[item.question.skillDomain]
                         : undefined;
                       const domainShort = domainObj
-                        ? (language === 'ru' ? domainObj.shortRu : domainObj.shortUz)
+                        ? (uiLanguage === 'ru'
+                            ? domainObj.shortRu
+                            : uiLanguage === 'en'
+                            ? domainObj.shortEn
+                            : domainObj.shortUz)
                         : null;
                       return (
                         <div
@@ -2041,14 +2046,14 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                               <XCircle className="size-4 shrink-0 text-coral" />
                             )}
                             <span className="truncate font-medium text-ink">
-                              {qIdx + 1}-savol
+                              {t('lesson.physicsQuestionLabel', { number: qIdx + 1 })}
                               {domainShort ? ` · ${domainShort}` : ''} ·{' '}
                               <span className="font-semibold text-brand-dark">{tierText}</span>
                             </span>
                           </div>
                           {item.passed ? (
                             <span className="font-mono text-xs font-bold text-mint">
-                              {language === 'ru' ? 'Верно ✓' : 'Töğri ✓'}
+                              {t('lesson.physicsCorrectMark')}
                             </span>
                           ) : (
                             <button
@@ -2056,7 +2061,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                               onClick={() => goToStep(item.stepIndex)}
                               className="shrink-0 cursor-pointer rounded-lg border border-brand/45 bg-sand px-2.5 py-1 text-xs font-bold text-ink hover:bg-brand/25"
                             >
-                              {language === 'ru' ? 'Разобрать →' : 'Qayta işlaş →'}
+                              {t('lesson.physicsReviewAction')}
                             </button>
                           )}
                         </div>
@@ -2105,7 +2110,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       {help && <Modal isOpen onClose={() => setHelp(null)} title={help === 'tutor' ? t('lesson.lessonChat') : t('lesson.englishDictionary')}>
         {help === 'tutor' ? <TutorConversation compact
           conversation={[account?.id, currentLesson.courseId, currentLesson.id].join('/')}
-          courseId={currentLesson.courseId} courseTitle={activeCourse.title} skillId={currentLesson.skillId}
+          courseId={currentLesson.courseId} courseTitle={localizedCourseTitle} skillId={currentLesson.skillId}
           lessonId={currentLesson.id}
           topic={localizedLessonTitle} score={savedScore}
           questionId={interactiveQ?.id || undefined}

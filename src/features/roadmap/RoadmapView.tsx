@@ -1,5 +1,6 @@
 import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
+import { getLocalizedCourseTitle } from '@/core/locales/courseLocalization';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowRight,
@@ -259,8 +260,17 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
       ? PenTool
       : BookOpen;
 
-    const localizedNodeTitle = (language === 'ru' && node.titleRu) ? node.titleRu : node.title;
-    const localizedNodeDesc = (language === 'ru' && node.descriptionRu) ? node.descriptionRu : node.description;
+    const rawBaseTitle = node.isReinforcement
+      ? ((language === 'ru' && node.titleRu)
+          ? node.titleRu.replace(/^Закрепление:\s*/i, '')
+          : node.title.replace(/^Mustahkamlaş:\s*/i, ''))
+      : '';
+    const localizedNodeTitle = node.isReinforcement
+      ? t('path.reinforceNodeTitle', { topic: rawBaseTitle })
+      : (language === 'ru' && node.titleRu) ? node.titleRu : node.title;
+    const localizedNodeDesc = node.isReinforcement
+      ? t('path.reinforceNodeDesc', { topic: rawBaseTitle })
+      : (language === 'ru' && node.descriptionRu) ? node.descriptionRu : node.description;
     const localizedCanDo = (language === 'ru' && node.canDoObjectiveRu) ? node.canDoObjectiveRu : node.canDoObjective;
     const prerequisites = node.prerequisites.flatMap((id) => {
       const previous = nodes.find((item) => item.id === id);
@@ -688,7 +698,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
         if (filter !== 'all' && group.nodes.length === 0) return null;
         return <section key={moduleId} aria-labelledby={`${moduleId}-heading`} className="space-y-3 rounded-2xl border border-hairline bg-paper p-4 sm:p-5">
           <header className="flex flex-wrap items-start justify-between gap-2">
-            <div><p className="text-xs font-semibold text-slatefine">Modul {moduleIndex + 1}</p><h2 id={`${moduleId}-heading`} className="break-words text-lg font-bold text-ink">{group.title}</h2></div>
+            <div><p className="text-xs font-semibold text-slatefine">{t('path.moduleNumber', { order: moduleIndex + 1 })}</p><h2 id={`${moduleId}-heading`} className="break-words text-lg font-bold text-ink">{group.title}</h2></div>
             <span className="text-sm font-semibold text-slatefine">{doneCount}/{group.all.length}</span>
           </header>
           <Progress value={group.all.length ? 100 * doneCount / group.all.length : 0} size="sm" tone={doneCount === group.all.length ? 'emerald' : 'indigo'} ariaLabel={`${group.title} ${t('path.progress')}`} />
@@ -701,7 +711,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
   return (
     <div className="learning-page space-y-6 sm:space-y-8">
       <PageHeader
-        eyebrow={course?.title ?? t('path.curriculum')}
+        eyebrow={course ? getLocalizedCourseTitle(course, t) : t('path.curriculum')}
         title={t('path.title')}
         highlightWord={t('path.highlight')}
         description={t('path.description')}
@@ -809,14 +819,12 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
               {isEnglishCourse && <p className="text-xs font-semibold text-brand-dark">{t('path.cefrLevelsEyebrow')}</p>}
               {isPhysicsCourse && (
                 <p className="text-xs font-semibold text-brand-dark">
-                  0 → Milliy Sertifikat A+ · 8 modul · {nodes.filter((n) => !n.isCheckpoint).length} virtual laboratoriya · Yakuniy Mock Imtihon
+                  {t('path.physicsOverview', { labs: nodes.filter((n) => !n.isCheckpoint).length })}
                 </p>
               )}
               {isTurkishCourse && (
                 <p className="text-xs font-semibold text-rose-600 dark:text-rose-400">
-                  {language === 'ru'
-                    ? 'CEFR A1–C2 полный курс и подготовка к TYS B2–C1 · 27 модулей · 189 уроков · 3 полных TYS Mock · Живые диалоги, карусель и студия речи'
-                    : 'CEFR A1–C2 töliq kurs va TYS B2–C1 tayyorgarlik · 27 modul · 189 dars · 3 ta töliq TYS Mock · Jonli audio, karusel va gapiriş studiyasi'}
+                  {t('path.turkishOverview')}
                 </p>
               )}
               <h2 className="heading text-lg font-extrabold">

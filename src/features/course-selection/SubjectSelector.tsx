@@ -1,5 +1,10 @@
 import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
+import {
+  getLocalizedCourseCategory,
+  getLocalizedCourseDescription,
+  getLocalizedCourseTitle,
+} from '@/core/locales/courseLocalization';
 import { ArrowRight, Atom, BookOpen, Brain, Calculator, Check, Languages, Monitor, ShieldCheck, type LucideIcon } from 'lucide-react';
 import type { Course } from '@/domain/entities/Course';
 import { Progress } from '@/presentation/components/Progress';
@@ -68,13 +73,10 @@ export function SubjectSelector({
               ? Languages
               : subjectMeta.icon;
           const { tone } = subjectMeta;
-          const rawCategory =
-            course.id === 'course_physics_01'
-              ? t('courses.science')
-              : course.id === 'course_turkish_01'
-              ? t('courses.foreign')
-              : subjectMeta.category;
-          const category = rawCategory.trim().toLowerCase() === course.title.trim().toLowerCase()
+          const localizedTitle = getLocalizedCourseTitle(course, t);
+          const localizedDescription = getLocalizedCourseDescription(course, t);
+          const rawCategory = getLocalizedCourseCategory(course, t);
+          const category = rawCategory.trim().toLowerCase() === localizedTitle.trim().toLowerCase()
             ? null
             : rawCategory;
           const selected = course.id === selectedCourseId;
@@ -89,7 +91,7 @@ export function SubjectSelector({
               type="button"
               disabled={Boolean(disabled || isLoading || course.isActive === false)}
               aria-pressed={selected}
-              aria-label={t('dynamic.selectSubject', { title: course.title }) + (selected ? t('dynamic.selectedSuffix') : '')}
+              aria-label={t('dynamic.selectSubject', { title: localizedTitle }) + (selected ? t('dynamic.selectedSuffix') : '')}
               onClick={() => void onSelect(course.id)}
               className={
                 'group grid min-w-0 grid-cols-[auto_minmax(0,1fr)] items-start gap-x-3 gap-y-2 px-2 py-3 text-left transition-colors hover:bg-sand disabled:cursor-not-allowed disabled:opacity-65 sm:px-4 ' +
@@ -113,8 +115,8 @@ export function SubjectSelector({
                     )}
                   </span>
                 )}
-                <span className="heading line-clamp-2 block break-words text-lg font-extrabold leading-snug text-ink">{course.title}</span>
-                <span className="mt-1 block text-sm leading-snug text-slatefine">{course.description}</span>
+                <span className="heading line-clamp-2 block break-words text-lg font-extrabold leading-snug text-ink">{localizedTitle}</span>
+                <span className="mt-1 block text-sm leading-snug text-slatefine">{localizedDescription}</span>
                 {course.id === 'course_turkish_01' && (
                   <span
                     data-testid="turkish-catalog-editorial-badge"
@@ -129,7 +131,7 @@ export function SubjectSelector({
                 <span className="mb-1 flex items-center justify-between gap-2 text-xs text-slatefine">
                   <span>{t('courses.mastery')}</span><span className="font-mono font-bold text-ink">{pct}%</span>
                 </span>
-                <Progress value={pct} size="sm" tone={pct >= 80 ? 'emerald' : 'indigo'} ariaLabel={t('dynamic.lessonsProgress', { title: course.title })} />
+                <Progress value={pct} size="sm" tone={pct >= 80 ? 'emerald' : 'indigo'} ariaLabel={t('dynamic.lessonsProgress', { title: localizedTitle })} />
               </span>
               <span className="col-start-2 flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-slatefine">
                 <span>{lessons > 0

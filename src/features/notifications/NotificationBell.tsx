@@ -2,12 +2,21 @@ import { useEffect, useId, useRef, useState, useSyncExternalStore } from 'react'
 import { createPortal } from 'react-dom';
 import { Bell, CheckCheck } from 'lucide-react';
 import { useAuth } from '@/core/context/AuthContext';
+import type { MessageKey } from '@/core/locales/messages';
+import { useTranslation } from '@/core/locales/useTranslation';
 import { adminPlatformService, isBackendAvailable } from '@/features/admin-platform/adminPlatformService';
 import { formatRelative } from '@/features/admin-platform/format';
-import { NOTIFICATION_KIND_LABELS } from '@/features/admin-platform/i18n';
 import { Pill } from '@/features/admin-platform/components/ui';
 import { NOTIFICATION_KIND_TONES } from '@/features/admin-platform/pages/notifications/notificationsModel';
 import { badgeLabel, createFeedStore, POLL_INTERVAL_MS, shouldPoll } from './notificationFeed';
+
+const NOTIFICATION_KIND_KEY: Record<string, MessageKey> = {
+  system: 'shell.notificationsKindSystem',
+  announcement: 'shell.notificationsKindAnnouncement',
+  course_update: 'shell.notificationsKindCourseUpdate',
+  reminder: 'shell.notificationsKindReminder',
+  support_reply: 'shell.notificationsKindSupportReply',
+};
 
 const sharedFeed = createFeedStore({
   myNotifications: (limit) => adminPlatformService.myNotifications(limit),
@@ -100,6 +109,7 @@ export interface NotificationBellProps {
 }
 
 export function NotificationBell({ placement = 'header', onOpenSupportTicket }: NotificationBellProps) {
+  const { t } = useTranslation();
   const { profile } = useAuth();
   const userId = profile?.id ?? null;
   const backendReady = isBackendAvailable();
@@ -157,8 +167,8 @@ export function NotificationBell({ placement = 'header', onOpenSupportTicket }: 
 
   const badge = badgeLabel(state.unread);
   const label = state.unread > 0
-    ? `Bildirişnomalar (${state.unread} ta öqilmagan)`
-    : 'Bildirişnomalar';
+    ? t('shell.notificationsUnreadAria', { count: state.unread })
+    : t('shell.notificationsTitle');
 
   const popoverPosition = placement === 'sidebar'
     ? 'fixed left-[17rem] top-[4.25rem] z-[95] w-96 max-w-[calc(100vw-18rem)]'
@@ -174,8 +184,8 @@ export function NotificationBell({ placement = 'header', onOpenSupportTicket }: 
     >
       <header className="flex items-center justify-between gap-2 border-b border-hairline px-4 py-3">
         <div className="flex items-center gap-2">
-          <h2 id={titleId} className="text-sm font-extrabold text-ink">Bildirişnomalar</h2>
-          {state.unread > 0 && <Pill tone="brand">{state.unread} yangi</Pill>}
+          <h2 id={titleId} className="text-sm font-extrabold text-ink">{t('shell.notificationsTitle')}</h2>
+          {state.unread > 0 && <Pill tone="brand">{t('shell.notificationsNew', { count: state.unread })}</Pill>}
         </div>
         {state.unread > 0 && (
           <button
@@ -184,7 +194,7 @@ export function NotificationBell({ placement = 'header', onOpenSupportTicket }: 
             className="inline-flex min-h-8 cursor-pointer items-center gap-1 rounded-lg px-2 text-[11px] font-bold text-brand hover:bg-brand/10"
           >
             <CheckCheck aria-hidden="true" className="size-3.5" />
-            Barçasini öqilgan deb belgilaş
+            {t('shell.notificationsMarkAllRead')}
           </button>
         )}
       </header>
@@ -195,8 +205,8 @@ export function NotificationBell({ placement = 'header', onOpenSupportTicket }: 
             <span className="mx-auto mb-2 grid size-10 place-items-center rounded-xl bg-brand/10 text-brand">
               <Bell aria-hidden="true" className="size-4.5" />
             </span>
-            <p className="text-sm font-bold text-ink">Hozirça bildirişnomalar yöq</p>
-            <p className="mt-1 text-xs text-slatefine">Yangi e’lon va kurs yangiliklari şu yerda körinadi.</p>
+            <p className="text-sm font-bold text-ink">{t('shell.notificationsEmpty')}</p>
+            <p className="mt-1 text-xs text-slatefine">{t('shell.notificationsEmptyDesc')}</p>
           </div>
         ) : (
           state.rows.map((item) => {
@@ -222,10 +232,10 @@ export function NotificationBell({ placement = 'header', onOpenSupportTicket }: 
               >
                 <div className="flex items-center justify-between gap-2">
                   <Pill tone={NOTIFICATION_KIND_TONES[item.kind] ?? 'slate'}>
-                    {NOTIFICATION_KIND_LABELS[item.kind] ?? NOTIFICATION_KIND_LABELS.system}
+                    {t(NOTIFICATION_KIND_KEY[item.kind] ?? 'shell.notificationsKindSystem')}
                   </Pill>
                   <span className="inline-flex items-center gap-1.5 text-[11px] text-faint">
-                    {unread && <span aria-label="Öqilmagan" className="size-2 rounded-full bg-brand" />}
+                    {unread && <span aria-label={t('shell.notificationsUnreadDot')} className="size-2 rounded-full bg-brand" />}
                     {formatRelative(item.created_at)}
                   </span>
                 </div>
@@ -237,7 +247,7 @@ export function NotificationBell({ placement = 'header', onOpenSupportTicket }: 
                 </p>
                 {ticketId && onOpenSupportTicket && (
                   <p className="mt-1.5 text-[11px] font-bold text-brand-dark dark:text-brand">
-                    Murojaatni oçiş →
+                    {t('shell.notificationsOpenTicket')}
                   </p>
                 )}
               </button>

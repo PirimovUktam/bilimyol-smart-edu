@@ -195,6 +195,26 @@ export const uz = {
     thinking: "Tafakkur",
     if: "Agar",
     recoverySent: "manzilida hisob mavjud bölsa, tiklaş havolasi poçtangizga keladi.",
+    notificationsTitle: "Bildirişnomalar",
+    notificationsUnreadAria: "Bildirişnomalar ({count} ta öqilmagan)",
+    notificationsNew: "{count} yangi",
+    notificationsMarkAllRead: "Barçasini öqilgan deb belgilaş",
+    notificationsEmpty: "Hozirça bildirişnomalar yöq",
+    notificationsEmptyDesc: "Yangi e’lon va kurs yangiliklari şu yerda körinadi.",
+    notificationsUnreadDot: "Öqilmagan",
+    notificationsOpenTicket: "Murojaatni oçiş →",
+    notificationsKindSystem: "Tizim",
+    notificationsKindAnnouncement: "E’lon",
+    notificationsKindCourseUpdate: "Kurs yangiligi",
+    notificationsKindReminder: "Eslatma",
+    notificationsKindSupportReply: "Yordam javobi",
+    groupAssignmentsEyebrow: "B2B Guruh",
+    groupAssignmentsTitle: "Guruh topşiriqlari",
+    groupAssignmentsDefaultGroup: "Öquv guruhi",
+    groupAssignmentsCompleted: "Bajarildi",
+    groupAssignmentsDue: "Muddat: {date}",
+    groupAssignmentsRepeat: "Takrorlaş",
+    groupAssignmentsOpen: "Topşiriqni oçiş",
   },
   dashboard: {
     game: "Ziyo parvozi",
@@ -313,6 +333,8 @@ export const uz = {
     parentReportAccuracy: "Aniqlik",
     parentReportStreak: "Ketma-ketlik",
     parentReportMinutes: "Vaqt",
+    calculating: "Hisoblanmoqda…",
+    earned: "Erişildi",
   },
   profile: {
     nameRequired: "Ism böş qolmasligi kerak.",
@@ -486,6 +508,7 @@ export const uz = {
     cefrB2DeferredNote: "A1–C2 CEFR yöli töliq faol. Uşbu natija ekspert bahosiga asoslangan dastlabki yönaliş bölib, empirik IRT/Rasch kalibrlaşi yoki rasmiy xalqaro sertifikat hisoblanmaydi.",
     cefrScopeNote: "Bu içki diagnostika natijasi bölib, rasmiy xalqaro CEFR sertifikati örnini bosmaydi.",
     wrongLabel: "Xato",
+    initialHighlight: "diagnostika",
   },
   path: {
     openStages: "Oçiq bosqiçlar",
@@ -584,6 +607,11 @@ export const uz = {
     deferredStageBadge: "Tayyorlanmoqda",
     deferredStageNotice: "Uşbu bosqiç materiallari keyingi yangilanişda qöşiladi.",
     takePlacementFromFoundation: "Darajani aniqlaş (diagnostika)",
+    mapHighlight: "xaritasi",
+    physicsOverview: "0 → Milliy Sertifikat A+ · 8 modul · {labs} virtual laboratoriya · Yakuniy Mock Imtihon",
+    turkishOverview: "CEFR A1–C2 töliq kurs va TYS B2–C1 tayyorgarlik · 27 modul · 189 dars · 3 ta töliq TYS Mock · Jonli audio, karusel va gapiriş studiyasi",
+    reinforceNodeTitle: "Mustahkamlaş: {topic}",
+    reinforceNodeDesc: "Yölçi AI tavsiyasi: {topic} böyiça tuşunçalarni mustahkamlaş maşqi",
   },
   lesson: {
     topic: "Dars mavzusi",
@@ -720,6 +748,42 @@ export const uz = {
     variantError: "Yangi topşiriqni yuklab bölmadi. Qayta urinib köring.",
     prevLesson: "Oldingi dars",
     nextLesson: "Keyingi dars",
+    bodyLanguageNotice: "Uşbu dars matni özbek tilida taqdim etilgan.",
+    aiTranslationBadge: "AI tarjima",
+    defaultTitle: "Dars",
+    physicsFlowEyebrow: "Hodisa → Tajriba → Özlaştiriş",
+    physicsObjectivesTitle: "Darsning öquv maqsadlari",
+    physicsTermsSummary: "Fizik kattaliklar va SI atamalari ({count})",
+    computerObjectivesTitle: "Darsdan keyingi maqsadlar",
+    computerTermsSummary: "Asosiy atamalar ({count})",
+    computerSourcesSummary: "Dars manbalari ({count})",
+    physicsWorkedExamplesIntro: "Quyidagi namunaviy masalalarni SI birliklariga ötkaziş va bosqiçma-bosqiç yeçim mantiqiga e’tibor berib tahlil qiling:",
+    givenLabel: "Berilgan:",
+    answerLabel: "Javob:",
+    physicsReinforcementBadge: "Mustahkamlaş maşqi",
+    wordCount: "{count} söz",
+    minWordsSuffix: " · kamida {min} söz",
+    minWordsError: "Kamida {min} söz yozing (hozir: {count} söz).",
+    incorrectFallbackWithAnswer: "Nima uçun xato? Töğri javob — \"{answer}\". Yeçimni qadam-baqadam tekşirib köring.",
+    physicsDiagEyebrow: "Milliy sertifikat · Xatolar tahlili",
+    physicsDiagResult: "Bilim tekşiruvi natijasi: {passed} / {total} ({pct}%)",
+    physicsGradeAPlus: "A+ Daraja",
+    physicsPass80: "80% mezon bajarildi",
+    physicsNeedWork80: "Qayta işlaş zarur (<80%)",
+    physicsCertEstimateLabel: "Taxminiy Milliy sertifikat darajasi",
+    physicsReadySummary: "Ötiş mezoni (kamida {required}/{total} ta töğri javob) bajarildi.",
+    physicsReadySummaryWithLab: "Ötiş mezoni (kamida {required}/{total} ta töğri javob va virtual laboratoriya) bajarildi.",
+    physicsNotReadySummary: "Yakunlaş uçun kamida {required}/{total} ta (80%) töğri javob zarur. Quyidagi bandni bosib töğridan-töğri öşa savolga qayting:",
+    physicsNotReadySummaryWithLab: "Yakunlaş uçun kamida {required}/{total} ta (80%) töğri javob hamda virtual laboratoriya xulosasi zarur. Quyidagi bandni bosib töğridan-töğri öşa savolga qayting:",
+    physicsDomainsTitle: "Fizika bölimlari böyiça diagnostika (8 modul)",
+    physicsDomainsCounts: "Kuçli: {strong} ta · Mustahkamlaş zarur: {weak} ta",
+    physicsGoToQuestion: "Savolga →",
+    physicsRecommendReview: "Mustahkamlaş tavsiya etiladigan bölimlar:",
+    physicsLabUnconfirmed: "Virtual laboratoriya xulosasi hali tasdiqlanmagan",
+    physicsOpenStep: "{step}-qadamga qaytiş →",
+    physicsQuestionLabel: "{number}-savol",
+    physicsCorrectMark: "Töğri ✓",
+    physicsReviewAction: "Qayta işlaş →",
   },
   tutor: {
     unauthorized: "Sessiya tugagan. Yölçi AI uçun qayta kiring.",
@@ -776,6 +840,12 @@ export const uz = {
     englishWord: "Inglizça söz",
     searchWord: "Sözni izlaş",
     source: "Manba:",
+    you: "Siz",
+    turkishRoleplay1: "☕ Kafeda: «Bir Türk kahvesi lütfen» — rol öyini boşlaylik",
+    turkishRoleplay2: "🛍️ Dökonda: narx söraş va savdolaşiş dialogi",
+    turkishRoleplay3: "✈️ Aeroport va mehmonxonada röyxatdan ötiş suhbati",
+    turkishRoleplay4: "💼 Iş suhbati / Universitetda özimni taniştiriş",
+    turkishRoleplay5: "🎓 TYS Konuşma (B2–C1): fikr bildiriş va 5 bosqiçli tahlil",
   },
   entryPlan: {
     start: "Birinçi qadamingizni tanlang",
@@ -892,6 +962,18 @@ export const uz = {
     cancel: "Bekor qiliş",
     back: "Ortga qaytiş",
     save: "Saqlaş",
+    titleMath: "Matematika",
+    descMath: "Mantiqiy fikrlaş, masalalar va funksiyalarni çuqur mustahkamlaş kursi.",
+    titleEnglish: "Ingliz tili",
+    descEnglish: "Luğat, grammatika, tinglab tuşuniş va öqiş könikmalarini rivojlantiriş.",
+    titleComputerLiteracy: "Kompyuter savodxonligi",
+    descComputerLiteracy: "Noldan boşlab Windows, fayllar, internet, ofis dasturlari va raqamli xavfsizlikni amalda örganing.",
+    titleLogic: "Mantiq",
+    descLogic: "Mulohaza, dalil va qonuniyatlarni 6 bosqiçda amaliy vaziyatlar bilan örganing.",
+    titlePhysics: "Fizika",
+    descPhysics: "Fizikani 0 dan Milliy sertifikat A+ darajasigaça interaktiv virtual laboratoriyalar, jonli grafiklar, bosqiçli masalalar va testlar orqali çuqur örganing.",
+    titleTurkish: "Turk tili",
+    descTurkish: "Turk tili: A1–B2 asosiy kurs, C1–C2 kiriş modullari va töliq 180 daqiqalik TYS B2–C1 mock imtihon — jonli dialoglar, neyral audio, karusel, qöşimçalar vizualizatori va AI Suhbatdoş bilan.",
   },
   common: {
     language: 'Interfeys tili', light: 'Yoruğ rejimni yoqiş', dark: 'Qoronği rejimni yoqiş',
@@ -1143,10 +1225,9 @@ export const uz = {
 } as const;
 
 export type Translated<T> = { [K in keyof T]: T[K] extends string ? string : Translated<T[K]> };
-export type PartialTranslated<T> = { [K in keyof T]?: T[K] extends string ? string : PartialTranslated<T[K]> };
 export type MessageKey = { [N in keyof typeof uz]: `${N}.${keyof typeof uz[N] & string}` }[keyof typeof uz];
 let russian: Translated<typeof uz> | undefined;
-let english: PartialTranslated<typeof uz> | undefined;
+let english: Translated<typeof uz> | undefined;
 let loadingRu: Promise<void> | undefined;
 let loadingEn: Promise<void> | undefined;
 
@@ -1170,9 +1251,7 @@ export function message(language: 'uz' | 'ru' | 'en', key: MessageKey): string {
     return (russian ?? uz)[namespace][name as never];
   }
   if (language === 'en') {
-    const enNs = english?.[namespace] as Record<string, string | undefined> | undefined;
-    const translated = enNs?.[name];
-    if (typeof translated === 'string' && translated.length > 0) return translated;
+    return (english ?? uz)[namespace][name as never];
   }
   return uz[namespace][name as never];
 }

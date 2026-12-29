@@ -3,7 +3,7 @@ import { ArrowRight, CalendarClock, CheckCircle2, ClipboardList, Users } from 'l
 import { isSupabaseConfigured, supabase } from '@/core/config/supabase';
 import { useAuth } from '@/core/context/AuthContext';
 import { useTranslation } from '@/core/locales/useTranslation';
-import { toContentLanguage } from '@/core/preferences/preferences';
+import type { Language } from '@/core/preferences/preferences';
 import { Button } from '@/presentation/components/Button';
 
 export interface StudentGroupAssignment {
@@ -66,20 +66,61 @@ async function fetchStudentGroupAssignments(
   }));
 }
 
-function formatDueDate(iso: string | null | undefined, language: 'uz' | 'ru'): string | null {
+function formatDueDate(iso: string | null | undefined): string | null {
   if (!iso) return null;
   const date = new Date(iso);
   if (Number.isNaN(date.getTime())) return null;
   const day = String(date.getDate()).padStart(2, '0');
   const month = String(date.getMonth() + 1).padStart(2, '0');
   const year = date.getFullYear();
-  return language === 'ru' ? `${day}.${month}.${year}` : `${day}.${month}.${year}`;
+  return `${day}.${month}.${year}`;
 }
+
+const ASSIGNMENT_COPY: Record<
+  Language,
+  {
+    eyebrow: string;
+    heading: string;
+    defaultGroup: string;
+    completed: string;
+    duePrefix: string;
+    repeat: string;
+    open: string;
+  }
+> = {
+  uz: {
+    eyebrow: 'B2B Guruh',
+    heading: 'Guruh topşiriqlari',
+    defaultGroup: 'Öquv guruhi',
+    completed: 'Bajarildi',
+    duePrefix: 'Muddat',
+    repeat: 'Takrorlaş',
+    open: 'Topşiriqni oçiş',
+  },
+  ru: {
+    eyebrow: 'Класс и группа',
+    heading: 'Задания группы',
+    defaultGroup: 'Учебная группа',
+    completed: 'Выполнено',
+    duePrefix: 'Срок',
+    repeat: 'Повторить',
+    open: 'Открыть задание',
+  },
+  en: {
+    eyebrow: 'Class & group',
+    heading: 'Group assignments',
+    defaultGroup: 'Study group',
+    completed: 'Completed',
+    duePrefix: 'Due',
+    repeat: 'Review',
+    open: 'Open assignment',
+  },
+};
 
 export interface StudentGroupAssignmentsCardProps {
   assignments: StudentGroupAssignment[];
   completedLessonIds: string[];
-  language: 'uz' | 'ru';
+  language: Language;
   onOpenAssignment?: (assignment: StudentGroupAssignment) => void;
 }
 
@@ -90,9 +131,9 @@ export function StudentGroupAssignmentsCard({
   onOpenAssignment,
 }: StudentGroupAssignmentsCardProps) {
   if (assignments.length === 0) return null;
-  const isRu = language === 'ru';
-  const headingText = isRu ? 'Задания группы' : 'Guruh topşiriqlari';
-  const eyebrowText = isRu ? 'Класс и группа' : 'B2B Guruh';
+  const copy = ASSIGNMENT_COPY[language] ?? ASSIGNMENT_COPY.uz;
+  const headingText = copy.heading;
+  const eyebrowText = copy.eyebrow;
 
   return (
     <section
@@ -121,7 +162,7 @@ export function StudentGroupAssignmentsCard({
       <ul className="grid gap-3 sm:grid-cols-2">
         {assignments.map((item) => {
           const isCompleted = Boolean(item.lessonId && completedLessonIds.includes(item.lessonId));
-          const dueLabel = formatDueDate(item.dueAt, language);
+          const dueLabel = formatDueDate(item.dueAt);
           const isOverdue = Boolean(
             item.dueAt && !isCompleted && Date.parse(item.dueAt) < Date.now(),
           );
@@ -134,12 +175,12 @@ export function StudentGroupAssignmentsCard({
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="inline-flex items-center gap-1.5 text-xs font-bold text-brand-dark">
                     <ClipboardList aria-hidden="true" className="size-3.5" />
-                    {item.groupName || (isRu ? 'Учебная группа' : 'Öquv guruhi')}
+                    {item.groupName || copy.defaultGroup}
                   </span>
                   {isCompleted ? (
                     <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-bold text-emerald-700 dark:text-emerald-300">
                       <CheckCircle2 aria-hidden="true" className="size-3.5" />
-                      {isRu ? 'Выполнено' : 'Bajarildi'}
+                      {copy.completed}
                     </span>
                   ) : dueLabel ? (
                     <span
@@ -150,7 +191,7 @@ export function StudentGroupAssignmentsCard({
                       }`}
                     >
                       <CalendarClock aria-hidden="true" className="size-3" />
-                      {isRu ? `Срок: ${dueLabel}` : `Muddat: ${dueLabel}`}
+                      {`${copy.duePrefix}: ${dueLabel}`}
                     </span>
                   ) : null}
                 </div>
@@ -173,9 +214,7 @@ export function StudentGroupAssignmentsCard({
                     rightIcon={<ArrowRight aria-hidden="true" className="size-3.5" />}
                     className="min-h-10"
                   >
-                    {isCompleted
-                      ? (isRu ? 'Повторить' : 'Takrorlaş')
-                      : (isRu ? 'Открыть задание' : 'Topşiriqni oçiş')}
+                    {isCompleted ? copy.repeat : copy.open}
                   </Button>
                 </div>
               )}
@@ -226,7 +265,7 @@ export function StudentGroupAssignments({
     <StudentGroupAssignmentsCard
       assignments={assignments}
       completedLessonIds={completedLessonIds}
-      language={toContentLanguage(language)}
+      language={language}
       onOpenAssignment={onOpenAssignment}
     />
   );

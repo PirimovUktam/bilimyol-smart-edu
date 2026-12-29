@@ -1,4 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
+import { getLocalizedCourseTitle, getLocalizedSkillName } from '@/core/locales/courseLocalization';
 import { formatCount } from '@/core/locales/pluralize';
 import { useEffect, useState } from 'react';
 import { ArrowRight, BookOpenCheck, ChartNoAxesCombined, CheckCircle2, Clock, Flame, RefreshCw, Sparkles, Target, TrendingUp, Trophy, XCircle, Zap, type LucideIcon } from 'lucide-react';
@@ -67,13 +68,14 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
     skills,
     skillScores: scores,
     roadmap: path,
+    language,
   });
   const completed = new Set(profile?.completedLessonIds);
   const evaluated = (mathPilot ? path?.nodes.flatMap((node) =>
     node.mastery?.answered && !node.isOptional ? [{
-      id: node.id, name: node.title, score: Math.round(100 * node.mastery.correct / node.mastery.answered),
+      id: node.id, name: (language === 'ru' && node.titleRu) ? node.titleRu : node.title, score: Math.round(100 * node.mastery.correct / node.mastery.answered),
     }] : []) ?? [] : skills.flatMap((skill) =>
-    scores[skill.id] ? [{ ...skill, score: scores[skill.id].score }] : [])).sort((a, b) => b.score - a.score);
+    scores[skill.id] ? [{ ...skill, name: getLocalizedSkillName(skill, language), score: scores[skill.id].score }] : [])).sort((a, b) => b.score - a.score);
   const achievements = getLearningAchievements(completed.size, profile?.streakDays ?? 0);
 
   return (
@@ -259,7 +261,7 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
           </div>
           {accuracy == null ? (
             <p className="text-sm leading-relaxed text-slatefine">
-              {totals ? t('progress.noAttempts') : 'Hisoblanmoqda…'}
+              {totals ? t('progress.noAttempts') : t('progress.calculating')}
             </p>
           ) : (
             <div className="space-y-3">
@@ -291,7 +293,7 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
                 return (
                   <li key={course.id} className="space-y-2.5 rounded-2xl border border-hairline bg-canvas/70 p-4">
                     <div className="flex flex-wrap justify-between gap-2 text-sm">
-                      <strong className="heading font-extrabold">{course.title}</strong>
+                      <strong className="heading font-extrabold">{getLocalizedCourseTitle(course, t)}</strong>
                       {course.lessons.length > 0 && (
                         <Badge variant="indigo" size="sm">
                           {lessonCount} / {formatCount(language, 'lesson', course.lessons.length)}
@@ -365,13 +367,13 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
                   <Trophy aria-hidden="true" className="size-5" />
                 </span>
                 <Badge variant={earned ? 'emerald' : 'slate'} size="sm">
-                  {earned ? 'Erişildi' : t('progress.locked')}
+                  {earned ? t('progress.earned') : t('progress.locked')}
                 </Badge>
               </div>
               <div>
                 <h3 className="heading font-extrabold">{t(title)}</h3>
                 <p className="mt-1 text-xs text-slatefine">
-                  {t(description)} · {earned ? 'Erişildi' : t('progress.locked')}
+                  {t(description)} · {earned ? t('progress.earned') : t('progress.locked')}
                 </p>
               </div>
             </Card>
