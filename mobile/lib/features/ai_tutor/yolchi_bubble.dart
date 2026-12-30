@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
+import '../../core/widgets/math_text.dart';
 
 void scrollToBottomSmart(ScrollController controller, {bool force = false}) {
   if (!controller.hasClients) return;
@@ -98,24 +99,34 @@ class YolchiBubble extends StatelessWidget {
                       : CrossAxisAlignment.end,
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    Text.rich(
-                      TextSpan(
-                        text: message,
+                    if (isStreaming)
+                      Text.rich(
+                        TextSpan(
+                          text: message,
+                          style: AppTypography.ui(
+                            color: textColor,
+                            fontSize: 15,
+                            height: 1.45,
+                            letterSpacing: 0.1,
+                          ),
+                          children: [
+                            WidgetSpan(
+                              alignment: PlaceholderAlignment.middle,
+                              child: _StreamingCursor(color: c.brand),
+                            ),
+                          ],
+                        ),
+                      )
+                    else
+                      MathText(
+                        message,
                         style: AppTypography.ui(
                           color: textColor,
                           fontSize: 15,
                           height: 1.45,
                           letterSpacing: 0.1,
                         ),
-                        children: [
-                          if (isStreaming)
-                            WidgetSpan(
-                              alignment: PlaceholderAlignment.middle,
-                              child: _StreamingCursor(color: c.brand),
-                            ),
-                        ],
                       ),
-                    ),
                     if (showHelpfulAction &&
                         isYolchi &&
                         !isError &&

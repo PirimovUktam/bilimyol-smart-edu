@@ -89,6 +89,7 @@ const RU_SAME_AS_UZ_ALLOWLIST = new Set<string>([
   'profile.providerGoogle',
   'profile.providerEmail',
   'common.tutor',
+  'common.mobileTutor',
   'auth.phonePlaceholder',
   'tour.stepCounter',
   'tour.nodeFocal',

@@ -33,8 +33,8 @@ try {
   assert.equal(await page.getByText("DARAJA 1 / 5").isVisible(), true);
   const soundButton = page.getByRole("button", { name: "Ovozni öçiriş" });
   await soundButton.click();
-  assert.equal(await page.getByRole("button", { name: "Ovozni yoqish" }).getAttribute("aria-pressed"), "false");
-  await page.getByRole("button", { name: "Ovozni yoqish" }).click();
+  assert.equal(await page.getByRole("button", { name: "Ovozni yoqiş" }).getAttribute("aria-pressed"), "false");
+  await page.getByRole("button", { name: "Ovozni yoqiş" }).click();
   assert.equal(await page.getByRole("button", { name: "Ovozni öçiriş" }).getAttribute("aria-pressed"), "true");
   await page.getByRole("button", { name: /Qoron/ }).click();
   assert.equal(await page.evaluate(() => document.documentElement.dataset.theme), "dark");
@@ -56,7 +56,7 @@ try {
   const pausedAt = await progress.getAttribute("aria-valuenow");
   await page.waitForTimeout(280);
   assert.equal(await progress.getAttribute("aria-valuenow"), pausedAt);
-  await page.getByRole("button", { name: "Davom etish" }).click();
+  await page.getByRole("button", { name: "Davom etiş" }).click();
 
   await stage.evaluate((element) => {
     element.dispatchEvent(new PointerEvent("pointerdown", {
@@ -67,7 +67,7 @@ try {
     }));
   });
   assert.match(await page.getByRole("status").innerText(), /1-yölak/);
-  await page.getByRole("button", { name: "Sakrash" }).click();
+  await page.getByRole("button", { name: "Sakraş" }).click();
   await page.getByRole("button", { name: "Öngga ötiş" }).click();
 
   await page.setViewportSize({ width: 320, height: 780 });

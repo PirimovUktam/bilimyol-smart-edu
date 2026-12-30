@@ -808,14 +808,28 @@ class SupabaseLessonRepository implements ILessonRepository {
         await _getGeneratedLessonById(client, lessonId);
   }
 
+  static const String baseRoadmapSelectColumns =
+      'id, course_id, skill_id, skill_domain, cefr_level, '
+      'title, title_ru, description, description_ru, prerequisites, '
+      'module_id, module_title, module_title_ru, unit_id, '
+      'can_do_objective, can_do_objective_ru, '
+      'node_kind, is_checkpoint, has_rich_exercise, task_kind, '
+      'required_score, is_reinforcement, target_lesson_id, '
+      'estimated_minutes, order_index, is_active';
+
   @override
   Future<Lesson?> getLessonByCourseAndSkill(
     String courseId,
-    String skillId,
-  ) async {
+    String skillId, {
+    String? language,
+  }) async {
     if (!SupabaseConfig.hasRemoteConfiguration &&
         SupabaseConfig.kIncludeInMemoryBanks) {
-      return _requireFallback().getLessonByCourseAndSkill(courseId, skillId);
+      return _requireFallback().getLessonByCourseAndSkill(
+        courseId,
+        skillId,
+        language: language,
+      );
     }
     final client = _requireClient();
     await _requireAuthenticated(client);
@@ -833,17 +847,47 @@ class SupabaseLessonRepository implements ILessonRepository {
         .maybeSingle();
     if (row != null) return parseLearnerLesson(Map<String, dynamic>.from(row));
 
-    final generated = await client
-        .from('learner_generated_lessons')
-        .select('*')
-        .eq('course_id', courseId)
-        .eq('skill_id', skillId)
-        .order('created_at', ascending: false)
-        .limit(1)
-        .maybeSingle();
-    return generated == null
-        ? null
-        : parseLearnerLesson(Map<String, dynamic>.from(generated));
+    final normalizedLanguage =
+        (language == 'uz' || language == 'ru' || language == 'en')
+        ? language
+        : null;
+    Map<String, dynamic>? generated;
+    if (normalizedLanguage != null) {
+      try {
+        final scoped = await client
+            .from('learner_generated_lessons')
+            .select('*')
+            .eq('course_id', courseId)
+            .eq('skill_id', skillId)
+            .eq('language', normalizedLanguage)
+            .order('created_at', ascending: false)
+            .limit(1)
+            .maybeSingle();
+        if (scoped != null) {
+          generated = Map<String, dynamic>.from(scoped);
+        }
+      } on PostgrestException catch (error) {
+        // Safely fall back when the view does not expose `language` yet.
+        if (error.code != '42703' &&
+            !error.message.toLowerCase().contains('language')) {
+          rethrow;
+        }
+      }
+    }
+    if (generated == null) {
+      final fallbackGenerated = await client
+          .from('learner_generated_lessons')
+          .select('*')
+          .eq('course_id', courseId)
+          .eq('skill_id', skillId)
+          .order('created_at', ascending: false)
+          .limit(1)
+          .maybeSingle();
+      if (fallbackGenerated != null) {
+        generated = Map<String, dynamic>.from(fallbackGenerated);
+      }
+    }
+    return generated == null ? null : parseLearnerLesson(generated);
   }
 
   static NodeStatus _nodeStatus(Object? raw) {
@@ -967,13 +1011,7 @@ class SupabaseLessonRepository implements ILessonRepository {
         ? await client.rpc('get_math_progression')
         : await client
               .from('roadmap_nodes')
-              .select(
-                'id, course_id, skill_id, title, description, prerequisites, '
-                'module_id, module_title, can_do_objective, '
-                'node_kind, is_checkpoint, '
-                'required_score, is_reinforcement, target_lesson_id, '
-                'estimated_minutes, order_index, is_active',
-              )
+              .select(baseRoadmapSelectColumns)
               .eq('course_id', courseId)
               .eq('is_active', true)
               .order('order_index');

@@ -55,11 +55,18 @@ class GroupAssignmentsScreen extends ConsumerWidget {
     final lang = s.languageCode;
     final isDemo = demoSessionActive.value;
     final assignmentsAsync = ref.watch(studentGroupAssignmentsProvider);
+    final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
 
     return Scaffold(
       backgroundColor: c.canvas,
       appBar: AppBar(
-        title: Text(s.groupAssignmentsTitle),
+        toolbarHeight: isLargeText ? 96 : null,
+        title: Text(
+          s.groupAssignmentsTitle,
+          softWrap: true,
+          maxLines: isLargeText ? null : 1,
+          overflow: isLargeText ? TextOverflow.visible : TextOverflow.ellipsis,
+        ),
       ),
       body: SafeArea(
         child: Center(

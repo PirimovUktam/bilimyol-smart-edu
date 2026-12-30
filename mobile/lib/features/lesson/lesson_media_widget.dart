@@ -223,13 +223,23 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
                         ),
                       ),
                       AppBadge(
-                        text: widget.media.kind == LessonMediaKind.image
-                            ? s.pick(
-                                uz: 'Rasm',
-                                ru: 'Иллюстрация',
-                                en: 'Illustration',
-                              )
-                            : s.pick(uz: 'Audio', ru: 'Аудио', en: 'Audio'),
+                        text: switch (widget.media.kind) {
+                          LessonMediaKind.image => s.pick(
+                            uz: 'Rasm',
+                            ru: 'Иллюстрация',
+                            en: 'Illustration',
+                          ),
+                          LessonMediaKind.video => s.pick(
+                            uz: 'Video',
+                            ru: 'Видео',
+                            en: 'Video',
+                          ),
+                          LessonMediaKind.audio => s.pick(
+                            uz: 'Audio',
+                            ru: 'Аудио',
+                            en: 'Audio',
+                          ),
+                        },
                         variant: AppBadgeVariant.teal,
                       ),
                     ],

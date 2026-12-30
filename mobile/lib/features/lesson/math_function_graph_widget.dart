@@ -271,19 +271,11 @@ class _MathFunctionGraphWidgetState extends State<MathFunctionGraphWidget> {
                   mainAxisSize: MainAxisSize.min,
                   children: [
                     Text(
-                      s.interactiveGraphTitle,
+                      '${s.interactiveGraphTitle}: ${_spec.label}',
                       style: AppTypography.ui(
                         fontSize: 14,
                         fontWeight: FontWeight.w800,
                         color: c.ink,
-                      ),
-                    ),
-                    Text(
-                      _spec.label,
-                      style: AppTypography.mono(
-                        fontSize: 12,
-                        fontWeight: FontWeight.w700,
-                        color: c.slatefine,
                       ),
                     ),
                   ],

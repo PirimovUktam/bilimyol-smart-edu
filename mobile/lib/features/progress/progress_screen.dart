@@ -38,6 +38,18 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
   void initState() {
     super.initState();
     _loadActivity();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      final activeCourse = ref.read(courseStateNotifierProvider).activeCourse;
+      if (activeCourse != null && usesMathMastery(activeCourse.id)) {
+        final currentPath = ref.read(roadmapStateNotifierProvider).valueOrNull;
+        if (currentPath?.courseId != activeCourse.id) {
+          ref
+              .read(roadmapStateNotifierProvider.notifier)
+              .loadRoadmap(activeCourse.id);
+        }
+      }
+    });
   }
 
   Future<void> _loadActivity() async {

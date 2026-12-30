@@ -199,7 +199,7 @@ export const TurkishCarouselDeck: React.FC<{
       }}
     >
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center gap-1.5">
+        <div className="flex items-center">
           {slides.map((item, idx) => (
             <button
               key={`${item.kind}-${idx}`}
@@ -207,14 +207,19 @@ export const TurkishCarouselDeck: React.FC<{
               aria-label={`${idx + 1} / ${slides.length}`}
               aria-current={idx === safeIndex ? 'step' : undefined}
               onClick={() => setIndex(idx)}
-              className={`h-2 rounded-full transition-all ${
-                idx === safeIndex
-                  ? 'w-7 bg-brand'
-                  : idx < safeIndex
-                  ? 'w-2.5 bg-brand/45'
-                  : 'w-2.5 bg-hairline hover:bg-slatefine/50'
-              }`}
-            />
+              className="inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+            >
+              <span
+                aria-hidden="true"
+                className={`block h-2 rounded-full transition-all ${
+                  idx === safeIndex
+                    ? 'w-7 bg-brand'
+                    : idx < safeIndex
+                    ? 'w-2.5 bg-brand/45'
+                    : 'w-2.5 bg-hairline hover:bg-slatefine/50'
+                }`}
+              />
+            </button>
           ))}
         </div>
         <span className="font-mono text-xs font-bold text-slatefine">
@@ -243,9 +248,9 @@ export const TurkishCarouselDeck: React.FC<{
             )}
           </div>
 
-          <h4 className="mt-3 text-base font-extrabold text-ink sm:text-lg">
+          <h3 className="mt-3 text-base font-extrabold text-ink sm:text-lg">
             {isRu ? slide.titleRu || slide.title : slide.title}
-          </h4>
+          </h3>
 
           <p className={`mt-2 rounded-xl border border-hairline bg-paper/90 px-4 py-3 text-lg font-extrabold tracking-tight ${style.accent} sm:text-xl`}>
             {slide.turkishText}
@@ -383,7 +388,7 @@ export const TurkishGrammarVisualizer: React.FC<{
           <button
             type="button"
             onClick={() => setActiveStage(0)}
-            className={`rounded-xl px-3 py-1.5 text-sm font-extrabold transition-all ${
+            className={`inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-xl px-3.5 py-2 text-sm font-extrabold transition-all ${
               clampedStage === 0
                 ? 'bg-indigo-600 text-white shadow-sm'
                 : 'bg-indigo-500/10 text-indigo-700 hover:bg-indigo-500/20 dark:text-indigo-300'
@@ -400,7 +405,7 @@ export const TurkishGrammarVisualizer: React.FC<{
                 <button
                   type="button"
                   onClick={() => setActiveStage(stageNum)}
-                  className={`rounded-xl border px-3 py-1.5 text-sm font-extrabold transition-all ${
+                  className={`inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-xl border px-3.5 py-2 text-sm font-extrabold transition-all ${
                     attached
                       ? 'border-indigo-600 bg-indigo-600 text-white shadow-sm'
                       : 'border-dashed border-indigo-400/60 bg-canvas text-ink hover:border-indigo-500'
@@ -494,7 +499,7 @@ export const TurkishGrammarVisualizer: React.FC<{
                 key={`${option}-${idx}`}
                 type="button"
                 onClick={() => handleOptionClick(idx)}
-                className={`rounded-xl border px-3.5 py-2 text-sm font-bold transition-colors ${tone}`}
+                className={`inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-xl border px-3.5 py-2 text-sm font-bold transition-colors ${tone}`}
               >
                 {option}
               </button>
@@ -1371,9 +1376,9 @@ export const TurkishVocabBankPanel: React.FC<{
           {groupedByTopic.map(([topic, items]) => (
             <div key={topic} className="space-y-2">
               <div className="flex items-center justify-between gap-2">
-                <h4 className="text-xs font-extrabold uppercase tracking-wide text-indigo-700 dark:text-indigo-300">
+                <h3 className="text-xs font-extrabold uppercase tracking-wide text-indigo-700 dark:text-indigo-300">
                   {topic}
-                </h4>
+                </h3>
                 <span className="font-mono text-[12px] font-bold text-slatefine">
                   {items.length}
                 </span>

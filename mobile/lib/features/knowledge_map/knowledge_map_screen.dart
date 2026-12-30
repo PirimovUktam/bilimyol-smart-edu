@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import '../../app/providers.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/l10n/app_strings.dart';
+import '../../core/l10n/course_localization.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
@@ -485,9 +486,15 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
         .length;
 
     String resolveSkillName(String skillId) =>
-        skills.where((sk) => sk.id == skillId).firstOrNull?.name ??
-        path.nodes.where((n) => n.skillId == skillId).firstOrNull?.title ??
-        skillId;
+        skills
+            .where((sk) => sk.id == skillId)
+            .firstOrNull
+            ?.localizedName(lang) ??
+        path.nodes
+            .where((n) => n.skillId == skillId)
+            .firstOrNull
+            ?.localizedTitle(lang) ??
+        localizedSkillName(skillId, skillId, lang);
 
     return ListView(
       padding: const EdgeInsets.fromLTRB(20, 12, 20, 24),
@@ -1033,6 +1040,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
     required List<LearningPathNode> roadmapNodes,
   }) {
     final activeCourse = courseState.activeCourse;
+    final lang = s.languageCode;
     return learnerAsync.when(
       loading: () => const Center(child: CircularProgressIndicator()),
       error: (_, _) => FriendlyErrorState(
@@ -1082,7 +1090,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                   badgeText: s.weakLinkBadge,
                   scoreText: '${weakestSkill.score}%',
                   titleText: s.weakSkillPrompt(
-                    weakestSkillObj?.name ?? s.lessonLabel,
+                    weakestSkillObj?.localizedName(lang) ?? s.lessonLabel,
                   ),
                   subtitleText: s.isUz
                       ? 'Yöl xaritasida uşbu mavzuga maxsus mustahkamlaş qadami qöşildi.'
@@ -1178,7 +1186,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                                       WrapCrossAlignment.center,
                                   children: [
                                     Text(
-                                      skill.name,
+                                      skill.localizedName(lang),
                                       style: AppTypography.ui(
                                         fontSize: 15,
                                         fontWeight: FontWeight.w800,
@@ -1224,7 +1232,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                           ),
                           const SizedBox(height: 6),
                           Text(
-                            skill.description,
+                            skill.localizedDescription(lang),
                             style: AppTypography.ui(
                               fontSize: 12.5,
                               color: c.slatefine,

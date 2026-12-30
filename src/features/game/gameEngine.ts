@@ -79,8 +79,8 @@ export type RunnerRank = {
 
 const RUNNER_RANKS = [
   { title: "Koinot sayyohi", stars: 0 },
-  { title: "Yulduz izlovchi", stars: 5 },
-  { title: "Orbita tadqiqotchisi", stars: 15 },
+  { title: "Yulduz izlovçi", stars: 5 },
+  { title: "Orbita tadqiqotçisi", stars: 15 },
   { title: "Galaktika bilimdoni", stars: 30 },
   { title: "Ziyo sardori", stars: 50 },
 ] as const;

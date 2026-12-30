@@ -44,12 +44,12 @@ const studyLinks = [
 ] as const;
 
 const mobileLinks = [
-  { id: 'dashboard', label: 'common.home', icon: House },
-  { id: 'game', label: 'common.game', icon: Gamepad2 },
-  { id: 'roadmap', label: 'common.path', icon: Route },
-  { id: 'ai-tutor', label: 'common.tutor', icon: MessageCircle },
-  { id: 'progress', label: 'common.progress', icon: ChartNoAxesCombined },
-  { id: 'profile', label: 'common.profile', icon: Settings },
+  { id: 'dashboard', label: 'common.home', shortLabel: 'common.mobileHome', icon: House },
+  { id: 'game', label: 'common.game', shortLabel: 'common.game', icon: Gamepad2 },
+  { id: 'roadmap', label: 'common.path', shortLabel: 'common.mobilePath', icon: Route },
+  { id: 'ai-tutor', label: 'common.tutor', shortLabel: 'common.mobileTutor', icon: MessageCircle },
+  { id: 'progress', label: 'common.progress', shortLabel: 'common.mobileProgress', icon: ChartNoAxesCombined },
+  { id: 'profile', label: 'common.profile', shortLabel: 'common.profile', icon: Settings },
 ] as const;
 
 const adminLink = { id: 'admin', label: 'common.admin', icon: Shield } as const;
@@ -94,7 +94,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
           : 'mt-4 flex min-h-11 w-full cursor-pointer items-center gap-2.5 rounded-2xl border border-hairline bg-paper px-3.5 text-left text-xs font-bold text-slatefine transition-all hover:border-hairline hover:bg-paper'
       }
     >
-      <span className="grid size-7 shrink-0 place-items-center rounded-lg bg-[#4438a2] text-white shadow-xs">
+      <span className="grid size-7 shrink-0 place-items-center rounded-lg bg-brand-dark text-white dark:text-navy shadow-xs">
         <BookOpen aria-hidden="true" className="size-3.5" />
       </span>
       <span className="max-w-32 truncate">{course ? getLocalizedCourseTitle(course, t) : t('common.chooseCourse')}</span>
@@ -175,7 +175,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
                   aria-live="polite"
                   className="fade-up mt-2.5 flex items-center justify-center gap-1.5 rounded-xl border border-cyan-400/35 bg-cyan-500/15 px-3 py-2 text-center text-xs font-bold text-ink"
                 >
-                  <Sparkles aria-hidden="true" className="size-3.5 shrink-0 text-cyan-300" />{t('dashboard.comingSoon')}</p>
+                  <Sparkles aria-hidden="true" className="size-3.5 shrink-0 text-cyan-700 dark:text-cyan-300" />{t('dashboard.comingSoon')}</p>
               )}
             </div>
           )}
@@ -189,7 +189,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
           >
             <Avatar
               name={name}
-              className="bg-purple-500/25! text-brand-dark!"
+              className="bg-brand-soft! text-brand-dark!"
             />
             <span className="min-w-0 flex-1 truncate text-ink">{name}</span>
             <Settings
@@ -228,16 +228,19 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
 
       {!restrictToAdminOnly && (
         <nav className="workspace-mobile-nav" aria-label={t('common.mobileNavigation')}>
-          {mobileLinks.map(({ id, label, icon: Icon }) => (
+          {mobileLinks.map(({ id, label, shortLabel, icon: Icon }) => (
             <button
               type="button"
               key={id}
               onClick={() => select(id)}
+              aria-label={t(label)}
               aria-current={section === id ? 'page' : undefined}
               className="workspace-tab text-[12px] leading-tight"
             >
               <Icon aria-hidden="true" className="size-5 shrink-0" />
-              <span className="block w-full min-w-0 truncate leading-tight">{t(label)}</span>
+              <span aria-hidden="true" className="block w-full min-w-0 truncate leading-tight">
+                {t(shortLabel)}
+              </span>
             </button>
           ))}
         </nav>
@@ -247,10 +250,10 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
         <div
           role="dialog"
           aria-label={t('dashboard.premiumNotice')}
-          className="fade-up fixed right-4 bottom-20 z-50 max-w-sm rounded-2xl border border-hairline bg-paper p-4 text-ink shadow-[0_20px_50px_rgba(4,6,22,0.85)] backdrop-blur-xl lg:bottom-6 lg:right-6 lg:top-auto"
+          className="fade-up fixed right-4 bottom-20 z-50 max-w-sm rounded-2xl border border-hairline bg-paper p-4 text-ink shadow-xl backdrop-blur-xl lg:bottom-6 lg:right-6 lg:top-auto"
         >
           <div className="flex items-start gap-3">
-            <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-amber-400/25 to-purple-500/25 text-amber-300 ring-1 ring-amber-400/35">
+            <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-amber-400/25 to-purple-500/25 text-amber-700 dark:text-amber-300 ring-1 ring-amber-400/35">
               <Crown aria-hidden="true" className="size-5" />
             </span>
             <div className="min-w-0 flex-1">

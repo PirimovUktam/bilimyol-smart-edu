@@ -265,7 +265,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
       appBar: AppBar(
         toolbarHeight: isLargeText ? 144 : null,
         title: Text(
-          s.isRu ? 'Мой учебный путь' : s.myRoadmapTitle,
+          s.myRoadmapTitle,
           softWrap: true,
           maxLines: isLargeText ? null : 1,
           overflow: isLargeText ? TextOverflow.visible : TextOverflow.ellipsis,
@@ -1316,17 +1316,20 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Row(
-                            children: [
-                              AppBadge(
-                                text: lvl.cefrLevel,
-                                variant: isLevelLocked
-                                    ? AppBadgeVariant.slate
-                                    : AppBadgeVariant.blue,
-                              ),
-                              const SizedBox(width: 8),
-                              Expanded(
-                                child: Text(
+                          SizedBox(
+                            width: double.infinity,
+                            child: Wrap(
+                              spacing: 8,
+                              runSpacing: 6,
+                              crossAxisAlignment: WrapCrossAlignment.center,
+                              children: [
+                                AppBadge(
+                                  text: lvl.cefrLevel,
+                                  variant: isLevelLocked
+                                      ? AppBadgeVariant.slate
+                                      : AppBadgeVariant.blue,
+                                ),
+                                Text(
                                   lvl.localizedTitle(lang),
                                   style: AppTypography.ui(
                                     fontSize: 16,
@@ -1334,15 +1337,14 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                                     color: c.ink,
                                   ),
                                 ),
-                              ),
-                              const SizedBox(width: 8),
-                              AppBadge(
-                                text: '$lvlCompleted / ${lvlBaseNodes.length}',
-                                variant: isLevelLocked
-                                    ? AppBadgeVariant.slate
-                                    : AppBadgeVariant.emerald,
-                              ),
-                            ],
+                                AppBadge(
+                                  text: '$lvlCompleted / ${lvlBaseNodes.length}',
+                                  variant: isLevelLocked
+                                      ? AppBadgeVariant.slate
+                                      : AppBadgeVariant.emerald,
+                                ),
+                              ],
+                            ),
                           ),
                           if (isLevelLocked) ...[
                             const SizedBox(height: 8),

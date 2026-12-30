@@ -91,7 +91,7 @@
       ]
     },
     {
-      "source": "/((?!assets/|images/|lesson-media/).*)",
+      "source": "/((?!assets/|images/|lesson-media/|\\.well-known/|llms\\.txt).*)",
       "headers": [
         {
           "key": "Cache-Control",

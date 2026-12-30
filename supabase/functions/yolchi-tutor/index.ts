@@ -17,6 +17,7 @@ import {
   buildLessonLanguageRule,
   buildQuestionTextPlaceholder,
   finalizeTutorResponse,
+  isOriginAllowed,
   normalizeTutorLanguage,
   type TutorLanguage,
 } from "./language-policy.ts";
@@ -33,8 +34,9 @@ const allowedOrigins = (() => {
 
 function corsHeaders(req?: Request) {
   const origin = req?.headers.get("Origin")?.replace(/\/$/, "");
+  const allowOrigin = origin && isOriginAllowed(origin, allowedOrigins, Deno.env.get("SUPABASE_URL"));
   return {
-    ...(origin && allowedOrigins.has(origin) ? { "Access-Control-Allow-Origin": origin } : {}),
+    ...(allowOrigin ? { "Access-Control-Allow-Origin": origin } : {}),
     "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
     "Access-Control-Allow-Methods": "POST, OPTIONS",
     "Vary": "Origin",
@@ -180,9 +182,13 @@ async function getSkill(client: SupabaseClient, courseId: string, skillId: strin
 }
 
 serve(async (req: Request) => {
+  const origin = req.headers.get("Origin")?.replace(/\/$/, "");
   const headers = { ...corsHeaders(req), "Content-Type": "application/json", "Cache-Control": "no-store" };
   const json = (value: unknown, status = 200) =>
     new Response(JSON.stringify(value), { status, headers });
+  if (!isOriginAllowed(origin, allowedOrigins, Deno.env.get("SUPABASE_URL"))) {
+    return json({ error: "origin_not_allowed" }, 403);
+  }
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers });
   if (req.method !== "POST") return json({ error: "Faqat POST sörovi qabul qilinadi." }, 405);
 
@@ -256,7 +262,7 @@ serve(async (req: Request) => {
       if (!isId(payload.lessonId) || !isId(payload.questionId) || typeof payload.requestKey !== "string" || !/^[A-Za-z0-9_-]{1,80}$/.test(payload.requestKey)) {
         throw new TutorHttpError(400, "Variant yaratiş uçun lessonId, questionId va requestKey talab qilinadi.");
       }
-      if (isMathDraftGeneration(payload.courseId, action)) {
+      if (isMathDraftGeneration(payload.courseId, action) || !geminiApiKey) {
         logAudit({ requestId, userId: user.id, action, latency: Date.now() - startTime, status: 200 });
         return json({ status: "unavailable" });
       }
@@ -298,6 +304,7 @@ serve(async (req: Request) => {
         user.id,
         service,
         geminiApiKey,
+        requestLanguage,
       );
     } else if (action === "diagnose_mistake") {
       const { data: context, error } = await service.rpc("tutor_mistake_context", {
@@ -331,20 +338,25 @@ serve(async (req: Request) => {
         const level = payload.level === "beginner" || payload.level === "advanced" ? payload.level : "intermediate";
         result = await handleGenerateLesson(
           { action, courseId, skillId, topic: skill.name, level, difficulty, language: requestLanguage },
-          user.id, geminiApiKey, supabaseUrl, supabaseServiceKey,
+          user.id,
+          service,
+          geminiApiKey,
         );
       } else if (action === "generate_question") {
         result = await handleGenerateQuestion(
           { action, courseId, skillId, skillName: skill.name, difficulty, language: requestLanguage },
-          geminiApiKey, supabaseUrl, supabaseServiceKey,
+          service,
+          geminiApiKey,
         );
       } else {
         result = await handleGenerateReinforcement(
           { action: "generate_reinforcement", courseId, skillId, skillName: skill.name, language: requestLanguage },
-          geminiApiKey, supabaseUrl, supabaseServiceKey,
+          service,
+          geminiApiKey,
         );
       }
     }
+    // Post-process Uzbek responses via finalizeTutorResponse (delegates to normalizeUzbekResponse for 'uz' only).
     const normalizedResult = finalizeTutorResponse(
       result,
       requestLanguage,
@@ -365,9 +377,8 @@ serve(async (req: Request) => {
 async function handleGenerateLesson(
   payload: GenerateLessonRequest,
   userId: string,
+  service: SupabaseClient,
   geminiApiKey?: string,
-  supabaseUrl?: string,
-  supabaseServiceKey?: string
 ) {
   const normalizedDifficulty = typeof payload.difficulty === "number"
     ? payload.difficulty <= 2 ? "easy" : payload.difficulty >= 4 ? "hard" : "medium"
@@ -377,30 +388,29 @@ async function handleGenerateLesson(
   const questionCount = Math.min(10, Math.max(3, payload.questionCount || 5));
   const lessonLanguage = normalizeTutorLanguage(payload.language);
 
-  // 1. Cache Check: Reuse cached lesson if exists for the requested language
-  if (supabaseUrl && supabaseServiceKey) {
-    try {
-      const supabase = createClient(supabaseUrl, supabaseServiceKey);
-      const { data: cachedLesson } = await supabase
-        .from("generated_lessons")
-        .select("*")
-        .eq("course_id", payload.courseId)
-        .eq("skill_id", payload.skillId)
-        .eq("topic", normalizedTopic)
-        .eq("level", normalizedLevel)
-        .eq("difficulty", normalizedDifficulty)
-        .eq("language", lessonLanguage)
-        .order("created_at", { ascending: false })
-        .limit(1)
-        .maybeSingle();
+  // 1. Cache Check: Reuse cached AI lesson if exists for the requested language
+  // Never serve deterministic fallback rows from cache so transient outages cannot poison future AI hits.
+  try {
+    const { data: cachedLesson } = await service
+      .from("generated_lessons")
+      .select("*")
+      .eq("course_id", payload.courseId)
+      .eq("skill_id", payload.skillId)
+      .eq("topic", normalizedTopic)
+      .eq("level", normalizedLevel)
+      .eq("difficulty", normalizedDifficulty)
+      .eq("language", lessonLanguage)
+      .neq("generation_model", "deterministic-fallback")
+      .order("created_at", { ascending: false })
+      .limit(1)
+      .maybeSingle();
 
-      if (cachedLesson && cachedLesson.questions && Array.isArray(cachedLesson.questions)) {
-        // Return sanitized client payload (WITHOUT correct answers)
-        return sanitizeLessonForClient(cachedLesson);
-      }
-    } catch (cacheErr) {
-      console.warn("[Yölçi AI] Cache check notice:", cacheErr);
+    if (cachedLesson && cachedLesson.questions && Array.isArray(cachedLesson.questions)) {
+      // Return sanitized client payload (WITHOUT correct answers)
+      return sanitizeLessonForClient(cachedLesson);
     }
+  } catch (cacheErr) {
+    console.warn("[Yölçi AI] Cache check notice:", cacheErr);
   }
 
   // 2. If Gemini API key is missing, return deterministic fallback lesson
@@ -410,8 +420,8 @@ async function handleGenerateLesson(
       payload.skillId,
       normalizedTopic,
       normalizedDifficulty,
-      supabaseUrl,
-      supabaseServiceKey,
+      lessonLanguage,
+      service,
     );
   }
 
@@ -523,8 +533,8 @@ Talab etiladigan savollar soni: ${questionCount}`;
       payload.skillId,
       normalizedTopic,
       normalizedDifficulty,
-      supabaseUrl,
-      supabaseServiceKey,
+      lessonLanguage,
+      service,
     );
   }
 
@@ -545,8 +555,8 @@ Talab etiladigan savollar soni: ${questionCount}`;
         payload.skillId,
         normalizedTopic,
         normalizedDifficulty,
-        supabaseUrl,
-        supabaseServiceKey,
+        lessonLanguage,
+        service,
       );
     }
 
@@ -583,8 +593,8 @@ Talab etiladigan savollar soni: ${questionCount}`;
         payload.skillId,
         normalizedTopic,
         normalizedDifficulty,
-        supabaseUrl,
-        supabaseServiceKey,
+        lessonLanguage,
+        service,
       );
     }
 
@@ -593,12 +603,7 @@ Talab etiladigan savollar soni: ${questionCount}`;
     // 5. Persist to Database with Server-Side Correct Answers. A generated
     // lesson is not valid content until every answer key is persisted; do not
     // return a client-visible question that the scoring RPC cannot resolve.
-    if (!supabaseUrl || !supabaseServiceKey) {
-      throw new Error("Darsni saqlaş uçun Supabase konfiguratsiyasi yetişmaydi.");
-    }
-    const supabase = createClient(supabaseUrl, supabaseServiceKey);
-
-    const { error: lessonError } = await supabase.from("generated_lessons").insert({
+    const { error: lessonError } = await service.from("generated_lessons").insert({
       id: lessonId,
       course_id: payload.courseId,
       skill_id: payload.skillId,
@@ -619,7 +624,7 @@ Talab etiladigan savollar soni: ${questionCount}`;
 
     // Also insert questions into public.questions for anti-cheat verification
     for (const vq of validQuestions) {
-      const { error: questionError } = await supabase.from("questions").upsert({
+      const { error: questionError } = await service.from("questions").upsert({
         id: vq.id,
         course_id: vq.course_id,
         skill_id: vq.skill_id,
@@ -673,8 +678,8 @@ Talab etiladigan savollar soni: ${questionCount}`;
       payload.skillId,
       normalizedTopic,
       normalizedDifficulty,
-      supabaseUrl,
-      supabaseServiceKey,
+      lessonLanguage,
+      service,
     );
   }
 }
@@ -713,21 +718,20 @@ async function handleDiagnoseMistake(payload: DiagnoseMistakeRequest, geminiApiK
 // ==========================================
 async function handleGenerateQuestion(
   payload: GenerateQuestionRequest,
+  service: SupabaseClient,
   geminiApiKey?: string,
-  supabaseUrl?: string,
-  supabaseServiceKey?: string
 ) {
+  const questionLanguage = normalizeTutorLanguage(payload.language);
   if (!geminiApiKey) {
     return getPersistedDeterministicQuestionFallback(
       payload.courseId,
       payload.skillId,
       payload.difficulty,
-      supabaseUrl,
-      supabaseServiceKey,
+      questionLanguage,
+      service,
     );
   }
 
-  const questionLanguage = normalizeTutorLanguage(payload.language);
   const questionLanguageNote = buildLanguageOverrideNote(questionLanguage);
   const systemPrompt = `Sen BilimYöl Smart Edu platformasining professional test tuzuvçisisan.
 Belgilangan könikma va qiyinçilik darajasi böyiça 1 ta yangi, töliq tekşirilgan va 100% töğri test savolini tuz.
@@ -753,8 +757,8 @@ Qiyinçilik darajasi: ${payload.difficulty}
       payload.courseId,
       payload.skillId,
       payload.difficulty,
-      supabaseUrl,
-      supabaseServiceKey,
+      questionLanguage,
+      service,
     );
   }
 
@@ -773,18 +777,14 @@ Qiyinçilik darajasi: ${payload.difficulty}
         payload.courseId,
         payload.skillId,
         payload.difficulty,
-        supabaseUrl,
-        supabaseServiceKey,
+        questionLanguage,
+        service,
       );
     }
 
     const questionId = `q_gen_${Date.now()}_${Math.random().toString(36).substring(2, 7)}`;
 
-    if (!supabaseUrl || !supabaseServiceKey) {
-      throw new Error("Savolni saqlaş uçun Supabase konfiguratsiyasi yetişmaydi.");
-    }
-    const supabase = createClient(supabaseUrl, supabaseServiceKey);
-    const { error: questionError } = await supabase.from("questions").insert({
+    const { error: questionError } = await service.from("questions").insert({
       id: questionId,
       course_id: payload.courseId,
       skill_id: payload.skillId,
@@ -814,8 +814,8 @@ Qiyinçilik darajasi: ${payload.difficulty}
       payload.courseId,
       payload.skillId,
       payload.difficulty,
-      supabaseUrl,
-      supabaseServiceKey,
+      questionLanguage,
+      service,
     );
   }
 }
@@ -825,21 +825,20 @@ Qiyinçilik darajasi: ${payload.difficulty}
 // ==========================================
 async function handleGenerateReinforcement(
   payload: GenerateReinforcementRequest,
+  service: SupabaseClient,
   geminiApiKey?: string,
-  supabaseUrl?: string,
-  supabaseServiceKey?: string
 ) {
+  const reinforcementLanguage = normalizeTutorLanguage(payload.language);
   if (!geminiApiKey) {
     return getPersistedDeterministicQuestionFallback(
       payload.courseId,
       payload.skillId,
       "easy",
-      supabaseUrl,
-      supabaseServiceKey,
+      reinforcementLanguage,
+      service,
     );
   }
 
-  const reinforcementLanguage = normalizeTutorLanguage(payload.language);
   const reinforcementLanguageNote = buildLanguageOverrideNote(reinforcementLanguage);
   const systemPrompt = `Sen BilimYöl Smart Edu tizimining mustahkamlovçi maşq tuzuvçi pedagogik intellektisan.
 Öquvçi oldingi misolda xato qildi. Uşbu xatoni bartaraf etiş uçun moslaştirilgan 1 ta sodda mustahkamlaş misolini tuz.
@@ -864,8 +863,8 @@ Oldingi savol: ${payload.previousQuestionText || ''}`;
       payload.courseId,
       payload.skillId,
       "easy",
-      supabaseUrl,
-      supabaseServiceKey,
+      reinforcementLanguage,
+      service,
     );
   }
 
@@ -884,18 +883,14 @@ Oldingi savol: ${payload.previousQuestionText || ''}`;
         payload.courseId,
         payload.skillId,
         "easy",
-        supabaseUrl,
-        supabaseServiceKey,
+        reinforcementLanguage,
+        service,
       );
     }
 
     const questionId = `q_reinf_${Date.now()}_${Math.random().toString(36).substring(2, 7)}`;
 
-    if (!supabaseUrl || !supabaseServiceKey) {
-      throw new Error("Mustahkamlaş savolini saqlaş uçun Supabase konfiguratsiyasi yetişmaydi.");
-    }
-    const supabase = createClient(supabaseUrl, supabaseServiceKey);
-    const { error: questionError } = await supabase.from("questions").insert({
+    const { error: questionError } = await service.from("questions").insert({
       id: questionId,
       course_id: payload.courseId,
       skill_id: payload.skillId,
@@ -924,8 +919,8 @@ Oldingi savol: ${payload.previousQuestionText || ''}`;
       payload.courseId,
       payload.skillId,
       "easy",
-      supabaseUrl,
-      supabaseServiceKey,
+      reinforcementLanguage,
+      service,
     );
   }
 }
@@ -955,19 +950,34 @@ async function handleAskTutor(
     learnerLevel: preferences?.initial_level ?? null,
     learningGoal: preferences?.goal ?? null,
   };
+  const language = normalizeTutorLanguage(payload.language);
   const mathPilot = courseId === MATH_MASTERY_COURSE;
   if (mathPilot) {
     const { data, error } = await client.rpc("get_math_progression");
     if (error) throw error;
     const objective = selectMathObjective(data, payload.skillId, payload.lessonId);
     if (!objective) throw new TutorHttpError(403, "Savol beriş uçun ta’lim yölingizdagi oçiq mavzuni tanlang.");
-    context.course = "Matematika";
+    const isFoundation = objective.order_index <= 30;
+    const needsReview = objective.mastery_state === "needs_review";
+    context.course = language === "en" ? "Mathematics" : language === "ru" ? "Математика" : "Matematika";
     context.topic = objective.title;
     context.objective = objective.description;
-    context.learnerLevel = objective.order_index <= 30 ? "tayanç" : "joriy mavzu doirasida";
-    context.teachingMethod = objective.mastery_state === "needs_review"
-      ? "Qisqa tayanç tuşuntiriş va qadamma-qadam işlangan boşqa bir misol."
-      : "Bitta qisqa misol va öquvçi mustaqil javob berişi uçun yönaltiruvçi savol.";
+    context.learnerLevel = language === "en"
+      ? (isFoundation ? "foundation" : "within current unlocked topic")
+      : language === "ru"
+        ? (isFoundation ? "базовый" : "в рамках текущей темы")
+        : (isFoundation ? "tayanç" : "joriy mavzu doirasida");
+    context.teachingMethod = language === "en"
+      ? (needsReview
+        ? "Give a brief foundation explanation and a different step-by-step worked example."
+        : "Give one short worked example and a guiding question for the learner to answer independently.")
+      : language === "ru"
+        ? (needsReview
+          ? "Краткое базовое объяснение и другой пошагово разобранный пример."
+          : "Один короткий пример и наводящий вопрос для самостоятельного ответа ученика.")
+        : (needsReview
+          ? "Qisqa tayanç tuşuntiriş va qadamma-qadam işlangan boşqa bir misol."
+          : "Bitta qisqa misol va öquvçi mustaqil javob berişi uçun yönaltiruvçi savol.");
   } else if (courseId) {
     const [course, topic, skills, scores, mistakes] = await Promise.all([
       getCourse(client, courseId),
@@ -992,7 +1002,6 @@ async function handleAskTutor(
     )].slice(0, 4);
   }
 
-  const language = normalizeTutorLanguage(payload.language);
   const turkishPartner = courseId === "course_turkish_01";
   const systemPrompt = buildAskTutorSystemPrompt({ language, mathPilot, turkishPartner });
   let answer: string | null = null;
@@ -1335,12 +1344,13 @@ async function getDeterministicLessonForClient(
   skillId: string,
   topic: string,
   difficulty: string,
-  supabaseUrl?: string,
-  supabaseServiceKey?: string,
+  language: TutorLanguage,
+  service: SupabaseClient,
 ) {
-  const fallback = getDeterministicLessonFallback(courseId, skillId, topic, difficulty) as any;
+  const fallback = getDeterministicLessonFallback(courseId, skillId, topic, difficulty, language) as any;
+  const defaults = buildLessonDefaultFallbacks(language);
   const questions = (fallback.questions || []).map((q: any) => ({
-    id: scopeFallbackQuestionId(q.id, courseId, skillId),
+    id: `${scopeFallbackQuestionId(q.id, courseId, skillId)}_${language}`,
     course_id: courseId,
     skill_id: skillId,
     text: q.text,
@@ -1357,21 +1367,17 @@ async function getDeterministicLessonForClient(
       return idx;
     })(),
     difficulty: q.difficulty || difficulty,
-    explanation: q.explanation || "Töğri yeçim.",
+    explanation: q.explanation || defaults.explanation,
   }));
 
-  if (!supabaseUrl || !supabaseServiceKey) {
-    throw new Error("Server fallback darsini saqlaş uçun Supabase konfiguratsiyasi yetişmaydi.");
-  }
-
-  const db = createClient(supabaseUrl, supabaseServiceKey);
-  const { error: lessonError } = await db.from("generated_lessons").upsert({
+  const { error: lessonError } = await service.from("generated_lessons").upsert({
     id: fallback.lessonId,
     course_id: courseId,
     skill_id: skillId,
     topic,
     level: fallback.level || "intermediate",
     difficulty,
+    language,
     title: fallback.title,
     summary: fallback.summary,
     objective: fallback.objective,
@@ -1383,7 +1389,7 @@ async function getDeterministicLessonForClient(
   if (lessonError) throw lessonError;
 
   for (const question of questions) {
-    const { error: questionError } = await db.from("questions").upsert({
+    const { error: questionError } = await service.from("questions").upsert({
       ...question,
       is_placement: false,
     });
@@ -1404,34 +1410,68 @@ async function getDeterministicLessonForClient(
 // ==========================================
 // DETERMINISTIC FALLBACKS
 // ==========================================
-function getDeterministicLessonFallback(courseId: string, skillId: string, topic: string, difficulty: string) {
+function getDeterministicLessonFallback(
+  courseId: string,
+  skillId: string,
+  topic: string,
+  difficulty: string,
+  language: TutorLanguage = "uz",
+) {
+  const lessonId = `lesson_fallback_${skillId}_${difficulty}_${language}`;
+  const isEn = language === "en";
+  const isRu = language === "ru";
+
   if (courseId === "course_eng_01") {
     return {
-      lessonId: `lesson_fallback_${skillId}`,
+      lessonId,
       courseId,
       skillId,
       topic,
       level: "intermediate",
       difficulty,
-      title: `${topic || 'Ingliz tili'} böyiça interaktiv dars`,
-      summary: "Ingliz tili könikmalari: kalit iboralar, talaffuz tahlili va interaktiv maşqlar.",
-      objective: "Ingliz tilida tinglab tuşuniş va söz boyligini mustahkamlaş.",
+      title: isEn
+        ? `Interactive lesson on ${topic || "English"}`
+        : isRu
+          ? `Интерактивный урок по теме «${topic || "Английский язык"}»`
+          : `${topic || "Ingliz tili"} böyiça interaktiv dars`,
+      summary: isEn
+        ? "English skills: key expressions, pronunciation analysis, and interactive practice."
+        : isRu
+          ? "Навыки английского языка: ключевые выражения, анализ произношения и интерактивные упражнения."
+          : "Ingliz tili könikmalari: kalit iboralar, talaffuz tahlili va interaktiv maşqlar.",
+      objective: isEn
+        ? "Strengthen listening comprehension and active English vocabulary."
+        : isRu
+          ? "Укрепить понимание на слух и словарный запас английского языка."
+          : "Ingliz tilida tinglab tuşuniş va söz boyligini mustahkamlaş.",
       estimatedMinutes: 12,
       steps: [
         {
           id: "step_1",
           stepNumber: 1,
           type: "concept",
-          title: "Asosiy qoidalar",
-          content: "Ingliz tilida tinglaşda har bir sözni alohida emas, kalit sözlarni va kontekstni umumiy anglaş lozim.",
-          highlightNotes: ["Kalit sözlarni ajrating", "Intonatsiyaga e’tibor qarating"],
+          title: isEn ? "Core rules" : isRu ? "Основные правила" : "Asosiy qoidalar",
+          content: isEn
+            ? "When listening in English, focus on keywords and overall context rather than translating every word separately."
+            : isRu
+              ? "При аудировании на английском языке ориентируйтесь на ключевые слова и общий контекст, а не переводите каждое слово по отдельности."
+              : "Ingliz tilida tinglaşda har bir sözni alohida emas, kalit sözlarni va kontekstni umumiy anglaş lozim.",
+          highlightNotes: isEn
+            ? ["Identify keywords", "Pay attention to intonation"]
+            : isRu
+              ? ["Выделяйте ключевые слова", "Обращайте внимание на интонацию"]
+              : ["Kalit sözlarni ajrating", "Intonatsiyaga e’tibor qarating"],
         },
         {
           id: "step_2",
           stepNumber: 2,
           type: "visual_example",
-          title: "Audio Xabar Tahlili",
-          content: "Quyidagi audio tölqin va talaffuz ifodasini tinglang:",
+          title: isEn ? "Audio Message Analysis" : isRu ? "Разбор аудиосообщения" : "Audio Xabar Tahlili",
+          content: isEn
+            ? "Listen to the waveform and pronunciation example below:"
+            : isRu
+              ? "Прослушайте аудиофрагмент и разберите произношение:"
+              : "Quyidagi audio tölqin va talaffuz ifodasini tinglang:",
           visualModelData: {
             type: "audio_wave",
             speakerName: "Sarah (Speaker)",
@@ -1442,15 +1482,23 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
           id: "step_3",
           stepNumber: 3,
           type: "concept",
-          title: "Amaliy Qöllaniş",
-          content: "Örganilgan iboralarni jonli muloqotda qöllaş orqali nutq ravonligiga erişiladi.",
+          title: isEn ? "Practical Application" : isRu ? "Практическое применение" : "Amaliy Qöllaniş",
+          content: isEn
+            ? "Using newly learned phrases in everyday conversation builds lasting fluency."
+            : isRu
+              ? "Использование изученных фраз в живой речи развивает беглость и уверенность."
+              : "Örganilgan iboralarni jonli muloqotda qöllaş orqali nutq ravonligiga erişiladi.",
         },
         {
           id: "step_4",
           stepNumber: 4,
           type: "interactive_question",
-          title: "Özlaştirişni tekşiriş",
-          content: "Quyidagi savolga töğri javob berib, darsni yakunlang.",
+          title: isEn ? "Check your understanding" : isRu ? "Проверка понимания" : "Özlaştirişni tekşiriş",
+          content: isEn
+            ? "Choose the correct answer below to finish the lesson."
+            : isRu
+              ? "Выберите правильный ответ ниже, чтобы завершить урок."
+              : "Quyidagi savolga töğri javob berib, darsni yakunlang.",
         },
       ],
       questions: [
@@ -1492,31 +1540,59 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
 
   if (courseId === "course_turkish_01") {
     return {
-      lessonId: `lesson_fallback_${skillId}`,
+      lessonId,
       courseId,
       skillId,
       topic,
       level: "intermediate",
       difficulty,
-      title: `${topic || "Turkça jonli muloqot"} böyiça amaliy dars`,
-      summary: "Jonli turkça dialog, unlilar uyğunligi (Ünlü Uyumu), kelişik qöşimçalari va gapiriş maşqi.",
-      objective: "Kundalik vaziyatlarda töğri qöşimça va tabiiy turkça iboralarni qöllaş.",
+      title: isEn
+        ? `Practical lesson on ${topic || "Everyday Turkish"}`
+        : isRu
+          ? `Практический урок по теме «${topic || "Живой турецкий"}»`
+          : `${topic || "Turkça jonli muloqot"} böyiça amaliy dars`,
+      summary: isEn
+        ? "Natural Turkish dialogue, vowel harmony (Ünlü Uyumu), case suffixes, and speaking practice."
+        : isRu
+          ? "Живой турецкий диалог, гармония гласных (Ünlü Uyumu), падежные аффиксы и разговорная практика."
+          : "Jonli turkça dialog, unlilar uyğunligi (Ünlü Uyumu), kelişik qöşimçalari va gapiriş maşqi.",
+      objective: isEn
+        ? "Apply accurate Turkish suffixes and natural everyday expressions in context."
+        : isRu
+          ? "Правильно применять турецкие аффиксы и естественные выражения в повседневных ситуациях."
+          : "Kundalik vaziyatlarda töğri qöşimça va tabiiy turkça iboralarni qöllaş.",
       estimatedMinutes: 11,
       steps: [
         {
           id: "step_1",
           stepNumber: 1,
           type: "concept",
-          title: "1. SEE & UNDERSTAND · Unlilar uyğunligi (Ünlü Uyumu)",
-          content: "Turk tilida köplik (-ler/-lar) va örin-payt (-de/-da) qöşimçalari sözning oxirgi unlisiga qarab tanlanadi: e/i/ö/ü → -ler/-de, a/ı/o/u → -lar/-da.",
+          title: isEn
+            ? "1. SEE & UNDERSTAND · Vowel Harmony (Ünlü Uyumu)"
+            : isRu
+              ? "1. ПОНИМАНИЕ · Гармония гласных (Ünlü Uyumu)"
+              : "1. SEE & UNDERSTAND · Unlilar uyğunligi (Ünlü Uyumu)",
+          content: isEn
+            ? "In Turkish, plural (-ler/-lar) and locative (-de/-da) suffixes follow the last vowel of the stem: front vowels e/i/ö/ü take -ler/-de, while back vowels a/ı/o/u take -lar/-da."
+            : isRu
+              ? "В турецком языке аффиксы множественного числа (-ler/-lar) и местного падежа (-de/-da) зависят от последней гласной основы: после e/i/ö/ü ставятся -ler/-de, после a/ı/o/u — -lar/-da."
+              : "Turk tilida köplik (-ler/-lar) va örin-payt (-de/-da) qöşimçalari sözning oxirgi unlisiga qarab tanlanadi: e/i/ö/ü → -ler/-de, a/ı/o/u → -lar/-da.",
           highlightNotes: ["ev → evler → evlerde", "okul → okullar → okullarda"],
         },
         {
           id: "step_2",
           stepNumber: 2,
           type: "interactive_question",
-          title: "2. PRACTICE · Qöşimça tanlaş",
-          content: "Unlilar uyğunligiga qarab töğri turkça gapni belgilang.",
+          title: isEn
+            ? "2. PRACTICE · Suffix selection"
+            : isRu
+              ? "2. ПРАКТИКА · Выбор аффикса"
+              : "2. PRACTICE · Qöşimça tanlaş",
+          content: isEn
+            ? "Select the Turkish sentence that obeys vowel harmony."
+            : isRu
+              ? "Выберите турецкое предложение, соответствующее гармонии гласных."
+              : "Unlilar uyğunligiga qarab töğri turkça gapni belgilang.",
         },
       ],
       questions: [
@@ -1524,7 +1600,11 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
           id: "q_fallback_tr_1",
           courseId,
           skillId,
-          text: "«Men İstanbulda yaşayman» gapining töğri turkça şakli qaysi?",
+          text: isEn
+            ? "Which is the correct Turkish form of 'I live in Istanbul'?"
+            : isRu
+              ? "Какой правильный турецкий перевод фразы «Я живу в Стамбуле»?"
+              : "«Men İstanbulda yaşayman» gapining töğri turkça şakli qaysi?",
           formulaLatex: null,
           options: [
             "İstanbul’da yaşıyorum.",
@@ -1543,47 +1623,99 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
 
   if (courseId === "course_physics_01") {
     return {
-      lessonId: `lesson_fallback_${skillId}`,
+      lessonId,
       courseId,
       skillId,
       topic,
       level: "intermediate",
       difficulty,
-      title: `${topic || "Fizika qonunlari"} böyiça interaktiv dars`,
-      summary: "Fizik hodisa, SI birliklar tizimi, asosiy formula va Milliy sertifikat masalalari.",
-      objective: "Fizik jarayonni tahlil qiliş, birliklarni SI tizimiga keltiriş va masalani yeçiş.",
+      title: isEn
+        ? `Interactive lesson on ${topic || "Laws of Physics"}`
+        : isRu
+          ? `Интерактивный урок по теме «${topic || "Законы физики"}»`
+          : `${topic || "Fizika qonunlari"} böyiça interaktiv dars`,
+      summary: isEn
+        ? "Physical phenomena, SI units, core formulas, and exam-style problem solving."
+        : isRu
+          ? "Физические явления, система СИ, ключевые формулы и типовые задачи."
+          : "Fizik hodisa, SI birliklar tizimi, asosiy formula va Milliy sertifikat masalalari.",
+      objective: isEn
+        ? "Analyze physical motion, convert quantities to SI units, and solve quantitative problems."
+        : isRu
+          ? "Анализировать физический процесс, переводить величины в систему СИ и решать задачи."
+          : "Fizik jarayonni tahlil qiliş, birliklarni SI tizimiga keltiriş va masalani yeçiş.",
       estimatedMinutes: 15,
       steps: [
         {
           id: "step_1",
           stepNumber: 1,
           type: "concept",
-          title: "1. Fizik hodisa va SI birliklari",
-          content: "Jismning harakat özgarişi unga ta’sir etuvçi natijaviy kuç va massa nisbati bilan belgilanadi. Hisoblaşdan avval barça kattaliklar SI tizimiga (m, kg, s, N) ötkaziladi.",
-          highlightNotes: ["1 N = 1 kg·m/s²", "Tezlikni km/soat dan m/s ga ötkaziş uçun 3,6 ga böling"],
+          title: isEn
+            ? "1. Physical phenomena and SI units"
+            : isRu
+              ? "1. Физическое явление и единицы СИ"
+              : "1. Fizik hodisa va SI birliklari",
+          content: isEn
+            ? "The change in an object's motion is determined by the ratio of net force to mass. Convert all quantities to SI units (m, kg, s, N) before calculating."
+            : isRu
+              ? "Изменение движения тела определяется отношением равнодействующей силы к массе. Перед расчётом переводите все величины в систему СИ (м, кг, с, Н)."
+              : "Jismning harakat özgarişi unga ta’sir etuvçi natijaviy kuç va massa nisbati bilan belgilanadi. Hisoblaşdan avval barça kattaliklar SI tizimiga (m, kg, s, N) ötkaziladi.",
+          highlightNotes: isEn
+            ? ["1 N = 1 kg·m/s²", "Divide by 3.6 to convert speed from km/h to m/s"]
+            : isRu
+              ? ["1 Н = 1 кг·м/с²", "Чтобы перевести скорость из км/ч в м/с, разделите на 3,6"]
+              : ["1 N = 1 kg·m/s²", "Tezlikni km/soat dan m/s ga ötkaziş uçun 3,6 ga böling"],
         },
         {
           id: "step_2",
           stepNumber: 2,
           type: "formula",
-          title: "2. Nyutonning ikkinçi qonuni",
-          content: "Tezlaniş natijaviy kuçga töğri va jism massasiga teskari proporsional.",
+          title: isEn
+            ? "2. Newton's Second Law"
+            : isRu
+              ? "2. Второй закон Ньютона"
+              : "2. Nyutonning ikkinçi qonuni",
+          content: isEn
+            ? "Acceleration is directly proportional to net force and inversely proportional to mass."
+            : isRu
+              ? "Ускорение прямо пропорционально равнодействующей силе и обратно пропорционально массе тела."
+              : "Tezlaniş natijaviy kuçga töğri va jism massasiga teskari proporsional.",
           formulaData: {
             latex: "a = \\frac{F}{m}",
-            description: "Dinamikaning asosiy tenglamasi",
-            variables: [
-              { symbol: "F", meaning: "Natijaviy kuç (N)" },
-              { symbol: "m", meaning: "Jism massasi (kg)" },
-              { symbol: "a", meaning: "Tezlaniş (m/s²)" },
-            ],
+            description: isEn
+              ? "Fundamental equation of dynamics"
+              : isRu
+                ? "Основное уравнение динамики"
+                : "Dinamikaning asosiy tenglamasi",
+            variables: isEn
+              ? [
+                  { symbol: "F", meaning: "Net force (N)" },
+                  { symbol: "m", meaning: "Object mass (kg)" },
+                  { symbol: "a", meaning: "Acceleration (m/s²)" },
+                ]
+              : isRu
+                ? [
+                    { symbol: "F", meaning: "Равнодействующая сила (Н)" },
+                    { symbol: "m", meaning: "Масса тела (кг)" },
+                    { symbol: "a", meaning: "Ускорение (м/с²)" },
+                  ]
+                : [
+                    { symbol: "F", meaning: "Natijaviy kuç (N)" },
+                    { symbol: "m", meaning: "Jism massasi (kg)" },
+                    { symbol: "a", meaning: "Tezlaniş (m/s²)" },
+                  ],
           },
         },
         {
           id: "step_3",
           stepNumber: 3,
           type: "interactive_question",
-          title: "3. Özlaştirişni tekşiriş",
-          content: "SI birliklarida hisoblab töğri javobni belgilang.",
+          title: isEn ? "3. Check your understanding" : isRu ? "3. Проверка знаний" : "3. Özlaştirişni tekşiriş",
+          content: isEn
+            ? "Compute the value in SI units and select the correct answer."
+            : isRu
+              ? "Вычислите ответ в единицах СИ и выберите правильный вариант."
+              : "SI birliklarida hisoblab töğri javobni belgilang.",
         },
       ],
       questions: [
@@ -1591,9 +1723,17 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
           id: "q_fallback_phys_1",
           courseId,
           skillId,
-          text: "Massasi 4 kg bölgan jismga 20 N natijaviy kuç ta’sir etganda jism qanday tezlaniş oladi?",
+          text: isEn
+            ? "A net force of 20 N acts on a 4 kg object. What acceleration does the object gain?"
+            : isRu
+              ? "На тело массой 4 кг действует равнодействующая сила 20 Н. Какое ускорение получит тело?"
+              : "Massasi 4 kg bölgan jismga 20 N natijaviy kuç ta’sir etganda jism qanday tezlaniş oladi?",
           formulaLatex: "a = \\frac{F}{m}",
-          options: ["5 m/s²", "80 m/s²", "0,2 m/s²", "16 m/s²"],
+          options: isRu
+            ? ["5 м/с²", "80 м/с²", "0,2 м/с²", "16 м/с²"]
+            : isEn
+              ? ["5 m/s²", "80 m/s²", "0.2 m/s²", "16 m/s²"]
+              : ["5 m/s²", "80 m/s²", "0,2 m/s²", "16 m/s²"],
           difficulty,
           isAiGenerated: false,
         },
@@ -1605,45 +1745,77 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
 
   if (courseId === "course_computer_literacy_01") {
     return {
-      lessonId: `lesson_fallback_${skillId}`,
+      lessonId,
       courseId,
       skillId,
       topic,
       level: "intermediate",
       difficulty,
-      title: `${topic || "Kompyuter savodxonligi"} böyiça amaliy dars`,
-      summary: "Fayllarni tartibli boşqariş, Windows klaviatura yorliqlari va raqamli xavfsizlik asoslari.",
-      objective: "Kundalik kompyuter amallarini tez, xavfsiz va töğri tartibda bajariş.",
+      title: isEn
+        ? `Practical lesson on ${topic || "Computer Literacy"}`
+        : isRu
+          ? `Практический урок по теме «${topic || "Компьютерная грамотность"}»`
+          : `${topic || "Kompyuter savodxonligi"} böyiça amaliy dars`,
+      summary: isEn
+        ? "Organized file management, Windows keyboard shortcuts, and digital safety essentials."
+        : isRu
+          ? "Упорядоченная работа с файлами, горячие клавиши Windows и основы цифровой безопасности."
+          : "Fayllarni tartibli boşqariş, Windows klaviatura yorliqlari va raqamli xavfsizlik asoslari.",
+      objective: isEn
+        ? "Perform everyday computer tasks quickly, safely, and in the right sequence."
+        : isRu
+          ? "Выполнять повседневные действия на компьютере быстро, безопасно и грамотно."
+          : "Kundalik kompyuter amallarini tez, xavfsiz va töğri tartibda bajariş.",
       estimatedMinutes: 12,
       steps: [
         {
           id: "step_1",
           stepNumber: 1,
           type: "concept",
-          title: "Fayl, papka va kengaytmalar",
-          content: "Fayl — hujjat, rasm yoki jadval kabi alohida ma’lumot birligi. Papka esa fayllarni guruhlaş uçun işlatiladi. Fayl nomidagi oxirgi kengaytma (.docx, .xlsx, .pdf) uning turini körsatadi.",
-          highlightNotes: ["Fayllarga tuşunarli nom bering", "Muhim hujjatlarning zaxira nusxasini saqlang"],
+          title: isEn ? "Files, folders, and extensions" : isRu ? "Файлы, папки и расширения" : "Fayl, papka va kengaytmalar",
+          content: isEn
+            ? "A file is a single unit of data such as a document, image, or spreadsheet. A folder groups related files together, and the extension (.docx, .xlsx, .pdf) identifies the file type."
+            : isRu
+              ? "Файл — это отдельная единица данных (документ, изображение или таблица). Папка служит для группировки файлов, а расширение (.docx, .xlsx, .pdf) указывает на тип файла."
+              : "Fayl — hujjat, rasm yoki jadval kabi alohida ma’lumot birligi. Papka esa fayllarni guruhlaş uçun işlatiladi. Fayl nomidagi oxirgi kengaytma (.docx, .xlsx, .pdf) uning turini körsatadi.",
+          highlightNotes: isEn
+            ? ["Use clear, descriptive file names", "Keep backups of important documents"]
+            : isRu
+              ? ["Давайте файлам понятные имена", "Храните резервные копии важных документов"]
+              : ["Fayllarga tuşunarli nom bering", "Muhim hujjatlarning zaxira nusxasini saqlang"],
         },
         {
           id: "step_2",
           stepNumber: 2,
           type: "concept",
-          title: "Tezkor klaviatura yorliqlari",
-          content: "Windows tizimida Ctrl+C belgilangan matn yoki fayldan nusxa oladi, Ctrl+V uni yangi joyga qöyadi, Ctrl+Z esa oxirgi amalni bekor qiladi.",
+          title: isEn ? "Essential keyboard shortcuts" : isRu ? "Быстрые сочетания клавиш" : "Tezkor klaviatura yorliqlari",
+          content: isEn
+            ? "On Windows, Ctrl+C copies the selected text or file, Ctrl+V pastes it into a new location, and Ctrl+Z undoes the last action."
+            : isRu
+              ? "В Windows сочетание Ctrl+C копирует выделенный текст или файл, Ctrl+V вставляет его в новое место, а Ctrl+Z отменяет последнее действие."
+              : "Windows tizimida Ctrl+C belgilangan matn yoki fayldan nusxa oladi, Ctrl+V uni yangi joyga qöyadi, Ctrl+Z esa oxirgi amalni bekor qiladi.",
         },
         {
           id: "step_3",
           stepNumber: 3,
           type: "concept",
-          title: "Parol va fişingdan himoya",
-          content: "Har bir hisob uçun uzun va noyob parol tanlang, ikki bosqiçli tasdiqlaşni (MFA) yoqing va şubhali havolalarni oçmaşdan avval domenni tekşiring.",
+          title: isEn ? "Passwords and phishing defense" : isRu ? "Пароли и защита от фишинга" : "Parol va fişingdan himoya",
+          content: isEn
+            ? "Use a long, unique password for every account, turn on multi-factor authentication (MFA), and verify the official domain before opening suspicious links."
+            : isRu
+              ? "Используйте длинный и уникальный пароль для каждого аккаунта, включите двухфакторную аутентификацию (MFA) и проверяйте домен перед переходом по подозрительным ссылкам."
+              : "Har bir hisob uçun uzun va noyob parol tanlang, ikki bosqiçli tasdiqlaşni (MFA) yoqing va şubhali havolalarni oçmaşdan avval domenni tekşiring.",
         },
         {
           id: "step_4",
           stepNumber: 4,
           type: "interactive_question",
-          title: "Özlaştirişni tekşiriş",
-          content: "Kompyuter savodxonligi böyiça quyidagi amaliy savollarga javob bering.",
+          title: isEn ? "Check your understanding" : isRu ? "Проверка понимания" : "Özlaştirişni tekşiriş",
+          content: isEn
+            ? "Answer the practical computer literacy questions below."
+            : isRu
+              ? "Ответьте на практические вопросы по компьютерной грамотности ниже."
+              : "Kompyuter savodxonligi böyiça quyidagi amaliy savollarga javob bering.",
         },
       ],
       questions: [
@@ -1651,7 +1823,11 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
           id: "q_fallback_cl_1",
           courseId,
           skillId,
-          text: "Qaysi fayl kengaytmasi elektron jadval (Excel) hujjatini bildiradi?",
+          text: isEn
+            ? "Which file extension indicates an Excel spreadsheet document?"
+            : isRu
+              ? "Какое расширение файла обозначает электронную таблицу Excel?"
+              : "Qaysi fayl kengaytmasi elektron jadval (Excel) hujjatini bildiradi?",
           formulaLatex: null,
           options: [".xlsx", ".mp3", ".jpg", ".exe"],
           difficulty,
@@ -1661,7 +1837,11 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
           id: "q_fallback_cl_2",
           courseId,
           skillId,
-          text: "Windows tizimida belgilangan matndan nusxa oliş (Copy) uçun qaysi klaviatura yorliği işlatiladi?",
+          text: isEn
+            ? "Which Windows keyboard shortcut copies selected text?"
+            : isRu
+              ? "Какое сочетание клавиш в Windows используется для копирования выделенного текста?"
+              : "Windows tizimida belgilangan matndan nusxa oliş (Copy) uçun qaysi klaviatura yorliği işlatiladi?",
           formulaLatex: null,
           options: ["Ctrl + X", "Ctrl + C", "Ctrl + Z", "Alt + F4"],
           difficulty,
@@ -1671,14 +1851,32 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
           id: "q_fallback_cl_3",
           courseId,
           skillId,
-          text: "Şubhali xatda parolingizni söragan havola kelsa, eng xavfsiz harakat qaysi?",
+          text: isEn
+            ? "If a suspicious email asks you to enter your password via a link, what is the safest action?"
+            : isRu
+              ? "Если в подозрительном письме есть ссылка с просьбой ввести пароль, какое действие самое безопасное?"
+              : "Şubhali xatda parolingizni söragan havola kelsa, eng xavfsiz harakat qaysi?",
           formulaLatex: null,
-          options: [
-            "Havolani oçib parolni darhol kiritiş",
-            "Xatni barça döstlarga tarqatiş",
-            "Havolani bosmasdan yuboruvçi va rasmiy domenni mustaqil tekşiriş",
-            "Antivirusni öçirib faylni yuklab oliş",
-          ],
+          options: isEn
+            ? [
+                "Open the link and enter your password right away",
+                "Forward the message to all your friends",
+                "Do not click the link; independently verify the sender and official domain",
+                "Disable your antivirus and download the attachment",
+              ]
+            : isRu
+              ? [
+                  "Открыть ссылку и сразу ввести пароль",
+                  "Переслать письмо всем друзьям",
+                  "Не нажимать на ссылку, а самостоятельно проверить отправителя и официальный домен",
+                  "Отключить антивирус и скачать файл",
+                ]
+              : [
+                  "Havolani oçib parolni darhol kiritiş",
+                  "Xatni barça döstlarga tarqatiş",
+                  "Havolani bosmasdan yuboruvçi va rasmiy domenni mustaqil tekşiriş",
+                  "Antivirusni öçirib faylni yuklab oliş",
+                ],
           difficulty,
           isAiGenerated: false,
         },
@@ -1690,45 +1888,77 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
 
   if (courseId === "course_logic") {
     return {
-      lessonId: `lesson_fallback_${skillId}`,
+      lessonId,
       courseId,
       skillId,
       topic,
       level: "intermediate",
       difficulty,
-      title: `${topic || 'Mantiqiy fikrlash'} böyiça interaktiv dars`,
-      summary: "Naqşlar (patterns), mantiqiy ketma-ketliklar va xulosalar çiqariş asoslari.",
-      objective: "Mantiqiy naqşlarni tanib, asoslangan xulosalar çiqariş könikmasini rivojlantiriş.",
+      title: isEn
+        ? `Interactive lesson on ${topic || "Logical Thinking"}`
+        : isRu
+          ? `Интерактивный урок по теме «${topic || "Логическое мышление"}»`
+          : `${topic || "Mantiqiy fikrlaş"} böyiça interaktiv dars`,
+      summary: isEn
+        ? "Patterns, logical sequences, and drawing sound deductive conclusions."
+        : isRu
+          ? "Закономерности, логические последовательности и основы построения выводов."
+          : "Naqşlar (patterns), mantiqiy ketma-ketliklar va xulosalar çiqariş asoslari.",
+      objective: isEn
+        ? "Recognize logical patterns and derive valid conclusions from premises."
+        : isRu
+          ? "Распознавать логические закономерности и делать обоснованные выводы."
+          : "Mantiqiy naqşlarni tanib, asoslangan xulosalar çiqariş könikmasini rivojlantiriş.",
       estimatedMinutes: 13,
       steps: [
         {
           id: "step_1",
           stepNumber: 1,
           type: "concept",
-          title: "Naqş (pattern) nima?",
-          content: "Naqş — tartibli ravişda takrorlanayotgan elementlar ketma-ketligi. Naqşni topiş uçun har bir qadam orasidagi boğlanişni aniqlaş kerak.",
-          highlightNotes: ["Har bir element orasidagi farqni hisoblang", "Farq özgarmasa — arifmetik naqş"],
+          title: isEn ? "What is a pattern?" : isRu ? "Что такое закономерность?" : "Naqş (pattern) nima?",
+          content: isEn
+            ? "A pattern is an ordered sequence that repeats or grows by a consistent rule. To uncover it, inspect how each term relates to the previous one."
+            : isRu
+              ? "Закономерность — это упорядоченная последовательность, изменяющаяся по определённому правилу. Чтобы её найти, определите связь между соседними элементами."
+              : "Naqş — tartibli ravişda takrorlanayotgan elementlar ketma-ketligi. Naqşni topiş uçun har bir qadam orasidagi boğlanişni aniqlaş kerak.",
+          highlightNotes: isEn
+            ? ["Check the difference between consecutive terms", "A constant difference means an arithmetic pattern"]
+            : isRu
+              ? ["Вычисляйте разность между соседними элементами", "Постоянная разность указывает на арифметическую прогрессию"]
+              : ["Har bir element orasidagi farqni hisoblang", "Farq özgarmasa — arifmetik naqş"],
         },
         {
           id: "step_2",
           stepNumber: 2,
           type: "concept",
-          title: "Misol: köpayiş naqşi",
-          content: "2, 4, 8, 16, ... ketma-ketligida har keyingi son oldingisining 2 barobiga teng. Demak, keyingi son 16 × 2 = 32 böladi.",
+          title: isEn ? "Example: multiplicative pattern" : isRu ? "Пример: умножение на шаг" : "Misol: köpayiş naqşi",
+          content: isEn
+            ? "In the sequence 2, 4, 8, 16, ..., each number is twice the previous one. Therefore, the next number is 16 × 2 = 32."
+            : isRu
+              ? "В последовательности 2, 4, 8, 16, ... каждое следующее число в 2 раза больше предыдущего. Значит, следующее число равно 16 × 2 = 32."
+              : "2, 4, 8, 16, ... ketma-ketligida har keyingi son oldingisining 2 barobiga teng. Demak, keyingi son 16 × 2 = 32 böladi.",
         },
         {
           id: "step_3",
           stepNumber: 3,
           type: "concept",
-          title: "Şartli xulosa",
-          content: "Agar barça A guruhiga oid narsalar B xossaga ega bölsa, A guruhidagi har bir narsa B xossaga ega deyilişi mantiqiy jihatdan töğri (sillogizm).",
+          title: isEn ? "Conditional deduction" : isRu ? "Условный вывод" : "Şartli xulosa",
+          content: isEn
+            ? "If every member of group A has property B, then any specific item in group A must also have property B (a valid syllogism)."
+            : isRu
+              ? "Если все элементы группы A обладают свойством B, то каждый конкретный элемент группы A также обладает свойством B (силлогизм)."
+              : "Agar barça A guruhiga oid narsalar B xossaga ega bölsa, A guruhidagi har bir narsa B xossaga ega deyilişi mantiqiy jihatdan töğri (sillogizm).",
         },
         {
           id: "step_4",
           stepNumber: 4,
           type: "interactive_question",
-          title: "Özlaştirişni tekşiriş",
-          content: "Quyidagi savolga töğri javob berib, darsni yakunlang.",
+          title: isEn ? "Check your understanding" : isRu ? "Проверка понимания" : "Özlaştirişni tekşiriş",
+          content: isEn
+            ? "Select the correct answer below to finish the lesson."
+            : isRu
+              ? "Выберите правильный ответ ниже, чтобы завершить урок."
+              : "Quyidagi savolga töğri javob berib, darsni yakunlang.",
         },
       ],
       questions: [
@@ -1736,7 +1966,11 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
           id: "q_fallback_logic_1",
           courseId,
           skillId,
-          text: "2, 4, 8, 16, ... ketma-ketligidagi keyingi son qaysi?",
+          text: isEn
+            ? "What is the next number in the sequence 2, 4, 8, 16, ...?"
+            : isRu
+              ? "Какое число продолжает последовательность 2, 4, 8, 16, ...?"
+              : "2, 4, 8, 16, ... ketma-ketligidagi keyingi son qaysi?",
           formulaLatex: null,
           options: ["24", "30", "32", "34"],
           difficulty,
@@ -1746,7 +1980,11 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
           id: "q_fallback_logic_2",
           courseId,
           skillId,
-          text: "Barça A → B va B → C bölsa, quyidagilardan qaysi biri töğri?",
+          text: isEn
+            ? "If all A → B and B → C, which of the following must be true?"
+            : isRu
+              ? "Если для всех верно A → B и B → C, какое утверждение обязательно истинно?"
+              : "Barça A → B va B → C bölsa, quyidagilardan qaysi biri töğri?",
           formulaLatex: null,
           options: ["A → C", "C → A", "B → A", "C → B"],
           difficulty,
@@ -1756,9 +1994,17 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
           id: "q_fallback_logic_3",
           courseId,
           skillId,
-          text: "Agar hamma tulki mayin bölsa va Rözi — tulki, unda qandai xulosa çiqariladi?",
+          text: isEn
+            ? "If all foxes are fluffy and Rosie is a fox, what conclusion follows?"
+            : isRu
+              ? "Если все лисы пушистые, а Рози — лиса, какой вывод следует?"
+              : "Agar hamma tulki mayin bölsa va Rözi — tulki, unda qanday xulosa çiqariladi?",
           formulaLatex: null,
-          options: ["Rözi mayin", "Rözi qattiq", "Ma’lum emas", "Bu notöğri xulosa"],
+          options: isEn
+            ? ["Rosie is fluffy", "Rosie is stiff", "Cannot be determined", "Invalid conclusion"]
+            : isRu
+              ? ["Рози пушистая", "Рози жёсткая", "Неизвестно", "Неверный вывод"]
+              : ["Rözi mayin", "Rözi qattiq", "Ma’lum emas", "Bu notöğri xulosa"],
           difficulty,
           isAiGenerated: false,
         },
@@ -1769,53 +2015,99 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
   }
 
   return {
-    lessonId: `lesson_fallback_${skillId}`,
+    lessonId,
     courseId,
     skillId,
     topic,
     level: "intermediate",
     difficulty,
-    title: `${topic || 'Mavzu'} böyiça interaktiv dars`,
-    summary: "Asosiy matematik qoidalar, tuşunçalar va amaliy misollar jamlanmasi.",
-    objective: "Mavzu böyiça nazariy qoidalarni tuşuniş va amaliy misollar bilan mustahkamlaş.",
+    title: isEn
+      ? `Interactive lesson on ${topic || "Topic"}`
+      : isRu
+        ? `Интерактивный урок по теме «${topic || "Тема"}»`
+        : `${topic || "Mavzu"} böyiça interaktiv dars`,
+    summary: isEn
+      ? "Core mathematical rules, definitions, and worked examples."
+      : isRu
+        ? "Основные математические правила, понятия и практические примеры."
+        : "Asosiy matematik qoidalar, tuşunçalar va amaliy misollar jamlanmasi.",
+    objective: isEn
+      ? "Understand the core rules of the topic and reinforce them with worked examples."
+      : isRu
+        ? "Понять теоретические правила темы и закрепить их на практических примерах."
+        : "Mavzu böyiça nazariy qoidalarni tuşuniş va amaliy misollar bilan mustahkamlaş.",
     estimatedMinutes: 15,
     steps: [
       {
         id: "step_1",
         stepNumber: 1,
         type: "concept",
-        title: "Asosiy tuşunça",
-        content: "Çiziqli funksiya f(x) = kx + b körinişida ifodalanadi. Bu yerda k — burçak koeffitsiyenti, b esa ozod haddir.",
-        highlightNotes: ["Har doim avval köpaytiriş amali bajariladi", "Ozod had grafikning Y öqini kesiş nuqtasini körsatadi"],
+        title: isEn ? "Core concept" : isRu ? "Основное понятие" : "Asosiy tuşunça",
+        content: isEn
+          ? "A linear function is written as f(x) = kx + b, where k is the slope and b is the constant term (y-intercept)."
+          : isRu
+            ? "Линейная функция записывается в виде f(x) = kx + b, где k — угловой коэффициент, а b — свободный член."
+            : "Çiziqli funksiya f(x) = kx + b körinişida ifodalanadi. Bu yerda k — burçak koeffitsiyenti, b esa ozod haddir.",
+        highlightNotes: isEn
+          ? ["Always perform multiplication before addition", "The constant term b shows where the graph crosses the Y-axis"]
+          : isRu
+            ? ["Сначала всегда выполняется умножение", "Свободный член показывает точку пересечения графика с осью Y"]
+            : ["Har doim avval köpaytiriş amali bajariladi", "Ozod had grafikning Y öqini kesiş nuqtasini körsatadi"],
       },
       {
         id: "step_2",
         stepNumber: 2,
         type: "formula",
-        title: "Hisoblaş formulasi",
-        content: "Agar f(x) = 2x + 3 va x = 4 bölsa, f(4) = 2(4) + 3 = 8 + 3 = 11 böladi.",
+        title: isEn ? "Evaluation formula" : isRu ? "Формула вычисления" : "Hisoblaş formulasi",
+        content: isEn
+          ? "If f(x) = 2x + 3 and x = 4, then f(4) = 2(4) + 3 = 8 + 3 = 11."
+          : isRu
+            ? "Если f(x) = 2x + 3 и x = 4, то f(4) = 2(4) + 3 = 8 + 3 = 11."
+            : "Agar f(x) = 2x + 3 va x = 4 bölsa, f(4) = 2(4) + 3 = 8 + 3 = 11 böladi.",
         formulaData: {
           latex: "f(x) = 2x + 3",
-          description: "Çiziqli boğlaniş formulasiga son qöyiş",
-          variables: [
-            { symbol: "x", meaning: "Erkli özgaruvçi (argument)" },
-            { symbol: "f(x)", meaning: "Funksiya qiymati" },
-          ],
+          description: isEn
+            ? "Substituting a value into a linear function"
+            : isRu
+              ? "Подстановка значения в формулу линейной функции"
+              : "Çiziqli boğlaniş formulasiga son qöyiş",
+          variables: isEn
+            ? [
+                { symbol: "x", meaning: "Independent variable (argument)" },
+                { symbol: "f(x)", meaning: "Function value" },
+              ]
+            : isRu
+              ? [
+                  { symbol: "x", meaning: "Независимая переменная (аргумент)" },
+                  { symbol: "f(x)", meaning: "Значение функции" },
+                ]
+              : [
+                  { symbol: "x", meaning: "Erkli özgaruvçi (argument)" },
+                  { symbol: "f(x)", meaning: "Funksiya qiymati" },
+                ],
         },
       },
       {
         id: "step_3",
         stepNumber: 3,
         type: "concept",
-        title: "Amaliy namunalar",
-        content: "Kundalik hayotda masofa, vaqt va tezlik munosabatlari töğri çiziqli funksiyalar yordamida oson ifodalanadi.",
+        title: isEn ? "Practical examples" : isRu ? "Практические примеры" : "Amaliy namunalar",
+        content: isEn
+          ? "In everyday life, relationships between distance, speed, and time are naturally modeled by linear functions."
+          : isRu
+            ? "В повседневной жизни зависимости между расстоянием, скоростью и временем удобно описывать линейными функциями."
+            : "Kundalik hayotda masofa, vaqt va tezlik munosabatlari töğri çiziqli funksiyalar yordamida oson ifodalanadi.",
       },
       {
         id: "step_4",
         stepNumber: 4,
         type: "visual_example",
-        title: "Grafik tasviri",
-        content: "Töğri çiziq grafigi koordinata öqlarida bitta aniq töğri çiziqni hosil qiladi.",
+        title: isEn ? "Graphical view" : isRu ? "Графическое представление" : "Grafik tasviri",
+        content: isEn
+          ? "The graph of a linear function forms a single straight line on the coordinate plane."
+          : isRu
+            ? "График линейной функции образует одну прямую линию на координатной плоскости."
+            : "Töğri çiziq grafigi koordinata öqlarida bitta aniq töğri çiziqni hosil qiladi.",
         visualModelData: {
           type: "function_graph",
           functionExpr: "2x + 3",
@@ -1825,8 +2117,12 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
         id: "step_5",
         stepNumber: 5,
         type: "interactive_question",
-        title: "Özlaştirişni tekşiriş",
-        content: "Quyidagi savolga töğri javob berib, darsni yakunlang.",
+        title: isEn ? "Check your understanding" : isRu ? "Проверка понимания" : "Özlaştirişni tekşiriş",
+        content: isEn
+          ? "Select the correct answer below to finish the lesson."
+          : isRu
+            ? "Выберите правильный ответ ниже, чтобы завершить урок."
+            : "Quyidagi savolga töğri javob berib, darsni yakunlang.",
       },
     ],
     questions: [
@@ -1834,7 +2130,11 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
         id: "q_fallback_1",
         courseId,
         skillId,
-        text: "f(x) = 2x + 3 funksiya berilgan. Agar x = 4 bölsa, f(4) ning qiymatini toping:",
+        text: isEn
+          ? "Given f(x) = 2x + 3, find the value of f(4):"
+          : isRu
+            ? "Дана функция f(x) = 2x + 3. Найдите значение f(4):"
+            : "f(x) = 2x + 3 funksiya berilgan. Agar x = 4 bölsa, f(4) ning qiymatini toping:",
         formulaLatex: "f(4) = 2(4) + 3",
         options: ["11", "8", "14", "9"],
         difficulty,
@@ -1844,7 +2144,11 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
         id: "q_fallback_2",
         courseId,
         skillId,
-        text: "f(x) = 3x - 1 funksiya berilgan. x = 3 bölganda f(3) neçaga teng?",
+        text: isEn
+          ? "Given f(x) = 3x - 1, what is f(3)?"
+          : isRu
+            ? "Дана функция f(x) = 3x - 1. Чему равно f(3)?"
+            : "f(x) = 3x - 1 funksiya berilgan. x = 3 bölganda f(3) neçaga teng?",
         formulaLatex: "f(3) = 3(3) - 1",
         options: ["8", "10", "6", "9"],
         difficulty,
@@ -1854,7 +2158,11 @@ function getDeterministicLessonFallback(courseId: string, skillId: string, topic
         id: "q_fallback_3",
         courseId,
         skillId,
-        text: "Çiziqli funksiya f(x) = kx + b da burçak koeffitsiyenti qaysi harf bilan belgilanadi?",
+        text: isEn
+          ? "In the linear function f(x) = kx + b, which letter represents the slope?"
+          : isRu
+            ? "В линейной функции f(x) = kx + b какая буква обозначает угловой коэффициент?"
+            : "Çiziqli funksiya f(x) = kx + b da burçak koeffitsiyenti qaysi harf bilan belgilanadi?",
         formulaLatex: null,
         options: ["k", "b", "x", "f"],
         difficulty,
@@ -1886,22 +2194,22 @@ async function getPersistedDeterministicQuestionFallback(
   courseId: string,
   skillId: string,
   difficulty: string,
-  supabaseUrl?: string,
-  supabaseServiceKey?: string,
+  language: TutorLanguage,
+  service: SupabaseClient,
 ) {
-  if (!supabaseUrl || !supabaseServiceKey) {
-    throw new Error('Server fallback savolini saqlaş uçun Supabase konfiguratsiyasi yetişmaydi.');
-  }
-
-  const fallback = getDeterministicQuestionFallback(courseId, skillId, difficulty);
+  const fallback = getDeterministicQuestionFallback(courseId, skillId, difficulty, language);
   // See FALLBACK_CORRECT_INDEX note: an unmapped course id must not default to
   // option 0; a missing key throws so the mis-scoring bug cannot hide.
   const correctIndex = FALLBACK_QUESTION_CORRECT_INDEX[courseId];
   if (!Number.isInteger(correctIndex) || correctIndex < 0 || correctIndex > 3) {
     throw new Error(`Fallback kurs '${courseId}' uçun javob kaliti topilmadi.`);
   }
-  const client = createClient(supabaseUrl, supabaseServiceKey);
-  const { error } = await client.from('questions').upsert({
+  const explanation = language === "en"
+    ? "Verified solution for server fallback question."
+    : language === "ru"
+      ? "Подтверждённое решение для резервного вопроса сервера."
+      : "Server fallback savoli uçun tasdiqlangan yeçim.";
+  const { error } = await service.from('questions').upsert({
     id: fallback.id,
     course_id: courseId,
     skill_id: skillId,
@@ -1909,7 +2217,7 @@ async function getPersistedDeterministicQuestionFallback(
     options: fallback.options,
     correct_index: correctIndex,
     difficulty,
-    explanation: 'Server fallback savoli uçun tasdiqlangan yeçim.',
+    explanation,
     formula_latex: fallback.formulaLatex || null,
     is_placement: false,
   });
@@ -1917,9 +2225,16 @@ async function getPersistedDeterministicQuestionFallback(
   return fallback;
 }
 
-function getDeterministicQuestionFallback(courseId: string, skillId: string, difficulty: string) {
+function getDeterministicQuestionFallback(
+  courseId: string,
+  skillId: string,
+  difficulty: string,
+  language: TutorLanguage = "uz",
+) {
+  const isEn = language === "en";
+  const isRu = language === "ru";
   const base = {
-    id: `q_fallback_${skillId}_${difficulty}`,
+    id: `q_fallback_${skillId}_${difficulty}_${language}`,
     courseId,
     skillId,
     difficulty,
@@ -1932,7 +2247,11 @@ function getDeterministicQuestionFallback(courseId: string, skillId: string, dif
     case "course_computer_literacy_01":
       return {
         ...base,
-        text: "Windows operatsion tizimida belgilangan matnni nusxalaş (Copy) uçun qaysi klaviatura yorliği işlatiladi?",
+        text: isEn
+          ? "Which keyboard shortcut copies selected text on Windows?"
+          : isRu
+            ? "Какое сочетание клавиш используется для копирования выделенного текста в Windows?"
+            : "Windows operatsion tizimida belgilangan matnni nusxalaş (Copy) uçun qaysi klaviatura yorliği işlatiladi?",
         formulaLatex: null,
         options: ["Ctrl + X", "Ctrl + C", "Ctrl + Z", "Alt + F4"],
       };
@@ -1946,14 +2265,22 @@ function getDeterministicQuestionFallback(courseId: string, skillId: string, dif
     case "course_logic":
       return {
         ...base,
-        text: "2, 4, 8, 16, ... ketma-ketligidagi keyingi son qaysi?",
+        text: isEn
+          ? "What is the next number in the sequence 2, 4, 8, 16, ...?"
+          : isRu
+            ? "Какое число продолжает последовательность 2, 4, 8, 16, ...?"
+            : "2, 4, 8, 16, ... ketma-ketligidagi keyingi son qaysi?",
         formulaLatex: null,
         options: ["24", "30", "32", "34"],
       };
     case "course_turkish_01":
       return {
         ...base,
-        text: "«Men İstanbulda yaşayman» gapining töğri turkça şakli qaysi?",
+        text: isEn
+          ? "Which is the correct Turkish form of 'I live in Istanbul'?"
+          : isRu
+            ? "Какой правильный турецкий перевод фразы «Я живу в Стамбуле»?"
+            : "«Men İstanbulda yaşayman» gapining töğri turkça şakli qaysi?",
         formulaLatex: null,
         options: [
           "İstanbul’da yaşıyorum.",
@@ -1965,23 +2292,43 @@ function getDeterministicQuestionFallback(courseId: string, skillId: string, dif
     case "course_physics_01":
       return {
         ...base,
-        text: "Massasi 5 kg bölgan jismga 15 N natijaviy kuç ta’sir etganda jism qanday tezlaniş oladi?",
+        text: isEn
+          ? "A net force of 15 N acts on a 5 kg object. What acceleration does the object gain?"
+          : isRu
+            ? "На тело массой 5 кг действует равнодействующая сила 15 Н. Какое ускорение получит тело?"
+            : "Massasi 5 kg bölgan jismga 15 N natijaviy kuç ta’sir etganda jism qanday tezlaniş oladi?",
         formulaLatex: "a = \\frac{F}{m}",
-        options: ["3 m/s²", "75 m/s²", "0,33 m/s²", "10 m/s²"],
+        options: isRu
+          ? ["3 м/с²", "75 м/с²", "0,33 м/с²", "10 м/с²"]
+          : isEn
+            ? ["3 m/s²", "75 m/s²", "0.33 m/s²", "10 m/s²"]
+            : ["3 m/s²", "75 m/s²", "0,33 m/s²", "10 m/s²"],
       };
     case "course_math_01":
       return {
         ...base,
-        text: "f(x) = 3x + 2 funksiyasi berilgan. Agar x = 2 bölsa, f(2) ning qiymatini toping:",
+        text: isEn
+          ? "Given f(x) = 3x + 2, find the value of f(2):"
+          : isRu
+            ? "Дана функция f(x) = 3x + 2. Найдите значение f(2):"
+            : "f(x) = 3x + 2 funksiyasi berilgan. Agar x = 2 bölsa, f(2) ning qiymatini toping:",
         formulaLatex: "f(2) = 3(2) + 2",
         options: ["8", "6", "7", "5"],
       };
     default:
       return {
         ...base,
-        text: "Uşbu mavzuni qayta körib çiqiş va misollar yeçiş tavsiya etiladi.",
+        text: isEn
+          ? "We recommend reviewing this topic and solving additional practice problems."
+          : isRu
+            ? "Рекомендуется повторить эту тему и решить дополнительные упражнения."
+            : "Uşbu mavzuni qayta körib çiqiş va misollar yeçiş tavsiya etiladi.",
         formulaLatex: null,
-        options: ["Tuşundim", "Qayta köriş kerak", "Savollarim bor", "Yana maşq qilaman"],
+        options: isEn
+          ? ["Understood", "Need to review", "I have questions", "I will practice more"]
+          : isRu
+            ? ["Понятно", "Нужно повторить", "Есть вопросы", "Потренируюсь ещё"]
+            : ["Tuşundim", "Qayta köriş kerak", "Savollarim bor", "Yana maşq qilaman"],
       };
   }
 }
@@ -2019,6 +2366,7 @@ async function handleGenerateQuestionVariant(
   userId: string,
   service: SupabaseClient,
   geminiApiKey?: string,
+  language: TutorLanguage = "uz",
 ): Promise<Record<string, unknown>> {
   if (payload.courseId === MATH_MASTERY_COURSE) {
     return { status: "unavailable" };
@@ -2073,7 +2421,7 @@ async function handleGenerateQuestionVariant(
       forbiddenPriorTexts: priorTexts.slice(0, 6),
     });
 
-    const rawDraft = await callGeminiAPI(genSystem, genUser, geminiApiKey);
+    const rawDraft = await callGeminiAPI(genSystem, genUser, geminiApiKey, undefined, language);
     if (!rawDraft) return { status: "unavailable" };
 
     const parsed = parseAiJsonObject(rawDraft);
@@ -2121,7 +2469,7 @@ async function handleGenerateQuestionVariant(
       options: shuffledOptions,
     });
 
-    const rawVerify = await callGeminiAPI(verifySystem, verifyUser, geminiApiKey);
+    const rawVerify = await callGeminiAPI(verifySystem, verifyUser, geminiApiKey, undefined, language);
     if (!rawVerify) return { status: "unavailable" };
     const verified = parseAiJsonObject(rawVerify);
     const verifiedIdx = typeof verified?.answerIndex === "number" ? verified.answerIndex : -1;
@@ -2149,10 +2497,12 @@ async function handleGenerateQuestionVariant(
     }
 
     const variantCourseId = typeof ctx.courseId === "string" ? ctx.courseId : payload.courseId;
-    const normText = updatedCourseText(text, variantCourseId);
-    const normContext = contextSnippet ? updatedCourseText(contextSnippet, variantCourseId) : null;
-    const normOptions = finalOptions.map((o) => updatedCourseText(o, variantCourseId));
-    const normExplanation = updatedCourseText(explanation, variantCourseId);
+    const normalizeText = (value: string) =>
+      language === "uz" ? updatedCourseText(value, variantCourseId) : value;
+    const normText = normalizeText(text);
+    const normContext = contextSnippet ? normalizeText(contextSnippet) : null;
+    const normOptions = finalOptions.map((o) => normalizeText(o));
+    const normExplanation = normalizeText(explanation);
 
     const { data: recorded, error: recErr } = await service.rpc("record_ai_question_variant", {
       p_user_id: userId,

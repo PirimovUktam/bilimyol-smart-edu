@@ -1053,6 +1053,7 @@ void main() {
           signedInAccountProvider.overrideWithValue((
             id: 'user_en_profile',
             email: 'learner@bilimyol.uz',
+            phone: null,
           )),
           accountDeletionServiceProvider.overrideWithValue(
             _NoOpAccountDeletionService(),

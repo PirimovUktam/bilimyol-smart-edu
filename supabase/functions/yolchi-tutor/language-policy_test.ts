@@ -1,4 +1,5 @@
 import { assertEquals, assertStringIncludes } from "jsr:@std/assert@1";
+import { stripAnswerKeys } from "./learner-content.ts";
 import {
   appendUzbekSpellingRuleIfNeeded,
   buildAskTutorSystemPrompt,
@@ -9,6 +10,7 @@ import {
   buildLessonLanguageRule,
   buildQuestionTextPlaceholder,
   finalizeTutorResponse,
+  isOriginAllowed,
   normalizeTutorLanguage,
   promptLanguageLabel,
   shouldNormalizeUzbekOutput,
@@ -100,4 +102,58 @@ Deno.test("finalizeTutorResponse skips Uzbek normalization for en and ru while p
   const finalizedUz = finalizeTutorResponse(uzPayload, "uz", "course_math_01");
   assertEquals(finalizedUz.tutorName, "Yölçi AI");
   assertEquals(finalizedUz.answer, "Öquvçi uçun şartni tuşuniş muhim.");
+});
+
+Deno.test("stripAnswerKeys removes acceptedAnswers, localized explanations, and mistakeFeedbackByOption recursively", () => {
+  const raw = {
+    id: "step_1",
+    title: "Check",
+    interactiveQuestion: {
+      id: "q_1",
+      text: "Translate 'book'",
+      options: ["kitob", "daftar"],
+      correctIndex: 0,
+      correct_index: 0,
+      acceptedAnswers: ["kitob", "book"],
+      accepted_answers: ["kitob"],
+      explanation: "Uzbek secret",
+      explanationRu: "Russian secret",
+      explanation_ru: "Russian snake secret",
+      mistakeFeedbackByOption: {
+        "1": { uz: "Xato", ru: "Неверно" },
+      },
+      nested: [
+        {
+          keep: "visible",
+          acceptedAnswers: ["secret"],
+          explanationRu: "nested secret",
+          mistakeFeedbackByOption: { "0": "hint" },
+        },
+      ],
+    },
+  };
+
+  assertEquals(stripAnswerKeys(raw), {
+    id: "step_1",
+    title: "Check",
+    interactiveQuestion: {
+      id: "q_1",
+      text: "Translate 'book'",
+      options: ["kitob", "daftar"],
+      nested: [{ keep: "visible" }],
+    },
+  });
+});
+
+Deno.test("isOriginAllowed permits loopback HTTP only on local disposable Supabase dev URLs", () => {
+  const allowed = new Set(["https://bilimyol.uz", "https://app.bilimyol.uz"]);
+
+  assertEquals(isOriginAllowed("http://127.0.0.1:3000", allowed, "http://kong:8000"), true);
+  assertEquals(isOriginAllowed("http://localhost:5173", allowed, "http://supabase_kong_Bilimyol:8000"), true);
+  assertEquals(isOriginAllowed("http://127.0.0.1:3000", allowed, "http://127.0.0.1:54321"), true);
+  assertEquals(isOriginAllowed("https://evil.example", allowed, "http://kong:8000"), false);
+  assertEquals(isOriginAllowed("http://127.0.0.1:3000", allowed, "https://jlqbenwojcgbloamfyis.supabase.co"), false);
+  assertEquals(isOriginAllowed("https://evil.example", allowed, "https://jlqbenwojcgbloamfyis.supabase.co"), false);
+  assertEquals(isOriginAllowed("https://bilimyol.uz", allowed, "https://jlqbenwojcgbloamfyis.supabase.co"), true);
+  assertEquals(isOriginAllowed(undefined, allowed, "https://jlqbenwojcgbloamfyis.supabase.co"), true);
 });

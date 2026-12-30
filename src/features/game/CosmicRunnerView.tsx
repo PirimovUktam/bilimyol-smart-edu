@@ -42,7 +42,7 @@ import { getRunnerFrameSounds, getRunnerResultSounds, isRunnerSoundEnabled, play
 const SECTOR_NAMES = [
   { uz: "Yoruğlik bekati", ru: "Станция света", en: "Light Station" },
   { uz: "Sayyoralar yöli", ru: "Путь планет", en: "Planet Path" },
-  { uz: "Kashfiyotlar kamari", ru: "Пояс открытий", en: "Discovery Belt" },
+  { uz: "Kaşfiyotlar kamari", ru: "Пояс открытий", en: "Discovery Belt" },
 ] as const;
 
 const SECTOR_HINTS = [
@@ -78,7 +78,7 @@ const DISCOVERIES = [
   },
   {
     icon: CircleDot,
-    uz: { title: "Asteroidlar — tosh jismlar", fact: "Asteroidlar — Quyoş atrofida aylanadigan kiçik toş va metall jismlar." },
+    uz: { title: "Asteroidlar — toş jismlar", fact: "Asteroidlar — Quyoş atrofida aylanadigan kiçik toş va metall jismlar." },
     ru: { title: "Астероиды — каменные тела", fact: "Астероиды — небольшие каменные и металлические тела, которые вращаются вокруг Солнца." },
     en: { title: "Asteroids are rocky bodies", fact: "Asteroids are small rocky and metallic objects that orbit the Sun." },
   },
@@ -92,8 +92,8 @@ const DISCOVERY_HINTS = [
 
 const RUNNER_RANK_NAMES = [
   { uz: "Koinot sayyohi", ru: "Космический путешественник", en: "Space Traveler" },
-  { uz: "Yulduz izlovchi", ru: "Искатель звёзд", en: "Star Seeker" },
-  { uz: "Orbita tadqiqotchisi", ru: "Исследователь орбит", en: "Orbit Explorer" },
+  { uz: "Yulduz izlovçi", ru: "Искатель звёзд", en: "Star Seeker" },
+  { uz: "Orbita tadqiqotçisi", ru: "Исследователь орбит", en: "Orbit Explorer" },
   { uz: "Galaktika bilimdoni", ru: "Знаток галактики", en: "Galaxy Scholar" },
   { uz: "Ziyo sardori", ru: "Мастер знаний", en: "Master of Knowledge" },
 ] as const;
@@ -460,9 +460,9 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
           <button
             type="button"
             className="cosmic-pause cosmic-sound-toggle"
-            aria-label={soundEnabled ? t("Ovozni öçiriş", "Выключить звук", "Mute sound") : t("Ovozni yoqish", "Включить звук", "Enable sound")}
+            aria-label={soundEnabled ? t("Ovozni öçiriş", "Выключить звук", "Mute sound") : t("Ovozni yoqiş", "Включить звук", "Enable sound")}
             aria-pressed={soundEnabled}
-            title={soundEnabled ? t("Ovozni öçiriş", "Выключить звук", "Mute sound") : t("Ovozni yoqish", "Включить звук", "Enable sound")}
+            title={soundEnabled ? t("Ovozni öçiriş", "Выключить звук", "Mute sound") : t("Ovozni yoqiş", "Включить звук", "Enable sound")}
             onClick={toggleSound}
           >
             {soundEnabled ? <Volume2 aria-hidden="true" className="size-4" /> : <VolumeX aria-hidden="true" className="size-4" />}
@@ -517,8 +517,8 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
               {game.status === "ready" ? (
                 <div className="cosmic-overlay-card cosmic-ready-card">
                   <span className="cosmic-orbit-icon"><Orbit aria-hidden="true" className="size-7" /></span>
-                  <p className="cosmic-overlay-kicker">{t("3 BEKAT · 3 KASHFIYOT", "3 СТАНЦИИ · 3 ОТКРЫТИЯ", "3 STATIONS · 3 DISCOVERIES")}</p>
-                  <h2>{t("Koinot sirlarini ochamizmi?", "Откроем тайны космоса?", "Ready to explore space?")}</h2>
+                  <p className="cosmic-overlay-kicker">{t("3 BEKAT · 3 KAŞFIYOT", "3 СТАНЦИИ · 3 ОТКРЫТИЯ", "3 STATIONS · 3 DISCOVERIES")}</p>
+                  <h2>{t("Koinot sirlarini oçamizmi?", "Откроем тайны космоса?", "Ready to explore space?")}</h2>
                   <p className="cosmic-overlay-copy">{t(
                     "Yölakni çap-öngga suring. Kristallarni tuting, asteroidlarni sakrab öting — harakat bilan bilim oçing.",
                     "Меняйте полосу влево и вправо. Ловите кристаллы, перепрыгивайте астероиды и открывайте знания в движении.",
@@ -526,7 +526,7 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
                   )}</p>
                   <div className="cosmic-key-guide" aria-label={t("Boşqaruv", "Управление", "Controls")}>
                     <span><kbd>←</kbd><kbd>→</kbd> <small>{t("yölak", "полоса", "lane")}</small></span>
-                    <span><kbd>SPACE</kbd> <small>{t("sakrash", "прыжок", "jump")}</small></span>
+                    <span><kbd>SPACE</kbd> <small>{t("sakraş", "прыжок", "jump")}</small></span>
                   </div>
                   <Button size="lg" className="cosmic-start-button" onClick={start} leftIcon={<Play aria-hidden="true" className="size-4" />}>
                     {t("Parvozni boşlaş", "Начать полёт", "Start flight")}
@@ -547,7 +547,7 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
                     <div><span>{t("YULDUZ", "ЗВЁЗДЫ", "STARS")}</span><strong>{formatNumber(game.stars, language)}</strong></div>
                     <div><span>{t("MASOFA", "ДИСТАНЦИЯ", "DISTANCE")}</span><strong>{(game.distanceMeters / 1000).toFixed(1)} <small>km</small></strong></div>
                   </div>
-                  <p className="cosmic-result-discoveries"><BookOpenCheck aria-hidden="true" className="size-4" /> {t("Ochildi: " + discoveryCount + " / 3 kashfiyot", "Открыто: " + discoveryCount + " / 3 открытия", "Unlocked: " + discoveryCount + " / 3 discoveries")}</p>
+                  <p className="cosmic-result-discoveries"><BookOpenCheck aria-hidden="true" className="size-4" /> {t("Oçildi: " + discoveryCount + " / 3 kaşfiyot", "Открыто: " + discoveryCount + " / 3 открытия", "Unlocked: " + discoveryCount + " / 3 discoveries")}</p>
                   {newRecord && game.score > 0 && (
                     <p className="cosmic-new-record"><Trophy aria-hidden="true" className="size-4" /> {t("Yangi şaxsiy rekord!", "Новый личный рекорд!", "New personal best!")}</p>
                   )}
@@ -567,7 +567,7 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
                 <h2>{t("Parvoz pauzada", "Полёт на паузе", "Flight paused")}</h2>
                 <p className="cosmic-overlay-copy">{t("Tayyor bölsangiz, davom eting.", "Продолжайте, когда будете готовы.", "Resume whenever you are ready.")}</p>
                 <Button size="lg" className="cosmic-start-button" onClick={togglePause} leftIcon={<Play aria-hidden="true" className="size-4" />}>
-                  {t("Davom etish", "Продолжить", "Resume")}
+                  {t("Davom etiş", "Продолжить", "Resume")}
                 </Button>
               </div>
             </div>
@@ -600,14 +600,14 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
       <section className="cosmic-controls" aria-label={t("Öyin boşqaruvi", "Управление игрой", "Game controls")}>
         <div className="cosmic-controls-note">
           <Gamepad2 aria-hidden="true" className="size-5" />
-          <div><strong>{t("Yölingizni tanlang", "Выбирайте путь", "Choose your lane")}</strong><span>{t("Klaviatura: ← → · sakrash: Space", "Клавиатура: ← → · прыжок: Space", "Keyboard: ← → · jump: Space")}</span></div>
+          <div><strong>{t("Yölingizni tanlang", "Выбирайте путь", "Choose your lane")}</strong><span>{t("Klaviatura: ← → · sakraş: Space", "Клавиатура: ← → · прыжок: Space", "Keyboard: ← → · jump: Space")}</span></div>
         </div>
         <div className="cosmic-touch-controls">
           <button type="button" className="cosmic-control-button" aria-label={t("Çapga ötiş", "Сместиться влево", "Move left")} onClick={() => move(-1)} disabled={game.status !== "running"}>
             <ArrowLeft aria-hidden="true" />
           </button>
-          <button type="button" className="cosmic-control-button cosmic-jump-button" aria-label={t("Sakrash", "Прыжок", "Jump")} onClick={jump} disabled={game.status !== "running"}>
-            <Zap aria-hidden="true" /><span>{t("SAKRASH", "ПРЫЖОК", "JUMP")}</span>
+          <button type="button" className="cosmic-control-button cosmic-jump-button" aria-label={t("Sakraş", "Прыжок", "Jump")} onClick={jump} disabled={game.status !== "running"}>
+            <Zap aria-hidden="true" /><span>{t("SAKRAŞ", "ПРЫЖОК", "JUMP")}</span>
           </button>
           <button type="button" className="cosmic-control-button" aria-label={t("Öngga ötiş", "Сместиться вправо", "Move right")} onClick={() => move(1)} disabled={game.status !== "running"}>
             <ArrowRight aria-hidden="true" />
@@ -618,7 +618,7 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
       <section className="cosmic-codex" aria-labelledby="cosmic-codex-title">
         <header className="cosmic-codex-header">
           <div>
-            <p className="cosmic-codex-eyebrow"><BookOpenCheck aria-hidden="true" className="size-4" /> {t("PARVOZ DAFTARCHASI", "ЖУРНАЛ ПОЛЁТА", "FLIGHT LOG")}</p>
+            <p className="cosmic-codex-eyebrow"><BookOpenCheck aria-hidden="true" className="size-4" /> {t("PARVOZ DAFTARÇASI", "ЖУРНАЛ ПОЛЁТА", "FLIGHT LOG")}</p>
             <h2 id="cosmic-codex-title">{t("Uç kiçik kaşfiyot", "Три маленьких открытия", "Three quick discoveries")}</h2>
             <p>{t("Har bir belgini öyindagi harakat bilan oçing.", "Откройте каждый факт действием в игре.", "Unlock each science fact by playing.")}</p>
           </div>
@@ -633,8 +633,8 @@ export function CosmicRunnerView({ onBack }: { onBack?: () => void } = {}) {
               <article key={discovery.uz.title} className={"cosmic-discovery-card" + (unlocked ? " is-unlocked" : "")} data-discovered={unlocked}>
                 <span className="cosmic-discovery-icon"><Icon aria-hidden="true" className="size-5" /></span>
                 <div>
-                  <small>{unlocked ? t("KASHF QILINDI", "ОТКРЫТО", "DISCOVERED") : t("" + formatNumber(index + 1, language) + "-BEKAT", "СТАНЦИЯ " + formatNumber(index + 1, language), "STATION " + formatNumber(index + 1, language))}</small>
-                  <h3>{unlocked ? t(discovery.uz.title, discovery.ru.title, discovery.en.title) : t("Sirli kashfiyot", "Тайна космоса", "Mystery discovery")}</h3>
+                  <small>{unlocked ? t("KAŞF QILINDI", "ОТКРЫТО", "DISCOVERED") : t("" + formatNumber(index + 1, language) + "-BEKAT", "СТАНЦИЯ " + formatNumber(index + 1, language), "STATION " + formatNumber(index + 1, language))}</small>
+                  <h3>{unlocked ? t(discovery.uz.title, discovery.ru.title, discovery.en.title) : t("Sirli kaşfiyot", "Тайна космоса", "Mystery discovery")}</h3>
                   <p>{unlocked ? t(discovery.uz.fact, discovery.ru.fact, discovery.en.fact) : t(hint.uz, hint.ru, hint.en)}</p>
                 </div>
               </article>

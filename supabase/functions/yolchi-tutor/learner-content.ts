@@ -2,7 +2,8 @@
 const answerFields = new Set([
   'correctIndex', 'correct_index', 'correctOption', 'correct_option',
   'correctOptionId', 'correct_option_id', 'correctAnswer', 'correct_answer',
-  'answerIndex', 'answer_index', 'answer', 'explanation',
+  'answerIndex', 'answer_index', 'answer', 'acceptedAnswers', 'accepted_answers',
+  'explanation', 'explanationRu', 'explanation_ru', 'mistakeFeedbackByOption',
 ]);
 
 export function stripAnswerKeys(value: unknown): any {

@@ -42,10 +42,17 @@ export const usePreferences = create<{
   },
 }));
 
+const DOCUMENT_TITLES: Record<Language, string> = {
+  uz: 'BilimYöl Smart Edu — Şaxsiylaştirilgan Ta’lim Platformasi',
+  ru: 'BilimYöl Smart Edu — Персонализированная образовательная платформа',
+  en: 'BilimYöl Smart Edu — Personalized Learning Platform',
+};
+
 export function syncPreferenceDocument(theme: Theme, language: Language) {
   document.documentElement.dataset.theme = theme;
   document.documentElement.classList.toggle('dark', theme === 'dark');
   document.documentElement.lang = language;
   document.documentElement.style.colorScheme = theme;
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#101426' : '#F5F6FC');
+  document.title = DOCUMENT_TITLES[language];
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#151521' : '#F6F7F9');
 }

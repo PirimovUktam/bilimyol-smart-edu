@@ -9,6 +9,7 @@ import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
+import '../../core/widgets/math_text.dart';
 import '../../core/widgets/yolchi_ai_mascot.dart';
 import '../../data/services/i_ai_tutor_service.dart';
 
@@ -161,7 +162,7 @@ class _YolchiAiSheetState extends State<YolchiAiSheet> {
                                 variant: AppBadgeVariant.blue,
                               ),
                               const SizedBox(height: 10),
-                              Text(
+                              MathText(
                                 explanation.title,
                                 style: AppTypography.ui(
                                   fontSize: 15.5,
@@ -170,7 +171,7 @@ class _YolchiAiSheetState extends State<YolchiAiSheet> {
                                 ),
                               ),
                               const SizedBox(height: 6),
-                              Text(
+                              MathText(
                                 explanation.explanation,
                                 style: AppTypography.ui(
                                   fontSize: 13.5,
@@ -210,7 +211,7 @@ class _YolchiAiSheetState extends State<YolchiAiSheet> {
                                         ),
                                       ),
                                       const SizedBox(height: 2),
-                                      Text(
+                                      MathText(
                                         explanation.remediationStep,
                                         style: AppTypography.ui(
                                           fontSize: 13,
@@ -231,7 +232,7 @@ class _YolchiAiSheetState extends State<YolchiAiSheet> {
                           AppCard(
                             padding: const EdgeInsets.all(14),
                             backgroundColor: c.subtle,
-                            child: Text(
+                            child: MathText(
                               explanation.suggestedAction,
                               style: AppTypography.ui(
                                 fontSize: 13,

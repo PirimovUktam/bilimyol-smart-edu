@@ -23,8 +23,9 @@ class InMemoryLessonRepository implements ILessonRepository {
   @override
   Future<Lesson?> getLessonByCourseAndSkill(
     String courseId,
-    String skillId,
-  ) async {
+    String skillId, {
+    String? language,
+  }) async {
     if (SupabaseConfig.hasRemoteConfiguration) return null;
     if (courseId == computerLiteracyCourseId) {
       return computerLiteracyLessons.values

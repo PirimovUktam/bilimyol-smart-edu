@@ -4,11 +4,13 @@ import 'package:go_router/go_router.dart';
 
 import '../../app/providers.dart';
 import '../../core/l10n/app_strings.dart';
+import '../../core/l10n/course_localization.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
+import '../../core/widgets/math_text.dart';
 import '../../data/datasources/english/cefr_skeleton_data.dart';
 import '../../domain/entities/question.dart';
 import '../../domain/personalization/learning_start.dart';
@@ -174,7 +176,8 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
           !usesMathMastery(placementState.courseId) &&
           result.computedScores.isNotEmpty;
       final skillNames = {
-        for (final skill in courseState.activeSkills) skill.id: skill.name,
+        for (final skill in courseState.activeSkills)
+          skill.id: skill.localizedName(lang),
       };
 
       return Scaffold(
@@ -402,7 +405,12 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                       children: [
                                         Expanded(
                                           child: Text(
-                                            skillNames[entry.key] ?? entry.key,
+                                            skillNames[entry.key] ??
+                                                localizedSkillName(
+                                                  entry.key,
+                                                  entry.key,
+                                                  lang,
+                                                ),
                                             style: AppTypography.ui(
                                               fontSize: 13.5,
                                               fontWeight: FontWeight.w700,
@@ -473,7 +481,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                     ? c.successText
                                     : c.errorText,
                               ),
-                              title: Text(
+                              title: MathText(
                                 answer.localizedQuestion(lang),
                                 style: AppTypography.ui(
                                   fontSize: 14,
@@ -502,7 +510,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                               expandedCrossAxisAlignment:
                                   CrossAxisAlignment.start,
                               children: [
-                                Text(
+                                MathText(
                                   s.yourAnswerLine(answer.selected),
                                   style: AppTypography.ui(
                                     fontSize: 13,
@@ -512,7 +520,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                 ),
                                 if (!answer.submission.isCorrect) ...[
                                   const SizedBox(height: 4),
-                                  Text(
+                                  MathText(
                                     s.correctAnswerLine(answer.correct),
                                     style: AppTypography.ui(
                                       fontSize: 13,
@@ -525,7 +533,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                     .localizedExplanation(lang)
                                     .isNotEmpty) ...[
                                   const SizedBox(height: 6),
-                                  Text(
+                                  MathText(
                                     answer.localizedExplanation(lang),
                                     style: AppTypography.ui(
                                       fontSize: 12.5,
@@ -890,7 +898,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                           ],
                         ),
                         const SizedBox(height: 12),
-                        Text(
+                        MathText(
                           currentQ.localizedText(lang),
                           style: AppTypography.ui(
                             fontSize: 18,
@@ -935,8 +943,9 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                 color: c.brand.withValues(alpha: 0.25),
                               ),
                             ),
-                            child: Text(
+                            child: MathText(
                               currentQ.formulaLatex!,
+                              displayOnly: true,
                               style: AppTypography.mono(
                                 fontSize: 14,
                                 fontWeight: FontWeight.w700,
@@ -955,7 +964,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                               borderRadius: BorderRadius.circular(10),
                               border: Border.all(color: c.hairline),
                             ),
-                            child: Text(
+                            child: MathText(
                               currentQ.contextSnippet!,
                               style: AppTypography.ui(
                                 fontSize: 13,
@@ -1030,21 +1039,24 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                                   BorderRadius.circular(8),
                                             ),
                                             child: Center(
-                                              child: Text(
-                                                letter,
-                                                style: AppTypography.mono(
-                                                  fontSize: 12,
-                                                  fontWeight: FontWeight.w800,
-                                                  color: isSelected
-                                                      ? Colors.white
-                                                      : c.graphite,
+                                              child: FittedBox(
+                                                fit: BoxFit.scaleDown,
+                                                child: Text(
+                                                  letter,
+                                                  style: AppTypography.mono(
+                                                    fontSize: 12,
+                                                    fontWeight: FontWeight.w800,
+                                                    color: isSelected
+                                                        ? Colors.white
+                                                        : c.graphite,
+                                                  ),
                                                 ),
                                               ),
                                             ),
                                           ),
                                           const SizedBox(width: 12),
                                           Expanded(
-                                            child: Text(
+                                            child: MathText(
                                               optionText,
                                               style: AppTypography.ui(
                                                 fontSize: 14,

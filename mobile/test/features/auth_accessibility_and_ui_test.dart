@@ -2271,7 +2271,7 @@ void main() {
             ),
           );
           await tester.pumpAndSettle();
-          await tester.tap(find.text('Image → Word'));
+          await tester.tap(find.text('Rasm → Söz'));
           await tester.pumpAndSettle();
           final fcAltPromptFinder = find.text('Stol çiroği illyustratsiyasi');
           expect(fcAltPromptFinder, findsOneWidget);
@@ -2987,7 +2987,7 @@ void main() {
                 .loadRoadmap('course_eng_01');
             await tester.pumpAndSettle();
           });
-          expect(find.text('Мой учебный путь'), findsOneWidget);
+          expect(find.text('Мой путь обучения'), findsOneWidget);
           _assertNoZeroWidthText(tester, screenName: 'RoadmapScreen(ru)');
           _assertNoUnexpectedTruncation(
             tester,

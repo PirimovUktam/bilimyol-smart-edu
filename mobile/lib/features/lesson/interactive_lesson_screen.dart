@@ -451,66 +451,78 @@ class _InteractiveLessonScreenState
                       ),
                       if (hasFullLessonUnlock && totalSteps > 1) ...[
                         const SizedBox(height: 8),
-                        SizedBox(
-                          height: 36,
-                          child: ListView.separated(
-                            scrollDirection: Axis.horizontal,
-                            itemCount: totalSteps,
-                            separatorBuilder: (_, _) =>
-                                const SizedBox(width: 6),
-                            itemBuilder: (_, idx) {
-                              final stepItem = lesson.steps[idx];
-                              final isCurrent = idx == currentStepIndex;
-                              final isLab =
-                                  stepItem.physicsLab != null ||
-                                  stepItem.computerActivity != null;
-                              final isQuiz =
-                                  stepItem.interactiveQuestion != null;
-                              return ChoiceChip(
-                                key: ValueKey('admin_step_chip_$idx'),
-                                selected: isCurrent,
-                                visualDensity: VisualDensity.compact,
-                                avatar: isLab
-                                    ? Icon(
-                                        Icons.science_outlined,
-                                        size: 14,
-                                        color: isCurrent ? Colors.white : c.brand,
-                                      )
-                                    : isQuiz
-                                    ? Icon(
-                                        Icons.quiz_outlined,
-                                        size: 14,
-                                        color: isCurrent ? Colors.white : c.brand,
-                                      )
-                                    : null,
-                                label: Text(
-                                  isLab
-                                      ? '${idx + 1} · Lab'
-                                      : isQuiz
-                                      ? s.pick(
-                                          uz: '${idx + 1} · Test',
-                                          ru: '${idx + 1} · Тест',
-                                          en: '${idx + 1} · Quiz',
-                                        )
-                                      : '${idx + 1}',
-                                  style: AppTypography.mono(
-                                    fontSize: 11.5,
-                                    fontWeight: FontWeight.w700,
-                                    color: isCurrent ? Colors.white : c.ink,
-                                  ),
+                        SingleChildScrollView(
+                          scrollDirection: Axis.horizontal,
+                          child: Row(
+                            children: [
+                              for (var idx = 0; idx < totalSteps; idx++) ...[
+                                if (idx > 0) const SizedBox(width: 6),
+                                Builder(
+                                  builder: (_) {
+                                    final stepItem = lesson.steps[idx];
+                                    final isCurrent = idx == currentStepIndex;
+                                    final isLab =
+                                        stepItem.physicsLab != null ||
+                                        stepItem.computerActivity != null;
+                                    final isQuiz =
+                                        stepItem.interactiveQuestion != null;
+                                    return ChoiceChip(
+                                      key: ValueKey('admin_step_chip_$idx'),
+                                      selected: isCurrent,
+                                      visualDensity: VisualDensity.compact,
+                                      avatar: isLab
+                                          ? Icon(
+                                              Icons.science_outlined,
+                                              size: 14,
+                                              color: isCurrent
+                                                  ? Colors.white
+                                                  : c.brandStrong,
+                                            )
+                                          : isQuiz
+                                          ? Icon(
+                                              Icons.quiz_outlined,
+                                              size: 14,
+                                              color: isCurrent
+                                                  ? Colors.white
+                                                  : c.brandStrong,
+                                            )
+                                          : null,
+                                      label: Text(
+                                        isLab
+                                            ? '${idx + 1} · Lab'
+                                            : isQuiz
+                                            ? s.pick(
+                                                uz: '${idx + 1} · Test',
+                                                ru: '${idx + 1} · Тест',
+                                                en: '${idx + 1} · Quiz',
+                                              )
+                                            : '${idx + 1}',
+                                        style: AppTypography.mono(
+                                          fontSize: 11.5,
+                                          fontWeight: FontWeight.w700,
+                                          color: isCurrent
+                                              ? Colors.white
+                                              : c.ink,
+                                        ),
+                                      ),
+                                      selectedColor: c.ctaPrimary,
+                                      backgroundColor: c.paper,
+                                      side: BorderSide(
+                                        color: isCurrent
+                                            ? c.ctaPrimary
+                                            : c.hairline,
+                                      ),
+                                      onSelected: (_) => ref
+                                          .read(
+                                            lessonSessionNotifierProvider
+                                                .notifier,
+                                          )
+                                          .jumpToStep(idx, uiLocale: lang),
+                                    );
+                                  },
                                 ),
-                                selectedColor: c.brand,
-                                backgroundColor: c.paper,
-                                side: BorderSide(
-                                  color: isCurrent ? c.brand : c.hairline,
-                                ),
-                                onSelected: (_) => ref
-                                    .read(
-                                      lessonSessionNotifierProvider.notifier,
-                                    )
-                                    .jumpToStep(idx, uiLocale: lang),
-                              );
-                            },
+                              ],
+                            ],
                           ),
                         ),
                       ],
@@ -1812,17 +1824,20 @@ class _InteractiveLessonScreenState
                                       borderRadius: BorderRadius.circular(8),
                                     ),
                                     child: Center(
-                                      child: Text(
-                                        _optionLabel(idx),
-                                        style: AppTypography.mono(
-                                          fontSize: 12,
-                                          fontWeight: FontWeight.w800,
-                                          color:
-                                              (isSelected ||
-                                                  isCorrectOption ||
-                                                  isWrongPick)
-                                              ? solidFg
-                                              : c.graphite,
+                                      child: FittedBox(
+                                        fit: BoxFit.scaleDown,
+                                        child: Text(
+                                          _optionLabel(idx),
+                                          style: AppTypography.mono(
+                                            fontSize: 12,
+                                            fontWeight: FontWeight.w800,
+                                            color:
+                                                (isSelected ||
+                                                    isCorrectOption ||
+                                                    isWrongPick)
+                                                ? solidFg
+                                                : c.graphite,
+                                          ),
                                         ),
                                       ),
                                     ),
@@ -3391,29 +3406,52 @@ class _InteractiveLessonScreenState
                   ),
                 ),
                 const SizedBox(width: 10),
-                Container(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 10,
-                    vertical: 6,
-                  ),
-                  decoration: BoxDecoration(
-                    color: (gradeBand == 'A+' || gradeBand == 'A')
-                        ? c.successText
+                Builder(
+                  builder: (_) {
+                    final (badgeBg, badgeFg, badgeBorder) =
+                        (gradeBand == 'A+' || gradeBand == 'A')
+                        ? (
+                            c.successSoft,
+                            c.successText,
+                            c.success.withValues(alpha: 0.35),
+                          )
                         : (gradeBand == 'B+' || gradeBand == 'B')
-                        ? c.brand
+                        ? (
+                            c.brandSoft,
+                            c.brandStrong,
+                            c.brand.withValues(alpha: 0.35),
+                          )
                         : (gradeBand == 'C+' || gradeBand == 'C')
-                        ? c.warning
-                        : c.errorText,
-                    borderRadius: BorderRadius.circular(10),
-                  ),
-                  child: Text(
-                    gradeBand,
-                    style: AppTypography.mono(
-                      fontSize: 13,
-                      fontWeight: FontWeight.w800,
-                      color: Colors.white,
-                    ),
-                  ),
+                        ? (
+                            c.warningSoft,
+                            c.warningText,
+                            c.warning.withValues(alpha: 0.35),
+                          )
+                        : (
+                            c.errorSoft,
+                            c.errorText,
+                            c.error.withValues(alpha: 0.35),
+                          );
+                    return Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 10,
+                        vertical: 6,
+                      ),
+                      decoration: BoxDecoration(
+                        color: badgeBg,
+                        borderRadius: BorderRadius.circular(10),
+                        border: Border.all(color: badgeBorder),
+                      ),
+                      child: Text(
+                        gradeBand,
+                        style: AppTypography.mono(
+                          fontSize: 13,
+                          fontWeight: FontWeight.w800,
+                          color: badgeFg,
+                        ),
+                      ),
+                    );
+                  },
                 ),
               ],
             ),

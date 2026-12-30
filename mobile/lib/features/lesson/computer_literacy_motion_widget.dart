@@ -3,6 +3,7 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 
+import '../../core/l10n/app_strings.dart';
 import '../../core/l10n/uzbek_alphabet.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
@@ -94,6 +95,7 @@ class _MotionSequenceState extends State<_MotionSequence> {
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
+    final s = AppStrings.resolve(context);
     final sequence = widget.sequence;
     final id = sequence['id'] as String;
     final nodes = (sequence['nodes'] as List).cast<String>();
@@ -215,7 +217,13 @@ class _MotionSequenceState extends State<_MotionSequence> {
               OutlinedButton.icon(
                 onPressed: _stepIndex == 0 ? null : () => _jump(_stepIndex - 1),
                 icon: const Icon(Icons.chevron_left),
-                label: const Text('Oldingi bosqiç'),
+                label: Text(
+                  s.pick(
+                    uz: 'Oldingi bosqiç',
+                    ru: 'Предыдущий шаг',
+                    en: 'Previous step',
+                  ),
+                ),
               ),
               OutlinedButton.icon(
                 key: ValueKey('${id}_play'),
@@ -223,10 +231,14 @@ class _MotionSequenceState extends State<_MotionSequence> {
                 icon: Icon(_playing ? Icons.pause : Icons.play_arrow),
                 label: Text(
                   reducedMotion
-                      ? 'Qadamlarni qölda köring'
+                      ? s.pick(
+                          uz: 'Qadamlarni qölda köring',
+                          ru: 'Листайте шаги вручную',
+                          en: 'Browse steps manually',
+                        )
                       : _playing
-                      ? 'Töxtatiş'
-                      : 'Ijro etiş',
+                      ? s.pick(uz: 'Töxtatiş', ru: 'Пауза', en: 'Pause')
+                      : s.pick(uz: 'Ijro etiş', ru: 'Запустить', en: 'Play'),
                 ),
               ),
               OutlinedButton.icon(
@@ -235,20 +247,32 @@ class _MotionSequenceState extends State<_MotionSequence> {
                     ? null
                     : () => _jump(_stepIndex + 1),
                 icon: const Icon(Icons.chevron_right),
-                label: const Text('Keyingi bosqiç'),
+                label: Text(
+                  s.pick(
+                    uz: 'Keyingi bosqiç',
+                    ru: 'Следующий шаг',
+                    en: 'Next step',
+                  ),
+                ),
               ),
               OutlinedButton.icon(
                 key: ValueKey('${id}_reset'),
                 onPressed: () => _jump(0),
                 icon: const Icon(Icons.replay),
-                label: const Text('Boşidan'),
+                label: Text(
+                  s.pick(uz: 'Boşidan', ru: 'Сначала', en: 'Restart'),
+                ),
               ),
             ],
           ),
           ExpansionTile(
             tilePadding: EdgeInsets.zero,
             title: Text(
-              'Barça bosqiçlarni öqiş',
+              s.pick(
+                uz: 'Barça bosqiçlarni öqiş',
+                ru: 'Читать все шаги',
+                en: 'Read all steps',
+              ),
               style: AppTypography.ui(fontSize: 13, color: c.brandStrong),
             ),
             children: [

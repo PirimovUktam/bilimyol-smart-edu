@@ -1,4 +1,5 @@
 // GENERATED FROM content/english/cefr-skeleton.json - 1:1 canonical fidelity
+import '../../../core/l10n/course_localization.dart';
 
 class CefrModuleSkeleton {
   final String id;
@@ -30,7 +31,13 @@ class CefrModuleSkeleton {
   });
 
   String localizedTitle(String uiLocale) =>
-      uiLocale == 'ru' && titleRu.isNotEmpty ? titleRu : titleUz;
+      localizedModuleTitle(
+        moduleId: id,
+        moduleTitle: titleUz,
+        moduleTitleRu: titleRu,
+        uiLocale: uiLocale,
+      ) ??
+      titleUz;
 
   String localizedCanDo(String uiLocale) =>
       uiLocale == 'ru' && canDoObjectiveRu.isNotEmpty ? canDoObjectiveRu : canDoObjectiveUz;
@@ -66,7 +73,7 @@ class CefrLevelSkeleton {
   });
 
   String localizedTitle(String uiLocale) =>
-      uiLocale == 'ru' && titleRu.isNotEmpty ? titleRu : titleUz;
+      localizedCefrLevelTitle(cefrLevel, titleUz, titleRu, uiLocale);
 
   List<String> localizedCanDos(String uiLocale) =>
       uiLocale == 'ru' && canDoObjectivesRu.isNotEmpty ? canDoObjectivesRu : canDoObjectivesUz;

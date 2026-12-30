@@ -203,3 +203,48 @@ export function appendUzbekSpellingRuleIfNeeded(
   return `${systemPrompt}
 When writing Uzbek, apply O‘/o‘ → Ö/ö, G‘/g‘ → Ğ/ğ, Sh/sh → Ş/ş, Ch/ch → Ç/ç. This spelling rule does not select the response language. Preserve other languages, names, code, formulas, and JSON keys.`;
 }
+
+export function isLocalSupabaseDevUrl(supabaseUrl?: string | null): boolean {
+  if (!supabaseUrl) return false;
+  try {
+    const parsed = new URL(supabaseUrl);
+    if (parsed.protocol !== "http:") return false;
+    const host = parsed.hostname.toLowerCase();
+    return (
+      host === "127.0.0.1" ||
+      host === "localhost" ||
+      host === "kong" ||
+      host === "host.docker.internal" ||
+      host.startsWith("supabase_kong_") ||
+      !host.includes(".")
+    );
+  } catch {
+    return false;
+  }
+}
+
+export function isLoopbackHttpOrigin(origin?: string | null): boolean {
+  if (!origin) return false;
+  try {
+    const parsed = new URL(origin);
+    return (
+      parsed.protocol === "http:" &&
+      (parsed.hostname === "127.0.0.1" || parsed.hostname === "localhost") &&
+      !parsed.username &&
+      !parsed.password
+    );
+  } catch {
+    return false;
+  }
+}
+
+export function isOriginAllowed(
+  origin: string | undefined | null,
+  allowedOrigins: ReadonlySet<string>,
+  supabaseUrl?: string | null,
+): boolean {
+  if (!origin) return true;
+  const normalized = origin.replace(/\/$/, "");
+  if (allowedOrigins.has(normalized)) return true;
+  return isLocalSupabaseDevUrl(supabaseUrl) && isLoopbackHttpOrigin(normalized);
+}

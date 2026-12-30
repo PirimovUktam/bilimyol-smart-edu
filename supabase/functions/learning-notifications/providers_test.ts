@@ -91,6 +91,25 @@ Deno.test("normalizeLocale and buildPushMessage support uz, ru, and en locales",
   if (!testMsg.body.includes("test notification")) {
     throw new Error(`Unexpected EN test copy: ${JSON.stringify(testMsg)}`);
   }
+  if (testMsg.title !== "BilimYöl" || !testMsg.body.includes("BilimYöl")) {
+    throw new Error(`Expected reformed BilimYöl brand in EN test push: ${JSON.stringify(testMsg)}`);
+  }
+
+  const uzDevice: Device = { ...enDevice, locale: "uz" };
+  const uzDaily = buildPushMessage(uzDevice, null, true);
+  if (uzDaily.title !== "Öquv eslatmasi" || !uzDaily.body.includes("qöying")) {
+    throw new Error(`Expected reformed Uzbek daily copy: ${JSON.stringify(uzDaily)}`);
+  }
+  const uzTest = buildPushMessage(uzDevice, null, false);
+  if (uzTest.title !== "BilimYöl" || uzTest.body !== "Bu BilimYöl sinov bildirişnomasi.") {
+    throw new Error(`Expected reformed Uzbek test copy: ${JSON.stringify(uzTest)}`);
+  }
+
+  const ruDevice: Device = { ...enDevice, locale: "ru" };
+  const ruTest = buildPushMessage(ruDevice, null, false);
+  if (ruTest.body !== "Это тестовое уведомление BilimYöl.") {
+    throw new Error(`Expected reformed BilimYöl brand in RU test push: ${JSON.stringify(ruTest)}`);
+  }
 });
 
 Deno.test("handler denies suspended accounts on register/test and skips them on dispatch", async () => {
@@ -237,5 +256,102 @@ Deno.test("handler denies suspended accounts on register/test and skips them on 
   }
   if (delivered.length !== 1 || delivered[0].userId !== "user-active" || delivered[0].message.title !== "Study reminder") {
     throw new Error(`Unexpected delivered messages: ${JSON.stringify(delivered)}`);
+  }
+});
+
+Deno.test("handler enforces app.bilimyol.uz origin, blocks anonymous provider, and caps streamed body size", async () => {
+  const mockDb: NotificationDbClient = {
+    getUser: (token) =>
+      Promise.resolve({
+        user: token === "tok-anon-provider"
+          ? { id: "user-anon", is_anonymous: false, app_metadata: { provider: "anonymous" } }
+          : token === "tok-active"
+          ? { id: "user-active", is_anonymous: false, app_metadata: { provider: "email" } }
+          : null,
+        error: null,
+      }),
+    getAccountStatus: () => Promise.resolve("active"),
+    getActiveUserIds: () => Promise.resolve(new Set(["user-active"])),
+    getPushTarget: () => Promise.resolve(null),
+    claimReminders: () => Promise.resolve([]),
+    upsertDevice: () => Promise.resolve(),
+    deleteDevice: () => Promise.resolve(),
+    deleteExpiredDevice: () => Promise.resolve(),
+    scheduleRetry: () => Promise.resolve(),
+    claimTestDevice: () => Promise.resolve(null),
+  };
+
+  const handler = createLearningNotificationsHandler({
+    client: mockDb,
+    isWebReady: true,
+    isFcmReady: true,
+  });
+
+  // app.bilimyol.uz is allowed in default origins
+  const allowedOriginRes = await handler(
+    new Request("https://bilimyol.uz/functions/v1/learning-notifications", {
+      method: "OPTIONS",
+      headers: { Origin: "https://app.bilimyol.uz" },
+    }),
+  );
+  if (
+    allowedOriginRes.status !== 204 ||
+    allowedOriginRes.headers.get("Access-Control-Allow-Origin") !== "https://app.bilimyol.uz"
+  ) {
+    throw new Error(`Expected 204 with app.bilimyol.uz CORS header, got ${allowedOriginRes.status}`);
+  }
+
+  // Disallowed origin rejected with 403
+  const blockedOriginRes = await handler(
+    new Request("https://bilimyol.uz/functions/v1/learning-notifications", {
+      method: "POST",
+      headers: { Origin: "https://evil.example.invalid" },
+    }),
+  );
+  if (blockedOriginRes.status !== 403) {
+    throw new Error(`Expected 403 for disallowed origin, got ${blockedOriginRes.status}`);
+  }
+
+  // Anonymous via app_metadata.provider rejected with 401
+  const anonProviderRes = await handler(
+    new Request("https://bilimyol.uz/functions/v1/learning-notifications", {
+      method: "POST",
+      headers: { Authorization: "Bearer tok-anon-provider", "Content-Type": "application/json" },
+      body: JSON.stringify({
+        action: "register",
+        transport: "fcm",
+        token: "fcm:anon-device-token-1234",
+        locale: "uz",
+      }),
+    }),
+  );
+  if (anonProviderRes.status !== 401) {
+    throw new Error(`Expected 401 for anonymous app_metadata provider, got ${anonProviderRes.status}`);
+  }
+
+  // Oversized streamed body (>16 KB) without content-length rejected with 413
+  let chunksDelivered = 0;
+  const oversizedStream = new ReadableStream<Uint8Array>({
+    pull(controller) {
+      chunksDelivered++;
+      if (chunksDelivered > 20) {
+        controller.close();
+        return;
+      }
+      controller.enqueue(new Uint8Array(2048).fill(97));
+    },
+  });
+  const oversizedRes = await handler(
+    new Request("https://bilimyol.uz/functions/v1/learning-notifications", {
+      method: "POST",
+      headers: { Authorization: "Bearer tok-active", "Content-Type": "application/json" },
+      body: oversizedStream,
+    }),
+  );
+  if (oversizedRes.status !== 413) {
+    throw new Error(`Expected 413 for oversized streamed body, got ${oversizedRes.status}`);
+  }
+  if (chunksDelivered >= 20) {
+    throw new Error(`Expected bounded stream cancel before consuming all chunks, got ${chunksDelivered}`);
   }
 });

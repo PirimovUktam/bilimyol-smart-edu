@@ -420,6 +420,10 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
   }
 
   String _modeLabel(FlashcardStudyMode mode, AppStrings s) {
+    final isTurkish = widget.courseId == 'course_turkish_01';
+    final isFormulaDeck =
+        widget.courseId == 'course_physics_01' ||
+        widget.courseId == 'course_math_01';
     switch (mode) {
       case FlashcardStudyMode.srsDue:
         return s.pick(
@@ -428,15 +432,43 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
           en: 'Next review (SRS)',
         );
       case FlashcardStudyMode.enToNative:
+        if (isTurkish) {
+          return s.pick(uz: 'Tr → Uz', ru: 'Tr → Ru', en: 'Tr → En');
+        }
+        if (isFormulaDeck) {
+          return s.pick(
+            uz: 'Formula → Izoh',
+            ru: 'Формула → Пояснение',
+            en: 'Formula → Meaning',
+          );
+        }
         return s.isRu ? 'En → Ru' : 'En → Uz';
       case FlashcardStudyMode.nativeToEn:
+        if (isTurkish) {
+          return s.pick(uz: 'Uz → Tr', ru: 'Ru → Tr', en: 'En → Tr');
+        }
+        if (isFormulaDeck) {
+          return s.pick(
+            uz: 'Izoh → Formula',
+            ru: 'Пояснение → Формула',
+            en: 'Meaning → Formula',
+          );
+        }
         return s.isRu ? 'Ru → En' : 'Uz → En';
       case FlashcardStudyMode.audioToWord:
-        return 'Audio → Word';
+        return s.pick(
+          uz: 'Audio → Söz',
+          ru: 'Аудио → Слово',
+          en: 'Audio → Word',
+        );
       case FlashcardStudyMode.imageToWord:
-        return 'Image → Word';
+        return s.pick(
+          uz: 'Rasm → Söz',
+          ru: 'Картинка → Слово',
+          en: 'Image → Word',
+        );
       case FlashcardStudyMode.randomPractice:
-        return 'Random';
+        return s.pick(uz: 'Tasodifiy', ru: 'Случайно', en: 'Random');
     }
   }
 

@@ -408,7 +408,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     });
 
     const iconBoxTone = done
-      ? 'bg-mint/15 text-[#6EE7B7]'
+      ? 'bg-emerald-500/12 text-emerald-800 dark:text-emerald-300'
       : locked
       ? 'bg-sand text-slatefine'
       : node.isReinforcement
@@ -493,10 +493,10 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
                 <Badge variant="teal" size="sm">{t('path.placementRecommendedBadge')}</Badge>
               )}
               {node.taskKind === 'speaking_prompt' && (
-                <Badge variant="teal" size="sm">Speaking</Badge>
+                <Badge variant="teal" size="sm">{t('path.speaking')}</Badge>
               )}
               {node.taskKind === 'writing_prompt' && (
-                <Badge variant="teal" size="sm">Writing</Badge>
+                <Badge variant="teal" size="sm">{t('path.writing')}</Badge>
               )}
             </div>
             {node.isOptional && <Badge variant="slate" size="sm">{t('path.optionalChallenge')}</Badge>}

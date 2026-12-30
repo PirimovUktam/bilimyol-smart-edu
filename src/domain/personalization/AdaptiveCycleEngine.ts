@@ -691,9 +691,15 @@ export class AdaptiveCycleEngine {
       ? roadmap.nodes.filter((n) => n.isReinforcement && completedReinforcements.has(n.id)).length
       : completedReinforcements.size;
 
-    const baselineScore = hasScores
-      ? Math.max(15, Math.min(currentScore, reinforcementBonusCount > 0 ? currentScore - reinforcementBonusCount * 12 : baseEstimate))
-      : baseEstimate;
+    const baselineScore = hasScores && currentScore > 0
+      ? Math.max(
+          Math.min(15, currentScore),
+          Math.min(
+            currentScore,
+            reinforcementBonusCount > 0 ? currentScore - reinforcementBonusCount * 12 : baseEstimate,
+          ),
+        )
+      : 0;
 
     const growthDelta = hasScores ? Math.max(0, currentScore - baselineScore) : 0;
 
@@ -711,7 +717,7 @@ export class AdaptiveCycleEngine {
         return {
           skillId: skill.id,
           skillName,
-          baseline: baseEstimate,
+          baseline: 0,
           current: 0,
           delta: 0,
           status: 'unassessed',

@@ -1,6 +1,7 @@
 import '../entities/learning_path_node.dart';
 import '../entities/skill_score.dart';
 import '../../core/constants/adaptive_thresholds.dart';
+import '../../core/l10n/course_localization.dart';
 
 class RouteEngine {
   static String? _normalizedEnglishPlacementTier(String? rawTier) {
@@ -188,6 +189,10 @@ class RouteEngine {
         final isReinforcementCompleted =
             completedReinforcementIds.contains(reinforcementId);
 
+        final explicitEn = baseNode.titleEn?.trim();
+        final baseTitleEn = (explicitEn != null && explicitEn.isNotEmpty)
+            ? explicitEn
+            : localizedSkillName(baseNode.skillId, baseNode.title, 'en');
         final reinforcementNode = LearningPathNode(
           id: reinforcementId,
           courseId: courseId,
@@ -202,11 +207,14 @@ class RouteEngine {
           titleRu: baseNode.titleRu != null
               ? 'Закрепление: ${baseNode.titleRu}'
               : null,
+          titleEn: 'Reinforcement: $baseTitleEn',
           description:
               'Yölçi AI tavsiyasi: ${baseNode.title} böyiça tuşunçalarni mustahkamlaş maşqi',
           descriptionRu: baseNode.titleRu != null
               ? 'Рекомендация Yölçi AI: закрепление темы «${baseNode.titleRu}»'
               : null,
+          descriptionEn:
+              'Yölçi AI recommendation: reinforcement practice for “$baseTitleEn”',
           prerequisites: baseNode.prerequisites,
           requiredScore: AdaptiveThresholds.targetedPracticeMin,
           status: isReinforcementCompleted

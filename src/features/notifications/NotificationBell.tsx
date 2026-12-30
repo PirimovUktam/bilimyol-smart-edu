@@ -5,10 +5,9 @@ import { useAuth } from '@/core/context/useAuth';
 import type { MessageKey } from '@/core/locales/messages';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { isBackendAvailable } from '@/features/admin-platform/adminPlatformService';
-import { formatRelative } from '@/features/admin-platform/format';
 import { Pill } from '@/features/admin-platform/components/ui';
 import { NOTIFICATION_KIND_TONES } from '@/features/admin-platform/pages/notifications/notificationsModel';
-import { badgeLabel } from './notificationFeed';
+import { badgeLabel, formatNotificationRelative } from './notificationFeed';
 import { attachPoller, detachPoller, requestRefresh, sharedFeed, syncTimer } from './notificationPoller';
 
 const NOTIFICATION_KIND_KEY: Record<string, MessageKey> = {
@@ -27,7 +26,7 @@ export interface NotificationBellProps {
 }
 
 export function NotificationBell({ placement = 'header', onOpenSupportTicket }: NotificationBellProps) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const { profile } = useAuth();
   const userId = profile?.id ?? null;
   const backendReady = isBackendAvailable();
@@ -109,7 +108,7 @@ export function NotificationBell({ placement = 'header', onOpenSupportTicket }: 
           <button
             type="button"
             onClick={() => { void sharedFeed.markRead(); }}
-            className="inline-flex min-h-8 cursor-pointer items-center gap-1 rounded-lg px-2 text-[12px] font-bold text-brand hover:bg-brand/10"
+            className="inline-flex min-h-11 cursor-pointer items-center gap-1 rounded-lg px-2.5 text-[12px] font-bold text-brand hover:bg-brand/10"
           >
             <CheckCheck aria-hidden="true" className="size-3.5" />
             {t('shell.notificationsMarkAllRead')}
@@ -154,7 +153,7 @@ export function NotificationBell({ placement = 'header', onOpenSupportTicket }: 
                   </Pill>
                   <span className="inline-flex items-center gap-1.5 text-[12px] text-faint">
                     {unread && <span aria-label={t('shell.notificationsUnreadDot')} className="size-2 rounded-full bg-brand" />}
-                    {formatRelative(item.created_at)}
+                    {formatNotificationRelative(item.created_at, language)}
                   </span>
                 </div>
                 <p className={`mt-1.5 text-sm ${unread ? 'font-extrabold text-ink' : 'font-semibold text-ink/90'}`}>
@@ -186,7 +185,7 @@ export function NotificationBell({ placement = 'header', onOpenSupportTicket }: 
         aria-haspopup="dialog"
         aria-controls={open ? panelId : undefined}
         onClick={() => setOpen((v) => !v)}
-        className="relative grid size-10 cursor-pointer place-items-center rounded-xl border border-hairline bg-paper text-slatefine transition-colors hover:border-brand/50 hover:text-ink"
+        className="relative grid size-11 cursor-pointer place-items-center rounded-xl border border-hairline bg-paper text-slatefine transition-colors hover:border-brand/50 hover:text-ink"
       >
         <Bell aria-hidden="true" className="size-4.5" />
         {badge && (

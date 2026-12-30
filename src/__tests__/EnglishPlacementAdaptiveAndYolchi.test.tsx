@@ -474,9 +474,9 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
     );
     expect(roadmapHtml).toContain('CEFR darajalari · A1–C2');
     expect(roadmapHtml).not.toContain('DEFERRED');
-    expect(roadmapHtml).toContain('text-[#FCD34D]');
-    expect(roadmapHtml).not.toContain('text-[#92400E]');
-    expect(roadmapHtml).not.toContain('text-[#047857]');
+    expect(roadmapHtml).toContain('text-amber-800');
+    expect(roadmapHtml).toContain('dark:text-amber-200');
+    expect(roadmapHtml).not.toContain('text-[#FCD34D]');
     expect(roadmapHtml).not.toContain('text-[#9F1239]');
     expect(roadmapHtml).not.toContain('text-[#0369A1]');
     expect(roadmapHtml).not.toContain('text-[#5b21b6]');
@@ -1025,14 +1025,19 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
         <Badge variant="purple">Purple</Badge>
       </div>,
     );
-    expect(badgeHtml).toContain('text-[#FCD34D]');
-    expect(badgeHtml).toContain('text-[#6EE7B7]');
-    expect(badgeHtml).toContain('text-[#FDA4AF]');
-    expect(badgeHtml).toContain('text-[#67E8F9]');
-    expect(badgeHtml).toContain('text-[#C4B5FD]');
-    expect(badgeHtml).not.toContain('text-[#92400E]');
-    expect(badgeHtml).not.toContain('text-[#047857]');
-    expect(badgeHtml).not.toContain('text-[#9F1239]');
+    expect(badgeHtml).toContain('text-amber-800');
+    expect(badgeHtml).toContain('dark:text-amber-200');
+    expect(badgeHtml).toContain('text-emerald-800');
+    expect(badgeHtml).toContain('dark:text-emerald-300');
+    expect(badgeHtml).toContain('text-rose-700');
+    expect(badgeHtml).toContain('dark:text-rose-300');
+    expect(badgeHtml).toContain('text-cyan-800');
+    expect(badgeHtml).toContain('dark:text-cyan-300');
+    expect(badgeHtml).toContain('text-violet-800');
+    expect(badgeHtml).toContain('dark:text-violet-300');
+    expect(badgeHtml).not.toContain('text-[#FCD34D]');
+    expect(badgeHtml).not.toContain('text-[#6EE7B7]');
+    expect(badgeHtml).not.toContain('text-[#FDA4AF]');
 
     const starter = ENGLISH_ALL_LESSONS['lesson_eng_starter'];
     const engCourse = SEED_COURSES.find((c) => c.id === 'course_eng_01')!;
@@ -1059,8 +1064,9 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
         <InteractiveLessonView lessonId="lesson_eng_starter" onFinish={() => {}} onBackToRoadmap={() => {}} />
       </AuthProvider>,
     );
-    expect(lessonLightHtml).toContain('text-[#FCD34D]');
-    expect(lessonLightHtml).not.toContain('text-[#92400E]');
+    expect(lessonLightHtml).toContain('text-amber-800');
+    expect(lessonLightHtml).toContain('dark:text-amber-200');
+    expect(lessonLightHtml).not.toContain('text-[#FCD34D]');
     expect(lessonLightHtml).toContain('Qöşimça maşq');
     expect(lessonLightHtml).not.toContain('Mustahkamlaş maşqi');
 

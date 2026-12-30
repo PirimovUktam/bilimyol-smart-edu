@@ -106,6 +106,7 @@ export interface Lesson {
   id: string;
   courseId: string;
   skillId: string;
+  language?: string;
   skillDomain?: string;
   communicativeFocus?: string;
   cefrLevel?: CefrLevelId;

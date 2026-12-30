@@ -327,12 +327,15 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen>
                                 color: Colors.white,
                                 shape: BoxShape.circle,
                               ),
-                              child: Text(
-                                'G',
-                                style: AppTypography.ui(
-                                  fontSize: 14,
-                                  fontWeight: FontWeight.w800,
-                                  color: c.ctaPrimary,
+                              child: FittedBox(
+                                fit: BoxFit.scaleDown,
+                                child: Text(
+                                  'G',
+                                  style: AppTypography.ui(
+                                    fontSize: 14,
+                                    fontWeight: FontWeight.w800,
+                                    color: c.ctaPrimary,
+                                  ),
                                 ),
                               ),
                             ),

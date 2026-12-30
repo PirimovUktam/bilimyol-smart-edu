@@ -103,6 +103,15 @@ class SupabaseCourseRepository implements ICourseRepository {
     );
   }
 
+  static const String skillsSelectColumns =
+      'id, course_id, name, name_ru, code, description, description_ru, '
+      'order_index, icon_name';
+
+  static const String placementQuestionsSelectColumns =
+      'id, course_id, skill_id, text, text_ru, context_snippet, '
+      'options, options_ru, difficulty, cefr_level, formula_latex, '
+      'audio_sim_text, audio_sim_speaker, media';
+
   static Skill _skill(Map<String, dynamic> row) {
     final courseId = row['course_id'] as String;
     String courseText(String value) => updatedCourseText(value, courseId);
@@ -110,8 +119,10 @@ class SupabaseCourseRepository implements ICourseRepository {
       id: row['id'] as String,
       courseId: courseId,
       name: courseText(row['name'] as String? ?? ''),
+      nameRu: row['name_ru'] as String?,
       code: row['code'] as String? ?? '',
       description: courseText(row['description'] as String? ?? ''),
+      descriptionRu: row['description_ru'] as String?,
       order: (row['order_index'] as num?)?.toInt() ?? 0,
       iconName: row['icon_name'] as String? ?? 'target',
     );
@@ -172,9 +183,7 @@ class SupabaseCourseRepository implements ICourseRepository {
     await _requireAuthenticated(client);
     final rows = await client
         .from('skills')
-        .select(
-          'id, course_id, name, code, description, order_index, icon_name',
-        )
+        .select(skillsSelectColumns)
         .eq('course_id', courseId)
         .order('order_index');
     return (rows as List)
@@ -193,10 +202,7 @@ class SupabaseCourseRepository implements ICourseRepository {
     await _requireAuthenticated(client);
     final rows = await client
         .from('learner_questions')
-        .select(
-          'id, course_id, skill_id, text, context_snippet, options, '
-          'difficulty, cefr_level, formula_latex, audio_sim_text, audio_sim_speaker',
-        )
+        .select(placementQuestionsSelectColumns)
         .eq('course_id', courseId)
         .eq('is_placement', true)
         .order('created_at');

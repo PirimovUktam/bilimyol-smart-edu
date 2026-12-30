@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_math_fork/flutter_math.dart';
 
+import '../theme/app_semantic_colors.dart';
+import '../theme/app_typography.dart';
+
 enum MathSegmentKind { text, inlineMath, blockMath }
 
 class MathTextSegment {
@@ -188,9 +191,70 @@ List<MathTextSegment> parseMathTextSegments(
   return segments;
 }
 
+final RegExp _inlineMarkdownRegex = RegExp(
+  r'\*\*([^\s*](?:[^\n]*?[^\s*])?)\*\*|`([^`\n]+)`',
+);
+
+bool _containsInlineMarkdown(String input) =>
+    (input.contains('**') || input.contains('`')) &&
+    _inlineMarkdownRegex.hasMatch(input);
+
+List<InlineSpan> _buildMarkdownSpans(
+  String text,
+  TextStyle baseStyle,
+  AppSemanticColors c,
+) {
+  if (!_containsInlineMarkdown(text)) {
+    return [TextSpan(text: text, style: baseStyle)];
+  }
+  final spans = <InlineSpan>[];
+  final codeBg = baseStyle.color == Colors.white
+      ? Colors.white.withValues(alpha: 0.18)
+      : c.subtle;
+  final codeFontSize = ((baseStyle.fontSize ?? 14) - 0.5).clamp(11.0, 24.0);
+  var cursor = 0;
+
+  for (final match in _inlineMarkdownRegex.allMatches(text)) {
+    if (match.start > cursor) {
+      spans.add(
+        TextSpan(text: text.substring(cursor, match.start), style: baseStyle),
+      );
+    }
+    final boldText = match.group(1);
+    final codeText = match.group(2);
+    if (boldText != null) {
+      spans.add(
+        TextSpan(
+          text: boldText,
+          style: baseStyle.copyWith(fontWeight: FontWeight.w800),
+        ),
+      );
+    } else if (codeText != null) {
+      spans.add(
+        TextSpan(
+          text: codeText,
+          style: AppTypography.mono(
+            fontSize: codeFontSize,
+            fontWeight: FontWeight.w600,
+            color: baseStyle.color,
+            height: baseStyle.height,
+          ).copyWith(backgroundColor: codeBg),
+        ),
+      );
+    }
+    cursor = match.end;
+  }
+
+  if (cursor < text.length) {
+    spans.add(TextSpan(text: text.substring(cursor), style: baseStyle));
+  }
+  return spans;
+}
+
 /// Renders text containing inline `$...$`, display `$$...$$`, or standalone
-/// `\frac`/`\sqrt` LaTeX expressions using `flutter_math_fork`, falling back
-/// cleanly to plain [Text] on any parse error or plain prose input.
+/// `\frac`/`\sqrt` LaTeX expressions using `flutter_math_fork`, as well as
+/// `**bold**` and `` `code` `` markdown inside plain text segments, falling
+/// back cleanly to plain [Text] on any parse error or plain prose input.
 class MathText extends StatelessWidget {
   const MathText(
     this.text, {
@@ -213,7 +277,14 @@ class MathText extends StatelessWidget {
   Widget build(BuildContext context) {
     final segments = parseMathTextSegments(text, displayOnly: displayOnly);
     final hasMath = segments.any((s) => s.kind != MathSegmentKind.text);
-    if (!hasMath) {
+    final hasMarkdown =
+        !displayOnly &&
+        segments.any(
+          (s) =>
+              s.kind == MathSegmentKind.text &&
+              _containsInlineMarkdown(s.value),
+        );
+    if (!hasMath && !hasMarkdown) {
       return Text(
         text,
         style: style,
@@ -223,6 +294,7 @@ class MathText extends StatelessWidget {
       );
     }
 
+    final c = AppSemanticColors.of(context);
     final resolvedStyle = DefaultTextStyle.of(context).style.merge(style);
 
     if (segments.length == 1 && segments.first.kind == MathSegmentKind.blockMath) {
@@ -262,7 +334,7 @@ class MathText extends StatelessWidget {
     for (final seg in segments) {
       switch (seg.kind) {
         case MathSegmentKind.text:
-          inlineSpans.add(TextSpan(text: seg.value, style: resolvedStyle));
+          inlineSpans.addAll(_buildMarkdownSpans(seg.value, resolvedStyle, c));
         case MathSegmentKind.inlineMath:
           inlineSpans.add(
             WidgetSpan(
