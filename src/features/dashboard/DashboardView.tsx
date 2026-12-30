@@ -281,13 +281,16 @@ export function DashboardView({
   // Real course cards with real completion metrics
   const enrichedCourses = useMemo(() => {
     return courses.map((item) => {
-      const total = item.lessons.length;
-      const done = item.lessons.filter((id) =>
-        profile?.completedLessonIds.includes(id),
-      ).length;
+      const isCurrent = item.id === course?.id;
+      const useActiveMathMastery = isCurrent && mathPilot && mathTopics.length > 0;
+      const total = useActiveMathMastery ? requiredCount : item.lessons.length;
+      const done = useActiveMathMastery
+        ? completed
+        : item.lessons.filter((id) =>
+            profile?.completedLessonIds.includes(id),
+          ).length;
       const pct = total > 0 ? Math.round((100 * done) / total) : 0;
       const isItemStarted = hasStartedCourse(item, profile);
-      const isCurrent = item.id === course?.id;
       return {
         course: item,
         total,
@@ -297,7 +300,7 @@ export function DashboardView({
         isCurrent,
       };
     });
-  }, [courses, profile, course?.id]);
+  }, [courses, profile, course?.id, mathPilot, mathTopics.length, requiredCount, completed]);
 
   const displayedCourses = useMemo(() => {
     if (courseTab === 'active') {

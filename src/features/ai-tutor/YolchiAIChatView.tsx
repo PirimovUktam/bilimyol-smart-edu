@@ -1,5 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
-import { getLocalizedCourseTitle } from '@/core/locales/courseLocalization';
+import { getLocalizedCourseTitle, getLocalizedNodeTitle } from '@/core/locales/courseLocalization';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type FormEvent } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import { ArrowDown, ArrowRight, BookOpen, HelpCircle, Lightbulb, Plus, RefreshCw, Send, MessagesSquare, BookMarked } from 'lucide-react';
@@ -40,7 +40,7 @@ export function YolchiAIChatView({
   onStartLesson: () => void;
   onSignIn?: () => void;
 }) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
   const { profile, isDemoMode } = useAuth();
   const course = useCourseStore((state) => state.activeCourse);
   const path = useRoadmapStore((state) => state.roadmap);
@@ -58,7 +58,7 @@ export function YolchiAIChatView({
   const activeStepQuestion = activeLesson?.steps[lessonStepIndex]?.interactiveQuestion;
   const node = path?.courseId === courseId ? path?.nodes.find((item) => item.id === path.activeNodeId) : null;
   const skillId = activeLesson?.skillId ?? node?.skillId;
-  const topic = activeLesson?.title ?? node?.title;
+  const topic = activeLesson?.title ?? (node ? getLocalizedNodeTitle(node, language) : undefined);
   const score = courseId && skillId ? learner?.scoresByCourse[courseId]?.[skillId]?.score : undefined;
   const recentMistakes = courseId
     ? Object.values(learner?.scoresByCourse[courseId] ?? {})

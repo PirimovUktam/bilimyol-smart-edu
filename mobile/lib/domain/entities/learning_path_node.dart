@@ -72,8 +72,10 @@ class LearningPathNode {
   final String? taskKind;
   final String title;
   final String? titleRu;
+  final String? titleEn;
   final String description;
   final String? descriptionRu;
+  final String? descriptionEn;
   final List<String> prerequisites;
   final int requiredScore;
   final NodeStatus status;
@@ -105,8 +107,10 @@ class LearningPathNode {
     this.taskKind,
     required this.title,
     this.titleRu,
+    this.titleEn,
     this.description = '',
     this.descriptionRu,
+    this.descriptionEn,
     required this.prerequisites,
     required this.requiredScore,
     required this.status,
@@ -125,6 +129,9 @@ class LearningPathNode {
     if (uiLocale == 'ru') {
       final ru = titleRu?.trim();
       if (ru != null && ru.isNotEmpty) return ru;
+    } else if (uiLocale == 'en') {
+      final en = titleEn?.trim();
+      if (en != null && en.isNotEmpty) return en;
     }
     return title;
   }
@@ -133,6 +140,9 @@ class LearningPathNode {
     if (uiLocale == 'ru') {
       final ru = descriptionRu?.trim();
       if (ru != null && ru.isNotEmpty) return ru;
+    } else if (uiLocale == 'en') {
+      final en = descriptionEn?.trim();
+      if (en != null && en.isNotEmpty) return en;
     }
     return description;
   }
@@ -181,8 +191,10 @@ class LearningPathNode {
     String? taskKind,
     String? title,
     String? titleRu,
+    String? titleEn,
     String? description,
     String? descriptionRu,
+    String? descriptionEn,
     List<String>? prerequisites,
     int? requiredScore,
     NodeStatus? status,
@@ -214,8 +226,10 @@ class LearningPathNode {
       taskKind: taskKind ?? this.taskKind,
       title: title ?? this.title,
       titleRu: titleRu ?? this.titleRu,
+      titleEn: titleEn ?? this.titleEn,
       description: description ?? this.description,
       descriptionRu: descriptionRu ?? this.descriptionRu,
+      descriptionEn: descriptionEn ?? this.descriptionEn,
       prerequisites: prerequisites ?? this.prerequisites,
       requiredScore: requiredScore ?? this.requiredScore,
       status: status ?? this.status,

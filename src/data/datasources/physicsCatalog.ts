@@ -98,7 +98,7 @@ export function estimatePhysicsCertificateGrade(scorePct: number): PhysicsCertif
     return {
       band: 'A+',
       approxScaledScore: approx,
-      labelUz: `A+ daraja (~${approx} ball · Maksimal imtiyoz, 70+ shkala)`,
+      labelUz: `A+ daraja (~${approx} ball · Maksimal imtiyoz, 70+ şkala)`,
       labelRu: `Уровень A+ (~${approx} баллов · Максимальная льгота, шкала 70+)`,
       labelEn: `Grade A+ (~${approx} pts · Top tier, 70+ scale)`,
     };
@@ -108,7 +108,7 @@ export function estimatePhysicsCertificateGrade(scorePct: number): PhysicsCertif
     return {
       band: 'A',
       approxScaledScore: approx,
-      labelUz: `A daraja (~${approx} ball · Maksimal imtiyoz, 65–69,9 shkala)`,
+      labelUz: `A daraja (~${approx} ball · Maksimal imtiyoz, 65–69,9 şkala)`,
       labelRu: `Уровень A (~${approx} баллов · Максимальная льгота, 65–69,9)`,
       labelEn: `Grade A (~${approx} pts · Top tier, 65–69.9 scale)`,
     };
@@ -118,7 +118,7 @@ export function estimatePhysicsCertificateGrade(scorePct: number): PhysicsCertif
     return {
       band: 'B+',
       approxScaledScore: approx,
-      labelUz: `B+ daraja (~${approx} ball · Proporsional ball, 60–64,9 shkala)`,
+      labelUz: `B+ daraja (~${approx} ball · Proporsional ball, 60–64,9 şkala)`,
       labelRu: `Уровень B+ (~${approx} баллов · Пропорциональный балл, 60–64,9)`,
       labelEn: `Grade B+ (~${approx} pts · Proportional tier, 60–64.9 scale)`,
     };
@@ -128,7 +128,7 @@ export function estimatePhysicsCertificateGrade(scorePct: number): PhysicsCertif
     return {
       band: 'B',
       approxScaledScore: approx,
-      labelUz: `B daraja (~${approx} ball · Proporsional ball, 55–59,9 shkala)`,
+      labelUz: `B daraja (~${approx} ball · Proporsional ball, 55–59,9 şkala)`,
       labelRu: `Уровень B (~${approx} баллов · Пропорциональный балл, 55–59,9)`,
       labelEn: `Grade B (~${approx} pts · Proportional tier, 55–59.9 scale)`,
     };
@@ -138,7 +138,7 @@ export function estimatePhysicsCertificateGrade(scorePct: number): PhysicsCertif
     return {
       band: 'C+',
       approxScaledScore: approx,
-      labelUz: `C+ daraja (~${approx} ball · Proporsional ball, 50–54,9 shkala)`,
+      labelUz: `C+ daraja (~${approx} ball · Proporsional ball, 50–54,9 şkala)`,
       labelRu: `Уровень C+ (~${approx} баллов · Пропорциональный балл, 50–54,9)`,
       labelEn: `Grade C+ (~${approx} pts · Proportional tier, 50–54.9 scale)`,
     };
@@ -148,7 +148,7 @@ export function estimatePhysicsCertificateGrade(scorePct: number): PhysicsCertif
     return {
       band: 'C',
       approxScaledScore: approx,
-      labelUz: `C daraja (~${approx} ball · Sertifikat chegarasi, 46–49,9 shkala)`,
+      labelUz: `C daraja (~${approx} ball · Sertifikat chegarasi, 46–49,9 şkala)`,
       labelRu: `Уровень C (~${approx} баллов · Базовый сертификат, 46–49,9)`,
       labelEn: `Grade C (~${approx} pts · Certificate threshold, 46–49.9 scale)`,
     };
