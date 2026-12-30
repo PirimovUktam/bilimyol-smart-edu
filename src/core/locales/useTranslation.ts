@@ -1,8 +1,14 @@
 import { useCallback } from 'react';
 import { usePreferences, type Language } from '../preferences/preferences';
 import { message, type MessageKey } from './messages';
-import { formatCount } from './pluralize';
+import { formatCount, pluralNoun } from './pluralize';
 import { updatedUzbekSpelling } from './uzbekAlphabet';
+
+function ruCorrectAdjective(count: number): string {
+  const mod100 = Math.abs(count) % 100;
+  const mod10 = Math.abs(count) % 10;
+  return mod10 === 1 && mod100 !== 11 ? 'верный' : 'верных';
+}
 
 function resolveLocalizedMessage(
   language: Language,
@@ -18,6 +24,38 @@ function resolveLocalizedMessage(
         const prefix = language === 'ru' ? 'Курс' : 'Course';
         return `${prefix} · ${formatCount(language, 'lesson', values.count)}`;
       }
+      if (key === 'path.srsDueCount') return formatCount(language, 'card', values.count);
+      if (key === 'lesson.wordCount') return formatCount(language, 'word', values.count);
+      if (key === 'profile.devicesDaysAgo') {
+        return language === 'ru'
+          ? `${formatCount('ru', 'day', values.count)} назад`
+          : `${formatCount('en', 'day', values.count)} ago`;
+      }
+      if (key === 'shell.notificationsNew' && language === 'ru') {
+        return formatCount('ru', 'newItem', values.count);
+      }
+      if (key === 'studyPlan.updated' && typeof values.minutes !== 'undefined') {
+        return language === 'ru'
+          ? `В плане ${formatCount('ru', 'session', values.count)}. Первое займёт ${values.minutes} мин.`
+          : `Your plan has ${formatCount('en', 'session', values.count)}. First session: ${values.minutes} min.`;
+      }
+      if (key === 'studyPlan.laterSessions' && language === 'en') {
+        return `Next ${formatCount('en', 'session', values.count)}`;
+      }
+      if (key === 'assessment.correctCount') {
+        return language === 'ru'
+          ? `${pluralNoun('ru', 'answer', values.count)} верно.`
+          : `${pluralNoun('en', 'answer', values.count)} correct.`;
+      }
+    }
+    if (
+      key === 'progress.accuracySummary' &&
+      typeof values.total === 'number' &&
+      typeof values.correct === 'number'
+    ) {
+      return language === 'ru'
+        ? `${formatCount('ru', 'answer', values.total)}, из них ${values.correct} ${ruCorrectAdjective(values.correct)}`
+        : `${formatCount('en', 'answer', values.total)}, ${values.correct} correct`;
     }
     if (language === 'en') {
       if (key === 'dynamic.lessonCompletion' && typeof values.done === 'number' && typeof values.total === 'number') {

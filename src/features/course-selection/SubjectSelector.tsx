@@ -49,7 +49,7 @@ export function SubjectSelector({
   return (
     <div className={'space-y-4 ' + className} aria-busy={Boolean(isLoading)}>
       {error && (
-        <p role="alert" className="rounded-2xl border border-coral/25 bg-rose-50 p-3.5 text-sm font-semibold text-coral">
+        <p role="alert" className="rounded-2xl border border-coral/25 bg-rose-50 dark:bg-rose-950/35 p-3.5 text-sm font-semibold text-coral">
           {error}
         </p>
       )}

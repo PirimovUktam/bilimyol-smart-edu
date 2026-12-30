@@ -311,7 +311,7 @@ export const PhysicsVirtualLab: React.FC<{
                   {isPlaying ? <Pause aria-hidden="true" className="size-4" /> : <Play aria-hidden="true" className="size-4" />}
                   {isPlaying
                     ? pickLabCopy(language, 'Töxtatiş', 'Пауза', 'Pause')
-                    : pickLabCopy(language, 'Ishga tushirish', 'Запустить', 'Run')}
+                    : pickLabCopy(language, 'Işga tuşiriş', 'Запустить', 'Run')}
                 </button>
               )}
               <button
@@ -385,7 +385,7 @@ export const PhysicsVirtualLab: React.FC<{
                 step={slider.step}
                 value={val}
                 onChange={(e) => handleSliderChange(slider.id, Number(e.target.value))}
-                className="h-2.5 w-full cursor-pointer accent-indigo-600"
+                className="min-h-11 w-full cursor-pointer accent-indigo-600"
               />
             </label>
           );
@@ -427,10 +427,10 @@ export const PhysicsVirtualLab: React.FC<{
             <button
               type="button"
               onClick={() => setTrials([])}
-              className="inline-flex min-h-9 cursor-pointer items-center gap-1 rounded-lg px-2.5 text-xs font-semibold text-slatefine hover:bg-sand"
+              className="inline-flex min-h-11 cursor-pointer items-center gap-1 rounded-lg px-2.5 text-xs font-semibold text-slatefine hover:bg-sand"
             >
               <Trash2 aria-hidden="true" className="size-3.5" />
-              {pickLabCopy(language, 'Jadvalni tozalash', 'Очистить таблицу', 'Clear table')}
+              {pickLabCopy(language, 'Jadvalni tozalaş', 'Очистить таблицу', 'Clear table')}
             </button>
           </div>
           <div className="overflow-x-auto rounded-xl border border-hairline">

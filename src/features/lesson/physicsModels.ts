@@ -209,7 +209,7 @@ const SLIDER_CATALOG: Record<PhysicsSimKind, PhysicsSliderSpec[]> = {
   vector_addition: [
     { id: 'a', symbol: 'A', label: 'A vektor moduli', unit: 'N', min: 2, max: 20, step: 1, defaultValue: 6 },
     { id: 'b', symbol: 'B', label: 'B vektor moduli', unit: 'N', min: 2, max: 20, step: 1, defaultValue: 8 },
-    { id: 'theta', symbol: 'θ', label: 'Orasidagi burchak', unit: '°', min: 0, max: 180, step: 5, defaultValue: 90 },
+    { id: 'theta', symbol: 'θ', label: 'Orasidagi burçak', unit: '°', min: 0, max: 180, step: 5, defaultValue: 90 },
   ],
   motion_graphs: [
     { id: 'x0', symbol: 'x_0', label: 'Boşlanğiç koordinata', unit: 'm', min: 0, max: 20, step: 1, defaultValue: 4 },
@@ -223,26 +223,26 @@ const SLIDER_CATALOG: Record<PhysicsSimKind, PhysicsSliderSpec[]> = {
   ],
   projectile_freefall: [
     { id: 'v0', symbol: 'v_0', label: 'Boşlanğiç tezlik', unit: 'm/s', min: 5, max: 30, step: 1, defaultValue: 20 },
-    { id: 'alpha', symbol: 'α', label: 'Otish burchagi', unit: '°', min: 15, max: 90, step: 5, defaultValue: 45 },
-    { id: 'g', symbol: 'g', label: 'Erkin tushish tezlanishi', unit: 'm/s²', min: 1.6, max: 20, step: 0.2, defaultValue: 10 },
+    { id: 'alpha', symbol: 'α', label: 'Otiş burçagi', unit: '°', min: 15, max: 90, step: 5, defaultValue: 45 },
+    { id: 'g', symbol: 'g', label: 'Erkin tuşiş tezlanişi', unit: 'm/s²', min: 1.6, max: 20, step: 0.2, defaultValue: 10 },
   ],
   newton_dynamics: [
     { id: 'F', symbol: 'F', label: 'Tortiş kuçi', unit: 'N', min: 0, max: 60, step: 1, defaultValue: 30 },
     { id: 'm', symbol: 'm', label: 'Jism massasi', unit: 'kg', min: 1, max: 15, step: 0.5, defaultValue: 5 },
-    { id: 'mu', symbol: 'μ', label: 'Ishqalanish koeffitsiyenti', unit: '', min: 0, max: 0.6, step: 0.05, defaultValue: 0.2 },
+    { id: 'mu', symbol: 'μ', label: 'Işqalaniş koeffitsiyenti', unit: '', min: 0, max: 0.6, step: 0.05, defaultValue: 0.2 },
   ],
   energy_skate_ramp: [
     { id: 'm', symbol: 'm', label: 'Massa', unit: 'kg', min: 1, max: 10, step: 0.5, defaultValue: 2 },
     { id: 'h0', symbol: 'h_0', label: 'Boşlanğiç balandlik', unit: 'm', min: 1, max: 12, step: 0.5, defaultValue: 5 },
-    { id: 'damping', symbol: 'γ', label: 'Ishqalanish ulushi', unit: '', min: 0, max: 0.3, step: 0.02, defaultValue: 0 },
+    { id: 'damping', symbol: 'γ', label: 'Işqalaniş uluşi', unit: '', min: 0, max: 0.3, step: 0.02, defaultValue: 0 },
   ],
   momentum_collisions: [
-    { id: 'm1', symbol: 'm_1', label: '1-aravacha massasi', unit: 'kg', min: 1, max: 10, step: 0.5, defaultValue: 4 },
-    { id: 'm2', symbol: 'm_2', label: '2-aravacha massasi', unit: 'kg', min: 1, max: 10, step: 0.5, defaultValue: 2 },
+    { id: 'm1', symbol: 'm_1', label: '1-aravaça massasi', unit: 'kg', min: 1, max: 10, step: 0.5, defaultValue: 4 },
+    { id: 'm2', symbol: 'm_2', label: '2-aravaça massasi', unit: 'kg', min: 1, max: 10, step: 0.5, defaultValue: 2 },
     { id: 'e', symbol: 'e', label: 'Elastiklik (0=noelastik, 1=elastik)', unit: '', min: 0, max: 1, step: 0.1, defaultValue: 1 },
   ],
   rotational_statics: [
-    { id: 'm1', symbol: 'm_1', label: 'Chap yuk massasi', unit: 'kg', min: 1, max: 12, step: 0.5, defaultValue: 6 },
+    { id: 'm1', symbol: 'm_1', label: 'Çap yuk massasi', unit: 'kg', min: 1, max: 12, step: 0.5, defaultValue: 6 },
     { id: 'd1', symbol: 'd_1', label: 'Çap kuç yelkasi', unit: 'm', min: 0.2, max: 2.0, step: 0.1, defaultValue: 0.8 },
     { id: 'd2', symbol: 'd_2', label: 'Öng kuç yelkasi (m₂=4 kg)', unit: 'm', min: 0.2, max: 2.4, step: 0.1, defaultValue: 1.2 },
   ],
@@ -252,14 +252,14 @@ const SLIDER_CATALOG: Record<PhysicsSimKind, PhysicsSliderSpec[]> = {
     { id: 'planetMassRatio', symbol: 'M/M⊕', label: 'Sayyora massasi nisbati', unit: 'M⊕', min: 0.5, max: 3.0, step: 0.25, defaultValue: 1.0 },
   ],
   buoyancy_archimedes: [
-    { id: 'rhoObj', symbol: 'ρ_j', label: 'Jism zichligi', unit: 'kg/m³', min: 200, max: 3000, step: 100, defaultValue: 700 },
-    { id: 'rhoFluid', symbol: 'ρ_s', label: 'Suyuqlik zichligi', unit: 'kg/m³', min: 700, max: 2000, step: 100, defaultValue: 1000 },
+    { id: 'rhoObj', symbol: 'ρ_j', label: 'Jism ziçligi', unit: 'kg/m³', min: 200, max: 3000, step: 100, defaultValue: 700 },
+    { id: 'rhoFluid', symbol: 'ρ_s', label: 'Suyuqlik ziçligi', unit: 'kg/m³', min: 700, max: 2000, step: 100, defaultValue: 1000 },
     { id: 'volumeL', symbol: 'V', label: 'Jism hajmi', unit: 'L', min: 1, max: 10, step: 0.5, defaultValue: 4 },
   ],
   kinetic_gas_particles: [
     { id: 'moles', symbol: 'ν', label: 'Modda miqdori', unit: 'mol', min: 0.5, max: 5, step: 0.5, defaultValue: 2 },
     { id: 'tempK', symbol: 'T', label: 'Absolyut temperatura', unit: 'K', min: 150, max: 600, step: 10, defaultValue: 300 },
-    { id: 'volumeL', symbol: 'V', label: 'Idish hajmi', unit: 'L', min: 5, max: 30, step: 1, defaultValue: 10 },
+    { id: 'volumeL', symbol: 'V', label: 'Idiş hajmi', unit: 'L', min: 5, max: 30, step: 1, defaultValue: 10 },
   ],
   ideal_gas_laws: [
     { id: 'volumeL', symbol: 'V', label: 'Gaz hajmi', unit: 'L', min: 2, max: 20, step: 0.5, defaultValue: 8 },
@@ -268,7 +268,7 @@ const SLIDER_CATALOG: Record<PhysicsSimKind, PhysicsSliderSpec[]> = {
   ],
   humidity_surface_tension: [
     { id: 'sigmaMn', symbol: 'σ', label: 'Sirt taranglik koeffitsiyenti', unit: 'mN/m', min: 20, max: 80, step: 2, defaultValue: 73 },
-    { id: 'radiusMm', symbol: 'r', label: 'Kapillyar naycha radiusi', unit: 'mm', min: 0.2, max: 2.0, step: 0.1, defaultValue: 0.5 },
+    { id: 'radiusMm', symbol: 'r', label: 'Kapillyar nayça radiusi', unit: 'mm', min: 0.2, max: 2.0, step: 0.1, defaultValue: 0.5 },
     { id: 'humidityPct', symbol: 'φ', label: 'Nisbiy namlik (20°C)', unit: '%', min: 10, max: 100, step: 5, defaultValue: 60 },
   ],
   solids_elasticity_young: [
@@ -278,13 +278,13 @@ const SLIDER_CATALOG: Record<PhysicsSimKind, PhysicsSliderSpec[]> = {
   ],
   calorimetry_heating: [
     { id: 'massKg', symbol: 'm', label: 'Modda massasi', unit: 'kg', min: 0.5, max: 5, step: 0.5, defaultValue: 1 },
-    { id: 'powerKw', symbol: 'P', label: 'Isitkich quvvati', unit: 'kW', min: 0.5, max: 4, step: 0.5, defaultValue: 2 },
+    { id: 'powerKw', symbol: 'P', label: 'Isitkiç quvvati', unit: 'kW', min: 0.5, max: 4, step: 0.5, defaultValue: 2 },
     { id: 't0C', symbol: 't_0', label: 'Boşlanğiç harorat', unit: '°C', min: -20, max: 40, step: 5, defaultValue: -10 },
   ],
   thermodynamic_engine: [
-    { id: 'T1', symbol: 'T_1', label: 'Isitkich harorati', unit: 'K', min: 400, max: 1000, step: 20, defaultValue: 600 },
-    { id: 'T2', symbol: 'T_2', label: 'Sovitkich harorati', unit: 'K', min: 200, max: 390, step: 10, defaultValue: 300 },
-    { id: 'Q1', symbol: 'Q_1', label: 'Isitkichdan olingan issiqlik', unit: 'kJ', min: 10, max: 120, step: 5, defaultValue: 80 },
+    { id: 'T1', symbol: 'T_1', label: 'Isitkiç harorati', unit: 'K', min: 400, max: 1000, step: 20, defaultValue: 600 },
+    { id: 'T2', symbol: 'T_2', label: 'Sovitkiç harorati', unit: 'K', min: 200, max: 390, step: 10, defaultValue: 300 },
+    { id: 'Q1', symbol: 'Q_1', label: 'Isitkiçdan olingan issiqlik', unit: 'kJ', min: 10, max: 120, step: 5, defaultValue: 80 },
   ],
   coulomb_electric_field: [
     { id: 'q1', symbol: 'q_1', label: '1-zaryad miqdori', unit: 'μC', min: -10, max: 10, step: 1, defaultValue: 4 },
@@ -302,14 +302,14 @@ const SLIDER_CATALOG: Record<PhysicsSimKind, PhysicsSliderSpec[]> = {
     { id: 'r', symbol: 'r', label: 'Içki qarşilik', unit: 'Ω', min: 0.5, max: 5, step: 0.5, defaultValue: 2 },
   ],
   series_parallel_circuits: [
-    { id: 'R1', symbol: 'R_1', label: '1-rezistor qarshiligi', unit: 'Ω', min: 2, max: 20, step: 1, defaultValue: 6 },
-    { id: 'R2', symbol: 'R_2', label: '2-rezistor qarshiligi', unit: 'Ω', min: 2, max: 20, step: 1, defaultValue: 12 },
+    { id: 'R1', symbol: 'R_1', label: '1-rezistor qarşiligi', unit: 'Ω', min: 2, max: 20, step: 1, defaultValue: 6 },
+    { id: 'R2', symbol: 'R_2', label: '2-rezistor qarşiligi', unit: 'Ω', min: 2, max: 20, step: 1, defaultValue: 12 },
     { id: 'mode', symbol: 'M', label: 'Ulaş turi (0=ketma-ket, 1=parallel)', unit: '', min: 0, max: 1, step: 1, defaultValue: 0 },
   ],
   kirchhoff_networks: [
     { id: 'E1', symbol: 'ℰ_1', label: '1-manba EYuKi (R₁=4 Ω)', unit: 'V', min: 2, max: 24, step: 1, defaultValue: 12 },
     { id: 'E2', symbol: 'ℰ_2', label: '2-manba EYuKi (R₂=6 Ω)', unit: 'V', min: 0, max: 24, step: 1, defaultValue: 6 },
-    { id: 'R3', symbol: 'R_3', label: 'Markaziy shoxobcha qarshiligi', unit: 'Ω', min: 2, max: 20, step: 1, defaultValue: 4 },
+    { id: 'R3', symbol: 'R_3', label: 'Markaziy şoxobça qarşiligi', unit: 'Ω', min: 2, max: 20, step: 1, defaultValue: 4 },
   ],
   current_in_media_electrolysis: [
     { id: 'currentA', symbol: 'I', label: 'Elektroliz tok kuçi', unit: 'A', min: 0.5, max: 10, step: 0.5, defaultValue: 4 },
@@ -347,7 +347,7 @@ const SLIDER_CATALOG: Record<PhysicsSimKind, PhysicsSliderSpec[]> = {
     { id: 'umV', symbol: 'U_m', label: 'Maksimal kuçlaniş', unit: 'V', min: 5, max: 50, step: 5, defaultValue: 20 },
   ],
   snell_refraction: [
-    { id: 'alpha', symbol: 'α', label: 'Tushish burchagi', unit: '°', min: 0, max: 85, step: 1, defaultValue: 35 },
+    { id: 'alpha', symbol: 'α', label: 'Tuşiş burçagi', unit: '°', min: 0, max: 85, step: 1, defaultValue: 35 },
     { id: 'n1', symbol: 'n_1', label: '1-muhit sindiriş körsatkiçi', unit: '', min: 1.0, max: 2.0, step: 0.05, defaultValue: 1.0 },
     { id: 'n2', symbol: 'n_2', label: '2-muhit sindiriş körsatkiçi', unit: '', min: 1.0, max: 2.0, step: 0.05, defaultValue: 1.5 },
   ],
@@ -363,11 +363,11 @@ const SLIDER_CATALOG: Record<PhysicsSimKind, PhysicsSliderSpec[]> = {
   ],
   double_slit_interference: [
     { id: 'lambdaNm', symbol: 'λ', label: 'Yoruğlik tölqin uzunligi', unit: 'nm', min: 400, max: 700, step: 10, defaultValue: 550 },
-    { id: 'slitMm', symbol: 'd', label: 'Tirqishlar orasi', unit: 'mm', min: 0.1, max: 1.0, step: 0.05, defaultValue: 0.25 },
+    { id: 'slitMm', symbol: 'd', label: 'Tirqişlar orasi', unit: 'mm', min: 0.1, max: 1.0, step: 0.05, defaultValue: 0.25 },
     { id: 'screenM', symbol: 'L', label: 'Ekrangaça masofa', unit: 'm', min: 0.5, max: 3.0, step: 0.1, defaultValue: 1.5 },
   ],
   polarization_malus: [
-    { id: 'theta', symbol: 'θ', label: 'Analizator burilish burchagi', unit: '°', min: 0, max: 180, step: 5, defaultValue: 45 },
+    { id: 'theta', symbol: 'θ', label: 'Analizator buriliş burçagi', unit: '°', min: 0, max: 180, step: 5, defaultValue: 45 },
     { id: 'I0', symbol: 'I_0', label: 'Qutblangan nur intensivligi', unit: 'W/m²', min: 20, max: 200, step: 10, defaultValue: 100 },
   ],
   relativistic_kinematics: [
@@ -376,7 +376,7 @@ const SLIDER_CATALOG: Record<PhysicsSimKind, PhysicsSliderSpec[]> = {
     { id: 'l0', symbol: 'l_0', label: 'Xususiy uzunlik', unit: 'm', min: 10, max: 100, step: 5, defaultValue: 50 },
   ],
   relativistic_energy: [
-    { id: 'beta', symbol: 'β', label: 'Zarracha tezligi (v/c)', unit: 'c', min: 0, max: 0.98, step: 0.02, defaultValue: 0.8 },
+    { id: 'beta', symbol: 'β', label: 'Zarraça tezligi (v/c)', unit: 'c', min: 0, max: 0.98, step: 0.02, defaultValue: 0.8 },
     { id: 'E0', symbol: 'E_0', label: 'Tinçlikdagi energiya (mc²)', unit: 'MeV', min: 0.5, max: 50, step: 0.5, defaultValue: 10 },
   ],
   photoelectric_effect: [
@@ -387,11 +387,11 @@ const SLIDER_CATALOG: Record<PhysicsSimKind, PhysicsSliderSpec[]> = {
   bohr_atom_levels: [
     { id: 'nHigh', symbol: 'n_2', label: 'Yuqori energetik sath', unit: '', min: 2, max: 6, step: 1, defaultValue: 3 },
     { id: 'nLow', symbol: 'n_1', label: 'Quyi energetik sath', unit: '', min: 1, max: 5, step: 1, defaultValue: 2 },
-    { id: 'mode', symbol: 'M', label: 'Jarayon (0=nurlanish, 1=yutilish)', unit: '', min: 0, max: 1, step: 1, defaultValue: 0 },
+    { id: 'mode', symbol: 'M', label: 'Jarayon (0=nurlaniş, 1=yutiliş)', unit: '', min: 0, max: 1, step: 1, defaultValue: 0 },
   ],
   radioactive_decay: [
     { id: 'N0', symbol: 'N_0', label: 'Boşlanğiç radioaktiv yadrolar', unit: 'ta', min: 100, max: 1000, step: 50, defaultValue: 800 },
-    { id: 'halfLife', symbol: 'T_½', label: 'Yarim yemirilish davri', unit: 'soat', min: 1, max: 20, step: 1, defaultValue: 5 },
+    { id: 'halfLife', symbol: 'T_½', label: 'Yarim yemiriliş davri', unit: 'soat', min: 1, max: 20, step: 1, defaultValue: 5 },
     { id: 'timeH', symbol: 't', label: 'Kuzatuv vaqti', unit: 'soat', min: 0, max: 60, step: 1, defaultValue: 15 },
   ],
   nuclear_fission_fusion: [
@@ -519,7 +519,7 @@ export function evaluatePhysicsSimulation(
         ),
         statusBanner: {
           tone: 'indigo',
-          text: `Chegaralar: |A − B| = ${fmt(Math.abs(A - B))} N ≤ R ≤ A + B = ${fmt(A + B)} N`,
+          text: `Çegaralar: |A − B| = ${fmt(Math.abs(A - B))} N ≤ R ≤ A + B = ${fmt(A + B)} N`,
         },
         scene: { A, B, thetaDeg, Rx, Ry, R, phiDeg },
       };
@@ -619,13 +619,13 @@ export function evaluatePhysicsSimulation(
         timeSeconds: t,
         readouts: [
           readout('H_max', 'Maksimal balandlik', hMax, 'm', 2, true),
-          readout('L', 'Uchish uzoqligi', rangeL, 'm', 2, true),
-          readout('t_uch', 'Uchish vaqti', tFlight, 's', 2),
+          readout('L', 'Uçiş uzoqligi', rangeL, 'm', 2, true),
+          readout('t_uch', 'Uçiş vaqti', tFlight, 's', 2),
           readout('v_x', 'Gorizontal tezlik', v0x, 'm/s', 2),
           readout('v_y', 'Joriy vertikal tezlik', vyCur, 'm/s', 2),
         ],
         graph: buildGraph(
-          'Uchish trayektoriyasi y(x)',
+          'Uçiş trayektoriyasi y(x)',
           'x (m)',
           'y (m)',
           0,
@@ -664,7 +664,7 @@ export function evaluatePhysicsSimulation(
           readout('a', 'Tezlaniş', a, 'm/s²', 2, true),
           readout('F_nat', 'Natijaviy kuç', fNet, 'N', 2, true),
           readout('f', 'Işqalaniş kuçi', fActual, 'N', 2),
-          readout('N', 'Tayanch reaksiyasi', N, 'N', 1),
+          readout('N', 'Tayanç reaksiyasi', N, 'N', 1),
         ],
         graph: buildGraph(
           'Tezlanişning tortiş kuçiga boğliqligi a(F)',
@@ -751,8 +751,8 @@ export function evaluatePhysicsSimulation(
         readouts: [
           readout('p_0', 'Töqnaşuvdan oldingi impuls', p0, 'kg·m/s', 2, true),
           readout('p_1', 'Töqnaşuvdan keyingi impuls', p1, 'kg·m/s', 2, true),
-          readout('v_1\'', '1-aravacha keyingi tezligi', v1f, 'm/s', 2),
-          readout('v_2\'', '2-aravacha keyingi tezligi', v2f, 'm/s', 2),
+          readout('v_1\'', '1-aravaça keyingi tezligi', v1f, 'm/s', 2),
+          readout('v_2\'', '2-aravaça keyingi tezligi', v2f, 'm/s', 2),
           readout('ΔE_k', 'Yöqolgan kinetik energiya', dEk, 'J', 2),
         ],
         graph: buildGraph(
@@ -793,13 +793,13 @@ export function evaluatePhysicsSimulation(
         readouts: [
           readout('F_g', 'Oğirlik kuçi', fg, 'N', 2),
           readout('F_A', 'Arximed kuçi', fa, 'N', 2, true),
-          readout('η_bot', 'Botgan qism ulushi', subRatio * 100, '%', 1, true),
+          readout('η_bot', 'Botgan qism uluşi', subRatio * 100, '%', 1, true),
           readout('P_suv', 'Suyuqlikdagi vazn', apparentWeight, 'N', 2),
         ],
         graph: buildGraph(
-          'Botish ulushi η_bot(ρ_j) (%)',
+          'Botiş uluşi η_bot(ρ_j) (%)',
           'ρ_j (kg/m³)',
-          'Botish (%)',
+          'Botiş (%)',
           200,
           3000,
           sampleCurve(200, 3000, 28, (ro) => Math.min(100, (ro / rhoFluid) * 100)),
@@ -808,7 +808,7 @@ export function evaluatePhysicsSimulation(
         ),
         statusBanner: {
           tone: floats ? 'emerald' : 'amber',
-          text: rhoObj < rhoFluid ? `ρ_j < ρ_s: jism suyuqlik sirtida suzadi (${fmt(subRatio * 100, 1)}% qismi botgan).` : rhoObj === rhoFluid ? 'ρ_j = ρ_s: jism suyuqlik ichida muallaq muvozanatda turadi.' : `ρ_j > ρ_s: jism idiş tubiga çökadi, dinamometr ${fmt(apparentWeight, 1)} N körsatadi.`,
+          text: rhoObj < rhoFluid ? `ρ_j < ρ_s: jism suyuqlik sirtida suzadi (${fmt(subRatio * 100, 1)}% qismi botgan).` : rhoObj === rhoFluid ? 'ρ_j = ρ_s: jism suyuqlik içida muallaq muvozanatda turadi.' : `ρ_j > ρ_s: jism idiş tubiga çökadi, dinamometr ${fmt(apparentWeight, 1)} N körsatadi.`,
         },
         scene: { rhoObj, rhoFluid, subRatio, floats, fg, fa, apparentWeight },
       };
@@ -915,7 +915,7 @@ export function evaluatePhysicsSimulation(
           readout('Q_jami', '100°C gaça töliq issiqlik', qTotalKj, 'kJ', 1, true),
           readout('τ', 'Qaynaşgaça vaqt', totalTimeS, 's', 0, true),
           readout('t_jor', 'Joriy harorat', tCurC, '°C', 1),
-          readout('Q_erish', 'Muz erish issiqligi', qMelt, 'kJ', 1),
+          readout('Q_erish', 'Muz eriş issiqligi', qMelt, 'kJ', 1),
         ],
         graph: buildGraph(
           'Isiş va fazaviy ötiş grafigi t(Q)',
@@ -947,7 +947,7 @@ export function evaluatePhysicsSimulation(
         readouts: [
           readout('η_max', 'Karno FIKi', eta, '%', 1, true),
           readout('A', 'Foydali mexanik iş', A, 'kJ', 2, true),
-          readout('Q_2', 'Sovitkichga berilgan issiqlik', Q2, 'kJ', 2),
+          readout('Q_2', 'Sovitkiçga berilgan issiqlik', Q2, 'kJ', 2),
           readout('ΔT', 'Haroratlar farqi', T1 - T2, 'K', 0),
         ],
         graph: buildGraph(
@@ -962,7 +962,7 @@ export function evaluatePhysicsSimulation(
         ),
         statusBanner: {
           tone: 'indigo',
-          text: `Energiya balansi: Q₁ (${fmt(Q1, 1)} kJ) = A (${fmt(A, 1)} kJ) + Q₂ (${fmt(Q2, 1)} kJ). FIK 100% ga tusha olmaydi (T₂ > 0 K).`,
+          text: `Energiya balansi: Q₁ (${fmt(Q1, 1)} kJ) = A (${fmt(A, 1)} kJ) + Q₂ (${fmt(Q2, 1)} kJ). FIK 100% ga tuşa olmaydi (T₂ > 0 K).`,
         },
         scene: { T1, T2, Q1, A, Q2, eta, phase: t },
       };
@@ -1244,7 +1244,7 @@ export function evaluatePhysicsSimulation(
         readouts: [
           readout('λ', 'Tölqin uzunligi (v/f)', lambda, 'm', 2, true),
           readout('T', 'Tebraniş davri', period, 's', 2),
-          readout('v', 'Tarqalish tezligi', v, 'm/s', 1, true),
+          readout('v', 'Tarqaliş tezligi', v, 'm/s', 1, true),
           readout('k', 'Tölqin soni (2π/λ)', kWave, 'rad/m', 2),
         ],
         graph: buildGraph(
@@ -1312,13 +1312,13 @@ export function evaluatePhysicsSimulation(
         simKind,
         timeSeconds: t,
         readouts: [
-          readout('α', 'Tushish (= qaytish) burchagi', alpha, '°', 1),
-          readout('γ', tir ? 'Siniş yöq (TIR)' : 'Sinish burchagi', tir ? 90 : gamma, '°', 1, true),
-          readout('α_cheg', 'Chegaraviy burchak', critAngle, '°', 1, true),
-          readout('v₂/c', '2-muhitda nur tezligi ulushi', 1 / n2, 'c', 2),
+          readout('α', 'Tuşiş (= qaytiş) burçagi', alpha, '°', 1),
+          readout('γ', tir ? 'Siniş yöq (TIR)' : 'Siniş burçagi', tir ? 90 : gamma, '°', 1, true),
+          readout('α_cheg', 'Çegaraviy burçak', critAngle, '°', 1, true),
+          readout('v₂/c', '2-muhitda nur tezligi uluşi', 1 / n2, 'c', 2),
         ],
         graph: buildGraph(
-          'Snell sinish grafigi γ(α)',
+          'Snell siniş grafigi γ(α)',
           'α (°)',
           'γ (°)',
           0,
@@ -1434,7 +1434,7 @@ export function evaluatePhysicsSimulation(
         readouts: [
           readout('I', 'Ötgan nur intensivligi', I, 'W/m²', 2, true),
           readout('cos²θ', 'Ötkaziş koeffitsiyenti', cos2 * 100, '%', 1, true),
-          readout('θ', 'Analizator burchagi', theta, '°', 0),
+          readout('θ', 'Analizator burçagi', theta, '°', 0),
         ],
         graph: buildGraph(
           'Malyus qonuni: I(θ) = I₀·cos²θ',
@@ -1506,7 +1506,7 @@ export function evaluatePhysicsSimulation(
           readout('p·c', 'Relyativistik impuls (pc)', pc, 'MeV', 2),
         ],
         graph: buildGraph(
-          'Relyativistik va klassik E_k(v/c) solishtiruvi',
+          'Relyativistik va klassik E_k(v/c) soliştiruvi',
           'β = v/c',
           'E_k (MeV)',
           0,
@@ -1542,13 +1542,13 @@ export function evaluatePhysicsSimulation(
         timeSeconds: t,
         readouts: [
           readout('E_γ', 'Foton energiyasi (hc/λ)', ePhoton, 'eV', 2, true),
-          readout('λ_qizil', 'Qizil chegara', redLimitNm, 'nm', 0),
+          readout('λ_qizil', 'Qizil çegara', redLimitNm, 'nm', 0),
           readout('E_k,max', 'Fotoelektron maks. E_k', ekMax, 'eV', 2, true),
           readout('U_t', 'Tormozlovçi kuçlaniş', stopVolt, 'V', 2),
           readout('I_töy', 'Töyiniş fototoki', photocurrentMa, 'mA', 2),
         ],
         graph: buildGraph(
-          'Eynshteyn qonuni: E_k,max(λ)',
+          'Eynşteyn qonuni: E_k,max(λ)',
           'λ (nm)',
           'E_k,max (eV)',
           200,
@@ -1573,7 +1573,7 @@ export function evaluatePhysicsSimulation(
       const eHigh = -13.6 / (nHigh * nHigh);
       const dE = eHigh - eLow;
       const lambdaNm = 1240 / dE;
-      const series = nLow === 1 ? 'Layman (ultrabinafsha)' : nLow === 2 ? 'Balmer (körinadigan)' : 'Pashen (infraqizil)';
+      const series = nLow === 1 ? 'Layman (ultrabinafşa)' : nLow === 2 ? 'Balmer (körinadigan)' : 'Pashen (infraqizil)';
       return {
         simKind,
         timeSeconds: t,
@@ -1614,11 +1614,11 @@ export function evaluatePhysicsSimulation(
         readouts: [
           readout('N(t)', 'Qolgan aktiv yadrolar', remaining, 'ta', 1, true),
           readout('ΔN', 'Yemirilgan yadrolar', decayed, 'ta', 1, true),
-          readout('N/N_0', 'Qolgan ulush', pct, '%', 1),
+          readout('N/N_0', 'Qolgan uluş', pct, '%', 1),
           readout('t/T_½', 'Yarim davrlar soni', timeH / T12, 'ta', 2),
         ],
         graph: buildGraph(
-          'Radioaktiv yemirilish qonuni N(t) = N₀ · 2^(−t/T_½)',
+          'Radioaktiv yemiriliş qonuni N(t) = N₀ · 2^(−t/T_½)',
           't (soat)',
           'N(t)',
           0,
@@ -1649,8 +1649,8 @@ export function evaluatePhysicsSimulation(
         simKind,
         timeSeconds: t,
         readouts: [
-          readout('a', 'Qarshi katet (c·sinα)', oppA, 'N', 2, true),
-          readout('b', 'Yopishgan katet (c·cosα)', adjB, 'N', 2, true),
+          readout('a', 'Qarşi katet (c·sinα)', oppA, 'N', 2, true),
+          readout('b', 'Yopişgan katet (c·cosα)', adjB, 'N', 2, true),
           readout('tg α', 'Nisbat a / b', tanAlpha, '', 3),
           readout('√(a²+b²)', 'Pifagor tekşiruvi', pythCheck, 'N', 2),
           readout('c·10ⁿ', 'Ilmiy daraja qiymati', sciValue, 'N', 2),
@@ -1701,7 +1701,7 @@ export function evaluatePhysicsSimulation(
           readout('M_2', 'Öng kuç momenti (F₂d₂)', M2, 'N·m', 1, true),
           readout('ΔM', 'Natijaviy moment (M₁−M₂)', netM, 'N·m', 1),
           readout('d_2,muv', 'Muvozanat yelkasi', d2Eq, 'm', 2, true),
-          readout('N_tay', 'Tayanch reaksiyasi', reactionN, 'N', 0),
+          readout('N_tay', 'Tayanç reaksiyasi', reactionN, 'N', 0),
         ],
         graph: buildGraph(
           'Momentlar muvozanati: M₂(d₂) va M₁ çiziği kesişuvi',
@@ -1747,8 +1747,8 @@ export function evaluatePhysicsSimulation(
         readouts: [
           readout('g(h)', 'Gravitatsion tezlaniş', gH, 'm/s²', 2, true),
           readout('v_orb', 'Aylana orbita tezligi', vOrbKms, 'km/s', 2, true),
-          readout('v_2(h)', 'Uchib ketish tezligi', vEscKms, 'km/s', 2),
-          readout('T', 'Orbital aylanish davri', periodMin, 'min', 1, true),
+          readout('v_2(h)', 'Uçib ketiş tezligi', vEscKms, 'km/s', 2),
+          readout('T', 'Orbital aylaniş davri', periodMin, 'min', 1, true),
           readout('F_g', 'Tortişiş kuçi', fgN, 'N', 0),
         ],
         graph: buildGraph(
@@ -1834,8 +1834,8 @@ export function evaluatePhysicsSimulation(
         timeSeconds: t,
         readouts: [
           readout('σ', 'Mexanik kuçlaniş (F/S)', stressMpa, 'MPa', 1, true),
-          readout('Δl', 'Absolyut uzayish (l₀=2m)', deltaLMm, 'mm', 2, true),
-          readout('ε', 'Nisbiy uzayish (σ/E)', strainPct, '%', 3),
+          readout('Δl', 'Absolyut uzayiş (l₀=2m)', deltaLMm, 'mm', 2, true),
+          readout('ε', 'Nisbiy uzayiş (σ/E)', strainPct, '%', 3),
           readout('E_p', 'Elastik deformatsiya energiyasi', epJ, 'J', 2),
         ],
         graph: buildGraph(
@@ -1876,8 +1876,8 @@ export function evaluatePhysicsSimulation(
         simKind,
         timeSeconds: t,
         readouts: [
-          readout('I_1', '1-shoxobcha toki', I1, 'A', 2, true),
-          readout('I_2', '2-shoxobcha toki', I2, 'A', 2, true),
+          readout('I_1', '1-şoxobça toki', I1, 'A', 2, true),
+          readout('I_2', '2-şoxobça toki', I2, 'A', 2, true),
           readout('I_3', 'Tugun yiğindi toki (I₁+I₂)', I3, 'A', 2, true),
           readout('U_AB', 'A-B tugunlar kuçlanişi', uAb, 'V', 2),
           readout('∑I_A', 'Kirxgof 1-qoida balansi', Math.abs(kclCheck) < 1e-9 ? 0 : kclCheck, 'A', 3),
@@ -1927,7 +1927,7 @@ export function evaluatePhysicsSimulation(
           readout('m', 'Katodda ajralgan modda', massG, 'g', 3, true),
           readout('q', 'Ötgan elektr zaryadi (I·t)', chargeC, 'C', 0, true),
           readout('k', 'Elektrokimyoviy ekvivalent', kMgC, 'mg/C', 2),
-          readout('q/F', 'Ekvivalent mol ulushi', faradayEqMol, 'mol', 3),
+          readout('q/F', 'Ekvivalent mol uluşi', faradayEqMol, 'mol', 3),
         ],
         graph: buildGraph(
           'Faradey 1-qonuni: ajralgan massa m(t) = k · I · t',
@@ -1993,7 +1993,7 @@ export function evaluatePhysicsSimulation(
           tone: inRes ? 'emerald' : 'indigo',
           text: inRes
             ? `Kuçlanişlar rezonansi (X_L ≈ X_C, f₀ ≈ ${fmt(fRes, 1)} Hz): Z_min = R = 30 Ω, cos φ ≈ 1 va tok maksimal!`
-            : `${ratio > 1 ? 'Kuçaytiruvçi' : ratio < 1 ? 'Pasaytiruvchi' : '1:1'} transformator (U₁=100V → U₂=${fmt(U2, 0)}V): X_L=${fmt(xL, 1)} Ω, X_C=${fmt(xC, 1)} Ω.`,
+            : `${ratio > 1 ? 'Kuçaytiruvçi' : ratio < 1 ? 'Pasaytiruvçi' : '1:1'} transformator (U₁=100V → U₂=${fmt(U2, 0)}V): X_L=${fmt(xL, 1)} Ω, X_C=${fmt(xC, 1)} Ω.`,
         },
         scene: { f, lMh, ratio, U1, U2, xL, xC, Z, I2, cosPhi, fRes, phase: t },
       };

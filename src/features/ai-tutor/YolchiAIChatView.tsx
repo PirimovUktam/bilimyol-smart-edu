@@ -373,7 +373,7 @@ export function TutorConversation({
             {waiting && <YolchiTypingIndicator />}
           </AnimatePresence>
           {failure && (
-            <div role="alert" className="rounded-2xl border border-coral/20 bg-rose-50 p-3.5 text-sm text-coral">
+            <div role="alert" className="rounded-2xl border border-coral/20 bg-rose-50 dark:bg-rose-950/35 p-3.5 text-sm text-coral">
               <p>{t(failure.error)}</p>
               <Button
                 className="mt-2"

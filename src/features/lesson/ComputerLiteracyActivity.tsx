@@ -833,7 +833,7 @@ function AnatomyPractice({ activity, done }: { activity: ActivityData; done: () 
   </div>;
 }
 
-function OrientationPractice({ activity, done }: { activity: ActivityData; done: () => void }) {
+function OrientationPractice({ activity, done, onIncomplete }: { activity: ActivityData; done: () => void; onIncomplete?: () => void }) {
   const [choice, setChoice] = useState('');
   const [classifications, setClassifications] = useState<Record<string, string>>({});
   const task = normalizeTask(activity.task);
@@ -844,14 +844,14 @@ function OrientationPractice({ activity, done }: { activity: ActivityData; done:
       { id: 'mouse', label: 'Siçqonça', role: 'vosita' },
       { id: 'monitor', label: 'Monitor', role: 'qurilma' },
     ];
-    const complete = () => { if (classifications.writer === 'vosita' && classifications.file === 'natija') done(); };
+    const complete = () => { if (classifications.writer === 'vosita' && classifications.file === 'natija') done(); else onIncomplete?.(); };
     return <fieldset className="space-y-2"><legend className="text-sm font-semibold text-ink">Ariza vazifasida vosita va saqlangan natijani ajrating.</legend>
       {items.map((item) => <label key={item.id} className="flex min-h-11 flex-wrap items-center gap-2 border-b border-hairline py-2 text-sm text-ink"><span className="min-w-32">{item.label}</span><select className="form-input min-h-10 px-2" value={classifications[item.id] ?? ''} onChange={(event) => { const next = { ...classifications, [item.id]: event.target.value }; setClassifications(next); if (next.writer === 'vosita' && next.file === 'natija') done(); }}><option value="">Turini tanlang</option><option value="vosita">Işlaş vositasi</option><option value="natija">Saqlangan natija</option><option value="qurilma">Jismoniy qurilma</option></select></label>)}
       <StageButton onClick={complete}>Javoblarni tekşiriş</StageButton>
     </fieldset>;
   }
   if (/noutbuk|stol kompyuter|haftada uch/.test(task)) {
-    return <div className="space-y-2"><p className="text-sm font-semibold text-ink">Öquvçi haftada uç joyda onlayn darsga qatnaşadi. Qaysi qurilma mos?</p><label className="flex min-h-11 items-center gap-2 text-sm text-ink"><input type="radio" name="computer-device-fit" checked={choice === 'laptop'} onChange={() => setChoice('laptop')} />Noutbuk: batareyasi bor va köçiriş oson</label><label className="flex min-h-11 items-center gap-2 text-sm text-ink"><input type="radio" name="computer-device-fit" checked={choice === 'desktop'} onChange={() => setChoice('desktop')} />Stol kompyuteri: monitor va tizim bloki alohida, joydan joyga köçiriş qiyinroq</label><StageButton onClick={() => { if (choice === 'laptop') done(); }} disabled={!choice}>Tanlov va sababni tekşiriş</StageButton></div>;
+    return <div className="space-y-2"><p className="text-sm font-semibold text-ink">Öquvçi haftada uç joyda onlayn darsga qatnaşadi. Qaysi qurilma mos?</p><label className="flex min-h-11 items-center gap-2 text-sm text-ink"><input type="radio" name="computer-device-fit" checked={choice === 'laptop'} onChange={() => setChoice('laptop')} />Noutbuk: batareyasi bor va köçiriş oson</label><label className="flex min-h-11 items-center gap-2 text-sm text-ink"><input type="radio" name="computer-device-fit" checked={choice === 'desktop'} onChange={() => setChoice('desktop')} />Stol kompyuteri: monitor va tizim bloki alohida, joydan joyga köçiriş qiyinroq</label><StageButton onClick={() => { if (choice === 'laptop') done(); else onIncomplete?.(); }} disabled={!choice}>Tanlov va sababni tekşiriş</StageButton></div>;
   }
   if (/klaviatura, mikrofon|monitor, printer|kirish.*chiqish|input.*output/.test(task)) {
     const items = [
@@ -862,7 +862,7 @@ function OrientationPractice({ activity, done }: { activity: ActivityData; done:
       { id: 'speaker', label: 'Karnay', correct: 'chiqish' },
       { id: 'touch', label: 'Sensorli ekran', correct: 'both' },
     ];
-    return <fieldset className="space-y-2"><legend className="text-sm font-semibold text-ink">Har qurilma ma’lumot kiritadimi, çiqaradimi yoki ikkalasini ham bajaradimi?</legend>{items.map((item) => <label key={item.id} className="flex min-h-11 flex-wrap items-center gap-2 border-b border-hairline py-2 text-sm text-ink"><span className="min-w-24">{item.label}</span><select className="form-input min-h-10 px-2" value={classifications[item.id] ?? ''} onChange={(event) => { const next = { ...classifications, [item.id]: event.target.value }; setClassifications(next); if (items.every((device) => next[device.id] === device.correct)) done(); }}><option value="">Turini tanlang</option><option value="kirish">Kiriş / input</option><option value="chiqish">Çiqiş / output</option><option value="both">Ikkalasi</option></select></label>)}<StageButton onClick={() => { if (items.every((item) => classifications[item.id] === item.correct)) done(); }}>Guruhlarni tekşiriş</StageButton></fieldset>;
+    return <fieldset className="space-y-2"><legend className="text-sm font-semibold text-ink">Har qurilma ma’lumot kiritadimi, çiqaradimi yoki ikkalasini ham bajaradimi?</legend>{items.map((item) => <label key={item.id} className="flex min-h-11 flex-wrap items-center gap-2 border-b border-hairline py-2 text-sm text-ink"><span className="min-w-24">{item.label}</span><select className="form-input min-h-10 px-2" value={classifications[item.id] ?? ''} onChange={(event) => { const next = { ...classifications, [item.id]: event.target.value }; setClassifications(next); if (items.every((device) => next[device.id] === device.correct)) done(); }}><option value="">Turini tanlang</option><option value="kirish">Kiriş / input</option><option value="chiqish">Çiqiş / output</option><option value="both">Ikkalasi</option></select></label>)}<StageButton onClick={() => { if (items.every((item) => classifications[item.id] === item.correct)) done(); else onIncomplete?.(); }}>Guruhlarni tekşiriş</StageButton></fieldset>;
   }
   if (/windows|matn muharriri|monitor|hardware|software/.test(task)) {
     const items = [
@@ -872,7 +872,7 @@ function OrientationPractice({ activity, done }: { activity: ActivityData; done:
       { id: 'monitor', label: 'Monitor', correct: 'hardware' },
       { id: 'calc', label: 'Kalkulyator ilovasi', correct: 'software' },
     ];
-    return <fieldset className="space-y-2"><legend className="text-sm font-semibold text-ink">Buyum va dasturlarni tasniflang.</legend>{items.map((item) => <label key={item.id} className="flex min-h-11 flex-wrap items-center gap-2 border-b border-hairline py-2 text-sm text-ink"><span className="min-w-32">{item.label}</span><select className="form-input min-h-10 px-2" value={classifications[item.id] ?? ''} onChange={(event) => { const next = { ...classifications, [item.id]: event.target.value }; setClassifications(next); if (items.every((device) => next[device.id] === device.correct)) done(); }}><option value="">Turini tanlang</option><option value="hardware">Hardware / qurilma</option><option value="software">Software / dastur</option></select></label>)}<StageButton onClick={() => { if (items.every((item) => classifications[item.id] === item.correct)) done(); }}>Javoblarni tekşiriş</StageButton></fieldset>;
+    return <fieldset className="space-y-2"><legend className="text-sm font-semibold text-ink">Buyum va dasturlarni tasniflang.</legend>{items.map((item) => <label key={item.id} className="flex min-h-11 flex-wrap items-center gap-2 border-b border-hairline py-2 text-sm text-ink"><span className="min-w-32">{item.label}</span><select className="form-input min-h-10 px-2" value={classifications[item.id] ?? ''} onChange={(event) => { const next = { ...classifications, [item.id]: event.target.value }; setClassifications(next); if (items.every((device) => next[device.id] === device.correct)) done(); }}><option value="">Turini tanlang</option><option value="hardware">Hardware / qurilma</option><option value="software">Software / dastur</option></select></label>)}<StageButton onClick={() => { if (items.every((item) => classifications[item.id] === item.correct)) done(); else onIncomplete?.(); }}>Javoblarni tekşiriş</StageButton></fieldset>;
   }
   if (/monitor yon|kompyuterni yoqing|yoqing.*o‘chiring|suyuqlikni/.test(task)) {
     const steps = [
@@ -881,7 +881,7 @@ function OrientationPractice({ activity, done }: { activity: ActivityData; done:
       { id: 'save', label: 'Iş tugagaç, hujjatni saqlang va Start > Power > Shut down ni tanlang.', correct: true },
       { id: 'cable', label: 'Windows oçiq paytda elektr simini uzib qöying.', correct: false },
     ];
-    return <fieldset className="space-y-2"><legend className="text-sm font-semibold text-ink">Xavfsiz iş ketma-ketligi uçun töğri amallarni tanlang.</legend>{steps.map((step) => <label key={step.id} className="flex min-h-11 items-start gap-2 rounded-lg border border-hairline p-2 text-sm text-ink"><input className="mt-1 size-4" type="checkbox" checked={classifications[step.id] === 'yes'} onChange={(event) => setClassifications((current) => ({ ...current, [step.id]: event.target.checked ? 'yes' : 'no' }))} />{step.label}</label>)}<StageButton onClick={() => { if (steps.filter((step) => step.correct).every((step) => classifications[step.id] === 'yes') && classifications.cable !== 'yes') done(); }}>Ketma-ketlikni tekşiring</StageButton></fieldset>;
+    return <fieldset className="space-y-2"><legend className="text-sm font-semibold text-ink">Xavfsiz iş ketma-ketligi uçun töğri amallarni tanlang.</legend>{steps.map((step) => <label key={step.id} className="flex min-h-11 items-start gap-2 rounded-lg border border-hairline p-2 text-sm text-ink"><input className="mt-1 size-4" type="checkbox" checked={classifications[step.id] === 'yes'} onChange={(event) => setClassifications((current) => ({ ...current, [step.id]: event.target.checked ? 'yes' : 'no' }))} />{step.label}</label>)}<StageButton onClick={() => { if (steps.filter((step) => step.correct).every((step) => classifications[step.id] === 'yes') && classifications.cable !== 'yes') done(); else onIncomplete?.(); }}>Ketma-ketlikni tekşiring</StageButton></fieldset>;
   }
   const steps = [
     { id: 'correct', label: 'Dastur oçiş → matn yoziş → faylni saqlaş', correct: true },
@@ -890,7 +890,7 @@ function OrientationPractice({ activity, done }: { activity: ActivityData; done:
   ];
   return <div className="space-y-2"><p className="text-sm font-semibold text-ink">Hujjat tayyorlaş uçun töğri iş tartibini tanlang.</p>
     {steps.map((step) => <label key={step.id} className="flex min-h-11 items-center gap-2 rounded-lg border border-hairline px-3 text-sm text-ink"><input type="radio" name="computer-orientation-order" checked={choice === step.id} onChange={() => setChoice(step.id)} />{step.label}</label>)}
-    <StageButton onClick={() => { if (steps.find((step) => step.id === choice)?.correct) done(); }} disabled={!choice}>Tartibni tekşiriş</StageButton>
+    <StageButton onClick={() => { if (steps.find((step) => step.id === choice)?.correct) done(); else onIncomplete?.(); }} disabled={!choice}>Tartibni tekşiriş</StageButton>
   </div>;
 }
 
@@ -974,10 +974,13 @@ export function ComputerLiteracyActivity({ activity, lessonId, onComplete, onRes
       case 'troubleshooting': return decisions ? <TaskDecisionPractice {...decisions} done={complete} /> : <TroubleshootingPractice done={complete} />;
       case 'capstone': return <CapstonePractice done={complete} />;
       case 'anatomy': return <AnatomyPractice activity={activity} done={complete} />;
-      case 'orientation': return <OrientationPractice activity={activity} done={complete} />;
+      case 'orientation': return <OrientationPractice activity={activity} done={complete} onIncomplete={() => setChecked(true)} />;
       default: return <p className="text-sm text-slatefine">Uşbu maşq turi hozirça qöllanmaydi.</p>;
     }
   })();
+  const hasInternalCheckButton = Boolean(
+    decisions || !['mouse', 'keyboard', 'files', 'search'].includes(activity.kind),
+  );
 
   return <section className="space-y-3 rounded-2xl border border-hairline bg-canvas p-4 sm:p-5" aria-labelledby={`computer-activity-${lessonId}`}>
     <div className="flex flex-wrap items-start justify-between gap-2">
@@ -988,7 +991,9 @@ export function ComputerLiteracyActivity({ activity, lessonId, onComplete, onRes
     <p className="rounded-lg bg-paper px-3 py-2 text-sm text-ink">Topşiriq: {activity.task}</p>
     <div key={`${lessonId}-${resetKey}`} className="space-y-3">{content}</div>
     <div className="flex flex-wrap gap-2">
-      <StageButton onClick={() => setChecked(true)}>Natijani tekşiriş</StageButton>
+      {!hasInternalCheckButton && !completed && (
+        <StageButton onClick={() => setChecked(true)}>Natijani tekşiriş</StageButton>
+      )}
       <StageButton onClick={() => { setCompleted(false); setChecked(false); setReset(true); setResetKey((value) => value + 1); onReset(); }}>
         <span className="inline-flex items-center gap-2"><RotateCcw aria-hidden="true" className="size-4" />Qayta boşlaş</span>
       </StageButton>

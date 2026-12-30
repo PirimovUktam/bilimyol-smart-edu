@@ -248,7 +248,7 @@ export const PhysicsSceneSvg: React.FC<{
             <rect x={Math.max(70, Math.min(355, c2x)) - 26} y="122" width="52" height="32" rx="7" fill="#10b981" stroke="#6ee7b7" strokeWidth="2" />
             <text x={Math.max(70, Math.min(355, c2x))} y="142" fill="#fff" fontSize="11" fontWeight="bold" textAnchor="middle">m₂={num('m2')}</text>
             <text x="200" y="45" fill="#e2e8f0" fontSize="11" fontWeight="bold" textAnchor="middle" fontFamily="monospace">
-              p₀ = {output.readouts[0]?.value} kg·m/s = p₁ ({collided ? 'Töqnaşuvdan keyin' : 'Yaqinlashmoqda'})
+              p₀ = {output.readouts[0]?.value} kg·m/s = p₁ ({collided ? 'Töqnaşuvdan keyin' : 'Yaqinlaşmoqda'})
             </text>
           </g>
         );
@@ -314,7 +314,7 @@ export const PhysicsSceneSvg: React.FC<{
             <rect x="282" y={175 - mercH} width="8" height={mercH} rx="4" fill="#ef4444" />
             <circle cx="286" cy="178" r="11" fill="#ef4444" stroke="#cbd5e1" strokeWidth="2" />
             <text x="185" y="94" fill="#e2e8f0" fontSize="12" fontWeight="bold" textAnchor="middle">
-              {tCur <= 0 ? 'Muz / Erish (0°C)' : tCur >= 100 ? 'Qaynash (100°C)' : `Suv: ${tCur.toFixed(1)} °C`}
+              {tCur <= 0 ? 'Muz / Eriş (0°C)' : tCur >= 100 ? 'Qaynaş (100°C)' : `Suv: ${tCur.toFixed(1)} °C`}
             </text>
           </g>
         );
@@ -324,7 +324,7 @@ export const PhysicsSceneSvg: React.FC<{
         return (
           <g>
             <rect x="45" y="45" width="90" height="130" rx="12" fill="rgba(239, 68, 68, 0.22)" stroke="#ef4444" strokeWidth="2" />
-            <text x="90" y="102" fill="#fca5a5" fontSize="12" fontWeight="bold" textAnchor="middle">Isitkich</text>
+            <text x="90" y="102" fill="#fca5a5" fontSize="12" fontWeight="bold" textAnchor="middle">Isitkiç</text>
             <text x="90" y="122" fill="#fff" fontSize="13" fontWeight="bold" textAnchor="middle">T₁ = {num('T1')} K</text>
 
             <circle cx="205" cy="110" r="36" fill="#1e293b" stroke="#f59e0b" strokeWidth="3" />
@@ -332,7 +332,7 @@ export const PhysicsSceneSvg: React.FC<{
             <text x="205" y="124" fill="#e2e8f0" fontSize="10" textAnchor="middle">A={num('A').toFixed(0)}kJ</text>
 
             <rect x="275" y="45" width="90" height="130" rx="12" fill="rgba(56, 189, 248, 0.2)" stroke="#38bdf8" strokeWidth="2" />
-            <text x="320" y="102" fill="#bae6fd" fontSize="12" fontWeight="bold" textAnchor="middle">Sovitkich</text>
+            <text x="320" y="102" fill="#bae6fd" fontSize="12" fontWeight="bold" textAnchor="middle">Sovitkiç</text>
             <text x="320" y="122" fill="#fff" fontSize="13" fontWeight="bold" textAnchor="middle">T₂ = {num('T2')} K</text>
 
             <line x1="138" y1="110" x2="166" y2="110" stroke="#ef4444" strokeWidth="5" />
@@ -383,7 +383,7 @@ export const PhysicsSceneSvg: React.FC<{
               </>
             )}
             <text x="200" y="185" fill="#fde68a" fontSize="11" fontWeight="bold" textAnchor="middle" fontFamily="monospace">
-              F = {num('forceN').toFixed(2)} N ({attract ? 'Tortishish' : 'Itarilish'})
+              F = {num('forceN').toFixed(2)} N ({attract ? 'Tortişiş' : 'Itariliş'})
             </text>
           </g>
         );
@@ -729,7 +729,7 @@ export const PhysicsSceneSvg: React.FC<{
           <g>
             {/* Stationary reference ship */}
             <rect x="95" y="55" width="150" height="32" rx="14" fill="none" stroke="#64748b" strokeDasharray="4 3" />
-            <text x="170" y="75" fill="#94a3b8" fontSize="10" textAnchor="middle">Tinch holat l₀</text>
+            <text x="170" y="75" fill="#94a3b8" fontSize="10" textAnchor="middle">Tinç holat l₀</text>
             {/* Relativistic contracted ship */}
             <rect x={170 - shipW / 2} y="118" width={shipW} height="36" rx="14" fill="#4f46e5" stroke="#38bdf8" strokeWidth="2.5" />
             <text x="170" y="182" fill="#bae6fd" fontSize="11" fontWeight="bold" textAnchor="middle" fontFamily="monospace">

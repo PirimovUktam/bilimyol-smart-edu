@@ -18,11 +18,11 @@ export const Badge: React.FC<BadgeProps> = ({
   const variantStyles = {
     blue: 'bg-brand/15 text-brand-dark border-brand/30',
     indigo: 'bg-brand/15 text-brand-dark border-brand/30',
-    teal: 'bg-path/15 text-[#67E8F9] border-path/30',
-    amber: 'bg-amber/15 text-[#FCD34D] border-amber/30',
-    rose: 'bg-coral/15 text-[#FDA4AF] border-coral/30',
-    emerald: 'bg-mint/15 text-[#6EE7B7] border-mint/30',
-    purple: 'bg-[#6d28d9]/15 text-[#C4B5FD] border-[#6d28d9]/30',
+    teal: 'bg-cyan-500/12 text-cyan-800 border-cyan-500/30 dark:text-cyan-300',
+    amber: 'bg-amber-500/15 text-amber-800 border-amber-500/35 dark:text-amber-200',
+    rose: 'bg-rose-500/12 text-rose-700 border-rose-500/30 dark:text-rose-300',
+    emerald: 'bg-emerald-500/12 text-emerald-800 border-emerald-500/30 dark:text-emerald-300',
+    purple: 'bg-violet-500/12 text-violet-800 border-violet-500/30 dark:text-violet-300',
     slate: 'bg-sand text-graphite border-hairline',
   };
 

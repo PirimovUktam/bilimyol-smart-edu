@@ -1,5 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
-import { getLocalizedCourseTitle } from '@/core/locales/courseLocalization';
+import { getLocalizedCourseTitle, getLocalizedSkillName } from '@/core/locales/courseLocalization';
 import { useEffect, useState } from 'react';
 import { ArrowRight, Check, ClipboardCheck, ShieldCheck } from 'lucide-react';
 import { useAuth } from '@/core/context/useAuth';
@@ -80,8 +80,8 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning,
         </Card>
       ) : demoPlacementGated ? (
         <Card className="space-y-4 text-center" padding="md">
-          <h2 className="heading text-xl font-extrabold">{t('auth.demoLessonGateTitle')}</h2>
-          <p className="text-sm leading-relaxed text-slatefine">{t('auth.demoLessonGateDescription')}</p>
+          <h2 className="heading text-xl font-extrabold">{t('auth.demoPlacementGateTitle')}</h2>
+          <p className="text-sm leading-relaxed text-slatefine">{t('auth.demoPlacementGateDescription')}</p>
           <div className="flex flex-wrap justify-center gap-3 pt-1">
             {onSignUp && <Button onClick={onSignUp}>{t('auth.demoLessonGateRegister')}</Button>}
             {onSignIn && <Button variant="outline" onClick={onSignIn}>{t('auth.demoLessonGateLogin')}</Button>}
@@ -93,7 +93,7 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning,
       ) : result ? (
         <Card className="fade-up space-y-5" padding="md">
           <div className="flex items-center gap-3">
-            <span className="grid size-12 place-items-center rounded-2xl bg-emerald-50 text-mint">
+            <span className="grid size-12 place-items-center rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 text-mint">
               <ClipboardCheck aria-hidden="true" className="size-7" />
             </span>
             <div>
@@ -101,8 +101,15 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning,
               <h2 className="heading mt-1 text-2xl font-extrabold">{t('assessment.completed')}</h2>
             </div>
           </div>
-          <p className="text-sm font-semibold text-slatefine">
-            {result.submissions.filter((answer) => answer.isCorrect).length} / {result.submissions.length}{t('assessment.correctCount')}</p>
+          {(() => {
+            const correctTotal = result.submissions.filter((answer) => answer.isCorrect).length;
+            return (
+              <p className="text-sm font-semibold text-slatefine">
+                {correctTotal} / {result.submissions.length}{' '}
+                {t('assessment.correctCount', { count: correctTotal })}
+              </p>
+            );
+          })()}
           {courseId === 'course_eng_01' && result.placementCefr && (
             <div className="space-y-2 rounded-2xl border border-brand/25 bg-sand/70 p-4">
               <div className="flex flex-wrap items-center gap-2">
@@ -121,16 +128,19 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning,
             {t(mathPilot ? 'assessment.pilotHandoff' : 'adaptive.placementHandoff')}
           </p>
           {!mathPilot && <ul className="space-y-3" aria-label={t('assessment.bySkill')}>
-            {Object.values(result.computedScores).map((score) => (
-              <li key={score.skillId}>
-                <Progress
-                  showLabel
-                  value={score.score}
-                  ariaLabel={skills.find((skill) => skill.id === score.skillId)?.name ?? t('assessment.skill')}
-                  tone={score.score < 50 ? 'amber' : 'emerald'}
-                />
-              </li>
-            ))}
+            {Object.values(result.computedScores).map((score) => {
+              const matchedSkill = skills.find((skill) => skill.id === score.skillId);
+              return (
+                <li key={score.skillId}>
+                  <Progress
+                    showLabel
+                    value={score.score}
+                    ariaLabel={matchedSkill ? getLocalizedSkillName(matchedSkill, language) : t('assessment.skill')}
+                    tone={score.score < 50 ? 'amber' : 'emerald'}
+                  />
+                </li>
+              );
+            })}
           </ul>}
           <div className="flex flex-wrap gap-2.5 pt-1">
             <Button onClick={onComplete} rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>{t('assessment.viewPath')}</Button>
@@ -237,7 +247,7 @@ export function PlacementTestView({ onComplete, onChooseCourse, onStartLearning,
               ))}
             </fieldset>
             {error && (
-              <div role="alert" className="space-y-2 rounded-2xl bg-rose-50 p-3.5 text-sm text-coral">
+              <div role="alert" className="space-y-2 rounded-2xl bg-rose-50 dark:bg-rose-950/35 p-3.5 text-sm text-coral">
                 <p>{error}</p>
                 <Button variant="ghost" size="sm" onClick={() => init(courseId)}>{t('assessment.reload')}</Button>
               </div>

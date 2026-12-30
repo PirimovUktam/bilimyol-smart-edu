@@ -131,7 +131,11 @@ export class InMemoryLessonRepository implements ILessonRepository {
   }
 
   async saveLesson(lesson: Lesson): Promise<void> {
-    this.runtimeLessons.set(lesson.id, normalizeUzbekData({ ...lesson }, lesson.courseId));
+    const isUzbek = !lesson.language || lesson.language.trim().toLowerCase() === 'uz';
+    this.runtimeLessons.set(
+      lesson.id,
+      isUzbek ? normalizeUzbekData({ ...lesson }, lesson.courseId) : { ...lesson },
+    );
   }
 
   clearRuntimeCache(): void {

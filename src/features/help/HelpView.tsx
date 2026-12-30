@@ -294,7 +294,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                 size="sm"
                 onClick={onBack}
                 aria-label={t('help.back')}
-                className="shrink-0 px-2.5 sm:px-3.5"
+                className="min-h-11 min-w-11 shrink-0 px-2.5 sm:px-3.5"
                 leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />}
               >
                 <span className="hidden sm:inline">{t('help.back')}</span>
@@ -461,7 +461,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
             <ExternalLink aria-hidden="true" className="size-5" />
           </span>
           <div className="min-w-0 space-y-1">
-            <p className="text-sm font-extrabold text-ink">Telegram Support</p>
+            <p className="text-sm font-extrabold text-ink">{t('help.telegramTitle')}</p>
             <p className="text-xs leading-relaxed text-slatefine">
               {t('help.telegramDesc')}
             </p>

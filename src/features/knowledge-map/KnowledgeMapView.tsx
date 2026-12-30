@@ -228,10 +228,10 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
                           className={
                             'grid size-11 shrink-0 place-items-center rounded-2xl ' +
                             (isCompleted
-                              ? 'bg-emerald-50 text-mint'
+                              ? 'bg-emerald-50 dark:bg-emerald-950/40 text-mint'
                               : isLocked
-                              ? 'bg-slate-100 text-slatefine'
-                              : 'bg-indigo-50 text-brand')
+                              ? 'bg-slate-100 dark:bg-sand text-slatefine'
+                              : 'bg-indigo-50 dark:bg-indigo-950/40 text-brand')
                           }
                         >
                           <Icon aria-hidden="true" className="size-5" />

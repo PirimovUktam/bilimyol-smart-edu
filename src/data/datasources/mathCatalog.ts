@@ -102,6 +102,8 @@ export const MATH_ALL_LESSON_IDS: string[] = [
   ...MATH_MODULE_ENTRIES.map(([lessonId]) => lessonId),
 ];
 
+export const MATH_REQUIRED_MASTERY_TOPIC_COUNT = MATH_ALL_LESSON_IDS.length - 1;
+
 export const MATH_MODULE_SKILLS: Skill[] = [
   {
     id: 'skill_math_numbers',

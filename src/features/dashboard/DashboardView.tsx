@@ -57,6 +57,8 @@ import { Avatar } from '@/presentation/components/Avatar';
 import { Button } from '@/presentation/components/Button';
 import { WeeklyActivity } from '@/presentation/components/WeeklyActivity';
 import { getSubjectTone } from '@/presentation/subjectTone';
+import { MATH_REQUIRED_MASTERY_TOPIC_COUNT } from '@/data/datasources/mathCatalog';
+import { getLearningAchievements } from '@/features/progress/achievements';
 
 interface DashboardViewProps {
   onOpenGame: () => void;
@@ -102,6 +104,7 @@ export function DashboardView({
   const [generationError, setGenerationError] = useState('');
   const [courseTab, setCourseTab] = useState<CourseFilterTab>('active');
   const [searchQuery, setSearchQuery] = useState('');
+  const [activeSearchIndex, setActiveSearchIndex] = useState(0);
   const [showNotifications, setShowNotifications] = useState(false);
   const [reminders, setReminders] = useState<{ accountId: string; enabled: boolean } | null>(null);
   const [failedCourse, setFailedCourse] = useState<string | null>(null);
@@ -171,10 +174,15 @@ export function DashboardView({
   const nextId = resolveNextLearningLesson(course, profile, path);
   const nextTopic = path?.nodes.find((node) => node.targetLessonId === nextId);
   const required = course?.lessons ?? [];
-  const requiredCount = mathPilot ? mathTopics.length : required.length;
-  const completed = mathPilot ? mathTopics.filter((node) => node.status === 'completed').length : required.filter((id) =>
-    profile?.completedLessonIds.includes(id),
-  ).length;
+  const requiredCount = mathPilot
+    ? (mathTopics.length > 0 ? mathTopics.length : MATH_REQUIRED_MASTERY_TOPIC_COUNT)
+    : required.length;
+  const completed = mathPilot && mathTopics.length > 0
+    ? mathTopics.filter((node) => node.status === 'completed').length
+    : Math.min(
+        requiredCount,
+        required.filter((id) => profile?.completedLessonIds.includes(id)).length,
+      );
   const progressPct =
     requiredCount > 0 ? Math.round((100 * completed) / requiredCount) : 0;
   const firstSteps = course ? foundationLessons(course) : [];
@@ -241,12 +249,10 @@ export function DashboardView({
   }, [onStartPlacement, onOpenKnowledgeMap, onOpenProgress, onOpenRoadmap, started, onOpenCourses, nextId, onContinueLesson]);
   const masteredSkillsCount = mathPilot ? completed : scoreValues.filter((s) => s.score >= 70).length;
   const totalCompletedAllCourses = profile?.completedLessonIds.length ?? 0;
-  const earnedBadgesCount =
-    (totalCompletedAllCourses > 0 ? 1 : 0) +
-    ((profile?.streakDays ?? 0) > 0 ? 1 : 0) +
-    (masteredSkillsCount > 0 ? 1 : 0) +
-    ((profile?.xp ?? 0) >= 50 ? 1 : 0) +
-    (progressPct >= 50 ? 1 : 0);
+  const earnedBadgesCount = getLearningAchievements(
+    totalCompletedAllCourses,
+    profile?.streakDays ?? 0,
+  ).filter((item) => item.earned).length;
 
   const generate = async () => {
     const skill =
@@ -283,13 +289,19 @@ export function DashboardView({
   const enrichedCourses = useMemo(() => {
     return courses.map((item) => {
       const isCurrent = item.id === course?.id;
+      const isMathMasteryCourse = usesMathMastery(item.id);
       const useActiveMathMastery = isCurrent && mathPilot && mathTopics.length > 0;
-      const total = useActiveMathMastery ? requiredCount : item.lessons.length;
+      const total = useActiveMathMastery
+        ? requiredCount
+        : isMathMasteryCourse
+        ? MATH_REQUIRED_MASTERY_TOPIC_COUNT
+        : item.lessons.length;
       const done = useActiveMathMastery
         ? completed
-        : item.lessons.filter((id) =>
-            profile?.completedLessonIds.includes(id),
-          ).length;
+        : Math.min(
+            total,
+            item.lessons.filter((id) => profile?.completedLessonIds.includes(id)).length,
+          );
       const pct = total > 0 ? Math.round((100 * done) / total) : 0;
       const isItemStarted = hasStartedCourse(item, profile);
       return {
@@ -404,8 +416,39 @@ export function DashboardView({
               id="dashboard-search"
               name="dashboardSearch"
               type="search"
+              role="combobox"
+              aria-autocomplete="list"
+              aria-expanded={searchQuery.trim().length > 0}
+              aria-controls="dashboard-search-listbox"
+              aria-activedescendant={
+                searchQuery.trim().length > 0 && searchResults[activeSearchIndex]
+                  ? `dashboard-search-opt-${activeSearchIndex}`
+                  : undefined
+              }
               value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
+              onChange={(e) => {
+                setSearchQuery(e.target.value);
+                setActiveSearchIndex(0);
+              }}
+              onKeyDown={(e) => {
+                if (e.key === 'Escape') {
+                  setSearchQuery('');
+                  setActiveSearchIndex(0);
+                  return;
+                }
+                if (searchResults.length === 0) return;
+                if (e.key === 'ArrowDown') {
+                  e.preventDefault();
+                  setActiveSearchIndex((idx) => (idx + 1) % searchResults.length);
+                } else if (e.key === 'ArrowUp') {
+                  e.preventDefault();
+                  setActiveSearchIndex((idx) => (idx - 1 + searchResults.length) % searchResults.length);
+                } else if (e.key === 'Enter') {
+                  e.preventDefault();
+                  const target = searchResults[activeSearchIndex] ?? searchResults[0];
+                  target?.onSelect();
+                }
+              }}
               placeholder={t('dashboard.searchPlaceholder')}
               aria-label={t('dashboard.searchLabel')}
               className="h-full min-w-0 flex-1 bg-transparent text-xs sm:text-sm text-ink placeholder:text-slatefine focus:outline-none"
@@ -418,13 +461,24 @@ export function DashboardView({
           {searchQuery.trim().length > 0 && (
             <div className="absolute top-13 right-0 left-0 z-[85] rounded-2xl border border-hairline bg-paper p-2 shadow-2xl backdrop-blur-xl">
               {searchResults.length > 0 ? (
-                <ul className="space-y-1">
-                  {searchResults.map((item) => (
-                    <li key={item.id}>
+                <ul
+                  id="dashboard-search-listbox"
+                  role="listbox"
+                  aria-label={t('dashboard.searchLabel')}
+                  className="space-y-1"
+                >
+                  {searchResults.map((item, idx) => (
+                    <li key={item.id} role="none">
                       <button
+                        id={`dashboard-search-opt-${idx}`}
                         type="button"
+                        role="option"
+                        aria-selected={idx === activeSearchIndex}
+                        onMouseEnter={() => setActiveSearchIndex(idx)}
                         onClick={item.onSelect}
-                        className="flex w-full cursor-pointer items-center justify-between rounded-xl px-3 py-2 text-left transition-colors hover:bg-purple-500/20"
+                        className={`flex w-full cursor-pointer items-center justify-between rounded-xl px-3 py-2 text-left transition-colors hover:bg-sand ${
+                          idx === activeSearchIndex ? 'bg-sand' : ''
+                        }`}
                       >
                         <div className="min-w-0">
                           <p className="truncate text-xs font-bold text-ink">
@@ -443,7 +497,9 @@ export function DashboardView({
                   ))}
                 </ul>
               ) : (
-                <p className="px-3 py-2 text-xs text-slatefine">{t('dashboard.nothingFound')}</p>
+                <p id="dashboard-search-listbox" role="status" className="px-3 py-2 text-xs text-slatefine">
+                  {t('dashboard.nothingFound')}
+                </p>
               )}
             </div>
           )}
@@ -462,7 +518,7 @@ export function DashboardView({
               <Bell aria-hidden="true" className="size-4.5" />
               <span
                 aria-hidden="true"
-                className="absolute top-2.5 right-2.5 size-2 rounded-full bg-pink-500 ring-2 ring-[#151A42]"
+                className="absolute top-2.5 right-2.5 size-2 rounded-full bg-pink-500 ring-2 ring-paper"
               />
             </button>
 
@@ -484,7 +540,7 @@ export function DashboardView({
                       setShowNotifications(false);
                       onOpenOnboarding();
                     }}
-                    className="min-h-11 cursor-pointer rounded-xl bg-purple-500/25 px-3 py-1.5 text-xs font-bold text-brand-dark hover:bg-purple-500/35"
+                    className="min-h-11 cursor-pointer rounded-xl bg-brand-soft px-3 py-1.5 text-xs font-bold text-brand-dark hover:bg-brand/15"
                   >{t('dashboard.configure')}</button>
                   <button
                     type="button"
@@ -498,8 +554,8 @@ export function DashboardView({
 
           {/* Streak Pill */}
           <div className="flex h-11 shrink-0 items-center gap-1.5 rounded-2xl border border-hairline bg-paper px-2.5 sm:gap-2 sm:px-3.5">
-            <span className="grid size-7 place-items-center rounded-xl bg-gradient-to-br from-amber-400/25 to-orange-500/25 text-amber-400">
-              <Flame aria-hidden="true" className="size-4 fill-amber-400" />
+            <span className="grid size-7 place-items-center rounded-xl bg-gradient-to-br from-amber-400/25 to-orange-500/25 text-amber-600 dark:text-amber-400">
+              <Flame aria-hidden="true" className="size-4 fill-current" />
             </span>
             <div className="leading-tight">
               <p className="whitespace-nowrap text-xs font-extrabold text-ink">
@@ -841,9 +897,16 @@ export function DashboardView({
                             {pct}%
                           </span>
                         </div>
-                        <p className="mt-0.5 truncate text-[12px] font-medium text-slatefine">
-                          {done}/{formatCount(language, 'lesson', total)} · {isCurrent ? t('dashboard.activeCourse') : t('dashboard.mainCourse')}
-                        </p>
+                        <div className="mt-1 flex flex-wrap items-center gap-1.5 text-[12px] font-medium text-slatefine">
+                          <span className="whitespace-nowrap">
+                            {done}/{formatCount(language, 'lesson', total)}
+                          </span>
+                          {isCurrent && (
+                            <span className="inline-flex items-center rounded-full bg-brand-soft px-2 py-0.5 text-[12px] font-bold text-brand-dark">
+                              {t('dashboard.activeShort')}
+                            </span>
+                          )}
+                        </div>
                         {c.id === 'course_turkish_01' && (
                           <p
                             data-testid="turkish-dashboard-editorial-badge"
@@ -989,7 +1052,7 @@ export function DashboardView({
             className="cosmos-card fade-up stagger-2 p-5"
           >
             <div className="flex items-center gap-3.5">
-              <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-pink-500/25 via-purple-500/25 to-indigo-500/25 text-pink-300 ring-1 ring-pink-400/30">
+              <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-pink-500/25 via-purple-500/25 to-indigo-500/25 text-rose-600 dark:text-pink-300 ring-1 ring-pink-400/30">
                 <Target aria-hidden="true" className="size-6" />
               </span>
               <div className="min-w-0 flex-1">
@@ -1003,7 +1066,7 @@ export function DashboardView({
                       ? t('dynamic.lessonCompletion', { done: completed, total: requiredCount })
                       : t('dynamic.lessonCount', { count: 0 })}
                   </p>
-                  <span className="rounded-lg bg-purple-500/25 px-2 py-0.5 font-mono text-xs font-extrabold text-brand-dark">
+                  <span className="rounded-lg bg-brand-soft px-2 py-0.5 font-mono text-xs font-extrabold text-brand-dark">
                     {progressPct}%
                   </span>
                 </div>
@@ -1018,7 +1081,7 @@ export function DashboardView({
             </div>
 
             <div className="mt-3.5 flex flex-wrap items-center justify-between gap-1 border-t border-hairline pt-2 text-[12px] text-slatefine">
-              <span>{t('dashboard.dailyPlan')}{' '}{profile?.dailyMinutes ?? 15}{t('dashboard.min')}</span>
+              <span>{t('dashboard.dailyPlan')}{' '}{profile?.dailyMinutes ?? 15} {t('dashboard.min')}</span>
               <div className="flex flex-wrap items-center gap-1">
                 <button
                   type="button"
@@ -1073,7 +1136,7 @@ export function DashboardView({
           >
             <div className="flex items-center justify-between gap-2">
               <div className="flex items-center gap-2.5">
-                <Trophy aria-hidden="true" className="size-5 text-amber-400" />
+                <Trophy aria-hidden="true" className="size-5 text-amber-600 dark:text-amber-400" />
                 <h2
                   id="achievements-heading"
                   className="font-display text-base font-extrabold text-ink"
@@ -1120,7 +1183,11 @@ export function DashboardView({
                     ? t('dynamic.masteredTopics', { count: masteredSkillsCount })
                     : `${profile?.xp ?? 0} XP`}
                 </p>
-                <p className="text-[12px] text-slatefine">{t('dashboard.excellent')}</p>
+                <p className="text-[12px] text-slatefine">
+                  {masteredSkillsCount > 0 || (profile?.xp ?? 0) > 0
+                    ? t('dashboard.excellent')
+                    : t('dashboard.readyToStart')}
+                </p>
               </div>
             </div>
           </section>
@@ -1247,7 +1314,7 @@ export function DashboardView({
                 </div>
               )}
               {generationError && (
-                <p role="alert" className="text-xs text-rose-300">
+                <p role="alert" className="text-xs text-coral">
                   {generationError}
                 </p>
               )}
@@ -1284,7 +1351,7 @@ export function DashboardView({
                   cy="50"
                   r="40"
                   fill="none"
-                  stroke="rgba(255,255,255,0.08)"
+                  stroke="var(--color-muted)"
                   strokeWidth="10"
                 />
                 <circle

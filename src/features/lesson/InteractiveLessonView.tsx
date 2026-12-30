@@ -136,7 +136,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
 }) => {
   const { language: uiLanguage, t } = useTranslation();
   const language = toContentLanguage(uiLanguage);
-  const { activeCourse, activeCourseSkills } = useCourseStore();
+  const { activeCourse, activeCourseSkills, courses, selectCourseById } = useCourseStore();
   const { profile } = useLearnerStore();
   const { profile: account, isDemoMode } = useAuth();
   const {
@@ -191,6 +191,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const [localInputError, setLocalInputError] = useState<string | null>(null);
   const [hasSubmittedCurrent, setHasSubmittedCurrent] = useState<boolean>(false);
   const [help, setHelp] = useState<'tutor' | 'dictionary' | null>(null);
+  const [switchingCourse, setSwitchingCourse] = useState(false);
   const restoredSessionKey = useRef<string | null>(null);
   const textInputRef = useRef<HTMLInputElement | null>(null);
   const productiveInputRef = useRef<HTMLTextAreaElement | null>(null);
@@ -318,17 +319,43 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     );
   }
 
-  // Cross-course isolation: refuse to render a lesson from a different course.
+  // Cross-course isolation: refuse to render a lesson from a different course,
+  // while offering a 1-click switch to the lesson's subject.
   if (!activeCourse || isLessonCourseMismatch(currentLesson, activeCourse)) {
+    const targetCourse = courses.find((c) => c.id === currentLesson.courseId);
+    const targetCourseTitle = targetCourse ? getLocalizedCourseTitle(targetCourse, t) : null;
+    const handleSwitchToLessonCourse = async () => {
+      if (!targetCourse || switchingCourse) return;
+      setSwitchingCourse(true);
+      try {
+        await selectCourseById(targetCourse.id);
+      } finally {
+        setSwitchingCourse(false);
+      }
+    };
     return (
       <div className="max-w-md mx-auto px-4 py-16 text-center">
-        <Card className="p-8 border-amber-200 bg-amber-50/50 shadow-lg">
-          <div className="w-14 h-14 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center mx-auto mb-4">
+        <Card className="p-8 border-amber-200 dark:border-amber-800/50 bg-amber-50/50 dark:bg-amber-950/35 shadow-lg">
+          <div className="w-14 h-14 rounded-2xl bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300 flex items-center justify-center mx-auto mb-4">
             <BookOpen className="w-8 h-8" />
           </div>
           <h2 className="text-xl font-bold text-ink mb-2">{t('lesson.wrongCourse')}</h2>
           <p className="text-sm text-slatefine mb-6">{t('lesson.wrongCourseDescription')}</p>
-          <Button variant="primary" onClick={onBackToRoadmap}>{t('lesson.backRoadmap')}</Button>
+          <div className="flex flex-col gap-2.5">
+            {targetCourse && targetCourseTitle && (
+              <Button
+                variant="primary"
+                isLoading={switchingCourse}
+                onClick={() => void handleSwitchToLessonCourse()}
+                rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}
+              >
+                {t('lesson.switchCourseAndOpen', { course: targetCourseTitle })}
+              </Button>
+            )}
+            <Button variant={targetCourse ? 'outline' : 'primary'} onClick={onBackToRoadmap}>
+              {t('lesson.backRoadmap')}
+            </Button>
+          </div>
         </Card>
       </div>
     );
@@ -608,14 +635,14 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       )}
       {/* Honest disclosure when the AI edge function failed and a deterministic demo lesson is shown */}
       {currentLesson.isDeterministicFallback && (
-        <div className="p-4 bg-amber-50 border border-amber-200 rounded-2xl flex items-start gap-3">
-          <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
-          <div className="text-xs sm:text-sm text-amber-900 font-medium leading-relaxed">{t('lesson.demoNotice')}</div>
+        <div className="p-4 bg-amber-50 dark:bg-amber-950/35 border border-amber-200 dark:border-amber-800/50 rounded-2xl flex items-start gap-3">
+          <AlertTriangle className="w-5 h-5 text-amber-600 dark:text-amber-300 shrink-0 mt-0.5" />
+          <div className="text-xs sm:text-sm text-amber-900 dark:text-amber-200 font-medium leading-relaxed">{t('lesson.demoNotice')}</div>
         </div>
       )}
 
       {error && (
-        <div role="alert" className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-sm text-amber-900">
+        <div role="alert" className="p-4 bg-amber-50 dark:bg-amber-950/35 border border-amber-200 dark:border-amber-800/50 rounded-2xl text-sm text-amber-900 dark:text-amber-200">
           {error}
         </div>
       )}
@@ -695,7 +722,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                     <dt className="flex flex-wrap items-center gap-1.5 font-bold text-ink">
                       <span>{term.term}</span>
                       {term.symbol && <span className="rounded bg-brand/10 px-1.5 py-0.5 font-mono text-xs text-brand-dark">{term.symbol}</span>}
-                      {term.siUnit && <span className="rounded bg-emerald-50 px-1.5 py-0.5 font-mono text-xs text-emerald-700">[{term.siUnit}]</span>}
+                      {term.siUnit && <span className="rounded bg-emerald-50 dark:bg-emerald-950/35 px-1.5 py-0.5 font-mono text-xs text-emerald-800 dark:text-emerald-300">[{term.siUnit}]</span>}
                     </dt>
                     <dd className="mt-1 text-sm text-graphite">{term.meaning}</dd>
                     <dd className="mt-1 text-xs text-slatefine">EN: {term.en} · RU: {term.ru}</dd>
@@ -852,7 +879,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                           <li key={idx}>{st}</li>
                         ))}
                       </ol>
-                      <p className="inline-block rounded-xl bg-emerald-50 px-3 py-1.5 font-mono text-xs font-bold text-emerald-800 border border-emerald-200">
+                      <p className="inline-block rounded-xl bg-emerald-50 dark:bg-emerald-950/35 px-3 py-1.5 font-mono text-xs font-bold text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/50">
                         {t('lesson.answerLabel')} {we.resultText ?? we.answer}
                       </p>
                     </article>
@@ -880,7 +907,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
               <div className="min-w-0 p-4 sm:p-6 bg-navy text-white rounded-xl border border-slate-700/80 space-y-4 shadow-md">
                 <div className="min-w-0 text-center space-y-1">
                   <span className="font-mono text-[12px] text-slate-400 uppercase tracking-widest font-bold">{t('lesson.formula')}</span>
-                  <div className="max-w-full overflow-x-auto text-xl sm:text-3xl font-mono font-bold text-path py-1">
+                  <div className="max-w-full overflow-x-auto text-xl sm:text-3xl font-mono font-bold text-cyan-300 py-1">
                     <Formula source={currentStep.formulaData.latex} display />
                   </div>
                   <p className="text-xs text-slate-300">{currentStep.formulaData.description}</p>
@@ -1616,7 +1643,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                             className="space-y-2 rounded-2xl border border-amber-500/40 bg-amber-500/10 px-4 py-3 text-xs sm:text-sm"
                           >
                             <div className="flex flex-wrap items-center justify-between gap-2">
-                              <span className="inline-flex items-center gap-1.5 font-extrabold text-[#FCD34D]">
+                              <span className="inline-flex items-center gap-1.5 font-extrabold text-amber-800 dark:text-amber-200">
                                 <AlertTriangle className="size-4 shrink-0" aria-hidden="true" />
                                 {t('lesson.repeatedMistakeTitle', { count: consecutiveMistakes })}
                               </span>
@@ -1666,7 +1693,22 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
 
                 {/* Quiz Submission Button */}
                 {!showNeedsVariantGate && (
-                <div className="sticky bottom-0 z-10 -mx-4 -mb-4 flex justify-end rounded-b-xl border-t border-hairline bg-paper/95 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur sm:-mx-7 sm:-mb-7 sm:px-7">
+                <div className="sticky bottom-0 z-10 -mx-4 -mb-4 flex flex-wrap items-center justify-between gap-2 rounded-b-xl border-t border-hairline bg-paper/95 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur sm:-mx-7 sm:-mb-7 sm:px-7">
+                  {currentStepIndex > 0 ? (
+                    <Button
+                      variant="ghost"
+                      size="md"
+                      onClick={prevStep}
+                      disabled={isEvaluatingAnswer || isCompletingLesson}
+                      leftIcon={<ArrowLeft className="w-4 h-4" />}
+                      className="min-h-11"
+                    >
+                      {t('lesson.previous')}
+                    </Button>
+                  ) : (
+                    <span />
+                  )}
+                  <div className="flex flex-1 flex-wrap items-center justify-end gap-3 sm:flex-initial">
                   {isCompleted && !showCompletionModal ? (
                     <Button
                       data-testid="finish-lesson-btn"
@@ -1724,6 +1766,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       )}
                     </div>
                   )}
+                  </div>
                 </div>
                 )}
               </div>
@@ -2005,7 +2048,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       {weakDomains.length > 0 && (
                         <p className="rounded-lg border border-amber/40 bg-amber/12 px-3 py-2 text-xs font-medium text-ink">
                           {t('lesson.physicsRecommendReview')}{' '}
-                          <span className="font-bold text-amber-300">
+                          <span className="font-bold text-amber-800 dark:text-amber-200">
                             {weakDomains
                               .map((d) => {
                                 const info = PHYSICS_DOMAIN_LABELS[d.domainId];

@@ -1,7 +1,51 @@
 // Learner notification feed: pure reducer + a tiny shared store so several
 // mounted bells (desktop sidebar + mobile header) share one poller and one
 // request stream. Nothing here ever loops over users: the server fans out.
+import { formatCount } from '@/core/locales/pluralize';
+import type { Language } from '@/core/preferences/preferences';
 import type { MyNotification } from '@/features/admin-platform/types';
+
+const RELATIVE_LOCALE_TAG: Record<Language, string> = {
+  uz: 'uz-UZ',
+  ru: 'ru-RU',
+  en: 'en-US',
+};
+
+const JUST_NOW_COPY: Record<Language, string> = {
+  uz: 'hozirgina',
+  ru: 'только что',
+  en: 'just now',
+};
+
+const AGO_SUFFIX: Record<Language, string> = {
+  uz: 'oldin',
+  ru: 'назад',
+  en: 'ago',
+};
+
+export function formatNotificationRelative(
+  iso: string | null | undefined,
+  language: Language,
+  nowMs = Date.now(),
+): string {
+  if (!iso) return '—';
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return '—';
+  const diffSec = Math.floor((nowMs - date.getTime()) / 1000);
+  if (diffSec < 60) return JUST_NOW_COPY[language] ?? JUST_NOW_COPY.uz;
+  const suffix = AGO_SUFFIX[language] ?? AGO_SUFFIX.uz;
+  const diffMin = Math.floor(diffSec / 60);
+  if (diffMin < 60) return `${formatCount(language, 'minuteAgo', diffMin)} ${suffix}`;
+  const diffHr = Math.floor(diffMin / 60);
+  if (diffHr < 24) return `${formatCount(language, 'hour', diffHr)} ${suffix}`;
+  const diffDay = Math.floor(diffHr / 24);
+  if (diffDay < 30) return `${formatCount(language, 'day', diffDay)} ${suffix}`;
+  return new Intl.DateTimeFormat(RELATIVE_LOCALE_TAG[language] ?? 'uz-UZ', {
+    day: '2-digit',
+    month: 'short',
+    year: 'numeric',
+  }).format(date);
+}
 
 export const POLL_INTERVAL_MS = 120_000;
 export const FEED_LIMIT = 20;

@@ -320,7 +320,7 @@
             "captions": "/lesson-media/turkish/video_tr_a1.vtt",
             "posterImage": "/lesson-media/turkish/scene_istanbul_ferry.png",
             "posterAlt": "Istanbul Bosfor paromida quyoshli tong va ikki suhbatdoshning salomlashish sahnasi.",
-            "transcript": "Emel: Merhaba! Hoş geldiniz. Benim adım Emel.\nAhmet: Merhaba Emel! Hoş bulduk. Ben Sardor. Nasılsınız?\nEmel: Teşekkür ederim, iyiyim. Siz nasılsınız?\nAhmet: Ben de iyiyim, sağ olun. Tanıştığımıza memnun oldum!\nEmel: Ben de memnun oldum. Görüşürüz!",
+            "transcript": "Emel: Merhaba! Hoş geldiniz. Benim adım Emel.\nSardor: Merhaba Emel! Hoş bulduk. Ben Sardor. Nasılsınız?\nEmel: Teşekkür ederim, iyiyim. Siz nasılsınız?\nSardor: Ben de iyiyim, sağ olun. Tanıştığımıza memnun oldum!\nEmel: Ben de memnun oldum. Görüşürüz!",
             "durationSeconds": 31.4,
             "reviewStatus": "approved"
           }
@@ -333,8 +333,8 @@
           "titleRu": "2. LISTEN · Живой турецкий диалог и произношение",
           "subtitle": "Tabiiy tezlikda tinglang va har bir qatorni solishtiring",
           "subtitleRu": "Слушайте в естественном темпе и сверяйте перевод",
-          "content": "Emel: Merhaba! Hoş geldiniz. Benim adım Emel. — Salom! Xush kelibsiz. Mening ismim Emel.\nAhmet: Merhaba Emel! Hoş bulduk. Ben Sardor. Nasılsınız? — Salom Emel! Xush ko‘rdik. Men Sardorman. Qalaysiz?\nEmel: Teşekkür ederim, iyiyim. Siz nasılsınız? — Rahmat, yaxshiman. Siz qalaysiz?\nAhmet: Ben de iyiyim, sağ olun. Tanıştığımıza memnun oldum! — Men ham yaxshiman, sog‘ bo‘ling. Tanishganimizdan xursandman!\nEmel: Ben de memnun oldum. Görüşürüz! — Men ham xursandman. Ko‘rishguncha!",
-          "contentRu": "Emel: Merhaba! Hoş geldiniz. Benim adım Emel. — Здравствуйте! Добро пожаловать. Меня зовут Эмель.\nAhmet: Merhaba Emel! Hoş bulduk. Ben Sardor. Nasılsınız? — Здравствуйте, Эмель! Рад встрече. Я Сардор. Как вы?\nEmel: Teşekkür ederim, iyiyim. Siz nasılsınız? — Спасибо, хорошо. А вы как?\nAhmet: Ben de iyiyim, sağ olun. Tanıştığımıza memnun oldum! — Я тоже хорошо, благодарю. Очень приятно познакомиться!\nEmel: Ben de memnun oldum. Görüşürüz! — Мне тоже приятно. До встречи!",
+          "content": "Emel: Merhaba! Hoş geldiniz. Benim adım Emel. — Salom! Xush kelibsiz. Mening ismim Emel.\nSardor: Merhaba Emel! Hoş bulduk. Ben Sardor. Nasılsınız? — Salom Emel! Xush ko‘rdik. Men Sardorman. Qalaysiz?\nEmel: Teşekkür ederim, iyiyim. Siz nasılsınız? — Rahmat, yaxshiman. Siz qalaysiz?\nSardor: Ben de iyiyim, sağ olun. Tanıştığımıza memnun oldum! — Men ham yaxshiman, sog‘ bo‘ling. Tanishganimizdan xursandman!\nEmel: Ben de memnun oldum. Görüşürüz! — Men ham xursandman. Ko‘rishguncha!",
+          "contentRu": "Emel: Merhaba! Hoş geldiniz. Benim adım Emel. — Здравствуйте! Добро пожаловать. Меня зовут Эмель.\nSardor: Merhaba Emel! Hoş bulduk. Ben Sardor. Nasılsınız? — Здравствуйте, Эмель! Рад встрече. Я Сардор. Как вы?\nEmel: Teşekkür ederim, iyiyim. Siz nasılsınız? — Спасибо, хорошо. А вы как?\nSardor: Ben de iyiyim, sağ olun. Tanıştığımıza memnun oldum! — Я тоже хорошо, благодарю. Очень приятно познакомиться!\nEmel: Ben de memnun oldum. Görüşürüz! — Мне тоже приятно. До встречи!",
           "media": {
             "id": "audio_tr_a1_01",
             "kind": "audio",
@@ -343,7 +343,7 @@
             "titleUz": "Jonli dialog: Turk alifbosi, talaffuz va salomlashish",
             "titleRu": "Живой диалог: Турецкий алфавит, произношение и приветствия",
             "source": "/lesson-media/turkish/audio_tr_a1_01.mp3",
-            "transcript": "Emel: Merhaba! Hoş geldiniz. Benim adım Emel.\nAhmet: Merhaba Emel! Hoş bulduk. Ben Sardor. Nasılsınız?\nEmel: Teşekkür ederim, iyiyim. Siz nasılsınız?\nAhmet: Ben de iyiyim, sağ olun. Tanıştığımıza memnun oldum!\nEmel: Ben de memnun oldum. Görüşürüz!",
+            "transcript": "Emel: Merhaba! Hoş geldiniz. Benim adım Emel.\nSardor: Merhaba Emel! Hoş bulduk. Ben Sardor. Nasılsınız?\nEmel: Teşekkür ederim, iyiyim. Siz nasılsınız?\nSardor: Ben de iyiyim, sağ olun. Tanıştığımıza memnun oldum!\nEmel: Ben de memnun oldum. Görüşürüz!",
             "durationSeconds": 29.864,
             "posterImage": "/lesson-media/turkish/scene_istanbul_ferry.png",
             "posterAlt": "Istanbul Bosfor paromida quyoshli tong va ikki suhbatdoshning salomlashish sahnasi.",

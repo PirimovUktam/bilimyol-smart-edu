@@ -54,7 +54,14 @@ const normalizeQuestionType = (rawType: unknown): QuestionType | undefined =>
     ? (rawType as QuestionType)
     : undefined;
 
-export const sanitizeQuestion = (raw: any, courseId: string, skillId: string): Question => {
+export const sanitizeQuestion = (
+  raw: any,
+  courseId: string,
+  skillId: string,
+  shouldNormalizeUzbek = true,
+): Question => {
+  const formatText = (value: string) =>
+    shouldNormalizeUzbek ? updatedCourseText(value, courseId) : value;
   const questionType = normalizeQuestionType(raw.questionType || raw.question_type);
   const evaluationMode =
     (raw.evaluationMode || raw.evaluation_mode) === 'self_assessed' ||
@@ -93,7 +100,7 @@ export const sanitizeQuestion = (raw: any, courseId: string, skillId: string): Q
       ? { cefrLevel: raw.cefrLevel || raw.cefr_level }
       : {}),
     ...(typeof raw.topic === 'string' ? { topic: raw.topic } : {}),
-    text: updatedCourseText(raw.text, courseId),
+    text: formatText(raw.text),
     ...(typeof (raw.textRu || raw.text_ru) === 'string' ? { textRu: raw.textRu || raw.text_ru } : {}),
     contextSnippet: raw.contextSnippet || raw.context_snippet || undefined,
     questionType,
@@ -101,7 +108,7 @@ export const sanitizeQuestion = (raw: any, courseId: string, skillId: string): Q
     formulaLatex: raw.formulaLatex || raw.formula_latex || undefined,
     audioSimText: raw.audioSimText || raw.audio_sim_text || undefined,
     audioSimSpeaker: raw.audioSimSpeaker || raw.audio_sim_speaker || undefined,
-    options: Array.isArray(raw.options) ? raw.options.map((text: string) => updatedCourseText(text, courseId)) : [],
+    options: Array.isArray(raw.options) ? raw.options.map((text: string) => formatText(text)) : [],
     ...(Array.isArray(raw.optionsRu || raw.options_ru)
       ? { optionsRu: (raw.optionsRu || raw.options_ru).filter((item: unknown): item is string => typeof item === 'string') }
       : {}),
@@ -134,7 +141,7 @@ export const sanitizeQuestion = (raw: any, courseId: string, skillId: string): Q
       : {}),
     explanation: '',
     wrongFeedback: typeof (raw.wrongFeedback || raw.wrong_feedback) === 'string'
-      ? updatedCourseText(raw.wrongFeedback || raw.wrong_feedback, courseId)
+      ? formatText(raw.wrongFeedback || raw.wrong_feedback)
       : undefined,
     wrongFeedbackRu: typeof (raw.wrongFeedbackRu || raw.wrong_feedback_ru) === 'string'
       ? (raw.wrongFeedbackRu || raw.wrong_feedback_ru)
@@ -155,7 +162,13 @@ const isValidReinforcementShape = (q: Question | undefined): q is Question => {
   return Array.isArray(q.options) && q.options.length >= 2;
 };
 
-const sanitizeFlashcards = (raw: unknown, courseId = 'course_eng_01'): LessonFlashcard[] | undefined => {
+const sanitizeFlashcards = (
+  raw: unknown,
+  courseId = 'course_eng_01',
+  shouldNormalizeUzbek = true,
+): LessonFlashcard[] | undefined => {
+  const formatText = (value: string) =>
+    shouldNormalizeUzbek ? updatedCourseText(value, courseId) : value;
   if (!Array.isArray(raw)) return undefined;
   const valid: LessonFlashcard[] = [];
   for (const item of raw) {
@@ -178,14 +191,14 @@ const sanitizeFlashcards = (raw: unknown, courseId = 'course_eng_01'): LessonFla
     valid.push({
       id: card.id,
       front: card.front,
-      backUz: updatedCourseText(card.backUz, courseId),
+      backUz: formatText(card.backUz),
       backRu: card.backRu,
       ...(typeof card.ipa === 'string' ? { ipa: card.ipa } : {}),
       ...(typeof card.ipaAmE === 'string' ? { ipaAmE: card.ipaAmE } : {}),
       ...(typeof card.partOfSpeech === 'string' ? { partOfSpeech: card.partOfSpeech } : {}),
       ...(typeof card.cefrLevel === 'string' ? { cefrLevel: card.cefrLevel } : {}),
       example: card.example,
-      exampleUz: updatedCourseText(card.exampleUz, courseId),
+      exampleUz: formatText(card.exampleUz),
       exampleRu: card.exampleRu,
       ...(audioSrc ? { audioSrc } : {}),
       ...(imageSrc ? { imageSrc } : {}),
@@ -201,27 +214,35 @@ const sanitizeFlashcards = (raw: unknown, courseId = 'course_eng_01'): LessonFla
   return valid.length > 0 ? valid : undefined;
 };
 
-const sanitizeSteps = (steps: unknown, courseId: string, skillId: string, fallbackQuestion?: Question): Lesson['steps'] => {
+const sanitizeSteps = (
+  steps: unknown,
+  courseId: string,
+  skillId: string,
+  fallbackQuestion?: Question,
+  shouldNormalizeUzbek = true,
+): Lesson['steps'] => {
   if (!Array.isArray(steps)) return [];
+  const formatText = (value: string) =>
+    shouldNormalizeUzbek ? updatedCourseText(value, courseId) : value;
   return steps.map((step: any, index) => {
     const rawQuestion = step.interactiveQuestion || step.interactive_question;
     return {
       id: step.id,
       stepNumber: step.stepNumber ?? step.step_number ?? index + 1,
       type: step.type,
-      title: updatedCourseText(step.title, courseId),
+      title: formatText(step.title),
       ...(typeof (step.titleRu || step.title_ru) === 'string' ? { titleRu: step.titleRu || step.title_ru } : {}),
-      subtitle: step.subtitle && updatedCourseText(step.subtitle, courseId),
+      subtitle: step.subtitle && formatText(step.subtitle),
       ...(typeof (step.subtitleRu || step.subtitle_ru) === 'string' ? { subtitleRu: step.subtitleRu || step.subtitle_ru } : {}),
-      content: step.content && updatedCourseText(step.content, courseId),
+      content: step.content && formatText(step.content),
       ...(typeof (step.contentRu || step.content_ru) === 'string' ? { contentRu: step.contentRu || step.content_ru } : {}),
-      highlightNotes: (step.highlightNotes || step.highlight_notes)?.map((text: string) => updatedCourseText(text, courseId)),
+      highlightNotes: (step.highlightNotes || step.highlight_notes)?.map((text: string) => formatText(text)),
       ...(Array.isArray(step.highlightNotesRu || step.highlight_notes_ru)
         ? { highlightNotesRu: step.highlightNotesRu || step.highlight_notes_ru }
         : {}),
       formulaData: step.formulaData || step.formula_data,
       visualModelData: step.visualModelData || step.visual_model_data,
-      flashcards: sanitizeFlashcards(step.flashcards, courseId),
+      flashcards: sanitizeFlashcards(step.flashcards, courseId, shouldNormalizeUzbek),
       masteryCheckpoint: step.masteryCheckpoint === 'application' || step.masteryCheckpoint === 'retrieval'
         ? step.masteryCheckpoint : undefined,
       computerVisual: step.computerVisual && typeof step.computerVisual === 'object'
@@ -250,7 +271,7 @@ const sanitizeSteps = (steps: unknown, courseId: string, skillId: string, fallba
         : undefined,
       media: readApprovedLessonMedia(step.media),
       interactiveQuestion: rawQuestion
-        ? sanitizeQuestion(rawQuestion, courseId, skillId)
+        ? sanitizeQuestion(rawQuestion, courseId, skillId, shouldNormalizeUzbek)
         : (step.type === 'interactive_question' || index === steps.length - 1) ? fallbackQuestion : undefined,
     };
   });
@@ -280,22 +301,27 @@ function isPhysicsLessonContent(value: unknown): value is NonNullable<Lesson['ph
 /** Maps safe views without inventing unscorable synthetic question ids. */
 export function mapLearnerLesson(row: any): Lesson {
   if (row.is_locked === true) throw new LocalizedError('lesson.prerequisites');
+  const rowLanguage = typeof row.language === 'string' ? row.language.trim().toLowerCase() : undefined;
+  const shouldNormalizeUzbek = !rowLanguage || rowLanguage === 'uz';
+  const formatText = (value: string) =>
+    shouldNormalizeUzbek ? updatedCourseText(value, row.course_id) : value;
   const firstQuestion = Array.isArray(row.questions) && row.questions.length > 0
-    ? sanitizeQuestion(row.questions[0], row.course_id, row.skill_id) : undefined;
-  const steps = sanitizeSteps(row.steps, row.course_id, row.skill_id, firstQuestion);
+    ? sanitizeQuestion(row.questions[0], row.course_id, row.skill_id, shouldNormalizeUzbek) : undefined;
+  const steps = sanitizeSteps(row.steps, row.course_id, row.skill_id, firstQuestion, shouldNormalizeUzbek);
   const rawReinf = row.reinforcement_exercise || row.reinforcementExercise;
   const reinforcementExercise = rawReinf
-    ? sanitizeQuestion(rawReinf, row.course_id, row.skill_id)
+    ? sanitizeQuestion(rawReinf, row.course_id, row.skill_id, shouldNormalizeUzbek)
     : firstQuestion || steps.find((step) => step.interactiveQuestion)?.interactiveQuestion;
   if (!isValidReinforcementShape(reinforcementExercise)) {
     throw new Error('Darsning serverda baholanadigan savoli topilmadi.');
   }
   const rawAlt = row.alternate_exercise || row.alternateExercise;
-  const alternateExercise = rawAlt ? sanitizeQuestion(rawAlt, row.course_id, row.skill_id) : undefined;
-  return normalizeUzbekData({
+  const alternateExercise = rawAlt ? sanitizeQuestion(rawAlt, row.course_id, row.skill_id, shouldNormalizeUzbek) : undefined;
+  const mapped: Lesson = {
     id: row.id,
     courseId: row.course_id,
     skillId: row.skill_id,
+    ...(rowLanguage ? { language: rowLanguage } : {}),
     ...(typeof (row.skill_domain || row.skillDomain) === 'string' ? { skillDomain: row.skill_domain || row.skillDomain } : {}),
     ...(typeof (row.communicative_focus || row.communicativeFocus) === 'string'
       ? { communicativeFocus: row.communicative_focus || row.communicativeFocus }
@@ -310,10 +336,10 @@ export function mapLearnerLesson(row: any): Lesson {
       ? { canDoObjectiveRu: row.can_do_objective_ru || row.canDoObjectiveRu }
       : {}),
     ...(Array.isArray(row.prerequisites) ? { prerequisites: row.prerequisites } : {}),
-    title: updatedCourseText(row.title, row.course_id),
+    title: formatText(row.title),
     ...(typeof (row.title_ru || row.titleRu) === 'string' ? { titleRu: row.title_ru || row.titleRu } : {}),
     estimatedMinutes: row.estimated_minutes || 15,
-    summary: updatedCourseText(row.summary || '', row.course_id),
+    summary: formatText(row.summary || ''),
     ...(typeof (row.summary_ru || row.summaryRu) === 'string' ? { summaryRu: row.summary_ru || row.summaryRu } : {}),
     steps,
     ...(isComputerLessonContent(row.computer_content)
@@ -346,7 +372,8 @@ export function mapLearnerLesson(row: any): Lesson {
       return src === 'ai' || src === 'human' ? { translationSource: src as 'human' | 'ai' } : {};
     })()),
     ...(row.metadata && typeof row.metadata === 'object' ? { metadata: row.metadata } : {}),
-  }, row.course_id);
+  };
+  return shouldNormalizeUzbek ? normalizeUzbekData(mapped, row.course_id) : mapped;
 }
 
 export class SupabaseLessonRepository implements ILessonRepository {
@@ -511,7 +538,11 @@ export class SupabaseLessonRepository implements ILessonRepository {
     // `generated_lessons` table is exclusively the Edge Function's
     // responsibility (service_role) — clients must never write the shared
     // cache, otherwise one learner could poison content for everyone.
-    const normalized = normalizeUzbekData({ ...lesson }, lesson.courseId);
+    const lessonLanguage = typeof lesson.language === 'string' ? lesson.language.trim().toLowerCase() : undefined;
+    const shouldNormalizeUzbek = !lessonLanguage || lessonLanguage === 'uz';
+    const normalized = shouldNormalizeUzbek
+      ? normalizeUzbekData({ ...lesson }, lesson.courseId)
+      : { ...lesson };
     this.localGeneratedLessons.set(lesson.id, normalized);
     if (isDemoRuntimeActive() || !isSupabaseConfigured) {
       await (await this.demoRepository()).saveLesson(normalized);

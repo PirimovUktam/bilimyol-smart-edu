@@ -112,9 +112,24 @@ function loadStarterJson(lessonId: string): Promise<Lesson | null> {
         normalizeUzbekData((m.default ?? m) as unknown as Lesson, 'course_physics_01'),
       );
     case 'lesson_tr_a1_01':
-      return import('../../../content/demo/starter-turkish.json').then((m) =>
-        normalizeUzbekData((m.default ?? m) as unknown as Lesson, 'course_turkish_01'),
-      );
+      return import('../../../content/demo/starter-turkish.json').then((m) => {
+        const lesson = normalizeUzbekData((m.default ?? m) as unknown as Lesson, 'course_turkish_01');
+        const fixSardorSpeaker = (text: string) =>
+          text
+            .replace(/Ahmet: Merhaba Emel! Hoş bulduk\. Ben Sardor\./g, 'Sardor: Merhaba Emel! Hoş bulduk. Ben Sardor.')
+            .replace(/Ahmet: Ben de iyiyim, sağ olun\./g, 'Sardor: Ben de iyiyim, sağ olun.');
+        return {
+          ...lesson,
+          steps: lesson.steps.map((step) => ({
+            ...step,
+            content: fixSardorSpeaker(step.content),
+            ...(typeof step.contentRu === 'string' ? { contentRu: fixSardorSpeaker(step.contentRu) } : {}),
+            ...(step.media && 'transcript' in step.media && typeof step.media.transcript === 'string'
+              ? { media: { ...step.media, transcript: fixSardorSpeaker(step.media.transcript) } }
+              : {}),
+          })),
+        };
+      });
     default:
       return Promise.resolve(null);
   }

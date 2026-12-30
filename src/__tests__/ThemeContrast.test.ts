@@ -30,6 +30,8 @@ const themes = [
 ];
 
 const textAllSurfaces = ['ink', 'graphite', 'slatefine', 'brand-dark', 'path'] as const;
+const statusTextTokens = ['coral', 'mint'] as const;
+const lightStatusSurfaces = ['paper', 'canvas', 'sand'] as const;
 const surfaces = ['paper', 'canvas', 'sand', 'brand-soft'] as const;
 const neutralSurfaces = ['paper', 'canvas'] as const;
 const tintedSurfaces = ['sand', 'brand-soft'] as const;
@@ -41,6 +43,14 @@ describe('theme contrast', () => {
         for (const surface of surfaces) {
           it(`${ink} on ${surface} >= 4.5`, () => {
             expect(contrast(t[ink], t[surface])).toBeGreaterThanOrEqual(4.5);
+          });
+        }
+      }
+      const statusSurfaces = name === 'light' ? lightStatusSurfaces : neutralSurfaces;
+      for (const token of statusTextTokens) {
+        for (const surface of statusSurfaces) {
+          it(`${token} on ${surface} >= 4.5`, () => {
+            expect(contrast(t[token], t[surface])).toBeGreaterThanOrEqual(4.5);
           });
         }
       }

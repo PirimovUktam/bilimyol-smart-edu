@@ -91,10 +91,10 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
       />
 
       <div className="grid grid-cols-2 gap-2 sm:gap-4 xl:grid-cols-4">
-        <Stat icon={Clock} tone="bg-indigo-50 text-brand" label={t('progress.studyTime')} value={totals ? t('dynamic.minutes', { count: totals.minutes }) : '—'} index={0} />
+        <Stat icon={Clock} tone="bg-indigo-50 dark:bg-indigo-950/40 text-brand" label={t('progress.studyTime')} value={totals ? t('dynamic.minutes', { count: totals.minutes }) : '—'} index={0} />
         <Stat icon={BookOpenCheck} tone="bg-sand text-emerald-800 dark:text-emerald-300" label={t('progress.completedLessons')} value={String(completed.size)} index={1} />
-        <Stat icon={Flame} tone="bg-amber-50 text-amber-600" label={t('progress.streak')} value={t('dynamic.days', { count: profile?.streakDays ?? 0 })} index={2} />
-        <Stat icon={Zap} tone="bg-sky-50 text-path" label={t('progress.xp')} value={String(profile?.xp ?? 0)} index={3} />
+        <Stat icon={Flame} tone="bg-amber-50 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300" label={t('progress.streak')} value={t('dynamic.days', { count: profile?.streakDays ?? 0 })} index={2} />
+        <Stat icon={Zap} tone="bg-sky-50 dark:bg-sky-950/40 text-path" label={t('progress.xp')} value={String(profile?.xp ?? 0)} index={3} />
       </div>
 
       {/* Ota-onalar uchun haftalik hisobot (Malika, Rustam) */}
@@ -119,7 +119,7 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
           </div>
           <div className="rounded-2xl border border-hairline bg-canvas/60 p-3">
             <p className="text-[12px] font-bold text-slatefine">{t('progress.parentReportStreak')}</p>
-            <p className="mt-1 font-mono text-base font-extrabold text-amber-600">{t('dynamic.days', { count: profile?.streakDays ?? 0 })}</p>
+            <p className="mt-1 font-mono text-base font-extrabold text-amber-700 dark:text-amber-300">{t('dynamic.days', { count: profile?.streakDays ?? 0 })}</p>
           </div>
         </div>
       </Card>
@@ -149,7 +149,9 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
             <div className="rounded-2xl border border-hairline bg-canvas/60 p-3">
               <p className="text-[12px] font-bold text-slatefine">{t('adaptive.baselineScore')} → {t('adaptive.currentScore')}</p>
               <p className="mt-1 font-mono text-base font-extrabold text-ink">
-                {effectiveness.baselineScore}% → {effectiveness.currentScore}%
+                {effectiveness.baselineScore === 0 && effectiveness.currentScore === 0
+                  ? '0%'
+                  : `${effectiveness.baselineScore}% → ${effectiveness.currentScore}%`}
               </p>
             </div>
             <div className="rounded-2xl border border-hairline bg-canvas/60 p-3">
@@ -268,7 +270,11 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
               <p className="heading text-4xl font-extrabold text-ink">{accuracy}%</p>
               <Progress value={accuracy} ariaLabel={t('progress.accuracyDescription')} tone="emerald" />
               <p className="text-sm font-medium text-slatefine">
-                {totals?.questions}{' '}{t('progress.outOf')}{' '}{totals?.correct}{' '}{t('progress.correct')}</p>
+                {t('progress.accuracySummary', {
+                  total: totals?.questions ?? 0,
+                  correct: totals?.correct ?? 0,
+                })}
+              </p>
             </div>
           )}
         </Card>
@@ -361,7 +367,9 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
                 <span
                   className={
                     'grid size-11 place-items-center rounded-2xl ' +
-                    (earned ? 'bg-amber-50 text-amber-600' : 'bg-slate-100 text-faint')
+                    (earned
+                      ? 'bg-amber-50 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300'
+                      : 'bg-slate-100 dark:bg-sand text-faint')
                   }
                 >
                   <Trophy aria-hidden="true" className="size-5" />

@@ -517,7 +517,7 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
                 <label htmlFor="login-password" className="text-sm font-bold">{t('auth.password')}</label>
                 <button
                   type="button"
-                  className="cursor-pointer text-xs font-bold text-brand-dark hover:underline"
+                  className="inline-flex min-h-11 cursor-pointer items-center text-xs font-bold text-brand-dark hover:underline"
                   onClick={onNavigateForgotPassword}
                 >
                   {t('auth.forgot')}
@@ -594,7 +594,7 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
             {t('auth.noAccount')}{' '}
             <button
               type="button"
-              className="cursor-pointer font-bold text-brand-dark hover:underline"
+              className="inline-flex min-h-11 cursor-pointer items-center font-bold text-brand-dark hover:underline"
               onClick={onNavigateRegister}
             >
               {t('auth.register')}

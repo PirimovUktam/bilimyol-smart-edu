@@ -113,7 +113,7 @@ export function WelcomeView({ onRegister, onLogin, onGame }: { onRegister: () =>
         </ol>
         <p className="mt-5 flex items-center gap-2 text-xs font-semibold text-slatefine sm:text-sm">
           <Check aria-hidden="true" className="size-4 shrink-0 text-mint" />
-          {t('adaptive.cycleSubtitle')} · Explainable AI
+          {t('adaptive.cycleSubtitle')} · {t('adaptive.xaiShort')}
         </p>
       </section>
     </div>

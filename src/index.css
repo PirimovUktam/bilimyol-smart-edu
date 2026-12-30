@@ -386,8 +386,8 @@
   inset: auto 0 0;
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 4px;
-  padding: 0.4rem 0.5rem max(0.4rem, env(safe-area-inset-bottom));
+  gap: 2px;
+  padding: 0.4rem 0.25rem max(0.4rem, env(safe-area-inset-bottom));
   background: rgba(11, 14, 41, 0.96);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
@@ -412,7 +412,7 @@
   min-height: 2.875rem;
   min-width: 0;
   overflow: hidden;
-  padding-inline: 0.125rem;
+  padding-inline: 0.0625rem;
   display: grid;
   place-content: center;
   justify-items: center;

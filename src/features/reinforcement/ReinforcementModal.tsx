@@ -514,9 +514,9 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                         disabled={isUpdating || isLockedAfterMistake}
                         className={`p-4 rounded-xl border text-left font-mono font-bold text-sm transition-all cursor-pointer flex items-center justify-between ${
                           isCorrectOption
-                            ? 'border-mint/50 bg-mint/10 ring-2 ring-mint/30 text-[#6EE7B7]'
+                            ? 'border-mint/50 bg-mint/10 ring-2 ring-mint/30 text-emerald-800 dark:text-emerald-300'
                             : isWrongPick
-                            ? 'border-coral/50 bg-coral/10 ring-2 ring-coral/25 text-[#FDA4AF]'
+                            ? 'border-coral/50 bg-coral/10 ring-2 ring-coral/25 text-rose-700 dark:text-rose-300'
                             : isSelected
                             ? 'border-brand ring-2 ring-brand/40 bg-sand shadow-xs text-ink'
                             : 'border-hairline bg-canvas hover:border-brand/40 hover:bg-paper text-graphite'
@@ -629,7 +629,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
               className="text-center space-y-6 py-4 pt-2"
             >
               <div className="w-16 h-16 rounded-2xl bg-navy text-white flex items-center justify-center mx-auto shadow-lg">
-                <CheckCircle2 className="w-8 h-8 text-mint stroke-[2.5]" />
+                <CheckCircle2 className="w-8 h-8 text-emerald-300 stroke-[2.5]" />
               </div>
 
               <div className="space-y-1">
@@ -643,24 +643,24 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
               {/* Score Transition Banner */}
               <div className="p-6 bg-navy rounded-xl text-white space-y-4 max-w-md mx-auto shadow-xl border border-slate-800">
                 <div className="flex items-center justify-between font-mono text-xs">
-                  <span className="text-slate-400">{t('assessment.mastery')}</span>
-                  <span className="font-bold px-2 py-0.5 rounded bg-emerald-500/20 text-mint border border-emerald-500/30">
+                  <span className="text-slate-300">{t('assessment.mastery')}</span>
+                  <span className="font-bold px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
                     +{scoreTransition ? Math.max(0, scoreTransition.newScore - scoreTransition.oldScore) : 0}{t('assessment.growth')}</span>
                 </div>
 
                 <div className="flex items-center justify-center gap-6">
                   <div className="text-center font-mono">
-                    <span className="text-[12px] text-slate-400 block mb-0.5 uppercase tracking-wider">{t('assessment.previous')}</span>
-                    <span className="text-2xl font-bold text-coral line-through">
+                    <span className="text-[12px] text-slate-300 block mb-0.5 uppercase tracking-wider">{t('assessment.previous')}</span>
+                    <span className="text-2xl font-bold text-rose-300 line-through">
                       {scoreTransition?.oldScore}%
                     </span>
                   </div>
 
-                  <ArrowRight className="w-5 h-5 text-slatefine" />
+                  <ArrowRight className="w-5 h-5 text-slate-300" />
 
                   <div className="text-center font-mono">
-                    <span className="text-[12px] text-slate-400 block mb-0.5 uppercase tracking-wider">{t('assessment.new')}</span>
-                    <span className="text-3xl font-extrabold text-mint">
+                    <span className="text-[12px] text-slate-300 block mb-0.5 uppercase tracking-wider">{t('assessment.new')}</span>
+                    <span className="text-3xl font-extrabold text-emerald-300">
                       {scoreTransition?.newScore}%
                     </span>
                   </div>
@@ -669,7 +669,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                 <div className="pt-3 border-t border-slate-800 flex items-center justify-between font-mono text-[12px] text-slate-300">
                   <span className="flex items-center gap-1.5 text-amber-300 font-bold">
                     <Award className="w-4 h-4" /> +{scoreTransition?.xpAwarded ?? 0}{t('assessment.xp')}</span>
-                  <span className="flex items-center gap-1.5 text-mint font-bold">{t('assessment.saved')}</span>
+                  <span className="flex items-center gap-1.5 text-emerald-300 font-bold">{t('assessment.saved')}</span>
                 </div>
               </div>
 
