@@ -313,7 +313,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
               child: CircleAvatar(
                 radius: 27,
                 backgroundColor: c.brandSoft,
-                foregroundColor: c.isDark ? c.brandStrong : c.brand,
+                foregroundColor: c.brandStrong,
                 foregroundImage: avatar,
                 onForegroundImageError: avatar == null ? null : (_, _) {},
                 child: initials.isEmpty

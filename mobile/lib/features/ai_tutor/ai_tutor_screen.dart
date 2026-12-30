@@ -499,7 +499,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                                   style: AppTypography.ui(
                                     fontSize: 13,
                                     fontWeight: FontWeight.w800,
-                                    color: c.isDark ? c.brandStrong : c.brand,
+                                    color: c.brandStrong,
                                   ),
                                 ),
                               ),
@@ -626,12 +626,12 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                           style: AppTypography.ui(
                             fontSize: 12,
                             fontWeight: FontWeight.w700,
-                            color: c.isDark ? c.brandStrong : c.brand,
+                            color: c.brandStrong,
                           ),
                         ),
                         backgroundColor: c.paper,
                         side: BorderSide(
-                          color: c.isDark ? c.brandStrong : c.brand,
+                          color: c.brandStrong,
                         ),
                         shape: RoundedRectangleBorder(
                           borderRadius: BorderRadius.circular(18),

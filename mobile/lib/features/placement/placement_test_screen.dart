@@ -272,7 +272,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                 style: AppTypography.mono(
                                   fontSize: 12.5,
                                   fontWeight: FontWeight.w800,
-                                  color: c.isDark ? c.brandStrong : c.brand,
+                                  color: c.brandStrong,
                                 ),
                               ),
                             ),
@@ -868,7 +868,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                                 style: AppTypography.mono(
                                   fontSize: 12,
                                   fontWeight: FontWeight.w800,
-                                  color: c.isDark ? c.brandStrong : c.brand,
+                                  color: c.brandStrong,
                                 ),
                               ),
                             ),
@@ -940,7 +940,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
                               style: AppTypography.mono(
                                 fontSize: 14,
                                 fontWeight: FontWeight.w700,
-                                color: c.isDark ? c.brandStrong : c.brand,
+                                color: c.brandStrong,
                               ),
                             ),
                           ),
@@ -1215,7 +1215,7 @@ class _PlacementTestScreenState extends ConsumerState<PlacementTestScreen> {
 
                   final textScale = MediaQuery.textScalerOf(context).scale(1.0);
                   final useCompactScrollableLayout =
-                      constraints.maxHeight < 360 ||
+                      constraints.maxHeight < 420 ||
                       ((errorBanner != null || noticeBanner != null) &&
                           (constraints.maxHeight < 680 || textScale > 1.3));
 

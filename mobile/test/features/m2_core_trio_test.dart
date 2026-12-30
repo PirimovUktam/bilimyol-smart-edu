@@ -53,7 +53,7 @@ Future<void> _ensureReadableFonts() async {
   final segoe = File(r'C:\Windows\Fonts\segoeui.ttf');
   if (segoe.existsSync()) {
     final bytes = await segoe.readAsBytes();
-    final loader = FontLoader('Plus Jakarta Sans')
+    final loader = FontLoader('Manrope')
       ..addFont(Future.value(ByteData.sublistView(bytes)));
     await loader.load();
   }
@@ -1467,7 +1467,7 @@ void main() {
       }
     });
 
-    testWidgets('Tour Page 3 next-lesson pill uses WCAG AA brandStrong in Dark and brand in Light', (tester) async {
+    testWidgets('Tour Page 3 next-lesson pill uses WCAG AA brandStrong on brandSoft in Light and Dark', (tester) async {
       double contrastRatio(Color fg, Color bg) {
         final l1 = fg.computeLuminance();
         final l2 = bg.computeLuminance();
@@ -1504,9 +1504,7 @@ void main() {
         final nextPillText = tester.widget<Text>(
           find.text(AppStrings.uz.tourSlide3NextBadge),
         );
-        final expectedFg = isDark
-            ? expectedColors.brandStrong
-            : expectedColors.brand;
+        final expectedFg = expectedColors.brandStrong;
         expect(nextPillText.style?.color, expectedFg);
 
         final compositedBg = Color.alphaBlend(

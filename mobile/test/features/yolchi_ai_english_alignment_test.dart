@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:bilimyol_mobile/app/providers.dart';
@@ -23,7 +22,6 @@ class _CapturingTutorService extends DemoAITutorService {
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  GoogleFonts.config.allowRuntimeFetching = false;
 
   testWidgets(
     'InteractiveLessonScreen passes active question context to AITutorScreen, blocks answer spoilers, and preserves lesson input on pop',

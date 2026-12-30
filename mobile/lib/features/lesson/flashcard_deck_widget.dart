@@ -3,12 +3,12 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 import '../../app/providers.dart';
 import '../../core/audio/lesson_audio_controller.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/l10n/app_strings.dart';
+import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
@@ -475,7 +475,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
           return ChoiceChip(
             label: Text(
               _modeLabel(mode, s),
-              style: GoogleFonts.plusJakartaSans(
+              style: AppTypography.ui(
                 fontSize: 11.5,
                 fontWeight: FontWeight.w700,
               ),
@@ -541,7 +541,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                   ru: 'Все карточки повторены!',
                   en: 'All flashcards reviewed!',
                 ),
-                style: GoogleFonts.plusJakartaSans(
+                style: AppTypography.ui(
                   fontSize: 16,
                   fontWeight: FontWeight.w800,
                   color: AppColors.textPrimaryColor(context),
@@ -554,7 +554,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                   ru: 'Все карточки для текущего интервала SRS повторены. Вы можете запустить случайную тренировку или перейти к уроку.',
                   en: 'All cards due for this SRS interval are done. Start a random review or move on to the next step.',
                 ),
-                style: GoogleFonts.plusJakartaSans(
+                style: AppTypography.ui(
                   fontSize: 13,
                   height: 1.4,
                   color: AppColors.textSecondaryColor(context),
@@ -704,7 +704,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                               textAlign: TextAlign.center,
                               maxLines: 3,
                               overflow: TextOverflow.ellipsis,
-                              style: GoogleFonts.plusJakartaSans(
+                              style: AppTypography.ui(
                                 fontSize: 12,
                                 fontWeight: FontWeight.w600,
                                 color: AppColors.textMutedColor(context),
@@ -738,7 +738,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                     Text(
                       altText,
                       textAlign: TextAlign.center,
-                      style: GoogleFonts.plusJakartaSans(
+                      style: AppTypography.ui(
                         fontSize: 12.5,
                         fontWeight: FontWeight.w600,
                         color: AppColors.textMutedColor(context),
@@ -757,7 +757,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                 Expanded(
                   child: Text(
                     promptText,
-                    style: GoogleFonts.plusJakartaSans(
+                    style: AppTypography.ui(
                       fontSize: 22,
                       fontWeight: FontWeight.w800,
                       color: AppColors.textPrimaryColor(context),
@@ -803,7 +803,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                       ru: 'Аудио недоступно.',
                       en: 'Pronunciation audio is unavailable.',
                     ),
-                style: GoogleFonts.plusJakartaSans(
+                style: AppTypography.ui(
                   fontSize: 12,
                   color: Theme.of(context).colorScheme.error,
                   fontWeight: FontWeight.w600,
@@ -842,7 +842,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                   children: [
                     Text(
                       answerHeading,
-                      style: GoogleFonts.plusJakartaSans(
+                      style: AppTypography.ui(
                         fontSize: 15,
                         fontWeight: FontWeight.w800,
                         color: AppColors.textPrimaryColor(context),
@@ -874,7 +874,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                     const SizedBox(height: 10),
                     Text(
                       card.example,
-                      style: GoogleFonts.plusJakartaSans(
+                      style: AppTypography.ui(
                         fontSize: 13.5,
                         fontWeight: FontWeight.w700,
                         color: AppColors.primaryAccentOnSurface(context),
@@ -884,7 +884,7 @@ class _FlashcardDeckWidgetState extends ConsumerState<FlashcardDeckWidget> {
                       const SizedBox(height: 4),
                       Text(
                         exampleTranslation,
-                        style: GoogleFonts.plusJakartaSans(
+                        style: AppTypography.ui(
                           fontSize: 12.5,
                           color: AppColors.textMutedColor(context),
                         ),

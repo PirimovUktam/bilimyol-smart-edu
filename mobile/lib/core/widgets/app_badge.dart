@@ -35,7 +35,7 @@ class AppBadge extends StatelessWidget {
     switch (variant) {
       case AppBadgeVariant.blue:
         bg = c.brandSoft;
-        fg = c.isDark ? c.brandStrong : c.brand;
+        fg = c.brandStrong;
         border = c.brand.withValues(alpha: 0.28);
         break;
       case AppBadgeVariant.teal:

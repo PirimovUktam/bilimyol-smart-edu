@@ -3,7 +3,6 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:bilimyol_mobile/app/app.dart';
@@ -672,8 +671,6 @@ Future<E2EErrorRecorder> pumpBilimYolApp(
   bool recordErrors = true,
   bool settle = true,
 }) async {
-  final previousAllowFetching = GoogleFonts.config.allowRuntimeFetching;
-  GoogleFonts.config.allowRuntimeFetching = false;
   SupabaseConfig.isConfigured = false;
   SupabaseConfig.hasRemoteConfiguration = false;
   final seededPrefs = Map<String, Object>.from(mockPrefs);
@@ -724,7 +721,6 @@ Future<E2EErrorRecorder> pumpBilimYolApp(
   addTearDown(() {
     demoSessionActive.removeListener(onDemoSessionChanged);
     productTourCompleted.removeListener(onProductTourChanged);
-    GoogleFonts.config.allowRuntimeFetching = previousAllowFetching;
     demoSessionActive.value = false;
     productTourCompleted.value = false;
     SupabaseConfig.isConfigured = false;

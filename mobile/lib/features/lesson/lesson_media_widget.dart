@@ -2,12 +2,12 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 import '../../app/providers.dart';
 import '../../core/audio/lesson_audio_controller.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/l10n/app_strings.dart';
+import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/edtech_reveal.dart';
@@ -248,7 +248,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
             const SizedBox(height: 10),
             Text(
               widget.media.localizedTitle(locale),
-              style: GoogleFonts.plusJakartaSans(
+              style: AppTypography.ui(
                 fontSize: 15,
                 fontWeight: FontWeight.w800,
                 color: AppColors.textPrimaryColor(context),
@@ -293,7 +293,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
                               Text(
                                 imageAlt,
                                 textAlign: TextAlign.center,
-                                style: GoogleFonts.plusJakartaSans(
+                                style: AppTypography.ui(
                                   fontSize: 12.5,
                                   fontWeight: FontWeight.w600,
                                   color: AppColors.textMutedColor(context),
@@ -407,7 +407,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
                     final timestampLabel = Text(
                       '${_formatDuration(_audioState.position)} / ${_formatDuration(totalDuration)}',
                       maxLines: isLargeText ? null : 1,
-                      style: GoogleFonts.plusJakartaSans(
+                      style: AppTypography.ui(
                         fontSize: 11.5,
                         fontWeight: FontWeight.w700,
                         color: AppColors.textMutedColor(context),
@@ -443,7 +443,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
                             ),
                             child: Text(
                               '${_audioState.speed}x',
-                              style: GoogleFonts.plusJakartaSans(
+                              style: AppTypography.ui(
                                 fontSize: 12,
                                 fontWeight: FontWeight.w800,
                                 color: AppColors.textPrimaryColor(context),
@@ -465,7 +465,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
                             ru: 'Не удалось воспроизвести аудио. Откройте текст ниже.',
                             en: 'Could not play audio. Open the transcript below.',
                           ),
-                      style: GoogleFonts.plusJakartaSans(
+                      style: AppTypography.ui(
                         fontSize: 12,
                         fontWeight: FontWeight.w600,
                         color: AppColors.errorTextOnTint(context),
@@ -478,7 +478,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
                       onPressed: _loadCurrentMedia,
                       child: Text(
                         s.retry,
-                        style: GoogleFonts.plusJakartaSans(
+                        style: AppTypography.ui(
                           fontSize: 12,
                           fontWeight: FontWeight.w800,
                           color: AppColors.isDark(context)
@@ -631,7 +631,7 @@ class _LessonMediaWidgetState extends ConsumerState<LessonMediaWidget> {
                                 ru: 'Текст',
                                 en: 'Transcript',
                               ),
-                              style: GoogleFonts.plusJakartaSans(
+                              style: AppTypography.ui(
                                 fontSize: 13,
                                 fontWeight: FontWeight.w700,
                                 color: AppColors.textPrimaryColor(context),
@@ -706,7 +706,7 @@ class _SpeakerTranscriptBody extends StatelessWidget {
     if (match == null) {
       return Text(
         line,
-        style: GoogleFonts.plusJakartaSans(
+        style: AppTypography.ui(
           fontSize: 13.5,
           height: 1.45,
           color: AppColors.textPrimaryColor(context),
@@ -720,7 +720,7 @@ class _SpeakerTranscriptBody extends StatelessWidget {
         children: [
           TextSpan(
             text: '$speaker: ',
-            style: GoogleFonts.plusJakartaSans(
+            style: AppTypography.ui(
               fontSize: 13.5,
               fontWeight: FontWeight.w800,
               color: AppColors.primaryAccentOnSurface(context),
@@ -728,7 +728,7 @@ class _SpeakerTranscriptBody extends StatelessWidget {
           ),
           TextSpan(
             text: utterance,
-            style: GoogleFonts.plusJakartaSans(
+            style: AppTypography.ui(
               fontSize: 13.5,
               height: 1.45,
               color: AppColors.textPrimaryColor(context),

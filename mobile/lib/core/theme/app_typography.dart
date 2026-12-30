@@ -1,12 +1,11 @@
 import 'package:flutter/material.dart';
 import 'app_semantic_colors.dart';
 
-/// Offline-safe typography helper with system font fallbacks.
+/// Offline-safe typography helper backed by bundled Manrope static weights.
 ///
 /// Never makes runtime HTTP calls to `fonts.gstatic.com`.
 class AppTypography {
   static const List<String> uiFontFallback = [
-    'Plus Jakarta Sans',
     'Roboto',
     'Segoe UI',
     'sans-serif',
@@ -30,7 +29,7 @@ class AppTypography {
     List<FontFeature>? fontFeatures,
   }) {
     return TextStyle(
-      fontFamily: 'Plus Jakarta Sans',
+      fontFamily: 'Manrope',
       fontFamilyFallback: uiFontFallback,
       fontSize: fontSize,
       fontWeight: fontWeight,
@@ -65,88 +64,88 @@ class AppTypography {
   static TextTheme buildTextTheme(AppSemanticColors c) {
     return TextTheme(
       displayLarge: ui(
-        fontSize: 36,
+        fontSize: 38,
         fontWeight: FontWeight.w800,
         color: c.ink,
-        letterSpacing: -0.6,
+        letterSpacing: -0.8,
         height: 1.15,
       ),
       displayMedium: ui(
-        fontSize: 30,
+        fontSize: 32,
         fontWeight: FontWeight.w800,
         color: c.ink,
         letterSpacing: -0.5,
         height: 1.18,
       ),
       headlineLarge: ui(
-        fontSize: 27,
-        fontWeight: FontWeight.w700,
+        fontSize: 28,
+        fontWeight: FontWeight.w800,
         color: c.ink,
         letterSpacing: -0.4,
         height: 1.2,
       ),
       headlineMedium: ui(
-        fontSize: 22,
-        fontWeight: FontWeight.w800,
+        fontSize: 24,
+        fontWeight: FontWeight.w700,
         color: c.ink,
         letterSpacing: -0.3,
         height: 1.22,
       ),
       headlineSmall: ui(
-        fontSize: 20,
-        fontWeight: FontWeight.w800,
+        fontSize: 22,
+        fontWeight: FontWeight.w700,
         color: c.ink,
-        letterSpacing: -0.3,
+        letterSpacing: -0.25,
         height: 1.25,
       ),
       titleLarge: ui(
-        fontSize: 18,
+        fontSize: 19,
         fontWeight: FontWeight.w700,
         color: c.ink,
         height: 1.3,
       ),
       titleMedium: ui(
-        fontSize: 16,
+        fontSize: 17,
         fontWeight: FontWeight.w700,
         color: c.ink,
         height: 1.35,
       ),
       titleSmall: ui(
-        fontSize: 14,
+        fontSize: 15,
         fontWeight: FontWeight.w700,
         color: c.ink,
         height: 1.35,
       ),
       bodyLarge: ui(
+        fontSize: 16,
+        fontWeight: FontWeight.w500,
+        color: c.graphite,
+        height: 1.5,
+      ),
+      bodyMedium: ui(
         fontSize: 15,
         fontWeight: FontWeight.w500,
         color: c.graphite,
-        height: 1.45,
-      ),
-      bodyMedium: ui(
-        fontSize: 14,
-        fontWeight: FontWeight.w400,
-        color: c.graphite,
-        height: 1.45,
+        height: 1.5,
       ),
       bodySmall: ui(
-        fontSize: 12.5,
+        fontSize: 13,
         fontWeight: FontWeight.w500,
         color: c.slatefine,
         height: 1.4,
       ),
       labelLarge: ui(
-        fontSize: 14,
+        fontSize: 15,
         fontWeight: FontWeight.w700,
         color: c.ink,
       ),
       labelMedium: ui(
-        fontSize: 12,
-        fontWeight: FontWeight.w700,
+        fontSize: 13,
+        fontWeight: FontWeight.w600,
         color: c.slatefine,
       ),
       labelSmall: ui(
-        fontSize: 11,
+        fontSize: 12,
         fontWeight: FontWeight.w600,
         color: c.faint,
       ),

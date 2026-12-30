@@ -310,7 +310,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                           style: AppTypography.ui(
                             fontSize: 13.5,
                             fontWeight: FontWeight.w700,
-                            color: c.isDark ? c.brandStrong : c.brand,
+                            color: c.brandStrong,
                           ),
                         ),
                         const SizedBox(height: 8),
@@ -338,7 +338,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                             style: AppTypography.mono(
                               fontSize: 14,
                               fontWeight: FontWeight.w800,
-                              color: c.isDark ? c.brandStrong : c.brand,
+                              color: c.brandStrong,
                             ),
                           ),
                         ),
@@ -898,7 +898,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                             style: AppTypography.ui(
                               fontSize: 12,
                               fontWeight: FontWeight.w700,
-                              color: c.isDark ? c.brandStrong : c.brand,
+                              color: c.brandStrong,
                             ),
                           ),
                         ),
@@ -1190,7 +1190,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                     children: [
                       Icon(
                         Icons.lock_open_rounded,
-                        color: c.isDark ? c.brandStrong : c.brand,
+                        color: c.brandStrong,
                         size: 20,
                       ),
                       const SizedBox(width: 10),
@@ -1200,7 +1200,7 @@ class _ReinforcementSheetState extends State<ReinforcementSheet> {
                           style: AppTypography.ui(
                             fontSize: 12.5,
                             fontWeight: FontWeight.w700,
-                            color: c.isDark ? c.brandStrong : c.brand,
+                            color: c.brandStrong,
                           ),
                         ),
                       ),

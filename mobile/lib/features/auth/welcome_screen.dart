@@ -425,7 +425,7 @@ class _TourSlideView extends StatelessWidget {
             child: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Icon(Icons.route_rounded, size: 14, color: c.brand),
+                Icon(Icons.route_rounded, size: 14, color: c.brandStrong),
                 const SizedBox(width: 6),
                 Flexible(
                   child: Text(
@@ -433,7 +433,7 @@ class _TourSlideView extends StatelessWidget {
                     style: AppTypography.ui(
                       fontSize: 12,
                       fontWeight: FontWeight.w700,
-                      color: c.brand,
+                      color: c.brandStrong,
                     ),
                   ),
                 ),
@@ -892,7 +892,7 @@ class _GrowthMapStage extends StatelessWidget {
                     ),
                     _StageNodePill(
                       label: s.tourSlide3NextBadge,
-                      fg: c.isDark ? c.brandStrong : c.brand,
+                      fg: c.brandStrong,
                       bg: c.brandSoft,
                       icon: Icons.play_arrow_rounded,
                     ),
