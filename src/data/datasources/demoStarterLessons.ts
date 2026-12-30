@@ -16,6 +16,7 @@ export const DEMO_FOUNDATION_PLAN_META: Readonly<Record<string, DemoFoundationPl
   lesson_math_starter: {
     id: 'lesson_math_starter',
     courseId: 'course_math_01',
+    skillId: 'skill_math_addition',
     title: updatedCourseText('Qöşiş va ayirişdan boşlaymiz', 'course_math_01'),
     titleRu: 'Начинаем со сложения и вычитания',
     estimatedMinutes: 5,
@@ -23,6 +24,7 @@ export const DEMO_FOUNDATION_PLAN_META: Readonly<Record<string, DemoFoundationPl
   lesson_math_foundation_02: {
     id: 'lesson_math_foundation_02',
     courseId: 'course_math_01',
+    skillId: 'skill_math_multiplication',
     title: updatedCourseText('Teng guruhlar va köpaytiriş', 'course_math_01'),
     titleRu: 'Равные группы и умножение',
     estimatedMinutes: 5,
@@ -30,6 +32,7 @@ export const DEMO_FOUNDATION_PLAN_META: Readonly<Record<string, DemoFoundationPl
   lesson_eng_starter: {
     id: 'lesson_eng_starter',
     courseId: 'course_eng_01',
+    skillId: 'skill_eng_vocab',
     title: updatedCourseText('Birinçi inglizça sözlar', 'course_eng_01'),
     titleRu: 'Первые английские слова',
     estimatedMinutes: 5,
@@ -37,6 +40,7 @@ export const DEMO_FOUNDATION_PLAN_META: Readonly<Record<string, DemoFoundationPl
   lesson_eng_foundation_02: {
     id: 'lesson_eng_foundation_02',
     courseId: 'course_eng_01',
+    skillId: 'skill_eng_grammar',
     title: updatedCourseText('Men, siz va oddiy gaplar', 'course_eng_01'),
     titleRu: 'Личные местоимения и глагол «to be»',
     estimatedMinutes: 5,
@@ -44,6 +48,7 @@ export const DEMO_FOUNDATION_PLAN_META: Readonly<Record<string, DemoFoundationPl
   lesson_logic_starter: {
     id: 'lesson_logic_starter',
     courseId: 'course_logic',
+    skillId: 'skill_logic_puzzles',
     title: updatedCourseText('Rost va yolğon gaplar', 'course_logic'),
     titleRu: 'Истинные и ложные высказывания',
     estimatedMinutes: 5,
@@ -51,6 +56,7 @@ export const DEMO_FOUNDATION_PLAN_META: Readonly<Record<string, DemoFoundationPl
   lesson_logic_foundation_02: {
     id: 'lesson_logic_foundation_02',
     courseId: 'course_logic',
+    skillId: 'skill_logic_puzzles',
     title: updatedCourseText('Mulohazani inkor qiliş', 'course_logic'),
     titleRu: 'Отрицание высказывания',
     estimatedMinutes: 5,

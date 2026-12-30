@@ -4,7 +4,7 @@ import {
   FolderKanban, GraduationCap, Hourglass, Library, Megaphone, PlayCircle, RefreshCw, Send,
   ShieldCheck, Timer, UserCheck, UserPlus, Users, Wallet,
 } from 'lucide-react';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { adminPlatformService } from '../adminPlatformService';
 import { cn } from '../cn';
 import { DonutChart, LineChart } from '../components/charts';

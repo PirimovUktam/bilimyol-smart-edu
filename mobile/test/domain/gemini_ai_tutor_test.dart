@@ -1,7 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:bilimyol_mobile/data/datasources/lessons_data.dart';
 import 'package:bilimyol_mobile/data/services/demo_ai_tutor_service.dart';
 import 'package:bilimyol_mobile/data/services/i_ai_tutor_service.dart';
+import 'package:bilimyol_mobile/data/services/supabase_ai_tutor_service.dart';
 
 void main() {
   group('Gemini / AI Tutor Service Tests (Flutter)', () {
@@ -171,5 +173,152 @@ void main() {
         }
       }
     });
+
+    test(
+      'SupabaseAITutorService sends en language and does not corrupt EN responses across all 3 methods',
+      () async {
+        final capturedBodies = <Map<String, dynamic>>[];
+        final service = SupabaseAITutorService(
+          invokeOverride: (fnName, {headers, body}) async {
+            expect(fnName, equals('yolchi-tutor'));
+            final map = Map<String, dynamic>.from(body as Map);
+            capturedBodies.add(map);
+            switch (map['action']) {
+              case 'diagnose_mistake':
+                return FunctionResponse(
+                  status: 200,
+                  data: {
+                    'tutorName': 'Yölçi AI',
+                    'title': 'Short approach check',
+                    'explanation':
+                        'Choose a short step to teach and check each change.',
+                    'remediationStep': 'Check each term before finishing.',
+                    'suggestedAction': 'Try a short follow-up challenge.',
+                    'isDeterministicFallback': false,
+                  },
+                );
+              case 'generate_lesson':
+                return FunctionResponse(
+                  status: 200,
+                  data: {
+                    'lessonId': 'lesson_en_1',
+                    'courseId': 'course_math_01',
+                    'skillId': 'skill_math_algebra',
+                    'topic': 'Short algebraic approach',
+                    'level': 'intermediate',
+                    'difficulty': 'medium',
+                    'title': 'Short guide to algebraic checks',
+                    'summary': 'Teach how to simplify short expressions.',
+                    'objective': 'Check each step carefully.',
+                    'estimatedMinutes': 12,
+                    'steps': [
+                      {
+                        'id': 's1',
+                        'title': 'Short method',
+                        'content': 'Choose the right term and check each step.',
+                      },
+                    ],
+                    'questions': const [],
+                    'isAiGenerated': true,
+                    'model': 'gemini-3.6-flash',
+                  },
+                );
+              case 'askTutor':
+                return FunctionResponse(
+                  status: 200,
+                  data: {
+                    'tutorName': 'Yölçi AI',
+                    'answer':
+                        'Use a short approach: check each side and choose the matching factor.',
+                    'isAiGenerated': true,
+                    'isDeterministicFallback': false,
+                  },
+                );
+              default:
+                throw StateError('Unexpected action ${map['action']}');
+            }
+          },
+        );
+
+        final explanation = await service.explainMistake(
+          const AIExplanationRequest(
+            courseId: 'course_math_01',
+            skillId: 'skill_math_algebra',
+            questionId: 'q_1',
+            questionText: '2x = 6',
+            selectedOption: '4',
+            correctOption: '3',
+            language: 'en',
+          ),
+        );
+        expect(explanation.title, equals('Short approach check'));
+        expect(explanation.explanation, contains('short step to teach'));
+        expect(explanation.explanation, isNot(contains('şort')));
+        expect(explanation.explanation, isNot(contains('teaç')));
+        expect(explanation.suggestedAction, isNot(contains('şort')));
+
+        final lesson = await service.generateLesson(
+          const GenerateLessonRequest(
+            courseId: 'course_math_01',
+            skillId: 'skill_math_algebra',
+            topic: 'Algebra',
+            language: 'en',
+          ),
+        );
+        expect(lesson.title, equals('Short guide to algebraic checks'));
+        expect(lesson.summary, contains('Teach how to simplify short'));
+        expect(lesson.summary, isNot(contains('şort')));
+        expect(lesson.summary, isNot(contains('Teaç')));
+
+        final chat = await service.askTutor(
+          const AskTutorRequest(
+            message: 'Give me a short hint',
+            courseId: 'course_math_01',
+            skillId: 'skill_math_algebra',
+            language: 'en',
+          ),
+        );
+        expect(chat.answer, contains('short approach'));
+        expect(chat.answer, isNot(contains('şort')));
+        expect(chat.answer, isNot(contains('approaç')));
+
+        expect(capturedBodies.length, equals(3));
+        expect(
+          capturedBodies.every((b) => b['language'] == 'en'),
+          isTrue,
+        );
+      },
+    );
+
+    test(
+      'SupabaseAITutorService still normalizes Uzbek responses when language is uz',
+      () async {
+        final service = SupabaseAITutorService(
+          invokeOverride: (fnName, {headers, body}) async {
+            final map = Map<String, dynamic>.from(body as Map);
+            expect(map['language'], equals('uz'));
+            return FunctionResponse(
+              status: 200,
+              data: {
+                'tutorName': 'Yo‘lchi AI',
+                'answer': 'O‘quvchi uchun shartni tushunish muhim.',
+                'isAiGenerated': true,
+                'isDeterministicFallback': false,
+              },
+            );
+          },
+        );
+
+        final chat = await service.askTutor(
+          const AskTutorRequest(
+            message: 'Savol',
+            courseId: 'course_math_01',
+            language: 'uz',
+          ),
+        );
+        expect(chat.tutorName, equals('Yölçi AI'));
+        expect(chat.answer, equals('Öquvçi uçun şartni tuşuniş muhim.'));
+      },
+    );
   });
 }

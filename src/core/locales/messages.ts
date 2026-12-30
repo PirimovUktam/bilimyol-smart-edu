@@ -676,7 +676,7 @@ export const uz = {
     needed: "kerak",
     noWeak: "Baholangan mavzular orasida 50 foizdan past natija yöq.",
     weakAfter: "Zaif mavzular baholaşdan keyin aniqlanadi.",
-    topicNumber: "-mavzu",
+    topicNumber: "{number}-mavzu",
     currentTopic: "Joriy mavzu",
     unassessed: "Hali baholanmagan",
     related: "Boğliq mavzular · ",

@@ -1367,7 +1367,7 @@ const placementRowsSql = placementQuestions.map(
     `(${sqlLiteral(q.id)}, ${sqlLiteral(courseId)}, ${sqlLiteral(q.skillId)}, ${sqlLiteral(q.text)}, ${sqlLiteral(q.contextSnippet ?? null)}, ${sqlJsonb(q.options)}, ${q.correctIndex ?? 0}, ${sqlLiteral(q.difficulty)}, ${sqlLiteral(q.explanation)}, NULL, ${sqlLiteral(q.media?.transcript ?? null)}, ${sqlLiteral(q.media ? 'Emel & Ahmet' : null)}, true)`,
 ).join(',\n  ');
 
-const buildExpansionRpcsSql = () => `-- BilimYo‘l Turkish Curriculum Expansion — Additive RPC Update
+const _buildExpansionRpcsSql = () => `-- BilimYo‘l Turkish Curriculum Expansion — Additive RPC Update
 -- Generalizes TYS Mock completion gate to any lesson where turkish_content ? 'tysExam'
 -- and adds lesson_tr_c2_01 to Turkish placement bypass.
 -- Frozen migrations (2026121912*, 20261219140000*, 202612191401*) are never modified.

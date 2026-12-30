@@ -69,8 +69,8 @@ const mockAuthState = {
   setDemoUser: vi.fn(),
 };
 
-vi.mock('@/core/context/AuthContext', async (importOriginal) => {
-  const actual = await importOriginal<typeof import('@/core/context/AuthContext')>();
+vi.mock('@/core/context/useAuth', async (importOriginal) => {
+  const actual = await importOriginal<typeof import('@/core/context/useAuth')>();
   return {
     ...actual,
     useAuth: () => mockAuthState,

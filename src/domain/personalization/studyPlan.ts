@@ -2,7 +2,9 @@ import type { DailyTimeCommitment, OnboardingGoal } from '@/core/types/common';
 import type { LearningPath, LearningPathNode } from '@/domain/entities/LearningPathNode';
 import type { Lesson } from '@/domain/entities/Lesson';
 
-export type PlanLesson = Pick<Lesson, 'id' | 'title' | 'titleRu' | 'estimatedMinutes'>;
+export type PlanLesson = Pick<Lesson, 'id' | 'title' | 'titleRu' | 'estimatedMinutes'> & {
+  skillId?: string;
+};
 type PlanItem = PlanLesson & { kind: 'lesson' | 'review' | 'checkpoint' | 'practice'; ready: boolean };
 export type StudySession = { minutes: number; items: PlanItem[] };
 
@@ -65,8 +67,13 @@ export function buildStudyPlan(
       ready(node) || (planned.size > 0 && node.prerequisites.length > 0 && node.prerequisites.every((id) => completed.has(id) || planned.has(id)))
     ));
     if (!next || !append({
-      id: next.id, title: next.node.title, titleRu: next.node.titleRu, estimatedMinutes: next.node.estimatedMinutes,
-      kind: next.kind, ready: foundation.length === 0 && ready(next.node),
+      id: next.id,
+      title: next.node.title,
+      titleRu: next.node.titleRu,
+      skillId: next.node.skillId,
+      estimatedMinutes: next.node.estimatedMinutes,
+      kind: next.kind,
+      ready: foundation.length === 0 && ready(next.node),
     })) return sessions;
     planned.add(next.node.id);
   }

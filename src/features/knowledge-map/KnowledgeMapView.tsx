@@ -215,7 +215,7 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
                 const prerequisites =
                   node?.prerequisites.flatMap((id) => {
                     const item = path?.nodes.find((candidate) => candidate.id === id);
-                    return item ? [item.title] : [];
+                    return item ? [getLocalizedNodeTitle(item, language)] : [];
                   }) ?? [];
 
                 return (
@@ -240,7 +240,7 @@ export function KnowledgeMapView({ onProceedToRoadmap, onStartPlacement, onChoos
                           variant={isCompleted ? 'emerald' : isLocked ? 'slate' : 'indigo'}
                           size="sm"
                         >
-                          {index + 1}{t('path.topicNumber')}{' '}{isCompleted
+                          {t('path.topicNumber', { number: index + 1 })}{' '}{isCompleted
                             ? ' · ' + t(node.mastery ? 'path.mastered' : 'path.completed')
                             : isLocked
                             ? ' · ' + t('path.locked')

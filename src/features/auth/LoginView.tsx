@@ -12,7 +12,7 @@ import {
   RefreshCw,
   WifiOff,
 } from 'lucide-react';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { isPhoneAuthEnabled } from '@/core/config/authFeatures';
 import { isSupabaseConfigured } from '@/core/config/supabase';
 import {

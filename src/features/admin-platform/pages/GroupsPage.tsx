@@ -5,7 +5,8 @@ import {
 } from 'lucide-react';
 import { adminContentService } from '@/data/services/AdminContentService';
 import { adminPlatformService } from '../adminPlatformService';
-import { CHART_COLORS, LineChart } from '../components/charts';
+import { LineChart } from '../components/charts';
+import { CHART_COLORS } from '../components/chartColors';
 import {
   ConfirmDialog, Dialog, Drawer, Field, Notice, PageTitle, Panel, Pill, Segmented, SkeletonRows,
   StateBlock, UserAvatar,

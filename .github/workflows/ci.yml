@@ -37,6 +37,17 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Edge Function unit tests (Deno)
+        run: >
+          deno test --allow-env --node-modules-dir=none --no-lock
+          supabase/functions/delete-account
+          supabase/functions/learning-notifications
+          supabase/functions/send-sms-hook
+          supabase/functions/yolchi-tutor/math-pilot_test.ts
+          supabase/functions/yolchi-tutor/language-policy_test.ts
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -94,19 +105,34 @@ jobs:
       - name: Tests
         run: flutter test
       - name: Build release APKs (split-per-abi)
+        shell: bash
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
         run: |
+          set -euo pipefail
           EXTRA_DEFINES=()
+          REMOTE_BUILD=false
           if [ -n "${SUPABASE_URL:-}" ] && [ -n "${SUPABASE_ANON_KEY:-}" ]; then
+            REMOTE_BUILD=true
             EXTRA_DEFINES+=(
               "--dart-define=SUPABASE_URL=${SUPABASE_URL}"
               "--dart-define=SUPABASE_ANON_KEY=${SUPABASE_ANON_KEY}"
             )
+          else
+            echo "::warning::offline demo APK (no SUPABASE_URL)"
           fi
           flutter build apk --release --split-per-abi --split-debug-info=build/app/outputs/symbols "${EXTRA_DEFINES[@]}"
           ls -lh build/app/outputs/flutter-apk/app-*-release.apk
+          if [ "$REMOTE_BUILD" = true ]; then
+            APK="build/app/outputs/flutter-apk/app-arm64-v8a-release.apk"
+            SIZE="$(stat -c%s "$APK")"
+            echo "Remote arm64-v8a APK size: ${SIZE} bytes"
+            if [ "$SIZE" -ge 80000000 ]; then
+              echo "::error::Remote arm64-v8a APK (${SIZE} bytes) exceeds 80,000,000 byte limit"
+              exit 1
+            fi
+          fi
       - name: Upload release APK artifacts
         uses: actions/upload-artifact@v4
         with:

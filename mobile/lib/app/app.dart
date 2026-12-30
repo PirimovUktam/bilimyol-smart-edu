@@ -13,6 +13,19 @@ import '../core/theme/app_theme.dart';
 import 'providers.dart';
 import 'router.dart';
 
+@visibleForTesting
+AppStrings resolveAppErrorStrings(
+  String? localeCode, {
+  required String platformLanguageCode,
+}) {
+  if (localeCode == 'uz' || localeCode == 'ru' || localeCode == 'en') {
+    return AppStrings.forCode(localeCode!);
+  }
+  if (platformLanguageCode == 'ru') return AppStrings.ru;
+  if (platformLanguageCode == 'en') return AppStrings.en;
+  return AppStrings.uz;
+}
+
 class BilimYolApp extends ConsumerStatefulWidget {
   const BilimYolApp({super.key});
 
@@ -33,14 +46,11 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
     unawaited(ref.read(deviceSessionsServiceProvider).touch());
   }
 
-  AppStrings _resolveErrorStrings() {
-    final code = ref.read(appSettingsProvider).localeCode;
-    if (code == 'ru' || code == 'en') return AppStrings.forCode(code);
-    return WidgetsBinding.instance.platformDispatcher.locale.languageCode ==
-            'ru'
-        ? AppStrings.ru
-        : AppStrings.uz;
-  }
+  AppStrings _resolveErrorStrings() => resolveAppErrorStrings(
+        ref.read(appSettingsProvider).localeCode,
+        platformLanguageCode:
+            WidgetsBinding.instance.platformDispatcher.locale.languageCode,
+      );
 
   Future<void> _completeOAuthSignIn() async {
     if (_completingOAuth) return;

@@ -578,7 +578,8 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         throw new Error('Dars uçun fan va könikma tanlanişi kerak.');
       }
       if (!isCurrent()) return null;
-      const response = await aiService.generateLesson({ courseId, skillId, topic, difficulty });
+      const language = usePreferences.getState().language;
+      const response = await aiService.generateLesson({ courseId, skillId, topic, difficulty, language });
       if (!isCurrent()) return null;
 
       if (!response || !hasText(response.lessonId) || !hasText(response.title) ||

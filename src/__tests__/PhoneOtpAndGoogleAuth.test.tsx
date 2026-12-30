@@ -24,7 +24,8 @@ vi.mock('zustand', async (importOriginal) => {
 });
 
 import { isPhoneAuthEnabled } from '@/core/config/authFeatures';
-import { AuthProvider, useAuth } from '@/core/context/AuthContext';
+import { AuthProvider } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { LocalizedError } from '@/core/locales/LocalizedError';
 import { usePreferences } from '@/core/preferences/preferences';
 import { setDemoRuntimeActive } from '@/core/runtime/demoRuntime';

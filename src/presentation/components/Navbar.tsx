@@ -20,7 +20,7 @@ import {
   MessageCircle,
 } from 'lucide-react';
 import { useCourseStore } from '@/app/store/useCourseStore';
-import { isStaffRole, useAuth } from '@/core/context/AuthContext';
+import { isStaffRole, useAuth } from '@/core/context/useAuth';
 import { isAdminLessonUnlockRole } from '@/domain/entities/LearnerProfile';
 import type { AppView } from '@/app/router/AppRouter';
 import { Avatar } from './Avatar';
@@ -108,14 +108,14 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
   return (
     <>
       <aside className="workspace-sidebar">
-        <div className="flex items-center justify-between gap-2">
+        <div className="flex items-center justify-between gap-2 pr-1">
           <button
             type="button"
             aria-label={t('shell.home')}
             onClick={() => select(home)}
-            className="min-w-0 flex-1 cursor-pointer rounded-2xl px-2 py-1.5 text-left transition-transform hover:scale-[1.01]"
+            className="min-w-0 flex-1 cursor-pointer rounded-2xl px-1.5 py-1 text-left transition-transform hover:scale-[1.01]"
           >
-            <BilimYolLogo variant="auto" showSubtitle={false} />
+            <BilimYolLogo compact variant="auto" showSubtitle={false} />
           </button>
           {!restrictToAdminOnly && (
             <NotificationBell

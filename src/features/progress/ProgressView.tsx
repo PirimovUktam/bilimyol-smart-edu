@@ -1,5 +1,5 @@
 import { useTranslation } from '@/core/locales/useTranslation';
-import { getLocalizedCourseTitle, getLocalizedSkillName } from '@/core/locales/courseLocalization';
+import { getLocalizedCourseTitle, getLocalizedNodeTitle, getLocalizedSkillName } from '@/core/locales/courseLocalization';
 import { formatCount } from '@/core/locales/pluralize';
 import { useEffect, useState } from 'react';
 import { ArrowRight, BookOpenCheck, ChartNoAxesCombined, CheckCircle2, Clock, Flame, RefreshCw, Sparkles, Target, TrendingUp, Trophy, XCircle, Zap, type LucideIcon } from 'lucide-react';
@@ -73,7 +73,7 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
   const completed = new Set(profile?.completedLessonIds);
   const evaluated = (mathPilot ? path?.nodes.flatMap((node) =>
     node.mastery?.answered && !node.isOptional ? [{
-      id: node.id, name: (language === 'ru' && node.titleRu) ? node.titleRu : node.title, score: Math.round(100 * node.mastery.correct / node.mastery.answered),
+      id: node.id, name: getLocalizedNodeTitle(node, language), score: Math.round(100 * node.mastery.correct / node.mastery.answered),
     }] : []) ?? [] : skills.flatMap((skill) =>
     scores[skill.id] ? [{ ...skill, name: getLocalizedSkillName(skill, language), score: scores[skill.id].score }] : [])).sort((a, b) => b.score - a.score);
   const achievements = getLearningAchievements(completed.size, profile?.streakDays ?? 0);

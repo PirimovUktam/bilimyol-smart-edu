@@ -9,7 +9,8 @@ import type {
 import {
   PLATFORM_TZ, addDays, daysBetween, formatDay, formatDuration, formatNumber, percentChange, safeCsvCell,
 } from '../format';
-import { CHART_COLORS, type DonutSlice, type LinePoint, type LineSeries } from '../components/charts';
+import type { DonutSlice, LinePoint, LineSeries } from '../components/charts';
+import { CHART_COLORS } from '../components/chartColors';
 
 // ---------------------------------------------------------------------------
 // Date ranges

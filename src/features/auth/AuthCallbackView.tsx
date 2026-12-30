@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { AlertCircle, ArrowLeft, CheckCircle2, RefreshCw } from 'lucide-react';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { LocalizedError, displayError } from '@/core/locales/LocalizedError';
 import type { MessageKey } from '@/core/locales/messages';
 import { useTranslation } from '@/core/locales/useTranslation';

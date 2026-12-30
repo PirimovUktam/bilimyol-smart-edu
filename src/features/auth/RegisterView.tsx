@@ -2,7 +2,7 @@ import { LocalizedError, displayError } from '@/core/locales/LocalizedError';
 import { useTranslation } from '@/core/locales/useTranslation';
 import { useEffect, useState, type FormEvent } from 'react';
 import { ArrowLeft, ArrowRight, MailCheck, Phone } from 'lucide-react';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import { isPhoneAuthEnabled } from '@/core/config/authFeatures';
 import { Button } from '@/presentation/components/Button';
 import { PasswordInput } from '@/presentation/components/PasswordInput';

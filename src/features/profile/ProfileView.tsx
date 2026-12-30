@@ -5,7 +5,7 @@ import {
 } from 'lucide-react';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useCourseStore } from '@/app/store/useCourseStore';
-import { isStaffRole, useAuth, type UserProfile } from '@/core/context/AuthContext';
+import { isStaffRole, useAuth, type UserProfile } from '@/core/context/useAuth';
 import { LocalizedError } from '@/core/locales/LocalizedError';
 import { formatLearnerDisplayName, getLocalizedCourseTitle } from '@/core/locales/courseLocalization';
 import type { MessageKey } from '@/core/locales/messages';

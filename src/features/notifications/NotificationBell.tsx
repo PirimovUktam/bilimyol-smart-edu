@@ -1,14 +1,15 @@
 import { useEffect, useId, useRef, useState, useSyncExternalStore } from 'react';
 import { createPortal } from 'react-dom';
 import { Bell, CheckCheck } from 'lucide-react';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import type { MessageKey } from '@/core/locales/messages';
 import { useTranslation } from '@/core/locales/useTranslation';
-import { adminPlatformService, isBackendAvailable } from '@/features/admin-platform/adminPlatformService';
+import { isBackendAvailable } from '@/features/admin-platform/adminPlatformService';
 import { formatRelative } from '@/features/admin-platform/format';
 import { Pill } from '@/features/admin-platform/components/ui';
 import { NOTIFICATION_KIND_TONES } from '@/features/admin-platform/pages/notifications/notificationsModel';
-import { badgeLabel, createFeedStore, POLL_INTERVAL_MS, shouldPoll } from './notificationFeed';
+import { badgeLabel } from './notificationFeed';
+import { attachPoller, detachPoller, requestRefresh, sharedFeed, syncTimer } from './notificationPoller';
 
 const NOTIFICATION_KIND_KEY: Record<string, MessageKey> = {
   system: 'shell.notificationsKindSystem',
@@ -17,89 +18,6 @@ const NOTIFICATION_KIND_KEY: Record<string, MessageKey> = {
   reminder: 'shell.notificationsKindReminder',
   support_reply: 'shell.notificationsKindSupportReply',
 };
-
-const sharedFeed = createFeedStore({
-  myNotifications: (limit) => adminPlatformService.myNotifications(limit),
-  markNotificationsRead: (ids) => adminPlatformService.markNotificationsRead(ids),
-  isBackendAvailable,
-});
-
-// Reference-counted poller so desktop sidebar + mobile header bells share one
-// timer and one network stream.
-let mountedCount = 0;
-let pollTimer: number | null = null;
-let visibilityBound = false;
-let refreshingUser: string | null = null;
-
-function requestRefresh() {
-  const userId = sharedFeed.getState().userId;
-  if (!userId || !isBackendAvailable() || refreshingUser === userId) return;
-  refreshingUser = userId;
-  void sharedFeed.refresh().finally(() => {
-    if (refreshingUser === userId) refreshingUser = null;
-  });
-}
-
-function runPollIfAllowed() {
-  const state = sharedFeed.getState();
-  const visible = typeof document !== 'undefined' && document.visibilityState === 'visible';
-  if (shouldPoll({ visible, backend: isBackendAvailable(), userId: state.userId })) {
-    requestRefresh();
-  }
-}
-
-function stopTimer() {
-  if (pollTimer !== null && typeof window !== 'undefined') {
-    window.clearInterval(pollTimer);
-    pollTimer = null;
-  }
-}
-
-function syncTimer() {
-  if (typeof window === 'undefined' || typeof document === 'undefined') return;
-  const visible = document.visibilityState === 'visible';
-  const active = mountedCount > 0 && shouldPoll({
-    visible,
-    backend: isBackendAvailable(),
-    userId: sharedFeed.getState().userId,
-  });
-  if (active && pollTimer === null) {
-    pollTimer = window.setInterval(runPollIfAllowed, POLL_INTERVAL_MS);
-  } else if (!active && pollTimer !== null) {
-    stopTimer();
-  }
-}
-
-function onVisibilityChange() {
-  syncTimer();
-  if (typeof document !== 'undefined' && document.visibilityState === 'visible' && mountedCount > 0) {
-    runPollIfAllowed();
-  }
-}
-
-function attachPoller() {
-  mountedCount += 1;
-  if (!visibilityBound && typeof document !== 'undefined') {
-    document.addEventListener('visibilitychange', onVisibilityChange);
-    visibilityBound = true;
-  }
-  syncTimer();
-}
-
-function detachPoller() {
-  mountedCount = Math.max(0, mountedCount - 1);
-  if (mountedCount === 0) {
-    stopTimer();
-    if (visibilityBound && typeof document !== 'undefined') {
-      document.removeEventListener('visibilitychange', onVisibilityChange);
-      visibilityBound = false;
-    }
-  }
-}
-
-export function refreshSharedNotifications() {
-  requestRefresh();
-}
 
 export interface NotificationBellProps {
   /** Controls popover placement so the sidebar overflow never clips it. */

@@ -41,7 +41,7 @@ import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { useLessonStore } from '@/app/store/useLessonStore';
 import { resolveNextLearningLesson } from '@/app/router/lessonResolution';
-import { useAuth } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 import {
   foundationLessons,
   hasStartedCourse,
@@ -1207,7 +1207,7 @@ export function DashboardView({
                 {nextTitle}
               </h3>
               <p className="truncate text-xs font-medium text-slatefine">
-                {activeCourseTitle || t('dashboard.mainSubject')} · {completed + 1}{t('path.topicNumber')}</p>
+                {activeCourseTitle || t('dashboard.mainSubject')} · {t('path.topicNumber', { number: completed + 1 })}</p>
 
               <div className="flex items-center gap-2.5 pt-1">
                 <div className="h-2 flex-1 overflow-hidden rounded-full bg-sand">

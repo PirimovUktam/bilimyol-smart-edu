@@ -41,7 +41,8 @@ vi.mock('@/core/config/supabase', () => ({
   },
 }));
 
-import { AuthProvider, useAuth } from '@/core/context/AuthContext';
+import { AuthProvider } from '@/core/context/AuthContext';
+import { useAuth } from '@/core/context/useAuth';
 
 const ROOT = process.cwd();
 const readRepoFile = (relPath: string): string => {

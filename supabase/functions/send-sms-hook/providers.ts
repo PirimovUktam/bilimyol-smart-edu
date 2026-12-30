@@ -31,7 +31,9 @@ export class EskizProvider implements SmsProvider {
   private readonly baseUrl: string;
   private readonly cache?: TokenCache;
   private readonly fetcher: typeof fetch;
+  private readonly nowMs: () => number;
   private memoryToken: string | null = null;
+  private memoryTokenExpiresAtMs = 0;
 
   constructor(options: {
     email: string;
@@ -41,6 +43,7 @@ export class EskizProvider implements SmsProvider {
     baseUrl?: string;
     cache?: TokenCache;
     fetcher?: typeof fetch;
+    nowMs?: () => number;
   }) {
     this.email = options.email;
     this.password = options.password;
@@ -49,6 +52,7 @@ export class EskizProvider implements SmsProvider {
     this.baseUrl = (options.baseUrl ?? 'https://notify.eskiz.uz').replace(/\/+$/, '');
     this.cache = options.cache;
     this.fetcher = options.fetcher ?? fetch;
+    this.nowMs = options.nowMs ?? (() => Date.now());
   }
 
   private async login(): Promise<string | null> {
@@ -68,18 +72,33 @@ export class EskizProvider implements SmsProvider {
     if (!token) return null;
 
     this.memoryToken = token;
+    this.memoryTokenExpiresAtMs = this.nowMs() + ESKIZ_TOKEN_TTL_SECONDS * 1000;
     await this.cache?.set('eskiz', token, ESKIZ_TOKEN_TTL_SECONDS).catch(() => {});
     return token;
   }
 
   private async getToken(forceRefresh = false): Promise<string | null> {
     if (!forceRefresh) {
-      if (this.memoryToken) return this.memoryToken;
-      const cached = await this.cache?.get('eskiz').catch(() => null);
-      if (cached) {
-        this.memoryToken = cached;
-        return cached;
+      if (this.cache) {
+        let cacheReadFailed = false;
+        const cached = await this.cache.get('eskiz').catch(() => {
+          cacheReadFailed = true;
+          return null;
+        });
+        if (cached) {
+          return cached;
+        }
+        if (!cacheReadFailed) {
+          this.memoryToken = null;
+          this.memoryTokenExpiresAtMs = 0;
+          return await this.login();
+        }
       }
+      if (this.memoryToken && this.nowMs() < this.memoryTokenExpiresAtMs) {
+        return this.memoryToken;
+      }
+      this.memoryToken = null;
+      this.memoryTokenExpiresAtMs = 0;
     }
     return await this.login();
   }
@@ -111,6 +130,7 @@ export class EskizProvider implements SmsProvider {
     let response = await this.dispatchWithToken(token, phoneE164, otp);
     if (response.status === 401) {
       this.memoryToken = null;
+      this.memoryTokenExpiresAtMs = 0;
       token = await this.getToken(true);
       if (!token) {
         return { ok: false, provider: 'eskiz', errorCode: 'eskiz_reauth_failed' };

@@ -678,7 +678,7 @@ export const ru: Translated<typeof uz> = {
     needed: "необходимо",
     noWeak: "Среди оценённых тем нет результатов ниже 50%.",
     weakAfter: "Темы для повторения определяются после оценки знаний.",
-    topicNumber: " — тема",
+    topicNumber: "Тема {number}",
     currentTopic: "Текущая тема",
     unassessed: "Ещё не оценено",
     related: "Связанные темы · ",

@@ -1,5 +1,4 @@
 import { useTranslation } from '@/core/locales/useTranslation';
-import { toContentLanguage } from '@/core/preferences/preferences';
 import { useEffect, useRef, useState } from 'react';
 import type { AIExplanationResponse } from '@/data/services/IAITutorService';
 import { GeminiAITutorService } from '@/data/services/GeminiAITutorService';
@@ -53,7 +52,7 @@ export function YolchiAIPanel({
       questionText: (language === 'ru' && question.textRu) ? question.textRu : question.text,
       selectedOption: answer.selectedOption,
       correctOption: answer.correctOption,
-      language: toContentLanguage(language),
+      language,
       lessonId,
       learnerScore,
       recentMistakes,
