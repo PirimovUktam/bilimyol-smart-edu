@@ -650,9 +650,9 @@ class AppStrings {
     'Could not load a new question. Please try again.',
   );
   String get interactiveGraphTitle => _t(
-    'Interaktiv Grafik: f(x) = 2x + 3',
-    'Интерактивный график: f(x) = 2x + 3',
-    'Interactive Graph: f(x) = 2x + 3',
+    'Interaktiv grafik',
+    'Интерактивный график',
+    'Interactive graph',
   );
   String get yolchiMistakeAnalysisTitle => _t(
     'Yölçi bilan xato tahlili',
@@ -1627,7 +1627,7 @@ class AppStrings {
       ? const ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб']
       : isEn
       ? const ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
-      : const ['Yak', 'Dsh', 'Ssh', 'Çor', 'Pay', 'Jum', 'Şan'];
+      : const ['Yak', 'Dş', 'Sş', 'Çor', 'Pay', 'Jum', 'Şan'];
   String get subjectBreakdownTitle => _t(
     'Mavzular böyiça natija',
     'Результаты по предметам',

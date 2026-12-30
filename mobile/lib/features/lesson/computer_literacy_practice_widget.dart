@@ -1427,7 +1427,7 @@ class _ComputerLiteracyPracticeWidgetState
           ('Bozor', 12000),
           ('Yöl', 8000),
           ('Kitob', 5000),
-          ('Tushlik', 22000),
+          ('Tuşlik', 22000),
           ('Daftar', 3000),
         ].take(rowCount).toList();
         final sum = expenseRows.fold<int>(0, (total, row) => total + row.$2);
@@ -2047,7 +2047,7 @@ class _ComputerLiteracyPracticeWidgetState
             ),
             RadioListTile<String>(
               contentPadding: EdgeInsets.zero,
-              value: 'Tong yomg‘iri · 4 daftar · 2 yo‘l',
+              value: 'Tong yomğiri · 4 daftar · 2 yöl',
               title: const Text('Tong yomğiri · 4 daftar · 2 yöl'),
             ),
             CheckboxListTile(
@@ -2907,7 +2907,7 @@ class _ComputerLiteracyPracticeWidgetState
       'Asosiy qismlar va ularning ulanişlarini bir-biriga boğlaydi.',
     'Monitor' => 'Tasvir va matnni ekranda körsatadi.',
     'Klaviatura' => 'Harf va buyruqlarni kompyuterga kiritadi.',
-    'Sichqoncha' =>
+    'Siçqonça' =>
       'Körsatkiçni siljitiş va buyruq beriş uçun işlatiladi.',
     _ => 'Uşbu qismning vazifasi darsda körsatilmagan.',
   };

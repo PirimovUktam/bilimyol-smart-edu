@@ -381,8 +381,24 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
   }
 
   Future<void> _openTelegram() async {
+    final s = _resolveStrings(context);
     final uri = Uri.parse(_telegramSupportUrl);
-    await launchUrl(uri, mode: LaunchMode.externalApplication);
+    try {
+      final launched = await launchUrl(
+        uri,
+        mode: LaunchMode.externalApplication,
+      );
+      if (!launched && mounted) {
+        ScaffoldMessenger.of(context)
+          ..hideCurrentSnackBar()
+          ..showSnackBar(SnackBar(content: Text(s.externalLinkFailed)));
+      }
+    } catch (_) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context)
+        ..hideCurrentSnackBar()
+        ..showSnackBar(SnackBar(content: Text(s.externalLinkFailed)));
+    }
   }
 
   @override
@@ -391,6 +407,7 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
     final s = _resolveStrings(context);
     final service = ref.watch(supportServiceProvider);
     final courses = ref.watch(courseStateNotifierProvider).courses;
+    final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
     final filteredFaq = filterSupportFaq(
       query: _searchQuery,
       category: _faqCategory,
@@ -401,14 +418,16 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
     return Scaffold(
       resizeToAvoidBottomInset: true,
       appBar: AppBar(
+        toolbarHeight: isLargeText ? 96 : null,
         title: Text(
           s.pick(
             uz: 'Yordam va Support',
             ru: 'Центр помощи',
             en: 'Help & Support',
           ),
-          maxLines: 1,
-          overflow: TextOverflow.ellipsis,
+          softWrap: true,
+          maxLines: isLargeText ? null : 1,
+          overflow: isLargeText ? TextOverflow.visible : TextOverflow.ellipsis,
         ),
       ),
       body: SafeArea(

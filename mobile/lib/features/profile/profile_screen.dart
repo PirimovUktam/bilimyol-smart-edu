@@ -10,6 +10,7 @@ import '../../core/auth/account_deletion_service.dart';
 import '../../core/auth/auth_error_message.dart';
 import '../../core/auth/demo_session.dart';
 import '../../core/config/supabase_config.dart';
+import '../../core/constants/app_colors.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/notifications/native_notifications.dart';
 import '../../core/theme/app_semantic_colors.dart';
@@ -90,12 +91,13 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
       context.go('/login');
       return;
     }
+    final nativeNotifications = ref.read(nativeNotificationsProvider);
     setState(() => _isLoggingOut = true);
     try {
       final auth = SupabaseConfig.client?.auth;
       if (auth == null) throw StateError('No auth client.');
       try {
-        await ref.read(nativeNotificationsProvider)?.disable();
+        await nativeNotifications?.disable();
       } on Object {
         // Device cleanup must not block account sign-out.
       }
@@ -120,6 +122,8 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
     final s = _profileStrings(context);
     final container = ProviderScope.containerOf(context, listen: false);
     final deletionService = ref.read(accountDeletionServiceProvider);
+    final nativeNotifications = ref.read(nativeNotificationsProvider);
+    final localStorage = ref.read(localStorageServiceProvider);
     final deleted = await showDialog<bool>(
       context: context,
       barrierDismissible: false,
@@ -132,12 +136,12 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
     setState(() => _isDeletingAccount = true);
     try {
       try {
-        await ref.read(nativeNotificationsProvider)?.disable();
+        await nativeNotifications?.disable();
       } on Object {
         // Device cleanup must not block post-deletion sign-out.
       }
       try {
-        await ref.read(localStorageServiceProvider).clearFlashcardSrsCache(userId);
+        await localStorage.clearFlashcardSrsCache(userId);
       } on Object {
         // Local cache cleanup is best-effort.
       }
@@ -162,8 +166,10 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
   Future<void> _sendPasswordReset() async {
     final auth = SupabaseConfig.client?.auth;
     final user = auth?.currentUser;
-    final email = user?.email;
-    if (_isSendingReset || auth == null || email == null) return;
+    final email = user?.email?.trim();
+    if (_isSendingReset || auth == null || email == null || email.isEmpty) {
+      return;
+    }
     final s = _profileStrings(context);
     final confirmed = await showDialog<bool>(
       context: context,
@@ -255,6 +261,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                     demo: demo,
                     signedInUserId: signedInAccount?.id,
                     email: signedInAccount?.email,
+                    phone: signedInAccount?.phone,
                   );
                   return SingleChildScrollView(
                     padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
@@ -481,8 +488,13 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
     required bool demo,
     required String? signedInUserId,
     required String? email,
+    required String? phone,
   }) {
     final signedIn = signedInUserId != null;
+    final trimmedEmail = email?.trim();
+    final hasEmail = trimmedEmail != null && trimmedEmail.isNotEmpty;
+    final trimmedPhone = phone?.trim();
+    final hasPhone = trimmedPhone != null && trimmedPhone.isNotEmpty;
     final s = _profileStrings(context);
     final c = AppSemanticColors.of(context);
     final notifier = ref.read(appSettingsProvider.notifier);
@@ -535,15 +547,30 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                 s.profileSecurity,
                 style: Theme.of(context).textTheme.titleSmall,
               ),
-              _ProfileValue(
-                label: s.emailLabel,
-                value: email ?? s.profileNoEmail,
-              ),
-              if (email != null)
+              if (hasEmail) ...[
+                _ProfileValue(
+                  label: s.emailLabel,
+                  value: trimmedEmail,
+                ),
                 _ProfileAction(
                   icon: Icons.lock_outline_rounded,
                   label: s.profileResetPassword,
                   onTap: _isSendingReset ? null : _sendPasswordReset,
+                ),
+              ],
+              if (hasPhone)
+                _ProfileValue(
+                  label: s.pick(
+                    uz: 'Telefon raqami',
+                    ru: 'Номер телефона',
+                    en: 'Phone number',
+                  ),
+                  value: trimmedPhone,
+                ),
+              if (!hasEmail && !hasPhone)
+                _ProfileValue(
+                  label: s.emailLabel,
+                  value: s.profileNoEmail,
                 ),
               _ProfileAction(
                 icon: Icons.devices_rounded,
@@ -661,7 +688,7 @@ class _DeleteAccountDialogState extends State<_DeleteAccountDialog> {
   @override
   Widget build(BuildContext context) {
     final s = widget.strings;
-    final errorColor = Theme.of(context).colorScheme.error;
+    final c = AppSemanticColors.of(context);
     return PopScope(
       canPop: !_submitting,
       child: AlertDialog(
@@ -691,7 +718,7 @@ class _DeleteAccountDialogState extends State<_DeleteAccountDialog> {
                   _error!,
                   key: const Key('delete_account_error_text'),
                   style: TextStyle(
-                    color: errorColor,
+                    color: c.errorText,
                     fontWeight: FontWeight.w600,
                   ),
                 ),
@@ -707,7 +734,10 @@ class _DeleteAccountDialogState extends State<_DeleteAccountDialog> {
           ),
           FilledButton(
             key: const Key('delete_account_confirm_button'),
-            style: FilledButton.styleFrom(backgroundColor: errorColor),
+            style: FilledButton.styleFrom(
+              backgroundColor: AppColors.error,
+              foregroundColor: Colors.white,
+            ),
             onPressed: (_confirmed && !_submitting) ? _submit : null,
             child: _submitting
                 ? const SizedBox(

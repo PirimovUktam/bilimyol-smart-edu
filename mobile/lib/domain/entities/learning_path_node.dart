@@ -1,4 +1,5 @@
 import '../../core/constants/adaptive_thresholds.dart';
+import '../../core/l10n/course_localization.dart' as course_l10n;
 
 enum NodeStatus {
   locked,
@@ -147,14 +148,13 @@ class LearningPathNode {
     return description;
   }
 
-  String? localizedModuleTitle(String uiLocale) {
-    if (uiLocale == 'ru') {
-      final ru = moduleTitleRu?.trim();
-      if (ru != null && ru.isNotEmpty) return ru;
-    }
-    final uz = moduleTitle?.trim();
-    return (uz != null && uz.isNotEmpty) ? uz : null;
-  }
+  String? localizedModuleTitle(String uiLocale) =>
+      course_l10n.localizedModuleTitle(
+        moduleId: moduleId,
+        moduleTitle: moduleTitle,
+        moduleTitleRu: moduleTitleRu,
+        uiLocale: uiLocale,
+      );
 
   String? localizedCanDo(String uiLocale) {
     if (uiLocale == 'ru') {

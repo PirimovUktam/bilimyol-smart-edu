@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../app/providers.dart';
+import '../../core/constants/app_colors.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/widgets/app_card.dart';
@@ -86,7 +87,6 @@ class _DeviceSessionsScreenState extends ConsumerState<DeviceSessionsScreen> {
   Future<void> _confirmAndRevoke(DeviceSession session) async {
     if (_revokingId != null || session.isCurrent) return;
     final s = _deviceStrings(context);
-    final c = AppSemanticColors.of(context);
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (dialogContext) => AlertDialog(
@@ -99,7 +99,7 @@ class _DeviceSessionsScreenState extends ConsumerState<DeviceSessionsScreen> {
           ),
           FilledButton(
             style: FilledButton.styleFrom(
-              backgroundColor: c.error,
+              backgroundColor: AppColors.error,
               foregroundColor: Colors.white,
             ),
             onPressed: () => Navigator.of(dialogContext).pop(true),
@@ -135,10 +135,17 @@ class _DeviceSessionsScreenState extends ConsumerState<DeviceSessionsScreen> {
   Widget build(BuildContext context) {
     final s = _deviceStrings(context);
     final c = AppSemanticColors.of(context);
+    final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(s.profileDevices),
+        toolbarHeight: isLargeText ? 96 : null,
+        title: Text(
+          s.profileDevices,
+          softWrap: true,
+          maxLines: isLargeText ? null : 1,
+          overflow: isLargeText ? TextOverflow.visible : TextOverflow.ellipsis,
+        ),
         actions: [
           IconButton(
             tooltip: s.retry,

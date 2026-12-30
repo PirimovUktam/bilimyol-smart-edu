@@ -7,6 +7,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../app/providers.dart';
 import '../../core/config/supabase_config.dart';
 import '../../core/l10n/app_strings.dart';
+import '../../core/l10n/course_localization.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_badge.dart';
@@ -184,40 +185,42 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
           profile?.scoresByCourse[effectiveCourseId]?[effectiveSkillId]?.score;
     }
 
+    final activeSkills = ref.read(courseStateNotifierProvider).activeSkills;
+    final learnerRepo = ref.read(learnerRepositoryProvider);
+    final service = ref.read(aiTutorServiceProvider);
+
     var recentMistakes = const <String>[];
     try {
-      final attempts = await ref
-          .read(learnerRepositoryProvider)
-          .getAnswerAttempts(12);
+      final attempts = await learnerRepo.getAnswerAttempts(12);
+      if (!mounted || requestGeneration != _requestGeneration) return;
       final mistakeLabels = <String>{};
       for (final attempt in attempts) {
         if (effectiveCourseId != null && attempt.courseId != effectiveCourseId) {
           continue;
         }
         if (!attempt.isCorrect) {
-          final activeSkills = ref
-              .read(courseStateNotifierProvider)
-              .activeSkills;
-          final skillName =
-              activeSkills
-                  .where((skill) => skill.id == attempt.skillId)
-                  .firstOrNull
-                  ?.name ??
-              (SupabaseConfig.kIncludeInMemoryBanks
-                  ? findSkillById(attempt.skillId)?.name
-                  : null);
-          if (skillName != null && skillName.trim().isNotEmpty) {
-            mistakeLabels.add(skillName);
+          final matchedSkill = activeSkills
+              .where((skill) => skill.id == attempt.skillId)
+              .firstOrNull;
+          final fallbackSkill = SupabaseConfig.kIncludeInMemoryBanks
+              ? findSkillById(attempt.skillId)
+              : null;
+          final rawName =
+              matchedSkill?.localizedName(lang) ??
+              fallbackSkill?.localizedName(lang) ??
+              localizedSkillName(attempt.skillId, '', lang);
+          if (rawName.trim().isNotEmpty) {
+            mistakeLabels.add(rawName);
           }
         }
       }
       recentMistakes = mistakeLabels.take(4).toList(growable: false);
     } catch (_) {
+      if (!mounted || requestGeneration != _requestGeneration) return;
       recentMistakes = const [];
     }
 
     try {
-      final service = ref.read(aiTutorServiceProvider);
       final response = await service.askTutor(
         AskTutorRequest(
           message: query,

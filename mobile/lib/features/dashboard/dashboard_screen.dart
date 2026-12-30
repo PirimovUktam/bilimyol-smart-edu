@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/providers.dart';
+import '../../core/constants/app_colors.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
@@ -18,7 +19,6 @@ import '../../core/widgets/yolchi_ai_mascot.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/entities/learning_path_node.dart';
 import '../../domain/personalization/learning_start.dart';
-import '../../domain/personalization/skill_scoring_engine.dart';
 import '../notifications/notification_bell.dart';
 
 class DashboardScreen extends ConsumerStatefulWidget {
@@ -149,10 +149,7 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                 ? ((100 * doneCount) / totalLessons).round().clamp(0, 100)
                 : 0;
 
-            final courseScores = profile.scoresByCourse[activeCourse.id] ?? {};
-            final overallScore = !mathPilot && courseScores.isNotEmpty
-                ? SkillScoringEngine.computeOverallScore(courseScores)
-                : progressPct;
+            final overallScore = progressPct;
 
             final allCourses = state.courses;
             final query = _searchQuery.trim().toLowerCase();
@@ -352,7 +349,7 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                                   : triggerContinueLesson,
                               style: ElevatedButton.styleFrom(
                                 backgroundColor: Colors.white,
-                                foregroundColor: const Color(0xFF171A2B),
+                                foregroundColor: AppColors.textPrimary,
                                 elevation: 0,
                                 minimumSize: const Size(44, 48),
                                 padding: const EdgeInsets.symmetric(
@@ -367,12 +364,12 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                                 mainAxisSize: MainAxisSize.min,
                                 children: [
                                   if (starting) ...[
-                                    const SizedBox(
+                                    SizedBox(
                                       width: 16,
                                       height: 16,
                                       child: CircularProgressIndicator(
                                         strokeWidth: 2,
-                                        color: Color(0xFF5546E8),
+                                        color: c.ctaPrimary,
                                       ),
                                     ),
                                     const SizedBox(width: 8),
@@ -383,15 +380,15 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                                       style: AppTypography.ui(
                                         fontSize: 14,
                                         fontWeight: FontWeight.w800,
-                                        color: const Color(0xFF171A2B),
+                                        color: AppColors.textPrimary,
                                       ),
                                     ),
                                   ),
                                   const SizedBox(width: 8),
-                                  const Icon(
+                                  Icon(
                                     Icons.arrow_forward_rounded,
                                     size: 17,
-                                    color: Color(0xFF5546E8),
+                                    color: c.ctaPrimary,
                                   ),
                                 ],
                               ),
@@ -778,17 +775,25 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                           else
                             ...filteredCourses.map((Course course) {
                               final visual = subjectVisual(course.subject, c);
-                              final cTotal = course.lessons.length;
-                              final cDone = course.lessons
-                                  .where(
-                                    (id) =>
-                                        profile.completedLessonIds.contains(id),
-                                  )
-                                  .length;
-                              final cPct = cTotal > 0
-                                  ? ((100 * cDone) / cTotal).round()
-                                  : 0;
                               final isSelected = course.id == activeCourse.id;
+                              final useActiveMathMastery =
+                                  isSelected && mathPilot && nodes.isNotEmpty;
+                              final cTotal = useActiveMathMastery
+                                  ? totalLessons
+                                  : course.lessons.length;
+                              final cDone = useActiveMathMastery
+                                  ? doneCount
+                                  : course.lessons
+                                        .where(
+                                          (id) => profile.completedLessonIds
+                                              .contains(id),
+                                        )
+                                        .length;
+                              final cPct = cTotal > 0
+                                  ? ((100 * cDone) / cTotal)
+                                        .round()
+                                        .clamp(0, 100)
+                                  : 0;
                               return Padding(
                                 padding: const EdgeInsets.only(bottom: 10),
                                 child: AppCard(

@@ -3,6 +3,8 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
+import '../../core/constants/app_colors.dart';
+import '../../core/l10n/app_strings.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_button.dart';
@@ -3773,6 +3775,7 @@ class _PhysicsVisualDiagramWidgetState
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
+    final s = AppStrings.resolve(context);
     final visual = widget.visual;
     final preview = evaluatePhysicsSimulationDart(visual.simKind, const {});
     final callouts = visual.callouts;
@@ -3796,15 +3799,19 @@ class _PhysicsVisualDiagramWidgetState
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
               decoration: BoxDecoration(
-                color: const Color(0xFF4F46E5).withValues(alpha: 0.1),
+                color: c.brandSoft,
                 borderRadius: BorderRadius.circular(999),
               ),
               child: Text(
-                'FIZIK MODEL VA DIAGRAMMA',
+                s.pick(
+                  uz: 'FIZIK MODEL VA DIAGRAMMA',
+                  ru: 'ФИЗИЧЕСКАЯ МОДЕЛЬ И ДИАГРАММА',
+                  en: 'PHYSICS MODEL & DIAGRAM',
+                ),
                 style: AppTypography.ui(
                   fontSize: 11,
                   fontWeight: FontWeight.w700,
-                  color: const Color(0xFF4F46E5),
+                  color: c.brandStrong,
                 ),
               ),
             ),
@@ -3833,19 +3840,23 @@ class _PhysicsVisualDiagramWidgetState
               child: CustomPaint(
                 painter: _PhysicsGraphPainter(
                   graph: preview.graph,
-                  primaryColor: const Color(0xFF4F46E5),
-                  secondaryColor: const Color(0xFF10B981),
+                  primaryColor: c.brand,
+                  secondaryColor: c.success,
                   gridColor: c.hairline.withValues(alpha: 0.5),
                   axisColor: c.hairline,
                 ),
               ),
             ),
             const SizedBox(height: 8),
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                Flexible(
-                  child: Text(
+            SizedBox(
+              width: double.infinity,
+              child: Wrap(
+                alignment: WrapAlignment.spaceBetween,
+                crossAxisAlignment: WrapCrossAlignment.center,
+                spacing: 8,
+                runSpacing: 4,
+                children: [
+                  Text(
                     '${preview.graph.yLabel} vs ${preview.graph.xLabel}',
                     style: AppTypography.ui(
                       fontSize: 12,
@@ -3853,16 +3864,16 @@ class _PhysicsVisualDiagramWidgetState
                       color: c.slatefine,
                     ),
                   ),
-                ),
-                Text(
-                  preview.graph.activeLabel,
-                  style: AppTypography.ui(
-                    fontSize: 12,
-                    fontWeight: FontWeight.w800,
-                    color: const Color(0xFF4F46E5),
+                  Text(
+                    preview.graph.activeLabel,
+                    style: AppTypography.ui(
+                      fontSize: 12,
+                      fontWeight: FontWeight.w800,
+                      color: c.brandStrong,
+                    ),
                   ),
-                ),
-              ],
+                ],
+              ),
             ),
             if (callouts.isNotEmpty) ...[
               const SizedBox(height: 12),
@@ -4043,6 +4054,8 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
+    final s = AppStrings.resolve(context);
+    final labTone = AppColors.subject('turkish', isDark: c.isDark);
     final lab = widget.lab;
     final sliders = getPhysicsSliders(lab.simKind);
     final output = evaluatePhysicsSimulationDart(
@@ -4073,35 +4086,44 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
                 decoration: BoxDecoration(
-                  color: const Color(0xFF7C3AED).withValues(alpha: 0.12),
+                  color: labTone.softBg,
                   borderRadius: BorderRadius.circular(999),
                 ),
                 child: Text(
-                  'VIRTUAL LABORATORIYA',
+                  s.pick(
+                    uz: 'VIRTUAL LABORATORIYA',
+                    ru: 'ВИРТУАЛЬНАЯ ЛАБОРАТОРИЯ',
+                    en: 'VIRTUAL LAB',
+                  ),
                   style: AppTypography.ui(
                     fontSize: 11,
                     fontWeight: FontWeight.w800,
-                    color: const Color(0xFF7C3AED),
+                    color: labTone.accent,
                   ),
                 ),
               ),
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
                 decoration: BoxDecoration(
-                  color: (isSafeHome
-                          ? const Color(0xFF10B981)
-                          : const Color(0xFFF59E0B))
-                      .withValues(alpha: 0.14),
+                  color: isSafeHome ? c.successSoft : c.warningSoft,
                   borderRadius: BorderRadius.circular(999),
                 ),
                 child: Text(
-                  isSafeHome ? 'Uyda xavfsiz tajriba' : 'Faqat virtual stend',
+                  isSafeHome
+                      ? s.pick(
+                          uz: 'Uyda xavfsiz tajriba',
+                          ru: 'Безопасный опыт дома',
+                          en: 'Safe home experiment',
+                        )
+                      : s.pick(
+                          uz: 'Faqat virtual stend',
+                          ru: 'Только виртуальный стенд',
+                          en: 'Virtual bench only',
+                        ),
                   style: AppTypography.ui(
                     fontSize: 11,
                     fontWeight: FontWeight.w700,
-                    color: isSafeHome
-                        ? const Color(0xFF047857)
-                        : const Color(0xFFB45309),
+                    color: isSafeHome ? c.successText : c.warningText,
                   ),
                 ),
               ),
@@ -4132,21 +4154,25 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
               width: double.infinity,
               padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
               decoration: BoxDecoration(
-                color: const Color(0xFF4F46E5).withValues(alpha: 0.07),
+                color: c.brandSoft,
                 borderRadius: BorderRadius.circular(12),
                 border: Border.all(
-                  color: const Color(0xFF4F46E5).withValues(alpha: 0.25),
+                  color: c.brand.withValues(alpha: 0.3),
                 ),
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    'Matematik model',
+                    s.pick(
+                      uz: 'Matematik model',
+                      ru: 'Математическая модель',
+                      en: 'Mathematical model',
+                    ),
                     style: AppTypography.ui(
                       fontSize: 11,
                       fontWeight: FontWeight.w800,
-                      color: const Color(0xFF4F46E5),
+                      color: c.brandStrong,
                     ),
                   ),
                   const SizedBox(height: 4),
@@ -4178,7 +4204,11 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    'Tajriba bosqiçlari',
+                    s.pick(
+                      uz: 'Tajriba bosqiçlari',
+                      ru: 'Шаги эксперимента',
+                      en: 'Experiment steps',
+                    ),
                     style: AppTypography.ui(
                       fontSize: 12,
                       fontWeight: FontWeight.w800,
@@ -4215,11 +4245,15 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  '1. Gipoteza (PREDICT)',
+                  s.pick(
+                    uz: '1. Gipoteza (PREDICT)',
+                    ru: '1. Гипотеза (PREDICT)',
+                    en: '1. Prediction (PREDICT)',
+                  ),
                   style: AppTypography.ui(
                     fontSize: 13,
                     fontWeight: FontWeight.w800,
-                    color: const Color(0xFF4F46E5),
+                    color: c.brandStrong,
                   ),
                 ),
                 const SizedBox(height: 6),
@@ -4248,12 +4282,12 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
                         ),
                         decoration: BoxDecoration(
                           color: _selectedPrediction == idx
-                              ? const Color(0xFF4F46E5).withValues(alpha: 0.12)
+                              ? c.brandSoft
                               : c.paper,
                           borderRadius: BorderRadius.circular(10),
                           border: Border.all(
                             color: _selectedPrediction == idx
-                                ? const Color(0xFF4F46E5)
+                                ? c.brand
                                 : c.hairline,
                           ),
                         ),
@@ -4274,15 +4308,23 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
                   const SizedBox(height: 6),
                   MathText(
                     _selectedPrediction == lab.correctPredictionIndex
-                        ? 'Gipoteza töğri! ${lab.predictionExplanation}'
-                        : 'Tajribada tekşiramiz: ${lab.predictionExplanation}',
+                        ? s.pick(
+                            uz: 'Gipoteza töğri! ${lab.predictionExplanation}',
+                            ru: 'Гипотеза верна! ${lab.predictionExplanation}',
+                            en: 'Correct prediction! ${lab.predictionExplanation}',
+                          )
+                        : s.pick(
+                            uz: 'Tajribada tekşiramiz: ${lab.predictionExplanation}',
+                            ru: 'Проверим в эксперименте: ${lab.predictionExplanation}',
+                            en: 'Let’s test in the lab: ${lab.predictionExplanation}',
+                          ),
                     style: AppTypography.ui(
                       fontSize: 12,
                       height: 1.4,
                       fontWeight: FontWeight.w600,
                       color: _selectedPrediction == lab.correctPredictionIndex
-                          ? const Color(0xFF047857)
-                          : const Color(0xFF4F46E5),
+                          ? c.successText
+                          : c.brandStrong,
                     ),
                   ),
                 ],
@@ -4292,7 +4334,11 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
           const SizedBox(height: 14),
           // 2. CONTROLS & SLIDERS
           Text(
-            '2. Parametrlarni boşqariş (EXPERIMENT)',
+            s.pick(
+              uz: '2. Parametrlarni boşqariş (EXPERIMENT)',
+              ru: '2. Управление параметрами (EXPERIMENT)',
+              en: '2. Control parameters (EXPERIMENT)',
+            ),
             style: AppTypography.ui(
               fontSize: 13,
               fontWeight: FontWeight.w800,
@@ -4311,7 +4357,15 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
                   _playing ? Icons.pause_rounded : Icons.play_arrow_rounded,
                   size: 18,
                 ),
-                label: Text(_playing ? 'Töxtatiş' : 'Jonlantirish'),
+                label: Text(
+                  _playing
+                      ? s.pick(uz: 'Töxtatiş', ru: 'Пауза', en: 'Pause')
+                      : s.pick(
+                          uz: 'Jonlantiriş',
+                          ru: 'Запустить',
+                          en: 'Simulate',
+                        ),
+                ),
               ),
               OutlinedButton(
                 key: const ValueKey('physics_lab_step_button'),
@@ -4321,7 +4375,9 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
               OutlinedButton(
                 key: const ValueKey('physics_lab_reset_button'),
                 onPressed: _resetAll,
-                child: const Text('Tiklaş'),
+                child: Text(
+                  s.pick(uz: 'Tiklaş', ru: 'Сбросить', en: 'Reset'),
+                ),
               ),
             ],
           ),
@@ -4345,7 +4401,7 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
                   style: AppTypography.ui(
                     fontSize: 13,
                     fontWeight: FontWeight.w800,
-                    color: const Color(0xFF4F46E5),
+                    color: c.brandStrong,
                   ),
                 ),
               ],
@@ -4379,7 +4435,11 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
           const SizedBox(height: 10),
           // 3. LIVE READOUTS & DYNAMIC GRAPH
           Text(
-            '3. Jonli SI körsatkiçlar va grafik (VISUALIZE)',
+            s.pick(
+              uz: '3. Jonli SI körsatkiçlar va grafik (VISUALIZE)',
+              ru: '3. Живые показания СИ и график (VISUALIZE)',
+              en: '3. Live SI readouts & graph (VISUALIZE)',
+            ),
             style: AppTypography.ui(
               fontSize: 13,
               fontWeight: FontWeight.w800,
@@ -4399,13 +4459,11 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
                     vertical: 8,
                   ),
                   decoration: BoxDecoration(
-                    color: ro.highlight
-                        ? const Color(0xFF4F46E5).withValues(alpha: 0.08)
-                        : c.subtle,
+                    color: ro.highlight ? c.brandSoft : c.subtle,
                     borderRadius: BorderRadius.circular(12),
                     border: Border.all(
                       color: ro.highlight
-                          ? const Color(0xFF4F46E5).withValues(alpha: 0.4)
+                          ? c.brand.withValues(alpha: 0.45)
                           : c.hairline,
                     ),
                   ),
@@ -4460,35 +4518,39 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
                   child: CustomPaint(
                     painter: _PhysicsGraphPainter(
                       graph: output.graph,
-                      primaryColor: const Color(0xFF4F46E5),
-                      secondaryColor: const Color(0xFF10B981),
+                      primaryColor: c.brand,
+                      secondaryColor: c.success,
                       gridColor: c.hairline.withValues(alpha: 0.6),
                       axisColor: c.hairline,
                     ),
                   ),
                 ),
                 const SizedBox(height: 6),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    Flexible(
-                      child: Text(
+                SizedBox(
+                  width: double.infinity,
+                  child: Wrap(
+                    alignment: WrapAlignment.spaceBetween,
+                    crossAxisAlignment: WrapCrossAlignment.center,
+                    spacing: 8,
+                    runSpacing: 4,
+                    children: [
+                      Text(
                         'X: ${output.graph.xLabel} · Y: ${output.graph.yLabel}',
                         style: AppTypography.ui(
                           fontSize: 11,
                           color: c.slatefine,
                         ),
                       ),
-                    ),
-                    Text(
-                      output.graph.activeLabel,
-                      style: AppTypography.ui(
-                        fontSize: 12,
-                        fontWeight: FontWeight.w800,
-                        color: const Color(0xFF4F46E5),
+                      Text(
+                        output.graph.activeLabel,
+                        style: AppTypography.ui(
+                          fontSize: 12,
+                          fontWeight: FontWeight.w800,
+                          color: c.brandStrong,
+                        ),
                       ),
-                    ),
-                  ],
+                    ],
+                  ),
                 ),
                 const SizedBox(height: 6),
                 Text(
@@ -4504,24 +4566,35 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
           ),
           const SizedBox(height: 12),
           // 4. EXPERIMENT TABLE
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          Wrap(
+            alignment: WrapAlignment.spaceBetween,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            spacing: 8,
+            runSpacing: 4,
             children: [
-              Flexible(
-                child: Text(
-                  'Tajriba jadvali (${_trials.length} ta ölçov)',
-                  style: AppTypography.ui(
-                    fontSize: 13,
-                    fontWeight: FontWeight.w800,
-                    color: c.ink,
-                  ),
+              Text(
+                s.pick(
+                  uz: 'Tajriba jadvali (${_trials.length} ta ölçov)',
+                  ru: 'Таблица измерений (${_trials.length})',
+                  en: 'Experiment log (${_trials.length} trials)',
+                ),
+                style: AppTypography.ui(
+                  fontSize: 13,
+                  fontWeight: FontWeight.w800,
+                  color: c.ink,
                 ),
               ),
               TextButton.icon(
                 key: const ValueKey('physics_lab_record_button'),
                 onPressed: () => _recordTrial(sliders, output),
                 icon: const Icon(Icons.add_chart_rounded, size: 18),
-                label: const Text('Ölçovni yoziş'),
+                label: Text(
+                  s.pick(
+                    uz: 'Ölçovni yoziş',
+                    ru: 'Записать измерение',
+                    en: 'Record trial',
+                  ),
+                ),
               ),
             ],
           ),
@@ -4550,7 +4623,11 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
           if (lab.safetyNote.isNotEmpty) ...[
             const SizedBox(height: 10),
             Text(
-              'Xavfsizlik eslatmasi: ${lab.safetyNote}',
+              s.pick(
+                uz: 'Xavfsizlik eslatmasi: ${lab.safetyNote}',
+                ru: 'Памятка по безопасности: ${lab.safetyNote}',
+                en: 'Safety note: ${lab.safetyNote}',
+              ),
               style: AppTypography.ui(
                 fontSize: 12,
                 height: 1.4,
@@ -4563,11 +4640,15 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
             width: double.infinity,
             padding: const EdgeInsets.all(12),
             decoration: BoxDecoration(
-              color: const Color(0xFF10B981).withValues(alpha: 0.08),
+              color: c.successSoft,
               borderRadius: BorderRadius.circular(12),
             ),
             child: MathText(
-              'Xulosa: ${lab.conclusion}',
+              s.pick(
+                uz: 'Xulosa: ${lab.conclusion}',
+                ru: 'Вывод: ${lab.conclusion}',
+                en: 'Takeaway: ${lab.conclusion}',
+              ),
               style: AppTypography.ui(
                 fontSize: 13,
                 height: 1.4,
@@ -4580,12 +4661,28 @@ class _PhysicsVirtualLabWidgetState extends State<PhysicsVirtualLabWidget> {
           AppButton(
             key: const ValueKey('physics_lab_complete_button'),
             text: widget.completed
-                ? 'Virtual tajriba tasdiqlandi ✓'
+                ? s.pick(
+                    uz: 'Virtual tajriba tasdiqlandi ✓',
+                    ru: 'Виртуальный опыт подтверждён ✓',
+                    en: 'Virtual lab confirmed ✓',
+                  )
                 : _selectedPrediction == null
-                ? 'Avval yuqoridagi gipotezani tanlang'
+                ? s.pick(
+                    uz: 'Avval yuqoridagi gipotezani tanlang',
+                    ru: 'Сначала выберите гипотезу выше',
+                    en: 'Select a prediction above first',
+                  )
                 : !hasExperimented
-                ? 'Slayder yoki jonlantiriş orqali tajriba ötkazing'
-                : 'Tajriba xulosasini tasdiqlaş',
+                ? s.pick(
+                    uz: 'Slayder yoki jonlantiriş orqali tajriba ötkazing',
+                    ru: 'Проведите опыт с помощью ползунка или запуска',
+                    en: 'Run the simulation or adjust a slider first',
+                  )
+                : s.pick(
+                    uz: 'Tajriba xulosasini tasdiqlaş',
+                    ru: 'Подтвердить вывод эксперимента',
+                    en: 'Confirm lab takeaway',
+                  ),
             isFullWidth: true,
             onPressed: canConfirm ? widget.onCompleted : null,
           ),

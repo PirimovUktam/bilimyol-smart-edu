@@ -36,8 +36,11 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
   Timer? _oauthCancelTimer;
   bool _isLoading = false;
   bool _isGoogleLoading = false;
+  bool _isResendingConfirmation = false;
+  bool _needsEmailConfirmation = false;
   bool _passwordVisible = false;
   String? _errorMsg;
+  String? _resendNotice;
 
   static AppStrings _resolveStrings(BuildContext context) =>
       AppStrings.resolve(context);
@@ -109,6 +112,8 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
     setState(() {
       _isLoading = true;
       _errorMsg = null;
+      _needsEmailConfirmation = false;
+      _resendNotice = null;
     });
 
     finishingSignIn.value = true;
@@ -138,9 +143,51 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
         } catch (_) {}
       }
       finishingSignIn.value = false;
+      final isUnconfirmed =
+          error is AuthException && error.code == 'email_not_confirmed';
       if (mounted) {
         setState(() {
           _isLoading = false;
+          _needsEmailConfirmation = isUnconfirmed;
+          _errorMsg = authErrorMessage(error, strings: s);
+        });
+      }
+    }
+  }
+
+  Future<void> _handleResendConfirmation() async {
+    final s = _resolveStrings(context);
+    final email = _emailController.text.trim();
+    if (_isResendingConfirmation || email.isEmpty) return;
+    final client = SupabaseConfig.client;
+    if (client == null) {
+      setState(() => _errorMsg = s.authServiceOfflineShort);
+      return;
+    }
+    setState(() {
+      _isResendingConfirmation = true;
+      _resendNotice = null;
+    });
+    try {
+      await client.auth.resend(
+        type: OtpType.signup,
+        email: email,
+        emailRedirectTo: SupabaseConfig.oauthCallbackUrl,
+      );
+      if (mounted) {
+        setState(() {
+          _isResendingConfirmation = false;
+          _resendNotice = s.pick(
+            uz: 'Tasdiq xati qayta yuborildi. Poçtangiz va spam papkasini tekşiring.',
+            ru: 'Письмо с подтверждением отправлено повторно. Проверьте почту и папку «Спам».',
+            en: 'Confirmation email resent. Please check your inbox and spam folder.',
+          );
+        });
+      }
+    } catch (error) {
+      if (mounted) {
+        setState(() {
+          _isResendingConfirmation = false;
           _errorMsg = authErrorMessage(error, strings: s);
         });
       }
@@ -391,6 +438,50 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
 
                         if (_errorMsg != null) ...[
                           AuthErrorBanner(message: _errorMsg!),
+                          if (_needsEmailConfirmation) ...[
+                            const SizedBox(height: 10),
+                            AppButton(
+                              key: const Key('resend_confirmation_button'),
+                              text: s.pick(
+                                uz: 'Tasdiq xatini qayta yuboriş',
+                                ru: 'Отправить письмо повторно',
+                                en: 'Resend confirmation email',
+                              ),
+                              isFullWidth: true,
+                              variant: AppButtonVariant.outline,
+                              size: AppButtonSize.small,
+                              isLoading: _isResendingConfirmation,
+                              onPressed:
+                                  (_isLoading || _isResendingConfirmation)
+                                  ? null
+                                  : _handleResendConfirmation,
+                            ),
+                          ],
+                          const SizedBox(height: 14),
+                        ],
+                        if (_resendNotice != null) ...[
+                          Container(
+                            key: const Key('resend_confirmation_notice'),
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 12,
+                              vertical: 10,
+                            ),
+                            decoration: BoxDecoration(
+                              color: c.successSoft,
+                              borderRadius: BorderRadius.circular(12),
+                              border: Border.all(
+                                color: c.success.withValues(alpha: 0.4),
+                              ),
+                            ),
+                            child: Text(
+                              _resendNotice!,
+                              style: AppTypography.ui(
+                                fontSize: 12.5,
+                                fontWeight: FontWeight.w600,
+                                color: c.successText,
+                              ),
+                            ),
+                          ),
                           const SizedBox(height: 14),
                         ],
 
@@ -409,12 +500,15 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
                                 color: Colors.white,
                                 shape: BoxShape.circle,
                               ),
-                              child: Text(
-                                'G',
-                                style: AppTypography.ui(
-                                  fontSize: 14,
-                                  fontWeight: FontWeight.w800,
-                                  color: c.ctaPrimary,
+                              child: FittedBox(
+                                fit: BoxFit.scaleDown,
+                                child: Text(
+                                  'G',
+                                  style: AppTypography.ui(
+                                    fontSize: 14,
+                                    fontWeight: FontWeight.w800,
+                                    color: c.ctaPrimary,
+                                  ),
                                 ),
                               ),
                             ),
@@ -460,8 +554,14 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
                           textInputAction: TextInputAction.next,
                           autofillHints: const [AutofillHints.email],
                           onChanged: (_) {
-                            if (_errorMsg != null) {
-                              setState(() => _errorMsg = null);
+                            if (_errorMsg != null ||
+                                _needsEmailConfirmation ||
+                                _resendNotice != null) {
+                              setState(() {
+                                _errorMsg = null;
+                                _needsEmailConfirmation = false;
+                                _resendNotice = null;
+                              });
                             }
                           },
                           style: AppTypography.ui(
@@ -523,8 +623,14 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
                           textInputAction: TextInputAction.done,
                           autofillHints: const [AutofillHints.password],
                           onChanged: (_) {
-                            if (_errorMsg != null) {
-                              setState(() => _errorMsg = null);
+                            if (_errorMsg != null ||
+                                _needsEmailConfirmation ||
+                                _resendNotice != null) {
+                              setState(() {
+                                _errorMsg = null;
+                                _needsEmailConfirmation = false;
+                                _resendNotice = null;
+                              });
                             }
                           },
                           onSubmitted: (_) {

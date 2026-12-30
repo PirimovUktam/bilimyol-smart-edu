@@ -446,6 +446,7 @@ void main() {
             signedInAccountProvider.overrideWithValue((
               id: 'user_del_1',
               email: 'del@bilimyol.uz',
+              phone: null,
             )),
             accountDeletionServiceProvider.overrideWithValue(fakeDeletion),
           ],
@@ -537,6 +538,7 @@ void main() {
             signedInAccountProvider.overrideWithValue((
               id: 'user_del_inflight',
               email: 'inflight@bilimyol.uz',
+              phone: null,
             )),
             accountDeletionServiceProvider.overrideWithValue(fakeDeletion),
           ],

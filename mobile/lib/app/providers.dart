@@ -214,7 +214,7 @@ final accountDeletionServiceProvider = Provider<AccountDeletionService>(
   (ref) => const SupabaseAccountDeletionService(),
 );
 final signedInAccountProvider =
-    Provider.autoDispose<({String id, String? email})?>((ref) {
+    Provider.autoDispose<({String id, String? email, String? phone})?>((ref) {
       void onDemoChanged() => ref.invalidateSelf();
       demoSessionActive.addListener(onDemoChanged);
       final authSub = SupabaseConfig.client?.auth.onAuthStateChange.listen(
@@ -227,7 +227,7 @@ final signedInAccountProvider =
       if (demoSessionActive.value) return null;
       final user = SupabaseConfig.client?.auth.currentUser;
       if (user == null) return null;
-      return (id: user.id, email: user.email);
+      return (id: user.id, email: user.email, phone: user.phone);
     });
 final externalLinksServiceProvider = Provider<ExternalLinksService>(
   (ref) => const ExternalLinksService(),

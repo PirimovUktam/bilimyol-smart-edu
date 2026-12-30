@@ -3,10 +3,12 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:just_audio/just_audio.dart';
 
+import '../../core/constants/app_colors.dart';
 import '../../core/l10n/app_strings.dart';
 import '../../core/media/turkish_media_source.dart';
 import '../../core/speech/turkish_speech_engine.dart';
 import '../../core/theme/app_semantic_colors.dart';
+import '../../core/theme/app_typography.dart';
 import '../../core/widgets/app_card.dart';
 import '../../domain/assessment/tys_scoring.dart';
 import '../../domain/entities/lesson.dart';
@@ -36,7 +38,9 @@ class TurkishDomainPill extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final c = AppSemanticColors.of(context);
     final s = _resolveTurkishStrings(context, isRu, localeCode);
+    final isDark = c.isDark;
     final (label, color, icon) = switch (domain) {
       'speaking' => (
         s.pick(
@@ -44,7 +48,7 @@ class TurkishDomainPill extends StatelessWidget {
           ru: 'Konuşma · Говорение',
           en: 'Konuşma · Speaking',
         ),
-        const Color(0xFFE11D48),
+        AppColors.subject('english', isDark: isDark).accent,
         Icons.mic_rounded,
       ),
       'listening' => (
@@ -53,7 +57,7 @@ class TurkishDomainPill extends StatelessWidget {
           ru: 'Dinleme · Аудирование',
           en: 'Dinleme · Listening',
         ),
-        const Color(0xFF0284C7),
+        AppColors.subject('physics', isDark: isDark).accent,
         Icons.headphones_rounded,
       ),
       'vocab' => (
@@ -62,7 +66,7 @@ class TurkishDomainPill extends StatelessWidget {
           ru: 'Sözcük · Словарь',
           en: 'Sözcük · Vocabulary',
         ),
-        const Color(0xFFD97706),
+        AppColors.subject('logic', isDark: isDark).accent,
         Icons.auto_awesome_rounded,
       ),
       'grammar' => (
@@ -71,7 +75,7 @@ class TurkishDomainPill extends StatelessWidget {
           ru: 'Dil Bilgisi · Грамматика',
           en: 'Dil Bilgisi · Grammar',
         ),
-        const Color(0xFF4F46E5),
+        AppColors.subject('mathematics', isDark: isDark).accent,
         Icons.layers_rounded,
       ),
       'reading' => (
@@ -80,7 +84,7 @@ class TurkishDomainPill extends StatelessWidget {
           ru: 'Okuma · Чтение',
           en: 'Okuma · Reading',
         ),
-        const Color(0xFF059669),
+        AppColors.subject('it', isDark: isDark).accent,
         Icons.menu_book_rounded,
       ),
       'writing' => (
@@ -89,7 +93,7 @@ class TurkishDomainPill extends StatelessWidget {
           ru: 'Yazma · Письмо',
           en: 'Yazma · Writing',
         ),
-        const Color(0xFF7C3AED),
+        AppColors.subject('turkish', isDark: isDark).accent,
         Icons.edit_note_rounded,
       ),
       'tys' => (
@@ -98,12 +102,12 @@ class TurkishDomainPill extends StatelessWidget {
           ru: 'TYS B2–C1 Экзамен',
           en: 'TYS B2–C1 Exam',
         ),
-        const Color(0xFF312E81),
+        c.brandStrong,
         Icons.workspace_premium_rounded,
       ),
       _ => (
         s.pick(uz: 'Turk tili', ru: 'Турецкий язык', en: 'Turkish'),
-        const Color(0xFFE11D48),
+        AppColors.subject('english', isDark: isDark).accent,
         Icons.translate_rounded,
       ),
     };
@@ -162,13 +166,14 @@ class _TurkishCarouselDeckWidgetState extends State<TurkishCarouselDeckWidget> {
     if (oldWidget.slides != widget.slides) _index = 0;
   }
 
-  Color _accentFor(String kind) => switch (kind) {
-    'hook' => const Color(0xFFE11D48),
-    'vocab' => const Color(0xFFD97706),
-    'grammar' => const Color(0xFF4F46E5),
-    'uzbek_contrast' => const Color(0xFF0284C7),
-    'false_friend' => const Color(0xFFEA580C),
-    _ => const Color(0xFF059669),
+  Color _accentFor(String kind, {required bool isDark}) => switch (kind) {
+    'hook' => AppColors.subject('english', isDark: isDark).accent,
+    'vocab' => AppColors.subject('logic', isDark: isDark).accent,
+    'grammar' => AppColors.subject('mathematics', isDark: isDark).accent,
+    'uzbek_contrast' => AppColors.subject('physics', isDark: isDark).accent,
+    'false_friend' =>
+      isDark ? const Color(0xFFFDBA74) : const Color(0xFFC2410C),
+    _ => AppColors.subject('it', isDark: isDark).accent,
   };
 
   @override
@@ -177,7 +182,7 @@ class _TurkishCarouselDeckWidgetState extends State<TurkishCarouselDeckWidget> {
     final c = AppSemanticColors.of(context);
     final safeIdx = _index.clamp(0, widget.slides.length - 1);
     final slide = widget.slides[safeIdx];
-    final accent = _accentFor(slide.kind);
+    final accent = _accentFor(slide.kind, isDark: c.isDark);
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -252,9 +257,9 @@ class _TurkishCarouselDeckWidgetState extends State<TurkishCarouselDeckWidget> {
                       slide.pronunciation!.isNotEmpty)
                     Text(
                       slide.pronunciation!,
-                      style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                      style: AppTypography.mono(
+                        fontSize: 12.5,
                         color: c.slatefine,
-                        fontFamily: 'monospace',
                       ),
                     ),
                 ],
@@ -563,9 +568,9 @@ class _TurkishGrammarVisualizerWidgetState
                 const SizedBox(height: 4),
                 Text(
                   lab.challengeStem,
-                  style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                  style: AppTypography.mono(
+                    fontSize: 12.5,
                     color: c.slatefine,
-                    fontFamily: 'monospace',
                   ),
                 ),
                 const SizedBox(height: 10),
@@ -899,12 +904,12 @@ class _TurkishSpeakingStudioWidgetState
       ...a.modelReplies,
     ]);
 
+    final roseTone = AppColors.subject('english', isDark: c.isDark);
+
     return AppCard(
       padding: const EdgeInsets.all(16),
-      borderColor: const Color(0xFFE11D48).withValues(alpha: 0.30),
-      backgroundColor: const Color(0xFFE11D48).withValues(
-        alpha: c.isDark ? 0.12 : 0.04,
-      ),
+      borderColor: roseTone.accent.withValues(alpha: 0.35),
+      backgroundColor: roseTone.softBg,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -1015,9 +1020,9 @@ class _TurkishSpeakingStudioWidgetState
                 const SizedBox(height: 4),
                 Text(
                   a.pronunciationGuide,
-                  style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                    color: const Color(0xFFE11D48),
-                    fontFamily: 'monospace',
+                  style: AppTypography.mono(
+                    fontSize: 12.5,
+                    color: roseTone.accent,
                   ),
                 ),
                 const SizedBox(height: 4),
@@ -1228,9 +1233,14 @@ class TurkishEditorialBadgeWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final c = AppSemanticColors.of(context);
     final s = _resolveTurkishStrings(context, isRu, localeCode);
     final approved = editorial?.isHumanApproved == true;
-    final color = approved ? const Color(0xFF059669) : const Color(0xFFD97706);
+    final color = approved ? c.successText : c.warningText;
+    final softBg = approved ? c.successSoft : c.warningSoft;
+    final borderColor = (approved ? c.success : c.warning).withValues(
+      alpha: 0.35,
+    );
     final label = approved
         ? s.pick(
             uz: 'Ekspert tasdiqlagan ✓',
@@ -1247,9 +1257,9 @@ class TurkishEditorialBadgeWidget extends StatelessWidget {
       key: const Key('turkish_editorial_badge'),
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
       decoration: BoxDecoration(
-        color: color.withValues(alpha: 0.12),
+        color: softBg,
         borderRadius: BorderRadius.circular(999),
-        border: Border.all(color: color.withValues(alpha: 0.35)),
+        border: Border.all(color: borderColor),
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,
@@ -1300,10 +1310,8 @@ class TurkishLevelExitSummaryCardWidget extends StatelessWidget {
     return AppCard(
       key: const Key('turkish_level_exit_summary'),
       padding: const EdgeInsets.all(16),
-      borderColor: const Color(0xFF059669).withValues(alpha: 0.35),
-      backgroundColor: const Color(0xFF059669).withValues(
-        alpha: c.isDark ? 0.12 : 0.05,
-      ),
+      borderColor: c.success.withValues(alpha: 0.35),
+      backgroundColor: c.successSoft,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -1316,15 +1324,15 @@ class TurkishLevelExitSummaryCardWidget extends StatelessWidget {
               Text(
                 'CEFR $cefrLevel · ${s.pick(uz: 'Daraja sinovi', ru: 'Итог этапа', en: 'Level checkpoint')}',
                 style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                  color: const Color(0xFF059669),
+                  color: c.successText,
                   fontWeight: FontWeight.w800,
                 ),
               ),
               Text(
                 '$correctCount/$totalCount ($pct%)',
-                style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                  fontFamily: 'monospace',
-                  fontWeight: FontWeight.w900,
+                style: AppTypography.mono(
+                  fontSize: 14,
+                  fontWeight: FontWeight.w800,
                   color: c.ink,
                 ),
               ),
@@ -1366,8 +1374,8 @@ class TurkishLevelExitSummaryCardWidget extends StatelessWidget {
                     const SizedBox(width: 8),
                     Text(
                       '${stat.passed}/${stat.total}',
-                      style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                        fontFamily: 'monospace',
+                      style: AppTypography.mono(
+                        fontSize: 12.5,
                         fontWeight: FontWeight.w800,
                         color: c.ink,
                       ),
@@ -1413,7 +1421,7 @@ class TurkishTysResultCardWidget extends StatelessWidget {
     final totalStr = formatTysScore(result.total);
     final isFail =
         result.band == TysBand.belowMinimum || result.band == TysBand.belowB2;
-    final headerColor = isFail ? const Color(0xFFE11D48) : const Color(0xFF4F46E5);
+    final headerColor = isFail ? c.errorText : c.brandStrong;
 
     final bandLabel = switch (result.band) {
       TysBand.c1 => s.pick(
@@ -1516,9 +1524,9 @@ class TurkishTysResultCardWidget extends StatelessWidget {
               ),
               Text(
                 '$totalStr / 100',
-                style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                  fontFamily: 'monospace',
-                  fontWeight: FontWeight.w900,
+                style: AppTypography.mono(
+                  fontSize: 14,
+                  fontWeight: FontWeight.w800,
                   color: c.ink,
                 ),
               ),
@@ -1548,7 +1556,7 @@ class TurkishTysResultCardWidget extends StatelessWidget {
                     borderRadius: BorderRadius.circular(10),
                     border: Border.all(
                       color: failed
-                          ? const Color(0xFFE11D48).withValues(alpha: 0.5)
+                          ? c.error.withValues(alpha: 0.5)
                           : c.hairline,
                     ),
                   ),
@@ -1579,9 +1587,9 @@ class TurkishTysResultCardWidget extends StatelessWidget {
                       ),
                       Text(
                         '${formatTysScore(score)}/25',
-                        style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                          fontFamily: 'monospace',
-                          fontWeight: FontWeight.w900,
+                        style: AppTypography.mono(
+                          fontSize: 12.5,
+                          fontWeight: FontWeight.w800,
                           color: failed ? c.errorText : c.ink,
                         ),
                       ),
@@ -1734,7 +1742,7 @@ class _TurkishVocabBankWidgetState extends State<TurkishVocabBankWidget> {
                       vertical: 4,
                     ),
                     decoration: BoxDecoration(
-                      color: const Color(0xFFD97706).withValues(alpha: 0.14),
+                      color: c.warningSoft,
                       borderRadius: BorderRadius.circular(999),
                     ),
                     child: Text(
@@ -1744,7 +1752,7 @@ class _TurkishVocabBankWidgetState extends State<TurkishVocabBankWidget> {
                         en: 'Vocabulary bank',
                       ),
                       style: Theme.of(context).textTheme.labelSmall?.copyWith(
-                        color: const Color(0xFFB45309),
+                        color: c.warningText,
                         fontWeight: FontWeight.w800,
                       ),
                     ),
@@ -1752,8 +1760,8 @@ class _TurkishVocabBankWidgetState extends State<TurkishVocabBankWidget> {
                   Text(
                     '${filtered.length} / ${widget.bank.items.length}',
                     key: const Key('turkish_vocab_count'),
-                    style: Theme.of(context).textTheme.labelSmall?.copyWith(
-                      fontFamily: 'monospace',
+                    style: AppTypography.mono(
+                      fontSize: 12,
                       color: c.slatefine,
                       fontWeight: FontWeight.w700,
                     ),
@@ -1881,14 +1889,11 @@ class _TurkishVocabBankWidgetState extends State<TurkishVocabBankWidget> {
                                   ),
                                   child: Text(
                                     item.pos,
-                                    style: Theme.of(context)
-                                        .textTheme
-                                        .labelSmall
-                                        ?.copyWith(
-                                          fontFamily: 'monospace',
-                                          color: c.brand,
-                                          fontWeight: FontWeight.w700,
-                                        ),
+                                    style: AppTypography.mono(
+                                      fontSize: 11.5,
+                                      color: c.brandStrong,
+                                      fontWeight: FontWeight.w700,
+                                    ),
                                   ),
                                 ),
                               ],

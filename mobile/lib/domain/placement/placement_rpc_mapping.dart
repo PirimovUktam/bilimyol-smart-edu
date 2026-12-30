@@ -1,4 +1,5 @@
 import '../../core/l10n/uzbek_alphabet.dart';
+import '../entities/lesson_media.dart';
 import '../entities/placement_session.dart';
 import '../entities/question.dart';
 import 'placement_difficulty.dart';
@@ -66,6 +67,7 @@ class PlacementRpcMapping {
       optionsRu: optionsRu,
       correctIndex: -1,
       cefrLevel: serverCefr ?? localQuestion?.cefrLevel,
+      media: LessonMedia.tryParse(row['media']) ?? localQuestion?.media,
       difficulty: serverDifficulty ?? localDifficulty,
       explanation: '',
       formulaLatex: row['formula_latex'] as String? ?? localQuestion?.formulaLatex,

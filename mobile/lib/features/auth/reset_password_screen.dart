@@ -81,11 +81,18 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
     final s = AppStrings.resolve(context);
+    final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
 
     return Scaffold(
       appBar: AppBar(
         automaticallyImplyLeading: false,
-        title: Text(s.resetPasswordTitle),
+        toolbarHeight: isLargeText ? 96 : null,
+        title: Text(
+          s.resetPasswordTitle,
+          softWrap: true,
+          maxLines: isLargeText ? null : 1,
+          overflow: isLargeText ? TextOverflow.visible : TextOverflow.ellipsis,
+        ),
       ),
       body: SafeArea(
         child: Center(
