@@ -14,13 +14,16 @@ import {
 } from "./providers.ts";
 
 const table = "learning_push_devices";
+const MAX_BODY_BYTES = 16 * 1024;
 const allowedOrigins = new Set([
   "https://bilimyol.uz",
   "https://www.bilimyol.uz",
+  "https://app.bilimyol.uz",
   "https://bilimyol-smart-edu.vercel.app",
-  ...(Deno.env.get("APP_ORIGINS") || Deno.env.get("APP_ORIGIN") || "").split(
-    ",",
-  ).map((origin) => origin.trim()),
+  ...(Deno.env.get("APP_ORIGINS") || Deno.env.get("APP_ORIGIN") || "")
+    .split(",")
+    .map((origin) => origin.trim().replace(/\/$/, ""))
+    .filter(Boolean),
 ]);
 const baseUrl = Deno.env.get("SUPABASE_URL") ?? "";
 const serviceKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
@@ -41,19 +44,19 @@ export const NOTIFICATION_COPY: Record<
   { title: string; body: string; test: string }
 > = {
   uz: {
-    title: "O‘quv eslatmasi",
-    body: "Bugungi maqsad sari keyingi qadamni qo‘ying.",
-    test: "Bu BilimYo‘l sinov bildirishnomasi.",
+    title: "Öquv eslatmasi",
+    body: "Bugungi maqsad sari keyingi qadamni qöying.",
+    test: "Bu BilimYöl sinov bildirişnomasi.",
   },
   ru: {
     title: "Учебное напоминание",
     body: "Сделайте следующий шаг к сегодняшней цели.",
-    test: "Это тестовое уведомление BilimYo‘l.",
+    test: "Это тестовое уведомление BilimYöl.",
   },
   en: {
     title: "Study reminder",
     body: "Take the next step toward today's goal.",
-    test: "This is a BilimYo‘l test notification.",
+    test: "This is a BilimYöl test notification.",
   },
 };
 
@@ -77,7 +80,7 @@ export function buildPushMessage(
       : undefined;
   const words = NOTIFICATION_COPY[normalizeLocale(device.locale)];
   return {
-    title: daily ? words.title : "BilimYo‘l",
+    title: daily ? words.title : "BilimYöl",
     body: daily ? words.body : words.test,
     notificationId: daily
       ? `reminder-${device.last_reminder_on}`
@@ -97,9 +100,46 @@ function isDispatcher(value: string | null, secret = dispatcherSecret) {
   return actual.length === expected.length && timingSafeEqual(actual, expected);
 }
 
+async function readBoundedBody(
+  req: Request,
+  maxBytes: number,
+): Promise<{ text: string } | { tooLarge: true }> {
+  const declaredLength = Number(req.headers.get("content-length"));
+  if (Number.isFinite(declaredLength) && declaredLength > maxBytes) {
+    return { tooLarge: true };
+  }
+  const reader = req.body?.getReader();
+  if (!reader) {
+    return { text: "" };
+  }
+  const decoder = new TextDecoder();
+  let text = "";
+  let totalBytes = 0;
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      totalBytes += value.byteLength;
+      if (totalBytes > maxBytes) {
+        await reader.cancel();
+        return { tooLarge: true };
+      }
+      text += decoder.decode(value, { stream: true });
+    }
+    text += decoder.decode();
+    return { text };
+  } finally {
+    reader.releaseLock();
+  }
+}
+
 export interface NotificationDbClient {
   getUser(token: string): Promise<{
-    user: { id: string; is_anonymous?: boolean } | null;
+    user: {
+      id: string;
+      is_anonymous?: boolean;
+      app_metadata?: { provider?: unknown } | null;
+    } | null;
     error: unknown;
   }>;
   getAccountStatus(userId: string): Promise<string | null>;
@@ -299,7 +339,7 @@ export function createLearningNotificationsHandler(options: {
   }
 
   return async (req: Request): Promise<Response> => {
-    const origin = req.headers.get("Origin");
+    const origin = req.headers.get("Origin")?.replace(/\/$/, "");
     const headers = {
       ...(origin && origins.has(origin)
         ? { "Access-Control-Allow-Origin": origin }
@@ -322,13 +362,12 @@ export function createLearningNotificationsHandler(options: {
     if (!client) return reply({ error: "unavailable" }, 503);
 
     try {
-      if (Number(req.headers.get("content-length")) > 10_000) {
+      const bodyResult = await readBoundedBody(req, MAX_BODY_BYTES);
+      if ("tooLarge" in bodyResult) {
         return reply({ error: "invalid_request" }, 413);
       }
-      const body = await req.text();
-      if (body.length > 10_000) return reply({ error: "invalid_request" }, 413);
-      const input = JSON.parse(body);
-      if (!input || typeof input !== "object") {
+      const input = JSON.parse(bodyResult.text);
+      if (!input || typeof input !== "object" || Array.isArray(input)) {
         return reply({ error: "invalid_request" }, 400);
       }
       if (input.action === "dispatch") {
@@ -342,7 +381,12 @@ export function createLearningNotificationsHandler(options: {
         ?.[1];
       if (!token) return reply({ error: "unauthorized" }, 401);
       const { user, error: authError } = await client.getUser(token);
-      if (authError || !user || user.is_anonymous) {
+      if (
+        authError ||
+        !user ||
+        user.is_anonymous === true ||
+        user.app_metadata?.provider === "anonymous"
+      ) {
         return reply({ error: "unauthorized" }, 401);
       }
 

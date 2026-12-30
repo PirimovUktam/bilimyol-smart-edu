@@ -447,3 +447,121 @@ Deno.test('EskizProvider refreshes expired token on the same instance before cal
     assertEquals(sentAuthHeaders, ['Bearer flaky_tok_1', 'Bearer flaky_tok_1', 'Bearer flaky_tok_2']);
   }
 });
+
+Deno.test('verifyStandardWebhookSignature signs trimmedTimestamp when timestamp has surrounding whitespace', async () => {
+  const secretRaw = btoa('trimmed-ts-webhook-secret-32byte');
+  const secret = `v1,whsec_${secretRaw}`;
+  const body = JSON.stringify({ user: { phone: '+998901234567' }, sms: { otp: '123456' } });
+  const now = 1_750_000_000;
+  const sig = await signWebhook(secretRaw, 'msg_trim_1', String(now), body);
+
+  assertEquals(
+    await verifyStandardWebhookSignature({
+      secret,
+      rawBody: body,
+      webhookId: 'msg_trim_1',
+      webhookTimestamp: `  ${now}  `,
+      webhookSignature: sig,
+      nowSeconds: now,
+    }),
+    true,
+  );
+});
+
+Deno.test('FallbackSmsProvider preserves primary and fallback errorCode when both providers fail', async () => {
+  const primaryFail = new FallbackSmsProvider(
+    {
+      name: 'eskiz',
+      sendOtp: () => Promise.resolve({ ok: false, provider: 'eskiz', errorCode: 'eskiz_http_502' }),
+    },
+    {
+      name: 'telegram',
+      sendOtp: () => Promise.resolve({ ok: false, provider: 'telegram', errorCode: 'telegram_http_503' }),
+    },
+  );
+  const bothFailed = await primaryFail.sendOtp('+998901234567', '654321');
+  assertEquals(bothFailed, {
+    ok: false,
+    provider: 'telegram',
+    errorCode: 'eskiz_http_502|telegram_http_503',
+  });
+
+  const primaryThrows = new FallbackSmsProvider(
+    {
+      name: 'eskiz',
+      sendOtp: () => Promise.reject(new Error('network down')),
+    },
+    {
+      name: 'telegram',
+      sendOtp: () => Promise.resolve({ ok: false, provider: 'telegram', errorCode: 'telegram_timeout' }),
+    },
+  );
+  const throwAndFail = await primaryThrows.sendOtp('+998901234567', '654321');
+  assertEquals(throwAndFail, {
+    ok: false,
+    provider: 'telegram',
+    errorCode: 'eskiz_exception|telegram_timeout',
+  });
+});
+
+Deno.test('createSendSmsHookHandler rejects missing webhook headers before reading body and caps oversized payloads at 16 KB', async () => {
+  const secretRaw = btoa('hook-bounds-secret-key-32-bytes!');
+  const secret = `v1,whsec_${secretRaw}`;
+  const now = 1_750_000_000;
+  const handler = createSendSmsHookHandler({
+    getSecret: () => secret,
+    nowSeconds: () => now,
+    provider: {
+      name: 'eskiz',
+      sendOtp: () => Promise.resolve({ ok: true, provider: 'eskiz', providerRef: 'ok' }),
+    },
+  });
+
+  // Missing required webhook headers must fail with 401 before touching req.body
+  let bodyWasRead = false;
+  const unreadStream = new ReadableStream<Uint8Array>(
+    {
+      pull(controller) {
+        bodyWasRead = true;
+        controller.enqueue(new TextEncoder().encode('{}'));
+        controller.close();
+      },
+    },
+    { highWaterMark: 0 },
+  );
+  const missingHeadersReq = new Request('http://localhost/send-sms-hook', {
+    method: 'POST',
+    headers: { 'webhook-id': 'msg_only_id' },
+    body: unreadStream,
+  });
+  const missingHeadersRes = await handler(missingHeadersReq);
+  assertEquals(missingHeadersRes.status, 401);
+  assertEquals(missingHeadersReq.bodyUsed, false);
+  assertEquals(bodyWasRead, false);
+
+  // Oversized streamed body (>16 KB) with headers present must be rejected with 413 without consuming the whole stream
+  let chunks = 0;
+  const hugeStream = new ReadableStream<Uint8Array>({
+    pull(controller) {
+      chunks++;
+      if (chunks > 20) {
+        controller.close();
+        return;
+      }
+      controller.enqueue(new Uint8Array(2048).fill(120));
+    },
+  });
+  const oversizedRes = await handler(
+    new Request('http://localhost/send-sms-hook', {
+      method: 'POST',
+      headers: {
+        'webhook-id': 'msg_huge_1',
+        'webhook-timestamp': String(now),
+        'webhook-signature': 'v1,AAAA',
+      },
+      body: hugeStream,
+    }),
+  );
+  assertEquals(oversizedRes.status, 413);
+  assertEquals(chunks < 20, true);
+});

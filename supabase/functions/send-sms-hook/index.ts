@@ -34,6 +34,40 @@ export class InMemoryTokenCache implements TokenCache {
 }
 
 const moduleTokenCache = new InMemoryTokenCache();
+const MAX_WEBHOOK_BODY_BYTES = 16 * 1024;
+
+async function readBoundedText(
+  req: Request,
+  maxBytes: number,
+): Promise<{ text: string } | { tooLarge: true }> {
+  const declaredLength = Number(req.headers.get('content-length'));
+  if (Number.isFinite(declaredLength) && declaredLength > maxBytes) {
+    return { tooLarge: true };
+  }
+  const reader = req.body?.getReader();
+  if (!reader) {
+    return { text: '' };
+  }
+  const decoder = new TextDecoder();
+  let text = '';
+  let totalBytes = 0;
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      totalBytes += value.byteLength;
+      if (totalBytes > maxBytes) {
+        await reader.cancel();
+        return { tooLarge: true };
+      }
+      text += decoder.decode(value, { stream: true });
+    }
+    text += decoder.decode();
+    return { text };
+  } finally {
+    reader.releaseLock();
+  }
+}
 
 interface SendSmsHookPayload {
   user?: { phone?: string };
@@ -109,13 +143,24 @@ export function createSendSmsHookHandler(options: {
       return errorResponse(500, 'SMS hook secret is not configured');
     }
 
-    const rawBody = await req.text();
+    const webhookId = req.headers.get('webhook-id')?.trim() ?? '';
+    const webhookTimestamp = req.headers.get('webhook-timestamp')?.trim() ?? '';
+    const webhookSignature = req.headers.get('webhook-signature')?.trim() ?? '';
+    if (!webhookId || !webhookTimestamp || !webhookSignature) {
+      return errorResponse(401, 'Invalid webhook signature');
+    }
+
+    const bodyResult = await readBoundedText(req, MAX_WEBHOOK_BODY_BYTES);
+    if ('tooLarge' in bodyResult) {
+      return errorResponse(413, 'Webhook payload too large');
+    }
+    const rawBody = bodyResult.text;
     const validSignature = await verifyStandardWebhookSignature({
       secret: hookSecret,
       rawBody,
-      webhookId: req.headers.get('webhook-id'),
-      webhookTimestamp: req.headers.get('webhook-timestamp'),
-      webhookSignature: req.headers.get('webhook-signature'),
+      webhookId,
+      webhookTimestamp,
+      webhookSignature,
       ...(options.nowSeconds ? { nowSeconds: options.nowSeconds() } : {}),
     });
 

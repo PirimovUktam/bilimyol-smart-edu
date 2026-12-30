@@ -238,13 +238,24 @@ export class FallbackSmsProvider implements SmsProvider {
   }
 
   async sendOtp(phoneE164: string, otp: string): Promise<SmsSendResult> {
+    let primaryErrorCode: string | undefined;
     try {
       const primaryResult = await this.primary.sendOtp(phoneE164, otp);
       if (primaryResult.ok) return primaryResult;
+      primaryErrorCode = primaryResult.errorCode ?? `${this.primary.name}_failed`;
     } catch {
       // Fall through to secondary provider when primary transport fails.
+      primaryErrorCode = `${this.primary.name}_exception`;
     }
-    return await this.fallback.sendOtp(phoneE164, otp);
+    const fallbackResult = await this.fallback.sendOtp(phoneE164, otp);
+    if (fallbackResult.ok) return fallbackResult;
+    const fallbackErrorCode = fallbackResult.errorCode ?? `${this.fallback.name}_failed`;
+    return {
+      ...fallbackResult,
+      errorCode: primaryErrorCode
+        ? `${primaryErrorCode}|${fallbackErrorCode}`
+        : fallbackErrorCode,
+    };
   }
 }
 
@@ -311,7 +322,7 @@ export async function verifyStandardWebhookSignature(options: {
     false,
     ['sign'],
   );
-  const signedPayload = `${webhookId}.${webhookTimestamp}.${rawBody}`;
+  const signedPayload = `${webhookId}.${trimmedTimestamp}.${rawBody}`;
   const expectedMac = new Uint8Array(
     await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(signedPayload)),
   );

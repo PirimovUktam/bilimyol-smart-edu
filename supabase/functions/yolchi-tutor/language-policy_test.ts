@@ -1,4 +1,5 @@
 import { assertEquals, assertStringIncludes } from "jsr:@std/assert@1";
+import { stripAnswerKeys } from "./learner-content.ts";
 import {
   appendUzbekSpellingRuleIfNeeded,
   buildAskTutorSystemPrompt,
@@ -100,4 +101,45 @@ Deno.test("finalizeTutorResponse skips Uzbek normalization for en and ru while p
   const finalizedUz = finalizeTutorResponse(uzPayload, "uz", "course_math_01");
   assertEquals(finalizedUz.tutorName, "Yölçi AI");
   assertEquals(finalizedUz.answer, "Öquvçi uçun şartni tuşuniş muhim.");
+});
+
+Deno.test("stripAnswerKeys removes acceptedAnswers, localized explanations, and mistakeFeedbackByOption recursively", () => {
+  const raw = {
+    id: "step_1",
+    title: "Check",
+    interactiveQuestion: {
+      id: "q_1",
+      text: "Translate 'book'",
+      options: ["kitob", "daftar"],
+      correctIndex: 0,
+      correct_index: 0,
+      acceptedAnswers: ["kitob", "book"],
+      accepted_answers: ["kitob"],
+      explanation: "Uzbek secret",
+      explanationRu: "Russian secret",
+      explanation_ru: "Russian snake secret",
+      mistakeFeedbackByOption: {
+        "1": { uz: "Xato", ru: "Неверно" },
+      },
+      nested: [
+        {
+          keep: "visible",
+          acceptedAnswers: ["secret"],
+          explanationRu: "nested secret",
+          mistakeFeedbackByOption: { "0": "hint" },
+        },
+      ],
+    },
+  };
+
+  assertEquals(stripAnswerKeys(raw), {
+    id: "step_1",
+    title: "Check",
+    interactiveQuestion: {
+      id: "q_1",
+      text: "Translate 'book'",
+      options: ["kitob", "daftar"],
+      nested: [{ keep: "visible" }],
+    },
+  });
 });
