@@ -482,7 +482,7 @@ export function FlashcardDeck({
                   {localizedMeaning}
                 </p>
                 <div className="space-y-1 border-t border-hairline pt-3 text-sm">
-                  <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-brand-dark">
+                  <span className="font-mono text-[12px] font-bold uppercase tracking-wider text-brand-dark">
                     {t('lesson.example')}
                   </span>
                   <p className="font-semibold text-ink">{activeCard.example}</p>

@@ -376,7 +376,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                     className="grid grid-cols-1 sm:grid-cols-2 gap-3"
                   >
                     <div data-match-side="left" className="space-y-2">
-                      <span className="block font-mono text-[11px] font-bold uppercase tracking-wider text-slatefine">
+                      <span className="block font-mono text-[12px] font-bold uppercase tracking-wider text-slatefine">
                         {t('lesson.wordMatchLeft')}
                       </span>
                       {activeQuestion.matchPairs.map((pair) => {
@@ -411,7 +411,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                     </div>
 
                     <div data-match-side="right" className="space-y-2">
-                      <span className="block font-mono text-[11px] font-bold uppercase tracking-wider text-slatefine">
+                      <span className="block font-mono text-[12px] font-bold uppercase tracking-wider text-slatefine">
                         {t('lesson.wordMatchRight')}
                       </span>
                       {shuffledRightPairs.map((pair) => {
@@ -553,12 +553,12 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                 <div className="p-3.5 bg-coral/10 border border-coral/30 rounded-xl space-y-2">
                   <div className="flex flex-col sm:flex-row sm:items-center gap-2">
                     {isChoiceMode && selectedIdx !== null && (
-                      <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-coral/15 border border-coral/30 font-mono text-[11px] font-bold text-ink">
+                      <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-coral/15 border border-coral/30 font-mono text-[12px] font-bold text-ink">
                         <XCircle className="w-3.5 h-3.5 text-coral" />{t('lesson.selectedAnswer')}{' '}{activeQuestion.options[selectedIdx]}
                       </span>
                     )}
                     {isChoiceMode && failureFeedback?.correctOption && (
-                      <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-mint/15 border border-mint/30 font-mono text-[11px] font-bold text-ink">
+                      <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-mint/15 border border-mint/30 font-mono text-[12px] font-bold text-ink">
                         <CheckCircle2 className="w-3.5 h-3.5 text-mint" />{t('lesson.rightAnswer')}{' '}{failureFeedback.correctOption}
                       </span>
                     )}
@@ -650,7 +650,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
 
                 <div className="flex items-center justify-center gap-6">
                   <div className="text-center font-mono">
-                    <span className="text-[10px] text-slate-400 block mb-0.5 uppercase tracking-wider">{t('assessment.previous')}</span>
+                    <span className="text-[12px] text-slate-400 block mb-0.5 uppercase tracking-wider">{t('assessment.previous')}</span>
                     <span className="text-2xl font-bold text-coral line-through">
                       {scoreTransition?.oldScore}%
                     </span>
@@ -659,14 +659,14 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                   <ArrowRight className="w-5 h-5 text-slatefine" />
 
                   <div className="text-center font-mono">
-                    <span className="text-[10px] text-slate-400 block mb-0.5 uppercase tracking-wider">{t('assessment.new')}</span>
+                    <span className="text-[12px] text-slate-400 block mb-0.5 uppercase tracking-wider">{t('assessment.new')}</span>
                     <span className="text-3xl font-extrabold text-mint">
                       {scoreTransition?.newScore}%
                     </span>
                   </div>
                 </div>
 
-                <div className="pt-3 border-t border-slate-800 flex items-center justify-between font-mono text-[11px] text-slate-300">
+                <div className="pt-3 border-t border-slate-800 flex items-center justify-between font-mono text-[12px] text-slate-300">
                   <span className="flex items-center gap-1.5 text-amber-300 font-bold">
                     <Award className="w-4 h-4" /> +{scoreTransition?.xpAwarded ?? 0}{t('assessment.xp')}</span>
                   <span className="flex items-center gap-1.5 text-mint font-bold">{t('assessment.saved')}</span>

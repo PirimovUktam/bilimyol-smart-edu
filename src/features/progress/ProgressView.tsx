@@ -106,19 +106,19 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
         </div>
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
           <div className="rounded-2xl border border-hairline bg-canvas/60 p-3">
-            <p className="text-[11px] font-bold text-slatefine">{t('progress.parentReportMinutes')}</p>
+            <p className="text-[12px] font-bold text-slatefine">{t('progress.parentReportMinutes')}</p>
             <p className="mt-1 font-mono text-base font-extrabold text-ink">{totals ? t('dynamic.minutes', { count: totals.minutes }) : '—'}</p>
           </div>
           <div className="rounded-2xl border border-hairline bg-canvas/60 p-3">
-            <p className="text-[11px] font-bold text-slatefine">{t('progress.parentReportQuestions')}</p>
+            <p className="text-[12px] font-bold text-slatefine">{t('progress.parentReportQuestions')}</p>
             <p className="mt-1 font-mono text-base font-extrabold text-ink">{totals ? totals.questions : '—'}</p>
           </div>
           <div className="rounded-2xl border border-hairline bg-canvas/60 p-3">
-            <p className="text-[11px] font-bold text-slatefine">{t('progress.parentReportAccuracy')}</p>
+            <p className="text-[12px] font-bold text-slatefine">{t('progress.parentReportAccuracy')}</p>
             <p className="mt-1 font-mono text-base font-extrabold text-emerald-800 dark:text-emerald-300">{accuracy != null ? `${accuracy}%` : '—'}</p>
           </div>
           <div className="rounded-2xl border border-hairline bg-canvas/60 p-3">
-            <p className="text-[11px] font-bold text-slatefine">{t('progress.parentReportStreak')}</p>
+            <p className="text-[12px] font-bold text-slatefine">{t('progress.parentReportStreak')}</p>
             <p className="mt-1 font-mono text-base font-extrabold text-amber-600">{t('dynamic.days', { count: profile?.streakDays ?? 0 })}</p>
           </div>
         </div>
@@ -147,25 +147,25 @@ export function ProgressView({ onContinueLesson, onOpenRoadmap, onOpenKnowledgeM
 
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
             <div className="rounded-2xl border border-hairline bg-canvas/60 p-3">
-              <p className="text-[11px] font-bold text-slatefine">{t('adaptive.baselineScore')} → {t('adaptive.currentScore')}</p>
+              <p className="text-[12px] font-bold text-slatefine">{t('adaptive.baselineScore')} → {t('adaptive.currentScore')}</p>
               <p className="mt-1 font-mono text-base font-extrabold text-ink">
                 {effectiveness.baselineScore}% → {effectiveness.currentScore}%
               </p>
             </div>
             <div className="rounded-2xl border border-hairline bg-canvas/60 p-3">
-              <p className="text-[11px] font-bold text-slatefine">{t('adaptive.gapsClosed')}</p>
+              <p className="text-[12px] font-bold text-slatefine">{t('adaptive.gapsClosed')}</p>
               <p className="mt-1 font-mono text-base font-extrabold text-emerald-800 dark:text-emerald-300">
                 {effectiveness.closedGapsCount} / {effectiveness.detectedGapsCount}
               </p>
             </div>
             <div className="rounded-2xl border border-hairline bg-canvas/60 p-3">
-              <p className="text-[11px] font-bold text-slatefine">{t('adaptive.cycleUpdates')}</p>
+              <p className="text-[12px] font-bold text-slatefine">{t('adaptive.cycleUpdates')}</p>
               <p className="mt-1 font-mono text-base font-extrabold text-brand">
                 {effectiveness.adaptiveUpdatesCount}
               </p>
             </div>
             <div className="rounded-2xl border border-hairline bg-canvas/60 p-3">
-              <p className="text-[11px] font-bold text-slatefine">{t('adaptive.paceEfficiency')}</p>
+              <p className="text-[12px] font-bold text-slatefine">{t('adaptive.paceEfficiency')}</p>
               <p className="mt-1 font-mono text-base font-extrabold text-path">
                 {effectiveness.paceEfficiencyPct}%
               </p>

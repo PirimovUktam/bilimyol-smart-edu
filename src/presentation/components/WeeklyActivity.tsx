@@ -42,7 +42,7 @@ export function WeeklyActivity({ days }: { days: DailyActivitySummary[] }) {
               <div aria-hidden="true" className="flex h-20 items-end overflow-hidden rounded-t-lg bg-sand">
                 <div className="w-full rounded-t-lg bg-brand" style={{ height: (100 * activeMinutes / max) + '%' }} />
               </div>
-              <span aria-hidden="true" className="h-4 whitespace-nowrap text-[11px] font-semibold text-slatefine">
+              <span aria-hidden="true" className="h-4 whitespace-nowrap text-[12px] font-semibold text-slatefine">
                 {(days.length <= 7 || index % 5 === 0) && label}
               </span>
             </li>

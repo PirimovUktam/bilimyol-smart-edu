@@ -192,7 +192,7 @@ export function ProductTourView({
                 {activeScene.badge}
               </span>
               {mode === 'replay' && (
-                <span className="inline-flex items-center rounded-full border border-hairline bg-paper px-2.5 py-1 text-[11px] font-bold text-slatefine">
+                <span className="inline-flex items-center rounded-full border border-hairline bg-paper px-2.5 py-1 text-[12px] font-bold text-slatefine">
                   {t('tour.replayBadge')}
                 </span>
               )}
@@ -284,7 +284,7 @@ function KnowledgeMapStage({
 
       <div className="relative flex flex-wrap items-center justify-between gap-2">
         <span
-          className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-extrabold tracking-wide ${
+          className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[12px] font-extrabold tracking-wide ${
             isResult
               ? 'border border-amber-500/35 bg-amber-50 text-amber-900 dark:border-amber-400/40 dark:bg-amber-400/15 dark:text-amber-200'
               : 'border border-indigo-300/60 bg-white/90 text-indigo-900 shadow-2xs dark:border-indigo-400/35 dark:bg-white/10 dark:text-indigo-100'
@@ -299,7 +299,7 @@ function KnowledgeMapStage({
           {isResult ? t('tour.scene3SampleBadge') : t('tour.scene1MapTag')}
         </span>
 
-        <div className="hidden items-center gap-2 rounded-full border border-indigo-200/70 bg-white/85 px-2.5 py-1 text-[11px] font-bold text-slate-700 sm:inline-flex dark:border-white/15 dark:bg-white/10 dark:text-indigo-100">
+        <div className="hidden items-center gap-2 rounded-full border border-indigo-200/70 bg-white/85 px-2.5 py-1 text-[12px] font-bold text-slate-700 sm:inline-flex dark:border-white/15 dark:bg-white/10 dark:text-indigo-100">
           <YolchiAIMascot size="xs" mood={isResult ? 'celebrating' : 'happy'} />
           <span>Yölçi AI</span>
         </div>
@@ -368,7 +368,7 @@ function KnowledgeMapStage({
               )}
               <div className="flex items-center justify-between gap-2">
                 <span
-                  className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-extrabold ${
+                  className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[12px] font-extrabold ${
                     isResult
                       ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-400/20 dark:text-emerald-200'
                       : 'bg-sand text-brand-dark'
@@ -406,7 +406,7 @@ function KnowledgeMapStage({
               }`}
             >
               {isResult && (
-                <span className="mb-1 inline-flex items-center gap-1 rounded-full bg-indigo-100 px-2 py-0.5 text-[10px] font-extrabold text-indigo-800 dark:bg-cyan-400/20 dark:text-cyan-200">
+                <span className="mb-1 inline-flex items-center gap-1 rounded-full bg-indigo-100 px-2 py-0.5 text-[12px] font-extrabold text-indigo-800 dark:bg-cyan-400/20 dark:text-cyan-200">
                   <ArrowRight aria-hidden="true" className="size-3" />
                   {t('tour.scene3NextBadge')}
                 </span>
@@ -447,11 +447,11 @@ function MiniExerciseStage({
       data-stage="exercise"
     >
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <span className="inline-flex items-center gap-1.5 rounded-full border border-indigo-300/60 bg-white/90 px-3 py-1 text-[11px] font-extrabold text-indigo-900 dark:border-cyan-400/30 dark:bg-cyan-400/15 dark:text-cyan-200">
+        <span className="inline-flex items-center gap-1.5 rounded-full border border-indigo-300/60 bg-white/90 px-3 py-1 text-[12px] font-extrabold text-indigo-900 dark:border-cyan-400/30 dark:bg-cyan-400/15 dark:text-cyan-200">
           <Sparkles aria-hidden="true" className="size-3.5" />
           {t('tour.scene2PromptLabel')}
         </span>
-        <span className="inline-flex items-center rounded-full border border-slate-200 bg-white/80 px-2.5 py-1 text-[11px] font-bold text-slate-600 dark:border-white/15 dark:bg-white/10 dark:text-indigo-200">
+        <span className="inline-flex items-center rounded-full border border-slate-200 bg-white/80 px-2.5 py-1 text-[12px] font-bold text-slate-600 dark:border-white/15 dark:bg-white/10 dark:text-indigo-200">
           {t('tour.scene2GuestBadge')}
         </span>
       </div>

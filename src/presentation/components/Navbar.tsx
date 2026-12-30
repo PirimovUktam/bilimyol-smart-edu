@@ -234,10 +234,10 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
               key={id}
               onClick={() => select(id)}
               aria-current={section === id ? 'page' : undefined}
-              className="workspace-tab"
+              className="workspace-tab text-[12px] leading-tight"
             >
-              <Icon aria-hidden="true" className="size-5" />
-              {t(label)}
+              <Icon aria-hidden="true" className="size-5 shrink-0" />
+              <span className="block w-full min-w-0 truncate leading-tight">{t(label)}</span>
             </button>
           ))}
         </nav>

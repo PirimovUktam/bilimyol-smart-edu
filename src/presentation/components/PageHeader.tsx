@@ -40,7 +40,7 @@ export function PageHeader({ title, description, eyebrow, highlightWord, action 
       <div className="min-w-0">
         {eyebrow && (
           <div className="mb-2.5">
-            <span className="border-l-2 border-brand pl-2 text-xs font-bold tracking-wide text-slatefine">
+            <span className="inline-flex rounded-full bg-brand-soft px-3 py-1 text-xs font-bold text-brand-dark">
               {eyebrow}
             </span>
           </div>

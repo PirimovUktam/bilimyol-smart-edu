@@ -123,7 +123,7 @@ export const AILessonGeneratingCard: React.FC<AILessonGeneratingCardProps> = ({
                 <div className="flex items-center justify-between text-xs font-bold text-slatefine">
                   <span className="flex items-center gap-1.5 text-blue-600">
                     <Loader2 className="w-3.5 h-3.5 animate-spin" />{t('lesson.analyzing')}</span>
-                  <span className="text-slate-400 font-semibold text-[11px]">{t('lesson.wait')}</span>
+                  <span className="text-slate-400 font-semibold text-[12px]">{t('lesson.wait')}</span>
                 </div>
                 <div className="h-2.5 w-full bg-slate-100 rounded-full overflow-hidden relative">
                   <motion.div
@@ -138,7 +138,7 @@ export const AILessonGeneratingCard: React.FC<AILessonGeneratingCardProps> = ({
                     }}
                   />
                 </div>
-                <p className="text-[11px] text-slatefine text-center italic pt-1">{t('lesson.generatingDescription')}</p>
+                <p className="text-[12px] text-slatefine text-center italic pt-1">{t('lesson.generatingDescription')}</p>
               </div>
 
               {/* Pedagogical Feature Pills */}

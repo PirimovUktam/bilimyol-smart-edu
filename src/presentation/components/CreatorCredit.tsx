@@ -24,7 +24,7 @@ export function CreatorCredit({ tone = 'light', className = '' }: { tone?: 'ligh
         <Send aria-hidden="true" className="size-3.5" />
       </span>
       <span className="min-w-0">
-        <span className={`block text-[10px] font-bold uppercase tracking-[0.08em] ${dark ? 'text-indigo-200/70' : 'text-slatefine'}`}>
+        <span className={`block text-[12px] font-bold uppercase tracking-[0.08em] ${dark ? 'text-indigo-200/70' : 'text-slatefine'}`}>
           {t('creator.role')}
         </span>
         <span className={`block truncate text-xs font-bold transition-colors ${dark ? 'text-white group-hover:text-indigo-200' : 'text-ink group-hover:text-brand-dark'}`}>

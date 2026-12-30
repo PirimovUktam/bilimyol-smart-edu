@@ -9,6 +9,7 @@ import { ArrowRight, Atom, BookOpen, Brain, Calculator, Check, Languages, Monito
 import type { Course } from '@/domain/entities/Course';
 import { Progress } from '@/presentation/components/Progress';
 import { SectionState } from '@/presentation/components/SectionState';
+import { getSubjectTone } from '@/presentation/subjectTone';
 
 export type SubjectSelectorLayout = 'grid' | 'compact';
 
@@ -26,14 +27,14 @@ interface SubjectSelectorProps {
   className?: string;
 }
 
-const subjects: Record<Course['subject'], { icon: LucideIcon; tone: string; category: string }> = {
-  mathematics: { icon: Calculator, tone: 'bg-sand text-brand-dark', get category() { return t('courses.science'); } },
-  english: { icon: Languages, tone: 'bg-sand text-brand-dark', get category() { return t('courses.foreign'); } },
-  it: { icon: Monitor, tone: 'bg-sand text-brand-dark', get category() { return t('courses.digitalSkills'); } },
-  logic: { icon: Brain, tone: 'bg-sand text-brand-dark', get category() { return t('shell.thinking'); } },
-  physics: { icon: Atom, tone: 'bg-sand text-brand-dark', get category() { return t('courses.science'); } },
-  turkish: { icon: Languages, tone: 'bg-sand text-brand-dark', get category() { return t('courses.foreign'); } },
-  other: { icon: BookOpen, tone: 'bg-sand text-brand-dark', get category() { return t('courses.general'); } },
+const subjects: Record<Course['subject'], { icon: LucideIcon; category: string }> = {
+  mathematics: { icon: Calculator, get category() { return t('courses.science'); } },
+  english: { icon: Languages, get category() { return t('courses.foreign'); } },
+  it: { icon: Monitor, get category() { return t('courses.digitalSkills'); } },
+  logic: { icon: Brain, get category() { return t('shell.thinking'); } },
+  physics: { icon: Atom, get category() { return t('courses.science'); } },
+  turkish: { icon: Languages, get category() { return t('courses.foreign'); } },
+  other: { icon: BookOpen, get category() { return t('courses.general'); } },
 };
 
 export function SubjectSelector({
@@ -72,7 +73,7 @@ export function SubjectSelector({
               : course.id === 'course_turkish_01'
               ? Languages
               : subjectMeta.icon;
-          const { tone } = subjectMeta;
+          const subjectTone = getSubjectTone(course.subject);
           const localizedTitle = getLocalizedCourseTitle(course, t);
           const localizedDescription = getLocalizedCourseDescription(course, t);
           const rawCategory = getLocalizedCourseCategory(course, t);
@@ -99,7 +100,7 @@ export function SubjectSelector({
                 (selected ? 'bg-brand/8' : '')
               }
             >
-              <span className={'grid size-10 place-items-center rounded-xl ' + tone}>
+              <span className={'grid size-10 place-items-center rounded-xl ' + subjectTone.tile}>
                 <Icon aria-hidden="true" className="size-5" />
               </span>
               <span className="min-w-0">
@@ -120,7 +121,7 @@ export function SubjectSelector({
                 {course.id === 'course_turkish_01' && (
                   <span
                     data-testid="turkish-catalog-editorial-badge"
-                    className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-amber-500/35 bg-amber-500/12 px-2.5 py-0.5 text-[11px] font-bold text-amber-800 dark:text-amber-200"
+                    className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-amber-500/35 bg-amber-500/12 px-2.5 py-0.5 text-[12px] font-bold text-amber-800 dark:text-amber-200"
                   >
                     <ShieldCheck aria-hidden="true" className="size-3.5 shrink-0" />
                     {t('courses.turkishEditorialNotice')}

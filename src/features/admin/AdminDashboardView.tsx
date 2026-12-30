@@ -702,7 +702,7 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ initialT
                       <td className="py-3 pl-2 font-bold text-foreground font-mono">#{s.orderIndex}</td>
                       <td className="py-3 font-bold text-foreground">{s.name}</td>
                       <td className="py-3">
-                        <span className="px-2 py-0.5 rounded-md bg-secondary font-mono text-[11px] font-semibold">
+                        <span className="px-2 py-0.5 rounded-md bg-secondary font-mono text-[12px] font-semibold">
                           {s.code}
                         </span>
                       </td>
@@ -951,7 +951,7 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ initialT
                         {q.difficulty}
                       </Badge>
                       {q.isPlacement && <Badge variant="indigo">{t('admin.diagnostic')}</Badge>}
-                      <span className="text-[11px] font-mono text-muted-foreground">({q.skillId})</span>
+                      <span className="text-[12px] font-mono text-muted-foreground">({q.skillId})</span>
                     </div>
                     <p className="text-sm font-semibold text-foreground">{q.text}</p>
                     {q.formulaLatex && (
@@ -1011,7 +1011,7 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ initialT
                           {String.fromCharCode(65 + oIdx)}) {opt}
                         </span>
                         {isCorrect && (
-                          <span className="flex items-center gap-0.5 text-mint text-[10px] font-black uppercase">
+                          <span className="flex items-center gap-0.5 text-mint text-[12px] font-black uppercase">
                             <Check className="w-3.5 h-3.5" />{t('assessment.correct')}</span>
                         )}
                       </div>
@@ -1020,7 +1020,7 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ initialT
                 </div>
 
                 {q.explanation && (
-                  <p className="text-[11px] text-muted-foreground italic border-t border-border/50 pt-2">
+                  <p className="text-[12px] text-muted-foreground italic border-t border-border/50 pt-2">
                     💡 <strong>{t('admin.explanation')}</strong> {q.explanation}
                   </p>
                 )}
@@ -1297,7 +1297,7 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ initialT
                           ],
                         });
                       }}
-                      className="cursor-pointer rounded-lg border border-border bg-paper px-2.5 py-1 text-[11px] font-bold text-brand hover:bg-sand"
+                      className="cursor-pointer rounded-lg border border-border bg-paper px-2.5 py-1 text-[12px] font-bold text-brand hover:bg-sand"
                     >
                       + Qadam qöşiş
                     </button>
@@ -1326,7 +1326,7 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ initialT
                       return (
                         <div key={step.id || sIdx} className="space-y-2 rounded-xl border border-border bg-paper p-2.5">
                           <div className="flex flex-wrap items-center justify-between gap-2">
-                            <span className="font-mono text-[11px] font-bold text-brand">#{sIdx + 1}</span>
+                            <span className="font-mono text-[12px] font-bold text-brand">#{sIdx + 1}</span>
                             <select
                               aria-label={`${sIdx + 1}-qadam turi`}
                               value={step.type}
@@ -1338,7 +1338,7 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ initialT
                                     nextType === 'interactive_question' ? ensureQuestion() : step.interactiveQuestion,
                                 });
                               }}
-                              className="rounded-lg border border-border bg-secondary/50 px-2 py-1 text-[11px] outline-none"
+                              className="rounded-lg border border-border bg-secondary/50 px-2 py-1 text-[12px] outline-none"
                             >
                               <option value="concept">Nazariya (concept)</option>
                               <option value="visual_example">Misol (visual_example)</option>
@@ -1354,7 +1354,7 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ initialT
                                     .map((item, idx) => ({ ...item, stepNumber: idx + 1 }));
                                   setLessonForm({ ...lessonForm, steps: nextSteps });
                                 }}
-                                className="cursor-pointer rounded-lg px-2 py-0.5 text-[11px] font-bold text-coral hover:bg-coral/10"
+                                className="cursor-pointer rounded-lg px-2 py-0.5 text-[12px] font-bold text-coral hover:bg-coral/10"
                               >
                                 Öçiriş
                               </button>

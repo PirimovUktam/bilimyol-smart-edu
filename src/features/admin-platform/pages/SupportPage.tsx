@@ -316,7 +316,7 @@ export default function SupportPage(_props: AdminPageProps) {
                 }}
                 className={
                   active
-                    ? 'min-h-11 cursor-pointer rounded-xl border border-[#4539a1] bg-[#4539a1] px-3.5 py-2 text-xs font-bold text-white dark:border-[#6366f1] dark:bg-[#4f46e5] dark:text-white'
+                    ? 'min-h-11 cursor-pointer rounded-xl border border-cta bg-cta px-3.5 py-2 text-xs font-bold text-white'
                     : 'min-h-11 cursor-pointer rounded-xl border border-hairline bg-canvas px-3.5 py-2 text-xs font-bold text-slatefine hover:border-brand/40 hover:text-ink'
                 }
               >

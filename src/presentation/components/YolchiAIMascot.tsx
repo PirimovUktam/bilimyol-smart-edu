@@ -274,7 +274,7 @@ export const YolchiAIMascot: React.FC<YolchiAIMascotProps> = ({
       {showSpeechBubble && speechText && (
         <div className="relative p-3.5 bg-paper border border-hairline rounded-2xl rounded-tl-xs shadow-md shadow-brand/5 max-w-sm">
           <div className="flex items-center gap-1.5 mb-0.5">
-            <span className="text-[11px] font-extrabold text-brand-dark uppercase tracking-wider">
+            <span className="text-[12px] font-extrabold text-brand-dark uppercase tracking-wider">
               Yölçi AI
             </span>
             <span className="w-1.5 h-1.5 rounded-full bg-path lab-pulse" />

@@ -372,7 +372,7 @@ export const TurkishGrammarVisualizer: React.FC<{
           <Layers className="size-3.5" aria-hidden="true" />
           {isRu ? lab.titleRu || lab.title : lab.title}
         </span>
-        <span className="rounded-full border border-indigo-500/25 bg-paper px-2.5 py-0.5 text-[11px] font-bold text-slatefine">
+        <span className="rounded-full border border-indigo-500/25 bg-paper px-2.5 py-0.5 text-[12px] font-bold text-slatefine">
           {harmonyLabel}
         </span>
       </div>
@@ -561,7 +561,7 @@ export const TurkishEditorialBadge: React.FC<{
   return (
     <span
       data-testid="turkish-editorial-badge"
-      className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-[11px] font-bold ${
+      className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-[12px] font-bold ${
         isHumanApproved
           ? 'border-emerald-500/35 bg-emerald-500/12 text-emerald-800 dark:text-emerald-200'
           : 'border-amber-500/35 bg-amber-500/12 text-amber-800 dark:text-amber-200'
@@ -800,7 +800,7 @@ export const TurkishSpeakingStudio: React.FC<{
         </span>
         <span
           data-testid="speech-privacy-badge"
-          className="text-[11px] font-semibold text-slatefine"
+          className="text-[12px] font-semibold text-slatefine"
         >
           {privacyBadgeText}
         </span>
@@ -1062,7 +1062,7 @@ export const TurkishLevelExitSummary: React.FC<{
           ))}
         </div>
       )}
-      <p className="text-[11px] leading-relaxed text-slatefine">
+      <p className="text-[12px] leading-relaxed text-slatefine">
         {pick(
           language,
           'Bu BilimYöl içki bosqiç tekşiruvi bölib, TYS sertifikat darajasini anglatmaydi.',
@@ -1176,7 +1176,7 @@ export const TurkishTysReadinessCard: React.FC<{
                 <p className="font-extrabold text-ink truncate">
                   {pick(language, row.labelUz, row.labelRu, row.labelEn)}
                 </p>
-                <p className={`text-[11px] font-semibold ${failed ? 'text-rose-700 dark:text-rose-300' : 'text-slatefine'}`}>
+                <p className={`text-[12px] font-semibold ${failed ? 'text-rose-700 dark:text-rose-300' : 'text-slatefine'}`}>
                   {pick(language, `min ${row.min}`, `мин. ${row.min}`, `min ${row.min}`)}
                   {row.selfAssessed ? pick(language, ' · özini baholaş', ' · самооценка', ' · self-assessed') : ''}
                 </p>
@@ -1189,7 +1189,7 @@ export const TurkishTysReadinessCard: React.FC<{
         })}
       </div>
 
-      <p className="text-[11px] leading-relaxed text-slatefine">
+      <p className="text-[12px] leading-relaxed text-slatefine">
         {pick(
           language,
           'Taxminiy çiziqli şkala (rasmiy MTT/Rasch kalibrlaş emas); Yazma va Konuşma özini baholaş asosida hisoblangan. Yunus Emre Enstitüsü rasmiy TYS sertifikatini almaştirmaydi (2026-11-23 yöriqnoma çegaralari asosida).',
@@ -1374,7 +1374,7 @@ export const TurkishVocabBankPanel: React.FC<{
                 <h4 className="text-xs font-extrabold uppercase tracking-wide text-indigo-700 dark:text-indigo-300">
                   {topic}
                 </h4>
-                <span className="font-mono text-[11px] font-bold text-slatefine">
+                <span className="font-mono text-[12px] font-bold text-slatefine">
                   {items.length}
                 </span>
               </div>
@@ -1387,7 +1387,7 @@ export const TurkishVocabBankPanel: React.FC<{
                   >
                     <div className="flex flex-wrap items-baseline justify-between gap-1.5">
                       <span className="text-sm font-black text-ink">{item.lemma}</span>
-                      <span className="rounded-full bg-indigo-500/10 px-2 py-0.5 font-mono text-[10px] font-bold text-indigo-700 dark:text-indigo-300">
+                      <span className="rounded-full bg-indigo-500/10 px-2 py-0.5 font-mono text-[12px] font-bold text-indigo-700 dark:text-indigo-300">
                         {item.pos}
                       </span>
                     </div>
@@ -1397,7 +1397,7 @@ export const TurkishVocabBankPanel: React.FC<{
                     <p className="mt-1.5 text-xs italic text-ink/90">
                       “{item.exampleTr}”
                     </p>
-                    <p className="mt-0.5 text-[11px] text-slatefine">
+                    <p className="mt-0.5 text-[12px] text-slatefine">
                       {isRu ? item.exampleRu : item.exampleUz}
                     </p>
                   </div>

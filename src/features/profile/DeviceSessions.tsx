@@ -177,7 +177,7 @@ export function DeviceSessionsList({
                       <div className="flex flex-wrap items-center gap-2">
                         <p className="truncate text-sm font-extrabold text-ink">{title}</p>
                         {session.is_current && (
-                          <span className="inline-flex items-center rounded-full bg-brand/15 px-2.5 py-0.5 text-[11px] font-bold text-brand-dark">
+                          <span className="inline-flex items-center rounded-full bg-brand/15 px-2.5 py-0.5 text-[12px] font-bold text-brand-dark">
                             {t('profile.devicesCurrent')}
                           </span>
                         )}

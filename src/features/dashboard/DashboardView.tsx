@@ -56,6 +56,7 @@ import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRe
 import { Avatar } from '@/presentation/components/Avatar';
 import { Button } from '@/presentation/components/Button';
 import { WeeklyActivity } from '@/presentation/components/WeeklyActivity';
+import { getSubjectTone } from '@/presentation/subjectTone';
 
 interface DashboardViewProps {
   onOpenGame: () => void;
@@ -409,7 +410,7 @@ export function DashboardView({
               aria-label={t('dashboard.searchLabel')}
               className="h-full min-w-0 flex-1 bg-transparent text-xs sm:text-sm text-ink placeholder:text-slatefine focus:outline-none"
             />
-            <kbd className="hidden rounded-lg border border-hairline bg-paper px-2 py-0.5 font-mono text-[10px] font-semibold text-slatefine sm:inline-block">
+            <kbd className="hidden rounded-lg border border-hairline bg-paper px-2 py-0.5 font-mono text-[12px] font-semibold text-slatefine sm:inline-block">
               Ctrl K
             </kbd>
           </div>
@@ -429,7 +430,7 @@ export function DashboardView({
                           <p className="truncate text-xs font-bold text-ink">
                             {item.title}
                           </p>
-                          <p className="truncate text-[11px] text-slatefine">
+                          <p className="truncate text-[12px] text-slatefine">
                             {item.subtitle}
                           </p>
                         </div>
@@ -503,7 +504,7 @@ export function DashboardView({
             <div className="leading-tight">
               <p className="whitespace-nowrap text-xs font-extrabold text-ink">
                 {formatCount(language, 'day', profile?.streakDays ?? 0)}</p>
-              <p className="hidden text-[10px] font-medium text-slatefine sm:block">{t('dashboard.consecutive')}</p>
+              <p className="hidden text-[12px] font-medium text-slatefine sm:block">{t('dashboard.consecutive')}</p>
             </div>
           </div>
 
@@ -522,7 +523,7 @@ export function DashboardView({
               <p className="max-w-28 truncate text-xs font-extrabold text-ink">
                 {name}
               </p>
-              <p className="max-w-28 truncate text-[10px] font-medium text-slatefine">
+              <p className="max-w-28 truncate text-[12px] font-medium text-slatefine">
                 {isDemoMode ? t('profile.demo') : activeCourseTitle || t('courses.student')}
               </p>
             </div>
@@ -803,20 +804,7 @@ export function DashboardView({
                 const isMath = c.subject === 'mathematics';
                 const isEng = c.subject === 'english';
                 const isIt = c.subject === 'it';
-
-                const iconBoxClass = isMath
-                  ? 'from-blue-500 to-indigo-600 shadow-blue-500/30'
-                  : isEng
-                  ? 'from-rose-500 to-pink-600 shadow-rose-500/30'
-                  : isIt
-                  ? 'from-cyan-500 to-blue-600 shadow-cyan-500/30'
-                  : 'from-purple-500 to-indigo-600 shadow-purple-500/30';
-
-                const barClass = isMath
-                  ? 'from-emerald-400 to-cyan-400'
-                  : isEng
-                  ? 'from-amber-400 to-orange-500'
-                  : 'from-cyan-400 to-purple-500';
+                const subjectTone = getSubjectTone(c.subject);
 
                 const IconComp = isMath
                   ? Calculator
@@ -835,12 +823,12 @@ export function DashboardView({
                   <article
                     key={c.id}
                     className={`cosmos-card cosmos-card-hover flex flex-col justify-between p-4 ${
-                      isCurrent ? 'ring-1 ring-purple-400/50' : ''
+                      isCurrent ? 'ring-1 ring-brand/45' : ''
                     }`}
                   >
                     <div className="flex items-start gap-3">
                       <span
-                        className={`grid size-11 shrink-0 place-items-center rounded-2xl bg-gradient-to-br ${iconBoxClass} text-white shadow-lg`}
+                        className={`grid size-11 shrink-0 place-items-center rounded-2xl ${subjectTone.tile}`}
                       >
                         <IconComp aria-hidden="true" className="size-5.5" />
                       </span>
@@ -853,13 +841,13 @@ export function DashboardView({
                             {pct}%
                           </span>
                         </div>
-                        <p className="mt-0.5 truncate text-[11px] font-medium text-slatefine">
+                        <p className="mt-0.5 truncate text-[12px] font-medium text-slatefine">
                           {done}/{formatCount(language, 'lesson', total)} · {isCurrent ? t('dashboard.activeCourse') : t('dashboard.mainCourse')}
                         </p>
                         {c.id === 'course_turkish_01' && (
                           <p
                             data-testid="turkish-dashboard-editorial-badge"
-                            className="mt-1 inline-flex max-w-full items-center gap-1 rounded-full border border-amber-500/35 bg-amber-500/12 px-2 py-0.5 text-[10px] font-bold text-amber-800 dark:text-amber-200"
+                            className="mt-1 inline-flex max-w-full items-center gap-1 rounded-full border border-amber-500/35 bg-amber-500/12 px-2 py-0.5 text-[12px] font-bold text-amber-800 dark:text-amber-200"
                           >
                             <ShieldCheck aria-hidden="true" className="size-3 shrink-0" />
                             <span className="truncate">{t('courses.turkishEditorialNotice')}</span>
@@ -871,7 +859,7 @@ export function DashboardView({
                     <div className="mt-4 flex items-center gap-3">
                       <div className="h-2 flex-1 overflow-hidden rounded-full bg-sand">
                         <div
-                          className={`h-full rounded-full bg-gradient-to-r ${barClass} transition-all duration-500`}
+                          className={`h-full rounded-full ${subjectTone.bar} transition-all duration-500`}
                           style={{ width: `${pct}%` }}
                         />
                       </div>
@@ -879,7 +867,7 @@ export function DashboardView({
                         type="button"
                         aria-label={t('dynamic.openCourse', { title: courseCardTitle })}
                         onClick={() => void handleCourseAction(c.id)}
-                        className="grid size-11 shrink-0 cursor-pointer place-items-center rounded-full bg-sand text-brand-dark hover:bg-brand/15"
+                        className="grid size-11 shrink-0 cursor-pointer place-items-center rounded-full bg-brand-soft text-brand-dark hover:bg-brand/15"
                       >
                         <Play aria-hidden="true" className="size-3.5 fill-current" />
                       </button>
@@ -911,6 +899,7 @@ export function DashboardView({
                   id: 'sub_math',
                   label: t('courses.titleMath'),
                   symbol: 'π',
+                  tileClass: getSubjectTone('mathematics').tile,
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'mathematics');
                     if (target) void handleCourseAction(target.id);
@@ -921,6 +910,7 @@ export function DashboardView({
                   id: 'sub_eng',
                   label: t('courses.titleEnglish'),
                   symbol: 'Aa',
+                  tileClass: getSubjectTone('english').tile,
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'english');
                     if (target) void handleCourseAction(target.id);
@@ -931,6 +921,7 @@ export function DashboardView({
                   id: 'sub_physics',
                   label: t('courses.titlePhysics'),
                   icon: Atom,
+                  tileClass: getSubjectTone('physics').tile,
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'physics' || c.id === 'course_physics_01');
                     if (target) void handleCourseAction(target.id);
@@ -941,6 +932,7 @@ export function DashboardView({
                   id: 'sub_logic',
                   label: t('courses.titleLogic'),
                   icon: Brain,
+                  tileClass: getSubjectTone('logic').tile,
                   onClick: () => {
                     const target = courses.find((c) => c.subject === 'logic');
                     if (target) void handleCourseAction(target.id);
@@ -951,12 +943,14 @@ export function DashboardView({
                   id: 'sub_diag',
                   label: t('auth.diagnostics'),
                   icon: FlaskConical,
+                  tileClass: getSubjectTone('it').tile,
                   onClick: onStartPlacement,
                 },
                 {
                   id: 'sub_map',
                   label: t('path.map'),
                   icon: Compass,
+                  tileClass: getSubjectTone('turkish').tile,
                   onClick: onOpenRoadmap,
                 },
               ].map((tile) => {
@@ -969,7 +963,7 @@ export function DashboardView({
                     className="group flex min-h-12 min-w-0 cursor-pointer items-center gap-2 border-b border-hairline py-2 text-left hover:bg-sand"
                   >
                     <span
-                      className="grid size-8 shrink-0 place-items-center rounded-md bg-sand text-base font-extrabold text-brand-dark"
+                      className={`grid size-8 shrink-0 place-items-center rounded-md text-base font-extrabold ${tile.tileClass}`}
                     >
                       {TileIcon ? (
                         <TileIcon aria-hidden="true" className="size-5" />
@@ -1023,7 +1017,7 @@ export function DashboardView({
               />
             </div>
 
-            <div className="mt-3.5 flex flex-wrap items-center justify-between gap-1 border-t border-hairline pt-2 text-[11px] text-slatefine">
+            <div className="mt-3.5 flex flex-wrap items-center justify-between gap-1 border-t border-hairline pt-2 text-[12px] text-slatefine">
               <span>{t('dashboard.dailyPlan')}{' '}{profile?.dailyMinutes ?? 15}{t('dashboard.min')}</span>
               <div className="flex flex-wrap items-center gap-1">
                 <button
@@ -1103,7 +1097,7 @@ export function DashboardView({
                 </div>
                 <p className="mt-2 text-xs font-extrabold text-ink">
                   {formatCount(language, 'day', profile?.streakDays ?? 0)}</p>
-                <p className="text-[10px] text-slatefine">{t('dashboard.consecutiveLower')}</p>
+                <p className="text-[12px] text-slatefine">{t('dashboard.consecutiveLower')}</p>
               </div>
 
               {/* Badge 2: Completed Lessons */}
@@ -1113,7 +1107,7 @@ export function DashboardView({
                 </div>
                 <p className="mt-2 text-xs font-extrabold text-ink">
                   {formatCount(language, 'lesson', totalCompletedAllCourses)}</p>
-                <p className="text-[10px] text-slatefine">{t('dashboard.completed')}</p>
+                <p className="text-[12px] text-slatefine">{t('dashboard.completed')}</p>
               </div>
 
               {/* Badge 3: Mastery / XP */}
@@ -1126,7 +1120,7 @@ export function DashboardView({
                     ? t('dynamic.masteredTopics', { count: masteredSkillsCount })
                     : `${profile?.xp ?? 0} XP`}
                 </p>
-                <p className="text-[10px] text-slatefine">{t('dashboard.excellent')}</p>
+                <p className="text-[12px] text-slatefine">{t('dashboard.excellent')}</p>
               </div>
             </div>
           </section>
@@ -1200,7 +1194,7 @@ export function DashboardView({
               >
                 <Play aria-hidden="true" className="size-4 fill-[#4F46E5]" />
               </button>
-              <span className="absolute right-1.5 bottom-1.5 rounded-md bg-slate-950/75 px-1.5 py-0.5 font-mono text-[10px] font-bold text-white">
+              <span className="absolute right-1.5 bottom-1.5 rounded-md bg-slate-950/75 px-1.5 py-0.5 font-mono text-[12px] font-bold text-white">
                 {nextTopic?.estimatedMinutes ?? 12}:00
               </span>
             </div>
@@ -1309,7 +1303,7 @@ export function DashboardView({
                 <span className="font-display text-xl font-extrabold text-ink">
                   {overallMastery}%
                 </span>
-                <span className="text-[10px] font-semibold text-slatefine">{t('dashboard.total')}</span>
+                <span className="text-[12px] font-semibold text-slatefine">{t('dashboard.total')}</span>
               </div>
             </div>
 

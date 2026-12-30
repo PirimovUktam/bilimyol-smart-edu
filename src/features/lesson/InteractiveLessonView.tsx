@@ -798,11 +798,11 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
             {currentLesson.physicsContent &&
             currentStep.stepNumber === 6 &&
             currentLesson.physicsContent.workedExamples.length > 0 ? (
-              <p className="text-sm text-slatefine sm:text-base">
+              <p className="text-base sm:text-[17px] leading-relaxed text-graphite">
                 {t('lesson.physicsWorkedExamplesIntro')}
               </p>
             ) : (
-              <div className="text-sm text-slatefine sm:text-base"><LearningText text={localizedStepContent} /></div>
+              <div className="text-base sm:text-[17px] leading-relaxed text-graphite"><LearningText text={localizedStepContent} /></div>
             )}
 
             {currentStep.media && (
@@ -863,7 +863,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
             {/* Highlights */}
             {localizedHighlights && localizedHighlights.length > 0 && (
               <div className="p-4 bg-canvas border-l-4 border-brand border-y border-r border-hairline rounded-xl space-y-2">
-                <span className="font-mono text-[10px] font-bold text-brand-dark uppercase tracking-widest block">{t('lesson.rules')}</span>
+                <span className="font-mono text-[12px] font-bold text-brand-dark uppercase tracking-widest block">{t('lesson.rules')}</span>
                 <ul className="space-y-1.5">
                   {localizedHighlights.map((note, i) => (
                     <li key={i} className="text-xs sm:text-sm text-graphite flex items-start gap-2 font-medium">
@@ -879,7 +879,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
             {currentStep.formulaData && (
               <div className="min-w-0 p-4 sm:p-6 bg-navy text-white rounded-xl border border-slate-700/80 space-y-4 shadow-md">
                 <div className="min-w-0 text-center space-y-1">
-                  <span className="font-mono text-[10px] text-slate-400 uppercase tracking-widest font-bold">{t('lesson.formula')}</span>
+                  <span className="font-mono text-[12px] text-slate-400 uppercase tracking-widest font-bold">{t('lesson.formula')}</span>
                   <div className="max-w-full overflow-x-auto text-xl sm:text-3xl font-mono font-bold text-path py-1">
                     <Formula source={currentStep.formulaData.latex} display />
                   </div>
@@ -1014,7 +1014,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       {interactiveQ.contextSnippet}
                     </div>
                   )}
-                  <h3 className="font-display text-base sm:text-lg font-bold text-ink">
+                  <h3 className="font-display text-lg sm:text-xl font-bold text-ink">
                     {localizedQuestionText}
                   </h3>
                   {interactiveQ.formulaLatex && (
@@ -1138,7 +1138,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       className="grid grid-cols-1 sm:grid-cols-2 gap-3"
                     >
                       <div data-match-side="left" className="space-y-2">
-                        <span className="block font-mono text-[11px] font-bold uppercase tracking-wider text-slatefine">
+                        <span className="block font-mono text-[12px] font-bold uppercase tracking-wider text-slatefine">
                           {t('lesson.wordMatchLeft')}
                         </span>
                         {interactiveQ.matchPairs.map((pair) => {
@@ -1173,7 +1173,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       </div>
 
                       <div data-match-side="right" className="space-y-2">
-                        <span className="block font-mono text-[11px] font-bold uppercase tracking-wider text-slatefine">
+                        <span className="block font-mono text-[12px] font-bold uppercase tracking-wider text-slatefine">
                           {t('lesson.wordMatchRight')}
                         </span>
                         {shuffledRightPairs.map((pair) => {
@@ -1206,7 +1206,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                 {isSentenceOrder && interactiveQ.orderedTokens && (
                   <div className="space-y-3">
                     <div className="space-y-1.5">
-                      <span className="block font-mono text-[11px] font-bold uppercase tracking-wider text-slatefine">
+                      <span className="block font-mono text-[12px] font-bold uppercase tracking-wider text-slatefine">
                         {t('lesson.sentenceOrderTray')}
                       </span>
                       <div className="flex min-h-14 flex-wrap items-center gap-2 rounded-2xl border border-hairline bg-canvas p-3">
@@ -1316,7 +1316,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                   <div className="space-y-3">
                     {qType === 'error_correction' && interactiveQ.sentenceWithError && (
                       <div className="rounded-xl border border-coral/35 bg-coral/10 px-4 py-3 space-y-1">
-                        <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-coral block">
+                        <span className="font-mono text-[12px] font-bold uppercase tracking-wider text-coral block">
                           {t('lesson.errorSentenceLabel')}
                         </span>
                         <p className="font-mono text-sm font-bold text-ink">{interactiveQ.sentenceWithError}</p>
@@ -1325,7 +1325,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
 
                     {qType === 'conversation_completion' && interactiveQ.dialogueContext && interactiveQ.dialogueContext.length > 0 && (
                       <div className="rounded-xl border border-brand/25 bg-sand px-4 py-3 space-y-1.5">
-                        <span className="inline-flex items-center gap-1.5 font-mono text-[10px] font-bold uppercase tracking-wider text-brand-dark">
+                        <span className="inline-flex items-center gap-1.5 font-mono text-[12px] font-bold uppercase tracking-wider text-brand-dark">
                           <MessageSquare className="size-3.5" aria-hidden="true" />
                           {t('lesson.dialogueContextLabel')}
                         </span>
@@ -1355,8 +1355,8 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                           : isWrongPick
                           ? 'border-coral/50 bg-coral/10 ring-2 ring-coral/25'
                           : isSelected
-                          ? 'border-brand ring-2 ring-brand/40 bg-sand shadow-sm'
-                          : 'border-hairline bg-paper hover:border-brand/40 hover:bg-canvas';
+                          ? 'border-brand ring-2 ring-brand/30 bg-brand-soft shadow-sm'
+                          : 'border-hairline bg-paper hover:border-brand/40 hover:bg-brand-soft';
 
                         return (
                           <button
@@ -1366,11 +1366,11 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                             onClick={() => handleSelectQuizOption(idx)}
                             disabled={isEvaluatingAnswer || hasSubmittedCurrent}
                             aria-pressed={isSelected}
-                            className={`w-full min-h-11 text-left p-4 rounded-xl border transition-all flex items-center justify-between cursor-pointer ${optionTone}`}
+                            className={`w-full min-h-11 text-left p-4 rounded-[14px] border-[1.5px] transition-all flex items-center justify-between gap-3 cursor-pointer ${optionTone}`}
                           >
-                            <div className="flex items-center gap-3">
+                            <div className="flex items-center gap-3 min-w-0">
                               <span
-                                className={`w-7 h-7 rounded-lg flex items-center justify-center font-mono font-bold text-xs shrink-0 ${
+                                className={`size-8 rounded-lg flex items-center justify-center font-mono font-bold text-xs shrink-0 ${
                                   isCorrectOption
                                     ? 'bg-mint text-white'
                                     : isWrongPick
@@ -1382,16 +1382,16 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                               >
                                 {letter}
                               </span>
-                              {displayOpt !== letter && <span className="font-mono font-bold text-ink text-sm">{displayOpt}</span>}
+                              {displayOpt !== letter && <span className="text-base font-semibold text-ink">{displayOpt}</span>}
                             </div>
                             {isCorrectOption ? (
-                              <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-mint/15 text-ink border border-mint/30 shrink-0 uppercase tracking-wider flex items-center gap-1">
+                              <span className="font-mono text-[12px] font-bold px-2 py-0.5 rounded bg-mint/15 text-ink border border-mint/30 shrink-0 uppercase tracking-wider flex items-center gap-1">
                                 <CheckCircle2 className="w-3 h-3" />{t('lesson.correctAnswer')}</span>
                             ) : isWrongPick ? (
-                              <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-coral/15 text-ink border border-coral/30 shrink-0 uppercase tracking-wider flex items-center gap-1">
+                              <span className="font-mono text-[12px] font-bold px-2 py-0.5 rounded bg-coral/15 text-ink border border-coral/30 shrink-0 uppercase tracking-wider flex items-center gap-1">
                                 <XCircle className="w-3 h-3" />{t('lesson.youSelected')}</span>
                             ) : isSelected ? (
-                              <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-sand text-brand-dark border border-brand/30 shrink-0 uppercase tracking-wider">{t('lesson.selected')}</span>
+                              <span className="font-mono text-[12px] font-bold px-2 py-0.5 rounded bg-sand text-brand-dark border border-brand/30 shrink-0 uppercase tracking-wider">{t('lesson.selected')}</span>
                             ) : null}
                           </button>
                         );
@@ -1528,7 +1528,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                     {lastAnswerResult.isCorrect ? (
                       <div className="space-y-2 text-xs sm:text-sm">
                         <p className="font-bold text-mint">{t('lesson.correctSelected')}</p>
-                        <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-mint/15 border border-mint/30 font-mono text-[11px] font-bold text-ink">
+                        <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-mint/15 border border-mint/30 font-mono text-[12px] font-bold text-ink">
                           <CheckCircle2 className="w-3.5 h-3.5 text-mint" />{t('lesson.answer')}{' '}{lastAnswerResult.selectedOption || lastAnswerResult.correctOption}
                         </div>
                         <p className="text-graphite">
@@ -1541,11 +1541,11 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                     ) : (
                       <div className="space-y-3 text-xs sm:text-sm">
                         <div className="flex flex-col sm:flex-row sm:items-center gap-2">
-                          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-coral/10 border border-coral/30 font-mono text-[11px] font-bold text-ink">
+                          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-coral/10 border border-coral/30 font-mono text-[12px] font-bold text-ink">
                             <XCircle className="w-3.5 h-3.5 text-coral" />{t('lesson.selectedAnswer')}{' '}{lastAnswerResult.selectedOption || '—'}
                           </span>
                           {!hideCorrectSpoiler && (
-                            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-mint/15 border border-mint/30 font-mono text-[11px] font-bold text-ink">
+                            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-mint/15 border border-mint/30 font-mono text-[12px] font-bold text-ink">
                               <CheckCircle2 className="w-3.5 h-3.5 text-mint" />{t('lesson.rightAnswer')}{' '}{lastAnswerResult.correctOption || '—'}
                             </span>
                           )}
@@ -1666,7 +1666,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
 
                 {/* Quiz Submission Button */}
                 {!showNeedsVariantGate && (
-                <div className="pt-2 flex justify-end">
+                <div className="sticky bottom-0 z-10 -mx-4 -mb-4 flex justify-end rounded-b-xl border-t border-hairline bg-paper/95 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur sm:-mx-7 sm:-mb-7 sm:px-7">
                   {isCompleted && !showCompletionModal ? (
                     <Button
                       data-testid="finish-lesson-btn"
@@ -1912,7 +1912,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                     className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-brand/35 bg-paper px-3.5 py-3"
                   >
                     <div className="min-w-0 flex-1 space-y-0.5">
-                      <p className="text-[11px] font-bold uppercase tracking-wider text-slatefine">
+                      <p className="text-[12px] font-bold uppercase tracking-wider text-slatefine">
                         {t('lesson.physicsCertEstimateLabel')}
                       </p>
                       <p className="break-words text-xs sm:text-sm font-bold text-ink">
@@ -1960,7 +1960,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                         <h4 className="text-xs sm:text-sm font-extrabold text-ink">
                           {t('lesson.physicsDomainsTitle')}
                         </h4>
-                        <span className="text-[11px] font-semibold text-slatefine">
+                        <span className="text-[12px] font-semibold text-slatefine">
                           {t('lesson.physicsDomainsCounts', { strong: strongDomains.length, weak: weakDomains.length })}
                         </span>
                       </div>
@@ -1982,7 +1982,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                             >
                               <div className="min-w-0 flex-1">
                                 <p className="truncate font-bold text-ink">{domainTitle}</p>
-                                <p className="text-[11px] text-graphite">
+                                <p className="text-[12px] text-graphite">
                                   {stat.passed} / {stat.total} ({pct}%)
                                 </p>
                               </div>
@@ -1990,12 +1990,12 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                                 <button
                                   type="button"
                                   onClick={() => goToStep(stat.firstMissedStepIndex as number)}
-                                  className="shrink-0 cursor-pointer rounded-md border border-brand/45 bg-sand px-2 py-1 text-[11px] font-bold text-ink hover:bg-brand/25"
+                                  className="shrink-0 cursor-pointer rounded-md border border-brand/45 bg-sand px-2 py-1 text-[12px] font-bold text-ink hover:bg-brand/25"
                                 >
                                   {t('lesson.physicsGoToQuestion')}
                                 </button>
                               ) : (
-                                <span className="font-mono text-[11px] font-bold text-mint">100% ✓</span>
+                                <span className="font-mono text-[12px] font-bold text-mint">100% ✓</span>
                               )}
                             </div>
                           );

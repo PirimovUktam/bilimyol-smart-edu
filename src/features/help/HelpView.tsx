@@ -371,7 +371,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                 <X className="size-4" />
               </button>
             ) : (
-              <kbd className="pointer-events-none absolute right-3.5 top-[calc(50%+2px)] hidden -translate-y-1/2 rounded-lg border border-hairline bg-paper px-2 py-0.5 font-mono text-[11px] font-semibold text-slatefine sm:inline-block">
+              <kbd className="pointer-events-none absolute right-3.5 top-[calc(50%+2px)] hidden -translate-y-1/2 rounded-lg border border-hairline bg-paper px-2 py-0.5 font-mono text-[12px] font-semibold text-slatefine sm:inline-block">
                 /
               </kbd>
             )}
@@ -519,19 +519,19 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
               }}
               className={`inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-xl border px-4 py-2 text-sm font-bold transition-all ${
                 active
-                  ? 'border-[#4539a1] bg-[#4539a1] text-white shadow-sm dark:border-[#6366f1] dark:bg-[#4f46e5] dark:text-white'
+                  ? 'border-cta bg-cta text-white shadow-sm'
                   : 'border-hairline bg-paper text-graphite hover:border-brand/40 hover:text-ink'
               }`}
             >
               <Icon aria-hidden="true" className="size-4" />
               <span>{label}</span>
               {badgeUnread ? (
-                <span className="rounded-full bg-rose-500 px-1.5 py-0.5 text-[11px] font-extrabold text-white">
+                <span className="rounded-full bg-rose-500 px-1.5 py-0.5 text-[12px] font-extrabold text-white">
                   {badgeUnread}
                 </span>
               ) : count !== undefined ? (
                 <span
-                  className={`rounded-full px-1.5 py-0.5 text-[11px] font-bold ${
+                  className={`rounded-full px-1.5 py-0.5 text-[12px] font-bold ${
                     active ? 'bg-white/20 text-white' : 'bg-sand text-slatefine'
                   }`}
                 >
@@ -607,7 +607,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                     >
                       <div className="min-w-0 space-y-1">
                         {catMeta && (
-                          <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-brand-dark dark:text-brand">
+                          <span className="inline-block text-[12px] font-bold uppercase tracking-wider text-brand-dark dark:text-brand">
                             {catMeta[lang]}
                           </span>
                         )}
@@ -796,7 +796,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                             onClick={() => setPriority(p)}
                             className={`min-h-11 cursor-pointer rounded-xl border px-2 text-xs font-bold transition-colors ${
                               active
-                                ? 'border-[#4539a1] bg-[#4539a1] text-white dark:border-[#6366f1] dark:bg-[#4f46e5] dark:text-white'
+                                ? 'border-cta bg-cta text-white'
                                 : 'border-hairline bg-canvas text-graphite hover:border-brand/35'
                             }`}
                           >
@@ -839,7 +839,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                     <label htmlFor={subjectFieldId} className="text-xs font-bold uppercase tracking-wider text-slatefine">
                       {t('help.topicLabel')}
                     </label>
-                    <span className="font-mono text-[11px] text-slatefine">
+                    <span className="font-mono text-[12px] text-slatefine">
                       {subject.trim().length}/{SUPPORT_SUBJECT_MAX}
                     </span>
                   </div>
@@ -869,7 +869,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                     <label htmlFor={bodyFieldId} className="text-xs font-bold uppercase tracking-wider text-slatefine">
                       {t('help.detailsLabel')}
                     </label>
-                    <span className="font-mono text-[11px] text-slatefine">
+                    <span className="font-mono text-[12px] text-slatefine">
                       {body.trim().length}/{SUPPORT_BODY_MAX}
                     </span>
                   </div>
@@ -1008,7 +1008,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                       {item.last_message_preview && (
                         <p className="mt-1 line-clamp-2 text-xs text-slatefine">{item.last_message_preview}</p>
                       )}
-                      <div className="mt-2.5 flex items-center justify-between text-[11px] font-medium text-slatefine">
+                      <div className="mt-2.5 flex items-center justify-between text-[12px] font-medium text-slatefine">
                         <span>{catMeta[lang]}</span>
                         <span>{formatShortDateTime(item.last_message_at, lang)}</span>
                       </div>
@@ -1076,7 +1076,7 @@ export function HelpView({ initialTicketId, onBack, onOpenAiTutor, onOpenLogin, 
                                   : 'border-hairline bg-canvas text-ink'
                               }`}
                             >
-                              <div className="mb-1 flex items-center gap-2 text-[11px] font-bold">
+                              <div className="mb-1 flex items-center gap-2 text-[12px] font-bold">
                                 <span className={isStaff ? 'text-brand-dark dark:text-brand' : 'text-slatefine'}>
                                   {isStaff ? msg.sender_name : t('help.you')}
                                 </span>
