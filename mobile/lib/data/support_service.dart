@@ -139,7 +139,7 @@ const List<SupportFaqItem> supportFaqItems = [
     qUz: 'Username özgartiriş va faol qurilmalarni nazorat qiliş qayerda?',
     qRu: 'Где изменить username и проверить активные устройства?',
     qEn: 'Where can I edit my username and manage active devices?',
-    aUz: 'Profil sahifasida @username’ingizni yangilaşingiz hamda «Qurilmalar» bölimida barça faol sessiyalarni körib, istalganini bir bosishda çiqarişingiz mumkin.',
+    aUz: 'Profil sahifasida @username’ingizni yangilaşingiz hamda «Qurilmalar» bölimida barça faol sessiyalarni körib, istalganini bir bosişda çiqarişingiz mumkin.',
     aRu: 'В Профиле можно изменить @username, а в разделе «Устройства» — просмотреть все активные сеансы и завершить любой из них.',
     aEn: 'Update your @username in Profile, and open “Devices” to review all signed-in sessions and sign out any device in one tap.',
     keywords: ['username', 'qurilma', 'sessiya', 'xavfsizlik', 'device', 'devices', 'session'],

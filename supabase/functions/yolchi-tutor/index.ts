@@ -375,8 +375,9 @@ async function handleGenerateLesson(
   const normalizedLevel = payload.level || "intermediate";
   const normalizedTopic = payload.topic || payload.skillId;
   const questionCount = Math.min(10, Math.max(3, payload.questionCount || 5));
+  const lessonLanguage = normalizeTutorLanguage(payload.language);
 
-  // 1. Cache Check: Reuse cached lesson if exists
+  // 1. Cache Check: Reuse cached lesson if exists for the requested language
   if (supabaseUrl && supabaseServiceKey) {
     try {
       const supabase = createClient(supabaseUrl, supabaseServiceKey);
@@ -388,6 +389,7 @@ async function handleGenerateLesson(
         .eq("topic", normalizedTopic)
         .eq("level", normalizedLevel)
         .eq("difficulty", normalizedDifficulty)
+        .eq("language", lessonLanguage)
         .order("created_at", { ascending: false })
         .limit(1)
         .maybeSingle();
@@ -414,7 +416,6 @@ async function handleGenerateLesson(
   }
 
   // 3. Prompt Engineering for Google Gemini 3.6 Flash
-  const lessonLanguage = normalizeTutorLanguage(payload.language);
   const lessonDefaults = buildLessonDefaultFallbacks(lessonLanguage);
   const languageNote = buildLanguageOverrideNote(lessonLanguage);
   const systemPrompt = `Sen Özbekistondagi eng ilğor ta’lim platformasi bölgan "BilimYöl Smart Edu"ning boş metodist va sun'iy intellekt öqituvçisisan.
@@ -604,6 +605,7 @@ Talab etiladigan savollar soni: ${questionCount}`;
       topic: normalizedTopic,
       level: normalizedLevel,
       difficulty: normalizedDifficulty,
+      language: lessonLanguage,
       title: parsed.title,
       summary: parsed.summary || parsed.title,
       objective: parsed.objective || lessonDefaults.objective,

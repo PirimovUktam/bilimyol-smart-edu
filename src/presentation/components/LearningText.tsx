@@ -4,12 +4,43 @@ import { Fragment, lazy, Suspense } from 'react';
 const Formula = lazy(() => import('./FormulaView'));
 
 const markup = /(```[^\n`]*\r?\n[\s\S]*?```|\$\$[\s\S]+?\$\$|\$[^\n$]+\$|`[^\n`]+`)/g;
+const boldMarkup = /(\*\*(?:(?!\*\*).)+\*\*)/g;
+const headingLine = /^#{1,3}\s+(.+)$/;
+
+function renderBold(line: string) {
+  return line.split(boldMarkup).map((segment, idx) =>
+    idx % 2 === 1
+      ? <strong key={idx}>{segment.slice(2, -2)}</strong>
+      : <Fragment key={idx}>{segment}</Fragment>,
+  );
+}
+
+function renderPlainSpan(text: string, startsAtLineStart: boolean) {
+  const lines = text.split(/\r?\n/);
+  let prevWasHeading = false;
+  return lines.map((line, lineIdx) => {
+    const canBeHeading = lineIdx > 0 || startsAtLineStart;
+    const match = canBeHeading ? headingLine.exec(line) : null;
+    if (match) {
+      prevWasHeading = true;
+      return <p key={lineIdx} className="font-bold text-ink mt-3">{renderBold(match[1])}</p>;
+    }
+    const prefix = lineIdx > 0 && !prevWasHeading ? '\n' : '';
+    prevWasHeading = false;
+    return <Fragment key={lineIdx}>{prefix}{renderBold(line)}</Fragment>;
+  });
+}
 
 export function LearningText({ text }: { text: string }) {
+  const parts = text.split(markup);
   return (
     <div className="min-w-0 break-words whitespace-pre-wrap leading-relaxed">
-      {text.split(markup).map((part, index) => {
-        if (index % 2 === 0) return <Fragment key={index}>{part}</Fragment>;
+      {parts.map((part, index) => {
+        if (index % 2 === 0) {
+          const prev = index > 0 ? parts[index - 1] : '';
+          const startsAtLineStart = index === 0 || prev.startsWith('```') || prev.startsWith('$$');
+          return <Fragment key={index}>{renderPlainSpan(part, startsAtLineStart)}</Fragment>;
+        }
         if (part.startsWith('```')) {
           const end = part.indexOf('\n');
           const language = part.slice(3, end).trim();
