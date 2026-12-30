@@ -17,6 +17,7 @@ import {
   buildLessonLanguageRule,
   buildQuestionTextPlaceholder,
   finalizeTutorResponse,
+  isOriginAllowed,
   normalizeTutorLanguage,
   type TutorLanguage,
 } from "./language-policy.ts";
@@ -33,8 +34,9 @@ const allowedOrigins = (() => {
 
 function corsHeaders(req?: Request) {
   const origin = req?.headers.get("Origin")?.replace(/\/$/, "");
+  const allowOrigin = origin && isOriginAllowed(origin, allowedOrigins, Deno.env.get("SUPABASE_URL"));
   return {
-    ...(origin && allowedOrigins.has(origin) ? { "Access-Control-Allow-Origin": origin } : {}),
+    ...(allowOrigin ? { "Access-Control-Allow-Origin": origin } : {}),
     "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
     "Access-Control-Allow-Methods": "POST, OPTIONS",
     "Vary": "Origin",
@@ -184,7 +186,7 @@ serve(async (req: Request) => {
   const headers = { ...corsHeaders(req), "Content-Type": "application/json", "Cache-Control": "no-store" };
   const json = (value: unknown, status = 200) =>
     new Response(JSON.stringify(value), { status, headers });
-  if (origin && !allowedOrigins.has(origin)) {
+  if (!isOriginAllowed(origin, allowedOrigins, Deno.env.get("SUPABASE_URL"))) {
     return json({ error: "origin_not_allowed" }, 403);
   }
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers });

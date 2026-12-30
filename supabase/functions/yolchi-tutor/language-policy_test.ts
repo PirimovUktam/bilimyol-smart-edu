@@ -10,6 +10,7 @@ import {
   buildLessonLanguageRule,
   buildQuestionTextPlaceholder,
   finalizeTutorResponse,
+  isOriginAllowed,
   normalizeTutorLanguage,
   promptLanguageLabel,
   shouldNormalizeUzbekOutput,
@@ -142,4 +143,17 @@ Deno.test("stripAnswerKeys removes acceptedAnswers, localized explanations, and 
       nested: [{ keep: "visible" }],
     },
   });
+});
+
+Deno.test("isOriginAllowed permits loopback HTTP only on local disposable Supabase dev URLs", () => {
+  const allowed = new Set(["https://bilimyol.uz", "https://app.bilimyol.uz"]);
+
+  assertEquals(isOriginAllowed("http://127.0.0.1:3000", allowed, "http://kong:8000"), true);
+  assertEquals(isOriginAllowed("http://localhost:5173", allowed, "http://supabase_kong_Bilimyol:8000"), true);
+  assertEquals(isOriginAllowed("http://127.0.0.1:3000", allowed, "http://127.0.0.1:54321"), true);
+  assertEquals(isOriginAllowed("https://evil.example", allowed, "http://kong:8000"), false);
+  assertEquals(isOriginAllowed("http://127.0.0.1:3000", allowed, "https://jlqbenwojcgbloamfyis.supabase.co"), false);
+  assertEquals(isOriginAllowed("https://evil.example", allowed, "https://jlqbenwojcgbloamfyis.supabase.co"), false);
+  assertEquals(isOriginAllowed("https://bilimyol.uz", allowed, "https://jlqbenwojcgbloamfyis.supabase.co"), true);
+  assertEquals(isOriginAllowed(undefined, allowed, "https://jlqbenwojcgbloamfyis.supabase.co"), true);
 });

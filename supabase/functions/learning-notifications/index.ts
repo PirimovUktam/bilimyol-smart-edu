@@ -25,6 +25,40 @@ const allowedOrigins = new Set([
     .map((origin) => origin.trim().replace(/\/$/, ""))
     .filter(Boolean),
 ]);
+
+function isLocalSupabaseDevUrl(supabaseUrl?: string | null): boolean {
+  if (!supabaseUrl) return false;
+  try {
+    const parsed = new URL(supabaseUrl);
+    if (parsed.protocol !== "http:") return false;
+    const host = parsed.hostname.toLowerCase();
+    return (
+      host === "127.0.0.1" ||
+      host === "localhost" ||
+      host === "kong" ||
+      host === "host.docker.internal" ||
+      host.startsWith("supabase_kong_") ||
+      !host.includes(".")
+    );
+  } catch {
+    return false;
+  }
+}
+
+function isLoopbackHttpOrigin(origin?: string | null): boolean {
+  if (!origin) return false;
+  try {
+    const parsed = new URL(origin);
+    return (
+      parsed.protocol === "http:" &&
+      (parsed.hostname === "127.0.0.1" || parsed.hostname === "localhost") &&
+      !parsed.username &&
+      !parsed.password
+    );
+  } catch {
+    return false;
+  }
+}
 const baseUrl = Deno.env.get("SUPABASE_URL") ?? "";
 const serviceKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
 const dispatcherSecret = Deno.env.get("LEARNING_PUSH_DISPATCH_SECRET") ?? "";
@@ -291,6 +325,7 @@ export function createLearningNotificationsHandler(options: {
   const isFcmReady = options.isFcmReady ?? fcmReady;
   const secret = options.secret ?? dispatcherSecret;
   const origins = options.origins ?? allowedOrigins;
+  const allowLocalDevLoopback = !options.origins;
 
   async function send(
     dbClient: NotificationDbClient,
@@ -340,8 +375,13 @@ export function createLearningNotificationsHandler(options: {
 
   return async (req: Request): Promise<Response> => {
     const origin = req.headers.get("Origin")?.replace(/\/$/, "");
+    const originAllowed = !origin ||
+      origins.has(origin) ||
+      (allowLocalDevLoopback &&
+        isLocalSupabaseDevUrl(Deno.env.get("SUPABASE_URL")) &&
+        isLoopbackHttpOrigin(origin));
     const headers = {
-      ...(origin && origins.has(origin)
+      ...(origin && originAllowed
         ? { "Access-Control-Allow-Origin": origin }
         : {}),
       "Access-Control-Allow-Headers":
@@ -352,7 +392,7 @@ export function createLearningNotificationsHandler(options: {
     };
     const reply = (body: Record<string, unknown>, status = 200) =>
       Response.json(body, { status, headers });
-    if (origin && !origins.has(origin)) {
+    if (!originAllowed) {
       return reply({ error: "origin_not_allowed" }, 403);
     }
     if (req.method === "OPTIONS") {

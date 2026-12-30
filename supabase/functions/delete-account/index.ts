@@ -20,6 +20,40 @@ function buildAllowedOrigins(envOrigins?: string): Set<string> {
   return new Set([...DEFAULT_ORIGINS, ...extra]);
 }
 
+function isLocalSupabaseDevUrl(supabaseUrl?: string | null): boolean {
+  if (!supabaseUrl) return false;
+  try {
+    const parsed = new URL(supabaseUrl);
+    if (parsed.protocol !== "http:") return false;
+    const host = parsed.hostname.toLowerCase();
+    return (
+      host === "127.0.0.1" ||
+      host === "localhost" ||
+      host === "kong" ||
+      host === "host.docker.internal" ||
+      host.startsWith("supabase_kong_") ||
+      !host.includes(".")
+    );
+  } catch {
+    return false;
+  }
+}
+
+function isLoopbackHttpOrigin(origin?: string | null): boolean {
+  if (!origin) return false;
+  try {
+    const parsed = new URL(origin);
+    return (
+      parsed.protocol === "http:" &&
+      (parsed.hostname === "127.0.0.1" || parsed.hostname === "localhost") &&
+      !parsed.username &&
+      !parsed.password
+    );
+  } catch {
+    return false;
+  }
+}
+
 const MAX_BODY_BYTES = 4096;
 const authOptions = {
   persistSession: false,
@@ -136,11 +170,17 @@ export function createDeleteAccountHandler(
 ) {
   const { client } = options;
   const origins = options.allowedOrigins ?? buildAllowedOrigins();
+  const allowLocalDevLoopback = !options.allowedOrigins;
 
   return async (req: Request): Promise<Response> => {
     const origin = req.headers.get("Origin")?.replace(/\/$/, "");
+    const originAllowed = !origin ||
+      origins.has(origin) ||
+      (allowLocalDevLoopback &&
+        isLocalSupabaseDevUrl(Deno.env.get("SUPABASE_URL")) &&
+        isLoopbackHttpOrigin(origin));
     const headers: Record<string, string> = {
-      ...(origin && origins.has(origin)
+      ...(origin && originAllowed
         ? { "Access-Control-Allow-Origin": origin }
         : {}),
       "Access-Control-Allow-Headers":
@@ -153,7 +193,7 @@ export function createDeleteAccountHandler(
     const reply = (body: Record<string, unknown>, status = 200) =>
       Response.json(body, { status, headers });
 
-    if (origin && !origins.has(origin)) {
+    if (!originAllowed) {
       return reply({ error: "origin_not_allowed" }, 403);
     }
     if (req.method === "OPTIONS") {
