@@ -5,7 +5,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:bilimyol_mobile/app/providers.dart';
@@ -169,7 +168,6 @@ List<Question> _collectQuestions(Iterable<Lesson> lessons) {
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  GoogleFonts.config.allowRuntimeFetching = false;
 
   group('M3.4 English A2 & B1 Curriculum Wiring & Verification', () {
     test('combined A1-C2 counts, order, entry point, and 9 QuestionModes', () {

@@ -161,7 +161,7 @@ class _InteractiveLessonScreenState
       return Scaffold(
         appBar: AppBar(title: Text(s.lessonLabel)),
         body: Center(
-          child: Padding(
+          child: SingleChildScrollView(
             padding: const EdgeInsets.all(24),
             child: Column(
               mainAxisSize: MainAxisSize.min,
@@ -192,7 +192,7 @@ class _InteractiveLessonScreenState
       return Scaffold(
         appBar: AppBar(title: Text(s.lessonLabel)),
         body: Center(
-          child: Padding(
+          child: SingleChildScrollView(
             padding: const EdgeInsets.all(24),
             child: Column(
               mainAxisSize: MainAxisSize.min,

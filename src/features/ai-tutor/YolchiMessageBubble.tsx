@@ -58,7 +58,7 @@ export const YolchiMessageBubble = memo(({
             : 'bg-gradient-to-r from-[#7C3AED] to-[#EC4899] text-white rounded-tr-sm shadow-purple-600/20'
           }`}
       >
-        <header className="mb-1 flex items-center justify-between gap-3 text-[11px] font-bold">
+        <header className="mb-1 flex items-center justify-between gap-3 text-[12px] font-bold">
           <span className={isYolchi ? 'text-brand-dark dark:text-sky-300' : 'text-purple-100'}>
             {isYolchi ? 'Yölçi AI' : t('tutor.you')}
           </span>
@@ -106,7 +106,7 @@ export const YolchiMessageBubble = memo(({
           )}
 
           <time
-            className={`block text-[10px] ${isYolchi ? 'text-slatefine' : 'text-indigo-100'
+            className={`block text-[12px] ${isYolchi ? 'text-slatefine' : 'text-indigo-100'
               } text-right`}
           >
             {timestamp}

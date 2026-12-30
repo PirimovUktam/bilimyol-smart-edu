@@ -138,7 +138,7 @@ class _NotificationInboxSheetState
     return switch (kind) {
       BroadcastKind.news => (
         bg: c.brandSoft,
-        fg: c.isDark ? c.brandStrong : c.brand,
+        fg: c.brandStrong,
       ),
       BroadcastKind.announcement => (bg: c.pathSoft, fg: c.path),
       BroadcastKind.courseUpdate => (bg: c.successSoft, fg: c.successText),
@@ -214,7 +214,7 @@ class _NotificationInboxSheetState
                                 style: AppTypography.ui(
                                   fontSize: 11.5,
                                   fontWeight: FontWeight.w700,
-                                  color: c.isDark ? c.brandStrong : c.brand,
+                                  color: c.brandStrong,
                                 ),
                               ),
                             ),
@@ -235,7 +235,7 @@ class _NotificationInboxSheetState
                     child: TextButton.icon(
                       onPressed: () => unawaited(notifier.markRead()),
                       style: TextButton.styleFrom(
-                        foregroundColor: c.isDark ? c.brandStrong : c.brand,
+                        foregroundColor: c.brandStrong,
                         padding: const EdgeInsets.symmetric(
                           horizontal: 10,
                           vertical: 6,
@@ -249,7 +249,7 @@ class _NotificationInboxSheetState
                         style: AppTypography.ui(
                           fontSize: 12.5,
                           fontWeight: FontWeight.w700,
-                          color: c.isDark ? c.brandStrong : c.brand,
+                          color: c.brandStrong,
                         ),
                       ),
                     ),
@@ -330,7 +330,7 @@ class _NotificationInboxSheetState
               ),
               child: Icon(
                 Icons.notifications_none_rounded,
-                color: c.isDark ? c.brandStrong : c.brand,
+                color: c.brandStrong,
               ),
             ),
             const SizedBox(height: 12),
@@ -429,7 +429,7 @@ class _NotificationInboxSheetState
                                 width: 8,
                                 height: 8,
                                 decoration: BoxDecoration(
-                                  color: c.isDark ? c.brandStrong : c.brand,
+                                  color: c.brandStrong,
                                   shape: BoxShape.circle,
                                 ),
                               ),
@@ -480,7 +480,7 @@ class _NotificationInboxSheetState
                       style: AppTypography.ui(
                         fontSize: 12,
                         fontWeight: FontWeight.w700,
-                        color: c.isDark ? c.brandStrong : c.brand,
+                        color: c.brandStrong,
                       ),
                     ),
                   ],

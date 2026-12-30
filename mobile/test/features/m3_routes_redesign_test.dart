@@ -55,7 +55,7 @@ Future<void> _ensureReadableFonts() async {
   final segoe = File(r'C:\Windows\Fonts\segoeui.ttf');
   if (segoe.existsSync()) {
     final bytes = await segoe.readAsBytes();
-    final loader = FontLoader('Plus Jakarta Sans')
+    final loader = FontLoader('Manrope')
       ..addFont(Future.value(ByteData.sublistView(bytes)));
     await loader.load();
   }
@@ -882,7 +882,7 @@ void main() {
           greaterThanOrEqualTo(4.5),
         );
         expect(
-          _contrastRatio(c.isDark ? c.brandStrong : c.brand, Color.alphaBlend(c.brandSoft, c.paper)),
+          _contrastRatio(c.brandStrong, Color.alphaBlend(c.brandSoft, c.paper)),
           greaterThanOrEqualTo(4.5),
         );
       }

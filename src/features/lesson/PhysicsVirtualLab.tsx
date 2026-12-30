@@ -46,7 +46,7 @@ const PhysicsDynamicGraphSvg: React.FC<{ graph: PhysicsGraphModel }> = ({ graph 
     <div className="space-y-1.5 rounded-xl border border-slate-800 bg-slate-950 p-3">
       <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
         <span className="font-bold text-slate-200">{graph.title}</span>
-        <span className="rounded-md bg-amber-500/20 px-2 py-0.5 font-mono text-[11px] font-bold text-amber-300">
+        <span className="rounded-md bg-amber-500/20 px-2 py-0.5 font-mono text-[12px] font-bold text-amber-300">
           {graph.activePoint.label}
         </span>
       </div>
@@ -228,7 +228,7 @@ export const PhysicsVirtualLab: React.FC<{
         </div>
 
         <div className="max-w-full min-w-0 overflow-x-auto rounded-xl border border-slate-700 bg-navy px-4 py-2 text-white">
-          <span className="block font-mono text-[10px] font-bold uppercase tracking-wider text-slate-400">
+          <span className="block font-mono text-[12px] font-bold uppercase tracking-wider text-slate-400">
             {pickLabCopy(language, 'Matematik model', 'Математическая модель', 'Mathematical model')}
           </span>
           <div className="font-mono text-sm font-bold text-amber-300 sm:text-base">
@@ -404,7 +404,7 @@ export const PhysicsVirtualLab: React.FC<{
               r.highlight ? 'border-brand/40 bg-brand/8' : 'border-hairline bg-canvas'
             }`}
           >
-            <span className="block text-[11px] font-semibold text-slatefine">{r.label}</span>
+            <span className="block text-[12px] font-semibold text-slatefine">{r.label}</span>
             <span className="mt-0.5 block font-mono text-sm font-extrabold text-ink sm:text-base">
               {r.symbol} = {r.value} <span className="text-xs font-bold text-brand-dark">{r.unit}</span>
             </span>

@@ -113,7 +113,7 @@ export const AudioSimWave: React.FC<AudioSimWaveProps> = ({ transcript, speakerN
 
       {/* Transcript with highlighting */}
       <div className="p-4 bg-slate-800/80 rounded-xl border border-slate-700/80 space-y-2">
-        <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">{t('lesson.transcript')}</span>
+        <span className="text-[12px] font-bold text-slate-400 uppercase tracking-wider block">{t('lesson.transcript')}</span>
         <p className="text-sm font-medium text-slate-200 leading-relaxed italic">
           "{transcript}"
         </p>

@@ -77,7 +77,7 @@ class AppSemanticColors extends ThemeExtension<AppSemanticColors> {
     faint: AppColors.textFaint,
     brand: AppColors.primary,
     brandStrong: AppColors.primaryHover,
-    brandSoft: Color(0x1A5546E8),
+    brandSoft: AppColors.primaryLight,
     path: AppColors.secondary,
     pathSoft: AppColors.secondaryLight,
     success: AppColors.success,
@@ -108,7 +108,7 @@ class AppSemanticColors extends ThemeExtension<AppSemanticColors> {
     faint: AppColors.darkFaint,
     brand: AppColors.darkBrand,
     brandStrong: AppColors.darkBrandStrong,
-    brandSoft: Color(0x2EA69AFF),
+    brandSoft: AppColors.darkBrandSoft,
     path: AppColors.darkPath,
     pathSoft: Color(0x2967D9E9),
     success: Color(0xFF34D399),
@@ -130,11 +130,7 @@ class AppSemanticColors extends ThemeExtension<AppSemanticColors> {
         offset: Offset(0, 12),
       ),
     ],
-    heroGradient: LinearGradient(
-      colors: [Color(0xFF222328), Color(0xFF302D39), Color(0xFF40394E)],
-      begin: Alignment.topLeft,
-      end: Alignment.bottomRight,
-    ),
+    heroGradient: AppColors.heroGradient,
   );
 
   static AppSemanticColors of(BuildContext context) {

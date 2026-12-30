@@ -1345,7 +1345,7 @@ class _SupportScreenState extends ConsumerState<SupportScreen> {
                                 fontSize: 11,
                                 fontWeight: FontWeight.w700,
                                 color: msg.senderRole == 'staff'
-                                    ? (c.isDark ? c.brandStrong : c.brand)
+                                    ? c.brandStrong
                                     : c.slatefine,
                               ),
                             ),

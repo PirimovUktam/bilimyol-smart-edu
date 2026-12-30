@@ -3,35 +3,57 @@
 @source "../index.html";
 
 /* ============================================================================
-   BilimYo'l Smart Edu — Modern Interactive EdTech Design System
-   Inspired by M-SoftTech E-Learning & EdTech UI Standards
-   Fonts: Plus Jakarta Sans (primary interface & display) · JetBrains Mono (data)
+   BilimYo'l Smart Edu — Clean & Bright Interactive EdTech Design System
+   Fonts: Manrope (primary interface & display) · JetBrains Mono (data)
    ========================================================================== */
 
 @theme {
   /* --- Typography ------------------------------------------------------- */
-  --font-sans: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-display: 'Plus Jakarta Sans', 'Space Grotesk', system-ui, sans-serif;
+  --font-sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  /* --- Surfaces (Deep Navy Cosmos & Glassmorphic Panels) ----------------- */
-  --color-canvas: #090C22;
-  --color-paper: #151A44;
-  --color-sand: #1E255E;
-  --color-muted: #242C6E;
-  --color-hairline: rgba(139, 92, 246, 0.28);
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.25rem;
+  --text-sm: 0.9375rem;
+  --text-sm--line-height: 1.5rem;
+  --text-base: 1rem;
+  --text-base--line-height: 1.625rem;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.75rem;
+  --text-xl: 1.25rem;
+  --text-xl--line-height: 1.875rem;
+  --text-2xl: 1.5rem;
+  --text-2xl--line-height: 2rem;
+  --text-3xl: 1.875rem;
+  --text-3xl--line-height: 2.375rem;
+  --text-4xl: 2.25rem;
+  --text-4xl--line-height: 2.625rem;
 
-  /* --- Ink (Crisp Starlight & Indigo Mist) ------------------------------- */
-  --color-navy: #090C22;
-  --color-ink: #F8FAFC;
-  --color-graphite: #E2E8F0;
-  --color-slatefine: #A5B4FC;
-  --color-faint: #818CF8;
+  --font-weight-extrabold: 700;
+  --font-weight-black: 800;
 
-  /* --- EdTech Signal & Accents (Electric Purple, Cyan, Magenta) ---------- */
-  --color-brand: #8B5CF6;
-  --color-brand-dark: #A78BFA;
-  --color-path: #22D3EE;
+  /* --- Surfaces (Clean & Bright Light Default) -------------------------- */
+  --color-canvas: #f6f7f9;
+  --color-paper: #ffffff;
+  --color-sand: #f1f3f8;
+  --color-muted: #e8ebf3;
+  --color-hairline: #e3e6ee;
+
+  /* --- Ink -------------------------------------------------------------- */
+  --color-navy: #090c22;
+  --color-ink: #151521;
+  --color-graphite: #2b2e3a;
+  --color-slatefine: #4a4f5e;
+  --color-faint: #5f6474;
+
+  /* --- EdTech Signal & Accents ------------------------------------------ */
+  --color-brand: #5b5bf5;
+  --color-brand-dark: #4338ca;
+  --color-brand-soft: #eef0ff;
+  --color-cta: #5b5bf5;
+  --color-cta-hover: #4f46e5;
+  --color-path: #0e7490;
   --color-mint: #10B981;
   --color-amber: #F59E0B;
   --color-coral: #EC4899;
@@ -39,9 +61,9 @@
 
   /* --- Radii ------------------------------------------------------------ */
   --radius-chip: 0.625rem;
-  --radius-control: 0.625rem;
-  --radius-card: 1.25rem;
-  --radius-panel: 1.5rem;
+  --radius-control: 0.75rem;
+  --radius-card: 1rem;
+  --radius-panel: 1.25rem;
 
   /* --- Multi-layer Soft EdTech Shadows ---------------------------------- */
   --shadow-editorial: 0 16px 38px -8px rgba(4, 6, 22, 0.68), inset 0 1px 0 rgba(255, 255, 255, 0.08);
@@ -78,15 +100,11 @@
 
   body {
     font-family: var(--font-sans);
+    font-weight: 500;
+    font-size-adjust: from-font;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    background-color: #090C22;
-    background-image:
-      radial-gradient(45rem 32rem at 16% 8%, rgba(124, 58, 237, 0.22) 0%, transparent 65%),
-      radial-gradient(42rem 30rem at 88% 14%, rgba(34, 211, 238, 0.14) 0%, transparent 62%),
-      radial-gradient(48rem 34rem at 78% 76%, rgba(236, 72, 153, 0.14) 0%, transparent 65%),
-      linear-gradient(180deg, #090C22 0%, #0D1130 50%, #090C22 100%);
-    background-attachment: fixed;
+    background-color: var(--color-canvas);
     color: var(--color-ink);
     text-rendering: optimizeLegibility;
   }
@@ -123,10 +141,11 @@
 }
 
 .heading {
-  color: #FFFFFF;
+  color: var(--color-ink);
   font-family: var(--font-display);
   font-weight: 800;
   letter-spacing: -0.025em;
+  text-wrap: balance;
 }
 
 .heading-accent { color: var(--color-brand-dark); }
@@ -136,19 +155,26 @@
   align-items: center;
   justify-content: center;
   gap: .5rem;
-  background: #4539a1;
+  background: var(--color-cta);
   color: white;
-  border-radius: var(--radius-control);
+  border-radius: 9999px;
+  box-shadow: 0 10px 20px -8px rgb(91 91 245 / .55);
   font-weight: 700;
   cursor: pointer;
 }
-.commonBtn:hover:not(:disabled) { background: #362c82; }
+.commonBtn:hover:not(:disabled) { background: var(--color-cta-hover); }
 .edtech-card, .edtech-card-hover {
   border: 1px solid var(--color-hairline);
   border-radius: 1rem;
   background: var(--color-paper);
+  box-shadow: 0 1px 2px rgb(16 24 40 / .04), 0 4px 14px -4px rgb(16 24 40 / .07);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
-.edtech-card-hover:hover:not(:disabled) { border-color: var(--color-brand); }
+.edtech-card-hover:hover:not(:disabled) {
+  border-color: var(--color-brand);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -10px rgb(91 91 245 / .28);
+}
 
 .font-mono-num {
   font-family: var(--font-mono);
@@ -384,12 +410,16 @@
 
 .workspace-tab {
   min-height: 2.875rem;
+  min-width: 0;
+  overflow: hidden;
+  padding-inline: 0.125rem;
   display: grid;
   place-content: center;
   justify-items: center;
-  gap: 0.25rem;
+  gap: 0.2rem;
   color: #94A3B8;
-  font-size: 0.65rem;
+  font-size: 12px;
+  line-height: 1.25;
   font-weight: 700;
   border-radius: 0.875rem;
   cursor: pointer;
@@ -442,8 +472,8 @@
   color: #A5B4FC;
   cursor: pointer;
   text-align: left;
-  font-size: 0.875rem;
-  font-weight: 700;
+  font-size: 0.9375rem;
+  font-weight: 600;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .workspace-nav-link:hover {
@@ -473,10 +503,14 @@
   border: 1px solid var(--color-hairline);
   border-radius: 1rem;
   background: var(--color-paper);
+  box-shadow: 0 1px 2px rgb(16 24 40 / .04), 0 4px 14px -4px rgb(16 24 40 / .07);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .cosmos-card-hover:hover {
   border-color: var(--color-brand);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -10px rgb(91 91 245 / .28);
 }
 
 .cosmos-cta-btn {
@@ -484,14 +518,15 @@
   align-items: center;
   justify-content: center;
   gap: .625rem;
-  background: #4539a1;
+  background: var(--color-cta);
   color: white;
-  border-radius: var(--radius-control);
+  border-radius: 9999px;
+  box-shadow: 0 10px 20px -8px rgb(91 91 245 / .55);
   font-weight: 700;
   cursor: pointer;
 }
 .cosmos-cta-btn:hover:not(:disabled) {
-  background: #362c82;
+  background: var(--color-cta-hover);
 }
 .cosmos-cta-btn:active:not(:disabled) {
   transform: translateY(0) scale(0.98);
@@ -513,12 +548,12 @@
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(circle at 92% 14%, rgba(14, 165, 233, 0.38) 0%, transparent 52%),
-    radial-gradient(circle at 12% 92%, rgba(16, 185, 129, 0.22) 0%, transparent 48%),
-    linear-gradient(130deg, #0F172A 0%, #1E1B4B 42%, #4F46E5 100%);
+    radial-gradient(circle at 90% 14%, rgb(255 255 255 / .18) 0%, transparent 48%),
+    radial-gradient(circle at 12% 88%, rgb(255 255 255 / .12) 0%, transparent 46%),
+    linear-gradient(135deg, #4F46E5 0%, #5B5BF5 50%, #7C3AED 100%);
   color: white;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  box-shadow: 0 20px 44px -10px rgba(79, 70, 229, 0.3);
+  border: 1px solid rgb(255 255 255 / .18);
+  box-shadow: 0 20px 44px -12px rgb(91 91 245 / .35);
 }
 
 .tutor-orbit {
@@ -543,13 +578,15 @@
 }
 
 .auth-showcase {
+  position: relative;
+  overflow: hidden;
   color: white;
   background:
-    radial-gradient(circle at 90% 12%, rgba(34, 211, 238, 0.34), transparent 55%),
-    radial-gradient(circle at 12% 88%, rgba(236, 72, 153, 0.28), transparent 52%),
-    linear-gradient(135deg, #131845 0%, #241963 48%, #4C1D95 100%);
-  border: 1px solid rgba(168, 85, 247, 0.36);
-  box-shadow: 0 24px 56px -14px rgba(4, 6, 22, 0.65);
+    radial-gradient(circle at 90% 14%, rgb(255 255 255 / .18) 0%, transparent 48%),
+    radial-gradient(circle at 12% 88%, rgb(255 255 255 / .12) 0%, transparent 46%),
+    linear-gradient(135deg, #4F46E5 0%, #5B5BF5 50%, #7C3AED 100%);
+  border: 1px solid rgb(255 255 255 / .18);
+  box-shadow: 0 24px 56px -14px rgb(91 91 245 / .38);
 }
 
 .form-input {
@@ -567,8 +604,8 @@
 }
 .form-input:focus {
   background: #151A48;
-  border-color: #A855F7;
-  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.22);
+  border-color: var(--color-brand);
+  box-shadow: 0 0 0 3px rgb(91 91 245 / .2);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -585,6 +622,10 @@
   .paper-card,
   .edtech-card,
   .edtech-card-hover,
+  .edtech-card-hover:hover:not(:disabled),
+  .cosmos-card,
+  .cosmos-card-hover,
+  .cosmos-card-hover:hover,
   .commonBtn {
     transition: none !important;
     transform: none !important;

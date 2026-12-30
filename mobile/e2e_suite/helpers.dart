@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:bilimyol_mobile/app/app.dart';
 import 'package:bilimyol_mobile/app/providers.dart';
@@ -77,7 +76,6 @@ const List<String> _askYolchiTooltips = [
 
 void ensureE2eTestBinding() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  GoogleFonts.config.allowRuntimeFetching = false;
   SupabaseConfig.isConfigured = false;
   SupabaseConfig.hasRemoteConfiguration = false;
 }

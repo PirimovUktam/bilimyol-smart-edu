@@ -88,7 +88,7 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
     final mathProgress =
         path?.courseId == mathMasteryCourse ? path?.masteryPercent : null;
 
-    final brandAccent = c.isDark ? c.brandStrong : c.brand;
+    final brandAccent = c.brandStrong;
     final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;
 
     final timeframeToggle = Semantics(

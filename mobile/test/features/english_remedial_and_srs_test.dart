@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:bilimyol_mobile/app/providers.dart';
@@ -87,7 +86,6 @@ class _RemedialVariantLearnerRepo extends InMemoryLearnerRepository {
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  GoogleFonts.config.allowRuntimeFetching = false;
 
   test('isFlashcardRecordDue respects nextReviewAt and intervalBucket', () {
     final now = DateTime.utc(2026, 11, 20, 12, 0);

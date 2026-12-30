@@ -145,7 +145,7 @@ export function AdaptiveCyclePanel({
                   </span>
                   <span
                     className={
-                      'rounded-full px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wide ' +
+                      'rounded-full px-2 py-0.5 text-[12px] font-extrabold uppercase tracking-wide ' +
                       (isActive
                         ? 'bg-brand/15 text-brand'
                         : isCompleted
@@ -165,12 +165,12 @@ export function AdaptiveCyclePanel({
                   <h3 className="font-display text-sm font-extrabold text-ink group-hover:text-brand">
                     {t(meta.titleKey)}
                   </h3>
-                  <p className="text-[11px] font-medium text-slatefine">
+                  <p className="text-[12px] font-medium text-slatefine">
                     {t(meta.descKey)}
                   </p>
                 </div>
 
-                <p className={`w-full min-w-0 truncate border-t border-hairline/70 pt-2 font-mono text-[11px] font-bold ${meta.badge}`}>
+                <p className={`w-full min-w-0 truncate border-t border-hairline/70 pt-2 font-mono text-[12px] font-bold ${meta.badge}`}>
                   {step.metricLabel}
                 </p>
               </button>
@@ -230,12 +230,12 @@ export function AdaptiveCyclePanel({
                       <span className={`grid size-6 shrink-0 place-items-center rounded-lg border ${meta.tone}`}>
                         <Icon aria-hidden="true" className="size-3.5" />
                       </span>
-                      <span className="truncate text-[11px] font-extrabold uppercase tracking-wide text-slatefine">
+                      <span className="truncate text-[12px] font-extrabold uppercase tracking-wide text-slatefine">
                         {t(meta.labelKey)}
                       </span>
                     </div>
                     <p className="min-w-0 break-words text-xs font-extrabold text-ink">{factor.value}</p>
-                    <p className="line-clamp-2 text-[11px] leading-snug text-slatefine">{factor.impact}</p>
+                    <p className="line-clamp-2 text-[12px] leading-snug text-slatefine">{factor.impact}</p>
                   </div>
                 );
               })}
@@ -258,11 +258,11 @@ export function AdaptiveCyclePanel({
                 >
                   <div className="flex min-w-0 items-start justify-between gap-2">
                     <span className="min-w-0 break-words text-xs font-extrabold text-ink">{task.title}</span>
-                    <span className="shrink-0 rounded-md bg-sand px-1.5 py-0.5 font-mono text-[10px] font-bold text-brand-dark">
+                    <span className="shrink-0 rounded-md bg-sand px-1.5 py-0.5 font-mono text-[12px] font-bold text-brand-dark">
                       {task.minutes} {t('dashboard.min')}
                     </span>
                   </div>
-                  <p className="mt-1 line-clamp-2 text-[11px] leading-snug text-slatefine">
+                  <p className="mt-1 line-clamp-2 text-[12px] leading-snug text-slatefine">
                     {task.reason}
                   </p>
                 </li>

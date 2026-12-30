@@ -124,13 +124,13 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
         label: s.statusInProgress,
         icon: Icons.play_circle_outline_rounded,
         variant: AppBadgeVariant.blue,
-        accent: c.isDark ? c.brandStrong : c.brand,
+        accent: c.brandStrong,
       ),
       NodeStatus.available => (
         label: s.statusAvailable,
         icon: Icons.play_arrow_rounded,
         variant: AppBadgeVariant.blue,
-        accent: c.isDark ? c.brandStrong : c.brand,
+        accent: c.brandStrong,
       ),
       NodeStatus.locked => (
         label: s.statusPrerequisiteNeeded,
@@ -577,7 +577,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                       style: AppTypography.mono(
                         fontSize: 22,
                         fontWeight: FontWeight.w800,
-                        color: c.isDark ? c.brandStrong : c.brand,
+                        color: c.brandStrong,
                       ),
                     ),
                   ],
@@ -742,7 +742,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                       style: AppTypography.mono(
                         fontSize: 22,
                         fontWeight: FontWeight.w800,
-                        color: c.isDark ? c.brandStrong : c.brand,
+                        color: c.brandStrong,
                       ),
                     ),
                   ],
@@ -855,7 +855,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
         ? c.successText
         : isLocked
             ? c.slatefine
-            : (c.isDark ? c.brandStrong : c.brand);
+            : c.brandStrong;
     final iconBg = isCompleted
         ? c.successSoft
         : isLocked
@@ -942,7 +942,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
               fontWeight: FontWeight.w600,
               color: isLocked
                   ? c.slatefine
-                  : (c.isDark ? c.brandStrong : c.brand),
+                  : c.brandStrong,
             ),
           ),
           if (mastery != null) ...[
@@ -1014,7 +1014,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                 style: AppTypography.mono(
                   fontSize: 11.5,
                   fontWeight: FontWeight.w700,
-                  color: c.isDark ? c.brandStrong : c.brand,
+                  color: c.brandStrong,
                 ),
               ),
             ],
@@ -1141,7 +1141,7 @@ class _KnowledgeMapScreenState extends ConsumerState<KnowledgeMapScreen> {
                   masteryIcon = Icons.check_circle_rounded;
                 } else {
                   barColor = c.brand;
-                  scoreTextColor = c.isDark ? c.brandStrong : c.brand;
+                  scoreTextColor = c.brandStrong;
                   masteryVariant = AppBadgeVariant.blue;
                   masteryIcon = Icons.auto_awesome_rounded;
                 }

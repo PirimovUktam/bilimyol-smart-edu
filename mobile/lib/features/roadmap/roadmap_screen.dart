@@ -1302,7 +1302,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                       borderColor: isLevelLocked
                           ? c.hairline
                           : isPlacedLevel
-                          ? (c.isDark ? c.brandStrong : c.brand)
+                          ? c.brandStrong
                           : c.brand.withValues(alpha: 0.35),
                       borderWidth: isPlacedLevel ? 1.6 : 1.0,
                       onTap: isLevelLocked
@@ -1714,7 +1714,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
             icon: Icon(
               Icons.play_arrow_rounded,
               size: 12,
-              color: c.isDark ? c.brandStrong : c.brand,
+              color: c.brandStrong,
             ),
           )
         : AppBadge(
@@ -1831,7 +1831,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                     style: AppTypography.ui(
                       fontSize: 11.5,
                       fontWeight: FontWeight.w600,
-                      color: c.isDark ? c.brandStrong : c.brand,
+                      color: c.brandStrong,
                     ),
                   ),
                 ],

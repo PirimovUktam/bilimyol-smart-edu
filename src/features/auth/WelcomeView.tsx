@@ -82,7 +82,7 @@ export function WelcomeView({ onRegister, onLogin, onGame }: { onRegister: () =>
             </span>
             <h2 className="mt-2 font-display text-xl font-extrabold sm:text-2xl">{t('adaptive.cycleTitle')}</h2>
           </div>
-          <div aria-hidden="true" className="hidden sm:block">
+          <div aria-hidden="true" className="hidden lg:block">
             <YolchiAIMascot size="md" mood="explaining" />
           </div>
         </div>

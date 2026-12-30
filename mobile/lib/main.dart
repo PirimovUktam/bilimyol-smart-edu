@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'app/app.dart';
 import 'app/providers.dart';
 import 'core/auth/demo_session.dart';
@@ -11,7 +10,6 @@ import 'core/storage/local_storage_service.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  GoogleFonts.config.allowRuntimeFetching = false;
 
   await SupabaseConfig.initialize();
   final storage = await LocalStorageService.load();

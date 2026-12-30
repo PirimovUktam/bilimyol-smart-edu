@@ -347,7 +347,7 @@ class _YolchiTypingIndicatorState extends State<YolchiTypingIndicator>
               child: Icon(
                 Icons.chat_bubble_outline_rounded,
                 size: 14,
-                color: c.isDark ? c.brandStrong : c.brand,
+                color: c.brandStrong,
               ),
             ),
             const SizedBox(width: 8),

@@ -50,7 +50,7 @@ export function LegalPageView({
   return (
     <div className="mx-auto w-full max-w-3xl px-4 py-6 sm:px-6 sm:py-10">
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-        <a href="/" onClick={(event) => { event.preventDefault(); onBack(); }} className="inline-flex items-center">
+        <a href="/" onClick={(event) => { event.preventDefault(); onBack(); }} className="inline-flex min-h-11 items-center">
           <BilimYolLogo variant="auto" showSubtitle={false} />
         </a>
         <Button

@@ -130,7 +130,10 @@ class AppButton extends StatelessWidget {
       ],
     );
 
-    final radius = BorderRadius.circular(14);
+    final isPill = variant == AppButtonVariant.primary ||
+        variant == AppButtonVariant.secondary ||
+        variant == AppButtonVariant.danger;
+    final radius = BorderRadius.circular(isPill ? 999 : 12);
     return Semantics(
       button: true,
       enabled: !isLoading && !disabled,

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../domain/entities/course.dart';
+import '../constants/app_colors.dart';
 import '../theme/app_semantic_colors.dart';
 
 IconData subjectIcon(SubjectType subject) => switch (subject) {
@@ -15,57 +16,26 @@ class SubjectVisual {
   final Color accent;
   final Color softBg;
   final Color border;
+  final Color bar;
   final IconData icon;
 
   const SubjectVisual({
     required this.accent,
     required this.softBg,
     required this.border,
+    required this.bar,
     required this.icon,
   });
 }
 
 SubjectVisual subjectVisual(SubjectType subject, AppSemanticColors c) {
-  return switch (subject) {
-    SubjectType.mathematics => SubjectVisual(
-      accent: c.brand,
-      softBg: c.brandSoft,
-      border: c.brand.withValues(alpha: 0.28),
-      icon: subjectIcon(subject),
-    ),
-    SubjectType.english => SubjectVisual(
-      accent: c.isDark ? const Color(0xFFFB7185) : const Color(0xFFE11D48),
-      softBg: c.isDark ? const Color(0x26FB7185) : const Color(0x1AE11D48),
-      border: (c.isDark ? const Color(0xFFFB7185) : const Color(0xFFE11D48))
-          .withValues(alpha: 0.28),
-      icon: subjectIcon(subject),
-    ),
-    SubjectType.it => SubjectVisual(
-      accent: c.path,
-      softBg: c.pathSoft,
-      border: c.path.withValues(alpha: 0.28),
-      icon: subjectIcon(subject),
-    ),
-    SubjectType.logic => SubjectVisual(
-      accent: c.isDark ? c.success : c.successText,
-      softBg: c.successSoft,
-      border: (c.isDark ? c.success : c.successText).withValues(alpha: 0.28),
-      icon: subjectIcon(subject),
-    ),
-    SubjectType.physics => SubjectVisual(
-      accent: c.isDark ? const Color(0xFFA78BFA) : const Color(0xFF7C3AED),
-      softBg: c.isDark ? const Color(0x26A78BFA) : const Color(0x1A7C3AED),
-      border: (c.isDark ? const Color(0xFFA78BFA) : const Color(0xFF7C3AED))
-          .withValues(alpha: 0.28),
-      icon: subjectIcon(subject),
-    ),
-    SubjectType.turkish => SubjectVisual(
-      accent: c.isDark ? const Color(0xFFFB7185) : const Color(0xFFE11D48),
-      softBg: c.isDark ? const Color(0x26FB7185) : const Color(0x1AE11D48),
-      border: (c.isDark ? const Color(0xFFFB7185) : const Color(0xFFE11D48))
-          .withValues(alpha: 0.28),
-      icon: subjectIcon(subject),
-    ),
-  };
+  final tone = AppColors.subject(subject.name, isDark: c.isDark);
+  return SubjectVisual(
+    accent: tone.accent,
+    softBg: tone.softBg,
+    border: tone.accent.withValues(alpha: 0.28),
+    bar: tone.bar,
+    icon: subjectIcon(subject),
+  );
 }
 

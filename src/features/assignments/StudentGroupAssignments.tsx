@@ -178,13 +178,13 @@ export function StudentGroupAssignmentsCard({
                     {item.groupName || copy.defaultGroup}
                   </span>
                   {isCompleted ? (
-                    <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-bold text-emerald-700 dark:text-emerald-300">
+                    <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[12px] font-bold text-emerald-700 dark:text-emerald-300">
                       <CheckCircle2 aria-hidden="true" className="size-3.5" />
                       {copy.completed}
                     </span>
                   ) : dueLabel ? (
                     <span
-                      className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 font-mono text-[11px] font-bold ${
+                      className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 font-mono text-[12px] font-bold ${
                         isOverdue
                           ? 'bg-rose-500/15 text-rose-700 dark:text-rose-300'
                           : 'bg-amber-500/15 text-amber-800 dark:text-amber-300'

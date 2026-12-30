@@ -71,7 +71,7 @@ export const BilimYolLogo: React.FC<BilimYolLogoProps> = ({
           </span>
           <span
             className={`whitespace-nowrap px-1.5 py-0.5 font-bold tracking-normal normal-case rounded-md shadow-2xs ${
-              compact ? 'text-[10px] leading-none' : 'text-[11px]'
+              compact ? 'text-[12px] leading-none' : 'text-[12px]'
             } ${
               isDark
                 ? 'bg-white/10 text-indigo-100 border border-white/20'
@@ -82,7 +82,7 @@ export const BilimYolLogo: React.FC<BilimYolLogoProps> = ({
           </span>
         </div>
         {showSubtitle && (
-          <span className={`text-[11px] font-semibold tracking-tight ${isDark ? 'text-white/60' : 'text-slatefine'}`}>{t('shell.logoDescription')}</span>
+          <span className={`text-[12px] font-semibold tracking-tight ${isDark ? 'text-white/60' : 'text-slatefine'}`}>{t('shell.logoDescription')}</span>
         )}
       </div>
     </div>

@@ -27,7 +27,7 @@ export const Badge: React.FC<BadgeProps> = ({
   };
 
   const sizeStyles = {
-    sm: 'px-2.5 py-0.5 text-[10px] gap-1 font-bold tracking-wide uppercase',
+    sm: 'px-2.5 py-0.5 text-[12px] gap-1 font-bold tracking-wide uppercase',
     md: 'px-3 py-1 text-xs gap-1.5 font-bold tracking-wide',
   };
 

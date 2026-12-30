@@ -20,7 +20,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 const _openLessonId = 'fixture_open_addition_lesson';
 
@@ -366,7 +365,6 @@ void main() {
   );
 
   setUpAll(() {
-    GoogleFonts.config.allowRuntimeFetching = false;
   });
 
   setUp(() {

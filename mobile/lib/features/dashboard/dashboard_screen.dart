@@ -451,7 +451,7 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                                   Icon(
                                     Icons.bolt_rounded,
                                     size: 18,
-                                    color: c.isDark ? c.brandStrong : c.brand,
+                                    color: c.brandStrong,
                                   ),
                                   const SizedBox(width: 4),
                                   Text(

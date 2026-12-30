@@ -252,7 +252,7 @@ function PersonalDetails({ profile, isDemoMode }: { profile: UserProfile; isDemo
               {connectedProviders.map((provider) => (
                 <span
                   key={provider}
-                  className="inline-flex items-center rounded-full border border-hairline bg-paper px-2 py-0.5 text-[11px] font-semibold text-slatefine"
+                  className="inline-flex items-center rounded-full border border-hairline bg-paper px-2 py-0.5 text-[12px] font-semibold text-slatefine"
                 >
                   {t(providerLabel(provider))}
                 </span>

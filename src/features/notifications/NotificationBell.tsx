@@ -109,7 +109,7 @@ export function NotificationBell({ placement = 'header', onOpenSupportTicket }: 
           <button
             type="button"
             onClick={() => { void sharedFeed.markRead(); }}
-            className="inline-flex min-h-8 cursor-pointer items-center gap-1 rounded-lg px-2 text-[11px] font-bold text-brand hover:bg-brand/10"
+            className="inline-flex min-h-8 cursor-pointer items-center gap-1 rounded-lg px-2 text-[12px] font-bold text-brand hover:bg-brand/10"
           >
             <CheckCheck aria-hidden="true" className="size-3.5" />
             {t('shell.notificationsMarkAllRead')}
@@ -152,7 +152,7 @@ export function NotificationBell({ placement = 'header', onOpenSupportTicket }: 
                   <Pill tone={NOTIFICATION_KIND_TONES[item.kind] ?? 'slate'}>
                     {t(NOTIFICATION_KIND_KEY[item.kind] ?? 'shell.notificationsKindSystem')}
                   </Pill>
-                  <span className="inline-flex items-center gap-1.5 text-[11px] text-faint">
+                  <span className="inline-flex items-center gap-1.5 text-[12px] text-faint">
                     {unread && <span aria-label={t('shell.notificationsUnreadDot')} className="size-2 rounded-full bg-brand" />}
                     {formatRelative(item.created_at)}
                   </span>
@@ -164,7 +164,7 @@ export function NotificationBell({ placement = 'header', onOpenSupportTicket }: 
                   {item.body}
                 </p>
                 {ticketId && onOpenSupportTicket && (
-                  <p className="mt-1.5 text-[11px] font-bold text-brand-dark dark:text-brand">
+                  <p className="mt-1.5 text-[12px] font-bold text-brand-dark dark:text-brand">
                     {t('shell.notificationsOpenTicket')}
                   </p>
                 )}
@@ -192,7 +192,7 @@ export function NotificationBell({ placement = 'header', onOpenSupportTicket }: 
         {badge && (
           <span
             aria-hidden="true"
-            className="absolute -right-1 -top-1 grid min-h-4.5 min-w-4.5 place-items-center rounded-full bg-rose-500 px-1 text-[10px] font-extrabold leading-none text-white ring-2 ring-paper"
+            className="absolute -right-1 -top-1 grid min-h-4.5 min-w-4.5 place-items-center rounded-full bg-rose-500 px-1 text-[12px] font-extrabold leading-none text-white ring-2 ring-paper"
           >
             {badge}
           </span>

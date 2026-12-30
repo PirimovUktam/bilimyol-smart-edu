@@ -5,7 +5,6 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'package:just_audio/just_audio.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -43,7 +42,6 @@ import 'package:bilimyol_mobile/features/roadmap/roadmap_screen.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
-  GoogleFonts.config.allowRuntimeFetching = false;
 
   group('M2.3 English CEFR Curriculum & Domain Contracts', () {
     test('canonical datasources preserve 1:1 counts, order, and 9 QuestionModes', () {
