@@ -2903,26 +2903,44 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
       expect(source.startsWith('/lesson-media/english/')).toBe(true);
       const rel = source.slice('/lesson-media/'.length);
       const webFile = path.resolve(process.cwd(), 'public/lesson-media', rel);
-      const flutterFile = path.resolve(process.cwd(), 'mobile/assets/lesson_media', rel);
       expect(existsSync(webFile), `Missing Web asset: ${webFile}`).toBe(true);
-      expect(existsSync(flutterFile), `Missing Flutter asset: ${flutterFile}`).toBe(true);
       expect(statSync(webFile).size).toBeGreaterThan(0);
-      expect(statSync(flutterFile).size).toBeGreaterThan(0);
 
       const webBytes = readFileSync(webFile);
-      const flutterBytes = readFileSync(flutterFile);
-      const webSha256 = createHash('sha256').update(webBytes).digest('hex');
-      const flutterSha256 = createHash('sha256').update(flutterBytes).digest('hex');
-      expect(flutterSha256, `SHA-256 mismatch for ${source}`).toBe(webSha256);
 
       if (source.endsWith('.wav')) {
         expect(webBytes.length).toBeGreaterThan(44);
         expect(webBytes.subarray(0, 4).toString('ascii')).toBe('RIFF');
         expect(webBytes.subarray(8, 12).toString('ascii')).toBe('WAVE');
+
+        // Flutter bundles compressed MP3 speech files for English audio to keep release APK under 50 MB.
+        const flutterMp3File = path.resolve(
+          process.cwd(),
+          'mobile/assets/lesson_media',
+          rel.replace(/\.wav$/, '.mp3'),
+        );
+        const redundantFlutterWav = path.resolve(process.cwd(), 'mobile/assets/lesson_media', rel);
+        expect(existsSync(flutterMp3File), `Missing Flutter MP3 asset: ${flutterMp3File}`).toBe(true);
+        expect(existsSync(redundantFlutterWav), `Redundant WAV in mobile/: ${redundantFlutterWav}`).toBe(false);
+        const mp3Bytes = readFileSync(flutterMp3File);
+        expect(mp3Bytes.length).toBeGreaterThan(512);
+        expect(mp3Bytes.length).toBeLessThan(webBytes.length);
+        const hasId3 = mp3Bytes[0] === 0x49 && mp3Bytes[1] === 0x44 && mp3Bytes[2] === 0x33;
+        const hasMpegSync = mp3Bytes[0] === 0xff && (mp3Bytes[1] & 0xe0) === 0xe0;
+        expect(hasId3 || hasMpegSync, `Invalid MP3 header: ${flutterMp3File}`).toBe(true);
         verifiedWavs += 1;
-      } else if (source.endsWith('.png')) {
-        expect(webBytes.subarray(0, 8).equals(pngMagic)).toBe(true);
-        verifiedPngs += 1;
+      } else {
+        const flutterFile = path.resolve(process.cwd(), 'mobile/assets/lesson_media', rel);
+        expect(existsSync(flutterFile), `Missing Flutter asset: ${flutterFile}`).toBe(true);
+        expect(statSync(flutterFile).size).toBeGreaterThan(0);
+        const flutterBytes = readFileSync(flutterFile);
+        const webSha256 = createHash('sha256').update(webBytes).digest('hex');
+        const flutterSha256 = createHash('sha256').update(flutterBytes).digest('hex');
+        expect(flutterSha256, `SHA-256 mismatch for ${source}`).toBe(webSha256);
+        if (source.endsWith('.png')) {
+          expect(webBytes.subarray(0, 8).equals(pngMagic)).toBe(true);
+          verifiedPngs += 1;
+        }
       }
     }
 
