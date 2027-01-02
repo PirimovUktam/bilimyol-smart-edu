@@ -257,9 +257,16 @@ SELECT pg_temp.assert_forbidden(
   $$SELECT public.admin_update_support_ticket_status('00000000-0000-0000-0000-000000000999'::uuid, 'closed', 'low')$$,
   'admin_update_support_ticket_status'
 );
-SELECT pg_temp.assert_forbidden(
-  $$SELECT public.admin_update_user_role('00000000-0000-0000-0000-000000000972'::uuid, 'admin')$$,
-  'admin_update_user_role'
+-- admin_update_user_role returns structured forbidden JSON instead of raising 42501;
+-- assert both the forbidden payload and that target role remains unchanged.
+SELECT pg_temp.assert_true(
+  (
+    SELECT (res->>'success')::boolean = false AND (res->>'code') = 'forbidden'
+    FROM (
+      SELECT public.admin_update_user_role('00000000-0000-0000-0000-000000000972'::uuid, 'admin') AS res
+    ) q
+  ),
+  'admin_update_user_role returns success=false code=forbidden for an ordinary student'
 );
 SELECT pg_temp.assert_forbidden(
   $$SELECT public.admin_user_detail('00000000-0000-0000-0000-000000000972'::uuid)$$,
@@ -271,4 +278,9 @@ SELECT pg_temp.assert_forbidden(
 );
 
 RESET ROLE;
+
+SELECT pg_temp.assert_true(
+  (SELECT role = 'student' FROM public.profiles WHERE id = '00000000-0000-0000-0000-000000000972'),
+  'target user role remains student after unauthorized admin_update_user_role attempt'
+);
 ROLLBACK;
