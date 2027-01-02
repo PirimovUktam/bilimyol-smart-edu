@@ -1,8 +1,8 @@
 import { translate as t } from '@/core/locales/useTranslation';
 import { useTranslation } from '@/core/locales/useTranslation';
-import { memo } from 'react';
+import { memo, useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
-import { Bot, ThumbsDown, ThumbsUp, User } from 'lucide-react';
+import { Bot, Check, Copy, ThumbsDown, ThumbsUp, User } from 'lucide-react';
 import { IconButton } from '@/presentation/components/IconButton';
 import { LearningText } from '@/presentation/components/LearningText';
 
@@ -27,6 +27,31 @@ export const YolchiMessageBubble = memo(({
 }: MessageProps) => {
   const { t } = useTranslation();
   const isYolchi = sender === 'yolchi' || sender === 'ai';
+  const [copied, setCopied] = useState(false);
+  const copyTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
+    };
+  }, []);
+
+  const handleCopy = async () => {
+    if (!text) return;
+    try {
+      if (typeof navigator !== 'undefined' && navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(text);
+      }
+      setCopied(true);
+      if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
+      copyTimerRef.current = window.setTimeout(() => {
+        setCopied(false);
+        copyTimerRef.current = null;
+      }, 1800);
+    } catch {
+      // Ignore clipboard permission errors in restricted contexts.
+    }
+  };
 
   return (
     <motion.article
@@ -82,24 +107,51 @@ export const YolchiMessageBubble = memo(({
         )}
 
         <div className="mt-1.5 flex items-center justify-between gap-2">
-          {isYolchi && onFeedback ? (
-            <div aria-label={t('tutor.rate')} className="flex gap-1">
-              <IconButton
-                label={t('tutor.helpful')}
-                aria-pressed={feedback === 'helpful'}
-                className={feedback === 'helpful' ? 'bg-sand text-brand' : ''}
-                onClick={() => onFeedback(id, 'helpful')}
-              >
-                <ThumbsUp aria-hidden="true" className="size-3.5" />
-              </IconButton>
-              <IconButton
-                label={t('tutor.notHelpful')}
-                aria-pressed={feedback === 'unhelpful'}
-                className={feedback === 'unhelpful' ? 'bg-sand text-brand' : ''}
-                onClick={() => onFeedback(id, 'unhelpful')}
-              >
-                <ThumbsDown aria-hidden="true" className="size-3.5" />
-              </IconButton>
+          {isYolchi ? (
+            <div className="flex flex-wrap items-center gap-1">
+              {onFeedback && (
+                <div aria-label={t('tutor.rate')} className="flex gap-1">
+                  <IconButton
+                    label={t('tutor.helpful')}
+                    aria-pressed={feedback === 'helpful'}
+                    className={feedback === 'helpful' ? 'bg-sand text-brand' : ''}
+                    onClick={() => onFeedback(id, 'helpful')}
+                  >
+                    <ThumbsUp aria-hidden="true" className="size-3.5" />
+                  </IconButton>
+                  <IconButton
+                    label={t('tutor.notHelpful')}
+                    aria-pressed={feedback === 'unhelpful'}
+                    className={feedback === 'unhelpful' ? 'bg-sand text-brand' : ''}
+                    onClick={() => onFeedback(id, 'unhelpful')}
+                  >
+                    <ThumbsDown aria-hidden="true" className="size-3.5" />
+                  </IconButton>
+                </div>
+              )}
+              {!isStreaming && (
+                <button
+                  type="button"
+                  data-testid="copy-reply-btn"
+                  aria-label={copied ? t('elevation.copiedReply') : t('elevation.copyReply')}
+                  title={copied ? t('elevation.copiedReply') : t('elevation.copyReply')}
+                  onClick={() => void handleCopy()}
+                  className={`inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center gap-1.5 rounded-control px-2.5 text-xs font-semibold transition-colors ${
+                    copied
+                      ? 'bg-mint/15 text-mint'
+                      : 'text-slatefine hover:bg-sand hover:text-brand-dark'
+                  }`}
+                >
+                  {copied ? (
+                    <>
+                      <Check aria-hidden="true" className="size-3.5 shrink-0" />
+                      <span>{t('elevation.copiedReply')}</span>
+                    </>
+                  ) : (
+                    <Copy aria-hidden="true" className="size-3.5 shrink-0" />
+                  )}
+                </button>
+              )}
             </div>
           ) : (
             <span />

@@ -1,14 +1,131 @@
+import { useState } from 'react';
 import { useTranslation } from '@/core/locales/useTranslation';
-import { ArrowRight, BarChart3, BookOpen, Check, Compass, Gamepad2, Layers, Sparkles, Target, Zap } from 'lucide-react';
+import type { MessageKey } from '@/core/locales/messages';
+import type { Course } from '@/domain/entities/Course';
+import {
+  ArrowRight,
+  Atom,
+  BarChart3,
+  BookOpen,
+  Brain,
+  Calculator,
+  Check,
+  CheckCircle2,
+  Compass,
+  Gamepad2,
+  Languages,
+  Layers,
+  Monitor,
+  Sparkles,
+  Target,
+  XCircle,
+  Zap,
+  type LucideIcon,
+} from 'lucide-react';
 import { useAuth } from '@/core/context/useAuth';
 import { BilimYolLogo } from '@/presentation/components/BilimYolLogo';
 import { Button } from '@/presentation/components/Button';
 import { CreatorCredit } from '@/presentation/components/CreatorCredit';
 import { YolchiAIMascot } from '@/presentation/components/YolchiAIMascot';
+import { getSubjectTone } from '@/presentation/subjectTone';
+
+type PreviewSubjectId = Exclude<Course['subject'], 'other'>;
+
+interface PreviewQuestionItem {
+  id: PreviewSubjectId;
+  icon: LucideIcon;
+  titleKey: MessageKey;
+  trackKey: MessageKey;
+  questionKey: MessageKey;
+  explanationKey: MessageKey;
+  options: readonly string[];
+  expectedChoice: number;
+}
+
+const PREVIEW_ITEMS: readonly PreviewQuestionItem[] = [
+  {
+    id: 'mathematics',
+    icon: Calculator,
+    titleKey: 'courses.titleMath',
+    trackKey: 'elevation.previewTrackMath',
+    questionKey: 'elevation.previewQMath',
+    explanationKey: 'elevation.previewEMath',
+    options: ['4', '6', '9', '12'],
+    expectedChoice: 1,
+  },
+  {
+    id: 'english',
+    icon: Languages,
+    titleKey: 'courses.titleEnglish',
+    trackKey: 'elevation.previewTrackEnglish',
+    questionKey: 'elevation.previewQEnglish',
+    explanationKey: 'elevation.previewEEnglish',
+    options: ['lives', 'has lived', 'lived', 'is living'],
+    expectedChoice: 1,
+  },
+  {
+    id: 'physics',
+    icon: Atom,
+    titleKey: 'courses.titlePhysics',
+    trackKey: 'elevation.previewTrackPhysics',
+    questionKey: 'elevation.previewQPhysics',
+    explanationKey: 'elevation.previewEPhysics',
+    options: ['12 m/s', '15 m/s', '18 m/s', '20 m/s'],
+    expectedChoice: 1,
+  },
+  {
+    id: 'turkish',
+    icon: Languages,
+    titleKey: 'courses.titleTurkish',
+    trackKey: 'elevation.previewTrackTurkish',
+    questionKey: 'elevation.previewQTurkish',
+    explanationKey: 'elevation.previewETurkish',
+    options: ['evda', 'evde', 'evta', 'evte'],
+    expectedChoice: 1,
+  },
+  {
+    id: 'it',
+    icon: Monitor,
+    titleKey: 'courses.titleComputerLiteracy',
+    trackKey: 'elevation.previewTrackComputer',
+    questionKey: 'elevation.previewQComputer',
+    explanationKey: 'elevation.previewEComputer',
+    options: ['Ctrl + C', 'Ctrl + X', 'Ctrl + V', 'Ctrl + Z'],
+    expectedChoice: 0,
+  },
+  {
+    id: 'logic',
+    icon: Brain,
+    titleKey: 'courses.titleLogic',
+    trackKey: 'elevation.previewTrackLogic',
+    questionKey: 'elevation.previewQLogic',
+    explanationKey: 'elevation.previewELogic',
+    options: ['30', '36', '48', '54'],
+    expectedChoice: 2,
+  },
+];
+
+const OPTION_LETTERS = ['A', 'B', 'C', 'D'] as const;
 
 export function WelcomeView({ onRegister, onLogin, onGame }: { onRegister: () => void; onLogin: () => void; onGame: () => void }) {
   const { t } = useTranslation();
   const { setDemoUser } = useAuth();
+  const [activeSubject, setActiveSubject] = useState<PreviewSubjectId>('mathematics');
+  const [selectedBySubject, setSelectedBySubject] = useState<Partial<Record<PreviewSubjectId, number>>>({});
+  const [attemptSeq, setAttemptSeq] = useState(0);
+
+  const activeItem = PREVIEW_ITEMS.find((item) => item.id === activeSubject) ?? PREVIEW_ITEMS[0];
+  const ActiveIcon = activeItem.icon;
+  const activeTone = getSubjectTone(activeItem.id);
+  const selectedIndex = selectedBySubject[activeItem.id];
+  const hasAnswered = selectedIndex !== undefined;
+  const isCorrect = selectedIndex === activeItem.expectedChoice;
+
+  const handleSelectOption = (optionIndex: number) => {
+    setSelectedBySubject((prev) => ({ ...prev, [activeItem.id]: optionIndex }));
+    setAttemptSeq((seq) => seq + 1);
+  };
+
   return (
     <div className="welcome-page mx-auto grid min-h-[88dvh] w-full max-w-304 content-center gap-8 px-5 py-8 sm:px-9 lg:grid-cols-2 lg:items-center lg:gap-14">
       <section className="fade-up min-w-0 space-y-6" aria-labelledby="welcome-title">
@@ -115,6 +232,169 @@ export function WelcomeView({ onRegister, onLogin, onGame }: { onRegister: () =>
           <Check aria-hidden="true" className="size-4 shrink-0 text-mint" />
           {t('adaptive.cycleSubtitle')} · {t('adaptive.xaiShort')}
         </p>
+      </section>
+
+      <section
+        data-testid="welcome-interactive-preview"
+        aria-labelledby="welcome-preview-heading"
+        className="scroll-reveal-card min-w-0 rounded-2xl border border-hairline bg-paper p-5 shadow-sm sm:p-7 lg:col-span-2"
+      >
+        <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+          <div className="min-w-0 space-y-1.5">
+            <p className="highlight">
+              <Sparkles aria-hidden="true" className="size-3.5 text-brand-dark" />
+              {t('elevation.previewEyebrow')}
+            </p>
+            <h2 id="welcome-preview-heading" className="heading font-display text-xl font-extrabold tracking-tight sm:text-2xl">
+              {t('elevation.previewTitle')}
+            </h2>
+            <p className="max-w-2xl text-sm leading-relaxed text-slatefine">
+              {t('elevation.previewSubtitle')}
+            </p>
+          </div>
+        </div>
+
+        <div
+          role="tablist"
+          aria-label={t('courses.subjects')}
+          className="no-scrollbar mt-5 flex gap-2 overflow-x-auto pb-1"
+        >
+          {PREVIEW_ITEMS.map((item) => {
+            const TabIcon = item.icon;
+            const isActive = item.id === activeItem.id;
+            const answeredCorrect = selectedBySubject[item.id] === item.expectedChoice;
+            return (
+              <button
+                key={item.id}
+                id={`welcome-preview-tab-${item.id}`}
+                type="button"
+                role="tab"
+                aria-selected={isActive}
+                aria-controls="welcome-preview-panel"
+                onClick={() => setActiveSubject(item.id)}
+                className={
+                  'inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-2 whitespace-nowrap rounded-full border px-3.5 text-xs font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand sm:text-sm ' +
+                  (isActive
+                    ? 'border-transparent bg-[var(--color-cta)] text-white shadow-xs'
+                    : 'border-hairline bg-sand text-ink hover:border-brand/45 hover:bg-brand-soft/60')
+                }
+              >
+                <TabIcon aria-hidden="true" className="size-4 shrink-0" />
+                <span>{t(item.titleKey)}</span>
+                {answeredCorrect && (
+                  <Check
+                    aria-hidden="true"
+                    className={'size-3.5 shrink-0 ' + (isActive ? 'text-white' : 'text-mint')}
+                  />
+                )}
+              </button>
+            );
+          })}
+        </div>
+
+        <div
+          id="welcome-preview-panel"
+          role="tabpanel"
+          aria-labelledby={`welcome-preview-tab-${activeItem.id}`}
+          className="mt-4 rounded-2xl border border-hairline bg-canvas/70 p-4 sm:p-5"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2.5">
+            <div className="flex min-w-0 items-center gap-2.5">
+              <span className={'grid size-9 shrink-0 place-items-center rounded-xl ' + activeTone.tile}>
+                <ActiveIcon aria-hidden="true" className="size-4.5" />
+              </span>
+              <span className="font-display text-sm font-extrabold text-ink sm:text-base">
+                {t(activeItem.titleKey)}
+              </span>
+            </div>
+            <span className="inline-flex max-w-full items-center rounded-full bg-brand-soft px-3 py-1 text-xs font-bold text-brand-dark">
+              {t(activeItem.trackKey)}
+            </span>
+          </div>
+
+          <p className="mt-4 font-display text-base font-bold leading-snug text-ink sm:text-lg">
+            {t(activeItem.questionKey)}
+          </p>
+
+          <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+            {activeItem.options.map((option, idx) => {
+              const isSelected = selectedIndex === idx;
+              const optionTone = isSelected
+                ? isCorrect
+                  ? 'answer-feedback-correct border-emerald-600/70 bg-emerald-500/12 text-emerald-900 dark:border-emerald-400/70 dark:bg-emerald-500/15 dark:text-emerald-100'
+                  : 'answer-feedback-incorrect border-rose-600/70 bg-rose-500/12 text-rose-900 dark:border-rose-400/70 dark:bg-rose-500/15 dark:text-rose-100'
+                : 'border-hairline bg-paper text-ink hover:border-brand/50 hover:bg-sand';
+
+              return (
+                <button
+                  key={option}
+                  type="button"
+                  aria-pressed={isSelected}
+                  onClick={() => handleSelectOption(idx)}
+                  className={
+                    'flex min-h-11 w-full cursor-pointer items-center gap-3 rounded-xl border px-3.5 py-2.5 text-left text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand ' +
+                    optionTone
+                  }
+                >
+                  <span
+                    aria-hidden="true"
+                    className={
+                      'grid size-7 shrink-0 place-items-center rounded-lg font-mono text-xs font-extrabold ' +
+                      (isSelected
+                        ? isCorrect
+                          ? 'bg-emerald-600 text-white'
+                          : 'bg-rose-600 text-white'
+                        : 'bg-sand text-slatefine')
+                    }
+                  >
+                    {OPTION_LETTERS[idx]}
+                  </span>
+                  <span className="min-w-0 flex-1 break-words">{option}</span>
+                  {isSelected && (
+                    isCorrect
+                      ? <CheckCircle2 aria-hidden="true" className="size-4.5 shrink-0 text-emerald-700 dark:text-emerald-300" />
+                      : <XCircle aria-hidden="true" className="size-4.5 shrink-0 text-rose-700 dark:text-rose-300" />
+                  )}
+                </button>
+              );
+            })}
+          </div>
+
+          {hasAnswered && (
+            <div
+              key={`${activeItem.id}-fb-${selectedIndex}-${attemptSeq}`}
+              role="status"
+              aria-live="polite"
+              className={
+                'mt-4 flex flex-col gap-3 rounded-xl border p-3.5 sm:flex-row sm:items-center sm:justify-between sm:p-4 ' +
+                (isCorrect
+                  ? 'answer-feedback-correct border-emerald-600/40 bg-emerald-500/10 text-emerald-900 dark:border-emerald-400/40 dark:bg-emerald-500/12 dark:text-emerald-100'
+                  : 'answer-feedback-incorrect border-rose-600/40 bg-rose-500/10 text-rose-900 dark:border-rose-400/40 dark:bg-rose-500/12 dark:text-rose-100')
+              }
+            >
+              <div className="min-w-0 flex-1 space-y-1">
+                <p className="flex items-center gap-2 text-sm font-extrabold">
+                  {isCorrect
+                    ? <CheckCircle2 aria-hidden="true" className="size-4 shrink-0 text-emerald-700 dark:text-emerald-300" />
+                    : <XCircle aria-hidden="true" className="size-4 shrink-0 text-rose-700 dark:text-rose-300" />}
+                  <span>{isCorrect ? t('elevation.previewCorrect') : t('elevation.previewIncorrect')}</span>
+                </p>
+                <p className="text-xs leading-relaxed text-ink sm:text-sm">
+                  <strong className="font-extrabold">{t('elevation.previewHintLabel')}:</strong>{' '}
+                  {t(activeItem.explanationKey)}
+                </p>
+              </div>
+              <Button
+                size="sm"
+                onClick={setDemoUser}
+                rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}
+                className="shrink-0"
+              >
+                {t('elevation.previewTryDemo')}
+              </Button>
+            </div>
+          )}
+        </div>
       </section>
     </div>
   );

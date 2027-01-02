@@ -69,6 +69,19 @@ export function FlashcardDeck({
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const audioGenRef = useRef(0);
   const ratedCurrentRevealRef = useRef(false);
+  const keyActionsRef = useRef<{
+    hasCard: boolean;
+    isRevealed: boolean;
+    toggleReveal: () => void;
+    needPractice: () => void;
+    remembered: () => void;
+  }>({
+    hasCard: false,
+    isRevealed: false,
+    toggleReveal: () => {},
+    needPractice: () => {},
+    remembered: () => {},
+  });
 
   const stopAudio = () => {
     audioGenRef.current += 1;
@@ -107,6 +120,38 @@ export function FlashcardDeck({
       stopAudio();
     };
   }, [activeCard?.id]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.metaKey || event.ctrlKey || event.altKey || event.isComposing) return;
+      const active = document.activeElement as HTMLElement | null;
+      if (
+        active &&
+        (active.tagName === 'INPUT' ||
+          active.tagName === 'TEXTAREA' ||
+          active.tagName === 'SELECT' ||
+          active.isContentEditable)
+      ) {
+        return;
+      }
+      const actions = keyActionsRef.current;
+      if (!actions.hasCard) return;
+      if (event.code === 'Space' || event.key === ' ') {
+        if (active && (active.tagName === 'BUTTON' || active.tagName === 'A')) return;
+        event.preventDefault();
+        actions.toggleReveal();
+      } else if (actions.isRevealed && event.key === '1') {
+        event.preventDefault();
+        actions.needPractice();
+      } else if (actions.isRevealed && event.key === '2') {
+        event.preventDefault();
+        actions.remembered();
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
 
   const handleSelectMode = (nextMode: FlashcardStudyMode) => {
     stopAudio();
@@ -231,6 +276,17 @@ export function FlashcardDeck({
     setStatusMessage('');
   };
 
+  keyActionsRef.current = {
+    hasCard: Boolean(activeCard),
+    isRevealed,
+    toggleReveal: () => {
+      if (isRevealed) setIsRevealed(false);
+      else handleReveal();
+    },
+    needPractice: handleNeedPractice,
+    remembered: handleRemembered,
+  };
+
   if (cards.length === 0) {
     return (
       <section className="space-y-4" aria-label={t('lesson.flashcard')}>
@@ -266,6 +322,8 @@ export function FlashcardDeck({
   const showImageBlock =
     Boolean(activeCard) &&
     (faceMode === 'image_to_word' || Boolean(activeCard?.imageSrc));
+  const currentPosition = activeCard ? Math.min(cards.length, rememberedIds.length + 1) : cards.length;
+  const deckProgressPct = cards.length > 0 ? Math.round((currentPosition / cards.length) * 100) : 0;
 
   return (
     <section className="space-y-4" aria-label={t('lesson.flashcard')}>
@@ -273,14 +331,35 @@ export function FlashcardDeck({
         {statusMessage}
       </div>
 
-      <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-slatefine">
-        <span className="highlight">
-          <Layers className="size-3.5" aria-hidden="true" />
-          {t('lesson.flashcard')}
-        </span>
-        <span className="font-mono text-xs text-slatefine">
-          {rememberedIds.length} / {cards.length}
-        </span>
+      <div className="space-y-2">
+        <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-slatefine">
+          <span className="highlight">
+            <Layers className="size-3.5" aria-hidden="true" />
+            {t('lesson.flashcard')}
+          </span>
+          <div className="flex items-center gap-2">
+            <span className="hidden sm:inline-flex items-center rounded-full border border-hairline bg-sand/70 px-2.5 py-0.5 font-mono text-xs font-medium text-slatefine">
+              {t('elevation.flashcardFlipHint')}
+            </span>
+            <span className="font-mono text-xs text-slatefine">
+              {rememberedIds.length} / {cards.length}
+            </span>
+          </div>
+        </div>
+        <div
+          role="progressbar"
+          aria-label={t('lesson.flashcard')}
+          aria-valuemin={0}
+          aria-valuemax={cards.length}
+          aria-valuenow={currentPosition}
+          data-testid="flashcard-deck-progress"
+          className="h-1.5 w-full overflow-hidden rounded-full bg-sand ring-1 ring-hairline"
+        >
+          <div
+            className="h-full rounded-full bg-cta transition-[width] duration-300 ease-out motion-reduce:transition-none"
+            style={{ width: `${deckProgressPct}%` }}
+          />
+        </div>
       </div>
 
       <div
@@ -416,46 +495,71 @@ export function FlashcardDeck({
             )
           )}
 
-          {/* Front prompt box: strict polarity so target word/meaning never leaks before reveal */}
-          <div className="space-y-2 rounded-2xl border border-hairline bg-canvas/70 p-5 text-center">
-            {faceMode === 'en_to_uz' && (
-              <h3 className="heading text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
-                {activeCard.front}
-              </h3>
-            )}
-
-            {faceMode === 'uz_to_en' && (
-              <h3 className="heading text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
-                {localizedMeaning}
-              </h3>
-            )}
-
-            {faceMode === 'audio_to_word' && !isRevealed && (
-              <p className="text-sm font-semibold text-graphite">
-                {t('lesson.audioPromptHint')}
-              </p>
-            )}
-
-            {faceMode === 'image_to_word' && !isRevealed && (
-              <p className="text-sm font-semibold text-graphite">
-                {t('lesson.imagePromptHint')}
-              </p>
-            )}
-
-            {(faceMode === 'audio_to_word' || faceMode === 'image_to_word') && isRevealed && (
-              <h3 className="heading text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
-                {activeCard.front}
-              </h3>
-            )}
-
-            {isRevealed && activeCard.ipa && (
-              <p className="flex flex-wrap items-center justify-center gap-1.5 font-mono text-sm font-semibold text-brand-dark">
-                <span>{activeCard.ipa}</span>
-                {activeCard.ipaAmE && activeCard.ipaAmE !== activeCard.ipa && (
-                  <span className="text-xs text-slatefine">· AmE {activeCard.ipaAmE}</span>
+          {/* 3D flip scene: back face only mounts when revealed so target word/meaning never leaks before reveal */}
+          <div className="flashcard-3d-scene">
+            <div
+              data-flipped={isRevealed ? 'true' : 'false'}
+              className="flashcard-3d-inner grid"
+            >
+              <div
+                aria-hidden={isRevealed}
+                className={`flashcard-3d-face col-start-1 row-start-1 flex min-h-36 flex-col items-center justify-center space-y-2 rounded-2xl border border-hairline bg-canvas/70 p-5 text-center ${
+                  isRevealed ? 'pointer-events-none motion-reduce:hidden' : ''
+                }`}
+              >
+                {faceMode === 'en_to_uz' && (
+                  <h3 className="heading text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
+                    {activeCard.front}
+                  </h3>
                 )}
-              </p>
-            )}
+
+                {faceMode === 'uz_to_en' && (
+                  <h3 className="heading text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
+                    {localizedMeaning}
+                  </h3>
+                )}
+
+                {faceMode === 'audio_to_word' && (
+                  <p className="text-sm font-semibold text-graphite">
+                    {t('lesson.audioPromptHint')}
+                  </p>
+                )}
+
+                {faceMode === 'image_to_word' && (
+                  <p className="text-sm font-semibold text-graphite">
+                    {t('lesson.imagePromptHint')}
+                  </p>
+                )}
+              </div>
+
+              {isRevealed && (
+                <div className="flashcard-3d-face flashcard-3d-face-back col-start-1 row-start-1 space-y-3 rounded-2xl border border-brand/30 bg-canvas p-5 text-center">
+                  <h3 className="heading text-2xl font-extrabold tracking-tight text-brand-dark sm:text-3xl">
+                    {activeCard.front}
+                  </h3>
+                  {activeCard.ipa && (
+                    <p className="flex flex-wrap items-center justify-center gap-1.5 font-mono text-sm font-semibold text-brand-dark">
+                      <span>{activeCard.ipa}</span>
+                      {activeCard.ipaAmE && activeCard.ipaAmE !== activeCard.ipa && (
+                        <span className="text-xs text-slatefine">· AmE {activeCard.ipaAmE}</span>
+                      )}
+                    </p>
+                  )}
+                  <p className="text-base font-bold text-ink sm:text-lg">
+                    {localizedMeaning}
+                  </p>
+                  <div className="space-y-1 border-t border-hairline pt-3 text-left text-sm">
+                    <span className="font-mono text-[12px] font-bold uppercase tracking-wider text-brand-dark">
+                      {t('lesson.example')}
+                    </span>
+                    <p className="font-semibold text-ink">{activeCard.example}</p>
+                    <p className="text-graphite">
+                      {language === 'ru' ? activeCard.exampleRu : activeCard.exampleUz}
+                    </p>
+                  </div>
+                </div>
+              )}
+            </div>
           </div>
 
           {!isRevealed ? (
@@ -471,47 +575,25 @@ export function FlashcardDeck({
               </Button>
             </div>
           ) : (
-            <div className="space-y-4">
-              <div className="space-y-3 rounded-2xl border border-hairline bg-canvas p-4">
-                {faceMode === 'uz_to_en' && (
-                  <p className="text-base font-extrabold text-brand-dark sm:text-lg">
-                    {activeCard.front}
-                  </p>
-                )}
-                <p className="text-base font-bold text-ink sm:text-lg">
-                  {localizedMeaning}
-                </p>
-                <div className="space-y-1 border-t border-hairline pt-3 text-sm">
-                  <span className="font-mono text-[12px] font-bold uppercase tracking-wider text-brand-dark">
-                    {t('lesson.example')}
-                  </span>
-                  <p className="font-semibold text-ink">{activeCard.example}</p>
-                  <p className="text-graphite">
-                    {language === 'ru' ? activeCard.exampleRu : activeCard.exampleUz}
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex flex-col gap-2 sm:flex-row">
-                <Button
-                  variant="outline"
-                  size="md"
-                  onClick={handleNeedPractice}
-                  leftIcon={<RotateCcw className="size-4" aria-hidden="true" />}
-                  className="min-h-11 flex-1"
-                >
-                  {t('lesson.needPractice')}
-                </Button>
-                <Button
-                  variant="success"
-                  size="md"
-                  onClick={handleRemembered}
-                  leftIcon={<CheckCircle2 className="size-4" aria-hidden="true" />}
-                  className="min-h-11 flex-1"
-                >
-                  {t('lesson.remembered')}
-                </Button>
-              </div>
+            <div className="flex flex-col gap-2 sm:flex-row">
+              <Button
+                variant="outline"
+                size="md"
+                onClick={handleNeedPractice}
+                leftIcon={<RotateCcw className="size-4" aria-hidden="true" />}
+                className="min-h-11 flex-1"
+              >
+                {t('lesson.needPractice')}
+              </Button>
+              <Button
+                variant="success"
+                size="md"
+                onClick={handleRemembered}
+                leftIcon={<CheckCircle2 className="size-4" aria-hidden="true" />}
+                className="min-h-11 flex-1"
+              >
+                {t('lesson.remembered')}
+              </Button>
             </div>
           )}
         </div>
