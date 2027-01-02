@@ -45,6 +45,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
     ),
   ];
   bool _isSending = false;
+  bool _socraticMode = false;
   bool? _serviceOnline;
   int _requestGeneration = 0;
   int _msgSequence = 1;
@@ -221,9 +222,12 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
     }
 
     try {
+      final outgoingMessage = _socraticMode
+          ? '${s.socraticPromptPrefix}\n$query'
+          : query;
       final response = await service.askTutor(
         AskTutorRequest(
-          message: query,
+          message: outgoingMessage,
           courseId: effectiveCourseId,
           skillId: effectiveSkillId,
           lessonId: effectiveLesson?.id,
@@ -301,30 +305,16 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
     final c = AppSemanticColors.of(context);
     final s = _resolveStrings(context);
     final lang = s.languageCode;
+    final disableAnimations =
+        MediaQuery.maybeDisableAnimationsOf(context) ?? false;
     final course = ref.watch(courseStateNotifierProvider).activeCourse;
-    final isTurkishCourse =
-        (widget.lesson?.courseId ?? course?.id) == 'course_turkish_01';
+    final effectiveCourseId = widget.lesson?.courseId ?? course?.id;
+    final isTurkishCourse = effectiveCourseId == 'course_turkish_01';
+    final subjectStarterChips = (!isTurkishCourse && _messages.length <= 1)
+        ? s.aiTutorSubjectStarterChips(effectiveCourseId)
+        : const <String>[];
     final quickChips = isTurkishCourse
-        ? (s.isRu
-              ? const [
-                  '☕ В кафе: ролевая игра по-турецки',
-                  '🛍️ В магазине: диалог о цене',
-                  '✈️ Аэропорт и отель: регистрация',
-                  '🎓 TYS Konuşma (B2–C1): 5-шаговый разбор',
-                ]
-              : s.isEn
-              ? const [
-                  '☕ At a café: Turkish roleplay',
-                  '🛍️ At a shop: asking the price',
-                  '✈️ Airport & hotel check-in dialogue',
-                  '🎓 TYS Konuşma (B2–C1): 5-step review',
-                ]
-              : const [
-                  '☕ Kafeda: «Bir Türk kahvesi lütfen» rol öyini',
-                  '🛍️ Dökonda: narx söraş dialogi',
-                  '✈️ Aeroport va mehmonxona suhbati',
-                  '🎓 TYS Konuşma (B2–C1): 5 bosqiçli tahlil',
-                ])
+        ? s.aiTutorSubjectStarterChips('course_turkish_01')
         : s.aiTutorQuickPrompts;
     final keyboardOpen = MediaQuery.viewInsetsOf(context).bottom > 100;
     final showChips = !keyboardOpen;
@@ -650,22 +640,61 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                       );
                     }
 
+                    Widget buildHorizontalChipRow(
+                      List<String> chips, {
+                      Key? key,
+                    }) {
+                      return SingleChildScrollView(
+                        key: key,
+                        scrollDirection: Axis.horizontal,
+                        padding: const EdgeInsets.symmetric(horizontal: 16),
+                        child: Row(
+                          children: [
+                            for (var i = 0; i < chips.length; i++) ...[
+                              if (i > 0) const SizedBox(width: 8),
+                              buildQuickChip(chips[i]),
+                            ],
+                          ],
+                        ),
+                      );
+                    }
+
                     final Widget? chipsStrip = !showChips
                         ? null
                         : useHorizontalChips
                         ? Padding(
                             padding: const EdgeInsets.fromLTRB(0, 4, 0, 8),
-                            child: SingleChildScrollView(
-                              scrollDirection: Axis.horizontal,
-                              padding: const EdgeInsets.symmetric(horizontal: 16),
-                              child: Row(
-                                children: [
-                                  for (var i = 0; i < quickChips.length; i++) ...[
-                                    if (i > 0) const SizedBox(width: 8),
-                                    buildQuickChip(quickChips[i]),
-                                  ],
-                                ],
-                              ),
+                            child: buildHorizontalChipRow([
+                              ...quickChips,
+                              ...subjectStarterChips,
+                            ]),
+                          )
+                        : subjectStarterChips.isNotEmpty
+                        ? Padding(
+                            padding: const EdgeInsets.fromLTRB(0, 4, 0, 8),
+                            child: Column(
+                              mainAxisSize: MainAxisSize.min,
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              children: [
+                                buildHorizontalChipRow(
+                                  subjectStarterChips,
+                                  key: const Key('ai_subject_starter_chips'),
+                                ),
+                                const SizedBox(height: 6),
+                                Padding(
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 16,
+                                  ),
+                                  child: Wrap(
+                                    key: const Key('ai_quick_prompt_chips'),
+                                    spacing: 8,
+                                    runSpacing: 8,
+                                    children: quickChips
+                                        .map(buildQuickChip)
+                                        .toList(),
+                                  ),
+                                ),
+                              ],
                             ),
                           )
                         : Padding(
@@ -679,6 +708,125 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
                               ),
                             ),
                           );
+
+                    final socraticSelectedBg =
+                        c.isDark ? c.brand : c.ctaPrimary;
+                    final socraticSelectedFg =
+                        c.isDark ? c.canvas : Colors.white;
+                    final socraticToggle = Semantics(
+                      button: true,
+                      toggled: _socraticMode,
+                      label: s.socraticToggle,
+                      child: FilterChip(
+                        key: const Key('ai_socratic_toggle'),
+                        selected: _socraticMode,
+                        showCheckmark: false,
+                        avatar: Icon(
+                          _socraticMode
+                              ? Icons.psychology_rounded
+                              : Icons.psychology_outlined,
+                          size: 16,
+                          color: _socraticMode
+                              ? socraticSelectedFg
+                              : c.brandStrong,
+                        ),
+                        label: Text(
+                          s.socraticToggle,
+                          style: AppTypography.ui(
+                            fontSize: 12,
+                            fontWeight: FontWeight.w700,
+                            color: _socraticMode
+                                ? socraticSelectedFg
+                                : c.brandStrong,
+                          ),
+                        ),
+                        selectedColor: socraticSelectedBg,
+                        backgroundColor: c.paper,
+                        side: BorderSide(
+                          color: _socraticMode
+                              ? socraticSelectedBg
+                              : c.brandStrong,
+                        ),
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(18),
+                        ),
+                        materialTapTargetSize: MaterialTapTargetSize.padded,
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 6,
+                          vertical: 6,
+                        ),
+                        onSelected: _isSending
+                            ? null
+                            : (selected) =>
+                                setState(() => _socraticMode = selected),
+                      ),
+                    );
+
+                    final topBar = (!keyboardOpen && !isUltraTight)
+                        ? Padding(
+                            padding: const EdgeInsets.fromLTRB(16, 4, 16, 2),
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              children: [
+                                Wrap(
+                                  spacing: 8,
+                                  runSpacing: 6,
+                                  alignment: WrapAlignment.spaceBetween,
+                                  crossAxisAlignment: WrapCrossAlignment.center,
+                                  children: [
+                                    if (showStatusBadge)
+                                      AppBadge(
+                                        text: statusLabel,
+                                        variant: statusVariant,
+                                      ),
+                                    socraticToggle,
+                                  ],
+                                ),
+                                AnimatedSwitcher(
+                                  duration: disableAnimations
+                                      ? Duration.zero
+                                      : const Duration(milliseconds: 180),
+                                  child: _socraticMode
+                                      ? Container(
+                                          key: const Key(
+                                            'ai_socratic_active_hint',
+                                          ),
+                                          width: double.infinity,
+                                          margin: const EdgeInsets.only(top: 6),
+                                          padding: const EdgeInsets.symmetric(
+                                            horizontal: 10,
+                                            vertical: 7,
+                                          ),
+                                          decoration: BoxDecoration(
+                                            color: Color.alphaBlend(
+                                              c.brandSoft,
+                                              c.paper,
+                                            ),
+                                            borderRadius: BorderRadius.circular(
+                                              10,
+                                            ),
+                                            border: Border.all(
+                                              color: c.brand.withValues(
+                                                alpha: 0.35,
+                                              ),
+                                            ),
+                                          ),
+                                          child: Text(
+                                            s.socraticActiveHint,
+                                            style: AppTypography.ui(
+                                              fontSize: 12,
+                                              fontWeight: FontWeight.w600,
+                                              color: c.ink,
+                                              height: 1.35,
+                                            ),
+                                          ),
+                                        )
+                                      : const SizedBox.shrink(),
+                                ),
+                              ],
+                            ),
+                          )
+                        : null;
 
                     if (isUltraTight) {
                       return SingleChildScrollView(
@@ -704,17 +852,7 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
 
                     return Column(
                       children: [
-                        if (showStatusBadge)
-                          Padding(
-                            padding: const EdgeInsets.fromLTRB(16, 8, 16, 4),
-                            child: Align(
-                              alignment: AlignmentDirectional.centerStart,
-                              child: AppBadge(
-                                text: statusLabel,
-                                variant: statusVariant,
-                              ),
-                            ),
-                          ),
+                        ?topBar,
                         Expanded(child: buildMessageList(shrinkWrap: false)),
                         if (_isSending) const YolchiTypingIndicator(),
                         ?retryButton,

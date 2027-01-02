@@ -31,9 +31,35 @@ class DashboardScreen extends ConsumerStatefulWidget {
 class _DashboardScreenState extends ConsumerState<DashboardScreen> {
   int _courseTabIndex = 0; // 0: Aktiv, 1: Tavsiya, 2: Barçasi
   String _searchQuery = '';
+  int _todayActiveMinutes = 0;
+  String? _loadedActivitySignature;
+  int _activityLoadGeneration = 0;
 
   static AppStrings _resolveStrings(BuildContext context) =>
       AppStrings.resolve(context);
+
+  void _syncTodayMinutes(String signature) {
+    if (_loadedActivitySignature == signature) return;
+    _loadedActivitySignature = signature;
+    final generation = ++_activityLoadGeneration;
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      if (!mounted || generation != _activityLoadGeneration) return;
+      try {
+        final days = await ref
+            .read(learnerRepositoryProvider)
+            .getDailyActivity(1);
+        if (!mounted || generation != _activityLoadGeneration) return;
+        final todayMinutes = days.isNotEmpty
+            ? days.last.activeMinutes.clamp(0, 1440)
+            : 0;
+        if (todayMinutes != _todayActiveMinutes) {
+          setState(() => _todayActiveMinutes = todayMinutes);
+        }
+      } catch (_) {
+        // Non-blocking: Today's Goal ring falls back cleanly to 0 / target.
+      }
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -150,6 +176,21 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                 : 0;
 
             final overallScore = progressPct;
+            final targetMinutes = profile.dailyMinutes > 0
+                ? profile.dailyMinutes
+                : 15;
+            _syncTodayMinutes(
+              '${profile.id}:${profile.xp}:${profile.completedLessonIds.length}:${profile.lastActiveDate}:$targetMinutes',
+            );
+            final todayDoneMinutes = _todayActiveMinutes;
+            final minutesRatio = (todayDoneMinutes / targetMinutes).clamp(
+              0.0,
+              1.0,
+            );
+            final dailyGoalMet = todayDoneMinutes >= targetMinutes;
+            final ringProgressColor = dailyGoalMet
+                ? (c.isDark ? c.success : c.successText)
+                : c.brand;
 
             final allCourses = state.courses;
             final query = _searchQuery.trim().toLowerCase();
@@ -543,16 +584,52 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                             Row(
                               crossAxisAlignment: CrossAxisAlignment.center,
                               children: [
-                                Container(
-                                  padding: const EdgeInsets.all(9),
-                                  decoration: BoxDecoration(
-                                    color: c.brandSoft,
-                                    borderRadius: BorderRadius.circular(12),
+                                Semantics(
+                                  label: s.todayMinutesProgress(
+                                    todayDoneMinutes,
+                                    targetMinutes,
                                   ),
-                                  child: Icon(
-                                    Icons.track_changes_rounded,
-                                    size: 20,
-                                    color: c.brand,
+                                  child: SizedBox(
+                                    key: const Key(
+                                      'dashboard_daily_minutes_ring',
+                                    ),
+                                    width: 52,
+                                    height: 52,
+                                    child: Stack(
+                                      alignment: Alignment.center,
+                                      children: [
+                                        SizedBox(
+                                          width: 52,
+                                          height: 52,
+                                          child: CircularProgressIndicator(
+                                            value: minutesRatio,
+                                            strokeWidth: 5,
+                                            strokeCap: StrokeCap.round,
+                                            backgroundColor: c.subtle,
+                                            valueColor:
+                                                AlwaysStoppedAnimation<Color>(
+                                                  ringProgressColor,
+                                                ),
+                                          ),
+                                        ),
+                                        Padding(
+                                          padding: const EdgeInsets.all(7),
+                                          child: FittedBox(
+                                            fit: BoxFit.scaleDown,
+                                            child: Text(
+                                              '${(minutesRatio * 100).round()}%',
+                                              style: AppTypography.mono(
+                                                fontSize: 11.5,
+                                                fontWeight: FontWeight.w800,
+                                                color: dailyGoalMet
+                                                    ? c.successText
+                                                    : c.brandStrong,
+                                              ),
+                                            ),
+                                          ),
+                                        ),
+                                      ],
+                                    ),
                                   ),
                                 ),
                                 const SizedBox(width: 12),
@@ -561,13 +638,111 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                                     crossAxisAlignment:
                                         CrossAxisAlignment.start,
                                     children: [
-                                      Text(
-                                        s.todayGoal,
-                                        style: AppTypography.ui(
-                                          fontSize: 15,
-                                          fontWeight: FontWeight.w800,
-                                          color: c.ink,
-                                        ),
+                                      Wrap(
+                                        spacing: 8,
+                                        runSpacing: 4,
+                                        crossAxisAlignment:
+                                            WrapCrossAlignment.center,
+                                        children: [
+                                          Text(
+                                            s.todayGoal,
+                                            style: AppTypography.ui(
+                                              fontSize: 15,
+                                              fontWeight: FontWeight.w800,
+                                              color: c.ink,
+                                            ),
+                                          ),
+                                          if (textScale >= 1.45)
+                                            Container(
+                                              padding:
+                                                  const EdgeInsets.symmetric(
+                                                    horizontal: 10,
+                                                    vertical: 4,
+                                                  ),
+                                              decoration: BoxDecoration(
+                                                color: c.brandSoft,
+                                                borderRadius:
+                                                    BorderRadius.circular(999),
+                                              ),
+                                              child: Text(
+                                                '$progressPct%',
+                                                style: AppTypography.mono(
+                                                  fontSize: 12,
+                                                  fontWeight: FontWeight.w800,
+                                                  color: c.brandStrong,
+                                                ),
+                                              ),
+                                            ),
+                                        ],
+                                      ),
+                                      const SizedBox(height: 3),
+                                      Wrap(
+                                        spacing: 8,
+                                        runSpacing: 4,
+                                        crossAxisAlignment:
+                                            WrapCrossAlignment.center,
+                                        children: [
+                                          Text(
+                                            s.todayMinutesProgress(
+                                              todayDoneMinutes,
+                                              targetMinutes,
+                                            ),
+                                            key: const Key(
+                                              'dashboard_today_minutes_progress',
+                                            ),
+                                            style: AppTypography.ui(
+                                              fontSize: 12.5,
+                                              fontWeight: FontWeight.w700,
+                                              color: dailyGoalMet
+                                                  ? c.successText
+                                                  : c.brandStrong,
+                                            ),
+                                          ),
+                                          if (dailyGoalMet)
+                                            Container(
+                                              key: const Key(
+                                                'dashboard_today_goal_met',
+                                              ),
+                                              padding:
+                                                  const EdgeInsets.symmetric(
+                                                    horizontal: 8,
+                                                    vertical: 2,
+                                                  ),
+                                              decoration: BoxDecoration(
+                                                color: Color.alphaBlend(
+                                                  c.successSoft,
+                                                  c.paper,
+                                                ),
+                                                borderRadius:
+                                                    BorderRadius.circular(999),
+                                                border: Border.all(
+                                                  color: c.success.withValues(
+                                                    alpha: 0.4,
+                                                  ),
+                                                ),
+                                              ),
+                                              child: Row(
+                                                mainAxisSize: MainAxisSize.min,
+                                                children: [
+                                                  Icon(
+                                                    Icons.check_circle_rounded,
+                                                    size: 13,
+                                                    color: c.successText,
+                                                  ),
+                                                  const SizedBox(width: 4),
+                                                  Text(
+                                                    s.todayGoalMet,
+                                                    style: AppTypography.ui(
+                                                      fontSize: 11,
+                                                      fontWeight:
+                                                          FontWeight.w700,
+                                                      color: c.successText,
+                                                    ),
+                                                  ),
+                                                ],
+                                              ),
+                                            ),
+                                        ],
                                       ),
                                       const SizedBox(height: 2),
                                       Text(
@@ -581,24 +756,27 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                                     ],
                                   ),
                                 ),
-                                Container(
-                                  padding: const EdgeInsets.symmetric(
-                                    horizontal: 10,
-                                    vertical: 5,
-                                  ),
-                                  decoration: BoxDecoration(
-                                    color: c.brandSoft,
-                                    borderRadius: BorderRadius.circular(999),
-                                  ),
-                                  child: Text(
-                                    '$progressPct%',
-                                    style: AppTypography.mono(
-                                      fontSize: 12.5,
-                                      fontWeight: FontWeight.w800,
-                                      color: c.brand,
+                                if (textScale < 1.45) ...[
+                                  const SizedBox(width: 8),
+                                  Container(
+                                    padding: const EdgeInsets.symmetric(
+                                      horizontal: 10,
+                                      vertical: 5,
+                                    ),
+                                    decoration: BoxDecoration(
+                                      color: c.brandSoft,
+                                      borderRadius: BorderRadius.circular(999),
+                                    ),
+                                    child: Text(
+                                      '$progressPct%',
+                                      style: AppTypography.mono(
+                                        fontSize: 12.5,
+                                        fontWeight: FontWeight.w800,
+                                        color: c.brandStrong,
+                                      ),
                                     ),
                                   ),
-                                ),
+                                ],
                               ],
                             ),
                             const SizedBox(height: 12),
