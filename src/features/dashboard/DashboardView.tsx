@@ -1354,16 +1354,16 @@ export function DashboardView({
         {/* BOTTOM 1: DAVOM ETING */}
         <section
           aria-labelledby="continue-card-heading"
-          className="fade-up stagger-4 flex flex-col justify-between space-y-3 lg:col-span-5"
+          className="fade-up stagger-4 flex min-w-0 flex-col justify-between space-y-3 lg:col-span-5"
         >
           <h2
             id="continue-card-heading"
             className="font-display text-lg font-extrabold tracking-tight text-ink"
           >{t('dashboard.continue')}</h2>
 
-          <div className="cosmos-card flex flex-1 items-center gap-4 p-4">
+          <div className="cosmos-card flex min-w-0 flex-1 items-center gap-3 p-4 sm:gap-4">
             {/* Lesson Media Thumbnail */}
-            <div className="relative grid h-24 w-28 shrink-0 place-items-center overflow-hidden rounded-2xl border border-purple-300/25 bg-gradient-to-br from-[#312E81] via-[#4C1D95] to-[#1E1B4B] sm:w-32">
+            <div className="relative grid h-24 w-24 shrink-0 place-items-center overflow-hidden rounded-2xl border border-purple-300/25 bg-gradient-to-br from-[#312E81] via-[#4C1D95] to-[#1E1B4B] sm:w-32">
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_30%_25%,rgba(56,189,248,0.35),transparent_60%)]"
@@ -1446,7 +1446,7 @@ export function DashboardView({
         {/* BOTTOM 2: UMUMIY RIVOJLANIŞ */}
         <section
           aria-labelledby="overall-progress-heading"
-          className="cosmos-card fade-up stagger-5 flex flex-col justify-between p-5 lg:col-span-4"
+          className="cosmos-card fade-up stagger-5 flex min-w-0 flex-col justify-between p-5 lg:col-span-4"
         >
           <div className="flex items-center gap-2">
             <ChartNoAxesColumn aria-hidden="true" className="size-4.5 text-path" />
@@ -1524,7 +1524,7 @@ export function DashboardView({
         {/* BOTTOM 3: HAFTALIK NATIJA */}
         <section
           aria-labelledby="weekly-result-heading"
-          className="cosmos-card fade-up stagger-6 flex flex-col justify-between p-5 lg:col-span-3"
+          className="cosmos-card fade-up stagger-6 flex min-w-0 flex-col justify-between p-5 lg:col-span-3"
         >
           <div className="flex items-center gap-2">
             <ChartNoAxesColumn aria-hidden="true" className="size-4.5 text-brand-dark" />
