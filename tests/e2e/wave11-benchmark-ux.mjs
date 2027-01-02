@@ -171,6 +171,11 @@ try {
   assert.equal(headerCheck.overlap, false, 'Mobile header logo overlaps controls at 360px with Kompyuter savodxonligi');
   await assertNoHorizontalOverflow(mPage, 'mobile-360-onboarding-cl');
 
+  // Verify 360x640 Dashboard body has 0px horizontal overflow with longest subject title
+  await mPage.goto(`${baseUrl}/?view=dashboard`, { waitUntil: 'domcontentloaded' });
+  await mPage.getByRole('heading', { name: /Bugungi maqsad/i }).waitFor({ state: 'visible' });
+  await assertNoHorizontalOverflow(mPage, 'mobile-360-dashboard-cl');
+
   await mobileContext.close();
 
   assert.deepEqual(pageErrors, [], `Wave 11 E2E page errors: ${pageErrors.join('; ')}`);
