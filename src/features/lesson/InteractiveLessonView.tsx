@@ -50,7 +50,6 @@ import { sounds } from '@/core/utils/soundEffects';
 import { LearningText } from '@/presentation/components/LearningText';
 import { Formula } from '@/presentation/components/FormulaView';
 import { PageHeader } from '@/presentation/components/PageHeader';
-import { Progress } from '@/presentation/components/Progress';
 import { Modal } from '@/presentation/components/Modal';
 import { TutorConversation } from '@/features/ai-tutor/YolchiAIChatView';
 import { clearLessonPosition, readLessonPosition, saveLessonPosition } from './readingPosition';
@@ -192,9 +191,13 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const [hasSubmittedCurrent, setHasSubmittedCurrent] = useState<boolean>(false);
   const [help, setHelp] = useState<'tutor' | 'dictionary' | null>(null);
   const [switchingCourse, setSwitchingCourse] = useState(false);
+  const [stepOutcomes, setStepOutcomes] = useState<Record<string, 'correct' | 'wrong' | 'viewed'>>({});
+  const [lessonCombo, setLessonCombo] = useState(0);
+  const [showHint, setShowHint] = useState(false);
   const restoredSessionKey = useRef<string | null>(null);
   const textInputRef = useRef<HTMLInputElement | null>(null);
   const productiveInputRef = useRef<HTMLTextAreaElement | null>(null);
+  const keyboardNavRef = useRef<((event: KeyboardEvent) => void) | null>(null);
   const textInputId = useId();
   const productiveInputId = useId();
 
@@ -208,6 +211,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     setCheckedRubricIds([]);
     setLocalInputError(null);
     setHasSubmittedCurrent(false);
+    setStepOutcomes({});
+    setLessonCombo(0);
+    setShowHint(false);
     // Leaving the lesson invalidates pending completion/profile work as well
     // as answer evaluation, even when no other lesson is opened next.
     return () => clearSession();
@@ -226,7 +232,23 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     setCheckedRubricIds([]);
     setLocalInputError(null);
     setHasSubmittedCurrent(false);
+    setShowHint(false);
   }, [currentStepIndex, activeQuestionId]);
+
+  useEffect(() => {
+    const step = currentLesson?.steps[currentStepIndex];
+    if (!step || step.interactiveQuestion) return;
+    setStepOutcomes((prev) => (prev[step.id] ? prev : { ...prev, [step.id]: 'viewed' }));
+  }, [currentLesson, currentStepIndex]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      keyboardNavRef.current?.(event);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
 
   const hasAdminLessonUnlock = isAdminLessonUnlockRole(
     account?.role ?? profile?.role,
@@ -297,6 +319,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const localizedCourseTitle = activeCourse ? getLocalizedCourseTitle(activeCourse, t) : '';
 
   if (isLoading || switchingCourse) {
+    keyboardNavRef.current = null;
     return (
       <AILessonGeneratingCard
         topic={currentLesson?.title || localizedCourseTitle || t('lesson.analysis')}
@@ -308,6 +331,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   }
 
   if (!currentLesson || !currentStep) {
+    keyboardNavRef.current = null;
     return (
       <AILessonGeneratingCard
         error={error || t('lesson.missing')}
@@ -322,6 +346,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   // Cross-course isolation: refuse to render a lesson from a different course,
   // while offering a 1-click switch to the lesson's subject.
   if (!activeCourse || isLessonCourseMismatch(currentLesson, activeCourse)) {
+    keyboardNavRef.current = null;
     const targetCourse = courses.find((c) => c.id === currentLesson.courseId);
     const targetCourseTitle = targetCourse ? getLocalizedCourseTitle(targetCourse, t) : null;
     const handleSwitchToLessonCourse = async () => {
@@ -492,12 +517,21 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     setOrderedTokenIndices((prev) => prev.filter((_, idx) => idx !== positionInTray));
   };
 
+  const recordStepAnswerOutcome = (stepId: string, isCorrect: boolean) => {
+    setStepOutcomes((prev) => ({
+      ...prev,
+      [stepId]: isCorrect ? (prev[stepId] === 'wrong' ? 'wrong' : 'correct') : 'wrong',
+    }));
+    setLessonCombo((prev) => (isCorrect ? prev + 1 : 0));
+  };
+
   const handleAnswerSubmit = async () => {
     if (pickedOption === null || isEvaluatingAnswer) return;
     const res = await submitAnswer(pickedOption);
     const activeSession = useLessonStore.getState();
     if (!res || activeSession.currentLesson !== currentLesson || activeSession.currentStepIndex !== currentStepIndex) return;
     setHasSubmittedCurrent(true);
+    recordStepAnswerOutcome(currentStep.id, Boolean(res.isCorrect));
     if (res?.isCorrect) {
       celebrateSuccess();
     } else {
@@ -518,6 +552,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     const activeSession = useLessonStore.getState();
     if (!res || activeSession.currentLesson !== currentLesson || activeSession.currentStepIndex !== currentStepIndex) return;
     setHasSubmittedCurrent(true);
+    recordStepAnswerOutcome(currentStep.id, Boolean(res.isCorrect));
     if (res.isCorrect) {
       celebrateSuccess();
     } else {
@@ -544,6 +579,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     const activeSession = useLessonStore.getState();
     if (!res || activeSession.currentLesson !== currentLesson || activeSession.currentStepIndex !== currentStepIndex) return;
     setHasSubmittedCurrent(true);
+    recordStepAnswerOutcome(currentStep.id, Boolean(res.isCorrect));
     if (res.isCorrect) {
       celebrateSuccess();
     } else {
@@ -571,6 +607,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     const activeSession = useLessonStore.getState();
     if (!res || activeSession.currentLesson !== currentLesson || activeSession.currentStepIndex !== currentStepIndex) return;
     setHasSubmittedCurrent(true);
+    recordStepAnswerOutcome(currentStep.id, Boolean(res.isCorrect));
     if (res.isCorrect) {
       celebrateSuccess();
     }
@@ -618,6 +655,124 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     (!hideCorrectSpoiler && !(lastAnswerResult && !lastAnswerResult.isCorrect && Boolean(currentLesson.alternateExercise))) ||
     lastAnswerResult?.isCorrect === true;
 
+  const canShowPreAnswerHint = Boolean(
+    interactiveQ && !showNeedsVariantGate && !hasSubmittedCurrent && !isOldQuestionLocked,
+  );
+  const optionalQHint = interactiveQ as (typeof interactiveQ & { hint?: string; hintRu?: string }) | undefined;
+  const optionalStepHint = currentStep as (typeof currentStep & { hint?: string; hintRu?: string }) | undefined;
+  const resolvedStepHint =
+    (language === 'ru' && optionalQHint?.hintRu?.trim()) ||
+    optionalQHint?.hint?.trim() ||
+    (language === 'ru' && optionalStepHint?.hintRu?.trim()) ||
+    optionalStepHint?.hint?.trim() ||
+    t('elevation.hintFallback');
+
+  const isReadingNextDisabled =
+    isCompletingLesson ||
+    isEvaluatingAnswer ||
+    (isCompleted && showCompletionModal) ||
+    (!hasAdminLessonUnlock && Boolean(currentStep.computerActivity && !computerActivityComplete)) ||
+    (!hasAdminLessonUnlock && Boolean(currentStep.physicsLab && !physicsLabComplete));
+
+  keyboardNavRef.current = (event: KeyboardEvent) => {
+    if (event.metaKey || event.ctrlKey || event.altKey || event.isComposing) return;
+    if (help !== null || showCompletionModal || showAIPanel || showReinforcementModal) return;
+    const active = document.activeElement as HTMLElement | null;
+    if (
+      active &&
+      (active.tagName === 'INPUT' ||
+        active.tagName === 'TEXTAREA' ||
+        active.tagName === 'SELECT' ||
+        active.isContentEditable)
+    ) {
+      return;
+    }
+
+    const lowerKey = event.key.toLowerCase();
+    if (
+      interactiveQ &&
+      isChoiceQuestion &&
+      !showNeedsVariantGate &&
+      !hasSubmittedCurrent &&
+      !isEvaluatingAnswer &&
+      !isOldQuestionLocked
+    ) {
+      const optionKeyMap: Record<string, number> = {
+        '1': 0,
+        '2': 1,
+        '3': 2,
+        '4': 3,
+        a: 0,
+        b: 1,
+        c: 2,
+        d: 3,
+      };
+      if (lowerKey in optionKeyMap) {
+        const optionIdx = optionKeyMap[lowerKey];
+        if (optionIdx < interactiveQ.options.length) {
+          event.preventDefault();
+          handleSelectQuizOption(optionIdx);
+          return;
+        }
+      }
+    }
+
+    if (lowerKey === 'h' && canShowPreAnswerHint) {
+      event.preventDefault();
+      setShowHint((prev) => !prev);
+      return;
+    }
+
+    if (event.key === 'ArrowLeft' && active?.getAttribute('role') !== 'slider') {
+      if (currentStepIndex > 0 && !isEvaluatingAnswer && !isCompletingLesson) {
+        event.preventDefault();
+        prevStep();
+      }
+      return;
+    }
+
+    if (event.key === 'ArrowRight' && active?.getAttribute('role') !== 'slider') {
+      if (
+        (!isFoundation || hasAdminLessonUnlock) &&
+        currentStepIndex < currentLesson.steps.length - 1 &&
+        canOpenComputerStep(currentStepIndex + 1) &&
+        !isEvaluatingAnswer &&
+        !isCompletingLesson
+      ) {
+        event.preventDefault();
+        goToStep(currentStepIndex + 1);
+      }
+      return;
+    }
+
+    if (event.key === 'Enter') {
+      if (active && (active.tagName === 'BUTTON' || active.tagName === 'A' || active.tagName === 'SUMMARY')) {
+        return;
+      }
+      if (interactiveQ && !showNeedsVariantGate) {
+        if (isCompleted && !showCompletionModal) {
+          event.preventDefault();
+          openCompletionModal();
+        } else if (!hasSubmittedCurrent) {
+          if (!isSubmitDisabled && !isOldQuestionLocked) {
+            event.preventDefault();
+            submitPrimary();
+          }
+        } else if (canAdvanceAfterSubmit && (lastAnswerResult?.isCorrect || !isFinalStep)) {
+          event.preventDefault();
+          if (isCompleted && !showCompletionModal) openCompletionModal();
+          else void nextStep();
+        }
+      } else if (!interactiveQ && !isReadingNextDisabled) {
+        event.preventDefault();
+        if (isCompleted && !showCompletionModal && isFinalStep) openCompletionModal();
+        else void nextStep();
+      }
+    }
+  };
+
+  const totalQuestionCount = currentLesson.steps.filter((step) => Boolean(step.interactiveQuestion)).length;
+
   const savedScore = profile?.scoresByCourse[currentLesson.courseId]?.[currentLesson.skillId]?.score;
   const matchedSkill = activeCourseSkills.find((skill) => skill.id === currentLesson.skillId);
   const completedSkill = currentLesson.requiresMastery || savedScore == null ? undefined : {
@@ -633,6 +788,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
 
   return (
     <div className="learning-page max-w-240! space-y-3 sm:space-y-4">
+      <div aria-hidden="true" className="lesson-scroll-progress" />
       {currentLesson.isAiGenerated && (
         <p className="rounded-xl border border-brand/20 bg-sand p-3 text-sm leading-relaxed text-brand-dark">{t('lesson.aiNotice')}</p>
       )}
@@ -770,37 +926,101 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
         <span className="font-mono text-xs font-bold text-brand-dark">{t('lesson.step')}{' '}{currentStepIndex + 1} / {currentLesson.steps.length}</span>
       </div>
 
-      {/* Step Category Navigation Tabs */}
-      {(!isFoundation || hasAdminLessonUnlock) && <nav aria-label={t('lesson.steps')} className="flex max-w-full items-center gap-1 overflow-x-auto py-1">
+      {/* Step Category Navigation Tabs (Stepik-style segmented step-mastery rail) */}
+      {(!isFoundation || hasAdminLessonUnlock) && <nav aria-label={t('lesson.steps')} className="no-scrollbar flex max-w-full items-center gap-1.5 overflow-x-auto py-1">
         {currentLesson.steps.map((st, idx) => {
+          const q = st.interactiveQuestion;
+          const baseQId = q ? (variantBaseByQuestionId[q.id] ?? q.id) : '';
+          const isQuestionPassed = Boolean(
+            q && (answeredQuestionIds.includes(q.id) || answeredQuestionIds.includes(baseQId)),
+          );
+          const outcome = stepOutcomes[st.id];
           const isActive = currentStepIndex === idx;
-          const isPassed = currentStepIndex > idx;
-          const catInfo = st.interactiveQuestion ? stepCategoryLabels.interactive_question : (stepCategoryLabels[st.type] ?? stepCategoryLabels.concept);
+          const isNeedsReview = !isActive && outcome === 'wrong';
+          const isPassed = !isActive && !isNeedsReview && (outcome === 'correct' || isQuestionPassed || currentStepIndex > idx);
+          const catInfo = q ? stepCategoryLabels.interactive_question : (stepCategoryLabels[st.type] ?? stepCategoryLabels.concept);
           const IconComp = catInfo.icon;
 
           return (
             <button
               key={st.id}
+              type="button"
               aria-current={isActive ? 'step' : undefined}
+              title={isNeedsReview ? t('elevation.stepNeedsReview') : isPassed ? t('elevation.stepPassed') : undefined}
               onClick={() => goToStep(idx)}
               disabled={idx > currentStepIndex && !canOpenComputerStep(idx)}
               className={`flex min-h-11 shrink-0 items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-bold transition-all cursor-pointer border ${
                 isActive
-                  ? 'border-brand bg-brand/10 text-brand-dark'
+                  ? 'border-brand bg-cta text-white shadow-xs'
+                  : isNeedsReview
+                  ? 'border-amber-500/45 bg-amber-500/15 text-amber-900 dark:text-amber-200 hover:bg-amber-500/20'
                   : isPassed
-                  ? 'bg-mint/15 text-ink border-mint/30 hover:bg-mint/20'
+                  ? 'bg-mint/15 text-ink border-mint/40 hover:bg-mint/20'
                   : 'bg-paper text-slatefine border-hairline hover:bg-sand/50 hover:border-brand/30'
               }`}
             >
-              <IconComp className={`w-3.5 h-3.5 ${isActive ? 'text-brand-dark' : isPassed ? 'text-mint' : 'text-brand'}`} />
+              <IconComp
+                aria-hidden="true"
+                className={`w-3.5 h-3.5 ${
+                  isActive
+                    ? 'text-white'
+                    : isNeedsReview
+                    ? 'text-amber-700 dark:text-amber-300'
+                    : isPassed
+                    ? 'text-mint'
+                    : 'text-brand'
+                }`}
+              />
               <span>{catInfo.label}</span>
-              {isPassed && <CheckCircle2 className="w-3.5 h-3.5 text-mint ml-0.5" />}
+              {isPassed && <CheckCircle2 aria-hidden="true" className="w-3.5 h-3.5 text-mint ml-0.5" />}
+              {isNeedsReview && <AlertTriangle aria-hidden="true" className="w-3.5 h-3.5 text-amber-700 dark:text-amber-300 ml-0.5" />}
             </button>
           );
         })}
       </nav>}
 
-      <Progress value={100 * (currentStepIndex + 1) / currentLesson.steps.length} ariaLabel={t('lesson.steps')} size="sm" />
+      <div className="space-y-1.5">
+        <div
+          role="progressbar"
+          aria-label={t('lesson.steps')}
+          aria-valuemin={0}
+          aria-valuemax={100}
+          aria-valuenow={Math.round((100 * (currentStepIndex + 1)) / currentLesson.steps.length)}
+          data-testid="lesson-step-mastery-strip"
+          className={`flex w-full items-center ${currentLesson.steps.length > 15 ? 'gap-0.5' : 'gap-1'}`}
+        >
+          {currentLesson.steps.map((st, idx) => {
+            const q = st.interactiveQuestion;
+            const baseQId = q ? (variantBaseByQuestionId[q.id] ?? q.id) : '';
+            const qPassed = Boolean(
+              q && (answeredQuestionIds.includes(q.id) || answeredQuestionIds.includes(baseQId)),
+            );
+            const outcome = stepOutcomes[st.id];
+            const isActive = currentStepIndex === idx;
+            const isAmber = outcome === 'wrong';
+            const isMint = !isAmber && (outcome === 'correct' || qPassed || currentStepIndex > idx);
+            const segmentTone = isActive
+              ? 'bg-cta ring-2 ring-brand/30'
+              : isAmber
+              ? 'bg-amber-500'
+              : isMint
+              ? 'bg-mint'
+              : 'bg-hairline';
+            return (
+              <span
+                key={st.id}
+                aria-hidden="true"
+                className={`h-2 min-w-0 flex-1 rounded-full transition-colors duration-300 motion-reduce:transition-none ${segmentTone}`}
+              />
+            );
+          })}
+        </div>
+        <div className="hidden sm:flex items-center justify-end">
+          <span className="inline-flex items-center rounded-full border border-hairline bg-sand/70 px-3 py-0.5 font-mono text-xs font-semibold text-slatefine">
+            {t('elevation.shortcutsHint')}
+          </span>
+        </div>
+      </div>
 
       {/* Step Content Card */}
       <motion.div
@@ -1053,6 +1273,49 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                     </div>
                   )}
                 </div>
+
+                {canShowPreAnswerHint && (
+                  <div className="space-y-2.5">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <button
+                        type="button"
+                        data-testid="lesson-hint-button"
+                        aria-expanded={showHint}
+                        aria-controls="lesson-hint-drawer"
+                        onClick={() => setShowHint((prev) => !prev)}
+                        className="inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-xl border border-brand/30 bg-brand-soft px-3.5 py-2 text-xs font-bold text-brand-dark transition-colors hover:border-brand hover:bg-brand/15"
+                      >
+                        <Lightbulb aria-hidden="true" className="size-4 text-brand" />
+                        <span>{t('elevation.hintButton')}</span>
+                      </button>
+                    </div>
+                    {showHint && (
+                      <div
+                        id="lesson-hint-drawer"
+                        data-testid="lesson-hint-drawer"
+                        role="region"
+                        aria-label={t('elevation.hintTitle')}
+                        className="space-y-2.5 rounded-2xl border border-brand/30 bg-brand-soft/80 p-4 text-sm text-ink"
+                      >
+                        <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-brand-dark">
+                          <Lightbulb aria-hidden="true" className="size-4 text-brand" />
+                          <span>{t('elevation.hintTitle')}</span>
+                        </div>
+                        <p className="leading-relaxed text-graphite">{resolvedStepHint}</p>
+                        <Button
+                          type="button"
+                          size="sm"
+                          variant="outline"
+                          onClick={() => setHelp('tutor')}
+                          leftIcon={<MessageSquare aria-hidden="true" className="size-4 text-brand" />}
+                          className="min-h-11"
+                        >
+                          {t('lesson.ask')}
+                        </Button>
+                      </div>
+                    )}
+                  </div>
+                )}
 
                 {showNeedsVariantGate ? (
                   <div
@@ -1462,7 +1725,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                   <div
                     role="status"
                     aria-live="polite"
-                    className="space-y-4 rounded-3xl border-2 border-mint/40 bg-paper p-5 text-ink"
+                    className="answer-feedback-correct space-y-4 rounded-3xl border-2 border-mint/40 bg-paper p-5 text-ink"
                   >
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <Badge variant="emerald" size="sm">{t('lesson.selfAssessedBadge')}</Badge>
@@ -1535,24 +1798,37 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                     animate={{ opacity: 1, y: 0 }}
                     className={`p-5 rounded-3xl border-2 space-y-3 ${
                       lastAnswerResult.isCorrect
-                        ? 'bg-paper border-mint/40 text-ink'
-                        : 'bg-paper border-coral/40 text-ink shadow-sm'
+                        ? 'answer-feedback-correct bg-paper border-mint/40 text-ink'
+                        : 'answer-feedback-incorrect bg-paper border-coral/40 text-ink shadow-sm'
                     }`}
                   >
-                    <div className="flex items-center justify-between">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
                       <div className="flex items-center gap-2">
                         <Sparkles className={`w-4 h-4 ${lastAnswerResult.isCorrect ? 'text-mint' : 'text-coral'}`} />
                         <span className={`text-xs font-black uppercase tracking-wider ${lastAnswerResult.isCorrect ? 'text-mint' : 'text-coral'}`}>
                           {lastAnswerResult.isCorrect ? t('lesson.correct') : t('lesson.review')}
                         </span>
                       </div>
-                      <span className={`text-xs font-bold px-2.5 py-0.5 rounded-full ${
-                        lastAnswerResult.isCorrect ? 'bg-mint/20 text-ink' : 'bg-coral/20 text-ink'
-                      }`}>
-                        {lastAnswerResult.isCorrect
-                          ? `+${lastAnswerResult.xpAwarded ?? 2} XP`
-                          : t('lesson.reinforceRecommended')}
-                      </span>
+                      <div className="flex flex-wrap items-center gap-2">
+                        {lastAnswerResult.isCorrect && lessonCombo >= 2 && (
+                          <span
+                            data-testid="lesson-combo-badge"
+                            className="xp-pop-badge inline-flex items-center gap-1.5 rounded-full border border-mint/40 bg-mint/15 px-2.5 py-0.5 text-xs font-extrabold text-ink"
+                          >
+                            <Sparkles aria-hidden="true" className="size-3.5 text-mint" />
+                            <span>{t('elevation.comboLabel', { count: lessonCombo })}</span>
+                            <span aria-hidden="true">·</span>
+                            <span className="font-mono text-mint">{t('elevation.xpEarned', { xp: lessonCombo * 5 })}</span>
+                          </span>
+                        )}
+                        <span className={`text-xs font-bold px-2.5 py-0.5 rounded-full ${
+                          lastAnswerResult.isCorrect ? 'bg-mint/20 text-ink' : 'bg-coral/20 text-ink'
+                        }`}>
+                          {lastAnswerResult.isCorrect
+                            ? `+${lastAnswerResult.xpAwarded ?? 2} XP`
+                            : t('lesson.reinforceRecommended')}
+                        </span>
+                      </div>
                     </div>
 
                     {lastAnswerResult.isCorrect ? (
@@ -2183,20 +2459,6 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
           </div>
       </motion.div>
 
-      {help && <Modal isOpen onClose={() => setHelp(null)} title={help === 'tutor' ? t('lesson.lessonChat') : t('lesson.englishDictionary')}>
-        {help === 'tutor' ? <TutorConversation compact
-          conversation={[account?.id, currentLesson.courseId, currentLesson.id].join('/')}
-          courseId={currentLesson.courseId} courseTitle={localizedCourseTitle} skillId={currentLesson.skillId}
-          lessonId={currentLesson.id}
-          topic={localizedLessonTitle} score={savedScore}
-          questionId={interactiveQ?.id || undefined}
-          questionPrompt={interactiveQ ? localizedQuestionText : undefined}
-          questionSkillId={interactiveQ?.skillId}
-          recentMistakes={recentMistakeHints}
-          isDemoMode={isDemoMode}
-          onSignIn={onSignIn} /> : <DictionaryLookup />}
-      </Modal>}
-
       {/* Yölçi AI Feedback Panel */}
       {showAIPanel && lastAnswerResult && interactiveQ && <YolchiAIPanel
         question={interactiveQ}
@@ -2225,10 +2487,11 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       <LessonCompletionModal
         isOpen={showCompletionModal}
         correctCount={correctAnswerCount}
-        totalCount={currentLesson.steps.filter((step) => Boolean(step.interactiveQuestion)).length}
+        totalCount={totalQuestionCount}
         lessonTitle={localizedLessonTitle}
         skill={completedSkill}
         mastery={currentLesson.requiresMastery}
+        onReviewWithTutor={correctAnswerCount < totalQuestionCount ? () => setHelp('tutor') : undefined}
         onNextLesson={canOpenNextComputerLesson && nextLessonId && onStartLesson ? () => {
           useLessonStore.getState().resetLessonState();
           onStartLesson(nextLessonId);
@@ -2238,6 +2501,20 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
           onFinish();
         }}
       />
+
+      {help && <Modal isOpen onClose={() => setHelp(null)} title={help === 'tutor' ? t('lesson.lessonChat') : t('lesson.englishDictionary')}>
+        {help === 'tutor' ? <TutorConversation compact
+          conversation={[account?.id, currentLesson.courseId, currentLesson.id].join('/')}
+          courseId={currentLesson.courseId} courseTitle={localizedCourseTitle} skillId={currentLesson.skillId}
+          lessonId={currentLesson.id}
+          topic={localizedLessonTitle} score={savedScore}
+          questionId={interactiveQ?.id || undefined}
+          questionPrompt={interactiveQ ? localizedQuestionText : undefined}
+          questionSkillId={interactiveQ?.skillId}
+          recentMistakes={recentMistakeHints}
+          isDemoMode={isDemoMode}
+          onSignIn={onSignIn} /> : <DictionaryLookup />}
+      </Modal>}
     </div>
   );
 };

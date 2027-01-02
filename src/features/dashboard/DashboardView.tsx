@@ -16,6 +16,7 @@ import {
   Brain,
   Calculator,
   ChartNoAxesColumn,
+  Check,
   ChevronDown,
   Clock,
   Compass,
@@ -24,6 +25,7 @@ import {
   FlaskConical,
   Gamepad2,
   Languages,
+  Layers,
   MessagesSquare,
   Monitor,
   Orbit,
@@ -49,6 +51,7 @@ import {
   usesMathMastery,
 } from '@/domain/personalization/learningStart';
 import { AdaptiveCycleEngine, type AdaptiveStepKey } from '@/domain/personalization/AdaptiveCycleEngine';
+import { isFlashcardDue } from '@/domain/personalization/FlashcardSrsEngine';
 import { AdaptiveCyclePanel } from '@/features/adaptive/AdaptiveCyclePanel';
 import { StudentGroupAssignments } from '@/features/assignments/StudentGroupAssignments';
 import type { DailyActivitySummary } from '@/domain/repositories/ILearnerRepository';
@@ -247,6 +250,55 @@ export function DashboardView({
         break;
     }
   }, [onStartPlacement, onOpenKnowledgeMap, onOpenProgress, onOpenRoadmap, started, onOpenCourses, nextId, onContinueLesson]);
+
+  const handleLaunchMicroTask = useCallback((index: number) => {
+    const task = adaptiveBundle?.dailyTasks[index];
+    if (!task) {
+      if (!started) onOpenCourses();
+      else if (nextId) onContinueLesson(nextId);
+      else onOpenRoadmap();
+      return;
+    }
+    if (task.id === 'micro_review') {
+      onOpenAITutor();
+      return;
+    }
+    if (task.type === 'diagnostic') {
+      onStartPlacement();
+      return;
+    }
+    if (task.type === 'reinforcement') {
+      onOpenRoadmap();
+      return;
+    }
+    if (!started) {
+      onOpenCourses();
+      return;
+    }
+    const targetNode = task.targetNodeId
+      ? path?.nodes.find((node) => node.id === task.targetNodeId)
+      : undefined;
+    const targetLessonId = targetNode?.targetLessonId ?? nextId;
+    if (targetLessonId) onContinueLesson(targetLessonId);
+    else onOpenRoadmap();
+  }, [adaptiveBundle?.dailyTasks, started, nextId, path?.nodes, onOpenAITutor, onStartPlacement, onOpenRoadmap, onOpenCourses, onContinueLesson]);
+
+  const dailyTarget = profile?.dailyMinutes ?? 15;
+  const todayIso = new Date().toISOString().slice(0, 10);
+  const todayActivity = activity?.find((day) => day.date === todayIso)
+    ?? (activity && activity.length > 0 ? activity[activity.length - 1] : undefined);
+  const todayMinutes = todayActivity?.activeMinutes ?? 0;
+  const todayQuestions = todayActivity?.questionsAnswered ?? 0;
+  const minutesPct = Math.min(100, Math.round((100 * todayMinutes) / Math.max(dailyTarget, 1)));
+  const dailyGoalMet = todayMinutes >= dailyTarget;
+  const dueFlashcardsCount = useMemo(() => {
+    if (!courseId) return 0;
+    const courseSrs = profile?.flashcardSrsByCourse?.[courseId];
+    if (!courseSrs) return 0;
+    const now = new Date();
+    return Object.values(courseSrs).filter((entry) => isFlashcardDue(entry, now)).length;
+  }, [courseId, profile?.flashcardSrsByCourse]);
+
   const masteredSkillsCount = mathPilot ? completed : scoreValues.filter((s) => s.score >= 70).length;
   const totalCompletedAllCourses = profile?.completedLessonIds.length ?? 0;
   const earnedBadgesCount = getLearningAchievements(
@@ -1054,36 +1106,102 @@ export function DashboardView({
             className="cosmos-card fade-up stagger-2 p-5"
           >
             <div className="flex items-center gap-3.5">
-              <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-pink-500/25 via-purple-500/25 to-indigo-500/25 text-rose-600 dark:text-pink-300 ring-1 ring-pink-400/30">
-                <Target aria-hidden="true" className="size-6" />
-              </span>
+              <div className="relative grid size-14 shrink-0 place-items-center">
+                <svg viewBox="0 0 56 56" aria-hidden="true" className="-rotate-90 size-14">
+                  <circle
+                    cx="28"
+                    cy="28"
+                    r="22"
+                    fill="none"
+                    stroke="var(--color-muted)"
+                    strokeWidth="5"
+                  />
+                  <circle
+                    cx="28"
+                    cy="28"
+                    r="22"
+                    fill="none"
+                    stroke={dailyGoalMet ? 'var(--color-mint)' : 'var(--color-brand)'}
+                    strokeWidth="5"
+                    strokeLinecap="round"
+                    strokeDasharray={138.23}
+                    strokeDashoffset={138.23 * (1 - minutesPct / 100)}
+                    className="transition-[stroke-dashoffset] duration-500 motion-reduce:transition-none"
+                  />
+                </svg>
+                <span className="absolute inset-0 grid place-items-center font-mono text-xs font-extrabold text-ink">
+                  {minutesPct}%
+                </span>
+              </div>
               <div className="min-w-0 flex-1">
-                <h2
-                  id="daily-goal-heading"
-                  className="font-display text-base font-extrabold text-ink"
-                >{t('dashboard.todayGoal')}</h2>
-                <div className="mt-1 flex items-center justify-between gap-2">
-                  <p className="text-sm font-extrabold text-slatefine">
-                    {started && requiredCount
-                      ? t('dynamic.lessonCompletion', { done: completed, total: requiredCount })
-                      : t('dynamic.lessonCount', { count: 0 })}
-                  </p>
-                  <span className="rounded-lg bg-brand-soft px-2 py-0.5 font-mono text-xs font-extrabold text-brand-dark">
-                    {progressPct}%
-                  </span>
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <Target aria-hidden="true" className="size-4 shrink-0 text-brand-dark" />
+                  <h2
+                    id="daily-goal-heading"
+                    className="font-display text-base font-extrabold text-ink"
+                  >{t('dashboard.todayGoal')}</h2>
                 </div>
+                <div className="mt-1 flex flex-wrap items-center gap-1.5">
+                  {dailyGoalMet ? (
+                    <span className="inline-flex items-center gap-1 rounded-full bg-mint/15 px-2 py-0.5 text-[12px] font-bold text-emerald-800 dark:text-emerald-300">
+                      <Check aria-hidden="true" className="size-3.5 shrink-0" />
+                      {t('elevation.todayGoalMet')}
+                    </span>
+                  ) : (
+                    <p className="text-sm font-extrabold text-ink">
+                      {t('elevation.todayMinutesProgress', { done: todayMinutes, target: dailyTarget })}
+                    </p>
+                  )}
+                </div>
+                <p className="mt-0.5 text-xs font-semibold text-slatefine">
+                  {dailyGoalMet
+                    ? `${t('elevation.todayMinutesProgress', { done: todayMinutes, target: dailyTarget })} · ${t('elevation.todayQuestionsCount', { count: todayQuestions })}`
+                    : t('elevation.todayQuestionsCount', { count: todayQuestions })}
+                </p>
               </div>
             </div>
 
-            <div className="mt-4 h-2.5 w-full overflow-hidden rounded-full bg-sand">
-              <div
-                className="h-full rounded-full bg-gradient-to-r from-[#EC4899] via-[#A855F7] to-[#22D3EE] transition-all duration-500"
-                style={{ width: `${progressPct}%` }}
-              />
+            <div className="mt-4 space-y-2 border-t border-hairline pt-3">
+              <div className="flex items-center justify-between gap-2">
+                <p className="text-xs font-extrabold text-slatefine">
+                  {started && requiredCount
+                    ? t('dynamic.lessonCompletion', { done: completed, total: requiredCount })
+                    : t('dynamic.lessonCount', { count: 0 })}
+                </p>
+                <span className="rounded-lg bg-brand-soft px-2 py-0.5 font-mono text-xs font-extrabold text-brand-dark">
+                  {progressPct}%
+                </span>
+              </div>
+              <div className="h-2.5 w-full overflow-hidden rounded-full bg-sand">
+                <div
+                  className="h-full rounded-full bg-gradient-to-r from-[#EC4899] via-[#A855F7] to-[#22D3EE] transition-all duration-500 motion-reduce:transition-none"
+                  style={{ width: `${progressPct}%` }}
+                />
+              </div>
             </div>
 
+            {dueFlashcardsCount > 0 && (
+              <div
+                data-testid="dashboard-srs-due-pill"
+                className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-brand/25 bg-brand-soft px-3 py-2"
+              >
+                <span className="inline-flex min-w-0 items-center gap-1.5 text-xs font-bold text-brand-dark">
+                  <Layers aria-hidden="true" className="size-3.5 shrink-0" />
+                  <span className="truncate">{t('elevation.dueFlashcardsLabel', { count: dueFlashcardsCount })}</span>
+                </span>
+                <button
+                  type="button"
+                  onClick={onOpenRoadmap}
+                  className="inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-1 rounded-lg bg-[var(--color-cta)] px-3 text-xs font-bold text-white transition-colors hover:bg-[var(--color-cta-hover)]"
+                >
+                  {t('elevation.reviewFlashcardsCta')}
+                  <ArrowRight aria-hidden="true" className="size-3.5" />
+                </button>
+              </div>
+            )}
+
             <div className="mt-3.5 flex flex-wrap items-center justify-between gap-1 border-t border-hairline pt-2 text-[12px] text-slatefine">
-              <span>{t('dashboard.dailyPlan')}{' '}{profile?.dailyMinutes ?? 15} {t('dashboard.min')}</span>
+              <span>{t('dashboard.dailyPlan')}{' '}{dailyTarget} {t('dashboard.min')}</span>
               <div className="flex flex-wrap items-center gap-1">
                 <button
                   type="button"
@@ -1222,6 +1340,7 @@ export function DashboardView({
         factors={adaptiveBundle.factors}
         dailyTasks={adaptiveBundle.dailyTasks}
         onStepAction={handleCycleStepAction}
+        onLaunchTask={handleLaunchMicroTask}
         onPrimaryAction={() =>
           !started ? onOpenCourses() : nextId ? onContinueLesson(nextId) : onOpenRoadmap()
         }
@@ -1425,7 +1544,7 @@ export function DashboardView({
               </div>
             ) : activity === null ? (
               <p role="status" className="text-sm text-slatefine">{t('common.loading')}</p>
-            ) : <WeeklyActivity days={activity} />}
+            ) : <WeeklyActivity days={activity} dailyMinutes={dailyTarget} />}
           </div>
         </section>
       </div>

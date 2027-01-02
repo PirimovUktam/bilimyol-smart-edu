@@ -90,14 +90,14 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
       aria-label={t('common.switchCourse')}
       className={
         compact
-          ? 'flex min-h-11 min-w-0 items-center gap-1.5 rounded-full border border-hairline bg-paper px-3.5 text-xs font-bold text-slatefine shadow-sm transition-transform active:scale-95'
+          ? 'flex min-h-11 min-w-0 items-center gap-1 rounded-full border border-hairline bg-paper px-2.5 text-xs font-bold text-slatefine shadow-sm transition-transform active:scale-95 sm:gap-1.5 sm:px-3.5'
           : 'mt-4 flex min-h-11 w-full cursor-pointer items-center gap-2.5 rounded-2xl border border-hairline bg-paper px-3.5 text-left text-xs font-bold text-slatefine transition-all hover:border-hairline hover:bg-paper'
       }
     >
-      <span className="grid size-7 shrink-0 place-items-center rounded-lg bg-brand-dark text-white dark:text-navy shadow-xs">
+      <span className={compact ? 'hidden size-7 shrink-0 place-items-center rounded-lg bg-brand-dark text-white dark:text-navy shadow-xs min-[400px]:grid' : 'grid size-7 shrink-0 place-items-center rounded-lg bg-brand-dark text-white dark:text-navy shadow-xs'}>
         <BookOpen aria-hidden="true" className="size-3.5" />
       </span>
-      <span className={compact ? 'max-w-28 truncate sm:max-w-36' : 'max-w-32 truncate'}>{course ? getLocalizedCourseTitle(course, t) : t('common.chooseCourse')}</span>
+      <span className={compact ? 'max-w-22 truncate min-[400px]:max-w-28 sm:max-w-36' : 'max-w-32 truncate'}>{course ? getLocalizedCourseTitle(course, t) : t('common.chooseCourse')}</span>
       <ChevronDown
         aria-hidden="true"
         className="ml-auto size-4 shrink-0 text-brand-dark"

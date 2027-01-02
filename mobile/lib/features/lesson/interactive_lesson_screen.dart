@@ -34,6 +34,8 @@ import 'math_function_graph_widget.dart';
 import 'physics_lab_widget.dart';
 import 'turkish_experience_widgets.dart';
 
+enum _StepRailStatus { passed, reviewed }
+
 class InteractiveLessonScreen extends ConsumerStatefulWidget {
   const InteractiveLessonScreen({super.key});
 
@@ -48,6 +50,11 @@ class _InteractiveLessonScreenState
   String? _lastTextStepKey;
   String? _inlineSuccessMessage;
   Timer? _successBannerTimer;
+  int _lessonCombo = 0;
+  String? _comboLessonId;
+  String? _hintOpenStepKey;
+  final Map<String, _StepRailStatus> _stepStatusById =
+      <String, _StepRailStatus>{};
 
   static AppStrings _resolveStrings(BuildContext context) =>
       AppStrings.resolve(context);
@@ -290,9 +297,21 @@ class _InteractiveLessonScreenState
         lessonState.completedComputerActivityStepIds.contains(currentStep.id);
     final totalSteps = lesson.steps.length;
     final progress = (currentStepIndex + 1) / totalSteps;
+    final disableAnimations =
+        MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+    final passedQuestionIds = ref
+        .read(lessonSessionNotifierProvider.notifier)
+        .passedQuestionIds;
+    if (_comboLessonId != lesson.id) {
+      _comboLessonId = lesson.id;
+      _lessonCombo = 0;
+      _hintOpenStepKey = null;
+      _stepStatusById.clear();
+    }
     final stepKey = '${lesson.id}:${currentStep.id}';
     if (_lastTextStepKey != stepKey) {
       _lastTextStepKey = stepKey;
+      _hintOpenStepKey = null;
       if (_textController.text != lessonState.textAnswer) {
         _textController.text = lessonState.textAnswer;
       }
@@ -408,7 +427,7 @@ class _InteractiveLessonScreenState
                 Padding(
                   padding: const EdgeInsets.symmetric(
                     horizontal: 20,
-                    vertical: 10,
+                    vertical: 6,
                   ),
                   child: Column(
                     children: [
@@ -428,13 +447,78 @@ class _InteractiveLessonScreenState
                                 color: c.slatefine,
                               ),
                             ),
-                            Text(
-                              '${(progress * 100).round()}%',
-                              style: AppTypography.mono(
-                                fontSize: 12.5,
-                                fontWeight: FontWeight.w800,
-                                color: c.brand,
-                              ),
+                            Wrap(
+                              spacing: 8,
+                              runSpacing: 4,
+                              crossAxisAlignment: WrapCrossAlignment.center,
+                              children: [
+                                if (_lessonCombo >= 2)
+                                  TweenAnimationBuilder<double>(
+                                    key: ValueKey('combo_$_lessonCombo'),
+                                    tween: Tween<double>(
+                                      begin: disableAnimations ? 1.0 : 0.88,
+                                      end: 1.0,
+                                    ),
+                                    duration: disableAnimations
+                                        ? Duration.zero
+                                        : const Duration(milliseconds: 200),
+                                    curve: Curves.easeOutCubic,
+                                    builder: (context, scale, child) =>
+                                        AnimatedScale(
+                                          scale: scale,
+                                          duration: Duration.zero,
+                                          child: child,
+                                        ),
+                                    child: Container(
+                                      key: const Key('lesson_combo_pill'),
+                                      padding: const EdgeInsets.symmetric(
+                                        horizontal: 8,
+                                        vertical: 3,
+                                      ),
+                                      decoration: BoxDecoration(
+                                        color: Color.alphaBlend(
+                                          c.warningSoft,
+                                          c.paper,
+                                        ),
+                                        borderRadius: BorderRadius.circular(
+                                          999,
+                                        ),
+                                        border: Border.all(
+                                          color: c.warning.withValues(
+                                            alpha: 0.45,
+                                          ),
+                                        ),
+                                      ),
+                                      child: Row(
+                                        mainAxisSize: MainAxisSize.min,
+                                        children: [
+                                          Icon(
+                                            Icons.local_fire_department_rounded,
+                                            size: 13,
+                                            color: c.warningText,
+                                          ),
+                                          const SizedBox(width: 4),
+                                          Text(
+                                            s.comboLabel(_lessonCombo),
+                                            style: AppTypography.mono(
+                                              fontSize: 11.5,
+                                              fontWeight: FontWeight.w800,
+                                              color: c.warningText,
+                                            ),
+                                          ),
+                                        ],
+                                      ),
+                                    ),
+                                  ),
+                                Text(
+                                  '${(progress * 100).round()}%',
+                                  style: AppTypography.mono(
+                                    fontSize: 12.5,
+                                    fontWeight: FontWeight.w800,
+                                    color: c.brand,
+                                  ),
+                                ),
+                              ],
                             ),
                           ],
                         ),
@@ -447,6 +531,38 @@ class _InteractiveLessonScreenState
                           minHeight: 4,
                           backgroundColor: c.hairline,
                           valueColor: AlwaysStoppedAnimation<Color>(c.brand),
+                        ),
+                      ),
+                      const SizedBox(height: 4),
+                      Semantics(
+                        label: s.stepOf(currentStepIndex + 1, totalSteps),
+                        child: Row(
+                          key: const Key('lesson_step_rail'),
+                          children: [
+                            for (var idx = 0; idx < totalSteps; idx++) ...[
+                              if (idx > 0)
+                                SizedBox(width: totalSteps > 14 ? 2 : 4),
+                              Expanded(
+                                child: AnimatedContainer(
+                                  duration: disableAnimations
+                                      ? Duration.zero
+                                      : const Duration(milliseconds: 200),
+                                  height: idx == currentStepIndex ? 5 : 4,
+                                  decoration: BoxDecoration(
+                                    color: _resolveStepSegmentColor(
+                                      stepIndex: idx,
+                                      currentStepIndex: currentStepIndex,
+                                      step: lesson.steps[idx],
+                                      lessonState: lessonState,
+                                      passedQuestionIds: passedQuestionIds,
+                                      c: c,
+                                    ),
+                                    borderRadius: BorderRadius.circular(999),
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ],
                         ),
                       ),
                       if (hasFullLessonUnlock && totalSteps > 1) ...[
@@ -590,9 +706,31 @@ class _InteractiveLessonScreenState
                       horizontal: 20,
                       vertical: 12,
                     ),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
+                    child: AnimatedSwitcher(
+                      duration: disableAnimations
+                          ? Duration.zero
+                          : const Duration(milliseconds: 200),
+                      switchInCurve: Curves.easeOutCubic,
+                      switchOutCurve: Curves.easeInCubic,
+                      transitionBuilder: (child, animation) {
+                        if (disableAnimations) return child;
+                        final slide = Tween<Offset>(
+                          begin: const Offset(0, 0.03),
+                          end: Offset.zero,
+                        ).animate(animation);
+                        return FadeTransition(
+                          opacity: animation,
+                          child: SlideTransition(
+                            position: slide,
+                            child: child,
+                          ),
+                        );
+                      },
+                      child: KeyedSubtree(
+                        key: ValueKey(currentStep.id),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
                         if (isLargeText) ...[
                           Text(
                             lesson.localizedTitle(lang),
@@ -1032,7 +1170,9 @@ class _InteractiveLessonScreenState
                         ],
                         if (lessonState.answerError != null)
                           _buildAnswerError(lessonState.answerError!, c),
-                      ],
+                          ],
+                        ),
+                      ),
                     ),
                   ),
                 ),
@@ -1886,6 +2026,19 @@ class _InteractiveLessonScreenState
                 ),
               );
             }),
+          if (result == null && !showNeedsVariantGate) ...[
+            const SizedBox(height: 10),
+            _buildPreAnswerHintSection(
+              context: context,
+              step: activeStep,
+              question: question,
+              stepKey:
+                  '${lessonState.lesson?.id ?? ''}:${activeStep?.id ?? question.id}',
+              lang: lang,
+              c: c,
+              s: s,
+            ),
+          ],
           if (reveal) _buildInlineAnswerReveal(question, lang, c, s),
         ],
       ),
@@ -2783,18 +2936,32 @@ class _InteractiveLessonScreenState
     final answerResult = lessonState.answerResult;
     final steps = lessonState.lesson?.steps;
     final stepIndex = lessonState.currentStepIndex;
-    final currentQuestion =
+    final currentStepObj =
         (steps != null &&
             steps.isNotEmpty &&
             stepIndex >= 0 &&
             stepIndex < steps.length)
-        ? steps[stepIndex].interactiveQuestion
+        ? steps[stepIndex]
         : null;
+    final currentQuestion = currentStepObj?.interactiveQuestion;
 
     if (answerResult != null && !answerResult.isCorrect) {
       HapticFeedback.heavyImpact();
+      setState(() {
+        _lessonCombo = 0;
+        if (currentStepObj != null) {
+          _stepStatusById[currentStepObj.id] = _StepRailStatus.reviewed;
+        }
+      });
     } else if (answerResult != null && answerResult.isCorrect) {
       HapticFeedback.lightImpact();
+      setState(() {
+        _lessonCombo += 1;
+        _hintOpenStepKey = null;
+        if (currentStepObj != null) {
+          _stepStatusById[currentStepObj.id] = _StepRailStatus.passed;
+        }
+      });
       if (lessonState.isCompleted) {
         _showLessonCompleted(context);
       } else if (currentQuestion?.isSelfAssessed == true) {
@@ -2813,12 +2980,194 @@ class _InteractiveLessonScreenState
     }
   }
 
+  Color _resolveStepSegmentColor({
+    required int stepIndex,
+    required int currentStepIndex,
+    required LessonStep step,
+    required LessonSessionState lessonState,
+    required Set<String> passedQuestionIds,
+    required AppSemanticColors c,
+  }) {
+    if (stepIndex == currentStepIndex) return c.brand;
+    final localStatus = _stepStatusById[step.id];
+    final q = step.interactiveQuestion;
+    if (q != null) {
+      final baseId = lessonState.variantBaseByQuestionId[q.id] ?? q.id;
+      if (passedQuestionIds.contains(q.id) ||
+          passedQuestionIds.contains(baseId) ||
+          localStatus == _StepRailStatus.passed) {
+        return c.success;
+      }
+      final hasMistake =
+          lessonState.needsVariantQuestionIds.contains(baseId) ||
+          (lessonState.consecutiveMistakesByQuestion[q.id] ?? 0) > 0 ||
+          (lessonState.consecutiveMistakesByQuestion[baseId] ?? 0) > 0 ||
+          localStatus == _StepRailStatus.reviewed;
+      if (hasMistake) return c.warning;
+      return c.hairline;
+    }
+    if (localStatus == _StepRailStatus.passed ||
+        stepIndex < currentStepIndex ||
+        lessonState.completedComputerActivityStepIds.contains(step.id)) {
+      return c.success;
+    }
+    return c.hairline;
+  }
+
+  String _resolvePreAnswerHint(
+    LessonStep? step,
+    Question question,
+    String lang,
+    AppStrings s,
+  ) {
+    final formulaDesc = step?.formulaData?.description.trim();
+    if (formulaDesc != null && formulaDesc.isNotEmpty) {
+      return formulaDesc;
+    }
+    final notes = step?.localizedHighlightNotes(lang);
+    if (notes != null && notes.isNotEmpty && notes.first.trim().isNotEmpty) {
+      return notes.first.trim();
+    }
+    return s.hintFallback;
+  }
+
+  Widget _buildPreAnswerHintSection({
+    required BuildContext context,
+    required LessonStep? step,
+    required Question question,
+    required String stepKey,
+    required String lang,
+    required AppSemanticColors c,
+    required AppStrings s,
+  }) {
+    final isOpen = _hintOpenStepKey == stepKey;
+    final disableAnimations =
+        MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+    final hintText = _resolvePreAnswerHint(step, question, lang, s);
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Semantics(
+          button: true,
+          toggled: isOpen,
+          label: s.hintButton,
+          child: OutlinedButton.icon(
+            key: const Key('lesson_hint_button'),
+            onPressed: () {
+              setState(() {
+                _hintOpenStepKey = isOpen ? null : stepKey;
+              });
+            },
+            style: OutlinedButton.styleFrom(
+              minimumSize: const Size(44, 44),
+              foregroundColor: c.brandStrong,
+              backgroundColor: isOpen
+                  ? Color.alphaBlend(c.brandSoft, c.paper)
+                  : c.paper,
+              side: BorderSide(
+                color: isOpen ? c.brand : c.brandStrong.withValues(alpha: 0.45),
+              ),
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(12),
+              ),
+            ),
+            icon: Icon(
+              isOpen
+                  ? Icons.lightbulb_rounded
+                  : Icons.lightbulb_outline_rounded,
+              size: 17,
+              color: c.brandStrong,
+            ),
+            label: Text(
+              s.hintButton,
+              style: AppTypography.ui(
+                fontSize: 12.5,
+                fontWeight: FontWeight.w700,
+                color: c.brandStrong,
+              ),
+            ),
+          ),
+        ),
+        AnimatedSwitcher(
+          duration: disableAnimations
+              ? Duration.zero
+              : const Duration(milliseconds: 180),
+          switchInCurve: Curves.easeOutCubic,
+          switchOutCurve: Curves.easeInCubic,
+          child: isOpen
+              ? Container(
+                  key: const Key('lesson_hint_panel'),
+                  width: double.infinity,
+                  margin: const EdgeInsets.only(top: 8),
+                  padding: const EdgeInsets.all(12),
+                  decoration: BoxDecoration(
+                    color: Color.alphaBlend(c.brandSoft, c.paper),
+                    borderRadius: BorderRadius.circular(12),
+                    border: Border.all(
+                      color: c.brand.withValues(alpha: 0.35),
+                    ),
+                  ),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Row(
+                        children: [
+                          Icon(
+                            Icons.tips_and_updates_rounded,
+                            size: 15,
+                            color: c.brandStrong,
+                          ),
+                          const SizedBox(width: 6),
+                          Expanded(
+                            child: Text(
+                              s.hintTitle,
+                              style: AppTypography.ui(
+                                fontSize: 12.5,
+                                fontWeight: FontWeight.w800,
+                                color: c.brandStrong,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                      const SizedBox(height: 6),
+                      MathText(
+                        hintText,
+                        style: AppTypography.ui(
+                          fontSize: 13,
+                          height: 1.45,
+                          color: c.ink,
+                        ),
+                      ),
+                    ],
+                  ),
+                )
+              : const SizedBox.shrink(),
+        ),
+      ],
+    );
+  }
+
   Future<void> _handleNextStep(BuildContext context) async {
     _clearInlineSuccess();
     ScaffoldMessenger.of(context).clearSnackBars();
     final s = _resolveStrings(context);
     final lang = s.languageCode;
     final notifier = ref.read(lessonSessionNotifierProvider.notifier);
+    final prevState = ref.read(lessonSessionNotifierProvider);
+    final prevSteps = prevState.lesson?.steps;
+    final prevStep =
+        (prevSteps != null &&
+            prevState.currentStepIndex >= 0 &&
+            prevState.currentStepIndex < prevSteps.length)
+        ? prevSteps[prevState.currentStepIndex]
+        : null;
+    if (prevStep != null && prevStep.interactiveQuestion == null) {
+      _stepStatusById[prevStep.id] = _StepRailStatus.passed;
+    }
+    _hintOpenStepKey = null;
     final session = notifier.sessionGeneration;
     await notifier.nextStep(uiLocale: lang);
     if (!context.mounted ||

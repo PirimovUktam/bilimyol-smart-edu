@@ -1711,6 +1711,148 @@ class AppStrings {
     'Could not reach Yölçi AI. Please try again.',
   );
 
+  // --- Wave 11 EdTech Benchmark Elevation ---
+  String get hintButton => _t('Yordam', 'Подсказка', 'Hint');
+  String get hintTitle => _t('Qadamli yordam', 'Пошаговая подсказка', 'Step hint');
+  String get hintFallback => _t(
+    'Savol şartidagi asosiy kattalikni ajratib oling va aniq xato variantni çetga çiqaring.',
+    'Выделите главное условие и исключите явно неверный вариант.',
+    'Focus on the key condition and eliminate one clearly wrong choice first.',
+  );
+  String comboLabel(int count) =>
+      _t('${count}x ketma-ket', 'Серия ${count}x', '${count}x streak');
+  String get socraticToggle =>
+      _t('Sokratik rejim', 'Сократический режим', 'Socratic mode');
+  String get socraticActiveHint => _t(
+    'Yölçi tayyor javobni darhol aytmaydi, qadamli yordam bilan örgatadi.',
+    'Yölçi ведёт к ответу пошаговыми подсказками.',
+    'Yölçi guides you step by step with hints instead of spoiling the answer.',
+  );
+  String get socraticPromptPrefix => _t(
+    '[Sokratik rejim: tayyor yakuniy javobni darhol berma; qisqa yöllanma va tekşiruv savoli bilan örgat.]',
+    '[Сократический режим: не давай готовый ответ сразу; веди пошаговой подсказкой и проверочным вопросом.]',
+    '[Socratic mode: do not reveal the final answer immediately; guide with one concise hint and a check question.]',
+  );
+  String todayMinutesProgress(int done, int target) => _t(
+    'Bugun $done / $target daq',
+    'Сегодня $done / $target мин',
+    '$done / $target min today',
+  );
+  String get todayGoalMet => _t(
+    'Kunlik maqsad bajarildi',
+    'Дневная цель выполнена',
+    'Daily goal complete',
+  );
+
+  List<String> aiTutorSubjectStarterChips(String? courseId) => switch (courseId) {
+    'course_math_01' => isRu
+        ? const [
+            'Разбери это уравнение шаг за шагом',
+            'Дай похожую задачу для тренировки',
+            'Где ученики чаще всего ошибаются в этой теме?',
+          ]
+        : isEn
+        ? const [
+            'Walk me through this equation step by step',
+            'Give me a similar practice problem',
+            'Where do students usually make mistakes here?',
+          ]
+        : const [
+            'Bu tenglamani qadamma-qadam tuşuntir',
+            'Şunga öxşaş bitta maşq ber',
+            'Öquvçilar bu mavzuda köpinça qayerda xato qiladi?',
+          ],
+    'course_physics_01' => isRu
+        ? const [
+            'Объясни формулу с единицами измерения и примером',
+            'Дай задачу в формате экзамена A+',
+            'Как проверить размерность величин?',
+          ]
+        : isEn
+        ? const [
+            'Explain this formula with SI units and an example',
+            'Give me a National Certificate A+ style problem',
+            'Show how to verify dimensional consistency',
+          ]
+        : const [
+            'Bu formulani ölçov birliklari va misol bilan tuşuntir',
+            'Milliy Sertifikat uslubida bitta masala ber',
+            'Ölçov birliklari mosligini qanday tekşiraman?',
+          ],
+    'course_eng_01' => isRu
+        ? const [
+            'Объясни это правило грамматики на 3 живых примерах',
+            'Проверь моё короткое предложение на английском',
+            'Сделай мини-тест CEFR по этой теме',
+          ]
+        : isEn
+        ? const [
+            'Explain this grammar rule with 3 everyday sentences',
+            'Check my short English sentence and fix mistakes',
+            'Give me a quick CEFR mini-quiz on this topic',
+          ]
+        : const [
+            'Bu grammatika qoidasini 3 ta kundalik gap bilan tuşuntir',
+            'Qisqa inglizça gapimni tekşirib xatosini tuzat',
+            'Şu mavzu böyiça CEFR mini-test ber',
+          ],
+    'course_computer_literacy_01' => isRu
+        ? const [
+            'Объясни этот цифровой навык на реальном примере',
+            'Какой ошибки безопасности здесь важно избегать?',
+            'Дай короткий чек-лист из 3 шагов для практики',
+          ]
+        : isEn
+        ? const [
+            'Explain this digital skill with a real-life task',
+            'What security mistake should I avoid here?',
+            'Give me a 3-step checklist to practice',
+          ]
+        : const [
+            'Bu raqamli könikmani hayotiy vazifa bilan tuşuntir',
+            'Bu yerda qaysi xavfsizlik xatosidan saqlanişim kerak?',
+            'Maşq qiliş uçun 3 qadamli tezkor reja ber',
+          ],
+    'course_logic' => isRu
+        ? const [
+            'Разложи эту логическую задачу на понятные шаги',
+            'Дай короткую разминку на поиск закономерностей',
+            'Как быстрее проверять правильность вывода?',
+          ]
+        : isEn
+        ? const [
+            'Break this puzzle into clear logical steps',
+            'Give me a pattern-recognition warm-up',
+            'How can I verify my conclusion faster?',
+          ]
+        : const [
+            'Bu mantiqiy vazifani aniq qadamlarga ajrat',
+            'Qonuniyat topiş böyiça qisqa qizdiriş maşqi ber',
+            'Xulosam töğriligini tezroq qanday tekşiraman?',
+          ],
+    'course_turkish_01' => isRu
+        ? const [
+            '☕ В кафе: ролевая игра по-турецки',
+            '🛍️ В магазине: диалог о цене',
+            '✈️ Аэропорт и отель: регистрация',
+            '🎓 TYS Konuşma (B2–C1): 5-шаговый разбор',
+          ]
+        : isEn
+        ? const [
+            '☕ At a café: Turkish roleplay',
+            '🛍️ At a shop: asking the price',
+            '✈️ Airport & hotel check-in dialogue',
+            '🎓 TYS Konuşma (B2–C1): 5-step review',
+          ]
+        : const [
+            '☕ Kafeda: «Bir Türk kahvesi lütfen» rol öyini',
+            '🛍️ Dökonda: narx söraş dialogi',
+            '✈️ Aeroport va mehmonxona suhbati',
+            '🎓 TYS Konuşma (B2–C1): 5 bosqiçli tahlil',
+          ],
+    _ => const [],
+  };
+
   // --- Staff/Teacher Panel, Ziyo Parvozi & Group Assignments ---
   String get adminPanelAction =>
       _t('Boşqaruv paneli', 'Панель управления', 'Admin panel');

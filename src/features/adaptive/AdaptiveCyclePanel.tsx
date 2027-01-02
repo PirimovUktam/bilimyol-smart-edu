@@ -75,6 +75,7 @@ interface AdaptiveCyclePanelProps {
   dailyTasks: DailyMicroTask[];
   compact?: boolean;
   onStepAction: (stepKey: AdaptiveStepKey) => void;
+  onLaunchTask?: (index: number) => void;
   onPrimaryAction?: () => void;
   primaryActionLabel?: string;
 }
@@ -85,6 +86,7 @@ export function AdaptiveCyclePanel({
   dailyTasks,
   compact = false,
   onStepAction,
+  onLaunchTask,
   onPrimaryAction,
   primaryActionLabel,
 }: AdaptiveCyclePanelProps) {
@@ -251,7 +253,7 @@ export function AdaptiveCyclePanel({
               </h3>
             </div>
             <ul className="min-w-0 space-y-2">
-              {dailyTasks.map((task) => (
+              {dailyTasks.map((task, index) => (
                 <li
                   key={task.id}
                   className="min-w-0 rounded-xl border border-hairline bg-paper p-2.5 shadow-2xs"
@@ -265,6 +267,19 @@ export function AdaptiveCyclePanel({
                   <p className="mt-1 line-clamp-2 text-[12px] leading-snug text-slatefine">
                     {task.reason}
                   </p>
+                  {onLaunchTask && (
+                    <div className="mt-2 flex justify-end">
+                      <button
+                        type="button"
+                        onClick={() => onLaunchTask(index)}
+                        aria-label={`${t('elevation.openTaskAction')}: ${task.title}`}
+                        className="inline-flex min-h-11 cursor-pointer items-center gap-1 rounded-lg bg-brand-soft px-3 text-xs font-bold text-brand-dark transition-colors hover:bg-[var(--color-cta)] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                      >
+                        {t('elevation.openTaskAction')}
+                        <ArrowRight aria-hidden="true" className="size-3.5" />
+                      </button>
+                    </div>
+                  )}
                 </li>
               ))}
             </ul>

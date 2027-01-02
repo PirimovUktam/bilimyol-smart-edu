@@ -2,7 +2,7 @@ import { useTranslation } from '@/core/locales/useTranslation';
 import { getLocalizedCourseTitle, getLocalizedNodeTitle } from '@/core/locales/courseLocalization';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type FormEvent } from 'react';
 import { AnimatePresence } from 'framer-motion';
-import { ArrowDown, ArrowRight, BookOpen, HelpCircle, Lightbulb, Plus, RefreshCw, Send, MessagesSquare, BookMarked } from 'lucide-react';
+import { ArrowDown, ArrowRight, BookOpen, CheckCircle2, HelpCircle, Lightbulb, Plus, RefreshCw, Send, Sparkles, MessagesSquare, BookMarked, XCircle } from 'lucide-react';
 import { useCourseStore } from '@/app/store/useCourseStore';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useLessonStore } from '@/app/store/useLessonStore';
@@ -10,28 +10,133 @@ import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 import { useAuth } from '@/core/context/useAuth';
 import { readTutorHistory, writeTutorHistory, type TutorMessage } from '@/core/runtime/tutorHistory';
 import { GeminiAITutorService, GeminiAIServiceError } from '@/data/services/GeminiAITutorService';
+import type { GeneratedQuestionResponse } from '@/data/services/IAITutorService';
+import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import type { MessageKey } from '@/core/locales/messages';
 import { YolchiMessageBubble, YolchiTypingIndicator } from '@/features/ai-tutor/YolchiMessageBubble';
 import { Button } from '@/presentation/components/Button';
 import { Card } from '@/presentation/components/Card';
+import { Formula } from '@/presentation/components/FormulaView';
 import { IconButton } from '@/presentation/components/IconButton';
+import { LearningText } from '@/presentation/components/LearningText';
 import { PageHeader } from '@/presentation/components/PageHeader';
 import { YolchiAIMascot } from '@/presentation/components/YolchiAIMascot';
 
 const tutor = new GeminiAITutorService();
 const time = new Intl.DateTimeFormat('uz-Latn', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Tashkent' });
-const PROMPT_SPECS = [
+type PromptSpec = { readonly key: MessageKey; readonly icon: typeof Lightbulb };
+
+const PROMPT_SPECS: readonly PromptSpec[] = [
   { key: 'tutor.explain', icon: Lightbulb },
   { key: 'tutor.example', icon: BookOpen },
   { key: 'tutor.quiz', icon: HelpCircle },
-] as const;
-const TURKISH_ROLEPLAY_SPECS = [
+];
+const TURKISH_ROLEPLAY_SPECS: readonly PromptSpec[] = [
   { key: 'tutor.turkishRoleplay1', icon: MessagesSquare },
   { key: 'tutor.turkishRoleplay2', icon: MessagesSquare },
   { key: 'tutor.turkishRoleplay3', icon: MessagesSquare },
   { key: 'tutor.turkishRoleplay4', icon: BookOpen },
   { key: 'tutor.turkishRoleplay5', icon: HelpCircle },
-] as const;
+];
+const SUBJECT_CHIP_SPECS: Record<string, readonly PromptSpec[]> = {
+  course_turkish_01: TURKISH_ROLEPLAY_SPECS,
+  course_math_01: [
+    { key: 'elevation.chipMath1', icon: Lightbulb },
+    { key: 'elevation.chipMath2', icon: BookOpen },
+    { key: 'elevation.chipMath3', icon: HelpCircle },
+  ],
+  course_physics_01: [
+    { key: 'elevation.chipPhysics1', icon: Lightbulb },
+    { key: 'elevation.chipPhysics2', icon: BookOpen },
+    { key: 'elevation.chipPhysics3', icon: HelpCircle },
+  ],
+  course_eng_01: [
+    { key: 'elevation.chipEnglish1', icon: Lightbulb },
+    { key: 'elevation.chipEnglish2', icon: BookOpen },
+    { key: 'elevation.chipEnglish3', icon: HelpCircle },
+  ],
+  course_computer_literacy_01: [
+    { key: 'elevation.chipComputer1', icon: Lightbulb },
+    { key: 'elevation.chipComputer2', icon: BookOpen },
+    { key: 'elevation.chipComputer3', icon: HelpCircle },
+  ],
+  course_logic: [
+    { key: 'elevation.chipLogic1', icon: Lightbulb },
+    { key: 'elevation.chipLogic2', icon: BookOpen },
+    { key: 'elevation.chipLogic3', icon: HelpCircle },
+  ],
+  course_logic_01: [
+    { key: 'elevation.chipLogic1', icon: Lightbulb },
+    { key: 'elevation.chipLogic2', icon: BookOpen },
+    { key: 'elevation.chipLogic3', icon: HelpCircle },
+  ],
+};
+
+type MiniQuizDifficulty = 'easy' | 'medium' | 'hard';
+type LocalMiniQuizSpec = {
+  courseIds: readonly string[];
+  questionKey: MessageKey;
+  explanationKey: MessageKey;
+  options: readonly string[];
+  expectedChoice: number;
+};
+
+const LOCAL_MINI_QUIZ_SPECS: readonly LocalMiniQuizSpec[] = [
+  {
+    courseIds: ['course_math_01'],
+    questionKey: 'elevation.previewQMath',
+    explanationKey: 'elevation.previewEMath',
+    options: ['4', '6', '8', '12'],
+    expectedChoice: 1,
+  },
+  {
+    courseIds: ['course_physics_01'],
+    questionKey: 'elevation.previewQPhysics',
+    explanationKey: 'elevation.previewEPhysics',
+    options: ['10 m/s', '15 m/s', '20 m/s', '24 m/s'],
+    expectedChoice: 1,
+  },
+  {
+    courseIds: ['course_eng_01'],
+    questionKey: 'elevation.previewQEnglish',
+    explanationKey: 'elevation.previewEEnglish',
+    options: ['lives', 'lived', 'has lived', 'is living'],
+    expectedChoice: 2,
+  },
+  {
+    courseIds: ['course_turkish_01'],
+    questionKey: 'elevation.previewQTurkish',
+    explanationKey: 'elevation.previewETurkish',
+    options: ['evda', 'evde', 'evden', 'eve'],
+    expectedChoice: 1,
+  },
+  {
+    courseIds: ['course_computer_literacy_01'],
+    questionKey: 'elevation.previewQComputer',
+    explanationKey: 'elevation.previewEComputer',
+    options: ['Ctrl + C', 'Ctrl + V', 'Ctrl + X', 'Ctrl + Z'],
+    expectedChoice: 0,
+  },
+  {
+    courseIds: ['course_logic', 'course_logic_01'],
+    questionKey: 'elevation.previewQLogic',
+    explanationKey: 'elevation.previewELogic',
+    options: ['36', '42', '48', '54'],
+    expectedChoice: 2,
+  },
+];
+
+type MiniQuizQuestionState =
+  | { source: 'server'; question: GeneratedQuestionResponse }
+  | {
+      source: 'local';
+      id: string;
+      text: string;
+      options: readonly string[];
+      expectedChoice: number;
+      explanation: string;
+      difficulty: MiniQuizDifficulty;
+    };
 
 export function YolchiAIChatView({
   onStartLesson,
@@ -135,15 +240,27 @@ export function TutorConversation({
   compact?: boolean;
 }) {
   const { t, language } = useTranslation();
-  const activePrompts = (courseId === 'course_turkish_01' ? TURKISH_ROLEPLAY_SPECS : PROMPT_SPECS).map(
-    ({ key, icon }) => ({ title: t(key), icon }),
-  );
+  const promptSpecs = (courseId ? SUBJECT_CHIP_SPECS[courseId] : undefined) ?? PROMPT_SPECS;
+  const activePrompts = promptSpecs.map(({ key, icon }) => ({ title: t(key), icon }));
   const [messages, setMessages] = useState(() => readTutorHistory(conversation));
   const [draft, setDraft] = useState('');
   const [waiting, setWaiting] = useState(false);
   const [failure, setFailure] = useState<{ prompt: string; error: MessageKey } | null>(null);
   const [streamingState, setStreamingState] = useState<{ id: string; visibleLength: number } | null>(null);
   const [showLatest, setShowLatest] = useState(false);
+  const [socraticMode, setSocraticMode] = useState(false);
+  const [activeTab, setActiveTab] = useState<'chat' | 'mini_quiz'>('chat');
+  const [miniDifficulty, setMiniDifficulty] = useState<MiniQuizDifficulty>('medium');
+  const [miniLoading, setMiniLoading] = useState(false);
+  const [miniChecking, setMiniChecking] = useState(false);
+  const [miniQuestion, setMiniQuestion] = useState<MiniQuizQuestionState | null>(null);
+  const [miniSelectedIdx, setMiniSelectedIdx] = useState<number | null>(null);
+  const [miniResult, setMiniResult] = useState<{
+    isCorrect: boolean;
+    correctOption?: string;
+    explanation: string;
+  } | null>(null);
+  const miniFallbackStep = useRef(0);
   const stream = useRef<HTMLDivElement>(null);
   const followLatest = useRef(true);
   const input = useRef<HTMLTextAreaElement>(null);
@@ -224,8 +341,11 @@ export function TutorConversation({
 
     try {
       const normalizedQuestionId = questionId?.trim() || undefined;
+      const outgoingMessage = socraticMode
+        ? `${t('elevation.socraticPromptPrefix')}\n\n${text}`
+        : text;
       const response = await tutor.askTutor({
-        message: text,
+        message: outgoingMessage,
         language,
         courseId,
         skillId,
@@ -273,6 +393,119 @@ export function TutorConversation({
     void send(draft);
   };
 
+  const buildLocalMiniQuestion = (): MiniQuizQuestionState => {
+    const startIdx = Math.max(
+      0,
+      LOCAL_MINI_QUIZ_SPECS.findIndex((item) => courseId && item.courseIds.includes(courseId)),
+    );
+    const step = miniFallbackStep.current++;
+    const spec = LOCAL_MINI_QUIZ_SPECS[(startIdx + step) % LOCAL_MINI_QUIZ_SPECS.length];
+    return {
+      source: 'local',
+      id: `local_mini_${spec.questionKey}_${step}`,
+      text: t(spec.questionKey),
+      options: spec.options,
+      expectedChoice: spec.expectedChoice,
+      explanation: t(spec.explanationKey),
+      difficulty: miniDifficulty,
+    };
+  };
+
+  const handleGenerateMiniQuestion = async () => {
+    if (miniLoading) return;
+    setMiniLoading(true);
+    setMiniSelectedIdx(null);
+    setMiniResult(null);
+    try {
+      if (!isDemoMode && courseId && skillId) {
+        try {
+          const generated = await tutor.generateQuestion({
+            courseId,
+            skillId,
+            skillName: topic,
+            difficulty: miniDifficulty,
+            language,
+            learnerScore: score,
+            recentMistakes,
+          });
+          if (
+            mounted.current &&
+            generated &&
+            generated.text?.trim() &&
+            Array.isArray(generated.options) &&
+            generated.options.length >= 2 &&
+            !generated.isDeterministicFallback
+          ) {
+            setMiniQuestion({ source: 'server', question: generated });
+            return;
+          }
+        } catch {
+          // Fall back to deterministic localized subject question below.
+        }
+      }
+      if (mounted.current) {
+        setMiniQuestion(buildLocalMiniQuestion());
+      }
+    } finally {
+      if (mounted.current) setMiniLoading(false);
+    }
+  };
+
+  const handleAnswerMiniQuestion = async (idx: number) => {
+    if (!miniQuestion || miniResult || miniChecking) return;
+    setMiniSelectedIdx(idx);
+    if (miniQuestion.source === 'local') {
+      const isCorrect = idx === miniQuestion.expectedChoice;
+      setMiniResult({
+        isCorrect,
+        correctOption: miniQuestion.options[miniQuestion.expectedChoice],
+        explanation: miniQuestion.explanation,
+      });
+      return;
+    }
+    setMiniChecking(true);
+    try {
+      const res = await supabaseLearnerRepository.submitAnswerAttempt({
+        courseId: miniQuestion.question.courseId,
+        skillId: miniQuestion.question.skillId,
+        lessonId: lessonId ?? 'ai_mini_quiz',
+        questionId: miniQuestion.question.id,
+        selectedIndex: idx,
+        selectedAnswer: miniQuestion.question.options[idx] ?? '',
+        language: language === 'ru' ? 'ru' : 'uz',
+      });
+      if (mounted.current) {
+        setMiniResult({
+          isCorrect: res.isCorrect,
+          correctOption: res.correctOption,
+          explanation: res.explanation || t('lesson.understood'),
+        });
+      }
+    } catch {
+      if (mounted.current) {
+        setMiniResult({
+          isCorrect: false,
+          explanation: t('tutor.noResponse'),
+        });
+      }
+    } finally {
+      if (mounted.current) setMiniChecking(false);
+    }
+  };
+
+  const handleDiscussMiniQuestion = () => {
+    if (!miniQuestion) return;
+    const promptText = miniQuestion.source === 'server' ? miniQuestion.question.text : miniQuestion.text;
+    setActiveTab('chat');
+    void send(`${t('tutor.explain')}: ${promptText}`);
+  };
+
+  const difficultyOptions: ReadonlyArray<{ id: MiniQuizDifficulty; label: string }> = [
+    { id: 'easy', label: t('elevation.difficultyEasy') },
+    { id: 'medium', label: t('elevation.difficultyMedium') },
+    { id: 'hard', label: t('elevation.difficultyHard') },
+  ];
+
   return (
     <div className={compact ? 'grid min-w-0' : 'grid items-start gap-5 xl:grid-cols-[minmax(0,1fr)_16rem]'}>
       <section
@@ -280,31 +513,95 @@ export function TutorConversation({
         aria-label={t('tutor.chatWith')}
       >
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-hairline bg-canvas/50 p-4 sm:px-6">
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3 min-w-0">
             <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-sand text-brand shadow-2xs">
               <MessagesSquare aria-hidden="true" className="size-5" />
             </span>
-            <div>
+            <div className="min-w-0">
               <h2 className="heading font-extrabold">{t('tutor.chat')}</h2>
               <p className="break-words text-xs font-medium text-slatefine">
                 {isDemoMode ? t('tutor.demoModeBadge') : topic ?? courseTitle ?? t('tutor.generalQuestions')}
               </p>
             </div>
           </div>
-          {messages.length > 0 && (
-            <Button
-              size="sm"
-              variant="ghost"
-              disabled={waiting}
-              onClick={() => {
-                keep([]);
-                setFailure(null);
-                input.current?.focus();
-              }}
-              leftIcon={<Plus aria-hidden="true" className="size-4" />}
-            >{t('tutor.newChat')}</Button>
-          )}
+          <div className="flex flex-wrap items-center gap-2">
+            {activeTab === 'chat' && (
+              <button
+                type="button"
+                data-testid="socratic-mode-toggle"
+                aria-pressed={socraticMode}
+                onClick={() => setSocraticMode((prev) => !prev)}
+                className={`inline-flex min-h-11 cursor-pointer items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-bold transition-colors ${
+                  socraticMode
+                    ? 'border-brand bg-cta text-white shadow-xs'
+                    : 'border-hairline bg-paper text-ink hover:border-brand/40 hover:bg-sand'
+                }`}
+              >
+                <Sparkles aria-hidden="true" className={`size-3.5 shrink-0 ${socraticMode ? 'text-white' : 'text-brand'}`} />
+                <span>{t('elevation.socraticToggle')}</span>
+              </button>
+            )}
+            {activeTab === 'chat' && messages.length > 0 && (
+              <Button
+                size="sm"
+                variant="ghost"
+                disabled={waiting}
+                onClick={() => {
+                  keep([]);
+                  setFailure(null);
+                  input.current?.focus();
+                }}
+                leftIcon={<Plus aria-hidden="true" className="size-4" />}
+              >{t('tutor.newChat')}</Button>
+            )}
+          </div>
         </div>
+        {!compact && (
+          <div
+            role="tablist"
+            aria-label={t('tutor.chatWith')}
+            data-testid="ai-studio-tabs"
+            className="flex items-center gap-1.5 border-b border-hairline bg-canvas/30 px-4 py-2 sm:px-6"
+          >
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeTab === 'chat'}
+              onClick={() => setActiveTab('chat')}
+              className={`inline-flex min-h-11 flex-1 cursor-pointer items-center justify-center gap-2 rounded-xl border px-3 py-2 text-xs font-bold transition-colors sm:flex-initial ${
+                activeTab === 'chat'
+                  ? 'border-brand bg-cta text-white shadow-xs'
+                  : 'border-hairline bg-paper text-ink hover:bg-sand'
+              }`}
+            >
+              <MessagesSquare aria-hidden="true" className="size-4 shrink-0" />
+              <span>{t('elevation.tabChat')}</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeTab === 'mini_quiz'}
+              onClick={() => setActiveTab('mini_quiz')}
+              className={`inline-flex min-h-11 flex-1 cursor-pointer items-center justify-center gap-2 rounded-xl border px-3 py-2 text-xs font-bold transition-colors sm:flex-initial ${
+                activeTab === 'mini_quiz'
+                  ? 'border-brand bg-cta text-white shadow-xs'
+                  : 'border-hairline bg-paper text-ink hover:bg-sand'
+              }`}
+            >
+              <Sparkles aria-hidden="true" className="size-4 shrink-0" />
+              <span>{t('elevation.tabMiniQuiz')}</span>
+            </button>
+          </div>
+        )}
+        {activeTab === 'chat' && socraticMode && (
+          <div
+            data-testid="socratic-mode-banner"
+            className="flex items-start gap-2 border-b border-brand/25 bg-brand-soft/80 px-4 py-2.5 text-xs font-semibold text-brand-dark sm:px-6"
+          >
+            <Lightbulb aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-brand" />
+            <span>{t('elevation.socraticActiveHint')}</span>
+          </div>
+        )}
         {isDemoMode && (
           <div
             data-testid="tutor-demo-banner"
@@ -321,6 +618,160 @@ export function TutorConversation({
             )}
           </div>
         )}
+        {activeTab === 'mini_quiz' && !compact ? (
+          <div className="space-y-5 p-4 sm:p-6">
+            <div className="space-y-1">
+              <h3 className="heading text-lg font-extrabold text-ink">{t('elevation.miniQuizTitle')}</h3>
+              <p className="text-sm text-slatefine">{t('elevation.miniQuizSubtitle')}</p>
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div role="group" aria-label={t('elevation.miniQuizTitle')} className="flex flex-wrap gap-2">
+                {difficultyOptions.map((opt) => {
+                  const selected = miniDifficulty === opt.id;
+                  return (
+                    <button
+                      key={opt.id}
+                      type="button"
+                      aria-pressed={selected}
+                      onClick={() => setMiniDifficulty(opt.id)}
+                      className={`min-h-11 cursor-pointer rounded-xl border px-3.5 py-2 text-xs font-bold transition-colors ${
+                        selected
+                          ? 'border-brand bg-cta text-white'
+                          : 'border-hairline bg-paper text-ink hover:bg-sand'
+                      }`}
+                    >
+                      {opt.label}
+                    </button>
+                  );
+                })}
+              </div>
+              <Button
+                data-testid="generate-ai-question-btn"
+                variant="primary"
+                size="md"
+                isLoading={miniLoading}
+                disabled={miniLoading}
+                onClick={() => void handleGenerateMiniQuestion()}
+                leftIcon={<Sparkles aria-hidden="true" className="size-4" />}
+                className="min-h-11"
+              >
+                {miniLoading ? t('elevation.generatingQuestion') : t('elevation.generateQuestion')}
+              </Button>
+            </div>
+
+            {miniQuestion && (() => {
+              const qText = miniQuestion.source === 'server' ? miniQuestion.question.text : miniQuestion.text;
+              const qOptions = miniQuestion.source === 'server' ? miniQuestion.question.options : miniQuestion.options;
+              const qFormula = miniQuestion.source === 'server' ? miniQuestion.question.formulaLatex : undefined;
+              return (
+                <div
+                  data-testid="ai-mini-quiz-card"
+                  className="space-y-4 rounded-2xl border border-hairline bg-canvas p-4 sm:p-5"
+                >
+                  <p className="font-display text-base font-bold text-ink sm:text-lg">{qText}</p>
+                  {qFormula && (
+                    <div className="inline-block rounded-lg border border-hairline bg-paper px-3 py-1.5 font-mono text-sm font-bold text-brand-dark">
+                      <Formula source={qFormula} />
+                    </div>
+                  )}
+                  <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+                    {qOptions.map((option, idx) => {
+                      const letter = String.fromCharCode(65 + idx);
+                      const isSelected = miniSelectedIdx === idx;
+                      const isCorrectOption = Boolean(
+                        miniResult &&
+                          ((miniResult.isCorrect && isSelected) ||
+                            (miniResult.correctOption && option === miniResult.correctOption)),
+                      );
+                      const isWrongPick = Boolean(miniResult && isSelected && !miniResult.isCorrect);
+                      const tone = isCorrectOption
+                        ? 'border-mint/60 bg-mint/15 ring-2 ring-mint/25'
+                        : isWrongPick
+                        ? 'border-coral/60 bg-coral/15 ring-2 ring-coral/25'
+                        : isSelected
+                        ? 'border-brand bg-brand-soft ring-2 ring-brand/25'
+                        : 'border-hairline bg-paper hover:border-brand/40 hover:bg-sand';
+                      return (
+                        <button
+                          key={`${letter}-${option}`}
+                          type="button"
+                          disabled={Boolean(miniResult) || miniChecking}
+                          aria-pressed={isSelected}
+                          onClick={() => void handleAnswerMiniQuestion(idx)}
+                          className={`flex min-h-11 w-full cursor-pointer items-center justify-between gap-3 rounded-xl border p-3.5 text-left transition-colors ${tone}`}
+                        >
+                          <span className="flex min-w-0 items-center gap-2.5">
+                            <span
+                              className={`grid size-7 shrink-0 place-items-center rounded-lg font-mono text-xs font-bold ${
+                                isCorrectOption
+                                  ? 'bg-mint text-white'
+                                  : isWrongPick
+                                  ? 'bg-coral text-white'
+                                  : isSelected
+                                  ? 'bg-cta text-white'
+                                  : 'border border-hairline bg-sand text-ink'
+                              }`}
+                            >
+                              {letter}
+                            </span>
+                            <span className="break-words text-sm font-semibold text-ink">{option}</span>
+                          </span>
+                          {isCorrectOption && <CheckCircle2 aria-hidden="true" className="size-4 shrink-0 text-mint" />}
+                          {isWrongPick && <XCircle aria-hidden="true" className="size-4 shrink-0 text-coral" />}
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  {miniResult && (
+                    <div
+                      role="status"
+                      aria-live="polite"
+                      className={`space-y-3 rounded-2xl border-2 bg-paper p-4 ${
+                        miniResult.isCorrect
+                          ? 'answer-feedback-correct border-mint/45'
+                          : 'answer-feedback-incorrect border-coral/45'
+                      }`}
+                    >
+                      <p className={`text-sm font-extrabold ${miniResult.isCorrect ? 'text-mint' : 'text-coral'}`}>
+                        {t(miniResult.isCorrect ? 'elevation.previewCorrect' : 'elevation.previewIncorrect')}
+                      </p>
+                      <div className="space-y-1 rounded-xl border border-hairline bg-canvas p-3 text-sm text-graphite">
+                        <span className="block font-mono text-xs font-bold uppercase tracking-wider text-brand-dark">
+                          {t('elevation.previewHintLabel')}
+                        </span>
+                        <LearningText text={miniResult.explanation} />
+                      </div>
+                      <div className="flex flex-wrap gap-2">
+                        <Button
+                          variant="primary"
+                          size="sm"
+                          disabled={miniLoading}
+                          onClick={() => void handleGenerateMiniQuestion()}
+                          leftIcon={<RefreshCw aria-hidden="true" className="size-4" />}
+                          className="min-h-11"
+                        >
+                          {t('elevation.nextAiQuestion')}
+                        </Button>
+                        <Button
+                          variant="outline"
+                          size="sm"
+                          onClick={handleDiscussMiniQuestion}
+                          leftIcon={<MessagesSquare aria-hidden="true" className="size-4 text-brand" />}
+                          className="min-h-11"
+                        >
+                          {t('elevation.discussWithYolchi')}
+                        </Button>
+                      </div>
+                    </div>
+                  )}
+                </div>
+              );
+            })()}
+          </div>
+        ) : (
+        <>
         <div
           ref={stream}
           onScroll={(event) => {
@@ -423,6 +874,8 @@ export function TutorConversation({
           </div>
           <p className="text-xs text-slatefine">{t('tutor.verify')}</p>
         </form>
+        </>
+        )}
       </section>
       {!compact && (
         <aside className="fade-up stagger-1 space-y-4" aria-label={t('tutor.context')}>
@@ -449,7 +902,10 @@ export function TutorConversation({
                   type="button"
                   key={title}
                   disabled={waiting}
-                  onClick={() => void send(title)}
+                  onClick={() => {
+                    setActiveTab('chat');
+                    void send(title);
+                  }}
                   className="flex min-h-11 w-full cursor-pointer items-center gap-2.5 rounded-xl px-3 text-left text-sm font-medium text-slatefine transition-colors hover:bg-sand hover:text-brand disabled:opacity-50"
                 >
                   <Icon aria-hidden="true" className="size-4 shrink-0 text-brand" />
