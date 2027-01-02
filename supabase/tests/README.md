@@ -48,6 +48,30 @@ an automatic reset.
   with client-derived writes and anonymous profile access still forbidden.
 - Forward migration removes retired relationship/invitation tables and RPCs,
   narrows profiles to student/admin, and preserves learner heartbeat storage.
+- Every `public.admin_*` and `public.teacher_*` `SECURITY DEFINER` RPC enforces
+  server-side role/permission checks (`42501` for students and `anon`) via
+  `supabase/tests/admin_rpc_authorization_regression.sql`.
+
+## Intentional `SECURITY DEFINER` Anti-Cheat Views (`security_definer_view` Advisor)
+
+Supabase Security Advisor flags four views in `public` (`learner_lessons`,
+`learner_generated_lessons`, `admin_lessons`, `admin_questions`) because they
+run without `security_invoker = true`. This is intentional and required by the
+anti-cheat boundary:
+
+- Direct `SELECT` on the underlying answer-bearing tables (`public.lessons`,
+  `public.questions`, `public.generated_lessons`) is revoked from `anon` and
+  `authenticated` so learners can never query `correct_index`, `acceptedAnswers`,
+  or `explanation` directly through PostgREST.
+- `learner_lessons` and `learner_generated_lessons` use `security_barrier = true`
+  and pass every JSONB step/question payload through `public.sanitize_learner_content(...)`
+  before returning rows to `authenticated` learners (`anon` has zero grants).
+- `admin_lessons` and `admin_questions` use `security_barrier = true` and filter
+  with `WHERE is_admin()` so non-admin callers always receive zero rows.
+- Switching these views to `security_invoker = true` without granting table-level
+  `SELECT` would break learner and admin reads, while granting direct table-level
+  `SELECT` would expose every answer key. `admin_rpc_authorization_regression.sql`
+  enforces these privilege and row-isolation invariants on every CI run.
 
 Also verify the migration chain in both legacy-default-grant and default-revoked
 environments when changing privileges. PostgreSQL-WASM can help verify SQL in

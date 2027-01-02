@@ -296,7 +296,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
 
   const localizedCourseTitle = activeCourse ? getLocalizedCourseTitle(activeCourse, t) : '';
 
-  if (isLoading) {
+  if (isLoading || switchingCourse) {
     return (
       <AILessonGeneratingCard
         topic={currentLesson?.title || localizedCourseTitle || t('lesson.analysis')}
@@ -329,6 +329,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       setSwitchingCourse(true);
       try {
         await selectCourseById(targetCourse.id);
+        if (useCourseStore.getState().activeCourse?.id === targetCourse.id) {
+          await loadLesson(lessonId);
+        }
       } finally {
         setSwitchingCourse(false);
       }

@@ -33,8 +33,19 @@ String? _extractTurkishFilename(String rawPath) {
   return null;
 }
 
+const String _assetEnglishPrefix = 'assets/lesson_media/english/';
+
+String _resolveBundledAudioAssetPath(String assetPath) {
+  if (assetPath.startsWith(_assetEnglishPrefix) && assetPath.endsWith('.wav')) {
+    return '${assetPath.substring(0, assetPath.length - 4)}.mp3';
+  }
+  return assetPath;
+}
+
 /// Resolves bundled Turkish media to a Flutter asset and expansion Turkish
 /// media to a streaming HTTPS URL on `https://bilimyol.uz/lesson-media/turkish/`.
+/// Bundled English `.wav` canonical sources resolve to their compressed `.mp3`
+/// mobile assets to keep the release APK compact on 3G networks.
 TurkishMediaSource? resolveTurkishMediaSource(String? rawPath) {
   if (rawPath == null) return null;
   final trimmed = rawPath.trim();
@@ -51,11 +62,13 @@ TurkishMediaSource? resolveTurkishMediaSource(String? rawPath) {
 
   if (trimmed.startsWith('/lesson-media/')) {
     return TurkishMediaSource.asset(
-      'assets/lesson_media/${trimmed.substring('/lesson-media/'.length)}',
+      _resolveBundledAudioAssetPath(
+        'assets/lesson_media/${trimmed.substring('/lesson-media/'.length)}',
+      ),
     );
   }
   if (trimmed.startsWith('assets/lesson_media/')) {
-    return TurkishMediaSource.asset(trimmed);
+    return TurkishMediaSource.asset(_resolveBundledAudioAssetPath(trimmed));
   }
   return null;
 }

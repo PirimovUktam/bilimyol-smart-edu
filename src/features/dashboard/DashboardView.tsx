@@ -369,10 +369,12 @@ export function DashboardView({
         c.title.toLowerCase().includes(q) ||
         c.description.toLowerCase().includes(q)
       ) {
+        const courseTotal =
+          enrichedCourses.find((item) => item.course.id === c.id)?.total ?? c.lessons.length;
         results.push({
           id: 'course_' + c.id,
           title: cTitle,
-          subtitle: t('dynamic.courseSummary', { count: c.lessons.length }),
+          subtitle: t('dynamic.courseSummary', { count: courseTotal }),
           onSelect: () => void handleCourseAction(c.id),
         });
       }
@@ -399,7 +401,7 @@ export function DashboardView({
       }
     }
     return results.slice(0, 5);
-  }, [searchQuery, courses, path?.nodes, activeCourseTitle, language, handleCourseAction, onContinueLesson, onOpenRoadmap, t]);
+  }, [searchQuery, courses, enrichedCourses, path?.nodes, activeCourseTitle, language, handleCourseAction, onContinueLesson, onOpenRoadmap, t]);
 
   return (
     <div className="learning-page space-y-6 text-ink">

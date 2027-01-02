@@ -25,6 +25,7 @@ import 'package:bilimyol_mobile/data/datasources/roadmaps_data.dart';
 import 'package:bilimyol_mobile/data/datasources/starter_lessons_data.dart';
 import 'package:bilimyol_mobile/domain/entities/learning_path_node.dart';
 import 'package:bilimyol_mobile/domain/entities/lesson.dart';
+import 'package:bilimyol_mobile/core/media/turkish_media_source.dart';
 import 'package:bilimyol_mobile/domain/entities/lesson_media.dart';
 import 'package:bilimyol_mobile/domain/entities/question.dart';
 
@@ -61,31 +62,56 @@ void _assertDiskMediaAssetMatches(String canonicalSource, String repoRoot) {
   expect(flutterAssetPath, isNotNull, reason: 'Invalid media source: $canonicalSource');
 
   final rel = canonicalSource.substring('/lesson-media/'.length);
-  final flutterFile = File('$repoRoot/mobile/$flutterAssetPath');
   final webFile = File('$repoRoot/public/lesson-media/$rel');
-  expect(flutterFile.existsSync(), isTrue, reason: 'Missing Flutter asset: ${flutterFile.path}');
   expect(webFile.existsSync(), isTrue, reason: 'Missing Web asset: ${webFile.path}');
-
-  final flutterBytes = flutterFile.readAsBytesSync();
   final webBytes = webFile.readAsBytesSync();
-  expect(flutterBytes.length, greaterThan(0));
   expect(webBytes.length, greaterThan(0));
-  expect(
-    flutterBytes,
-    orderedEquals(webBytes),
-    reason: 'Byte mismatch between Flutter and Web asset for $canonicalSource',
-  );
 
   if (canonicalSource.endsWith('.wav')) {
     expect(webBytes.length, greaterThan(44));
     expect(String.fromCharCodes(webBytes.sublist(0, 4)), 'RIFF');
     expect(String.fromCharCodes(webBytes.sublist(8, 12)), 'WAVE');
-  } else if (canonicalSource.endsWith('.png')) {
-    expect(webBytes.length, greaterThan(8));
+
+    // Mobile bundles compressed MP3 speech assets resolved transparently from canonical .wav paths.
+    final resolvedMedia = resolveTurkishMediaSource(canonicalSource);
+    expect(resolvedMedia, isNotNull);
+    expect(resolvedMedia!.isRemote, isFalse);
+    final mp3AssetPath = resolvedMedia.assetPath!;
+    expect(mp3AssetPath.endsWith('.mp3'), isTrue, reason: 'Expected MP3 mobile asset for $canonicalSource');
+
+    final flutterMp3File = File('$repoRoot/mobile/$mp3AssetPath');
+    final redundantWavFile = File('$repoRoot/mobile/$flutterAssetPath');
+    expect(flutterMp3File.existsSync(), isTrue, reason: 'Missing compressed Flutter MP3: ${flutterMp3File.path}');
+    expect(redundantWavFile.existsSync(), isFalse, reason: 'Uncompressed WAV must not stay bundled in mobile/: ${redundantWavFile.path}');
+
+    final mp3Bytes = flutterMp3File.readAsBytesSync();
+    expect(mp3Bytes.length, greaterThan(512));
+    expect(mp3Bytes.length, lessThan(webBytes.length));
+    final hasId3 = mp3Bytes.length >= 3 &&
+        mp3Bytes[0] == 0x49 &&
+        mp3Bytes[1] == 0x44 &&
+        mp3Bytes[2] == 0x33;
+    final hasMpegSync = mp3Bytes.length >= 2 &&
+        mp3Bytes[0] == 0xFF &&
+        (mp3Bytes[1] & 0xE0) == 0xE0;
+    expect(hasId3 || hasMpegSync, isTrue, reason: 'Invalid MP3 header for ${flutterMp3File.path}');
+  } else {
+    final flutterFile = File('$repoRoot/mobile/$flutterAssetPath');
+    expect(flutterFile.existsSync(), isTrue, reason: 'Missing Flutter asset: ${flutterFile.path}');
+    final flutterBytes = flutterFile.readAsBytesSync();
+    expect(flutterBytes.length, greaterThan(0));
     expect(
-      webBytes.sublist(0, 8),
-      orderedEquals(const [0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A]),
+      flutterBytes,
+      orderedEquals(webBytes),
+      reason: 'Byte mismatch between Flutter and Web asset for $canonicalSource',
     );
+    if (canonicalSource.endsWith('.png')) {
+      expect(webBytes.length, greaterThan(8));
+      expect(
+        webBytes.sublist(0, 8),
+        orderedEquals(const [0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A]),
+      );
+    }
   }
 }
 

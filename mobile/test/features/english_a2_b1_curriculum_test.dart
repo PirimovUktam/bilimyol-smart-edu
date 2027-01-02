@@ -10,6 +10,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:bilimyol_mobile/app/providers.dart';
 import 'package:bilimyol_mobile/core/audio/lesson_audio_controller.dart';
 import 'package:bilimyol_mobile/core/config/supabase_config.dart';
+import 'package:bilimyol_mobile/core/media/turkish_media_source.dart';
 import 'package:bilimyol_mobile/core/storage/local_storage_service.dart';
 import 'package:bilimyol_mobile/core/utils/question_option_order.dart';
 import 'package:bilimyol_mobile/core/widgets/app_card.dart';
@@ -366,11 +367,13 @@ void main() {
       expect(b1AssetPaths.length, 26);
 
       for (final assetRel in [...a2AssetPaths, ...b1AssetPaths]) {
+        final bundledRel =
+            resolveTurkishMediaSource(assetRel)?.assetPath ?? assetRel;
         final file = File(
-          '$mobileRoot${Platform.pathSeparator}${assetRel.replaceAll('/', Platform.pathSeparator)}',
+          '$mobileRoot${Platform.pathSeparator}${bundledRel.replaceAll('/', Platform.pathSeparator)}',
         );
-        expect(file.existsSync(), isTrue, reason: 'Missing asset: $assetRel');
-        expect(file.lengthSync(), greaterThan(0), reason: 'Empty asset: $assetRel');
+        expect(file.existsSync(), isTrue, reason: 'Missing asset: $bundledRel');
+        expect(file.lengthSync(), greaterThan(0), reason: 'Empty asset: $bundledRel');
       }
     });
 

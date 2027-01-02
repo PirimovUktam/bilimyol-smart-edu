@@ -5,6 +5,7 @@ interface BilimYolLogoProps {
   size?: 'sm' | 'md' | 'lg';
   compact?: boolean;
   showSubtitle?: boolean;
+  showBadge?: boolean;
   className?: string;
   variant?: 'light' | 'dark' | 'auto';
   textColor?: string;
@@ -14,6 +15,7 @@ export const BilimYolLogo: React.FC<BilimYolLogoProps> = ({
   size = 'md',
   compact = false,
   showSubtitle = true,
+  showBadge = true,
   className = '',
   variant = 'auto',
   textColor,
@@ -69,17 +71,19 @@ export const BilimYolLogo: React.FC<BilimYolLogoProps> = ({
           >
             Bilim<span className={isDark ? 'text-indigo-200' : 'text-brand-dark'}>Yöl</span>
           </span>
-          <span
-            className={`whitespace-nowrap px-1.5 py-0.5 font-bold tracking-normal normal-case rounded-md shadow-2xs ${
-              compact ? 'text-[12px] leading-none' : 'text-[12px]'
-            } ${
-              isDark
-                ? 'bg-white/10 text-indigo-100 border border-white/20'
-                : 'bg-brand/8 text-brand-dark border border-brand/20'
-            }`}
-          >
-            Smart Edu
-          </span>
+          {showBadge && (
+            <span
+              className={`whitespace-nowrap px-1.5 py-0.5 font-bold tracking-normal normal-case rounded-md shadow-2xs ${
+                compact ? 'text-[12px] leading-none' : 'text-[12px]'
+              } ${
+                isDark
+                  ? 'bg-white/10 text-indigo-100 border border-white/20'
+                  : 'bg-brand/8 text-brand-dark border border-brand/20'
+              }`}
+            >
+              Smart Edu
+            </span>
+          )}
         </div>
         {showSubtitle && (
           <span className={`text-[12px] font-semibold tracking-tight ${isDark ? 'text-white/60' : 'text-slatefine'}`}>{t('shell.logoDescription')}</span>

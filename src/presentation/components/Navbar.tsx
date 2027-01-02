@@ -97,7 +97,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
       <span className="grid size-7 shrink-0 place-items-center rounded-lg bg-brand-dark text-white dark:text-navy shadow-xs">
         <BookOpen aria-hidden="true" className="size-3.5" />
       </span>
-      <span className="max-w-32 truncate">{course ? getLocalizedCourseTitle(course, t) : t('common.chooseCourse')}</span>
+      <span className={compact ? 'max-w-28 truncate sm:max-w-36' : 'max-w-32 truncate'}>{course ? getLocalizedCourseTitle(course, t) : t('common.chooseCourse')}</span>
       <ChevronDown
         aria-hidden="true"
         className="ml-auto size-4 shrink-0 text-brand-dark"
@@ -205,18 +205,18 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
           type="button"
           aria-label={t('shell.home')}
           onClick={() => select(home)}
-          className="inline-flex min-h-11 min-w-0 cursor-pointer items-center text-left"
+          className="inline-flex min-h-11 min-w-0 shrink cursor-pointer items-center text-left"
         >
-          <BilimYolLogo size="sm" variant="auto" showSubtitle={false} />
+          <BilimYolLogo size="sm" variant="auto" showSubtitle={false} showBadge={false} />
         </button>
         {restrictToAdminOnly ? (
           <button
             type="button"
             onClick={() => select('profile')}
-            className="min-h-11 px-3 text-sm font-bold text-ink"
+            className="min-h-11 shrink-0 px-3 text-sm font-bold text-ink"
           >{t('profile.profile')}</button>
         ) : (
-          <div className="flex min-w-0 items-center gap-2">
+          <div className="flex min-w-0 shrink-0 items-center gap-1.5 sm:gap-2">
             <NotificationBell
               placement="header"
               onOpenSupportTicket={(ticketId) => select('help', ticketId)}
